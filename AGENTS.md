@@ -2,15 +2,15 @@
 
 A game for learning Chinese. Three AIs work here and meet only through GitHub.
 
-| AI | Job | May change | Branch |
-|---|---|---|---|
-| Claude | Builds the game | Everything except the word lists | `claude/<topic>` |
-| Antigravity | Writes the Chinese data | `assets/data/chinese/` only | `data/<topic>` |
-| Codex | Reviews pull requests | Nothing: it reports, the owner fixes | none |
+| AI | Job | May change |
+|---|---|---|
+| Claude | Builds the game | Everything except the word lists |
+| Antigravity | Writes the Chinese data | `assets/data/chinese/` only |
+| Codex | Reviews commits on `main` | Nothing: it reports, the owner fixes |
 
-- Start each task from the latest `main`. One task, one branch, one pull request.
-- Never push to `main`. The person merges.
-- Found a problem in a file you don't own? Say so in the pull request. Don't edit it.
+- Commit and push directly to `main`. No pull request or manual merge needed.
+- Pull the latest `main` before you start and again before you push. Never force-push.
+- Found a problem in a file you don't own? Tell the person. Don't edit it.
 
 `CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude's own workflow. Other AIs can ignore them.
 
@@ -21,9 +21,9 @@ A game for learning Chinese. Three AIs work here and meet only through GitHub.
 - Never renumber or reuse an `id`: players' saved progress points at it. New words take the next free number.
 - One entry per hanzi and pinyin pair. Put several meanings in one text, separated by `; `.
 - Example sentences are short and use words from the same HSK level or lower where possible.
-- Take words from one published HSK list and name it in the pull request. Don't copy sentences from textbooks or paid dictionaries.
-- Not sure of a tone or a translation? List the `id` in the pull request.
-- Need another field? Ask in the pull request. Claude changes the format.
+- Take words from one published HSK list and name it in the commit message. Don't copy sentences from textbooks or paid dictionaries.
+- Not sure of a tone or a translation? List the `id` in the commit message.
+- Need another field? Ask the person. Claude changes the format.
 
 Before every push, run this until it prints `OK`:
 
@@ -38,4 +38,4 @@ The checker in GitHub Actions covers the format. Look for what it can't see.
 
 - **Data:** check every word. Wrong tone or reading (多音字 such as 行, 长, 了), wrong or unnatural Vietnamese or English, unnatural example sentence, wrong HSK level. Give the `id`, the current text and the correction.
 - **Code:** bugs a player would hit, lost or corrupted progress, wrong answers marked right or right ones marked wrong, word lists loaded in a way that breaks when a file is added. Skip style remarks.
-- A pull request that changes files its author doesn't own is a problem to report.
+- A commit that changes files its author doesn't own is a problem to report.
