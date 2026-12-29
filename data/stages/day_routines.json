@@ -1,0 +1,8 @@
+{
+  "ma": { "day": [[0, "sleep"], [6, "up"], [6.5, "breakfast"], [7.5, "free"], [9.5, "work"], [12, "lunch"], [13, "work"], [17, "free"], [18.5, "dinner"], [19.5, "free"], [21, "sleep"]], "notice": ["dy_n_ma4", "dy_n_ma5"] },
+  "ba": { "day": [[0, "sleep"], [7, "up"], [7.5, "breakfast"], [8.5, "free"], [9, "work"], [18, "free"], [19.5, "dinner"], [20.5, "free"], [22, "sleep"]], "notice": ["dy_n_ba1", "dy_n_ba2", "dy_n_ba3", "dy_n_ba4"] },
+  "ge": { "day": [[0, "work"], [7, "sleep"], [17.5, "up"], [18, "breakfast"], [19, "free"], [20, "work"]], "notice": ["dy_n_ge1", "dy_n_ge2", "dy_n_ge3"] },
+  "jie": { "day": [[0, "sleep"], [6.5, "up"], [7, "breakfast"], [8, "work"], [16.5, "free"], [18, "dinner"], [19, "free"], [21.5, "sleep"]], "notice": ["dy_n_jie1", "dy_n_jie2"] },
+  "di": { "day": [[0, "sleep"], [7, "up"], [7.5, "breakfast"], [8.5, "free"], [12, "lunch"], [13, "free"], [18.5, "dinner"], [19.5, "free"], [20.5, "sleep"]], "notice": [] },
+  "mei": { "day": [[0, "sleep"], [7, "up"], [7.5, "breakfast"], [8.5, "free"], [10, "play"], [12, "lunch"], [13, "sleep"], [15, "free"], [18.5, "dinner"], [19.5, "free"], [20, "sleep"]], "notice": ["dy_n_mei1", "dy_n_mei2"] }
+}

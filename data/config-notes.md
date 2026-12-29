@@ -26,5 +26,7 @@ holds no comments. The values themselves are in `data/config.json`.
 - `rush_shorter`: each next customer waits this share of the one before
 - `rush_least`: no customer waits less than this
 - `ask_hint_after`: questions with no new clue, when the player asks freely (Stage 7), before Tripitaka gives a hint; a sentence that does not work counts as two
+- `sun_click`: seconds the rolling sun of The Stuck Day takes for half an hour
+- `sunrise_seconds`: how long the first new sunrise of The Stuck Day lasts before one can go on
 - `wake_seconds`: how long a machine just made in the Lightning Workshop is watched before the next wish
 - `review_days`: days until a learned word comes back, one after the other

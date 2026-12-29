@@ -71,6 +71,57 @@ HSK 7 to 9 waits: its word files are about a third done.
 ## Notes from each session
 (Newest first. Results of the Morning Gate and the user's own words go here.)
 
+### Sessions 7 to 9: where the work stands (2026-12-29)
+Written for whoever continues, from any account. Check `git log origin/main` first: newer notes above this one win.
+- **Stage 7, Who Ate the Egg?:** built and reviewed, its corrections are being made in the session that wrote this. On `main` door 七 is still closed and `src/stages/egg.ts` is a placeholder. Do not start it again: it arrives as one merge.
+- **Stage 8, the boss and the movie:** being built in the same session, after a plan that was reviewed. The mouth in the village still says "not yet". Do not start it again either.
+- **Session 9, look back:** needs the user's real Morning Gate results from later days. Nobody may make them up. Not started.
+- **Free to work on meanwhile:** the word corrections below (Antigravity), and playing Stages 1 to 6.
+
+**The boss, as decided** (so that nothing on `main` works against it)
+- The Word-Eater swallows the player into a dark theatre with a paper screen. Six rounds of three tests; each bites away what is needed right then (the light, the bridge, the sound, the friends, the game's own help), and 18 of the player's weakest words bring it back. Only words that were tested before are asked.
+- A lost round goes back to its own start, and nothing won is lost.
+- The mouth opens when all seven doors are finished, because the movie tells all seven stages. 再见 is written from memory after the movie.
+
+### Session 6 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- Door 六 is open: a village where today never ends. Writing 早 or 晚 really moves the sun, and the sky, the shadows, the tower clock and every villager move with it. Who is where at which hour is in `data/stages/day_routines.json`; the rules are in `src/game/day.ts`.
+- 23 words: 早 晚 起床 睡觉 早上 中午 晚上 点 早饭 午饭 晚饭, then 上午 下午 半 现在 上班 下班 忙 来 去 昨天 今天 明天. 20 tests, with a rest between the chapters.
+- The puzzle is a chain of four favours. The player reads the notices on the doors, moves the sun to the right hour and meets the right person. At the end three lanterns get their names back, and the first new day comes.
+- Nothing carried is lost for good: past 22:00 the day jumps back to 6:00, and the thing flies home. Two misses bring help.
+
+**Choices made while building**
+- No sensible hour is called wrong: where two hours would do, the wish itself gives the reason for one. A test walks every order the boards can make.
+- Of 晚 the player writes only 免, and of 起 觉 班 only a part.
+- Taking a wrong hour blames no word, unless the boards named it.
+
+**Found by the review, for later stages too**
+- True and false must not take turns: three tests could be passed by walking 对, 不对, 对.
+- What the clock shows is what counts, not a hidden number behind it.
+- Every character written from memory must have been taught (床 and 在 had not been).
+
+### Session 5 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- Door 五 is open: the workshop of a thunder spirit who has all the power and no word to pour it into. The player carries 电 to another word-part, lightning joins them, and a real word becomes a machine that stays. The rules are in `src/game/wordforge.ts`, the forge in `src/play/spark.ts`.
+- 20 words: 电话 电视 电脑 看 听 说话 打电话 电影 好看 好听, then 车 火车 开 开车 飞机 手机 书 饭店 书店 电影院. 19 tests, with a rest between the chapters.
+- The best moment: the player opens the bookshop with 书 + 店, a word nobody taught.
+- Other real words really happen too: 开火 fires a cannon, 书院 is a school of the old days.
+
+**Choices made while building**
+- All stages share one table of step names. Two stages with the same name sent the player into the wrong stage and changed the saved place, so `addSteps` now stops with an error when a name is taken. Stage prefixes in use: c f g h k l m r s w wa wb dy, and eg ea bo for the stages to come.
+- A slip names its word exactly (`src/game/order.ts`): 车 no longer costs 火车.
+- `src/content/content.ts` loads every `data/stages/*_lines.json` by itself. `tests/unit/lines.test.ts` checks all lines.
+
+**Word check, to pass on to Antigravity** (all 100 words of `words_hsk1_05` and `_06`)
+- To correct: hsk1_0257 衣服, "Bộ quần áo này" should be "Chiếc áo này". hsk1_0275 早上, "Buổi sáng tôi đi học" should be "Buổi sáng tôi đến trường". hsk1_0222 我们, "Ngày mai chúng ta cùng đi học" should be "Ngày mai chúng ta cùng đến trường". hsk1_0077 和 now also says "êm dịu, hòa hoãn", which is far above its level and shows on the cards: "và; với" is enough.
+- Worth checking: hsk1_0218 喂 is usually said wéi on the phone. hsk1_0293 中学生 has xuéshēng, hsk1_0249 学生 has xuésheng. hsk1_0211 uses 来自, above its level.
+- HSK levels were not compared with the published list.
+
+**Not checked, for Sessions 5 and 6**
+- On a real phone, only at phone size on a computer.
+- The voice by a native speaker. The Vietnamese, the new Hán Việt readings and the list of "not a word" pairs in `src/game/wordforge.ts` by the user (好影 is the least sure). 睡觉 has no Hán Việt reading, on purpose.
+- How long the stages take a person, and the results of the Morning Gate.
+
 ### Session 4 (2026-12-29): built, waiting for the user to play
 **What there is now**
 - Door 四 in the village is open. It leads to a night market by a river, where the heroes run a stall to save one hundred coins for the ferry. The coins pile up on the stall, and at the end the ferry sails. The game saves at every step, with a rest at midnight.
@@ -84,7 +135,7 @@ HSK 7 to 9 waits: its word files are about a third done.
 - 两 is taught as the two for counting things, next to 二 for the number.
 - Tests that several stages share are now in `src/play/craft.ts`, and T6 is in `src/play/order.ts`. Stages 2 and 3 use the shared ones too.
 - When characters run about (T4) in Stages 3 and 4, the camera now shows the whole yard. On a phone they used to run out of the picture.
-- GitHub runs the browser tests on four machines at once, because one machine was near its 15-minute limit.
+- GitHub runs the browser tests on several machines at once (eight since Session 6), because one machine was near its 15-minute limit.
 
 **Word check, to pass on to Antigravity**
 - To correct: hsk1_0157 便宜 and hsk1_0065 贵, "Bộ quần áo này" should be "Chiếc áo này". hsk1_0167 去, "Ngày mai tôi đi học" should be "Ngày mai tôi đến trường".

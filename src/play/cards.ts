@@ -115,13 +115,31 @@ export const PICTURES: Record<string, Picture> = {
   车: P('<path d="M50 6V94M26 38H74V62H26Z"/><path d="M12 24V76M88 24V76M12 50H26M74 50H88"/>', 'chữ xưa là 車: cỗ xe nhìn từ trên xuống, hai bên là bánh xe.', 'the old form is 車: a cart seen from above, with a wheel on each side.'),
   开: P('<path d="M10 10V90M90 10V90M10 14L38 24V84L10 90M90 14L62 24V84L90 90M38 50H62"/>', 'chữ xưa là 開: hai tay kéo then cửa. Mở cửa, mở máy, và cả lái xe!', 'the old form is 開: two hands lift the bar of a gate. To open, to turn on, and to drive!'),
   书: P('<path d="M12 22Q32 12 50 24Q68 12 88 22V82Q68 72 50 84Q32 72 12 82ZM50 24V84M24 36L40 38M24 50L40 52M60 38L76 36M60 52L76 50"/>', 'chữ xưa là 書: bàn tay cầm bút lông đang viết. Hán Việt là thư, như thư viện.', 'the old form is 書: a hand with a brush, writing.'),
+  // Stage 6, The Stuck Day.
+  早: P('<circle cx="50" cy="32" r="20"/><path d="M50 2V6M18 32H12M88 32H82M16 66H84M50 54V94"/>', 'mặt trời 日 vừa nhô lên khỏi ngọn cỏ: còn sớm!', 'the sun 日 has just cleared the tip of the grass: it is early!', false),
+  晚: P('<path d="M12 28H38V76H12ZM12 52H38M88 18A34 34 0 1 0 90 78A26 34 0 0 1 88 18Z"/>', 'mặt trời 日 ở bên trái. 免 bên phải cho biết âm.', 'the sun 日 on the left. 免 on the right gives the sound.'),
+  起: P('<circle cx="46" cy="14" r="8"/><path d="M46 22L40 50L18 62M40 50L58 66L52 92M42 30L64 40L74 30M42 30L24 42"/>', '走 bên trái là đi, chạy: bật dậy! 己 cho biết âm. 起 + 床 cái giường = 起床.', '走 on the left is to walk or run: up you get! 己 gives the sound. 起 + 床 a bed = 起床.'),
+  中: P('<path d="M50 4V96M22 34H78V64H22ZM50 8Q72 4 84 14Q72 22 50 20"/>', 'một cây cờ cắm ngay chính giữa.', 'a flagpole right through the middle.'),
+  午: P('<path d="M50 6V94M38 12Q50 2 62 12V34Q54 44 54 52M38 12V34Q46 44 46 52M20 60H80M26 60Q28 90 50 94Q72 90 74 60"/>', 'ngày xưa vẽ cái chày, sau mượn để ghi giờ Ngọ: 12 giờ trưa.', 'once a picture of a pestle, later borrowed for the hour of noon.'),
+  饭: P('<path d="M16 48H84Q82 82 50 86Q18 82 16 48ZM24 48Q30 26 50 26Q70 26 76 48M40 18Q36 12 40 6M58 18Q54 12 58 6"/>', '饣 bên trái là đồ ăn. 反 bên phải cho biết âm.', '饣 on the left is food. 反 on the right gives the sound.'),
+  点: P('<circle cx="50" cy="50" r="40"/><path d="M50 50V22M50 50L70 60"/><circle cx="50" cy="50" r="4"/>', 'chữ xưa là 點: 黑 là đen, 占 cho biết âm. Một chấm đen, rồi một điểm giờ trên đồng hồ.', 'the old form is 點: 黑 is black, 占 gives the sound. A black dot, then a point on the clock.'),
+  半: P('<path d="M50 14V94M50 40Q18 38 16 62Q18 84 44 86M50 40Q82 38 84 62Q82 84 56 86M24 30L12 10M76 30L88 10"/>', 'con bò 牛 bị chia đôi 八: một nửa.', 'an ox 牛 divided 八 in two: a half.'),
+  现: P('<path d="M10 24H40M10 50H40M8 78H42M25 24V78M58 30Q74 14 92 30Q74 46 58 30ZM68 50L56 84M80 50V78Q82 86 94 82"/><circle cx="75" cy="30" r="5"/>', '王 là viên ngọc 玉. 见 là thấy, và cũng cho biết âm: ánh ngọc hiện ra ngay trước mắt.', '王 is a piece of jade 玉. 见 is to see, and gives the sound: the gleam appears before your eyes.'),
+  班: P('<path d="M8 20H34M8 48H34M6 78H36M21 20V78M64 20H92M64 48H92M62 78H94M78 20V78M54 12Q54 60 42 90M42 24L46 34"/>', 'con dao 刂 chia đôi hai viên ngọc 王: chia nhóm, chia ca làm việc.', 'a knife 刂 parts two pieces of jade 王: to split into groups, and into shifts.'),
+  忙: P('<path d="M30 40Q12 14 6 38Q6 58 30 82Q54 58 54 38Q48 14 30 40ZM64 22L78 12M64 48H94M68 74L82 86"/>', '忄 bên trái là trái tim: tim đập thình thịch vì bận! 亡 cho biết âm.', '忄 on the left is a heart, beating fast! 亡 gives the sound.'),
+  来: P('<path d="M50 6V94M50 30Q30 28 22 14M50 30Q70 28 78 14M50 52Q26 50 16 34M50 52Q74 50 84 34M50 70L24 92M50 70L76 92"/>', 'ngày xưa vẽ một cây lúa mì, sau mượn để nói “đến”.', 'once a picture of a wheat plant, later borrowed to say “come”.'),
+  去: P('<circle cx="44" cy="14" r="8"/><path d="M44 22L40 48L24 66M40 48L56 66M44 30L62 40M10 84H60M64 84H92M80 72L92 84L80 96"/>', 'một người rời khỏi mặt đất 土 và đi mất.', 'someone leaves the ground 土 behind, and is off.', false),
+  昨: P('<path d="M10 24H38V80H10ZM10 52H38M90 30Q60 20 58 50Q60 78 90 72M90 30L78 22M90 30L80 42"/>', '日 bên trái là ngày. 乍 bên phải cho biết âm.', '日 on the left is a day. 乍 on the right gives the sound.'),
+  今: P('<path d="M8 46L50 10L92 46M34 46H66M32 66H70L56 92"/>', 'một người 人 đứng dưới mái nhà, ngay lúc này: hôm nay.', 'a person 人 under a roof, right at this moment: today.', false),
+  明: P('<circle cx="28" cy="50" r="18"/><path d="M28 20V24M28 76V80M4 50H2M86 22A32 32 0 1 0 88 78A26 32 0 0 1 86 22Z"/>', 'mặt trời 日 và mặt trăng 月 cùng tỏa sáng. Trăng lặn, mặt trời mọc: ngày mai.', 'the sun 日 and the moon 月 shine together. The moon goes, the sun comes: tomorrow.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
 export const PARTS: Record<string, number[]> = { 睡: [0, 1, 2, 3, 4], 喝: [0, 1, 2], 雪: [0, 1, 2, 3, 4, 5, 6, 7], 学: [5, 6, 7], 冷: [0, 1], 热: [6, 7, 8, 9], 家: [0, 1, 2], 爸: [0, 1, 2, 3], 哥: [5, 6, 7, 8, 9], 姐: [3, 4, 5, 6, 7], 妹: [3, 4, 5, 6, 7], 爱: [6, 7, 8, 9], 谢: [0, 1], 是: [0, 1, 2, 3], 鸡: [2, 3, 4, 5, 6], 蛋: [5, 6, 7, 8, 9, 10], 钱: [0, 1, 2, 3, 4], 块: [0, 1, 2], 贵: [5, 6, 7, 8], 便: [0, 1], 宜: [0, 1, 2],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
-  /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7] };
+  /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
+  /* Stage 6: 日 is also in 早, so of 晚 it is 免 that is written */ 晚: [4, 5, 6, 7, 8, 9, 10], 起: [0, 1, 2, 3, 4, 5, 6], 班: [0, 1, 2, 3], 觉: [5, 6, 7, 8] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
@@ -136,10 +154,10 @@ export function wonCard(words: readonly string[], o: { clean: number; asked: num
   return `<h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${words.length > 8 ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
 }
 
-/** New words, each with the picture that turns into its (first) character. */
-export function pictureCard(words: readonly string[]): string {
+/** New words, each with the picture that turns into its (first) character. by: another character to show for a word. */
+export function pictureCard(words: readonly string[], by: Record<string, string> = {}): string {
   const one = (w: string): string => {
-    const e = book.get(w), ch = PICTURES[w] ? w : [...w][0], p = PICTURES[ch], hv = hanVietOf(w);
+    const e = book.get(w), ch = by[w] ?? (PICTURES[w] ? w : [...w][0]), p = PICTURES[ch], hv = hanVietOf(w);
     return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:${ch.length > 2 ? 28 : 42}px">${[...ch].map(svg).join('')}</b>` : svg(ch)}</div><span class="p">${e.pinyin}</span><span class="m">${words.length > 3 ? few(T(e.meaning)) : T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${rich(p.text)}</span></div>`;
   };
   return `<h2>${T(V('Bạn có thấy hình trong chữ không?', 'Can you see the picture inside?'))}</h2><div class="grid pics">${words.map(one).join('')}</div>`;
