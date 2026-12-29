@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chinese word list",
+  "description": "Format of every assets/data/chinese/*.json file: a list of words.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "hanzi", "pinyin", "meaning", "hsk_level", "example"],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^hsk[1-9]_[0-9]{4}$",
+        "description": "hsk<level>_<4 digits>. Unique across all files. Never reuse or renumber: saved player progress points at it."
+      },
+      "hanzi": { "$ref": "#/$defs/text", "description": "Simplified characters." },
+      "pinyin": { "$ref": "#/$defs/text", "description": "Tone marks (nǐ hǎo), not tone numbers. Neutral tone has no mark." },
+      "meaning": { "$ref": "#/$defs/meaning" },
+      "hsk_level": { "type": "integer", "minimum": 1, "maximum": 9 },
+      "example": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["hanzi", "pinyin", "meaning"],
+        "properties": {
+          "hanzi": { "$ref": "#/$defs/text", "description": "One short sentence that contains the word." },
+          "pinyin": { "$ref": "#/$defs/text" },
+          "meaning": { "$ref": "#/$defs/meaning" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "pattern": "^\\S(.*\\S)?$" },
+    "meaning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vi", "en"],
+      "properties": {
+        "vi": { "$ref": "#/$defs/text", "description": "Vietnamese" },
+        "en": { "$ref": "#/$defs/text", "description": "English" }
+      }
+    }
+  }
+}

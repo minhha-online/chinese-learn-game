@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hsk1_0001",
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo",
+    "meaning": { "vi": "xin chào", "en": "hello" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你好，我是学生。",
+      "pinyin": "Nǐ hǎo, wǒ shì xuésheng.",
+      "meaning": { "vi": "Xin chào, tôi là học sinh.", "en": "Hello, I am a student." }
+    }
+  },
+  {
+    "id": "hsk1_0002",
+    "hanzi": "女儿",
+    "pinyin": "nǚ'ér",
+    "meaning": { "vi": "con gái", "en": "daughter" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "她的女儿很高兴。",
+      "pinyin": "Tā de nǚ'ér hěn gāoxìng.",
+      "meaning": { "vi": "Con gái của cô ấy rất vui.", "en": "Her daughter is very happy." }
+    }
+  }
+]

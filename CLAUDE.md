@@ -3,6 +3,12 @@
 Indie game development managed through 49 coordinated Claude Code subagents.
 Each agent owns a specific domain, enforcing separation of concerns and quality.
 
+## Working With Other AIs
+
+@AGENTS.md
+
+You are Claude in that table. `assets/data/chinese/` belongs to Antigravity: read it, never edit it.
+
 ## Technology Stack
 
 - **Engine**: [CHOOSE: Web / Godot 4 / Unity / Unreal Engine 5]

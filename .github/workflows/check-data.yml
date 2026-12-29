@@ -1,0 +1,36 @@
+name: Check data
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: ${{ github.head_ref || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/data/requirements.txt
+      - name: Test the checker
+        run: python tools/data/test_check_data.py
+      - name: Check the word lists
+        run: python tools/data/check_data.py
+      - name: data/ branches change only the data folder
+        if: always()
+        run: |
+          case "$BRANCH" in data/*) ;; *) exit 0 ;; esac
+          outside=$(git diff --name-only origin/main...HEAD | grep -v '^assets/data/chinese/' || true)
+          if [ -n "$outside" ]; then
+            echo "A data/ branch may only change assets/data/chinese/. Also changed:"
+            echo "$outside"
+            exit 1
+          fi
