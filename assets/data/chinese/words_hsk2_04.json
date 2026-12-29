@@ -3,576 +3,864 @@
     "id": "hsk2_0151",
     "hanzi": "位",
     "pinyin": "wèi",
-    "meaning": { "vi": "vị; người (lượng từ lịch sự)", "en": "polite measure word for people" },
+    "meaning": {
+      "vi": "vị; người (lượng từ lịch sự)",
+      "en": "polite measure word for people"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "那位老师很好。",
       "pinyin": "Nà wèi lǎoshī hěn hǎo.",
-      "meaning": { "vi": "Vị giáo viên đó rất tốt.", "en": "That teacher is very nice." }
+      "meaning": {
+        "vi": "Vị giáo viên đó rất tốt.",
+        "en": "That teacher is very nice."
+      }
     }
   },
   {
     "id": "hsk2_0152",
     "hanzi": "为什么",
     "pinyin": "wèi shénme",
-    "meaning": { "vi": "tại sao; vì sao", "en": "why" },
+    "meaning": {
+      "vi": "tại sao; vì sao",
+      "en": "why"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "你为什么不来？",
       "pinyin": "Nǐ wèi shénme bù lái?",
-      "meaning": { "vi": "Tại sao bạn không đến?", "en": "Why aren't you coming?" }
+      "meaning": {
+        "vi": "Tại sao bạn không đến?",
+        "en": "Why aren't you coming?"
+      }
     }
   },
   {
     "id": "hsk2_0153",
     "hanzi": "洗",
     "pinyin": "xǐ",
-    "meaning": { "vi": "rửa; giặt", "en": "to wash" },
+    "meaning": {
+      "vi": "rửa; giặt",
+      "en": "to wash"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我回家以后洗衣服。",
       "pinyin": "Wǒ huí jiā yǐhòu xǐ yīfu.",
-      "meaning": { "vi": "Sau khi về nhà tôi giặt quần áo.", "en": "I wash clothes after getting home." }
+      "meaning": {
+        "vi": "Sau khi về nhà tôi giặt quần áo.",
+        "en": "I wash clothes after getting home."
+      }
     }
   },
   {
     "id": "hsk2_0154",
     "hanzi": "下来",
     "pinyin": "xiàlái",
-    "meaning": { "vi": "đi xuống (về phía người nói)", "en": "to come down" },
+    "meaning": {
+      "vi": "đi xuống (về phía người nói)",
+      "en": "to come down"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "请从楼上下来。",
       "pinyin": "Qǐng cóng lóushàng xiàlái.",
-      "meaning": { "vi": "Mời từ trên lầu đi xuống.", "en": "Please come down from upstairs." }
+      "meaning": {
+        "vi": "Mời từ trên lầu đi xuống.",
+        "en": "Please come down from upstairs."
+      }
     }
   },
   {
     "id": "hsk2_0155",
     "hanzi": "下面",
     "pinyin": "xiàmiàn",
-    "meaning": { "vi": "phía dưới; bên dưới", "en": "below; under" },
+    "meaning": {
+      "vi": "phía dưới; bên dưới",
+      "en": "below; under"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "猫在桌子下面。",
       "pinyin": "Māo zài zhuōzi xiàmiàn.",
-      "meaning": { "vi": "Con mèo ở phía dưới bàn.", "en": "The cat is under the table." }
+      "meaning": {
+        "vi": "Con mèo ở phía dưới bàn.",
+        "en": "The cat is under the table."
+      }
     }
   },
   {
     "id": "hsk2_0156",
     "hanzi": "笑",
     "pinyin": "xiào",
-    "meaning": { "vi": "cười", "en": "to laugh; to smile" },
+    "meaning": {
+      "vi": "cười",
+      "en": "to laugh; to smile"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "听到这个消息，他笑了。",
       "pinyin": "Tīngdào zhège xiāoxi, tā xiào le.",
-      "meaning": { "vi": "Nghe thấy tin này, anh ấy cười.", "en": "Hearing this news, he smiled." }
+      "meaning": {
+        "vi": "Nghe thấy tin này, anh ấy cười.",
+        "en": "Hearing this news, he smiled."
+      }
     }
   },
   {
     "id": "hsk2_0157",
     "hanzi": "小孩儿",
     "pinyin": "xiǎoháir",
-    "meaning": { "vi": "trẻ con; đứa trẻ", "en": "child; kid" },
+    "meaning": {
+      "vi": "trẻ con; đứa trẻ",
+      "en": "child; kid"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "小孩儿在公园玩。",
       "pinyin": "Xiǎoháir zài gōngyuán wán.",
-      "meaning": { "vi": "Trẻ con đang chơi trong công viên.", "en": "The children are playing in the park." }
+      "meaning": {
+        "vi": "Trẻ con đang chơi trong công viên.",
+        "en": "The children are playing in the park."
+      }
     }
   },
   {
     "id": "hsk2_0158",
     "hanzi": "小时候",
     "pinyin": "xiǎoshíhou",
-    "meaning": { "vi": "hồi nhỏ; lúc nhỏ", "en": "childhood; when young" },
+    "meaning": {
+      "vi": "hồi nhỏ; lúc nhỏ",
+      "en": "childhood; when young"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我小时候住在这里。",
       "pinyin": "Wǒ xiǎoshíhou zhù zài zhèlǐ.",
-      "meaning": { "vi": "Hồi nhỏ tôi sống ở đây.", "en": "When I was young, I lived here." }
+      "meaning": {
+        "vi": "Hồi nhỏ tôi sống ở đây.",
+        "en": "When I was young, I lived here."
+      }
     }
   },
   {
     "id": "hsk2_0159",
     "hanzi": "下去",
     "pinyin": "xiàqù",
-    "meaning": { "vi": "đi xuống (ra xa người nói)", "en": "to go down" },
+    "meaning": {
+      "vi": "đi xuống (ra xa người nói)",
+      "en": "to go down"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "他拿着包走下去。",
       "pinyin": "Tā názhe bāo zǒu xiàqù.",
-      "meaning": { "vi": "Anh ấy cầm túi đi xuống.", "en": "He carried his bag and walked down." }
+      "meaning": {
+        "vi": "Anh ấy cầm túi đi xuống.",
+        "en": "He carried his bag and walked down."
+      }
     }
   },
   {
     "id": "hsk2_0160",
     "hanzi": "姓",
     "pinyin": "xìng",
-    "meaning": { "vi": "họ; mang họ", "en": "surname; to be surnamed" },
+    "meaning": {
+      "vi": "họ; mang họ",
+      "en": "surname; to be surnamed"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "你姓什么？",
       "pinyin": "Nǐ xìng shénme?",
-      "meaning": { "vi": "Bạn họ gì?", "en": "What is your surname?" }
+      "meaning": {
+        "vi": "Bạn họ gì?",
+        "en": "What is your surname?"
+      }
     }
   },
   {
     "id": "hsk2_0161",
     "hanzi": "姓名",
     "pinyin": "xìngmíng",
-    "meaning": { "vi": "họ và tên", "en": "full name" },
+    "meaning": {
+      "vi": "họ và tên",
+      "en": "full name"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "请写下你的姓名。",
       "pinyin": "Qǐng xiěxià nǐ de xìngmíng.",
-      "meaning": { "vi": "Hãy viết họ tên của bạn xuống.", "en": "Please write down your full name." }
+      "meaning": {
+        "vi": "Hãy viết họ tên của bạn xuống.",
+        "en": "Please write down your full name."
+      }
     }
   },
   {
     "id": "hsk2_0162",
     "hanzi": "洗手间",
     "pinyin": "xǐshǒujiān",
-    "meaning": { "vi": "nhà vệ sinh", "en": "restroom; bathroom" },
+    "meaning": {
+      "vi": "nhà vệ sinh",
+      "en": "restroom; bathroom"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "洗手间在那边。",
       "pinyin": "Xǐshǒujiān zài nàbiān.",
-      "meaning": { "vi": "Nhà vệ sinh ở bên kia.", "en": "The restroom is over there." }
+      "meaning": {
+        "vi": "Nhà vệ sinh ở bên kia.",
+        "en": "The restroom is over there."
+      }
     }
   },
   {
     "id": "hsk2_0163",
     "hanzi": "希望",
     "pinyin": "xīwàng",
-    "meaning": { "vi": "hy vọng; mong muốn", "en": "to hope; hope" },
+    "meaning": {
+      "vi": "hy vọng; mong muốn",
+      "en": "to hope; hope"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我希望你能来。",
       "pinyin": "Wǒ xīwàng nǐ néng lái.",
-      "meaning": { "vi": "Tôi hy vọng bạn có thể đến.", "en": "I hope you can come." }
+      "meaning": {
+        "vi": "Tôi hy vọng bạn có thể đến.",
+        "en": "I hope you can come."
+      }
     }
   },
   {
     "id": "hsk2_0164",
     "hanzi": "眼睛",
     "pinyin": "yǎnjing",
-    "meaning": { "vi": "mắt", "en": "eye" },
+    "meaning": {
+      "vi": "mắt",
+      "en": "eye"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "她的眼睛很大。",
       "pinyin": "Tā de yǎnjing hěn dà.",
-      "meaning": { "vi": "Đôi mắt của cô ấy rất to.", "en": "Her eyes are very big." }
+      "meaning": {
+        "vi": "Đôi mắt của cô ấy rất to.",
+        "en": "Her eyes are very big."
+      }
     }
   },
   {
     "id": "hsk2_0165",
     "hanzi": "颜色",
     "pinyin": "yánsè",
-    "meaning": { "vi": "màu sắc", "en": "color" },
+    "meaning": {
+      "vi": "màu sắc",
+      "en": "color"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我喜欢这个颜色。",
       "pinyin": "Wǒ xǐhuan zhège yánsè.",
-      "meaning": { "vi": "Tôi thích màu này.", "en": "I like this color." }
+      "meaning": {
+        "vi": "Tôi thích màu này.",
+        "en": "I like this color."
+      }
     }
   },
   {
     "id": "hsk2_0166",
     "hanzi": "药",
     "pinyin": "yào",
-    "meaning": { "vi": "thuốc", "en": "medicine" },
+    "meaning": {
+      "vi": "thuốc",
+      "en": "medicine"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "医生给我开了药。",
       "pinyin": "Yīshēng gěi wǒ kāi le yào.",
-      "meaning": { "vi": "Bác sĩ kê thuốc cho tôi.", "en": "The doctor prescribed me medicine." }
+      "meaning": {
+        "vi": "Bác sĩ kê thuốc cho tôi.",
+        "en": "The doctor prescribed me medicine."
+      }
     }
   },
   {
     "id": "hsk2_0167",
     "hanzi": "药店",
     "pinyin": "yàodiàn",
-    "meaning": { "vi": "hiệu thuốc; nhà thuốc", "en": "pharmacy" },
+    "meaning": {
+      "vi": "hiệu thuốc; nhà thuốc",
+      "en": "pharmacy"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我去药店买药。",
       "pinyin": "Wǒ qù yàodiàn mǎi yào.",
-      "meaning": { "vi": "Tôi đi hiệu thuốc mua thuốc.", "en": "I'm going to the pharmacy to buy medicine." }
+      "meaning": {
+        "vi": "Tôi đi hiệu thuốc mua thuốc.",
+        "en": "I'm going to the pharmacy to buy medicine."
+      }
     }
   },
   {
     "id": "hsk2_0168",
     "hanzi": "爷爷",
     "pinyin": "yéye",
-    "meaning": { "vi": "ông nội", "en": "paternal grandfather" },
+    "meaning": {
+      "vi": "ông nội",
+      "en": "paternal grandfather"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我爷爷今年七十岁。",
       "pinyin": "Wǒ yéye jīnnián qīshí suì.",
-      "meaning": { "vi": "Ông nội tôi năm nay bảy mươi tuổi.", "en": "My grandfather is seventy years old this year." }
+      "meaning": {
+        "vi": "Ông nội tôi năm nay bảy mươi tuổi.",
+        "en": "My grandfather is seventy years old this year."
+      }
     }
   },
   {
     "id": "hsk2_0169",
     "hanzi": "一会儿",
     "pinyin": "yíhuìr",
-    "meaning": { "vi": "một lát; một lúc", "en": "a moment; a little while" },
+    "meaning": {
+      "vi": "một lát; một lúc",
+      "en": "a moment; a little while"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "请等我一会儿。",
       "pinyin": "Qǐng děng wǒ yíhuìr.",
-      "meaning": { "vi": "Làm ơn đợi tôi một lát.", "en": "Please wait for me a little while." }
+      "meaning": {
+        "vi": "Làm ơn đợi tôi một lát.",
+        "en": "Please wait for me a little while."
+      }
     }
   },
   {
     "id": "hsk2_0170",
     "hanzi": "已经",
     "pinyin": "yǐjīng",
-    "meaning": { "vi": "đã", "en": "already" },
+    "meaning": {
+      "vi": "đã",
+      "en": "already"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我已经吃过饭了。",
       "pinyin": "Wǒ yǐjīng chī guo fàn le.",
-      "meaning": { "vi": "Tôi đã ăn cơm rồi.", "en": "I have already eaten." }
+      "meaning": {
+        "vi": "Tôi đã ăn cơm rồi.",
+        "en": "I have already eaten."
+      }
     }
   },
   {
     "id": "hsk2_0171",
     "hanzi": "阴",
     "pinyin": "yīn",
-    "meaning": { "vi": "âm u; nhiều mây", "en": "cloudy; overcast" },
+    "meaning": {
+      "vi": "âm u; nhiều mây",
+      "en": "cloudy; overcast"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "今天是阴天。",
       "pinyin": "Jīntiān shì yīntiān.",
-      "meaning": { "vi": "Hôm nay trời âm u.", "en": "Today is a cloudy day." }
+      "meaning": {
+        "vi": "Hôm nay trời âm u.",
+        "en": "Today is a cloudy day."
+      }
     }
   },
   {
     "id": "hsk2_0172",
     "hanzi": "因为",
     "pinyin": "yīnwèi",
-    "meaning": { "vi": "bởi vì; vì", "en": "because" },
+    "meaning": {
+      "vi": "bởi vì; vì",
+      "en": "because"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "因为下雨，我没去。",
       "pinyin": "Yīnwèi xiàyǔ, wǒ méi qù.",
-      "meaning": { "vi": "Vì trời mưa nên tôi không đi.", "en": "Because it rained, I didn't go." }
+      "meaning": {
+        "vi": "Vì trời mưa nên tôi không đi.",
+        "en": "Because it rained, I didn't go."
+      }
     }
   },
   {
     "id": "hsk2_0173",
     "hanzi": "一起",
     "pinyin": "yìqǐ",
-    "meaning": { "vi": "cùng nhau", "en": "together" },
+    "meaning": {
+      "vi": "cùng nhau",
+      "en": "together"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我们一起学习汉语。",
       "pinyin": "Wǒmen yìqǐ xuéxí Hànyǔ.",
-      "meaning": { "vi": "Chúng ta cùng học tiếng Trung.", "en": "Let's study Chinese together." }
+      "meaning": {
+        "vi": "Chúng ta cùng học tiếng Trung.",
+        "en": "Let's study Chinese together."
+      }
     }
   },
   {
     "id": "hsk2_0174",
     "hanzi": "意思",
     "pinyin": "yìsi",
-    "meaning": { "vi": "ý nghĩa; ý", "en": "meaning; idea" },
+    "meaning": {
+      "vi": "ý nghĩa; ý",
+      "en": "meaning; idea"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "这个词是什么意思？",
       "pinyin": "Zhège cí shì shénme yìsi?",
-      "meaning": { "vi": "Từ này có nghĩa là gì?", "en": "What does this word mean?" }
+      "meaning": {
+        "vi": "Từ này có nghĩa là gì?",
+        "en": "What does this word mean?"
+      }
     }
   },
   {
     "id": "hsk2_0175",
     "hanzi": "游",
     "pinyin": "yóu",
-    "meaning": { "vi": "bơi; dạo chơi", "en": "to swim; to tour" },
+    "meaning": {
+      "vi": "bơi; dạo chơi",
+      "en": "to swim; to tour"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "孩子们在河里游。",
       "pinyin": "Háizimen zài hé lǐ yóu.",
-      "meaning": { "vi": "Bọn trẻ đang bơi dưới sông.", "en": "The children are swimming in the river." }
+      "meaning": {
+        "vi": "Bọn trẻ đang bơi dưới sông.",
+        "en": "The children are swimming in the river."
+      }
     }
   },
   {
     "id": "hsk2_0176",
     "hanzi": "右",
     "pinyin": "yòu",
-    "meaning": { "vi": "phải; bên phải", "en": "right" },
+    "meaning": {
+      "vi": "phải; bên phải",
+      "en": "right"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "银行在右边。",
       "pinyin": "Yínháng zài yòubian.",
-      "meaning": { "vi": "Ngân hàng ở bên phải.", "en": "The bank is on the right." }
+      "meaning": {
+        "vi": "Ngân hàng ở bên phải.",
+        "en": "The bank is on the right."
+      }
     }
   },
   {
     "id": "hsk2_0177",
     "hanzi": "有意思",
     "pinyin": "yǒuyìsi",
-    "meaning": { "vi": "thú vị; hay", "en": "interesting" },
+    "meaning": {
+      "vi": "thú vị; hay",
+      "en": "interesting"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "这本书很有意思。",
       "pinyin": "Zhè běn shū hěn yǒuyìsi.",
-      "meaning": { "vi": "Quyển sách này rất thú vị.", "en": "This book is very interesting." }
+      "meaning": {
+        "vi": "Quyển sách này rất thú vị.",
+        "en": "This book is very interesting."
+      }
     }
   },
   {
     "id": "hsk2_0178",
     "hanzi": "右边",
     "pinyin": "yòubian",
-    "meaning": { "vi": "bên phải", "en": "right side" },
+    "meaning": {
+      "vi": "bên phải",
+      "en": "right side"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "右边有一家咖啡店。",
       "pinyin": "Yòubian yǒu yì jiā kāfēidiàn.",
-      "meaning": { "vi": "Bên phải có một quán cà phê.", "en": "There is a cafe on the right." }
+      "meaning": {
+        "vi": "Bên phải có một quán cà phê.",
+        "en": "There is a cafe on the right."
+      }
     }
   },
   {
     "id": "hsk2_0179",
     "hanzi": "有时候",
     "pinyin": "yǒushíhou",
-    "meaning": { "vi": "đôi khi; thỉnh thoảng", "en": "sometimes" },
+    "meaning": {
+      "vi": "đôi khi; thỉnh thoảng",
+      "en": "sometimes"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我有时候在家工作。",
       "pinyin": "Wǒ yǒushíhou zài jiā gōngzuò.",
-      "meaning": { "vi": "Đôi khi tôi làm việc ở nhà.", "en": "I sometimes work from home." }
+      "meaning": {
+        "vi": "Đôi khi tôi làm việc ở nhà.",
+        "en": "I sometimes work from home."
+      }
     }
   },
   {
     "id": "hsk2_0180",
     "hanzi": "游泳",
     "pinyin": "yóuyǒng",
-    "meaning": { "vi": "bơi lội", "en": "to swim" },
+    "meaning": {
+      "vi": "bơi lội",
+      "en": "to swim"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "夏天我喜欢游泳。",
       "pinyin": "Xiàtiān wǒ xǐhuan yóuyǒng.",
-      "meaning": { "vi": "Mùa hè tôi thích bơi lội.", "en": "I like swimming in the summer." }
+      "meaning": {
+        "vi": "Mùa hè tôi thích bơi lội.",
+        "en": "I like swimming in the summer."
+      }
     }
   },
   {
     "id": "hsk2_0181",
     "hanzi": "鱼",
     "pinyin": "yú",
-    "meaning": { "vi": "cá", "en": "fish" },
+    "meaning": {
+      "vi": "cá",
+      "en": "fish"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我喜欢吃鱼。",
       "pinyin": "Wǒ xǐhuan chī yú.",
-      "meaning": { "vi": "Tôi thích ăn cá.", "en": "I like eating fish." }
+      "meaning": {
+        "vi": "Tôi thích ăn cá.",
+        "en": "I like eating fish."
+      }
     }
   },
   {
     "id": "hsk2_0182",
     "hanzi": "远",
     "pinyin": "yuǎn",
-    "meaning": { "vi": "xa", "en": "far" },
+    "meaning": {
+      "vi": "xa",
+      "en": "far"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "学校离我家很远。",
       "pinyin": "Xuéxiào lí wǒ jiā hěn yuǎn.",
-      "meaning": { "vi": "Trường cách nhà tôi rất xa.", "en": "The school is very far from my home." }
+      "meaning": {
+        "vi": "Trường cách nhà tôi rất xa.",
+        "en": "The school is very far from my home."
+      }
     }
   },
   {
     "id": "hsk2_0183",
     "hanzi": "运动",
     "pinyin": "yùndòng",
-    "meaning": { "vi": "vận động; thể thao", "en": "exercise; sport; to exercise" },
+    "meaning": {
+      "vi": "vận động; thể thao",
+      "en": "exercise; sport; to exercise"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我每天做运动。",
       "pinyin": "Wǒ měitiān zuò yùndòng.",
-      "meaning": { "vi": "Mỗi ngày tôi tập thể dục.", "en": "I exercise every day." }
+      "meaning": {
+        "vi": "Mỗi ngày tôi tập thể dục.",
+        "en": "I exercise every day."
+      }
     }
   },
   {
     "id": "hsk2_0184",
     "hanzi": "站",
     "pinyin": "zhàn",
-    "meaning": { "vi": "trạm; ga; đứng", "en": "station; stop; to stand" },
+    "meaning": {
+      "vi": "trạm; ga; đứng",
+      "en": "station; stop; to stand"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "下一站是北京站。",
       "pinyin": "Xià yí zhàn shì Běijīng zhàn.",
-      "meaning": { "vi": "Trạm tiếp theo là ga Bắc Kinh.", "en": "The next stop is Beijing Station." }
+      "meaning": {
+        "vi": "Trạm tiếp theo là ga Bắc Kinh.",
+        "en": "The next stop is Beijing Station."
+      }
     }
   },
   {
     "id": "hsk2_0185",
     "hanzi": "丈夫",
     "pinyin": "zhàngfu",
-    "meaning": { "vi": "chồng", "en": "husband" },
+    "meaning": {
+      "vi": "chồng",
+      "en": "husband"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "她的丈夫在北京工作。",
       "pinyin": "Tā de zhàngfu zài Běijīng gōngzuò.",
-      "meaning": { "vi": "Chồng cô ấy làm việc ở Bắc Kinh.", "en": "Her husband works in Beijing." }
+      "meaning": {
+        "vi": "Chồng cô ấy làm việc ở Bắc Kinh.",
+        "en": "Her husband works in Beijing."
+      }
     }
   },
   {
     "id": "hsk2_0186",
     "hanzi": "着",
     "pinyin": "zhe",
-    "meaning": { "vi": "đang (trợ từ trạng thái tiếp diễn)", "en": "continuous/state aspect particle" },
+    "meaning": {
+      "vi": "đang (trợ từ trạng thái tiếp diễn)",
+      "en": "continuous/state aspect particle"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "他穿着一件黑衣服。",
       "pinyin": "Tā chuānzhe yí jiàn hēi yīfu.",
-      "meaning": { "vi": "Anh ấy đang mặc một chiếc áo đen.", "en": "He is wearing black clothes." }
+      "meaning": {
+        "vi": "Anh ấy đang mặc một chiếc áo đen.",
+        "en": "He is wearing black clothes."
+      }
     }
   },
   {
     "id": "hsk2_0187",
     "hanzi": "这么",
     "pinyin": "zhème",
-    "meaning": { "vi": "như thế này; thế này", "en": "so; like this" },
+    "meaning": {
+      "vi": "như thế này; thế này",
+      "en": "so; like this"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "为什么这么贵？",
       "pinyin": "Wèi shénme zhème guì?",
-      "meaning": { "vi": "Sao lại đắt như thế này?", "en": "Why is it so expensive?" }
+      "meaning": {
+        "vi": "Sao lại đắt như thế này?",
+        "en": "Why is it so expensive?"
+      }
     }
   },
   {
     "id": "hsk2_0188",
     "hanzi": "正",
     "pinyin": "zhèng",
-    "meaning": { "vi": "đang; chính; đúng", "en": "currently; just; upright" },
+    "meaning": {
+      "vi": "đang; chính; đúng",
+      "en": "currently; just; upright"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "他正吃饭呢。",
       "pinyin": "Tā zhèng chīfàn ne.",
-      "meaning": { "vi": "Anh ấy đang ăn cơm đấy.", "en": "He is eating right now." }
+      "meaning": {
+        "vi": "Anh ấy đang ăn cơm đấy.",
+        "en": "He is eating right now."
+      }
     }
   },
   {
     "id": "hsk2_0189",
     "hanzi": "这样",
     "pinyin": "zhèyàng",
-    "meaning": { "vi": "như vậy; thế này", "en": "like this; this way" },
+    "meaning": {
+      "vi": "như vậy; thế này",
+      "en": "like this; this way"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "这样做不对。",
       "pinyin": "Zhèyàng zuò bú duì.",
-      "meaning": { "vi": "Làm như vậy là không đúng.", "en": "Doing it like this is not right." }
+      "meaning": {
+        "vi": "Làm như vậy là không đúng.",
+        "en": "Doing it like this is not right."
+      }
     }
   },
   {
     "id": "hsk2_0190",
     "hanzi": "周",
     "pinyin": "zhōu",
-    "meaning": { "vi": "tuần", "en": "week" },
+    "meaning": {
+      "vi": "tuần",
+      "en": "week"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "下周我很忙。",
       "pinyin": "Xià zhōu wǒ hěn máng.",
-      "meaning": { "vi": "Tuần sau tôi rất bận.", "en": "I am very busy next week." }
+      "meaning": {
+        "vi": "Tuần sau tôi rất bận.",
+        "en": "I am very busy next week."
+      }
     }
   },
   {
     "id": "hsk2_0191",
     "hanzi": "准备",
     "pinyin": "zhǔnbèi",
-    "meaning": { "vi": "chuẩn bị", "en": "to prepare; to plan to" },
+    "meaning": {
+      "vi": "chuẩn bị",
+      "en": "to prepare; to plan to"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我在准备考试。",
       "pinyin": "Wǒ zài zhǔnbèi kǎoshì.",
-      "meaning": { "vi": "Tôi đang chuẩn bị cho kỳ thi.", "en": "I am preparing for the exam." }
+      "meaning": {
+        "vi": "Tôi đang chuẩn bị cho kỳ thi.",
+        "en": "I am preparing for the exam."
+      }
     }
   },
   {
     "id": "hsk2_0192",
     "hanzi": "自己",
     "pinyin": "zìjǐ",
-    "meaning": { "vi": "bản thân; tự mình", "en": "oneself; self" },
+    "meaning": {
+      "vi": "bản thân; tự mình",
+      "en": "oneself; self"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "我自己来做。",
       "pinyin": "Wǒ zìjǐ lái zuò.",
-      "meaning": { "vi": "Tôi tự mình làm.", "en": "I will do it myself." }
+      "meaning": {
+        "vi": "Tôi tự mình làm.",
+        "en": "I will do it myself."
+      }
     }
   },
   {
     "id": "hsk2_0193",
     "hanzi": "走",
     "pinyin": "zǒu",
-    "meaning": { "vi": "đi; rời đi", "en": "to walk; to leave" },
+    "meaning": {
+      "vi": "đi; rời đi",
+      "en": "to walk; to leave"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "他走了。",
       "pinyin": "Tā zǒu le.",
-      "meaning": { "vi": "Anh ấy đi rồi.", "en": "He has left." }
+      "meaning": {
+        "vi": "Anh ấy đi rồi.",
+        "en": "He has left."
+      }
     }
   },
   {
     "id": "hsk2_0194",
     "hanzi": "走路",
     "pinyin": "zǒulù",
-    "meaning": { "vi": "đi bộ", "en": "to walk" },
+    "meaning": {
+      "vi": "đi bộ",
+      "en": "to walk"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "他每天走路上班。",
       "pinyin": "Tā měitiān zǒulù shàngbān.",
-      "meaning": { "vi": "Anh ấy đi bộ đi làm mỗi ngày.", "en": "He walks to work every day." }
+      "meaning": {
+        "vi": "Anh ấy đi bộ đi làm mỗi ngày.",
+        "en": "He walks to work every day."
+      }
     }
   },
   {
     "id": "hsk2_0195",
     "hanzi": "最",
     "pinyin": "zuì",
-    "meaning": { "vi": "nhất", "en": "most" },
+    "meaning": {
+      "vi": "nhất",
+      "en": "most"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "这是我最喜欢的书。",
       "pinyin": "Zhè shì wǒ zuì xǐhuan de shū.",
-      "meaning": { "vi": "Đây là quyển sách tôi thích nhất.", "en": "This is my favorite book." }
+      "meaning": {
+        "vi": "Đây là quyển sách tôi thích nhất.",
+        "en": "This is my favorite book."
+      }
     }
   },
   {
     "id": "hsk2_0196",
     "hanzi": "左",
     "pinyin": "zuǒ",
-    "meaning": { "vi": "trái; bên trái", "en": "left" },
+    "meaning": {
+      "vi": "trái; bên trái",
+      "en": "left"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "商店在左边。",
       "pinyin": "Shāngdiàn zài zuǒbian.",
-      "meaning": { "vi": "Cửa hàng ở bên trái.", "en": "The store is on the left." }
+      "meaning": {
+        "vi": "Cửa hàng ở bên trái.",
+        "en": "The store is on the left."
+      }
     }
   },
   {
     "id": "hsk2_0197",
     "hanzi": "左边",
     "pinyin": "zuǒbian",
-    "meaning": { "vi": "bên trái", "en": "left side" },
+    "meaning": {
+      "vi": "bên trái",
+      "en": "left side"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "左边是学校。",
       "pinyin": "Zuǒbian shì xuéxiào.",
-      "meaning": { "vi": "Bên trái là trường học.", "en": "The school is on the left." }
+      "meaning": {
+        "vi": "Bên trái là trường học.",
+        "en": "The school is on the left."
+      }
     }
   },
   {
     "id": "hsk2_0198",
     "hanzi": "足球",
     "pinyin": "zúqiú",
-    "meaning": { "vi": "bóng đá", "en": "soccer; football" },
+    "meaning": {
+      "vi": "bóng đá",
+      "en": "soccer; football"
+    },
     "hsk_level": 2,
     "example": {
       "hanzi": "他周末常常踢足球。",
       "pinyin": "Tā zhōumò chángcháng tī zúqiú.",
-      "meaning": { "vi": "Cuối tuần anh ấy thường đá bóng.", "en": "He often plays soccer on weekends." }
+      "meaning": {
+        "vi": "Cuối tuần anh ấy thường đá bóng.",
+        "en": "He often plays soccer on weekends."
+      }
     }
   }
 ]
