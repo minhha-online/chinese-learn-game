@@ -27,7 +27,7 @@ export function mend(o: Mending): Step {
     enter: () => { Object.assign(me, { x: 7.4, z: 1.6, r: Math.PI, goal: null }); o.holes.forEach((_, i) => show(i, 0)); },
     say: () => q.done ? o.after : o.say(on()),
     pad: {
-      text: cells.map(c => c.ch).join(''), rounds: o.trace ? ['trace', 'blank'] : [o.fade ? 'fade' : 'blank'], only: o.only, splash: () => ({ x: X(on()), z: Z }),
+      text: cells.map(c => c.ch).join(''), rounds: o.trace ? ['trace', 'blank'] : [o.fade ? 'fade' : 'blank'], get only() { return o.only; }, splash: () => ({ x: X(on()), z: Z }),
       onStroke: part => { const k = Math.round(part * cells.length); if (Math.abs(part * cells.length - k) > .1) return; /* only the guide round */ const { i, last } = cells[k - 1], h = o.holes[i]; if (o.hide) o.holes.forEach((_, j) => show(j, k)); else show(i, k); if (last) { say(h.line ?? h.hz); o.onWhole?.(i); } if (k === cells.length) o.done?.(); },
     },
   };

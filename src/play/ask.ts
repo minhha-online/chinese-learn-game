@@ -32,9 +32,9 @@ const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && shor
 const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyin).length === 1 && recorded(w.hanzi);
 
 /** Words of Stage 9 that are met by ear and eye only, so far: nobody showed the player how to write all of them. */
-const UNWRITTEN = ['牛奶', '苹果', '水果', '喜欢'];
+const UNWRITTEN = ['牛奶', '苹果', '水果', '喜欢', '面条儿', '一点儿'];
 /** Pairs where one meaning holds the other, so that a sign with either would be true: an apple is a fruit. */
-const HOLDS = [['苹果', '水果']];
+const HOLDS = [['苹果', '水果'], ['米饭', '饭'], ['菜', '饭'], ['做', '做饭'], ['少', '一点儿'], ['少', '一些'], ['少', '些'], ['一点儿', '一些'], ['一点儿', '些'], ['一些', '些']];
 
 /** The kinds of test this word can be asked in, of those built so far. */
 export function kindsFor(id: string, poolSize: number): KindId[] {

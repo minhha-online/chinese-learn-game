@@ -1,5 +1,23 @@
 # Stage 9, The Festival of Returning Lanterns: plan and notes
 
+## The road to all 300 words (approved by the user on 2026-12-29)
+
+A stage teaches at least 5 and at most 20 new words, and there are as few stages as that allows without being too few. After the picnic's 4 words, 161 were left.
+Ten stages, 9 to 18, teach these 165. A stage has two or three chapters, best played on different days: the game's own limit is 12 or 13 new words in one sitting.
+
+| Stage | Theme | New words | Which |
+|---|---|---|---|
+| 9 | The feast (chapter 1 is the picnic) | 19 | 牛奶 苹果 水果 喜欢 · 饭 米饭 面包 面条儿 饺子 菜 做 做饭 · 多 少 一点儿 一些 些 坐 都 |
+| 10 | The child with no name | 18 | 叫 名字 朋友 认识 高兴 很 也 的 我们 你们 他们 她们 它们 们 大家 小朋友 孩子 和 |
+| 11 | Lost at the festival | 17 | 这儿 那儿 哪里 这里 那里 这边 那边 边 前 后 外 到 找 请问 对不起 没关系 不客气 |
+| 12 | The costume shop | 18 | 商店 店 超市 衣服 穿 件 新 漂亮 真 元 千 这个 那个 哪 几 这些 那些 哪些 |
+| 13 | The night school | 18 | 学校 学生 老师 同学 上课 下课 课 学习 写 读 读书 本 汉字 汉语 中文 问题 上学 第 |
+| 14 | Who will you become? | 16 | 大学 大学生 中学 中学生 小学 小学生 年 今年 明年 去年 岁 国 中国 工作 公司 会 |
+| 15 | The sick dragon | 15 | 病 生病 看病 医生 医院 休息 觉得 有点儿 一下 能 可以 没事 怎么 怎么样 呢 |
+| 16 | The broken clock | 15 | 时候 时间 小时 分 分钟 一半 星期 星期日 星期天 白天 号 零 还 再 正在 |
+| 17 | The phone call home | 15 | 儿子 女儿 家人 男朋友 女朋友 先生 女士 您 住 房间 喂 听见 回 出租车 见 |
+| 18 | The lanterns return | 14 | 唱 歌 玩 好玩儿 天气 下雨 非常 只 它 事 有的 有些 给 吧 |
+
 Stage 9 brings back everything of HSK 1 in small adventures, one session at a time. The story, the goal and the ending are the same for everybody.
 What changes with the player is only the support.
 
@@ -55,4 +73,38 @@ By its address only; nothing in the village leads there, and the player's own sa
 - With a person: whether the end moves anybody, how long it takes, and whether the four versions feel different. The sample players only show that the rules work.
 - Whether the words are remembered the next day.
 
-Playtest result and the user's words: to come. Session 02 waits for them.
+The user's words after the first playtest question (2026-12-29): "everything is good". Which words were remembered the next day is not known yet.
+
+## Session 02: The Feast (chapters 2 and 3)
+
+The seat was kept for the player. Now the player feeds the guests, and in the end gives the seat away, with the first sentence of their own: 请坐。
+The child who gets it has no name, which leads to Stage 10.
+
+| Chapter 2, a meal for everybody (8 words) | Skill |
+|---|---|
+| Writes 米, 面, 条, then 饭, 饺, and parts of 菜 and 做; each brings out its dish | taught |
+| One sign hangs over the wrong dish | read |
+| Who is doing 做饭? | read, a first guess |
+| Pigsy cooks exactly what he is told: 做, 吃 or 买, and which dish | read |
+| Three guests order; three things they do not want stand beside it | listen |
+| The steam washed out the menu: 米饭, 饺 | write |
+| Pigsy names dishes with his eyes shut | listen |
+
+| Chapter 3, room for one more (7 words) | Skill |
+|---|---|
+| Writes 多, 少, 点, 些, 坐 and a part of 都 | taught |
+| Too much, too little: one sign is wrong | read |
+| 多做 or 少吃: Pigsy obeys | read |
+| Two guests say how much they want | listen |
+| 这都是…: true only when it is true of every plate | listen |
+| Signs for the table: 多, 少, 些, 坐 | write |
+| The child: 请坐 | read |
+
+- Support works as in chapter 1 (`src/game/skill.ts`), and is fitted anew at the start of each chapter: short or contrasting requests, two wishes at once for a strong player, and part of a character or all of it in writing.
+- 些 and 一些 are not set against each other, nor 一点儿 and 一些, 少 and 一点儿, 饭 and 米饭: a sign with either could be true.
+- 请吃 is good Chinese, so the task says plainly that the child must be asked to sit.
+- 面条儿 and 一点儿 are not asked in writing at the gate: nobody wrote 儿 yet.
+- Open: the Morning Gate keeps 4 places for new words (`gate_new`), and a chapter has up to 8, so a chapter's words need two days to come back.
+
+### Not checked
+- A real phone; the voice by a native speaker; the Vietnamese by the user; how long and how hard a chapter is for a person; whether giving the seat away moves anybody.

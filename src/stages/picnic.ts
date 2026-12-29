@@ -12,30 +12,30 @@ import { CARD_AFTER, WIDE } from '../play/craft';
 import { setHere } from '../play/here';
 import { standAt } from '../play/move';
 import { setTitles } from '../play/panel';
-import { RULES, SKILLS, V, addSteps, deaf, g, helped, me, nextRound, paint, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
-import { SEAT, clearCloth, evening, guests, picnic, spread, type Drink, type Guest, type Thing } from '../world/picnic';
+import { RULES, SKILLS, V, addSteps, deaf, g, hasStep, helped, me, nextRound, paint, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
+import { SEAT, clearCloth, evening, guests, picnic, spread, type Drink, type Food, type Guest, type Thing } from '../world/picnic';
 import { burst, putBoard, setSky, showPlace } from '../world/scene';
 
 /** The words this picnic is about. */
 export const NEW = ['牛奶', '苹果', '水果', '喜欢'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff], WHITE = [0xffffff, 0xfffdf4, 0xdfe8f6];
-const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } }, CLOTH: Focus = { x: 0, y: 1.5, z: -2.6, d: 7.6, yaw: 0, pitch: .2, tall: { y: 1, d: 11 } };
+export const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } }, CLOTH: Focus = { x: 0, y: 1.5, z: -2.6, d: 7.6, yaw: 0, pitch: .2, tall: { y: 1, d: 11 } };
 
 // ---- The meadow now ------------------------------------------------------------------------------------------------
 /** The camera is close to somebody who tastes something. Wukong would stand in front of it, so he steps out of the picture. */
 let close: Focus | null = null;
 let inside = false, waiting: { t: number; f: () => void }[] = [], carded = false, rising = 0, dusk = .4;
-const later = (t: number, f: () => void): void => { waiting.push({ t, f }); };
+export const later = (t: number, f: () => void): void => { waiting.push({ t, f }); };
 function tick(dt: number): void {
   for (const w of waiting.slice()) if ((w.t -= dt) <= 0) { waiting.splice(waiting.indexOf(w), 1); w.f(); paint(); }
   evening.rise += clamp(rising - evening.rise, -dt, dt * .3); evening.day += clamp(dusk - evening.day, -dt * .4, dt * .4);
   if (q.done && q.pad && !carded && q.t >= CARD_AFTER) { carded = true; paint(); }
 }
 function draw(t: number): void { if (inside) { setSky(evening.day); picnic().draw(t); } }
-const place = (x: number, z: number): void => { Object.assign(me, { x, z, r: Math.PI, goal: null }); };
-const put = (k: keyof typeof guests, x: number, z: number, more: Partial<Guest> = {}): void => { guests[k] = { x, z, ...more }; };
+export const place = (x: number, z: number): void => { Object.assign(me, { x, z, r: Math.PI, goal: null }); };
+export const put = (k: keyof typeof guests, x: number, z: number, more: Partial<Guest> = {}): void => { guests[k] = { x, z, ...more }; };
 const HOST = { x: -2.1, z: -3.1, r: .2 }, GIRL = { x: 2.1, z: -3, r: -.2 };
-const host = (more: Partial<Guest> = {}): void => put('villager', HOST.x, HOST.z, { r: HOST.r, ...more });
+export const host = (more: Partial<Guest> = {}): void => put('villager', HOST.x, HOST.z, { r: HOST.r, ...more });
 const girl = (more: Partial<Guest> = {}): void => put('mei', GIRL.x, GIRL.z, { r: GIRL.r, ...more });
 /** In the gap between two things of a row, in front of the boards. n: how many things. */
 const between = (n: number): Partial<Guest> => ({ x: n > 3 ? 0 : -1.55, z: -.35, r: 0 });
@@ -45,29 +45,30 @@ const cowGuest = (): void => { spread.set('cow', { ...COW, crown: true }); };
 
 // ---- The player ----------------------------------------------------------------------------------------------------
 /** What the visit began with, so that a reload in the middle finds the same picnic. */
-const fit = (): Fit => { const [listen = '', read = '', write = '', again] = (save.at.picnic_from ?? '').split(','); return fitFor({ listen, read, write }, again === '1', SKILLS); };
-const begin = (): void => { const s = save.skills; save.at.picnic_from = [s.listen, s.read, s.write, save.at.picnic_done ?? '0'].join(); save.at.picnic_ear = ''; };
+export const fit = (): Fit => { const [listen = '', read = '', write = '', again] = (save.at.picnic_from ?? '').split(','); return fitFor({ listen, read, write }, again === '1', SKILLS); };
+export const begin = (): void => { const s = save.skills; save.at.picnic_from = [s.listen, s.read, s.write, save.at.picnic_done ?? '0'].join(); save.at.picnic_ear = ''; };
 const heardSo = (e: Ear): void => { save.at.picnic_ear = e; store(); };
 /** The words come back tomorrow, however today goes. */
-const tomorrow = (...words: string[]): void => { for (const w of words) comeBack(save, book.get(w).id, today(), RULES); store(); };
+export const tomorrow = (...words: string[]): void => { for (const w of words) comeBack(save, book.get(w).id, today(), RULES); store(); };
 /** The player chose to go on without sound: what was meant for the ear is there to read, and says nothing about listening. */
 let silent = false;
 
 // ---- Asking by ear ---------------------------------------------------------------------------------------------------
-type Item = Drink | 'apples' | 'buns';
-const NAME: Record<Item, Both> = { tea: V('Mang trà', 'Bring tea'), milk: V('Mang sữa', 'Bring milk'), water: V('Mang nước', 'Bring water'), apples: V('Mang táo', 'Bring apples'), buns: V('Mang bánh bao', 'Bring buns') };
+export type Item = Drink | 'apples' | 'buns' | Food;
+const NAME: Record<Item, Both> = { tea: V('Mang trà', 'Bring tea'), milk: V('Mang sữa', 'Bring milk'), water: V('Mang nước', 'Bring water'), apples: V('Mang táo', 'Bring apples'), buns: V('Mang bánh bao', 'Bring buns'), rice: V('Mang cơm', 'Bring rice'), bread: V('Mang bánh mì', 'Bring bread'), noodles: V('Mang mì', 'Bring noodles'), dumplings: V('Mang sủi cảo', 'Bring dumplings'), dish: V('Mang món rau', 'Bring the greens'),
+  ricelow: V('Mang bát cơm nhỏ', 'Bring the small bowl'), ricehigh: V('Mang bát cơm đầy', 'Bring the full bowl'), two: V('Mang hai cái', 'Bring two'), heap: V('Mang đĩa đầy', 'Bring the full plate'), pot: V('Mang nồi', 'Bring the pot') };
 /** Close to whoever tastes something: what a choice did is the joke, and the reward. */
-const near = (x: number, d = 4.7): Focus => ({ x, y: 1.25, z: -3.1, d, yaw: 0, pitch: .1, tall: { y: .7, d: d + .4 } });
+export const near = (x: number, d = 4.7): Focus => ({ x, y: 1.25, z: -3.1, d, yaw: 0, pitch: .1, tall: { y: .7, d: d + .4 } });
 /** One request. again: the question the player may ask, and the shorter answer to it. does: what a choice sets off. no: what a wrong one gets, and the words it mixes up. */
-interface Wish { line: string; again: [string, string]; needs: Item[]; from: Item[]; words: string[]; no: Partial<Record<Item, { text: Both; words: string[] }>>; does: (i: Item, right: boolean) => void; at: (i: Item) => Focus; next?: Both }
+export interface Wish { line: string; again: [string, string]; needs: Item[]; from: Item[]; words: string[]; no: Partial<Record<Item, { text: Both; words: string[] }>>; does: (i: Item, right: boolean) => void; at: (i: Item) => Focus; next?: Both; /** Who speaks and waits, when it is not the same one in every round. */ stand?: () => void }
 
-function serve(o: { who: Step['who']; name?: Step['name']; words: () => string[]; wishes: () => (() => Wish)[]; say: Both; after: () => Both; next: string; enter: () => void; calm: () => void }): Step {
+export function serve(o: { who: Step['who']; name?: Step['name']; words: () => string[]; wishes: () => (() => Wish)[]; say: Both; after: () => Both; next: string; enter: () => void; calm: () => void }): Step {
   let r = 0, wishes: (() => Wish)[] = [], w: Wish, row: Item[] = [], got: Item[] = [], asked = false, still = false;
-  const X = (i: number): number => (i - (row.length - 1) / 2) * (row.length > 3 ? 2.7 : 3.1), Z = .2, plain = (): string => lineOf(asked ? w.again[1] : w.line);
-  const lay = (): void => { spread.clear(); o.enter(); o.calm(); w = wishes[r](); got = []; asked = false; still = false; close = null; row = shuffle(w.from, rng); show(); place(row.length > 3 ? 0 : 1.55, 4.8); q.look = 0; };
+  const X = (i: number): number => (i - (row.length - 1) / 2) * (row.length > 3 ? 2.7 : 3.1), Z = .2, plain = (): string => lineOf(asked ? w.again[1] : w.line), calm = (): void => { o.calm(); w.stand?.(); };
+  const lay = (): void => { spread.clear(); w = wishes[r](); o.enter(); calm(); got = []; asked = false; still = false; close = null; row = shuffle(w.from, rng); show(); place(row.length > 3 ? 0 : 1.55, 4.8); q.look = 0; };
   /** What nobody brought yet stands in its row; it is out of the way while somebody tastes. */
   const show = (): void => row.forEach((k, i) => { if (!got.includes(k) && !q.gone.includes(k)) spread.set(k, { x: X(i), z: Z }); });
-  const settle = (): void => { if (!q.done && !still) { close = null; o.calm(); show(); } };
+  const settle = (): void => { if (!q.done && !still) { close = null; calm(); show(); } };
   const taste = (k: Item, right: boolean): void => { row.forEach(x => spread.delete(x)); w.does(k, right); close = w.at(k); waiting = waiting.filter(x => x.f !== settle); };
   const target = (k: Item, i: number): Target => {
     const at = { x: X(i), z: Z + .5, reach: 1.25, y: 2.6, id: k, button: NAME[k], words: w.words };
@@ -94,7 +95,7 @@ function serve(o: { who: Step['who']; name?: Step['name']; words: () => string[]
       } }],
   };
 }
-const speech = (first: boolean): Speech => first ? fit().first : fit().later((save.at.picnic_ear ?? '') as Ear);
+export const speech = (first: boolean): Speech => first ? fit().first : fit().later((save.at.picnic_ear ?? '') as Ear);
 
 const forHost = (): Wish => {
   const full = speech(true) !== 'short';
@@ -173,10 +174,10 @@ const smudge = (hz = '牛□'): void => putBoard(0, { hz }, -3.6, -1.6, -2, 9, .
 const mending = (hz = '牛□'): void => putBoard(0, { hz }, -.3, -4, 0, 9, .7);
 const cowScene = (): void => { host({ x: -1.6 }); spread.set('cow', { x: 2.6, z: -2, r: -.5 }); put('pigsy', .7, -1.4, { r: .1, mood: 'cheer' }); smudge(); };
 /** A line somebody says, with a word beside it. */
-function tell(o: { who: Step['who']; name?: Step['name']; line: () => string; next: string; text: () => Both; enter: () => void; watch?: Focus; buttons?: Step['buttons']; card?: Step['card'] }): Step {
+export function tell(o: { who: Step['who']; name?: Step['name']; line: () => string; next: string; text: () => Both; enter: () => void; watch?: Focus; buttons?: Step['buttons']; card?: Step['card'] }): Step {
   return { who: o.who, name: o.name, get line() { return lineOf(o.line()); }, talk: true, read: true, next: o.next, apart: true, watch: () => o.watch ?? TABLE, buttons: o.buttons, enter: () => { place(0, 3.6); q.look = 0; o.enter(); q.note = { text: o.text(), x: me.x, z: me.z, reach: 99 }; later(.5, () => say(lineOf(o.line()))); } };
 }
-const PAD: Focus = { x: 0, y: 1.7, z: -2.2, d: 8.6, side: .2, yaw: 0, pitch: .14, tall: { y: 1.2, d: 11 } };
+export const PAD: Focus = { x: 0, y: 1.7, z: -2.2, d: 8.6, side: .2, yaw: 0, pitch: .14, tall: { y: 1.2, d: 11 } };
 const milking = (): void => { host({ x: -2 }); spread.set('cow', { x: 1.9, z: -2.6, r: -.6 }); place(5.2, 2.4); };
 const milk = (): void => { spread.set('milk', { x: 0, z: -1.2 }); spread.set('cow', { x: 1.9, z: -2.6, r: -.6, crown: true }); burst(0, 1.6, -1.2, 44, WHITE, 6); mending('牛奶'); };
 const MOO = V('牛 con bò + 奶 sữa = 牛奶, sữa bò! Con bò được mời ở lại, đội vòng hoa làm khách.', '牛 cow + 奶 milk = 牛奶! The cow is invited to stay, with a crown of flowers.');
@@ -185,9 +186,9 @@ const MOO = V('牛 con bò + 奶 sữa = 牛奶, sữa bò! Con bò được m�
 const DRINKS = [['water', '水', 'pc_like_water', 'please_water'], ['tea', '茶', 'pc_like_tea', 'please_tea'], ['milk', '牛奶', 'pc_like_milk', 'pc_please_milk']] as const;
 /** What the player said they like. */
 const mine = (): (typeof DRINKS)[number] => DRINKS.find(d => d[1] === save.at.picnic_drink) ?? DRINKS[0];
-const party = (more: Partial<Guest> = {}): void => { host(more); girl({ mood: 'cheer' }); cowGuest(); };
+export const party = (more: Partial<Guest> = {}): void => { host(more); girl({ mood: 'cheer' }); cowGuest(); };
 /** Wukong sits on the seat that was empty. */
-const seated = (): void => { place(SEAT.x, SEAT.z + .1); me.r = 0; };
+export const seated = (): void => { place(SEAT.x, SEAT.z + .1); me.r = 0; };
 const again = (): void => { delete save.at.picnic; store(); start(); };
 
 const STEPS: Record<string, Step> = {
@@ -251,26 +252,27 @@ const STEPS: Record<string, Step> = {
   pc_end: {
     who: 'villager', read: true, apart: true, watch: () => ({ ...CLOTH, y: 2.4, d: 9.4, tall: { y: 2.2, d: 14 } }), card: () => wonCard(NEW, g), enter: () => { party({ mood: 'cheer' }); seated(); rise(1); save.at.picnic_done = '1'; store(); },
     say: () => V(`Chiếc đèn ${mine()[1]} là của bạn. Ông sẽ nhớ bạn thích gì. Mai quay lại nhé!`, `The lantern ${mine()[1]} is yours. They will remember what you like. Come back tomorrow!`),
-    buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: again }],
+    next: 'ft_intro', buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: again }],
   },
 };
 const CART = [['milk', '牛奶'], ['apples', '苹果'], ['tea', '茶'], ['water', '水']] as const;
 /** The lantern goes up over the seat, and evening comes. */
 function rise(from = 0): void { evening.word = mine()[1]; evening.rise = Math.max(from, evening.rise); rising = 1; dusk = -.45; if (from) evening.day = dusk; }
 
-for (const [id, s] of Object.entries(STEPS)) {
+/** Steps that play on this meadow. from: the first one of a chapter, where the support is fitted anew. */
+export function onMeadow(steps: Record<string, Step>, from: string): void { for (const [id, s] of Object.entries(steps)) {
   const { enter } = s;
   s.enter = () => {
     waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = '';
     if (!inside) { inside = true; evening.rise = 0; evening.day = dusk; showPlace(picnic()); standAt(0, 3.6, Math.PI); }
-    if (id === 'pc_intro') begin();
+    if (id === from) begin();
     save.at.picnic = id; store();
     enter?.();
   };
-}
-addSteps(STEPS);
+} addSteps(steps); }
+onMeadow(STEPS, 'pc_intro');
 
-function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(save.at.picnic && save.at.picnic in STEPS ? save.at.picnic : 'pc_intro'); }
+function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(save.at.picnic && hasStep(save.at.picnic) ? save.at.picnic : 'pc_intro'); }
 /** Goes to the picnic, to the step the player left. */
 export function enterPicnic(): void { setTitles({ place: V('Chiếc ghế trống', 'The Empty Seat') }); setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '' }) }); start(); }
 

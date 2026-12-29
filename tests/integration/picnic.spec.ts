@@ -1,32 +1,11 @@
 // Stage 9, The Empty Seat (design/stage-9-plan.md), played from start to end in the single-file build. It opens by its address only.
-import { expect, test, type Page } from '@playwright/test';
-import { readFileSync } from 'node:fs';
-import { KEY, Player, type State } from './player';
+import { expect, test } from '@playwright/test';
+import { WHO, clear, fit, kept, pick, spoken, visit } from './meadow';
+import { KEY, Player } from './player';
 import { putSave, record, saveOf } from './saves';
 
 test.setTimeout(150_000);
 const NEW = { 牛奶: 'hsk1_0151', 苹果: 'hsk1_0159', 水果: 'hsk1_0194', 喜欢: 'hsk1_0241' };
-const WHO = ['picnic', ...Object.keys(JSON.parse(readFileSync('data/stages/picnic_players.json', 'utf8')) as object).map(k => `picnic-${k}`)];
-interface Kept { words: Record<string, Record<string, unknown>>; at: Record<string, string>; skills: Record<'listen' | 'read' | 'write', string>; gates: { asked: number }[]; day: number }
-const kept = (page: Page, who: string): Promise<Kept> => page.evaluate(k => JSON.parse(localStorage.getItem(k)!), `${KEY}-${who}`);
-const fit = (s: State): Record<string, unknown> => (s.place as unknown as { fit: Record<string, unknown> }).fit;
-/** Opens the picnic of one player, at a step when one is given. */
-async function visit(page: Page, who: string, o: { step?: string; at?: Record<string, string>; query?: string } = {}): Promise<Player> {
-  const p = new Player(page);
-  if (o.step) await page.addInitScript(([k, at]) => { const s = JSON.parse(localStorage.getItem(k)!); if (s && !s.at.jumped) { Object.assign(s.at, JSON.parse(at), { jumped: '1' }); localStorage.setItem(k, JSON.stringify(s)); } }, [`${KEY}-${who}`, JSON.stringify({ picnic: o.step, ...o.at })]);
-  await p.open(`scene=play&${o.query ?? 'render=cheap'}#${who}`);
-  if (o.step) { await p.wait(5); await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function'); expect((await p.state()).quest).toBe(o.step); }
-  return p;
-}
-const spoken = (page: Page): Promise<string[]> => page.evaluate(() => (window.game!.events as string[]).filter(e => /^(say|novoice)/.test(e)));
-const pick = async (p: Player, id: string): Promise<void> => p.walkTo((await p.state()).targets.findIndex(t => t.id === id));
-/** Does the card leave the panel and its buttons free, and show all its words? */
-const clear = (page: Page): Promise<boolean> => page.evaluate(() => {
-  const s = document.querySelector('#sheet'), grid = document.querySelector('#sheet .grid'); if (!s || !grid) return true;
-  const b = (e: Element): number => e.getBoundingClientRect().bottom;
-  return b(s) <= document.getElementById('panel')!.getBoundingClientRect().top && b(grid) <= b(s);
-});
-
 for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const who of ['picnic-beginner', 'picnic-strong']) {
   test(`${who} can finish the picnic (${name})`, async ({ page }) => {
     await page.setViewportSize(viewport);

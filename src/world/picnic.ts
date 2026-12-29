@@ -3,16 +3,20 @@
 import * as THREE from 'three';
 import { makeRng } from '../game/math';
 import type { Loose } from '../game/types';
-import { C, G, M, bake, ball, box, bucket, bunStall, canvasTex, cone, geo, hanziGeo, kin, lanternOn, many, mat, pill, ring, teaTable, tube } from './models';
-import { feel, type Mood } from './house';
+import { type Kin, C, G, M, bake, ball, box, bucket, bunStall, canvasTex, cone, geo, hanziGeo, kin, lanternOn, many, mat, pill, ring, teaTable, tube } from './models';
+import { KINS, feel, type Mood } from './house';
 import { addPlace, cast, world } from './scene';
 
 export type Drink = 'tea' | 'milk' | 'water';
-/** drink: what is in the hands. foam: milk above the lip. bite: an apple in the hands. */
-export interface Guest { x: number; z: number; r?: number; mood?: Mood; drink?: Drink; foam?: boolean; bite?: boolean }
+/** drink: what is in the hands. foam: milk above the lip. bite: an apple in the hands. bowl: a bowl of food. */
+export interface Guest { x: number; z: number; r?: number; mood?: Mood; drink?: Drink; foam?: boolean; bite?: boolean; bowl?: boolean }
+type Who = 'villager' | 'pigsy' | Kin;
 /** Who stands where; whoever is not named is not there. Pigsy goes with the friends when he is not named. */
-export const guests: Partial<Record<'villager' | 'mei' | 'pigsy', Guest>> = {};
-export type Thing = Drink | 'apples' | 'buns' | 'cow' | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
+export const guests: Partial<Record<Who, Guest>> = {};
+/** ricelow, two: only a little. ricehigh, heap: far too much. pot: a wok over a fire. */
+export type Food = 'rice' | 'bread' | 'noodles' | 'dumplings' | 'dish' | 'ricelow' | 'ricehigh' | 'two' | 'heap' | 'pot';
+/** A number tells several of one kind apart. */
+export type Thing = Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
 /** What stands where. open: a hamper with its lid up. crown: the cow is a guest now. */
 export const spread = new Map<Thing, { x: number; z: number; y?: number; r?: number; open?: boolean; crown?: boolean; size?: number }>();
 /** The lantern at the end: the word on it, and how far it has risen, 0 to 1. The hour is as in setSky. */
@@ -52,6 +56,19 @@ const MADE: Record<string, () => THREE.Group> = {
   milk() { const g = new THREE.Group(); table(g); M(g, tube(.2, .3, .5, 18), 0xe8eef6, -.12, 1, 0); M(g, tube(.24, .2, .16, 18), 0xe8eef6, -.12, 1.3, 0); M(g, tube(.21, .21, .03, 18), MILK, -.12, 1.38, 0); M(g, ring(.17, .035, 16), C.blue, -.44, 1.08, 0); M(g, tube(.13, .1, .24, 14), 0xe8eef6, .34, .87, .15); M(g, tube(.11, .11, .02, 14), MILK, .34, .99, .15); return g; },
   apples() { const g = new THREE.Group(); table(g); M(g, tube(.5, .36, .26, 20), WICKER, 0, .87, 0); for (const [x, y, z] of [[0, 1.06, 0], [.27, 1.04, .1], [-.27, 1.04, .08], [.08, 1.04, -.28], [-.05, 1.05, .28], [.02, 1.32, .03]]) apple(g, x, y, z); return g; },
 };
+/** Rice in a bowl; h: how high it is heaped. */
+const rice = (h: number, r = .4) => (): THREE.Group => { const g = new THREE.Group(); table(g); M(g, tube(r + .05, r * .55, .3, 22), 0xe8eef6, 0, .9, 0); M(g, ring(r + .05, .025, 24), C.blue, 0, 1.05, 0, Math.PI / 2); M(g, ball(r, 20), 0xffffff, 0, 1.03, 0, 0, 0, 0, [1, h, 1]); for (let i = 0; i < 9; i++) { const a = i * 2.4, k = .25 + (i % 3) * .22; M(g, pill(.022, .05), 0xe9e2cf, Math.sin(a) * r * k, 1.04 + r * h * Math.sqrt(1 - k * k), Math.cos(a) * r * k, 1.3, a, 0); } return g; };
+/** Dumplings on a plate, each at its place. */
+const dumplings = (at: number[][]) => (): THREE.Group => { const g = new THREE.Group(); table(g); M(g, tube(.6, .42, .08, 26), 0xe8eef6, 0, .8, 0); M(g, ring(.6, .025, 26), C.verm, 0, .84, 0, Math.PI / 2);
+  for (const [x, y, z, a = 0] of at) { const d = G(g, x, y, z); d.rotation.y = a; M(d, ball(.17, 14), 0xfff0d2, 0, 0, 0, 0, 0, 0, [1.3, .75, .8]); for (let i = -2; i < 3; i++) M(d, ball(.045, 8), 0xecd09a, i * .075, .12 - Math.abs(i) * .02, 0, 0, 0, 0, [.8, 1, 1.5]); } return g; };
+const RING = (n: number, r: number, y: number, t = 0): number[][] => Array.from({ length: n }, (_, i) => { const a = i / n * 6.283 + t; return [Math.sin(a) * r, y, Math.cos(a) * r, a]; });
+Object.assign(MADE, {
+  rice: rice(.75), ricelow: rice(.22, .26), ricehigh: rice(2.3, .44), dumplings: dumplings([...RING(5, .36, .95), [0, 1.02, 0]]), two: dumplings([[-.2, .95, 0, .3], [.22, .95, .06, -.4]]), heap: dumplings([...RING(7, .42, .95), ...RING(5, .3, 1.17, .4), ...RING(3, .17, 1.39), [0, 1.58, 0]]),
+  bread() { const g = new THREE.Group(); table(g); M(g, box(1.05, .06, .6), 0xb98842, 0, .78, 0); M(g, pill(.22, .5), 0xd08a3c, 0, 1, 0, 0, 0, Math.PI / 2, [1, 1, 1.1]); for (const x of [-.24, 0, .24]) M(g, pill(.03, .2), 0xf6dba6, x, 1.21, 0, Math.PI / 2, 0, .4); return g; },
+  noodles() { const g = new THREE.Group(); table(g); M(g, tube(.5, .28, .34, 22), C.verm, 0, .92, 0); M(g, tube(.45, .45, .03, 22), 0xc98a3a, 0, 1.08, 0); for (const [x, z, r] of [[0, 0, .33], [.1, .06, .22], [-.1, .02, .24], [.02, -.1, .26], [0, .1, .14]]) M(g, ring(r, .035, 22), 0xffe08a, x, 1.12 + r * .12, z, Math.PI / 2 + x); for (const x of [.1, .22]) M(g, tube(.018, .024, 1.1, 6), C.dark, x, 1.42, .05, .35, 0, -.45); M(g, ball(.09, 10), 0x5fa85a, -.2, 1.16, .22, 0, 0, 0, [1.4, .4, 1]); return g; },
+  dish() { const g = new THREE.Group(); table(g); M(g, tube(.6, .42, .08, 26), 0xe8eef6, 0, .8, 0); for (let i = 0; i < 11; i++) { const a = i * 2.4, r = i / 11 * .42; M(g, ball(.17, 10), [0x5fa85a, 0x86c46a, 0x3f8a4a][i % 3], Math.sin(a) * r, .96 + (1 - r) * .16, Math.cos(a) * r, a, a, 0, [1.3, .4, .8]); } for (const [x, z] of [[.2, .2], [-.24, .06], [.05, -.22]]) M(g, ball(.08, 10), C.verm, x, 1.12, z); return g; },
+  pot() { const g = new THREE.Group(); for (let i = 0; i < 7; i++) { const a = i * .9; M(g, ball(.2, 8), 0x8d8aa6, Math.sin(a) * .55, .14, Math.cos(a) * .55); } for (const [x, z, h] of [[0, 0, .5], [.2, .1, .38], [-.2, .06, .4]]) M(g, cone(.14, h, 7), mat(0xff8a2a, { glow: .8 }), x, .3, z); M(g, tube(.72, .4, .34, 24), C.ink, 0, .72, 0); M(g, tube(.64, .64, .03, 24), 0xc98a3a, 0, .88, 0); for (const x of [-.8, .8]) M(g, ring(.12, .035, 14), C.ink, x, .84, 0); return g; },
+});
 const made = new Map<Thing, THREE.Group>();
 /** The model of a thing, made at the first call. */
 function model(k: Thing): THREE.Group {
@@ -82,9 +99,10 @@ function build(): PicnicPlace {
   M(root, tube(.62, .7, .22, 24), 0x8a3a6a, SEAT.x, .12, SEAT.z); M(root, ring(.62, .06, 26), C.gold, SEAT.x, .22, SEAT.z, Math.PI / 2);
   bake(root);
 
-  const girl = live(kin('mei')); root.add(girl);
+  const family = new Map<Kin, THREE.Group>(), someone = (k: Kin): THREE.Group => { let f = family.get(k); if (!f) { f = live(kin(k)); root.add(f); family.set(k, f); } return f; };
   const cups = Object.fromEntries((Object.keys(POUR) as Drink[]).map(k => { const g = live(new THREE.Group()); M(g, tube(.17, .11, .22, 14), C.cream, 0, 0, 0); M(g, tube(.15, .15, .02, 14), POUR[k], 0, .11, 0); root.add(pack(g)); return [k, g]; })) as unknown as Record<Drink, THREE.Group>;
   const bite = live(new THREE.Group()); apple(bite, 0, 0, 0, .24); root.add(pack(bite));
+  const bowl = live(new THREE.Group()); M(bowl, tube(.22, .12, .2, 18), 0xe8eef6, 0, 0, 0); M(bowl, ball(.19, 14), 0xffffff, 0, .09, 0, 0, 0, 0, [1, .5, 1]); root.add(pack(bowl));
   const foam = live(new THREE.Group()); M(foam, pill(.075, .26), MILK, 0, 0, 0, 0, 0, Math.PI / 2); root.add(pack(foam));
   const steam = Array.from({ length: 3 }, () => { const p = live(M(root, ball(.075, 8), mat(0xffffff, { glow: .3 }))); p.castShadow = false; return p; });
   const lamp = live(new THREE.Group()); lanternOn(lamp, 0, 0, 0); pack(lamp); lamp.scale.setScalar(3.4); root.add(lamp);
@@ -95,12 +113,14 @@ function build(): PicnicPlace {
   return {
     root, solids: [[5.9, -7.4, .7]], bounds: { x: 0, z: 0, r: 8.6 },
     draw: t => {
-      for (const o of [...Object.values(cups), ...steam, bite, foam, lamp, ...words.values()]) o.visible = false;
-      for (const k of ['villager', 'mei', 'pigsy'] as const) {
-        const a = guests[k], f = k === 'mei' ? girl : cast[k]; if (k !== 'pigsy') f.visible = !!a; if (!a) continue;
+      for (const o of [...Object.values(cups), ...steam, bite, bowl, foam, lamp, ...words.values()]) o.visible = false;
+      for (const [k, f] of family) f.visible = !!guests[k];
+      for (const k of ['villager', 'pigsy', ...KINS] as const) {
+        const a = guests[k]; if (k === 'villager') cast[k].visible = !!a; if (!a) continue;
+        const f = k === 'villager' || k === 'pigsy' ? cast[k] : someone(k); f.visible = true;
         const r = a.r ?? 0, size = f.scale.x, j: Loose = f.userData.j, out = (d: number, y: number, o: THREE.Object3D): void => { o.visible = true; o.position.set(a.x + Math.sin(r) * d * size, y * size, a.z + Math.cos(r) * d * size); o.rotation.y = r; o.scale.setScalar(Math.max(size, .72)); };
         f.position.set(a.x, 0, a.z); f.rotation.y = r; feel(f, a.mood ?? '', t);
-        if (a.drink || a.bite) { j.armL.rotation.set(-1.5, 0, .45); if (!j.staff) j.armR.rotation.set(-1.5, 0, -.45); out(.62, (a.foam ? .92 : 1.12) + Math.sin(t * 2) * .02, a.drink ? cups[a.drink] : bite); }
+        if (a.drink || a.bite || a.bowl) { j.armL.rotation.set(-1.5, 0, .45); if (!j.staff) j.armR.rotation.set(-1.5, 0, -.45); out(.62, (a.foam ? .92 : 1.12) + Math.sin(t * 2) * .02, a.drink ? cups[a.drink] : a.bowl ? bowl : bite); }
         if (a.drink === 'tea' && a.mood === 'cheer') steam.forEach((p, i) => { const u = (t * .5 + i / 3) % 1; p.visible = true; p.position.set(a.x + Math.sin(r) * .62 * size + Math.sin(t * 2 + i * 2) * .06, (1.35 + u * .8) * size, a.z + Math.cos(r) * .62 * size); p.scale.setScalar(.4 + u * .8); });
         if (a.foam) { f.rotation.y = r + Math.sin(t * 6) * .28; out(.5, 1.36, foam); foam.position.x = a.x + Math.sin(f.rotation.y) * .5 * size; foam.position.z = a.z + Math.cos(f.rotation.y) * .5 * size; foam.rotation.y = f.rotation.y; }
       }
@@ -118,4 +138,4 @@ let built: PicnicPlace | null = null;
 /** The meadow, built at the first call. */
 export const picnic = (): PicnicPlace => built ??= build();
 /** Takes everybody and everything away: what a step needs, it puts out itself. */
-export function clearCloth(): void { spread.clear(); for (const k of ['villager', 'mei', 'pigsy'] as const) delete guests[k]; }
+export function clearCloth(): void { spread.clear(); for (const k of Object.keys(guests) as Who[]) delete guests[k]; }

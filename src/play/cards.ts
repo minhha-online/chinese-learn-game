@@ -139,6 +139,17 @@ export const PICTURES: Record<string, Picture> = {
   苹果: W('<path d="M50 32Q26 18 16 42Q10 74 38 92Q50 86 62 92Q90 74 84 42Q74 18 50 32ZM50 32Q48 16 58 6M58 14Q74 4 82 14Q70 24 58 14"/>', '苹 có 艹, cỏ cây, ở trên + 果 quả trên cây.', '苹 has 艹, plants, on top + 果 a fruit on a tree.'),
   水果: W('<path d="M50 40Q32 28 22 46Q18 72 40 88Q50 84 60 88Q82 72 78 46Q68 28 50 40ZM50 40V22M12 18L6 32M88 18L94 32M50 6V10"/>', '水 nước + 果 quả: thứ quả mọng nước!', '水 water + 果 fruit of a tree: juicy fruit!'),
   喜欢: W('<path d="M50 88Q10 60 12 36Q16 16 34 18Q46 20 50 34Q54 20 66 18Q84 16 88 36Q90 60 50 88ZM36 48V52M64 48V52M38 62Q50 72 62 62"/>', '喜 vui + 欢 mừng: thấy vui thì là thích.', '喜 joy + 欢 merry: what gives you joy, you like.'),
+  // Stage 9, the feast. 饭, 多 and 点 have theirs above.
+  米饭: W('<path d="M14 50H86Q82 86 50 88Q18 86 14 50ZM22 50Q26 24 50 24Q74 24 78 50M40 38V42M52 34V38M62 40V44"/>', '米 hạt gạo: mấy hạt nhỏ quanh một cái cây 木 + 饭 bữa ăn.', '米 grains of rice: small grains around a plant 木 + 饭 a meal.'),
+  面包: W('<path d="M12 56Q12 30 50 30Q88 30 88 56V74H12ZM32 34L26 50M52 32L46 48M72 36L66 52"/>', '面 bột mì + 包 bọc. 面包 là bánh mì, đảo lại thành 包子 là bánh bao!', '面 flour + 包 to wrap. 面包 is bread; do not mix it up with 包子, a bun!'),
+  面条儿: W('<path d="M14 52H86Q82 86 50 88Q18 86 14 52ZM26 52Q30 30 38 52Q44 28 52 52Q58 30 66 52M58 8L70 50M72 8L78 50"/>', '面 bột mì + 条 sợi dài + 儿 uốn lưỡi ở cuối.', '面 flour + 条 a long strip + 儿, a curl of the tongue at the end.'),
+  饺子: W('<path d="M10 62Q50 10 90 62Q50 82 10 62ZM26 50L30 60M42 42L44 54M58 42L56 54M74 50L70 60"/>', '饣 đồ ăn + 交 cho biết âm. 子 chỉ là cái đuôi, như trong 包子.', '饣 food + 交, which gives the sound. 子 is only a tail, as in 包子.'),
+  菜: P('<path d="M10 62H90Q80 86 50 86Q20 86 10 62ZM30 62Q16 40 34 30Q46 42 38 62M50 62Q42 30 56 20Q68 34 60 62M70 62Q70 46 84 38"/>', '艹 cây cỏ ở trên; 采 hái ở dưới, cũng cho biết âm. Rau hái về thành món ăn!', '艹 plants on top; 采 to pick below, which gives the sound too. Picked greens become a dish!'),
+  做: P('<circle cx="30" cy="18" r="9"/><path d="M30 28V60M30 38L58 48M30 60L18 90M30 60L42 90M52 52H92Q90 74 72 76Q54 74 52 52M62 42V34M74 42V32M84 42V34"/>', '亻 là một người. Có người bắt tay vào thì việc mới được làm!', '亻 is a person. Nothing gets made until somebody sets to work!', false),
+  少: P('<path d="M50 14V34M28 40L22 54M72 40L78 54M66 62L30 90"/>', '小 nhỏ, thêm một nét gạt đi: đã nhỏ lại còn bớt, thế là ít.', '小 small, and one more stroke sweeps some away: little is left.', false),
+  些: P('<circle cx="30" cy="36" r="11"/><circle cx="58" cy="30" r="11"/><circle cx="72" cy="54" r="11"/><path d="M26 74H74M14 90H86"/>', '此 ở trên, 二 hai ở dưới: không chỉ một, mà là một vài.', '此 on top, 二 two below: not just one, but some.', false),
+  坐: P('<circle cx="28" cy="24" r="8"/><circle cx="72" cy="24" r="8"/><path d="M28 34V58H42M72 34V58H58M50 30V84M12 84H88M30 64H70"/>', 'hai người 人人 ngồi trên đất 土.', 'two people 人人 sitting on the ground 土.'),
+  都: P('<circle cx="24" cy="34" r="8"/><circle cx="50" cy="26" r="8"/><circle cx="76" cy="34" r="8"/><path d="M12 62Q14 44 24 44Q36 44 36 62M38 56Q40 36 50 36Q60 36 62 56M64 62Q66 44 76 44Q88 44 88 62M10 74H90V90H10Z"/>', '阝 bên phải là một thành phố. Cả thành phố, tất cả đều ở đó!', '阝 on the right is a town. The whole town, all of them!', false),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -147,7 +158,8 @@ export const PARTS: Record<string, number[]> = { 睡: [0, 1, 2, 3, 4], 喝: [0, 
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
   /* Stage 6: 日 is also in 早, so of 晚 it is 免 that is written */ 晚: [4, 5, 6, 7, 8, 9, 10], 起: [0, 1, 2, 3, 4, 5, 6], 班: [0, 1, 2, 3], 觉: [5, 6, 7, 8],
-  /* Stage 9: 女 is in many characters, so of 奶 it is 乃 that is written */ 奶: [3, 4] };
+  /* Stage 9: 女 is in many characters, so of 奶 it is 乃 that is written */ 奶: [3, 4],
+  /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
@@ -157,7 +169,7 @@ const SHORT: Record<string, Both> = { 了: V('', 'done'), 吗: V('', '...?') };
 export function wonCard(words: readonly string[], o: { clean: number; asked: number }): string {
   const one = (w: string): string => {
     const e = book.get(w), r = save.words[e.id], hv = hanVietOf(w), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
-    return `<div class="card"><b>${rich(w)}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
+    return `<div class="card"><b${words.length <= 8 && w.length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${rich(w)}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
   };
   return `<h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${words.length > 8 ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
 }
