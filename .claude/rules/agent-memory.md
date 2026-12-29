@@ -5,7 +5,7 @@ paths:
 
 # Agent Memory Rules
 
-**Agent memory is one of three writes that need no "May I write?"** The other two
+**Agent memory is one of four writes that need no "May I write?"** The other three
 are named in `CLAUDE.md`:
 
 - **Appends to `production/session-state/active.md`** — the session checkpoint
@@ -14,12 +14,15 @@ are named in `CLAUDE.md`:
 - **A subagent's new file at the path its orchestrating skill named.** Only a
   new file under `production/`, `docs/` or `tests/`, only at a path the skill's
   prompt names (never one you chose), and only inside a phase the user approved.
+- **A lesson line in `.claude/rules/lessons-<area>.md`**, under the steps in
+  `CLAUDE.md`'s "Learning From Failure". Merging or removing lessons still needs
+  a yes.
 
 `.claude/agent-memory/` is gitignored, per-agent, and never ships. Its exemption
 exists because the memory is the agent's own working notes about how to do its
 job, not a project artifact.
 
-None of the three extends anywhere else. The Collaboration Protocol still governs
+None of the four extends anywhere else. The Collaboration Protocol still governs
 every other write under the code root (`src/`, `Assets/` or `Source/`),
 `design/`, `docs/`, `production/` and `assets/`: ask first, naming the path.
 Writing a memory is never a substitute for asking, and a memory must never be

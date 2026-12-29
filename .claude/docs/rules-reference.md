@@ -51,7 +51,8 @@ each rule's own globs list the case variants (`{AI,Ai,ai}`).
 | `prototype-code.md` | `prototypes/**` | One-shot browser games (values in `config.js`, seeded randomness, plays offline) and throwaway engine or paper prototypes (relaxed standards, README, hypothesis documented) |
 | `shader-code.md` | `assets/shaders/**`, `**/*.gdshader` · `Assets/**/*.{shader,hlsl,cginc,compute,shadergraph}` · `Shaders/**`, `**/*.{usf,ush}` | Naming conventions, performance targets, cross-platform rules |
 | `scene-files.md` | `**/*.tscn`, `**/*.tres` · `**/*.unity`, `**/*.prefab`, `Assets/**/*.asset` · — | Hand-edit limits for editor-written scene and asset files; Unreal `.uasset`/`.umap` are binary, and `settings.json` denies edits to them |
-| `agent-memory.md` | `.claude/agent-memory/**` | The one place an agent may write unasked — and why a temporary absence must never be recorded as a durable fact |
+| `agent-memory.md` | `.claude/agent-memory/**` | The four writes that need no "May I write?" — and why a temporary absence must never be recorded as a durable fact |
+| `lessons-<area>.md` | The files the lessons concern; `lessons-data-tools.md`: `tools/data/**` | Lessons from past failures that a test can't fully cover — see "Learning From Failure" in `CLAUDE.md` |
 | `skill-authoring.md` | `.claude/skills/**`, `.claude/agents/**` | A check must be able to report that it did not run — the five obligations for verdicts, defaults, skips, sourcing and derived coverage |
 
 Each engine-facing rule loads on all three engines:
