@@ -1,0 +1,25 @@
+L1	pass	evidence/figures.png	jointed cut figures, dark edges, light holes, no emoji
+L2	pass	evidence/play.png	amber to rose cloth, red and jade heroes, indigo demon in boss.png
+L3	pass	evidence/lamp-low.png	stage darkens with the lamp bar at half
+L4	pass	evidence/figures.png	puppets with joints and rods; characters from the novel, own designs
+L5	pass	evidence/listen.png	one flat fixed scene at a time
+F1	pass	index.html:151	well, kitchen and gate each hold listen, read, write and build beats
+F2	pass	evidence/write.png	strokes drawn and checked; guide level falls with the writing score (index.html:250)
+F3	pass	evidence/transform.png	adding a part makes 清, 晴 or 请
+F4	pass	evidence/boss.png	listen, read, write and build rounds, then a last sentence
+F5	pass	evidence/camp.png	orders come from the lowest scores
+F6	pass	index.html:85	three scores a word in localStorage; bars on the map
+F7	pass	evidence/map-en.png	same game in English after the L key
+S1	pass	evidence/map-en.png	seven stops on one road
+S2	pass	evidence/listen.png	see also read.png and write.png
+S3	pass	evidence/map-en.png	nine lands shown, only the Village open
+M1	pass	index.html:573	drapes open as the stage starts; the well is dry
+M2	pass	evidence/listen.png	line given, ears raised
+M3	pass	evidence/listen.png	replay button, bucket to tap, then the 水 and 火 signs
+M4	pass	evidence/write.png	water rises and splashes after the last stroke
+C1	pass	evidence/listen.png	joke shown, another try, lamp never goes out
+C2	pass	evidence/gate.png	lamp bar falls while a question is open
+C3	pass	evidence/boss.png	no pinyin, all four kinds; a device with no Chinese voice shows the sound instead
+C4	pass	evidence/over.png	retry restarts only the fight
+M5	not_assessed	-	a mark in the brief, not a line to check
+C5	not_assessed	-	a mark in the brief, not a line to check

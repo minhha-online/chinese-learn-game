@@ -1,0 +1,141 @@
+# The one-shot's small check (check-run/1).
+# Written by one-shot-check.sh --record: the results are /prototype's reading of
+# evidence/self-check.tsv; never edited by hand.
+kind: check-run/1
+engine: web
+browser: "HeadlessChrome/159.0.0.0"
+time: "2026-12-29 01:33:50"
+checks:
+  - id: boots
+    result: pass
+    evidence:
+      - "evidence/self-check.tsv"
+  - id: shot
+    result: pass
+    evidence:
+      - "evidence/play.png"
+  - id: outlines
+    result: pass
+    evidence:
+      - "evidence/figures.png"
+  - id: brief-words
+    result: pass
+    evidence:
+      - "evidence/brief-words.tsv"
+  - id: emoji
+    result: pass
+    evidence:
+      - "evidence/self-check.tsv"
+  - id: nearest-game
+    result: pass
+    evidence:
+      - "evidence/nearest-game.txt"
+brief_checklist:
+  - id: L1
+    result: pass
+    evidence: "evidence/figures.png"
+    item: "Look: bright shadow-puppet theatre with jointed, paper-cut figures in translucent colour and dark, lacy outlines. Every figure drawn, no emoji, no plain circles."
+  - id: L2
+    result: pass
+    evidence: "evidence/play.png"
+    item: "Palette: glowing amber-to-rose screen, jade and vermilion heroes, indigo demons *(guessed)*"
+  - id: L3
+    result: pass
+    evidence: "evidence/lamp-low.png"
+    item: "Signature: the lamp behind the screen is your health, so the stage dims as you struggle *(guessed)*"
+  - id: L4
+    result: pass
+    evidence: "evidence/figures.png"
+    item: "References: traditional Chinese shadow puppetry and the original novel *(guessed)*"
+  - id: L5
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "View: 2D · Camera: fixed, one drawn scene at a time *(provisional)*"
+  - id: F1
+    result: pass
+    evidence: "index.html:151"
+    item: "Three Village stages, each using listening, reading, writing and sentence building"
+  - id: F2
+    result: pass
+    evidence: "evidence/write.png"
+    item: "Stroke-by-stroke writing with a guide that fades"
+  - id: F3
+    result: pass
+    evidence: "evidence/transform.png"
+    item: "Transformation stage: 青 becomes 清, 晴 and 请"
+  - id: F4
+    result: pass
+    evidence: "evidence/boss.png"
+    item: "Boss fight mixing every skill"
+  - id: F5
+    result: pass
+    evidence: "evidence/camp.png"
+    item: "Camp market that reviews your weakest words"
+  - id: F6
+    result: pass
+    evidence: "index.html:85"
+    item: "Separate listening, reading and writing scores per word, saved in the browser"
+  - id: F7
+    result: pass
+    evidence: "evidence/map-en.png"
+    item: "Vietnamese help with an English switch"
+  - id: S1
+    result: pass
+    evidence: "evidence/map-en.png"
+    item: "adventure with many stages · in the slice *(guessed)*"
+  - id: S2
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "reading, listening, writing · in the slice *(guessed)*"
+  - id: S3
+    result: pass
+    evidence: "evidence/map-en.png"
+    item: "9 levels · thin stand-in *(guessed)*"
+  - id: M1
+    result: pass
+    evidence: "index.html:573"
+    item: "The curtain lifts on a dry village."
+  - id: M2
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "A villager says 我想喝水 and Pigsy cups his big ears."
+  - id: M3
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "You replay the line, tap what they need, and follow the sign for 水 instead of 火."
+  - id: M4
+    result: pass
+    evidence: "evidence/write.png"
+    item: "You then draw 水 stroke by stroke, and water bursts into the well."
+  - id: M5
+    result: not_run
+    mark: not assessed
+    why: "a mark in the brief, not a line to check"
+    item: "*(guessed)*"
+  - id: C1
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "Stages 1 and 2 are gentle: a wrong answer gets a joke and another try."
+  - id: C2
+    result: pass
+    evidence: "evidence/gate.png"
+    item: "In stage 3 the lamp burns down as you work."
+  - id: C3
+    result: pass
+    evidence: "evidence/boss.png"
+    item: "The boss hides pinyin and tests listening, reading, writing and sentences."
+  - id: C4
+    result: pass
+    evidence: "evidence/over.png"
+    item: "Losing restarts only the boss."
+  - id: C5
+    result: not_run
+    mark: not assessed
+    why: "a mark in the brief, not a line to check"
+    item: "*(provisional)*"
+measures:
+  - id: step-time
+    value: 1.400
+    unit: ms
+    by: browser
+    detail: "mean 0.010 ms, slowest 1.400 ms, 692 steps"

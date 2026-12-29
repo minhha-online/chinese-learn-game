@@ -1,0 +1,49 @@
+time	2026-12-29 01:33:50
+keep	lines	0	pinned	0
+briefword	an adventure with	shown	evidence/map-en.png
+briefword	play rather than	shown	evidence/write.png
+checklist	L1	unlisted	-	Look: bright shadow-puppet theatre with jointed, paper-cut figures in translucent colour and dark, lacy outlines. Every figure drawn, no emoji, no plain circles.	
+checklist	L2	unlisted	-	Palette: glowing amber-to-rose screen, jade and vermilion heroes, indigo demons *(guessed)*	
+checklist	L3	unlisted	-	Signature: the lamp behind the screen is your health, so the stage dims as you struggle *(guessed)*	
+checklist	L4	unlisted	-	References: traditional Chinese shadow puppetry and the original novel *(guessed)*	
+checklist	L5	unlisted	-	View: 2D · Camera: fixed, one drawn scene at a time *(provisional)*	
+checklist	F1	unlisted	-	Three Village stages, each using listening, reading, writing and sentence building	
+checklist	F2	unlisted	-	Stroke-by-stroke writing with a guide that fades	
+checklist	F3	unlisted	-	Transformation stage: 青 becomes 清, 晴 and 请	
+checklist	F4	unlisted	-	Boss fight mixing every skill	
+checklist	F5	unlisted	-	Camp market that reviews your weakest words	
+checklist	F6	unlisted	-	Separate listening, reading and writing scores per word, saved in the browser	
+checklist	F7	unlisted	-	Vietnamese help with an English switch	
+checklist	S1	unlisted	-	adventure with many stages · in the slice *(guessed)*	
+checklist	S2	unlisted	-	reading, listening, writing · in the slice *(guessed)*	
+checklist	S3	unlisted	-	9 levels · thin stand-in *(guessed)*	
+checklist	M1	unlisted	-	The curtain lifts on a dry village.	
+checklist	M2	unlisted	-	A villager says 我想喝水 and Pigsy cups his big ears.	
+checklist	M3	unlisted	-	You replay the line, tap what they need, and follow the sign for 水 instead of 火.	
+checklist	M4	unlisted	-	You then draw 水 stroke by stroke, and water bursts into the well.	
+checklist	M5	unlisted	-	*(guessed)*	
+checklist	C1	unlisted	-	Stages 1 and 2 are gentle: a wrong answer gets a joke and another try.	
+checklist	C2	unlisted	-	In stage 3 the lamp burns down as you work.	
+checklist	C3	unlisted	-	The boss hides pinyin and tests listening, reading, writing and sentences.	
+checklist	C4	unlisted	-	Losing restarts only the boss.	
+checklist	C5	unlisted	-	*(provisional)*	
+browser	HeadlessChrome/159.0.0.0
+scene	play	0	title
+scene	play	1	play
+saved	play	282	localstorage	jttw-stolen-words
+digits	log	bold 17px "Be Vietnam Pro", "Segoe UI", "Helvetica Neue", Roboto, "Noto Sans", "DejaVu Sans", sans-serif	proportional	4.167
+digits	log	21px "Be Vietnam Pro", "Segoe UI", "Helvetica Neue", Roboto, "Noto Sans", "DejaVu Sans", sans-serif	proportional	5.024
+measure	step-time	play	0.010	1.400	692
+lane	play	stop	11.5	279
+uncaught	play	0
+text	play	canvas	581,7,699,31	31.5	10.39	inside	Giếng cạn
+text	play	canvas	45,557,189,582	34.5	12.44	inside	Ngộ Không
+text	play	canvas	44,586,77,604	27.0	15.37	inside	Viết
+text	play	canvas	479,557,800,585	33.0	12.44	inside	Viết 水 để gọi nước về giếng.
+text	play	canvas	499,608,782,631	31.5	15.37	inside	1/4  ·  shuǐ  ·  kéo từ chấm đỏ
+text	play	canvas	1062,568,1193,586	25.5	10.38	inside	Vẽ giúp một nét
+text	play	canvas	1208,569,1219,582	25.5	7.87	inside	H
+text	play	canvas	1044,13,1100,36	27.0	10.38	inside	VI   en
+screen	play	drawn
+shot	play	prototypes/journey-to-the-west-the-stolen-words/evidence/play.png
+responds	changed	124

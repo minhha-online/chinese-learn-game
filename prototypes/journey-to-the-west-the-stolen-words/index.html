@@ -1,0 +1,626 @@
+<!doctype html>
+<!-- PROTOTYPE - NOT FOR PRODUCTION -->
+<!-- Question: Does using Chinese to solve small story problems feel like play rather than a quiz? -->
+<!-- Date: 2026-12-29 -->
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey to the West: The Stolen Words</title>
+<meta name="claude:search" content="A browser game that teaches beginner Chinese on a glowing shadow-puppet stage. Listen to requests, read signs, write characters stroke by stroke and build sentences to change each scene, then review weak words at a ghost market and face a boss. Help text in Vietnamese and English. A language-learning adventure based on Journey to the West.">
+<style>
+  html, body { margin: 0; height: 100%; background: #1a060d; overflow: hidden; }
+  body { font-variant-numeric: tabular-nums; }
+  canvas { display: block; margin: 0 auto; touch-action: none; user-select: none; -webkit-user-select: none; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<script src="config.js"></script>
+<script src="vendor/hanzi-data.js"></script>
+<script src="words.js"></script>
+<script src="puppets.js"></script>
+<script>
+'use strict';
+// ---- Built to be checked ----------------------------------------------------------------
+const params = new URLSearchParams(location.search);
+const tune = new Proxy({}, { get: (_, k) => CONFIG[k].value }); // live: tune.x is CONFIG.x.value
+const STEP = 1 / 60;            // simulation step in seconds; motion is per second, never per frame
+const W = 1280, H = 720;        // logical size
+const FONT = '"Be Vietnam Pro","Segoe UI","Helvetica Neue",Roboto,"Noto Sans","DejaVu Sans",sans-serif';
+const SERIF = '"Palatino Linotype",Palatino,"Noto Serif",Georgia,"DejaVu Serif",serif';
+const clock = window.GAME_CLOCK || { now: () => performance.now() / 1000 }; // a check may inject one
+let seed;
+function rng() { // mulberry32; every gameplay random call reads this, never Math.random
+  seed = (seed + 0x6D2B79F5) | 0;
+  let t = Math.imul(seed ^ (seed >>> 15), seed | 1);
+  t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+}
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), ease = v => { v = clamp(v, 0, 1); return v * v * (3 - 2 * v); };
+const events = [];
+
+// ---- Screen ---------------------------------------------------------------------------
+const canvas = document.getElementById('game');
+const ctx = canvas.getContext('2d');
+let R = 1;
+function fit() {
+  const k = Math.min(innerWidth / W, innerHeight / H); R = k * (devicePixelRatio || 1);
+  canvas.width = Math.round(W * R); canvas.height = Math.round(H * R);
+  canvas.style.width = Math.round(W * k) + 'px'; canvas.style.height = Math.round(H * k) + 'px';
+  canvas.style.marginTop = Math.max(0, Math.floor((innerHeight - H * k) / 2)) + 'px';
+  ctx.setTransform(R, 0, 0, R, 0, 0);
+}
+addEventListener('resize', fit); fit();
+function text(s, x, y, size, c, align = 'center', font = FONT, weight = '') {
+  ctx.fillStyle = c; ctx.font = `${weight} ${size}px ${font}`; ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(s, x, y);
+}
+function fitText(s, x, y, size, c, max, align, font, weight = '') { // shrinks to the space, never under 17
+  ctx.font = `${weight} ${size}px ${font || FONT}`; const w = ctx.measureText(s).width;
+  text(s, x, y, w > max ? Math.max(17, size * max / w) : size, c, align, font, weight);
+}
+/** Chinese is drawn from its stroke outlines, so it looks the same on every device. */
+const glyphs = {};
+const glyph = ch => glyphs[ch] || (glyphs[ch] = HZ[ch].s.map(d => new Path2D(d)));
+const PUNCT = { '。': 'M170,60 C250,60 250,-60 170,-60 C90,-60 90,60 170,60Z M170,25 C125,25 125,-25 170,-25 C215,-25 215,25 170,25Z', '，': 'M140,60 C220,70 230,-30 130,-110 C160,-40 150,-20 120,0 C80,30 100,58 140,60Z', '！': 'M240,720 C330,740 330,640 270,200 C210,640 170,720 240,720Z M270,90 C330,90 330,0 270,0 C210,0 210,90 270,90Z' };
+const widthOf = (s, size) => [...s].reduce((a, ch) => a + (HZ[ch] ? size : size * .5), 0);
+function hanzi(s, cx, cy, size, col, c = ctx) {
+  let x = cx - widthOf(s, size) / 2; const k = size / 1024;
+  for (const ch of s) {
+    c.save(); c.translate(x, cy - size / 2); c.scale(k, -k); c.translate(0, -900); c.fillStyle = col;
+    if (HZ[ch]) { for (const p of glyph(ch)) c.fill(p); x += size; } else { if (PUNCT[ch]) c.fill(new Path2D(PUNCT[ch]), 'evenodd'); x += size * .5; }
+    c.restore();
+  }
+}
+
+// ---- Language, save and word scores -------------------------------------------------------
+const KEY = 'jttw-stolen-words';
+let save;
+const T = o => typeof o === 'string' ? o : o[save.lang];
+const fresh = lang => ({ lang: lang || 'vi', done: 0, oil: 0, words: {} }); // words: id -> [listening, reading, writing], 0 to 5
+function load() { save = fresh(); try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.words) save = Object.assign(save, s); } catch (e) { /* a blocked or broken save starts fresh */ } for (const w in save.words) if (!WORDS[w]) delete save.words[w]; }
+function store() { if (params.get('node') != null) return; try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) { /* private mode: play on without a save */ } }
+const seen = w => save.words[w] || (save.words[w] = [0, 0, 0]);
+/** A clean answer raises that skill for each word; a missed one lowers it, so the camp asks again. */
+function award(words, skill, clean) {
+  for (const w of words) {
+    if (!(w in save.words) && run) run.won.push(w);
+    const s = seen(w); s[skill] = clamp(s[skill] + (clean ? 1 : -1), 0, 5);
+  }
+  store();
+}
+const mastered = () => Object.values(save.words).reduce((a, s) => a + s[0] + s[1] + s[2], 0);
+/** The weakest word-and-skill pairs first; never the same word twice. */
+function weakest(n, skills = [0, 1, 2], ok = () => true) {
+  const all = [];
+  for (const w in save.words) for (const k of skills) if ((k < 2 || WORDS[w].w) && ok(w)) all.push({ w, k, s: save.words[w][k] + rng() * .9 });
+  all.sort((a, b) => a.s - b.s); const out = [], used = new Set(); let writes = 0;
+  for (const p of all) { if (used.has(p.w) || (p.k === 2 && skills.length > 1 && writes >= 2)) continue; if (p.k === 2) writes++; used.add(p.w); out.push(p); if (out.length === n) break; }
+  return out;
+}
+
+// ---- Input: pointer and keys are queued and read on the step ---------------------------------
+const down = new Set(), hit = new Set(); let queue = []; const ptr = { x: -1, y: -1, down: false };
+const pressed = code => hit.has(code);
+const toGame = e => { const r = canvas.getBoundingClientRect(); return { x: (e.clientX - r.left) * W / r.width, y: (e.clientY - r.top) * H / r.height }; };
+addEventListener('keydown', e => { startAudio(); if (!e.repeat) { down.add(e.code); hit.add(e.code); } if (e.code === 'Space' || e.code.startsWith('Arrow')) e.preventDefault(); });
+addEventListener('keyup', e => down.delete(e.code));
+canvas.addEventListener('pointerdown', e => { startAudio(); if (!e.isPrimary) return; try { canvas.setPointerCapture(e.pointerId); } catch (_) { /* a scripted pointer has no capture */ } queue.push({ k: 'down', ...toGame(e) }); });
+addEventListener('pointermove', e => { if (!e.isPrimary) return; for (const q of (e.getCoalescedEvents && e.getCoalescedEvents().length ? e.getCoalescedEvents() : [e])) queue.push({ k: 'move', ...toGame(q) }); });
+addEventListener('pointerup', e => { if (e.isPrimary) queue.push({ k: 'up', ...toGame(e) }); });
+addEventListener('pointercancel', e => { if (e.isPrimary) queue.push({ k: 'cancel', x: ptr.x, y: ptr.y }); });
+canvas.addEventListener('contextmenu', e => e.preventDefault());
+addEventListener('blur', () => down.clear());
+
+// ---- Sound, and the device's own Chinese voice ------------------------------------------------
+let audio = null, muted = false, voice = null;
+function startAudio() {
+  if (!audio) { const ac = window.GAME_AUDIO || new (window.AudioContext || window.webkitAudioContext)(); const out = ac.createGain(); out.gain.value = muted ? 0 : tune.volume; out.connect(ac.destination); audio = { ac, out }; }
+  if (audio.ac.state === 'suspended') audio.ac.resume();
+}
+function setMuted(m) { muted = m; if (audio) audio.out.gain.value = m ? 0 : tune.volume; if (m && window.speechSynthesis) speechSynthesis.cancel(); }
+addEventListener('tune', () => setMuted(muted));
+function pluck(f, dur = .5, type = 'triangle', vol = .3, wait = 0) {
+  if (!audio || muted) return; const t = audio.ac.currentTime + wait;
+  for (const [m, v] of [[1, vol], [2.01, vol * .3]]) { const o = audio.ac.createOscillator(), g = audio.ac.createGain(); o.type = type; o.frequency.setValueAtTime(f * m * 1.015, t); o.frequency.exponentialRampToValueAtTime(f * m, t + .05); g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(v, t + .008); g.gain.exponentialRampToValueAtTime(.001, t + dur / m); o.connect(g).connect(audio.out); o.start(t); o.stop(t + dur); }
+}
+const PENTA = [392, 440, 523, 587, 659, 784, 880, 1047];
+const sfx = {
+  tap: () => pluck(330, .12, 'triangle', .15), stroke: i => pluck(PENTA[i % 8], .45), good: () => [2, 4, 5, 7].forEach((n, i) => pluck(PENTA[n], .7, 'triangle', .28, i * .09)),
+  bad: () => { pluck(130, .25, 'square', .1); pluck(98, .35, 'triangle', .3, .08); }, gong: () => { pluck(98, 2.2, 'sine', .5); pluck(147, 1.8, 'sine', .22); pluck(233, 1.2, 'sine', .1); },
+  bite: () => { pluck(70, .5, 'sawtooth', .2); pluck(55, .7, 'sine', .5); }, win: () => [0, 2, 3, 4, 5, 6, 7].forEach((n, i) => pluck(PENTA[n], .9, 'triangle', .3, i * .12)),
+};
+function findVoice() {
+  if (!window.speechSynthesis) return; const v = speechSynthesis.getVoices().filter(v => /^(zh|cmn)/i.test(v.lang) && !/HK|yue/i.test(v.lang + v.name));
+  const rank = v => (/CN|Hans/i.test(v.lang) ? 2 : 0) + (v.localService ? 1 : 0); voice = v.sort((a, b) => rank(b) - rank(a))[0] || null;
+}
+if (window.speechSynthesis) { findVoice(); speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', findVoice); }
+const canHear = () => !!voice && !muted;
+let talkT = 0; // seconds a mouth or an ear keeps moving
+function say(hz, slow) {
+  talkT = .5 + [...hz].length * .28 * (slow ? 1.6 : 1); events.push('say ' + hz); if (!canHear()) return;
+  speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(hz); u.voice = voice; u.lang = voice.lang; u.rate = slow ? tune.slow_rate : tune.voice_rate; speechSynthesis.speak(u);
+}
+const pyOf = hz => LINES[hz] ? LINES[hz].py : WORDS[hz].py, meanOf = hz => T(LINES[hz] || WORDS[hz]);
+
+// ---- The story: every stage is a list of beats ------------------------------------------------------
+const NAMES = { wukong: { vi: 'Ngộ Không', en: 'Wukong' }, pigsy: { vi: 'Bát Giới', en: 'Pigsy' }, tripitaka: { vi: 'Đường Tăng', en: 'Tripitaka' }, sandy: { vi: 'Sa Tăng', en: 'Sandy' }, villager: { vi: 'Ông lão', en: 'Old villager' }, cook: { vi: 'Đầu bếp', en: 'Cook' }, guard: { vi: 'Lính gác', en: 'Gate guard' }, lantern: { vi: 'Ma Đèn Lồng', en: 'Lantern Ghost' }, umbrella: { vi: 'Ma Ô Giấy', en: 'Umbrella Ghost' }, sleeves: { vi: 'Ma Tay Áo', en: 'Sleeve Ghost' }, wordeater: { vi: 'Quỷ Nuốt Chữ', en: 'The Word-Eater' } };
+const SKILLS = [{ vi: 'Nghe', en: 'Listening' }, { vi: 'Đọc', en: 'Reading' }, { vi: 'Viết', en: 'Writing' }];
+const HERO = { listen: 'pigsy', read: 'tripitaka', write: 'wukong', trans: 'wukong', build: 'sandy' };
+const V = (vi, en) => ({ vi, en });
+const STAGES = {
+  well: { bg: 'day', npc: 'villager', name: V('Giếng cạn', 'The Dry Well'), beats: [
+    { k: 'tell', hero: 'wukong', say: V('Quỷ Nuốt Chữ đã ăn mất chữ của ngôi làng. Giếng quên cả nước!', 'The Word-Eater swallowed the village’s words. Even the well forgot its water!') },
+    { k: 'listen', line: '我想喝水。', words: ['我', '想', '喝', '水'], q: V('Ông lão khát khô cả cổ. Ông cần gì? Chạm vào đó.', 'The old villager’s throat is dry. What do they need? Tap it.'), y: 420, opts: [
+      { art: 'fire', no: V('Bát Giới: “Lửa à? Khát mà uống lửa thì thành heo quay mất!”', 'Pigsy: “Fire? Drink that and you get roast pig!”') },
+      { art: 'water', ok: 1 },
+      { art: 'stone', no: V('Bát Giới: “Đá thì ta gặm thử rồi. Không ngon.”', 'Pigsy: “I have tried eating stones. Not tasty.”') }] },
+    { k: 'read', words: ['水'], q: V('Gàu rỗng rồi. Đường nào dẫn tới nước? Đọc biển.', 'The bucket is empty. Which road leads to water? Read the signs.'), y: 400, reveal: '水', opts: [
+      { sign: '火', no: V('Đường Tăng: “Áo cà sa của ta cháy mất! Đó là 火, lửa.”', 'Tripitaka: “My robe is on fire! That sign was 火, fire.”') }, { sign: '水', ok: 1 }] },
+    { k: 'write', w: '水', q: V('Viết 水 để gọi nước về giếng.', 'Write 水 to call the water back.'), fx: 'water' },
+    { k: 'build', line: '请喝水。', words: ['请', '喝', '水'], tiles: ['请', '喝', '水'], q: V('Mời ông lão uống nước. Xếp các chữ theo thứ tự.', 'Offer the villager a drink. Put the words in order.') },
+    { k: 'talk', who: 'villager', line: '谢谢！', words: ['谢谢'] }, { k: 'cards' }] },
+  kitchen: { bg: 'dusk', npc: 'cook', name: V('Bếp đói', 'The Hungry Kitchen'), beats: [
+    { k: 'talk', who: 'cook', line: '你好！请吃！', words: ['你好', '吃'] },
+    { k: 'meet', q: V('Thực đơn mất hết chữ. Chạm từng món để nghe tên.', 'The menu lost its words. Tap each dish to hear its name.'), items: [{ w: '米饭', art: 'rice' }, { w: '鱼', art: 'fish' }, { w: '茶', art: 'tea' }, { w: '两', art: 'bowls2', with: '碗' }] },
+    { k: 'listen', line: '我要两碗米饭。', words: ['要', '两', '碗', '米饭'], q: V('Khách gọi món. Bưng ra đúng món nào?', 'A guest is ordering. What do you serve?'), y: 420, opts: [
+      { art: 'rice', no: V('Bát Giới: “Một bát thôi à? Khách vẫn đói, ta còn đói hơn!”', 'Pigsy: “Only one bowl? The guest is hungry, and I am hungrier!”') }, { art: 'fish', no: V('Con cá vẫy đuôi: “Có ai gọi tôi đâu!”', 'The fish waves: “Nobody called me!”') }, { art: 'rice2', ok: 1 }] },
+    { k: 'read', words: ['茶'], q: V('Treo đúng biển lên ấm trà.', 'Hang the right sign on the teapot.'), y: 300, reveal: '茶', show: 'tea', opts: [
+      { slip: '鱼', no: V('Đường Tăng: “Trà vị cá? A Di Đà Phật…”', 'Tripitaka: “Fish-flavoured tea? Heavens…”') }, { slip: '茶', ok: 1 }, { slip: '米饭', no: V('Đường Tăng: “Rót cơm ra chén? Lạ thật.”', 'Tripitaka: “Pouring rice from a teapot? How odd.”') }] },
+    { k: 'write', w: '米饭', q: V('Viết 米 (gạo) để nồi cơm đầy lại.', 'Write 米 (rice) to refill the pot.'), fx: 'rice' },
+    { k: 'listen', line: '我不要鱼，我要茶。', words: ['不', '要', '鱼', '茶'], q: V('Khách khó tính lắc đầu. Nghe cho kỹ!', 'A fussy guest shakes their head. Listen closely!'), y: 420, opts: [
+      { art: 'fish', no: V('Bát Giới: “不 là KHÔNG. Con cá này để ta lo!”', 'Pigsy: “不 means NOT. I will take care of that fish!”') }, { art: 'tea', ok: 1 }, { art: 'rice', no: V('Bát Giới: “Cơm hả? Khách có nhắc tới đâu.”', 'Pigsy: “Rice? The guest never said that.”') }] },
+    { k: 'build', line: '我要吃鱼。', words: ['我', '要', '吃', '鱼'], tiles: ['我', '要', '吃', '鱼'], q: V('Bát Giới đói rồi. Giúp cậu ấy nói: “Tôi muốn ăn cá.”', 'Pigsy is starving. Help him say: “I want to eat fish.”') }, { k: 'cards' }] },
+  gate: { bg: 'night', npc: 'guard', timed: true, name: V('Cổng đêm', 'The Night Gate'), beats: [
+    { k: 'tell', hero: 'sandy', say: V('Đèn sắp cạn dầu. Phải qua núi trước khi đèn tắt!', 'The lamp is low on oil. We must cross before it goes out!') },
+    { k: 'meet', q: V('Chạm để nghe. Đèn chưa cháy lúc này.', 'Tap to hear each one. The lamp is not burning yet.'), items: [{ w: '左边', art: 'left' }, { w: '右边', art: 'right' }, { w: '山', art: 'mountain' }, { w: '月', art: 'moon' }] },
+    { k: 'listen', line: '走左边。', words: ['走', '左边'], q: V('Lính gác chỉ đường. Đi lối nào?', 'The guard gives directions. Which way?'), y: 400, opts: [
+      { art: 'left', ok: 1 }, { art: 'mountain', no: V('Bát Giới: “Trèo núi á? Bụng ta không đồng ý!”', 'Pigsy: “Climb the mountain? My belly says no!”') }, { art: 'right', no: V('Bát Giới: “Cộp! Đường cụt. Đó là 右边, bên phải.”', 'Pigsy: “Bonk! Dead end. That was 右边, the right side.”') }] },
+    { k: 'write', w: '火', q: V('Đèn yếu rồi! Viết 火 để châm lại lửa.', 'The lamp is fading! Write 火 to feed the flame.'), fx: 'fire', refill: .5 },
+    { k: 'read', note: '走右边。', words: ['走', '右边'], q: V('Một tờ giấy dán trên đá. Đọc rồi chọn lối.', 'A note is pinned to the rock. Read it and choose.'), y: 330, reveal: '走右边。', opts: [
+      { art: 'left', no: V('Đường Tăng: “Dơi! Cả đàn dơi! 左 là trái, 右 là phải.”', 'Tripitaka: “Bats! 左 is left, 右 is right.”') }, { art: 'moon', no: V('Đường Tăng: “Lên cung trăng thì xa quá.”', 'Tripitaka: “The moon is rather far.”') }, { art: 'right', ok: 1 }] },
+    { k: 'write', w: '门', q: V('Trước mặt chỉ có tường. Viết 门 để vẽ ra một cánh cổng!', 'There is only a wall. Write 门 and draw a gate into it!'), fx: 'gate' },
+    { k: 'build', line: '请开门。', words: ['请', '开', '门'], tiles: ['请', '开', '门', '山'], q: V('Nhờ lính gác mở cổng thật lịch sự. (Thừa một chữ!)', 'Politely ask the guard to open it. (One word is extra!)'), fx: 'open' }, { k: 'cards' }] },
+  river: { bg: 'rain', npc: 'villager', name: V('Bảy mươi hai phép biến', 'The Shapeshifter’s River'), beats: [
+    { k: 'talk', who: 'wukong', line: '青', words: ['青'], say: V('Chữ 青 đọc là qīng. Thêm một bộ phận, nó biến thành chữ khác!', '青 is said qīng. Add one part and it turns into something else!') },
+    { k: 'trans', want: '清', q: V('Sông đục ngầu. Thêm bộ phận nào để nước trong lại?', 'The river is muddy. Which part makes the water clear?'), no: { '晴': V('Ra 晴, trời nắng. Bùn chỉ khô lại thôi!', 'You made 晴, sunny. Now it is just warm mud!'), '请': V('Ra 请, xin mời. Dòng sông cúi chào rất lịch sự.', 'You made 请, please. The river bows politely.') } },
+    { k: 'write', w: '清', part: 3, q: V('Thêm ba giọt nước 氵 (thủy) vào 青.', 'Add three drops of water 氵 to 青.'), fx: 'clear', reveal: '水很清。', words: ['清', '很'] },
+    { k: 'trans', want: '晴', q: V('Mưa mãi không tạnh. Thêm gì để trời nắng?', 'It will not stop raining. Which part brings the sun?'), no: { '清': V('Ra 清, trong. Mưa trong vắt, nhưng vẫn là mưa!', 'You made 清, clear. Very clear rain, but still rain!'), '请': V('Ra 请, xin mời. Mưa tưởng được mời nên rơi thêm!', 'You made 请, please. The rain feels invited!') } },
+    { k: 'write', w: '晴', part: 4, q: V('Thêm mặt trời 日 (nhật) vào 青.', 'Add the sun 日 to 青.'), fx: 'sun', reveal: '天晴了。', words: ['晴', '天'] },
+    { k: 'trans', want: '请', q: V('Người lái đò dỗi, không chịu chở. Phải nói năng lịch sự!', 'The ferry keeper is sulking. Say it politely!'), no: { '清': V('Ra 清, trong. Ông ấy bảo: “Tôi đã tắm rồi!”', 'You made 清, clear. “I already had a bath!”'), '晴': V('Ra 晴, nắng. Ông ấy bảo: “Nắng thì tôi đi ngủ.”', 'You made 晴, sunny. “Then I will take a nap.”') } },
+    { k: 'write', w: '请', part: 2, q: V('Thêm lời nói 讠 (ngôn) vào 青.', 'Add speech 讠 to 青.'), fx: 'boat', reveal: '请', words: ['请'] },
+    { k: 'listen', line: '天晴了。', words: ['天', '晴'], q: V('Ba chữ nghe rất giống nhau. Ông lão vừa nói về cái gì?', 'These words sound alike. What did the villager just mention?'), y: 330, opts: [
+      { art: 'river', no: V('Bát Giới: “Nước trong là 清 qīng, thanh ngang.”', 'Pigsy: “Clear water is 清 qīng, a high flat tone.”') }, { art: 'sun', ok: 1 }, { art: 'boat', no: V('Bát Giới: “Lời mời là 请 qǐng, giọng xuống rồi lên.”', 'Pigsy: “Please is 请 qǐng, a dipping tone.”') }] },
+    { k: 'build', line: '水很清。', words: ['水', '很', '清'], tiles: ['水', '很', '清', '火'], q: V('Khen dòng sông: “Nước rất trong.” (Thừa một chữ!)', 'Praise the river: “The water is very clear.” (One word is extra!)') }, { k: 'cards' }] },
+};
+const ROAD = [{ stage: 'well', seal: '水' }, { stage: 'kitchen', seal: '饭' }, { camp: 1, seal: '鱼' }, { stage: 'gate', seal: '门' }, { stage: 'river', seal: '青' }, { camp: 1, seal: '茶' }, { boss: 1, seal: '吞' }];
+const nodeName = n => n.stage ? STAGES[n.stage].name : n.camp ? V('Chợ ma', 'Ghost Market') : NAMES.wordeater;
+const LANDS = [['村', V('Làng', 'Village')], ['市', V('Chợ', 'Market')], ['山', V('Núi Biến Hình', 'Shifting Peak')], ['江', V('Phố Sông', 'River City')], ['谎', V('Trấn Nói Dối', 'Town of Liars')], ['宫', V('Hoàng Cung', 'Royal Court')], ['战', V('Thành Ngữ', 'Idiom Field')], ['殿', V('Điện Học Sĩ', 'Scholars’ Hall')], ['寺', V('Chùa Kinh', 'Holy Library')]];
+
+// ---- A run: one node of the road being played -------------------------------------------------------------
+let scene, state, run = null, bits = [], shake = 0;
+const PADX = 355, PADY = 62, PADS = 420, GROUND = 500;
+function startNode(i) {
+  const n = ROAD[i], st = n.stage ? STAGES[n.stage] : null;
+  run = { i, n, st, kind: n.stage ? 'stage' : n.camp ? 'camp' : 'boss', b: -1, beat: null, won: [], fx: {}, t: 0, lamp: 1, hero: null, prev: null, heroT: 1, toast: null, bite: 0, recoil: 0, served: 0, clean: 0 };
+  if (run.kind === 'stage') run.beats = st.beats;
+  if (run.kind === 'camp') {
+    run.beats = [{ k: 'tell', hero: 'pigsy', say: V('Đêm xuống, ma đói tới ăn bánh chữ. Mỗi con gọi đúng chữ bạn yếu nhất!', 'Night falls and hungry ghosts want word-buns. Each orders the word you know least!') }]
+      .concat(weakest(tune.camp_orders).map((p, j) => order(p, ['lantern', 'umbrella', 'sleeves'][j % 3])), [{ k: 'cards' }]);
+  }
+  if (run.kind === 'boss') {
+    run.lamp = Math.min(1 + save.oil, 1 + tune.oil_max); run.lampMax = run.lamp; run.hp = run.hpMax = tune.boss_rounds; const L = weakest(8, [0]), Rr = weakest(8, [1]), Wr = weakest(8, [2], fromMemory), S = shuffle(['请喝水。', '我要吃鱼。', '水很清。', '我要茶。', '走左边。']);
+    const mk = [j => order(L[j % L.length], null, 1), j => order(Rr[j % Rr.length], null, 1), j => order(Wr[j % Wr.length], null, 1), j => sentence(S[j % S.length])];
+    run.beats = [{ k: 'tell', hero: 'wukong', say: V('Mỗi câu đúng kéo một chữ ra khỏi bụng nó. Đừng để đèn tắt!', 'Every right answer pulls a word out of its belly. Do not let the lamp go out!') }];
+    for (let j = 0; j < run.hp - 1; j++) run.beats.push(mk[j % 4](Math.floor(j / 4)));
+    run.beats.push(Object.assign(sentence('请开门。'), { last: 1, q: V('Hàm nó là một cánh cổng! Bảo nó: “Xin mở cửa.”', 'Its jaw is a gate! Tell it: “Please open the gate.”') }));
+  }
+  scene = 'play'; sfx.gong(); nextBeat();
+}
+/** From memory the boss asks only for short characters this player has already written whole. */
+const PRACTISED = Object.values(STAGES).flatMap(s => s.beats.filter(d => d.k === 'write' && !d.part).map(d => d.w));
+const fromMemory = w => HZ[WORDS[w].w].s.length <= tune.memory_strokes && (PRACTISED.includes(w) || save.words[w][2] > 0);
+/** One review question about a word, in its weakest skill. */
+function order(p, who, boss) {
+  const w = p.w, d = { who, words: [w], reveal: w, boss, y: 0 };
+  if (p.k === 2) return Object.assign(d, { k: 'write', w, blank: boss, q: V(`Viết chữ “${WORDS[w].vi}”${w.length > 1 ? ` (chữ ${WORDS[w].w} trong ${w})` : ''}.`, `Write “${WORDS[w].en}”${w.length > 1 ? ` (the ${WORDS[w].w} in ${w})` : ''}.`) });
+  const far = x => x !== w && !(WORDS[w].avoid || []).includes(x) && !(WORDS[x].avoid || []).includes(w);
+  let pool = shuffle(Object.keys(save.words).filter(far)); if (pool.length < 3) pool = pool.concat(shuffle(Object.keys(WORDS).filter(x => far(x) && !pool.includes(x))));
+  const hear = p.k === 0 && boss; // against the boss you match the sound to the character itself
+  d.opts = shuffle([w].concat(pool.slice(0, 3))).map(x => ({ [hear ? 'slip' : 'label']: x, ok: x === w ? 1 : 0, no: V(`Đó là ${x}: ${WORDS[x].vi}.`, `That is ${x}: ${WORDS[x].en}.`) }));
+  if (p.k === 0) return Object.assign(d, { k: 'listen', line: w, q: hear ? V('Nó gầm lên một từ. Chữ nào?', 'It roars a word. Which one?') : V('Con ma gọi món. Nghe và chọn đúng bánh.', 'The ghost orders. Listen and hand over the right bun.') });
+  return Object.assign(d, { k: 'read', note: w, q: boss ? V('Chữ này nghĩa là gì?', 'What does this word mean?') : V('Con ma chìa tờ giấy. Chữ này là bánh nào?', 'The ghost holds up a note. Which bun is it?') });
+}
+function sentence(line) {
+  const words = []; let s = line.replace(/[。！，]/g, ''); while (s) { const w = WORDS[s.slice(0, 2)] ? s.slice(0, 2) : s[0]; words.push(w); s = s.slice(w.length); }
+  const spare = shuffle(['火', '月', '不', '走', '门', '鱼'].filter(x => !words.includes(x)))[0];
+  return { k: 'build', line, words, tiles: words.concat(spare), boss: 1, q: V(`Nói: “${LINES[line].vi}”`, `Say: “${LINES[line].en}”`) };
+}
+function nextBeat() {
+  run.b++; const d = run.beats[run.b]; run.toast = null; if (!d) return finish();
+  const b = run.beat = { d, k: d.k, t: 0, miss: 0, done: false, doneT: 0, spoke: false };
+  const hero = d.hero || HERO[d.k] || (NAMES[d.who] && RIGS[d.who] && ['wukong', 'pigsy', 'tripitaka', 'sandy'].includes(d.who) ? d.who : null) || run.hero || 'wukong';
+  if (hero !== run.hero) { run.prev = run.hero; run.hero = hero; run.heroT = 0; }
+  if (d.opts) b.opts = layoutOpts(d.opts, d.y || 290);
+  if (d.k === 'trans') b.opts = ['清', '晴', '请'].map((c, i) => ({ charm: { '清': '氵', '晴': '日', '请': '讠' }[c], makes: c, ok: c === d.want, no: d.no[c], x: 410 + i * 155, y: 140, w: 120, h: 120 }));
+  if (d.k === 'meet') b.items = d.items.map((o, i) => ({ ...o, word: o.w, x: 380 + i * 160, y: 270, w: 140, h: 130, got: false }));
+  if (d.k === 'build') { let o; do o = shuffle(d.tiles); while (o.join('') === d.words.join('')); b.tiles = o.map(w => ({ w, at: -1 })); b.slots = d.words.length; }
+  if (d.k === 'write') {
+    const ch = WORDS[d.w].w, n = HZ[ch].s.length, part = d.part || n, s = (save.words[d.w] || [0, 0, 0])[2];
+    b.w = { ch, n: part, cur: 0, pts: null, miss: 0, bad: 0, helped: 0, guide: d.blank ? 0 : s >= tune.guide_fades_at ? 0 : s >= 1 ? 1 : 2, demo: -1, sweep: 1 }; if (b.w.guide === 2) b.w.demo = 0;
+  }
+  if (d.k === 'cards') { sfx.win(); burst(560, 250, 60); if (run.kind === 'camp') { save.oil = Math.min(tune.oil_max, save.oil + run.clean * tune.oil_gain); store(); } }
+}
+function layoutOpts(opts, y) {
+  const n = opts.length, o0 = opts[0], size = o0.label ? [200, 112] : o0.slip ? [116, 170] : o0.sign ? [140, 190] : [132, 128];
+  return opts.map((o, i) => {
+    let x = 560 + (i - (n - 1) / 2) * (o.slip ? 140 : o.sign ? 190 : 165), yy = y;
+    if (o.label) { x = 440 + (i % 2) * 206; yy = 175 + Math.floor(i / 2) * 130 + 60; } else if (o.slip && n === 4) x = 350 + i * 140;
+    return { ...o, x, y: yy, w: size[0], h: size[1] };
+  });
+}
+const waiting = () => run.beat && !run.beat.done && ['listen', 'read', 'write', 'build', 'trans'].includes(run.beat.k);
+function solve(x = 560, y = 260) {
+  const b = run.beat, d = b.d, skill = { listen: 0, read: 1, write: 2 }[b.k], clean = b.miss === 0 && !(b.w && b.w.helped);
+  b.done = true; b.doneT = 0; run.toast = null; sfx.good(); burst(x, y, 34); if (clean) run.clean++;
+  if (skill != null && b.k !== 'write') award(d.words, skill, clean); if (b.k === 'write') { award([d.w], 2, clean); if (d.words) for (const w of d.words) if (!(w in save.words)) award([w], 1, false); }
+  if (b.k === 'build') award(d.words, 1, clean);
+  if (d.fx) run.fx[d.fx] = run.t; if (d.refill) run.lamp = Math.min(1, run.lamp + d.refill); else run.lamp = Math.min(run.lampMax || 1, run.lamp + tune.hit_gain);
+  if (run.kind === 'camp') run.served++;
+  if (run.kind === 'boss') { run.hp--; run.recoil = 1; run.flying = { ch: d.words[0], t: 0 }; shake = .5; if (d.last) { run.fx.free = run.t; for (let i = 0; i < 5; i++) burst(960 + i * 30, 220, 26); } }
+  const said = d.line || d.reveal; if (said && b.k !== 'listen') say(said);
+}
+function wrong(msg) {
+  const b = run.beat; b.miss++; sfx.bad(); shake = .6; run.toast = msg; run.hurt = 1;
+  const soft = run.kind !== 'boss' && !(run.st && run.st.timed); run.lamp -= tune.miss_cost; if (soft) run.lamp = Math.max(.4, run.lamp);
+  if (run.kind === 'boss') { run.bite = 1; sfx.bite(); }
+}
+function lampOut() {
+  if (run.kind === 'boss') { scene = 'over'; overT = 0; sfx.bite(); state.gained = ''; return; }
+  run.lamp = .6; run.b--; nextBeat(); run.toast = V('Đèn tắt! Sa Tăng châm lại. Thử lại nhé.', 'The lamp went out! Sandy relights it. Try again.'); sfx.gong();
+}
+function finish() {
+  const first = save.done <= run.i; save.done = Math.max(save.done, run.i + 1); store();
+  if (run.kind === 'boss') { save.oil = 0; store(); scene = 'results'; overT = 0; sfx.win(); } else { scene = 'map'; mapSel = first ? Math.min(run.i + 1, ROAD.length - 1) : run.i; }
+}
+function burst(x, y, n) { for (let i = 0; i < n; i++) { const a = rng() * 6.28, v = 80 + rng() * 260; bits.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 120, r: rng() * 6, vr: rng() * 8 - 4, s: 5 + rng() * 7, t: .8 + rng() * .8, k: ['petal', 'dia', 'curl'][i % 3], c: [GOLD, '#fff1c2', VERM, '#2fb58c'][i % 4] }); } }
+
+// ---- Writing: a stroke is compared with the character's own centre line -----------------------------------
+const toUnit = p => [(p.x - PADX) / PADS * 1024, 900 - (p.y - PADY) / PADS * 1024];
+function resample(pts, n) {
+  const L = [0]; for (let i = 1; i < pts.length; i++) L.push(L[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  const tot = L[L.length - 1], out = []; let j = 1;
+  for (let i = 0; i < n; i++) { const d = tot * i / (n - 1); while (j < pts.length - 1 && L[j] < d) j++; const a = pts[j - 1] || pts[0], b = pts[j] || pts[0], s = (L[j] || 0) - (L[j - 1] || 0), k = s ? clamp((d - L[j - 1]) / s, 0, 1) : 0; out.push([a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k]); }
+  return { pts: out, len: tot };
+}
+const gap = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
+const strokeGap = (pts, median) => { const a = resample(pts, 20).pts, b = resample(median, 20).pts; return a.reduce((n, p, i) => n + gap(p, b[i]) / 20, 0); };
+/** True when the drawn points follow the median: close, about as long, and heading the same way.
+ *  Direction and length are read from a few points, so a shaky hand or finger is forgiven. */
+function strokeMatches(pts, median, ease = 1) {
+  if (resample(pts, 4).len < 30) return false;
+  const a = resample(pts, 6).pts, b = resample(median, 6).pts, la = resample(a, 2).len, lb = resample(b, 2).len, short = lb < 260; let dir = 0;
+  for (let i = 1; i < 6; i++) { const u = [a[i][0] - a[i - 1][0], a[i][1] - a[i - 1][1]], v = [b[i][0] - b[i - 1][0], b[i][1] - b[i - 1][1]]; dir += (u[0] * v[0] + u[1] * v[1]) / ((Math.hypot(...u) * Math.hypot(...v)) || 1) / 5; }
+  const ratio = la / lb;
+  return strokeGap(pts, median) < 145 * ease && dir > (short ? .3 : .45) && gap(a[0], b[0]) < 210 * ease && gap(a[5], b[5]) < 230 * ease && ratio > (short ? .3 : .5) / ease && ratio < (short ? 3.2 : 1.8) * ease;
+}
+/** The current stroke, unless the drawing plainly sits on a later one. */
+function fitsCurrent(pts, M, cur, n) {
+  if (!strokeMatches(pts, M[cur], tune.stroke_leniency)) return false; const own = strokeGap(pts, M[cur]);
+  for (let i = cur + 1; i < n; i++) if (strokeMatches(pts, M[i], tune.stroke_leniency) && strokeGap(pts, M[i]) < own * .5) return false; return true;
+}
+function endStroke() {
+  const b = run.beat, w = b.w, pts = w.pts.map(toUnit); w.pts = null; if (pts.length < 2) return; const M = HZ[w.ch].m;
+  if (fitsCurrent(pts, M, w.cur, w.n)) return inkStroke();
+  if (resample(pts, 4).len < 30) return; // a tap, not a stroke
+  let msg = V('Chưa đúng nét. Nhìn chấm đỏ rồi thử lại.', 'Not quite. Start at the red dot and try again.');
+  if (strokeMatches(pts.slice().reverse(), M[w.cur], tune.stroke_leniency)) msg = V('Đúng nét, nhưng ngược chiều! Bắt đầu từ đầu kia.', 'Right stroke, wrong way! Start from the other end.');
+  else for (let i = w.cur + 1; i < w.n; i++) if (strokeMatches(pts, M[i], tune.stroke_leniency)) { msg = V('Nét đó để lát nữa. Còn một nét đi trước.', 'That stroke comes later. Another one goes first.'); break; }
+  w.miss++; w.bad++; w.demo = w.miss >= tune.hint_after ? 0 : w.demo; w.dot = true; run.toast = msg; sfx.bad();
+  if (w.bad === 3) { wrong(msg); if (run.lamp <= 0) return; } else if (run.kind === 'boss') { run.lamp -= tune.miss_cost / 3; }
+}
+function inkStroke() {
+  const b = run.beat, w = b.w; sfx.stroke(w.cur); w.cur++; w.miss = 0; w.dot = false; w.sweep = 0; w.demo = w.guide === 2 ? 0 : -1; run.toast = null;
+  if (w.cur >= w.n) solve(PADX + PADS / 2, PADY + PADS / 2);
+}
+
+// ---- Buttons and choices -----------------------------------------------------------------------------------------
+const UI = { cont: V('Tiếp tục', 'Continue'), again: V('Nghe lại', 'Hear again'), slow: V('Nghe chậm', 'Slowly'), help: V('Vẽ giúp một nét', 'Draw one for me'), map: V('Bản đồ', 'Map') };
+function playButtons() {
+  const b = run.beat, out = [], add = (label, code, act, hot) => out.push({ x: 1140, y: 576 + out.length * 48, w: 188, h: 42, label, code, act, hot }); if (!b) return out;
+  if ((b.done && run.kind !== 'boss') || ['tell', 'talk', 'cards'].includes(b.k) || (b.k === 'meet' && b.items.every(o => o.got))) add(UI.cont, 'Enter', go, true);
+  const line = (b.k === 'listen' || b.done || b.k === 'talk') && (b.d.line || b.d.reveal);
+  if (line) { add(UI.again, 'Space', () => say(line)); add(UI.slow, 'KeyS', () => say(line, true)); }
+  if (b.k === 'write' && !b.done) add(UI.help, 'KeyH', () => { if (!b.w.helped++ && run.kind === 'boss') run.lamp -= tune.miss_cost; inkStroke(); });
+  return out;
+}
+const KEYNAME = { Enter: 'Enter', Space: 'Space', KeyS: 'S', KeyH: 'H', KeyM: 'M', KeyL: 'L', KeyP: 'P', KeyN: 'N', KeyR: 'R' };
+const hud = () => [
+  { x: 1204, y: 25, w: 52, h: 34, icon: 'pause', code: 'KeyP', act: () => { if (scene === 'play') scene = 'pause'; else if (scene === 'pause') scene = 'play'; }, only: ['play', 'pause'] },
+  { x: 1146, y: 25, w: 52, h: 34, icon: 'mute', code: 'KeyM', act: () => setMuted(!muted) },
+  { x: 1072, y: 25, w: 82, h: 34, label: save.lang === 'vi' ? 'VI | en' : 'vi | EN', code: 'KeyL', act: () => { save.lang = save.lang === 'vi' ? 'en' : 'vi'; document.documentElement.lang = save.lang; store(); } },
+].filter(o => !o.only || o.only.includes(scene));
+function go() { sfx.tap(); if (run.beat.k === 'talk') for (const w of run.beat.d.words) if (!(w in save.words)) { seen(w); run.won.push(w); } nextBeat(); }
+function choose(i) {
+  const b = run.beat, o = b.opts[i]; if (!o || o.gone || b.done) return; if (o.ok) return solve(o.x, o.y);
+  o.gone = true; b.madeWrong = o.makes; wrong(o.no); if (b.k === 'listen') b.spoke = false, b.t = -.6;
+}
+function meetTap(i) { const o = run.beat.items[i]; if (!o) return; o.got = true; o.pop = 1; for (const w of [o.word, o.with]) if (w && !(w in save.words)) { seen(w); run.won.push(w); } sfx.tap(); say(o.with ? o.word + o.with : o.word); }
+function tileTap(i) {
+  const b = run.beat, t = b.tiles[i]; if (!t || b.done) return; sfx.tap();
+  if (t.at >= 0) { t.at = -1; return; }
+  const used = b.tiles.map(x => x.at); let s = 0; while (used.includes(s)) s++; if (s >= b.slots) return; t.at = s; say(t.w);
+  if (b.tiles.filter(x => x.at >= 0).length < b.slots) return;
+  const got = Array.from({ length: b.slots }, (_, k) => b.tiles.find(x => x.at === k)); if (got.every((x, k) => x.w === b.d.words[k])) return solve(560, 200);
+  let keep = 0; while (got[keep].w === b.d.words[keep]) keep++; got.slice(keep).forEach(x => { x.at = -1; });
+  wrong(keep ? V('Phần đầu đúng rồi. Xếp lại phần sau.', 'The start is right. Try the rest again.') : V('Sa Tăng gãi đầu: “Hành lý lộn xộn quá.”', 'Sandy scratches his head: “The luggage is all mixed up.”'));
+}
+const tileBox = (b, i) => { const t = b.tiles[i], n = b.tiles.length; return t.at >= 0 ? { x: 560 + (t.at - (b.slots - 1) / 2) * 122, y: 190, w: 108, h: 108 } : { x: 560 + (i - (n - 1) / 2) * 122, y: 380, w: 108, h: 108 }; };
+const inside = (p, o) => Math.abs(p.x - o.x) <= o.w / 2 && Math.abs(p.y - o.y) <= o.h / 2;
+function clickAt(p, list) { const o = list.find(o => inside(p, o)); if (o) { o.act(); return true; } return false; }
+
+// ---- Scenes ------------------------------------------------------------------------------------------------------------
+let mapSel = 0, overT = 0;
+const nodeAt = i => ({ x: 150 + i * 163, y: 470 + Math.sin(i * 1.5) * 34, w: 130, h: 130 });
+const titleButtons = () => [{ x: 640, y: 574, w: 280, h: 52, label: save.done ? V('Đi tiếp', 'Continue the journey') : V('Bắt đầu', 'Start'), code: 'Enter', act: () => { sfx.gong(); if (save.done) { scene = 'map'; mapSel = Math.min(save.done, ROAD.length - 1); } else startNode(0); }, hot: true }]
+  .concat(save.done ? [{ x: 640, y: 628, w: 280, h: 40, label: V('Chơi lại từ đầu', 'Start over'), code: 'KeyN', act: () => { save = fresh(save.lang); store(); startNode(0); } }] : []);
+const mapButtons = () => [{ x: 1120, y: 652, w: 230, h: 52, label: V('Lên đường', 'Go'), code: 'Enter', act: () => startNode(mapSel), hot: true }];
+const overButtons = () => [{ x: 640, y: 470, w: 330, h: 58, label: V('Thắp lại đèn, đánh tiếp', 'Relight the lamp, fight again'), code: 'Enter', act: () => startNode(ROAD.length - 1), hot: true }, { x: 640, y: 536, w: 330, h: 44, label: V('Về bản đồ (vào chợ ma lấy dầu)', 'To the map (earn oil at the market)'), code: 'KeyN', act: () => { scene = 'map'; mapSel = 5; } }];
+const resultButtons = () => [{ x: 640, y: 650, w: 280, h: 52, label: UI.map, code: 'Enter', act: () => { scene = 'map'; mapSel = ROAD.length - 1; }, hot: true }];
+const pauseButtons = () => [{ x: 640, y: 380, w: 300, h: 54, label: V('Chơi tiếp', 'Resume'), code: 'Escape', act: () => { scene = 'play'; }, hot: true }, { x: 640, y: 446, w: 300, h: 48, label: UI.map, code: 'KeyN', act: () => { scene = 'map'; mapSel = Math.min(run.i, save.done); } }];
+function reset() { seed = Number(params.get('seed')) || CONFIG.seed; state = { t: 0, score: 0, gained: '', lamp: 1 }; }
+function useButtons(list) { for (const o of list) if (pressed(o.code)) { hit.delete(o.code); o.act(); return true; } return false; }
+function menu(list) { const all = hud().concat(list()); if (useButtons(all)) return; const at0 = scene; for (const e of queue) { ptr.x = e.x; ptr.y = e.y; if (e.k === 'down' && scene === at0) clickAt(e, hud().concat(list())); } queue = []; }
+const scenes = {
+  figures: { update(dt) { state.t += dt; queue = []; }, draw() { drawFigures(); } },
+  title: { update(dt) { state.t += dt; menu(titleButtons); }, draw() { drawTitle(); } },
+  map: {
+    update(dt) {
+      state.t += dt; const top = Math.min(save.done, ROAD.length - 1); if (pressed('ArrowRight')) mapSel = Math.min(top, mapSel + 1); if (pressed('ArrowLeft')) mapSel = Math.max(0, mapSel - 1);
+      for (const e of queue) if (e.k === 'down') ROAD.forEach((_, i) => { if (i <= top && inside(e, nodeAt(i))) { mapSel = i; sfx.tap(); } }); menu(mapButtons);
+    }, draw() { drawMap(); } },
+  play: { update: playStep, draw() { drawPlay(); } },
+  pause: { update() { if (pressed('KeyP')) { hit.delete('KeyP'); scene = 'play'; return; } menu(pauseButtons); }, draw() { drawPlay(); veil(.6); text(T(V('Tạm nghỉ', 'Paused')), 640, 290, 54, '#ffe9c4', 'center', SERIF, 'bold'); buttons(pauseButtons().concat(hud())); } },
+  over: { update(dt) { state.t += dt; overT += dt; if (pressed('KeyR')) { hit.delete('KeyR'); return startNode(ROAD.length - 1); } menu(overButtons); }, draw() { drawPlay(); drawOver(); } },
+  results: { update(dt) { state.t += dt; overT += dt; menu(resultButtons); }, draw() { drawResults(); } },
+};
+function playStep(dt) {
+  const r = run, b = r.beat; r.t += dt; b.t += dt; r.heroT = Math.min(1, r.heroT + dt * 1.8); talkT = Math.max(0, talkT - dt); for (const k of ['bite', 'recoil', 'hurt']) r[k] = Math.max(0, (r[k] || 0) - dt * 1.6);
+  if (r.flying) { r.flying.t += dt; if (r.flying.t > 1.1) r.flying = null; }
+  if (b.items) for (const o of b.items) o.pop = Math.max(0, (o.pop || 0) - dt * 2); if (b.done) b.doneT += dt;
+  if (b.w) { b.w.sweep = Math.min(1, b.w.sweep + dt * 3.2); if (b.w.demo >= 0) b.w.demo = (b.w.demo + dt * .8) % 1.5; }
+  const open = r.t > .9; if (open && !b.spoke && b.t > .35) { b.spoke = true; if (b.k === 'listen' || b.k === 'talk') say(b.d.line); }
+  if (open && waiting() && (r.kind === 'boss' || (r.st && r.st.timed))) r.lamp -= dt / (r.kind === 'boss' ? tune.boss_burn : tune.gate_burn);
+  if (r.kind === 'boss' && b.done && b.doneT > (b.d.last ? 3.2 : 1.5)) return nextBeat();
+  if (r.lamp <= 0) { queue = []; return lampOut(); }
+  if (useButtons(hud()) || scene !== 'play') { queue = []; return; }
+  if (open && useButtons(playButtons())) { queue = []; return; }
+  for (let i = 0; i < 9; i++) if (open && pressed('Digit' + (i + 1))) { if (b.opts) choose(i); else if (b.items) meetTap(i); else if (b.tiles) tileTap(i); break; }
+  const evs = queue; queue = [];
+  for (const e of evs) {
+    ptr.x = e.x; ptr.y = e.y; const c = run.beat; if (scene !== 'play') return;
+    if (c.w && !c.done && open) {
+      if (e.k === 'down' && inside(e, { x: PADX + PADS / 2, y: PADY + PADS / 2, w: PADS + 20, h: PADS + 20 })) { c.w.pts = [e]; continue; }
+      if (e.k === 'move' && c.w.pts) { const l = c.w.pts[c.w.pts.length - 1]; if (Math.hypot(e.x - l.x, e.y - l.y) > 2) c.w.pts.push(e); continue; }
+      if (e.k === 'up' && c.w.pts) { endStroke(); if (run.lamp <= 0) return lampOut(); continue; }
+      if (e.k === 'cancel') { c.w.pts = null; continue; }
+    }
+    if (e.k !== 'down') continue; if (clickAt(e, hud())) continue; if (!open) continue; if (clickAt(e, playButtons())) continue;
+    if (c.opts && !c.done) { const i = c.opts.findIndex(o => inside(e, o)); if (i >= 0) choose(i); } else if (c.items) { const i = c.items.findIndex(o => inside(e, o)); if (i >= 0) meetTap(i); } else if (c.tiles) { const i = c.tiles.findIndex((_, i) => inside(e, tileBox(c, i))); if (i >= 0) tileTap(i); }
+  }
+}
+
+// ---- Drawing: the cloth screen, the frame and the scenery --------------------------------------------------------------------
+const sheets = {};
+function sheet(key, draw) { const k = key + R; if (!sheets[k]) { const a = document.createElement('canvas'); a.width = Math.round(W * R); a.height = Math.round(H * R); const c = a.getContext('2d'); c.scale(R, R); draw(c); sheets[k] = a; } ctx.drawImage(sheets[k], 0, 0, W, H); }
+const SKY = { day: ['#fff0a8', '#ffc04f', '#f0683f', '#c4315a'], dusk: ['#ffe9a0', '#ff9d4a', '#e8475a', '#8f2a68'], night: ['#ffe0a8', '#f08a78', '#9a4a96', '#3a2a78'], rain: ['#e6f0c0', '#8fcfae', '#3f9aa0', '#28507f'], camp: ['#ffdf98', '#ff8a4f', '#b0407a', '#40246f'], boss: ['#ffd08a', '#f2604a', '#a02a6a', '#2a1a5c'] };
+function cloud(c, x, y, s, col) { c.save(); c.translate(x, y); c.scale(s, s); shape(c, 'M-70,18 C-92,10 -84,-14 -62,-10 C-60,-34 -24,-38 -16,-18 C-4,-40 34,-34 32,-10 C56,-20 78,0 64,18Z', col, 2.5); cut(c, 'curl', -46, 4, 11); cut(c, 'curl', -4, -8, 13); cut(c, 'curl', 42, 4, 10); c.restore(); }
+function cloth(c, k) {
+  const s = SKY[k], g = c.createRadialGradient(600, 250, 40, 600, 280, 760); s.forEach((v, i) => g.addColorStop([0, .32, .68, 1][i], v)); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.globalAlpha = .06; c.fillStyle = '#5a1020'; for (let x = 0; x < W; x += 4) c.fillRect(x, 0, 1, H); for (let y = 0; y < H; y += 4) c.fillRect(0, y, W, 1); c.globalAlpha = 1;
+  const far = { day: '#e98a4a', dusk: '#c8506a', night: '#7a4a9c', rain: '#4f9f98', camp: '#9a3f78', boss: '#6a2470' }[k];
+  c.globalAlpha = .5; shape(c, 'M0,420 C80,330 120,300 170,250 C220,310 250,330 300,360 C350,250 400,220 450,170 C510,250 560,310 640,370 C720,300 760,280 810,230 C880,300 930,330 990,360 C1050,290 1100,250 1150,220 C1210,290 1250,330 1280,360 L1280,540 L0,540Z', far, 2.5);
+  c.globalAlpha = .75; shape(c, 'M0,470 C100,410 160,400 240,430 C330,380 420,390 500,440 C620,400 720,410 800,445 C900,400 1010,390 1090,430 C1160,410 1230,410 1280,430 L1280,540 L0,540Z', far, 2.5); for (const [x, y] of [[170, 300], [450, 230], [810, 285], [1150, 275]]) { cut(c, 'curl', x - 6, y + 26, 20, .2); cut(c, 'moon', x + 34, y + 62, 14, .8); } c.globalAlpha = 1;
+  cloud(c, 230, 120, .9, 'rgba(255,244,214,.75)'); cloud(c, 1000, 110, 1.1, 'rgba(255,236,206,.7)'); cloud(c, 720, 90, .6, 'rgba(255,244,214,.6)');
+  shape(c, 'M0,496 C160,486 320,502 480,494 C700,484 900,502 1280,490 L1280,560 L0,560Z', { day: '#a8452c', dusk: '#8a2f44', night: '#3c2a6a', rain: '#2c5f6a', camp: '#5a2358', boss: '#321a58' }[k], 3); for (let x = 30; x < W; x += 58) cut(c, 'curl', x, 512, 11, 0, 'rgba(255,225,150,.75)');
+}
+function theatre(c) { // the carved frame, the swag and the side drapes
+  const hole = new Path2D('M0,0 H1280 V720 H0Z M44,44 V524 H1236 V44Z'); c.fillStyle = '#4a0f1e'; c.fill(hole, 'evenodd'); c.strokeStyle = GOLD; c.lineWidth = 3; c.strokeRect(42, 42, 1196, 484); c.lineWidth = 1.5; c.strokeRect(34, 34, 1212, 500);
+  for (let y = 80; y < 520; y += 44) for (const x of [18, 1262]) { cut(c, 'flower', x, y, 11, 0, '#c9862a'); cut(c, 'dia', x, y + 22, 5, 0, '#8f3a2a'); }
+  for (let i = 0; i < 8; i++) { const x = 44 + i * 149; shape(c, `M${x},42 C${x + 20},84 ${x + 129},84 ${x + 149},42Z`, i % 2 ? '#c32738' : '#a81d33', 2.5); line(c, `M${x + 12},50 C${x + 40},76 ${x + 109},76 ${x + 137},50`, 2, '#f2b32c'); }
+  for (const f of [1, -1]) { c.save(); if (f < 0) { c.translate(1280, 0); c.scale(-1, 1); } shape(c, 'M42,42 L96,42 C84,120 74,160 58,206 C66,220 62,230 56,236 C70,330 72,440 66,526 L42,526Z', '#b3202f', 3); line(c, 'M60,48 C60,110 54,160 48,200 M78,48 C74,120 62,170 54,204 M52,240 C58,340 58,440 54,520', 2, '#7a1220'); shape(c, 'M40,196 L66,204 L64,222 L40,226Z', GOLD, 2.5); c.restore(); }
+  c.fillStyle = '#2a0a14'; c.fillRect(0, 534, W, 186); c.strokeStyle = GOLD; c.lineWidth = 2; c.strokeRect(14, 542, 1252, 168); for (const [x, y, r] of [[26, 554, 0], [1254, 554, 1.57], [1254, 698, 3.14], [26, 698, 4.71]]) cut(c, 'curl', x, y, 8, r, GOLD);
+}
+function glow(v) { const f = .9 + Math.sin(state.t * 9) * .03 + Math.sin(state.t * 23) * .02, g = ctx.createRadialGradient(560, 240, 20, 560, 260, 520); g.addColorStop(0, `rgba(255,250,210,${.5 * f * v})`); g.addColorStop(1, 'rgba(255,220,120,0)'); ctx.fillStyle = g; ctx.fillRect(44, 44, 1192, 480); }
+function dim(v) { const d = clamp(1 - v, 0, 1) * .82; if (d < .02) return; const g = ctx.createRadialGradient(560, 260, 60 + v * 160, 560, 280, 620); g.addColorStop(0, `rgba(24,4,30,${d * .55})`); g.addColorStop(1, `rgba(14,2,22,${d})`); ctx.fillStyle = g; ctx.fillRect(44, 44, 1192, 480); }
+function veil(a) { ctx.fillStyle = `rgba(26,6,13,${a})`; ctx.fillRect(0, 0, W, H); }
+const tip = o => ptr.x >= 0 && inside(ptr, o);
+function button(o) {
+  const hot = tip(o); ctx.save(); ctx.translate(o.x, o.y); const w = o.w / 2, h = o.h / 2, d = `M${-w + 9},${-h} L${w - 9},${-h} Q${w - 9},${-h + 9} ${w},${-h + 9} L${w},${h - 9} Q${w - 9},${h - 9} ${w - 9},${h} L${-w + 9},${h} Q${-w + 9},${h - 9} ${-w},${h - 9} L${-w},${-h + 9} Q${-w + 9},${-h + 9} ${-w + 9},${-h}Z`;
+  shape(ctx, d, o.hot ? (hot ? '#ffcf5a' : GOLD) : hot ? '#8a2438' : '#64182a', 2.5); if (!o.hot) line(ctx, d, 1.5, '#c9862a'); const col = o.hot ? '#3a0c16' : '#ffe9c4';
+  if (o.icon === 'pause') { ctx.fillStyle = col; ctx.fillRect(-8, -9, 5, 18); ctx.fillRect(3, -9, 5, 18); }
+  if (o.icon === 'mute') { shape(ctx, 'M-14,-5 L-7,-5 L2,-12 L2,12 L-7,5 L-14,5Z', col, 0); line(ctx, muted ? 'M7,-6 L17,6 M17,-6 L7,6' : 'M7,-6 C11,-2 11,2 7,6 M12,-10 C19,-3 19,3 12,10', 2.5, col); }
+  if (o.label) { const k = o.w >= 180 && KEYNAME[o.code]; fitText(T(o.label), k ? -w + 16 : 0, 1, o.h > 50 ? 23 : 18, col, o.w - (k ? 84 : 14), k ? 'left' : 'center', FONT, 'bold'); if (k) text(k, w - 14, 1, 17, o.hot ? '#5a2310' : '#f0c98a', 'right'); }
+  ctx.restore();
+}
+const buttons = l => l.forEach(button);
+
+// ---- Drawing: puppets in play ----------------------------------------------------------------------------------------------------
+function pose(name, t, m = {}) {
+  const p = { head: Math.sin(t * 1.7) * .05, bU: Math.sin(t * 1.3) * .08, fU: Math.sin(t * 1.5 + 1) * .07, fF: Math.sin(t * 1.9) * .06, plume: Math.sin(t * 1.6) * .09, plume2: Math.sin(t * 1.6 + .7) * .09, tail: Math.sin(t * 2.1) * .12, ear: Math.sin(t * 1.2) * .05, earB: Math.sin(t * 1.2 + .6) * .05, pole: Math.sin(t * 1.4) * .04, dy: 0, dx: 0 };
+  if (RIGS[name].float) p.dy = Math.sin(t * 1.8) * 9 - 10; if (RIGS[name].hop) p.dy = -Math.abs(Math.sin(t * 3)) * 16;
+  if (m.talk) { p.head += Math.sin(t * 14) * .07; p.fU += Math.sin(t * 7) * .22 - .15; if (RIGS[name].float) p.lean = Math.sin(t * 9) * .06; }
+  if (m.happy) { p.dy -= Math.abs(Math.sin(t * 7)) * 26; p.fU -= .8 + Math.sin(t * 12) * .25; p.bU -= .5; p.legF = Math.sin(t * 7) * .3; p.legB = -Math.sin(t * 7) * .3; }
+  if (m.hurt) { p.lean = -.16 * m.hurt; p.dx = Math.sin(t * 50) * 6 * m.hurt; p.head += .2 * m.hurt; }
+  if (m.listen) { p.ear += 1.25 + Math.sin(t * 10) * .12; p.earB -= .9; p.head += .12; p.bU -= .3; }
+  if (m.read) { p.head += .12; p.fU -= .15; } if (m.write) { p.fU += Math.sin(t * 6) * .3 - .35; p.lean = Math.sin(t * 3) * .03; }
+  if (m.sad) { p.head += .28; p.lean = .07; } return p;
+}
+function heroes() {
+  const r = run, b = r.beat, t = r.t, m = { hurt: r.hurt, happy: b.done && b.doneT < 1.3, listen: b.k === 'listen' && !b.done, read: b.k === 'read', write: b.k === 'write' || b.k === 'trans', talk: b.k === 'talk' && b.d.who === r.hero && talkT > 0 };
+  const e = ease(r.heroT); if (r.prev && r.heroT < 1) puppet(ctx, r.prev, 190 - e * 330, GROUND, pose(r.prev, t, {}), { flip: true }); puppet(ctx, r.hero, 190 - (1 - e) * 330 * (r.prev || r.t > .9 ? 1 : 0), GROUND, pose(r.hero, t, m));
+}
+const fx = k => run.fx[k] == null ? 0 : ease((run.t - run.fx[k]) / 1.3);
+const spr = (key, box, d) => put(ctx, sprite(key, box, d));
+function scenery() {
+  const r = run, t = r.t, k = r.n.stage;
+  if (k === 'well') {
+    const w = fx('water'); ctx.save(); ctx.translate(905, 470);
+    if (w > 0) for (let i = 0; i < 9; i++) { const p = (t * .8 + i / 9) % 1, s = i % 2 ? 1 : -1; ctx.globalAlpha = w * (1 - p * .6); ctx.save(); ctx.translate(s * p * (24 + i * 7), -50 - Math.sin(p * Math.PI) * (110 + i * 9) * w); ctx.scale(1.2, 1.2); shape(ctx, 'M0,-14 C9,0 9,9 0,11 C-9,9 -9,0 0,-14Z', '#46b5e8', 2); ctx.restore(); } ctx.globalAlpha = 1;
+    spr('well', [-86, -210, 86, 40], c => { line(c, 'M-60,-30 L-60,-150 M60,-30 L60,-150', 9); line(c, 'M-60,-30 L-60,-150 M60,-30 L60,-150', 4, '#a4552a'); shape(c, 'M-84,-142 C-60,-152 -46,-176 -36,-196 L36,-196 C46,-176 60,-152 84,-142Z', JADE); row(c, 'slit', -40, -164, 40, -164, 6, 9, 1.57); shape(c, 'M-62,-44 L62,-44 L70,34 L-70,34Z', '#8d8aa6'); for (let y = 0; y < 3; y++) for (let x = 0; x < 4; x++) cut(c, 'moon', -44 + x * 28 + (y % 2) * 8, -20 + y * 20, 7, 1.57); shape(c, 'M-72,-54 L72,-54 L70,-40 L-70,-40Z', '#b3b0cc'); });
+    if (w > 0) { ctx.globalAlpha = w; shape(ctx, 'M-60,-50 C-40,-64 -24,-42 -4,-54 C18,-66 38,-42 60,-52 L58,-40 L-58,-40Z', '#46b5e8', 2.5); ctx.globalAlpha = 1; } ctx.restore();
+  }
+  if (k === 'kitchen') { ctx.save(); ctx.translate(900, 470); spr('stove', [-90, -70, 90, 36], c => { shape(c, 'M-80,-40 L80,-40 L86,32 L-86,32Z', '#b8452f'); shape(c, 'M-28,32 C-28,-14 28,-14 28,32Z', INK); shape(c, 'M-14,30 C-18,6 -4,8 0,-8 C6,8 18,8 14,30Z', '#ff8a1f', 2); shape(c, 'M-60,-64 L60,-64 C58,-36 30,-34 0,-34 C-30,-34 -58,-36 -60,-64Z', '#4a5a86'); row(c, 'flower', -62, 0, 62, 0, 2, 14); }); const w = fx('rice'); if (w > 0) { ctx.save(); ctx.translate(0, -62); ctx.scale(w, w); spr('mound', [-60, -60, 60, 10], c => { shape(c, 'M-54,4 C-50,-60 50,-60 54,4Z', '#fffaf0'); for (let i = 0; i < 14; i++) cut(c, 'petal', -36 + (i * 23) % 74, -6 - (i * 13) % 34, 4, i, '#e0cfa8'); }); ctx.restore(); } for (let i = 0; i < 3; i++) { ctx.globalAlpha = .5; line(ctx, `M${-24 + i * 24},${-84 - w * 26} q${Math.sin(t * 2 + i) * 14},-18 0,-34 q${-Math.sin(t * 2 + i) * 14},-16 0,-30`, 5, '#fff6dc'); ctx.globalAlpha = 1; } ctx.restore(); }
+  if (k === 'gate') {
+    prop(ctx, 'moon', 770, 130, 1); ctx.save(); ctx.translate(900, 480); spr('wall', [-110, -260, 110, 24], c => { shape(c, 'M-104,20 L-104,-226 L-78,-226 L-78,-250 L-46,-250 L-46,-226 L-16,-226 L-16,-250 L16,-250 L16,-226 L46,-226 L46,-250 L78,-250 L78,-226 L104,-226 L104,20Z', '#6a5a9c'); for (let y = 0; y < 8; y++) line(c, `M-102,${-196 + y * 28} L102,${-196 + y * 28}`, 1.5); for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++) line(c, `M${-76 + x * 50 + (y % 2) * 24},${-196 + y * 28} l0,26`, 1.5); });
+    const g = fx('gate'), o = fx('open'); if (g > 0) { ctx.globalAlpha = g; shape(ctx, 'M-62,18 L-62,-130 C-62,-176 62,-176 62,-130 L62,18Z', '#ffe08a', 4); for (const s of [-1, 1]) { ctx.save(); ctx.translate(s * 60, 0); ctx.scale(1 - o * .8, 1); shape(ctx, `M0,18 L0,-130 C0,-158 ${-s * 40},-164 ${-s * 60},-164 L${-s * 60},18Z`, '#a82c3a', 3); cut(ctx, 'flower', -s * 30, -96, 17, 0, GOLD); cut(ctx, 'flower', -s * 30, -36, 17, 0, GOLD); ctx.restore(); } ctx.globalAlpha = 1; } ctx.restore();
+  }
+  if (k === 'river') {
+    const cl = fx('clear'), su = fx('sun'), bo = fx('boat'); if (su > 0) { ctx.globalAlpha = su; prop(ctx, 'sun', 980, 190 - su * 50, 1.25, t * .15); ctx.globalAlpha = 1; }
+    ctx.save(); ctx.translate(0, 446); for (let i = 0; i < 3; i++) { let d = `M720,${i * 18}`; for (let x = 720; x < 1240; x += 40) d += ` q10,${-12 + Math.sin(t * 2 + x + i) * 4} 20,0 t20,0`; d += ' L1240,90 L720,90Z'; const mud = ['#9a7440', '#84602f', '#6e4c22'][i], cle = ['#7fd3ea', '#46b5e8', '#2d8fc0'][i]; shape(ctx, d, mud, 2.5); if (cl > 0) { ctx.globalAlpha = cl; shape(ctx, d, cle, 2.5); ctx.globalAlpha = 1; } } ctx.restore();
+    prop(ctx, 'boat', 1060 - bo * 250, 446 + Math.sin(t * 1.8) * 4, 1.15, Math.sin(t * 1.4) * .04);
+    if (su < 1) { ctx.globalAlpha = 1 - su; for (const x of [700, 900, 1080]) cloud(ctx, x + Math.sin(t * .6 + x) * 10, 118, 1, '#7f93b8'); ctx.strokeStyle = '#dff3ff'; ctx.lineWidth = 2.5; ctx.beginPath(); for (let i = 0; i < 46; i++) { const x = 640 + (i * 137) % 560, y = 150 + ((t * 330 + i * 71) % 330); ctx.moveTo(x, y); ctx.lineTo(x - 5, y + 18); } ctx.stroke(); ctx.globalAlpha = 1; }
+  }
+  if (r.kind === 'camp') { ctx.save(); ctx.translate(880, 470); spr('stall', [-130, -300, 130, 40], c => { line(c, 'M-104,30 L-104,-216 M104,30 L104,-216', 9); line(c, 'M-104,30 L-104,-216 M104,30 L104,-216', 4, '#a4552a'); shape(c, 'M-126,-206 L-92,-276 L92,-276 L126,-206Z', VERM); for (let i = 0; i < 6; i++) shape(c, `M${-126 + i * 42},-206 C${-120 + i * 42},-176 ${-90 + i * 42},-176 ${-84 + i * 42},-206Z`, i % 2 ? '#fff1c2' : VERM, 2.5); row(c, 'flower', -60, -242, 60, -242, 3, 18); shape(c, 'M-114,-44 L114,-44 L108,34 L-108,34Z', '#a4552a'); row(c, 'dia', -84, -6, 84, -6, 7, 11); }); ctx.restore(); for (const x of [780, 980]) lantern(ctx, x, 292 + Math.sin(t * 1.5 + x) * 4, .9, t); }
+}
+function folk() {
+  const r = run, b = r.beat, t = r.t, talk = talkT > 0 && (b.k === 'talk' ? b.d.who !== r.hero : !b.w && !b.tiles);
+  if (r.kind === 'stage') { const thirsty = r.n.stage === 'well' && !r.fx.water; puppet(ctx, r.st.npc, r.n.stage === 'river' ? 1130 : 1090, GROUND - (r.n.stage === 'river' ? 14 : 0), pose(r.st.npc, t + 3, { talk, sad: thirsty && !talk, happy: b.done && b.doneT < 1.1 }), { flip: true, s: .95 }); }
+  if (r.kind === 'camp' && b.d.who) { const e = ease(b.t * 1.4) * (b.done ? 1 - ease(b.doneT * .7 - .6) : 1); puppet(ctx, b.d.who, 1080 + (1 - e) * 60, GROUND - 20, pose(b.d.who, t, { talk, happy: false }), { flip: true, alpha: clamp(e, 0, 1) * .95, rods: true }); }
+  if (r.kind === 'boss') {
+    const free = fx('free'), x = 1060 + Math.sin(t * 1.1) * 8 + r.recoil * 40 - r.bite * 90, jaw = .1 + Math.abs(Math.sin(t * 2)) * .06 + (talk ? Math.abs(Math.sin(t * 11)) * .3 : 0) + r.bite * .5 + free * .75;
+    puppet(ctx, 'wordeater', x, GROUND + 4, { jaw, head: -jaw * .35 - free * .25 + Math.sin(t * 1.4) * .03, claw: Math.sin(t * 2.2) * .15 - r.bite * .5, claw2: Math.sin(t * 2.2 + 1) * .15 - r.bite * .6, lean: r.recoil * .08, dy: Math.sin(t * 2) * 3 }, { flip: true, s: .92, rods: false });
+    const belly = Object.keys(save.words); for (let i = 0; i < r.hp; i++) { const a = i * 2.4 + t * .3, d = 14 + i * 4.6; hanzi(belly[(i * 5) % belly.length][0], x + 6 + Math.cos(a) * d * 1.05, 428 + Math.sin(a) * d * .9, 28, '#fff1a8'); }
+    if (r.flying) { const p = ease(r.flying.t / 1.1); hanzi(r.flying.ch, x - 40 + (190 - x + 40) * p, 400 - Math.sin(p * Math.PI) * 260 - p * 180, 54 + p * 26, '#ffd24a'); }
+    if (free > 0) belly.forEach((w, i) => { const p = clamp(free * 1.5 - i * .02, 0, 1); hanzi(w, x - 60 - p * (80 + (i * 97) % 760), 250 - p * ((i * 53) % 190) + Math.sin(t * 3 + i) * 6, 22 + p * 22, i % 2 ? '#fff6c8' : '#ffd24a'); });
+  }
+}
+function badge(n, x, y) { shape(ctx, `M${x - 13},${y} L${x},${y - 14} L${x + 13},${y} L${x},${y + 14}Z`, '#3a0c16', 2); text(n, x, y + 1, 17, '#ffe9c4', 'center', FONT, 'bold'); }
+function option(o, i, b) {
+  const t = run.t, over = tip(o) && !b.done && !o.gone, out = o.gone || (b.done && !o.ok), k = (over ? 1.08 : 1) * (b.done && o.ok ? 1.08 + Math.sin(b.doneT * 9) * .04 : 1);
+  ctx.save(); ctx.translate(o.x, o.y + (out ? 0 : Math.sin(t * 2 + i * 1.7) * 4)); ctx.scale(k, k); ctx.globalAlpha = out ? .28 : 1;
+  if (o.art) { if (!out) { const g = ctx.createRadialGradient(0, 0, 10, 0, 0, 84); g.addColorStop(0, 'rgba(255,250,210,.9)'); g.addColorStop(1, 'rgba(255,240,170,0)'); ctx.fillStyle = g; ctx.fillRect(-84, -84, 168, 168); } prop(ctx, o.art, 0, 0, 1.12); }
+  if (o.sign) { spr('post', [-70, -90, 70, 104], c => { shape(c, 'M-8,0 L8,0 L8,100 L-8,100Z', '#7a3f1a'); shape(c, 'M-60,-80 L44,-84 L66,-34 L44,14 L-60,10Z', '#e2b04a'); line(c, 'M-52,-72 L40,-75 L57,-34 L40,6 L-52,3Z', 2, '#8a4a1c'); }); hanzi(o.sign, -8, -34, 74, '#4a0f1e'); }
+  if (o.slip) { spr('slip', [-58, -86, 58, 86], c => { shape(c, 'M-44,-78 L44,-78 L44,66 L30,58 L16,68 L0,58 L-16,68 L-30,58 L-44,66Z', '#ffe08a'); line(c, 'M-36,-70 L36,-70 L36,50 M-36,-70 L-36,50', 2, VERM); cut(c, 'flower', 0, -62, 8, 0, VERM); }); const s = [...o.slip]; s.forEach((ch, j) => hanzi(ch, 0, s.length > 1 ? -28 + j * 54 : -4, s.length > 1 ? 54 : 72, '#7a1220')); }
+  if (o.label) { spr('bun', [-100, -58, 100, 56], c => { shape(c, 'M-94,40 C-104,-10 -60,-46 0,-50 C60,-46 104,-10 94,40 C60,52 -60,52 -94,40Z', '#fff3d6'); line(c, 'M0,-48 C-6,-34 -24,-30 -36,-30 M0,-48 C6,-34 24,-30 36,-30 M0,-48 L0,-30', 2, '#c99a5a'); }); fitText(T(WORDS[o.label]), 0, 10, 24, '#5a1020', 164, 'center', FONT, 'bold'); }
+  if (o.charm) { spr('charm', [-60, -60, 60, 60], c => { shape(c, 'M0,-56 C30,-56 56,-30 56,0 C56,30 30,56 0,56 C-30,56 -56,30 -56,0 C-56,-30 -30,-56 0,-56Z', JADE); line(c, 'M0,-46 C25,-46 46,-25 46,0 C46,25 25,46 0,46 C-25,46 -46,25 -46,0 C-46,-25 -25,-46 0,-46Z', 2, '#bff0d8'); for (let j = 0; j < 8; j++) cut(c, 'petal', Math.cos(j * .785) * 51, Math.sin(j * .785) * 51, 4, j * .785); }); hanzi(o.charm, o.charm === '日' ? 0 : 18, 0, 72, '#fff6dc'); }
+  ctx.globalAlpha = 1; if (!out && !b.done) badge(i + 1, 0, o.h / 2 + (o.art ? 6 : -4)); ctx.restore();
+}
+function pad(b) {
+  const w = b.w, c = ctx, k = PADS / 1024, t = run.t, M = HZ[w.ch].m, P = glyph(w.ch); c.save(); c.translate(PADX, PADY);
+  c.save(); c.shadowColor = 'rgba(50,6,20,.5)'; c.shadowBlur = 22; c.fillStyle = '#7a1c2a'; c.fillRect(-18, -8, PADS + 36, PADS + 24); c.restore(); shape(c, `M-18,-8 H${PADS + 18} V${PADS + 16} H-18Z`, '#7a1c2a', 3); line(c, `M-12,-2 H${PADS + 12} V${PADS + 10} H-12Z`, 2, GOLD); shape(c, `M0,6 H${PADS} V${PADS} H0Z`, '#fff4d2', 2.5);
+  c.setLineDash([9, 8]); line(c, `M${PADS / 2},10 V${PADS - 4} M4,${PADS / 2} H${PADS - 4}`, 1.6, '#d99a7a'); line(c, `M4,10 L${PADS - 4},${PADS - 4} M${PADS - 4},10 L4,${PADS - 4}`, 1, '#e6bfa0'); c.setLineDash([]);
+  c.scale(k, -k); c.translate(0, -900);
+  P.forEach((p, i) => { // written strokes in ink; the part that was already there; the guide
+    if (i >= w.n) { c.fillStyle = '#5b7f74'; c.fill(p); } else if (i < w.cur - 1 || (i === w.cur - 1 && w.sweep >= 1)) { c.fillStyle = b.done ? '#c32738' : '#3a0c16'; c.fill(p); } else if (i === w.cur - 1) { c.fillStyle = 'rgba(195,39,56,.2)'; c.fill(p); brush(p, M[i], w.sweep, '#c32738'); } else if (w.guide) { c.fillStyle = i === w.cur ? 'rgba(200,90,60,.36)' : 'rgba(150,90,70,.17)'; c.fill(p); }
+  });
+  if (!b.done && w.cur < w.n && !w.pts) { if (w.demo >= 0) { if (!w.guide) { c.fillStyle = 'rgba(200,90,60,.25)'; c.fill(P[w.cur]); } brush(P[w.cur], M[w.cur], clamp(w.demo, 0, 1), 'rgba(226,96,44,.75)'); } if (w.demo >= 0 || w.dot || w.guide) { const [x, y] = M[w.cur][0], s = 24 + Math.sin(t * 6) * 5; c.fillStyle = VERM; c.beginPath(); c.arc(x, y, s, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 6; c.stroke(); } }
+  c.restore(); if (w.pts && w.pts.length > 1) { c.strokeStyle = '#3a0c16'; c.lineCap = c.lineJoin = 'round'; c.lineWidth = 17; c.beginPath(); w.pts.forEach((p, i) => i ? c.lineTo(p.x, p.y) : c.moveTo(p.x, p.y)); c.stroke(); }
+}
+function brush(path, med, p, col) { // reveal a stroke along its centre line
+  const c = ctx, r = resample(med, 24), n = Math.max(1, Math.floor(p * 23)); c.save(); c.clip(path); c.strokeStyle = col; c.lineWidth = 190; c.lineCap = c.lineJoin = 'round'; c.beginPath(); r.pts.slice(0, n + 1).forEach((q, i) => i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1])); c.stroke(); c.restore();
+}
+function action() {
+  const r = run, b = r.beat, d = b.d, t = r.t;
+  if (d.show && !b.done) prop(ctx, d.show, 560, 440, 1.1);
+  if (d.show && b.done) { prop(ctx, d.show, 560, 420, 1.35); }
+  if (d.note && !b.done) { ctx.save(); ctx.translate(560, d.boss || d.who ? 122 : 175); const w = widthOf(d.note, 66) / 2 + 34; shape(ctx, `M${-w},-46 L${w},-50 L${w - 6},46 L${-w + 4},42Z`, '#fff4d2', 3); hanzi(d.note, 0, -2, 66, '#7a1220'); ctx.restore(); }
+  if (b.k === 'trans') { ctx.save(); ctx.translate(560, 340); const pulse = 1 + Math.sin(t * 3) * .02; ctx.scale(pulse, pulse); shape(ctx, 'M-112,-104 L112,-104 C104,-60 104,60 112,104 L-112,104 C-104,60 -104,-60 -112,-104Z', '#fff4d2', 3.5); line(ctx, 'M-102,-95 L102,-95 M-102,95 L102,95', 2.5, GOLD); hanzi(b.done ? d.want : b.madeWrong || '青', 0, 0, 170, b.done ? '#c32738' : b.madeWrong ? '#6a5a86' : '#1d6f8a'); ctx.restore(); }
+  if (b.opts) b.opts.forEach((o, i) => option(o, i, b));
+  if (b.items) b.items.forEach((o, i) => { const s = 1.05 + (o.pop || 0) * .2 + (tip(o) ? .06 : 0); ctx.save(); ctx.translate(o.x, o.y); const g = ctx.createRadialGradient(0, 0, 10, 0, 0, 80); g.addColorStop(0, 'rgba(255,250,210,.9)'); g.addColorStop(1, 'rgba(255,240,170,0)'); ctx.fillStyle = g; ctx.fillRect(-80, -80, 160, 160); prop(ctx, o.art, 0, 0, s); ctx.restore();
+    if (!o.got) return badge(i + 1, o.x, o.y + 72); const h = o.with ? o.word + o.with : o.word; shape(ctx, `M${o.x - 74},${o.y + 58} H${o.x + 74} V${o.y + 170} H${o.x - 74}Z`, '#fff4d2', 2.5); hanzi(h, o.x, o.y + 88, 42, '#7a1220'); fitText(o.with ? pyOf(o.word) + ' ' + pyOf(o.with) : pyOf(o.word), o.x, o.y + 124, 19, '#8a4a1c', 138); fitText(o.with ? T(V('hai bát', 'two bowls')) : T(WORDS[o.word]), o.x, o.y + 150, 18, '#3a0c16', 138, 'center', FONT, 'bold'); });
+  if (b.tiles) {
+    for (let i = 0; i < b.slots; i++) { const x = 560 + (i - (b.slots - 1) / 2) * 122; shape(ctx, `M${x - 54},136 H${x + 54} V244 H${x - 54}Z`, 'rgba(74,15,30,.45)', 3); line(ctx, `M${x - 46},144 H${x + 46} V236 H${x - 46}Z`, 1.5, GOLD); }
+    b.tiles.forEach((o, i) => { const q = tileBox(b, i), hop = b.done && o.at >= 0 ? Math.abs(Math.sin(b.doneT * 6 - o.at * .6)) * 14 * clamp(1.4 - b.doneT, 0, 1) : 0; if (b.done && o.at < 0) return; ctx.save(); ctx.translate(q.x, q.y - hop); if (tip(q)) ctx.scale(1.05, 1.05); spr('tile', [-54, -54, 54, 54], c => { shape(c, 'M-50,-44 L50,-44 L50,48 L-50,48Z', '#c98436'); shape(c, 'M-38,-34 L38,-34 L38,38 L-38,38Z', '#fff4d2', 2.5); line(c, 'M-16,-44 C-16,-58 16,-58 16,-44', 5); for (const [x, y] of [[-44, -39], [44, -39], [-44, 43], [44, 43]]) cut(c, 'dia', x, y, 5); }); hanzi(o.w, 0, 2, o.w.length > 1 ? 36 : 62, '#7a1220'); ctx.restore(); if (o.at < 0) badge(i + 1, q.x, q.y + 60); });
+  }
+  if (b.k === 'cards') drawCards();
+}
+function drawCards() {
+  const r = run, camp = r.kind === 'camp', list = camp ? r.beats.filter(d => d.words).map(d => d.words[0]) : r.won; ctx.save(); veil(.35); shape(ctx, 'M236,70 L1044,70 C1034,180 1034,390 1044,506 L236,506 C246,390 246,180 236,70Z', '#fff4d2', 4); line(ctx, 'M254,84 H1026 M254,492 H1026', 2.5, GOLD);
+  text(T(camp ? V('Ma no bụng, đèn thêm dầu!', 'Ghosts fed, lamp oil earned!') : V('Những chữ vừa giành lại', 'Words you won back')), 640, 112, 30, '#7a1220', 'center', SERIF, 'bold');
+  const n = Math.min(9, list.length), cols = n > 8 ? 5 : Math.min(4, Math.max(2, n)), step = 190 - (cols > 4 ? 38 : 0); list.slice(0, 9).forEach((w, i) => { const row = Math.floor(i / cols), inRow = Math.min(cols, n - row * cols), x = 640 + (i % cols - (inRow - 1) / 2) * step, y = (n <= cols ? 300 : 208) + row * 160, a = ease(r.beat.t * 3 - i * .25); if (a <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(a, 1); const o = WORDS[w], s = save.words[w];
+    hanzi(w, 0, -34, w.length > 1 ? 52 : 62, '#7a1220'); fitText(o.py, 0, 14, 20, '#8a4a1c', step - 10); fitText(T(o), 0, 40, 19, '#3a0c16', step - 10, 'center', FONT, 'bold'); if (save.lang === 'vi') fitText('Hán Việt: ' + o.hv, 0, 64, 17, '#1d6f5a', step - 6);
+    for (let k = 0; k < 3; k++) for (let j = 0; j < 5; j++) { ctx.fillStyle = j < s[k] ? ['#1f8f6f', '#c97a10', '#c32738'][k] : '#dcc7a0'; ctx.fillRect(-45 + k * 32 + j * 5, 78, 4, 8); } ctx.restore(); });
+  const y = 478; [0, 1, 2].forEach(k => { ctx.fillStyle = ['#1f8f6f', '#c97a10', '#c32738'][k]; ctx.fillRect(500 + k * 110, y - 5, 10, 10); text(T(SKILLS[k]), 516 + k * 110, y, 17, '#5a2310', 'left'); }); ctx.restore();
+}
+function panel() {
+  const r = run, b = r.beat, d = b.d, reveal = b.done || b.k === 'talk', hz = d.line || d.reveal || (b.k === 'write' ? d.w : ''), easyPy = r.kind === 'stage' && r.i < 2; const who = b.k === 'talk' || b.k === 'tell' ? d.who || r.hero : HERO[b.k] || r.hero, sk = { listen: 0, read: 1, write: 2, trans: 2 }[b.k];
+  text(T(NAMES[who]), 44, 570, 23, '#ffcf5a', 'left', SERIF, 'bold'); if (sk != null || b.k === 'build') text(sk != null ? T(SKILLS[sk]) : T(V('Xếp câu', 'Sentences')), 44, 598, 18, '#ffe9c4', 'left');
+  r.beats.forEach((_, i) => { cut(ctx, 'dia', 50 + i * 15, 632, i === r.b ? 8 : 5, 0, i < r.b ? '#2fb58c' : i === r.b ? '#ffcf5a' : '#7a3a48'); });
+  if (r.kind === 'camp') text(T(V('Dầu đèn: +', 'Lamp oil: +')) + Math.round(Math.min(tune.oil_max, save.oil + (b.k === 'cards' ? 0 : r.clean * tune.oil_gain)) * 100) + '%', 44, 668, 18, '#ffe08a', 'left');
+  const X = 640, MAX = 720; if (b.k === 'tell') { wrap(T(d.say), X, 616, 25, '#ffe9c4', 720); return; }
+  if (b.k === 'cards') { text(T(V('Nói to từng chữ rồi đi tiếp.', 'Say each one aloud, then move on.')), X, 622, 24, '#ffe9c4'); return; }
+  if (!reveal) {
+    fitText(T(d.q), X, 572, 23, '#ffcf5a', MAX, 'center', FONT, 'bold');
+    if (b.k === 'listen') { if (canHear()) { const on = talkT > 0; for (let i = 0; i < 13; i++) { const h = on ? 8 + Math.abs(Math.sin(r.t * 9 + i * .9)) * 32 : 6; ctx.fillStyle = on ? '#ffcf5a' : '#8f4a58'; ctx.fillRect(X - 98 + i * 16, 624 - h / 2, 8, h); } } else { fitText(pyOf(d.line), X, 618, 32, '#fff4d2', MAX); text(T(muted ? V('Đang tắt tiếng: đọc phiên âm thay cho giọng nói', 'Muted: read the sound instead') : V('Máy này không có giọng tiếng Trung: đọc phiên âm', 'No Chinese voice on this device: read the sound')), X, 654, 17, '#e8b9a0'); } }
+    if (b.k === 'write' && !r.toast) { const ch = b.w.ch, w = WORDS[ch] || WORDS[d.w]; if (r.kind !== 'boss') text(`${b.w.cur}/${b.w.n}  ·  ${d.w.length > 1 ? '' : w.py + '  ·  '}${T(V('kéo từ chấm đỏ', 'drag from the red dot'))}`, X, 622, 21, '#ffe9c4'); else text(T(V('Viết theo trí nhớ!', 'From memory!')), X, 622, 21, '#ffe9c4'); }
+    if (b.k === 'build' && !r.toast) text(T(V('Chạm va li để đưa chữ lên. Chạm lại để lấy xuống.', 'Tap a suitcase to place its word. Tap again to take it back.')), X, 622, 20, '#ffe9c4');
+  } else {
+    const py = LINES[hz] || WORDS[hz] ? pyOf(hz) : ''; if (easyPy || b.miss || b.k === 'talk' || b.k === 'write' && r.kind !== 'boss') fitText(py, X, 566, 22, '#ffcf5a', MAX); hanzi(hz, X, 613, 56, '#fff4d2'); if (py) fitText(b.k === 'talk' && d.say ? T(d.say) : meanOf(hz), X, 668, 22, '#ffe9c4', MAX);
+  }
+  if (r.toast) wrap(T(r.toast), X, b.k === 'listen' && !canHear() ? 690 : 640, b.k === 'listen' && !canHear() ? 18 : 21, '#ffb0a0', 720);
+}
+function wrap(s, x, y, size, col, max) { ctx.font = ` ${size}px ${FONT}`; const out = ['']; for (const w of s.split(' ')) { const l = out[out.length - 1], n = l ? l + ' ' + w : w; if (ctx.measureText(n).width > max && l) out.push(w); else out[out.length - 1] = n; } out.forEach((l, i) => text(l, x, y + (i - (out.length - 1) / 2) * size * 1.35, size, col)); }
+function drawBits() { for (const p of bits) { ctx.globalAlpha = clamp(p.t * 1.6, 0, 1); cut(ctx, p.k, p.x, p.y, p.s, p.r, p.c); } ctx.globalAlpha = 1; }
+function lampHud() { const max = run.lampMax || 1, v = clamp(run.lamp, 0, max); lantern(ctx, 66, 60, v / max, state.t); ctx.fillStyle = '#2a0a14'; ctx.fillRect(98, 14, 190, 18); ctx.fillStyle = v < .3 ? (Math.sin(state.t * 10) > 0 ? '#ff7a4a' : '#c32738') : GOLD; ctx.fillRect(100, 16, 186 * v / max, 14); ctx.strokeStyle = GOLD; ctx.lineWidth = 1.5; ctx.strokeRect(98, 14, 190, 18); }
+function drawPlay() {
+  const r = run, b = r.beat; if (!r) return; ctx.save(); if (shake > 0) ctx.translate(Math.sin(state.t * 70) * shake * 9, Math.cos(state.t * 57) * shake * 6);
+  const k = r.kind === 'stage' ? r.st.bg : r.kind; sheet('bg' + k, c => cloth(c, k)); if (k === 'rain' && fx('sun') > 0) { ctx.globalAlpha = fx('sun'); sheet('bgday', c => cloth(c, 'day')); ctx.globalAlpha = 1; }
+  glow(clamp(r.lamp, 0, 1)); scenery(); folk(); heroes(); dim(clamp(r.lamp, 0, 1)); if (b.k === 'write') pad(b); else action(); drawBits();
+  const open = ease(r.t / 1.2); if (open < 1) for (const s of [0, 1]) { ctx.save(); if (s) { ctx.translate(W, 0); ctx.scale(-1, 1); } ctx.translate(-open * 620, 0); sheet('drape', drape); ctx.restore(); }
+  ctx.restore(); sheet('frame', theatre); lampHud(); const nm = nodeName(r.n); text(T(nm), 640, 21, 21, '#ffcf5a', 'center', SERIF, 'bold'); panel(); buttons(playButtons().concat(hud()));
+}
+function drape(c) { shape(c, 'M0,40 H640 V530 H0Z', '#b3202f', 3); for (let x = 20; x < 640; x += 40) line(c, `M${x},44 C${x + 12},200 ${x - 12},360 ${x},528`, 7, x % 80 ? '#8f1626' : '#cc3a44'); for (let x = 36; x < 640; x += 56) cut(c, 'flower', x, 500, 16, 0, GOLD); }
+function drawTitle() {
+  sheet('bgday', c => cloth(c, 'day')); glow(1); const t = state.t; puppet(ctx, 'sandy', 240, GROUND, pose('sandy', t + 1)); puppet(ctx, 'tripitaka', 470, GROUND, pose('tripitaka', t + 2)); puppet(ctx, 'pigsy', 730, GROUND, pose('pigsy', t + 3)); puppet(ctx, 'wukong', 980, GROUND, pose('wukong', t, { write: 1 })); sheet('frame', theatre);
+  shape(ctx, 'M250,64 L1030,64 C1018,100 1018,170 1030,206 L250,206 C262,170 262,100 250,64Z', '#5a1020', 4); line(ctx, 'M266,76 H1014 M266,194 H1014', 2, GOLD); hanzi('西游', 360, 136, 84, '#ffcf5a'); text(T(V('Tây Du Ký', 'Journey to the West')), 725, 112, 42, '#fff4d2', 'center', SERIF, 'bold'); text(T(V('Những chữ bị đánh cắp', 'The Stolen Words')), 725, 160, 28, '#ffcf5a', 'center', SERIF);
+  buttons(titleButtons().concat(hud())); const y = save.done ? 680 : 632; text(T(V('Chạm hoặc bấm phím số để chọn  ·  Kéo để viết  ·  Space: nghe lại', 'Tap or press a number to choose  ·  Drag to write  ·  Space: hear again')), 640, y, 19, '#ffe9c4'); if (!save.done) text(T(V('L: đổi ngôn ngữ  ·  M: tắt tiếng  ·  P: tạm nghỉ', 'L: language  ·  M: mute  ·  P: pause')), 640, 660, 18, '#e8b9a0');
+}
+function drawMap() {
+  sheet('bgdusk', c => cloth(c, 'dusk')); glow(.8); sheet('frame', theatre); const t = state.t, top = Math.min(save.done, ROAD.length - 1); text(T(V('Chín miền đất, một hành trình', 'Nine lands, one journey')), 640, 21, 21, '#ffcf5a', 'center', SERIF, 'bold');
+  LANDS.forEach(([h, n], i) => { const x = 122 + i * 129.5, y = 176 + (i % 2) * 46, on = i === 0; ctx.save(); ctx.translate(x, y); ctx.globalAlpha = on ? 1 : .62; spr('land' + on, [-54, -54, 54, 54], c => { shape(c, 'M-50,40 C-40,0 -30,-14 -20,-22 C-12,-40 2,-50 10,-46 C24,-30 40,0 50,40Z', on ? '#2f9f7a' : '#6a4a86', 3); cut(c, 'curl', -26, 24, 9); cut(c, 'curl', 30, 24, 9); }); ctx.globalAlpha = 1; hanzi(h, 2, 6, 42, on ? '#fff6c8' : '#e6d6f2'); ctx.restore(); shape(ctx, `M${x - 63},${y + 42} H${x + 63} V${y + 84} H${x - 63}Z`, on ? '#ffe08a' : '#3a1a40', 2); fitText(T(n), x, y + 55, 17, on ? '#5a1020' : '#f0e0f6', 122, 'center', FONT, 'bold'); text(on ? 'HSK 1' : 'HSK ' + (i + 1), x, y + 73, 17, on ? '#5a1020' : '#d8c0e4'); });
+  ctx.strokeStyle = '#ffe9a8'; ctx.lineWidth = 9; ctx.setLineDash([4, 18]); ctx.lineCap = 'round'; ctx.beginPath(); ROAD.forEach((_, i) => { const p = nodeAt(i); if (!i) ctx.moveTo(p.x, p.y - 40); else { const q = nodeAt(i - 1); ctx.bezierCurveTo(q.x + 60, q.y - 40, p.x - 60, p.y - 40, p.x, p.y - 40); } }); ctx.stroke(); ctx.setLineDash([]);
+  ROAD.forEach((n, i) => { const p = nodeAt(i), open = i <= top, done = i < save.done, s = i === mapSel ? 1.12 + Math.sin(t * 4) * .03 : 1; ctx.save(); ctx.translate(p.x, p.y - 40); ctx.scale(s, s); const kind = n.boss ? 'boss' : n.camp ? 'camp' : 'st', col = !open ? '#6b5a78' : kind === 'boss' ? INDIGO : kind === 'camp' ? '#c85a9a' : done ? '#1f8f6f' : VERM; spr('node' + kind + col, [-50, -50, 50, 50], c => { shape(c, kind === 'st' ? 'M-38,-32 C-20,-44 20,-44 38,-32 C46,-10 46,14 38,34 C20,44 -20,44 -38,34 C-46,14 -46,-10 -38,-32Z' : kind === 'camp' ? 'M-46,40 L-34,-14 L0,-46 L34,-14 L46,40Z' : 'M-30,-22 L-44,-48 L-14,-34 L14,-34 L44,-48 L30,-22 C52,0 42,38 0,46 C-42,38 -52,0 -30,-22Z', col, 3.5); }); hanzi(n.seal, 0, 4, 44, open ? '#fff6dc' : '#c9b8d6'); ctx.restore(); if (i === mapSel) puppet(ctx, 'wukong', p.x - 6, p.y - 82, pose('wukong', t), { s: .34, rods: false }); });
+  const n = ROAD[mapSel]; text(T(nodeName(n)), 44, 578, 28, '#ffcf5a', 'left', SERIF, 'bold'); const about = n.boss ? V('Không phiên âm, đèn cháy dần. Nghe, đọc, viết và xếp câu.', 'No pinyin and a burning lamp. Listen, read, write and build.') : n.camp ? V('Ôn những chữ yếu nhất. Mỗi món đúng thêm dầu cho trận cuối.', 'Review your weakest words. Clean orders add oil for the last fight.') : { well: V('Bảy chữ đầu tiên và một cái giếng cạn.', 'Your first seven words, and a dry well.'), kitchen: V('Gọi món, bưng món, và một vị khách khó tính.', 'Orders, dishes and one fussy guest.'), gate: V('Đèn cháy dần trong lúc bạn tìm đường.', 'The lamp burns down while you find the way.'), river: V('Một chữ 青 biến thành ba phép màu.', 'One character, 青, becomes three spells.') }[n.stage]; text(T(about), 44, 618, 21, '#ffe9c4', 'left');
+  const ws = Object.values(save.words); [0, 1, 2].forEach(k => { const v = ws.length ? ws.reduce((a, s) => a + s[k], 0) / ws.length / 5 : 0, x = 44 + k * 250; text(T(SKILLS[k]), x, 668, 18, '#ffe9c4', 'left'); ctx.fillStyle = '#5a2030'; ctx.fillRect(x + 92, 661, 130, 14); ctx.fillStyle = ['#2fb58c', '#f2a02c', '#ee5a50'][k]; ctx.fillRect(x + 92, 661, 130 * v, 14); }); text(`${ws.length}/${Object.keys(WORDS).length} ${T(V('chữ', 'words'))}`, 800, 668, 18, '#ffcf5a', 'left', FONT, 'bold'); drawBits(); buttons(mapButtons().concat(hud()));
+}
+function drawOver() { veil(.86); lantern(ctx, 640, 170, 0, 0); text(T(V('Đèn tắt mất rồi', 'The lamp went out')), 640, 250, 50, '#ffe9c4', 'center', SERIF, 'bold'); const n = run.hpMax - run.hp; text(T(V(`Bạn đã kéo được ${n}/${run.hpMax} chữ khỏi bụng nó. Chữ sai sẽ quay lại ở chợ ma.`, `You pulled ${n} of ${run.hpMax} words from its belly. Missed words return at the market.`)), 640, 320, 22, '#ffcf5a'); text(T(V('Chỉ đánh lại trận này, không mất gì khác.', 'You only repeat this fight. Nothing else is lost.')), 640, 360, 20, '#ffe9c4'); buttons(overButtons().concat(hud())); }
+function drawResults() {
+  sheet('bgday', c => cloth(c, 'day')); glow(1); const t = state.t; ['villager', 'cook', 'guard'].forEach((n, i) => puppet(ctx, n, 900 + i * 120, GROUND, pose(n, t + i, { happy: 1 }), { flip: true, s: .8 })); ['sandy', 'tripitaka', 'pigsy', 'wukong'].forEach((n, i) => puppet(ctx, n, 150 + i * 105, GROUND, pose(n, t + i, { happy: 1 }), { s: .72 }));
+  Object.keys(save.words).forEach((w, i) => { const a = t * .25 + i * .7; hanzi(w, 640 + Math.cos(a) * (180 + (i * 41) % 330), 250 + Math.sin(a) * (60 + (i * 23) % 90), 30, i % 2 ? '#7a1220' : '#a8452c'); }); sheet('frame', theatre);
+  shape(ctx, 'M330,120 L950,120 C940,160 940,250 950,290 L330,290 C340,250 340,160 330,120Z', '#5a1020', 4); line(ctx, 'M346,132 H934 M346,278 H934', 2, GOLD); text(T(V('Ngôi làng có chữ trở lại!', 'The village has its words again!')), 640, 175, 36, '#ffcf5a', 'center', SERIF, 'bold'); text(state.gained, 640, 232, 22, '#fff4d2');
+  text(T(V('Miền đất tiếp theo đang chờ. Quay lại chợ ma để giữ chữ thật chắc.', 'The next land awaits. Visit the market again to keep your words strong.')), 640, 586, 21, '#ffe9c4'); buttons(resultButtons().concat(hud()));
+}
+function drawFigures() {
+  sheet('bgday', c => cloth(c, 'day')); const all = ['wukong', 'pigsy', 'tripitaka', 'sandy', 'villager', 'cook', 'guard', 'lantern', 'umbrella', 'sleeves', 'wordeater'], t = state.t;
+  all.forEach((n, i) => { const top = i < 6, x = top ? 120 + i * 205 : [110, 300, 480, 680, 1010][i - 6], y = top ? 320 : 672, s = n === 'wordeater' ? .8 : 1; puppet(ctx, n, x, y, pose(n, t + i), { s, rods: false }); shape(ctx, `M${x - 78},${y + 6} H${x + 78} V${y + 34} H${x - 78}Z`, '#3a0c16', 2); text(NAMES[n].en, x, y + 21, 18, '#ffe9c4'); });
+}
+
+// ---- Loop: fixed step, frame time clamped -----------------------------------------------------------------------------------------------
+function step() {
+  scenes[scene].update(STEP); hit.clear(); if (scene === 'play') state.t += STEP; shake = Math.max(0, shake - STEP * 2);
+  for (const p of bits) { p.x += p.vx * STEP; p.y += p.vy * STEP; p.vy += 420 * STEP; p.r += p.vr * STEP; p.t -= STEP; } if (bits.length) bits = bits.filter(p => p.t > 0);
+  const n = Object.keys(save.words).length, b = run && run.beat; state.score = n; state.level = run ? run.i + 1 : 0; state.lamp = run ? run.lamp : 1; state.beat = run ? run.b : -1; state.kind = b ? b.k : ''; state.miss = b ? b.miss : 0; state.solved = !!(b && b.done); state.picked = b ? (b.items ? b.items.filter(o => o.got).length : b.w ? b.w.cur : 0) : 0; state.won = save.done >= ROAD.length;
+  if (scene === 'results') state.gained = T(V(`${n} chữ giành lại  ·  ${mastered()} điểm kỹ năng`, `${n} words won back  ·  ${mastered()} skill points`));
+}
+let last, acc = 0;
+function tick() { const now = clock.now(); acc += Math.min(now - last, 0.25); last = now; while (acc >= STEP) { step(); acc -= STEP; } drawFrame(); }
+function drawFrame() { scenes[scene].draw(); }
+function frame() { tick(); requestAnimationFrame(frame); }
+function timer() { if (document.visibilityState === 'visible' && clock.now() - last > 0.1) tick(); }
+window.game = {
+  get scene() { return scene; }, get state() { return state; }, press(code) { hit.add(code); }, hold(code, on) { on ? down.add(code) : down.delete(code); }, get events() { return events; },
+  step(n = 1, draw = true) { for (let i = 0; i < n; i++) step(); if (draw) drawFrame(); },
+};
+load(); reset(); document.documentElement.lang = save.lang; if (params.get('lang')) save.lang = params.get('lang') === 'en' ? 'en' : 'vi';
+scene = params.get('scene') || 'title'; mapSel = Math.min(save.done, ROAD.length - 1);
+if (params.get('node') != null) { // ?node=0..6 opens any stop on the road with its words known; nothing is saved
+  const n = clamp(Number(params.get('node')) || 0, 0, ROAD.length - 1); save = fresh(save.lang); save.done = n;
+  for (const r of ROAD.slice(0, n)) if (r.stage) for (const d of STAGES[r.stage].beats) for (const w of (d.words || []).concat((d.items || []).map(o => o.w))) seen(w); startNode(n);
+} else if (scene === 'play') startNode(0); else if (scene === 'over' || scene === 'results' || scene === 'pause') { const s = scene; startNode(ROAD.length - 1); scene = s; }
+last = clock.now();
+if (params.get('manual') === '1') drawFrame(); else { requestAnimationFrame(frame); setInterval(timer, 50); }
+</script>
+</body>
+</html>
