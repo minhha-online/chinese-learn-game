@@ -26,6 +26,10 @@ export interface Focus { tall?: { y?: number; d?: number }; x: number; y: number
 
 export interface Step {
   who: Who;
+  /** Who speaks now, when it is none of the five. */
+  name?: () => Both | null;
+  /** What the kind of test is called here, when its own name does not fit the story. */
+  label?: Both;
   /** Help text. A function when it depends on what happened. */
   say?: Both | (() => Both);
   /** The Chinese this step is about: heard at the start when hear is set, shown when it is solved. */
@@ -69,8 +73,6 @@ export interface Step {
   spare?: readonly string[];
   /** Sentences to read in Chinese only, large; open: their meaning was asked for. */
   film?: () => { zh: string[]; open: boolean };
-  /** Who speaks, when it is none of the friends. */
-  as?: Both;
   /** The help on the writing sheet is gone, until the first miss. */
   bitten?: boolean;
   /** Extra buttons. */
@@ -151,6 +153,9 @@ export function plug(o: { paint?: Hook; pad?: typeof openPad; enter?: (id: strin
   if (o.enter) onEnter.push(o.enter);
 }
 export const paint = (): void => repaint();
+
+/** Opens a sheet in the middle of a step. Its plan says what follows (done). */
+export function openSheet(plan: PadPlan): void { me.goal = null; q.pad = openPad(plan); paint(); }
 
 /** Goes to a step. */
 export function to(id: string): void {

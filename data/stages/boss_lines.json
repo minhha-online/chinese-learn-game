@@ -28,7 +28,6 @@
   "bo_f7a": { "zh": "今天，今天，今天……没有明天。", "py": "Jīntiān, jīntiān, jīntiān... méiyǒu míngtiān.", "vi": "Hôm nay, hôm nay, hôm nay... không có ngày mai.", "en": "Today, today, today... no tomorrow.", "words": ["今天", "今天", "今天", "没有", "明天"] },
   "bo_f7b": { "zh": "我吃了明天！", "py": "Wǒ chīle míngtiān!", "vi": "Tôi đã ăn mất ngày mai!", "en": "I ate tomorrow!", "words": ["我", "吃", "了", "明天"] },
   "bo_f7c": { "zh": "你说：“早！”明天来了！", "py": "Nǐ shuō: “Zǎo!” Míngtiān lái le!", "vi": "Bạn nói: “Sớm!” Ngày mai đến rồi!", "en": "You say: “Morning!” Tomorrow is here!", "words": ["你", "说", "早", "明天", "来", "了"] },
-  "bo_f8a": { "zh": "谁吃了鸡蛋？", "py": "Shéi chīle jīdàn?", "vi": "Ai đã ăn quả trứng?", "en": "Who ate the egg?", "words": ["谁", "吃", "了", "鸡蛋"] },
   "bo_f8b": { "zh": "八戒说：“不是我！”", "py": "Bājiè shuō: “Bú shì wǒ!”", "vi": "Bát Giới nói: “Không phải ta!”", "en": "Pigsy says: “It was not me!”", "words": ["说", "不", "是", "我"] },
   "bo_f8c": { "zh": "爸爸说：“对，我吃了。”", "py": "Bàba shuō: “Duì, wǒ chī le.”", "vi": "Bố nói: “Đúng, bố ăn rồi.”", "en": "Dad says: “Right, I ate it.”", "words": ["爸爸", "说", "对", "我", "吃", "了"] },
   "bo_f9a": { "zh": "今天，我吃了你。不好吃！", "py": "Jīntiān, wǒ chīle nǐ. Bù hǎochī!", "vi": "Hôm nay, tôi đã ăn bạn. Chẳng ngon!", "en": "Today, I ate you. Not tasty!", "words": ["今天", "我", "吃", "了", "你", "不", "好吃"] },

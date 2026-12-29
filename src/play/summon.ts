@@ -13,6 +13,7 @@ import { WORDS, mix } from '../game/wordforge';
 import { burst, clearProps, glyphs, putBoard, putGlyph, putProp, type Prop } from '../world/scene';
 import { putRibbon } from '../world/ribbons';
 import { putPaper, speakers } from '../world/boss';
+import { NAMED, putStick } from '../world/shadow';
 import { PARTS } from './cards';
 import { byEar, type Craft, type Heard } from './craft';
 import { hunt } from './crowd';
@@ -29,7 +30,7 @@ export const facts: Facts = {
   pinyin: w => book.get(w).pinyin, mean: w => book.get(w).meaning, single: w => [...w].length === 1 && !!HZ[w],
   whole: w => [...w].every(short), part: w => [...w].every(c => !!HZ[c] && (short(c) || !!PARTS[c])),
   flies: w => [...w].length === 1 && tonesOf(book.get(w).pinyin).length === 1, parts: w => SPLIT[w] ?? (WORDS.includes(w) ? [w[0], w.slice(1)] : null),
-  thing: w => w in THINGS, heard: recorded,
+  thing: w => w in THINGS || NAMED.includes(w), heard: recorded,
   sentences: linesOfStages().filter(l => (!l.key.startsWith('bo_') || l.key === 'bo_who') && l.words.length > 1 && l.words.join('') === l.zh.replace(/[^\p{Script=Han}]/gu, '')).map(l => ({ zh: l.zh, words: l.words, mean: { vi: l.vi, en: l.en } })),
 };
 /** A meaning in one short piece. */
@@ -194,7 +195,7 @@ export function summon(b: Bite, won: readonly string[], o: Show, choices: number
     return { ...sheet, line: s.zh, pad: { text: w, rounds: ['blank'], only }, enter: () => { c.place(3.6, .8); putPaper({ hz: hole.replace(/[。！？，]/g, ''), caption: T(s.mean) }, 0, Z - .4, .35); speak('bo_c_word'); }, say: text('bo_c_word', null, join(V('Câu này bị cắn mất một chỗ. Viết lại từ trí nhớ.', 'A bite is missing from this sentence. Write it back from memory.'), some)) };
   }
   if (z.k === 'T13') return {
-    ...sheet, pad: { text: w, rounds: ['blank'], only }, enter: () => { c.place(3.6, .8); putProp(THINGS[w], 0, Z - .4); speak('bo_c_this'); },
+    ...sheet, pad: { text: w, rounds: ['blank'], only }, enter: () => { c.place(3.6, .8); if (THINGS[w]) putProp(THINGS[w], 0, Z - .4); else putStick(0, w, 0, Z - .4); speak('bo_c_this'); },
     say: text('bo_c_this', COUNT.has(w) ? V('Có mấy quả?', 'How many are there?') : null, join(COUNT.has(w) ? V('Đếm, rồi viết số đó từ trí nhớ.', 'Count them, then write the number from memory.') : V('Không ai nói gì. Viết tên của nó từ trí nhớ.', 'Nobody says a word. Write its name from memory.'), some)),
   };
   return {

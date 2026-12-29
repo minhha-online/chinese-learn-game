@@ -25,6 +25,9 @@ holds no comments. The values themselves are in `data/config.json`.
 - `rush_seconds`: how long the first customer of Order Rush waits before calling again
 - `rush_shorter`: each next customer waits this share of the one before
 - `rush_least`: no customer waits less than this
+- `ask_hint_after`: questions with no new clue, when the player asks freely (Stage 7), before Tripitaka gives a hint; a sentence that does not work counts as two
+- `sun_click`: seconds the rolling sun of The Stuck Day takes for half an hour
+- `sunrise_seconds`: how long the first new sunrise of The Stuck Day lasts before one can go on
 - `wake_seconds`: how long a machine just made in the Lightning Workshop is watched before the next wish
 - `bite_escaped`, `bite_miss`, `bite_due`, `bite_kind`, `bite_memory`, `bite_day`, `bite_streak`: how the Word-Eater picks its words (`src/game/boss.ts`, `weakness`): points for a word that got away, for each miss (up to 3), for being due, for each kind short of `learn_kinds`, for never having been written, for each day unseen (up to 14), and points off for each right answer in a row (up to 6)
 - `boss_lamps`: lamps at the start of a round of the fight; a slip puts one out, and the second time a round is played again there are two more

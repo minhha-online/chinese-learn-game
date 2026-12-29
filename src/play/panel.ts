@@ -20,18 +20,20 @@ const safe = (c: string): string => c === '<' ? '&lt;' : c === '&' ? '&amp;' : c
 /** A text with its Chinese characters drawn. */
 export const rich = (s: string | Both): string => [...T(s)].map(ch => HZ[ch] ? svg(ch) : ch === '。' ? '<span lang="zh">.</span>' : ch === '！' ? '!' : ch === '，' ? ', ' : ch === '？' ? '?' : safe(ch)).join('');
 
+/** A line on its own: a full stop never stands alone at the start of a row. */
+const whole = (zh: string): string => (zh.match(/[^。！？，][。！？，]|./gu) ?? []).map(p => p.length > 1 ? `<span style="white-space:nowrap">${rich(p)}</span>` : rich(p)).join('');
 /** A Chinese text with as much help as the player still needs. */
 function shown(zh: string): { html: string; hidden: boolean } {
   const a = about(zh), h = help(zh);
-  if (!a) return { html: `<div class="line">${rich(zh)}</div>`, hidden: false };
-  return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line">${rich(zh)}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
+  if (!a) return { html: `<div class="line" style="text-wrap:balance">${whole(zh)}</div>`, hidden: false };
+  return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line" style="text-wrap:balance">${whole(zh)}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
 }
 const safe2 = (s: string): string => [...s].map(safe).join('');
 
 let near: Target | null = null;
 /** What each key does now. */
 export let keyed: Record<string, () => void> = {};
-const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', N: 'KeyN', G: 'KeyG', 1: 'Digit1', 2: 'Digit2', 3: 'Digit3', 4: 'Digit4' };
+const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', N: 'KeyN', G: 'KeyG', R: 'KeyR', 1: 'Digit1', 2: 'Digit2', 3: 'Digit3', 4: 'Digit4' };
 
 export function toggleLang(): void { save.lang = save.lang === 'vi' ? 'en' : 'vi'; store(); refresh(); paintPanel(); }
 export function toggleSound(): void { startAudio(); setMuted(!muted); paintPanel(); }
@@ -65,7 +67,8 @@ export function paintPanel(): void {
     return;
   }
   const s = step(), el = $('say'), big = q.done ? q.reveal : s.talk ? s.line : q.note?.word, cont = waits();
-  $('who').textContent = (s.as ? T(s.as) : nameOf(s.who)) + (s.kind ? `  ·  ${T(kindName(s.kind))}` : '');
+  const other = s.name?.();
+  $('who').textContent = (other ? T(other) : nameOf(s.who)) + (s.kind ? `  ·  ${T(s.label ?? kindName(s.kind))}` : '');
   const parts = big ? shown(big) : null, text = typeof s.say === 'function' ? s.say() : s.say;
   el.className = parts ? 'big' : '';
   if (parts) el.innerHTML = (q.failed ? `<div class="tag">${T(V('Đáp án', 'The answer'))}</div>` : '') + parts.html + (q.done && !q.failed && s.after ? `<div class="after">${rich(s.after)}</div>` : '') + (!q.done && q.note ? `<div class="after">${rich(q.note.text)}</div>` : '');

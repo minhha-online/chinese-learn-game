@@ -23,7 +23,7 @@ const sentences: Sentence[] = readdirSync('data/stages').filter(f => f.endsWith(
 const short = config.write_max_strokes.value, most = new Map<string, number>(), count = (c: string): number => { if (!most.has(c)) most.set(c, strokes(c)); return most.get(c)!; };
 const f: Facts = {
   pinyin: w => words.get(w)!.pinyin, mean: w => words.get(w)!.meaning, single: w => w.length === 1, whole: w => [...w].every(c => count(c) <= short), part: w => [...w].every(c => count(c) <= short || PARTS.has(c)),
-  flies: w => w.length === 1 && tonesOf(words.get(w)!.pinyin).length === 1, parts: w => SPLIT[w] ?? (WORDS.includes(w) ? [w[0], w[1]] : null), thing: w => ['水', '茶', '包子', '一', '二', '三', '日', '月'].includes(w), heard: () => true, sentences,
+  flies: w => w.length === 1 && tonesOf(words.get(w)!.pinyin).length === 1, parts: w => SPLIT[w] ?? (WORDS.includes(w) ? [w[0], w[1]] : null), thing: w => ['水', '茶', '包子', '一', '二', '三', '日', '月', '猫', '鸡蛋', '火车', '飞机', '书', '桌子', '椅子', '杯子'].includes(w), heard: () => true, sentences,
 };
 const CAN = new Map<string, readonly KindId[]>();
 /** askable, worked out once for each set of words. */
@@ -48,9 +48,9 @@ describe('the words of the seven stages', () => {
     const classed = new Set(Object.values(table.classes).flat()); expect(ALL.filter(w => !classed.has(w))).toEqual([]);
     expect(table.near.flat().filter(w => !words.has(w))).toEqual([]);
   });
-  it('can each be asked in at least two kinds, and once without choices', () => {
-    const can = canOf(ALL);
-    expect(ALL.filter(w => can(w).length < 2).map(w => `${w} ${can(w)}`)).toEqual([]);
+  it('can each be asked in at least two kinds; the small words of grammar, which need a sentence, in at least one', () => {
+    const can = canOf(ALL), small = new Set(table.in_sentences);
+    expect(ALL.filter(w => can(w).length < (small.has(w) ? 1 : 2)).map(w => `${w} ${can(w)}`)).toEqual([]);
   });
 });
 

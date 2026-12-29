@@ -169,8 +169,8 @@ function slip(r: number, w: string): void {
 
 const HEAD: Focus = { x: 0, y: 2.7, z: -5, d: 11.5, yaw: 0, pitch: .1, tall: { y: 1.4, d: 17 } };
 /** Its name, when it speaks. */
-export const EATER = V('Quỷ Nuốt Chữ', 'The Word-Eater');
-const TALK: Pick<Step, 'talk' | 'read' | 'watch' | 'apart' | 'as'> = { as: EATER, talk: true, read: true, watch: () => HEAD, apart: true };
+export const EATER = (): Both => V('Quỷ Nuốt Chữ', 'The Word-Eater');
+const TALK: Pick<Step, 'talk' | 'read' | 'watch' | 'apart' | 'name'> = { name: EATER, talk: true, read: true, watch: () => HEAD, apart: true };
 /** Something is told while the big head has its say. */
 const tell = (text: Both): void => { place(0, 3.6); q.look = 0; q.note = { text, x: 0, z: 3.6, reach: 99 }; };
 /** The bite that opens a round. */

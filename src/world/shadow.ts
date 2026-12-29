@@ -105,6 +105,12 @@ const PUPPETS: Record<string, (c: Ctx, t: number) => void> = {
   ba: (c, t) => person(c, 'ba', 0, 0, { t, flip: true, arm: .6 }), ma: (c, t) => person(c, 'ma', 0, 0, { t, flip: true, arm: .6 }), mei: (c, t) => person(c, 'mei', 0, 0, { t, flip: true, arm: .6 }),
   eat: (c, t) => { person(c, 'pigsy', 0, 0, { t, flip: true, arm: .55 }); bun(c, -48, -112, .8); }, pay: (c, t) => { person(c, 'pigsy', 0, 0, { t, flip: true, arm: .4 }); oval(c, '#ffc23a', -62, -96, 17); poly(c, INK, [-67, -101, -57, -101, -57, -91, -67, -91], 0); }, sell: (c, t) => { person(c, 'pigsy', 16, 0, { t, flip: true, arm: .2 }); poly(c, '#d9a24a', [-88, -62, -6, -62, -14, -40, -80, -40]); for (let i = 0; i < 3; i++) bun(c, -70 + i * 24, -62, .55); },
   plane: (c, t) => { person(c, 'pigsy', -4, 6, { s: .55, t, arm: .4 }); plane(c, 0, 0, t); }, train: (c, t) => { train(c, 0, 0, t); person(c, 'pigsy', -92, -74, { s: .4, t }); }, car: (c, t) => { person(c, 'pigsy', -10, -36, { s: .55, t, arm: .3 }); poly(c, '#2f8a6a', [-104, -26, -100, -62, -56, -62, 34, -62, 66, -56, 104, -48, 108, -26]); for (const x of [-62, 62]) wheel(c, x, -18, 22, t * 5); },
+  // Things to name, for the fight.
+  猫: c => at(c, 0, 0, 1.75, () => cat(c, -4, 0, 1.2)), 鸡蛋: c => egg(c, 0, -20, 3.1), 火车: c => train(c, 0, -30, .4), 飞机: c => plane(c, 0, -90, .55),
+  书: c => { for (const s of [-1, 1]) cut(c, '#fff1dc', () => { c.moveTo(0, -150); c.quadraticCurveTo(s * 50, -178, s * 108, -152); c.lineTo(s * 108, -34); c.quadraticCurveTo(s * 50, -60, 0, -30); c.closePath(); }); for (const s of [-1, 1]) for (let i = 0; i < 4; i++) line(c, 4, [s * 22, -132 + i * 24, s * 88, -138 + i * 24], '#8a5a3a'); line(c, 8, [0, -152, 0, -28], '#c93a30'); },
+  桌子: c => { poly(c, '#a5682f', [-120, -128, 120, -128, 108, -104, -108, -104]); for (const s of [-1, 1]) line(c, 15, [s * 88, -100, s * 96, 0]); line(c, 8, [-90, -58, 90, -58]); },
+  椅子: c => { poly(c, '#a5682f', [-62, -196, -44, -196, -40, -84, -62, -84]); poly(c, '#c98a45', [-66, -94, 62, -94, 58, -74, -66, -74]); for (const x of [-56, 52]) line(c, 14, [x, -72, x, 0]); line(c, 7, [-56, -34, 52, -34]); },
+  杯子: c => { cut(c, 'rgba(0,0,0,0)', () => c.ellipse(74, -92, 30, 34, 0, -1.5, 1.6), 12); cut(c, '#e8f0ff', () => { c.moveTo(-72, -150); c.lineTo(72, -150); c.quadraticCurveTo(66, -20, 40, -14); c.lineTo(-40, -14); c.quadraticCurveTo(-66, -20, -72, -150); c.closePath(); }); oval(c, '#b8c4d8', 0, -150, 72, 14); line(c, 7, [-56, -92, 56, -92], '#35648a'); },
   again: c => { person(c, 'you', -84, 0, { arm: 1, flip: true }); person(c, 'ge', 84, 0, { arm: 1 }); cut(c, 'rgba(0,0,0,0)', () => { c.arc(0, -150, 58, Math.PI * 1.05, TAU - .15); }, 9); poly(c, INK, [40, -156, 74, -156, 58, -134]); at(c, 0, -150, .42, () => sunAt(c, 0, 0, 44, 0)); },
   twice: c => { person(c, 'pigsy', 20, 0, { arm: .55, flip: true, s: 1.1 }); bun(c, -36, -122, .9); for (let i = 0; i < 2; i++) bun(c, -90 + i * 14, -14 - i * 24, .8); },
   hide: c => { person(c, 'mei', -50, 0, { arm: .4 }); line(c, 15, [-52, -128, -28, -118]); poly(c, '#7a5a3a', [58, 0, 66, -190, 96, -190, 104, 0]); oval(c, '#5a8a4a', 82, -200, 62, 46); person(c, 'ge', 122, 0, { flip: true, s: .8 }); },
@@ -125,6 +131,8 @@ for (const s of [-1, 1]) { M(screen, box(.34, 5.9, .3), C.verm, s * (SIZE / 2 + 
 screen.visible = false; alsoCleared.push(screen);
 /** Three paper puppets on sticks, in front of the screen. */
 const sticks = [0, 1, 2].map(() => { const l = lit(330, 300), g = G(world); M(g, new THREE.PlaneGeometry(2.2, 2), l.mat, 0, 1.75, .04).castShadow = false; M(g, box(2.34, 2.14, .05), C.verm, 0, 1.75, 0); M(g, tube(.05, .06, .8, 8), C.wood, 0, .38, 0); g.visible = false; alsoCleared.push(g); return { g, ...l }; });
+/** Words that have a picture to name. */
+export const NAMED = ['猫', '鸡蛋', '火车', '飞机', '书', '桌子', '椅子', '杯子'];
 /** Puts a puppet on its stick somewhere. */
 export function putStick(i: number, id: string, x: number, z: number): void { const { g, c, tex } = sticks[i]; paper(c, 330, 300, 0); puppet(c, id, 165 + (id === 'sell' || id === 'pay' || id === 'eat' ? 14 : 0), id === 'plane' ? 170 : 276, .3, id === 'again' || id === 'hide' ? 1.02 : id === 'train' ? 1.05 : 1.2); tex.needsUpdate = true; g.position.set(x, 0, z); g.visible = true; }
 let drawn = -1;

@@ -52,9 +52,9 @@ export const akin = (a: string, b: string, f: Facts): boolean => CLASSES.some(([
 /** The class a word belongs to, for what the Word-Eater does with it. */
 export const classOf = (w: string): string => CLASSES.find(([, l]) => l.includes(w))?.[0] ?? 'small';
 
-/** Up to n wrong choices for a word, none near it or near each other. When a draw comes out short, it draws again. */
+/** Up to n wrong choices for a word, none near it or near each other. The small words of grammar are few, and stand in for one another. When a draw comes out short, it draws again. */
 export function rivals(w: string, known: Iterable<string>, n: number, f: Facts, rng: Rng, keep: (x: string) => boolean = () => true): string[] {
-  const can = [...known].filter(x => SMALL.has(x) === SMALL.has(w) && keep(x) && akin(w, x, f) && !near(w, x, f));
+  const can = [...known].filter(x => SMALL.has(x) === SMALL.has(w) && keep(x) && (SMALL.has(w) || akin(w, x, f)) && !near(w, x, f));
   let best: string[] = [];
   for (let i = 0; i < 20 && best.length < n; i++) {
     const out: string[] = []; for (const x of shuffle(can, rng)) if (out.length < n && !out.some(y => near(x, y, f))) out.push(x);
@@ -83,7 +83,7 @@ export function twinsOf(w: string, known: ReadonlySet<string>, f: Facts): Twin[]
 }
 /** Sentences with one hole that only this word can fill: no word of the same length means the same, and the sentence does not show its characters elsewhere. */
 function holed(w: string, known: ReadonlySet<string>, f: Facts): Sentence[] {
-  if ([...known].some(x => x !== w && x.length === w.length && sameSense(w, x, f))) return [];
+  if ([...known].some(x => x !== w && x.length === w.length && (!SMALL.has(w) || SMALL.has(x)) && sameSense(w, x, f))) return []; // 人 can not stand where 个 stands, though both are “người”
   return sentencesFor(w, known, f).filter(s => [...s.zh].filter(c => w.includes(c)).length === w.length);
 }
 

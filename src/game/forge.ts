@@ -4,6 +4,7 @@
 export const SPLIT: Readonly<Record<string, readonly [string, string]>> = {
   家: ['宀', '豕'], 好: ['女', '子'], 字: ['宀', '子'], 男: ['田', '力'], 他: ['亻', '也'], 她: ['女', '也'], 你: ['亻', '尔'],
   妈: ['女', '马'], 爸: ['父', '巴'], 姐: ['女', '且'], 妹: ['女', '未'], 安: ['宀', '女'], 吗: ['口', '马'],
+  问: ['门', '口'], 说: ['讠', '兑'], 哪: ['口', '那'], 知: ['矢', '口'],
 };
 
 /** The character two parts make, whichever is picked up first; null when the forge knows none. */

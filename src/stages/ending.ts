@@ -14,7 +14,7 @@ import { EATER, craft, dealtWords, empty, fightAgain, later, leave, onShow, put,
 
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], FEW = V('Trong bụng Quỷ, giờ đã trống', 'Inside the Word-Eater, empty now');
 const NEAR: Focus = { x: 0, y: 1.2, z: 0, d: 7, yaw: 0, pitch: .16, tall: { y: .5, d: 9.5 } };
-const TELL: Pick<Step, 'read' | 'watch' | 'apart' | 'as' | 'who' | 'talk'> = { who: 'wukong', as: EATER, talk: true, read: true, apart: true, watch: () => NEAR };
+const TELL: Pick<Step, 'read' | 'watch' | 'apart' | 'name' | 'who' | 'talk'> = { who: 'wukong', name: EATER, talk: true, read: true, apart: true, watch: () => NEAR };
 /** The small Word-Eater stands there, and the player in front of it. */
 const meet = (id: string, mood: 'sad' | 'cheer' | 'talk' | '', x = 1.6, z = 2.4): void => { empty(id); setTitle(FEW); scenery.small = { x: 0, z: -.6, r: .1, mood }; craft.place(x, z); me.r = Math.atan2(-x, -.6 - z); q.look = 0; };
 const tell = (text: Both): void => { q.note = { text, x: me.x, z: me.z, reach: 99 }; };
@@ -43,7 +43,7 @@ const greet = (come: boolean, bye: boolean): Told => ({
 let coming: { come: boolean; t: number } | null = null;
 const greeting = (): Step => {
   const s = lies({ ...craft, settle: () => {} }, { words: ['再见'], rounds: shuffle([greet(true, true), greet(true, false), greet(false, true), greet(false, false)], rng).slice(0, 3), next: 'bo_film', say: V('Nó tập chào khách. Khách tới hay về? Chào đúng thì đi tới 对, chào sai thì tới 不对.', 'It practises greeting a guest. Is the guest coming or leaving? If it says the right thing, walk to 对; if not, to 不对.'), after: V('你好 lúc gặp, 再见 lúc chia tay. Nó gật gù, ghi nhớ.', '你好 when you meet, 再见 when you part. It nods, and remembers.') }), { enter } = s;
-  return Object.assign(Object.defineProperties({}, Object.getOwnPropertyDescriptors(s)) as Step, { who: 'wukong', as: EATER, watch: () => ({ ...WIDE, y: 1.5, pitch: .24, d: 11.4 }), enter: () => { meet('bo_try', 'talk'); scenery.small = { x: 0, z: -.4, r: 0, mood: 'talk' }; enter!(); } } satisfies Partial<Step>);
+  return Object.assign(Object.defineProperties({}, Object.getOwnPropertyDescriptors(s)) as Step, { who: 'wukong', name: EATER, watch: () => ({ ...WIDE, y: 1.5, pitch: .24, d: 11.4 }), enter: () => { meet('bo_try', 'talk'); scenery.small = { x: 0, z: -.4, r: 0, mood: 'talk' }; enter!(); } } satisfies Partial<Step>);
 };
 
 // ---- The film ------------------------------------------------------------------------------------------------------------------------------
@@ -55,7 +55,7 @@ export const film = (lost: boolean): Scene[] => [
   { lines: [L('bo_f4a'), L('bo_f4b'), L('bo_f4c')], pick: { at: 2, right: 'ba', ask: V('Kẹt phim! Đọc câu cuối: ai về trước tiên? Mang con rối đó tới.', 'The film is stuck! Read the last sentence: who comes home first? Bring that puppet.'), wrong: { ma: V('Mẹ về à? Mẹ vẫn đang ngủ ở cảnh trước cơ mà!', 'Mom? But Mom is still asleep in the last scene!'), mei: V('Em gái chạy vụt vào trước cả bố. Nhà ai mà loạn thế! Đọc lại xem ai đứng đầu câu.', 'Little sister dashes in before everyone. What a house! Read again: who comes first in the sentence?') } } },
   { lines: [L('bo_f5a'), L('bo_f5b')], pick: { at: 1, right: 'eat', ask: V('Kẹt phim! Bát Giới làm gì? Đọc câu cuối, rồi mang con rối đúng tới.', 'The film is stuck! What does Pigsy do? Read the last sentence and bring the right puppet.'), wrong: { pay: V('Bát Giới trả tiền ư? Cả rạp cười ồ: chuyện chưa từng có!', 'Pigsy, paying? The whole hall roars with laughter. That has never happened!'), sell: V('Bát Giới đi bán bánh? Mới một phút mà khay đã trống trơn...', 'Pigsy, selling buns? One minute later the tray is empty...') } } },
   { lines: [L('bo_f6a'), L('bo_f6b')], pick: { at: 0, right: 'plane', ask: V('Kẹt phim! Bát Giới lái cái gì? Mang con rối đúng tới.', 'The film is stuck! What does Pigsy drive? Bring the right puppet.'), wrong: { train: V('Hai đoàn tàu húc nhau: bụp! Tàu hỏa là của bạn mà.', 'Two trains, nose to nose: bump! The train is yours.'), car: V('Một chiếc ô tô bay lơ lửng trên trời. Bát Giới nhìn xuống và hét toáng lên!', 'A car hangs in the sky. Pigsy looks down and screams!') } } },
-  { lines: [L('bo_f7a'), L('bo_f7b'), L('bo_f7c')] }, { lines: [L('bo_f8a'), L('bo_f8b'), L('bo_f8c')] }, { lines: [L(lost ? 'bo_f9a' : 'bo_f9b')] }, { lines: [L('bo_f10a'), L('bo_f10b')] },
+  { lines: [L('bo_f7a'), L('bo_f7b'), L('bo_f7c')] }, { lines: [L('eg_q_who_ateegg'), L('bo_f8b'), L('bo_f8c')] }, { lines: [L(lost ? 'bo_f9a' : 'bo_f9b')] }, { lines: [L('bo_f10a'), L('bo_f10b')] },
 ];
 /** The scene that runs. said: when each sentence began, in seconds of the scene; stuck: waiting for a puppet. */
 let reel: { i: number; t: number; at: number[]; stuck: boolean; wrong: string | null; list: Scene } | null = null, credits = 0;
@@ -75,7 +75,7 @@ const scene = (i: number): Step => {
     return { ...at, poor: true, act: () => { const r = reel!; r.wrong = x; q.gone.push(x); q.msg = p.wrong[x]; sfx.thud(); craft.place(-5.2, 1.4); sticksOut(false); later(3.4, () => { r.wrong = null; craft.place(0, 3.6); sticksOut(true); }); paint(); } };
   };
   const step: Step = {
-    who: 'wukong', as: V(`Phim 《你好！》 · Cảnh ${i + 1}/10`, `Film 《你好！》 · Scene ${i + 1} of 10`), read: true, apart: true, next: () => { reel = null; return i < 9 ? `bo_f${i + 2}` : 'bo_roll'; }, watch: () => reel?.stuck && !reel.wrong ? STAGE : SCREEN,
+    who: 'wukong', name: () => V(`Phim 《你好！》 · Cảnh ${i + 1}/10`, `Film 《你好！》 · Scene ${i + 1} of 10`), read: true, apart: true, next: () => { reel = null; return i < 9 ? `bo_f${i + 2}` : 'bo_roll'; }, watch: () => reel?.stuck && !reel.wrong ? STAGE : SCREEN,
     film: () => ({ zh: seen(), open: opened().includes(String(i + 1)) }),
     enter: () => { meet(id, '', -5.2, 1.4); scenery.small = { x: 4.9, z: -1.6, r: -.5, mood: '' }; setTitle(V('Rạp phim trong bụng', 'The cinema in the belly')); const list = now(); reel = { i, t: 0, at: [], stuck: false, wrong: null, list }; later(.7, () => { if (list.pick?.at === 0) stop(0); else speak(0); }); },
     buttons: () => {
@@ -106,13 +106,13 @@ const STEPS: Record<string, Step> = {
   })),
   bo_film: { ...TELL, line: L('bo_where'), next: 'bo_f1', buttons: rest, enter: () => { meet('bo_film', 'cheer'); put('boss_film', ''); store(); later(.5, () => say(L('bo_where'))); tell(V('“Đừng về vội! Xem phim đã!” Nó phun ra một màn giấy. Đây là bộ phim nó làm về chuyến đi của bạn, toàn tiếng Trung, không phụ đề. Lúc nào cũng xem nghĩa được. Mười cảnh, cứ từ từ.', '“Do not go yet! First, the film!” It coughs up a paper screen. This is its own film about your journey, all in Chinese, with no subtitles. You can always ask for the meaning. Ten scenes, no hurry.')); } },
   bo_roll: {
-    who: 'wukong', as: V('Hết phim', 'The end'), read: true, apart: true, watch: () => SCREEN, next: after,
+    who: 'wukong', name: () => V('Hết phim', 'The end'), read: true, apart: true, watch: () => SCREEN, next: after,
     enter: () => { meet('bo_roll', '', -5.2, 1.4); scenery.small = { x: 4.9, z: -1.6, r: -.5, mood: 'cheer' }; credits = 0; sfx.win(); setTitle(V('Rạp phim trong bụng', 'The cinema in the belly')); },
     say: () => { const n = 10 - opened().length; return V(`Bạn đã xem ${n} trong 10 cảnh mà không mở nghĩa. Bạn có hiểu câu chuyện không? Chỗ nào chưa rõ thì xem lại nhé. Diễn viên: những chữ bạn giành lại hôm nay.`, `You watched ${n} of 10 scenes without opening the meaning. Was the story clear to you? If a part was not, watch it again. Cast: the words you won back in this fight.`); },
     buttons: () => [{ text: V('Xem lại phim', 'Watch it again'), key: 'N', press: () => { put('boss_film', ''); store(); to('bo_f1'); } }],
   },
   bo_bye: {
-    who: 'wukong', as: EATER, kind: 'T13', words: ['再见'], line: '再见', next: 'bo_end', aside: true, at: () => ({ x: 0, z: -.6 }), focus: () => ({ x: 0, y: 1, z: -.6, d: 6, side: .2, yaw: 0, pitch: .14, tall: { y: .3, d: 6.4 } }),
+    who: 'wukong', name: EATER, kind: 'T13', words: ['再见'], line: '再见', next: 'bo_end', aside: true, at: () => ({ x: 0, z: -.6 }), focus: () => ({ x: 0, y: 1, z: -.6, d: 6, side: .2, yaw: 0, pitch: .14, tall: { y: .3, d: 6.4 } }),
     pad: { text: '再见', rounds: ['blank'] }, enter: () => { meet('bo_bye', 'sad', 2.6, 1.2); },
     say: V('Tới lúc về rồi. Nó đứng ở cửa, một tay giơ lưng chừng, không nói gì. Bạn nói gì với nó? Viết từ trí nhớ.', 'Time to go. It stands at the door with one paw half raised and says nothing. What do you say to it? Write it from memory.'),
     after: V('Nó giơ cao tay vẫy lại, cười hết cỡ: “再见！” Hẹn gặp lại!', 'Up goes the paw. It waves back with the biggest grin: “再见！” See you again!'),

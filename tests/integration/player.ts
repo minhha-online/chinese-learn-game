@@ -6,6 +6,8 @@ export interface State {
   quest: string; solved: boolean; failed: boolean; miss: number; x: number; z: number; strokes: number; kind: string;
   targets: { id: string; x: number; z: number; right: boolean; at: { x: number; y: number } | null }[]; clean: number; asked: number; words: number; won: string; stray: string[];
   pad: { ch: string; mode: string; next: number } | null;
+  /** What the place itself reports (Here.probe): the stuck day's sun, for one. */
+  place?: { h: number; rolling: number; want: number | null; hand: string | null; notices: string; links: number; rise: number };
 }
 export const KEY = 'stolen-words';
 /** The address the checks open; route() answers it with the build. From disk (file://) Chrome can hand a page an old
@@ -63,7 +65,8 @@ export class Player {
     let s = await this.state();
     if (s.kind && this.kinds.at(-1) !== `${s.quest}:${s.kind}`) this.kinds.push(`${s.quest}:${s.kind}`);
     this.strays.push(...s.stray.map(x => `${s.quest}: ${x}`));
-    if (s.pad) { await this.write(); s = await this.state(); expect(s.solved, `${s.quest} written`).toBe(true); }
+    if (s.pad) { await this.write(); s = await this.state(); expect(s.solved || !s.pad, `${s.quest} written`).toBe(true); if (!s.solved) return; }
+    else if (s.place?.rolling) { for (let k = 0; k < 900 && s.place!.rolling && s.place!.h !== s.place!.want; k++) { await this.wait(6); s = await this.state(); } await this.key('Enter', 20); return; }
     else if (s.targets.length && !s.solved) { const was = s.quest; await this.walkTo(s.targets.findIndex(t => t.right)); s = await this.state(); if (s.quest !== was) return; }
     if (s.solved) await o.done?.(s.quest);
     if (s.solved || !s.targets.length) await this.key('Enter');

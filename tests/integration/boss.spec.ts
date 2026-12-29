@@ -22,7 +22,7 @@ const dealt = (...rounds: string[]): string => [...rounds, ...Array(6).fill('大
 test('all kinds of the fight, seen', async ({ page }) => {
   const phone = process.env.PHONE === '1', name = phone ? 'phone' : 'desktop';
   await page.setViewportSize(phone ? { width: 390, height: 780 } : { width: 1280, height: 720 });
-  const only = process.env.STEP ?? 'bo_1_1', deal = dealt('水:T10,买:T2,茶:T9', '大:T1,好:T3,他:T4', '贵:T5,买:T14,包子:T6', '茶:T12,五:T9,卖:T6', '水:T8,茶:T13,妈妈:T12', '买:T7,书店:T3,小:T4');
+  const only = process.env.STEP ?? 'bo_1_1', deal = process.env.DEAL ?? dealt('水:T10,买:T2,茶:T9', '大:T1,好:T3,他:T4', '贵:T5,买:T14,包子:T6', '茶:T12,五:T9,卖:T6', '水:T8,茶:T13,妈妈:T12', '买:T7,书店:T3,小:T4');
   await putSave(page, saveAt(only, { at: { boss_deal: deal, boss_lamps: '3' } }));
   const p = new Player(page); await p.open('scene=play');
   let seen = '';
