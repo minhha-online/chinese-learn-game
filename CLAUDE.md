@@ -69,6 +69,17 @@ See `docs/COLLABORATIVE-DESIGN-PRINCIPLE.md` for full protocol and examples.
 > **First session?** Say "make me a game" (`/prototype`), or run `/start` to begin
 > the guided onboarding flow.
 
+## Learning From Failure
+
+When a bug reaches `main`, a fix fails, or the user corrects you:
+
+1. Confirm the cause. Don't record a guess.
+2. Add a test that fails without the fix. If that fully covers it, stop here.
+3. Otherwise add one line to `.claude/rules/lessons-<area>.md`, with `paths:`
+   set to the files it concerns. No "May I write?" needed, but tell the user.
+4. If a written lesson gets broken again, propose a hook or check.
+5. Over 15 lessons in a file: propose which to merge or remove.
+
 ## Coding Standards
 
 @.claude/docs/coding-standards.md
