@@ -27,7 +27,7 @@ const appears = (...ks: Thing[]) => (): void => { clearCloth(); ks.forEach((k, i
 /** Three signs, each with what is under it. */
 const honest = (hz: string, k: Thing, no: Both): Stand => ({ hz, under: thing(k), no }), liar = (hz: string, k: Thing, truth: string): Stand => ({ hz, under: thing(k), lies: true, truth });
 /** A player who has trouble writing finds a part of the character still there. */
-const gaps = (parts: Record<string, number[]>): Record<string, number[]> => fit().ink === 'half' ? parts : {};
+const gaps = (parts: Record<string, number[]>): Record<string, number[]> => fit().ink === 'half' || fit().extra /* knows the words, but cannot write them */ ? parts : {};
 
 // ---- Who asks for something --------------------------------------------------------------------------------------------
 type Asker = 'ma' | 'ba' | 'mei' | 'pigsy';

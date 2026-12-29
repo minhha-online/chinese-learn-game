@@ -108,6 +108,7 @@ The child who gets it has no name, which leads to Stage 10.
 
 ### Found while testing
 - One slip on 做 or 吃 cost 多, 少, 一点儿 and 一些 as well.
+- Who knows the words but cannot write them got whole characters to write. Now a part of each is there.
 - The child was hidden by the cow, by Wukong or by the edge of a phone in every scene that is about them. A test now checks that they are in plain sight.
 
 ### Not checked

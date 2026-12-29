@@ -117,10 +117,11 @@ test('the end of the picnic leads on to the feast, and the feast to the last cha
   expect((await kept(page, 'picnic')).at.picnic).toBe('fm_intro');
 });
 
-test('a player who struggles with writing gets part of the character, one who does not writes all of it', async ({ page }) => {
-  const strokes = async (who: string): Promise<number> => { const p = await visit(page, who, { step: 'ft_ink' }); let n = 0; for (; n < 60 && !(await p.state()).solved; n++) { const s = await p.state(); await p.draw(JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${s.pad!.ch}.json`, 'utf8')).medians[s.pad!.next]); } return n; };
-  expect(await strokes('picnic-nopen')).toBeLessThan(22);
-  expect(await strokes('picnic-strong')).toBe(22);
+for (const [who, strokes] of [['picnic-nopen', 12], ['picnic-beginner', 12], ['picnic-strong', 22]] as const) test(`${who} writes ${strokes} strokes of the menu: who struggles with writing finds part of 饭 and 饺 there`, async ({ page }) => {
+  const p = await visit(page, who, { step: 'ft_ink' });
+  let n = 0;
+  for (; n < 60 && !(await p.state()).solved; n++) { const { pad } = await p.state(); await p.draw((JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${pad!.ch}.json`, 'utf8')) as { medians: [number, number][][] }).medians[pad!.next]); }
+  expect(n).toBe(strokes);
 });
 
 test('the day after the feast, the gate asks for its words in ways it can', async ({ page }) => {
