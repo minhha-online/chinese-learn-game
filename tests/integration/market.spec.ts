@@ -7,15 +7,16 @@ test.setTimeout(150_000);
 /** The stage's twenty-one words. */
 const IDS = { 吃: '0021', 茶: '0017', 包子: '0008', 鸡蛋: '0091', 好吃: '0073', 买: '0116', 卖: '0115', 个: '0058', 两: '0111', 五: '0223', 六: '0113', 七: '0160', 八: '0003', 九: '0095', 百: '0005', 钱: '0162', 块: '0105', 多少: '0046', 太: '0203', 贵: '0065', 便宜: '0157' };
 const at = (step: string): object => ({ ...saveOf({ day: 99999 }), at: { square: 'free', here: 'market', market: step } });
-/** Does the card leave the panel and its buttons free, and show all its words, with room for letters a little taller than here? */
-const ROOM = 12;
-const clear = (page: Page): Promise<boolean> => page.evaluate(room => {
-  const sheet = document.getElementById('sheet')!, grid = sheet.querySelector<HTMLElement>('.grid')!, box = (e: Element): DOMRect => e.getBoundingClientRect();
-  grid.style.paddingBottom = `${room}px`;
-  const ok = box(sheet).bottom <= box(document.getElementById('panel')!).top && box(grid).bottom <= box(sheet).bottom;
-  grid.style.paddingBottom = '';
-  return ok;
-}, ROOM);
+/** Does the card leave the panel and its buttons free, and show all its words? Asked in our font and in a wide one, which phones without ours may use. */
+const clear = async (page: Page): Promise<boolean> => {
+  const fits = (): Promise<boolean> => page.evaluate(() => {
+    const bottom = (q: string): number => document.querySelector(q)!.getBoundingClientRect().bottom;
+    return bottom('#sheet') <= document.getElementById('panel')!.getBoundingClientRect().top && bottom('#sheet .grid') <= bottom('#sheet');
+  });
+  const own = await fits(), wide = await page.addStyleTag({ content: '* { font-family: "DejaVu Sans" !important; }' }), both = own && await fits();
+  await wide.evaluate(e => (e as Element).remove());
+  return both;
+};
 
 for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [part, first, last, tests] of [['1a', 'm_intro', 'm_teach3', 5], ['1b', 'm_teach3', 'k_intro', 5], ['2a', 'k_intro', 'k_teach3', 4], ['2b', 'k_teach3', 'free', 5]] as const) {
   test(`part ${part} of the Night Market can be finished (${name})`, async ({ page }) => {
