@@ -58,6 +58,8 @@ export const sfx = {
   poof: () => [6, 4, 7].forEach((n, i) => pluck(PENTA[n] * 1.5, .16, 'triangle', .14, i * .04)),
   thud: () => { pluck(62, .4, 'sine', .5); pluck(88, .2, 'square', .08); },
   crow: () => [[523, .14, 0], [659, .14, .16], [784, .5, .32], [587, .4, .7]].forEach(([f, d, w]) => pluck(f, d, 'sawtooth', .1, w)),
+  /** A round won: comes after the four notes of a right answer, and carries them up. */
+  round: () => { pluck(196, 1.6, 'sine', .4, .4); [4, 5, 7].forEach((n, i) => pluck(PENTA[n], .5, 'triangle', .28, .4 + i * .11)); [523, 659, 784, 1047].forEach(f => pluck(f, 1.5, 'triangle', .16, .78)); },
   win: () => [0, 2, 3, 4, 5, 6, 7].forEach((n, i) => pluck(PENTA[n], .9, 'triangle', .3, i * .12)),
 };
 

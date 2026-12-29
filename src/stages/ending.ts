@@ -10,7 +10,7 @@ import { V, addSteps, g, me, paint, q, rng, save, solved, store, to, type Focus,
 import { burst, putBoard } from '../world/scene';
 import { scenery } from '../world/boss';
 import { drawCredits, drawFilm, putStick, screen } from '../world/shadow';
-import { EATER, craft, dealtWords, empty, fightAgain, later, leave, onShow, put, setTitle } from './boss';
+import { EATER, craft, dealtWords, deflate, empty, fightAgain, later, leave, onShow, put, setTitle } from './boss';
 
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], FEW = V('Trong bụng Quỷ, giờ đã trống', 'Inside the Word-Eater, empty now');
 const NEAR: Focus = { x: 0, y: 1.2, z: 0, d: 7, yaw: 0, pitch: .16, tall: { y: .5, d: 12 } };
@@ -96,7 +96,7 @@ const after = (): string => save.at.boss_done === '1' ? 'bo_lobby' : 'bo_bye';
 const STEPS: Record<string, Step> = {
   bo_full: {
     ...TELL, line: L('bo_empty'), next: () => save.at.boss_done === '1' ? 'bo_lobby' : 'bo_guess', buttons: rest,
-    enter: () => { meet('bo_full', 'sad'); burst(0, 1.4, -.6, 70, GOLD, 7); later(.6, () => say(L('bo_empty'))); tell(save.at.boss_done === '1' ? V('Phụt! Quỷ lại xẹp xuống bằng con mèo. Nó lau mồ hôi: “Lâu lắm mới được chơi vui thế!”', 'Pfff! The Word-Eater shrinks to the size of a cat again. It wipes its brow: “That was the best game in ages!”')
+    enter: () => { meet('bo_full', 'sad'); sfx.win(); deflate(() => { sfx.poof(); burst(0, .8, -.6, 90, GOLD, 8); }); later(1.9, () => say(L('bo_empty'))); tell(save.at.boss_done === '1' ? V('Phụt! Quỷ lại xẹp xuống bằng con mèo. Nó lau mồ hôi: “Lâu lắm mới được chơi vui thế!”', 'Pfff! The Word-Eater shrinks to the size of a cat again. It wipes its brow: “That was the best game in ages!”')
       : V('Phụt! Hết chữ, Quỷ xẹp xuống, chỉ còn bằng con mèo. Nó ngậm chặt miệng, giấu chữ cuối cùng: chữ đầu tiên nó từng ăn. “Ai nói chữ này xong cũng đi mất. Nên ta nuốt nó, để đừng ai đi nữa.”', 'Pfff! Out of words, the Word-Eater shrinks to the size of a cat. It keeps its mouth shut over one last word, the first it ever ate. “Everyone who said it went away. So I swallowed it, so that nobody would leave.”')); },
   },
   bo_guess: Object.assign(first, { buttons: rest, enter: ((f) => () => { meet('bo_guess', '', 0, 0); scenery.small = null; f!(); })(first.enter) }),

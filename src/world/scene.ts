@@ -149,7 +149,7 @@ export function hangLanterns(n: number): void {
   for (let i = 0; i < Math.min(n, 14); i++) lanternOn(lanterns, (i % 7 - 3) * .62, 2.72 - Math.floor(i / 7) * .55, 23.35);
 }
 
-const BITS = 150, dummy = new THREE.Object3D();
+const BITS = 240, dummy = new THREE.Object3D();
 export const bits: Loose[] = Array.from({ length: BITS }, () => ({ t: 0 }));
 export const bitsMesh = new THREE.InstancedMesh(new THREE.OctahedronGeometry(.09), new THREE.MeshBasicMaterial({ color: 0xffffff }), BITS);
 bitsMesh.frustumCulled = false; world.add(bitsMesh);

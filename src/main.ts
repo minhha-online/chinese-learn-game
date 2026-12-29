@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { clock, install, manual, params } from './hook';
 import { events, sfx, startAudio, talk } from './audio';
 import type { Loose } from './game/types';
+import { feelStep, shaken } from './play/feel';
 import { drawPad, tickPad } from './play/pad';
 import { FRIENDS, camera, down, follow, hit, onScreen, standAt, takeTap, view, walk } from './play/move';
 import { keyed, lookAround, onLang, paintPanel, pointers, setTitles, toggleLang, toggleSound } from './play/panel';
@@ -53,6 +54,7 @@ onLang(() => setTitles({}));
 
 /** One sixtieth of a second. */
 function step(): void {
+  if (feelStep(STEP)) return; // keys and taps wait
   g.t += STEP; talk.t = Math.max(0, talk.t - STEP);
   if (hit.has('KeyL')) toggleLang();
   if (hit.has('KeyM')) toggleSound();
@@ -77,6 +79,7 @@ function drawFrame(): void {
   const sw = Math.sin(view.yaw), cw = Math.cos(view.yaw), cp = Math.cos(view.pitch), sp = Math.sin(view.pitch);
   const back = view.d * (tall && q.pad ? 1.35 : 1); // an upright phone has the sheet above, so the scene moves down and away
   cam.position.set(view.x + sw * cp * back, view.y + sp * back, view.z + cw * cp * back); cam.lookAt(view.x, view.y, view.z); cam.updateProjectionMatrix();
+  const s = shaken(); cam.translateX(s.x); cam.translateY(s.y); cam.rotateZ(s.turn);
   dome.position.copy(cam.position); sun.target.position.set(view.x, 0, view.z); sun.position.set(view.x - 13, 19, view.z + 13);
 
   const cheer = !title && q.done && !q.failed && q.t < 1.6, f0 = cast.wukong;

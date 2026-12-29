@@ -1,7 +1,7 @@
 // The Boss, The Word-Eater, played from start to end in the single-file build.
 import { expect, test, type Page } from '@playwright/test';
 import { readdirSync, readFileSync } from 'node:fs';
-import { Player } from './player';
+import { Player, type Feeling } from './player';
 import { putSave, record } from './saves';
 
 test.setTimeout(300_000);
@@ -232,4 +232,43 @@ test('after the end the mouth is a tiny cinema, and the film can be seen again',
   const i = (await p.state()).targets.findIndex(t => t.id === 'mouth'); expect(i).toBeGreaterThanOrEqual(0); await page.evaluate(n => { window.game!.press('Digit' + (n + 1)); window.game!.step(280); }, i); await p.shot('village-after');
   for (let k = 0; k < 20 && (await p.state()).quest === 'free'; k++) await p.wait(40); expect((await p.state()).quest).toBe('bo_lobby');
   await p.key('Enter'); await p.key('Enter'); for (let k = 0; k < 10; k++) await film(p); expect((await p.state()).quest).toBe('bo_roll'); await p.key('Enter'); expect((await p.state()).quest).toBe('bo_lobby'); expect(p.errors).toEqual([]);
+});
+
+// ---- How hard the big moments land ------------------------------------------------------------------------------------------------------
+const feel = async (p: Player): Promise<Feeling> => (await p.state()).place as unknown as Feeling;
+/** Steps one frame at a time until something is so; returns the number of frames. */
+const frames = (page: Page, f: string, max = 900): Promise<number> => page.evaluate(([f, max]) => { const is = new Function('s', `return ${f}`) as (s: unknown) => boolean; for (let k = 0; k < Number(max); k++) { if (is(window.game!.state)) return k; window.game!.step(1, false); } return -1; }, [f, max] as const);
+/** Sets off for the first right or wrong choice, and stops at the very frame it counts. */
+async function pick(p: Player, right: boolean): Promise<void> {
+  await p.wait(100); const i = (await p.state()).targets.findIndex(t => t.right === right), was = (await p.state()).miss; expect(i).toBeGreaterThanOrEqual(0);
+  await p.page.evaluate(n => { window.game!.press('Digit' + (n + 1)); }, i); expect(await frames(p.page, right ? 's.solved' : `s.miss > ${was}`)).toBeGreaterThanOrEqual(0);
+}
+const EASY = dealt('大:T5,小:T5,买:T5');
+
+test('only the last word of a round throws the head back', async ({ page }) => {
+  await putSave(page, saveAt('bo_1_2', { at: { boss_deal: EASY, boss_lamps: '3' } })); const p = new Player(page); await p.open('scene=play&render=cheap');
+  await pick(p, true); expect((await feel(p)).reel).toBe(0); await p.wait(40); await p.key('Enter');
+  expect((await p.state()).quest).toBe('bo_1_3'); await pick(p, true); expect((await feel(p)).reel).toBeGreaterThan(0);
+  await p.wait(90); expect((await feel(p)).reel).toBe(0); expect(p.errors).toEqual([]);
+});
+test('a slip sends the lamp up in smoke and shakes the picture, and both end', async ({ page }) => {
+  await putSave(page, saveAt('bo_1_1', { at: { boss_deal: EASY, boss_lamps: '3' } })); const p = new Player(page); await p.open('scene=play&render=cheap');
+  await pick(p, false); expect(await feel(p)).toMatchObject({ out: 2 }); expect(await lamps(p)).toBe(2);
+  expect(await frames(page, 's.place.shake > 0', 60)).toBeGreaterThan(0); await p.wait(90); expect(await feel(p)).toMatchObject({ out: null, shake: 0, still: 0 });
+});
+test('at the end everything stands still for a moment, a key pressed then still counts, and leaving early leaves nothing behind', async ({ page }) => {
+  await putSave(page, winner('bo_full')); const p = new Player(page); await p.open('scene=play&render=cheap');
+  await p.wait(1); expect(await feel(p)).toMatchObject({ shrink: expect.any(Number) }); expect((await feel(p)).still).toBeGreaterThan(0);
+  const at = (await feel(p)).shrink; await p.wait(3); expect((await feel(p)).shrink).toBe(at);
+  await page.evaluate(() => window.game!.press('Enter')); await p.wait(2); expect((await p.state()).quest).toBe('bo_full');
+  await p.wait(20); expect((await p.state()).quest).toBe('bo_guess'); expect(await feel(p)).toMatchObject({ shrink: null, still: 0 }); expect(p.errors).toEqual([]);
+});
+test('the big one goes down to a cat’s size and lands', async ({ page }) => {
+  await putSave(page, winner('bo_full')); const p = new Player(page); await p.open('scene=play&render=cheap');
+  await p.wait(60); expect((await feel(p)).shrink).toBeGreaterThan(.4); await p.wait(120); expect(await feel(p)).toMatchObject({ shrink: null, still: 0, shake: 0 }); expect((await p.state()).quest).toBe('bo_full');
+});
+test('nothing shakes for a player whose device asks for less movement, and the lamp still goes out', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' }); await putSave(page, saveAt('bo_b1', { at: { boss_deal: EASY, boss_lamps: '3' } })); const p = new Player(page); await p.open('scene=play&render=cheap');
+  expect(await frames(page, 's.place.shake > 0', 120)).toBe(-1); await p.key('Enter'); expect((await p.state()).quest).toBe('bo_1_1');
+  await pick(p, false); expect(await frames(page, 's.place.shake > 0', 60)).toBe(-1); expect(await lamps(p)).toBe(2);
 });

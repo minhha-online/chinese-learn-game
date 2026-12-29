@@ -91,6 +91,12 @@ HSK 7 to 9 waits: its word files are about a third done.
 - Nothing may draw from the shared random numbers while the page loads: it changes what every seeded test sees.
 - In the film, Wukong stood in front of the puppets after three scenes, and on a phone a full stop could begin a row. The English said both Mum and Mom; it says Mom everywhere now, as in the word list.
 
+**After the user's first look: "not good"** (they did not say what; the feel of the fight was the guess)
+- Big moments looked like small ones. Now a won round throws the head back, with fireworks at both sides and its own sound; at the end everything holds its breath, and the monster tumbles down to a cat's size to the victory music; a bite shakes the picture; a lost lamp flares and goes up in smoke.
+- The sums are in `src/game/feel.ts`, the one place that shakes or stops the game is `src/play/feel.ts`, the numbers are in `data/config.json`. Other stages can use the same two calls. The rules came from the skill `.claude/skills/game-feel`.
+- A key pressed while the game stands still counts afterwards. Where the device asks for less movement, nothing shakes, flares or tumbles.
+- Pictures before and after: `feel-*.jpg` in the evidence of Session 8.
+
 **Not checked**
 - On a real phone, only at phone size on a computer.
 - The voice by a native speaker, and the Vietnamese by the user.

@@ -2,12 +2,14 @@
 import { expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
+/** What the boss reports: the shake and the held breath, and the movements that are going on. */
+export interface Feeling { shake: number; still: number; reel: number; shrink: number | null; out: number | null }
 export interface State {
   quest: string; solved: boolean; failed: boolean; miss: number; x: number; z: number; strokes: number; kind: string;
   targets: { id: string; x: number; z: number; right: boolean; at: { x: number; y: number } | null }[]; clean: number; asked: number; words: number; won: string; stray: string[];
   pad: { ch: string; mode: string; next: number } | null;
   /** What the place itself reports (Here.probe): the stuck day's sun, for one. */
-  place?: { h: number; rolling: number; want: number | null; hand: string | null; notices: string; links: number; rise: number };
+  place?: { h: number; rolling: number; want: number | null; hand: string | null; notices: string; links: number; rise: number } & Partial<Feeling>;
 }
 export const KEY = 'stolen-words';
 /** The address the checks open; route() answers it with the build. From disk (file://) Chrome can hand a page an old

@@ -1,6 +1,7 @@
 // The belly of the Word-Eater (design/land-1-spec.md, Boss): a dark hall with ribs like the beams of a theatre, an ink pool with a
 // broken bridge, and the big head behind it. How it all stands is set by the step, so any step can be shown at once.
 import * as THREE from 'three';
+import { reelBack, squash } from '../game/feel';
 import { clamp, ease } from '../game/math';
 import type { Loose } from '../game/types';
 import { C, G, M, animate, bake, ball, board, box, cone, geo, hanziGeo, kin, lanternOn, many, mat, ramp, ring, tube, type BoardText } from './models';
@@ -12,7 +13,9 @@ import type { Who } from './models';
 export interface Hall { dark: number; lit: number; planks: number; open: number; out: number; fat: number }
 export const REST: Hall = { dark: .12, lit: 3, planks: 3, open: .25, out: 0, fat: .3 };
 /** What changes at once. */
-export const scenery = { head: true, small: null as null | { x: number; z: number; r: number; mood: '' | 'sad' | 'half' | 'cheer' | 'talk'; y?: number }, gone: [] as Who[], /** A visitor who comes or goes, k of the way. */ guest: null as null | { come: boolean; k: number }, lamps: 0, most: 3, note: false, jolt: 0 };
+export const scenery = { head: true, small: null as null | { x: number; z: number; r: number; mood: '' | 'sad' | 'half' | 'cheer' | 'talk'; y?: number }, gone: [] as Who[], /** A visitor who comes or goes, k of the way. */ guest: null as null | { come: boolean; k: number }, lamps: 0, most: 3, note: false, jolt: 0,
+  /** The head thrown back by a won round, 0 to 1; 0 is at rest. */ reel: 0, /** The head going down to a cat's size, 0 to 1, then its landing up to 1.5. */ shrink: null as number | null,
+  /** The lamp that has just gone out, k of the way. */ out: null as null | { i: number; k: number }, /** Less movement, as the player's device asks. */ gentle: false };
 
 const live = <T extends THREE.Object3D>(o: T): T => { o.userData.live = true; return o; };
 const pack = <T extends THREE.Object3D>(o: T): T => { o.userData.live = false; bake(o); return live(o); };
@@ -60,6 +63,7 @@ function build(): HallPlace {
   const lamp = (x: number, y: number, z: number): THREE.Group => { const g = live(G(root, x, y, z)); lanternOn(g, 0, 0, 0); return pack(g); };
   const walls = [[-7.4, 4.4, -3.4], [0, 8.2, -5.4], [7.4, 4.4, -3.4]].map(([x, y, z]) => { const g = lamp(x, y, z); g.scale.setScalar(2.4); return g; }), dead = walls.map(w => { const d = live(G(root)); d.position.copy(w.position); M(d, ball(.2, 14), 0x4a2a3a, 0, 0, 0, 0, 0, 0, [2.4, 2.8, 2.4]); return pack(d); });
   const mine = Array.from({ length: 5 }, () => { const g = lamp(0, 2, 0); g.scale.setScalar(.6); return g; });
+  const smoke = Array.from({ length: 5 }, (_, i) => { const p = M(root, ball(.16, 10), mat(i % 2 ? 0x9a86a8 : 0xc4b4cc, { glow: .25 }), 0, 0, 0); p.castShadow = false; p.visible = false; return live(p); });
   const guest = live(kin('jie')); root.add(guest);
   const head = bigHead(); root.add(head.root); const small = little(); root.add(small.root);
   // The voice it has bitten: a note in its teeth.
@@ -71,9 +75,11 @@ function build(): HallPlace {
       planks.forEach((p, i) => { const k = clamp(h.planks - i, 0, 1); p.visible = k > .02; p.position.y = .18 - (1 - ease(k)) * 1.2; p.rotation.z = (1 - k) * .5; });
       walls.forEach((w, i) => { const on = h.lit > i + .5; w.visible = on; dead[i].visible = !on; w.rotation.z = Math.sin(t * 1.2 + i) * .05; });
       const wuk = cast.wukong.position, n = scenery.lamps, full = Math.max(n, scenery.most);
-      mine.forEach((g, i) => { g.visible = i < n; const a = (i - (full - 1) / 2) * .62; g.position.set(wuk.x + Math.sin(a * 1.5) * 1.05, .75 + Math.sin(t * 2 + i) * .05, wuk.z + .35 + Math.cos(a * 1.5) * .45); });
-      const s = 1 + h.fat * .28, lunge = h.out * h.out * (3 - 2 * h.out), shake = scenery.jolt * Math.sin(t * 60) * .12;
-      head.root.visible = scenery.head; head.root.position.set(shake, -.2 + Math.sin(t * 1.1) * .08 + lunge * .35, -12.2 + lunge * 6.2); head.root.scale.set(s, .92 + h.fat * .2 + Math.sin(t * 1.1) * .012, s);
+      const gone = scenery.out;
+      mine.forEach((g, i) => { const flare = gone?.i === i && gone.k < .3 && !scenery.gentle ? gone.k / .3 : null; g.visible = i < n || flare !== null; g.scale.setScalar(.6 + (flare === null ? 0 : Math.sin(flare * Math.PI * .75) * .8)); const a = (i - (full - 1) / 2) * .62; g.position.set(wuk.x + Math.sin(a * 1.5) * 1.05, .75 + Math.sin(t * 2 + i) * .05, wuk.z + .35 + Math.cos(a * 1.5) * .45); });
+      smoke.forEach((p, i) => { const k = gone ? clamp((gone.k - .25 - i * .04) / .55, 0, 1) : 0; p.visible = k > 0 && k < 1; if (!p.visible) return; const at = mine[gone!.i].position; p.position.set(at.x + Math.sin(i * 2.5) * .42 * ease(k), at.y + .1 + k * (.7 + i * .12), at.z + .1 + Math.cos(i * 2.5) * .16); p.scale.setScalar(Math.sin(Math.sqrt(k) * Math.PI) * 1.9); });
+      const s = 1 + h.fat * .28, lunge = h.out * h.out * (3 - 2 * h.out), shake = scenery.gentle ? 0 : scenery.jolt * Math.sin(t * 60) * .12, back = reelBack(scenery.reel) * (scenery.gentle ? .35 : 1);
+      head.root.visible = scenery.head; head.root.position.set(shake, -.2 + Math.sin(t * 1.1) * .08 + lunge * .35, -12.2 + lunge * 6.2 - back * 4); head.root.rotation.x = -back * .5; head.root.scale.set(s, .92 + h.fat * .2 + Math.sin(t * 1.1) * .012, s);
       head.top.rotation.x = -h.open * .62; head.jaw.rotation.x = h.open * .34; head.root.rotation.y = Math.atan2(wuk.x, 18) + shake * .2;
       head.pupils.forEach(p => { p.position.x = clamp(wuk.x * .05, -.2, .2); p.position.y = -.12 + Math.sin(t * .7) * .05; });
       note.visible = scenery.note && scenery.head; if (note.visible) { note.position.set(1.1 + shake, 2.4 + Math.sin(t * 1.1) * .08, -8.35 + lunge * 6.2); note.rotation.z = -.35 + Math.sin(t * 5) * .1; }
@@ -81,6 +87,12 @@ function build(): HallPlace {
       const v = scenery.guest; guest.visible = !!v;
       if (v) { const e = v.come ? v.k : 1 - v.k, go = v.k < 1 ? 1 : 0; guest.position.set(e * 1.7, 0, -9.2 + e * 7.4); guest.rotation.y = v.come ? .2 : Math.PI + .2; animate(guest, t, go, {}); }
       const l = scenery.small; small.root.visible = !!l;
+      const sh = scenery.shrink;
+      if (l && sh !== null && sh < 1) { // the air goes out of it, and it tumbles down to where the small one stands
+        const e = ease(sh), size = 1 - e * .84, wild = scenery.gentle ? 0 : Math.sin(sh * Math.PI);
+        small.root.visible = false; head.root.visible = true; head.root.position.set(l.x * e + Math.sin(sh * 17) * 1.3 * wild, wild * 1.6, -12.2 + (l.z + 12.2) * e); head.root.scale.set(s * size * (1 + Math.sin(sh * 40) * .1 * wild), size * (1 - Math.sin(sh * 40) * .1 * wild), s * size); head.root.rotation.set(0, l.r * e, Math.sin(sh * 21) * .35 * wild);
+      } else head.root.rotation.z = 0;
+      const land = squash(sh === null || scenery.gentle ? 1 : (sh - 1) / .5); small.root.scale.set(land.wide, land.tall, land.wide);
       if (l) { const hop = l.mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0; small.root.position.set(l.x, (l.y ?? 0) + hop, l.z); small.root.rotation.y = l.r; small.j.b.rotation.x = l.mood === 'sad' || l.mood === 'half' ? .16 : 0; small.j.b.scale.y = 1 + Math.sin(t * 2.6) * .02; small.j.mouth.scale.y = l.mood === 'talk' ? .8 + Math.abs(Math.sin(t * 11)) * 1.4 : l.mood === 'cheer' ? 1.6 : 1; small.j.arms.forEach((a: Loose, i: number) => { a.rotation.z = l.mood === 'cheer' ? (i ? 1 : -1) * 2.2 : l.mood === 'half' && i ? 1.35 : 0; }); }
       for (const w of ['pigsy', 'tripitaka', 'sandy'] as Who[]) cast[w].visible = !scenery.gone.includes(w);
     },

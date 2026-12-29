@@ -11,6 +11,7 @@ import { taught } from '../game/progress';
 import type { Both } from '../game/types';
 import { drawEar, tickEar, type Craft } from '../play/craft';
 import { setHere, type Hero } from '../play/here';
+import { feeling, gentle, shake, stand as standStill } from '../play/feel';
 import { standAt } from '../play/move';
 import { setTitles } from '../play/panel';
 import { V, addSteps, deaf, g, helped, me, paint, plug, q, rng, save, step as running, store, targets, to, today, type Focus, type Step } from '../play/play';
@@ -38,7 +39,10 @@ let toss: number | null = null;
 function tick(dt: number): void {
   for (const w of waiting.slice()) if ((w.t -= dt) <= 0) { waiting.splice(waiting.indexOf(w), 1); w.f(); paint(); }
   for (const k of Object.keys(now) as (keyof Hall)[]) { const pace = k === 'open' || k === 'out' ? 3.4 : k === 'dark' ? 1.4 : 1.6; now[k] += clamp(goal[k] - now[k], -dt * pace, dt * pace); }
-  scenery.jolt = Math.max(0, scenery.jolt - dt * 1.6);
+  scenery.jolt = Math.max(0, scenery.jolt - dt * 1.6); scenery.gentle = gentle();
+  if (scenery.reel && (scenery.reel += dt / tune.reel_seconds) >= 1) scenery.reel = 0;
+  if (scenery.out && (scenery.out.k += dt / tune.lamp_out_seconds) >= 1) scenery.out = null;
+  if (scenery.shrink !== null && (scenery.shrink += dt / tune.shrink_seconds) >= 1.5) scenery.shrink = null;
   if (dive && (dive.t += dt / 1.15) >= 1) { const d = dive; if (!d.right && !rings) { rings = { x: d.x, z: d.z, t: 0 }; burst(d.x, .4, d.z, 40, INK, 7); sfx.thud(); } if (d.t >= (d.right ? 1.25 : 1.9)) { dive = null; flying.visible = false; d.then(); } }
   show.tick(dt);
   if (rings && (rings.t += dt / 1.3) >= 1) rings = null;
@@ -55,6 +59,10 @@ function draw(t: number): void {
   if (dive) { const k = clamp(dive.t, 0, 1), e = k * k * (3 - 2 * k); putFlying(dive.ch, dive.x * e, 1.6 + Math.sin(k * Math.PI) * 3.2 - e * (dive.right ? 1.35 : 2.4), 1 + (dive.z - 1) * e, 1.9, dive.right ? -e * Math.PI / 2 : 0, dive.right ? 0 : e * 5); if (k >= 1 && !dive.right) flying.visible = false; }
   putSplash(rings?.x ?? 0, rings?.z ?? 0, rings ? rings.t : 1);
 }
+/** It loses all its air: a held breath, then down to the size of a cat. landed: when it is there. */
+export function deflate(landed: () => void): void { scenery.shrink = 0; standStill(tune.beat_freeze); later(tune.shrink_seconds, landed); }
+/** Every movement that was still going on is over. */
+const still = (): void => { scenery.reel = 0; scenery.out = null; scenery.shrink = null; };
 const place = (x: number, z: number): void => { Object.assign(me, { x, z, r: Math.PI, goal: null }); };
 /** What the fight and the ending lend to their tests. */
 export const craft: Craft = { later, settle: () => { clearProps(); clearHall(); }, place };
@@ -107,7 +115,7 @@ function gag(w: string): Both {
   return V(`${plain.vi} ${joke.vi}`, `${plain.en} ${joke.en}`);
 }
 /** It snaps at what the player chose. */
-function snap(): void { goal.open = 1; goal.out = .35; sfx.bite(); later(.45, () => { goal.open = 0; scenery.jolt = 1; }); later(1.3, () => { goal.out = 0; goal.open = REST.open; }); }
+function snap(): void { goal.open = 1; goal.out = .35; sfx.bite(); later(.45, () => { goal.open = 0; scenery.jolt = 1; shake(.45); }); later(1.3, () => { goal.out = 0; goal.open = REST.open; }); }
 
 // ---- The steps ---------------------------------------------------------------------------------------------------------------------------------
 /** What each round takes, and why the player needs it now. */
@@ -131,7 +139,7 @@ function stand(r: number, n: number): void {
 const title = (r?: number): void => { const n = scenery.lamps; setTitles({ place: r === undefined ? V('Trong bụng Quỷ Nuốt Chữ', 'Inside the Word-Eater') : V(`Vòng ${r + 1}/6 · Đèn: ${'●'.repeat(n)}${'○'.repeat(Math.max(0, scenery.most - n))}`, `Round ${r + 1}/6 · Lamps: ${'●'.repeat(n)}${'○'.repeat(Math.max(0, scenery.most - n))}`) }); };
 /** Every step begins from a hall in order. */
 function begin(id: string): void {
-  waiting = []; dive = null; rings = null; toss = null; craft.settle(); fallen = false; spentOn = '';
+  waiting = []; dive = null; rings = null; toss = null; craft.settle(); fallen = false; spentOn = ''; still();
   if (!inside) { inside = true; showPlace(hall()); standAt(0, 5, Math.PI); now = { ...REST }; }
   save.at.boss = id; save.at.here = 'boss'; store();
 }
@@ -139,7 +147,7 @@ let goHome: () => void = () => {};
 /** What happens when the player leaves the belly. */
 export function onLeaveBoss(f: () => void): void { goHome = f; }
 /** Back to the village; the fight waits where it is. */
-export function leave(): void { inside = false; scenery.small = scenery.guest = null; scenery.head = true; waiting = []; dive = null; swallow(false); clearProps(); clearHall(); scenery.lamps = 0; for (const w of HELPERS) cast[w].visible = true; bar.visible = false; save.at.here = 'square'; store(); goHome(); }
+export function leave(): void { inside = false; still(); scenery.small = scenery.guest = null; scenery.head = true; waiting = []; dive = null; swallow(false); clearProps(); clearHall(); scenery.lamps = 0; for (const w of HELPERS) cast[w].visible = true; bar.visible = false; save.at.here = 'square'; store(); goHome(); }
 const rest: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: leave }];
 
 /** The hall without its fight: only the small Word-Eater is left. */
@@ -157,7 +165,7 @@ function slip(r: number, w: string): void {
   const on = q.pad ? `${q.id}:${q.pad.at}` : ''; if (fallen || g.t - spent < 1 || on && on === spentOn) return;
   spent = g.t; spentOn = on; if (!q.pad) snap(); else { scenery.jolt = 1; }
   for (const k of ['boss_hit', 'boss_red']) put(k, [...new Set([...list(k), ...q.spoiled, w])].join(' '));
-  scenery.lamps = Math.max(0, scenery.lamps - 1); put('boss_lamps', scenery.lamps); store(); title(r);
+  scenery.lamps = Math.max(0, scenery.lamps - 1); scenery.out = { i: scenery.lamps, k: 0 }; put('boss_lamps', scenery.lamps); store(); title(r);
   if (scenery.lamps) return;
   fallen = true; me.goal = null; put('boss_falls', num('boss_falls') + 1); put('boss_fell', num('boss_fell') + 1); put('boss_round', r); q.pad = null;
   dealt[r] = dealAgain({ r, round: dealt[r], can, missed: new Set(list('boss_hit')), before: running().kind ?? null, after: dealt[r + 1]?.[0].k ?? null, silent: save.at.boss_silent === '1' });
@@ -177,7 +185,7 @@ const biteStep = (r: number): Step => ({
   enter: () => {
     begin(`bo_b${r + 1}`); told = new Set(); put('boss_hit', ''); put('boss_falls', 0); scenery.most = scenery.lamps = lampsFor(); put('boss_lamps', scenery.lamps); store();
     goal = { ...REST, fat: .3 + r * .08 }; scenery.note = false; scenery.gone = []; title(r); tell(BITTEN[r].say);
-    later(.5, () => { goal.open = 1; goal.out = 1; }); later(1.05, () => { goal.open = 0; sfx.bite(); scenery.jolt = 1; BITTEN[r].does(); burst(0, 2.4, -3.4, 50, INK, 6); }); later(1.5, () => { say(lineOf('bo_gone')); goal.out = 0; }); later(2.6, () => { goal.open = REST.open; });
+    later(.5, () => { goal.open = 1; goal.out = 1; }); later(1.05, () => { goal.open = 0; sfx.bite(); scenery.jolt = 1; shake(.8); BITTEN[r].does(); burst(0, 2.4, -3.4, 50, INK, 6); }); later(1.5, () => { say(lineOf('bo_gone')); goal.out = 0; }); later(2.6, () => { goal.open = REST.open; });
   },
 });
 
@@ -197,7 +205,7 @@ function ready(r: number, i: number): string {
       if (first) { put('boss_kinds', [...list('boss_kinds'), b.k].join(' ')); store(); }
       enter?.(); if (falls > 2) lessWrong();
     },
-    onSolved: () => { onSolved?.(); fallen = false; swallow(false); stand(r, i + 1); goal.open = 1; scenery.jolt = .6; burst(0, 2.6, -6, 60, GOLD, 7); later(.6, () => { goal.open = REST.open; }); },
+    onSolved: () => { onSolved?.(); fallen = false; swallow(false); stand(r, i + 1); goal.open = 1; scenery.jolt = .6; const all = i === 2; burst(0, 2.6, -6, all ? 90 : 60, GOLD, all ? 10 : 7); if (all) { scenery.reel = .001; sfx.round(); if (!gentle()) [-1, 1].forEach((s, n) => later(.4 + n * .22, () => burst(s * 4.6, 3.6, -5, 45, GOLD, 7))); } later(all ? 1 : .6, () => { goal.open = REST.open; }); },
     go: go && (() => fallen ? [] : go()),
     buttons: () => {
       if (q.done || fallen) return [];
@@ -232,7 +240,7 @@ const STEPS: Record<string, Step> = {
       begin('bo_fall'); stand(num('boss_round'), 0); goal.dark = Math.min(goal.dark, .3); scenery.gone = []; scenery.most = scenery.lamps = lampsFor(); title(num('boss_round'));
       tell(num('boss_falls') > 1 ? V('Lại bị nuốt! Bát Giới vớ được hai ngọn đèn nữa trong bụng nó. Vẫn ba chữ ấy, nhưng hỏi kiểu khác, và lần này có chỉ dẫn đầy đủ.', 'Swallowed again! Pigsy grabbed two more lamps in there. The same three words, asked in other ways, and this time with all the help.')
         : V('Ực! Nó nuốt bạn, nhai hai cái, nhăn mặt, rồi phun ra, đen thui mực. Bát Giới chép miệng: “Ta bảo mà, khỉ dai lắm!” Chơi lại vòng này: vẫn ba chữ ấy, nhưng hỏi kiểu khác.', 'Gulp! It swallows you, chews twice, pulls a face, and spits you out, black with ink. “Told you,” says Pigsy, “monkeys are tough!” Play this round again: the same three words, asked in other ways.'));
-      toss = -1.4; goal.open = 0; goal.out = .3; later(1.4, () => { goal.open = 1; scenery.jolt = 1; sfx.bite(); say(lineOf('bo_yuck')); }); later(2.4, () => { goal.open = REST.open; goal.out = 0; });
+      toss = -1.4; goal.open = 0; goal.out = .3; later(1.4, () => { goal.open = 1; scenery.jolt = 1; shake(.6); sfx.bite(); say(lineOf('bo_yuck')); }); later(2.4, () => { goal.open = REST.open; goal.out = 0; });
     },
   },
   ...Object.fromEntries(BITTEN.map((_, r) => [`bo_b${r + 1}`, biteStep(r)])),
@@ -249,7 +257,7 @@ export function shutBy(): Stage[] { if (save.at.boss_open === '1') return []; co
 export function enterBoss(): void {
   known = new Set(met()); const memo = new Map<string, readonly KindId[]>(); can = w => { let l = memo.get(w); if (!l) memo.set(w, l = askable(w, known, facts)); return l; };
   if (known.size < tune.boss_words_needed) { save.at.here = 'square'; store(); goHome(); return; } // nothing to deal from
-  setHere({ tick, draw, hero });
+  setHere({ tick, draw, hero, probe: () => ({ ...feeling(), reel: scenery.reel, shrink: scenery.shrink, out: scenery.out?.i ?? null }) });
   Object.assign(g, { won: [], clean: 0, asked: 0 });
   const id = save.at.boss ?? '', old = readDeal(save.at.boss_deal), m = /^bo_(\d)_(\d)$/.exec(id), won = save.at.boss_done === '1', fits = !!old && old.flat().every(b => known.has(b.w) && can(b.w).includes(b.k));
   if (old) dealt = old;
