@@ -6,7 +6,7 @@ import { clamp, shuffle } from '../game/math';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import * as shared from '../play/craft';
-import { CARD_AFTER, WIDE, YARD, start, type Craft } from '../play/craft';
+import { CARD_AFTER, WIDE, YARD, start, type Claim, type Craft } from '../play/craft';
 import { hunt } from '../play/crowd';
 import { forge, type Smithing } from '../play/forge';
 import { setHere } from '../play/here';
@@ -84,33 +84,12 @@ export function onLeaveHouse(f: () => void): void { goHome = f; }
 function leave(): void { inside = false; pigsy = null; big = null; treat.visible = false; clear(); save.at.here = 'square'; store(); goHome(); }
 const homeButton: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: leave }];
 
-const craft: Craft = { later, settle: () => settle(), place, host: () => { pigsy = { x: -.75, z: .2, r: .15 }; } }, back = (x?: number): void => start(craft, x);
-const teach = shared.teach.bind(null, craft), impostor = shared.impostor.bind(null, craft), guess = shared.guess.bind(null, craft), lies = shared.lies.bind(null, craft);
+const craft: Craft = { later, settle: () => settle(), place, host: () => { pigsy = { x: -.75, z: .2, r: .15 }; }, large: ch => { big = { ch, x: 0, y: 4.1, z: -2.4, size: 2.3 }; pigsy = { x: -5.1, z: 1, r: .9 }; } }, back = (x?: number): void => start(craft, x);
+const teach = shared.teach.bind(null, craft), impostor = shared.impostor.bind(null, craft), guess = shared.guess.bind(null, craft), lies = shared.lies.bind(null, craft), correct = shared.correct.bind(null, craft);
 /** Word Forge (T3) in Pigsy's yard. */
 function smithy(o: { who: Step['who']; rounds: Smithing[]; also?: string[]; next: string; after: Both }): Step {
   const f = forge({ rounds: o.rounds, also: o.also, where: (i, n) => ({ x: (i - (n - 1) / 2) * 2.3, z: .9 + Math.abs(i - (n - 1) / 2) * .25 }), anvil: { x: ANVIL.x, y: 2.5, z: ANVIL.z + .2, turn: 0 }, again: () => back(0) });
   return { who: o.who, ...f, next: o.next, after: o.after, apart: true, at: () => ANVIL, watch: () => WIDE, enter: () => { back(0); show('anvil', ANVIL.x, ANVIL.z); f.enter?.(); } };
-}
-
-/** claim: what Pigsy says of a word. proof: the part that shows he is wrong. */
-interface Claim { ch: string; word: string; claim: Both; signs: { hz: string; caption: Both; no?: Both }[]; said: Both }
-/** Correct Pigsy (T14): the character stands large, and the player walks to the part of it that proves him wrong. */
-function correct(o: { claims: Claim[]; next: string; after: Both }): Step {
-  let r = 0, order: Claim['signs'] = [], still = false;
-  const X = (i: number): number => (i - 1) * 3, Z = .2;
-  const lay = (): void => { const c = o.claims[r]; big = { ch: c.ch, x: 0, y: 4.1, z: -2.4, size: 2.3 }; order = shuffle(c.signs, rng); order.forEach((s, i) => putBoard(i, { hz: s.hz, caption: T(s.caption) }, X(i), Z - .6, X(i), 9)); pigsy = { x: -5.1, z: 1, r: .9 }; };
-  const target = (s: Claim['signs'][number], i: number): Target => {
-    const c = o.claims[r], at = { x: X(i), z: Z + .4, reach: 1.2, y: 3.6, id: s.hz, words: [c.word], button: V('Đây là bằng chứng', 'Here is the proof') };
-    if (s.no) return { ...at, no: s.no };
-    return { ...at, act: () => {
-      burst(X(i), 2, Z, 30, GOLD); if (r === o.claims.length - 1) { solved(c.word); return; }
-      still = true; nextRound(c.said); say(c.word); q.t = -2.4; later(2.4, () => { still = false; r++; lay(); back(); });
-    } };
-  };
-  return {
-    who: 'pigsy', kind: 'T14', words: o.claims.map(c => c.word), next: o.next, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), say: () => o.claims[r].claim, watch: () => ({ ...WIDE, y: 2.5, pitch: .16, d: 12, tall: { y: 2, d: 17 } }),
-    enter: () => { r = 0; still = false; back(); lay(); }, go: () => still ? [] : order.map(target),
-  };
 }
 
 const one = (k: Kin, mood: Mood = '') => (x: number, z: number): void => put(k, x, z, mood);

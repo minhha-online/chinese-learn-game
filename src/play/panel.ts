@@ -65,7 +65,8 @@ export function paintPanel(): void {
     return;
   }
   const s = step(), el = $('say'), big = q.done ? q.reveal : s.talk ? s.line : q.note?.word, cont = waits();
-  $('who').textContent = nameOf(s.who) + (s.kind ? `  ·  ${T(kindName(s.kind))}` : '');
+  const other = s.name?.();
+  $('who').textContent = (other ? T(other) : nameOf(s.who)) + (s.kind ? `  ·  ${T(kindName(s.kind))}` : '');
   const parts = big ? shown(big) : null, text = typeof s.say === 'function' ? s.say() : s.say;
   el.className = parts ? 'big' : '';
   if (parts) el.innerHTML = (q.failed ? `<div class="tag">${T(V('Đáp án', 'The answer'))}</div>` : '') + parts.html + (q.done && !q.failed && s.after ? `<div class="after">${rich(s.after)}</div>` : '') + (!q.done && q.note ? `<div class="after">${rich(q.note.text)}</div>` : '');

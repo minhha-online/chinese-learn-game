@@ -5,6 +5,7 @@ import { tune } from '../config';
 import { book } from '../content/content';
 import { shuffle } from '../game/math';
 import { patience } from '../game/rush';
+import { masked } from '../game/mask';
 import type { Both } from '../game/types';
 import { bar, setBar } from '../world/cloud';
 import { burst, finger, putBoard } from '../world/scene';
@@ -13,7 +14,7 @@ import { T, V, deaf, me, nextRound, q, rng, solved, step, type Focus, type Quest
 
 /** What a stage lends to its tests. later: does something after t seconds, unless the step is over. settle: puts the place back to how
  *  the step began. place: where the player stands. host: puts Pigsy where he speaks to a guest. */
-export interface Craft { later: (t: number, f: () => void) => void; settle: () => void; place: (x: number, z: number) => void; host?: () => void }
+export interface Craft { later: (t: number, f: () => void) => void; settle: () => void; place: (x: number, z: number) => void; host?: () => void; /** Shows a character large, with Pigsy beside it. */ large?: (ch: string) => void }
 
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 /** Seconds from the last stroke of a teaching step to its card. */
@@ -43,15 +44,15 @@ export function teach(c: Craft, o: { who: Step['who']; list: Lesson[]; next: str
   };
 }
 
-/** One stand: a sign and what is under it. lies: the sign does not fit; truth: the one that does. no: what an honest one answers. */
-export interface Stand { hz: string; under: (x: number, z: number) => void; lies?: boolean; truth?: string; no?: Both }
+/** One stand: a sign and what is under it. lies: the sign does not fit; truth: the one that does. no: what an honest one answers. words: what a wrong choice of it mixes up, the sign itself if left out. */
+export interface Stand { hz: string; under: (x: number, z: number) => void; lies?: boolean; truth?: string; no?: Both; words?: string[] }
 /** Impostor (T5): of three signs, one hangs over the wrong thing. */
 export function impostor(c: Craft, o: { who: Step['who']; words: string[]; rounds: { stands: Stand[]; said: Both }[]; next: string; say: Both; after: Both }): Step {
   let r = 0, order: Stand[] = [], still = false;
   const X = (i: number): number => (i - 1) * 3.1, Z = .1;
   const lay = (): void => { c.settle(); order = shuffle(o.rounds[r].stands, rng); order.forEach((s, i) => { putBoard(i, { hz: s.hz }, X(i), Z - 1, X(i), 9, 1.35); s.under(X(i), Z); }); };
   const target = (s: Stand, i: number): Target => {
-    const at = { x: X(i), z: Z + .5, reach: 1.2, y: 5.2, id: `s${i}`, button: V('Biển này sai', 'This sign lies'), words: s.lies && s.truth ? [s.hz, s.truth] : [s.hz] };
+    const at = { x: X(i), z: Z + .5, reach: 1.2, y: 5.2, id: `s${i}`, button: V('Biển này sai', 'This sign lies'), words: s.words ?? (s.lies && s.truth ? [s.hz, s.truth] : [s.hz]) };
     if (!s.lies) return { ...at, no: s.no! };
     return { ...at, act: () => {
       if (s.truth) putBoard(i, { hz: s.truth }, X(i), Z - 1, X(i), 9, 1.35); burst(X(i), 3, Z - 1, 30, GOLD);
@@ -88,29 +89,50 @@ export function guess(c: Craft, o: { who: Step['who']; list: Guess[]; next: stri
 }
 
 export interface Told { line: string; honest: boolean; words: string[]; no: Both; scene: () => void }
-/** Lie Detector (T9): Pigsy speaks of what stands beside him, or of himself. */
-export function lies(c: Craft, o: { words: string[]; rounds: Told[]; next: string; say: Both; after: Both }): Step {
+/** Lie Detector (T9): Pigsy speaks of what stands beside him, or of himself. plain: the buttons do not say what 对 and 不对 mean. */
+export function lies(c: Craft, o: { who?: Step['who']; plain?: boolean; words: string[]; rounds: Told[]; next: string; say: Both; after: Both }): Step {
   let r = 0; const X = 3.4, Z = .2;
   const lay = (): void => { c.settle(); c.host?.(); o.rounds[r].scene(); };
   const answer = (yes: boolean): Partial<Target> => { const n = o.rounds[r]; return yes !== n.honest ? { no: n.no, words: n.words } : { words: n.words, act: () => { if (r === o.rounds.length - 1) { solved(n.line); return; } r++; nextRound(V('Đúng! Lại nhìn, lại nghe.', 'Right! Look and listen again.')); start(c, 0); lay(); } }; };
   return {
-    who: 'pigsy', kind: 'T9', words: o.words, hear: true, ears: true, get line() { return o.rounds[r]?.line; }, next: o.next, say: o.say, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 1.6, pitch: .4, d: 11.4 }),
+    who: o.who ?? 'pigsy', kind: 'T9', words: o.words, hear: true, ears: true, get line() { return o.rounds[r]?.line; }, next: o.next, say: o.say, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 1.6, pitch: .4, d: 11.4 }),
     enter: () => { r = 0; start(c, 0); putBoard(0, { hz: '对' }, -X, Z, 0, 6); putBoard(1, { hz: '不对' }, X, Z, 0, 6); lay(); },
-    go: () => [{ x: -X, z: Z, reach: 1.35, y: 3.4, id: 'yes', button: V('Đúng: nói thật', 'Right: it is true'), ...answer(true) }, { x: X, z: Z, reach: 1.35, y: 3.4, id: 'no', button: V('Sai: nói dối', 'Wrong: it is a lie'), ...answer(false) }],
+    go: () => [{ x: -X, z: Z, reach: 1.35, y: 3.4, id: 'yes', button: o.plain ? V('Chọn tấm này', 'Choose this one') : V('Đúng: nói thật', 'Right: it is true'), ...answer(true) }, { x: X, z: Z, reach: 1.35, y: 3.4, id: 'no', button: o.plain ? V('Chọn tấm này', 'Choose this one') : V('Sai: nói dối', 'Wrong: it is a lie'), ...answer(false) }],
+  };
+}
+
+/** claim: what Pigsy says of a word. proof: the part that shows he is wrong. */
+export interface Claim { ch: string; word: string; claim: Both; signs: { hz: string; caption: Both; no?: Both }[]; said: Both }
+/** Correct Pigsy (T14): the character stands large, and the player walks to the part of it that proves him wrong. */
+export function correct(c: Craft, o: { claims: Claim[]; next: string; after: Both }): Step {
+  let r = 0, order: Claim['signs'] = [], still = false;
+  const X = (i: number): number => (i - 1) * 3, Z = .2;
+  const lay = (): void => { const n = o.claims[r]; c.large?.(n.ch); order = shuffle(n.signs, rng); order.forEach((s, i) => putBoard(i, { hz: s.hz, caption: T(s.caption) }, X(i), Z - .6, X(i), 9)); };
+  const target = (s: Claim['signs'][number], i: number): Target => {
+    const n = o.claims[r], at = { x: X(i), z: Z + .4, reach: 1.2, y: 3.6, id: s.hz, words: [n.word], button: V('Đây là bằng chứng', 'Here is the proof') };
+    if (s.no) return { ...at, no: s.no };
+    return { ...at, act: () => {
+      burst(X(i), 2, Z, 30, GOLD); if (r === o.claims.length - 1) { solved(n.word); return; }
+      still = true; nextRound(n.said); say(n.word); q.t = -2.4; c.later(2.4, () => { still = false; r++; lay(); start(c); });
+    } };
+  };
+  return {
+    who: 'pigsy', kind: 'T14', words: o.claims.map(n => n.word), next: o.next, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), say: () => o.claims[r].claim, watch: () => ({ ...WIDE, y: 2.5, pitch: .16, d: 12, tall: { y: 2, d: 17 } }),
+    enter: () => { r = 0; still = false; start(c); lay(); }, go: () => still ? [] : order.map(target),
   };
 }
 
 /** put: brings the thing out. */
 export interface Thing { word: string; put: (x: number, z: number) => void }
-/** Name It (T13): things without a name stand there, and the player writes what each is called. */
-export function naming(c: Craft, o: { who: Step['who']; things: Thing[]; only?: Record<string, number[]>; next: string; say: (i: number) => Both; after: Both }): Step {
+/** Name It (T13): things without a name stand there, and the player writes what each is called. hide: no name on a board shows a character of the next one. */
+export function naming(c: Craft, o: { who: Step['who']; things: Thing[]; only?: Record<string, number[]>; next: string; say: (i: number) => Both; after: Both; hide?: boolean }): Step {
   const n = o.things.length, X = (i: number): number => (i - (n - 1) / 2) * 3.1, Z = -.4, cells = o.things.flatMap((t, i) => [...t.word].map((ch, k, l) => ({ ch, i, last: k === l.length - 1 })));
   return {
     who: o.who, kind: 'T13', words: o.things.map(t => t.word), next: o.next, aside: true, at: () => ({ x: 0, z: Z }),
     focus: () => q.done ? { x: 0, y: 2, z: Z, d: 11.6, side: .2, yaw: 0, pitch: .16, tall: { d: 13 } } : { x: X(cells[q.pad?.at ?? 0].i), y: 1.3, z: Z, d: 6, side: .2, yaw: 0, pitch: .24, tall: { d: 5.6 } },
     enter: () => { c.settle(); c.place(7.4, 1.6); o.things.forEach((t, i) => t.put(X(i), Z)); },
     say: () => q.done ? o.after : o.say(cells[q.pad!.at].i),
-    pad: { text: cells.map(x => x.ch).join(''), rounds: ['blank'], only: o.only, splash: () => ({ x: X(cells[q.pad?.at ?? 0].i), z: Z }), onStroke: part => { const x = cells[Math.round(part * cells.length) - 1], t = o.things[x.i]; if (x.last) { putBoard(x.i, { hz: t.word }, X(x.i), Z - 1.1, X(x.i), 9, 1.2); say(t.word); } } },
+    pad: { text: cells.map(x => x.ch).join(''), rounds: ['blank'], only: o.only, splash: () => ({ x: X(cells[q.pad?.at ?? 0].i), z: Z }), onStroke: part => { const x = cells[Math.round(part * cells.length) - 1], t = o.things[x.i]; if (x.last) { for (let j = o.hide ? 0 : x.i; j <= x.i; j++) putBoard(j, { hz: masked(o.things[j].word, o.hide ? o.things[x.i + 1]?.word ?? '' : '') }, X(j), Z - 1.1, X(j), 9, 1.2); say(t.word); } } },
   };
 }
 

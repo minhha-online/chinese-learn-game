@@ -25,4 +25,5 @@ holds no comments. The values themselves are in `data/config.json`.
 - `rush_seconds`: how long the first customer of Order Rush waits before calling again
 - `rush_shorter`: each next customer waits this share of the one before
 - `rush_least`: no customer waits less than this
+- `ask_hint_after`: questions with no new clue, when the player asks freely (Stage 7), before Tripitaka gives a hint
 - `review_days`: days until a learned word comes back, one after the other
