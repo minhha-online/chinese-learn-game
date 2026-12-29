@@ -18,29 +18,32 @@ import { CLOTH, begin, fit, later, near, onMeadow, party, place, put, seated, se
 export const MEAL = ['饭', '米饭', '面包', '面条儿', '饺子', '菜', '做', '做饭'], SHARE = ['多', '少', '一点儿', '一些', '些', '坐', '都'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 
-const show = (k: Thing, x: number, z: number, size = 1): void => { spread.set(k, { x, z, size }); };
-const craft: Craft = { later, settle: clearCloth, place, host: () => put('pigsy', -1.2, .1, { r: .3 }) };
-const teach = shared.teach.bind(null, craft), impostor = shared.impostor.bind(null, craft), guess = shared.guess.bind(null, craft), lies = shared.lies.bind(null, craft), order = errands.bind(null, craft);
+export const show = (k: Thing, x: number, z: number, size = 1): void => { spread.set(k, { x, z, size }); };
+export const craft: Craft = { later, settle: clearCloth, place, host: () => put('pigsy', -1.2, .1, { r: .3 }) };
+export const teach = shared.teach.bind(null, craft), impostor = shared.impostor.bind(null, craft), guess = shared.guess.bind(null, craft), lies = shared.lies.bind(null, craft), order = errands.bind(null, craft);
 const thing = (k: Thing) => (x: number, z: number): void => show(k, x, z);
 /** In a teaching scene: the thing itself appears behind the sheet. */
 const appears = (...ks: Thing[]) => (): void => { clearCloth(); ks.forEach((k, i) => show(k, (i - (ks.length - 1) / 2) * 1.8, -2)); burst(0, 1.5, -2, 28, GOLD); };
 /** Three signs, each with what is under it. */
 const honest = (hz: string, k: Thing, no: Both): Stand => ({ hz, under: thing(k), no }), liar = (hz: string, k: Thing, truth: string): Stand => ({ hz, under: thing(k), lies: true, truth });
 /** A player who has trouble writing finds a part of the character still there. */
-const gaps = (parts: Record<string, number[]>): Record<string, number[]> => fit().ink === 'half' || fit().extra /* knows the words, but cannot write them */ ? parts : {};
+export const gaps = (parts: Record<string, number[]>): Record<string, number[]> => fit().ink === 'half' || fit().extra /* knows the words, but cannot write them */ ? parts : {};
 
 // ---- Who asks for something --------------------------------------------------------------------------------------------
-type Asker = 'ma' | 'ba' | 'mei' | 'pigsy';
-const NAMES: Record<Asker, Both> = { ma: V('Cô hàng xóm', 'The neighbour'), ba: V('Bác lái đò', 'The ferryman'), mei: V('Cô bé', 'The little girl'), pigsy: V('Bát Giới', 'Pigsy') };
+type Asker = 'ma' | 'ba' | 'mei' | 'pigsy' | 'eater';
+const NAMES: Record<Asker, Both> = { ma: V('Cô hàng xóm', 'The neighbour'), ba: V('Bác lái đò', 'The ferryman'), mei: V('Cô bé', 'The little girl'), pigsy: V('Bát Giới', 'Pigsy'), eater: V('Quỷ Nuốt Chữ bé xíu', 'The little Word-Eater') };
 let asker: Asker = 'ma';
+/** The name over the panel while guests ask for things, each in turn. */
+export const askerName = (): Both | null => q.done ? null : NAMES[asker];
 /** Everybody asks from the same place, in the gap between two things of the row. */
-const HERE = -1.55, asks = (k: Asker, more: Partial<Guest> = {}): void => { asker = k; for (const o of ['ma', 'ba', 'mei', 'pigsy'] as const) delete guests[o]; put(k, HERE, -3.1, { r: 0, ...more }); };
-interface Ask { by: Asker; line: string; again: [string, string]; needs: Item[]; from: Item[]; words: string[]; no: Wish['no']; next?: Both }
-const wish = (a: Ask): Wish => ({ ...a, stand: () => asks(a.by), at: () => near(HERE), does: (i, right) => {
-  if (right) asks(a.by, i === 'tea' ? { drink: 'tea', mood: 'cheer' } : { bowl: true, mood: 'cheer' });
+const HERE = -1.55, asks = (k: Asker, more: Partial<Guest> = {}): void => { asker = k; for (const o of ['ma', 'ba', 'mei', 'pigsy', 'eater'] as const) delete guests[o]; put(k, HERE, -3.1, { r: 0, ...more }); };
+interface Ask { by: Asker; line: string; again: [string, string]; needs: Item[]; from: Item[]; words: string[]; no: Wish['no']; next?: Both; say?: Both; /** How they stand there. */ look?: Partial<Guest>; /** What they do with what they wanted, when they neither drink it nor eat it from a bowl. */ glad?: (i: Item) => Partial<Guest> }
+export const wish = (a: Ask): Wish => ({ ...a, stand: () => asks(a.by, a.look), at: () => near(HERE), does: (i, right) => {
+  if (right && a.glad) { asks(a.by, { mood: 'cheer', ...a.glad(i) }); if (i.startsWith('lamp')) show(i, HERE + 1, -2.6, .62); }
+  else if (right) asks(a.by, i === 'tea' ? { drink: 'tea', mood: 'cheer' } : { bowl: true, mood: 'cheer' });
   else { asks(a.by, i === 'tea' ? { drink: 'tea', mood: 'sad' } : { mood: 'sad' }); show(i, HERE + 1.15, -2.7, .8); }
 } });
-const no = (text: Both, ...words: string[]): { text: Both; words: string[] } => ({ text, words });
+export const no = (text: Both, ...words: string[]): { text: Both; words: string[] } => ({ text, words });
 
 /** How the second guest spoke. Kept, as a slip changes how the next one would speak, but not which words this scene is about. */
 let spoke: Speech = 'short';
@@ -73,7 +76,7 @@ const wantsSome = (): Wish => {
 };
 
 // ---- Pigsy does as he is told --------------------------------------------------------------------------------------------
-const poof = (good: boolean, at = 0): void => { burst(at, 1.5, .2, 44, good ? GOLD : GREY, 6); if (good) sfx.bite(); else sfx.thud(); };
+export const poof = (good: boolean, at = 0): void => { burst(at, 1.5, .2, 44, good ? GOLD : GREY, 6); if (good) sfx.bite(); else sfx.thud(); };
 const PLATE: Record<string, Food> = { 饺子: 'dumplings', 菜: 'dish', 面条儿: 'noodles' }, FOOD_IS: Record<string, Both> = { 饺子: V('sủi cảo', 'dumplings'), 菜: V('món rau', 'greens'), 面条儿: V('mì', 'noodles') };
 const cook = ([verb, what]: string[], right: boolean): void => {
   clearCloth(); const makes = verb === '做';
@@ -96,7 +99,7 @@ const HOW = [['多', '少'], ['做', '吃']];
 // ---- The child who has no seat --------------------------------------------------------------------------------------------
 const child = (more: Partial<Guest> = {}): void => put('di', SEAT.x, SEAT.z + .1, { r: 0, ...more });
 /** All of them sit around the cloth, and the seat in the middle is the child's. */
-const everybody = (more: Partial<Guest> = {}): void => { party({ x: -3.1, bowl: true }); put('mei', 2.9, -3, { r: -.3, mood: 'cheer' }); put('ma', -1.2, -4.5, { r: .15, bowl: true }); put('ba', 2.1, -4.3, { r: -.15, bowl: true }); child(more); show('dumplings', -1.3, -2.1, .7); place(1.25, -2.7); me.r = -.2; /* beside the child, never in front */ };
+export const everybody = (more: Partial<Guest> = {}): void => { party({ x: -3.1, bowl: true }); put('mei', 2.9, -3, { r: -.3, mood: 'cheer' }); put('ma', -1.2, -4.5, { r: .15, bowl: true }); put('ba', 2.1, -4.3, { r: -.15, bowl: true }); child(more); show('dumplings', -1.3, -2.1, .7); place(1.25, -2.7); me.r = -.2; /* beside the child, never in front */ };
 /** The child waits beside the boards while the player looks for the words. */
 const waitsThere: Craft = { ...craft, settle: () => { clearCloth(); put('di', -3.1, .5, { r: .4, mood: 'sad' }); } };
 const invite = (got: string[], right: boolean): void => {
@@ -105,7 +108,7 @@ const invite = (got: string[], right: boolean): void => {
 const inviteGag = ([first, verb]: string[]): Both => first === '不要' ? V(`不要${verb}: đừng ${verb === '坐' ? 'ngồi' : 'ăn'}! Đứa trẻ cúi đầu, lùi lại một bước. Mau mời lại đi!`, `不要${verb}: do not ${verb === '坐' ? 'sit' : 'eat'}! The child looks down and takes a step back. Quick, ask again!`)
   : V('请吃: mời ăn. Đứa trẻ đỡ lấy bát, nhưng vẫn đứng đó mà ăn. Phải mời NGỒI cơ!', '请吃: please eat. The child takes the bowl, but eats it standing up. Invite them to SIT!');
 
-const fresh = (): void => { Object.assign(g, { won: [], clean: 0, asked: 0 }); };
+export const fresh = (): void => { Object.assign(g, { won: [], clean: 0, asked: 0 }); };
 const crowdIn = (): void => { party({ mood: 'wave' }); put('ma', -.9, -4.7, { r: .1, mood: 'wave' }); put('ba', .9, -4.7, { r: -.1, mood: 'wave' }); };
 const RICE_OK = V('Hạt cơm trắng tinh: 米饭 đúng rồi.', 'White grains of rice: 米饭 is right.'), BREAD_OK = V('Bóp nhẹ một cái: mềm và thơm. 面包 là bánh mì, đúng rồi.', 'A gentle squeeze: soft and warm. 面包 is bread, that is right.'), NOODLE_OK = V('Sợi nào cũng dài: 条 là sợi dài. 面条儿 đúng rồi.', 'Every one of them is long: 条 is a long strip. 面条儿 is right.');
 const FEW_OK = V('Có mỗi hai cái: ít thật. 少 đúng rồi.', 'Only two of them: few indeed. 少 is right.'), MANY_OK = V('Đếm mãi không hết: nhiều thật. 多 đúng rồi.', 'You lose count: many indeed. 多 is right.');
@@ -138,7 +141,7 @@ const TWO: Record<string, Step> = {
     { slots: COOK, want: ['做', '菜'], line: lineOf('ft_make_dish'), does: cook, gag: cookGag('菜'), say: V('Cần chút rau xanh. Bảo hắn NẤU MÓN RAU.', 'We need something green. Tell him to COOK A DISH of vegetables.'), said: V('Xèo xèo! Món cuối cùng.', 'Sizzle! One more.') },
     { slots: COOK, want: ['做', '面条儿'], line: lineOf('ft_make_noodles'), does: cook, gag: cookGag('面条儿'), say: V('Bác lái đò thèm mì. Bảo hắn LÀM MÌ.', 'The ferryman longs for noodles. Tell him to MAKE NOODLES.') },
   ] }),
-  ft_serve: serve({ who: 'villager', name: () => q.done ? null : NAMES[asker], words: () => ['米饭', '面条儿', '面包', ...spoke === 'order' ? ['饺子'] : []], wishes: () => [wantsRice, wantsNoodles, wantsBread], next: 'ft_ink', enter: () => {}, calm: () => {},
+  ft_serve: serve({ who: 'villager', name: askerName, words: () => ['米饭', '面条儿', '面包', ...spoke === 'order' ? ['饺子'] : []], wishes: () => [wantsRice, wantsNoodles, wantsBread], next: 'ft_ink', enter: () => {}, calm: () => {},
     say: V('Khách nói mình muốn ăn gì. Nghe rồi mang đúng món tới.', 'A guest says what they want to eat. Listen, then bring it.'), after: () => V('Cả làng ngồi ăn, chỉ còn tiếng nhai. Đó là lời khen hay nhất!', 'The whole village is eating, and nobody says a word. There is no higher praise!') }),
   ft_ink: mend({ who: 'tripitaka', words: ['米饭', '饭', '饺子'], next: 'ft_lies', get only() { return gaps({ 饭: [0, 1, 2], 饺: [0, 1, 2] }); },
     holes: [{ hz: '米饭', at: [0, 1], caption: V('cơm trắng', 'cooked rice') }, { hz: '饺子', at: 0, caption: V('sủi cảo', 'dumplings') }],
@@ -172,7 +175,7 @@ const THREE: Record<string, Step> = {
     { slots: HOW, want: ['多', '做'], line: lineOf('ft_make_more'), does: portion, gag: portionGag, say: V('Thiếu sủi cảo rồi! Bảo Bát Giới LÀM THÊM. Tiếng Trung nói “nhiều” trước, “làm” sau.', 'We are short of dumplings! Tell Pigsy to MAKE MORE. In Chinese, “more” comes first, then “make”.'), said: V('多做一些饺子: làm thêm một ít sủi cảo. Đĩa đầy lại rồi! Nhưng khoan...', '多做一些饺子: make some more dumplings. The plate is full again! But wait...') },
     { slots: HOW, want: ['少', '吃'], line: lineOf('ft_eat_less'), does: portion, gag: portionGag, say: V('Hắn vừa nấu vừa ăn vụng! Bảo hắn ĂN ÍT ĐI.', 'He nibbles while he cooks! Tell him to EAT LESS.') },
   ] }),
-  fm_serve: serve({ who: 'villager', name: () => q.done ? null : NAMES[asker], words: () => ['一点儿', spoke === 'contrast' ? '些' : '一些'], wishes: () => [wantsLittle, wantsSome], next: 'fm_teach3', enter: () => {}, calm: () => {},
+  fm_serve: serve({ who: 'villager', name: askerName, words: () => ['一点儿', spoke === 'contrast' ? '些' : '一些'], wishes: () => [wantsLittle, wantsSome], next: 'fm_teach3', enter: () => {}, calm: () => {},
     say: V('Lần này nghe cả BAO NHIÊU nữa. Mang đúng phần tới!', 'This time, listen for HOW MUCH as well. Bring the right share!'), after: () => V('Mỗi người một ít, ai cũng có phần.', 'A little for each, and everybody has a share.') }),
   fm_teach3: teach({ who: 'villager', next: 'fm_all', list: [
     { ch: '坐', word: '坐', say: V('Hai người 人人 trên mặt đất 土. Họ đang làm gì?', 'Two people 人人 on the ground 土. What are they doing?'), does: () => { clearCloth(); put('ma', -1.1, -2, { r: .4, bowl: true }); put('ba', 1.1, -2, { r: -.4, bowl: true }); burst(0, 1.5, -2, 28, GOLD); } },
@@ -191,7 +194,7 @@ const THREE: Record<string, Step> = {
     { slots: [['请', '不要'], ['坐', '吃']], want: ['请', '坐'], line: lineOf('ft_sit'), does: invite, gag: inviteGag, say: V('Nhường ghế của bạn nhé? Lần này không ai nói giúp. Hãy MỜI NGỒI, bằng tiếng Trung.', 'Will you give up your seat? Nobody says it for you this time. INVITE THE CHILD TO SIT, in Chinese.') },
   ] }),
   fm_home: tell({ who: 'villager', line: () => 'ft_all_here', next: 'fm_end', watch: { ...CLOTH, d: 9.4, tall: { y: 1, d: 13 } }, enter: () => { everybody({ mood: 'cheer' }); sfx.win(); later(.3, () => burst(0, 2.4, -3, 60, GOLD, 7)); }, text: () => V('Đứa trẻ ngồi xuống, và mọi ngọn đèn cùng sáng. Không còn chiếc ghế nào trống.', 'The child sits down, and every lantern glows. No seat is empty any more.') }),
-  fm_end: { who: 'villager', read: true, apart: true, watch: () => ({ ...CLOTH, d: 9.4, tall: { y: 1, d: 13 } }), card: () => wonCard(SHARE, g), enter: () => { everybody({ bowl: true }); tomorrow(...SHARE); },
-    say: V('Ông lão hỏi tên đứa trẻ. Nó mở miệng, mà không có chữ nào bay ra. Quỷ Nuốt Chữ đã ăn mất tên của nó... Hẹn bạn lần sau.', 'The old villager asks the child’s name. They open their mouth, and no word comes out. The Word-Eater swallowed their name... Until next time.') },
+  fm_end: { who: 'villager', read: true, apart: true, watch: () => ({ ...CLOTH, d: 9.4, tall: { y: 1, d: 13 } }), card: () => wonCard(SHARE, g), next: 'na_intro', enter: () => { everybody({ bowl: true }); tomorrow(...SHARE); },
+    say: V('Ông lão hỏi tên đứa trẻ. Nó mở miệng, mà không có chữ nào bay ra. Ai đã ăn mất tên của nó? Nghỉ ở đây là đẹp nhất, mai ta đi tìm.', 'The old villager asks the child’s name. They open their mouth, and no word comes out. Who has eaten their name? This is the best place to stop: tomorrow we look for it.') },
 };
 onMeadow(TWO, 'ft_intro'); onMeadow(THREE, 'fm_intro');

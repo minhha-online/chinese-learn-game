@@ -33,6 +33,6 @@ describe('strayParts', () => {
 it('every part can be drawn from its strokes', () => {
   for (const p of new Set(Object.values(SPLIT).flat())) {
     expect(existsSync(`node_modules/hanzi-writer-data/${p}.json`), p).toBe(true);
-    expect(stages.extra_characters + '口女', p).toContain(p);
+    expect(stages.extra_characters + '口女日月', p).toContain(p);
   }
 });

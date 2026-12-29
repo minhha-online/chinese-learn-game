@@ -8,7 +8,7 @@ import { burst, glyphs, putGlyph } from '../world/scene';
 import { V, nextRound, paint, q, rng, solved, type Quest, type Step, type Target } from './play';
 
 /** ch: the character to make, for the word it belongs to. stray: parts that do not belong. good: what the world does. */
-export interface Smithing { ch: string; word: string; stray: string[]; say: Both; good?: () => void; next?: Both }
+export interface Smithing { ch: string; word: string; stray: string[]; say: Both; good?: () => void; next?: Both; /** When the character is made for a name and not for its word: what it means there, and what is said instead of the word. */ mean?: Both; said?: string }
 /** where: the place of part i of n. anvil: where the two meet, and which way the characters look. again: puts the player back between two tries. */
 export interface Forge { rounds: Smithing[]; where: (i: number, n: number) => { x: number; z: number }; anvil: { x: number; y: number; z: number; turn: number }; size?: number; again?: () => void; /** Words that are only a part of what is made: they are tested too. */ also?: string[] }
 
@@ -38,11 +38,11 @@ export function forge(o: Forge): Pick<Step, 'kind' | 'words' | 'say' | 'go' | 'm
     const job = o.rounds[r], [x, y] = [b.parts[b.held[0]].ch, b.parts[i].ch], made = joinOf(x, y);
     if (made === job.ch) return { act: () => {
       b.held.push(i); b.made = made; b.pop = 0; burst(o.anvil.x, o.anvil.y, o.anvil.z, 40, GOLD); sfx.gong(); job.good?.();
-      if (r === o.rounds.length - 1) { solved(job.word); return; }
+      if (r === o.rounds.length - 1) { solved(job.said ?? job.word); return; }
       r++; nextRound(job.next ?? V('Rèn xong một chữ! Còn nữa.', 'One word forged! There is more.')); q.t = -PAUSE; say(job.word);
       b.wait = PAUSE; b.then = () => { lay(); o.again?.(); };
     } };
-    return { no: clash(x, y, book.get(job.word).meaning), act: () => {
+    return { no: clash(x, y, job.mean ?? book.get(job.word).meaning), act: () => {
       b.held.push(i); b.made = made; b.bad = true; b.pop = 0; q.gone = []; burst(o.anvil.x, o.anvil.y, o.anvil.z, 24, GREY); sfx.thud();
       b.wait = PAUSE; b.then = () => { b.held = []; b.made = null; b.bad = false; o.again?.(); };
     } };
