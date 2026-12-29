@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 
 export interface State {
   quest: string; solved: boolean; failed: boolean; miss: number; x: number; z: number; strokes: number; kind: string;
-  targets: { id: string; x: number; z: number; right: boolean }[]; clean: number; asked: number; words: number; won: string;
+  targets: { id: string; x: number; z: number; right: boolean; at: { x: number; y: number } | null }[]; clean: number; asked: number; words: number; won: string;
   pad: { ch: string; mode: string; next: number } | null;
 }
 export const KEY = 'stolen-words';
@@ -57,11 +57,12 @@ export class Player {
     }
   }
   /** Answers the running step right, whatever it is, and goes on. */
-  async answer(): Promise<void> {
+  async answer(o: { done?: (quest: string) => Promise<void> } = {}): Promise<void> {
     let s = await this.state();
     if (s.kind && this.kinds.at(-1) !== `${s.quest}:${s.kind}`) this.kinds.push(`${s.quest}:${s.kind}`);
     if (s.pad) { await this.write(); s = await this.state(); expect(s.solved, `${s.quest} written`).toBe(true); }
-    else if (s.targets.length && !s.solved) { await this.walkTo(s.targets.findIndex(t => t.right)); s = await this.state(); }
+    else if (s.targets.length && !s.solved) { const was = s.quest; await this.walkTo(s.targets.findIndex(t => t.right)); s = await this.state(); if (s.quest !== was) return; }
+    if (s.solved) await o.done?.(s.quest);
     if (s.solved || !s.targets.length) await this.key('Enter');
   }
   /** Plays until a step is reached. */
@@ -69,5 +70,7 @@ export class Player {
     for (let i = 0; i < max; i++) { if ((await this.state()).quest === quest) return; await this.answer(); }
     throw new Error(`never reached ${quest}: ${JSON.stringify(await this.state())}`);
   }
+  /** Saves a picture; dir is EVIDENCE=production/qa/evidence/<name> when it should be kept. */
+  async shot(name: string): Promise<void> { await this.page.screenshot({ path: `${process.env.EVIDENCE ?? 'test-results/shots'}/${name}.jpg` }); }
   save(): Promise<{ words: Record<string, Record<string, unknown>>; at: Record<string, string>; day: number; gates: { asked: number; right: number }[] }> { return this.page.evaluate(k => JSON.parse(localStorage.getItem(k)!), KEY); }
 }

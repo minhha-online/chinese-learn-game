@@ -71,6 +71,32 @@ HSK 7 to 9 waits: its word files are about a third done.
 ## Notes from each session
 (Newest first. Results of the Morning Gate and the user's own words go here.)
 
+### Session 1 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- Door 一 in the village is open. It leads to four small places in a row: the falling gate, the mouse hole and the river, the living lifts, the top of the mountain. The game saves at every step, and each place offers to go home for a rest.
+- 12 new words, 19 tests: T1 ×6, T4 ×3, T5 ×3, T8 ×2, T13 ×5. Never the same kind twice in a row. A clean run passes every word in 3 kinds, one from memory; an automatic check plays it and counts.
+- Before its first test each word is written once over a faint guide, and the world answers. The plan the user approved did not name this step. It is there because most of these words are written from memory a little later. It counts for nothing.
+- A card then shows the picture turning into the character, marked as a real origin or a memory trick. All 12 are real origins.
+- New kinds T1 (`src/stages/mountain.ts`) and T4 (`src/play/crowd.ts`). The Morning Gate and the escaped words use T4 too.
+- A slip now counts only against the words that were mixed up, not against every word of a longer test.
+- 13 new voice clips: the example sentence of each word, and 人很小，天很大。
+
+**Decided by the user (2026-12-29):** keep all 19 tests, with a rest after Scene 2.
+
+**Word check, to pass on to Antigravity**
+- To correct: hsk1_0022 穿, drop "đeo" (that is 戴). hsk1_0028 大学, example 她在中国上大学。 hsk1_0047 读书, English "He is reading at the library."
+- Could sound more natural: hsk1_0011 桌子旁边; hsk1_0022 "một chiếc áo mới"; hsk1_0034 a new example, as 手机 is more usual there; hsk1_0042 他每天读两个小时书。; hsk1_0225 桌子下面.
+- HSK levels were not compared with the published list.
+
+**For the next sessions**
+- A place of its own: `src/world/mountain.ts` builds it, `showPlace()` swaps it in, `src/play/here.ts` says who draws it.
+- Each step says how it leaves the world (`end`), so any step can be opened directly.
+- The voice tool needs Python 3.12; with 3.13 its packages do not install.
+
+**Not checked:** a real phone, how long it takes a person (more than the planned 8 to 10 minutes is likely), the new clips by a native ear, the Vietnamese wording by the user.
+
+**Morning Gate result and the user's words:** to come.
+
 ### Session 0 (2026-12-29): built, waiting for the user to play
 **What there is now**
 - The game lives in `src/`, `data/`, `assets/` and `tests/`. The prototypes are untouched.

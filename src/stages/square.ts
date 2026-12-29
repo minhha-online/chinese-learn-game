@@ -1,16 +1,17 @@
 // The village square: the story of the dry well, then a place to wander, with the doors to the stages.
 import { say, sfx, talk } from '../audio';
 import { tune } from '../config';
-import { book, hanVietOf, HZ, lineOf } from '../content/content';
+import { book, HZ, lineOf } from '../content/content';
 import { ease, shuffle } from '../game/math';
-import { learned } from '../game/progress';
 import { pickKind } from '../game/kinds';
 import { othersFor } from '../game/gate';
 import { alike, ask, kindsFor, pool } from '../play/ask';
 import { beside, standAt, view } from '../play/move';
-import { rich, setTitles } from '../play/panel';
-import { RULES, T, V, addSteps, g, hasStep, me, paint, plug, q, rng, save, seen, solved, store, to, type Focus, type Step, type Target } from '../play/play';
-import { burst, cast, doors, finger, mouthAt, putBoard, putProp, runaway, things, token, props } from '../world/scene';
+import { setTitles } from '../play/panel';
+import { wonCard } from '../play/cards';
+import { setHere } from '../play/here';
+import { V, addSteps, g, hasStep, me, paint, plug, q, rng, save, seen, solved, store, to, type Focus, type Step, type Target } from '../play/play';
+import { burst, cast, doors, finger, mouthAt, putBoard, putProp, runaway, showPlace, things, token, props } from '../world/scene';
 import { hanziGeo } from '../world/models';
 
 /** What has changed in the square: how full the well is, whether the word is being carried. */
@@ -44,6 +45,9 @@ function answer(yes: boolean): Omit<Target, 'x' | 'z' | 'reach' | 'y'> {
 
 // ---- Wandering ------------------------------------------------------------------------------------------------
 const visited = new Set<string>();
+let openDoor: (number: string) => void = () => {};
+/** What happens when the player goes in through an open door. */
+export function onDoor(f: (number: string) => void): void { openDoor = f; }
 const HIDE = [[-6.2, 17], [6.4, 16.4], [-10, .2], [0, -6.6]];
 const ARENA = { x: 0, z: 9.8, px: 0, pz: 13.4 };
 /** The word that ran away longest ago, and where it hides. */
@@ -66,25 +70,18 @@ function wander(): Target[] {
   const run = hiding(), list: Target[] = [];
   const hear = (id: string, word: string, o: Pick<Target, 'x' | 'z' | 'reach' | 'y'>): void => { list.push({ ...o, id, button: V('Nghe tên', 'Hear its name'), act: () => { visited.add(id); burst(o.x, 1.5, o.z, 20, [0xf2b32c, 0xffffff]); note(V('', ''), o, word); } }); };
   hear('well', '水', at(things.well, 2.5, 4.6)); hear('tea', '茶', at(things.tea, 2.2)); hear('buns', '包子', at(things.buns, 2));
-  for (const d of doors) list.push({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Xem cửa', 'Look at the door'), act: () => { visited.add(`door${d.number}`); note(V(`Cửa ${d.number}: ${d.vi}. Cửa này chưa mở.`, `Door ${d.number}: ${d.en}. This door is not open yet.`), { x: d.x, z: d.z, reach: 1.2 }, d.number); } });
+  for (const d of doors) if (!d.open) list.push({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Xem cửa', 'Look at the door'), act: () => { visited.add(`door${d.number}`); note(V(`Cửa ${d.number}: ${d.vi}. Cửa này chưa mở.`, `Door ${d.number}: ${d.en}. This door is not open yet.`), { x: d.x, z: d.z, reach: 1.2 }, d.number); } });
   list.push({ ...mouthAt, reach: 1.6, y: 4.8, id: 'mouth', button: V('Nhìn vào', 'Look inside'), act: () => { visited.add('mouth'); sfx.bite(); note(V('Cửa của Quỷ Nuốt Chữ. Bên trong có tiếng nhai... Chưa vào được đâu!', 'The Word-Eater’s door. Something is chewing in there... Not yet!'), { ...mouthAt, reach: 1.6 }); } });
   if (list.every(o => visited.has(o.id!))) visited.clear();
   const near = list.filter(o => !visited.has(o.id!)).sort((a, b) => Math.hypot(me.x - a.x, me.z - a.z) - Math.hypot(me.x - b.x, me.z - b.z));
+  // A door that is open is always among the marked places.
+  for (const d of doors) if (d.open) near.unshift({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Vào cửa này', 'Go in'), act: () => openDoor(d.number) });
   if (run) near.unshift({ x: run.x, z: run.z, reach: 1.5, y: 2.9, id: 'run', button: V('Bắt lấy chữ!', 'Catch the word!'), act: () => chase(run.id) });
   return near;
 }
 
 const inWell = (): Focus => ({ x: 0, y: 1.3, z: 0, d: 7.4, side: .22, yaw: me.r + Math.PI + .95 });
 const teaSign = (): Focus => ({ x: SIGNS.tea[0], y: 1.6, z: SIGNS.tea[1], d: 6, side: .2, yaw: Math.atan2(MID.x - SIGNS.tea[0], MID.z - SIGNS.tea[1]) });
-
-/** The words won in this visit, and how far each one has come. */
-function cards(): string {
-  const one = (w: string): string => {
-    const e = book.get(w), r = save.words[e.id], hv = hanVietOf(w), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
-    return `<div class="card"><b>${rich(w)}</b><span class="p">${e.pinyin}</span><span class="m">${T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
-  };
-  return `<h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid">${g.won.map(one).join('')}</div><p>${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${g.clean}/${g.asked}. ${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
-}
 
 const STEPS: Record<string, Step> = {
   intro: { who: 'wukong', say: V('Quỷ Nuốt Chữ đã ăn mất chữ của ngôi làng này. Vào xem ai cần giúp nào!', 'The Word-Eater swallowed this village’s words. Let us see who needs help!'), next: 'meet' },
@@ -149,10 +146,10 @@ const STEPS: Record<string, Step> = {
     say: V('Ông lão chìa cái bát không ra, chẳng nói gì. Ông cần gì? Viết chữ đó!', 'The old villager holds out an empty bowl and says nothing. What do they need? Write that word!'),
   },
   thanks: { who: 'villager', line: lineOf('thanks'), hear: true, talk: true, next: 'cards', focus: () => beside('villager'), enter: () => { putSigns('包子'); seen('谢谢'); }, read: true },
-  cards: { who: 'wukong', say: V('Những chữ này là của bạn. Mai quay lại nhé: cổng làng sẽ hỏi thăm chúng!', 'These words are yours. Come back tomorrow: the village gate will ask after them!'), card: cards, enter: () => { putSigns('包子'); sfx.win(); }, read: true, next: 'free' },
+  cards: { who: 'wukong', say: V('Những chữ này là của bạn. Mai quay lại nhé: cổng làng sẽ hỏi thăm chúng!', 'These words are yours. Come back tomorrow: the village gate will ask after them!'), card: () => wonCard(g.won, g), enter: () => { putSigns('包子'); sfx.win(); }, read: true, next: 'free' },
   free: {
     who: 'wukong', enter: () => putSigns('包子'), go: wander,
-    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V('Đi dạo đi! Xem các cánh cửa quanh làng, hoặc nghe tên đồ vật.', 'Wander freely! Look at the doors around the village, or hear what things are called.'),
+    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V('Cửa 一 đã mở! Vào đó, hoặc đi dạo quanh làng.', 'Door 一 is open! Go in, or wander around the village.'),
     buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };
@@ -173,16 +170,18 @@ export function restore(id: string): void {
   to(id);
 }
 /** Starts where the player left it. */
-export function enterSquare(): void { const id = save.at.square; restore(id && id in STEPS && hasStep(id) ? id : 'intro'); }
+export function enterSquare(): void { showPlace(null); setHere({ tick: tickSquare, draw: drawSquare }); const id = save.at.square; restore(id && id in STEPS && hasStep(id) ? id : 'intro'); }
+/** The square behind the title. */
+export function showTitle(): void { setHere({ tick: tickSquare, draw: drawSquare }); }
 /** True when the story was begun before. */
 export const begun = (): boolean => !!save.at.square && save.at.square !== 'intro';
 
 /** One step of the square's own clock. */
-export function tickSquare(dt: number): void { if (now.wet) now.wet = Math.min(level, now.wet + dt * .45); }
+function tickSquare(dt: number): void { if (now.wet) now.wet = Math.min(level, now.wet + dt * .45); }
 
 let shownRun = '';
 /** Puts the square's moving things where they are now. */
-export function drawSquare(t: number): void {
+function drawSquare(t: number): void {
   things.signWater.visible = !(q.pad && q.pad.mode !== 'trace' && !q.done); // never show the answer to a word written from memory
   const wat = things.well.userData.water; wat.visible = now.wet > 0; wat.position.y = .06 + ease(now.wet) * .8 + Math.sin(t * 2.4) * .015;
   const play = g.scene === 'play';

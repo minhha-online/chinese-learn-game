@@ -99,7 +99,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 /** Build a figure and keep its outline switch from leaking into the scenery. */
 const PHASE = { wukong: 359, pigsy: 452, tripitaka: 559, sandy: 639, villager: 748 }; // so the five never sway in step
 function figure(name: Who): THREE.Group { const g = FIGURES[name](); g.userData.phase = PHASE[name]; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); return bake(g); }
-/** walk: 0 to 1. mood: talk, listen, cheer, sad, hurt. */
+/** walk: 0 to 1. mood: talk, listen, cheer, sad, hurt. pose: how wide arms and legs are spread, 0 to 1, as in the pictures 人 and 大. */
 function animate(g: THREE.Object3D, t: number, walk: number, mood: Loose = {}): void {
   const j: Loose = g.userData.j, k = Math.sin(t * 10.5) * walk, breathe = Math.sin(t * 2 + g.userData.phase) * .02; j.legL.rotation.x = k * .8; j.legR.rotation.x = -k * .8;
   j.body.position.y = Math.abs(Math.cos(t * 10.5)) * .07 * walk + breathe + (mood.cheer ? Math.abs(Math.sin(t * 7)) * .3 : 0); j.body.rotation.set((mood.sad ? .16 : 0) + walk * .08, 0, k * .04 + (mood.hurt ? Math.sin(t * 40) * .12 : 0));
@@ -107,6 +107,9 @@ function animate(g: THREE.Object3D, t: number, walk: number, mood: Loose = {}): 
   if (j.staff) j.staff.rotation.set(.55 - k * .2 + (mood.cheer ? .6 : 0), 0, -.42); j.head.rotation.set((mood.sad ? .28 : 0) + (mood.talk ? Math.sin(t * 13) * .07 : Math.sin(t * 1.3 + g.userData.phase) * .03), Math.sin(t * .8 + g.userData.phase) * .12 * (1 - walk), mood.listen ? .2 : 0);
   if (j.tail) j.tail.rotation.y = Math.sin(t * 3) * .35; for (const [n, s] of [['plL', -1], ['plR', 1]] as [string, number][]) if (j[n]) j[n].rotation.set(Math.sin(t * 2.2 + s) * .09 - walk * .25, 0, s * -.16);
   for (const [n, s] of [['earL', -1], ['earR', 1]] as [string, number][]) if (j[n]) j[n].rotation.set(0, mood.listen ? s * -.5 : 0, mood.listen ? s * (.75 + Math.sin(t * 11) * .1) : s * Math.sin(t * 2) * .08);
+  const p = mood.pose, wide = p ? p.arms : 0;
+  for (const [a, l, s] of [[j.armL, j.legL, -1], [j.armR, j.legR, 1]]) { a.rotation.z = s * (.22 + wide * 1.42); l.rotation.z = p ? s * p.legs * .55 : 0; if (p) a.rotation.x = 0; }
+  if (j.staff) j.staff.visible = !p;
   if (j.pole) j.pole.rotation.z = k * .06 + Math.sin(t * 1.5) * .02;
 }
 
@@ -157,7 +160,7 @@ function scenery(world: THREE.Object3D, rnd: () => number): number[][] {
   const fence: number[][] = []; for (let x = -7; x <= 7; x += .7) if (Math.abs(x) > 1.9) fence.push([x, .45, 23]); many(world, tube(.05, .06, .9, 6), 0xc9a34e, fence, 1); for (const s of [-1, 1]) { M(world, box(5.2, .07, .07), 0xb98d3c, s * 4.5, .62, 23); solids.push([s * 3, 23, .9], [s * 4.6, 23, .9], [s * 6.2, 23, .9]); M(world, tube(.16, .18, 3.6, 10), C.verm, s * 2.1, 1.8, 23); lanternOn(world, s * 1.5, 2.75, 23); } M(world, box(5.2, .24, .3), C.verm, 0, 3.2, 23); M(world, roofGeo(1.5, 5.6, .7), 0x2b6f68, 0, 3.6, 23, 0, Math.PI / 2);
   return solids;
 }
-function skyDome() { return new THREE.Mesh(new THREE.SphereGeometry(110, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, vertexShader: 'varying vec3 p; void main(){ p = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'varying vec3 p; void main(){ float h = p.y; vec3 c = mix(vec3(1.0,.80,.50), vec3(.96,.52,.40), smoothstep(0.0,.28,h)); c = mix(c, vec3(.62,.30,.50), smoothstep(.25,.8,h)); vec3 s = normalize(vec3(-.45,.24,-.85)); float d = dot(p, s); c += vec3(1.0,.75,.35) * (smoothstep(.9965,.998,d) * .8 + pow(max(d,0.0), 24.0) * .35); gl_FragColor = vec4(c, 1.0); }' })); }
+function skyDome() { return new THREE.Mesh(new THREE.SphereGeometry(110, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: { day: { value: 0 } }, vertexShader: 'varying vec3 p; void main(){ p = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'uniform float day; varying vec3 p; void main(){ float h = p.y; vec3 c = mix(vec3(1.0,.80,.50), vec3(.96,.52,.40), smoothstep(0.0,.28,h)); c = mix(c, vec3(.62,.30,.50), smoothstep(.25,.8,h)); vec3 s = normalize(vec3(-.45,.24,-.85)); float d = dot(p, s); c += vec3(1.0,.75,.35) * (smoothstep(.9965,.998,d) * .8 + pow(max(d,0.0), 24.0) * .35); vec3 night = mix(vec3(.17,.18,.40), vec3(.04,.05,.18), smoothstep(0.0,.7,h)); vec2 g = floor(p.xz / (abs(p.y) + .25) * 46.0); float star = step(.985, fract(sin(dot(g, vec2(12.9898,78.233))) * 43758.5453)) * smoothstep(.06,.3,h); night += star * .8; vec3 noon = mix(vec3(.82,.92,.96), vec3(.30,.58,.86), smoothstep(0.0,.6,h)); c = day < 0.0 ? mix(c, night, -day) : mix(c, noon, day); gl_FragColor = vec4(c, 1.0); }' })); }
 
 // ---- Boards, doors and what stands in the village square ------------------------------------------------
 /** What a board shows. missing: strokes of a one-character text that are bitten off. */
@@ -219,4 +222,16 @@ function cup(): THREE.Group {
   const g = new THREE.Group(); M(g, tube(.45, .5, .7, 18), C.wood, 0, .35, 0); M(g, geo('bowl', () => new THREE.CylinderGeometry(.36, .2, .34, 22, 1, true)), mat(0xf4f0ff, { side: THREE.DoubleSide }), 0, .87, 0); M(g, ring(.36, .025, 24), C.blue, 0, 1.04, 0, Math.PI / 2); M(g, tube(.2, .2, .03, 18), C.cream, 0, .72, 0);
   const w = g.userData.water = M(g, geo('sip', () => new THREE.CircleGeometry(.33, 22)), mat(C.water, { glow: .35 }), 0, .98, 0, -Math.PI / 2); w.visible = false; w.userData.live = true; return g;
 }
-export { board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome };
+/** A basket with this many peaches to count, side by side. */
+function peaches(n: number): THREE.Group {
+  const g = new THREE.Group(); M(g, geo('bask', () => new THREE.CylinderGeometry(.85, .62, .5, 20)), 0xc9a34e, 0, .25, 0); for (const y of [.12, .3, .48]) M(g, ring(.66 + y * .4, .04), C.wood, 0, y, 0, Math.PI / 2);
+  for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * .56; M(g, ball(.27, 16), 0xf58f7a, x, .72, .1); M(g, ball(.12, 10), 0xffc9a0, x - .08, .8, .28); M(g, cone(.08, .3, 5), C.jade, x + .08, 1.02, .08, 0, 0, -.9); }
+  return g;
+}
+/** The sun or the moon as a lamp on a stand, for a test away from the mountain. */
+function skyLamp(kind: 'sun' | 'moon'): THREE.Group { const g = new THREE.Group(), b = kind === 'sun' ? sunBall() : moonBall(); M(g, tube(.06, .2, .9, 10), C.dark, 0, .45, 0); b.position.y = 1.55; b.scale.setScalar(.62); g.add(b); return g; }
+/** The sun with its rays. */
+function sunBall(): THREE.Group { const g = new THREE.Group(), m = mat(0xffc23a, { glow: .9 }); M(g, ball(.8, 24), m, 0, 0, 0, 0, 0, 0, [1, 1, .4]).castShadow = false; for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283; M(g, cone(.13, .42, 5), mat(0xff8a2a, { glow: .8 }), Math.sin(a) * 1.08, Math.cos(a) * 1.08, 0, 0, 0, -a).castShadow = false; } return g; }
+/** A crescent moon. */
+function moonBall(): THREE.Group { const g = new THREE.Group(); M(g, geo('crescent', () => { const s = new THREE.Shape(); s.absarc(0, 0, 1, .9, 5.38, false); s.absarc(.55, 0, .82, 4.95, 1.33, true); return new THREE.ExtrudeGeometry(s, { depth: .22, bevelEnabled: true, bevelSize: .04, bevelThickness: .04, curveSegments: 24 }); }), mat(0xfff2b8, { glow: .85 }), .2, 0, -.1, 0, 0, .35).castShadow = false; return g; }
+export { peaches, skyLamp, sunBall, moonBall, many, geo, lathe, wire, roofGeo, board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome };

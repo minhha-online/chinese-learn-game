@@ -51,6 +51,9 @@ export const sfx = {
   bad: () => { pluck(130, .25, 'square', .1); pluck(98, .35, 'triangle', .3, .08); },
   gong: () => { pluck(98, 2.2, 'sine', .5); pluck(147, 1.8, 'sine', .22); pluck(233, 1.2, 'sine', .1); },
   bite: () => { pluck(70, .5, 'sawtooth', .2); pluck(55, .7, 'sine', .5); },
+  poof: () => [6, 4, 7].forEach((n, i) => pluck(PENTA[n] * 1.5, .16, 'triangle', .14, i * .04)),
+  thud: () => { pluck(62, .4, 'sine', .5); pluck(88, .2, 'square', .08); },
+  crow: () => [[523, .14, 0], [659, .14, .16], [784, .5, .32], [587, .4, .7]].forEach(([f, d, w]) => pluck(f, d, 'sawtooth', .1, w)),
   win: () => [0, 2, 3, 4, 5, 6, 7].forEach((n, i) => pluck(PENTA[n], .9, 'triangle', .3, i * .12)),
 };
 

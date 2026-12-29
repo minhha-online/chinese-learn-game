@@ -5,10 +5,13 @@ import { clock, install, manual, params } from './hook';
 import { events, sfx, startAudio, talk } from './audio';
 import type { Loose } from './game/types';
 import { drawPad, tickPad } from './play/pad';
-import { FRIENDS, camera, down, follow, hit, standAt, takeTap, view, walk } from './play/move';
+import { FRIENDS, camera, down, follow, hit, onScreen, standAt, takeTap, view, walk } from './play/move';
 import { keyed, lookAround, onLang, paintPanel, pointers, setTitles, toggleLang, toggleSound } from './play/panel';
 import { V, g, me, q, save, step as storyStep, targets, tickQuest } from './play/play';
-import { begun, drawSquare, enterSquare, tickSquare, villagerMood } from './stages/square';
+import { begun, enterSquare, onDoor, showTitle, villagerMood } from './stages/square';
+import { enterMountain, onHome } from './stages/mountain';
+import { here } from './play/here';
+import { drawCrowd, tickCrowd } from './play/crowd';
 import { enterGate, gateWaits, markDay } from './stages/morning';
 import { animate, box, M, type Who } from './world/models';
 import { cam, cast, clearView, dome, drawBits, goalRing, hangLanterns, markers, moveBits, renderer, sun, things, world } from './world/scene';
@@ -16,9 +19,14 @@ import { cam, cast, clearView, dome, drawBits, goalRing, hangLanterns, markers, 
 const $ = (id: string): HTMLElement => document.getElementById(id)!;
 const STEP = 1 / 60;
 
+onDoor(() => enterMountain());
+onHome(() => enterSquare());
+/** Goes on where the player left the game. */
+function resume(): void { if (save.at.here === 'mountain') enterMountain(); else enterSquare(); }
+
 function start(): void {
   startAudio(); sfx.gong(); g.scene = 'play';
-  if (gateWaits()) enterGate(enterSquare); else { markDay(); enterSquare(); }
+  if (gateWaits()) enterGate(resume); else { markDay(); resume(); }
 }
 $('bStart').onclick = start;
 // Boards already painted keep their language until the next step; the panel changes at once.
@@ -33,9 +41,9 @@ function step(): void {
     view.yaw = Math.sin(g.t * .12) * .35;
     if (hit.has('Enter') || hit.has('Space')) { hit.clear(); start(); }
   } else if (g.scene === 'play') {
-    tickQuest(STEP); tickPad(STEP); tickSquare(STEP);
+    tickQuest(STEP); tickPad(STEP); here().tick(STEP); tickCrowd(STEP);
     for (const k in keyed) if (hit.has(k)) { hit.delete(k); keyed[k](); break; }
-    for (let i = 0; i < 3; i++) if (hit.has('Digit' + (i + 1))) { const o = targets()[i]; if (o) me.goal = { x: o.x, z: o.z, o }; }
+    for (let i = 0; i < 5; i++) if (hit.has('Digit' + (i + 1))) { const o = targets()[i]; if (o) me.goal = { x: o.x, z: o.z, o }; }
     walk(STEP);
   }
   takeTap(); lookAround(); moveBits(STEP); follow(STEP); camera(STEP); hit.clear();
@@ -53,13 +61,14 @@ function drawFrame(): void {
   dome.position.copy(cam.position); sun.target.position.set(view.x, 0, view.z); sun.position.set(view.x - 13, 19, view.z + 13);
 
   const cheer = !title && q.done && !q.failed && q.t < 1.6, f0 = cast.wukong;
-  f0.position.set(me.x, 0, me.z); f0.rotation.y = title ? 0 : me.r; animate(f0, t, me.walk, { cheer, hurt: q.hurt > .2 });
+  const as = title ? null : here().hero?.() ?? null;
+  f0.visible = !as?.hide; f0.scale.setScalar(as?.size ?? 1); f0.position.set(as?.x ?? me.x, as?.y ?? 0, as?.z ?? me.z); f0.rotation.y = title ? 0 : as?.r ?? me.r; animate(f0, t, as ? 0 : me.walk, { cheer: cheer && !as, hurt: q.hurt > .2, pose: as?.pose });
   FRIENDS.forEach((n, i) => { const f = cast[n], u = f.userData; f.position.set(u.x, 0, u.z); f.rotation.y = title ? 0 : u.r; animate(f, t + i * 1.7, title ? 0 : u.walk, { cheer, listen: n === 'pigsy' && q.id === 'listen' && !q.done, talk: (title && i === 1) || (n === 'pigsy' && q.id === 'lie' && talk.t > 0) }); });
-  const v = cast.villager; v.rotation.y = Math.atan2(me.x - v.position.x, me.z - v.position.z); animate(v, t, 0, villagerMood());
+  const v = cast.villager; if (v.visible) { v.rotation.y = Math.atan2(me.x - v.position.x, me.z - v.position.z); animate(v, t, 0, villagerMood()); }
 
-  drawSquare(t); drawBits(t); drawPad();
+  here().draw(t); drawCrowd(t, view.yaw); drawBits(t); drawPad();
   const ts = targets();
-  markers.forEach((m, i) => { const o = ts[i]; m.visible = !!o; if (!o) return; m.position.set(o.x, 0, o.z); m.userData.tip.position.y = o.y + Math.sin(t * 4 + i) * .16; m.userData.tip.rotation.y = t * 2; m.children[0].scale.setScalar(1 + Math.sin(t * 4 + i) * .06); });
+  markers.forEach((m, i) => { const o = ts[i]; m.visible = !!o && !o.plain; if (!o || o.plain) return; m.position.set(o.x, 0, o.z); m.userData.tip.position.y = o.y + Math.sin(t * 4 + i) * .16; m.userData.tip.rotation.y = t * 2; m.children[0].scale.setScalar(1 + Math.sin(t * 4 + i) * .06); });
   goalRing.visible = !!me.goal && !me.goal.o; if (me.goal) goalRing.position.set(me.goal.x, .07, me.goal.z);
   clearView(); renderer.render(world, cam); pointers(w, h);
 }
@@ -83,7 +92,7 @@ function frame(): void { tick(); requestAnimationFrame(frame); }
 install({
   get scene() { return g.scene; },
   get state() {
-    return { quest: q.id, solved: q.done, failed: q.failed, miss: q.miss, x: +me.x.toFixed(2), z: +me.z.toFixed(2), strokes: q.pad?.cur ?? 0, targets: targets().map(o => ({ id: o.id ?? '', x: o.x, z: o.z, right: !o.no })), clean: g.clean, asked: g.asked, words: Object.keys(save.words).length, won: g.won.join(' '), kind: g.scene === 'play' ? storyStep().kind ?? '' : '', pad: q.pad ? { ch: q.pad.ch, mode: q.pad.mode, next: q.pad.todo[q.pad.cur] } : null };
+    return { quest: q.id, solved: q.done, failed: q.failed, miss: q.miss, x: +me.x.toFixed(2), z: +me.z.toFixed(2), strokes: q.pad?.cur ?? 0, targets: targets().map(o => ({ id: o.id ?? '', x: o.x, z: o.z, right: !o.no, at: onScreen(o.x, o.plain ? 1.2 : (1.2 + o.y) / 2, o.z) })), clean: g.clean, asked: g.asked, words: Object.keys(save.words).length, won: g.won.join(' '), kind: g.scene === 'play' ? storyStep().kind ?? '' : '', pad: q.pad ? { ch: q.pad.ch, mode: q.pad.mode, next: q.pad.todo[q.pad.cur] } : null };
   },
   press(c) { hit.add(c); }, hold(c, on) { if (on) down.add(c); else down.delete(c); },
   get events() { return events; },
@@ -91,8 +100,8 @@ install({
 });
 
 hangLanterns(save.gates.length);
-standAt(0, 13.4, Math.PI); view.up = -.12;
-if (gateWaits()) setTitles({ start: V('Vào cổng làng', 'To the village gate') }); else if (begun()) setTitles({ start: V('Chơi tiếp', 'Continue') });
+showTitle(); standAt(0, 13.4, Math.PI); view.up = -.12;
+if (gateWaits()) setTitles({ start: V('Vào cổng làng', 'To the village gate') }); else if (begun() || save.at.here === 'mountain') setTitles({ start: V('Chơi tiếp', 'Continue') });
 paintPanel();
 if (params.get('scene') === 'play') start();
 if (params.get('scene') === 'figures') showFigures();

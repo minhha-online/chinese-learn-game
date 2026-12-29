@@ -18,4 +18,7 @@ holds no comments. The values themselves are in `data/config.json`.
 - `easier_after`: misses on one word before it comes back in an easier kind of test
 - `gate_size`: most words the Morning Gate asks
 - `gate_good`: share of right answers the Morning Gate hopes for (`design/land-1-spec.md`: 7 of 10)
+- `runaway_speed`: metres a second of a running character in Runaway; a third faster when chased, always slower than `walk_speed`
+- `runaway_shy`: metres at which a running character starts to flee
+- `shape_seconds`: how long Wukong stays a character in Shape Shift
 - `review_days`: days until a learned word comes back, one after the other

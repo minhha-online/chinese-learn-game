@@ -31,7 +31,7 @@ const safe2 = (s: string): string => [...s].map(safe).join('');
 let near: Target | null = null;
 /** What each key does now. */
 export let keyed: Record<string, () => void> = {};
-const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', N: 'KeyN', G: 'KeyG' };
+const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', N: 'KeyN', G: 'KeyG', 1: 'Digit1', 2: 'Digit2', 3: 'Digit3' };
 
 export function toggleLang(): void { save.lang = save.lang === 'vi' ? 'en' : 'vi'; store(); refresh(); paintPanel(); }
 export function toggleSound(): void { startAudio(); setMuted(!muted); paintPanel(); }
@@ -62,7 +62,7 @@ export function paintPanel(): void {
   const parts = big ? shown(big) : null, text = typeof s.say === 'function' ? s.say() : s.say;
   el.className = parts ? 'big' : '';
   if (parts) el.innerHTML = (q.failed ? `<div class="tag">${T(V('Đáp án', 'The answer'))}</div>` : '') + parts.html + (q.done && !q.failed && s.after ? `<div class="after">${rich(s.after)}</div>` : '') + (!q.done && q.note ? `<div class="after">${rich(q.note.text)}</div>` : '');
-  else el.innerHTML = rich(q.note?.text ?? text ?? '') + (s.hear && s.line && !canHear(s.line) ? `<div class="py">${about(s.line)?.py ?? ''}</div>` : '') + (q.pad ? ` <span class="py">${q.pad.cur}/${q.pad.todo.length}</span>` : '');
+  else el.innerHTML = rich(q.note?.text ?? text ?? '') + (s.hear && s.line && !canHear(s.line) ? `<div class="py">${about(s.line)?.py ?? ''}</div>` : '') + (q.pad && !q.done ? ` <span class="py">${q.pad.cur}/${q.pad.todo.length}</span>` : '');
   $('msg').innerHTML = q.msg ? rich(q.msg) : '';
 
   const list: { text: Both; key: string; press: () => void; hot?: boolean }[] = [];
@@ -80,14 +80,14 @@ export function paintPanel(): void {
     keyed[CODES[o.key] ?? o.key] = o.press;
   }
   const sheet = $('sheet');
-  if (s.card) { sheet.className = 'cards'; sheet.hidden = false; sheet.innerHTML = s.card(); }
+  if (s.card && (!s.pad || q.done && q.t >= (s.cardAfter ?? 0))) { sheet.className = 'cards'; sheet.hidden = false; sheet.innerHTML = s.card(); }
   else if (!q.pad) sheet.hidden = true;
 }
 
 /** Notices what the player stands at, and paints when it changed. */
 export function lookAround(): void {
   const now = g.scene !== 'play' || busy() ? null : targets().filter(o => dist(o) < o.reach + .5).sort((a, b) => dist(a) - dist(b))[0] ?? null;
-  const name = (o: Target | null): string => o ? `${o.id ?? ''}@${o.x},${o.z}` : '';
+  const name = (o: Target | null): string => o ? o.follow ? `${o.id}` : `${o.id ?? ''}@${o.x},${o.z}` : '';
   const changed = name(now) !== name(near); near = now;
   if (changed) paintPanel();
 }

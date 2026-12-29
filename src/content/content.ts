@@ -1,6 +1,7 @@
 // The Chinese the game holds right now: words, strokes, lines. One land is loaded at a time.
 import { lands } from 'virtual:lands';
 import squareLines from '../../data/stages/square_lines.json';
+import mountainLines from '../../data/stages/mountain_lines.json';
 import hanViet from '../../data/han_viet.json';
 import { Book, type Strokes } from '../game/words';
 import type { Both } from '../game/types';
@@ -14,7 +15,7 @@ export const HZ: Record<string, Strokes> = {};
 /** A line a character says. */
 export interface Line extends Both { zh: string; py: string; words: string[] }
 
-const LINES: Record<string, Line> = squareLines;
+const LINES: Record<string, Line> = { ...squareLines, ...mountainLines };
 const byText = new Map(Object.entries(LINES).map(([key, l]) => [l.zh, { key, ...l }]));
 const loaded = new Map<number, Promise<void>>();
 

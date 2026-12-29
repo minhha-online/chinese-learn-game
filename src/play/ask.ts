@@ -7,10 +7,11 @@ import type { KindId } from '../game/kinds';
 import type { Question } from '../game/gate';
 import { hanziOf, type Word } from '../game/words';
 import { putBoard, putProp, type Prop } from '../world/scene';
+import { hunt } from './crowd';
 import { V, me, save, solved, T, type Step, type Target } from './play';
 
 /** Words with a thing to look at. */
-const PROP: Record<string, Prop> = { 水: 'water', 茶: 'tea', 包子: 'buns' };
+const PROP: Record<string, Prop> = { 水: 'water', 茶: 'tea', 包子: 'buns', 一: 'one', 二: 'two', 三: 'three', 日: 'sun', 月: 'moon' };
 /** Where a test stands: its middle, and where the player stands. */
 export interface Spot { x: number; z: number; px: number; pz: number }
 
@@ -18,12 +19,14 @@ export interface Spot { x: number; z: number; px: number; pz: number }
 const LIFT = .95;
 
 const word = (id: string): Word => book.byId.get(id)!;
+const single = (w: Word): boolean => [...w.hanzi].length === 1 && !!HZ[w.hanzi];
 const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && HZ[c].s.length <= tune.write_max_strokes);
 
 /** The kinds of test this word can be asked in, of those built so far. */
 export function kindsFor(id: string, poolSize: number): KindId[] {
   const w = word(id), out: KindId[] = [];
   if (poolSize >= 3) out.push('T5');
+  if (poolSize >= 3 && single(w)) out.push('T4');
   if (recorded(w.hanzi)) out.push('T9');
   if (writable(w)) {
     if (hanziOf(w.hanzi).length === 1) out.push('T8');
@@ -62,6 +65,16 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
       say: V('Một tấm biển nói dối. Chữ và nghĩa của nó không khớp. Đi tới tấm đó!', 'One board lies: its word and its meaning do not match. Walk to it!'),
       enter: () => boards.forEach(o => stand(o.i, o.side, { hz: o.hz.hanzi, caption: T(o.mean.meaning) })),
       go: () => boards.map(o => go(o.side, { id: `b${o.i}`, ...(o.lies ? { act: () => solved() } : { no: V(`Tấm này nói thật: ${o.hz.hanzi} là “${o.hz.meaning.vi}”.`, `This one is honest: ${o.hz.hanzi} means “${o.hz.meaning.en}”.`) }) })).sort((p, r) => p.x - r.x),
+    };
+  }
+  if (qn.kind === 'T4') {
+    const chars = [w, ...qn.others.map(word)].flatMap(x => hanziOf(x.hanzi).slice(0, 1)), name = (ch: string): Word => [w, ...qn.others.map(word)].find(x => x.hanzi.startsWith(ch))!;
+    return {
+      ...all, ...hunt({
+        chars: [...new Set(chars)], seek: [w.hanzi], ring: { x: at.x, z: at.z, r: Math.min(2.6, len * .75) },
+        ask: () => V(`Mấy chữ chạy tán loạn! Bắt chữ có nghĩa là “${w.meaning.vi}”.`, `The characters are running about! Catch the one that means “${w.meaning.en}”.`),
+        wrong: ch => { const x = name(ch); return V(`Nhầm rồi! Đây là ${x.hanzi}: “${x.meaning.vi}”.`, `Not this one! This is ${x.hanzi}: “${x.meaning.en}”.`); },
+      }), line: w.hanzi,
     };
   }
   if (qn.kind === 'T9') {

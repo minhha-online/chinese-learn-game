@@ -30,6 +30,8 @@ function bash(): string {
 
 export default defineConfig({
   testDir: 'tests/integration',
+  // Every test has its own page and its own storage, so tests of one file may run side by side too.
+  fullyParallel: true,
   forbidOnly: !!process.env.CI,
   use: {
     viewport: { width: 1280, height: 720 },

@@ -6,7 +6,8 @@ import { CONFIG } from '../config';
 import { params, seedFrom } from '../hook';
 import { clamp, makeRng } from '../game/math';
 import type { Loose } from '../game/types';
-import { M, G, bake, board, boulder, bucket, bunStall, cone, cup, door, figure, hanziGeo, lanternOn, mat, mouth, ramp, ring, scenery, sign, skyDome, spring, teaTable, tube, well, type BoardText, type Who } from './models';
+import type { Ring, Runaway } from '../game/crowd';
+import { M, G, bake, board, boulder, bucket, bunStall, cone, cup, door, figure, hanziGeo, lanternOn, mat, mouth, peaches, ramp, ring, scenery, sign, skyDome, skyLamp, spring, teaTable, tube, well, type BoardText, type Who } from './models';
 
 /** ?render=cheap: smaller and with no shadows, for the checks. */
 const CHEAP = params.get('render') === 'cheap';
@@ -22,16 +23,44 @@ renderer.shadowMap.enabled = !CHEAP; renderer.shadowMap.type = THREE.PCFShadowMa
 export const world = new THREE.Scene(), cam = new THREE.PerspectiveCamera(50, 1, .1, 260);
 world.fog = new THREE.Fog(0xf2a878, 32, 88);
 export const dome = skyDome(); world.add(dome);
-world.add(new THREE.HemisphereLight(0xffe2c4, 0x7a6a9c, 1.7));
+const air = new THREE.HemisphereLight(0xffe2c4, 0x7a6a9c, 1.7); world.add(air);
 export const sun = new THREE.DirectionalLight(0xffd09a, 2.5);
 sun.castShadow = true; sun.shadow.mapSize.setScalar(small ? 1024 : 2048);
 Object.assign(sun.shadow.camera, { left: -17, right: 17, top: 17, bottom: -17, near: 1, far: 70 });
 sun.shadow.bias = -.0006; sun.shadow.normalBias = .04; world.add(sun, sun.target);
 
-/** Round things nobody walks through: x, z, radius. */
-export const solids: number[][] = scenery(world, rng);
+const lit = (hex: number): THREE.Color => new THREE.Color(hex);
+const SKY = { fog: [lit(0x2a2a5c), lit(0xf2a878), lit(0xcfe6f2)], sun: [lit(0x9fb4ff), lit(0xffd09a), lit(0xfff3d6)], air: [lit(0x8a93d8), lit(0xffe2c4), lit(0xf4f8ff)], power: [.7, 2.5, 3], fill: [1.05, 1.7, 1.9] };
+/** The hour: -1 night, 0 the village's dusk, 1 bright day. */
+export function setSky(day: number): void {
+  const i = day < 0 ? 0 : 1, k = day < 0 ? day + 1 : day, mix = (l: number[]): number => l[i] + (l[i + 1] - l[i]) * k;
+  (world.fog as THREE.Fog).color.lerpColors(SKY.fog[i], SKY.fog[i + 1], k); sun.color.lerpColors(SKY.sun[i], SKY.sun[i + 1], k); air.color.lerpColors(SKY.air[i], SKY.air[i + 1], k);
+  sun.intensity = mix(SKY.power); air.intensity = mix(SKY.fill); (dome.material as THREE.ShaderMaterial).uniforms.day.value = day;
+}
+
+/** Everything that is only in the village. Other places have a group of their own (src/world/mountain.ts). */
+export const village = G(world);
+/** Round things nobody walks through, here and now: x, z, radius, and the height when the camera must not look through it either. */
+export const solids: number[][] = scenery(village, rng);
+/** How far one can walk from the middle of the place. */
+export const bounds = { x: 0, z: -1, r: 30 };
+let villageSolids: number[][] | null = null;
+/** Shows one place and hides the others: null for the village. */
+export function showPlace(place: { root: THREE.Object3D; solids: number[][]; bounds: { x: number; z: number; r: number } } | null): void {
+  villageSolids ??= solids.slice();
+  village.visible = cast.villager.visible = !place; token.visible = runaway.visible = false;
+  for (const o of elsewhere) o.visible = o === place?.root;
+  Object.assign(bounds, place?.bounds ?? { x: 0, z: -1, r: 30 });
+  setSolids(place?.solids ?? villageSolids);
+  if (!place) setSky(0);
+}
+const elsewhere = new Set<THREE.Object3D>();
+/** Adds a place's group to the world, hidden. */
+export function addPlace(root: THREE.Object3D): void { root.visible = false; world.add(root); elsewhere.add(root); }
+/** Changes what is in the way, such as when a gate opens. */
+export function setSolids(list: readonly number[][]): void { solids.splice(0, solids.length, ...list); }
 function place<T extends THREE.Object3D>(o: T, x: number, z: number, r = 0, solid = 0): T {
-  o.position.set(x, 0, z); o.rotation.y = r; world.add(o.userData.keep ? o : bake(o));
+  o.position.set(x, 0, z); o.rotation.y = r; village.add(o.userData.keep ? o : bake(o));
   if (solid) solids.push([x, z, solid]);
   return o;
 }
@@ -73,7 +102,7 @@ export const token = M(world, hanziGeo('水'), glow(), 9, 1.5, -20.2, 0, 0, 0, 1
 export const runaway = M(world, hanziGeo('水'), new THREE.MeshToonMaterial({ color: 0xffb43a, gradientMap: ramp, emissive: 0xff7a1a, emissiveIntensity: .6 }), 0, 1.4, 0, 0, 0, 0, 1.1); runaway.visible = false;
 
 const beamMat = new THREE.MeshBasicMaterial({ color: 0xffe08a, transparent: true, opacity: .13, depthWrite: false, side: THREE.DoubleSide, fog: false });
-export const markers = Array.from({ length: 3 }, () => {
+export const markers = Array.from({ length: 5 }, () => {
   const g = G(world);
   M(g, ring(.95, .06, 36), mat(0xffcf3a, { glow: .8 }), 0, .06, 0, Math.PI / 2).castShadow = false;
   g.userData.tip = M(g, cone(.24, .5, 4), mat(0xffcf3a, { glow: .8 }), 0, 2.4, 0, Math.PI);
@@ -87,11 +116,16 @@ export const goalRing = M(world, ring(.32, .04, 20), mat(0xffffff, { glow: .8 })
 
 // ---- Boards and things put out for one test, and taken away after it ------------------------------------
 const spare = Array.from({ length: 3 }, () => { const b = board({}); b.visible = false; world.add(b); return b; });
-export type Prop = 'water' | 'tea' | 'buns' | 'cup';
-export const props: Record<Prop, THREE.Object3D> = { water: bucket(), tea: teaTable(), buns: bunStall(), cup: cup() };
+export type Prop = 'water' | 'tea' | 'buns' | 'cup' | 'one' | 'two' | 'three' | 'sun' | 'moon';
+export const props: Record<Prop, THREE.Object3D> = { water: bucket(), tea: teaTable(), buns: bunStall(), cup: cup(), one: peaches(1), two: peaches(2), three: peaches(3), sun: skyLamp('sun'), moon: skyLamp('moon') };
+/** Characters that stand or run in the world as solid things: the choices of Shape Shift, the crowd of Runaway. */
+export const glyphs = Array.from({ length: 5 }, () => { const o = M(world, hanziGeo('人'), new THREE.MeshToonMaterial({ color: 0xffb43a, gradientMap: ramp, emissive: 0xff7a1a, emissiveIntensity: .45 }), 0, 0, 0); o.visible = false; return o; });
+export function putGlyph(i: number, ch: string, x: number, y: number, z: number, size = 1.7): void { const o = glyphs[i]; o.geometry = hanziGeo(ch); o.position.set(x, y, z); o.rotation.set(0, 0, 0); o.scale.setScalar(size); o.visible = true; }
+/** The characters running about now. */
+export const crowd: { all: Runaway[]; ring: Ring } = { all: [], ring: { x: 0, z: 0, r: 1 } };
 for (const p of Object.values(props)) { bake(p); p.visible = false; world.add(p); }
 /** Takes everything away that a test put out. */
-export function clearProps(): void { for (const o of [...spare, ...Object.values(props)]) o.visible = false; finger.visible = false; }
+export function clearProps(): void { crowd.all = []; for (const o of [...spare, ...glyphs, ...Object.values(props)]) o.visible = false; finger.visible = false; }
 /** Puts out board i, facing a point. */
 export function putBoard(i: number, text: BoardText, x: number, z: number, tx: number, tz: number, lift = 0): void {
   const b = spare[i]; b.show(text); b.position.set(x, lift, z); b.rotation.y = facing(x, z, tx, tz); b.visible = true;
@@ -104,7 +138,7 @@ export function clearView(): void {
 export function putProp(p: Prop, x: number, z: number): THREE.Object3D { const o = props[p]; o.position.set(x, 0, z); o.visible = true; return o; }
 
 /** One more lantern on the village gate for every Morning Gate walked through. */
-const lanterns = G(world);
+const lanterns = G(village);
 export function hangLanterns(n: number): void {
   lanterns.clear();
   for (let i = 0; i < Math.min(n, 14); i++) lanternOn(lanterns, (i % 7 - 3) * .62, 2.72 - Math.floor(i / 7) * .55, 23.35);

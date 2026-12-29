@@ -15,11 +15,12 @@ import type { Pad, PadPlan } from './pad';
 /** Both help languages at once. */
 export const V = (vi: string, en: string): Both => ({ vi, en });
 
-/** A place to walk to. no: what a wrong choice says. act: what a right one does. */
-export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void }
+/** A place to walk to. no: what a wrong choice says. act: what happens there, right or wrong. words: the ones a wrong choice
+ *  mixes up, the step's own if left out. follow: it moves, and the walk goes after it. plain: no beam of light over it. */
+export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void; words?: string[]; follow?: { x: number; z: number }; plain?: boolean }
 
-/** What the camera frames instead of following. */
-export interface Focus { x: number; y: number; z: number; d: number; side?: number; up?: number; yaw?: number }
+/** What the camera frames instead of following. tall: changes for an upright phone, where the sheet is above and the panel below. */
+export interface Focus { tall?: { y?: number; d?: number }; x: number; y: number; z: number; d: number; side?: number; up?: number; yaw?: number; pitch?: number }
 
 export interface Step {
   who: Who;
@@ -33,10 +34,20 @@ export interface Step {
   /** The test this is, and the words it is about. A step with words and no kind teaches and tests nothing. */
   kind?: KindId;
   words?: string[];
+  /** Shows words for the first time: nothing is counted, right or wrong. */
+  teach?: boolean;
   go?: () => Target[];
+  /** Marked places at once, three if left out. */
+  max?: number;
   focus?: () => Focus;
+  /** What the camera turns to for a moment while the player can still walk. */
+  watch?: () => Focus | null;
   /** The friends line up beside Wukong, out of the picture. */
   aside?: boolean;
+  /** The friends stand far to both sides, so nothing in the middle is hidden. */
+  apart?: boolean;
+  /** How far down the camera looks, instead of the usual angle. */
+  pitch?: number;
   enter?: () => void;
   pad?: PadPlan;
   /** Said under the answer. */
@@ -49,8 +60,9 @@ export interface Step {
   /** Extra buttons. */
   buttons?: () => { text: Both; key: string; press: () => void }[];
   onSolved?: () => void;
-  /** A paper card over the scene, as HTML (our own text only). */
+  /** A paper card over the scene, as HTML (our own text only). After a writing test it takes the sheet's place, cardAfter seconds later. */
   card?: () => string;
+  cardAfter?: number;
   /** Where the bright bits fly from when it is solved. */
   at?: () => { x: number; z: number };
 }
@@ -83,6 +95,8 @@ export const T = (o: string | Both): string => typeof o === 'string' ? o : o[sav
 
 // ---- The state ----------------------------------------------------------------------------------------------
 export interface Quest {
+  /** Words of this step that were missed or helped with: they earn nothing here. */
+  spoiled: string[];
   id: string; t: number; miss: number; done: boolean; failed: boolean; gone: string[]; msg: Both | null; spoke: boolean;
   /** Turn the camera to this angle, until the player walks or turns it. */
   look: number | null; hurt: number; pad: Pad | null; reveal: string | undefined; peek: boolean;
@@ -97,7 +111,7 @@ export const g = {
   /** Won words, clean answers and questions of this visit. */
   won: [] as string[], clean: 0, asked: 0,
 };
-const fresh = (id: string): Quest => ({ id, t: 0, miss: 0, done: false, failed: false, gone: [], msg: null, spoke: false, look: null, hurt: 0, pad: null, reveal: undefined, peek: false, note: null });
+const fresh = (id: string): Quest => ({ id, spoiled: [], t: 0, miss: 0, done: false, failed: false, gone: [], msg: null, spoke: false, look: null, hurt: 0, pad: null, reveal: undefined, peek: false, note: null });
 export let q: Quest = fresh('intro');
 export const me: Runner = { x: 0, z: 13.4, r: Math.PI, walk: 0, stuck: 0, goal: null };
 
@@ -143,9 +157,11 @@ export function solved(reveal?: string): void {
   if (q.done) return;
   const s = step(), words = s.words ?? [], at = s.at?.() ?? me;
   q.done = true; q.t = 0; q.msg = null; q.reveal = reveal ?? s.line;
-  if (words.length) {
+  if (words.length && s.teach) for (const w of words) meet(save, idOf(w));
+  else if (words.length) {
     g.asked++;
-    if (!q.miss) { g.clean++; for (const w of words) right(save, idOf(w), s.kind ?? null, today(), RULES); }
+    if (!q.miss) g.clean++;
+    for (const w of words) if (!q.spoiled.includes(w)) right(save, idOf(w), s.kind ?? null, today(), RULES);
     win(words);
   }
   s.onSolved?.();
@@ -155,11 +171,14 @@ export function solved(reveal?: string): void {
   paint();
 }
 
-/** A miss. The first one on a step is the one that counts; the player tries again, or sees the answer when there is one try. */
-export function missed(msg: Both, id?: string): void {
+/** The words a slip is about: those named, if the step asks for them, else all of the step's. */
+const blame = (words?: string[]): string[] => { const all = step().words ?? [], some = all.filter(w => words?.includes(w)); return (some.length ? some : all).filter(w => !q.spoiled.includes(w)); };
+
+/** A miss. The first one on a word is the one that counts; the player tries again, or sees the answer when there is one try. */
+export function missed(msg: Both, id?: string, words?: string[]): void {
   if (q.done) return;
   const s = step();
-  if (!q.miss) { for (const w of s.words ?? []) miss(save, idOf(w), s.kind ?? null, today(), RULES); store(); }
+  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); for (const w of lost) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
   q.miss++; q.msg = msg; q.hurt = 1; me.goal = null;
   if (id) q.gone.push(id);
   sfx.bad();
@@ -171,9 +190,12 @@ export function missed(msg: Both, id?: string): void {
 }
 
 /** The player asked for help: the answer still counts, but not as a first try. */
-export function helped(): void { if (!q.miss) q.miss = 1; }
+export function helped(words?: string[]): void { if (!q.miss) q.miss = 1; q.spoiled.push(...blame(words)); }
 
-export function choose(o: Target | null): void { if (!o || q.done) return; if (o.no) missed(o.no, o.id); else o.act?.(); }
+/** One round of a longer test is right, and the next begins. */
+export function nextRound(msg: Both): void { q.spoke = false; q.t = -.9; q.gone = []; q.msg = msg; sfx.good(); burst(me.x, 1.6, me.z, 20, [0x35d0a0, 0xfff1cf]); paint(); }
+
+export function choose(o: Target | null): void { if (!o || q.done) return; if (o.no) missed(o.no, o.id, o.words); o.act?.(); }
 
 /** Does the step wait for Continue? */
 export const waits = (): boolean => { const s = step(); return q.done || (!!s.next && !s.go && !s.pad && (!s.enter || !!s.read)); };
@@ -182,8 +204,8 @@ export function goOn(): void { const s = step(), n = typeof s.next === 'function
 /** Can the player walk now? */
 export const busy = (): boolean => !!step().focus || !!q.pad || waits();
 export const dist = (o: { x: number; z: number }): number => Math.hypot(me.x - o.x, me.z - o.z);
-/** The marked places, three at most. */
-export const targets = (): Target[] => g.scene === 'play' && !q.done && step().go ? step().go!().filter(o => !o.id || !q.gone.includes(o.id)).slice(0, 3) : [];
+/** The marked places, three at most unless the step says more. */
+export const targets = (): Target[] => g.scene === 'play' && !q.done && step().go ? step().go!().filter(o => !o.id || !q.gone.includes(o.id)).slice(0, step().max ?? 3) : [];
 
 /** How much help to show for a Chinese text: that of its least known word. */
 export function help(zh: string): { mean: boolean; py: boolean } {
