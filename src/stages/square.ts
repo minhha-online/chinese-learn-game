@@ -6,6 +6,8 @@ import { ease, shuffle } from '../game/math';
 import { pickKind } from '../game/kinds';
 import { othersFor } from '../game/gate';
 import { alike, ask, kindsFor, pool } from '../play/ask';
+import { STAGES } from '../game/boss';
+import { shutBy } from './boss';
 import { beside, standAt, view } from '../play/move';
 import { setTitles } from '../play/panel';
 import { wonCard } from '../play/cards';
@@ -48,6 +50,9 @@ const visited = new Set<string>();
 let openDoor: (number: string) => void = () => {};
 /** What happens when the player goes in through an open door. */
 export function onDoor(f: (number: string) => void): void { openDoor = f; }
+let openMouth: () => void = () => {};
+/** What happens when the player goes in through the mouth. */
+export function onMouth(f: () => void): void { openMouth = f; }
 const HIDE = [[-6.2, 17], [6.4, 16.4], [-10, .2], [0, -6.6]];
 const ARENA = { x: 0, z: 9.8, px: 0, pz: 13.4 };
 /** The word that ran away longest ago, and where it hides. */
@@ -71,11 +76,13 @@ function wander(): Target[] {
   const hear = (id: string, word: string, o: Pick<Target, 'x' | 'z' | 'reach' | 'y'>): void => { list.push({ ...o, id, button: V('Nghe tên', 'Hear its name'), act: () => { visited.add(id); burst(o.x, 1.5, o.z, 20, [0xf2b32c, 0xffffff]); note(V('', ''), o, word); } }); };
   hear('well', '水', at(things.well, 2.5, 4.6)); hear('tea', '茶', at(things.tea, 2.2)); hear('buns', '包子', at(things.buns, 2));
   for (const d of doors) if (!d.open) list.push({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Xem cửa', 'Look at the door'), act: () => { visited.add(`door${d.number}`); note(V(`Cửa ${d.number}: ${d.vi}. Cửa này chưa mở.`, `Door ${d.number}: ${d.en}. This door is not open yet.`), { x: d.x, z: d.z, reach: 1.2 }, d.number); } });
-  list.push({ ...mouthAt, reach: 1.6, y: 4.8, id: 'mouth', button: V('Nhìn vào', 'Look inside'), act: () => { visited.add('mouth'); sfx.bite(); note(V('Cửa của Quỷ Nuốt Chữ. Bên trong có tiếng nhai... Chưa vào được đâu!', 'The Word-Eater’s door. Something is chewing in there... Not yet!'), { ...mouthAt, reach: 1.6 }); } });
+  const shut = shutBy(), mouth = { ...mouthAt, reach: 1.6, y: 4.8, id: 'mouth' };
+  if (shut.length) list.push({ ...mouth, button: V('Nhìn vào', 'Look inside'), act: () => { visited.add('mouth'); sfx.bite(); const n = shut.map(x => doors[STAGES.indexOf(x)].number).join(', '); note(V(`Cửa của Quỷ Nuốt Chữ. Trong kia có tiếng nhai... Nó còn ngậm chặt miệng, răng còn ${shut.length} cái. Mỗi cánh cửa đi hết là rụng một cái. Còn cửa: ${n}.`, `The Word-Eater’s door. Something is chewing in there... It keeps its mouth shut tight, with ${shut.length} ${shut.length === 1 ? 'tooth' : 'teeth'} left. Each door you finish knocks one out. Still to do: ${n}.`), { ...mouthAt, reach: 1.6 }); } });
   if (list.every(o => visited.has(o.id!))) visited.clear();
   const near = list.filter(o => !visited.has(o.id!)).sort((a, b) => Math.hypot(me.x - a.x, me.z - a.z) - Math.hypot(me.x - b.x, me.z - b.z));
   // A door that is open is always among the marked places.
   for (const d of doors.slice().reverse()) if (d.open) near.unshift({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Vào cửa này', 'Go in'), act: () => openDoor(d.number) });
+  if (!shut.length) near.unshift({ ...mouth, button: V('Bước vào miệng Quỷ', 'Step into its mouth'), act: () => openMouth() });
   if (run) near.unshift({ x: run.x, z: run.z, reach: 1.5, y: 2.9, id: 'run', button: V('Bắt lấy chữ!', 'Catch the word!'), act: () => chase(run.id) });
   return near;
 }

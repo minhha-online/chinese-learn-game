@@ -31,9 +31,13 @@ export function setMuted(m: boolean): void {
 }
 addEventListener('tune', () => setMuted(muted));
 
+let swallowed = false;
+/** The Word-Eater has the voice in its teeth (Stage 8): nothing sounds, whatever the player chose. Never touches the mute button. */
+export function swallow(on: boolean): void { swallowed = on; if (on) hush(); }
+
 /** One plucked string note. */
 export function pluck(f: number, dur = .5, type: OscillatorType = 'triangle', vol = .3, wait = 0): void {
-  if (!audio || muted) return;
+  if (!audio || muted || swallowed) return;
   const t = audio.ac.currentTime + wait;
   for (const [m, v] of [[1, vol], [2.01, vol * .3]]) {
     const o = audio.ac.createOscillator(), g = audio.ac.createGain();
@@ -102,7 +106,7 @@ export function say(zh: string, slow?: boolean): void {
   talk.t = .5 + [...zh].length * .28 * (slow ? 1.6 : 1);
   events.push('say ' + zh);
   hush();
-  if (muted) return;
+  if (muted || swallowed) return;
   const url = fileOf(zh, slow);
   if (url) { void playClip(url, zh); return; }
   if (!device) return;

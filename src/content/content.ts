@@ -32,6 +32,9 @@ export function loadLand(land: number): Promise<void> {
 /** The text of a line, by its key. */
 export const lineOf = (key: string): string => LINES[key].zh;
 
+/** Every line of every stage, with its key. */
+export const linesOfStages = (): (Line & { key: string })[] => [...byText.values()];
+
 /** Pinyin, meaning and words of a text: a line, a word, or a word's example. */
 export function about(zh: string): { py: string; mean: Both; words: string[]; voice: string } | null {
   const l = byText.get(zh);

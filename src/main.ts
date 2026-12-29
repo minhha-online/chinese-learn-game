@@ -8,7 +8,7 @@ import { drawPad, tickPad } from './play/pad';
 import { FRIENDS, camera, down, follow, hit, onScreen, standAt, takeTap, view, walk } from './play/move';
 import { keyed, lookAround, onLang, paintPanel, pointers, setTitles, toggleLang, toggleSound } from './play/panel';
 import { V, g, me, q, save, step as storyStep, stray, targets, tickQuest } from './play/play';
-import { begun, enterSquare, onDoor, showTitle, villagerMood } from './stages/square';
+import { begun, enterSquare, onDoor, onMouth, showTitle, villagerMood } from './stages/square';
 import { enterMountain, onHome } from './stages/mountain';
 import { enterCloud, onLeaveCloud } from './stages/cloud';
 import { enterHouse, onLeaveHouse } from './stages/house';
@@ -16,6 +16,7 @@ import { enterMarket, onLeaveMarket } from './stages/market';
 import { enterWorkshop, onLeaveWorkshop } from './stages/workshop';
 import { enterDay, onLeaveDay } from './stages/day';
 import { enterEgg, onLeaveEgg } from './stages/egg';
+import { enterBoss, onLeaveBoss } from './stages/boss';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
 import { drawForge, tickForge } from './play/forge';
@@ -36,7 +37,8 @@ onLeaveMarket(() => enterSquare());
 onLeaveWorkshop(() => enterSquare());
 onLeaveDay(() => enterSquare());
 onLeaveEgg(() => enterSquare());
-const AWAY: Record<string, () => void> = { mountain: enterMountain, cloud: enterCloud, house: enterHouse, market: enterMarket, workshop: enterWorkshop, day: enterDay, egg: enterEgg };
+onMouth(enterBoss); onLeaveBoss(() => enterSquare());
+const AWAY: Record<string, () => void> = { boss: enterBoss, mountain: enterMountain, cloud: enterCloud, house: enterHouse, market: enterMarket, workshop: enterWorkshop, day: enterDay, egg: enterEgg };
 /** Goes on where the player left the game. */
 function resume(): void { (AWAY[save.at.here ?? ''] ?? enterSquare)(); }
 

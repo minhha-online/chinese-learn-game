@@ -63,6 +63,14 @@ export interface Step {
   read?: boolean;
   /** One try: a miss shows the answer and goes on (the Morning Gate). */
   once?: boolean;
+  /** What a slip sets off, besides the message. */
+  onMiss?: () => void;
+  /** Words that have paid for a slip already: another one costs them nothing more. */
+  spare?: readonly string[];
+  /** Who speaks, when it is none of the friends. */
+  as?: Both;
+  /** The help on the writing sheet is gone, until the first miss. */
+  bitten?: boolean;
   /** Extra buttons. */
   buttons?: () => { text: Both; key: string; press: () => void }[];
   onSolved?: () => void;
@@ -188,7 +196,7 @@ const blame = (words?: string[]): string[] => blamed(step().words ?? [], words).
 export function missed(msg: Both, id?: string, words?: string[]): void {
   if (q.done) return;
   const s = step();
-  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); if (!s.guess) for (const w of lost) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
+  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); if (!s.guess) for (const w of lost) if (!s.spare?.includes(w)) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
   q.miss++; q.msg = msg; q.hurt = 1; me.goal = null;
   if (id) q.gone.push(id);
   sfx.bad();
@@ -196,6 +204,7 @@ export function missed(msg: Both, id?: string, words?: string[]): void {
     q.done = q.failed = true; q.t = 0; q.reveal = s.line; g.asked++;
     if (q.reveal) say(q.reveal);
   } else if (s.hear) { q.spoke = false; q.t = -.8; }
+  s.onMiss?.();
   paint();
 }
 

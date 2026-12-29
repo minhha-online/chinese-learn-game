@@ -1,0 +1,14 @@
+{
+  "bo_eat": { "zh": "我要吃字！", "py": "Wǒ yào chī zì!", "vi": "Ta muốn ăn chữ!", "en": "I want to eat words!", "words": ["我", "要", "吃", "字"] },
+  "bo_gone": { "zh": "好吃！没有了！", "py": "Hǎochī! Méiyǒu le!", "vi": "Ngon! Hết rồi!", "en": "Tasty! All gone!", "words": ["好吃", "没有", "了"] },
+  "bo_yuck": { "zh": "不好吃！", "py": "Bù hǎochī!", "vi": "Chẳng ngon!", "en": "Not tasty!", "words": ["不", "好吃"] },
+  "bo_c_which": { "zh": "听！哪个对？", "py": "Tīng! Nǎge duì?", "vi": "Nghe! Cái nào đúng?", "en": "Listen! Which is right?", "words": ["听", "哪个", "对"] },
+  "bo_c_right": { "zh": "对吗？", "py": "Duì ma?", "vi": "Đúng không?", "en": "Is it right?", "words": ["对", "吗"] },
+  "bo_c_wrong": { "zh": "哪个不对？", "py": "Nǎge bú duì?", "vi": "Cái nào sai?", "en": "Which one is wrong?", "words": ["哪个", "不", "对"] },
+  "bo_c_where": { "zh": "字在哪儿？", "py": "Zì zài nǎr?", "vi": "Chữ ở đâu?", "en": "Where is the word?", "words": ["字", "在", "哪儿"] },
+  "bo_c_you": { "zh": "你是什么？", "py": "Nǐ shì shénme?", "vi": "Bạn là gì?", "en": "What are you?", "words": ["你", "是", "什么"] },
+  "bo_c_word": { "zh": "这是什么字？", "py": "Zhè shì shénme zì?", "vi": "Đây là chữ gì?", "en": "What word is this?", "words": ["这", "是", "什么", "字"] },
+  "bo_c_this": { "zh": "这是什么？", "py": "Zhè shì shénme?", "vi": "Đây là gì?", "en": "What is this?", "words": ["这", "是", "什么"] },
+  "bo_c_say": { "zh": "你说，八戒听。", "py": "Nǐ shuō, Bājiè tīng.", "vi": "Bạn nói, Bát Giới nghe.", "en": "You speak, Pigsy listens.", "words": ["你", "说", "听"] },
+  "bo_who": { "zh": "你好！你是谁？", "py": "Nǐ hǎo! Nǐ shì shéi?", "vi": "Xin chào! Bạn là ai?", "en": "Hello! Who are you?", "words": ["你好", "你", "是", "谁"] }
+}

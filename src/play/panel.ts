@@ -65,7 +65,7 @@ export function paintPanel(): void {
     return;
   }
   const s = step(), el = $('say'), big = q.done ? q.reveal : s.talk ? s.line : q.note?.word, cont = waits();
-  $('who').textContent = nameOf(s.who) + (s.kind ? `  ·  ${T(kindName(s.kind))}` : '');
+  $('who').textContent = (s.as ? T(s.as) : nameOf(s.who)) + (s.kind ? `  ·  ${T(kindName(s.kind))}` : '');
   const parts = big ? shown(big) : null, text = typeof s.say === 'function' ? s.say() : s.say;
   el.className = parts ? 'big' : '';
   if (parts) el.innerHTML = (q.failed ? `<div class="tag">${T(V('Đáp án', 'The answer'))}</div>` : '') + parts.html + (q.done && !q.failed && s.after ? `<div class="after">${rich(s.after)}</div>` : '') + (!q.done && q.note ? `<div class="after">${rich(q.note.text)}</div>` : '');
@@ -79,7 +79,7 @@ export function paintPanel(): void {
   const hear = q.done ? q.reveal : s.hear || s.talk ? s.line : q.note?.word;
   if (hear) list.push({ text: V('Nghe lại', 'Hear again'), key: 'Space', press: () => say(hear) }, { text: V('Nghe chậm', 'Slowly'), key: 'F', press: () => say(hear, true) });
   if (parts?.hidden) list.push({ text: V('Xem nghĩa', 'Show help'), key: 'V', press: peek });
-  if (q.pad && !q.done && !s.once && !inkShows(q.pad)) list.push({ text: V('Vẽ giúp một nét', 'Draw one for me'), key: 'H', press: drawOne });
+  if (q.pad && !q.done && !s.once && !inkShows(q.pad) && !(s.bitten && !q.miss)) list.push({ text: V('Vẽ giúp một nét', 'Draw one for me'), key: 'H', press: drawOne });
   list.push(...s.buttons?.() ?? []);
   const box = $('btns'); box.innerHTML = ''; keyed = {};
   for (const o of list) {
