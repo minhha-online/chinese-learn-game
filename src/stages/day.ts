@@ -41,7 +41,7 @@ function tick(dt: number): void {
 }
 function draw(t: number): void {
   if (!inside) return;
-  const held = now.hand; if (held) things.set(held, { x: me.x + .62, z: me.z + .15, y: 1.75 + Math.sin(t * 2.4) * .07, r: t * .8, size: held === 'lantern' ? .6 : .85 }); if (held === 'fire' && now.links > 1) things.set('glass#1', { ...things.get('fire')!, size: .85 });
+  const held = now.hand; if (held) things.set(held, { x: me.x + (now.links > 1 ? -.62 : .62), z: me.z + .15, y: 1.75 + Math.sin(t * 2.4) * .07, r: t * .8, size: held === 'lantern' ? .6 : .85 }); if (held === 'fire' && now.links > 1) things.set('glass#1', { ...things.get('fire')!, size: .85 });
   if (prize && !q.done && !roam.rolling) things.set(prize.k, { x: prize.x, z: prize.z, y: prize.y + Math.sin(t * 2.4) * .1, r: Math.sin(t) * .5, size: 1.15 }); else if (prize && prize.k !== goal.hand) things.delete(prize.k);
   dayPlace().draw(now, t);
   if (people.pigsy && talk.t > 0) cast.pigsy.userData.j.head.rotation.x += Math.sin(t * 15) * .08;
