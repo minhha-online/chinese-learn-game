@@ -4,7 +4,7 @@
 // Placeholder words and lines. The real HSK lists (assets/data/chinese/) replace these later.
 // w: the character written by hand for this word (null: too many strokes for a beginner).
 // hv: the Sino-Vietnamese reading. avoid: words too close in meaning or sound to sit beside it.
-export const WORDS = {
+export const WORDS: Record<string, { py: string; vi: string; en: string; hv: string; w: string | null; avoid?: string[] }> = {
   '我':   { py: 'wǒ', vi: 'tôi', en: 'I, me', hv: 'ngã', w: '我' },
   '想':   { py: 'xiǎng', vi: 'muốn (làm gì)', en: 'would like to', hv: 'tưởng', w: null, avoid: ['要'] },
   '喝':   { py: 'hē', vi: 'uống', en: 'to drink', hv: 'hát', w: null },
@@ -34,7 +34,7 @@ export const WORDS = {
   '天':   { py: 'tiān', vi: 'trời', en: 'sky', hv: 'thiên', w: '天', avoid: ['晴'] },
   '很':   { py: 'hěn', vi: 'rất', en: 'very', hv: 'ngận', w: null },
 };
-export const LINES = {
+export const LINES: Record<string, { py: string; vi: string; en: string }> = {
   '我想喝水。': { py: 'Wǒ xiǎng hē shuǐ.', vi: 'Tôi muốn uống nước.', en: 'I would like to drink water.' },
   '请喝水。': { py: 'Qǐng hē shuǐ.', vi: 'Mời uống nước.', en: 'Please drink some water.' },
   '谢谢！': { py: 'Xièxie!', vi: 'Cảm ơn!', en: 'Thank you!' },
