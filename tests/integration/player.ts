@@ -1,0 +1,71 @@
+// A player for the checks: opens the single-file build, walks by the hook and writes with a real pointer.
+import { expect, type Page } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+export interface State {
+  quest: string; solved: boolean; failed: boolean; miss: number; x: number; z: number; strokes: number; kind: string;
+  targets: { id: string; x: number; z: number; right: boolean }[]; clean: number; asked: number; words: number; won: string;
+  pad: { ch: string; mode: string; next: number } | null;
+}
+export const KEY = 'stolen-words';
+const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians;
+
+export class Player {
+  readonly errors: string[] = [];
+  readonly kinds: string[] = [];
+  constructor(readonly page: Page) {
+    page.on('pageerror', e => this.errors.push(e.message));
+    page.on('console', m => { if (m.type() === 'error') this.errors.push(m.text()); });
+  }
+  async open(query: string): Promise<void> {
+    await this.page.goto(`${pathToFileURL(resolve('dist-single/index.html')).href}?manual=1&seed=7&${query}`);
+    await expect.poll(() => this.page.evaluate(() => typeof window.game?.step)).toBe('function');
+  }
+  state(): Promise<State> { return this.page.evaluate(() => window.game!.state as never); }
+  async wait(steps: number): Promise<void> { await this.page.evaluate(n => window.game!.step(n), steps); }
+  async key(code: string, steps = 40): Promise<void> { await this.page.evaluate(([c, n]) => { window.game!.press(c as string); window.game!.step(n as number); }, [code, steps]); }
+  /** Walks to a target by its place in the list and stays until something happens. */
+  async walkTo(i: number): Promise<void> {
+    const from = JSON.stringify(await this.state());
+    await this.page.evaluate(n => { window.game!.press('Digit' + (n + 1)); window.game!.step(2, false); }, i);
+    const before = JSON.parse(from) as State;
+    for (let k = 0; k < 40; k++) {
+      await this.page.evaluate(() => window.game!.step(30, false));
+      const s = await this.state();
+      if (s.quest !== before.quest || s.solved !== before.solved || s.miss !== before.miss || s.targets.length !== before.targets.length) break;
+    }
+    await this.wait(1);
+  }
+  /** Draws one stroke on the sheet with the pointer. */
+  async draw(line: [number, number][]): Promise<void> {
+    const box = (await this.page.locator('#sheet canvas').boundingBox())!, at = ([x, y]: [number, number]): [number, number] => [box.x + x / 1024 * box.width, box.y + (900 - y) / 1024 * box.height];
+    await this.page.mouse.move(...at(line[0])); await this.page.mouse.down();
+    for (const p of line.slice(1)) await this.page.mouse.move(...at(p), { steps: 2 });
+    await this.page.mouse.up(); await this.wait(30);
+  }
+  /** Writes everything the sheet asks for. */
+  async write(): Promise<void> {
+    for (let k = 0; k < 60; k++) {
+      const s = await this.state();
+      if (!s.pad || s.solved) return;
+      if (s.pad.mode === 'fade' && s.strokes === 0) await this.wait(400);
+      await this.draw(strokes(s.pad.ch)[s.pad.next]);
+    }
+  }
+  /** Answers the running step right, whatever it is, and goes on. */
+  async answer(): Promise<void> {
+    let s = await this.state();
+    if (s.kind && this.kinds.at(-1) !== `${s.quest}:${s.kind}`) this.kinds.push(`${s.quest}:${s.kind}`);
+    if (s.pad) { await this.write(); s = await this.state(); expect(s.solved, `${s.quest} written`).toBe(true); }
+    else if (s.targets.length && !s.solved) { await this.walkTo(s.targets.findIndex(t => t.right)); s = await this.state(); }
+    if (s.solved || !s.targets.length) await this.key('Enter');
+  }
+  /** Plays until a step is reached. */
+  async until(quest: string, max = 60): Promise<void> {
+    for (let i = 0; i < max; i++) { if ((await this.state()).quest === quest) return; await this.answer(); }
+    throw new Error(`never reached ${quest}: ${JSON.stringify(await this.state())}`);
+  }
+  save(): Promise<{ words: Record<string, Record<string, unknown>>; at: Record<string, string>; day: number; gates: { asked: number; right: number }[] }> { return this.page.evaluate(k => JSON.parse(localStorage.getItem(k)!), KEY); }
+}

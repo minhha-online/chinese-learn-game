@@ -1,0 +1,200 @@
+// The running story: which step the player is on, and what a right or a wrong answer does.
+// A stage is a list of steps (src/stages/); tests are steps too (src/play/ask.ts).
+import { CONFIG, tune } from '../config';
+import { params } from '../hook';
+import { book, about } from '../content/content';
+import { clamp } from '../game/math';
+import { KINDS, type KindId } from '../game/kinds';
+import { dayOf, helpGone, meet, miss, readSave, right, type Rules } from '../game/progress';
+import type { Both } from '../game/types';
+import { say, sfx } from '../audio';
+import { burst, clearProps, rng } from '../world/scene';
+import type { Who } from '../world/models';
+import type { Pad, PadPlan } from './pad';
+
+/** Both help languages at once. */
+export const V = (vi: string, en: string): Both => ({ vi, en });
+
+/** A place to walk to. no: what a wrong choice says. act: what a right one does. */
+export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void }
+
+/** What the camera frames instead of following. */
+export interface Focus { x: number; y: number; z: number; d: number; side?: number; up?: number; yaw?: number }
+
+export interface Step {
+  who: Who;
+  /** Help text. A function when it depends on what happened. */
+  say?: Both | (() => Both);
+  /** The Chinese this step is about: heard at the start when hear is set, shown when it is solved. */
+  line?: string;
+  hear?: boolean;
+  /** Shown at once in full, as someone is saying it. */
+  talk?: boolean;
+  /** The test this is, and the words it is about. A step with words and no kind teaches and tests nothing. */
+  kind?: KindId;
+  words?: string[];
+  go?: () => Target[];
+  focus?: () => Focus;
+  /** The friends line up beside Wukong, out of the picture. */
+  aside?: boolean;
+  enter?: () => void;
+  pad?: PadPlan;
+  /** Said under the answer. */
+  after?: Both;
+  next?: string | (() => string);
+  /** Waits for Continue, though it has an enter. */
+  read?: boolean;
+  /** One try: a miss shows the answer and goes on (the Morning Gate). */
+  once?: boolean;
+  /** Extra buttons. */
+  buttons?: () => { text: Both; key: string; press: () => void }[];
+  onSolved?: () => void;
+  /** A paper card over the scene, as HTML (our own text only). */
+  card?: () => string;
+  /** Where the bright bits fly from when it is solved. */
+  at?: () => { x: number; z: number };
+}
+
+// ---- Save ---------------------------------------------------------------------------------------------------
+const KEY = 'stolen-words';
+/** Days ahead, for a trial: ?day=1, or #day-1 where a page is given no query. */
+const AHEAD = Number(params.get('day') ?? /^#day-(\d{1,3})$/.exec(location.hash)?.[1]) || 0;
+const stored = (): string | null => { try { return localStorage.getItem(KEY); } catch { return null; } };
+export const save = readSave(stored());
+if (params.get('lang')) save.lang = params.get('lang') === 'en' ? 'en' : 'vi';
+/** Writes the save. In private mode there is nowhere to write: play on. A trial day starts from the real save but writes elsewhere. */
+export function store(): void { try { localStorage.setItem(AHEAD ? `${KEY}-trial` : KEY, JSON.stringify(save)); } catch { /* nowhere to write */ } }
+
+export const RULES: Rules = {
+  reviewDays: CONFIG.review_days,
+  get helpEvery() { return tune.help_fades_every; },
+  get learnKinds() { return tune.learn_kinds; },
+};
+/** Today, or the trial day: 1 is tomorrow, so the Morning Gate can be tried without waiting. */
+export const today = (): number => dayOf(new Date()) + AHEAD;
+
+export const T = (o: string | Both): string => typeof o === 'string' ? o : o[save.lang];
+
+// ---- The state ----------------------------------------------------------------------------------------------
+export interface Quest {
+  id: string; t: number; miss: number; done: boolean; failed: boolean; gone: string[]; msg: Both | null; spoke: boolean;
+  /** Turn the camera to this angle, until the player walks or turns it. */
+  look: number | null; hurt: number; pad: Pad | null; reveal: string | undefined; peek: boolean;
+  /** Something the panel shows about the place the player stands at. */
+  note: { text: Both; word?: string; x: number; z: number; reach: number } | null;
+}
+export interface Runner { x: number; z: number; r: number; walk: number; stuck: number; goal: { x: number; z: number; o?: Target } | null }
+
+export const g = {
+  scene: 'title' as 'title' | 'play' | 'figures',
+  t: 0,
+  /** Won words, clean answers and questions of this visit. */
+  won: [] as string[], clean: 0, asked: 0,
+};
+const fresh = (id: string): Quest => ({ id, t: 0, miss: 0, done: false, failed: false, gone: [], msg: null, spoke: false, look: null, hurt: 0, pad: null, reveal: undefined, peek: false, note: null });
+export let q: Quest = fresh('intro');
+export const me: Runner = { x: 0, z: 13.4, r: Math.PI, walk: 0, stuck: 0, goal: null };
+
+const steps: Record<string, Step> = {};
+/** Adds steps by name. A test made on the way replaces the one before it. */
+export function addSteps(more: Record<string, Step>): void { Object.assign(steps, more); }
+export const step = (): Step => steps[q.id];
+export const hasStep = (id: string): boolean => id in steps;
+
+type Hook = () => void;
+let repaint: Hook = () => {}, openPad: (plan: PadPlan) => Pad = () => { throw new Error('no pad'); };
+const onEnter: ((id: string) => void)[] = [];
+/** The panel and the pad plug themselves in here, so the rules above never import the page. */
+export function plug(o: { paint?: Hook; pad?: typeof openPad; enter?: (id: string) => void }): void {
+  if (o.paint) repaint = o.paint;
+  if (o.pad) openPad = o.pad;
+  if (o.enter) onEnter.push(o.enter);
+}
+export const paint = (): void => repaint();
+
+/** Goes to a step. */
+export function to(id: string): void {
+  q = fresh(id);
+  me.goal = null;
+  clearProps();
+  const s = step();
+  if (s.pad) q.pad = openPad(s.pad);
+  s.enter?.();
+  for (const f of onEnter) f(id);
+  sfx.tap();
+  paint();
+}
+
+const GOOD = [0xf2b32c, 0xfff1cf, 0xd8342b, 0x2fb58c];
+const idOf = (hanzi: string): string => book.get(hanzi).id;
+/** Notes that a word was seen, without testing it. */
+export function seen(hanzi: string): void { meet(save, idOf(hanzi)); store(); }
+
+function win(words: readonly string[]): void { for (const w of words) if (!g.won.includes(w)) g.won.push(w); }
+
+/** The step is answered. reveal: the Chinese to show and say, the step's own line if left out. */
+export function solved(reveal?: string): void {
+  if (q.done) return;
+  const s = step(), words = s.words ?? [], at = s.at?.() ?? me;
+  q.done = true; q.t = 0; q.msg = null; q.reveal = reveal ?? s.line;
+  if (words.length) {
+    g.asked++;
+    if (!q.miss) { g.clean++; for (const w of words) right(save, idOf(w), s.kind ?? null, today(), RULES); }
+    win(words);
+  }
+  s.onSolved?.();
+  store();
+  sfx.good(); burst(at.x, 1.4, at.z, 36, GOOD);
+  if (q.reveal && !(s.hear && !s.once && !reveal)) say(q.reveal);
+  paint();
+}
+
+/** A miss. The first one on a step is the one that counts; the player tries again, or sees the answer when there is one try. */
+export function missed(msg: Both, id?: string): void {
+  if (q.done) return;
+  const s = step();
+  if (!q.miss) { for (const w of s.words ?? []) miss(save, idOf(w), s.kind ?? null, today(), RULES); store(); }
+  q.miss++; q.msg = msg; q.hurt = 1; me.goal = null;
+  if (id) q.gone.push(id);
+  sfx.bad();
+  if (s.once) {
+    q.done = q.failed = true; q.t = 0; q.reveal = s.line; g.asked++;
+    if (q.reveal) say(q.reveal);
+  } else if (s.hear) { q.spoke = false; q.t = -.8; }
+  paint();
+}
+
+/** The player asked for help: the answer still counts, but not as a first try. */
+export function helped(): void { if (!q.miss) q.miss = 1; }
+
+export function choose(o: Target | null): void { if (!o || q.done) return; if (o.no) missed(o.no, o.id); else o.act?.(); }
+
+/** Does the step wait for Continue? */
+export const waits = (): boolean => { const s = step(); return q.done || (!!s.next && !s.go && !s.pad && (!s.enter || !!s.read)); };
+export function goOn(): void { const s = step(), n = typeof s.next === 'function' ? s.next() : s.next; if (waits() && n) to(n); }
+
+/** Can the player walk now? */
+export const busy = (): boolean => !!step().focus || !!q.pad || waits();
+export const dist = (o: { x: number; z: number }): number => Math.hypot(me.x - o.x, me.z - o.z);
+/** The marked places, three at most. */
+export const targets = (): Target[] => g.scene === 'play' && !q.done && step().go ? step().go!().filter(o => !o.id || !q.gone.includes(o.id)).slice(0, 3) : [];
+
+/** How much help to show for a Chinese text: that of its least known word. */
+export function help(zh: string): { mean: boolean; py: boolean } {
+  if (q.peek) return { mean: true, py: true };
+  const words = about(zh)?.words ?? [], gone = words.length ? Math.min(...words.map(w => helpGone(save.words[book.find(w)?.id ?? ''], RULES))) : 0;
+  return { mean: gone < 1, py: gone < 2 };
+}
+/** Shows the hidden help again. */
+export function peek(): void { q.peek = true; paint(); }
+
+/** One step of the story's clock. */
+export function tickQuest(dt: number): void {
+  const s = step();
+  q.t += dt; q.hurt = clamp(q.hurt - dt * 1.4, 0, 1);
+  if (s.hear && s.line && !q.spoke && !q.done && q.t > .45) { q.spoke = true; say(s.line); }
+  if (q.note && dist(q.note) > q.note.reach + 1.6) { q.note = null; paint(); }
+}
+/** The name of a kind of test, for the panel. */
+export const kindName = (id: KindId): Both => KINDS[id].name;
+export { rng };

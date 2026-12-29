@@ -11,4 +11,11 @@ holds no comments. The values themselves are in `data/config.json`.
 - `friend_gap`: metres between friends, side by side
 - `stroke_leniency`: how rough a stroke may be
 - `hint_after`: misses on a stroke before it is shown
-- `guide_fades_at`: writing score at which the outline disappears
+- `ink_stays`: seconds a character stays readable in Disappearing Ink before it fades
+- `write_max_strokes`: a character with more strokes is never asked for from memory
+- `help_fades_every`: right answers in a row on one word before a kind of help goes (translation, then pinyin, then choices)
+- `learn_kinds`: different kinds of test a word must pass, one from memory, to count as learned
+- `easier_after`: misses on one word before it comes back in an easier kind of test
+- `gate_size`: most words the Morning Gate asks
+- `gate_good`: share of right answers the Morning Gate hopes for (`design/land-1-spec.md`: 7 of 10)
+- `review_days`: days until a learned word comes back, one after the other

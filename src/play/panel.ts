@@ -1,0 +1,110 @@
+// The words on the screen: who speaks, what they say, the buttons and the paper card.
+// Painted only when something changed.
+import * as THREE from 'three';
+import { canHear, muted, say, setMuted, startAudio } from '../audio';
+import { about, HZ } from '../content/content';
+import { clamp } from '../game/math';
+import type { Both } from '../game/types';
+import type { Who } from '../world/models';
+import { cam } from '../world/scene';
+import { busy, choose, dist, g, goOn, help, kindName, me, peek, plug, q, save, step, store, T, targets, V, waits, type Target } from './play';
+import { drawOne, inkShows } from './pad';
+
+const $ = (id: string): HTMLElement => document.getElementById(id)!;
+const NAMES: Record<Who, Both> = { wukong: V('Ngộ Không', 'Wukong'), pigsy: V('Bát Giới', 'Pigsy'), tripitaka: V('Đường Tăng', 'Tripitaka'), sandy: V('Sa Tăng', 'Sandy'), villager: V('Ông lão', 'Old villager') };
+export const nameOf = (w: Who): string => T(NAMES[w]);
+
+/** One character drawn from its strokes, so it looks the same on every device. */
+export const svg = (ch: string): string => `<svg class="hz" viewBox="0 -900 1024 1024" role="img" aria-label="${ch}"><g transform="scale(1,-1)">${HZ[ch].s.map(d => `<path d="${d}"/>`).join('')}</g></svg>`;
+const safe = (c: string): string => c === '<' ? '&lt;' : c === '&' ? '&amp;' : c;
+/** A text with its Chinese characters drawn. */
+export const rich = (s: string | Both): string => [...T(s)].map(ch => HZ[ch] ? svg(ch) : ch === '。' ? '<span lang="zh">.</span>' : ch === '！' ? '!' : ch === '，' ? ', ' : ch === '？' ? '?' : safe(ch)).join('');
+
+/** A Chinese text with as much help as the player still needs. */
+function shown(zh: string): { html: string; hidden: boolean } {
+  const a = about(zh), h = help(zh);
+  if (!a) return { html: `<div class="line">${rich(zh)}</div>`, hidden: false };
+  return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line">${rich(zh)}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
+}
+const safe2 = (s: string): string => [...s].map(safe).join('');
+
+let near: Target | null = null;
+/** What each key does now. */
+export let keyed: Record<string, () => void> = {};
+const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', N: 'KeyN', G: 'KeyG' };
+
+export function toggleLang(): void { save.lang = save.lang === 'vi' ? 'en' : 'vi'; store(); refresh(); paintPanel(); }
+export function toggleSound(): void { startAudio(); setMuted(!muted); paintPanel(); }
+let refresh = (): void => {};
+/** Called when the help language changes, for text painted in the world. */
+export function onLang(f: () => void): void { refresh = f; }
+
+let title = V('Quảng trường làng', 'The Village Square'), start = V('Bắt đầu', 'Start');
+/** The name of the place, and what the start button says. */
+export function setTitles(o: { place?: Both; start?: Both }): void { title = o.place ?? title; start = o.start ?? start; }
+
+export function paintPanel(): void {
+  const inPlay = g.scene === 'play';
+  document.documentElement.lang = save.lang;
+  document.body.classList.toggle('writing', inPlay && !!q.pad);
+  $('title').hidden = inPlay; $('panel').hidden = $('place').hidden = !inPlay;
+  $('place').innerHTML = rich(title);
+  $('bLang').textContent = save.lang === 'vi' ? 'VI | en' : 'vi | EN';
+  $('bMute').textContent = T(muted ? V('Bật tiếng', 'Sound on') : V('Tắt tiếng', 'Mute'));
+  if (!inPlay) {
+    $('title').querySelector('h1')!.innerHTML = `${svg('西')}${svg('游')}<br>${T(V('Những chữ bị đánh cắp', 'The Stolen Words'))}`;
+    $('bStart').textContent = T(start); $('bStart').hidden = false;
+    $('how').textContent = T(V('Chạm nơi muốn đến, hoặc dùng WASD / phím mũi tên  ·  Kéo để xoay góc nhìn', 'Tap where to go, or use WASD / arrow keys  ·  Drag to turn the view'));
+    return;
+  }
+  const s = step(), el = $('say'), big = q.done ? q.reveal : s.talk ? s.line : q.note?.word, cont = waits();
+  $('who').textContent = nameOf(s.who) + (s.kind ? `  ·  ${T(kindName(s.kind))}` : '');
+  const parts = big ? shown(big) : null, text = typeof s.say === 'function' ? s.say() : s.say;
+  el.className = parts ? 'big' : '';
+  if (parts) el.innerHTML = (q.failed ? `<div class="tag">${T(V('Đáp án', 'The answer'))}</div>` : '') + parts.html + (q.done && !q.failed && s.after ? `<div class="after">${rich(s.after)}</div>` : '') + (!q.done && q.note ? `<div class="after">${rich(q.note.text)}</div>` : '');
+  else el.innerHTML = rich(q.note?.text ?? text ?? '') + (s.hear && s.line && !canHear(s.line) ? `<div class="py">${about(s.line)?.py ?? ''}</div>` : '') + (q.pad ? ` <span class="py">${q.pad.cur}/${q.pad.todo.length}</span>` : '');
+  $('msg').innerHTML = q.msg ? rich(q.msg) : '';
+
+  const list: { text: Both; key: string; press: () => void; hot?: boolean }[] = [];
+  if (cont && s.next) list.push({ text: V('Tiếp tục', 'Continue'), key: 'Enter', press: goOn, hot: true });
+  if (near && !cont) { const o = near; list.push({ text: o.button ?? V('Chọn cái này', 'Choose this'), key: 'Enter', press: () => choose(o), hot: true }); }
+  const hear = q.done ? q.reveal : s.hear || s.talk ? s.line : q.note?.word;
+  if (hear) list.push({ text: V('Nghe lại', 'Hear again'), key: 'Space', press: () => say(hear) }, { text: V('Nghe chậm', 'Slowly'), key: 'F', press: () => say(hear, true) });
+  if (parts?.hidden) list.push({ text: V('Xem nghĩa', 'Show help'), key: 'V', press: peek });
+  if (q.pad && !q.done && !s.once && !inkShows(q.pad)) list.push({ text: V('Vẽ giúp một nét', 'Draw one for me'), key: 'H', press: drawOne });
+  list.push(...s.buttons?.() ?? []);
+  const box = $('btns'); box.innerHTML = ''; keyed = {};
+  for (const o of list) {
+    const b = document.createElement('button'), m = document.createElement('small');
+    b.textContent = T(o.text); if (o.hot) b.className = 'hot'; m.textContent = o.key; b.append(m); b.onclick = o.press; box.append(b);
+    keyed[CODES[o.key] ?? o.key] = o.press;
+  }
+  const sheet = $('sheet');
+  if (s.card) { sheet.className = 'cards'; sheet.hidden = false; sheet.innerHTML = s.card(); }
+  else if (!q.pad) sheet.hidden = true;
+}
+
+/** Notices what the player stands at, and paints when it changed. */
+export function lookAround(): void {
+  const now = g.scene !== 'play' || busy() ? null : targets().filter(o => dist(o) < o.reach + .5).sort((a, b) => dist(a) - dist(b))[0] ?? null;
+  const name = (o: Target | null): string => o ? `${o.id ?? ''}@${o.x},${o.z}` : '';
+  const changed = name(now) !== name(near); near = now;
+  if (changed) paintPanel();
+}
+
+const arrows = [...document.querySelectorAll<HTMLElement>('.arrow')];
+arrows.forEach((b, i) => { b.setAttribute('aria-label', 'Go'); b.onclick = () => { const o = targets()[i]; if (o && !busy()) me.goal = { x: o.x, z: o.z, o }; b.blur(); }; });
+/** An arrow at the edge of the screen for every marked place that is out of sight. It never says which one is right. */
+export function pointers(w: number, h: number): void {
+  const ts = g.scene !== 'play' || busy() ? [] : targets(), low = h - $('panel').offsetHeight - 52, v = new THREE.Vector3(), used: number[][] = [];
+  arrows.forEach((b, i) => {
+    const o = ts[i]; if (!o) { b.hidden = true; return; }
+    v.set(o.x, 1, o.z).applyMatrix4(cam.matrixWorldInverse); const front = v.z < -1, vx = v.x, vz = v.z; v.applyMatrix4(cam.projectionMatrix);
+    const x = (v.x + 1) / 2 * w, y = (1 - v.y) / 2 * h; b.hidden = front && x > 12 && x < w - 12 && y > 30 && y < low + 30; if (b.hidden) return;
+    const left = vx < 0, ex = left ? 38 : w - 38; let ey = 100 + (low - 100) * clamp(Math.abs(Math.atan2(vx, -vz)) / Math.PI * 1.1, 0, 1);
+    while (used.some(u => u[0] === ex && Math.abs(u[1] - ey) < 58)) ey -= 60;
+    used.push([ex, ey]); b.style.left = ex + 'px'; b.style.top = ey + 'px'; b.className = left ? 'arrow left' : 'arrow';
+  });
+}
+$('bLang').onclick = toggleLang; $('bMute').onclick = toggleSound;
+plug({ paint: paintPanel });

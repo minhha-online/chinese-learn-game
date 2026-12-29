@@ -1,0 +1,113 @@
+// What the player knows, saved by word id. A new or longer word list never moves anyone's progress.
+import { KINDS, type KindId } from './kinds';
+
+export type Lang = 'vi' | 'en';
+
+/** One word's progress. */
+export interface WordRecord {
+  met: boolean;
+  /** Right answers by ear, by eye, and by writing it. */
+  heard: number;
+  read: number;
+  used: number;
+  /** Times it was right on a later day than the last one. */
+  remembered: number;
+  /** The kinds of test passed at the first try. */
+  kinds: KindId[];
+  /** Right answers in a row. */
+  streak: number;
+  /** Misses since the last right answer, and the kind missed last. */
+  misses: number;
+  missed_in: KindId | null;
+  /** Missed, and now hiding somewhere until it is caught. */
+  escaped: boolean;
+  /** The day it was last tested; the day it should come back; how many comebacks it has had. */
+  last: number;
+  due: number | null;
+  step: number;
+}
+
+export interface GateResult { day: number; asked: number; right: number }
+
+export interface Save {
+  v: 1;
+  lang: Lang;
+  words: Record<string, WordRecord>;
+  /** Where each stage was left, by stage name. */
+  at: Record<string, string>;
+  /** The last day played. */
+  day: number | null;
+  gates: GateResult[];
+}
+
+/** The numbers these rules use, from data/config.json. */
+export interface Rules { reviewDays: readonly number[]; helpEvery: number; learnKinds: number }
+
+export const newSave = (): Save => ({ v: 1, lang: 'vi', words: {}, at: {}, day: null, gates: [] });
+const newRecord = (): WordRecord => ({ met: false, heard: 0, read: 0, used: 0, remembered: 0, kinds: [], streak: 0, misses: 0, missed_in: null, escaped: false, last: -1, due: null, step: 0 });
+
+const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
+const count = (v: unknown): number => typeof v === 'number' && Number.isFinite(v) && v >= 0 ? Math.floor(v) : 0;
+
+/** Reads a stored save. Anything broken is dropped alone, so one bad entry never loses the rest. */
+export function readSave(text: string | null): Save {
+  const save = newSave();
+  let raw: unknown;
+  try { raw = JSON.parse(text ?? ''); } catch { return save; }
+  if (!isObject(raw)) return save;
+  if (raw.lang === 'en') save.lang = 'en';
+  if (typeof raw.day === 'number' && Number.isFinite(raw.day)) save.day = raw.day;
+  if (isObject(raw.at)) for (const [k, v] of Object.entries(raw.at)) if (typeof v === 'string') save.at[k] = v;
+  if (Array.isArray(raw.gates)) for (const g of raw.gates) if (isObject(g)) save.gates.push({ day: count(g.day), asked: count(g.asked), right: count(g.right) });
+  if (isObject(raw.words)) for (const [id, w] of Object.entries(raw.words)) {
+    if (!isObject(w) || !/^hsk\d_\d{4}$/.test(id)) continue;
+    save.words[id] = {
+      met: true, heard: count(w.heard), read: count(w.read), used: count(w.used), remembered: count(w.remembered),
+      kinds: Array.isArray(w.kinds) ? [...new Set(w.kinds.filter((x): x is KindId => typeof x === 'string' && x in KINDS))] : [],
+      streak: count(w.streak), misses: count(w.misses), missed_in: typeof w.missed_in === 'string' && w.missed_in in KINDS ? w.missed_in as KindId : null,
+      escaped: w.escaped === true, last: typeof w.last === 'number' ? w.last : -1, due: typeof w.due === 'number' ? w.due : null, step: count(w.step),
+    };
+  }
+  return save;
+}
+
+/** A calendar day as a whole number, in the player's own time zone. */
+export const dayOf = (d: Date): number => Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
+
+/** The word's record, made when the player first meets it. */
+export function meet(save: Save, id: string): WordRecord {
+  const r = save.words[id] ??= newRecord();
+  r.met = true;
+  return r;
+}
+
+/** Learned: passed in enough different kinds of test, at least one of them from memory. */
+export const learned = (r: WordRecord | undefined, rules: Rules): boolean => !!r && r.kinds.length >= rules.learnKinds && r.kinds.some(id => KINDS[id].memory);
+
+/** Right at the first try. kind is null for a teaching scene, which is no test: it counts as heard, not as passed. */
+export function right(save: Save, id: string, kind: KindId | null, day: number, rules: Rules): void {
+  const r = meet(save, id), before = learned(r, rules), later = r.last >= 0 && day > r.last;
+  const skill = kind ? KINDS[kind].skill : 'listen';
+  r[skill === 'listen' ? 'heard' : skill === 'read' ? 'read' : 'used']++;
+  if (kind && !r.kinds.includes(kind)) r.kinds.push(kind);
+  if (later) r.remembered++;
+  r.streak++; r.misses = 0; r.missed_in = null; r.escaped = false; r.last = day;
+  if (!learned(r, rules)) return;
+  const last = rules.reviewDays.length - 1;
+  if (!before || r.due === null) { r.step = 0; r.due = day + rules.reviewDays[0]; }
+  else if (day >= r.due) { r.step = Math.min(r.step + 1, last); r.due = day + rules.reviewDays[r.step]; }
+}
+
+/** Missed: the word escapes, and its comebacks start again from tomorrow. */
+export function miss(save: Save, id: string, kind: KindId | null, day: number, rules: Rules): void {
+  const r = meet(save, id);
+  r.misses++; r.streak = 0; r.last = day;
+  if (kind) { r.missed_in = kind; r.escaped = true; }
+  if (r.due !== null) { r.step = 0; r.due = day + rules.reviewDays[0]; }
+}
+
+/** Has the word been in a test or a teaching scene, and not only seen in passing? */
+export const taught = (r: WordRecord): boolean => r.last >= 0;
+
+/** How much help has gone for a word: 0 none, 1 no translation, 2 no pinyin either, 3 no choices either. */
+export const helpGone = (r: WordRecord | undefined, rules: Rules): number => Math.min(3, Math.floor((r?.streak ?? 0) / rules.helpEvery));

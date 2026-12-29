@@ -1,0 +1,13 @@
+{
+  "lands": [1],
+  "extra_characters": "西游",
+  "doors": [
+    { "number": "一", "vi": "72 phép biến hóa", "en": "72 Transformations", "open": false },
+    { "number": "二", "vi": "Đường mây", "en": "Cloud Road", "open": false },
+    { "number": "三", "vi": "Nhà Bát Giới", "en": "Pigsy's House", "open": false },
+    { "number": "四", "vi": "Chợ đêm", "en": "Night Market", "open": false },
+    { "number": "五", "vi": "Xưởng sấm sét", "en": "Lightning Workshop", "open": false },
+    { "number": "六", "vi": "Ngày bị kẹt", "en": "The Stuck Day", "open": false },
+    { "number": "七", "vi": "Ai ăn quả trứng?", "en": "Who Ate the Egg?", "open": false }
+  ]
+}

@@ -1,0 +1,97 @@
+// Tests made from any word: the Morning Gate and the escaped words use them. Each is something standing in
+// the world: boards on posts, a thing on the ground, a sheet to write on. Never a question page.
+import { tune } from '../config';
+import { recorded } from '../audio';
+import { book, HZ } from '../content/content';
+import type { KindId } from '../game/kinds';
+import type { Question } from '../game/gate';
+import { hanziOf, type Word } from '../game/words';
+import { putBoard, putProp, type Prop } from '../world/scene';
+import { V, me, save, solved, T, type Step, type Target } from './play';
+
+/** Words with a thing to look at. */
+const PROP: Record<string, Prop> = { 水: 'water', 茶: 'tea', 包子: 'buns' };
+/** Where a test stands: its middle, and where the player stands. */
+export interface Spot { x: number; z: number; px: number; pz: number }
+
+/** Boards of a test hang above the heads of the four in front of them. */
+const LIFT = .95;
+
+const word = (id: string): Word => book.byId.get(id)!;
+const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && HZ[c].s.length <= tune.write_max_strokes);
+
+/** The kinds of test this word can be asked in, of those built so far. */
+export function kindsFor(id: string, poolSize: number): KindId[] {
+  const w = word(id), out: KindId[] = [];
+  if (poolSize >= 3) out.push('T5');
+  if (recorded(w.hanzi)) out.push('T9');
+  if (writable(w)) {
+    if (hanziOf(w.hanzi).length === 1) out.push('T8');
+    if (w.example.hanzi.includes(w.hanzi)) out.push('T12');
+    if (PROP[w.hanzi]) out.push('T13');
+  }
+  return out;
+}
+
+const parts = (s: string): string[] => s.toLowerCase().split(/[;,]/).map(p => p.replace(/\(.*?\)/g, '').trim()).filter(Boolean);
+/** Too close in sound or meaning to stand side by side. */
+export function alike(a: string, b: string): boolean {
+  const x = word(a), y = word(b), share = (k: 'vi' | 'en'): boolean => parts(x.meaning[k]).some(p => parts(y.meaning[k]).includes(p));
+  return x.hanzi === y.hanzi || x.pinyin === y.pinyin || share('vi') || share('en');
+}
+
+/** A step that asks one question at a spot. */
+export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'once' | 'buttons' | 'onSolved'>): Step {
+  const w = word(qn.id), shown = word(qn.shown), len = Math.hypot(at.x - at.px, at.z - at.pz), ux = (at.x - at.px) / len, uz = (at.z - at.pz) / len;
+  /** A point of the row the boards stand in: side steps to the player's right. */
+  const row = (side: number, near = 0): { x: number; z: number } => ({ x: at.x - uz * side - ux * near, z: at.z + ux * side - uz * near });
+  const stand = (i: number, side: number, text: Parameters<typeof putBoard>[1]): void => { const p = row(side); putBoard(i, text, p.x, p.z, at.px, at.pz, LIFT); };
+  const go = (side: number, o: Partial<Target>): Target => ({ ...row(side, .9), reach: 1.1, y: 4.3, ...o });
+  const all = { ...base, kind: qn.kind, words: [w.hanzi], line: w.hanzi, at: () => at };
+  const prop = qn.kind === 'T13';
+  /** Wukong steps to the right, so the question is in plain sight. */
+  const stepAside = (): void => { const p = row(2.9, .6); Object.assign(me, { x: p.x, z: p.z, r: Math.atan2(at.x - p.x, at.z - p.z) }); };
+  const focus = (): ReturnType<NonNullable<Step['focus']>> => ({ x: at.x, y: prop ? 1 : 1.75 + LIFT, z: at.z, d: prop ? 5.6 : 6.4, side: .2, yaw: Math.atan2(-ux, -uz) });
+
+  if (qn.kind === 'T5') {
+    const [a, b] = qn.others.map(word), side = [-2.7, 0, 2.7], turn = Number(qn.id.slice(-1)) % 3; // the liar's place differs by word
+    const boards = [{ hz: w, mean: a, lies: true }, { hz: a, mean: a, lies: false }, { hz: b, mean: b, lies: false }].map((o, i) => ({ ...o, side: side[(i + turn) % 3], i }));
+    // The liar borrows a true board's meaning, so two boards say the same and only reading tells which one lies.
+    return {
+      ...all,
+      say: V('Một tấm biển nói dối. Chữ và nghĩa của nó không khớp. Đi tới tấm đó!', 'One board lies: its word and its meaning do not match. Walk to it!'),
+      enter: () => boards.forEach(o => stand(o.i, o.side, { hz: o.hz.hanzi, caption: T(o.mean.meaning) })),
+      go: () => boards.map(o => go(o.side, { id: `b${o.i}`, ...(o.lies ? { act: () => solved() } : { no: V(`Tấm này nói thật: ${o.hz.hanzi} là “${o.hz.meaning.vi}”.`, `This one is honest: ${o.hz.hanzi} means “${o.hz.meaning.en}”.`) }) })).sort((p, r) => p.x - r.x),
+    };
+  }
+  if (qn.kind === 'T9') {
+    const honest = shown.id === w.id, no = V(`Không phải! Bạn vừa nghe ${w.hanzi}, là “${w.meaning.vi}”.`, `No! You heard ${w.hanzi}, which means “${w.meaning.en}”.`);
+    return {
+      ...all, hear: true,
+      say: V('Nghe một từ, rồi nhìn tấm biển ở giữa. Khớp nhau thì tới 对 (đúng), không khớp thì tới 不对 (sai).', 'Hear a word, then look at the middle board. If they match, walk to 对 (right). If not, walk to 不对 (wrong).'),
+      enter: () => { stand(0, 0, { caption: T(shown.meaning) }); stand(1, -2.8, { hz: '对' }); stand(2, 2.8, { hz: '不对' }); },
+      go: () => [go(-2.8, { id: 'yes', ...(honest ? { act: () => solved() } : { no }) }), go(2.8, { id: 'no', ...(honest ? { no } : { act: () => solved() }) })],
+    };
+  }
+  if (qn.kind === 'T12') {
+    const hole = w.example.hanzi.replace(w.hanzi, '□'.repeat(hanziOf(w.hanzi).length)).replace(/[。！？]$/, '');
+    return {
+      ...all, focus, aside: true, line: w.example.hanzi, pad: { text: w.hanzi, rounds: ['blank'] },
+      say: V(`Câu này bị cắn mất một chỗ: ${hole}. Viết lại chữ còn thiếu.`, `A bite is missing from this sentence: ${hole}. Write what is gone.`),
+      enter: () => { stepAside(); stand(0, 0, { hz: hole, caption: T(w.example.meaning) }); },
+    };
+  }
+  if (qn.kind === 'T13') return {
+    ...all, focus, aside: true, pad: { text: w.hanzi, rounds: ['blank'] },
+    say: V('Không ai nói gì. Thứ này tên là gì? Viết ra!', 'Nobody says a word. What is this called? Write it!'),
+    enter: () => { stepAside(); putProp(PROP[w.hanzi], at.x, at.z); },
+  };
+  return {
+    ...all, focus, aside: true, pad: { text: w.hanzi, rounds: ['fade'] },
+    say: V('Nhìn nhanh! Mực sắp biến mất. Rồi viết lại từ trí nhớ.', 'Look quickly! The ink is about to disappear. Then write it from memory.'),
+    enter: () => { stepAside(); stand(0, 0, { caption: T(w.meaning) }); },
+  };
+}
+
+/** Every word that was in a test or a teaching scene and has a loaded entry. */
+export const pool = (): string[] => Object.keys(save.words).filter(id => save.words[id].last >= 0 && book.byId.has(id));

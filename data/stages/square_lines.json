@@ -1,0 +1,10 @@
+{
+  "want_water": { "zh": "我想喝水。", "py": "Wǒ xiǎng hē shuǐ.", "vi": "Tôi muốn uống nước.", "en": "I would like to drink water.", "words": ["我", "想", "喝", "水"] },
+  "please_water": { "zh": "请喝水。", "py": "Qǐng hē shuǐ.", "vi": "Mời uống nước.", "en": "Please drink some water.", "words": ["请", "喝", "水"] },
+  "please_tea": { "zh": "请喝茶。", "py": "Qǐng hē chá.", "vi": "Mời uống trà.", "en": "Please drink some tea.", "words": ["请", "喝", "茶"] },
+  "this_water": { "zh": "这是水。", "py": "Zhè shì shuǐ.", "vi": "Đây là nước.", "en": "This is water.", "words": ["这", "是", "水"] },
+  "this_tea": { "zh": "这是茶。", "py": "Zhè shì chá.", "vi": "Đây là trà.", "en": "This is tea.", "words": ["这", "是", "茶"] },
+  "this_buns": { "zh": "这是包子。", "py": "Zhè shì bāozi.", "vi": "Đây là bánh bao.", "en": "These are steamed buns.", "words": ["这", "是", "包子"] },
+  "thanks": { "zh": "谢谢！", "py": "Xièxie!", "vi": "Cảm ơn!", "en": "Thank you!", "words": ["谢谢"] },
+  "wrong": { "zh": "不对。", "py": "Bú duì.", "vi": "Không đúng.", "en": "That is not right.", "words": ["不", "对"] }
+}

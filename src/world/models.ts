@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { HZ } from '../hanzi-data';
+import { HZ } from '../content/content';
 import type { Loose } from '../game/types';
 // Every figure, building and prop, modelled in code. Units are metres; figures face +z.
 const C = { ink: 0x2a0c18, gold: 0xf2b32c, jade: 0x1f9d7a, verm: 0xd8342b, skin: 0xf6c49a, wood: 0x8a4a1c, dark: 0x4a2412, cream: 0xfff1cf, stone: 0xa39db8, blue: 0x2c6fa8, water: 0x46b5e8 };
@@ -115,8 +115,8 @@ function hanziGeo(ch: string, depth = 150): THREE.BufferGeometry {
   return geo('hz' + ch, () => { const shapes = HZ[ch].s.map((d: string) => { const sh = new THREE.Shape(), n: Loose = d.match(/[MLQCZ]|-?[\d.]+/g); let i = 0, c = ''; while (i < n.length) { if (/[A-Z]/.test(n[i])) c = n[i++]; if (c === 'Z') continue; const v = (k: number): [number, number, number, number, number, number] => n.slice(i, i += k).map(Number) as Loose; if (c === 'M') { sh.moveTo(...(v(2) as unknown as [number, number])); c = 'L'; } else if (c === 'L') sh.lineTo(...(v(2) as unknown as [number, number])); else if (c === 'Q') sh.quadraticCurveTo(...(v(4) as unknown as [number, number, number, number])); else if (c === 'C') sh.bezierCurveTo(...v(6)); } return sh; });
     const g = new THREE.ExtrudeGeometry(shapes, { depth, bevelEnabled: true, bevelSize: 8, bevelThickness: 10, bevelSegments: 1, curveSegments: 5 }); g.translate(-512, -388, -depth / 2); g.scale(1 / 1024, 1 / 1024, 1 / 1024); return g; });
 }
-function paintHanzi(c: CanvasRenderingContext2D, ch: string, x: number, y: number, size: number, col: string) { c.save(); c.translate(x - size / 2, y - size / 2); c.scale(size / 1024, -size / 1024); c.translate(0, -900); c.fillStyle = col; for (const d of HZ[ch].s) c.fill(new Path2D(d)); c.restore(); }
-function sign(ch: string, turn: number) { const g = new THREE.Group(); M(g, tube(.08, .1, 2.2, 10), C.wood, 0, 1.1, 0); const t = canvasTex(256, 192, (c, w, h) => { c.fillStyle = '#e9bd62'; c.fillRect(0, 0, w, h); c.strokeStyle = '#8a4a1c'; c.lineWidth = 8; c.strokeRect(9, 9, w - 18, h - 18); paintHanzi(c, ch, w / 2, h / 2, 158, '#5a1020'); }); const b = M(g, box(1.7, 1.25, .12), C.dark, 0, 1.95, .08); M(b, geo('face', () => new THREE.PlaneGeometry(1.6, 1.15)), mat(0xffffff, { k: 'sign' + ch, map: t }), 0, 0, .066); M(g, cone(.3, .5, 4), C.verm, turn * 1.1, 1.95, .08, 0, 0, -turn * Math.PI / 2, [1, 1, .4]); return g; }
+function paintHanzi(c: CanvasRenderingContext2D, ch: string, x: number, y: number, size: number, col: string, missing: readonly number[] = []) { c.save(); c.translate(x - size / 2, y - size / 2); c.scale(size / 1024, -size / 1024); c.translate(0, -900); c.fillStyle = col; HZ[ch].s.forEach((d, i) => { if (!missing.includes(i)) c.fill(new Path2D(d)); }); c.restore(); }
+function sign(ch: string, turn: number) { const g = new THREE.Group(); M(g, tube(.08, .1, 2.2, 10), C.wood, 0, 1.1, 0); const t = canvasTex(256, 192, (c, w, h) => { c.fillStyle = '#e9bd62'; c.fillRect(0, 0, w, h); c.strokeStyle = '#8a4a1c'; c.lineWidth = 8; c.strokeRect(9, 9, w - 18, h - 18); if (ch) paintHanzi(c, ch, w / 2, h / 2, 158, '#5a1020'); else { c.fillStyle = '#4a2412'; for (const [x, y, r] of [[70, 80, 40], [120, 105, 52], [180, 85, 44], [140, 60, 30]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); } } }); const b = M(g, box(1.7, 1.25, .12), C.dark, 0, 1.95, .08); M(b, geo('face', () => new THREE.PlaneGeometry(1.6, 1.15)), mat(0xffffff, { k: 'sign' + ch, map: t }), 0, 0, .066); M(g, cone(.3, .5, 4), C.verm, turn * 1.1, 1.95, .08, 0, 0, -turn * Math.PI / 2, [1, 1, .4]); return g; }
 
 // ---- Village -------------------------------------------------------------------------------------------
 const roofGeo = (w: number, d: number, h: number) => geo('roof' + [w, d, h], () => { const s = new THREE.Shape(); s.moveTo(-w / 2, .16); s.quadraticCurveTo(-w * .3, 0, -w * .2, h * .32); s.quadraticCurveTo(-w * .07, h * .75, 0, h); s.quadraticCurveTo(w * .07, h * .75, w * .2, h * .32); s.quadraticCurveTo(w * .3, 0, w / 2, .16); s.lineTo(w / 2, .02); s.quadraticCurveTo(w * .28, -.2, 0, -.2); s.quadraticCurveTo(-w * .28, -.2, -w / 2, .02); const g = new THREE.ExtrudeGeometry(s, { depth: d, bevelEnabled: false, curveSegments: 8 }); g.translate(0, 0, -d / 2); return g; });
@@ -158,4 +158,65 @@ function scenery(world: THREE.Object3D, rnd: () => number): number[][] {
   return solids;
 }
 function skyDome() { return new THREE.Mesh(new THREE.SphereGeometry(110, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, vertexShader: 'varying vec3 p; void main(){ p = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }', fragmentShader: 'varying vec3 p; void main(){ float h = p.y; vec3 c = mix(vec3(1.0,.80,.50), vec3(.96,.52,.40), smoothstep(0.0,.28,h)); c = mix(c, vec3(.62,.30,.50), smoothstep(.25,.8,h)); vec3 s = normalize(vec3(-.45,.24,-.85)); float d = dot(p, s); c += vec3(1.0,.75,.35) * (smoothstep(.9965,.998,d) * .8 + pow(max(d,0.0), 24.0) * .35); gl_FragColor = vec4(c, 1.0); }' })); }
-export { C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome };
+
+// ---- Boards, doors and what stands in the village square ------------------------------------------------
+/** What a board shows. missing: strokes of a one-character text that are bitten off. */
+export interface BoardText { hz?: string; caption?: string; missing?: number[] }
+const FONT = '"Be Vietnam Pro","Segoe UI","Helvetica Neue",Roboto,"Noto Sans","DejaVu Sans",sans-serif';
+function drawBoard(c: CanvasRenderingContext2D, w: number, h: number, b: BoardText): void {
+  c.fillStyle = '#e9bd62'; c.fillRect(0, 0, w, h); c.strokeStyle = '#8a4a1c'; c.lineWidth = 12; c.strokeRect(12, 12, w - 24, h - 24);
+  const hz = [...(b.hz ?? '')], tall = b.caption ? .6 : 1;
+  if (hz.length) {
+    const size = Math.min(h * (b.caption ? .56 : .82), (w - 60) / hz.length), y = h * (b.caption ? .34 : .5);
+    hz.forEach((ch, i) => {
+      const x = w / 2 + (i - (hz.length - 1) / 2) * size;
+      if (HZ[ch]) paintHanzi(c, ch, x, y, size, '#5a1020', b.missing); else { c.fillStyle = '#5a1020'; c.font = `700 ${size * .8}px sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(ch, x, y); }
+    });
+  }
+  if (b.caption) {
+    let px = hz.length ? 72 : 84, lines: string[] = [];
+    for (; px > 26; px -= 4) { // the largest size that fits in the space
+      c.font = `700 ${px}px ${FONT}`; lines = [];
+      for (const word of b.caption.split(' ')) { const last = lines[lines.length - 1], next = last === undefined ? word : last + ' ' + word; if (last === undefined || c.measureText(next).width > w - 60) lines.push(word); else lines[lines.length - 1] = next; }
+      if (lines.length * px * 1.15 < h * (hz.length ? .34 : .8) && lines.every(l => c.measureText(l).width <= w - 50)) break;
+    }
+    c.fillStyle = '#2a0a14'; c.textAlign = 'center'; c.textBaseline = 'middle'; const mid = hz.length ? h * (tall + .19) : h / 2;
+    lines.forEach((l, i) => c.fillText(l, w / 2, mid + (i - (lines.length - 1) / 2) * px * 1.15));
+  }
+}
+/** A wooden board on a post. show() repaints it. */
+function board(first: BoardText, post: number = C.verm): THREE.Group & { show: (b: BoardText) => void } {
+  const g = new THREE.Group() as THREE.Group & { show: (b: BoardText) => void }, a = document.createElement('canvas'); a.width = 512; a.height = 400;
+  for (const s of [-1, 1]) M(g, tube(.06, .08, 3.5, 10), post, s * .98, .75, -.06);
+  M(g, box(2.3, 1.7, .12), C.dark, 0, 1.75, 0); M(g, roofGeo(.6, 2.6, .3), 0x2b6f68, 0, 2.66, 0, 0, Math.PI / 2);
+  const t = new THREE.CanvasTexture(a); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  M(g, geo('board', () => new THREE.PlaneGeometry(2.1, 1.55)), new THREE.MeshToonMaterial({ map: t, gradientMap: ramp }), 0, 1.75, .07).castShadow = false;
+  g.show = b => { drawBoard(a.getContext('2d')!, a.width, a.height, b); t.needsUpdate = true; };
+  g.show(first); return g;
+}
+/** A closed moon door with its number above. */
+function door(number: string, tone: number): THREE.Group {
+  const g = new THREE.Group(); M(g, ring(1.15, .2, 36), C.stone, 0, 1.35, 0); M(g, box(3, .22, .8), C.stone, 0, .11, 0);
+  M(g, geo('leaf', () => new THREE.CircleGeometry(1.12, 36)), new THREE.MeshToonMaterial({ color: tone, gradientMap: ramp, side: THREE.DoubleSide }), 0, 1.35, 0); M(g, box(.05, 2.2, .08), C.dark, 0, 1.35, .02);
+  for (const s of [-1, 1]) { M(g, ring(.12, .025, 16), C.gold, s * .2, 1.3, .06); for (const y of [.75, 1.95]) M(g, ball(.05, 8), C.gold, s * .5, y, .03); }
+  M(g, box(.95, .95, .14), C.verm, 0, 3.05, 0); M(g, box(1.1, .1, .3), C.gold, 0, 3.56, 0); M(g, hanziGeo(number), C.gold, 0, 3.05, .1, 0, 0, 0, .8); return g;
+}
+/** The Word-Eater's door: a mouth. */
+function mouth(): THREE.Group {
+  const g = new THREE.Group(), dark = 0x3a2a5a; M(g, ring(1.9, .5, 30), dark, 0, 1.9, 0); M(g, geo('gulp', () => new THREE.CircleGeometry(1.8, 30)), new THREE.MeshBasicMaterial({ color: 0x120818, side: THREE.DoubleSide }), 0, 1.9, 0);
+  for (let i = 0; i < 9; i++) { const a = (i - 4) * .3; for (const s of [1, -1]) M(g, cone(.17, .5, 6), C.cream, Math.sin(a) * 1.45, 1.9 + s * Math.cos(a) * 1.45, .15, 0, 0, s > 0 ? Math.PI - a : a); }
+  for (const s of [-1, 1]) { M(g, ball(.34, 16), mat(0xffcf3a, { glow: .7 }), s * .95, 4.05, .2); M(g, ball(.14, 10), C.ink, s * .95, 4.05, .5, 0, 0, 0, [.6, 1.6, .6]); } return g;
+}
+/** A steamer of buns on a stand. */
+function bunStall(): THREE.Group {
+  const g = new THREE.Group(); M(g, box(1.7, .1, 1.1), C.wood, 0, .8, 0); for (const x of [-.7, .7]) for (const z of [-.4, .4]) M(g, tube(.06, .06, .8, 8), C.dark, x, .4, z);
+  M(g, tube(.58, .58, .2, 22), 0xc9a34e, 0, .95, 0); M(g, ring(.58, .035, 24), C.dark, 0, 1.05, 0, Math.PI / 2); M(g, tube(.52, .52, .02, 22), C.cream, 0, 1.04, 0);
+  for (const [x, z] of [[0, 0], [.32, .1], [-.31, .12], [.12, -.32], [-.18, -.28], [.02, .34]]) { M(g, ball(.17, 14), 0xfff4e2, x, 1.13, z, 0, 0, 0, [1, .8, 1]); M(g, ball(.035, 8), 0xe8c9a4, x, 1.27, z); }
+  return g;
+}
+/** A tea bowl on a small stand; userData.water shows when it is full. */
+function cup(): THREE.Group {
+  const g = new THREE.Group(); M(g, tube(.45, .5, .7, 18), C.wood, 0, .35, 0); M(g, geo('bowl', () => new THREE.CylinderGeometry(.36, .2, .34, 22, 1, true)), mat(0xf4f0ff, { side: THREE.DoubleSide }), 0, .87, 0); M(g, ring(.36, .025, 24), C.blue, 0, 1.04, 0, Math.PI / 2); M(g, tube(.2, .2, .03, 18), C.cream, 0, .72, 0);
+  const w = g.userData.water = M(g, geo('sip', () => new THREE.CircleGeometry(.33, 22)), mat(C.water, { glow: .35 }), 0, .98, 0, -Math.PI / 2); w.visible = false; w.userData.live = true; return g;
+}
+export { board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome };
