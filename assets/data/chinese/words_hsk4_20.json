@@ -1,0 +1,848 @@
+[
+  {
+    "id": "hsk4_0951",
+    "hanzi": "植物",
+    "pinyin": "zhíwù",
+    "meaning": {
+      "vi": "thực vật",
+      "en": "plant"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "爸爸在阳台上种了很多植物。",
+      "pinyin": "Bàba zài yángtái shang zhòng le hěn duō zhíwù.",
+      "meaning": {
+        "vi": "Bố trồng rất nhiều cây cảnh trên ban công.",
+        "en": "Dad planted many plants on the balcony."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0952",
+    "hanzi": "职业",
+    "pinyin": "zhíyè",
+    "meaning": {
+      "vi": "nghề nghiệp",
+      "en": "occupation; profession; career"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "医生是我喜欢的职业。",
+      "pinyin": "Yīshēng shì wǒ xǐhuan de zhíyè.",
+      "meaning": {
+        "vi": "Bác sĩ là nghề nghiệp tôi yêu thích.",
+        "en": "Being a doctor is a profession I like."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0953",
+    "hanzi": "之中",
+    "pinyin": "zhīzhōng",
+    "meaning": {
+      "vi": "trong; ở trong; trong đó",
+      "en": "in; among; in the middle of"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他在人群之中一眼就看见了妈妈。",
+      "pinyin": "Tā zài rénqún zhīzhōng yì yǎn jiù kànjiàn le māma.",
+      "meaning": {
+        "vi": "Trong đám đông, anh ấy nhìn thoáng qua đã thấy mẹ ngay.",
+        "en": "He spotted his mother in the crowd at a glance."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0954",
+    "hanzi": "种",
+    "pinyin": "zhòng",
+    "meaning": {
+      "vi": "trồng",
+      "en": "to plant; to grow"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "奶奶在院子里种了菜和花。",
+      "pinyin": "Nǎinai zài yuànzi lǐ zhòng le cài hé huā.",
+      "meaning": {
+        "vi": "Bà trồng rau và hoa trong sân.",
+        "en": "Grandma planted vegetables and flowers in the yard."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0955",
+    "hanzi": "重",
+    "pinyin": "zhòng",
+    "meaning": {
+      "vi": "nặng",
+      "en": "heavy; weight"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个箱子太重了，我搬不动。",
+      "pinyin": "Zhège xiāngzi tài zhòng le, wǒ bān bu dòng.",
+      "meaning": {
+        "vi": "Cái thùng này nặng quá, tôi không khiêng nổi.",
+        "en": "This box is too heavy; I can't lift it."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0956",
+    "hanzi": "中餐",
+    "pinyin": "zhōngcān",
+    "meaning": {
+      "vi": "món Trung; bữa ăn kiểu Trung",
+      "en": "Chinese food; Chinese cuisine"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "中午我们去吃中餐吧。",
+      "pinyin": "Zhōngwǔ wǒmen qù chī zhōngcān ba.",
+      "meaning": {
+        "vi": "Buổi trưa chúng ta đi ăn món Trung nhé.",
+        "en": "Let's go eat Chinese food at noon."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0957",
+    "hanzi": "重点",
+    "pinyin": "zhòngdiǎn",
+    "meaning": {
+      "vi": "trọng điểm; trọng tâm",
+      "en": "key point; focus; emphasis"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "复习时要抓住课程的重点。",
+      "pinyin": "Fùxí shí yào zhuāzhù kèchéng de zhòngdiǎn.",
+      "meaning": {
+        "vi": "Khi ôn tập cần nắm chắc trọng tâm bài học.",
+        "en": "When reviewing, you should focus on the key points of the course."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0958",
+    "hanzi": "中年",
+    "pinyin": "zhōngnián",
+    "meaning": {
+      "vi": "trung niên",
+      "en": "middle age; middle-aged"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他是一位热心的中年人。",
+      "pinyin": "Tā shì yí wèi rèxīn de zhōngnián rén.",
+      "meaning": {
+        "vi": "Ông ấy là một người trung niên nhiệt tình.",
+        "en": "He is a warm-hearted middle-aged man."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0959",
+    "hanzi": "重视",
+    "pinyin": "zhòngshì",
+    "meaning": {
+      "vi": "coi trọng",
+      "en": "to attach importance to; to value"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "学校非常重视学生的安全。",
+      "pinyin": "Xuéxiào fēicháng zhòngshì xuésheng de ānquán.",
+      "meaning": {
+        "vi": "Nhà trường rất coi trọng sự an toàn của học sinh.",
+        "en": "The school attaches great importance to student safety."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0960",
+    "hanzi": "周围",
+    "pinyin": "zhōuwéi",
+    "meaning": {
+      "vi": "xung quanh",
+      "en": "around; surroundings"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我家周围有很多小饭馆。",
+      "pinyin": "Wǒ jiā zhōuwéi yǒu hěn duō xiǎo fànguǎn.",
+      "meaning": {
+        "vi": "Xung quanh nhà tôi có rất nhiều quán ăn nhỏ.",
+        "en": "There are many small restaurants around my home."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0961",
+    "hanzi": "祝",
+    "pinyin": "zhù",
+    "meaning": {
+      "vi": "chúc",
+      "en": "to wish"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "祝你生日快乐，身体健康！",
+      "pinyin": "Zhù nǐ shēngrì kuàilè, shēntǐ jiànkāng!",
+      "meaning": {
+        "vi": "Chúc bạn sinh nhật vui vẻ, dồi dào sức khỏe!",
+        "en": "Happy birthday and good health to you!"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0962",
+    "hanzi": "赚",
+    "pinyin": "zhuàn",
+    "meaning": {
+      "vi": "kiếm (tiền); có lãi",
+      "en": "to earn; to make (money); to profit"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他靠周末打工赚了一些生活费。",
+      "pinyin": "Tā kào zhōumò dǎgōng zhuàn le yìxiē shēnghuófèi.",
+      "meaning": {
+        "vi": "Anh ấy đi làm thêm cuối tuần để kiếm chút phí sinh hoạt.",
+        "en": "He earned some living expenses by working part-time on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0963",
+    "hanzi": "转",
+    "pinyin": "zhuǎn",
+    "meaning": {
+      "vi": "chuyển; quay; rẽ",
+      "en": "to turn; to shift; to transfer"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "走到路口向左转就到了。",
+      "pinyin": "Zǒu dào lùkǒu xiàng zuǒ zhuǎn jiù dào le.",
+      "meaning": {
+        "vi": "Đi đến ngã tư rồi rẽ trái là tới.",
+        "en": "Walk to the intersection and turn left to get there."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0964",
+    "hanzi": "转发",
+    "pinyin": "zhuǎnfā",
+    "meaning": {
+      "vi": "chia sẻ; chuyển tiếp",
+      "en": "to forward; to repost; to share"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请你把这条消息转发给同事。",
+      "pinyin": "Qǐng nǐ bǎ zhè tiáo xiāoxi zhuǎnfā gěi tóngshì.",
+      "meaning": {
+        "vi": "Hãy chuyển tiếp tin này cho đồng nghiệp giúp tôi.",
+        "en": "Please forward this message to our colleagues."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0965",
+    "hanzi": "装",
+    "pinyin": "zhuāng",
+    "meaning": {
+      "vi": "đóng; lắp; cài đặt; đựng",
+      "en": "to pack; to install; to put in"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我已经在电脑上装好了软件。",
+      "pinyin": "Wǒ yǐjīng zài diànnǎo shang zhuāng hǎo le ruǎnjiàn.",
+      "meaning": {
+        "vi": "Tôi đã cài xong phần mềm trên máy tính rồi.",
+        "en": "I have already installed the software on the computer."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0966",
+    "hanzi": "转机",
+    "pinyin": "zhuǎnjī",
+    "meaning": {
+      "vi": "chuyển máy bay, quá cảnh; bước ngoặt",
+      "en": "to transfer flights; layover; turning point"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "去上海的航班需要在北京转机。",
+      "pinyin": "Qù Shànghǎi de hángbān xūyào zài Běijīng zhuǎnjī.",
+      "meaning": {
+        "vi": "Chuyến bay đi Thượng Hải cần quá cảnh ở Bắc Kinh.",
+        "en": "The flight to Shanghai requires a layover in Beijing."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0967",
+    "hanzi": "专门",
+    "pinyin": "zhuānmén",
+    "meaning": {
+      "vi": "chuyên; chuyên biệt; riêng",
+      "en": "specially; specifically; dedicated"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她专门买了一束花送给我。",
+      "pinyin": "Tā zhuānmén mǎi le yí shù huā sòng gěi wǒ.",
+      "meaning": {
+        "vi": "Cô ấy đặc biệt mua riêng một bó hoa tặng tôi.",
+        "en": "She specially bought a bouquet of flowers for me."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0968",
+    "hanzi": "专业",
+    "pinyin": "zhuānyè",
+    "meaning": {
+      "vi": "chuyên ngành; chuyên nghiệp",
+      "en": "major; specialty; professional"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你上大学时学什么专业？",
+      "pinyin": "Nǐ shàng dàxué shí xué shénme zhuānyè?",
+      "meaning": {
+        "vi": "Khi học đại học bạn học chuyên ngành gì?",
+        "en": "What major did you study in college?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0969",
+    "hanzi": "祝贺",
+    "pinyin": "zhùhè",
+    "meaning": {
+      "vi": "chúc mừng",
+      "en": "to congratulate; congratulations"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "祝贺你通过了这次考试！",
+      "pinyin": "Zhùhè nǐ tōngguò le zhè cì kǎoshì!",
+      "meaning": {
+        "vi": "Chúc mừng bạn đã vượt qua kỳ thi này!",
+        "en": "Congratulations on passing this exam!"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0970",
+    "hanzi": "著名",
+    "pinyin": "zhùmíng",
+    "meaning": {
+      "vi": "nổi tiếng",
+      "en": "famous; well-known"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "故宫是中国著名的景点。",
+      "pinyin": "Gùgōng shì Zhōngguó zhùmíng de jǐngdiǎn.",
+      "meaning": {
+        "vi": "Cố Cung là điểm tham quan nổi tiếng của Trung Quốc.",
+        "en": "The Forbidden City is a famous attraction in China."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0971",
+    "hanzi": "准",
+    "pinyin": "zhǔn",
+    "meaning": {
+      "vi": "chính xác; được phép",
+      "en": "accurate; exact; to allow"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他的手表走得很准。",
+      "pinyin": "Tā de shǒubiǎo zǒu de hěn zhǔn.",
+      "meaning": {
+        "vi": "Đồng hồ đeo tay của anh ấy chạy rất chuẩn.",
+        "en": "His watch keeps very accurate time."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0972",
+    "hanzi": "准确",
+    "pinyin": "zhǔnquè",
+    "meaning": {
+      "vi": "chính xác",
+      "en": "accurate; exact"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请把准确的时间告诉我。",
+      "pinyin": "Qǐng bǎ zhǔnquè de shíjiān gàosu wǒ.",
+      "meaning": {
+        "vi": "Hãy nói cho tôi biết thời gian chính xác.",
+        "en": "Please tell me the exact time."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0973",
+    "hanzi": "准时",
+    "pinyin": "zhǔnshí",
+    "meaning": {
+      "vi": "đúng giờ",
+      "en": "on time; punctual"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "会议九点准时开始。",
+      "pinyin": "Huìyì jiǔ diǎn zhǔnshí kāishǐ.",
+      "meaning": {
+        "vi": "Cuộc họp bắt đầu đúng chín giờ.",
+        "en": "The meeting starts on time at nine o'clock."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0974",
+    "hanzi": "主意",
+    "pinyin": "zhǔyi",
+    "meaning": {
+      "vi": "ý kiến; ý tưởng",
+      "en": "idea; plan"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "去爬山真是个好主意！",
+      "pinyin": "Qù páshān zhēn shì ge hǎo zhǔyi!",
+      "meaning": {
+        "vi": "Đi leo núi đúng là một ý tưởng hay!",
+        "en": "Going hiking is a really good idea!"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0975",
+    "hanzi": "自",
+    "pinyin": "zì",
+    "meaning": {
+      "vi": "từ; tự",
+      "en": "from; since; self"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "自那以后，他每天都去跑步。",
+      "pinyin": "Zì nà yǐhòu, tā měitiān dōu qù pǎobù.",
+      "meaning": {
+        "vi": "Từ đó về sau, ngày nào anh ấy cũng đi chạy bộ.",
+        "en": "Since then, he goes jogging every day."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0976",
+    "hanzi": "资料",
+    "pinyin": "zīliào",
+    "meaning": {
+      "vi": "tài liệu; tư liệu",
+      "en": "material; data; information"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我把学习资料发到你邮箱了。",
+      "pinyin": "Wǒ bǎ xuéxí zīliào fā dào nǐ yóuxiāng le.",
+      "meaning": {
+        "vi": "Tôi đã gửi tài liệu học vào hộp thư của bạn rồi.",
+        "en": "I sent the study materials to your email."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0977",
+    "hanzi": "自然",
+    "pinyin": "zìrán",
+    "meaning": {
+      "vi": "tự nhiên",
+      "en": "nature; natural; naturally"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们要保护自然环境。",
+      "pinyin": "Wǒmen yào bǎohù zìrán huánjìng.",
+      "meaning": {
+        "vi": "Chúng ta cần bảo vệ môi trường tự nhiên.",
+        "en": "We need to protect the natural environment."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0978",
+    "hanzi": "自习",
+    "pinyin": "zìxí",
+    "meaning": {
+      "vi": "tự học (tự ôn bài)",
+      "en": "self-study (reviewing on one's own)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "晚上我在教室里自习了两个小时。",
+      "pinyin": "Wǎnshang wǒ zài jiàoshì lǐ zìxí le liǎng ge xiǎoshí.",
+      "meaning": {
+        "vi": "Buổi tối tôi tự học trong lớp hai tiếng.",
+        "en": "I studied by myself in the classroom for two hours in the evening."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0979",
+    "hanzi": "仔细",
+    "pinyin": "zǐxì",
+    "meaning": {
+      "vi": "cẩn thận; kỹ lưỡng",
+      "en": "careful; attentive"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请仔细检查你的答案。",
+      "pinyin": "Qǐng zǐxì jiǎnchá nǐ de dá'àn.",
+      "meaning": {
+        "vi": "Hãy kiểm tra kỹ đáp án của bạn.",
+        "en": "Please check your answers carefully."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0980",
+    "hanzi": "自信",
+    "pinyin": "zìxìn",
+    "meaning": {
+      "vi": "tự tin",
+      "en": "confident; self-confidence"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她在台上说话非常自信。",
+      "pinyin": "Tā zài tái shang shuōhuà fēicháng zìxìn.",
+      "meaning": {
+        "vi": "Cô ấy nói chuyện trên sân khấu rất tự tin.",
+        "en": "She speaks very confidently on stage."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0981",
+    "hanzi": "自学",
+    "pinyin": "zìxué",
+    "meaning": {
+      "vi": "tự học (không có thầy)",
+      "en": "to teach oneself; self-taught"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他工作后一直在自学中文。",
+      "pinyin": "Tā gōngzuò hòu yìzhí zài zìxué Zhōngwén.",
+      "meaning": {
+        "vi": "Sau khi đi làm anh ấy vẫn luôn tự học tiếng Trung.",
+        "en": "He has been teaching himself Chinese since starting work."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0982",
+    "hanzi": "总结",
+    "pinyin": "zǒngjié",
+    "meaning": {
+      "vi": "tổng kết",
+      "en": "to summarize; summary"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "学期结束时老师会总结重点。",
+      "pinyin": "Xuéqī jiéshù shí lǎoshī huì zǒngjié zhòngdiǎn.",
+      "meaning": {
+        "vi": "Cuối học kỳ cô giáo sẽ tổng kết các điểm trọng tâm.",
+        "en": "At the end of the semester, the teacher will summarize the key points."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0983",
+    "hanzi": "组",
+    "pinyin": "zǔ",
+    "meaning": {
+      "vi": "nhóm",
+      "en": "group; team; set"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们班分成四个组讨论。",
+      "pinyin": "Wǒmen bān fēnchéng sì ge zǔ tǎolùn.",
+      "meaning": {
+        "vi": "Lớp chúng tôi chia thành bốn nhóm thảo luận.",
+        "en": "Our class split into four groups to discuss."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0984",
+    "hanzi": "租",
+    "pinyin": "zū",
+    "meaning": {
+      "vi": "thuê",
+      "en": "to rent; to hire"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我在学校附近租了一套房子。",
+      "pinyin": "Wǒ zài xuéxiào fùjìn zū le yí tào fángzi.",
+      "meaning": {
+        "vi": "Tôi thuê một căn nhà gần trường.",
+        "en": "I rented an apartment near the school."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0985",
+    "hanzi": "最终",
+    "pinyin": "zuìzhōng",
+    "meaning": {
+      "vi": "cuối cùng",
+      "en": "final; ultimate; eventually"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "经过讨论，我们最终同意了这个计划。",
+      "pinyin": "Jīngguò tǎolùn, wǒmen zuìzhōng tóngyì le zhège jìhuà.",
+      "meaning": {
+        "vi": "Sau khi thảo luận, cuối cùng chúng tôi đã đồng ý kế hoạch này.",
+        "en": "After discussion, we finally agreed to this plan."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0986",
+    "hanzi": "尊重",
+    "pinyin": "zūnzhòng",
+    "meaning": {
+      "vi": "tôn trọng",
+      "en": "to respect; respect"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们应该尊重别人的意见。",
+      "pinyin": "Wǒmen yīnggāi zūnzhòng biérén de yìjiàn.",
+      "meaning": {
+        "vi": "Chúng ta nên tôn trọng ý kiến của người khác.",
+        "en": "We should respect other people's opinions."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0987",
+    "hanzi": "座",
+    "pinyin": "zuò",
+    "meaning": {
+      "vi": "chỗ ngồi, ghế; tòa, ngọn (lượng từ)",
+      "en": "seat; measure word for buildings or mountains"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这座山风景特别美。",
+      "pinyin": "Zhè zuò shān fēngjǐng tèbié měi.",
+      "meaning": {
+        "vi": "Phong cảnh ngọn núi này đẹp đặc biệt.",
+        "en": "The scenery on this mountain is especially beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0988",
+    "hanzi": "做法",
+    "pinyin": "zuòfǎ",
+    "meaning": {
+      "vi": "cách làm",
+      "en": "approach; method; way of doing things"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我觉得你的做法很对。",
+      "pinyin": "Wǒ juéde nǐ de zuòfǎ hěn duì.",
+      "meaning": {
+        "vi": "Tôi thấy cách làm của bạn rất đúng.",
+        "en": "I think your approach is very right."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0989",
+    "hanzi": "作家",
+    "pinyin": "zuòjiā",
+    "meaning": {
+      "vi": "nhà văn",
+      "en": "writer; author"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她梦想长大后当一名作家。",
+      "pinyin": "Tā mèngxiǎng zhǎngdà hòu dāng yì míng zuòjiā.",
+      "meaning": {
+        "vi": "Cô ấy mơ ước lớn lên sẽ làm nhà văn.",
+        "en": "She dreams of becoming a writer when she grows up."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0990",
+    "hanzi": "做梦",
+    "pinyin": "zuòmèng",
+    "meaning": {
+      "vi": "mơ; nằm mơ",
+      "en": "to dream; to have a dream"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我昨晚做梦回到了老家。",
+      "pinyin": "Wǒ zuówǎn zuòmèng huídào le lǎojiā.",
+      "meaning": {
+        "vi": "Tối qua tôi mơ thấy mình về quê.",
+        "en": "Last night I dreamed that I went back to my hometown."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0991",
+    "hanzi": "作品",
+    "pinyin": "zuòpǐn",
+    "meaning": {
+      "vi": "tác phẩm",
+      "en": "work (of art or literature); creation"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个展览有很多优秀的艺术作品。",
+      "pinyin": "Zhège zhǎnlǎn yǒu hěn duō yōuxiù de yìshù zuòpǐn.",
+      "meaning": {
+        "vi": "Buổi triển lãm này có nhiều tác phẩm nghệ thuật xuất sắc.",
+        "en": "This exhibition has many outstanding works of art."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0992",
+    "hanzi": "作为",
+    "pinyin": "zuòwéi",
+    "meaning": {
+      "vi": "với tư cách; làm",
+      "en": "as; to serve as"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "作为朋友，我应该帮助你。",
+      "pinyin": "Zuòwéi péngyou, wǒ yīnggāi bāngzhù nǐ.",
+      "meaning": {
+        "vi": "Với tư cách là bạn bè, tôi nên giúp đỡ bạn.",
+        "en": "As a friend, I should help you."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0993",
+    "hanzi": "座位",
+    "pinyin": "zuòwèi",
+    "meaning": {
+      "vi": "chỗ ngồi",
+      "en": "seat"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请问这个座位有人坐吗？",
+      "pinyin": "Qǐngwèn zhège zuòwèi yǒu rén zuò ma?",
+      "meaning": {
+        "vi": "Xin hỏi chỗ ngồi này có ai ngồi chưa?",
+        "en": "Excuse me, is this seat taken?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0994",
+    "hanzi": "作文",
+    "pinyin": "zuòwén",
+    "meaning": {
+      "vi": "bài văn; viết văn",
+      "en": "composition; essay; to write an essay"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这篇作文写得很有意思。",
+      "pinyin": "Zhè piān zuòwén xiě de hěn yǒu yìsi.",
+      "meaning": {
+        "vi": "Bài văn này viết rất hay và thú vị.",
+        "en": "This essay is written in a very interesting way."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0995",
+    "hanzi": "作用",
+    "pinyin": "zuòyòng",
+    "meaning": {
+      "vi": "tác dụng",
+      "en": "effect; role; function"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "运动对身体健康有很大作用。",
+      "pinyin": "Yùndòng duì shēntǐ jiànkāng yǒu hěn dà zuòyòng.",
+      "meaning": {
+        "vi": "Tập thể dục có tác dụng rất lớn đối với sức khỏe.",
+        "en": "Exercise has a great effect on physical health."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0996",
+    "hanzi": "左右",
+    "pinyin": "zuǒyòu",
+    "meaning": {
+      "vi": "khoảng; trái phải",
+      "en": "around; approximately; left and right"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "从我家到公司要二十分钟左右。",
+      "pinyin": "Cóng wǒ jiā dào gōngsī yào èrshí fēnzhōng zuǒyòu.",
+      "meaning": {
+        "vi": "Từ nhà tôi đến công ty mất khoảng hai mươi phút.",
+        "en": "It takes about twenty minutes to get from my home to the office."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0997",
+    "hanzi": "作者",
+    "pinyin": "zuòzhě",
+    "meaning": {
+      "vi": "tác giả",
+      "en": "author; writer"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我想了解这篇文章的作者。",
+      "pinyin": "Wǒ xiǎng liǎojiě zhè piān wénzhāng de zuòzhě.",
+      "meaning": {
+        "vi": "Tôi muốn tìm hiểu về tác giả của bài viết này.",
+        "en": "I want to learn about the author of this article."
+      }
+    }
+  }
+]

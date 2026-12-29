@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk4_0751",
+    "hanzi": "推",
+    "pinyin": "tuī",
+    "meaning": {
+      "vi": "đẩy",
+      "en": "to push"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请轻轻推开那扇门。",
+      "pinyin": "Qǐng qīngqīng tuīkāi nà shàn mén.",
+      "meaning": {
+        "vi": "Xin hãy nhẹ nhàng đẩy cánh cửa đó ra.",
+        "en": "Please gently push that door open."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0752",
+    "hanzi": "推迟",
+    "pinyin": "tuīchí",
+    "meaning": {
+      "vi": "hoãn; lùi lại",
+      "en": "to postpone; to put off; to delay"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "会议推迟到明天下午。",
+      "pinyin": "Huìyì tuīchí dào míngtiān xiàwǔ.",
+      "meaning": {
+        "vi": "Cuộc họp được hoãn lại đến chiều mai.",
+        "en": "The meeting is postponed until tomorrow afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0753",
+    "hanzi": "推出",
+    "pinyin": "tuīchū",
+    "meaning": {
+      "vi": "đưa ra; ra mắt",
+      "en": "to launch; to roll out; to introduce"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "公司最近推出了新产品。",
+      "pinyin": "Gōngsī zuìjìn tuīchū le xīn chǎnpǐn.",
+      "meaning": {
+        "vi": "Gần đây công ty đã ra mắt sản phẩm mới.",
+        "en": "The company recently launched a new product."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0754",
+    "hanzi": "脱",
+    "pinyin": "tuō",
+    "meaning": {
+      "vi": "cởi; thoát",
+      "en": "to take off (clothes, shoes); to escape"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "进屋前请先脱鞋。",
+      "pinyin": "Jìn wū qián qǐng xiān tuō xié.",
+      "meaning": {
+        "vi": "Trước khi vào nhà xin hãy cởi giày trước.",
+        "en": "Please take off your shoes before entering the room."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0755",
+    "hanzi": "图片",
+    "pinyin": "túpiàn",
+    "meaning": {
+      "vi": "hình ảnh",
+      "en": "picture; image"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你能把这些图片发给我吗？",
+      "pinyin": "Nǐ néng bǎ zhèxiē túpiàn fā gěi wǒ ma?",
+      "meaning": {
+        "vi": "Bạn có thể gửi những hình ảnh này cho tôi không?",
+        "en": "Can you send these pictures to me?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0756",
+    "hanzi": "外出",
+    "pinyin": "wàichū",
+    "meaning": {
+      "vi": "ra ngoài; đi vắng",
+      "en": "to go out; to be away"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "今天爸爸外出办事了。",
+      "pinyin": "Jīntiān bàba wàichū bànshì le.",
+      "meaning": {
+        "vi": "Hôm nay bố ra ngoài có việc rồi.",
+        "en": "Dad went out to run errands today."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0757",
+    "hanzi": "外套",
+    "pinyin": "wàitào",
+    "meaning": {
+      "vi": "áo khoác",
+      "en": "coat; jacket"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "外面很冷，记得穿外套。",
+      "pinyin": "Wàimiàn hěn lěng, jìde chuān wàitào.",
+      "meaning": {
+        "vi": "Bên ngoài rất lạnh, nhớ mặc áo khoác nhé.",
+        "en": "It's very cold outside; remember to wear a coat."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0758",
+    "hanzi": "晚安",
+    "pinyin": "wǎn'ān",
+    "meaning": {
+      "vi": "chúc ngủ ngon",
+      "en": "good night"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "时间不早了，祝你晚安。",
+      "pinyin": "Shíjiān bù zǎo le, zhù nǐ wǎn'ān.",
+      "meaning": {
+        "vi": "Không còn sớm nữa rồi, chúc bạn ngủ ngon.",
+        "en": "It's getting late; good night."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0759",
+    "hanzi": "晚餐",
+    "pinyin": "wǎncān",
+    "meaning": {
+      "vi": "bữa tối",
+      "en": "dinner; supper"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们七点一起吃晚餐吧。",
+      "pinyin": "Wǒmen qī diǎn yìqǐ chī wǎncān ba.",
+      "meaning": {
+        "vi": "Chúng ta cùng ăn tối lúc bảy giờ nhé.",
+        "en": "Let's have dinner together at seven o'clock."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0760",
+    "hanzi": "网购",
+    "pinyin": "wǎnggòu",
+    "meaning": {
+      "vi": "mua sắm trực tuyến; mua online",
+      "en": "online shopping; to shop online"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "现在很多年轻人喜欢网购。",
+      "pinyin": "Xiànzài hěn duō niánqīng rén xǐhuan wǎnggòu.",
+      "meaning": {
+        "vi": "Bây giờ rất nhiều người trẻ thích mua sắm online.",
+        "en": "Nowadays many young people like shopping online."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0761",
+    "hanzi": "往往",
+    "pinyin": "wǎngwǎng",
+    "meaning": {
+      "vi": "thường thường; thường hay",
+      "en": "often; frequently; usually"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "周末这里往往很多人。",
+      "pinyin": "Zhōumò zhèlǐ wǎngwǎng hěn duō rén.",
+      "meaning": {
+        "vi": "Cuối tuần nơi này thường có rất đông người.",
+        "en": "On weekends, this place is often very crowded."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0762",
+    "hanzi": "网页",
+    "pinyin": "wǎngyè",
+    "meaning": {
+      "vi": "trang web",
+      "en": "webpage"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个网页打不开了。",
+      "pinyin": "Zhège wǎngyè dǎ bù kāi le.",
+      "meaning": {
+        "vi": "Trang web này không mở ra được nữa rồi.",
+        "en": "This webpage won't open anymore."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0763",
+    "hanzi": "网友",
+    "pinyin": "wǎngyǒu",
+    "meaning": {
+      "vi": "bạn mạng; cư dân mạng",
+      "en": "online friend; netizen"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他经常和网友讨论电影。",
+      "pinyin": "Tā jīngcháng hé wǎngyǒu tǎolùn diànyǐng.",
+      "meaning": {
+        "vi": "Anh ấy thường xuyên thảo luận về phim với bạn mạng.",
+        "en": "He often discusses movies with online friends."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0764",
+    "hanzi": "网址",
+    "pinyin": "wǎngzhǐ",
+    "meaning": {
+      "vi": "địa chỉ web",
+      "en": "website address; URL"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你记得那个网站的网址吗？",
+      "pinyin": "Nǐ jìde nàge wǎngzhàn de wǎngzhǐ ma?",
+      "meaning": {
+        "vi": "Bạn còn nhớ địa chỉ web của trang web đó không?",
+        "en": "Do you remember the URL of that website?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0765",
+    "hanzi": "完全",
+    "pinyin": "wánquán",
+    "meaning": {
+      "vi": "hoàn toàn",
+      "en": "completely; totally; complete"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我完全同意你的看法。",
+      "pinyin": "Wǒ wánquán tóngyì nǐ de kànfǎ.",
+      "meaning": {
+        "vi": "Tôi hoàn toàn đồng ý với quan điểm của bạn.",
+        "en": "I completely agree with your point of view."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0766",
+    "hanzi": "袜子",
+    "pinyin": "wàzi",
+    "meaning": {
+      "vi": "tất; vớ",
+      "en": "socks"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我买了一双白色的袜子。",
+      "pinyin": "Wǒ mǎi le yì shuāng báisè de wàzi.",
+      "meaning": {
+        "vi": "Tôi đã mua một đôi tất màu trắng.",
+        "en": "I bought a pair of white socks."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0767",
+    "hanzi": "为",
+    "pinyin": "wéi",
+    "meaning": {
+      "vi": "là; làm; trở thành",
+      "en": "to be; to act as; to become"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "大家选他为我们的班长。",
+      "pinyin": "Dàjiā xuǎn tā wéi wǒmen de bānzhǎng.",
+      "meaning": {
+        "vi": "Mọi người bầu anh ấy làm lớp trưởng của chúng tôi.",
+        "en": "Everyone elected him as our class monitor."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0768",
+    "hanzi": "味",
+    "pinyin": "wèi",
+    "meaning": {
+      "vi": "vị; mùi",
+      "en": "taste; flavor; smell"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个菜有一点儿甜味。",
+      "pinyin": "Zhège cài yǒu yìdiǎnr tiánwèi.",
+      "meaning": {
+        "vi": "Món ăn này có một chút vị ngọt.",
+        "en": "This dish has a slightly sweet taste."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0769",
+    "hanzi": "味道",
+    "pinyin": "wèidào",
+    "meaning": {
+      "vi": "mùi vị; hương vị",
+      "en": "taste; flavor; smell"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这家店的菜味道很不错。",
+      "pinyin": "Zhè jiā diàn de cài wèidào hěn búcuò.",
+      "meaning": {
+        "vi": "Hương vị món ăn của quán này rất ngon.",
+        "en": "The food at this restaurant tastes very good."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0770",
+    "hanzi": "卫生",
+    "pinyin": "wèishēng",
+    "meaning": {
+      "vi": "vệ sinh",
+      "en": "hygiene; sanitary; hygienic"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们要注意饮食卫生。",
+      "pinyin": "Wǒmen yào zhùyì yǐnshí wèishēng.",
+      "meaning": {
+        "vi": "Chúng ta cần chú ý vệ sinh ăn uống.",
+        "en": "We need to pay attention to food hygiene."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0771",
+    "hanzi": "危险",
+    "pinyin": "wēixiǎn",
+    "meaning": {
+      "vi": "nguy hiểm",
+      "en": "danger; dangerous"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "一个人在河边游泳很危险。",
+      "pinyin": "Yígè rén zài hébiān yóuyǒng hěn wēixiǎn.",
+      "meaning": {
+        "vi": "Một mình bơi ở bờ sông rất nguy hiểm.",
+        "en": "Swimming alone by the river is very dangerous."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0772",
+    "hanzi": "闻",
+    "pinyin": "wén",
+    "meaning": {
+      "vi": "ngửi; nghe",
+      "en": "to smell; to hear"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你闻一下，这朵花真香。",
+      "pinyin": "Nǐ wén yíxià, zhè duǒ huā zhēn xiāng.",
+      "meaning": {
+        "vi": "Bạn ngửi thử xem, bông hoa này thơm thật đấy.",
+        "en": "Smell it—this flower is really fragrant."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0773",
+    "hanzi": "温度",
+    "pinyin": "wēndù",
+    "meaning": {
+      "vi": "nhiệt độ",
+      "en": "temperature"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "今天室内的温度很舒服。",
+      "pinyin": "Jīntiān shìnèi de wēndù hěn shūfu.",
+      "meaning": {
+        "vi": "Nhiệt độ trong phòng hôm nay rất dễ chịu.",
+        "en": "The indoor temperature today is very comfortable."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0774",
+    "hanzi": "文件",
+    "pinyin": "wénjiàn",
+    "meaning": {
+      "vi": "tài liệu; tập tin",
+      "en": "document; file"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请把重要文件保存好。",
+      "pinyin": "Qǐng bǎ zhòngyào wénjiàn bǎocún hǎo.",
+      "meaning": {
+        "vi": "Xin hãy lưu giữ tài liệu quan trọng cho cẩn thận.",
+        "en": "Please save the important documents carefully."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0775",
+    "hanzi": "文章",
+    "pinyin": "wénzhāng",
+    "meaning": {
+      "vi": "bài viết; bài văn",
+      "en": "article; essay"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这篇文章写得非常有意思。",
+      "pinyin": "Zhè piān wénzhāng xiě de fēicháng yǒuyìsi.",
+      "meaning": {
+        "vi": "Bài viết này viết rất hay.",
+        "en": "This article is written very interestingly."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0776",
+    "hanzi": "文字",
+    "pinyin": "wénzì",
+    "meaning": {
+      "vi": "chữ viết; văn bản",
+      "en": "writing; characters; text"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这本书的文字很简单。",
+      "pinyin": "Zhè běn shū de wénzì hěn jiǎndān.",
+      "meaning": {
+        "vi": "Chữ viết trong quyển sách này rất đơn giản.",
+        "en": "The text in this book is very simple."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0777",
+    "hanzi": "无",
+    "pinyin": "wú",
+    "meaning": {
+      "vi": "không có; vô",
+      "en": "without; not to have; no"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "教室里安静得无人说话。",
+      "pinyin": "Jiàoshì lǐ ānjìng de wú rén shuōhuà.",
+      "meaning": {
+        "vi": "Trong lớp học yên tĩnh đến mức không một ai nói chuyện.",
+        "en": "The classroom is so quiet that no one is speaking."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0778",
+    "hanzi": "午餐",
+    "pinyin": "wǔcān",
+    "meaning": {
+      "vi": "bữa trưa",
+      "en": "lunch"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们中午去食堂吃午餐。",
+      "pinyin": "Wǒmen zhōngwǔ qù shítáng chī wǔcān.",
+      "meaning": {
+        "vi": "Buổi trưa chúng tôi đến nhà ăn ăn trưa.",
+        "en": "We are going to the cafeteria for lunch at noon."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0779",
+    "hanzi": "无法",
+    "pinyin": "wúfǎ",
+    "meaning": {
+      "vi": "không thể",
+      "en": "unable to; cannot"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "因为下雨，我们无法出去玩。",
+      "pinyin": "Yīnwèi xiàyǔ, wǒmen wúfǎ chūqù wán.",
+      "meaning": {
+        "vi": "Vì trời mưa, chúng tôi không thể ra ngoài chơi.",
+        "en": "Because it's raining, we can't go out to play."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0780",
+    "hanzi": "误会",
+    "pinyin": "wùhuì",
+    "meaning": {
+      "vi": "hiểu lầm",
+      "en": "to misunderstand; misunderstanding"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "对不起，我刚才误会你了。",
+      "pinyin": "Duìbuqǐ, wǒ gāngcái wùhuì nǐ le.",
+      "meaning": {
+        "vi": "Xin lỗi, vừa rồi tôi đã hiểu lầm bạn.",
+        "en": "Sorry, I misunderstood you just now."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0781",
+    "hanzi": "无聊",
+    "pinyin": "wúliáo",
+    "meaning": {
+      "vi": "chán; nhàm chán",
+      "en": "bored; boring"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "一个人在家觉得很无聊。",
+      "pinyin": "Yígè rén zài jiā juéde hěn wúliáo.",
+      "meaning": {
+        "vi": "Ở nhà một mình cảm thấy rất chán.",
+        "en": "Being home alone feels very boring."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0782",
+    "hanzi": "无论",
+    "pinyin": "wúlùn",
+    "meaning": {
+      "vi": "bất luận; dù",
+      "en": "no matter; regardless of"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "无论多忙，他每天都运动。",
+      "pinyin": "Wúlùn duō máng, tā měitiān dōu yùndòng.",
+      "meaning": {
+        "vi": "Dù bận đến đâu, anh ấy vẫn tập thể dục mỗi ngày.",
+        "en": "No matter how busy he is, he exercises every day."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0783",
+    "hanzi": "污染",
+    "pinyin": "wūrǎn",
+    "meaning": {
+      "vi": "ô nhiễm",
+      "en": "to pollute; pollution"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们要减少空气污染。",
+      "pinyin": "Wǒmen yào jiǎnshǎo kōngqì wūrǎn.",
+      "meaning": {
+        "vi": "Chúng ta cần giảm thiểu ô nhiễm không khí.",
+        "en": "We need to reduce air pollution."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0784",
+    "hanzi": "细",
+    "pinyin": "xì",
+    "meaning": {
+      "vi": "mảnh; nhỏ; tinh tế",
+      "en": "thin; slender; fine; careful"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "妈妈把土豆切得很细。",
+      "pinyin": "Māma bǎ tǔdòu qiē de hěn xì.",
+      "meaning": {
+        "vi": "Mẹ thái khoai tây rất nhỏ.",
+        "en": "Mom cut the potatoes very finely."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0785",
+    "hanzi": "吸",
+    "pinyin": "xī",
+    "meaning": {
+      "vi": "hút; hít",
+      "en": "to inhale; to absorb; to suck"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他深深吸了一口新鲜空气。",
+      "pinyin": "Tā shēnshēn xī le yì kǒu xīnxiān kōngqì.",
+      "meaning": {
+        "vi": "Anh ấy hít sâu một hơi không khí trong lành.",
+        "en": "He took a deep breath of fresh air."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0786",
+    "hanzi": "下降",
+    "pinyin": "xiàjiàng",
+    "meaning": {
+      "vi": "giảm xuống; hạ xuống",
+      "en": "to decline; to drop; to fall"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "明天白天的气温会下降。",
+      "pinyin": "Míngtiān báitiān de qìwēn huì xiàjiàng.",
+      "meaning": {
+        "vi": "Nhiệt độ ban ngày ngày mai sẽ giảm xuống.",
+        "en": "The daytime temperature will drop tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0787",
+    "hanzi": "咸",
+    "pinyin": "xián",
+    "meaning": {
+      "vi": "mặn",
+      "en": "salty"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这碗汤做得有点儿咸。",
+      "pinyin": "Zhè wǎn tāng zuò de yǒudiǎnr xián.",
+      "meaning": {
+        "vi": "Bát canh này nấu hơi mặn.",
+        "en": "This bowl of soup was made a bit salty."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0788",
+    "hanzi": "鲜",
+    "pinyin": "xiān",
+    "meaning": {
+      "vi": "tươi; ngon ngọt",
+      "en": "fresh; tasty"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "早晨买的鱼非常鲜。",
+      "pinyin": "Zǎochén mǎi de yú fēicháng xiān.",
+      "meaning": {
+        "vi": "Cá mua buổi sáng rất tươi.",
+        "en": "The fish bought in the morning is very fresh."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0789",
+    "hanzi": "项",
+    "pinyin": "xiàng",
+    "meaning": {
+      "vi": "mục; hạng mục",
+      "en": "measure word for items, projects, or tasks"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们完成了一项重要任务。",
+      "pinyin": "Wǒmen wánchéng le yí xiàng zhòngyào rènwù.",
+      "meaning": {
+        "vi": "Chúng tôi đã hoàn thành một nhiệm vụ quan trọng.",
+        "en": "We completed an important task."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0790",
+    "hanzi": "响",
+    "pinyin": "xiǎng",
+    "meaning": {
+      "vi": "vang; kêu; reo",
+      "en": "to sound; to ring; loud"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "桌上的手机突然响了。",
+      "pinyin": "Zhuōshàng de shǒujī tūrán xiǎng le.",
+      "meaning": {
+        "vi": "Điện thoại trên bàn đột nhiên reo lên.",
+        "en": "The phone on the desk suddenly rang."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0791",
+    "hanzi": "香",
+    "pinyin": "xiāng",
+    "meaning": {
+      "vi": "thơm",
+      "en": "fragrant; aromatic; delicious (of food)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这杯咖啡闻起来真香。",
+      "pinyin": "Zhè bēi kāfēi wén qǐlái zhēn xiāng.",
+      "meaning": {
+        "vi": "Cốc cà phê này ngửi thơm thật đấy.",
+        "en": "This cup of coffee smells really good."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0792",
+    "hanzi": "相比",
+    "pinyin": "xiāngbǐ",
+    "meaning": {
+      "vi": "so với",
+      "en": "compared with; in comparison"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "相比去年，今年暖和多了。",
+      "pinyin": "Xiāngbǐ qùnián, jīnnián nuǎnhuo duō le.",
+      "meaning": {
+        "vi": "So với năm ngoái, năm nay ấm áp hơn nhiều.",
+        "en": "Compared with last year, it is much warmer this year."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0793",
+    "hanzi": "想法",
+    "pinyin": "xiǎngfǎ",
+    "meaning": {
+      "vi": "ý nghĩ; ý tưởng",
+      "en": "idea; thought; opinion"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我觉得你的想法很好。",
+      "pinyin": "Wǒ juéde nǐ de xiǎngfǎ hěn hǎo.",
+      "meaning": {
+        "vi": "Tôi thấy ý tưởng của bạn rất hay.",
+        "en": "I think your idea is very good."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0794",
+    "hanzi": "相反",
+    "pinyin": "xiāngfǎn",
+    "meaning": {
+      "vi": "ngược lại; trái ngược",
+      "en": "opposite; on the contrary"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他们的意见完全相反。",
+      "pinyin": "Tāmen de yìjiàn wánquán xiāngfǎn.",
+      "meaning": {
+        "vi": "Ý kiến của họ hoàn toàn trái ngược nhau.",
+        "en": "Their opinions are completely opposite."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0795",
+    "hanzi": "相互",
+    "pinyin": "xiānghù",
+    "meaning": {
+      "vi": "lẫn nhau",
+      "en": "mutually; each other"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "同学之间应该相互帮助。",
+      "pinyin": "Tóngxué zhījiān yīnggāi xiānghù bāngzhù.",
+      "meaning": {
+        "vi": "Bạn học với nhau nên giúp đỡ lẫn nhau.",
+        "en": "Classmates should help each other."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0796",
+    "hanzi": "相同",
+    "pinyin": "xiāngtóng",
+    "meaning": {
+      "vi": "giống nhau; tương đồng",
+      "en": "the same; identical"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们俩有相同的爱好。",
+      "pinyin": "Wǒmen liǎ yǒu xiāngtóng de àihào.",
+      "meaning": {
+        "vi": "Hai chúng tôi có sở thích giống nhau.",
+        "en": "The two of us have the same hobby."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0797",
+    "hanzi": "详细",
+    "pinyin": "xiángxì",
+    "meaning": {
+      "vi": "chi tiết",
+      "en": "detailed; in detail"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他详细说明了比赛规则。",
+      "pinyin": "Tā xiángxì shuōmíng le bǐsài guīzé.",
+      "meaning": {
+        "vi": "Anh ấy đã giải thích chi tiết quy tắc cuộc thi.",
+        "en": "He explained the competition rules in detail."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0798",
+    "hanzi": "鲜花",
+    "pinyin": "xiānhuā",
+    "meaning": {
+      "vi": "hoa tươi",
+      "en": "fresh flowers"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他送给妈妈一束鲜花。",
+      "pinyin": "Tā sòng gěi māma yí shù xiānhuā.",
+      "meaning": {
+        "vi": "Anh ấy tặng mẹ một bó hoa tươi.",
+        "en": "He gave his mom a bouquet of fresh flowers."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0799",
+    "hanzi": "现金",
+    "pinyin": "xiànjīn",
+    "meaning": {
+      "vi": "tiền mặt",
+      "en": "cash"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我今天没带现金，能刷卡吗？",
+      "pinyin": "Wǒ jīntiān méi dài xiànjīn, néng shuākǎ ma?",
+      "meaning": {
+        "vi": "Hôm nay tôi không mang tiền mặt, có thể quẹt thẻ không?",
+        "en": "I didn't bring cash today; can I pay by card?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0800",
+    "hanzi": "羡慕",
+    "pinyin": "xiànmù",
+    "meaning": {
+      "vi": "ngưỡng mộ; ghen tị",
+      "en": "to envy; to admire"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我很羡慕他会说三种语言。",
+      "pinyin": "Wǒ hěn xiànmù tā huì shuō sān zhǒng yǔyán.",
+      "meaning": {
+        "vi": "Tôi rất ngưỡng mộ anh ấy biết nói ba ngôn ngữ.",
+        "en": "I really admire that he can speak three languages."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk4_0201",
+    "hanzi": "丰富",
+    "pinyin": "fēngfù",
+    "meaning": {
+      "vi": "phong phú; dồi dào",
+      "en": "rich; abundant; to enrich"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这本书的内容非常丰富。",
+      "pinyin": "Zhè běn shū de nèiróng fēicháng fēngfù.",
+      "meaning": {
+        "vi": "Nội dung của cuốn sách này rất phong phú.",
+        "en": "The content of this book is very rich."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0202",
+    "hanzi": "风景",
+    "pinyin": "fēngjǐng",
+    "meaning": {
+      "vi": "phong cảnh; cảnh đẹp",
+      "en": "scenery; landscape"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这里的风景特别漂亮。",
+      "pinyin": "Zhèlǐ de fēngjǐng tèbié piàoliang.",
+      "meaning": {
+        "vi": "Phong cảnh ở đây đặc biệt đẹp.",
+        "en": "The scenery here is especially beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0203",
+    "hanzi": "分数",
+    "pinyin": "fēnshù",
+    "meaning": {
+      "vi": "điểm số; phân số",
+      "en": "score; grade; fraction"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她这次考试的分数很高。",
+      "pinyin": "Tā zhè cì kǎoshì de fēnshù hěn gāo.",
+      "meaning": {
+        "vi": "Điểm thi lần này của cô ấy rất cao.",
+        "en": "Her score on this exam is very high."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0204",
+    "hanzi": "分为",
+    "pinyin": "fēnwéi",
+    "meaning": {
+      "vi": "chia thành; phân thành",
+      "en": "to be divided into"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们班分为三个小组。",
+      "pinyin": "Wǒmen bān fēnwéi sān ge xiǎozǔ.",
+      "meaning": {
+        "vi": "Lớp chúng tôi chia thành ba nhóm nhỏ.",
+        "en": "Our class is divided into three small groups."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0205",
+    "hanzi": "否则",
+    "pinyin": "fǒuzé",
+    "meaning": {
+      "vi": "nếu không thì; bằng không",
+      "en": "otherwise; or else"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你快一点儿，否则要迟到了。",
+      "pinyin": "Nǐ kuài yìdiǎnr, fǒuzé yào chídào le.",
+      "meaning": {
+        "vi": "Bạn nhanh lên một chút, nếu không thì sẽ đến muộn đấy.",
+        "en": "Hurry up, otherwise we will be late."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0206",
+    "hanzi": "幅",
+    "pinyin": "fú",
+    "meaning": {
+      "vi": "bức (lượng từ cho tranh, ảnh, bản đồ)",
+      "en": "measure word for paintings, pictures, maps, etc."
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "墙上挂着一幅中国画。",
+      "pinyin": "Qiáng shang guàzhe yì fú Zhōngguóhuà.",
+      "meaning": {
+        "vi": "Trên tường treo một bức tranh Trung Quốc.",
+        "en": "A Chinese painting is hanging on the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0207",
+    "hanzi": "付",
+    "pinyin": "fù",
+    "meaning": {
+      "vi": "trả (tiền); thanh toán",
+      "en": "to pay"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我可以用手机付钱吗？",
+      "pinyin": "Wǒ kěyǐ yòng shǒujī fù qián ma?",
+      "meaning": {
+        "vi": "Tôi có thể dùng điện thoại để trả tiền không?",
+        "en": "Can I pay with my phone?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0208",
+    "hanzi": "符合",
+    "pinyin": "fúhé",
+    "meaning": {
+      "vi": "phù hợp; đáp ứng",
+      "en": "to conform to; to meet; to match"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他的条件完全符合要求。",
+      "pinyin": "Tā de tiáojiàn wánquán fúhé yāoqiú.",
+      "meaning": {
+        "vi": "Điều kiện của anh ấy hoàn toàn phù hợp với yêu cầu.",
+        "en": "His qualifications completely meet the requirements."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0209",
+    "hanzi": "父母",
+    "pinyin": "fùmǔ",
+    "meaning": {
+      "vi": "bố mẹ; cha mẹ",
+      "en": "parents"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "周末我常回家看望父母。",
+      "pinyin": "Zhōumò wǒ cháng huí jiā kànwàng fùmǔ.",
+      "meaning": {
+        "vi": "Cuối tuần tôi thường về nhà thăm bố mẹ.",
+        "en": "I often go home to visit my parents on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0210",
+    "hanzi": "父女",
+    "pinyin": "fùnǚ",
+    "meaning": {
+      "vi": "cha và con gái",
+      "en": "father and daughter"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这对父女的关系非常好。",
+      "pinyin": "Zhè duì fùnǚ de guānxi fēicháng hǎo.",
+      "meaning": {
+        "vi": "Quan hệ giữa hai cha con họ rất tốt.",
+        "en": "This father and daughter have a very good relationship."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0211",
+    "hanzi": "父亲",
+    "pinyin": "fùqīn",
+    "meaning": {
+      "vi": "bố; cha",
+      "en": "father"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我的父亲是一名医生。",
+      "pinyin": "Wǒ de fùqīn shì yì míng yīshēng.",
+      "meaning": {
+        "vi": "Bố tôi là một bác sĩ.",
+        "en": "My father is a doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0212",
+    "hanzi": "复印",
+    "pinyin": "fùyìn",
+    "meaning": {
+      "vi": "photocopy; sao chụp",
+      "en": "to photocopy"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请帮我复印两份文件。",
+      "pinyin": "Qǐng bāng wǒ fùyìn liǎng fèn wénjiàn.",
+      "meaning": {
+        "vi": "Làm ơn giúp tôi photocopy hai bản tài liệu.",
+        "en": "Please help me photocopy two copies of the document."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0213",
+    "hanzi": "复杂",
+    "pinyin": "fùzá",
+    "meaning": {
+      "vi": "phức tạp",
+      "en": "complicated; complex"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个问题比我想的复杂。",
+      "pinyin": "Zhè ge wèntí bǐ wǒ xiǎng de fùzá.",
+      "meaning": {
+        "vi": "Vấn đề này phức tạp hơn tôi nghĩ.",
+        "en": "This problem is more complicated than I thought."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0214",
+    "hanzi": "负责",
+    "pinyin": "fùzé",
+    "meaning": {
+      "vi": "chịu trách nhiệm; phụ trách; có trách nhiệm",
+      "en": "to be responsible for; in charge of; conscientious"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "王老师负责管理图书馆。",
+      "pinyin": "Wáng lǎoshī fùzé guǎnlǐ túshūguǎn.",
+      "meaning": {
+        "vi": "Thầy Vương phụ trách quản lý thư viện.",
+        "en": "Teacher Wang is in charge of managing the library."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0215",
+    "hanzi": "负责人",
+    "pinyin": "fùzérén",
+    "meaning": {
+      "vi": "người phụ trách",
+      "en": "person in charge"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你可以直接联系负责人。",
+      "pinyin": "Nǐ kěyǐ zhíjiē liánxì fùzérén.",
+      "meaning": {
+        "vi": "Bạn có thể trực tiếp liên hệ người phụ trách.",
+        "en": "You can contact the person in charge directly."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0216",
+    "hanzi": "父子",
+    "pinyin": "fùzǐ",
+    "meaning": {
+      "vi": "cha và con trai",
+      "en": "father and son"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他们父子俩都很喜欢运动。",
+      "pinyin": "Tāmen fùzǐ liǎ dōu hěn xǐhuan yùndòng.",
+      "meaning": {
+        "vi": "Hai cha con họ đều rất thích vận động.",
+        "en": "Both father and son like sports very much."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0217",
+    "hanzi": "改",
+    "pinyin": "gǎi",
+    "meaning": {
+      "vi": "sửa; thay đổi",
+      "en": "to change; to correct; to revise"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "老师把会议时间改到明天了。",
+      "pinyin": "Lǎoshī bǎ huìyì shíjiān gǎi dào míngtiān le.",
+      "meaning": {
+        "vi": "Thầy giáo đã đổi thời gian họp sang ngày mai rồi.",
+        "en": "The teacher changed the meeting time to tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0218",
+    "hanzi": "改变",
+    "pinyin": "gǎibiàn",
+    "meaning": {
+      "vi": "thay đổi; cải biến",
+      "en": "to change; to alter"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "下雨改变了我们的计划。",
+      "pinyin": "Xiàyǔ gǎibiàn le wǒmen de jìhuà.",
+      "meaning": {
+        "vi": "Trời mưa đã làm thay đổi kế hoạch của chúng tôi.",
+        "en": "The rain changed our plan."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0219",
+    "hanzi": "赶",
+    "pinyin": "gǎn",
+    "meaning": {
+      "vi": "đi gấp; kịp; đuổi",
+      "en": "to hurry; to rush to catch; to drive away"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们得早点儿出门去赶飞机。",
+      "pinyin": "Wǒmen děi zǎodiǎnr chūmén qù gǎn fēijī.",
+      "meaning": {
+        "vi": "Chúng ta phải ra ngoài sớm một chút để kịp chuyến bay.",
+        "en": "We have to leave early to catch the flight."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0220",
+    "hanzi": "敢",
+    "pinyin": "gǎn",
+    "meaning": {
+      "vi": "dám",
+      "en": "to dare"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她不敢一个人在晚上出门。",
+      "pinyin": "Tā bù gǎn yí ge rén zài wǎnshang chūmén.",
+      "meaning": {
+        "vi": "Cô ấy không dám ra ngoài một mình vào buổi tối.",
+        "en": "She dares not go out alone at night."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0221",
+    "hanzi": "感",
+    "pinyin": "gǎn",
+    "meaning": {
+      "vi": "cảm giác (hậu tố); tinh thần",
+      "en": "feeling; sense (suffix)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "爸爸在家让我觉得很有安全感。",
+      "pinyin": "Bàba zài jiā ràng wǒ juéde hěn yǒu ānquángǎn.",
+      "meaning": {
+        "vi": "Có bố ở nhà khiến tôi thấy rất có cảm giác an toàn.",
+        "en": "Having Dad at home makes me feel very safe."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0222",
+    "hanzi": "干",
+    "pinyin": "gān",
+    "meaning": {
+      "vi": "khô; đồ khô",
+      "en": "dry; dried"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "雨停了，外面的衣服已经干了。",
+      "pinyin": "Yǔ tíng le, wàimiàn de yīfu yǐjīng gān le.",
+      "meaning": {
+        "vi": "Mưa tạnh rồi, quần áo bên ngoài đã khô rồi.",
+        "en": "The rain has stopped and the clothes outside are already dry."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0223",
+    "hanzi": "干杯",
+    "pinyin": "gānbēi",
+    "meaning": {
+      "vi": "cạn ly; chúc mừng",
+      "en": "cheers; to drink a toast"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "为了我们的友谊，大家一起干杯！",
+      "pinyin": "Wèile wǒmen de yǒuyì, dàjiā yìqǐ gānbēi!",
+      "meaning": {
+        "vi": "Vì tình bạn của chúng ta, mọi người cùng cạn ly nào!",
+        "en": "To our friendship, let's toast together!"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0224",
+    "hanzi": "感动",
+    "pinyin": "gǎndòng",
+    "meaning": {
+      "vi": "cảm động; làm xúc động",
+      "en": "moved; touched; to move emotionally"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个故事让我非常感动。",
+      "pinyin": "Zhè ge gùshi ràng wǒ fēicháng gǎndòng.",
+      "meaning": {
+        "vi": "Câu chuyện này khiến tôi vô cùng cảm động.",
+        "en": "This story moved me very much."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0225",
+    "hanzi": "钢琴",
+    "pinyin": "gāngqín",
+    "meaning": {
+      "vi": "đàn piano; dương cầm",
+      "en": "piano"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "妹妹从小就开始学弹钢琴。",
+      "pinyin": "Mèimei cóng xiǎo jiù kāishǐ xué tán gāngqín.",
+      "meaning": {
+        "vi": "Em gái bắt đầu học chơi đàn piano từ nhỏ.",
+        "en": "My younger sister started learning to play the piano as a child."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0226",
+    "hanzi": "干活儿",
+    "pinyin": "gànhuór",
+    "meaning": {
+      "vi": "làm việc (tay chân); lao động",
+      "en": "to work (manual labor); to do chores"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "爷爷虽然退休了，但还喜欢干活儿。",
+      "pinyin": "Yéye suīrán tuìxiū le, dàn hái xǐhuan gànhuór.",
+      "meaning": {
+        "vi": "Ông nội tuy đã nghỉ hưu nhưng vẫn thích làm việc.",
+        "en": "Although Grandpa has retired, he still likes doing work around the house."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0227",
+    "hanzi": "赶紧",
+    "pinyin": "gǎnjǐn",
+    "meaning": {
+      "vi": "mau lên; vội vàng; nhanh chóng",
+      "en": "hurriedly; quickly; right away"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "天快黑了，我们赶紧回家吧。",
+      "pinyin": "Tiān kuài hēi le, wǒmen gǎnjǐn huí jiā ba.",
+      "meaning": {
+        "vi": "Trời sắp tối rồi, chúng ta mau về nhà thôi.",
+        "en": "It is getting dark; let's hurry home."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0228",
+    "hanzi": "感觉",
+    "pinyin": "gǎnjué",
+    "meaning": {
+      "vi": "cảm thấy; cảm giác",
+      "en": "feeling; sense; to feel"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "休息以后，我感觉舒服多了。",
+      "pinyin": "Xiūxi yǐhòu, wǒ gǎnjué shūfu duō le.",
+      "meaning": {
+        "vi": "Sau khi nghỉ ngơi, tôi cảm thấy thoải mái hơn nhiều rồi.",
+        "en": "After resting, I feel much more comfortable."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0229",
+    "hanzi": "赶快",
+    "pinyin": "gǎnkuài",
+    "meaning": {
+      "vi": "nhanh lên; mau chóng",
+      "en": "quickly; right away; hurry up"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "要迟到了，你赶快起床吧。",
+      "pinyin": "Yào chídào le, nǐ gǎnkuài qǐchuáng ba.",
+      "meaning": {
+        "vi": "Sắp muộn rồi, bạn nhanh chóng dậy đi.",
+        "en": "You are going to be late; get up quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0230",
+    "hanzi": "感情",
+    "pinyin": "gǎnqíng",
+    "meaning": {
+      "vi": "tình cảm; cảm xúc",
+      "en": "feeling; emotion; affection; relationship"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他们俩认识很多年了，感情很好。",
+      "pinyin": "Tāmen liǎ rènshi hěn duō nián le, gǎnqíng hěn hǎo.",
+      "meaning": {
+        "vi": "Hai người họ quen nhau nhiều năm rồi, tình cảm rất tốt.",
+        "en": "The two of them have known each other for many years and have a very good relationship."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0231",
+    "hanzi": "感人",
+    "pinyin": "gǎnrén",
+    "meaning": {
+      "vi": "cảm động; lay động lòng người",
+      "en": "touching; moving"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "昨晚看的那部电影非常感人。",
+      "pinyin": "Zuówǎn kàn de nà bù diànyǐng fēicháng gǎnrén.",
+      "meaning": {
+        "vi": "Bộ phim tối qua xem rất cảm động.",
+        "en": "The movie we watched last night was very touching."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0232",
+    "hanzi": "赶上",
+    "pinyin": "gǎnshàng",
+    "meaning": {
+      "vi": "kịp; đuổi kịp; bắt kịp",
+      "en": "to catch up with; to catch (a bus, train, etc.)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们刚好赶上了最后一班车。",
+      "pinyin": "Wǒmen gānghǎo gǎnshàng le zuìhòu yì bān chē.",
+      "meaning": {
+        "vi": "Chúng tôi vừa kịp chuyến xe cuối cùng.",
+        "en": "We caught the last bus just in time."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0233",
+    "hanzi": "感受",
+    "pinyin": "gǎnshòu",
+    "meaning": {
+      "vi": "cảm nhận; trải nghiệm",
+      "en": "to feel; to experience; feeling"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "旅行后，请说说你的感受。",
+      "pinyin": "Lǚxíng hòu, qǐng shuōshuo nǐ de gǎnshòu.",
+      "meaning": {
+        "vi": "Sau chuyến du lịch, hãy chia sẻ cảm nhận của bạn nhé.",
+        "en": "After the trip, please share your feelings."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0234",
+    "hanzi": "感谢",
+    "pinyin": "gǎnxiè",
+    "meaning": {
+      "vi": "cảm ơn; biết ơn",
+      "en": "to thank; grateful; gratitude"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "非常感谢你一直以来的帮助。",
+      "pinyin": "Fēicháng gǎnxiè nǐ yìzhí yǐlái de bāngzhù.",
+      "meaning": {
+        "vi": "Vô cùng cảm ơn sự giúp đỡ của bạn bấy lâu nay.",
+        "en": "Thank you very much for your help all along."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0235",
+    "hanzi": "高价",
+    "pinyin": "gāojià",
+    "meaning": {
+      "vi": "giá cao",
+      "en": "high price"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "不要在网上高价买旧手机。",
+      "pinyin": "Bú yào zài wǎngshang gāojià mǎi jiù shǒujī.",
+      "meaning": {
+        "vi": "Đừng mua điện thoại cũ giá cao trên mạng.",
+        "en": "Do not buy used phones online at a high price."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0236",
+    "hanzi": "高考",
+    "pinyin": "gāokǎo",
+    "meaning": {
+      "vi": "kỳ thi tuyển sinh đại học (Trung Quốc)",
+      "en": "college entrance exam (in China)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他每天都在认真准备高考。",
+      "pinyin": "Tā měi tiān dōu zài rènzhēn zhǔnbèi gāokǎo.",
+      "meaning": {
+        "vi": "Mỗi ngày cậu ấy đều nghiêm túc chuẩn bị cho kỳ thi đại học.",
+        "en": "He is earnestly preparing for the college entrance exam every day."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0237",
+    "hanzi": "高速",
+    "pinyin": "gāosù",
+    "meaning": {
+      "vi": "tốc độ cao; cao tốc",
+      "en": "high-speed; expressway"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们开车走高速公路去上海。",
+      "pinyin": "Wǒmen kāichē zǒu gāosù gōnglù qù Shànghǎi.",
+      "meaning": {
+        "vi": "Chúng tôi lái xe đi đường cao tốc đến Thượng Hải.",
+        "en": "We drove on the expressway to Shanghai."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0238",
+    "hanzi": "高温",
+    "pinyin": "gāowēn",
+    "meaning": {
+      "vi": "nhiệt độ cao",
+      "en": "high temperature"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "夏天高温天气要多喝水。",
+      "pinyin": "Xiàtiān gāowēn tiānqì yào duō hē shuǐ.",
+      "meaning": {
+        "vi": "Mùa hè trời nắng nóng nhiệt độ cao cần uống nhiều nước.",
+        "en": "Drink plenty of water during hot, high-temperature summer weather."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0239",
+    "hanzi": "高于",
+    "pinyin": "gāoyú",
+    "meaning": {
+      "vi": "cao hơn",
+      "en": "higher than; above"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "今年夏天的气温高于往年。",
+      "pinyin": "Jīnnián xiàtiān de qìwēn gāoyú wǎngnián.",
+      "meaning": {
+        "vi": "Nhiệt độ mùa hè năm nay cao hơn những năm trước.",
+        "en": "This summer's temperature is higher than in previous years."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0240",
+    "hanzi": "各",
+    "pinyin": "gè",
+    "meaning": {
+      "vi": "mỗi; các",
+      "en": "each; every; various"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "各国的学生都在这里学习中文。",
+      "pinyin": "Gè guó de xuésheng dōu zài zhèlǐ xuéxí Zhōngwén.",
+      "meaning": {
+        "vi": "Học sinh các nước đều học tiếng Trung ở đây.",
+        "en": "Students from various countries all study Chinese here."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0241",
+    "hanzi": "胳膊",
+    "pinyin": "gēbo",
+    "meaning": {
+      "vi": "cánh tay",
+      "en": "arm"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我昨天打球时伤了右胳膊。",
+      "pinyin": "Wǒ zuótiān dǎ qiú shí shāng le yòu gēbo.",
+      "meaning": {
+        "vi": "Hôm qua lúc chơi bóng tôi bị đau cánh tay phải.",
+        "en": "I hurt my right arm while playing ball yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0242",
+    "hanzi": "各地",
+    "pinyin": "gèdì",
+    "meaning": {
+      "vi": "khắp nơi; các nơi",
+      "en": "various places; everywhere"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "春节能吃到各地的特色小吃。",
+      "pinyin": "Chūnjié néng chīdào gèdì de tèsè xiǎochī.",
+      "meaning": {
+        "vi": "Dịp Tết có thể ăn được các món ăn vặt đặc sản của khắp nơi.",
+        "en": "During the Spring Festival, you can eat local snacks from various places."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0243",
+    "hanzi": "各个",
+    "pinyin": "gègè",
+    "meaning": {
+      "vi": "từng cái; từng; mọi",
+      "en": "each; every; individual"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "公司各个部门都在忙着开会。",
+      "pinyin": "Gōngsī gègè bùmén dōu zài mángzhe kāihuì.",
+      "meaning": {
+        "vi": "Từng phòng ban trong công ty đều đang bận họp.",
+        "en": "Every department in the company is busy having meetings."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0244",
+    "hanzi": "更加",
+    "pinyin": "gèngjiā",
+    "meaning": {
+      "vi": "càng; càng thêm; hơn nữa",
+      "en": "even more; all the more"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "有了地铁，出行变得更加方便了。",
+      "pinyin": "Yǒu le dìtiě, chūxíng biàn de gèngjiā fāngbiàn le.",
+      "meaning": {
+        "vi": "Có tàu điện ngầm rồi, việc đi lại trở nên càng tiện lợi hơn.",
+        "en": "With the subway, getting around has become even more convenient."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0245",
+    "hanzi": "歌声",
+    "pinyin": "gēshēng",
+    "meaning": {
+      "vi": "tiếng hát",
+      "en": "singing voice; sound of singing"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "教室里传出学生们快乐的歌声。",
+      "pinyin": "Jiàoshì lǐ chuánchū xuéshengmen kuàilè de gēshēng.",
+      "meaning": {
+        "vi": "Từ trong lớp học vang ra tiếng hát vui vẻ của học sinh.",
+        "en": "Happy singing voices from the students came out of the classroom."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0246",
+    "hanzi": "歌手",
+    "pinyin": "gēshǒu",
+    "meaning": {
+      "vi": "ca sĩ",
+      "en": "singer"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这位年轻的歌手非常受欢迎。",
+      "pinyin": "Zhè wèi niánqīng de gēshǒu fēicháng shòu huānyíng.",
+      "meaning": {
+        "vi": "Ca sĩ trẻ này rất được yêu thích.",
+        "en": "This young singer is very popular."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0247",
+    "hanzi": "各位",
+    "pinyin": "gèwèi",
+    "meaning": {
+      "vi": "quý vị; các vị; mọi người",
+      "en": "everyone; ladies and gentlemen"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "欢迎各位朋友来到我们的城市。",
+      "pinyin": "Huānyíng gèwèi péngyou láidào wǒmen de chéngshì.",
+      "meaning": {
+        "vi": "Chào mừng các bạn đến với thành phố của chúng tôi.",
+        "en": "Welcome, everyone, to our city."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0248",
+    "hanzi": "各种",
+    "pinyin": "gèzhǒng",
+    "meaning": {
+      "vi": "các loại; nhiều loại",
+      "en": "all kinds of; various"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "超市里卖着各种各样的水果。",
+      "pinyin": "Chāoshì lǐ màizhe gèzhǒng gèyàng de shuǐguǒ.",
+      "meaning": {
+        "vi": "Trong siêu thị bán đủ các loại trái cây.",
+        "en": "The supermarket sells all kinds of fruit."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0249",
+    "hanzi": "共",
+    "pinyin": "gòng",
+    "meaning": {
+      "vi": "tổng cộng; cùng; chung",
+      "en": "in total; altogether; together; to share"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们这个小组共有十名同学。",
+      "pinyin": "Wǒmen zhè ge xiǎozǔ gòng yǒu shí míng tóngxué.",
+      "meaning": {
+        "vi": "Nhóm nhỏ của chúng tôi có tổng cộng mười bạn học.",
+        "en": "Our small group has ten classmates in total."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0250",
+    "hanzi": "工厂",
+    "pinyin": "gōngchǎng",
+    "meaning": {
+      "vi": "nhà máy; xí nghiệp",
+      "en": "factory"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他爸爸在这家工厂工作十年了。",
+      "pinyin": "Tā bàba zài zhè jiā gōngchǎng gōngzuò shí nián le.",
+      "meaning": {
+        "vi": "Bố cậu ấy đã làm việc ở nhà máy này mười năm rồi.",
+        "en": "His father has worked at this factory for ten years."
+      }
+    }
+  }
+]
