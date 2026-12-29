@@ -80,6 +80,9 @@ function wander(): Target[] {
   return near;
 }
 
+/** The numbers of the open doors. */
+const openOnes = (): string => doors.filter(d => d.open).map(d => d.number).join(', ');
+
 const inWell = (): Focus => ({ x: 0, y: 1.3, z: 0, d: 7.4, side: .22, yaw: me.r + Math.PI + .95 });
 const teaSign = (): Focus => ({ x: SIGNS.tea[0], y: 1.6, z: SIGNS.tea[1], d: 6, side: .2, yaw: Math.atan2(MID.x - SIGNS.tea[0], MID.z - SIGNS.tea[1]) });
 
@@ -148,8 +151,8 @@ const STEPS: Record<string, Step> = {
   thanks: { who: 'villager', line: lineOf('thanks'), hear: true, talk: true, next: 'cards', focus: () => beside('villager'), enter: () => { putSigns('包子'); seen('谢谢'); }, read: true },
   cards: { who: 'wukong', say: V('Những chữ này là của bạn. Mai quay lại nhé: cổng làng sẽ hỏi thăm chúng!', 'These words are yours. Come back tomorrow: the village gate will ask after them!'), card: () => wonCard(g.won, g), enter: () => { putSigns('包子'); sfx.win(); }, read: true, next: 'free' },
   free: {
-    who: 'wukong', enter: () => putSigns('包子'), go: wander, max: 5,
-    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V('Bốn cửa đã mở: 一, 二, 三 và 四! Vào đó, hoặc đi dạo quanh làng.', 'Doors 一, 二, 三 and 四 are open! Go in, or wander around the village.'),
+    who: 'wukong', enter: () => putSigns('包子'), go: wander, max: 9,
+    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V(`Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, `Open doors: ${openOnes()}. Go in, or wander around the village.`),
     buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };

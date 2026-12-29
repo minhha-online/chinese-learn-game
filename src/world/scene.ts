@@ -104,7 +104,8 @@ export const token = M(world, hanziGeo('水'), glow(), 9, 1.5, -20.2, 0, 0, 0, 1
 export const runaway = M(world, hanziGeo('水'), new THREE.MeshToonMaterial({ color: 0xffb43a, gradientMap: ramp, emissive: 0xff7a1a, emissiveIntensity: .6 }), 0, 1.4, 0, 0, 0, 0, 1.1); runaway.visible = false;
 
 const beamMat = new THREE.MeshBasicMaterial({ color: 0xffe08a, transparent: true, opacity: .13, depthWrite: false, side: THREE.DoubleSide, fog: false });
-export const markers = Array.from({ length: 5 }, () => {
+/** As many as the square may mark at once: seven doors, the mouth, and one more. */
+export const markers = Array.from({ length: 9 }, () => {
   const g = G(world);
   M(g, ring(.95, .06, 36), mat(0xffcf3a, { glow: .8 }), 0, .06, 0, Math.PI / 2).castShadow = false;
   g.userData.tip = M(g, cone(.24, .5, 4), mat(0xffcf3a, { glow: .8 }), 0, 2.4, 0, Math.PI);

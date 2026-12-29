@@ -13,6 +13,9 @@ import { enterMountain, onHome } from './stages/mountain';
 import { enterCloud, onLeaveCloud } from './stages/cloud';
 import { enterHouse, onLeaveHouse } from './stages/house';
 import { enterMarket, onLeaveMarket } from './stages/market';
+import { enterWorkshop, onLeaveWorkshop } from './stages/workshop';
+import { enterDay, onLeaveDay } from './stages/day';
+import { enterEgg, onLeaveEgg } from './stages/egg';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
 import { drawForge, tickForge } from './play/forge';
@@ -24,13 +27,16 @@ const $ = (id: string): HTMLElement => document.getElementById(id)!;
 const STEP = 1 / 60;
 
 /** The place behind each open door. */
-const BEHIND: Record<string, () => void> = { 一: enterMountain, 二: enterCloud, 三: enterHouse, 四: enterMarket };
+const BEHIND: Record<string, () => void> = { 一: enterMountain, 二: enterCloud, 三: enterHouse, 四: enterMarket, 五: enterWorkshop, 六: enterDay, 七: enterEgg };
 onDoor(n => BEHIND[n]?.());
 onHome(() => enterSquare());
 onLeaveCloud(() => enterSquare());
 onLeaveHouse(() => enterSquare());
 onLeaveMarket(() => enterSquare());
-const AWAY: Record<string, () => void> = { mountain: enterMountain, cloud: enterCloud, house: enterHouse, market: enterMarket };
+onLeaveWorkshop(() => enterSquare());
+onLeaveDay(() => enterSquare());
+onLeaveEgg(() => enterSquare());
+const AWAY: Record<string, () => void> = { mountain: enterMountain, cloud: enterCloud, house: enterHouse, market: enterMarket, workshop: enterWorkshop, day: enterDay, egg: enterEgg };
 /** Goes on where the player left the game. */
 function resume(): void { (AWAY[save.at.here ?? ''] ?? enterSquare)(); }
 
@@ -53,7 +59,7 @@ function step(): void {
   } else if (g.scene === 'play') {
     tickQuest(STEP); tickPad(STEP); here().tick(STEP); tickCrowd(STEP); tickForge(STEP);
     for (const k in keyed) if (hit.has(k)) { hit.delete(k); keyed[k](); break; }
-    for (let i = 0; i < 5; i++) if (hit.has('Digit' + (i + 1))) { const o = targets()[i]; if (o) me.goal = { x: o.x, z: o.z, o }; }
+    for (let i = 0; i < 9; i++) if (hit.has('Digit' + (i + 1))) { const o = targets()[i]; if (o) me.goal = { x: o.x, z: o.z, o }; }
     walk(STEP);
   }
   takeTap(); lookAround(); moveBits(STEP); follow(STEP); camera(STEP); hit.clear();
