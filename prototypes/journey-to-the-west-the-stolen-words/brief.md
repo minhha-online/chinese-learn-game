@@ -7,6 +7,7 @@
 - "Leave speaking out, i will test by my self"
 - "If don't need words data now"
 - Answers: "you pick, bright shadow-puppet look"
+- After play: "No voice." "I have words data in assets. Have you follow that"
 
 **Pitch:** Win back the world's stolen words by hearing, reading, writing and building Chinese on a glowing shadow-puppet stage. *(guessed)*
 
@@ -49,6 +50,7 @@ Stages 1 and 2 are gentle: a wrong answer gets a joke and another try. In stage 
 - [x] Camp market that reviews your weakest words
 - [x] Separate listening, reading and writing scores per word, saved in the browser
 - [x] Vietnamese help with an English switch
+- [x] A recorded Chinese voice, normal and slow, on every device
 
 ## Your systems
 - adventure with many stages · in the slice *(guessed)*

@@ -19,6 +19,7 @@
 <script src="config.js"></script>
 <script src="vendor/hanzi-data.js"></script>
 <script src="words.js"></script>
+<script src="voice.js"></script>
 <script src="puppets.js"></script>
 <script>
 'use strict';
@@ -113,13 +114,13 @@ addEventListener('pointercancel', e => { if (e.isPrimary) queue.push({ k: 'cance
 canvas.addEventListener('contextmenu', e => e.preventDefault());
 addEventListener('blur', () => down.clear());
 
-// ---- Sound, and the device's own Chinese voice ------------------------------------------------
+// ---- Sound, the recorded Chinese voice (voice.js), and the device's own voice for a word with no recording ------------------------------------------------
 let audio = null, muted = false, voice = null;
 function startAudio() {
   if (!audio) { const ac = window.GAME_AUDIO || new (window.AudioContext || window.webkitAudioContext)(); const out = ac.createGain(); out.gain.value = muted ? 0 : tune.volume; out.connect(ac.destination); audio = { ac, out }; }
   if (audio.ac.state === 'suspended') audio.ac.resume();
 }
-function setMuted(m) { muted = m; if (audio) audio.out.gain.value = m ? 0 : tune.volume; if (m && window.speechSynthesis) speechSynthesis.cancel(); }
+function setMuted(m) { muted = m; if (audio) audio.out.gain.value = m ? 0 : tune.volume; if (m && playing && playing.stop) { playing.stop(); playing = null; } if (m && window.speechSynthesis) speechSynthesis.cancel(); }
 addEventListener('tune', () => setMuted(muted));
 function pluck(f, dur = .5, type = 'triangle', vol = .3, wait = 0) {
   if (!audio || muted) return; const t = audio.ac.currentTime + wait;
@@ -136,10 +137,19 @@ function findVoice() {
   const rank = v => (/CN|Hans/i.test(v.lang) ? 2 : 0) + (v.localService ? 1 : 0); voice = v.sort((a, b) => rank(b) - rank(a))[0] || null;
 }
 if (window.speechSynthesis) { findVoice(); speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', findVoice); }
-const canHear = () => !!voice && !muted;
+const canHear = hz => !muted && (hz in VOICE || !!voice);
+const clips = {}; let playing = null; // decoded recordings, and the one now sounding
+function playClip(hz, slow) {
+  if (!audio) return; const key = hz + (slow ? '/slow' : ''), ask = playing = {}, start = buf => { // a newer line replaces an older one still decoding
+    if (playing !== ask || muted) return; const s = audio.ac.createBufferSource(), g = audio.ac.createGain(); g.gain.value = 1.8; s.buffer = buf; s.connect(g).connect(audio.out); s.start(); ask.stop = () => s.stop(); };
+  if (clips[key]) return start(clips[key]);
+  const raw = Uint8Array.from(atob(VOICE[hz][slow ? 1 : 0]), c => c.charCodeAt(0)).buffer;
+  audio.ac.decodeAudioData(raw, buf => { clips[key] = buf; start(buf); }, () => events.push('novoice ' + hz));
+}
 let talkT = 0; // seconds a mouth or an ear keeps moving
 function say(hz, slow) {
-  talkT = .5 + [...hz].length * .28 * (slow ? 1.6 : 1); events.push('say ' + hz); if (!canHear()) return;
+  talkT = .5 + [...hz].length * .28 * (slow ? 1.6 : 1); events.push('say ' + hz); if (playing && playing.stop) playing.stop(); playing = null; if (!canHear(hz)) return;
+  if (hz in VOICE) return playClip(hz, slow);
   speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(hz); u.voice = voice; u.lang = voice.lang; u.rate = slow ? tune.slow_rate : tune.voice_rate; speechSynthesis.speak(u);
 }
 const pyOf = hz => LINES[hz] ? LINES[hz].py : WORDS[hz].py, meanOf = hz => T(LINES[hz] || WORDS[hz]);
@@ -553,13 +563,13 @@ function panel() {
   if (b.k === 'cards') { text(T(V('Nói to từng chữ rồi đi tiếp.', 'Say each one aloud, then move on.')), X, 622, 24, '#ffe9c4'); return; }
   if (!reveal) {
     fitText(T(d.q), X, 572, 23, '#ffcf5a', MAX, 'center', FONT, 'bold');
-    if (b.k === 'listen') { if (canHear()) { const on = talkT > 0; for (let i = 0; i < 13; i++) { const h = on ? 8 + Math.abs(Math.sin(r.t * 9 + i * .9)) * 32 : 6; ctx.fillStyle = on ? '#ffcf5a' : '#8f4a58'; ctx.fillRect(X - 98 + i * 16, 624 - h / 2, 8, h); } } else { fitText(pyOf(d.line), X, 618, 32, '#fff4d2', MAX); text(T(muted ? V('Đang tắt tiếng: đọc phiên âm thay cho giọng nói', 'Muted: read the sound instead') : V('Máy này không có giọng tiếng Trung: đọc phiên âm', 'No Chinese voice on this device: read the sound')), X, 654, 17, '#e8b9a0'); } }
+    if (b.k === 'listen') { if (canHear(d.line)) { const on = talkT > 0; for (let i = 0; i < 13; i++) { const h = on ? 8 + Math.abs(Math.sin(r.t * 9 + i * .9)) * 32 : 6; ctx.fillStyle = on ? '#ffcf5a' : '#8f4a58'; ctx.fillRect(X - 98 + i * 16, 624 - h / 2, 8, h); } } else { fitText(pyOf(d.line), X, 618, 32, '#fff4d2', MAX); text(T(muted ? V('Đang tắt tiếng: đọc phiên âm thay cho giọng nói', 'Muted: read the sound instead') : V('Máy này không có giọng tiếng Trung: đọc phiên âm', 'No Chinese voice on this device: read the sound')), X, 654, 17, '#e8b9a0'); } }
     if (b.k === 'write' && !r.toast) { const ch = b.w.ch, w = WORDS[ch] || WORDS[d.w]; if (r.kind !== 'boss') text(`${b.w.cur}/${b.w.n}  ·  ${d.w.length > 1 ? '' : w.py + '  ·  '}${T(V('kéo từ chấm đỏ', 'drag from the red dot'))}`, X, 622, 21, '#ffe9c4'); else text(T(V('Viết theo trí nhớ!', 'From memory!')), X, 622, 21, '#ffe9c4'); }
     if (b.k === 'build' && !r.toast) text(T(V('Chạm va li để đưa chữ lên. Chạm lại để lấy xuống.', 'Tap a suitcase to place its word. Tap again to take it back.')), X, 622, 20, '#ffe9c4');
   } else {
     const py = LINES[hz] || WORDS[hz] ? pyOf(hz) : ''; if (easyPy || b.miss || b.k === 'talk' || b.k === 'write' && r.kind !== 'boss') fitText(py, X, 566, 22, '#ffcf5a', MAX); hanzi(hz, X, 613, 56, '#fff4d2'); if (py) fitText(b.k === 'talk' && d.say ? T(d.say) : meanOf(hz), X, 668, 22, '#ffe9c4', MAX);
   }
-  if (r.toast) wrap(T(r.toast), X, b.k === 'listen' && !canHear() ? 690 : 640, b.k === 'listen' && !canHear() ? 18 : 21, '#ffb0a0', 720);
+  if (r.toast) wrap(T(r.toast), X, b.k === 'listen' && !canHear(d.line) ? 690 : 640, b.k === 'listen' && !canHear(d.line) ? 18 : 21, '#ffb0a0', 720);
 }
 function wrap(s, x, y, size, col, max) { ctx.font = ` ${size}px ${FONT}`; const out = ['']; for (const w of s.split(' ')) { const l = out[out.length - 1], n = l ? l + ' ' + w : w; if (ctx.measureText(n).width > max && l) out.push(w); else out[out.length - 1] = n; } out.forEach((l, i) => text(l, x, y + (i - (out.length - 1) / 2) * size * 1.35, size, col)); }
 function drawBits() { for (const p of bits) { ctx.globalAlpha = clamp(p.t * 1.6, 0, 1); cut(ctx, p.k, p.x, p.y, p.s, p.r, p.c); } ctx.globalAlpha = 1; }
