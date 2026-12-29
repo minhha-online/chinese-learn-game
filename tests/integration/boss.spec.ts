@@ -144,7 +144,10 @@ test('the mouth counts the doors still to do, opens when all are done, and stays
     await putSave(tab, { ...saveAt(null, { words: player(stages.slice(0, n)) }), at: { square: 'free', here: 'square', ...Object.fromEntries(stages.slice(0, n).map(s => [s, 'done'])) } });
     const p = new Player(tab); await p.open('scene=play&render=cheap'); const s = await p.state(), i = s.targets.findIndex(t => t.id === 'mouth');
     if (open) { expect((await p.save()).at.boss_open).toBe('1'); await p.walkTo(i); expect((await p.state()).quest).toBe('bo_intro'); await p.shot('mouth-inside'); }
-    else expect((await p.save()).at.boss_open, `${n} doors done`).toBeUndefined();
+    else {
+      expect((await p.save()).at.boss_open, `${n} doors done`).toBeUndefined();
+      if (n === 3 && i >= 0) { await p.walkTo(i); await p.key('Enter'); await p.wait(60); expect(await tab.locator('#say').innerText()).toContain('4'); await p.shot('mouth-shut'); }
+    }
     await tab.close();
   }
 });
@@ -215,4 +218,11 @@ test.describe('with taps only, on a phone', () => {
 test('help is bitten in round 5, and grows back after one slip', async ({ page }) => {
   await putSave(page, saveAt('bo_5_1', { at: { boss_deal: DEAL, boss_lamps: '3' } })); const p = new Player(page); await p.open('scene=play&render=cheap'); await p.wait(500);
   const draw = page.getByRole('button', { name: 'Vẽ giúp một nét' }); expect((await p.state()).pad).toBeTruthy(); expect(await draw.count()).toBe(0); await wrong(p); expect(await draw.count()).toBe(1); expect(await lamps(p)).toBe(2);
+});
+
+test('after the end the mouth is a tiny cinema, and the film can be seen again', async ({ page }) => {
+  await putSave(page, { ...saveAt(null), at: { ...DONE, square: 'free', here: 'square', boss: 'bo_end', boss_open: '1', boss_done: '1', boss_deal: DEAL, boss_fell: '2' } }); const p = new Player(page); await p.open('scene=play');
+  const i = (await p.state()).targets.findIndex(t => t.id === 'mouth'); expect(i).toBeGreaterThanOrEqual(0); await page.evaluate(n => { window.game!.press('Digit' + (n + 1)); window.game!.step(330); }, i); await p.shot('village-after');
+  for (let k = 0; k < 20 && (await p.state()).quest === 'free'; k++) await p.wait(40); expect((await p.state()).quest).toBe('bo_lobby');
+  await p.key('Enter'); await p.key('Enter'); for (let k = 0; k < 10; k++) await film(p); expect((await p.state()).quest).toBe('bo_roll'); await p.key('Enter'); expect((await p.state()).quest).toBe('bo_lobby'); expect(p.errors).toEqual([]);
 });

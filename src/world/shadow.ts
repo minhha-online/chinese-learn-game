@@ -134,7 +134,7 @@ const sticks = [0, 1, 2].map(() => { const l = lit(330, 300), g = G(world); M(g,
 /** Words that have a picture to name. */
 export const NAMED = ['猫', '鸡蛋', '火车', '飞机', '书', '桌子', '椅子', '杯子'];
 /** Puts a puppet on its stick somewhere. */
-export function putStick(i: number, id: string, x: number, z: number): void { const { g, c, tex } = sticks[i]; paper(c, 330, 300, 0); puppet(c, id, 165 + (id === 'sell' || id === 'pay' || id === 'eat' ? 14 : 0), id === 'plane' ? 170 : 276, .3, id === 'again' || id === 'hide' ? 1.02 : id === 'train' ? 1.05 : 1.2); tex.needsUpdate = true; g.position.set(x, 0, z); g.visible = true; }
+export function putStick(i: number, id: string, x: number, z: number): void { const { g, c, tex } = sticks[i]; paper(c, 330, 300, 0); puppet(c, id, 165 + (id === 'sell' || id === 'pay' || id === 'eat' ? 14 : 0), id === 'plane' ? 170 : 276, .3, id === 'again' || id === 'hide' ? 1.02 : id === 'train' || id === '火车' || id === '飞机' ? 1.03 : 1.2); tex.needsUpdate = true; g.position.set(x, 0, z); g.visible = true; }
 let drawn = -1;
 /** Draws a scene, about twenty times a second. i: from 0; ten scenes. */
 export function drawFilm(i: number, n: Now, t: number): void { screen.visible = true; if (Math.abs(t - drawn) < .045) return; drawn = t; const c = show.c; paper(c, W, H, t); cut(c, 'rgba(120,70,40,.45)', () => c.rect(0, GROUND, W, H - GROUND), 0); SCENES[i]?.(c, n); show.tex.needsUpdate = true; }
