@@ -1,0 +1,112 @@
+# The one-shot's small check (check-run/1).
+# Written by one-shot-check.sh --record: the results are /prototype's reading of
+# evidence/self-check.tsv; never edited by hand.
+kind: check-run/1
+engine: web
+browser: "HeadlessChrome/159.0.0.0"
+time: "2026-12-29 02:02:59"
+checks:
+  - id: boots
+    result: pass
+    evidence:
+      - "evidence/self-check.tsv"
+  - id: shot
+    result: pass
+    evidence:
+      - "evidence/play.png"
+  - id: outlines
+    result: pass
+    evidence:
+      - "evidence/figures.png"
+  - id: brief-words
+    result: pass
+    evidence:
+      - "evidence/brief-words.tsv"
+  - id: emoji
+    result: pass
+    evidence:
+      - "evidence/self-check.tsv"
+  - id: nearest-game
+    result: pass
+    evidence:
+      - "evidence/nearest-game.txt"
+brief_checklist:
+  - id: L1
+    result: pass
+    evidence: "evidence/figures.png"
+    item: "Look: full 3D world, rounded low-detail shapes in jade, red and gold, dark edges and carved patterns on the clothes"
+  - id: L2
+    result: pass
+    evidence: "evidence/title-full.png"
+    item: "Palette: amber to rose sky, green valley, vermilion and jade heroes, lantern light *(guessed)*"
+  - id: L3
+    result: pass
+    evidence: "evidence/figures.png"
+    item: "References: the original novel and shadow puppetry patterns. Every figure modelled, no emoji."
+  - id: L4
+    result: pass
+    evidence: "evidence/village-full.png"
+    item: "View: 3D · Camera: behind and above Wukong, drag to turn"
+  - id: F1
+    result: pass
+    evidence: "evidence/village-full.png"
+    item: "A 3D village to walk in, by tap or by keys, with a camera you can turn"
+  - id: F2
+    result: pass
+    evidence: "evidence/village-full.png"
+    item: "Wukong, Pigsy, Tripitaka, Sandy and the villager as 3D figures; the friends follow"
+  - id: F3
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "Listening: walk to what the villager asks for"
+  - id: F4
+    result: pass
+    evidence: "evidence/read.png"
+    item: "Reading: real signposts at a fork in the road"
+  - id: F5
+    result: pass
+    evidence: "evidence/write.png"
+    item: "Writing: strokes checked on a flat panel, and water rises in the well"
+  - id: F6
+    result: pass
+    evidence: "evidence/build.png"
+    item: "Sentence building: 请喝水"
+  - id: F7
+    result: pass
+    evidence: "evidence/cards.png"
+    item: "Recorded voice, word scores, Vietnamese and English"
+  - id: M1
+    result: pass
+    evidence: "evidence/title-full.png"
+    item: "Wukong and his friends enter a quiet village at dusk."
+  - id: M2
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "The old villager calls out 我想喝水 beside a dry well."
+  - id: M3
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "You walk past the fire and the stone to the bucket of water."
+  - id: M4
+    result: pass
+    evidence: "evidence/read.png"
+    item: "Two signposts say 火 and 水, and you take the right road."
+  - id: C1
+    result: pass
+    evidence: "evidence/listen.png"
+    item: "Gentle: a wrong choice gets a joke and another try."
+  - id: C2
+    result: pass
+    evidence: "evidence/cards.png"
+    item: "Clean answers are counted at the end."
+  - id: C3
+    result: not_run
+    mark: not assessed
+    why: "a mark in the brief, not a line to check"
+    item: "*(provisional)*"
+measures:
+  - id: step-time
+    value: 1.900
+    unit: ms
+    by: browser
+    detail: "mean 0.057 ms, slowest 1.900 ms, 428 steps"

@@ -1,0 +1,18 @@
+L1	pass	evidence/figures.png	rounded figures, dark edges, patterned cloth
+L2	pass	evidence/title-full.png	amber sky, green valley, vermilion and jade
+L3	pass	evidence/figures.png	own models, no emoji
+L4	pass	evidence/village-full.png	camera behind and above, turned by a drag
+F1	pass	evidence/village-full.png	walked by keys and by taps in a scripted run
+F2	pass	evidence/village-full.png	five figures, friends beside Wukong
+F3	pass	evidence/listen.png	three marked things to walk to
+F4	pass	evidence/read.png	two signposts
+F5	pass	evidence/write.png	drawn with a real pointer; a reversed stroke refused
+F6	pass	evidence/build.png	tiles tapped in order
+F7	pass	evidence/cards.png	voice measured, both languages shown
+M1	pass	evidence/title-full.png
+M2	pass	evidence/listen.png
+M3	pass	evidence/listen.png
+M4	pass	evidence/read.png
+C1	pass	evidence/listen.png	wrong choice tested, joke shown, tried again
+C2	pass	evidence/cards.png
+C3	not_assessed	-	a mark in the brief, not a line to check

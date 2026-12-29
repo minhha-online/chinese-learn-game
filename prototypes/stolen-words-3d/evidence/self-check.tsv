@@ -1,0 +1,43 @@
+time	2026-12-29 02:02:59
+keep	lines	0	pinned	0
+briefword	3D	unlisted
+checklist	L1	unlisted	-	Look: full 3D world, rounded low-detail shapes in jade, red and gold, dark edges and carved patterns on the clothes	
+checklist	L2	unlisted	-	Palette: amber to rose sky, green valley, vermilion and jade heroes, lantern light *(guessed)*	
+checklist	L3	unlisted	-	References: the original novel and shadow puppetry patterns. Every figure modelled, no emoji.	
+checklist	L4	unlisted	-	View: 3D · Camera: behind and above Wukong, drag to turn	
+checklist	F1	unlisted	-	A 3D village to walk in, by tap or by keys, with a camera you can turn	
+checklist	F2	unlisted	-	Wukong, Pigsy, Tripitaka, Sandy and the villager as 3D figures; the friends follow	
+checklist	F3	unlisted	-	Listening: walk to what the villager asks for	
+checklist	F4	unlisted	-	Reading: real signposts at a fork in the road	
+checklist	F5	unlisted	-	Writing: strokes checked on a flat panel, and water rises in the well	
+checklist	F6	unlisted	-	Sentence building: 请喝水	
+checklist	F7	unlisted	-	Recorded voice, word scores, Vietnamese and English	
+checklist	M1	unlisted	-	Wukong and his friends enter a quiet village at dusk.	
+checklist	M2	unlisted	-	The old villager calls out 我想喝水 beside a dry well.	
+checklist	M3	unlisted	-	You walk past the fire and the stone to the bucket of water.	
+checklist	M4	unlisted	-	Two signposts say 火 and 水, and you take the right road.	
+checklist	C1	unlisted	-	Gentle: a wrong choice gets a joke and another try.	
+checklist	C2	unlisted	-	Clean answers are counted at the end.	
+checklist	C3	unlisted	-	*(provisional)*	
+webgl	ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+browser	HeadlessChrome/159.0.0.0
+console	play	1072	[.WebGL-0x1f2400364200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+scene	play	0	title
+scene	play	1	play
+measure	step-time	play	0.057	1.900	428
+lane	play	stop	7.1	880
+console	play	0	[.WebGL-0x1f2400364200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console	play	0	[.WebGL-0x1f2400364200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+uncaught	play	0
+text	play	html	28,20,135,42	28.5	12.44	inside	Giếng cạn
+text	play	html	1092,21,1144,41	25.5	10.38	inside	VI   en
+text	play	html	1182,21,1255,41	25.5	10.38	inside	Tắt tiếng
+text	play	html	210,616,288,636	25.5	12.44	inside	Bát Giới
+text	play	html	210,642,707,666	30.0	15.37	inside	Bát Giới dỏng tai: ông cần gì? Nghe rồi đi tới món đó.
+text	play	html	927,608,994,628	25.5	10.38	inside	Nghe lại
+text	play	html	1003,610,1045,627	22.5	7.88	inside	Space
+text	play	html	930,659,1025,679	25.5	10.38	inside	Nghe chậm
+text	play	html	1034,661,1042,678	22.5	7.88	inside	F
+screen	play	drawn
+shot	play	prototypes/stolen-words-3d/evidence/play.png
+responds	changed	76
