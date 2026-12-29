@@ -131,7 +131,7 @@ function stand(r: number, n: number): void {
 const title = (r?: number): void => { const n = scenery.lamps; setTitles({ place: r === undefined ? V('Trong bụng Quỷ Nuốt Chữ', 'Inside the Word-Eater') : V(`Vòng ${r + 1}/6 · Đèn: ${'●'.repeat(n)}${'○'.repeat(Math.max(0, scenery.most - n))}`, `Round ${r + 1}/6 · Lamps: ${'●'.repeat(n)}${'○'.repeat(Math.max(0, scenery.most - n))}`) }); };
 /** Every step begins from a hall in order. */
 function begin(id: string): void {
-  waiting = []; dive = null; rings = null; toss = null; craft.settle(); fallen = false;
+  waiting = []; dive = null; rings = null; toss = null; craft.settle(); fallen = false; spentOn = '';
   if (!inside) { inside = true; showPlace(hall()); standAt(0, 5, Math.PI); now = { ...REST }; }
   save.at.boss = id; save.at.here = 'boss'; store();
 }
@@ -160,9 +160,7 @@ function slip(r: number, w: string): void {
   scenery.lamps = Math.max(0, scenery.lamps - 1); put('boss_lamps', scenery.lamps); store(); title(r);
   if (scenery.lamps) return;
   fallen = true; me.goal = null; put('boss_falls', num('boss_falls') + 1); put('boss_fell', num('boss_fell') + 1); put('boss_round', r); q.pad = null;
-  // The same words again, asked in other ways. Pigsy can not obey while he is swallowed.
-  const ways = r === 3 ? (x: string): KindId[] => can(x).filter(k => k !== 'T6' && k !== 'T14') : can;
-  dealt[r] = dealAgain({ round: dealt[r], can: ways, missed: new Set(list('boss_hit')), before: running().kind ?? null, after: dealt[r + 1]?.[0].k ?? null, silent: save.at.boss_silent === '1' });
+  dealt[r] = dealAgain({ r, round: dealt[r], can, missed: new Set(list('boss_hit')), before: running().kind ?? null, after: dealt[r + 1]?.[0].k ?? null, silent: save.at.boss_silent === '1' });
   put('boss_deal', written(dealt)); put('boss_lamps', lampsFor()); store();
   later(1.6, () => to('bo_fall'));
 }
@@ -215,7 +213,7 @@ function lessWrong(): void { const all = targets(), wrong = all.filter(t => t.id
 /** Goes on without anything that has to be heard, from the start of this round. */
 function silence(): void {
   put('boss_silent', '1'); const r = Number(q.id.split('_')[1]) - 1;
-  for (let i = r; i < 6; i++) dealt[i] = dealAgain({ round: dealt[i], can, missed: new Set(), before: i ? dealt[i - 1][2].k : null, after: null, silent: true });
+  for (let i = r; i < 6; i++) dealt[i] = dealAgain({ r: i, round: dealt[i], can, missed: new Set(), before: i ? dealt[i - 1][2].k : null, after: null, silent: true });
   put('boss_deal', written(dealt)); store(); to(ready(r, 0));
 }
 

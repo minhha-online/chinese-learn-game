@@ -22,6 +22,8 @@ export const rich = (s: string | Both): string => [...T(s)].map(ch => HZ[ch] ? s
 
 /** A line on its own: a full stop never stands alone at the start of a row. */
 const whole = (zh: string): string => (zh.match(/[^。！？，][。！？，]|./gu) ?? []).map(p => p.length > 1 ? `<span style="white-space:nowrap">${rich(p)}</span>` : rich(p)).join('');
+/** A line of the film: a part between two marks stays in one row. */
+const parted = (zh: string): string => (zh.match(/“?[^，。！？：…“]+[，。！？：…”]*/gu) ?? []).map(p => `<span style="white-space:nowrap">${rich(p)}</span>`).join('<wbr>');
 /** A Chinese text with as much help as the player still needs. */
 function shown(zh: string): { html: string; hidden: boolean } {
   const a = about(zh), h = help(zh);
@@ -73,7 +75,7 @@ export function paintPanel(): void {
   el.className = parts ? 'big' : '';
   if (parts) el.innerHTML = (q.failed ? `<div class="tag">${T(V('Đáp án', 'The answer'))}</div>` : '') + parts.html + (q.done && !q.failed && s.after ? `<div class="after">${rich(s.after)}</div>` : '') + (!q.done && q.note ? `<div class="after">${rich(q.note.text)}</div>` : '');
   else el.innerHTML = rich(q.note?.text ?? text ?? '') + (deaf() ? `<div class="py">${T(V('Thử thách này phải nghe. Bật tiếng lên nhé!', 'This one is all about listening. Turn the sound on!'))}</div>` : s.hear && !s.ears && s.line && !canHear(s.line) ? `<div class="py">${about(s.line)?.py ?? ''}</div>` : '') + (q.pad && !q.done ? ` <span class="py">${q.pad.cur}/${q.pad.todo.length}</span>` : '');
-  if (s.film) { const f = s.film(); el.className = 'big film'; el.innerHTML = f.zh.map(zh => { const a = about(zh); return (f.open && a ? `<div class="py">${a.py}</div>` : '') + `<div class="line">${rich(zh)}</div>` + (f.open && a ? `<div>${safe2(T(a.mean))}</div>` : ''); }).join('') + (text ? `<div class="after">${rich(text)}</div>` : ''); }
+  if (s.film) { const f = s.film(); el.className = 'big film'; el.innerHTML = f.zh.map(zh => { const a = about(zh); return (f.open && a ? `<div class="py">${a.py}</div>` : '') + `<div class="line">${parted(zh)}</div>` + (f.open && a ? `<div>${safe2(T(a.mean))}</div>` : ''); }).join('') + (text ? `<div class="after">${rich(text)}</div>` : ''); }
   $('msg').innerHTML = q.msg ? rich(q.msg) : '';
 
   const list: { text: Both; key: string; press: () => void; hot?: boolean }[] = [];

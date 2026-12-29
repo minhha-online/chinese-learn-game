@@ -94,12 +94,24 @@ describe('a lost round', () => {
     for (let seed = 1; seed <= 80; seed++) {
       const d = fight(weak, seed);
       d.forEach((round, i) => {
-        const before = round[1].k, after = d[i + 1]?.[0].k ?? null, missed = new Set([round[1].w]), now = dealAgain({ round, can, missed, before, after });
+        const before = round[1].k, after = d[i + 1]?.[0].k ?? null, missed = new Set([round[1].w]), now = dealAgain({ r: i, round, can, missed, before, after });
         expect(new Set(now.map(b => b.w))).toEqual(new Set(round.map(b => b.w)));
         [before, ...now.map(b => b.k), after].forEach((x, j, l) => { if (j) expect(x).not.toBe(l[j - 1]); });
         const was = round[1], is = now.find(b => b.w === was.w)!; if (can(was.w).length > 3) expect(is.k).not.toBe(was.k);
       });
     }
+  });
+  const players = [['a perfect player', perfect], ['a weak player', weak], ['a player of three stages', three], ['24 words', few]] as const;
+  it.each(players)('never asks %s by ear while the sound is swallowed, nor Pigsy before he is back', (_, recs) => {
+    const can = canOf(Object.keys(recs));
+    for (let seed = 1; seed <= 200; seed++) { const d = fight(recs, seed); for (let r = 2; r < 4; r++) for (let hit = 0; hit < 3; hit++) {
+      const now = dealAgain({ r, round: d[r], can, missed: new Set([d[r][hit].w]), before: d[r][hit].k, after: d[r + 1][0].k }), tag = `seed ${seed}: ${written([now])}`;
+      if (r === 2) for (const b of now) expect(KINDS[b.k].skill, tag).not.toBe('listen'); else expect(['T6', 'T14'], tag).not.toContain(now[0].k);
+    } }
+  });
+  it.each(players)('asks %s nothing by ear once they play without sound', (_, recs) => {
+    const can = canOf(Object.keys(recs));
+    for (let seed = 1; seed <= 200; seed++) { const d = fight(recs, seed); d.forEach((round, r) => { for (const before of [null, 'T5', 'T14', 'T6'] as const) { const now = dealAgain({ r, round, can, missed: new Set(), before, after: null, silent: true }); for (const b of now) expect(KINDS[b.k].skill, `seed ${seed}: ${written([round])} to ${written([now])}`).not.toBe('listen'); } }); }
   });
 });
 

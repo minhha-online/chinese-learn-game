@@ -36,7 +36,7 @@ export interface SunOrder { visit: 'tea' | 'paper'; slots: [string[], string[]];
 const PARTS = ['上午', '下午', '晚上'];
 export const LINK1: SunOrder[] = [
   { visit: 'paper', slots: [PARTS, ['八点', '四点', '四点半']], want: ['下午', '四点半'], line: 'dy_at_430', say: V('Cần giấy làm đèn. Chị vừa tan làm là lấy hết giấy ra gấp diều! Đọc bảng của chị, rồi ra lệnh cho mặt trời: tới đúng lúc chị tan làm.', 'We need paper for the lantern. As soon as Big Sister is off work, she folds it all into kites! Read her notice, then order the sun: the very moment she finishes work.'), said: V('Có giấy rồi! Giờ tới ấm trà.', 'We have the paper! Now for the tea.') },
-  { visit: 'tea', slots: [PARTS, ['五点', '九点', '九点半']], want: ['上午', '九点半'], line: 'dy_at_930', say: V('Cần ấm trà đầu tiên trong ngày, pha đúng lúc mẹ mở quán. Trễ một chút là khách uống hết! Đọc bảng của mẹ rồi ra lệnh.', 'We need the first pot of tea of the day, made the moment Mum opens. A little later, and the guests have drunk it! Read her notice, then give the order.') },
+  { visit: 'tea', slots: [PARTS, ['五点', '九点', '九点半']], want: ['上午', '九点半'], line: 'dy_at_930', say: V('Cần ấm trà đầu tiên trong ngày, pha đúng lúc mẹ mở quán. Trễ một chút là khách uống hết! Đọc bảng của mẹ rồi ra lệnh.', 'We need the first pot of tea of the day, made the moment Mom opens. A little later, and the guests have drunk it! Read her notice, then give the order.') },
 ];
 /** The hour an order sends the sun to. */
 export const orderHour = (order: string): number => readTime(order)!;
@@ -45,9 +45,9 @@ interface Answer { does: Does; text: Both }
 export function linkGag(visit: 'tea' | 'paper', order: string): Answer {
   const h = orderHour(order), does = doesAt(VISITS[visit].who, h), late = h > 12;
   if (visit === 'paper') return { does, text: does === 'free' ? V('Chậm mất rồi! Giấy đã thành diều, bay phấp phới trên mái nhà.', 'Too late! The paper has turned into kites, dancing over the roof.') : does === 'work' ? V('Chị đang đứng lớp: “我很忙!” Chưa tan làm đâu.', 'She is in the middle of a lesson: “我很忙!” Not off work yet.') : V('Trời tối om, đèn nhà chị đã tắt. Chị đang ngủ say.', 'It is dark, and so is her window. Big Sister is fast asleep.') };
-  if (does === 'up') return { does, text: V('Mẹ vừa thức dậy, tóc còn rối bù. Quán chưa mở!', 'Mum has just got up, her hair all in a tangle. The tea house is still shut!') };
-  if (does === 'sleep') return { does, text: V('Trời tối, mẹ ngủ rồi. Ấm trà úp trên kệ.', 'It is dark, and Mum is asleep. The teapot stands empty on its shelf.') };
-  return { does, text: late ? V('Mẹ tan làm rồi, cửa quán đã khép. Trà bán hết từ lâu.', 'Mum is off work and the shutters are down. The tea sold out long ago.') : V('Cửa quán vẫn đóng im ỉm, mẹ còn đang lau ấm. Đợi thêm một chút nữa!', 'The shutters are still down, and Mum is wiping the pot. Just a little longer!') };
+  if (does === 'up') return { does, text: V('Mẹ vừa thức dậy, tóc còn rối bù. Quán chưa mở!', 'Mom has just got up, her hair all in a tangle. The tea house is still shut!') };
+  if (does === 'sleep') return { does, text: V('Trời tối, mẹ ngủ rồi. Ấm trà úp trên kệ.', 'It is dark, and Mom is asleep. The teapot stands empty on its shelf.') };
+  return { does, text: late ? V('Mẹ tan làm rồi, cửa quán đã khép. Trà bán hết từ lâu.', 'Mom is off work and the shutters are down. The tea sold out long ago.') : V('Cửa quán vẫn đóng im ỉm, mẹ còn đang lau ấm. Đợi thêm một chút nữa!', 'The shutters are still down, and Mom is wiping the pot. Just a little longer!') };
 }
 
 // ---- The second favour: visits (dy_link2) --------------------------------------------------------------------------
@@ -76,7 +76,7 @@ export const LINK3: Told[] = [
   { key: 'glue', who: 'ba', line: 'dy_come_930', now: 18.5, need: 'c21.5' },
 ];
 export const EAR_GAGS: Record<Told['key'], Partial<Record<ClockId, Answer>>> = {
-  ma: { c18: { does: 'free', text: V('Mẹ đợi mãi không thấy, đã cất nồi hồ đi rồi.', 'Mum waited and waited, and has put the pot of glue away.') }, 'c18.5': { does: 'dinner', text: V('Mẹ đang ăn tối. Hồ nguội cứng như đá!', 'Mum is having dinner. The glue is as hard as a rock!') }, 'c21.5': { does: 'sleep', text: V('Mẹ ngủ mất rồi. Nồi hồ khô queo.', 'Mum is asleep, and the glue has dried up.') } },
+  ma: { c18: { does: 'free', text: V('Mẹ đợi mãi không thấy, đã cất nồi hồ đi rồi.', 'Mom waited and waited, and has put the pot of glue away.') }, 'c18.5': { does: 'dinner', text: V('Mẹ đang ăn tối. Hồ nguội cứng như đá!', 'Mom is having dinner. The glue is as hard as a rock!') }, 'c21.5': { does: 'sleep', text: V('Mẹ ngủ mất rồi. Nồi hồ khô queo.', 'Mom is asleep, and the glue has dried up.') } },
   ba: { now: { does: 'work', text: V('Cộc, cộc, cộc! Bố không ngẩng đầu lên: “我很忙!”', 'Tap, tap, tap! Dad does not even look up: “我很忙!”') }, c18: { does: 'free', text: V('Bố vừa tan làm, còn đang quét xưởng. Chưa tới giờ hẹn!', 'Dad is just off work and still sweeping the floor. It is not time yet!') }, 'c21.5': { does: 'free', text: V('Bố đợi đúng hẹn mà không thấy ai, giờ đang ngâm chân rồi.', 'Dad waited at the hour he named, and nobody came. Now he is soaking his feet.') } },
   glue: { now: { does: 'free', text: V('Bố vừa dán xong, hồ còn ướt nhẹp, dính cả vào tay bạn!', 'Dad has only just glued it. It is still wet, and sticks to your fingers!') }, c18: { does: 'free', text: V('Mặt trời lùi lại: đèn còn chưa dán! Bố đang quét xưởng.', 'The sun goes back: the lantern is not even glued! Dad is sweeping the floor.') }, 'c18.5': { does: 'free', text: V('Bố vừa dán xong, hồ còn ướt nhẹp, dính cả vào tay bạn!', 'Dad has only just glued it. It is still wet, and sticks to your fingers!') } },
 };

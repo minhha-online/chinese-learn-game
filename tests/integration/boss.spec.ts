@@ -23,7 +23,7 @@ test('all kinds of the fight, seen', async ({ page }) => {
   const phone = process.env.PHONE === '1', name = phone ? 'phone' : 'desktop';
   await page.setViewportSize(phone ? { width: 390, height: 780 } : { width: 1280, height: 720 });
   const only = process.env.STEP ?? 'bo_1_1', deal = process.env.DEAL ?? dealt('水:T10,买:T2,茶:T9', '大:T1,好:T3,他:T4', '贵:T5,买:T14,包子:T6', '茶:T12,五:T9,卖:T6', '水:T8,茶:T13,妈妈:T12', '买:T7,书店:T3,小:T4');
-  await putSave(page, saveAt(only, { at: { boss_deal: deal, boss_lamps: '3' } }));
+  await putSave(page, saveAt(only, { at: { boss_deal: deal, boss_lamps: '3' }, lang: process.env.LANG_ }));
   const p = new Player(page); await p.open('scene=play');
   let seen = '';
   for (let i = 0; i < Number(process.env.N ?? 40); i++) {
@@ -132,6 +132,13 @@ test('the sound is bitten in round 3 only, and comes back after every right answ
   await p.key('KeyN'); expect((await p.state()).quest).toBe('free'); expect(await sound(p)).toBe('sound back');
 });
 
+test('after a fall in the round without sound, nothing has to be heard', async ({ page }) => {
+  await putSave(page, saveAt('bo_3_1', { at: { boss_deal: DEAL, boss_lamps: '3' } })); const p = new Player(page); await p.open('scene=play&render=cheap');
+  for (let k = 0; k < 3; k++) { await p.wait(90); await wrong(p); } await p.wait(140); expect((await p.state()).quest).toBe('bo_fall');
+  const kinds = (await p.save()).at.boss_deal.split(';')[2].split(',').map(b => b.split(':')[1]); for (const k of kinds) expect(['T2', 'T7', 'T9', 'T10'], kinds.join(' ')).not.toContain(k);
+  await p.wait(200); await p.until('bo_b4'); expect(p.errors).toEqual([]);
+});
+
 test('without sound the fight can be played without anything to hear', async ({ page }) => {
   await putSave(page, saveAt('bo_1_1', { at: { boss_deal: dealt('水:T10,买:T2,茶:T9'), boss_lamps: '3' } })); const p = new Player(page); await p.open('scene=play&render=cheap');
   await p.key('KeyM'); expect((await p.state()).targets).toEqual([]); await p.key('KeyG'); await p.until('bo_full', 60);
@@ -146,7 +153,7 @@ test('the mouth counts the doors still to do, opens when all are done, and stays
     if (open) { expect((await p.save()).at.boss_open).toBe('1'); await p.walkTo(i); expect((await p.state()).quest).toBe('bo_intro'); await p.shot('mouth-inside'); }
     else {
       expect((await p.save()).at.boss_open, `${n} doors done`).toBeUndefined();
-      if (n === 3 && i >= 0) { await p.walkTo(i); await p.key('Enter'); await p.wait(60); expect(await tab.locator('#say').innerText()).toContain('4'); await p.shot('mouth-shut'); }
+      expect(i, `the mouth is marked with ${n} doors done`).toBeGreaterThanOrEqual(0); if (n === 3) { await p.walkTo(i); await p.key('Enter'); await p.wait(60); expect(await tab.locator('#say').innerText()).toContain('4'); await p.shot('mouth-shut'); }
     }
     await tab.close();
   }
@@ -222,7 +229,7 @@ test('help is bitten in round 5, and grows back after one slip', async ({ page }
 
 test('after the end the mouth is a tiny cinema, and the film can be seen again', async ({ page }) => {
   await putSave(page, { ...saveAt(null), at: { ...DONE, square: 'free', here: 'square', boss: 'bo_end', boss_open: '1', boss_done: '1', boss_deal: DEAL, boss_fell: '2' } }); const p = new Player(page); await p.open('scene=play');
-  const i = (await p.state()).targets.findIndex(t => t.id === 'mouth'); expect(i).toBeGreaterThanOrEqual(0); await page.evaluate(n => { window.game!.press('Digit' + (n + 1)); window.game!.step(330); }, i); await p.shot('village-after');
+  const i = (await p.state()).targets.findIndex(t => t.id === 'mouth'); expect(i).toBeGreaterThanOrEqual(0); await page.evaluate(n => { window.game!.press('Digit' + (n + 1)); window.game!.step(280); }, i); await p.shot('village-after');
   for (let k = 0; k < 20 && (await p.state()).quest === 'free'; k++) await p.wait(40); expect((await p.state()).quest).toBe('bo_lobby');
   await p.key('Enter'); await p.key('Enter'); for (let k = 0; k < 10; k++) await film(p); expect((await p.state()).quest).toBe('bo_roll'); await p.key('Enter'); expect((await p.state()).quest).toBe('bo_lobby'); expect(p.errors).toEqual([]);
 });

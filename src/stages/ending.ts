@@ -13,10 +13,10 @@ import { drawCredits, drawFilm, putStick, screen } from '../world/shadow';
 import { EATER, craft, dealtWords, empty, fightAgain, later, leave, onShow, put, setTitle } from './boss';
 
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], FEW = V('Trong bụng Quỷ, giờ đã trống', 'Inside the Word-Eater, empty now');
-const NEAR: Focus = { x: 0, y: 1.2, z: 0, d: 7, yaw: 0, pitch: .16, tall: { y: .5, d: 9.5 } };
+const NEAR: Focus = { x: 0, y: 1.2, z: 0, d: 7, yaw: 0, pitch: .16, tall: { y: .5, d: 12 } };
 const TELL: Pick<Step, 'read' | 'watch' | 'apart' | 'name' | 'who' | 'talk'> = { who: 'wukong', name: EATER, talk: true, read: true, apart: true, watch: () => NEAR };
 /** The small Word-Eater stands there, and the player in front of it. */
-const meet = (id: string, mood: 'sad' | 'cheer' | 'talk' | '', x = 1.6, z = 2.4): void => { empty(id); setTitle(FEW); scenery.small = { x: 0, z: -.6, r: .1, mood }; craft.place(x, z); me.r = Math.atan2(-x, -.6 - z); q.look = 0; };
+const meet = (id: string, mood: 'sad' | 'half' | 'cheer' | 'talk' | '', x = 1.6, z = 2.4): void => { empty(id); setTitle(FEW); scenery.small = { x: 0, z: -.6, r: .1, mood }; craft.place(x, z); me.r = Math.atan2(-x, -.6 - z); q.look = 0; };
 const tell = (text: Both): void => { q.note = { text, x: me.x, z: me.z, reach: 99 }; };
 const rest: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: leave }];
 
@@ -71,7 +71,7 @@ const scene = (i: number): Step => {
   const id = `bo_f${i + 1}`, now = (): Scene => film(fell())[i], seen = (): string[] => reel ? reel.list.lines.filter((_, k) => k in reel!.at) : [];
   const choose = (x: string, k: number): Target => {
     const p = now().pick!, at = { x: X(k) * .95, z: 1.1, reach: 1.2, y: 3.4, id: x, button: V('Mang con rối này tới', 'Bring this puppet') };
-    if (x === p.right) return { ...at, act: () => { const r = reel!; r.stuck = false; r.wrong = null; screen.position.y = 0; burst(X(k), 2, 0, 30, GOLD); solved(); sticksOut(false); speak(p.at); } };
+    if (x === p.right) return { ...at, act: () => { const r = reel!; r.stuck = false; r.wrong = null; screen.position.y = 0; burst(X(k), 2, 0, 30, GOLD); solved(); sticksOut(false); craft.place(-5.2, 1.4); speak(p.at); } };
     return { ...at, poor: true, act: () => { const r = reel!; r.wrong = x; q.gone.push(x); q.msg = p.wrong[x]; sfx.thud(); craft.place(-5.2, 1.4); sticksOut(false); later(3.4, () => { r.wrong = null; craft.place(0, 3.6); sticksOut(true); }); paint(); } };
   };
   const step: Step = {
@@ -113,7 +113,7 @@ const STEPS: Record<string, Step> = {
   },
   bo_bye: {
     who: 'wukong', name: EATER, kind: 'T13', words: ['再见'], line: '再见', next: 'bo_end', aside: true, at: () => ({ x: 0, z: -.6 }), focus: () => ({ x: 0, y: 1, z: -.6, d: 6, side: .2, yaw: 0, pitch: .14, tall: { y: .3, d: 6.4 } }),
-    pad: { text: '再见', rounds: ['blank'] }, enter: () => { meet('bo_bye', 'sad', 2.6, 1.2); },
+    pad: { text: '再见', rounds: ['blank'] }, enter: () => { meet('bo_bye', 'half', 2.6, 1.2); },
     say: V('Tới lúc về rồi. Nó đứng ở cửa, một tay giơ lưng chừng, không nói gì. Bạn nói gì với nó? Viết từ trí nhớ.', 'Time to go. It stands at the door with one paw half raised and says nothing. What do you say to it? Write it from memory.'),
     after: V('Nó giơ cao tay vẫy lại, cười hết cỡ: “再见！” Hẹn gặp lại!', 'Up goes the paw. It waves back with the biggest grin: “再见！” See you again!'),
     onSolved: () => { scenery.small = { x: 0, z: -.6, r: .1, mood: 'cheer' }; put('boss_done', 1); store(); },
@@ -126,9 +126,8 @@ const STEPS: Record<string, Step> = {
   ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`bo_f${i + 1}`, scene(i)])),
 };
 addSteps(STEPS, 'boss');
-/** The test is dealt anew at each visit, so that no order can be learned. */
+/** The test is dealt at each visit, so that no order can be learned, and not before: a draw while the page loads would change every seeded check. */
 function dealGreeting(): void { addSteps({ bo_try: greeting() }, 'boss'); }
-dealGreeting();
 onShow({
   tick: dt => { if (reel) reel.t += dt; if (q.id === 'bo_roll') credits += dt; if (coming) coming.t += dt; },
   draw: t => {

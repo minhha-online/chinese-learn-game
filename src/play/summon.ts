@@ -12,7 +12,7 @@ import type { Both } from '../game/types';
 import { WORDS, mix } from '../game/wordforge';
 import { burst, clearProps, glyphs, putBoard, putGlyph, putProp, type Prop } from '../world/scene';
 import { putRibbon } from '../world/ribbons';
-import { putPaper, speakers } from '../world/boss';
+import { clearHall, putPaper, speakers } from '../world/boss';
 import { NAMED, putStick } from '../world/shadow';
 import { PARTS } from './cards';
 import { byEar, type Craft, type Heard } from './craft';
@@ -130,7 +130,7 @@ export function summon(b: Bite, won: readonly string[], o: Show, choices: number
     const how = V('Nhặt hai mảnh ghép lại thành chữ có nghĩa ghi trên giấy.', 'Pick up two parts that make the word on the paper.');
     if (SPLIT[w]) {
       const f = forge({ rounds: [{ ch: w, word: w, stray: strayParts(w, 2, Math.floor(rng() * 9)), say: main }], where: (i, n) => ({ x: X(i, n) * .92, z: .5 }), anvil: { x: 0, y: 3.4, z: -1.6, turn: 0 }, size: 1.35, again: () => home(0) });
-      return { ...base, ...f, words: [w], line: w, enter: () => { home(0); f.enter!(); putPaper({ caption: T(main) }, 0, -3.2, 1.5); speak('bo_c_word'); }, watch: () => WIDER, say: text('bo_c_word', quoted(main), how) };
+      return { ...base, ...f, words: [w], line: w, enter: () => { home(0); f.enter!(); putPaper({ caption: T(main) }, 0, -3.2, 1.5); speak('bo_c_word'); }, onSolved: clearHall, watch: () => WIDER, say: text('bo_c_word', quoted(main), how) };
     }
     // Parts of other words lie beside the right two, but none that would make a word meaning the same.
     const [a, d] = facts.parts(w)!, spare = [...new Set(WORDS.flatMap(x => [x[0], x.slice(1)]))].filter(p => p !== a && p !== d && ![a, d].some(x => { const m = mix(x, p); return m.known && sameWord(m.word, w, facts); }));
@@ -183,7 +183,7 @@ export function summon(b: Bite, won: readonly string[], o: Show, choices: number
       rounds: () => z.calls!.map((x): Heard => ({ line: x, need: x, words: [x], win: () => {}, next: V('Hứng được rồi! Ợ... lại một chữ nữa!', 'Got it! Hic... here comes another!'), wrong: id => join(V(`Quỷ nấc ra ${x}, “${brief(x).vi}”.`, `It hiccupped ${x}, “${brief(x).en}”.`), o.gag(id)) })),
     });
     const hiccup = V('Quỷ no quá, nấc ra từng chữ. Nghe chữ, rồi chạy tới tấm biển có nghĩa của nó, trước khi nó nuốt lại!', 'It is so full that it hiccups words. Hear one, then run to the board with its meaning before it is swallowed again!');
-    return Object.defineProperties({ ...base, ...step, kind: 'T7', next: o.next, words: three, who: o.who, say: () => join(cue('bo_c_which'), o.full() || o.tip() ? hiccup : null, o.tip() && step.line ? V(`Nó vừa nói: ${facts.pinyin(step.line)}`, `It said: ${facts.pinyin(step.line)}`) : null) } as Step, { line: { get: () => step.line, enumerable: true }, after: { value: undefined, enumerable: true, writable: true, configurable: true } });
+    return Object.defineProperties({ ...base, ...step, kind: 'T7', label: V('Hứng chữ', 'Catch the Words'), next: o.next, words: three, who: o.who, say: () => join(cue('bo_c_which'), o.full() || o.tip() ? hiccup : null, o.tip() && step.line ? V(`Nó vừa nói: ${facts.pinyin(step.line)}`, `It said: ${facts.pinyin(step.line)}`) : null) } as Step, { line: { get: () => step.line, enumerable: true }, after: { value: undefined, enumerable: true, writable: true, configurable: true } });
   }
 
   // ---- From memory: the sheet lies open ----------------------------------------------------------------------------------------------

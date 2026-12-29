@@ -71,17 +71,35 @@ HSK 7 to 9 waits: its word files are about a third done.
 ## Notes from each session
 (Newest first. Results of the Morning Gate and the user's own words go here.)
 
-### Sessions 7 to 9: where the work stands (2026-12-29)
-Written for whoever continues, from any account. Check `git log origin/main` first: newer notes above this one win.
-- **Stage 7, Who Ate the Egg?:** built and reviewed, its corrections are being made in the session that wrote this. On `main` door 七 is still closed and `src/stages/egg.ts` is a placeholder. Do not start it again: it arrives as one merge.
-- **Stage 8, the boss and the movie:** being built in the same session, after a plan that was reviewed. The mouth in the village still says "not yet". Do not start it again either.
-- **Session 9, look back:** needs the user's real Morning Gate results from later days. Nobody may make them up. Not started.
-- **Free to work on meanwhile:** the word corrections below (Antigravity), and playing Stages 1 to 6.
+### Session 8 (2026-12-29): built, waiting for the user to play
 
-**The boss, as decided** (so that nothing on `main` works against it)
-- The Word-Eater swallows the player into a dark theatre with a paper screen. Six rounds of three tests; each bites away what is needed right then (the light, the bridge, the sound, the friends, the game's own help), and 18 of the player's weakest words bring it back. Only words that were tested before are asked.
-- A lost round goes back to its own start, and nothing won is lost.
-- The mouth opens when all seven doors are finished, because the movie tells all seven stages. 再见 is written from memory after the movie.
+**What there is now**
+- The mouth in the village opens when all seven doors are finished, and stays open. Inside are six rounds of three tests. Each round bites away what is needed right then: the light, the bridge, the sound, the friends, the help button; in the last it is so full that it hiccups words.
+- Which 18 words are asked, and how, is dealt from the player's own records (`src/game/boss.ts`, the numbers in `data/config.json`). `src/play/summon.ts` can ask any taught word in any fitting kind of test, so later lands can use it too.
+- Three slips lose the round and nothing else: the same three words come back, asked in other ways, with more lamps from the second fall on.
+- Then 再见, the film of the whole journey in ten scenes (`src/world/shadow.ts`), and the goodbye, written from memory. After that the mouth is a tiny cinema, where the film and the fight can be had again. A second fight takes nothing away.
+
+**Choices made while building**
+- Words that could pass for each other never stand side by side: the pairs are in `data/stages/boss_words.json`, and a test walks every word in every kind.
+- What a place in the fight can never hold is one rule (`fits` in `src/game/boss.ts`), for the first deal and for every new deal after it.
+- The end says how many scenes were watched without opening the meaning, and claims nothing more.
+
+**Found by the review** (by a session that did not build it)
+- After a fall in the round without sound, the new questions had to be heard: nobody could have won that round, except by guessing. It happened every time.
+- "Play without sound" could leave a listening test in, for a player who knows few words.
+- 了 is no longer the word Pigsy gets wrong: it has no meaning of its own to mix up.
+- With all seven doors open, the closed mouth was not among the nine marked places, so it could not say which doors are left. Its test skipped that check without a word; it can not skip it any more.
+- Nothing may draw from the shared random numbers while the page loads: it changes what every seeded test sees.
+- In the film, Wukong stood in front of the puppets after three scenes, and on a phone a full stop could begin a row. The English said both Mum and Mom; it says Mom everywhere now, as in the word list.
+
+**Not checked**
+- On a real phone, only at phone size on a computer.
+- The voice by a native speaker, and the Vietnamese by the user.
+- How long the fight takes a person, and whether it is too hard for somebody who falls often.
+- The single file is 17.6 MB, too big for ways that stop at 16.
+
+### Session 9, look back
+Needs the user's real Morning Gate results from later days. Nobody may make them up. Not started.
 
 ### Session 6 (2026-12-29): built, waiting for the user to play
 **What there is now**

@@ -12,7 +12,7 @@ import type { Who } from './models';
 export interface Hall { dark: number; lit: number; planks: number; open: number; out: number; fat: number }
 export const REST: Hall = { dark: .12, lit: 3, planks: 3, open: .25, out: 0, fat: .3 };
 /** What changes at once. */
-export const scenery = { head: true, small: null as null | { x: number; z: number; r: number; mood: '' | 'sad' | 'cheer' | 'talk'; y?: number }, gone: [] as Who[], /** A visitor who comes or goes, k of the way. */ guest: null as null | { come: boolean; k: number }, lamps: 0, most: 3, note: false, jolt: 0 };
+export const scenery = { head: true, small: null as null | { x: number; z: number; r: number; mood: '' | 'sad' | 'half' | 'cheer' | 'talk'; y?: number }, gone: [] as Who[], /** A visitor who comes or goes, k of the way. */ guest: null as null | { come: boolean; k: number }, lamps: 0, most: 3, note: false, jolt: 0 };
 
 const live = <T extends THREE.Object3D>(o: T): T => { o.userData.live = true; return o; };
 const pack = <T extends THREE.Object3D>(o: T): T => { o.userData.live = false; bake(o); return live(o); };
@@ -81,7 +81,7 @@ function build(): HallPlace {
       const v = scenery.guest; guest.visible = !!v;
       if (v) { const e = v.come ? v.k : 1 - v.k, go = v.k < 1 ? 1 : 0; guest.position.set(e * 1.7, 0, -9.2 + e * 7.4); guest.rotation.y = v.come ? .2 : Math.PI + .2; animate(guest, t, go, {}); }
       const l = scenery.small; small.root.visible = !!l;
-      if (l) { const hop = l.mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0; small.root.position.set(l.x, (l.y ?? 0) + hop, l.z); small.root.rotation.y = l.r; small.j.b.rotation.x = l.mood === 'sad' ? .16 : 0; small.j.b.scale.y = 1 + Math.sin(t * 2.6) * .02; small.j.mouth.scale.y = l.mood === 'talk' ? .8 + Math.abs(Math.sin(t * 11)) * 1.4 : l.mood === 'cheer' ? 1.6 : 1; small.j.arms.forEach((a: Loose, i: number) => { a.rotation.z = l.mood === 'cheer' ? (i ? 1 : -1) * 2.2 : 0; }); }
+      if (l) { const hop = l.mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0; small.root.position.set(l.x, (l.y ?? 0) + hop, l.z); small.root.rotation.y = l.r; small.j.b.rotation.x = l.mood === 'sad' || l.mood === 'half' ? .16 : 0; small.j.b.scale.y = 1 + Math.sin(t * 2.6) * .02; small.j.mouth.scale.y = l.mood === 'talk' ? .8 + Math.abs(Math.sin(t * 11)) * 1.4 : l.mood === 'cheer' ? 1.6 : 1; small.j.arms.forEach((a: Loose, i: number) => { a.rotation.z = l.mood === 'cheer' ? (i ? 1 : -1) * 2.2 : l.mood === 'half' && i ? 1.35 : 0; }); }
       for (const w of ['pigsy', 'tripitaka', 'sandy'] as Who[]) cast[w].visible = !scenery.gone.includes(w);
     },
   };

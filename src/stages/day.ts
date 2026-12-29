@@ -176,7 +176,7 @@ function visits(next: string): Step {
   const roll = (way: Way): void => { roam.rolling = way === 'late' ? 1 : -1; roam.wait = tune.sun_click; pace = STOP / tune.sun_click * 1.15; q.msg = null; q.note = null; paint(); };
   const stop = (h = shown()): void => { roam.rolling = 0; pace = 9; goal.h = h; q.msg = V(`Đồng hồ dừng lúc ${digits(goal.h)}.`, `The clock stops at ${digits(goal.h)}.`); sfx.tap(); paint(); };
   /** The day is over: it is morning again, and what was in the hand is back where it came from. */
-  const snap = (): void => { roam.rolling = 0; hourIs(DAWN); pace = 9; if (goal.hand) { goal.hand = null; roam.lost = true; } lay(); place(0, 3.2); sfx.crow(); burst(0, 2, 0, 50, GREY, 6); q.msg = roam.visit === 'fire' ? V('Hết ngày! Mọi thứ nhảy về sáu giờ sáng, ấm trà cũng bay về quầy của mẹ. Chỉ những gì bạn biết là còn lại.', 'The day is over! Everything jumps back to six in the morning, and the teapot is back on Mum’s counter. Only what you know stays.') : V('Hết ngày! Mọi thứ nhảy về sáu giờ sáng, ngọn lửa bay về chỗ anh trai. Bát Giới chạy đi xin lại: việc bạn đã biết cách, cả bọn làm lại trong nháy mắt.', 'The day is over! Everything jumps back to six in the morning, and the fire is back with Big Brother. Pigsy runs to fetch it: what you already know, we redo in a wink.'); if (roam.visit === 'glass') { roam.lost = false; goal.hand = 'fire'; } paint(); };
+  const snap = (): void => { roam.rolling = 0; hourIs(DAWN); pace = 9; if (goal.hand) { goal.hand = null; roam.lost = true; } lay(); place(0, 3.2); sfx.crow(); burst(0, 2, 0, 50, GREY, 6); q.msg = roam.visit === 'fire' ? V('Hết ngày! Mọi thứ nhảy về sáu giờ sáng, ấm trà cũng bay về quầy của mẹ. Chỉ những gì bạn biết là còn lại.', 'The day is over! Everything jumps back to six in the morning, and the teapot is back on Mom’s counter. Only what you know stays.') : V('Hết ngày! Mọi thứ nhảy về sáu giờ sáng, ngọn lửa bay về chỗ anh trai. Bát Giới chạy đi xin lại: việc bạn đã biết cách, cả bọn làm lại trong nháy mắt.', 'The day is over! Everything jumps back to six in the morning, and the fire is back with Big Brother. Pigsy runs to fetch it: what you already know, we redo in a wink.'); if (roam.visit === 'glass') { roam.lost = false; goal.hand = 'fire'; } paint(); };
   const meet = (): void => {
     const h = toStop(goal.h), says = visitSays(roam.visit, h);
     if (says) { roam.tries++; lay(); astray(both(says.text, help(roam.tries, key())), says.zh); return; }
@@ -190,7 +190,7 @@ function visits(next: string): Step {
     say: () => {
       if (roam.rolling) return V('Mặt trời đang lăn! Nhìn đồng hồ, tới đúng giờ thì bấm Dừng.', 'The sun is rolling! Watch the clock, and press Stop at the right hour.');
       if (q.pad) return q.pad.ch === '早' ? V('Kéo mặt trời lùi lại: viết “sớm”.', 'Pull the sun back: write “early”.') : V('Đẩy mặt trời đi tới: viết phần còn thiếu của “muộn”.', 'Push the sun on: write what is missing of “late”.');
-      if (roam.lost) return V('Ấm trà về quầy của mẹ rồi. Tới lấy lại đi!', 'The teapot is back on Mum’s counter. Go and get it!');
+      if (roam.lost) return V('Ấm trà về quầy của mẹ rồi. Tới lấy lại đi!', 'The teapot is back on Mom’s counter. Go and get it!');
       return roam.visit === 'fire' ? V('Mang trà cho anh trai để đổi lấy lửa. Anh gác đêm nên ngủ ngày! Đọc bảng ở cửa xem lúc nào anh thức, rồi viết lên đá để dời mặt trời.', 'Take the tea to Big Brother and trade it for fire. He keeps watch at night, so he sleeps by day! Read the notice at his door to see when he is up, then write on a stone to move the sun.')
         : V('Gặp em gái trên cầu để mượn chụp đèn. Em chỉ ở đó một lúc thôi: đọc bảng cạnh cầu, rồi dời mặt trời.', 'Meet Little Sister on the bridge and borrow the lamp glass. She is only there for a while: read the notice by the bridge, then move the sun.');
     },
@@ -200,7 +200,7 @@ function visits(next: string): Step {
       if (q.pad || roam.rolling || waiting.length) return [];
       const v = VISITS[roam.visit], ready = serves(v, toStop(goal.h)), fire = roam.visit === 'fire', out = fire && doesAt('ge', toStop(goal.h)) === 'work', later1 = wanted() > goal.h;
       const list: Target[] = [
-        { ...(out ? { x: GONG.x + 1.1, z: GONG.z + 1 } : fire ? { x: ROOMS.ge - .5, z: -3.3 } : { x: BRIDGE.x - .2, z: BRIDGE.z + 1.1 }), reach: 1.05, y: 2.7, id: who(), button: fire ? V('Mời anh uống trà', 'Offer him the tea') : V('Gặp em gái', 'Meet Little Sister'), poor: !ready || roam.lost, act: () => { if (roam.lost) { q.msg = V('Tay không rồi! Ấm trà ở quầy của mẹ.', 'Empty hands! The teapot is on Mum’s counter.'); paint(); } else meet(); } },
+        { ...(out ? { x: GONG.x + 1.1, z: GONG.z + 1 } : fire ? { x: ROOMS.ge - .5, z: -3.3 } : { x: BRIDGE.x - .2, z: BRIDGE.z + 1.1 }), reach: 1.05, y: 2.7, id: who(), button: fire ? V('Mời anh uống trà', 'Offer him the tea') : V('Gặp em gái', 'Meet Little Sister'), poor: !ready || roam.lost, act: () => { if (roam.lost) { q.msg = V('Tay không rồi! Ấm trà ở quầy của mẹ.', 'Empty hands! The teapot is on Mom’s counter.'); paint(); } else meet(); } },
         { ...NOTE_AT[roam.visit], reach: .95, y: 2.5, id: 'note', button: V('Đọc bảng', 'Read the notice'), poor: true, act: () => { const n = NOTE_AT[roam.visit]; q.note = { text: V(quoted(who()), quoted(who())), x: n.x, z: n.z, reach: 1.1 }; paint(); } },
         ...(['early', 'late'] as Way[]).map(way => stoneTarget(way, { poor: ready || roam.lost || (way === 'late') !== later1, act: () => { if (way === 'early' && goal.h <= DAWN) { q.msg = V('Mặt trời đang nằm trên núi rồi, không lùi được nữa.', 'The sun already sits on the hills. It can not go back any further.'); paint(); return; } place(way === 'late' ? 1.3 : -1.4, 2.4); blank(way); } })),
       ];
@@ -281,8 +281,8 @@ function build(): void {
     words: ['早上', '中午', '晚上', '起床', '睡觉'], next: 'dy_teach3', say: V('Bát Giới kể chuyện nhà này. Nhìn trời, nhìn người, rồi nghe hắn nói. Khớp thì tới 对, sai chỗ nào thì tới 不对.', 'Pigsy tells tales about this family. Look at the sky and at the people, then listen. If it all fits, walk to 对. If anything is wrong, to 不对.'),
     after: V('Trời nào, việc nấy. Hắn hết đường bịa!', 'You know your sky, and who does what. No more tall tales!'),
     rounds: [
-      { line: lineOf('dy_ma_up'), honest: true, words: ['早上', '起床'], no: V('Mặt trời còn thấp, mẹ đang vươn vai: 早上, 起床. Hắn nói thật!', 'The sun is low, and Mum is stretching: 早上, 起床. It is true!'), scene: at(6.8, rising('ma')) },
-      { line: lineOf('dy_ma_noon'), honest: true, words: ['中午', '起床'], no: V('Mặt trời ngay trên đỉnh đầu, và mẹ vừa dậy thật. Hôm nay mẹ ngủ nướng: 中午起床!', 'The sun is right overhead, and Mum really has just got up. She slept in today: 中午起床!'), scene: at(12, rising('ma')) },
+      { line: lineOf('dy_ma_up'), honest: true, words: ['早上', '起床'], no: V('Mặt trời còn thấp, mẹ đang vươn vai: 早上, 起床. Hắn nói thật!', 'The sun is low, and Mom is stretching: 早上, 起床. It is true!'), scene: at(6.8, rising('ma')) },
+      { line: lineOf('dy_ma_noon'), honest: true, words: ['中午', '起床'], no: V('Mặt trời ngay trên đỉnh đầu, và mẹ vừa dậy thật. Hôm nay mẹ ngủ nướng: 中午起床!', 'The sun is right overhead, and Mom really has just got up. She slept in today: 中午起床!'), scene: at(12, rising('ma')) },
       { line: lineOf('dy_ba_noon'), honest: false, words: ['中午', '晚上'], no: V('Nhìn lên trời: trăng sao thế kia mà! 中午 là buổi trưa.', 'Look up: the moon and the stars! 中午 is noon.'), scene: at(21, asleep('ba')) },
       { line: lineOf('dy_ba_night'), honest: true, words: ['晚上', '睡觉'], no: V('Trăng lên, bố ngáy: 晚上, 睡觉. Lần này hắn nói thật!', 'The moon is up, and Dad snores: 晚上, 睡觉. True this time!'), scene: at(21.5, asleep('ba')) },
       { line: lineOf('dy_di_night'), honest: false, words: ['起床', '睡觉'], no: V('Đúng là buổi tối, nhưng em đang ngủ: 睡觉! 起床 là thức dậy.', 'It is evening, true, but he is asleep: 睡觉! 起床 is to get up.'), scene: at(21, asleep('di')) },
@@ -305,7 +305,7 @@ function build(): void {
       { word: '午饭', said: V('Đúng! 午 là giờ Ngọ: bữa trưa. Còn chữ này?', 'Right! 午 is noon: lunch. And this one?'), say: V('早饭 là bữa sáng. Vậy từ này là gì? Chưa ai dạy đâu. Ai đang ăn bữa đó? Đoán thử, sai cũng không sao!', '早饭 is breakfast. Then what is this? Nobody taught you. Who is having it? Take a guess, a wrong one costs nothing!'), spots: [
         { put: eater('lunch', 'ma'), button: V('Người ăn dưới mặt trời', 'The one under the high sun') }, { put: eater('dinner', 'ba'), button: V('Người ăn dưới trăng', 'The one under the moon'), no: FULL[0] }, { put: asleep('ge', 1), button: V('Người đang ngủ', 'The one asleep'), no: V('Khò khò... Trong mơ anh ấy cũng không 饭.', 'Zzz... There is no 饭 in his dream.') } ] },
       { word: '晚饭', said: V('', ''), say: V('Còn từ này? 晚 bạn biết rồi.', 'And this one? You know 晚.'), spots: [
-        { put: eater('dinner', 'jie'), button: V('Người ăn dưới trăng', 'The one under the moon') }, { put: eater('lunch', 'ba'), button: V('Người ăn dưới mặt trời', 'The one under the high sun'), no: FULL[1] }, { put: asleep('ma', 1), button: V('Người đang ngủ', 'The one asleep'), no: V('Khò khò... Mẹ có ăn gì đâu.', 'Zzz... Mum is not eating at all.') } ] },
+        { put: eater('dinner', 'jie'), button: V('Người ăn dưới trăng', 'The one under the moon') }, { put: eater('lunch', 'ba'), button: V('Người ăn dưới mặt trời', 'The one under the high sun'), no: FULL[1] }, { put: asleep('ma', 1), button: V('Người đang ngủ', 'The one asleep'), no: V('Khò khò... Mẹ có ăn gì đâu.', 'Zzz... Mom is not eating at all.') } ] },
     ],
   }));
   /** Pigsy does what he is told, at the hour he is told. */
@@ -362,8 +362,8 @@ function build(): void {
       { line: 'dy_n_ma2', holes: [0, 1], cap: V('12 giờ trưa: ăn trưa', '12 noon: has lunch'), hour: 12, does: () => put('ma', 4.2, .2, 'eat', -.2) },
       { line: 'dy_n_ma3', holes: [0, 5], cap: V('9 giờ tối: đi ngủ', '9 in the evening: goes to bed'), hour: 21, does: () => put('ma', 4.2, .2, 'nap', -.2) },
     ],
-    say: i => [V('Đây là bảng giờ của mẹ, bị Quỷ gặm lỗ chỗ. Dòng một: sáu giờ sáng thức dậy. Viết chữ còn thiếu.', 'This is Mum’s timetable, full of bite marks. Line one: gets up at six in the morning. Write what is missing.'), V('Dòng hai: mười hai giờ trưa ăn trưa.', 'Line two: lunch at twelve noon.'), V('Dòng ba: chín giờ tối đi ngủ. Viết phần còn thiếu của mỗi chữ.', 'Line three: to bed at nine in the evening. Write the missing part of each.')][i],
-    after: V('Bảng giờ của mẹ lành rồi. Mẹ làm đúng từng dòng!', 'Mum’s timetable is whole again, and she does just what it says!'),
+    say: i => [V('Đây là bảng giờ của mẹ, bị Quỷ gặm lỗ chỗ. Dòng một: sáu giờ sáng thức dậy. Viết chữ còn thiếu.', 'This is Mom’s timetable, full of bite marks. Line one: gets up at six in the morning. Write what is missing.'), V('Dòng hai: mười hai giờ trưa ăn trưa.', 'Line two: lunch at twelve noon.'), V('Dòng ba: chín giờ tối đi ngủ. Viết phần còn thiếu của mỗi chữ.', 'Line three: to bed at nine in the evening. Write the missing part of each.')][i],
+    after: V('Bảng giờ của mẹ lành rồi. Mẹ làm đúng từng dòng!', 'Mom’s timetable is whole again, and she does just what it says!'),
   }));
   add('dy_rest', { h: 6.5, life: true }, { who: 'sandy', say: V('Ngày lại nhảy về sáng sớm. Nhưng mười một chữ này thì ở lại với bạn! Nghỉ, hay đi gỡ cái ngày bị kẹt?', 'The day jumps back to morning. But these eleven words stay with you! A rest, or shall we go and set the day free?'), card: () => wonCard(CHAPTER1, g), read: true, next: 'dy_eaten', buttons: homeButton, enter: () => { place(0, 5); sfx.win(); } });
 
@@ -398,7 +398,7 @@ function build(): void {
     list: [
       { ch: '班', word: '上班', only: PARTS.班, say: V('上 cộng chữ này. Viết phần bên trái: bố đang làm gì?', '上 and this one. Write its left side: what is Dad doing?'), does: () => { settle(); hourIs(9); show('bench', 0, -1.8); put('ba', 0, -2.6, 'hammer'); burst(0, 1.6, -2, 24, GOLD); } },
       { ch: '下', word: '下班', say: V('Đổi 上 thành chữ này thì sao?', 'What if 上 turns into this?'), does: () => { settle(); sunTo(18); show('gate', .9, -2.8); put('ba', -.4, -1.7, 'go', .9); burst(0, 1.6, -2, 24, GOLD); } },
-      { ch: '忙', word: '忙', say: V('Trái tim 忄 đập thình thịch. Mẹ đang sao thế?', 'The heart 忄 beats fast. What is going on with Mum?'), does: () => { settle(); put('ma', 0, -2, 'juggle'); burst(0, 1.6, -2, 24, GOLD); } },
+      { ch: '忙', word: '忙', say: V('Trái tim 忄 đập thình thịch. Mẹ đang sao thế?', 'The heart 忄 beats fast. What is going on with Mom?'), does: () => { settle(); put('ma', 0, -2, 'juggle'); burst(0, 1.6, -2, 24, GOLD); } },
     ],
     after: V('上班 đi làm, 下班 tan làm, 忙 bận. 我很忙: tôi bận lắm!', '上班 to start work, 下班 to finish work, 忙 busy. 我很忙: I am very busy!'),
   }));
@@ -409,7 +409,7 @@ function build(): void {
     say: V('Sương mù dày đặc! Nghe hàng xóm nói ai đang làm gì, rồi tới đúng chỗ tìm người đó.', 'Such thick fog! Hear what someone is doing, then go and find them there.'),
     after: () => V('Sương tan, không ai lạc cả!', 'The fog lifts, and nobody is lost!'),
     rounds: () => [
-      heard('dy_ba_work', 'bench', ['上班'], V(' Bố 上班了: đi làm rồi.', ' Dad 上班了: he is at work.'), () => put('ba', X4[1], -1.1, 'hammer')), heard('dy_ma_off', 'gate', ['下班'], V(' Mẹ 下班了: tan làm rồi.', ' Mum 下班了: she is off work.'), () => put('ma', X4[3] - .5, .1, 'wave')),
+      heard('dy_ba_work', 'bench', ['上班'], V(' Bố 上班了: đi làm rồi.', ' Dad 上班了: he is at work.'), () => put('ba', X4[1], -1.1, 'hammer')), heard('dy_ma_off', 'gate', ['下班'], V(' Mẹ 下班了: tan làm rồi.', ' Mom 下班了: she is off work.'), () => put('ma', X4[3] - .5, .1, 'wave')),
       heard('dy_di_bed', 'bed', ['睡觉'], V(' Em 睡觉了: ngủ rồi.', ' He 睡觉了: he is asleep.'), () => put('di', X4[0] - .4, -.3, 'lie', 0, .56)), heard('dy_ba_off', 'gate', ['下班'], V(' Bố 下班了: tan làm rồi, không còn ở xưởng.', ' Dad 下班了: he is off work, no longer at the bench.'), () => put('ba', X4[3] - .5, .1, 'wave')),
       heard('dy_jie_work', 'bench', ['上班'], V(' Chị 上班了: đi làm rồi.', ' Big Sister 上班了: she is at work.'), () => put('jie', X4[1], -1.1, 'hammer')),
     ],
@@ -464,7 +464,7 @@ function build(): void {
     rounds: [
       { slots: COME, want: ['现在', '来'], line: lineOf('dy_come_now'), does: answer('pigsy'), gag: whenGag('pigsy', N1), said: V('Hắn phóng tới như tên bắn! Lệnh tiếp theo.', 'He shoots over like an arrow! Next order.'), say: V('Bánh vừa ra lò mà Bát Giới đang tận bờ suối. Gọi hắn đến ngay bây giờ! Chọn từng chữ một.', 'Fresh buns, and Pigsy is far away by the stream. Tell him to come right now! Choose one word at a time.') },
       { slots: COME, want: ['明天', '来'], line: lineOf('dy_come_tmr'), does: answer('ge'), gag: whenGag('ge', N2), said: V('Người ấy cúi chào: “Mai tôi đến!” rồi về. Mà mai thì... Lệnh cuối.', 'He bows: “Tomorrow, then!” and leaves. And tomorrow... Last order.'), say: V('Cốc, cốc! Người đòi tiền nhà tới, mà túi bạn rỗng không. Hẹn người ấy ngày mai hãy đến!', 'Knock, knock! The rent man is here, and your pockets are empty. Tell him to come tomorrow!') },
-      { slots: COME, want: ['现在', '去'], line: lineOf('dy_go_now'), does: answer('pigsy'), gag: whenGag('pigsy', N3), say: V('Mẹ hết nước pha trà, mà Bát Giới cứ nằm ườn. Bảo hắn đi ngay bây giờ!', 'Mum is out of water for the tea, and Pigsy just lies there. Tell him to go right now!') },
+      { slots: COME, want: ['现在', '去'], line: lineOf('dy_go_now'), does: answer('pigsy'), gag: whenGag('pigsy', N3), say: V('Mẹ hết nước pha trà, mà Bát Giới cứ nằm ườn. Bảo hắn đi ngay bây giờ!', 'Mom is out of water for the tea, and Pigsy just lies there. Tell him to go right now!') },
     ],
   }), walk);
   add('dy_mend2', { h: 10 }, mendNotice({
@@ -494,7 +494,7 @@ function build(): void {
     ],
   }), walk);
   add('dy_chain', { h: 10, links: 0 }, {
-    who: 'villager', say: V('Muốn có lại ngày mai, phải nhờ cả làng! Bố làm đèn mới, nếu có giấy và lửa. Chị giữ giấy. Anh giữ lửa, nhưng chỉ đổi lấy trà của mẹ. Ai cũng có giờ của mình: đọc bảng ở cửa, rồi tới đúng lúc.', 'To get tomorrow back we need the whole village! Dad will make a new lantern, if he has paper and fire. Big Sister has the paper. Big Brother has the fire, and trades it only for Mum’s tea. Everyone keeps their own hours: read the notices, and come at the right time.'),
+    who: 'villager', say: V('Muốn có lại ngày mai, phải nhờ cả làng! Bố làm đèn mới, nếu có giấy và lửa. Chị giữ giấy. Anh giữ lửa, nhưng chỉ đổi lấy trà của mẹ. Ai cũng có giờ của mình: đọc bảng ở cửa, rồi tới đúng lúc.', 'To get tomorrow back we need the whole village! Dad will make a new lantern, if he has paper and fire. Big Sister has the paper. Big Brother has the fire, and trades it only for Mom’s tea. Everyone keeps their own hours: read the notices, and come at the right time.'),
     next: 'dy_link1', read: true, buttons: homeButton, apart: true, watch: () => ({ ...WIDE, y: 2.2, d: 11.4, pitch: .2, tall: { y: 1.6, d: 19 } }),
     enter: () => { place(0, 4.6); ([['jie', 'paper', -3.9], ['ma', 'tea', -1.3], ['ge', 'fire', 1.3], ['ba', 'lantern', 3.9]] as [Folk, Thing, number][]).forEach(([k, t, x]) => { put(k, x, -.7, 'wave'); show(t, x + .1, .35, 0, t === 'lantern' ? .95 : .85, t === 'lantern' ? .7 : 1.1); if (t !== 'lantern') show(`bowl#${10 + x}` as Thing, x, .35, 0, -.25, .95); }); },
   });
@@ -524,8 +524,8 @@ function build(): void {
     who: 'sandy', kind: 'T10', words: ['现在', '点', '半'], from: FROM, next: 'dy_link4', watch: { ...EARS, d: 12.6, y: 2.3 }, folk: [], spots: D3.spots, calm: () => { won = false; settle(); D3.lay(); base = q.miss; hourIs(round3().now); }, enter: () => { slipped = 0; won = false; D3.lay(); hourIs(17); },
     say: V('Đủ giấy, đủ lửa! Nhưng cửa xưởng đóng, không có bảng nào, chỉ có tiếng vọng ra. Họ hẹn lúc nào? Nghe, rồi tới đúng cái đồng hồ. Cái viền vàng chỉ lúc này.', 'We have paper and fire! But the workshop door is shut, and there is no notice, only voices. When should we come? Listen, then walk to the right clock. The golden one shows this very moment.'),
     after: () => V('Đúng hẹn! Hồ đã khô, đèn mới xong rồi. Chỉ còn treo lên thôi!', 'Right on time! The glue is dry and the new lantern is ready. Now we only have to hang it!'),
-    rounds: () => LINK3.map((r, i) => ({ line: lineOf(r.line), need: r.need, words: i ? ['点', '半'] : ['现在'], say: [undefined, V('Mẹ cho nồi hồ dán. Giờ gõ cửa xưởng của bố... Nghe bố hẹn lúc nào!', 'Mum gives us a pot of glue. Now knock at Dad’s workshop... Hear when he wants us!'), V('Bố dán đèn xong, để cho khô đã. Bố hẹn lúc nào nữa?', 'Dad has glued the lantern, and it must dry. When should we come back?')][i],
-      next: [V('Tới liền! Mẹ đưa nồi hồ còn ấm. Tiếp theo!', 'There at once! Mum hands over the warm glue. Next!'), V('Bố vừa quét xong, mở cửa đón. Dán đèn thôi!', 'Dad has just finished sweeping and opens the door. Time to glue!'), undefined][i],
+    rounds: () => LINK3.map((r, i) => ({ line: lineOf(r.line), need: r.need, words: i ? ['点', '半'] : ['现在'], say: [undefined, V('Mẹ cho nồi hồ dán. Giờ gõ cửa xưởng của bố... Nghe bố hẹn lúc nào!', 'Mom gives us a pot of glue. Now knock at Dad’s workshop... Hear when he wants us!'), V('Bố dán đèn xong, để cho khô đã. Bố hẹn lúc nào nữa?', 'Dad has glued the lantern, and it must dry. When should we come back?')][i],
+      next: [V('Tới liền! Mẹ đưa nồi hồ còn ấm. Tiếp theo!', 'There at once! Mom hands over the warm glue. Next!'), V('Bố vừa quét xong, mở cửa đón. Dán đèn thôi!', 'Dad has just finished sweeping and opens the door. Time to glue!'), undefined][i],
       win: () => { won = true; sunTo(clockHour(r.need, r.now)); if (i === 2) goal.links = 3; }, wrong: (id: string) => both(EAR_GAGS[r.key][id as ClockId]!.text, help(level(), r.line)) })),
   });
   // A wrong clock really sends the sun there for a moment.

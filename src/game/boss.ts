@@ -69,7 +69,8 @@ const enough = (w: string, known: Iterable<string>, n: number, f: Facts, keep?: 
 export const sentencesFor = (w: string, known: ReadonlySet<string>, f: Facts): Sentence[] => f.sentences.filter(s => s.words.includes(w) && s.words.every(x => known.has(x) || GLUE.has(x)));
 /** Two sentences that differ in one word only. at: where. */
 export interface Twin { a: Sentence; b: Sentence; at: number }
-/** The twins of a word: the same sentence with another word in its place, so that it says something else. */
+/** The twins of a word: the same sentence with another word in its place, so that it says something else. 了 has no meaning of its own
+ *  to put another in the place of. */
 export function twinsOf(w: string, known: ReadonlySet<string>, f: Facts): Twin[] {
   const out: Twin[] = [];
   for (const a of sentencesFor(w, known, f)) if (a.words.length <= 4) for (const b of f.sentences) {
@@ -77,7 +78,7 @@ export function twinsOf(w: string, known: ReadonlySet<string>, f: Facts): Twin[]
     const odd = a.words.flatMap((x, i) => x === b.words[i] ? [] : [i]);
     if (odd.length !== 1 || a.words[odd[0]] !== w) continue;
     const x = b.words[odd[0]];
-    if ((known.has(x)) && !near(w, x, f) && a.mean.vi !== b.mean.vi && a.mean.en !== b.mean.en) out.push({ a, b, at: odd[0] });
+    if (known.has(x) && w !== '了' && x !== '了' && !near(w, x, f) && a.mean.vi !== b.mean.vi && a.mean.en !== b.mean.en) out.push({ a, b, at: odd[0] });
   }
   return out;
 }
@@ -136,6 +137,8 @@ export const ROUNDS: readonly (readonly KindId[])[][] = [
   [['T7'], ['T5', 'T3', 'T1'], ['T7', 'T3', 'T4']],
 ];
 const LISTEN = (k: KindId): boolean => KINDS[k].skill === 'listen';
+/** What a place can never hold: nothing by ear while the sound is swallowed, and nothing Pigsy has to do before he is back. */
+const fits = (r: number, i: number, k: KindId): boolean => !(r === 2 && LISTEN(k)) && !(r === 3 && i === 0 && (k === 'T6' || k === 'T14'));
 /** What may be asked instead when a player has no sound. */
 const QUIET: readonly KindId[] = ['T5', 'T1', 'T4', 'T3', 'T14', 'T6'];
 
@@ -149,19 +152,21 @@ export function deal(t: Table): Bite[][] {
   const quota = Math.ceil(18 / Math.max(1, stages.size)), from = new Map<unknown, number>(), times = new Map<string, number>(), uses: Partial<Record<KindId, number>> = {}, sound = (k: KindId): boolean => !t.silent || !LISTEN(k);
   const reach = new Map<KindId, number>(); for (const w of t.known) for (const k of t.can(w)) reach.set(k, (reach.get(k) ?? 0) + 1);
   let prev: KindId | null = null;
+  let r = 0, i = 0;
   const pick = (kinds: readonly KindId[], o: { quota?: boolean; again?: number; missed?: boolean; fresh?: boolean }): Bite | null => {
     for (const w of order) {
       if ((times.get(w) ?? 0) > (o.again ?? 0) || (o.fresh && from.has(STAGE_OF.get(w)) && !t.lost(w)) || (o.quota && (from.get(STAGE_OF.get(w)) ?? 0) >= quota && !t.lost(w))) continue;
-      const fits = kinds.filter(k => k !== prev && sound(k) && t.can(w).includes(k) && (o.missed || k !== t.missedIn(w)));
-      if (fits.length) return { w, k: fits.sort((a, b) => (uses[a] ?? 0) - (uses[b] ?? 0) || (reach.get(a) ?? 0) - (reach.get(b) ?? 0))[0] };
+      const good = kinds.filter(k => k !== prev && sound(k) && fits(r, i, k) && t.can(w).includes(k) && (o.missed || k !== t.missedIn(w)));
+      if (good.length) return { w, k: good.sort((a, b) => (uses[a] ?? 0) - (uses[b] ?? 0) || (reach.get(a) ?? 0) - (reach.get(b) ?? 0))[0] };
     }
     return null;
   };
   const any = (Object.keys(KINDS) as KindId[]).filter(k => k !== 'T11'), quiet: readonly KindId[] = QUIET;
   let left = 18;
-  return ROUNDS.map(round => {
+  return ROUNDS.map((round, at) => {
     const seen: KindId[] = [];
-    return round.map(slot => {
+    return round.map((slot, place) => {
+      r = at; i = place;
       const mine = slot.filter(sound).length ? slot : quiet, fresh = mine.filter(k => !seen.includes(k));
       const due = left-- <= [...stages].filter(s => !from.has(s)).length + 2; // time for the stages that had no turn yet
       const b = (due ? pick(fresh, { quota: true, fresh: true }) ?? pick(mine, { quota: true, fresh: true }) : null) ?? pick(fresh, { quota: true }) ?? pick(fresh, {}) ?? pick(mine, {}) ?? pick(any, {}) ?? pick(any, { missed: true }) ?? pick(any, { missed: true, again: 1 }) ?? pick(any, { missed: true, again: 9 })!;
@@ -171,19 +176,21 @@ export function deal(t: Table): Bite[][] {
   });
 }
 
-/** The same words after a lost round, in other kinds than before, easier ones first when they were missed. before and after: the kinds
- *  on either side of the round. Every way of asking is tried, so none is overlooked. */
-export function dealAgain(o: { round: readonly Bite[]; can: (w: string) => readonly KindId[]; missed: ReadonlySet<string>; before: KindId | null; after: KindId | null; silent?: boolean }): Bite[] {
-  let best: Bite[] = [...o.round], top = -Infinity;
-  const sound = (k: KindId): boolean => !o.silent || !LISTEN(k), ways = o.round.map(b => o.can(b.w).filter(sound));
+/** The same words after a lost round, in other kinds than before, easier ones first when they were missed. r: which round. before and
+ *  after: the kinds on either side of it. Every way of asking is tried, so none is overlooked. When there is none without a kind
+ *  twice in a row, that wish goes: what the player can not answer never comes. */
+export function dealAgain(o: { r: number; round: readonly Bite[]; can: (w: string) => readonly KindId[]; missed: ReadonlySet<string>; before: KindId | null; after: KindId | null; silent?: boolean }): Bite[] {
+  const heard = (b: Bite): KindId[] => o.can(b.w).filter(k => !o.silent || !LISTEN(k)), spare = o.round.find(b => heard(b).length);
+  const round = o.round.map(b => heard(b).length ? b : spare ?? b), ways = round.map(heard); // a word that can only be heard gives its turn away
+  let best: Bite[] = round, top = -Infinity;
   const orders = [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]];
   for (const [i, j, l] of orders) for (const a of ways[i]) for (const b of ways[j]) for (const c of ways[l]) {
-    if (a === b || b === c || a === o.before || c === o.after) continue;
-    const now = [a, b, c], n = [i, j, l].reduce((sum, x, at) => {
-      const k = now[at], was = o.round[x];
+    const now = [a, b, c]; if (!now.every((k, at) => fits(o.r, at, k))) continue;
+    const twice = Number(a === b) + Number(b === c) + Number(a === o.before) + Number(c === o.after), n = [i, j, l].reduce((sum, x, at) => {
+      const k = now[at], was = round[x];
       return sum + (k === was.k ? -6 : 0) + (o.missed.has(was.w) ? KINDS[was.k].hard - KINDS[k].hard : 0) - (now.indexOf(k) < at ? 2 : 0);
-    }, 0);
-    if (n > top) { top = n; best = [i, j, l].map((x, at) => ({ w: o.round[x].w, k: now[at] })); }
+    }, -100 * twice);
+    if (n > top) { top = n; best = [i, j, l].map((x, at) => ({ w: round[x].w, k: now[at] })); }
   }
   return best;
 }
