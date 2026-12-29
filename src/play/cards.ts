@@ -96,7 +96,7 @@ export const PICTURES: Record<string, Picture> = {
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
 export const PARTS: Record<string, number[]> = { 睡: [0, 1, 2, 3, 4], 喝: [0, 1, 2], 雪: [0, 1, 2, 3, 4, 5, 6, 7], 学: [5, 6, 7], 冷: [0, 1], 热: [6, 7, 8, 9], 家: [0, 1, 2], 爸: [0, 1, 2, 3], 哥: [5, 6, 7, 8, 9], 姐: [3, 4, 5, 6, 7], 妹: [3, 4, 5, 6, 7], 爱: [6, 7, 8, 9], 谢: [0, 1], 是: [0, 1, 2, 3], 鸡: [2, 3, 4, 5, 6], 蛋: [5, 6, 7, 8, 9, 10], 钱: [0, 1, 2, 3, 4], 块: [0, 1, 2], 贵: [5, 6, 7, 8], 便: [0, 1], 宜: [0, 1, 2],
-  /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7], 说: [0, 1] };
+  /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7] };
 
 /** The words won, and how far each one has come: the card at the end of a stage. */
 export function wonCard(words: readonly string[], o: { clean: number; asked: number }): string {
@@ -112,7 +112,7 @@ export function wonCard(words: readonly string[], o: { clean: number; asked: num
 export function pictureCard(words: readonly string[]): string {
   const one = (w: string): string => {
     const e = book.get(w), ch = PICTURES[w] ? w : [...w][0], p = PICTURES[ch], hv = hanVietOf(w);
-    return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:44px">${[...ch].map(svg).join('')}</b>` : svg(ch)}</div><span class="p">${e.pinyin}</span><span class="m">${T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${rich(p.text)}</span></div>`;
+    return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:${ch.length > 2 ? 28 : 42}px">${[...ch].map(svg).join('')}</b>` : svg(ch)}</div><span class="p">${e.pinyin}</span><span class="m">${T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${rich(p.text)}</span></div>`;
   };
   return `<h2>${T(V('Bạn có thấy hình trong chữ không?', 'Can you see the picture inside?'))}</h2><div class="grid pics">${words.map(one).join('')}</div>`;
 }

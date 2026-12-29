@@ -7,11 +7,24 @@ test.setTimeout(240_000);
 /** The stage's twenty words. */
 const IDS = { 电话: '0034', 打电话: '0025', 电脑: '0035', 电视: '0036', 电影: '0037', 电影院: '0038', 手机: '0189', 飞机: '0054', 车: '0020', 火车: '0083', 开: '0097', 开车: '0098', 看: '0099', 听: '0209', 说话: '0197', 好看: '0074', 好听: '0075', 书: '0190', 书店: '0191', 饭店: '0051' };
 const at = (step: string): object => ({ ...saveOf({ day: 99999 }), at: { square: 'free', here: 'workshop', workshop: step } });
-/** Does the card leave the panel and its buttons free? */
-const clear = (page: Page): Promise<boolean> => page.evaluate(() => document.getElementById('sheet')!.scrollHeight <= document.getElementById('sheet')!.clientHeight + 1 && document.getElementById('sheet')!.getBoundingClientRect().bottom <= document.getElementById('panel')!.getBoundingClientRect().top && (document.querySelector('#sheet .grid')?.getBoundingClientRect().bottom ?? 0) <= document.getElementById('sheet')!.getBoundingClientRect().bottom);
+/** Does the card leave the panel and its buttons free, and show all its words? Asked in our font and in a wide one, which phones without ours may use. */
+const clear = async (page: Page): Promise<boolean> => {
+  const fits = (): Promise<boolean> => page.evaluate(() => {
+    const sheet = document.getElementById('sheet')!, bottom = (q: string): number => document.querySelector(q)!.getBoundingClientRect().bottom;
+    return sheet.scrollHeight <= sheet.clientHeight + 1 && bottom('#sheet') <= bottom('#panel') - document.getElementById('panel')!.offsetHeight && bottom('#sheet .grid') <= bottom('#sheet');
+  });
+  const own = await fits(), wide = await page.addStyleTag({ content: '* { font-family: "DejaVu Sans" !important; }' }), both = own && await fits();
+  await wide.evaluate(e => (e as Element).remove());
+  return both;
+};
+/** The words on a picture card at the moment their characters show, and whether each one stays inside its own card. */
+const inked = (page: Page): Promise<boolean> => page.evaluate(() => {
+  for (const a of document.getAnimations()) if (/^(ink|draw)$/.test((a as CSSAnimation).animationName)) { a.pause(); a.currentTime = 3500; }
+  return [...document.querySelectorAll('#sheet .pic')].every(p => { const box = p.closest('.card')!.getBoundingClientRect(), l = [...p.querySelectorAll('.hz')].map(c => c.getBoundingClientRect()); return l.length > 0 && l.every((c, i) => c.width > 20 && c.left >= box.left - 1 && c.right <= box.right + 1 && (!i || c.left >= l[i - 1].right - 1)); });
+});
 const go = async (p: Player, id: string): Promise<void> => p.walkTo((await p.state()).targets.findIndex(t => t.id.replace(/^\?|\d+$/g, '') === id));
 
-for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [part, first, last, tests] of [['1a', 'w_intro', 'w_lie1', 4], ['1b', 'w_lie1', 'w_dark', 4], ['1c', 'w_dark', 'k_intro', 2], ['2a', 'k_intro', 'k_teach2', 3], ['2b', 'k_teach2', 'k_name', 3], ['2c', 'k_name', 'free', 3]] as const) {
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [part, first, last, tests] of [['1a', 'wa_intro', 'wa_lie1', 4], ['1b', 'wa_lie1', 'wa_dark', 4], ['1c', 'wa_dark', 'wb_intro', 2], ['2a', 'wb_intro', 'wb_teach2', 3], ['2b', 'wb_teach2', 'wb_name', 3], ['2c', 'wb_name', 'free', 3]] as const) {
   test(`part ${part} of the Lightning Workshop can be finished (${name})`, async ({ page }) => {
     await page.setViewportSize(viewport);
     await putSave(page, at(first));
@@ -21,8 +34,8 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
     for (let i = 0; i < 110; i++) {
       const s = await p.state();
       if (s.quest === last) break;
-      if (s.quest !== seen) { seen = s.quest; await p.wait(100); await p.shot(`workshop-${name}-${s.quest}`); if (s.quest === 'w_rest' || s.quest === 'k_end') expect(await clear(page), s.quest).toBe(true); }
-      await p.answer({ done: async q => { await p.wait(80); await p.shot(`workshop-${name}-${q}-done`); if (q.includes('teach')) { await p.wait(60); await p.shot(`workshop-${name}-${q}-card`); expect(await clear(page), `${q}: the card hides the panel`).toBe(true); } } });
+      if (s.quest !== seen) { seen = s.quest; await p.wait(100); await p.shot(`workshop-${name}-${s.quest}`); if (s.quest === 'wa_rest' || s.quest === 'wb_end') expect(await clear(page), s.quest).toBe(true); }
+      await p.answer({ done: async q => { await p.wait(80); await p.shot(`workshop-${name}-${q}-done`); if (q.includes('teach')) { await p.wait(60); expect(await clear(page), `${q}: the card hides the panel`).toBe(true); expect(await inked(page), `${q}: a word is cut off`).toBe(true); await p.shot(`workshop-${name}-${q}-card`); } } });
     }
     expect((await p.state()).quest).toBe(last);
     const kinds = p.kinds.map(k => k.split(':')[1]);
@@ -34,10 +47,10 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
 }
 
 test('a clean run teaches every word in three kinds of test, one from memory, then goes home', async ({ page }) => {
-  await putSave(page, at('w_intro'));
+  await putSave(page, at('wa_intro'));
   const p = new Player(page);
   await p.open('scene=play&render=cheap');
-  await p.until('k_end', 260);
+  await p.until('wb_end', 260);
   const save = await p.save(), kinds = p.kinds.map(k => k.split(':')[1]);
   expect(kinds).toEqual(['T3', 'T5', 'T6', 'T8', 'T9', 'T11', 'T3', 'T12', 'T10', 'T8', 'T11', 'T6', 'T3', 'T11', 'T8', 'T9', 'T13', 'T7', 'T12']);
   for (const [w, id] of Object.entries(IDS)) {
@@ -48,30 +61,31 @@ test('a clean run teaches every word in three kinds of test, one from memory, th
     expect(r.due).not.toBeNull();
   }
   expect((await p.state()).clean).toBe((await p.state()).asked);
+  expect(p.strays).toEqual([]);
   await p.key('Enter');
   expect((await p.state()).quest).toBe('free');
   expect((await p.save()).at).toMatchObject({ here: 'square', workshop: 'done' });
 });
 
 test('door 五 in the village leads to the Lightning Workshop, and a rest comes back to the same step', async ({ page }) => {
-  await putSave(page, { ...saveOf({ day: 99999 }), at: { square: 'free', workshop: 'w_rest' } });
+  await putSave(page, { ...saveOf({ day: 99999 }), at: { square: 'free', workshop: 'wa_rest' } });
   const p = new Player(page);
   await p.open('scene=play&render=cheap');
   const door = async (): Promise<void> => p.walkTo((await p.state()).targets.findIndex(t => t.id === 'door五'));
   expect((await p.state()).targets.map(t => t.id)).toEqual(expect.arrayContaining(['door四', 'door五']));
   await door();
-  expect((await p.state()).quest).toBe('w_rest');
+  expect((await p.state()).quest).toBe('wa_rest');
   await p.key('KeyN');
   expect((await p.state()).quest).toBe('free');
   await door();
-  expect((await p.state()).quest).toBe('w_rest');
+  expect((await p.state()).quest).toBe('wa_rest');
   await p.page.reload();
   await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
-  expect((await p.state()).quest).toBe('w_rest');
+  expect((await p.state()).quest).toBe('wa_rest');
 });
 
 test('the forge: free play wakes the machines in any order, and counts nothing', async ({ page }) => {
-  await putSave(page, at('w_wake'));
+  await putSave(page, at('wa_wake'));
   const p = new Player(page);
   await p.open('scene=play');
   await p.wait(60);
@@ -85,7 +99,7 @@ test('the forge: free play wakes the machines in any order, and counts nothing',
 });
 
 test('the forge: a mix that is no word fizzles and is called no word; another real word really happens', async ({ page }) => {
-  await putSave(page, at('w_make1'));
+  await putSave(page, at('wa_make1'));
   const p = new Player(page);
   await p.open('scene=play');
   await p.wait(60);
@@ -101,14 +115,14 @@ test('the forge: a mix that is no word fizzles and is called no word; another re
   await expect(page.locator('#msg')).not.toContainText('không phải là một từ');
   await p.wait(50); await p.shot('workshop-forge-other');
   await p.wait(200);
-  for (let i = 0; i < 12 && (await p.state()).quest === 'w_make1'; i++) { await p.answer(); await p.wait(60); }
+  for (let i = 0; i < 12 && (await p.state()).quest === 'wa_make1'; i++) { await p.answer(); await p.wait(60); }
   const words = (await p.save()).words;
   expect(words['hsk1_' + IDS.电话].escaped).toBe(true);
   expect(words['hsk1_' + IDS.电视]).toMatchObject({ escaped: false, kinds: ['T3'] });
 });
 
 test('the forge: with nothing in the hand, two parts are picked, and 开火 is a real word too', async ({ page }) => {
-  await putSave(page, at('k_make'));
+  await putSave(page, at('wb_make'));
   const p = new Player(page);
   await p.open('scene=play');
   await p.wait(60);
@@ -125,7 +139,7 @@ test('the forge: with nothing in the hand, two parts are picked, and 开火 is a
 });
 
 test('the bookshop: a wrong try costs nothing, 书院 is a school of old, and 书店 opens the door', async ({ page }) => {
-  await putSave(page, at('k_open'));
+  await putSave(page, at('wb_open'));
   const p = new Player(page);
   await p.open('scene=play');
   await p.wait(60);
@@ -142,7 +156,7 @@ test('the bookshop: a wrong try costs nothing, 书院 is a school of old, and �
 });
 
 test('in the dark a first touch only makes a noise, and the sentence decides', async ({ page }) => {
-  await putSave(page, at('w_dark'));
+  await putSave(page, at('wa_dark'));
   const p = new Player(page);
   await p.open('scene=play');
   await p.wait(60);
@@ -163,7 +177,7 @@ test('in the dark a first touch only makes a noise, and the sentence decides', a
   expect((await p.state()).targets).toHaveLength(4); // what served one stays for the others
 });
 
-for (const [step, wrong, name] of [['w_order1', ['打', '电视'], 'hit-tv'], ['w_order1', ['看', '电话'], 'stare-phone'], ['k_order', ['看', '车'], 'stare-car'], ['k_order', ['开', '火车'], 'drive-train']] as const) test(`${step}: the wrong order ${wrong.join('')} gets its own answer, and the test can still be finished`, async ({ page }) => {
+for (const [step, wrong, name] of [['wa_order1', ['打', '电视'], 'hit-tv'], ['wa_order1', ['看', '电话'], 'stare-phone'], ['wb_order', ['看', '车'], 'stare-car'], ['wb_order', ['开', '火车'], 'drive-train']] as const) test(`${step}: the wrong order ${wrong.join('')} gets its own answer, and the test can still be finished`, async ({ page }) => {
   await putSave(page, at(step));
   const p = new Player(page);
   await p.open('scene=play');
@@ -178,7 +192,7 @@ for (const [step, wrong, name] of [['w_order1', ['打', '电视'], 'hit-tv'], ['
 });
 
 test('a slip on 电视 lets only 电视 get away', async ({ page }) => {
-  await putSave(page, at('w_order1'));
+  await putSave(page, at('wa_order1'));
   const p = new Player(page);
   await p.open('scene=play&render=cheap');
   const pick = async (...l: string[]): Promise<void> => { for (const ch of l) await p.walkTo((await p.state()).targets.findIndex(t => t.id === ch)); };
@@ -190,19 +204,19 @@ test('a slip on 电视 lets only 电视 get away', async ({ page }) => {
 });
 
 test('a wrong first guess costs nothing, and earns nothing', async ({ page }) => {
-  await putSave(page, at('k_guess1'));
+  await putSave(page, at('wb_guess1'));
   const p = new Player(page);
   await p.open('scene=play');
   await p.wait(60);
   await p.walkTo((await p.state()).targets.findIndex(t => !t.right));
   expect(await p.state()).toMatchObject({ miss: 1, solved: false });
   await expect(page.locator('#msg')).not.toBeEmpty();
-  for (let i = 0; i < 12 && !(await p.state()).solved; i++) { await p.wait(200); await p.answer(); if ((await p.state()).quest !== 'k_guess1') break; }
+  for (let i = 0; i < 12 && !(await p.state()).solved; i++) { await p.wait(200); await p.answer(); if ((await p.state()).quest !== 'wb_guess1') break; }
   const words = (await p.save()).words;
   expect(words['hsk1_' + IDS.开车]?.kinds ?? []).toEqual([]);
 });
 
-for (const step of ['w_make1', 'w_signs', 'w_lie1', 'w_guess1', 'w_make2', 'w_dark', 'k_guess1', 'k_make', 'k_open', 'k_lie', 'k_calls']) {
+for (const step of ['wa_make1', 'wa_signs', 'wa_lie1', 'wa_guess1', 'wa_make2', 'wa_dark', 'wb_guess1', 'wb_make', 'wb_open', 'wb_lie', 'wb_calls']) {
   test(`${step}: every wrong choice of the first round is answered, and the test can still be finished`, async ({ page }) => {
     await putSave(page, at(step));
     const p = new Player(page);
@@ -224,19 +238,80 @@ for (const step of ['w_make1', 'w_signs', 'w_lie1', 'w_guess1', 'w_make2', 'w_da
 }
 
 test('writing from memory shows no trace of the answer', async ({ page }) => {
-  for (const [step, ch] of [['w_mend1', '看'], ['k_name', '火'], ['k_mend', '开']] as const) {
+  for (const step of ['wa_ink1', 'wa_mend1', 'wa_ink2', 'wb_ink', 'wb_name', 'wb_mend']) {
     await page.addInitScript(([k, v]) => localStorage.setItem(k, v), ['stolen-words', JSON.stringify(at(step))]);
     const p = new Player(page);
     await p.open('render=cheap&scene=play');
-    await p.wait(40);
-    expect((await p.state()).pad!.mode).toBe('blank');
-    await expect(page.locator('body')).not.toContainText(ch);
-    await expect(page.locator(`svg[aria-label="${ch}"]`)).toHaveCount(0);
+    await p.wait(400); // the ink is gone
+    let blank = 0;
+    for (let i = 0; i < 80 && !(await p.state()).solved; i++) {
+      const pad = (await p.state()).pad!;
+      if (pad.mode === 'trace') { await p.key('KeyH'); continue; }
+      blank++;
+      await expect(page.locator('body')).not.toContainText(pad.ch);
+      await expect(page.locator(`svg[aria-label="${pad.ch}"]`)).toHaveCount(0);
+      await p.key('KeyH');
+      if ((await p.state()).pad?.ch !== pad.ch) await p.wait(400);
+    }
+    expect(blank, step).toBeGreaterThan(2);
   }
 });
 
+test('the cards fit an upright phone in English too', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 780 });
+  for (const step of ['wa_teach2', 'wa_teach3', 'wa_rest', 'wb_teach1', 'wb_teach2', 'wb_end']) {
+    await page.addInitScript(([k, v]) => localStorage.setItem(k, v), ['stolen-words', JSON.stringify({ ...at(step), lang: 'en' })]);
+    const p = new Player(page);
+    await p.open('scene=play&lang=en');
+    if (step.includes('teach')) { await p.write(); await p.wait(200); expect(await inked(page), `${step}: a word is cut off`).toBe(true); } else await p.wait(60);
+    await p.shot(`workshop-phone-en-${step}`);
+    expect(await clear(page), `${step}: the card is cut off`).toBe(true);
+  }
+});
+
+test('all doors in one visit: every stage keeps its own steps and its own place', async ({ page }) => {
+  await putSave(page, { ...saveOf({ day: 99999 }), at: { square: 'free', cloud: 'w_intro', market: 'k_intro', workshop: 'wb_intro' } });
+  const p = new Player(page), names = { 二: 'cloud', 四: 'market', 五: 'workshop' } as const, first = { 二: 'w_intro', 四: 'k_intro', 五: 'wb_intro' }, title: Record<string, string> = {};
+  await p.open('scene=play&render=cheap');
+  const visit = async (n: '二' | '四' | '五'): Promise<void> => {
+    await p.walkTo((await p.state()).targets.findIndex(t => t.id === `door${n}`));
+    expect((await p.state()).quest).toBe(first[n]);
+    await expect(page.locator(`#place svg[aria-label="${n}"]`)).toHaveCount(1);
+    const place = await page.locator('#place').innerText(), say = await page.locator('#say').innerText();
+    expect(title[n] ??= place + say).toBe(place + say);
+    expect((await p.save()).at).toMatchObject({ here: names[n], cloud: 'w_intro', market: 'k_intro', workshop: 'wb_intro' });
+    await p.key('KeyN');
+    expect((await p.state()).quest).toBe('free');
+    expect((await p.save()).at).toMatchObject({ here: 'square', cloud: 'w_intro', market: 'k_intro', workshop: 'wb_intro' });
+  };
+  for (const n of ['四', '五', '四', '二', '五', '二', '五'] as const) await visit(n);
+  // A step further in one stage moves only that stage.
+  await p.walkTo((await p.state()).targets.findIndex(t => t.id === 'door四'));
+  await p.key('Enter');
+  expect((await p.save()).at).toMatchObject({ here: 'market', cloud: 'w_intro', workshop: 'wb_intro' });
+  expect((await p.save()).at.market).not.toBe('k_intro');
+  // The other doors build their steps beside these without a clash.
+  for (const n of ['一', '三']) {
+    await page.evaluate(() => window.game!.press('KeyN')); await p.wait(40);
+    if ((await p.state()).quest !== 'free') break;
+    await p.walkTo((await p.state()).targets.findIndex(t => t.id === `door${n}`));
+    await expect(page.locator(`#place svg[aria-label="${n}"]`)).toHaveCount(1);
+  }
+  expect(p.errors).toEqual([]);
+});
+
+test('wb_order: a slip on 车 costs 车 and 开车, and leaves 火车 alone', async ({ page }) => {
+  await putSave(page, at('wb_order'));
+  const p = new Player(page);
+  await p.open('scene=play&render=cheap');
+  for (const ch of ['开', '电视']) await p.walkTo((await p.state()).targets.findIndex(t => t.id === ch));
+  await p.wait(10);
+  const words = (await p.save()).words, gone = (w: keyof typeof IDS): boolean => !!words['hsk1_' + IDS[w]]?.escaped;
+  expect([gone('车'), gone('开车'), gone('火车'), gone('开'), gone('电视')]).toEqual([true, true, false, false, false]);
+});
+
 test('the first name plates are practised over a guide, and only the round from memory counts', async ({ page }) => {
-  await putSave(page, at('w_ink1'));
+  await putSave(page, at('wa_ink1'));
   const p = new Player(page);
   await p.open('scene=play&render=cheap');
   await p.wait(40);
@@ -252,22 +327,22 @@ test('the first name plates are practised over a guide, and only the round from 
 });
 
 test('English shows no Vietnamese in the Lightning Workshop', async ({ page }) => {
-  await putSave(page, at('w_intro'));
+  await putSave(page, at('wa_intro'));
   const p = new Player(page), vi = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i, found: string[] = [];
   await p.open('render=cheap&scene=play&lang=en');
   for (let i = 0; i < 260; i++) {
     const text = await page.locator('body').innerText();
     if (vi.test(text)) found.push(text);
-    if ((await p.state()).quest === 'k_end') break;
+    if ((await p.state()).quest === 'wb_end') break;
     await p.answer({ done: async () => { await p.wait(110); const t = await page.locator('body').innerText(); if (vi.test(t)) found.push(t); } });
   }
-  expect((await p.state()).quest).toBe('k_end');
+  expect((await p.state()).quest).toBe('wb_end');
   expect(found).toEqual([]);
 });
 
 test.describe('with taps only, on a phone', () => {
   test.use({ viewport: { width: 390, height: 780 }, hasTouch: true, isMobile: true });
-  for (const step of ['w_wake', 'w_make1', 'w_signs', 'w_order1', 'w_make2', 'w_dark', 'k_order', 'k_make', 'k_open', 'k_calls']) test(`${step} can be answered`, async ({ page }) => {
+  for (const step of ['wa_wake', 'wa_make1', 'wa_signs', 'wa_order1', 'wa_make2', 'wa_dark', 'wb_order', 'wb_make', 'wb_open', 'wb_calls']) test(`${step} can be answered`, async ({ page }) => {
     await putSave(page, at(step));
     const p = new Player(page);
     await p.open('scene=play&render=cheap');

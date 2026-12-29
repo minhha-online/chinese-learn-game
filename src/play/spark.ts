@@ -22,7 +22,7 @@ const now = (): NonNullable<typeof bench> | null => bench?.of === q ? bench : nu
 const GOLD = [0x9fe8ff, 0xffffff, 0xffc23a], GREY = [0x8f8aa8, 0xffffff];
 const HIGH = 3.5;
 /** Over Wukong's head, where it hides no other part. */
-const HAND = 3.35;
+const HAND = 4;
 
 /** What the game says of a mix that is not the one it needs. */
 function clash(m: Mix, a: string, b: string, need: Both): Both {

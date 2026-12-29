@@ -5,6 +5,7 @@ import { params } from '../hook';
 import { book, about } from '../content/content';
 import { clamp } from '../game/math';
 import { KINDS, type KindId } from '../game/kinds';
+import { blamed } from '../game/order';
 import { adopt, dayOf, helpGone, meet, miss, readSave, right, type Rules } from '../game/progress';
 import type { Both } from '../game/types';
 import { muted, say, sfx } from '../audio';
@@ -120,9 +121,13 @@ const fresh = (id: string): Quest => ({ id, spoiled: [], t: 0, miss: 0, done: fa
 export let q: Quest = fresh('intro');
 export const me: Runner = { x: 0, z: 13.4, r: Math.PI, walk: 0, stuck: 0, goal: null };
 
-const steps: Record<string, Step> = {};
-/** Adds steps by name. A test made on the way replaces the one before it. */
-export function addSteps(more: Record<string, Step>): void { Object.assign(steps, more); }
+const steps: Record<string, Step> = {}, owners: Record<string, unknown> = {};
+/** Adds steps by name. All stages share one table, so a name that is taken is an error. by: a name for the owner, who may add its own
+ *  steps again: a test made on the way replaces the one before it. */
+export function addSteps(more: Record<string, Step>, by: unknown = {}): void {
+  for (const id of Object.keys(more)) { if (id in steps && owners[id] !== by) throw new Error(`Two stages have a step called ${id}`); owners[id] = by; }
+  Object.assign(steps, more);
+}
 export const step = (): Step => steps[q.id];
 export const hasStep = (id: string): boolean => id in steps;
 
@@ -176,8 +181,8 @@ export function solved(reveal?: string): void {
   paint();
 }
 
-/** The words a slip is about: those named, or that hold a named character, if the step asks for them; else all of the step's. */
-const blame = (words?: string[]): string[] => { const all = step().words ?? [], some = all.filter(w => words?.some(x => w.includes(x))); return (some.length ? some : all).filter(w => !q.spoiled.includes(w)); };
+/** The words a slip is about (src/game/order.ts), but for those that are lost already. */
+const blame = (words?: string[]): string[] => blamed(step().words ?? [], words).filter(w => !q.spoiled.includes(w));
 
 /** A miss. The first one on a word is the one that counts; the player tries again, or sees the answer when there is one try. */
 export function missed(msg: Both, id?: string, words?: string[]): void {
@@ -213,6 +218,9 @@ export const dist = (o: { x: number; z: number }): number => Math.hypot(me.x - o
 export const deaf = (): boolean => !!step().ears && muted && !q.done;
 /** The marked places, three at most unless the step says more. */
 export const targets = (): Target[] => g.scene === 'play' && !q.done && step().go && !deaf() ? step().go!().filter(o => !o.id || !q.gone.includes(o.id)).slice(0, step().max ?? 3) : [];
+
+/** For the checks: what a slip could name now that is no word of the step, so that it would cost all of them. */
+export const stray = (): string[] => { const all = step()?.words ?? [], names = [...targets().flatMap(o => o.no && o.words || []), ...q.pad ? [q.pad.ch] : []]; return step()?.teach || !all.length ? [] : names.filter(x => !all.some(w => w.includes(x))); };
 
 /** How much help to show for a Chinese text: that of its least known word. */
 export function help(zh: string): { mean: boolean; py: boolean } {

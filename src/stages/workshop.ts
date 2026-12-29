@@ -145,41 +145,41 @@ const one = (k: Kin, mood: Mood = '', r = 0) => (x: number, z: number): void => 
 function build(): void {
   // ---- Chapter 1: power without words ------------------------------------------------------------------------------------
   const ONE = (have: Thing[] = [], o: Partial<typeof scene> = {}): typeof scene => ({ half: 1, have, ...o }), THREE: Thing[] = ['phone', 'tv', 'computer'], ALL: Thing[] = [...THREE, 'film', 'music'];
-  add({ id: 'w_intro', scene: ONE(), step: { who: 'sandy', say: V('Đây là xưởng của Lôi Công, ông thần sấm sét. Sức mạnh thì ông có cả bầu trời, nhưng Quỷ Nuốt Chữ đã nuốt hết lời của ông. Ông chỉ còn biết đánh trống: “Đùng!” Không có chữ thì sét chẳng biết biến thành gì cả.', 'This is the workshop of the Thunder Spirit. He has all the power in the sky, but the Word-Eater swallowed every word he had. All he can do is beat his drum: “Boom!” And without a word, lightning does not know what to become.'), next: 'w_spark', read: true, buttons: homeButton, watch: () => MEET, enter: () => { back(); spirit.near = true; NOISE.thunder(); } } });
-  add({ id: 'w_spark', scene: ONE(), step: {
-    who: 'wukong', teach: true, next: 'w_wake', aside: true, at: () => me, line: lineOf('ws_dian'), focus: () => ({ x: 0, y: 2.4, z: -2.4, d: 10.5, side: .2, yaw: 0, pitch: .12, tall: { y: 1.8, d: 13 } }),
+  add({ id: 'wa_intro', scene: ONE(), step: { who: 'sandy', say: V('Đây là xưởng của Lôi Công, ông thần sấm sét. Sức mạnh thì ông có cả bầu trời, nhưng Quỷ Nuốt Chữ đã nuốt hết lời của ông. Ông chỉ còn biết đánh trống: “Đùng!” Không có chữ thì sét chẳng biết biến thành gì cả.', 'This is the workshop of the Thunder Spirit. He has all the power in the sky, but the Word-Eater swallowed every word he had. All he can do is beat his drum: “Boom!” And without a word, lightning does not know what to become.'), next: 'wa_spark', read: true, buttons: homeButton, watch: () => MEET, enter: () => { back(); spirit.near = true; NOISE.thunder(); } } });
+  add({ id: 'wa_spark', scene: ONE(), step: {
+    who: 'wukong', teach: true, next: 'wa_wake', aside: true, at: () => me, line: lineOf('ws_dian'), focus: () => ({ x: 0, y: 2.4, z: -2.4, d: 10.5, side: .2, yaw: 0, pitch: .12, tall: { y: 1.8, d: 13 } }),
     enter: () => { place(5.2, 2.4); spirit.near = true; }, say: V('Lôi Công chỉ lên trời, rồi chỉ vào tờ giấy. Viết theo nét mờ: mỗi nét là một tiếng sấm!', 'The Thunder Spirit points at the sky, then at the paper. Write over the faint strokes: each one is a clap of thunder!'),
     pad: { text: '电', rounds: ['trace'], splash: () => ({ x: 0, z: -2 }), onStroke: () => { spirit.near = true; spirit.mood = 'cheer'; zap(0, -2.2); } },
     after: V('Đoàng! Đó là 电: tia chớp ngày xưa, điện ngày nay. Chữ này giờ bay theo tay bạn.', 'Crack! That is 电: lightning long ago, electricity today. Now it follows your hand.'),
   } });
-  add({ id: 'w_wake', scene: ONE(), step: forge({
-    who: 'wukong', words: ['电话', '电视', '电脑'], next: 'w_make1', after: V('Ba cỗ máy, ba từ: 电话 điện thoại, 电视 ti vi, 电脑 máy tính. Chữ nào cũng có 电!', 'Three machines, three words: 电话 telephone, 电视 television, 电脑 computer. There is 电 in every one!'),
+  add({ id: 'wa_wake', scene: ONE(), step: forge({
+    who: 'wukong', words: ['电话', '电视', '电脑'], next: 'wa_make1', after: V('Ba cỗ máy, ba từ: 电话 điện thoại, 电视 ti vi, 电脑 máy tính. Chữ nào cũng có 电!', 'Three machines, three words: 电话 telephone, 电视 television, 电脑 computer. There is 电 in every one!'),
     wishes: [{ bench: 'wake', want: null, say: V('电 đang bay trên tay bạn. Mang nó tới từng chữ đứng trên cuộn dây, xem thứ gì tỉnh dậy! Chỗ này không có gì sai cả.', '电 floats over your hand. Carry it to each word on the coils and see what wakes up! Nothing can go wrong here.') }],
   }) });
   const NEED = { 电话: V('cái để nói chuyện với người ở xa', 'something to talk with someone far away'), 电视: V('cái hộp có hình', 'the box with pictures'), 电脑: V('bộ não biết tính', 'the brain that can count'), 电影: V('những cái bóng trên tường', 'the shadows on the wall'), 好看: V('lời khen cho mắt', 'praise for the eyes'), 好听: V('lời khen cho tai', 'praise for the ears') };
-  add({ id: 'w_make1', scene: ONE(THREE, { asleep: true }), step: forge({
-    who: 'sandy', kind: 'T3', words: ['电话', '电视', '电脑'], next: 'w_signs', after: V('Cả ba máy tỉnh lại, và lần này là nhờ bạn nhớ chữ!', 'All three machines are awake again, and this time because you knew the words!'),
+  add({ id: 'wa_make1', scene: ONE(THREE, { asleep: true }), step: forge({
+    who: 'sandy', kind: 'T3', words: ['电话', '电视', '电脑'], next: 'wa_signs', after: V('Cả ba máy tỉnh lại, và lần này là nhờ bạn nhớ chữ!', 'All three machines are awake again, and this time because you knew the words!'),
     wishes: [
       { bench: 'call', want: '电话', need: NEED.电话, say: V('Quỷ liếm sạch chữ, máy ngủ hết rồi! Sa Tăng nhớ mẹ, mà mẹ ở xa lắm. Mang 电 tới chữ nào để hai mẹ con nói chuyện được?', 'The Word-Eater licked the words off, and the machines fell asleep! Sandy misses his mom, and she is far away. Where do you carry 电, so that the two can talk?'), next: V('Reng reng! “A lô, mẹ ạ?” Điều ước tiếp theo.', 'Ring, ring! “Hello, Mom?” Next wish.') },
       { bench: 'show', want: '电视', need: NEED.电视, say: V('Bát Giới nằm dài: “Ta muốn ngồi nhà mà vẫn thấy khắp nơi. Cho ta cái hộp có hình!”', 'Pigsy lies down: “I want to sit at home and still see the whole world. Give me a box with pictures!”'), next: V('Có hình rồi! Bát Giới dán mắt vào hộp. Điều ước cuối.', 'A picture! Pigsy is glued to the box. Last wish.') },
-      { bench: 'call', want: '电脑', need: NEED.电脑, say: V('Đường Tăng tính mãi không ra đường còn bao xa: “Giá mà có thêm một bộ não...”', 'Tripitaka can not work out how far the road still goes: “If only I had a second brain...”') },
+      { bench: 'call', want: '电脑', need: NEED.电脑, say: V('Đường Tăng tính mãi không ra đường còn bao xa: “Giá mà có thêm một bộ não...”', 'Tripitaka cannot work out how far the road still goes: “If only I had a second brain...”') },
     ],
   }) });
   const RING = V('Reng reng! Máy nhảy tưng tưng: “Ta là điện thoại thật mà!” 电话 đúng rồi.', 'Ring, ring! It hops about: “I really am a telephone!” 电话 is right.'), PIC = V('Con lợn trong màn hình vẫy tay: ti vi thật! 电视 đúng rồi.', 'The pig on the screen waves: a real television! 电视 is right.'), KEYS = V('Lách cách lách cách... “1 + 1 = 2”. Bộ não thật! 电脑 đúng rồi.', 'Click, clack... “1 + 1 = 2”. A real brain! 电脑 is right.');
-  add({ id: 'w_signs', scene: ONE([], { bare: true }), step: impostor({
-    who: 'tripitaka', words: ['电话', '电视', '电脑'], next: 'w_teach2', say: V('Quỷ tráo biển tên! Tấm nào cũng có 电, nên phải nhìn chữ thứ hai. Biển nào không khớp với máy ở dưới? Đi tới đó!', 'The Word-Eater swapped the name plates! They all have 电, so look at the second character. Which one does not fit the machine under it? Walk there!'),
+  add({ id: 'wa_signs', scene: ONE([], { bare: true }), step: impostor({
+    who: 'tripitaka', words: ['电话', '电视', '电脑'], next: 'wa_teach2', say: V('Quỷ tráo biển tên! Tấm nào cũng có 电, nên phải nhìn chữ thứ hai. Biển nào không khớp với máy ở dưới? Đi tới đó!', 'The Word-Eater swapped the name plates! They all have 电, so look at the second character. Which one does not fit the machine under it? Walk there!'),
     after: V('Tên nào máy nấy!', 'Every machine has its own name!'),
     rounds: [
       { said: V('Đúng, nó biết tính: 脑 là não. Lượt nữa!', 'Right, it can count: 脑 is a brain. Once more!'), stands: [{ hz: '电话', under: under('phone', .95), no: RING }, { hz: '电视', under: under('computer', .85), lies: true, truth: '电脑' }, { hz: '电视', under: under('tv', .75), no: PIC }] },
       { said: V('', ''), stands: [{ hz: '电脑', under: under('phone', .95), lies: true, truth: '电话' }, { hz: '电视', under: under('tv', .75), no: PIC }, { hz: '电脑', under: under('computer', .85), no: KEYS }] },
     ],
   }) });
-  add({ id: 'w_teach2', scene: ONE([]), step: teach({
-    who: 'pigsy', next: 'w_order1',
+  add({ id: 'wa_teach2', scene: ONE([]), step: teach({
+    who: 'pigsy', next: 'wa_order1',
     list: [
       { ch: '看', word: '看', say: V('Một bàn tay che trên con mắt. Viết xem Bát Giới làm gì!', 'A hand over an eye. Write it and see what Pigsy does!'), does: () => { settle(); show('tv', 1.25, -2.5, { r: -.6, size: .9 }); put('pigsy', -1.1, -2, 'look', 1); burst(-1, 1.8, -2, 20, GOLD); } },
       { ch: '听', word: '听', say: V('Chữ này dành cho cái tai.', 'This one is for the ears.'), does: () => { settle(); show('music', 1.3, -2.5, { r: -.5 }); put('pigsy', -.9, -2, 'lean', 1); NOISE.song(); } },
-      { ch: '说', word: '说话', only: PARTS.说, say: V('Viết phần bên trái, 讠: lời nói. Ai đang làm ồn thế?', 'Write the left side, 讠: speech. Who is making all that noise?'), does: () => { settle(); put('pigsy', -.9, -2, 'talk', .7); put('ba', 1.2, -2, 'talk', -.7); } },
+      { ch: '说', word: '说话', say: V('讠 bên trái là lời nói. Viết xem ai đang làm ồn!', '讠 on the left is speech. Write it and see who is making all that noise!'), does: () => { settle(); put('pigsy', -.9, -2, 'talk', .7); put('ba', 1.2, -2, 'talk', -.7); } },
       { ch: '打', word: '打电话', say: V('Bàn tay 扌 bên trái. Bát Giới sắp bấm số!', 'A hand 扌 on the left. Pigsy is going to dial!'), does: () => { settle(); show('phone', 1.2, -2.4, { r: -.4 }); put('pigsy', -.9, -2, 'call', .8); NOISE.ring(); } },
     ],
     after: V('看 xem, 听 nghe, 说话 nói chuyện. 打 vốn là “đánh”, mà 打电话 lại là gọi điện!', '看 is to look, 听 is to listen, 说话 is to talk. 打 is really “to hit”, but 打电话 is to make a call!'),
@@ -199,34 +199,34 @@ function build(): void {
   };
   const but = (got: string[], need: Both): Both => { const f = FAIL[got.join('')]; return V(`${f.vi} Ta cần: ${need.vi}.`, `${f.en} We need this: ${need.en}.`); };
   const DO = [['看', '听', '打'], ['电视', '电话', '电脑']];
-  add({ id: 'w_order1', scene: ONE([]), step: order({
-    who: 'pigsy', whole: true, words: ['看', '听', '打电话', '电视', '电话'], next: 'w_ink1', after: V('打, 看, 听: bảo gì, hắn làm đúng nấy!', '打, 看, 听: whatever you say, he does exactly that!'),
+  add({ id: 'wa_order1', scene: ONE([]), step: order({
+    who: 'pigsy', whole: true, words: ['看', '听', '打电话', '电视', '电话'], next: 'wa_ink1', after: V('打, 看, 听: bảo gì, hắn làm đúng nấy!', '打, 看, 听: whatever you say, he does exactly that!'),
     rounds: [
       { slots: DO, want: ['打', '电话'], line: '打电话', does: obey, gag: got => but(got, V('gọi về làng', 'a call to the village')), say: V('Điện thoại nằm im, chưa ai gọi tới. Trong làng cũng chưa ai biết xưởng đã chạy. Bảo Bát Giới gọi về báo tin!', 'The telephone is silent, and nobody has called. The village does not know yet that the workshop is running. Tell Pigsy to ring them up!'), said: V('“A lô, làng đấy à?” Hắn gọi xong rồi. Lệnh tiếp theo.', '“Hello, is this the village?” The call is made. Next order.') },
-      { slots: DO, want: ['看', '电视'], line: lineOf('ws_watch_tv'), does: obey, gag: got => but(got, V('xem con lợn nhảy trong cái hộp', 'a look at the pig that dances in the box')), say: V('Trong cái hộp có một con lợn đang nhảy, giống hắn như đúc! Bảo Bát Giới xem đi.', 'In the box there is a dancing pig that looks just like him! Tell Pigsy to watch it.'), said: V('Hắn xem mê mẩn. Lệnh cuối.', 'He can not take his eyes off it. Last order.') },
+      { slots: DO, want: ['看', '电视'], line: lineOf('ws_watch_tv'), does: obey, gag: got => but(got, V('xem con lợn nhảy trong cái hộp', 'a look at the pig that dances in the box')), say: V('Trong cái hộp có một con lợn đang nhảy, giống hắn như đúc! Bảo Bát Giới xem đi.', 'In the box there is a dancing pig that looks just like him! Tell Pigsy to watch it.'), said: V('Hắn xem mê mẩn. Lệnh cuối.', 'He cannot take his eyes off it. Last order.') },
       { slots: DO, want: ['听', '电话'], line: lineOf('ws_listen_phone'), does: obey, gag: got => but(got[0] === '打' && got[1] === '电话' ? ['打', '电话'] : got, V('nghe xem người ở đầu dây nói gì', 'an ear for the one who is already on the line')), say: V('Reng reng! Bà ngoại gọi tới, đang nói ở đầu dây rồi. Không phải bấm số nữa: bảo Bát Giới nghe đi!', 'Ring, ring! Grandma has called, and she is already speaking on the line. No need to dial: tell Pigsy to listen!') },
     ],
   }) });
-  add({ id: 'w_ink1', scene: ONE(THREE), step: mend({
-    who: 'tripitaka', trace: true, words: ['电话', '电视', '电脑'], only: { 视: PARTS.视, 脑: PARTS.脑 }, next: 'w_lie1',
+  add({ id: 'wa_ink1', scene: ONE(THREE), step: mend({
+    who: 'tripitaka', trace: true, words: ['电话', '电视', '电脑'], only: { 视: PARTS.视, 脑: PARTS.脑 }, next: 'wa_lie1',
     holes: [{ hz: '电话', at: 1, caption: V('điện thoại', 'telephone') }, { hz: '电视', at: 1, caption: V('ti vi', 'television') }, { hz: '电脑', at: 1, caption: V('máy tính', 'computer') }],
     say: i => [V('Viết biển tên cho máy, kẻo Quỷ lại tráo! “Điện thoại”: 电 và lời nói. Viết theo nét mờ một lần, rồi viết lại từ trí nhớ.', 'Write name plates before the Word-Eater swaps them again! “Telephone”: 电 and speech. Once over the faint strokes, then from memory.'), V('“Ti vi”: 电 và nhìn. Viết con mắt nhìn bên phải.', '“Television”: 电 and seeing. Write the part that sees, on the right.'), V('“Máy tính”: 电 và não. Viết phần bên trái, 月: một phần của cơ thể.', '“Computer”: 电 and brain. Write the left side, 月: a part of the body.')][i],
     after: V('Ba tấm biển mới tinh, chính tay bạn viết!', 'Three brand new plates, in your own hand!'),
   }) });
   const beside = (k: Thing, mood: Mood, on = true) => (): void => { show(k, 1.25, -.2, { r: -.5, size: k === 'tv' ? .9 : 1, on }); put('pigsy', -.95, .1, mood, mood === 'nap' ? .3 : .95); };
-  add({ id: 'w_lie1', scene: ONE([]), step: lies({
-    words: ['看', '听', '说话', '打电话'], next: 'w_guess1', say: V('Bát Giới kể hắn đang làm gì: 在 là “đang”. Nhìn hắn, rồi nghe hắn nói. Khớp thì tới 对, không khớp thì tới 不对.', 'Pigsy tells what he is doing: 在 means “right now”. Look at him, then hear what he says. If it fits, walk to 对. If not, walk to 不对.'),
+  add({ id: 'wa_lie1', scene: ONE([]), step: lies({
+    words: ['看', '听', '说话', '打电话'], next: 'wa_guess1', say: V('Bát Giới kể hắn đang làm gì: 在 là “đang”. Nhìn hắn, rồi nghe hắn nói. Khớp thì tới 对, không khớp thì tới 不对.', 'Pigsy tells what he is doing: 在 means “right now”. Look at him, then hear what he says. If it fits, walk to 对. If not, walk to 不对.'),
     after: V('Mắt nhìn, tai nghe: hết đường nói dối!', 'With your eyes and your ears open, nobody can fool you!'),
     rounds: [
       { line: lineOf('ws_i_watch'), honest: true, words: ['看'], no: V('Hắn chỉ vào ti vi: “Ta đang xem thật mà!” 看 là xem.', 'He points at the TV: “I AM watching!” 看 is to watch.'), scene: beside('tv', 'look') },
       { line: lineOf('ws_i_call'), honest: false, words: ['打电话'], no: V('Tay hắn cầm cái bánh, còn điện thoại nằm im trên bàn. 打电话 là gọi điện, hắn có gọi ai đâu!', 'There is a bun in his hand, and the phone lies still. 打电话 is to make a call, and he is calling nobody!'), scene: beside('phone', 'eat', false) },
-      { line: lineOf('ws_i_quiet'), honest: false, words: ['说话'], no: V('没有 là “không có”. Hắn bảo hắn không nói chuyện, mà miệng thì liến thoắng! 说话 là nói chuyện.', '没有 is “not”. He says he is not talking, and his mouth never stops! 说话 is to talk.'), scene: beside('phone', 'call') },
+      { line: lineOf('ws_i_talking'), honest: false, words: ['说话'], no: V('Hắn chúi mũi vào quyển sách, im như thóc, quanh hắn chẳng có ai: có nói chuyện với ai đâu! 说话 là nói chuyện.', 'His nose is in a book, he is as quiet as a mouse, and there is nobody around: he is not talking to anyone! 说话 is to talk.'), scene: () => put('pigsy', 0, .1, 'read', .15) },
       { line: lineOf('ws_i_listen'), honest: true, words: ['听'], no: V('Ống nghe áp vào tai, miệng ngậm chặt: hắn đang nghe thật. 听 là nghe.', 'The receiver is at his ear and his mouth is shut: he really is listening. 听 is to listen.'), scene: beside('phone', 'hear') },
       { line: lineOf('ws_i_computer'), honest: false, words: ['看'], no: V('Khò khò... Mắt nhắm tịt thì nhìn cái gì! 看 là nhìn, xem.', 'Zzz... How can he look with his eyes shut! 看 is to look.'), scene: beside('computer', 'nap') },
     ],
   }) });
-  add({ id: 'w_guess1', scene: ONE([], { bare: true }), step: guess({
-    who: 'tripitaka', next: 'w_teach3', after: V('好 + 看: nhìn thấy thích. 好 + 听: nghe thấy thích. Toàn từ mới, mà bạn tự đoán ra!', '好 + 看: good to look at. 好 + 听: good to listen to. New words, and you worked them out yourself!'),
+  add({ id: 'wa_guess1', scene: ONE([], { bare: true }), step: guess({
+    who: 'tripitaka', next: 'wa_teach3', after: V('好 + 看: nhìn thấy thích. 好 + 听: nghe thấy thích. Toàn từ mới, mà bạn tự đoán ra!', '好 + 看: good to look at. 好 + 听: good to listen to. New words, and you worked them out yourself!'),
     list: [
       { word: '电影', said: V('电 điện + 影 bóng = 电影, phim: những cái bóng bằng điện. Tiếng Việt gọi là điện ảnh! Từ nữa nhé.', '电 electric + 影 shadow = 电影, a film: shadows made of electricity! Another word.'), say: V('Tia sét viết lên trời một từ mới. 电 thì bạn biết rồi, còn 影 là cái bóng. Nó là cái nào? Đoán thử, sai cũng không sao!', 'Lightning writes a new word in the sky. You know 电, and 影 is a shadow. Which of these is it? Take a guess, a wrong one costs nothing!'), spots: [
         { put: under('film', .85), button: V('Những cái bóng chạy trên vải', 'Shadows running on a cloth') },
@@ -242,27 +242,27 @@ function build(): void {
         { put: under('flower', 1.05), button: V('Bông hoa', 'The flower'), no: V('Bông hoa xinh thật, nhưng im thin thít. Cái này để nhìn: 好看!', 'A pretty flower, but it makes no sound. It is for the eyes: 好看!') } ] },
     ],
   }) });
-  add({ id: 'w_teach3', scene: ONE([]), step: teach({
-    who: 'tripitaka', next: 'w_make2',
+  add({ id: 'wa_teach3', scene: ONE([]), step: teach({
+    who: 'tripitaka', next: 'wa_make2',
     list: [
-      { ch: '影', word: '电影', only: PARTS.影, say: V('Viết phần bên phải của 影: ba tia sáng, và cái bóng hiện ra.', 'Write the right side of 影: three rays of light, and a shadow appears.'), does: () => { settle(); show('film', 0, -2.7); NOISE.reel(); burst(0, 2, -2.4, 24, GOLD); } },
+      { ch: '影', word: '电影', only: PARTS.影, say: V('Viết phần bên phải của 影. Mẹo nhớ: ba tia sáng, và cái bóng hiện ra.', 'Write the right side of 影. Memory trick: three rays of light, and a shadow appears.'), does: () => { settle(); show('film', 0, -2.7); NOISE.reel(); burst(0, 2, -2.4, 24, GOLD); } },
       { ch: '好', word: '好看', say: V('Chữ 好 bạn đã rèn ở nhà Bát Giới. Viết lại, rồi xem ai vui!', 'You forged 好 at Pigsy’s house. Write it again and see who is happy!'), does: () => { settle(); show('film', -.5, -2.7); put('mei', 1.9, -1.9, 'cheer', -.6); put('di', 2.8, -2.2, 'cheer', -.6); NOISE.jingle(); } },
       { ch: '听', word: '好听', say: V('Và chữ cho cái tai.', 'And the one for the ears.'), does: () => { settle(); show('music', -.4, -2.6); put('jie', 1.6, -2.2, 'cheer', -.5); NOISE.song(); } },
     ],
     after: V('电影 là phim. 好看 khen cái để nhìn, 好听 khen cái để nghe.', '电影 is a film. 好看 praises what you see, 好听 what you hear.'),
   }) });
-  add({ id: 'w_make2', scene: ONE(THREE), step: forge({
-    who: 'sandy', kind: 'T3', words: ['电影', '好看', '好听'], next: 'w_mend1', after: V('Phim chạy trên tường, nhạc vang khắp xưởng. Lôi Công đánh trống theo nhịp!', 'A film runs on the wall, and music fills the workshop. The Thunder Spirit drums along!'),
+  add({ id: 'wa_make2', scene: ONE(THREE), step: forge({
+    who: 'sandy', kind: 'T3', words: ['电影', '好看', '好听'], next: 'wa_mend1', after: V('Phim chạy trên tường, nhạc vang khắp xưởng. Lôi Công đánh trống theo nhịp!', 'A film runs on the wall, and music fills the workshop. The Thunder Spirit drums along!'),
     wishes: [
       { bench: 'praise', want: '电影', need: NEED.电影, say: V('Giờ có cả năm chữ, tự chọn lấy hai! Bọn trẻ muốn thấy những cái bóng cưỡi ngựa trên bức tường kia.', 'Five parts now, and you pick two! The children want to see the shadows ride their horses on that wall.'), next: V('Tắt đèn, chiếu phim! Điều ước tiếp theo.', 'Lights out, the film begins! Next wish.') },
       { bench: 'praise', want: '好看', need: NEED.好看, say: V('Phim xong rồi, ai cũng dụi mắt: “Muốn xem lại nữa!” Rèn lời khen dán lên tường phim.', 'The film is over and all rub their eyes: “We want to see it again!” Forge the praise that goes on the film wall.'), next: V('Tường phim nở hoa! Điều ước cuối.', 'The film wall bursts into bloom! Last wish.') },
       { bench: 'praise', want: '好听', need: NEED.好听, say: V('Máy hát vừa cất tiếng, Lôi Công nhắm mắt, lắc lư. Rèn lời khen cho bài hát.', 'The music box starts to sing, and the Thunder Spirit closes his eyes and sways. Forge the praise for the song.') },
     ],
   }) });
-  add({ id: 'w_mend1', scene: ONE(ALL), step: mend({
-    who: 'villager', words: ['看', '听', '打电话', '说话'], next: 'w_dark',
-    holes: [{ hz: '看电视', at: 0, caption: V('xem ti vi', 'to watch TV'), line: lineOf('ws_watch_tv') }, { hz: '听电话', at: 0, caption: V('nghe điện thoại', 'to listen on the phone'), line: lineOf('ws_listen_phone') }, { hz: '打电话', at: 0, caption: V('gọi điện thoại', 'to make a call') }, { hz: '说话', at: 1, caption: V('nói chuyện', 'to talk') }],
-    say: i => [V('Bảng nội quy của xưởng bị sét đánh thủng! “Xem ti vi”: bàn tay che trên con mắt.', 'Lightning burned holes in the workshop rules! “To watch TV”: a hand over an eye.'), V('“Nghe điện thoại”: có cái miệng 口 ở bên trái.', '“To listen on the phone”: a mouth 口 on the left.'), V('“Gọi điện thoại”: nhớ bàn tay bấm số.', '“To make a call”: remember the hand that dials.'), V('“Nói chuyện”: chữ thứ hai cũng nằm trong tên một cái máy.', '“To talk”: the second character is also in the name of a machine.')][i],
+  add({ id: 'wa_mend1', scene: ONE(ALL), step: mend({
+    who: 'villager', words: ['看', '听', '打电话', '说话'], next: 'wa_dark',
+    holes: [{ hz: '看电视', at: 0, caption: V('xem ti vi', 'to watch TV'), line: lineOf('ws_watch_tv') }, { hz: '听电话', at: 0, caption: V('nghe điện thoại', 'to listen on the phone'), line: lineOf('ws_listen_phone') }, { hz: '打电话', at: 0, caption: V('gọi điện thoại', 'to make a call') }, { hz: '说话', at: 0, caption: V('nói chuyện', 'to talk') }],
+    say: i => [V('Bảng nội quy của xưởng bị sét đánh thủng! “Xem ti vi”: bàn tay che trên con mắt.', 'Lightning burned holes in the workshop rules! “To watch TV”: a hand over an eye.'), V('“Nghe điện thoại”: có cái miệng 口 ở bên trái.', '“To listen on the phone”: a mouth 口 on the left.'), V('“Gọi điện thoại”: nhớ bàn tay bấm số.', '“To make a call”: remember the hand that dials.'), V('“Nói chuyện”: chữ đầu tiên, việc của cái miệng.', '“To talk”: the first character, the work of a mouth.')][i],
     after: V('Bảng nội quy đọc được rồi. Ầm! Khoan... tiếng gì thế?', 'The rules can be read again. Boom! Wait... what was that?'),
   }) });
   // In the dark: four things under cloths. Touched, each makes its noise.
@@ -270,8 +270,8 @@ function build(): void {
   const dark = Object.fromEntries(Object.keys(HID).map(k => [k, { x: 0, z: 1.15, y: 2.9, button: V('', '') }])) as Record<keyof typeof HID, Spot>; let under4: (keyof typeof HID)[] = [];
   const drape = (): void => { settle(); under4.forEach((k, i) => show(`cloth${i + 1}` as Thing, SPOTX[i], -.1, { on: heard.has(k), own: true, size: .95 })); }, heard = new Set<string>();
   const WHAT = { phone: V('Bạn bật cái “reng reng” lên: “A lô? A lô?” Không ai cần gọi cho ai cả.', 'You turn on the “ring, ring”: “Hello? Hello?” Nobody wanted to call anyone.'), film: V('Bạn bật cái “tạch tạch”: mấy cái bóng cưỡi ngựa phi qua trong bóng tối.', 'You turn on the “tack, tack”: shadows gallop past in the dark.'), music: V('Bạn bật cái “la lá la”: cả xưởng nhảy múa, va vào nhau bôm bốp.', 'You turn on the “la, la, la”: everyone dances and bumps into each other.'), tea: V('Bạn mở cái “ùng ục”: trà nóng bắn vào mũi Bát Giới!', 'You open the “bubble, bubble”: hot tea on Pigsy’s snout!') };
-  add({ id: 'w_dark', scene: ONE([], { bare: true }), begin: { dark: .9, power: 0 }, step: byEar({
-    who: 'sandy', kind: 'T10', words: ['打电话', '电影', '好听', '说话', '茶'], from: [0, 5], next: 'w_ink2', watch: { x: 0, y: 1.5, z: -.4, d: 11.8, yaw: 0, pitch: .3, tall: { y: .8, d: 19 } }, folk: [[0, 0]], spots: dark,
+  add({ id: 'wa_dark', scene: ONE([], { bare: true }), begin: { dark: .9, power: 0 }, step: byEar({
+    who: 'sandy', kind: 'T10', words: ['打电话', '电影', '好听', '说话', '茶'], from: [0, 5], next: 'wa_ink2', watch: { x: 0, y: 1.5, z: -.4, d: 11.8, yaw: 0, pitch: .3, tall: { y: .8, d: 19 } }, folk: [[0, 0]], spots: dark,
     say: V('Mất điện! Bốn thứ nằm dưới bốn tấm vải. Chạm lần đầu, nó chỉ kêu lên một tiếng. Có người đang nói họ muốn gì: nghe cho kỹ, rồi tới đúng thứ đó lần nữa để bật nó lên.', 'The power is out! Four things stand under four cloths. The first touch only makes one call out. Someone is saying what they want: listen well, then go to the right one again to turn it on.'),
     after: () => V('Tối om mà bạn vẫn tìm ra, chỉ nhờ đôi tai! Điện có lại rồi.', 'Pitch dark, and you found everything by ear! The power is back.'),
     enter: () => { heard.clear(); under4 = shuffle(Object.keys(HID) as (keyof typeof HID)[], rng); under4.forEach((k, i) => { dark[k].x = SPOTX[i]; dark[k].button = V(`Bật cái “${CALLS[k].vi}”`, `Turn on the “${CALLS[k].en}”`); }); drape(); }, calm: () => drape(),
@@ -287,23 +287,23 @@ function build(): void {
       ];
     },
   }) });
-  add({ id: 'w_ink2', scene: ONE(ALL), step: mend({
-    who: 'tripitaka', fade: true, words: ['电影', '好看', '好听'], only: { 影: PARTS.影 }, next: 'w_rest',
+  add({ id: 'wa_ink2', scene: ONE(ALL), step: mend({
+    who: 'tripitaka', fade: true, words: ['电影', '好看', '好听'], only: { 影: PARTS.影 }, next: 'wa_rest',
     holes: [{ hz: '电影', at: 1, caption: V('phim', 'film') }, { hz: '好看', at: 1, caption: V('đẹp, hay (để xem)', 'good to look at') }, { hz: '好听', at: 1, caption: V('hay (để nghe)', 'good to listen to') }],
-    say: i => [V('Mưa sắp rửa trôi mực! Nhìn nhanh, rồi viết phần còn thiếu của “phim”: ba tia sáng.', 'The rain is about to wash the ink away! Look quickly, then write what is missing in “film”: three rays of light.'), V('Lời khen cho mắt: chữ thứ hai là gì?', 'Praise for the eyes: what is the second character?'), V('Lời khen cho tai.', 'Praise for the ears.')][i],
+    say: i => [V('Mưa sắp rửa trôi mực! Nhìn nhanh, rồi viết phần còn thiếu của “phim”. Mẹo nhớ: ba tia sáng.', 'The rain is about to wash the ink away! Look quickly, then write what is missing in “film”. Memory trick: three rays of light.'), V('Lời khen cho mắt: chữ thứ hai là gì?', 'Praise for the eyes: what is the second character?'), V('Lời khen cho tai.', 'Praise for the ears.')][i],
     after: V('Mưa tạnh, ba tấm biển vẫn còn nguyên.', 'The rain is over, and all three signs are still there.'),
   }) });
-  add({ id: 'w_rest', scene: ONE(ALL), step: {
-    who: 'sandy', say: V('Xưởng sống lại rồi! Lôi Công vẫn chưa nói được, nhưng ông đã biết cười. Nghỉ một chút nhé, hoặc đi tiếp: dân làng đang kéo tới xem.', 'The workshop is alive! The Thunder Spirit still can not speak, but he has learned to smile. Take a rest, or go on: the whole village is on its way to see it.'),
-    card: () => wonCard(CHAPTER1, g), read: true, next: 'k_intro', buttons: homeButton, watch: () => MEET, enter: () => { back(); spirit.mood = 'cheer'; sfx.win(); },
+  add({ id: 'wa_rest', scene: ONE(ALL), step: {
+    who: 'sandy', say: V('Xưởng sống lại rồi! Lôi Công vẫn chưa nói được, nhưng ông đã biết cười. Nghỉ một chút nhé, hoặc đi tiếp: dân làng đang kéo tới xem.', 'The workshop is alive! The Thunder Spirit still cannot speak, but he has learned to smile. Take a rest, or go on: the whole village is on its way to see it.'),
+    card: () => wonCard(CHAPTER1, g), read: true, next: 'wb_intro', buttons: homeButton, watch: () => MEET, enter: () => { back(); spirit.mood = 'cheer'; sfx.win(); },
   } });
 
   // ---- Chapter 2: the workshop meets the road -------------------------------------------------------------------------------
   const EVE: Partial<Shop> = { day: -.32 }, FIRST: Partial<Record<House, number>> = { 饭店: 1, 电影院: 1, 书店: 0 }, STREET: Partial<Record<House, number>> = { 饭店: 1, 电影院: 1, 书店: 1 }, SIDE: Thing[] = ['phone', 'tv', 'computer', 'music'];
   const two = (id: string, step: Step, o: Partial<typeof scene> = {}): void => add({ id, step, begin: EVE, scene: { half: 2, have: SIDE, ...o } });
-  two('k_intro', { who: 'pigsy', say: V('Cả làng nghe tiếng ồn, ai cũng muốn tới xem. Nhưng đường lên đồi xa quá, đi bộ thì gãy chân mất! Phải có thứ gì chạy được chứ.', 'The whole village heard the noise, and everyone wants to come. But the way up the hill is so long that their legs would fall off! We need something that moves.'), next: 'k_teach1', read: true, buttons: homeButton, enter: () => { back(); (['ba', 'ma', 'ge', 'jie', 'di', 'mei'] as Kin[]).forEach((k, i) => put(k, (i - 2.5) * 1.7, -3.6, i % 2 ? 'sad' : 'wave')); } });
-  two('k_teach1', teach({
-    who: 'wukong', next: 'k_guess1', view: { z: -2.6, d: 11 },
+  two('wb_intro', { who: 'pigsy', say: V('Cả làng nghe tiếng ồn, ai cũng muốn tới xem. Nhưng đường lên đồi xa quá, đi bộ thì gãy chân mất! Phải có thứ gì chạy được chứ.', 'The whole village heard the noise, and everyone wants to come. But the way up the hill is so long that their legs would fall off! We need something that moves.'), next: 'wb_teach1', read: true, buttons: homeButton, enter: () => { back(); (['ba', 'ma', 'ge', 'jie', 'di', 'mei'] as Kin[]).forEach((k, i) => put(k, (i - 2.5) * 1.7, -3.6, i % 2 ? 'sad' : 'wave')); } });
+  two('wb_teach1', teach({
+    who: 'wukong', next: 'wb_guess1', view: { z: -2.6, d: 11 },
     list: [
       { ch: '开', word: '开', say: V('Hai cánh cổng đóng im ỉm. Viết chữ này, xem chúng làm gì!', 'Two gate leaves, shut tight. Write this and see what they do!'), does: () => { show('gate', 0, -2.8); burst(0, 1.6, -2.6, 24, GOLD); sfx.good(); } },
       { ch: '车', word: '车', say: V('Có gì trong cổng thế? Nhìn từ trên xuống: một cái trục, hai bánh.', 'What is behind the gate? Seen from above: an axle and two wheels.'), does: () => { settle(); show('gate', 0, -4.6); show('car', 0, -4.4, { r: .35, to: { x: .1, z: -1.9, speed: 1.6 } }); NOISE.motor(); } },
@@ -313,8 +313,8 @@ function build(): void {
     ],
     after: V('开 là mở, 车 là xe, 火车 là tàu hỏa (xe chạy bằng lửa), 飞机 là máy bay (máy biết bay).', '开 is to open, 车 is a vehicle, 火车 a train (it ran on fire), 飞机 a plane (a flying machine).'),
   }));
-  two('k_guess1', guess({
-    who: 'tripitaka', next: 'k_order', after: V('手 tay + 机 máy = 手机: cái máy nằm gọn trong tay, điện thoại di động!', '手 hand + 机 machine = 手机: a machine that fits in your hand, a mobile phone!'),
+  two('wb_guess1', guess({
+    who: 'tripitaka', next: 'wb_order', after: V('手 tay + 机 máy = 手机: cái máy nằm gọn trong tay, điện thoại di động!', '手 hand + 机 machine = 手机: a machine that fits in your hand, a mobile phone!'),
     list: [
       { word: '开车', said: V('开 cũng là làm cho máy chạy, nên 开车 là lái xe! Từ nữa nhé.', '开 is also to make a machine run, so 开车 is to drive! Another word.'), say: V('开 bạn biết, 车 cũng biết. Còn 开车? Chưa ai dạy từ này. Ai đang làm việc đó? Đoán thử, sai cũng không sao!', 'You know 开, and you know 车. And 开车? Nobody taught you this word. Who is doing it? Take a guess, a wrong one costs nothing!'), spots: [
         { put: (x, z) => { show('car', x, z, { size: .85, r: -.5 }); put('ge', x, z, 'drive', 0, 'car'); }, button: V('Người cầm tay lái', 'The one at the wheel') },
@@ -340,17 +340,18 @@ function build(): void {
     听车: V('Hắn áp tai vào nắp máy: “Im re à.” 听 là nghe.', 'He puts his ear on the hood: “Not a sound.” 听 is to listen.'), 听火车: V('Hắn áp tai vào đoàn tàu, đợi mãi một tiếng tu tu. 听 là nghe.', 'He puts his ear to the train and waits for a choo choo. 听 is to listen.'), 听电视: V('Hắn nhắm mắt, áp tai vào ti vi. 听 là nghe.', 'He shuts his eyes and puts his ear on the TV. 听 is to listen.'),
   };
   const oops = (need: Both) => (got: string[]): Both => { const f = ODD[got.join('')]; return V(`${f.vi} Ta cần ${need.vi}.`, `${f.en} We need ${need.en}.`); };
-  two('k_order', order({
-    who: 'pigsy', whole: true, words: ['开', '开车', '车', '火车'], next: 'k_make', after: V('开 mở cửa, 开 bật máy, 开 lái xe: một chữ, ba việc!', '开 opens a gate, 开 turns on a machine, 开 drives a car: one word, three jobs!'),
+  two('wb_order', order({
+    who: 'pigsy', whole: true, words: ['开', '开车', '车', '火车', '看', '电视'], next: 'wb_make', after: V('开 mở cửa, 开 bật máy, 开 lái xe: một chữ, ba việc!', '开 opens a gate, 开 turns on a machine, 开 drives a car: one word, three jobs!'),
     rounds: [
       { slots: ROAD, want: ['开', '车'], line: '开车', does: drive(false), gag: oops(V('một người lái chiếc xe nhỏ đi đón bà', 'someone to drive the little car and fetch Grandma')), say: V('Bà ngoại đứng ở chân đồi, chỉ có một mình. Bảo Bát Giới lái chiếc xe nhỏ đi đón bà!', 'Grandma waits at the foot of the hill, all alone. Tell Pigsy to drive the little car down and fetch her!'), said: V('Brừm! Bà lên xe rồi. Lệnh tiếp theo.', 'Vroom! Grandma is on her way. Next order.') },
-      { slots: ROAD, want: ['开', '火车'], line: lineOf('ws_drive_train'), does: drive(false), gag: oops(V('một người lái đoàn tàu dài cho cả trăm người', 'someone to drive the long train, for a hundred people')), say: V('Còn cả trăm người nữa! Xe nhỏ chở không hết, phải có đoàn tàu dài. Bảo hắn đi!', 'And a hundred more! The little car can not take them, only the long train can. Tell him!'), said: V('Tu tu! Cả làng tới nơi. Lệnh cuối.', 'Choo choo! The whole village arrives. Last order.') },
-      { slots: ROAD, want: ['开', '电视'], line: lineOf('ws_tv_on'), does: drive(true), gag: got => got.join('') === '看电视' ? V('Hắn ngồi xem... cái màn hình đen thui, gật gù khen hay! Phải bật nó lên đã.', 'He sits and watches... a black screen, and nods: “Good one!” It has to be turned on first.') : oops(V('ti vi sáng lên', 'the TV to light up'))(got), say: V('Khách ngồi trước ti vi, mà nó tắt đen thui. Bảo Bát Giới bật nó lên!', 'The guests sit in front of the TV, and it is pitch black. Tell Pigsy to turn it on!') },
+      { slots: ROAD, want: ['看', '电视'], line: lineOf('ws_watch_tv'), does: drive(false), gag: got => got.join('') === '开电视' ? V('Ti vi bật sẵn rồi! Hắn bấm nút thêm lần nữa, rồi quay lưng đi. Ta cần hắn ngồi xem.', 'The TV is on already! He presses the button once more and turns away. We need him to sit and watch.') : oops(V('hắn ngồi xem con lợn nhảy trong ti vi', 'him to sit and watch the pig dance on TV'))(got), say: V('Bà ngoại tới rồi! Ti vi đang bật sẵn, mà trong đó có con lợn nhảy giống hệt Bát Giới. Bà cười ngất: bảo hắn xem đi!', 'Grandma is here! The TV is already on, and in it dances a pig that looks just like Pigsy. She laughs out loud: tell him to watch!'), said: V('Hắn xem mà đỏ cả mặt. Lệnh tiếp theo.', 'He watches and blushes. Next order.') },
+      { slots: ROAD, want: ['开', '火车'], line: lineOf('ws_drive_train'), does: drive(false), gag: oops(V('một người lái đoàn tàu dài cho cả trăm người', 'someone to drive the long train, for a hundred people')), say: V('Còn cả trăm người nữa! Xe nhỏ chở không hết, phải có đoàn tàu dài. Bảo hắn đi!', 'And a hundred more! The little car cannot take them, only the long train can. Tell him!'), said: V('Tu tu! Cả làng tới nơi. Lệnh cuối.', 'Choo choo! The whole village arrives. Last order.') },
+      { slots: ROAD, want: ['开', '电视'], line: lineOf('ws_tv_on'), does: drive(true), gag: got => got.join('') === '看电视' ? V('Hắn ngồi xem... cái màn hình đen thui, gật gù khen hay! Phải bật nó lên đã.', 'He sits and watches... a black screen, and nods: “Good one!” It has to be turned on first.') : oops(V('ti vi sáng lên', 'the TV to light up'))(got), say: V('Khách ngồi kín trước ti vi, mà giờ nó tắt đen thui. Bảo Bát Giới bật nó lên!', 'The guests sit in front of the TV, but now it is off, and pitch black. Tell Pigsy to turn it on!') },
     ],
   }), { have: ['phone', 'computer', 'music'] });
   const RIDE = { 飞机: V('cỗ máy biết bay', 'the machine that flies'), 手机: V('cỗ máy nằm gọn trong tay', 'the machine that fits in a hand'), 火车: V('cái xe chạy bằng lửa', 'the vehicle that ran on fire'), 开车: V('việc của người tài xế', 'what a driver does') };
-  two('k_make', forge({
-    who: 'sandy', kind: 'T3', words: ['飞机', '手机', '火车', '开车', '开', '车'], next: 'k_teach2', after: V('Trên trời có máy bay, dưới đất có tàu và xe, trong túi có điện thoại!', 'A plane in the sky, a train and a car on the ground, and a phone in the pocket!'),
+  two('wb_make', forge({
+    who: 'sandy', kind: 'T3', words: ['飞机', '手机', '火车', '开车', '开', '车'], next: 'wb_teach2', after: V('Trên trời có máy bay, dưới đất có tàu và xe, trong túi có điện thoại!', 'A plane in the sky, a train and a car on the ground, and a phone in the pocket!'),
     wishes: [
       { bench: 'engine', want: '飞机', need: RIDE.飞机, say: V('Lần này bạn cầm 机, cỗ máy. Ngộ Không nhờ: “Cân Đẩu Vân chỉ chở được một mình ta. Làm thứ gì chở cả nhà lên trời đi!”', 'This time you carry 机, the machine. Wukong asks: “My cloud only carries me. Make something that takes everyone up into the sky!”'), next: V('Vù! Nó lên trời rồi. Điều ước tiếp theo.', 'Whoosh! Up it goes. Next wish.') },
       { bench: 'engine', want: '手机', need: RIDE.手机, say: V('Sa Tăng muốn gọi cho mẹ cả lúc đang đi đường, mà điện thoại bàn thì nặng quá. Vẫn cầm 机 nhé.', 'Sandy wants to call his mom even on the road, but the telephone on the table is too heavy. You still carry 机.'), next: V('Nhỏ xíu, mà gọi được khắp nơi! Giờ thì tự chọn hai chữ.', 'So small, and it calls anywhere! Now pick both parts yourself.') },
@@ -358,8 +359,8 @@ function build(): void {
       { bench: 'road', want: '开车', words: ['开车', '开', '车'], need: RIDE.开车, say: V('Cái xe nhỏ đứng im vì không có tài xế. Rèn từ chỉ việc tài xế làm!', 'The little car stands still, as it has no driver. Forge the word for what a driver does!') },
     ],
   }), { have: [...SIDE] });
-  two('k_teach2', teach({
-    who: 'tripitaka', next: 'k_open', view: { y: 2.6, z: -5.4, d: 13, tall: { y: 2.2, d: 17 } },
+  two('wb_teach2', teach({
+    who: 'tripitaka', next: 'wb_open', view: { y: 2.6, z: -5.4, d: 13, tall: { y: 2.2, d: 17 } },
     enter: () => { houses.饭店.there = houses.电影院.there = false; opening.饭店 = opening.电影院 = 0; houses.饭店.open = houses.电影院.open = 0; },
     list: [
       { ch: '书', word: '书', say: V('Ngày xưa là một bàn tay cầm bút. Viết xem bàn tay ấy viết ra cái gì!', 'Once it was a hand with a brush. Write it and see what that hand has written!'), does: () => { settle(); show('book', 0, -3.4, { size: 1.25 }); sfx.good(); burst(0, 1.8, -3.2, 24, GOLD); } },
@@ -368,20 +369,20 @@ function build(): void {
     ],
     after: V('书 là sách. 饭店: cửa hàng 店 bán cơm 饭. 电影院: tòa nhà 院 để xem 电影.', '书 is a book. 饭店: a shop 店 for meals 饭. 电影院: a house 院 for 电影.'),
   }), { street: { 饭店: 0, 电影院: 0 } });
-  two('k_open', forge({
-    who: 'villager', kind: 'T11', high: 1.7, words: ['书店'], next: 'k_ink', after: V('书 sách + 店 cửa hàng = 书店, hiệu sách! Chưa ai dạy bạn từ này. Bạn tự mở nó ra!', '书 book + 店 shop = 书店, a bookshop! Nobody taught you this word. You opened it all by yourself!'),
+  two('wb_open', forge({
+    who: 'villager', kind: 'T11', high: 1.7, words: ['书店'], next: 'wb_ink', after: V('书 sách + 店 cửa hàng = 书店, hiệu sách! Chưa ai dạy bạn từ này. Bạn tự mở nó ra!', '书 book + 店 shop = 书店, a bookshop! Nobody taught you this word. You opened it all by yourself!'),
     wishes: [{ bench: 'shop', want: '书店', need: V('một nơi bán sách', 'a place that sells books'), say: V('Ông lão chỉ vào ngôi nhà cuối cùng, cửa còn đóng: “Lão muốn mua một quyển sách!” Chưa ai dạy từ này. Nhìn biển của các nhà bên cạnh, rồi tự chọn hai chữ mở cửa. Sai cũng không sao!', 'The old man points at the last house, still shut: “I want to buy a book!” Nobody taught you this word. Look at the signs next door, then pick the two parts that open it. A wrong try costs nothing!') }],
   }), { street: FIRST });
-  two('k_ink', mend({
-    who: 'tripitaka', fade: true, words: ['饭店', '电影院', '手机'], next: 'k_lie',
+  two('wb_ink', mend({
+    who: 'tripitaka', fade: true, words: ['饭店', '电影院', '手机'], next: 'wb_lie',
     holes: [{ hz: '饭店', at: 1, caption: V('nhà hàng', 'restaurant') }, { hz: '电影院', at: 2, caption: V('rạp chiếu phim', 'cinema') }, { hz: '手机', at: 1, caption: V('điện thoại di động', 'mobile phone') }],
     say: i => [V('Mưa rào làm trôi hết biển hiệu! Nhìn nhanh, rồi viết: “nhà hàng” là cơm và cửa hàng.', 'A shower washed the signs away! Look quickly, then write: a “restaurant” is a meal and a shop.'), V('“Rạp chiếu phim”: tòa nhà lớn, “viện”.', '“Cinema”: the big building.'), V('“Điện thoại di động”: tay và máy.', '“Mobile phone”: a hand and a machine.')][i],
     after: V('Biển hiệu sáng trưng cả phố!', 'The signs light up the whole street!'),
   }), { street: STREET, signs: false });
   /** One house in the middle, and Pigsy in front of it. */
   const at = (h: House, mood: Mood, r = .3) => (): void => { for (const k of Object.keys(houses) as House[]) houses[k].there = k === h; houses[h].at = { x: 0, z: -4.4 }; put('pigsy', mood === 'look' ? 1.1 : .9, -1.5, mood, r); };
-  two('k_lie', lies({
-    words: ['书店', '饭店', '电影院', '开车', '书'], next: 'k_name', say: V('Bát Giới gọi 手机 về, kể hắn đang ở đâu, làm gì. 在 là “đang”, mà cũng là “ở”. Bạn thì nhìn thấy hắn! Khớp thì tới 对, không khớp thì tới 不对.', 'Pigsy calls on his 手机 and says where he is and what he is doing. 在 is “right now”, and also “at”. But you can see him! If it fits, walk to 对. If not, to 不对.'),
+  two('wb_lie', lies({
+    words: ['书店', '饭店', '电影院', '开车', '书'], next: 'wb_name', say: V('Bát Giới gọi 手机 về, kể hắn đang ở đâu, làm gì. 在 là “đang”, mà cũng là “ở”. Bạn thì nhìn thấy hắn! Khớp thì tới 对, không khớp thì tới 不对.', 'Pigsy calls on his 手机 and says where he is and what he is doing. 在 is “right now”, and also “at”. But you can see him! If it fits, walk to 对. If not, to 不对.'),
     after: V('Hắn hứa lần sau sẽ nói thật... hoặc tắt máy.', 'He promises to tell the truth next time... or to switch off his phone.'),
     rounds: [
       { line: lineOf('ws_at_books'), honest: false, words: ['书店'], no: V('Khói bếp bay nghi ngút, mỡ dính đầy mõm: có quyển sách nào đâu! 书店 là hiệu sách.', 'Steam from the kitchen, grease on his snout, and not a book in sight! 书店 is a bookshop.'), scene: at('饭店', 'eat') },
@@ -391,8 +392,8 @@ function build(): void {
       { line: lineOf('ws_at_food'), honest: true, words: ['饭店'], no: V('Bát mì, chảo nóng, bánh bao: hắn ở nhà hàng thật! 饭店 là nhà hàng.', 'Noodles, a hot pan, buns: he really is at the restaurant! 饭店 is a restaurant.'), scene: at('饭店', 'eat') },
     ],
   }), { street: STREET, signs: false, bare: true });
-  two('k_name', naming({
-    who: 'tripitaka', next: 'k_calls', things: [{ word: '火车', put: (x, z) => { show('train', x - .1, z, { size: .4 }); } }, { word: '飞机', put: (x, z) => { show('plane', x, z, { size: .72, r: .35 }); } }, { word: '书', put: (x, z) => { show('book', x, z); } }],
+  two('wb_name', naming({
+    who: 'tripitaka', next: 'wb_calls', things: [{ word: '火车', put: (x, z) => { show('train', x - .1, z, { size: .4 }); } }, { word: '飞机', put: (x, z) => { show('plane', x, z, { size: .72, r: .35 }); } }, { word: '书', put: (x, z) => { show('book', x, z); } }],
     say: i => [V('Khách chỉ trỏ mà không biết gọi tên. Thứ dài ngoằng này tên là gì? Viết từ trí nhớ: lửa, rồi xe.', 'The guests point at things and do not know their names. What is this long one called? Write from memory: fire, then vehicle.'), V('Còn thứ này? Bay, rồi máy.', 'And this? To fly, then machine.'), V('Thứ cuối cùng, một chữ thôi.', 'The last one, just one character.')][i],
     after: V('Viết ra được tên, là nó thành của bạn!', 'Once you can write its name, it is yours!'),
   }), { street: { ...STREET }, signs: false });
@@ -400,8 +401,8 @@ function build(): void {
   const calm = (): void => { settle(); LINE.forEach((k, i) => put(k, FOLK[i][0], FOLK[i][1], 'mobile')); show('plane', PAD.x, PAD.z - .3, { size: .85, r: -.5, on: false }); };
   const GO: Record<string, [House | null, Both]> = { food: ['饭店', V('Xe thả khách xuống trước nồi mì đang sôi.', 'The car drops the guest in front of a boiling pot of noodles.')], film: ['电影院', V('Khách ngồi nhầm vào rạp phim, nhai luôn tấm vé.', 'The guest ends up in a cinema seat, chewing the ticket.')], books: ['书店', V('Khách lạc giữa mấy giá sách, đọc ngược cả quyển.', 'The guest is lost among the shelves, reading a book upside down.')], plane: [null, V('Vù! Máy bay chở khách một vòng rồi trả về, tóc dựng đứng.', 'Whoosh! The plane takes the guest once around and back, hair on end.')] };
   const ride = (id: string, who: number) => (): void => { const h = GO[id][0]; if (h) { delete people[LINE[who]]; show('car', FOLK[who][0], FOLK[who][1] + .6, { size: .8, r: Math.atan2(HOUSE_X[h] - FOLK[who][0], -6 - FOLK[who][1]), to: { x: HOUSE_X[h], z: -5.6, speed: 4 } }); put(LINE[who], 0, 0, 'drive', 0, 'car'); NOISE.motor(); } else { delete people[LINE[who]]; show('plane', PAD.x, PAD.z - .3, { size: .85, r: 2.6, to: { x: 6, z: -12, y: 9, speed: 6 } }); NOISE.plane(); } };
-  two('k_calls', byEar({
-    who: 'wukong', kind: 'T7', words: ['书店', '饭店', '电影院', '飞机', '书'], from: [0, 3.4], next: 'k_mend', watch: { x: 0, y: 2, z: -3, d: 14, yaw: 0, pitch: .34, tall: { y: 1.6, d: 19.5 } }, folk: FOLK, calm, enter: calm,
+  two('wb_calls', byEar({
+    who: 'wukong', kind: 'T7', words: ['书店', '饭店', '电影院', '飞机', '书'], from: [0, 3.4], next: 'wb_mend', watch: { x: 0, y: 2, z: -3, d: 14, yaw: 0, pitch: .34, tall: { y: 1.6, d: 19.5 } }, folk: FOLK, calm, enter: calm,
     spots: { food: { x: HOUSE_X.饭店, z: -5.9, y: 3.1, button: V('Cho xe tới đây', 'Send the car here') }, film: { x: HOUSE_X.电影院, z: -5.9, y: 3.1, button: V('Cho xe tới đây', 'Send the car here') }, books: { x: HOUSE_X.书店, z: -5.9, y: 3.1, button: V('Cho xe tới đây', 'Send the car here') }, plane: { x: PAD.x, z: PAD.z + .9, y: 2.9, button: V('Mời lên máy bay', 'Off to the plane') } },
     onLate: () => NOISE.ring(), say: V('Reng reng! Dân làng gọi xe bằng chính chiếc điện thoại bạn làm ra. Nghe người dưới mũi tên muốn đi đâu, rồi tới đúng chỗ đó!', 'Ring, ring! The villagers call for a car on the very phones you made. Hear where the one under the arrow wants to go, then walk to that place!'),
     after: () => onTime(7, V('Ai cũng tới đúng nơi!', 'Everyone got where they wanted to go!')),
@@ -413,20 +414,20 @@ function build(): void {
       ];
     },
   }), { street: STREET, have: [] });
-  two('k_mend', mend({
-    who: 'villager', words: ['开', '车', '开车', '书店'], next: 'k_film',
+  two('wb_mend', mend({
+    who: 'villager', words: ['开', '车', '开车', '书店'], next: 'wb_film',
     holes: [{ hz: '他会开车', at: [2, 3], caption: V('Anh ấy biết lái xe', 'He can drive'), line: lineOf('ws_he_drives') }, { hz: '我们去书店', at: [3, 4], caption: V('Chúng ta đi hiệu sách', 'We are going to the bookshop'), line: lineOf('ws_we_go') }],
     say: i => i ? V('Còn biển trên xe: chuyến này đi hiệu sách. Sách, rồi cửa hàng.', 'And the sign on the car: this ride goes to the bookshop. Book, then shop.') : V('Viết bằng lái cho tài xế mới! “Lái xe”: cánh cổng mở ra, rồi cái xe nhìn từ trên xuống.', 'Write a licence for the new driver! “To drive”: the opening gate, then the cart seen from above.'),
     after: V('Có bằng lái, có biển xe. Lên đường thôi!', 'A licence, and a sign on the car. Off we go!'),
   }), { street: STREET, signs: false });
   const crowd = (mood: Mood, xs = [-4.6, -3.2, -1.9, 1.9, 3.2, 4.6]): void => (['ba', 'ma', 'ge', 'jie', 'di', 'mei'] as Kin[]).forEach((k, i) => put(k, xs[i], -3.2 - Math.abs(i - 2.5) * .2, mood, -(i - 2.5) * .12));
-  two('k_film', { who: 'tripitaka', say: V('Tối nay cả làng ngồi kín 电影院. Phim kể chuyện một ông thần có cả bầu trời sấm sét mà không có lấy một chữ... Xem xong, ai cũng reo lên: 电影很好看！', 'Tonight the whole village fills the 电影院. The film tells of a spirit who had all the thunder in the sky, and not a single word... When it ends, everyone cheers: 电影很好看！'), next: 'k_voice', read: true, enter: () => { back(); crowd('cheer'); later(.8, () => say(lineOf('ws_film_good'))); }, buttons: () => [{ text: V('♪ Nghe lại', '♪ Hear again'), key: 'Space', press: () => say(lineOf('ws_film_good')) }] }, { street: STREET, have: ['train', 'plane'] });
-  two('k_voice', {
+  two('wb_film', { who: 'tripitaka', say: V('Tối nay cả làng ngồi kín 电影院. Phim kể chuyện một ông thần có cả bầu trời sấm sét mà không có lấy một chữ... Xem xong, ai cũng reo lên: 电影很好看！', 'Tonight the whole village fills the 电影院. The film tells of a spirit who had all the thunder in the sky, and not a single word... When it ends, everyone cheers: 电影很好看！'), next: 'wb_voice', read: true, enter: () => { back(); crowd('cheer'); later(.8, () => say(lineOf('ws_film_good'))); }, buttons: () => [{ text: V('♪ Nghe lại', '♪ Hear again'), key: 'Space', press: () => say(lineOf('ws_film_good')) }] }, { street: STREET, have: ['train', 'plane'] });
+  two('wb_voice', {
     who: 'wukong', say: V('Suỵt! Lôi Công đặt dùi trống xuống, hắng giọng... “我会说话了！” Tôi biết nói rồi! Hai mươi từ của bạn đã trả lại lời cho ông.', 'Hush! The Thunder Spirit puts down his drumsticks and clears his throat... “我会说话了！” I can talk now! Your twenty words gave him his voice back.'),
-    next: 'k_end', read: true, watch: () => MEET, enter: () => { back(-1); crowd('cheer', [-5.4, -4.3, -3.2, -2.1, -1, .1]); spirit.near = true; spirit.mood = 'cheer'; NOISE.thunder(); later(1, () => say(lineOf('ws_can_talk'))); },
+    next: 'wb_end', read: true, watch: () => MEET, enter: () => { back(-1); crowd('cheer', [-5.4, -4.3, -3.2, -2.1, -1, .1]); spirit.near = true; spirit.mood = 'cheer'; NOISE.thunder(); later(1, () => say(lineOf('ws_can_talk'))); },
     buttons: () => [{ text: V('♪ Nghe lại', '♪ Hear again'), key: 'Space', press: () => say(lineOf('ws_can_talk')) }],
   }, { street: STREET, have: ['train', 'plane'] });
-  two('k_end', {
+  two('wb_end', {
     who: 'wukong', say: V('Xưởng sấm sét sáng đèn trở lại! Mai quay lại nhé: cổng làng sẽ hỏi thăm các chữ này.', 'The Lightning Workshop is alight again! Come back tomorrow: the village gate will ask after these words.'),
     card: () => wonCard(CHAPTER2, g), read: true, enter: () => { back(); crowd('cheer'); spirit.mood = 'cheer'; sfx.win(); },
     buttons: () => [{ text: V('Về làng', 'Back to the village'), key: 'Enter', press: () => { save.at.workshop = 'done'; leave(); } }],
@@ -442,5 +443,5 @@ export function enterWorkshop(): void {
   Object.assign(g, { won: [], clean: 0, asked: 0 });
   const id = save.at.workshop;
   restoring = true;
-  to(id && byId.has(id) ? id : 'w_intro');
+  to(id && byId.has(id) ? id : 'wa_intro');
 }

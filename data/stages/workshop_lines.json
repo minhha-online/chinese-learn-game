@@ -5,7 +5,7 @@
   "ws_i_watch": {"zh": "我在看电视。", "py": "Wǒ zài kàn diànshì.", "vi": "Tôi đang xem ti vi.", "en": "I am watching TV.", "words": ["我", "看", "电视"]},
   "ws_i_call": {"zh": "我在打电话。", "py": "Wǒ zài dǎ diànhuà.", "vi": "Tôi đang gọi điện thoại.", "en": "I am making a phone call.", "words": ["我", "打电话"]},
   "ws_i_listen": {"zh": "我在听电话。", "py": "Wǒ zài tīng diànhuà.", "vi": "Tôi đang nghe điện thoại.", "en": "I am listening on the phone.", "words": ["我", "听", "电话"]},
-  "ws_i_quiet": {"zh": "我没有说话。", "py": "Wǒ méiyǒu shuōhuà.", "vi": "Tôi có nói chuyện đâu.", "en": "I am not talking.", "words": ["我", "说话"]},
+  "ws_i_talking": {"zh": "我在说话。", "py": "Wǒ zài shuōhuà.", "vi": "Tôi đang nói chuyện.", "en": "I am talking.", "words": ["我", "说话"]},
   "ws_i_computer": {"zh": "我在看电脑。", "py": "Wǒ zài kàn diànnǎo.", "vi": "Tôi đang nhìn máy tính.", "en": "I am looking at the computer.", "words": ["我", "看", "电脑"]},
   "ws_want_call": {"zh": "我要打电话。", "py": "Wǒ yào dǎ diànhuà.", "vi": "Tôi muốn gọi điện thoại.", "en": "I want to make a phone call.", "words": ["我", "要", "打电话"]},
   "ws_want_film": {"zh": "我要看电影。", "py": "Wǒ yào kàn diànyǐng.", "vi": "Tôi muốn xem phim.", "en": "I want to watch a film.", "words": ["我", "要", "看", "电影"]},
