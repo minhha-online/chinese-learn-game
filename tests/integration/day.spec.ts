@@ -191,7 +191,8 @@ test('link 2: the clock stops at the hour it shows, rolling on and rolling back'
   await p.wait(60);
   for (const [way, hour] of [['late', 15], ['early', 10], ['late', 12.5], ['early', 9]] as const) {
     await to(p, way); await p.write();
-    for (let k = 0; k < 2000 && place(await p.state()).h !== hour; k++) await p.wait(1);
+    // Frame by frame, but not drawn: drawing each one took minutes on GitHub's machine.
+    await page.evaluate(h => { const game = window.game!; for (let k = 0; k < 2000 && (game.state as { place: { h: number } }).place.h !== h; k++) game.step(1, false); }, hour);
     await p.wait(12); // the hand needs about half a click to arrive, then it stands: press in every part of that click
     const seen = place(await p.state()).h;
     await p.wait(12); expect(place(await p.state()).h, `${way} ${hour}`).toBe(seen);

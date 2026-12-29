@@ -72,7 +72,6 @@ HSK 7 to 9 waits: its word files are about a third done.
 (Newest first. Results of the Morning Gate and the user's own words go here.)
 
 ### Session 8 (2026-12-29): built, waiting for the user to play
-
 **What there is now**
 - The mouth in the village opens when all seven doors are finished, and stays open. Inside are six rounds of three tests. Each round bites away what is needed right then: the light, the bridge, the sound, the friends, the help button; in the last it is so full that it hiccups words.
 - Which 18 words are asked, and how, is dealt from the player's own records (`src/game/boss.ts`, the numbers in `data/config.json`). `src/play/summon.ts` can ask any taught word in any fitting kind of test, so later lands can use it too.
@@ -100,6 +99,23 @@ HSK 7 to 9 waits: its word files are about a third done.
 
 ### Session 9, look back
 Needs the user's real Morning Gate results from later days. Nobody may make them up. Not started.
+
+### Session 7 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- Door 七 is open: somebody ate the egg, and everybody looks at Pigsy. For once he is innocent. The player builds the questions from boards, asks four suspects, reads their answers in a notebook, and says in Chinese who did it.
+- 25 words: 猫 狗 桌子 椅子 在 里 外边 杯子 有 没有 东西 这 那, then 谁 什么 哪儿 吗 了 不 看见 知道 问 说 对 哪个. 19 tests, with a rest between the chapters.
+- The boards make 108 sentences, each with or without 吗. What the game says about each one is in `src/game/egg.ts`, and a test holds all 216 answers, written by hand. Only a word that is really misused counts as a slip.
+- Only one suspect says anything untrue, and the clues leave only him. Wrong accusations cost nothing.
+
+**Choices made while building**
+- 什么 and 谁 with 吗 are good Chinese: 你看见了什么吗？ asks "did you see anything?". The game says so and counts no slip.
+- 你看见了谁？ and 你吃了鸡蛋吗？ are accepted. People more often say 你看见谁了？ and 你吃鸡蛋了吗？; the game never calls that order wrong. A native speaker should judge it.
+- 有 没有 东西 and 这 那 are on two cards, because five words did not fit a phone.
+- On a phone the notebook folds to one line while a question is on the scroll.
+
+**Not checked**
+- On a real phone, and the voice by a native speaker. All suspects share one voice.
+- The Vietnamese and the new Hán Việt readings by the user, and how long a chapter takes.
 
 ### Session 6 (2026-12-29): built, waiting for the user to play
 **What there is now**
