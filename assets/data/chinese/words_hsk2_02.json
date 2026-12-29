@@ -1,0 +1,602 @@
+[
+  {
+    "id": "hsk2_0051",
+    "hanzi": "还是",
+    "pinyin": "háishi",
+    "meaning": { "vi": "vẫn; hay là", "en": "still; or (in questions)" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "你喝茶还是喝咖啡？",
+      "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+      "meaning": { "vi": "Bạn uống trà hay uống cà phê?", "en": "Do you drink tea or coffee?" }
+    }
+  },
+  {
+    "id": "hsk2_0052",
+    "hanzi": "黑色",
+    "pinyin": "hēisè",
+    "meaning": { "vi": "màu đen", "en": "black" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "他买了一件黑色的衣服。",
+      "pinyin": "Tā mǎi le yí jiàn hēisè de yīfu.",
+      "meaning": { "vi": "Anh ấy mua một chiếc áo màu đen.", "en": "He bought a black piece of clothing." }
+    }
+  },
+  {
+    "id": "hsk2_0053",
+    "hanzi": "红茶",
+    "pinyin": "hóngchá",
+    "meaning": { "vi": "trà đen; hồng trà", "en": "black tea" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我喜欢喝红茶。",
+      "pinyin": "Wǒ xǐhuan hē hóngchá.",
+      "meaning": { "vi": "Tôi thích uống hồng trà.", "en": "I like drinking black tea." }
+    }
+  },
+  {
+    "id": "hsk2_0054",
+    "hanzi": "红色",
+    "pinyin": "hóngsè",
+    "meaning": { "vi": "màu đỏ", "en": "red" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "红色的花很漂亮。",
+      "pinyin": "Hóngsè de huā hěn piàoliang.",
+      "meaning": { "vi": "Hoa màu đỏ rất đẹp.", "en": "The red flowers are very pretty." }
+    }
+  },
+  {
+    "id": "hsk2_0055",
+    "hanzi": "后面",
+    "pinyin": "hòumiàn",
+    "meaning": { "vi": "phía sau", "en": "behind; at the back" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "教室后面有一棵树。",
+      "pinyin": "Jiàoshì hòumiàn yǒu yì kē shù.",
+      "meaning": { "vi": "Phía sau lớp học có một cái cây.", "en": "There is a tree behind the classroom." }
+    }
+  },
+  {
+    "id": "hsk2_0056",
+    "hanzi": "画",
+    "pinyin": "huà",
+    "meaning": { "vi": "vẽ; bức tranh", "en": "to draw; to paint; painting" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "她喜欢画画。",
+      "pinyin": "Tā xǐhuan huàhuà.",
+      "meaning": { "vi": "Cô ấy thích vẽ tranh.", "en": "She likes drawing." }
+    }
+  },
+  {
+    "id": "hsk2_0057",
+    "hanzi": "花",
+    "pinyin": "huā",
+    "meaning": { "vi": "hoa; tiêu (tiền, thời gian)", "en": "flower; to spend (money, time)" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "花园里的花很漂亮。",
+      "pinyin": "Huāyuán lǐ de huā hěn piàoliang.",
+      "meaning": { "vi": "Hoa trong vườn rất đẹp.", "en": "The flowers in the garden are very pretty." }
+    }
+  },
+  {
+    "id": "hsk2_0058",
+    "hanzi": "坏",
+    "pinyin": "huài",
+    "meaning": { "vi": "xấu; hỏng", "en": "bad; broken" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "这台电脑坏了。",
+      "pinyin": "Zhè tái diànnǎo huài le.",
+      "meaning": { "vi": "Chiếc máy tính này bị hỏng rồi.", "en": "This computer is broken." }
+    }
+  },
+  {
+    "id": "hsk2_0059",
+    "hanzi": "回来",
+    "pinyin": "huílái",
+    "meaning": { "vi": "quay về (về phía người nói)", "en": "to come back" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "他晚上才回来。",
+      "pinyin": "Tā wǎnshang cái huílái.",
+      "meaning": { "vi": "Buổi tối anh ấy mới quay về.", "en": "He won't come back until evening." }
+    }
+  },
+  {
+    "id": "hsk2_0060",
+    "hanzi": "回去",
+    "pinyin": "huíqù",
+    "meaning": { "vi": "quay về; trở về (ra xa người nói)", "en": "to go back" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "下课以后我回去。",
+      "pinyin": "Xiàkè yǐhòu wǒ huíqù.",
+      "meaning": { "vi": "Tan học xong tôi quay về.", "en": "I will go back after class." }
+    }
+  },
+  {
+    "id": "hsk2_0061",
+    "hanzi": "间",
+    "pinyin": "jiān",
+    "meaning": { "vi": "phòng; gian (lượng từ cho phòng)", "en": "room; measure word for rooms" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我家有三间房。",
+      "pinyin": "Wǒ jiā yǒu sān jiān fáng.",
+      "meaning": { "vi": "Nhà tôi có ba phòng.", "en": "My house has three rooms." }
+    }
+  },
+  {
+    "id": "hsk2_0062",
+    "hanzi": "教",
+    "pinyin": "jiāo",
+    "meaning": { "vi": "dạy", "en": "to teach" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "她教我们汉语。",
+      "pinyin": "Tā jiāo wǒmen Hànyǔ.",
+      "meaning": { "vi": "Cô ấy dạy chúng tôi tiếng Trung.", "en": "She teaches us Chinese." }
+    }
+  },
+  {
+    "id": "hsk2_0063",
+    "hanzi": "教室",
+    "pinyin": "jiàoshì",
+    "meaning": { "vi": "phòng học; lớp học", "en": "classroom" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "学生都在教室里。",
+      "pinyin": "Xuésheng dōu zài jiàoshì lǐ.",
+      "meaning": { "vi": "Học sinh đều ở trong lớp học.", "en": "The students are all in the classroom." }
+    }
+  },
+  {
+    "id": "hsk2_0064",
+    "hanzi": "机场",
+    "pinyin": "jīchǎng",
+    "meaning": { "vi": "sân bay", "en": "airport" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我们在机场见面。",
+      "pinyin": "Wǒmen zài jīchǎng jiànmiàn.",
+      "meaning": { "vi": "Chúng ta gặp nhau ở sân bay.", "en": "Let's meet at the airport." }
+    }
+  },
+  {
+    "id": "hsk2_0065",
+    "hanzi": "记得",
+    "pinyin": "jìde",
+    "meaning": { "vi": "nhớ", "en": "to remember" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我记得你的名字。",
+      "pinyin": "Wǒ jìde nǐ de míngzi.",
+      "meaning": { "vi": "Tôi nhớ tên bạn.", "en": "I remember your name." }
+    }
+  },
+  {
+    "id": "hsk2_0066",
+    "hanzi": "介绍",
+    "pinyin": "jièshào",
+    "meaning": { "vi": "giới thiệu", "en": "to introduce" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "他向我介绍他的朋友。",
+      "pinyin": "Tā xiàng wǒ jièshào tā de péngyou.",
+      "meaning": { "vi": "Anh ấy giới thiệu bạn của anh ấy với tôi.", "en": "He introduced his friend to me." }
+    }
+  },
+  {
+    "id": "hsk2_0067",
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "meaning": { "vi": "vào; đi vào", "en": "to enter" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "请进！",
+      "pinyin": "Qǐng jìn!",
+      "meaning": { "vi": "Mời vào!", "en": "Come in, please!" }
+    }
+  },
+  {
+    "id": "hsk2_0068",
+    "hanzi": "近",
+    "pinyin": "jìn",
+    "meaning": { "vi": "gần", "en": "near; close" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我家离学校很近。",
+      "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+      "meaning": { "vi": "Nhà tôi cách trường rất gần.", "en": "My home is very close to school." }
+    }
+  },
+  {
+    "id": "hsk2_0069",
+    "hanzi": "经常",
+    "pinyin": "jīngcháng",
+    "meaning": { "vi": "thường xuyên", "en": "often; frequently" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我经常练习汉语。",
+      "pinyin": "Wǒ jīngcháng liànxí Hànyǔ.",
+      "meaning": { "vi": "Tôi thường xuyên luyện tiếng Trung.", "en": "I often practice Chinese." }
+    }
+  },
+  {
+    "id": "hsk2_0070",
+    "hanzi": "进来",
+    "pinyin": "jìnlái",
+    "meaning": { "vi": "đi vào (về phía người nói)", "en": "to come in" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "老师走进来了。",
+      "pinyin": "Lǎoshī zǒujìnlái le.",
+      "meaning": { "vi": "Giáo viên đã đi vào rồi.", "en": "The teacher walked in." }
+    }
+  },
+  {
+    "id": "hsk2_0071",
+    "hanzi": "进去",
+    "pinyin": "jìnqù",
+    "meaning": { "vi": "đi vào (ra xa người nói)", "en": "to go in" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "你进去吧。",
+      "pinyin": "Nǐ jìnqù ba.",
+      "meaning": { "vi": "Bạn vào đi.", "en": "Go on in." }
+    }
+  },
+  {
+    "id": "hsk2_0072",
+    "hanzi": "机票",
+    "pinyin": "jīpiào",
+    "meaning": { "vi": "vé máy bay", "en": "plane ticket; airfare" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我已经买了机票。",
+      "pinyin": "Wǒ yǐjīng mǎi le jīpiào.",
+      "meaning": { "vi": "Tôi đã mua vé máy bay rồi.", "en": "I have already bought the plane ticket." }
+    }
+  },
+  {
+    "id": "hsk2_0073",
+    "hanzi": "就",
+    "pinyin": "jiù",
+    "meaning": { "vi": "liền; thì; ngay", "en": "then; right away; just" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我吃完饭就走。",
+      "pinyin": "Wǒ chīwán fàn jiù zǒu.",
+      "meaning": { "vi": "Tôi ăn cơm xong là đi ngay.", "en": "I will leave right after eating." }
+    }
+  },
+  {
+    "id": "hsk2_0074",
+    "hanzi": "酒店",
+    "pinyin": "jiǔdiàn",
+    "meaning": { "vi": "khách sạn", "en": "hotel" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我们住在这家酒店。",
+      "pinyin": "Wǒmen zhù zài zhè jiā jiǔdiàn.",
+      "meaning": { "vi": "Chúng tôi ở khách sạn này.", "en": "We are staying at this hotel." }
+    }
+  },
+  {
+    "id": "hsk2_0075",
+    "hanzi": "咖啡",
+    "pinyin": "kāfēi",
+    "meaning": { "vi": "cà phê", "en": "coffee" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "早上我喝一杯咖啡。",
+      "pinyin": "Zǎoshang wǒ hē yì bēi kāfēi.",
+      "meaning": { "vi": "Buổi sáng tôi uống một cốc cà phê.", "en": "I drink a cup of coffee in the morning." }
+    }
+  },
+  {
+    "id": "hsk2_0076",
+    "hanzi": "开始",
+    "pinyin": "kāishǐ",
+    "meaning": { "vi": "bắt đầu", "en": "to start; to begin" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "会议八点开始。",
+      "pinyin": "Huìyì bā diǎn kāishǐ.",
+      "meaning": { "vi": "Cuộc họp bắt đầu lúc tám giờ.", "en": "The meeting starts at eight o'clock." }
+    }
+  },
+  {
+    "id": "hsk2_0077",
+    "hanzi": "开学",
+    "pinyin": "kāixué",
+    "meaning": { "vi": "khai giảng; bắt đầu năm học", "en": "school starts" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "九月学校开学。",
+      "pinyin": "Jiǔ yuè xuéxiào kāixué.",
+      "meaning": { "vi": "Tháng 9 trường khai giảng.", "en": "School starts in September." }
+    }
+  },
+  {
+    "id": "hsk2_0078",
+    "hanzi": "考",
+    "pinyin": "kǎo",
+    "meaning": { "vi": "thi; kiểm tra", "en": "to take/give a test" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "下周我们要考汉语。",
+      "pinyin": "Xià zhōu wǒmen yào kǎo Hànyǔ.",
+      "meaning": { "vi": "Tuần sau chúng tôi thi tiếng Trung.", "en": "Next week we have a Chinese test." }
+    }
+  },
+  {
+    "id": "hsk2_0079",
+    "hanzi": "考试",
+    "pinyin": "kǎoshì",
+    "meaning": { "vi": "kỳ thi; bài thi", "en": "exam; test" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "明天有考试。",
+      "pinyin": "Míngtiān yǒu kǎoshì.",
+      "meaning": { "vi": "Ngày mai có kỳ thi.", "en": "There is an exam tomorrow." }
+    }
+  },
+  {
+    "id": "hsk2_0080",
+    "hanzi": "可能",
+    "pinyin": "kěnéng",
+    "meaning": { "vi": "có thể; có lẽ", "en": "maybe; possibly; possible" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "他今天可能不来。",
+      "pinyin": "Tā jīntiān kěnéng bù lái.",
+      "meaning": { "vi": "Hôm nay anh ấy có thể không đến.", "en": "He might not come today." }
+    }
+  },
+  {
+    "id": "hsk2_0081",
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "meaning": { "vi": "nhanh; sắp", "en": "fast; soon" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "他跑得很快。",
+      "pinyin": "Tā pǎo de hěn kuài.",
+      "meaning": { "vi": "Anh ấy chạy rất nhanh.", "en": "He runs very fast." }
+    }
+  },
+  {
+    "id": "hsk2_0082",
+    "hanzi": "快乐",
+    "pinyin": "kuàilè",
+    "meaning": { "vi": "vui vẻ; hạnh phúc", "en": "happy; joyful" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "希望你每天都快乐。",
+      "pinyin": "Xīwàng nǐ měitiān dōu kuàilè.",
+      "meaning": { "vi": "Mong bạn mỗi ngày đều vui vẻ.", "en": "I hope you are happy every day." }
+    }
+  },
+  {
+    "id": "hsk2_0083",
+    "hanzi": "快要",
+    "pinyin": "kuàiyào",
+    "meaning": { "vi": "sắp; sắp sửa", "en": "about to; going to soon" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "电影快要开始了。",
+      "pinyin": "Diànyǐng kuàiyào kāishǐ le.",
+      "meaning": { "vi": "Phim sắp bắt đầu rồi.", "en": "The movie is about to start." }
+    }
+  },
+  {
+    "id": "hsk2_0084",
+    "hanzi": "裤子",
+    "pinyin": "kùzi",
+    "meaning": { "vi": "quần", "en": "pants; trousers" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "这条裤子有点儿长。",
+      "pinyin": "Zhè tiáo kùzi yǒudiǎnr cháng.",
+      "meaning": { "vi": "Cái quần này hơi dài.", "en": "These pants are a bit long." }
+    }
+  },
+  {
+    "id": "hsk2_0085",
+    "hanzi": "篮球",
+    "pinyin": "lánqiú",
+    "meaning": { "vi": "bóng rổ", "en": "basketball" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我喜欢打篮球。",
+      "pinyin": "Wǒ xǐhuan dǎ lánqiú.",
+      "meaning": { "vi": "Tôi thích chơi bóng rổ.", "en": "I like playing basketball." }
+    }
+  },
+  {
+    "id": "hsk2_0086",
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "meaning": { "vi": "mệt; mệt mỏi", "en": "tired" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我今天很累。",
+      "pinyin": "Wǒ jīntiān hěn lèi.",
+      "meaning": { "vi": "Hôm nay tôi rất mệt.", "en": "I am very tired today." }
+    }
+  },
+  {
+    "id": "hsk2_0087",
+    "hanzi": "离",
+    "pinyin": "lí",
+    "meaning": { "vi": "cách (khoảng cách)", "en": "away from (distance)" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "学校离我家很远。",
+      "pinyin": "Xuéxiào lí wǒ jiā hěn yuǎn.",
+      "meaning": { "vi": "Trường cách nhà tôi rất xa.", "en": "The school is very far from my home." }
+    }
+  },
+  {
+    "id": "hsk2_0088",
+    "hanzi": "里面",
+    "pinyin": "lǐmiàn",
+    "meaning": { "vi": "bên trong", "en": "inside" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "包里面有书。",
+      "pinyin": "Bāo lǐmiàn yǒu shū.",
+      "meaning": { "vi": "Bên trong túi có sách.", "en": "There is a book inside the bag." }
+    }
+  },
+  {
+    "id": "hsk2_0089",
+    "hanzi": "楼",
+    "pinyin": "lóu",
+    "meaning": { "vi": "tòa nhà; tầng", "en": "building; floor" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "他住在三楼。",
+      "pinyin": "Tā zhù zài sān lóu.",
+      "meaning": { "vi": "Anh ấy sống ở tầng ba.", "en": "He lives on the third floor." }
+    }
+  },
+  {
+    "id": "hsk2_0090",
+    "hanzi": "路",
+    "pinyin": "lù",
+    "meaning": { "vi": "đường; con đường", "en": "road; path" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "这条路很长。",
+      "pinyin": "Zhè tiáo lù hěn cháng.",
+      "meaning": { "vi": "Con đường này rất dài.", "en": "This road is very long." }
+    }
+  },
+  {
+    "id": "hsk2_0091",
+    "hanzi": "绿茶",
+    "pinyin": "lǜchá",
+    "meaning": { "vi": "trà xanh", "en": "green tea" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "她不喝咖啡，只喝绿茶。",
+      "pinyin": "Tā bù hē kāfēi, zhǐ hē lǜchá.",
+      "meaning": { "vi": "Cô ấy không uống cà phê, chỉ uống trà xanh.", "en": "She doesn't drink coffee, only green tea." }
+    }
+  },
+  {
+    "id": "hsk2_0092",
+    "hanzi": "绿色",
+    "pinyin": "lǜsè",
+    "meaning": { "vi": "màu xanh lá cây", "en": "green" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我喜欢绿色的衣服。",
+      "pinyin": "Wǒ xǐhuan lǜsè de yīfu.",
+      "meaning": { "vi": "Tôi thích quần áo màu xanh lá.", "en": "I like green clothes." }
+    }
+  },
+  {
+    "id": "hsk2_0093",
+    "hanzi": "路上",
+    "pinyin": "lùshang",
+    "meaning": { "vi": "trên đường", "en": "on the way; on the road" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我在路上遇到朋友。",
+      "pinyin": "Wǒ zài lùshang yùdào péngyou.",
+      "meaning": { "vi": "Tôi gặp bạn trên đường.", "en": "I ran into a friend on the way." }
+    }
+  },
+  {
+    "id": "hsk2_0094",
+    "hanzi": "旅游",
+    "pinyin": "lǚyóu",
+    "meaning": { "vi": "du lịch", "en": "to travel; tourism" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "暑假我想去中国旅游。",
+      "pinyin": "Shǔjià wǒ xiǎng qù Zhōngguó lǚyóu.",
+      "meaning": { "vi": "Kỳ nghỉ hè tôi muốn đi du lịch Trung Quốc.", "en": "I want to travel to China during summer vacation." }
+    }
+  },
+  {
+    "id": "hsk2_0095",
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "meaning": { "vi": "chậm", "en": "slow" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "请说慢一点儿。",
+      "pinyin": "Qǐng shuō màn yìdiǎnr.",
+      "meaning": { "vi": "Làm ơn nói chậm một chút.", "en": "Please speak a little slower." }
+    }
+  },
+  {
+    "id": "hsk2_0096",
+    "hanzi": "每",
+    "pinyin": "měi",
+    "meaning": { "vi": "mỗi; từng", "en": "every; each" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我每天学习两个小时。",
+      "pinyin": "Wǒ měitiān xuéxí liǎng gè xiǎoshí.",
+      "meaning": { "vi": "Mỗi ngày tôi học hai tiếng.", "en": "I study two hours every day." }
+    }
+  },
+  {
+    "id": "hsk2_0097",
+    "hanzi": "没意思",
+    "pinyin": "méi yìsi",
+    "meaning": { "vi": "chán; không thú vị", "en": "boring; uninteresting" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "这个电影有点儿没意思。",
+      "pinyin": "Zhège diànyǐng yǒudiǎnr méi yìsi.",
+      "meaning": { "vi": "Bộ phim này hơi chán.", "en": "This movie is a bit boring." }
+    }
+  },
+  {
+    "id": "hsk2_0098",
+    "hanzi": "门",
+    "pinyin": "mén",
+    "meaning": { "vi": "cửa", "en": "door; gate" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "请关门。",
+      "pinyin": "Qǐng guānmén.",
+      "meaning": { "vi": "Làm ơn đóng cửa.", "en": "Please close the door." }
+    }
+  },
+  {
+    "id": "hsk2_0099",
+    "hanzi": "门口",
+    "pinyin": "ménkǒu",
+    "meaning": { "vi": "cửa ra vào; cổng", "en": "entrance; doorway" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "我们在学校门口见面。",
+      "pinyin": "Wǒmen zài xuéxiào ménkǒu jiànmiàn.",
+      "meaning": { "vi": "Chúng ta gặp nhau ở cổng trường.", "en": "Let's meet at the school gate." }
+    }
+  },
+  {
+    "id": "hsk2_0100",
+    "hanzi": "门票",
+    "pinyin": "ménpiào",
+    "meaning": { "vi": "vé vào cửa", "en": "admission ticket" },
+    "hsk_level": 2,
+    "example": {
+      "hanzi": "这张门票多少钱？",
+      "pinyin": "Zhè zhāng ménpiào duōshao qián?",
+      "meaning": { "vi": "Tấm vé này bao nhiêu tiền?", "en": "How much is this ticket?" }
+    }
+  }
+]
