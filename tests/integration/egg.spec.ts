@@ -2,14 +2,22 @@
 import { expect, test, type Page } from '@playwright/test';
 import { SLOTS, judge, type Round } from '../../src/game/egg';
 import { Player } from './player';
-import { putSave, saveOf } from './saves';
+import { putSave, record, saveOf } from './saves';
 
 test.setTimeout(180_000);
 /** The stage's twenty-five words. */
 const IDS = { 猫: '0119', 狗: '0064', 桌子: '0295', 椅子: '0262', 在: '0271', 里: '0110', 外边: '0213', 杯子: '0009', 有: '0263', 没有: '0123', 东西: '0040', 这: '0279', 那: '0131', 谁: '0181', 什么: '0183', 哪儿: '0141', 吗: '0114', 了: '0108', 不: '0013', 看见: '0101', 知道: '0288', 问: '0219', 说: '0196', 对: '0043', 哪个: '0135' };
 const at = (step: string, more: object = {}): object => ({ ...saveOf({ day: 99999 }), at: { square: 'free', here: 'egg', egg: step, ...more } });
-/** Does the card leave the panel and its buttons free? */
-const clear = (page: Page): Promise<boolean> => page.evaluate(() => document.getElementById('sheet')!.getBoundingClientRect().bottom <= document.getElementById('panel')!.getBoundingClientRect().top && (document.querySelector('#sheet .grid')?.getBoundingClientRect().bottom ?? 0) <= document.getElementById('sheet')!.getBoundingClientRect().bottom);
+/** Does the card leave the panel and its buttons free, and show all its words? Asked in our font and in a wide one, which phones without ours may use. */
+const clear = async (page: Page): Promise<boolean> => {
+  const fits = (): Promise<boolean> => page.evaluate(() => {
+    const bottom = (q: string): number => document.querySelector(q)!.getBoundingClientRect().bottom;
+    return bottom('#sheet') <= document.getElementById('panel')!.getBoundingClientRect().top && bottom('#sheet .grid') <= bottom('#sheet');
+  });
+  const own = await fits(), wide = await page.addStyleTag({ content: '* { font-family: "DejaVu Sans" !important; }' }), both = own && await fits();
+  await wide.evaluate(e => (e as Element).remove());
+  return both;
+};
 /** Walks to the target of this name. */
 const pick = async (p: Player, id: string): Promise<void> => { const i = (await p.state()).targets.findIndex(t => t.id === id); expect(i, `${id} in ${(await p.state()).targets.map(t => t.id)}`).toBeGreaterThanOrEqual(0); await p.walkTo(i); };
 /** Builds a question from the boards, ending in 吗 or with the bell. */
@@ -281,8 +289,22 @@ for (const lang of ['vi', 'en']) test(`the cards of the new words fit on a phone
     await page.addInitScript(([k, v]) => localStorage.setItem(k, v), ['stolen-words', JSON.stringify(at(step))]);
     const p = new Player(page); let n = 0;
     await p.open(`render=cheap&scene=play&lang=${lang}`);
-    await p.answer({ done: async () => { for (const t of [80, 70, 200, 300]) { await p.wait(t); n++; if (await page.locator('#sheet .card, #sheet .pic').count()) expect(await clear(page), `${step} after ${n}`).toBe(true); } await page.evaluate(() => document.getAnimations().forEach(x => { x.pause(); x.currentTime = 3500; })); await p.shot(`egg-card-${lang}-${step}`); } });
+    await p.answer({ done: async () => { for (const t of [80, 70, 200, 300]) { await p.wait(t); n++; if (await page.locator('#sheet .grid').count()) expect(await clear(page), `${step} after ${n}`).toBe(true); } await page.evaluate(() => document.getAnimations().forEach(x => { x.pause(); x.currentTime = 3500; })); await p.shot(`egg-card-${lang}-${step}`); } });
     expect(n).toBe(4);
+  }
+});
+
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const lang of ['vi', 'en']) test(`the cards of the words won fit when every word is learned (${name}, ${lang})`, async ({ page }) => {
+  await page.setViewportSize(viewport);
+  const word = record({ kinds: ['T5', 'T6', 'T12'], due: 99999, streak: 3, remembered: 1 });
+  for (const step of ['eg_rest', 'ea_end']) {
+    const s = at(step) as { words?: object };
+    await page.addInitScript(([k, v]) => localStorage.setItem(k, v), ['stolen-words', JSON.stringify({ ...s, words: { ...s.words, ...Object.fromEntries(Object.values(IDS).map(id => ['hsk1_' + id, word])) } })]);
+    const p = new Player(page);
+    await p.open(`render=cheap&scene=play&lang=${lang}`);
+    await p.wait(60);
+    await p.shot(`egg-won-${name}-${lang}-${step}`);
+    expect(await clear(page), step).toBe(true);
   }
 });
 

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2601",
+    "hanzi": "零件",
+    "pinyin": "língjiàn",
+    "meaning": {
+      "vi": "linh kiện; phụ tùng",
+      "en": "spare part; component; machine part"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "修理工很快换好了损坏的零件。",
+      "pinyin": "Xiūlǐgōng hěn kuài huànhǎo le sǔnhuài de língjiàn.",
+      "meaning": {
+        "vi": "Người thợ sửa đã nhanh chóng thay xong linh kiện bị hỏng.",
+        "en": "The repairman quickly replaced the damaged part."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2602",
+    "hanzi": "灵机一动",
+    "pinyin": "língjī-yídòng",
+    "meaning": {
+      "vi": "chợt lóe ý tưởng; nảy ra sáng kiến",
+      "en": "to have a sudden inspiration; to have a bright idea"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他灵机一动，想出了一个巧妙的办法。",
+      "pinyin": "Tā língjī-yídòng, xiǎngchū le yígè qiǎomiào de bànfǎ.",
+      "meaning": {
+        "vi": "Anh ấy chợt lóe ý tưởng, nghĩ ra một cách rất khéo léo.",
+        "en": "A bright idea struck him, and he came up with a clever solution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2603",
+    "hanzi": "领军",
+    "pinyin": "lǐngjūn",
+    "meaning": {
+      "vi": "dẫn dắt; dẫn đầu",
+      "en": "to lead; leading (in a field)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她是人工智能领域的领军人物。",
+      "pinyin": "Tā shì réngōng zhìnéng lǐngyù de lǐngjūn rénwù.",
+      "meaning": {
+        "vi": "Cô ấy là nhân vật dẫn đầu trong lĩnh vực trí tuệ nhân tạo.",
+        "en": "She is a leading figure in the field of artificial intelligence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2604",
+    "hanzi": "领略",
+    "pinyin": "lǐnglüè",
+    "meaning": {
+      "vi": "thưởng thức; cảm nhận; chiêm ngưỡng",
+      "en": "to appreciate; to take in; to experience"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "乘船游览可以领略沿岸的美丽风光。",
+      "pinyin": "Chéng chuán yóulǎn kěyǐ lǐnglüè yán'àn de měilì fēngguāng.",
+      "meaning": {
+        "vi": "Đi thuyền tham quan có thể chiêm ngưỡng phong cảnh tươi đẹp dọc bờ.",
+        "en": "Taking a boat tour lets you take in the beautiful scenery along the shore."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2605",
+    "hanzi": "灵敏",
+    "pinyin": "língmǐn",
+    "meaning": {
+      "vi": "nhạy bén; nhanh nhạy",
+      "en": "sensitive; keen; agile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种狗的嗅觉特别灵敏。",
+      "pinyin": "Zhè zhǒng gǒu de xiùjué tèbié língmǐn.",
+      "meaning": {
+        "vi": "Khứu giác của giống chó này đặc biệt nhạy bén.",
+        "en": "This breed of dog has an especially keen sense of smell."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2606",
+    "hanzi": "灵巧",
+    "pinyin": "língqiǎo",
+    "meaning": {
+      "vi": "khéo léo; nhanh nhẹn; tinh xảo",
+      "en": "deft; nimble; skillful; ingenious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她有一双灵巧的手，很擅长剪纸。",
+      "pinyin": "Tā yǒu yì shuāng língqiǎo de shǒu, hěn shàncháng jiǎnzhǐ.",
+      "meaning": {
+        "vi": "Cô ấy có đôi tay khéo léo, rất giỏi cắt giấy.",
+        "en": "She has deft hands and is very good at paper-cutting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2607",
+    "hanzi": "领事",
+    "pinyin": "lǐngshì",
+    "meaning": {
+      "vi": "lãnh sự (chức vụ ngoại giao)",
+      "en": "consul"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "护照丢失后，他立刻联系了当地领事。",
+      "pinyin": "Hùzhào diūshī hòu, tā lìkè liánxì le dāngdì lǐngshì.",
+      "meaning": {
+        "vi": "Sau khi mất hộ chiếu, anh ấy lập tức liên hệ với lãnh sự địa phương.",
+        "en": "After losing his passport, he immediately contacted the local consul."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2608",
+    "hanzi": "领事馆",
+    "pinyin": "lǐngshìguǎn",
+    "meaning": {
+      "vi": "lãnh sự quán",
+      "en": "consulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "明天上午我要去领事馆办理签证。",
+      "pinyin": "Míngtiān shàngwǔ wǒ yào qù lǐngshìguǎn bànlǐ qiānzhèng.",
+      "meaning": {
+        "vi": "Sáng mai tôi phải đến lãnh sự quán làm thị thực.",
+        "en": "Tomorrow morning I am going to the consulate to apply for a visa."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2609",
+    "hanzi": "零售",
+    "pinyin": "língshòu",
+    "meaning": {
+      "vi": "bán lẻ",
+      "en": "to retail; retail sale"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家店既做批发，也做零售生意。",
+      "pinyin": "Zhè jiā diàn jì zuò pīfā, yě zuò língshòu shēngyi.",
+      "meaning": {
+        "vi": "Cửa hàng này vừa bán sỉ, vừa bán lẻ.",
+        "en": "This shop does both wholesale and retail business."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2610",
+    "hanzi": "零碎",
+    "pinyin": "língsuì",
+    "meaning": {
+      "vi": "vụn vặt; lặt vặt; lẻ tẻ",
+      "en": "odds and ends; fragmented; trivial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他习惯利用零碎时间背诵单词。",
+      "pinyin": "Tā xíguàn lìyòng língsuì shíjiān bèisòng dāncí.",
+      "meaning": {
+        "vi": "Anh ấy có thói quen tận dụng thời gian rảnh lặt vặt để học thuộc từ mới.",
+        "en": "He is in the habit of using fragmented spare time to memorize vocabulary."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2611",
+    "hanzi": "聆听",
+    "pinyin": "língtīng",
+    "meaning": {
+      "vi": "lắng nghe (trang trọng, chăm chú)",
+      "en": "to listen attentively (formal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "观众们都在静静聆听钢琴家的演奏。",
+      "pinyin": "Guānzhòngmen dōu zài jìngjìng língtīng gāngqínjiā de yǎnzòu.",
+      "meaning": {
+        "vi": "Khán giả đều đang lặng lẽ lắng nghe nghệ sĩ dương cầm biểu diễn.",
+        "en": "The audience is quietly listening to the pianist's performance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2612",
+    "hanzi": "灵通",
+    "pinyin": "língtōng",
+    "meaning": {
+      "vi": "thông thạo; nhanh nhạy (về tin tức)",
+      "en": "well-informed; quick to get information"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他消息很灵通，什么新动态都知道。",
+      "pinyin": "Tā xiāoxi hěn língtōng, shénme xīn dòngtài dōu zhīdào.",
+      "meaning": {
+        "vi": "Anh ấy rất thạo tin, tin tức mới nào cũng biết.",
+        "en": "He is very well-informed and knows about all the latest developments."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2613",
+    "hanzi": "领土",
+    "pinyin": "lǐngtǔ",
+    "meaning": {
+      "vi": "lãnh thổ",
+      "en": "territory"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个国家都有权维护自己的领土完整。",
+      "pinyin": "Měi gè guójiā dōu yǒuquán wéihù zìjǐ de lǐngtǔ wánzhěng.",
+      "meaning": {
+        "vi": "Mỗi quốc gia đều có quyền bảo vệ sự toàn vẹn lãnh thổ của mình.",
+        "en": "Every country has the right to safeguard its territorial integrity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2614",
+    "hanzi": "领悟",
+    "pinyin": "lǐngwù",
+    "meaning": {
+      "vi": "ngộ ra; hiểu sâu; lĩnh ngộ",
+      "en": "to realize; to comprehend deeply; to come to understand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经历了挫折后，他终于领悟了这个道理。",
+      "pinyin": "Jīnglì le cuòzhé hòu, tā zhōngyú lǐngwù le zhège dàolǐ.",
+      "meaning": {
+        "vi": "Sau khi trải qua vấp ngã, anh ấy cuối cùng cũng ngộ ra đạo lý này.",
+        "en": "After going through setbacks, he finally understood this truth deeply."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2615",
+    "hanzi": "零星",
+    "pinyin": "língxīng",
+    "meaning": {
+      "vi": "lẻ tẻ; rải rác; lác đác",
+      "en": "scattered; sporadic; piecemeal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天空开始飘起零星的小雨。",
+      "pinyin": "Tiānkōng kāishǐ piāoqǐ língxīng de xiǎoyǔ.",
+      "meaning": {
+        "vi": "Trên trời bắt đầu lác đác rơi những hạt mưa nhỏ.",
+        "en": "A few scattered drops of light rain began to fall from the sky."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2616",
+    "hanzi": "领袖",
+    "pinyin": "lǐngxiù",
+    "meaning": {
+      "vi": "lãnh tụ; người lãnh đạo",
+      "en": "leader"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一位优秀的领袖需要懂得倾听团队意见。",
+      "pinyin": "Yí wèi yōuxiù de lǐngxiù xūyào dǒngde qīngtīng tuánduì yìjiàn.",
+      "meaning": {
+        "vi": "Một người lãnh đạo xuất sắc cần biết lắng nghe ý kiến của tập thể.",
+        "en": "An outstanding leader needs to know how to listen to the team's opinions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2617",
+    "hanzi": "领养",
+    "pinyin": "lǐngyǎng",
+    "meaning": {
+      "vi": "nhận nuôi (con nuôi, thú cưng)",
+      "en": "to adopt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们从救助站领养了一只可爱的小狗。",
+      "pinyin": "Tāmen cóng jiùzhùzhàn lǐngyǎng le yì zhī kě'ài de xiǎogǒu.",
+      "meaning": {
+        "vi": "Họ đã nhận nuôi một chú chó nhỏ đáng yêu từ trạm cứu hộ.",
+        "en": "They adopted a cute puppy from the shelter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2618",
+    "hanzi": "临街",
+    "pinyin": "línjiē",
+    "meaning": {
+      "vi": "sát mặt đường; hướng ra đường phố",
+      "en": "facing the street; street-facing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "临街的房间晚上可能会有一点儿吵。",
+      "pinyin": "Línjiē de fángjiān wǎnshang kěnéng huì yǒu yìdiǎnr chǎo.",
+      "meaning": {
+        "vi": "Phòng hướng ra mặt đường buổi tối có thể hơi ồn một chút.",
+        "en": "Rooms facing the street might be a bit noisy at night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2619",
+    "hanzi": "临近",
+    "pinyin": "línjìn",
+    "meaning": {
+      "vi": "đến gần; cận kề; gần sát",
+      "en": "to approach; to draw near; adjacent to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "临近期末考试，图书馆里坐满了学生。",
+      "pinyin": "Línjìn qīmò kǎoshì, túshūguǎn lǐ zuòmǎn le xuésheng.",
+      "meaning": {
+        "vi": "Sắp đến kỳ thi cuối kỳ, trong thư viện chật kín sinh viên.",
+        "en": "With final exams approaching, the library is packed with students."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2620",
+    "hanzi": "吝啬",
+    "pinyin": "lìnsè",
+    "meaning": {
+      "vi": "keo kiệt; bủn xỉn",
+      "en": "stingy; miserly; mean"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他对朋友很大方，从来不吝啬。",
+      "pinyin": "Tā duì péngyou hěn dàfang, cónglái bú lìnsè.",
+      "meaning": {
+        "vi": "Anh ấy rất hào phóng với bạn bè, chưa bao giờ keo kiệt.",
+        "en": "He is very generous with his friends and is never stingy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2621",
+    "hanzi": "礼品",
+    "pinyin": "lǐpǐn",
+    "meaning": {
+      "vi": "quà tặng; tặng phẩm",
+      "en": "gift; present"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "商店准备了精美的礼品袋供顾客选择。",
+      "pinyin": "Shāngdiàn zhǔnbèi le jīngměi de lǐpǐndài gōng gùkè xuǎnzé.",
+      "meaning": {
+        "vi": "Cửa hàng chuẩn bị sẵn những túi quà đẹp mắt để khách lựa chọn.",
+        "en": "The store prepared exquisite gift bags for customers to choose from."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2622",
+    "hanzi": "离谱儿",
+    "pinyin": "lípǔr",
+    "meaning": {
+      "vi": "vô lý; quá đáng; đi xa sự thật",
+      "en": "absurd; outrageous; way off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个价格涨得太离谱儿了。",
+      "pinyin": "Zhège jiàgé zhǎng de tài lípǔr le.",
+      "meaning": {
+        "vi": "Cái giá này tăng quá đáng quá rồi.",
+        "en": "This price has gone up outrageously high."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2623",
+    "hanzi": "离奇",
+    "pinyin": "líqí",
+    "meaning": {
+      "vi": "kỳ lạ; ly kỳ; khó tin",
+      "en": "bizarre; weird; fantastic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本小说的故事情节十分离奇。",
+      "pinyin": "Zhè běn xiǎoshuō de gùshi qíngjié shífēn líqí.",
+      "meaning": {
+        "vi": "Cốt truyện của cuốn tiểu thuyết này vô cùng ly kỳ.",
+        "en": "The plot of this novel is extraordinarily bizarre."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2624",
+    "hanzi": "力求",
+    "pinyin": "lìqiú",
+    "meaning": {
+      "vi": "cố gắng hết sức để đạt; nỗ lực hướng tới",
+      "en": "to strive for; to do one's best to achieve"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写新闻报道时，我们力求内容真实准确。",
+      "pinyin": "Xiě xīnwén bàodào shí, wǒmen lìqiú nèiróng zhēnshí zhǔnquè.",
+      "meaning": {
+        "vi": "Khi viết bản tin, chúng tôi cố gắng bảo đảm nội dung chân thực, chính xác.",
+        "en": "When writing news reports, we strive to make the content truthful and accurate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2625",
+    "hanzi": "礼尚往来",
+    "pinyin": "lǐshàngwǎnglái",
+    "meaning": {
+      "vi": "có đi có lại (trong phép lịch sự, lễ nghĩa)",
+      "en": "courtesy demands reciprocity; give and take"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "朋友之间礼尚往来，感情才能更长久。",
+      "pinyin": "Péngyou zhījiān lǐshàngwǎnglái, gǎnqíng cái néng gèng chángjiǔ.",
+      "meaning": {
+        "vi": "Giữa bạn bè có đi có lại thì tình cảm mới bền lâu được.",
+        "en": "Mutual courtesy between friends helps the friendship last longer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2626",
+    "hanzi": "历时",
+    "pinyin": "lìshí",
+    "meaning": {
+      "vi": "kéo dài (trong khoảng thời gian bao lâu)",
+      "en": "to last; to take (a period of time)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座大桥的建设一共历时三年。",
+      "pinyin": "Zhè zuò dàqiáo de jiànshè yígòng lìshí sān nián.",
+      "meaning": {
+        "vi": "Việc xây dựng cây cầu lớn này kéo dài tổng cộng ba năm.",
+        "en": "The construction of this big bridge took three years in total."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2627",
+    "hanzi": "理事",
+    "pinyin": "lǐshì",
+    "meaning": {
+      "vi": "quản lý công việc; ủy viên ban điều hành",
+      "en": "director; council member; to manage affairs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她最近当选为社区环保协会的理事。",
+      "pinyin": "Tā zuìjìn dāngxuǎn wéi shèqū huánbǎo xiéhuì de lǐshì.",
+      "meaning": {
+        "vi": "Gần đây cô ấy được bầu làm ủy viên ban điều hành hiệp hội môi trường khu phố.",
+        "en": "She was recently elected as a board member of the community environmental association."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2628",
+    "hanzi": "利索",
+    "pinyin": "lìsuo",
+    "meaning": {
+      "vi": "gọn gàng; nhanh nhẹn; dứt khoát",
+      "en": "nimble; brisk; neat and tidy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶虽然七十多岁了，干活儿还是那么利索。",
+      "pinyin": "Nǎinai suīrán qīshí duō suì le, gànhuór hái shì nàme lìsuo.",
+      "meaning": {
+        "vi": "Bà nội tuy đã hơn bảy mươi tuổi nhưng làm việc vẫn nhanh nhẹn như vậy.",
+        "en": "Although Grandma is over seventy, she is still so nimble when working."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2629",
+    "hanzi": "理所当然",
+    "pinyin": "lǐsuǒdāngrán",
+    "meaning": {
+      "vi": "đương nhiên; lẽ tất nhiên",
+      "en": "as a matter of course; natural and right"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不能把父母的付出看成理所当然。",
+      "pinyin": "Wǒmen bùnéng bǎ fùmǔ de fùchū kànchéng lǐsuǒdāngrán.",
+      "meaning": {
+        "vi": "Chúng ta không thể coi sự hy sinh của cha mẹ là điều đương nhiên.",
+        "en": "We shouldn't take our parents' sacrifices for granted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2630",
+    "hanzi": "力所能及",
+    "pinyin": "lìsuǒnéngjí",
+    "meaning": {
+      "vi": "trong khả năng của mình",
+      "en": "within one's power; within one's ability"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子可以帮忙做一些力所能及的家务。",
+      "pinyin": "Háizi kěyǐ bāngmáng zuò yìxiē lìsuǒnéngjí de jiāwù.",
+      "meaning": {
+        "vi": "Trẻ con có thể phụ giúp một vài việc nhà trong khả năng của mình.",
+        "en": "Children can help out with some household chores within their ability."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2631",
+    "hanzi": "礼堂",
+    "pinyin": "lǐtáng",
+    "meaning": {
+      "vi": "hội trường",
+      "en": "auditorium; assembly hall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业典礼将在学校大礼堂举行。",
+      "pinyin": "Bìyè diǎnlǐ jiāng zài xuéxiào dà lǐtáng jǔxíng.",
+      "meaning": {
+        "vi": "Lễ tốt nghiệp sẽ được tổ chức tại hội trường lớn của trường.",
+        "en": "The graduation ceremony will be held in the school's main auditorium."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2632",
+    "hanzi": "立体",
+    "pinyin": "lìtǐ",
+    "meaning": {
+      "vi": "lập thể; ba chiều (3D)",
+      "en": "three-dimensional; stereoscopic; solid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅画通过明暗对比显得很有立体感。",
+      "pinyin": "Zhè fú huà tōngguò míng'àn duìbǐ xiǎnde hěn yǒu lìtǐgǎn.",
+      "meaning": {
+        "vi": "Bức tranh này nhờ tương phản sáng tối mà trông rất có chiều sâu lập thể.",
+        "en": "This painting looks very three-dimensional through the contrast of light and shadow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2633",
+    "hanzi": "遛",
+    "pinyin": "liù",
+    "meaning": {
+      "vi": "dắt đi dạo (thú cưng); đi dạo thư giãn",
+      "en": "to walk (a dog); to stroll leisurely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天晚饭后他都会下楼遛狗。",
+      "pinyin": "Měitiān wǎnfàn hòu tā dōu huì xiàlóu liùgǒu.",
+      "meaning": {
+        "vi": "Mỗi ngày sau bữa tối anh ấy đều xuống lầu dắt chó đi dạo.",
+        "en": "Every evening after dinner, he goes downstairs to walk the dog."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2634",
+    "hanzi": "溜",
+    "pinyin": "liū",
+    "meaning": {
+      "vi": "lẻn đi; chuồn; trượt",
+      "en": "to slip away; to sneak off; to slide"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "趁大家不注意，小猫偷偷溜出了房间。",
+      "pinyin": "Chèn dàjiā bú zhùyì, xiǎomāo tōutōu liūchū le fángjiān.",
+      "meaning": {
+        "vi": "Nhân lúc mọi người không để ý, chú mèo con lén chuồn ra khỏi phòng.",
+        "en": "While nobody was looking, the kitten quietly slipped out of the room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2635",
+    "hanzi": "流畅",
+    "pinyin": "liúchàng",
+    "meaning": {
+      "vi": "trôi chảy; mượt mà; lưu loát",
+      "en": "smooth; fluent; flowing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的汉语说得非常自然流畅。",
+      "pinyin": "Tā de Hànyǔ shuō de fēicháng zìrán liúchàng.",
+      "meaning": {
+        "vi": "Anh ấy nói tiếng Trung rất tự nhiên và trôi chảy.",
+        "en": "He speaks Chinese very naturally and fluently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2636",
+    "hanzi": "溜达",
+    "pinyin": "liūda",
+    "meaning": {
+      "vi": "tản bộ; đi dạo quanh quẩn",
+      "en": "to stroll; to take a walk; to wander around"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气不错，咱们去公园里溜达一会儿吧。",
+      "pinyin": "Tiānqì búcuò, zánmen qù gōngyuán lǐ liūda yíhuìr ba.",
+      "meaning": {
+        "vi": "Thời tiết đẹp đấy, chúng mình ra công viên đi dạo một lát đi.",
+        "en": "The weather is nice; let's go stroll around the park for a while."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2637",
+    "hanzi": "流浪",
+    "pinyin": "liúlàng",
+    "meaning": {
+      "vi": "lang thang; vô gia cư",
+      "en": "to wander; to roam about; homeless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "志愿者经常给附近的流浪猫送吃的。",
+      "pinyin": "Zhìyuànzhě jīngcháng gěi fùjìn de liúlàngmāo sòng chī de.",
+      "meaning": {
+        "vi": "Tình nguyện viên thường mang đồ ăn cho những con mèo hoang gần đây.",
+        "en": "Volunteers often bring food to the stray cats nearby."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2638",
+    "hanzi": "留恋",
+    "pinyin": "liúliàn",
+    "meaning": {
+      "vi": "lưu luyến; quyến luyến không muốn rời",
+      "en": "to be reluctant to leave; to miss fondly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她一直很留恋大学时的单纯时光。",
+      "pinyin": "Tā yìzhí hěn liúliàn dàxué shí de dānchún shíguāng.",
+      "meaning": {
+        "vi": "Cô ấy vẫn luôn rất lưu luyến quãng thời gian giản dị hồi đại học.",
+        "en": "She has always fondly missed those simple days back in college."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2639",
+    "hanzi": "流露",
+    "pinyin": "liúlù",
+    "meaning": {
+      "vi": "lộ ra; bộc lộ (tình cảm, suy nghĩ)",
+      "en": "to reveal; to show involuntarily (feelings)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的话语里流露出对家乡的思念。",
+      "pinyin": "Tā de huàyǔ lǐ liúlùchū duì jiāxiāng de sīniàn.",
+      "meaning": {
+        "vi": "Trong lời nói của anh ấy lộ rõ nỗi nhớ quê hương.",
+        "en": "His words revealed a longing for his hometown."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2640",
+    "hanzi": "流氓",
+    "pinyin": "liúmáng",
+    "meaning": {
+      "vi": "lưu manh; côn đồ; kẻ vô lại",
+      "en": "hooligan; ruffian; scoundrel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "街上有人耍流氓，路人马上报了警。",
+      "pinyin": "Jiē shàng yǒurén shuǎ liúmáng, lùrén mǎshàng bào le jǐng.",
+      "meaning": {
+        "vi": "Trên phố có kẻ giở trò lưu manh, người đi đường lập tức báo cảnh sát.",
+        "en": "Someone acted like a hooligan on the street, and passersby immediately called the police."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2641",
+    "hanzi": "留念",
+    "pinyin": "liúniàn",
+    "meaning": {
+      "vi": "lưu niệm; làm kỷ niệm",
+      "en": "to keep as a souvenir; to take a keepsake photo"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "活动结束后，大家一起合影留念。",
+      "pinyin": "Huódòng jiéshù hòu, dàjiā yìqǐ héyǐng liúniàn.",
+      "meaning": {
+        "vi": "Sau khi sự kiện kết thúc, mọi người cùng chụp ảnh lưu niệm.",
+        "en": "After the event ended, everyone took a group photo as a keepsake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2642",
+    "hanzi": "流派",
+    "pinyin": "liúpài",
+    "meaning": {
+      "vi": "trường phái; lưu phái",
+      "en": "school (of thought/art); faction; style"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中国传统武术分为许多不同的流派。",
+      "pinyin": "Zhōngguó chuántǒng wǔshù fēnwéi xǔduō bùtóng de liúpài.",
+      "meaning": {
+        "vi": "Võ thuật truyền thống Trung Quốc chia thành nhiều trường phái khác nhau.",
+        "en": "Traditional Chinese martial arts are divided into many different schools."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2643",
+    "hanzi": "留神",
+    "pinyin": "liúshén",
+    "meaning": {
+      "vi": "chú ý; để ý; cẩn thận",
+      "en": "to be careful; to watch out; to pay attention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过马路时一定要留神来往的车辆。",
+      "pinyin": "Guò mǎlù shí yídìng yào liúshén láiwǎng de chēliàng.",
+      "meaning": {
+        "vi": "Khi băng qua đường nhất định phải chú ý xe cộ qua lại.",
+        "en": "When crossing the road, be sure to watch out for passing vehicles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2644",
+    "hanzi": "流逝",
+    "pinyin": "liúshì",
+    "meaning": {
+      "vi": "trôi qua; qua đi (thời gian, năm tháng)",
+      "en": "to slip away; to pass (of time)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "随着时间流逝，许多往事慢慢淡去了。",
+      "pinyin": "Suízhe shíjiān liúshì, xǔduō wǎngshì mànmàn dànqù le.",
+      "meaning": {
+        "vi": "Theo dòng thời gian trôi qua, nhiều chuyện cũ dần phai nhạt.",
+        "en": "As time slips away, many memories of the past gradually fade."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2645",
+    "hanzi": "流失",
+    "pinyin": "liúshī",
+    "meaning": {
+      "vi": "thất thoát; chảy mất; mất đi",
+      "en": "to drain away; to lose (talent, soil, customers)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "植树造林可以有效防止水土流失。",
+      "pinyin": "Zhíshù zàolín kěyǐ yǒuxiào fángzhǐ shuǐtǔ liúshī.",
+      "meaning": {
+        "vi": "Trồng cây gây rừng có thể ngăn chặn hiệu quả xói mòn, thất thoát đất nước.",
+        "en": "Planting trees can effectively prevent soil and water loss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2646",
+    "hanzi": "柳树",
+    "pinyin": "liǔshù",
+    "meaning": {
+      "vi": "cây liễu",
+      "en": "willow tree"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春风吹拂着河边嫩绿的柳树。",
+      "pinyin": "Chūnfēng chuīfúzhe hébiān nènlǜ de liǔshù.",
+      "meaning": {
+        "vi": "Gió xuân khẽ thổi qua hàng liễu xanh non bên bờ sông.",
+        "en": "The spring breeze gently brushed the tender green willows by the river."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2647",
+    "hanzi": "流水",
+    "pinyin": "liúshuǐ",
+    "meaning": {
+      "vi": "nước chảy; dòng tiền (kế toán)",
+      "en": "running water; cash flow / turnover"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清晨能听见山间清脆的流水声。",
+      "pinyin": "Qīngchén néng tīngjiàn shānjiān qīngcuì de liúshuǐ shēng.",
+      "meaning": {
+        "vi": "Sáng sớm có thể nghe thấy tiếng nước chảy trong trẻo giữa núi rừng.",
+        "en": "In the early morning, you can hear the crisp sound of running water in the mountains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2648",
+    "hanzi": "流淌",
+    "pinyin": "liútǎng",
+    "meaning": {
+      "vi": "chảy thành dòng; trôi chảy",
+      "en": "to flow; to trickle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清澈的小河静静地流淌过村庄。",
+      "pinyin": "Qīngchè de xiǎohé jìngjìng de liútǎng guo cūnzhuāng.",
+      "meaning": {
+        "vi": "Dòng sông nhỏ trong vắt lặng lẽ chảy qua ngôi làng.",
+        "en": "The clear stream quietly flows through the village."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2649",
+    "hanzi": "流向",
+    "pinyin": "liúxiàng",
+    "meaning": {
+      "vi": "hướng chảy; xu hướng dịch chuyển",
+      "en": "direction of flow; movement trend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "财务部门会定期检查这笔资金的流向。",
+      "pinyin": "Cáiwù bùmén huì dìngqī jiǎnchá zhè bǐ zījīn de liúxiàng.",
+      "meaning": {
+        "vi": "Bộ phận tài chính sẽ định kỳ kiểm tra dòng chảy của khoản vốn này.",
+        "en": "The finance department regularly checks where these funds flow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2650",
+    "hanzi": "留心",
+    "pinyin": "liúxīn",
+    "meaning": {
+      "vi": "để tâm; chú ý; lưu ý",
+      "en": "to pay attention; to be mindful; to keep an eye out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要留心观察，生活处处都有学问。",
+      "pinyin": "Zhǐyào liúxīn guānchá, shēnghuó chùchù dōu yǒu xuéwèn.",
+      "meaning": {
+        "vi": "Chỉ cần để tâm quan sát, cuộc sống đâu đâu cũng có điều đáng học.",
+        "en": "As long as you observe carefully, there is knowledge everywhere in life."
+      }
+    }
+  }
+]

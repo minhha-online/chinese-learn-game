@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4501",
+    "hanzi": "洗礼",
+    "pinyin": "xǐlǐ",
+    "meaning": {
+      "vi": "lễ rửa tội; sự tôi luyện, thử thách",
+      "en": "baptism; trial; ordeal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古桥经历了数百年风雨的洗礼。",
+      "pinyin": "Zhè zuò gǔqiáo jīnglì le shùbǎi nián fēngyǔ de xǐlǐ.",
+      "meaning": {
+        "vi": "Cây cầu cổ này đã trải qua hàng trăm năm gió mưa tôi luyện.",
+        "en": "This ancient bridge has weathered centuries of wind and rain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4502",
+    "hanzi": "犀利",
+    "pinyin": "xīlì",
+    "meaning": {
+      "vi": "sắc bén; sắc sảo; thấu đáo",
+      "en": "sharp; incisive; trenchant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位记者的提问总是十分犀利，直击重点。",
+      "pinyin": "Zhè wèi jìzhě de tíwèn zǒngshì shífēn xīlì, zhíjī zhòngdiǎn.",
+      "meaning": {
+        "vi": "Câu hỏi của phóng viên này luôn rất sắc sảo, đi thẳng vào trọng tâm.",
+        "en": "This reporter's questions are always sharp and get straight to the point."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4503",
+    "hanzi": "奚落",
+    "pinyin": "xīluò",
+    "meaning": {
+      "vi": "chế giễu; mỉa mai; giễu cợt",
+      "en": "to mock; to ridicule; to jeer at"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他做错了事已经很自责了，别再奚落他了。",
+      "pinyin": "Tā zuòcuò le shì yǐjīng hěn zìzé le, bié zài xīluò tā le.",
+      "meaning": {
+        "vi": "Anh ấy làm sai đã rất tự trách rồi, đừng chế giễu anh ấy nữa.",
+        "en": "He already blames himself for his mistake; stop mocking him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4504",
+    "hanzi": "熄灭",
+    "pinyin": "xīmiè",
+    "meaning": {
+      "vi": "tắt hẳn; dập tắt",
+      "en": "to go out; to die down; to extinguish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "风太大，桌上的蜡烛很快就被吹熄灭了。",
+      "pinyin": "Fēng tài dà, zhuōshàng de làzhú hěn kuài jiù bèi chuī xīmiè le.",
+      "meaning": {
+        "vi": "Gió lớn quá, cây nến trên bàn nhanh chóng bị thổi tắt hẳn.",
+        "en": "The wind was so strong that the candle on the table was quickly blown out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4505",
+    "hanzi": "吸纳",
+    "pinyin": "xīnà",
+    "meaning": {
+      "vi": "thu hút; tiếp nhận; thu nạp",
+      "en": "to absorb; to attract; to take in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家新公司正在积极吸纳优秀的年轻人才。",
+      "pinyin": "Zhè jiā xīn gōngsī zhèngzài jījí xīnà yōuxiù de niánqīng réncái.",
+      "meaning": {
+        "vi": "Công ty mới này đang tích cực thu hút nhân tài trẻ xuất sắc.",
+        "en": "This new company is actively recruiting talented young professionals."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4506",
+    "hanzi": "心安理得",
+    "pinyin": "xīn'ān-lǐdé",
+    "meaning": {
+      "vi": "yên tâm vì thấy hợp lý; thanh thản không áy náy",
+      "en": "to feel at ease and justified; to have a clear conscience"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "靠自己努力赚来的钱，花起来才心安理得。",
+      "pinyin": "Kào zìjǐ nǔlì zhuàn lái de qián, huā qǐlái cái xīn'ān lǐdé.",
+      "meaning": {
+        "vi": "Tiền kiếm được nhờ chính nỗ lực của mình thì tiêu mới thấy yên tâm thanh thản.",
+        "en": "Money earned through your own hard work is spent with a clear conscience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4507",
+    "hanzi": "心病",
+    "pinyin": "xīnbìng",
+    "meaning": {
+      "vi": "tâm bệnh; nỗi lo lắng canh cánh trong lòng",
+      "en": "hidden worry; persistent anxiety; thorn in one's heart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事一直压在心里，成了他的心病。",
+      "pinyin": "Zhè jiàn shì yìzhí yā zài xīnlǐ, chéngle tā de xīnbìng.",
+      "meaning": {
+        "vi": "Chuyện này cứ đè nặng trong lòng, trở thành nỗi ám ảnh của anh ấy.",
+        "en": "This matter has weighed on his mind and become a persistent worry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4508",
+    "hanzi": "心肠",
+    "pinyin": "xīncháng",
+    "meaning": {
+      "vi": "lòng dạ; tấm lòng; tính nết",
+      "en": "heart; disposition; nature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "张奶奶心肠特别好，经常帮助邻居。",
+      "pinyin": "Zhāng nǎinai xīncháng tèbié hǎo, jīngcháng bāngzhù línjū.",
+      "meaning": {
+        "vi": "Bà Trương có tấm lòng đặc biệt tốt, thường xuyên giúp đỡ hàng xóm.",
+        "en": "Grandma Zhang is very kindhearted and often helps her neighbors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4509",
+    "hanzi": "新潮",
+    "pinyin": "xīncháo",
+    "meaning": {
+      "vi": "mốt mới; hợp thời trang; hiện đại",
+      "en": "trendy; fashionable; modern"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷虽然年纪大了，打扮却很新潮。",
+      "pinyin": "Yéye suīrán niánjì dà le, dǎban què hěn xīncháo.",
+      "meaning": {
+        "vi": "Tuy ông nội đã lớn tuổi rồi nhưng cách ăn mặc vẫn rất hiện đại hợp mốt.",
+        "en": "Although Grandpa is old, he dresses very trendily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4510",
+    "hanzi": "新陈代谢",
+    "pinyin": "xīnchén-dàixiè",
+    "meaning": {
+      "vi": "sự trao đổi chất; sự đổi mới thay thế",
+      "en": "metabolism; renewal of the old by the new"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坚持运动可以加快人体的新陈代谢。",
+      "pinyin": "Jiānchí yùndòng kěyǐ jiākuài réntǐ de xīnchén dàixiè.",
+      "meaning": {
+        "vi": "Kiên trì tập thể dục có thể đẩy nhanh quá trình trao đổi chất của cơ thể.",
+        "en": "Regular exercise can speed up the body's metabolism."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4511",
+    "hanzi": "薪酬",
+    "pinyin": "xīnchóu",
+    "meaning": {
+      "vi": "lương thưởng; thù lao",
+      "en": "pay; salary; remuneration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "求职时除了关注薪酬，还要看发展空间。",
+      "pinyin": "Qiúzhí shí chúle guānzhù xīnchóu, hái yào kàn fāzhǎn kōngjiān.",
+      "meaning": {
+        "vi": "Khi tìm việc, ngoài việc quan tâm đến lương thưởng thì còn phải xem cơ hội phát triển.",
+        "en": "When looking for a job, besides salary, you should also look at room for growth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4512",
+    "hanzi": "新春",
+    "pinyin": "xīnchūn",
+    "meaning": {
+      "vi": "đầu xuân; năm mới; Tết Nguyên Đán",
+      "en": "early spring; Lunar New Year"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新春佳节，大家聚在一起吃团圆饭。",
+      "pinyin": "Xīnchūn jiājié, dàjiā jù zài yìqǐ chī tuányuánfàn.",
+      "meaning": {
+        "vi": "Vào dịp năm mới đầu xuân, mọi người quây quần bên nhau ăn bữa cơm đoàn viên.",
+        "en": "During the New Year festival, everyone gathers together for a reunion dinner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4513",
+    "hanzi": "信贷",
+    "pinyin": "xìndài",
+    "meaning": {
+      "vi": "tín dụng; vay vốn ngân hàng",
+      "en": "credit; loans"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府出台了支持小微企业的信贷政策。",
+      "pinyin": "Zhèngfǔ chūtái le zhīchí xiǎowēi qǐyè de xìndài zhèngcè.",
+      "meaning": {
+        "vi": "Chính phủ đã ban hành chính sách tín dụng hỗ trợ doanh nghiệp nhỏ và siêu nhỏ.",
+        "en": "The government rolled out credit policies to support small and micro businesses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4514",
+    "hanzi": "心得",
+    "pinyin": "xīndé",
+    "meaning": {
+      "vi": "cảm nhận; kinh nghiệm rút ra (qua học tập, thực hành)",
+      "en": "what one has learned; insights; takeaways"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "活动结束后，大家坐下来交流学习心得。",
+      "pinyin": "Huódòng jiéshù hòu, dàjiā zuò xiàlái jiāoliú xuéxí xīndé.",
+      "meaning": {
+        "vi": "Sau khi hoạt động kết thúc, mọi người ngồi lại trao đổi kinh nghiệm học tập.",
+        "en": "After the event, everyone sat down to share what they had learned."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4515",
+    "hanzi": "腥",
+    "pinyin": "xīng",
+    "meaning": {
+      "vi": "tanh (mùi cá, thịt sống, máu)",
+      "en": "fishy; smelling of blood or raw meat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做鱼时加点姜，可以去掉鱼身上的腥味。",
+      "pinyin": "Zuò yú shí jiā diǎn jiāng, kěyǐ qùdiào yú shēnshàng de xīngwèi.",
+      "meaning": {
+        "vi": "Khi nấu cá cho thêm chút gừng có thể khử được mùi tanh của cá.",
+        "en": "Adding some ginger when cooking fish helps remove its fishy smell."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4516",
+    "hanzi": "心甘情愿",
+    "pinyin": "xīngān-qíngyuàn",
+    "meaning": {
+      "vi": "tự nguyện; cam tâm tình nguyện; sẵn lòng",
+      "en": "willingly; gladly; of one's own accord"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她心甘情愿地留在偏远山区支教。",
+      "pinyin": "Tā xīngān qíngyuàn de liú zài piānyuǎn shānqū zhījiào.",
+      "meaning": {
+        "vi": "Cô ấy cam tâm tình nguyện ở lại vùng núi hẻo lánh dạy học tình nguyện.",
+        "en": "She willingly stayed in the remote mountains to teach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4517",
+    "hanzi": "幸存",
+    "pinyin": "xìngcún",
+    "meaning": {
+      "vi": "sống sót; thoát chết",
+      "en": "to survive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在救援队的努力下，几名受困矿工幸存了下来。",
+      "pinyin": "Zài jiùyuánduì de nǔlì xià, jǐ míng shòukùn kuànggōng xìngcún le xiàlái.",
+      "meaning": {
+        "vi": "Nhờ nỗ lực của đội cứu hộ, mấy công nhân mỏ bị mắc kẹt đã sống sót.",
+        "en": "Thanks to the rescue team's efforts, several trapped miners survived."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4518",
+    "hanzi": "刑法",
+    "pinyin": "xíngfǎ",
+    "meaning": {
+      "vi": "luật hình sự; bộ luật hình sự",
+      "en": "criminal law; penal code"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "故意伤害他人身体健康属于触犯刑法的行为。",
+      "pinyin": "Gùyì shānghài tārén shēntǐ jiànkāng shǔyú chùfàn xíngfǎ de xíngwéi.",
+      "meaning": {
+        "vi": "Cố ý gây tổn hại sức khỏe người khác thuộc hành vi vi phạm luật hình sự.",
+        "en": "Intentionally harming someone's physical health violates criminal law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4519",
+    "hanzi": "兴奋剂",
+    "pinyin": "xīngfènjì",
+    "meaning": {
+      "vi": "chất kích thích; doping",
+      "en": "stimulant; doping drug"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在体育比赛中，运动员严禁使用兴奋剂。",
+      "pinyin": "Zài tǐyù bǐsài zhōng, yùndòngyuán yánjìn shǐyòng xīngfènjì.",
+      "meaning": {
+        "vi": "Trong thi đấu thể thao, vận động viên bị nghiêm cấm sử dụng chất kích thích.",
+        "en": "Athletes are strictly forbidden from using stimulants in sports competitions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4520",
+    "hanzi": "性感",
+    "pinyin": "xìnggǎn",
+    "meaning": {
+      "vi": "gợi cảm; quyến rũ",
+      "en": "sexy; sensual; alluring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她穿着一条黑色长裙，显得既优雅又性感。",
+      "pinyin": "Tā chuānzhe yì tiáo hēisè chángqún, xiǎnde jì yōuyǎ yòu xìnggǎn.",
+      "meaning": {
+        "vi": "Cô ấy mặc chiếc váy dài màu đen, trông vừa thanh lịch vừa quyến rũ.",
+        "en": "Wearing a long black dress, she looked both elegant and alluring."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4521",
+    "hanzi": "兴高采烈",
+    "pinyin": "xìnggāo-cǎiliè",
+    "meaning": {
+      "vi": "vui mừng hớn hở; phấn khởi rạng rỡ",
+      "en": "in high spirits; jubilant; delighted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们兴高采烈地跑进游乐园。",
+      "pinyin": "Háizimen xìnggāo cǎiliè de pǎo jìn yóulèyuán.",
+      "meaning": {
+        "vi": "Lũ trẻ vui mừng hớn hở chạy vào công viên giải trí.",
+        "en": "The children ran excitedly into the amusement park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4522",
+    "hanzi": "幸好",
+    "pinyin": "xìnghǎo",
+    "meaning": {
+      "vi": "may mà; may sao",
+      "en": "fortunately; luckily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "幸好我出门带了伞，不然就被雨淋湿了。",
+      "pinyin": "Xìnghǎo wǒ chūmén dài le sǎn, bùrán jiù bèi yǔ línshī le.",
+      "meaning": {
+        "vi": "May mà lúc ra ngoài tôi có mang ô, không thì đã bị mưa ướt hết rồi.",
+        "en": "Luckily I brought an umbrella when I went out, or I would have been soaked by the rain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4523",
+    "hanzi": "星级",
+    "pinyin": "xīngjí",
+    "meaning": {
+      "vi": "cấp sao; hạng sao (khách sạn, nhà hàng)",
+      "en": "star rating (of hotels, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们预订了一家靠近市中心的五星级酒店。",
+      "pinyin": "Wǒmen yùdìng le yì jiā kàojìn shìzhōngxīn de wǔxīngjí jiǔdiàn.",
+      "meaning": {
+        "vi": "Chúng tôi đã đặt một khách sạn năm sao gần trung tâm thành phố.",
+        "en": "We booked a five-star hotel near the city center."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4524",
+    "hanzi": "兴建",
+    "pinyin": "xīngjiàn",
+    "meaning": {
+      "vi": "xây dựng mới; khởi công xây dựng",
+      "en": "to build; to construct (new projects)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "市政府计划在城南兴建一座大型图书馆。",
+      "pinyin": "Shì zhèngfǔ jìhuà zài chéngnán xīngjiàn yí zuò dàxíng túshūguǎn.",
+      "meaning": {
+        "vi": "Chính quyền thành phố dự định xây dựng một thư viện lớn ở phía nam thành phố.",
+        "en": "The city government plans to build a large library in the south of the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4525",
+    "hanzi": "幸亏",
+    "pinyin": "xìngkuī",
+    "meaning": {
+      "vi": "may là; nhờ có",
+      "en": "fortunately; luckily; thanks to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "幸亏你及时提醒我，我差点儿忘了交作业。",
+      "pinyin": "Xìngkuī nǐ jíshí tíxǐng wǒ, wǒ chàdiǎnr wàngle jiāo zuòyè.",
+      "meaning": {
+        "vi": "May là bạn kịp thời nhắc tôi, tôi suýt nữa quên nộp bài tập.",
+        "en": "Luckily you reminded me in time; I almost forgot to turn in my homework."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4526",
+    "hanzi": "兴隆",
+    "pinyin": "xīnglóng",
+    "meaning": {
+      "vi": "hưng thịnh; phát đạt; làm ăn khấm khá",
+      "en": "prosperous; thriving; booming"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "祝您开张大吉，今后生意越来越兴隆！",
+      "pinyin": "Zhù nín kāizhāng dàjí, jīnhòu shēngyi yuèláiyuè xīnglóng!",
+      "meaning": {
+        "vi": "Chúc anh chị khai trương hồng phát, sau này buôn bán ngày càng phát đạt!",
+        "en": "Wishing you a great opening and increasingly thriving business ahead!"
+      }
+    }
+  },
+  {
+    "id": "hsk7_4527",
+    "hanzi": "幸免",
+    "pinyin": "xìngmiǎn",
+    "meaning": {
+      "vi": "may mắn thoát khỏi; thoát nạn",
+      "en": "to escape narrowly; to be spared"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那场大火烧毁了仓库，周围的商店也未能幸免。",
+      "pinyin": "Nà chǎng dàhuǒ shāohuǐ le cāngkù, zhōuwéi de shāngdiàn yě wèi néng xìngmiǎn.",
+      "meaning": {
+        "vi": "Vụ hỏa hoạn lớn đó đã thiêu rụi nhà kho, các cửa hàng xung quanh cũng không thoát khỏi.",
+        "en": "The fire destroyed the warehouse, and surrounding shops were not spared either."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4528",
+    "hanzi": "性命",
+    "pinyin": "xìngmìng",
+    "meaning": {
+      "vi": "tính mạng; mạng sống",
+      "en": "life"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "消防员冒着失去性命的危险救出了老人。",
+      "pinyin": "Xiāofángyuán màozhe shīqù xìngmìng de wēixiǎn jiùchū le lǎorén.",
+      "meaning": {
+        "vi": "Người lính cứu hỏa bất chấp nguy hiểm đến tính mạng để cứu cụ già ra ngoài.",
+        "en": "The firefighter risked losing his life to rescue the elderly person."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4529",
+    "hanzi": "醒目",
+    "pinyin": "xǐngmù",
+    "meaning": {
+      "vi": "nổi bật; dễ nhìn; bắt mắt",
+      "en": "eye-catching; conspicuous; prominent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路边的警示标志颜色十分醒目。",
+      "pinyin": "Lùbiān de jǐngshì biāozhì yánsè shífēn xǐngmù.",
+      "meaning": {
+        "vi": "Màu sắc của biển báo cảnh báo bên đường rất nổi bật dễ nhìn.",
+        "en": "The colors of the warning sign on the roadside are very eye-catching."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4530",
+    "hanzi": "性情",
+    "pinyin": "xìngqíng",
+    "meaning": {
+      "vi": "tính tình; tính cách; tâm tính",
+      "en": "temperament; disposition; nature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他性情温和，几乎从不跟别人发脾气。",
+      "pinyin": "Tā xìngqíng wēnhé, jīhū cóng bù gēn biérén fā píqi.",
+      "meaning": {
+        "vi": "Anh ấy tính tình ôn hòa, hầu như chưa bao giờ nổi nóng với người khác.",
+        "en": "He has a gentle temperament and almost never loses his temper with others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4531",
+    "hanzi": "星球",
+    "pinyin": "xīngqiú",
+    "meaning": {
+      "vi": "hành tinh; thiên thể (nói chung)",
+      "en": "planet; celestial body"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科学家们一直在寻找适合人类居住的星球。",
+      "pinyin": "Kēxuéjiāmen yìzhí zài xúnzhǎo shìhé rénlèi jūzhù de xīngqiú.",
+      "meaning": {
+        "vi": "Các nhà khoa học vẫn luôn tìm kiếm hành tinh phù hợp cho con người sinh sống.",
+        "en": "Scientists have long been searching for planets suitable for human habitation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4532",
+    "hanzi": "兴盛",
+    "pinyin": "xīngshèng",
+    "meaning": {
+      "vi": "hưng thịnh; phồn vinh; phát triển rực rỡ",
+      "en": "prosperous; flourishing; thriving"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "唐朝是中国历史上文化非常兴盛的时期。",
+      "pinyin": "Tángcháo shì Zhōngguó lìshǐ shàng wénhuà fēicháng xīngshèng de shíqī.",
+      "meaning": {
+        "vi": "Nhà Đường là thời kỳ văn hóa phát triển rất hưng thịnh trong lịch sử Trung Quốc.",
+        "en": "The Tang Dynasty was a very flourishing cultural period in Chinese history."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4533",
+    "hanzi": "刑事",
+    "pinyin": "xíngshì",
+    "meaning": {
+      "vi": "thuộc hình sự; về mặt hình sự",
+      "en": "criminal (law or case)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "情节特别严重的欺诈行为将追究刑事责任。",
+      "pinyin": "Qíngjié tèbié yánzhòng de qīzhà xíngwéi jiāng zhuījiū xíngshì zérèn.",
+      "meaning": {
+        "vi": "Hành vi lừa đảo có tình tiết đặc biệt nghiêm trọng sẽ bị truy cứu trách nhiệm hình sự.",
+        "en": "Particularly serious acts of fraud will be prosecuted for criminal liability."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4534",
+    "hanzi": "行使",
+    "pinyin": "xíngshǐ",
+    "meaning": {
+      "vi": "thực thi; sử dụng (quyền hạn, chức trách)",
+      "en": "to exercise (a right, power, or authority)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每位公民都有权利依法行使自己的投票权。",
+      "pinyin": "Měi wèi gōngmín dōu yǒu quánlì yīfǎ xíngshǐ zìjǐ de tóupiàoquán.",
+      "meaning": {
+        "vi": "Mỗi công dân đều có quyền thực thi quyền bỏ phiếu của mình theo đúng pháp luật.",
+        "en": "Every citizen has the right to exercise their right to vote in accordance with the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4535",
+    "hanzi": "姓氏",
+    "pinyin": "xìngshì",
+    "meaning": {
+      "vi": "họ; tên họ (dòng họ)",
+      "en": "surname; family name"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王、李、张是中国最常见的三个姓氏。",
+      "pinyin": "Wáng, Lǐ, Zhāng shì Zhōngguó zuì chángjiàn de sān gè xìngshì.",
+      "meaning": {
+        "vi": "Vương, Lý, Trương là ba họ phổ biến nhất ở Trung Quốc.",
+        "en": "Wang, Li, and Zhang are the three most common surnames in China."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4536",
+    "hanzi": "兴旺",
+    "pinyin": "xīngwàng",
+    "meaning": {
+      "vi": "hưng vượng; phát triển mạnh mẽ; thịnh vượng",
+      "en": "prosperous; thriving; vigorous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "祝你们全家身体健康，人丁兴旺。",
+      "pinyin": "Zhù nǐmen quánjiā shēntǐ jiànkāng, réndīng xīngwàng.",
+      "meaning": {
+        "vi": "Chúc cả gia đình bạn dồi dào sức khỏe, con cháu đông đúc thịnh vượng.",
+        "en": "Wishing your whole family good health and a thriving household."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4537",
+    "hanzi": "醒悟",
+    "pinyin": "xǐngwù",
+    "meaning": {
+      "vi": "tỉnh ngộ; nhận ra lẽ phải hoặc sai lầm",
+      "en": "to come to one's senses; to wake up to reality"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "直到吃了大亏，他才终于醒悟过来。",
+      "pinyin": "Zhídào chīle dà kuī, tā cái zhōngyú xǐngwù guòlái.",
+      "meaning": {
+        "vi": "Cho đến khi chịu thiệt lớn, anh ấy mới chịu tỉnh ngộ ra.",
+        "en": "He didn't come to his senses until after suffering a heavy loss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4538",
+    "hanzi": "星系",
+    "pinyin": "xīngxì",
+    "meaning": {
+      "vi": "hệ sao; thiên hà",
+      "en": "galaxy; star system"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "太阳系只是银河系这个大星系中的一小部分。",
+      "pinyin": "Tàiyángxì zhǐshì Yínhéxì zhège dà xīngxì zhōng de yì xiǎo bùfen.",
+      "meaning": {
+        "vi": "Hệ Mặt Trời chỉ là một phần nhỏ trong thiên hà lớn là dải Ngân Hà.",
+        "en": "The solar system is only a small part of the vast Milky Way galaxy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4539",
+    "hanzi": "行星",
+    "pinyin": "xíngxīng",
+    "meaning": {
+      "vi": "hành tinh",
+      "en": "planet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地球是太阳系中一颗围绕太阳运转的行星。",
+      "pinyin": "Dìqiú shì Tàiyángxì zhōng yì kē wéirào tàiyáng yùnzhuǎn de xíngxīng.",
+      "meaning": {
+        "vi": "Trái Đất là một hành tinh trong Hệ Mặt Trời quay quanh Mặt Trời.",
+        "en": "Earth is a planet in the solar system that orbits the Sun."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4540",
+    "hanzi": "猩猩",
+    "pinyin": "xīngxing",
+    "meaning": {
+      "vi": "đười ươi; tinh tinh",
+      "en": "orangutan; ape"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们最喜欢去动物园看聪明的大猩猩。",
+      "pinyin": "Háizimen zuì xǐhuan qù dòngwùyuán kàn cōngming de dà xīngxing.",
+      "meaning": {
+        "vi": "Lũ trẻ thích nhất là đến sở thú xem những chú khỉ đột thông minh.",
+        "en": "The children love going to the zoo to see the clever gorillas."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4541",
+    "hanzi": "形形色色",
+    "pinyin": "xíngxíngsèsè",
+    "meaning": {
+      "vi": "đủ loại; muôn hình muôn vẻ; đủ kiểu",
+      "en": "of all kinds; diverse; varied"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "火车站每天都有形形色色的人来来往往。",
+      "pinyin": "Huǒchēzhàn měitiān dōu yǒu xíngxíngsèsè de rén lái lái wǎng wǎng.",
+      "meaning": {
+        "vi": "Ở nhà ga mỗi ngày đều có đủ kiểu người qua lại tấp nập.",
+        "en": "Every day, people of all kinds come and go at the train station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4542",
+    "hanzi": "形影不离",
+    "pinyin": "xíngyǐng-bùlí",
+    "meaning": {
+      "vi": "không rời nửa bước; như hình với bóng",
+      "en": "inseparable (like a body and its shadow)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她们从小就是形影不离的好朋友。",
+      "pinyin": "Tāmen cóngxiǎo jiùshì xíngyǐng bùlí de hǎo péngyou.",
+      "meaning": {
+        "vi": "Họ từ nhỏ đã là đôi bạn thân như hình với bóng.",
+        "en": "They have been inseparable best friends since childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4543",
+    "hanzi": "行政",
+    "pinyin": "xíngzhèng",
+    "meaning": {
+      "vi": "hành chính; quản lý nhà nước",
+      "en": "administration; administrative"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在一家外企的行政部门工作了五年。",
+      "pinyin": "Tā zài yì jiā wàiqǐ de xíngzhèng bùmén gōngzuò le wǔ nián.",
+      "meaning": {
+        "vi": "Anh ấy đã làm việc ở bộ phận hành chính của một công ty nước ngoài năm năm.",
+        "en": "He has worked in the administrative department of a foreign company for five years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4544",
+    "hanzi": "兴致",
+    "pinyin": "xìngzhì",
+    "meaning": {
+      "vi": "hứng thú; tâm trạng vui thích",
+      "en": "interest; mood; zest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天累了一天，我实在没有兴致出去逛街。",
+      "pinyin": "Jīntiān lèi le yì tiān, wǒ shízài méiyǒu xìngzhì chūqù guàngjiē.",
+      "meaning": {
+        "vi": "Hôm nay mệt cả ngày rồi, tôi thực sự chẳng có hứng thú ra ngoài dạo phố.",
+        "en": "I'm exhausted today and really not in the mood to go out shopping."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4545",
+    "hanzi": "星座",
+    "pinyin": "xīngzuò",
+    "meaning": {
+      "vi": "chòm sao; cung hoàng đạo",
+      "en": "constellation; zodiac sign"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "很多年轻人聊天时喜欢问对方是什么星座。",
+      "pinyin": "Hěn duō niánqīng rén liáotiān shí xǐhuan wèn duìfāng shì shénme xīngzuò.",
+      "meaning": {
+        "vi": "Nhiều bạn trẻ khi trò chuyện thích hỏi đối phương thuộc cung hoàng đạo nào.",
+        "en": "Many young people like asking each other's zodiac sign when chatting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4546",
+    "hanzi": "心慌",
+    "pinyin": "xīnhuāng",
+    "meaning": {
+      "vi": "hoảng hốt; bối rối; hồi hộp lo sợ",
+      "en": "flustered; panicky; nervous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "临上台发言前，她紧张得有点儿心慌。",
+      "pinyin": "Lín shàngtái fāyán qián, tā jǐnzhāng de yǒudiǎnr xīnhuāng.",
+      "meaning": {
+        "vi": "Ngay trước khi lên sân khấu phát biểu, cô ấy căng thẳng đến mức hơi hoảng.",
+        "en": "Right before going onstage to speak, she was so nervous she felt a bit panicky."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4547",
+    "hanzi": "细腻",
+    "pinyin": "xìnì",
+    "meaning": {
+      "vi": "tinh tế; tỉ mỉ; mịn màng",
+      "en": "exquisite; delicate; fine and smooth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位作家对人物心理的描写非常细腻。",
+      "pinyin": "Zhè wèi zuòjiā duì rénwù xīnlǐ de miáoxiě fēicháng xìnì.",
+      "meaning": {
+        "vi": "Cách miêu tả tâm lý nhân vật của nhà văn này rất tinh tế.",
+        "en": "This writer's portrayal of the characters' psychology is very delicate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4548",
+    "hanzi": "信件",
+    "pinyin": "xìnjiàn",
+    "meaning": {
+      "vi": "thư tín; thư từ",
+      "en": "letters; mail; correspondence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "以前人们主要靠邮寄信件来保持联系。",
+      "pinyin": "Yǐqián rénmen zhǔyào kào yóujì xìnjiàn lái bǎochí liánxì.",
+      "meaning": {
+        "vi": "Trước đây người ta chủ yếu dựa vào việc gửi thư qua bưu điện để giữ liên lạc.",
+        "en": "In the past, people mainly kept in touch by mailing letters."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4549",
+    "hanzi": "心急如焚",
+    "pinyin": "xīnjí-rúfén",
+    "meaning": {
+      "vi": "nóng ruột như lửa đốt; lo lắng khôn nguôi",
+      "en": "burning with impatience; extremely anxious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子还没回家，父母在家里心急如焚。",
+      "pinyin": "Háizi hái méi huíjiā, fùmǔ zài jiālǐ xīnjí rúfén.",
+      "meaning": {
+        "vi": "Con vẫn chưa về nhà, bố mẹ ở nhà nóng ruột như lửa đốt.",
+        "en": "The child hadn't come home yet, and the parents were burning with anxiety at home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4550",
+    "hanzi": "心灵手巧",
+    "pinyin": "xīnlíng-shǒuqiǎo",
+    "meaning": {
+      "vi": "khéo tay; lanh trí; tài khéo",
+      "en": "clever and deft; nimble-fingered and quick-witted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶心灵手巧，织出来的毛衣又暖和又好看。",
+      "pinyin": "Nǎinai xīnlíng shǒuqiǎo, zhī chūlái de máoyī yòu nuǎnhuo yòu hǎokàn.",
+      "meaning": {
+        "vi": "Bà nội rất khéo tay, áo len bà đan vừa ấm vừa đẹp.",
+        "en": "Grandma is so clever and deft; the sweaters she knits are both warm and pretty."
+      }
+    }
+  }
+]

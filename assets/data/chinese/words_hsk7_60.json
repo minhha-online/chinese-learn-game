@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2951",
+    "hanzi": "拟定",
+    "pinyin": "nǐdìng",
+    "meaning": {
+      "vi": "soạn thảo; định ra",
+      "en": "to draw up; to draft; to formulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "团队已经拟定了明年的工作计划。",
+      "pinyin": "Tuánduì yǐjīng nǐdìng le míngnián de gōngzuò jìhuà.",
+      "meaning": {
+        "vi": "Đội ngũ đã soạn thảo xong kế hoạch công việc năm sau.",
+        "en": "The team has already drafted next year's work plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2952",
+    "hanzi": "捏",
+    "pinyin": "niē",
+    "meaning": {
+      "vi": "véo; nặn",
+      "en": "to pinch; to knead; to mold"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈正在厨房里教我捏饺子。",
+      "pinyin": "Māma zhèngzài chúfáng lǐ jiāo wǒ niē jiǎozi.",
+      "meaning": {
+        "vi": "Mẹ đang ở trong bếp dạy tôi nặn sủi cảo.",
+        "en": "Mom is in the kitchen teaching me how to shape dumplings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2953",
+    "hanzi": "逆境",
+    "pinyin": "nìjìng",
+    "meaning": {
+      "vi": "nghịch cảnh",
+      "en": "adversity; unfavorable circumstances"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在逆境中依然保持着乐观的心态。",
+      "pinyin": "Tā zài nìjìng zhōng yīrán bǎochí zhe lèguān de xīntài.",
+      "meaning": {
+        "vi": "Trong nghịch cảnh, anh ấy vẫn giữ được tâm thế lạc quan.",
+        "en": "He still maintains an optimistic mindset in adversity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2954",
+    "hanzi": "匿名",
+    "pinyin": "nìmíng",
+    "meaning": {
+      "vi": "ẩn danh; giấu tên",
+      "en": "anonymous; to remain anonymous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司昨天收到了一封匿名举报信。",
+      "pinyin": "Gōngsī zuótiān shōudào le yìfēng nìmíng jǔbào xìn.",
+      "meaning": {
+        "vi": "Hôm qua công ty đã nhận được một lá thư tố cáo ẩn danh.",
+        "en": "The company received an anonymous tip-off letter yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2955",
+    "hanzi": "拧",
+    "pinyin": "níng",
+    "meaning": {
+      "vi": "vặn; xoắn; vắt",
+      "en": "to wring; to twist"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "洗完脸后，他把湿毛巾拧干了。",
+      "pinyin": "Xǐwán liǎn hòu, tā bǎ shī máojīn nínggān le.",
+      "meaning": {
+        "vi": "Sau khi rửa mặt xong, anh ấy vắt khô chiếc khăn ướt.",
+        "en": "After washing his face, he wrung out the wet towel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2956",
+    "hanzi": "拧",
+    "pinyin": "nǐng",
+    "meaning": {
+      "vi": "vặn (nắp, ốc); vặn sai hướng; (đọc nìng: bướng)",
+      "en": "to turn; to screw; to twist awry; (as nìng: stubborn)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个瓶盖太紧了，我怎么也拧不开。",
+      "pinyin": "Zhège pínggài tài jǐn le, wǒ zěnme yě nǐng bù kāi.",
+      "meaning": {
+        "vi": "Cái nắp chai này chặt quá, tôi vặn kiểu gì cũng không mở được.",
+        "en": "This bottle cap is too tight; I can't twist it open no matter what."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2957",
+    "hanzi": "凝固",
+    "pinyin": "nínggù",
+    "meaning": {
+      "vi": "đông đặc; đông lại",
+      "en": "to solidify; to coagulate; to congeal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "气温降到零下以后，水面慢慢凝固了。",
+      "pinyin": "Qìwēn jiàngdào língxià yǐhòu, shuǐmiàn mànmàn nínggù le.",
+      "meaning": {
+        "vi": "Sau khi nhiệt độ xuống dưới không độ, mặt nước từ từ đóng băng lại.",
+        "en": "After the temperature dropped below zero, the water surface slowly solidified."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2958",
+    "hanzi": "凝结",
+    "pinyin": "níngjié",
+    "meaning": {
+      "vi": "ngưng tụ; kết lại",
+      "en": "to condense; to congeal; to crystallize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "早晨的草叶上凝结着晶莹的露珠。",
+      "pinyin": "Zǎochen de cǎoyè shàng níngjié zhe jīngyíng de lùzhū.",
+      "meaning": {
+        "vi": "Trên lá cỏ buổi sớm ngưng tụ những giọt sương trong suốt.",
+        "en": "Sparkling dewdrops condensed on the grass blades in the morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2959",
+    "hanzi": "宁静",
+    "pinyin": "níngjìng",
+    "meaning": {
+      "vi": "yên tĩnh; thanh bình",
+      "en": "peaceful; tranquil; serene"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "乡村的夜晚十分宁静，让人感到放松。",
+      "pinyin": "Xiāngcūn de yèwǎn shífēn níngjìng, ràng rén gǎndào fàngsōng.",
+      "meaning": {
+        "vi": "Buổi đêm ở làng quê rất yên bình, khiến người ta cảm thấy thư giãn.",
+        "en": "The countryside night is very tranquil and makes people feel relaxed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2960",
+    "hanzi": "凝聚",
+    "pinyin": "níngjù",
+    "meaning": {
+      "vi": "ngưng tụ; tập hợp; gắn kết",
+      "en": "to condense; to unite; to rally"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只有大家凝聚力量，才能克服眼前的困难。",
+      "pinyin": "Zhǐyǒu dàjiā níngjù lìliang, cáinéng kèfú yǎnqián de kùnnan.",
+      "meaning": {
+        "vi": "Chỉ khi mọi người tập hợp sức mạnh thì mới vượt qua được khó khăn trước mắt.",
+        "en": "Only by uniting our strength can we overcome the current difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2961",
+    "hanzi": "宁可",
+    "pinyin": "nìngkě",
+    "meaning": {
+      "vi": "thà; thà rằng",
+      "en": "would rather; preferably"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他宁可多花点时间，也要把工作做好。",
+      "pinyin": "Tā nìngkě duō huā diǎn shíjiān, yě yào bǎ gōngzuò zuòhǎo.",
+      "meaning": {
+        "vi": "Anh ấy thà tốn thêm chút thời gian cũng phải làm cho xong tốt công việc.",
+        "en": "He would rather spend more time to make sure the work is done well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2962",
+    "hanzi": "凝视",
+    "pinyin": "níngshì",
+    "meaning": {
+      "vi": "nhìn chằm chằm; chăm chú nhìn",
+      "en": "to gaze at; to stare intently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她站在窗边，久久地凝视着远方。",
+      "pinyin": "Tā zhàn zài chuāngbiān, jiǔjiǔ de níngshì zhe yuǎnfāng.",
+      "meaning": {
+        "vi": "Cô ấy đứng bên cửa sổ, nhìn chằm chằm về phương xa thật lâu.",
+        "en": "She stood by the window, gazing into the distance for a long time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2963",
+    "hanzi": "宁愿",
+    "pinyin": "nìngyuàn",
+    "meaning": {
+      "vi": "thà; thà là",
+      "en": "would rather; prefer to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我宁愿走路上班，也不想在路上堵车。",
+      "pinyin": "Wǒ nìngyuàn zǒulù shàngbān, yě bù xiǎng zài lùshàng dǔchē.",
+      "meaning": {
+        "vi": "Tôi thà đi bộ đi làm còn hơn là bị kẹt xe trên đường.",
+        "en": "I would rather walk to work than get stuck in traffic on the road."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2964",
+    "hanzi": "泥泞",
+    "pinyin": "nínìng",
+    "meaning": {
+      "vi": "lầy lội",
+      "en": "muddy; miry; slushy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下了一夜雨，山路变得非常泥泞。",
+      "pinyin": "Xià le yíyè yǔ, shānlù biànde fēicháng nínìng.",
+      "meaning": {
+        "vi": "Mưa suốt một đêm nên đường núi trở nên rất lầy lội.",
+        "en": "After raining all night, the mountain road became very muddy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2965",
+    "hanzi": "溺水",
+    "pinyin": "nìshuǐ",
+    "meaning": {
+      "vi": "chết đuối; đuối nước",
+      "en": "to drown; drowning"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暑假期间，家长要提醒孩子防止溺水。",
+      "pinyin": "Shǔjià qījiān, jiāzhǎng yào tíxǐng háizi fángzhǐ nìshuǐ.",
+      "meaning": {
+        "vi": "Trong dịp nghỉ hè, phụ huynh cần nhắc nhở con em phòng tránh đuối nước.",
+        "en": "During summer vacation, parents should remind children to prevent drowning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2966",
+    "hanzi": "泥潭",
+    "pinyin": "nítán",
+    "meaning": {
+      "vi": "vũng bùn; hoàn cảnh bế tắc",
+      "en": "quagmire; bog; predicament"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那家公司因为盲目投资，陷入了债务泥潭。",
+      "pinyin": "Nà jiā gōngsī yīnwèi mángmù tóuzī, xiànrù le zhàiwù nítán.",
+      "meaning": {
+        "vi": "Vì đầu tư mù quáng nên công ty đó đã rơi vào vũng lầy nợ nần.",
+        "en": "Because of blind investment, that company fell into a quagmire of debt."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2967",
+    "hanzi": "泥土",
+    "pinyin": "nítǔ",
+    "meaning": {
+      "vi": "đất; bùn đất",
+      "en": "soil; earth; dirt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨后的公园里散发着清新的泥土气息。",
+      "pinyin": "Yǔhòu de gōngyuán lǐ sànfā zhe qīngxīn de nítǔ qìxī.",
+      "meaning": {
+        "vi": "Trong công viên sau cơn mưa tỏa ra mùi đất tươi mát.",
+        "en": "After the rain, the park was filled with the fresh scent of soil."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2968",
+    "hanzi": "纽带",
+    "pinyin": "niǔdài",
+    "meaning": {
+      "vi": "mối liên kết; sợi dây liên kết",
+      "en": "tie; link; bond"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "文化交流是加深两国友谊的重要纽带。",
+      "pinyin": "Wénhuà jiāoliú shì jiāshēn liǎng guó yǒuyì de zhòngyào niǔdài.",
+      "meaning": {
+        "vi": "Giao lưu văn hóa là sợi dây liên kết quan trọng làm sâu sắc thêm tình hữu nghị giữa hai nước.",
+        "en": "Cultural exchange is an important bond for deepening friendship between the two countries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2969",
+    "hanzi": "纽扣",
+    "pinyin": "niǔkòu",
+    "meaning": {
+      "vi": "cúc áo; nút áo",
+      "en": "button"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我的衬衫上掉了一颗纽扣。",
+      "pinyin": "Wǒ de chènshān shàng diào le yìkē niǔkòu.",
+      "meaning": {
+        "vi": "Áo sơ mi của tôi bị rớt mất một chiếc cúc áo.",
+        "en": "A button fell off my shirt."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2970",
+    "hanzi": "扭曲",
+    "pinyin": "niǔqū",
+    "meaning": {
+      "vi": "bóp méo; làm sai lệch; vặn vẹo",
+      "en": "to distort; to twist; to warp"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请不要随意扭曲事实，误导大家。",
+      "pinyin": "Qǐng búyào suíyì niǔqū shìshí, wùdǎo dàjiā.",
+      "meaning": {
+        "vi": "Xin đừng tùy tiện bóp méo sự thật và gây hiểu lầm cho mọi người.",
+        "en": "Please do not casually distort the facts and mislead everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2971",
+    "hanzi": "扭头",
+    "pinyin": "niǔtóu",
+    "meaning": {
+      "vi": "quay đầu",
+      "en": "to turn one's head"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到有人叫他，他马上扭头看了一眼。",
+      "pinyin": "Tīngdào yǒurén jiào tā, tā mǎshàng niǔtóu kàn le yìyǎn.",
+      "meaning": {
+        "vi": "Nghe có người gọi mình, anh ấy lập tức quay đầu lại nhìn một cái.",
+        "en": "Hearing someone call him, he immediately turned his head to take a look."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2972",
+    "hanzi": "扭转",
+    "pinyin": "niǔzhuǎn",
+    "meaning": {
+      "vi": "xoay chuyển; đảo ngược",
+      "en": "to turn around; to reverse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家齐心协力，终于扭转了不利的局面。",
+      "pinyin": "Dàjiā qíxīn-xiélì, zhōngyú niǔzhuǎn le búlì de júmiàn.",
+      "meaning": {
+        "vi": "Mọi người đồng tâm hiệp lực, cuối cùng đã xoay chuyển được tình thế bất lợi.",
+        "en": "Working together with one heart, everyone finally turned around the unfavorable situation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2973",
+    "hanzi": "逆行",
+    "pinyin": "nìxíng",
+    "meaning": {
+      "vi": "đi ngược chiều; làm trái",
+      "en": "to go against traffic; to go in the opposite direction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在马路上逆行非常危险，容易发生事故。",
+      "pinyin": "Zài mǎlù shàng nìxíng fēicháng wēixiǎn, róngyì fāshēng shìgù.",
+      "meaning": {
+        "vi": "Đi ngược chiều trên đường rất nguy hiểm, dễ xảy ra tai nạn.",
+        "en": "Going against traffic on the road is very dangerous and easily causes accidents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2974",
+    "hanzi": "农场",
+    "pinyin": "nóngchǎng",
+    "meaning": {
+      "vi": "nông trại; trang trại",
+      "en": "farm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我们带孩子去郊外的农场采摘水果。",
+      "pinyin": "Zhōumò wǒmen dài háizi qù jiāowài de nóngchǎng cǎizhāi shuǐguǒ.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi đưa con đến nông trại ở ngoại ô hái trái cây.",
+        "en": "On the weekend we took the kids to a farm in the suburbs to pick fruit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2975",
+    "hanzi": "农历",
+    "pinyin": "nónglì",
+    "meaning": {
+      "vi": "âm lịch; nông lịch",
+      "en": "lunar calendar; traditional Chinese calendar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中秋节在每年的农历八月十五。",
+      "pinyin": "Zhōngqiūjié zài měinián de nónglì bāyuè shíwǔ.",
+      "meaning": {
+        "vi": "Tết Trung thu rơi vào ngày mười lăm tháng tám âm lịch hằng năm.",
+        "en": "The Mid-Autumn Festival falls on the fifteenth day of the eighth lunar month every year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2976",
+    "hanzi": "农民工",
+    "pinyin": "nóngmíngōng",
+    "meaning": {
+      "vi": "lao động nhập cư; công nhân xuất thân nông thôn",
+      "en": "migrant worker (from rural areas)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府出台了新政策，保障农民工的合法权益。",
+      "pinyin": "Zhèngfǔ chūtái le xīn zhèngcè, bǎozhàng nóngmíngōng de héfǎ quányì.",
+      "meaning": {
+        "vi": "Chính phủ đã ban hành chính sách mới để bảo đảm quyền lợi hợp pháp của lao động nhập cư.",
+        "en": "The government introduced new policies to protect the legitimate rights and interests of migrant workers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2977",
+    "hanzi": "浓缩",
+    "pinyin": "nóngsuō",
+    "meaning": {
+      "vi": "cô đặc; chắt lọc",
+      "en": "to concentrate; to condense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这瓶浓缩果汁需要加点水才能喝。",
+      "pinyin": "Zhè píng nóngsuō guǒzhī xūyào jiā diǎn shuǐ cáinéng hē.",
+      "meaning": {
+        "vi": "Chai nước ép cô đặc này cần pha thêm chút nước mới uống được.",
+        "en": "This bottle of concentrated juice needs to be diluted with water before drinking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2978",
+    "hanzi": "弄虚作假",
+    "pinyin": "nòngxū-zuòjiǎ",
+    "meaning": {
+      "vi": "làm giả; gian dối",
+      "en": "to practice fraud; to falsify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做生意要讲诚信，绝对不能弄虚作假。",
+      "pinyin": "Zuò shēngyi yào jiǎng chéngxìn, juéduì bùnéng nòngxū-zuòjiǎ.",
+      "meaning": {
+        "vi": "Làm ăn phải giữ chữ tín, tuyệt đối không được gian dối.",
+        "en": "In business one must value integrity and never resort to fraud."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2979",
+    "hanzi": "浓郁",
+    "pinyin": "nóngyù",
+    "meaning": {
+      "vi": "đậm đà; nồng nàn",
+      "en": "rich; strong (fragrance, flavor, color)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚进咖啡馆，就闻到一股浓郁的咖啡香味。",
+      "pinyin": "Gāng jìn kāfēiguǎn, jiù wéndào yìgǔ nóngyù de kāfēi xiāngwèi.",
+      "meaning": {
+        "vi": "Vừa bước vào quán cà phê đã ngửi thấy hương cà phê thơm nồng nàn.",
+        "en": "As soon as I entered the café, I smelled a rich aroma of coffee."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2980",
+    "hanzi": "浓重",
+    "pinyin": "nóngzhòng",
+    "meaning": {
+      "vi": "nặng; đậm; dày đặc",
+      "en": "thick; heavy; dense; strong"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他说话带着浓重的家乡口音，但很亲切。",
+      "pinyin": "Tā shuōhuà dài zhe nóngzhòng de jiāxiāng kǒuyīn, dàn hěn qīnqiè.",
+      "meaning": {
+        "vi": "Anh ấy nói chuyện mang giọng quê rất nặng nhưng rất thân thiện.",
+        "en": "He speaks with a heavy hometown accent, yet he is very warm and friendly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2981",
+    "hanzi": "暖烘烘",
+    "pinyin": "nuǎnhōnghōng",
+    "meaning": {
+      "vi": "ấm áp; ấm sực",
+      "en": "warm and cozy; pleasantly warm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外面虽然下着雪，但屋里暖烘烘的。",
+      "pinyin": "Wàimiàn suīrán xià zhe xuě, dàn wūlǐ nuǎnhōnghōng de.",
+      "meaning": {
+        "vi": "Bên ngoài tuy đang có tuyết rơi nhưng trong nhà ấm áp dễ chịu.",
+        "en": "Although it is snowing outside, it is warm and cozy inside the house."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2982",
+    "hanzi": "虐待",
+    "pinyin": "nüèdài",
+    "meaning": {
+      "vi": "ngược đãi; bạo hành",
+      "en": "to abuse; to maltreat; to mistreat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律严禁任何人虐待儿童或老人。",
+      "pinyin": "Fǎlǜ yánjìn rènhé rén nüèdài értóng huò lǎorén.",
+      "meaning": {
+        "vi": "Pháp luật nghiêm cấm bất kỳ ai ngược đãi trẻ em hoặc người già.",
+        "en": "The law strictly forbids anyone from abusing children or the elderly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2983",
+    "hanzi": "女方",
+    "pinyin": "nǚfāng",
+    "meaning": {
+      "vi": "phía nhà gái; bên nữ",
+      "en": "the woman's side; bride's side"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "婚礼的时间已经和女方家人商量好了。",
+      "pinyin": "Hūnlǐ de shíjiān yǐjīng hé nǚfāng jiārén shāngliang hǎo le.",
+      "meaning": {
+        "vi": "Thời gian tổ chức đám cưới đã được bàn bạc xong với gia đình nhà gái.",
+        "en": "The wedding date has already been discussed and agreed upon with the bride's family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2984",
+    "hanzi": "奴隶",
+    "pinyin": "núlì",
+    "meaning": {
+      "vi": "nô lệ",
+      "en": "slave"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该学会管理时间，而不是成为手机的奴隶。",
+      "pinyin": "Wǒmen yīnggāi xuéhuì guǎnlǐ shíjiān, ér búshì chéngwéi shǒujī de núlì.",
+      "meaning": {
+        "vi": "Chúng ta nên học cách quản lý thời gian chứ đừng trở thành nô lệ của điện thoại.",
+        "en": "We should learn to manage our time instead of becoming slaves to our phones."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2985",
+    "hanzi": "挪",
+    "pinyin": "nuó",
+    "meaning": {
+      "vi": "di chuyển; dịch chuyển; xoay xở",
+      "en": "to move; to shift; to divert (funds)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请你把椅子往旁边挪一点，让我过去。",
+      "pinyin": "Qǐng nǐ bǎ yǐzi wǎng pángbiān nuó yìdiǎn, ràng wǒ guòqù.",
+      "meaning": {
+        "vi": "Bạn vui lòng dịch cái ghế sang bên cạnh một chút cho tôi đi qua.",
+        "en": "Please move your chair slightly to the side so I can pass."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2986",
+    "hanzi": "诺言",
+    "pinyin": "nuòyán",
+    "meaning": {
+      "vi": "lời hứa; cam kết",
+      "en": "promise; pledge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "既然答应了别人，就一定要信守诺言。",
+      "pinyin": "Jìrán dāying le biérén, jiù yídìng yào xìnshǒu nuòyán.",
+      "meaning": {
+        "vi": "Đã hứa với người khác rồi thì nhất định phải giữ lời hứa.",
+        "en": "Since you promised others, you must keep your promise."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2987",
+    "hanzi": "女婿",
+    "pinyin": "nǚxu",
+    "meaning": {
+      "vi": "con rể",
+      "en": "son-in-law"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王阿姨的女婿不仅能干，而且非常孝顺。",
+      "pinyin": "Wáng āyí de nǚxu bùjǐn nénggàn, érqiě fēicháng xiàoshùn.",
+      "meaning": {
+        "vi": "Con rể của dì Vương không những giỏi giang mà còn rất hiếu thảo.",
+        "en": "Aunt Wang's son-in-law is not only capable, but also very filial."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2988",
+    "hanzi": "殴打",
+    "pinyin": "ōudǎ",
+    "meaning": {
+      "vi": "đánh đập; hành hung",
+      "en": "to beat up; to assault"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因在街头殴打他人被警察带走了。",
+      "pinyin": "Tā yīn zài jiētóu ōudǎ tārén bèi jǐngchá dàizǒu le.",
+      "meaning": {
+        "vi": "Anh ta bị cảnh sát đưa đi vì hành hung người khác trên phố.",
+        "en": "He was taken away by the police for assaulting someone on the street."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2989",
+    "hanzi": "呕吐",
+    "pinyin": "ǒutù",
+    "meaning": {
+      "vi": "nôn mửa; ói",
+      "en": "to vomit; to throw up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他吃了不干净的东西，晚上一直呕吐。",
+      "pinyin": "Tā chī le bù gānjìng de dōngxi, wǎnshang yìzhí ǒutù.",
+      "meaning": {
+        "vi": "Anh ấy ăn phải đồ không sạch nên buổi tối cứ nôn mửa mãi.",
+        "en": "He ate something unclean and kept vomiting all night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2990",
+    "hanzi": "趴",
+    "pinyin": "pā",
+    "meaning": {
+      "vi": "nằm sấp; cúi gục; bò",
+      "en": "to lie on one's stomach; to bend over; to lean on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中午累了，他喜欢趴在桌子上睡一会儿。",
+      "pinyin": "Zhōngwǔ lèi le, tā xǐhuan pā zài zhuōzi shàng shuì yíhuìr.",
+      "meaning": {
+        "vi": "Buổi trưa mệt rồi, anh ấy thích gục trên bàn ngủ một lát.",
+        "en": "When tired at noon, he likes to rest his head on the desk and take a short nap."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2991",
+    "hanzi": "拍板",
+    "pinyin": "pāibǎn",
+    "meaning": {
+      "vi": "chốt quyết định; quyết định dứt khoát",
+      "en": "to make the final decision; to give the go-ahead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个项目还要等经理最后拍板才能启动。",
+      "pinyin": "Zhège xiàngmù hái yào děng jīnglǐ zuìhòu pāibǎn cáinéng qǐdòng.",
+      "meaning": {
+        "vi": "Dự án này còn phải chờ giám đốc chốt quyết định cuối cùng mới có thể khởi động.",
+        "en": "This project still has to wait for the manager's final sign-off before launching."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2992",
+    "hanzi": "派别",
+    "pinyin": "pàibié",
+    "meaning": {
+      "vi": "phe phái; trường phái; nhánh",
+      "en": "faction; sect; school (of thought)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不同派别的学者对这个问题有不同的看法。",
+      "pinyin": "Bùtóng pàibié de xuézhě duì zhège wèntí yǒu bùtóng de kànfǎ.",
+      "meaning": {
+        "vi": "Các học giả thuộc những trường phái khác nhau có quan điểm khác nhau về vấn đề này.",
+        "en": "Scholars from different schools of thought have different views on this issue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2993",
+    "hanzi": "排查",
+    "pinyin": "páichá",
+    "meaning": {
+      "vi": "rà soát; kiểm tra để loại trừ",
+      "en": "to inspect and troubleshoot; to screen for hazards"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工作人员正在认真排查小区里的安全隐患。",
+      "pinyin": "Gōngzuò rényuán zhèngzài rènzhēn páichá xiǎoqū lǐ de ānquán yǐnhuàn.",
+      "meaning": {
+        "vi": "Nhân viên đang nghiêm túc rà soát các mối nguy cơ mất an toàn trong khu dân cư.",
+        "en": "Staff are carefully inspecting the residential complex for safety hazards."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2994",
+    "hanzi": "排斥",
+    "pinyin": "páichì",
+    "meaning": {
+      "vi": "bài trừ; loại bỏ; xa lánh",
+      "en": "to reject; to exclude; to repel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该尊重彼此的差异，不要排斥新同学。",
+      "pinyin": "Wǒmen yīnggāi zūnzhòng bǐcǐ de chāyì, búyào páichì xīn tóngxué.",
+      "meaning": {
+        "vi": "Chúng ta nên tôn trọng sự khác biệt của nhau, đừng xa lánh bạn học mới.",
+        "en": "We should respect each other's differences and not exclude new classmates."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2995",
+    "hanzi": "排行榜",
+    "pinyin": "páihángbǎng",
+    "meaning": {
+      "vi": "bảng xếp hạng",
+      "en": "ranking list; leaderboard; chart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本书连续三周位居畅销书排行榜第一名。",
+      "pinyin": "Zhè běn shū liánxù sān zhōu wèijū chàngxiāoshū páihángbǎng dì yī míng.",
+      "meaning": {
+        "vi": "Cuốn sách này ba tuần liên tiếp đứng đầu bảng xếp hạng sách bán chạy.",
+        "en": "This book has topped the bestseller list for three consecutive weeks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2996",
+    "hanzi": "徘徊",
+    "pinyin": "páihuái",
+    "meaning": {
+      "vi": "đi qua đi lại; do dự; lưỡng lự",
+      "en": "to pace back and forth; to linger; to hesitate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在考场门口徘徊了很久，显得有些紧张。",
+      "pinyin": "Tā zài kǎochǎng ménkǒu páihuái le hěn jiǔ, xiǎnde yǒuxiē jǐnzhāng.",
+      "meaning": {
+        "vi": "Anh ấy đi qua đi lại trước cửa phòng thi rất lâu, trông có vẻ hơi hồi hộp.",
+        "en": "He paced back and forth at the entrance of the exam room for a long time, looking somewhat nervous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2997",
+    "hanzi": "拍卖",
+    "pinyin": "pāimài",
+    "meaning": {
+      "vi": "đấu giá; bán đấu giá",
+      "en": "to auction; auction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅古画昨晚以高价成功拍卖了。",
+      "pinyin": "Zhè fú gǔhuà zuówǎn yǐ gāojià chénggōng pāimài le.",
+      "meaning": {
+        "vi": "Bức tranh cổ này tối qua đã được đấu giá thành công với mức giá cao.",
+        "en": "This ancient painting was successfully auctioned at a high price last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2998",
+    "hanzi": "派遣",
+    "pinyin": "pàiqiǎn",
+    "meaning": {
+      "vi": "phái đi; cử đi",
+      "en": "to dispatch; to send (personnel)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司决定派遣两名工程师去国外出差。",
+      "pinyin": "Gōngsī juédìng pàiqiǎn liǎng míng gōngchéngshī qù guówài chūchāi.",
+      "meaning": {
+        "vi": "Công ty quyết định cử hai kỹ sư đi công tác nước ngoài.",
+        "en": "The company decided to dispatch two engineers on a business trip abroad."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2999",
+    "hanzi": "牌照",
+    "pinyin": "páizhào",
+    "meaning": {
+      "vi": "giấy phép; biển số xe",
+      "en": "license; license plate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "买完新车后，要先去申请车辆牌照。",
+      "pinyin": "Mǎiwán xīnchē hòu, yào xiān qù shēnqǐng chēliàng páizhào.",
+      "meaning": {
+        "vi": "Sau khi mua xe mới, cần đi làm thủ tục xin biển số xe trước.",
+        "en": "After buying a new car, you need to apply for a license plate first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3000",
+    "hanzi": "判",
+    "pinyin": "pàn",
+    "meaning": {
+      "vi": "phán đoán; chấm (bài); xét xử",
+      "en": "to judge; to sentence; to grade (papers)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师昨天熬夜判完了全班的试卷。",
+      "pinyin": "Lǎoshī zuótiān áoyè pànwán le quánbān de shìjuàn.",
+      "meaning": {
+        "vi": "Hôm qua giáo viên thức khuya chấm xong toàn bộ bài thi của cả lớp.",
+        "en": "The teacher stayed up late last night to finish grading the whole class's exam papers."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3701",
+    "hanzi": "市值",
+    "pinyin": "shìzhí",
+    "meaning": {
+      "vi": "giá trị thị trường; vốn hóa thị trường",
+      "en": "market value; market capitalization"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家科技公司的市值去年翻了一倍。",
+      "pinyin": "Zhè jiā kējì gōngsī de shìzhí qùnián fānle yí bèi.",
+      "meaning": {
+        "vi": "Giá trị thị trường của công ty công nghệ này năm ngoái đã tăng gấp đôi.",
+        "en": "This tech company's market value doubled last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3702",
+    "hanzi": "时装",
+    "pinyin": "shízhuāng",
+    "meaning": {
+      "vi": "thời trang; quần áo mốt",
+      "en": "fashion; fashionable clothing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在巴黎看了一场春季时装秀。",
+      "pinyin": "Tā zài Bālí kànle yì chǎng chūnjì shízhuāngxiù.",
+      "meaning": {
+        "vi": "Cô ấy đã xem một buổi trình diễn thời trang mùa xuân ở Paris.",
+        "en": "She watched a spring fashion show in Paris."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3703",
+    "hanzi": "柿子",
+    "pinyin": "shìzi",
+    "meaning": {
+      "vi": "quả hồng",
+      "en": "persimmon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋天到了，树上的柿子又红又甜。",
+      "pinyin": "Qiūtiān dàole, shù shàng de shìzi yòu hóng yòu tián.",
+      "meaning": {
+        "vi": "Mùa thu đến rồi, quả hồng trên cây vừa đỏ vừa ngọt.",
+        "en": "Autumn has arrived, and the persimmons on the tree are red and sweet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3704",
+    "hanzi": "师资",
+    "pinyin": "shīzī",
+    "meaning": {
+      "vi": "đội ngũ giáo viên; lực lượng giảng dạy",
+      "en": "teaching staff; qualified teachers"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这所大学的师资力量非常雄厚。",
+      "pinyin": "Zhè suǒ dàxué de shīzī lìliàng fēicháng xiónghòu.",
+      "meaning": {
+        "vi": "Đội ngũ giảng viên của trường đại học này rất hùng hậu.",
+        "en": "This university has a very strong faculty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3705",
+    "hanzi": "失踪",
+    "pinyin": "shīzōng",
+    "meaning": {
+      "vi": "mất tích",
+      "en": "to go missing; to disappear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方正在全力寻找那名失踪的孩子。",
+      "pinyin": "Jǐngfāng zhèngzài quánlì xúnzhǎo nà míng shīzōng de háizi.",
+      "meaning": {
+        "vi": "Cảnh sát đang dốc hết sức tìm kiếm đứa trẻ mất tích đó.",
+        "en": "The police are making every effort to search for the missing child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3706",
+    "hanzi": "手册",
+    "pinyin": "shǒucè",
+    "meaning": {
+      "vi": "sổ tay; sách hướng dẫn",
+      "en": "handbook; manual"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "安装机器之前请先仔细阅读使用手册。",
+      "pinyin": "Ānzhuāng jīqì zhīqián qǐng xiān zǐxì yuèdú shǐyòng shǒucè.",
+      "meaning": {
+        "vi": "Trước khi lắp đặt máy, vui lòng đọc kỹ sổ tay hướng dẫn sử dụng.",
+        "en": "Please read the user manual carefully before installing the machine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3707",
+    "hanzi": "受宠若惊",
+    "pinyin": "shòuchǒng-ruòjīng",
+    "meaning": {
+      "vi": "được ưu ái mà cảm thấy ngỡ ngàng lo sợ; được sủng ái đến mức bất ngờ",
+      "en": "to be overwhelmed by an unexpected favor; deeply flattered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到领导这么表扬我，我真是受宠若惊。",
+      "pinyin": "Tīngdào lǐngdǎo zhème biǎoyáng wǒ, wǒ zhēn shì shòuchǒng-ruòjīng.",
+      "meaning": {
+        "vi": "Nghe lãnh đạo khen ngợi mình như vậy, tôi thật sự cảm thấy vinh hạnh đến ngỡ ngàng.",
+        "en": "Hearing the boss praise me like that, I was truly overwhelmed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3708",
+    "hanzi": "首创",
+    "pinyin": "shǒuchuàng",
+    "meaning": {
+      "vi": "lần đầu sáng tạo ra; khởi xướng đầu tiên",
+      "en": "to pioneer; to initiate; to create for the first time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这套教学方法是李老师在国内首创的。",
+      "pinyin": "Zhè tào jiàoxué fāngfǎ shì Lǐ lǎoshī zài guónèi shǒuchuàng de.",
+      "meaning": {
+        "vi": "Phương pháp giảng dạy này do cô Lý lần đầu sáng tạo ra trong nước.",
+        "en": "This teaching method was pioneered domestically by Teacher Li."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3709",
+    "hanzi": "受挫",
+    "pinyin": "shòucuò",
+    "meaning": {
+      "vi": "gặp trở ngại; bị thất bại",
+      "en": "to suffer a setback; to be frustrated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然创业初期受挫，但他没有放弃。",
+      "pinyin": "Suīrán chuàngyè chūqī shòucuò, dàn tā méiyǒu fàngqì.",
+      "meaning": {
+        "vi": "Tuy gặp thất bại ở giai đoạn đầu khởi nghiệp, nhưng anh ấy vẫn không bỏ cuộc.",
+        "en": "Although he suffered setbacks early in his business, he did not give up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3710",
+    "hanzi": "手动",
+    "pinyin": "shǒudòng",
+    "meaning": {
+      "vi": "thủ công; làm bằng tay",
+      "en": "manual; operated by hand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果自动模式坏了，你可以改为手动操作。",
+      "pinyin": "Rúguǒ zìdòng móshì huàile, nǐ kěyǐ gǎiwéi shǒudòng cāozuò.",
+      "meaning": {
+        "vi": "Nếu chế độ tự động bị hỏng, bạn có thể chuyển sang thao tác thủ công.",
+        "en": "If the automatic mode breaks, you can switch to manual operation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3711",
+    "hanzi": "首付",
+    "pinyin": "shǒufù",
+    "meaning": {
+      "vi": "tiền trả trước",
+      "en": "down payment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们存了五年钱，终于凑够了买房的首付。",
+      "pinyin": "Tāmen cúnle wǔ nián qián, zhōngyú còugòule mǎi fáng de shǒufù.",
+      "meaning": {
+        "vi": "Họ đã tiết kiệm năm năm, cuối cùng cũng gom đủ tiền trả trước mua nhà.",
+        "en": "They saved for five years and finally got enough for the down payment on a house."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3712",
+    "hanzi": "首府",
+    "pinyin": "shǒufǔ",
+    "meaning": {
+      "vi": "thủ phủ; thủ đô",
+      "en": "capital (of an autonomous region or province); capital city"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "拉萨是西藏自治区的首府。",
+      "pinyin": "Lāsà shì Xīzàng Zìzhìqū de shǒufǔ.",
+      "meaning": {
+        "vi": "Lhasa là thủ phủ của Khu tự trị Tây Tạng.",
+        "en": "Lhasa is the capital of the Tibet Autonomous Region."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3713",
+    "hanzi": "收复",
+    "pinyin": "shōufù",
+    "meaning": {
+      "vi": "thu hồi; giành lại (lãnh thổ)",
+      "en": "to recover; to recapture (lost territory)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过艰苦战斗，军队终于收复了失地。",
+      "pinyin": "Jīngguò jiānkǔ zhàndòu, jūnduì zhōngyú shōufùle shīdì.",
+      "meaning": {
+        "vi": "Sau cuộc chiến đấu gian khổ, quân đội cuối cùng đã giành lại vùng đất bị mất.",
+        "en": "After hard fighting, the army finally recaptured the lost territory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3714",
+    "hanzi": "收割",
+    "pinyin": "shōugē",
+    "meaning": {
+      "vi": "gặt hái; thu hoạch",
+      "en": "to harvest; to reap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "农民们正在田里忙着收割小麦。",
+      "pinyin": "Nóngmínmen zhèngzài tián lǐ mángzhe shōugē xiǎomài.",
+      "meaning": {
+        "vi": "Các bác nông dân đang bận rộn thu hoạch lúa mì ngoài đồng.",
+        "en": "The farmers are busy harvesting wheat in the fields."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3715",
+    "hanzi": "受害",
+    "pinyin": "shòuhài",
+    "meaning": {
+      "vi": "bị hại; chịu thiệt hại",
+      "en": "to suffer injury or damage; to be victimized"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场骗局让许多无辜的老人受害。",
+      "pinyin": "Zhè chǎng piànjú ràng xǔduō wúgū de lǎorén shòuhài.",
+      "meaning": {
+        "vi": "Vụ lừa đảo này đã khiến nhiều người già vô tội bị hại.",
+        "en": "This scam harmed many innocent elderly people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3716",
+    "hanzi": "受害人",
+    "pinyin": "shòuhàirén",
+    "meaning": {
+      "vi": "nạn nhân; người bị hại",
+      "en": "victim; injured party"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律必须保护受害人的合法权益。",
+      "pinyin": "Fǎlǜ bìxū bǎohù shòuhàirén de héfǎ quányì.",
+      "meaning": {
+        "vi": "Pháp luật phải bảo vệ quyền lợi hợp pháp của người bị hại.",
+        "en": "The law must protect the legitimate rights and interests of victims."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3717",
+    "hanzi": "守候",
+    "pinyin": "shǒuhòu",
+    "meaning": {
+      "vi": "chờ đợi; túc trực canh giữ",
+      "en": "to wait for; to keep watch over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "母亲一直守候在病床边照顾他。",
+      "pinyin": "Mǔqīn yìzhí shǒuhòu zài bìngchuáng biān zhàogù tā.",
+      "meaning": {
+        "vi": "Người mẹ luôn túc trực bên giường bệnh để chăm sóc anh ấy.",
+        "en": "His mother waited by his bedside all along to take care of him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3718",
+    "hanzi": "守护",
+    "pinyin": "shǒuhù",
+    "meaning": {
+      "vi": "bảo vệ; gìn giữ",
+      "en": "to guard; to protect; to watch over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "战士们日夜守护着祖国的边疆。",
+      "pinyin": "Zhànshìmen rìyè shǒuhùzhe zǔguó de biānjiāng.",
+      "meaning": {
+        "vi": "Các chiến sĩ ngày đêm bảo vệ biên cương của Tổ quốc.",
+        "en": "The soldiers guard the motherland's borders day and night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3719",
+    "hanzi": "受贿",
+    "pinyin": "shòuhuì",
+    "meaning": {
+      "vi": "nhận hối lộ",
+      "en": "to accept bribes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那名官员因受贿被判处了十年徒刑。",
+      "pinyin": "Nà míng guānyuán yīn shòuhuì bèi pànchǔle shí nián túxíng.",
+      "meaning": {
+        "vi": "Viên chức đó bị kết án mười năm tù vì tội nhận hối lộ.",
+        "en": "That official was sentenced to ten years in prison for accepting bribes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3720",
+    "hanzi": "手脚",
+    "pinyin": "shǒujiǎo",
+    "meaning": {
+      "vi": "tay chân; hành động lén lút",
+      "en": "hands and feet; movement; underhanded trick"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天天气太冷，她的手脚总是冰凉的。",
+      "pinyin": "Dōngtiān tiānqì tài lěng, tā de shǒujiǎo zǒngshì bīngliáng de.",
+      "meaning": {
+        "vi": "Mùa đông trời quá lạnh, tay chân cô ấy lúc nào cũng lạnh ngắt.",
+        "en": "In winter the weather is so cold that her hands and feet are always icy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3721",
+    "hanzi": "受惊",
+    "pinyin": "shòujīng",
+    "meaning": {
+      "vi": "bị hoảng sợ; giật mình",
+      "en": "to be frightened; to be startled"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "突然响起的雷声让小狗受惊了。",
+      "pinyin": "Tūrán xiǎngqǐ de léishēng ràng xiǎogǒu shòujīngle.",
+      "meaning": {
+        "vi": "Tiếng sấm vang lên đột ngột làm chú chó con hoảng sợ.",
+        "en": "The sudden clap of thunder frightened the puppy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3722",
+    "hanzi": "收据",
+    "pinyin": "shōujù",
+    "meaning": {
+      "vi": "biên lai; giấy biên nhận",
+      "en": "receipt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "交完学费后，请记得保管好收据。",
+      "pinyin": "Jiāowán xuéfèi hòu, qǐng jìde bǎoguǎn hǎo shōujù.",
+      "meaning": {
+        "vi": "Sau khi đóng học phí xong, xin hãy nhớ giữ kỹ biên lai.",
+        "en": "After paying tuition, please remember to keep the receipt."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3723",
+    "hanzi": "受苦",
+    "pinyin": "shòukǔ",
+    "meaning": {
+      "vi": "chịu khổ; chịu cực",
+      "en": "to suffer hardships; to have a hard time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷年轻时受苦太多，现在终于能享福了。",
+      "pinyin": "Yéye niánqīng shí shòukǔ tài duō, xiànzài zhōngyú néng xiǎngfúle.",
+      "meaning": {
+        "vi": "Ông nội hồi trẻ chịu khổ quá nhiều, bây giờ cuối cùng cũng được hưởng phúc rồi.",
+        "en": "Grandpa suffered so much when he was young, and now he can finally enjoy life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3724",
+    "hanzi": "受理",
+    "pinyin": "shòulǐ",
+    "meaning": {
+      "vi": "thụ lý; tiếp nhận xử lý (đơn, vụ án)",
+      "en": "to accept and hear (a case); to process (an application)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法院已经正式受理了这起合同纠纷案。",
+      "pinyin": "Fǎyuàn yǐjīng zhèngshì shòulǐle zhè qǐ hétong jiūfēn'àn.",
+      "meaning": {
+        "vi": "Tòa án đã chính thức thụ lý vụ án tranh chấp hợp đồng này.",
+        "en": "The court has formally accepted this contract dispute case."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3725",
+    "hanzi": "收敛",
+    "pinyin": "shōuliǎn",
+    "meaning": {
+      "vi": "thu lại; kiềm chế; bớt lại",
+      "en": "to restrain oneself; to tone down; to withdraw"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他知道自己错了，脾气也收敛了不少。",
+      "pinyin": "Tā zhīdào zìjǐ cuòle, píqi yě shōuliǎnle bùshǎo.",
+      "meaning": {
+        "vi": "Anh ấy biết mình sai rồi, tính khí cũng kiềm chế hơn không ít.",
+        "en": "He knew he was wrong and restrained his temper quite a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3726",
+    "hanzi": "收留",
+    "pinyin": "shōuliú",
+    "meaning": {
+      "vi": "cưu mang; cho ở nhờ",
+      "en": "to take in; to shelter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "好心的阿姨收留了那只流浪猫。",
+      "pinyin": "Hǎoxīn de āyí shōuliúle nà zhī liúlàngmāo.",
+      "meaning": {
+        "vi": "Một cô tốt bụng đã cưu mang con mèo hoang đó.",
+        "en": "The kind lady took in the stray cat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3727",
+    "hanzi": "收买",
+    "pinyin": "shōumǎi",
+    "meaning": {
+      "vi": "mua chuộc; lôi kéo bằng lợi ích",
+      "en": "to buy over; to bribe; to win over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他企图用钱收买证人，但遭到了拒绝。",
+      "pinyin": "Tā qǐtú yòng qián shōumǎi zhèngrén, dàn zāodàole jùjué.",
+      "meaning": {
+        "vi": "Hắn ta toan dùng tiền mua chuộc nhân chứng nhưng đã bị từ chối.",
+        "en": "He tried to bribe the witness with money, but was refused."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3728",
+    "hanzi": "首脑",
+    "pinyin": "shǒunǎo",
+    "meaning": {
+      "vi": "người đứng đầu; nguyên thủ",
+      "en": "head (of state or organization); leader"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多国首脑将出席下周的国际会议。",
+      "pinyin": "Duō guó shǒunǎo jiāng chūxí xià zhōu de guójì huìyì.",
+      "meaning": {
+        "vi": "Nguyên thủ nhiều nước sẽ tham dự hội nghị quốc tế vào tuần tới.",
+        "en": "Heads of state from several countries will attend next week's international conference."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3729",
+    "hanzi": "手帕",
+    "pinyin": "shǒupà",
+    "meaning": {
+      "vi": "khăn tay",
+      "en": "handkerchief"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她从包里拿出一块手帕擦了擦眼泪。",
+      "pinyin": "Tā cóng bāo lǐ náchū yí kuài shǒupà cāle ca yǎnlèi.",
+      "meaning": {
+        "vi": "Cô ấy lấy một chiếc khăn tay từ trong túi ra lau nước mắt.",
+        "en": "She took a handkerchief from her bag and wiped her tears."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3730",
+    "hanzi": "首批",
+    "pinyin": "shǒupī",
+    "meaning": {
+      "vi": "đợt đầu tiên; lô đầu tiên",
+      "en": "first batch; initial group"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "首批救援物资已经运抵灾区。",
+      "pinyin": "Shǒupī jiùyuán wùzī yǐjīng yùndǐ zāiqū.",
+      "meaning": {
+        "vi": "Đợt vật tư cứu trợ đầu tiên đã được vận chuyển tới vùng bị thiên tai.",
+        "en": "The first batch of relief supplies has arrived in the disaster area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3731",
+    "hanzi": "受骗",
+    "pinyin": "shòupiàn",
+    "meaning": {
+      "vi": "bị lừa; mắc lừa",
+      "en": "to be deceived; to be cheated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "陌生人发来的链接不要点，以免受骗。",
+      "pinyin": "Mòshēngrén fālái de liànjiē bú yào diǎn, yǐmiǎn shòupiàn.",
+      "meaning": {
+        "vi": "Đừng bấm vào đường link do người lạ gửi tới kẻo bị lừa.",
+        "en": "Do not click on links sent by strangers lest you get scammed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3732",
+    "hanzi": "手枪",
+    "pinyin": "shǒuqiāng",
+    "meaning": {
+      "vi": "súng ngắn",
+      "en": "pistol; handgun"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "执勤警察按规定配备了手枪。",
+      "pinyin": "Zhíqín jǐngchá àn guīdìng pèibèile shǒuqiāng.",
+      "meaning": {
+        "vi": "Cảnh sát làm nhiệm vụ được trang bị súng ngắn theo quy định.",
+        "en": "On-duty police officers are equipped with handguns according to regulations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3733",
+    "hanzi": "授权",
+    "pinyin": "shòuquán",
+    "meaning": {
+      "vi": "ủy quyền; trao quyền",
+      "en": "to authorize; to empower; to grant permission"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "未经作者授权，任何人不得转载此文。",
+      "pinyin": "Wèijīng zuòzhě shòuquán, rènhé rén bùdé zhuǎnzǎi cǐ wén.",
+      "meaning": {
+        "vi": "Chưa có sự cho phép của tác giả, không ai được đăng lại bài viết này.",
+        "en": "Without the author's authorization, no one may reprint this article."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3734",
+    "hanzi": "首饰",
+    "pinyin": "shǒushì",
+    "meaning": {
+      "vi": "trang sức; đồ nữ trang",
+      "en": "jewelry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "母亲把结婚时的首饰一直珍藏在盒子里。",
+      "pinyin": "Mǔqīn bǎ jiéhūn shí de shǒushì yìzhí zhēncáng zài hézi lǐ.",
+      "meaning": {
+        "vi": "Mẹ luôn cất giữ cẩn thận bộ trang sức cưới trong hộp.",
+        "en": "My mother has always treasured her wedding jewelry in a box."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3735",
+    "hanzi": "收视率",
+    "pinyin": "shōushìlǜ",
+    "meaning": {
+      "vi": "tỷ suất người xem (truyền hình)",
+      "en": "TV ratings; viewership rate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部纪录片播出后，收视率一路上升。",
+      "pinyin": "Zhè bù jìlùpiàn bōchū hòu, shōushìlǜ yílù shàngshēng.",
+      "meaning": {
+        "vi": "Sau khi bộ phim tài liệu này phát sóng, tỷ suất người xem liên tục tăng.",
+        "en": "After this documentary aired, its ratings rose steadily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3736",
+    "hanzi": "收缩",
+    "pinyin": "shōusuō",
+    "meaning": {
+      "vi": "co lại; thu hẹp",
+      "en": "to contract; to shrink; to scale back"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了降低风险，公司决定收缩部分业务。",
+      "pinyin": "Wèile jiàngdī fēngxiǎn, gōngsī juédìng shōusuō bùfen yèwù.",
+      "meaning": {
+        "vi": "Để giảm thiểu rủi ro, công ty quyết định thu hẹp một phần hoạt động kinh doanh.",
+        "en": "To reduce risk, the company decided to scale back part of its business."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3737",
+    "hanzi": "手头",
+    "pinyin": "shǒutóu",
+    "meaning": {
+      "vi": "trong tay; đang có (tiền bạc, công việc)",
+      "en": "on hand; at one's disposal (money or work)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我手头有点紧，下个月再还你钱吧。",
+      "pinyin": "Wǒ shǒutóu yǒudiǎn jǐn, xià ge yuè zài huán nǐ qián ba.",
+      "meaning": {
+        "vi": "Dạo này tôi hơi kẹt tiền, tháng sau trả bạn nhé.",
+        "en": "I'm a bit short on cash right now; I'll pay you back next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3738",
+    "hanzi": "手腕",
+    "pinyin": "shǒuwàn",
+    "meaning": {
+      "vi": "cổ tay; thủ đoạn; tài xoay xở",
+      "en": "wrist; tact; stratagem; resourcefulness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他打球时不小心扭伤了右手腕。",
+      "pinyin": "Tā dǎqiú shí bù xiǎoxīn niǔshāngle yòu shǒuwàn.",
+      "meaning": {
+        "vi": "Lúc chơi bóng anh ấy không cẩn thận bị bong gân cổ tay phải.",
+        "en": "He accidentally sprained his right wrist while playing ball."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3739",
+    "hanzi": "首席",
+    "pinyin": "shǒuxí",
+    "meaning": {
+      "vi": "đứng đầu; chủ chốt; trưởng",
+      "en": "chief; principal; seat of honor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她被任命为公司的首席设计师。",
+      "pinyin": "Tā bèi rènmìng wéi gōngsī de shǒuxí shèjìshī.",
+      "meaning": {
+        "vi": "Cô ấy được bổ nhiệm làm nhà thiết kế trưởng của công ty.",
+        "en": "She was appointed chief designer of the company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3740",
+    "hanzi": "守信",
+    "pinyin": "shǒuxìn",
+    "meaning": {
+      "vi": "giữ chữ tín; đáng tin",
+      "en": "to keep one's promise; trustworthy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做生意最重要的是诚实守信。",
+      "pinyin": "Zuò shēngyì zuì zhòngyào de shì chéngshí shǒuxìn.",
+      "meaning": {
+        "vi": "Làm ăn quan trọng nhất là trung thực và giữ chữ tín.",
+        "en": "The most important thing in business is to be honest and keep one's word."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3741",
+    "hanzi": "收养",
+    "pinyin": "shōuyǎng",
+    "meaning": {
+      "vi": "nhận nuôi (con nuôi)",
+      "en": "to adopt (a child)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这对夫妇依法收养了一名可爱的女孩。",
+      "pinyin": "Zhè duì fūfù yīfǎ shōuyǎngle yì míng kě'ài de nǚhái.",
+      "meaning": {
+        "vi": "Cặp vợ chồng này đã nhận nuôi hợp pháp một bé gái đáng yêu.",
+        "en": "The couple legally adopted a lovely girl."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3742",
+    "hanzi": "受益",
+    "pinyin": "shòuyì",
+    "meaning": {
+      "vi": "được lợi; hưởng lợi",
+      "en": "to benefit; to profit from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项新政策让很多年轻家庭从中受益。",
+      "pinyin": "Zhè xiàng xīn zhèngcè ràng hěn duō niánqīng jiātíng cóngzhōng shòuyì.",
+      "meaning": {
+        "vi": "Chính sách mới này giúp nhiều gia đình trẻ được hưởng lợi.",
+        "en": "This new policy benefits many young families."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3743",
+    "hanzi": "手艺",
+    "pinyin": "shǒuyì",
+    "meaning": {
+      "vi": "tay nghề; kỹ nghệ thủ công",
+      "en": "craftsmanship; workmanship; skill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老木匠的手艺非常精湛。",
+      "pinyin": "Zhè wèi lǎo mùjiang de shǒuyì fēicháng jīngzhàn.",
+      "meaning": {
+        "vi": "Tay nghề của bác thợ mộc già này vô cùng điêu luyện.",
+        "en": "This old carpenter's craftsmanship is exquisite."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3744",
+    "hanzi": "受益匪浅",
+    "pinyin": "shòuyì-fěiqiǎn",
+    "meaning": {
+      "vi": "thu được lợi ích rất nhiều; học hỏi được nhiều",
+      "en": "to benefit a great deal; to gain considerably"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听了教授的讲座，大家都受益匪浅。",
+      "pinyin": "Tīngle jiàoshòu de jiǎngzuò, dàjiā dōu shòuyì-fěiqiǎn.",
+      "meaning": {
+        "vi": "Nghe buổi diễn thuyết của giáo sư, ai nấy đều học hỏi được rất nhiều.",
+        "en": "After listening to the professor's lecture, everyone benefited greatly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3745",
+    "hanzi": "收音机",
+    "pinyin": "shōuyīnjī",
+    "meaning": {
+      "vi": "máy radio; đài phát thanh",
+      "en": "radio"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外公每天早上都喜欢打开收音机听新闻。",
+      "pinyin": "Wàigōng měitiān zǎoshang dōu xǐhuan dǎkāi shōuyīnjī tīng xīnwén.",
+      "meaning": {
+        "vi": "Ông ngoại mỗi sáng đều thích bật đài nghe tin tức.",
+        "en": "Grandpa likes to turn on the radio every morning to listen to the news."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3746",
+    "hanzi": "授予",
+    "pinyin": "shòuyǔ",
+    "meaning": {
+      "vi": "trao tặng; phong tặng (danh hiệu, huân chương)",
+      "en": "to award; to confer (a title or honor)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校授予他优秀毕业生的荣誉称号。",
+      "pinyin": "Xuéxiào shòuyǔ tā yōuxiù bìyèshēng de róngyù chēnghào.",
+      "meaning": {
+        "vi": "Nhà trường trao tặng cho anh ấy danh hiệu cựu sinh viên xuất sắc.",
+        "en": "The school conferred upon him the honorary title of outstanding graduate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3747",
+    "hanzi": "手掌",
+    "pinyin": "shǒuzhǎng",
+    "meaning": {
+      "vi": "lòng bàn tay; bàn tay",
+      "en": "palm (of the hand)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "上台演讲前，紧张得他手掌都出汗了。",
+      "pinyin": "Shàngtái yǎnjiǎng qián, jǐnzhāng de tā shǒuzhǎng dōu chūhànle.",
+      "meaning": {
+        "vi": "Trước khi lên sân khấu diễn thuyết, anh ấy căng thẳng đến mức lòng bàn tay đổ mồ hôi.",
+        "en": "Before going on stage to speak, he was so nervous that his palms were sweating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3748",
+    "hanzi": "收支",
+    "pinyin": "shōuzhī",
+    "meaning": {
+      "vi": "thu chi; khoản thu và chi",
+      "en": "income and expenditure; revenue and expenses"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们需要记账，确保每个月的收支平衡。",
+      "pinyin": "Wǒmen xūyào jìzhàng, quèbǎo měi ge yuè de shōuzhī pínghéng.",
+      "meaning": {
+        "vi": "Chúng ta cần ghi chép chi tiêu để đảm bảo thu chi hàng tháng cân bằng.",
+        "en": "We need to keep accounts to make sure income and expenses balance every month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3749",
+    "hanzi": "守株待兔",
+    "pinyin": "shǒuzhū-dàitù",
+    "meaning": {
+      "vi": "ôm cây chờ thỏ; ngồi chờ may mắn",
+      "en": "to wait by a tree stump for a hare; to wait idly for a stroke of luck"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "机会要靠自己争取，不能守株待兔。",
+      "pinyin": "Jīhuì yào kào zìjǐ zhēngqǔ, bùnéng shǒuzhū-dàitù.",
+      "meaning": {
+        "vi": "Cơ hội phải tự mình giành lấy, không thể ngồi chờ may mắn.",
+        "en": "Opportunities must be earned through effort; you cannot just wait for luck."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3750",
+    "hanzi": "受罪",
+    "pinyin": "shòuzuì",
+    "meaning": {
+      "vi": "chịu khổ; chịu tội; vất vả",
+      "en": "to endure hardship; to suffer; to have a rough time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这么热的天还要排队，真是让人受罪。",
+      "pinyin": "Zhème rè de tiān hái yào páiduì, zhēn shì ràng rén shòuzuì.",
+      "meaning": {
+        "vi": "Trời nóng thế này mà còn phải xếp hàng, đúng là khổ sở thật.",
+        "en": "Having to wait in line on such a hot day is really miserable."
+      }
+    }
+  }
+]

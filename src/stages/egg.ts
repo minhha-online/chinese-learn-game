@@ -553,7 +553,7 @@ function build(): void {
     show('eggs', 3.4, -2.8, { size: 1.1 }); put('hen', 5.1, -2.9, 'cheer', -.6); put('mei', 2.1, -2.4, 'cheer', .6); put('ba', .3, -3, 'wave', -.5); put('pigsy', -1.4, -2.7, 'cheer', .5); put('ma', -2.9, -3.4, 'cheer', .3); put('dog', 4.6, -5.2, 'cheer'); put('cat', .9, -1.6, '', .4);
   }) });
   add({ id: 'ea_end', step: {
-    who: 'pigsy', say: V('“Lần đầu tiên trong đời ta vô tội!” Bát Giới rưng rưng ăn trứng. Câu hỏi nào cũng do bạn tự đặt!', '“For the first time in my life, I am innocent!” Pigsy eats his egg with tears in his eyes. And you built every question yourself!'),
+    who: 'pigsy', say: V('“Lần đầu tiên trong đời ta vô tội!” Bát Giới rưng rưng ăn trứng. Câu hỏi nào cũng do bạn tự đặt!', '“Innocent, for once in my life!” Pigsy eats his egg in tears. And you built every question yourself!'),
     card: () => wonCard([...CHAPTER1, ...CHAPTER2], g), read: true, enter: () => { place(0, 5); gather(); for (const k of ['ba', 'pigsy', 'dog', 'cat'] as const) folk[k]!.mood = 'cheer'; put('mei', -.4, -3.2, 'cheer'); sfx.win(); },
     buttons: () => [{ text: V('Về làng', 'Back to the village'), key: 'Enter', press: () => { save.at.egg = 'done'; delete save.at.egg_clues; leave(); } }],
   } });
