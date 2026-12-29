@@ -71,17 +71,33 @@ HSK 7 to 9 waits: its word files are about a third done.
 ## Notes from each session
 (Newest first. Results of the Morning Gate and the user's own words go here.)
 
-### Sessions 7 to 9: where the work stands (2026-12-29)
+### Sessions 8 and 9: where the work stands (2026-12-29)
 Written for whoever continues, from any account. Check `git log origin/main` first: newer notes above this one win.
-- **Stage 7, Who Ate the Egg?:** built and reviewed, its corrections are being made in the session that wrote this. On `main` door 七 is still closed and `src/stages/egg.ts` is a placeholder. Do not start it again: it arrives as one merge.
 - **Stage 8, the boss and the movie:** written but not reviewed. The work is on the branch `stage-8`; read `design/boss-handover.md` there for what is left. The session that wrote this has stopped working on it, so anyone may continue it there. The mouth in the village on `main` still says "not yet".
 - **Session 9, look back:** needs the user's real Morning Gate results from later days. Nobody may make them up. Not started.
-- **Free to work on meanwhile:** the word corrections below (Antigravity), and playing Stages 1 to 6.
+- **Free to work on meanwhile:** the word corrections below (Antigravity), and playing Stages 1 to 7.
 
 **The boss, as decided** (so that nothing on `main` works against it)
 - The Word-Eater swallows the player into a dark theatre with a paper screen. Six rounds of three tests; each bites away what is needed right then (the light, the bridge, the sound, the friends, the game's own help), and 18 of the player's weakest words bring it back. Only words that were tested before are asked.
 - A lost round goes back to its own start, and nothing won is lost.
 - The mouth opens when all seven doors are finished, because the movie tells all seven stages. 再见 is written from memory after the movie.
+
+### Session 7 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- Door 七 is open: somebody ate the egg, and everybody looks at Pigsy. For once he is innocent. The player builds the questions from boards, asks four suspects, reads their answers in a notebook, and says in Chinese who did it.
+- 25 words: 猫 狗 桌子 椅子 在 里 外边 杯子 有 没有 东西 这 那, then 谁 什么 哪儿 吗 了 不 看见 知道 问 说 对 哪个. 19 tests, with a rest between the chapters.
+- The boards make 108 sentences, each with or without 吗. What the game says about each one is in `src/game/egg.ts`, and a test holds all 216 answers, written by hand. Only a word that is really misused counts as a slip.
+- Only one suspect says anything untrue, and the clues leave only him. Wrong accusations cost nothing.
+
+**Choices made while building**
+- 什么 and 谁 with 吗 are good Chinese: 你看见了什么吗？ asks "did you see anything?". The game says so and counts no slip.
+- 你看见了谁？ and 你吃了鸡蛋吗？ are accepted. People more often say 你看见谁了？ and 你吃鸡蛋了吗？; the game never calls that order wrong. A native speaker should judge it.
+- 有 没有 东西 and 这 那 are on two cards, because five words did not fit a phone.
+- On a phone the notebook folds to one line while a question is on the scroll.
+
+**Not checked**
+- On a real phone, and the voice by a native speaker. All suspects share one voice.
+- The Vietnamese and the new Hán Việt readings by the user, and how long a chapter takes.
 
 ### Session 6 (2026-12-29): built, waiting for the user to play
 **What there is now**
