@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3951",
+    "hanzi": "坦言",
+    "pinyin": "tǎnyán",
+    "meaning": {
+      "vi": "nói thẳng; thẳng thắn thừa nhận",
+      "en": "to say frankly; to admit candidly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他坦言自己对这个新领域还不够了解。",
+      "pinyin": "Tā tǎnyán zìjǐ duì zhège xīn lǐngyù hái bú gòu liǎojiě.",
+      "meaning": {
+        "vi": "Anh ấy thẳng thắn thừa nhận mình vẫn chưa hiểu rõ về lĩnh vực mới này.",
+        "en": "He frankly admitted that he does not yet know enough about this new field."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3952",
+    "hanzi": "毯子",
+    "pinyin": "tǎnzi",
+    "meaning": {
+      "vi": "tấm chăn mỏng; tấm thảm nhỏ",
+      "en": "blanket; rug"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚上有点儿凉，睡觉的时候记得盖条毯子。",
+      "pinyin": "Wǎnshang yǒudiǎnr liáng, shuìjiào de shíhou jìde gài tiáo tǎnzi.",
+      "meaning": {
+        "vi": "Buổi tối hơi se lạnh, lúc ngủ nhớ đắp cái chăn mỏng nhé.",
+        "en": "It is a bit chilly at night, so remember to cover up with a blanket when you sleep."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3953",
+    "hanzi": "淘",
+    "pinyin": "táo",
+    "meaning": {
+      "vi": "đãi, vo (gạo); săn tìm (đồ tốt giá rẻ)",
+      "en": "to wash/rinse (rice); to pan (gold); to hunt for bargains"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末她最喜欢去旧书店淘自己喜欢的书。",
+      "pinyin": "Zhōumò tā zuì xǐhuan qù jiùshūdiàn táo zìjǐ xǐhuan de shū.",
+      "meaning": {
+        "vi": "Cuối tuần cô ấy thích nhất đi hiệu sách cũ săn tìm những quyển sách mình thích.",
+        "en": "On weekends she loves hunting for books she likes at secondhand bookstores."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3954",
+    "hanzi": "讨",
+    "pinyin": "tǎo",
+    "meaning": {
+      "vi": "đòi; xin; gây ra (sự yêu/ghét); thảo phạt",
+      "en": "to ask for; to demand; to incur; to send troops against"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这孩子嘴甜又有礼貌，特别讨人喜欢。",
+      "pinyin": "Zhè háizi zuǐ tián yòu yǒu lǐmào, tèbié tǎo rén xǐhuan.",
+      "meaning": {
+        "vi": "Đứa trẻ này khéo miệng lại lễ phép, rất được mọi người yêu mến.",
+        "en": "This child is sweet-tongued and polite, making them very likable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3955",
+    "hanzi": "掏腰包",
+    "pinyin": "tāo yāobāo",
+    "meaning": {
+      "vi": "móc hầu bao; tự bỏ tiền túi",
+      "en": "to dig into one's own pocket; to pay out of pocket"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天是我的生日，这顿饭我来掏腰包。",
+      "pinyin": "Jīntiān shì wǒ de shēngrì, zhè dùn fàn wǒ lái tāo yāobāo.",
+      "meaning": {
+        "vi": "Hôm nay là sinh nhật tôi, bữa cơm này để tôi móc hầu bao nhé.",
+        "en": "Today is my birthday, so I will foot the bill for this meal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3956",
+    "hanzi": "逃避",
+    "pinyin": "táobì",
+    "meaning": {
+      "vi": "trốn tránh; né tránh",
+      "en": "to evade; to avoid; to shirk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "逃避问题解决不了任何困难。",
+      "pinyin": "Táobì wèntí jiějué bù liǎo rènhé kùnnan.",
+      "meaning": {
+        "vi": "Trốn tránh vấn đề không giải quyết được bất kỳ khó khăn nào.",
+        "en": "Avoiding problems cannot solve any difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3957",
+    "hanzi": "陶瓷",
+    "pinyin": "táocí",
+    "meaning": {
+      "vi": "gốm sứ; đồ gốm sứ",
+      "en": "ceramics; pottery and porcelain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆里展出了很多精美的古代陶瓷。",
+      "pinyin": "Bówùguǎn lǐ zhǎnchū le hěn duō jīngměi de gǔdài táocí.",
+      "meaning": {
+        "vi": "Trong bảo tàng trưng bày rất nhiều đồ gốm sứ cổ tinh xảo.",
+        "en": "Many exquisite ancient ceramics are on display in the museum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3958",
+    "hanzi": "讨好",
+    "pinyin": "tǎohǎo",
+    "meaning": {
+      "vi": "lấy lòng; nịnh bợ",
+      "en": "to curry favor with; to flatter; to please"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他为了升职，总是想办法讨好领导。",
+      "pinyin": "Tā wèile shēngzhí, zǒngshì xiǎng bànfǎ tǎohǎo lǐngdǎo.",
+      "meaning": {
+        "vi": "Để được thăng chức, anh ta lúc nào cũng tìm cách lấy lòng sếp.",
+        "en": "To get promoted, he is always trying to curry favor with the boss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3959",
+    "hanzi": "讨价还价",
+    "pinyin": "tǎojià-huánjià",
+    "meaning": {
+      "vi": "mặc cả; trả giá",
+      "en": "to haggle; to bargain over prices"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在市场买东西时，妈妈特别擅长讨价还价。",
+      "pinyin": "Zài shìchǎng mǎi dōngxi shí, māma tèbié shàncháng tǎojià-huánjià.",
+      "meaning": {
+        "vi": "Khi mua đồ ở chợ, mẹ tôi đặc biệt giỏi mặc cả.",
+        "en": "When shopping at the market, Mom is especially good at bargaining."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3960",
+    "hanzi": "逃生",
+    "pinyin": "táoshēng",
+    "meaning": {
+      "vi": "thoát nạn; thoát thân",
+      "en": "to escape with one's life; emergency escape"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大楼的每一层都有清晰的逃生通道指示牌。",
+      "pinyin": "Dàlóu de měi yì céng dōu yǒu qīngxī de táoshēng tōngdào zhǐshìpái.",
+      "meaning": {
+        "vi": "Mỗi tầng của tòa nhà đều có biển chỉ dẫn lối thoát hiểm rõ ràng.",
+        "en": "Every floor of the building has clear emergency exit signs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3961",
+    "hanzi": "滔滔不绝",
+    "pinyin": "tāotāo-bùjué",
+    "meaning": {
+      "vi": "nói thao thao bất tuyệt không dứt",
+      "en": "to talk incessantly; flowing eloquently without pause"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一提到足球，他就能滔滔不绝地说上半天。",
+      "pinyin": "Yì tídào zúqiú, tā jiù néng tāotāo-bùjué de shuōshàng bàntiān.",
+      "meaning": {
+        "vi": "Hễ nhắc tới bóng đá là anh ấy có thể nói thao thao bất tuyệt cả buổi.",
+        "en": "As soon as football comes up, he can talk nonstop for ages."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3962",
+    "hanzi": "逃亡",
+    "pinyin": "táowáng",
+    "meaning": {
+      "vi": "trốn chạy lưu vong; bỏ trốn",
+      "en": "to flee; to go into exile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "战争爆发后，许多家庭被迫背井离乡去逃亡。",
+      "pinyin": "Zhànzhēng bàofā hòu, xǔduō jiātíng bèipò bèijǐng-líxiāng qù táowáng.",
+      "meaning": {
+        "vi": "Sau khi chiến tranh bùng nổ, nhiều gia đình buộc phải rời quê hương chạy nạn.",
+        "en": "After the war broke out, many families were forced to leave their homes and flee."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3963",
+    "hanzi": "陶冶",
+    "pinyin": "táoyě",
+    "meaning": {
+      "vi": "trau dồi; hun đúc (tính tình, tâm hồn)",
+      "en": "to cultivate; to mold (one's character or taste)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学习音乐和绘画能够很好地陶冶情操。",
+      "pinyin": "Xuéxí yīnyuè hé huìhuà nénggòu hěn hǎo de táoyě qíngcāo.",
+      "meaning": {
+        "vi": "Học âm nhạc và hội họa có thể giúp nuôi dưỡng tâm hồn rất tốt.",
+        "en": "Studying music and painting is a great way to cultivate refined taste."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3964",
+    "hanzi": "陶醉",
+    "pinyin": "táozuì",
+    "meaning": {
+      "vi": "say mê; đắm chìm; ngây ngất",
+      "en": "to be intoxicated by; to revel in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都深深陶醉在美妙的小提琴声中。",
+      "pinyin": "Dàjiā dōu shēnshēn táozuì zài měimiào de xiǎotíqín shēng zhōng.",
+      "meaning": {
+        "vi": "Mọi người đều say sưa đắm chìm trong tiếng đàn vĩ cầm tuyệt đẹp.",
+        "en": "Everyone was deeply intoxicated by the wonderful sound of the violin."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3965",
+    "hanzi": "特此",
+    "pinyin": "tècǐ",
+    "meaning": {
+      "vi": "nay đặc biệt (dùng trong văn bản thông báo, cảm ơn)",
+      "en": "hereby (formal, used in notices or statements)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因系统维护，明天暂停服务，特此通知。",
+      "pinyin": "Yīn xìtǒng wéihù, míngtiān zàntíng fúwù, tècǐ tōngzhī.",
+      "meaning": {
+        "vi": "Do bảo trì hệ thống nên ngày mai tạm ngừng dịch vụ, nay xin thông báo.",
+        "en": "Due to system maintenance, service will be suspended tomorrow; we hereby give notice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3966",
+    "hanzi": "特例",
+    "pinyin": "tèlì",
+    "meaning": {
+      "vi": "trường hợp ngoại lệ; trường hợp đặc biệt",
+      "en": "special case; exception"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这是公司的统一规定，不能为谁开特例。",
+      "pinyin": "Zhè shì gōngsī de tǒngyī guīdìng, bù néng wèi shéi kāi tèlì.",
+      "meaning": {
+        "vi": "Đây là quy định chung của công ty, không thể tạo ngoại lệ cho ai cả.",
+        "en": "This is a uniform company policy, and no exception can be made for anyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3967",
+    "hanzi": "腾",
+    "pinyin": "téng",
+    "meaning": {
+      "vi": "bốc lên; nhường chỗ; thu xếp (thời gian, không gian)",
+      "en": "to rise; to make room; to free up (time/space)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我下周终于能腾出两天时间陪家人旅游了。",
+      "pinyin": "Wǒ xià zhōu zhōngyú néng téngchū liǎng tiān shíjiān péi jiārén lǚyóu le.",
+      "meaning": {
+        "vi": "Tuần sau tôi cuối cùng cũng thu xếp được hai ngày đi du lịch cùng gia đình.",
+        "en": "Next week I can finally free up two days to travel with my family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3968",
+    "hanzi": "疼爱",
+    "pinyin": "téng'ài",
+    "meaning": {
+      "vi": "yêu thương chiều chuộng",
+      "en": "to love dearly; to dote on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外公外婆从小就特别疼爱这个小孙女。",
+      "pinyin": "Wàigōng wàipó cóngxiǎo jiù tèbié téng'ài zhège xiǎo sūnnǚ.",
+      "meaning": {
+        "vi": "Ông bà ngoại từ nhỏ đã rất yêu thương chiều chuộng cô cháu gái này.",
+        "en": "Her maternal grandparents have doted on this little granddaughter since she was small."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3969",
+    "hanzi": "藤蔓",
+    "pinyin": "téngwàn",
+    "meaning": {
+      "vi": "dây leo; cành dây leo",
+      "en": "vine; creeper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "院子的围墙上爬满了绿色的藤蔓。",
+      "pinyin": "Yuànzi de wéiqiáng shàng pámǎn le lǜsè de téngwàn.",
+      "meaning": {
+        "vi": "Trên bức tường bao quanh sân phủ kín dây leo xanh.",
+        "en": "The yard wall is completely covered with green vines."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3970",
+    "hanzi": "特权",
+    "pinyin": "tèquán",
+    "meaning": {
+      "vi": "đặc quyền",
+      "en": "privilege; special right"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在法律面前人人平等，没有任何人享有特权。",
+      "pinyin": "Zài fǎlǜ miànqián rénrén píngděng, méiyǒu rènhé rén xiǎngyǒu tèquán.",
+      "meaning": {
+        "vi": "Trước pháp luật mọi người đều bình đẳng, không ai có đặc quyền cả.",
+        "en": "Everyone is equal before the law, and no one enjoys special privileges."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3971",
+    "hanzi": "特邀",
+    "pinyin": "tèyāo",
+    "meaning": {
+      "vi": "mời đặc biệt; khách mời đặc biệt",
+      "en": "to specially invite; specially invited"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她作为特邀嘉宾出席了这次文化交流活动。",
+      "pinyin": "Tā zuòwéi tèyāo jiābīn chūxí le zhè cì wénhuà jiāoliú huódòng.",
+      "meaning": {
+        "vi": "Cô ấy tham dự sự kiện giao lưu văn hóa lần này với tư cách khách mời đặc biệt.",
+        "en": "She attended this cultural exchange event as a specially invited guest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3972",
+    "hanzi": "特制",
+    "pinyin": "tèzhì",
+    "meaning": {
+      "vi": "chế tạo riêng; làm đặc biệt",
+      "en": "specially made; custom-made"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这是店里用秘方特制的辣酱，味道很好。",
+      "pinyin": "Zhè shì diànlǐ yòng mìfāng tèzhì de làjiàng, wèidào hěn hǎo.",
+      "meaning": {
+        "vi": "Đây là tương ớt được quán làm riêng theo công thức bí truyền, vị rất ngon.",
+        "en": "This is chili sauce specially made by the shop with a secret recipe, and it tastes great."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3973",
+    "hanzi": "特质",
+    "pinyin": "tèzhì",
+    "meaning": {
+      "vi": "đặc tính; phẩm chất riêng biệt",
+      "en": "trait; distinctive quality; characteristic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "耐心和细心是一位优秀设计师的重要特质。",
+      "pinyin": "Nàixīn hé xìxīn shì yí wèi yōuxiù shèjìshī de zhòngyào tèzhì.",
+      "meaning": {
+        "vi": "Kiên nhẫn và tỉ mỉ là phẩm chất quan trọng của một nhà thiết kế giỏi.",
+        "en": "Patience and attentiveness are important traits of an excellent designer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3974",
+    "hanzi": "剃",
+    "pinyin": "tì",
+    "meaning": {
+      "vi": "cạo (tóc, râu)",
+      "en": "to shave"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸每天早上洗完脸后都会把胡子剃干净。",
+      "pinyin": "Bàba měitiān zǎoshang xǐwán liǎn hòu dōu huì bǎ húzi tì gānjìng.",
+      "meaning": {
+        "vi": "Sáng nào bố rửa mặt xong cũng cạo râu sạch sẽ.",
+        "en": "Every morning after washing his face, Dad shaves his beard clean."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3975",
+    "hanzi": "舔",
+    "pinyin": "tiǎn",
+    "meaning": {
+      "vi": "liếm",
+      "en": "to lick"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小女孩高兴地舔着手里的草莓冰淇淋。",
+      "pinyin": "Xiǎonǚhái gāoxìng de tiǎnzhe shǒulǐ de cǎoméi bīngqílín.",
+      "meaning": {
+        "vi": "Cô bé vui vẻ liếm cây kem dâu tây trên tay.",
+        "en": "The little girl happily licked the strawberry ice cream in her hand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3976",
+    "hanzi": "填补",
+    "pinyin": "tiánbǔ",
+    "meaning": {
+      "vi": "bù đắp; lấp đầy (khoảng trống, thiếu hụt)",
+      "en": "to fill (a vacancy/gap); to make up for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项新研究成功填补了该领域的空白。",
+      "pinyin": "Zhè xiàng xīn yánjiū chénggōng tiánbǔ le gāi lǐngyù de kòngbái.",
+      "meaning": {
+        "vi": "Nghiên cứu mới này đã lấp đầy thành công khoảng trống trong lĩnh vực đó.",
+        "en": "This new study successfully filled a gap in the field."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3977",
+    "hanzi": "天长地久",
+    "pinyin": "tiāncháng-dìjiǔ",
+    "meaning": {
+      "vi": "trời dài đất lâu; bền vững vĩnh cửu",
+      "en": "everlasting; enduring as long as heaven and earth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "真挚的友谊可以天长地久。",
+      "pinyin": "Zhēnzhì de yǒuyì kěyǐ tiāncháng-dìjiǔ.",
+      "meaning": {
+        "vi": "Tình bạn chân thành có thể bền lâu mãi mãi.",
+        "en": "Sincere friendship can last forever."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3978",
+    "hanzi": "填充",
+    "pinyin": "tiánchōng",
+    "meaning": {
+      "vi": "nhồi vào; đổ vào; lấp đầy",
+      "en": "to fill; to stuff; to pad"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个枕头里面填充了柔软的棉花。",
+      "pinyin": "Zhège zhěntou lǐmiàn tiánchōng le róuruǎn de miánhua.",
+      "meaning": {
+        "vi": "Bên trong chiếc gối này được nhồi bông mềm mại.",
+        "en": "The inside of this pillow is stuffed with soft cotton."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3979",
+    "hanzi": "天敌",
+    "pinyin": "tiāndí",
+    "meaning": {
+      "vi": "thiên địch; kẻ thù tự nhiên",
+      "en": "natural enemy; predator"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "青蛙是很多农业害虫的天敌。",
+      "pinyin": "Qīngwā shì hěn duō nóngyè hàichóng de tiāndí.",
+      "meaning": {
+        "vi": "Ếch là thiên địch của nhiều loài sâu hại nông nghiệp.",
+        "en": "Frogs are the natural enemies of many agricultural pests."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3980",
+    "hanzi": "天地",
+    "pinyin": "tiāndì",
+    "meaning": {
+      "vi": "trời đất; thế giới; không gian rộng mở",
+      "en": "heaven and earth; the world; realm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大雪过后，天地之间一片洁白。",
+      "pinyin": "Dàxuě guòhòu, tiāndì zhījiān yí piàn jiébái.",
+      "meaning": {
+        "vi": "Sau trận tuyết lớn, giữa trời đất là một màu trắng xóa.",
+        "en": "After the heavy snow, everything between heaven and earth was pure white."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3981",
+    "hanzi": "天鹅",
+    "pinyin": "tiān'é",
+    "meaning": {
+      "vi": "thiên nga",
+      "en": "swan"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几只雪白的天鹅在平静的湖面上慢慢游着。",
+      "pinyin": "Jǐ zhī xuěbái de tiān'é zài píngjìng de húmiàn shàng mànmàn yóuzhe.",
+      "meaning": {
+        "vi": "Mấy con thiên nga trắng muốt đang chậm rãi bơi trên mặt hồ phẳng lặng.",
+        "en": "Several snow-white swans are swimming slowly across the calm lake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3982",
+    "hanzi": "天分",
+    "pinyin": "tiānfèn",
+    "meaning": {
+      "vi": "năng khiếu; tài năng thiên bẩm",
+      "en": "natural gift; aptitude; talent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小明在弹钢琴方面很有天分。",
+      "pinyin": "Xiǎo Míng zài tán gāngqín fāngmiàn hěn yǒu tiānfèn.",
+      "meaning": {
+        "vi": "Tiểu Minh rất có năng khiếu về chơi đàn piano.",
+        "en": "Xiao Ming has a great natural gift for playing the piano."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3983",
+    "hanzi": "天赋",
+    "pinyin": "tiānfù",
+    "meaning": {
+      "vi": "trời phú; tài năng bẩm sinh",
+      "en": "innate talent; natural gift; endowed by nature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "成功不仅需要天赋，更需要长期的努力。",
+      "pinyin": "Chénggōng bùjǐn xūyào tiānfù, gèng xūyào chángqī de nǔlì.",
+      "meaning": {
+        "vi": "Thành công không chỉ cần tài năng bẩm sinh mà còn cần nỗ lực lâu dài.",
+        "en": "Success requires not only natural talent, but even more so long-term effort."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3984",
+    "hanzi": "天花板",
+    "pinyin": "tiānhuābǎn",
+    "meaning": {
+      "vi": "trần nhà; mức trần (giới hạn cao nhất)",
+      "en": "ceiling; upper limit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这间客厅的天花板很高，显得非常宽敞。",
+      "pinyin": "Zhè jiān kètīng de tiānhuābǎn hěn gāo, xiǎnde fēicháng kuānchang.",
+      "meaning": {
+        "vi": "Trần nhà của phòng khách này rất cao, trông vô cùng rộng rãi.",
+        "en": "The ceiling of this living room is high, making it look very spacious."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3985",
+    "hanzi": "添加剂",
+    "pinyin": "tiānjiājì",
+    "meaning": {
+      "vi": "chất phụ gia",
+      "en": "additive (especially food additive)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "买零食时，我通常会看看配料表里的添加剂。",
+      "pinyin": "Mǎi língshí shí, wǒ tōngcháng huì kànkan pèiliàobiǎo lǐ de tiānjiājì.",
+      "meaning": {
+        "vi": "Khi mua đồ ăn vặt, tôi thường xem các chất phụ gia trong bảng thành phần.",
+        "en": "When buying snacks, I usually check the additives in the ingredient list."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3986",
+    "hanzi": "田间",
+    "pinyin": "tiánjiān",
+    "meaning": {
+      "vi": "ngoài ruộng; đồng áng",
+      "en": "in the fields; farmland"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天来了，农民们开始在田间忙碌起来。",
+      "pinyin": "Chūntiān lái le, nóngmínmen kāishǐ zài tiánjiān mánglù qǐlái.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, người nông dân bắt đầu bận rộn ngoài đồng ruộng.",
+        "en": "Spring has come, and the farmers are getting busy in the fields."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3987",
+    "hanzi": "天经地义",
+    "pinyin": "tiānjīng-dìyì",
+    "meaning": {
+      "vi": "lẽ đương nhiên; hoàn toàn chính đáng",
+      "en": "perfectly justified; as natural as can be"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母辛勤工作，子女孝敬父母是天经地义的事。",
+      "pinyin": "Fùmǔ xīnqín gōngzuò, zǐnǚ xiàojìng fùmǔ shì tiānjīng-dìyì de shì.",
+      "meaning": {
+        "vi": "Cha mẹ làm việc vất vả, con cái hiếu thảo với cha mẹ là lẽ đương nhiên.",
+        "en": "It is only natural and right for children to show filial respect to their hardworking parents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3988",
+    "hanzi": "天伦之乐",
+    "pinyin": "tiānlúnzhīlè",
+    "meaning": {
+      "vi": "niềm vui sum vầy gia đình",
+      "en": "the joy of family life; domestic bliss"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "退休以后，他每天和孙子在一起享受天伦之乐。",
+      "pinyin": "Tuìxiū yǐhòu, tā měitiān hé sūnzi zài yìqǐ xiǎngshòu tiānlúnzhīlè.",
+      "meaning": {
+        "vi": "Sau khi nghỉ hưu, ngày nào ông ấy cũng vui vầy bên cháu hưởng niềm vui gia đình.",
+        "en": "After retiring, he enjoys family bliss every day with his grandson."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3989",
+    "hanzi": "甜美",
+    "pinyin": "tiánměi",
+    "meaning": {
+      "vi": "ngọt ngào; dịu dàng dễ chịu",
+      "en": "sweet; pleasant; lovely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她笑起来非常甜美，让人觉得很亲切。",
+      "pinyin": "Tā xiào qǐlái fēicháng tiánměi, ràng rén juéde hěn qīnqiè.",
+      "meaning": {
+        "vi": "Cô ấy cười lên rất ngọt ngào, khiến người ta cảm thấy rất thân thiện.",
+        "en": "She has a very sweet smile that makes people feel warmly at ease."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3990",
+    "hanzi": "甜蜜",
+    "pinyin": "tiánmì",
+    "meaning": {
+      "vi": "ngọt ngào, hạnh phúc (tình cảm, cuộc sống)",
+      "en": "sweet; happy (of love or life)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新婚夫妻过着十分甜蜜的二人生活。",
+      "pinyin": "Xīnhūn fūqī guòzhe shífēn tiánmì de èrrén shēnghuó.",
+      "meaning": {
+        "vi": "Đôi vợ chồng mới cưới đang sống cuộc sống hai người vô cùng ngọt ngào.",
+        "en": "The newlywed couple is enjoying a very sweet life together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3991",
+    "hanzi": "天平",
+    "pinyin": "tiānpíng",
+    "meaning": {
+      "vi": "cái cân đĩa; cán cân",
+      "en": "balance scale; scales"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做化学实验时，我们用天平来称药品的重量。",
+      "pinyin": "Zuò huàxué shíyàn shí, wǒmen yòng tiānpíng lái chēng yàopǐn de zhòngliàng.",
+      "meaning": {
+        "vi": "Khi làm thí nghiệm hóa học, chúng tôi dùng cân đĩa để cân trọng lượng hóa chất.",
+        "en": "During chemistry experiments, we use a balance scale to weigh the chemicals."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3992",
+    "hanzi": "天桥",
+    "pinyin": "tiānqiáo",
+    "meaning": {
+      "vi": "cầu vượt (cho người đi bộ)",
+      "en": "pedestrian overpass; footbridge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "马路上车太多，过街最好走那座天桥。",
+      "pinyin": "Mǎlù shàng chē tài duō, guòjiē zuìhǎo zǒu nà zuò tiānqiáo.",
+      "meaning": {
+        "vi": "Trên đường nhiều xe quá, sang đường tốt nhất đi cầu vượt kia.",
+        "en": "There is too much traffic on the road; it is best to cross using that overpass."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3993",
+    "hanzi": "天生",
+    "pinyin": "tiānshēng",
+    "meaning": {
+      "vi": "bẩm sinh; trời sinh",
+      "en": "innate; inborn; born with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他天生有一副好嗓子，唱什么歌都好听。",
+      "pinyin": "Tā tiānshēng yǒu yí fù hǎo sǎngzi, chàng shénme gē dōu hǎotīng.",
+      "meaning": {
+        "vi": "Anh ấy trời sinh có giọng hát hay, hát bài nào cũng nghe rất thích.",
+        "en": "He was born with a great voice, so every song he sings sounds wonderful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3994",
+    "hanzi": "天使",
+    "pinyin": "tiānshǐ",
+    "meaning": {
+      "vi": "thiên thần; thiên sứ",
+      "en": "angel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人们常把细心照顾病人的护士称为白衣天使。",
+      "pinyin": "Rénmen cháng bǎ xìxīn zhàogù bìngrén de hùshi chēngwéi báiyī tiānshǐ.",
+      "meaning": {
+        "vi": "Người ta thường gọi các y tá tận tâm chăm sóc bệnh nhân là thiên thần áo trắng.",
+        "en": "People often call nurses who care attentively for patients \"angels in white.\""
+      }
+    }
+  },
+  {
+    "id": "hsk7_3995",
+    "hanzi": "天堂",
+    "pinyin": "tiāntáng",
+    "meaning": {
+      "vi": "thiên đường",
+      "en": "paradise; heaven"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "杭州风景如画，素有人间天堂的美誉。",
+      "pinyin": "Hángzhōu fēngjǐng rúhuà, sù yǒu rénjiān tiāntáng de měiyù.",
+      "meaning": {
+        "vi": "Hàng Châu phong cảnh như tranh, vốn nổi tiếng là thiên đường nơi hạ giới.",
+        "en": "Hangzhou has picturesque scenery and has long been praised as a paradise on earth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3996",
+    "hanzi": "天线",
+    "pinyin": "tiānxiàn",
+    "meaning": {
+      "vi": "ăng-ten",
+      "en": "antenna; aerial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "调整了一下天线以后，电视画面清晰多了。",
+      "pinyin": "Tiáozhěng le yíxià tiānxiàn yǐhòu, diànshì huàmiàn qīngxī duō le.",
+      "meaning": {
+        "vi": "Sau khi chỉnh lại ăng-ten một chút, hình ảnh tivi rõ nét hơn hẳn.",
+        "en": "After adjusting the antenna a bit, the TV picture became much clearer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3997",
+    "hanzi": "天性",
+    "pinyin": "tiānxìng",
+    "meaning": {
+      "vi": "bản tính; thiên tính",
+      "en": "innate nature; instinct; natural disposition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爱玩和好奇是每个孩子的天性。",
+      "pinyin": "Ài wán hé hàoqí shì měi ge háizi de tiānxìng.",
+      "meaning": {
+        "vi": "Thích chơi và tò mò là bản tính tự nhiên của mỗi đứa trẻ.",
+        "en": "Loving to play and being curious are part of every child's nature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3998",
+    "hanzi": "田野",
+    "pinyin": "tiányě",
+    "meaning": {
+      "vi": "cánh đồng; đồng quê",
+      "en": "fields; open country"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋天到了，金黄色的田野里到处是丰收的景象。",
+      "pinyin": "Qiūtiān dào le, jīnhuángsè de tiányě lǐ dàochù shì fēngshōu de jǐngxiàng.",
+      "meaning": {
+        "vi": "Mùa thu đến rồi, khắp cánh đồng vàng óng là khung cảnh mùa màng bội thu.",
+        "en": "Autumn has arrived, and the golden fields are filled with sights of a rich harvest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3999",
+    "hanzi": "田园",
+    "pinyin": "tiányuán",
+    "meaning": {
+      "vi": "nông thôn; điền viên",
+      "en": "countryside; idyllic rural life"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "忙碌多年后，他越来越向往安静的田园生活。",
+      "pinyin": "Mánglù duōnián hòu, tā yuèláiyuè xiàngwǎng ānjìng de tiányuán shēnghuó.",
+      "meaning": {
+        "vi": "Sau nhiều năm bận rộn, anh ấy ngày càng khao khát cuộc sống điền viên yên tĩnh.",
+        "en": "After many busy years, he increasingly longs for a quiet countryside life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4000",
+    "hanzi": "挑",
+    "pinyin": "tiǎo",
+    "meaning": {
+      "vi": "khêu, khều; vén lên; khơi (chuyện, tranh chấp)",
+      "en": "to poke; to lift up; to stir up; to provoke"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他把门口的帘子轻轻挑起来，笑着迎我们进屋。",
+      "pinyin": "Tā bǎ ménkǒu de liánzi qīngqīng tiǎo qǐlái, xiàozhe yíng wǒmen jìnwū.",
+      "meaning": {
+        "vi": "Anh ấy khẽ vén tấm rèm cửa lên, mỉm cười mời chúng tôi vào nhà.",
+        "en": "He gently lifted the door curtain and smiled as he welcomed us inside."
+      }
+    }
+  }
+]

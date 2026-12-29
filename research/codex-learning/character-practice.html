@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhìn chữ, đoán nghĩa · Character clues</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3e9;color:#153c36;font:17px/1.52 system-ui,sans-serif}main{max-width:670px;margin:4vh auto;padding:0 18px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{font-size:13px;letter-spacing:1px;font-weight:650}article{background:white;margin:20px 0;padding:clamp(18px,5vw,34px);border-radius:18px;border:1px solid #dadfd1}h1{font-size:clamp(23px,5vw,31px);line-height:1.24;margin:0 0 12px}p{margin:12px 0}button{font:inherit;color:inherit;background:white;cursor:pointer;border:1px solid #a1bbb4;border-radius:10px;padding:10px 15px}button:hover{border-color:currentColor}button:focus-visible{outline:3px solid #bc6133;outline-offset:2px}.go{background:#145951;color:white;border-color:#145951}small{color:#52675e}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:12px;margin:22px 0}.han{font:clamp(54px,11vw,80px)/1.15 "Songti SC","Noto Serif CJK SC",serif;text-align:center;padding:14px 4px}aside{padding:14px 17px;background:#eef4ed;border-radius:12px;margin:18px 0 22px}aside b{color:#185345}progress{width:100%;height:8px;accent-color:#145951;margin-bottom:20px}li{margin-bottom:8px}article:focus{outline:0}
+</style>
+<main>
+<header><span id="label"></span><button id="switcher"></button></header>
+<article id="panel" tabindex="-1"></article>
+<small id="privacy"></small>
+</main>
+<script>
+const qs=[
+['晴睛','晴','Dự báo thời tiết nói trời quang. Chữ nào hợp hơn?','A weather report says the sky is clear. Which character fits?','日 gợi mặt trời, 目 gợi mắt. Hai chữ đều có 青.','日 suggests sun. 目 suggests eye. Both contain 青.','晴 qíng · trời quang. 眼睛 yǎnjing · mắt. 青 được đọc là qīng khi đứng riêng.','晴 qíng means clear weather. 眼睛 yǎnjing means eyes. 青 alone is qīng.'],
+['情请清','请','Bạn muốn lịch sự mời ai đó ngồi. Chọn chữ đứng trước 坐.','You want to invite someone to sit. Which character goes before 坐?','讠 gợi lời nói, 忄 gợi cảm xúc, 氵 gợi nước.','讠 suggests speech, 忄 feelings, and 氵 water.','请坐 qǐng zuò · Mời ngồi. 请 qǐng, 情 qíng và 清 qīng cùng có 青 nhưng khác thanh.','请坐 qǐng zuò means “Please sit.” 请 qǐng, 情 qíng and 清 qīng share 青 but differ in tone.'],
+['饱跑','跑','Ở sân thể thao, người ta đang chạy. Chọn chữ chỉ hành động đó.','At a sports field someone is running. Pick the action.','足 ở bên trái viết thành ⻊, gợi bàn chân. 饣 gợi thức ăn.','The left form of 足 suggests a foot. 饣 suggests food.','跑 pǎo · chạy. 饱 bǎo · no bụng. 包 bāo gợi vần ao, nhưng âm đầu cũng có thể đổi.','跑 pǎo means run. 饱 bǎo means full after eating. 包 bāo suggests the ending ao. Even the initial can change.'],
+['码妈吗','妈','Chữ nào lặp lại thành từ gọi mẹ?','Which character is repeated to say “mom”?','女 gợi một người nữ. 口 thường liên quan đến miệng hoặc lời nói.','女 suggests a female person. 口 often relates to the mouth or speech.','妈妈 māma · mẹ. 吗 ma dùng để hỏi. 号码 hàomǎ · số. Cả ba có 马 mǎ.','妈妈 māma means mom. 吗 ma marks a question. 号码 hàomǎ means number. All three contain 马 mǎ.'],
+['请晴清','清','Nước trong đến mức nhìn rõ đáy. Chữ nào chỉ độ trong của nước?','Water is so clear you can see the bottom. Which character describes its clarity?','Tìm ba chấm nước 氵.','Look for the three water drops 氵.','清 qīng · trong. Trong 清楚 qīngchu, nghĩa mở rộng thành rõ ràng, không nhất thiết liên quan đến nước.','清 qīng means clear. In 清楚 qīngchu the idea extends to clarity even when no water is involved.'],
+['吃喝','喝','Chọn động từ cho “uống nước” trong ＿水.','Choose the verb in ＿水 for “drink water.”','Cả hai đều có 口. Chỉ nhìn phần chung thì chưa đủ.','Both have 口. The shared part cannot settle this one.','喝水 hē shuǐ · uống nước. 吃饭 chī fàn · ăn cơm. Cần nhớ cả từ.','喝水 hē shuǐ means drink water. 吃饭 chī fàn means eat a meal. Remember the whole expression.']
+];
+let en=false,i=-1,hint=false,answers=[],options=[];
+const t=(v,e)=>en?e:v;
+const panel=document.getElementById('panel'),toggle=document.getElementById('switcher');
+const button=(id,s,go=false)=>'<button id="'+id+'" class="'+(go?'go':'')+'">'+s+'</button>';
+function start(){
+ answers=[];i=0;hint=false;options=qs.map(q=>{const a=Array.from(q[0]);for(let j=a.length-1;j>0;j--){let n=Math.floor(Math.random()*(j+1));[a[j],a[n]]=[a[n],a[j]]}return a});render()
+}
+function render(){
+ document.documentElement.lang=en?'en':'vi';
+ document.getElementById('label').textContent=t('HÁN TỰ · 06 CÂU','CHARACTER CLUES · 06 ITEMS');
+ document.getElementById('privacy').textContent=t('Chạy ngoại tuyến. Không lưu kết quả.','Offline practice. Results are not saved.');
+ toggle.textContent=t('English','Tiếng Việt');
+ if(i<0){
+ panel.innerHTML='<h1>'+t('Nhìn chữ, đoán nghĩa','How far can one clue take you?')+'</h1><div class="han" lang="zh-CN">青 → 晴</div><p>'+t('Một bộ phận có thể gợi âm, một bộ phận khác gợi nghĩa. Hãy thử sáu câu ngắn. Chọn gợi ý hoặc bỏ qua nếu chưa biết.','One part may suggest sound, another meaning. Try six short questions. Ask for a hint or pass if unsure.')+'</p><aside>'+t('Có cả chữ bạn chưa học. Không tính giờ.','Some characters may be new to you. Take your time.')+'</aside>'+button('start',t('Bắt đầu','Start'),true);
+ }else if(i===qs.length){
+ let independent=answers.filter(a=>a.ok&&!a.hint).length,supported=answers.filter(a=>a.ok&&a.hint).length;
+ panel.innerHTML='<h1>'+t('Bạn đã dùng manh mối nào?','Which clues helped?')+'</h1><p>'+t('Đúng ngay, không gợi ý','Correct without a hint')+' · '+independent+'/6<br>'+t('Đúng sau gợi ý','Correct after a hint')+' · '+supported+'/6</p><ol>'+qs.map((q,k)=>'<li><b>'+q[1]+'</b> · '+(answers[k].ok?(answers[k].hint?t('Có gợi ý','With hint'):t('Tự chọn đúng','Unaided')):t('Ôn lại','Review'))+'<br>'+q[en?7:6]+'</li>').join('')+'</ol><p>'+t('Lần sau, thử nhớ nghĩa khi không có lựa chọn.','Next time, try recalling the meanings without choices.')+'</p>'+button('start',t('Thử lại','Try again'),true);
+ }else{
+ let q=qs[i],a=answers[i];
+ let html='<small>'+(i+1)+' / 6</small><progress value="'+(i+1)+'" max="6"></progress><h1>'+q[en?3:2]+'</h1>';
+ if(!a){
+ html+='<div class="choices">'+options[i].map(c=>'<button class="han" lang="zh-CN" data-char="'+c+'">'+c+'</button>').join('')+'</div>'+(hint?'<aside>'+q[en?5:4]+'</aside>':'')+'<footer>'+(hint?'':button('hint',t('Gợi ý','Hint')))+button('skip',t('Chưa biết','Unsure'))+'</footer>';
+ }else{
+ html+='<div class="han" lang="zh-CN">'+q[1]+'</div><aside><b>'+(a.ok?t('Đúng rồi','Correct'):a.ch?t('Bạn đã chọn ','You chose ')+a.ch:t('Cùng xem đáp án','See the answer'))+'</b><p>'+q[en?5:4]+'</p>'+q[en?7:6]+'</aside>'+button('next',i<5?t('Tiếp','Next'):t('Xem kết quả','Results'),true);
+ }
+ panel.innerHTML=html;
+ }
+ panel.focus()
+}
+toggle.onclick=()=>{en=!en;render()};
+panel.onclick=event=>{let b=event.target.closest('button');if(!b)return;
+ if(b.id==='start'){start();return}
+ if(b.id==='hint')hint=true;
+ else if(b.id==='next'){i++;hint=false}
+ else{let ch=b.dataset.char||'';answers.push({ch,ok:ch===qs[i][1],hint})}
+ render()
+};
+render()
+</script></html>

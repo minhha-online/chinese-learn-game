@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4651",
+    "hanzi": "血脉",
+    "pinyin": "xuèmài",
+    "meaning": {
+      "vi": "huyết mạch; dòng máu",
+      "en": "bloodline; lineage; blood vessels"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们虽然分开很久，但血脉相连。",
+      "pinyin": "Wǒmen suīrán fēnkāi hěn jiǔ, dàn xuèmài xiānglián.",
+      "meaning": {
+        "vi": "Tuy chúng tôi xa cách đã lâu nhưng vẫn gắn kết cùng một dòng máu.",
+        "en": "Though we have been apart for a long time, we are connected by blood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4652",
+    "hanzi": "削弱",
+    "pinyin": "xuēruò",
+    "meaning": {
+      "vi": "làm suy yếu",
+      "en": "weaken; undermine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续失败削弱了大家的信心。",
+      "pinyin": "Liánxù shībài xuēruò le dàjiā de xìnxīn.",
+      "meaning": {
+        "vi": "Những thất bại liên tiếp đã làm suy yếu sự tự tin của mọi người.",
+        "en": "Consecutive failures weakened everyone's confidence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4653",
+    "hanzi": "雪山",
+    "pinyin": "xuěshān",
+    "meaning": {
+      "vi": "núi tuyết",
+      "en": "snow-capped mountain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "远处的那座雪山在阳光下发光。",
+      "pinyin": "Yuǎnchù de nà zuò xuěshān zài yángguāng xià fāguāng.",
+      "meaning": {
+        "vi": "Ngọn núi tuyết phía xa đang tỏa sáng dưới ánh mặt trời.",
+        "en": "That snow-capped mountain in the distance gleams in the sunlight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4654",
+    "hanzi": "雪上加霜",
+    "pinyin": "xuěshàng-jiāshuāng",
+    "meaning": {
+      "vi": "họa vô đơn chí; càng thêm khốn đốn",
+      "en": "add insult to injury; make a bad situation worse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "丢了工作又生病，真是雪上加霜。",
+      "pinyin": "Diū le gōngzuò yòu shēngbìng, zhēn shì xuěshàng-jiāshuāng.",
+      "meaning": {
+        "vi": "Mất việc lại còn bị ốm, đúng là họa vô đơn chí.",
+        "en": "Losing one's job and then falling sick really makes things worse."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4655",
+    "hanzi": "学识",
+    "pinyin": "xuéshí",
+    "meaning": {
+      "vi": "học thức; kiến thức",
+      "en": "knowledge; scholarship; learning"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位教授学识渊博，深受学生喜爱。",
+      "pinyin": "Zhè wèi jiàoshòu xuéshí yuānbó, shēnshòu xuésheng xǐ'ài.",
+      "meaning": {
+        "vi": "Vị giáo sư này học thức uyên bác, rất được sinh viên yêu mến.",
+        "en": "This professor is deeply knowledgeable and loved by students."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4656",
+    "hanzi": "学士",
+    "pinyin": "xuéshì",
+    "meaning": {
+      "vi": "cử nhân; học sĩ",
+      "en": "bachelor's degree holder; scholar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大学毕业后，她获得了文学学士学位。",
+      "pinyin": "Dàxué bìyè hòu, tā huòdé le wénxué xuéshì xuéwèi.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp đại học, cô ấy nhận bằng cử nhân văn học.",
+        "en": "After graduating from college, she earned a bachelor's degree in literature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4657",
+    "hanzi": "学说",
+    "pinyin": "xuéshuō",
+    "meaning": {
+      "vi": "học thuyết",
+      "en": "theory; doctrine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他提出了一种全新的物理学说。",
+      "pinyin": "Tā tíchū le yì zhǒng quánxīn de wùlǐ xuéshuō.",
+      "meaning": {
+        "vi": "Ông ấy đã đề xuất một học thuyết vật lý hoàn toàn mới.",
+        "en": "He put forward a completely new theory in physics."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4658",
+    "hanzi": "穴位",
+    "pinyin": "xuéwèi",
+    "meaning": {
+      "vi": "huyệt đạo (châm cứu, bấm huyệt)",
+      "en": "acupoint; acupuncture point"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "按摩这个穴位可以缓解头痛。",
+      "pinyin": "Ànmó zhè gè xuéwèi kěyǐ huǎnjiě tóutòng.",
+      "meaning": {
+        "vi": "Bấm huyệt đạo này có thể làm dịu cơn đau đầu.",
+        "en": "Massaging this acupoint can relieve a headache."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4659",
+    "hanzi": "学业",
+    "pinyin": "xuéyè",
+    "meaning": {
+      "vi": "việc học; học tập",
+      "en": "academic studies; schoolwork"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他顺利完成了在国外的学业。",
+      "pinyin": "Tā shùnlì wánchéng le zài guówài de xuéyè.",
+      "meaning": {
+        "vi": "Anh ấy đã hoàn thành thuận lợi việc học ở nước ngoài.",
+        "en": "He successfully completed his studies abroad."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4660",
+    "hanzi": "血缘",
+    "pinyin": "xuèyuán",
+    "meaning": {
+      "vi": "huyết thống; quan hệ máu mủ",
+      "en": "blood relationship; kinship"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们虽然没有血缘关系，却像亲兄弟。",
+      "pinyin": "Tāmen suīrán méiyǒu xuèyuán guānxi, què xiàng qīnxiōngdì.",
+      "meaning": {
+        "vi": "Tuy họ không có quan hệ huyết thống nhưng lại thân như anh em ruột.",
+        "en": "Although they are not related by blood, they are like real brothers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4661",
+    "hanzi": "学子",
+    "pinyin": "xuézǐ",
+    "meaning": {
+      "vi": "học sinh; sinh viên (văn viết)",
+      "en": "student; scholar (literary)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "许多海外学子毕业后回国发展。",
+      "pinyin": "Xǔduō hǎiwài xuézǐ bìyè hòu huíguó fāzhǎn.",
+      "meaning": {
+        "vi": "Nhiều du học sinh sau khi tốt nghiệp đã về nước phát triển.",
+        "en": "Many overseas students return home to build their careers after graduating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4662",
+    "hanzi": "靴子",
+    "pinyin": "xuēzi",
+    "meaning": {
+      "vi": "ủng; giày bốt",
+      "en": "boots"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下雪了，她换上了一双保暖靴子。",
+      "pinyin": "Xiàxuě le, tā huàn shàng le yì shuāng bǎonuǎn xuēzi.",
+      "meaning": {
+        "vi": "Tuyết rơi rồi, cô ấy thay một đôi giày bốt giữ ấm.",
+        "en": "It snowed, so she put on a pair of warm boots."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4663",
+    "hanzi": "虚构",
+    "pinyin": "xūgòu",
+    "meaning": {
+      "vi": "bịa đặt; hư cấu",
+      "en": "fabricate; invent; fictional"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部小说里的人物纯属虚构。",
+      "pinyin": "Zhè bù xiǎoshuō lǐ de rénwù chúnshǔ xūgòu.",
+      "meaning": {
+        "vi": "Các nhân vật trong cuốn tiểu thuyết này hoàn toàn là hư cấu.",
+        "en": "The characters in this novel are purely fictional."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4664",
+    "hanzi": "续航",
+    "pinyin": "xùháng",
+    "meaning": {
+      "vi": "duy trì hoạt động (pin); quãng đường chạy liên tục",
+      "en": "battery life; cruising range; endurance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款新手机的续航时间很长。",
+      "pinyin": "Zhè kuǎn xīn shǒujī de xùháng shíjiān hěn cháng.",
+      "meaning": {
+        "vi": "Thời lượng pin của mẫu điện thoại mới này rất lâu.",
+        "en": "This new phone has very long battery life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4665",
+    "hanzi": "虚幻",
+    "pinyin": "xūhuàn",
+    "meaning": {
+      "vi": "hư ảo; không có thật",
+      "en": "illusory; unreal; ethereal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不能一直生活在虚幻的梦里。",
+      "pinyin": "Wǒmen bù néng yìzhí shēnghuó zài xūhuàn de mèng lǐ.",
+      "meaning": {
+        "vi": "Chúng ta không thể cứ mãi sống trong giấc mộng hư ảo.",
+        "en": "We cannot live forever in an illusory dream."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4666",
+    "hanzi": "虚假",
+    "pinyin": "xūjiǎ",
+    "meaning": {
+      "vi": "giả dối; sai sự thật",
+      "en": "false; fake; deceptive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家要小心网上的虚假广告。",
+      "pinyin": "Dàjiā yào xiǎoxīn wǎngshang de xūjiǎ guǎnggào.",
+      "meaning": {
+        "vi": "Mọi người phải cẩn thận với những quảng cáo giả dối trên mạng.",
+        "en": "Everyone should be careful of false ads online."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4667",
+    "hanzi": "酗酒",
+    "pinyin": "xùjiǔ",
+    "meaning": {
+      "vi": "nghiện rượu; uống rượu say sưa",
+      "en": "drink excessively; be an alcoholic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期酗酒会严重损害身体健康。",
+      "pinyin": "Chángqī xùjiǔ huì yánzhòng sǔnhài shēntǐ jiànkāng.",
+      "meaning": {
+        "vi": "Nghiện rượu lâu ngày sẽ gây tổn hại nghiêm trọng đến sức khỏe.",
+        "en": "Long-term excessive drinking seriously harms physical health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4668",
+    "hanzi": "序列",
+    "pinyin": "xùliè",
+    "meaning": {
+      "vi": "chuỗi; dãy (theo thứ tự)",
+      "en": "sequence; series"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把这组数字按时间序列排好。",
+      "pinyin": "Qǐng bǎ zhè zǔ shùzì àn shíjiān xùliè pái hǎo.",
+      "meaning": {
+        "vi": "Hãy sắp xếp dãy số này theo trình tự thời gian.",
+        "en": "Please arrange this set of numbers in chronological sequence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4669",
+    "hanzi": "畜牧",
+    "pinyin": "xùmù",
+    "meaning": {
+      "vi": "chăn nuôi",
+      "en": "animal husbandry; livestock farming"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地的畜牧业发展得很快。",
+      "pinyin": "Dāngdì de xùmùyè fāzhǎn de hěn kuài.",
+      "meaning": {
+        "vi": "Ngành chăn nuôi ở địa phương phát triển rất nhanh.",
+        "en": "The local livestock industry is developing very fast."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4670",
+    "hanzi": "序幕",
+    "pinyin": "xùmù",
+    "meaning": {
+      "vi": "mở màn; khúc dạo đầu",
+      "en": "prologue; curtain-raiser; prelude"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场晚会拉开了艺术节的序幕。",
+      "pinyin": "Zhè chǎng wǎnhuì lākāi le yìshùjié de xùmù.",
+      "meaning": {
+        "vi": "Đêm gala này đã mở màn cho lễ hội nghệ thuật.",
+        "en": "This gala opened the curtain on the arts festival."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4671",
+    "hanzi": "旬",
+    "pinyin": "xún",
+    "meaning": {
+      "vi": "tuần (10 ngày); chục năm (tuổi tác)",
+      "en": "ten-day period; ten years of age"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老人已经年过七旬了。",
+      "pinyin": "Zhè wèi lǎorén yǐjīng nián guò qīxún le.",
+      "meaning": {
+        "vi": "Cụ già này đã hơn bảy mươi tuổi rồi.",
+        "en": "This elderly person is already over seventy years old."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4672",
+    "hanzi": "寻",
+    "pinyin": "xún",
+    "meaning": {
+      "vi": "tìm; tìm kiếm",
+      "en": "search for; look for; seek"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他独自出门，想去寻一位老朋友。",
+      "pinyin": "Tā dúzì chūmén, xiǎng qù xún yí wèi lǎo péngyou.",
+      "meaning": {
+        "vi": "Anh ấy ra ngoài một mình, muốn đi tìm một người bạn cũ.",
+        "en": "He went out alone to look for an old friend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4673",
+    "hanzi": "训",
+    "pinyin": "xùn",
+    "meaning": {
+      "vi": "dạy bảo; mắng; huấn luyện",
+      "en": "train; instruct; lecture; scold"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他迟到了，被老板训了一顿。",
+      "pinyin": "Tā chídào le, bèi lǎobǎn xùn le yí dùn.",
+      "meaning": {
+        "vi": "Anh ấy đi muộn nên bị sếp mắng cho một trận.",
+        "en": "He was late and got lectured by the boss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4674",
+    "hanzi": "驯",
+    "pinyin": "xùn",
+    "meaning": {
+      "vi": "thuần hóa",
+      "en": "tame; domesticate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这匹野马很难被人驯服。",
+      "pinyin": "Zhè pǐ yěmǎ hěn nán bèi rén xùnfú.",
+      "meaning": {
+        "vi": "Con ngựa hoang này rất khó bị con người thuần hóa.",
+        "en": "This wild horse is very hard to tame."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4675",
+    "hanzi": "熏",
+    "pinyin": "xūn",
+    "meaning": {
+      "vi": "hun; xông; làm ám mùi",
+      "en": "smoke; cure with smoke; scent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "厨房里的油烟把他的眼睛熏红了。",
+      "pinyin": "Chúfáng lǐ de yóuyān bǎ tā de yǎnjing xūn hóng le.",
+      "meaning": {
+        "vi": "Khói dầu trong bếp làm mắt anh ấy cay đỏ lên.",
+        "en": "The cooking smoke in the kitchen made his eyes red."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4676",
+    "hanzi": "寻常",
+    "pinyin": "xúncháng",
+    "meaning": {
+      "vi": "bình thường; thông thường",
+      "en": "ordinary; usual; commonplace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天的气温比寻常日子高很多。",
+      "pinyin": "Jīntiān de qìwēn bǐ xúncháng rìzi gāo hěn duō.",
+      "meaning": {
+        "vi": "Nhiệt độ hôm nay cao hơn nhiều so với ngày thường.",
+        "en": "Today's temperature is much higher than on an ordinary day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4677",
+    "hanzi": "巡回",
+    "pinyin": "xúnhuí",
+    "meaning": {
+      "vi": "đi lưu diễn; tuần tra theo vòng",
+      "en": "tour; make a circuit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个乐团明年将在亚洲巡回演出。",
+      "pinyin": "Zhè gè yuètuán míngnián jiāng zài Yàzhōu xúnhuí yǎnchū.",
+      "meaning": {
+        "vi": "Dàn nhạc này năm sau sẽ đi lưu diễn khắp châu Á.",
+        "en": "This orchestra will tour across Asia next year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4678",
+    "hanzi": "虚拟",
+    "pinyin": "xūnǐ",
+    "meaning": {
+      "vi": "ảo; mô phỏng",
+      "en": "virtual; simulated; fictitious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "戴上眼镜就能体验虚拟现实游戏。",
+      "pinyin": "Dài shang yǎnjìng jiù néng tǐyàn xūnǐ xiànshí yóuxì.",
+      "meaning": {
+        "vi": "Đeo kính vào là có thể trải nghiệm trò chơi thực tế ảo.",
+        "en": "Putting on the headset lets you experience virtual reality games."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4679",
+    "hanzi": "巡逻",
+    "pinyin": "xúnluó",
+    "meaning": {
+      "vi": "tuần tra",
+      "en": "patrol"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保安每天晚上都在小区里巡逻。",
+      "pinyin": "Bǎo'ān měitiān wǎnshang dōu zài xiǎoqū lǐ xúnluó.",
+      "meaning": {
+        "vi": "Bảo vệ tối nào cũng đi tuần tra trong khu dân cư.",
+        "en": "Security guards patrol the residential complex every night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4680",
+    "hanzi": "迅猛",
+    "pinyin": "xùnměng",
+    "meaning": {
+      "vi": "nhanh và mạnh; thần tốc",
+      "en": "swift and fierce; rapid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "近几年人工智能发展得十分迅猛。",
+      "pinyin": "Jìn jǐ nián réngōng zhìnéng fāzhǎn de shífēn xùnměng.",
+      "meaning": {
+        "vi": "Những năm gần đây, trí tuệ nhân tạo phát triển rất nhanh mạnh.",
+        "en": "In recent years, artificial intelligence has developed very rapidly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4681",
+    "hanzi": "寻觅",
+    "pinyin": "xúnmì",
+    "meaning": {
+      "vi": "tìm kiếm (văn viết)",
+      "en": "look for; seek (literary)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他背起行李，外出寻觅新的机会。",
+      "pinyin": "Tā bēi qǐ xíngli, wàichū xúnmì xīn de jīhuì.",
+      "meaning": {
+        "vi": "Anh ấy khoác hành lý lên đường tìm kiếm cơ hội mới.",
+        "en": "He packed his bags and went out to seek new opportunities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4682",
+    "hanzi": "逊色",
+    "pinyin": "xùnsè",
+    "meaning": {
+      "vi": "kém hơn; thua kém",
+      "en": "inferior; pale in comparison"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她的表演丝毫不比专业演员逊色。",
+      "pinyin": "Tā de biǎoyǎn sīháo bù bǐ zhuānyè yǎnyuán xùnsè.",
+      "meaning": {
+        "vi": "Màn biểu diễn của cô ấy chẳng hề thua kém diễn viên chuyên nghiệp.",
+        "en": "Her performance is in no way inferior to a professional actor's."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4683",
+    "hanzi": "巡视",
+    "pinyin": "xúnshì",
+    "meaning": {
+      "vi": "thị sát; đi kiểm tra",
+      "en": "inspect; make an inspection tour"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经理早上来车间巡视了一圈。",
+      "pinyin": "Jīnglǐ zǎoshang lái chējiān xúnshì le yì quān.",
+      "meaning": {
+        "vi": "Buổi sáng quản lý đã đến phân xưởng đi kiểm tra một vòng.",
+        "en": "The manager came to inspect the workshop in the morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4684",
+    "hanzi": "熏陶",
+    "pinyin": "xūntáo",
+    "meaning": {
+      "vi": "hun đúc; bồi dưỡng; thấm nhuần",
+      "en": "nurture; cultivate; exert a gradual influence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他从小受到家庭的音乐熏陶。",
+      "pinyin": "Tā cóngxiǎo shòudào jiātíng de yīnyuè xūntáo.",
+      "meaning": {
+        "vi": "Từ nhỏ anh ấy đã được thấm nhuần âm nhạc từ gia đình.",
+        "en": "He was nurtured in music by his family from a young age."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4685",
+    "hanzi": "循序渐进",
+    "pinyin": "xúnxù-jiànjìn",
+    "meaning": {
+      "vi": "tiến dần từng bước; tuần tự từng bước",
+      "en": "advance step by step; proceed gradually"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学外语应该循序渐进，不能太急。",
+      "pinyin": "Xué wàiyǔ yīnggāi xúnxù-jiànjìn, bù néng tài jí.",
+      "meaning": {
+        "vi": "Học ngoại ngữ nên tiến dần từng bước, không được quá vội.",
+        "en": "Learning a foreign language should proceed step by step, not in a rush."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4686",
+    "hanzi": "勋章",
+    "pinyin": "xūnzhāng",
+    "meaning": {
+      "vi": "huân chương",
+      "en": "medal; decoration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷的抽屉里珍藏着一枚勋章。",
+      "pinyin": "Yéye de chōuti lǐ zhēncáng zhe yì méi xūnzhāng.",
+      "meaning": {
+        "vi": "Trong ngăn kéo của ông nội cất giữ cẩn thận một tấm huân chương.",
+        "en": "Grandpa treasures a medal inside his drawer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4687",
+    "hanzi": "旭日",
+    "pinyin": "xùrì",
+    "meaning": {
+      "vi": "mặt trời mới mọc",
+      "en": "rising sun"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "旭日东升，整个城市慢慢醒来。",
+      "pinyin": "Xùrì dōngshēng, zhěnggè chéngshì mànmàn xǐnglái.",
+      "meaning": {
+        "vi": "Mặt trời mọc từ hướng đông, cả thành phố dần thức giấc.",
+        "en": "As the rising sun appears in the east, the whole city slowly wakes up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4688",
+    "hanzi": "虚荣",
+    "pinyin": "xūróng",
+    "meaning": {
+      "vi": "hư vinh; thói thích hào nhoáng",
+      "en": "vanity; vain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他买名牌只是为了满足虚荣心。",
+      "pinyin": "Tā mǎi míngpái zhǐshì wèile mǎnzú xūróngxīn.",
+      "meaning": {
+        "vi": "Anh ấy mua đồ hiệu chỉ để thỏa mãn tính hư vinh.",
+        "en": "He buys designer brands just to satisfy his vanity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4689",
+    "hanzi": "虚弱",
+    "pinyin": "xūruò",
+    "meaning": {
+      "vi": "yếu ớt; suy nhược",
+      "en": "weak; feeble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发了两天烧，他感觉全身虚弱无力。",
+      "pinyin": "Fā le liǎng tiān shāo, tā gǎnjué quánshēn xūruò wúlì.",
+      "meaning": {
+        "vi": "Sốt suốt hai ngày, anh ấy cảm thấy toàn thân yếu ớt không còn sức.",
+        "en": "After two days of fever, he felt weak and powerless all over."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4690",
+    "hanzi": "虚伪",
+    "pinyin": "xūwěi",
+    "meaning": {
+      "vi": "giả dối; đạo đức giả",
+      "en": "hypocritical; false; insincere"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我最讨厌别人虚伪的笑容。",
+      "pinyin": "Wǒ zuì tǎoyàn biérén xūwěi de xiàoróng.",
+      "meaning": {
+        "vi": "Tôi ghét nhất nụ cười giả tạo của người khác.",
+        "en": "I hate insincere smiles the most."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4691",
+    "hanzi": "徐徐",
+    "pinyin": "xúxú",
+    "meaning": {
+      "vi": "chầm chậm; từ từ",
+      "en": "slowly; gently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "微风徐徐吹过，湖面泛起波纹。",
+      "pinyin": "Wēifēng xúxú chuīguò, húmiàn fànqǐ bōwén.",
+      "meaning": {
+        "vi": "Gió nhẹ từ từ thổi qua, mặt hồ gợn lên những làn sóng lăn tăn.",
+        "en": "A gentle breeze blew slowly, sending ripples across the lake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4692",
+    "hanzi": "序言",
+    "pinyin": "xùyán",
+    "meaning": {
+      "vi": "lời tựa; lời mở đầu",
+      "en": "preface; foreword"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本书的序言写得非常精彩。",
+      "pinyin": "Zhè běn shū de xùyán xiě de fēicháng jīngcǎi.",
+      "meaning": {
+        "vi": "Lời tựa của cuốn sách này viết rất hay.",
+        "en": "The preface of this book is wonderfully written."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4693",
+    "hanzi": "许愿",
+    "pinyin": "xǔyuàn",
+    "meaning": {
+      "vi": "cầu nguyện; ước",
+      "en": "make a wish; make a vow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她闭上眼睛，对着生日蛋糕许愿。",
+      "pinyin": "Tā bìshàng yǎnjing, duìzhe shēngrì dàngāo xǔyuàn.",
+      "meaning": {
+        "vi": "Cô ấy nhắm mắt lại, ước nguyện trước chiếc bánh sinh nhật.",
+        "en": "She closed her eyes and made a wish over the birthday cake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4694",
+    "hanzi": "须知",
+    "pinyin": "xūzhī",
+    "meaning": {
+      "vi": "điều cần biết; phải biết",
+      "en": "things to know; guidelines; must know"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "报名前请仔细阅读考生须知。",
+      "pinyin": "Bàomíng qián qǐng zǐxì yuèdú kǎoshēng xūzhī.",
+      "meaning": {
+        "vi": "Trước khi đăng ký, vui lòng đọc kỹ những điều thí sinh cần biết.",
+        "en": "Please read the candidate guidelines carefully before registering."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4695",
+    "hanzi": "芽",
+    "pinyin": "yá",
+    "meaning": {
+      "vi": "mầm; chồi",
+      "en": "sprout; bud; shoot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天来了，树枝上长出了嫩芽。",
+      "pinyin": "Chūntiān lái le, shùzhī shang zhǎngchū le nènyá.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, trên cành cây nhú lên những chồi non.",
+        "en": "Spring has come, and tender buds have sprouted on the branches."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4696",
+    "hanzi": "哑",
+    "pinyin": "yǎ",
+    "meaning": {
+      "vi": "câm; khàn (giọng)",
+      "en": "mute; hoarse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨晚喊得太大声，今天嗓子哑了。",
+      "pinyin": "Zuówǎn hǎn de tài dàshēng, jīntiān sǎngzi yǎ le.",
+      "meaning": {
+        "vi": "Tối qua hét to quá, hôm nay khàn cả giọng rồi.",
+        "en": "I shouted too loudly last night, and my voice is hoarse today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4697",
+    "hanzi": "押",
+    "pinyin": "yā",
+    "meaning": {
+      "vi": "áp giải; đặt cọc; cầm cố; đặt cược",
+      "en": "escort under guard; pawn; deposit; bet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "租这间房子需要先押一个月房租。",
+      "pinyin": "Zū zhè jiān fángzi xūyào xiān yā yí gè yuè fángzū.",
+      "meaning": {
+        "vi": "Thuê căn nhà này cần đặt cọc trước một tháng tiền nhà.",
+        "en": "Renting this room requires a one-month rent deposit upfront."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4698",
+    "hanzi": "压倒",
+    "pinyin": "yādǎo",
+    "meaning": {
+      "vi": "đè bẹp; áp đảo",
+      "en": "overwhelm; crush; overpower"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她以压倒性的优势赢得了比赛。",
+      "pinyin": "Tā yǐ yādǎoxìng de yōushì yíngdé le bǐsài.",
+      "meaning": {
+        "vi": "Cô ấy giành chiến thắng trong cuộc thi với ưu thế áp đảo.",
+        "en": "She won the competition with an overwhelming advantage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4699",
+    "hanzi": "揠苗助长",
+    "pinyin": "yàmiáo-zhùzhǎng",
+    "meaning": {
+      "vi": "đốt cháy giai đoạn gây phản tác dụng",
+      "en": "spoil things by rushing growth; be overly eager for quick results"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "教育孩子要耐心，切忌揠苗助长。",
+      "pinyin": "Jiàoyù háizi yào nàixīn, qièjì yàmiáo-zhùzhǎng.",
+      "meaning": {
+        "vi": "Giáo dục con cái cần kiên nhẫn, tuyệt đối tránh nóng vội đốt cháy giai đoạn.",
+        "en": "Be patient when educating children and avoid trying to rush their growth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4700",
+    "hanzi": "延",
+    "pinyin": "yán",
+    "meaning": {
+      "vi": "kéo dài; trì hoãn",
+      "en": "extend; prolong; delay; postpone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为下雨，运动会延至下周五举行。",
+      "pinyin": "Yīnwèi xiàyǔ, yùndònghuì yán zhì xià zhōuwǔ jǔxíng.",
+      "meaning": {
+        "vi": "Vì trời mưa, hội thao được dời sang thứ Sáu tuần sau.",
+        "en": "Due to rain, the sports meet is postponed until next Friday."
+      }
+    }
+  }
+]

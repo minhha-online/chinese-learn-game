@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3151",
+    "hanzi": "强劲",
+    "pinyin": "qiángjìng",
+    "meaning": {
+      "vi": "mạnh mẽ; vững mạnh",
+      "en": "strong; powerful; robust"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年该行业的出口势头非常强劲。",
+      "pinyin": "Jīnnián gāi hángyè de chūkǒu shìtóu fēicháng qiángjìng.",
+      "meaning": {
+        "vi": "Năm nay đà xuất khẩu của ngành này rất mạnh mẽ.",
+        "en": "Export momentum in this industry is very strong this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3152",
+    "hanzi": "强势",
+    "pinyin": "qiángshì",
+    "meaning": {
+      "vi": "thế mạnh; áp đảo, cứng rắn",
+      "en": "strong; dominant; assertive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在谈判中一直表现得比较强势。",
+      "pinyin": "Tā zài tánpàn zhōng yìzhí biǎoxiàn de bǐjiào qiángshì.",
+      "meaning": {
+        "vi": "Trong cuộc đàm phán, anh ấy luôn thể hiện thái độ khá áp đảo.",
+        "en": "He consistently came across as quite assertive during the negotiations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3153",
+    "hanzi": "牵挂",
+    "pinyin": "qiānguà",
+    "meaning": {
+      "vi": "lo lắng; nhung nhớ, canh cánh trong lòng",
+      "en": "to worry about; to miss; to keep in mind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不管走多远，父母总是牵挂着孩子。",
+      "pinyin": "Bùguǎn zǒu duō yuǎn, fùmǔ zǒngshì qiānguà zhe háizi.",
+      "meaning": {
+        "vi": "Dù đi xa đến đâu, cha mẹ vẫn luôn lo lắng cho con cái.",
+        "en": "No matter how far away they go, parents always worry about their children."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3154",
+    "hanzi": "强项",
+    "pinyin": "qiángxiàng",
+    "meaning": {
+      "vi": "sở trường; thế mạnh",
+      "en": "strong suit; strength; specialty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "数学和编程一直是他的强项。",
+      "pinyin": "Shùxué hé biānchéng yìzhí shì tā de qiángxiàng.",
+      "meaning": {
+        "vi": "Toán học và lập trình luôn là sở trường của anh ấy.",
+        "en": "Math and programming have always been his strong suits."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3155",
+    "hanzi": "强行",
+    "pinyin": "qiángxíng",
+    "meaning": {
+      "vi": "cưỡng ép; cố tình làm liều, ép buộc",
+      "en": "forcibly; by force; arbitrarily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没有通行证，任何人都不能强行进入。",
+      "pinyin": "Méiyǒu tōngxíngzhèng, rènhé rén dōu bù néng qiángxíng jìnrù.",
+      "meaning": {
+        "vi": "Không có giấy thông hành thì bất kỳ ai cũng không được xông vào.",
+        "en": "Without a pass, no one may force their way in."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3156",
+    "hanzi": "抢眼",
+    "pinyin": "qiǎngyǎn",
+    "meaning": {
+      "vi": "nổi bật; bắt mắt",
+      "en": "eye-catching; striking; standout"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她穿了一件红色外套，在人群中非常抢眼。",
+      "pinyin": "Tā chuān le yí jiàn hóngsè wàitào, zài rénqún zhōng fēicháng qiǎngyǎn.",
+      "meaning": {
+        "vi": "Cô ấy mặc một chiếc áo khoác đỏ, trông rất nổi bật giữa đám đông.",
+        "en": "She wore a red coat and looked very eye-catching in the crowd."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3157",
+    "hanzi": "强硬",
+    "pinyin": "qiángyìng",
+    "meaning": {
+      "vi": "cứng rắn; kiên quyết không nhượng bộ",
+      "en": "tough; firm; unyielding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对不合理的要求，他的态度十分强硬。",
+      "pinyin": "Miànduì bù hélǐ de yāoqiú, tā de tàidu shífēn qiángyìng.",
+      "meaning": {
+        "vi": "Trước yêu cầu vô lý, thái độ của anh ấy vô cùng cứng rắn.",
+        "en": "Faced with the unreasonable demand, his stance was very firm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3158",
+    "hanzi": "强占",
+    "pinyin": "qiángzhàn",
+    "meaning": {
+      "vi": "chiếm đoạt; cưỡng chiếm",
+      "en": "to seize by force; to occupy forcibly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律严禁任何人强占他人的土地。",
+      "pinyin": "Fǎlǜ yánjìn rènhé rén qiángzhàn tārén de tǔdì.",
+      "meaning": {
+        "vi": "Pháp luật nghiêm cấm bất kỳ ai cưỡng chiếm đất đai của người khác.",
+        "en": "The law strictly forbids anyone from forcibly seizing others' land."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3159",
+    "hanzi": "强制",
+    "pinyin": "qiángzhì",
+    "meaning": {
+      "vi": "cưỡng chế; bắt buộc",
+      "en": "to force; mandatory; compulsory"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "进入施工现场必须采取强制安全措施。",
+      "pinyin": "Jìnrù shīgōng xiànchǎng bìxū cǎiqǔ qiángzhì ānquán cuòshī.",
+      "meaning": {
+        "vi": "Khi vào công trường thi công bắt buộc phải áp dụng các biện pháp an toàn.",
+        "en": "Mandatory safety measures must be taken when entering the construction site."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3160",
+    "hanzi": "迁就",
+    "pinyin": "qiānjiù",
+    "meaning": {
+      "vi": "nhượng bộ; chiều theo, nhân nhượng",
+      "en": "to accommodate; to yield to; to humor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你不能总是一味迁就他的任性。",
+      "pinyin": "Nǐ bù néng zǒngshì yíwèi qiānjiù tā de rènxìng.",
+      "meaning": {
+        "vi": "Bạn không thể lúc nào cũng chỉ biết chiều theo sự bướng bỉnh của anh ấy.",
+        "en": "You can't always blindly yield to his willfulness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3161",
+    "hanzi": "千军万马",
+    "pinyin": "qiānjūn-wànmǎ",
+    "meaning": {
+      "vi": "thiên quân vạn mã; lực lượng đông đảo",
+      "en": "a huge army; massive forces or crowds"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场考试竞争激烈，就像千军万马过独木桥。",
+      "pinyin": "Zhè chǎng kǎoshì jìngzhēng jīliè, jiù xiàng qiānjūn-wànmǎ guò dúmùqiáo.",
+      "meaning": {
+        "vi": "Kỳ thi này cạnh tranh khốc liệt, chẳng khác nào ngàn quân vạn mã qua cầu độc mộc.",
+        "en": "Competition in this exam is fierce, like a massive army crossing a single-log bridge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3162",
+    "hanzi": "千钧一发",
+    "pinyin": "qiānjūn-yífà",
+    "meaning": {
+      "vi": "ngàn cân treo sợi tóc; tình thế cực kỳ nguy cấp",
+      "en": "hanging by a thread; at the critical moment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在这千钧一发的时刻，他冲上去拉住了孩子。",
+      "pinyin": "Zài zhè qiānjūn-yífà de shíkè, tā chōng shàngqù lāzhù le háizi.",
+      "meaning": {
+        "vi": "Vào giây phút ngàn cân treo sợi tóc đó, anh ấy lao lên kéo giữ đứa bé lại.",
+        "en": "At that critical moment, he rushed forward and pulled the child back."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3163",
+    "hanzi": "潜能",
+    "pinyin": "qiánnéng",
+    "meaning": {
+      "vi": "tiềm năng; năng lực tiềm ẩn",
+      "en": "potential; latent ability"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "好的老师善于挖掘学生的潜能。",
+      "pinyin": "Hǎo de lǎoshī shànyú wājué xuésheng de qiánnéng.",
+      "meaning": {
+        "vi": "Người giáo viên giỏi biết cách khơi dậy tiềm năng của học sinh.",
+        "en": "A good teacher is skilled at tapping into students' potential."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3164",
+    "hanzi": "欠缺",
+    "pinyin": "qiànquē",
+    "meaning": {
+      "vi": "thiếu hụt; chỗ khiếm khuyết",
+      "en": "to be lacking; to be deficient; shortcoming"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他很有热情，只是实践经验还略显欠缺。",
+      "pinyin": "Tā hěn yǒu rèqíng, zhǐshì shíjiàn jīngyàn hái lüèxiǎn qiànquē.",
+      "meaning": {
+        "vi": "Anh ấy rất nhiệt tình, chỉ có kinh nghiệm thực tế là vẫn hơi thiếu hụt.",
+        "en": "He is very enthusiastic, though still slightly lacking in practical experience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3165",
+    "hanzi": "前任",
+    "pinyin": "qiánrèn",
+    "meaning": {
+      "vi": "người tiền nhiệm; cựu (chức vụ)",
+      "en": "predecessor; former officeholder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新校长正与前任进行详细的工作交接。",
+      "pinyin": "Xīn xiàozhǎng zhèng yǔ qiánrèn jìnxíng xiángxì de gōngzuò jiāojiē.",
+      "meaning": {
+        "vi": "Hiệu trưởng mới đang bàn giao công việc chi tiết với người tiền nhiệm.",
+        "en": "The new principal is doing a thorough handover with his predecessor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3166",
+    "hanzi": "潜入",
+    "pinyin": "qiánrù",
+    "meaning": {
+      "vi": "lẻn vào; xâm nhập bí mật; lặn xuống",
+      "en": "to sneak into; to infiltrate; to dive into"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "黑客试图潜入公司的内部网络系统。",
+      "pinyin": "Hēikè shìtú qiánrù gōngsī de nèibù wǎngluò xìtǒng.",
+      "meaning": {
+        "vi": "Tin tặc tìm cách xâm nhập vào hệ thống mạng nội bộ của công ty.",
+        "en": "Hackers tried to infiltrate the company's internal network system."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3167",
+    "hanzi": "牵涉",
+    "pinyin": "qiānshè",
+    "meaning": {
+      "vi": "liên quan; dính líu đến",
+      "en": "to involve; to concern; to implicate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项调查牵涉的范围非常广泛。",
+      "pinyin": "Zhè xiàng diàochá qiānshè de fànwéi fēicháng guǎngfàn.",
+      "meaning": {
+        "vi": "Phạm vi liên quan của cuộc điều tra này rất rộng.",
+        "en": "The scope of this investigation involves a very wide range."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3168",
+    "hanzi": "签署",
+    "pinyin": "qiānshǔ",
+    "meaning": {
+      "vi": "ký kết; ký (văn bản, hiệp định)",
+      "en": "to sign (an agreement or official document)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国代表在会议上正式签署了合作协议。",
+      "pinyin": "Liǎng guó dàibiǎo zài huìyì shàng zhèngshì qiānshǔ le hézuò xiéyì.",
+      "meaning": {
+        "vi": "Đại diện hai nước đã chính thức ký kết hiệp định hợp tác tại hội nghị.",
+        "en": "Representatives of both countries formally signed the cooperation agreement at the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3169",
+    "hanzi": "潜水",
+    "pinyin": "qiánshuǐ",
+    "meaning": {
+      "vi": "lặn (dưới nước); im lặng xem tin không lên tiếng (trong nhóm chat)",
+      "en": "to dive; to go underwater; to lurk in a chat group"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "去年夏天我们在海边第一次体验了潜水。",
+      "pinyin": "Qùnián xiàtiān wǒmen zài hǎibiān dìyī cì tǐyàn le qiánshuǐ.",
+      "meaning": {
+        "vi": "Mùa hè năm ngoái chúng tôi đã lần đầu trải nghiệm lặn biển.",
+        "en": "Last summer we tried diving at the seaside for the first time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3170",
+    "hanzi": "前所未有",
+    "pinyin": "qiánsuǒwèiyǒu",
+    "meaning": {
+      "vi": "chưa từng có; vô tiền khoáng hậu",
+      "en": "unprecedented; never seen before"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项科研项目取得了前所未有的突破。",
+      "pinyin": "Zhè xiàng kēyán xiàngmù qǔdé le qiánsuǒwèiyǒu de tūpò.",
+      "meaning": {
+        "vi": "Dự án nghiên cứu khoa học này đã đạt được bước đột phá chưa từng có.",
+        "en": "This research project achieved an unprecedented breakthrough."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3171",
+    "hanzi": "前台",
+    "pinyin": "qiántái",
+    "meaning": {
+      "vi": "quầy lễ tân; sân khấu phía trước (tiền đài)",
+      "en": "front desk; reception; front of the stage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "您办完入住后，可以把房卡寄存在前台。",
+      "pinyin": "Nín bànwán rùzhù hòu, kěyǐ bǎ fángkǎ jìcún zài qiántái.",
+      "meaning": {
+        "vi": "Sau khi làm thủ tục nhận phòng xong, bạn có thể gửi thẻ phòng ở quầy lễ tân.",
+        "en": "After checking in, you can leave your room card at the front desk."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3172",
+    "hanzi": "欠条",
+    "pinyin": "qiàntiáo",
+    "meaning": {
+      "vi": "giấy nợ; giấy biên nhận nợ",
+      "en": "IOU; debt note"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "借钱的时候最好当面写一张欠条。",
+      "pinyin": "Jièqián de shíhou zuìhǎo dāngmiàn xiě yì zhāng qiàntiáo.",
+      "meaning": {
+        "vi": "Khi vay tiền tốt nhất nên viết một tờ giấy nợ ngay trước mặt nhau.",
+        "en": "When borrowing money, it is best to write an IOU in person."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3173",
+    "hanzi": "潜艇",
+    "pinyin": "qiántǐng",
+    "meaning": {
+      "vi": "tàu ngầm",
+      "en": "submarine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那艘潜艇悄无声息地潜入了深海。",
+      "pinyin": "Nà sōu qiántǐng qiǎowúshēngxī de qiánrù le shēnhǎi.",
+      "meaning": {
+        "vi": "Chiếc tàu ngầm đó lặng lẽ lặn xuống biển sâu.",
+        "en": "That submarine silently dove into the deep sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3174",
+    "hanzi": "牵头",
+    "pinyin": "qiāntóu",
+    "meaning": {
+      "vi": "đứng ra chủ trì; khởi xướng và dẫn dắt",
+      "en": "to take the lead; to spearhead; to initiate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次社区公益活动由王老师牵头组织。",
+      "pinyin": "Zhè cì shèqū gōngyì huódòng yóu Wáng lǎoshī qiāntóu zǔzhī.",
+      "meaning": {
+        "vi": "Hoạt động thiện nguyện cộng đồng lần này do thầy Vương đứng ra chủ trì tổ chức.",
+        "en": "This community charity event is spearheaded by Teacher Wang."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3175",
+    "hanzi": "前无古人",
+    "pinyin": "qiánwúgǔrén",
+    "meaning": {
+      "vi": "xưa nay chưa từng có; chưa ai làm được trước đó",
+      "en": "without precedent in history; unprecedented"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他完成了这项前无古人的壮举。",
+      "pinyin": "Tā wánchéng le zhè xiàng qiánwúgǔrén de zhuàngjǔ.",
+      "meaning": {
+        "vi": "Anh ấy đã hoàn thành kỳ tích xưa nay chưa từng có này.",
+        "en": "He accomplished this unprecedented feat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3176",
+    "hanzi": "前夕",
+    "pinyin": "qiánxī",
+    "meaning": {
+      "vi": "đêm hôm trước; trước thềm (một sự kiện)",
+      "en": "the eve of; just before"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春节前夕，火车站里挤满了回家的人。",
+      "pinyin": "Chūnjié qiánxī, huǒchēzhàn lǐ jǐmǎn le huíjiā de rén.",
+      "meaning": {
+        "vi": "Trước thềm Tết Nguyên đán, nhà ga chật kín người về quê.",
+        "en": "On the eve of Spring Festival, the train station was packed with people heading home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3177",
+    "hanzi": "迁徙",
+    "pinyin": "qiānxǐ",
+    "meaning": {
+      "vi": "di cư; thiên di",
+      "en": "to migrate; migration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每年秋天，候鸟都会向温暖的南方迁徙。",
+      "pinyin": "Měinián qiūtiān, hòuniǎo dōu huì xiàng wēnnuǎn de nánfāng qiānxǐ.",
+      "meaning": {
+        "vi": "Mỗi độ thu về, chim di trú đều bay về phương nam ấm áp.",
+        "en": "Every autumn, migratory birds move south to warmer regions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3178",
+    "hanzi": "前线",
+    "pinyin": "qiánxiàn",
+    "meaning": {
+      "vi": "tiền tuyến; tuyến đầu",
+      "en": "front line; battlefront"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记者们冒着危险前往前线进行报道。",
+      "pinyin": "Jìzhěmen mào zhe wēixiǎn qiánwǎng qiánxiàn jìnxíng bàodào.",
+      "meaning": {
+        "vi": "Các phóng viên bất chấp nguy hiểm đến tuyến đầu để đưa tin.",
+        "en": "Reporters braved danger to travel to the front line to file reports."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3179",
+    "hanzi": "浅显",
+    "pinyin": "qiǎnxiǎn",
+    "meaning": {
+      "vi": "nông cạn; dễ hiểu, giản dị",
+      "en": "plain and easy to understand; simple"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本书用浅显的语言解释了复杂的科学道理。",
+      "pinyin": "Zhè běn shū yòng qiǎnxiǎn de yǔyán jiěshì le fùzá de kēxué dàolǐ.",
+      "meaning": {
+        "vi": "Cuốn sách này dùng ngôn ngữ dễ hiểu để giải thích các nguyên lý khoa học phức tạp.",
+        "en": "This book explains complex scientific principles in plain language."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3180",
+    "hanzi": "潜心",
+    "pinyin": "qiánxīn",
+    "meaning": {
+      "vi": "chuyên tâm; dốc lòng (nghiên cứu, học tập)",
+      "en": "to devote oneself wholeheartedly; to concentrate deeply"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位科学家多年来一直潜心研究新能源技术。",
+      "pinyin": "Zhè wèi kēxuéjiā duōnián lái yìzhí qiánxīn yánjiū xīn néngyuán jìshù.",
+      "meaning": {
+        "vi": "Nhà khoa học này nhiều năm qua luôn chuyên tâm nghiên cứu công nghệ năng lượng mới.",
+        "en": "This scientist has devoted himself wholeheartedly to researching new energy technology for years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3181",
+    "hanzi": "谦逊",
+    "pinyin": "qiānxùn",
+    "meaning": {
+      "vi": "khiêm nhường; khiêm tốn",
+      "en": "modest; humble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她虽然成绩优秀，但为人非常谦逊。",
+      "pinyin": "Tā suīrán chéngjì yōuxiù, dàn wéirén fēicháng qiānxùn.",
+      "meaning": {
+        "vi": "Tuy thành tích rất xuất sắc nhưng cô ấy sống vô cùng khiêm nhường.",
+        "en": "Although her achievements are outstanding, she is very humble."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3182",
+    "hanzi": "前沿",
+    "pinyin": "qiányán",
+    "meaning": {
+      "vi": "tuyến đầu; lĩnh vực tiên phong (khoa học, công nghệ)",
+      "en": "frontier; cutting edge; forward position"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人工智能是目前科技发展的最前沿。",
+      "pinyin": "Réngōng zhìnéng shì mùqián kējì fāzhǎn de zuì qiányán.",
+      "meaning": {
+        "vi": "Trí tuệ nhân tạo hiện là lĩnh vực tiên phong nhất của phát triển công nghệ.",
+        "en": "Artificial intelligence is currently at the cutting edge of technological development."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3183",
+    "hanzi": "歉意",
+    "pinyin": "qiànyì",
+    "meaning": {
+      "vi": "sự áy náy; lời xin lỗi",
+      "en": "apology; regret"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "对于昨天的误会，我向你表示深深的歉意。",
+      "pinyin": "Duìyú zuótiān de wùhuì, wǒ xiàng nǐ biǎoshì shēnshēn de qiànyì.",
+      "meaning": {
+        "vi": "Về sự hiểu lầm ngày hôm qua, tôi xin gửi lời xin lỗi chân thành đến bạn.",
+        "en": "I offer my sincere apologies to you for yesterday's misunderstanding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3184",
+    "hanzi": "迁移",
+    "pinyin": "qiānyí",
+    "meaning": {
+      "vi": "di dời; chuyển đổi (dữ liệu, dân cư)",
+      "en": "to migrate; to relocate; to transfer (data)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "技术人员正在把旧系统的数据迁移到新平台。",
+      "pinyin": "Jìshù rényuán zhèngzài bǎ jiù xìtǒng de shùjù qiānyí dào xīn píngtái.",
+      "meaning": {
+        "vi": "Nhân viên kỹ thuật đang chuyển dữ liệu từ hệ thống cũ sang nền tảng mới.",
+        "en": "Technicians are migrating data from the old system to the new platform."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3185",
+    "hanzi": "潜移默化",
+    "pinyin": "qiányí-mòhuà",
+    "meaning": {
+      "vi": "ảnh hưởng âm thầm; thấm dần không hay biết",
+      "en": "to exert a subtle, imperceptible influence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家庭环境对孩子的成长有潜移默化的影响。",
+      "pinyin": "Jiātíng huánjìng duì háizi de chéngzhǎng yǒu qiányí-mòhuà de yǐngxiǎng.",
+      "meaning": {
+        "vi": "Môi trường gia đình có ảnh hưởng âm thầm đến sự trưởng thành của trẻ.",
+        "en": "The family environment has a subtle, imperceptible influence on a child's growth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3186",
+    "hanzi": "签约",
+    "pinyin": "qiānyuē",
+    "meaning": {
+      "vi": "ký hợp đồng; ký kết thỏa thuận",
+      "en": "to sign a contract"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两家企业将在下周一举行正式签约仪式。",
+      "pinyin": "Liǎng jiā qǐyè jiāng zài xià zhōuyī jǔxíng zhèngshì qiānyuē yíshì.",
+      "meaning": {
+        "vi": "Hai doanh nghiệp sẽ tổ chức lễ ký kết hợp đồng chính thức vào thứ Hai tuần tới.",
+        "en": "The two companies will hold a formal contract-signing ceremony next Monday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3187",
+    "hanzi": "潜在",
+    "pinyin": "qiánzài",
+    "meaning": {
+      "vi": "tiềm ẩn; tiềm năng",
+      "en": "potential; latent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要提前预防这些潜在的安全风险。",
+      "pinyin": "Wǒmen yào tíqián yùfáng zhèxiē qiánzài de ānquán fēngxiǎn.",
+      "meaning": {
+        "vi": "Chúng ta cần phòng ngừa trước những rủi ro an toàn tiềm ẩn này.",
+        "en": "We need to prevent these potential safety risks in advance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3188",
+    "hanzi": "谴责",
+    "pinyin": "qiǎnzé",
+    "meaning": {
+      "vi": "lên án; chỉ trích mạnh mẽ",
+      "en": "to condemn; to denounce"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种破坏环境的行为受到了大家的严厉谴责。",
+      "pinyin": "Zhè zhǒng pòhuài huánjìng de xíngwéi shòudào le dàjiā de yánlì qiǎnzé.",
+      "meaning": {
+        "vi": "Hành vi phá hoại môi trường này đã bị mọi người lên án gay gắt.",
+        "en": "This act of damaging the environment was strongly condemned by everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3189",
+    "hanzi": "牵制",
+    "pinyin": "qiānzhì",
+    "meaning": {
+      "vi": "kiềm chế; kìm chân",
+      "en": "to restrain; to tie down; to hold in check"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两项规定互相牵制，保证了制度的公平。",
+      "pinyin": "Liǎng xiàng guīdìng hùxiāng qiānzhì, bǎozhèng le zhìdù de gōngpíng.",
+      "meaning": {
+        "vi": "Hai quy định kiềm chế lẫn nhau, đảm bảo sự công bằng của chế độ.",
+        "en": "The two rules keep each other in check, ensuring the fairness of the system."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3190",
+    "hanzi": "千姿百态",
+    "pinyin": "qiānzī-bǎitài",
+    "meaning": {
+      "vi": "muôn hình vạn trạng; trăm dáng nghìn vẻ",
+      "en": "in a thousand poses and a hundred forms; diverse and varied"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天到了，公园里的花朵开得千姿百态。",
+      "pinyin": "Chūntiān dào le, gōngyuán lǐ de huāduǒ kāi de qiānzī-bǎitài.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, hoa trong công viên nở muôn hình vạn trạng.",
+        "en": "Spring has arrived, and the flowers in the park bloom in endless variety."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3191",
+    "hanzi": "翘",
+    "pinyin": "qiào",
+    "meaning": {
+      "vi": "vểnh lên; nhô lên, cong lên",
+      "en": "to turn up; to stick up; to warp"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个好消息，她的嘴角微微翘了起来。",
+      "pinyin": "Tīngdào zhège hǎo xiāoxi, tā de zuǐjiǎo wēiwēi qiào le qǐlái.",
+      "meaning": {
+        "vi": "Nghe tin vui này, khóe miệng cô ấy khẽ nhếch cong lên.",
+        "en": "Hearing the good news, the corners of her mouth curved up slightly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3192",
+    "hanzi": "撬",
+    "pinyin": "qiào",
+    "meaning": {
+      "vi": "nạy; cạy, bẩy lên",
+      "en": "to pry open; to lever"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人用工具把钉紧的木箱慢慢撬开了。",
+      "pinyin": "Gōngrén yòng gōngjù bǎ dìngjǐn de mùxiāng mànmàn qiàokāi le.",
+      "meaning": {
+        "vi": "Người thợ dùng dụng cụ từ từ cạy mở chiếc thùng gỗ đóng chặt.",
+        "en": "The worker used a tool to slowly pry open the tightly nailed wooden crate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3193",
+    "hanzi": "憔悴",
+    "pinyin": "qiáocuì",
+    "meaning": {
+      "vi": "tiều tụy; hốc hác, phờ phạc",
+      "en": "haggard; gaunt; wan"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续熬夜加班后，他看起来十分憔悴。",
+      "pinyin": "Liánxù áoyè jiābān hòu, tā kàn qǐlái shífēn qiáocuì.",
+      "meaning": {
+        "vi": "Sau nhiều đêm liền thức khuya tăng ca, trông anh ấy vô cùng tiều tụy.",
+        "en": "After working late nights in a row, he looks very haggard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3194",
+    "hanzi": "巧合",
+    "pinyin": "qiǎohé",
+    "meaning": {
+      "vi": "trùng hợp; sự tình cờ",
+      "en": "coincidence; coincidental"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在同一天买了同一本书，真是巧合。",
+      "pinyin": "Wǒmen zài tóng yì tiān mǎi le tóng yì běn shū, zhēn shì qiǎohé.",
+      "meaning": {
+        "vi": "Chúng tôi mua cùng một cuốn sách vào đúng cùng một ngày, thật là trùng hợp.",
+        "en": "We bought the same book on the very same day—what a coincidence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3195",
+    "hanzi": "窍门",
+    "pinyin": "qiàomén",
+    "meaning": {
+      "vi": "bí quyết; mẹo hay",
+      "en": "knack; trick; key method"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要掌握了窍门，学习语法就不难了。",
+      "pinyin": "Zhǐyào zhǎngwò le qiàomén, xuéxí yǔfǎ jiù bù nán le.",
+      "meaning": {
+        "vi": "Chỉ cần nắm được bí quyết thì học ngữ pháp sẽ không còn khó nữa.",
+        "en": "Once you get the hang of the trick, learning grammar isn't hard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3196",
+    "hanzi": "敲诈",
+    "pinyin": "qiāozhà",
+    "meaning": {
+      "vi": "tống tiền; cưỡng đoạt tài sản",
+      "en": "to blackmail; to extort"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到敲诈行为时，应当立刻向警方求助。",
+      "pinyin": "Yùdào qiāozhà xíngwéi shí, yīngdāng lìkè xiàng jǐngfāng qiúzhù.",
+      "meaning": {
+        "vi": "Khi gặp hành vi tống tiền, nên lập tức báo cảnh sát để được hỗ trợ.",
+        "en": "If you encounter extortion, you should immediately ask the police for help."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3197",
+    "hanzi": "恰巧",
+    "pinyin": "qiàqiǎo",
+    "meaning": {
+      "vi": "đúng lúc; vừa hay, tình cờ",
+      "en": "by chance; just happen to; as luck would have it"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我出门找你的时候，恰巧在楼下遇见了你。",
+      "pinyin": "Wǒ chūmén zhǎo nǐ de shíhou, qiàqiǎo zài lóuxià yùjiàn le nǐ.",
+      "meaning": {
+        "vi": "Lúc tôi ra ngoài tìm bạn thì vừa hay gặp bạn ngay dưới nhà.",
+        "en": "When I went out looking for you, I happened to run into you downstairs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3198",
+    "hanzi": "恰如其分",
+    "pinyin": "qiàrú-qífèn",
+    "meaning": {
+      "vi": "đúng mức; vừa vặn, xác đáng",
+      "en": "apt; well-proportioned; just right"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师对这篇作文的评价恰如其分。",
+      "pinyin": "Lǎoshī duì zhè piān zuòwén de píngjià qiàrú-qífèn.",
+      "meaning": {
+        "vi": "Lời nhận xét của giáo viên về bài văn này rất xác đáng.",
+        "en": "The teacher's comment on this essay was just right."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3199",
+    "hanzi": "洽谈",
+    "pinyin": "qiàtán",
+    "meaning": {
+      "vi": "đàm phán; thương lượng (hợp tác, kinh doanh)",
+      "en": "to hold business talks; to negotiate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两家公司明天将洽谈新的合作项目。",
+      "pinyin": "Liǎng jiā gōngsī míngtiān jiāng qiàtán xīn de hézuò xiàngmù.",
+      "meaning": {
+        "vi": "Hai công ty ngày mai sẽ đàm phán về dự án hợp tác mới.",
+        "en": "The two companies will discuss the new cooperation project tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3200",
+    "hanzi": "起步",
+    "pinyin": "qǐbù",
+    "meaning": {
+      "vi": "bắt đầu; khởi đầu, khởi động",
+      "en": "to get started; to move off (of a vehicle); to start out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的小店虽然刚刚起步，但生意不错。",
+      "pinyin": "Tā de xiǎodiàn suīrán gānggāng qǐbù, dàn shēngyi búcuò.",
+      "meaning": {
+        "vi": "Cửa hàng nhỏ của anh ấy tuy mới bắt đầu nhưng buôn bán khá tốt.",
+        "en": "Although his small shop is just getting started, business is quite good."
+      }
+    }
+  }
+]

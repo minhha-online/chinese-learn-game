@@ -84,7 +84,7 @@ HSK 7 to 9 waits: its word files are about a third done.
 - 两 is taught as the two for counting things, next to 二 for the number.
 - Tests that several stages share are now in `src/play/craft.ts`, and T6 is in `src/play/order.ts`. Stages 2 and 3 use the shared ones too.
 - When characters run about (T4) in Stages 3 and 4, the camera now shows the whole yard. On a phone they used to run out of the picture.
-- GitHub runs the browser tests on three machines at once, because one machine was near its 15-minute limit.
+- GitHub runs the browser tests on four machines at once, because one machine was near its 15-minute limit.
 
 **Word check, to pass on to Antigravity**
 - To correct: hsk1_0157 便宜 and hsk1_0065 贵, "Bộ quần áo này" should be "Chiếc áo này". hsk1_0167 去, "Ngày mai tôi đi học" should be "Ngày mai tôi đến trường".

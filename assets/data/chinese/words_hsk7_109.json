@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_5401",
+    "hanzi": "转化",
+    "pinyin": "zhuǎnhuà",
+    "meaning": {
+      "vi": "chuyển hóa; biến đổi thành",
+      "en": "to transform; to convert; to change into"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他学会了把工作压力转化为前进的动力。",
+      "pinyin": "Tā xuéhuì le bǎ gōngzuò yālì zhuǎnhuà wéi qiánjìn de dònglì.",
+      "meaning": {
+        "vi": "Anh ấy đã học cách chuyển hóa áp lực công việc thành động lực tiến lên.",
+        "en": "He learned to turn work pressure into motivation to move forward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5402",
+    "hanzi": "传记",
+    "pinyin": "zhuànjì",
+    "meaning": {
+      "vi": "tiểu sử; truyện ký",
+      "en": "biography"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她很喜欢读世界著名科学家的传记。",
+      "pinyin": "Tā hěn xǐhuan dú shìjiè zhùmíng kēxuéjiā de zhuànjì.",
+      "meaning": {
+        "vi": "Cô ấy rất thích đọc tiểu sử của các nhà khoa học nổi tiếng thế giới.",
+        "en": "She loves reading biographies of world-famous scientists."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5403",
+    "hanzi": "专辑",
+    "pinyin": "zhuānjí",
+    "meaning": {
+      "vi": "album (nhạc); tuyển tập chuyên đề",
+      "en": "album; special collection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位歌手下个月将发行一张新专辑。",
+      "pinyin": "Zhè wèi gēshǒu xià gè yuè jiāng fāxíng yì zhāng xīn zhuānjí.",
+      "meaning": {
+        "vi": "Ca sĩ này sẽ phát hành một album mới vào tháng sau.",
+        "en": "This singer will release a new album next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5404",
+    "hanzi": "专栏",
+    "pinyin": "zhuānlán",
+    "meaning": {
+      "vi": "chuyên mục; mục báo riêng",
+      "en": "column (in a newspaper or magazine)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在一家本地报纸上开设了美食专栏。",
+      "pinyin": "Tā zài yì jiā běndì bàozhǐ shang kāishè le měishí zhuānlán.",
+      "meaning": {
+        "vi": "Cô ấy mở một chuyên mục ẩm thực trên một tờ báo địa phương.",
+        "en": "She started a food column in a local newspaper."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5405",
+    "hanzi": "专卖",
+    "pinyin": "zhuānmài",
+    "meaning": {
+      "vi": "chuyên bán; bán độc quyền",
+      "en": "exclusive sale; monopoly sale; specialty retail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "市中心新开了一家运动品牌专卖店。",
+      "pinyin": "Shìzhōngxīn xīn kāi le yì jiā yùndòng pǐnpái zhuānmàidiàn.",
+      "meaning": {
+        "vi": "Ở trung tâm thành phố mới mở một cửa hàng chuyên bán đồ thể thao chính hãng.",
+        "en": "A brand-name sportswear specialty store newly opened in the city center."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5406",
+    "hanzi": "专人",
+    "pinyin": "zhuānrén",
+    "meaning": {
+      "vi": "người phụ trách riêng; nhân sự chuyên trách",
+      "en": "dedicated person; specially assigned staff"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个重要项目会有专人负责跟进。",
+      "pinyin": "Zhè ge zhòngyào xiàngmù huì yǒu zhuānrén fùzé gēnjìn.",
+      "meaning": {
+        "vi": "Dự án quan trọng này sẽ có người phụ trách riêng theo dõi.",
+        "en": "A dedicated person will be responsible for following up on this important project."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5407",
+    "hanzi": "专项",
+    "pinyin": "zhuānxiàng",
+    "meaning": {
+      "vi": "chuyên đề; hạng mục riêng",
+      "en": "special item; dedicated project or fund"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校申请了一笔专项资金来更新图书馆。",
+      "pinyin": "Xuéxiào shēnqǐng le yì bǐ zhuānxiàng zījīn lái gēngxīn túshūguǎn.",
+      "meaning": {
+        "vi": "Nhà trường đã xin một khoản kinh phí chuyên mục để nâng cấp thư viện.",
+        "en": "The school applied for a special fund to renovate the library."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5408",
+    "hanzi": "撰写",
+    "pinyin": "zhuànxiě",
+    "meaning": {
+      "vi": "biên soạn; viết (tài liệu, báo cáo trang trọng)",
+      "en": "to write; to compose; to draft (a formal text)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他花了两个星期才完成这篇调研报告的撰写。",
+      "pinyin": "Tā huā le liǎng gè xīngqī cái wánchéng zhè piān diàoyán bàogào de zhuànxiě.",
+      "meaning": {
+        "vi": "Anh ấy mất hai tuần mới hoàn thành việc viết báo cáo khảo sát này.",
+        "en": "He spent two weeks finishing the writing of this research report."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5409",
+    "hanzi": "转型",
+    "pinyin": "zhuǎnxíng",
+    "meaning": {
+      "vi": "chuyển đổi mô hình; chuyển mình",
+      "en": "to transform (an industry or business); transition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那家传统工厂正在努力向环保产业转型。",
+      "pinyin": "Nà jiā chuántǒng gōngchǎng zhèngzài nǔlì xiàng huánbǎo chǎnyè zhuǎnxíng.",
+      "meaning": {
+        "vi": "Nhà máy truyền thống đó đang nỗ lực chuyển đổi sang ngành công nghiệp bảo vệ môi trường.",
+        "en": "That traditional factory is working hard to transition into the green industry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5410",
+    "hanzi": "转眼",
+    "pinyin": "zhuǎnyǎn",
+    "meaning": {
+      "vi": "chớp mắt; thoáng cái",
+      "en": "in the blink of an eye; in no time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "时间过得真快，转眼间一年又过去了。",
+      "pinyin": "Shíjiān guò de zhēn kuài, zhuǎnyǎn jiān yì nián yòu guòqù le.",
+      "meaning": {
+        "vi": "Thời gian trôi nhanh thật, thoáng cái một năm nữa lại qua rồi.",
+        "en": "Time flies so fast; another year has passed in the blink of an eye."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5411",
+    "hanzi": "转悠",
+    "pinyin": "zhuànyou",
+    "meaning": {
+      "vi": "đi vòng quanh; dạo quanh; lảng vảng",
+      "en": "to stroll around; to wander around"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚饭后，爸爸喜欢在小区附近转悠一会儿。",
+      "pinyin": "Wǎnfàn hòu, bàba xǐhuan zài xiǎoqū fùjìn zhuànyou yíhuìr.",
+      "meaning": {
+        "vi": "Sau bữa tối, bố thích đi dạo loanh quanh gần khu chung cư một lát.",
+        "en": "After dinner, Dad likes to stroll around the neighborhood for a while."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5412",
+    "hanzi": "转载",
+    "pinyin": "zhuǎnzǎi",
+    "meaning": {
+      "vi": "đăng lại; đăng tải lại",
+      "en": "to reprint; to republish; to repost"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "未经作者同意，本站文章谢绝转载。",
+      "pinyin": "Wèi jīng zuòzhě tóngyì, běnzhàn wénzhāng xièjué zhuǎnzǎi.",
+      "meaning": {
+        "vi": "Khi chưa có sự đồng ý của tác giả, xin vui lòng không đăng lại bài viết của trang này.",
+        "en": "Reprinting articles from this site without the author's permission is prohibited."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5413",
+    "hanzi": "转折",
+    "pinyin": "zhuǎnzhé",
+    "meaning": {
+      "vi": "chuyển ngoặt; bước chuyển biến",
+      "en": "turn; shift (in a plot or situation)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的结尾有一个让人意想不到的转折。",
+      "pinyin": "Zhè bù diànyǐng de jiéwěi yǒu yí gè ràng rén yìxiǎngbúdào de zhuǎnzhé.",
+      "meaning": {
+        "vi": "Phần kết của bộ phim này có một cú ngoặt khiến người ta không ngờ tới.",
+        "en": "The ending of this movie has an unexpected twist."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5414",
+    "hanzi": "转折点",
+    "pinyin": "zhuǎnzhédiǎn",
+    "meaning": {
+      "vi": "điểm ngoặt; bước ngoặt",
+      "en": "turning point"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出国留学是他人生中重要的转折点。",
+      "pinyin": "Chūguó liúxué shì tā rénshēng zhōng zhòngyào de zhuǎnzhédiǎn.",
+      "meaning": {
+        "vi": "Đi du học là một bước ngoặt quan trọng trong cuộc đời anh ấy.",
+        "en": "Studying abroad was an important turning point in his life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5415",
+    "hanzi": "专职",
+    "pinyin": "zhuānzhí",
+    "meaning": {
+      "vi": "chuyên trách; làm việc toàn thời gian",
+      "en": "full-time; dedicated (position or staff)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们公司今年新聘请了两位专职翻译。",
+      "pinyin": "Wǒmen gōngsī jīnnián xīn pìnqǐng le liǎng wèi zhuānzhí fānyì.",
+      "meaning": {
+        "vi": "Công ty chúng tôi năm nay mới tuyển thêm hai phiên dịch viên toàn thời gian.",
+        "en": "Our company hired two new full-time translators this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5416",
+    "hanzi": "专制",
+    "pinyin": "zhuānzhì",
+    "meaning": {
+      "vi": "chuyên chế; độc đoán",
+      "en": "autocratic; dictatorial; autocracy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都不喜欢他那种专制的工作作风。",
+      "pinyin": "Dàjiā dōu bù xǐhuan tā nà zhǒng zhuānzhì de gōngzuò zuòfēng.",
+      "meaning": {
+        "vi": "Mọi người đều không thích phong cách làm việc độc đoán đó của anh ta.",
+        "en": "Nobody likes his dictatorial working style."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5417",
+    "hanzi": "专著",
+    "pinyin": "zhuānzhù",
+    "meaning": {
+      "vi": "chuyên khảo; sách nghiên cứu chuyên sâu",
+      "en": "monograph; scholarly book"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "教授去年出版了一本关于中国茶文化的专著。",
+      "pinyin": "Jiàoshòu qùnián chūbǎn le yì běn guānyú Zhōngguó chá wénhuà de zhuānzhù.",
+      "meaning": {
+        "vi": "Năm ngoái giáo sư đã xuất bản một cuốn chuyên khảo về văn hóa trà Trung Quốc.",
+        "en": "The professor published a monograph on Chinese tea culture last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5418",
+    "hanzi": "爪子",
+    "pinyin": "zhuǎzi",
+    "meaning": {
+      "vi": "móng vuốt; bàn chân (thú, chim)",
+      "en": "paw; claw"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雪地上留着一串小猫的爪子印。",
+      "pinyin": "Xuědì shang liúzhe yí chuàn xiǎomāo de zhuǎzi yìn.",
+      "meaning": {
+        "vi": "Trên nền tuyết còn in lại một chuỗi dấu chân mèo con.",
+        "en": "A trail of kitten paw prints was left on the snow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5419",
+    "hanzi": "主编",
+    "pinyin": "zhǔbiān",
+    "meaning": {
+      "vi": "chủ biên; tổng biên tập",
+      "en": "editor-in-chief; to edit (a book or publication)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本词典是由两位退休老师共同主编的。",
+      "pinyin": "Zhè běn cídiǎn shì yóu liǎng wèi tuìxiū lǎoshī gòngtóng zhǔbiān de.",
+      "meaning": {
+        "vi": "Cuốn từ điển này do hai giáo viên về hưu đồng chủ biên.",
+        "en": "This dictionary was co-edited by two retired teachers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5420",
+    "hanzi": "贮藏",
+    "pinyin": "zhùcáng",
+    "meaning": {
+      "vi": "cất trữ; dự trữ; bảo quản",
+      "en": "to store; to lay in; to keep in storage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋收以后，农民们忙着把粮食贮藏起来。",
+      "pinyin": "Qiūshōu yǐhòu, nóngmínmen mángzhe bǎ liángshi zhùcáng qǐlái.",
+      "meaning": {
+        "vi": "Sau vụ thu hoạch mùa thu, nông dân bận rộn cất trữ lương thực.",
+        "en": "After the autumn harvest, farmers are busy storing the grain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5421",
+    "hanzi": "著称",
+    "pinyin": "zhùchēng",
+    "meaning": {
+      "vi": "nổi tiếng vì; lừng danh với",
+      "en": "to be famous for; to be well known for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古城以小吃和安静的小巷著称。",
+      "pinyin": "Zhè zuò gǔchéng yǐ xiǎochī hé ānjìng de xiǎoxiàng zhùchēng.",
+      "meaning": {
+        "vi": "Thành cổ này nổi tiếng với các món ăn vặt và những con hẻm yên tĩnh.",
+        "en": "This ancient town is famous for its snacks and quiet alleys."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5422",
+    "hanzi": "住处",
+    "pinyin": "zhùchù",
+    "meaning": {
+      "vi": "chỗ ở; nơi cư trú",
+      "en": "residence; dwelling; place to live"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他刚搬到这个城市，还在找合适的住处。",
+      "pinyin": "Tā gāng bān dào zhè ge chéngshì, hái zài zhǎo héshì de zhùchù.",
+      "meaning": {
+        "vi": "Anh ấy mới chuyển đến thành phố này, vẫn đang tìm chỗ ở phù hợp.",
+        "en": "He just moved to this city and is still looking for a suitable place to live."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5423",
+    "hanzi": "主打",
+    "pinyin": "zhǔdǎ",
+    "meaning": {
+      "vi": "chủ lực; nổi bật (sản phẩm, bài hát, phong cách)",
+      "en": "flagship; featured; main selling point"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "牛肉面是这家老店的主打菜品。",
+      "pinyin": "Niúròumiàn shì zhè jiā lǎodiàn de zhǔdǎ càipǐn.",
+      "meaning": {
+        "vi": "Mì bò là món chủ lực của quán lâu năm này.",
+        "en": "Beef noodles are the signature dish of this longtime restaurant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5424",
+    "hanzi": "注定",
+    "pinyin": "zhùdìng",
+    "meaning": {
+      "vi": "định sẵn; tất định; chắc chắn sẽ",
+      "en": "destined; doomed; bound to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果不认真准备，这次计划注定要失败。",
+      "pinyin": "Rúguǒ bú rènzhēn zhǔnbèi, zhè cì jìhuà zhùdìng yào shībài.",
+      "meaning": {
+        "vi": "Nếu không chuẩn bị kỹ lưỡng thì kế hoạch lần này chắc chắn sẽ thất bại.",
+        "en": "Without careful preparation, this plan is bound to fail."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5425",
+    "hanzi": "嘱咐",
+    "pinyin": "zhǔfù",
+    "meaning": {
+      "vi": "dặn dò; căn dặn",
+      "en": "to enjoin; to advise; to remind repeatedly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "临出门前，妈妈再三嘱咐我路上小心。",
+      "pinyin": "Lín chūmén qián, māma zàisān zhǔfù wǒ lùshang xiǎoxīn.",
+      "meaning": {
+        "vi": "Trước khi ra khỏi nhà, mẹ dặn đi dặn lại tôi đi đường cẩn thận.",
+        "en": "Right before I left home, Mom repeatedly reminded me to be careful on the road."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5426",
+    "hanzi": "竹竿",
+    "pinyin": "zhúgān",
+    "meaning": {
+      "vi": "cây sào tre; gậy tre",
+      "en": "bamboo pole"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶用一根长竹竿在院子里晒衣服。",
+      "pinyin": "Nǎinai yòng yì gēn cháng zhúgān zài yuànzi li shài yīfu.",
+      "meaning": {
+        "vi": "Bà nội dùng một cây sào tre dài để phơi quần áo ngoài sân.",
+        "en": "Grandma used a long bamboo pole to dry clothes in the yard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5427",
+    "hanzi": "朱红",
+    "pinyin": "zhūhóng",
+    "meaning": {
+      "vi": "đỏ son; đỏ tươi",
+      "en": "vermilion; bright red"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老宅的朱红大门在阳光下格外醒目。",
+      "pinyin": "Lǎozhái de zhūhóng dàmén zài yángguāng xià géwài xǐngmù.",
+      "meaning": {
+        "vi": "Cánh cổng đỏ son của ngôi nhà cổ nổi bật lạ thường dưới ánh nắng.",
+        "en": "The vermilion front gate of the old residence stood out strikingly in the sunlight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5428",
+    "hanzi": "住户",
+    "pinyin": "zhùhù",
+    "meaning": {
+      "vi": "hộ dân cư; cư dân",
+      "en": "resident; household"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "物业已经通知所有住户明天上午停水。",
+      "pinyin": "Wùyè yǐjīng tōngzhī suǒyǒu zhùhù míngtiān shàngwǔ tíngshuǐ.",
+      "meaning": {
+        "vi": "Ban quản lý đã thông báo cho tất cả các hộ dân rằng sáng mai cắt nước.",
+        "en": "Property management has notified all residents that the water will be shut off tomorrow morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5429",
+    "hanzi": "坠",
+    "pinyin": "zhuì",
+    "meaning": {
+      "vi": "rơi; rớt xuống (từ trên cao); vật đeo rủ",
+      "en": "to fall; to drop; hanging ornament"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新闻报道一架小飞机昨晚坠入大海。",
+      "pinyin": "Xīnwén bàodào yí jià xiǎo fēijī zuówǎn zhuì rù dàhǎi.",
+      "meaning": {
+        "vi": "Bản tin đưa tin một chiếc máy bay nhỏ đã rơi xuống biển tối qua.",
+        "en": "The news reported that a small plane crashed into the sea last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5430",
+    "hanzi": "追悼",
+    "pinyin": "zhuīdào",
+    "meaning": {
+      "vi": "tưởng niệm (người đã khuất); truy điệu",
+      "en": "to mourn; to hold a memorial for (the deceased)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "亲友们星期五上午参加老人的追悼会。",
+      "pinyin": "Qīnyǒumen xīngqīwǔ shàngwǔ cānjiā lǎorén de zhuīdàohuì.",
+      "meaning": {
+        "vi": "Người thân và bạn bè dự lễ truy điệu cụ già vào sáng thứ Sáu.",
+        "en": "Relatives and friends attended the elderly man's memorial service on Friday morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5431",
+    "hanzi": "追赶",
+    "pinyin": "zhuīgǎn",
+    "meaning": {
+      "vi": "đuổi theo; chạy theo để kịp",
+      "en": "to chase after; to run to catch up with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他快步跑起来，想去追赶前面的公交车。",
+      "pinyin": "Tā kuàibù pǎo qǐlái, xiǎng qù zhuīgǎn qiánmian de gōngjiāochē.",
+      "meaning": {
+        "vi": "Anh ấy chạy nhanh để đuổi kịp chuyến xe buýt phía trước.",
+        "en": "He broke into a run to try to catch up with the bus ahead."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5432",
+    "hanzi": "坠落",
+    "pinyin": "zhuìluò",
+    "meaning": {
+      "vi": "rơi xuống; rơi từ trên cao",
+      "en": "to fall; to plummet; to drop down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人施工时要系好安全带，防止高空坠落。",
+      "pinyin": "Gōngrén shīgōng shí yào jì hǎo ānquándài, fángzhǐ gāokōng zhuìluò.",
+      "meaning": {
+        "vi": "Công nhân khi thi công phải thắt chặt dây an toàn để tránh rơi từ trên cao.",
+        "en": "Workers must fasten their safety belts during construction to prevent falls from heights."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5433",
+    "hanzi": "追捧",
+    "pinyin": "zhuīpěng",
+    "meaning": {
+      "vi": "săn đón; tung hô; ưa chuộng cuồng nhiệt",
+      "en": "to enthusiastically praise; to pursue; to hype up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家小茶馆的奶茶最近受到年轻人追捧。",
+      "pinyin": "Zhè jiā xiǎo cháguǎn de nǎichá zuìjìn shòudào niánqīngrén zhuīpěng.",
+      "meaning": {
+        "vi": "Trà sữa của quán trà nhỏ này gần đây rất được giới trẻ săn đón.",
+        "en": "This small teahouse's milk tea has recently become hugely popular among young people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5434",
+    "hanzi": "追溯",
+    "pinyin": "zhuīsù",
+    "meaning": {
+      "vi": "truy ngược; lần về nguồn gốc",
+      "en": "to trace back to (one's origin or history)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种习俗可以追溯到几百年前。",
+      "pinyin": "Zhè zhǒng xísú kěyǐ zhuīsù dào jǐ bǎi nián qián.",
+      "meaning": {
+        "vi": "Phong tục này có thể truy ngược về vài trăm năm trước.",
+        "en": "This custom can be traced back several hundred years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5435",
+    "hanzi": "追随",
+    "pinyin": "zhuīsuí",
+    "meaning": {
+      "vi": "theo sau; noi theo; đi theo",
+      "en": "to follow; to pursue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "很多年轻人盲目追随网络上的潮流。",
+      "pinyin": "Hěn duō niánqīngrén mángmù zhuīsuí wǎngluò shang de cháoliú.",
+      "meaning": {
+        "vi": "Rất nhiều bạn trẻ chạy theo các trào lưu trên mạng một cách mù quáng.",
+        "en": "Many young people blindly follow trends on the internet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5436",
+    "hanzi": "追尾",
+    "pinyin": "zhuīwěi",
+    "meaning": {
+      "vi": "đâm đuôi xe (tai nạn giao thông)",
+      "en": "to rear-end (a vehicle)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下雨天路滑，开车要保持距离，以免追尾。",
+      "pinyin": "Xiàyǔtiān lù huá, kāichē yào bǎochí jùlí, yǐmiǎn zhuīwěi.",
+      "meaning": {
+        "vi": "Trời mưa đường trơn, lái xe cần giữ khoảng cách để tránh đâm đuôi xe trước.",
+        "en": "Roads are slippery on rainy days, so keep a safe distance to avoid rear-ending."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5437",
+    "hanzi": "追问",
+    "pinyin": "zhuīwèn",
+    "meaning": {
+      "vi": "hỏi dồn; truy hỏi đến cùng",
+      "en": "to press for answers; to question closely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记者一直在追问这件事情的具体细节。",
+      "pinyin": "Jìzhě yìzhí zài zhuīwèn zhè jiàn shìqing de jùtǐ xìjié.",
+      "meaning": {
+        "vi": "Phóng viên liên tục hỏi dồn những chi tiết cụ thể của sự việc này.",
+        "en": "The reporter kept pressing for specific details about this matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5438",
+    "hanzi": "追逐",
+    "pinyin": "zhuīzhú",
+    "meaning": {
+      "vi": "đuổi theo; chạy đua; theo đuổi (ước mơ)",
+      "en": "to chase; to pursue (dreams or goals)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几个孩子在草地上开心地追逐着一只风筝。",
+      "pinyin": "Jǐ gè háizi zài cǎodì shang kāixīn de zhuīzhúzhe yì zhī fēngzheng.",
+      "meaning": {
+        "vi": "Mấy đứa trẻ vui vẻ đuổi theo một chiếc diều trên bãi cỏ.",
+        "en": "Several children happily chased a kite across the grass."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5439",
+    "hanzi": "追踪",
+    "pinyin": "zhuīzōng",
+    "meaning": {
+      "vi": "theo dõi; truy vết",
+      "en": "to track; to trace; to follow the trail of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在可以在手机上随时追踪快递的位置。",
+      "pinyin": "Xiànzài kěyǐ zài shǒujī shang suíshí zhuīzōng kuàidì de wèizhi.",
+      "meaning": {
+        "vi": "Bây giờ có thể theo dõi vị trí kiện hàng bất cứ lúc nào trên điện thoại.",
+        "en": "Now you can track the location of your delivery package on your phone anytime."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5440",
+    "hanzi": "助力",
+    "pinyin": "zhùlì",
+    "meaning": {
+      "vi": "trợ lực; tiếp sức; hỗ trợ thúc đẩy",
+      "en": "to assist; to boost; to give support"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新政策将助力本地小企业快速发展。",
+      "pinyin": "Xīn zhèngcè jiāng zhùlì běndì xiǎo qǐyè kuàisù fāzhǎn.",
+      "meaning": {
+        "vi": "Chính sách mới sẽ giúp thúc đẩy các doanh nghiệp nhỏ địa phương phát triển nhanh chóng.",
+        "en": "The new policy will help boost the rapid development of local small businesses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5441",
+    "hanzi": "主力",
+    "pinyin": "zhǔlì",
+    "meaning": {
+      "vi": "lực lượng chủ lực; nòng cốt",
+      "en": "main force; key player or core product"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是学校篮球队的主力队员。",
+      "pinyin": "Tā shì xuéxiào lánqiúduì de zhǔlì duìyuán.",
+      "meaning": {
+        "vi": "Cậu ấy là thành viên chủ lực của đội bóng rổ trường.",
+        "en": "He is a key player on the school basketball team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5442",
+    "hanzi": "逐年",
+    "pinyin": "zhúnián",
+    "meaning": {
+      "vi": "từng năm một; qua từng năm",
+      "en": "year by year"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近几年，这一带的空气质量逐年改善。",
+      "pinyin": "Zuìjìn jǐ nián, zhè yídài de kōngqì zhìliàng zhúnián gǎishàn.",
+      "meaning": {
+        "vi": "Vài năm gần đây, chất lượng không khí ở khu vực này cải thiện theo từng năm.",
+        "en": "In recent years, the air quality in this area has improved year by year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5443",
+    "hanzi": "准许",
+    "pinyin": "zhǔnxǔ",
+    "meaning": {
+      "vi": "cho phép; chấp thuận",
+      "en": "to permit; to allow; to grant permission"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "未经准许，游客不能进入保护区。",
+      "pinyin": "Wèi jīng zhǔnxǔ, yóukè bù néng jìnrù bǎohùqū.",
+      "meaning": {
+        "vi": "Khi chưa được cho phép, du khách không được vào khu bảo tồn.",
+        "en": "Tourists are not allowed to enter the nature reserve without permission."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5444",
+    "hanzi": "准则",
+    "pinyin": "zhǔnzé",
+    "meaning": {
+      "vi": "chuẩn tắc; nguyên tắc; quy tắc ứng xử",
+      "en": "criterion; guideline; code of conduct"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "诚实守信是他一直坚持的行为准则。",
+      "pinyin": "Chéngshí shǒuxìn shì tā yìzhí jiānchí de xíngwéi zhǔnzé.",
+      "meaning": {
+        "vi": "Trung thực và giữ chữ tín là chuẩn tắc ứng xử mà anh ấy luôn kiên trì.",
+        "en": "Being honest and trustworthy is the code of conduct he has always upheld."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5445",
+    "hanzi": "着力",
+    "pinyin": "zhuólì",
+    "meaning": {
+      "vi": "dồn sức; tập trung giải quyết",
+      "en": "to put effort into; to focus on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年市政府将着力解决交通拥堵问题。",
+      "pinyin": "Jīnnián shìzhèngfǔ jiāng zhuólì jiějué jiāotōng yōngdǔ wèntí.",
+      "meaning": {
+        "vi": "Năm nay chính quyền thành phố sẽ dồn sức giải quyết vấn đề tắc đường.",
+        "en": "This year the city government will focus its efforts on solving traffic congestion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5446",
+    "hanzi": "拙劣",
+    "pinyin": "zhuōliè",
+    "meaning": {
+      "vi": "vụng về; tệ hại; kém cỏi",
+      "en": "clumsy; awkward; poor (excuse or performance)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他找了个非常拙劣的借口来解释迟到。",
+      "pinyin": "Tā zhǎo le gè fēicháng zhuōliè de jièkǒu lái jiěshì chídào.",
+      "meaning": {
+        "vi": "Anh ta tìm một cái cớ rất vụng về để giải thích việc đến muộn.",
+        "en": "He came up with a very clumsy excuse to explain being late."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5447",
+    "hanzi": "着落",
+    "pinyin": "zhuóluò",
+    "meaning": {
+      "vi": "chỗ dựa; đầu mối; kết quả chắc chắn",
+      "en": "whereabouts; assured source; reliable outcome"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业半年了，他的工作还是没有着落。",
+      "pinyin": "Bìyè bànnián le, tā de gōngzuò háishi méiyǒu zhuóluò.",
+      "meaning": {
+        "vi": "Tốt nghiệp nửa năm rồi mà công việc của cậu ấy vẫn chưa đâu vào đâu.",
+        "en": "Half a year after graduation, his job prospects are still uncertain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5448",
+    "hanzi": "捉迷藏",
+    "pinyin": "zhuōmícáng",
+    "meaning": {
+      "vi": "trò trốn tìm; chơi trốn tìm",
+      "en": "hide-and-seek"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们最喜欢在院子里玩捉迷藏。",
+      "pinyin": "Háizimen zuì xǐhuan zài yuànzi li wán zhuōmícáng.",
+      "meaning": {
+        "vi": "Bọn trẻ thích nhất là chơi trốn tìm ngoài sân.",
+        "en": "The children love playing hide-and-seek in the yard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5449",
+    "hanzi": "酌情",
+    "pinyin": "zhuóqíng",
+    "meaning": {
+      "vi": "tùy tình hình mà cân nhắc; xử lý linh hoạt",
+      "en": "to use discretion; depending on the circumstances"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到特殊情况，经理会酌情处理。",
+      "pinyin": "Yùdào tèshū qíngkuàng, jīnglǐ huì zhuóqíng chǔlǐ.",
+      "meaning": {
+        "vi": "Khi gặp tình huống đặc biệt, quản lý sẽ tùy tình hình mà xử lý.",
+        "en": "In special circumstances, the manager will handle it at their discretion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5450",
+    "hanzi": "灼热",
+    "pinyin": "zhuórè",
+    "meaning": {
+      "vi": "nóng rát; bỏng rát; chói chang",
+      "en": "scorching; burning hot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天中午，灼热的阳光晒得人不想出门。",
+      "pinyin": "Xiàtiān zhōngwǔ, zhuórè de yángguāng shài de rén bù xiǎng chūmén.",
+      "meaning": {
+        "vi": "Trưa mùa hè, ánh nắng nóng rát khiến người ta chẳng muốn ra ngoài.",
+        "en": "At noon in summer, the scorching sunlight makes people not want to go out."
+      }
+    }
+  }
+]

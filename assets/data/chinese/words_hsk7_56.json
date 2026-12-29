@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2751",
+    "hanzi": "没劲",
+    "pinyin": "méijìn",
+    "meaning": {
+      "vi": "chán; không hứng thú; hết sức lực",
+      "en": "boring; dull; listless; having no energy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个游戏太简单了，玩起来真没劲。",
+      "pinyin": "Zhège yóuxì tài jiǎndān le, wán qǐlai zhēn méijìn.",
+      "meaning": {
+        "vi": "Trò chơi này đơn giản quá, chơi thật chẳng có hứng chút nào.",
+        "en": "This game is too easy; it is really boring to play."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2752",
+    "hanzi": "眉开眼笑",
+    "pinyin": "méikāi-yǎnxiào",
+    "meaning": {
+      "vi": "mặt mày hớn hở; vui mừng ra mặt",
+      "en": "beaming with joy; all smiles"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "收到录取通知书后，他高兴得眉开眼笑。",
+      "pinyin": "Shōudào lùqǔ tōngzhīshū hòu, tā gāoxìng de méikāi-yǎnxiào.",
+      "meaning": {
+        "vi": "Sau khi nhận được giấy báo trúng tuyển, anh ấy vui đến mức mặt mày hớn hở.",
+        "en": "After receiving the admission letter, he was beaming with joy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2753",
+    "hanzi": "美满",
+    "pinyin": "měimǎn",
+    "meaning": {
+      "vi": "viên mãn; hạnh phúc trọn vẹn",
+      "en": "happy and fulfilling; harmonious (of a marriage or life)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "祝福你们新婚快乐，生活幸福美满。",
+      "pinyin": "Zhùfú nǐmen xīnhūn kuàilè, shēnghuó xìngfú měimǎn.",
+      "meaning": {
+        "vi": "Chúc hai bạn tân hôn vui vẻ, cuộc sống hạnh phúc viên mãn.",
+        "en": "Wishing you a happy marriage and a fulfilling life together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2754",
+    "hanzi": "美妙",
+    "pinyin": "měimiào",
+    "meaning": {
+      "vi": "tuyệt diệu; kỳ diệu",
+      "en": "wonderful; marvelous; splendid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "窗外传来了一阵美妙的钢琴声。",
+      "pinyin": "Chuāngwài chuánlái le yí zhèn měimiào de gāngqín shēng.",
+      "meaning": {
+        "vi": "Từ ngoài cửa sổ vọng vào tiếng đàn piano tuyệt diệu.",
+        "en": "The sound of wonderful piano music drifted in from outside the window."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2755",
+    "hanzi": "煤气",
+    "pinyin": "méiqì",
+    "meaning": {
+      "vi": "khí gas; khí than đá",
+      "en": "coal gas; cooking gas"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出门前一定要检查煤气有没有关好。",
+      "pinyin": "Chūmén qián yídìng yào jiǎnchá méiqì yǒu méiyǒu guānhǎo.",
+      "meaning": {
+        "vi": "Trước khi ra ngoài nhất định phải kiểm tra xem đã khóa bếp gas kỹ chưa.",
+        "en": "Before leaving the house, always check whether the gas is turned off."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2756",
+    "hanzi": "美容",
+    "pinyin": "měiróng",
+    "meaning": {
+      "vi": "làm đẹp; chăm sóc sắc đẹp, thẩm mỹ",
+      "en": "beauty treatment; cosmetology; to beautify one's appearance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阿姨每周都会去那家店做美容护理。",
+      "pinyin": "Āyí měi zhōu dōu huì qù nà jiā diàn zuò měiróng hùlǐ.",
+      "meaning": {
+        "vi": "Hằng tuần dì ấy đều đến tiệm đó làm chăm sóc da và làm đẹp.",
+        "en": "My aunt goes to that salon every week for beauty treatments."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2757",
+    "hanzi": "煤炭",
+    "pinyin": "méitàn",
+    "meaning": {
+      "vi": "than đá",
+      "en": "coal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个地区曾经依靠煤炭发展工业。",
+      "pinyin": "Zhège dìqū céngjīng yīkào méitàn fāzhǎn gōngyè.",
+      "meaning": {
+        "vi": "Khu vực này từng dựa vào than đá để phát triển công nghiệp.",
+        "en": "This region once relied on coal to develop its industry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2758",
+    "hanzi": "没完没了",
+    "pinyin": "méiwán-méiliǎo",
+    "meaning": {
+      "vi": "không dứt; dai dẳng, liên miên",
+      "en": "endless; never-ending; without end"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们为了这点小事吵得没完没了。",
+      "pinyin": "Tāmen wèile zhè diǎn xiǎoshì chǎo de méiwán-méiliǎo.",
+      "meaning": {
+        "vi": "Họ vì chuyện nhỏ nhặt này mà cãi nhau không dứt.",
+        "en": "They argued endlessly over such a trivial matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2759",
+    "hanzi": "美学",
+    "pinyin": "měixué",
+    "meaning": {
+      "vi": "mỹ học",
+      "en": "aesthetics"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她大学里最喜欢的课程是西方美学。",
+      "pinyin": "Tā dàxué lǐ zuì xǐhuan de kèchéng shì xīfāng měixué.",
+      "meaning": {
+        "vi": "Môn học cô ấy thích nhất ở đại học là mỹ học phương Tây.",
+        "en": "Her favorite course in college was Western aesthetics."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2760",
+    "hanzi": "美誉",
+    "pinyin": "měiyù",
+    "meaning": {
+      "vi": "tiếng thơm; danh tiếng tốt đẹp",
+      "en": "good reputation; renown; acclaim"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市享有“春城”的美誉。",
+      "pinyin": "Zhè zuò chéngshì xiǎngyǒu “Chūnchéng” de měiyù.",
+      "meaning": {
+        "vi": "Thành phố này được mệnh danh với tiếng thơm là \"Thành phố mùa xuân\".",
+        "en": "This city enjoys the good reputation of being the \"Spring City\"."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2761",
+    "hanzi": "没辙",
+    "pinyin": "méizhé",
+    "meaning": {
+      "vi": "hết cách; bó tay",
+      "en": "to be at a loss; to have no way out; helpless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电脑又死机了，这次我也真没辙了。",
+      "pinyin": "Diànnǎo yòu sǐjī le, zhè cì wǒ yě zhēn méizhé le.",
+      "meaning": {
+        "vi": "Máy tính lại đơ rồi, lần này tôi cũng thực sự bó tay.",
+        "en": "The computer froze again; this time I really don't know what to do."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2762",
+    "hanzi": "美中不足",
+    "pinyin": "měizhōng-bùzú",
+    "meaning": {
+      "vi": "đẹp nhưng còn thiếu sót; chưa hoàn hảo",
+      "en": "a flaw in an otherwise fine thing; fly in the ointment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这套房子采光很好，美中不足的是离地铁站远了点儿。",
+      "pinyin": "Zhè tào fángzi cǎiguāng hěn hǎo, měizhōng-bùzú de shì lí dìtiězhàn yuǎn le diǎnr.",
+      "meaning": {
+        "vi": "Căn hộ này rất sáng sủa, điểm chưa hoàn hảo duy nhất là hơi xa ga tàu điện ngầm.",
+        "en": "This apartment gets great natural light; the only drawback is that it's a bit far from the subway station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2763",
+    "hanzi": "没准儿",
+    "pinyin": "méizhǔnr",
+    "meaning": {
+      "vi": "chưa chắc; có khi, biết đâu",
+      "en": "maybe; perhaps; not certain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "快带把伞吧，下午没准儿会下雨。",
+      "pinyin": "Kuài dài bǎ sǎn ba, xiàwǔ méizhǔnr huì xiàyǔ.",
+      "meaning": {
+        "vi": "Mau mang theo ô đi, biết đâu chiều nay trời lại mưa.",
+        "en": "Hurry and take an umbrella; it might rain this afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2764",
+    "hanzi": "美滋滋",
+    "pinyin": "měizīzī",
+    "meaning": {
+      "vi": "vui sướng; hớn hở, hả hê",
+      "en": "very pleased with oneself; delighted; smug"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "得到老师的表扬后，小王心里美滋滋的。",
+      "pinyin": "Dédào lǎoshī de biǎoyáng hòu, Xiǎo Wáng xīnlǐ měizīzī de.",
+      "meaning": {
+        "vi": "Sau khi được cô giáo khen, trong lòng Tiểu Vương vui sướng râm ran.",
+        "en": "After receiving praise from the teacher, Xiao Wang felt thrilled inside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2765",
+    "hanzi": "闷",
+    "pinyin": "mèn",
+    "meaning": {
+      "vi": "buồn bực; u uất; chán nản, ngột ngạt trong lòng",
+      "en": "depressed; bored; glum; gloomy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他这几天心里很闷，出门散了散步。",
+      "pinyin": "Tā zhè jǐ tiān xīnlǐ hěn mèn, chūmén sàn le sàn bù.",
+      "meaning": {
+        "vi": "Mấy hôm nay anh ấy cảm thấy rất buồn bực trong lòng nên ra ngoài đi dạo.",
+        "en": "He has been feeling glum these past few days, so he went out for a walk."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2766",
+    "hanzi": "闷",
+    "pinyin": "mēn",
+    "meaning": {
+      "vi": "bịt kín; ủ kín; ngột ngạt, bí khí",
+      "en": "stuffy; airtight; to cover tightly; to steep"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "茶泡好以后闷上盖子，等三分钟再喝。",
+      "pinyin": "Chá pào hǎo yǐhòu mēn shang gàizi, děng sān fēnzhōng zài hē.",
+      "meaning": {
+        "vi": "Pha trà xong thì đậy kín nắp ủ lại, đợi ba phút rồi hãy uống.",
+        "en": "After pouring the tea, put the lid on tightly and let it steep for three minutes before drinking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2767",
+    "hanzi": "蒙",
+    "pinyin": "méng",
+    "meaning": {
+      "vi": "che phủ; phủ lên; chịu, nhận (ơn, tổn thất...)",
+      "en": "to cover; to receive (favor); to suffer (loss)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "桌子太久没擦，上面蒙了一层灰。",
+      "pinyin": "Zhuōzi tài jiǔ méi cā, shàngmian méng le yì céng huī.",
+      "meaning": {
+        "vi": "Cái bàn lâu quá chưa lau, trên mặt phủ một lớp bụi.",
+        "en": "The table hasn't been wiped in a long time, and a layer of dust has covered it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2768",
+    "hanzi": "猛",
+    "pinyin": "měng",
+    "meaning": {
+      "vi": "mạnh; dữ dội; đột ngột",
+      "en": "fierce; violent; sudden"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风来了，外面的风刮得特别猛。",
+      "pinyin": "Táifēng lái le, wàimiàn de fēng guā de tèbié měng.",
+      "meaning": {
+        "vi": "Bão đến rồi, bên ngoài gió thổi đặc biệt dữ dội.",
+        "en": "The typhoon is here, and the wind outside is blowing fiercely."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2769",
+    "hanzi": "蒙",
+    "pinyin": "mēng",
+    "meaning": {
+      "vi": "lừa gạt; bịp; đoán mò (khẩu ngữ)",
+      "en": "to deceive; to fool; to guess wildly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你别蒙我了，我早就知道真相了。",
+      "pinyin": "Nǐ bié mēng wǒ le, wǒ zǎo jiù zhīdào zhēnxiàng le.",
+      "meaning": {
+        "vi": "Bạn đừng lừa tôi nữa, tôi đã biết sự thật từ lâu rồi.",
+        "en": "Stop trying to fool me; I already knew the truth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2770",
+    "hanzi": "萌发",
+    "pinyin": "méngfā",
+    "meaning": {
+      "vi": "nảy sinh; manh nha; chớm nở",
+      "en": "to sprout; to germinate; to emerge (of an idea or feeling)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看完那次展览，他心中萌发了学画画的念头。",
+      "pinyin": "Kànwán nà cì zhǎnlǎn, tā xīnzhōng méngfā le xué huàhuà de niàntou.",
+      "meaning": {
+        "vi": "Sau khi xem xong triển lãm đó, trong lòng anh ấy nảy sinh ý định học vẽ.",
+        "en": "After visiting that exhibition, the idea of learning to paint sprang up in his mind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2771",
+    "hanzi": "梦幻",
+    "pinyin": "mènghuàn",
+    "meaning": {
+      "vi": "mơ mộng; huyền ảo; ảo mộng",
+      "en": "dreamlike; dreamy; illusion; fantasy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夜晚的灯光把广场装点得像梦幻世界一样。",
+      "pinyin": "Yèwǎn de dēngguāng bǎ guǎngchǎng zhuāngdiǎn de xiàng mènghuàn shìjiè yíyàng.",
+      "meaning": {
+        "vi": "Ánh đèn buổi tối trang điểm cho quảng trường đẹp tựa thế giới cổ tích huyền ảo.",
+        "en": "The evening lights decorated the square like a dreamlike world."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2772",
+    "hanzi": "猛烈",
+    "pinyin": "měngliè",
+    "meaning": {
+      "vi": "mãnh liệt; dữ dội",
+      "en": "fierce; violent; intense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海边刮起了猛烈的狂风，船只无法出海。",
+      "pinyin": "Hǎibiān guāqǐ le měngliè de kuángfēng, chuánzhī wúfǎ chūhǎi.",
+      "meaning": {
+        "vi": "Ngoài bờ biển nổi lên cơn gió lớn dữ dội, tàu thuyền không thể ra khơi.",
+        "en": "Fierce gales blew along the coast, preventing ships from going out to sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2773",
+    "hanzi": "朦胧",
+    "pinyin": "ménglóng",
+    "meaning": {
+      "vi": "mờ ảo; lờ mờ; mơ màng",
+      "en": "hazy; misty; dim; drowsy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清晨，远处的湖面在雾气中显得很朦胧。",
+      "pinyin": "Qīngchén, yuǎnchù de húmiàn zài wùqì zhōng xiǎnde hěn ménglóng.",
+      "meaning": {
+        "vi": "Sáng sớm, mặt hồ phía xa trông thật mờ ảo trong màn sương.",
+        "en": "In the early morning, the distant lake looked hazy in the mist."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2774",
+    "hanzi": "梦寐以求",
+    "pinyin": "mèngmèiyǐqiú",
+    "meaning": {
+      "vi": "hằng mơ ước; tha thiết mong cầu",
+      "en": "longed for in one's dreams; eagerly sought after"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她终于拿到了梦寐以求的奖学金。",
+      "pinyin": "Tā zhōngyú nádào le mèngmèiyǐqiú de jiǎngxuéjīn.",
+      "meaning": {
+        "vi": "Cuối cùng cô ấy cũng giành được suất học bổng hằng mơ ước.",
+        "en": "She finally received the scholarship she had long dreamed of."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2775",
+    "hanzi": "猛然",
+    "pinyin": "měngrán",
+    "meaning": {
+      "vi": "đột nhiên; bỗng nhiên",
+      "en": "suddenly; abruptly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "走在半路上，他猛然想起钥匙忘在家里了。",
+      "pinyin": "Zǒu zài bànlù shang, tā měngrán xiǎngqǐ yàoshi wàng zài jiālǐ le.",
+      "meaning": {
+        "vi": "Đi được nửa đường, anh ấy bỗng nhiên nhớ ra đã quên chìa khóa ở nhà.",
+        "en": "Halfway there, he suddenly remembered that he left his keys at home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2776",
+    "hanzi": "萌芽",
+    "pinyin": "méngyá",
+    "meaning": {
+      "vi": "nảy mầm; manh nha; giai đoạn chớm nở",
+      "en": "to sprout; to bud; budding stage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "许多科学发明都源于童年时萌芽的好奇心。",
+      "pinyin": "Xǔduō kēxué fāmíng dōu yuányú tóngnián shí méngyá de hàoqíxīn.",
+      "meaning": {
+        "vi": "Nhiều phát minh khoa học đều bắt nguồn từ sự tò mò nảy mầm thời thơ ấu.",
+        "en": "Many scientific inventions stem from curiosity that sprouted in childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2777",
+    "hanzi": "盟友",
+    "pinyin": "méngyǒu",
+    "meaning": {
+      "vi": "đồng minh; bạn đồng minh",
+      "en": "ally"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们在这次谈判中成为了可靠的盟友。",
+      "pinyin": "Tāmen zài zhè cì tánpàn zhōng chéngwéi le kěkào de méngyǒu.",
+      "meaning": {
+        "vi": "Trong cuộc đàm phán lần này, họ đã trở thành những đồng minh đáng tin cậy.",
+        "en": "They became reliable allies during this negotiation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2778",
+    "hanzi": "门槛",
+    "pinyin": "ménkǎn",
+    "meaning": {
+      "vi": "ngưỡng cửa; ngưỡng tiêu chuẩn, rào cản gia nhập",
+      "en": "threshold; doorstep; entry barrier"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家公司的招聘门槛很高，竞争非常激烈。",
+      "pinyin": "Zhè jiā gōngsī de zhāopìn ménkǎn hěn gāo, jìngzhēng fēicháng jīliè.",
+      "meaning": {
+        "vi": "Tiêu chuẩn tuyển dụng của công ty này rất cao, cạnh tranh vô cùng khốc liệt.",
+        "en": "The hiring bar at this company is very high, and competition is fierce."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2779",
+    "hanzi": "门路",
+    "pinyin": "ménlu",
+    "meaning": {
+      "vi": "mối quan hệ; cửa ngõ; cách xoay sở",
+      "en": "connections; ways and means; avenue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "想在这个行业立足，需要多认识人、找门路。",
+      "pinyin": "Xiǎng zài zhège hángyè lìzú, xūyào duō rènshi rén, zhǎo ménlu.",
+      "meaning": {
+        "vi": "Muốn đứng vững trong ngành này cần quen biết nhiều người và tìm kiếm cơ hội kết nối.",
+        "en": "To gain a foothold in this industry, you need to network and find the right channels."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2780",
+    "hanzi": "闷热",
+    "pinyin": "mēnrè",
+    "meaning": {
+      "vi": "oi bức; nóng nực khó chịu",
+      "en": "sultry; muggy; hot and stuffy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雷雨来临之前，天气总是格外闷热。",
+      "pinyin": "Léiyǔ láilín zhīqián, tiānqì zǒngshì géwài mēnrè.",
+      "meaning": {
+        "vi": "Trước khi cơn dông ập đến, thời tiết luôn đặc biệt oi bức.",
+        "en": "Before a thunderstorm arrives, the weather is always especially muggy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2781",
+    "hanzi": "谜",
+    "pinyin": "mí",
+    "meaning": {
+      "vi": "câu đố; điều bí ẩn",
+      "en": "riddle; mystery; enigma"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古老建筑的建造方法至今仍是一个谜。",
+      "pinyin": "Zhè zuò gǔlǎo jiànzhù de jiànzào fāngfǎ zhìjīn réng shì yígè mí.",
+      "meaning": {
+        "vi": "Phương pháp xây dựng công trình cổ này đến nay vẫn là một điều bí ẩn.",
+        "en": "How this ancient building was constructed remains a mystery to this day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2782",
+    "hanzi": "眯",
+    "pinyin": "mī",
+    "meaning": {
+      "vi": "nheo mắt; lim dim ngủ; chợp mắt",
+      "en": "to squint; to narrow one's eyes; to take a short nap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "太阳太刺眼了，她忍不住眯起了眼睛。",
+      "pinyin": "Tàiyáng tài cìyǎn le, tā rěnbuzhù mīqǐ le yǎnjing.",
+      "meaning": {
+        "vi": "Ánh nắng chói mắt quá, cô ấy không kìm được phải nheo mắt lại.",
+        "en": "The sun was so glaring that she couldn't help squinting her eyes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2783",
+    "hanzi": "免不了",
+    "pinyin": "miǎnbuliǎo",
+    "meaning": {
+      "vi": "khó tránh khỏi; không thể tránh",
+      "en": "unavoidably; cannot avoid; bound to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "第一次演讲，心里免不了会有点儿紧张。",
+      "pinyin": "Dì-yī cì yǎnjiǎng, xīnlǐ miǎnbuliǎo huì yǒudiǎnr jǐnzhāng.",
+      "meaning": {
+        "vi": "Lần đầu tiên diễn thuyết, trong lòng khó tránh khỏi hơi hồi hộp.",
+        "en": "When giving a speech for the first time, it's hard to avoid feeling a bit nervous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2784",
+    "hanzi": "免除",
+    "pinyin": "miǎnchú",
+    "meaning": {
+      "vi": "miễn; miễn trừ; loại bỏ",
+      "en": "to exempt; to remit; to eliminate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新政策为小微企业免除了一部分税费。",
+      "pinyin": "Xīn zhèngcè wèi xiǎowēi qǐyè miǎnchú le yíbùfen shuìfèi.",
+      "meaning": {
+        "vi": "Chính sách mới đã miễn giảm một phần thuế phí cho các doanh nghiệp nhỏ và siêu nhỏ.",
+        "en": "The new policy exempted small and micro businesses from part of their taxes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2785",
+    "hanzi": "免得",
+    "pinyin": "miǎnde",
+    "meaning": {
+      "vi": "kẻo; để khỏi, tránh cho",
+      "en": "so as not to; lest; to avoid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们早点儿出发吧，免得路上堵车迟到。",
+      "pinyin": "Wǒmen zǎodiǎnr chūfā ba, miǎnde lùshang dǔchē chídào.",
+      "meaning": {
+        "vi": "Chúng ta xuất phát sớm chút đi, kẻo trên đường kẹt xe lại bị muộn.",
+        "en": "Let's leave a little earlier so we don't get stuck in traffic and arrive late."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2786",
+    "hanzi": "面红耳赤",
+    "pinyin": "miànhóng-ěrchì",
+    "meaning": {
+      "vi": "đỏ mặt tía tai",
+      "en": "flushed red in the face (from anger, embarrassment, or exertion)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们为了一道题争论得面红耳赤。",
+      "pinyin": "Tāmen wèile yí dào tí zhēnglùn de miànhóng-ěrchì.",
+      "meaning": {
+        "vi": "Họ vì một bài tập mà tranh luận đến đỏ mặt tía tai.",
+        "en": "They argued red in the face over a single problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2787",
+    "hanzi": "棉花",
+    "pinyin": "miánhuā",
+    "meaning": {
+      "vi": "bông; bông gòn; cây bông",
+      "en": "cotton"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋天到了，田里的棉花开得雪白一片。",
+      "pinyin": "Qiūtiān dào le, tián lǐ de miánhua kāi de xuěbái yípiàn.",
+      "meaning": {
+        "vi": "Mùa thu đến rồi, bông ngoài đồng nở trắng xóa cả một vùng.",
+        "en": "Autumn has arrived, and the cotton in the fields has bloomed snowy white."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2788",
+    "hanzi": "缅怀",
+    "pinyin": "miǎnhuái",
+    "meaning": {
+      "vi": "tưởng niệm; hoài niệm",
+      "en": "to cherish the memory of; to pay tribute to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清明节，人们纷纷前往烈士陵园缅怀先烈。",
+      "pinyin": "Qīngmíngjié, rénmen fēnfēn qiánwǎng lièshì língyuán miǎnhuái xiānliè.",
+      "meaning": {
+        "vi": "Vào tiết Thanh minh, mọi người lần lượt đến nghĩa trang liệt sĩ để tưởng niệm các anh hùng liệt sĩ.",
+        "en": "During Qingming Festival, people visit martyrs' cemeteries to remember the fallen heroes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2789",
+    "hanzi": "面孔",
+    "pinyin": "miànkǒng",
+    "meaning": {
+      "vi": "gương mặt; khuôn mặt; diện mạo",
+      "en": "face; countenance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在异国他乡看到熟悉的面孔，他非常感动。",
+      "pinyin": "Zài yìguó-tāxiāng kàndào shúxī de miànkǒng, tā fēicháng gǎndòng.",
+      "meaning": {
+        "vi": "Nhìn thấy gương mặt quen thuộc nơi đất khách quê người, anh ấy vô cùng xúc động.",
+        "en": "He was deeply moved to see a familiar face in a foreign land."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2790",
+    "hanzi": "勉励",
+    "pinyin": "miǎnlì",
+    "meaning": {
+      "vi": "động viên; khích lệ",
+      "en": "to encourage; to urge on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师经常勉励我们遇到挫折不要放弃。",
+      "pinyin": "Lǎoshī jīngcháng miǎnlì wǒmen yùdào cuòzhé búyào fàngqì.",
+      "meaning": {
+        "vi": "Thầy cô thường xuyên khích lệ chúng tôi đừng bỏ cuộc khi gặp thất bại.",
+        "en": "The teacher often encourages us not to give up when we face setbacks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2791",
+    "hanzi": "面貌",
+    "pinyin": "miànmào",
+    "meaning": {
+      "vi": "diện mạo; bộ mặt; vẻ ngoài",
+      "en": "appearance; look; outlook; face"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这几年家乡的面貌发生了很大的变化。",
+      "pinyin": "Zhè jǐ nián jiāxiāng de miànmào fāshēng le hěn dà de biànhuà.",
+      "meaning": {
+        "vi": "Mấy năm nay diện mạo quê hương đã thay đổi rất nhiều.",
+        "en": "The appearance of my hometown has changed greatly over the past few years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2792",
+    "hanzi": "面面俱到",
+    "pinyin": "miànmiàn-jùdào",
+    "meaning": {
+      "vi": "chu đáo mọi mặt; toàn diện không sót mặt nào",
+      "en": "attending to every aspect; comprehensive and thorough"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次活动组织得非常好，考虑得面面俱到。",
+      "pinyin": "Zhè cì huódòng zǔzhī de fēicháng hǎo, kǎolǜ de miànmiàn-jùdào.",
+      "meaning": {
+        "vi": "Hoạt động lần này được tổ chức rất tốt, mọi mặt đều được tính toán chu đáo.",
+        "en": "This event was very well organized, with every detail carefully considered."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2793",
+    "hanzi": "面目全非",
+    "pinyin": "miànmù-quánfēi",
+    "meaning": {
+      "vi": "thay đổi hoàn toàn không nhận ra; biến dạng hoàn toàn",
+      "en": "changed beyond recognition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "十年没回来，这条老街已经改得面目全非。",
+      "pinyin": "Shí nián méi huílai, zhè tiáo lǎojiē yǐjīng gǎi de miànmù-quánfēi.",
+      "meaning": {
+        "vi": "Mười năm không quay lại, con phố cũ này đã thay đổi hoàn toàn không nhận ra nữa.",
+        "en": "After ten years away, this old street has changed beyond recognition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2794",
+    "hanzi": "腼腆",
+    "pinyin": "miǎntiǎn",
+    "meaning": {
+      "vi": "rụt rè; thẹn thùng; nhút nhát",
+      "en": "shy; bashful; timid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小姑娘性格有点儿腼腆，说话时总是红着脸。",
+      "pinyin": "Xiǎo gūniang xìnggé yǒudiǎnr miǎntiǎn, shuōhuà shí zǒngshì hóngzhe liǎn.",
+      "meaning": {
+        "vi": "Cô bé tính tình hơi nhút nhát, lúc nói chuyện lúc nào cũng đỏ mặt.",
+        "en": "The little girl is a bit shy and always blushes when she speaks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2795",
+    "hanzi": "免职",
+    "pinyin": "miǎnzhí",
+    "meaning": {
+      "vi": "miễn nhiệm; cách chức",
+      "en": "to dismiss from office; to remove from a post"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因为严重失职而被公司免职了。",
+      "pinyin": "Tā yīnwèi yánzhòng shīzhí ér bèi gōngsī miǎnzhí le.",
+      "meaning": {
+        "vi": "Anh ấy bị công ty miễn nhiệm vì tắc trách nghiêm trọng.",
+        "en": "He was dismissed by the company for serious dereliction of duty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2796",
+    "hanzi": "苗",
+    "pinyin": "miáo",
+    "meaning": {
+      "vi": "mầm; cây non; mạ",
+      "en": "seedling; sprout; young plant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春雨过后，田里的麦苗长得又绿又壮。",
+      "pinyin": "Chūnyǔ guòhòu, tián lǐ de màimiáo zhǎng de yòu lǜ yòu zhuàng.",
+      "meaning": {
+        "vi": "Sau cơn mưa xuân, lúa mì non ngoài đồng mọc vừa xanh vừa khỏe.",
+        "en": "After the spring rain, the wheat seedlings in the field grew green and strong."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2797",
+    "hanzi": "庙",
+    "pinyin": "miào",
+    "meaning": {
+      "vi": "miếu; đền; chùa",
+      "en": "temple; shrine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山顶上有一座保存完好的古老小庙。",
+      "pinyin": "Shāndǐng shang yǒu yí zuò bǎocún wánhǎo de gǔlǎo xiǎomiào.",
+      "meaning": {
+        "vi": "Trên đỉnh núi có một ngôi miếu cổ nhỏ được bảo tồn nguyên vẹn.",
+        "en": "On the mountaintop stands a well-preserved ancient little temple."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2798",
+    "hanzi": "庙会",
+    "pinyin": "miàohuì",
+    "meaning": {
+      "vi": "hội chợ đình miếu; lễ hội ở miếu",
+      "en": "temple fair"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春节期间，北京的传统庙会非常热闹。",
+      "pinyin": "Chūnjié qījiān, Běijīng de chuántǒng miàohuì fēicháng rènao.",
+      "meaning": {
+        "vi": "Vào dịp Tết Nguyên đán, lễ hội đình miếu truyền thống ở Bắc Kinh rất náo nhiệt.",
+        "en": "During the Spring Festival, Beijing's traditional temple fairs are very lively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2799",
+    "hanzi": "藐视",
+    "pinyin": "miǎoshì",
+    "meaning": {
+      "vi": "coi thường; khinh miệt; xem nhẹ",
+      "en": "to despise; to look down on; to hold in contempt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是藐视规则，迟早会付出代价。",
+      "pinyin": "Tā zǒngshì miǎoshì guīzé, chízǎo huì fùchū dàijià.",
+      "meaning": {
+        "vi": "Anh ta luôn coi thường quy tắc, sớm muộn gì cũng sẽ phải trả giá.",
+        "en": "He always disregards the rules and will pay the price sooner or later."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2800",
+    "hanzi": "苗条",
+    "pinyin": "miáotiao",
+    "meaning": {
+      "vi": "thon thả; mảnh mai",
+      "en": "slim; slender"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她坚持锻炼了半年，身材变得更加苗条了。",
+      "pinyin": "Tā jiānchí duànliàn le bànnián, shēncái biàn de gèngjiā miáotiao le.",
+      "meaning": {
+        "vi": "Cô ấy kiên trì tập thể dục suốt nửa năm, vóc dáng trở nên thon thả hơn nhiều.",
+        "en": "She kept exercising for half a year, and her figure became much slimmer."
+      }
+    }
+  }
+]

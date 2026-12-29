@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4201",
+    "hanzi": "晚期",
+    "pinyin": "wǎnqī",
+    "meaning": {
+      "vi": "giai đoạn cuối; thời kỳ muộn",
+      "en": "late stage; final period"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种病越早发现越好，到了晚期治疗难度会大很多。",
+      "pinyin": "Zhè zhǒng bìng yuè zǎo fāxiàn yuè hǎo, dào le wǎnqī zhìliáo nándù huì dà hěn duō.",
+      "meaning": {
+        "vi": "Bệnh này càng phát hiện sớm càng tốt, đến giai đoạn cuối điều trị sẽ khó hơn nhiều.",
+        "en": "The earlier this disease is detected, the better; once it reaches the late stage, treatment becomes much harder."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4202",
+    "hanzi": "玩耍",
+    "pinyin": "wánshuǎ",
+    "meaning": {
+      "vi": "chơi đùa; vui chơi",
+      "en": "to play; to have fun"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末，不少家长带孩子到草地上玩耍。",
+      "pinyin": "Zhōumò, bùshǎo jiāzhǎng dài háizi dào cǎodì shàng wánshuǎ.",
+      "meaning": {
+        "vi": "Cuối tuần, nhiều phụ huynh đưa con ra bãi cỏ chơi đùa.",
+        "en": "On weekends, many parents take their children to play on the grass."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4203",
+    "hanzi": "万万",
+    "pinyin": "wànwàn",
+    "meaning": {
+      "vi": "tuyệt đối; nhất quyết; hoàn toàn",
+      "en": "absolutely; by no means; definitely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我万万没想到，他竟然会主动向我道歉。",
+      "pinyin": "Wǒ wànwàn méi xiǎngdào, tā jìngrán huì zhǔdòng xiàng wǒ dàoqiàn.",
+      "meaning": {
+        "vi": "Tôi tuyệt đối không ngờ rằng anh ấy lại chủ động xin lỗi tôi.",
+        "en": "I never imagined that he would take the initiative to apologize to me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4204",
+    "hanzi": "万无一失",
+    "pinyin": "wànwú-yìshī",
+    "meaning": {
+      "vi": "chắc chắn tuyệt đối; không chút sai sót (vạn vô nhất thất)",
+      "en": "completely safe; foolproof; without fail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了确保万无一失，我们又把名单核对了一遍。",
+      "pinyin": "Wèile quèbǎo wànwú-yìshī, wǒmen yòu bǎ míngdān héduì le yí biàn.",
+      "meaning": {
+        "vi": "Để đảm bảo không có bất kỳ sai sót nào, chúng tôi đã rà soát lại danh sách thêm một lần.",
+        "en": "To make sure everything was foolproof, we double-checked the list one more time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4205",
+    "hanzi": "惋惜",
+    "pinyin": "wǎnxī",
+    "meaning": {
+      "vi": "tiếc nuối; lấy làm tiếc",
+      "en": "regretful; to feel sorry for; it's a pity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这么好的机会错过了，大家都觉得很惋惜。",
+      "pinyin": "Zhème hǎo de jīhuì cuòguò le, dàjiā dōu juéde hěn wǎnxī.",
+      "meaning": {
+        "vi": "Bỏ lỡ cơ hội tốt như vậy, ai cũng cảm thấy rất tiếc nuối.",
+        "en": "Everyone felt it was a great pity to miss such a good opportunity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4206",
+    "hanzi": "晚霞",
+    "pinyin": "wǎnxiá",
+    "meaning": {
+      "vi": "ráng chiều; mây đỏ chiều tà",
+      "en": "sunset glow; evening clouds"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "傍晚的海边，天上的晚霞美极了。",
+      "pinyin": "Bàngwǎn de hǎibiān, tiānshàng de wǎnxiá měi jíle.",
+      "meaning": {
+        "vi": "Bên bờ biển lúc chiều tà, ráng chiều trên bầu trời đẹp vô cùng.",
+        "en": "By the seaside at dusk, the sunset clouds in the sky were breathtaking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4207",
+    "hanzi": "玩意儿",
+    "pinyin": "wányìr",
+    "meaning": {
+      "vi": "đồ vật; món đồ; thứ đó (khẩu ngữ)",
+      "en": "thing; gadget; toy (colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你手里拿的是什么新奇玩意儿？",
+      "pinyin": "Nǐ shǒulǐ ná de shì shénme xīnqí wányìr?",
+      "meaning": {
+        "vi": "Thứ hay ho mới lạ bạn cầm trên tay là gì thế?",
+        "en": "What is that neat little gadget you're holding?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_4208",
+    "hanzi": "丸子",
+    "pinyin": "wánzi",
+    "meaning": {
+      "vi": "viên thịt; viên cá; đồ ăn nặn tròn",
+      "en": "meatball; fishball; small food ball"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈今天晚饭做了一大锅萝卜丸子汤。",
+      "pinyin": "Māma jīntiān wǎnfàn zuò le yí dà guō luóbo wánzi tāng.",
+      "meaning": {
+        "vi": "Bữa tối hôm nay mẹ nấu một nồi lớn canh củ cải thịt viên.",
+        "en": "Mom made a big pot of radish and meatball soup for dinner tonight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4209",
+    "hanzi": "唯",
+    "pinyin": "wéi",
+    "meaning": {
+      "vi": "chỉ; duy nhất; chỉ có",
+      "en": "only; alone; solely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次活动如果出了问题，我唯你是问。",
+      "pinyin": "Zhè cì huódòng rúguǒ chū le wèntí, wǒ wéi nǐ shì wèn.",
+      "meaning": {
+        "vi": "Hoạt động lần này nếu xảy ra chuyện, tôi chỉ hỏi tội một mình bạn thôi đấy.",
+        "en": "If anything goes wrong with this event, I will hold you solely responsible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4210",
+    "hanzi": "微",
+    "pinyin": "wēi",
+    "meaning": {
+      "vi": "hơi; chút ít; nhỏ bé",
+      "en": "slightly; tiny; micro"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听完大家的夸奖，她不禁面色微红。",
+      "pinyin": "Tīngwán dàjiā de kuājiǎng, tā bùjīn miànsè wēi hóng.",
+      "meaning": {
+        "vi": "Nghe mọi người khen xong, cô ấy bất giác đỏ mặt đôi chút.",
+        "en": "After hearing everyone's compliments, her face flushed slightly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4211",
+    "hanzi": "违背",
+    "pinyin": "wéibèi",
+    "meaning": {
+      "vi": "làm trái; vi phạm",
+      "en": "to violate; to go against; to run counter to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做人要讲诚信，不能轻易违背自己的承诺。",
+      "pinyin": "Zuòrén yào jiǎng chéngxìn, bùnéng qīngyì wéibèi zìjǐ de chéngnuò.",
+      "meaning": {
+        "vi": "Làm người phải giữ chữ tín, không thể tùy tiện làm trái lời hứa của mình.",
+        "en": "One should be trustworthy and not lightly break one's promises."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4212",
+    "hanzi": "微波炉",
+    "pinyin": "wēibōlú",
+    "meaning": {
+      "vi": "lò vi sóng",
+      "en": "microwave oven"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "菜凉了，放进微波炉里热两分钟吧。",
+      "pinyin": "Cài liáng le, fàngjìn wēibōlú lǐ rè liǎng fēnzhōng ba.",
+      "meaning": {
+        "vi": "Thức ăn nguội rồi, cho vào lò vi sóng hâm nóng hai phút đi.",
+        "en": "The food is cold; put it in the microwave for two minutes to heat it up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4213",
+    "hanzi": "微不足道",
+    "pinyin": "wēibùzúdào",
+    "meaning": {
+      "vi": "nhỏ nhặt; không đáng kể",
+      "en": "insignificant; negligible; trivial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "和我得到过的帮助相比，这点付出微不足道。",
+      "pinyin": "Hé wǒ dédào guo de bāngzhù xiāngbǐ, zhè diǎn fùchū wēibùzúdào.",
+      "meaning": {
+        "vi": "So với sự giúp đỡ tôi từng nhận được, chút đóng góp này chẳng đáng kể gì.",
+        "en": "Compared to the help I have received, this small effort is insignificant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4214",
+    "hanzi": "唯独",
+    "pinyin": "wéidú",
+    "meaning": {
+      "vi": "duy chỉ; chỉ riêng",
+      "en": "only; alone; uniquely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "全班同学都到齐了，唯独小张还没来。",
+      "pinyin": "Quánbān tóngxué dōu dàoqí le, wéidú Xiǎo Zhāng hái méi lái.",
+      "meaning": {
+        "vi": "Cả lớp đã đến đủ rồi, chỉ riêng Tiểu Trương vẫn chưa tới.",
+        "en": "The whole class has arrived, except Xiao Zhang who isn't here yet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4215",
+    "hanzi": "纬度",
+    "pinyin": "wěidù",
+    "meaning": {
+      "vi": "vĩ độ",
+      "en": "latitude"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个城市纬度较高，冬天非常寒冷。",
+      "pinyin": "Zhège chéngshì wěidù jiào gāo, dōngtiān fēicháng hánlěng.",
+      "meaning": {
+        "vi": "Thành phố này có vĩ độ khá cao, mùa đông rất lạnh.",
+        "en": "This city is at a fairly high latitude, so winters are very cold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4216",
+    "hanzi": "威风",
+    "pinyin": "wēifēng",
+    "meaning": {
+      "vi": "oai phong; uy nghiêm; oai",
+      "en": "imposing; majestic; power and prestige"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟穿上新制服，看起来特别威风。",
+      "pinyin": "Dìdi chuānshàng xīn zhìfú, kàn qǐlái tèbié wēifēng.",
+      "meaning": {
+        "vi": "Em trai mặc bộ đồng phục mới vào trông rất oai phong.",
+        "en": "My younger brother looks very sharp and imposing in his new uniform."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4217",
+    "hanzi": "围观",
+    "pinyin": "wéiguān",
+    "meaning": {
+      "vi": "vây xem; tụ tập đứng xem",
+      "en": "to gather around and watch; to look on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路口有人在表演魔术，吸引了不少人围观。",
+      "pinyin": "Lùkǒu yǒu rén zài biǎoyǎn móshù, xīyǐn le bùshǎo rén wéiguān.",
+      "meaning": {
+        "vi": "Ở ngã tư có người biểu diễn ảo thuật, thu hút khá đông người vây xem.",
+        "en": "Someone is performing magic at the intersection, attracting a crowd of onlookers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4218",
+    "hanzi": "微观",
+    "pinyin": "wēiguān",
+    "meaning": {
+      "vi": "vi mô",
+      "en": "microscopic; micro-"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "通过显微镜，我们可以观察到微观世界。",
+      "pinyin": "Tōngguò xiǎnwēijìng, wǒmen kěyǐ guānchá dào wēiguān shìjiè.",
+      "meaning": {
+        "vi": "Thông qua kính hiển vi, chúng ta có thể quan sát được thế giới vi mô.",
+        "en": "Through a microscope, we can observe the microscopic world."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4219",
+    "hanzi": "危及",
+    "pinyin": "wēijí",
+    "meaning": {
+      "vi": "đe dọa đến; gây nguy hại cho",
+      "en": "to endanger; to jeopardize; to threaten"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "酒后开车不仅违法，还会危及他人的生命安全。",
+      "pinyin": "Jiǔhòu kāichē bùjǐn wéifǎ, hái huì wēijí tārén de shēngmìng ānquán.",
+      "meaning": {
+        "vi": "Uống rượu lái xe không chỉ phạm pháp mà còn đe dọa an toàn tính mạng người khác.",
+        "en": "Drunk driving is not only illegal, it also endangers other people's lives."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4220",
+    "hanzi": "危急",
+    "pinyin": "wēijí",
+    "meaning": {
+      "vi": "nguy cấp; khẩn cấp",
+      "en": "critical; perilous; urgent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在最危急的时刻，他冷静地带领大家离开了现场。",
+      "pinyin": "Zài zuì wēijí de shíkè, tā lěngjìng de dàilǐng dàjiā líkāi le xiànchǎng.",
+      "meaning": {
+        "vi": "Trong thời khắc nguy cấp nhất, anh ấy bình tĩnh dẫn mọi người rời khỏi hiện trường.",
+        "en": "At the most critical moment, he calmly led everyone away from the scene."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4221",
+    "hanzi": "味精",
+    "pinyin": "wèijīng",
+    "meaning": {
+      "vi": "bột ngọt; mì chính (MSG)",
+      "en": "MSG (monosodium glutamate)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做汤的时候少放点味精，味道更健康。",
+      "pinyin": "Zuò tāng de shíhou shǎo fàng diǎn wèijīng, wèidao gèng jiànkāng.",
+      "meaning": {
+        "vi": "Khi nấu canh cho ít bột ngọt thôi, ăn sẽ tốt cho sức khỏe hơn.",
+        "en": "Use less MSG when making soup for a healthier flavor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4222",
+    "hanzi": "畏惧",
+    "pinyin": "wèijù",
+    "meaning": {
+      "vi": "sợ hãi; e ngại",
+      "en": "to fear; to dread; to be afraid of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对困难时，我们应该勇敢克服，不要畏惧。",
+      "pinyin": "Miànduì kùnnan shí, wǒmen yīnggāi yǒnggǎn kèfú, búyào wèijù.",
+      "meaning": {
+        "vi": "Khi đối mặt với khó khăn, chúng ta nên dũng cảm vượt qua, đừng sợ hãi.",
+        "en": "When facing difficulties, we should overcome them bravely and not be afraid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4223",
+    "hanzi": "蔚蓝",
+    "pinyin": "wèilán",
+    "meaning": {
+      "vi": "xanh biếc; xanh thẳm",
+      "en": "azure; deep sky blue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨过天晴，蔚蓝的天空中飘着几朵白云。",
+      "pinyin": "Yǔguò-tiānqíng, wèilán de tiānkōng zhōng piāozhe jǐ duǒ báiyún.",
+      "meaning": {
+        "vi": "Mưa tạnh trời quang, trên bầu trời xanh biếc trôi vài đám mây trắng.",
+        "en": "After the rain cleared, a few white clouds drifted across the azure sky."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4224",
+    "hanzi": "慰劳",
+    "pinyin": "wèiláo",
+    "meaning": {
+      "vi": "thăm hỏi động viên; khao thưởng; úy lạo",
+      "en": "to express appreciation to (someone for hard work); to treat; to reward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "项目终于完成了，老板请大家吃饭慰劳一下。",
+      "pinyin": "Xiàngmù zhōngyú wánchéng le, lǎobǎn qǐng dàjiā chīfàn wèiláo yíxià.",
+      "meaning": {
+        "vi": "Dự án cuối cùng cũng hoàn thành, sếp mời mọi người đi ăn để động viên.",
+        "en": "The project is finally done, so the boss treated everyone to a meal to reward their hard work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4225",
+    "hanzi": "威力",
+    "pinyin": "wēilì",
+    "meaning": {
+      "vi": "uy lực; sức mạnh",
+      "en": "might; power; formidable force"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场台风的威力很大，吹倒了不少大树。",
+      "pinyin": "Zhè chǎng táifēng de wēilì hěn dà, chuīdǎo le bùshǎo dàshù.",
+      "meaning": {
+        "vi": "Sức mạnh của cơn bão này rất lớn, quật ngã không ít cây to.",
+        "en": "This typhoon was very powerful and knocked down many large trees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4226",
+    "hanzi": "未免",
+    "pinyin": "wèimiǎn",
+    "meaning": {
+      "vi": "có phần hơi quá; khó tránh khỏi",
+      "en": "rather too; a bit too; inevitably"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了这点小事就发脾气，未免太小题大做了。",
+      "pinyin": "Wèile zhè diǎn xiǎoshì jiù fā píqi, wèimiǎn tài xiǎotí-dàzuò le.",
+      "meaning": {
+        "vi": "Vì chút chuyện nhỏ này mà nổi nóng thì có phần hơi làm quá rồi.",
+        "en": "Getting angry over such a small thing is rather making a mountain out of a molehill."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4227",
+    "hanzi": "微妙",
+    "pinyin": "wēimiào",
+    "meaning": {
+      "vi": "tinh tế; vi diệu; nhạy cảm",
+      "en": "subtle; delicate; sensitive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "自从那次争吵之后，他们俩的关系变得有些微妙。",
+      "pinyin": "Zìcóng nà cì zhēngchǎo zhīhòu, tāmen liǎ de guānxì biànde yǒuxiē wēimiào.",
+      "meaning": {
+        "vi": "Từ sau lần cãi nhau đó, mối quan hệ giữa hai người họ trở nên hơi nhạy cảm.",
+        "en": "Since that argument, the relationship between the two of them has become somewhat delicate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4228",
+    "hanzi": "尾气",
+    "pinyin": "wěiqì",
+    "meaning": {
+      "vi": "khí thải (xe cộ)",
+      "en": "exhaust gas; car emissions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "汽车尾气是造成城市空气污染的原因之一。",
+      "pinyin": "Qìchē wěiqì shì zàochéng chéngshì kōngqì wūrǎn de yuányīn zhī yī.",
+      "meaning": {
+        "vi": "Khí thải ô tô là một trong những nguyên nhân gây ô nhiễm không khí đô thị.",
+        "en": "Car exhaust is one of the causes of urban air pollution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4229",
+    "hanzi": "围墙",
+    "pinyin": "wéiqiáng",
+    "meaning": {
+      "vi": "tường bao; tường rào",
+      "en": "enclosing wall; perimeter wall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校围墙外面种了一排高大的梧桐树。",
+      "pinyin": "Xuéxiào wéiqiáng wàimiàn zhòng le yì pái gāodà de wútóngshù.",
+      "meaning": {
+        "vi": "Bên ngoài tường bao của trường có trồng một hàng cây ngô đồng cao lớn.",
+        "en": "A row of tall parasol trees is planted outside the school's perimeter wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4230",
+    "hanzi": "维权",
+    "pinyin": "wéiquán",
+    "meaning": {
+      "vi": "bảo vệ quyền lợi",
+      "en": "to defend one's rights; to protect legal rights"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "消费者买到假货时，应该懂得依法维权。",
+      "pinyin": "Xiāofèizhě mǎidào jiǎhuò shí, yīnggāi dǒngde yīfǎ wéiquán.",
+      "meaning": {
+        "vi": "Người tiêu dùng khi mua phải hàng giả cần biết bảo vệ quyền lợi theo pháp luật.",
+        "en": "When consumers buy counterfeit goods, they should know how to protect their rights according to the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4231",
+    "hanzi": "为人",
+    "pinyin": "wéirén",
+    "meaning": {
+      "vi": "làm người; cách đối nhân xử thế",
+      "en": "to conduct oneself; personality; character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王老师为人正直，深受学生们的尊敬。",
+      "pinyin": "Wáng lǎoshī wéirén zhèngzhí, shēnshòu xuéshengmen de zūnjìng.",
+      "meaning": {
+        "vi": "Thầy Vương sống ngay thẳng, rất được học sinh kính trọng.",
+        "en": "Teacher Wang is upright in character and deeply respected by his students."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4232",
+    "hanzi": "微弱",
+    "pinyin": "wēiruò",
+    "meaning": {
+      "vi": "yếu ớt; nhỏ nhẹ; mờ nhạt",
+      "en": "faint; weak; feeble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "房间里只开着一盏灯，光线显得非常微弱。",
+      "pinyin": "Fángjiān lǐ zhǐ kāizhe yì zhǎn dēng, guāngxiàn xiǎnde fēicháng wēiruò.",
+      "meaning": {
+        "vi": "Trong phòng chỉ bật một ngọn đèn, ánh sáng trông rất yếu ớt.",
+        "en": "Only one lamp was on in the room, so the light looked very faint."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4233",
+    "hanzi": "威慑",
+    "pinyin": "wēishè",
+    "meaning": {
+      "vi": "răn đe; uy hiếp",
+      "en": "to deter; deterrence; to intimidate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "严厉的处罚对违法行为起到了威慑作用。",
+      "pinyin": "Yánlì de chǔfá duì wéifǎ xíngwéi qǐdào le wēishè zuòyòng.",
+      "meaning": {
+        "vi": "Hình phạt nghiêm khắc có tác dụng răn đe đối với hành vi vi phạm pháp luật.",
+        "en": "Strict penalties serve as a deterrent against illegal acts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4234",
+    "hanzi": "尾声",
+    "pinyin": "wěishēng",
+    "meaning": {
+      "vi": "đoạn kết; hồi kết; cuối buổi",
+      "en": "ending; final stage; epilogue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不知不觉，这场音乐会已经接近尾声了。",
+      "pinyin": "Bùzhī-bùjué, zhè chǎng yīnyuèhuì yǐjīng jiējìn wěishēng le.",
+      "meaning": {
+        "vi": "Thoắt cái, buổi hòa nhạc này đã sắp đi đến hồi kết rồi.",
+        "en": "Before we knew it, the concert was already drawing to a close."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4235",
+    "hanzi": "微生物",
+    "pinyin": "wēishēngwù",
+    "meaning": {
+      "vi": "vi sinh vật",
+      "en": "microorganism; microbe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "酸奶里含有很多对人体有益的微生物。",
+      "pinyin": "Suānnǎi lǐ hányǒu hěn duō duì réntǐ yǒuyì de wēishēngwù.",
+      "meaning": {
+        "vi": "Trong sữa chua có chứa nhiều vi sinh vật có lợi cho cơ thể.",
+        "en": "Yogurt contains many microorganisms that are beneficial to the human body."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4236",
+    "hanzi": "卫视",
+    "pinyin": "wèishì",
+    "meaning": {
+      "vi": "đài truyền hình vệ tinh",
+      "en": "satellite TV (channel)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这档音乐节目今晚八点在卫视准时播出。",
+      "pinyin": "Zhè dàng yīnyuè jiémù jīnwǎn bā diǎn zài wèishì zhǔnshí bōchū.",
+      "meaning": {
+        "vi": "Chương trình âm nhạc này phát sóng đúng tám giờ tối nay trên kênh vệ tinh.",
+        "en": "This music show airs promptly at 8 p.m. tonight on satellite TV."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4237",
+    "hanzi": "畏缩",
+    "pinyin": "wèisuō",
+    "meaning": {
+      "vi": "rụt rè; chùn bước; né tránh",
+      "en": "to shrink back; to flinch; timid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到一点挫折就畏缩不前，很难取得成功。",
+      "pinyin": "Yùdào yìdiǎn cuòzhé jiù wèisuō bùqián, hěn nán qǔdé chénggōng.",
+      "meaning": {
+        "vi": "Mới gặp chút trắc trở đã chùn bước thì rất khó đạt được thành công.",
+        "en": "If you shrink back at the slightest setback, it is hard to succeed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4238",
+    "hanzi": "萎缩",
+    "pinyin": "wěisuō",
+    "meaning": {
+      "vi": "teo lại; suy giảm; co lại",
+      "en": "to atrophy; to wither; to shrink (economically)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "由于需求下降，这个行业的市场规模明显萎缩。",
+      "pinyin": "Yóuyú xūqiú xiàjiàng, zhège hángyè de shìchǎng guīmó míngxiǎn wěisuō.",
+      "meaning": {
+        "vi": "Do nhu cầu giảm, quy mô thị trường của ngành này bị thu hẹp rõ rệt.",
+        "en": "Due to falling demand, the market size of this industry has shrunk noticeably."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4239",
+    "hanzi": "委婉",
+    "pinyin": "wěiwǎn",
+    "meaning": {
+      "vi": "uyển chuyển; khéo léo; nhẹ nhàng",
+      "en": "tactful; euphemistic; mild"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他用很委婉的语气拒绝了我们的邀请。",
+      "pinyin": "Tā yòng hěn wěiwǎn de yǔqì jùjué le wǒmen de yāoqǐng.",
+      "meaning": {
+        "vi": "Anh ấy dùng giọng điệu rất khéo léo để từ chối lời mời của chúng tôi.",
+        "en": "He declined our invitation in a very tactful tone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4240",
+    "hanzi": "威望",
+    "pinyin": "wēiwàng",
+    "meaning": {
+      "vi": "uy tín; thanh danh; uy vọng",
+      "en": "prestige; renown; high standing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老教授在学术界享有很高的威望。",
+      "pinyin": "Zhè wèi lǎo jiàoshòu zài xuéshùjiè xiǎngyǒu hěn gāo de wēiwàng.",
+      "meaning": {
+        "vi": "Vị giáo sư lớn tuổi này có uy tín rất cao trong giới học thuật.",
+        "en": "This senior professor enjoys high prestige in academia."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4241",
+    "hanzi": "微微",
+    "pinyin": "wēiwēi",
+    "meaning": {
+      "vi": "hơi; khẽ; nhè nhẹ",
+      "en": "slightly; faintly; gently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听了我的解释，他微微点了点头。",
+      "pinyin": "Tīng le wǒ de jiěshì, tā wēiwēi diǎn le diǎn tóu.",
+      "meaning": {
+        "vi": "Nghe tôi giải thích xong, anh ấy khẽ gật đầu.",
+        "en": "After hearing my explanation, he nodded slightly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4242",
+    "hanzi": "慰问",
+    "pinyin": "wèiwèn",
+    "meaning": {
+      "vi": "thăm hỏi; an ủi; động viên",
+      "en": "to express sympathy and solicitude; to visit and comfort"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年之前，社区干部去慰问了独居老人。",
+      "pinyin": "Guònián zhīqián, shèqū gànbù qù wèiwèn le dújū lǎorén.",
+      "meaning": {
+        "vi": "Trước Tết, cán bộ khu dân cư đã đến thăm hỏi những người già neo đơn.",
+        "en": "Before the New Year, community staff visited and comforted elderly residents living alone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4243",
+    "hanzi": "威信",
+    "pinyin": "wēixìn",
+    "meaning": {
+      "vi": "uy tín; sự tin cậy và kính trọng",
+      "en": "prestige and trust; authority; credibility"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一个公平公正的领导才能在员工中树立威信。",
+      "pinyin": "Yígè gōngpíng gōngzhèng de lǐngdǎo cáinéng zài yuángōng zhōng shùlì wēixìn.",
+      "meaning": {
+        "vi": "Một người lãnh đạo công bằng chính trực mới tạo dựng được uy tín trong nhân viên.",
+        "en": "Only a fair and just leader can build credibility and respect among employees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4244",
+    "hanzi": "卫星",
+    "pinyin": "wèixīng",
+    "meaning": {
+      "vi": "vệ tinh; thành phố vệ tinh",
+      "en": "satellite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在我们常用手机里的卫星地图来导航。",
+      "pinyin": "Xiànzài wǒmen cháng yòng shǒujī lǐ de wèixīng dìtú lái dǎoháng.",
+      "meaning": {
+        "vi": "Bây giờ chúng ta thường dùng bản đồ vệ tinh trên điện thoại để dẫn đường.",
+        "en": "Nowadays we often use satellite maps on our phones for navigation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4245",
+    "hanzi": "微型",
+    "pinyin": "wēixíng",
+    "meaning": {
+      "vi": "cỡ nhỏ; siêu nhỏ; mini",
+      "en": "miniature; micro; mini"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种微型无人机可以放进背包里带走。",
+      "pinyin": "Zhè zhǒng wēixíng wúrénjī kěyǐ fàngjìn bēibāo lǐ dàizǒu.",
+      "meaning": {
+        "vi": "Loại máy bay không người lái cỡ nhỏ này có thể bỏ vào ba lô mang đi.",
+        "en": "This miniature drone can be put into a backpack and carried around."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4246",
+    "hanzi": "喂养",
+    "pinyin": "wèiyǎng",
+    "meaning": {
+      "vi": "cho ăn; nuôi dưỡng",
+      "en": "to feed; to raise (animals or infants)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷在院子里喂养了十几只鸡。",
+      "pinyin": "Yéye zài yuànzi lǐ wèiyǎng le shí jǐ zhī jī.",
+      "meaning": {
+        "vi": "Ông nội nuôi hơn chục con gà ở trong sân.",
+        "en": "Grandpa raises over a dozen chickens in the yard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4247",
+    "hanzi": "唯有",
+    "pinyin": "wéiyǒu",
+    "meaning": {
+      "vi": "chỉ có; duy chỉ có",
+      "en": "only; alone; only by"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "唯有坚持努力，才能实现自己的梦想。",
+      "pinyin": "Wéiyǒu jiānchí nǔlì, cáinéng shíxiàn zìjǐ de mèngxiǎng.",
+      "meaning": {
+        "vi": "Chỉ có kiên trì nỗ lực mới có thể thực hiện được ước mơ của mình.",
+        "en": "Only by persisting in hard work can one realize one's dreams."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4248",
+    "hanzi": "委员",
+    "pinyin": "wěiyuán",
+    "meaning": {
+      "vi": "ủy viên; thành viên ủy ban",
+      "en": "committee member"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每位委员都在会上提出了自己的建议。",
+      "pinyin": "Měi wèi wěiyuán dōu zài huìshàng tíchū le zìjǐ de jiànyì.",
+      "meaning": {
+        "vi": "Mỗi ủy viên đều đưa ra kiến nghị của mình tại cuộc họp.",
+        "en": "Every committee member put forward their own suggestions at the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4249",
+    "hanzi": "委员会",
+    "pinyin": "wěiyuánhuì",
+    "meaning": {
+      "vi": "ủy ban; hội đồng",
+      "en": "committee; commission"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "评审委员会明天就会公布最终结果。",
+      "pinyin": "Píngshěn wěiyuánhuì míngtiān jiù huì gōngbù zuìzhōng jiéguǒ.",
+      "meaning": {
+        "vi": "Hội đồng thẩm định sẽ công bố kết quả cuối cùng ngay ngày mai.",
+        "en": "The review committee will announce the final results tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4250",
+    "hanzi": "违约",
+    "pinyin": "wéiyuē",
+    "meaning": {
+      "vi": "vi phạm hợp đồng; bội ước",
+      "en": "to breach a contract; to default"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果一方提前解除合同，就需要支付违约金。",
+      "pinyin": "Rúguǒ yìfāng tíqián jiěchú hétong, jiù xūyào zhīfù wéiyuējīn.",
+      "meaning": {
+        "vi": "Nếu một bên chấm dứt hợp đồng trước thời hạn thì phải trả tiền bồi thường vi phạm hợp đồng.",
+        "en": "If either party terminates the contract early, they must pay a penalty for breach of contract."
+      }
+    }
+  }
+]

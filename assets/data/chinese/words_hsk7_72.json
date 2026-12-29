@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3551",
+    "hanzi": "渗",
+    "pinyin": "shèn",
+    "meaning": {
+      "vi": "thấm; rỉ ra",
+      "en": "to seep; to ooze; to penetrate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨水从墙角渗进屋里了。",
+      "pinyin": "Yǔshuǐ cóng qiángjiǎo shèn jìn wūlǐ le.",
+      "meaning": {
+        "vi": "Nước mưa thấm từ góc tường vào trong nhà rồi.",
+        "en": "Rainwater seeped into the room from the corner of the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3552",
+    "hanzi": "审",
+    "pinyin": "shěn",
+    "meaning": {
+      "vi": "xét duyệt; thẩm tra; xét xử",
+      "en": "to review; to examine; to try (a case)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "编辑正在仔细审这篇稿子。",
+      "pinyin": "Biānjí zhèngzài zǐxì shěn zhè piān gǎozi.",
+      "meaning": {
+        "vi": "Biên tập viên đang cẩn thận duyệt bản thảo này.",
+        "en": "The editor is carefully reviewing this manuscript."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3553",
+    "hanzi": "深奥",
+    "pinyin": "shēn'ào",
+    "meaning": {
+      "vi": "sâu sắc; thâm sâu; khó hiểu",
+      "en": "profound; abstruse; hard to understand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本书的内容太深奥，不太容易懂。",
+      "pinyin": "Zhè běn shū de nèiróng tài shēn'ào, bú tài róngyì dǒng.",
+      "meaning": {
+        "vi": "Nội dung cuốn sách này quá thâm sâu, không dễ hiểu lắm.",
+        "en": "The content of this book is too profound and not easy to understand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3554",
+    "hanzi": "申办",
+    "pinyin": "shēnbàn",
+    "meaning": {
+      "vi": "xin đăng cai; nộp đơn xin tổ chức",
+      "en": "to bid for; to apply to host"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个城市正在积极申办国际赛事。",
+      "pinyin": "Zhège chéngshì zhèngzài jījí shēnbàn guójì sàishì.",
+      "meaning": {
+        "vi": "Thành phố này đang tích cực xin đăng cai các giải đấu quốc tế.",
+        "en": "This city is actively bidding to host international sporting events."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3555",
+    "hanzi": "申报",
+    "pinyin": "shēnbào",
+    "meaning": {
+      "vi": "khai báo; kê khai; nộp hồ sơ đăng ký",
+      "en": "to declare; to report (to authorities); to apply for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "企业每年都要按时申报纳税。",
+      "pinyin": "Qǐyè měi nián dōu yào ànshí shēnbào nàshuì.",
+      "meaning": {
+        "vi": "Doanh nghiệp hằng năm đều phải kê khai nộp thuế đúng hạn.",
+        "en": "Companies must declare and pay taxes on time every year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3556",
+    "hanzi": "身不由己",
+    "pinyin": "shēnbùyóujǐ",
+    "meaning": {
+      "vi": "thân bất do kỷ; không thể tự chủ",
+      "en": "unable to act freely; out of one's control"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我也不想这样做，只是身不由己。",
+      "pinyin": "Wǒ yě bù xiǎng zhèyàng zuò, zhǐshì shēnbùyóujǐ.",
+      "meaning": {
+        "vi": "Tôi cũng không muốn làm vậy đâu, chỉ là bất đắc dĩ không tự chủ được.",
+        "en": "I don't want to do this either, but it's out of my control."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3557",
+    "hanzi": "审查",
+    "pinyin": "shěnchá",
+    "meaning": {
+      "vi": "thẩm tra; kiểm tra xét duyệt",
+      "en": "to examine; to inspect; to censor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有关部门正在审查这些申请资料。",
+      "pinyin": "Yǒuguān bùmén zhèngzài shěnchá zhèxiē shēnqǐng zīliào.",
+      "meaning": {
+        "vi": "Cơ quan liên quan đang thẩm tra các hồ sơ đăng ký này.",
+        "en": "The relevant department is reviewing these application materials."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3558",
+    "hanzi": "深沉",
+    "pinyin": "shēnchén",
+    "meaning": {
+      "vi": "trầm lắng; sâu sắc; thâm trầm",
+      "en": "deep; reserved; profound"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他性格深沉，很少表达自己的情绪。",
+      "pinyin": "Tā xìnggé shēnchén, hěn shǎo biǎodá zìjǐ de qíngxù.",
+      "meaning": {
+        "vi": "Tính cách anh ấy trầm lắng, rất ít khi bộc lộ cảm xúc của mình.",
+        "en": "He has a reserved personality and rarely expresses his emotions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3559",
+    "hanzi": "审定",
+    "pinyin": "shěndìng",
+    "meaning": {
+      "vi": "thẩm định; xét duyệt quyết định",
+      "en": "to examine and approve; to finalize after review"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个方案还要等领导审定后才能执行。",
+      "pinyin": "Zhège fāng'àn hái yào děng lǐngdǎo shěndìng hòu cáinéng zhíxíng.",
+      "meaning": {
+        "vi": "Phương án này còn phải chờ lãnh đạo thẩm định rồi mới thực hiện được.",
+        "en": "This plan still needs approval from leadership before it can be carried out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3560",
+    "hanzi": "盛产",
+    "pinyin": "shèngchǎn",
+    "meaning": {
+      "vi": "sản xuất nhiều; dồi dào sản vật",
+      "en": "to abound in; to produce in large quantities"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个地区盛产各种新鲜水果。",
+      "pinyin": "Zhège dìqū shèngchǎn gè zhǒng xīnxiān shuǐguǒ.",
+      "meaning": {
+        "vi": "Vùng này có rất nhiều loại trái cây tươi.",
+        "en": "This region abounds in various fresh fruits."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3561",
+    "hanzi": "生产线",
+    "pinyin": "shēngchǎnxiàn",
+    "meaning": {
+      "vi": "dây chuyền sản xuất",
+      "en": "production line"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工厂新安装了一条自动化生产线。",
+      "pinyin": "Gōngchǎng xīn ānzhuāng le yì tiáo zìdònghuà shēngchǎnxiàn.",
+      "meaning": {
+        "vi": "Nhà máy vừa lắp đặt một dây chuyền sản xuất tự động hóa.",
+        "en": "The factory has newly installed an automated production line."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3562",
+    "hanzi": "声称",
+    "pinyin": "shēngchēng",
+    "meaning": {
+      "vi": "tuyên bố; khẳng định; tự nhận",
+      "en": "to claim; to assert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他声称自己对这件事毫不知情。",
+      "pinyin": "Tā shēngchēng zìjǐ duì zhè jiàn shì háo bù zhīqíng.",
+      "meaning": {
+        "vi": "Anh ta tuyên bố mình hoàn toàn không biết gì về chuyện này.",
+        "en": "He claimed he knew nothing at all about the matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3563",
+    "hanzi": "胜出",
+    "pinyin": "shèngchū",
+    "meaning": {
+      "vi": "thắng cuộc; vượt trội giành chiến thắng",
+      "en": "to win; to come out on top"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过激烈角逐，我们队最终胜出。",
+      "pinyin": "Jīngguò jīliè juézhú, wǒmen duì zuìzhōng shèngchū.",
+      "meaning": {
+        "vi": "Sau cuộc tranh tài quyết liệt, đội chúng tôi cuối cùng đã chiến thắng.",
+        "en": "After fierce competition, our team finally came out on top."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3564",
+    "hanzi": "牲畜",
+    "pinyin": "shēngchù",
+    "meaning": {
+      "vi": "gia súc",
+      "en": "livestock; domestic animals"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "草原上的牧民主要靠饲养牲畜生活。",
+      "pinyin": "Cǎoyuán shàng de mùmín zhǔyào kào sìyǎng shēngchù shēnghuó.",
+      "meaning": {
+        "vi": "Người du mục trên thảo nguyên chủ yếu sống nhờ chăn nuôi gia súc.",
+        "en": "Herders on the grasslands mainly make a living by raising livestock."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3565",
+    "hanzi": "盛大",
+    "pinyin": "shèngdà",
+    "meaning": {
+      "vi": "long trọng; hoành tráng",
+      "en": "grand; magnificent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨晚学校举行了一场盛大的晚会。",
+      "pinyin": "Zuówǎn xuéxiào jǔxíng le yì chǎng shèngdà de wǎnhuì.",
+      "meaning": {
+        "vi": "Tối qua trường đã tổ chức một buổi dạ hội hoành tráng.",
+        "en": "Last night the school held a grand evening gala."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3566",
+    "hanzi": "胜负",
+    "pinyin": "shèngfù",
+    "meaning": {
+      "vi": "thắng thua; thắng bại",
+      "en": "victory or defeat; outcome of a contest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛还没结束，现在胜负难料。",
+      "pinyin": "Bǐsài hái méi jiéshù, xiànzài shèngfù nánliào.",
+      "meaning": {
+        "vi": "Trận đấu vẫn chưa kết thúc, lúc này khó đoán thắng thua.",
+        "en": "The match isn't over yet; it's hard to predict who will win or lose."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3567",
+    "hanzi": "升华",
+    "pinyin": "shēnghuá",
+    "meaning": {
+      "vi": "thăng hoa; nâng lên tầm cao mới",
+      "en": "to sublimate; to elevate; to refine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经历困难后，他们的感情得到了升华。",
+      "pinyin": "Jīnglì kùnnan hòu, tāmen de gǎnqíng dédào le shēnghuá.",
+      "meaning": {
+        "vi": "Sau khi trải qua khó khăn, tình cảm của họ càng thêm thăng hoa.",
+        "en": "After going through hardships, their relationship rose to a deeper level."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3568",
+    "hanzi": "盛会",
+    "pinyin": "shènghuì",
+    "meaning": {
+      "vi": "đại hội; sự kiện lớn long trọng",
+      "en": "grand gathering; major event"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "来自世界各地的选手齐聚这场体育盛会。",
+      "pinyin": "Láizì shìjiè gèdì de xuǎnshǒu qíjù zhè chǎng tǐyù shènghuì.",
+      "meaning": {
+        "vi": "Các vận động viên từ khắp nơi trên thế giới hội tụ về sự kiện thể thao lớn này.",
+        "en": "Athletes from all over the world gathered for this grand sporting event."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3569",
+    "hanzi": "生机",
+    "pinyin": "shēngjī",
+    "meaning": {
+      "vi": "sức sống; sinh khí",
+      "en": "vitality; vigor; chance of survival"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天来了，公园里到处充满生机。",
+      "pinyin": "Chūntiān lái le, gōngyuán lǐ dàochù chōngmǎn shēngjī.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, khắp công viên tràn đầy sức sống.",
+        "en": "Spring has arrived, and the park is full of life everywhere."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3570",
+    "hanzi": "盛开",
+    "pinyin": "shèngkāi",
+    "meaning": {
+      "vi": "nở rộ",
+      "en": "to be in full bloom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "四月份公园里的樱花全部盛开了。",
+      "pinyin": "Sì yuèfèn gōngyuán lǐ de yīnghuā quánbù shèngkāi le.",
+      "meaning": {
+        "vi": "Tháng tư hoa anh đào trong công viên đã nở rộ hết rồi.",
+        "en": "In April, all the cherry blossoms in the park are in full bloom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3571",
+    "hanzi": "生理",
+    "pinyin": "shēnglǐ",
+    "meaning": {
+      "vi": "sinh lý",
+      "en": "physiology; physiological"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "熬夜工作会影响人的正常生理规律。",
+      "pinyin": "Áoyè gōngzuò huì yǐngxiǎng rén de zhèngcháng shēnglǐ guīlǜ.",
+      "meaning": {
+        "vi": "Thức khuya làm việc sẽ ảnh hưởng đến nhịp sinh lý bình thường của con người.",
+        "en": "Staying up late working affects a person's normal physiological rhythm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3572",
+    "hanzi": "省略",
+    "pinyin": "shěnglüè",
+    "meaning": {
+      "vi": "lược bỏ; tỉnh lược",
+      "en": "to omit; to leave out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了节省时间，我们可以省略这个步骤。",
+      "pinyin": "Wèile jiéshěng shíjiān, wǒmen kěyǐ shěnglüè zhège bùzhòu.",
+      "meaning": {
+        "vi": "Để tiết kiệm thời gian, chúng ta có thể lược bỏ bước này.",
+        "en": "To save time, we can omit this step."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3573",
+    "hanzi": "声明",
+    "pinyin": "shēngmíng",
+    "meaning": {
+      "vi": "tuyên bố; bản tuyên bố",
+      "en": "statement; declaration; to state formally"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司就这次事故发表了正式声明。",
+      "pinyin": "Gōngsī jiù zhè cì shìgù fābiǎo le zhèngshì shēngmíng.",
+      "meaning": {
+        "vi": "Công ty đã đưa ra tuyên bố chính thức về sự cố lần này.",
+        "en": "The company issued an official statement regarding this incident."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3574",
+    "hanzi": "生命线",
+    "pinyin": "shēngmìngxiàn",
+    "meaning": {
+      "vi": "tuyến sống còn; đường huyết mạch",
+      "en": "lifeline"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条铁路是山区经济发展的生命线。",
+      "pinyin": "Zhè tiáo tiělù shì shānqū jīngjì fāzhǎn de shēngmìngxiàn.",
+      "meaning": {
+        "vi": "Tuyến đường sắt này là đường huyết mạch cho sự phát triển kinh tế vùng núi.",
+        "en": "This railway is the lifeline for economic development in the mountain area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3575",
+    "hanzi": "生怕",
+    "pinyin": "shēngpà",
+    "meaning": {
+      "vi": "sợ rằng; chỉ sợ",
+      "en": "to fear very much; for fear that"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她走得很快，生怕赶不上最后一班车。",
+      "pinyin": "Tā zǒu de hěn kuài, shēngpà gǎnbushàng zuìhòu yì bān chē.",
+      "meaning": {
+        "vi": "Cô ấy đi rất nhanh, chỉ sợ lỡ mất chuyến xe cuối cùng.",
+        "en": "She walked very fast, afraid of missing the last bus."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3576",
+    "hanzi": "生平",
+    "pinyin": "shēngpíng",
+    "meaning": {
+      "vi": "cuộc đời; tiểu sử",
+      "en": "one's whole life; life story"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本传记详细介绍了作家的生平事迹。",
+      "pinyin": "Zhè běn zhuànjì xiángxì jièshào le zuòjiā de shēngpíng shìjì.",
+      "meaning": {
+        "vi": "Cuốn tiểu sử này giới thiệu chi tiết về cuộc đời và sự nghiệp của nhà văn.",
+        "en": "This biography introduces the writer's life story in detail."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3577",
+    "hanzi": "生前",
+    "pinyin": "shēngqián",
+    "meaning": {
+      "vi": "lúc còn sống; sinh thời",
+      "en": "during one's lifetime; before one's death"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅画是那位画家生前最后的作品。",
+      "pinyin": "Zhè fú huà shì nà wèi huàjiā shēngqián zuìhòu de zuòpǐn.",
+      "meaning": {
+        "vi": "Bức tranh này là tác phẩm cuối cùng lúc còn sống của vị họa sĩ đó.",
+        "en": "This painting is the last work created by that artist during his lifetime."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3578",
+    "hanzi": "盛气凌人",
+    "pinyin": "shèngqì língrén",
+    "meaning": {
+      "vi": "kiêu căng; hống hách; lên mặt với người khác",
+      "en": "overbearing; arrogant; domineering"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "与人沟通时不要态度盛气凌人。",
+      "pinyin": "Yǔ rén gōutōng shí búyào tàidu shèngqì língrén.",
+      "meaning": {
+        "vi": "Khi giao tiếp với người khác đừng có thái độ kiêu căng hống hách.",
+        "en": "Don't take an arrogant attitude when communicating with others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3579",
+    "hanzi": "盛情",
+    "pinyin": "shèngqíng",
+    "meaning": {
+      "vi": "thịnh tình; lòng hiếu khách nhiệt tình",
+      "en": "warm hospitality; great kindness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "非常感谢你们一家人的盛情款待。",
+      "pinyin": "Fēicháng gǎnxiè nǐmen yì jiā rén de shèngqíng kuǎndài.",
+      "meaning": {
+        "vi": "Vô cùng cảm ơn sự tiếp đón nồng hậu của gia đình các bạn.",
+        "en": "Thank you very much for your family's warm hospitality."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3580",
+    "hanzi": "胜任",
+    "pinyin": "shèngrèn",
+    "meaning": {
+      "vi": "đảm nhiệm tốt; đủ năng lực",
+      "en": "to be competent for; to be equal to (a job)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她经验丰富，完全能够胜任这项工作。",
+      "pinyin": "Tā jīngyàn fēngfù, wánquán nénggòu shèngrèn zhè xiàng gōngzuò.",
+      "meaning": {
+        "vi": "Cô ấy giàu kinh nghiệm, hoàn toàn có thể đảm nhiệm tốt công việc này.",
+        "en": "She is very experienced and fully capable of handling this job."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3581",
+    "hanzi": "省事",
+    "pinyin": "shěngshì",
+    "meaning": {
+      "vi": "tiện lợi; đỡ phiền; đỡ tốn công",
+      "en": "to save trouble; convenient"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在网上直接买票比去车站排队省事多了。",
+      "pinyin": "Zài wǎngshàng zhíjiē mǎi piào bǐ qù chēzhàn páiduì shěngshì duō le.",
+      "meaning": {
+        "vi": "Mua vé trực tiếp trên mạng tiện hơn nhiều so với ra ga xếp hàng.",
+        "en": "Buying tickets directly online saves a lot more trouble than queuing at the station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3582",
+    "hanzi": "声势",
+    "pinyin": "shēngshì",
+    "meaning": {
+      "vi": "thanh thế; khí thế; quy mô rầm rộ",
+      "en": "momentum; imposing manner; publicity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次宣传活动声势很大，吸引了不少人。",
+      "pinyin": "Zhè cì xuānchuán huódòng shēngshì hěn dà, xīyǐn le bù shǎo rén.",
+      "meaning": {
+        "vi": "Hoạt động quảng bá lần này thanh thế rất lớn, thu hút không ít người.",
+        "en": "This promotional campaign generated huge momentum and attracted many people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3583",
+    "hanzi": "生疏",
+    "pinyin": "shēngshū",
+    "meaning": {
+      "vi": "xa lạ; không quen tay; không còn thành thạo",
+      "en": "unfamiliar; estranged; rusty (at a skill)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "好久没弹钢琴，我的手法有些生疏了。",
+      "pinyin": "Hǎojiǔ méi tán gāngqín, wǒ de shǒufǎ yǒuxiē shēngshū le.",
+      "meaning": {
+        "vi": "Lâu rồi không đánh đàn piano, tay tôi hơi bị cứng rồi.",
+        "en": "I haven't played the piano for a long time, so my technique is a bit rusty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3584",
+    "hanzi": "生死",
+    "pinyin": "shēngsǐ",
+    "meaning": {
+      "vi": "sống chết; sinh tử",
+      "en": "life and death"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在生死关头，消防员依然冲在最前面。",
+      "pinyin": "Zài shēngsǐ guāntóu, xiāofángyuán yīrán chōng zài zuì qiánmiàn.",
+      "meaning": {
+        "vi": "Ở thời khắc sinh tử, lính cứu hỏa vẫn lao lên phía trước nhất.",
+        "en": "At the moment of life and death, the firefighters still rushed to the very front."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3585",
+    "hanzi": "声望",
+    "pinyin": "shēngwàng",
+    "meaning": {
+      "vi": "uy tín; danh vọng",
+      "en": "prestige; reputation; renown"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老教授在学术界享有很高的声望。",
+      "pinyin": "Lǎo jiàoshòu zài xuéshùjiè xiǎngyǒu hěn gāo de shēngwàng.",
+      "meaning": {
+        "vi": "Vị giáo sư già có uy tín rất cao trong giới học thuật.",
+        "en": "The veteran professor enjoys high prestige in academia."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3586",
+    "hanzi": "盛夏",
+    "pinyin": "shèngxià",
+    "meaning": {
+      "vi": "giữa hè; cao điểm mùa hè",
+      "en": "midsummer; height of summer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "盛夏时节，午后的太阳特别晒。",
+      "pinyin": "Shèngxià shíjié, wǔhòu de tàiyáng tèbié shài.",
+      "meaning": {
+        "vi": "Vào giữa hè, nắng buổi chiều đặc biệt gắt.",
+        "en": "In midsummer, the afternoon sun is especially scorching."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3587",
+    "hanzi": "圣贤",
+    "pinyin": "shèngxián",
+    "meaning": {
+      "vi": "thánh hiền; bậc hiền triết",
+      "en": "sages and worthies; wise ancestors"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "古代圣贤留下了许多珍贵的思想。",
+      "pinyin": "Gǔdài shèngxián liúxià le xǔduō zhēnguì de sīxiǎng.",
+      "meaning": {
+        "vi": "Các bậc thánh hiền cổ đại đã để lại nhiều tư tưởng quý báu.",
+        "en": "Ancient sages left behind many precious ideas."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3588",
+    "hanzi": "生效",
+    "pinyin": "shēngxiào",
+    "meaning": {
+      "vi": "có hiệu lực",
+      "en": "to take effect; to come into force"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新规定将从下个月一日起正式生效。",
+      "pinyin": "Xīn guīdìng jiāng cóng xià ge yuè yī rì qǐ zhèngshì shēngxiào.",
+      "meaning": {
+        "vi": "Quy định mới sẽ chính thức có hiệu lực từ ngày mùng một tháng sau.",
+        "en": "The new regulation will officially take effect on the first of next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3589",
+    "hanzi": "盛行",
+    "pinyin": "shèngxíng",
+    "meaning": {
+      "vi": "thịnh hành; phổ biến rộng rãi",
+      "en": "to be in vogue; to prevail; to be widespread"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这几年露营在年轻人中十分盛行。",
+      "pinyin": "Zhè jǐ nián lùyíng zài niánqīngrén zhōng shífēn shèngxíng.",
+      "meaning": {
+        "vi": "Mấy năm nay cắm trại rất thịnh hành trong giới trẻ.",
+        "en": "Camping has been very popular among young people in recent years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3590",
+    "hanzi": "生涯",
+    "pinyin": "shēngyá",
+    "meaning": {
+      "vi": "sự nghiệp; cuộc đời (gắn với nghề nghiệp)",
+      "en": "career; course of life"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "伤病让他不得不提前结束运动生涯。",
+      "pinyin": "Shāngbìng ràng tā bùdébù tíqián jiéshù yùndòng shēngyá.",
+      "meaning": {
+        "vi": "Chấn thương buộc anh ấy phải sớm kết thúc sự nghiệp thể thao.",
+        "en": "Injuries forced him to end his athletic career early."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3591",
+    "hanzi": "盛宴",
+    "pinyin": "shèngyàn",
+    "meaning": {
+      "vi": "yến tiệc long trọng; bữa tiệc lớn",
+      "en": "grand banquet; lavish feast"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场音乐会给观众带来了一场听觉盛宴。",
+      "pinyin": "Zhè chǎng yīnyuèhuì gěi guānzhòng dàilái le yì chǎng tīngjué shèngyàn.",
+      "meaning": {
+        "vi": "Buổi hòa nhạc này đã mang đến cho khán giả một bữa tiệc âm thanh tuyệt vời.",
+        "en": "This concert brought the audience a grand feast for the ears."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3592",
+    "hanzi": "生硬",
+    "pinyin": "shēngyìng",
+    "meaning": {
+      "vi": "cứng nhắc; gượng gạo; thiếu tự nhiên",
+      "en": "stiff; rigid; unnatural"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他说话语气太生硬，让人有点不舒服。",
+      "pinyin": "Tā shuōhuà yǔqì tài shēngyìng, ràng rén yǒudiǎn bù shūfu.",
+      "meaning": {
+        "vi": "Giọng điệu anh ấy nói chuyện cứng nhắc quá, khiến người nghe hơi khó chịu.",
+        "en": "His tone of speaking is too stiff and makes people a bit uncomfortable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3593",
+    "hanzi": "生育",
+    "pinyin": "shēngyù",
+    "meaning": {
+      "vi": "sinh đẻ; sinh sản",
+      "en": "to bear children; childbirth; reproduction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地政府出台了鼓励生育的新政策。",
+      "pinyin": "Dāngdì zhèngfǔ chūtái le gǔlì shēngyù de xīn zhèngcè.",
+      "meaning": {
+        "vi": "Chính quyền địa phương đã ban hành chính sách mới khuyến khích sinh con.",
+        "en": "The local government introduced new policies to encourage childbirth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3594",
+    "hanzi": "声誉",
+    "pinyin": "shēngyù",
+    "meaning": {
+      "vi": "danh tiếng; thanh danh",
+      "en": "reputation; renown; good name"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家老字号在顾客中一直声誉很好。",
+      "pinyin": "Zhè jiā lǎozìhào zài gùkè zhōng yìzhí shēngyù hěn hǎo.",
+      "meaning": {
+        "vi": "Thương hiệu lâu đời này luôn có danh tiếng rất tốt trong lòng khách hàng.",
+        "en": "This time-honored shop has always enjoyed a good reputation among customers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3595",
+    "hanzi": "升值",
+    "pinyin": "shēngzhí",
+    "meaning": {
+      "vi": "tăng giá trị; lên giá",
+      "en": "to appreciate in value; to increase in value"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅名画这些年升值了不少。",
+      "pinyin": "Zhè fú mínghuà zhèxiē nián shēngzhí le bùshǎo.",
+      "meaning": {
+        "vi": "Bức tranh nổi tiếng này mấy năm nay đã tăng giá không ít.",
+        "en": "This famous painting has appreciated quite a lot in recent years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3596",
+    "hanzi": "绳子",
+    "pinyin": "shéngzi",
+    "meaning": {
+      "vi": "sợi dây; dây thừng",
+      "en": "rope; string; cord"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请帮我拿一根绳子把箱子捆好。",
+      "pinyin": "Qǐng bāng wǒ ná yì gēn shéngzi bǎ xiāngzi kǔn hǎo.",
+      "meaning": {
+        "vi": "Làm ơn lấy giúp tôi một sợi dây để buộc chặt thùng đồ.",
+        "en": "Please get me a piece of rope to tie the box tightly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3597",
+    "hanzi": "审核",
+    "pinyin": "shěnhé",
+    "meaning": {
+      "vi": "thẩm tra; xét duyệt; kiểm duyệt",
+      "en": "to audit; to examine and verify; to review"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你的申请材料已经通过审核了。",
+      "pinyin": "Nǐ de shēnqǐng cáiliào yǐjīng tōngguò shěnhé le.",
+      "meaning": {
+        "vi": "Hồ sơ đăng ký của bạn đã được xét duyệt thông qua rồi.",
+        "en": "Your application materials have already passed review."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3598",
+    "hanzi": "深化",
+    "pinyin": "shēnhuà",
+    "meaning": {
+      "vi": "làm sâu sắc thêm; đi vào chiều sâu",
+      "en": "to deepen; to intensify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国表示将继续深化经贸合作。",
+      "pinyin": "Liǎng guó biǎoshì jiāng jìxù shēnhuà jīngmào hézuò.",
+      "meaning": {
+        "vi": "Hai nước cho biết sẽ tiếp tục làm sâu sắc thêm hợp tác kinh tế thương mại.",
+        "en": "The two countries stated they will continue to deepen economic and trade cooperation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3599",
+    "hanzi": "审计",
+    "pinyin": "shěnjì",
+    "meaning": {
+      "vi": "kiểm toán",
+      "en": "to audit; auditing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "财务部门年底要进行全面审计。",
+      "pinyin": "Cáiwù bùmén niándǐ yào jìnxíng quánmiàn shěnjì.",
+      "meaning": {
+        "vi": "Phòng tài chính cuối năm phải tiến hành kiểm toán toàn diện.",
+        "en": "The finance department must conduct a comprehensive audit at the end of the year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3600",
+    "hanzi": "身价",
+    "pinyin": "shēnjià",
+    "meaning": {
+      "vi": "giá trị bản thân; giá chuyển nhượng; địa vị",
+      "en": "personal worth; market value; social status"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位球员转会后身价涨了一倍。",
+      "pinyin": "Zhè wèi qiúyuán zhuǎnhuì hòu shēnjià zhǎng le yí bèi.",
+      "meaning": {
+        "vi": "Cầu thủ này sau khi chuyển nhượng giá trị đã tăng gấp đôi.",
+        "en": "After the transfer, this player's market value doubled."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4551",
+    "hanzi": "芯片",
+    "pinyin": "xīnpiàn",
+    "meaning": {
+      "vi": "chip; vi mạch bán dẫn",
+      "en": "chip; microchip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款新手机采用了性能更强的芯片。",
+      "pinyin": "Zhè kuǎn xīn shǒujī cǎiyòng le xìngnéng gèng qiáng de xīnpiàn.",
+      "meaning": {
+        "vi": "Mẫu điện thoại mới này sử dụng con chip có hiệu năng mạnh hơn.",
+        "en": "This new smartphone uses a more powerful chip."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4552",
+    "hanzi": "新奇",
+    "pinyin": "xīnqí",
+    "meaning": {
+      "vi": "mới lạ; lạ lẫm thú vị",
+      "en": "novel; new and interesting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "第一次坐高铁，弟弟觉得什么都很新奇。",
+      "pinyin": "Dì-yī cì zuò gāotiě, dìdi juéde shénme dōu hěn xīnqí.",
+      "meaning": {
+        "vi": "Lần đầu đi tàu cao tốc, em trai thấy cái gì cũng rất mới lạ.",
+        "en": "Riding the high-speed train for the first time, my younger brother found everything novel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4553",
+    "hanzi": "辛勤",
+    "pinyin": "xīnqín",
+    "meaning": {
+      "vi": "cần cù; chăm chỉ; vất vả",
+      "en": "hardworking; industrious; diligent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "感谢老师多年来对我们的辛勤培育。",
+      "pinyin": "Gǎnxiè lǎoshī duōnián lái duì wǒmen de xīnqín péiyù.",
+      "meaning": {
+        "vi": "Cảm ơn thầy cô bao năm qua đã tận tình vun đắp, dạy dỗ chúng em.",
+        "en": "Thank you to our teachers for their dedicated guidance over the years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4554",
+    "hanzi": "心声",
+    "pinyin": "xīnshēng",
+    "meaning": {
+      "vi": "tiếng lòng; tâm tư thầm kín",
+      "en": "innermost thoughts; heartfelt voice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首歌唱出了很多年轻人的共同心声。",
+      "pinyin": "Zhè shǒu gē chàngchū le hěn duō niánqīng rén de gòngtóng xīnshēng.",
+      "meaning": {
+        "vi": "Bài hát này đã cất lên tiếng lòng chung của rất nhiều người trẻ.",
+        "en": "This song gives voice to the shared feelings of many young people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4555",
+    "hanzi": "新生",
+    "pinyin": "xīnshēng",
+    "meaning": {
+      "vi": "mới sinh; tân sinh viên; sức sống mới",
+      "en": "newborn; fresh; new student; rebirth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "九月开学季，校园里迎来了许多大学新生。",
+      "pinyin": "Jiǔyuè kāixué jì, xiàoyuán lǐ yínglái le xǔduō dàxué xīnshēng.",
+      "meaning": {
+        "vi": "Mùa khai giảng tháng Chín, khuôn viên trường đón chào rất nhiều tân sinh viên đại học.",
+        "en": "In the September back-to-school season, the campus welcomed many university freshmen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4556",
+    "hanzi": "心事",
+    "pinyin": "xīnshì",
+    "meaning": {
+      "vi": "tâm sự; nỗi lòng; điều bận tâm trong lòng",
+      "en": "something weighing on one's mind; worry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看你眉头紧锁，是不是有什么心事？",
+      "pinyin": "Kàn nǐ méitóu jǐnsuǒ, shì bú shì yǒu shénme xīnshì?",
+      "meaning": {
+        "vi": "Nhìn bạn cau mày chặt thế, có phải đang có chuyện gì bận tâm trong lòng không?",
+        "en": "You're frowning—is there something weighing on your mind?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_4557",
+    "hanzi": "新式",
+    "pinyin": "xīnshì",
+    "meaning": {
+      "vi": "kiểu mới; loại mới; hiện đại",
+      "en": "new-style; modern-type"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校教室里换上了一批新式课桌椅。",
+      "pinyin": "Xuéxiào jiàoshì lǐ huànshàng le yì pī xīnshì kèzhuōyǐ.",
+      "meaning": {
+        "vi": "Trong lớp học của trường đã thay một loạt bàn ghế kiểu mới.",
+        "en": "The classrooms have been equipped with a batch of new-style desks and chairs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4558",
+    "hanzi": "新手",
+    "pinyin": "xīnshǒu",
+    "meaning": {
+      "vi": "người mới; tay mới; người mới bắt đầu",
+      "en": "beginner; novice; newcomer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开车的新手一定要注意控制车速。",
+      "pinyin": "Kāichē de xīnshǒu yídìng yào zhùyì kòngzhì chēsù.",
+      "meaning": {
+        "vi": "Người mới lái xe nhất định phải chú ý kiểm soát tốc độ.",
+        "en": "Novice drivers must be sure to watch their speed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4559",
+    "hanzi": "心思",
+    "pinyin": "xīnsi",
+    "meaning": {
+      "vi": "tâm trí; ý nghĩ; tâm ý",
+      "en": "mind; thought; idea; mood"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我今天心情不好，实在没心思工作。",
+      "pinyin": "Wǒ jīntiān xīnqíng bù hǎo, shízài méi xīnsi gōngzuò.",
+      "meaning": {
+        "vi": "Hôm nay tâm trạng tôi không tốt, thực sự chẳng còn tâm trí làm việc.",
+        "en": "I'm in a bad mood today and really have no heart for work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4560",
+    "hanzi": "心酸",
+    "pinyin": "xīnsuān",
+    "meaning": {
+      "vi": "chua xót; xót xa; đau lòng",
+      "en": "grieved; heartbroken; sad"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看到老人独自在雨中摆摊，她心里一阵心酸。",
+      "pinyin": "Kàndào lǎorén dúzì zài yǔzhōng bǎitān, tā xīnlǐ yí zhèn xīnsuān.",
+      "meaning": {
+        "vi": "Thấy cụ già một mình bày hàng giữa trời mưa, lòng cô ấy bỗng thấy chua xót.",
+        "en": "Seeing the elderly person setting up a stall alone in the rain, she felt a pang of grief."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4561",
+    "hanzi": "辛酸",
+    "pinyin": "xīnsuān",
+    "meaning": {
+      "vi": "cay đắng; vất vả gian truân",
+      "en": "bitter; painful; full of hardships"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷常给我们讲他年轻时的辛酸经历。",
+      "pinyin": "Yéye cháng gěi wǒmen jiǎng tā niánqīng shí de xīnsuān jīnglì.",
+      "meaning": {
+        "vi": "Ông nội thường kể cho chúng tôi nghe những trải nghiệm cay đắng thời trẻ của ông.",
+        "en": "Grandpa often tells us about the bitter experiences of his youth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4562",
+    "hanzi": "喜怒哀乐",
+    "pinyin": "xǐ-nù-āi-lè",
+    "meaning": {
+      "vi": "hỉ nộ ai lạc; mọi cung bậc cảm xúc",
+      "en": "joy, anger, sorrow, and happiness; human emotions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的喜怒哀乐全都写在脸上了。",
+      "pinyin": "Tā de xǐnù āilè quándōu xiě zài liǎnshàng le.",
+      "meaning": {
+        "vi": "Mọi vui buồn giận hờn của anh ấy đều hiện hết lên trên khuôn mặt.",
+        "en": "All his joys, anger, sorrows, and happiness are written right on his face."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4563",
+    "hanzi": "欣慰",
+    "pinyin": "xīnwèi",
+    "meaning": {
+      "vi": "vui mừng và yên lòng; mãn nguyện",
+      "en": "gratified; relieved and pleased"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看到女儿学业有成，父母感到非常欣慰。",
+      "pinyin": "Kàndào nǚ'ér xuéyè yǒuchéng, fùmǔ gǎndào fēicháng xīnwèi.",
+      "meaning": {
+        "vi": "Nhìn con gái học hành thành đạt, bố mẹ cảm thấy vô cùng vui mừng và yên lòng.",
+        "en": "Seeing their daughter succeed academically, her parents felt deeply gratified."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4564",
+    "hanzi": "欣喜",
+    "pinyin": "xīnxǐ",
+    "meaning": {
+      "vi": "vui mừng; hân hoan",
+      "en": "delighted; joyful; glad"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到比赛获胜的消息，全队上下欣喜若狂。",
+      "pinyin": "Tīngdào bǐsài huòshèng de xiāoxi, quánduì shàngxià xīnxǐ ruòkuáng.",
+      "meaning": {
+        "vi": "Nghe tin đội thắng trận, cả đội từ trên xuống dưới đều vui mừng khôn xiết.",
+        "en": "Upon hearing the news of their victory, the whole team was wild with joy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4565",
+    "hanzi": "心想事成",
+    "pinyin": "xīnxiǎng-shìchéng",
+    "meaning": {
+      "vi": "cầu gì được nấy; vạn sự như ý",
+      "en": "may all your wishes come true"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新年到了，祝你身体健康，心想事成！",
+      "pinyin": "Xīnnián dào le, zhù nǐ shēntǐ jiànkāng, xīnxiǎng shìchéng!",
+      "meaning": {
+        "vi": "Năm mới đến rồi, chúc bạn dồi dào sức khỏe, vạn sự như ý!",
+        "en": "The New Year is here—wishing you good health and may all your wishes come true!"
+      }
+    }
+  },
+  {
+    "id": "hsk7_4566",
+    "hanzi": "欣欣向荣",
+    "pinyin": "xīnxīn-xiàngróng",
+    "meaning": {
+      "vi": "phát triển phồn thịnh; tươi tốt đầy sức sống",
+      "en": "thriving; flourishing; booming"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天的田野呈现出一片欣欣向荣的景象。",
+      "pinyin": "Chūntiān de tiányě chéngxiàn chū yí piàn xīnxīn xiàngróng de jǐngxiàng.",
+      "meaning": {
+        "vi": "Cánh đồng mùa xuân hiện lên một khung cảnh tươi tốt tràn đầy sức sống.",
+        "en": "The spring fields present a scene of thriving vitality."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4567",
+    "hanzi": "心胸",
+    "pinyin": "xīnxiōng",
+    "meaning": {
+      "vi": "tấm lòng; lòng dạ; độ rộng lượng",
+      "en": "breadth of mind; mind; tolerance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做人要心胸开阔，别为小事斤斤计较。",
+      "pinyin": "Zuòrén yào xīnxiōng kāikuò, bié wèi xiǎoshì jīnjīn jìjiào.",
+      "meaning": {
+        "vi": "Làm người phải rộng lượng, đừng vì chuyện nhỏ mà so đo tính toán.",
+        "en": "Be broad-minded and don't fuss over trivial matters."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4568",
+    "hanzi": "心血",
+    "pinyin": "xīnxuè",
+    "meaning": {
+      "vi": "tâm huyết; công sức bỏ ra",
+      "en": "painstaking effort; heart and soul"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本书凝聚了他整整十年的心血。",
+      "pinyin": "Zhè běn shū níngjù le tā zhěngzhěng shí nián de xīnxuè.",
+      "meaning": {
+        "vi": "Cuốn sách này kết tinh trọn vẹn mười năm tâm huyết của ông ấy.",
+        "en": "This book represents ten full years of his painstaking effort."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4569",
+    "hanzi": "信仰",
+    "pinyin": "xìnyǎng",
+    "meaning": {
+      "vi": "tin theo; tín ngưỡng; niềm tin",
+      "en": "to believe in; faith; belief"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个人都有选择自己宗教信仰的自由。",
+      "pinyin": "Měi gè rén dōu yǒu xuǎnzé zìjǐ zōngjiào xìnyǎng de zìyóu.",
+      "meaning": {
+        "vi": "Mỗi người đều có quyền tự do lựa chọn tín ngưỡng tôn giáo của mình.",
+        "en": "Everyone has the freedom to choose their own religious beliefs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4570",
+    "hanzi": "心眼儿",
+    "pinyin": "xīnyǎnr",
+    "meaning": {
+      "vi": "tấm lòng; bụng dạ; sự đề phòng",
+      "en": "mind; heart; intention; vigilance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王阿姨心眼儿特别好，从不占人便宜。",
+      "pinyin": "Wáng āyí xīnyǎnr tèbié hǎo, cóng bú zhàn rén piányi.",
+      "meaning": {
+        "vi": "Cô Vương tốt bụng lắm, chẳng bao giờ lợi dụng ai.",
+        "en": "Aunt Wang is very kindhearted and never takes advantage of anyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4571",
+    "hanzi": "心意",
+    "pinyin": "xīnyì",
+    "meaning": {
+      "vi": "tấm lòng; thành ý; ý định",
+      "en": "kind intention; goodwill; regard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这只是我的一点小心意，请您务必收下。",
+      "pinyin": "Zhè zhǐshì wǒ de yìdiǎn xiǎo xīnyì, qǐng nín wùbì shōuxià.",
+      "meaning": {
+        "vi": "Đây chỉ là chút tấm lòng nhỏ của tôi, xin ông bà nhất định nhận cho.",
+        "en": "This is just a small token of my regard—please be sure to accept it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4572",
+    "hanzi": "信誉",
+    "pinyin": "xìnyù",
+    "meaning": {
+      "vi": "uy tín; danh tiếng đáng tin cậy",
+      "en": "reputation; credibility; trustworthiness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "诚信经营才能赢得客户的信任和好信誉。",
+      "pinyin": "Chéngxìn jīngyíng cái néng yíngdé kèhù de xìnrèn hé hǎo xìnyù.",
+      "meaning": {
+        "vi": "Kinh doanh trung thực mới có thể giành được sự tin tưởng của khách hàng và uy tín tốt.",
+        "en": "Only honest business practices can win customers' trust and a good reputation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4573",
+    "hanzi": "凶",
+    "pinyin": "xiōng",
+    "meaning": {
+      "vi": "hung; dữ; xấu; nguy hiểm",
+      "en": "fierce; ferocious; ominous; terrible"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "邻居家那条大狗看起来有点儿凶。",
+      "pinyin": "Línjū jiā nà tiáo dà gǒu kàn qǐlái yǒudiǎnr xiōng.",
+      "meaning": {
+        "vi": "Con chó lớn nhà hàng xóm trông có vẻ hơi hung dữ.",
+        "en": "The neighbor's big dog looks a bit fierce."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4574",
+    "hanzi": "凶残",
+    "pinyin": "xiōngcán",
+    "meaning": {
+      "vi": "hung ác; tàn bạo; độc ác",
+      "en": "savage; brutal; cruel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电影里描绘了反派角色十分凶残的手段。",
+      "pinyin": "Diànyǐng lǐ miáohuì le fǎnpài juésè shífēn xiōngcán de shǒuduàn.",
+      "meaning": {
+        "vi": "Bộ phim khắc họa thủ đoạn vô cùng tàn bạo của nhân vật phản diện.",
+        "en": "The movie depicts the brutal methods of the villain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4575",
+    "hanzi": "凶恶",
+    "pinyin": "xiōng'è",
+    "meaning": {
+      "vi": "hung dữ; độc ác; dữ tợn",
+      "en": "fierce; ferocious; vicious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他虽然外表看起来有点儿凶恶，其实人挺好。",
+      "pinyin": "Tā suīrán wàibiǎo kàn qǐlái yǒudiǎnr xiōng'è, qíshí rén tǐng hǎo.",
+      "meaning": {
+        "vi": "Tuy bề ngoài trông anh ấy hơi dữ tợn nhưng thực ra người rất tốt.",
+        "en": "Although he looks a little fierce on the outside, he's actually quite nice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4576",
+    "hanzi": "凶狠",
+    "pinyin": "xiōnghěn",
+    "meaning": {
+      "vi": "hung hãn; tàn nhẫn; dữ dằn",
+      "en": "fierce and cruel; ruthless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那只野狼用凶狠的眼神盯着远处的羊群。",
+      "pinyin": "Nà zhī yěláng yòng xiōnghěn de yǎnshén dīngzhe yuǎnchù de yángqún.",
+      "meaning": {
+        "vi": "Con sói hoang đó dùng ánh mắt hung hãn nhìn chằm chằm đàn cừu ở đằng xa.",
+        "en": "The wild wolf stared fiercely at the flock of sheep in the distance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4577",
+    "hanzi": "雄厚",
+    "pinyin": "xiónghòu",
+    "meaning": {
+      "vi": "hùng hậu; dồi dào; vững mạnh",
+      "en": "abundant; solid; substantial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家企业资金雄厚，技术实力也非常强。",
+      "pinyin": "Zhè jiā qǐyè zījīn xiónghòu, jìshù shílì yě fēicháng qiáng.",
+      "meaning": {
+        "vi": "Doanh nghiệp này có nguồn vốn dồi dào, thực lực kỹ thuật cũng rất mạnh.",
+        "en": "This company has abundant capital and very strong technical capabilities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4578",
+    "hanzi": "胸怀",
+    "pinyin": "xiōnghuái",
+    "meaning": {
+      "vi": "ôm ấp; tấm lòng; hoài bão",
+      "en": "mind; heart; breadth of vision; to cherish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人应当胸怀大志，脚踏实地去奋斗。",
+      "pinyin": "Niánqīng rén yīngdāng xiōnghuái dàzhì, jiǎotà shídì qù fèndòu.",
+      "meaning": {
+        "vi": "Người trẻ nên ôm ấp hoài bão lớn, phấn đấu một cách vững chắc thiết thực.",
+        "en": "Young people should cherish great ambitions and strive with their feet on the ground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4579",
+    "hanzi": "凶猛",
+    "pinyin": "xiōngměng",
+    "meaning": {
+      "vi": "hung dữ; dữ tợn; mãnh liệt",
+      "en": "fierce; ferocious; violent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风过境时，海浪拍打着海岸，十分凶猛。",
+      "pinyin": "Táifēng guòjìng shí, hǎilàng pāidǎzhe hǎi'àn, shífēn xiōngměng.",
+      "meaning": {
+        "vi": "Khi bão đi qua, sóng biển đập vào bờ vô cùng dữ dội.",
+        "en": "When the typhoon passed through, the waves crashed violently against the coast."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4580",
+    "hanzi": "凶手",
+    "pinyin": "xiōngshǒu",
+    "meaning": {
+      "vi": "hung thủ; kẻ sát nhân",
+      "en": "murderer; killer; culprit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过半个月的调查，警方终于抓住了凶手。",
+      "pinyin": "Jīngguò bàn gè yuè de diàochá, jǐngfāng zhōngyú zhuāzhù le xiōngshǒu.",
+      "meaning": {
+        "vi": "Sau nửa tháng điều tra, cảnh sát cuối cùng đã bắt được hung thủ.",
+        "en": "After half a month of investigation, the police finally caught the culprit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4581",
+    "hanzi": "胸膛",
+    "pinyin": "xiōngtáng",
+    "meaning": {
+      "vi": "lồng ngực; ngực",
+      "en": "chest; bosom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到国歌响起，他自豪地挺起了胸膛。",
+      "pinyin": "Tīngdào guógē xiǎngqǐ, tā zìháo de tǐngqǐ le xiōngtáng.",
+      "meaning": {
+        "vi": "Nghe quốc ca vang lên, anh ấy tự hào ưỡn ngực lên.",
+        "en": "Hearing the national anthem play, he proudly puffed out his chest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4582",
+    "hanzi": "雄伟",
+    "pinyin": "xióngwěi",
+    "meaning": {
+      "vi": "hùng vĩ; tráng lệ",
+      "en": "magnificent; grand; imposing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "站在长城上，看着雄伟的山河，令人感叹。",
+      "pinyin": "Zhàn zài Chángchéng shàng, kànzhe xióngwěi de shānhé, lìng rén gǎntàn.",
+      "meaning": {
+        "vi": "Đứng trên Vạn Lý Trường Thành ngắm non sông hùng vĩ khiến người ta cảm thán.",
+        "en": "Standing on the Great Wall and looking at the magnificent landscape fills one with awe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4583",
+    "hanzi": "雄性",
+    "pinyin": "xióngxìng",
+    "meaning": {
+      "vi": "giới đực; giống đực",
+      "en": "male (of animals or plants)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雄性孔雀的尾巴上有非常漂亮的彩色羽毛。",
+      "pinyin": "Xióngxìng kǒngquè de wěiba shàng yǒu fēicháng piàoliang de cǎisè yǔmáo.",
+      "meaning": {
+        "vi": "Trên đuôi công đực có bộ lông vũ nhiều màu sắc rất đẹp.",
+        "en": "Male peacocks have very beautiful colorful feathers on their tails."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4584",
+    "hanzi": "汹涌",
+    "pinyin": "xiōngyǒng",
+    "meaning": {
+      "vi": "cuồn cuộn; dâng trào dữ dội",
+      "en": "surging; turbulent; rolling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下班高峰期，地铁站里的人潮十分汹涌。",
+      "pinyin": "Xiàbān gāofēngqī, dìtiězhàn lǐ de réncháo shífēn xiōngyǒng.",
+      "meaning": {
+        "vi": "Vào giờ cao điểm tan làm, dòng người trong ga tàu điện ngầm đông nghịt cuồn cuộn.",
+        "en": "During the evening rush hour, the crowds in the subway station are surging."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4585",
+    "hanzi": "胸有成竹",
+    "pinyin": "xiōngyǒuchéngzhú",
+    "meaning": {
+      "vi": "nắm chắc trong lòng; có sẵn kế hoạch rõ ràng",
+      "en": "to have a well-thought-out plan; to be fully confident"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为提前准备充分，他面对面试胸有成竹。",
+      "pinyin": "Yīnwèi tíqián zhǔnbèi chōngfèn, tā miànduì miànshì xiōngyǒu chéngzhú.",
+      "meaning": {
+        "vi": "Vì đã chuẩn bị kỹ lưỡng từ trước nên anh ấy rất tự tin khi đi phỏng vấn.",
+        "en": "Because he prepared thoroughly in advance, he faced the interview with full confidence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4586",
+    "hanzi": "稀奇",
+    "pinyin": "xīqí",
+    "meaning": {
+      "vi": "lạ lẫm; hiếm có; kỳ lạ",
+      "en": "rare; unusual; curious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在这座小城里，下这么大的雪可真稀奇。",
+      "pinyin": "Zài zhè zuò xiǎochéng lǐ, xià zhème dà de xuě kě zhēn xīqí.",
+      "meaning": {
+        "vi": "Ở thành phố nhỏ này mà tuyết rơi lớn thế này thì thật hiếm thấy.",
+        "en": "Heavy snow like this is truly rare in this small town."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4587",
+    "hanzi": "喜庆",
+    "pinyin": "xǐqìng",
+    "meaning": {
+      "vi": "vui mừng; mang không khí lễ hội, hỷ sự",
+      "en": "festive; joyful; jubilant; happy occasion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年时家家户户挂红灯笼，显得特别喜庆。",
+      "pinyin": "Guònián shí jiājiā hùhù guà hóng dēnglong, xiǎnde tèbié xǐqìng.",
+      "meaning": {
+        "vi": "Dịp Tết nhà nào cũng treo đèn lồng đỏ, trông đặc biệt vui tươi rộn ràng.",
+        "en": "During the New Year, every household hangs red lanterns, creating a very festive atmosphere."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4588",
+    "hanzi": "昔日",
+    "pinyin": "xīrì",
+    "meaning": {
+      "vi": "ngày xưa; thuở trước",
+      "en": "former days; in the past; bygone days"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过改造，这条老街重新恢复了昔日的繁华。",
+      "pinyin": "Jīngguò gǎizào, zhè tiáo lǎojiē chóngxīn huīfù le xīrì de fánhuá.",
+      "meaning": {
+        "vi": "Sau khi cải tạo, con phố cũ này đã khôi phục lại vẻ phồn hoa ngày xưa.",
+        "en": "After renovation, this old street regained its former prosperity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4589",
+    "hanzi": "稀少",
+    "pinyin": "xīshǎo",
+    "meaning": {
+      "vi": "ít ỏi; thưa thớt; hiếm",
+      "en": "scarce; sparse; few"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "沙漠地区降雨极少，所以动植物非常稀少。",
+      "pinyin": "Shāmò dìqū jiàngyǔ jí shǎo, suǒyǐ dòngzhíwù fēicháng xīshǎo.",
+      "meaning": {
+        "vi": "Vùng sa mạc lượng mưa cực ít nên động thực vật rất thưa thớt.",
+        "en": "Desert areas receive very little rainfall, so animals and plants are very scarce."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4590",
+    "hanzi": "牺牲",
+    "pinyin": "xīshēng",
+    "meaning": {
+      "vi": "hy sinh; đánh đổi; qua đời vì nhiệm vụ",
+      "en": "to sacrifice; to lay down one's life"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他为了照顾生病的母亲，牺牲了自己的休息时间。",
+      "pinyin": "Tā wèile zhàogù shēngbìng de mǔqīn, xīshēng le zìjǐ de xiūxi shíjiān.",
+      "meaning": {
+        "vi": "Anh ấy vì chăm sóc người mẹ ốm đã hy sinh thời gian nghỉ ngơi của mình.",
+        "en": "To care for his sick mother, he sacrificed his own rest time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4591",
+    "hanzi": "喜糖",
+    "pinyin": "xǐtáng",
+    "meaning": {
+      "vi": "kẹo cưới; kẹo hỷ",
+      "en": "wedding candy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "同事今天刚结婚，给大家每人发了一盒喜糖。",
+      "pinyin": "Tóngshì jīntiān gāng jiéhūn, gěi dàjiā měi rén fā le yì hé xǐtáng.",
+      "meaning": {
+        "vi": "Đồng nghiệp hôm nay vừa kết hôn, phát cho mỗi người một hộp kẹo cưới.",
+        "en": "Our colleague just got married today and gave everyone a box of wedding candy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4592",
+    "hanzi": "绣",
+    "pinyin": "xiù",
+    "meaning": {
+      "vi": "thêu; thêu hoa văn",
+      "en": "to embroider"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈在我的手帕角上绣了一朵可爱的小花。",
+      "pinyin": "Māma zài wǒ de shǒupà jiǎo shàng xiù le yì duǒ kě'ài de xiǎohuā.",
+      "meaning": {
+        "vi": "Mẹ thêu một bông hoa nhỏ đáng yêu ở góc chiếc khăn tay của tôi.",
+        "en": "Mom embroidered a cute little flower on the corner of my handkerchief."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4593",
+    "hanzi": "锈",
+    "pinyin": "xiù",
+    "meaning": {
+      "vi": "rỉ sét; bị gỉ",
+      "en": "rust; to rust"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "自行车放在雨里太久，链条上长了一层锈。",
+      "pinyin": "Zìxíngchē fàng zài yǔ lǐ tài jiǔ, liàntiáo shàng zhǎng le yì céng xiù.",
+      "meaning": {
+        "vi": "Xe đạp để ngoài mưa quá lâu, dây xích bị đóng một lớp rỉ sét.",
+        "en": "The bicycle was left in the rain too long and grew a layer of rust on the chain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4594",
+    "hanzi": "嗅",
+    "pinyin": "xiù",
+    "meaning": {
+      "vi": "ngửi; đánh hơi",
+      "en": "to smell; to sniff"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小狗凑到盒子旁边，仔细地嗅了嗅里面的气味。",
+      "pinyin": "Xiǎogǒu còu dào hézi pángbiān, zǐxì de xiù le xiù lǐmiàn de qìwèi.",
+      "meaning": {
+        "vi": "Chú chó con ghé sát bên chiếc hộp, cẩn thận ngửi ngửi mùi bên trong.",
+        "en": "The puppy moved close to the box and carefully sniffed the scent inside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4595",
+    "hanzi": "修补",
+    "pinyin": "xiūbǔ",
+    "meaning": {
+      "vi": "vá; tu sửa; sửa chữa lại",
+      "en": "to mend; to repair; to patch up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "师傅帮我把破了洞的牛仔裤修补好了。",
+      "pinyin": "Shīfu bāng wǒ bǎ pò le dòng de niúzǎikù xiūbǔ hǎo le.",
+      "meaning": {
+        "vi": "Bác thợ đã giúp tôi vá lại chiếc quần bò bị rách lỗ.",
+        "en": "The tailor mended the hole in my jeans for me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4596",
+    "hanzi": "修长",
+    "pinyin": "xiūcháng",
+    "meaning": {
+      "vi": "thon dài; thanh mảnh",
+      "en": "slender; tall and slim"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她弹钢琴时，修长的手指在琴键上飞快移动。",
+      "pinyin": "Tā tán gāngqín shí, xiūcháng de shǒuzhǐ zài qínjiàn shàng fēikuài yídòng.",
+      "meaning": {
+        "vi": "Khi cô ấy đánh đàn piano, những ngón tay thon dài lướt nhanh trên phím đàn.",
+        "en": "As she played the piano, her slender fingers moved swiftly across the keys."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4597",
+    "hanzi": "羞耻",
+    "pinyin": "xiūchǐ",
+    "meaning": {
+      "vi": "xấu hổ; nhục nhã; hổ thẹn",
+      "en": "ashamed; shameful; sense of shame"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "抄袭别人的作品是一件令人羞耻的事。",
+      "pinyin": "Chāoxí biérén de zuòpǐn shì yí jiàn lìng rén xiūchǐ de shì.",
+      "meaning": {
+        "vi": "Sao chép tác phẩm của người khác là một việc đáng xấu hổ.",
+        "en": "Plagiarizing someone else's work is a shameful thing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4598",
+    "hanzi": "嗅觉",
+    "pinyin": "xiùjué",
+    "meaning": {
+      "vi": "khứu giác; khả năng ngửi",
+      "en": "sense of smell"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警犬的嗅觉极其灵敏，能很快找到目标。",
+      "pinyin": "Jǐngquǎn de xiùjué jíqí língmǐn, néng hěn kuài zhǎodào mùbiāo.",
+      "meaning": {
+        "vi": "Khứu giác của chó nghiệp vụ cực kỳ nhạy bén, có thể nhanh chóng tìm thấy mục tiêu.",
+        "en": "Police dogs have an extremely keen sense of smell and can quickly locate their targets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4599",
+    "hanzi": "休克",
+    "pinyin": "xiūkè",
+    "meaning": {
+      "vi": "sốc (y khoa); bị choáng sốc",
+      "en": "shock (medical); to go into shock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "伤者失血过多，差点儿发生休克，幸好及时送医。",
+      "pinyin": "Shāngzhě shīxuè guòduō, chàdiǎnr fāshēng xiūkè, xìnghǎo jíshí sòngyī.",
+      "meaning": {
+        "vi": "Người bị thương mất quá nhiều máu, suýt nữa bị sốc, may mà kịp thời đưa đi bệnh viện.",
+        "en": "The injured person lost too much blood and nearly went into shock, but was thankfully rushed to the hospital in time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4600",
+    "hanzi": "羞愧",
+    "pinyin": "xiūkuì",
+    "meaning": {
+      "vi": "hổ thẹn; xấu hổ; áy náy",
+      "en": "ashamed; conscience-stricken"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "想起自己刚才冲动的表现，他感到非常羞愧。",
+      "pinyin": "Xiǎngqǐ zìjǐ gāngcái chōngdòng de biǎoxiàn, tā gǎndào fēicháng xiūkuì.",
+      "meaning": {
+        "vi": "Nghĩ lại biểu hiện bốc đồng vừa rồi của mình, anh ấy cảm thấy vô cùng hổ thẹn.",
+        "en": "Thinking back on his impulsive behavior just now, he felt deeply ashamed."
+      }
+    }
+  }
+]

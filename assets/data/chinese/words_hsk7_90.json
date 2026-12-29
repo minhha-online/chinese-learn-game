@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4451",
+    "hanzi": "小人",
+    "pinyin": "xiǎorén",
+    "meaning": {
+      "vi": "kẻ tiểu nhân; người xấu tính",
+      "en": "mean person; villain; person of low character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "远离那种背后说人坏话的小人。",
+      "pinyin": "Yuǎnlí nà zhǒng bèihòu shuō rén huàihuà de xiǎorén.",
+      "meaning": {
+        "vi": "Hãy tránh xa loại kẻ tiểu nhân chuyên nói xấu sau lưng người khác.",
+        "en": "Stay away from the kind of mean person who talks behind others' backs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4452",
+    "hanzi": "潇洒",
+    "pinyin": "xiāosǎ",
+    "meaning": {
+      "vi": "phóng khoáng; tiêu sái; phong độ",
+      "en": "free and easy; dashing; effortless and stylish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他穿着风衣走过来，举止十分潇洒。",
+      "pinyin": "Tā chuānzhe fēngyī zǒu guòlái, jǔzhǐ shífēn xiāosǎ.",
+      "meaning": {
+        "vi": "Anh ấy mặc áo măng tô đi tới, cử chỉ vô cùng phóng khoáng.",
+        "en": "He walked over in a trench coat with a very dashing manner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4453",
+    "hanzi": "孝顺",
+    "pinyin": "xiàoshùn",
+    "meaning": {
+      "vi": "hiếu thảo; có hiếu với cha mẹ",
+      "en": "filial; dutiful to one's parents"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小王很孝顺，每周都回家陪父母吃饭。",
+      "pinyin": "Xiǎo Wáng hěn xiàoshùn, měi zhōu dōu huíjiā péi fùmǔ chīfàn.",
+      "meaning": {
+        "vi": "Tiểu Vương rất hiếu thảo, tuần nào cũng về nhà ăn cơm cùng bố mẹ.",
+        "en": "Xiao Wang is very filial and goes home every week to eat with his parents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4454",
+    "hanzi": "萧条",
+    "pinyin": "xiāotiáo",
+    "meaning": {
+      "vi": "tiêu điều; ảm đạm; suy thoái",
+      "en": "depressed; bleak; desolate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天一到，街上的夜市变得有些萧条。",
+      "pinyin": "Dōngtiān yí dào, jiēshàng de yèshì biànde yǒuxiē xiāotiáo.",
+      "meaning": {
+        "vi": "Mùa đông vừa đến, khu chợ đêm trên phố trở nên hơi ảm đạm.",
+        "en": "As soon as winter arrives, the street night market becomes somewhat bleak."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4455",
+    "hanzi": "小提琴",
+    "pinyin": "xiǎotíqín",
+    "meaning": {
+      "vi": "đàn vĩ cầm; đàn violin",
+      "en": "violin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她从六岁起就开始学习拉小提琴。",
+      "pinyin": "Tā cóng liù suì qǐ jiù kāishǐ xuéxí lā xiǎotíqín.",
+      "meaning": {
+        "vi": "Cô ấy bắt đầu học kéo đàn violin từ năm sáu tuổi.",
+        "en": "She started learning to play the violin at the age of six."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4456",
+    "hanzi": "肖像",
+    "pinyin": "xiàoxiàng",
+    "meaning": {
+      "vi": "chân dung; ảnh hoặc tranh chân dung",
+      "en": "portrait"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "未经本人同意，不能随便使用他人的肖像。",
+      "pinyin": "Wèi jīng běnrén tóngyì, bùnéng suíbiàn shǐyòng tārén de xiàoxiàng.",
+      "meaning": {
+        "vi": "Khi chưa có sự đồng ý của chính chủ, không được tùy tiện sử dụng chân dung người khác.",
+        "en": "Without the person's consent, you cannot freely use someone else's portrait."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4457",
+    "hanzi": "小心翼翼",
+    "pinyin": "xiǎoxīn-yìyì",
+    "meaning": {
+      "vi": "cẩn thận từng li từng tí; hết sức thận trọng",
+      "en": "with great care; gingerly; cautiously"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他小心翼翼地把花瓶放在桌子上。",
+      "pinyin": "Tā xiǎoxīn yìyì de bǎ huāpíng fàng zài zhuōzi shàng.",
+      "meaning": {
+        "vi": "Anh ấy cẩn thận từng li từng tí đặt bình hoa lên bàn.",
+        "en": "He placed the vase on the table very carefully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4458",
+    "hanzi": "效益",
+    "pinyin": "xiàoyì",
+    "meaning": {
+      "vi": "hiệu quả; lợi ích (kinh tế, xã hội)",
+      "en": "benefit; economic return; effectiveness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司改进技术后，生产效益明显提高了。",
+      "pinyin": "Gōngsī gǎijìn jìshù hòu, shēngchǎn xiàoyì míngxiǎn tígāo le.",
+      "meaning": {
+        "vi": "Sau khi công ty cải tiến kỹ thuật, hiệu quả sản xuất tăng lên rõ rệt.",
+        "en": "After the company improved its technology, production efficiency rose noticeably."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4459",
+    "hanzi": "嚣张",
+    "pinyin": "xiāozhāng",
+    "meaning": {
+      "vi": "ngang ngược; ngạo mạn; lộng hành",
+      "en": "arrogant; rampant; brazen"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他态度太嚣张了，大家都不喜欢跟他合作。",
+      "pinyin": "Tā tàidù tài xiāozhāng le, dàjiā dōu bù xǐhuan gēn tā hézuò.",
+      "meaning": {
+        "vi": "Thái độ anh ta quá ngang ngược, mọi người đều không thích hợp tác với anh ta.",
+        "en": "His attitude is too arrogant; nobody likes working with him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4460",
+    "hanzi": "辖区",
+    "pinyin": "xiáqū",
+    "meaning": {
+      "vi": "khu vực quản hạt; địa bàn phụ trách",
+      "en": "jurisdiction; area under one's administration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这起事故发生在东城派出所的辖区内。",
+      "pinyin": "Zhè qǐ shìgù fāshēng zài Dōngchéng pàichūsuǒ de xiáqū nèi.",
+      "meaning": {
+        "vi": "Vụ tai nạn này xảy ra trong khu vực quản hạt của đồn cảnh sát Đông Thành.",
+        "en": "This accident occurred within the jurisdiction of the Dongcheng police station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4461",
+    "hanzi": "吓人",
+    "pinyin": "xiàrén",
+    "meaning": {
+      "vi": "đáng sợ; dọa người",
+      "en": "scary; frightening; terrifying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "黑夜里风吹窗户的声音听起来很吓人。",
+      "pinyin": "Hēiyè lǐ fēng chuī chuānghu de shēngyīn tīng qǐlái hěn xiàrén.",
+      "meaning": {
+        "vi": "Trong đêm tối, tiếng gió thổi vào cửa sổ nghe rất đáng sợ.",
+        "en": "The sound of wind blowing against the window at night sounds very scary."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4462",
+    "hanzi": "下手",
+    "pinyin": "xiàshǒu",
+    "meaning": {
+      "vi": "ra tay; bắt tay vào làm",
+      "en": "to put one's hand to; to start doing; to strike"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个问题太复杂，我都不知道该从哪儿下手。",
+      "pinyin": "Zhège wèntí tài fùzá, wǒ dōu bù zhīdào gāi cóng nǎr xiàshǒu.",
+      "meaning": {
+        "vi": "Vấn đề này phức tạp quá, tôi chẳng biết nên bắt đầu làm từ đâu.",
+        "en": "This problem is so complex that I don't even know where to start."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4463",
+    "hanzi": "下属",
+    "pinyin": "xiàshǔ",
+    "meaning": {
+      "vi": "cấp dưới; đơn vị trực thuộc",
+      "en": "subordinate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一位好领导懂得尊重和信任自己的下属。",
+      "pinyin": "Yí wèi hǎo lǐngdǎo dǒngde zūnzhòng hé xìnrèn zìjǐ de xiàshǔ.",
+      "meaning": {
+        "vi": "Một người lãnh đạo giỏi biết tôn trọng và tin tưởng cấp dưới của mình.",
+        "en": "A good leader knows how to respect and trust their subordinates."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4464",
+    "hanzi": "下台",
+    "pinyin": "xiàtái",
+    "meaning": {
+      "vi": "rời chức; từ chức; xuống sân khấu",
+      "en": "to step down from office; to leave the stage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为管理失误，那位主管被迫下台了。",
+      "pinyin": "Yīnwèi guǎnlǐ shīwù, nà wèi zhǔguǎn bèipò xiàtái le.",
+      "meaning": {
+        "vi": "Vì sai sót trong quản lý, vị trưởng bộ phận đó buộc phải rời chức.",
+        "en": "Due to management mistakes, that supervisor was forced to step down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4465",
+    "hanzi": "下调",
+    "pinyin": "xiàtiáo",
+    "meaning": {
+      "vi": "điều chỉnh giảm; hạ xuống",
+      "en": "to adjust downward; to lower; to cut"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "银行决定下调明年的贷款利率。",
+      "pinyin": "Yínháng juédìng xiàtiáo míngnián de dàikuǎn lìlǜ.",
+      "meaning": {
+        "vi": "Ngân hàng quyết định điều chỉnh giảm lãi suất cho vay năm sau.",
+        "en": "The bank decided to lower next year's lending interest rate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4466",
+    "hanzi": "狭小",
+    "pinyin": "xiáxiǎo",
+    "meaning": {
+      "vi": "chật hẹp; nhỏ hẹp",
+      "en": "narrow and small; cramped"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他以前住在一间十分狭小的出租屋里。",
+      "pinyin": "Tā yǐqián zhù zài yì jiān shífēn xiáxiǎo de chūzūwū lǐ.",
+      "meaning": {
+        "vi": "Trước đây anh ấy sống trong một căn phòng trọ vô cùng chật hẹp.",
+        "en": "He used to live in a very cramped rental room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4467",
+    "hanzi": "下行",
+    "pinyin": "xiàxíng",
+    "meaning": {
+      "vi": "đi xuống; suy giảm; chiều đi xuống",
+      "en": "to go downward; to decline; descending"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对经济下行压力，企业必须控制成本。",
+      "pinyin": "Miànduì jīngjì xiàxíng yālì, qǐyè bìxū kòngzhì chéngběn.",
+      "meaning": {
+        "vi": "Đối mặt với áp lực kinh tế suy giảm, doanh nghiệp bắt buộc phải kiểm soát chi phí.",
+        "en": "Facing downward economic pressure, companies must control their costs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4468",
+    "hanzi": "狭义",
+    "pinyin": "xiáyì",
+    "meaning": {
+      "vi": "nghĩa hẹp",
+      "en": "narrow sense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "从狭义上讲，教育主要指学校里的学习。",
+      "pinyin": "Cóng xiáyì shàng jiǎng, jiàoyù zhǔyào zhǐ xuéxiào lǐ de xuéxí.",
+      "meaning": {
+        "vi": "Nói theo nghĩa hẹp, giáo dục chủ yếu chỉ việc học tập trong trường học.",
+        "en": "In a narrow sense, education mainly refers to learning in school."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4469",
+    "hanzi": "下意识",
+    "pinyin": "xiàyìshí",
+    "meaning": {
+      "vi": "vô thức; theo phản xạ tự nhiên",
+      "en": "subconscious; subconsciously; instinctively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到身后有动静，他下意识地回过头。",
+      "pinyin": "Tīngdào shēnhòu yǒu dòngjing, tā xiàyìshí de huí guò tóu.",
+      "meaning": {
+        "vi": "Nghe phía sau có tiếng động, anh ấy theo phản xạ quay đầu lại.",
+        "en": "Hearing a noise behind him, he instinctively turned his head."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4470",
+    "hanzi": "下游",
+    "pinyin": "xiàyóu",
+    "meaning": {
+      "vi": "hạ lưu; tuyến dưới (chuỗi cung ứng)",
+      "en": "downstream; lower reaches"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条河的下游分布着许多农田和村庄。",
+      "pinyin": "Zhè tiáo hé de xiàyóu fēnbùzhe xǔduō nóngtián hé cūnzhuāng.",
+      "meaning": {
+        "vi": "Hạ lưu con sông này có rất nhiều ruộng đồng và làng mạc.",
+        "en": "Many farmlands and villages lie along the lower reaches of this river."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4471",
+    "hanzi": "狭窄",
+    "pinyin": "xiázhǎi",
+    "meaning": {
+      "vi": "chật hẹp; hạn hẹp",
+      "en": "narrow; cramped; limited"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条山路非常狭窄，只能通过一辆车。",
+      "pinyin": "Zhè tiáo shānlù fēicháng xiázhǎi, zhǐ néng tōngguò yí liàng chē.",
+      "meaning": {
+        "vi": "Con đường núi này rất hẹp, chỉ có thể cho một chiếc xe đi qua.",
+        "en": "This mountain road is very narrow; only one car can pass through."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4472",
+    "hanzi": "下坠",
+    "pinyin": "xiàzhuì",
+    "meaning": {
+      "vi": "rơi xuống; sụt xuống; sa xuống",
+      "en": "to fall; to drop; to plummet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电梯突然加速下坠，吓得大家大叫起来。",
+      "pinyin": "Diàntī tūrán jiāsù xiàzhuì, xià de dàjiā dàjiào qǐlái.",
+      "meaning": {
+        "vi": "Thang máy đột ngột lao xuống nhanh, khiến mọi người hoảng sợ hét lên.",
+        "en": "The elevator suddenly dropped faster, scaring everyone into screaming."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4473",
+    "hanzi": "喜出望外",
+    "pinyin": "xǐchūwàngwài",
+    "meaning": {
+      "vi": "mừng ngoài mong đợi; vui mừng khôn xiết",
+      "en": "to be overjoyed; pleasantly surprised"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "收到大学录取通知书，他喜出望外。",
+      "pinyin": "Shōudào dàxué lùqǔ tōngzhīshū, tā xǐchūwàngwài.",
+      "meaning": {
+        "vi": "Nhận được giấy báo trúng tuyển đại học, anh ấy vui mừng ngoài mong đợi.",
+        "en": "Upon receiving his university admission letter, he was overjoyed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4474",
+    "hanzi": "洗涤",
+    "pinyin": "xǐdí",
+    "meaning": {
+      "vi": "giặt rửa; gột rửa",
+      "en": "to wash; to cleanse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "优美的音乐仿佛能洗涤人的心灵。",
+      "pinyin": "Yōuměi de yīnyuè fǎngfú néng xǐdí rén de xīnlíng.",
+      "meaning": {
+        "vi": "Âm nhạc du dương dường như có thể gột rửa tâm hồn con người.",
+        "en": "Beautiful music seems to cleanse the human soul."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4475",
+    "hanzi": "吸毒",
+    "pinyin": "xīdú",
+    "meaning": {
+      "vi": "hút ma túy; sử dụng ma túy",
+      "en": "to take drugs; to use narcotics"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "吸毒不仅伤害身体，还会毁掉整个家庭。",
+      "pinyin": "Xīdú bùjǐn shānghài shēntǐ, hái huì huǐdiào zhěnggè jiātíng.",
+      "meaning": {
+        "vi": "Sử dụng ma túy không chỉ hủy hoại sức khỏe mà còn phá tan cả gia đình.",
+        "en": "Using drugs not only harms the body, it also ruins the entire family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4476",
+    "hanzi": "邪",
+    "pinyin": "xié",
+    "meaning": {
+      "vi": "tà; không chính đáng; kỳ lạ",
+      "en": "evil; wicked; eerie; abnormal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他犯了错之后，终于决定改邪归正。",
+      "pinyin": "Tā fànle cuò zhīhòu, zhōngyú juédìng gǎi xié guī zhèng.",
+      "meaning": {
+        "vi": "Sau khi phạm lỗi, anh ấy cuối cùng đã quyết định cải tà quy chính.",
+        "en": "After making mistakes, he finally decided to turn over a new leaf."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4477",
+    "hanzi": "泄",
+    "pinyin": "xiè",
+    "meaning": {
+      "vi": "xì; thoát ra; tiết lộ; xả",
+      "en": "to leak; to let out; to vent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸发现自行车后胎泄了，赶紧去打气。",
+      "pinyin": "Bàba fāxiàn zìxíngchē hòutāi xiè le, gǎnjǐn qù dǎqì.",
+      "meaning": {
+        "vi": "Bố phát hiện lốp sau xe đạp bị xì hơi, vội vàng đi bơm.",
+        "en": "Dad noticed the rear bicycle tire had gone flat and hurried to pump it up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4478",
+    "hanzi": "泻",
+    "pinyin": "xiè",
+    "meaning": {
+      "vi": "tiêu chảy; đổ xuống (dòng nước)",
+      "en": "to have diarrhea; to rush down (of water)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他昨晚吃坏了肚子，半夜开始上吐下泻。",
+      "pinyin": "Tā zuówǎn chīhuài le dùzi, bànyè kāishǐ shàng tù xià xiè.",
+      "meaning": {
+        "vi": "Tối qua anh ấy ăn trúng đồ hỏng bụng, nửa đêm bắt đầu nôn mửa và tiêu chảy.",
+        "en": "He got an upset stomach last night and started vomiting and having diarrhea at midnight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4479",
+    "hanzi": "卸",
+    "pinyin": "xiè",
+    "meaning": {
+      "vi": "dỡ; tháo xuống; trút bỏ",
+      "en": "to unload; to remove; to dismantle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人们正在码头上把货物从船上卸下来。",
+      "pinyin": "Gōngrénmen zhèngzài mǎtóu shàng bǎ huòwù cóng chuánshàng xiè xiàlái.",
+      "meaning": {
+        "vi": "Các công nhân đang dỡ hàng hóa từ trên tàu xuống bến cảng.",
+        "en": "The workers are unloading cargo from the ship onto the dock."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4480",
+    "hanzi": "挟持",
+    "pinyin": "xiéchí",
+    "meaning": {
+      "vi": "khống chế; bắt giữ làm con tin",
+      "en": "to seize; to hold hostage; to coerce"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方迅速救出了被歹徒挟持的人质。",
+      "pinyin": "Jǐngfāng xùnsù jiùchū le bèi dǎitú xiéchí de rénzhì.",
+      "meaning": {
+        "vi": "Cảnh sát đã nhanh chóng giải cứu con tin bị kẻ xấu khống chế.",
+        "en": "The police quickly rescued the hostage held by the criminals."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4481",
+    "hanzi": "协定",
+    "pinyin": "xiédìng",
+    "meaning": {
+      "vi": "hiệp định; thỏa ước",
+      "en": "agreement; accord; pact"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国经过谈判，签署了新的贸易协定。",
+      "pinyin": "Liǎng guó jīngguò tánpàn, qiānshǔ le xīn de màoyì xiédìng.",
+      "meaning": {
+        "vi": "Sau khi đàm phán, hai nước đã ký kết hiệp định thương mại mới.",
+        "en": "After negotiations, the two countries signed a new trade agreement."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4482",
+    "hanzi": "邪恶",
+    "pinyin": "xié'è",
+    "meaning": {
+      "vi": "tà ác; gian ác",
+      "en": "evil; wicked; sinister"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个故事讲的是英雄战胜邪恶势力的经历。",
+      "pinyin": "Zhège gùshi jiǎng de shì yīngxióng zhànshèng xié'è shìlì de jīnglì.",
+      "meaning": {
+        "vi": "Câu chuyện này kể về hành trình người anh hùng chiến thắng thế lực tà ác.",
+        "en": "This story tells how a hero defeats evil forces."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4483",
+    "hanzi": "谢绝",
+    "pinyin": "xièjué",
+    "meaning": {
+      "vi": "khước từ (một cách lịch sự); từ chối",
+      "en": "to decline politely; to refuse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "门口写着“谢绝入内”，请大家在外面等候。",
+      "pinyin": "Ménkǒu xiězhe “xièjué rùnèi”, qǐng dàjiā zài wàimiàn děnghòu.",
+      "meaning": {
+        "vi": "Trước cửa ghi “Không phận sự miễn vào”, mời mọi người chờ ở bên ngoài.",
+        "en": "The sign at the door says \"No admittance,\" so please wait outside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4484",
+    "hanzi": "泄漏",
+    "pinyin": "xièlòu",
+    "meaning": {
+      "vi": "rò rỉ (khí, nước, dữ liệu, thông tin)",
+      "en": "to leak (gas, liquid, or data)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工作人员及时发现了燃气泄漏的安全隐患。",
+      "pinyin": "Gōngzuò rényuán jíshí fāxiàn le ránqì xièlòu de ānquán yǐnhuàn.",
+      "meaning": {
+        "vi": "Nhân viên đã kịp thời phát hiện nguy cơ mất an toàn do rò rỉ khí gas.",
+        "en": "The staff promptly discovered the safety hazard of a gas leak."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4485",
+    "hanzi": "泄露",
+    "pinyin": "xièlòu",
+    "meaning": {
+      "vi": "tiết lộ; để lộ (bí mật, tin tức)",
+      "en": "to divulge; to leak (a secret or information)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请替我保密，千万不要把消息泄露出去。",
+      "pinyin": "Qǐng tì wǒ bǎomì, qiānwàn búyào bǎ xiāoxi xièlòu chūqù.",
+      "meaning": {
+        "vi": "Hãy giữ bí mật giúp tôi, tuyệt đối đừng để lộ tin tức ra ngoài.",
+        "en": "Please keep it secret for me and definitely do not leak the news."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4486",
+    "hanzi": "泄密",
+    "pinyin": "xièmì",
+    "meaning": {
+      "vi": "làm lộ bí mật; tiết lộ bí mật",
+      "en": "to leak a secret; to divulge classified information"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因涉嫌泄密正在接受公司的内部调查。",
+      "pinyin": "Tā yīn shèxián xièmì zhèngzài jiēshòu gōngsī de nèibù diàochá.",
+      "meaning": {
+        "vi": "Anh ta đang bị công ty điều tra nội bộ vì bị tình nghi làm lộ bí mật.",
+        "en": "He is under internal investigation by the company on suspicion of leaking secrets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4487",
+    "hanzi": "泄气",
+    "pinyin": "xièqì",
+    "meaning": {
+      "vi": "xì hơi; nản chí; nhụt chí",
+      "en": "to deflate; to lose heart; to feel discouraged"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一次失败不算什么，千万别泄气。",
+      "pinyin": "Yí cì shībài bú suàn shénme, qiānwàn bié xièqì.",
+      "meaning": {
+        "vi": "Một lần thất bại chẳng đáng là gì, tuyệt đối đừng nản chí.",
+        "en": "One failure is nothing; whatever you do, don't lose heart."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4488",
+    "hanzi": "卸任",
+    "pinyin": "xièrèn",
+    "meaning": {
+      "vi": "mãn nhiệm; rời chức vụ; thôi chức",
+      "en": "to leave office; to step down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位校长下个月就要正式卸任了。",
+      "pinyin": "Zhè wèi xiàozhǎng xià gè yuè jiù yào zhèngshì xièrèn le.",
+      "meaning": {
+        "vi": "Vị hiệu trưởng này sẽ chính thức mãn nhiệm vào tháng sau.",
+        "en": "This principal will officially leave office next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4489",
+    "hanzi": "协商",
+    "pinyin": "xiéshāng",
+    "meaning": {
+      "vi": "thương lượng; hiệp thương; bàn bạc thống nhất",
+      "en": "to consult; to negotiate; to confer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方决定友好协商，共同解决这次纠纷。",
+      "pinyin": "Shuāngfāng juédìng yǒuhǎo xiéshāng, gòngtóng jiějué zhè cì jiūfēn.",
+      "meaning": {
+        "vi": "Hai bên quyết định thương lượng hữu nghị để cùng giải quyết vụ tranh chấp này.",
+        "en": "Both sides decided to consult amicably to resolve the dispute together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4490",
+    "hanzi": "携手",
+    "pinyin": "xiéshǒu",
+    "meaning": {
+      "vi": "nắm tay nhau; chung tay; hợp tác cùng nhau",
+      "en": "to join hands; to work together"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要我们携手合作，一定能度过难关。",
+      "pinyin": "Zhǐyào wǒmen xiéshǒu hézuò, yídìng néng dùguò nánguān.",
+      "meaning": {
+        "vi": "Chỉ cần chúng ta chung tay hợp tác, nhất định có thể vượt qua khó khăn.",
+        "en": "As long as we join hands and cooperate, we can certainly get through the hard times."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4491",
+    "hanzi": "协同",
+    "pinyin": "xiétóng",
+    "meaning": {
+      "vi": "phối hợp; hiệp đồng",
+      "en": "to coordinate; to cooperate; to work in concert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "各部门要协同配合，确保活动顺利进行。",
+      "pinyin": "Gè bùmén yào xiétóng pèihé, quèbǎo huódòng shùnlì jìnxíng.",
+      "meaning": {
+        "vi": "Các bộ phận cần hiệp đồng phối hợp để đảm bảo sự kiện diễn ra suôn sẻ.",
+        "en": "All departments should coordinate closely to ensure the event runs smoothly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4492",
+    "hanzi": "卸载",
+    "pinyin": "xièzài",
+    "meaning": {
+      "vi": "gỡ cài đặt; dỡ bỏ hàng tải",
+      "en": "to uninstall; to unload"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "手机内存不够了，我卸载了几个不常用的软件。",
+      "pinyin": "Shǒujī nèicún búgòu le, wǒ xièzài le jǐ gè bù chángyòng de ruǎnjiàn.",
+      "meaning": {
+        "vi": "Bộ nhớ điện thoại không đủ nữa, tôi đã gỡ cài đặt vài phần mềm ít dùng.",
+        "en": "My phone ran low on storage, so I uninstalled a few rarely used apps."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4493",
+    "hanzi": "写照",
+    "pinyin": "xiězhào",
+    "meaning": {
+      "vi": "sự phản ánh chân thực; bức chân dung",
+      "en": "true portrayal; realistic depiction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影是他早年奋斗生活的真实写照。",
+      "pinyin": "Zhè bù diànyǐng shì tā zǎonián fèndòu shēnghuó de zhēnshí xiězhào.",
+      "meaning": {
+        "vi": "Bộ phim này là sự phản ánh chân thực về những năm tháng phấn đấu thời trẻ của ông ấy.",
+        "en": "This film is a true portrayal of his early years of hard struggle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4494",
+    "hanzi": "协作",
+    "pinyin": "xiézuò",
+    "meaning": {
+      "vi": "hợp tác; phối hợp cùng làm việc",
+      "en": "to collaborate; to cooperate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "完成这个项目需要极强的团队协作能力。",
+      "pinyin": "Wánchéng zhège xiàngmù xūyào jí qiáng de tuánduì xiézuò nénglì.",
+      "meaning": {
+        "vi": "Hoàn thành dự án này đòi hỏi năng lực hợp tác nhóm rất mạnh.",
+        "en": "Completing this project requires very strong teamwork and collaboration skills."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4495",
+    "hanzi": "膝盖",
+    "pinyin": "xīgài",
+    "meaning": {
+      "vi": "đầu gối",
+      "en": "knee"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他踢球时摔了一跤，膝盖擦破了皮。",
+      "pinyin": "Tā tīqiú shí shuāi le yì jiāo, xīgài cāpò le pí.",
+      "meaning": {
+        "vi": "Anh ấy bị ngã khi đá bóng, đầu gối bị trầy da.",
+        "en": "He fell while playing soccer and scraped his knee."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4496",
+    "hanzi": "稀罕",
+    "pinyin": "xīhan",
+    "meaning": {
+      "vi": "hiếm lạ; ưa thích, chuộng (khẩu ngữ)",
+      "en": "rare; uncommon; to value or care for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你如果不想要就拿走吧，我才不稀罕呢。",
+      "pinyin": "Nǐ rúguǒ bù xiǎngyào jiù názǒu ba, wǒ cái bù xīhan ne.",
+      "meaning": {
+        "vi": "Nếu bạn không muốn thì cứ lấy đi, tôi chẳng thèm đâu.",
+        "en": "If you don't want it, take it—I don't care for it anyway."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4497",
+    "hanzi": "喜好",
+    "pinyin": "xǐhào",
+    "meaning": {
+      "vi": "ưa thích; sở thích cá nhân",
+      "en": "to like; to be fond of; preference; taste"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个人的饮食喜好不同，点菜时多照顾一下。",
+      "pinyin": "Měi gè rén de yǐnshí xǐhào bùtóng, diǎncài shí duō zhàogù yíxià.",
+      "meaning": {
+        "vi": "Khẩu vị ăn uống của mỗi người khác nhau, lúc gọi món nhớ để ý chiều theo một chút.",
+        "en": "Everyone has different food preferences, so be considerate when ordering."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4498",
+    "hanzi": "熄火",
+    "pinyin": "xīhuǒ",
+    "meaning": {
+      "vi": "tắt máy; tắt lửa; chết máy",
+      "en": "to stall; to turn off the engine; to go out (of a fire)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "汽车在半路上突然熄火，怎么也打不着了。",
+      "pinyin": "Qìchē zài bànlù shàng tūrán xīhuǒ, zěnme yě dǎ bù zháo le.",
+      "meaning": {
+        "vi": "Chiếc ô tô đột nhiên chết máy giữa đường, đề thế nào cũng không nổ.",
+        "en": "The car suddenly stalled halfway there and wouldn't start again."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4499",
+    "hanzi": "袭击",
+    "pinyin": "xíjī",
+    "meaning": {
+      "vi": "tập kích; tấn công bất ngờ",
+      "en": "to raid; to launch a surprise attack"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨晚的暴风雨袭击了这座沿海小城。",
+      "pinyin": "Zuówǎn de bàofēngyǔ xíjī le zhè zuò yánhǎi xiǎochéng.",
+      "meaning": {
+        "vi": "Cơn giông bão tối qua đã tấn công thành phố nhỏ ven biển này.",
+        "en": "Last night's rainstorm hit this small coastal city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4500",
+    "hanzi": "喜酒",
+    "pinyin": "xǐjiǔ",
+    "meaning": {
+      "vi": "rượu cưới; tiệc cưới",
+      "en": "wedding banquet; wedding feast"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "表哥下个月结婚，我们要回老家喝喜酒。",
+      "pinyin": "Biǎogē xià gè yuè jiéhūn, wǒmen yào huí lǎojiā hē xǐjiǔ.",
+      "meaning": {
+        "vi": "Anh họ tháng sau kết hôn, chúng tôi sẽ về quê dự tiệc cưới.",
+        "en": "My older cousin is getting married next month, so we're going back home for the wedding banquet."
+      }
+    }
+  }
+]

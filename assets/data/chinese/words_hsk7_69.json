@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3401",
+    "hanzi": "人身",
+    "pinyin": "rénshēn",
+    "meaning": {
+      "vi": "thân thể; nhân thân",
+      "en": "person; personal (safety, liberty, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外出旅行时，要注意人身安全。",
+      "pinyin": "Wàichū lǚxíng shí, yào zhùyì rénshēn ānquán.",
+      "meaning": {
+        "vi": "Khi đi du lịch bên ngoài, cần chú ý an toàn thân thể.",
+        "en": "When traveling away from home, pay attention to personal safety."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3402",
+    "hanzi": "人手",
+    "pinyin": "rénshǒu",
+    "meaning": {
+      "vi": "nhân lực; người làm",
+      "en": "manpower; staff; hands"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家店人手不足，需要再招两个人。",
+      "pinyin": "Zhè jiā diàn rénshǒu bùzú, xūyào zài zhāo liǎng ge rén.",
+      "meaning": {
+        "vi": "Cửa hàng này thiếu nhân lực, cần tuyển thêm hai người.",
+        "en": "This shop is short-staffed and needs to hire two more people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3403",
+    "hanzi": "人文",
+    "pinyin": "rénwén",
+    "meaning": {
+      "vi": "nhân văn; văn hóa nhân loại",
+      "en": "humanities; human culture"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市有很丰富的人文景观。",
+      "pinyin": "Zhè zuò chéngshì yǒu hěn fēngfù de rénwén jǐngguān.",
+      "meaning": {
+        "vi": "Thành phố này có rất nhiều cảnh quan văn hóa nhân văn phong phú.",
+        "en": "This city has very rich cultural and historical sights."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3404",
+    "hanzi": "忍心",
+    "pinyin": "rěnxīn",
+    "meaning": {
+      "vi": "nỡ lòng; nhẫn tâm",
+      "en": "to have the heart to; to be cruel enough to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看到小猫淋雨，我不忍心不管它。",
+      "pinyin": "Kàndào xiǎomāo lín yǔ, wǒ bù rěnxīn bù guǎn tā.",
+      "meaning": {
+        "vi": "Thấy chú mèo con dầm mưa, tôi không nỡ lòng bỏ mặc nó.",
+        "en": "Seeing the kitten soaked in the rain, I couldn't bear to ignore it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3405",
+    "hanzi": "人性",
+    "pinyin": "rénxìng",
+    "meaning": {
+      "vi": "nhân tính; bản tính con người",
+      "en": "human nature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影深刻地展现了人性。",
+      "pinyin": "Zhè bù diànyǐng shēnkè de zhǎnxiàn le rénxìng.",
+      "meaning": {
+        "vi": "Bộ phim này thể hiện sâu sắc bản tính con người.",
+        "en": "This film deeply portrays human nature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3406",
+    "hanzi": "任性",
+    "pinyin": "rènxìng",
+    "meaning": {
+      "vi": "tùy hứng; bướng bỉnh",
+      "en": "willful; headstrong; self-willed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你已经长大了，不能再这么任性。",
+      "pinyin": "Nǐ yǐjīng zhǎngdà le, bù néng zài zhème rènxìng.",
+      "meaning": {
+        "vi": "Con lớn rồi, không thể cứ bướng bỉnh thế này nữa.",
+        "en": "You've grown up now; you can't keep being so willful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3407",
+    "hanzi": "韧性",
+    "pinyin": "rènxìng",
+    "meaning": {
+      "vi": "độ dẻo dai; sức bền bỉ",
+      "en": "toughness; resilience"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对困难，他表现出很强的韧性。",
+      "pinyin": "Miànduì kùnnan, tā biǎoxiàn chū hěn qiáng de rènxìng.",
+      "meaning": {
+        "vi": "Đối mặt với khó khăn, anh ấy thể hiện sự bền bỉ rất mạnh mẽ.",
+        "en": "In the face of difficulties, he showed great resilience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3408",
+    "hanzi": "人选",
+    "pinyin": "rénxuǎn",
+    "meaning": {
+      "vi": "ứng viên; người được chọn",
+      "en": "candidate; person chosen"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家一致认为她是最佳人选。",
+      "pinyin": "Dàjiā yízhì rènwéi tā shì zuìjiā rénxuǎn.",
+      "meaning": {
+        "vi": "Mọi người đều nhất trí cho rằng cô ấy là ứng viên tốt nhất.",
+        "en": "Everyone agreed that she is the best candidate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3409",
+    "hanzi": "任意",
+    "pinyin": "rènyì",
+    "meaning": {
+      "vi": "tùy ý; tùy tiện; bất kỳ",
+      "en": "arbitrarily; at will; any"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请不要任意修改电脑里的文件。",
+      "pinyin": "Qǐng búyào rènyì xiūgǎi diànnǎo lǐ de wénjiàn.",
+      "meaning": {
+        "vi": "Xin đừng tùy tiện chỉnh sửa tệp trong máy tính.",
+        "en": "Please do not arbitrarily modify files on the computer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3410",
+    "hanzi": "人缘儿",
+    "pinyin": "rényuánr",
+    "meaning": {
+      "vi": "duyên với người khác; được lòng mọi người",
+      "en": "popularity; likability"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他性格开朗，在公司里人缘儿很好。",
+      "pinyin": "Tā xìnggé kāilǎng, zài gōngsī lǐ rényuánr hěn hǎo.",
+      "meaning": {
+        "vi": "Anh ấy tính tình cởi mở, ở công ty rất được lòng mọi người.",
+        "en": "He has a cheerful personality and is very popular at the company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3411",
+    "hanzi": "人造",
+    "pinyin": "rénzào",
+    "meaning": {
+      "vi": "nhân tạo",
+      "en": "artificial; man-made"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个公园里有一个很大的人造湖。",
+      "pinyin": "Zhège gōngyuán lǐ yǒu yí ge hěn dà de rénzào hú.",
+      "meaning": {
+        "vi": "Trong công viên này có một hồ nhân tạo rất lớn.",
+        "en": "There is a very large man-made lake in this park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3412",
+    "hanzi": "认证",
+    "pinyin": "rènzhèng",
+    "meaning": {
+      "vi": "chứng nhận; xác thực",
+      "en": "to certify; to authenticate; certification"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "登录前需要完成实名认证。",
+      "pinyin": "Dēnglù qián xūyào wánchéng shímíng rènzhèng.",
+      "meaning": {
+        "vi": "Trước khi đăng nhập cần hoàn tất xác thực danh tính.",
+        "en": "You need to complete real-name verification before logging in."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3413",
+    "hanzi": "人质",
+    "pinyin": "rénzhì",
+    "meaning": {
+      "vi": "con tin",
+      "en": "hostage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方成功救出了所有被困的人质。",
+      "pinyin": "Jǐngfāng chénggōng jiùchū le suǒyǒu bèi kùn de rénzhì.",
+      "meaning": {
+        "vi": "Cảnh sát đã giải cứu thành công tất cả các con tin bị kẹt.",
+        "en": "The police successfully rescued all the trapped hostages."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3414",
+    "hanzi": "任职",
+    "pinyin": "rènzhí",
+    "meaning": {
+      "vi": "đảm nhiệm chức vụ; công tác",
+      "en": "to hold a post; to serve in a position"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父亲在这所中学任职二十多年了。",
+      "pinyin": "Fùqin zài zhè suǒ zhōngxué rènzhí èrshí duō nián le.",
+      "meaning": {
+        "vi": "Bố tôi đã công tác ở trường trung học này hơn hai mươi năm rồi.",
+        "en": "My father has held a position at this middle school for over twenty years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3415",
+    "hanzi": "任重道远",
+    "pinyin": "rènzhòng-dàoyuǎn",
+    "meaning": {
+      "vi": "trọng trách nặng nề, đường còn dài",
+      "en": "a heavy burden and a long road"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保护环境这件事依然任重道远。",
+      "pinyin": "Bǎohù huánjìng zhè jiàn shì yīrán rènzhòng-dàoyuǎn.",
+      "meaning": {
+        "vi": "Việc bảo vệ môi trường vẫn còn là trách nhiệm nặng nề và chặng đường dài.",
+        "en": "Protecting the environment remains a heavy responsibility with a long way to go."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3416",
+    "hanzi": "热腾腾",
+    "pinyin": "rèténgténg",
+    "meaning": {
+      "vi": "nóng hổi",
+      "en": "steaming hot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冷天喝一碗热腾腾的汤真舒服。",
+      "pinyin": "Lěngtiān hē yì wǎn rèténgténg de tāng zhēn shūfu.",
+      "meaning": {
+        "vi": "Trời lạnh uống một bát canh nóng hổi thật dễ chịu.",
+        "en": "Drinking a bowl of steaming hot soup on a cold day feels great."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3417",
+    "hanzi": "热销",
+    "pinyin": "rèxiāo",
+    "meaning": {
+      "vi": "bán chạy",
+      "en": "to sell well; best-selling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款新出的小说最近非常热销。",
+      "pinyin": "Zhè kuǎn xīn chū de xiǎoshuō zuìjìn fēicháng rèxiāo.",
+      "meaning": {
+        "vi": "Cuốn tiểu thuyết mới ra mắt này gần đây bán rất chạy.",
+        "en": "This newly released novel has been selling very well lately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3418",
+    "hanzi": "热衷",
+    "pinyin": "rèzhōng",
+    "meaning": {
+      "vi": "say mê; ham mê; nhiệt tình với",
+      "en": "to be keen on; to be enthusiastic about"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻时他特别热衷于摄影。",
+      "pinyin": "Niánqīng shí tā tèbié rèzhōng yú shèyǐng.",
+      "meaning": {
+        "vi": "Hồi trẻ anh ấy đặc biệt say mê nhiếp ảnh.",
+        "en": "When he was young, he was especially keen on photography."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3419",
+    "hanzi": "日程",
+    "pinyin": "rìchéng",
+    "meaning": {
+      "vi": "lịch trình",
+      "en": "schedule; itinerary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经理今天的日程排得满满的。",
+      "pinyin": "Jīnglǐ jīntiān de rìchéng pái de mǎnmǎn de.",
+      "meaning": {
+        "vi": "Lịch trình hôm nay của giám đốc kín mít.",
+        "en": "The manager's schedule is completely packed today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3420",
+    "hanzi": "日复一日",
+    "pinyin": "rìfùyírì",
+    "meaning": {
+      "vi": "ngày này qua ngày khác",
+      "en": "day after day"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他日复一日地坚持早起跑步。",
+      "pinyin": "Tā rìfùyírì de jiānchí zǎoqǐ pǎobù.",
+      "meaning": {
+        "vi": "Anh ấy kiên trì dậy sớm chạy bộ ngày này qua ngày khác.",
+        "en": "He keeps getting up early to jog day after day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3421",
+    "hanzi": "日趋",
+    "pinyin": "rìqū",
+    "meaning": {
+      "vi": "ngày càng",
+      "en": "increasingly; day by day"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "随着技术进步，产品日趋成熟。",
+      "pinyin": "Suízhe jìshù jìnbù, chǎnpǐn rìqū chéngshú.",
+      "meaning": {
+        "vi": "Theo đà tiến bộ công nghệ, sản phẩm ngày càng hoàn thiện.",
+        "en": "As technology advances, the product is becoming increasingly mature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3422",
+    "hanzi": "日新月异",
+    "pinyin": "rìxīn-yuèyì",
+    "meaning": {
+      "vi": "đổi mới từng ngày; phát triển vượt bậc",
+      "en": "to change rapidly with each passing day"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现代科技的发展真是日新月异。",
+      "pinyin": "Xiàndài kējì de fāzhǎn zhēn shì rìxīn-yuèyì.",
+      "meaning": {
+        "vi": "Sự phát triển của khoa học công nghệ hiện đại thật sự đổi mới từng ngày.",
+        "en": "The development of modern technology is truly changing every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3423",
+    "hanzi": "融",
+    "pinyin": "róng",
+    "meaning": {
+      "vi": "hòa vào; tan; dung hợp",
+      "en": "to melt; to blend; to integrate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他很快就融进了新团队。",
+      "pinyin": "Tā hěn kuài jiù róngjìn le xīn tuánduì.",
+      "meaning": {
+        "vi": "Anh ấy nhanh chóng hòa nhập vào đội ngũ mới.",
+        "en": "He quickly blended into the new team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3424",
+    "hanzi": "冗长",
+    "pinyin": "rǒngcháng",
+    "meaning": {
+      "vi": "dài dòng; rườm rà",
+      "en": "long-winded; tedious; verbose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这段发言太冗长，大家都听累了。",
+      "pinyin": "Zhè duàn fāyán tài rǒngcháng, dàjiā dōu tīng lèi le.",
+      "meaning": {
+        "vi": "Bài phát biểu này dài dòng quá, mọi người nghe đều mệt rồi.",
+        "en": "This speech is too long-winded; everyone is tired of listening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3425",
+    "hanzi": "容光焕发",
+    "pinyin": "róngguāng-huànfā",
+    "meaning": {
+      "vi": "rạng rỡ hẳn lên; tinh thần phấn chấn",
+      "en": "glowing with health; radiant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "休假回来，她整个人容光焕发。",
+      "pinyin": "Xiūjià huílái, tā zhěnggè rén róngguāng-huànfā.",
+      "meaning": {
+        "vi": "Đi nghỉ về, trông cô ấy rạng rỡ hẳn lên.",
+        "en": "After coming back from vacation, she looks completely radiant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3426",
+    "hanzi": "荣获",
+    "pinyin": "rónghuò",
+    "meaning": {
+      "vi": "vinh dự nhận được; đoạt giải",
+      "en": "to have the honor of winning; to be awarded"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她的作品荣获了全国一等奖。",
+      "pinyin": "Tā de zuòpǐn rónghuò le quánguó yīděngjiǎng.",
+      "meaning": {
+        "vi": "Tác phẩm của cô ấy vinh dự đoạt giải nhất toàn quốc.",
+        "en": "Her work was honored with the national first prize."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3427",
+    "hanzi": "溶解",
+    "pinyin": "róngjiě",
+    "meaning": {
+      "vi": "hòa tan",
+      "en": "to dissolve"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "白糖很容易溶解在热水里。",
+      "pinyin": "Báitáng hěn róngyì róngjiě zài rèshuǐ lǐ.",
+      "meaning": {
+        "vi": "Đường trắng rất dễ hòa tan trong nước nóng.",
+        "en": "White sugar dissolves easily in hot water."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3428",
+    "hanzi": "容貌",
+    "pinyin": "róngmào",
+    "meaning": {
+      "vi": "dung mạo; diện mạo",
+      "en": "appearance; facial features"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "十年过去了，她的容貌几乎没变。",
+      "pinyin": "Shí nián guòqù le, tā de róngmào jīhū méi biàn.",
+      "meaning": {
+        "vi": "Mười năm trôi qua, dung mạo của cô ấy hầu như không đổi.",
+        "en": "Ten years have passed, and her appearance has hardly changed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3429",
+    "hanzi": "容纳",
+    "pinyin": "róngnà",
+    "meaning": {
+      "vi": "chứa; dung nạp",
+      "en": "to hold; to accommodate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个礼堂最多能容纳五百人。",
+      "pinyin": "Zhège lǐtáng zuìduō néng róngnà wǔbǎi rén.",
+      "meaning": {
+        "vi": "Hội trường này có thể chứa tối đa năm trăm người.",
+        "en": "This auditorium can hold up to five hundred people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3430",
+    "hanzi": "容器",
+    "pinyin": "róngqì",
+    "meaning": {
+      "vi": "vật chứa; đồ đựng",
+      "en": "container; vessel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把剩下的菜放进干净的容器里。",
+      "pinyin": "Qǐng bǎ shèngxià de cài fàngjìn gānjìng de róngqì lǐ.",
+      "meaning": {
+        "vi": "Xin hãy cho thức ăn còn lại vào vật đựng sạch sẽ.",
+        "en": "Please put the leftover food into a clean container."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3431",
+    "hanzi": "融洽",
+    "pinyin": "róngqià",
+    "meaning": {
+      "vi": "hòa thuận; thân mật",
+      "en": "harmonious; friendly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们一家人相处得非常融洽。",
+      "pinyin": "Tāmen yìjiārén xiāngchǔ de fēicháng róngqià.",
+      "meaning": {
+        "vi": "Cả gia đình họ sống chung rất hòa thuận.",
+        "en": "Their whole family gets along very harmoniously."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3432",
+    "hanzi": "容忍",
+    "pinyin": "róngrěn",
+    "meaning": {
+      "vi": "chịu đựng; khoan dung; tha thứ",
+      "en": "to tolerate; to put up with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不能容忍这种不诚实的行为。",
+      "pinyin": "Wǒmen bù néng róngrěn zhè zhǒng bù chéngshí de xíngwéi.",
+      "meaning": {
+        "vi": "Chúng ta không thể chấp nhận hành vi thiếu trung thực như vậy.",
+        "en": "We cannot tolerate this kind of dishonest behavior."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3433",
+    "hanzi": "荣幸",
+    "pinyin": "róngxìng",
+    "meaning": {
+      "vi": "vinh hạnh; hân hạnh",
+      "en": "honored; privileged"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "能够参加这次活动，我深感荣幸。",
+      "pinyin": "Nénggòu cānjiā zhè cì huódòng, wǒ shēngǎn róngxìng.",
+      "meaning": {
+        "vi": "Có thể tham gia hoạt động lần này, tôi vô cùng vinh hạnh.",
+        "en": "I feel deeply honored to be able to take part in this event."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3434",
+    "hanzi": "容许",
+    "pinyin": "róngxǔ",
+    "meaning": {
+      "vi": "cho phép; dung thứ",
+      "en": "to permit; to allow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医院里不容许大声喧哗。",
+      "pinyin": "Yīyuàn lǐ bù róngxǔ dàshēng xuānhuá.",
+      "meaning": {
+        "vi": "Trong bệnh viện không cho phép nói chuyện ồn ào.",
+        "en": "Loud noise is not permitted in the hospital."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3435",
+    "hanzi": "容颜",
+    "pinyin": "róngyán",
+    "meaning": {
+      "vi": "dung nhan; nhan sắc",
+      "en": "looks; face; countenance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "时间改变容颜，却带不走回忆。",
+      "pinyin": "Shíjiān gǎibiàn róngyán, què dàibuzǒu huíyì.",
+      "meaning": {
+        "vi": "Thời gian làm thay đổi dung nhan, nhưng không thể cuốn đi ký ức.",
+        "en": "Time changes one's appearance, yet cannot take away memories."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3436",
+    "hanzi": "荣耀",
+    "pinyin": "róngyào",
+    "meaning": {
+      "vi": "vinh quang; vinh dự",
+      "en": "glory; honor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "站上领奖台是他一生最大的荣耀。",
+      "pinyin": "Zhànshàng lǐngjiǎngtái shì tā yìshēng zuìdà de róngyào.",
+      "meaning": {
+        "vi": "Đứng trên bục nhận giải là vinh quang lớn nhất đời anh ấy.",
+        "en": "Standing on the podium was the greatest glory of his life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3437",
+    "hanzi": "融资",
+    "pinyin": "róngzī",
+    "meaning": {
+      "vi": "huy động vốn; gọi vốn",
+      "en": "to raise capital; financing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家初创公司刚刚完成一轮融资。",
+      "pinyin": "Zhè jiā chūchuàng gōngsī gānggāng wánchéng yì lún róngzī.",
+      "meaning": {
+        "vi": "Công ty khởi nghiệp này vừa hoàn tất một vòng gọi vốn.",
+        "en": "This startup just completed a round of financing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3438",
+    "hanzi": "揉",
+    "pinyin": "róu",
+    "meaning": {
+      "vi": "xoa; dụi; nhào",
+      "en": "to rub; to knead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "眼睛痒的时候，别用手去揉。",
+      "pinyin": "Yǎnjing yǎng de shíhou, bié yòng shǒu qù róu.",
+      "meaning": {
+        "vi": "Khi mắt bị ngứa, đừng dùng tay dụi.",
+        "en": "When your eyes itch, don't rub them with your hands."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3439",
+    "hanzi": "柔和",
+    "pinyin": "róuhé",
+    "meaning": {
+      "vi": "dịu dàng; mềm mại; dịu nhẹ",
+      "en": "gentle; soft; mild"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "房间里的灯光很柔和，让人放松。",
+      "pinyin": "Fángjiān lǐ de dēngguāng hěn róuhé, ràng rén fàngsōng.",
+      "meaning": {
+        "vi": "Ánh đèn trong phòng rất dịu nhẹ, khiến người ta thư giãn.",
+        "en": "The lighting in the room is very soft and relaxing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3440",
+    "hanzi": "软弱",
+    "pinyin": "ruǎnruò",
+    "meaning": {
+      "vi": "yếu đuối; nhu nhược",
+      "en": "weak; faint-hearted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到不公平的事，不要表现得太软弱。",
+      "pinyin": "Yùdào bù gōngpíng de shì, búyào biǎoxiàn de tài ruǎnruò.",
+      "meaning": {
+        "vi": "Khi gặp chuyện bất công, đừng tỏ ra quá yếu đuối.",
+        "en": "When facing something unfair, don't appear too weak."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3441",
+    "hanzi": "软实力",
+    "pinyin": "ruǎnshílì",
+    "meaning": {
+      "vi": "sức mạnh mềm; quyền lực mềm",
+      "en": "soft power"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "文化交流能提升国家的软实力。",
+      "pinyin": "Wénhuà jiāoliú néng tíshēng guójiā de ruǎnshílì.",
+      "meaning": {
+        "vi": "Giao lưu văn hóa có thể nâng cao sức mạnh mềm của quốc gia.",
+        "en": "Cultural exchange can strengthen a country's soft power."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3442",
+    "hanzi": "入场",
+    "pinyin": "rùchǎng",
+    "meaning": {
+      "vi": "vào sân; vào khán phòng",
+      "en": "to enter a venue; admission"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演唱会晚上七点开始入场。",
+      "pinyin": "Yǎnchànghuì wǎnshang qī diǎn kāishǐ rùchǎng.",
+      "meaning": {
+        "vi": "Buổi hòa nhạc bắt đầu mở cửa cho khán giả vào lúc bảy giờ tối.",
+        "en": "Doors for the concert open at seven in the evening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3443",
+    "hanzi": "入场券",
+    "pinyin": "rùchǎngquàn",
+    "meaning": {
+      "vi": "vé vào cửa",
+      "en": "admission ticket"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我已经买好了明天展览的入场券。",
+      "pinyin": "Wǒ yǐjīng mǎihǎo le míngtiān zhǎnlǎn de rùchǎngquàn.",
+      "meaning": {
+        "vi": "Tôi đã mua sẵn vé vào cửa cho buổi triển lãm ngày mai rồi.",
+        "en": "I've already bought the admission ticket for tomorrow's exhibition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3444",
+    "hanzi": "如痴如醉",
+    "pinyin": "rúchī-rúzuì",
+    "meaning": {
+      "vi": "mê mẩn; say đắm",
+      "en": "entranced; spellbound; intoxicated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "观众听着音乐，全都如痴如醉。",
+      "pinyin": "Guānzhòng tīngzhe yīnyuè, quándōu rúchī-rúzuì.",
+      "meaning": {
+        "vi": "Khán giả lắng nghe âm nhạc, ai nấy đều say mê như điếu đổ.",
+        "en": "Listening to the music, the audience was completely spellbound."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3445",
+    "hanzi": "瑞雪",
+    "pinyin": "ruìxuě",
+    "meaning": {
+      "vi": "tuyết lành; tuyết báo điềm tốt",
+      "en": "timely snow; auspicious snow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "俗话说瑞雪兆丰年，明年一定好收成。",
+      "pinyin": "Súhuà shuō ruìxuě zhào fēngnián, míngnián yídìng hǎo shōucheng.",
+      "meaning": {
+        "vi": "Tục ngữ nói tuyết lành báo năm được mùa, năm sau nhất định bội thu.",
+        "en": "As the saying goes, timely snow promises a good harvest; next year is sure to be bountiful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3446",
+    "hanzi": "润",
+    "pinyin": "rùn",
+    "meaning": {
+      "vi": "làm ẩm; mềm mượt; nhuận",
+      "en": "to moisten; moist; smooth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天天气干，要多涂点儿润唇膏。",
+      "pinyin": "Dōngtiān tiānqì gān, yào duō tú diǎnr rùnchúngāo.",
+      "meaning": {
+        "vi": "Mùa đông thời tiết hanh khô, cần thoa thêm chút son dưỡng ẩm.",
+        "en": "It's dry in winter, so put on a bit more lip balm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3447",
+    "hanzi": "若",
+    "pinyin": "ruò",
+    "meaning": {
+      "vi": "nếu; như",
+      "en": "if; as if"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "若有任何问题，请随时给我打电话。",
+      "pinyin": "Ruò yǒu rènhé wèntí, qǐng suíshí gěi wǒ dǎ diànhuà.",
+      "meaning": {
+        "vi": "Nếu có bất kỳ vấn đề nào, xin cứ gọi điện cho tôi bất cứ lúc nào.",
+        "en": "If you have any questions, please call me anytime."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3448",
+    "hanzi": "若干",
+    "pinyin": "ruògān",
+    "meaning": {
+      "vi": "một vài; một số",
+      "en": "several; a number of; some"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在会上讨论了若干重要问题。",
+      "pinyin": "Wǒmen zài huìshàng tǎolùn le ruògān zhòngyào wèntí.",
+      "meaning": {
+        "vi": "Chúng tôi đã thảo luận một số vấn đề quan trọng trong cuộc họp.",
+        "en": "We discussed several important issues at the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3449",
+    "hanzi": "若是",
+    "pinyin": "ruòshì",
+    "meaning": {
+      "vi": "nếu như",
+      "en": "if; in case"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "若是明天下雨，郊游就改到下周。",
+      "pinyin": "Ruòshì míngtiān xiàyǔ, jiāoyóu jiù gǎidào xiàzhōu.",
+      "meaning": {
+        "vi": "Nếu như ngày mai trời mưa, chuyến dã ngoại sẽ dời sang tuần sau.",
+        "en": "If it rains tomorrow, the outing will be moved to next week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3450",
+    "hanzi": "弱势",
+    "pinyin": "ruòshì",
+    "meaning": {
+      "vi": "thế yếu; vị thế bất lợi",
+      "en": "disadvantage; weak position; vulnerable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "社会应该更多关心弱势群体。",
+      "pinyin": "Shèhuì yīnggāi gèng duō guānxīn ruòshì qúntǐ.",
+      "meaning": {
+        "vi": "Xã hội nên quan tâm nhiều hơn đến các nhóm yếu thế.",
+        "en": "Society should show more care for vulnerable groups."
+      }
+    }
+  }
+]
