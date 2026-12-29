@@ -4,7 +4,7 @@ A game for learning Chinese. Claude and Antigravity work here and meet only thro
 
 | AI | Job | May change |
 |---|---|---|
-| Claude | Builds the game | Everything except the word lists |
+| Claude | Builds the game and reviews commits on `main` | Everything except the word lists |
 | Antigravity | Writes the Chinese data | `assets/data/chinese/` only |
 
 - Commit and push directly to `main`. No pull request or manual merge needed.
@@ -31,9 +31,9 @@ pip install -r tools/data/requirements.txt
 python tools/data/check_data.py
 ```
 
-## Review guidelines
+## Review guidelines (Claude)
 
-Not in use while Codex is away.
+Report problems in the word lists to the person. Don't edit them.
 
 The checker in GitHub Actions covers the format. Look for what it can't see.
 
