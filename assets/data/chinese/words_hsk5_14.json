@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_0651",
+    "hanzi": "开业",
+    "pinyin": "kāiyè",
+    "meaning": {
+      "vi": "khai trương; mở cửa kinh doanh",
+      "en": "open for business; start business"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "街角的新书店明天开业。",
+      "pinyin": "Jiējiǎo de xīn shūdiàn míngtiān kāiyè.",
+      "meaning": {
+        "vi": "Hiệu sách mới ở góc phố ngày mai khai trương.",
+        "en": "The new bookstore on the corner opens for business tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0652",
+    "hanzi": "开展",
+    "pinyin": "kāizhǎn",
+    "meaning": {
+      "vi": "triển khai; tiến hành",
+      "en": "carry out; develop; launch"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "学校正在开展环保活动。",
+      "pinyin": "Xuéxiào zhèngzài kāizhǎn huánbǎo huódòng.",
+      "meaning": {
+        "vi": "Nhà trường đang triển khai hoạt động bảo vệ môi trường.",
+        "en": "The school is carrying out an environmental protection campaign."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0653",
+    "hanzi": "看",
+    "pinyin": "kān",
+    "meaning": {
+      "vi": "trông; coi; giữ",
+      "en": "look after; watch over; guard"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "妈妈出门时让我帮忙看孩子。",
+      "pinyin": "Māma chūmén shí ràng wǒ bāngmáng kān háizi.",
+      "meaning": {
+        "vi": "Khi mẹ ra ngoài, mẹ nhờ tôi trông em bé.",
+        "en": "When Mom went out, she asked me to help look after the child."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0654",
+    "hanzi": "看望",
+    "pinyin": "kànwàng",
+    "meaning": {
+      "vi": "thăm hỏi; đi thăm",
+      "en": "visit; call on"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "周末我们准备去看望奶奶。",
+      "pinyin": "Zhōumò wǒmen zhǔnbèi qù kànwàng nǎinai.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi định đi thăm bà nội.",
+        "en": "We plan to visit Grandma this weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0655",
+    "hanzi": "看作",
+    "pinyin": "kànzuò",
+    "meaning": {
+      "vi": "coi như; xem như",
+      "en": "regard as; treat as"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我一直把他看作最好的朋友。",
+      "pinyin": "Wǒ yìzhí bǎ tā kànzuò zuì hǎo de péngyou.",
+      "meaning": {
+        "vi": "Tôi luôn coi anh ấy là người bạn tốt nhất.",
+        "en": "I have always regarded him as my best friend."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0656",
+    "hanzi": "靠",
+    "pinyin": "kào",
+    "meaning": {
+      "vi": "dựa vào; tựa vào",
+      "en": "lean against; rely on; depend on"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "成功不能只靠运气，还要靠努力。",
+      "pinyin": "Chénggōng bù néng zhǐ kào yùnqì, hái yào kào nǔlì.",
+      "meaning": {
+        "vi": "Thành công không thể chỉ dựa vào may mắn mà còn phải dựa vào nỗ lực.",
+        "en": "Success cannot rely on luck alone; it also requires hard work."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0657",
+    "hanzi": "靠近",
+    "pinyin": "kàojìn",
+    "meaning": {
+      "vi": "tiến gần; lại gần; gần",
+      "en": "get close to; approach; be near"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请不要靠近那条河。",
+      "pinyin": "Qǐng búyào kàojìn nà tiáo hé.",
+      "meaning": {
+        "vi": "Xin đừng lại gần con sông đó.",
+        "en": "Please do not go near that river."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0658",
+    "hanzi": "颗",
+    "pinyin": "kē",
+    "meaning": {
+      "vi": "viên; hạt; ngôi (lượng từ cho vật nhỏ tròn)",
+      "en": "measure word for small round objects (grains, pearls, stars)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "夜空中有无数颗明亮的星星。",
+      "pinyin": "Yèkōng zhōng yǒu wúshù kē míngliàng de xīngxing.",
+      "meaning": {
+        "vi": "Trên bầu trời đêm có vô số ngôi sao sáng.",
+        "en": "There are countless bright stars in the night sky."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0659",
+    "hanzi": "克服",
+    "pinyin": "kèfú",
+    "meaning": {
+      "vi": "khắc phục; vượt qua",
+      "en": "overcome; conquer"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "只要努力，我们一定能克服困难。",
+      "pinyin": "Zhǐyào nǔlì, wǒmen yídìng néng kèfú kùnnan.",
+      "meaning": {
+        "vi": "Chỉ cần cố gắng, chúng ta nhất định có thể vượt qua khó khăn.",
+        "en": "As long as we work hard, we can surely overcome difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0660",
+    "hanzi": "客服",
+    "pinyin": "kèfú",
+    "meaning": {
+      "vi": "chăm sóc khách hàng; nhân viên hỗ trợ khách hàng",
+      "en": "customer service"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "有任何问题都可以联系客服。",
+      "pinyin": "Yǒu rènhé wèntí dōu kěyǐ liánxì kèfú.",
+      "meaning": {
+        "vi": "Có bất kỳ vấn đề gì đều có thể liên hệ bộ phận chăm sóc khách hàng.",
+        "en": "If you have any questions, you can contact customer service."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0661",
+    "hanzi": "客观",
+    "pinyin": "kèguān",
+    "meaning": {
+      "vi": "khách quan",
+      "en": "objective"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们应该客观看待这件事。",
+      "pinyin": "Wǒmen yīnggāi kèguān kàndài zhè jiàn shì.",
+      "meaning": {
+        "vi": "Chúng ta nên nhìn nhận sự việc này một cách khách quan.",
+        "en": "We should view this matter objectively."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0662",
+    "hanzi": "客户",
+    "pinyin": "kèhù",
+    "meaning": {
+      "vi": "khách hàng",
+      "en": "client; customer"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们需要先了解客户的需求。",
+      "pinyin": "Wǒmen xūyào xiān liǎojiě kèhù de xūqiú.",
+      "meaning": {
+        "vi": "Chúng ta cần tìm hiểu nhu cầu của khách hàng trước.",
+        "en": "We need to understand the client's needs first."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0663",
+    "hanzi": "可见",
+    "pinyin": "kějiàn",
+    "meaning": {
+      "vi": "có thể thấy; chứng tỏ",
+      "en": "it can be seen; clearly; thus"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他每天练习，可见非常认真。",
+      "pinyin": "Tā měitiān liànxí, kějiàn fēicháng rènzhēn.",
+      "meaning": {
+        "vi": "Anh ấy luyện tập mỗi ngày, có thể thấy rất chăm chỉ.",
+        "en": "He practices every day, which shows he is very serious."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0664",
+    "hanzi": "可靠",
+    "pinyin": "kěkào",
+    "meaning": {
+      "vi": "đáng tin cậy",
+      "en": "reliable; dependable"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这位同事办事非常可靠。",
+      "pinyin": "Zhè wèi tóngshì bànshì fēicháng kěkào.",
+      "meaning": {
+        "vi": "Đồng nghiệp này làm việc rất đáng tin cậy.",
+        "en": "This colleague is very reliable in getting things done."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0665",
+    "hanzi": "可怕",
+    "pinyin": "kěpà",
+    "meaning": {
+      "vi": "đáng sợ; khủng khiếp",
+      "en": "scary; frightening; terrible"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "昨晚那场雷雨真是太可怕了。",
+      "pinyin": "Zuówǎn nà chǎng léiyǔ zhēnshì tài kěpà le.",
+      "meaning": {
+        "vi": "Trận mưa dông tối qua thật sự quá đáng sợ.",
+        "en": "That thunderstorm last night was truly terrifying."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0666",
+    "hanzi": "科研",
+    "pinyin": "kēyán",
+    "meaning": {
+      "vi": "nghiên cứu khoa học",
+      "en": "scientific research"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他在研究院从事科研工作。",
+      "pinyin": "Tā zài yánjiūyuàn cóngshì kēyán gōngzuò.",
+      "meaning": {
+        "vi": "Anh ấy làm công việc nghiên cứu khoa học tại viện nghiên cứu.",
+        "en": "He does scientific research at a research institute."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0667",
+    "hanzi": "空间",
+    "pinyin": "kōngjiān",
+    "meaning": {
+      "vi": "không gian",
+      "en": "space; room"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个房间的储物空间很大。",
+      "pinyin": "Zhège fángjiān de chǔwù kōngjiān hěn dà.",
+      "meaning": {
+        "vi": "Không gian chứa đồ của căn phòng này rất lớn.",
+        "en": "This room has a lot of storage space."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0668",
+    "hanzi": "控制",
+    "pinyin": "kòngzhì",
+    "meaning": {
+      "vi": "kiểm soát; khống chế",
+      "en": "control; regulate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "你要学会控制自己的情绪。",
+      "pinyin": "Nǐ yào xuéhuì kòngzhì zìjǐ de qíngxù.",
+      "meaning": {
+        "vi": "Bạn phải học cách kiểm soát cảm xúc của mình.",
+        "en": "You need to learn to control your emotions."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0669",
+    "hanzi": "空中",
+    "pinyin": "kōngzhōng",
+    "meaning": {
+      "vi": "trên không; giữa trời",
+      "en": "in the air; in the sky; aerial"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "一只小鸟在空中自由地飞翔。",
+      "pinyin": "Yì zhī xiǎoniǎo zài kōngzhōng zìyóu de fēixiáng.",
+      "meaning": {
+        "vi": "Một chú chim nhỏ đang bay lượn tự do trên bầu trời.",
+        "en": "A little bird is soaring freely in the sky."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0670",
+    "hanzi": "口袋",
+    "pinyin": "kǒudai",
+    "meaning": {
+      "vi": "túi áo; túi quần; túi",
+      "en": "pocket; bag"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他把钥匙放进了衣服口袋里。",
+      "pinyin": "Tā bǎ yàoshi fàngjìn le yīfu kǒudai lǐ.",
+      "meaning": {
+        "vi": "Anh ấy bỏ chìa khóa vào trong túi áo.",
+        "en": "He put the keys into his jacket pocket."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0671",
+    "hanzi": "口味",
+    "pinyin": "kǒuwèi",
+    "meaning": {
+      "vi": "khẩu vị; hương vị",
+      "en": "taste; flavor; palate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "南方和北方的饮食口味不同。",
+      "pinyin": "Nánfāng hé běifāng de yǐnshí kǒuwèi bùtóng.",
+      "meaning": {
+        "vi": "Khẩu vị ẩm thực miền Nam và miền Bắc khác nhau.",
+        "en": "Culinary tastes differ between the south and the north."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0672",
+    "hanzi": "库",
+    "pinyin": "kù",
+    "meaning": {
+      "vi": "kho; cơ sở dữ liệu",
+      "en": "warehouse; storehouse; database"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这批货已经放进库里了。",
+      "pinyin": "Zhè pī huò yǐjīng fàngjìn kù lǐ le.",
+      "meaning": {
+        "vi": "Lô hàng này đã được đưa vào trong kho rồi.",
+        "en": "This batch of goods has already been placed into the warehouse."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0673",
+    "hanzi": "宽",
+    "pinyin": "kuān",
+    "meaning": {
+      "vi": "rộng; chiều rộng",
+      "en": "wide; broad; width"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这条新修的马路非常宽。",
+      "pinyin": "Zhè tiáo xīn xiū de mǎlù fēicháng kuān.",
+      "meaning": {
+        "vi": "Con đường mới làm này rất rộng.",
+        "en": "This newly built road is very wide."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0674",
+    "hanzi": "宽度",
+    "pinyin": "kuāndù",
+    "meaning": {
+      "vi": "độ rộng; chiều rộng",
+      "en": "width; breadth"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "工人正在测量桌子的宽度。",
+      "pinyin": "Gōngrén zhèngzài cèliáng zhuōzi de kuāndù.",
+      "meaning": {
+        "vi": "Người thợ đang đo chiều rộng của chiếc bàn.",
+        "en": "The worker is measuring the width of the table."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0675",
+    "hanzi": "亏",
+    "pinyin": "kuī",
+    "meaning": {
+      "vi": "lỗ; chịu thiệt",
+      "en": "lose money; suffer a loss"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这笔生意我们亏了不少钱。",
+      "pinyin": "Zhè bǐ shēngyi wǒmen kuī le bù shǎo qián.",
+      "meaning": {
+        "vi": "Vụ làm ăn này chúng tôi lỗ không ít tiền.",
+        "en": "We lost quite a bit of money on this deal."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0676",
+    "hanzi": "昆虫",
+    "pinyin": "kūnchóng",
+    "meaning": {
+      "vi": "côn trùng",
+      "en": "insect"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "孩子们对各种昆虫很感兴趣。",
+      "pinyin": "Háizimen duì gèzhǒng kūnchóng hěn gǎn xìngqù.",
+      "meaning": {
+        "vi": "Bọn trẻ rất hứng thú với các loại côn trùng.",
+        "en": "The children are very interested in all kinds of insects."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0677",
+    "hanzi": "扩大",
+    "pinyin": "kuòdà",
+    "meaning": {
+      "vi": "mở rộng",
+      "en": "expand; enlarge; broaden"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "公司计划今年扩大生产规模。",
+      "pinyin": "Gōngsī jìhuà jīnnián kuòdà shēngchǎn guīmó.",
+      "meaning": {
+        "vi": "Công ty dự định năm nay mở rộng quy mô sản xuất.",
+        "en": "The company plans to expand its production scale this year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0678",
+    "hanzi": "来源",
+    "pinyin": "láiyuán",
+    "meaning": {
+      "vi": "nguồn gốc; bắt nguồn từ",
+      "en": "source; origin; originate from"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "写文章时要注明信息来源。",
+      "pinyin": "Xiě wénzhāng shí yào zhùmíng xìnxī láiyuán.",
+      "meaning": {
+        "vi": "Khi viết bài phải ghi rõ nguồn thông tin.",
+        "en": "When writing an article, you should state the source of information."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0679",
+    "hanzi": "老百姓",
+    "pinyin": "lǎobǎixìng",
+    "meaning": {
+      "vi": "người dân; dân thường",
+      "en": "ordinary people; common people"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "如今老百姓的日子越过越好了。",
+      "pinyin": "Rújīn lǎobǎixìng de rìzi yuè guò yuè hǎo le.",
+      "meaning": {
+        "vi": "Ngày nay cuộc sống của người dân ngày càng tốt hơn.",
+        "en": "Nowadays ordinary people are living better and better lives."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0680",
+    "hanzi": "老板",
+    "pinyin": "lǎobǎn",
+    "meaning": {
+      "vi": "ông chủ; sếp",
+      "en": "boss; owner"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家面馆的老板非常热情。",
+      "pinyin": "Zhè jiā miànguǎn de lǎobǎn fēicháng rèqíng.",
+      "meaning": {
+        "vi": "Ông chủ của quán mì này rất nhiệt tình.",
+        "en": "The owner of this noodle shop is very hospitable."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0681",
+    "hanzi": "劳动",
+    "pinyin": "láodòng",
+    "meaning": {
+      "vi": "lao động",
+      "en": "labor; physical work; work"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家一起参加劳动，打扫教室。",
+      "pinyin": "Dàjiā yìqǐ cānjiā láodòng, dǎsǎo jiàoshì.",
+      "meaning": {
+        "vi": "Mọi người cùng nhau tham gia lao động, dọn dẹp lớp học.",
+        "en": "Everyone pitched in together to clean the classroom."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0682",
+    "hanzi": "老公",
+    "pinyin": "lǎogōng",
+    "meaning": {
+      "vi": "chồng (thân mật)",
+      "en": "husband (colloquial)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她老公每天晚上都自己做饭。",
+      "pinyin": "Tā lǎogōng měitiān wǎnshang dōu zìjǐ zuòfàn.",
+      "meaning": {
+        "vi": "Chồng cô ấy tối nào cũng tự nấu cơm.",
+        "en": "Her husband cooks dinner himself every evening."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0683",
+    "hanzi": "姥姥",
+    "pinyin": "lǎolao",
+    "meaning": {
+      "vi": "bà ngoại",
+      "en": "maternal grandmother"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "暑假我打算去姥姥家住几天。",
+      "pinyin": "Shǔjià wǒ dǎsuàn qù lǎolao jiā zhù jǐ tiān.",
+      "meaning": {
+        "vi": "Kỳ nghỉ hè tôi định đến nhà bà ngoại ở vài ngày.",
+        "en": "During summer vacation I plan to stay at my maternal grandmother's house for a few days."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0684",
+    "hanzi": "老婆",
+    "pinyin": "lǎopo",
+    "meaning": {
+      "vi": "vợ (thân mật)",
+      "en": "wife (colloquial)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "下班后他先给老婆打了个电话。",
+      "pinyin": "Xiàbān hòu tā xiān gěi lǎopo dǎ le gè diànhuà.",
+      "meaning": {
+        "vi": "Sau khi tan làm, anh ấy gọi điện thoại cho vợ trước.",
+        "en": "After work he called his wife first."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0685",
+    "hanzi": "姥爷",
+    "pinyin": "lǎoye",
+    "meaning": {
+      "vi": "ông ngoại",
+      "en": "maternal grandfather"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "姥爷退休后每天去公园散步。",
+      "pinyin": "Lǎoye tuìxiū hòu měitiān qù gōngyuán sànbù.",
+      "meaning": {
+        "vi": "Sau khi nghỉ hưu, ông ngoại ngày nào cũng đi dạo ở công viên.",
+        "en": "After retiring, Grandpa takes a walk in the park every day."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0686",
+    "hanzi": "乐观",
+    "pinyin": "lèguān",
+    "meaning": {
+      "vi": "lạc quan",
+      "en": "optimistic"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "面对困难时我们要保持乐观。",
+      "pinyin": "Miànduì kùnnan shí wǒmen yào bǎochí lèguān.",
+      "meaning": {
+        "vi": "Khi đối mặt với khó khăn, chúng ta cần giữ tinh thần lạc quan.",
+        "en": "We should stay optimistic when facing difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0687",
+    "hanzi": "泪",
+    "pinyin": "lèi",
+    "meaning": {
+      "vi": "nước mắt",
+      "en": "tear; tears"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "听到这个消息，她流下了泪。",
+      "pinyin": "Tīngdào zhège xiāoxi, tā liúxià le lèi.",
+      "meaning": {
+        "vi": "Nghe thấy tin này, cô ấy đã rơi nước mắt.",
+        "en": "Upon hearing the news, she shed tears."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0688",
+    "hanzi": "类",
+    "pinyin": "lèi",
+    "meaning": {
+      "vi": "loại; nhóm; (lượng từ) loại",
+      "en": "kind; type; category"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老师把这些书分成了三大类。",
+      "pinyin": "Lǎoshī bǎ zhèxiē shū fēnchéng le sān dà lèi.",
+      "meaning": {
+        "vi": "Thầy giáo chia những cuốn sách này thành ba loại lớn.",
+        "en": "The teacher divided these books into three major categories."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0689",
+    "hanzi": "泪水",
+    "pinyin": "lèishuǐ",
+    "meaning": {
+      "vi": "nước mắt",
+      "en": "tear; tears"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "感动的泪水顺着她的脸流下来。",
+      "pinyin": "Gǎndòng de lèishuǐ shùnzhe tā de liǎn liú xiàlái.",
+      "meaning": {
+        "vi": "Những giọt nước mắt xúc động lăn dài trên khuôn mặt cô ấy.",
+        "en": "Tears of emotion rolled down her face."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0690",
+    "hanzi": "类似",
+    "pinyin": "lèisì",
+    "meaning": {
+      "vi": "tương tự; giống như",
+      "en": "similar; analogous"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我以前也遇到过类似的情况。",
+      "pinyin": "Wǒ yǐqián yě yùdào guo lèisì de qíngkuàng.",
+      "meaning": {
+        "vi": "Trước đây tôi cũng từng gặp tình huống tương tự.",
+        "en": "I have encountered a similar situation before as well."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0691",
+    "hanzi": "类型",
+    "pinyin": "lèixíng",
+    "meaning": {
+      "vi": "loại hình; kiểu loại",
+      "en": "type; kind; genre"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "你平时喜欢看什么类型的电影？",
+      "pinyin": "Nǐ píngshí xǐhuan kàn shénme lèixíng de diànyǐng?",
+      "meaning": {
+        "vi": "Bình thường bạn thích xem thể loại phim nào?",
+        "en": "What genre of movies do you usually like to watch?"
+      }
+    }
+  },
+  {
+    "id": "hsk5_0692",
+    "hanzi": "乐趣",
+    "pinyin": "lèqù",
+    "meaning": {
+      "vi": "niềm vui; thú vui",
+      "en": "delight; pleasure; joy"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "做饭对我来说是一种乐趣。",
+      "pinyin": "Zuòfàn duì wǒ láishuō shì yì zhǒng lèqù.",
+      "meaning": {
+        "vi": "Nấu ăn đối với tôi là một niềm vui.",
+        "en": "Cooking is a pleasure for me."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0693",
+    "hanzi": "梨",
+    "pinyin": "lí",
+    "meaning": {
+      "vi": "quả lê",
+      "en": "pear"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我买了一袋新鲜的梨。",
+      "pinyin": "Wǒ mǎi le yí dài xīnxiān de lí.",
+      "meaning": {
+        "vi": "Tôi đã mua một túi lê tươi.",
+        "en": "I bought a bag of fresh pears."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0694",
+    "hanzi": "力",
+    "pinyin": "lì",
+    "meaning": {
+      "vi": "lực; sức",
+      "en": "force; strength; power"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他使出全身的力才推开了门。",
+      "pinyin": "Tā shǐchū quánshēn de lì cái tuīkāi le mén.",
+      "meaning": {
+        "vi": "Anh ấy dốc hết sức toàn thân mới đẩy mở được cánh cửa.",
+        "en": "He used all his strength to push the door open."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0695",
+    "hanzi": "恋爱",
+    "pinyin": "liàn'ài",
+    "meaning": {
+      "vi": "yêu đương; tình yêu",
+      "en": "be in love; romantic relationship"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他们已经恋爱两年多了。",
+      "pinyin": "Tāmen yǐjīng liàn'ài liǎng nián duō le.",
+      "meaning": {
+        "vi": "Họ đã yêu nhau hơn hai năm rồi.",
+        "en": "They have been in love for over two years."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0696",
+    "hanzi": "量",
+    "pinyin": "liàng",
+    "meaning": {
+      "vi": "lượng; số lượng; mức",
+      "en": "amount; quantity; volume"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今年下雨的量比去年多了。",
+      "pinyin": "Jīnnián xiàyǔ de liàng bǐ qùnián duō le.",
+      "meaning": {
+        "vi": "Lượng mưa năm nay nhiều hơn năm ngoái.",
+        "en": "The amount of rainfall this year is greater than last year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0697",
+    "hanzi": "良好",
+    "pinyin": "liánghǎo",
+    "meaning": {
+      "vi": "tốt; tốt đẹp; khả quan",
+      "en": "good; favorable; well"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "从小养成良好习惯非常重要。",
+      "pinyin": "Cóngxiǎo yǎngchéng liánghǎo xíguàn fēicháng zhòngyào.",
+      "meaning": {
+        "vi": "Rèn luyện thói quen tốt từ nhỏ vô cùng quan trọng.",
+        "en": "Developing good habits from a young age is very important."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0698",
+    "hanzi": "粮食",
+    "pinyin": "liángshi",
+    "meaning": {
+      "vi": "lương thực",
+      "en": "grain; food supplies"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "农民今年收获了很多粮食。",
+      "pinyin": "Nóngmín jīnnián shōuhuò le hěn duō liángshi.",
+      "meaning": {
+        "vi": "Nông dân năm nay thu hoạch được rất nhiều lương thực.",
+        "en": "The farmers harvested a lot of grain this year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0699",
+    "hanzi": "联合",
+    "pinyin": "liánhé",
+    "meaning": {
+      "vi": "liên hợp; liên kết",
+      "en": "unite; combine; joint"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "三所大学联合举办了这次论坛。",
+      "pinyin": "Sān suǒ dàxué liánhé jǔbàn le zhè cì lùntán.",
+      "meaning": {
+        "vi": "Ba trường đại học liên kết tổ chức diễn đàn lần này.",
+        "en": "Three universities jointly hosted this forum."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0700",
+    "hanzi": "连接",
+    "pinyin": "liánjiē",
+    "meaning": {
+      "vi": "kết nối; nối liền",
+      "en": "connect; link; join"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这座大桥连接着两岸的城市。",
+      "pinyin": "Zhè zuò dàqiáo liánjiēzhe liǎng'àn de chéngshì.",
+      "meaning": {
+        "vi": "Cây cầu lớn này nối liền các thành phố hai bên bờ.",
+        "en": "This grand bridge connects the cities on both banks."
+      }
+    }
+  }
+]

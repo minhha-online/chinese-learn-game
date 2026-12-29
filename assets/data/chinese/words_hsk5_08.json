@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_0351",
+    "hanzi": "风俗",
+    "pinyin": "fēngsú",
+    "meaning": {
+      "vi": "phong tục; tập quán",
+      "en": "custom; social custom"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "出国旅游前，最好了解一下当地的风俗。",
+      "pinyin": "Chūguó lǚyóu qián, zuìhǎo liǎojiě yíxià dāngdì de fēngsú.",
+      "meaning": {
+        "vi": "Trước khi đi du lịch nước ngoài, tốt nhất nên tìm hiểu qua phong tục địa phương.",
+        "en": "Before traveling abroad, it is best to learn a bit about the local customs."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0352",
+    "hanzi": "风险",
+    "pinyin": "fēngxiǎn",
+    "meaning": {
+      "vi": "rủi ro; nguy cơ",
+      "en": "risk; hazard"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "任何投资都存在一定的风险。",
+      "pinyin": "Rènhé tóuzī dōu cúnzài yídìng de fēngxiǎn.",
+      "meaning": {
+        "vi": "Bất kỳ khoản đầu tư nào cũng tồn tại những rủi ro nhất định.",
+        "en": "Every investment carries a certain amount of risk."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0353",
+    "hanzi": "分类",
+    "pinyin": "fēnlèi",
+    "meaning": {
+      "vi": "phân loại",
+      "en": "to classify; to categorize; classification"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "现在很多城市都要求进行垃圾分类。",
+      "pinyin": "Xiànzài hěn duō chéngshì dōu yāoqiú jìnxíng lājī fēnlèi.",
+      "meaning": {
+        "vi": "Hiện nay nhiều thành phố đều yêu cầu thực hiện phân loại rác.",
+        "en": "Nowadays many cities require waste sorting."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0354",
+    "hanzi": "分离",
+    "pinyin": "fēnlí",
+    "meaning": {
+      "vi": "tách rời; chia lìa",
+      "en": "to separate; to part"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "科学实验把这两种物质分离开来。",
+      "pinyin": "Kēxué shíyàn bǎ zhè liǎng zhǒng wùzhì fēnlí kāilái.",
+      "meaning": {
+        "vi": "Thí nghiệm khoa học đã tách rời hai loại vật chất này ra.",
+        "en": "The scientific experiment separated these two substances."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0355",
+    "hanzi": "分配",
+    "pinyin": "fēnpèi",
+    "meaning": {
+      "vi": "phân phối; phân công",
+      "en": "to distribute; to assign; to allocate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "队长给每个人合理分配了任务。",
+      "pinyin": "Duìzhǎng gěi měi gè rén hélǐ fēnpèi le rènwu.",
+      "meaning": {
+        "vi": "Đội trưởng đã phân công nhiệm vụ hợp lý cho từng người.",
+        "en": "The team leader reasonably assigned tasks to everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0356",
+    "hanzi": "分手",
+    "pinyin": "fēnshǒu",
+    "meaning": {
+      "vi": "chia tay",
+      "en": "to break up; to part ways"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他们性格不合，去年决定分手了。",
+      "pinyin": "Tāmen xìnggé bùhé, qùnián juédìng fēnshǒu le.",
+      "meaning": {
+        "vi": "Tính cách họ không hợp nhau, năm ngoái đã quyết định chia tay rồi.",
+        "en": "They had incompatible personalities and decided to break up last year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0357",
+    "hanzi": "分析",
+    "pinyin": "fēnxī",
+    "meaning": {
+      "vi": "phân tích",
+      "en": "to analyze; analysis"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们需要仔细分析失败的原因。",
+      "pinyin": "Wǒmen xūyào zǐxì fēnxī shībài de yuányīn.",
+      "meaning": {
+        "vi": "Chúng ta cần phân tích kỹ nguyên nhân thất bại.",
+        "en": "We need to carefully analyze the reasons for failure."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0358",
+    "hanzi": "分享",
+    "pinyin": "fēnxiǎng",
+    "meaning": {
+      "vi": "chia sẻ",
+      "en": "to share"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她很喜欢在网上分享自己的学习经验。",
+      "pinyin": "Tā hěn xǐhuan zài wǎngshàng fēnxiǎng zìjǐ de xuéxí jīngyàn.",
+      "meaning": {
+        "vi": "Cô ấy rất thích chia sẻ kinh nghiệm học tập của mình trên mạng.",
+        "en": "She loves sharing her learning experiences online."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0359",
+    "hanzi": "否定",
+    "pinyin": "fǒudìng",
+    "meaning": {
+      "vi": "phủ định; bác bỏ",
+      "en": "to negate; to deny; negative"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他完全否定了我们提出的这个想法。",
+      "pinyin": "Tā wánquán fǒudìng le wǒmen tíchū de zhège xiǎngfǎ.",
+      "meaning": {
+        "vi": "Anh ấy hoàn toàn bác bỏ ý tưởng mà chúng tôi đưa ra.",
+        "en": "He completely rejected the idea we put forward."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0360",
+    "hanzi": "否认",
+    "pinyin": "fǒurèn",
+    "meaning": {
+      "vi": "phủ nhận; chối bỏ",
+      "en": "to deny"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "面对事实，他依然否认自己的错误。",
+      "pinyin": "Miànduì shìshí, tā yīrán fǒurèn zìjǐ de cuòwù.",
+      "meaning": {
+        "vi": "Đối mặt với sự thật, anh ấy vẫn phủ nhận lỗi lầm của mình.",
+        "en": "Faced with the facts, he still denied his mistake."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0361",
+    "hanzi": "扶",
+    "pinyin": "fú",
+    "meaning": {
+      "vi": "đỡ; dìu; vịn",
+      "en": "to support with the hand; to help (someone stand or walk)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他走过去，轻轻地扶起了摔倒的老人。",
+      "pinyin": "Tā zǒu guòqu, qīngqīng de fú qǐ le shuāidǎo de lǎorén.",
+      "meaning": {
+        "vi": "Anh ấy bước lại gần, nhẹ nhàng đỡ cụ già bị ngã dậy.",
+        "en": "He walked over and gently helped the fallen elderly person up."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0362",
+    "hanzi": "福",
+    "pinyin": "fú",
+    "meaning": {
+      "vi": "phúc; phúc lành; may mắn",
+      "en": "good fortune; blessing"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "春节时，家家户户都会在门上贴福字。",
+      "pinyin": "Chūnjié shí, jiājiā hùhù dōu huì zài ménshàng tiē fú zì.",
+      "meaning": {
+        "vi": "Vào dịp Tết Nguyên Đán, nhà nhà đều dán chữ Phúc lên cửa.",
+        "en": "During the Spring Festival, every household pastes the character for good fortune on the door."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0363",
+    "hanzi": "副",
+    "pinyin": "fù",
+    "meaning": {
+      "vi": "bộ; cặp (lượng từ cho kính, găng tay, bài)",
+      "en": "measure word for pairs or sets (glasses, gloves, cards)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我在网上买了一副新的太阳眼镜。",
+      "pinyin": "Wǒ zài wǎngshàng mǎi le yí fù xīn de tàiyáng yǎnjìng.",
+      "meaning": {
+        "vi": "Tôi đã mua một cặp kính râm mới trên mạng.",
+        "en": "I bought a new pair of sunglasses online."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0364",
+    "hanzi": "富",
+    "pinyin": "fù",
+    "meaning": {
+      "vi": "giàu; giàu có",
+      "en": "rich; wealthy"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他虽然不是很富，但生活过得很开心。",
+      "pinyin": "Tā suīrán bú shì hěn fù, dàn shēnghuó guò de hěn kāixīn.",
+      "meaning": {
+        "vi": "Tuy anh ấy không giàu lắm, nhưng sống rất vui vẻ.",
+        "en": "Although he is not very rich, he lives a very happy life."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0365",
+    "hanzi": "付出",
+    "pinyin": "fùchū",
+    "meaning": {
+      "vi": "bỏ ra; trả giá; cống hiến",
+      "en": "to pay (a price); to put in (effort); to devote"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "要想取得成功，必须付出很多努力。",
+      "pinyin": "Yào xiǎng qǔdé chénggōng, bìxū fùchū hěn duō nǔlì.",
+      "meaning": {
+        "vi": "Muốn đạt được thành công thì phải bỏ ra rất nhiều nỗ lực.",
+        "en": "To achieve success, you must put in a lot of effort."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0366",
+    "hanzi": "负担",
+    "pinyin": "fùdān",
+    "meaning": {
+      "vi": "gánh nặng; gánh vác; chịu nổi",
+      "en": "burden; to bear; to afford"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "减少作业可以减轻学生的学习负担。",
+      "pinyin": "Jiǎnshǎo zuòyè kěyǐ jiǎnqīng xuésheng de xuéxí fùdān.",
+      "meaning": {
+        "vi": "Giảm bài tập về nhà có thể làm nhẹ bớt gánh nặng học tập của học sinh.",
+        "en": "Reducing homework can lighten students' academic burden."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0367",
+    "hanzi": "夫妇",
+    "pinyin": "fūfù",
+    "meaning": {
+      "vi": "vợ chồng; cặp vợ chồng",
+      "en": "married couple; husband and wife"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "那对年轻夫妇刚搬进我们小区。",
+      "pinyin": "Nà duì niánqīng fūfù gāng bānjìn wǒmen xiǎoqū.",
+      "meaning": {
+        "vi": "Cặp vợ chồng trẻ đó mới chuyển vào khu dân cư của chúng tôi.",
+        "en": "That young couple just moved into our residential complex."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0368",
+    "hanzi": "妇女",
+    "pinyin": "fùnǚ",
+    "meaning": {
+      "vi": "phụ nữ",
+      "en": "women; woman"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "三月八日是国际妇女节。",
+      "pinyin": "Sān yuè bā rì shì Guójì Fùnǚjié.",
+      "meaning": {
+        "vi": "Ngày tám tháng ba là Ngày Quốc tế Phụ nữ.",
+        "en": "March 8 is International Women's Day."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0369",
+    "hanzi": "富有",
+    "pinyin": "fùyǒu",
+    "meaning": {
+      "vi": "giàu có; giàu (kinh nghiệm, ý nghĩa)",
+      "en": "rich; wealthy; full of (experience, meaning)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他是一名非常富有经验的医生。",
+      "pinyin": "Tā shì yì míng fēicháng fùyǒu jīngyàn de yīshēng.",
+      "meaning": {
+        "vi": "Ông ấy là một bác sĩ vô cùng giàu kinh nghiệm.",
+        "en": "He is a very experienced doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0370",
+    "hanzi": "复制",
+    "pinyin": "fùzhì",
+    "meaning": {
+      "vi": "sao chép; nhân bản",
+      "en": "to copy; to duplicate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请把这段文字复制粘贴到新文件里。",
+      "pinyin": "Qǐng bǎ zhè duàn wénzì fùzhì zhāntiē dào xīn wénjiàn lǐ.",
+      "meaning": {
+        "vi": "Hãy sao chép và dán đoạn văn bản này vào tệp mới.",
+        "en": "Please copy and paste this passage into a new file."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0371",
+    "hanzi": "服装",
+    "pinyin": "fúzhuāng",
+    "meaning": {
+      "vi": "quần áo; trang phục",
+      "en": "clothing; garments; apparel"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "街角新开了一家时尚服装店。",
+      "pinyin": "Jiējiǎo xīn kāi le yì jiā shíshàng fúzhuāngdiàn.",
+      "meaning": {
+        "vi": "Ở góc phố mới mở một cửa hàng quần áo thời trang.",
+        "en": "A trendy clothing store just opened on the street corner."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0372",
+    "hanzi": "盖",
+    "pinyin": "gài",
+    "meaning": {
+      "vi": "đậy; xây (nhà); đóng (dấu); nắp",
+      "en": "to cover; to build (a house); to stamp; lid"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们村里去年盖了几栋新房子。",
+      "pinyin": "Wǒmen cūnlǐ qùnián gài le jǐ dòng xīn fángzi.",
+      "meaning": {
+        "vi": "Năm ngoái trong làng chúng tôi đã xây mấy căn nhà mới.",
+        "en": "Several new houses were built in our village last year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0373",
+    "hanzi": "改革",
+    "pinyin": "gǎigé",
+    "meaning": {
+      "vi": "cải cách; sự cải cách",
+      "en": "to reform; reform"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "教育制度的改革受到了广泛关注。",
+      "pinyin": "Jiàoyù zhìdù de gǎigé shòudào le guǎngfàn guānzhù.",
+      "meaning": {
+        "vi": "Cuộc cải cách chế độ giáo dục đã nhận được sự quan tâm rộng rãi.",
+        "en": "The reform of the education system has received widespread attention."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0374",
+    "hanzi": "改进",
+    "pinyin": "gǎijìn",
+    "meaning": {
+      "vi": "cải tiến; hoàn thiện hơn",
+      "en": "to improve; improvement"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们需要不断改进工作方法，提高效率。",
+      "pinyin": "Wǒmen xūyào búduàn gǎijìn gōngzuò fāngfǎ, tígāo xiàolǜ.",
+      "meaning": {
+        "vi": "Chúng ta cần không ngừng cải tiến phương pháp làm việc để nâng cao hiệu quả.",
+        "en": "We need to continuously improve our working methods and increase efficiency."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0375",
+    "hanzi": "概括",
+    "pinyin": "gàikuò",
+    "meaning": {
+      "vi": "khái quát; tóm lược; tổng quát",
+      "en": "to summarize; to generalize; general"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请用一句话概括这篇文章的内容。",
+      "pinyin": "Qǐng yòng yí jù huà gàikuò zhè piān wénzhāng de nèiróng.",
+      "meaning": {
+        "vi": "Hãy dùng một câu để khái quát nội dung bài viết này.",
+        "en": "Please summarize the content of this article in one sentence."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0376",
+    "hanzi": "概念",
+    "pinyin": "gàiniàn",
+    "meaning": {
+      "vi": "khái niệm",
+      "en": "concept; notion"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他是个很有时间概念的人，从不迟到。",
+      "pinyin": "Tā shì gè hěn yǒu shíjiān gàiniàn de rén, cóng bù chídào.",
+      "meaning": {
+        "vi": "Anh ấy là người rất có ý thức về thời gian, chưa bao giờ đi muộn.",
+        "en": "He is someone with a strong sense of time and is never late."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0377",
+    "hanzi": "改善",
+    "pinyin": "gǎishàn",
+    "meaning": {
+      "vi": "cải thiện",
+      "en": "to improve; to make better"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "多运动可以明显改善睡眠质量。",
+      "pinyin": "Duō yùndòng kěyǐ míngxiǎn gǎishàn shuìmián zhìliàng.",
+      "meaning": {
+        "vi": "Tập thể dục nhiều có thể cải thiện rõ rệt chất lượng giấc ngủ.",
+        "en": "Exercising more can noticeably improve sleep quality."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0378",
+    "hanzi": "改天",
+    "pinyin": "gǎitiān",
+    "meaning": {
+      "vi": "hôm khác; dịp khác",
+      "en": "another day; some other time"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今天我有事，咱们改天再聚吧。",
+      "pinyin": "Jīntiān wǒ yǒushì, zánmen gǎitiān zài jù ba.",
+      "meaning": {
+        "vi": "Hôm nay tôi có việc rồi, chúng ta để hôm khác tụ tập nhé.",
+        "en": "I am busy today; let's get together another day."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0379",
+    "hanzi": "改正",
+    "pinyin": "gǎizhèng",
+    "meaning": {
+      "vi": "sửa; sửa chữa (lỗi sai)",
+      "en": "to correct; to amend (mistakes)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "发现错误以后，应该及时改正。",
+      "pinyin": "Fāxiàn cuòwù yǐhòu, yīnggāi jíshí gǎizhèng.",
+      "meaning": {
+        "vi": "Sau khi phát hiện lỗi sai, nên kịp thời sửa chữa.",
+        "en": "Once a mistake is discovered, it should be corrected promptly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0380",
+    "hanzi": "刚好",
+    "pinyin": "gānghǎo",
+    "meaning": {
+      "vi": "vừa đúng; đúng lúc; vừa khéo",
+      "en": "just right; just happen to; exactly"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我出门的时候，刚好遇到老朋友。",
+      "pinyin": "Wǒ chūmén de shíhou, gānghǎo yùdào lǎo péngyou.",
+      "meaning": {
+        "vi": "Lúc tôi ra ngoài, vừa đúng lúc gặp người bạn cũ.",
+        "en": "When I stepped out, I happened to run into an old friend."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0381",
+    "hanzi": "敢于",
+    "pinyin": "gǎnyú",
+    "meaning": {
+      "vi": "dám; mạnh dạn",
+      "en": "to dare to; to have the courage to"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们要敢于面对生活中的各种挑战。",
+      "pinyin": "Wǒmen yào gǎnyú miànduì shēnghuó zhōng de gè zhǒng tiǎozhàn.",
+      "meaning": {
+        "vi": "Chúng ta phải dám đối mặt với đủ loại thử thách trong cuộc sống.",
+        "en": "We should have the courage to face all kinds of challenges in life."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0382",
+    "hanzi": "搞",
+    "pinyin": "gǎo",
+    "meaning": {
+      "vi": "làm; xử lý; lo liệu (khẩu ngữ)",
+      "en": "to do; to manage; to work on (colloquial)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我还没搞清楚这件事是怎么发生的。",
+      "pinyin": "Wǒ hái méi gǎo qīngchu zhè jiàn shì shì zěnme fāshēng de.",
+      "meaning": {
+        "vi": "Tôi vẫn chưa làm rõ chuyện này đã xảy ra như thế nào.",
+        "en": "I still haven't figured out how this happened."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0383",
+    "hanzi": "告别",
+    "pinyin": "gàobié",
+    "meaning": {
+      "vi": "tạm biệt; từ biệt; chia tay",
+      "en": "to say goodbye; to bid farewell"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家站在车站挥手告别，很不舍得。",
+      "pinyin": "Dàjiā zhàn zài chēzhàn huīshǒu gàobié, hěn bù shěde.",
+      "meaning": {
+        "vi": "Mọi người đứng ở nhà ga vẫy tay tạm biệt, rất quyến luyến không nỡ rời.",
+        "en": "Everyone stood at the station waving goodbye, reluctant to part."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0384",
+    "hanzi": "高大",
+    "pinyin": "gāodà",
+    "meaning": {
+      "vi": "cao to; cao lớn; sừng sững",
+      "en": "tall and big; towering"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "那座高大的建筑是市图书馆。",
+      "pinyin": "Nà zuò gāodà de jiànzhù shì shì túshūguǎn.",
+      "meaning": {
+        "vi": "Tòa nhà cao lớn đó là thư viện thành phố.",
+        "en": "That towering building is the city library."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0385",
+    "hanzi": "高档",
+    "pinyin": "gāodàng",
+    "meaning": {
+      "vi": "cao cấp; sang trọng",
+      "en": "high-end; upscale; top-grade"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他请客户去了一家高档酒店吃饭。",
+      "pinyin": "Tā qǐng kèhù qù le yì jiā gāodàng jiǔdiàn chīfàn.",
+      "meaning": {
+        "vi": "Anh ấy mời khách hàng đến một khách sạn cao cấp ăn cơm.",
+        "en": "He invited the client to dine at an upscale hotel."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0386",
+    "hanzi": "高度",
+    "pinyin": "gāodù",
+    "meaning": {
+      "vi": "độ cao; mức độ cao; hết sức",
+      "en": "height; altitude; high degree; highly"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "政府高度重视环境保护问题。",
+      "pinyin": "Zhèngfǔ gāodù zhòngshì huánjìng bǎohù wèntí.",
+      "meaning": {
+        "vi": "Chính phủ hết sức coi trọng vấn đề bảo vệ môi trường.",
+        "en": "The government attaches great importance to environmental protection."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0387",
+    "hanzi": "高级",
+    "pinyin": "gāojí",
+    "meaning": {
+      "vi": "cao cấp; trình độ cao",
+      "en": "advanced; high-level; senior"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家公司正在招聘高级工程师。",
+      "pinyin": "Zhè jiā gōngsī zhèngzài zhāopìn gāojí gōngchéngshī.",
+      "meaning": {
+        "vi": "Công ty này đang tuyển dụng kỹ sư cao cấp.",
+        "en": "This company is recruiting senior engineers."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0388",
+    "hanzi": "高科技",
+    "pinyin": "gāokējì",
+    "meaning": {
+      "vi": "công nghệ cao",
+      "en": "high technology; high-tech"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "现在很多高科技产品进入了普通家庭。",
+      "pinyin": "Xiànzài hěn duō gāokējì chǎnpǐn jìnrù le pǔtōng jiātíng.",
+      "meaning": {
+        "vi": "Hiện nay nhiều sản phẩm công nghệ cao đã bước vào các gia đình bình thường.",
+        "en": "Nowadays many high-tech products have entered ordinary households."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0389",
+    "hanzi": "高效",
+    "pinyin": "gāoxiào",
+    "meaning": {
+      "vi": "hiệu quả cao; năng suất cao",
+      "en": "efficient; high-efficiency"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "合理安排时间能让我们高效工作。",
+      "pinyin": "Hélǐ ānpái shíjiān néng ràng wǒmen gāoxiào gōngzuò.",
+      "meaning": {
+        "vi": "Sắp xếp thời gian hợp lý có thể giúp chúng ta làm việc hiệu quả cao.",
+        "en": "Managing time reasonably enables us to work efficiently."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0390",
+    "hanzi": "隔",
+    "pinyin": "gé",
+    "meaning": {
+      "vi": "ngăn cách; cách (khoảng thời gian/không gian)",
+      "en": "to separate; to be separated by; at an interval of"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们俩隔着玻璃门互相招手。",
+      "pinyin": "Wǒmen liǎ gé zhe bōli mén hùxiāng zhāoshǒu.",
+      "meaning": {
+        "vi": "Hai chúng tôi cách nhau cánh cửa kính vẫy tay chào nhau.",
+        "en": "The two of us waved to each other through the glass door."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0391",
+    "hanzi": "个别",
+    "pinyin": "gèbié",
+    "meaning": {
+      "vi": "cá biệt; riêng lẻ; vài",
+      "en": "individual; isolated; exceptional"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "除了个别同学以外，大家都通过了考试。",
+      "pinyin": "Chúle gèbié tóngxué yǐwài, dàjiā dōu tōngguò le kǎoshì.",
+      "meaning": {
+        "vi": "Ngoài một vài bạn học cá biệt ra, mọi người đều vượt qua kỳ thi.",
+        "en": "Apart from a few individual classmates, everyone passed the exam."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0392",
+    "hanzi": "歌词",
+    "pinyin": "gēcí",
+    "meaning": {
+      "vi": "lời bài hát; ca từ",
+      "en": "lyrics"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这首歌的歌词写得非常感人。",
+      "pinyin": "Zhè shǒu gē de gēcí xiě de fēicháng gǎnrén.",
+      "meaning": {
+        "vi": "Lời của bài hát này viết rất cảm động.",
+        "en": "The lyrics of this song are very touching."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0393",
+    "hanzi": "各行各业",
+    "pinyin": "gèháng-gèyè",
+    "meaning": {
+      "vi": "mọi ngành nghề; các ngành các nghề",
+      "en": "all walks of life; every trade and profession"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "参加这次会议的人来自各行各业。",
+      "pinyin": "Cānjiā zhè cì huìyì de rén láizì gèháng-gèyè.",
+      "meaning": {
+        "vi": "Những người tham gia cuộc họp lần này đến từ mọi ngành nghề.",
+        "en": "The people attending this meeting come from all walks of life."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0394",
+    "hanzi": "根",
+    "pinyin": "gēn",
+    "meaning": {
+      "vi": "rễ; gốc; sợi, cây (lượng từ cho vật dài mảnh)",
+      "en": "root; measure word for long thin objects"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "地上有一根长长的白色绳子。",
+      "pinyin": "Dìshàng yǒu yì gēn chángcháng de báisè shéngzi.",
+      "meaning": {
+        "vi": "Trên đất có một sợi dây thừng dài màu trắng.",
+        "en": "There is a long white rope on the ground."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0395",
+    "hanzi": "根本",
+    "pinyin": "gēnběn",
+    "meaning": {
+      "vi": "căn bản; cơ bản; hoàn toàn không",
+      "en": "fundamental; basic; not at all; simply"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我说得那么快，他根本没听懂。",
+      "pinyin": "Wǒ shuō de nàme kuài, tā gēnběn méi tīngdǒng.",
+      "meaning": {
+        "vi": "Tôi nói nhanh như vậy, anh ấy hoàn toàn không nghe hiểu.",
+        "en": "I spoke so fast that he didn't understand at all."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0396",
+    "hanzi": "更换",
+    "pinyin": "gēnghuàn",
+    "meaning": {
+      "vi": "thay đổi; thay thế",
+      "en": "to replace; to change"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "遥控器没电了，需要更换新电池。",
+      "pinyin": "Yáokòngqì méi diàn le, xūyào gēnghuàn xīn diànchí.",
+      "meaning": {
+        "vi": "Điều khiển từ xa hết pin rồi, cần thay pin mới.",
+        "en": "The remote control is out of power and needs new batteries."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0397",
+    "hanzi": "更新",
+    "pinyin": "gēngxīn",
+    "meaning": {
+      "vi": "cập nhật; đổi mới",
+      "en": "to update; to renew"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请及时更新手机上的系统软件。",
+      "pinyin": "Qǐng jíshí gēngxīn shǒujī shàng de xìtǒng ruǎnjiàn.",
+      "meaning": {
+        "vi": "Vui lòng cập nhật kịp thời phần mềm hệ thống trên điện thoại.",
+        "en": "Please promptly update the system software on your phone."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0398",
+    "hanzi": "歌曲",
+    "pinyin": "gēqǔ",
+    "meaning": {
+      "vi": "bài hát; ca khúc",
+      "en": "song"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她正在听一首轻松的流行歌曲。",
+      "pinyin": "Tā zhèngzài tīng yì shǒu qīngsōng de liúxíng gēqǔ.",
+      "meaning": {
+        "vi": "Cô ấy đang nghe một bài hát nhạc nhẹ rất thư giãn.",
+        "en": "She is listening to a relaxing pop song."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0399",
+    "hanzi": "个人",
+    "pinyin": "gèrén",
+    "meaning": {
+      "vi": "cá nhân",
+      "en": "individual; personal"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "在网上填写表格时要保护个人信息。",
+      "pinyin": "Zài wǎngshàng tiánxiě biǎogé shí yào bǎohù gèrén xìnxī.",
+      "meaning": {
+        "vi": "Khi điền biểu mẫu trên mạng cần bảo vệ thông tin cá nhân.",
+        "en": "Protect your personal information when filling out forms online."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0400",
+    "hanzi": "格外",
+    "pinyin": "géwài",
+    "meaning": {
+      "vi": "đặc biệt; hơn hẳn; khác thường",
+      "en": "especially; extraordinarily"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "雨后的空气显得格外清新。",
+      "pinyin": "Yǔhòu de kōngqì xiǎnde géwài qīngxīn.",
+      "meaning": {
+        "vi": "Không khí sau cơn mưa trở nên đặc biệt trong lành.",
+        "en": "The air after the rain feels extraordinarily fresh."
+      }
+    }
+  }
+]

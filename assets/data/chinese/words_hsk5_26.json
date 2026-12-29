@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_1251",
+    "hanzi": "效率",
+    "pinyin": "xiàolǜ",
+    "meaning": {
+      "vi": "hiệu quả; hiệu suất",
+      "en": "efficiency"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "合理安排时间能提高学习效率。",
+      "pinyin": "Hélǐ ānpái shíjiān néng tígāo xuéxí xiàolǜ.",
+      "meaning": {
+        "vi": "Sắp xếp thời gian hợp lý có thể nâng cao hiệu quả học tập.",
+        "en": "Managing time well can improve study efficiency."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1252",
+    "hanzi": "消失",
+    "pinyin": "xiāoshī",
+    "meaning": {
+      "vi": "biến mất; tan biến",
+      "en": "disappear; vanish"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "太阳出来后，大雾很快就消失了。",
+      "pinyin": "Tàiyáng chūlái hòu, dà wù hěn kuài jiù xiāoshī le.",
+      "meaning": {
+        "vi": "Sau khi mặt trời mọc, sương mù dày đặc nhanh chóng tan biến.",
+        "en": "After the sun came out, the thick fog quickly disappeared."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1253",
+    "hanzi": "销售",
+    "pinyin": "xiāoshòu",
+    "meaning": {
+      "vi": "bán hàng; tiêu thụ",
+      "en": "sell; sales"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他的主要工作是负责产品销售。",
+      "pinyin": "Tā de zhǔyào gōngzuò shì fùzé chǎnpǐn xiāoshòu.",
+      "meaning": {
+        "vi": "Công việc chính của anh ấy là phụ trách bán sản phẩm.",
+        "en": "His main job is handling product sales."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1254",
+    "hanzi": "小型",
+    "pinyin": "xiǎoxíng",
+    "meaning": {
+      "vi": "cỡ nhỏ; quy mô nhỏ",
+      "en": "small-sized; small-scale"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "明天下午有一个小型会议。",
+      "pinyin": "Míngtiān xiàwǔ yǒu yígè xiǎoxíng huìyì.",
+      "meaning": {
+        "vi": "Chiều mai có một cuộc họp nhỏ.",
+        "en": "There is a small meeting tomorrow afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1255",
+    "hanzi": "小于",
+    "pinyin": "xiǎoyú",
+    "meaning": {
+      "vi": "nhỏ hơn; ít hơn",
+      "en": "less than; smaller than"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个数字明显小于我们的预期。",
+      "pinyin": "Zhège shùzì míngxiǎn xiǎoyú wǒmen de yùqī.",
+      "meaning": {
+        "vi": "Con số này rõ ràng nhỏ hơn dự đoán của chúng tôi.",
+        "en": "This figure is clearly smaller than we expected."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1256",
+    "hanzi": "下载",
+    "pinyin": "xiàzài",
+    "meaning": {
+      "vi": "tải xuống",
+      "en": "download"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我已经把资料下载到电脑里了。",
+      "pinyin": "Wǒ yǐjīng bǎ zīliào xiàzài dào diànnǎo lǐ le.",
+      "meaning": {
+        "vi": "Tôi đã tải tài liệu xuống máy tính rồi.",
+        "en": "I have already downloaded the file onto my computer."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1257",
+    "hanzi": "西餐",
+    "pinyin": "xīcān",
+    "meaning": {
+      "vi": "món Tây; đồ ăn phương Tây",
+      "en": "Western food"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "生日那天她请我去吃西餐。",
+      "pinyin": "Shēngrì nà tiān tā qǐng wǒ qù chī xīcān.",
+      "meaning": {
+        "vi": "Ngày sinh nhật cô ấy mời tôi đi ăn món Tây.",
+        "en": "On her birthday, she invited me to eat Western food."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1258",
+    "hanzi": "斜",
+    "pinyin": "xié",
+    "meaning": {
+      "vi": "nghiêng; chéo; xiên",
+      "en": "slanted; tilted; diagonal"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "墙上的那幅画挂得有点儿斜。",
+      "pinyin": "Qiáng shàng de nà fú huà guà de yǒudiǎnr xié.",
+      "meaning": {
+        "vi": "Bức tranh trên tường treo hơi nghiêng một chút.",
+        "en": "The painting on the wall is hanging a little crooked."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1259",
+    "hanzi": "协议",
+    "pinyin": "xiéyì",
+    "meaning": {
+      "vi": "thỏa thuận; hiệp định",
+      "en": "agreement; protocol"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "两家公司终于达成了合作协议。",
+      "pinyin": "Liǎng jiā gōngsī zhōngyú dáchéng le hézuò xiéyì.",
+      "meaning": {
+        "vi": "Hai công ty cuối cùng cũng đã đạt được thỏa thuận hợp tác.",
+        "en": "The two companies finally reached a cooperation agreement."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1260",
+    "hanzi": "写作",
+    "pinyin": "xiězuò",
+    "meaning": {
+      "vi": "viết lách; viết tác phẩm",
+      "en": "write; writing"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "多阅读能提高你的写作能力。",
+      "pinyin": "Duō yuèdú néng tígāo nǐ de xiězuò nénglì.",
+      "meaning": {
+        "vi": "Đọc nhiều có thể nâng cao khả năng viết của bạn.",
+        "en": "Reading more can improve your writing ability."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1261",
+    "hanzi": "吸管",
+    "pinyin": "xīguǎn",
+    "meaning": {
+      "vi": "ống hút",
+      "en": "drinking straw"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "服务员给我拿了一根纸吸管。",
+      "pinyin": "Fúwùyuán gěi wǒ ná le yì gēn zhǐ xīguǎn.",
+      "meaning": {
+        "vi": "Nhân viên phục vụ lấy cho tôi một cái ống hút giấy.",
+        "en": "The waiter brought me a paper straw."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1262",
+    "hanzi": "细节",
+    "pinyin": "xìjié",
+    "meaning": {
+      "vi": "chi tiết",
+      "en": "detail"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "做事情一定要注意这些小细节。",
+      "pinyin": "Zuò shìqing yídìng yào zhùyì zhèxiē xiǎo xìjié.",
+      "meaning": {
+        "vi": "Làm việc nhất định phải chú ý những chi tiết nhỏ này.",
+        "en": "When doing things, be sure to pay attention to these small details."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1263",
+    "hanzi": "戏剧",
+    "pinyin": "xìjù",
+    "meaning": {
+      "vi": "kịch nghệ; kịch",
+      "en": "drama; theater; play"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她大学学的是现代戏剧表演。",
+      "pinyin": "Tā dàxué xué de shì xiàndài xìjù biǎoyǎn.",
+      "meaning": {
+        "vi": "Hồi đại học cô ấy học biểu diễn kịch hiện đại.",
+        "en": "She studied modern drama performance in college."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1264",
+    "hanzi": "信封",
+    "pinyin": "xìnfēng",
+    "meaning": {
+      "vi": "phong bì",
+      "en": "envelope"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请把收信人的地址写在信封上。",
+      "pinyin": "Qǐng bǎ shōuxìnrén de dìzhǐ xiě zài xìnfēng shàng.",
+      "meaning": {
+        "vi": "Vui lòng viết địa chỉ người nhận lên phong bì.",
+        "en": "Please write the recipient's address on the envelope."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1265",
+    "hanzi": "行程",
+    "pinyin": "xíngchéng",
+    "meaning": {
+      "vi": "lịch trình; hành trình",
+      "en": "itinerary; trip; journey"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们已经确定了下周的旅游行程。",
+      "pinyin": "Wǒmen yǐjīng quèdìng le xià zhōu de lǚyóu xíngchéng.",
+      "meaning": {
+        "vi": "Chúng tôi đã chốt lịch trình du lịch tuần sau rồi.",
+        "en": "We have already finalized next week's travel itinerary."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1266",
+    "hanzi": "形成",
+    "pinyin": "xíngchéng",
+    "meaning": {
+      "vi": "hình thành",
+      "en": "form; take shape"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "每天早起已经形成了习惯。",
+      "pinyin": "Měitiān zǎoqǐ yǐjīng xíngchéng le xíguàn.",
+      "meaning": {
+        "vi": "Dậy sớm mỗi ngày đã hình thành thói quen rồi.",
+        "en": "Getting up early every day has become a habit."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1267",
+    "hanzi": "行动",
+    "pinyin": "xíngdòng",
+    "meaning": {
+      "vi": "hành động",
+      "en": "take action; act; action"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "光说不做不行，必须马上行动。",
+      "pinyin": "Guāng shuō bú zuò bùxíng, bìxū mǎshàng xíngdòng.",
+      "meaning": {
+        "vi": "Chỉ nói mà không làm thì không được, phải hành động ngay.",
+        "en": "Just talking without doing won't work; we must take action right away."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1268",
+    "hanzi": "行人",
+    "pinyin": "xíngrén",
+    "meaning": {
+      "vi": "người đi bộ",
+      "en": "pedestrian"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "开车转弯时一定要注意行人。",
+      "pinyin": "Kāichē zhuǎnwān shí yídìng yào zhùyì xíngrén.",
+      "meaning": {
+        "vi": "Khi lái xe rẽ nhất định phải chú ý người đi bộ.",
+        "en": "Be sure to watch out for pedestrians when turning while driving."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1269",
+    "hanzi": "形容",
+    "pinyin": "xíngróng",
+    "meaning": {
+      "vi": "miêu tả; hình dung",
+      "en": "describe"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "山顶的景色美得难以形容。",
+      "pinyin": "Shāndǐng de jǐngsè měi de nányǐ xíngróng.",
+      "meaning": {
+        "vi": "Cảnh sắc trên đỉnh núi đẹp đến mức khó tả.",
+        "en": "The view from the mountaintop is beautiful beyond description."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1270",
+    "hanzi": "形式",
+    "pinyin": "xíngshì",
+    "meaning": {
+      "vi": "hình thức",
+      "en": "form; format"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这次活动的举办形式很特别。",
+      "pinyin": "Zhè cì huódòng de jǔbàn xíngshì hěn tèbié.",
+      "meaning": {
+        "vi": "Hình thức tổ chức của hoạt động lần này rất đặc biệt.",
+        "en": "The format of this event is very special."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1271",
+    "hanzi": "形势",
+    "pinyin": "xíngshì",
+    "meaning": {
+      "vi": "tình hình; tình thế",
+      "en": "situation; circumstances"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家需要冷静分析当前的形势。",
+      "pinyin": "Dàjiā xūyào lěngjìng fēnxī dāngqián de xíngshì.",
+      "meaning": {
+        "vi": "Mọi người cần bình tĩnh phân tích tình hình hiện tại.",
+        "en": "Everyone needs to calmly analyze the current situation."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1272",
+    "hanzi": "行驶",
+    "pinyin": "xíngshǐ",
+    "meaning": {
+      "vi": "chạy (xe); lưu thông",
+      "en": "drive; travel (of a vehicle)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "雨天路滑，请减速行驶。",
+      "pinyin": "Yǔtiān lù huá, qǐng jiǎnsù xíngshǐ.",
+      "meaning": {
+        "vi": "Trời mưa đường trơn, vui lòng giảm tốc độ.",
+        "en": "The road is slippery in the rain; please slow down."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1273",
+    "hanzi": "行为",
+    "pinyin": "xíngwéi",
+    "meaning": {
+      "vi": "hành vi; cách cư xử",
+      "en": "behavior; conduct; action"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们每个人都要为自己的行为负责。",
+      "pinyin": "Wǒmen měi gè rén dōu yào wèi zìjǐ de xíngwéi fùzé.",
+      "meaning": {
+        "vi": "Mỗi người chúng ta đều phải chịu trách nhiệm về hành vi của mình.",
+        "en": "Each of us must take responsibility for our own behavior."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1274",
+    "hanzi": "形象",
+    "pinyin": "xíngxiàng",
+    "meaning": {
+      "vi": "hình ảnh; sinh động",
+      "en": "image; vivid"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他讲的故事生动又形象。",
+      "pinyin": "Tā jiǎng de gùshi shēngdòng yòu xíngxiàng.",
+      "meaning": {
+        "vi": "Câu chuyện anh ấy kể vừa sinh động vừa giàu hình ảnh.",
+        "en": "The story he told was both lively and vivid."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1275",
+    "hanzi": "幸运",
+    "pinyin": "xìngyùn",
+    "meaning": {
+      "vi": "may mắn; vận may",
+      "en": "lucky; fortunate; good luck"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "能认识你我感到非常幸运。",
+      "pinyin": "Néng rènshi nǐ wǒ gǎndào fēicháng xìngyùn.",
+      "meaning": {
+        "vi": "Có thể quen biết bạn tôi cảm thấy vô cùng may mắn.",
+        "en": "I feel very lucky to know you."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1276",
+    "hanzi": "性质",
+    "pinyin": "xìngzhì",
+    "meaning": {
+      "vi": "tính chất; bản chất",
+      "en": "nature; character; property"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这两个问题的性质完全不同。",
+      "pinyin": "Zhè liǎng gè wèntí de xìngzhì wánquán bùtóng.",
+      "meaning": {
+        "vi": "Tính chất của hai vấn đề này hoàn toàn khác nhau.",
+        "en": "The nature of these two problems is completely different."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1277",
+    "hanzi": "形状",
+    "pinyin": "xíngzhuàng",
+    "meaning": {
+      "vi": "hình dạng",
+      "en": "shape; form"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "天上的云有各种各样可爱的形状。",
+      "pinyin": "Tiānshàng de yún yǒu gèzhǒng-gèyàng kě'ài de xíngzhuàng.",
+      "meaning": {
+        "vi": "Mây trên trời có đủ mọi hình dạng đáng yêu.",
+        "en": "The clouds in the sky have all kinds of cute shapes."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1278",
+    "hanzi": "行走",
+    "pinyin": "xíngzǒu",
+    "meaning": {
+      "vi": "đi lại; bước đi",
+      "en": "walk; travel on foot"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老人的腿脚不太方便，行走很慢。",
+      "pinyin": "Lǎorén de tuǐjiǎo bútài fāngbiàn, xíngzǒu hěn màn.",
+      "meaning": {
+        "vi": "Chân tay cụ già không thuận tiện lắm, đi lại rất chậm.",
+        "en": "The elderly man has trouble with his legs and walks very slowly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1279",
+    "hanzi": "新郎",
+    "pinyin": "xīnláng",
+    "meaning": {
+      "vi": "chú rể",
+      "en": "groom; bridegroom"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "婚礼上新郎显得有点儿紧张。",
+      "pinyin": "Hūnlǐ shàng xīnláng xiǎnde yǒudiǎnr jǐnzhāng.",
+      "meaning": {
+        "vi": "Tại lễ cưới, chú rể trông có vẻ hơi hồi hộp.",
+        "en": "The groom looked a little nervous at the wedding."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1280",
+    "hanzi": "心理",
+    "pinyin": "xīnlǐ",
+    "meaning": {
+      "vi": "tâm lý",
+      "en": "psychology; mental state"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "考试前他的心理压力很大。",
+      "pinyin": "Kǎoshì qián tā de xīnlǐ yālì hěn dà.",
+      "meaning": {
+        "vi": "Trước kỳ thi áp lực tâm lý của anh ấy rất lớn.",
+        "en": "He is under a lot of psychological pressure before the exam."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1281",
+    "hanzi": "新娘",
+    "pinyin": "xīnniáng",
+    "meaning": {
+      "vi": "cô dâu",
+      "en": "bride"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今天的新娘笑得特别灿烂。",
+      "pinyin": "Jīntiān de xīnniáng xiào de tèbié cànlàn.",
+      "meaning": {
+        "vi": "Cô dâu hôm nay cười đặc biệt rạng rỡ.",
+        "en": "Today's bride is smiling especially brightly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1282",
+    "hanzi": "信任",
+    "pinyin": "xìnrèn",
+    "meaning": {
+      "vi": "tin tưởng; tín nhiệm",
+      "en": "trust; have confidence in"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "好朋友之间应该互相信任。",
+      "pinyin": "Hǎo péngyou zhījiān yīnggāi hùxiāng xìnrèn.",
+      "meaning": {
+        "vi": "Giữa những người bạn thân nên tin tưởng lẫn nhau.",
+        "en": "Good friends should trust each other."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1283",
+    "hanzi": "新人",
+    "pinyin": "xīnrén",
+    "meaning": {
+      "vi": "người mới; cặp đôi mới cưới",
+      "en": "newcomer; newlywed"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "部门里今天来了一位新人。",
+      "pinyin": "Bùmén lǐ jīntiān lái le yí wèi xīnrén.",
+      "meaning": {
+        "vi": "Hôm nay phòng ban có thêm một người mới.",
+        "en": "A newcomer joined the department today."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1284",
+    "hanzi": "欣赏",
+    "pinyin": "xīnshǎng",
+    "meaning": {
+      "vi": "thưởng thức; đánh giá cao",
+      "en": "appreciate; admire; enjoy"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "晚上我们喜欢坐在阳台上欣赏音乐。",
+      "pinyin": "Wǎnshang wǒmen xǐhuan zuò zài yángtái shàng xīnshǎng yīnyuè.",
+      "meaning": {
+        "vi": "Buổi tối chúng tôi thích ngồi ngoài ban công thưởng thức âm nhạc.",
+        "en": "In the evening we like sitting on the balcony enjoying music."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1285",
+    "hanzi": "心态",
+    "pinyin": "xīntài",
+    "meaning": {
+      "vi": "tâm thế; tâm trạng",
+      "en": "mindset; mentality; attitude"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "面对失败时要及时调整心态。",
+      "pinyin": "Miànduì shībài shí yào jíshí tiáozhěng xīntài.",
+      "meaning": {
+        "vi": "Khi đối mặt với thất bại cần kịp thời điều chỉnh tâm thế.",
+        "en": "When facing failure, adjust your mindset in time."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1286",
+    "hanzi": "新型",
+    "pinyin": "xīnxíng",
+    "meaning": {
+      "vi": "kiểu mới; loại mới",
+      "en": "new type; new model"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "科学家发明了一种新型材料。",
+      "pinyin": "Kēxuéjiā fāmíng le yì zhǒng xīnxíng cáiliào.",
+      "meaning": {
+        "vi": "Các nhà khoa học đã phát minh ra một loại vật liệu mới.",
+        "en": "Scientists invented a new type of material."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1287",
+    "hanzi": "信用",
+    "pinyin": "xìnyòng",
+    "meaning": {
+      "vi": "uy tín; tín dụng",
+      "en": "credit; trustworthiness"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "做生意最重要的是讲信用。",
+      "pinyin": "Zuò shēngyi zuì zhòngyào de shì jiǎng xìnyòng.",
+      "meaning": {
+        "vi": "Làm kinh doanh quan trọng nhất là giữ chữ tín.",
+        "en": "The most important thing in business is keeping your word."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1288",
+    "hanzi": "吸收",
+    "pinyin": "xīshōu",
+    "meaning": {
+      "vi": "hấp thụ; tiếp thu",
+      "en": "absorb; assimilate; take in"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "多吃蔬菜有助于吸收营养。",
+      "pinyin": "Duō chī shūcài yǒuzhù yú xīshōu yíngyǎng.",
+      "meaning": {
+        "vi": "Ăn nhiều rau xanh giúp cơ thể hấp thụ dinh dưỡng.",
+        "en": "Eating more vegetables helps absorb nutrients."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1289",
+    "hanzi": "系统",
+    "pinyin": "xìtǒng",
+    "meaning": {
+      "vi": "hệ thống; có hệ thống",
+      "en": "system; systematic"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "医院刚更新了新的管理系统。",
+      "pinyin": "Yīyuàn gāng gēngxīn le xīn de guǎnlǐ xìtǒng.",
+      "meaning": {
+        "vi": "Bệnh viện vừa cập nhật hệ thống quản lý mới.",
+        "en": "The hospital just updated its new management system."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1290",
+    "hanzi": "修改",
+    "pinyin": "xiūgǎi",
+    "meaning": {
+      "vi": "chỉnh sửa; sửa đổi",
+      "en": "revise; modify; edit"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请你再帮我修改一下这份文件。",
+      "pinyin": "Qǐng nǐ zài bāng wǒ xiūgǎi yíxià zhè fèn wénjiàn.",
+      "meaning": {
+        "vi": "Nhờ bạn chỉnh sửa giúp tôi tài liệu này thêm lần nữa.",
+        "en": "Please help me revise this document again."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1291",
+    "hanzi": "修建",
+    "pinyin": "xiūjiàn",
+    "meaning": {
+      "vi": "xây dựng; tu tạo",
+      "en": "build; construct"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "政府计划在这里修建一座大桥。",
+      "pinyin": "Zhèngfǔ jìhuà zài zhèlǐ xiūjiàn yí zuò dàqiáo.",
+      "meaning": {
+        "vi": "Chính phủ dự định xây dựng một cây cầu lớn ở đây.",
+        "en": "The government plans to build a large bridge here."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1292",
+    "hanzi": "休闲",
+    "pinyin": "xiūxián",
+    "meaning": {
+      "vi": "nghỉ ngơi; thư giãn",
+      "en": "leisure; relax; recreation"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "周末去爬山是很棒的休闲方式。",
+      "pinyin": "Zhōumò qù páshān shì hěn bàng de xiūxián fāngshì.",
+      "meaning": {
+        "vi": "Cuối tuần đi leo núi là cách thư giãn rất tuyệt.",
+        "en": "Hiking on the weekend is a great way to relax."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1293",
+    "hanzi": "西装",
+    "pinyin": "xīzhuāng",
+    "meaning": {
+      "vi": "bộ vest; đồ Âu phục",
+      "en": "Western-style suit; suit"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "爸爸参加重要会议时总穿西装。",
+      "pinyin": "Bàba cānjiā zhòngyào huìyì shí zǒng chuān xīzhuāng.",
+      "meaning": {
+        "vi": "Bố tôi luôn mặc vest khi tham dự cuộc họp quan trọng.",
+        "en": "Dad always wears a suit when attending important meetings."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1294",
+    "hanzi": "需",
+    "pinyin": "xū",
+    "meaning": {
+      "vi": "cần; yêu cầu",
+      "en": "need; require"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "参加面试需提前准备好简历。",
+      "pinyin": "Cānjiā miànshì xū tíqián zhǔnbèi hǎo jiǎnlì.",
+      "meaning": {
+        "vi": "Tham gia phỏng vấn cần chuẩn bị sẵn hồ sơ năng lực.",
+        "en": "Attending an interview requires preparing your résumé in advance."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1295",
+    "hanzi": "宣布",
+    "pinyin": "xuānbù",
+    "meaning": {
+      "vi": "tuyên bố; công bố",
+      "en": "announce; declare"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "经理刚刚宣布了比赛的结果。",
+      "pinyin": "Jīnglǐ gānggāng xuānbù le bǐsài de jiéguǒ.",
+      "meaning": {
+        "vi": "Quản lý vừa công bố kết quả cuộc thi.",
+        "en": "The manager just announced the results of the competition."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1296",
+    "hanzi": "宣传",
+    "pinyin": "xuānchuán",
+    "meaning": {
+      "vi": "tuyên truyền; quảng bá",
+      "en": "publicize; promote; propaganda"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家都在积极宣传环保活动。",
+      "pinyin": "Dàjiā dōu zài jījí xuānchuán huánbǎo huódòng.",
+      "meaning": {
+        "vi": "Mọi người đều đang tích cực quảng bá hoạt động bảo vệ môi trường.",
+        "en": "Everyone is actively promoting the environmental protection event."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1297",
+    "hanzi": "选手",
+    "pinyin": "xuǎnshǒu",
+    "meaning": {
+      "vi": "thí sinh; tuyển thủ",
+      "en": "contestant; player; athlete"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "所有参赛选手都已经准备好了。",
+      "pinyin": "Suǒyǒu cānsài xuǎnshǒu dōu yǐjīng zhǔnbèi hǎo le.",
+      "meaning": {
+        "vi": "Tất cả thí sinh tham gia đều đã sẵn sàng.",
+        "en": "All the participating contestants are ready."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1298",
+    "hanzi": "学分",
+    "pinyin": "xuéfēn",
+    "meaning": {
+      "vi": "tín chỉ (đại học)",
+      "en": "academic credit"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "你今年修满毕业要求的学分了吗？",
+      "pinyin": "Nǐ jīnnián xiūmǎn bìyè yāoqiú de xuéfēn le ma?",
+      "meaning": {
+        "vi": "Năm nay bạn đã tích lũy đủ số tín chỉ yêu cầu để tốt nghiệp chưa?",
+        "en": "Have you earned enough credits required to graduate this year?"
+      }
+    }
+  },
+  {
+    "id": "hsk5_1299",
+    "hanzi": "雪糕",
+    "pinyin": "xuěgāo",
+    "meaning": {
+      "vi": "kem que; kem",
+      "en": "popsicle; ice cream bar"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "夏天吃一根巧克力雪糕真舒服。",
+      "pinyin": "Xiàtiān chī yì gēn qiǎokèlì xuěgāo zhēn shūfu.",
+      "meaning": {
+        "vi": "Mùa hè ăn một cây kem sô-cô-la thật dễ chịu.",
+        "en": "Eating a chocolate ice cream bar in summer feels great."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1300",
+    "hanzi": "学科",
+    "pinyin": "xuékē",
+    "meaning": {
+      "vi": "môn học; ngành học",
+      "en": "academic subject; discipline"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "数学是一门非常重要的基础学科。",
+      "pinyin": "Shùxué shì yì mén fēicháng zhòngyào de jīchǔ xuékē.",
+      "meaning": {
+        "vi": "Toán học là một môn học cơ sở vô cùng quan trọng.",
+        "en": "Mathematics is a very important foundational subject."
+      }
+    }
+  }
+]

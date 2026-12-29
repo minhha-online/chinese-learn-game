@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_0951",
+    "hanzi": "上升",
+    "pinyin": "shàngshēng",
+    "meaning": {
+      "vi": "tăng lên; đi lên",
+      "en": "to rise; to go up; to ascend"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "最近天气变暖，气温明显上升了。",
+      "pinyin": "Zuìjìn tiānqì biàn nuǎn, qìwēn míngxiǎn shàngshēng le.",
+      "meaning": {
+        "vi": "Gần đây thời tiết ấm lên, nhiệt độ tăng lên rõ rệt.",
+        "en": "The weather has warmed up recently, and temperatures have clearly risen."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0952",
+    "hanzi": "商务",
+    "pinyin": "shāngwù",
+    "meaning": {
+      "vi": "thương mại; công vụ kinh doanh",
+      "en": "business; commercial affairs"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "爸爸下周要去北京参加商务会议。",
+      "pinyin": "Bàba xià zhōu yào qù Běijīng cānjiā shāngwù huìyì.",
+      "meaning": {
+        "vi": "Tuần sau bố phải đi Bắc Kinh tham gia cuộc họp thương mại.",
+        "en": "Dad is going to Beijing next week to attend a business meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0953",
+    "hanzi": "上下",
+    "pinyin": "shàngxià",
+    "meaning": {
+      "vi": "trên dưới; khoảng chừng",
+      "en": "up and down; top and bottom; around"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他看起来三十岁上下，其实已经四十了。",
+      "pinyin": "Tā kàn qǐlái sānshí suì shàngxià, qíshí yǐjīng sìshí le.",
+      "meaning": {
+        "vi": "Anh ấy trông khoảng trên dưới ba mươi tuổi, thật ra đã bốn mươi rồi.",
+        "en": "He looks around thirty years old, but he is actually already forty."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0954",
+    "hanzi": "商业",
+    "pinyin": "shāngyè",
+    "meaning": {
+      "vi": "thương mại; kinh doanh",
+      "en": "commerce; business; trade"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这条街现在成了当地最热闹的商业中心。",
+      "pinyin": "Zhè tiáo jiē xiànzài chéng le dāngdì zuì rènao de shāngyè zhōngxīn.",
+      "meaning": {
+        "vi": "Con phố này hiện nay đã trở thành trung tâm thương mại sầm uất nhất địa phương.",
+        "en": "This street has now become the liveliest commercial center in the area."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0955",
+    "hanzi": "上涨",
+    "pinyin": "shàngzhǎng",
+    "meaning": {
+      "vi": "tăng giá; tăng vọt",
+      "en": "to rise (in price or level); to go up"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今年夏天蔬菜的价格上涨了不少。",
+      "pinyin": "Jīnnián xiàtiān shūcài de jiàgé shàngzhǎng le bùshǎo.",
+      "meaning": {
+        "vi": "Mùa hè năm nay giá rau củ tăng lên không ít.",
+        "en": "Vegetable prices have risen quite a bit this summer."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0956",
+    "hanzi": "善良",
+    "pinyin": "shànliáng",
+    "meaning": {
+      "vi": "lương thiện; tốt bụng",
+      "en": "kind-hearted; good"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她是个非常善良、乐于助人的姑娘。",
+      "pinyin": "Tā shì ge fēicháng shànliáng, lèyú zhùrén de gūniang.",
+      "meaning": {
+        "vi": "Cô ấy là một cô gái rất lương thiện và hay giúp đỡ người khác.",
+        "en": "She is a very kind-hearted young woman who is eager to help others."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0957",
+    "hanzi": "山区",
+    "pinyin": "shānqū",
+    "meaning": {
+      "vi": "vùng núi; miền núi",
+      "en": "mountainous area; mountain region"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "政府为偏远山区修建了许多新学校。",
+      "pinyin": "Zhèngfǔ wèi piānyuǎn shānqū xiūjiàn le xǔduō xīn xuéxiào.",
+      "meaning": {
+        "vi": "Chính phủ đã xây dựng nhiều trường học mới cho vùng núi hẻo lánh.",
+        "en": "The government built many new schools for remote mountainous areas."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0958",
+    "hanzi": "善于",
+    "pinyin": "shànyú",
+    "meaning": {
+      "vi": "giỏi; khéo léo",
+      "en": "to be good at; to excel at"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她很善于倾听别人的意见。",
+      "pinyin": "Tā hěn shànyú qīngtīng biérén de yìjiàn.",
+      "meaning": {
+        "vi": "Cô ấy rất giỏi lắng nghe ý kiến của người khác.",
+        "en": "She is very good at listening to other people's opinions."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0959",
+    "hanzi": "扇子",
+    "pinyin": "shànzi",
+    "meaning": {
+      "vi": "cái quạt",
+      "en": "fan (handheld)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "天热时奶奶总爱摇着这把纸扇子。",
+      "pinyin": "Tiān rè shí nǎinai zǒng ài yáo zhe zhè bǎ zhǐ shànzi.",
+      "meaning": {
+        "vi": "Khi trời nóng bà nội luôn thích phe phẩy chiếc quạt giấy này.",
+        "en": "When it's hot, Grandma always likes fanning herself with this paper fan."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0960",
+    "hanzi": "烧",
+    "pinyin": "shāo",
+    "meaning": {
+      "vi": "đốt; nấu; sốt",
+      "en": "to burn; to boil; to cook; fever"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我先去厨房烧点儿开水给你泡茶。",
+      "pinyin": "Wǒ xiān qù chúfáng shāo diǎnr kāishuǐ gěi nǐ pào chá.",
+      "meaning": {
+        "vi": "Tôi vào bếp đun ít nước sôi pha trà cho bạn trước nhé.",
+        "en": "I'll go to the kitchen first to boil some water to make tea for you."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0961",
+    "hanzi": "烧烤",
+    "pinyin": "shāokǎo",
+    "meaning": {
+      "vi": "đồ nướng; nướng",
+      "en": "barbecue; BBQ"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "周末晚上我们打算去公园吃烧烤。",
+      "pinyin": "Zhōumò wǎnshang wǒmen dǎsuàn qù gōngyuán chī shāokǎo.",
+      "meaning": {
+        "vi": "Tối cuối tuần chúng tôi dự định ra công viên ăn đồ nướng.",
+        "en": "On the weekend evening, we plan to go to the park for barbecue."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0962",
+    "hanzi": "沙子",
+    "pinyin": "shāzi",
+    "meaning": {
+      "vi": "cát",
+      "en": "sand"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "一阵大风吹过来，眼睛里进了沙子。",
+      "pinyin": "Yí zhèn dà fēng chuī guòlái, yǎnjing lǐ jìn le shāzi.",
+      "meaning": {
+        "vi": "Một cơn gió lớn thổi tới, cát bay vào trong mắt rồi.",
+        "en": "A strong gust of wind blew by and sand got into my eyes."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0963",
+    "hanzi": "蛇",
+    "pinyin": "shé",
+    "meaning": {
+      "vi": "rắn",
+      "en": "snake"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "爬山时要小心草丛里的蛇。",
+      "pinyin": "Páshān shí yào xiǎoxīn cǎocóng lǐ de shé.",
+      "meaning": {
+        "vi": "Khi leo núi phải cẩn thận rắn trong bụi cỏ.",
+        "en": "When hiking, watch out for snakes in the bushes."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0964",
+    "hanzi": "设备",
+    "pinyin": "shèbèi",
+    "meaning": {
+      "vi": "thiết bị; trang thiết bị",
+      "en": "equipment; facilities; device"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家医院的医疗设备非常先进。",
+      "pinyin": "Zhè jiā yīyuàn de yīliáo shèbèi fēicháng xiānjìn.",
+      "meaning": {
+        "vi": "Thiết bị y tế của bệnh viện này rất hiện đại.",
+        "en": "The medical equipment at this hospital is very advanced."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0965",
+    "hanzi": "舍不得",
+    "pinyin": "shěbude",
+    "meaning": {
+      "vi": "không nỡ; tiếc",
+      "en": "to hate to part with; to be reluctant to"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我真的舍不得离开这座漂亮的城市。",
+      "pinyin": "Wǒ zhēn de shěbude líkāi zhè zuò piàoliang de chéngshì.",
+      "meaning": {
+        "vi": "Tôi thật sự không nỡ rời khỏi thành phố xinh đẹp này.",
+        "en": "I really can't bear to leave this beautiful city."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0966",
+    "hanzi": "舍得",
+    "pinyin": "shěde",
+    "meaning": {
+      "vi": "dám; nỡ; sẵn lòng bỏ",
+      "en": "to be willing to part with; not grudge"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "为了孩子的学习，父母舍得花钱。",
+      "pinyin": "Wèile háizi de xuéxí, fùmǔ shěde huā qián.",
+      "meaning": {
+        "vi": "Vì việc học của con cái, bố mẹ sẵn lòng chi tiền.",
+        "en": "Parents are willing to spend money for their children's education."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0967",
+    "hanzi": "设计",
+    "pinyin": "shèjì",
+    "meaning": {
+      "vi": "thiết kế",
+      "en": "to design; design"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这座桥是由一位年轻建筑师设计的。",
+      "pinyin": "Zhè zuò qiáo shì yóu yí wèi niánqīng jiànzhùshī shèjì de.",
+      "meaning": {
+        "vi": "Cây cầu này do một kiến trúc sư trẻ thiết kế.",
+        "en": "This bridge was designed by a young architect."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0968",
+    "hanzi": "设立",
+    "pinyin": "shèlì",
+    "meaning": {
+      "vi": "thiết lập; thành lập",
+      "en": "to establish; to set up"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "学校今年设立了新的奖学金项目。",
+      "pinyin": "Xuéxiào jīnnián shèlì le xīn de jiǎngxuéjīn xiàngmù.",
+      "meaning": {
+        "vi": "Năm nay nhà trường đã thiết lập chương trình học bổng mới.",
+        "en": "The school set up a new scholarship program this year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0969",
+    "hanzi": "伸",
+    "pinyin": "shēn",
+    "meaning": {
+      "vi": "vươn; duỗi",
+      "en": "to stretch; to extend"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请把手伸出来，我帮你量一下体温。",
+      "pinyin": "Qǐng bǎ shǒu shēn chūlái, wǒ bāng nǐ liáng yíxià tǐwēn.",
+      "meaning": {
+        "vi": "Xin hãy đưa tay ra, tôi giúp bạn đo nhiệt độ cơ thể.",
+        "en": "Please stretch out your hand so I can take your temperature."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0970",
+    "hanzi": "身材",
+    "pinyin": "shēncái",
+    "meaning": {
+      "vi": "dáng người; vóc dáng",
+      "en": "figure; build; stature"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他每天坚持跑步，身材保持得很好。",
+      "pinyin": "Tā měi tiān jiānchí pǎobù, shēncái bǎochí de hěn hǎo.",
+      "meaning": {
+        "vi": "Anh ấy kiên trì chạy bộ mỗi ngày nên giữ dáng người rất tốt.",
+        "en": "He keeps running every day and stays in great shape."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0971",
+    "hanzi": "深度",
+    "pinyin": "shēndù",
+    "meaning": {
+      "vi": "độ sâu; chuyên sâu",
+      "en": "depth; in-depth"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这篇文章对这个问题做了深度分析。",
+      "pinyin": "Zhè piān wénzhāng duì zhège wèntí zuò le shēndù fēnxī.",
+      "meaning": {
+        "vi": "Bài viết này đã phân tích chuyên sâu về vấn đề đó.",
+        "en": "This article provides an in-depth analysis of the issue."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0972",
+    "hanzi": "身份",
+    "pinyin": "shēnfèn",
+    "meaning": {
+      "vi": "thân phận; danh tính",
+      "en": "identity; status"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "进来登记前请先确认一下身份。",
+      "pinyin": "Jìnlái dēngjì qián qǐng xiān quèrèn yíxià shēnfèn.",
+      "meaning": {
+        "vi": "Trước khi vào đăng ký xin vui lòng xác nhận danh tính.",
+        "en": "Please verify your identity before coming in to register."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0973",
+    "hanzi": "胜",
+    "pinyin": "shèng",
+    "meaning": {
+      "vi": "thắng; chiến thắng",
+      "en": "to win; to defeat; victory"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们队以三比一胜了对手。",
+      "pinyin": "Wǒmen duì yǐ sān bǐ yī shèng le duìshǒu.",
+      "meaning": {
+        "vi": "Đội chúng tôi thắng đối thủ với tỷ số ba một.",
+        "en": "Our team defeated the opponent three to one."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0974",
+    "hanzi": "升",
+    "pinyin": "shēng",
+    "meaning": {
+      "vi": "tăng; lên; thăng",
+      "en": "to rise; to ascend; to promote"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "太阳慢慢从东边升起来了。",
+      "pinyin": "Tàiyáng mànmàn cóng dōngbian shēng qǐlái le.",
+      "meaning": {
+        "vi": "Mặt trời từ từ mọc lên từ phía đông.",
+        "en": "The sun slowly rose from the east."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0975",
+    "hanzi": "生产",
+    "pinyin": "shēngchǎn",
+    "meaning": {
+      "vi": "sản xuất",
+      "en": "to produce; to manufacture"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家工厂主要生产电子产品。",
+      "pinyin": "Zhè jiā gōngchǎng zhǔyào shēngchǎn diànzǐ chǎnpǐn.",
+      "meaning": {
+        "vi": "Nhà máy này chủ yếu sản xuất các sản phẩm điện tử.",
+        "en": "This factory mainly produces electronic products."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0976",
+    "hanzi": "生存",
+    "pinyin": "shēngcún",
+    "meaning": {
+      "vi": "sinh tồn; sống sót",
+      "en": "to survive; to exist"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "所有动物都需要干净的水才能生存。",
+      "pinyin": "Suǒyǒu dòngwù dōu xūyào gānjìng de shuǐ cái néng shēngcún.",
+      "meaning": {
+        "vi": "Tất cả động vật đều cần nước sạch mới có thể sinh tồn.",
+        "en": "All animals need clean water in order to survive."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0977",
+    "hanzi": "生动",
+    "pinyin": "shēngdòng",
+    "meaning": {
+      "vi": "sinh động",
+      "en": "vivid; lively"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老师讲的历史故事非常生动有趣。",
+      "pinyin": "Lǎoshī jiǎng de lìshǐ gùshi fēicháng shēngdòng yǒuqù.",
+      "meaning": {
+        "vi": "Câu chuyện lịch sử thầy giáo kể vô cùng sinh động và thú vị.",
+        "en": "The historical story told by the teacher was very vivid and interesting."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0978",
+    "hanzi": "省份",
+    "pinyin": "shěngfèn",
+    "meaning": {
+      "vi": "tỉnh",
+      "en": "province"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "中国南部有很多雨水丰富的省份。",
+      "pinyin": "Zhōngguó nánbù yǒu hěn duō yǔshuǐ fēngfù de shěngfèn.",
+      "meaning": {
+        "vi": "Miền nam Trung Quốc có rất nhiều tỉnh có lượng mưa dồi dào.",
+        "en": "Southern China has many provinces with abundant rainfall."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0979",
+    "hanzi": "省会",
+    "pinyin": "shěnghuì",
+    "meaning": {
+      "vi": "thủ phủ tỉnh; tỉnh lỵ",
+      "en": "provincial capital"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "南京是江苏省的省会城市。",
+      "pinyin": "Nánjīng shì Jiāngsū Shěng de shěnghuì chéngshì.",
+      "meaning": {
+        "vi": "Nam Kinh là thành phố thủ phủ của tỉnh Giang Tô.",
+        "en": "Nanjing is the provincial capital of Jiangsu Province."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0980",
+    "hanzi": "升级",
+    "pinyin": "shēngjí",
+    "meaning": {
+      "vi": "nâng cấp; thăng cấp",
+      "en": "to upgrade; to level up"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "手机系统升级后运行速度更快了。",
+      "pinyin": "Shǒujī xìtǒng shēngjí hòu yùnxíng sùdù gèng kuài le.",
+      "meaning": {
+        "vi": "Sau khi nâng cấp hệ thống, điện thoại chạy nhanh hơn nhiều.",
+        "en": "After the phone system upgrade, it runs much faster."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0981",
+    "hanzi": "胜利",
+    "pinyin": "shènglì",
+    "meaning": {
+      "vi": "thắng lợi; chiến thắng",
+      "en": "victory; to win; to triumph"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "经过努力，我们最终取得了胜利。",
+      "pinyin": "Jīngguò nǔlì, wǒmen zuìzhōng qǔdé le shènglì.",
+      "meaning": {
+        "vi": "Trải qua nỗ lực, cuối cùng chúng tôi đã giành được thắng lợi.",
+        "en": "Through hard work, we finally achieved victory."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0982",
+    "hanzi": "升温",
+    "pinyin": "shēngwēn",
+    "meaning": {
+      "vi": "tăng nhiệt; nóng lên",
+      "en": "to warm up; rise in temperature"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "明天开始天气逐渐升温，会暖和很多。",
+      "pinyin": "Míngtiān kāishǐ tiānqì zhújiàn shēngwēn, huì nuǎnhuo hěn duō.",
+      "meaning": {
+        "vi": "Bắt đầu từ ngày mai thời tiết dần tăng nhiệt, sẽ ấm lên nhiều.",
+        "en": "Starting tomorrow, the temperature will gradually rise and it will be much warmer."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0983",
+    "hanzi": "生物",
+    "pinyin": "shēngwù",
+    "meaning": {
+      "vi": "sinh vật; sinh học",
+      "en": "living thing; organism; biology"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "海洋里生活着各种各样的生物。",
+      "pinyin": "Hǎiyáng lǐ shēnghuó zhe gè zhǒng gè yàng de shēngwù.",
+      "meaning": {
+        "vi": "Trong đại dương có đủ loại sinh vật sinh sống.",
+        "en": "All kinds of living creatures live in the ocean."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0984",
+    "hanzi": "生肖",
+    "pinyin": "shēngxiào",
+    "meaning": {
+      "vi": "con giáp",
+      "en": "Chinese zodiac animal sign"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我属龙，你妈妈的生肖是什么？",
+      "pinyin": "Wǒ shǔ lóng, nǐ māma de shēngxiào shì shénme?",
+      "meaning": {
+        "vi": "Tôi tuổi rồng, con giáp của mẹ bạn là gì?",
+        "en": "My zodiac sign is the dragon; what is your mom's zodiac sign?"
+      }
+    }
+  },
+  {
+    "id": "hsk5_0985",
+    "hanzi": "生长",
+    "pinyin": "shēngzhǎng",
+    "meaning": {
+      "vi": "sinh trưởng; phát triển",
+      "en": "to grow"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这种花喜欢在温暖的地方生长。",
+      "pinyin": "Zhè zhǒng huā xǐhuan zài wēnnuǎn de dìfang shēngzhǎng.",
+      "meaning": {
+        "vi": "Loài hoa này thích sinh trưởng ở nơi ấm áp.",
+        "en": "This kind of flower likes to grow in warm places."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0986",
+    "hanzi": "深厚",
+    "pinyin": "shēnhòu",
+    "meaning": {
+      "vi": "sâu dày; sâu sắc",
+      "en": "deep; profound"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他们从小一起长大，感情十分深厚。",
+      "pinyin": "Tāmen cóngxiǎo yìqǐ zhǎngdà, gǎnqíng shífēn shēnhòu.",
+      "meaning": {
+        "vi": "Họ lớn lên cùng nhau từ nhỏ nên tình cảm vô cùng sâu sắc.",
+        "en": "They grew up together since childhood and share a very deep bond."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0987",
+    "hanzi": "神话",
+    "pinyin": "shénhuà",
+    "meaning": {
+      "vi": "thần thoại",
+      "en": "myth; mythology"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "弟弟非常爱看古代神话故事。",
+      "pinyin": "Dìdi fēicháng ài kàn gǔdài shénhuà gùshi.",
+      "meaning": {
+        "vi": "Em trai rất thích xem truyện thần thoại cổ đại.",
+        "en": "My younger brother loves reading ancient myths."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0988",
+    "hanzi": "深刻",
+    "pinyin": "shēnkè",
+    "meaning": {
+      "vi": "sâu sắc",
+      "en": "profound; deep"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这次旅行给我留下了深刻的印象。",
+      "pinyin": "Zhè cì lǚxíng gěi wǒ liúxià le shēnkè de yìnxiàng.",
+      "meaning": {
+        "vi": "Chuyến du lịch này đã để lại cho tôi ấn tượng sâu sắc.",
+        "en": "This trip left a deep impression on me."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0989",
+    "hanzi": "神秘",
+    "pinyin": "shénmì",
+    "meaning": {
+      "vi": "bí ẩn; thần bí",
+      "en": "mysterious"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "山顶上有一座古老而神秘的寺庙。",
+      "pinyin": "Shāndǐng shàng yǒu yí zuò gǔlǎo ér shénmì de sìmiào.",
+      "meaning": {
+        "vi": "Trên đỉnh núi có một ngôi chùa cổ kính và bí ẩn.",
+        "en": "On the mountaintop stands an ancient and mysterious temple."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0990",
+    "hanzi": "深入",
+    "pinyin": "shēnrù",
+    "meaning": {
+      "vi": "đi sâu; chuyên sâu",
+      "en": "to go deep into; in-depth; thorough"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "医生正在深入研究这个健康问题。",
+      "pinyin": "Yīshēng zhèngzài shēnrù yánjiū zhège jiànkāng wèntí.",
+      "meaning": {
+        "vi": "Bác sĩ đang nghiên cứu sâu về vấn đề sức khỏe này.",
+        "en": "Doctors are thoroughly studying this health issue."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0991",
+    "hanzi": "深远",
+    "pinyin": "shēnyuǎn",
+    "meaning": {
+      "vi": "sâu xa; sâu rộng",
+      "en": "far-reaching; profound"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老师的话对他产生了深远的影响。",
+      "pinyin": "Lǎoshī de huà duì tā chǎnshēng le shēnyuǎn de yǐngxiǎng.",
+      "meaning": {
+        "vi": "Lời nói của thầy giáo đã tạo ra ảnh hưởng sâu rộng đối với anh ấy.",
+        "en": "The teacher's words had a far-reaching influence on him."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0992",
+    "hanzi": "社区",
+    "pinyin": "shèqū",
+    "meaning": {
+      "vi": "khu dân cư; cộng đồng",
+      "en": "community; neighborhood"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们社区周末会组织打扫卫生活动。",
+      "pinyin": "Wǒmen shèqū zhōumò huì zǔzhī dǎsǎo wèishēng huódòng.",
+      "meaning": {
+        "vi": "Khu dân cư của chúng tôi sẽ tổ chức hoạt động dọn vệ sinh vào cuối tuần.",
+        "en": "Our neighborhood organizes a cleanup activity on the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0993",
+    "hanzi": "设施",
+    "pinyin": "shèshī",
+    "meaning": {
+      "vi": "cơ sở vật chất; tiện ích",
+      "en": "facilities; infrastructure"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个小区的健身设施非常齐全。",
+      "pinyin": "Zhège xiǎoqū de jiànshēn shèshī fēicháng qíquán.",
+      "meaning": {
+        "vi": "Cơ sở vật chất tập thể dục ở khu dân cư này rất đầy đủ.",
+        "en": "The fitness facilities in this residential compound are very complete."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0994",
+    "hanzi": "摄影",
+    "pinyin": "shèyǐng",
+    "meaning": {
+      "vi": "chụp ảnh; nhiếp ảnh",
+      "en": "photography; to take photos"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "哥哥很喜欢摄影，周末常去拍风景。",
+      "pinyin": "Gēge hěn xǐhuan shèyǐng, zhōumò cháng qù pāi fēngjǐng.",
+      "meaning": {
+        "vi": "Anh trai rất thích nhiếp ảnh, cuối tuần thường đi chụp phong cảnh.",
+        "en": "My older brother loves photography and often takes landscape photos on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0995",
+    "hanzi": "设置",
+    "pinyin": "shèzhì",
+    "meaning": {
+      "vi": "thiết lập; cài đặt",
+      "en": "to set up; to configure"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请为你的新账户设置一个安全的密码。",
+      "pinyin": "Qǐng wèi nǐ de xīn zhànghù shèzhì yí gè ānquán de mìmǎ.",
+      "meaning": {
+        "vi": "Xin hãy thiết lập một mật khẩu an toàn cho tài khoản mới của bạn.",
+        "en": "Please set up a secure password for your new account."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0996",
+    "hanzi": "式",
+    "pinyin": "shì",
+    "meaning": {
+      "vi": "kiểu; dạng; phong cách",
+      "en": "style; type; form"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我和朋友晚上想去吃中式晚餐。",
+      "pinyin": "Wǒ hé péngyou wǎnshang xiǎng qù chī Zhōngshì wǎncān.",
+      "meaning": {
+        "vi": "Tôi và bạn tối nay muốn đi ăn bữa tối kiểu Trung Quốc.",
+        "en": "My friend and I want to go out for a Chinese-style dinner tonight."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0997",
+    "hanzi": "诗",
+    "pinyin": "shī",
+    "meaning": {
+      "vi": "thơ; bài thơ",
+      "en": "poem; poetry"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这首古诗写得真美，我能背下来。",
+      "pinyin": "Zhè shǒu gǔshī xiě de zhēn měi, wǒ néng bèi xiàlái.",
+      "meaning": {
+        "vi": "Bài thơ cổ này viết thật hay, tôi có thể học thuộc lòng.",
+        "en": "This ancient poem is so beautifully written that I can memorize it."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0998",
+    "hanzi": "湿",
+    "pinyin": "shī",
+    "meaning": {
+      "vi": "ướt; ẩm",
+      "en": "wet; damp; humid"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "外面下大雨了，我的衣服全湿了。",
+      "pinyin": "Wàimiàn xià dà yǔ le, wǒ de yīfu quán shī le.",
+      "meaning": {
+        "vi": "Bên ngoài mưa to rồi, quần áo của tôi ướt hết cả.",
+        "en": "It is raining heavily outside, and my clothes are completely wet."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0999",
+    "hanzi": "时差",
+    "pinyin": "shíchā",
+    "meaning": {
+      "vi": "lệch giờ; độ chênh lệch múi giờ",
+      "en": "time difference; jet lag"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "北京和伦敦之间有八个小时的时差。",
+      "pinyin": "Běijīng hé Lúndūn zhījiān yǒu bā gè xiǎoshí de shíchā.",
+      "meaning": {
+        "vi": "Giữa Bắc Kinh và Luân Đôn có độ chênh lệch tám tiếng đồng hồ.",
+        "en": "There is an eight-hour time difference between Beijing and London."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1000",
+    "hanzi": "时常",
+    "pinyin": "shícháng",
+    "meaning": {
+      "vi": "thường xuyên; hay",
+      "en": "often; frequently"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他虽然住在国外，但时常给父母打电话。",
+      "pinyin": "Tā suīrán zhù zài guówài, dàn shícháng gěi fùmǔ dǎ diànhuà.",
+      "meaning": {
+        "vi": "Tuy anh ấy sống ở nước ngoài nhưng thường xuyên gọi điện cho bố mẹ.",
+        "en": "Although he lives abroad, he often calls his parents."
+      }
+    }
+  }
+]

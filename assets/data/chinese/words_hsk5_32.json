@@ -1,0 +1,740 @@
+[
+  {
+    "id": "hsk5_1551",
+    "hanzi": "主食",
+    "pinyin": "zhǔshí",
+    "meaning": {
+      "vi": "lương thực chính; món chính (cơm, mì)",
+      "en": "staple food"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "南方人通常以米饭为主食。",
+      "pinyin": "Nánfāngrén tōngcháng yǐ mǐfàn wéi zhǔshí.",
+      "meaning": {
+        "vi": "Người miền Nam thường lấy cơm làm lương thực chính.",
+        "en": "Southerners usually eat rice as their staple food."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1552",
+    "hanzi": "住宿",
+    "pinyin": "zhùsù",
+    "meaning": {
+      "vi": "lưu trú; ở trọ",
+      "en": "to stay (at a hotel/dorm); accommodation"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "公司为出差员工提供免费住宿。",
+      "pinyin": "Gōngsī wèi chūchāi yuángōng tígōng miǎnfèi zhùsù.",
+      "meaning": {
+        "vi": "Công ty cung cấp chỗ ở miễn phí cho nhân viên đi công tác.",
+        "en": "The company provides free accommodation for employees on business trips."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1553",
+    "hanzi": "主题",
+    "pinyin": "zhǔtí",
+    "meaning": {
+      "vi": "chủ đề",
+      "en": "theme; topic; subject"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今年活动的主题是保护环境。",
+      "pinyin": "Jīnnián huódòng de zhǔtí shì bǎohù huánjìng.",
+      "meaning": {
+        "vi": "Chủ đề của hoạt động năm nay là bảo vệ môi trường.",
+        "en": "The theme of this year's event is protecting the environment."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1554",
+    "hanzi": "主席",
+    "pinyin": "zhǔxí",
+    "meaning": {
+      "vi": "chủ tịch",
+      "en": "chairperson; president; chairman"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大会主席正在台上发表讲话。",
+      "pinyin": "Dàhuì zhǔxí zhèngzài táishàng fābiǎo jiǎnghuà.",
+      "meaning": {
+        "vi": "Chủ tịch đại hội đang phát biểu trên sân khấu.",
+        "en": "The conference chairperson is giving a speech on stage."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1555",
+    "hanzi": "住址",
+    "pinyin": "zhùzhǐ",
+    "meaning": {
+      "vi": "địa chỉ nhà; nơi ở",
+      "en": "residential address; home address"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请在这里填写您的家庭住址。",
+      "pinyin": "Qǐng zài zhèlǐ tiánxiě nín de jiātíng zhùzhǐ.",
+      "meaning": {
+        "vi": "Vui lòng điền địa chỉ nhà của quý khách vào đây.",
+        "en": "Please fill in your home address here."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1556",
+    "hanzi": "注重",
+    "pinyin": "zhùzhòng",
+    "meaning": {
+      "vi": "chú trọng; coi trọng",
+      "en": "to attach importance to; to emphasize; to focus on"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她平时非常注重饮食健康。",
+      "pinyin": "Tā píngshí fēicháng zhùzhòng yǐnshí jiànkāng.",
+      "meaning": {
+        "vi": "Ngày thường cô ấy rất chú trọng sức khỏe ăn uống.",
+        "en": "She usually pays great attention to a healthy diet."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1557",
+    "hanzi": "竹子",
+    "pinyin": "zhúzi",
+    "meaning": {
+      "vi": "cây tre",
+      "en": "bamboo"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大熊猫最喜欢吃新鲜的竹子。",
+      "pinyin": "Dàxióngmāo zuì xǐhuan chī xīnxiān de zhúzi.",
+      "meaning": {
+        "vi": "Gấu trúc lớn thích ăn tre tươi nhất.",
+        "en": "Giant pandas love eating fresh bamboo the most."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1558",
+    "hanzi": "紫",
+    "pinyin": "zǐ",
+    "meaning": {
+      "vi": "màu tím; tím",
+      "en": "purple; violet"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "妈妈在市场买了一串紫葡萄。",
+      "pinyin": "Māma zài shìchǎng mǎi le yí chuàn zǐ pútao.",
+      "meaning": {
+        "vi": "Mẹ mua một chùm nho tím ở chợ.",
+        "en": "Mom bought a bunch of purple grapes at the market."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1559",
+    "hanzi": "自从",
+    "pinyin": "zìcóng",
+    "meaning": {
+      "vi": "từ khi; kể từ khi",
+      "en": "ever since; since"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "自从毕业以后，我们很少见面。",
+      "pinyin": "Zìcóng bìyè yǐhòu, wǒmen hěn shǎo jiànmiàn.",
+      "meaning": {
+        "vi": "Từ khi tốt nghiệp đến nay, chúng tôi rất ít khi gặp nhau.",
+        "en": "Since graduating, we have rarely seen each other."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1560",
+    "hanzi": "自动",
+    "pinyin": "zìdòng",
+    "meaning": {
+      "vi": "tự động",
+      "en": "automatic; automatically"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "你走近时，这扇门会自动打开。",
+      "pinyin": "Nǐ zǒujìn shí, zhè shàn mén huì zìdòng dǎkāi.",
+      "meaning": {
+        "vi": "Khi bạn đi lại gần, cánh cửa này sẽ tự động mở ra.",
+        "en": "When you walk closer, this door will open automatically."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1561",
+    "hanzi": "资格",
+    "pinyin": "zīgé",
+    "meaning": {
+      "vi": "tư cách; điều kiện",
+      "en": "qualification; eligibility"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "经过努力，他终于获得了参赛资格。",
+      "pinyin": "Jīngguò nǔlì, tā zhōngyú huòdé le cānsài zīgé.",
+      "meaning": {
+        "vi": "Sau khi nỗ lực, cuối cùng anh ấy cũng đạt được tư cách tham gia thi đấu.",
+        "en": "Through hard work, he finally earned the qualification to compete."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1562",
+    "hanzi": "资金",
+    "pinyin": "zījīn",
+    "meaning": {
+      "vi": "vốn; nguồn vốn",
+      "en": "funds; capital"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "因为资金不足，这个项目暂停了。",
+      "pinyin": "Yīnwèi zījīn bùzú, zhège xiàngmù zàntíng le.",
+      "meaning": {
+        "vi": "Vì thiếu vốn nên dự án này đã tạm dừng rồi.",
+        "en": "Because of insufficient funds, this project has been suspended."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1563",
+    "hanzi": "自觉",
+    "pinyin": "zìjué",
+    "meaning": {
+      "vi": "tự giác; ý thức",
+      "en": "conscious; conscientious; on one's own initiative"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他每天都会自觉完成作业。",
+      "pinyin": "Tā měitiān dōu huì zìjué wánchéng zuòyè.",
+      "meaning": {
+        "vi": "Ngày nào em ấy cũng tự giác hoàn thành bài tập.",
+        "en": "He finishes his homework on his own initiative every day."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1564",
+    "hanzi": "字母",
+    "pinyin": "zìmǔ",
+    "meaning": {
+      "vi": "chữ cái",
+      "en": "letter (of an alphabet)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "弟弟正在学着写英文字母。",
+      "pinyin": "Dìdi zhèngzài xué zhe xiě Yīngwén zìmǔ.",
+      "meaning": {
+        "vi": "Em trai đang tập viết các chữ cái tiếng Anh.",
+        "en": "My younger brother is learning to write English letters."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1565",
+    "hanzi": "子女",
+    "pinyin": "zǐnǚ",
+    "meaning": {
+      "vi": "con cái",
+      "en": "children; sons and daughters"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "很多父母非常关心子女的教育。",
+      "pinyin": "Hěn duō fùmǔ fēicháng guānxīn zǐnǚ de jiàoyù.",
+      "meaning": {
+        "vi": "Rất nhiều bậc cha mẹ vô cùng quan tâm đến việc học hành của con cái.",
+        "en": "Many parents care deeply about their children's education."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1566",
+    "hanzi": "自身",
+    "pinyin": "zìshēn",
+    "meaning": {
+      "vi": "bản thân",
+      "en": "oneself; one's own; itself"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们应该不断提升自身能力。",
+      "pinyin": "Wǒmen yīnggāi búduàn tíshēng zìshēn nénglì.",
+      "meaning": {
+        "vi": "Chúng ta nên không ngừng nâng cao năng lực của bản thân.",
+        "en": "We should continuously improve our own abilities."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1567",
+    "hanzi": "姿势",
+    "pinyin": "zīshì",
+    "meaning": {
+      "vi": "tư thế",
+      "en": "posture; pose; position"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "走路时保持正确的姿势很重要。",
+      "pinyin": "Zǒulù shí bǎochí zhèngquè de zīshì hěn zhòngyào.",
+      "meaning": {
+        "vi": "Giữ tư thế đúng khi đi bộ là rất quan trọng.",
+        "en": "Keeping proper posture when walking is very important."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1568",
+    "hanzi": "咨询",
+    "pinyin": "zīxún",
+    "meaning": {
+      "vi": "tư vấn; hỏi ý kiến",
+      "en": "to consult; to inquire; consultation"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "如果有问题，你可以打电话咨询。",
+      "pinyin": "Rúguǒ yǒu wèntí, nǐ kěyǐ dǎ diànhuà zīxún.",
+      "meaning": {
+        "vi": "Nếu có thắc mắc, bạn có thể gọi điện thoại để được tư vấn.",
+        "en": "If you have any questions, you can call for a consultation."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1569",
+    "hanzi": "自由",
+    "pinyin": "zìyóu",
+    "meaning": {
+      "vi": "tự do",
+      "en": "free; freedom"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家可以自由选择自己喜欢的课程。",
+      "pinyin": "Dàjiā kěyǐ zìyóu xuǎnzé zìjǐ xǐhuan de kèchéng.",
+      "meaning": {
+        "vi": "Mọi người có thể tự do lựa chọn môn học mình thích.",
+        "en": "Everyone can freely choose the courses they like."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1570",
+    "hanzi": "资源",
+    "pinyin": "zīyuán",
+    "meaning": {
+      "vi": "tài nguyên",
+      "en": "resource; natural resources"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们都要爱护自然资源。",
+      "pinyin": "Wǒmen dōu yào àihù zìrán zīyuán.",
+      "meaning": {
+        "vi": "Tất cả chúng ta đều phải giữ gìn tài nguyên thiên nhiên.",
+        "en": "We all need to protect natural resources."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1571",
+    "hanzi": "总部",
+    "pinyin": "zǒngbù",
+    "meaning": {
+      "vi": "tổng bộ; trụ sở chính",
+      "en": "headquarters; head office"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家公司的总部设在北京。",
+      "pinyin": "Zhè jiā gōngsī de zǒngbù shè zài Běijīng.",
+      "meaning": {
+        "vi": "Trụ sở chính của công ty này đặt tại Bắc Kinh.",
+        "en": "This company's headquarters are located in Beijing."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1572",
+    "hanzi": "总共",
+    "pinyin": "zǒnggòng",
+    "meaning": {
+      "vi": "tổng cộng",
+      "en": "in total; altogether"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这些书总共花了一百二十元。",
+      "pinyin": "Zhèxiē shū zǒnggòng huā le yìbǎi èrshí yuán.",
+      "meaning": {
+        "vi": "Những cuốn sách này tổng cộng hết một trăm hai mươi tệ.",
+        "en": "These books cost one hundred and twenty yuan in total."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1573",
+    "hanzi": "综合",
+    "pinyin": "zōnghé",
+    "meaning": {
+      "vi": "tổng hợp",
+      "en": "to synthesize; comprehensive; integrated"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们需要综合考虑各方面的意见。",
+      "pinyin": "Wǒmen xūyào zōnghé kǎolǜ gè fāngmiàn de yìjiàn.",
+      "meaning": {
+        "vi": "Chúng ta cần xem xét tổng hợp ý kiến từ mọi phía.",
+        "en": "We need to take opinions from all sides into comprehensive consideration."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1574",
+    "hanzi": "总数",
+    "pinyin": "zǒngshù",
+    "meaning": {
+      "vi": "tổng số",
+      "en": "total; total number"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今年参加考试的学生总数增加了。",
+      "pinyin": "Jīnnián cānjiā kǎoshì de xuésheng zǒngshù zēngjiā le.",
+      "meaning": {
+        "vi": "Tổng số học sinh tham gia kỳ thi năm nay đã tăng lên.",
+        "en": "The total number of students taking the exam increased this year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1575",
+    "hanzi": "总体",
+    "pinyin": "zǒngtǐ",
+    "meaning": {
+      "vi": "tổng thể; nhìn chung",
+      "en": "overall; total; general"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这次演出的总体效果非常不错。",
+      "pinyin": "Zhè cì yǎnchū de zǒngtǐ xiàoguǒ fēicháng búcuò.",
+      "meaning": {
+        "vi": "Hiệu quả tổng thể của buổi biểu diễn lần này rất tốt.",
+        "en": "The overall effect of this performance was very good."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1576",
+    "hanzi": "总统",
+    "pinyin": "zǒngtǒng",
+    "meaning": {
+      "vi": "tổng thống",
+      "en": "president (of a republic)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "总统今天晚上将发表重要讲话。",
+      "pinyin": "Zǒngtǒng jīntiān wǎnshang jiāng fābiǎo zhòngyào jiǎnghuà.",
+      "meaning": {
+        "vi": "Tổng thống tối nay sẽ có bài phát biểu quan trọng.",
+        "en": "The president will deliver an important speech tonight."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1577",
+    "hanzi": "总之",
+    "pinyin": "zǒngzhī",
+    "meaning": {
+      "vi": "tóm lại; nói chung",
+      "en": "in short; in a word; anyway"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "天气不好，总之你路上小心。",
+      "pinyin": "Tiānqì bù hǎo, zǒngzhī nǐ lùshang xiǎoxīn.",
+      "meaning": {
+        "vi": "Thời tiết không đẹp, tóm lại đi đường bạn cẩn thận nhé.",
+        "en": "The weather is bad; anyway, be careful on the way."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1578",
+    "hanzi": "族",
+    "pinyin": "zú",
+    "meaning": {
+      "vi": "dân tộc; tộc (hậu tố)",
+      "en": "ethnic group; clan; tribe (suffix)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "中国是一个多民族的国家。",
+      "pinyin": "Zhōngguó shì yí gè duō mínzú de guójiā.",
+      "meaning": {
+        "vi": "Trung Quốc là một quốc gia đa dân tộc.",
+        "en": "China is a multi-ethnic country."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1579",
+    "hanzi": "组成",
+    "pinyin": "zǔchéng",
+    "meaning": {
+      "vi": "cấu thành; tạo thành",
+      "en": "to form; to make up; to compose"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们班由二十名学生组成。",
+      "pinyin": "Wǒmen bān yóu èrshí míng xuésheng zǔchéng.",
+      "meaning": {
+        "vi": "Lớp chúng tôi gồm có hai mươi học sinh.",
+        "en": "Our class is made up of twenty students."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1580",
+    "hanzi": "足够",
+    "pinyin": "zúgòu",
+    "meaning": {
+      "vi": "đủ; đầy đủ",
+      "en": "enough; sufficient"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们还有足够的时间准备比赛。",
+      "pinyin": "Wǒmen hái yǒu zúgòu de shíjiān zhǔnbèi bǐsài.",
+      "meaning": {
+        "vi": "Chúng ta vẫn còn đủ thời gian để chuẩn bị cho cuộc thi.",
+        "en": "We still have enough time to prepare for the competition."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1581",
+    "hanzi": "组合",
+    "pinyin": "zǔhé",
+    "meaning": {
+      "vi": "kết hợp; tổ hợp",
+      "en": "to combine; combination"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这种颜色组合看起来很舒服。",
+      "pinyin": "Zhè zhǒng yánsè zǔhé kàn qǐlai hěn shūfu.",
+      "meaning": {
+        "vi": "Sự kết hợp màu sắc này trông rất dễ chịu.",
+        "en": "This color combination looks very pleasant."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1582",
+    "hanzi": "醉",
+    "pinyin": "zuì",
+    "meaning": {
+      "vi": "say (rượu)",
+      "en": "drunk; intoxicated"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他喝得太多，已经有点儿醉了。",
+      "pinyin": "Tā hē de tài duō, yǐjīng yǒudiǎnr zuì le.",
+      "meaning": {
+        "vi": "Anh ấy uống nhiều quá, đã hơi say rồi.",
+        "en": "He drank too much and is already a little drunk."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1583",
+    "hanzi": "嘴巴",
+    "pinyin": "zuǐba",
+    "meaning": {
+      "vi": "miệng",
+      "en": "mouth"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "吃东西的时候请把嘴巴闭上。",
+      "pinyin": "Chī dōngxi de shíhou qǐng bǎ zuǐba bìshàng.",
+      "meaning": {
+        "vi": "Khi ăn xin hãy ngậm miệng lại.",
+        "en": "Please keep your mouth closed when eating."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1584",
+    "hanzi": "最初",
+    "pinyin": "zuìchū",
+    "meaning": {
+      "vi": "ban đầu; lúc đầu",
+      "en": "at first; initially; original"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "别忘了你最初的梦想。",
+      "pinyin": "Bié wàng le nǐ zuìchū de mèngxiǎng.",
+      "meaning": {
+        "vi": "Đừng quên ước mơ ban đầu của bạn.",
+        "en": "Don't forget your original dream."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1585",
+    "hanzi": "最佳",
+    "pinyin": "zuìjiā",
+    "meaning": {
+      "vi": "tốt nhất; tối ưu",
+      "en": "best; optimal"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "现在是去北京旅游的最佳季节。",
+      "pinyin": "Xiànzài shì qù Běijīng lǚyóu de zuìjiā jìjié.",
+      "meaning": {
+        "vi": "Bây giờ là mùa tốt nhất để đi du lịch Bắc Kinh.",
+        "en": "Now is the best season to travel to Beijing."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1586",
+    "hanzi": "租金",
+    "pinyin": "zūjīn",
+    "meaning": {
+      "vi": "tiền thuê",
+      "en": "rent; rental fee"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这套房子的租金每月三千元。",
+      "pinyin": "Zhè tào fángzi de zūjīn měi yuè sānqiān yuán.",
+      "meaning": {
+        "vi": "Tiền thuê căn hộ này mỗi tháng là ba nghìn tệ.",
+        "en": "The rent for this apartment is three thousand yuan per month."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1587",
+    "hanzi": "尊敬",
+    "pinyin": "zūnjìng",
+    "meaning": {
+      "vi": "tôn trọng; kính trọng",
+      "en": "to respect; to honor; respected"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们都非常尊敬这位老教师。",
+      "pinyin": "Wǒmen dōu fēicháng zūnjìng zhè wèi lǎo jiàoshī.",
+      "meaning": {
+        "vi": "Chúng tôi đều rất kính trọng vị giáo viên lớn tuổi này.",
+        "en": "We all deeply respect this senior teacher."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1588",
+    "hanzi": "遵守",
+    "pinyin": "zūnshǒu",
+    "meaning": {
+      "vi": "tuân thủ",
+      "en": "to obey; to observe; to abide by"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "每个人都应该遵守交通规则。",
+      "pinyin": "Měi gè rén dōu yīnggāi zūnshǒu jiāotōng guīzé.",
+      "meaning": {
+        "vi": "Mỗi người đều nên tuân thủ luật giao thông.",
+        "en": "Everyone should obey traffic rules."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1589",
+    "hanzi": "作出",
+    "pinyin": "zuòchū",
+    "meaning": {
+      "vi": "đưa ra (quyết định, đóng góp)",
+      "en": "to make (a decision, contribution, etc.)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他为团队作出了很大的贡献。",
+      "pinyin": "Tā wèi tuánduì zuòchū le hěn dà de gòngxiàn.",
+      "meaning": {
+        "vi": "Anh ấy đã có đóng góp rất lớn cho đội nhóm.",
+        "en": "He made a great contribution to the team."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1590",
+    "hanzi": "阻止",
+    "pinyin": "zǔzhǐ",
+    "meaning": {
+      "vi": "ngăn cản; ngăn chặn",
+      "en": "to prevent; to stop; to block"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大雨没能阻止大家按时出发。",
+      "pinyin": "Dàyǔ méi néng zǔzhǐ dàjiā ànshí chūfā.",
+      "meaning": {
+        "vi": "Cơn mưa lớn không thể ngăn cản mọi người xuất phát đúng giờ.",
+        "en": "The heavy rain couldn't stop everyone from setting off on time."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1591",
+    "hanzi": "组织",
+    "pinyin": "zǔzhī",
+    "meaning": {
+      "vi": "tổ chức",
+      "en": "to organize; organization"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "学校下周要组织一次春游活动。",
+      "pinyin": "Xuéxiào xià zhōu yào zǔzhī yí cì chūnyóu huódòng.",
+      "meaning": {
+        "vi": "Tuần sau trường học sẽ tổ chức một chuyến dã ngoại mùa xuân.",
+        "en": "The school will organize a spring outing next week."
+      }
+    }
+  }
+]

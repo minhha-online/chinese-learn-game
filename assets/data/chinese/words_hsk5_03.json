@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_0101",
+    "hanzi": "长处",
+    "pinyin": "chángchù",
+    "meaning": {
+      "vi": "ưu điểm, sở trường",
+      "en": "strength; strong point; merit"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "每个人都有自己的长处和短处。",
+      "pinyin": "Měi gè rén dōu yǒu zìjǐ de chángchù hé duǎnchù.",
+      "meaning": {
+        "vi": "Mỗi người đều có ưu điểm và nhược điểm riêng.",
+        "en": "Everyone has their own strengths and weaknesses."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0102",
+    "hanzi": "长度",
+    "pinyin": "chángdù",
+    "meaning": {
+      "vi": "độ dài, chiều dài",
+      "en": "length"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这条裤子的长度正合适。",
+      "pinyin": "Zhè tiáo kùzi de chángdù zhèng héshì.",
+      "meaning": {
+        "vi": "Độ dài của chiếc quần này vừa vặn.",
+        "en": "The length of these pants is just right."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0103",
+    "hanzi": "长久",
+    "pinyin": "chángjiǔ",
+    "meaning": {
+      "vi": "lâu dài, bền lâu",
+      "en": "long-lasting; lasting"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我希望我们的友谊能够长久。",
+      "pinyin": "Wǒ xīwàng wǒmen de yǒuyì nénggòu chángjiǔ.",
+      "meaning": {
+        "vi": "Tôi hy vọng tình bạn của chúng ta có thể bền lâu.",
+        "en": "I hope our friendship will last a long time."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0104",
+    "hanzi": "长期",
+    "pinyin": "chángqī",
+    "meaning": {
+      "vi": "lâu dài, dài hạn",
+      "en": "long-term; over a long period"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "学习语言需要长期坚持。",
+      "pinyin": "Xuéxí yǔyán xūyào chángqī jiānchí.",
+      "meaning": {
+        "vi": "Học ngôn ngữ cần kiên trì lâu dài.",
+        "en": "Learning a language requires long-term persistence."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0105",
+    "hanzi": "常识",
+    "pinyin": "chángshí",
+    "meaning": {
+      "vi": "kiến thức thường thức, kiến thức cơ bản",
+      "en": "common sense; general knowledge"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "多读书能学到很多生活常识。",
+      "pinyin": "Duō dúshū néng xuédào hěn duō shēnghuó chángshí.",
+      "meaning": {
+        "vi": "Đọc nhiều sách có thể học được rất nhiều kiến thức đời sống.",
+        "en": "Reading more books helps you learn a lot of everyday common sense."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0106",
+    "hanzi": "尝试",
+    "pinyin": "chángshì",
+    "meaning": {
+      "vi": "thử, thử nghiệm",
+      "en": "to try; to attempt"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们应该勇敢地尝试新方法。",
+      "pinyin": "Wǒmen yīnggāi yǒnggǎn de chángshì xīn fāngfǎ.",
+      "meaning": {
+        "vi": "Chúng ta nên dũng cảm thử phương pháp mới.",
+        "en": "We should bravely try new methods."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0107",
+    "hanzi": "场所",
+    "pinyin": "chǎngsuǒ",
+    "meaning": {
+      "vi": "địa điểm, nơi chốn",
+      "en": "place; venue; site"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "公共场所请不要大声说话。",
+      "pinyin": "Gōnggòng chǎngsuǒ qǐng búyào dàshēng shuōhuà.",
+      "meaning": {
+        "vi": "Ở nơi công cộng xin đừng nói chuyện lớn tiếng.",
+        "en": "Please do not speak loudly in public places."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0108",
+    "hanzi": "长途",
+    "pinyin": "chángtú",
+    "meaning": {
+      "vi": "đường dài",
+      "en": "long-distance"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "爸爸明天要坐长途汽车去上海。",
+      "pinyin": "Bàba míngtiān yào zuò chángtú qìchē qù Shànghǎi.",
+      "meaning": {
+        "vi": "Ngày mai bố phải đi xe khách đường dài đến Thượng Hải.",
+        "en": "Dad is taking a long-distance bus to Shanghai tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0109",
+    "hanzi": "长远",
+    "pinyin": "chángyuǎn",
+    "meaning": {
+      "vi": "lâu dài, xa rộng",
+      "en": "long-term; far-reaching"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "做决定要考虑长远的发展。",
+      "pinyin": "Zuò juédìng yào kǎolǜ chángyuǎn de fāzhǎn.",
+      "meaning": {
+        "vi": "Khi ra quyết định phải tính đến sự phát triển lâu dài.",
+        "en": "When making decisions, consider long-term development."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0110",
+    "hanzi": "产量",
+    "pinyin": "chǎnliàng",
+    "meaning": {
+      "vi": "sản lượng",
+      "en": "output; yield; production volume"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今年水果的产量比去年高。",
+      "pinyin": "Jīnnián shuǐguǒ de chǎnliàng bǐ qùnián gāo.",
+      "meaning": {
+        "vi": "Sản lượng trái cây năm nay cao hơn năm ngoái.",
+        "en": "This year's fruit output is higher than last year's."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0111",
+    "hanzi": "产品",
+    "pinyin": "chǎnpǐn",
+    "meaning": {
+      "vi": "sản phẩm",
+      "en": "product"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家公司的新产品卖得很好。",
+      "pinyin": "Zhè jiā gōngsī de xīn chǎnpǐn mài de hěn hǎo.",
+      "meaning": {
+        "vi": "Sản phẩm mới của công ty này bán rất chạy.",
+        "en": "This company's new product sells very well."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0112",
+    "hanzi": "产业",
+    "pinyin": "chǎnyè",
+    "meaning": {
+      "vi": "ngành, ngành công nghiệp, ngành nghề",
+      "en": "industry; sector"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "当地的旅游产业发展得很快。",
+      "pinyin": "Dāngdì de lǚyóu chǎnyè fāzhǎn de hěn kuài.",
+      "meaning": {
+        "vi": "Ngành du lịch địa phương phát triển rất nhanh.",
+        "en": "The local tourism industry is developing very fast."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0113",
+    "hanzi": "朝",
+    "pinyin": "cháo",
+    "meaning": {
+      "vi": "hướng về, quay về phía",
+      "en": "toward; facing"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他笑着朝我挥了挥手。",
+      "pinyin": "Tā xiàozhe cháo wǒ huī le huī shǒu.",
+      "meaning": {
+        "vi": "Anh ấy mỉm cười vẫy tay về phía tôi.",
+        "en": "He smiled and waved at me."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0114",
+    "hanzi": "吵",
+    "pinyin": "chǎo",
+    "meaning": {
+      "vi": "cãi nhau; ồn ào",
+      "en": "to quarrel; noisy"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "外面太吵了，请把窗户关上。",
+      "pinyin": "Wàimiàn tài chǎo le, qǐng bǎ chuānghu guānshàng.",
+      "meaning": {
+        "vi": "Bên ngoài ồn quá, làm ơn đóng cửa sổ lại.",
+        "en": "It's too noisy outside; please close the window."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0115",
+    "hanzi": "炒",
+    "pinyin": "chǎo",
+    "meaning": {
+      "vi": "xào, rang",
+      "en": "to stir-fry; to sauté"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "妈妈晚上给我做了炒鸡蛋。",
+      "pinyin": "Māma wǎnshang gěi wǒ zuò le chǎo jīdàn.",
+      "meaning": {
+        "vi": "Buổi tối mẹ làm món trứng xào cho tôi.",
+        "en": "Mom made scrambled eggs for me in the evening."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0116",
+    "hanzi": "超",
+    "pinyin": "chāo",
+    "meaning": {
+      "vi": "vượt, vượt quá; siêu",
+      "en": "to exceed; to surpass; super"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这次行李重量没有超标准。",
+      "pinyin": "Zhè cì xíngli zhòngliàng méiyǒu chāo biāozhǔn.",
+      "meaning": {
+        "vi": "Lần này trọng lượng hành lý không vượt mức quy định.",
+        "en": "This time the luggage weight did not exceed the limit."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0117",
+    "hanzi": "超出",
+    "pinyin": "chāochū",
+    "meaning": {
+      "vi": "vượt quá, vượt khỏi",
+      "en": "to exceed; to go beyond"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个月花的钱已经超出预算了。",
+      "pinyin": "Zhè gè yuè huā de qián yǐjīng chāochū yùsuàn le.",
+      "meaning": {
+        "vi": "Tiền tiêu tháng này đã vượt quá ngân sách rồi.",
+        "en": "This month's spending has already exceeded the budget."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0118",
+    "hanzi": "超级",
+    "pinyin": "chāojí",
+    "meaning": {
+      "vi": "cực kỳ, siêu, siêu cấp",
+      "en": "super; ultra"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "周末这个超级市场人特别多。",
+      "pinyin": "Zhōumò zhè gè chāojí shìchǎng rén tèbié duō.",
+      "meaning": {
+        "vi": "Cuối tuần siêu thị này đông người lắm.",
+        "en": "This supermarket is especially crowded on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0119",
+    "hanzi": "超速",
+    "pinyin": "chāosù",
+    "meaning": {
+      "vi": "chạy quá tốc độ",
+      "en": "to speed; to exceed the speed limit"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "开车时千万不要超速行驶。",
+      "pinyin": "Kāichē shí qiānwàn búyào chāosù xíngshǐ.",
+      "meaning": {
+        "vi": "Khi lái xe tuyệt đối đừng chạy quá tốc độ.",
+        "en": "Never speed while driving."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0120",
+    "hanzi": "叉子",
+    "pinyin": "chāzi",
+    "meaning": {
+      "vi": "cái nĩa, cái dĩa",
+      "en": "fork"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请帮我拿一把干净的叉子。",
+      "pinyin": "Qǐng bāng wǒ ná yì bǎ gānjìng de chāzi.",
+      "meaning": {
+        "vi": "Làm ơn lấy giúp tôi một cái nĩa sạch.",
+        "en": "Please get me a clean fork."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0121",
+    "hanzi": "彻底",
+    "pinyin": "chèdǐ",
+    "meaning": {
+      "vi": "triệt để, hoàn toàn",
+      "en": "thorough; complete"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们要把房间彻底打扫干净。",
+      "pinyin": "Wǒmen yào bǎ fángjiān chèdǐ dǎsǎo gānjìng.",
+      "meaning": {
+        "vi": "Chúng ta cần dọn dẹp căn phòng thật sạch sẽ.",
+        "en": "We need to clean the room thoroughly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0122",
+    "hanzi": "车祸",
+    "pinyin": "chēhuò",
+    "meaning": {
+      "vi": "tai nạn xe cộ, tai nạn giao thông",
+      "en": "car accident; traffic accident"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "昨晚这条路上发生了一起车祸。",
+      "pinyin": "Zuówǎn zhè tiáo lùshàng fāshēng le yì qǐ chēhuò.",
+      "meaning": {
+        "vi": "Tối qua trên con đường này đã xảy ra một vụ tai nạn xe.",
+        "en": "A car accident happened on this road last night."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0123",
+    "hanzi": "车库",
+    "pinyin": "chēkù",
+    "meaning": {
+      "vi": "nhà để xe, gara",
+      "en": "garage"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我把车停在了地下车库里。",
+      "pinyin": "Wǒ bǎ chē tíng zài le dìxià chēkù lǐ.",
+      "meaning": {
+        "vi": "Tôi đã đỗ xe trong gara dưới tầng hầm.",
+        "en": "I parked the car in the underground garage."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0124",
+    "hanzi": "车辆",
+    "pinyin": "chēliàng",
+    "meaning": {
+      "vi": "xe cộ, phương tiện giao thông",
+      "en": "vehicles; traffic"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "下班时间路上的车辆很多。",
+      "pinyin": "Xiàbān shíjiān lùshàng de chēliàng hěn duō.",
+      "meaning": {
+        "vi": "Giờ tan làm xe cộ trên đường rất đông.",
+        "en": "There are many vehicles on the road at rush hour."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0125",
+    "hanzi": "沉",
+    "pinyin": "chén",
+    "meaning": {
+      "vi": "chìm; nặng, nặng nề",
+      "en": "to sink; heavy; deep"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大石块扔进水里马上沉下去了。",
+      "pinyin": "Dà shíkuài rēng jìn shuǐ lǐ mǎshàng chén xiàqù le.",
+      "meaning": {
+        "vi": "Tảng đá lớn ném xuống nước lập tức chìm xuống.",
+        "en": "The big stone sank right away when thrown into the water."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0126",
+    "hanzi": "称",
+    "pinyin": "chēng",
+    "meaning": {
+      "vi": "gọi, gọi là; tự xưng; cân (đo trọng lượng)",
+      "en": "to call; to address as; to claim; to weigh"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家都亲切地称他为王老师。",
+      "pinyin": "Dàjiā dōu qīnqiè de chēng tā wéi Wáng lǎoshī.",
+      "meaning": {
+        "vi": "Mọi người đều thân mật gọi ông ấy là thầy Vương.",
+        "en": "Everyone warmly calls him Teacher Wang."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0127",
+    "hanzi": "成本",
+    "pinyin": "chéngběn",
+    "meaning": {
+      "vi": "chi phí, giá thành",
+      "en": "cost; production cost"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "公司正在想办法降低生产成本。",
+      "pinyin": "Gōngsī zhèngzài xiǎng bànfǎ jiàngdī shēngchǎn chéngběn.",
+      "meaning": {
+        "vi": "Công ty đang tìm cách giảm chi phí sản xuất.",
+        "en": "The company is trying to find ways to lower production costs."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0128",
+    "hanzi": "承担",
+    "pinyin": "chéngdān",
+    "meaning": {
+      "vi": "gánh vác, chịu trách nhiệm",
+      "en": "to bear; to undertake; to assume"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "犯了错误就要勇敢承担责任。",
+      "pinyin": "Fàn le cuòwù jiù yào yǒnggǎn chéngdān zérèn.",
+      "meaning": {
+        "vi": "Phạm lỗi thì phải dũng cảm chịu trách nhiệm.",
+        "en": "If you make a mistake, you should bravely take responsibility."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0129",
+    "hanzi": "程度",
+    "pinyin": "chéngdù",
+    "meaning": {
+      "vi": "mức độ, trình độ",
+      "en": "degree; extent; level"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他的中文程度进步得非常快。",
+      "pinyin": "Tā de Zhōngwén chéngdù jìnbù de fēicháng kuài.",
+      "meaning": {
+        "vi": "Trình độ tiếng Trung của anh ấy tiến bộ rất nhanh.",
+        "en": "His Chinese level has improved very quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0130",
+    "hanzi": "成分",
+    "pinyin": "chéngfèn",
+    "meaning": {
+      "vi": "thành phần",
+      "en": "ingredient; component"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "买食品时我会看一下营养成分。",
+      "pinyin": "Mǎi shípǐn shí wǒ huì kàn yíxià yíngyǎng chéngfèn.",
+      "meaning": {
+        "vi": "Khi mua thực phẩm tôi sẽ xem qua thành phần dinh dưỡng.",
+        "en": "When buying food, I check the nutrition ingredients."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0131",
+    "hanzi": "成果",
+    "pinyin": "chéngguǒ",
+    "meaning": {
+      "vi": "thành quả, kết quả đạt được",
+      "en": "result; achievement; outcome"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家都很尊重别人的劳动成果。",
+      "pinyin": "Dàjiā dōu hěn zūnzhòng biérén de láodòng chéngguǒ.",
+      "meaning": {
+        "vi": "Mọi người đều rất tôn trọng thành quả lao động của người khác.",
+        "en": "Everyone respects the fruits of others' labor."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0132",
+    "hanzi": "成就",
+    "pinyin": "chéngjiù",
+    "meaning": {
+      "vi": "thành tựu; đạt được thành tựu",
+      "en": "achievement; accomplishment; to achieve"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她在科学研究上取得了很大成就。",
+      "pinyin": "Tā zài kēxué yánjiū shàng qǔdé le hěn dà chéngjiù.",
+      "meaning": {
+        "vi": "Cô ấy đã đạt được thành tựu lớn trong nghiên cứu khoa học.",
+        "en": "She has made great achievements in scientific research."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0133",
+    "hanzi": "成立",
+    "pinyin": "chénglì",
+    "meaning": {
+      "vi": "thành lập; có cơ sở",
+      "en": "to establish; to found; to hold true"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们学校去年成立了足球队。",
+      "pinyin": "Wǒmen xuéxiào qùnián chénglì le zúqiúduì.",
+      "meaning": {
+        "vi": "Trường chúng tôi năm ngoái đã thành lập đội bóng đá.",
+        "en": "Our school established a soccer team last year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0134",
+    "hanzi": "成年",
+    "pinyin": "chéngnián",
+    "meaning": {
+      "vi": "thành niên, đủ tuổi trưởng thành",
+      "en": "to come of age; adult"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他明年就满十八岁成年了。",
+      "pinyin": "Tā míngnián jiù mǎn shíbā suì chéngnián le.",
+      "meaning": {
+        "vi": "Sang năm anh ấy đủ mười tám tuổi, thành người trưởng thành rồi.",
+        "en": "He will turn eighteen and come of age next year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0135",
+    "hanzi": "城区",
+    "pinyin": "chéngqū",
+    "meaning": {
+      "vi": "khu đô thị, nội thành",
+      "en": "urban area; city district"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "新修的地铁站就在中心城区。",
+      "pinyin": "Xīn xiū de dìtiězhàn jiù zài zhōngxīn chéngqū.",
+      "meaning": {
+        "vi": "Ga tàu điện ngầm mới xây nằm ngay khu trung tâm thành phố.",
+        "en": "The newly built subway station is right in the central urban area."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0136",
+    "hanzi": "成人",
+    "pinyin": "chéngrén",
+    "meaning": {
+      "vi": "người lớn, người trưởng thành",
+      "en": "adult; grown-up"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这张电影票是成人的价格。",
+      "pinyin": "Zhè zhāng diànyǐngpiào shì chéngrén de jiàgé.",
+      "meaning": {
+        "vi": "Vé xem phim này là giá dành cho người lớn.",
+        "en": "This movie ticket is priced for adults."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0137",
+    "hanzi": "承认",
+    "pinyin": "chéngrèn",
+    "meaning": {
+      "vi": "thừa nhận, công nhận",
+      "en": "to admit; to acknowledge"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他大方地承认了自己做错了。",
+      "pinyin": "Tā dàfang de chéngrèn le zìjǐ zuòcuò le.",
+      "meaning": {
+        "vi": "Anh ấy thẳng thắn thừa nhận mình đã làm sai.",
+        "en": "He frankly admitted that he was wrong."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0138",
+    "hanzi": "承受",
+    "pinyin": "chéngshòu",
+    "meaning": {
+      "vi": "chịu đựng, gánh chịu",
+      "en": "to bear; to endure; to withstand"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这座桥能承受很大的重量。",
+      "pinyin": "Zhè zuò qiáo néng chéngshòu hěn dà de zhòngliàng.",
+      "meaning": {
+        "vi": "Cây cầu này có thể chịu được trọng lượng rất lớn.",
+        "en": "This bridge can withstand a lot of weight."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0139",
+    "hanzi": "成熟",
+    "pinyin": "chéngshú",
+    "meaning": {
+      "vi": "chín chắn, trưởng thành; chín (hoa quả)",
+      "en": "mature; ripe"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "经历很多事以后，他变得成熟了。",
+      "pinyin": "Jīnglì hěn duō shì yǐhòu, tā biàn de chéngshú le.",
+      "meaning": {
+        "vi": "Sau khi trải qua nhiều chuyện, anh ấy trở nên chín chắn hơn.",
+        "en": "After going through a lot, he became more mature."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0140",
+    "hanzi": "称为",
+    "pinyin": "chēngwéi",
+    "meaning": {
+      "vi": "gọi là, được gọi là",
+      "en": "to be called; to be known as"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "北京被称为中国的文化中心。",
+      "pinyin": "Běijīng bèi chēngwéi Zhōngguó de wénhuà zhōngxīn.",
+      "meaning": {
+        "vi": "Bắc Kinh được gọi là trung tâm văn hóa của Trung Quốc.",
+        "en": "Beijing is known as the cultural center of China."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0141",
+    "hanzi": "乘务员",
+    "pinyin": "chéngwùyuán",
+    "meaning": {
+      "vi": "tiếp viên (tàu hỏa, máy bay)",
+      "en": "attendant (on a train or plane)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "乘务员热情地帮我放好了行李。",
+      "pinyin": "Chéngwùyuán rèqíng de bāng wǒ fàng hǎo le xíngli.",
+      "meaning": {
+        "vi": "Tiếp viên nhiệt tình giúp tôi cất hành lý ngay ngắn.",
+        "en": "The attendant warmly helped me stow my luggage."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0142",
+    "hanzi": "程序",
+    "pinyin": "chéngxù",
+    "meaning": {
+      "vi": "quy trình, thủ tục; chương trình (máy tính)",
+      "en": "procedure; process; program"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请按照规定程序办理手续。",
+      "pinyin": "Qǐng ànzhào guīdìng chéngxù bànlǐ shǒuxù.",
+      "meaning": {
+        "vi": "Xin hãy làm thủ tục theo đúng quy trình quy định.",
+        "en": "Please follow the required procedure to handle the formalities."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0143",
+    "hanzi": "成员",
+    "pinyin": "chéngyuán",
+    "meaning": {
+      "vi": "thành viên",
+      "en": "member"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们团队的每个成员都很努力。",
+      "pinyin": "Wǒmen tuánduì de měi gè chéngyuán dōu hěn nǔlì.",
+      "meaning": {
+        "vi": "Mỗi thành viên trong đội chúng tôi đều rất cố gắng.",
+        "en": "Every member of our team works very hard."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0144",
+    "hanzi": "称赞",
+    "pinyin": "chēngzàn",
+    "meaning": {
+      "vi": "khen ngợi, ca ngợi",
+      "en": "to praise; to compliment"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老师当面称赞了他的好主意。",
+      "pinyin": "Lǎoshī dāngmiàn chēngzàn le tā de hǎo zhǔyi.",
+      "meaning": {
+        "vi": "Thầy giáo trực tiếp khen ngợi ý tưởng hay của cậu ấy.",
+        "en": "The teacher praised his good idea in person."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0145",
+    "hanzi": "成长",
+    "pinyin": "chéngzhǎng",
+    "meaning": {
+      "vi": "trưởng thành, lớn lên",
+      "en": "to grow up; to mature"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "每个孩子都需要快乐地成长。",
+      "pinyin": "Měi gè háizi dōu xūyào kuàilè de chéngzhǎng.",
+      "meaning": {
+        "vi": "Mỗi đứa trẻ đều cần được lớn lên trong niềm vui.",
+        "en": "Every child needs to grow up happily."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0146",
+    "hanzi": "橙子",
+    "pinyin": "chéngzi",
+    "meaning": {
+      "vi": "quả cam",
+      "en": "orange (fruit)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个季节的橙子又甜又便宜。",
+      "pinyin": "Zhè gè jìjié de chéngzi yòu tián yòu piányi.",
+      "meaning": {
+        "vi": "Cam mùa này vừa ngọt vừa rẻ.",
+        "en": "Oranges this season are both sweet and cheap."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0147",
+    "hanzi": "沉默",
+    "pinyin": "chénmò",
+    "meaning": {
+      "vi": "im lặng, trầm mặc",
+      "en": "silent; quiet; reticent"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "听到问题后，他沉默了一会儿。",
+      "pinyin": "Tīngdào wèntí hòu, tā chénmò le yíhuìr.",
+      "meaning": {
+        "vi": "Sau khi nghe câu hỏi, anh ấy im lặng một lát.",
+        "en": "After hearing the question, he stayed silent for a moment."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0148",
+    "hanzi": "车厢",
+    "pinyin": "chēxiāng",
+    "meaning": {
+      "vi": "toa xe, toa tàu",
+      "en": "train carriage; car (of a train)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请先下后上，不要挤在车厢门口。",
+      "pinyin": "Qǐng xiān xià hòu shàng, búyào jǐ zài chēxiāng ménkǒu.",
+      "meaning": {
+        "vi": "Vui lòng xuống trước lên sau, đừng chen chúc ở cửa toa xe.",
+        "en": "Please let passengers off before boarding, and don't crowd the carriage doorway."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0149",
+    "hanzi": "车主",
+    "pinyin": "chēzhǔ",
+    "meaning": {
+      "vi": "chủ xe",
+      "en": "car owner; vehicle owner"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "交警很快联系到了那位车主。",
+      "pinyin": "Jiāojǐng hěn kuài liánxì dào le nà wèi chēzhǔ.",
+      "meaning": {
+        "vi": "Cảnh sát giao thông nhanh chóng liên lạc được với chủ xe đó.",
+        "en": "The traffic police quickly contacted that car owner."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0150",
+    "hanzi": "池",
+    "pinyin": "chí",
+    "meaning": {
+      "vi": "ao, hồ, bể",
+      "en": "pond; pool"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "夏天很多人去游泳池游泳。",
+      "pinyin": "Xiàtiān hěn duō rén qù yóuyǒngchí yóuyǒng.",
+      "meaning": {
+        "vi": "Mùa hè rất nhiều người đến bể bơi để bơi.",
+        "en": "In summer, many people go swimming at the swimming pool."
+      }
+    }
+  }
+]

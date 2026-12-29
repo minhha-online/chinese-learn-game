@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_1001",
+    "hanzi": "时代",
+    "pinyin": "shídài",
+    "meaning": {
+      "vi": "thời đại",
+      "en": "era; age; times"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们现在生活在信息时代。",
+      "pinyin": "Wǒmen xiànzài shēnghuó zài xìnxī shídài.",
+      "meaning": {
+        "vi": "Hiện nay chúng ta đang sống trong thời đại thông tin.",
+        "en": "We now live in the information age."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1002",
+    "hanzi": "适当",
+    "pinyin": "shìdàng",
+    "meaning": {
+      "vi": "phù hợp; thích đáng",
+      "en": "appropriate; proper; suitable"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "工作累了应该适当休息一下。",
+      "pinyin": "Gōngzuò lèi le yīnggāi shìdàng xiūxi yíxià.",
+      "meaning": {
+        "vi": "Làm việc mệt rồi thì nên nghỉ ngơi một chút cho phù hợp.",
+        "en": "When tired from work, you should take an appropriate rest."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1003",
+    "hanzi": "似的",
+    "pinyin": "shìde",
+    "meaning": {
+      "vi": "giống như; như thể",
+      "en": "as if; seemingly; like"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他高兴得像孩子似的跳了起来。",
+      "pinyin": "Tā gāoxìng de xiàng háizi shìde tiào le qǐlái.",
+      "meaning": {
+        "vi": "Anh ấy vui đến nỗi nhảy cẫng lên như trẻ con.",
+        "en": "He jumped up happily like a child."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1004",
+    "hanzi": "使得",
+    "pinyin": "shǐde",
+    "meaning": {
+      "vi": "khiến; làm cho",
+      "en": "to cause; to make; to render"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这场大雨使得交通变得很拥堵。",
+      "pinyin": "Zhè chǎng dà yǔ shǐde jiāotōng biàn de hěn yōngdǔ.",
+      "meaning": {
+        "vi": "Trận mưa lớn này khiến giao thông trở nên rất ùn tắc.",
+        "en": "This heavy rain caused traffic to become very congested."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1005",
+    "hanzi": "事故",
+    "pinyin": "shìgù",
+    "meaning": {
+      "vi": "tai nạn; sự cố",
+      "en": "accident; incident"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "开车时千万别看手机，以免发生事故。",
+      "pinyin": "Kāichē shí qiānwàn bié kàn shǒujī, yǐmiǎn fāshēng shìgù.",
+      "meaning": {
+        "vi": "Khi lái xe tuyệt đối đừng nhìn điện thoại để tránh xảy ra tai nạn.",
+        "en": "Never look at your phone while driving so as to avoid accidents."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1006",
+    "hanzi": "实践",
+    "pinyin": "shíjiàn",
+    "meaning": {
+      "vi": "thực hành; thực tiễn",
+      "en": "to practice; practice"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "只有通过不断实践，才能真正学会开车。",
+      "pinyin": "Zhǐyǒu tōngguò búduàn shíjiàn, cái néng zhēnzhèng xuéhuì kāichē.",
+      "meaning": {
+        "vi": "Chỉ có thông qua thực hành liên tục mới thật sự học được cách lái xe.",
+        "en": "Only through continuous practice can you truly learn how to drive."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1007",
+    "hanzi": "事件",
+    "pinyin": "shìjiàn",
+    "meaning": {
+      "vi": "sự kiện",
+      "en": "event; incident"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这件历史事件对后来影响很大。",
+      "pinyin": "Zhè jiàn lìshǐ shìjiàn duì hòulái yǐngxiǎng hěn dà.",
+      "meaning": {
+        "vi": "Sự kiện lịch sử này có ảnh hưởng rất lớn về sau.",
+        "en": "This historical event had a huge impact on later times."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1008",
+    "hanzi": "试卷",
+    "pinyin": "shìjuàn",
+    "meaning": {
+      "vi": "bài thi; đề thi",
+      "en": "exam paper; test paper"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老师今天把数学试卷发给大家了。",
+      "pinyin": "Lǎoshī jīntiān bǎ shùxué shìjuàn fā gěi dàjiā le.",
+      "meaning": {
+        "vi": "Hôm nay cô giáo đã phát bài kiểm tra toán cho mọi người rồi.",
+        "en": "The teacher handed out the math test papers to everyone today."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1009",
+    "hanzi": "时刻",
+    "pinyin": "shíkè",
+    "meaning": {
+      "vi": "thời khắc; luôn luôn",
+      "en": "moment; always; constantly"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "在这关键时刻，大家一定要保持冷静。",
+      "pinyin": "Zài zhè guānjiàn shíkè, dàjiā yídìng yào bǎochí lěngjìng.",
+      "meaning": {
+        "vi": "Vào thời khắc then chốt này, mọi người nhất định phải giữ bình tĩnh.",
+        "en": "At this crucial moment, everyone must stay calm."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1010",
+    "hanzi": "实力",
+    "pinyin": "shílì",
+    "meaning": {
+      "vi": "thực lực; năng lực",
+      "en": "strength; capability"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "经过多年训练，这支球队的实力更强了。",
+      "pinyin": "Jīngguò duō nián xùnliàn, zhè zhī qiúduì de shílì gèng qiáng le.",
+      "meaning": {
+        "vi": "Sau nhiều năm luyện tập, thực lực của đội bóng này càng mạnh hơn.",
+        "en": "After years of training, this team's strength has grown even greater."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1011",
+    "hanzi": "失恋",
+    "pinyin": "shīliàn",
+    "meaning": {
+      "vi": "thất tình",
+      "en": "to be lovelorn; to break up"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "朋友最近失恋了，我去陪他聊聊天。",
+      "pinyin": "Péngyou zuìjìn shīliàn le, wǒ qù péi tā liáoliáo tiān.",
+      "meaning": {
+        "vi": "Bạn tôi dạo này mới thất tình, tôi sang trò chuyện cùng cậu ấy.",
+        "en": "My friend just went through a breakup, so I'm going to keep him company and chat."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1012",
+    "hanzi": "失眠",
+    "pinyin": "shīmián",
+    "meaning": {
+      "vi": "mất ngủ",
+      "en": "to suffer from insomnia; sleeplessness"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我最近压力太大，晚上经常失眠。",
+      "pinyin": "Wǒ zuìjìn yālì tài dà, wǎnshang jīngcháng shīmián.",
+      "meaning": {
+        "vi": "Gần đây tôi áp lực quá lớn, ban đêm thường xuyên bị mất ngủ.",
+        "en": "I've been under too much stress lately and often have insomnia at night."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1013",
+    "hanzi": "市民",
+    "pinyin": "shìmín",
+    "meaning": {
+      "vi": "người dân thành phố; thị dân",
+      "en": "citizen; urban resident"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "周末很多市民喜欢到公园散步。",
+      "pinyin": "Zhōumò hěn duō shìmín xǐhuan dào gōngyuán sànbù.",
+      "meaning": {
+        "vi": "Cuối tuần nhiều người dân thành phố thích ra công viên đi dạo.",
+        "en": "On weekends, many residents like to take a walk in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1014",
+    "hanzi": "时期",
+    "pinyin": "shíqī",
+    "meaning": {
+      "vi": "giai đoạn; thời kỳ",
+      "en": "period; phase"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大学是我人生中最难忘的时期。",
+      "pinyin": "Dàxué shì wǒ rénshēng zhōng zuì nánwàng de shíqī.",
+      "meaning": {
+        "vi": "Đại học là giai đoạn khó quên nhất trong cuộc đời tôi.",
+        "en": "University was the most unforgettable period of my life."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1015",
+    "hanzi": "诗人",
+    "pinyin": "shīrén",
+    "meaning": {
+      "vi": "nhà thơ; thi sĩ",
+      "en": "poet"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "李白是中国古代著名的诗人。",
+      "pinyin": "Lǐ Bái shì Zhōngguó gǔdài zhùmíng de shīrén.",
+      "meaning": {
+        "vi": "Lý Bạch là nhà thơ nổi tiếng thời cổ đại Trung Quốc.",
+        "en": "Li Bai was a famous poet in ancient China."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1016",
+    "hanzi": "实施",
+    "pinyin": "shíshī",
+    "meaning": {
+      "vi": "thực hiện; thực thi",
+      "en": "to implement; to carry out"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这项新规定将从下个月开始实施。",
+      "pinyin": "Zhè xiàng xīn guīdìng jiāng cóng xià gè yuè kāishǐ shíshī.",
+      "meaning": {
+        "vi": "Quy định mới này sẽ bắt đầu thực thi từ tháng sau.",
+        "en": "This new regulation will be implemented starting next month."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1017",
+    "hanzi": "事实",
+    "pinyin": "shìshí",
+    "meaning": {
+      "vi": "sự thật",
+      "en": "fact; reality"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "事实证明，他的判断完全正确。",
+      "pinyin": "Shìshí zhèngmíng, tā de pànduàn wánquán zhèngquè.",
+      "meaning": {
+        "vi": "Sự thật chứng minh phán đoán của anh ấy hoàn toàn chính xác.",
+        "en": "Facts prove that his judgment was completely correct."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1018",
+    "hanzi": "石头",
+    "pinyin": "shítou",
+    "meaning": {
+      "vi": "đá; hòn đá",
+      "en": "stone; rock"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "路边有一块很大的石头，走路小心。",
+      "pinyin": "Lùbiān yǒu yí kuài hěn dà de shítou, zǒulù xiǎoxīn.",
+      "meaning": {
+        "vi": "Bên đường có một hòn đá rất lớn, đi đường cẩn thận nhé.",
+        "en": "There is a big rock by the road; watch your step."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1019",
+    "hanzi": "视为",
+    "pinyin": "shìwéi",
+    "meaning": {
+      "vi": "coi như; xem là",
+      "en": "to regard as; to view as"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家一直把他视为最值得信任的朋友。",
+      "pinyin": "Dàjiā yìzhí bǎ tā shìwéi zuì zhídé xìnrèn de péngyou.",
+      "meaning": {
+        "vi": "Mọi người luôn coi anh ấy là người bạn đáng tin cậy nhất.",
+        "en": "Everyone has always regarded him as the most trustworthy friend."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1020",
+    "hanzi": "事物",
+    "pinyin": "shìwù",
+    "meaning": {
+      "vi": "sự vật; sự việc",
+      "en": "thing; object; phenomenon"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们应该用发展的眼光看待新事物。",
+      "pinyin": "Wǒmen yīnggāi yòng fāzhǎn de yǎnguāng kàndài xīn shìwù.",
+      "meaning": {
+        "vi": "Chúng ta nên nhìn nhận sự vật mới bằng con mắt phát triển.",
+        "en": "We should view new things from a developmental perspective."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1021",
+    "hanzi": "失误",
+    "pinyin": "shīwù",
+    "meaning": {
+      "vi": "sai sót; lỗi",
+      "en": "mistake; error; slip-up"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "幸好及时发现，我们纠正了这个失误。",
+      "pinyin": "Xìnghǎo jíshí fāxiàn, wǒmen jiūzhèng le zhège shīwù.",
+      "meaning": {
+        "vi": "May mà phát hiện kịp thời, chúng tôi đã sửa được sai sót này.",
+        "en": "Fortunately we noticed it in time and corrected this mistake."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1022",
+    "hanzi": "实习",
+    "pinyin": "shíxí",
+    "meaning": {
+      "vi": "thực tập",
+      "en": "to intern; internship"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我打算暑假去一家外贸公司实习。",
+      "pinyin": "Wǒ dǎsuàn shǔjià qù yì jiā wàimào gōngsī shíxí.",
+      "meaning": {
+        "vi": "Tôi dự định kỳ nghỉ hè sẽ đến một công ty ngoại thương thực tập.",
+        "en": "I plan to intern at a foreign trade company during summer vacation."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1023",
+    "hanzi": "实现",
+    "pinyin": "shíxiàn",
+    "meaning": {
+      "vi": "thực hiện; đạt được",
+      "en": "to realize; to achieve; to fulfill"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "只要坚持努力，你一定能实现梦想。",
+      "pinyin": "Zhǐyào jiānchí nǔlì, nǐ yídìng néng shíxiàn mèngxiǎng.",
+      "meaning": {
+        "vi": "Chỉ cần kiên trì nỗ lực, bạn nhất định sẽ thực hiện được ước mơ.",
+        "en": "As long as you keep working hard, you will surely achieve your dream."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1024",
+    "hanzi": "事先",
+    "pinyin": "shìxiān",
+    "meaning": {
+      "vi": "trước; trước đó",
+      "en": "in advance; beforehand"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "要是不来开会，请事先通知我一下。",
+      "pinyin": "Yàoshi bù lái kāihuì, qǐng shìxiān tōngzhī wǒ yíxià.",
+      "meaning": {
+        "vi": "Nếu không đến họp được, xin hãy thông báo trước cho tôi một tiếng.",
+        "en": "If you can't come to the meeting, please let me know in advance."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1025",
+    "hanzi": "实行",
+    "pinyin": "shíxíng",
+    "meaning": {
+      "vi": "thi hành; thực hiện",
+      "en": "to put into practice; to implement"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个景区从明年起实行免费开放。",
+      "pinyin": "Zhège jǐngqū cóng míngnián qǐ shíxíng miǎnfèi kāifàng.",
+      "meaning": {
+        "vi": "Khu du lịch này sẽ thực hiện mở cửa miễn phí từ năm sau.",
+        "en": "This scenic spot will implement free admission starting next year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1026",
+    "hanzi": "实验",
+    "pinyin": "shíyàn",
+    "meaning": {
+      "vi": "thí nghiệm",
+      "en": "experiment; to conduct an experiment"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "学生们正在认真地做化学实验。",
+      "pinyin": "Xuésheng men zhèngzài rènzhēn de zuò huàxué shíyàn.",
+      "meaning": {
+        "vi": "Các học sinh đang chăm chú làm thí nghiệm hóa học.",
+        "en": "The students are carefully conducting a chemistry experiment."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1027",
+    "hanzi": "试验",
+    "pinyin": "shìyàn",
+    "meaning": {
+      "vi": "thử nghiệm",
+      "en": "trial; test; to test"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们先用一个小例子试验这个新方法。",
+      "pinyin": "Wǒmen xiān yòng yí gè xiǎo lìzi shìyàn zhège xīn fāngfǎ.",
+      "meaning": {
+        "vi": "Trước tiên chúng ta dùng một ví dụ nhỏ để thử nghiệm phương pháp mới này.",
+        "en": "Let's test this new method with a small example first."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1028",
+    "hanzi": "实验室",
+    "pinyin": "shíyànshì",
+    "meaning": {
+      "vi": "phòng thí nghiệm",
+      "en": "laboratory; lab"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老师正在实验室里指导学生做研究。",
+      "pinyin": "Lǎoshī zhèngzài shíyànshì lǐ zhǐdǎo xuésheng zuò yánjiū.",
+      "meaning": {
+        "vi": "Thầy giáo đang hướng dẫn sinh viên làm nghiên cứu trong phòng thí nghiệm.",
+        "en": "The teacher is guiding students doing research in the laboratory."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1029",
+    "hanzi": "事业",
+    "pinyin": "shìyè",
+    "meaning": {
+      "vi": "sự nghiệp",
+      "en": "career; undertaking"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他把全部精力都放在了自己的事业上。",
+      "pinyin": "Tā bǎ quánbù jīnglì dōu fàng zài le zìjǐ de shìyè shàng.",
+      "meaning": {
+        "vi": "Anh ấy dồn toàn bộ tâm sức vào sự nghiệp của mình.",
+        "en": "He put all his energy into his career."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1030",
+    "hanzi": "失业",
+    "pinyin": "shīyè",
+    "meaning": {
+      "vi": "thất nghiệp",
+      "en": "to lose one's job; unemployment"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "那家工厂关门后，很多工人失业了。",
+      "pinyin": "Nà jiā gōngchǎng guānmén hòu, hěn duō gōngrén shīyè le.",
+      "meaning": {
+        "vi": "Sau khi nhà máy đó đóng cửa, rất nhiều công nhân đã thất nghiệp.",
+        "en": "After that factory closed down, many workers lost their jobs."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1031",
+    "hanzi": "实用",
+    "pinyin": "shíyòng",
+    "meaning": {
+      "vi": "thiết thực; hữu dụng",
+      "en": "practical; useful"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这本词典非常实用，每天都能用到。",
+      "pinyin": "Zhè běn cídiǎn fēicháng shíyòng, měi tiān dōu néng yòngdào.",
+      "meaning": {
+        "vi": "Cuốn từ điển này rất hữu dụng, ngày nào cũng dùng đến.",
+        "en": "This dictionary is very practical and can be used every day."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1032",
+    "hanzi": "食用",
+    "pinyin": "shíyòng",
+    "meaning": {
+      "vi": "ăn dùng; dùng làm thực phẩm",
+      "en": "edible; to eat; for consumption"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这种野生蘑菇不能直接食用。",
+      "pinyin": "Zhè zhǒng yěshēng mógu bù néng zhíjiē shíyòng.",
+      "meaning": {
+        "vi": "Loại nấm dại này không thể ăn trực tiếp.",
+        "en": "This kind of wild mushroom cannot be eaten directly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1033",
+    "hanzi": "试用",
+    "pinyin": "shìyòng",
+    "meaning": {
+      "vi": "dùng thử; thử việc",
+      "en": "to try out; trial use"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "你可以在网上免费试用这个软件七天。",
+      "pinyin": "Nǐ kěyǐ zài wǎngshàng miǎnfèi shìyòng zhège ruǎnjiàn qī tiān.",
+      "meaning": {
+        "vi": "Bạn có thể dùng thử miễn phí phần mềm này trên mạng trong bảy ngày.",
+        "en": "You can try out this software online for free for seven days."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1034",
+    "hanzi": "适用",
+    "pinyin": "shìyòng",
+    "meaning": {
+      "vi": "phù hợp để dùng; áp dụng cho",
+      "en": "suitable; applicable"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这套学习方法只适用于初学者。",
+      "pinyin": "Zhè tào xuéxí fāngfǎ zhǐ shìyòng yú chūxuézhě.",
+      "meaning": {
+        "vi": "Phương pháp học này chỉ phù hợp áp dụng cho người mới bắt đầu.",
+        "en": "This learning method is only suitable for beginners."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1035",
+    "hanzi": "始终",
+    "pinyin": "shǐzhōng",
+    "meaning": {
+      "vi": "từ đầu đến cuối; luôn luôn",
+      "en": "from beginning to end; always"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "无论遇到什么困难，他始终没有放弃。",
+      "pinyin": "Wúlùn yùdào shénme kùnnan, tā shǐzhōng méiyǒu fàngqì.",
+      "meaning": {
+        "vi": "Bất kể gặp khó khăn gì, anh ấy vẫn luôn không từ bỏ.",
+        "en": "No matter what difficulties he encountered, he never gave up."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1036",
+    "hanzi": "守",
+    "pinyin": "shǒu",
+    "meaning": {
+      "vi": "giữ; canh giữ",
+      "en": "to guard; to keep; to abide by"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我保证会替你守住这个秘密。",
+      "pinyin": "Wǒ bǎozhèng huì tì nǐ shǒu zhù zhège mìmì.",
+      "meaning": {
+        "vi": "Tôi đảm bảo sẽ giữ kín bí mật này giúp bạn.",
+        "en": "I promise I will keep this secret for you."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1037",
+    "hanzi": "首次",
+    "pinyin": "shǒucì",
+    "meaning": {
+      "vi": "lần đầu tiên",
+      "en": "for the first time; first"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这是他首次独自一人出国旅行。",
+      "pinyin": "Zhè shì tā shǒucì dúzì yì rén chūguó lǚxíng.",
+      "meaning": {
+        "vi": "Đây là lần đầu tiên anh ấy tự mình đi du lịch nước ngoài.",
+        "en": "This is the first time he has traveled abroad alone."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1038",
+    "hanzi": "手段",
+    "pinyin": "shǒuduàn",
+    "meaning": {
+      "vi": "biện pháp; thủ đoạn",
+      "en": "means; method; measure"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们应该用合法的手段解决问题。",
+      "pinyin": "Wǒmen yīnggāi yòng héfǎ de shǒuduàn jiějué wèntí.",
+      "meaning": {
+        "vi": "Chúng ta nên dùng biện pháp hợp pháp để giải quyết vấn đề.",
+        "en": "We should use legal means to solve the problem."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1039",
+    "hanzi": "手工",
+    "pinyin": "shǒugōng",
+    "meaning": {
+      "vi": "thủ công",
+      "en": "handmade; handicraft; manual work"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "孩子们在课上学习手工制作。",
+      "pinyin": "Háizi men zài kè shàng xuéxí shǒugōng zhìzuò.",
+      "meaning": {
+        "vi": "Các em nhỏ đang học làm đồ thủ công trong giờ học.",
+        "en": "The children are learning handicrafts in class."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1040",
+    "hanzi": "收获",
+    "pinyin": "shōuhuò",
+    "meaning": {
+      "vi": "thu hoạch; thành quả",
+      "en": "harvest; gain; to reap"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "参加这次交流活动，我的收获很大。",
+      "pinyin": "Cānjiā zhè cì jiāoliú huódòng, wǒ de shōuhuò hěn dà.",
+      "meaning": {
+        "vi": "Tham gia hoạt động giao lưu lần này, tôi thu hoạch được rất nhiều.",
+        "en": "By participating in this exchange event, I gained a lot."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1041",
+    "hanzi": "收集",
+    "pinyin": "shōují",
+    "meaning": {
+      "vi": "thu thập",
+      "en": "to collect; to gather"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "为了写报告，他收集了大量资料。",
+      "pinyin": "Wèile xiě bàogào, tā shōují le dàliàng zīliào.",
+      "meaning": {
+        "vi": "Để viết báo cáo, anh ấy đã thu thập rất nhiều tài liệu.",
+        "en": "To write the report, he gathered a large amount of material."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1042",
+    "hanzi": "售价",
+    "pinyin": "shòujià",
+    "meaning": {
+      "vi": "giá bán",
+      "en": "selling price"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这款新手机的售价比去年便宜了一点。",
+      "pinyin": "Zhè kuǎn xīn shǒujī de shòujià bǐ qùnián piányi le yìdiǎn.",
+      "meaning": {
+        "vi": "Giá bán của mẫu điện thoại mới này rẻ hơn năm ngoái một chút.",
+        "en": "The selling price of this new phone is a little cheaper than last year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1043",
+    "hanzi": "收看",
+    "pinyin": "shōukàn",
+    "meaning": {
+      "vi": "theo dõi (TV); xem (chương trình)",
+      "en": "to watch (TV or broadcast)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "感谢大家今晚按时收看新闻节目。",
+      "pinyin": "Gǎnxiè dàjiā jīnwǎn ànshí shōukàn xīnwén jiémù.",
+      "meaning": {
+        "vi": "Cảm ơn mọi người tối nay đã đúng giờ theo dõi chương trình thời sự.",
+        "en": "Thank you all for tuning in to the news program on time tonight."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1044",
+    "hanzi": "手术",
+    "pinyin": "shǒushù",
+    "meaning": {
+      "vi": "phẫu thuật; ca mổ",
+      "en": "surgery; operation"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "爷爷的手术很成功，现在正在休息。",
+      "pinyin": "Yéye de shǒushù hěn chénggōng, xiànzài zhèngzài xiūxi.",
+      "meaning": {
+        "vi": "Ca phẫu thuật của ông nội rất thành công, hiện ông đang nghỉ ngơi.",
+        "en": "Grandpa's surgery was very successful, and he is resting now."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1045",
+    "hanzi": "手套",
+    "pinyin": "shǒutào",
+    "meaning": {
+      "vi": "găng tay",
+      "en": "gloves"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "外面下雪了，出门记得戴上手套。",
+      "pinyin": "Wàimiàn xià xuě le, chūmén jìde dài shàng shǒutào.",
+      "meaning": {
+        "vi": "Bên ngoài có tuyết rơi rồi, ra ngoài nhớ đeo găng tay vào.",
+        "en": "It is snowing outside; remember to put on gloves when you go out."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1046",
+    "hanzi": "手续",
+    "pinyin": "shǒuxù",
+    "meaning": {
+      "vi": "thủ tục",
+      "en": "procedure; formality"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "入住酒店前请先办理登记手续。",
+      "pinyin": "Rùzhù jiǔdiàn qián qǐng xiān bànlǐ dēngjì shǒuxù.",
+      "meaning": {
+        "vi": "Trước khi nhận phòng khách sạn xin vui lòng làm thủ tục đăng ký.",
+        "en": "Please complete the check-in procedure before staying at the hotel."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1047",
+    "hanzi": "手指",
+    "pinyin": "shǒuzhǐ",
+    "meaning": {
+      "vi": "ngón tay",
+      "en": "finger"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "切菜时不小心切到了左手的手指。",
+      "pinyin": "Qiē cài shí bù xiǎoxīn qiē dào le zuǒshǒu de shǒuzhǐ.",
+      "meaning": {
+        "vi": "Khi thái rau vô tình cắt trúng ngón tay bàn tay trái.",
+        "en": "I accidentally cut a finger on my left hand while chopping vegetables."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1048",
+    "hanzi": "束",
+    "pinyin": "shù",
+    "meaning": {
+      "vi": "bó; chùm (lượng từ)",
+      "en": "bunch; bundle; beam (measure word)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "母亲节那天，我送给妈妈一束鲜花。",
+      "pinyin": "Mǔqīnjié nà tiān, wǒ sòng gěi māma yí shù xiānhuā.",
+      "meaning": {
+        "vi": "Ngày của Mẹ hôm đó, tôi tặng mẹ một bó hoa tươi.",
+        "en": "On Mother's Day, I gave Mom a bouquet of flowers."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1049",
+    "hanzi": "数",
+    "pinyin": "shǔ",
+    "meaning": {
+      "vi": "đếm",
+      "en": "to count"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老师正在数今天班里来了多少学生。",
+      "pinyin": "Lǎoshī zhèngzài shǔ jīntiān bān lǐ lái le duōshao xuésheng.",
+      "meaning": {
+        "vi": "Cô giáo đang đếm xem hôm nay lớp có bao nhiêu học sinh đến.",
+        "en": "The teacher is counting how many students came to class today."
+      }
+    }
+  },
+  {
+    "id": "hsk5_1050",
+    "hanzi": "摔",
+    "pinyin": "shuāi",
+    "meaning": {
+      "vi": "ngã; làm rơi",
+      "en": "to fall; to drop; to trip"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "下雨路滑，他骑车时不小心摔倒了。",
+      "pinyin": "Xià yǔ lù huá, tā qíchē shí bù xiǎoxīn shuāidǎo le.",
+      "meaning": {
+        "vi": "Trời mưa đường trơn, khi đạp xe anh ấy vô tình bị ngã.",
+        "en": "The road was slippery from the rain, and he accidentally fell off his bike."
+      }
+    }
+  }
+]
