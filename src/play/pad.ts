@@ -12,8 +12,8 @@ import { burst } from '../world/scene';
 import { V, g, helped, me, missed, paint, plug, q, solved, step } from './play';
 
 export type PadMode = 'trace' | 'fade' | 'blank';
-/** What to write: one character after the other, each in one or more rounds. only: just these strokes, the rest is there. */
-export interface PadPlan { text: string; rounds: PadMode[]; only?: number[]; reveal?: string; onStroke?: (part: number) => void; splash?: () => { x: number; z: number } }
+/** What to write: one character after the other, each in one or more rounds. only: just these strokes, the rest is there; by character when they differ. */
+export interface PadPlan { text: string; rounds: PadMode[]; only?: number[] | Record<string, number[]>; reveal?: string; onStroke?: (part: number) => void; splash?: () => { x: number; z: number } }
 
 export interface Pad {
   plan: PadPlan; at: number; round: number; ch: string; mode: PadMode;
@@ -27,7 +27,7 @@ let pc: CanvasRenderingContext2D | null = null;
 
 function lay(p: Pad): void {
   p.ch = [...p.plan.text][p.at]; p.mode = p.plan.rounds[p.round];
-  p.todo = p.plan.only ?? HZ[p.ch].s.map((_, i) => i);
+  p.todo = (Array.isArray(p.plan.only) ? p.plan.only : p.plan.only?.[p.ch]) ?? HZ[p.ch].s.map((_, i) => i);
   Object.assign(p, { cur: 0, pts: null, miss: 0, dot: false, demo: p.mode === 'trace' ? 0 : -1, sweep: 1, age: 0, shapes: HZ[p.ch].s.map(d => new Path2D(d)) });
 }
 

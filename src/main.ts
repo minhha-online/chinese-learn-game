@@ -10,6 +10,7 @@ import { keyed, lookAround, onLang, paintPanel, pointers, setTitles, toggleLang,
 import { V, g, me, q, save, step as storyStep, targets, tickQuest } from './play/play';
 import { begun, enterSquare, onDoor, showTitle, villagerMood } from './stages/square';
 import { enterMountain, onHome } from './stages/mountain';
+import { enterCloud, onLeaveCloud } from './stages/cloud';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
 import { enterGate, gateWaits, markDay } from './stages/morning';
@@ -19,10 +20,11 @@ import { cam, cast, clearView, dome, drawBits, goalRing, hangLanterns, markers, 
 const $ = (id: string): HTMLElement => document.getElementById(id)!;
 const STEP = 1 / 60;
 
-onDoor(() => enterMountain());
+onDoor(n => { if (n === '二') enterCloud(); else enterMountain(); });
 onHome(() => enterSquare());
+onLeaveCloud(() => enterSquare());
 /** Goes on where the player left the game. */
-function resume(): void { if (save.at.here === 'mountain') enterMountain(); else enterSquare(); }
+function resume(): void { if (save.at.here === 'mountain') enterMountain(); else if (save.at.here === 'cloud') enterCloud(); else enterSquare(); }
 
 function start(): void {
   startAudio(); sfx.gong(); g.scene = 'play';
@@ -101,7 +103,7 @@ install({
 
 hangLanterns(save.gates.length);
 showTitle(); standAt(0, 13.4, Math.PI); view.up = -.12;
-if (gateWaits()) setTitles({ start: V('Vào cổng làng', 'To the village gate') }); else if (begun() || save.at.here === 'mountain') setTitles({ start: V('Chơi tiếp', 'Continue') });
+if (gateWaits()) setTitles({ start: V('Vào cổng làng', 'To the village gate') }); else if (begun() || save.at.here === 'mountain' || save.at.here === 'cloud') setTitles({ start: V('Chơi tiếp', 'Continue') });
 paintPanel();
 if (params.get('scene') === 'play') start();
 if (params.get('scene') === 'figures') showFigures();

@@ -56,7 +56,8 @@ Stages 1 and 2 are gentle: a wrong answer gets a joke and another try. In stage 
 - [x] The Morning Gate: words of the days before, asked once on a later day
 - [x] Words that got away hide in the village and come back in another kind of test
 - [x] Stage 1, 72 Transformations: Wukong turns into characters to solve a mountain (Session 1)
-- [ ] Land 1, Stages 2 to 7 and the boss (`design/land-1-plan.md`, Sessions 2 to 8)
+- [x] Stage 2, Cloud Road: hear a tone, fly its shape, and the wish comes true (Session 2)
+- [ ] Land 1, Stages 3 to 7 and the boss (`design/land-1-plan.md`, Sessions 3 to 8)
 
 The first eight lines are the 2D prototype's. The 3D game in `src/` has the writing, the help, the voice and the progress per word so far.
 

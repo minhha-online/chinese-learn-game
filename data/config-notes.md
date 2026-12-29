@@ -21,4 +21,8 @@ holds no comments. The values themselves are in `data/config.json`.
 - `runaway_speed`: metres a second of a running character in Runaway; a third faster when chased, always slower than `walk_speed`
 - `runaway_shy`: metres at which a running character starts to flee
 - `shape_seconds`: how long Wukong stays a character in Shape Shift
+- `flight_seconds`: how long the cloud rides along a tone in Tone Flight
+- `rush_seconds`: how long the first customer of Order Rush waits before calling again
+- `rush_shorter`: each next customer waits this share of the one before
+- `rush_least`: no customer waits less than this
 - `review_days`: days until a learned word comes back, one after the other

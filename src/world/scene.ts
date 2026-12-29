@@ -31,11 +31,13 @@ sun.shadow.bias = -.0006; sun.shadow.normalBias = .04; world.add(sun, sun.target
 
 const lit = (hex: number): THREE.Color => new THREE.Color(hex);
 const SKY = { fog: [lit(0x2a2a5c), lit(0xf2a878), lit(0xcfe6f2)], sun: [lit(0x9fb4ff), lit(0xffd09a), lit(0xfff3d6)], air: [lit(0x8a93d8), lit(0xffe2c4), lit(0xf4f8ff)], power: [.7, 2.5, 3], fill: [1.05, 1.7, 1.9] };
-/** The hour: -1 night, 0 the village's dusk, 1 bright day. */
-export function setSky(day: number): void {
+const BLACK = lit(0x070816);
+/** The hour: -1 night, 0 the village's dusk, 1 bright day. dark: 1 when every light is out. */
+export function setSky(day: number, dark = 0): void {
   const i = day < 0 ? 0 : 1, k = day < 0 ? day + 1 : day, mix = (l: number[]): number => l[i] + (l[i + 1] - l[i]) * k;
   (world.fog as THREE.Fog).color.lerpColors(SKY.fog[i], SKY.fog[i + 1], k); sun.color.lerpColors(SKY.sun[i], SKY.sun[i + 1], k); air.color.lerpColors(SKY.air[i], SKY.air[i + 1], k);
-  sun.intensity = mix(SKY.power); air.intensity = mix(SKY.fill); (dome.material as THREE.ShaderMaterial).uniforms.day.value = day;
+  (world.fog as THREE.Fog).color.lerp(BLACK, dark);
+  sun.intensity = mix(SKY.power) * (1 - .9 * dark); air.intensity = mix(SKY.fill) * (1 - .72 * dark); (dome.material as THREE.ShaderMaterial).uniforms.day.value = day;
 }
 
 /** Everything that is only in the village. Other places have a group of their own (src/world/mountain.ts). */
@@ -115,7 +117,7 @@ export const finger = M(world, cone(.34, .8, 5), mat(0x35d0a0, { glow: .7 }), 0,
 export const goalRing = M(world, ring(.32, .04, 20), mat(0xffffff, { glow: .8 }), 0, .06, 0, Math.PI / 2); goalRing.visible = goalRing.castShadow = false;
 
 // ---- Boards and things put out for one test, and taken away after it ------------------------------------
-const spare = Array.from({ length: 3 }, () => { const b = board({}); b.visible = false; world.add(b); return b; });
+const spare = Array.from({ length: 4 }, () => { const b = board({}); b.visible = false; world.add(b); return b; });
 export type Prop = 'water' | 'tea' | 'buns' | 'cup' | 'one' | 'two' | 'three' | 'sun' | 'moon';
 export const props: Record<Prop, THREE.Object3D> = { water: bucket(), tea: teaTable(), buns: bunStall(), cup: cup(), one: peaches(1), two: peaches(2), three: peaches(3), sun: skyLamp('sun'), moon: skyLamp('moon') };
 /** Characters that stand or run in the world as solid things: the choices of Shape Shift, the crowd of Runaway. */
@@ -124,8 +126,10 @@ export function putGlyph(i: number, ch: string, x: number, y: number, z: number,
 /** The characters running about now. */
 export const crowd: { all: Runaway[]; ring: Ring } = { all: [], ring: { x: 0, z: 0, r: 1 } };
 for (const p of Object.values(props)) { bake(p); p.visible = false; world.add(p); }
+/** Other things that tests put out, such as the ribbons of Tone Flight. */
+export const alsoCleared: THREE.Object3D[] = [];
 /** Takes everything away that a test put out. */
-export function clearProps(): void { crowd.all = []; for (const o of [...spare, ...glyphs, ...Object.values(props)]) o.visible = false; finger.visible = false; }
+export function clearProps(): void { crowd.all = []; for (const o of alsoCleared) o.visible = false; for (const o of [...spare, ...glyphs, ...Object.values(props)]) o.visible = false; finger.visible = false; }
 /** Puts out board i, facing a point. */
 export function putBoard(i: number, text: BoardText, x: number, z: number, tx: number, tz: number, lift = 0): void {
   const b = spare[i]; b.show(text); b.position.set(x, lift, z); b.rotation.y = facing(x, z, tx, tz); b.visible = true;

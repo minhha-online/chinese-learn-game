@@ -7,7 +7,7 @@ import { clamp } from '../game/math';
 import type { Both } from '../game/types';
 import type { Who } from '../world/models';
 import { cam } from '../world/scene';
-import { busy, choose, dist, g, goOn, help, kindName, me, peek, plug, q, save, step, store, T, targets, V, waits, type Target } from './play';
+import { busy, choose, deaf, dist, g, goOn, help, kindName, me, peek, plug, q, save, step, store, T, targets, V, waits, type Target } from './play';
 import { drawOne, inkShows } from './pad';
 
 const $ = (id: string): HTMLElement => document.getElementById(id)!;
@@ -62,11 +62,12 @@ export function paintPanel(): void {
   const parts = big ? shown(big) : null, text = typeof s.say === 'function' ? s.say() : s.say;
   el.className = parts ? 'big' : '';
   if (parts) el.innerHTML = (q.failed ? `<div class="tag">${T(V('Đáp án', 'The answer'))}</div>` : '') + parts.html + (q.done && !q.failed && s.after ? `<div class="after">${rich(s.after)}</div>` : '') + (!q.done && q.note ? `<div class="after">${rich(q.note.text)}</div>` : '');
-  else el.innerHTML = rich(q.note?.text ?? text ?? '') + (s.hear && s.line && !canHear(s.line) ? `<div class="py">${about(s.line)?.py ?? ''}</div>` : '') + (q.pad && !q.done ? ` <span class="py">${q.pad.cur}/${q.pad.todo.length}</span>` : '');
+  else el.innerHTML = rich(q.note?.text ?? text ?? '') + (deaf() ? `<div class="py">${T(V('Thử thách này phải nghe. Bật tiếng lên nhé!', 'This one is all about listening. Turn the sound on!'))}</div>` : s.hear && !s.ears && s.line && !canHear(s.line) ? `<div class="py">${about(s.line)?.py ?? ''}</div>` : '') + (q.pad && !q.done ? ` <span class="py">${q.pad.cur}/${q.pad.todo.length}</span>` : '');
   $('msg').innerHTML = q.msg ? rich(q.msg) : '';
 
   const list: { text: Both; key: string; press: () => void; hot?: boolean }[] = [];
   if (cont && s.next) list.push({ text: V('Tiếp tục', 'Continue'), key: 'Enter', press: goOn, hot: true });
+  if (deaf()) list.push({ text: V('Bật tiếng', 'Sound on'), key: 'M', press: toggleSound, hot: true });
   if (near && !cont) { const o = near; list.push({ text: o.button ?? V('Chọn cái này', 'Choose this'), key: 'Enter', press: () => choose(o), hot: true }); }
   const hear = q.done ? q.reveal : s.hear || s.talk ? s.line : q.note?.word;
   if (hear) list.push({ text: V('Nghe lại', 'Hear again'), key: 'Space', press: () => say(hear) }, { text: V('Nghe chậm', 'Slowly'), key: 'F', press: () => say(hear, true) });

@@ -1,0 +1,18 @@
+{
+  "i_drink": { "zh": "我喝水。", "py": "Wǒ hē shuǐ.", "vi": "Tôi uống nước.", "en": "I drink water.", "words": ["我", "喝", "水"] },
+  "you_drink": { "zh": "你喝水。", "py": "Nǐ hē shuǐ.", "vi": "Bạn uống nước.", "en": "You drink water.", "words": ["你", "喝", "水"] },
+  "i_sleep": { "zh": "我睡了。", "py": "Wǒ shuì le.", "vi": "Tôi ngủ rồi.", "en": "I am asleep.", "words": ["我", "睡", "了"] },
+  "order_water": { "zh": "我要水。", "py": "Wǒ yào shuǐ.", "vi": "Tôi muốn nước.", "en": "I want water.", "words": ["我", "要", "水"] },
+  "order_sleep": { "zh": "我要睡了。", "py": "Wǒ yào shuì le.", "vi": "Tôi sắp ngủ đây.", "en": "I am going to sleep.", "words": ["我", "要", "睡", "了"] },
+  "order_drink_tea": { "zh": "我要喝茶。", "py": "Wǒ yào hē chá.", "vi": "Tôi muốn uống trà.", "en": "I want to drink tea.", "words": ["我", "要", "喝", "茶"] },
+  "order_not_tea": { "zh": "我不要茶，我要水。", "py": "Wǒ bú yào chá, wǒ yào shuǐ.", "vi": "Tôi không muốn trà, tôi muốn nước.", "en": "I do not want tea, I want water.", "words": ["我", "不要", "茶", "要", "水"] },
+  "order_buns": { "zh": "我不要水，我要包子。", "py": "Wǒ bú yào shuǐ, wǒ yào bāozi.", "vi": "Tôi không muốn nước, tôi muốn bánh bao.", "en": "I do not want water, I want steamed buns.", "words": ["我", "不要", "水", "要", "包子"] },
+  "no_tea": { "zh": "我不要茶。", "py": "Wǒ bú yào chá.", "vi": "Tôi không muốn trà.", "en": "I do not want tea.", "words": ["我", "不要", "茶"] },
+  "it_rains": { "zh": "下雨了。", "py": "Xiàyǔ le.", "vi": "Trời mưa rồi.", "en": "It is raining.", "words": ["下", "雨", "了"] },
+  "it_snows": { "zh": "下雪了。", "py": "Xiàxuě le.", "vi": "Tuyết rơi rồi.", "en": "It is snowing.", "words": ["下", "雪", "了"] },
+  "i_learn": { "zh": "我学汉语。", "py": "Wǒ xué Hànyǔ.", "vi": "Tôi học tiếng Trung.", "en": "I study Chinese.", "words": ["我", "学", "汉语"] },
+  "order_hot": { "zh": "我要热水。", "py": "Wǒ yào rè shuǐ.", "vi": "Tôi muốn nước nóng.", "en": "I want hot water.", "words": ["我", "要", "热", "水"] },
+  "order_cold": { "zh": "我不要热水，我要冷水。", "py": "Wǒ bú yào rè shuǐ, wǒ yào lěng shuǐ.", "vi": "Tôi không muốn nước nóng, tôi muốn nước lạnh.", "en": "I do not want hot water, I want cold water.", "words": ["我", "不要", "热", "水", "要", "冷"] },
+  "order_four": { "zh": "我要四个包子。", "py": "Wǒ yào sì gè bāozi.", "vi": "Tôi muốn bốn cái bánh bao.", "en": "I want four steamed buns.", "words": ["我", "要", "四", "个", "包子"] },
+  "order_ten": { "zh": "我要十个包子。", "py": "Wǒ yào shí gè bāozi.", "vi": "Tôi muốn mười cái bánh bao.", "en": "I want ten steamed buns.", "words": ["我", "要", "十", "个", "包子"] }
+}

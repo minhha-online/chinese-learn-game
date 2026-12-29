@@ -71,6 +71,36 @@ HSK 7 to 9 waits: its word files are about a third done.
 ## Notes from each session
 (Newest first. Results of the Morning Gate and the user's own words go here.)
 
+### Session 2 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- Door 二 in the village is open. It leads to two islands in the sky: the cliff village and the springs. The game saves at every step, with a rest between the two.
+- 14 words, 3 of them from the well (水, 喝, 我). 15 tests: T2 ×5, T12 ×4, T7 ×2, T9 ×2, T10 ×2. Never the same kind twice in a row.
+- T2, Tone Flight: hear a word, then fly the cloud along the tone's shape. The right shape always comes from the pinyin in the word list. A wrong shape brings what that sound means: 睡 puts the village to sleep, 鱼 rains fish.
+- T7, the rush: customers order and get more impatient. A late one calls again, and nothing is lost.
+- The Morning Gate and the escaped words use T2 too.
+- Listening tests need sound. With the sound off, the game says so and offers a button; it does not show the pinyin.
+- 37 new voice clips. In the check every single word measures as its written tone.
+
+**Choices made while building**
+- As in Stage 1, each word (or its meaning part) is written once over a faint guide before its first test. It counts for nothing.
+- Tone 3 is drawn as a low dip, because this voice goes low and hardly rises again.
+- 鱼 (HSK 2) and 个 are heard or shown, never tested.
+- The game does not compare the tones with Vietnamese ones.
+
+**Word check, to pass on to Antigravity**
+- Could sound more natural, Vietnamese: hsk1_0065 贵 "Chiếc áo này đắt quá."; hsk1_0085 家 "Nhà tôi rất gần trường."; hsk1_0090 家人 "Người nhà tôi đều rất khỏe mạnh."; hsk1_0100 看病 "đi khám bệnh"; hsk1_0077 和 "Tôi học cùng bạn cùng lớp."
+- Could sound more natural, Chinese: hsk1_0099 看 我晚上常常看电视。
+- HSK levels were not compared with the published list.
+
+**For the next sessions**
+- `src/game/tones.ts` turns pinyin into shapes, `src/world/ribbons.ts` draws them. Stage 7 can use both.
+- `bake()` can now join what was joined before without losing its colours.
+- The single-file game grew by about 1 MB (1.9 MB zipped), mostly voice.
+
+**Not checked:** a real phone, how long it takes a person, the new clips by a native ear, the Vietnamese wording and the 12 new Hán Việt readings by the user.
+
+**Morning Gate result and the user's words:** to come.
+
 ### Session 1 (2026-12-29): built, waiting for the user to play
 **What there is now**
 - Door 一 in the village is open. It leads to four small places in a row: the falling gate, the mouse hole and the river, the living lifts, the top of the mountain. The game saves at every step, and each place offers to go home for a rest.

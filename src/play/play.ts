@@ -7,7 +7,7 @@ import { clamp } from '../game/math';
 import { KINDS, type KindId } from '../game/kinds';
 import { adopt, dayOf, helpGone, meet, miss, readSave, right, type Rules } from '../game/progress';
 import type { Both } from '../game/types';
-import { say, sfx } from '../audio';
+import { muted, say, sfx } from '../audio';
 import { burst, clearProps, rng } from '../world/scene';
 import type { Who } from '../world/models';
 import type { Pad, PadPlan } from './pad';
@@ -29,6 +29,8 @@ export interface Step {
   /** The Chinese this step is about: heard at the start when hear is set, shown when it is solved. */
   line?: string;
   hear?: boolean;
+  /** Nothing can be chosen while the sound is off: the words on the screen would give the answer away. */
+  ears?: boolean;
   /** Shown at once in full, as someone is saying it. */
   talk?: boolean;
   /** The test this is, and the words it is about. A step with words and no kind teaches and tests nothing. */
@@ -171,8 +173,8 @@ export function solved(reveal?: string): void {
   paint();
 }
 
-/** The words a slip is about: those named, if the step asks for them, else all of the step's. */
-const blame = (words?: string[]): string[] => { const all = step().words ?? [], some = all.filter(w => words?.includes(w)); return (some.length ? some : all).filter(w => !q.spoiled.includes(w)); };
+/** The words a slip is about: those named, or that hold a named character, if the step asks for them; else all of the step's. */
+const blame = (words?: string[]): string[] => { const all = step().words ?? [], some = all.filter(w => words?.some(x => w.includes(x))); return (some.length ? some : all).filter(w => !q.spoiled.includes(w)); };
 
 /** A miss. The first one on a word is the one that counts; the player tries again, or sees the answer when there is one try. */
 export function missed(msg: Both, id?: string, words?: string[]): void {
@@ -204,8 +206,10 @@ export function goOn(): void { const s = step(), n = typeof s.next === 'function
 /** Can the player walk now? */
 export const busy = (): boolean => !!step().focus || !!q.pad || waits();
 export const dist = (o: { x: number; z: number }): number => Math.hypot(me.x - o.x, me.z - o.z);
+/** Is this a listening test with the sound off? */
+export const deaf = (): boolean => !!step().ears && muted && !q.done;
 /** The marked places, three at most unless the step says more. */
-export const targets = (): Target[] => g.scene === 'play' && !q.done && step().go ? step().go!().filter(o => !o.id || !q.gone.includes(o.id)).slice(0, step().max ?? 3) : [];
+export const targets = (): Target[] => g.scene === 'play' && !q.done && step().go && !deaf() ? step().go!().filter(o => !o.id || !q.gone.includes(o.id)).slice(0, step().max ?? 3) : [];
 
 /** How much help to show for a Chinese text: that of its least known word. */
 export function help(zh: string): { mean: boolean; py: boolean } {

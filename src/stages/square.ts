@@ -75,7 +75,7 @@ function wander(): Target[] {
   if (list.every(o => visited.has(o.id!))) visited.clear();
   const near = list.filter(o => !visited.has(o.id!)).sort((a, b) => Math.hypot(me.x - a.x, me.z - a.z) - Math.hypot(me.x - b.x, me.z - b.z));
   // A door that is open is always among the marked places.
-  for (const d of doors) if (d.open) near.unshift({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Vào cửa này', 'Go in'), act: () => openDoor(d.number) });
+  for (const d of doors.slice().reverse()) if (d.open) near.unshift({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Vào cửa này', 'Go in'), act: () => openDoor(d.number) });
   if (run) near.unshift({ x: run.x, z: run.z, reach: 1.5, y: 2.9, id: 'run', button: V('Bắt lấy chữ!', 'Catch the word!'), act: () => chase(run.id) });
   return near;
 }
@@ -148,8 +148,8 @@ const STEPS: Record<string, Step> = {
   thanks: { who: 'villager', line: lineOf('thanks'), hear: true, talk: true, next: 'cards', focus: () => beside('villager'), enter: () => { putSigns('包子'); seen('谢谢'); }, read: true },
   cards: { who: 'wukong', say: V('Những chữ này là của bạn. Mai quay lại nhé: cổng làng sẽ hỏi thăm chúng!', 'These words are yours. Come back tomorrow: the village gate will ask after them!'), card: () => wonCard(g.won, g), enter: () => { putSigns('包子'); sfx.win(); }, read: true, next: 'free' },
   free: {
-    who: 'wukong', enter: () => putSigns('包子'), go: wander,
-    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V('Cửa 一 đã mở! Vào đó, hoặc đi dạo quanh làng.', 'Door 一 is open! Go in, or wander around the village.'),
+    who: 'wukong', enter: () => putSigns('包子'), go: wander, max: 4,
+    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V('Cửa 一 và cửa 二 đã mở! Vào đó, hoặc đi dạo quanh làng.', 'Doors 一 and 二 are open! Go in, or wander around the village.'),
     buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };
