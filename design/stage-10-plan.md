@@ -71,3 +71,16 @@ As in Stage 9 (`src/game/skill.ts`), fitted anew at the start of each chapter, s
 - Stage prefixes in use now: also na, nb, nc. Lines begin with `nm_`.
 - The checks every chapter on the meadow must pass are shared by Stages 9 and 10 (`checkChapter` in `tests/integration/meadow.ts`).
 
+## Found while testing
+
+- The dog sat in front of the Word-Eater in the very scene that shows it. The check "in plain sight" now also covers the Word-Eater, and twelve scenes of this stage on two screens.
+- Golden characters could not be read on the red and white cloth. The pieces of 明 and the running characters are on the grass now.
+- The card with the seven words of chapter 2 was too tall for a phone.
+- 很高兴 and 不高兴 on the signs had no sound and no meaning when the scene was solved.
+- The check that makes every mistake went round in circles in orders of three boards, as it could not read the drawn characters. Every wrong order is now tried one by one as well.
+
+## Not checked
+
+- A real phone; the voice by a native speaker; the Vietnamese and the 18 new Hán Việt readings by the user.
+- With a person: how long and how hard a chapter is, whether the story moves anybody, and which words are remembered the next day.
+- Open since Stage 9: the Morning Gate keeps 4 places for new words (`gate_new`), so the 5 to 7 words of a chapter need two days to come back.

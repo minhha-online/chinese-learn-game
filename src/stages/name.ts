@@ -142,7 +142,7 @@ const TA = '他她它', RUN: Record<string, Both> = {
   你: V('Nó chỉ thẳng vào bạn: 你, là bạn!', 'It points straight at you: 你, you!'), 我: V('Nó tự vỗ ngực: 我, tôi!', 'It pats its own chest: 我, me!'),
 };
 const chase = hunt({
-  chars: ['他', '她', '它', '你', '我'], seek: ['它', '她', '他'], ring: { x: 0, z: 3.2, r: 2.7 }, wrong: ch => RUN[ch],
+  chars: ['他', '她', '它', '你', '我'], seek: ['它', '她', '他'], ring: { x: 0, z: 3.4, r: 3.3 }, wrong: ch => RUN[ch],
   ask: ch => ({ 它: V('Có gì đó lao vụt qua, tím tím, bé tí! Chữ trên biển rơi hết xuống cỏ. Bắt chữ dùng cho CON VẬT.', 'Something small and purple shoots past! The characters fall off the signs. Catch the one for ANIMALS.'), 她: V('Giờ bắt chữ dùng cho CON GÁI.', 'Now the one for GIRLS.'), 他: V('Còn chữ dùng cho CON TRAI nữa!', 'And the one for BOYS!') })[ch]!,
 });
 
@@ -171,14 +171,14 @@ const TWO: Record<string, Step> = {
     { put: (x, z) => put('ba', x, z, { mood: 'wave' }), button: V('Bác lái đò', 'The ferryman'), no: V('Bác to thật, nhưng có mỗi một mình!', 'He is big, but he is only one!') },
   ] }] }),
   nb_hunt: ((s: Step): Step => about(s, ['他们', '她们', '它们']))({
-    who: 'wukong', next: 'nb_pig', at: () => me, watch: () => ({ ...YARD, z: 2.6 }), after: V('他, 她, 它: cùng một tiếng tā, ba cách viết. Nhưng cái bóng tím ban nãy... là ai?', '他, 她, 它: one sound, tā, and three ways to write it. But who was that purple thing?'), ...chase,
-    enter: () => { place(0, 6.8); q.look = 0; chase.enter!(); }, go: () => chase.go!().map(o => ({ ...o, words: [...TA].filter(ch => o.words!.includes(ch)) })), onSolved: () => tomorrow('大家'),
+    who: 'wukong', next: 'nb_pig', at: () => me, watch: () => ({ ...YARD, z: 3.2, d: 10.5, tall: { d: 18 } }), after: V('他, 她, 它: cùng một tiếng tā, ba cách viết. Nhưng cái bóng tím ban nãy... là ai?', '他, 她, 它: one sound, tā, and three ways to write it. But who was that purple thing?'), ...chase,
+    enter: () => { place(0, .4); me.r = 0; q.look = 0; /* behind them, so they run onto the grass, where they can be read */ chase.enter!(); }, go: () => chase.go!().map(o => ({ ...o, words: [...TA].filter(ch => o.words!.includes(ch)) })), onSolved: () => tomorrow('大家'),
   }),
   nb_pig: lies({ words: ['我们', '他们', '大家'], next: 'nb_ink', say: V('Bát Giới tả lại ai đang làm gì. Nhìn kỹ xem hắn nói về AI. Khớp thì tới 对, không khớp thì tới 不对.', 'Pigsy tells who is doing what. Look closely: WHOM does he speak of? If it fits, walk to 对. If not, walk to 不对.'), after: V('大家 thì phải đủ mặt, không trừ một ai.', '大家 means every single one, with nobody left out.'), rounds: [
     { line: lineOf('nm_we_eat'), honest: false, words: ['我们'], no: V('我们 phải có cả hắn, mà bát của hắn đâu? Chỉ có HỌ đang ăn thôi!', '我们 must have him in it, and where is his bowl? Only THEY are eating!'), scene: () => { put('ma', .5, .1, { bowl: true }); put('ba', 1.7, .1, { bowl: true }); } },
     { line: lineOf('nm_they_kids'), honest: true, words: ['他们'], no: V('Hai đứa bé tí, trong đó có một cậu con trai: 他们都是孩子, đúng mà!', 'Two little ones, and one is a boy: 他们都是孩子 is true!'), scene: () => { put('mei', .5, .3, { mood: 'cheer' }); put('di', 1.6, .3, { mood: 'cheer' }); } },
     { line: lineOf('nm_all_tea'), honest: true, words: ['大家'], no: V('Đếm xem: ai cũng cầm chén trà, kể cả Bát Giới. 大家 đúng rồi!', 'Count them: everybody has a cup, Pigsy too. 大家 is right!'), scene: () => { put('pigsy', -1.2, .1, { r: .3, drink: 'tea' }); put('ma', .4, .1, { drink: 'tea' }); put('ba', 1.7, .1, { drink: 'tea' }); } },
-    { line: lineOf('nm_all_sleep'), honest: false, words: ['大家'], no: V('Cô hàng xóm vẫn thức, vẫy tay rối rít kia kìa! Thiếu một người là không còn 大家.', 'The neighbour is wide awake and waving! With one missing it is not 大家.'), scene: () => { put('ge', .2, .1, { mood: 'nap' }); put('ma', 1.1, -.5, { mood: 'wave' }); put('ba', 2, .1, { mood: 'nap' }); } },
+    { line: lineOf('nm_all_sleep'), honest: false, words: ['大家'], no: V('Cô hàng xóm vẫn thức, vẫy tay rối rít kia kìa! Thiếu một người thì 大家 không còn đúng nữa.', 'The neighbour is wide awake and waving! With one missing it is not 大家.'), scene: () => { put('ge', .2, .1, { mood: 'nap' }); put('ma', 1.1, -.5, { mood: 'wave' }); put('ba', 2, .1, { mood: 'nap' }); } },
   ] }),
   nb_ink: mend({ who: 'tripitaka', words: ['们', '我们', '她们', '它们', '大家'], next: 'nb_photo', hide: true, get only() { return { 家: PARTS.家, ...gaps({ 们: [2, 3, 4], 她: [0, 1, 2] }) }; },
     holes: [{ hz: '我们', at: 1, caption: V('chúng ta', 'we') }, { hz: '她们', at: 0, caption: V('họ, toàn phụ nữ', 'they, all women') }, { hz: '它们', at: 0, caption: V('chúng, con vật', 'they, animals') }, { hz: '大家', at: 1, caption: V('mọi người', 'everybody') }],
@@ -228,7 +228,7 @@ const writeName = (): string => ['once', 'word'].includes(fit().ink) ? 'blank' :
 /** The child's name comes out in pieces. It is part of the story and tests no word, so nothing is counted. */
 const bright = forge({
   rounds: [{ ch: '明', word: '明天', mean: V('sáng', 'bright'), said: '', stray: ['口', '子'], say: V('Trả lại nào! Tên của đứa trẻ có hai chữ. 小 còn nguyên, chữ kia vỡ vụn. Ghép lại chữ SÁNG: ban ngày cái gì sáng nhất, ban đêm cái gì sáng nhất?', 'Time to give it back! The child’s name has two characters. 小 is whole, the other is in pieces. Join the one that means BRIGHT: what shines by day, and what by night?') }],
-  where: (i, n) => ({ x: (i - (n - 1) / 2) * 2, z: 2.6 }) /* on the grass: gold is hard to read on the red and white cloth */, anvil: { x: 0, y: 2.7, z: .6, turn: 0 }, size: 1.7,
+  where: (i, n) => ({ x: (i - (n - 1) / 2) * 2, z: 3.4 }) /* on the grass: gold is hard to read on the red and white cloth */, anvil: { x: 0, y: 2.7, z: .6, turn: 0 }, size: 1.7,
 });
 
 const THREE: Record<string, Step> = {
@@ -259,7 +259,7 @@ const THREE: Record<string, Step> = {
     say: i => [V('Mẩu giấy ướt nhòe, chữ nguệch ngoạc. Nó viết gì? Viết lại chữ còn thiếu: “quen”, lời nói và một người.', 'The note is soaked, and the writing is a scrawl. What does it say? Write what is missing: “to know”, speech and a person.'), V('Dòng này thiếu “cũng”.', 'This line lost its “too”.'), V('Dòng này thiếu “và”: cây lúa và cái miệng.', 'This line lost its “and”: grain and a mouth.'), V('Dòng cuối thiếu “rất”.', 'The last line lost its “very”.')][i], after: V('Thì ra thế. Chưa từng có ai đặt tên cho nó. Nó nuốt tên của đứa trẻ, vì tưởng làm vậy thì mình sẽ có tên.', 'So that is it. Nobody ever gave it a name. It swallowed the child’s, hoping that would make it its own.') }),
   nc_forge: { ...bright, kind: undefined, words: [], who: 'sandy', next: 'nc_lamp', apart: true, at: () => ({ x: 0, z: .6 }), watch: () => ({ x: 0, y: 1.1, z: 1.4, d: 10.6, yaw: 0, pitch: .55, tall: { y: .6, d: 17 } }),
     say: () => q.done ? V('日 mặt trời + 月 mặt trăng = 明: sáng! Bạn đã gặp chữ này trong 明天, ngày mai.', '日 sun + 月 moon = 明: bright! You know it from 明天, tomorrow.') : (bright.say as () => Both)(),
-    enter: () => { put('di', -2.4, -1.4, { r: .4 }); small(2.4, -1.4, { r: -.4, mood: 'sad' }); place(0, 5.8); q.look = 0; bright.enter!(); } },
+    enter: () => { put('di', -2.4, -1.4, { r: .4 }); small(2.4, -1.4, { r: -.4, mood: 'sad' }); place(0, 6.6); q.look = 0; bright.enter!(); } },
   nc_lamp: late({ who: 'tripitaka', teach: true, words: [], next: 'nc_ming', focus: () => PAD, aside: true, at: () => ({ x: 0, z: -1.2 }), enter: () => { place(5.2, 2.4); show('lamp', 0, -1.4, 1.1); },
     say: () => q.done ? V('Vết răng biến mất. Đứa trẻ nhìn chiếc đèn, môi mấp máy...', 'The tooth marks are gone. The child looks at the lantern, and their lips begin to move...') : q.pad?.at ? V('Rồi 明: mặt trời 日, mặt trăng 月.', 'Then 明: the sun 日 and the moon 月.') : V('Trả tên lại cho chiếc đèn. Đầu tiên là 小, “nhỏ”.', 'Give the lantern its name back. First 小, “little”.'),
     get pad() { return { text: '小明', rounds: [writeName() as 'trace' | 'blank'], splash: () => ({ x: 0, z: -1.2 }), onStroke: (part: number) => { clearCloth(); show(part < .75 ? 'lamp小' : 'lamp小明', 0, -1.4, 1.1); burst(0, 1.6, -1.2, 34, GOLD); } }; } }),

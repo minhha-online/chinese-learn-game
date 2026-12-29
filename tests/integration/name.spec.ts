@@ -43,24 +43,24 @@ for (const [step, rows, want] of [['na_ask', [['你', '他'], ['叫', '吃'], ['
   expect(p.errors).toEqual([]);
 });
 
-test('any name is the right one, and it is the name used at the end', async ({ page }) => {
-  for (const [id, line] of [['大口', '我叫大口！'], ['小猫', '我叫小猫！'], ['好吃', '我叫好吃！']]) {
-    const p = await visit(page, 'picnic', { step: 'nc_name', query: '' });
-    await p.wait(100);
-    expect((await p.state()).targets.map(t => t.right)).toEqual([true, true, true]);
-    await pick(p, id); await p.wait(30); await p.shot(`name-${id}`);
-    expect((await spoken(page)).at(-1)).toBe(`say ${line}`);
-    await p.until('nc_home'); await p.wait(60); expect(await panel(page)).toContain(id);
-    await page.evaluate(() => localStorage.clear());
-  }
+for (const id of ['大口', '小猫', '好吃']) test(`any name is the right one: ${id} is the name used at the end`, async ({ page }) => {
+  const p = await visit(page, 'picnic', { step: 'nc_name', query: '' });
+  await p.wait(100);
+  expect((await p.state()).targets.map(t => t.right)).toEqual([true, true, true]);
+  await pick(p, id); await p.wait(30); await p.shot(`name-${id}`);
+  expect((await spoken(page)).at(-1)).toBe(`say 我叫${id}！`);
+  await p.until('nc_home'); await p.wait(60);
+  expect(await panel(page)).toContain(id);
 });
 
-test('他们, 她们 and 它们 sound the same, so no listening test sets them against each other', async ({ page }) => {
-  for (const who of ['picnic', 'picnic-strong']) {
-    const p = await visit(page, who, { step: 'nb_intro' }), tests: string[] = [];
-    for (let i = 0; i < 60 && (await p.state()).quest !== 'nb_end'; i++) { const s = await p.state(); if (['T2', 'T7', 'T9', 'T10'].includes(s.kind)) tests.push(...(await spoken(page)).filter(e => /[她它]们/.test(e))); await p.answer(); }
-    expect(tests).toEqual([]);
+for (const who of ['picnic', 'picnic-strong']) test(`${who}: 他们, 她们 and 它们 sound the same, so no listening test sets them against each other`, async ({ page }) => {
+  const p = await visit(page, who, { step: 'nb_intro' }), heard: string[] = [];
+  for (let i = 0; i < 60 && (await p.state()).quest !== 'nb_end'; i++) {
+    const before = (await spoken(page)).length, listening = ['T2', 'T7', 'T9', 'T10'].includes((await p.state()).kind);
+    await p.answer(); if (listening) heard.push(...(await spoken(page)).slice(before));
   }
+  expect(heard.length).toBeGreaterThan(2);
+  expect(heard.filter(e => /[她它]们/.test(e))).toEqual([]);
 });
 
 test('也 is only understood by whoever remembers what was said before', async ({ page }) => {

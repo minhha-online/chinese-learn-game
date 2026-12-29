@@ -65,7 +65,7 @@ export function checkChapter(c: Chapter): void {
   });
 
   for (const who of ['picnic', 'picnic-strong', 'picnic-reader']) test(`${who}: every mistake in ${c.n} is answered, and it can still be finished`, async ({ page }) => {
-    const p = await visit(page, who, { step: c.first, query: '' }), tried = new Set<string>();
+    const p = await visit(page, who, { step: c.first, query: who === 'picnic' ? '' : 'render=cheap' }), tried = new Set<string>();
     for (let i = 0; i < 320; i++) {
       const s = await p.state();
       if (s.quest === c.last) break;
