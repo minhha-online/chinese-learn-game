@@ -1,22 +1,22 @@
-# Chinese Learn Game · Bản tóm tắt để tiếp tục sau
+# Chinese Learn Game · English research summary
 
-**Mục tiêu** — Người mới học tiếng Trung có thể dùng tiếng Trung để giải quyết tình huống, nhớ từ sau nhiều ngày và rút ra điều có ý nghĩa cho cuộc sống. Mỗi màn cần bao phủ đủ từ được giao. Người chơi tự luyện nói, game không bắt dùng micrô.
+Independent research for a Vietnamese beginner. Claude develops the game and Antigravity manages vocabulary. Stage 1 acceptance remains unconfirmed. [Full index](README.md)
 
-**Trạng thái** — Đang chờ Claude hoàn thành Stage 1. Chưa chốt truyện chương tiếp theo hay lập kế hoạch triển khai. Claude phụ trách game, Antigravity phụ trách dữ liệu từ vựng. Các nghiên cứu được lưu riêng, dựa trên [bản mã 6ea8a0c](https://github.com/minhha-online/chinese-learn-game/tree/6ea8a0c5992e644fb9521b58955dd5f3d2ba52b3). Cần phân biệt Stage 2 trong HSK 1 với cấp độ HSK 2.
-
-| Nghiên cứu | Điều cần nhớ |
+| Study | Main question or takeaway |
 |---|---|
-| [1 · Trí nhớ](findings.md) | Thử lại sau một tuần, bỏ cảnh quen thuộc. Đo đọc, nghe và viết riêng. |
-| [2 · Độ phủ](progression.md) | Bản nháp nêu 133/300 mục HSK 1 làm mục tiêu trực tiếp. Còn 167 mục ngoài danh sách này. [Bảng đối chiếu](coverage.tsv) có 995 ID thuộc HSK 1–3 trong kho. |
-| [3 · Hứng thú](engagement.md) | Người chơi đôi khi cố tình chọn sai để xem trò đùa. Quan sát xem họ có đoán được kết quả trước khi chọn không. |
-| [4 · Cảm xúc](storytelling.md) | Câu “Con lạnh không?” có thể trở thành “Mẹ lạnh không?” khi người nhận sự chăm sóc bắt đầu quan tâm đến người khác. Đây là ví dụ, chưa phải cốt truyện. |
-| [5 · Quay lại](motivation.md) | Cổng làng cho phép bỏ qua. Với 10 câu/ngày, tối đa 140 lượt trong 14 ngày. Để ôn đủ 300 từ trong khoảng đó cần thêm cơ hội ngoài cổng. |
-| [6 · Người Việt](vietnamese.md) | Tách âm Hán Việt khỏi nghĩa dùng trong câu. 便宜 là rẻ khi nói về giá. Có [67 ghi chú](han-viet.tsv). |
-| [7 · Cấu tạo chữ](characters.md) | Bộ phận gợi âm có thể khác thanh hoặc âm đầu. Phân biệt mẹo nhớ với nguồn gốc lịch sử. |
-| [8 · Nghe](listening.md) | Đổi vị trí món khách từ chối để biết người chơi có hiểu 不要 hay chỉ chọn món cuối. |
-| [9 · Độ khó](adaptive.md) | Trong mô phỏng, trả lời đúng câu đọc có thể xóa số lần sai nghe. Cần kiểm tra lại đúng kỹ năng từng gây khó. |
-| [10 · Ngữ pháp](grammar.md) | Giữ nguyên từ, đổi trật tự và xem người chơi có đổi hành động tương ứng. Kiểm tra hiểu câu và tự tạo câu riêng. |
+| [1 · Memory](findings.md) | Check listening, reading and writing separately after a delay without familiar scenery. |
+| [2 · Coverage](progression.md) | The earlier draft listed 133 of 300 HSK 1 targets directly. Recheck the assigned IDs against the relevant build. |
+| [3 · Engagement](engagement.md) | A comic consequence can motivate intentional errors. Ask what the player expected. |
+| [4 · Story](storytelling.md) | A child who once received care can later ask a parent the same tender question. |
+| [5 · Motivation](motivation.md) | A skippable daily review cannot guarantee every word will recur. Offer other routes. |
+| [6 · Vietnamese learners](vietnamese.md) | Familiar Sino-Vietnamese sounds can suggest misleading meanings. Check the situation. |
+| [7 · Characters](characters.md) | Separate memory tricks from historical origins and test sound clues cautiously. |
+| [8 · Listening](listening.md) | Move the rejected item within the sentence to detect last-word guessing. |
+| [9 · Adaptation](adaptive.md) | Retest the skill that caused difficulty. Success in reading can hide a listening error. |
+| [10 · Grammar](grammar.md) | Change word order and check whether the action changes. Test production separately. |
+| [11 · Living world](living-world.md) | Remember the player's kindness while varying what a familiar customer needs. |
+| [12 · Conversation repair](repair.md) | Let learners ask for the missing detail. Separate assisted recovery from later independent comprehension. [Try it](repair.html). |
 
-**Bài tự thử** — [12 chữ đầu](check.html) · [Đoán qua bộ phận chữ](character-practice.html) · [Nghe 12 câu](listening.html).
+Research 11 and 12 use GitHub snapshot cc49c94. These proposals await learner testing. Historical snapshots and simulations do not establish learner outcomes.
 
-**Còn chờ xác minh** — Chưa có kết quả chơi thực tế của bản Claude đang làm. Khi tiếp tục, cần đối chiếu đúng phiên bản và quan sát người học trước khi chốt thay đổi. Các con số trên mô tả dữ liệu, mã nguồn hoặc mô phỏng.
+**Recommended next study** — Confidence, guesses and evidence of independent understanding.
