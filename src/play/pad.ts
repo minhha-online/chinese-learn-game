@@ -81,7 +81,7 @@ export function ink(): void {
 }
 
 /** Writes one stroke for the player. */
-export function drawOne(): void { if (q.pad && !q.done && !inkShows(q.pad)) { if (q.pad.mode !== 'trace') helped(holding(step().words ?? [], q.pad.ch)); ink(); } }
+export function drawOne(): void { if (q.pad && !q.done && !inkShows(q.pad)) { if (q.pad.mode !== 'trace') helped(holding(step().words ?? [], q.pad.ch), true); ink(); } }
 
 /** Moves the brush and the fading ink. */
 export function tickPad(dt: number): void {

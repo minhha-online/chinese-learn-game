@@ -1,0 +1,20 @@
+{
+  "pc_tea_not_milk": {"zh": "我喜欢喝茶，不喜欢喝牛奶。", "py": "Wǒ xǐhuan hē chá, bù xǐhuan hē niúnǎi.", "vi": "Tôi thích uống trà, không thích uống sữa.", "en": "I like tea, not milk.", "words": ["我", "喜欢", "喝", "茶", "不", "牛奶"]},
+  "pc_like_tea": {"zh": "我喜欢喝茶。", "py": "Wǒ xǐhuan hē chá.", "vi": "Tôi thích uống trà.", "en": "I like tea.", "words": ["我", "喜欢", "喝", "茶"]},
+  "pc_ask_drink": {"zh": "喜欢喝什么？", "py": "Xǐhuan hē shénme?", "vi": "Thích uống gì ạ?", "en": "What do you like to drink?", "words": ["喜欢", "喝", "什么"]},
+  "pc_ask_eat": {"zh": "喜欢吃什么？", "py": "Xǐhuan chī shénme?", "vi": "Thích ăn gì?", "en": "What do you like to eat?", "words": ["喜欢", "吃", "什么"]},
+  "pc_re_tea": {"zh": "茶，我喜欢喝茶。", "py": "Chá, wǒ xǐhuan hē chá.", "vi": "Trà, tôi thích uống trà.", "en": "Tea. I like tea.", "words": ["茶", "我", "喜欢", "喝"]},
+  "pc_re_milk": {"zh": "牛奶，我喜欢喝牛奶。", "py": "Niúnǎi, wǒ xǐhuan hē niúnǎi.", "vi": "Sữa, em thích uống sữa.", "en": "Milk. I like milk.", "words": ["牛奶", "我", "喜欢", "喝"]},
+  "pc_re_apple": {"zh": "苹果，我喜欢吃苹果。", "py": "Píngguǒ, wǒ xǐhuan chī píngguǒ.", "vi": "Táo, em thích ăn táo.", "en": "Apples. I like apples.", "words": ["苹果", "我", "喜欢", "吃"]},
+  "pc_want_fruit": {"zh": "我想吃水果。", "py": "Wǒ xiǎng chī shuǐguǒ.", "vi": "Tôi muốn ăn trái cây.", "en": "I would like some fruit.", "words": ["我", "想", "吃", "水果"]},
+  "pc_this_milk": {"zh": "这是牛奶！", "py": "Zhè shì niúnǎi!", "vi": "Đây là sữa bò!", "en": "This is milk!", "words": ["这", "是", "牛奶"]},
+  "pc_not_milk": {"zh": "这不是牛奶，这是牛。", "py": "Zhè bú shì niúnǎi, zhè shì niú.", "vi": "Đây không phải sữa, đây là con bò.", "en": "This is not milk, it is a cow.", "words": ["这", "不", "是", "牛奶"]},
+  "pc_milk_not_tea": {"zh": "我不喜欢喝茶，我喜欢喝牛奶。", "py": "Wǒ bù xǐhuan hē chá, wǒ xǐhuan hē niúnǎi.", "vi": "Em không thích uống trà, em thích uống sữa.", "en": "I do not like tea. I like milk.", "words": ["我", "不", "喜欢", "喝", "茶", "牛奶"]},
+  "pc_like_milk": {"zh": "我喜欢喝牛奶。", "py": "Wǒ xǐhuan hē niúnǎi.", "vi": "Tôi thích uống sữa.", "en": "I like milk.", "words": ["我", "喜欢", "喝", "牛奶"]},
+  "pc_apple_not_buns": {"zh": "我喜欢吃苹果，不喜欢吃包子。", "py": "Wǒ xǐhuan chī píngguǒ, bù xǐhuan chī bāozi.", "vi": "Em thích ăn táo, không thích ăn bánh bao.", "en": "I like apples, not buns.", "words": ["我", "喜欢", "吃", "苹果", "不", "包子"]},
+  "pc_like_apple": {"zh": "我喜欢吃苹果。", "py": "Wǒ xǐhuan chī píngguǒ.", "vi": "Em thích ăn táo.", "en": "I like apples.", "words": ["我", "喜欢", "吃", "苹果"]},
+  "pc_order": {"zh": "我想喝牛奶、吃苹果，不要茶。", "py": "Wǒ xiǎng hē niúnǎi, chī píngguǒ, bú yào chá.", "vi": "Em muốn uống sữa, ăn táo, không lấy trà.", "en": "I would like milk and an apple, no tea.", "words": ["我", "想", "喝", "牛奶", "吃", "苹果", "不要", "茶"]},
+  "pc_you_like": {"zh": "你喜欢喝什么？", "py": "Nǐ xǐhuan hē shénme?", "vi": "Bạn thích uống gì?", "en": "What do you like to drink?", "words": ["你", "喜欢", "喝", "什么"]},
+  "pc_like_water": {"zh": "我喜欢喝水。", "py": "Wǒ xǐhuan hē shuǐ.", "vi": "Tôi thích uống nước.", "en": "I like water.", "words": ["我", "喜欢", "喝", "水"]},
+  "pc_please_milk": {"zh": "请喝牛奶。", "py": "Qǐng hē niúnǎi.", "vi": "Mời uống sữa.", "en": "Please have some milk.", "words": ["请", "喝", "牛奶"]}
+}

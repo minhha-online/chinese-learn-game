@@ -8,7 +8,7 @@ import { feelStep, shaken } from './play/feel';
 import { drawPad, tickPad } from './play/pad';
 import { FRIENDS, camera, down, follow, hit, onScreen, standAt, takeTap, view, walk } from './play/move';
 import { keyed, lookAround, onLang, paintPanel, pointers, setTitles, toggleLang, toggleSound } from './play/panel';
-import { V, g, me, q, save, step as storyStep, stray, targets, tickQuest } from './play/play';
+import { V, g, me, openSlot, q, save, step as storyStep, stray, targets, tickQuest } from './play/play';
 import { begun, enterSquare, onDoor, onMouth, showTitle, villagerMood } from './stages/square';
 import { enterMountain, onHome } from './stages/mountain';
 import { enterCloud, onLeaveCloud } from './stages/cloud';
@@ -19,6 +19,8 @@ import { enterDay, onLeaveDay } from './stages/day';
 import { enterEgg, onLeaveEgg } from './stages/egg';
 import { enterBoss, onLeaveBoss } from './stages/boss';
 import './stages/ending';
+import { enterPicnic, samplePlayer } from './stages/picnic';
+import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
 import { drawForge, tickForge } from './play/forge';
@@ -44,9 +46,17 @@ const AWAY: Record<string, () => void> = { boss: enterBoss, mountain: enterMount
 /** Goes on where the player left the game. */
 function resume(): void { (AWAY[save.at.here ?? ''] ?? enterSquare)(); }
 
+/** The trial of Stage 9, by its address only: #picnic goes on from the player's own words, #picnic-<sample player> from made-up ones.
+ *  Each writes to a save of its own, so the real one is never touched. The trial build holds nothing else. */
+const visit = (): string | null => { const m = /^#(picnic(?:-([a-z]+))?)$/.exec(location.hash); return m && (!m[2] || m[2] in PLAYERS) ? m[1] : import.meta.env.MODE === 'trial' ? 'picnic' : null; };
+const trial = visit();
+if (trial) { const who = PLAYERS[trial.slice(7) as keyof typeof PLAYERS]; openSlot(trial, who ? samplePlayer(who) : structuredClone(save)); }
+addEventListener('hashchange', () => { if (visit() !== trial) location.reload(); });
+const goIn = trial ? enterPicnic : resume;
+
 function start(): void {
   startAudio(); sfx.gong(); g.scene = 'play';
-  if (gateWaits()) enterGate(resume); else { markDay(); resume(); }
+  if (gateWaits()) enterGate(goIn); else { markDay(); goIn(); }
 }
 $('bStart').onclick = start;
 // Boards already painted keep their language until the next step; the panel changes at once.
@@ -123,7 +133,7 @@ install({
 
 hangLanterns(save.gates.length);
 showTitle(); standAt(0, 13.4, Math.PI); view.up = -.12;
-if (gateWaits()) setTitles({ start: V('Vào cổng làng', 'To the village gate') }); else if (begun() || (save.at.here ?? '') in AWAY) setTitles({ start: V('Chơi tiếp', 'Continue') });
+if (gateWaits()) setTitles({ start: V('Vào cổng làng', 'To the village gate') }); else if (trial) setTitles({ start: V('Đi dự tiệc', 'To the picnic') }); else if (begun() || (save.at.here ?? '') in AWAY) setTitles({ start: V('Chơi tiếp', 'Continue') });
 paintPanel();
 if (params.get('scene') === 'play') start();
 if (params.get('scene') === 'figures') showFigures();

@@ -6,7 +6,8 @@ import { book, about } from '../content/content';
 import { clamp } from '../game/math';
 import { KINDS, type KindId } from '../game/kinds';
 import { blamed } from '../game/order';
-import { adopt, dayOf, helpGone, meet, miss, readSave, right, type Rules } from '../game/progress';
+import { noteTry, type SkillRules } from '../game/skill';
+import { adopt, dayOf, helpGone, meet, miss, readSave, right, type Rules, type Save } from '../game/progress';
 import type { Both } from '../game/types';
 import { muted, say, sfx } from '../audio';
 import { burst, clearProps, rng } from '../world/scene';
@@ -89,15 +90,18 @@ export interface Step {
 const KEY = 'stolen-words';
 /** Days ahead, for a trial: ?day=1, or #day-1 where a page is given no query. */
 const AHEAD = Number(params.get('day') ?? /^#day-(\d{1,3})$/.exec(location.hash)?.[1]) || 0;
-const stored = (): string | null => { try { return localStorage.getItem(KEY); } catch { return null; } };
+let slot = KEY;
+const stored = (): string | null => { try { return localStorage.getItem(slot); } catch { return null; } };
 export const save = readSave(stored());
 if (params.get('lang')) save.lang = params.get('lang') === 'en' ? 'en' : 'vi';
 /** Writes the save. In private mode there is nowhere to write: play on. A trial day starts from the real save but writes elsewhere. */
-export function store(): void { try { localStorage.setItem(AHEAD ? `${KEY}-trial` : KEY, JSON.stringify(save)); } catch { /* nowhere to write */ } }
+export function store(): void { try { localStorage.setItem(AHEAD ? `${slot}-trial` : slot, JSON.stringify(save)); } catch { /* nowhere to write */ } }
+/** Plays on another save, so that a trial never touches the player's own. It goes on where it was left, or begins as `first` says. */
+export function openSlot(name: string, first: Save): void { const lang = save.lang; slot = `${KEY}-${name}`; const was = stored(); Object.assign(save, was ? readSave(was) : first, { lang }); }
 // Every tab writes the whole save, so a tab first takes over what another one wrote: at once, or when Back brings the page out of
 // the browser's cache. A trial day keeps its own.
 if (!AHEAD) {
-  addEventListener('storage', e => { if (e.key === KEY) adopt(save, stored()); });
+  addEventListener('storage', e => { if (e.key === slot) adopt(save, stored()); });
   addEventListener('pageshow', e => { if (e.persisted) adopt(save, stored()); });
 }
 
@@ -106,6 +110,11 @@ export const RULES: Rules = {
   get helpEvery() { return tune.help_fades_every; },
   get learnKinds() { return tune.learn_kinds; },
 };
+export const SKILLS: SkillRules = {
+  get window() { return tune.skill_window; }, get few() { return tune.skill_few; }, get sure() { return tune.skill_sure; }, get weak() { return tune.skill_weak; }, get strong() { return tune.skill_strong; },
+};
+/** Notes how a test went for its skill: right alone, or missed. With help and no miss it says nothing, and a first guess never counts. */
+function noteSkill(s: Step): void { if (s.kind && !s.guess && s.words?.length && (q.slips || !q.miss)) noteTry(save, KINDS[s.kind].skill, !q.slips, SKILLS); }
 /** Today, or the trial day: 1 is tomorrow, so the Morning Gate can be tried without waiting. */
 export const today = (): number => dayOf(new Date()) + AHEAD;
 
@@ -115,6 +124,8 @@ export const T = (o: string | Both): string => typeof o === 'string' ? o : o[sav
 export interface Quest {
   /** Words of this step that were missed or helped with: they earn nothing here. */
   spoiled: string[];
+  /** Real misses. Asking for something to be said again in a simpler way is help, not a miss. */
+  slips: number;
   id: string; t: number; miss: number; done: boolean; failed: boolean; gone: string[]; msg: Both | null; spoke: boolean;
   /** Turn the camera to this angle, until the player walks or turns it. */
   look: number | null; hurt: number; pad: Pad | null; reveal: string | undefined; peek: boolean;
@@ -129,7 +140,7 @@ export const g = {
   /** Won words, clean answers and questions of this visit. */
   won: [] as string[], clean: 0, asked: 0,
 };
-const fresh = (id: string): Quest => ({ id, spoiled: [], t: 0, miss: 0, done: false, failed: false, gone: [], msg: null, spoke: false, look: null, hurt: 0, pad: null, reveal: undefined, peek: false, note: null });
+const fresh = (id: string): Quest => ({ id, spoiled: [], slips: 0, t: 0, miss: 0, done: false, failed: false, gone: [], msg: null, spoke: false, look: null, hurt: 0, pad: null, reveal: undefined, peek: false, note: null });
 export let q: Quest = fresh('intro');
 export const me: Runner = { x: 0, z: 13.4, r: Math.PI, walk: 0, stuck: 0, goal: null };
 
@@ -187,7 +198,7 @@ export function solved(reveal?: string): void {
     g.asked++;
     if (!q.miss) g.clean++;
     for (const w of words) if (!q.spoiled.includes(w)) right(save, idOf(w), s.kind ?? null, today(), RULES);
-    win(words);
+    win(words); noteSkill(s);
   }
   s.onSolved?.();
   store();
@@ -204,19 +215,19 @@ export function missed(msg: Both, id?: string, words?: string[]): void {
   if (q.done) return;
   const s = step();
   if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); if (!s.guess) for (const w of lost) if (!s.spare?.includes(w)) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
-  q.miss++; q.msg = msg; q.hurt = 1; me.goal = null;
+  q.miss++; q.slips++; q.msg = msg; q.hurt = 1; me.goal = null;
   if (id) q.gone.push(id);
   sfx.bad();
   if (s.once) {
-    q.done = q.failed = true; q.t = 0; q.reveal = s.line; g.asked++;
+    q.done = q.failed = true; q.t = 0; q.reveal = s.line; g.asked++; noteSkill(s); store();
     if (q.reveal) say(q.reveal);
   } else if (s.hear) { q.spoke = false; q.t = -.8; }
   s.onMiss?.();
   paint();
 }
 
-/** The player asked for help: the answer still counts, but not as a first try. */
-export function helped(words?: string[]): void { if (!q.miss) q.miss = 1; q.spoiled.push(...blame(words)); }
+/** The player asked for help: the answer still counts, but not as a first try. slip: it shows that the word was not known. */
+export function helped(words?: string[], slip = false): void { if (!q.miss) q.miss = 1; if (slip) q.slips++; q.spoiled.push(...blame(words)); }
 
 /** One round of a longer test is right, and the next begins. */
 export function nextRound(msg: Both): void { q.spoke = false; q.t = -.9; q.gone = []; q.msg = msg; sfx.good(); burst(me.x, 1.6, me.z, 20, [0x35d0a0, 0xfff1cf]); paint(); }

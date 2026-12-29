@@ -1,0 +1,6 @@
+{
+  "beginner": {"vi": "Người mới", "en": "Beginner", "words": ["水", "茶", "喝", "我", "想"], "skills": {"listen": "1", "read": "11", "write": ""}},
+  "reader": {"vi": "Đọc tốt, nghe yếu", "en": "Reads well, hears less", "words": ["水", "茶", "喝", "我", "想", "吃", "不", "你", "什么", "请", "包子", "这", "是", "要", "不要"], "skills": {"listen": "00100101", "read": "1101111111", "write": "10110"}},
+  "nopen": {"vi": "Nhận ra chữ, không viết được", "en": "Knows words, cannot write", "words": ["水", "茶", "喝", "我", "想", "吃", "不", "你", "什么", "请", "包子", "这", "是", "要", "不要"], "skills": {"listen": "1110111111", "read": "1101111111", "write": "001000"}},
+  "strong": {"vi": "Giỏi cả ba", "en": "Strong in all three", "words": ["水", "茶", "喝", "我", "想", "吃", "不", "你", "什么", "请", "包子", "这", "是", "要", "不要"], "skills": {"listen": "1110111111", "read": "1111111101", "write": "1111011111"}}
+}

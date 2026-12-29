@@ -30,7 +30,7 @@ function card(): string {
 /** Walks up to the gate. done is called when the player goes through. */
 export function enterGate(done: () => void): void {
   after = done; results = [];
-  const all = pool(), ids = wordsForGate(save, today(), id => book.byId.has(id) && kindsFor(id, all.length).length > 0, tune.gate_size);
+  const all = pool(), ids = wordsForGate(save, today(), id => book.byId.has(id) && kindsFor(id, all.length).length > 0, tune.gate_size, tune.gate_new);
   questions = planGate({ ids, can: id => kindsFor(id, all.length), pool: all, alike, easierAfter: tune.easier_after, save, rng });
   if (!questions.length) { leave(); return; }
   const steps: Record<string, Step> = {

@@ -32,4 +32,7 @@ holds no comments. The values themselves are in `data/config.json`.
 - `bite_escaped`, `bite_miss`, `bite_due`, `bite_kind`, `bite_memory`, `bite_day`, `bite_streak`: how the Word-Eater picks its words (`src/game/boss.ts`, `weakness`): points for a word that got away, for each miss (up to 3), for being due, for each kind short of `learn_kinds`, for never having been written, for each day unseen (up to 14), and points off for each right answer in a row (up to 6)
 - `boss_lamps`: lamps at the start of a round of the fight; a slip puts one out, and the second time a round is played again there are two more
 - `boss_words_needed`: the fewest tested words the fight can be dealt from
+- `gate_new`: places in the Morning Gate kept for the newest words that are due and were never asked on a later day
+- `skill_window`, `skill_few`, `skill_sure`, `skill_weak`, `skill_strong`: how support is fitted to a player, skill by skill (`src/game/skill.ts`): how many of the newest tries count; under how many nothing is known; how many "strong" needs; and the shares of right answers for "needs more support" and "strong". First guesses, to be tuned by play
+- `picnic_seconds`: how long the picnic shows what a choice did before it goes on
 - `review_days`: days until a learned word comes back, one after the other

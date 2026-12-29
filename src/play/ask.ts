@@ -31,14 +31,20 @@ const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && shor
 /** One syllable with a tone of its own and a recording: it can be flown. */
 const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyin).length === 1 && recorded(w.hanzi);
 
+/** Words of Stage 9 that are met by ear and eye only, so far: nobody showed the player how to write all of them. */
+const UNWRITTEN = ['牛奶', '苹果', '水果', '喜欢'];
+/** Pairs where one meaning holds the other, so that a sign with either would be true: an apple is a fruit. */
+const HOLDS = [['苹果', '水果']];
+
 /** The kinds of test this word can be asked in, of those built so far. */
 export function kindsFor(id: string, poolSize: number): KindId[] {
-  const w = word(id), out: KindId[] = [];
+  const w = word(id), out: KindId[] = [], written = !UNWRITTEN.includes(w.hanzi);
   if (poolSize >= 3) out.push('T5');
   if (poolSize >= 3 && single(w)) out.push('T4');
   if (recorded(w.hanzi)) out.push('T9');
   if (flies(w)) out.push('T2');
   if (SPLIT[w.hanzi]) out.push('T3');
+  if (!written) return out;
   if (writable(w)) {
     if (hanziOf(w.hanzi).length === 1) out.push('T8');
     if (w.example.hanzi.includes(w.hanzi)) out.push('T12');
@@ -51,7 +57,7 @@ const parts = (s: string): string[] => s.toLowerCase().split(/[;,]/).map(p => p.
 /** Too close in sound or meaning to stand side by side. */
 export function alike(a: string, b: string): boolean {
   const x = word(a), y = word(b), share = (k: 'vi' | 'en'): boolean => parts(x.meaning[k]).some(p => parts(y.meaning[k]).includes(p));
-  return x.hanzi === y.hanzi || x.pinyin === y.pinyin || share('vi') || share('en');
+  return HOLDS.some(p => p.includes(x.hanzi) && p.includes(y.hanzi)) || x.hanzi === y.hanzi || x.pinyin === y.pinyin || share('vi') || share('en');
 }
 
 /** A step that asks one question at a spot. */

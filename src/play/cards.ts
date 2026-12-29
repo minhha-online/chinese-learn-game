@@ -134,6 +134,11 @@ export const PICTURES: Record<string, Picture> = {
   明: P('<circle cx="28" cy="50" r="18"/><path d="M28 20V24M28 76V80M4 50H2M86 22A32 32 0 1 0 88 78A26 32 0 0 1 86 22Z"/>', 'mặt trời 日 và mặt trăng 月 cùng tỏa sáng. Trăng lặn, mặt trời mọc: ngày mai.', 'the sun 日 and the moon 月 shine together. The moon goes, the sun comes: tomorrow.'),
   // The Boss (Stage 8)
   再见: W('<path d="M10 40Q50 6 90 40Q50 74 10 40Z"/><circle cx="50" cy="40" r="11"/><path d="M42 62V74Q38 88 22 92M58 62V84Q60 92 82 88V80"/>', '再 lại + 见 gặp: “gặp lại nhé!” Chữ xưa của 见 là 見: con mắt 目 trên một người.', '再 again + 见 to see: “see you again!” The old form of 见 is 見: an eye 目 on top of a person.'),
+  // Stage 9, The Empty Seat
+  牛奶: W('<path d="M34 10H66V26L76 42V92H24V42L34 26Z"/><path d="M24 58H76M36 72Q50 82 64 72"/>', '牛 con bò + 奶 sữa. 奶 có 女, người phụ nữ, ở bên trái; 乃 bên phải cho biết âm.', '牛 cow + 奶 milk. 奶 has 女, a woman, on the left; 乃 on the right gives the sound.'),
+  苹果: W('<path d="M50 32Q26 18 16 42Q10 74 38 92Q50 86 62 92Q90 74 84 42Q74 18 50 32ZM50 32Q48 16 58 6M58 14Q74 4 82 14Q70 24 58 14"/>', '苹 có 艹, cỏ cây, ở trên + 果 quả trên cây.', '苹 has 艹, plants, on top + 果 a fruit on a tree.'),
+  水果: W('<path d="M50 40Q32 28 22 46Q18 72 40 88Q50 84 60 88Q82 72 78 46Q68 28 50 40ZM50 40V22M12 18L6 32M88 18L94 32M50 6V10"/>', '水 nước + 果 quả: thứ quả mọng nước!', '水 water + 果 fruit of a tree: juicy fruit!'),
+  喜欢: W('<path d="M50 88Q10 60 12 36Q16 16 34 18Q46 20 50 34Q54 20 66 18Q84 16 88 36Q90 60 50 88ZM36 48V52M64 48V52M38 62Q50 72 62 62"/>', '喜 vui + 欢 mừng: thấy vui thì là thích.', '喜 joy + 欢 merry: what gives you joy, you like.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -141,7 +146,8 @@ export const PARTS: Record<string, number[]> = { 睡: [0, 1, 2, 3, 4], 喝: [0, 
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
-  /* Stage 6: 日 is also in 早, so of 晚 it is 免 that is written */ 晚: [4, 5, 6, 7, 8, 9, 10], 起: [0, 1, 2, 3, 4, 5, 6], 班: [0, 1, 2, 3], 觉: [5, 6, 7, 8] };
+  /* Stage 6: 日 is also in 早, so of 晚 it is 免 that is written */ 晚: [4, 5, 6, 7, 8, 9, 10], 起: [0, 1, 2, 3, 4, 5, 6], 班: [0, 1, 2, 3], 觉: [5, 6, 7, 8],
+  /* Stage 9: 女 is in many characters, so of 奶 it is 乃 that is written */ 奶: [3, 4] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

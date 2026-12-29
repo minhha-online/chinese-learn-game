@@ -9,11 +9,14 @@ export interface Question { id: string; kind: KindId; shown: string; others: str
 /** True on the first visit of a later day, when there is a word to ask about. */
 export const gateIsDue = (save: Save, day: number): boolean => save.day !== null && day > save.day && Object.values(save.words).some(taught);
 
-/** The words to ask, most needed first: due today, then escaped, then the longest unseen. */
-export function wordsForGate(save: Save, day: number, known: (id: string) => boolean, size: number): string[] {
+/** The words to ask, most needed first: due today, then escaped, then the longest unseen. Up to `fresh` places go to the newest words
+ *  that are due and were never asked on a later day: behind a long queue of old words they would not come back for weeks. */
+export function wordsForGate(save: Save, day: number, known: (id: string) => boolean, size: number, fresh = 0): string[] {
   const rank = (id: string): number => { const r = save.words[id]; return r.due !== null && r.due <= day ? 0 : r.escaped ? 1 : 2; };
-  return Object.keys(save.words).filter(id => known(id) && taught(save.words[id]))
-    .sort((a, b) => rank(a) - rank(b) || save.words[a].last - save.words[b].last || (a < b ? -1 : 1)).slice(0, size);
+  const all = Object.keys(save.words).filter(id => known(id) && taught(save.words[id]))
+    .sort((a, b) => rank(a) - rank(b) || save.words[a].last - save.words[b].last || (a < b ? -1 : 1));
+  const first = all.filter(id => rank(id) === 0 && !save.words[id].remembered).sort((a, b) => save.words[b].last - save.words[a].last).slice(0, fresh);
+  return [...first, ...all.filter(id => !first.includes(id))].slice(0, size);
 }
 
 /** Two other words, never one that could be taken for the first. */

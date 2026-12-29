@@ -1,5 +1,5 @@
 // What the player knows, saved by word id. A new or longer word list never moves anyone's progress.
-import { KINDS, type KindId } from './kinds';
+import { KINDS, type KindId, type Skill } from './kinds';
 
 export type Lang = 'vi' | 'en';
 
@@ -38,12 +38,14 @@ export interface Save {
   /** The last day played. */
   day: number | null;
   gates: GateResult[];
+  /** The newest first tries of each skill, '1' right and '0' missed (src/game/skill.ts). A save from before this has none: unknown, not weak. */
+  skills: Record<Skill, string>;
 }
 
 /** The numbers these rules use, from data/config.json. */
 export interface Rules { reviewDays: readonly number[]; helpEvery: number; learnKinds: number }
 
-export const newSave = (): Save => ({ v: 1, lang: 'vi', words: {}, at: {}, day: null, gates: [] });
+export const newSave = (): Save => ({ v: 1, lang: 'vi', words: {}, at: {}, day: null, gates: [], skills: { listen: '', read: '', write: '' } });
 const newRecord = (): WordRecord => ({ met: false, heard: 0, read: 0, used: 0, remembered: 0, kinds: [], streak: 0, misses: 0, missed_in: null, escaped: false, last: -1, due: null, step: 0 });
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -59,6 +61,7 @@ export function readSave(text: string | null): Save {
   if (typeof raw.day === 'number' && Number.isFinite(raw.day)) save.day = raw.day;
   if (isObject(raw.at)) for (const [k, v] of Object.entries(raw.at)) if (typeof v === 'string') save.at[k] = v;
   if (Array.isArray(raw.gates)) for (const g of raw.gates) if (isObject(g)) save.gates.push({ day: count(g.day), asked: count(g.asked), right: count(g.right) });
+  if (isObject(raw.skills)) for (const k of ['listen', 'read', 'write'] as const) { const v = raw.skills[k]; if (typeof v === 'string' && /^[01]*$/.test(v)) save.skills[k] = v; }
   if (isObject(raw.words)) for (const [id, w] of Object.entries(raw.words)) {
     if (!isObject(w) || !/^hsk\d_\d{4}$/.test(id)) continue;
     save.words[id] = {
@@ -99,7 +102,7 @@ export function right(save: Save, id: string, kind: KindId | null, day: number, 
   if (kind && !r.kinds.includes(kind)) r.kinds.push(kind);
   if (later) r.remembered++;
   r.streak++; r.misses = 0; r.missed_in = null; r.escaped = false; r.last = day;
-  if (!learned(r, rules)) return;
+  if (!learned(r, rules)) { if (r.due !== null && day >= r.due) r.due = day + rules.reviewDays[0]; return; }
   const last = rules.reviewDays.length - 1;
   if (!before || r.due === null) { r.step = 0; r.due = day + rules.reviewDays[0]; }
   else if (day >= r.due) { r.step = Math.min(r.step + 1, last); r.due = day + rules.reviewDays[r.step]; }
@@ -111,6 +114,13 @@ export function miss(save: Save, id: string, kind: KindId | null, day: number, r
   r.misses++; r.streak = 0; r.last = day;
   if (kind) { r.missed_in = kind; r.escaped = true; }
   if (r.due !== null) { r.step = 0; r.due = day + rules.reviewDays[0]; }
+}
+
+/** A word met today comes back tomorrow, however it went: also when it was only guessed at. */
+export function comeBack(save: Save, id: string, day: number, rules: Rules): void {
+  const r = meet(save, id);
+  if (r.last < 0) r.last = day;
+  r.due ??= day + rules.reviewDays[0];
 }
 
 /** Has the word been in a test or a teaching scene, and not only seen in passing? */
