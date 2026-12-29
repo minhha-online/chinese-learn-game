@@ -1,5 +1,5 @@
-// Playwright runs tests/integration/ against dist-single/index.html, opened from
-// disk: no dev server and no port (npm run test:e2e builds it first).
+// Playwright runs tests/integration/ against dist-single/index.html, answered by
+// the test itself (tests/integration/player.ts): no dev server and no port (npm run test:e2e builds it first).
 import { defineConfig } from '@playwright/test';
 import { spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';

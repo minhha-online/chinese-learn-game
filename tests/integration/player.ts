@@ -1,8 +1,6 @@
-// A player for the checks: opens the single-file build, walks by the hook and writes with a real pointer.
+// A player for the checks: opens the single-file build at a web address, walks by the hook and writes with a real pointer.
 import { expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
-import { pathToFileURL } from 'node:url';
 
 export interface State {
   quest: string; solved: boolean; failed: boolean; miss: number; x: number; z: number; strokes: number; kind: string;
@@ -10,6 +8,9 @@ export interface State {
   pad: { ch: string; mode: string; next: number } | null;
 }
 export const KEY = 'stolen-words';
+/** The address the checks open; route() answers it with the build. From disk (file://) Chrome can hand a page an old
+ *  copy of its own localStorage when it is read as the page opens, which players online never meet. */
+const HOME = 'http://game.test/';
 const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians;
 
 export class Player {
@@ -20,7 +21,8 @@ export class Player {
     page.on('console', m => { if (m.type() === 'error') this.errors.push(m.text()); });
   }
   async open(query: string): Promise<void> {
-    await this.page.goto(`${pathToFileURL(resolve('dist-single/index.html')).href}?manual=1&seed=7&${query}`);
+    await this.page.route(`${HOME}**`, r => r.fulfill({ contentType: 'text/html', body: readFileSync('dist-single/index.html', 'utf8') }));
+    await this.page.goto(`${HOME}?manual=1&seed=7&${query}`);
     await expect.poll(() => this.page.evaluate(() => typeof window.game?.step)).toBe('function');
   }
   state(): Promise<State> { return this.page.evaluate(() => window.game!.state as never); }
