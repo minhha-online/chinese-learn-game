@@ -33,7 +33,7 @@ addEventListener('tune', () => setMuted(muted));
 
 let swallowed = false;
 /** The Word-Eater has the voice in its teeth (Stage 8): nothing sounds, whatever the player chose. Never touches the mute button. */
-export function swallow(on: boolean): void { swallowed = on; if (on) hush(); }
+export function swallow(on: boolean): void { if (on !== swallowed) events.push(on ? 'sound bitten' : 'sound back'); swallowed = on; if (on) hush(); }
 
 /** One plucked string note. */
 export function pluck(f: number, dur = .5, type: OscillatorType = 'triangle', vol = .3, wait = 0): void {

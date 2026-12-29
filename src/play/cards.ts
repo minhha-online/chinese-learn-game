@@ -92,6 +92,8 @@ export const PICTURES: Record<string, Picture> = {
   车: P('<path d="M50 6V94M26 38H74V62H26Z"/><path d="M12 24V76M88 24V76M12 50H26M74 50H88"/>', 'chữ xưa là 車: cỗ xe nhìn từ trên xuống, hai bên là bánh xe.', 'the old form is 車: a cart seen from above, with a wheel on each side.'),
   开: P('<path d="M10 10V90M90 10V90M10 14L38 24V84L10 90M90 14L62 24V84L90 90M38 50H62"/>', 'chữ xưa là 開: hai tay kéo then cửa. Mở cửa, mở máy, và cả lái xe!', 'the old form is 開: two hands lift the bar of a gate. To open, to turn on, and to drive!'),
   书: P('<path d="M12 22Q32 12 50 24Q68 12 88 22V82Q68 72 50 84Q32 72 12 82ZM50 24V84M24 36L40 38M24 50L40 52M60 38L76 36M60 52L76 50"/>', 'chữ xưa là 書: bàn tay cầm bút lông đang viết. Hán Việt là thư, như thư viện.', 'the old form is 書: a hand with a brush, writing.'),
+  // The Boss (Stage 8)
+  再见: W('<path d="M10 40Q50 6 90 40Q50 74 10 40Z"/><circle cx="50" cy="40" r="11"/><path d="M42 62V74Q38 88 22 92M58 62V84Q60 92 82 88V80"/>', '再 lại + 见 gặp: “gặp lại nhé!” Chữ xưa của 见 là 見: con mắt 目 trên một người.', '再 again + 见 to see: “see you again!” The old form of 见 is 見: an eye 目 on top of a person.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */

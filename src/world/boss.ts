@@ -3,8 +3,8 @@
 import * as THREE from 'three';
 import { clamp, ease } from '../game/math';
 import type { Loose } from '../game/types';
-import { C, G, M, bake, ball, board, box, cone, geo, hanziGeo, lanternOn, many, mat, ramp, ring, tube, type BoardText } from './models';
-import { addPlace, cast, world } from './scene';
+import { C, G, M, animate, bake, ball, board, box, cone, geo, hanziGeo, kin, lanternOn, many, mat, ramp, ring, tube, type BoardText } from './models';
+import { addPlace, cast, things, world } from './scene';
 import type { Who } from './models';
 
 /** How the hall is now. dark: 1 when every light is out. lit: wall lamps burning, 0 to 3. planks: of the bridge, 0 to 3. open: how far the
@@ -12,7 +12,7 @@ import type { Who } from './models';
 export interface Hall { dark: number; lit: number; planks: number; open: number; out: number; fat: number }
 export const REST: Hall = { dark: .12, lit: 3, planks: 3, open: .25, out: 0, fat: .3 };
 /** What changes at once. */
-export const scenery = { head: true, small: null as null | { x: number; z: number; r: number; mood: '' | 'sad' | 'cheer' | 'talk'; y?: number }, gone: [] as Who[], lamps: 0, most: 3, note: false, inked: false, jolt: 0 };
+export const scenery = { head: true, small: null as null | { x: number; z: number; r: number; mood: '' | 'sad' | 'cheer' | 'talk'; y?: number }, gone: [] as Who[], /** A visitor who comes or goes, k of the way. */ guest: null as null | { come: boolean; k: number }, lamps: 0, most: 3, note: false, jolt: 0 };
 
 const live = <T extends THREE.Object3D>(o: T): T => { o.userData.live = true; return o; };
 const pack = <T extends THREE.Object3D>(o: T): T => { o.userData.live = false; bake(o); return live(o); };
@@ -60,6 +60,7 @@ function build(): HallPlace {
   const lamp = (x: number, y: number, z: number): THREE.Group => { const g = live(G(root, x, y, z)); lanternOn(g, 0, 0, 0); return pack(g); };
   const walls = [[-7.4, 4.4, -3.4], [0, 8.2, -5.4], [7.4, 4.4, -3.4]].map(([x, y, z]) => { const g = lamp(x, y, z); g.scale.setScalar(2.4); return g; }), dead = walls.map(w => { const d = live(G(root)); d.position.copy(w.position); M(d, ball(.2, 14), 0x4a2a3a, 0, 0, 0, 0, 0, 0, [2.4, 2.8, 2.4]); return pack(d); });
   const mine = Array.from({ length: 5 }, () => { const g = lamp(0, 2, 0); g.scale.setScalar(.6); return g; });
+  const guest = live(kin('jie')); root.add(guest);
   const head = bigHead(); root.add(head.root); const small = little(); root.add(small.root);
   // The voice it has bitten: a note in its teeth.
   const note = live(G(root)); M(note, ball(.34, 14), mat(0x35d0a0, { glow: .6 }), 0, 0, 0, 0, 0, .3, [1.3, .9, .5]); M(note, tube(.06, .06, 1.5, 8), mat(0x35d0a0, { glow: .6 }), .36, .72, 0); M(note, box(.55, .16, .1), mat(0x35d0a0, { glow: .6 }), .6, 1.35, 0, 0, 0, -.5); pack(note);
@@ -77,6 +78,8 @@ function build(): HallPlace {
       head.pupils.forEach(p => { p.position.x = clamp(wuk.x * .05, -.2, .2); p.position.y = -.12 + Math.sin(t * .7) * .05; });
       note.visible = scenery.note && scenery.head; if (note.visible) { note.position.set(1.1 + shake, 2.4 + Math.sin(t * 1.1) * .08, -8.35 + lunge * 6.2); note.rotation.z = -.35 + Math.sin(t * 5) * .1; }
       for (const s of speakers) if (s.visible) { s.userData.glow.emissiveIntensity = s.userData.on ? .85 + Math.sin(t * 7) * .12 : .35; s.userData.ball.rotation.z = s.userData.on ? Math.sin(t * 9) * .08 : 0; }
+      const v = scenery.guest; guest.visible = !!v;
+      if (v) { const e = v.come ? v.k : 1 - v.k, go = v.k < 1 ? 1 : 0; guest.position.set(e * 1.7, 0, -9.2 + e * 7.4); guest.rotation.y = v.come ? .2 : Math.PI + .2; animate(guest, t, go, {}); }
       const l = scenery.small; small.root.visible = !!l;
       if (l) { const hop = l.mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0; small.root.position.set(l.x, (l.y ?? 0) + hop, l.z); small.root.rotation.y = l.r; small.j.b.rotation.x = l.mood === 'sad' ? .16 : 0; small.j.b.scale.y = 1 + Math.sin(t * 2.6) * .02; small.j.mouth.scale.y = l.mood === 'talk' ? .8 + Math.abs(Math.sin(t * 11)) * 1.4 : l.mood === 'cheer' ? 1.6 : 1; small.j.arms.forEach((a: Loose, i: number) => { a.rotation.z = l.mood === 'cheer' ? (i ? 1 : -1) * 2.2 : 0; }); }
       for (const w of ['pigsy', 'tripitaka', 'sandy'] as Who[]) cast[w].visible = !scenery.gone.includes(w);
@@ -105,3 +108,15 @@ const splash = M(world, ring(1, .07, 30), mat(0x7a6ad0, { glow: .5 }), 0, .06, 0
 export function putSplash(x: number, z: number, k: number): void { splash.visible = k < 1; splash.position.set(x, .07, z); splash.scale.setScalar(.4 + k * 2.4); }
 /** Takes away what the fight put out. */
 export function clearHall(): void { paper.visible = flying.visible = splash.visible = false; for (const s of speakers) s.visible = false; }
+
+// ---- The mouth in the village ------------------------------------------------------------------------------------------------------
+const teeth = Array.from({ length: 7 }, (_, i) => { const a = (i - 3) * .42, top = i % 2 === 0, t = M(things.mouth, cone(.3, 1.5, 7), C.cream, Math.sin(a) * 1.35, 1.9 + (top ? .75 : -.75), .3, top ? Math.PI : 0); t.userData.live = true; return t; });
+/** What became of the mouth: a tiny cinema with a lit screen, lanterns, a ticket stool, and the Word-Eater beside it. */
+const cinema = G(things.mouth), mate = little();
+M(cinema, geo('gulp', () => new THREE.CircleGeometry(1.8, 30)), new THREE.MeshBasicMaterial({ color: 0xffdc94 }), 0, 1.9, .06).castShadow = false; M(cinema, box(3.4, .5, .12), C.verm, 0, .55, .3); for (const s of [-1, 1]) M(cinema, box(.42, 3, .14), 0x9c2030, s * 1.5, 1.95, .3);
+for (let i = 0; i < 5; i++) lanternOn(cinema, (i - 2) * .85, 4.75 - Math.abs(i - 2) * .22, .5); M(cinema, tube(.42, .48, .62, 16), C.gold, -2.35, .31, 1.1); cinema.add(mate.root); mate.root.position.set(2.3, 0, 1.3); mate.root.scale.setScalar(1.25);
+/** left: how many doors are still to do, one tooth each. won: the fight is over. */
+export function dressMouth(left: number, won: boolean, t: number): void {
+  teeth.forEach((o, i) => { o.visible = i < left && !won; }); cinema.visible = won;
+  if (won) { mate.j.b.scale.y = 1 + Math.sin(t * 2.6) * .02; mate.j.arms[1].rotation.z = 1.9 + Math.sin(t * 6) * .35; }
+}

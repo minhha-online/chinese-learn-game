@@ -67,6 +67,8 @@ export interface Step {
   onMiss?: () => void;
   /** Words that have paid for a slip already: another one costs them nothing more. */
   spare?: readonly string[];
+  /** Sentences to read in Chinese only, large; open: their meaning was asked for. */
+  film?: () => { zh: string[]; open: boolean };
   /** Who speaks, when it is none of the friends. */
   as?: Both;
   /** The help on the writing sheet is gone, until the first miss. */

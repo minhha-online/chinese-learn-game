@@ -24,7 +24,11 @@ const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], INK = [0x3a2a7a, 0x1a1238, 0x7a6ad0
 
 // ---- The hall now ---------------------------------------------------------------------------------------------------------------
 let goal: Hall = { ...REST }, now: Hall = { ...REST }, inside = false, waiting: { t: number; f: () => void }[] = [];
-const later = (t: number, f: () => void): void => { waiting.push({ t, f }); };
+/** Does something after t seconds, unless the step is over. */
+export const later = (t: number, f: () => void): void => { waiting.push({ t, f }); };
+/** What the ending adds: its clock, its pictures, and what it deals at each visit. */
+let show: { tick: (dt: number) => void; draw: (t: number) => void; visit: () => void } = { tick: () => {}, draw: () => {}, visit: () => {} };
+export function onShow(o: typeof show): void { show = o; }
 /** Wukong as a character on its way to the bridge. */
 let dive: { ch: string; right: boolean; t: number; x: number; z: number; then: () => void } | null = null;
 let rings: { x: number; z: number; t: number } | null = null;
@@ -36,6 +40,7 @@ function tick(dt: number): void {
   for (const k of Object.keys(now) as (keyof Hall)[]) { const pace = k === 'open' || k === 'out' ? 3.4 : k === 'dark' ? 1.4 : 1.6; now[k] += clamp(goal[k] - now[k], -dt * pace, dt * pace); }
   scenery.jolt = Math.max(0, scenery.jolt - dt * 1.6);
   if (dive && (dive.t += dt / 1.15) >= 1) { const d = dive; if (!d.right && !rings) { rings = { x: d.x, z: d.z, t: 0 }; burst(d.x, .4, d.z, 40, INK, 7); sfx.thud(); } if (d.t >= (d.right ? 1.25 : 1.9)) { dive = null; flying.visible = false; d.then(); } }
+  show.tick(dt);
   if (rings && (rings.t += dt / 1.3) >= 1) rings = null;
   if (toss !== null && (toss += dt / 1.1) >= 1) { toss = null; burst(me.x, .5, me.z, 50, INK, 6); sfx.thud(); }
   tickEar(dt);
@@ -46,16 +51,19 @@ function hero(): Hero | null {
 }
 function draw(t: number): void {
   if (!inside) return;
-  setSky(-.12, now.dark); hall().draw(now, t); drawEar(t);
+  setSky(-.12, now.dark); show.draw(t); hall().draw(now, t); drawEar(t);
   if (dive) { const k = clamp(dive.t, 0, 1), e = k * k * (3 - 2 * k); putFlying(dive.ch, dive.x * e, 1.6 + Math.sin(k * Math.PI) * 3.2 - e * (dive.right ? 1.35 : 2.4), 1 + (dive.z - 1) * e, 1.9, dive.right ? -e * Math.PI / 2 : 0, dive.right ? 0 : e * 5); if (k >= 1 && !dive.right) flying.visible = false; }
   putSplash(rings?.x ?? 0, rings?.z ?? 0, rings ? rings.t : 1);
 }
 const place = (x: number, z: number): void => { Object.assign(me, { x, z, r: Math.PI, goal: null }); };
-const craft: Craft = { later, settle: () => { clearProps(); clearHall(); }, place };
+/** What the fight and the ending lend to their tests. */
+export const craft: Craft = { later, settle: () => { clearProps(); clearHall(); }, place };
 const plank = (ch: string, right: boolean, then: () => void): void => { rings = null; dive = { ch, right, t: 0, x: right ? 0 : 3.2, z: [-4.75, -6.6, -8.45][Math.min(2, Math.round(goal.planks))], then }; };
 
 // ---- The fight as it stands, in the save ----------------------------------------------------------------------------------------------
-const num = (k: string): number => Number(save.at[k]) || 0, put = (k: string, v: string | number): void => { save.at[k] = String(v); };
+const num = (k: string): number => Number(save.at[k]) || 0;
+/** Notes something about the fight in the save. */
+export const put = (k: string, v: string | number): void => { save.at[k] = String(v); };
 const list = (k: string): string[] => (save.at[k] ?? '').split(' ').filter(Boolean);
 /** The words the player has been asked about before. */
 const met = (): string[] => ALL.filter(w => { const r = record(w); return !!r && taught(r); });
@@ -65,7 +73,7 @@ function newDeal(): void {
   const recs = [...known], silent = save.at.boss_silent === '1';
   const k = { escaped: tune.bite_escaped, miss: tune.bite_miss, due: tune.bite_due, kind: tune.bite_kind, memory: tune.bite_memory, day: tune.bite_day, streak: tune.bite_streak };
   dealt = deal({ known: recs, can, weak: w => weakness(record(w), today(), tune.learn_kinds, k), missedIn: w => record(w).missed_in, lost: w => record(w).escaped || record(w).misses > 0, rng, silent });
-  put('boss_deal', written(dealt)); put('boss_falls', 0); put('boss_fell', 0); put('boss_hit', ''); put('boss_kinds', ''); put('boss_lamps', tune.boss_lamps); store();
+  put('boss_deal', written(dealt)); put('boss_falls', 0); put('boss_fell', 0); put('boss_hit', ''); put('boss_red', ''); put('boss_kinds', ''); put('boss_lamps', tune.boss_lamps); store();
 }
 /** Lamps at the start of a round: two more from the second fall on. */
 const lampsFor = (): number => Math.min(5, tune.boss_lamps + (num('boss_falls') > 1 ? 2 : 0));
@@ -130,8 +138,17 @@ function begin(id: string): void {
 let goHome: () => void = () => {};
 /** What happens when the player leaves the belly. */
 export function onLeaveBoss(f: () => void): void { goHome = f; }
-function leave(): void { inside = false; waiting = []; dive = null; swallow(false); clearProps(); clearHall(); scenery.lamps = 0; for (const w of HELPERS) cast[w].visible = true; bar.visible = false; save.at.here = 'square'; store(); goHome(); }
+/** Back to the village; the fight waits where it is. */
+export function leave(): void { inside = false; scenery.small = scenery.guest = null; scenery.head = true; waiting = []; dive = null; swallow(false); clearProps(); clearHall(); scenery.lamps = 0; for (const w of HELPERS) cast[w].visible = true; bar.visible = false; save.at.here = 'square'; store(); goHome(); }
 const rest: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: leave }];
+
+/** The hall without its fight: only the small Word-Eater is left. */
+export function empty(id: string): void { begin(id); goal = { ...REST, dark: .18, fat: 0 }; scenery.head = false; scenery.gone = []; scenery.note = false; scenery.lamps = scenery.most = 0; }
+export const setTitle = (place: Both): void => setTitles({ place });
+/** The words of this fight. */
+export const dealtWords = (): string[] => dealt.flat().map(b => b.w);
+/** Another fight, for a player who has won already: nothing can be lost in it. */
+export function fightAgain(): void { to('bo_intro'); }
 
 /** The round is being lost: nothing can be chosen any more. */
 let fallen = false, spent = -9, spentOn = '';
@@ -139,7 +156,7 @@ let fallen = false, spent = -9, spentOn = '';
 function slip(r: number, w: string): void {
   const on = q.pad ? `${q.id}:${q.pad.at}` : ''; if (fallen || g.t - spent < 1 || on && on === spentOn) return;
   spent = g.t; spentOn = on; if (!q.pad) snap(); else { scenery.jolt = 1; }
-  put('boss_hit', [...new Set([...list('boss_hit'), ...q.spoiled, w])].join(' '));
+  for (const k of ['boss_hit', 'boss_red']) put(k, [...new Set([...list(k), ...q.spoiled, w])].join(' '));
   scenery.lamps = Math.max(0, scenery.lamps - 1); put('boss_lamps', scenery.lamps); store(); title(r);
   if (scenery.lamps) return;
   fallen = true; me.goal = null; put('boss_falls', num('boss_falls') + 1); put('boss_fell', num('boss_fell') + 1); put('boss_round', r); q.pad = null;
@@ -151,7 +168,8 @@ function slip(r: number, w: string): void {
 }
 
 const HEAD: Focus = { x: 0, y: 2.7, z: -5, d: 11.5, yaw: 0, pitch: .1, tall: { y: 1.4, d: 17 } };
-const EATER = V('Quỷ Nuốt Chữ', 'The Word-Eater');
+/** Its name, when it speaks. */
+export const EATER = V('Quỷ Nuốt Chữ', 'The Word-Eater');
 const TALK: Pick<Step, 'talk' | 'read' | 'watch' | 'apart' | 'as'> = { as: EATER, talk: true, read: true, watch: () => HEAD, apart: true };
 /** Something is told while the big head has its say. */
 const tell = (text: Both): void => { place(0, 3.6); q.look = 0; q.note = { text, x: 0, z: 3.6, reach: 99 }; };
@@ -174,7 +192,7 @@ function ready(r: number, i: number): string {
   }, falls || record(b.w).streak < tune.help_fades_every ? 3 : 4);
   const { enter, onSolved, go, buttons } = s, step = Object.defineProperties({}, Object.getOwnPropertyDescriptors(s)) as Step;
   Object.assign(step, {
-    spare: list('boss_hit'), bitten: r === 4, onMiss: () => slip(r, b.w), after: V(`Quỷ nhăn mặt nhè chữ ra: “${lineOf('bo_yuck')}”`, `The Word-Eater pulls a face and spits it out: “${lineOf('bo_yuck')}”`),
+    spare: save.at.boss_done === '1' ? ALL : list('boss_hit'), bitten: r === 4, onMiss: () => slip(r, b.w), after: V(`Quỷ nhăn mặt nhè chữ ra: “${lineOf('bo_yuck')}”`, `The Word-Eater pulls a face and spits it out: “${lineOf('bo_yuck')}”`),
     enter: () => {
       begin(id); stand(r, i); if (b.k === 'T10') goal.dark = Math.max(goal.dark, .6);
       scenery.most = lampsFor(); scenery.lamps = clamp(num('boss_lamps') || scenery.most, 1, scenery.most); title(r); swallow(r === 2);
@@ -205,7 +223,7 @@ const STEPS: Record<string, Step> = {
   bo_intro: {
     ...TALK, who: 'wukong', line: lineOf('bo_eat'), next: 'bo_b1', buttons: rest,
     enter: () => {
-      begin('bo_intro'); put('boss_silent', ''); newDeal(); goal = { ...REST, dark: .2 }; scenery.gone = []; scenery.note = false; scenery.most = scenery.lamps = tune.boss_lamps; title();
+      begin('bo_intro'); put('boss_silent', ''); newDeal(); goal = { ...REST, dark: .2 }; scenery.head = true; scenery.small = null; scenery.gone = []; scenery.note = false; scenery.most = scenery.lamps = tune.boss_lamps; title();
       tell(V(`Bạn đang ở trong bụng Quỷ Nuốt Chữ! Nó sẽ cắn mất đúng thứ bạn cần nhất, và chỉ có chữ mới đòi lại được. Quanh Ngộ Không có ${tune.boss_lamps} ngọn đèn: mỗi lần sai, một ngọn tắt. Tắt hết thì chơi lại vòng đó thôi.`, `You are inside the Word-Eater! It bites off just what you need most, and only words can bring it back. ${tune.boss_lamps} lamps float around Wukong: each slip puts one out. When all are out, you play that round again.`));
       later(.8, () => { goal.open = .9; say(lineOf('bo_eat')); }); later(2.4, () => { goal.open = REST.open; });
     },
@@ -219,7 +237,6 @@ const STEPS: Record<string, Step> = {
       toss = -1.4; goal.open = 0; goal.out = .3; later(1.4, () => { goal.open = 1; scenery.jolt = 1; sfx.bite(); say(lineOf('bo_yuck')); }); later(2.4, () => { goal.open = REST.open; goal.out = 0; });
     },
   },
-  bo_full: { who: 'wukong', read: true, watch: () => HEAD, say: V('...', '...'), enter: () => { begin('bo_full'); goal = { ...REST, fat: 0 }; title(); place(0, 3.6); }, buttons: rest },
   ...Object.fromEntries(BITTEN.map((_, r) => [`bo_b${r + 1}`, biteStep(r)])),
 };
 addSteps(STEPS, 'boss');
@@ -236,7 +253,12 @@ export function enterBoss(): void {
   if (known.size < tune.boss_words_needed) { save.at.here = 'square'; store(); goHome(); return; } // nothing to deal from
   setHere({ tick, draw, hero });
   Object.assign(g, { won: [], clean: 0, asked: 0 });
-  const id = save.at.boss ?? '', old = readDeal(save.at.boss_deal), m = /^bo_(\d)_(\d)$/.exec(id), fits = !!old && old.flat().every(b => known.has(b.w) && can(b.w).includes(b.k));
-  if (old && fits) dealt = old;
-  to(!fits || !(id in STEPS || m) ? 'bo_intro' : m ? ready(Number(m[1]) - 1, Number(m[2]) - 1) : id);
+  const id = save.at.boss ?? '', old = readDeal(save.at.boss_deal), m = /^bo_(\d)_(\d)$/.exec(id), won = save.at.boss_done === '1', fits = !!old && old.flat().every(b => known.has(b.w) && can(b.w).includes(b.k));
+  if (old) dealt = old;
+  show.visit(); scenery.small = scenery.guest = null; scenery.head = true;
+  // After the fight every step stands by itself; in it, the deal must still fit the words the player has.
+  const ending = /^bo_(full|guess|teach|try|film|f\d+|roll|bye|end|lobby)$/.test(id) && !!old;
+  if (won && (!id || /^bo_(full|guess|teach|try|bye|end|lobby)$/.test(id))) to('bo_lobby');
+  else if (ending) to(id);
+  else to(!fits || !(id in STEPS || m) ? 'bo_intro' : m ? ready(Number(m[1]) - 1, Number(m[2]) - 1) : id);
 }

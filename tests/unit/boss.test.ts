@@ -136,3 +136,10 @@ describe('the mouth', () => {
     expect(unfinished({ egg: 'done' }, w => !TAUGHT.egg.includes(w) && !TAUGHT.day.includes(w))).toEqual(['day']);
   });
 });
+
+describe('the lines of the fight and the film', () => {
+  const lines = read<Record<string, Line>>('data/stages/boss_lines.json'), known = new Set<string>([...ALL, ...table.glue]);
+  it('use only words the player was taught', () => { for (const [k, l] of Object.entries(lines)) expect(l.words.filter(w => !known.has(w)), k).toEqual([]); });
+  it('name every character of the sentence, but for the name 八戒', () => { for (const [k, l] of Object.entries(lines)) expect(bare(l.zh).replaceAll('八戒', ''), k).toBe(l.words.join('')); });
+  it('never show 再见 before the player says it', () => { for (const [k, l] of Object.entries(lines)) expect(l.zh.includes('再见'), k).toBe(false); });
+});

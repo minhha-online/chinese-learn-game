@@ -8,6 +8,7 @@ import { othersFor } from '../game/gate';
 import { alike, ask, kindsFor, pool } from '../play/ask';
 import { STAGES } from '../game/boss';
 import { shutBy } from './boss';
+import { dressMouth } from '../world/boss';
 import { beside, standAt, view } from '../play/move';
 import { setTitles } from '../play/panel';
 import { wonCard } from '../play/cards';
@@ -82,7 +83,7 @@ function wander(): Target[] {
   const near = list.filter(o => !visited.has(o.id!)).sort((a, b) => Math.hypot(me.x - a.x, me.z - a.z) - Math.hypot(me.x - b.x, me.z - b.z));
   // A door that is open is always among the marked places.
   for (const d of doors.slice().reverse()) if (d.open) near.unshift({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Vào cửa này', 'Go in'), act: () => openDoor(d.number) });
-  if (!shut.length) near.unshift({ ...mouth, button: V('Bước vào miệng Quỷ', 'Step into its mouth'), act: () => openMouth() });
+  if (!shut.length) near.unshift({ ...mouth, button: save.at.boss_done === '1' ? V('Vào rạp phim', 'Into the cinema') : V('Bước vào miệng Quỷ', 'Step into its mouth'), act: () => openMouth() });
   if (run) near.unshift({ x: run.x, z: run.z, reach: 1.5, y: 2.9, id: 'run', button: V('Bắt lấy chữ!', 'Catch the word!'), act: () => chase(run.id) });
   return near;
 }
@@ -159,7 +160,7 @@ const STEPS: Record<string, Step> = {
   cards: { who: 'wukong', say: V('Những chữ này là của bạn. Mai quay lại nhé: cổng làng sẽ hỏi thăm chúng!', 'These words are yours. Come back tomorrow: the village gate will ask after them!'), card: () => wonCard(g.won, g), enter: () => { putSigns('包子'); sfx.win(); }, read: true, next: 'free' },
   free: {
     who: 'wukong', enter: () => putSigns('包子'), go: wander, max: 9,
-    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V(`Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, `Open doors: ${openOnes()}. Go in, or wander around the village.`),
+    say: () => hiding() ? save.at.boss_done === '1' ? V('Hắt xì! Quỷ nhỏ lại làm văng mất một chữ. Tìm chữ đang phát sáng rồi bắt lại.', 'Achoo! The little Word-Eater sneezed a word away. Find the glowing word and catch it.') : V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V(`Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, `Open doors: ${openOnes()}. Go in, or wander around the village.`),
     buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };
@@ -180,7 +181,7 @@ export function restore(id: string): void {
   to(id);
 }
 /** Starts where the player left it. */
-export function enterSquare(): void { showPlace(null); setHere({ tick: tickSquare, draw: drawSquare }); const id = save.at.square; restore(id && id in STEPS && hasStep(id) ? id : 'intro'); }
+export function enterSquare(): void { left = shutBy().length; showPlace(null); setHere({ tick: tickSquare, draw: drawSquare }); const id = save.at.square; restore(id && id in STEPS && hasStep(id) ? id : 'intro'); }
 /** The square behind the title. */
 export function showTitle(): void { setHere({ tick: tickSquare, draw: drawSquare }); }
 /** True when the story was begun before. */
@@ -190,8 +191,11 @@ export const begun = (): boolean => !!save.at.square && save.at.square !== 'intr
 function tickSquare(dt: number): void { if (now.wet) now.wet = Math.min(level, now.wet + dt * .45); }
 
 let shownRun = '';
+/** Teeth left in the mouth: one for each door still to do. */
+let left = 7;
 /** Puts the square's moving things where they are now. */
 function drawSquare(t: number): void {
+  dressMouth(left, save.at.boss_done === '1', t);
   things.signWater.visible = !(q.pad && q.pad.mode !== 'trace' && !q.done); // never show the answer to a word written from memory
   const wat = things.well.userData.water; wat.visible = now.wet > 0; wat.position.y = .06 + ease(now.wet) * .8 + Math.sin(t * 2.4) * .015;
   const play = g.scene === 'play';

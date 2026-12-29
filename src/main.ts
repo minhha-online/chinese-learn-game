@@ -17,6 +17,7 @@ import { enterWorkshop, onLeaveWorkshop } from './stages/workshop';
 import { enterDay, onLeaveDay } from './stages/day';
 import { enterEgg, onLeaveEgg } from './stages/egg';
 import { enterBoss, onLeaveBoss } from './stages/boss';
+import './stages/ending';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
 import { drawForge, tickForge } from './play/forge';
