@@ -407,8 +407,8 @@ function build(): void {
   add({ id: 'eg_hunt', step: {
     who: 'wukong', next: 'eg_mend', at: () => me, watch: () => YARD, after: V('Bắt đủ rồi, ghim chặt vào biên bản!', 'All caught, and pinned down in the report!'),
     ...hunt({
-      chars: ['在', '有', '这', '那', '里'], seek: ['有', '那', '在', '这'], ring: { x: 0, z: .8, r: 4 },
-      ask: ch => ({ 有: V('Gâu! Con chó đuổi chữ trong biên bản chạy tán loạn! Bắt chữ “có”.', 'Woof! The dog chases the words out of the report! Catch “there is”.'), 那: V('Bắt chữ “kia”, chỉ thứ ở xa.', 'Catch “that”, for things far away.'), 在: V('Bắt chữ “ở”, nói ai ở chỗ nào.', 'Catch “to be at”, for where someone is.'), 这: V('Còn chữ “đây”, chỉ thứ ở gần!', 'And “this”, for things that are near!') })[ch]!,
+      chars: ['在', '有', '这', '那', '里'], seek: ['有', '那', '在', '里', '这'], ring: { x: 0, z: .8, r: 4 },
+      ask: ch => ({ 有: V('Gâu! Con chó đuổi chữ trong biên bản chạy tán loạn! Bắt chữ “có”.', 'Woof! The dog chases the words out of the report! Catch “there is”.'), 那: V('Bắt chữ “kia”, chỉ thứ ở xa.', 'Catch “that”, for things far away.'), 在: V('Bắt chữ “ở”, nói ai ở chỗ nào.', 'Catch “to be at”, for where someone is.'), 里: V('Bắt chữ “trong”, bên trong một thứ.', 'Catch “inside”, in the middle of a thing.'), 这: V('Còn chữ “đây”, chỉ thứ ở gần!', 'And “this”, for things that are near!') })[ch]!,
       wrong: ch => ({ 有: V('Nó xòe tay khoe đồ: ta là 有, có!', 'It opens its hand to show what it has: I am 有, there is!'), 那: V('Nó chỉ tay ra tít đằng xa: ta là 那, kia!', 'It points far away: I am 那, that!'), 在: V('Nó ngồi bệt xuống đất, không chịu đi: ta là 在, ở!', 'It sits down and will not budge: I am 在, to be at!'), 这: V('Nó giậm giậm ngay dưới chân bạn: ta là 这, đây!', 'It stamps right at your feet: I am 这, this!'), 里: V('Nó chui tọt vào cái cốc: ta là 里, trong!', 'It dives into a cup: I am 里, inside!') })[ch]!,
       onCatch: ch => say(ch),
     }),

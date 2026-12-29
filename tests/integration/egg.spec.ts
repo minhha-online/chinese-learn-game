@@ -43,6 +43,7 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
     expect(kinds).toHaveLength(tests);
     expect(await page.evaluate(() => (window.game!.events as string[]).filter(e => e.startsWith('novoice')))).toEqual([]);
     expect(p.errors).toEqual([]);
+    expect(p.strays).toEqual([]); // every word a slip can name is a word of its step
   });
 }
 
@@ -246,7 +247,7 @@ test('naming the thief: every wrong word gets its own answer, and naming the wro
   for (const [i, [words, slip]] of wrong.entries()) { const before = (await p.state()).miss; for (const w of words) await pick(p, w); expect((await p.state()).miss, words.join('')).toBe(before + slip); texts.add(await page.locator('#msg').innerText()); await p.wait(50); await p.shot(`egg-accuse-${i}`); await p.wait(220); }
   expect(texts.size).toBe(wrong.length);
   for (const w of ['我知道', '爸爸', '吃了', '鸡蛋']) await pick(p, w);
-  await p.wait(60); await p.shot('egg-accuse-right'); await p.wait(220);
+  await p.wait(60); await p.shot('egg-accuse-right'); await p.wait(410);
   for (const words of [['杯子里', '有', '茶'], ['桌子上', '没有', '茶'], ['杯子里', '有', '东西'], ['杯子里', '没有', '鸡蛋']]) { for (const w of words) await pick(p, w); texts.add(await page.locator('#msg').innerText()); await p.wait(250); }
   expect(texts.size).toBe(wrong.length + 4);
   for (const w of ['杯子里', '没有', '茶']) await pick(p, w);

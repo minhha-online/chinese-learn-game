@@ -42,7 +42,7 @@ export function enterGate(done: () => void): void {
     const s = ask(question, SPOT, { who: i % 2 ? 'pigsy' : 'tripitaka', once: true, buttons: skip, next: () => { results[i] = !q.failed; return i < questions.length - 1 ? `gate${i + 1}` : 'gateEnd'; } });
     steps[`gate${i}`] = { ...s, enter: () => { Object.assign(me, HOME, { r: Math.PI }); q.look = 0; s.enter?.(); } };
   });
-  addSteps(steps);
+  addSteps(steps, 'gate');
   setTitles({ place: V('Cổng làng buổi sáng', 'The Morning Gate') });
   standAt(HOME.x, HOME.z, Math.PI);
   to('gate');

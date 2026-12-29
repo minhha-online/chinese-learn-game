@@ -7,8 +7,9 @@ import { RULES, T, V, save } from './play';
 import { rich, svg } from './panel';
 
 /** real: where the character comes from. Anything else is a memory trick, and says so. draw: SVG lines in a 100 by 100 box. */
-interface Picture { draw: string; real: boolean; text: Both }
+interface Picture { draw: string; real: boolean; text: Both; /** The picture is of the whole word, and the text tells what it is made of. */ whole?: boolean }
 const P = (draw: string, vi: string, en: string, real = true): Picture => ({ draw, real, text: V(vi, en) });
+const W = (draw: string, vi: string, en: string): Picture => ({ ...P(draw, vi, en, false), whole: true });
 /** The pictures of Stage 1. */
 export const PICTURES: Record<string, Picture> = {
   人: P('<circle cx="50" cy="20" r="9"/><path d="M50 30V52L24 88M50 52L76 88"/>', 'một người đang đứng.', 'a person, standing.'),
@@ -92,17 +93,35 @@ export const PICTURES: Record<string, Picture> = {
   哪: P('<path d="M8 36H40V72H8ZM64 34Q52 32 52 20Q54 8 68 8Q82 10 82 22Q80 34 68 40V56M68 68V72"/>', '口 là cái miệng, thêm vào 那 “kia” thành câu hỏi: cái nào, chỗ nào?', '口 is a mouth. Added to 那, “that”, it makes a question: which one, which place?'),
   吗: P('<path d="M8 36H40V72H8ZM64 34Q52 32 52 20Q54 8 68 8Q82 10 82 22Q80 34 68 40V56M68 68V72M50 88H90"/>', '口 là cái miệng: thêm vào cuối câu để hỏi. 马 chỉ cho biết âm.', '口 is a mouth: put it at the end to ask. 马 only gives the sound.'),
   了: P('<path d="M20 74Q50 94 80 74M12 66H88M32 42L38 46M58 52L64 48M46 58L50 54"/><circle cx="50" cy="28" r="4"/>', 'như chữ con 子 mà mất hai tay: xong rồi, buông tay thôi!', 'like a child 子 with no arms: all done, hands down!', false),
-  看: P('<path d="M12 30Q46 4 88 22M14 38Q50 14 90 32M10 66Q50 34 90 66Q50 94 10 66Z"/><circle cx="50" cy="66" r="11"/>', 'bàn tay 手 che trên con mắt 目 để nhìn cho rõ.', 'a hand 手 over an eye 目, to see better.'),
   知: P('<path d="M6 78L48 20M48 20L30 26M48 20L46 40M12 60L22 66M58 46H92V80H58Z"/>', 'mũi tên 矢 và cái miệng 口: biết rồi thì nói trúng ngay như tên bắn!', 'an arrow 矢 and a mouth 口: who knows, hits the mark when they speak!'),
   问: P('<path d="M12 94V10H88V94M34 44H66V76H34Z"/>', 'cái miệng 口 ở giữa cánh cửa 门: ghé vào hỏi! 门 cũng cho biết âm.', 'a mouth 口 in a door 门: someone asking! 门 gives the sound too.'),
   说: P('<path d="M10 44Q10 22 34 22Q56 22 56 44Q56 62 34 64L20 78L22 60Q10 56 10 44ZM68 30Q78 42 68 56M80 20Q96 42 80 66"/>', '讠 bên trái là lời nói. Phần bên phải là 兑.', '讠 on the left is speech. The right side is 兑.'),
   对: P('<path d="M10 52L32 74L90 16"/>', '又 và 寸 đều là hình bàn tay: hai bàn tay khớp nhau, đúng rồi!', '又 and 寸 are both hands: two hands that match, just right!', false),
+  // Lightning Workshop: words that snap together, then single characters.
+  电话: W('<path d="M14 40Q14 14 50 14Q86 14 86 40L70 46L66 32H34L30 46ZM26 86L34 50H66L74 86Z"/><circle cx="50" cy="68" r="10"/>', '电 điện + 话 lời nói: lời nói chạy bằng điện. Tiếng Việt cũng gọi là điện thoại!', '电 electric + 话 speech: speech that runs on electricity.'),
+  电视: W('<path d="M10 26H90V80H10ZM34 8L50 26L66 8M26 80L20 92M74 80L80 92"/><path d="M28 54Q50 34 72 54Q50 74 28 54Z"/>', '电 điện + 视 nhìn (như thị giác): nhìn bằng điện.', '电 electric + 视 to see: seeing by electricity.'),
+  电脑: W('<path d="M16 12H84V64H16ZM40 64V78M60 64V78M8 90H92L84 78H16Z"/><path d="M34 44Q26 28 42 26Q50 18 60 26Q74 30 66 46Q50 54 34 44M50 24V48"/>', '电 điện + 脑 não: bộ não chạy bằng điện.', '电 electric + 脑 brain: a brain that runs on electricity.'),
+  电影: W('<path d="M36 12H94V62H36ZM6 74L36 50M6 74L36 92"/><circle cx="66" cy="28" r="7"/><path d="M66 35V46L56 58M66 46L76 58M52 40L80 34"/>', '电 điện + 影 bóng: những cái bóng bằng điện. Tiếng Việt: điện ảnh!', '电 electric + 影 shadow: electric shadows. That is a film!'),
+  好看: W('<path d="M8 40Q50 4 92 40Q50 76 8 40Z"/><circle cx="50" cy="40" r="12"/><path d="M30 84Q50 98 70 84"/>', '好 tốt + 看 nhìn: nhìn thấy thích. Đẹp, hoặc phim hay.', '好 good + 看 to look: good to look at.'),
+  好听: W('<path d="M36 74V18L82 8V62"/><circle cx="26" cy="76" r="10"/><circle cx="72" cy="64" r="10"/>', '好 tốt + 听 nghe: nghe thấy thích.', '好 good + 听 to listen: good to listen to.'),
+  说话: W('<path d="M8 14H70V52H36L20 68V52H8ZM80 34H94V74H84V88L68 74H40V62"/>', '说 nói + 话 lời: nói ra lời. Hai chữ đều có 讠, lời nói.', '说 to speak + 话 words: to talk. Both have 讠, speech.'),
+  打电话: W('<path d="M10 30Q10 10 40 10Q70 10 70 30L58 36L54 24H26L22 36ZM18 74L26 40H54L62 74Z"/><path d="M92 34L60 58M92 52L66 66M94 70L66 76"/>', '打 đánh, có bàn tay 扌. Tay bấm số 电话: gọi điện!', '打 is really “to hit”, with a hand 扌 on the left. A hand at the 电话: to call!'),
+  飞机: W('<path d="M50 8Q58 16 58 36L94 56V66L58 56V76L70 86V92L50 88L30 92V86L42 76V56L6 66V56L42 36Q42 16 50 8Z"/>', '飞 bay + 机 máy: máy biết bay.', '飞 to fly + 机 machine: a machine that flies.'),
+  火车: W('<path d="M8 40H64V74H8ZM64 24H90V74H64ZM18 40V20H32V40"/><circle cx="24" cy="80" r="9"/><circle cx="48" cy="80" r="9"/><circle cx="78" cy="80" r="9"/>', '火 lửa + 车 xe: ngày xưa tàu chạy bằng lửa đốt than!', '火 fire + 车 vehicle: the first trains ran on fire.'),
+  饭店: W('<path d="M14 44H86Q82 80 50 80Q18 80 14 44ZM36 88H64M34 32Q28 24 34 16M50 32Q44 24 50 16M66 32Q60 24 66 16"/>', '饭 cơm + 店 cửa hàng: nơi bán cơm.', '饭 meals + 店 shop: a place that sells meals.'),
+  电影院: W('<path d="M8 34L50 8L92 34V92H8ZM22 44H78V70H22ZM22 84H78"/>', '电影 phim + 院 viện, như bệnh viện: tòa nhà để xem phim.', '电影 film + 院 a public building: a house for films.'),
+  看: P('<path d="M10 28Q50 4 90 28M14 58Q50 30 86 58Q50 86 14 58Z"/><circle cx="50" cy="58" r="10"/>', 'bàn tay 手 che trên con mắt 目 để nhìn xa. Khán giả là người xem!', 'a hand 手 over an eye 目, looking far.'),
+  听: P('<path d="M30 60Q18 14 54 12Q88 14 78 48Q72 62 62 70Q58 92 40 86M42 46Q42 28 56 30Q68 34 60 48Q50 54 54 64"/>', 'xưa viết là 聽, bên trong có cái tai 耳. Thính giả là người nghe!', 'the old form is 聽, with an ear 耳 inside. Today it is written shorter, with 口.'),
+  车: P('<path d="M50 6V94M26 38H74V62H26Z"/><path d="M12 24V76M88 24V76M12 50H26M74 50H88"/>', 'chữ xưa là 車: cỗ xe nhìn từ trên xuống, hai bên là bánh xe.', 'the old form is 車: a cart seen from above, with a wheel on each side.'),
+  开: P('<path d="M10 10V90M90 10V90M10 14L38 24V84L10 90M90 14L62 24V84L90 90M38 50H62"/>', 'chữ xưa là 開: hai tay kéo then cửa. Mở cửa, mở máy, và cả lái xe!', 'the old form is 開: two hands lift the bar of a gate. To open, to turn on, and to drive!'),
+  书: P('<path d="M12 22Q32 12 50 24Q68 12 88 22V82Q68 72 50 84Q32 72 12 82ZM50 24V84M24 36L40 38M24 50L40 52M60 38L76 36M60 52L76 50"/>', 'chữ xưa là 書: bàn tay cầm bút lông đang viết. Hán Việt là thư, như thư viện.', 'the old form is 書: a hand with a brush, writing.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
 export const PARTS: Record<string, number[]> = { 睡: [0, 1, 2, 3, 4], 喝: [0, 1, 2], 雪: [0, 1, 2, 3, 4, 5, 6, 7], 学: [5, 6, 7], 冷: [0, 1], 热: [6, 7, 8, 9], 家: [0, 1, 2], 爸: [0, 1, 2, 3], 哥: [5, 6, 7, 8, 9], 姐: [3, 4, 5, 6, 7], 妹: [3, 4, 5, 6, 7], 爱: [6, 7, 8, 9], 谢: [0, 1], 是: [0, 1, 2, 3], 鸡: [2, 3, 4, 5, 6], 蛋: [5, 6, 7, 8, 9, 10], 钱: [0, 1, 2, 3, 4], 块: [0, 1, 2], 贵: [5, 6, 7, 8], 便: [0, 1], 宜: [0, 1, 2],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
-  猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8] };
+  猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
+  /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
@@ -121,7 +140,7 @@ export function wonCard(words: readonly string[], o: { clean: number; asked: num
 export function pictureCard(words: readonly string[]): string {
   const one = (w: string): string => {
     const e = book.get(w), ch = PICTURES[w] ? w : [...w][0], p = PICTURES[ch], hv = hanVietOf(w);
-    return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${svg(ch)}</div><span class="p">${e.pinyin}</span><span class="m">${words.length > 3 ? few(T(e.meaning)) : T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${rich(p.text)}</span></div>`;
+    return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:${ch.length > 2 ? 28 : 42}px">${[...ch].map(svg).join('')}</b>` : svg(ch)}</div><span class="p">${e.pinyin}</span><span class="m">${words.length > 3 ? few(T(e.meaning)) : T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${rich(p.text)}</span></div>`;
   };
   return `<h2>${T(V('Bạn có thấy hình trong chữ không?', 'Can you see the picture inside?'))}</h2><div class="grid pics">${words.map(one).join('')}</div>`;
 }
