@@ -1,0 +1,4 @@
+kokoro-onnx==0.7.0
+misaki[zh]==0.9.4
+soundfile
+numpy
