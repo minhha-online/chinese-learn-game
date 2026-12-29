@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1151",
+    "hanzi": "分担",
+    "pinyin": "fēndān",
+    "meaning": {
+      "vi": "chia sẻ gánh nặng; gánh vác cùng",
+      "en": "to share (a burden, cost, or responsibility)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "好朋友愿意帮我分担烦恼。",
+      "pinyin": "Hǎo péngyou yuànyì bāng wǒ fēndān fánnǎo.",
+      "meaning": {
+        "vi": "Bạn thân sẵn sàng giúp tôi chia sẻ nỗi phiền muộn.",
+        "en": "Good friends are willing to help me share my worries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1152",
+    "hanzi": "份额",
+    "pinyin": "fèn'é",
+    "meaning": {
+      "vi": "thị phần; phần được chia",
+      "en": "share; quota; market share"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个品牌今年的市场份额提高了。",
+      "pinyin": "Zhège pǐnpái jīnnián de shìchǎng fèn'é tígāo le.",
+      "meaning": {
+        "vi": "Thị phần của thương hiệu này năm nay đã tăng lên.",
+        "en": "This brand's market share has increased this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1153",
+    "hanzi": "分发",
+    "pinyin": "fēnfā",
+    "meaning": {
+      "vi": "phát ra; phân phát",
+      "en": "to distribute; to hand out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "志愿者正在向居民分发宣传手册。",
+      "pinyin": "Zhìyuànzhě zhèngzài xiàng jūmín fēnfā xuānchuán shǒucè.",
+      "meaning": {
+        "vi": "Tình nguyện viên đang phát tờ rơi tuyên truyền cho người dân.",
+        "en": "Volunteers are handing out brochures to the residents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1154",
+    "hanzi": "芬芳",
+    "pinyin": "fēnfāng",
+    "meaning": {
+      "vi": "thơm ngát; hương thơm",
+      "en": "fragrant; fragrance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "走进花园就能闻到芬芳的花香。",
+      "pinyin": "Zǒujìn huāyuán jiù néng wéndào fēnfāng de huāxiāng.",
+      "meaning": {
+        "vi": "Bước vào vườn là ngửi thấy ngay hương hoa thơm ngát.",
+        "en": "Walking into the garden, you can smell the fragrant blossoms."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1155",
+    "hanzi": "吩咐",
+    "pinyin": "fēnfù",
+    "meaning": {
+      "vi": "dặn dò; sai bảo",
+      "en": "to instruct; to tell (someone to do something)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我一定按照经理的吩咐去办。",
+      "pinyin": "Wǒ yídìng ànzhào jīnglǐ de fēnfù qù bàn.",
+      "meaning": {
+        "vi": "Tôi nhất định sẽ làm theo lời dặn của giám đốc.",
+        "en": "I will definitely follow the manager's instructions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1156",
+    "hanzi": "逢",
+    "pinyin": "féng",
+    "meaning": {
+      "vi": "gặp (dịp); đúng lúc",
+      "en": "to meet; to come upon (an occasion)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每逢春节，全家人都聚在一起。",
+      "pinyin": "Měi féng Chūnjié, quánjiārén dōu jù zài yìqǐ.",
+      "meaning": {
+        "vi": "Cứ mỗi dịp Tết Nguyên đán, cả gia đình đều quây quần bên nhau.",
+        "en": "Every Spring Festival, the whole family gathers together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1157",
+    "hanzi": "缝",
+    "pinyin": "féng",
+    "meaning": {
+      "vi": "khâu; may",
+      "en": "to sew; to stitch"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈正在帮我缝破了的裤子。",
+      "pinyin": "Māma zhèngzài bāng wǒ féng pòle de kùzi.",
+      "meaning": {
+        "vi": "Mẹ đang giúp tôi khâu chiếc quần bị rách.",
+        "en": "Mom is helping me sew my torn pants."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1158",
+    "hanzi": "缝",
+    "pinyin": "fèng",
+    "meaning": {
+      "vi": "khe; kẽ hở; vết nứt",
+      "en": "crack; seam; crevice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天冷风常从门缝里吹进来。",
+      "pinyin": "Dōngtiān lěngfēng cháng cóng ménfèng lǐ chuī jìnlái.",
+      "meaning": {
+        "vi": "Mùa đông gió lạnh thường lùa qua khe cửa thổi vào.",
+        "en": "In winter, cold wind often blows in through the crack in the door."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1159",
+    "hanzi": "疯",
+    "pinyin": "fēng",
+    "meaning": {
+      "vi": "điên; cuồng; phát điên",
+      "en": "crazy; mad; wild"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大冬天只穿短袖，你是不是疯了？",
+      "pinyin": "Dà dōngtiān zhǐ chuān duǎnxiù, nǐ shì bu shì fēng le?",
+      "meaning": {
+        "vi": "Giữa mùa đông mà chỉ mặc áo cộc tay, bạn bị điên rồi à?",
+        "en": "Wearing only short sleeves in the dead of winter—are you crazy?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_1160",
+    "hanzi": "风暴",
+    "pinyin": "fēngbào",
+    "meaning": {
+      "vi": "cơn bão; cơn khủng hoảng",
+      "en": "storm; tempest; upheaval"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海上即将迎来一场强风暴。",
+      "pinyin": "Hǎishàng jíjiāng yínglái yìchǎng qiáng fēngbào.",
+      "meaning": {
+        "vi": "Trên biển sắp đón một cơn bão mạnh.",
+        "en": "A strong storm is about to hit the sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1161",
+    "hanzi": "风波",
+    "pinyin": "fēngbō",
+    "meaning": {
+      "vi": "sóng gió; vụ rắc rối",
+      "en": "disturbance; storm; controversy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过沟通，这场风波终于平息了。",
+      "pinyin": "Jīngguò gōutōng, zhè chǎng fēngbō zhōngyú píngxī le.",
+      "meaning": {
+        "vi": "Sau khi trao đổi, cơn sóng gió này cuối cùng cũng lắng xuống.",
+        "en": "After communication, this storm finally blew over."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1162",
+    "hanzi": "风采",
+    "pinyin": "fēngcǎi",
+    "meaning": {
+      "vi": "phong thái; thần thái; dáng vẻ",
+      "en": "style; elegance; graceful bearing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "选手们在舞台上展现了青春风采。",
+      "pinyin": "Xuǎnshǒumen zài wǔtái shang zhǎnxiànle qīngchūn fēngcǎi.",
+      "meaning": {
+        "vi": "Các thí sinh đã thể hiện phong thái trẻ trung trên sân khấu.",
+        "en": "The contestants showed their youthful spirit on stage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1163",
+    "hanzi": "风餐露宿",
+    "pinyin": "fēngcān-lùsù",
+    "meaning": {
+      "vi": "dãi nắng dầm sương; ăn gió nằm sương",
+      "en": "to endure hardships of travel; to sleep in the open"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地质队员常常在野外风餐露宿。",
+      "pinyin": "Dìzhì duìyuán chángcháng zài yěwài fēngcān-lùsù.",
+      "meaning": {
+        "vi": "Các thành viên đội địa chất thường xuyên ăn gió nằm sương nơi hoang dã.",
+        "en": "Geologists often eat in the wind and sleep in the dew out in the wild."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1164",
+    "hanzi": "风吹雨打",
+    "pinyin": "fēngchuī-yǔdǎ",
+    "meaning": {
+      "vi": "mưa gió vùi dập; dầm mưa dãi gió",
+      "en": "to be buffeted by wind and rain; to weather hardships"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这棵老树经受了多年的风吹雨打。",
+      "pinyin": "Zhè kē lǎoshù jīngshòule duōnián de fēngchuī-yǔdǎ.",
+      "meaning": {
+        "vi": "Cây cổ thụ này đã trải qua bao năm dầm mưa dãi gió.",
+        "en": "This old tree has endured many years of wind and rain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1165",
+    "hanzi": "讽刺",
+    "pinyin": "fěngcì",
+    "meaning": {
+      "vi": "châm biếm; mỉa mai",
+      "en": "to satirize; irony; sarcasm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这篇小说用幽默手法讽刺了贪婪。",
+      "pinyin": "Zhè piān xiǎoshuō yòng yōumò shǒufǎ fěngcìle tānlán.",
+      "meaning": {
+        "vi": "Tiểu thuyết này dùng thủ pháp hài hước để châm biếm lòng tham.",
+        "en": "This novel satirizes greed using a humorous approach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1166",
+    "hanzi": "封顶",
+    "pinyin": "fēngdǐng",
+    "meaning": {
+      "vi": "cất nóc; đóng nóc; đạt mức trần",
+      "en": "to top out (a building); to cap (a price)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座新建的教学楼明天正式封顶。",
+      "pinyin": "Zhè zuò xīnjiàn de jiàoxuélóu míngtiān zhèngshì fēngdǐng.",
+      "meaning": {
+        "vi": "Tòa nhà giảng đường xây mới này ngày mai sẽ chính thức cất nóc.",
+        "en": "This newly built teaching building will officially top out tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1167",
+    "hanzi": "风度",
+    "pinyin": "fēngdù",
+    "meaning": {
+      "vi": "phong độ; tác phong lịch thiệp",
+      "en": "demeanor; poise; gentlemanly manner"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在辩论中始终保持着优雅风度。",
+      "pinyin": "Tā zài biànlùn zhōng shǐzhōng bǎochízhe yōuyǎ fēngdù.",
+      "meaning": {
+        "vi": "Anh ấy trong buổi tranh luận luôn giữ được phong độ lịch thiệp.",
+        "en": "He maintained a graceful demeanor throughout the debate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1168",
+    "hanzi": "分割",
+    "pinyin": "fēngē",
+    "meaning": {
+      "vi": "chia cắt; phân tách",
+      "en": "to divide; to partition; to separate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "设计师用玻璃把大房间分割开来。",
+      "pinyin": "Shèjìshī yòng bōli bǎ dà fángjiān fēngē kāilái.",
+      "meaning": {
+        "vi": "Nhà thiết kế dùng kính để chia tách căn phòng lớn ra.",
+        "en": "The designer used glass to divide the large room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1169",
+    "hanzi": "风范",
+    "pinyin": "fēngfàn",
+    "meaning": {
+      "vi": "phong phạm; phong cách mẫu mực",
+      "en": "noble demeanor; exemplary style"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老教授真有大家风范。",
+      "pinyin": "Zhè wèi lǎo jiàoshòu zhēn yǒu dàjiā fēngfàn.",
+      "meaning": {
+        "vi": "Vị giáo sư lớn tuổi này thật có phong phạm của bậc thầy.",
+        "en": "This senior professor truly has the bearing of a great master."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1170",
+    "hanzi": "缝合",
+    "pinyin": "fénghé",
+    "meaning": {
+      "vi": "khâu (vết thương); ghép nối",
+      "en": "to suture; to stitch up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生仔细地帮他缝合了手上的伤口。",
+      "pinyin": "Yīshēng zǐxì de bāng tā fénghéle shǒu shang de shāngkǒu.",
+      "meaning": {
+        "vi": "Bác sĩ đã cẩn thận khâu vết thương trên tay cho anh ấy.",
+        "en": "The doctor carefully stitched up the wound on his hand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1171",
+    "hanzi": "风和日丽",
+    "pinyin": "fēnghé-rìlì",
+    "meaning": {
+      "vi": "gió hòa nắng đẹp; thời tiết quang đãng",
+      "en": "warm breeze and bright sunshine; fine weather"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末风和日丽，很适合去郊游。",
+      "pinyin": "Zhōumò fēnghé-rìlì, hěn shìhé qù jiāoyóu.",
+      "meaning": {
+        "vi": "Cuối tuần trời nắng đẹp gió nhẹ, rất thích hợp đi dã ngoại.",
+        "en": "The weekend is sunny with a gentle breeze—perfect for an outing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1172",
+    "hanzi": "丰厚",
+    "pinyin": "fēnghòu",
+    "meaning": {
+      "vi": "phong phú; hậu hĩnh; dồi dào",
+      "en": "generous; rich; abundant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家公司为员工提供丰厚的待遇。",
+      "pinyin": "Zhè jiā gōngsī wèi yuángōng tígōng fēnghòu de dàiyù.",
+      "meaning": {
+        "vi": "Công ty này mang lại chế độ đãi ngộ hậu hĩnh cho nhân viên.",
+        "en": "This company offers generous benefits to its employees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1173",
+    "hanzi": "凤凰",
+    "pinyin": "fènghuáng",
+    "meaning": {
+      "vi": "phượng hoàng",
+      "en": "phoenix"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅刺绣上画着一只美丽的凤凰。",
+      "pinyin": "Zhè fú cìxiù shang huàzhe yìzhī měilì de fènghuáng.",
+      "meaning": {
+        "vi": "Trên bức tranh thêu này có hình một con phượng hoàng xinh đẹp.",
+        "en": "A beautiful phoenix is embroidered on this piece."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1174",
+    "hanzi": "峰会",
+    "pinyin": "fēnghuì",
+    "meaning": {
+      "vi": "hội nghị thượng đỉnh",
+      "en": "summit meeting; summit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "各国代表下周将出席国际峰会。",
+      "pinyin": "Gèguó dàibiǎo xiàzhōu jiāng chūxí guójì fēnghuì.",
+      "meaning": {
+        "vi": "Đại diện các nước tuần sau sẽ tham dự hội nghị thượng đỉnh quốc tế.",
+        "en": "Representatives from various countries will attend the international summit next week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1175",
+    "hanzi": "峰回路转",
+    "pinyin": "fēnghuí-lùzhuǎn",
+    "meaning": {
+      "vi": "quanh co rồi mở ra; chuyển biến bất ngờ",
+      "en": "an unexpected turn for the better; twists and turns"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "故事的结尾峰回路转，出人意料。",
+      "pinyin": "Gùshi de jiéwěi fēnghuí-lùzhuǎn, chūrényìliào.",
+      "meaning": {
+        "vi": "Cái kết của câu chuyện có bước ngoặt bất ngờ, ngoài dự đoán.",
+        "en": "The ending of the story takes an unexpected twist."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1176",
+    "hanzi": "封建",
+    "pinyin": "fēngjiàn",
+    "meaning": {
+      "vi": "phong kiến",
+      "en": "feudal; feudalism"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该摒弃陈旧的封建思想。",
+      "pinyin": "Wǒmen yīnggāi bìngqì chénjiù de fēngjiàn sīxiǎng.",
+      "meaning": {
+        "vi": "Chúng ta nên loại bỏ những tư tưởng phong kiến lỗi thời.",
+        "en": "We should abandon outdated feudal ideas."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1177",
+    "hanzi": "风景线",
+    "pinyin": "fēngjǐngxiàn",
+    "meaning": {
+      "vi": "tuyến cảnh quan; điểm nhấn cảnh đẹp",
+      "en": "scenic highlight; picturesque sight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "河边的樱花成了最美的风景线。",
+      "pinyin": "Hébiān de yīnghuā chéngle zuì měi de fēngjǐngxiàn.",
+      "meaning": {
+        "vi": "Hoa anh đào ven sông trở thành cảnh sắc đẹp nhất.",
+        "en": "The cherry blossoms by the river have become the loveliest sight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1178",
+    "hanzi": "风浪",
+    "pinyin": "fēnglàng",
+    "meaning": {
+      "vi": "sóng gió; trở ngại gian nan",
+      "en": "wind and waves; stormy waters; hardship"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只有经历过风浪，人才能更坚强。",
+      "pinyin": "Zhǐyǒu jīnglìguò fēnglàng, rén cáinéng gèng jiānqiáng.",
+      "meaning": {
+        "vi": "Chỉ khi trải qua sóng gió, con người mới có thể mạnh mẽ hơn.",
+        "en": "Only after weathering storms can a person become stronger."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1179",
+    "hanzi": "锋利",
+    "pinyin": "fēnglì",
+    "meaning": {
+      "vi": "sắc bén",
+      "en": "sharp; incisive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这把菜刀非常锋利，切菜时小心点。",
+      "pinyin": "Zhè bǎ càidāo fēicháng fēnglì, qiē cài shí xiǎoxīn diǎn.",
+      "meaning": {
+        "vi": "Con dao làm bếp này rất sắc, khi thái rau cẩn thận nhé.",
+        "en": "This kitchen knife is very sharp; be careful when chopping vegetables."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1180",
+    "hanzi": "风流",
+    "pinyin": "fēngliú",
+    "meaning": {
+      "vi": "phong nhã; hào hoa; đào hoa",
+      "en": "refined and talented; romantic; dissolute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "古代很多诗人都是风流才子。",
+      "pinyin": "Gǔdài hěn duō shīrén dōu shì fēngliú cáizǐ.",
+      "meaning": {
+        "vi": "Thời xưa có rất nhiều nhà thơ là những tài tử phong nhã.",
+        "en": "In ancient times, many poets were refined and gifted scholars."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1181",
+    "hanzi": "丰满",
+    "pinyin": "fēngmǎn",
+    "meaning": {
+      "vi": "đầy đặn; phong phú; trọn vẹn",
+      "en": "plump; full-figured; well-rounded"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的人物形象非常丰满。",
+      "pinyin": "Zhè bù diànyǐng de rénwù xíngxiàng fēicháng fēngmǎn.",
+      "meaning": {
+        "vi": "Hình tượng nhân vật trong bộ phim này rất tròn trịa, sống động.",
+        "en": "The characters in this movie are very well-rounded."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1182",
+    "hanzi": "风貌",
+    "pinyin": "fēngmào",
+    "meaning": {
+      "vi": "diện mạo; phong thái chung",
+      "en": "style and features; appearance; outlook"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老街保留了百年前的建筑风貌。",
+      "pinyin": "Lǎojiē bǎoliúle bǎinián qián de jiànzhù fēngmào.",
+      "meaning": {
+        "vi": "Phố cổ vẫn giữ được diện mạo kiến trúc từ trăm năm trước.",
+        "en": "The old street preserves the architectural style from a century ago."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1183",
+    "hanzi": "凤毛麟角",
+    "pinyin": "fèngmáo-línjiǎo",
+    "meaning": {
+      "vi": "hiếm như lông phượng sừng lân; vô cùng hiếm có",
+      "en": "as rare as phoenix feathers and unicorn horns; extremely rare"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "像他这样顶尖的人才真是凤毛麟角。",
+      "pinyin": "Xiàng tā zhèyàng dǐngjiān de réncái zhēn shì fèngmáo-línjiǎo.",
+      "meaning": {
+        "vi": "Nhân tài hàng đầu như anh ấy thực sự hiếm như lá mùa thu.",
+        "en": "Top talent like him is truly extremely rare."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1184",
+    "hanzi": "蜂蜜",
+    "pinyin": "fēngmì",
+    "meaning": {
+      "vi": "mật ong",
+      "en": "honey"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天早上喝一杯温蜂蜜水很润喉。",
+      "pinyin": "Měitiān zǎoshang hē yìbēi wēn fēngmìshuǐ hěn rùnhóu.",
+      "meaning": {
+        "vi": "Mỗi sáng uống một cốc nước mật ong ấm rất dịu cổ họng.",
+        "en": "Drinking a cup of warm honey water every morning soothes the throat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1185",
+    "hanzi": "封面",
+    "pinyin": "fēngmiàn",
+    "meaning": {
+      "vi": "bìa (sách, tạp chí)",
+      "en": "cover (of a book or magazine)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本杂志的封面设计很有创意。",
+      "pinyin": "Zhè běn zázhì de fēngmiàn shèjì hěn yǒu chuàngyì.",
+      "meaning": {
+        "vi": "Thiết kế bìa của cuốn tạp chí này rất sáng tạo.",
+        "en": "The cover design of this magazine is very creative."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1186",
+    "hanzi": "风气",
+    "pinyin": "fēngqì",
+    "meaning": {
+      "vi": "phong khí; thói quen; bầu không khí xã hội",
+      "en": "general mood; atmosphere; common practice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校里形成了爱读书的好风气。",
+      "pinyin": "Xuéxiào lǐ xíngchéngle ài dúshū de hǎo fēngqì.",
+      "meaning": {
+        "vi": "Trong trường đã hình thành phong trào yêu thích đọc sách tốt đẹp.",
+        "en": "A positive atmosphere of loving to read has formed in the school."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1187",
+    "hanzi": "风情",
+    "pinyin": "fēngqíng",
+    "meaning": {
+      "vi": "phong vị; nét đặc trưng địa phương; tình tứ",
+      "en": "local flavor; charm; amorous feelings"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小镇充满了独特的江南风情。",
+      "pinyin": "Xiǎozhèn chōngmǎnle dútè de Jiāngnán fēngqíng.",
+      "meaning": {
+        "vi": "Thị trấn nhỏ tràn ngập nét phong tình Giang Nam độc đáo.",
+        "en": "The small town is full of unique Jiangnan charm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1188",
+    "hanzi": "风趣",
+    "pinyin": "fēngqù",
+    "meaning": {
+      "vi": "dí dỏm; hài hước",
+      "en": "witty; humorous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新来的历史老师讲课非常风趣。",
+      "pinyin": "Xīnlái de lìshǐ lǎoshī jiǎngkè fēicháng fēngqù.",
+      "meaning": {
+        "vi": "Giáo viên lịch sử mới đến giảng bài rất dí dỏm.",
+        "en": "The new history teacher gives very witty lectures."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1189",
+    "hanzi": "风沙",
+    "pinyin": "fēngshā",
+    "meaning": {
+      "vi": "gió cát; cát bụi",
+      "en": "wind-blown sand; sandstorm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天风沙很大，出门记得戴口罩。",
+      "pinyin": "Jīntiān fēngshā hěn dà, chūmén jìde dài kǒuzhào.",
+      "meaning": {
+        "vi": "Hôm nay gió cát rất lớn, ra ngoài nhớ đeo khẩu trang.",
+        "en": "It's very dusty and windy today; remember to wear a mask when going out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1190",
+    "hanzi": "风尚",
+    "pinyin": "fēngshàng",
+    "meaning": {
+      "vi": "xu hướng; trào lưu; mốt",
+      "en": "prevailing custom; fashion; trend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "绿色出行已经成为一种新风尚。",
+      "pinyin": "Lǜsè chūxíng yǐjīng chéngwéi yìzhǒng xīn fēngshàng.",
+      "meaning": {
+        "vi": "Di chuyển xanh đã trở thành một xu hướng mới.",
+        "en": "Green commuting has become a new trend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1191",
+    "hanzi": "丰盛",
+    "pinyin": "fēngshèng",
+    "meaning": {
+      "vi": "thịnh soạn; phong phú (món ăn)",
+      "en": "rich; sumptuous; plentiful (of a meal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶为我们准备了一桌丰盛的晚餐。",
+      "pinyin": "Nǎinai wèi wǒmen zhǔnbèile yìzhuō fēngshèng de wǎncān.",
+      "meaning": {
+        "vi": "Bà nội đã chuẩn bị cho chúng tôi một bàn ăn tối thịnh soạn.",
+        "en": "Grandma prepared a sumptuous dinner for us."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1192",
+    "hanzi": "风水",
+    "pinyin": "fēngshuǐ",
+    "meaning": {
+      "vi": "phong thủy",
+      "en": "feng shui; geomancy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古村落非常讲究风水布局。",
+      "pinyin": "Zhè zuò gǔcūnluò fēicháng jiǎngjiu fēngshuǐ bùjú.",
+      "meaning": {
+        "vi": "Ngôi làng cổ này rất coi trọng bố cục phong thủy.",
+        "en": "This ancient village pays great attention to feng shui layout."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1193",
+    "hanzi": "丰硕",
+    "pinyin": "fēngshuò",
+    "meaning": {
+      "vi": "to lớn; phong phú; dồi dào (thành quả)",
+      "en": "plentiful; substantial; fruitful (results)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "研究团队今年取得了丰硕的成果。",
+      "pinyin": "Yánjiū tuánduì jīnnián qǔdéle fēngshuò de chéngguǒ.",
+      "meaning": {
+        "vi": "Nhóm nghiên cứu năm nay đã đạt được những thành quả to lớn.",
+        "en": "The research team achieved fruitful results this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1194",
+    "hanzi": "封锁",
+    "pinyin": "fēngsuǒ",
+    "meaning": {
+      "vi": "phong tỏa; khóa chặt",
+      "en": "to blockade; to seal off; to lock down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为发生事故，警方暂时封锁了道路。",
+      "pinyin": "Yīnwèi fāshēng shìgù, jǐngfāng zànshí fēngsuǒle dàolù.",
+      "meaning": {
+        "vi": "Vì xảy ra tai nạn, cảnh sát đã tạm thời phong tỏa con đường.",
+        "en": "Due to an accident, the police temporarily sealed off the road."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1195",
+    "hanzi": "风土人情",
+    "pinyin": "fēngtǔ-rénqíng",
+    "meaning": {
+      "vi": "phong tục tập quán và con người địa phương",
+      "en": "local customs and practices"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "旅游可以了解各地的风土人情。",
+      "pinyin": "Lǚyóu kěyǐ liǎojiě gèdì de fēngtǔ-rénqíng.",
+      "meaning": {
+        "vi": "Du lịch giúp chúng ta hiểu biết về phong tục tập quán các nơi.",
+        "en": "Traveling allows you to learn about local customs and practices."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1196",
+    "hanzi": "风味",
+    "pinyin": "fēngwèi",
+    "meaning": {
+      "vi": "hương vị; phong vị đặc trưng",
+      "en": "local flavor; distinctive taste"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夜市里有许多地方风味小吃。",
+      "pinyin": "Yèshì lǐ yǒu xǔduō dìfāng fēngwèi xiǎochī.",
+      "meaning": {
+        "vi": "Trong chợ đêm có rất nhiều món ăn vặt mang hương vị địa phương.",
+        "en": "There are many snacks with local flavor in the night market."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1197",
+    "hanzi": "风云",
+    "pinyin": "fēngyún",
+    "meaning": {
+      "vi": "sóng gió; tình thế biến động lớn",
+      "en": "stormy situation; turbulent times"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是当时商界著名的风云人物。",
+      "pinyin": "Tā shì dāngshí shāngjiè zhùmíng de fēngyún rénwù.",
+      "meaning": {
+        "vi": "Ông ấy là nhân vật nổi bật lừng lẫy giới kinh doanh thời bấy giờ.",
+        "en": "He was a prominent, influential figure in the business world at that time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1198",
+    "hanzi": "风雨无阻",
+    "pinyin": "fēngyǔ-wúzǔ",
+    "meaning": {
+      "vi": "mưa gió không ngăn được; bất kể mưa gió",
+      "en": "rain or shine; regardless of the weather"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他每天早上都风雨无阻地去跑步。",
+      "pinyin": "Tā měitiān zǎoshang dōu fēngyǔ-wúzǔ de qù pǎobù.",
+      "meaning": {
+        "vi": "Mỗi sáng anh ấy đều đi chạy bộ bất kể mưa gió.",
+        "en": "He goes running every morning, rain or shine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1199",
+    "hanzi": "风筝",
+    "pinyin": "fēngzheng",
+    "meaning": {
+      "vi": "diều; cánh diều",
+      "en": "kite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末公园里有很多孩子在放风筝。",
+      "pinyin": "Zhōumò gōngyuán lǐ yǒu hěn duō háizi zài fàng fēngzheng.",
+      "meaning": {
+        "vi": "Cuối tuần trong công viên có rất nhiều trẻ em đang thả diều.",
+        "en": "Many children are flying kites in the park on the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1200",
+    "hanzi": "疯子",
+    "pinyin": "fēngzi",
+    "meaning": {
+      "vi": "kẻ điên (cách nói miệt thị)",
+      "en": "madman; lunatic (derogatory)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他气得像个疯子一样大喊大叫。",
+      "pinyin": "Tā qì de xiàng gè fēngzi yíyàng dàhǎn-dàjiào.",
+      "meaning": {
+        "vi": "Anh ta tức đến mức la hét ầm ĩ như kẻ điên.",
+        "en": "He was so angry that he shouted wildly like a madman."
+      }
+    }
+  }
+]

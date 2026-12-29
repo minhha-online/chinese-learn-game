@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0401",
+    "hanzi": "覆盖",
+    "pinyin": "fùgài",
+    "meaning": {
+      "vi": "bao phủ; che phủ; phủ sóng",
+      "en": "to cover; to blanket; coverage"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "冬天的白雪覆盖了整个村庄。",
+      "pinyin": "Dōngtiān de báixuě fùgài le zhěnggè cūnzhuāng.",
+      "meaning": {
+        "vi": "Tuyết trắng mùa đông bao phủ cả ngôi làng.",
+        "en": "Winter snow covered the entire village."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0402",
+    "hanzi": "符号",
+    "pinyin": "fúhào",
+    "meaning": {
+      "vi": "ký hiệu; dấu hiệu; biểu tượng",
+      "en": "symbol; mark; sign"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "写句子时别忘了加标点符号。",
+      "pinyin": "Xiě jùzi shí bié wàng le jiā biāodiǎn fúhào.",
+      "meaning": {
+        "vi": "Khi viết câu đừng quên thêm dấu câu.",
+        "en": "Don't forget to add punctuation marks when writing sentences."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0403",
+    "hanzi": "附件",
+    "pinyin": "fùjiàn",
+    "meaning": {
+      "vi": "tệp đính kèm; phụ kiện kèm theo",
+      "en": "attachment; appendix; accessory"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我把报告放在邮件附件里了。",
+      "pinyin": "Wǒ bǎ bàogào fàng zài yóujiàn fùjiàn lǐ le.",
+      "meaning": {
+        "vi": "Tôi đã đặt báo cáo trong tệp đính kèm email rồi.",
+        "en": "I put the report in the email attachment."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0404",
+    "hanzi": "福利",
+    "pinyin": "fúlì",
+    "meaning": {
+      "vi": "phúc lợi",
+      "en": "welfare; benefits"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家公司的员工福利很不错。",
+      "pinyin": "Zhè jiā gōngsī de yuángōng fúlì hěn búcuò.",
+      "meaning": {
+        "vi": "Chế độ phúc lợi nhân viên của công ty này khá tốt.",
+        "en": "This company's employee benefits are quite good."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0405",
+    "hanzi": "负面",
+    "pinyin": "fùmiàn",
+    "meaning": {
+      "vi": "tiêu cực; mặt trái",
+      "en": "negative; adverse"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "熬夜会对身体产生负面影响。",
+      "pinyin": "Áoyè huì duì shēntǐ chǎnshēng fùmiàn yǐngxiǎng.",
+      "meaning": {
+        "vi": "Thức khuya sẽ gây ảnh hưởng tiêu cực đến sức khỏe.",
+        "en": "Staying up late has a negative impact on the body."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0406",
+    "hanzi": "夫人",
+    "pinyin": "fūrén",
+    "meaning": {
+      "vi": "phu nhân; bà xã (cách gọi trang trọng)",
+      "en": "Mrs.; madam; lady; wife (formal)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "李先生和夫人一起出席了晚宴。",
+      "pinyin": "Lǐ xiānsheng hé fūrén yìqǐ chūxí le wǎnyàn.",
+      "meaning": {
+        "vi": "Ông Lý cùng phu nhân đã tham dự buổi tiệc tối.",
+        "en": "Mr. Li attended the dinner party together with his wife."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0407",
+    "hanzi": "服用",
+    "pinyin": "fúyòng",
+    "meaning": {
+      "vi": "dùng; uống (thuốc)",
+      "en": "to take (medicine)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请按照医生的说明按时服用药物。",
+      "pinyin": "Qǐng ànzhào yīshēng de shuōmíng ànshí fúyòng yàowù.",
+      "meaning": {
+        "vi": "Vui lòng uống thuốc đúng giờ theo hướng dẫn của bác sĩ.",
+        "en": "Please take the medicine on time according to the doctor's instructions."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0408",
+    "hanzi": "富裕",
+    "pinyin": "fùyù",
+    "meaning": {
+      "vi": "giàu có; sung túc",
+      "en": "affluent; wealthy; prosperous"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个村子的居民生活越来越富裕。",
+      "pinyin": "Zhège cūnzi de jūmín shēnghuó yuèláiyuè fùyù.",
+      "meaning": {
+        "vi": "Cuộc sống của người dân trong ngôi làng này ngày càng sung túc.",
+        "en": "The residents of this village are living an increasingly prosperous life."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0409",
+    "hanzi": "赋予",
+    "pinyin": "fùyǔ",
+    "meaning": {
+      "vi": "trao cho; ban cho; phú cho",
+      "en": "to endow; to grant; to confer"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个传统节日被赋予了新的意义。",
+      "pinyin": "Zhège chuántǒng jiérì bèi fùyǔ le xīn de yìyì.",
+      "meaning": {
+        "vi": "Ngày lễ truyền thống này được trao cho những ý nghĩa mới.",
+        "en": "This traditional festival has been endowed with new meaning."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0410",
+    "hanzi": "辅助",
+    "pinyin": "fǔzhù",
+    "meaning": {
+      "vi": "hỗ trợ; phụ trợ",
+      "en": "to assist; auxiliary; supplementary"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "字典是学习外语的重要辅助工具。",
+      "pinyin": "Zìdiǎn shì xuéxí wàiyǔ de zhòngyào fǔzhù gōngjù.",
+      "meaning": {
+        "vi": "Từ điển là công cụ hỗ trợ quan trọng khi học ngoại ngữ.",
+        "en": "A dictionary is an important auxiliary tool for learning a foreign language."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0411",
+    "hanzi": "改编",
+    "pinyin": "gǎibiān",
+    "meaning": {
+      "vi": "chuyển thể; biên soạn lại",
+      "en": "to adapt; to rearrange (a work)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部电影是根据一本小说改编的。",
+      "pinyin": "Zhè bù diànyǐng shì gēnjù yì běn xiǎoshuō gǎibiān de.",
+      "meaning": {
+        "vi": "Bộ phim này được chuyển thể từ một cuốn tiểu thuyết.",
+        "en": "This movie was adapted from a novel."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0412",
+    "hanzi": "概率",
+    "pinyin": "gàilǜ",
+    "meaning": {
+      "vi": "xác suất",
+      "en": "probability; odds"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "明天下雨的概率很小。",
+      "pinyin": "Míngtiān xiàyǔ de gàilǜ hěn xiǎo.",
+      "meaning": {
+        "vi": "Xác suất ngày mai trời mưa rất thấp.",
+        "en": "The probability of rain tomorrow is very small."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0413",
+    "hanzi": "改造",
+    "pinyin": "gǎizào",
+    "meaning": {
+      "vi": "cải tạo; đổi mới",
+      "en": "to transform; to remodel; to renovate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "城市正在改造这些老旧小区。",
+      "pinyin": "Chéngshì zhèngzài gǎizào zhèxiē lǎojiù xiǎoqū.",
+      "meaning": {
+        "vi": "Thành phố đang cải tạo những khu dân cư cũ này.",
+        "en": "The city is renovating these old residential areas."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0414",
+    "hanzi": "肝",
+    "pinyin": "gān",
+    "meaning": {
+      "vi": "gan",
+      "en": "liver"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "长期喝酒容易损伤肝功能。",
+      "pinyin": "Chángqī hējiǔ róngyì sǔnshāng gān gōngnéng.",
+      "meaning": {
+        "vi": "Uống rượu lâu ngày dễ làm tổn thương chức năng gan.",
+        "en": "Drinking alcohol long-term easily damages liver function."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0415",
+    "hanzi": "干脆",
+    "pinyin": "gāncuì",
+    "meaning": {
+      "vi": "thẳng thắn; dứt khoát; chi bằng",
+      "en": "straightforward; decisive; might as well"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "既然时间不够，我们干脆打车去吧。",
+      "pinyin": "Jìrán shíjiān bú gòu, wǒmen gāncuì dǎchē qù ba.",
+      "meaning": {
+        "vi": "Nếu thời gian không đủ thì chúng ta dứt khoát bắt taxi đi luôn đi.",
+        "en": "Since we don't have enough time, we might as well take a taxi."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0416",
+    "hanzi": "尴尬",
+    "pinyin": "gāngà",
+    "meaning": {
+      "vi": "lúng túng; ngượng ngùng; khó xử",
+      "en": "awkward; embarrassed"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "忘了对方的名字，他感到十分尴尬。",
+      "pinyin": "Wàng le duìfāng de míngzi, tā gǎndào shífēn gāngà.",
+      "meaning": {
+        "vi": "Quên mất tên đối phương, anh ấy cảm thấy vô cùng ngượng ngùng.",
+        "en": "Forgetting the other person's name, he felt very embarrassed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0417",
+    "hanzi": "钢笔",
+    "pinyin": "gāngbǐ",
+    "meaning": {
+      "vi": "bút máy",
+      "en": "fountain pen"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "爸爸送给我一支黑色的钢笔。",
+      "pinyin": "Bàba sòng gěi wǒ yì zhī hēisè de gāngbǐ.",
+      "meaning": {
+        "vi": "Bố tặng cho tôi một chiếc bút máy màu đen.",
+        "en": "Dad gave me a black fountain pen."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0418",
+    "hanzi": "港口",
+    "pinyin": "gǎngkǒu",
+    "meaning": {
+      "vi": "cảng; bến cảng",
+      "en": "port; harbor"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "许多大船停靠在这个繁忙的港口。",
+      "pinyin": "Xǔduō dàchuán tíngkào zài zhège fánmáng de gǎngkǒu.",
+      "meaning": {
+        "vi": "Nhiều tàu lớn neo đậu ở bến cảng tấp nập này.",
+        "en": "Many large ships dock at this busy port."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0419",
+    "hanzi": "岗位",
+    "pinyin": "gǎngwèi",
+    "meaning": {
+      "vi": "vị trí công việc; chức vụ",
+      "en": "post; job position; station"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "医护人员在节假日依然坚守岗位。",
+      "pinyin": "Yīhù rényuán zài jiéjiàrì yīrán jiānshǒu gǎngwèi.",
+      "meaning": {
+        "vi": "Nhân viên y tế vẫn kiên trì bám trụ vị trí trong ngày lễ.",
+        "en": "Medical staff remain at their posts during holidays."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0420",
+    "hanzi": "干旱",
+    "pinyin": "gānhàn",
+    "meaning": {
+      "vi": "hạn hán; khô hạn",
+      "en": "arid; drought; dry"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个地区气候干旱，很少下雨。",
+      "pinyin": "Zhège dìqū qìhòu gānhàn, hěn shǎo xiàyǔ.",
+      "meaning": {
+        "vi": "Khu vực này khí hậu khô hạn, rất ít khi mưa.",
+        "en": "This region has an arid climate and rarely gets rain."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0421",
+    "hanzi": "感激",
+    "pinyin": "gǎnjī",
+    "meaning": {
+      "vi": "biết ơn; cảm kích",
+      "en": "to be grateful; to appreciate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我非常感激你在困难时帮助我。",
+      "pinyin": "Wǒ fēicháng gǎnjī nǐ zài kùnnan shí bāngzhù wǒ.",
+      "meaning": {
+        "vi": "Tôi vô cùng biết ơn bạn đã giúp đỡ tôi lúc khó khăn.",
+        "en": "I am very grateful that you helped me during difficult times."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0422",
+    "hanzi": "赶忙",
+    "pinyin": "gǎnmáng",
+    "meaning": {
+      "vi": "vội vàng; hấp tấp",
+      "en": "hurriedly; hastily"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "听到有人敲门，他赶忙跑去开门。",
+      "pinyin": "Tīngdào yǒurén qiāomén, tā gǎnmáng pǎo qù kāimén.",
+      "meaning": {
+        "vi": "Nghe có người gõ cửa, anh ấy vội vàng chạy ra mở cửa.",
+        "en": "Hearing someone knock, he hurriedly ran to open the door."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0423",
+    "hanzi": "感染",
+    "pinyin": "gǎnrǎn",
+    "meaning": {
+      "vi": "nhiễm bệnh; lây nhiễm; lay động",
+      "en": "to infect; to catch (a disease); to move (emotionally)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "勤洗手能有效预防细菌感染。",
+      "pinyin": "Qín xǐshǒu néng yǒuxiào yùfáng xìjūn gǎnrǎn.",
+      "meaning": {
+        "vi": "Thường xuyên rửa tay có thể phòng ngừa hiệu quả nhiễm khuẩn.",
+        "en": "Washing hands frequently effectively prevents bacterial infection."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0424",
+    "hanzi": "干扰",
+    "pinyin": "gānrǎo",
+    "meaning": {
+      "vi": "quấy nhiễu; gây nhiễu; làm phiền",
+      "en": "to interfere with; to disturb; interference"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请调低音量，不要干扰别人学习。",
+      "pinyin": "Qǐng tiáodī yīnliàng, búyào gānrǎo biérén xuéxí.",
+      "meaning": {
+        "vi": "Vui lòng giảm âm lượng, đừng làm phiền người khác học bài.",
+        "en": "Please turn down the volume and don't disturb others studying."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0425",
+    "hanzi": "感想",
+    "pinyin": "gǎnxiǎng",
+    "meaning": {
+      "vi": "cảm nghĩ; cảm tưởng",
+      "en": "thoughts; impressions; reflections"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "看完这部电影，你有什么感想？",
+      "pinyin": "Kànwán zhè bù diànyǐng, nǐ yǒu shénme gǎnxiǎng?",
+      "meaning": {
+        "vi": "Xem xong bộ phim này, bạn có cảm nghĩ gì?",
+        "en": "What are your thoughts after watching this movie?"
+      }
+    }
+  },
+  {
+    "id": "hsk6_0426",
+    "hanzi": "干燥",
+    "pinyin": "gānzào",
+    "meaning": {
+      "vi": "khô; khô ráo; khô khan",
+      "en": "dry; arid; dull"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "秋天的空气比较干燥，要多喝水。",
+      "pinyin": "Qiūtiān de kōngqì bǐjiào gānzào, yào duō hē shuǐ.",
+      "meaning": {
+        "vi": "Không khí mùa thu khá khô, cần uống nhiều nước.",
+        "en": "The autumn air is quite dry, so drink more water."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0427",
+    "hanzi": "高层",
+    "pinyin": "gāocéng",
+    "meaning": {
+      "vi": "cấp cao; cao tầng",
+      "en": "high-level; senior management; high-rise"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "公司高层昨天召开了重要会议。",
+      "pinyin": "Gōngsī gāocéng zuótiān zhàokāi le zhòngyào huìyì.",
+      "meaning": {
+        "vi": "Ban lãnh đạo cấp cao của công ty hôm qua đã tổ chức cuộc họp quan trọng.",
+        "en": "The company's senior management held an important meeting yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0428",
+    "hanzi": "高超",
+    "pinyin": "gāochāo",
+    "meaning": {
+      "vi": "cao siêu; điêu luyện; xuất sắc",
+      "en": "superb; consummate; masterly"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这位老医生的医术非常高超。",
+      "pinyin": "Zhè wèi lǎo yīshēng de yīshù fēicháng gāochāo.",
+      "meaning": {
+        "vi": "Y thuật của vị bác sĩ lớn tuổi này vô cùng cao siêu.",
+        "en": "This senior doctor's medical skills are superb."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0429",
+    "hanzi": "高等",
+    "pinyin": "gāoděng",
+    "meaning": {
+      "vi": "bậc cao; cao đẳng; đại học",
+      "en": "higher; advanced (education)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "越来越多的人有机会接受高等教育。",
+      "pinyin": "Yuèláiyuè duō de rén yǒu jīhuì jiēshòu gāoděng jiàoyù.",
+      "meaning": {
+        "vi": "Ngày càng nhiều người có cơ hội tiếp cận giáo dục bậc cao.",
+        "en": "More and more people have the opportunity to receive higher education."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0430",
+    "hanzi": "高端",
+    "pinyin": "gāoduān",
+    "meaning": {
+      "vi": "cao cấp; phân khúc cao",
+      "en": "high-end; upscale"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家商场主要销售高端品牌产品。",
+      "pinyin": "Zhè jiā shāngchǎng zhǔyào xiāoshòu gāoduān pǐnpái chǎnpǐn.",
+      "meaning": {
+        "vi": "Trung tâm thương mại này chủ yếu bán sản phẩm thương hiệu cao cấp.",
+        "en": "This shopping mall mainly sells high-end brand products."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0431",
+    "hanzi": "高峰",
+    "pinyin": "gāofēng",
+    "meaning": {
+      "vi": "đỉnh cao; giờ cao điểm",
+      "en": "peak; climax; rush hour"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "早上八点是地铁的交通高峰。",
+      "pinyin": "Zǎoshang bā diǎn shì dìtiě de jiāotōng gāofēng.",
+      "meaning": {
+        "vi": "Tám giờ sáng là giờ cao điểm giao thông của tàu điện ngầm.",
+        "en": "Eight in the morning is rush hour on the subway."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0432",
+    "hanzi": "稿件",
+    "pinyin": "gǎojiàn",
+    "meaning": {
+      "vi": "bản thảo; bài viết",
+      "en": "manuscript; draft; article"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "编辑正在认真修改明天的新闻稿件。",
+      "pinyin": "Biānjí zhèngzài rènzhēn xiūgǎi míngtiān de xīnwén gǎojiàn.",
+      "meaning": {
+        "vi": "Biên tập viên đang cẩn thận chỉnh sửa bản thảo tin tức cho ngày mai.",
+        "en": "The editor is carefully revising tomorrow's news draft."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0433",
+    "hanzi": "高尚",
+    "pinyin": "gāoshàng",
+    "meaning": {
+      "vi": "cao thượng; thanh cao",
+      "en": "noble; lofty"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他是一位品德高尚的老师。",
+      "pinyin": "Tā shì yí wèi pǐndé gāoshàng de lǎoshī.",
+      "meaning": {
+        "vi": "Thầy ấy là một người thầy có phẩm đức cao thượng.",
+        "en": "He is a teacher of noble character."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0434",
+    "hanzi": "高手",
+    "pinyin": "gāoshǒu",
+    "meaning": {
+      "vi": "cao thủ; bậc thầy",
+      "en": "master; expert; ace"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他下象棋很厉害，是位真正的高手。",
+      "pinyin": "Tā xià xiàngqí hěn lìhai, shì wèi zhēnzhèng de gāoshǒu.",
+      "meaning": {
+        "vi": "Anh ấy chơi cờ tướng rất giỏi, là một cao thủ thực thụ.",
+        "en": "He is great at Chinese chess—a true master."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0435",
+    "hanzi": "高新技术",
+    "pinyin": "gāoxīn-jìshù",
+    "meaning": {
+      "vi": "công nghệ cao",
+      "en": "high and new technology; high-tech"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座城市大力发展高新技术产业。",
+      "pinyin": "Zhè zuò chéngshì dàlì fāzhǎn gāoxīn-jìshù chǎnyè.",
+      "meaning": {
+        "vi": "Thành phố này phát triển mạnh ngành công nghiệp công nghệ cao.",
+        "en": "This city vigorously develops high-tech industries."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0436",
+    "hanzi": "高原",
+    "pinyin": "gāoyuán",
+    "meaning": {
+      "vi": "cao nguyên",
+      "en": "plateau; highland"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "第一次上高原容易出现身体不适。",
+      "pinyin": "Dì yī cì shàng gāoyuán róngyì chūxiàn shēntǐ búshì.",
+      "meaning": {
+        "vi": "Lần đầu lên cao nguyên rất dễ cảm thấy khó chịu trong người.",
+        "en": "It is easy to feel physically unwell the first time you go to a plateau."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0437",
+    "hanzi": "稿子",
+    "pinyin": "gǎozi",
+    "meaning": {
+      "vi": "bản nháp; bản thảo",
+      "en": "draft; manuscript; script"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "演讲前他把稿子又检查了一遍。",
+      "pinyin": "Yǎnjiǎng qián tā bǎ gǎozi yòu jiǎnchá le yí biàn.",
+      "meaning": {
+        "vi": "Trước khi diễn thuyết, anh ấy kiểm tra lại bản nháp một lần nữa.",
+        "en": "Before the speech, he checked his script one more time."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0438",
+    "hanzi": "割",
+    "pinyin": "gē",
+    "meaning": {
+      "vi": "cắt; gặt",
+      "en": "to cut; to reap; to sever"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "农民伯伯正在田里忙着割稻子。",
+      "pinyin": "Nóngmín bóbo zhèngzài tián lǐ máng zhe gē dàozi.",
+      "meaning": {
+        "vi": "Bác nông dân đang bận rộn gặt lúa ngoài đồng.",
+        "en": "The farmer is busy harvesting rice in the field."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0439",
+    "hanzi": "隔壁",
+    "pinyin": "gébì",
+    "meaning": {
+      "vi": "bên cạnh; sát vách",
+      "en": "next door"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "住在隔壁的邻居非常热情。",
+      "pinyin": "Zhù zài gébì de línjū fēicháng rèqíng.",
+      "meaning": {
+        "vi": "Người hàng xóm sống sát vách vô cùng nhiệt tình.",
+        "en": "The neighbor living next door is very warm and friendly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0440",
+    "hanzi": "歌唱",
+    "pinyin": "gēchàng",
+    "meaning": {
+      "vi": "ca hát; hát ca ngợi",
+      "en": "to sing; to praise in song"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "同学们在礼堂里大声歌唱祖国。",
+      "pinyin": "Tóngxuémen zài lǐtáng lǐ dàshēng gēchàng zǔguó.",
+      "meaning": {
+        "vi": "Các bạn học sinh hát vang bài ca ngợi tổ quốc trong hội trường.",
+        "en": "The students sang loudly in praise of their homeland in the auditorium."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0441",
+    "hanzi": "革命",
+    "pinyin": "gémìng",
+    "meaning": {
+      "vi": "cách mạng",
+      "en": "revolution; revolutionary"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "智能手机给生活带来了技术革命。",
+      "pinyin": "Zhìnéng shǒujī gěi shēnghuó dài lái le jìshù gémìng.",
+      "meaning": {
+        "vi": "Điện thoại thông minh đã mang lại cuộc cách mạng công nghệ cho đời sống.",
+        "en": "Smartphones brought a technological revolution to daily life."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0442",
+    "hanzi": "跟前",
+    "pinyin": "gēnqián",
+    "meaning": {
+      "vi": "trước mặt; bên cạnh",
+      "en": "in front of; close to; beside"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "小猫乖乖地走到主人跟前坐下。",
+      "pinyin": "Xiǎomāo guāiguāi de zǒu dào zhǔrén gēnqián zuòxia.",
+      "meaning": {
+        "vi": "Chú mèo con ngoan ngoãn bước đến trước mặt chủ ngồi xuống.",
+        "en": "The kitten obediently walked up in front of its owner and sat down."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0443",
+    "hanzi": "跟随",
+    "pinyin": "gēnsuí",
+    "meaning": {
+      "vi": "theo sau; đi theo",
+      "en": "to follow"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "小狗一直紧紧地跟随在主人身后。",
+      "pinyin": "Xiǎogǒu yìzhí jǐnjǐn de gēnsuí zài zhǔrén shēnhòu.",
+      "meaning": {
+        "vi": "Chú chó con luôn bám sát phía sau chủ nhân.",
+        "en": "The puppy kept following closely behind its owner."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0444",
+    "hanzi": "跟踪",
+    "pinyin": "gēnzōng",
+    "meaning": {
+      "vi": "theo dõi; bám theo; truy vết",
+      "en": "to track; to follow; to tail"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "工作人员会持续跟踪物流情况。",
+      "pinyin": "Gōngzuò rényuán huì chíxù gēnzōng wùliú qíngkuàng.",
+      "meaning": {
+        "vi": "Nhân viên sẽ liên tục theo dõi tình hình vận chuyển.",
+        "en": "Staff will continuously track the logistics status."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0445",
+    "hanzi": "个体",
+    "pinyin": "gètǐ",
+    "meaning": {
+      "vi": "cá thể",
+      "en": "individual"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每个个体都有自己独特的想法。",
+      "pinyin": "Měi gè gètǐ dōu yǒu zìjǐ dútè de xiǎngfǎ.",
+      "meaning": {
+        "vi": "Mỗi cá thể đều có suy nghĩ độc đáo của riêng mình.",
+        "en": "Every individual has their own unique thoughts."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0446",
+    "hanzi": "公",
+    "pinyin": "gōng",
+    "meaning": {
+      "vi": "công; chung; (con) đực",
+      "en": "public; common; male (animal)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今天凌晨这只公鸡叫得很早。",
+      "pinyin": "Jīntiān língchén zhè zhī gōngjī jiào de hěn zǎo.",
+      "meaning": {
+        "vi": "Rạng sáng nay con gà trống này gáy rất sớm.",
+        "en": "This rooster crowed very early at dawn today."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0447",
+    "hanzi": "宫",
+    "pinyin": "gōng",
+    "meaning": {
+      "vi": "cung điện; cung",
+      "en": "palace"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "北京的故宫是著名的古代宫殿。",
+      "pinyin": "Běijīng de Gùgōng shì zhùmíng de gǔdài gōngdiàn.",
+      "meaning": {
+        "vi": "Cố Cung Bắc Kinh là cung điện cổ nổi tiếng.",
+        "en": "Beijing's Forbidden City is a famous ancient palace."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0448",
+    "hanzi": "公安",
+    "pinyin": "gōng'ān",
+    "meaning": {
+      "vi": "công an; cảnh sát",
+      "en": "public security; police"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "遇到紧急情况请及时联系公安部门。",
+      "pinyin": "Yùdào jǐnjí qíngkuàng qǐng jíshí liánxì gōng'ān bùmén.",
+      "meaning": {
+        "vi": "Khi gặp tình huống khẩn cấp xin hãy kịp thời liên hệ cơ quan công an.",
+        "en": "In an emergency, please contact the police promptly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0449",
+    "hanzi": "工地",
+    "pinyin": "gōngdì",
+    "meaning": {
+      "vi": "công trường",
+      "en": "construction site"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "进入建筑工地必须戴安全帽。",
+      "pinyin": "Jìnrù jiànzhù gōngdì bìxū dài ānquánmào.",
+      "meaning": {
+        "vi": "Vào công trường xây dựng bắt buộc phải đội mũ bảo hộ.",
+        "en": "You must wear a hard hat when entering a construction site."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0450",
+    "hanzi": "工夫",
+    "pinyin": "gōngfu",
+    "meaning": {
+      "vi": "thời gian; công sức; công phu",
+      "en": "time; effort; spare time"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "学好一门外语需要下很大工夫。",
+      "pinyin": "Xuéhǎo yì mén wàiyǔ xūyào xià hěn dà gōngfu.",
+      "meaning": {
+        "vi": "Học giỏi một ngoại ngữ cần bỏ ra rất nhiều công sức.",
+        "en": "Learning a foreign language well takes a lot of effort."
+      }
+    }
+  }
+]

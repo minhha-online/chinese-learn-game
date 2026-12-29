@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1001",
+    "hanzi": "哆嗦",
+    "pinyin": "duōsuo",
+    "meaning": {
+      "vi": "run lẩy bẩy; run rẩy",
+      "en": "to shiver; to tremble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天的风太刺骨，她冷得直哆嗦。",
+      "pinyin": "Dōngtiān de fēng tài cìgǔ, tā lěng de zhí duōsuo.",
+      "meaning": {
+        "vi": "Gió mùa đông buốt thấu xương, cô ấy lạnh đến run lẩy bẩy.",
+        "en": "The winter wind was biting cold, and she shivered uncontrollably."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1002",
+    "hanzi": "多心",
+    "pinyin": "duōxīn",
+    "meaning": {
+      "vi": "đa nghi; nghĩ ngợi nhiều",
+      "en": "overly sensitive; suspicious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我只是随口一问，你千万别多心。",
+      "pinyin": "Wǒ zhǐshì suíkǒu yí wèn, nǐ qiānwàn bié duōxīn.",
+      "meaning": {
+        "vi": "Tôi chỉ tiện miệng hỏi thôi, bạn đừng nghĩ ngợi nhiều nhé.",
+        "en": "I just asked casually; please don't overthink it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1003",
+    "hanzi": "毒品",
+    "pinyin": "dúpǐn",
+    "meaning": {
+      "vi": "ma túy; chất gây nghiện",
+      "en": "narcotics; illicit drugs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个人都应该提高警惕，远离毒品。",
+      "pinyin": "Měi ge rén dōu yīnggāi tígāo jǐngtì, yuǎnlí dúpǐn.",
+      "meaning": {
+        "vi": "Mỗi người đều cần nâng cao cảnh giác và tránh xa ma túy.",
+        "en": "Everyone should stay vigilant and keep away from drugs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1004",
+    "hanzi": "堵塞",
+    "pinyin": "dǔsè",
+    "meaning": {
+      "vi": "tắc nghẽn; bít kín",
+      "en": "to block; to clog; to obstruct"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下水道被落叶堵塞，雨水排不出去。",
+      "pinyin": "Xiàshuǐdào bèi luòyè dǔsè, yǔshuǐ pái bu chūqù.",
+      "meaning": {
+        "vi": "Cống thoát nước bị lá rụng làm tắc nghẽn nên nước mưa không thoát ra được.",
+        "en": "The drain was clogged with fallen leaves, so rainwater could not flow out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1005",
+    "hanzi": "独身",
+    "pinyin": "dúshēn",
+    "meaning": {
+      "vi": "sống độc thân; chưa lập gia đình",
+      "en": "single; unmarried"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位作家一生独身，专注于写作。",
+      "pinyin": "Zhè wèi zuòjiā yìshēng dúshēn, zhuānzhù yú xiězuò.",
+      "meaning": {
+        "vi": "Nhà văn này cả đời sống độc thân, chuyên tâm vào việc viết lách.",
+        "en": "This writer remained single all his life and focused on writing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1006",
+    "hanzi": "读物",
+    "pinyin": "dúwù",
+    "meaning": {
+      "vi": "ấn phẩm đọc; sách báo để đọc",
+      "en": "reading material"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "图书馆新进了一批优秀的科普读物。",
+      "pinyin": "Túshūguǎn xīn jìn le yì pī yōuxiù de kēpǔ dúwù.",
+      "meaning": {
+        "vi": "Thư viện mới nhập về một loạt sách phổ biến khoa học hay.",
+        "en": "The library recently acquired a batch of excellent popular science books."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1007",
+    "hanzi": "独一无二",
+    "pinyin": "dúyī-wú'èr",
+    "meaning": {
+      "vi": "độc nhất vô nhị; có một không hai",
+      "en": "unique; one of a kind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每一片雪花都是独一无二的。",
+      "pinyin": "Měi yí piàn xuěhuā dōu shì dúyī-wú'èr de.",
+      "meaning": {
+        "vi": "Mỗi bông tuyết đều là độc nhất vô nhị.",
+        "en": "Every single snowflake is one of a kind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1008",
+    "hanzi": "鹅",
+    "pinyin": "é",
+    "meaning": {
+      "vi": "con ngỗng",
+      "en": "goose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几只大白鹅在村头的池塘里游水。",
+      "pinyin": "Jǐ zhī dà bái'é zài cūntóu de chítáng lǐ yóushuǐ.",
+      "meaning": {
+        "vi": "Mấy con ngỗng trắng lớn đang bơi trong ao ở đầu làng.",
+        "en": "Several big white geese were swimming in the pond at the edge of the village."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1009",
+    "hanzi": "恶",
+    "pinyin": "è",
+    "meaning": {
+      "vi": "xấu; ác; độc ác",
+      "en": "evil; wicked; bad"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人们往往痛恨恶人，敬佩好人。",
+      "pinyin": "Rénmen wǎngwǎng tònghèn èrén, jìngpèi hǎorén.",
+      "meaning": {
+        "vi": "Người ta thường căm ghét kẻ xấu và kính trọng người tốt.",
+        "en": "People tend to despise the wicked and admire the good."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1010",
+    "hanzi": "额度",
+    "pinyin": "édù",
+    "meaning": {
+      "vi": "hạn mức; mức được cấp",
+      "en": "quota; limit; allowance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张信用卡的消费额度已经用完了。",
+      "pinyin": "Zhè zhāng xìnyòngkǎ de xiāofèi édù yǐjīng yòngwán le.",
+      "meaning": {
+        "vi": "Hạn mức chi tiêu của thẻ tín dụng này đã dùng hết rồi.",
+        "en": "The spending limit on this credit card has been used up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1011",
+    "hanzi": "噩耗",
+    "pinyin": "èhào",
+    "meaning": {
+      "vi": "tin dữ; tin buồn",
+      "en": "tragic news; grim news"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个噩耗，大家都非常难过。",
+      "pinyin": "Tīngdào zhè ge èhào, dàjiā dōu fēicháng nánguò.",
+      "meaning": {
+        "vi": "Nghe được tin dữ này, ai nấy đều vô cùng đau buồn.",
+        "en": "Everyone was deeply saddened to hear this tragic news."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1012",
+    "hanzi": "恶化",
+    "pinyin": "èhuà",
+    "meaning": {
+      "vi": "xấu đi; trầm trọng hơn",
+      "en": "to worsen; to deteriorate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果不及时治理，环境会继续恶化。",
+      "pinyin": "Rúguǒ bù jíshí zhìlǐ, huánjìng huì jìxù èhuà.",
+      "meaning": {
+        "vi": "Nếu không kịp thời xử lý, môi trường sẽ tiếp tục xấu đi.",
+        "en": "If not addressed in time, the environment will continue to deteriorate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1013",
+    "hanzi": "恩爱",
+    "pinyin": "ēn'ài",
+    "meaning": {
+      "vi": "ân ái; gắn bó yêu thương (vợ chồng)",
+      "en": "loving; affectionate (of a couple)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们结婚几十年，依然非常恩爱。",
+      "pinyin": "Tāmen jiéhūn jǐ shí nián, yīrán fēicháng ēn'ài.",
+      "meaning": {
+        "vi": "Họ kết hôn mấy chục năm rồi mà vẫn rất ân ái.",
+        "en": "They have been married for decades and are still deeply affectionate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1014",
+    "hanzi": "恩情",
+    "pinyin": "ēnqíng",
+    "meaning": {
+      "vi": "ân tình; ơn nghĩa",
+      "en": "kindness; debt of gratitude"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我永远不会忘记老师对我的恩情。",
+      "pinyin": "Wǒ yǒngyuǎn bú huì wàngjì lǎoshī duì wǒ de ēnqíng.",
+      "meaning": {
+        "vi": "Tôi sẽ mãi không quên ơn nghĩa của thầy cô dành cho mình.",
+        "en": "I will never forget my teacher's kindness to me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1015",
+    "hanzi": "恩人",
+    "pinyin": "ēnrén",
+    "meaning": {
+      "vi": "ân nhân; người giúp đỡ mình",
+      "en": "benefactor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多亏了这位恩人，我们才顺利脱险。",
+      "pinyin": "Duōkuī le zhè wèi ēnrén, wǒmen cái shùnlì tuōxiǎn.",
+      "meaning": {
+        "vi": "Nhờ có vị ân nhân này mà chúng tôi mới thoát hiểm an toàn.",
+        "en": "Thanks to this benefactor, we escaped danger safely."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1016",
+    "hanzi": "恩怨",
+    "pinyin": "ēnyuàn",
+    "meaning": {
+      "vi": "ân oán; ơn oán; thù hằn",
+      "en": "gratitude and resentment; grudges"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们决定放下过去的恩怨，重新合作。",
+      "pinyin": "Tāmen juédìng fàngxià guòqù de ēnyuàn, chóngxīn hézuò.",
+      "meaning": {
+        "vi": "Họ quyết định gác lại ân oán trong quá khứ để hợp tác trở lại.",
+        "en": "They decided to put aside past grudges and cooperate again."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1017",
+    "hanzi": "耳光",
+    "pinyin": "ěrguāng",
+    "meaning": {
+      "vi": "cái tát; cái bạt tai",
+      "en": "slap on the face"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "气急败坏的他竟然打了对方一耳光。",
+      "pinyin": "Qìjí-bàihuài de tā jìngrán dǎ le duìfāng yì ěrguāng.",
+      "meaning": {
+        "vi": "Vì quá tức giận, anh ta lại tát đối phương một cái.",
+        "en": "In a fit of rage, he actually slapped the other person across the face."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1018",
+    "hanzi": "耳目一新",
+    "pinyin": "ěrmù-yìxīn",
+    "meaning": {
+      "vi": "mới mẻ; làm tai mắt mở mang",
+      "en": "refreshingly new; a breath of fresh air"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个创意展览让人感到耳目一新。",
+      "pinyin": "Zhè ge chuàngyì zhǎnlǎn ràng rén gǎndào ěrmù-yìxīn.",
+      "meaning": {
+        "vi": "Triển lãm sáng tạo này khiến người xem cảm thấy vô cùng mới mẻ.",
+        "en": "This creative exhibition feels like a breath of fresh air."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1019",
+    "hanzi": "耳熟能详",
+    "pinyin": "ěrshú-néngxiáng",
+    "meaning": {
+      "vi": "nghe quen tai; ai cũng biết rõ",
+      "en": "familiar to all; well-known"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首民谣在当地是耳熟能详的曲子。",
+      "pinyin": "Zhè shǒu mínyáo zài dāngdì shì ěrshú-néngxiáng de qǔzi.",
+      "meaning": {
+        "vi": "Bản dân ca này là giai điệu ai cũng thuộc nằm lòng ở địa phương.",
+        "en": "This folk ballad is a tune familiar to everyone in the local area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1020",
+    "hanzi": "而已",
+    "pinyin": "éryǐ",
+    "meaning": {
+      "vi": "mà thôi; chỉ vậy thôi",
+      "en": "and nothing more; that's all"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我只是开个玩笑而已，别当真。",
+      "pinyin": "Wǒ zhǐshì kāi ge wánxiào éryǐ, bié dàngzhēn.",
+      "meaning": {
+        "vi": "Tôi chỉ nói đùa thôi mà, đừng để bụng làm thật.",
+        "en": "I was only joking, don't take it seriously."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1021",
+    "hanzi": "额外",
+    "pinyin": "éwài",
+    "meaning": {
+      "vi": "thêm; phụ trội; ngoài dự kiến",
+      "en": "extra; additional"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "节假日加班应该获得额外的补贴。",
+      "pinyin": "Jiéjiàrì jiābān yīnggāi huòdé éwài de bǔtiē.",
+      "meaning": {
+        "vi": "Làm thêm giờ vào ngày lễ nên nhận được khoản phụ cấp thêm.",
+        "en": "Working overtime on holidays should receive extra allowance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1022",
+    "hanzi": "恶性",
+    "pinyin": "èxìng",
+    "meaning": {
+      "vi": "ác tính; nguy hại",
+      "en": "malignant; vicious; harmful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "恶意降价往往会引发恶性竞争。",
+      "pinyin": "Èyì jiàngjià wǎngwǎng huì yǐnfā èxìng jìngzhēng.",
+      "meaning": {
+        "vi": "Phá giá có ác ý thường gây ra cạnh tranh khốc liệt không lành mạnh.",
+        "en": "Malicious price cuts often trigger vicious competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1023",
+    "hanzi": "恶意",
+    "pinyin": "èyì",
+    "meaning": {
+      "vi": "ác ý; dụng ý xấu",
+      "en": "malice; ill will"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他刚才的话只是玩笑，并无恶意。",
+      "pinyin": "Tā gāngcái de huà zhǐshì wánxiào, bìng wú èyì.",
+      "meaning": {
+        "vi": "Lời anh ấy vừa nói chỉ là đùa thôi, không có ác ý gì đâu.",
+        "en": "What he just said was only a joke; he meant no malice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1024",
+    "hanzi": "鳄鱼",
+    "pinyin": "èyú",
+    "meaning": {
+      "vi": "cá sấu",
+      "en": "crocodile; alligator"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "动物园里的鳄鱼正趴在石头上晒太阳。",
+      "pinyin": "Dòngwùyuán lǐ de èyú zhèng pā zài shítou shang shài tàiyáng.",
+      "meaning": {
+        "vi": "Con cá sấu trong sở thú đang nằm sấp trên tảng đá phơi nắng.",
+        "en": "The crocodile at the zoo is lying on a rock basking in the sun."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1025",
+    "hanzi": "厄运",
+    "pinyin": "èyùn",
+    "meaning": {
+      "vi": "vận rủi; tai ương",
+      "en": "misfortune; bad luck; calamity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对接连的厄运，她依然坚强乐观。",
+      "pinyin": "Miànduì jiēlián de èyùn, tā yīrán jiānqiáng lèguān.",
+      "meaning": {
+        "vi": "Đối mặt với vận rủi liên tiếp, cô ấy vẫn kiên cường và lạc quan.",
+        "en": "Facing repeated misfortunes, she remained strong and optimistic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1026",
+    "hanzi": "讹诈",
+    "pinyin": "ézhà",
+    "meaning": {
+      "vi": "tống tiền; lừa đảo cưỡng đoạt tiền",
+      "en": "to extort; to blackmail; to swindle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "骗子编造假消息企图讹诈老人钱财。",
+      "pinyin": "Piànzi biānzào jiǎ xiāoxi qǐtú ézhà lǎorén qiáncái.",
+      "meaning": {
+        "vi": "Kẻ lừa đảo bịa đặt tin giả nhằm tống tiền người cao tuổi.",
+        "en": "The scammer fabricated fake news attempting to extort money from the elderly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1027",
+    "hanzi": "遏制",
+    "pinyin": "èzhì",
+    "meaning": {
+      "vi": "kiềm chế; ngăn chặn",
+      "en": "to contain; to curb; to keep in check"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "加强监管可以有效遏制违法行为。",
+      "pinyin": "Jiāqiáng jiānguǎn kěyǐ yǒuxiào èzhì wéifǎ xíngwéi.",
+      "meaning": {
+        "vi": "Tăng cường giám sát có thể ngăn chặn hiệu quả các hành vi vi phạm pháp luật.",
+        "en": "Strengthening supervision can effectively curb illegal behavior."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1028",
+    "hanzi": "恶作剧",
+    "pinyin": "èzuòjù",
+    "meaning": {
+      "vi": "trò chơi khăm; trò đùa ác ý",
+      "en": "prank; practical joke; mischief"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小孩子爱搞恶作剧来引起注意。",
+      "pinyin": "Xiǎoháizi ài gǎo èzuòjù lái yǐnqǐ zhùyì.",
+      "meaning": {
+        "vi": "Trẻ con thích bày trò nghịch ngợm để gây sự chú ý.",
+        "en": "Children like to pull pranks to get attention."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1029",
+    "hanzi": "发财",
+    "pinyin": "fācái",
+    "meaning": {
+      "vi": "phát tài; kiếm được nhiều tiền",
+      "en": "to make a fortune; to get rich"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "靠诚实劳动也能发财致富。",
+      "pinyin": "Kào chéngshí láodòng yě néng fācái zhìfù.",
+      "meaning": {
+        "vi": "Dựa vào lao động chân chính cũng có thể phát tài làm giàu.",
+        "en": "One can also become wealthy through honest hard work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1030",
+    "hanzi": "发呆",
+    "pinyin": "fādāi",
+    "meaning": {
+      "vi": "ngẩn người; đờ ra; thẫn thờ",
+      "en": "to stare blankly; to space out; to daydream"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他坐在窗边，望着雨景发呆。",
+      "pinyin": "Tā zuò zài chuāngbiān, wàng zhe yǔjǐng fādāi.",
+      "meaning": {
+        "vi": "Anh ấy ngồi bên cửa sổ, ngắm cảnh mưa rồi ngẩn người ra.",
+        "en": "He sat by the window, staring blankly out at the rain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1031",
+    "hanzi": "发抖",
+    "pinyin": "fādǒu",
+    "meaning": {
+      "vi": "run rẩy",
+      "en": "to tremble; to shiver; to shake"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "寒风吹过，小狗冻得瑟瑟发抖。",
+      "pinyin": "Hánfēng chuīguò, xiǎogǒu dòng de sèsè fādǒu.",
+      "meaning": {
+        "vi": "Gió lạnh thổi qua, chú chó nhỏ rét run cầm cập.",
+        "en": "As the cold wind blew, the puppy shivered from the chill."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1032",
+    "hanzi": "发火",
+    "pinyin": "fāhuǒ",
+    "meaning": {
+      "vi": "nổi giận; nổi cáu",
+      "en": "to lose one's temper; to get angry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有话好好说，别动不动就发火。",
+      "pinyin": "Yǒu huà hǎohāo shuō, bié dòngbudòng jiù fāhuǒ.",
+      "meaning": {
+        "vi": "Có gì cứ từ từ nói, đừng động một tí là nổi nóng.",
+        "en": "Talk things over calmly instead of losing your temper so easily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1033",
+    "hanzi": "发酵",
+    "pinyin": "fājiào",
+    "meaning": {
+      "vi": "lên men; (sự việc, dư luận) lan rộng",
+      "en": "to ferment; (of news or controversy) to escalate and spread"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "揉好的面团要放进温暖处发酵。",
+      "pinyin": "Róuhǎo de miàntuán yào fàngjìn wēnnuǎn chù fājiào.",
+      "meaning": {
+        "vi": "Bột đã nhào xong cần đặt ở nơi ấm áp để lên men.",
+        "en": "The kneaded dough should be placed in a warm spot to ferment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1034",
+    "hanzi": "发觉",
+    "pinyin": "fājué",
+    "meaning": {
+      "vi": "phát hiện; nhận ra",
+      "en": "to notice; to realize; to become aware of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "直到走进房间，他才发觉灯没关。",
+      "pinyin": "Zhídào zǒujìn fángjiān, tā cái fājué dēng méi guān.",
+      "meaning": {
+        "vi": "Mãi đến khi bước vào phòng, anh ấy mới nhận ra đèn chưa tắt.",
+        "en": "Only after entering the room did he realize the light was still on."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1035",
+    "hanzi": "发掘",
+    "pinyin": "fājué",
+    "meaning": {
+      "vi": "khai quật; khai phá (tiềm năng, nhân tài)",
+      "en": "to excavate; to uncover; to tap (potential)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "考古队在这里发掘出一批珍贵文物。",
+      "pinyin": "Kǎogǔduì zài zhèlǐ fājué chū yì pī zhēnguì wénwù.",
+      "meaning": {
+        "vi": "Đội khảo cổ đã khai quật được một loạt cổ vật quý giá tại đây.",
+        "en": "The archaeological team excavated a batch of precious relics here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1036",
+    "hanzi": "发愣",
+    "pinyin": "fālèng",
+    "meaning": {
+      "vi": "sững người; đờ ra",
+      "en": "to be stunned; to be in a daze"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个意外消息，他站在原地发愣。",
+      "pinyin": "Tīngdào zhè ge yìwài xiāoxi, tā zhàn zài yuándì fālèng.",
+      "meaning": {
+        "vi": "Nghe tin bất ngờ này, anh ấy đứng sững người tại chỗ.",
+        "en": "Hearing this unexpected news, he stood there stunned."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1037",
+    "hanzi": "乏力",
+    "pinyin": "fálì",
+    "meaning": {
+      "vi": "mệt mỏi; thiếu sức; yếu",
+      "en": "weak; fatigued; sluggish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两天发烧，我感觉浑身乏力。",
+      "pinyin": "Zhè liǎng tiān fāshāo, wǒ gǎnjué húnshēn fálì.",
+      "meaning": {
+        "vi": "Hai hôm nay bị sốt, tôi cảm thấy toàn thân rã rời thiếu sức.",
+        "en": "Having a fever these past two days, I feel weak all over."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1038",
+    "hanzi": "阀门",
+    "pinyin": "fámén",
+    "meaning": {
+      "vi": "van khóa; van điều tiết",
+      "en": "valve"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出门远行前最好把煤气阀门关好。",
+      "pinyin": "Chūmén yuǎnxíng qián zuìhǎo bǎ méiqì fámén guānhǎo.",
+      "meaning": {
+        "vi": "Trước khi đi xa tốt nhất nên khóa chặt van gas.",
+        "en": "Before leaving on a long trip, it's best to shut the gas valve tightly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1039",
+    "hanzi": "帆",
+    "pinyin": "fān",
+    "meaning": {
+      "vi": "cánh buồm",
+      "en": "sail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海面上远远驶来几只挂着白帆的小船。",
+      "pinyin": "Hǎimiàn shang yuǎnyuǎn shǐlái jǐ zhī guà zhe báifān de xiǎochuán.",
+      "meaning": {
+        "vi": "Từ xa trên mặt biển có mấy chiếc thuyền nhỏ giương buồm trắng đang tiến lại.",
+        "en": "In the distance, several small boats with white sails approached across the sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1040",
+    "hanzi": "反驳",
+    "pinyin": "fǎnbó",
+    "meaning": {
+      "vi": "phản bác; bác bỏ",
+      "en": "to refute; to rebut"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他列举数据，有力地反驳了对方的观点。",
+      "pinyin": "Tā lièjǔ shùjù, yǒulì de fǎnbó le duìfāng de guāndiǎn.",
+      "meaning": {
+        "vi": "Anh ấy đưa ra số liệu để phản bác đầy thuyết phục quan điểm của đối phương.",
+        "en": "He cited data to forcefully refute the other side's viewpoint."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1041",
+    "hanzi": "反差",
+    "pinyin": "fǎnchā",
+    "meaning": {
+      "vi": "tương phản; sự chênh lệch rõ rệt",
+      "en": "contrast; stark difference"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山顶白雪与山脚花海形成鲜明反差。",
+      "pinyin": "Shāndǐng báixuě yǔ shānjiǎo huāhǎi xíngchéng xiānmíng fǎnchā.",
+      "meaning": {
+        "vi": "Tuyết trắng trên đỉnh núi và biển hoa dưới chân núi tạo nên sự tương phản rõ rệt.",
+        "en": "The white snow on the mountaintop forms a sharp contrast with the sea of flowers below."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1042",
+    "hanzi": "反常",
+    "pinyin": "fǎncháng",
+    "meaning": {
+      "vi": "bất thường; khác thường",
+      "en": "abnormal; unusual"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年夏天的气温低得有些反常。",
+      "pinyin": "Jīnnián xiàtiān de qìwēn dī de yǒuxiē fǎncháng.",
+      "meaning": {
+        "vi": "Nhiệt độ mùa hè năm nay thấp một cách hơi bất thường.",
+        "en": "The temperature this summer is unusually low."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1043",
+    "hanzi": "犯愁",
+    "pinyin": "fànchóu",
+    "meaning": {
+      "vi": "lo lắng; buồn phiền",
+      "en": "to worry; to be anxious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她正为下个月的房租而犯愁。",
+      "pinyin": "Tā zhèng wèi xià ge yuè de fángzū ér fànchóu.",
+      "meaning": {
+        "vi": "Cô ấy đang lo lắng về tiền thuê nhà tháng sau.",
+        "en": "She is worrying about next month's rent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1044",
+    "hanzi": "范畴",
+    "pinyin": "fànchóu",
+    "meaning": {
+      "vi": "phạm trù; phạm vi; lĩnh vực",
+      "en": "category; scope; domain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个问题已经超出了讨论的范畴。",
+      "pinyin": "Zhè ge wèntí yǐjīng chāochū le tǎolùn de fànchóu.",
+      "meaning": {
+        "vi": "Vấn đề này đã vượt quá phạm vi thảo luận rồi.",
+        "en": "This issue has already gone beyond the scope of our discussion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1045",
+    "hanzi": "帆船",
+    "pinyin": "fānchuán",
+    "meaning": {
+      "vi": "thuyền buồm",
+      "en": "sailboat; sailing vessel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几艘白色帆船在蔚蓝的大海上航行。",
+      "pinyin": "Jǐ sōu báisè fānchuán zài wèilán de dàhǎi shang hángxíng.",
+      "meaning": {
+        "vi": "Mấy chiếc thuyền buồm màu trắng đang lướt đi trên mặt biển xanh thẳm.",
+        "en": "Several white sailboats are sailing on the deep blue sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1046",
+    "hanzi": "反倒",
+    "pinyin": "fǎndào",
+    "meaning": {
+      "vi": "trái lại; ngược lại",
+      "en": "on the contrary; instead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不但没道歉，反倒把责任推给我。",
+      "pinyin": "Tā búdàn méi dàoqiàn, fǎndào bǎ zérèn tuī gěi wǒ.",
+      "meaning": {
+        "vi": "Anh ta không những không xin lỗi mà trái lại còn đổ trách nhiệm cho tôi.",
+        "en": "Not only did he not apologize, he shifted the blame onto me instead."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1047",
+    "hanzi": "繁多",
+    "pinyin": "fánduō",
+    "meaning": {
+      "vi": "nhiều; đa dạng; rườm rà",
+      "en": "numerous; varied; multifarious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家书店里的书籍种类繁多。",
+      "pinyin": "Zhè jiā shūdiàn lǐ de shūjí zhǒnglèi fánduō.",
+      "meaning": {
+        "vi": "Sách trong hiệu sách này có chủng loại rất phong phú đa dạng.",
+        "en": "This bookstore has a wide variety of books."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1048",
+    "hanzi": "翻番",
+    "pinyin": "fānfān",
+    "meaning": {
+      "vi": "tăng gấp đôi",
+      "en": "to double"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过技术改进，工厂产量很快翻番。",
+      "pinyin": "Jīngguò jìshù gǎijìn, gōngchǎng chǎnliàng hěn kuài fānfān.",
+      "meaning": {
+        "vi": "Sau khi cải tiến kỹ thuật, sản lượng nhà máy nhanh chóng tăng gấp đôi.",
+        "en": "After technical improvements, the factory's output quickly doubled."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1049",
+    "hanzi": "仿",
+    "pinyin": "fǎng",
+    "meaning": {
+      "vi": "bắt chước; mô phỏng",
+      "en": "to imitate; to copy; imitation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "广场四周新建了不少仿古建筑。",
+      "pinyin": "Guǎngchǎng sìzhōu xīnjiàn le bùshǎo fǎnggǔ jiànzhù.",
+      "meaning": {
+        "vi": "Xung quanh quảng trường mới xây khá nhiều công trình kiến trúc giả cổ.",
+        "en": "Quite a few antique-style buildings were newly built around the square."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1050",
+    "hanzi": "反感",
+    "pinyin": "fǎngǎn",
+    "meaning": {
+      "vi": "phản cảm; ác cảm; chán ghét",
+      "en": "antipathy; disgust; to feel disgusted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家对他傲慢的态度感到很反感。",
+      "pinyin": "Dàjiā duì tā àomàn de tàidu gǎndào hěn fǎngǎn.",
+      "meaning": {
+        "vi": "Mọi người đều cảm thấy rất phản cảm với thái độ kiêu ngạo của anh ta.",
+        "en": "Everyone felt strongly put off by his arrogant attitude."
+      }
+    }
+  }
+]

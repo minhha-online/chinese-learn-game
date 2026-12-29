@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk4_0001",
+    "hanzi": "啊",
+    "pinyin": "ā",
+    "meaning": {
+      "vi": "a; ôi; ồ (thán từ tỏ ý ngạc nhiên)",
+      "en": "ah; oh (interjection expressing surprise)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "啊，你终于来了！",
+      "pinyin": "Ā, nǐ zhōngyú lái le!",
+      "meaning": {
+        "vi": "Ôi, cuối cùng bạn cũng đến rồi!",
+        "en": "Oh, you finally arrived!"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0002",
+    "hanzi": "爱情",
+    "pinyin": "àiqíng",
+    "meaning": {
+      "vi": "tình yêu (nam nữ)",
+      "en": "romantic love; love"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他写了一个爱情故事。",
+      "pinyin": "Tā xiě le yí gè àiqíng gùshi.",
+      "meaning": {
+        "vi": "Anh ấy đã viết một câu chuyện tình yêu.",
+        "en": "He wrote a love story."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0003",
+    "hanzi": "爱心",
+    "pinyin": "àixīn",
+    "meaning": {
+      "vi": "lòng nhân ái; tình yêu thương",
+      "en": "compassion; love; charity"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他是一个很有爱心的人。",
+      "pinyin": "Tā shì yí gè hěn yǒu àixīn de rén.",
+      "meaning": {
+        "vi": "Anh ấy là một người rất có lòng nhân ái.",
+        "en": "He is a very compassionate person."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0004",
+    "hanzi": "按",
+    "pinyin": "àn",
+    "meaning": {
+      "vi": "ấn; bấm; theo",
+      "en": "to press; according to"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请按老师的要求做。",
+      "pinyin": "Qǐng àn lǎoshī de yāoqiú zuò.",
+      "meaning": {
+        "vi": "Vui lòng làm theo yêu cầu của giáo viên.",
+        "en": "Please follow the teacher's instructions."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0005",
+    "hanzi": "安检",
+    "pinyin": "ānjiǎn",
+    "meaning": {
+      "vi": "kiểm tra an ninh",
+      "en": "security check; to undergo a security check"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "上飞机前要先过安检。",
+      "pinyin": "Shàng fēijī qián yào xiān guò ānjiǎn.",
+      "meaning": {
+        "vi": "Trước khi lên máy bay phải qua kiểm tra an ninh trước.",
+        "en": "You need to go through security before boarding the plane."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0006",
+    "hanzi": "安排",
+    "pinyin": "ānpái",
+    "meaning": {
+      "vi": "sắp xếp; bố trí",
+      "en": "to arrange; to plan; arrangement"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "明天的活动已经安排好了。",
+      "pinyin": "Míngtiān de huódòng yǐjīng ānpái hǎo le.",
+      "meaning": {
+        "vi": "Hoạt động ngày mai đã được sắp xếp xong rồi.",
+        "en": "Tomorrow's activity has already been arranged."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0007",
+    "hanzi": "按时",
+    "pinyin": "ànshí",
+    "meaning": {
+      "vi": "đúng giờ; đúng hạn",
+      "en": "on time; on schedule"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你每天要按时吃药。",
+      "pinyin": "Nǐ měitiān yào ànshí chī yào.",
+      "meaning": {
+        "vi": "Mỗi ngày bạn phải uống thuốc đúng giờ.",
+        "en": "You need to take your medicine on time every day."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0008",
+    "hanzi": "按照",
+    "pinyin": "ànzhào",
+    "meaning": {
+      "vi": "theo; căn cứ theo",
+      "en": "according to; in accordance with"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们按照计划出发吧。",
+      "pinyin": "Wǒmen ànzhào jìhuà chūfā ba.",
+      "meaning": {
+        "vi": "Chúng ta xuất phát theo kế hoạch nhé.",
+        "en": "Let's set off according to plan."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0009",
+    "hanzi": "白酒",
+    "pinyin": "báijiǔ",
+    "meaning": {
+      "vi": "rượu trắng",
+      "en": "baijiu; white liquor; Chinese spirit"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "爸爸平时很少喝白酒。",
+      "pinyin": "Bàba píngshí hěn shǎo hē báijiǔ.",
+      "meaning": {
+        "vi": "Bố bình thường rất ít uống rượu trắng.",
+        "en": "Dad rarely drinks white liquor."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0010",
+    "hanzi": "棒",
+    "pinyin": "bàng",
+    "meaning": {
+      "vi": "giỏi; tuyệt vời; cây gậy",
+      "en": "great; awesome; stick; club"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你的汉语说得真棒！",
+      "pinyin": "Nǐ de Hànyǔ shuō de zhēn bàng!",
+      "meaning": {
+        "vi": "Tiếng Trung của bạn nói giỏi thật đấy!",
+        "en": "Your Chinese is really great!"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0011",
+    "hanzi": "办公",
+    "pinyin": "bàngōng",
+    "meaning": {
+      "vi": "làm việc văn phòng",
+      "en": "to work in an office; to handle official business"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他在三楼办公。",
+      "pinyin": "Tā zài sān lóu bàngōng.",
+      "meaning": {
+        "vi": "Anh ấy làm việc ở tầng ba.",
+        "en": "He works in the office on the third floor."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0012",
+    "hanzi": "办理",
+    "pinyin": "bànlǐ",
+    "meaning": {
+      "vi": "làm thủ tục; xử lý",
+      "en": "to handle; to process; to apply for"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我要去银行办理一张卡。",
+      "pinyin": "Wǒ yào qù yínháng bànlǐ yì zhāng kǎ.",
+      "meaning": {
+        "vi": "Tôi muốn đến ngân hàng làm một chiếc thẻ.",
+        "en": "I need to go to the bank to get a card."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0013",
+    "hanzi": "办事",
+    "pinyin": "bànshì",
+    "meaning": {
+      "vi": "làm việc; giải quyết công việc",
+      "en": "to handle affairs; to get things done"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他办事非常认真。",
+      "pinyin": "Tā bànshì fēicháng rènzhēn.",
+      "meaning": {
+        "vi": "Anh ấy làm việc rất nghiêm túc.",
+        "en": "He handles his work very seriously."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0014",
+    "hanzi": "抱",
+    "pinyin": "bào",
+    "meaning": {
+      "vi": "bế; ôm",
+      "en": "to hold in the arms; to hug"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他高兴地抱了一下朋友。",
+      "pinyin": "Tā gāoxìng de bào le yíxià péngyou.",
+      "meaning": {
+        "vi": "Anh ấy vui vẻ ôm bạn một cái.",
+        "en": "He happily gave his friend a hug."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0015",
+    "hanzi": "保护",
+    "pinyin": "bǎohù",
+    "meaning": {
+      "vi": "bảo vệ",
+      "en": "to protect; protection"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们应该保护环境。",
+      "pinyin": "Wǒmen yīnggāi bǎohù huánjìng.",
+      "meaning": {
+        "vi": "Chúng ta nên bảo vệ môi trường.",
+        "en": "We should protect the environment."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0016",
+    "hanzi": "报考",
+    "pinyin": "bàokǎo",
+    "meaning": {
+      "vi": "đăng ký dự thi",
+      "en": "to register for an exam; to apply to take an exam"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "妹妹想报考北京的大学。",
+      "pinyin": "Mèimei xiǎng bàokǎo Běijīng de dàxué.",
+      "meaning": {
+        "vi": "Em gái muốn đăng ký thi vào đại học ở Bắc Kinh.",
+        "en": "My younger sister wants to apply for a university in Beijing."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0017",
+    "hanzi": "报名",
+    "pinyin": "bàomíng",
+    "meaning": {
+      "vi": "đăng ký; ghi danh",
+      "en": "to sign up; to register"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我想报名参加汉语比赛。",
+      "pinyin": "Wǒ xiǎng bàomíng cānjiā Hànyǔ bǐsài.",
+      "meaning": {
+        "vi": "Tôi muốn đăng ký tham gia cuộc thi tiếng Trung.",
+        "en": "I want to sign up for the Chinese competition."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0018",
+    "hanzi": "抱歉",
+    "pinyin": "bàoqiàn",
+    "meaning": {
+      "vi": "xin lỗi; lấy làm tiếc",
+      "en": "sorry; to feel apologetic"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "很抱歉，我来晚了。",
+      "pinyin": "Hěn bàoqiàn, wǒ lái wǎn le.",
+      "meaning": {
+        "vi": "Rất xin lỗi, tôi đến muộn rồi.",
+        "en": "I'm sorry, I'm late."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0019",
+    "hanzi": "保证",
+    "pinyin": "bǎozhèng",
+    "meaning": {
+      "vi": "bảo đảm; cam kết",
+      "en": "to guarantee; to promise; guarantee"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我保证明天一定准时到。",
+      "pinyin": "Wǒ bǎozhèng míngtiān yídìng zhǔnshí dào.",
+      "meaning": {
+        "vi": "Tôi cam kết ngày mai nhất định sẽ đến đúng giờ.",
+        "en": "I promise I will arrive on time tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0020",
+    "hanzi": "倍",
+    "pinyin": "bèi",
+    "meaning": {
+      "vi": "lần (gấp ... lần)",
+      "en": "times; -fold"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个房间是那个的两倍大。",
+      "pinyin": "Zhè ge fángjiān shì nà ge de liǎng bèi dà.",
+      "meaning": {
+        "vi": "Căn phòng này lớn gấp đôi căn phòng kia.",
+        "en": "This room is twice as big as that one."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0021",
+    "hanzi": "背",
+    "pinyin": "bēi",
+    "meaning": {
+      "vi": "đeo; cõng; vác (trên lưng)",
+      "en": "to carry on the back"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他背着书包去上学。",
+      "pinyin": "Tā bēi zhe shūbāo qù shàngxué.",
+      "meaning": {
+        "vi": "Cậu ấy đeo cặp sách đi học.",
+        "en": "He goes to school carrying his backpack."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0022",
+    "hanzi": "背包",
+    "pinyin": "bēibāo",
+    "meaning": {
+      "vi": "ba lô",
+      "en": "backpack; rucksack"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我的书和电脑都在背包里。",
+      "pinyin": "Wǒ de shū hé diànnǎo dōu zài bēibāo lǐ.",
+      "meaning": {
+        "vi": "Sách và máy tính của tôi đều ở trong ba lô.",
+        "en": "My books and laptop are all in the backpack."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0023",
+    "hanzi": "北部",
+    "pinyin": "běibù",
+    "meaning": {
+      "vi": "miền Bắc; phía Bắc",
+      "en": "northern part; the north"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个国家的北部冬天很冷。",
+      "pinyin": "Zhè ge guójiā de běibù dōngtiān hěn lěng.",
+      "meaning": {
+        "vi": "Miền Bắc của đất nước này mùa đông rất lạnh.",
+        "en": "Winter is very cold in the northern part of this country."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0024",
+    "hanzi": "笨",
+    "pinyin": "bèn",
+    "meaning": {
+      "vi": "ngốc; chậm hiểu; vụng",
+      "en": "stupid; clumsy; dull"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他不笨，只是学得慢一点儿。",
+      "pinyin": "Tā bú bèn, zhǐshì xué de màn yìdiǎnr.",
+      "meaning": {
+        "vi": "Cậu ấy không ngốc, chỉ là học hơi chậm một chút thôi.",
+        "en": "He isn't stupid; he just learns a little slowly."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0025",
+    "hanzi": "本科",
+    "pinyin": "běnkē",
+    "meaning": {
+      "vi": "đại học; bậc cử nhân",
+      "en": "undergraduate program; bachelor's degree"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他去年本科毕业了。",
+      "pinyin": "Tā qùnián běnkē bìyè le.",
+      "meaning": {
+        "vi": "Anh ấy đã tốt nghiệp đại học năm ngoái.",
+        "en": "He graduated from his undergraduate program last year."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0026",
+    "hanzi": "本来",
+    "pinyin": "běnlái",
+    "meaning": {
+      "vi": "vốn dĩ; ban đầu",
+      "en": "originally; at first"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我本来想去，可是突然下雨了。",
+      "pinyin": "Wǒ běnlái xiǎng qù, kěshì tūrán xiàyǔ le.",
+      "meaning": {
+        "vi": "Tôi vốn định đi, nhưng trời đột nhiên đổ mưa.",
+        "en": "I originally wanted to go, but it suddenly started raining."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0027",
+    "hanzi": "便于",
+    "pinyin": "biànyú",
+    "meaning": {
+      "vi": "tiện cho; thuận tiện cho",
+      "en": "convenient for; easy to"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "放在这里便于大家使用。",
+      "pinyin": "Fàng zài zhèlǐ biànyú dàjiā shǐyòng.",
+      "meaning": {
+        "vi": "Để ở đây cho mọi người tiện sử dụng.",
+        "en": "Putting it here makes it convenient for everyone to use."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0028",
+    "hanzi": "表",
+    "pinyin": "biǎo",
+    "meaning": {
+      "vi": "bảng; đồng hồ đeo tay; bày tỏ",
+      "en": "form; table; watch; to express"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他买了一块新表。",
+      "pinyin": "Tā mǎi le yí kuài xīn biǎo.",
+      "meaning": {
+        "vi": "Anh ấy đã mua một chiếc đồng hồ mới.",
+        "en": "He bought a new watch."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0029",
+    "hanzi": "表格",
+    "pinyin": "biǎogé",
+    "meaning": {
+      "vi": "bảng; biểu mẫu",
+      "en": "form; table"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请填写一下这张表格。",
+      "pinyin": "Qǐng tiánxiě yíxià zhè zhāng biǎogé.",
+      "meaning": {
+        "vi": "Vui lòng điền vào biểu mẫu này.",
+        "en": "Please fill out this form."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0030",
+    "hanzi": "表示",
+    "pinyin": "biǎoshì",
+    "meaning": {
+      "vi": "biểu thị; bày tỏ; có nghĩa là",
+      "en": "to express; to show; to indicate"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "大家都表示同意这个办法。",
+      "pinyin": "Dàjiā dōu biǎoshì tóngyì zhè ge bànfǎ.",
+      "meaning": {
+        "vi": "Mọi người đều bày tỏ đồng ý với cách này.",
+        "en": "Everyone expressed agreement with this approach."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0031",
+    "hanzi": "表现",
+    "pinyin": "biǎoxiàn",
+    "meaning": {
+      "vi": "thể hiện; biểu hiện",
+      "en": "to perform; to show; performance"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他今天在比赛中表现得很好。",
+      "pinyin": "Tā jīntiān zài bǐsài zhōng biǎoxiàn de hěn hǎo.",
+      "meaning": {
+        "vi": "Hôm nay cậu ấy thể hiện rất tốt trong trận đấu.",
+        "en": "He performed very well in the match today."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0032",
+    "hanzi": "表扬",
+    "pinyin": "biǎoyáng",
+    "meaning": {
+      "vi": "khen ngợi; biểu dương",
+      "en": "to praise; to commend"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "老师表扬了认真学习的学生。",
+      "pinyin": "Lǎoshī biǎoyáng le rènzhēn xuéxí de xuésheng.",
+      "meaning": {
+        "vi": "Giáo viên đã khen ngợi những học sinh học tập chăm chỉ.",
+        "en": "The teacher praised the students who studied diligently."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0033",
+    "hanzi": "标准",
+    "pinyin": "biāozhǔn",
+    "meaning": {
+      "vi": "tiêu chuẩn; chuẩn",
+      "en": "standard; criterion"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她的普通话说得很标准。",
+      "pinyin": "Tā de Pǔtōnghuà shuō de hěn biāozhǔn.",
+      "meaning": {
+        "vi": "Tiếng phổ thông của cô ấy nói rất chuẩn.",
+        "en": "She speaks very standard Mandarin."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0034",
+    "hanzi": "并",
+    "pinyin": "bìng",
+    "meaning": {
+      "vi": "và; đồng thời; hoàn toàn (trước phủ định)",
+      "en": "and; moreover; (before negation) definitely not"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个问题其实并不难。",
+      "pinyin": "Zhè ge wèntí qíshí bìng bù nán.",
+      "meaning": {
+        "vi": "Vấn đề này thực ra hoàn toàn không khó.",
+        "en": "This question is actually not difficult at all."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0035",
+    "hanzi": "饼干",
+    "pinyin": "bǐnggān",
+    "meaning": {
+      "vi": "bánh quy",
+      "en": "biscuit; cookie"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我饿了，想吃一点儿饼干。",
+      "pinyin": "Wǒ è le, xiǎng chī yìdiǎnr bǐnggān.",
+      "meaning": {
+        "vi": "Tôi đói rồi, muốn ăn một ít bánh quy.",
+        "en": "I'm hungry and want to eat some biscuits."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0036",
+    "hanzi": "并且",
+    "pinyin": "bìngqiě",
+    "meaning": {
+      "vi": "hơn nữa; và còn",
+      "en": "and; moreover; besides"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这家店的东西便宜并且好吃。",
+      "pinyin": "Zhè jiā diàn de dōngxi piányi bìngqiě hǎochī.",
+      "meaning": {
+        "vi": "Đồ ăn của quán này rẻ hơn nữa còn ngon.",
+        "en": "The food at this shop is cheap and delicious."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0037",
+    "hanzi": "笔试",
+    "pinyin": "bǐshì",
+    "meaning": {
+      "vi": "thi viết",
+      "en": "written exam; written test"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "通过笔试后还要参加面试。",
+      "pinyin": "Tōngguò bǐshì hòu hái yào cānjiā miànshì.",
+      "meaning": {
+        "vi": "Sau khi vượt qua bài thi viết còn phải tham gia phỏng vấn.",
+        "en": "After passing the written exam, you still need to attend an interview."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0038",
+    "hanzi": "毕业",
+    "pinyin": "bìyè",
+    "meaning": {
+      "vi": "tốt nghiệp",
+      "en": "to graduate"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我姐姐明年大学毕业。",
+      "pinyin": "Wǒ jiějie míngnián dàxué bìyè.",
+      "meaning": {
+        "vi": "Chị gái tôi sang năm tốt nghiệp đại học.",
+        "en": "My older sister graduates from university next year."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0039",
+    "hanzi": "毕业生",
+    "pinyin": "bìyèshēng",
+    "meaning": {
+      "vi": "sinh viên tốt nghiệp; học sinh tốt nghiệp",
+      "en": "graduate"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "今年有很多大学毕业生找工作。",
+      "pinyin": "Jīnnián yǒu hěn duō dàxué bìyèshēng zhǎo gōngzuò.",
+      "meaning": {
+        "vi": "Năm nay có rất nhiều sinh viên tốt nghiệp đại học tìm việc.",
+        "en": "Many university graduates are looking for jobs this year."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0040",
+    "hanzi": "鼻子",
+    "pinyin": "bízi",
+    "meaning": {
+      "vi": "mũi",
+      "en": "nose"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我感冒了，鼻子不舒服。",
+      "pinyin": "Wǒ gǎnmào le, bízi bù shūfu.",
+      "meaning": {
+        "vi": "Tôi bị cảm rồi, mũi thấy khó chịu.",
+        "en": "I caught a cold and my nose feels uncomfortable."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0041",
+    "hanzi": "播放",
+    "pinyin": "bōfàng",
+    "meaning": {
+      "vi": "phát (nhạc, video)",
+      "en": "to play (audio/video); to broadcast"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "电视正在播放足球比赛。",
+      "pinyin": "Diànshì zhèngzài bōfàng zúqiú bǐsài.",
+      "meaning": {
+        "vi": "Tivi đang phát trận đấu bóng đá.",
+        "en": "The TV is broadcasting a football match."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0042",
+    "hanzi": "博士",
+    "pinyin": "bóshì",
+    "meaning": {
+      "vi": "tiến sĩ",
+      "en": "PhD; doctoral degree; doctor"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我哥哥正在读博士。",
+      "pinyin": "Wǒ gēge zhèngzài dú bóshì.",
+      "meaning": {
+        "vi": "Anh trai tôi đang học tiến sĩ.",
+        "en": "My older brother is studying for a PhD."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0043",
+    "hanzi": "步",
+    "pinyin": "bù",
+    "meaning": {
+      "vi": "bước",
+      "en": "step; pace"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他往前走了两步。",
+      "pinyin": "Tā wǎng qián zǒu le liǎng bù.",
+      "meaning": {
+        "vi": "Anh ấy bước về phía trước hai bước.",
+        "en": "He took two steps forward."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0044",
+    "hanzi": "部",
+    "pinyin": "bù",
+    "meaning": {
+      "vi": "bộ; phần; (lượng từ) phim, máy, xe",
+      "en": "part; section; (measure word for films, phones, vehicles)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这部电影非常好看。",
+      "pinyin": "Zhè bù diànyǐng fēicháng hǎokàn.",
+      "meaning": {
+        "vi": "Bộ phim này rất hay.",
+        "en": "This movie is very good."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0045",
+    "hanzi": "不必",
+    "pinyin": "búbì",
+    "meaning": {
+      "vi": "không cần; không nhất thiết",
+      "en": "no need to; need not"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你不必担心，我会准时到的。",
+      "pinyin": "Nǐ búbì dānxīn, wǒ huì zhǔnshí dào de.",
+      "meaning": {
+        "vi": "Bạn không cần lo lắng, tôi sẽ đến đúng giờ.",
+        "en": "You don't need to worry; I will arrive on time."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0046",
+    "hanzi": "不便",
+    "pinyin": "búbiàn",
+    "meaning": {
+      "vi": "bất tiện; không tiện",
+      "en": "inconvenient; unsuitable"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他脚疼，走路不便。",
+      "pinyin": "Tā jiǎo téng, zǒulù búbiàn.",
+      "meaning": {
+        "vi": "Chân anh ấy đau, đi lại bất tiện.",
+        "en": "His foot hurts, making it inconvenient for him to walk."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0047",
+    "hanzi": "不得不",
+    "pinyin": "bùdébù",
+    "meaning": {
+      "vi": "đành phải; không thể không",
+      "en": "have no choice but to; cannot help"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "太晚了，我不得不回家了。",
+      "pinyin": "Tài wǎn le, wǒ bùdébù huí jiā le.",
+      "meaning": {
+        "vi": "Muộn quá rồi, tôi đành phải về nhà thôi.",
+        "en": "It's too late; I have to go home now."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0048",
+    "hanzi": "不断",
+    "pinyin": "búduàn",
+    "meaning": {
+      "vi": "không ngừng; liên tục",
+      "en": "constantly; continuously"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "只要不断努力，就会进步。",
+      "pinyin": "Zhǐyào búduàn nǔlì, jiù huì jìnbù.",
+      "meaning": {
+        "vi": "Chỉ cần không ngừng cố gắng thì sẽ tiến bộ.",
+        "en": "As long as you keep working hard, you will make progress."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0049",
+    "hanzi": "部分",
+    "pinyin": "bùfen",
+    "meaning": {
+      "vi": "bộ phận; một phần",
+      "en": "part; portion; section"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "大部分学生都已经来了。",
+      "pinyin": "Dà bùfen xuésheng dōu yǐjīng lái le.",
+      "meaning": {
+        "vi": "Phần lớn học sinh đều đã đến rồi.",
+        "en": "Most of the students have already arrived."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0050",
+    "hanzi": "不够",
+    "pinyin": "búgòu",
+    "meaning": {
+      "vi": "không đủ; chưa đủ",
+      "en": "not enough; insufficient"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们准备的时间还不够。",
+      "pinyin": "Wǒmen zhǔnbèi de shíjiān hái búgòu.",
+      "meaning": {
+        "vi": "Thời gian chuẩn bị của chúng ta vẫn chưa đủ.",
+        "en": "We still don't have enough time to prepare."
+      }
+    }
+  }
+]

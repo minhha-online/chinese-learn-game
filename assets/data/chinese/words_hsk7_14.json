@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0651",
+    "hanzi": "辞",
+    "pinyin": "cí",
+    "meaning": {
+      "vi": "từ; từ chức; cáo từ",
+      "en": "to resign; to dismiss; to take leave"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他打算月底辞掉工作。",
+      "pinyin": "Tā dǎsuàn yuèdǐ cídiào gōngzuò.",
+      "meaning": {
+        "vi": "Anh ấy dự định nghỉ việc vào cuối tháng.",
+        "en": "He plans to quit his job at the end of the month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0652",
+    "hanzi": "赐",
+    "pinyin": "cì",
+    "meaning": {
+      "vi": "ban cho (từ bề trên)",
+      "en": "to bestow; to grant; to favor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "感谢您赐给我们机会。",
+      "pinyin": "Gǎnxiè nín cìgěi wǒmen jīhuì.",
+      "meaning": {
+        "vi": "Cảm ơn ngài đã ban cho chúng tôi cơ hội.",
+        "en": "Thank you for granting us this opportunity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0653",
+    "hanzi": "辞呈",
+    "pinyin": "cíchéng",
+    "meaning": {
+      "vi": "đơn từ chức",
+      "en": "letter of resignation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨天他正式递交了辞呈。",
+      "pinyin": "Zuótiān tā zhèngshì dìjiāo le cíchéng.",
+      "meaning": {
+        "vi": "Hôm qua anh ấy đã chính thức nộp đơn từ chức.",
+        "en": "He formally submitted his resignation yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0654",
+    "hanzi": "磁带",
+    "pinyin": "cídài",
+    "meaning": {
+      "vi": "băng từ; băng cát-xét",
+      "en": "magnetic tape; cassette tape"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "抽屉里还有几盘旧磁带。",
+      "pinyin": "Chōuti lǐ hái yǒu jǐ pán jiù cídài.",
+      "meaning": {
+        "vi": "Trong ngăn kéo vẫn còn mấy cuộn băng từ cũ.",
+        "en": "There are still a few old cassette tapes in the drawer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0655",
+    "hanzi": "辞典",
+    "pinyin": "cídiǎn",
+    "meaning": {
+      "vi": "từ điển",
+      "en": "dictionary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到生词就查辞典。",
+      "pinyin": "Yùdào shēngcí jiù chá cídiǎn.",
+      "meaning": {
+        "vi": "Gặp từ mới thì tra từ điển.",
+        "en": "Look it up in the dictionary when you meet a new word."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0656",
+    "hanzi": "刺耳",
+    "pinyin": "cì'ěr",
+    "meaning": {
+      "vi": "chói tai; khó nghe",
+      "en": "ear-piercing; grating; harsh"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "门外传来一阵刺耳的噪音。",
+      "pinyin": "Ménwài chuánlái yí zhèn cì'ěr de zàoyīn.",
+      "meaning": {
+        "vi": "Ngoài cửa vọng vào một tràng tiếng ồn chói tai.",
+        "en": "A burst of harsh noise came from outside the door."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0657",
+    "hanzi": "刺骨",
+    "pinyin": "cìgǔ",
+    "meaning": {
+      "vi": "thấu xương (lạnh, đau)",
+      "en": "piercing; biting (cold or pain)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天的北风吹得刺骨。",
+      "pinyin": "Dōngtiān de běifēng chuī de cìgǔ.",
+      "meaning": {
+        "vi": "Gió bấc mùa đông thổi lạnh thấu xương.",
+        "en": "The winter north wind blows bitingly cold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0658",
+    "hanzi": "伺候",
+    "pinyin": "cìhou",
+    "meaning": {
+      "vi": "hầu hạ; chăm sóc",
+      "en": "to wait upon; to serve; to attend to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她每天细心伺候老人。",
+      "pinyin": "Tā měitiān xìxīn cìhou lǎorén.",
+      "meaning": {
+        "vi": "Cô ấy mỗi ngày đều chăm sóc người già rất chu đáo.",
+        "en": "She carefully attends to the elderly every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0659",
+    "hanzi": "赐教",
+    "pinyin": "cìjiào",
+    "meaning": {
+      "vi": "xin chỉ giáo (khiêm nhường)",
+      "en": "to kindly give advice (polite)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "初来乍到，请您多多赐教。",
+      "pinyin": "Chūlái-zhàdào, qǐng nín duōduō cìjiào.",
+      "meaning": {
+        "vi": "Mới đến còn bỡ ngỡ, mong ngài chỉ giáo nhiều hơn.",
+        "en": "As a newcomer, I kindly ask for your guidance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0660",
+    "hanzi": "次品",
+    "pinyin": "cìpǐn",
+    "meaning": {
+      "vi": "hàng lỗi; hàng kém chất lượng",
+      "en": "substandard product; defective item"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批次品不能上架销售。",
+      "pinyin": "Zhè pī cìpǐn bù néng shàngjià xiāoshòu.",
+      "meaning": {
+        "vi": "Lô hàng lỗi này không thể bày lên kệ bán.",
+        "en": "This batch of defective goods cannot be put on sale."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0661",
+    "hanzi": "此起彼伏",
+    "pinyin": "cǐqǐ-bǐfú",
+    "meaning": {
+      "vi": "lúc nổi lúc lắng; liên tiếp không ngớt",
+      "en": "rising and falling in succession"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "礼堂里的掌声此起彼伏。",
+      "pinyin": "Lǐtáng lǐ de zhǎngshēng cǐqǐ-bǐfú.",
+      "meaning": {
+        "vi": "Tiếng vỗ tay trong hội trường vang lên liên tiếp.",
+        "en": "Applause rose and fell in waves throughout the hall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0662",
+    "hanzi": "次日",
+    "pinyin": "cìrì",
+    "meaning": {
+      "vi": "ngày hôm sau",
+      "en": "the next day; the following day"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们次日清晨就出发了。",
+      "pinyin": "Tāmen cìrì qīngchén jiù chūfā le.",
+      "meaning": {
+        "vi": "Sáng sớm ngày hôm sau họ đã lên đường rồi.",
+        "en": "They set off early the next morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0663",
+    "hanzi": "慈善",
+    "pinyin": "císhàn",
+    "meaning": {
+      "vi": "từ thiện; nhân ái",
+      "en": "charity; charitable; philanthropic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "社区定期举办慈善活动。",
+      "pinyin": "Shèqū dìngqī jǔbàn císhàn huódòng.",
+      "meaning": {
+        "vi": "Khu dân cư định kỳ tổ chức hoạt động từ thiện.",
+        "en": "The community regularly holds charity events."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0664",
+    "hanzi": "磁铁",
+    "pinyin": "cítiě",
+    "meaning": {
+      "vi": "nam châm",
+      "en": "magnet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这块磁铁能吸住铁钉。",
+      "pinyin": "Zhè kuài cítiě néng xīzhù tiědīng.",
+      "meaning": {
+        "vi": "Miếng nam châm này có thể hút chặt đinh sắt.",
+        "en": "This magnet can hold iron nails."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0665",
+    "hanzi": "辞退",
+    "pinyin": "cítuì",
+    "meaning": {
+      "vi": "cho thôi việc; sa thải",
+      "en": "to dismiss; to fire; to lay off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司无故辞退了两名员工。",
+      "pinyin": "Gōngsī wúgù cítuì le liǎng míng yuángōng.",
+      "meaning": {
+        "vi": "Công ty vô cớ cho hai nhân viên thôi việc.",
+        "en": "The company dismissed two employees without cause."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0666",
+    "hanzi": "慈祥",
+    "pinyin": "cíxiáng",
+    "meaning": {
+      "vi": "hiền từ; nhân hậu",
+      "en": "kindly; benign; benevolent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外婆脸上挂着慈祥的笑容。",
+      "pinyin": "Wàipó liǎnshàng guà zhe cíxiáng de xiàoróng.",
+      "meaning": {
+        "vi": "Trên khuôn mặt bà ngoại nở nụ cười hiền từ.",
+        "en": "Grandma wore a kindly smile on her face."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0667",
+    "hanzi": "雌性",
+    "pinyin": "cíxìng",
+    "meaning": {
+      "vi": "giống cái",
+      "en": "female (of animals or plants)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这只动物是雌性的。",
+      "pinyin": "Zhè zhī dòngwù shì cíxìng de.",
+      "meaning": {
+        "vi": "Con vật này là giống cái.",
+        "en": "This animal is female."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0668",
+    "hanzi": "刺绣",
+    "pinyin": "cìxiù",
+    "meaning": {
+      "vi": "thêu; đồ thêu",
+      "en": "embroidery; to embroider"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阿姨擅长传统手工刺绣。",
+      "pinyin": "Āyí shàncháng chuántǒng shǒugōng cìxiù.",
+      "meaning": {
+        "vi": "Cô ấy giỏi thêu tay truyền thống.",
+        "en": "My aunt is skilled at traditional hand embroidery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0669",
+    "hanzi": "次序",
+    "pinyin": "cìxù",
+    "meaning": {
+      "vi": "thứ tự; trình tự",
+      "en": "order; sequence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请大家按次序排队入场。",
+      "pinyin": "Qǐng dàjiā àn cìxù páiduì rùchǎng.",
+      "meaning": {
+        "vi": "Mời mọi người xếp hàng vào trong theo thứ tự.",
+        "en": "Please line up and enter in order."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0670",
+    "hanzi": "刺眼",
+    "pinyin": "cìyǎn",
+    "meaning": {
+      "vi": "chói mắt; gai mắt",
+      "en": "dazzling; glaring; jarring to the eye"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中午的阳光非常刺眼。",
+      "pinyin": "Zhōngwǔ de yángguāng fēicháng cìyǎn.",
+      "meaning": {
+        "vi": "Ánh nắng buổi trưa rất chói mắt.",
+        "en": "The midday sunlight is very glaring."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0671",
+    "hanzi": "次要",
+    "pinyin": "cìyào",
+    "meaning": {
+      "vi": "thứ yếu; không quan trọng bằng",
+      "en": "secondary; minor; less important"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "细节只是次要问题。",
+      "pinyin": "Xìjié zhǐshì cìyào wèntí.",
+      "meaning": {
+        "vi": "Chi tiết chỉ là vấn đề thứ yếu.",
+        "en": "Details are only a secondary issue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0672",
+    "hanzi": "此致",
+    "pinyin": "cǐzhì",
+    "meaning": {
+      "vi": "kính gửi; kính thư (lời kết thư)",
+      "en": "with regards (formal letter closing)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "正式信末常写此致敬礼。",
+      "pinyin": "Zhèngshì xìnmò cháng xiě cǐzhì jìnglǐ.",
+      "meaning": {
+        "vi": "Cuối thư trang trọng thường viết lời kính chào.",
+        "en": "Formal letters often end with respectful regards."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0673",
+    "hanzi": "丛",
+    "pinyin": "cóng",
+    "meaning": {
+      "vi": "bụi; khóm (lượng từ)",
+      "en": "clump; cluster; thicket (measure word)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路边长着一丛野花。",
+      "pinyin": "Lùbiān zhǎng zhe yì cóng yěhuā.",
+      "meaning": {
+        "vi": "Bên đường mọc một khóm hoa dại.",
+        "en": "A cluster of wildflowers grows by the roadside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0674",
+    "hanzi": "葱",
+    "pinyin": "cōng",
+    "meaning": {
+      "vi": "hành lá",
+      "en": "scallion; green onion; spring onion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "汤里撒点葱花更香。",
+      "pinyin": "Tānglǐ sǎ diǎn cōnghuā gèng xiāng.",
+      "meaning": {
+        "vi": "Rắc thêm chút hành lá vào canh sẽ thơm hơn.",
+        "en": "Adding chopped scallions makes the soup more fragrant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0675",
+    "hanzi": "丛林",
+    "pinyin": "cónglín",
+    "meaning": {
+      "vi": "rừng rậm",
+      "en": "jungle; dense forest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "热带丛林里有很多鸟。",
+      "pinyin": "Rèdài cónglín lǐ yǒu hěn duō niǎo.",
+      "meaning": {
+        "vi": "Trong rừng rậm nhiệt đới có rất nhiều loài chim.",
+        "en": "There are many birds in the tropical jungle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0676",
+    "hanzi": "从容",
+    "pinyin": "cóngróng",
+    "meaning": {
+      "vi": "điềm tĩnh; ung dung",
+      "en": "calm; composed; unhurried"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她遇到难题依然很从容。",
+      "pinyin": "Tā yùdào nántí yīrán hěn cóngróng.",
+      "meaning": {
+        "vi": "Gặp vấn đề khó cô ấy vẫn rất điềm tĩnh.",
+        "en": "She remains very calm when facing a difficult problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0677",
+    "hanzi": "从容不迫",
+    "pinyin": "cóngróng-búpò",
+    "meaning": {
+      "vi": "bình tĩnh; không hối hả",
+      "en": "calm and unhurried; composed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他从容不迫地回答提问。",
+      "pinyin": "Tā cóngróng-búpò de huídá tíwèn.",
+      "meaning": {
+        "vi": "Anh ấy bình tĩnh ung dung trả lời câu hỏi.",
+        "en": "He answered the questions calmly and unhurriedly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0678",
+    "hanzi": "从头",
+    "pinyin": "cóngtóu",
+    "meaning": {
+      "vi": "từ đầu",
+      "en": "from the beginning; all over again"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "错了没关系，从头再来。",
+      "pinyin": "Cuò le méi guānxi, cóngtóu zài lái.",
+      "meaning": {
+        "vi": "Sai không sao đâu, làm lại từ đầu.",
+        "en": "It's okay to make a mistake; start over from the beginning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0679",
+    "hanzi": "凑",
+    "pinyin": "còu",
+    "meaning": {
+      "vi": "góp; ghép; tụ lại",
+      "en": "to gather; to pool; to make up; to draw near"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们凑钱给老师买礼物。",
+      "pinyin": "Wǒmen còuqián gěi lǎoshī mǎi lǐwù.",
+      "meaning": {
+        "vi": "Chúng tôi góp tiền mua quà cho thầy giáo.",
+        "en": "We pooled money to buy a gift for the teacher."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0680",
+    "hanzi": "凑合",
+    "pinyin": "còuhe",
+    "meaning": {
+      "vi": "tạm bợ; cho qua",
+      "en": "to make do; to pass muster"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚饭就凑合吃点面条吧。",
+      "pinyin": "Wǎnfàn jiù còuhe chī diǎn miàntiáo ba.",
+      "meaning": {
+        "vi": "Bữa tối ăn tạm chút mì đi nhé.",
+        "en": "Let's just make do with some noodles for dinner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0681",
+    "hanzi": "凑巧",
+    "pinyin": "còuqiǎo",
+    "meaning": {
+      "vi": "tình cờ đúng lúc",
+      "en": "by coincidence; luckily; as it happens"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "真凑巧，我也刚到车站。",
+      "pinyin": "Zhēn còuqiǎo, wǒ yě gāng dào chēzhàn.",
+      "meaning": {
+        "vi": "Thật tình cờ, tôi cũng vừa tới bến xe.",
+        "en": "What a coincidence, I just arrived at the station too."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0682",
+    "hanzi": "窜",
+    "pinyin": "cuàn",
+    "meaning": {
+      "vi": "chạy vụt; lẩn trốn",
+      "en": "to scurry; to flee; to dart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一只小猫飞快地窜过去。",
+      "pinyin": "Yì zhī xiǎomāo fēikuài de cuàn guòqù.",
+      "meaning": {
+        "vi": "Một chú mèo con chạy vụt qua rất nhanh.",
+        "en": "A kitten darted past quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0683",
+    "hanzi": "粗暴",
+    "pinyin": "cūbào",
+    "meaning": {
+      "vi": "thô bạo",
+      "en": "rough; brutal; rude; violent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "对孩子不能态度粗暴。",
+      "pinyin": "Duì háizi bù néng tàidù cūbào.",
+      "meaning": {
+        "vi": "Không được có thái độ thô bạo với trẻ con.",
+        "en": "You must not treat children roughly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0684",
+    "hanzi": "粗糙",
+    "pinyin": "cūcāo",
+    "meaning": {
+      "vi": "thô ráp; sơ sài",
+      "en": "rough; coarse; sloppy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张木桌的表面很粗糙。",
+      "pinyin": "Zhè zhāng mùzhuō de biǎomiàn hěn cūcāo.",
+      "meaning": {
+        "vi": "Bề mặt chiếc bàn gỗ này rất thô ráp.",
+        "en": "The surface of this wooden table is very rough."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0685",
+    "hanzi": "促成",
+    "pinyin": "cùchéng",
+    "meaning": {
+      "vi": "thúc đẩy để thành",
+      "en": "to facilitate; to help bring about"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的努力促成了这次合作。",
+      "pinyin": "Tā de nǔlì cùchéng le zhè cì hézuò.",
+      "meaning": {
+        "vi": "Nỗ lực của anh ấy đã thúc đẩy thành công lần hợp tác này.",
+        "en": "His efforts helped bring about this cooperation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0686",
+    "hanzi": "璀璨",
+    "pinyin": "cuǐcàn",
+    "meaning": {
+      "vi": "rực rỡ; lấp lánh",
+      "en": "resplendent; brilliant; sparkling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山顶的星空十分璀璨。",
+      "pinyin": "Shāndǐng de xīngkōng shífēn cuǐcàn.",
+      "meaning": {
+        "vi": "Bầu trời đầy sao trên đỉnh núi vô cùng rực rỡ.",
+        "en": "The starry sky on the mountaintop is dazzlingly bright."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0687",
+    "hanzi": "摧残",
+    "pinyin": "cuīcán",
+    "meaning": {
+      "vi": "tàn phá; hành hạ",
+      "en": "to ravage; to devastate; to ruin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期熬夜会摧残身体。",
+      "pinyin": "Chángqī áoyè huì cuīcán shēntǐ.",
+      "meaning": {
+        "vi": "Thức khuya kéo dài sẽ tàn phá sức khỏe.",
+        "en": "Staying up late for a long time ruins your health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0688",
+    "hanzi": "催促",
+    "pinyin": "cuīcù",
+    "meaning": {
+      "vi": "thúc giục",
+      "en": "to urge; to press; to rush"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈一直催促我们快走。",
+      "pinyin": "Māma yìzhí cuīcù wǒmen kuài zǒu.",
+      "meaning": {
+        "vi": "Mẹ cứ thúc giục chúng tôi đi nhanh lên.",
+        "en": "Mom kept urging us to hurry up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0689",
+    "hanzi": "摧毁",
+    "pinyin": "cuīhuǐ",
+    "meaning": {
+      "vi": "phá hủy hoàn toàn",
+      "en": "to destroy completely; to demolish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风摧毁了岸边的小屋。",
+      "pinyin": "Táifēng cuīhuǐ le ànbiān de xiǎowū.",
+      "meaning": {
+        "vi": "Cơn bão đã phá hủy ngôi nhà nhỏ bên bờ.",
+        "en": "The typhoon destroyed the small cabin by the shore."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0690",
+    "hanzi": "翠绿",
+    "pinyin": "cuìlǜ",
+    "meaning": {
+      "vi": "xanh biếc",
+      "en": "emerald green; bright green"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨后的树叶一片翠绿。",
+      "pinyin": "Yǔhòu de shùyè yí piàn cuìlǜ.",
+      "meaning": {
+        "vi": "Lá cây sau cơn mưa xanh biếc một màu.",
+        "en": "The leaves after the rain are a lush emerald green."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0691",
+    "hanzi": "催眠",
+    "pinyin": "cuīmián",
+    "meaning": {
+      "vi": "thôi miên",
+      "en": "to hypnotize; hypnosis"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "轻柔的音乐有催眠作用。",
+      "pinyin": "Qīngróu de yīnyuè yǒu cuīmián zuòyòng.",
+      "meaning": {
+        "vi": "Âm nhạc nhẹ nhàng có tác dụng gây ngủ.",
+        "en": "Soft music has a soothing, sleep-inducing effect."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0692",
+    "hanzi": "粗鲁",
+    "pinyin": "cūlǔ",
+    "meaning": {
+      "vi": "thô lỗ",
+      "en": "rude; rough; boorish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的说话方式太粗鲁了。",
+      "pinyin": "Tā de shuōhuà fāngshì tài cūlǔ le.",
+      "meaning": {
+        "vi": "Cách nói chuyện của anh ấy quá thô lỗ.",
+        "en": "His way of speaking is too rude."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0693",
+    "hanzi": "粗略",
+    "pinyin": "cūlüè",
+    "meaning": {
+      "vi": "sơ lược; đại khái",
+      "en": "rough; sketchy; approximate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我先粗略读了一遍报告。",
+      "pinyin": "Wǒ xiān cūlüè dú le yí biàn bàogào.",
+      "meaning": {
+        "vi": "Tôi đọc sơ qua bản báo cáo một lượt trước.",
+        "en": "I skimmed through the report roughly first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0694",
+    "hanzi": "存活",
+    "pinyin": "cúnhuó",
+    "meaning": {
+      "vi": "sống sót",
+      "en": "to survive; to stay alive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这棵小树成功存活下来。",
+      "pinyin": "Zhè kē xiǎoshù chénggōng cúnhuó xiàlai.",
+      "meaning": {
+        "vi": "Cây non này đã sống sót thành công.",
+        "en": "This young tree successfully survived."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0695",
+    "hanzi": "存货",
+    "pinyin": "cúnhuò",
+    "meaning": {
+      "vi": "hàng tồn kho",
+      "en": "inventory; stock on hand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "仓库里的存货快卖完了。",
+      "pinyin": "Cāngkù lǐ de cúnhuò kuài màiwán le.",
+      "meaning": {
+        "vi": "Hàng tồn kho trong nhà kho sắp bán hết rồi.",
+        "en": "The stock in the warehouse is almost sold out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0696",
+    "hanzi": "存心",
+    "pinyin": "cúnxīn",
+    "meaning": {
+      "vi": "cố ý; cố tình (thường tiêu cực)",
+      "en": "deliberately; on purpose (often negative)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我觉得他是存心找麻烦。",
+      "pinyin": "Wǒ juéde tā shì cúnxīn zhǎo máfan.",
+      "meaning": {
+        "vi": "Tôi cảm thấy anh ta cố tình gây rắc rối.",
+        "en": "I think he is deliberately making trouble."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0697",
+    "hanzi": "存折",
+    "pinyin": "cúnzhé",
+    "meaning": {
+      "vi": "sổ tiết kiệm",
+      "en": "bankbook; passbook"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶把存折收在抽屉里。",
+      "pinyin": "Nǎinai bǎ cúnzhé shōu zài chōuti lǐ.",
+      "meaning": {
+        "vi": "Bà nội cất sổ tiết kiệm trong ngăn kéo.",
+        "en": "Grandma keeps her bankbook in the drawer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0698",
+    "hanzi": "搓",
+    "pinyin": "cuō",
+    "meaning": {
+      "vi": "xoa; vò",
+      "en": "to rub; to twist between the hands"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天冷了，她不停地搓手。",
+      "pinyin": "Tiān lěng le, tā bùtíng de cuōshǒu.",
+      "meaning": {
+        "vi": "Trời lạnh rồi, cô ấy cứ xoa tay liên tục.",
+        "en": "It got cold, so she kept rubbing her hands."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0699",
+    "hanzi": "挫败",
+    "pinyin": "cuòbài",
+    "meaning": {
+      "vi": "làm thất bại; thất bại nặng",
+      "en": "to frustrate; to thwart; setback; defeat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "队员们挫败了对手的进攻。",
+      "pinyin": "Duìyuánmen cuòbài le duìshǒu de jìngōng.",
+      "meaning": {
+        "vi": "Các thành viên trong đội đã chặn đứng đợt tấn công của đối thủ.",
+        "en": "The team members thwarted the opponent's attack."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0700",
+    "hanzi": "错别字",
+    "pinyin": "cuòbiézì",
+    "meaning": {
+      "vi": "chữ sai chính tả",
+      "en": "wrongly written or mispronounced character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "交作业前要检查错别字。",
+      "pinyin": "Jiāo zuòyè qián yào jiǎnchá cuòbiézì.",
+      "meaning": {
+        "vi": "Trước khi nộp bài tập cần kiểm tra lỗi chính tả.",
+        "en": "Check for wrongly written characters before handing in homework."
+      }
+    }
+  }
+]

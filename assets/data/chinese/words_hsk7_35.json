@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1701",
+    "hanzi": "花蕾",
+    "pinyin": "huālěi",
+    "meaning": {
+      "vi": "nụ hoa",
+      "en": "flower bud"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "枝头的花蕾很快就要开放了。",
+      "pinyin": "Zhītóu de huālěi hěn kuài jiù yào kāifàng le.",
+      "meaning": {
+        "vi": "Những nụ hoa trên đầu cành sắp sửa nở rộ rồi.",
+        "en": "The flower buds on the branches are about to bloom soon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1702",
+    "hanzi": "华丽",
+    "pinyin": "huálì",
+    "meaning": {
+      "vi": "lộng lẫy; hoa mỹ",
+      "en": "gorgeous; magnificent; ornate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "舞者们穿着非常华丽的服装。",
+      "pinyin": "Wǔzhěmen chuān zhe fēicháng huálì de fúzhuāng.",
+      "meaning": {
+        "vi": "Các vũ công mặc những bộ trang phục vô cùng lộng lẫy.",
+        "en": "The dancers are wearing very gorgeous costumes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1703",
+    "hanzi": "画龙点睛",
+    "pinyin": "huàlóng-diǎnjīng",
+    "meaning": {
+      "vi": "vẽ rồng chấm mắt; điểm nhấn quyết định",
+      "en": "to add the finishing touch; to hit the nail on the head"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "结尾那句话起到了画龙点睛的作用。",
+      "pinyin": "Jiéwěi nà jù huà qǐdào le huàlóng-diǎnjīng de zuòyòng.",
+      "meaning": {
+        "vi": "Câu nói ở cuối bài đã tạo nên điểm nhấn đắt giá.",
+        "en": "That closing sentence served as the finishing touch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1704",
+    "hanzi": "缓",
+    "pinyin": "huǎn",
+    "meaning": {
+      "vi": "chậm lại; làm dịu; nghỉ một lát",
+      "en": "slow; to slow down; to ease; to catch one's breath"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你跑得太快了，先坐下缓一缓。",
+      "pinyin": "Nǐ pǎo de tài kuài le, xiān zuòxia huǎn yi huǎn.",
+      "meaning": {
+        "vi": "Cậu chạy nhanh quá rồi, ngồi xuống nghỉ lấy hơi một lát đi.",
+        "en": "You ran too fast; sit down and catch your breath for a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1705",
+    "hanzi": "环比",
+    "pinyin": "huánbǐ",
+    "meaning": {
+      "vi": "so với kỳ trước (tháng hoặc quý trước)",
+      "en": "month-on-month; compared with the previous period"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个月的销量环比增长了百分之十。",
+      "pinyin": "Zhège yuè de xiāoliàng huánbǐ zēngzhǎng le bǎifēnzhī shí.",
+      "meaning": {
+        "vi": "Doanh số tháng này tăng mười phần trăm so với tháng trước.",
+        "en": "This month's sales rose by ten percent compared with last month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1706",
+    "hanzi": "焕发",
+    "pinyin": "huànfā",
+    "meaning": {
+      "vi": "bừng lên; toát ra; rạng rỡ",
+      "en": "to radiate; to glow with; to shine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座老城重新焕发了生机。",
+      "pinyin": "Zhè zuò lǎochéng chóngxīn huànfā le shēngjī.",
+      "meaning": {
+        "vi": "Thành phố cổ này đã bừng lên sức sống trở lại.",
+        "en": "This old city is radiating vitality once again."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1707",
+    "hanzi": "晃",
+    "pinyin": "huàng",
+    "meaning": {
+      "vi": "lắc; đung đưa",
+      "en": "to sway; to shake; to rock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大风吹得树枝不停地晃。",
+      "pinyin": "Dàfēng chuī de shùzhī bùtíng de huàng.",
+      "meaning": {
+        "vi": "Gió lớn thổi khiến cành cây đung đưa không ngừng.",
+        "en": "The strong wind kept making the tree branches sway."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1708",
+    "hanzi": "晃",
+    "pinyin": "huǎng",
+    "meaning": {
+      "vi": "chói (mắt); vụt qua",
+      "en": "to dazzle; to flash past"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阳光太亮，晃得我睁不开眼。",
+      "pinyin": "Yángguāng tài liàng, huǎng de wǒ zhēngbukāi yǎn.",
+      "meaning": {
+        "vi": "Ánh nắng chói quá, làm tôi không mở mắt nổi.",
+        "en": "The sunlight is so bright that it dazzles my eyes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1709",
+    "hanzi": "荒",
+    "pinyin": "huāng",
+    "meaning": {
+      "vi": "hoang; bỏ hoang; cằn cỗi",
+      "en": "wasteland; deserted; to neglect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片土地已经荒了好几年。",
+      "pinyin": "Zhè piàn tǔdì yǐjīng huāng le hǎo jǐ nián.",
+      "meaning": {
+        "vi": "Mảnh đất này đã bị bỏ hoang mấy năm rồi.",
+        "en": "This piece of land has lain fallow for several years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1710",
+    "hanzi": "慌",
+    "pinyin": "huāng",
+    "meaning": {
+      "vi": "hoảng hốt; luống cuống",
+      "en": "to panic; flustered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到突发情况，千万别慌。",
+      "pinyin": "Yùdào tūfā qíngkuàng, qiānwàn bié huāng.",
+      "meaning": {
+        "vi": "Gặp tình huống bất ngờ, nhất định đừng hoảng hốt.",
+        "en": "When facing a sudden situation, be sure not to panic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1711",
+    "hanzi": "荒诞",
+    "pinyin": "huāngdàn",
+    "meaning": {
+      "vi": "hoang đường; phi lý",
+      "en": "absurd; preposterous; bizarre"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没人会相信这种荒诞的说法。",
+      "pinyin": "Méi rén huì xiāngxìn zhè zhǒng huāngdàn de shuōfǎ.",
+      "meaning": {
+        "vi": "Không ai tin vào cách nói hoang đường như vậy đâu.",
+        "en": "No one would believe such an absurd claim."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1712",
+    "hanzi": "晃荡",
+    "pinyin": "huàngdang",
+    "meaning": {
+      "vi": "lảng vảng; đi loanh quanh; đu đưa",
+      "en": "to wander around idly; to rock back and forth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他整个下午都在街上晃荡。",
+      "pinyin": "Tā zhěnggè xiàwǔ dōu zài jiē shang huàngdang.",
+      "meaning": {
+        "vi": "Cả buổi chiều anh ấy đều đi loanh quanh ngoài phố.",
+        "en": "He spent the whole afternoon wandering around the street."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1713",
+    "hanzi": "皇宫",
+    "pinyin": "huánggōng",
+    "meaning": {
+      "vi": "hoàng cung",
+      "en": "imperial palace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们明天上午去参观古老的皇宫。",
+      "pinyin": "Wǒmen míngtiān shàngwǔ qù cānguān gǔlǎo de huánggōng.",
+      "meaning": {
+        "vi": "Sáng mai chúng tôi sẽ đi tham quan hoàng cung cổ kính.",
+        "en": "We are going to visit the ancient imperial palace tomorrow morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1714",
+    "hanzi": "皇后",
+    "pinyin": "huánghòu",
+    "meaning": {
+      "vi": "hoàng hậu",
+      "en": "empress; queen"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部历史剧讲述了皇后的故事。",
+      "pinyin": "Zhè bù lìshǐjù jiǎngshù le huánghòu de gùshi.",
+      "meaning": {
+        "vi": "Bộ phim lịch sử này kể về câu chuyện của vị hoàng hậu.",
+        "en": "This historical drama tells the story of the empress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1715",
+    "hanzi": "谎话",
+    "pinyin": "huǎnghuà",
+    "meaning": {
+      "vi": "lời nói dối",
+      "en": "lie; falsehood"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "诚实的孩子从来不说谎话。",
+      "pinyin": "Chéngshí de háizi cónglái bù shuō huǎnghuà.",
+      "meaning": {
+        "vi": "Đứa trẻ trung thực không bao giờ nói dối.",
+        "en": "An honest child never tells lies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1716",
+    "hanzi": "黄昏",
+    "pinyin": "huánghūn",
+    "meaning": {
+      "vi": "hoàng hôn",
+      "en": "dusk; twilight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "黄昏时分，海边景色格外迷人。",
+      "pinyin": "Huánghūn shífēn, hǎibiān jǐngsè géwài mírén.",
+      "meaning": {
+        "vi": "Vào lúc hoàng hôn, cảnh biển đẹp mê hồn lạ thường.",
+        "en": "At dusk, the scenery by the sea is especially enchanting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1717",
+    "hanzi": "荒凉",
+    "pinyin": "huāngliáng",
+    "meaning": {
+      "vi": "hoang vu; vắng vẻ",
+      "en": "desolate; bleak"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬季的草原显得有些荒凉。",
+      "pinyin": "Dōngjì de cǎoyuán xiǎnde yǒuxiē huāngliáng.",
+      "meaning": {
+        "vi": "Thảo nguyên mùa đông trông hơi hoang vu.",
+        "en": "The grassland looks somewhat desolate in winter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1718",
+    "hanzi": "慌乱",
+    "pinyin": "huāngluàn",
+    "meaning": {
+      "vi": "hoảng loạn; rối loạn",
+      "en": "panicked; flustered; chaotic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地震发生时，大家并没有慌乱。",
+      "pinyin": "Dìzhèn fāshēng shí, dàjiā bìng méiyǒu huāngluàn.",
+      "meaning": {
+        "vi": "Khi động đất xảy ra, mọi người đều không hề hoảng loạn.",
+        "en": "When the earthquake struck, people did not panic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1719",
+    "hanzi": "慌忙",
+    "pinyin": "huāngmáng",
+    "meaning": {
+      "vi": "vội vàng (vì hoảng hốt)",
+      "en": "hurriedly; in a fluster"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听见敲门声，他慌忙收起了书信。",
+      "pinyin": "Tīngjiàn qiāoménshēng, tā huāngmáng shōuqǐ le shūxìn.",
+      "meaning": {
+        "vi": "Nghe thấy tiếng gõ cửa, anh ấy vội vàng cất bức thư đi.",
+        "en": "Hearing a knock at the door, he hurriedly put away the letter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1720",
+    "hanzi": "荒谬",
+    "pinyin": "huāngmiù",
+    "meaning": {
+      "vi": "vô lý; lố bịch",
+      "en": "ridiculous; absurd; nonsensical"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他提出的理由听起来十分荒谬。",
+      "pinyin": "Tā tíchū de lǐyóu tīng qǐlái shífēn huāngmiù.",
+      "meaning": {
+        "vi": "Lý do anh ấy đưa ra nghe rất vô lý.",
+        "en": "The reason he gave sounds completely ridiculous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1721",
+    "hanzi": "恍然大悟",
+    "pinyin": "huǎngrán-dàwù",
+    "meaning": {
+      "vi": "chợt hiểu ra; bừng tỉnh",
+      "en": "to suddenly see the light; to suddenly realize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听完老师的解释，我才恍然大悟。",
+      "pinyin": "Tīng wán lǎoshī de jiěshì, wǒ cái huǎngrán-dàwù.",
+      "meaning": {
+        "vi": "Nghe xong lời giải thích của cô giáo, tôi mới chợt hiểu ra.",
+        "en": "Only after hearing the teacher's explanation did I suddenly realize it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1722",
+    "hanzi": "皇上",
+    "pinyin": "huángshang",
+    "meaning": {
+      "vi": "hoàng thượng",
+      "en": "Your Majesty; the Emperor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大臣们排队进殿面见皇上。",
+      "pinyin": "Dàchénmen páiduì jìn diàn miànjiàn huángshang.",
+      "meaning": {
+        "vi": "Các đại thần xếp hàng vào điện diện kiến hoàng thượng.",
+        "en": "The ministers lined up to enter the hall and meet the emperor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1723",
+    "hanzi": "皇室",
+    "pinyin": "huángshì",
+    "meaning": {
+      "vi": "hoàng gia; hoàng thất",
+      "en": "royal family; imperial household"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新闻报道了皇室成员来访的消息。",
+      "pinyin": "Xīnwén bàodào le huángshì chéngyuán láifǎng de xiāoxi.",
+      "meaning": {
+        "vi": "Tin tức đưa về chuyến thăm của các thành viên hoàng gia.",
+        "en": "The news reported the visit of members of the royal family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1724",
+    "hanzi": "荒唐",
+    "pinyin": "huāngtáng",
+    "meaning": {
+      "vi": "hoang đường; quá quắt",
+      "en": "absurd; preposterous; outrageous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种做法太荒唐，没人能接受。",
+      "pinyin": "Zhè zhǒng zuòfǎ tài huāngtáng, méi rén néng jiēshòu.",
+      "meaning": {
+        "vi": "Cách làm này quá hoang đường, không ai có thể chấp nhận nổi.",
+        "en": "This way of doing things is so outrageous that no one can accept it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1725",
+    "hanzi": "谎言",
+    "pinyin": "huǎngyán",
+    "meaning": {
+      "vi": "lời nói dối",
+      "en": "lie; falsehood"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的谎言很快就被朋友拆穿了。",
+      "pinyin": "Tā de huǎngyán hěn kuài jiù bèi péngyou chāichuān le.",
+      "meaning": {
+        "vi": "Lời nói dối của anh ấy nhanh chóng bị bạn bè vạch trần.",
+        "en": "His lie was soon exposed by his friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1726",
+    "hanzi": "慌张",
+    "pinyin": "huāngzhāng",
+    "meaning": {
+      "vi": "hoảng hốt; luống cuống",
+      "en": "flustered; agitated; panicked"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她神色慌张地跑出了办公室。",
+      "pinyin": "Tā shénsè huāngzhāng de pǎochū le bàngōngshì.",
+      "meaning": {
+        "vi": "Cô ấy với vẻ mặt hoảng hốt chạy ra khỏi văn phòng.",
+        "en": "She ran out of the office with a flustered look on her face."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1727",
+    "hanzi": "缓和",
+    "pinyin": "huǎnhé",
+    "meaning": {
+      "vi": "dịu đi; làm dịu; hòa dịu",
+      "en": "to ease; to soften; to relax (tension)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一句玩笑缓和了会议室的气氛。",
+      "pinyin": "Yí jù wánxiào huǎnhé le huìyìshì de qìfēn.",
+      "meaning": {
+        "vi": "Một câu nói đùa đã làm dịu bầu không khí trong phòng họp.",
+        "en": "A joke eased the atmosphere in the meeting room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1728",
+    "hanzi": "欢呼",
+    "pinyin": "huānhū",
+    "meaning": {
+      "vi": "hò reo; hoan hô",
+      "en": "to cheer; to hail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "进球那一刻，观众们激动地欢呼。",
+      "pinyin": "Jìnqiú nà yí kè, guānzhòngmen jīdòng de huānhū.",
+      "meaning": {
+        "vi": "Khoảnh khắc ghi bàn, khán giả phấn khích hò reo vang dội.",
+        "en": "The moment the goal was scored, the spectators cheered excitedly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1729",
+    "hanzi": "欢聚",
+    "pinyin": "huānjù",
+    "meaning": {
+      "vi": "tụ họp vui vẻ",
+      "en": "to gather happily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春节期间，亲朋好友欢聚一堂。",
+      "pinyin": "Chūnjié qījiān, qīnpéng-hǎoyǒu huānjù yì táng.",
+      "meaning": {
+        "vi": "Trong dịp Tết, họ hàng và bạn bè thân thiết tụ họp vui vẻ bên nhau.",
+        "en": "During the Spring Festival, relatives and friends gather happily under one roof."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1730",
+    "hanzi": "幻觉",
+    "pinyin": "huànjué",
+    "meaning": {
+      "vi": "ảo giác",
+      "en": "hallucination; illusion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续熬夜让他产生了奇怪的幻觉。",
+      "pinyin": "Liánxù áoyè ràng tā chǎnshēng le qíguài de huànjué.",
+      "meaning": {
+        "vi": "Thức đêm liên tục khiến anh ấy xuất hiện ảo giác kỳ lạ.",
+        "en": "Staying up late repeatedly gave him strange hallucinations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1731",
+    "hanzi": "欢快",
+    "pinyin": "huānkuài",
+    "meaning": {
+      "vi": "vui tươi; rộn ràng",
+      "en": "cheerful; lively; upbeat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们跟着欢快的音乐跳起舞来。",
+      "pinyin": "Háizimen gēn zhe huānkuài de yīnyuè tiàoqǐ wǔ lái.",
+      "meaning": {
+        "vi": "Lũ trẻ nhảy múa theo điệu nhạc vui tươi rộn ràng.",
+        "en": "The children began dancing to the cheerful music."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1732",
+    "hanzi": "唤起",
+    "pinyin": "huànqǐ",
+    "meaning": {
+      "vi": "gợi dậy; khơi gợi",
+      "en": "to evoke; to arouse; to awaken"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首老歌唤起了他童年的回忆。",
+      "pinyin": "Zhè shǒu lǎogē huànqǐ le tā tóngnián de huíyì.",
+      "meaning": {
+        "vi": "Bài hát cũ này khơi gợi lại ký ức tuổi thơ của anh ấy.",
+        "en": "This old song evoked his childhood memories."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1733",
+    "hanzi": "环球",
+    "pinyin": "huánqiú",
+    "meaning": {
+      "vi": "toàn cầu; vòng quanh thế giới",
+      "en": "global; around the world"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "退休后，他们计划去环球旅行。",
+      "pinyin": "Tuìxiū hòu, tāmen jìhuà qù huánqiú lǚxíng.",
+      "meaning": {
+        "vi": "Sau khi nghỉ hưu, họ dự định đi du lịch vòng quanh thế giới.",
+        "en": "After retiring, they plan to travel around the world."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1734",
+    "hanzi": "换取",
+    "pinyin": "huànqǔ",
+    "meaning": {
+      "vi": "đổi lấy",
+      "en": "to exchange for; to trade for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他用真诚的努力换取了大家的信任。",
+      "pinyin": "Tā yòng zhēnchéng de nǔlì huànqǔ le dàjiā de xìnrèn.",
+      "meaning": {
+        "vi": "Anh ấy dùng sự nỗ lực chân thành để đổi lấy lòng tin của mọi người.",
+        "en": "He earned everyone's trust through sincere effort."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1735",
+    "hanzi": "焕然一新",
+    "pinyin": "huànrán-yìxīn",
+    "meaning": {
+      "vi": "đổi mới hẳn; trông như mới",
+      "en": "to take on a completely new look"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "重新粉刷后，教室变得焕然一新。",
+      "pinyin": "Chóngxīn fěnshuā hòu, jiàoshì biànde huànrán-yìxīn.",
+      "meaning": {
+        "vi": "Sau khi sơn lại, phòng học trông như mới tinh.",
+        "en": "After being repainted, the classroom took on a brand-new look."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1736",
+    "hanzi": "环绕",
+    "pinyin": "huánrào",
+    "meaning": {
+      "vi": "bao quanh; vây quanh",
+      "en": "to surround; to encircle; to orbit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个安静的小村庄被群山环绕。",
+      "pinyin": "Zhège ānjìng de xiǎo cūnzhuāng bèi qúnshān huánrào.",
+      "meaning": {
+        "vi": "Ngôi làng nhỏ yên bình này được núi non bao quanh.",
+        "en": "This quiet little village is surrounded by mountains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1737",
+    "hanzi": "欢声笑语",
+    "pinyin": "huānshēng-xiàoyǔ",
+    "meaning": {
+      "vi": "tiếng cười nói rộn ràng",
+      "en": "cheers and laughter; joyful chatter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公园里到处都是欢声笑语。",
+      "pinyin": "Gōngyuán lǐ dàochù dōu shì huānshēng-xiàoyǔ.",
+      "meaning": {
+        "vi": "Trong công viên đâu đâu cũng tràn ngập tiếng cười nói rộn ràng.",
+        "en": "The park is filled with cheers and laughter everywhere."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1738",
+    "hanzi": "唤醒",
+    "pinyin": "huànxǐng",
+    "meaning": {
+      "vi": "đánh thức; thức tỉnh",
+      "en": "to awaken; to wake up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清早的鸟叫声唤醒了沉睡的城市。",
+      "pinyin": "Qīngzǎo de niǎojiàoshēng huànxǐng le chénshuì de chéngshì.",
+      "meaning": {
+        "vi": "Tiếng chim buổi sớm đánh thức thành phố đang say ngủ.",
+        "en": "The morning birdsong awakened the sleeping city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1739",
+    "hanzi": "幻影",
+    "pinyin": "huànyǐng",
+    "meaning": {
+      "vi": "ảo ảnh; bóng ảo",
+      "en": "phantom; illusion; mirage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雾中的远山仿佛一道道幻影。",
+      "pinyin": "Wù zhōng de yuǎnshān fǎngfú yídàodào huànyǐng.",
+      "meaning": {
+        "vi": "Những ngọn núi xa trong sương trông tựa như những ảo ảnh.",
+        "en": "The distant mountains in the mist looked like phantoms."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1740",
+    "hanzi": "华侨",
+    "pinyin": "huáqiáo",
+    "meaning": {
+      "vi": "Hoa kiều; kiều bào người Hoa",
+      "en": "overseas Chinese national"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不少海外华侨每年春节都回国。",
+      "pinyin": "Bùshǎo hǎiwài huáqiáo měinián Chūnjié dōu huíguó.",
+      "meaning": {
+        "vi": "Không ít Hoa kiều ở nước ngoài năm nào cũng về nước đón Tết.",
+        "en": "Many overseas Chinese return home every year for the Spring Festival."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1741",
+    "hanzi": "哗然",
+    "pinyin": "huárán",
+    "meaning": {
+      "vi": "ồn ào; xôn xao; náo động",
+      "en": "in an uproar; creating a clamor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "消息一公布，全场顿时一片哗然。",
+      "pinyin": "Xiāoxi yì gōngbù, quánchǎng dùnshí yí piàn huárán.",
+      "meaning": {
+        "vi": "Tin tức vừa công bố, cả hội trường lập tức xôn xao ầm ĩ.",
+        "en": "As soon as the news was announced, the entire hall erupted in an uproar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1742",
+    "hanzi": "华人",
+    "pinyin": "huárén",
+    "meaning": {
+      "vi": "người Hoa",
+      "en": "ethnic Chinese person"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市有一个热闹的华人社区。",
+      "pinyin": "Zhè zuò chéngshì yǒu yí ge rènao de huárén shèqū.",
+      "meaning": {
+        "vi": "Thành phố này có một cộng đồng người Hoa rất nhộn nhịp.",
+        "en": "This city has a lively Chinese community."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1743",
+    "hanzi": "化身",
+    "pinyin": "huàshēn",
+    "meaning": {
+      "vi": "hóa thân; hiện thân",
+      "en": "incarnation; embodiment; to transform into"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "故事里的小姑娘是善良的化身。",
+      "pinyin": "Gùshi lǐ de xiǎo gūniang shì shànliáng de huàshēn.",
+      "meaning": {
+        "vi": "Cô bé trong truyện là hiện thân của lòng nhân hậu.",
+        "en": "The little girl in the story is the embodiment of kindness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1744",
+    "hanzi": "画蛇添足",
+    "pinyin": "huàshé-tiānzú",
+    "meaning": {
+      "vi": "vẽ rắn thêm chân; làm thừa thãi",
+      "en": "to gild the lily; to ruin something by adding unnecessary extras"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "文章写得很完整，别再画蛇添足了。",
+      "pinyin": "Wénzhāng xiě de hěn wánzhěng, bié zài huàshé-tiānzú le.",
+      "meaning": {
+        "vi": "Bài viết rất hoàn chỉnh rồi, đừng vẽ rắn thêm chân nữa.",
+        "en": "The essay is already complete; don't add unnecessary things to ruin it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1745",
+    "hanzi": "划时代",
+    "pinyin": "huàshídài",
+    "meaning": {
+      "vi": "mang tính thời đại; mang tính đột phá",
+      "en": "epoch-making; groundbreaking"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这是一项具有划时代意义的发明。",
+      "pinyin": "Zhè shì yí xiàng jùyǒu huàshídài yìyì de fāmíng.",
+      "meaning": {
+        "vi": "Đây là một phát minh mang ý nghĩa vạch thời đại.",
+        "en": "This is an invention of epoch-making significance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1746",
+    "hanzi": "划算",
+    "pinyin": "huásuàn",
+    "meaning": {
+      "vi": "đáng tiền; có lời; lợi hơn",
+      "en": "cost-effective; worthwhile; good value"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "趁打折买机票比平时划算得多。",
+      "pinyin": "Chèn dǎzhé mǎi jīpiào bǐ píngshí huásuàn de duō.",
+      "meaning": {
+        "vi": "Tranh thủ giảm giá mua vé máy bay hời hơn ngày thường nhiều.",
+        "en": "Buying plane tickets during a sale is much better value than usual."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1747",
+    "hanzi": "滑梯",
+    "pinyin": "huátī",
+    "meaning": {
+      "vi": "cầu trượt",
+      "en": "slide (playground equipment)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小朋友们排队在公园里玩滑梯。",
+      "pinyin": "Xiǎopéngyǒumen páiduì zài gōngyuán lǐ wán huátī.",
+      "meaning": {
+        "vi": "Các bạn nhỏ xếp hàng chơi cầu trượt trong công viên.",
+        "en": "The children lined up to play on the slide in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1748",
+    "hanzi": "花纹",
+    "pinyin": "huāwén",
+    "meaning": {
+      "vi": "hoa văn; đường vân",
+      "en": "pattern; decorative design"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个瓷碗上的花纹非常精致。",
+      "pinyin": "Zhège cíwǎn shang de huāwén fēicháng jīngzhì.",
+      "meaning": {
+        "vi": "Hoa văn trên chiếc bát sứ này vô cùng tinh xảo.",
+        "en": "The pattern on this porcelain bowl is very exquisite."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1749",
+    "hanzi": "化险为夷",
+    "pinyin": "huàxiǎnwéiyí",
+    "meaning": {
+      "vi": "biến nguy thành an",
+      "en": "to turn danger into safety"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多亏他及时出手，才化险为夷。",
+      "pinyin": "Duōkuī tā jíshí chūshǒu, cái huàxiǎnwéiyí.",
+      "meaning": {
+        "vi": "May nhờ anh ấy ra tay kịp thời mới biến nguy thành an.",
+        "en": "Thanks to his timely intervention, danger was turned into safety."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1750",
+    "hanzi": "化验",
+    "pinyin": "huàyàn",
+    "meaning": {
+      "vi": "xét nghiệm; kiểm nghiệm",
+      "en": "to do a lab test; to assay"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生建议先去化验一下血液。",
+      "pinyin": "Yīshēng jiànyì xiān qù huàyàn yíxià xuèyè.",
+      "meaning": {
+        "vi": "Bác sĩ khuyên nên đi xét nghiệm máu trước.",
+        "en": "The doctor suggested getting a blood test first."
+      }
+    }
+  }
+]

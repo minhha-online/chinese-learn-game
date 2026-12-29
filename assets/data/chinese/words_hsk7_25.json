@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1201",
+    "hanzi": "分红",
+    "pinyin": "fēnhóng",
+    "meaning": {
+      "vi": "chia cổ tức; chia lợi nhuận",
+      "en": "to distribute dividends; to share profits"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年年底公司给员工分红了。",
+      "pinyin": "Jīnnián niándǐ gōngsī gěi yuángōng fēnhóng le.",
+      "meaning": {
+        "vi": "Cuối năm nay công ty đã chia lợi nhuận cho nhân viên.",
+        "en": "At the end of this year the company paid dividends to its employees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1202",
+    "hanzi": "分化",
+    "pinyin": "fēnhuà",
+    "meaning": {
+      "vi": "phân hóa; chia rẽ",
+      "en": "to differentiate; to split up; to polarize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地区间的收入分化越来越明显。",
+      "pinyin": "Dìqū jiān de shōurù fēnhuà yuèláiyuè míngxiǎn.",
+      "meaning": {
+        "vi": "Sự phân hóa thu nhập giữa các vùng ngày càng rõ rệt.",
+        "en": "The income disparity between regions is becoming increasingly obvious."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1203",
+    "hanzi": "分解",
+    "pinyin": "fēnjiě",
+    "meaning": {
+      "vi": "phân tách; phân giải; phân rã",
+      "en": "to break down; to decompose; to resolve"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们先把这个大任务分解一下。",
+      "pinyin": "Wǒmen xiān bǎ zhège dà rènwu fēnjiě yíxià.",
+      "meaning": {
+        "vi": "Chúng ta hãy chia nhỏ nhiệm vụ lớn này trước đã.",
+        "en": "Let's break down this big task first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1204",
+    "hanzi": "奋力",
+    "pinyin": "fènlì",
+    "meaning": {
+      "vi": "hết sức; dốc toàn lực",
+      "en": "with all one's strength; energetically"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "选手们在终点前奋力冲刺。",
+      "pinyin": "Xuǎnshǒumen zài zhōngdiǎn qián fènlì chōngcì.",
+      "meaning": {
+        "vi": "Các vận động viên dốc hết sức nước rút trước vạch đích.",
+        "en": "The athletes sprinted with all their might before the finish line."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1205",
+    "hanzi": "分量",
+    "pinyin": "fènliàng",
+    "meaning": {
+      "vi": "trọng lượng; sức nặng; tầm quan trọng",
+      "en": "weight; importance; clout"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经理的话在团队里很有分量。",
+      "pinyin": "Jīnglǐ de huà zài tuánduì lǐ hěn yǒu fènliàng.",
+      "meaning": {
+        "vi": "Lời nói của giám đốc rất có trọng lượng trong nhóm.",
+        "en": "The manager's words carry a lot of weight in the team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1206",
+    "hanzi": "分裂",
+    "pinyin": "fēnliè",
+    "meaning": {
+      "vi": "chia rẽ; phân liệt; tách rời",
+      "en": "to split; to divide; to break up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个组织去年分裂成了两派。",
+      "pinyin": "Zhège zǔzhī qùnián fēnliè chéng le liǎng pài.",
+      "meaning": {
+        "vi": "Tổ chức này năm ngoái đã tách thành hai phe.",
+        "en": "This organization split into two factions last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1207",
+    "hanzi": "分泌",
+    "pinyin": "fēnmì",
+    "meaning": {
+      "vi": "tiết (chất); bài tiết",
+      "en": "to secrete"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气太热时皮肤会分泌汗液。",
+      "pinyin": "Tiānqì tài rè shí pífū huì fēnmì hànyè.",
+      "meaning": {
+        "vi": "Khi trời quá nóng, da sẽ tiết ra mồ hôi.",
+        "en": "When the weather is too hot, the skin secretes sweat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1208",
+    "hanzi": "分明",
+    "pinyin": "fēnmíng",
+    "meaning": {
+      "vi": "rõ ràng; rành rọt",
+      "en": "clear; distinct; obviously"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事的是非黑白非常分明。",
+      "pinyin": "Zhè jiàn shì de shìfēi hēibái fēicháng fēnmíng.",
+      "meaning": {
+        "vi": "Đúng sai trắng đen trong việc này rất rõ ràng.",
+        "en": "Right and wrong in this matter are very clear-cut."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1209",
+    "hanzi": "粉末",
+    "pinyin": "fěnmò",
+    "meaning": {
+      "vi": "bột; dạng bột",
+      "en": "powder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "把这些干叶子磨成细粉末。",
+      "pinyin": "Bǎ zhèxiē gān yèzi mó chéng xì fěnmò.",
+      "meaning": {
+        "vi": "Hãy nghiền những chiếc lá khô này thành bột mịn.",
+        "en": "Grind these dry leaves into a fine powder."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1210",
+    "hanzi": "坟墓",
+    "pinyin": "fénmù",
+    "meaning": {
+      "vi": "mồ mả; phần mộ",
+      "en": "grave; tomb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "考古队发现了一座古代坟墓。",
+      "pinyin": "Kǎogǔduì fāxiàn le yí zuò gǔdài fénmù.",
+      "meaning": {
+        "vi": "Đội khảo cổ đã phát hiện một ngôi mộ cổ.",
+        "en": "The archaeology team discovered an ancient tomb."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1211",
+    "hanzi": "分歧",
+    "pinyin": "fēnqí",
+    "meaning": {
+      "vi": "bất đồng; khác biệt (ý kiến)",
+      "en": "divergence; disagreement; difference"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两人在方案上产生了分歧。",
+      "pinyin": "Liǎng rén zài fāng'àn shàng chǎnshēng le fēnqí.",
+      "meaning": {
+        "vi": "Hai người đã nảy sinh bất đồng về phương án.",
+        "en": "The two had a disagreement over the plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1212",
+    "hanzi": "焚烧",
+    "pinyin": "fénshāo",
+    "meaning": {
+      "vi": "đốt cháy; thiêu hủy",
+      "en": "to burn; to incinerate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "郊外禁止随意焚烧落叶和垃圾。",
+      "pinyin": "Jiāowài jìnzhǐ suíyì fénshāo luòyè hé lājī.",
+      "meaning": {
+        "vi": "Ở ngoại ô cấm tự ý đốt lá rụng và rác thải.",
+        "en": "Openly burning fallen leaves and trash is prohibited in the suburbs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1213",
+    "hanzi": "粉丝",
+    "pinyin": "fěnsī",
+    "meaning": {
+      "vi": "miến; bún miến; miến dong",
+      "en": "glass noodles; cellophane noodles; vermicelli"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我妈最喜欢做凉拌粉丝吃。",
+      "pinyin": "Wǒ mā zuì xǐhuan zuò liángbàn fěnsī chī.",
+      "meaning": {
+        "vi": "Mẹ tôi thích nhất làm món miến trộn ăn.",
+        "en": "My mom loves making cold glass noodle salad to eat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1214",
+    "hanzi": "粉碎",
+    "pinyin": "fěnsuì",
+    "meaning": {
+      "vi": "nghiền nát; đập tan; phá tan",
+      "en": "to smash; to shatter; to crush"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方及时粉碎了他们的计划。",
+      "pinyin": "Jǐngfāng jíshí fěnsuì le tāmen de jìhuà.",
+      "meaning": {
+        "vi": "Cảnh sát đã kịp thời đập tan kế hoạch của chúng.",
+        "en": "The police foiled their plan in time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1215",
+    "hanzi": "分外",
+    "pinyin": "fènwài",
+    "meaning": {
+      "vi": "đặc biệt; vô cùng; hơn hẳn",
+      "en": "especially; exceptionally; particularly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "见到老朋友，她今天分外高兴。",
+      "pinyin": "Jiàndào lǎo péngyou, tā jīntiān fènwài gāoxìng.",
+      "meaning": {
+        "vi": "Gặp lại bạn cũ, hôm nay cô ấy vui hơn hẳn.",
+        "en": "Meeting her old friend, she was especially happy today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1216",
+    "hanzi": "奋勇",
+    "pinyin": "fènyǒng",
+    "meaning": {
+      "vi": "dũng cảm; hăng hái xông pha",
+      "en": "bravely; courageously; fearlessly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "消防员奋勇冲进火场救人。",
+      "pinyin": "Xiāofángyuán fènyǒng chōngjìn huǒchǎng jiùrén.",
+      "meaning": {
+        "vi": "Lính cứu hỏa dũng cảm xông vào đám cháy cứu người.",
+        "en": "The firefighters bravely rushed into the fire to rescue people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1217",
+    "hanzi": "分支",
+    "pinyin": "fēnzhī",
+    "meaning": {
+      "vi": "nhánh; chi nhánh",
+      "en": "branch; offshoot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家银行在全国各地都有分支。",
+      "pinyin": "Zhè jiā yínháng zài quánguó gèdì dōu yǒu fēnzhī.",
+      "meaning": {
+        "vi": "Ngân hàng này có chi nhánh ở khắp cả nước.",
+        "en": "This bank has branches all over the country."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1218",
+    "hanzi": "佛",
+    "pinyin": "fó",
+    "meaning": {
+      "vi": "Phật; Đức Phật",
+      "en": "Buddha"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山顶寺庙里供着一尊大佛。",
+      "pinyin": "Shāndǐng sìmiào lǐ gòngzhe yì zūn dà fó.",
+      "meaning": {
+        "vi": "Trong ngôi chùa trên đỉnh núi thờ một tượng Phật lớn.",
+        "en": "A large Buddha statue is enshrined in the mountaintop temple."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1219",
+    "hanzi": "否决",
+    "pinyin": "fǒujué",
+    "meaning": {
+      "vi": "phủ quyết; bác bỏ",
+      "en": "to veto; to reject; to vote down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大多数成员投票否决了提案。",
+      "pinyin": "Dàduōshù chéngyuán tóupiào fǒujué le tí'àn.",
+      "meaning": {
+        "vi": "Đa số thành viên đã bỏ phiếu bác bỏ đề xuất.",
+        "en": "Most members voted to reject the proposal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1220",
+    "hanzi": "负",
+    "pinyin": "fù",
+    "meaning": {
+      "vi": "gánh vác; mang; âm (số)",
+      "en": "to bear; to carry; negative (number)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年冬天最低气温降到负五度。",
+      "pinyin": "Jīnnián dōngtiān zuìdī qìwēn jiàng dào fù wǔ dù.",
+      "meaning": {
+        "vi": "Nhiệt độ thấp nhất mùa đông năm nay giảm xuống âm năm độ.",
+        "en": "The lowest temperature this winter dropped to minus five degrees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1221",
+    "hanzi": "附",
+    "pinyin": "fù",
+    "meaning": {
+      "vi": "kèm theo; gửi kèm; đính kèm",
+      "en": "to attach; to enclose; to append"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "邮件后面附上了最新报告。",
+      "pinyin": "Yóujiàn hòumian fùshàng le zuìxīn bàogào.",
+      "meaning": {
+        "vi": "Cuối email có đính kèm báo cáo mới nhất.",
+        "en": "The latest report is attached to the end of the email."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1222",
+    "hanzi": "赴",
+    "pinyin": "fù",
+    "meaning": {
+      "vi": "đến; tới (theo lời mời hoặc nhiệm vụ)",
+      "en": "to go to; to attend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他下周将赴北京参加学术会议。",
+      "pinyin": "Tā xià zhōu jiāng fù Běijīng cānjiā xuéshù huìyì.",
+      "meaning": {
+        "vi": "Tuần tới anh ấy sẽ đến Bắc Kinh tham dự hội nghị học thuật.",
+        "en": "He will go to Beijing next week to attend an academic conference."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1223",
+    "hanzi": "腹",
+    "pinyin": "fù",
+    "meaning": {
+      "vi": "bụng",
+      "en": "abdomen; belly; stomach"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他昨天吃冷饮过多，略感腹痛。",
+      "pinyin": "Tā zuótiān chī lěngyǐn guòduō, lüè gǎn fùtòng.",
+      "meaning": {
+        "vi": "Hôm qua anh ấy uống quá nhiều đồ lạnh nên hơi đau bụng.",
+        "en": "He drank too many cold beverages yesterday and feels a slight stomachache."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1224",
+    "hanzi": "敷",
+    "pinyin": "fū",
+    "meaning": {
+      "vi": "đắp (thuốc, mặt nạ); bôi",
+      "en": "to apply (medicine, mask, poultice)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她每晚睡前都会敷一张面膜。",
+      "pinyin": "Tā měi wǎn shuìqián dōu huì fū yì zhāng miànmó.",
+      "meaning": {
+        "vi": "Mỗi tối trước khi ngủ cô ấy đều đắp một miếng mặt nạ.",
+        "en": "She puts on a facial mask every night before bed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1225",
+    "hanzi": "腐败",
+    "pinyin": "fǔbài",
+    "meaning": {
+      "vi": "tham nhũng; mục nát; hư hỏng",
+      "en": "corruption; corrupt; decayed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府严厉打击各种腐败行为。",
+      "pinyin": "Zhèngfǔ yánlì dǎjī gèzhǒng fǔbài xíngwéi.",
+      "meaning": {
+        "vi": "Chính phủ nghiêm khắc trấn áp mọi hành vi tham nhũng.",
+        "en": "The government strictly cracks down on all kinds of corrupt behavior."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1226",
+    "hanzi": "副本",
+    "pinyin": "fùběn",
+    "meaning": {
+      "vi": "bản sao",
+      "en": "copy; duplicate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把合同副本发给财务部门。",
+      "pinyin": "Qǐng bǎ hétong fùběn fāgěi cáiwù bùmén.",
+      "meaning": {
+        "vi": "Xin hãy gửi bản sao hợp đồng cho bộ phận tài chính.",
+        "en": "Please send a copy of the contract to the finance department."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1227",
+    "hanzi": "复查",
+    "pinyin": "fùchá",
+    "meaning": {
+      "vi": "kiểm tra lại; tái khám",
+      "en": "to re-examine; to recheck; follow-up check"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生让爷爷下个月再来复查。",
+      "pinyin": "Yīshēng ràng yéye xià ge yuè zài lái fùchá.",
+      "meaning": {
+        "vi": "Bác sĩ dặn ông nội tháng sau quay lại tái khám.",
+        "en": "The doctor asked Grandpa to come back next month for a follow-up check."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1228",
+    "hanzi": "扶持",
+    "pinyin": "fúchí",
+    "meaning": {
+      "vi": "nâng đỡ; hỗ trợ",
+      "en": "to support; to assist; to foster"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地政府积极扶持年轻人创业。",
+      "pinyin": "Dāngdì zhèngfǔ jījí fúchí niánqīngrén chuàngyè.",
+      "meaning": {
+        "vi": "Chính quyền địa phương tích cực hỗ trợ người trẻ khởi nghiệp.",
+        "en": "The local government actively supports young people in starting businesses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1229",
+    "hanzi": "附带",
+    "pinyin": "fùdài",
+    "meaning": {
+      "vi": "kèm theo; đi kèm",
+      "en": "to attach; incidental; accompanying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项服务不附带任何额外费用。",
+      "pinyin": "Zhè xiàng fúwù bú fùdài rènhé éwài fèiyòng.",
+      "meaning": {
+        "vi": "Dịch vụ này không kèm theo bất kỳ chi phí phát sinh nào.",
+        "en": "This service does not come with any extra fees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1230",
+    "hanzi": "浮动",
+    "pinyin": "fúdòng",
+    "meaning": {
+      "vi": "dao động; thả nổi",
+      "en": "to float; to fluctuate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "蔬菜价格每天都会小幅浮动。",
+      "pinyin": "Shūcài jiàgé měitiān dōu huì xiǎofú fúdòng.",
+      "meaning": {
+        "vi": "Giá rau củ mỗi ngày đều dao động nhẹ.",
+        "en": "Vegetable prices fluctuate slightly every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1231",
+    "hanzi": "复发",
+    "pinyin": "fùfā",
+    "meaning": {
+      "vi": "tái phát",
+      "en": "to relapse; to recur"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "按时吃药可以防止旧病复发。",
+      "pinyin": "Ànshí chīyào kěyǐ fángzhǐ jiùbìng fùfā.",
+      "meaning": {
+        "vi": "Uống thuốc đúng giờ có thể ngăn bệnh cũ tái phát.",
+        "en": "Taking medicine on time can prevent an old illness from recurring."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1232",
+    "hanzi": "富含",
+    "pinyin": "fùhán",
+    "meaning": {
+      "vi": "giàu (chứa nhiều chất)",
+      "en": "to be rich in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "橙子和柠檬都富含维生素。",
+      "pinyin": "Chéngzi hé níngméng dōu fùhán wéishēngsù.",
+      "meaning": {
+        "vi": "Cam và chanh đều giàu vitamin.",
+        "en": "Both oranges and lemons are rich in vitamins."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1233",
+    "hanzi": "富豪",
+    "pinyin": "fùháo",
+    "meaning": {
+      "vi": "đại gia; người cực giàu",
+      "en": "tycoon; billionaire; wealthy person"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位富豪向学校捐了不少钱。",
+      "pinyin": "Zhè wèi fùháo xiàng xuéxiào juān le bùshǎo qián.",
+      "meaning": {
+        "vi": "Vị đại gia này đã quyên góp không ít tiền cho nhà trường.",
+        "en": "This tycoon donated quite a lot of money to the school."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1234",
+    "hanzi": "复合",
+    "pinyin": "fùhé",
+    "meaning": {
+      "vi": "phức hợp; kết hợp; tái hợp",
+      "en": "composite; compound; to combine; to reconcile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种新型复合材料既轻又结实。",
+      "pinyin": "Zhè zhǒng xīnxíng fùhé cáiliào jì qīng yòu jiēshi.",
+      "meaning": {
+        "vi": "Loại vật liệu tổng hợp mới này vừa nhẹ vừa bền.",
+        "en": "This new type of composite material is both light and sturdy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1235",
+    "hanzi": "附和",
+    "pinyin": "fùhè",
+    "meaning": {
+      "vi": "phụ họa; hùa theo; a dua",
+      "en": "to echo; to chime in; to go along with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家说笑时他只在旁边附和。",
+      "pinyin": "Dàjiā shuōxiào shí tā zhǐ zài pángbiān fùhè.",
+      "meaning": {
+        "vi": "Khi mọi người nói cười, anh ấy chỉ ở bên cạnh phụ họa.",
+        "en": "When everyone was chatting and laughing, he only chimed in from the side."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1236",
+    "hanzi": "孵化",
+    "pinyin": "fūhuà",
+    "meaning": {
+      "vi": "ấp nở; ươm tạo",
+      "en": "to hatch; to incubate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "母鸡需要三周才能孵化出小鸡。",
+      "pinyin": "Mǔjī xūyào sān zhōu cái néng fūhuà chū xiǎojī.",
+      "meaning": {
+        "vi": "Gà mái cần ba tuần mới có thể ấp nở gà con.",
+        "en": "A hen needs three weeks to hatch chicks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1237",
+    "hanzi": "俘获",
+    "pinyin": "fúhuò",
+    "meaning": {
+      "vi": "bắt giữ; chinh phục (lòng người)",
+      "en": "to capture; to win over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部温暖的电影俘获了观众的心。",
+      "pinyin": "Zhè bù wēnnuǎn de diànyǐng fúhuò le guānzhòng de xīn.",
+      "meaning": {
+        "vi": "Bộ phim ấm áp này đã chinh phục trái tim khán giả.",
+        "en": "This heartwarming movie captured the audience's hearts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1238",
+    "hanzi": "复活",
+    "pinyin": "fùhuó",
+    "meaning": {
+      "vi": "hồi sinh; sống lại",
+      "en": "to revive; to resurrect; to come back to life"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "游戏里的角色几秒后就能复活。",
+      "pinyin": "Yóuxì lǐ de juésè jǐ miǎo hòu jiù néng fùhuó.",
+      "meaning": {
+        "vi": "Nhân vật trong trò chơi có thể hồi sinh sau vài giây.",
+        "en": "The character in the game can respawn after a few seconds."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1239",
+    "hanzi": "附加",
+    "pinyin": "fùjiā",
+    "meaning": {
+      "vi": "thêm vào; kèm thêm; phụ thêm",
+      "en": "additional; to attach; to append"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份报价不含任何附加费用。",
+      "pinyin": "Zhè fèn bàojià bù hán rènhé fùjiā fèiyòng.",
+      "meaning": {
+        "vi": "Bản báo giá này không bao gồm bất kỳ phụ phí nào.",
+        "en": "This quote does not include any additional fees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1240",
+    "hanzi": "腐烂",
+    "pinyin": "fǔlàn",
+    "meaning": {
+      "vi": "thối rữa; mục nát",
+      "en": "to rot; to decay; rotten"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "潮湿的天气容易让水果腐烂。",
+      "pinyin": "Cháoshī de tiānqì róngyì ràng shuǐguǒ fǔlàn.",
+      "meaning": {
+        "vi": "Thời tiết ẩm ướt dễ làm trái cây bị thối rữa.",
+        "en": "Humid weather easily makes fruit rot."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1241",
+    "hanzi": "浮力",
+    "pinyin": "fúlì",
+    "meaning": {
+      "vi": "lực nổi; sức đẩy nổi",
+      "en": "buoyancy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "木头因为浮力大才能漂在水上。",
+      "pinyin": "Mùtou yīnwèi fúlì dà cái néng piāo zài shuǐ shàng.",
+      "meaning": {
+        "vi": "Gỗ nhờ lực nổi lớn nên mới nổi được trên mặt nước.",
+        "en": "Wood can float on water because of its strong buoyancy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1242",
+    "hanzi": "俘虏",
+    "pinyin": "fúlǔ",
+    "meaning": {
+      "vi": "bắt làm tù binh; tù binh",
+      "en": "to capture; prisoner of war; captive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "将军下令善待所有被捕的俘虏。",
+      "pinyin": "Jiāngjūn xiàlìng shàndài suǒyǒu bèibǔ de fúlǔ.",
+      "meaning": {
+        "vi": "Vị tướng ra lệnh đối xử nhân đạo với tất cả tù binh bị bắt.",
+        "en": "The general ordered that all captured prisoners be treated well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1243",
+    "hanzi": "抚摸",
+    "pinyin": "fǔmō",
+    "meaning": {
+      "vi": "vuốt ve; xoa dịu",
+      "en": "to stroke; to caress; to pat gently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她轻轻抚摸着小猫柔软的背。",
+      "pinyin": "Tā qīngqīng fǔmōzhe xiǎomāo róuruǎn de bèi.",
+      "meaning": {
+        "vi": "Cô ấy nhẹ nhàng vuốt ve tấm lưng mềm mại của chú mèo con.",
+        "en": "She gently stroked the kitten's soft back."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1244",
+    "hanzi": "福气",
+    "pinyin": "fúqi",
+    "meaning": {
+      "vi": "phúc phần; may mắn",
+      "en": "good fortune; blessing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有这么多关心你的朋友真有福气。",
+      "pinyin": "Yǒu zhème duō guānxīn nǐ de péngyou zhēn yǒu fúqi.",
+      "meaning": {
+        "vi": "Có nhiều bạn bè quan tâm đến bạn thế này thật có phúc.",
+        "en": "You are really blessed to have so many caring friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1245",
+    "hanzi": "服气",
+    "pinyin": "fúqì",
+    "meaning": {
+      "vi": "chịu phục; tâm phục",
+      "en": "to be convinced; to admire willingly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他赢下了比赛，大家都挺服气。",
+      "pinyin": "Tā yíngxià le bǐsài, dàjiā dōu tǐng fúqì.",
+      "meaning": {
+        "vi": "Anh ấy đã thắng trận đấu, mọi người đều rất tâm phục.",
+        "en": "He won the match, and everyone was genuinely convinced."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1246",
+    "hanzi": "肤浅",
+    "pinyin": "fūqiǎn",
+    "meaning": {
+      "vi": "nông cạn; hời hợt",
+      "en": "superficial; shallow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的评论太肤浅，没看到本质。",
+      "pinyin": "Tā de pínglùn tài fūqiǎn, méi kàndào běnzhì.",
+      "meaning": {
+        "vi": "Bình luận của anh ấy quá nông cạn, chưa thấy được bản chất.",
+        "en": "His comment is too superficial and misses the essence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1247",
+    "hanzi": "富强",
+    "pinyin": "fùqiáng",
+    "meaning": {
+      "vi": "giàu mạnh",
+      "en": "prosperous and strong"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人人都希望自己的国家繁荣富强。",
+      "pinyin": "Rénrén dōu xīwàng zìjǐ de guójiā fánróng fùqiáng.",
+      "meaning": {
+        "vi": "Ai ai cũng mong đất nước mình phồn vinh giàu mạnh.",
+        "en": "Everyone hopes their country will be prosperous and strong."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1248",
+    "hanzi": "辐射",
+    "pinyin": "fúshè",
+    "meaning": {
+      "vi": "bức xạ; lan tỏa",
+      "en": "radiation; to radiate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晒太阳时要注意防紫外线辐射。",
+      "pinyin": "Shài tàiyáng shí yào zhùyì fáng zǐwàixiàn fúshè.",
+      "meaning": {
+        "vi": "Khi phơi nắng cần chú ý chống bức xạ tia cực tím.",
+        "en": "When sunbathing, be careful to protect against ultraviolet radiation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1249",
+    "hanzi": "服饰",
+    "pinyin": "fúshì",
+    "meaning": {
+      "vi": "trang phục; y phục",
+      "en": "clothing; attire; dress"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆展出了不少古代服饰。",
+      "pinyin": "Bówùguǎn zhǎnchū le bùshǎo gǔdài fúshì.",
+      "meaning": {
+        "vi": "Bảo tàng đã trưng bày không ít trang phục cổ đại.",
+        "en": "The museum exhibited quite a few ancient costumes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1250",
+    "hanzi": "腐蚀",
+    "pinyin": "fǔshí",
+    "meaning": {
+      "vi": "ăn mòn; bào mòn; làm hư hỏng",
+      "en": "to corrode; to erode; to corrupt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海风里的盐分容易腐蚀铁门。",
+      "pinyin": "Hǎifēng lǐ de yánfèn róngyì fǔshí tiěmén.",
+      "meaning": {
+        "vi": "Muối trong gió biển dễ ăn mòn cửa sắt.",
+        "en": "The salt in the sea breeze easily corrodes iron gates."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk1_0101",
+    "hanzi": "看见",
+    "pinyin": "kànjiàn",
+    "meaning": {
+      "vi": "nhìn thấy",
+      "en": "to see"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在学校看见老师了。",
+      "pinyin": "Wǒ zài xuéxiào kànjiàn lǎoshī le.",
+      "meaning": {
+        "vi": "Tôi nhìn thấy thầy giáo ở trường.",
+        "en": "I saw the teacher at school."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0102",
+    "hanzi": "课",
+    "pinyin": "kè",
+    "meaning": {
+      "vi": "tiết học; bài học",
+      "en": "class; lesson"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "今天我们有三节课。",
+      "pinyin": "Jīntiān wǒmen yǒu sān jié kè.",
+      "meaning": {
+        "vi": "Hôm nay chúng tôi có ba tiết học.",
+        "en": "We have three classes today."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0103",
+    "hanzi": "可以",
+    "pinyin": "kěyǐ",
+    "meaning": {
+      "vi": "có thể; được phép",
+      "en": "can; may"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你可以坐在这里。",
+      "pinyin": "Nǐ kěyǐ zuò zài zhèlǐ.",
+      "meaning": {
+        "vi": "Bạn có thể ngồi ở đây.",
+        "en": "You can sit here."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0104",
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "meaning": {
+      "vi": "miệng; nhân khẩu (lượng từ cho người trong gia đình)",
+      "en": "mouth; measure word for family members"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我家有五口人。",
+      "pinyin": "Wǒ jiā yǒu wǔ kǒu rén.",
+      "meaning": {
+        "vi": "Nhà tôi có năm người.",
+        "en": "There are five people in my family."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0105",
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "meaning": {
+      "vi": "đồng (tệ); miếng",
+      "en": "yuan (spoken); piece"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这件衣服一百块。",
+      "pinyin": "Zhè jiàn yīfu yìbǎi kuài.",
+      "meaning": {
+        "vi": "Bộ quần áo này một trăm tệ.",
+        "en": "This piece of clothing is 100 yuan."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0106",
+    "hanzi": "来",
+    "pinyin": "lái",
+    "meaning": {
+      "vi": "đến; tới",
+      "en": "to come"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "明天你来我家吧。",
+      "pinyin": "Míngtiān nǐ lái wǒ jiā ba.",
+      "meaning": {
+        "vi": "Ngày mai bạn đến nhà tôi nhé.",
+        "en": "Come to my house tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0107",
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "meaning": {
+      "vi": "giáo viên; thầy cô",
+      "en": "teacher"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我的汉语老师很好。",
+      "pinyin": "Wǒ de Hànyǔ lǎoshī hěn hǎo.",
+      "meaning": {
+        "vi": "Giáo viên tiếng Trung của tôi rất tốt.",
+        "en": "My Chinese teacher is very good."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0108",
+    "hanzi": "了",
+    "pinyin": "le",
+    "meaning": {
+      "vi": "rồi (trợ từ hoàn thành/thay đổi)",
+      "en": "aspect/change-of-state particle"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我吃饭了。",
+      "pinyin": "Wǒ chīfàn le.",
+      "meaning": {
+        "vi": "Tôi ăn cơm rồi.",
+        "en": "I have eaten."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0109",
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "meaning": {
+      "vi": "lạnh",
+      "en": "cold"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "今天外面很冷。",
+      "pinyin": "Jīntiān wàimiàn hěn lěng.",
+      "meaning": {
+        "vi": "Hôm nay bên ngoài rất lạnh.",
+        "en": "It is very cold outside today."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0110",
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "meaning": {
+      "vi": "trong; bên trong",
+      "en": "inside; in"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "书在书包里。",
+      "pinyin": "Shū zài shūbāo lǐ.",
+      "meaning": {
+        "vi": "Sách ở trong cặp.",
+        "en": "The book is in the schoolbag."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0111",
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "meaning": {
+      "vi": "hai (dùng trước lượng từ); lạng (50 gam)",
+      "en": "two (before measure words); tael (50 grams)"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我有两个朋友。",
+      "pinyin": "Wǒ yǒu liǎng gè péngyou.",
+      "meaning": {
+        "vi": "Tôi có hai người bạn.",
+        "en": "I have two friends."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0112",
+    "hanzi": "零",
+    "pinyin": "líng",
+    "meaning": {
+      "vi": "số không (0)",
+      "en": "zero"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "现在是零点。",
+      "pinyin": "Xiànzài shì líng diǎn.",
+      "meaning": {
+        "vi": "Bây giờ là không giờ.",
+        "en": "It is midnight now."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0113",
+    "hanzi": "六",
+    "pinyin": "liù",
+    "meaning": {
+      "vi": "sáu (số 6)",
+      "en": "six"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我六点起床。",
+      "pinyin": "Wǒ liù diǎn qǐchuáng.",
+      "meaning": {
+        "vi": "Tôi thức dậy lúc sáu giờ.",
+        "en": "I get up at six o'clock."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0114",
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "meaning": {
+      "vi": "không; phải không (trợ từ nghi vấn)",
+      "en": "yes-no question particle"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你是学生吗？",
+      "pinyin": "Nǐ shì xuéshēng ma?",
+      "meaning": {
+        "vi": "Bạn là học sinh phải không?",
+        "en": "Are you a student?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0115",
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "meaning": {
+      "vi": "bán",
+      "en": "to sell"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这家店卖水果。",
+      "pinyin": "Zhè jiā diàn mài shuǐguǒ.",
+      "meaning": {
+        "vi": "Cửa hàng này bán trái cây.",
+        "en": "This shop sells fruit."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0116",
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "meaning": {
+      "vi": "mua",
+      "en": "to buy"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我想买一件衣服。",
+      "pinyin": "Wǒ xiǎng mǎi yí jiàn yīfu.",
+      "meaning": {
+        "vi": "Tôi muốn mua một chiếc áo.",
+        "en": "I want to buy a piece of clothing."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0117",
+    "hanzi": "妈妈",
+    "pinyin": "māma",
+    "meaning": {
+      "vi": "mẹ",
+      "en": "mom; mother"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我妈妈在家做饭。",
+      "pinyin": "Wǒ māma zài jiā zuòfàn.",
+      "meaning": {
+        "vi": "Mẹ tôi nấu ăn ở nhà.",
+        "en": "My mom cooks at home."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0118",
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "meaning": {
+      "vi": "bận; bận rộn",
+      "en": "busy"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "最近我很忙。",
+      "pinyin": "Zuìjìn wǒ hěn máng.",
+      "meaning": {
+        "vi": "Gần đây tôi rất bận.",
+        "en": "I have been very busy recently."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0119",
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "meaning": {
+      "vi": "con mèo",
+      "en": "cat"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这只猫很可爱。",
+      "pinyin": "Zhè zhī māo hěn kě'ài.",
+      "meaning": {
+        "vi": "Con mèo này rất đáng yêu.",
+        "en": "This cat is very cute."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0120",
+    "hanzi": "没关系",
+    "pinyin": "méi guānxi",
+    "meaning": {
+      "vi": "không sao; không có gì",
+      "en": "it doesn't matter; that's okay"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "没关系，我们再等一会儿。",
+      "pinyin": "Méi guānxi, wǒmen zài děng yíhuìr.",
+      "meaning": {
+        "vi": "Không sao, chúng ta đợi thêm một lát.",
+        "en": "It's okay, let's wait a little longer."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0121",
+    "hanzi": "妹妹",
+    "pinyin": "mèimei",
+    "meaning": {
+      "vi": "em gái",
+      "en": "younger sister"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我妹妹在上小学。",
+      "pinyin": "Wǒ mèimei zài shàng xiǎoxué.",
+      "meaning": {
+        "vi": "Em gái tôi đang học tiểu học.",
+        "en": "My younger sister is in primary school."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0122",
+    "hanzi": "没事",
+    "pinyin": "méishì",
+    "meaning": {
+      "vi": "không có việc gì; không sao",
+      "en": "it's fine; nothing wrong"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "没事，我可以帮你。",
+      "pinyin": "Méishì, wǒ kěyǐ bāng nǐ.",
+      "meaning": {
+        "vi": "Không sao, tôi có thể giúp bạn.",
+        "en": "No problem, I can help you."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0123",
+    "hanzi": "没有",
+    "pinyin": "méiyǒu",
+    "meaning": {
+      "vi": "không có; chưa",
+      "en": "don't have; not"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我没有时间。",
+      "pinyin": "Wǒ méiyǒu shíjiān.",
+      "meaning": {
+        "vi": "Tôi không có thời gian.",
+        "en": "I don't have time."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0124",
+    "hanzi": "们",
+    "pinyin": "men",
+    "meaning": {
+      "vi": "các; chúng (hậu tố số nhiều cho người)",
+      "en": "plural suffix for people"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我们是同学。",
+      "pinyin": "Wǒmen shì tóngxué.",
+      "meaning": {
+        "vi": "Chúng tôi là bạn học.",
+        "en": "We are classmates."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0125",
+    "hanzi": "面包",
+    "pinyin": "miànbāo",
+    "meaning": {
+      "vi": "bánh mì",
+      "en": "bread"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "早餐我吃面包。",
+      "pinyin": "Zǎocān wǒ chī miànbāo.",
+      "meaning": {
+        "vi": "Bữa sáng tôi ăn bánh mì.",
+        "en": "I eat bread for breakfast."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0126",
+    "hanzi": "面条儿",
+    "pinyin": "miàntiáor",
+    "meaning": {
+      "vi": "mì sợi",
+      "en": "noodles"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我喜欢吃面条儿。",
+      "pinyin": "Wǒ xǐhuan chī miàntiáor.",
+      "meaning": {
+        "vi": "Tôi thích ăn mì.",
+        "en": "I like eating noodles."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0127",
+    "hanzi": "米饭",
+    "pinyin": "mǐfàn",
+    "meaning": {
+      "vi": "cơm trắng",
+      "en": "cooked rice"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "中午我们吃米饭。",
+      "pinyin": "Zhōngwǔ wǒmen chī mǐfàn.",
+      "meaning": {
+        "vi": "Buổi trưa chúng tôi ăn cơm.",
+        "en": "We eat rice for lunch."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0128",
+    "hanzi": "明年",
+    "pinyin": "míngnián",
+    "meaning": {
+      "vi": "năm sau; năm tới",
+      "en": "next year"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "明年我要去中国。",
+      "pinyin": "Míngnián wǒ yào qù Zhōngguó.",
+      "meaning": {
+        "vi": "Năm sau tôi sẽ đi Trung Quốc.",
+        "en": "Next year I will go to China."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0129",
+    "hanzi": "明天",
+    "pinyin": "míngtiān",
+    "meaning": {
+      "vi": "ngày mai",
+      "en": "tomorrow"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "明天我们考试。",
+      "pinyin": "Míngtiān wǒmen kǎoshì.",
+      "meaning": {
+        "vi": "Ngày mai chúng tôi thi.",
+        "en": "Tomorrow we have an exam."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0130",
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "meaning": {
+      "vi": "tên",
+      "en": "name"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你的名字叫什么？",
+      "pinyin": "Nǐ de míngzi jiào shénme?",
+      "meaning": {
+        "vi": "Tên bạn là gì?",
+        "en": "What is your name?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0131",
+    "hanzi": "那",
+    "pinyin": "nà",
+    "meaning": {
+      "vi": "kia; đó",
+      "en": "that"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "那是我的老师。",
+      "pinyin": "Nà shì wǒ de lǎoshī.",
+      "meaning": {
+        "vi": "Kia là thầy giáo của tôi.",
+        "en": "That is my teacher."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0132",
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "meaning": {
+      "vi": "nào",
+      "en": "which"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你去哪儿？",
+      "pinyin": "Nǐ qù nǎr?",
+      "meaning": {
+        "vi": "Bạn đi đâu vậy?",
+        "en": "Where are you going?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0133",
+    "hanzi": "那边",
+    "pinyin": "nàbiān",
+    "meaning": {
+      "vi": "bên kia",
+      "en": "over there; that side"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "那边是超市。",
+      "pinyin": "Nàbiān shì chāoshì.",
+      "meaning": {
+        "vi": "Bên kia là siêu thị.",
+        "en": "Over there is the supermarket."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0134",
+    "hanzi": "那个",
+    "pinyin": "nàge",
+    "meaning": {
+      "vi": "cái kia",
+      "en": "that one"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我要那个。",
+      "pinyin": "Wǒ yào nàge.",
+      "meaning": {
+        "vi": "Tôi muốn cái kia.",
+        "en": "I want that one."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0135",
+    "hanzi": "哪个",
+    "pinyin": "nǎge",
+    "meaning": {
+      "vi": "cái nào",
+      "en": "which one"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你要哪个？",
+      "pinyin": "Nǐ yào nǎge?",
+      "meaning": {
+        "vi": "Bạn muốn cái nào?",
+        "en": "Which one do you want?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0136",
+    "hanzi": "那里",
+    "pinyin": "nàlǐ",
+    "meaning": {
+      "vi": "ở kia; ở đó",
+      "en": "there"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我朋友住在那里。",
+      "pinyin": "Wǒ péngyou zhù zài nàlǐ.",
+      "meaning": {
+        "vi": "Bạn tôi sống ở đó.",
+        "en": "My friend lives there."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0137",
+    "hanzi": "哪里",
+    "pinyin": "nǎlǐ",
+    "meaning": {
+      "vi": "ở đâu",
+      "en": "where"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "洗手间在哪里？",
+      "pinyin": "Xǐshǒujiān zài nǎlǐ?",
+      "meaning": {
+        "vi": "Nhà vệ sinh ở đâu?",
+        "en": "Where is the restroom?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0138",
+    "hanzi": "男",
+    "pinyin": "nán",
+    "meaning": {
+      "vi": "nam; đàn ông",
+      "en": "male"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "他是男老师。",
+      "pinyin": "Tā shì nán lǎoshī.",
+      "meaning": {
+        "vi": "Anh ấy là giáo viên nam.",
+        "en": "He is a male teacher."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0139",
+    "hanzi": "男朋友",
+    "pinyin": "nánpéngyou",
+    "meaning": {
+      "vi": "bạn trai",
+      "en": "boyfriend"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "她有一个男朋友。",
+      "pinyin": "Tā yǒu yí gè nánpéngyou.",
+      "meaning": {
+        "vi": "Cô ấy có một bạn trai.",
+        "en": "She has a boyfriend."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0140",
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "meaning": {
+      "vi": "chỗ kia; ở đó",
+      "en": "there"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在那儿等你。",
+      "pinyin": "Wǒ zài nàr děng nǐ.",
+      "meaning": {
+        "vi": "Tôi đợi bạn ở đó.",
+        "en": "I will wait for you there."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0141",
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "meaning": {
+      "vi": "ở đâu; chỗ nào",
+      "en": "where"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你去哪儿？",
+      "pinyin": "Nǐ qù nǎr?",
+      "meaning": {
+        "vi": "Bạn đi đâu?",
+        "en": "Where are you going?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0142",
+    "hanzi": "那些",
+    "pinyin": "nàxiē",
+    "meaning": {
+      "vi": "những cái kia",
+      "en": "those"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "那些书是新的。",
+      "pinyin": "Nàxiē shū shì xīn de.",
+      "meaning": {
+        "vi": "Những quyển sách kia là sách mới.",
+        "en": "Those books are new."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0143",
+    "hanzi": "哪些",
+    "pinyin": "nǎxiē",
+    "meaning": {
+      "vi": "những cái nào",
+      "en": "which ones"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你喜欢哪些？",
+      "pinyin": "Nǐ xǐhuan nǎxiē?",
+      "meaning": {
+        "vi": "Bạn thích những cái nào?",
+        "en": "Which ones do you like?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0144",
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "meaning": {
+      "vi": "nhỉ; thì sao (trợ từ cuối câu)",
+      "en": "question/continuation particle"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你呢？",
+      "pinyin": "Nǐ ne?",
+      "meaning": {
+        "vi": "Còn bạn thì sao?",
+        "en": "And you?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0145",
+    "hanzi": "能",
+    "pinyin": "néng",
+    "meaning": {
+      "vi": "có thể",
+      "en": "can; be able to"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我今天不能去。",
+      "pinyin": "Wǒ jīntiān bù néng qù.",
+      "meaning": {
+        "vi": "Hôm nay tôi không thể đi.",
+        "en": "I cannot go today."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0146",
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "meaning": {
+      "vi": "bạn; cậu; anh/chị",
+      "en": "you"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你是中国人吗？",
+      "pinyin": "Nǐ shì Zhōngguórén ma?",
+      "meaning": {
+        "vi": "Bạn là người Trung Quốc à?",
+        "en": "Are you Chinese?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0147",
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo",
+    "meaning": {
+      "vi": "xin chào",
+      "en": "hello"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你好，很高兴认识你。",
+      "pinyin": "Nǐ hǎo, hěn gāoxìng rènshi nǐ.",
+      "meaning": {
+        "vi": "Xin chào, rất vui được quen bạn.",
+        "en": "Hello, nice to meet you."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0148",
+    "hanzi": "年",
+    "pinyin": "nián",
+    "meaning": {
+      "vi": "năm",
+      "en": "year"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我学汉语两年了。",
+      "pinyin": "Wǒ xué Hànyǔ liǎng nián le.",
+      "meaning": {
+        "vi": "Tôi học tiếng Trung hai năm rồi.",
+        "en": "I have studied Chinese for two years."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0149",
+    "hanzi": "你们",
+    "pinyin": "nǐmen",
+    "meaning": {
+      "vi": "các bạn",
+      "en": "you (plural)"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你们都是学生吗？",
+      "pinyin": "Nǐmen dōu shì xuéshēng ma?",
+      "meaning": {
+        "vi": "Các bạn đều là học sinh à?",
+        "en": "Are you all students?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0150",
+    "hanzi": "您",
+    "pinyin": "nín",
+    "meaning": {
+      "vi": "ngài; ông/bà (cách gọi lịch sự)",
+      "en": "you (polite)"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "您好，老师。",
+      "pinyin": "Nín hǎo, lǎoshī.",
+      "meaning": {
+        "vi": "Chào thầy/cô ạ.",
+        "en": "Hello, teacher."
+      }
+    }
+  }
+]

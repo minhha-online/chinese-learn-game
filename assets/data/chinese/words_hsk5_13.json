@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_0601",
+    "hanzi": "尽快",
+    "pinyin": "jǐnkuài",
+    "meaning": {
+      "vi": "càng sớm càng tốt",
+      "en": "as soon as possible"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请尽快完成这项工作。",
+      "pinyin": "Qǐng jǐnkuài wánchéng zhè xiàng gōngzuò.",
+      "meaning": {
+        "vi": "Xin hãy hoàn thành công việc này càng sớm càng tốt.",
+        "en": "Please finish this task as soon as possible."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0602",
+    "hanzi": "尽力",
+    "pinyin": "jìnlì",
+    "meaning": {
+      "vi": "cố gắng hết sức",
+      "en": "do one's best; try one's utmost"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我会尽力帮助你的。",
+      "pinyin": "Wǒ huì jìnlì bāngzhù nǐ de.",
+      "meaning": {
+        "vi": "Tôi sẽ cố gắng hết sức giúp bạn.",
+        "en": "I will do my best to help you."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0603",
+    "hanzi": "尽量",
+    "pinyin": "jǐnliàng",
+    "meaning": {
+      "vi": "cố gắng hết mức",
+      "en": "as much as possible; to the greatest extent"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请尽量减少不必要的错误。",
+      "pinyin": "Qǐng jǐnliàng jiǎnshǎo bú bìyào de cuòwù.",
+      "meaning": {
+        "vi": "Hãy cố gắng hết mức giảm bớt những lỗi không cần thiết.",
+        "en": "Please try to minimize unnecessary mistakes as much as possible."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0604",
+    "hanzi": "紧密",
+    "pinyin": "jǐnmì",
+    "meaning": {
+      "vi": "chặt chẽ; khăng khít",
+      "en": "close; tight; inseparable"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "两家公司的合作很紧密。",
+      "pinyin": "Liǎng jiā gōngsī de hézuò hěn jǐnmì.",
+      "meaning": {
+        "vi": "Sự hợp tác giữa hai công ty rất chặt chẽ.",
+        "en": "The cooperation between the two companies is very close."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0605",
+    "hanzi": "近年来",
+    "pinyin": "jìnnián lái",
+    "meaning": {
+      "vi": "những năm gần đây",
+      "en": "in recent years"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "近年来，这座城市变化很大。",
+      "pinyin": "Jìnnián lái, zhè zuò chéngshì biànhuà hěn dà.",
+      "meaning": {
+        "vi": "Những năm gần đây, thành phố này thay đổi rất lớn.",
+        "en": "In recent years, this city has changed a lot."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0606",
+    "hanzi": "近期",
+    "pinyin": "jìnqī",
+    "meaning": {
+      "vi": "thời gian gần đây; sắp tới",
+      "en": "recent period; near term"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我近期打算去上海出差。",
+      "pinyin": "Wǒ jìnqī dǎsuàn qù Shànghǎi chūchāi.",
+      "meaning": {
+        "vi": "Thời gian tới tôi dự định đi Thượng Hải công tác.",
+        "en": "I plan to go on a business trip to Shanghai soon."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0607",
+    "hanzi": "近日",
+    "pinyin": "jìnrì",
+    "meaning": {
+      "vi": "mấy ngày gần đây",
+      "en": "in recent days; recently"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "近日天气突然变冷了。",
+      "pinyin": "Jìnrì tiānqì tūrán biàn lěng le.",
+      "meaning": {
+        "vi": "Mấy ngày gần đây thời tiết đột nhiên trở lạnh.",
+        "en": "The weather has suddenly turned cold in recent days."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0608",
+    "hanzi": "今日",
+    "pinyin": "jīnrì",
+    "meaning": {
+      "vi": "hôm nay; ngày nay",
+      "en": "today; the present day"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今日的会议推迟到下午了。",
+      "pinyin": "Jīnrì de huìyì tuīchí dào xiàwǔ le.",
+      "meaning": {
+        "vi": "Cuộc họp hôm nay đã bị hoãn đến buổi chiều.",
+        "en": "Today's meeting has been postponed to the afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0609",
+    "hanzi": "谨慎",
+    "pinyin": "jǐnshèn",
+    "meaning": {
+      "vi": "thận trọng; cẩn trọng",
+      "en": "cautious; prudent"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "做决定前应该谨慎考虑。",
+      "pinyin": "Zuò juédìng qián yīnggāi jǐnshèn kǎolǜ.",
+      "meaning": {
+        "vi": "Trước khi đưa ra quyết định nên cân nhắc thận trọng.",
+        "en": "One should think carefully before making a decision."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0610",
+    "hanzi": "进一步",
+    "pinyin": "jìnyíbù",
+    "meaning": {
+      "vi": "xa hơn nữa; thêm một bước",
+      "en": "further; one step further"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个问题需要进一步研究。",
+      "pinyin": "Zhège wèntí xūyào jìnyíbù yánjiū.",
+      "meaning": {
+        "vi": "Vấn đề này cần được nghiên cứu thêm một bước.",
+        "en": "This issue needs further study."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0611",
+    "hanzi": "极其",
+    "pinyin": "jíqí",
+    "meaning": {
+      "vi": "vô cùng; cực kỳ",
+      "en": "extremely; exceedingly"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这件事对我们极其重要。",
+      "pinyin": "Zhè jiàn shì duì wǒmen jíqí zhòngyào.",
+      "meaning": {
+        "vi": "Việc này vô cùng quan trọng đối với chúng tôi.",
+        "en": "This matter is extremely important to us."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0612",
+    "hanzi": "机器",
+    "pinyin": "jīqì",
+    "meaning": {
+      "vi": "máy móc",
+      "en": "machine"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这台机器操作起来很简单。",
+      "pinyin": "Zhè tái jīqì cāozuò qǐlái hěn jiǎndān.",
+      "meaning": {
+        "vi": "Chiếc máy này vận hành rất đơn giản.",
+        "en": "This machine is very simple to operate."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0613",
+    "hanzi": "机器人",
+    "pinyin": "jīqìrén",
+    "meaning": {
+      "vi": "người máy; robot",
+      "en": "robot"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家餐厅有送餐机器人。",
+      "pinyin": "Zhè jiā cāntīng yǒu sòngcān jīqìrén.",
+      "meaning": {
+        "vi": "Nhà hàng này có robot giao đồ ăn.",
+        "en": "This restaurant has food-delivery robots."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0614",
+    "hanzi": "肌肉",
+    "pinyin": "jīròu",
+    "meaning": {
+      "vi": "cơ bắp",
+      "en": "muscle"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他每天锻炼，肌肉非常发达。",
+      "pinyin": "Tā měitiān duànliàn, jīròu fēicháng fādá.",
+      "meaning": {
+        "vi": "Anh ấy tập luyện mỗi ngày nên cơ bắp rất săn chắc.",
+        "en": "He works out every day and has well-developed muscles."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0615",
+    "hanzi": "计算",
+    "pinyin": "jìsuàn",
+    "meaning": {
+      "vi": "tính toán",
+      "en": "calculate; compute"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请你帮我计算一下总费用。",
+      "pinyin": "Qǐng nǐ bāng wǒ jìsuàn yíxià zǒng fèiyòng.",
+      "meaning": {
+        "vi": "Xin hãy giúp tôi tính tổng chi phí.",
+        "en": "Please help me calculate the total cost."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0616",
+    "hanzi": "计算机",
+    "pinyin": "jìsuànjī",
+    "meaning": {
+      "vi": "máy tính",
+      "en": "computer"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他在大学学习计算机技术。",
+      "pinyin": "Tā zài dàxué xuéxí jìsuànjī jìshù.",
+      "meaning": {
+        "vi": "Anh ấy học công nghệ máy tính ở trường đại học.",
+        "en": "He studies computer technology at university."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0617",
+    "hanzi": "集体",
+    "pinyin": "jítǐ",
+    "meaning": {
+      "vi": "tập thể",
+      "en": "collective; group"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "周末我们班有集体活动。",
+      "pinyin": "Zhōumò wǒmen bān yǒu jítǐ huódòng.",
+      "meaning": {
+        "vi": "Cuối tuần lớp chúng tôi có hoạt động tập thể.",
+        "en": "Our class has a group activity this weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0618",
+    "hanzi": "救",
+    "pinyin": "jiù",
+    "meaning": {
+      "vi": "cứu; giải cứu",
+      "en": "save; rescue"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "消防员及时救出了那个孩子。",
+      "pinyin": "Xiāofángyuán jíshí jiùchū le nàge háizi.",
+      "meaning": {
+        "vi": "Lính cứu hỏa đã kịp thời giải cứu đứa bé đó.",
+        "en": "The firefighter rescued the child in time."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0619",
+    "hanzi": "酒吧",
+    "pinyin": "jiǔbā",
+    "meaning": {
+      "vi": "quán bar",
+      "en": "bar; pub"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "晚上我们去那家酒吧坐坐吧。",
+      "pinyin": "Wǎnshang wǒmen qù nà jiā jiǔbā zuòzuo ba.",
+      "meaning": {
+        "vi": "Tối nay chúng ta đến quán bar đó ngồi chơi nhé.",
+        "en": "Let's go hang out at that bar tonight."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0620",
+    "hanzi": "救护车",
+    "pinyin": "jiùhùchē",
+    "meaning": {
+      "vi": "xe cứu thương",
+      "en": "ambulance"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "救护车很快就赶到现场了。",
+      "pinyin": "Jiùhùchē hěn kuài jiù gǎndào xiànchǎng le.",
+      "meaning": {
+        "vi": "Xe cứu thương nhanh chóng có mặt tại hiện trường.",
+        "en": "The ambulance quickly arrived at the scene."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0621",
+    "hanzi": "就业",
+    "pinyin": "jiùyè",
+    "meaning": {
+      "vi": "có việc làm; việc làm",
+      "en": "get a job; employment"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今年大学生的就业机会不少。",
+      "pinyin": "Jīnnián dàxuéshēng de jiùyè jīhuì bù shǎo.",
+      "meaning": {
+        "vi": "Năm nay cơ hội việc làm của sinh viên đại học không ít.",
+        "en": "There are quite a few job opportunities for college graduates this year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0622",
+    "hanzi": "久远",
+    "pinyin": "jiǔyuǎn",
+    "meaning": {
+      "vi": "lâu đời; xa xưa",
+      "en": "distant; ages ago; long-standing"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这座古镇的历史十分久远。",
+      "pinyin": "Zhè zuò gǔzhèn de lìshǐ shífēn jiǔyuǎn.",
+      "meaning": {
+        "vi": "Lịch sử của thị trấn cổ này vô cùng lâu đời.",
+        "en": "This ancient town has a very long history."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0623",
+    "hanzi": "急需",
+    "pinyin": "jíxū",
+    "meaning": {
+      "vi": "cần gấp",
+      "en": "urgently need; be in urgent need of"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "公司现在急需有经验的工程师。",
+      "pinyin": "Gōngsī xiànzài jíxū yǒu jīngyàn de gōngchéngshī.",
+      "meaning": {
+        "vi": "Công ty hiện đang cần gấp kỹ sư có kinh nghiệm.",
+        "en": "The company urgently needs experienced engineers right now."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0624",
+    "hanzi": "记忆",
+    "pinyin": "jìyì",
+    "meaning": {
+      "vi": "ghi nhớ; ký ức",
+      "en": "remember; memory"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "童年的美好记忆一直留在我心里。",
+      "pinyin": "Tóngnián de měihǎo jìyì yìzhí liú zài wǒ xīnlǐ.",
+      "meaning": {
+        "vi": "Những ký ức đẹp của tuổi thơ luôn đọng lại trong lòng tôi.",
+        "en": "The fond memories of childhood have always stayed in my heart."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0625",
+    "hanzi": "记载",
+    "pinyin": "jìzǎi",
+    "meaning": {
+      "vi": "ghi chép; ghi lại",
+      "en": "record; put down in writing"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这本书详细记载了当地的风俗。",
+      "pinyin": "Zhè běn shū xiángxì jìzǎi le dāngdì de fēngsú.",
+      "meaning": {
+        "vi": "Cuốn sách này ghi chép chi tiết phong tục địa phương.",
+        "en": "This book records the local customs in detail."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0626",
+    "hanzi": "急诊",
+    "pinyin": "jízhěn",
+    "meaning": {
+      "vi": "cấp cứu; phòng cấp cứu",
+      "en": "emergency treatment; emergency room"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他突然发高烧，被送去急诊了。",
+      "pinyin": "Tā tūrán fā gāoshāo, bèi sòngqù jízhěn le.",
+      "meaning": {
+        "vi": "Anh ấy đột nhiên sốt cao và được đưa đi cấp cứu.",
+        "en": "He suddenly developed a high fever and was rushed to the emergency room."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0627",
+    "hanzi": "集中",
+    "pinyin": "jízhōng",
+    "meaning": {
+      "vi": "tập trung",
+      "en": "concentrate; focus; gather together"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "上课时大家要集中精力听讲。",
+      "pinyin": "Shàngkè shí dàjiā yào jízhōng jīnglì tīngjiǎng.",
+      "meaning": {
+        "vi": "Khi học bài mọi người phải tập trung tinh thần nghe giảng.",
+        "en": "Everyone should concentrate on the lecture during class."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0628",
+    "hanzi": "据",
+    "pinyin": "jù",
+    "meaning": {
+      "vi": "dựa theo; theo",
+      "en": "according to; based on"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "据报道，明天的气温会明显下降。",
+      "pinyin": "Jù bàodào, míngtiān de qìwēn huì míngxiǎn xiàjiàng.",
+      "meaning": {
+        "vi": "Theo đưa tin, nhiệt độ ngày mai sẽ giảm rõ rệt.",
+        "en": "According to reports, the temperature will drop noticeably tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0629",
+    "hanzi": "距",
+    "pinyin": "jù",
+    "meaning": {
+      "vi": "cách (khoảng cách)",
+      "en": "be away from; distance"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我家距市中心只有两公里。",
+      "pinyin": "Wǒ jiā jù shì zhōngxīn zhǐyǒu liǎng gōnglǐ.",
+      "meaning": {
+        "vi": "Nhà tôi cách trung tâm thành phố chỉ hai ki-lô-mét.",
+        "en": "My home is only two kilometers from the city center."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0630",
+    "hanzi": "捐",
+    "pinyin": "juān",
+    "meaning": {
+      "vi": "quyên góp; hiến tặng",
+      "en": "donate; contribute"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家一起为灾区捐了很多衣服。",
+      "pinyin": "Dàjiā yìqǐ wèi zāiqū juān le hěn duō yīfu.",
+      "meaning": {
+        "vi": "Mọi người cùng nhau quyên góp rất nhiều quần áo cho vùng thiên tai.",
+        "en": "Everyone donated a lot of clothes together for the disaster area."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0631",
+    "hanzi": "具备",
+    "pinyin": "jùbèi",
+    "meaning": {
+      "vi": "có đủ; hội đủ",
+      "en": "possess; have; be equipped with"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "她已经具备独立工作的能力了。",
+      "pinyin": "Tā yǐjīng jùbèi dúlì gōngzuò de nénglì le.",
+      "meaning": {
+        "vi": "Cô ấy đã có đủ năng lực làm việc độc lập.",
+        "en": "She already has the ability to work independently."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0632",
+    "hanzi": "剧场",
+    "pinyin": "jùchǎng",
+    "meaning": {
+      "vi": "nhà hát; rạp hát",
+      "en": "theater"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这座新剧场能坐一千名观众。",
+      "pinyin": "Zhè zuò xīn jùchǎng néng zuò yìqiān míng guānzhòng.",
+      "meaning": {
+        "vi": "Nhà hát mới này có thể chứa một nghìn khán giả.",
+        "en": "This new theater can seat one thousand spectators."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0633",
+    "hanzi": "巨大",
+    "pinyin": "jùdà",
+    "meaning": {
+      "vi": "to lớn; khổng lồ",
+      "en": "huge; enormous; tremendous"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这次比赛让他感受到了巨大压力。",
+      "pinyin": "Zhè cì bǐsài ràng tā gǎnshòudào le jùdà yālì.",
+      "meaning": {
+        "vi": "Cuộc thi lần này khiến anh ấy cảm nhận được áp lực to lớn.",
+        "en": "This competition made him feel enormous pressure."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0634",
+    "hanzi": "绝对",
+    "pinyin": "juéduì",
+    "meaning": {
+      "vi": "tuyệt đối",
+      "en": "absolute; absolutely"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这件事你绝对不能告诉别人。",
+      "pinyin": "Zhè jiàn shì nǐ juéduì bù néng gàosu biérén.",
+      "meaning": {
+        "vi": "Việc này bạn tuyệt đối không được nói cho người khác.",
+        "en": "You must absolutely not tell anyone else about this."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0635",
+    "hanzi": "决赛",
+    "pinyin": "juésài",
+    "meaning": {
+      "vi": "chung kết; trận chung kết",
+      "en": "final (of a competition)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们队成功进入了决赛。",
+      "pinyin": "Wǒmen duì chénggōng jìnrù le juésài.",
+      "meaning": {
+        "vi": "Đội chúng tôi đã vào được trận chung kết.",
+        "en": "Our team successfully advanced to the finals."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0636",
+    "hanzi": "角色",
+    "pinyin": "juésè",
+    "meaning": {
+      "vi": "vai diễn; vai trò",
+      "en": "role; character"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他在电影里演了一个重要角色。",
+      "pinyin": "Tā zài diànyǐng lǐ yǎn le yí gè zhòngyào juésè.",
+      "meaning": {
+        "vi": "Anh ấy đóng một vai quan trọng trong bộ phim.",
+        "en": "He played an important role in the movie."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0637",
+    "hanzi": "决心",
+    "pinyin": "juéxīn",
+    "meaning": {
+      "vi": "quyết tâm",
+      "en": "determination; resolve; be determined"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他下定决心明年考上研究生。",
+      "pinyin": "Tā xiàdìng juéxīn míngnián kǎoshàng yánjiūshēng.",
+      "meaning": {
+        "vi": "Anh ấy quyết tâm năm sau thi đỗ cao học.",
+        "en": "He is determined to pass the graduate school entrance exam next year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0638",
+    "hanzi": "居民",
+    "pinyin": "jūmín",
+    "meaning": {
+      "vi": "cư dân; người dân",
+      "en": "resident; inhabitant"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "小区里的居民都非常热情。",
+      "pinyin": "Xiǎoqū lǐ de jūmín dōu fēicháng rèqíng.",
+      "meaning": {
+        "vi": "Cư dân trong khu nhà đều rất nhiệt tình.",
+        "en": "The residents in the neighborhood are all very warm and friendly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0639",
+    "hanzi": "居然",
+    "pinyin": "jūrán",
+    "meaning": {
+      "vi": "không ngờ; thế mà lại",
+      "en": "unexpectedly; to one's surprise"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "没想到他居然同意了这个提议。",
+      "pinyin": "Méi xiǎngdào tā jūrán tóngyì le zhège tíyì.",
+      "meaning": {
+        "vi": "Không ngờ anh ấy lại đồng ý đề xuất này.",
+        "en": "Unexpectedly, he actually agreed to this proposal."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0640",
+    "hanzi": "据说",
+    "pinyin": "jùshuō",
+    "meaning": {
+      "vi": "nghe nói",
+      "en": "it is said; reportedly"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "据说这家老店的饺子非常好吃。",
+      "pinyin": "Jùshuō zhè jiā lǎodiàn de jiǎozi fēicháng hǎochī.",
+      "meaning": {
+        "vi": "Nghe nói sủi cảo ở quán lâu đời này rất ngon.",
+        "en": "It is said that the dumplings at this old shop are delicious."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0641",
+    "hanzi": "具体",
+    "pinyin": "jùtǐ",
+    "meaning": {
+      "vi": "cụ thể",
+      "en": "concrete; specific; detailed"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "具体情况我们见面再详细谈。",
+      "pinyin": "Jùtǐ qíngkuàng wǒmen jiànmiàn zài xiángxì tán.",
+      "meaning": {
+        "vi": "Tình hình cụ thể chúng ta gặp mặt rồi bàn kỹ hơn.",
+        "en": "We will discuss the specific details when we meet."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0642",
+    "hanzi": "具有",
+    "pinyin": "jùyǒu",
+    "meaning": {
+      "vi": "có; sở hữu",
+      "en": "possess; have"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这次交流活动具有重要的意义。",
+      "pinyin": "Zhè cì jiāoliú huódòng jùyǒu zhòngyào de yìyì.",
+      "meaning": {
+        "vi": "Hoạt động giao lưu lần này có ý nghĩa quan trọng.",
+        "en": "This exchange activity carries important significance."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0643",
+    "hanzi": "居住",
+    "pinyin": "jūzhù",
+    "meaning": {
+      "vi": "sinh sống; cư trú",
+      "en": "live; reside"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他在北京居住了五年。",
+      "pinyin": "Tā zài Běijīng jūzhù le wǔ nián.",
+      "meaning": {
+        "vi": "Anh ấy đã sinh sống ở Bắc Kinh năm năm.",
+        "en": "He has lived in Beijing for five years."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0644",
+    "hanzi": "橘子",
+    "pinyin": "júzi",
+    "meaning": {
+      "vi": "quả quýt",
+      "en": "tangerine; mandarin orange"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这袋橘子又甜又新鲜。",
+      "pinyin": "Zhè dài júzi yòu tián yòu xīnxiān.",
+      "meaning": {
+        "vi": "Túi quýt này vừa ngọt vừa tươi.",
+        "en": "This bag of tangerines is both sweet and fresh."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0645",
+    "hanzi": "开发",
+    "pinyin": "kāifā",
+    "meaning": {
+      "vi": "khai thác; phát triển",
+      "en": "develop; exploit"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个团队正在开发一款新软件。",
+      "pinyin": "Zhège tuánduì zhèngzài kāifā yì kuǎn xīn ruǎnjiàn.",
+      "meaning": {
+        "vi": "Đội ngũ này đang phát triển một phần mềm mới.",
+        "en": "This team is developing a new piece of software."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0646",
+    "hanzi": "开放",
+    "pinyin": "kāifàng",
+    "meaning": {
+      "vi": "mở cửa; cởi mở",
+      "en": "open to the public; open up; open-minded"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "博物馆每天上午九点开放。",
+      "pinyin": "Bówùguǎn měitiān shàngwǔ jiǔ diǎn kāifàng.",
+      "meaning": {
+        "vi": "Bảo tàng mở cửa lúc chín giờ sáng mỗi ngày.",
+        "en": "The museum opens at nine every morning."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0647",
+    "hanzi": "开幕",
+    "pinyin": "kāimù",
+    "meaning": {
+      "vi": "khai mạc",
+      "en": "open; inaugurate (an event)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "艺术节将在本周六正式开幕。",
+      "pinyin": "Yìshùjié jiāng zài běn zhōuliù zhèngshì kāimù.",
+      "meaning": {
+        "vi": "Lễ hội nghệ thuật sẽ chính thức khai mạc vào thứ Bảy tuần này.",
+        "en": "The arts festival will officially open this Saturday."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0648",
+    "hanzi": "开幕式",
+    "pinyin": "kāimùshì",
+    "meaning": {
+      "vi": "lễ khai mạc",
+      "en": "opening ceremony"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家都期待着明天的开幕式。",
+      "pinyin": "Dàjiā dōu qīdàizhe míngtiān de kāimùshì.",
+      "meaning": {
+        "vi": "Mọi người đều mong chờ lễ khai mạc ngày mai.",
+        "en": "Everyone is looking forward to tomorrow's opening ceremony."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0649",
+    "hanzi": "开水",
+    "pinyin": "kāishuǐ",
+    "meaning": {
+      "vi": "nước sôi",
+      "en": "boiled water"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "外面很冷，快喝杯热开水吧。",
+      "pinyin": "Wàimiàn hěn lěng, kuài hē bēi rè kāishuǐ ba.",
+      "meaning": {
+        "vi": "Bên ngoài trời lạnh lắm, uống nhanh cốc nước nóng đi.",
+        "en": "It's cold outside; go ahead and drink a cup of hot boiled water."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0650",
+    "hanzi": "开通",
+    "pinyin": "kāitōng",
+    "meaning": {
+      "vi": "khai thông; mở (tuyến đường, dịch vụ)",
+      "en": "open up; launch; activate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "新地铁线路今天正式开通了。",
+      "pinyin": "Xīn dìtiě xiànlù jīntiān zhèngshì kāitōng le.",
+      "meaning": {
+        "vi": "Tuyến tàu điện ngầm mới hôm nay chính thức đi vào hoạt động.",
+        "en": "The new subway line officially opened today."
+      }
+    }
+  }
+]

@@ -22,7 +22,7 @@ class CheckData(unittest.TestCase):
         self.assertEqual(self.errors(), "")
 
     def test_good_pinyin(self):
-        for hanzi, pinyin in [("玩儿", "wánr"), ("西安", "Xī'ān"), ("觉得", "juéde"), ("旅行", "lǚxíng"), ("二", "èr")]:
+        for hanzi, pinyin in [("玩儿", "wánr"), ("西安", "Xī'ān"), ("觉得", "juéde"), ("旅行", "lǚxíng"), ("二", "èr"), ("嗯", "Ǹg"), ("嗯", "ǹ"), ("呣", "ḿ")]:
             def change(w):
                 w[0].update(hanzi=hanzi, pinyin=pinyin)
                 w[0]["example"].update(hanzi=hanzi, pinyin=pinyin)

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0801",
+    "hanzi": "大肆",
+    "pinyin": "dàsì",
+    "meaning": {
+      "vi": "ồ ạt; trắng trợn",
+      "en": "wantonly; unbridled; aggressively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们大肆宣传这个新产品。",
+      "pinyin": "Tāmen dàsì xuānchuán zhège xīn chǎnpǐn.",
+      "meaning": {
+        "vi": "Họ quảng bá ồ ạt sản phẩm mới này.",
+        "en": "They aggressively promoted this new product."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0802",
+    "hanzi": "大体",
+    "pinyin": "dàtǐ",
+    "meaning": {
+      "vi": "nhìn chung; đại khái",
+      "en": "on the whole; roughly; generally"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们俩的想法大体相同。",
+      "pinyin": "Wǒmen liǎ de xiǎngfǎ dàtǐ xiāngtóng.",
+      "meaning": {
+        "vi": "Ý nghĩ của hai chúng tôi nhìn chung giống nhau.",
+        "en": "Our ideas are largely the same."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0803",
+    "hanzi": "大同小异",
+    "pinyin": "dàtóng-xiǎoyì",
+    "meaning": {
+      "vi": "gần như giống nhau; đại đồng tiểu dị",
+      "en": "largely identical with minor differences"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两个方案其实大同小异。",
+      "pinyin": "Zhè liǎng gè fāng'àn qíshí dàtóng-xiǎoyì.",
+      "meaning": {
+        "vi": "Hai phương án này thực ra gần như giống nhau.",
+        "en": "These two plans are actually almost identical."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0804",
+    "hanzi": "大为",
+    "pinyin": "dàwéi",
+    "meaning": {
+      "vi": "rất; vô cùng",
+      "en": "greatly; enormously"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个消息，大家大为震惊。",
+      "pinyin": "Tīngdào zhège xiāoxi, dàjiā dàwéi zhènjīng.",
+      "meaning": {
+        "vi": "Nghe tin này, mọi người đều vô cùng sửng sốt.",
+        "en": "Hearing this news, everyone was greatly shocked."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0805",
+    "hanzi": "打消",
+    "pinyin": "dǎxiāo",
+    "meaning": {
+      "vi": "xóa bỏ (ý nghĩ, lo lắng)",
+      "en": "to dispel; to dismiss (an idea or doubt)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的解释打消了我的顾虑。",
+      "pinyin": "Tā de jiěshì dǎxiāo le wǒ de gùlǜ.",
+      "meaning": {
+        "vi": "Lời giải thích của anh ấy đã xóa bỏ nỗi lo của tôi.",
+        "en": "His explanation dispelled my concerns."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0806",
+    "hanzi": "大雁",
+    "pinyin": "dàyàn",
+    "meaning": {
+      "vi": "ngỗng trời",
+      "en": "wild goose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋天到了，一群大雁往南飞。",
+      "pinyin": "Qiūtiān dào le, yì qún dàyàn wǎng nán fēi.",
+      "meaning": {
+        "vi": "Mùa thu đến rồi, một đàn ngỗng trời bay về phương nam.",
+        "en": "Autumn has arrived, and a flock of wild geese flies south."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0807",
+    "hanzi": "大意",
+    "pinyin": "dàyi",
+    "meaning": {
+      "vi": "bất cẩn; sơ suất",
+      "en": "careless; negligent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做数学题时千万别太大意。",
+      "pinyin": "Zuò shùxuétí shí qiānwàn bié tài dàyi.",
+      "meaning": {
+        "vi": "Khi làm bài toán nhất định đừng quá bất cẩn.",
+        "en": "Never be too careless when solving math problems."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0808",
+    "hanzi": "大意",
+    "pinyin": "dàyì",
+    "meaning": {
+      "vi": "ý chính; đại ý",
+      "en": "general idea; gist; main point"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请用一句话概括文章大意。",
+      "pinyin": "Qǐng yòng yí jù huà gàikuò wénzhāng dàyì.",
+      "meaning": {
+        "vi": "Hãy dùng một câu tóm tắt đại ý bài viết.",
+        "en": "Please summarize the main idea of the article in one sentence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0809",
+    "hanzi": "大有可为",
+    "pinyin": "dàyǒu-kěwéi",
+    "meaning": {
+      "vi": "rất có triển vọng",
+      "en": "to have great prospects; promising"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新能源领域未来大有可为。",
+      "pinyin": "Xīn néngyuán lǐngyù wèilái dàyǒu-kěwéi.",
+      "meaning": {
+        "vi": "Lĩnh vực năng lượng mới trong tương lai rất có triển vọng.",
+        "en": "The new energy sector has great prospects for the future."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0810",
+    "hanzi": "大宗",
+    "pinyin": "dàzōng",
+    "meaning": {
+      "vi": "số lượng lớn; lô lớn",
+      "en": "bulk; large-volume; staple"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年大宗商品的价格涨了不少。",
+      "pinyin": "Jīnnián dàzōng shāngpǐn de jiàgé zhǎng le bùshǎo.",
+      "meaning": {
+        "vi": "Năm nay giá hàng hóa số lượng lớn tăng khá nhiều.",
+        "en": "Prices of bulk commodities have risen quite a bit this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0811",
+    "hanzi": "得不偿失",
+    "pinyin": "débùchángshī",
+    "meaning": {
+      "vi": "lợi bất cập hại; được chẳng bù mất",
+      "en": "the gain is not worth the loss"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了一点小利熬夜得不偿失。",
+      "pinyin": "Wèile yìdiǎn xiǎolì áoyè débùchángshī.",
+      "meaning": {
+        "vi": "Thức khuya vì chút lợi nhỏ thì lợi bất cập hại.",
+        "en": "Staying up late for a tiny gain isn't worth the loss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0812",
+    "hanzi": "德才兼备",
+    "pinyin": "décái-jiānbèi",
+    "meaning": {
+      "vi": "có cả đức lẫn tài",
+      "en": "having both integrity and ability"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司需要德才兼备的人才。",
+      "pinyin": "Gōngsī xūyào décái-jiānbèi de réncái.",
+      "meaning": {
+        "vi": "Công ty cần những nhân tài có cả đức lẫn tài.",
+        "en": "The company needs talent with both integrity and ability."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0813",
+    "hanzi": "得当",
+    "pinyin": "dédàng",
+    "meaning": {
+      "vi": "thích đáng; phù hợp",
+      "en": "appropriate; proper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事处理得非常得当。",
+      "pinyin": "Zhè jiàn shì chǔlǐ de fēicháng dédàng.",
+      "meaning": {
+        "vi": "Việc này được xử lý rất thích đáng.",
+        "en": "This matter was handled very appropriately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0814",
+    "hanzi": "得力",
+    "pinyin": "délì",
+    "meaning": {
+      "vi": "đắc lực; hiệu quả",
+      "en": "capable; competent; effective"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小李是经理最得力的助手。",
+      "pinyin": "Xiǎo Lǐ shì jīnglǐ zuì délì de zhùshǒu.",
+      "meaning": {
+        "vi": "Tiểu Lý là trợ lý đắc lực nhất của giám đốc.",
+        "en": "Xiao Li is the manager's most capable assistant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0815",
+    "hanzi": "瞪",
+    "pinyin": "dèng",
+    "meaning": {
+      "vi": "trừng mắt",
+      "en": "to glare; to stare angrily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他气得瞪大了眼睛看着我。",
+      "pinyin": "Tā qì de dèngdà le yǎnjing kànzhe wǒ.",
+      "meaning": {
+        "vi": "Anh ấy tức đến mức trừng to mắt nhìn tôi.",
+        "en": "He glared at me wide-eyed in anger."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0816",
+    "hanzi": "蹬",
+    "pinyin": "dēng",
+    "meaning": {
+      "vi": "đạp (bằng chân)",
+      "en": "to pedal; to push with the foot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟每天蹬着自行车去上学。",
+      "pinyin": "Dìdi měitiān dēngzhe zìxíngchē qù shàngxué.",
+      "meaning": {
+        "vi": "Em trai mỗi ngày đạp xe đạp đi học.",
+        "en": "My younger brother pedals his bike to school every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0817",
+    "hanzi": "登场",
+    "pinyin": "dēngchǎng",
+    "meaning": {
+      "vi": "lên sân khấu; xuất hiện",
+      "en": "to come on stage; to make an appearance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下一位歌手马上就要登场了。",
+      "pinyin": "Xià yí wèi gēshǒu mǎshàng jiù yào dēngchǎng le.",
+      "meaning": {
+        "vi": "Ca sĩ tiếp theo sắp sửa lên sân khấu rồi.",
+        "en": "The next singer is about to come on stage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0818",
+    "hanzi": "登顶",
+    "pinyin": "dēngdǐng",
+    "meaning": {
+      "vi": "lên đỉnh; đứng đầu",
+      "en": "to reach the summit; to top the charts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "登山队终于成功登顶了。",
+      "pinyin": "Dēngshānduì zhōngyú chénggōng dēngdǐng le.",
+      "meaning": {
+        "vi": "Đội leo núi cuối cùng đã lên đỉnh thành công.",
+        "en": "The climbing team finally reached the summit successfully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0819",
+    "hanzi": "登陆",
+    "pinyin": "dēnglù",
+    "meaning": {
+      "vi": "đổ bộ; đăng nhập (thường viết 登录)",
+      "en": "to land; to make landfall; to log in (usually 登录)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风预计今晚在沿海登陆。",
+      "pinyin": "Táifēng yùjì jīnwǎn zài yánhǎi dēnglù.",
+      "meaning": {
+        "vi": "Cơn bão dự kiến sẽ đổ bộ vào vùng ven biển tối nay.",
+        "en": "The typhoon is expected to make landfall along the coast tonight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0820",
+    "hanzi": "灯泡",
+    "pinyin": "dēngpào",
+    "meaning": {
+      "vi": "bóng đèn",
+      "en": "light bulb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "客厅里的灯泡坏了，快换一个。",
+      "pinyin": "Kètīng lǐ de dēngpào huài le, kuài huàn yígè.",
+      "meaning": {
+        "vi": "Bóng đèn trong phòng khách hỏng rồi, mau thay cái khác đi.",
+        "en": "The light bulb in the living room is broken; please replace it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0821",
+    "hanzi": "凳子",
+    "pinyin": "dèngzi",
+    "meaning": {
+      "vi": "ghế đẩu",
+      "en": "stool"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "客人来了，快去搬把凳子。",
+      "pinyin": "Kèren lái le, kuài qù bān bǎ dèngzi.",
+      "meaning": {
+        "vi": "Khách đến rồi, mau đi lấy một cái ghế đẩu đi.",
+        "en": "A guest is here; go grab a stool quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0822",
+    "hanzi": "得失",
+    "pinyin": "déshī",
+    "meaning": {
+      "vi": "được và mất",
+      "en": "gains and losses"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做事不能只计较个人得失。",
+      "pinyin": "Zuòshì bù néng zhǐ jìjiào gèrén déshī.",
+      "meaning": {
+        "vi": "Làm việc không thể chỉ tính toán được mất cá nhân.",
+        "en": "You can't just focus on personal gains and losses when doing things."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0823",
+    "hanzi": "得手",
+    "pinyin": "déshǒu",
+    "meaning": {
+      "vi": "đắc thủ; thực hiện trót lọt (việc xấu)",
+      "en": "to succeed (especially in a scheme or crime)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小偷还没得手就被发现了。",
+      "pinyin": "Xiǎotōu hái méi déshǒu jiù bèi fāxiàn le.",
+      "meaning": {
+        "vi": "Tên trộm còn chưa kịp ra tay trót lọt đã bị phát hiện.",
+        "en": "The thief was caught before he could succeed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0824",
+    "hanzi": "得体",
+    "pinyin": "détǐ",
+    "meaning": {
+      "vi": "đúng mực; phù hợp",
+      "en": "appropriate; fitting; tasteful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在面试时穿着非常得体。",
+      "pinyin": "Tā zài miànshì shí chuānzhuó fēicháng détǐ.",
+      "meaning": {
+        "vi": "Cô ấy ăn mặc rất đúng mực khi đi phỏng vấn.",
+        "en": "She dressed very appropriately for the interview."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0825",
+    "hanzi": "得天独厚",
+    "pinyin": "détiāndúhòu",
+    "meaning": {
+      "vi": "được trời ưu đãi; có lợi thế trời phú",
+      "en": "richly endowed by nature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这里拥有得天独厚的自然条件。",
+      "pinyin": "Zhèlǐ yōngyǒu détiāndúhòu de zìrán tiáojiàn.",
+      "meaning": {
+        "vi": "Nơi đây có điều kiện tự nhiên được trời ưu đãi.",
+        "en": "This place is richly endowed with natural conditions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0826",
+    "hanzi": "得心应手",
+    "pinyin": "déxīn-yìngshǒu",
+    "meaning": {
+      "vi": "làm rất thuận tay; thành thạo",
+      "en": "with high proficiency; smoothly and effortlessly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她现在操作这台机器得心应手。",
+      "pinyin": "Tā xiànzài cāozuò zhè tái jīqì déxīn-yìngshǒu.",
+      "meaning": {
+        "vi": "Bây giờ cô ấy vận hành chiếc máy này rất thuận tay.",
+        "en": "She now operates this machine smoothly and effortlessly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0827",
+    "hanzi": "得益",
+    "pinyin": "déyì",
+    "meaning": {
+      "vi": "được hưởng lợi; nhờ vào",
+      "en": "to benefit from; to profit from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的进步得益于每天坚持练习。",
+      "pinyin": "Tā de jìnbù déyì yú měitiān jiānchí liànxí.",
+      "meaning": {
+        "vi": "Sự tiến bộ của anh ấy có được là nhờ kiên trì luyện tập mỗi ngày.",
+        "en": "His progress benefits from practicing consistently every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0828",
+    "hanzi": "得意扬扬",
+    "pinyin": "déyì-yángyáng",
+    "meaning": {
+      "vi": "đắc ý ra mặt; hí hửng tự mãn",
+      "en": "smug; beaming with triumph"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他赢了比赛后得意扬扬地笑。",
+      "pinyin": "Tā yíng le bǐsài hòu déyì-yángyáng de xiào.",
+      "meaning": {
+        "vi": "Sau khi thắng trận, anh ấy cười đắc ý ra mặt.",
+        "en": "He smiled smugly after winning the match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0829",
+    "hanzi": "得罪",
+    "pinyin": "dézuì",
+    "meaning": {
+      "vi": "làm phật ý; đắc tội",
+      "en": "to offend; to displease"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他说话太直，容易得罪人。",
+      "pinyin": "Tā shuōhuà tài zhí, róngyì dézuì rén.",
+      "meaning": {
+        "vi": "Anh ấy nói năng quá thẳng, dễ làm phật ý người khác.",
+        "en": "He speaks too bluntly and easily offends people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0830",
+    "hanzi": "抵",
+    "pinyin": "dǐ",
+    "meaning": {
+      "vi": "chống lại; đến; bù trừ",
+      "en": "to resist; to arrive at; to offset"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们终于在天黑前抵达了山村。",
+      "pinyin": "Wǒmen zhōngyú zài tiānhēi qián dǐdá le shāncūn.",
+      "meaning": {
+        "vi": "Cuối cùng chúng tôi cũng đến ngôi làng miền núi trước khi trời tối.",
+        "en": "We finally arrived at the mountain village before dark."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0831",
+    "hanzi": "堤",
+    "pinyin": "dī",
+    "meaning": {
+      "vi": "đê; bờ đê",
+      "en": "dyke; embankment; levee"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨季前工人加固了这条河堤。",
+      "pinyin": "Yǔjì qián gōngrén jiāgù le zhè tiáo hédī.",
+      "meaning": {
+        "vi": "Trước mùa mưa, công nhân đã gia cố con đê sông này.",
+        "en": "Before the rainy season, workers reinforced this river embankment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0832",
+    "hanzi": "垫",
+    "pinyin": "diàn",
+    "meaning": {
+      "vi": "lót; đệm; ứng tiền",
+      "en": "to pad; to cushion; to advance (money)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "桌子不稳，快垫一张纸吧。",
+      "pinyin": "Zhuōzi bù wěn, kuài diàn yì zhāng zhǐ ba.",
+      "meaning": {
+        "vi": "Cái bàn không vững, mau lót một tờ giấy đi.",
+        "en": "The table is wobbly; put a piece of paper under it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0833",
+    "hanzi": "颠簸",
+    "pinyin": "diānbǒ",
+    "meaning": {
+      "vi": "xóc nảy; chao đảo",
+      "en": "to jolt; to bump; bumpy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这段山路很陡，坐车一路颠簸。",
+      "pinyin": "Zhè duàn shānlù hěn dǒu, zuòchē yílù diānbǒ.",
+      "meaning": {
+        "vi": "Đoạn đường núi này rất dốc, ngồi xe xóc nảy suốt chặng.",
+        "en": "This mountain road is steep and the ride was bumpy all the way."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0834",
+    "hanzi": "颠倒",
+    "pinyin": "diāndǎo",
+    "meaning": {
+      "vi": "đảo ngược; lộn xộn",
+      "en": "to turn upside down; to reverse; to invert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你把照片的上下顺序颠倒了。",
+      "pinyin": "Nǐ bǎ zhàopiàn de shàngxià shùnxù diāndǎo le.",
+      "meaning": {
+        "vi": "Bạn đã đảo ngược thứ tự trên dưới của bức ảnh rồi.",
+        "en": "You reversed the top-and-bottom order of the photo."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0835",
+    "hanzi": "颠倒黑白",
+    "pinyin": "diāndǎo-hēibái",
+    "meaning": {
+      "vi": "đảo trắng thay đen; bóp méo sự thật",
+      "en": "to distort the truth; to confound right and wrong"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是颠倒黑白，令人气愤。",
+      "pinyin": "Tā zǒngshì diāndǎo-hēibái, lìng rén qìfèn.",
+      "meaning": {
+        "vi": "Anh ta lúc nào cũng đảo trắng thay đen, thật đáng tức giận.",
+        "en": "He always distorts the truth, which makes people angry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0836",
+    "hanzi": "垫底",
+    "pinyin": "diàndǐ",
+    "meaning": {
+      "vi": "đứng bét; đội sổ",
+      "en": "to finish last; to be at the bottom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们队上次比赛不小心垫底了。",
+      "pinyin": "Wǒmen duì shàng cì bǐsài bù xiǎoxīn diàndǐ le.",
+      "meaning": {
+        "vi": "Đội chúng tôi trận trước lỡ bị đứng bét rồi.",
+        "en": "Our team accidentally finished last in the previous match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0837",
+    "hanzi": "奠定",
+    "pinyin": "diàndìng",
+    "meaning": {
+      "vi": "đặt nền tảng; xây móng",
+      "en": "to lay a foundation; to establish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次研究为未来发展奠定了基础。",
+      "pinyin": "Zhè cì yánjiū wèi wèilái fāzhǎn diàndìng le jīchǔ.",
+      "meaning": {
+        "vi": "Nghiên cứu này đã đặt nền tảng cho sự phát triển tương lai.",
+        "en": "This research laid the foundation for future development."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0838",
+    "hanzi": "典范",
+    "pinyin": "diǎnfàn",
+    "meaning": {
+      "vi": "hình mẫu; mẫu mực",
+      "en": "model; paragon; exemplar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是全校学生学习的典范。",
+      "pinyin": "Tā shì quánxiào xuésheng xuéxí de diǎnfàn.",
+      "meaning": {
+        "vi": "Anh ấy là tấm gương mẫu mực cho học sinh toàn trường noi theo.",
+        "en": "He is a role model for all students in the school."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0839",
+    "hanzi": "淀粉",
+    "pinyin": "diànfěn",
+    "meaning": {
+      "vi": "tinh bột",
+      "en": "starch"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "土豆里含有丰富的淀粉。",
+      "pinyin": "Tǔdòu lǐ hányǒu fēngfù de diànfěn.",
+      "meaning": {
+        "vi": "Trong khoai tây chứa rất nhiều tinh bột.",
+        "en": "Potatoes are rich in starch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0840",
+    "hanzi": "巅峰",
+    "pinyin": "diānfēng",
+    "meaning": {
+      "vi": "đỉnh cao",
+      "en": "peak; pinnacle; zenith"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他三十岁时达到了事业巅峰。",
+      "pinyin": "Tā sānshí suì shí dádào le shìyè diānfēng.",
+      "meaning": {
+        "vi": "Năm ba mươi tuổi, anh ấy đạt đến đỉnh cao sự nghiệp.",
+        "en": "He reached the peak of his career at thirty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0841",
+    "hanzi": "颠覆",
+    "pinyin": "diānfù",
+    "meaning": {
+      "vi": "lật đổ; đảo lộn",
+      "en": "to subvert; to overturn; to disrupt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项新发明颠覆了人们的认知。",
+      "pinyin": "Zhè xiàng xīn fāmíng diānfù le rénmen de rènzhī.",
+      "meaning": {
+        "vi": "Phát minh mới này đã đảo lộn nhận thức của mọi người.",
+        "en": "This new invention overturned people's perceptions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0842",
+    "hanzi": "点火",
+    "pinyin": "diǎnhuǒ",
+    "meaning": {
+      "vi": "châm lửa; khơi mào",
+      "en": "to light a fire; to ignite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸在厨房准备点火做饭。",
+      "pinyin": "Bàba zài chúfáng zhǔnbèi diǎnhuǒ zuòfàn.",
+      "meaning": {
+        "vi": "Bố đang ở trong bếp chuẩn bị bật bếp nấu cơm.",
+        "en": "Dad is in the kitchen getting ready to light the stove and cook."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0843",
+    "hanzi": "惦记",
+    "pinyin": "diànjì",
+    "meaning": {
+      "vi": "nhớ; lo nghĩ đến",
+      "en": "to keep thinking about; to worry about"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈一直惦记着在外工作的我。",
+      "pinyin": "Māma yìzhí diànjìzhe zài wài gōngzuò de wǒ.",
+      "meaning": {
+        "vi": "Mẹ luôn nhớ và lo nghĩ cho tôi đang làm việc xa nhà.",
+        "en": "Mom is always thinking of me working away from home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0844",
+    "hanzi": "点评",
+    "pinyin": "diǎnpíng",
+    "meaning": {
+      "vi": "nhận xét; đánh giá",
+      "en": "to comment on; review; commentary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师对大家的作文做了点评。",
+      "pinyin": "Lǎoshī duì dàjiā de zuòwén zuò le diǎnpíng.",
+      "meaning": {
+        "vi": "Cô giáo đã nhận xét bài văn của mọi người.",
+        "en": "The teacher commented on everyone's essays."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0845",
+    "hanzi": "电台",
+    "pinyin": "diàntái",
+    "meaning": {
+      "vi": "đài phát thanh",
+      "en": "radio station"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷习惯早上听广播电台。",
+      "pinyin": "Yéye xíguàn zǎoshang tīng guǎngbō diàntái.",
+      "meaning": {
+        "vi": "Ông nội quen nghe đài phát thanh vào buổi sáng.",
+        "en": "Grandpa is used to listening to the radio in the morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0846",
+    "hanzi": "殿堂",
+    "pinyin": "diàntáng",
+    "meaning": {
+      "vi": "điện đường; đỉnh cao nghệ thuật",
+      "en": "palace; hall; temple (of art or knowledge)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座音乐厅是艺术的殿堂。",
+      "pinyin": "Zhè zuò yīnyuètīng shì yìshù de diàntáng.",
+      "meaning": {
+        "vi": "Nhà hát này là thánh đường của nghệ thuật.",
+        "en": "This concert hall is a temple of art."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0847",
+    "hanzi": "电网",
+    "pinyin": "diànwǎng",
+    "meaning": {
+      "vi": "lưới điện",
+      "en": "power grid; electrical network"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风过后工人们马上抢修电网。",
+      "pinyin": "Táifēng guòhòu gōngrénmen mǎshàng qiǎngxiū diànwǎng.",
+      "meaning": {
+        "vi": "Sau cơn bão, công nhân lập tức khẩn trương sửa chữa lưới điện.",
+        "en": "After the typhoon, workers rushed to repair the power grid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0848",
+    "hanzi": "电线",
+    "pinyin": "diànxiàn",
+    "meaning": {
+      "vi": "dây điện",
+      "en": "electric wire; power line"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "墙角那根电线已经老化了。",
+      "pinyin": "Qiángjiǎo nà gēn diànxiàn yǐjīng lǎohuà le.",
+      "meaning": {
+        "vi": "Sợi dây điện ở góc tường đó đã bị lão hóa rồi.",
+        "en": "That electric wire in the corner has already aged."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0849",
+    "hanzi": "电信",
+    "pinyin": "diànxìn",
+    "meaning": {
+      "vi": "viễn thông",
+      "en": "telecommunications"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "叔叔在一家电信公司上班。",
+      "pinyin": "Shūshu zài yì jiā diànxìn gōngsī shàngbān.",
+      "meaning": {
+        "vi": "Chú tôi làm việc ở một công ty viễn thông.",
+        "en": "My uncle works at a telecommunications company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0850",
+    "hanzi": "电讯",
+    "pinyin": "diànxùn",
+    "meaning": {
+      "vi": "điện tin; thông tin viễn thông",
+      "en": "telecommunications; dispatch; wire news"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚才收到了一条最新的电讯。",
+      "pinyin": "Gāngcái shōudào le yì tiáo zuìxīn de diànxùn.",
+      "meaning": {
+        "vi": "Vừa nãy đã nhận được một bản điện tin mới nhất.",
+        "en": "A latest wire dispatch just came in."
+      }
+    }
+  }
+]

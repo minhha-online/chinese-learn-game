@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1601",
+    "hanzi": "浩劫",
+    "pinyin": "hàojié",
+    "meaning": {
+      "vi": "tai kiếp; thảm họa lớn",
+      "en": "catastrophe; great calamity; disaster"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "战争给当地百姓带来了一场浩劫。",
+      "pinyin": "Zhànzhēng gěi dāngdì bǎixìng dàilái le yì chǎng hàojié.",
+      "meaning": {
+        "vi": "Chiến tranh đã mang đến một thảm họa lớn cho người dân địa phương.",
+        "en": "The war brought a catastrophe upon the local people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1602",
+    "hanzi": "豪迈",
+    "pinyin": "háomài",
+    "meaning": {
+      "vi": "hào sảng; khí khái; phóng khoáng",
+      "en": "bold and generous; heroic; spirited"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷年轻时性格非常豪迈。",
+      "pinyin": "Yéye niánqīng shí xìnggé fēicháng háomài.",
+      "meaning": {
+        "vi": "Hồi trẻ ông nội tôi có tính cách rất hào sảng.",
+        "en": "My grandfather had a very bold and generous personality when he was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1603",
+    "hanzi": "好胜",
+    "pinyin": "hàoshèng",
+    "meaning": {
+      "vi": "hiếu thắng; thích hơn thua",
+      "en": "competitive; eager to win"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这孩子太好胜了，输一盘就不高兴。",
+      "pinyin": "Zhè háizi tài hàoshèng le, shū yì pán jiù bù gāoxìng.",
+      "meaning": {
+        "vi": "Đứa bé này hiếu thắng quá, thua một ván đã không vui rồi.",
+        "en": "This child is too competitive; losing one round makes him upset."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1604",
+    "hanzi": "耗时",
+    "pinyin": "hàoshí",
+    "meaning": {
+      "vi": "tốn thời gian; mất nhiều thời gian",
+      "en": "time-consuming; to take time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "整理这些旧资料确实比较耗时。",
+      "pinyin": "Zhěnglǐ zhèxiē jiù zīliào quèshí bǐjiào hàoshí.",
+      "meaning": {
+        "vi": "Sắp xếp lại đống tài liệu cũ này quả thật khá tốn thời gian.",
+        "en": "Sorting through these old materials is indeed quite time-consuming."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1605",
+    "hanzi": "好受",
+    "pinyin": "hǎoshòu",
+    "meaning": {
+      "vi": "dễ chịu; đỡ hơn; thoải mái (thường dùng dạng phủ định)",
+      "en": "comfortable; feeling better; easy to bear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "喝完热茶以后，胃里好受多了。",
+      "pinyin": "Hē wán rèchá yǐhòu, wèi lǐ hǎoshòu duō le.",
+      "meaning": {
+        "vi": "Uống xong trà nóng rồi, bụng dạ dễ chịu hơn nhiều.",
+        "en": "After drinking the hot tea, my stomach felt much better."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1606",
+    "hanzi": "好说",
+    "pinyin": "hǎoshuō",
+    "meaning": {
+      "vi": "dễ nói chuyện; dễ giải quyết; không có gì",
+      "en": "easy to arrange; easy to settle; no problem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这点小事好说，明天我就帮你办。",
+      "pinyin": "Zhè diǎn xiǎoshì hǎoshuō, míngtiān wǒ jiù bāng nǐ bàn.",
+      "meaning": {
+        "vi": "Chuyện nhỏ này dễ giải quyết thôi, mai tôi làm giúp bạn ngay.",
+        "en": "That small favor is no problem; I'll handle it for you tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1607",
+    "hanzi": "好似",
+    "pinyin": "hǎosì",
+    "meaning": {
+      "vi": "giống như; dường như; tựa như",
+      "en": "to seem like; as if"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "湖面平静的，好似一面大镜子。",
+      "pinyin": "Húmiàn píngjìng de, hǎosì yí miàn dà jìngzi.",
+      "meaning": {
+        "vi": "Mặt hồ phẳng lặng tựa như một tấm gương lớn.",
+        "en": "The lake surface is so calm that it looks like a giant mirror."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1608",
+    "hanzi": "好心",
+    "pinyin": "hǎoxīn",
+    "meaning": {
+      "vi": "lòng tốt; ý tốt",
+      "en": "good intentions; kind heart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我只是好心提醒你，别生我的气。",
+      "pinyin": "Wǒ zhǐshì hǎoxīn tíxǐng nǐ, bié shēng wǒ de qì.",
+      "meaning": {
+        "vi": "Tôi chỉ có ý tốt nhắc nhở bạn thôi, đừng giận tôi nhé.",
+        "en": "I only reminded you out of kindness, so don't be mad at me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1609",
+    "hanzi": "好意",
+    "pinyin": "hǎoyì",
+    "meaning": {
+      "vi": "thiện ý; ý tốt",
+      "en": "goodwill; kind intention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谢谢你的好意，不过我自己能行。",
+      "pinyin": "Xièxie nǐ de hǎoyì, búguò wǒ zìjǐ néng xíng.",
+      "meaning": {
+        "vi": "Cảm ơn thiện ý của bạn, nhưng tự tôi làm được.",
+        "en": "Thank you for your kind offer, though I can manage on my own."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1610",
+    "hanzi": "好在",
+    "pinyin": "hǎozài",
+    "meaning": {
+      "vi": "may mà; may sao",
+      "en": "fortunately; luckily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路上很堵，好在我们早出门了。",
+      "pinyin": "Lùshàng hěn dǔ, hǎozài wǒmen zǎo chūmén le.",
+      "meaning": {
+        "vi": "Đường rất kẹt xe, may mà chúng tôi ra khỏi nhà sớm.",
+        "en": "Traffic was heavy, but luckily we left home early."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1611",
+    "hanzi": "何",
+    "pinyin": "hé",
+    "meaning": {
+      "vi": "gì; nào; sao (từ nghi vấn trang trọng)",
+      "en": "what; which; how (literary)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "无论何人都必须遵守这里的规则。",
+      "pinyin": "Wúlùn hérén dōu bìxū zūnshǒu zhèlǐ de guīzé.",
+      "meaning": {
+        "vi": "Bất kể là ai cũng phải tuân thủ quy định ở đây.",
+        "en": "No matter who it is, everyone must follow the rules here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1612",
+    "hanzi": "核",
+    "pinyin": "hé",
+    "meaning": {
+      "vi": "hạt nhân; lõi; nhân",
+      "en": "nucleus; core; nuclear; pit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科学家正在深入研究核物理技术。",
+      "pinyin": "Kēxuéjiā zhèngzài shēnrù yánjiū hé wùlǐ jìshù.",
+      "meaning": {
+        "vi": "Các nhà khoa học đang nghiên cứu sâu về công nghệ vật lý hạt nhân.",
+        "en": "Scientists are deeply researching nuclear physics technology."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1613",
+    "hanzi": "呵",
+    "pinyin": "hē",
+    "meaning": {
+      "vi": "cười khẩy; hừ; hà hơi; quát mắng",
+      "en": "to scoff; to breathe out; to scold"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天他往双手上呵了口气暖手。",
+      "pinyin": "Dōngtiān tā wǎng shuāngshǒu shàng hē le kǒu qì nuǎn shǒu.",
+      "meaning": {
+        "vi": "Mùa đông anh ấy hà hơi vào hai bàn tay để sưởi ấm.",
+        "en": "In winter he breathed onto his hands to warm them up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1614",
+    "hanzi": "和蔼",
+    "pinyin": "hé'ǎi",
+    "meaning": {
+      "vi": "hiền từ; hòa nhã; dễ gần",
+      "en": "kindly; amiable; gentle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶总是带着和蔼的笑容看着我。",
+      "pinyin": "Nǎinai zǒngshì dàizhe hé'ǎi de xiàoróng kànzhe wǒ.",
+      "meaning": {
+        "vi": "Bà nội luôn nhìn tôi với nụ cười hiền từ.",
+        "en": "Grandma always looks at me with a kindly smile."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1615",
+    "hanzi": "何必",
+    "pinyin": "hébì",
+    "meaning": {
+      "vi": "hà tất; cần gì phải",
+      "en": "why bother; there is no need to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这点小误会，你何必一直生气呢？",
+      "pinyin": "Zhè diǎn xiǎo wùhuì, nǐ hébì yìzhí shēngqì ne?",
+      "meaning": {
+        "vi": "Chút hiểu lầm nhỏ nhặt này, bạn cần gì phải giận mãi thế?",
+        "en": "Why stay upset over such a small misunderstanding?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_1616",
+    "hanzi": "喝彩",
+    "pinyin": "hècǎi",
+    "meaning": {
+      "vi": "hoan hô; reo hò tán thưởng",
+      "en": "to cheer; to applaud; to acclaim"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "全场观众都为他的精彩表演喝彩。",
+      "pinyin": "Quánchǎng guānzhòng dōu wèi tā de jīngcǎi biǎoyǎn hècǎi.",
+      "meaning": {
+        "vi": "Khán giả khắp khán phòng đều reo hò tán thưởng màn trình diễn xuất sắc của anh ấy.",
+        "en": "The entire audience cheered for his wonderful performance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1617",
+    "hanzi": "核查",
+    "pinyin": "héchá",
+    "meaning": {
+      "vi": "kiểm tra; rà soát; xác tra",
+      "en": "to verify; to check; to audit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发邮件前，请仔细核查所有数据。",
+      "pinyin": "Fā yóujiàn qián, qǐng zǐxì héchá suǒyǒu shùjù.",
+      "meaning": {
+        "vi": "Trước khi gửi email, xin hãy rà soát kỹ toàn bộ số liệu.",
+        "en": "Before sending the email, please carefully check all data."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1618",
+    "hanzi": "合唱",
+    "pinyin": "héchàng",
+    "meaning": {
+      "vi": "hát hợp ca; hợp xướng",
+      "en": "to sing in chorus; chorus"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "全班同学在舞台上一起合唱这首歌。",
+      "pinyin": "Quánbān tóngxué zài wǔtái shàng yìqǐ héchàng zhè shǒu gē.",
+      "meaning": {
+        "vi": "Cả lớp cùng nhau hát hợp ca bài hát này trên sân khấu.",
+        "en": "The whole class sang this song together on stage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1619",
+    "hanzi": "何等",
+    "pinyin": "héděng",
+    "meaning": {
+      "vi": "cỡ nào; biết bao; nhường nào",
+      "en": "what kind of; how (exclamatory)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "站在山顶看到的日出是何等壮观。",
+      "pinyin": "Zhàn zài shāndǐng kàndào de rìchū shì héděng zhuàngguān.",
+      "meaning": {
+        "vi": "Cảnh bình minh nhìn từ đỉnh núi hùng vĩ biết bao.",
+        "en": "How magnificent the sunrise looks from the mountaintop."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1620",
+    "hanzi": "贺电",
+    "pinyin": "hèdiàn",
+    "meaning": {
+      "vi": "điện chúc mừng; thư chúc mừng",
+      "en": "congratulatory telegram; message of congratulations"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛夺冠后，球队收到了许多贺电。",
+      "pinyin": "Bǐsài duóguàn hòu, qiúduì shōudào le xǔduō hèdiàn.",
+      "meaning": {
+        "vi": "Sau khi vô địch giải đấu, đội bóng đã nhận được rất nhiều điện chúc mừng.",
+        "en": "After winning the championship, the team received many congratulatory messages."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1621",
+    "hanzi": "核电站",
+    "pinyin": "hédiànzhàn",
+    "meaning": {
+      "vi": "nhà máy điện hạt nhân",
+      "en": "nuclear power plant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那座核电站为周边城市提供电力。",
+      "pinyin": "Nà zuò hédiànzhàn wèi zhōubiān chéngshì tígōng diànlì.",
+      "meaning": {
+        "vi": "Nhà máy điện hạt nhân đó cung cấp điện cho các thành phố lân cận.",
+        "en": "That nuclear power plant supplies electricity to nearby cities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1622",
+    "hanzi": "核对",
+    "pinyin": "héduì",
+    "meaning": {
+      "vi": "đối chiếu; kiểm tra lại",
+      "en": "to check; to cross-check; to verify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请先核对一下名单上的姓名和电话。",
+      "pinyin": "Qǐng xiān héduì yíxià míngdān shàng de xìngmíng hé diànhuà.",
+      "meaning": {
+        "vi": "Xin hãy đối chiếu lại họ tên và số điện thoại trên danh sách trước.",
+        "en": "Please cross-check the names and phone numbers on the list first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1623",
+    "hanzi": "和好",
+    "pinyin": "héhǎo",
+    "meaning": {
+      "vi": "làm hòa; hòa thuận trở lại",
+      "en": "to make up; to reconcile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两个好朋友吵架后很快就和好了。",
+      "pinyin": "Liǎng gè hǎo péngyou chǎojià hòu hěn kuài jiù héhǎo le.",
+      "meaning": {
+        "vi": "Hai người bạn thân cãi nhau xong rất nhanh đã làm hòa.",
+        "en": "The two good friends quickly made up after arguing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1624",
+    "hanzi": "合乎",
+    "pinyin": "héhū",
+    "meaning": {
+      "vi": "phù hợp với; đúng với",
+      "en": "to conform to; to be in accordance with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你刚才提出的方案完全合乎规定。",
+      "pinyin": "Nǐ gāngcái tíchū de fāng'àn wánquán héhū guīdìng.",
+      "meaning": {
+        "vi": "Phương án bạn vừa đề xuất hoàn toàn phù hợp với quy định.",
+        "en": "The plan you just proposed fully complies with the regulations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1625",
+    "hanzi": "呵护",
+    "pinyin": "hēhù",
+    "meaning": {
+      "vi": "che chở; nâng niu; chăm sóc ân cần",
+      "en": "to care for tenderly; to protect; to cherish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母总是细心地呵护着孩子成长。",
+      "pinyin": "Fùmǔ zǒngshì xìxīn de hēhùzhe háizi chéngzhǎng.",
+      "meaning": {
+        "vi": "Cha mẹ luôn ân cần che chở cho con cái khôn lớn.",
+        "en": "Parents always tenderly care for their children as they grow up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1626",
+    "hanzi": "荷花",
+    "pinyin": "héhuā",
+    "meaning": {
+      "vi": "hoa sen",
+      "en": "lotus flower"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天池塘里的荷花开得特别漂亮。",
+      "pinyin": "Xiàtiān chítáng lǐ de héhuā kāi de tèbié piàoliang.",
+      "meaning": {
+        "vi": "Mùa hè hoa sen trong ao nở đặc biệt đẹp.",
+        "en": "The lotus flowers in the pond bloom especially beautifully in summer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1627",
+    "hanzi": "合伙",
+    "pinyin": "héhuǒ",
+    "meaning": {
+      "vi": "hùn vốn; hợp tác làm ăn chung",
+      "en": "to form a partnership; to go into business together"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他和表哥合伙开了一家咖啡店。",
+      "pinyin": "Tā hé biǎogē héhuǒ kāi le yì jiā kāfēidiàn.",
+      "meaning": {
+        "vi": "Anh ấy và anh họ hùn vốn mở một quán cà phê.",
+        "en": "He opened a coffee shop in partnership with his cousin."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1628",
+    "hanzi": "黑客",
+    "pinyin": "hēikè",
+    "meaning": {
+      "vi": "tin tặc; hacker",
+      "en": "hacker"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司升级系统以防止黑客攻击。",
+      "pinyin": "Gōngsī shēngjí xìtǒng yǐ fángzhǐ hēikè gōngjī.",
+      "meaning": {
+        "vi": "Công ty nâng cấp hệ thống để phòng chống tin tặc tấn công.",
+        "en": "The company upgraded its system to prevent hacker attacks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1629",
+    "hanzi": "黑马",
+    "pinyin": "hēimǎ",
+    "meaning": {
+      "vi": "ngựa ô; nhân tố bất ngờ",
+      "en": "dark horse (unexpected winner)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这支年轻队伍成了本届比赛的黑马。",
+      "pinyin": "Zhè zhī niánqīng duìwǔ chéng le běnjiè bǐsài de hēimǎ.",
+      "meaning": {
+        "vi": "Đội tuyển trẻ này đã trở thành ngựa ô của mùa giải năm nay.",
+        "en": "This young team became the dark horse of this tournament."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1630",
+    "hanzi": "黑名单",
+    "pinyin": "hēimíngdān",
+    "meaning": {
+      "vi": "danh sách đen",
+      "en": "blacklist"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多次违规的账户会被列入黑名单。",
+      "pinyin": "Duōcì wéiguī de zhànghù huì bèi lièrù hēimíngdān.",
+      "meaning": {
+        "vi": "Các tài khoản vi phạm nhiều lần sẽ bị đưa vào danh sách đen.",
+        "en": "Accounts that repeatedly violate rules will be put on the blacklist."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1631",
+    "hanzi": "合计",
+    "pinyin": "héjì",
+    "meaning": {
+      "vi": "cộng lại; tổng cộng",
+      "en": "to total; to add up to; total"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这几项费用合计一共两千块钱。",
+      "pinyin": "Zhè jǐ xiàng fèiyòng héjì yígòng liǎngqiān kuài qián.",
+      "meaning": {
+        "vi": "Mấy khoản chi phí này cộng lại tổng cộng hết hai nghìn tệ.",
+        "en": "These expenses add up to two thousand yuan in total."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1632",
+    "hanzi": "和解",
+    "pinyin": "héjiě",
+    "meaning": {
+      "vi": "hòa giải; giảng hòa",
+      "en": "to reconcile; to reach a settlement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过沟通，双方终于达成了和解。",
+      "pinyin": "Jīngguò gōutōng, shuāngfāng zhōngyú dáchéng le héjiě.",
+      "meaning": {
+        "vi": "Sau khi trao đổi, hai bên cuối cùng đã đạt được hòa giải.",
+        "en": "After talking things over, both sides finally reached a settlement."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1633",
+    "hanzi": "何苦",
+    "pinyin": "hékǔ",
+    "meaning": {
+      "vi": "hà khổ; cần gì phải khổ sở như vậy",
+      "en": "why go to the trouble; why suffer so"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你何苦为了这件小事折腾自己呢？",
+      "pinyin": "Nǐ hékǔ wèile zhè jiàn xiǎoshì zhēteng zìjǐ ne?",
+      "meaning": {
+        "vi": "Bạn hà khổ gì mà phải tự làm mình vất vả vì chuyện nhỏ này chứ?",
+        "en": "Why put yourself through such trouble over this small matter?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_1634",
+    "hanzi": "何况",
+    "pinyin": "hékuàng",
+    "meaning": {
+      "vi": "huống chi; huống hồ; vả lại",
+      "en": "let alone; much less; besides"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大人都走累了，何况一个小孩子呢？",
+      "pinyin": "Dàren dōu zǒu lèi le, hékuàng yí gè xiǎo háizi ne?",
+      "meaning": {
+        "vi": "Người lớn còn đi mỏi cả chân, huống chi là một đứa trẻ nhỏ?",
+        "en": "Even the adults are tired from walking, let alone a little child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1635",
+    "hanzi": "鹤立鸡群",
+    "pinyin": "hèlìjīqún",
+    "meaning": {
+      "vi": "nổi bật hẳn lên giữa đám đông (như hạc giữa đàn gà)",
+      "en": "to stand head and shoulders above the crowd"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的演讲才能在班里可谓鹤立鸡群。",
+      "pinyin": "Tā de yǎnjiǎng cáinéng zài bān lǐ kěwèi hèlìjīqún.",
+      "meaning": {
+        "vi": "Tài năng diễn thuyết của cậu ấy có thể nói là nổi bật hẳn trong lớp.",
+        "en": "His public speaking talent stands head and shoulders above the rest of the class."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1636",
+    "hanzi": "禾苗",
+    "pinyin": "hémiáo",
+    "meaning": {
+      "vi": "cây mạ; lúa non",
+      "en": "rice seedling; young grain shoots"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春雨过后，田里的禾苗长得更绿了。",
+      "pinyin": "Chūnyǔ guòhòu, tián lǐ de hémiáo zhǎng de gèng lǜ le.",
+      "meaning": {
+        "vi": "Sau cơn mưa xuân, mạ non ngoài đồng mọc xanh tươi hơn hẳn.",
+        "en": "After the spring rain, the rice seedlings in the fields grew even greener."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1637",
+    "hanzi": "和睦",
+    "pinyin": "hémù",
+    "meaning": {
+      "vi": "hòa thuận; êm ấm; hòa hảo",
+      "en": "harmonious; on good terms"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这一栋楼的邻居相处得非常和睦。",
+      "pinyin": "Zhè yí dòng lóu de línjū xiāngchǔ de fēicháng hémù.",
+      "meaning": {
+        "vi": "Hàng xóm trong tòa nhà này sống với nhau rất hòa thuận.",
+        "en": "The neighbors in this building get along very harmoniously."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1638",
+    "hanzi": "恨不得",
+    "pinyin": "hènbude",
+    "meaning": {
+      "vi": "chỉ ước sao có thể ngay; hận không thể",
+      "en": "to wish one could immediately; to be itching to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气太热了，我恨不得马上跳进水里。",
+      "pinyin": "Tiānqì tài rè le, wǒ hènbude mǎshàng tiàojìn shuǐ lǐ.",
+      "meaning": {
+        "vi": "Trời nóng quá rồi, tôi chỉ muốn nhảy ngay xuống nước.",
+        "en": "It's so hot that I wish I could jump straight into the water."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1639",
+    "hanzi": "核能",
+    "pinyin": "hénéng",
+    "meaning": {
+      "vi": "năng lượng hạt nhân",
+      "en": "nuclear energy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "合理利用核能可以减少空气污染。",
+      "pinyin": "Hélǐ lìyòng hénéng kěyǐ jiǎnshǎo kōngqì wūrǎn.",
+      "meaning": {
+        "vi": "Sử dụng hợp lý năng lượng hạt nhân có thể giảm ô nhiễm không khí.",
+        "en": "Using nuclear energy properly can reduce air pollution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1640",
+    "hanzi": "哼",
+    "pinyin": "hēng",
+    "meaning": {
+      "vi": "hừ; khịt mũi; ngâm nga",
+      "en": "to snort; to grunt; to hum"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不高兴地哼了一声，转身就走了。",
+      "pinyin": "Tā bù gāoxìng de hēng le yì shēng, zhuǎnshēn jiù zǒu le.",
+      "meaning": {
+        "vi": "Anh ấy bực bội hừ một tiếng rồi quay người bỏ đi.",
+        "en": "He let out an annoyed snort, turned around, and walked away."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1641",
+    "hanzi": "横向",
+    "pinyin": "héngxiàng",
+    "meaning": {
+      "vi": "theo chiều ngang; nằm ngang",
+      "en": "horizontal; lateral; crosswise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们可以把几家公司的业绩做横向比较。",
+      "pinyin": "Wǒmen kěyǐ bǎ jǐ jiā gōngsī de yèjì zuò héngxiàng bǐjiào.",
+      "meaning": {
+        "vi": "Chúng ta có thể so sánh thành tích của vài công ty theo chiều ngang.",
+        "en": "We can make a horizontal comparison of several companies' performance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1642",
+    "hanzi": "恒星",
+    "pinyin": "héngxīng",
+    "meaning": {
+      "vi": "ngôi sao (định tinh); hằng tinh",
+      "en": "fixed star; star (self-luminous celestial body)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "太阳其实是一颗普通的恒星。",
+      "pinyin": "Tàiyáng qíshí shì yì kē pǔtōng de héngxīng.",
+      "meaning": {
+        "vi": "Mặt trời thực ra chỉ là một ngôi sao bình thường.",
+        "en": "The sun is actually an ordinary star."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1643",
+    "hanzi": "河畔",
+    "pinyin": "hépàn",
+    "meaning": {
+      "vi": "ven sông; bờ sông",
+      "en": "riverside; riverbank"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚饭后，我们经常去河畔散步吹风。",
+      "pinyin": "Wǎnfàn hòu, wǒmen jīngcháng qù hépàn sànbù chuīfēng.",
+      "meaning": {
+        "vi": "Sau bữa tối, chúng tôi thường ra bờ sông đi dạo hóng gió.",
+        "en": "After dinner, we often stroll along the riverside to enjoy the breeze."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1644",
+    "hanzi": "和平共处",
+    "pinyin": "hépínggòngchǔ",
+    "meaning": {
+      "vi": "chung sống hòa bình",
+      "en": "to coexist peacefully; peaceful coexistence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "各国之间应该互相尊重，和平共处。",
+      "pinyin": "Gè guó zhījiān yīnggāi hùxiāng zūnzhòng, hépínggòngchǔ.",
+      "meaning": {
+        "vi": "Các quốc gia nên tôn trọng lẫn nhau và chung sống hòa bình.",
+        "en": "Countries should respect one another and coexist peacefully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1645",
+    "hanzi": "和气",
+    "pinyin": "héqi",
+    "meaning": {
+      "vi": "hòa nhã; dễ chịu; hòa khí",
+      "en": "gentle; polite; amicable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位老板对每位客人都非常和气。",
+      "pinyin": "Nà wèi lǎobǎn duì měi wèi kèrén dōu fēicháng héqi.",
+      "meaning": {
+        "vi": "Ông chủ đó đối với vị khách nào cũng rất hòa nhã.",
+        "en": "That shop owner is very friendly and polite to every customer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1646",
+    "hanzi": "赫然",
+    "pinyin": "hèrán",
+    "meaning": {
+      "vi": "nổi bật; sừng sững; hiện rõ đập vào mắt",
+      "en": "conspicuously; prominently; strikingly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大门上赫然贴着“今日休息”四个字。",
+      "pinyin": "Dàmén shàng hèrán tiēzhe \"jīnrì xiūxi\" sì gè zì.",
+      "meaning": {
+        "vi": "Trên cổng lớn dán rõ mồn một bốn chữ \"Hôm nay nghỉ\".",
+        "en": "A notice reading \"Closed Today\" was prominently posted on the gate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1647",
+    "hanzi": "和尚",
+    "pinyin": "héshang",
+    "meaning": {
+      "vi": "nhà sư; tăng nhân",
+      "en": "Buddhist monk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天清晨，寺庙里的和尚都在打扫院子。",
+      "pinyin": "Měitiān qīngchén, sìmiào lǐ de héshang dōu zài dǎsǎo yuànzi.",
+      "meaning": {
+        "vi": "Sáng sớm mỗi ngày, các nhà sư trong chùa đều quét dọn sân.",
+        "en": "Every early morning, the monks in the temple sweep the courtyard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1648",
+    "hanzi": "核实",
+    "pinyin": "héshí",
+    "meaning": {
+      "vi": "xác minh; kiểm chứng",
+      "en": "to verify; to confirm; to check the facts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记者正在多方核实这条消息的真实性。",
+      "pinyin": "Jìzhě zhèngzài duōfāng héshí zhè tiáo xiāoxi de zhēnshíxìng.",
+      "meaning": {
+        "vi": "Phóng viên đang xác minh từ nhiều phía tính xác thực của tin tức này.",
+        "en": "The reporter is verifying the authenticity of this news from multiple sources."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1649",
+    "hanzi": "核桃",
+    "pinyin": "hétao",
+    "meaning": {
+      "vi": "quả óc chó",
+      "en": "walnut"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天吃几颗核桃有助于补充营养。",
+      "pinyin": "Měitiān chī jǐ kē hétao yǒuzhù yú bǔchōng yíngyǎng.",
+      "meaning": {
+        "vi": "Mỗi ngày ăn vài quả óc chó giúp bổ sung dinh dưỡng.",
+        "en": "Eating a few walnuts every day helps supplement nutrition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1650",
+    "hanzi": "核武器",
+    "pinyin": "héwǔqì",
+    "meaning": {
+      "vi": "vũ khí hạt nhân",
+      "en": "nuclear weapon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "国际社会一直呼吁禁止使用核武器。",
+      "pinyin": "Guójì shèhuì yìzhí hūyù jìnzhǐ shǐyòng héwǔqì.",
+      "meaning": {
+        "vi": "Cộng đồng quốc tế luôn kêu gọi cấm sử dụng vũ khí hạt nhân.",
+        "en": "The international community has long called for banning the use of nuclear weapons."
+      }
+    }
+  }
+]

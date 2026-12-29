@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0801",
+    "hanzi": "夸张",
+    "pinyin": "kuāzhāng",
+    "meaning": {
+      "vi": "phóng đại; cường điệu",
+      "en": "exaggerated; to exaggerate; over-the-top"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他的说法太夸张了，别全信。",
+      "pinyin": "Tā de shuōfǎ tài kuāzhāng le, bié quán xìn.",
+      "meaning": {
+        "vi": "Cách nói của anh ấy phóng đại quá, đừng tin hết.",
+        "en": "His statement is too exaggerated; don't believe all of it."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0802",
+    "hanzi": "亏损",
+    "pinyin": "kuīsǔn",
+    "meaning": {
+      "vi": "thua lỗ; thâm hụt",
+      "en": "to suffer a loss; deficit; financial loss"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "由于管理不善，那家公司去年亏损了。",
+      "pinyin": "Yóuyú guǎnlǐ búshàn, nà jiā gōngsī qùnián kuīsǔn le.",
+      "meaning": {
+        "vi": "Do quản lý kém, công ty đó năm ngoái đã thua lỗ.",
+        "en": "Due to poor management, that company lost money last year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0803",
+    "hanzi": "困扰",
+    "pinyin": "kùnrǎo",
+    "meaning": {
+      "vi": "làm phiền; gây trở ngại; băn khoăn",
+      "en": "to trouble; to plague; to perplex"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个问题已经困扰我好几天了。",
+      "pinyin": "Zhège wèntí yǐjīng kùnrǎo wǒ hǎo jǐ tiān le.",
+      "meaning": {
+        "vi": "Vấn đề này đã làm phiền tôi suốt mấy ngày nay rồi.",
+        "en": "This problem has been troubling me for several days."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0804",
+    "hanzi": "扩展",
+    "pinyin": "kuòzhǎn",
+    "meaning": {
+      "vi": "mở rộng; khuếch trương",
+      "en": "to expand; to extend"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "公司计划明年向海外扩展业务。",
+      "pinyin": "Gōngsī jìhuà míngnián xiàng hǎiwài kuòzhǎn yèwù.",
+      "meaning": {
+        "vi": "Công ty dự định năm tới mở rộng kinh doanh ra nước ngoài.",
+        "en": "The company plans to expand its business overseas next year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0805",
+    "hanzi": "枯燥",
+    "pinyin": "kūzào",
+    "meaning": {
+      "vi": "khô khan; nhàm chán",
+      "en": "dry; dull; boring"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这本书的内容有点儿枯燥。",
+      "pinyin": "Zhè běn shū de nèiróng yǒudiǎnr kūzào.",
+      "meaning": {
+        "vi": "Nội dung quyển sách này hơi khô khan.",
+        "en": "The content of this book is a bit dry."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0806",
+    "hanzi": "啦",
+    "pinyin": "la",
+    "meaning": {
+      "vi": "nhé; nhé nha; rồi đấy (trợ từ ngữ khí)",
+      "en": "modal particle indicating exclamation or friendliness (fusion of 了 and 啊)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "别生气啦，我们一起去吃饭吧。",
+      "pinyin": "Bié shēngqì la, wǒmen yìqǐ qù chīfàn ba.",
+      "meaning": {
+        "vi": "Đừng giận nữa nhé, chúng ta cùng đi ăn cơm đi.",
+        "en": "Don't be angry anymore; let's go eat together."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0807",
+    "hanzi": "落",
+    "pinyin": "là",
+    "meaning": {
+      "vi": "bỏ sót; để quên; tụt lại phía sau",
+      "en": "to leave behind; to forget; to omit; to fall behind"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我出门太急，把钥匙落在家里了。",
+      "pinyin": "Wǒ chūmén tài jí, bǎ yàoshi là zài jiāli le.",
+      "meaning": {
+        "vi": "Tôi ra ngoài vội quá, để quên chìa khóa ở nhà rồi.",
+        "en": "I left in such a hurry that I left my keys at home."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0808",
+    "hanzi": "赖",
+    "pinyin": "lài",
+    "meaning": {
+      "vi": "quỵt; chối; dựa dẫm; đổ lỗi",
+      "en": "to renege; to deny; to rely on; to blame"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "明明是你弄坏的，别想赖在我头上。",
+      "pinyin": "Míngmíng shì nǐ nònghuài de, bié xiǎng lài zài wǒ tóu shang.",
+      "meaning": {
+        "vi": "Rõ ràng là bạn làm hỏng, đừng hòng đổ lỗi cho tôi.",
+        "en": "You clearly broke it; don't try to blame it on me."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0809",
+    "hanzi": "来临",
+    "pinyin": "láilín",
+    "meaning": {
+      "vi": "đến gần; kéo đến",
+      "en": "to arrive; to approach; to come"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "春天来临了，公园里的花都开了。",
+      "pinyin": "Chūntiān láilín le, gōngyuán li de huā dōu kāi le.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, hoa trong công viên đều đã nở.",
+        "en": "Spring has arrived, and all the flowers in the park have bloomed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0810",
+    "hanzi": "来往",
+    "pinyin": "láiwǎng",
+    "meaning": {
+      "vi": "qua lại; giao thiệp",
+      "en": "to come and go; contact; dealings"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们两家多年来一直保持来往。",
+      "pinyin": "Wǒmen liǎng jiā duō nián lái yìzhí bǎochí láiwǎng.",
+      "meaning": {
+        "vi": "Hai nhà chúng tôi nhiều năm qua vẫn luôn giữ quan hệ qua lại.",
+        "en": "Our two families have stayed in touch for many years."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0811",
+    "hanzi": "辣椒",
+    "pinyin": "làjiāo",
+    "meaning": {
+      "vi": "ớt",
+      "en": "chili pepper; hot pepper"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他吃不了辣，做菜时别放辣椒。",
+      "pinyin": "Tā chībuliǎo là, zuòcài shí bié fàng làjiāo.",
+      "meaning": {
+        "vi": "Anh ấy không ăn được cay, lúc nấu ăn đừng cho ớt.",
+        "en": "He can't eat spicy food, so don't add chili pepper when cooking."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0812",
+    "hanzi": "拦",
+    "pinyin": "lán",
+    "meaning": {
+      "vi": "chặn; ngăn cản",
+      "en": "to block; to stop; to intercept"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "警察在路口拦住了一辆超速的车。",
+      "pinyin": "Jǐngchá zài lùkǒu lánzhù le yí liàng chāosù de chē.",
+      "meaning": {
+        "vi": "Cảnh sát đã chặn một chiếc xe chạy quá tốc độ ở ngã tư.",
+        "en": "The police stopped a speeding car at the intersection."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0813",
+    "hanzi": "栏",
+    "pinyin": "lán",
+    "meaning": {
+      "vi": "lan can; cột mục; chuyên mục",
+      "en": "railing; fence; column (in a newspaper)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请在表格的备注栏里写上电话号码。",
+      "pinyin": "Qǐng zài biǎogé de bèizhù lán li xiě shang diànhuà hàomǎ.",
+      "meaning": {
+        "vi": "Vui lòng ghi số điện thoại vào mục ghi chú của biểu mẫu.",
+        "en": "Please write your phone number in the remarks column of the form."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0814",
+    "hanzi": "烂",
+    "pinyin": "làn",
+    "meaning": {
+      "vi": "thối; nát; nhừ; tệ",
+      "en": "rotten; mushy; worn out; terrible"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "天气太热，桌上的香蕉很快烂了。",
+      "pinyin": "Tiānqì tài rè, zhuō shang de xiāngjiāo hěn kuài làn le.",
+      "meaning": {
+        "vi": "Thời tiết nóng quá, nải chuối trên bàn rất nhanh bị hỏng.",
+        "en": "The weather is too hot, and the bananas on the table quickly rotted."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0815",
+    "hanzi": "狼",
+    "pinyin": "láng",
+    "meaning": {
+      "vi": "sói; chó sói",
+      "en": "wolf"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "夜晚的草原上偶尔能听到狼的叫声。",
+      "pinyin": "Yèwǎn de cǎoyuán shang ǒu'ěr néng tīngdào láng de jiàoshēng.",
+      "meaning": {
+        "vi": "Trên thảo nguyên ban đêm thỉnh thoảng có thể nghe thấy tiếng sói hú.",
+        "en": "At night on the grassland, you can occasionally hear the howling of wolves."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0816",
+    "hanzi": "朗读",
+    "pinyin": "lǎngdú",
+    "meaning": {
+      "vi": "đọc to; đọc diễn cảm",
+      "en": "to read aloud"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师请小明站起来朗读这篇课文。",
+      "pinyin": "Lǎoshī qǐng Xiǎomíng zhàn qǐlái lǎngdú zhè piān kèwén.",
+      "meaning": {
+        "vi": "Cô giáo mời Tiểu Minh đứng lên đọc to bài khóa này.",
+        "en": "The teacher asked Xiaoming to stand up and read the text aloud."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0817",
+    "hanzi": "兰花",
+    "pinyin": "lánhuā",
+    "meaning": {
+      "vi": "hoa lan",
+      "en": "orchid"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "阳台上养着几盆漂亮的兰花。",
+      "pinyin": "Yángtái shang yǎngzhe jǐ pén piàoliang de lánhuā.",
+      "meaning": {
+        "vi": "Trên ban công trồng mấy chậu hoa lan rất đẹp.",
+        "en": "There are several pots of pretty orchids on the balcony."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0818",
+    "hanzi": "牢",
+    "pinyin": "láo",
+    "meaning": {
+      "vi": "nhà giam; chắc chắn; bền chặt",
+      "en": "prison; firm; secure"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个结打得很牢，不容易松开。",
+      "pinyin": "Zhège jié dǎ de hěn láo, bù róngyì sōngkāi.",
+      "meaning": {
+        "vi": "Nút thắt này buộc rất chắc, không dễ tuột đâu.",
+        "en": "This knot is tied very tightly and won't come loose easily."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0819",
+    "hanzi": "劳动力",
+    "pinyin": "láodònglì",
+    "meaning": {
+      "vi": "lực lượng lao động; sức lao động",
+      "en": "labor force; workforce; labor"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "当地工厂需要大量年轻的劳动力。",
+      "pinyin": "Dāngdì gōngchǎng xūyào dàliàng niánqīng de láodònglì.",
+      "meaning": {
+        "vi": "Nhà máy ở địa phương cần rất nhiều lao động trẻ.",
+        "en": "The local factory needs a large young workforce."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0820",
+    "hanzi": "老实",
+    "pinyin": "lǎoshi",
+    "meaning": {
+      "vi": "thật thà; chất phác; ngoan ngoãn",
+      "en": "honest; well-behaved; naive"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他为人很老实，从不说谎话。",
+      "pinyin": "Tā wéirén hěn lǎoshi, cóng bù shuō huǎnghuà.",
+      "meaning": {
+        "vi": "Anh ấy sống rất thật thà, chưa bao giờ nói dối.",
+        "en": "He is a very honest person and never tells lies."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0821",
+    "hanzi": "老鼠",
+    "pinyin": "lǎoshǔ",
+    "meaning": {
+      "vi": "chuột",
+      "en": "mouse; rat"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "厨房里昨晚好像进了一只老鼠。",
+      "pinyin": "Chúfáng li zuówǎn hǎoxiàng jìn le yì zhī lǎoshǔ.",
+      "meaning": {
+        "vi": "Tối qua hình như có một con chuột vào trong bếp.",
+        "en": "It seems a mouse got into the kitchen last night."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0822",
+    "hanzi": "老太太",
+    "pinyin": "lǎotàitai",
+    "meaning": {
+      "vi": "bà cụ; bà lão",
+      "en": "old lady; elderly woman"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我扶着那位老太太过了马路。",
+      "pinyin": "Wǒ fúzhe nà wèi lǎotàitai guò le mǎlù.",
+      "meaning": {
+        "vi": "Tôi đã dìu bà cụ đó qua đường.",
+        "en": "I helped that old lady cross the street."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0823",
+    "hanzi": "雷",
+    "pinyin": "léi",
+    "meaning": {
+      "vi": "sấm; mìn",
+      "en": "thunder; mine"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "天黑了，外面开始打雷下雨了。",
+      "pinyin": "Tiān hēi le, wàimiàn kāishǐ dǎléi xiàyǔ le.",
+      "meaning": {
+        "vi": "Trời tối rồi, bên ngoài bắt đầu có sấm và mưa.",
+        "en": "It's gotten dark, and it has started thundering and raining outside."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0824",
+    "hanzi": "类别",
+    "pinyin": "lèibié",
+    "meaning": {
+      "vi": "loại; hạng mục; phân loại",
+      "en": "category; class; type"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "超市里的商品按照类别摆放整齐。",
+      "pinyin": "Chāoshì li de shāngpǐn ànzhào lèibié bǎifàng zhěngqí.",
+      "meaning": {
+        "vi": "Hàng hóa trong siêu thị được xếp gọn gàng theo từng loại.",
+        "en": "The goods in the supermarket are neatly arranged by category."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0825",
+    "hanzi": "乐于",
+    "pinyin": "lèyú",
+    "meaning": {
+      "vi": "sẵn lòng; vui lòng",
+      "en": "to be happy to; to be willing to"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "小王非常乐于帮助身边的同事。",
+      "pinyin": "Xiǎowáng fēicháng lèyú bāngzhù shēnbiān de tóngshì.",
+      "meaning": {
+        "vi": "Tiểu Vương rất sẵn lòng giúp đỡ các đồng nghiệp bên cạnh.",
+        "en": "Xiaowang is always happy to help the colleagues around him."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0826",
+    "hanzi": "立",
+    "pinyin": "lì",
+    "meaning": {
+      "vi": "đứng; lập; dựng lên",
+      "en": "to stand; to establish; to set up"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "门口立着一块提醒注意安全的牌子。",
+      "pinyin": "Ménkǒu lìzhe yí kuài tíxǐng zhùyì ānquán de páizi.",
+      "meaning": {
+        "vi": "Trước cổng có dựng một tấm biển nhắc nhở chú ý an toàn.",
+        "en": "A sign reminding people to be careful stands at the entrance."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0827",
+    "hanzi": "粒",
+    "pinyin": "lì",
+    "meaning": {
+      "vi": "hạt; viên (lượng từ)",
+      "en": "grain; granule; measure word for small round things"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "碗里连一粒米也没有剩下。",
+      "pinyin": "Wǎn li lián yí lì mǐ yě méiyǒu shèngxià.",
+      "meaning": {
+        "vi": "Trong bát đến một hạt cơm cũng không còn sót lại.",
+        "en": "Not even a single grain of rice was left in the bowl."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0828",
+    "hanzi": "理",
+    "pinyin": "lǐ",
+    "meaning": {
+      "vi": "lý lẽ; để ý tới; sắp xếp, xử lý",
+      "en": "reason; logic; to pay attention to; to put in order"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他还在生我的气，今天都不理我。",
+      "pinyin": "Tā hái zài shēng wǒ de qì, jīntiān dōu bù lǐ wǒ.",
+      "meaning": {
+        "vi": "Anh ấy vẫn đang giận tôi, hôm nay chẳng thèm để ý đến tôi.",
+        "en": "He's still mad at me and hasn't paid any attention to me all day."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0829",
+    "hanzi": "晾",
+    "pinyin": "liàng",
+    "meaning": {
+      "vi": "phơi; để nguội",
+      "en": "to air-dry; to hang out to dry"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "洗完衣服记得拿到阳台去晾。",
+      "pinyin": "Xǐ wán yīfu jìde ná dào yángtái qù liàng.",
+      "meaning": {
+        "vi": "Giặt xong quần áo nhớ mang ra ban công phơi nhé.",
+        "en": "Remember to take the clothes out to the balcony to dry after washing them."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0830",
+    "hanzi": "两岸",
+    "pinyin": "liǎng'àn",
+    "meaning": {
+      "vi": "hai bờ; hai bên bờ",
+      "en": "both sides (of a river or strait); cross-strait"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这条河的两岸种满了绿色的大树。",
+      "pinyin": "Zhè tiáo hé de liǎng'àn zhòngmǎn le lǜsè de dàshù.",
+      "meaning": {
+        "vi": "Hai bờ con sông này trồng đầy những cây xanh lớn.",
+        "en": "Both banks of this river are lined with big green trees."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0831",
+    "hanzi": "两极",
+    "pinyin": "liǎngjí",
+    "meaning": {
+      "vi": "hai cực",
+      "en": "two poles; two extremes"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "地球的南北两极终年都非常寒冷。",
+      "pinyin": "Dìqiú de nánběi liǎngjí zhōngnián dōu fēicháng hánlěng.",
+      "meaning": {
+        "vi": "Hai cực Nam và Bắc của Trái Đất quanh năm đều rất lạnh.",
+        "en": "The Earth's North and South Poles are extremely cold all year round."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0832",
+    "hanzi": "联合国",
+    "pinyin": "Liánhéguó",
+    "meaning": {
+      "vi": "Liên Hợp Quốc",
+      "en": "United Nations"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "联合国每年都会召开国际会议。",
+      "pinyin": "Liánhéguó měinián dōu huì zhàokāi guójì huìyì.",
+      "meaning": {
+        "vi": "Liên Hợp Quốc hằng năm đều tổ chức các hội nghị quốc tế.",
+        "en": "The United Nations holds international conferences every year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0833",
+    "hanzi": "链接",
+    "pinyin": "liànjiē",
+    "meaning": {
+      "vi": "liên kết; đường dẫn",
+      "en": "link; hyperlink; to link"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请把网页链接发到我的邮箱里。",
+      "pinyin": "Qǐng bǎ wǎngyè liànjiē fā dào wǒ de yóuxiāng li.",
+      "meaning": {
+        "vi": "Vui lòng gửi đường dẫn trang web vào email của tôi.",
+        "en": "Please send the web link to my email."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0834",
+    "hanzi": "联网",
+    "pinyin": "liánwǎng",
+    "meaning": {
+      "vi": "kết nối mạng; nối mạng",
+      "en": "to connect to the Internet; to network"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这台新电视可以自动联网看电影。",
+      "pinyin": "Zhè tái xīn diànshì kěyǐ zìdòng liánwǎng kàn diànyǐng.",
+      "meaning": {
+        "vi": "Chiếc tivi mới này có thể tự động kết nối mạng để xem phim.",
+        "en": "This new TV can automatically connect to the internet to watch movies."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0835",
+    "hanzi": "联想",
+    "pinyin": "liánxiǎng",
+    "meaning": {
+      "vi": "liên tưởng",
+      "en": "to associate (in thought); association"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这首歌总能让我联想到童年时光。",
+      "pinyin": "Zhè shǒu gē zǒng néng ràng wǒ liánxiǎng dào tóngnián shíguāng.",
+      "meaning": {
+        "vi": "Bài hát này luôn khiến tôi liên tưởng đến quãng thời gian tuổi thơ.",
+        "en": "This song always reminds me of my childhood days."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0836",
+    "hanzi": "料",
+    "pinyin": "liào",
+    "meaning": {
+      "vi": "nguyên liệu; vật liệu; gia vị; dự đoán; liệu",
+      "en": "material; ingredient; stuff; to expect; to anticipate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这道菜的味道好，全靠料放得准。",
+      "pinyin": "Zhè dào cài de wèidào hǎo, quán kào liào fàng de zhǔn.",
+      "meaning": {
+        "vi": "Món này ngon hoàn toàn nhờ nêm gia vị chuẩn.",
+        "en": "This dish tastes good all because the seasonings were added just right."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0837",
+    "hanzi": "理财",
+    "pinyin": "lǐcái",
+    "meaning": {
+      "vi": "quản lý tài chính",
+      "en": "to manage finances; financial management"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "年轻人应该早一点学会合理理财。",
+      "pinyin": "Niánqīngrén yīnggāi zǎo yìdiǎn xuéhuì hélǐ lǐcái.",
+      "meaning": {
+        "vi": "Người trẻ nên sớm học cách quản lý tài chính hợp lý.",
+        "en": "Young people should learn to manage their finances wisely early on."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0838",
+    "hanzi": "立场",
+    "pinyin": "lìchǎng",
+    "meaning": {
+      "vi": "lập trường; quan điểm",
+      "en": "position; stand; standpoint"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他在会上清楚地表达了自己的立场。",
+      "pinyin": "Tā zài huì shang qīngchu de biǎodá le zìjǐ de lìchǎng.",
+      "meaning": {
+        "vi": "Trong cuộc họp, anh ấy đã bày tỏ rõ ràng lập trường của mình.",
+        "en": "He clearly expressed his position at the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0839",
+    "hanzi": "力度",
+    "pinyin": "lìdù",
+    "meaning": {
+      "vi": "mức độ; cường độ; lực độ",
+      "en": "strength; intensity; vigor"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "政府正在加大环境保护的力度。",
+      "pinyin": "Zhèngfǔ zhèngzài jiādà huánjìng bǎohù de lìdù.",
+      "meaning": {
+        "vi": "Chính phủ đang tăng cường mức độ bảo vệ môi trường.",
+        "en": "The government is stepping up efforts to protect the environment."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0840",
+    "hanzi": "历经",
+    "pinyin": "lìjīng",
+    "meaning": {
+      "vi": "trải qua; kinh qua",
+      "en": "to go through; to experience; to endure"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座古城历经了数百年的风雨。",
+      "pinyin": "Zhè zuò gǔchéng lìjīng le shù bǎi nián de fēngyǔ.",
+      "meaning": {
+        "vi": "Thành cổ này đã trải qua hàng trăm năm gió mưa.",
+        "en": "This ancient city has weathered hundreds of years of storms."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0841",
+    "hanzi": "理科",
+    "pinyin": "lǐkē",
+    "meaning": {
+      "vi": "khối tự nhiên; ngành khoa học tự nhiên",
+      "en": "science track; natural sciences"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "哥哥数学很好，高中选了理科。",
+      "pinyin": "Gēge shùxué hěn hǎo, gāozhōng xuǎn le lǐkē.",
+      "meaning": {
+        "vi": "Anh trai học toán rất giỏi, lên cấp ba đã chọn khối tự nhiên.",
+        "en": "My older brother is great at math and chose the science track in high school."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0842",
+    "hanzi": "淋",
+    "pinyin": "lín",
+    "meaning": {
+      "vi": "dầm (mưa); bị ướt; dội",
+      "en": "to get drenched; to pour over"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他忘带伞了，结果淋了一身雨。",
+      "pinyin": "Tā wàng dài sǎn le, jiéguǒ lín le yì shēn yǔ.",
+      "meaning": {
+        "vi": "Anh ấy quên mang ô nên bị dầm mưa ướt hết người.",
+        "en": "He forgot his umbrella and ended up getting drenched in the rain."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0843",
+    "hanzi": "凌晨",
+    "pinyin": "língchén",
+    "meaning": {
+      "vi": "rạng sáng; sáng sớm",
+      "en": "early hours of the morning; before dawn"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "爸爸今天凌晨三点就出发去机场了。",
+      "pinyin": "Bàba jīntiān língchén sān diǎn jiù chūfā qù jīchǎng le.",
+      "meaning": {
+        "vi": "Bố tôi hôm nay ba giờ sáng đã xuất phát đi sân bay rồi.",
+        "en": "Dad left for the airport at three in the morning today."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0844",
+    "hanzi": "历年",
+    "pinyin": "lìnián",
+    "meaning": {
+      "vi": "nhiều năm qua; qua các năm",
+      "en": "over the years; past years"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师整理了历年的考试题目给我们。",
+      "pinyin": "Lǎoshī zhěnglǐ le lìnián de kǎoshì tímù gěi wǒmen.",
+      "meaning": {
+        "vi": "Thầy giáo đã tổng hợp đề thi các năm trước đưa cho chúng tôi.",
+        "en": "The teacher compiled past years' exam questions for us."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0845",
+    "hanzi": "理念",
+    "pinyin": "lǐniàn",
+    "meaning": {
+      "vi": "quan niệm; lý niệm; triết lý",
+      "en": "idea; concept; philosophy"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们一直坚持绿色发展的理念。",
+      "pinyin": "Wǒmen yìzhí jiānchí lǜsè fāzhǎn de lǐniàn.",
+      "meaning": {
+        "vi": "Chúng tôi luôn kiên trì quan niệm phát triển xanh.",
+        "en": "We have always upheld the philosophy of green development."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0846",
+    "hanzi": "流程",
+    "pinyin": "liúchéng",
+    "meaning": {
+      "vi": "quy trình",
+      "en": "process; procedure; workflow"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "新员工需要尽快熟悉工作流程。",
+      "pinyin": "Xīn yuángōng xūyào jǐnkuài shúxī gōngzuò liúchéng.",
+      "meaning": {
+        "vi": "Nhân viên mới cần nhanh chóng làm quen với quy trình làm việc.",
+        "en": "New employees need to get familiar with the workflow as soon as possible."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0847",
+    "hanzi": "流动",
+    "pinyin": "liúdòng",
+    "meaning": {
+      "vi": "lưu thông; lưu động; di chuyển",
+      "en": "to flow; mobile; to circulate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "打开窗户能让房间里的空气流动。",
+      "pinyin": "Dǎkāi chuānghu néng ràng fángjiān li de kōngqì liúdòng.",
+      "meaning": {
+        "vi": "Mở cửa sổ sẽ giúp không khí trong phòng lưu thông.",
+        "en": "Opening the window lets the air circulate in the room."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0848",
+    "hanzi": "浏览器",
+    "pinyin": "liúlǎnqì",
+    "meaning": {
+      "vi": "trình duyệt (web)",
+      "en": "web browser"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请更新你的浏览器后再打开网站。",
+      "pinyin": "Qǐng gēngxīn nǐ de liúlǎnqì hòu zài dǎkāi wǎngzhàn.",
+      "meaning": {
+        "vi": "Hãy cập nhật trình duyệt của bạn rồi mới mở trang web nhé.",
+        "en": "Please update your browser before opening the website."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0849",
+    "hanzi": "流量",
+    "pinyin": "liúliàng",
+    "meaning": {
+      "vi": "lưu lượng (dữ liệu, khách, dòng chảy)",
+      "en": "data traffic; flow rate; foot traffic"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "看视频太费手机流量了，连无线网吧。",
+      "pinyin": "Kàn shìpín tài fèi shǒujī liúliàng le, lián wúxiànwǎng ba.",
+      "meaning": {
+        "vi": "Xem video tốn dung lượng di động quá, kết nối Wi-Fi đi.",
+        "en": "Watching videos uses too much mobile data; connect to Wi-Fi instead."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0850",
+    "hanzi": "流入",
+    "pinyin": "liúrù",
+    "meaning": {
+      "vi": "chảy vào; đổ vào",
+      "en": "to flow into; to pour into"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这条小河最终流入了东边的大海。",
+      "pinyin": "Zhè tiáo xiǎohé zuìzhōng liúrù le dōngbiān de dàhǎi.",
+      "meaning": {
+        "vi": "Con sông nhỏ này cuối cùng chảy ra vùng biển phía đông.",
+        "en": "This small river eventually flows into the sea to the east."
+      }
+    }
+  }
+]

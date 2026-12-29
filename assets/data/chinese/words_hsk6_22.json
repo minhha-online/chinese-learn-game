@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_1051",
+    "hanzi": "亲属",
+    "pinyin": "qīnshǔ",
+    "meaning": {
+      "vi": "họ hàng; người thân thích",
+      "en": "relative; family member; kinsfolk"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她有很多亲属住在北京。",
+      "pinyin": "Tā yǒu hěn duō qīnshǔ zhù zài Běijīng.",
+      "meaning": {
+        "vi": "Cô ấy có rất nhiều họ hàng sống ở Bắc Kinh.",
+        "en": "She has many relatives living in Beijing."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1052",
+    "hanzi": "欺骗",
+    "pinyin": "qīpiàn",
+    "meaning": {
+      "vi": "lừa gạt; lừa dối",
+      "en": "to deceive; to cheat; to fool"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他从来不欺骗自己的朋友。",
+      "pinyin": "Tā cónglái bù qīpiàn zìjǐ de péngyou.",
+      "meaning": {
+        "vi": "Anh ấy chưa bao giờ lừa dối bạn bè của mình.",
+        "en": "He never deceives his own friends."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1053",
+    "hanzi": "齐全",
+    "pinyin": "qíquán",
+    "meaning": {
+      "vi": "đầy đủ; toàn vẹn",
+      "en": "complete; all in readiness; well-equipped"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家酒店的设备非常齐全。",
+      "pinyin": "Zhè jiā jiǔdiàn de shèbèi fēicháng qíquán.",
+      "meaning": {
+        "vi": "Trang thiết bị của khách sạn này rất đầy đủ.",
+        "en": "The facilities at this hotel are very complete."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1054",
+    "hanzi": "启示",
+    "pinyin": "qǐshì",
+    "meaning": {
+      "vi": "gợi ý; sự khai sáng; truyền cảm hứng",
+      "en": "enlightenment; revelation; inspiration; to enlighten"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个故事给了我很大的启示。",
+      "pinyin": "Zhège gùshi gěi le wǒ hěn dà de qǐshì.",
+      "meaning": {
+        "vi": "Câu chuyện này đã cho tôi một bài học gợi mở rất lớn.",
+        "en": "This story gave me a great deal of inspiration."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1055",
+    "hanzi": "启事",
+    "pinyin": "qǐshì",
+    "meaning": {
+      "vi": "thông báo; mẩu rao tin",
+      "en": "notice; public announcement"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "报纸上登了一则招聘启事。",
+      "pinyin": "Bàozhǐ shàng dēng le yì zé zhāopìn qǐshì.",
+      "meaning": {
+        "vi": "Trên báo đăng một mẩu thông báo tuyển dụng.",
+        "en": "A job recruitment notice was published in the newspaper."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1056",
+    "hanzi": "气体",
+    "pinyin": "qìtǐ",
+    "meaning": {
+      "vi": "chất khí; khí",
+      "en": "gas"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种工厂会排放有害气体。",
+      "pinyin": "Zhè zhǒng gōngchǎng huì páifàng yǒuhài qìtǐ.",
+      "meaning": {
+        "vi": "Loại nhà máy này thải ra khí độc hại.",
+        "en": "This kind of factory emits harmful gases."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1057",
+    "hanzi": "求",
+    "pinyin": "qiú",
+    "meaning": {
+      "vi": "cầu xin; tìm kiếm; yêu cầu",
+      "en": "to beg; to request; to seek; to strive for"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我求你再给我一次机会吧。",
+      "pinyin": "Wǒ qiú nǐ zài gěi wǒ yí cì jīhuì ba.",
+      "meaning": {
+        "vi": "Tôi cầu xin bạn cho tôi thêm một cơ hội nữa đi.",
+        "en": "I beg you to give me one more chance."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1058",
+    "hanzi": "求婚",
+    "pinyin": "qiúhūn",
+    "meaning": {
+      "vi": "cầu hôn",
+      "en": "to propose marriage"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他在海边向女朋友求婚了。",
+      "pinyin": "Tā zài hǎibiān xiàng nǚpéngyou qiúhūn le.",
+      "meaning": {
+        "vi": "Anh ấy đã cầu hôn bạn gái ở bờ biển.",
+        "en": "He proposed to his girlfriend by the beach."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1059",
+    "hanzi": "求救",
+    "pinyin": "qiújiù",
+    "meaning": {
+      "vi": "cầu cứu; kêu cứu",
+      "en": "to call for help; to ask for rescue"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "登山队员向救援队发出求救信号。",
+      "pinyin": "Dēngshān duìyuán xiàng jiùyuánduì fāchū qiújiù xìnhào.",
+      "meaning": {
+        "vi": "Thành viên đội leo núi gửi tín hiệu cầu cứu đến đội cứu hộ.",
+        "en": "The mountaineer sent a distress signal to the rescue team."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1060",
+    "hanzi": "求职",
+    "pinyin": "qiúzhí",
+    "meaning": {
+      "vi": "xin việc; tìm việc",
+      "en": "to apply for a job; to seek employment"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "毕业前他准备了好几份求职简历。",
+      "pinyin": "Bìyè qián tā zhǔnbèi le hǎo jǐ fèn qiúzhí jiǎnlì.",
+      "meaning": {
+        "vi": "Trước khi tốt nghiệp, anh ấy đã chuẩn bị mấy bản hồ sơ xin việc.",
+        "en": "Before graduating, he prepared several job resumes."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1061",
+    "hanzi": "求助",
+    "pinyin": "qiúzhù",
+    "meaning": {
+      "vi": "nhờ giúp đỡ; cầu cứu",
+      "en": "to ask for help; to seek assistance"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "迷路后我们马上向警察求助。",
+      "pinyin": "Mílù hòu wǒmen mǎshàng xiàng jǐngchá qiúzhù.",
+      "meaning": {
+        "vi": "Sau khi bị lạc đường, chúng tôi lập tức nhờ cảnh sát giúp đỡ.",
+        "en": "After getting lost, we immediately asked the police for help."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1062",
+    "hanzi": "期望",
+    "pinyin": "qīwàng",
+    "meaning": {
+      "vi": "kỳ vọng; mong đợi",
+      "en": "to expect; expectation; hope"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "父母对他的未来充满了期望。",
+      "pinyin": "Fùmǔ duì tā de wèilái chōngmǎn le qīwàng.",
+      "meaning": {
+        "vi": "Bố mẹ tràn đầy kỳ vọng vào tương lai của anh ấy.",
+        "en": "His parents are full of expectations for his future."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1063",
+    "hanzi": "气味",
+    "pinyin": "qìwèi",
+    "meaning": {
+      "vi": "mùi; mùi vị",
+      "en": "smell; odor; scent"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "厨房里传来一股奇怪的气味。",
+      "pinyin": "Chúfáng lǐ chuánlái yì gǔ qíguài de qìwèi.",
+      "meaning": {
+        "vi": "Từ trong bếp bay ra một mùi rất lạ.",
+        "en": "A strange smell came from the kitchen."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1064",
+    "hanzi": "期限",
+    "pinyin": "qīxiàn",
+    "meaning": {
+      "vi": "thời hạn; kỳ hạn",
+      "en": "time limit; deadline; term"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请注意食品包装上的有效期限。",
+      "pinyin": "Qǐng zhùyì shípǐn bāozhuāng shàng de yǒuxiào qīxiàn.",
+      "meaning": {
+        "vi": "Xin chú ý hạn sử dụng trên bao bì thực phẩm.",
+        "en": "Please check the expiration date on the food packaging."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1065",
+    "hanzi": "起源",
+    "pinyin": "qǐyuán",
+    "meaning": {
+      "vi": "nguồn gốc; bắt nguồn từ",
+      "en": "origin; to originate from"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种茶文化起源于中国南方。",
+      "pinyin": "Zhè zhǒng chá wénhuà qǐyuán yú Zhōngguó nánfāng.",
+      "meaning": {
+        "vi": "Văn hóa trà này bắt nguồn từ miền Nam Trung Quốc.",
+        "en": "This kind of tea culture originated in southern China."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1066",
+    "hanzi": "气质",
+    "pinyin": "qìzhì",
+    "meaning": {
+      "vi": "khí chất; phong thái",
+      "en": "temperament; disposition; air; bearing"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她穿着长裙，很有优雅的气质。",
+      "pinyin": "Tā chuān zhe chángqún, hěn yǒu yōuyǎ de qìzhì.",
+      "meaning": {
+        "vi": "Cô ấy mặc váy dài, toát lên khí chất rất thanh lịch.",
+        "en": "Wearing a long dress, she has a very graceful air."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1067",
+    "hanzi": "棋子",
+    "pinyin": "qízǐ",
+    "meaning": {
+      "vi": "quân cờ",
+      "en": "chess piece; checker"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他小心翼翼地摆好每一颗棋子。",
+      "pinyin": "Tā xiǎoxīn yìyì de bǎihǎo měi yì kē qízǐ.",
+      "meaning": {
+        "vi": "Anh ấy cẩn thận xếp ngay ngắn từng quân cờ.",
+        "en": "He carefully placed every chess piece in position."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1068",
+    "hanzi": "曲",
+    "pinyin": "qǔ",
+    "meaning": {
+      "vi": "khúc nhạc; giai điệu",
+      "en": "tune; melody; song"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这首乐曲听起来非常优美。",
+      "pinyin": "Zhè shǒu yuèqǔ tīng qǐlái fēicháng yōuměi.",
+      "meaning": {
+        "vi": "Bản nhạc này nghe rất du dương.",
+        "en": "This piece of music sounds very graceful."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1069",
+    "hanzi": "娶",
+    "pinyin": "qǔ",
+    "meaning": {
+      "vi": "cưới (vợ)",
+      "en": "to marry (take a wife)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "哥哥打算明年春天娶女朋友回家。",
+      "pinyin": "Gēge dǎsuàn míngnián chūntiān qǔ nǚpéngyou huí jiā.",
+      "meaning": {
+        "vi": "Anh trai dự định mùa xuân năm sau cưới bạn gái về nhà.",
+        "en": "My older brother plans to marry his girlfriend next spring."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1070",
+    "hanzi": "券",
+    "pinyin": "quàn",
+    "meaning": {
+      "vi": "phiếu; vé; thẻ ưu đãi",
+      "en": "ticket; voucher; coupon"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我昨天在店里领了一张优惠券。",
+      "pinyin": "Wǒ zuótiān zài diàn lǐ lǐng le yì zhāng yōuhuìquàn.",
+      "meaning": {
+        "vi": "Hôm qua tôi đã nhận một phiếu giảm giá ở cửa hàng.",
+        "en": "Yesterday I got a discount coupon at the store."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1071",
+    "hanzi": "圈",
+    "pinyin": "quān",
+    "meaning": {
+      "vi": "vòng; nhóm; khoanh tròn",
+      "en": "circle; ring; social circle; to circle"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师用红笔把重点词圈起来了。",
+      "pinyin": "Lǎoshī yòng hóngbǐ bǎ zhòngdiǎn cí quān qǐlái le.",
+      "meaning": {
+        "vi": "Cô giáo dùng bút đỏ khoanh tròn các từ trọng điểm lại.",
+        "en": "The teacher circled the key words with a red pen."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1072",
+    "hanzi": "全程",
+    "pinyin": "quánchéng",
+    "meaning": {
+      "vi": "toàn bộ quá trình; cả chặng đường",
+      "en": "the whole journey; throughout; full process"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他全程参加了这次国际会议。",
+      "pinyin": "Tā quánchéng cānjiā le zhè cì guójì huìyì.",
+      "meaning": {
+        "vi": "Anh ấy đã tham dự toàn bộ hội nghị quốc tế lần này.",
+        "en": "He attended the entire international conference."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1073",
+    "hanzi": "权力",
+    "pinyin": "quánlì",
+    "meaning": {
+      "vi": "quyền lực; quyền hạn",
+      "en": "power; authority"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "任何人都不能随便滥用权力。",
+      "pinyin": "Rènhé rén dōu bù néng suíbiàn lànyòng quánlì.",
+      "meaning": {
+        "vi": "Bất kỳ ai cũng không được tùy tiện lạm dụng quyền lực.",
+        "en": "No one may casually abuse power."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1074",
+    "hanzi": "取代",
+    "pinyin": "qǔdài",
+    "meaning": {
+      "vi": "thay thế",
+      "en": "to replace; to supersede"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "电子支付正在慢慢取代现金。",
+      "pinyin": "Diànzǐ zhīfù zhèngzài mànmàn qǔdài xiànjīn.",
+      "meaning": {
+        "vi": "Thanh toán điện tử đang dần thay thế tiền mặt.",
+        "en": "Electronic payment is gradually replacing cash."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1075",
+    "hanzi": "渠道",
+    "pinyin": "qúdào",
+    "meaning": {
+      "vi": "kênh; mương dẫn nước",
+      "en": "channel; medium; irrigation ditch"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们要通过正规渠道购买商品。",
+      "pinyin": "Wǒmen yào tōngguò zhèngguī qúdào gòumǎi shāngpǐn.",
+      "meaning": {
+        "vi": "Chúng ta cần mua hàng qua các kênh chính thống.",
+        "en": "We should buy products through official channels."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1076",
+    "hanzi": "确立",
+    "pinyin": "quèlì",
+    "meaning": {
+      "vi": "xác lập; thiết lập",
+      "en": "to establish; to fix"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "新学期开始了，她确立了新目标。",
+      "pinyin": "Xīn xuéqī kāishǐ le, tā quèlì le xīn mùbiāo.",
+      "meaning": {
+        "vi": "Học kỳ mới bắt đầu rồi, cô ấy đã xác lập mục tiêu mới.",
+        "en": "The new semester has begun, and she established a new goal."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1077",
+    "hanzi": "缺陷",
+    "pinyin": "quēxiàn",
+    "meaning": {
+      "vi": "khuyết điểm; thiếu sót; khiếm khuyết",
+      "en": "defect; flaw; shortcoming"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这台机器有一个明显的设计缺陷。",
+      "pinyin": "Zhè tái jīqì yǒu yígè míngxiǎn de shèjì quēxiàn.",
+      "meaning": {
+        "vi": "Cái máy này có một khuyết điểm thiết kế rõ rệt.",
+        "en": "This machine has an obvious design flaw."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1078",
+    "hanzi": "区分",
+    "pinyin": "qūfēn",
+    "meaning": {
+      "vi": "phân biệt; phân chia",
+      "en": "to distinguish; to differentiate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "你必须学会区分真话和假话。",
+      "pinyin": "Nǐ bìxū xuéhuì qūfēn zhēnhuà hé jiǎhuà.",
+      "meaning": {
+        "vi": "Bạn phải học cách phân biệt lời thật và lời giả.",
+        "en": "You must learn to distinguish truth from lies."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1079",
+    "hanzi": "群众",
+    "pinyin": "qúnzhòng",
+    "meaning": {
+      "vi": "quần chúng; đông đảo người dân",
+      "en": "the masses; the public; general population"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个政策得到了广大群众的支持。",
+      "pinyin": "Zhège zhèngcè dédào le guǎngdà qúnzhòng de zhīchí.",
+      "meaning": {
+        "vi": "Chính sách này đã nhận được sự ủng hộ của đông đảo quần chúng.",
+        "en": "This policy won the support of the general public."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1080",
+    "hanzi": "趣味",
+    "pinyin": "qùwèi",
+    "meaning": {
+      "vi": "tính thú vị; hứng thú; thị hiếu",
+      "en": "interest; delight; taste; fun"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师用有趣的故事增加课堂趣味。",
+      "pinyin": "Lǎoshī yòng yǒuqù de gùshi zēngjiā kètáng qùwèi.",
+      "meaning": {
+        "vi": "Thầy giáo dùng những câu chuyện hay để tăng tính thú vị cho tiết học.",
+        "en": "The teacher uses interesting stories to add fun to the class."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1081",
+    "hanzi": "染",
+    "pinyin": "rǎn",
+    "meaning": {
+      "vi": "nhuộm; lây nhiễm",
+      "en": "to dye; to catch (a disease); to be infected with"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "妈妈把白衣服染成了浅蓝色。",
+      "pinyin": "Māma bǎ bái yīfu rǎnchéng le qiǎn lánsè.",
+      "meaning": {
+        "vi": "Mẹ đã nhuộm chiếc áo trắng thành màu xanh nhạt.",
+        "en": "Mom dyed the white shirt light blue."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1082",
+    "hanzi": "燃料",
+    "pinyin": "ránliào",
+    "meaning": {
+      "vi": "nhiên liệu",
+      "en": "fuel"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "科学家正在研究更环保的燃料。",
+      "pinyin": "Kēxuéjiā zhèngzài yánjiū gèng huánbǎo de ránliào.",
+      "meaning": {
+        "vi": "Các nhà khoa học đang nghiên cứu loại nhiên liệu thân thiện với môi trường hơn.",
+        "en": "Scientists are researching more eco-friendly fuels."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1083",
+    "hanzi": "热点",
+    "pinyin": "rèdiǎn",
+    "meaning": {
+      "vi": "điểm nóng; chủ đề nóng",
+      "en": "hot spot; hot topic; trending issue"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "垃圾分类成了大家讨论的热点。",
+      "pinyin": "Lājī fēnlèi chéng le dàjiā tǎolùn de rèdiǎn.",
+      "meaning": {
+        "vi": "Phân loại rác đã trở thành chủ đề nóng được mọi người thảo luận.",
+        "en": "Waste sorting has become a hot topic of discussion."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1084",
+    "hanzi": "热度",
+    "pinyin": "rèdù",
+    "meaning": {
+      "vi": "mức độ quan tâm; độ nóng",
+      "en": "heat; popularity; level of attention"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部电影的热度一直很高。",
+      "pinyin": "Zhè bù diànyǐng de rèdù yìzhí hěn gāo.",
+      "meaning": {
+        "vi": "Sức nóng của bộ phim này vẫn luôn rất cao.",
+        "en": "The popularity of this movie has remained very high."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1085",
+    "hanzi": "热门",
+    "pinyin": "rèmén",
+    "meaning": {
+      "vi": "phổ biến; được ưa chuộng; nổi tiếng",
+      "en": "popular; in high demand; trending"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "人工智能是现在最热门的专业。",
+      "pinyin": "Réngōng zhìnéng shì xiànzài zuì rèmén de zhuānyè.",
+      "meaning": {
+        "vi": "Trí tuệ nhân tạo là ngành học đang được ưa chuộng nhất hiện nay.",
+        "en": "Artificial intelligence is currently the most popular major."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1086",
+    "hanzi": "认错",
+    "pinyin": "rèncuò",
+    "meaning": {
+      "vi": "nhận lỗi",
+      "en": "to admit one's mistake; to apologize"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "做错了事就应该勇敢地认错。",
+      "pinyin": "Zuòcuò le shì jiù yīnggāi yǒnggǎn de rèncuò.",
+      "meaning": {
+        "vi": "Làm sai chuyện gì thì nên dũng cảm nhận lỗi.",
+        "en": "If you make a mistake, you should bravely admit it."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1087",
+    "hanzi": "认定",
+    "pinyin": "rèndìng",
+    "meaning": {
+      "vi": "xác định; nhận định; cho rằng chắc chắn",
+      "en": "to determine; to firmly believe; to identify as"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "警方最终认定这是一场意外事故。",
+      "pinyin": "Jǐngfāng zuìzhōng rèndìng zhè shì yì chǎng yìwài shìgù.",
+      "meaning": {
+        "vi": "Cảnh sát cuối cùng xác định đây là một vụ tai nạn ngoài ý muốn.",
+        "en": "The police eventually determined that it was an accident."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1088",
+    "hanzi": "仍旧",
+    "pinyin": "réngjiù",
+    "meaning": {
+      "vi": "vẫn; vẫn như cũ",
+      "en": "still; as before; yet"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "虽然天气很冷，他仍旧坚持跑步。",
+      "pinyin": "Suīrán tiānqì hěn lěng, tā réngjiù jiānchí pǎobù.",
+      "meaning": {
+        "vi": "Tuy trời rất lạnh nhưng anh ấy vẫn kiên trì chạy bộ.",
+        "en": "Although the weather is very cold, he still persists in jogging."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1089",
+    "hanzi": "人工智能",
+    "pinyin": "réngōngzhìnéng",
+    "meaning": {
+      "vi": "trí tuệ nhân tạo",
+      "en": "artificial intelligence (AI)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "人工智能已经改变了我们的生活。",
+      "pinyin": "Réngōngzhìnéng yǐjīng gǎibiàn le wǒmen de shēnghuó.",
+      "meaning": {
+        "vi": "Trí tuệ nhân tạo đã thay đổi cuộc sống của chúng ta.",
+        "en": "Artificial intelligence has already changed our lives."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1090",
+    "hanzi": "人家",
+    "pinyin": "rénjia",
+    "meaning": {
+      "vi": "người ta; người khác",
+      "en": "other people; others; they; I (used informally)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "别拿人家的东西，要先问一下。",
+      "pinyin": "Bié ná rénjia de dōngxi, yào xiān wèn yíxià.",
+      "meaning": {
+        "vi": "Đừng lấy đồ của người ta, phải hỏi trước một tiếng.",
+        "en": "Don't take other people's things; ask first."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1091",
+    "hanzi": "人均",
+    "pinyin": "rénjūn",
+    "meaning": {
+      "vi": "bình quân đầu người",
+      "en": "per capita; average per person"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "近年来大家的人均收入提高了。",
+      "pinyin": "Jìnnián lái dàjiā de rénjūn shōurù tígāo le.",
+      "meaning": {
+        "vi": "Những năm gần đây thu nhập bình quân đầu người của mọi người đã tăng lên.",
+        "en": "In recent years, everyone's per capita income has risen."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1092",
+    "hanzi": "认可",
+    "pinyin": "rènkě",
+    "meaning": {
+      "vi": "công nhận; chấp thuận",
+      "en": "to approve; to recognize; to accept"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他的努力终于得到了大家的认可。",
+      "pinyin": "Tā de nǔlì zhōngyú dédào le dàjiā de rènkě.",
+      "meaning": {
+        "vi": "Nỗ lực của anh ấy cuối cùng đã được mọi người công nhận.",
+        "en": "His efforts finally gained everyone's recognition."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1093",
+    "hanzi": "人山人海",
+    "pinyin": "rénshān-rénhǎi",
+    "meaning": {
+      "vi": "đông nghịt; người đông như nêm",
+      "en": "huge crowds of people; a sea of people"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "国庆节那天，广场上人山人海。",
+      "pinyin": "Guóqìngjié nà tiān, guǎngchǎng shàng rénshān-rénhǎi.",
+      "meaning": {
+        "vi": "Ngày Quốc khánh hôm đó, trên quảng trường đông nghịt người.",
+        "en": "On National Day, the square was packed with huge crowds."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1094",
+    "hanzi": "人士",
+    "pinyin": "rénshì",
+    "meaning": {
+      "vi": "nhân sĩ; giới; người trong ngành",
+      "en": "public figure; personage; insider; people (of a field)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "很多专业人士参加了这次讨论。",
+      "pinyin": "Hěn duō zhuānyè rénshì cānjiā le zhè cì tǎolùn.",
+      "meaning": {
+        "vi": "Rất nhiều chuyên gia trong ngành đã tham gia cuộc thảo luận này.",
+        "en": "Many professionals took part in this discussion."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1095",
+    "hanzi": "人事",
+    "pinyin": "rénshì",
+    "meaning": {
+      "vi": "nhân sự",
+      "en": "personnel; human resources"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "有关调动的事请直接联系人事部。",
+      "pinyin": "Yǒuguān diàodòng de shì qǐng zhíjiē liánxì rénshìbù.",
+      "meaning": {
+        "vi": "Chuyện liên quan đến điều chuyển công tác xin liên hệ trực tiếp bộ phận nhân sự.",
+        "en": "For matters regarding transfers, please contact the HR department directly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1096",
+    "hanzi": "忍受",
+    "pinyin": "rěnshòu",
+    "meaning": {
+      "vi": "chịu đựng",
+      "en": "to bear; to endure; to tolerate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我实在无法忍受这里的噪音。",
+      "pinyin": "Wǒ shízài wúfǎ rěnshòu zhèlǐ de zàoyīn.",
+      "meaning": {
+        "vi": "Tôi thật sự không thể chịu đựng nổi tiếng ồn ở đây.",
+        "en": "I really cannot stand the noise here."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1097",
+    "hanzi": "认同",
+    "pinyin": "rèntóng",
+    "meaning": {
+      "vi": "đồng tình; công nhận; tán thành",
+      "en": "to identify with; to agree with; to endorse"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大家都非常认同她的这个观点。",
+      "pinyin": "Dàjiā dōu fēicháng rèntóng tā de zhège guāndiǎn.",
+      "meaning": {
+        "vi": "Mọi người đều rất đồng tình với quan điểm này của cô ấy.",
+        "en": "Everyone strongly agrees with this viewpoint of hers."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1098",
+    "hanzi": "人为",
+    "pinyin": "rénwéi",
+    "meaning": {
+      "vi": "do con người gây ra; nhân tạo",
+      "en": "man-made; artificial; human-caused"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这次停电并不是人为原因造成的。",
+      "pinyin": "Zhè cì tíngdiàn bìng bú shì rénwéi yuányīn zàochéng de.",
+      "meaning": {
+        "vi": "Lần mất điện này không phải do con người gây ra.",
+        "en": "This power outage was not caused by human error."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1099",
+    "hanzi": "人行道",
+    "pinyin": "rénxíngdào",
+    "meaning": {
+      "vi": "vỉa hè; lối dành cho người đi bộ",
+      "en": "sidewalk; footpath; pedestrian walkway"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "为了安全，行人请走人行道。",
+      "pinyin": "Wèile ānquán, xíngrén qǐng zǒu rénxíngdào.",
+      "meaning": {
+        "vi": "Để đảm bảo an toàn, người đi bộ xin hãy đi trên vỉa hè.",
+        "en": "For safety, pedestrians please use the sidewalk."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1100",
+    "hanzi": "认知",
+    "pinyin": "rènzhī",
+    "meaning": {
+      "vi": "nhận thức",
+      "en": "cognition; perception; to cognize"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "多读书能帮助我们提升认知能力。",
+      "pinyin": "Duō dúshū néng bāngzhù wǒmen tíshēng rènzhī nénglì.",
+      "meaning": {
+        "vi": "Đọc nhiều sách giúp chúng ta nâng cao năng lực nhận thức.",
+        "en": "Reading more books helps us improve our cognitive ability."
+      }
+    }
+  }
+]

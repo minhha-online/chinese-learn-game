@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1751",
+    "hanzi": "花样",
+    "pinyin": "huāyàng",
+    "meaning": {
+      "vi": "kiểu cách; mẫu mã; trò mới",
+      "en": "variety; pattern; trick"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家面包店的甜点花样特别多。",
+      "pinyin": "Zhè jiā miànbāodiàn de tiándiǎn huāyàng tèbié duō.",
+      "meaning": {
+        "vi": "Món tráng miệng của tiệm bánh này có rất nhiều kiểu dáng.",
+        "en": "This bakery offers a huge variety of desserts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1752",
+    "hanzi": "华裔",
+    "pinyin": "huáyì",
+    "meaning": {
+      "vi": "người gốc Hoa",
+      "en": "person of Chinese descent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位获奖作家是一位华裔女性。",
+      "pinyin": "Nà wèi huòjiǎng zuòjiā shì yí wèi huáyì nǚxìng.",
+      "meaning": {
+        "vi": "Nữ tác giả đoạt giải đó là một phụ nữ gốc Hoa.",
+        "en": "That award-winning author is a woman of Chinese descent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1753",
+    "hanzi": "话语",
+    "pinyin": "huàyǔ",
+    "meaning": {
+      "vi": "lời nói; ngôn từ; tiếng nói",
+      "en": "words; remarks; discourse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她温柔的话语让人感到很安心。",
+      "pinyin": "Tā wēnróu de huàyǔ ràng rén gǎndào hěn ānxīn.",
+      "meaning": {
+        "vi": "Những lời nói dịu dàng của cô ấy khiến người ta thấy rất yên lòng.",
+        "en": "Her gentle words make people feel very reassured."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1754",
+    "hanzi": "互补",
+    "pinyin": "hùbǔ",
+    "meaning": {
+      "vi": "bổ sung cho nhau",
+      "en": "complementary; to complement each other"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们俩的性格正好互相弥补、彼此互补。",
+      "pinyin": "Wǒmen liǎ de xìnggé zhènghǎo hùxiāng míbǔ, bǐcǐ hùbǔ.",
+      "meaning": {
+        "vi": "Tính cách của hai chúng tôi vừa hay bù đắp và bổ sung cho nhau.",
+        "en": "Our two personalities just happen to complement each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1755",
+    "hanzi": "呼唤",
+    "pinyin": "hūhuàn",
+    "meaning": {
+      "vi": "gọi; kêu gọi",
+      "en": "to call out to; to appeal for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "全世界人民都在呼唤和平。",
+      "pinyin": "Quánshìjiè rénmín dōu zài hūhuàn hépíng.",
+      "meaning": {
+        "vi": "Nhân dân toàn thế giới đều đang kêu gọi hòa bình.",
+        "en": "People around the world are calling for peace."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1756",
+    "hanzi": "毁",
+    "pinyin": "huǐ",
+    "meaning": {
+      "vi": "phá hủy; làm hỏng",
+      "en": "to destroy; to ruin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一场大火毁掉了他多年的心血。",
+      "pinyin": "Yì chǎng dàhuǒ huǐ diào le tā duōnián de xīnxuè.",
+      "meaning": {
+        "vi": "Một trận hỏa hoạn lớn đã thiêu rụi tâm huyết nhiều năm của ông ấy.",
+        "en": "A big fire destroyed his years of hard work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1757",
+    "hanzi": "回避",
+    "pinyin": "huíbì",
+    "meaning": {
+      "vi": "tránh né; lảng tránh",
+      "en": "to avoid; to evade; to recuse oneself"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是刻意回避这个敏感问题。",
+      "pinyin": "Tā zǒngshì kèyì huíbì zhège mǐngǎn wèntí.",
+      "meaning": {
+        "vi": "Anh ấy luôn cố tình lảng tránh vấn đề nhạy cảm này.",
+        "en": "He always deliberately avoids this sensitive issue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1758",
+    "hanzi": "会场",
+    "pinyin": "huìchǎng",
+    "meaning": {
+      "vi": "hội trường; địa điểm họp",
+      "en": "conference venue; meeting hall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工作人员正在认真布置会场。",
+      "pinyin": "Gōngzuò rényuán zhèngzài rènzhēn bùzhì huìchǎng.",
+      "meaning": {
+        "vi": "Nhân viên đang chăm chú bố trí hội trường.",
+        "en": "The staff are carefully setting up the meeting venue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1759",
+    "hanzi": "回归",
+    "pinyin": "huíguī",
+    "meaning": {
+      "vi": "quay về; trở lại",
+      "en": "to return; to revert to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过调整，生活终于回归正轨。",
+      "pinyin": "Jīngguò tiáozhěng, shēnghuó zhōngyú huíguī zhèngguǐ.",
+      "meaning": {
+        "vi": "Sau khi điều chỉnh, cuộc sống cuối cùng cũng trở lại đúng quỹ đạo.",
+        "en": "After adjustments, life finally returned to normal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1760",
+    "hanzi": "回合",
+    "pinyin": "huíhé",
+    "meaning": {
+      "vi": "hiệp; lượt (trận đấu); vòng",
+      "en": "round; bout; turn"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两位选手第一回合打成了平手。",
+      "pinyin": "Liǎng wèi xuǎnshǒu dì-yī huíhé dǎchéng le píngshǒu.",
+      "meaning": {
+        "vi": "Hai tuyển thủ hòa nhau ở hiệp đầu tiên.",
+        "en": "The two contestants tied in the first round."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1761",
+    "hanzi": "汇合",
+    "pinyin": "huìhé",
+    "meaning": {
+      "vi": "hợp lại; hội tụ",
+      "en": "to converge; to meet up; to join forces"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两条小河在山谷里汇合了。",
+      "pinyin": "Liǎng tiáo xiǎohé zài shāngǔ lǐ huìhé le.",
+      "meaning": {
+        "vi": "Hai con suối nhỏ hợp lại trong thung lũng.",
+        "en": "The two small rivers converge in the valley."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1762",
+    "hanzi": "悔恨",
+    "pinyin": "huǐhèn",
+    "meaning": {
+      "vi": "hối hận; ân hận",
+      "en": "remorse; deep regret"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她为自己当初的冲动深深悔恨。",
+      "pinyin": "Tā wèi zìjǐ dāngchū de chōngdòng shēnshēn huǐhèn.",
+      "meaning": {
+        "vi": "Cô ấy vô cùng ân hận vì sự bốc đồng ban đầu của mình.",
+        "en": "She deeply regrets her earlier impulsiveness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1763",
+    "hanzi": "毁坏",
+    "pinyin": "huǐhuài",
+    "meaning": {
+      "vi": "phá hỏng; phá hoại",
+      "en": "to damage; to destroy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风毁坏了路边的许多树木。",
+      "pinyin": "Táifēng huǐhuài le lùbiān de xǔduō shùmù.",
+      "meaning": {
+        "vi": "Cơn bão đã làm hỏng rất nhiều cây cối ven đường.",
+        "en": "The typhoon damaged many trees along the road."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1764",
+    "hanzi": "辉煌",
+    "pinyin": "huīhuáng",
+    "meaning": {
+      "vi": "huy hoàng; rực rỡ",
+      "en": "brilliant; glorious; splendid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们团队取得了辉煌的成就。",
+      "pinyin": "Tāmen tuánduì qǔdé le huīhuáng de chéngjiù.",
+      "meaning": {
+        "vi": "Đội ngũ của họ đã đạt được những thành tựu rực rỡ.",
+        "en": "Their team achieved brilliant accomplishments."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1765",
+    "hanzi": "挥霍",
+    "pinyin": "huīhuò",
+    "meaning": {
+      "vi": "phung phí; tiêu xài hoang phí",
+      "en": "to squander; to spend extravagantly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人不应该随意挥霍时间和金钱。",
+      "pinyin": "Niánqīngrén bù yīnggāi suíyì huīhuò shíjiān hé jīnqián.",
+      "meaning": {
+        "vi": "Người trẻ không nên tùy tiện phung phí thời gian và tiền bạc.",
+        "en": "Young people should not recklessly squander time and money."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1766",
+    "hanzi": "汇集",
+    "pinyin": "huìjí",
+    "meaning": {
+      "vi": "tập hợp; gom lại",
+      "en": "to gather; to collect; to compile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本书汇集了许多实用例句。",
+      "pinyin": "Zhè běn shū huìjí le xǔduō shíyòng lìjù.",
+      "meaning": {
+        "vi": "Cuốn sách này tập hợp rất nhiều câu ví dụ thiết thực.",
+        "en": "This book compiles many practical example sentences."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1767",
+    "hanzi": "汇聚",
+    "pinyin": "huìjù",
+    "meaning": {
+      "vi": "tụ lại; hội tụ",
+      "en": "to converge; to gather together"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家的目光都汇聚在舞台中央。",
+      "pinyin": "Dàjiā de mùguāng dōu huìjù zài wǔtái zhōngyāng.",
+      "meaning": {
+        "vi": "Ánh mắt của mọi người đều đổ dồn về giữa sân khấu.",
+        "en": "Everyone's gaze converged on the center of the stage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1768",
+    "hanzi": "回馈",
+    "pinyin": "huíkuì",
+    "meaning": {
+      "vi": "đền đáp; tri ân",
+      "en": "to give back; to repay; to reward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家店常搞活动回馈老顾客。",
+      "pinyin": "Zhè jiā diàn cháng gǎo huódòng huíkuì lǎo gùkè.",
+      "meaning": {
+        "vi": "Cửa hàng này thường tổ chức chương trình tri ân khách quen.",
+        "en": "This store often holds promotions to reward loyal customers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1769",
+    "hanzi": "贿赂",
+    "pinyin": "huìlù",
+    "meaning": {
+      "vi": "hối lộ; tiền hối lộ",
+      "en": "to bribe; bribe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他严词拒绝了对方的贿赂。",
+      "pinyin": "Tā yáncí jùjué le duìfāng de huìlù.",
+      "meaning": {
+        "vi": "Ông ấy đã thẳng thừng từ chối tiền hối lộ của đối phương.",
+        "en": "He sternly refused the other party's bribe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1770",
+    "hanzi": "回落",
+    "pinyin": "huíluò",
+    "meaning": {
+      "vi": "hạ xuống; giảm trở lại",
+      "en": "to fall back; to drop back down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下过雨后，白天的气温明显回落。",
+      "pinyin": "Xià guò yǔ hòu, báitiān de qìwēn míngxiǎn huíluò.",
+      "meaning": {
+        "vi": "Sau cơn mưa, nhiệt độ ban ngày giảm xuống rõ rệt.",
+        "en": "After the rain, the daytime temperature noticeably dropped back down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1771",
+    "hanzi": "会面",
+    "pinyin": "huìmiàn",
+    "meaning": {
+      "vi": "gặp mặt",
+      "en": "to meet face to face"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两位负责人约定周五下午会面。",
+      "pinyin": "Liǎng wèi fùzérén yuēdìng zhōuwǔ xiàwǔ huìmiàn.",
+      "meaning": {
+        "vi": "Hai người phụ trách hẹn gặp mặt vào chiều thứ Sáu.",
+        "en": "The two leaders arranged to meet on Friday afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1772",
+    "hanzi": "毁灭",
+    "pinyin": "huǐmiè",
+    "meaning": {
+      "vi": "tiêu diệt; hủy diệt hoàn toàn",
+      "en": "to destroy completely; to perish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "战争给这座古城带来了毁灭性打击。",
+      "pinyin": "Zhànzhēng gěi zhè zuò gǔchéng dàilái le huǐmièxìng dǎjī.",
+      "meaning": {
+        "vi": "Chiến tranh đã giáng một đòn hủy diệt xuống thành phố cổ này.",
+        "en": "The war dealt a devastating blow to this ancient city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1773",
+    "hanzi": "回升",
+    "pinyin": "huíshēng",
+    "meaning": {
+      "vi": "tăng trở lại; ấm lên lại",
+      "en": "to rise again; to rebound"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天到了，气温慢慢回升。",
+      "pinyin": "Chūntiān dào le, qìwēn mànmàn huíshēng.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, nhiệt độ đang dần tăng trở lại.",
+        "en": "Spring has arrived, and the temperature is slowly rising again."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1774",
+    "hanzi": "绘声绘色",
+    "pinyin": "huìshēng-huìsè",
+    "meaning": {
+      "vi": "miêu tả sinh động như thật",
+      "en": "vivid and lifelike (in description or narration)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷把过去的经历讲得绘声绘色。",
+      "pinyin": "Yéye bǎ guòqù de jīnglì jiǎng de huìshēng-huìsè.",
+      "meaning": {
+        "vi": "Ông nội kể lại những trải nghiệm ngày xưa vô cùng sinh động.",
+        "en": "Grandpa recounted his past experiences vividly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1775",
+    "hanzi": "回首",
+    "pinyin": "huíshǒu",
+    "meaning": {
+      "vi": "ngoảnh lại; nhìn lại (quá khứ)",
+      "en": "to look back; to recall the past"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "回首往事，她心里充满了感激。",
+      "pinyin": "Huíshǒu wǎngshì, tā xīnli chōngmǎn le gǎnjī.",
+      "meaning": {
+        "vi": "Nhìn lại chuyện đã qua, lòng cô ấy tràn đầy biết ơn.",
+        "en": "Looking back on the past, her heart was filled with gratitude."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1776",
+    "hanzi": "会谈",
+    "pinyin": "huìtán",
+    "meaning": {
+      "vi": "hội đàm; đàm phán",
+      "en": "talks; formal discussion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方代表举行了友好的会谈。",
+      "pinyin": "Shuāngfāng dàibiǎo jǔxíng le yǒuhǎo de huìtán.",
+      "meaning": {
+        "vi": "Đại diện hai bên đã tiến hành cuộc hội đàm hữu nghị.",
+        "en": "Representatives of both sides held friendly talks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1777",
+    "hanzi": "回味",
+    "pinyin": "huíwèi",
+    "meaning": {
+      "vi": "dư vị; ngẫm lại để thấy hay",
+      "en": "aftertaste; to savor in retrospect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次旅行让人久久回味。",
+      "pinyin": "Zhè cì lǚxíng ràng rén jiǔjiǔ huíwèi.",
+      "meaning": {
+        "vi": "Chuyến du lịch này khiến người ta nhớ mãi không thôi.",
+        "en": "This trip left a lingering, unforgettable impression."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1778",
+    "hanzi": "会晤",
+    "pinyin": "huìwù",
+    "meaning": {
+      "vi": "gặp gỡ (trang trọng); hội kiến",
+      "en": "to meet (usually formal or official)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国领导人昨天在首都举行会晤。",
+      "pinyin": "Liǎng guó lǐngdǎorén zuótiān zài shǒudū jǔxíng huìwù.",
+      "meaning": {
+        "vi": "Lãnh đạo hai nước hôm qua đã hội kiến tại thủ đô.",
+        "en": "The two countries' leaders held a meeting in the capital yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1779",
+    "hanzi": "挥舞",
+    "pinyin": "huīwǔ",
+    "meaning": {
+      "vi": "vung; vẫy",
+      "en": "to wave; to brandish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们站在路边兴奋地挥舞小旗。",
+      "pinyin": "Háizimen zhàn zài lùbiān xīngfèn de huīwǔ xiǎoqí.",
+      "meaning": {
+        "vi": "Lũ trẻ đứng bên đường hào hứng vẫy những lá cờ nhỏ.",
+        "en": "The children stood by the road excitedly waving small flags."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1780",
+    "hanzi": "回想",
+    "pinyin": "huíxiǎng",
+    "meaning": {
+      "vi": "hồi tưởng; nhớ lại",
+      "en": "to recall; to think back on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他努力回想昨晚发生的细节。",
+      "pinyin": "Tā nǔlì huíxiǎng zuówǎn fāshēng de xìjié.",
+      "meaning": {
+        "vi": "Anh ấy cố gắng nhớ lại những chi tiết đã xảy ra tối qua.",
+        "en": "He tried hard to recall the details of what happened last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1781",
+    "hanzi": "会意",
+    "pinyin": "huìyì",
+    "meaning": {
+      "vi": "hiểu ngầm; hiểu ý",
+      "en": "to catch on; knowingly; understanding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两人相视一笑，立刻会意了。",
+      "pinyin": "Liǎng rén xiāngshì yí xiào, lìkè huìyì le.",
+      "meaning": {
+        "vi": "Hai người nhìn nhau mỉm cười, lập tức hiểu ý nhau.",
+        "en": "The two exchanged a smile and immediately understood each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1782",
+    "hanzi": "回忆录",
+    "pinyin": "huíyìlù",
+    "meaning": {
+      "vi": "hồi ký",
+      "en": "memoir; autobiography"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老先生正在写自己的回忆录。",
+      "pinyin": "Zhè wèi lǎo xiānsheng zhèngzài xiě zìjǐ de huíyìlù.",
+      "meaning": {
+        "vi": "Vị lão niên này đang viết cuốn hồi ký của mình.",
+        "en": "This elderly gentleman is writing his own memoir."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1783",
+    "hanzi": "回应",
+    "pinyin": "huíyìng",
+    "meaning": {
+      "vi": "đáp lại; phản hồi",
+      "en": "to respond; response"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司很快回应了客户的合理建议。",
+      "pinyin": "Gōngsī hěn kuài huíyìng le kèhù de hélǐ jiànyì.",
+      "meaning": {
+        "vi": "Công ty nhanh chóng phản hồi đề xuất hợp lý của khách hàng.",
+        "en": "The company quickly responded to the customer's reasonable suggestion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1784",
+    "hanzi": "会诊",
+    "pinyin": "huìzhěn",
+    "meaning": {
+      "vi": "hội chẩn (y khoa)",
+      "en": "medical consultation (by multiple doctors)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医院安排了几位专家一起会诊。",
+      "pinyin": "Yīyuàn ānpái le jǐ wèi zhuānjiā yìqǐ huìzhěn.",
+      "meaning": {
+        "vi": "Bệnh viện đã sắp xếp vài chuyên gia cùng hội chẩn.",
+        "en": "The hospital arranged for several specialists to hold a joint consultation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1785",
+    "hanzi": "绘制",
+    "pinyin": "huìzhì",
+    "meaning": {
+      "vi": "vẽ (bản đồ, biểu đồ); phác họa",
+      "en": "to draw; to chart; to map"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "设计师为新书绘制了精美的插图。",
+      "pinyin": "Shèjìshī wèi xīnshū huìzhì le jīngměi de chātú.",
+      "meaning": {
+        "vi": "Nhà thiết kế đã vẽ những bức minh họa tinh xảo cho cuốn sách mới.",
+        "en": "The designer drew exquisite illustrations for the new book."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1786",
+    "hanzi": "呼救",
+    "pinyin": "hūjiù",
+    "meaning": {
+      "vi": "kêu cứu",
+      "en": "to cry for help"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "被困的人大声呼救，很快被发现了。",
+      "pinyin": "Bèi kùn de rén dàshēng hūjiù, hěn kuài bèi fāxiàn le.",
+      "meaning": {
+        "vi": "Người bị mắc kẹt kêu cứu lớn tiếng và nhanh chóng được phát hiện.",
+        "en": "The trapped person cried loudly for help and was soon found."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1787",
+    "hanzi": "忽冷忽热",
+    "pinyin": "hūlěng-hūrè",
+    "meaning": {
+      "vi": "lúc lạnh lúc nóng; thất thường",
+      "en": "hot and cold; fickle; changeable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近天气忽冷忽热，容易感冒。",
+      "pinyin": "Zuìjìn tiānqì hūlěng-hūrè, róngyì gǎnmào.",
+      "meaning": {
+        "vi": "Dạo này thời tiết lúc nóng lúc lạnh, rất dễ bị cảm.",
+        "en": "The weather has been hot and cold lately, making it easy to catch a cold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1788",
+    "hanzi": "狐狸",
+    "pinyin": "húli",
+    "meaning": {
+      "vi": "con cáo",
+      "en": "fox"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "童话里的狐狸总是显得很狡猾。",
+      "pinyin": "Tónghuà lǐ de húli zǒngshì xiǎnde hěn jiǎohuá.",
+      "meaning": {
+        "vi": "Con cáo trong truyện cổ tích luôn tỏ ra rất xảo quyệt.",
+        "en": "The fox in fairy tales always appears very cunning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1789",
+    "hanzi": "护理",
+    "pinyin": "hùlǐ",
+    "meaning": {
+      "vi": "chăm sóc (y tế); điều dưỡng",
+      "en": "to nurse; nursing care"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "护士们细心地护理每一位病人。",
+      "pinyin": "Hùshimen xìxīn de hùlǐ měi yí wèi bìngrén.",
+      "meaning": {
+        "vi": "Các y tá tận tình chăm sóc từng bệnh nhân.",
+        "en": "The nurses carefully take care of every patient."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1790",
+    "hanzi": "胡乱",
+    "pinyin": "húluàn",
+    "meaning": {
+      "vi": "bừa bãi; tùy tiện; lung tung",
+      "en": "carelessly; recklessly; at random"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不清楚事实就不要胡乱猜测。",
+      "pinyin": "Bù qīngchu shìshí jiù bú yào húluàn cāicè.",
+      "meaning": {
+        "vi": "Không rõ sự thật thì đừng đoán mò lung tung.",
+        "en": "Do not guess wildly if you do not know the facts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1791",
+    "hanzi": "昏",
+    "pinyin": "hūn",
+    "meaning": {
+      "vi": "ngất; choáng; tối mờ",
+      "en": "dizzy; to faint; dim"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他发高烧，觉得头昏眼花。",
+      "pinyin": "Tā fā gāoshāo, juéde tóu hūn yǎn huā.",
+      "meaning": {
+        "vi": "Anh ấy sốt cao, cảm thấy đầu óc quay cuồng hoa mắt.",
+        "en": "He has a high fever and feels dizzy and lightheaded."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1792",
+    "hanzi": "荤",
+    "pinyin": "hūn",
+    "meaning": {
+      "vi": "đồ mặn (thịt, cá)",
+      "en": "meat and fish (non-vegetarian food)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他吃素，平时一点儿荤也不沾。",
+      "pinyin": "Tā chī sù, píngshí yìdiǎnr hūn yě bù zhān.",
+      "meaning": {
+        "vi": "Anh ấy ăn chay, bình thường chẳng động đến chút đồ mặn nào.",
+        "en": "He is vegetarian and normally does not touch any meat at all."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1793",
+    "hanzi": "胡闹",
+    "pinyin": "húnào",
+    "meaning": {
+      "vi": "quậy phá; làm bậy; làm càn",
+      "en": "to act foolishly; to fool around; to make trouble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师提醒大家上课时别胡闹。",
+      "pinyin": "Lǎoshī tíxǐng dàjiā shàngkè shí bié húnào.",
+      "meaning": {
+        "vi": "Thầy giáo nhắc nhở mọi người trong giờ học đừng quậy phá.",
+        "en": "The teacher reminded everyone not to fool around in class."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1794",
+    "hanzi": "昏迷",
+    "pinyin": "hūnmí",
+    "meaning": {
+      "vi": "hôn mê",
+      "en": "in a coma; unconscious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "伤者已经昏迷了好几个小时。",
+      "pinyin": "Shāngzhě yǐjīng hūnmí le hǎo jǐ ge xiǎoshí.",
+      "meaning": {
+        "vi": "Người bị thương đã hôn mê mấy tiếng đồng hồ rồi.",
+        "en": "The injured person has been unconscious for several hours."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1795",
+    "hanzi": "婚纱",
+    "pinyin": "hūnshā",
+    "meaning": {
+      "vi": "váy cưới",
+      "en": "wedding dress"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她穿上白色婚纱显得特别漂亮。",
+      "pinyin": "Tā chuān shàng báisè hūnshā xiǎnde tèbié piàoliang.",
+      "meaning": {
+        "vi": "Cô ấy mặc chiếc váy cưới màu trắng trông vô cùng xinh đẹp.",
+        "en": "She looks especially lovely in her white wedding dress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1796",
+    "hanzi": "浑身",
+    "pinyin": "húnshēn",
+    "meaning": {
+      "vi": "toàn thân; khắp người",
+      "en": "all over the body; from head to toe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爬完山后，他浑身都是汗。",
+      "pinyin": "Pá wán shān hòu, tā húnshēn dōu shì hàn.",
+      "meaning": {
+        "vi": "Sau khi leo núi xong, khắp người anh ấy đầm đìa mồ hôi.",
+        "en": "After climbing the mountain, he was covered in sweat from head to toe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1797",
+    "hanzi": "混淆",
+    "pinyin": "hùnxiáo",
+    "meaning": {
+      "vi": "làm lẫn lộn; nhầm lẫn",
+      "en": "to confuse; to mix up; to blur"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "初学者很容易混淆这两个概念。",
+      "pinyin": "Chūxuézhě hěn róngyì hùnxiáo zhè liǎng ge gàiniàn.",
+      "meaning": {
+        "vi": "Người mới học rất dễ nhầm lẫn hai khái niệm này.",
+        "en": "Beginners easily confuse these two concepts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1798",
+    "hanzi": "混浊",
+    "pinyin": "hùnzhuó",
+    "meaning": {
+      "vi": "đục; không trong",
+      "en": "muddy; turbid; murky"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暴雨过后，河水变得很混浊。",
+      "pinyin": "Bàoyǔ guòhòu, héshuǐ biànde hěn hùnzhuó.",
+      "meaning": {
+        "vi": "Sau cơn mưa lớn, nước sông trở nên rất đục.",
+        "en": "After the heavy rain, the river water became very muddy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1799",
+    "hanzi": "豁",
+    "pinyin": "huō",
+    "meaning": {
+      "vi": "toác; rạch; liều",
+      "en": "to slit; to split open; to go all out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了救人，他当时真的豁出去了。",
+      "pinyin": "Wèile jiù rén, tā dāngshí zhēn de huō chūqù le.",
+      "meaning": {
+        "vi": "Để cứu người, lúc đó anh ấy thực sự đã liều mình.",
+        "en": "To save someone, he truly risked everything at that moment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1800",
+    "hanzi": "火爆",
+    "pinyin": "huǒbào",
+    "meaning": {
+      "vi": "nóng; bùng nổ; rất được ưa chuộng",
+      "en": "booming; wildly popular; fiery"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家新开的火锅店生意非常火爆。",
+      "pinyin": "Zhè jiā xīnkāi de huǒguōdiàn shēngyi fēicháng huǒbào.",
+      "meaning": {
+        "vi": "Quán lẩu mới mở này làm ăn vô cùng đông khách.",
+        "en": "This newly opened hot pot restaurant is doing booming business."
+      }
+    }
+  }
+]

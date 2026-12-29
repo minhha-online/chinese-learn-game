@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0151",
+    "hanzi": "备忘录",
+    "pinyin": "bèiwànglù",
+    "meaning": {
+      "vi": "sổ ghi nhớ; bản ghi nhớ",
+      "en": "memo; memorandum; reminder note"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我把明天的会议时间记在备忘录里了。",
+      "pinyin": "Wǒ bǎ míngtiān de huìyì shíjiān jì zài bèiwànglù li le.",
+      "meaning": {
+        "vi": "Tôi đã ghi thời gian cuộc họp ngày mai vào sổ ghi nhớ rồi.",
+        "en": "I noted tomorrow's meeting time in my memo app."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0152",
+    "hanzi": "卑微",
+    "pinyin": "bēiwēi",
+    "meaning": {
+      "vi": "thấp kém; hèn mọn; nhỏ bé",
+      "en": "humble; lowly; insignificant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "无论出身多么卑微，都可以凭努力改变命运。",
+      "pinyin": "Wúlùn chūshēn duōme bēiwēi, dōu kěyǐ píng nǔlì gǎibiàn mìngyùn.",
+      "meaning": {
+        "vi": "Dù xuất thân thấp kém đến đâu, ai cũng có thể nhờ nỗ lực mà thay đổi số phận.",
+        "en": "No matter how humble one's origins are, hard work can change one's destiny."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0153",
+    "hanzi": "背影",
+    "pinyin": "bèiyǐng",
+    "meaning": {
+      "vi": "bóng lưng; dáng người nhìn từ phía sau",
+      "en": "view of someone's back; retreating figure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看着母亲远去的背影，他心里很难过。",
+      "pinyin": "Kànzhe mǔqīn yuǎnqù de bèiyǐng, tā xīnli hěn nánguò.",
+      "meaning": {
+        "vi": "Nhìn bóng lưng mẹ đi xa dần, trong lòng anh ấy rất buồn.",
+        "en": "Watching his mother's retreating figure, he felt very sad."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0154",
+    "hanzi": "备战",
+    "pinyin": "bèizhàn",
+    "meaning": {
+      "vi": "chuẩn bị chiến đấu; tích cực chuẩn bị thi đấu",
+      "en": "to prepare for war; to train hard for a match or exam"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "运动员们正在全力备战明年的比赛。",
+      "pinyin": "Yùndòngyuánmen zhèngzài quánlì bèizhàn míngnián de bǐsài.",
+      "meaning": {
+        "vi": "Các vận động viên đang dốc toàn lực chuẩn bị cho giải đấu năm sau.",
+        "en": "The athletes are going all out to prepare for next year's competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0155",
+    "hanzi": "奔",
+    "pinyin": "bèn",
+    "meaning": {
+      "vi": "lao thẳng tới; đi thẳng về phía",
+      "en": "to head straight for; to rush toward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "会议一开始，经理就直奔主题。",
+      "pinyin": "Huìyì yì kāishǐ, jīnglǐ jiù zhíbèn zhǔtí.",
+      "meaning": {
+        "vi": "Vừa bắt đầu cuộc họp, giám đốc đã đi thẳng vào chủ đề.",
+        "en": "As soon as the meeting started, the manager got straight to the point."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0156",
+    "hanzi": "奔波",
+    "pinyin": "bēnbō",
+    "meaning": {
+      "vi": "chạy ngược xuôi vất vả; bôn ba",
+      "en": "to rush about; to run around tirelessly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了照顾家人，他每天在外四处奔波。",
+      "pinyin": "Wèile zhàogù jiārén, tā měitiān zàiwài sìchù bēnbō.",
+      "meaning": {
+        "vi": "Để chăm lo cho gia đình, ngày nào anh ấy cũng bôn ba khắp nơi bên ngoài.",
+        "en": "To care for his family, he rushes around outside every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0157",
+    "hanzi": "奔驰",
+    "pinyin": "bēnchí",
+    "meaning": {
+      "vi": "chạy nhanh; lao vun vút",
+      "en": "to run quickly; to speed along; to gallop"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "汽车在宽阔的公路上飞快奔驰。",
+      "pinyin": "Qìchē zài kuānkuò de gōnglù shang fēikuài bēnchí.",
+      "meaning": {
+        "vi": "Chiếc ô tô lao vun vút trên con đường rộng lớn.",
+        "en": "The car sped rapidly along the wide highway."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0158",
+    "hanzi": "笨蛋",
+    "pinyin": "bèndàn",
+    "meaning": {
+      "vi": "đồ ngốc; kẻ ngốc (khẩu ngữ)",
+      "en": "fool; idiot (colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你真是个笨蛋，连钥匙都忘了带。",
+      "pinyin": "Nǐ zhēn shì ge bèndàn, lián yàoshi dōu wàngle dài.",
+      "meaning": {
+        "vi": "Cậu đúng là đồ ngốc, đến chìa khóa mà cũng quên mang.",
+        "en": "You're such a fool—you even forgot to bring your keys."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0159",
+    "hanzi": "本分",
+    "pinyin": "běnfèn",
+    "meaning": {
+      "vi": "bổn phận; biết điều, hiền lành",
+      "en": "one's duty; honest and law-abiding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他为人踏实本分，从不占别人便宜。",
+      "pinyin": "Tā wéirén tāshi běnfèn, cóng bù zhàn biérén piányi.",
+      "meaning": {
+        "vi": "Anh ấy sống chân chất và biết điều, chưa bao giờ lợi dụng người khác.",
+        "en": "He is down-to-earth and honest, and never takes advantage of others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0160",
+    "hanzi": "奔赴",
+    "pinyin": "bēnfù",
+    "meaning": {
+      "vi": "lao tới; lên đường tới (vì nhiệm vụ)",
+      "en": "to rush to; to hurry off to (a destination or duty)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "接到消息后，医生们立刻奔赴灾区。",
+      "pinyin": "Jiēdào xiāoxi hòu, yīshēngmen lìkè bēnfù zāiqū.",
+      "meaning": {
+        "vi": "Sau khi nhận được tin, các bác sĩ lập tức lên đường tới vùng thiên tai.",
+        "en": "After receiving the news, the doctors immediately rushed to the disaster area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0161",
+    "hanzi": "蹦",
+    "pinyin": "bèng",
+    "meaning": {
+      "vi": "nhảy bật lên; nhảy cẫng lên",
+      "en": "to jump; to hop; to bounce"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小男孩高兴得从沙发上蹦了起来。",
+      "pinyin": "Xiǎo nánhái gāoxìng de cóng shāfā shang bèng le qǐlái.",
+      "meaning": {
+        "vi": "Cậu bé vui đến mức nhảy bật từ trên ghế sofa lên.",
+        "en": "The little boy jumped up from the sofa in excitement."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0162",
+    "hanzi": "绷",
+    "pinyin": "bēng",
+    "meaning": {
+      "vi": "căng ra; kéo căng; siết chặt",
+      "en": "to stretch tight; to pull taut"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "考试前几天，大家的神经都绷得很紧。",
+      "pinyin": "Kǎoshì qián jǐ tiān, dàjiā de shénjīng dōu bēng de hěn jǐn.",
+      "meaning": {
+        "vi": "Mấy ngày trước kỳ thi, tinh thần ai nấy đều căng như dây đàn.",
+        "en": "A few days before the exam, everyone's nerves were stretched tight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0163",
+    "hanzi": "绷带",
+    "pinyin": "bēngdài",
+    "meaning": {
+      "vi": "băng gạc; băng cuốn vết thương",
+      "en": "bandage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "护士小心地帮他换上了干净的绷带。",
+      "pinyin": "Hùshi xiǎoxīn de bāng tā huànshàng le gānjìng de bēngdài.",
+      "meaning": {
+        "vi": "Y tá cẩn thận giúp anh ấy thay băng gạc sạch.",
+        "en": "The nurse carefully helped him change into a clean bandage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0164",
+    "hanzi": "迸发",
+    "pinyin": "bèngfā",
+    "meaning": {
+      "vi": "bùng phát; bật ra mạnh mẽ",
+      "en": "to burst forth; to gush out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看到观众鼓掌，演员们迸发出更大的热情。",
+      "pinyin": "Kàndào guānzhòng gǔzhǎng, yǎnyuánmen bèngfā chū gèng dà de rèqíng.",
+      "meaning": {
+        "vi": "Thấy khán giả vỗ tay, các diễn viên bùng lên niềm nhiệt huyết lớn hơn nữa.",
+        "en": "Seeing the audience applaud, the actors burst with even greater passion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0165",
+    "hanzi": "崩溃",
+    "pinyin": "bēngkuì",
+    "meaning": {
+      "vi": "sụp đổ (tinh thần, hệ thống)",
+      "en": "to collapse; to break down; to crash"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期加班让他几乎陷入情绪崩溃。",
+      "pinyin": "Chángqī jiābān ràng tā jīhū xiànrù qíngxù bēngkuì.",
+      "meaning": {
+        "vi": "Làm thêm giờ kéo dài khiến anh ấy gần như suy sụp cảm xúc.",
+        "en": "Long-term overtime pushed him to the brink of an emotional breakdown."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0166",
+    "hanzi": "本钱",
+    "pinyin": "běnqián",
+    "meaning": {
+      "vi": "vốn liếng; tiền vốn",
+      "en": "capital; financial base; asset"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "健康的身体是做任何事情的本钱。",
+      "pinyin": "Jiànkāng de shēntǐ shì zuò rènhé shìqing de běnqián.",
+      "meaning": {
+        "vi": "Cơ thể khỏe mạnh là vốn liếng để làm mọi việc.",
+        "en": "Good health is the foundation for doing anything."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0167",
+    "hanzi": "本色",
+    "pinyin": "běnsè",
+    "meaning": {
+      "vi": "bản sắc; bản chất vốn có",
+      "en": "true colors; intrinsic character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "成名以后，他依然保持着谦虚的本色。",
+      "pinyin": "Chéngmíng yǐhòu, tā yīrán bǎochí zhe qiānxū de běnsè.",
+      "meaning": {
+        "vi": "Sau khi nổi tiếng, anh ấy vẫn giữ nguyên bản chất khiêm tốn.",
+        "en": "Even after becoming famous, he still keeps his modest true nature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0168",
+    "hanzi": "本事",
+    "pinyin": "běnshi",
+    "meaning": {
+      "vi": "bản lĩnh; năng lực; tài giỏi",
+      "en": "ability; skill; capability"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "能把这么难的问题解决，他真有本事。",
+      "pinyin": "Néng bǎ zhème nán de wèntí jiějué, tā zhēn yǒu běnshi.",
+      "meaning": {
+        "vi": "Giải quyết được vấn đề khó thế này, anh ấy đúng là rất có bản lĩnh.",
+        "en": "To solve such a hard problem, he really has skill."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0169",
+    "hanzi": "本性",
+    "pinyin": "běnxìng",
+    "meaning": {
+      "vi": "bản tính; bản chất con người",
+      "en": "inherent nature; true character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到利益冲突时，一个人的本性最容易显现。",
+      "pinyin": "Yùdào lìyì chōngtū shí, yí ge rén de běnxìng zuì róngyì xiǎnxiàn.",
+      "meaning": {
+        "vi": "Khi gặp xung đột lợi ích, bản tính của một người dễ bộc lộ nhất.",
+        "en": "When conflicts of interest arise, a person's true nature shows most easily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0170",
+    "hanzi": "本意",
+    "pinyin": "běnyì",
+    "meaning": {
+      "vi": "ý định ban đầu; nghĩa gốc",
+      "en": "original intention; original meaning"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你误会我了，我说话的本意是想帮你。",
+      "pinyin": "Nǐ wùhuì wǒ le, wǒ shuōhuà de běnyì shì xiǎng bāng nǐ.",
+      "meaning": {
+        "vi": "Cậu hiểu lầm tôi rồi, ý định ban đầu của tôi khi nói vậy là muốn giúp cậu.",
+        "en": "You misunderstood me—my original intention was to help you."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0171",
+    "hanzi": "本着",
+    "pinyin": "běnzhe",
+    "meaning": {
+      "vi": "căn cứ vào; dựa trên tinh thần",
+      "en": "in accordance with; based on (a principle)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们本着公平的原则处理这件事。",
+      "pinyin": "Wǒmen běnzhe gōngpíng de yuánzé chǔlǐ zhè jiàn shì.",
+      "meaning": {
+        "vi": "Chúng tôi giải quyết việc này dựa trên nguyên tắc công bằng.",
+        "en": "We handle this matter in accordance with the principle of fairness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0172",
+    "hanzi": "笨重",
+    "pinyin": "bènzhòng",
+    "meaning": {
+      "vi": "nặng nề; cồng kềnh",
+      "en": "heavy and clumsy; bulky"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这台老式机器太笨重了，搬起来很费劲。",
+      "pinyin": "Zhè tái lǎoshì jīqì tài bènzhòng le, bān qǐlái hěn fèijìn.",
+      "meaning": {
+        "vi": "Chiếc máy kiểu cũ này cồng kềnh quá, khuân lên rất tốn sức.",
+        "en": "This old-fashioned machine is too bulky and hard to move."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0173",
+    "hanzi": "笨拙",
+    "pinyin": "bènzhuō",
+    "meaning": {
+      "vi": "vụng về; lóng ngóng",
+      "en": "clumsy; awkward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他第一次学滑冰，动作显得有点笨拙。",
+      "pinyin": "Tā dì-yī cì xué huábīng, dòngzuò xiǎnde yǒudiǎn bènzhuō.",
+      "meaning": {
+        "vi": "Anh ấy lần đầu học trượt băng nên động tác trông hơi vụng về.",
+        "en": "It's his first time learning to ice skate, so his movements look a bit clumsy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0174",
+    "hanzi": "辩",
+    "pinyin": "biàn",
+    "meaning": {
+      "vi": "tranh luận; biện giải",
+      "en": "to argue; to debate; to plead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "事实胜于雄辩，不用再跟他多辩了。",
+      "pinyin": "Shìshí shèngyú xióngbiàn, búyòng zài gēn tā duō biàn le.",
+      "meaning": {
+        "vi": "Sự thật thắng mọi lời hùng biện, không cần tranh cãi nhiều với anh ta nữa.",
+        "en": "Facts speak louder than words; there's no need to argue further with him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0175",
+    "hanzi": "扁",
+    "pinyin": "biǎn",
+    "meaning": {
+      "vi": "dẹt; bẹt",
+      "en": "flat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "纸箱子被重物压扁了，没法继续使用。",
+      "pinyin": "Zhǐxiāngzi bèi zhòngwù yā biǎn le, méifǎ jìxù shǐyòng.",
+      "meaning": {
+        "vi": "Thùng giấy bị vật nặng đè bẹt rồi, không thể tiếp tục dùng được nữa.",
+        "en": "The cardboard box was crushed flat by heavy objects and can't be used anymore."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0176",
+    "hanzi": "辨别",
+    "pinyin": "biànbié",
+    "meaning": {
+      "vi": "phân biệt; nhận biết",
+      "en": "to distinguish; to tell apart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "网上信息真假难辨，我们要学会辨别。",
+      "pinyin": "Wǎngshàng xìnxī zhēnjiǎ nánbiàn, wǒmen yào xuéhuì biànbié.",
+      "meaning": {
+        "vi": "Thông tin trên mạng thật giả khó lường, chúng ta phải học cách phân biệt.",
+        "en": "It's hard to tell true from false online, so we need to learn to distinguish them."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0177",
+    "hanzi": "遍布",
+    "pinyin": "biànbù",
+    "meaning": {
+      "vi": "phân bố khắp nơi; có mặt khắp",
+      "en": "to be spread all over; to be found everywhere"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如今这家品牌的门店已经遍布全国各地。",
+      "pinyin": "Rújīn zhè jiā pǐnpái de méndiàn yǐjīng biànbù quánguó gèdì.",
+      "meaning": {
+        "vi": "Hiện nay cửa hàng của thương hiệu này đã có mặt khắp cả nước.",
+        "en": "Today, this brand's stores are spread all across the country."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0178",
+    "hanzi": "鞭策",
+    "pinyin": "biāncè",
+    "meaning": {
+      "vi": "thúc đẩy; khích lệ; đôn đốc",
+      "en": "to spur on; to urge forward; to encourage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师的鼓励一直鞭策着我不断进步。",
+      "pinyin": "Lǎoshī de gǔlì yìzhí biāncè zhe wǒ búduàn jìnbù.",
+      "meaning": {
+        "vi": "Sự khích lệ của thầy cô luôn thúc đẩy tôi không ngừng tiến bộ.",
+        "en": "The teacher's encouragement keeps spurring me on to improve."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0179",
+    "hanzi": "编程",
+    "pinyin": "biānchéng",
+    "meaning": {
+      "vi": "lập trình",
+      "en": "to program; programming; coding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "越来越多的孩子开始从小学习编程。",
+      "pinyin": "Yuèláiyuè duō de háizi kāishǐ cóngxiǎo xuéxí biānchéng.",
+      "meaning": {
+        "vi": "Ngày càng nhiều trẻ em bắt đầu học lập trình từ nhỏ.",
+        "en": "More and more children are starting to learn programming from a young age."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0180",
+    "hanzi": "贬低",
+    "pinyin": "biǎndī",
+    "meaning": {
+      "vi": "hạ thấp; coi thường; dìm hàng",
+      "en": "to belittle; to disparage; to look down on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不应该通过贬低别人来抬高自己。",
+      "pinyin": "Wǒmen bù yīnggāi tōngguò biǎndī biérén lái táigāo zìjǐ.",
+      "meaning": {
+        "vi": "Chúng ta không nên hạ thấp người khác để nâng cao bản thân.",
+        "en": "We shouldn't elevate ourselves by belittling others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0181",
+    "hanzi": "便饭",
+    "pinyin": "biànfàn",
+    "meaning": {
+      "vi": "bữa cơm đơn giản; bữa ăn đạm bạc",
+      "en": "simple meal; casual dinner"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "改天有空来我家吃顿便饭吧。",
+      "pinyin": "Gǎitiān yǒukòng lái wǒ jiā chī dùn biànfàn ba.",
+      "meaning": {
+        "vi": "Hôm nào rảnh ghé nhà tôi ăn bữa cơm đơn giản nhé.",
+        "en": "Come over to my place for a simple meal when you're free sometime."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0182",
+    "hanzi": "变革",
+    "pinyin": "biàngé",
+    "meaning": {
+      "vi": "cải cách; biến đổi sâu sắc; đổi mới",
+      "en": "to reform; to transform; major change"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "互联网技术带来了深刻的社会变革。",
+      "pinyin": "Hùliánwǎng jìshù dàilái le shēnkè de shèhuì biàngé.",
+      "meaning": {
+        "vi": "Công nghệ internet đã mang lại những biến đổi xã hội sâu sắc.",
+        "en": "Internet technology has brought about profound social transformation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0183",
+    "hanzi": "变更",
+    "pinyin": "biàngēng",
+    "meaning": {
+      "vi": "thay đổi; điều chỉnh (chính thức)",
+      "en": "to alter; to modify (officially)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果需要变更合同内容，必须提前通知。",
+      "pinyin": "Rúguǒ xūyào biàngēng hétong nèiróng, bìxū tíqián tōngzhī.",
+      "meaning": {
+        "vi": "Nếu cần thay đổi nội dung hợp đồng thì phải thông báo trước.",
+        "en": "If the contract needs to be modified, advance notice must be given."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0184",
+    "hanzi": "变故",
+    "pinyin": "biàngù",
+    "meaning": {
+      "vi": "biến cố; sự cố bất ngờ",
+      "en": "unexpected change; unforeseen mishap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家里突然发生变故，他不得不中断学业。",
+      "pinyin": "Jiāli tūrán fāshēng biàngù, tā bùdébù zhōngduàn xuéyè.",
+      "meaning": {
+        "vi": "Gia đình bất ngờ xảy ra biến cố, anh ấy buộc phải gián đoạn việc học.",
+        "en": "Because of a sudden family crisis, he had to pause his studies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0185",
+    "hanzi": "编号",
+    "pinyin": "biānhào",
+    "meaning": {
+      "vi": "đánh số; mã số",
+      "en": "to number; serial number; code number"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把所有档案按照时间顺序统一编号。",
+      "pinyin": "Qǐng bǎ suǒyǒu dàng'àn ànzhào shíjiān shùnxù tǒngyī biānhào.",
+      "meaning": {
+        "vi": "Xin hãy đánh số thống nhất toàn bộ hồ sơ theo thứ tự thời gian.",
+        "en": "Please number all the files uniformly in chronological order."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0186",
+    "hanzi": "辩护",
+    "pinyin": "biànhù",
+    "meaning": {
+      "vi": "bào chữa; biện hộ",
+      "en": "to defend (in court or argument); to speak in defense of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "律师在法庭上为被告进行了有力辩护。",
+      "pinyin": "Lǜshī zài fǎtíng shang wèi bèigào jìnxíng le yǒulì biànhù.",
+      "meaning": {
+        "vi": "Luật sư đã bào chữa đanh thép cho bị cáo trước tòa.",
+        "en": "The lawyer mounted a strong defense for the defendant in court."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0187",
+    "hanzi": "变换",
+    "pinyin": "biànhuàn",
+    "meaning": {
+      "vi": "thay đổi; hoán đổi; chuyển đổi",
+      "en": "to vary; to alternate; to transform"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他试着变换不同的角度来拍摄这座大楼。",
+      "pinyin": "Tā shìzhe biànhuàn bùtóng de jiǎodù lái pāishè zhè zuò dàlóu.",
+      "meaning": {
+        "vi": "Anh ấy thử đổi nhiều góc độ khác nhau để chụp tòa nhà này.",
+        "en": "He tried switching to different angles to photograph the building."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0188",
+    "hanzi": "变幻莫测",
+    "pinyin": "biànhuàn-mòcè",
+    "meaning": {
+      "vi": "biến hóa khôn lường; thay đổi khó lường",
+      "en": "unpredictable; constantly changing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山里的天气变幻莫测，出门记得带雨衣。",
+      "pinyin": "Shānli de tiānqì biànhuàn-mòcè, chūmén jìde dài yǔyī.",
+      "meaning": {
+        "vi": "Thời tiết trong núi thay đổi khó lường, ra ngoài nhớ mang áo mưa.",
+        "en": "The weather in the mountains is unpredictable, so remember to bring a raincoat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0189",
+    "hanzi": "边疆",
+    "pinyin": "biānjiāng",
+    "meaning": {
+      "vi": "biên cương; vùng biên giới xa xôi",
+      "en": "borderland; frontier"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "许多年轻人自愿去边疆地区支教。",
+      "pinyin": "Xǔduō niánqīngrén zìyuàn qù biānjiāng dìqū zhījiào.",
+      "meaning": {
+        "vi": "Nhiều người trẻ tình nguyện đến vùng biên cương để hỗ trợ giảng dạy.",
+        "en": "Many young people volunteer to teach in frontier regions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0190",
+    "hanzi": "辩解",
+    "pinyin": "biànjiě",
+    "meaning": {
+      "vi": "giải thích để biện minh; thanh minh",
+      "en": "to justify oneself; to offer an explanation or excuse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "既然做错了，就别再为自己辩解了。",
+      "pinyin": "Jìrán zuò cuò le, jiù bié zài wèi zìjǐ biànjiě le.",
+      "meaning": {
+        "vi": "Đã làm sai rồi thì đừng thanh minh cho mình nữa.",
+        "en": "Since you made a mistake, stop trying to make excuses for yourself."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0191",
+    "hanzi": "边界",
+    "pinyin": "biānjiè",
+    "meaning": {
+      "vi": "biên giới; ranh giới",
+      "en": "boundary; border"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条河正好位于两个国家的边界上。",
+      "pinyin": "Zhè tiáo hé zhènghǎo wèiyú liǎng ge guójiā de biānjiè shang.",
+      "meaning": {
+        "vi": "Con sông này nằm đúng trên đường biên giới giữa hai quốc gia.",
+        "en": "This river lies right on the border between the two countries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0192",
+    "hanzi": "边境",
+    "pinyin": "biānjìng",
+    "meaning": {
+      "vi": "vùng biên giới; vùng giáp biên",
+      "en": "border area; frontier zone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在这个边境小镇住了两天。",
+      "pinyin": "Wǒmen zài zhè ge biānjìng xiǎozhèn zhù le liǎng tiān.",
+      "meaning": {
+        "vi": "Chúng tôi đã ở thị trấn vùng biên này hai ngày.",
+        "en": "We stayed in this small border town for two days."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0193",
+    "hanzi": "编剧",
+    "pinyin": "biānjù",
+    "meaning": {
+      "vi": "biên kịch; viết kịch bản",
+      "en": "screenwriter; playwright; to write a script"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的编剧非常擅长刻画人物。",
+      "pinyin": "Zhè bù diànyǐng de biānjù fēicháng shàncháng kèhuà rénwù.",
+      "meaning": {
+        "vi": "Biên kịch của bộ phim này rất giỏi khắc họa nhân vật.",
+        "en": "The screenwriter of this movie is very good at character portrayal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0194",
+    "hanzi": "辩论",
+    "pinyin": "biànlùn",
+    "meaning": {
+      "vi": "tranh luận; biện luận",
+      "en": "to debate; debate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方围绕这个问题展开了激烈的辩论。",
+      "pinyin": "Shuāngfāng wéirào zhè ge wèntí zhǎnkāi le jīliè de biànlùn.",
+      "meaning": {
+        "vi": "Hai bên đã mở cuộc tranh luận sôi nổi xoay quanh vấn đề này.",
+        "en": "Both sides engaged in a heated debate over this issue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0195",
+    "hanzi": "编排",
+    "pinyin": "biānpái",
+    "meaning": {
+      "vi": "sắp xếp; biên soạn; dàn dựng",
+      "en": "to arrange; to choreograph; to lay out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚会的节目编排非常紧凑精彩。",
+      "pinyin": "Wǎnhuì de jiémù biānpái fēicháng jǐncòu jīngcǎi.",
+      "meaning": {
+        "vi": "Việc sắp xếp tiết mục của đêm hội rất chặt chẽ và đặc sắc.",
+        "en": "The program arrangement for the evening gala was tight and wonderful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0196",
+    "hanzi": "鞭炮",
+    "pinyin": "biānpào",
+    "meaning": {
+      "vi": "pháo; dây pháo",
+      "en": "firecracker"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了保护环境，市区里禁止放鞭炮。",
+      "pinyin": "Wèile bǎohù huánjìng, shìqū li jìnzhǐ fàng biānpào.",
+      "meaning": {
+        "vi": "Để bảo vệ môi trường, trong nội thành cấm đốt pháo.",
+        "en": "To protect the environment, setting off firecrackers is banned downtown."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0197",
+    "hanzi": "变迁",
+    "pinyin": "biànqiān",
+    "meaning": {
+      "vi": "biến thiên; thay đổi theo thời gian",
+      "en": "changes over time; evolution; vicissitudes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这些老照片记录了城市的巨大变迁。",
+      "pinyin": "Zhèxiē lǎo zhàopiàn jìlù le chéngshì de jùdà biànqiān.",
+      "meaning": {
+        "vi": "Những bức ảnh cũ này ghi lại những đổi thay to lớn của thành phố.",
+        "en": "These old photos record the tremendous changes of the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0198",
+    "hanzi": "辨认",
+    "pinyin": "biànrèn",
+    "meaning": {
+      "vi": "nhận ra; nhận diện",
+      "en": "to identify; to recognize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "光线太暗了，我几乎无法辨认他的脸。",
+      "pinyin": "Guāngxiàn tài àn le, wǒ jīhū wúfǎ biànrèn tā de liǎn.",
+      "meaning": {
+        "vi": "Ánh sáng tối quá, tôi gần như không thể nhận ra khuôn mặt anh ấy.",
+        "en": "The light was too dim for me to make out his face."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0199",
+    "hanzi": "变通",
+    "pinyin": "biàntōng",
+    "meaning": {
+      "vi": "linh hoạt xử lý; biến thông",
+      "en": "to be flexible; to adapt to circumstances"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做事既要讲原则，也要学会适当变通。",
+      "pinyin": "Zuòshì jì yào jiǎng yuánzé, yě yào xuéhuì shìdàng biàntōng.",
+      "meaning": {
+        "vi": "Làm việc vừa phải giữ nguyên tắc, vừa phải học cách linh hoạt thích hợp.",
+        "en": "In doing things, one should stick to principles while learning to be flexible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0200",
+    "hanzi": "便携式",
+    "pinyin": "biànxiéshì",
+    "meaning": {
+      "vi": "xách tay; gọn nhẹ, dễ mang theo",
+      "en": "portable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出差时带上这台便携式电脑很方便。",
+      "pinyin": "Chūchāi shí dàishàng zhè tái biànxiéshì diànnǎo hěn fāngbiàn.",
+      "meaning": {
+        "vi": "Khi đi công tác mang theo chiếc máy tính xách tay này rất tiện lợi.",
+        "en": "It's very convenient to bring this portable computer on business trips."
+      }
+    }
+  }
+]

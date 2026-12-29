@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0651",
+    "hanzi": "加重",
+    "pinyin": "jiāzhòng",
+    "meaning": {
+      "vi": "làm nặng thêm; tăng thêm gánh nặng",
+      "en": "worsen; aggravate; increase (burden/penalty)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "熬夜工作只会加重身体的负担。",
+      "pinyin": "Áoyè gōngzuò zhǐ huì jiāzhòng shēntǐ de fùdān.",
+      "meaning": {
+        "vi": "Thức khuya làm việc chỉ làm tăng thêm gánh nặng cho cơ thể.",
+        "en": "Staying up late working will only add to the burden on your body."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0652",
+    "hanzi": "击败",
+    "pinyin": "jībài",
+    "meaning": {
+      "vi": "đánh bại; thắng",
+      "en": "defeat; beat"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们队在决赛中成功击败了对手。",
+      "pinyin": "Wǒmen duì zài juésài zhōng chénggōng jībài le duìshǒu.",
+      "meaning": {
+        "vi": "Đội chúng tôi đã đánh bại đối thủ trong trận chung kết.",
+        "en": "Our team successfully defeated the opponent in the final."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0653",
+    "hanzi": "即便",
+    "pinyin": "jíbiàn",
+    "meaning": {
+      "vi": "cho dù; dù cho",
+      "en": "even if; even though"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "即便明天下雨，我们也要按时出发。",
+      "pinyin": "Jíbiàn míngtiān xiàyǔ, wǒmen yě yào ànshí chūfā.",
+      "meaning": {
+        "vi": "Cho dù ngày mai trời mưa, chúng tôi vẫn sẽ khởi hành đúng giờ.",
+        "en": "Even if it rains tomorrow, we will still set off on time."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0654",
+    "hanzi": "继承",
+    "pinyin": "jìchéng",
+    "meaning": {
+      "vi": "kế thừa; thừa kế",
+      "en": "inherit; carry on"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "年轻人应该继承优秀的传统文化。",
+      "pinyin": "Niánqīngrén yīnggāi jìchéng yōuxiù de chuántǒng wénhuà.",
+      "meaning": {
+        "vi": "Người trẻ nên kế thừa nền văn hóa truyền thống tốt đẹp.",
+        "en": "Young people should inherit fine traditional culture."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0655",
+    "hanzi": "基地",
+    "pinyin": "jīdì",
+    "meaning": {
+      "vi": "căn cứ; cơ sở",
+      "en": "base; facility"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "运动员们正在训练基地积极备战。",
+      "pinyin": "Yùndòngyuánmen zhèngzài xùnliàn jīdì jījí bèizhàn.",
+      "meaning": {
+        "vi": "Các vận động viên đang tích cực chuẩn bị tại căn cứ huấn luyện.",
+        "en": "The athletes are actively preparing at the training base."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0656",
+    "hanzi": "机动车",
+    "pinyin": "jīdòngchē",
+    "meaning": {
+      "vi": "xe cơ giới",
+      "en": "motor vehicle"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "行人不要随意走进机动车道。",
+      "pinyin": "Xíngrén búyào suíyì zǒujìn jīdòngchē dào.",
+      "meaning": {
+        "vi": "Người đi bộ không nên tùy tiện đi vào làn đường dành cho xe cơ giới.",
+        "en": "Pedestrians should not casually walk into the motor vehicle lane."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0657",
+    "hanzi": "极端",
+    "pinyin": "jíduān",
+    "meaning": {
+      "vi": "cực đoan; vô cùng",
+      "en": "extreme; extremity; extremely"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "近年来极端天气出现的频率提高了。",
+      "pinyin": "Jìnniánlái jíduān tiānqì chūxiàn de pínlǜ tígāo le.",
+      "meaning": {
+        "vi": "Những năm gần đây tần suất xuất hiện thời tiết cực đoan đã tăng lên.",
+        "en": "In recent years, extreme weather has occurred more frequently."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0658",
+    "hanzi": "解",
+    "pinyin": "jiě",
+    "meaning": {
+      "vi": "giải; cởi; tháo gỡ",
+      "en": "untie; solve; explain; relieve"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "你能帮我解一下这个数学题吗？",
+      "pinyin": "Nǐ néng bāng wǒ jiě yíxià zhè ge shùxuétí ma?",
+      "meaning": {
+        "vi": "Bạn có thể giúp tôi giải bài toán này không?",
+        "en": "Can you help me solve this math problem?"
+      }
+    }
+  },
+  {
+    "id": "hsk6_0659",
+    "hanzi": "结",
+    "pinyin": "jiē",
+    "meaning": {
+      "vi": "ra (quả); kết (trái)",
+      "en": "bear (fruit); form"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "院子里的苹果树今年结了很多果子。",
+      "pinyin": "Yuànzi lǐ de píngguǒshù jīnnián jiē le hěn duō guǒzi.",
+      "meaning": {
+        "vi": "Cây táo trong sân năm nay ra rất nhiều quả.",
+        "en": "The apple tree in the yard bore a lot of fruit this year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0660",
+    "hanzi": "饥饿",
+    "pinyin": "jī'è",
+    "meaning": {
+      "vi": "đói; cơn đói",
+      "en": "hungry; hunger; starvation"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "忙了一整天，她感到非常饥饿。",
+      "pinyin": "Máng le yì zhěng tiān, tā gǎndào fēicháng jī'è.",
+      "meaning": {
+        "vi": "Bận rộn cả ngày, cô ấy cảm thấy rất đói.",
+        "en": "After being busy all day, she felt very hungry."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0661",
+    "hanzi": "杰出",
+    "pinyin": "jiéchū",
+    "meaning": {
+      "vi": "xuất sắc; kiệt xuất",
+      "en": "outstanding; distinguished"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这位科学家为医学做出了杰出贡献。",
+      "pinyin": "Zhè wèi kēxuéjiā wèi yīxué zuòchū le jiéchū gòngxiàn.",
+      "meaning": {
+        "vi": "Nhà khoa học này đã có những đóng góp xuất sắc cho y học.",
+        "en": "This scientist made outstanding contributions to medicine."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0662",
+    "hanzi": "解答",
+    "pinyin": "jiědá",
+    "meaning": {
+      "vi": "giải đáp; trả lời",
+      "en": "answer; explain"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "教授认真解答了学生们的疑问。",
+      "pinyin": "Jiàoshòu rènzhēn jiědá le xuéshengmen de yíwèn.",
+      "meaning": {
+        "vi": "Giáo sư nghiêm túc giải đáp thắc mắc của các sinh viên.",
+        "en": "The professor carefully answered the students' questions."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0663",
+    "hanzi": "解读",
+    "pinyin": "jiědú",
+    "meaning": {
+      "vi": "diễn giải; phân tích; lý giải",
+      "en": "interpret; decode; analyze"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "记者请专家解读了这项新政策。",
+      "pinyin": "Jìzhě qǐng zhuānjiā jiědú le zhè xiàng xīn zhèngcè.",
+      "meaning": {
+        "vi": "Phóng viên nhờ chuyên gia diễn giải chính sách mới này.",
+        "en": "The reporter asked an expert to interpret the new policy."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0664",
+    "hanzi": "解放",
+    "pinyin": "jiěfàng",
+    "meaning": {
+      "vi": "giải phóng",
+      "en": "liberate; free"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "智能家电解放了人们的双手。",
+      "pinyin": "Zhìnéng jiādiàn jiěfàng le rénmen de shuāngshǒu.",
+      "meaning": {
+        "vi": "Thiết bị gia dụng thông minh đã giải phóng đôi tay của con người.",
+        "en": "Smart home appliances have freed up people's hands."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0665",
+    "hanzi": "结果",
+    "pinyin": "jiēguǒ",
+    "meaning": {
+      "vi": "kết trái; ra quả",
+      "en": "bear fruit"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "种了三年，这棵桃树终于结果了。",
+      "pinyin": "Zhòng le sān nián, zhè kē táoshù zhōngyú jiēguǒ le.",
+      "meaning": {
+        "vi": "Trồng ba năm rồi, cây đào này cuối cùng cũng ra quả.",
+        "en": "After three years of planting, this peach tree finally bore fruit."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0666",
+    "hanzi": "借鉴",
+    "pinyin": "jièjiàn",
+    "meaning": {
+      "vi": "tham khảo; học hỏi kinh nghiệm",
+      "en": "draw lessons from; learn from; reference"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们可以借鉴其他城市的管理经验。",
+      "pinyin": "Wǒmen kěyǐ jièjiàn qítā chéngshì de guǎnlǐ jīngyàn.",
+      "meaning": {
+        "vi": "Chúng ta có thể tham khảo kinh nghiệm quản lý của các thành phố khác.",
+        "en": "We can draw on the management experience of other cities."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0667",
+    "hanzi": "接连",
+    "pinyin": "jiēlián",
+    "meaning": {
+      "vi": "liên tiếp; nối tiếp nhau",
+      "en": "one after another; in succession"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个月接连下了好几天大雨。",
+      "pinyin": "Zhè ge yuè jiēlián xià le hǎo jǐ tiān dàyǔ.",
+      "meaning": {
+        "vi": "Tháng này mưa lớn liên tiếp suốt mấy ngày.",
+        "en": "It rained heavily for several days in a row this month."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0668",
+    "hanzi": "节能",
+    "pinyin": "jiénéng",
+    "meaning": {
+      "vi": "tiết kiệm năng lượng",
+      "en": "save energy; energy-saving"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "随手关灯是一种简单的节能习惯。",
+      "pinyin": "Suíshǒu guāndēng shì yì zhǒng jiǎndān de jiénéng xíguàn.",
+      "meaning": {
+        "vi": "Tắt đèn khi rời đi là một thói quen tiết kiệm năng lượng đơn giản.",
+        "en": "Turning off the lights when leaving is a simple energy-saving habit."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0669",
+    "hanzi": "结实",
+    "pinyin": "jiēshi",
+    "meaning": {
+      "vi": "chắc chắn; bền chắc; khỏe mạnh",
+      "en": "sturdy; durable; solidly built"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这根绳子很结实，不容易断。",
+      "pinyin": "Zhè gēn shéngzi hěn jiēshi, bù róngyì duàn.",
+      "meaning": {
+        "vi": "Sợi dây này rất chắc chắn, không dễ bị đứt.",
+        "en": "This rope is very sturdy and does not break easily."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0670",
+    "hanzi": "解说",
+    "pinyin": "jiěshuō",
+    "meaning": {
+      "vi": "thuyết minh; bình luận",
+      "en": "commentate; narrate; explain"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这场比赛的现场解说非常精彩。",
+      "pinyin": "Zhè chǎng bǐsài de xiànchǎng jiěshuō fēicháng jīngcǎi.",
+      "meaning": {
+        "vi": "Phần bình luận trực tiếp trận đấu này rất hấp dẫn.",
+        "en": "The live commentary for this match was very exciting."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0671",
+    "hanzi": "街头",
+    "pinyin": "jiētóu",
+    "meaning": {
+      "vi": "đầu phố; đường phố",
+      "en": "street corner; streets"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "傍晚的街头经常有年轻人在唱歌。",
+      "pinyin": "Bàngwǎn de jiētóu jīngcháng yǒu niánqīngrén zài chànggē.",
+      "meaning": {
+        "vi": "Ngoài phố lúc chiều tối thường có các bạn trẻ ca hát.",
+        "en": "Young people often sing on the streets in the evening."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0672",
+    "hanzi": "结尾",
+    "pinyin": "jiéwěi",
+    "meaning": {
+      "vi": "phần kết; kết thúc",
+      "en": "ending; conclude"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部电影的结尾让人感到很温暖。",
+      "pinyin": "Zhè bù diànyǐng de jiéwěi ràng rén gǎndào hěn wēnnuǎn.",
+      "meaning": {
+        "vi": "Phần kết của bộ phim này khiến người xem thấy rất ấm áp.",
+        "en": "The ending of this movie makes people feel very warm."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0673",
+    "hanzi": "截至",
+    "pinyin": "jiézhì",
+    "meaning": {
+      "vi": "tính đến; cho đến",
+      "en": "as of; up to"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "截至目前，已有两百人报名参加。",
+      "pinyin": "Jiézhì mùqián, yǐ yǒu liǎngbǎi rén bàomíng cānjiā.",
+      "meaning": {
+        "vi": "Tính đến hiện tại, đã có hai trăm người đăng ký tham gia.",
+        "en": "As of now, two hundred people have signed up to participate."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0674",
+    "hanzi": "截止",
+    "pinyin": "jiézhǐ",
+    "meaning": {
+      "vi": "chấm dứt; hết hạn; dừng nhận",
+      "en": "end; close; reach a deadline"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "本次活动的报名明天下午截止。",
+      "pinyin": "Běn cì huódòng de bàomíng míngtiān xiàwǔ jiézhǐ.",
+      "meaning": {
+        "vi": "Thời hạn đăng ký hoạt động lần này kết thúc vào chiều mai.",
+        "en": "Registration for this event closes tomorrow afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0675",
+    "hanzi": "戒指",
+    "pinyin": "jièzhi",
+    "meaning": {
+      "vi": "nhẫn",
+      "en": "ring (jewelry)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她手上戴着一枚漂亮的银戒指。",
+      "pinyin": "Tā shǒushàng dàizhe yì méi piàoliang de yín jièzhi.",
+      "meaning": {
+        "vi": "Trên tay cô ấy đeo một chiếc nhẫn bạc rất đẹp.",
+        "en": "She is wearing a pretty silver ring on her finger."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0676",
+    "hanzi": "借助",
+    "pinyin": "jièzhù",
+    "meaning": {
+      "vi": "nhờ vào; dựa vào",
+      "en": "with the help of; draw support from"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们可以借助词典查这个生词。",
+      "pinyin": "Wǒmen kěyǐ jièzhù cídiǎn chá zhè ge shēngcí.",
+      "meaning": {
+        "vi": "Chúng ta có thể nhờ từ điển tra từ mới này.",
+        "en": "We can look up this new word with the help of a dictionary."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0677",
+    "hanzi": "节奏",
+    "pinyin": "jiézòu",
+    "meaning": {
+      "vi": "nhịp điệu; nhịp độ",
+      "en": "rhythm; pace"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大城市的生活节奏通常比较快。",
+      "pinyin": "Dà chéngshì de shēnghuó jiézòu tōngcháng bǐjiào kuài.",
+      "meaning": {
+        "vi": "Nhịp sống ở thành phố lớn thường khá nhanh.",
+        "en": "The pace of life in big cities is usually quite fast."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0678",
+    "hanzi": "激发",
+    "pinyin": "jīfā",
+    "meaning": {
+      "vi": "khơi dậy; kích thích",
+      "en": "stimulate; arouse; inspire"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "有趣的故事能激发孩子的学习兴趣。",
+      "pinyin": "Yǒuqù de gùshi néng jīfā háizi de xuéxí xìngqù.",
+      "meaning": {
+        "vi": "Những câu chuyện thú vị có thể khơi dậy hứng thú học tập của trẻ.",
+        "en": "Interesting stories can spark children's interest in learning."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0679",
+    "hanzi": "基金",
+    "pinyin": "jījīn",
+    "meaning": {
+      "vi": "quỹ",
+      "en": "fund"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "学校设立了一项教育基金帮助贫困生。",
+      "pinyin": "Xuéxiào shèlì le yí xiàng jiàoyù jījīn bāngzhù pínkùnshēng.",
+      "meaning": {
+        "vi": "Nhà trường đã lập một quỹ giáo dục để giúp đỡ học sinh nghèo.",
+        "en": "The school established an education fund to help underprivileged students."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0680",
+    "hanzi": "急救",
+    "pinyin": "jíjiù",
+    "meaning": {
+      "vi": "cấp cứu; sơ cứu",
+      "en": "first aid; emergency treatment"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "学习基本的急救知识非常有用。",
+      "pinyin": "Xuéxí jīběn de jíjiù zhīshi fēicháng yǒuyòng.",
+      "meaning": {
+        "vi": "Học kiến thức sơ cứu cơ bản rất hữu ích.",
+        "en": "Learning basic first-aid knowledge is very useful."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0681",
+    "hanzi": "季军",
+    "pinyin": "jìjūn",
+    "meaning": {
+      "vi": "hạng ba; huy chương đồng",
+      "en": "third place; bronze medalist"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们班在篮球比赛中获得了季军。",
+      "pinyin": "Wǒmen bān zài lánqiú bǐsài zhōng huòdé le jìjūn.",
+      "meaning": {
+        "vi": "Lớp chúng tôi đã giành hạng ba trong giải bóng rổ.",
+        "en": "Our class won third place in the basketball tournament."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0682",
+    "hanzi": "激励",
+    "pinyin": "jīlì",
+    "meaning": {
+      "vi": "khích lệ; động viên",
+      "en": "motivate; encourage; inspire"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "经理的话激励了每一位员工。",
+      "pinyin": "Jīnglǐ de huà jīlì le měi yí wèi yuángōng.",
+      "meaning": {
+        "vi": "Lời nói của quản lý đã khích lệ từng nhân viên.",
+        "en": "The manager's words motivated every employee."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0683",
+    "hanzi": "纪律",
+    "pinyin": "jìlǜ",
+    "meaning": {
+      "vi": "kỷ luật",
+      "en": "discipline"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每个成员都必须遵守团队纪律。",
+      "pinyin": "Měi gè chéngyuán dōu bìxū zūnshǒu tuánduì jìlǜ.",
+      "meaning": {
+        "vi": "Mỗi thành viên đều phải tuân thủ kỷ luật của đội.",
+        "en": "Every member must follow team discipline."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0684",
+    "hanzi": "寂寞",
+    "pinyin": "jìmò",
+    "meaning": {
+      "vi": "cô đơn; hiu quạnh",
+      "en": "lonely; lonesome"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "一个人住在陌生的城市，有时会感到寂寞。",
+      "pinyin": "Yí gè rén zhù zài mòshēng de chéngshì, yǒushí huì gǎndào jìmò.",
+      "meaning": {
+        "vi": "Sống một mình ở thành phố xa lạ, đôi khi sẽ cảm thấy cô đơn.",
+        "en": "Living alone in an unfamiliar city, one sometimes feels lonely."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0685",
+    "hanzi": "尽",
+    "pinyin": "jìn",
+    "meaning": {
+      "vi": "dùng hết; làm hết sức; hết mức",
+      "en": "exhaust; use up; do one's utmost"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他为了完成这个项目尽了最大努力。",
+      "pinyin": "Tā wèile wánchéng zhè ge xiàngmù jìn le zuìdà nǔlì.",
+      "meaning": {
+        "vi": "Anh ấy đã nỗ lực hết sức để hoàn thành dự án này.",
+        "en": "He did his utmost to complete this project."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0686",
+    "hanzi": "进而",
+    "pinyin": "jìn'ér",
+    "meaning": {
+      "vi": "tiến tới; từ đó mà",
+      "en": "and then; further; consequently"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们应该先找出问题，进而解决问题。",
+      "pinyin": "Wǒmen yīnggāi xiān zhǎochū wèntí, jìn'ér jiějué wèntí.",
+      "meaning": {
+        "vi": "Chúng ta nên tìm ra vấn đề trước, rồi từ đó giải quyết vấn đề.",
+        "en": "We should identify the problem first and then proceed to solve it."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0687",
+    "hanzi": "进度",
+    "pinyin": "jìndù",
+    "meaning": {
+      "vi": "tiến độ",
+      "en": "progress; pace; schedule"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "工程进度比原计划提前了一周。",
+      "pinyin": "Gōngchéng jìndù bǐ yuán jìhuà tíqián le yì zhōu.",
+      "meaning": {
+        "vi": "Tiến độ công trình sớm hơn kế hoạch ban đầu một tuần.",
+        "en": "The project is one week ahead of the original schedule."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0688",
+    "hanzi": "金额",
+    "pinyin": "jīn'é",
+    "meaning": {
+      "vi": "số tiền; kim ngạch",
+      "en": "amount of money; sum"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请确认一下这次转账的金额是否正确。",
+      "pinyin": "Qǐng quèrèn yíxià zhè cì zhuǎnzhàng de jīn'é shìfǒu zhèngquè.",
+      "meaning": {
+        "vi": "Vui lòng xác nhận xem số tiền chuyển khoản lần này có chính xác không.",
+        "en": "Please confirm whether the amount of this transfer is correct."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0689",
+    "hanzi": "净",
+    "pinyin": "jìng",
+    "meaning": {
+      "vi": "ròng; sạch sẽ",
+      "en": "net; clean"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "公司今年的净利润比去年增加了。",
+      "pinyin": "Gōngsī jīnnián de jìng lìrùn bǐ qùnián zēngjiā le.",
+      "meaning": {
+        "vi": "Lợi nhuận ròng năm nay của công ty tăng so với năm ngoái.",
+        "en": "The company's net profit increased this year compared to last year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0690",
+    "hanzi": "井",
+    "pinyin": "jǐng",
+    "meaning": {
+      "vi": "cái giếng; giếng nước",
+      "en": "well"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "村子东边有一口清澈的古井。",
+      "pinyin": "Cūnzi dōngbiān yǒu yì kǒu qīngchè de gǔjǐng.",
+      "meaning": {
+        "vi": "Phía đông ngôi làng có một chiếc giếng cổ nước trong vắt.",
+        "en": "There is a clear ancient well on the east side of the village."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0691",
+    "hanzi": "警告",
+    "pinyin": "jǐnggào",
+    "meaning": {
+      "vi": "cảnh cáo; cảnh báo",
+      "en": "warn; warning"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "气象台发出了大风警告信号。",
+      "pinyin": "Qìxiàngtái fāchū le dàfēng jǐnggào xìnhào.",
+      "meaning": {
+        "vi": "Đài khí tượng đã phát tín hiệu cảnh báo gió lớn.",
+        "en": "The weather station issued a strong wind warning."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0692",
+    "hanzi": "景观",
+    "pinyin": "jǐngguān",
+    "meaning": {
+      "vi": "cảnh quan; phong cảnh",
+      "en": "landscape; scenery"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这里的自然景观吸引了很多游客。",
+      "pinyin": "Zhèlǐ de zìrán jǐngguān xīyǐn le hěn duō yóukè.",
+      "meaning": {
+        "vi": "Cảnh quan thiên nhiên ở đây thu hút rất nhiều du khách.",
+        "en": "The natural landscape here attracts many tourists."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0693",
+    "hanzi": "精美",
+    "pinyin": "jīngměi",
+    "meaning": {
+      "vi": "tinh xảo; đẹp mắt",
+      "en": "exquisite; finely crafted"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "朋友送给我一份包装精美的礼物。",
+      "pinyin": "Péngyou sòng gěi wǒ yí fèn bāozhuāng jīngměi de lǐwù.",
+      "meaning": {
+        "vi": "Bạn tôi tặng tôi một món quà được gói rất tinh xảo.",
+        "en": "My friend gave me an exquisitely wrapped gift."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0694",
+    "hanzi": "精确",
+    "pinyin": "jīngquè",
+    "meaning": {
+      "vi": "chính xác; chuẩn xác",
+      "en": "precise; exact; accurate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "科学研究需要非常精确的数据。",
+      "pinyin": "Kēxué yánjiū xūyào fēicháng jīngquè de shùjù.",
+      "meaning": {
+        "vi": "Nghiên cứu khoa học cần những số liệu rất chính xác.",
+        "en": "Scientific research requires very precise data."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0695",
+    "hanzi": "惊人",
+    "pinyin": "jīngrén",
+    "meaning": {
+      "vi": "đáng kinh ngạc; phi thường",
+      "en": "astonishing; amazing; startling"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座城市的发展速度真是惊人。",
+      "pinyin": "Zhè zuò chéngshì de fāzhǎn sùdù zhēn shì jīngrén.",
+      "meaning": {
+        "vi": "Tốc độ phát triển của thành phố này thật đáng kinh ngạc.",
+        "en": "The pace of this city's development is truly astonishing."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0696",
+    "hanzi": "竞赛",
+    "pinyin": "jìngsài",
+    "meaning": {
+      "vi": "thi đấu; cuộc thi",
+      "en": "compete; competition; contest"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她下个月要去参加全国技能竞赛。",
+      "pinyin": "Tā xià ge yuè yào qù cānjiā quánguó jìnéng jìngsài.",
+      "meaning": {
+        "vi": "Tháng sau cô ấy sẽ đi tham gia cuộc thi kỹ năng toàn quốc.",
+        "en": "She is going to participate in the national skills competition next month."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0697",
+    "hanzi": "经商",
+    "pinyin": "jīngshāng",
+    "meaning": {
+      "vi": "buôn bán; kinh doanh",
+      "en": "do business; engage in commerce"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他叔叔在南方经商已经二十年了。",
+      "pinyin": "Tā shūshu zài nánfāng jīngshāng yǐjīng èrshí nián le.",
+      "meaning": {
+        "vi": "Chú anh ấy đã kinh doanh ở miền nam được hai mươi năm rồi.",
+        "en": "His uncle has been doing business in the south for twenty years."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0698",
+    "hanzi": "精通",
+    "pinyin": "jīngtōng",
+    "meaning": {
+      "vi": "tinh thông; thành thạo",
+      "en": "be proficient in; master"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这位翻译精通英语和法语。",
+      "pinyin": "Zhè wèi fānyì jīngtōng Yīngyǔ hé Fǎyǔ.",
+      "meaning": {
+        "vi": "Người phiên dịch này thông thạo cả tiếng Anh lẫn tiếng Pháp.",
+        "en": "This translator is proficient in both English and French."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0699",
+    "hanzi": "镜头",
+    "pinyin": "jìngtóu",
+    "meaning": {
+      "vi": "ống kính; cảnh quay",
+      "en": "camera lens; camera shot"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "孩子们对着镜头开心地笑了起来。",
+      "pinyin": "Háizimen duìzhe jìngtóu kāixīn de xiào le qǐlái.",
+      "meaning": {
+        "vi": "Bọn trẻ hướng về ống kính cười rất vui vẻ.",
+        "en": "The children smiled happily at the camera."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0700",
+    "hanzi": "景象",
+    "pinyin": "jǐngxiàng",
+    "meaning": {
+      "vi": "cảnh tượng; quang cảnh",
+      "en": "scene; sight; spectacle"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "夜市的街道呈现出一派热闹景象。",
+      "pinyin": "Yèshì de jiēdào chéngxiànchū yí pài rènao jǐngxiàng.",
+      "meaning": {
+        "vi": "Con phố chợ đêm hiện ra một cảnh tượng thật náo nhiệt.",
+        "en": "The night market street presented a lively scene."
+      }
+    }
+  }
+]

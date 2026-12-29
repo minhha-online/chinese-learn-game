@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1051",
+    "hanzi": "防盗",
+    "pinyin": "fángdào",
+    "meaning": {
+      "vi": "chống trộm",
+      "en": "anti-theft; burglarproof"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家里的防盗门非常结实。",
+      "pinyin": "Jiālǐ de fángdàomén fēicháng jiēshi.",
+      "meaning": {
+        "vi": "Cửa chống trộm ở nhà rất chắc chắn.",
+        "en": "The anti-theft door at home is very sturdy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1052",
+    "hanzi": "房地产",
+    "pinyin": "fángdìchǎn",
+    "meaning": {
+      "vi": "bất động sản",
+      "en": "real estate; property"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家房地产公司今年生意很好。",
+      "pinyin": "Zhè jiā fángdìchǎn gōngsī jīnnián shēngyi hěn hǎo.",
+      "meaning": {
+        "vi": "Công ty bất động sản này năm nay làm ăn rất tốt.",
+        "en": "This real estate company is doing very well this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1053",
+    "hanzi": "防范",
+    "pinyin": "fángfàn",
+    "meaning": {
+      "vi": "đề phòng; phòng ngừa",
+      "en": "to guard against; to prevent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要提高防范诈骗的意识。",
+      "pinyin": "Wǒmen yào tígāo fángfàn zhàpiàn de yìshí.",
+      "meaning": {
+        "vi": "Chúng ta cần nâng cao ý thức phòng ngừa lừa đảo.",
+        "en": "We need to raise awareness of preventing fraud."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1054",
+    "hanzi": "放过",
+    "pinyin": "fàngguò",
+    "meaning": {
+      "vi": "tha cho; bỏ qua",
+      "en": "to let off; to pass up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他绝不会放过这个好机会。",
+      "pinyin": "Tā jué búhuì fàngguò zhège hǎo jīhuì.",
+      "meaning": {
+        "vi": "Anh ấy nhất định sẽ không bỏ qua cơ hội tốt này.",
+        "en": "He will definitely not pass up this good opportunity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1055",
+    "hanzi": "防护",
+    "pinyin": "fánghù",
+    "meaning": {
+      "vi": "bảo hộ; phòng hộ; bảo vệ",
+      "en": "to protect; protection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人进车间前要戴好防护用品。",
+      "pinyin": "Gōngrén jìn chējiān qián yào dàihǎo fánghù yòngpǐn.",
+      "meaning": {
+        "vi": "Công nhân phải đeo đồ bảo hộ trước khi vào xưởng.",
+        "en": "Workers must put on protective gear before entering the workshop."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1056",
+    "hanzi": "防火墙",
+    "pinyin": "fánghuǒqiáng",
+    "meaning": {
+      "vi": "tường lửa",
+      "en": "firewall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了电脑安全，请开启防火墙。",
+      "pinyin": "Wèile diànnǎo ānquán, qǐng kāiqǐ fánghuǒqiáng.",
+      "meaning": {
+        "vi": "Để bảo mật máy tính, vui lòng bật tường lửa.",
+        "en": "For computer security, please turn on the firewall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1057",
+    "hanzi": "放宽",
+    "pinyin": "fàngkuān",
+    "meaning": {
+      "vi": "nới lỏng",
+      "en": "to relax; to loosen (restrictions or requirements)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校今年放宽了报名条件。",
+      "pinyin": "Xuéxiào jīnnián fàngkuānle bàomíng tiáojiàn.",
+      "meaning": {
+        "vi": "Năm nay trường đã nới lỏng điều kiện đăng ký.",
+        "en": "The school relaxed its registration requirements this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1058",
+    "hanzi": "放射",
+    "pinyin": "fàngshè",
+    "meaning": {
+      "vi": "phóng xạ; bức xạ; tỏa ra",
+      "en": "to radiate; to emit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这些物质会放射出有害射线。",
+      "pinyin": "Zhèxiē wùzhì huì fàngshè chū yǒuhài shèxiàn.",
+      "meaning": {
+        "vi": "Những chất này có thể phát ra tia có hại.",
+        "en": "These substances can emit harmful rays."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1059",
+    "hanzi": "防守",
+    "pinyin": "fángshǒu",
+    "meaning": {
+      "vi": "phòng thủ",
+      "en": "to defend; defense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下半场球队明显加强了防守。",
+      "pinyin": "Xiàbànchǎng qiúduì míngxiǎn jiāqiángle fángshǒu.",
+      "meaning": {
+        "vi": "Hiệp hai đội bóng đã tăng cường phòng thủ rõ rệt.",
+        "en": "The team noticeably strengthened its defense in the second half."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1060",
+    "hanzi": "放水",
+    "pinyin": "fàngshuǐ",
+    "meaning": {
+      "vi": "xả nước; nhường (trong thi đấu)",
+      "en": "to release water; to go easy on an opponent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下大雨前，水库开始提前放水。",
+      "pinyin": "Xià dàyǔ qián, shuǐkù kāishǐ tíqián fàngshuǐ.",
+      "meaning": {
+        "vi": "Trước cơn mưa lớn, hồ chứa bắt đầu xả nước sớm.",
+        "en": "Before the heavy rain, the reservoir began releasing water in advance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1061",
+    "hanzi": "放肆",
+    "pinyin": "fàngsì",
+    "meaning": {
+      "vi": "ngang ngược; hỗn láo; quá trớn",
+      "en": "unbridled; impudent; presumptuous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他当着长辈的面也太放肆了。",
+      "pinyin": "Tā dāngzhe zhǎngbèi de miàn yě tài fàngsì le.",
+      "meaning": {
+        "vi": "Anh ta quá hỗn láo ngay trước mặt người lớn tuổi.",
+        "en": "He is way too impudent even in front of his elders."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1062",
+    "hanzi": "犯规",
+    "pinyin": "fànguī",
+    "meaning": {
+      "vi": "phạm quy; phạm luật",
+      "en": "to commit a foul; to break a rule"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在比赛中因严重犯规被罚下。",
+      "pinyin": "Tā zài bǐsài zhōng yīn yánzhòng fànguī bèi fáxià.",
+      "meaning": {
+        "vi": "Anh ấy bị đuổi khỏi sân vì phạm lỗi nghiêm trọng trong trận đấu.",
+        "en": "He was sent off for a serious foul during the match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1063",
+    "hanzi": "防卫",
+    "pinyin": "fángwèi",
+    "meaning": {
+      "vi": "phòng vệ; tự vệ",
+      "en": "to defend; defense; self-defense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律保护公民进行正当防卫。",
+      "pinyin": "Fǎlǜ bǎohù gōngmín jìnxíng zhèngdàng fángwèi.",
+      "meaning": {
+        "vi": "Pháp luật bảo vệ quyền phòng vệ chính đáng của công dân.",
+        "en": "The law protects citizens' right to legitimate self-defense."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1064",
+    "hanzi": "方向盘",
+    "pinyin": "fāngxiàngpán",
+    "meaning": {
+      "vi": "vô lăng",
+      "en": "steering wheel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开车转弯时要稳住方向盘。",
+      "pinyin": "Kāichē zhuǎnwān shí yào wěnzhù fāngxiàngpán.",
+      "meaning": {
+        "vi": "Khi lái xe rẽ phải giữ vững vô lăng.",
+        "en": "Hold the steering wheel steady when turning a corner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1065",
+    "hanzi": "防汛",
+    "pinyin": "fángxùn",
+    "meaning": {
+      "vi": "phòng chống lũ lụt",
+      "en": "flood control; flood prevention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地政府已经做好防汛准备。",
+      "pinyin": "Dāngdì zhèngfǔ yǐjīng zuòhǎo fángxùn zhǔnbèi.",
+      "meaning": {
+        "vi": "Chính quyền địa phương đã hoàn tất chuẩn bị phòng chống lũ.",
+        "en": "The local government has completed flood-control preparations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1066",
+    "hanzi": "防疫",
+    "pinyin": "fángyì",
+    "meaning": {
+      "vi": "phòng dịch",
+      "en": "epidemic prevention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家要配合社区做好防疫工作。",
+      "pinyin": "Dàjiā yào pèihé shèqū zuòhǎo fángyì gōngzuò.",
+      "meaning": {
+        "vi": "Mọi người cần phối hợp với khu dân cư làm tốt công tác phòng dịch.",
+        "en": "Everyone should cooperate with the community on epidemic prevention."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1067",
+    "hanzi": "放映",
+    "pinyin": "fàngyìng",
+    "meaning": {
+      "vi": "chiếu (phim)",
+      "en": "to screen; to show (a film)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家影院今晚放映一部新电影。",
+      "pinyin": "Zhè jiā yǐngyuàn jīnwǎn fàngyìng yíbù xīn diànyǐng.",
+      "meaning": {
+        "vi": "Rạp chiếu phim này tối nay chiếu một bộ phim mới.",
+        "en": "This cinema is screening a new movie tonight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1068",
+    "hanzi": "防御",
+    "pinyin": "fángyù",
+    "meaning": {
+      "vi": "phòng ngự; chống lại",
+      "en": "to defend against; defense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这套系统能够有效防御网络攻击。",
+      "pinyin": "Zhè tào xìtǒng nénggòu yǒuxiào fángyù wǎngluò gōngjī.",
+      "meaning": {
+        "vi": "Hệ thống này có thể phòng ngự hiệu quả các cuộc tấn công mạng.",
+        "en": "This system can effectively defend against cyberattacks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1069",
+    "hanzi": "方圆",
+    "pinyin": "fāngyuán",
+    "meaning": {
+      "vi": "phạm vi xung quanh; chu vi; vuông tròn",
+      "en": "circumference; surrounding radius"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "方圆五公里内只有这一家医院。",
+      "pinyin": "Fāngyuán wǔ gōnglǐ nèi zhǐyǒu zhè yìjiā yīyuàn.",
+      "meaning": {
+        "vi": "Trong bán kính năm ki-lô-mét chỉ có duy nhất bệnh viện này.",
+        "en": "Within a five-kilometer radius, this is the only hospital."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1070",
+    "hanzi": "仿真",
+    "pinyin": "fǎngzhēn",
+    "meaning": {
+      "vi": "mô phỏng như thật",
+      "en": "to simulate; lifelike; simulated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个仿真模型做得非常逼真。",
+      "pinyin": "Zhège fǎngzhēn móxíng zuò de fēicháng bīzhēn.",
+      "meaning": {
+        "vi": "Mô hình mô phỏng này được làm giống hệt như thật.",
+        "en": "This simulation model is made very lifelike."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1071",
+    "hanzi": "方针",
+    "pinyin": "fāngzhēn",
+    "meaning": {
+      "vi": "phương châm; đường lối",
+      "en": "policy; guiding principle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要坚持绿色发展的方针。",
+      "pinyin": "Wǒmen yào jiānchí lǜsè fāzhǎn de fāngzhēn.",
+      "meaning": {
+        "vi": "Chúng ta cần kiên trì phương châm phát triển xanh.",
+        "en": "We must adhere to the policy of green development."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1072",
+    "hanzi": "放置",
+    "pinyin": "fàngzhì",
+    "meaning": {
+      "vi": "đặt để; để lại",
+      "en": "to place; to put"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把行李放置在指定位置。",
+      "pinyin": "Qǐng bǎ xíngli fàngzhì zài zhǐdìng wèizhi.",
+      "meaning": {
+        "vi": "Vui lòng đặt hành lý vào vị trí quy định.",
+        "en": "Please place your luggage in the designated area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1073",
+    "hanzi": "仿制",
+    "pinyin": "fǎngzhì",
+    "meaning": {
+      "vi": "làm nhái; chế tạo theo mẫu",
+      "en": "to imitate; to copy; counterfeit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家工厂专门生产仿制药品。",
+      "pinyin": "Zhè jiā gōngchǎng zhuānmén shēngchǎn fǎngzhì yàopǐn.",
+      "meaning": {
+        "vi": "Nhà máy này chuyên sản xuất thuốc generic (thuốc sao chép công thức).",
+        "en": "This factory specializes in producing generic drugs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1074",
+    "hanzi": "纺织",
+    "pinyin": "fǎngzhī",
+    "meaning": {
+      "vi": "dệt; dệt may",
+      "en": "spinning and weaving; textile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶年轻时在纺织厂工作。",
+      "pinyin": "Nǎinai niánqīng shí zài fǎngzhīchǎng gōngzuò.",
+      "meaning": {
+        "vi": "Bà nội hồi trẻ làm việc ở nhà máy dệt.",
+        "en": "Grandma worked in a textile mill when she was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1075",
+    "hanzi": "放纵",
+    "pinyin": "fàngzòng",
+    "meaning": {
+      "vi": "buông thả; dung túng; thả lỏng",
+      "en": "to indulge; to let run wild; unrestrained"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不能放纵自己的坏习惯。",
+      "pinyin": "Wǒmen bùnéng fàngzòng zìjǐ de huài xíguàn.",
+      "meaning": {
+        "vi": "Chúng ta không thể buông thả theo thói quen xấu của mình.",
+        "en": "We cannot indulge our bad habits."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1076",
+    "hanzi": "繁华",
+    "pinyin": "fánhuá",
+    "meaning": {
+      "vi": "phồn hoa; sầm uất",
+      "en": "bustling; prosperous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条街是全市最繁华的商业区。",
+      "pinyin": "Zhè tiáo jiē shì quánshì zuì fánhuá de shāngyèqū.",
+      "meaning": {
+        "vi": "Con phố này là khu thương mại sầm uất nhất toàn thành phố.",
+        "en": "This street is the most bustling commercial district in the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1077",
+    "hanzi": "返还",
+    "pinyin": "fǎnhuán",
+    "meaning": {
+      "vi": "hoàn trả",
+      "en": "to return; to refund"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "押金会在退房后全部返还给您。",
+      "pinyin": "Yājīn huì zài tuìfáng hòu quánbù fǎnhuán gěi nín.",
+      "meaning": {
+        "vi": "Tiền đặt cọc sẽ được hoàn trả đầy đủ cho quý khách sau khi trả phòng.",
+        "en": "The deposit will be fully returned to you after check-out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1078",
+    "hanzi": "反击",
+    "pinyin": "fǎnjī",
+    "meaning": {
+      "vi": "phản công; đánh trả",
+      "en": "to counterattack; to fight back"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对不实指责，他立刻进行反击。",
+      "pinyin": "Miànduì bùshí zhǐzé, tā lìkè jìnxíng fǎnjī.",
+      "meaning": {
+        "vi": "Trước những cáo buộc sai sự thật, anh ấy lập tức phản bác.",
+        "en": "Facing false accusations, he immediately fought back."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1079",
+    "hanzi": "反抗",
+    "pinyin": "fǎnkàng",
+    "meaning": {
+      "vi": "phản kháng; chống đối",
+      "en": "to resist; to revolt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "百姓最终起身反抗不公的待遇。",
+      "pinyin": "Bǎixìng zuìzhōng qǐshēn fǎnkàng bùgōng de dàiyù.",
+      "meaning": {
+        "vi": "Người dân cuối cùng đã đứng lên phản kháng sự đối xử bất công.",
+        "en": "The people finally rose up to resist the unfair treatment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1080",
+    "hanzi": "翻来覆去",
+    "pinyin": "fānlái-fùqù",
+    "meaning": {
+      "vi": "lật qua lật lại; trằn trọc; lặp đi lặp lại",
+      "en": "to toss and turn; over and over again"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他把这件事翻来覆去想了很久。",
+      "pinyin": "Tā bǎ zhè jiàn shì fānlái-fùqù xiǎngle hěn jiǔ.",
+      "meaning": {
+        "vi": "Anh ấy suy đi tính lại chuyện này rất lâu.",
+        "en": "He thought this matter over and over for a long time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1081",
+    "hanzi": "泛滥",
+    "pinyin": "fànlàn",
+    "meaning": {
+      "vi": "tràn lan; vỡ bờ; ngập lụt",
+      "en": "to overflow; to flood; to run rampant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续暴雨导致这条河洪水泛滥。",
+      "pinyin": "Liánxù bàoyǔ dǎozhì zhè tiáo hé hóngshuǐ fànlàn.",
+      "meaning": {
+        "vi": "Mưa lớn kéo dài khiến con sông này bị ngập lụt tràn bờ.",
+        "en": "Continuous heavy rain caused this river to flood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1082",
+    "hanzi": "贩卖",
+    "pinyin": "fànmài",
+    "meaning": {
+      "vi": "buôn bán (thường trái phép)",
+      "en": "to traffic in; to peddle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律严厉禁止非法贩卖野生动物。",
+      "pinyin": "Fǎlǜ yánlì jìnzhǐ fēifǎ fànmài yěshēng dòngwù.",
+      "meaning": {
+        "vi": "Pháp luật nghiêm cấm buôn bán trái phép động vật hoang dã.",
+        "en": "The law strictly prohibits the illegal trafficking of wildlife."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1083",
+    "hanzi": "烦闷",
+    "pinyin": "fánmèn",
+    "meaning": {
+      "vi": "phiền muộn; bực bội; ngột ngạt",
+      "en": "unhappy; depressed; bored and frustrated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续下雨让他心里感到很烦闷。",
+      "pinyin": "Liánxù xiàyǔ ràng tā xīnlǐ gǎndào hěn fánmèn.",
+      "meaning": {
+        "vi": "Trời mưa liên tục khiến lòng anh ấy cảm thấy rất bức bối.",
+        "en": "The continuous rain made him feel very depressed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1084",
+    "hanzi": "反面",
+    "pinyin": "fǎnmiàn",
+    "meaning": {
+      "vi": "mặt trái; phản diện",
+      "en": "reverse side; negative side; antagonist"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看问题不能只看反面，也要看正面。",
+      "pinyin": "Kàn wèntí bùnéng zhǐ kàn fǎnmiàn, yě yào kàn zhèngmiàn.",
+      "meaning": {
+        "vi": "Nhìn nhận vấn đề không thể chỉ nhìn mặt trái, mà còn phải nhìn mặt tích cực.",
+        "en": "When looking at a problem, don't just see the negative side; see the positive too."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1085",
+    "hanzi": "反射",
+    "pinyin": "fǎnshè",
+    "meaning": {
+      "vi": "phản xạ; phản chiếu",
+      "en": "to reflect; reflex"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "平静的湖面反射出天空的蓝光。",
+      "pinyin": "Píngjìng de húmiàn fǎnshè chū tiānkōng de lánguāng.",
+      "meaning": {
+        "vi": "Mặt hồ phẳng lặng phản chiếu ánh xanh của bầu trời.",
+        "en": "The calm surface of the lake reflects the blue light of the sky."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1086",
+    "hanzi": "翻身",
+    "pinyin": "fānshēn",
+    "meaning": {
+      "vi": "lật mình; trở mình; đổi đời",
+      "en": "to turn over; to turn one's life around"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "宝宝趴着，自己慢慢翻身了。",
+      "pinyin": "Bǎobao pāzhe, zìjǐ mànmàn fānshēn le.",
+      "meaning": {
+        "vi": "Em bé đang nằm sấp và tự từ từ lật mình được rồi.",
+        "en": "The baby was lying on its stomach and slowly turned over by itself."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1087",
+    "hanzi": "反弹",
+    "pinyin": "fǎntán",
+    "meaning": {
+      "vi": "bật lại; tăng trở lại; phản ứng ngược",
+      "en": "to rebound; to bounce back; backlash"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过调整，最近房价又开始反弹。",
+      "pinyin": "Jīngguò tiáozhěng, zuìjìn fángjià yòu kāishǐ fǎntán.",
+      "meaning": {
+        "vi": "Sau khi điều chỉnh, giá nhà gần đây lại bắt đầu tăng trở lại.",
+        "en": "After the adjustment, housing prices have recently started to rebound."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1088",
+    "hanzi": "翻天覆地",
+    "pinyin": "fāntiān-fùdì",
+    "meaning": {
+      "vi": "thay đổi long trời lở đất",
+      "en": "earth-shaking; tremendous (change)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家乡这十年发生了翻天覆地的变化。",
+      "pinyin": "Jiāxiāng zhè shí nián fāshēngle fāntiān-fùdì de biànhuà.",
+      "meaning": {
+        "vi": "Quê hương mười năm nay đã có sự thay đổi long trời lở đất.",
+        "en": "My hometown has undergone earth-shaking changes in the past ten years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1089",
+    "hanzi": "繁体字",
+    "pinyin": "fántǐzì",
+    "meaning": {
+      "vi": "chữ phồn thể",
+      "en": "traditional Chinese character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他从小就学会了阅读繁体字。",
+      "pinyin": "Tā cóngxiǎo jiù xuéhuìle yuèdú fántǐzì.",
+      "meaning": {
+        "vi": "Anh ấy từ nhỏ đã học cách đọc chữ phồn thể.",
+        "en": "He learned to read traditional Chinese characters as a child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1090",
+    "hanzi": "发怒",
+    "pinyin": "fānù",
+    "meaning": {
+      "vi": "nổi giận",
+      "en": "to get angry; to lose one's temper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到误会时，尽量别轻易发怒。",
+      "pinyin": "Yùdào wùhuì shí, jǐnliàng bié qīngyì fānù.",
+      "meaning": {
+        "vi": "Khi gặp hiểu lầm, cố gắng đừng dễ dàng nổi giận.",
+        "en": "When misunderstandings happen, try not to get angry easily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1091",
+    "hanzi": "饭碗",
+    "pinyin": "fànwǎn",
+    "meaning": {
+      "vi": "bát cơm; kế sinh nhai",
+      "en": "rice bowl; livelihood; job"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他担心公司裁员会丢掉饭碗。",
+      "pinyin": "Tā dānxīn gōngsī cáiyuán huì diūdiào fànwǎn.",
+      "meaning": {
+        "vi": "Anh ấy lo công ty cắt giảm nhân sự sẽ làm mất chén cơm.",
+        "en": "He worries that company layoffs will cost him his job."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1092",
+    "hanzi": "反问",
+    "pinyin": "fǎnwèn",
+    "meaning": {
+      "vi": "hỏi ngược lại; câu hỏi tu từ",
+      "en": "to ask a rhetorical question; to ask in return"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听了我的解释，他突然反问了一句。",
+      "pinyin": "Tīngle wǒ de jiěshì, tā tūrán fǎnwènle yíjù.",
+      "meaning": {
+        "vi": "Nghe tôi giải thích xong, anh ấy đột nhiên hỏi ngược lại một câu.",
+        "en": "After hearing my explanation, he suddenly asked a question in return."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1093",
+    "hanzi": "反响",
+    "pinyin": "fǎnxiǎng",
+    "meaning": {
+      "vi": "phản hồi; tiếng vang; dư luận",
+      "en": "response; repercussion; echo"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部纪录片播出后引起强烈反响。",
+      "pinyin": "Zhè bù jìlùpiàn bōchū hòu yǐnqǐ qiángliè fǎnxiǎng.",
+      "meaning": {
+        "vi": "Bộ phim tài liệu này sau khi phát sóng đã tạo ra tiếng vang lớn.",
+        "en": "This documentary sparked a strong response after it aired."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1094",
+    "hanzi": "翻新",
+    "pinyin": "fānxīn",
+    "meaning": {
+      "vi": "làm mới; tân trang",
+      "en": "to renovate; to refurbish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这栋老房子去年刚刚翻新过。",
+      "pinyin": "Zhè dòng lǎo fángzi qùnián gānggāng fānxīn guo.",
+      "meaning": {
+        "vi": "Căn nhà cũ này mới được tân trang năm ngoái.",
+        "en": "This old house was just renovated last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1095",
+    "hanzi": "反省",
+    "pinyin": "fǎnxǐng",
+    "meaning": {
+      "vi": "tự kiểm điểm; suy ngẫm",
+      "en": "to reflect on oneself; introspection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "犯错后应该认真反省自己的问题。",
+      "pinyin": "Fàncuò hòu yīnggāi rènzhēn fǎnxǐng zìjǐ de wèntí.",
+      "meaning": {
+        "vi": "Sau khi mắc lỗi cần nghiêm túc tự kiểm điểm vấn đề của bản thân.",
+        "en": "After making a mistake, you should seriously reflect on your own issues."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1096",
+    "hanzi": "繁衍",
+    "pinyin": "fányǎn",
+    "meaning": {
+      "vi": "sinh sôi; nảy nở; truyền giống",
+      "en": "to multiply; to reproduce; to propagate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片湿地适合珍稀鸟类繁衍后代。",
+      "pinyin": "Zhè piàn shīdì shìhé zhēnxī niǎolèi fányǎn hòudài.",
+      "meaning": {
+        "vi": "Vùng đất ngập nước này thích hợp cho các loài chim quý hiếm sinh sôi.",
+        "en": "This wetland is suitable for rare birds to reproduce."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1097",
+    "hanzi": "繁杂",
+    "pinyin": "fánzá",
+    "meaning": {
+      "vi": "phức tạp; rườm rà",
+      "en": "complicated; numerous and disorderly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "报销手续太繁杂，花了我半天时间。",
+      "pinyin": "Bàoxiāo shǒuxù tài fánzá, huāle wǒ bàntiān shíjiān.",
+      "meaning": {
+        "vi": "Thủ tục thanh toán quá rườm rà, tốn của tôi nửa ngày trời.",
+        "en": "The reimbursement procedures are so complicated that they took me half a day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1098",
+    "hanzi": "烦躁",
+    "pinyin": "fánzào",
+    "meaning": {
+      "vi": "bồn chồn; cáu bẳn; khó chịu",
+      "en": "irritable; restless; agitated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气闷热，大家心情都有些烦躁。",
+      "pinyin": "Tiānqì mēnrè, dàjiā xīnqíng dōu yǒuxiē fánzào.",
+      "meaning": {
+        "vi": "Thời tiết oi bức nên tâm trạng mọi người đều hơi bực bội.",
+        "en": "The weather is sultry, so everyone feels a bit irritable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1099",
+    "hanzi": "反之",
+    "pinyin": "fǎnzhī",
+    "meaning": {
+      "vi": "ngược lại",
+      "en": "conversely; on the other hand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坚持锻炼身体好，反之容易生病。",
+      "pinyin": "Jiānchí duànliàn shēntǐ hǎo, fǎnzhī róngyì shēngbìng.",
+      "meaning": {
+        "vi": "Kiên trì tập luyện thì khỏe mạnh, ngược lại rất dễ bị bệnh.",
+        "en": "Regular exercise keeps you healthy; conversely, you get sick easily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1100",
+    "hanzi": "繁重",
+    "pinyin": "fánzhòng",
+    "meaning": {
+      "vi": "nặng nề; nhiều và vất vả",
+      "en": "heavy; strenuous; burdensome"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她每天都要处理繁重的工作任务。",
+      "pinyin": "Tā měitiān dōu yào chǔlǐ fánzhòng de gōngzuò rènwu.",
+      "meaning": {
+        "vi": "Cô ấy mỗi ngày đều phải xử lý những nhiệm vụ công việc nặng nề.",
+        "en": "She has to handle heavy work tasks every day."
+      }
+    }
+  }
+]

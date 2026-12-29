@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1551",
+    "hanzi": "谷物",
+    "pinyin": "gǔwù",
+    "meaning": {
+      "vi": "ngũ cốc; lương thực dạng hạt",
+      "en": "grain; cereal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天吃点全谷物对身体很有好处。",
+      "pinyin": "Měitiān chī diǎn quán gǔwù duì shēntǐ hěn yǒu hǎochù.",
+      "meaning": {
+        "vi": "Mỗi ngày ăn một chút ngũ cốc nguyên hạt rất tốt cho sức khỏe.",
+        "en": "Eating some whole grains every day is very good for your health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1552",
+    "hanzi": "雇佣",
+    "pinyin": "gùyōng",
+    "meaning": {
+      "vi": "thuê mướn; tuyển dụng",
+      "en": "to hire; to employ"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家小店打算再雇佣两名服务员。",
+      "pinyin": "Zhè jiā xiǎodiàn dǎsuàn zài gùyōng liǎng míng fúwùyuán.",
+      "meaning": {
+        "vi": "Quán nhỏ này dự định thuê thêm hai nhân viên phục vụ.",
+        "en": "This small shop plans to hire two more servers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1553",
+    "hanzi": "固有",
+    "pinyin": "gùyǒu",
+    "meaning": {
+      "vi": "vốn có; cố hữu; bản hữu",
+      "en": "inherent; intrinsic; innate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是很难改变自己固有的看法。",
+      "pinyin": "Tā zǒngshì hěn nán gǎibiàn zìjǐ gùyǒu de kànfǎ.",
+      "meaning": {
+        "vi": "Anh ấy luôn rất khó thay đổi quan điểm cố hữu của mình.",
+        "en": "He always finds it hard to change his fixed views."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1554",
+    "hanzi": "雇员",
+    "pinyin": "gùyuán",
+    "meaning": {
+      "vi": "nhân viên làm thuê; người lao động",
+      "en": "employee"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司为每位雇员都买了医疗保险。",
+      "pinyin": "Gōngsī wèi měi wèi gùyuán dōu mǎi le yīliáo bǎoxiǎn.",
+      "meaning": {
+        "vi": "Công ty đã mua bảo hiểm y tế cho tất cả nhân viên.",
+        "en": "The company bought health insurance for every employee."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1555",
+    "hanzi": "骨折",
+    "pinyin": "gǔzhé",
+    "meaning": {
+      "vi": "gãy xương",
+      "en": "bone fracture; to fracture a bone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他滑雪时摔了一跤，左腿骨折了。",
+      "pinyin": "Tā huáxuě shí shuāi le yì jiāo, zuǒtuǐ gǔzhé le.",
+      "meaning": {
+        "vi": "Anh ấy bị ngã khi trượt tuyết nên gãy xương chân trái.",
+        "en": "He took a fall while skiing and fractured his left leg."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1556",
+    "hanzi": "固执",
+    "pinyin": "gùzhi",
+    "meaning": {
+      "vi": "cố chấp; bướng bỉnh; ngoan cố",
+      "en": "stubborn; obstinate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别这么固执，听听大家的建议吧。",
+      "pinyin": "Bié zhème gùzhi, tīngting dàjiā de jiànyì ba.",
+      "meaning": {
+        "vi": "Đừng cố chấp như thế, hãy nghe thử góp ý của mọi người xem.",
+        "en": "Don't be so stubborn; listen to everyone's advice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1557",
+    "hanzi": "雇主",
+    "pinyin": "gùzhǔ",
+    "meaning": {
+      "vi": "chủ sử dụng lao động; người thuê mướn",
+      "en": "employer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雇主应当按时给员工发放工资。",
+      "pinyin": "Gùzhǔ yīngdāng ànshí gěi yuángōng fāfàng gōngzī.",
+      "meaning": {
+        "vi": "Người sử dụng lao động phải trả lương đúng hạn cho nhân viên.",
+        "en": "Employers should pay their staff on time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1558",
+    "hanzi": "海报",
+    "pinyin": "hǎibào",
+    "meaning": {
+      "vi": "áp phích; tấm quảng cáo; poster",
+      "en": "poster"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "门口贴着一张音乐会的宣传海报。",
+      "pinyin": "Ménkǒu tiēzhe yì zhāng yīnyuèhuì de xuānchuán hǎibào.",
+      "meaning": {
+        "vi": "Ngoài cửa dán một tấm áp phích quảng cáo cho buổi hòa nhạc.",
+        "en": "A concert poster is pasted by the entrance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1559",
+    "hanzi": "海滨",
+    "pinyin": "hǎibīn",
+    "meaning": {
+      "vi": "ven biển; bờ biển",
+      "en": "seaside; coast; beachfront"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天去海滨城市度假非常舒服。",
+      "pinyin": "Xiàtiān qù hǎibīn chéngshì dùjià fēicháng shūfu.",
+      "meaning": {
+        "vi": "Mùa hè đi nghỉ mát ở thành phố ven biển rất dễ chịu.",
+        "en": "Vacationing in a coastal city in summer is very pleasant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1560",
+    "hanzi": "害虫",
+    "pinyin": "hàichóng",
+    "meaning": {
+      "vi": "sâu hại; côn trùng gây hại",
+      "en": "pest; harmful insect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "青蛙能帮助农民吃掉田里的害虫。",
+      "pinyin": "Qīngwā néng bāngzhù nóngmín chīdiào tián lǐ de hàichóng.",
+      "meaning": {
+        "vi": "Ếch có thể giúp nông dân ăn sạch sâu hại ngoài đồng.",
+        "en": "Frogs help farmers eat pests in the fields."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1561",
+    "hanzi": "海盗",
+    "pinyin": "hǎidào",
+    "meaning": {
+      "vi": "hải tặc; cướp biển",
+      "en": "pirate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们特别爱听关于海盗的冒险故事。",
+      "pinyin": "Háizimen tèbié ài tīng guānyú hǎidào de màoxiǎn gùshi.",
+      "meaning": {
+        "vi": "Lũ trẻ đặc biệt thích nghe truyện phiêu lưu về hải tặc.",
+        "en": "Kids especially love hearing adventure stories about pirates."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1562",
+    "hanzi": "海军",
+    "pinyin": "hǎijūn",
+    "meaning": {
+      "vi": "hải quân",
+      "en": "navy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的哥哥大学毕业后加入了海军。",
+      "pinyin": "Tā de gēge dàxué bìyè hòu jiārù le hǎijūn.",
+      "meaning": {
+        "vi": "Anh trai cậu ấy đã gia nhập hải quân sau khi tốt nghiệp đại học.",
+        "en": "His older brother joined the navy after graduating from college."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1563",
+    "hanzi": "海量",
+    "pinyin": "hǎiliàng",
+    "meaning": {
+      "vi": "khối lượng khổng lồ; tửu lượng rất cao",
+      "en": "massive amount; great capacity for alcohol"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "互联网上每天都会产生海量信息。",
+      "pinyin": "Hùliánwǎng shàng měitiān dōu huì chǎnshēng hǎiliàng xìnxī.",
+      "meaning": {
+        "vi": "Trên Internet mỗi ngày đều sản sinh ra lượng thông tin khổng lồ.",
+        "en": "A massive amount of information is generated online every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1564",
+    "hanzi": "海绵",
+    "pinyin": "hǎimián",
+    "meaning": {
+      "vi": "bọt biển; miếng mút; xốp",
+      "en": "sponge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我用湿海绵把桌子擦得干干净净。",
+      "pinyin": "Wǒ yòng shī hǎimián bǎ zhuōzi cā de gāngānjìngjìng.",
+      "meaning": {
+        "vi": "Tôi dùng miếng mút ướt lau chiếc bàn sạch bong.",
+        "en": "I wiped the table spotless with a damp sponge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1565",
+    "hanzi": "骇人听闻",
+    "pinyin": "hàiréntīngwén",
+    "meaning": {
+      "vi": "kinh hoàng; rợn người; gây chấn động khi nghe thấy",
+      "en": "shocking; appalling; horrifying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个骇人听闻的消息震惊了所有人。",
+      "pinyin": "Zhè ge hàiréntīngwén de xiāoxi zhènjīng le suǒyǒu rén.",
+      "meaning": {
+        "vi": "Tin tức kinh hoàng này đã khiến tất cả mọi người bàng hoàng.",
+        "en": "This shocking piece of news stunned everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1566",
+    "hanzi": "海滩",
+    "pinyin": "hǎitān",
+    "meaning": {
+      "vi": "bãi biển",
+      "en": "beach"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "傍晚我们光着脚在海滩上散步。",
+      "pinyin": "Bàngwǎn wǒmen guāngzhe jiǎo zài hǎitān shàng sànbù.",
+      "meaning": {
+        "vi": "Chập tối chúng tôi đi chân trần dạo bước trên bãi biển.",
+        "en": "At dusk we strolled barefoot along the beach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1567",
+    "hanzi": "海豚",
+    "pinyin": "hǎitún",
+    "meaning": {
+      "vi": "cá heo",
+      "en": "dolphin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海洋馆里的海豚表演非常精彩。",
+      "pinyin": "Hǎiyángguǎn lǐ de hǎitún biǎoyǎn fēicháng jīngcǎi.",
+      "meaning": {
+        "vi": "Màn biểu diễn cá heo trong thủy cung vô cùng đặc sắc.",
+        "en": "The dolphin show at the aquarium is wonderful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1568",
+    "hanzi": "海湾",
+    "pinyin": "hǎiwān",
+    "meaning": {
+      "vi": "vịnh biển",
+      "en": "bay; gulf"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几艘白色的小船安静地停在海湾里。",
+      "pinyin": "Jǐ sōu báisè de xiǎochuán ānjìng de tíng zài hǎiwān lǐ.",
+      "meaning": {
+        "vi": "Mấy chiếc thuyền nhỏ màu trắng neo đậu yên bình trong vịnh.",
+        "en": "Several small white boats sit quietly in the bay."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1569",
+    "hanzi": "海峡",
+    "pinyin": "hǎixiá",
+    "meaning": {
+      "vi": "eo biển",
+      "en": "strait; channel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那座大桥横跨了宽阔的海峡。",
+      "pinyin": "Nà zuò dàqiáo héngkuà le kuānkuò de hǎixiá.",
+      "meaning": {
+        "vi": "Cây cầu lớn ấy bắc ngang qua eo biển rộng lớn.",
+        "en": "That bridge spans the wide strait."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1570",
+    "hanzi": "海啸",
+    "pinyin": "hǎixiào",
+    "meaning": {
+      "vi": "sóng thần",
+      "en": "tsunami"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "强震发生后，沿海发布了海啸预警。",
+      "pinyin": "Qiángzhèn fāshēng hòu, yánhǎi fābù le hǎixiào yùjǐng.",
+      "meaning": {
+        "vi": "Sau trận động đất mạnh, vùng ven biển đã phát cảnh báo sóng thần.",
+        "en": "After the strong earthquake, a tsunami warning was issued along the coast."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1571",
+    "hanzi": "海运",
+    "pinyin": "hǎiyùn",
+    "meaning": {
+      "vi": "vận chuyển đường biển",
+      "en": "sea transport; ocean shipping"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批重货走海运会便宜很多。",
+      "pinyin": "Zhè pī zhònghuò zǒu hǎiyùn huì piányi hěn duō.",
+      "meaning": {
+        "vi": "Lô hàng nặng này đi bằng đường biển sẽ rẻ hơn nhiều.",
+        "en": "Shipping this heavy cargo by sea will be much cheaper."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1572",
+    "hanzi": "海藻",
+    "pinyin": "hǎizǎo",
+    "meaning": {
+      "vi": "tảo biển; rong biển",
+      "en": "seaweed; marine algae"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清澈的海水里长着一片片海藻。",
+      "pinyin": "Qīngchè de hǎishuǐ lǐ zhǎngzhe yí piànpiàn hǎizǎo.",
+      "meaning": {
+        "vi": "Dưới làn nước biển trong vắt mọc từng mảng rong biển.",
+        "en": "Patches of seaweed grow in the clear seawater."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1573",
+    "hanzi": "函",
+    "pinyin": "hán",
+    "meaning": {
+      "vi": "thư từ; công văn; phong bì",
+      "en": "letter; official correspondence; envelope"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请您收到公函后尽快回复我们。",
+      "pinyin": "Qǐng nín shōudào gōnghán hòu jǐnkuài huífù wǒmen.",
+      "meaning": {
+        "vi": "Xin ngài hồi âm cho chúng tôi sớm nhất sau khi nhận được công văn.",
+        "en": "Please reply to us as soon as possible after receiving the official letter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1574",
+    "hanzi": "酣畅",
+    "pinyin": "hānchàng",
+    "meaning": {
+      "vi": "sảng khoái; thỏa thích; hết mình",
+      "en": "hearty; uninhibited; deeply satisfying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "跑完步洗个热水澡，真是酣畅。",
+      "pinyin": "Pǎo wán bù xǐ gè rèshuǐzǎo, zhēn shì hānchàng.",
+      "meaning": {
+        "vi": "Chạy bộ xong tắm nước nóng một cái thật sảng khoái.",
+        "en": "Taking a hot shower after a run feels wonderfully refreshing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1575",
+    "hanzi": "寒带",
+    "pinyin": "hándài",
+    "meaning": {
+      "vi": "vùng hàn đới",
+      "en": "frigid zone; polar climate zone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "寒带地区一年到头都非常寒冷。",
+      "pinyin": "Hándài dìqū yì nián dào tóu dōu fēicháng hánlěng.",
+      "meaning": {
+        "vi": "Khu vực hàn đới lạnh giá suốt cả năm.",
+        "en": "The frigid zone stays bitterly cold all year round."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1576",
+    "hanzi": "汉服",
+    "pinyin": "hànfú",
+    "meaning": {
+      "vi": "Hán phục (trang phục truyền thống của người Hán)",
+      "en": "Hanfu (traditional Han Chinese clothing)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在公园里穿着汉服拍了很多照片。",
+      "pinyin": "Tā zài gōngyuán lǐ chuānzhe hànfú pāi le hěn duō zhàopiàn.",
+      "meaning": {
+        "vi": "Cô ấy mặc Hán phục chụp rất nhiều ảnh trong công viên.",
+        "en": "She took many photos wearing Hanfu in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1577",
+    "hanzi": "涵盖",
+    "pinyin": "hángài",
+    "meaning": {
+      "vi": "bao gồm; bao quát; bao phủ",
+      "en": "to cover; to encompass; to include"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这门课程涵盖了基础和进阶内容。",
+      "pinyin": "Zhè mén kèchéng hángài le jīchǔ hé jìnjiē nèiróng.",
+      "meaning": {
+        "vi": "Khóa học này bao gồm cả nội dung cơ bản lẫn nâng cao.",
+        "en": "This course covers both basic and advanced content."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1578",
+    "hanzi": "航海",
+    "pinyin": "hánghǎi",
+    "meaning": {
+      "vi": "đi biển; hàng hải",
+      "en": "navigation; seafaring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "古代水手靠星星在海上辨别航海方向。",
+      "pinyin": "Gǔdài shuǐshǒu kào xīngxing zài hǎishàng biànbié hánghǎi fāngxiàng.",
+      "meaning": {
+        "vi": "Thủy thủ thời xưa dựa vào các vì sao để xác định hướng đi trên biển.",
+        "en": "Ancient sailors relied on stars to navigate their course at sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1579",
+    "hanzi": "行家",
+    "pinyin": "hángjia",
+    "meaning": {
+      "vi": "người thạo nghề; chuyên gia; dân trong nghề",
+      "en": "expert; connoisseur; old hand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "说到修电脑，他可是真正的行家。",
+      "pinyin": "Shuōdào xiū diànnǎo, tā kěshì zhēnzhèng de hángjia.",
+      "meaning": {
+        "vi": "Nói về sửa máy tính thì anh ấy đúng là chuyên gia thực thụ.",
+        "en": "When it comes to fixing computers, he is a real expert."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1580",
+    "hanzi": "行列",
+    "pinyin": "hángliè",
+    "meaning": {
+      "vi": "hàng ngũ; dãy hàng",
+      "en": "ranks; line; row"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "越来越多的年轻人加入了志愿者行列。",
+      "pinyin": "Yuèláiyuè duō de niánqīngrén jiārù le zhìyuànzhě hángliè.",
+      "meaning": {
+        "vi": "Ngày càng nhiều bạn trẻ gia nhập hàng ngũ tình nguyện viên.",
+        "en": "More and more young people have joined the ranks of volunteers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1581",
+    "hanzi": "行情",
+    "pinyin": "hángqíng",
+    "meaning": {
+      "vi": "tình hình thị trường; giá cả thị trường",
+      "en": "market price; market conditions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "买房之前最好先了解一下当地行情。",
+      "pinyin": "Mǎi fáng zhīqián zuìhǎo xiān liǎojiě yíxià dāngdì hángqíng.",
+      "meaning": {
+        "vi": "Trước khi mua nhà tốt nhất nên tìm hiểu tình hình giá cả địa phương.",
+        "en": "Before buying a house, it's best to check the local market conditions first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1582",
+    "hanzi": "夯实",
+    "pinyin": "hāngshí",
+    "meaning": {
+      "vi": "làm chắc; củng cố vững chắc",
+      "en": "to solidify; to consolidate; to tamp down firmly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学语言首先要夯实词汇和语法基础。",
+      "pinyin": "Xué yǔyán shǒuxiān yào hāngshí cíhuì hé yǔfǎ jīchǔ.",
+      "meaning": {
+        "vi": "Học ngôn ngữ trước tiên phải củng cố vững chắc nền tảng từ vựng và ngữ pháp.",
+        "en": "When learning a language, you must first build a solid foundation in vocabulary and grammar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1583",
+    "hanzi": "航天",
+    "pinyin": "hángtiān",
+    "meaning": {
+      "vi": "hàng không vũ trụ; du hành vũ trụ",
+      "en": "spaceflight; aerospace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "近年来航天技术取得了很大进步。",
+      "pinyin": "Jìnniánlái hángtiān jìshù qǔdé le hěn dà jìnbù.",
+      "meaning": {
+        "vi": "Những năm gần đây công nghệ hàng không vũ trụ đã tiến bộ rất lớn.",
+        "en": "Aerospace technology has made huge progress in recent years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1584",
+    "hanzi": "航天员",
+    "pinyin": "hángtiānyuán",
+    "meaning": {
+      "vi": "phi hành gia",
+      "en": "astronaut"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几位航天员正在空间站里做实验。",
+      "pinyin": "Jǐ wèi hángtiānyuán zhèngzài kōngjiānzhàn lǐ zuò shíyàn.",
+      "meaning": {
+        "vi": "Mấy vị phi hành gia đang làm thí nghiệm trong trạm vũ trụ.",
+        "en": "Several astronauts are conducting experiments inside the space station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1585",
+    "hanzi": "航行",
+    "pinyin": "hángxíng",
+    "meaning": {
+      "vi": "đi lại bằng tàu thuyền hoặc máy bay; hàng hành",
+      "en": "to sail; to navigate; to fly (of aircraft)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大船在大海上航行了整整三天。",
+      "pinyin": "Dàchuán zài dàhǎi shàng hángxíng le zhěngzhěng sān tiān.",
+      "meaning": {
+        "vi": "Con tàu lớn đã đi trên biển suốt ba ngày tròn.",
+        "en": "The large ship sailed on the open sea for three full days."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1586",
+    "hanzi": "航运",
+    "pinyin": "hángyùn",
+    "meaning": {
+      "vi": "vận tải đường thủy; hàng hải thương mại",
+      "en": "shipping; maritime transport"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座港口城市拥有发达的航运业。",
+      "pinyin": "Zhè zuò gǎngkǒu chéngshì yōngyǒu fādá de hángyùn yè.",
+      "meaning": {
+        "vi": "Thành phố cảng này sở hữu ngành vận tải đường thủy phát triển.",
+        "en": "This port city has a well-developed shipping industry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1587",
+    "hanzi": "憨厚",
+    "pinyin": "hānhòu",
+    "meaning": {
+      "vi": "chất phác; thật thà; hiền hậu",
+      "en": "simple and honest; good-natured and naive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位大哥笑起来显得特别憨厚。",
+      "pinyin": "Zhè wèi dàgē xiào qǐlái xiǎnde tèbié hānhòu.",
+      "meaning": {
+        "vi": "Anh chàng này mỗi khi cười trông đặc biệt hiền hậu và chất phác.",
+        "en": "This fellow looks especially honest and good-natured when he smiles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1588",
+    "hanzi": "含糊",
+    "pinyin": "hánhu",
+    "meaning": {
+      "vi": "mơ hồ; mập mờ; không rõ ràng",
+      "en": "vague; ambiguous; unclear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的回答很含糊，没有给出明确答复。",
+      "pinyin": "Tā de huídá hěn hánhu, méiyǒu gěichū míngquè dáfù.",
+      "meaning": {
+        "vi": "Câu trả lời của anh ấy rất mập mờ, không đưa ra phản hồi rõ ràng.",
+        "en": "His answer was vague and gave no clear reply."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1589",
+    "hanzi": "汗马功劳",
+    "pinyin": "hànmǎ-gōngláo",
+    "meaning": {
+      "vi": "công lao to lớn; chiến công hiển hách",
+      "en": "distinguished service; great contributions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他为公司的发展立下了汗马功劳。",
+      "pinyin": "Tā wèi gōngsī de fāzhǎn lìxià le hànmǎ-gōngláo.",
+      "meaning": {
+        "vi": "Anh ấy đã lập được công lao to lớn cho sự phát triển của công ty.",
+        "en": "He made outstanding contributions to the company's growth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1590",
+    "hanzi": "酣睡",
+    "pinyin": "hānshuì",
+    "meaning": {
+      "vi": "ngủ say; ngủ ngon giấc",
+      "en": "to sleep soundly; fast asleep"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小宝宝玩累了，正躺在床上酣睡。",
+      "pinyin": "Xiǎo bǎobao wán lèi le, zhèng tǎng zài chuáng shàng hānshuì.",
+      "meaning": {
+        "vi": "Em bé chơi mệt rồi, đang nằm ngủ say trên giường.",
+        "en": "The baby got tired from playing and is sleeping soundly on the bed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1591",
+    "hanzi": "捍卫",
+    "pinyin": "hànwèi",
+    "meaning": {
+      "vi": "bảo vệ; giữ vững; bênh vực",
+      "en": "to defend; to safeguard; to uphold"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们有责任捍卫自己的合法权益。",
+      "pinyin": "Wǒmen yǒu zérèn hànwèi zìjǐ de héfǎ quányì.",
+      "meaning": {
+        "vi": "Chúng ta có trách nhiệm bảo vệ quyền và lợi ích hợp pháp của mình.",
+        "en": "We have a responsibility to defend our legitimate rights and interests."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1592",
+    "hanzi": "含蓄",
+    "pinyin": "hánxù",
+    "meaning": {
+      "vi": "kín đáo; hàm súc; ý nhị",
+      "en": "implicit; subtle; reserved"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中国人的表达方式往往比较含蓄。",
+      "pinyin": "Zhōngguórén de biǎodá fāngshì wǎngwǎng bǐjiào hánxù.",
+      "meaning": {
+        "vi": "Cách diễn đạt của người Trung Quốc thường khá kín đáo, ý nhị.",
+        "en": "Chinese people often express themselves in a relatively subtle way."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1593",
+    "hanzi": "寒暄",
+    "pinyin": "hánxuān",
+    "meaning": {
+      "vi": "chào hỏi xã giao; hỏi han đôi câu",
+      "en": "to exchange greetings; to make small talk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两人见面后简单寒暄了几句。",
+      "pinyin": "Liǎng rén jiànmiàn hòu jiǎndān hánxuān le jǐ jù.",
+      "meaning": {
+        "vi": "Hai người gặp nhau xong hỏi han xã giao đôi câu.",
+        "en": "After meeting, the two exchanged a few brief pleasantries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1594",
+    "hanzi": "耗",
+    "pinyin": "hào",
+    "meaning": {
+      "vi": "hao tốn; tiêu hao; kéo dài câu giờ",
+      "en": "to consume; to use up; to waste (time/energy)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "整天玩游戏实在太耗时间了。",
+      "pinyin": "Zhěngtiān wán yóuxì shízài tài hào shíjiān le.",
+      "meaning": {
+        "vi": "Chơi game suốt cả ngày thực sự quá tốn thời gian.",
+        "en": "Playing games all day really eats up too much time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1595",
+    "hanzi": "好比",
+    "pinyin": "hǎobǐ",
+    "meaning": {
+      "vi": "ví như; giống như là",
+      "en": "to be just like; can be compared to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人生好比一场充满惊喜的旅行。",
+      "pinyin": "Rénshēng hǎobǐ yì chǎng chōngmǎn jīngxǐ de lǚxíng.",
+      "meaning": {
+        "vi": "Cuộc đời ví như một chuyến du hành đầy những bất ngờ.",
+        "en": "Life is just like a journey full of surprises."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1596",
+    "hanzi": "号称",
+    "pinyin": "hàochēng",
+    "meaning": {
+      "vi": "tự xưng; được gọi là; mang tiếng là",
+      "en": "to claim to be; to be known as"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市号称北方最美的海港。",
+      "pinyin": "Zhè zuò chéngshì hàochēng běifāng zuì měi de hǎigǎng.",
+      "meaning": {
+        "vi": "Thành phố này được mệnh danh là cảng biển đẹp nhất phương Bắc.",
+        "en": "This city is known as the prettiest seaport in the north."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1597",
+    "hanzi": "好歹",
+    "pinyin": "hǎodǎi",
+    "meaning": {
+      "vi": "tốt xấu; dù sao thì; ít nhất cũng",
+      "en": "good and bad; at least; in any case"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "再忙你也得好歹吃点东西呀。",
+      "pinyin": "Zài máng nǐ yě děi hǎodǎi chī diǎn dōngxi ya.",
+      "meaning": {
+        "vi": "Có bận mấy thì bạn ít nhất cũng phải ăn chút gì chứ.",
+        "en": "No matter how busy you are, you should at least eat something."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1598",
+    "hanzi": "耗费",
+    "pinyin": "hàofèi",
+    "meaning": {
+      "vi": "tiêu hao; tốn kém (thời gian, công sức, tiền bạc)",
+      "en": "to spend; to consume; to expend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "完成这项研究耗费了他大量精力。",
+      "pinyin": "Wánchéng zhè xiàng yánjiū hàofèi le tā dàliàng jīnglì.",
+      "meaning": {
+        "vi": "Hoàn thành nghiên cứu này đã tiêu tốn của anh ấy rất nhiều tâm sức.",
+        "en": "Completing this research took a great deal of his energy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1599",
+    "hanzi": "浩瀚",
+    "pinyin": "hàohàn",
+    "meaning": {
+      "vi": "mênh mông; bao la; bát ngát",
+      "en": "vast; boundless; immense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏夜里，我们仰望着浩瀚的星空。",
+      "pinyin": "Xiàyè lǐ, wǒmen yǎngwàngzhe hàohàn de xīngkōng.",
+      "meaning": {
+        "vi": "Trong đêm hè, chúng tôi ngước nhìn bầu trời sao mênh mông.",
+        "en": "On the summer night, we gazed up at the vast starry sky."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1600",
+    "hanzi": "豪华",
+    "pinyin": "háohuá",
+    "meaning": {
+      "vi": "sang trọng; xa hoa; lộng lẫy",
+      "en": "luxurious; deluxe; lavish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们住进了一家非常豪华的酒店。",
+      "pinyin": "Tāmen zhùjìn le yì jiā fēicháng háohuá de jiǔdiàn.",
+      "meaning": {
+        "vi": "Họ đã nhận phòng tại một khách sạn vô cùng sang trọng.",
+        "en": "They checked into a very luxurious hotel."
+      }
+    }
+  }
+]

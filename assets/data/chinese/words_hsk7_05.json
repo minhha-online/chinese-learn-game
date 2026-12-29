@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0201",
+    "hanzi": "变形",
+    "pinyin": "biànxíng",
+    "meaning": {
+      "vi": "biến dạng; thay đổi hình dạng",
+      "en": "to deform; to become distorted; to morph"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件毛衣洗完以后有点变形了。",
+      "pinyin": "Zhè jiàn máoyī xǐ wán yǐhòu yǒudiǎn biànxíng le.",
+      "meaning": {
+        "vi": "Chiếc áo len này sau khi giặt xong hơi bị biến dạng rồi.",
+        "en": "This sweater lost its shape a little after being washed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0202",
+    "hanzi": "变异",
+    "pinyin": "biànyì",
+    "meaning": {
+      "vi": "biến dị; biến đổi bất thường",
+      "en": "to mutate; mutation; variation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科学家正在研究这种病毒是如何变异的。",
+      "pinyin": "Kēxuéjiā zhèngzài yánjiū zhè zhǒng bìngdú shì rúhé biànyì de.",
+      "meaning": {
+        "vi": "Các nhà khoa học đang nghiên cứu cách loại vi-rút này biến dị.",
+        "en": "Scientists are studying how this virus mutates."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0203",
+    "hanzi": "边缘",
+    "pinyin": "biānyuán",
+    "meaning": {
+      "vi": "rìa; mép; ngoài lề",
+      "en": "edge; margin; fringe; marginal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别把杯子放在桌子边缘，容易摔碎。",
+      "pinyin": "Bié bǎ bēizi fàng zài zhuōzi biānyuán, róngyì shuāisuì.",
+      "meaning": {
+        "vi": "Đừng đặt cốc sát mép bàn, dễ bị rơi vỡ lắm.",
+        "en": "Don't put the cup on the edge of the table; it might fall and break."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0204",
+    "hanzi": "边远",
+    "pinyin": "biānyuǎn",
+    "meaning": {
+      "vi": "xa xôi; hẻo lánh",
+      "en": "remote; outlying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那个边远山区终于修通了公路。",
+      "pinyin": "Nà ge biānyuǎn shānqū zhōngyú xiūtōng le gōnglù.",
+      "meaning": {
+        "vi": "Vùng núi xa xôi hẻo lánh đó cuối cùng đã làm xong đường ô tô.",
+        "en": "A highway has finally been built to connect that remote mountain area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0205",
+    "hanzi": "编造",
+    "pinyin": "biānzào",
+    "meaning": {
+      "vi": "bịa đặt; thêu dệt",
+      "en": "to fabricate; to make up; to invent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他为了逃避责任，编造了一个假理由。",
+      "pinyin": "Tā wèile táobì zérèn, biānzào le yí ge jiǎ lǐyóu.",
+      "meaning": {
+        "vi": "Để trốn tránh trách nhiệm, anh ta đã bịa ra một lý do giả.",
+        "en": "To evade responsibility, he made up a false excuse."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0206",
+    "hanzi": "辩证",
+    "pinyin": "biànzhèng",
+    "meaning": {
+      "vi": "biện chứng; phân tích toàn diện",
+      "en": "dialectical; to view from both sides"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要用辩证的眼光看待这件事。",
+      "pinyin": "Wǒmen yào yòng biànzhèng de yǎnguāng kàndài zhè jiàn shì.",
+      "meaning": {
+        "vi": "Chúng ta cần nhìn nhận sự việc này bằng con mắt biện chứng.",
+        "en": "We should look at this matter dialectically."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0207",
+    "hanzi": "贬值",
+    "pinyin": "biǎnzhí",
+    "meaning": {
+      "vi": "mất giá; sụt giá trị",
+      "en": "to depreciate; to devalue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "受经济影响，当地货币近期有所贬值。",
+      "pinyin": "Shòu jīngjì yǐngxiǎng, dāngdì huòbì jìnqī yǒusuǒ biǎnzhí.",
+      "meaning": {
+        "vi": "Chịu ảnh hưởng của kinh tế, đồng tiền địa phương gần đây hơi mất giá.",
+        "en": "Affected by the economy, the local currency has depreciated recently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0208",
+    "hanzi": "编制",
+    "pinyin": "biānzhì",
+    "meaning": {
+      "vi": "biên soạn; lập (kế hoạch); biên chế",
+      "en": "to draw up; to compile; staffing quota"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "财务部正在编制明年的预算报告。",
+      "pinyin": "Cáiwùbù zhèngzài biānzhì míngnián de yùsuàn bàogào.",
+      "meaning": {
+        "vi": "Phòng tài chính đang lập báo cáo ngân sách cho năm tới.",
+        "en": "The finance department is drawing up next year's budget report."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0209",
+    "hanzi": "编织",
+    "pinyin": "biānzhī",
+    "meaning": {
+      "vi": "đan; dệt; tạo dựng",
+      "en": "to weave; to knit; to braid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶喜欢在冬天给我编织围巾。",
+      "pinyin": "Nǎinai xǐhuan zài dōngtiān gěi wǒ biānzhī wéijīn.",
+      "meaning": {
+        "vi": "Bà nội thích đan khăn quàng cho tôi vào mùa đông.",
+        "en": "Grandma likes to knit scarves for me in winter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0210",
+    "hanzi": "辫子",
+    "pinyin": "biànzi",
+    "meaning": {
+      "vi": "bím tóc; đuôi tóc tết",
+      "en": "braid; plait; pigtail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小女孩扎着两条可爱的长辫子。",
+      "pinyin": "Xiǎo nǚhái zhā zhe liǎng tiáo kě'ài de cháng biànzi.",
+      "meaning": {
+        "vi": "Cô bé tết hai bím tóc dài rất dễ thương.",
+        "en": "The little girl wears two cute long braids."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0211",
+    "hanzi": "标",
+    "pinyin": "biāo",
+    "meaning": {
+      "vi": "đánh dấu; ghi rõ; đề",
+      "en": "to mark; to label; to indicate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请用红笔把文章里的重点标出来。",
+      "pinyin": "Qǐng yòng hóngbǐ bǎ wénzhāng li de zhòngdiǎn biāo chūlái.",
+      "meaning": {
+        "vi": "Vui lòng dùng bút đỏ đánh dấu những ý trọng tâm trong bài viết.",
+        "en": "Please mark the key points in the article with a red pen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0212",
+    "hanzi": "表白",
+    "pinyin": "biǎobái",
+    "meaning": {
+      "vi": "tỏ tình; bày tỏ tình cảm",
+      "en": "to confess one's feelings; to declare love"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业那天，他鼓起勇气向她表白了。",
+      "pinyin": "Bìyè nà tiān, tā gǔqǐ yǒngqì xiàng tā biǎobái le.",
+      "meaning": {
+        "vi": "Ngày tốt nghiệp, anh ấy lấy hết can đảm tỏ tình với cô ấy.",
+        "en": "On graduation day, he plucked up the courage to confess his feelings to her."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0213",
+    "hanzi": "标榜",
+    "pinyin": "biāobǎng",
+    "meaning": {
+      "vi": "tự đề cao; phô trương; tự xưng",
+      "en": "to flaunt; to parade oneself as; to boast"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是标榜自己是个特别公正的人。",
+      "pinyin": "Tā zǒngshì biāobǎng zìjǐ shì ge tèbié gōngzhèng de rén.",
+      "meaning": {
+        "vi": "Anh ta lúc nào cũng tự đề cao mình là người đặc biệt công tâm.",
+        "en": "He always parades himself as a particularly fair person."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0214",
+    "hanzi": "标本",
+    "pinyin": "biāoběn",
+    "meaning": {
+      "vi": "mẫu vật; tiêu bản",
+      "en": "specimen; sample"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆里展出了许多珍贵的植物标本。",
+      "pinyin": "Bówùguǎn li zhǎnchū le xǔduō zhēnguì de zhíwù biāoběn.",
+      "meaning": {
+        "vi": "Trong bảo tàng trưng bày rất nhiều mẫu vật thực vật quý giá.",
+        "en": "The museum displays many precious plant specimens."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0215",
+    "hanzi": "标点",
+    "pinyin": "biāodiǎn",
+    "meaning": {
+      "vi": "dấu câu",
+      "en": "punctuation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写作文时，标点符号一定要使用正确。",
+      "pinyin": "Xiě zuòwén shí, biāodiǎn fúhào yídìng yào shǐyòng zhèngquè.",
+      "meaning": {
+        "vi": "Khi viết bài văn, dấu câu nhất định phải dùng cho đúng.",
+        "en": "When writing an essay, you must use punctuation marks correctly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0216",
+    "hanzi": "标记",
+    "pinyin": "biāojì",
+    "meaning": {
+      "vi": "đánh dấu; ký hiệu, dấu hiệu",
+      "en": "to mark; sign; mark"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在地图上用铅笔做了一个标记。",
+      "pinyin": "Tā zài dìtú shang yòng qiānbǐ zuò le yí ge biāojì.",
+      "meaning": {
+        "vi": "Anh ấy dùng bút chì đánh một dấu lên bản đồ.",
+        "en": "He made a mark on the map with a pencil."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0217",
+    "hanzi": "表决",
+    "pinyin": "biǎojué",
+    "meaning": {
+      "vi": "biểu quyết; bỏ phiếu quyết định",
+      "en": "to vote on; to decide by vote"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项新提案已经通过举手表决。",
+      "pinyin": "Zhè xiàng xīn tí'àn yǐjīng tōngguò jǔshǒu biǎojué.",
+      "meaning": {
+        "vi": "Đề xuất mới này đã được thông qua bằng hình thức giơ tay biểu quyết.",
+        "en": "This new proposal has been passed by a show of hands."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0218",
+    "hanzi": "标签",
+    "pinyin": "biāoqiān",
+    "meaning": {
+      "vi": "nhãn; thẻ; tem nhãn",
+      "en": "label; tag"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "买衣服前，最好先看一下上面的标签。",
+      "pinyin": "Mǎi yīfu qián, zuìhǎo xiān kàn yíxià shàngmiàn de biāoqiān.",
+      "meaning": {
+        "vi": "Trước khi mua quần áo, tốt nhất nên xem qua nhãn mác bên trên.",
+        "en": "Before buying clothes, it's best to check the label first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0219",
+    "hanzi": "飙升",
+    "pinyin": "biāoshēng",
+    "meaning": {
+      "vi": "tăng vọt; vọt lên nhanh chóng",
+      "en": "to skyrocket; to soar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "旅游旺季到了，附近的房价迅速飙升。",
+      "pinyin": "Lǚyóu wàngjì dào le, fùjìn de fángjià xùnsù biāoshēng.",
+      "meaning": {
+        "vi": "Mùa du lịch cao điểm đến rồi, giá phòng gần đây tăng vọt nhanh chóng.",
+        "en": "As peak tourist season arrived, nearby room rates skyrocketed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0220",
+    "hanzi": "标示",
+    "pinyin": "biāoshì",
+    "meaning": {
+      "vi": "chỉ rõ; đánh dấu hiển thị",
+      "en": "to indicate clearly; to mark; sign"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路口明确标示了安全出口的方向。",
+      "pinyin": "Lùkǒu míngquè biāoshì le ānquán chūkǒu de fāngxiàng.",
+      "meaning": {
+        "vi": "Ở ngã rẽ có biển chỉ rõ hướng lối thoát hiểm.",
+        "en": "The intersection clearly indicates the direction of the emergency exit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0221",
+    "hanzi": "表述",
+    "pinyin": "biǎoshù",
+    "meaning": {
+      "vi": "trình bày; diễn đạt bằng lời",
+      "en": "to formulate; to articulate; expression"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这句话的表述不太清楚，需要再修改。",
+      "pinyin": "Zhè jù huà de biǎoshù bú tài qīngchu, xūyào zài xiūgǎi.",
+      "meaning": {
+        "vi": "Cách diễn đạt câu này chưa rõ lắm, cần sửa lại.",
+        "en": "The phrasing of this sentence isn't very clear and needs revision."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0222",
+    "hanzi": "表率",
+    "pinyin": "biǎoshuài",
+    "meaning": {
+      "vi": "tấm gương; gương mẫu",
+      "en": "good example; role model"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母的言行举止是孩子最好的表率。",
+      "pinyin": "Fùmǔ de yánxíng jǔzhǐ shì háizi zuìhǎo de biǎoshuài.",
+      "meaning": {
+        "vi": "Lời nói và hành động của cha mẹ là tấm gương tốt nhất cho con cái.",
+        "en": "Parents' words and actions are the best role model for their children."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0223",
+    "hanzi": "表态",
+    "pinyin": "biǎotài",
+    "meaning": {
+      "vi": "bày tỏ thái độ; lên tiếng nêu lập trường",
+      "en": "to state one's position; to declare one's stance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "对于这个方案，他目前还没有正式表态。",
+      "pinyin": "Duìyú zhè ge fāng'àn, tā mùqián hái méiyǒu zhèngshì biǎotài.",
+      "meaning": {
+        "vi": "Về phương án này, hiện tại anh ấy vẫn chưa chính thức bày tỏ thái độ.",
+        "en": "Regarding this plan, he hasn't formally stated his position yet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0224",
+    "hanzi": "标语",
+    "pinyin": "biāoyǔ",
+    "meaning": {
+      "vi": "khẩu hiệu; biểu ngữ",
+      "en": "slogan; banner"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "校园门口挂着欢迎新生的红色标语。",
+      "pinyin": "Xiàoyuán ménkǒu guà zhe huānyíng xīnshēng de hóngsè biāoyǔ.",
+      "meaning": {
+        "vi": "Trước cổng trường treo biểu ngữ màu đỏ chào đón tân sinh viên.",
+        "en": "A red banner welcoming new students hangs at the school gate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0225",
+    "hanzi": "表彰",
+    "pinyin": "biǎozhāng",
+    "meaning": {
+      "vi": "tuyên dương; biểu dương; khen thưởng",
+      "en": "to commend; to cite; to praise publicly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司召开大会，表彰了一批优秀员工。",
+      "pinyin": "Gōngsī zhàokāi dàhuì, biǎozhāng le yì pī yōuxiù yuángōng.",
+      "meaning": {
+        "vi": "Công ty mở hội nghị để tuyên dương một loạt nhân viên xuất sắc.",
+        "en": "The company held a meeting to commend a group of outstanding employees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0226",
+    "hanzi": "标识",
+    "pinyin": "biāoshí",
+    "meaning": {
+      "vi": "dấu hiệu nhận diện; biển chỉ dẫn; logo",
+      "en": "sign; logo; identifier"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "机场里的中英文标识非常醒目。",
+      "pinyin": "Jīchǎng li de Zhōng-Yīngwén biāoshí fēicháng xǐngmù.",
+      "meaning": {
+        "vi": "Các biển chỉ dẫn tiếng Trung và tiếng Anh trong sân bay rất dễ thấy.",
+        "en": "The bilingual Chinese and English signs at the airport are very eye-catching."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0227",
+    "hanzi": "标致",
+    "pinyin": "biāozhì",
+    "meaning": {
+      "vi": "xinh đẹp; thanh tú; cân đối",
+      "en": "good-looking; handsome; well-proportioned"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这姑娘长得十分标致，性格也很好。",
+      "pinyin": "Zhè gūniang zhǎng de shífēn biāozhì, xìnggé yě hěn hǎo.",
+      "meaning": {
+        "vi": "Cô gái này trông rất thanh tú, tính cách lại tốt.",
+        "en": "This young woman is very pretty and has a great personality too."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0228",
+    "hanzi": "比比皆是",
+    "pinyin": "bǐbǐ-jiēshì",
+    "meaning": {
+      "vi": "nhan nhản; đâu đâu cũng có",
+      "en": "to be found everywhere; ubiquitous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这样感人的故事在生活中比比皆是。",
+      "pinyin": "Zhèyàng gǎnrén de gùshi zài shēnghuó zhōng bǐbǐ-jiēshì.",
+      "meaning": {
+        "vi": "Những câu chuyện cảm động như vậy có đầy rẫy trong cuộc sống.",
+        "en": "Such touching stories can be found everywhere in life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0229",
+    "hanzi": "弊病",
+    "pinyin": "bìbìng",
+    "meaning": {
+      "vi": "tệ nạn; nhược điểm; bất cập",
+      "en": "malpractice; flaw; abuse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "旧的管理制度已经暴露出不少弊病。",
+      "pinyin": "Jiù de guǎnlǐ zhìdù yǐjīng bàolù chū bùshǎo bìbìng.",
+      "meaning": {
+        "vi": "Chế độ quản lý cũ đã bộc lộ không ít bất cập.",
+        "en": "The old management system has exposed quite a few flaws."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0230",
+    "hanzi": "必不可少",
+    "pinyin": "bìbùkěshǎo",
+    "meaning": {
+      "vi": "không thể thiếu; thiết yếu",
+      "en": "indispensable; essential"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "耐心是学好一门外语必不可少的品质。",
+      "pinyin": "Nàixīn shì xuéhǎo yì mén wàiyǔ bìbùkěshǎo de pǐnzhì.",
+      "meaning": {
+        "vi": "Kiên nhẫn là phẩm chất không thể thiếu để học giỏi một ngoại ngữ.",
+        "en": "Patience is an indispensable quality for mastering a foreign language."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0231",
+    "hanzi": "必定",
+    "pinyin": "bìdìng",
+    "meaning": {
+      "vi": "chắc chắn; nhất định",
+      "en": "certainly; inevitably; be bound to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要坚持下去，你必定能够成功。",
+      "pinyin": "Zhǐyào jiānchí xiàqù, nǐ bìdìng nénggòu chénggōng.",
+      "meaning": {
+        "vi": "Chỉ cần kiên trì đến cùng, bạn chắc chắn sẽ thành công.",
+        "en": "As long as you keep going, you are bound to succeed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0232",
+    "hanzi": "弊端",
+    "pinyin": "bìduān",
+    "meaning": {
+      "vi": "mặt hại; khuyết điểm; tệ đoan",
+      "en": "drawback; shortcoming; malpractice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种做法虽然见效快，但也有明显弊端。",
+      "pinyin": "Zhè zhǒng zuòfǎ suīrán jiànxiào kuài, dàn yě yǒu míngxiǎn bìduān.",
+      "meaning": {
+        "vi": "Cách làm này tuy có hiệu quả nhanh nhưng cũng có mặt hại rõ rệt.",
+        "en": "Although this approach works quickly, it also has obvious drawbacks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0233",
+    "hanzi": "憋",
+    "pinyin": "biē",
+    "meaning": {
+      "vi": "nhịn; kìm nén; nghẹt thở",
+      "en": "to hold back; to suppress; to suffocate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有话就直说，别老憋在心里。",
+      "pinyin": "Yǒuhuà jiù zhí shuō, bié lǎo biē zài xīnli.",
+      "meaning": {
+        "vi": "Có chuyện gì thì nói thẳng, đừng cứ giữ nén trong lòng.",
+        "en": "If you have something to say, just say it—don't bottle it up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0234",
+    "hanzi": "别具匠心",
+    "pinyin": "biéjù-jiàngxīn",
+    "meaning": {
+      "vi": "độc đáo sáng tạo; khéo léo tinh tế",
+      "en": "ingenious; showing originality and craftsmanship"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座园林的设计真是别具匠心。",
+      "pinyin": "Zhè zuò yuánlín de shèjì zhēn shì biéjù-jiàngxīn.",
+      "meaning": {
+        "vi": "Thiết kế của khu vườn cổ này thật sự rất độc đáo và tinh tế.",
+        "en": "The design of this garden is truly ingenious."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0235",
+    "hanzi": "别看",
+    "pinyin": "biékàn",
+    "meaning": {
+      "vi": "đừng thấy… mà tưởng; tuy… nhưng",
+      "en": "don't be fooled by; even though"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别看他年纪小，做事可稳重了。",
+      "pinyin": "Biékàn tā niánjì xiǎo, zuòshì kě wěnzhòng le.",
+      "meaning": {
+        "vi": "Đừng thấy cậu ấy nhỏ tuổi mà coi thường, làm việc chín chắn lắm đấy.",
+        "en": "Even though he is young, he handles things very steadily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0236",
+    "hanzi": "别扭",
+    "pinyin": "bièniu",
+    "meaning": {
+      "vi": "gượng gạo; khó chịu; bất đồng",
+      "en": "awkward; uncomfortable; at odds"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们吵架后，见面感觉有点别扭。",
+      "pinyin": "Tāmen chǎojià hòu, jiànmiàn gǎnjué yǒudiǎn bièniu.",
+      "meaning": {
+        "vi": "Sau khi cãi nhau, lúc gặp mặt họ cảm thấy hơi gượng gạo.",
+        "en": "After arguing, they felt a bit awkward meeting each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0237",
+    "hanzi": "别墅",
+    "pinyin": "biéshù",
+    "meaning": {
+      "vi": "biệt thự",
+      "en": "villa"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们一家去年在海边买了一栋别墅。",
+      "pinyin": "Tāmen yì jiā qùnián zài hǎibiān mǎi le yí dòng biéshù.",
+      "meaning": {
+        "vi": "Năm ngoái gia đình họ đã mua một căn biệt thự ven biển.",
+        "en": "Their family bought a villa by the sea last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0238",
+    "hanzi": "别说",
+    "pinyin": "biéshuō",
+    "meaning": {
+      "vi": "đừng nói đến; chưa kể đến; huống hồ",
+      "en": "let alone; not to mention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这里太偏僻了，别说地铁，连公交都少。",
+      "pinyin": "Zhèlǐ tài piānpì le, biéshuō dìtiě, lián gōngjiāo dōu shǎo.",
+      "meaning": {
+        "vi": "Ở đây hẻo lánh quá, đừng nói đến tàu điện ngầm, đến xe buýt cũng ít.",
+        "en": "It's too remote here—not to mention the subway, even buses are rare."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0239",
+    "hanzi": "别致",
+    "pinyin": "biézhì",
+    "meaning": {
+      "vi": "độc đáo; tinh tế; khác lạ đẹp mắt",
+      "en": "unique; chic; tasteful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她戴着一顶款式别致的草帽。",
+      "pinyin": "Tā dài zhe yì dǐng kuǎnshì biézhì de cǎomào.",
+      "meaning": {
+        "vi": "Cô ấy đội một chiếc mũ cói có kiểu dáng rất độc đáo.",
+        "en": "She is wearing a uniquely styled straw hat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0240",
+    "hanzi": "壁画",
+    "pinyin": "bìhuà",
+    "meaning": {
+      "vi": "tranh tường; bích họa",
+      "en": "mural; fresco"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "石窟里的古代壁画至今保存完好。",
+      "pinyin": "Shíkū li de gǔdài bìhuà zhìjīn bǎocún wánhǎo.",
+      "meaning": {
+        "vi": "Những bức tranh tường cổ trong hang đá đến nay vẫn được bảo tồn nguyên vẹn.",
+        "en": "The ancient murals in the grottoes remain well preserved today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0241",
+    "hanzi": "必将",
+    "pinyin": "bìjiāng",
+    "meaning": {
+      "vi": "chắc chắn sẽ; tất sẽ",
+      "en": "will inevitably; will certainly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家共同努力，必将迎来更好的明天。",
+      "pinyin": "Dàjiā gòngtóng nǔlì, bìjiāng yínglái gèng hǎo de míngtiān.",
+      "meaning": {
+        "vi": "Mọi người cùng nhau cố gắng, chắc chắn sẽ đón chào ngày mai tốt đẹp hơn.",
+        "en": "Working together, we will certainly usher in a better tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0242",
+    "hanzi": "逼近",
+    "pinyin": "bījìn",
+    "meaning": {
+      "vi": "tiến sát; áp sát; đến gần",
+      "en": "to approach closely; to close in on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "随着台风逼近，海边的风浪越来越大。",
+      "pinyin": "Suízhe táifēng bījìn, hǎibiān de fēnglàng yuèláiyuè dà.",
+      "meaning": {
+        "vi": "Khi cơn bão tiến sát, gió sóng ngoài biển ngày càng lớn.",
+        "en": "As the typhoon closed in, the wind and waves along the coast grew stronger."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0243",
+    "hanzi": "壁垒",
+    "pinyin": "bìlěi",
+    "meaning": {
+      "vi": "rào cản; thành lũy",
+      "en": "barrier; rampart; wall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国同意进一步降低贸易壁垒。",
+      "pinyin": "Liǎng guó tóngyì jìnyíbù jiàngdī màoyì bìlěi.",
+      "meaning": {
+        "vi": "Hai nước đồng ý tiếp tục giảm bớt rào cản thương mại.",
+        "en": "Both countries agreed to further lower trade barriers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0244",
+    "hanzi": "碧绿",
+    "pinyin": "bìlǜ",
+    "meaning": {
+      "vi": "xanh biếc; xanh ngọc bích",
+      "en": "jade green; bright emerald green"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阳光下，湖水显得格外碧绿清澈。",
+      "pinyin": "Yángguāng xià, húshuǐ xiǎnde géwài bìlǜ qīngchè.",
+      "meaning": {
+        "vi": "Dưới ánh nắng, nước hồ trông đặc biệt xanh biếc và trong veo.",
+        "en": "Under the sunlight, the lake water looked exceptionally emerald green and clear."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0245",
+    "hanzi": "笔墨",
+    "pinyin": "bǐmò",
+    "meaning": {
+      "vi": "chữ nghĩa; văn phong; bút mực",
+      "en": "pen and ink; words; writing style"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "作者用简洁的笔墨描绘了故乡的冬天。",
+      "pinyin": "Zuòzhě yòng jiǎnjié de bǐmò miáohuì le gùxiāng de dōngtiān.",
+      "meaning": {
+        "vi": "Tác giả dùng văn phong cô đọng để khắc họa mùa đông quê hương.",
+        "en": "The author depicted winter in his hometown with concise prose."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0246",
+    "hanzi": "避难",
+    "pinyin": "bìnàn",
+    "meaning": {
+      "vi": "lánh nạn; tị nạn",
+      "en": "to take refuge; to seek shelter or asylum"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地震发生时，居民们迅速跑向避难场所。",
+      "pinyin": "Dìzhèn fāshēng shí, jūmínmen xùnsù pǎo xiàng bìnàn chǎngsuǒ.",
+      "meaning": {
+        "vi": "Khi động đất xảy ra, người dân nhanh chóng chạy về phía nơi lánh nạn.",
+        "en": "When the earthquake struck, residents quickly ran to the shelters."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0247",
+    "hanzi": "彬彬有礼",
+    "pinyin": "bīnbīn-yǒulǐ",
+    "meaning": {
+      "vi": "lễ phép; nhã nhặn; lịch thiệp",
+      "en": "refined and courteous; polite and well-mannered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他无论对谁说话都彬彬有礼。",
+      "pinyin": "Tā wúlùn duì shuí shuōhuà dōu bīnbīn-yǒulǐ.",
+      "meaning": {
+        "vi": "Dù nói chuyện với ai, anh ấy cũng rất lịch thiệp và nhã nhặn.",
+        "en": "No matter who he talks to, he is always polite and courteous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0248",
+    "hanzi": "缤纷",
+    "pinyin": "bīnfēn",
+    "meaning": {
+      "vi": "rực rỡ; muôn màu muôn vẻ; phong phú",
+      "en": "colorful and diverse; in riotous profusion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天来了，公园里的花朵色彩缤纷。",
+      "pinyin": "Chūntiān lái le, gōngyuán li de huāduǒ sècǎi bīnfēn.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, hoa trong công viên rực rỡ sắc màu.",
+        "en": "Spring has come, and the flowers in the park are bursting with color."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0249",
+    "hanzi": "丙",
+    "pinyin": "bǐng",
+    "meaning": {
+      "vi": "thiên can thứ ba (Bính); hạng ba; loại C",
+      "en": "third of the ten Heavenly Stems; grade C; third"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批货物按质量分为甲、乙、丙三等。",
+      "pinyin": "Zhè pī huòwù àn zhìliàng fēnwéi jiǎ, yǐ, bǐng sān děng.",
+      "meaning": {
+        "vi": "Lô hàng này được chia thành ba hạng Giáp, Ất, Bính theo chất lượng.",
+        "en": "This batch of goods is divided into grades A, B, and C by quality."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0250",
+    "hanzi": "冰雹",
+    "pinyin": "bīngbáo",
+    "meaning": {
+      "vi": "mưa đá",
+      "en": "hail; hailstone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨天傍晚突然下起了一场冰雹。",
+      "pinyin": "Zuótiān bàngwǎn tūrán xiàqǐ le yì chǎng bīngbáo.",
+      "meaning": {
+        "vi": "Chập tối hôm qua trời bất ngờ đổ một trận mưa đá.",
+        "en": "A hailstorm suddenly broke out yesterday evening."
+      }
+    }
+  }
+]

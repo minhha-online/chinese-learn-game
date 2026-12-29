@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1251",
+    "hanzi": "俯视",
+    "pinyin": "fǔshì",
+    "meaning": {
+      "vi": "nhìn từ trên xuống",
+      "en": "to look down at; to overlook"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "站在塔顶可以俯视整座城市。",
+      "pinyin": "Zhàn zài tǎdǐng kěyǐ fǔshì zhěng zuò chéngshì.",
+      "meaning": {
+        "vi": "Đứng trên đỉnh tháp có thể nhìn xuống toàn bộ thành phố.",
+        "en": "Standing on top of the tower, you can overlook the entire city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1252",
+    "hanzi": "俯首",
+    "pinyin": "fǔshǒu",
+    "meaning": {
+      "vi": "cúi đầu; khuất phục",
+      "en": "to bow one's head; to submit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对困难，他从来不肯轻易俯首。",
+      "pinyin": "Miànduì kùnnan, tā cónglái bù kěn qīngyì fǔshǒu.",
+      "meaning": {
+        "vi": "Trước khó khăn, anh ấy chưa bao giờ chịu dễ dàng cúi đầu.",
+        "en": "In the face of difficulty, he never easily bows his head."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1253",
+    "hanzi": "附属",
+    "pinyin": "fùshǔ",
+    "meaning": {
+      "vi": "phụ thuộc; trực thuộc",
+      "en": "affiliated; subsidiary; attached"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷在大学附属医院看完了病。",
+      "pinyin": "Yéye zài dàxué fùshǔ yīyuàn kànwán le bìng.",
+      "meaning": {
+        "vi": "Ông nội đã khám bệnh xong ở bệnh viện trực thuộc trường đại học.",
+        "en": "Grandpa finished his appointment at the university's affiliated hospital."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1254",
+    "hanzi": "复苏",
+    "pinyin": "fùsū",
+    "meaning": {
+      "vi": "phục hồi; hồi sinh; tỉnh lại",
+      "en": "to recover; to revive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年当地旅游市场明显复苏。",
+      "pinyin": "Jīnnián dāngdì lǚyóu shìchǎng míngxiǎn fùsū.",
+      "meaning": {
+        "vi": "Năm nay thị trường du lịch địa phương phục hồi rõ rệt.",
+        "en": "The local tourism market has clearly recovered this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1255",
+    "hanzi": "富翁",
+    "pinyin": "fùwēng",
+    "meaning": {
+      "vi": "người giàu; đại gia",
+      "en": "rich man; millionaire; wealthy person"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位富翁平时生活却很节俭。",
+      "pinyin": "Nà wèi fùwēng píngshí shēnghuó què hěn jiéjiǎn.",
+      "meaning": {
+        "vi": "Người giàu đó ngày thường lại sống rất tiết kiệm.",
+        "en": "That wealthy man actually lives very frugally in daily life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1256",
+    "hanzi": "服务器",
+    "pinyin": "fúwùqì",
+    "meaning": {
+      "vi": "máy chủ (server)",
+      "en": "server (computing)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "网站太卡，估计是服务器出故障了。",
+      "pinyin": "Wǎngzhàn tài kǎ, gūjì shì fúwùqì chū gùzhàng le.",
+      "meaning": {
+        "vi": "Trang web lag quá, chắc là máy chủ gặp sự cố rồi.",
+        "en": "The website is lagging badly; the server probably malfunctioned."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1257",
+    "hanzi": "浮现",
+    "pinyin": "fúxiàn",
+    "meaning": {
+      "vi": "hiện lên; nổi lên (dần dần)",
+      "en": "to emerge; to appear; to come to mind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听着老歌，往事又浮现在眼前。",
+      "pinyin": "Tīngzhe lǎo gē, wǎngshì yòu fúxiàn zài yǎnqián.",
+      "meaning": {
+        "vi": "Nghe bài hát cũ, chuyện xưa lại hiện lên trước mắt.",
+        "en": "Listening to the old song, past memories reappeared before my eyes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1258",
+    "hanzi": "腹泻",
+    "pinyin": "fùxiè",
+    "meaning": {
+      "vi": "tiêu chảy; đi ngoài",
+      "en": "diarrhea; to have diarrhea"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他昨晚吃坏肚子，今天有点腹泻。",
+      "pinyin": "Tā zuówǎn chīhuài dùzi, jīntiān yǒudiǎn fùxiè.",
+      "meaning": {
+        "vi": "Tối qua anh ấy ăn trúng thực nên hôm nay hơi bị tiêu chảy.",
+        "en": "He upset his stomach last night and has mild diarrhea today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1259",
+    "hanzi": "复兴",
+    "pinyin": "fùxīng",
+    "meaning": {
+      "vi": "phục hưng; chấn hưng",
+      "en": "to revive; to rejuvenate; renaissance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻一代正在推动传统工艺复兴。",
+      "pinyin": "Niánqīng yídài zhèngzài tuīdòng chuántǒng gōngyì fùxīng.",
+      "meaning": {
+        "vi": "Thế hệ trẻ đang thúc đẩy sự phục hưng của nghề thủ công truyền thống.",
+        "en": "The younger generation is driving the revival of traditional crafts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1260",
+    "hanzi": "腐朽",
+    "pinyin": "fǔxiǔ",
+    "meaning": {
+      "vi": "mục nát; lạc hậu; hủ bại",
+      "en": "decayed; rotten; decadent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该抛弃那些腐朽的观念。",
+      "pinyin": "Wǒmen yīnggāi pāoqì nàxiē fǔxiǔ de guānniàn.",
+      "meaning": {
+        "vi": "Chúng ta nên từ bỏ những quan niệm lạc hậu đó.",
+        "en": "We should abandon those outdated and decadent ideas."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1261",
+    "hanzi": "抚恤",
+    "pinyin": "fǔxù",
+    "meaning": {
+      "vi": "trợ cấp (thương vong); tiền tuất",
+      "en": "to comfort and compensate (bereaved families)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司按规定向家属发放了抚恤金。",
+      "pinyin": "Gōngsī àn guīdìng xiàng jiāshǔ fāfàng le fǔxùjīn.",
+      "meaning": {
+        "vi": "Công ty đã chi trả tiền trợ cấp cho gia đình theo quy định.",
+        "en": "The company paid bereavement compensation to the family as required."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1262",
+    "hanzi": "敷衍",
+    "pinyin": "fūyǎn",
+    "meaning": {
+      "vi": "làm qua loa; đối phó; hời hợt",
+      "en": "to be perfunctory; to brush off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你认真回答问题，别总敷衍我。",
+      "pinyin": "Nǐ rènzhēn huídá wèntí, bié zǒng fūyǎn wǒ.",
+      "meaning": {
+        "vi": "Bạn trả lời câu hỏi nghiêm túc đi, đừng cứ qua loa với tôi.",
+        "en": "Answer the question seriously; stop always brushing me off."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1263",
+    "hanzi": "抚养",
+    "pinyin": "fǔyǎng",
+    "meaning": {
+      "vi": "nuôi dưỡng; cấp dưỡng",
+      "en": "to raise; to bring up; to foster"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "姐姐一个人辛苦地抚养两个孩子。",
+      "pinyin": "Jiějie yígè rén xīnkǔ de fǔyǎng liǎng gè háizi.",
+      "meaning": {
+        "vi": "Chị gái một mình vất vả nuôi dưỡng hai đứa con.",
+        "en": "My older sister works hard raising two children by herself."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1264",
+    "hanzi": "复原",
+    "pinyin": "fùyuán",
+    "meaning": {
+      "vi": "phục hồi nguyên trạng; bình phục",
+      "en": "to recover; to restore to original state"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过两周休息，他的脚伤复原了。",
+      "pinyin": "Jīngguò liǎng zhōu xiūxi, tā de jiǎoshāng fùyuán le.",
+      "meaning": {
+        "vi": "Sau hai tuần nghỉ ngơi, chấn thương chân của anh ấy đã bình phục.",
+        "en": "After two weeks of rest, his foot injury recovered."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1265",
+    "hanzi": "浮躁",
+    "pinyin": "fúzào",
+    "meaning": {
+      "vi": "nôn nóng; bộp chộp; thiếu kiên nhẫn",
+      "en": "impetuous; restless; fickle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做研究最怕心态浮躁，静不下心。",
+      "pinyin": "Zuò yánjiū zuì pà xīntài fúzào, jìng bú xià xīn.",
+      "meaning": {
+        "vi": "Làm nghiên cứu sợ nhất tâm lý nôn nóng, không tĩnh tâm được.",
+        "en": "In research, what you fear most is being restless and unable to focus."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1266",
+    "hanzi": "负重",
+    "pinyin": "fùzhòng",
+    "meaning": {
+      "vi": "mang vác nặng; gánh nặng",
+      "en": "to carry a heavy load; load-bearing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "队员们每天都要进行负重训练。",
+      "pinyin": "Duìyuánmen měitiān dōu yào jìnxíng fùzhòng xùnliàn.",
+      "meaning": {
+        "vi": "Các thành viên trong đội ngày nào cũng phải tập luyện mang nặng.",
+        "en": "The team members have to do weighted training every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1267",
+    "hanzi": "斧子",
+    "pinyin": "fǔzi",
+    "meaning": {
+      "vi": "cái rìu",
+      "en": "axe; hatchet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸用一把旧斧子劈开了木柴。",
+      "pinyin": "Bàba yòng yì bǎ jiù fǔzi pīkāi le mùchái.",
+      "meaning": {
+        "vi": "Bố dùng một cái rìu cũ chẻ đôi khúc củi.",
+        "en": "Dad split the firewood with an old axe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1268",
+    "hanzi": "富足",
+    "pinyin": "fùzú",
+    "meaning": {
+      "vi": "sung túc; đủ đầy",
+      "en": "affluent; well-off; abundant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们一家虽然普通，但过得很富足。",
+      "pinyin": "Tāmen yì jiā suīrán pǔtōng, dàn guòde hěn fùzú.",
+      "meaning": {
+        "vi": "Gia đình họ tuy bình thường nhưng sống rất đủ đầy.",
+        "en": "Although their family is ordinary, they live very comfortably."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1269",
+    "hanzi": "副作用",
+    "pinyin": "fùzuòyòng",
+    "meaning": {
+      "vi": "tác dụng phụ",
+      "en": "side effect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种药的副作用是容易让人困。",
+      "pinyin": "Zhè zhǒng yào de fùzuòyòng shì róngyì ràng rén kùn.",
+      "meaning": {
+        "vi": "Tác dụng phụ của loại thuốc này là dễ gây buồn ngủ.",
+        "en": "A side effect of this medicine is that it makes you sleepy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1270",
+    "hanzi": "钙",
+    "pinyin": "gài",
+    "meaning": {
+      "vi": "canxi",
+      "en": "calcium"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "喝牛奶是补充钙的好办法。",
+      "pinyin": "Hē niúnǎi shì bǔchōng gài de hǎo bànfǎ.",
+      "meaning": {
+        "vi": "Uống sữa bò là cách tốt để bổ sung canxi.",
+        "en": "Drinking milk is a good way to get calcium."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1271",
+    "hanzi": "概",
+    "pinyin": "gài",
+    "meaning": {
+      "vi": "đều; hết thảy (không ngoại lệ)",
+      "en": "without exception; categorically; all"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "本店特价商品售出后概不退换。",
+      "pinyin": "Běn diàn tèjià shāngpǐn shòuchū hòu gài bú tuìhuàn.",
+      "meaning": {
+        "vi": "Hàng giảm giá của tiệm sau khi bán tuyệt đối không đổi trả.",
+        "en": "Sale items in this store are non-refundable and non-exchangeable once sold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1272",
+    "hanzi": "改版",
+    "pinyin": "gǎibǎn",
+    "meaning": {
+      "vi": "cải bản; đổi phiên bản mới; tái thiết kế",
+      "en": "to redesign; to revise an edition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "杂志改版后，排版看起来清爽多了。",
+      "pinyin": "Zázhì gǎibǎn hòu, páibǎn kàn qǐlái qīngshuǎng duō le.",
+      "meaning": {
+        "vi": "Sau khi tạp chí đổi giao diện, bố cục trông thoáng mát hơn hẳn.",
+        "en": "After the magazine's redesign, the layout looks much cleaner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1273",
+    "hanzi": "改动",
+    "pinyin": "gǎidòng",
+    "meaning": {
+      "vi": "sửa đổi; điều chỉnh (một phần)",
+      "en": "to alter; to change slightly; to revise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "稿子基本写好了，只需略作改动。",
+      "pinyin": "Gǎozi jīběn xiěhǎo le, zhǐ xū lüè zuò gǎidòng.",
+      "meaning": {
+        "vi": "Bản thảo cơ bản đã viết xong, chỉ cần chỉnh sửa đôi chút.",
+        "en": "The draft is basically done and only needs minor changes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1274",
+    "hanzi": "改观",
+    "pinyin": "gǎiguān",
+    "meaning": {
+      "vi": "cải thiện; đổi mới (theo hướng tốt)",
+      "en": "to change for the better; to take on a new look"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "修好地铁后，这一带的交通大为改观。",
+      "pinyin": "Xiūhǎo dìtiě hòu, zhè yídài de jiāotōng dàwéi gǎiguān.",
+      "meaning": {
+        "vi": "Sau khi xây xong tàu điện ngầm, giao thông khu này cải thiện hẳn.",
+        "en": "After the subway was built, traffic in this area improved greatly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1275",
+    "hanzi": "概况",
+    "pinyin": "gàikuàng",
+    "meaning": {
+      "vi": "khái quát tình hình; tổng quan",
+      "en": "general situation; overview"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他用五分钟介绍了项目的概况。",
+      "pinyin": "Tā yòng wǔ fēnzhōng jièshào le xiàngmù de gàikuàng.",
+      "meaning": {
+        "vi": "Anh ấy dùng năm phút để giới thiệu tổng quan dự án.",
+        "en": "He spent five minutes introducing an overview of the project."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1276",
+    "hanzi": "改良",
+    "pinyin": "gǎiliáng",
+    "meaning": {
+      "vi": "cải tiến; cải thiện; cải tạo",
+      "en": "to improve; to reform; to ameliorate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "农科院成功改良了水稻的品种。",
+      "pinyin": "Nóngkēyuàn chénggōng gǎiliáng le shuǐdào de pǐnzhǒng.",
+      "meaning": {
+        "vi": "Viện khoa học nông nghiệp đã cải tiến thành công giống lúa.",
+        "en": "The agricultural research institute successfully improved the rice variety."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1277",
+    "hanzi": "概论",
+    "pinyin": "gàilùn",
+    "meaning": {
+      "vi": "khái luận; nhập môn; tổng luận",
+      "en": "introduction; outline; general survey"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大一时我们学了中国文学概论。",
+      "pinyin": "Dàyī shí wǒmen xué le Zhōngguó wénxué gàilùn.",
+      "meaning": {
+        "vi": "Hồi năm nhất đại học chúng tôi học môn khái luận văn học Trung Quốc.",
+        "en": "In freshman year we took an introduction to Chinese literature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1278",
+    "hanzi": "改日",
+    "pinyin": "gǎirì",
+    "meaning": {
+      "vi": "hôm khác; dịp khác",
+      "en": "another day; some other time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天我赶时间，咱们改日再聊。",
+      "pinyin": "Jīntiān wǒ gǎn shíjiān, zánmen gǎirì zài liáo.",
+      "meaning": {
+        "vi": "Hôm nay tôi đang vội, chúng ta để hôm khác nói chuyện tiếp nhé.",
+        "en": "I'm in a rush today; let's chat another day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1279",
+    "hanzi": "改邪归正",
+    "pinyin": "gǎixié-guīzhèng",
+    "meaning": {
+      "vi": "bỏ tà theo chính; hoàn lương",
+      "en": "to mend one's ways; to turn over a new leaf"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在家人劝说下，他终于改邪归正了。",
+      "pinyin": "Zài jiārén quànshuō xià, tā zhōngyú gǎixié guīzhèng le.",
+      "meaning": {
+        "vi": "Dưới sự khuyên nhủ của gia đình, anh ấy cuối cùng đã hoàn lương.",
+        "en": "With his family's persuasion, he finally turned over a new leaf."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1280",
+    "hanzi": "改装",
+    "pinyin": "gǎizhuāng",
+    "meaning": {
+      "vi": "cải tạo; độ xe; hoán cải",
+      "en": "to refit; to modify; to convert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们把旧货车改装成了咖啡车。",
+      "pinyin": "Tāmen bǎ jiù huòchē gǎizhuāng chéng le kāfēichē.",
+      "meaning": {
+        "vi": "Họ đã hoán cải chiếc xe tải cũ thành xe bán cà phê.",
+        "en": "They converted an old truck into a coffee van."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1281",
+    "hanzi": "杆",
+    "pinyin": "gǎn",
+    "meaning": {
+      "vi": "cán; gậy; lượng từ cho vật có cán",
+      "en": "shaft; handle; rod; measure word for long objects with shafts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "集市上老人拿着一杆老式木秤。",
+      "pinyin": "Jíshì shàng lǎorén názhe yì gǎn lǎoshì mùchèng.",
+      "meaning": {
+        "vi": "Ngoài chợ, cụ già cầm một chiếc cân gỗ kiểu cũ.",
+        "en": "At the market, an old man held a traditional wooden scale."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1282",
+    "hanzi": "干部",
+    "pinyin": "gànbù",
+    "meaning": {
+      "vi": "cán bộ",
+      "en": "cadre; official; staff leader"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位基层干部很受村民欢迎。",
+      "pinyin": "Zhè wèi jīcéng gànbù hěn shòu cūnmín huānyíng.",
+      "meaning": {
+        "vi": "Vị cán bộ cơ sở này rất được dân làng quý mến.",
+        "en": "This grassroots official is very popular among the villagers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1283",
+    "hanzi": "感触",
+    "pinyin": "gǎnchù",
+    "meaning": {
+      "vi": "cảm xúc; cảm nhận sâu sắc",
+      "en": "feelings; thoughts; emotional response"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看完这部纪录片，我感触很深。",
+      "pinyin": "Kànwán zhè bù jìlùpiàn, wǒ gǎnchù hěn shēn.",
+      "meaning": {
+        "vi": "Xem xong bộ phim tài liệu này, tôi có cảm xúc rất sâu sắc.",
+        "en": "After watching this documentary, I was deeply moved."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1284",
+    "hanzi": "感恩",
+    "pinyin": "gǎnēn",
+    "meaning": {
+      "vi": "biết ơn; mang ơn",
+      "en": "to be grateful; to give thanks"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们都要学会感恩父母的付出。",
+      "pinyin": "Wǒmen dōu yào xuéhuì gǎnēn fùmǔ de fùchū.",
+      "meaning": {
+        "vi": "Chúng ta đều phải học cách biết ơn sự hy sinh của cha mẹ.",
+        "en": "We should all learn to be grateful for our parents' dedication."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1285",
+    "hanzi": "赶赴",
+    "pinyin": "gǎnfù",
+    "meaning": {
+      "vi": "vội đến; khẩn trương tới",
+      "en": "to rush to (a place)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "救援队连夜赶赴了受灾山区。",
+      "pinyin": "Jiùyuánduì liányè gǎnfù le shòuzāi shānqū.",
+      "meaning": {
+        "vi": "Đội cứu hộ đã xuyên đêm gấp rút đến vùng núi bị thiên tai.",
+        "en": "The rescue team rushed overnight to the disaster-stricken mountain area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1286",
+    "hanzi": "港",
+    "pinyin": "gǎng",
+    "meaning": {
+      "vi": "cảng; bến cảng",
+      "en": "port; harbor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清晨几艘货船缓缓驶进了港。",
+      "pinyin": "Qīngchén jǐ sōu huòchuán huǎnhuǎn shǐjìn le gǎng.",
+      "meaning": {
+        "vi": "Sáng sớm vài chiếc tàu hàng từ từ tiến vào cảng.",
+        "en": "In the early morning, several cargo ships slowly entered the harbor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1287",
+    "hanzi": "缸",
+    "pinyin": "gāng",
+    "meaning": {
+      "vi": "chum; vại; bồn; bể (cá)",
+      "en": "jar; vat; tank; crock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "客厅的玻璃缸里养着几条金鱼。",
+      "pinyin": "Kètīng de bōli gāng lǐ yǎngzhe jǐ tiáo jīnyú.",
+      "meaning": {
+        "vi": "Trong bể kính ở phòng khách đang nuôi vài con cá vàng.",
+        "en": "Several goldfish are kept in the glass tank in the living room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1288",
+    "hanzi": "干戈",
+    "pinyin": "gāngē",
+    "meaning": {
+      "vi": "vũ khí; chiến tranh; xung đột",
+      "en": "weapons; warfare; conflict"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方谈妥后终于化干戈为玉帛。",
+      "pinyin": "Shuāngfāng tántuǒ hòu zhōngyú huà gāngē wéi yùbó.",
+      "meaning": {
+        "vi": "Sau khi hai bên thương lượng ổn thỏa, cuối cùng đã biến thù thành bạn.",
+        "en": "After reaching an agreement, the two sides finally made peace."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1289",
+    "hanzi": "杠杆",
+    "pinyin": "gànggǎn",
+    "meaning": {
+      "vi": "đòn bẩy",
+      "en": "lever; leverage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "用好杠杆可以把重物轻松撬起。",
+      "pinyin": "Yònghǎo gànggǎn kěyǐ bǎ zhòngwù qīngsōng qiàoqǐ.",
+      "meaning": {
+        "vi": "Dùng tốt đòn bẩy có thể dễ dàng bẩy vật nặng lên.",
+        "en": "Using a lever well makes it easy to pry up heavy objects."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1290",
+    "hanzi": "纲领",
+    "pinyin": "gānglǐng",
+    "meaning": {
+      "vi": "cương lĩnh; đường lối tổng quát",
+      "en": "program; platform; guiding principle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份文件明确了今后十年的纲领。",
+      "pinyin": "Zhè fèn wénjiàn míngquè le jīnhòu shí nián de gānglǐng.",
+      "meaning": {
+        "vi": "Văn kiện này xác định rõ cương lĩnh cho mười năm tới.",
+        "en": "This document sets out the guiding program for the next ten years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1291",
+    "hanzi": "钢铁",
+    "pinyin": "gāngtiě",
+    "meaning": {
+      "vi": "sắt thép; kiên cường như thép",
+      "en": "iron and steel; steel; steely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "建造跨海大桥需要大量钢铁。",
+      "pinyin": "Jiànzào kuàhǎi dàqiáo xūyào dàliàng gāngtiě.",
+      "meaning": {
+        "vi": "Xây dựng cầu vượt biển cần rất nhiều sắt thép.",
+        "en": "Building a cross-sea bridge requires a large amount of steel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1292",
+    "hanzi": "港湾",
+    "pinyin": "gǎngwān",
+    "meaning": {
+      "vi": "vịnh biển; cảng biển; nơi trú ẩn bình yên",
+      "en": "harbor; bay; haven"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "温暖的家永远是心灵的港湾。",
+      "pinyin": "Wēnnuǎn de jiā yǒngyuǎn shì xīnlíng de gǎngwān.",
+      "meaning": {
+        "vi": "Mái nhà ấm áp mãi mãi là bến đỗ của tâm hồn.",
+        "en": "A warm home is always a haven for the soul."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1293",
+    "hanzi": "纲要",
+    "pinyin": "gāngyào",
+    "meaning": {
+      "vi": "đề cương; tóm lược; cương yếu",
+      "en": "outline; compendium; essentials"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师先发了一份本学期课程纲要。",
+      "pinyin": "Lǎoshī xiān fā le yí fèn běn xuéqī kèchéng gāngyào.",
+      "meaning": {
+        "vi": "Thầy giáo phát trước một bản đề cương môn học của học kỳ này.",
+        "en": "The teacher first handed out a syllabus for this semester's course."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1294",
+    "hanzi": "干劲",
+    "pinyin": "gànjìn",
+    "meaning": {
+      "vi": "nhiệt huyết; sự hăng hái làm việc",
+      "en": "drive; enthusiasm; vigor (for work)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新来的实习生工作干劲十足。",
+      "pinyin": "Xīn lái de shíxíshēng gōngzuò gànjìn shízú.",
+      "meaning": {
+        "vi": "Thực tập sinh mới đến làm việc rất hăng hái.",
+        "en": "The newly arrived intern is full of drive at work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1295",
+    "hanzi": "感慨",
+    "pinyin": "gǎnkǎi",
+    "meaning": {
+      "vi": "cảm khái; xúc động bâng khuâng",
+      "en": "to sigh with emotion; deeply moved"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "回到十年没见的老街，她十分感慨。",
+      "pinyin": "Huídào shí nián méi jiàn de lǎojiē, tā shífēn gǎnkǎi.",
+      "meaning": {
+        "vi": "Quay lại con phố cũ mười năm chưa gặp, cô ấy vô cùng cảm khái.",
+        "en": "Returning to the old street she hadn't seen in ten years, she felt deeply moved."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1296",
+    "hanzi": "干枯",
+    "pinyin": "gānkū",
+    "meaning": {
+      "vi": "khô cạn; héo khô",
+      "en": "dried up; withered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续两个月没下雨，小河都干枯了。",
+      "pinyin": "Liánxù liǎng gè yuè méi xiàyǔ, xiǎohé dōu gānkū le.",
+      "meaning": {
+        "vi": "Liên tiếp hai tháng không mưa, con suối nhỏ đã khô cạn rồi.",
+        "en": "With no rain for two months straight, the little river dried up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1297",
+    "hanzi": "干涉",
+    "pinyin": "gānshè",
+    "meaning": {
+      "vi": "can thiệp; xen vào (chuyện người khác)",
+      "en": "to interfere; to meddle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子长大了，父母别过度干涉。",
+      "pinyin": "Háizi zhǎngdà le, fùmǔ bié guòdù gānshè.",
+      "meaning": {
+        "vi": "Con cái lớn rồi, cha mẹ đừng can thiệp quá mức.",
+        "en": "The children are grown up, so parents shouldn't interfere excessively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1298",
+    "hanzi": "干事",
+    "pinyin": "gànshi",
+    "meaning": {
+      "vi": "cán sự; nhân viên phụ trách công tác",
+      "en": "secretary; staff officer (of an organization)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在学生会里当了两年的干事。",
+      "pinyin": "Tā zài xuéshēnghuì lǐ dāng le liǎng nián de gànshi.",
+      "meaning": {
+        "vi": "Anh ấy làm cán sự trong hội sinh viên hai năm rồi.",
+        "en": "He served as a staff member in the student union for two years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1299",
+    "hanzi": "感叹",
+    "pinyin": "gǎntàn",
+    "meaning": {
+      "vi": "cảm thán; than thở; trầm trồ",
+      "en": "to sigh with feeling; to exclaim"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家看着日出，不禁感叹大自然真美。",
+      "pinyin": "Dàjiā kànzhe rìchū, bùjīn gǎntàn dàzìrán zhēn měi.",
+      "meaning": {
+        "vi": "Mọi người ngắm bình minh, bất giác trầm trồ thiên nhiên thật đẹp.",
+        "en": "Watching the sunrise, everyone couldn't help exclaiming how beautiful nature is."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1300",
+    "hanzi": "感悟",
+    "pinyin": "gǎnwù",
+    "meaning": {
+      "vi": "cảm ngộ; lĩnh ngộ; ngộ ra",
+      "en": "to come to understand; insight; realization"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次独自旅行让我有不少人生感悟。",
+      "pinyin": "Zhè cì dúzì lǚxíng ràng wǒ yǒu bùshǎo rénshēng gǎnwù.",
+      "meaning": {
+        "vi": "Chuyến đi du lịch một mình lần này giúp tôi ngộ ra nhiều điều về cuộc sống.",
+        "en": "This solo trip gave me many insights into life."
+      }
+    }
+  }
+]

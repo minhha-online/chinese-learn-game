@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0601",
+    "hanzi": "出发点",
+    "pinyin": "chūfādiǎn",
+    "meaning": {
+      "vi": "điểm xuất phát; mục đích ban đầu",
+      "en": "starting point; initial intention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的出发点是好的。",
+      "pinyin": "Tā de chūfādiǎn shì hǎo de.",
+      "meaning": {
+        "vi": "Mục đích ban đầu của anh ấy là tốt.",
+        "en": "His initial intention is good."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0602",
+    "hanzi": "触犯",
+    "pinyin": "chùfàn",
+    "meaning": {
+      "vi": "vi phạm (luật, quy định); phạm vào",
+      "en": "to violate; to breach; to offend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "任何人不能触犯法律。",
+      "pinyin": "Rènhé rén bù néng chùfàn fǎlǜ.",
+      "meaning": {
+        "vi": "Bất cứ ai cũng không được vi phạm pháp luật.",
+        "en": "No one is allowed to violate the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0603",
+    "hanzi": "处方",
+    "pinyin": "chǔfāng",
+    "meaning": {
+      "vi": "đơn thuốc; kê đơn",
+      "en": "prescription; to prescribe medicine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生给我开了处方。",
+      "pinyin": "Yīshēng gěi wǒ kāi le chǔfāng.",
+      "meaning": {
+        "vi": "Bác sĩ đã kê đơn thuốc cho tôi.",
+        "en": "The doctor wrote a prescription for me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0604",
+    "hanzi": "出访",
+    "pinyin": "chūfǎng",
+    "meaning": {
+      "vi": "thăm chính thức; công du nước ngoài",
+      "en": "to pay an official visit abroad"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "部长下周率团出访。",
+      "pinyin": "Bùzhǎng xià zhōu shuàituán chūfǎng.",
+      "meaning": {
+        "vi": "Bộ trưởng sẽ dẫn đoàn đi thăm chính thức vào tuần tới.",
+        "en": "The minister will lead a delegation on an official visit next week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0605",
+    "hanzi": "处分",
+    "pinyin": "chǔfèn",
+    "meaning": {
+      "vi": "xử lý kỷ luật; hình phạt",
+      "en": "disciplinary punishment; to penalize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因迟到受到处分。",
+      "pinyin": "Tā yīn chídào shòudào chǔfèn.",
+      "meaning": {
+        "vi": "Anh ấy bị xử lý kỷ luật vì đi muộn.",
+        "en": "He received disciplinary punishment for being late."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0606",
+    "hanzi": "垂",
+    "pinyin": "chuí",
+    "meaning": {
+      "vi": "rủ xuống; buông xuống",
+      "en": "to droop; to hang down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "河边的柳枝垂下来。",
+      "pinyin": "Hébiān de liǔzhī chuí xiàlai.",
+      "meaning": {
+        "vi": "Cành liễu bên bờ sông rủ xuống.",
+        "en": "The willow branches by the river hang down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0607",
+    "hanzi": "捶",
+    "pinyin": "chuí",
+    "meaning": {
+      "vi": "đấm (bằng nắm tay); nện",
+      "en": "to pound; to thump with a fist"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她轻轻捶着奶奶的背。",
+      "pinyin": "Tā qīngqīng chuí zhe nǎinai de bèi.",
+      "meaning": {
+        "vi": "Cô ấy nhẹ nhàng đấm lưng cho bà nội.",
+        "en": "She gently thumped her grandmother's back."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0608",
+    "hanzi": "锤",
+    "pinyin": "chuí",
+    "meaning": {
+      "vi": "cái búa; nện bằng búa",
+      "en": "hammer; to hammer; to forge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸用锤子钉钉子。",
+      "pinyin": "Bàba yòng chuízi dīng dīngzi.",
+      "meaning": {
+        "vi": "Bố dùng búa đóng đinh.",
+        "en": "Dad uses a hammer to drive in a nail."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0609",
+    "hanzi": "吹牛",
+    "pinyin": "chuīniú",
+    "meaning": {
+      "vi": "khoác lác; nói phét",
+      "en": "to brag; to boast"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他最爱跟朋友吹牛。",
+      "pinyin": "Tā zuì ài gēn péngyou chuīniú.",
+      "meaning": {
+        "vi": "Anh ấy rất thích khoác lác với bạn bè.",
+        "en": "He loves bragging to his friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0610",
+    "hanzi": "吹捧",
+    "pinyin": "chuīpěng",
+    "meaning": {
+      "vi": "tâng bốc; nịnh hót",
+      "en": "to flatter; to praise excessively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要过分吹捧他人。",
+      "pinyin": "Bú yào guòfèn chuīpěng tārén.",
+      "meaning": {
+        "vi": "Đừng tâng bốc người khác quá mức.",
+        "en": "Do not excessively flatter others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0611",
+    "hanzi": "垂头丧气",
+    "pinyin": "chuítóu-sàngqì",
+    "meaning": {
+      "vi": "ủ rũ; chán nản",
+      "en": "crestfallen; dejected; downhearted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别总是垂头丧气的。",
+      "pinyin": "Bié zǒngshì chuítóu-sàngqì de.",
+      "meaning": {
+        "vi": "Đừng lúc nào cũng ủ rũ như thế.",
+        "en": "Don't always look so crestfallen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0612",
+    "hanzi": "炊烟",
+    "pinyin": "chuīyān",
+    "meaning": {
+      "vi": "khói bếp",
+      "en": "cooking smoke rising from chimneys"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "傍晚村里升起炊烟。",
+      "pinyin": "Bàngwǎn cūnlǐ shēngqǐ chuīyān.",
+      "meaning": {
+        "vi": "Chiều tối, khói bếp bay lên trong làng.",
+        "en": "At dusk, cooking smoke rises in the village."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0613",
+    "hanzi": "处境",
+    "pinyin": "chǔjìng",
+    "meaning": {
+      "vi": "hoàn cảnh; tình thế",
+      "en": "plight; situation; circumstances"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们现在的处境很难。",
+      "pinyin": "Tāmen xiànzài de chǔjìng hěn nán.",
+      "meaning": {
+        "vi": "Tình thế hiện tại của họ rất khó khăn.",
+        "en": "Their current situation is very difficult."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0614",
+    "hanzi": "出局",
+    "pinyin": "chūjú",
+    "meaning": {
+      "vi": "bị loại (khỏi cuộc chơi)",
+      "en": "to be eliminated; to be knocked out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "球队输球提前出局。",
+      "pinyin": "Qiúduì shūqiú tíqián chūjú.",
+      "meaning": {
+        "vi": "Đội bóng thua trận và bị loại sớm.",
+        "en": "The team lost the match and was eliminated early."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0615",
+    "hanzi": "出具",
+    "pinyin": "chūjù",
+    "meaning": {
+      "vi": "cấp; xuất (giấy tờ)",
+      "en": "to issue (a document, receipt, or certificate)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医院会出具检查报告。",
+      "pinyin": "Yīyuàn huì chūjù jiǎnchá bàogào.",
+      "meaning": {
+        "vi": "Bệnh viện sẽ cấp báo cáo kết quả khám.",
+        "en": "The hospital will issue an examination report."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0616",
+    "hanzi": "触觉",
+    "pinyin": "chùjué",
+    "meaning": {
+      "vi": "xúc giác; cảm giác chạm",
+      "en": "sense of touch; tactile sense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "婴儿的触觉很敏感。",
+      "pinyin": "Yīng'ér de chùjué hěn mǐngǎn.",
+      "meaning": {
+        "vi": "Xúc giác của trẻ sơ sinh rất nhạy cảm.",
+        "en": "A baby's sense of touch is very sensitive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0617",
+    "hanzi": "出口成章",
+    "pinyin": "chūkǒu-chéngzhāng",
+    "meaning": {
+      "vi": "nói trôi chảy như văn",
+      "en": "to speak eloquently; words flow like literature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷年轻时出口成章。",
+      "pinyin": "Yéye niánqīng shí chūkǒu-chéngzhāng.",
+      "meaning": {
+        "vi": "Ông nội thời trẻ nói năng lưu loát như văn.",
+        "en": "Grandpa spoke very eloquently when he was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0618",
+    "hanzi": "矗立",
+    "pinyin": "chùlì",
+    "meaning": {
+      "vi": "sừng sững đứng vững",
+      "en": "to stand tall and upright; to tower"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "广场中央矗立着雕像。",
+      "pinyin": "Guǎngchǎng zhōngyāng chùlì zhe diāoxiàng.",
+      "meaning": {
+        "vi": "Ở giữa quảng trường sừng sững một bức tượng.",
+        "en": "A statue stands tall in the center of the square."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0619",
+    "hanzi": "储量",
+    "pinyin": "chǔliàng",
+    "meaning": {
+      "vi": "trữ lượng",
+      "en": "reserves (of natural resources)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这里石油储量丰富。",
+      "pinyin": "Zhèlǐ shíyóu chǔliàng fēngfù.",
+      "meaning": {
+        "vi": "Trữ lượng dầu mỏ ở đây rất phong phú.",
+        "en": "This place has abundant oil reserves."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0620",
+    "hanzi": "出路",
+    "pinyin": "chūlù",
+    "meaning": {
+      "vi": "lối thoát; hướng đi",
+      "en": "way out; outlet; future prospect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们必须寻找新出路。",
+      "pinyin": "Wǒmen bìxū xúnzhǎo xīn chūlù.",
+      "meaning": {
+        "vi": "Chúng ta phải tìm một hướng đi mới.",
+        "en": "We must find a new way out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0621",
+    "hanzi": "出卖",
+    "pinyin": "chūmài",
+    "meaning": {
+      "vi": "bán; phản bội",
+      "en": "to betray; to sell out; to sell"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他绝不会出卖朋友。",
+      "pinyin": "Tā jué bú huì chūmài péngyou.",
+      "meaning": {
+        "vi": "Anh ấy tuyệt đối sẽ không phản bội bạn bè.",
+        "en": "He would never betray his friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0622",
+    "hanzi": "出面",
+    "pinyin": "chūmiàn",
+    "meaning": {
+      "vi": "đứng ra (giải quyết)",
+      "en": "to step forward personally; to intervene"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这事得由经理出面。",
+      "pinyin": "Zhè shì děi yóu jīnglǐ chūmiàn.",
+      "meaning": {
+        "vi": "Chuyện này phải do giám đốc đứng ra giải quyết.",
+        "en": "The manager needs to step forward to handle this."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0623",
+    "hanzi": "触摸",
+    "pinyin": "chùmō",
+    "meaning": {
+      "vi": "chạm; sờ",
+      "en": "to touch; to feel with the hand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请勿触摸展厅的展品。",
+      "pinyin": "Qǐng wù chùmō zhǎntīng de zhǎnpǐn.",
+      "meaning": {
+        "vi": "Xin đừng chạm vào hiện vật trong phòng trưng bày.",
+        "en": "Please do not touch the exhibits in the gallery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0624",
+    "hanzi": "触目惊心",
+    "pinyin": "chùmù-jīngxīn",
+    "meaning": {
+      "vi": "kinh hoàng; ghê rợn",
+      "en": "shocking; startling; appalling to see"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "灾后的画面触目惊心。",
+      "pinyin": "Zāihòu de huàmiàn chùmù-jīngxīn.",
+      "meaning": {
+        "vi": "Cảnh tượng sau thiên tai thật kinh hoàng.",
+        "en": "The scenes after the disaster were shocking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0625",
+    "hanzi": "蠢",
+    "pinyin": "chǔn",
+    "meaning": {
+      "vi": "ngu ngốc; ngớ ngẩn",
+      "en": "stupid; foolish; silly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个办法实在太蠢了。",
+      "pinyin": "Zhège bànfǎ shízài tài chǔn le.",
+      "meaning": {
+        "vi": "Cách này thật sự quá ngớ ngẩn.",
+        "en": "This method is really too foolish."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0626",
+    "hanzi": "纯粹",
+    "pinyin": "chúncuì",
+    "meaning": {
+      "vi": "thuần túy; hoàn toàn",
+      "en": "pure; sheer; purely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天见面纯粹是巧合。",
+      "pinyin": "Jīntiān jiànmiàn chúncuì shì qiǎohé.",
+      "meaning": {
+        "vi": "Cuộc gặp gỡ hôm nay hoàn toàn là trùng hợp.",
+        "en": "Meeting today was purely a coincidence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0627",
+    "hanzi": "醇厚",
+    "pinyin": "chúnhòu",
+    "meaning": {
+      "vi": "đậm đà; (tính cách) chân hậu",
+      "en": "mellow and rich; warm and honest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这杯红茶味道很醇厚。",
+      "pinyin": "Zhè bēi hóngchá wèidao hěn chúnhòu.",
+      "meaning": {
+        "vi": "Tách hồng trà này có hương vị rất đậm đà.",
+        "en": "This cup of black tea has a very mellow flavor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0628",
+    "hanzi": "纯洁",
+    "pinyin": "chúnjié",
+    "meaning": {
+      "vi": "trong sáng; làm trong sạch",
+      "en": "pure; innocent; to purify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们的心灵很纯洁。",
+      "pinyin": "Háizimen de xīnlíng hěn chúnjié.",
+      "meaning": {
+        "vi": "Tâm hồn của trẻ em rất trong sáng.",
+        "en": "Children's hearts are very pure."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0629",
+    "hanzi": "纯朴",
+    "pinyin": "chúnpǔ",
+    "meaning": {
+      "vi": "mộc mạc; chất phác",
+      "en": "simple and honest; unsophisticated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座小城民风很纯朴。",
+      "pinyin": "Zhè zuò xiǎochéng mínfēng hěn chúnpǔ.",
+      "meaning": {
+        "vi": "Nếp sống ở thị trấn nhỏ này rất mộc mạc.",
+        "en": "The local customs in this small town are very simple and honest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0630",
+    "hanzi": "淳朴",
+    "pinyin": "chúnpǔ",
+    "meaning": {
+      "vi": "chất phác; hiền hậu",
+      "en": "honest and simple; kindhearted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山里的乡亲非常淳朴。",
+      "pinyin": "Shānlǐ de xiāngqīn fēicháng chúnpǔ.",
+      "meaning": {
+        "vi": "Người dân vùng núi vô cùng chất phác và hiền hậu.",
+        "en": "The villagers in the mountains are very honest and kindhearted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0631",
+    "hanzi": "戳",
+    "pinyin": "chuō",
+    "meaning": {
+      "vi": "chọc; đâm; vết chọc",
+      "en": "to poke; to jab; to expose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别拿手指戳玻璃门。",
+      "pinyin": "Bié ná shǒuzhǐ chuō bōlimén.",
+      "meaning": {
+        "vi": "Đừng lấy ngón tay chọc vào cửa kính.",
+        "en": "Don't poke the glass door with your finger."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0632",
+    "hanzi": "绰号",
+    "pinyin": "chuòhào",
+    "meaning": {
+      "vi": "biệt danh",
+      "en": "nickname"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要随便给人起绰号。",
+      "pinyin": "Bú yào suíbiàn gěi rén qǐ chuòhào.",
+      "meaning": {
+        "vi": "Đừng tùy tiện đặt biệt danh cho người khác.",
+        "en": "Do not casually give people nicknames."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0633",
+    "hanzi": "除去",
+    "pinyin": "chúqù",
+    "meaning": {
+      "vi": "loại bỏ; trừ ra; ngoài ra",
+      "en": "to remove; to get rid of; apart from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "除去成本还剩不少。",
+      "pinyin": "Chúqù chéngběn hái shèng bùshǎo.",
+      "meaning": {
+        "vi": "Trừ chi phí ra vẫn còn lại không ít.",
+        "en": "After deducting costs, quite a bit remains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0634",
+    "hanzi": "出任",
+    "pinyin": "chūrèn",
+    "meaning": {
+      "vi": "nhận chức; đảm nhiệm",
+      "en": "to take office as; to serve as"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她今年出任部门主管。",
+      "pinyin": "Tā jīnnián chūrèn bùmén zhǔguǎn.",
+      "meaning": {
+        "vi": "Năm nay cô ấy nhận chức trưởng bộ phận.",
+        "en": "She took office as department head this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0635",
+    "hanzi": "出人意料",
+    "pinyin": "chūrényìliào",
+    "meaning": {
+      "vi": "ngoài dự đoán; bất ngờ",
+      "en": "unexpected; beyond expectation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛结果出人意料。",
+      "pinyin": "Bǐsài jiéguǒ chūrényìliào.",
+      "meaning": {
+        "vi": "Kết quả trận đấu nằm ngoài dự đoán.",
+        "en": "The match result was unexpected."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0636",
+    "hanzi": "出神",
+    "pinyin": "chūshén",
+    "meaning": {
+      "vi": "ngây người; nhập thần",
+      "en": "lost in thought; spellbound; entranced"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她听音乐听得出神了。",
+      "pinyin": "Tā tīng yīnyuè tīng de chūshén le.",
+      "meaning": {
+        "vi": "Cô ấy nghe nhạc say sưa đến ngây người.",
+        "en": "She was spellbound listening to the music."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0637",
+    "hanzi": "出身",
+    "pinyin": "chūshēn",
+    "meaning": {
+      "vi": "xuất thân; nguồn gốc",
+      "en": "family background; origin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他出身于农村家庭。",
+      "pinyin": "Tā chūshēn yú nóngcūn jiātíng.",
+      "meaning": {
+        "vi": "Anh ấy xuất thân từ một gia đình nông thôn.",
+        "en": "He comes from a rural family background."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0638",
+    "hanzi": "处事",
+    "pinyin": "chǔshì",
+    "meaning": {
+      "vi": "đối nhân xử thế",
+      "en": "to handle affairs; to conduct oneself"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位前辈处事很稳重。",
+      "pinyin": "Zhè wèi qiánbèi chǔshì hěn wěnzhòng.",
+      "meaning": {
+        "vi": "Vị tiền bối này xử sự rất điềm đạm.",
+        "en": "This senior handles affairs very steadily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0639",
+    "hanzi": "出手",
+    "pinyin": "chūshǒu",
+    "meaning": {
+      "vi": "ra tay; hành động",
+      "en": "to take action; to lend a hand; to strike"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "关键时刻他出手相助。",
+      "pinyin": "Guānjiàn shíkè tā chūshǒu xiāngzhù.",
+      "meaning": {
+        "vi": "Vào thời khắc then chốt, anh ấy đã ra tay giúp đỡ.",
+        "en": "He stepped in to help at the crucial moment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0640",
+    "hanzi": "出台",
+    "pinyin": "chūtái",
+    "meaning": {
+      "vi": "ban hành; ra mắt (chính sách, sản phẩm)",
+      "en": "to be introduced; to be rolled out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新规定下个月出台。",
+      "pinyin": "Xīn guīdìng xià ge yuè chūtái.",
+      "meaning": {
+        "vi": "Quy định mới sẽ được ban hành vào tháng sau.",
+        "en": "The new regulation will be introduced next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0641",
+    "hanzi": "出头",
+    "pinyin": "chūtóu",
+    "meaning": {
+      "vi": "đứng ra; ngoi lên; có cơ hội nổi bật",
+      "en": "to stand up for; to get ahead; over (a number)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥总爱替朋友出头。",
+      "pinyin": "Gēge zǒng ài tì péngyou chūtóu.",
+      "meaning": {
+        "vi": "Anh trai luôn thích đứng ra bênh vực bạn bè.",
+        "en": "My older brother always likes to stand up for his friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0642",
+    "hanzi": "出土",
+    "pinyin": "chūtǔ",
+    "meaning": {
+      "vi": "khai quật; (hiện vật) đào được",
+      "en": "to be unearthed; to be excavated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件文物是去年出土的。",
+      "pinyin": "Zhè jiàn wénwù shì qùnián chūtǔ de.",
+      "meaning": {
+        "vi": "Cổ vật này được khai quật vào năm ngoái.",
+        "en": "This cultural relic was unearthed last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0643",
+    "hanzi": "除外",
+    "pinyin": "chúwài",
+    "meaning": {
+      "vi": "loại trừ; không tính",
+      "en": "to exclude; except for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末休息，节假日除外。",
+      "pinyin": "Zhōumò xiūxi, jiéjiàrì chúwài.",
+      "meaning": {
+        "vi": "Cuối tuần nghỉ, trừ các ngày lễ tết.",
+        "en": "Closed on weekends, except on public holidays."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0644",
+    "hanzi": "出息",
+    "pinyin": "chūxi",
+    "meaning": {
+      "vi": "tiền đồ; bản lĩnh",
+      "en": "promise; future prospects; ambition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个孩子将来有出息。",
+      "pinyin": "Zhège háizi jiānglái yǒu chūxi.",
+      "meaning": {
+        "vi": "Đứa trẻ này tương lai có tiền đồ.",
+        "en": "This child has a promising future."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0645",
+    "hanzi": "出征",
+    "pinyin": "chūzhēng",
+    "meaning": {
+      "vi": "ra quân; lên đường chiến đấu hoặc thi đấu",
+      "en": "to set out on a campaign or tournament"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "运动员们明天出征比赛。",
+      "pinyin": "Yùndòngyuánmen míngtiān chūzhēng bǐsài.",
+      "meaning": {
+        "vi": "Các vận động viên ngày mai sẽ lên đường thi đấu.",
+        "en": "The athletes set out for the competition tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0646",
+    "hanzi": "处置",
+    "pinyin": "chǔzhì",
+    "meaning": {
+      "vi": "xử lý; giải quyết",
+      "en": "to handle; to deal with; to dispose of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批旧书要妥善处置。",
+      "pinyin": "Zhè pī jiù shū yào tuǒshàn chǔzhì.",
+      "meaning": {
+        "vi": "Lô sách cũ này cần được xử lý thỏa đáng.",
+        "en": "This batch of old books needs to be handled properly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0647",
+    "hanzi": "出众",
+    "pinyin": "chūzhòng",
+    "meaning": {
+      "vi": "nổi bật; xuất chúng",
+      "en": "outstanding; remarkable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她的写作才华很出众。",
+      "pinyin": "Tā de xiězuò cáihuá hěn chūzhòng.",
+      "meaning": {
+        "vi": "Tài năng viết lách của cô ấy rất nổi bật.",
+        "en": "Her writing talent is outstanding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0648",
+    "hanzi": "初衷",
+    "pinyin": "chūzhōng",
+    "meaning": {
+      "vi": "ý định ban đầu",
+      "en": "original intention; initial aim"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不能忘记初衷。",
+      "pinyin": "Wǒmen bù néng wàngjì chūzhōng.",
+      "meaning": {
+        "vi": "Chúng ta không thể quên ý định ban đầu.",
+        "en": "We must not forget our original intention."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0649",
+    "hanzi": "出资",
+    "pinyin": "chūzī",
+    "meaning": {
+      "vi": "góp vốn; bỏ tiền",
+      "en": "to contribute funds; to finance; to invest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两人决定共同出资开店。",
+      "pinyin": "Liǎng rén juédìng gòngtóng chūzī kāidiàn.",
+      "meaning": {
+        "vi": "Hai người quyết định cùng góp vốn mở cửa hàng.",
+        "en": "The two decided to jointly fund opening a shop."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0650",
+    "hanzi": "出走",
+    "pinyin": "chūzǒu",
+    "meaning": {
+      "vi": "bỏ đi; rời khỏi nhà hoặc đơn vị",
+      "en": "to leave home; to walk out; to flee"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他吵架后负气出走了。",
+      "pinyin": "Tā chǎojià hòu fùqì chūzǒu le.",
+      "meaning": {
+        "vi": "Sau khi cãi nhau, anh ấy giận dỗi bỏ đi.",
+        "en": "He stormed off after the argument."
+      }
+    }
+  }
+]

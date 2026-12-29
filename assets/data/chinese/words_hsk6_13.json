@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0601",
+    "hanzi": "加倍",
+    "pinyin": "jiābèi",
+    "meaning": {
+      "vi": "tăng gấp đôi; gấp bội",
+      "en": "double; redouble"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "为了考上理想大学，他加倍努力。",
+      "pinyin": "Wèile kǎoshàng lǐxiǎng dàxué, tā jiābèi nǔlì.",
+      "meaning": {
+        "vi": "Để đỗ vào trường đại học mơ ước, anh ấy nỗ lực gấp bội.",
+        "en": "To get into his dream university, he redoubled his efforts."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0602",
+    "hanzi": "家常",
+    "pinyin": "jiācháng",
+    "meaning": {
+      "vi": "việc thường ngày; bình thường, kiểu gia đình",
+      "en": "daily family life; everyday; home-style"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "妈妈做的家常菜总是特别香。",
+      "pinyin": "Māma zuò de jiāchángcài zǒngshì tèbié xiāng.",
+      "meaning": {
+        "vi": "Những món ăn gia đình mẹ nấu lúc nào cũng đặc biệt thơm ngon.",
+        "en": "The home-style dishes Mom cooks are always especially delicious."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0603",
+    "hanzi": "家家户户",
+    "pinyin": "jiājiāhùhù",
+    "meaning": {
+      "vi": "mọi nhà; nhà nhà",
+      "en": "every household; every family"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "春节时，家家户户都会贴春联。",
+      "pinyin": "Chūnjié shí, jiājiāhùhù dōu huì tiē chūnlián.",
+      "meaning": {
+        "vi": "Vào dịp Tết Nguyên đán, nhà nhà đều dán câu đối đỏ.",
+        "en": "During the Spring Festival, every household puts up Spring Festival couplets."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0604",
+    "hanzi": "加剧",
+    "pinyin": "jiājù",
+    "meaning": {
+      "vi": "làm trầm trọng thêm; gia tăng dữ dội",
+      "en": "intensify; aggravate; worsen"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "最近天气变冷，他的病情加剧了。",
+      "pinyin": "Zuìjìn tiānqì biàn lěng, tā de bìngqíng jiājù le.",
+      "meaning": {
+        "vi": "Gần đây trời trở lạnh, bệnh tình của ông ấy trở nên trầm trọng hơn.",
+        "en": "As the weather turned cold recently, his illness worsened."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0605",
+    "hanzi": "家居",
+    "pinyin": "jiājū",
+    "meaning": {
+      "vi": "nhà ở; sinh hoạt gia đình; đồ gia dụng",
+      "en": "home living; household; home"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家店主要卖简约风格的家居用品。",
+      "pinyin": "Zhè jiā diàn zhǔyào mài jiǎnyuē fēnggé de jiājū yòngpǐn.",
+      "meaning": {
+        "vi": "Cửa hàng này chủ yếu bán đồ gia dụng theo phong cách tối giản.",
+        "en": "This store mainly sells minimalist home goods."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0606",
+    "hanzi": "剑",
+    "pinyin": "jiàn",
+    "meaning": {
+      "vi": "thanh kiếm; kiếm",
+      "en": "sword"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "博物馆里展示着一把古代宝剑。",
+      "pinyin": "Bówùguǎn lǐ zhǎnshìzhe yì bǎ gǔdài bǎojiàn.",
+      "meaning": {
+        "vi": "Trong bảo tàng trưng bày một thanh bảo kiếm cổ đại.",
+        "en": "An ancient precious sword is on display in the museum."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0607",
+    "hanzi": "箭",
+    "pinyin": "jiàn",
+    "meaning": {
+      "vi": "mũi tên",
+      "en": "arrow"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他拉开弓，把箭射向了靶心。",
+      "pinyin": "Tā lākāi gōng, bǎ jiàn shèxiàng le bǎxīn.",
+      "meaning": {
+        "vi": "Anh ấy giương cung và bắn mũi tên về phía hồng tâm.",
+        "en": "He drew the bow and shot the arrow at the bull's-eye."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0608",
+    "hanzi": "尖",
+    "pinyin": "jiān",
+    "meaning": {
+      "vi": "nhọn; sắc nhọn; đầu nhọn",
+      "en": "sharp; pointed; tip"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这支铅笔削得非常尖。",
+      "pinyin": "Zhè zhī qiānbǐ xiāo de fēicháng jiān.",
+      "meaning": {
+        "vi": "Cây bút chì này được gọt rất nhọn.",
+        "en": "This pencil is sharpened to a very fine point."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0609",
+    "hanzi": "肩膀",
+    "pinyin": "jiānbǎng",
+    "meaning": {
+      "vi": "vai; bờ vai",
+      "en": "shoulder"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "父亲笑着拍了拍我的肩膀。",
+      "pinyin": "Fùqīn xiàozhe pāi le pāi wǒ de jiānbǎng.",
+      "meaning": {
+        "vi": "Bố mỉm cười vỗ nhẹ vào vai tôi.",
+        "en": "My father smiled and patted me on the shoulder."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0610",
+    "hanzi": "检测",
+    "pinyin": "jiǎncè",
+    "meaning": {
+      "vi": "kiểm tra; kiểm định; đo lường",
+      "en": "test; inspect; detect"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这批产品已经通过了安全检测。",
+      "pinyin": "Zhè pī chǎnpǐn yǐjīng tōngguò le ānquán jiǎncè.",
+      "meaning": {
+        "vi": "Lô sản phẩm này đã vượt qua kiểm định an toàn.",
+        "en": "This batch of products has passed safety testing."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0611",
+    "hanzi": "监测",
+    "pinyin": "jiāncè",
+    "meaning": {
+      "vi": "giám sát; theo dõi (dữ liệu, môi trường)",
+      "en": "monitor; track"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "环保部门每天都会监测空气质量。",
+      "pinyin": "Huánbǎo bùmén měitiān dōu huì jiāncè kōngqì zhìliàng.",
+      "meaning": {
+        "vi": "Cơ quan bảo vệ môi trường theo dõi chất lượng không khí mỗi ngày.",
+        "en": "The environmental department monitors air quality every day."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0612",
+    "hanzi": "鉴定",
+    "pinyin": "jiàndìng",
+    "meaning": {
+      "vi": "giám định; thẩm định; đánh giá",
+      "en": "appraise; authenticate; evaluate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "专家正在对这件文物进行鉴定。",
+      "pinyin": "Zhuānjiā zhèngzài duì zhè jiàn wénwù jìnxíng jiàndìng.",
+      "meaning": {
+        "vi": "Chuyên gia đang tiến hành giám định cổ vật này.",
+        "en": "Experts are authenticating this cultural relic."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0613",
+    "hanzi": "坚定",
+    "pinyin": "jiāndìng",
+    "meaning": {
+      "vi": "kiên định; vững vàng; củng cố",
+      "en": "firm; steadfast; strengthen"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "无论遇到什么困难，他的信念依然坚定。",
+      "pinyin": "Wúlùn yùdào shénme kùnnan, tā de xìnniàn yīrán jiāndìng.",
+      "meaning": {
+        "vi": "Dù gặp khó khăn gì, niềm tin của anh ấy vẫn kiên định.",
+        "en": "No matter what difficulties he faces, his conviction remains firm."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0614",
+    "hanzi": "监督",
+    "pinyin": "jiāndū",
+    "meaning": {
+      "vi": "giám sát; kiểm soát",
+      "en": "supervise; oversee"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "考试过程由几位老师共同监督。",
+      "pinyin": "Kǎoshì guòchéng yóu jǐ wèi lǎoshī gòngtóng jiāndū.",
+      "meaning": {
+        "vi": "Quá trình thi được vài giáo viên cùng nhau giám sát.",
+        "en": "The exam process is jointly supervised by several teachers."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0615",
+    "hanzi": "酱",
+    "pinyin": "jiàng",
+    "meaning": {
+      "vi": "tương; xốt; ướp tương",
+      "en": "sauce; paste; pickle in soy sauce"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他在面包上涂了一层花生酱。",
+      "pinyin": "Tā zài miànbāo shàng tú le yì céng huāshēngjiàng.",
+      "meaning": {
+        "vi": "Anh ấy phết một lớp bơ đậu phộng lên bánh mì.",
+        "en": "He spread a layer of peanut butter on the bread."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0616",
+    "hanzi": "间隔",
+    "pinyin": "jiàngé",
+    "meaning": {
+      "vi": "khoảng cách; khoảng thời gian; ngăn cách",
+      "en": "interval; gap; spacing; separate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "两趟地铁之间的间隔只有三分钟。",
+      "pinyin": "Liǎng tàng dìtiě zhījiān de jiàngé zhǐyǒu sān fēnzhōng.",
+      "meaning": {
+        "vi": "Khoảng cách giữa hai chuyến tàu điện ngầm chỉ có ba phút.",
+        "en": "The interval between two subway trains is only three minutes."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0617",
+    "hanzi": "讲解",
+    "pinyin": "jiǎngjiě",
+    "meaning": {
+      "vi": "giảng giải; giải thích; thuyết minh",
+      "en": "explain; lecture on; clarify"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师耐心地给我们讲解了这道题。",
+      "pinyin": "Lǎoshī nàixīn de gěi wǒmen jiǎngjiě le zhè dào tí.",
+      "meaning": {
+        "vi": "Giáo viên kiên nhẫn giảng giải bài tập này cho chúng tôi.",
+        "en": "The teacher patiently explained this problem to us."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0618",
+    "hanzi": "将军",
+    "pinyin": "jiāngjūn",
+    "meaning": {
+      "vi": "tướng quân; vị tướng",
+      "en": "general (military rank)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "那位老将军曾立下很多功劳。",
+      "pinyin": "Nà wèi lǎo jiāngjūn céng lìxià hěn duō gōngláo.",
+      "meaning": {
+        "vi": "Vị lão tướng ấy từng lập được nhiều chiến công.",
+        "en": "That veteran general once made many great contributions."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0619",
+    "hanzi": "奖牌",
+    "pinyin": "jiǎngpái",
+    "meaning": {
+      "vi": "huy chương",
+      "en": "medal"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她在这次游泳比赛中赢得了一枚奖牌。",
+      "pinyin": "Tā zài zhè cì yóuyǒng bǐsài zhōng yíngdé le yì méi jiǎngpái.",
+      "meaning": {
+        "vi": "Cô ấy đã giành được một tấm huy chương trong giải bơi lần này.",
+        "en": "She won a medal in this swimming competition."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0620",
+    "hanzi": "奖品",
+    "pinyin": "jiǎngpǐn",
+    "meaning": {
+      "vi": "phần thưởng; giải thưởng",
+      "en": "prize; award"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "获胜的同学可以去台上领取奖品。",
+      "pinyin": "Huòshèng de tóngxué kěyǐ qù tái shàng lǐngqǔ jiǎngpǐn.",
+      "meaning": {
+        "vi": "Các bạn chiến thắng có thể lên sân khấu nhận phần thưởng.",
+        "en": "Winning students can go on stage to collect their prizes."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0621",
+    "hanzi": "坚固",
+    "pinyin": "jiāngù",
+    "meaning": {
+      "vi": "vững chắc; kiên cố",
+      "en": "sturdy; solid; strong"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座石桥虽然古老，但依然十分坚固。",
+      "pinyin": "Zhè zuò shíqiáo suīrán gǔlǎo, dàn yīrán shífēn jiāngù.",
+      "meaning": {
+        "vi": "Cây cầu đá này tuy cổ kính nhưng vẫn rất vững chắc.",
+        "en": "Although this stone bridge is ancient, it is still very sturdy."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0622",
+    "hanzi": "酱油",
+    "pinyin": "jiàngyóu",
+    "meaning": {
+      "vi": "xì dầu; nước tương",
+      "en": "soy sauce"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "炒菜时少放点酱油，味道更健康。",
+      "pinyin": "Chǎocài shí shǎo fàng diǎn jiàngyóu, wèidào gèng jiànkāng.",
+      "meaning": {
+        "vi": "Khi xào món ăn cho ít xì dầu thôi, ăn sẽ lành mạnh hơn.",
+        "en": "Add less soy sauce when stir-frying for a healthier dish."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0623",
+    "hanzi": "简化",
+    "pinyin": "jiǎnhuà",
+    "meaning": {
+      "vi": "đơn giản hóa; giản lược",
+      "en": "simplify"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "公司简化了申请报销的手续。",
+      "pinyin": "Gōngsī jiǎnhuà le shēnqǐng bàoxiāo de shǒuxù.",
+      "meaning": {
+        "vi": "Công ty đã đơn giản hóa thủ tục xin hoàn tiền chi phí.",
+        "en": "The company simplified the reimbursement application procedure."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0624",
+    "hanzi": "间接",
+    "pinyin": "jiànjiē",
+    "meaning": {
+      "vi": "gián tiếp",
+      "en": "indirect"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "油价上涨会间接影响日常消费。",
+      "pinyin": "Yóujià shàngzhǎng huì jiànjiē yǐngxiǎng rìcháng xiāofèi.",
+      "meaning": {
+        "vi": "Giá xăng tăng sẽ ảnh hưởng gián tiếp đến chi tiêu hằng ngày.",
+        "en": "Rising oil prices indirectly affect daily consumption."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0625",
+    "hanzi": "简介",
+    "pinyin": "jiǎnjiè",
+    "meaning": {
+      "vi": "giới thiệu ngắn; tóm tắt",
+      "en": "brief introduction; overview"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请先阅读一下这本书的内容简介。",
+      "pinyin": "Qǐng xiān yuèdú yíxià zhè běn shū de nèiróng jiǎnjiè.",
+      "meaning": {
+        "vi": "Hãy đọc qua phần giới thiệu nội dung của cuốn sách này trước.",
+        "en": "Please read the brief overview of this book first."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0626",
+    "hanzi": "坚决",
+    "pinyin": "jiānjué",
+    "meaning": {
+      "vi": "kiên quyết; dứt khoát",
+      "en": "resolute; determined; firmly"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大家坚决反对这种浪费资源的行为。",
+      "pinyin": "Dàjiā jiānjué fǎnduì zhè zhǒng làngfèi zīyuán de xíngwéi.",
+      "meaning": {
+        "vi": "Mọi người kiên quyết phản đối hành vi lãng phí tài nguyên này.",
+        "en": "Everyone firmly opposes this waste of resources."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0627",
+    "hanzi": "艰难",
+    "pinyin": "jiānnán",
+    "meaning": {
+      "vi": "khó khăn; gian nan",
+      "en": "difficult; hard; arduous"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "离开家乡工作是一个艰难的决定。",
+      "pinyin": "Líkāi jiāxiāng gōngzuò shì yí gè jiānnán de juédìng.",
+      "meaning": {
+        "vi": "Rời quê hương đi làm là một quyết định khó khăn.",
+        "en": "Leaving one's hometown to work is a difficult decision."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0628",
+    "hanzi": "健全",
+    "pinyin": "jiànquán",
+    "meaning": {
+      "vi": "hoàn thiện; lành mạnh; kiện toàn",
+      "en": "sound; well-developed; perfect"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个社区的服务制度非常健全。",
+      "pinyin": "Zhè ge shèqū de fúwù zhìdù fēicháng jiànquán.",
+      "meaning": {
+        "vi": "Hệ thống dịch vụ của khu dân cư này rất hoàn thiện.",
+        "en": "This community has a very sound service system."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0629",
+    "hanzi": "减弱",
+    "pinyin": "jiǎnruò",
+    "meaning": {
+      "vi": "suy giảm; yếu đi",
+      "en": "weaken; diminish; ease"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "到了傍晚，台风的风力逐渐减弱了。",
+      "pinyin": "Dào le bàngwǎn, táifēng de fēnglì zhújiàn jiǎnruò le.",
+      "meaning": {
+        "vi": "Đến chiều tối, sức gió của cơn bão đã yếu dần.",
+        "en": "By evening, the typhoon's wind force gradually weakened."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0630",
+    "hanzi": "艰辛",
+    "pinyin": "jiānxīn",
+    "meaning": {
+      "vi": "gian khổ; vất vả",
+      "en": "arduous; full of hardships"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "创业的过程充满了艰辛和挑战。",
+      "pinyin": "Chuàngyè de guòchéng chōngmǎn le jiānxīn hé tiǎozhàn.",
+      "meaning": {
+        "vi": "Quá trình khởi nghiệp đầy rẫy gian khổ và thử thách.",
+        "en": "The process of starting a business is full of hardships and challenges."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0631",
+    "hanzi": "减压",
+    "pinyin": "jiǎnyā",
+    "meaning": {
+      "vi": "giảm áp lực; xả stress",
+      "en": "relieve stress; decompress"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "跑步和听音乐都是很好的减压方法。",
+      "pinyin": "Pǎobù hé tīng yīnyuè dōu shì hěn hǎo de jiǎnyā fāngfǎ.",
+      "meaning": {
+        "vi": "Chạy bộ và nghe nhạc đều là những cách giảm áp lực rất tốt.",
+        "en": "Jogging and listening to music are both great ways to relieve stress."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0632",
+    "hanzi": "检验",
+    "pinyin": "jiǎnyàn",
+    "meaning": {
+      "vi": "kiểm nghiệm; thử nghiệm",
+      "en": "inspect; test; verify"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "实践是检验理论是否正确的好办法。",
+      "pinyin": "Shíjiàn shì jiǎnyàn lǐlùn shìfǒu zhèngquè de hǎo bànfǎ.",
+      "meaning": {
+        "vi": "Thực tiễn là cách tốt để kiểm nghiệm lý thuyết có đúng hay không.",
+        "en": "Practice is a good way to test whether a theory is correct."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0633",
+    "hanzi": "坚硬",
+    "pinyin": "jiānyìng",
+    "meaning": {
+      "vi": "cứng; cứng rắn",
+      "en": "hard; rigid; firm"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "工人们用工具敲碎了坚硬的石头。",
+      "pinyin": "Gōngrénmen yòng gōngjù qiāosuì le jiānyìng de shítou.",
+      "meaning": {
+        "vi": "Các công nhân dùng dụng cụ đập vỡ những tảng đá cứng.",
+        "en": "The workers used tools to break the hard rocks."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0634",
+    "hanzi": "兼职",
+    "pinyin": "jiānzhí",
+    "meaning": {
+      "vi": "làm thêm; công việc bán thời gian",
+      "en": "work part-time; part-time job"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他周末在附近的咖啡馆做兼职。",
+      "pinyin": "Tā zhōumò zài fùjìn de kāfēiguǎn zuò jiānzhí.",
+      "meaning": {
+        "vi": "Cuối tuần anh ấy làm thêm ở quán cà phê gần nhà.",
+        "en": "He works part-time at a nearby cafe on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0635",
+    "hanzi": "建筑物",
+    "pinyin": "jiànzhùwù",
+    "meaning": {
+      "vi": "công trình xây dựng; tòa nhà",
+      "en": "building; structure"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "市中心有很多现代化的高层建筑物。",
+      "pinyin": "Shìzhōngxīn yǒu hěn duō xiàndàihuà de gāocéng jiànzhùwù.",
+      "meaning": {
+        "vi": "Ở trung tâm thành phố có nhiều công trình cao tầng hiện đại.",
+        "en": "There are many modern high-rise buildings downtown."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0636",
+    "hanzi": "胶带",
+    "pinyin": "jiāodài",
+    "meaning": {
+      "vi": "băng dính; băng keo",
+      "en": "adhesive tape"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请递给我一卷透明胶带封箱子。",
+      "pinyin": "Qǐng dì gěi wǒ yì juǎn tòumíng jiāodài fēng xiāngzi.",
+      "meaning": {
+        "vi": "Làm ơn đưa cho tôi một cuộn băng dính trong để dán kín thùng.",
+        "en": "Please hand me a roll of clear tape to seal the box."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0637",
+    "hanzi": "焦点",
+    "pinyin": "jiāodiǎn",
+    "meaning": {
+      "vi": "tiêu điểm; tâm điểm",
+      "en": "focus; focal point"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "环保问题成为这次会议讨论的焦点。",
+      "pinyin": "Huánbǎo wèntí chéngwéi zhè cì huìyì tǎolùn de jiāodiǎn.",
+      "meaning": {
+        "vi": "Vấn đề bảo vệ môi trường trở thành tâm điểm thảo luận của cuộc họp lần này.",
+        "en": "Environmental protection became the focus of discussion at this meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0638",
+    "hanzi": "交际",
+    "pinyin": "jiāojì",
+    "meaning": {
+      "vi": "giao tiếp; giao thiệp",
+      "en": "socialize; social interaction"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她性格开朗，非常善于交际。",
+      "pinyin": "Tā xìnggé kāilǎng, fēicháng shànyú jiāojì.",
+      "meaning": {
+        "vi": "Cô ấy tính tình cởi mở, rất giỏi giao tiếp.",
+        "en": "She is outgoing and very good at socializing."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0639",
+    "hanzi": "焦虑",
+    "pinyin": "jiāolǜ",
+    "meaning": {
+      "vi": "lo âu; bồn chồn",
+      "en": "anxious; worried"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "考试快到了，他最近感到有点焦虑。",
+      "pinyin": "Kǎoshì kuài dào le, tā zuìjìn gǎndào yǒudiǎn jiāolǜ.",
+      "meaning": {
+        "vi": "Kỳ thi sắp đến rồi, dạo này anh ấy cảm thấy hơi lo âu.",
+        "en": "With the exam approaching, he has been feeling a bit anxious lately."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0640",
+    "hanzi": "角落",
+    "pinyin": "jiǎoluò",
+    "meaning": {
+      "vi": "góc; xó xỉnh",
+      "en": "corner; nook"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "小猫正安静地睡在房间的角落里。",
+      "pinyin": "Xiǎomāo zhèng ānjìng de shuì zài fángjiān de jiǎoluò lǐ.",
+      "meaning": {
+        "vi": "Chú mèo con đang ngủ yên trong góc phòng.",
+        "en": "The kitten is sleeping quietly in the corner of the room."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0641",
+    "hanzi": "胶水",
+    "pinyin": "jiāoshuǐ",
+    "meaning": {
+      "vi": "keo dán; hồ dán",
+      "en": "glue"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我用胶水把撕破的纸粘好了。",
+      "pinyin": "Wǒ yòng jiāoshuǐ bǎ sīpò de zhǐ zhān hǎo le.",
+      "meaning": {
+        "vi": "Tôi đã dùng keo dán dính lại tờ giấy bị rách.",
+        "en": "I glued the torn paper back together."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0642",
+    "hanzi": "交谈",
+    "pinyin": "jiāotán",
+    "meaning": {
+      "vi": "trò chuyện; đàm thoại",
+      "en": "converse; talk; chat"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "两位老朋友坐在窗边愉快地交谈着。",
+      "pinyin": "Liǎng wèi lǎo péngyou zuò zài chuāng biān yúkuài de jiāotánzhe.",
+      "meaning": {
+        "vi": "Hai người bạn cũ ngồi bên cửa sổ vui vẻ trò chuyện.",
+        "en": "Two old friends sat by the window talking happily."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0643",
+    "hanzi": "郊外",
+    "pinyin": "jiāowài",
+    "meaning": {
+      "vi": "ngoại ô; vùng ven thành phố",
+      "en": "suburbs; outskirts"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们周末打算去郊外野餐。",
+      "pinyin": "Wǒmen zhōumò dǎsuàn qù jiāowài yěcān.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi định đi dã ngoại ở vùng ngoại ô.",
+        "en": "We plan to go for a picnic in the suburbs this weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0644",
+    "hanzi": "较为",
+    "pinyin": "jiàowéi",
+    "meaning": {
+      "vi": "khá; tương đối",
+      "en": "relatively; comparatively"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这道题的解题步骤较为复杂。",
+      "pinyin": "Zhè dào tí de jiětí bùzhòu jiàowéi fùzá.",
+      "meaning": {
+        "vi": "Các bước giải của bài toán này khá phức tạp.",
+        "en": "The steps to solve this problem are relatively complex."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0645",
+    "hanzi": "教训",
+    "pinyin": "jiàoxùn",
+    "meaning": {
+      "vi": "bài học kinh nghiệm; dạy dỗ, răn đe",
+      "en": "lesson; teach someone a lesson"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们应该从这次失败中吸取教训。",
+      "pinyin": "Wǒmen yīnggāi cóng zhè cì shībài zhōng xīqǔ jiàoxùn.",
+      "meaning": {
+        "vi": "Chúng ta nên rút ra bài học từ thất bại lần này.",
+        "en": "We should learn a lesson from this failure."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0646",
+    "hanzi": "脚印",
+    "pinyin": "jiǎoyìn",
+    "meaning": {
+      "vi": "dấu chân",
+      "en": "footprint"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "沙滩上留下一串长长的脚印。",
+      "pinyin": "Shātān shàng liúxià yí chuàn chángcháng de jiǎoyìn.",
+      "meaning": {
+        "vi": "Trên bãi cát để lại một dãy dấu chân dài.",
+        "en": "A long line of footprints was left on the beach."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0647",
+    "hanzi": "假设",
+    "pinyin": "jiǎshè",
+    "meaning": {
+      "vi": "giả sử; giả thiết",
+      "en": "assume; suppose; hypothesis"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "科学家先提出假设，再通过实验验证。",
+      "pinyin": "Kēxuéjiā xiān tíchū jiǎshè, zài tōngguò shíyàn yànzhèng.",
+      "meaning": {
+        "vi": "Các nhà khoa học đưa ra giả thiết trước rồi kiểm chứng bằng thí nghiệm.",
+        "en": "Scientists put forward a hypothesis first and then verify it through experiments."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0648",
+    "hanzi": "家属",
+    "pinyin": "jiāshǔ",
+    "meaning": {
+      "vi": "gia quyến; người nhà",
+      "en": "family members; dependents"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "医生正在向病人家属说明手术情况。",
+      "pinyin": "Yīshēng zhèngzài xiàng bìngrén jiāshǔ shuōmíng shǒushù qíngkuàng.",
+      "meaning": {
+        "vi": "Bác sĩ đang giải thích tình hình ca phẫu thuật cho người nhà bệnh nhân.",
+        "en": "The doctor is explaining the surgery details to the patient's family."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0649",
+    "hanzi": "加以",
+    "pinyin": "jiāyǐ",
+    "meaning": {
+      "vi": "tiến hành; đem ra (dùng trước động từ hai âm tiết)",
+      "en": "apply; carry out; handle (used before disyllabic verbs)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个计划还有一些不足，需要加以改进。",
+      "pinyin": "Zhè ge jìhuà hái yǒu yìxiē bùzú, xūyào jiāyǐ gǎijìn.",
+      "meaning": {
+        "vi": "Kế hoạch này vẫn còn vài thiếu sót, cần phải được cải thiện.",
+        "en": "This plan still has some shortcomings and needs to be improved."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0650",
+    "hanzi": "家园",
+    "pinyin": "jiāyuán",
+    "meaning": {
+      "vi": "quê hương; mái nhà; tổ ấm",
+      "en": "homeland; home"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "地球是我们人类共同的家园。",
+      "pinyin": "Dìqiú shì wǒmen rénlèi gòngtóng de jiāyuán.",
+      "meaning": {
+        "vi": "Trái đất là ngôi nhà chung của nhân loại chúng ta.",
+        "en": "Earth is the shared home of all humanity."
+      }
+    }
+  }
+]

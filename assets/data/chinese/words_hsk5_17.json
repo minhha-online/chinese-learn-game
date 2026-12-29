@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_0801",
+    "hanzi": "女子",
+    "pinyin": "nǚzǐ",
+    "meaning": {
+      "vi": "nữ giới; phụ nữ",
+      "en": "woman; female"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们学校赢了女子游泳比赛。",
+      "pinyin": "Wǒmen xuéxiào yíng le nǚzǐ yóuyǒng bǐsài.",
+      "meaning": {
+        "vi": "Trường chúng tôi đã thắng cuộc thi bơi lội nữ.",
+        "en": "Our school won the women's swimming competition."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0802",
+    "hanzi": "哦",
+    "pinyin": "ò",
+    "meaning": {
+      "vi": "à; ồ (thán từ biểu thị hiểu ra)",
+      "en": "oh; I see"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "哦，原来你早就知道这件事了。",
+      "pinyin": "Ò, yuánlái nǐ zǎo jiù zhīdào zhè jiàn shì le.",
+      "meaning": {
+        "vi": "Ồ, hóa ra bạn đã biết chuyện này từ lâu rồi.",
+        "en": "Oh, so you already knew about this a long time ago."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0803",
+    "hanzi": "偶然",
+    "pinyin": "ǒurán",
+    "meaning": {
+      "vi": "ngẫu nhiên; tình cờ",
+      "en": "accidental; by chance; occasional"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我在书店里偶然遇到了老朋友。",
+      "pinyin": "Wǒ zài shūdiàn lǐ ǒurán yùdào le lǎo péngyou.",
+      "meaning": {
+        "vi": "Tôi tình cờ gặp lại bạn cũ ở hiệu sách.",
+        "en": "I ran into an old friend by chance in the bookstore."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0804",
+    "hanzi": "欧洲",
+    "pinyin": "Ōuzhōu",
+    "meaning": {
+      "vi": "châu Âu",
+      "en": "Europe"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "今年暑假他打算去欧洲旅游。",
+      "pinyin": "Jīnnián shǔjià tā dǎsuàn qù Ōuzhōu lǚyóu.",
+      "meaning": {
+        "vi": "Kỳ nghỉ hè năm nay anh ấy dự định đi du lịch châu Âu.",
+        "en": "He plans to travel to Europe this summer vacation."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0805",
+    "hanzi": "派",
+    "pinyin": "pài",
+    "meaning": {
+      "vi": "cử; phái; phe phái; nhóm",
+      "en": "to send; to dispatch; faction; group"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "公司派他下周去上海出差。",
+      "pinyin": "Gōngsī pài tā xià zhōu qù Shànghǎi chūchāi.",
+      "meaning": {
+        "vi": "Công ty cử anh ấy tuần sau đi công tác Thượng Hải.",
+        "en": "The company is sending him to Shanghai on business next week."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0806",
+    "hanzi": "派出所",
+    "pinyin": "pàichūsuǒ",
+    "meaning": {
+      "vi": "đồn công an",
+      "en": "local police station"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "丢了护照，请马上去附近的派出所。",
+      "pinyin": "Diū le hùzhào, qǐng mǎshàng qù fùjìn de pàichūsuǒ.",
+      "meaning": {
+        "vi": "Làm mất hộ chiếu thì xin hãy đến ngay đồn công an gần đây.",
+        "en": "If you lose your passport, please go to the nearest police station right away."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0807",
+    "hanzi": "排列",
+    "pinyin": "páiliè",
+    "meaning": {
+      "vi": "sắp xếp; xếp hàng",
+      "en": "to arrange; to put in order"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "书架上的书排列得非常整齐。",
+      "pinyin": "Shūjià shàng de shū páiliè de fēicháng zhěngqí.",
+      "meaning": {
+        "vi": "Sách trên giá được sắp xếp rất ngay ngắn.",
+        "en": "The books on the shelf are arranged very neatly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0808",
+    "hanzi": "拍摄",
+    "pinyin": "pāishè",
+    "meaning": {
+      "vi": "quay (phim); chụp (ảnh)",
+      "en": "to shoot; to film; to photograph"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他们正在公园里拍摄新电影。",
+      "pinyin": "Tāmen zhèngzài gōngyuán lǐ pāishè xīn diànyǐng.",
+      "meaning": {
+        "vi": "Họ đang quay bộ phim mới ở trong công viên.",
+        "en": "They are shooting a new movie in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0809",
+    "hanzi": "跑道",
+    "pinyin": "pǎodào",
+    "meaning": {
+      "vi": "đường chạy; đường băng",
+      "en": "running track; runway"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "飞机慢慢滑行到跑道尽头。",
+      "pinyin": "Fēijī mànmàn huáxíng dào pǎodào jìntóu.",
+      "meaning": {
+        "vi": "Máy bay từ từ lăn bánh đến cuối đường băng.",
+        "en": "The plane slowly taxied to the end of the runway."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0810",
+    "hanzi": "赔",
+    "pinyin": "péi",
+    "meaning": {
+      "vi": "bồi thường; đền; lỗ",
+      "en": "to compensate; to pay for; to lose money"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "不小心打碎了杯子，我愿意赔。",
+      "pinyin": "Bù xiǎoxīn dǎsuì le bēizi, wǒ yuànyì péi.",
+      "meaning": {
+        "vi": "Lỡ tay làm vỡ cái cốc, tôi sẵn lòng đền.",
+        "en": "I accidentally broke the cup and I'm willing to pay for it."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0811",
+    "hanzi": "配",
+    "pinyin": "pèi",
+    "meaning": {
+      "vi": "phối hợp; hợp; xứng; cấp phát",
+      "en": "to match; to pair; to deserve"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这件白衬衫很配你的裙子。",
+      "pinyin": "Zhè jiàn bái chènshān hěn pèi nǐ de qúnzi.",
+      "meaning": {
+        "vi": "Chiếc áo sơ mi trắng này rất hợp với váy của bạn.",
+        "en": "This white shirt matches your skirt very well."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0812",
+    "hanzi": "陪伴",
+    "pinyin": "péibàn",
+    "meaning": {
+      "vi": "ở bên; đồng hành",
+      "en": "to accompany; to keep company"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "周末我喜欢在家陪伴父母。",
+      "pinyin": "Zhōumò wǒ xǐhuan zài jiā péibàn fùmǔ.",
+      "meaning": {
+        "vi": "Cuối tuần tôi thích ở nhà bên cạnh bố mẹ.",
+        "en": "On weekends I like to stay home and keep my parents company."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0813",
+    "hanzi": "配合",
+    "pinyin": "pèihé",
+    "meaning": {
+      "vi": "phối hợp; hợp tác",
+      "en": "to cooperate; to coordinate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "谢谢大家一直以来的积极配合。",
+      "pinyin": "Xièxie dàjiā yìzhí yǐlái de jījí pèihé.",
+      "meaning": {
+        "vi": "Cảm ơn mọi người đã luôn tích cực phối hợp.",
+        "en": "Thank you all for your active cooperation all along."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0814",
+    "hanzi": "配送",
+    "pinyin": "pèisòng",
+    "meaning": {
+      "vi": "giao hàng; phân phối",
+      "en": "to deliver; distribution"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "满一百元就可以享受免费配送。",
+      "pinyin": "Mǎn yìbǎi yuán jiù kěyǐ xiǎngshòu miǎnfèi pèisòng.",
+      "meaning": {
+        "vi": "Mua đủ một trăm tệ là được miễn phí giao hàng.",
+        "en": "Orders over one hundred yuan qualify for free delivery."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0815",
+    "hanzi": "培训",
+    "pinyin": "péixùn",
+    "meaning": {
+      "vi": "đào tạo; tập huấn",
+      "en": "to train; training"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "新员工要先参加一周的培训。",
+      "pinyin": "Xīn yuángōng yào xiān cānjiā yì zhōu de péixùn.",
+      "meaning": {
+        "vi": "Nhân viên mới phải tham gia một tuần đào tạo trước.",
+        "en": "New employees need to attend a one-week training first."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0816",
+    "hanzi": "培养",
+    "pinyin": "péiyǎng",
+    "meaning": {
+      "vi": "bồi dưỡng; rèn luyện; nuôi dưỡng",
+      "en": "to cultivate; to foster; to train"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "从小要培养好的阅读习惯。",
+      "pinyin": "Cóngxiǎo yào péiyǎng hǎo de yuèdú xíguàn.",
+      "meaning": {
+        "vi": "Từ nhỏ cần rèn luyện thói quen đọc sách tốt.",
+        "en": "Good reading habits should be cultivated from a young age."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0817",
+    "hanzi": "盆",
+    "pinyin": "pén",
+    "meaning": {
+      "vi": "chậu; thau",
+      "en": "basin; pot; tub"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "阳台上放着好几盆漂亮的花。",
+      "pinyin": "Yángtái shàng fàng zhe hǎo jǐ pén piàoliang de huā.",
+      "meaning": {
+        "vi": "Trên ban công đặt mấy chậu hoa rất đẹp.",
+        "en": "There are several pots of pretty flowers on the balcony."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0818",
+    "hanzi": "碰",
+    "pinyin": "pèng",
+    "meaning": {
+      "vi": "chạm; va; gặp phải",
+      "en": "to touch; to bump into; to run into"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "刚烧开的水很烫，别碰它。",
+      "pinyin": "Gāng shāokāi de shuǐ hěn tàng, bié pèng tā.",
+      "meaning": {
+        "vi": "Nước mới đun sôi rất nóng, đừng chạm vào.",
+        "en": "The freshly boiled water is very hot; don't touch it."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0819",
+    "hanzi": "碰见",
+    "pinyin": "pèngjiàn",
+    "meaning": {
+      "vi": "tình cờ gặp; bắt gặp",
+      "en": "to run into; to meet by chance"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "昨天在地铁站碰见了王老师。",
+      "pinyin": "Zuótiān zài dìtiězhàn pèngjiàn le Wáng lǎoshī.",
+      "meaning": {
+        "vi": "Hôm qua tôi tình cờ gặp thầy Vương ở ga tàu điện ngầm.",
+        "en": "I ran into Teacher Wang at the subway station yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0820",
+    "hanzi": "匹",
+    "pinyin": "pǐ",
+    "meaning": {
+      "vi": "con (ngựa, sói); cuộn (vải) (lượng từ)",
+      "en": "measure word for horses, wolves, or bolts of cloth"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "草原上有几匹马在自由奔跑。",
+      "pinyin": "Cǎoyuán shàng yǒu jǐ pǐ mǎ zài zìyóu bēnpǎo.",
+      "meaning": {
+        "vi": "Trên thảo nguyên có vài con ngựa đang tự do chạy nhảy.",
+        "en": "Several horses are running freely on the grassland."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0821",
+    "hanzi": "批",
+    "pinyin": "pī",
+    "meaning": {
+      "vi": "đợt; lô; nhóm (lượng từ); phê duyệt",
+      "en": "batch; lot; group (measure word); to approve; to endorse"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "第一批客人已经顺利入住了。",
+      "pinyin": "Dì yī pī kèrén yǐjīng shùnlì rùzhù le.",
+      "meaning": {
+        "vi": "Đoàn khách đầu tiên đã làm thủ tục nhận phòng thuận lợi.",
+        "en": "The first batch of guests has already checked in smoothly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0822",
+    "hanzi": "骗",
+    "pinyin": "piàn",
+    "meaning": {
+      "vi": "lừa; lừa dối",
+      "en": "to cheat; to deceive; to lie to"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他从来不说谎，不会骗你的。",
+      "pinyin": "Tā cónglái bù shuōhuǎng, bú huì piàn nǐ de.",
+      "meaning": {
+        "vi": "Anh ấy chưa bao giờ nói dối, không lừa bạn đâu.",
+        "en": "He never lies; he won't deceive you."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0823",
+    "hanzi": "品",
+    "pinyin": "pǐn",
+    "meaning": {
+      "vi": "sản phẩm; phẩm chất; thưởng thức",
+      "en": "product; character; to taste; to savor"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "爷爷喜欢一边聊天一边品茶。",
+      "pinyin": "Yéye xǐhuan yìbiān liáotiān yìbiān pǐn chá.",
+      "meaning": {
+        "vi": "Ông nội thích vừa trò chuyện vừa thưởng trà.",
+        "en": "Grandpa likes to savor tea while chatting."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0824",
+    "hanzi": "拼",
+    "pinyin": "pīn",
+    "meaning": {
+      "vi": "ghép; liều; cố hết sức",
+      "en": "to piece together; to go all out; to risk"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "为了比赛，他最近拼得很辛苦。",
+      "pinyin": "Wèile bǐsài, tā zuìjìn pīn de hěn xīnkǔ.",
+      "meaning": {
+        "vi": "Vì cuộc thi, gần đây anh ấy cố gắng rất vất vả.",
+        "en": "For the competition, he has been pushing himself very hard lately."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0825",
+    "hanzi": "平",
+    "pinyin": "píng",
+    "meaning": {
+      "vi": "bằng phẳng; công bằng; bình thường",
+      "en": "flat; level; fair; calm"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这条山路不太平，走慢一点儿。",
+      "pinyin": "Zhè tiáo shānlù bú tài píng, zǒu màn yìdiǎnr.",
+      "meaning": {
+        "vi": "Con đường núi này không bằng phẳng lắm, đi chậm một chút.",
+        "en": "This mountain road is not very flat; walk a bit slower."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0826",
+    "hanzi": "评",
+    "pinyin": "píng",
+    "meaning": {
+      "vi": "đánh giá; bình chọn; nhận xét",
+      "en": "to comment; to judge; to evaluate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "大家把她评为今年最优秀的老师。",
+      "pinyin": "Dàjiā bǎ tā píng wéi jīnnián zuì yōuxiù de lǎoshī.",
+      "meaning": {
+        "vi": "Mọi người bình chọn cô ấy là giáo viên xuất sắc nhất năm nay.",
+        "en": "Everyone voted her the most outstanding teacher of the year."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0827",
+    "hanzi": "凭",
+    "pinyin": "píng",
+    "meaning": {
+      "vi": "dựa vào; nhờ vào",
+      "en": "to rely on; on the basis of; according to"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "入场时请凭门票排队进入。",
+      "pinyin": "Rùchǎng shí qǐng píng ménpiào páiduì jìnrù.",
+      "meaning": {
+        "vi": "Khi vào cửa xin vui lòng dựa vào vé để xếp hàng đi vào.",
+        "en": "Please line up and enter with your ticket."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0828",
+    "hanzi": "平安",
+    "pinyin": "píng'ān",
+    "meaning": {
+      "vi": "bình an; an toàn",
+      "en": "safe and sound; peaceful"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "到了以后记得发消息报平安。",
+      "pinyin": "Dào le yǐhòu jìde fā xiāoxi bào píng'ān.",
+      "meaning": {
+        "vi": "Sau khi đến nơi nhớ nhắn tin báo bình an nhé.",
+        "en": "Remember to send a message to let me know you arrived safely."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0829",
+    "hanzi": "平衡",
+    "pinyin": "pínghéng",
+    "meaning": {
+      "vi": "cân bằng",
+      "en": "balance; balanced"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "工作和生活之间要保持平衡。",
+      "pinyin": "Gōngzuò hé shēnghuó zhījiān yào bǎochí pínghéng.",
+      "meaning": {
+        "vi": "Cần giữ sự cân bằng giữa công việc và cuộc sống.",
+        "en": "It is important to maintain a balance between work and life."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0830",
+    "hanzi": "评价",
+    "pinyin": "píngjià",
+    "meaning": {
+      "vi": "đánh giá; nhận xét",
+      "en": "to evaluate; evaluation; review"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "顾客对这家餐馆的评价很高。",
+      "pinyin": "Gùkè duì zhè jiā cānguǎn de píngjià hěn gāo.",
+      "meaning": {
+        "vi": "Khách hàng đánh giá rất cao nhà hàng này.",
+        "en": "Customers speak very highly of this restaurant."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0831",
+    "hanzi": "凭借",
+    "pinyin": "píngjiè",
+    "meaning": {
+      "vi": "nhờ vào; dựa vào",
+      "en": "to rely on; by means of"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他凭借自己的努力取得了成功。",
+      "pinyin": "Tā píngjiè zìjǐ de nǔlì qǔdé le chénggōng.",
+      "meaning": {
+        "vi": "Anh ấy nhờ vào nỗ lực của bản thân mà đạt được thành công.",
+        "en": "He achieved success through his own hard work."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0832",
+    "hanzi": "平静",
+    "pinyin": "píngjìng",
+    "meaning": {
+      "vi": "bình tĩnh; yên tĩnh; phẳng lặng",
+      "en": "calm; tranquil; peaceful"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "听完这首歌，我的心情平静多了。",
+      "pinyin": "Tīng wán zhè shǒu gē, wǒ de xīnqíng píngjìng duō le.",
+      "meaning": {
+        "vi": "Nghe xong bài hát này, tâm trạng tôi bình tĩnh hơn nhiều.",
+        "en": "After listening to this song, I felt much calmer."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0833",
+    "hanzi": "平均",
+    "pinyin": "píngjūn",
+    "meaning": {
+      "vi": "trung bình; bình quân",
+      "en": "average; on average"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他每天平均看一个小时的书。",
+      "pinyin": "Tā měitiān píngjūn kàn yí ge xiǎoshí de shū.",
+      "meaning": {
+        "vi": "Trung bình mỗi ngày anh ấy đọc sách một tiếng.",
+        "en": "On average, he reads for one hour every day."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0834",
+    "hanzi": "屏幕",
+    "pinyin": "píngmù",
+    "meaning": {
+      "vi": "màn hình",
+      "en": "screen"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "不要长时间盯着电脑屏幕看。",
+      "pinyin": "Bú yào cháng shíjiān dīng zhe diànnǎo píngmù kàn.",
+      "meaning": {
+        "vi": "Đừng nhìn chằm chằm vào màn hình máy tính trong thời gian dài.",
+        "en": "Don't stare at the computer screen for a long time."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0835",
+    "hanzi": "平台",
+    "pinyin": "píngtái",
+    "meaning": {
+      "vi": "nền tảng",
+      "en": "platform"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个学习平台上的资源很丰富。",
+      "pinyin": "Zhè ge xuéxí píngtái shàng de zīyuán hěn fēngfù.",
+      "meaning": {
+        "vi": "Tài nguyên trên nền tảng học tập này rất phong phú.",
+        "en": "The resources on this learning platform are very rich."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0836",
+    "hanzi": "品牌",
+    "pinyin": "pǐnpái",
+    "meaning": {
+      "vi": "thương hiệu",
+      "en": "brand"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个手机品牌在年轻人中很受欢迎。",
+      "pinyin": "Zhè ge shǒujī pǐnpái zài niánqīngrén zhōng hěn shòu huānyíng.",
+      "meaning": {
+        "vi": "Thương hiệu điện thoại này rất được giới trẻ ưa chuộng.",
+        "en": "This phone brand is very popular among young people."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0837",
+    "hanzi": "聘请",
+    "pinyin": "pìnqǐng",
+    "meaning": {
+      "vi": "mời; tuyển dụng; thuê",
+      "en": "to hire; to engage; to employ"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "学校聘请了一位经验丰富的教练。",
+      "pinyin": "Xuéxiào pìnqǐng le yí wèi jīngyàn fēngfù de jiàoliàn.",
+      "meaning": {
+        "vi": "Nhà trường đã mời một huấn luyện viên giàu kinh nghiệm.",
+        "en": "The school hired an experienced coach."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0838",
+    "hanzi": "拼音",
+    "pinyin": "pīnyīn",
+    "meaning": {
+      "vi": "phiên âm; bính âm",
+      "en": "pinyin"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "学习汉字之前，我先学会了拼音。",
+      "pinyin": "Xuéxí hànzì zhīqián, wǒ xiān xuéhuì le pīnyīn.",
+      "meaning": {
+        "vi": "Trước khi học chữ Hán, tôi đã học phiên âm trước.",
+        "en": "Before learning Chinese characters, I learned pinyin first."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0839",
+    "hanzi": "品质",
+    "pinyin": "pǐnzhì",
+    "meaning": {
+      "vi": "chất lượng; phẩm chất",
+      "en": "quality; character"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家店非常重视产品的品质。",
+      "pinyin": "Zhè jiā diàn fēicháng zhòngshì chǎnpǐn de pǐnzhì.",
+      "meaning": {
+        "vi": "Cửa hàng này rất coi trọng chất lượng sản phẩm.",
+        "en": "This shop attaches great importance to product quality."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0840",
+    "hanzi": "品种",
+    "pinyin": "pǐnzhǒng",
+    "meaning": {
+      "vi": "chủng loại; giống",
+      "en": "variety; breed; kind"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "菜市场里的蔬菜品种真多。",
+      "pinyin": "Càishìchǎng lǐ de shūcài pǐnzhǒng zhēn duō.",
+      "meaning": {
+        "vi": "Chủng loại rau củ trong chợ nhiều thật đấy.",
+        "en": "There are so many varieties of vegetables at the market."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0841",
+    "hanzi": "批准",
+    "pinyin": "pīzhǔn",
+    "meaning": {
+      "vi": "phê duyệt; phê chuẩn",
+      "en": "to approve; approval"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我的请假申请已经被经理批准了。",
+      "pinyin": "Wǒ de qǐngjià shēnqǐng yǐjīng bèi jīnglǐ pīzhǔn le.",
+      "meaning": {
+        "vi": "Đơn xin nghỉ phép của tôi đã được giám đốc phê duyệt rồi.",
+        "en": "My leave application has been approved by the manager."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0842",
+    "hanzi": "破坏",
+    "pinyin": "pòhuài",
+    "meaning": {
+      "vi": "phá hoại; làm hỏng",
+      "en": "to destroy; to damage"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "乱扔垃圾会破坏公园的环境。",
+      "pinyin": "Luàn rēng lājī huì pòhuài gōngyuán de huánjìng.",
+      "meaning": {
+        "vi": "Vứt rác bừa bãi sẽ phá hoại môi trường công viên.",
+        "en": "Littering will damage the park's environment."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0843",
+    "hanzi": "普及",
+    "pinyin": "pǔjí",
+    "meaning": {
+      "vi": "phổ cập; phổ biến rộng rãi",
+      "en": "to popularize; widespread; universal"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "智能手机如今已经非常普及了。",
+      "pinyin": "Zhìnéng shǒujī rújīn yǐjīng fēicháng pǔjí le.",
+      "meaning": {
+        "vi": "Điện thoại thông minh ngày nay đã rất phổ biến rồi.",
+        "en": "Smartphones have become very widespread nowadays."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0844",
+    "hanzi": "齐",
+    "pinyin": "qí",
+    "meaning": {
+      "vi": "đều; chỉnh tề; đầy đủ",
+      "en": "neat; even; complete; all together"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "人都到齐了，我们开始开会吧。",
+      "pinyin": "Rén dōu dào qí le, wǒmen kāishǐ kāihuì ba.",
+      "meaning": {
+        "vi": "Mọi người đến đủ hết rồi, chúng ta bắt đầu họp nhé.",
+        "en": "Everyone is here; let's start the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0845",
+    "hanzi": "其",
+    "pinyin": "qí",
+    "meaning": {
+      "vi": "của nó; của họ; đó; ấy",
+      "en": "its; his; her; their; that"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这两座城市各有其特点。",
+      "pinyin": "Zhè liǎng zuò chéngshì gè yǒu qí tèdiǎn.",
+      "meaning": {
+        "vi": "Hai thành phố này mỗi nơi đều có đặc điểm riêng.",
+        "en": "These two cities each have their own characteristics."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0846",
+    "hanzi": "欠",
+    "pinyin": "qiàn",
+    "meaning": {
+      "vi": "nợ; thiếu",
+      "en": "to owe; to lack"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我好像还欠你一顿晚饭呢。",
+      "pinyin": "Wǒ hǎoxiàng hái qiàn nǐ yí dùn wǎnfàn ne.",
+      "meaning": {
+        "vi": "Hình như tôi vẫn còn nợ bạn một bữa tối đấy.",
+        "en": "I think I still owe you a dinner."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0847",
+    "hanzi": "浅",
+    "pinyin": "qiǎn",
+    "meaning": {
+      "vi": "nông; cạn; nhạt (màu)",
+      "en": "shallow; light (color)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这条小河的水很浅，很安全。",
+      "pinyin": "Zhè tiáo xiǎohé de shuǐ hěn qiǎn, hěn ānquán.",
+      "meaning": {
+        "vi": "Nước con suối nhỏ này rất nông, rất an toàn.",
+        "en": "The water in this small river is very shallow and safe."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0848",
+    "hanzi": "签",
+    "pinyin": "qiān",
+    "meaning": {
+      "vi": "ký; ký tên",
+      "en": "to sign"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请先看清楚合同再签。",
+      "pinyin": "Qǐng xiān kàn qīngchu hétong zài qiān.",
+      "meaning": {
+        "vi": "Xin hãy xem kỹ hợp đồng trước rồi mới ký.",
+        "en": "Please read the contract clearly before signing."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0849",
+    "hanzi": "签订",
+    "pinyin": "qiāndìng",
+    "meaning": {
+      "vi": "ký kết",
+      "en": "to conclude and sign (a contract, agreement)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "双方昨天正式签订了合作协议。",
+      "pinyin": "Shuāngfāng zuótiān zhèngshì qiāndìng le hézuò xiéyì.",
+      "meaning": {
+        "vi": "Hai bên hôm qua đã chính thức ký kết thỏa thuận hợp tác.",
+        "en": "Both sides officially signed the cooperation agreement yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0850",
+    "hanzi": "墙",
+    "pinyin": "qiáng",
+    "meaning": {
+      "vi": "tường; bức tường",
+      "en": "wall"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "客厅的墙上挂着一幅风景画。",
+      "pinyin": "Kètīng de qiáng shàng guà zhe yì fú fēngjǐnghuà.",
+      "meaning": {
+        "vi": "Trên tường phòng khách treo một bức tranh phong cảnh.",
+        "en": "A landscape painting hangs on the living room wall."
+      }
+    }
+  }
+]

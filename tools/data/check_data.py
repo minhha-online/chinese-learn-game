@@ -24,6 +24,8 @@ FINALS = (
 INITIALS = "b p m f d t n l g k h j q x zh ch sh r z c s y w".split()
 # Looser than real Mandarin (it allows "bü"), which is enough to catch typos. "r" is erhua: wánr.
 SYLLABLES = {i + f for i in INITIALS for f in FINALS} | {"r"} | set("a ai an ang ao e ei en eng er o ou".split())
+# Interjections with no vowel (嗯 ǹg). Whole words only: as syllables, "nín" would also split into ni + n.
+INTERJECTIONS = {"m", "n", "ng", "hm", "hng"}
 HANZI = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
 
 
@@ -44,7 +46,7 @@ def pinyin_errors(hanzi, pinyin):
     plain = unicodedata.normalize("NFC", unicodedata.normalize("NFD", pinyin.lower()).translate(TONES))
     totals = {0}
     for word in re.findall(r"\w+", plain):
-        counts = syllable_counts(word)
+        counts = {1} if word in INTERJECTIONS else syllable_counts(word)
         if not counts:
             return [f"{word!r} in {pinyin!r} is not pinyin with tone marks"]
         totals = {a + b for a in totals for b in counts}

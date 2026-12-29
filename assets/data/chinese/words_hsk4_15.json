@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk4_0701",
+    "hanzi": "算",
+    "pinyin": "suàn",
+    "meaning": {
+      "vi": "tính; tính toán; coi là",
+      "en": "to calculate; to count; to regard as"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你算一下一共多少钱。",
+      "pinyin": "Nǐ suàn yíxià yígòng duōshao qián.",
+      "meaning": {
+        "vi": "Bạn tính thử xem tổng cộng hết bao nhiêu tiền.",
+        "en": "Calculate how much it costs in total."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0702",
+    "hanzi": "酸",
+    "pinyin": "suān",
+    "meaning": {
+      "vi": "chua",
+      "en": "sour; tart"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个苹果有点儿酸。",
+      "pinyin": "Zhège píngguǒ yǒudiǎnr suān.",
+      "meaning": {
+        "vi": "Quả táo này hơi chua.",
+        "en": "This apple is a bit sour."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0703",
+    "hanzi": "酸奶",
+    "pinyin": "suānnǎi",
+    "meaning": {
+      "vi": "sữa chua",
+      "en": "yogurt"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我每天早上都会喝一杯酸奶。",
+      "pinyin": "Wǒ měitiān zǎoshang dōu huì hē yì bēi suānnǎi.",
+      "meaning": {
+        "vi": "Mỗi sáng tôi đều uống một cốc sữa chua.",
+        "en": "I drink a cup of yogurt every morning."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0704",
+    "hanzi": "速度",
+    "pinyin": "sùdù",
+    "meaning": {
+      "vi": "tốc độ",
+      "en": "speed; pace"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这辆车的速度很快。",
+      "pinyin": "Zhè liàng chē de sùdù hěn kuài.",
+      "meaning": {
+        "vi": "Tốc độ của chiếc xe này rất nhanh.",
+        "en": "The speed of this car is very fast."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0705",
+    "hanzi": "随便",
+    "pinyin": "suíbiàn",
+    "meaning": {
+      "vi": "tùy ý; tùy tiện; thoải mái",
+      "en": "casual; as one pleases; random"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "大家随便坐，别客气。",
+      "pinyin": "Dàjiā suíbiàn zuò, bié kèqi.",
+      "meaning": {
+        "vi": "Mọi người cứ tự nhiên ngồi, đừng khách sáo.",
+        "en": "Everyone, please sit wherever you like; don't stand on ceremony."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0706",
+    "hanzi": "随着",
+    "pinyin": "suízhe",
+    "meaning": {
+      "vi": "theo; cùng với",
+      "en": "along with; as"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "随着天气变冷，要多穿衣服。",
+      "pinyin": "Suízhe tiānqì biàn lěng, yào duō chuān yīfu.",
+      "meaning": {
+        "vi": "Theo thời tiết trở lạnh, cần mặc thêm quần áo.",
+        "en": "As the weather gets colder, you need to wear more clothes."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0707",
+    "hanzi": "塑料",
+    "pinyin": "sùliào",
+    "meaning": {
+      "vi": "nhựa; chất dẻo",
+      "en": "plastic"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们应该少用塑料袋。",
+      "pinyin": "Wǒmen yīnggāi shǎo yòng sùliàodài.",
+      "meaning": {
+        "vi": "Chúng ta nên dùng ít túi nhựa đi.",
+        "en": "We should use fewer plastic bags."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0708",
+    "hanzi": "孙女",
+    "pinyin": "sūnnǚ",
+    "meaning": {
+      "vi": "cháu gái (nội)",
+      "en": "granddaughter (son's daughter)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "爷爷经常接孙女放学。",
+      "pinyin": "Yéye jīngcháng jiē sūnnǚ fàngxué.",
+      "meaning": {
+        "vi": "Ông nội thường xuyên đón cháu gái tan học.",
+        "en": "Grandpa often picks up his granddaughter after school."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0709",
+    "hanzi": "孙子",
+    "pinyin": "sūnzi",
+    "meaning": {
+      "vi": "cháu trai (nội)",
+      "en": "grandson (son's son)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "周末奶奶去学校看孙子。",
+      "pinyin": "Zhōumò nǎinai qù xuéxiào kàn sūnzi.",
+      "meaning": {
+        "vi": "Cuối tuần bà nội đến trường thăm cháu trai.",
+        "en": "On the weekend, Grandma goes to school to visit her grandson."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0710",
+    "hanzi": "所有",
+    "pinyin": "suǒyǒu",
+    "meaning": {
+      "vi": "tất cả; mọi",
+      "en": "all; every"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "所有人都同意这个计划。",
+      "pinyin": "Suǒyǒu rén dōu tóngyì zhège jìhuà.",
+      "meaning": {
+        "vi": "Tất cả mọi người đều đồng ý với kế hoạch này.",
+        "en": "Everyone agrees with this plan."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0711",
+    "hanzi": "台",
+    "pinyin": "tái",
+    "meaning": {
+      "vi": "cái, chiếc (lượng từ cho máy móc); đài; bục",
+      "en": "measure word for machines and appliances; platform; station"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "公司新买了三台电脑。",
+      "pinyin": "Gōngsī xīn mǎi le sān tái diànnǎo.",
+      "meaning": {
+        "vi": "Công ty mới mua ba chiếc máy tính.",
+        "en": "The company just bought three new computers."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0712",
+    "hanzi": "抬",
+    "pinyin": "tái",
+    "meaning": {
+      "vi": "nâng; khiêng; giơ lên",
+      "en": "to lift; to raise; to carry together"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们一起把这张桌子抬起来。",
+      "pinyin": "Wǒmen yìqǐ bǎ zhè zhāng zhuōzi tái qǐlái.",
+      "meaning": {
+        "vi": "Chúng ta cùng nhau khiêng chiếc bàn này lên đi.",
+        "en": "Let's lift this table up together."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0713",
+    "hanzi": "态度",
+    "pinyin": "tàidù",
+    "meaning": {
+      "vi": "thái độ",
+      "en": "attitude; manner"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她的工作态度非常认真。",
+      "pinyin": "Tā de gōngzuò tàidù fēicháng rènzhēn.",
+      "meaning": {
+        "vi": "Thái độ làm việc của cô ấy rất nghiêm túc.",
+        "en": "Her attitude toward work is very serious."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0714",
+    "hanzi": "抬头",
+    "pinyin": "táitóu",
+    "meaning": {
+      "vi": "ngẩng đầu",
+      "en": "to look up; to raise one's head"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他抬头看了看天空。",
+      "pinyin": "Tā táitóu kàn le kàn tiānkōng.",
+      "meaning": {
+        "vi": "Anh ấy ngẩng đầu nhìn lên bầu trời.",
+        "en": "He looked up at the sky."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0715",
+    "hanzi": "弹",
+    "pinyin": "tán",
+    "meaning": {
+      "vi": "đàn; gảy; bật",
+      "en": "to play (a string or keyboard instrument); to pluck; to bounce"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "妹妹每天晚上练习弹钢琴。",
+      "pinyin": "Mèimei měitiān wǎnshang liànxí tán gāngqín.",
+      "meaning": {
+        "vi": "Em gái mỗi tối đều luyện đàn piano.",
+        "en": "My younger sister practices playing the piano every evening."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0716",
+    "hanzi": "谈",
+    "pinyin": "tán",
+    "meaning": {
+      "vi": "nói chuyện; bàn bạc",
+      "en": "to talk; to chat; to discuss"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "经理想和你谈一下工作。",
+      "pinyin": "Jīnglǐ xiǎng hé nǐ tán yíxià gōngzuò.",
+      "meaning": {
+        "vi": "Giám đốc muốn nói chuyện với bạn một chút về công việc.",
+        "en": "The manager wants to talk with you briefly about work."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0717",
+    "hanzi": "趟",
+    "pinyin": "tàng",
+    "meaning": {
+      "vi": "chuyến; lượt",
+      "en": "measure word for trips or journeys"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "下午我得去一趟银行。",
+      "pinyin": "Xiàwǔ wǒ děi qù yí tàng yínháng.",
+      "meaning": {
+        "vi": "Buổi chiều tôi phải đi ngân hàng một chuyến.",
+        "en": "I have to make a trip to the bank this afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0718",
+    "hanzi": "躺",
+    "pinyin": "tǎng",
+    "meaning": {
+      "vi": "nằm",
+      "en": "to lie down; to recline"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他累了，想在床上躺一会儿。",
+      "pinyin": "Tā lèi le, xiǎng zài chuángshang tǎng yíhuìr.",
+      "meaning": {
+        "vi": "Anh ấy mệt rồi, muốn nằm trên giường nghỉ một lát.",
+        "en": "He is tired and wants to lie on the bed for a while."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0719",
+    "hanzi": "汤",
+    "pinyin": "tāng",
+    "meaning": {
+      "vi": "canh; súp",
+      "en": "soup; broth"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "妈妈做了一碗热鸡汤。",
+      "pinyin": "Māma zuò le yì wǎn rè jītāng.",
+      "meaning": {
+        "vi": "Mẹ đã nấu một bát canh gà nóng.",
+        "en": "Mom made a bowl of hot chicken soup."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0720",
+    "hanzi": "讨论",
+    "pinyin": "tǎolùn",
+    "meaning": {
+      "vi": "thảo luận; bàn bạc",
+      "en": "to discuss; discussion"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "大家正在讨论下周的计划。",
+      "pinyin": "Dàjiā zhèngzài tǎolùn xià zhōu de jìhuà.",
+      "meaning": {
+        "vi": "Mọi người đang thảo luận về kế hoạch tuần sau.",
+        "en": "Everyone is discussing next week's plan."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0721",
+    "hanzi": "讨厌",
+    "pinyin": "tǎoyàn",
+    "meaning": {
+      "vi": "ghét; đáng ghét",
+      "en": "to dislike; to hate; annoying"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我最讨厌下雨天出门。",
+      "pinyin": "Wǒ zuì tǎoyàn xiàyǔtiān chūmén.",
+      "meaning": {
+        "vi": "Tôi ghét nhất ra ngoài vào ngày mưa.",
+        "en": "I hate going out on rainy days the most."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0722",
+    "hanzi": "特点",
+    "pinyin": "tèdiǎn",
+    "meaning": {
+      "vi": "đặc điểm",
+      "en": "characteristic; feature"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个城市有自己的文化特点。",
+      "pinyin": "Zhège chéngshì yǒu zìjǐ de wénhuà tèdiǎn.",
+      "meaning": {
+        "vi": "Thành phố này có đặc điểm văn hóa riêng của mình.",
+        "en": "This city has its own cultural characteristics."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0723",
+    "hanzi": "提",
+    "pinyin": "tí",
+    "meaning": {
+      "vi": "xách; nhắc; nêu ra",
+      "en": "to carry (by hand); to mention; to raise (a point)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她手里提着一个大包。",
+      "pinyin": "Tā shǒulǐ tí zhe yígè dà bāo.",
+      "meaning": {
+        "vi": "Trong tay cô ấy xách một chiếc túi lớn.",
+        "en": "She is carrying a big bag in her hand."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0724",
+    "hanzi": "填写",
+    "pinyin": "tiánxiě",
+    "meaning": {
+      "vi": "điền (vào biểu mẫu)",
+      "en": "to fill in; to complete (a form)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请先填写这张表格。",
+      "pinyin": "Qǐng xiān tiánxiě zhè zhāng biǎogé.",
+      "meaning": {
+        "vi": "Xin hãy điền vào biểu mẫu này trước.",
+        "en": "Please fill out this form first."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0725",
+    "hanzi": "条件",
+    "pinyin": "tiáojiàn",
+    "meaning": {
+      "vi": "điều kiện",
+      "en": "condition; requirement"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这里的生活条件很不错。",
+      "pinyin": "Zhèlǐ de shēnghuó tiáojiàn hěn búcuò.",
+      "meaning": {
+        "vi": "Điều kiện sống ở đây rất tốt.",
+        "en": "The living conditions here are very good."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0726",
+    "hanzi": "提出",
+    "pinyin": "tíchū",
+    "meaning": {
+      "vi": "đề xuất; nêu ra",
+      "en": "to put forward; to propose; to raise"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他在会上提出了好意见。",
+      "pinyin": "Tā zài huìshàng tíchū le hǎo yìjiàn.",
+      "meaning": {
+        "vi": "Anh ấy đã nêu ra ý kiến hay trong cuộc họp.",
+        "en": "He put forward a good suggestion at the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0727",
+    "hanzi": "提供",
+    "pinyin": "tígōng",
+    "meaning": {
+      "vi": "cung cấp",
+      "en": "to provide; to supply; to offer"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这家酒店提供免费早餐。",
+      "pinyin": "Zhè jiā jiǔdiàn tígōng miǎnfèi zǎocān.",
+      "meaning": {
+        "vi": "Khách sạn này cung cấp bữa sáng miễn phí.",
+        "en": "This hotel provides free breakfast."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0728",
+    "hanzi": "提前",
+    "pinyin": "tíqián",
+    "meaning": {
+      "vi": "sớm; trước thời hạn",
+      "en": "in advance; ahead of schedule"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们必须提前买火车票。",
+      "pinyin": "Wǒmen bìxū tíqián mǎi huǒchēpiào.",
+      "meaning": {
+        "vi": "Chúng ta phải mua vé tàu hỏa trước.",
+        "en": "We must buy train tickets in advance."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0729",
+    "hanzi": "体温",
+    "pinyin": "tǐwēn",
+    "meaning": {
+      "vi": "thân nhiệt; nhiệt độ cơ thể",
+      "en": "body temperature"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "医生先帮他测了体温。",
+      "pinyin": "Yīshēng xiān bāng tā cè le tǐwēn.",
+      "meaning": {
+        "vi": "Bác sĩ đo thân nhiệt cho anh ấy trước.",
+        "en": "The doctor took his temperature first."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0730",
+    "hanzi": "提醒",
+    "pinyin": "tíxǐng",
+    "meaning": {
+      "vi": "nhắc nhở",
+      "en": "to remind; to alert"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "谢谢你提醒我明天开会。",
+      "pinyin": "Xièxie nǐ tíxǐng wǒ míngtiān kāihuì.",
+      "meaning": {
+        "vi": "Cảm ơn bạn đã nhắc tôi ngày mai họp.",
+        "en": "Thank you for reminding me about the meeting tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0731",
+    "hanzi": "体重",
+    "pinyin": "tǐzhòng",
+    "meaning": {
+      "vi": "cân nặng; trọng lượng cơ thể",
+      "en": "body weight"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "最近他的体重增加了不少。",
+      "pinyin": "Zuìjìn tā de tǐzhòng zēngjiā le bùshǎo.",
+      "meaning": {
+        "vi": "Gần đây cân nặng của anh ấy tăng lên không ít.",
+        "en": "Recently his weight has increased quite a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0732",
+    "hanzi": "痛",
+    "pinyin": "tòng",
+    "meaning": {
+      "vi": "đau",
+      "en": "painful; to ache; pain"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我的肚子突然很痛。",
+      "pinyin": "Wǒ de dùzi tūrán hěn tòng.",
+      "meaning": {
+        "vi": "Bụng tôi đột nhiên rất đau.",
+        "en": "My stomach suddenly hurts a lot."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0733",
+    "hanzi": "桶",
+    "pinyin": "tǒng",
+    "meaning": {
+      "vi": "thùng; xô",
+      "en": "bucket; pail; barrel"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请把纸扔进垃圾桶里。",
+      "pinyin": "Qǐng bǎ zhǐ rēng jìn lājītǒng lǐ.",
+      "meaning": {
+        "vi": "Xin hãy vứt giấy vào trong thùng rác.",
+        "en": "Please throw the paper into the trash can."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0734",
+    "hanzi": "通",
+    "pinyin": "tōng",
+    "meaning": {
+      "vi": "thông; qua; nối máy",
+      "en": "to go through; to connect; to be open"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他的电话一直打不通。",
+      "pinyin": "Tā de diànhuà yìzhí dǎ bù tōng.",
+      "meaning": {
+        "vi": "Điện thoại của anh ấy mãi không gọi được.",
+        "en": "His phone line just won't go through."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0735",
+    "hanzi": "通过",
+    "pinyin": "tōngguò",
+    "meaning": {
+      "vi": "thông qua; vượt qua; bằng cách",
+      "en": "to pass (a test); to pass through; by means of"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她顺利通过了这次考试。",
+      "pinyin": "Tā shùnlì tōngguò le zhè cì kǎoshì.",
+      "meaning": {
+        "vi": "Cô ấy đã thuận lợi vượt qua kỳ thi lần này.",
+        "en": "She passed this exam smoothly."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0736",
+    "hanzi": "童年",
+    "pinyin": "tóngnián",
+    "meaning": {
+      "vi": "tuổi thơ",
+      "en": "childhood"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我在这里度过了快乐的童年。",
+      "pinyin": "Wǒ zài zhèlǐ dùguò le kuàilè de tóngnián.",
+      "meaning": {
+        "vi": "Tôi đã trải qua tuổi thơ vui vẻ ở đây.",
+        "en": "I spent a happy childhood here."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0737",
+    "hanzi": "同时",
+    "pinyin": "tóngshí",
+    "meaning": {
+      "vi": "đồng thời; cùng lúc",
+      "en": "at the same time; simultaneously"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "两人几乎同时到了教室。",
+      "pinyin": "Liǎng rén jīhū tóngshí dào le jiàoshì.",
+      "meaning": {
+        "vi": "Hai người gần như đến lớp học cùng một lúc.",
+        "en": "The two of them arrived at the classroom almost at the same time."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0738",
+    "hanzi": "提到",
+    "pinyin": "tídào",
+    "meaning": {
+      "vi": "nhắc đến; đề cập",
+      "en": "to mention; to refer to"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "老师刚才提到了那本书。",
+      "pinyin": "Lǎoshī gāngcái tídào le nà běn shū.",
+      "meaning": {
+        "vi": "Thầy giáo vừa rồi có nhắc đến quyển sách đó.",
+        "en": "The teacher just mentioned that book."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0739",
+    "hanzi": "体检",
+    "pinyin": "tǐjiǎn",
+    "meaning": {
+      "vi": "khám sức khỏe",
+      "en": "medical checkup; physical examination"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我父母每年都会去体检。",
+      "pinyin": "Wǒ fùmǔ měinián dōu huì qù tǐjiǎn.",
+      "meaning": {
+        "vi": "Bố mẹ tôi hằng năm đều đi khám sức khỏe.",
+        "en": "My parents go for a medical checkup every year."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0740",
+    "hanzi": "听力",
+    "pinyin": "tīnglì",
+    "meaning": {
+      "vi": "kỹ năng nghe; thính lực",
+      "en": "listening comprehension; hearing"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我每天练习半小时听力。",
+      "pinyin": "Wǒ měitiān liànxí bàn xiǎoshí tīnglì.",
+      "meaning": {
+        "vi": "Mỗi ngày tôi luyện nghe nửa tiếng.",
+        "en": "I practice listening for half an hour every day."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0741",
+    "hanzi": "听众",
+    "pinyin": "tīngzhòng",
+    "meaning": {
+      "vi": "thính giả; người nghe",
+      "en": "listener; audience (of audio or radio)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个节目有很多年轻听众。",
+      "pinyin": "Zhège jiémù yǒu hěn duō niánqīng tīngzhòng.",
+      "meaning": {
+        "vi": "Chương trình này có rất nhiều thính giả trẻ tuổi.",
+        "en": "This program has many young listeners."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0742",
+    "hanzi": "停",
+    "pinyin": "tíng",
+    "meaning": {
+      "vi": "dừng; ngừng; đỗ (xe)",
+      "en": "to stop; to cease; to park (a vehicle)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "外面的雨终于停了。",
+      "pinyin": "Wàimiàn de yǔ zhōngyú tíng le.",
+      "meaning": {
+        "vi": "Trời mưa bên ngoài cuối cùng cũng tạnh rồi.",
+        "en": "The rain outside finally stopped."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0743",
+    "hanzi": "停车",
+    "pinyin": "tíngchē",
+    "meaning": {
+      "vi": "đỗ xe; dừng xe",
+      "en": "to park; to stop a vehicle"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这条路边不能停车。",
+      "pinyin": "Zhè tiáo lùbiān bù néng tíngchē.",
+      "meaning": {
+        "vi": "Bên đường này không được đỗ xe.",
+        "en": "You cannot park on the side of this road."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0744",
+    "hanzi": "停车场",
+    "pinyin": "tíngchēchǎng",
+    "meaning": {
+      "vi": "bãi đỗ xe",
+      "en": "parking lot"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "超市前面有一个停车场。",
+      "pinyin": "Chāoshì qiánmiàn yǒu yígè tíngchēchǎng.",
+      "meaning": {
+        "vi": "Phía trước siêu thị có một bãi đỗ xe.",
+        "en": "There is a parking lot in front of the supermarket."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0745",
+    "hanzi": "停止",
+    "pinyin": "tíngzhǐ",
+    "meaning": {
+      "vi": "ngừng; dừng lại",
+      "en": "to stop; to cease; to halt"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "比赛因为大雨停止了。",
+      "pinyin": "Bǐsài yīnwèi dàyǔ tíngzhǐ le.",
+      "meaning": {
+        "vi": "Trận đấu vì mưa lớn nên đã tạm dừng.",
+        "en": "The match stopped because of heavy rain."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0746",
+    "hanzi": "同样",
+    "pinyin": "tóngyàng",
+    "meaning": {
+      "vi": "giống nhau; tương tự",
+      "en": "the same; similar; similarly"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们不要犯同样的错误。",
+      "pinyin": "Wǒmen búyào fàn tóngyàng de cuòwù.",
+      "meaning": {
+        "vi": "Chúng ta đừng phạm phải lỗi lầm giống nhau.",
+        "en": "Let's not make the same mistake."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0747",
+    "hanzi": "通知",
+    "pinyin": "tōngzhī",
+    "meaning": {
+      "vi": "thông báo",
+      "en": "to notify; notice; notification"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "老师通知大家明天不考试。",
+      "pinyin": "Lǎoshī tōngzhī dàjiā míngtiān bù kǎoshì.",
+      "meaning": {
+        "vi": "Cô giáo thông báo cho mọi người ngày mai không kiểm tra.",
+        "en": "The teacher notified everyone that there is no exam tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0748",
+    "hanzi": "头痛",
+    "pinyin": "tóutòng",
+    "meaning": {
+      "vi": "đau đầu",
+      "en": "headache; to have a headache"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "昨晚没睡好，现在有点儿头痛。",
+      "pinyin": "Zuówǎn méi shuì hǎo, xiànzài yǒudiǎnr tóutòng.",
+      "meaning": {
+        "vi": "Tối qua ngủ không ngon, bây giờ hơi đau đầu.",
+        "en": "I didn't sleep well last night, so I have a bit of a headache now."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0749",
+    "hanzi": "图",
+    "pinyin": "tú",
+    "meaning": {
+      "vi": "hình; hình vẽ; sơ đồ; bản đồ",
+      "en": "picture; diagram; chart; map"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请看这张图再回答问题。",
+      "pinyin": "Qǐng kàn zhè zhāng tú zài huídá wèntí.",
+      "meaning": {
+        "vi": "Xin hãy xem bức hình này rồi trả lời câu hỏi.",
+        "en": "Please look at this picture before answering the question."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0750",
+    "hanzi": "土",
+    "pinyin": "tǔ",
+    "meaning": {
+      "vi": "đất; quê mùa; địa phương",
+      "en": "soil; earth; local; unsophisticated"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "花盆里的土太干了。",
+      "pinyin": "Huāpén lǐ de tǔ tài gān le.",
+      "meaning": {
+        "vi": "Đất trong chậu hoa khô quá rồi.",
+        "en": "The soil in the flowerpot is too dry."
+      }
+    }
+  }
+]

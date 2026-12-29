@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk1_0201",
+    "hanzi": "它",
+    "pinyin": "tā",
+    "meaning": {
+      "vi": "nó (đồ vật, con vật)",
+      "en": "it"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "那只猫很可爱，我很喜欢它。",
+      "pinyin": "Nà zhī māo hěn kě'ài, wǒ hěn xǐhuan tā.",
+      "meaning": {
+        "vi": "Con mèo kia rất đáng yêu, tôi rất thích nó.",
+        "en": "That cat is very cute, and I like it very much."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0202",
+    "hanzi": "她",
+    "pinyin": "tā",
+    "meaning": {
+      "vi": "cô ấy; bà ấy",
+      "en": "she; her"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "她是我的汉语老师。",
+      "pinyin": "Tā shì wǒ de Hànyǔ lǎoshī.",
+      "meaning": {
+        "vi": "Cô ấy là giáo viên tiếng Trung của tôi.",
+        "en": "She is my Chinese teacher."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0203",
+    "hanzi": "太",
+    "pinyin": "tài",
+    "meaning": {
+      "vi": "quá; lắm",
+      "en": "too; extremely"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这道菜太辣了。",
+      "pinyin": "Zhè dào cài tài là le.",
+      "meaning": {
+        "vi": "Món ăn này cay quá.",
+        "en": "This dish is too spicy."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0204",
+    "hanzi": "他们",
+    "pinyin": "tāmen",
+    "meaning": {
+      "vi": "họ (nam hoặc cả nam lẫn nữ)",
+      "en": "they; them"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "他们都是大学生。",
+      "pinyin": "Tāmen dōu shì dàxuéshēng.",
+      "meaning": {
+        "vi": "Họ đều là sinh viên đại học.",
+        "en": "They are all college students."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0205",
+    "hanzi": "它们",
+    "pinyin": "tāmen",
+    "meaning": {
+      "vi": "chúng (đồ vật, con vật)",
+      "en": "they; them (things, animals)"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这些书很新，我很喜欢它们。",
+      "pinyin": "Zhèxiē shū hěn xīn, wǒ hěn xǐhuan tāmen.",
+      "meaning": {
+        "vi": "Những quyển sách này rất mới, tôi rất thích chúng.",
+        "en": "These books are very new, and I like them very much."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0206",
+    "hanzi": "她们",
+    "pinyin": "tāmen",
+    "meaning": {
+      "vi": "họ (nữ)",
+      "en": "they; them (female)"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "她们是我的同学。",
+      "pinyin": "Tāmen shì wǒ de tóngxué.",
+      "meaning": {
+        "vi": "Họ là bạn học của tôi.",
+        "en": "They are my classmates."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0207",
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "meaning": {
+      "vi": "ngày; trời",
+      "en": "day; sky"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在北京住了三天。",
+      "pinyin": "Wǒ zài Běijīng zhù le sān tiān.",
+      "meaning": {
+        "vi": "Tôi ở Bắc Kinh ba ngày.",
+        "en": "I stayed in Beijing for three days."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0208",
+    "hanzi": "天气",
+    "pinyin": "tiānqì",
+    "meaning": {
+      "vi": "thời tiết",
+      "en": "weather"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "今天的天气很热。",
+      "pinyin": "Jīntiān de tiānqì hěn rè.",
+      "meaning": {
+        "vi": "Thời tiết hôm nay rất nóng.",
+        "en": "The weather today is very hot."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0209",
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "meaning": {
+      "vi": "nghe",
+      "en": "to listen; to hear"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我喜欢听中国音乐。",
+      "pinyin": "Wǒ xǐhuan tīng Zhōngguó yīnyuè.",
+      "meaning": {
+        "vi": "Tôi thích nghe nhạc Trung Quốc.",
+        "en": "I like listening to Chinese music."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0210",
+    "hanzi": "听见",
+    "pinyin": "tīngjiàn",
+    "meaning": {
+      "vi": "nghe thấy",
+      "en": "to hear"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在外面听见你的声音。",
+      "pinyin": "Wǒ zài wàimiàn tīngjiàn nǐ de shēngyīn.",
+      "meaning": {
+        "vi": "Tôi nghe thấy giọng bạn ở bên ngoài.",
+        "en": "I heard your voice outside."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0211",
+    "hanzi": "同学",
+    "pinyin": "tóngxué",
+    "meaning": {
+      "vi": "bạn học",
+      "en": "classmate"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我的同学来自很多国家。",
+      "pinyin": "Wǒ de tóngxué láizì hěn duō guójiā.",
+      "meaning": {
+        "vi": "Bạn học của tôi đến từ nhiều quốc gia.",
+        "en": "My classmates come from many countries."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0212",
+    "hanzi": "外",
+    "pinyin": "wài",
+    "meaning": {
+      "vi": "ngoài; bên ngoài",
+      "en": "outside; outer"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "门外有人。",
+      "pinyin": "Ménwài yǒu rén.",
+      "meaning": {
+        "vi": "Ngoài cửa có người.",
+        "en": "There is someone outside the door."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0213",
+    "hanzi": "外边",
+    "pinyin": "wàibian",
+    "meaning": {
+      "vi": "bên ngoài",
+      "en": "outside"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "他在外边等你。",
+      "pinyin": "Tā zài wàibian děng nǐ.",
+      "meaning": {
+        "vi": "Anh ấy đang đợi bạn ở bên ngoài.",
+        "en": "He is waiting for you outside."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0214",
+    "hanzi": "玩",
+    "pinyin": "wán",
+    "meaning": {
+      "vi": "chơi; đi chơi",
+      "en": "to play; to have fun"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "周末我和朋友一起玩。",
+      "pinyin": "Zhōumò wǒ hé péngyou yìqǐ wán.",
+      "meaning": {
+        "vi": "Cuối tuần tôi đi chơi cùng bạn bè.",
+        "en": "On the weekend I hang out with friends."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0215",
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "meaning": {
+      "vi": "muộn; tối",
+      "en": "late; evening"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "现在不早也不晚。",
+      "pinyin": "Xiànzài bù zǎo yě bù wǎn.",
+      "meaning": {
+        "vi": "Bây giờ không sớm cũng không muộn.",
+        "en": "It is neither early nor late now."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0216",
+    "hanzi": "晚饭",
+    "pinyin": "wǎnfàn",
+    "meaning": {
+      "vi": "bữa tối; cơm tối",
+      "en": "dinner; supper"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我们六点吃晚饭。",
+      "pinyin": "Wǒmen liù diǎn chī wǎnfàn.",
+      "meaning": {
+        "vi": "Chúng tôi ăn tối lúc sáu giờ.",
+        "en": "We eat dinner at six o'clock."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0217",
+    "hanzi": "晚上",
+    "pinyin": "wǎnshang",
+    "meaning": {
+      "vi": "buổi tối",
+      "en": "evening; night"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "晚上我在家学习。",
+      "pinyin": "Wǎnshang wǒ zài jiā xuéxí.",
+      "meaning": {
+        "vi": "Buổi tối tôi học ở nhà.",
+        "en": "I study at home in the evening."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0218",
+    "hanzi": "喂",
+    "pinyin": "wèi",
+    "meaning": {
+      "vi": "a lô; này; cho ăn",
+      "en": "hello (on phone); hey; to feed"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "喂，请问是王老师吗？",
+      "pinyin": "Wèi, qǐngwèn shì Wáng lǎoshī ma?",
+      "meaning": {
+        "vi": "A lô, xin hỏi có phải thầy Vương không ạ?",
+        "en": "Hello, may I ask if this is Teacher Wang?"
+      }
+    }
+  },
+  {
+    "id": "hsk1_0219",
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "meaning": {
+      "vi": "hỏi",
+      "en": "to ask"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "有问题可以问老师。",
+      "pinyin": "Yǒu wèntí kěyǐ wèn lǎoshī.",
+      "meaning": {
+        "vi": "Có câu hỏi thì có thể hỏi giáo viên.",
+        "en": "If you have questions, you can ask the teacher."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0220",
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "meaning": {
+      "vi": "câu hỏi; vấn đề",
+      "en": "question; problem"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这个问题不难。",
+      "pinyin": "Zhège wèntí bù nán.",
+      "meaning": {
+        "vi": "Câu hỏi này không khó.",
+        "en": "This question is not difficult."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0221",
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "meaning": {
+      "vi": "tôi; mình",
+      "en": "I; me"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我很喜欢学习汉语。",
+      "pinyin": "Wǒ hěn xǐhuan xuéxí Hànyǔ.",
+      "meaning": {
+        "vi": "Tôi rất thích học tiếng Trung.",
+        "en": "I like studying Chinese very much."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0222",
+    "hanzi": "我们",
+    "pinyin": "wǒmen",
+    "meaning": {
+      "vi": "chúng tôi; chúng ta",
+      "en": "we; us"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我们明天一起去学校。",
+      "pinyin": "Wǒmen míngtiān yìqǐ qù xuéxiào.",
+      "meaning": {
+        "vi": "Ngày mai chúng ta cùng đi học.",
+        "en": "We will go to school together tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0223",
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "meaning": {
+      "vi": "năm (số 5)",
+      "en": "five"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我五点下班。",
+      "pinyin": "Wǒ wǔ diǎn xiàbān.",
+      "meaning": {
+        "vi": "Tôi tan làm lúc năm giờ.",
+        "en": "I finish work at five o'clock."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0224",
+    "hanzi": "午饭",
+    "pinyin": "wǔfàn",
+    "meaning": {
+      "vi": "bữa trưa; cơm trưa",
+      "en": "lunch"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "中午我们一起吃午饭。",
+      "pinyin": "Zhōngwǔ wǒmen yìqǐ chī wǔfàn.",
+      "meaning": {
+        "vi": "Buổi trưa chúng ta cùng ăn trưa.",
+        "en": "We eat lunch together at noon."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0225",
+    "hanzi": "下",
+    "pinyin": "xià",
+    "meaning": {
+      "vi": "dưới; xuống; sau",
+      "en": "under; down; next"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "书在桌子下。",
+      "pinyin": "Shū zài zhuōzi xià.",
+      "meaning": {
+        "vi": "Sách ở dưới bàn.",
+        "en": "The book is under the table."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0226",
+    "hanzi": "下雨",
+    "pinyin": "xiàyǔ",
+    "meaning": {
+      "vi": "trời mưa; đổ mưa",
+      "en": "to rain"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "今天下午下雨了。",
+      "pinyin": "Jīntiān xiàwǔ xiàyǔ le.",
+      "meaning": {
+        "vi": "Chiều nay trời mưa rồi.",
+        "en": "It rained this afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0227",
+    "hanzi": "下班",
+    "pinyin": "xiàbān",
+    "meaning": {
+      "vi": "tan làm; hết giờ làm",
+      "en": "to get off work"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我六点下班回家。",
+      "pinyin": "Wǒ liù diǎn xiàbān huí jiā.",
+      "meaning": {
+        "vi": "Tôi tan làm lúc sáu giờ rồi về nhà.",
+        "en": "I get off work at six and go home."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0228",
+    "hanzi": "下课",
+    "pinyin": "xiàkè",
+    "meaning": {
+      "vi": "tan học; hết tiết",
+      "en": "to finish class"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "下课以后我们去吃饭。",
+      "pinyin": "Xiàkè yǐhòu wǒmen qù chīfàn.",
+      "meaning": {
+        "vi": "Sau khi tan học chúng tôi đi ăn cơm.",
+        "en": "After class we go eat."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0229",
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "meaning": {
+      "vi": "nghĩ; nhớ; muốn",
+      "en": "to think; to miss; to want to"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我想学习汉语。",
+      "pinyin": "Wǒ xiǎng xuéxí Hànyǔ.",
+      "meaning": {
+        "vi": "Tôi muốn học tiếng Trung.",
+        "en": "I want to study Chinese."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0230",
+    "hanzi": "先生",
+    "pinyin": "xiānsheng",
+    "meaning": {
+      "vi": "ông; ngài; chồng",
+      "en": "Mr.; sir; husband"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "王先生是我的朋友。",
+      "pinyin": "Wáng xiānsheng shì wǒ de péngyou.",
+      "meaning": {
+        "vi": "Ông Vương là bạn của tôi.",
+        "en": "Mr. Wang is my friend."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0231",
+    "hanzi": "现在",
+    "pinyin": "xiànzài",
+    "meaning": {
+      "vi": "bây giờ; hiện tại",
+      "en": "now"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "现在我很忙。",
+      "pinyin": "Xiànzài wǒ hěn máng.",
+      "meaning": {
+        "vi": "Bây giờ tôi rất bận.",
+        "en": "I am very busy now."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0232",
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "meaning": {
+      "vi": "nhỏ; bé",
+      "en": "small; little"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这只猫很小。",
+      "pinyin": "Zhè zhī māo hěn xiǎo.",
+      "meaning": {
+        "vi": "Con mèo này rất nhỏ.",
+        "en": "This cat is very small."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0233",
+    "hanzi": "小朋友",
+    "pinyin": "xiǎopéngyou",
+    "meaning": {
+      "vi": "trẻ em; các bé",
+      "en": "child; kid"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "小朋友都很喜欢这个游戏。",
+      "pinyin": "Xiǎopéngyou dōu hěn xǐhuan zhège yóuxì.",
+      "meaning": {
+        "vi": "Các bé đều rất thích trò chơi này.",
+        "en": "The children all really like this game."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0234",
+    "hanzi": "小时",
+    "pinyin": "xiǎoshí",
+    "meaning": {
+      "vi": "giờ; tiếng (đồng hồ)",
+      "en": "hour"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我每天学习两个小时。",
+      "pinyin": "Wǒ měitiān xuéxí liǎng gè xiǎoshí.",
+      "meaning": {
+        "vi": "Mỗi ngày tôi học hai tiếng.",
+        "en": "I study for two hours every day."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0235",
+    "hanzi": "小学",
+    "pinyin": "xiǎoxué",
+    "meaning": {
+      "vi": "trường tiểu học",
+      "en": "primary school; elementary school"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "她在这所小学上学。",
+      "pinyin": "Tā zài zhè suǒ xiǎoxué shàngxué.",
+      "meaning": {
+        "vi": "Cô bé học ở trường tiểu học này.",
+        "en": "She goes to this primary school."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0236",
+    "hanzi": "小学生",
+    "pinyin": "xiǎoxuéshēng",
+    "meaning": {
+      "vi": "học sinh tiểu học",
+      "en": "primary school student"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这个小学生很聪明。",
+      "pinyin": "Zhège xiǎoxuéshēng hěn cōngming.",
+      "meaning": {
+        "vi": "Học sinh tiểu học này rất thông minh.",
+        "en": "This primary school student is very smart."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0237",
+    "hanzi": "下午",
+    "pinyin": "xiàwǔ",
+    "meaning": {
+      "vi": "buổi chiều",
+      "en": "afternoon"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "下午我去超市买东西。",
+      "pinyin": "Xiàwǔ wǒ qù chāoshì mǎi dōngxi.",
+      "meaning": {
+        "vi": "Buổi chiều tôi đi siêu thị mua đồ.",
+        "en": "In the afternoon I go to the supermarket to shop."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0238",
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "meaning": {
+      "vi": "viết",
+      "en": "to write"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我每天写汉字。",
+      "pinyin": "Wǒ měitiān xiě Hànzì.",
+      "meaning": {
+        "vi": "Mỗi ngày tôi viết chữ Hán.",
+        "en": "I write Chinese characters every day."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0239",
+    "hanzi": "些",
+    "pinyin": "xiē",
+    "meaning": {
+      "vi": "một ít; vài",
+      "en": "some; a few"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我想买些水果。",
+      "pinyin": "Wǒ xiǎng mǎi xiē shuǐguǒ.",
+      "meaning": {
+        "vi": "Tôi muốn mua một ít trái cây.",
+        "en": "I want to buy some fruit."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0240",
+    "hanzi": "谢谢",
+    "pinyin": "xièxie",
+    "meaning": {
+      "vi": "cảm ơn",
+      "en": "thank you; to thank"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "谢谢你帮我。",
+      "pinyin": "Xièxie nǐ bāng wǒ.",
+      "meaning": {
+        "vi": "Cảm ơn bạn đã giúp tôi.",
+        "en": "Thank you for helping me."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0241",
+    "hanzi": "喜欢",
+    "pinyin": "xǐhuan",
+    "meaning": {
+      "vi": "thích",
+      "en": "to like"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我很喜欢中国文化。",
+      "pinyin": "Wǒ hěn xǐhuan Zhōngguó wénhuà.",
+      "meaning": {
+        "vi": "Tôi rất thích văn hóa Trung Quốc.",
+        "en": "I really like Chinese culture."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0242",
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "meaning": {
+      "vi": "mới",
+      "en": "new"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我买了一部新手机。",
+      "pinyin": "Wǒ mǎi le yí bù xīn shǒujī.",
+      "meaning": {
+        "vi": "Tôi đã mua một chiếc điện thoại mới.",
+        "en": "I bought a new mobile phone."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0243",
+    "hanzi": "星期",
+    "pinyin": "xīngqī",
+    "meaning": {
+      "vi": "tuần; thứ",
+      "en": "week"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "一个星期有七天。",
+      "pinyin": "Yí gè xīngqī yǒu qī tiān.",
+      "meaning": {
+        "vi": "Một tuần có bảy ngày.",
+        "en": "There are seven days in a week."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0244",
+    "hanzi": "星期日",
+    "pinyin": "xīngqīrì",
+    "meaning": {
+      "vi": "Chủ nhật",
+      "en": "Sunday"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "星期日我在家休息。",
+      "pinyin": "Xīngqīrì wǒ zài jiā xiūxi.",
+      "meaning": {
+        "vi": "Chủ nhật tôi nghỉ ngơi ở nhà.",
+        "en": "I rest at home on Sunday."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0245",
+    "hanzi": "星期天",
+    "pinyin": "xīngqītiān",
+    "meaning": {
+      "vi": "Chủ nhật",
+      "en": "Sunday"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "星期天我们一起去玩。",
+      "pinyin": "Xīngqītiān wǒmen yìqǐ qù wán.",
+      "meaning": {
+        "vi": "Chủ nhật chúng ta cùng đi chơi.",
+        "en": "We go out to have fun together on Sunday."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0246",
+    "hanzi": "休息",
+    "pinyin": "xiūxi",
+    "meaning": {
+      "vi": "nghỉ ngơi",
+      "en": "to rest; to take a break"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "周末我在家休息。",
+      "pinyin": "Zhōumò wǒ zài jiā xiūxi.",
+      "meaning": {
+        "vi": "Cuối tuần tôi nghỉ ngơi ở nhà.",
+        "en": "I rest at home on the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0247",
+    "hanzi": "学",
+    "pinyin": "xué",
+    "meaning": {
+      "vi": "học",
+      "en": "to learn; to study"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我学汉语一年了。",
+      "pinyin": "Wǒ xué Hànyǔ yì nián le.",
+      "meaning": {
+        "vi": "Tôi học tiếng Trung được một năm rồi.",
+        "en": "I have studied Chinese for one year."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0248",
+    "hanzi": "雪",
+    "pinyin": "xuě",
+    "meaning": {
+      "vi": "tuyết",
+      "en": "snow"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "冬天这里常常下雪。",
+      "pinyin": "Dōngtiān zhèlǐ chángcháng xiàxuě.",
+      "meaning": {
+        "vi": "Mùa đông ở đây thường có tuyết rơi.",
+        "en": "It often snows here in winter."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0249",
+    "hanzi": "学生",
+    "pinyin": "xuésheng",
+    "meaning": {
+      "vi": "học sinh; sinh viên",
+      "en": "student"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "他是我的学生。",
+      "pinyin": "Tā shì wǒ de xuésheng.",
+      "meaning": {
+        "vi": "Cậu ấy là học sinh của tôi.",
+        "en": "He is my student."
+      }
+    }
+  },
+  {
+    "id": "hsk1_0250",
+    "hanzi": "学习",
+    "pinyin": "xuéxí",
+    "meaning": {
+      "vi": "học tập; học",
+      "en": "to study; to learn"
+    },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我每天认真学习汉语。",
+      "pinyin": "Wǒ měitiān rènzhēn xuéxí Hànyǔ.",
+      "meaning": {
+        "vi": "Mỗi ngày tôi chăm chỉ học tiếng Trung.",
+        "en": "I study Chinese diligently every day."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1351",
+    "hanzi": "各抒己见",
+    "pinyin": "gèshū-jǐjiàn",
+    "meaning": {
+      "vi": "mỗi người nêu ý kiến riêng; tự do phát biểu quan điểm",
+      "en": "each expresses their own view; speak one's mind freely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开会时，大家各抒己见，讨论得很热烈。",
+      "pinyin": "Kāihuì shí, dàjiā gèshū-jǐjiàn, tǎolùn de hěn rèliè.",
+      "meaning": {
+        "vi": "Trong cuộc họp, mọi người đều nêu ý kiến riêng, thảo luận rất sôi nổi.",
+        "en": "During the meeting, everyone shared their own views and the discussion was lively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1352",
+    "hanzi": "歌颂",
+    "pinyin": "gēsòng",
+    "meaning": {
+      "vi": "ca ngợi; ca tụng; ngợi ca",
+      "en": "extol; praise; sing the praises of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首歌歌颂了普通人的善良与勇敢。",
+      "pinyin": "Zhè shǒu gē gēsòng le pǔtōngrén de shànliáng yǔ yǒnggǎn.",
+      "meaning": {
+        "vi": "Bài hát này ca ngợi lòng tốt và sự dũng cảm của những người bình thường.",
+        "en": "This song praises the kindness and courage of ordinary people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1353",
+    "hanzi": "个头儿",
+    "pinyin": "gètóur",
+    "meaning": {
+      "vi": "vóc dáng; chiều cao; tầm vóc",
+      "en": "height; build; size"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟才十二岁，个头儿已经比我高了。",
+      "pinyin": "Dìdi cái shí'èr suì, gètóur yǐjīng bǐ wǒ gāo le.",
+      "meaning": {
+        "vi": "Em trai mới mười hai tuổi mà chiều cao đã vượt tôi rồi.",
+        "en": "My younger brother is only twelve, yet he is already taller than me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1354",
+    "hanzi": "歌舞",
+    "pinyin": "gēwǔ",
+    "meaning": {
+      "vi": "ca múa; ca nhạc và vũ đạo",
+      "en": "song and dance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨晚的歌舞晚会吸引了许多市民观看。",
+      "pinyin": "Zuówǎn de gēwǔ wǎnhuì xīyǐn le xǔduō shìmín guānkàn.",
+      "meaning": {
+        "vi": "Đêm gala ca múa tối qua đã thu hút rất nhiều người dân đến xem.",
+        "en": "Last night's song and dance gala attracted many local residents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1355",
+    "hanzi": "革新",
+    "pinyin": "géxīn",
+    "meaning": {
+      "vi": "cải cách; đổi mới; cách tân",
+      "en": "innovate; reform; bring about innovation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "企业不断推动技术革新，提高了生产效率。",
+      "pinyin": "Qǐyè búduàn tuīdòng jìshù géxīn, tígāo le shēngchǎn xiàolǜ.",
+      "meaning": {
+        "vi": "Doanh nghiệp không ngừng thúc đẩy đổi mới công nghệ, nâng cao hiệu suất sản xuất.",
+        "en": "The company keeps driving technological innovation and has raised production efficiency."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1356",
+    "hanzi": "歌谣",
+    "pinyin": "gēyáo",
+    "meaning": {
+      "vi": "dân ca; ca dao; bài hát dân gian",
+      "en": "ballad; folk song; nursery rhyme"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶常给孙子唱小时候学过的民间歌谣。",
+      "pinyin": "Nǎinai cháng gěi sūnzi chàng xiǎoshíhou xuéguo de mínjiān gēyáo.",
+      "meaning": {
+        "vi": "Bà nội thường hát cho cháu nghe những bài dân ca học từ thời thơ ấu.",
+        "en": "Grandma often sings folk ballads she learned as a child to her grandson."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1357",
+    "hanzi": "搁置",
+    "pinyin": "gēzhì",
+    "meaning": {
+      "vi": "gác lại; để đó; tạm hoãn",
+      "en": "shelve; put aside; set aside"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "由于资金不足，这项计划只好暂时搁置。",
+      "pinyin": "Yóuyú zījīn bùzú, zhè xiàng jìhuà zhǐhǎo zànshí gēzhì.",
+      "meaning": {
+        "vi": "Vì thiếu vốn nên kế hoạch này đành phải tạm gác lại.",
+        "en": "Due to insufficient funding, this plan had to be temporarily shelved."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1358",
+    "hanzi": "格子",
+    "pinyin": "gézi",
+    "meaning": {
+      "vi": "ô vuông; kẻ ô; ngăn chia",
+      "en": "grid; square; check pattern; cubicle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥今天穿了一件蓝白相间的格子衬衫。",
+      "pinyin": "Gēge jīntiān chuān le yíjiàn lán bái xiāngjiàn de gézi chènshān.",
+      "meaning": {
+        "vi": "Anh trai hôm nay mặc một chiếc áo sơ mi kẻ ô xanh trắng.",
+        "en": "My older brother wore a blue-and-white plaid shirt today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1359",
+    "hanzi": "鸽子",
+    "pinyin": "gēzi",
+    "meaning": {
+      "vi": "chim bồ câu",
+      "en": "pigeon; dove"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "广场上有许多鸽子，孩子正开心地喂食。",
+      "pinyin": "Guǎngchǎng shang yǒu xǔduō gēzi, háizi zhèng kāixīn de wèishí.",
+      "meaning": {
+        "vi": "Trên quảng trường có rất nhiều bồ câu, bọn trẻ đang vui vẻ cho chim ăn.",
+        "en": "There are many pigeons in the square, and the children are happily feeding them."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1360",
+    "hanzi": "拱",
+    "pinyin": "gǒng",
+    "meaning": {
+      "vi": "chắp tay; uốn hình vòm; đội đất lên",
+      "en": "cup one's hands; arch; push upward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他笑着向大家拱手道谢，然后转身离开。",
+      "pinyin": "Tā xiào zhe xiàng dàjiā gǒngshǒu dàoxiè, ránhòu zhuǎnshēn líkāi.",
+      "meaning": {
+        "vi": "Anh ấy mỉm cười chắp tay cảm ơn mọi người, rồi quay lưng rời đi.",
+        "en": "He smiled, cupped his hands in thanks to everyone, and turned to leave."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1361",
+    "hanzi": "弓",
+    "pinyin": "gōng",
+    "meaning": {
+      "vi": "cây cung; uốn cong",
+      "en": "bow; arch; bend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他用力拉开了那张弓，瞄准远处的靶心。",
+      "pinyin": "Tā yònglì lākāi le nà zhāng gōng, miáozhǔn yuǎnchù de bǎxīn.",
+      "meaning": {
+        "vi": "Anh ấy dùng sức kéo căng cây cung đó, nhắm vào hồng tâm ở đằng xa.",
+        "en": "He drew the bow with force and aimed at the bull's-eye in the distance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1362",
+    "hanzi": "功",
+    "pinyin": "gōng",
+    "meaning": {
+      "vi": "công lao; công năng; thành tựu",
+      "en": "merit; achievement; function; skill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家称赞他这次为团队立了大功。",
+      "pinyin": "Dàjiā chēngzàn tā zhè cì wèi tuánduì lì le dà gōng.",
+      "meaning": {
+        "vi": "Mọi người khen ngợi lần này anh ấy đã lập công lớn cho đội.",
+        "en": "Everyone praised him for making a great contribution to the team this time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1363",
+    "hanzi": "攻",
+    "pinyin": "gōng",
+    "meaning": {
+      "vi": "tấn công; công phá; chuyên học",
+      "en": "attack; assault; specialize in studying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过艰苦战斗，战士们终于攻下了高地。",
+      "pinyin": "Jīngguò jiānkǔ zhàndòu, zhànshìmen zhōngyú gōngxià le gāodì.",
+      "meaning": {
+        "vi": "Sau trận chiến gian khổ, các chiến sĩ cuối cùng đã chiếm được cao điểm.",
+        "en": "After fierce fighting, the soldiers finally captured the high ground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1364",
+    "hanzi": "供",
+    "pinyin": "gōng",
+    "meaning": {
+      "vi": "cung cấp; phục vụ cho (khác gòng: cung khai, cúng)",
+      "en": "supply; provide; be for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校图书馆免费供学生查阅各种资料。",
+      "pinyin": "Xuéxiào túshūguǎn miǎnfèi gōng xuésheng cháyuè gèzhǒng zīliào.",
+      "meaning": {
+        "vi": "Thư viện trường cung cấp miễn phí cho học sinh tra cứu đủ loại tài liệu.",
+        "en": "The school library freely provides students with access to various materials."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1365",
+    "hanzi": "公办",
+    "pinyin": "gōngbàn",
+    "meaning": {
+      "vi": "công lập; do nhà nước quản lý",
+      "en": "public; state-run"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我家附近新开了一所现代化的公办学校。",
+      "pinyin": "Wǒ jiā fùjìn xīnkāi le yìsuǒ xiàndàihuà de gōngbàn xuéxiào.",
+      "meaning": {
+        "vi": "Gần nhà tôi mới mở một ngôi trường công lập hiện đại.",
+        "en": "A modern public school recently opened near my home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1366",
+    "hanzi": "供不应求",
+    "pinyin": "gōngbúyìngqiú",
+    "meaning": {
+      "vi": "cung không đủ cầu",
+      "en": "supply falls short of demand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款新手机上市后一直供不应求。",
+      "pinyin": "Zhè kuǎn xīn shǒujī shàngshì hòu yìzhí gōngbúyìngqiú.",
+      "meaning": {
+        "vi": "Mẫu điện thoại mới này từ khi ra mắt luôn trong tình trạng cung không đủ cầu.",
+        "en": "This new smartphone has been in short supply since its launch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1367",
+    "hanzi": "功臣",
+    "pinyin": "gōngchén",
+    "meaning": {
+      "vi": "công thần; người có công lớn",
+      "en": "meritorious contributor; hero of a success"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是球队夺冠的最大功臣，大家都佩服他。",
+      "pinyin": "Tā shì qiúduì duóguàn de zuìdà gōngchén, dàjiā dōu pèifu tā.",
+      "meaning": {
+        "vi": "Anh ấy là công thần lớn nhất giúp đội bóng vô địch, ai cũng khâm phục anh.",
+        "en": "He was the biggest contributor to the team's championship, and everyone admires him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1368",
+    "hanzi": "公道",
+    "pinyin": "gōngdao",
+    "meaning": {
+      "vi": "công bằng; chính đáng; giá cả hợp lý",
+      "en": "fair; just; reasonable (in price)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家小店的水果新鲜，价格也很公道。",
+      "pinyin": "Zhè jiā xiǎodiàn de shuǐguǒ xīnxiān, jiàgé yě hěn gōngdao.",
+      "meaning": {
+        "vi": "Trái cây ở cửa hàng nhỏ này rất tươi, giá cả lại rất phải chăng.",
+        "en": "The fruit at this small shop is fresh and the prices are very fair."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1369",
+    "hanzi": "功底",
+    "pinyin": "gōngdǐ",
+    "meaning": {
+      "vi": "nền tảng chuyên môn; căn bản vững chắc",
+      "en": "solid foundation; grounding; basic skills"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这篇评论逻辑清晰，可见作者的文字功底。",
+      "pinyin": "Zhè piān pínglùn luóji qīngxī, kějiàn zuòzhě de wénzì gōngdǐ.",
+      "meaning": {
+        "vi": "Bài bình luận này lập luận rõ ràng, có thể thấy nền tảng viết lách của tác giả.",
+        "en": "This commentary is logically clear, showing the author's solid writing foundation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1370",
+    "hanzi": "宫殿",
+    "pinyin": "gōngdiàn",
+    "meaning": {
+      "vi": "cung điện",
+      "en": "palace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "游客们排着长队参观这座古老的宫殿。",
+      "pinyin": "Yóukèmen pái zhe chángduì cānguān zhè zuò gǔlǎo de gōngdiàn.",
+      "meaning": {
+        "vi": "Du khách xếp hàng dài để tham quan tòa cung điện cổ kính này.",
+        "en": "Tourists lined up in a long queue to visit this ancient palace."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1371",
+    "hanzi": "攻读",
+    "pinyin": "gōngdú",
+    "meaning": {
+      "vi": "theo học chuyên sâu; học lấy bằng",
+      "en": "study diligently; pursue (a degree)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "姐姐打算明年出国攻读计算机硕士学位。",
+      "pinyin": "Jiějie dǎsuàn míngnián chūguó gōngdú jìsuànjī shuòshì xuéwèi.",
+      "meaning": {
+        "vi": "Chị gái dự định năm sau ra nước ngoài học thạc sĩ ngành khoa học máy tính.",
+        "en": "My older sister plans to go abroad next year to pursue a master's degree in computer science."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1372",
+    "hanzi": "公费",
+    "pinyin": "gōngfèi",
+    "meaning": {
+      "vi": "công phí; do nhà nước hoặc cơ quan chi trả",
+      "en": "at public expense; state-funded"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他凭借优异成绩获得了公费留学的机会。",
+      "pinyin": "Tā píngjiè yōuyì chéngjì huòdé le gōngfèi liúxué de jīhuì.",
+      "meaning": {
+        "vi": "Nhờ thành tích xuất sắc, anh ấy đã giành được suất du học bằng kinh phí nhà nước.",
+        "en": "With his outstanding grades, he won a chance to study abroad on a government scholarship."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1373",
+    "hanzi": "供奉",
+    "pinyin": "gòngfèng",
+    "meaning": {
+      "vi": "thờ phụng; dâng cúng; lễ vật thờ",
+      "en": "enshrine and worship; make offerings to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每逢春节，村里人都会在祠堂供奉祖先。",
+      "pinyin": "Měiféng Chūnjié, cūnlǐ rén dōu huì zài cítáng gòngfèng zǔxiān.",
+      "meaning": {
+        "vi": "Mỗi dịp Tết Nguyên đán, người trong làng đều thờ cúng tổ tiên ở từ đường.",
+        "en": "Every Spring Festival, villagers pay homage to their ancestors in the ancestral hall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1374",
+    "hanzi": "公关",
+    "pinyin": "gōngguān",
+    "meaning": {
+      "vi": "quan hệ công chúng (PR)",
+      "en": "public relations (PR)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她毕业后在一家公司负责品牌公关工作。",
+      "pinyin": "Tā bìyè hòu zài yìjiā gōngsī fùzé pǐnpái gōngguān gōngzuò.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp, cô ấy phụ trách công tác PR thương hiệu tại một công ty.",
+        "en": "After graduating, she took charge of brand public relations at a company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1375",
+    "hanzi": "攻关",
+    "pinyin": "gōngguān",
+    "meaning": {
+      "vi": "tập trung giải quyết vấn đề then chốt",
+      "en": "tackle a key problem; make a breakthrough"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科研人员正日夜加班，进行核心技术攻关。",
+      "pinyin": "Kēyán rényuán zhèng rìyè jiābān, jìnxíng héxīn jìshù gōngguān.",
+      "meaning": {
+        "vi": "Các nhà nghiên cứu đang tăng ca ngày đêm để tháo gỡ nút thắt công nghệ lõi.",
+        "en": "Researchers are working around the clock to tackle core technical bottlenecks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1376",
+    "hanzi": "共和国",
+    "pinyin": "gònghéguó",
+    "meaning": {
+      "vi": "nước cộng hòa",
+      "en": "republic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个年轻的共和国正在努力发展经济。",
+      "pinyin": "Zhège niánqīng de gònghéguó zhèngzài nǔlì fāzhǎn jīngjì.",
+      "meaning": {
+        "vi": "Nước cộng hòa trẻ tuổi này đang nỗ lực phát triển kinh tế.",
+        "en": "This young republic is working hard to develop its economy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1377",
+    "hanzi": "工会",
+    "pinyin": "gōnghuì",
+    "meaning": {
+      "vi": "công đoàn",
+      "en": "trade union; labor union"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工会每年都会组织员工去郊外旅游。",
+      "pinyin": "Gōnghuì měinián dōu huì zǔzhī yuángōng qù jiāowài lǚyóu.",
+      "meaning": {
+        "vi": "Hằng năm công đoàn đều tổ chức cho nhân viên đi du lịch ngoại ô.",
+        "en": "The labor union organizes a trip to the suburbs for employees every year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1378",
+    "hanzi": "工匠",
+    "pinyin": "gōngjiàng",
+    "meaning": {
+      "vi": "thợ thủ công; nghệ nhân",
+      "en": "craftsman; artisan"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老工匠做了一辈子精致的木雕。",
+      "pinyin": "Zhè wèi lǎo gōngjiàng zuò le yíbèizi jīngzhì de mùdiāo.",
+      "meaning": {
+        "vi": "Người nghệ nhân lớn tuổi này cả đời làm đồ điêu khắc gỗ tinh xảo.",
+        "en": "This veteran craftsman has spent his whole life making exquisite wood carvings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1379",
+    "hanzi": "恭敬",
+    "pinyin": "gōngjìng",
+    "meaning": {
+      "vi": "cung kính; kính cẩn; lễ phép",
+      "en": "respectful; deferential"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学生双手把作业递给老师，态度十分恭敬。",
+      "pinyin": "Xuésheng shuāngshǒu bǎ zuòyè dì gěi lǎoshī, tàidù shífēn gōngjìng.",
+      "meaning": {
+        "vi": "Học sinh dùng hai tay đưa bài tập cho giáo viên với thái độ rất cung kính.",
+        "en": "The student handed the homework to the teacher with both hands, showing great respect."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1380",
+    "hanzi": "攻克",
+    "pinyin": "gōngkè",
+    "meaning": {
+      "vi": "chinh phục; đánh chiếm; vượt qua (khó khăn)",
+      "en": "capture; conquer; overcome (a difficult problem)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "专家们齐心协力，终于攻克了这个医学难题。",
+      "pinyin": "Zhuānjiāmen qíxīn-xiélì, zhōngyú gōngkè le zhège yīxué nántí.",
+      "meaning": {
+        "vi": "Các chuyên gia đồng tâm hiệp lực, cuối cùng đã giải quyết được bài toán y học khó này.",
+        "en": "Working together, the experts finally overcame this difficult medical problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1381",
+    "hanzi": "工科",
+    "pinyin": "gōngkē",
+    "meaning": {
+      "vi": "khối kỹ thuật; ngành kỹ thuật",
+      "en": "engineering (as an academic discipline)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他大学读的是工科，毕业后当了工程师。",
+      "pinyin": "Tā dàxué dú de shì gōngkē, bìyè hòu dāng le gōngchéngshī.",
+      "meaning": {
+        "vi": "Thời đại học anh ấy theo khối kỹ thuật, tốt nghiệp xong trở thành kỹ sư.",
+        "en": "He majored in engineering at university and became an engineer after graduating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1382",
+    "hanzi": "公款",
+    "pinyin": "gōngkuǎn",
+    "meaning": {
+      "vi": "công quỹ; tiền công",
+      "en": "public funds"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律严禁任何人随意挪用单位的公款。",
+      "pinyin": "Fǎlǜ yánjìn rènhé rén suíyì nuóyòng dānwèi de gōngkuǎn.",
+      "meaning": {
+        "vi": "Pháp luật nghiêm cấm bất kỳ ai tùy tiện biển thủ công quỹ của đơn vị.",
+        "en": "The law strictly forbids anyone from misappropriating public funds."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1383",
+    "hanzi": "功劳",
+    "pinyin": "gōngláo",
+    "meaning": {
+      "vi": "công lao; đóng góp",
+      "en": "credit; contribution; meritorious service"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "项目顺利完成，这都是大家共同的功劳。",
+      "pinyin": "Xiàngmù shùnlì wánchéng, zhè dōu shì dàjiā gòngtóng de gōngláo.",
+      "meaning": {
+        "vi": "Dự án hoàn thành thuận lợi, đó đều là công lao chung của tất cả mọi người.",
+        "en": "The smooth completion of the project is to everyone's shared credit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1384",
+    "hanzi": "公立",
+    "pinyin": "gōnglì",
+    "meaning": {
+      "vi": "công lập",
+      "en": "public; government-run"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人看病一般习惯去市中心的公立医院。",
+      "pinyin": "Lǎorén kànbìng yìbān xíguàn qù shìzhōngxīn de gōnglì yīyuàn.",
+      "meaning": {
+        "vi": "Người lớn tuổi khi đi khám bệnh thường quen đến bệnh viện công ở trung tâm thành phố.",
+        "en": "Elderly people are usually used to going to the public hospital downtown for treatment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1385",
+    "hanzi": "功力",
+    "pinyin": "gōnglì",
+    "meaning": {
+      "vi": "trình độ; thực lực; công lực",
+      "en": "skill; mastery; depth of ability"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅山水画笔法老练，足见画家的功力。",
+      "pinyin": "Zhè fú shānshuǐhuà bǐfǎ lǎoliàn, zújiàn huàjiā de gōnglì.",
+      "meaning": {
+        "vi": "Bức tranh sơn thủy này nét bút điêu luyện, đủ thấy trình độ của họa sĩ.",
+        "en": "The brushwork in this landscape painting is seasoned, fully showing the artist's mastery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1386",
+    "hanzi": "功利",
+    "pinyin": "gōnglì",
+    "meaning": {
+      "vi": "tính vụ lợi; thực dụng; công lợi",
+      "en": "utilitarian; mercenary; seeking immediate gain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "读书是为了开阔眼界，不能太过于功利。",
+      "pinyin": "Dúshū shì wèile kāikuò yǎnjiè, bùnéng tài guòyú gōnglì.",
+      "meaning": {
+        "vi": "Đọc sách là để mở mang tầm mắt, không thể quá thực dụng vụ lợi.",
+        "en": "Reading is meant to broaden one's horizons; one should not be overly utilitarian about it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1387",
+    "hanzi": "功率",
+    "pinyin": "gōnglǜ",
+    "meaning": {
+      "vi": "công suất",
+      "en": "power (rate of energy output)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这台空调功率很大，制冷速度非常快。",
+      "pinyin": "Zhè tái kōngtiáo gōnglǜ hěn dà, zhìlěng sùdù fēicháng kuài.",
+      "meaning": {
+        "vi": "Chiếc máy lạnh này có công suất lớn, tốc độ làm lạnh rất nhanh.",
+        "en": "This air conditioner has high power and cools down very quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1388",
+    "hanzi": "共鸣",
+    "pinyin": "gòngmíng",
+    "meaning": {
+      "vi": "đồng cảm; cộng hưởng",
+      "en": "resonance; empathy; sympathetic response"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的真实故事引起了在场观众的强烈共鸣。",
+      "pinyin": "Tā de zhēnshí gùshi yǐnqǐ le zàichǎng guānzhòng de qiángliè gòngmíng.",
+      "meaning": {
+        "vi": "Câu chuyện có thật của anh ấy đã khơi dậy sự đồng cảm mạnh mẽ nơi khán giả.",
+        "en": "His true story struck a strong chord with the audience present."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1389",
+    "hanzi": "公墓",
+    "pinyin": "gōngmù",
+    "meaning": {
+      "vi": "nghĩa trang công cộng",
+      "en": "public cemetery"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清明节那天，许多人前往郊外公墓扫墓。",
+      "pinyin": "Qīngmíngjié nà tiān, xǔduō rén qiánwǎng jiāowài gōngmù sǎomù.",
+      "meaning": {
+        "vi": "Vào ngày Tết Thanh minh, nhiều người đến nghĩa trang ngoại ô để tảo mộ.",
+        "en": "On Tomb-Sweeping Day, many people go to the suburban cemetery to tend graves."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1390",
+    "hanzi": "供暖",
+    "pinyin": "gōngnuǎn",
+    "meaning": {
+      "vi": "cung cấp sưởi ấm",
+      "en": "supply heating; central heating"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "北方城市通常在十一月中旬开始集中供暖。",
+      "pinyin": "Běifāng chéngshì tōngcháng zài shíyī yuè zhōngxún kāishǐ jízhōng gōngnuǎn.",
+      "meaning": {
+        "vi": "Các thành phố phía Bắc thường bắt đầu sưởi ấm tập trung vào giữa tháng mười một.",
+        "en": "Northern cities usually start central heating in mid-November."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1391",
+    "hanzi": "公仆",
+    "pinyin": "gōngpú",
+    "meaning": {
+      "vi": "công bộc; người phục vụ nhân dân",
+      "en": "public servant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "作为人民公仆，他始终把群众放在第一位。",
+      "pinyin": "Zuòwéi rénmín gōngpú, tā shǐzhōng bǎ qúnzhòng fàng zài dì-yī wèi.",
+      "meaning": {
+        "vi": "Là một công bộc của nhân dân, ông ấy luôn đặt người dân lên hàng đầu.",
+        "en": "As a public servant, he always puts the people first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1392",
+    "hanzi": "公顷",
+    "pinyin": "gōngqǐng",
+    "meaning": {
+      "vi": "hecta (ha)",
+      "en": "hectare"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座新建的湿地公园占地面积达五十公顷。",
+      "pinyin": "Zhè zuò xīnjiàn de shīdì gōngyuán zhàndì miànjī dá wǔshí gōngqǐng.",
+      "meaning": {
+        "vi": "Công viên đất ngập nước mới xây này có diện tích lên tới năm mươi hecta.",
+        "en": "This newly built wetland park covers an area of fifty hectares."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1393",
+    "hanzi": "供求",
+    "pinyin": "gōngqiú",
+    "meaning": {
+      "vi": "cung và cầu; cung cầu",
+      "en": "supply and demand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "商品的价格往往受到市场供求关系的影响。",
+      "pinyin": "Shāngpǐn de jiàgé wǎngwǎng shòudào shìchǎng gōngqiú guānxi de yǐngxiǎng.",
+      "meaning": {
+        "vi": "Giá cả hàng hóa thường chịu ảnh hưởng bởi quan hệ cung cầu trên thị trường.",
+        "en": "Commodity prices are often affected by market supply and demand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1394",
+    "hanzi": "公然",
+    "pinyin": "gōngrán",
+    "meaning": {
+      "vi": "công khai; ngang nhiên (thường mang nghĩa thách thức)",
+      "en": "openly; brazenly; blatantly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他竟然在公共场所公然违反规定抽烟。",
+      "pinyin": "Tā jìngrán zài gōnggòng chǎngsuǒ gōngrán wéifǎn guīdìng chōuyān.",
+      "meaning": {
+        "vi": "Anh ta lại dám ngang nhiên vi phạm quy định hút thuốc ở nơi công cộng.",
+        "en": "He actually brazenly broke the rules by smoking in a public place."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1395",
+    "hanzi": "共识",
+    "pinyin": "gòngshí",
+    "meaning": {
+      "vi": "sự đồng thuận; nhận thức chung",
+      "en": "consensus; common understanding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过多次协商，双方终于达成了共识。",
+      "pinyin": "Jīngguò duō cì xiéshāng, shuāngfāng zhōngyú dáchéng le gòngshí.",
+      "meaning": {
+        "vi": "Sau nhiều lần thương lượng, hai bên cuối cùng đã đạt được sự đồng thuận.",
+        "en": "After several rounds of negotiation, both sides finally reached a consensus."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1396",
+    "hanzi": "公示",
+    "pinyin": "gōngshì",
+    "meaning": {
+      "vi": "công bố công khai; niêm yết",
+      "en": "publicly announce; post for public notice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "获奖名单将在学校官网上公示三天。",
+      "pinyin": "Huòjiǎng míngdān jiāng zài xuéxiào guānwǎng shang gōngshì sān tiān.",
+      "meaning": {
+        "vi": "Danh sách đạt giải sẽ được công bố công khai trên trang web trường trong ba ngày.",
+        "en": "The list of award winners will be posted publicly on the school website for three days."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1397",
+    "hanzi": "公式",
+    "pinyin": "gōngshì",
+    "meaning": {
+      "vi": "công thức",
+      "en": "formula"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要记住这个数学公式，题目就不难解了。",
+      "pinyin": "Zhǐyào jìzhù zhège shùxué gōngshì, tímù jiù bù nán jiě le.",
+      "meaning": {
+        "vi": "Chỉ cần nhớ công thức toán học này thì bài toán không còn khó giải nữa.",
+        "en": "As long as you remember this math formula, the problem is not hard to solve."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1398",
+    "hanzi": "公事",
+    "pinyin": "gōngshì",
+    "meaning": {
+      "vi": "việc công; công vụ",
+      "en": "official business; public affairs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸下周要因为公事去上海出差几天。",
+      "pinyin": "Bàba xià zhōu yào yīnwèi gōngshì qù Shànghǎi chūchāi jǐ tiān.",
+      "meaning": {
+        "vi": "Tuần sau bố phải đi công tác Thượng Hải vài ngày vì việc công.",
+        "en": "Dad has to go to Shanghai on a business trip for a few days next week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1399",
+    "hanzi": "攻势",
+    "pinyin": "gōngshì",
+    "meaning": {
+      "vi": "thế tấn công; đợt tấn công",
+      "en": "offensive; attack momentum"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下半场主队发起了猛烈的进攻势头。",
+      "pinyin": "Xiàbànchǎng zhǔduì fāqǐ le měngliè de jìngōngshìtóu.",
+      "meaning": {
+        "vi": "Sang hiệp hai, đội chủ nhà phát động đợt tấn công dồn dập.",
+        "en": "In the second half, the home team launched a fierce offensive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1400",
+    "hanzi": "宫廷",
+    "pinyin": "gōngtíng",
+    "meaning": {
+      "vi": "cung đình; triều đình",
+      "en": "imperial court; royal court"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座博物馆展出了许多珍贵的宫廷文物。",
+      "pinyin": "Zhè zuò bówùguǎn zhǎnchū le xǔduō zhēnguì de gōngtíng wénwù.",
+      "meaning": {
+        "vi": "Bảo tàng này trưng bày rất nhiều cổ vật cung đình quý giá.",
+        "en": "This museum exhibits many precious imperial court artifacts."
+      }
+    }
+  }
+]

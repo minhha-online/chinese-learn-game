@@ -1,0 +1,602 @@
+[
+  {
+    "id": "hsk1_0251",
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "meaning": { "vi": "trường học", "en": "school" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在这所学校学习汉语。",
+      "pinyin": "Wǒ zài zhè suǒ xuéxiào xuéxí Hànyǔ.",
+      "meaning": { "vi": "Tôi học tiếng Trung ở ngôi trường này.", "en": "I study Chinese at this school." }
+    }
+  },
+  {
+    "id": "hsk1_0252",
+    "hanzi": "要",
+    "pinyin": "yào",
+    "meaning": { "vi": "muốn; cần; sẽ; phải", "en": "to want; to need; will" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我要一杯咖啡。",
+      "pinyin": "Wǒ yào yì bēi kāfēi.",
+      "meaning": { "vi": "Tôi muốn một cốc cà phê.", "en": "I want a cup of coffee." }
+    }
+  },
+  {
+    "id": "hsk1_0253",
+    "hanzi": "也",
+    "pinyin": "yě",
+    "meaning": { "vi": "cũng", "en": "also; too" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我也喜欢中国菜。",
+      "pinyin": "Wǒ yě xǐhuan Zhōngguó cài.",
+      "meaning": { "vi": "Tôi cũng thích món Trung Quốc.", "en": "I also like Chinese food." }
+    }
+  },
+  {
+    "id": "hsk1_0254",
+    "hanzi": "一",
+    "pinyin": "yī",
+    "meaning": { "vi": "một (số 1)", "en": "one" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我只有一个问题。",
+      "pinyin": "Wǒ zhǐ yǒu yí gè wèntí.",
+      "meaning": { "vi": "Tôi chỉ có một câu hỏi.", "en": "I only have one question." }
+    }
+  },
+  {
+    "id": "hsk1_0255",
+    "hanzi": "一半",
+    "pinyin": "yíbàn",
+    "meaning": { "vi": "một nửa", "en": "half" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我只吃了一半。",
+      "pinyin": "Wǒ zhǐ chī le yíbàn.",
+      "meaning": { "vi": "Tôi chỉ ăn một nửa.", "en": "I only ate half." }
+    }
+  },
+  {
+    "id": "hsk1_0256",
+    "hanzi": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "meaning": { "vi": "một chút; một ít", "en": "a little; a bit" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我会说一点儿汉语。",
+      "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+      "meaning": { "vi": "Tôi biết nói một chút tiếng Trung.", "en": "I can speak a little Chinese." }
+    }
+  },
+  {
+    "id": "hsk1_0257",
+    "hanzi": "衣服",
+    "pinyin": "yīfu",
+    "meaning": { "vi": "quần áo", "en": "clothes; clothing" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这件衣服很漂亮。",
+      "pinyin": "Zhè jiàn yīfu hěn piàoliang.",
+      "meaning": { "vi": "Bộ quần áo này rất đẹp.", "en": "This piece of clothing is very pretty." }
+    }
+  },
+  {
+    "id": "hsk1_0258",
+    "hanzi": "医生",
+    "pinyin": "yīshēng",
+    "meaning": { "vi": "bác sĩ", "en": "doctor" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "医生说我需要休息。",
+      "pinyin": "Yīshēng shuō wǒ xūyào xiūxi.",
+      "meaning": { "vi": "Bác sĩ nói tôi cần nghỉ ngơi.", "en": "The doctor said I need to rest." }
+    }
+  },
+  {
+    "id": "hsk1_0259",
+    "hanzi": "一下",
+    "pinyin": "yíxià",
+    "meaning": { "vi": "một chút; một lát", "en": "a bit; for a moment" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "请等我一下。",
+      "pinyin": "Qǐng děng wǒ yíxià.",
+      "meaning": { "vi": "Làm ơn đợi tôi một chút.", "en": "Please wait for me a moment." }
+    }
+  },
+  {
+    "id": "hsk1_0260",
+    "hanzi": "一些",
+    "pinyin": "yìxiē",
+    "meaning": { "vi": "một số; một ít", "en": "some; a few" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我买了一些水果。",
+      "pinyin": "Wǒ mǎi le yìxiē shuǐguǒ.",
+      "meaning": { "vi": "Tôi đã mua một ít trái cây.", "en": "I bought some fruit." }
+    }
+  },
+  {
+    "id": "hsk1_0261",
+    "hanzi": "医院",
+    "pinyin": "yīyuàn",
+    "meaning": { "vi": "bệnh viện", "en": "hospital" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "他在医院工作。",
+      "pinyin": "Tā zài yīyuàn gōngzuò.",
+      "meaning": { "vi": "Anh ấy làm việc ở bệnh viện.", "en": "He works at a hospital." }
+    }
+  },
+  {
+    "id": "hsk1_0262",
+    "hanzi": "椅子",
+    "pinyin": "yǐzi",
+    "meaning": { "vi": "cái ghế", "en": "chair" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "房间里有三把椅子。",
+      "pinyin": "Fángjiān lǐ yǒu sān bǎ yǐzi.",
+      "meaning": { "vi": "Trong phòng có ba cái ghế.", "en": "There are three chairs in the room." }
+    }
+  },
+  {
+    "id": "hsk1_0263",
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "meaning": { "vi": "có", "en": "to have; there is/are" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我有很多朋友。",
+      "pinyin": "Wǒ yǒu hěn duō péngyou.",
+      "meaning": { "vi": "Tôi có rất nhiều bạn bè.", "en": "I have many friends." }
+    }
+  },
+  {
+    "id": "hsk1_0264",
+    "hanzi": "有的",
+    "pinyin": "yǒude",
+    "meaning": { "vi": "có người; có cái", "en": "some" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "有的人喜欢喝茶。",
+      "pinyin": "Yǒude rén xǐhuan hē chá.",
+      "meaning": { "vi": "Có người thích uống trà.", "en": "Some people like drinking tea." }
+    }
+  },
+  {
+    "id": "hsk1_0265",
+    "hanzi": "有些",
+    "pinyin": "yǒuxiē",
+    "meaning": { "vi": "một số; hơi", "en": "some; somewhat" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "有些问题不太难。",
+      "pinyin": "Yǒuxiē wèntí bú tài nán.",
+      "meaning": { "vi": "Một số câu hỏi không quá khó.", "en": "Some questions are not too difficult." }
+    }
+  },
+  {
+    "id": "hsk1_0266",
+    "hanzi": "有点儿",
+    "pinyin": "yǒudiǎnr",
+    "meaning": { "vi": "hơi; có chút", "en": "a little; somewhat" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "今天有点儿冷。",
+      "pinyin": "Jīntiān yǒudiǎnr lěng.",
+      "meaning": { "vi": "Hôm nay hơi lạnh.", "en": "Today is a bit cold." }
+    }
+  },
+  {
+    "id": "hsk1_0267",
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "meaning": { "vi": "mưa", "en": "rain" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "外面下雨了。",
+      "pinyin": "Wàimiàn xiàyǔ le.",
+      "meaning": { "vi": "Bên ngoài trời mưa rồi.", "en": "It is raining outside." }
+    }
+  },
+  {
+    "id": "hsk1_0268",
+    "hanzi": "元",
+    "pinyin": "yuán",
+    "meaning": { "vi": "tệ; đồng (đơn vị tiền tệ)", "en": "yuan (currency)" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这本书二十元。",
+      "pinyin": "Zhè běn shū èrshí yuán.",
+      "meaning": { "vi": "Quyển sách này hai mươi tệ.", "en": "This book is twenty yuan." }
+    }
+  },
+  {
+    "id": "hsk1_0269",
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "meaning": { "vi": "tháng; mặt trăng", "en": "month; moon" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这个月我很忙。",
+      "pinyin": "Zhège yuè wǒ hěn máng.",
+      "meaning": { "vi": "Tháng này tôi rất bận.", "en": "I am very busy this month." }
+    }
+  },
+  {
+    "id": "hsk1_0270",
+    "hanzi": "再",
+    "pinyin": "zài",
+    "meaning": { "vi": "lại; nữa", "en": "again" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "明天再来吧。",
+      "pinyin": "Míngtiān zài lái ba.",
+      "meaning": { "vi": "Ngày mai lại đến nhé.", "en": "Come again tomorrow." }
+    }
+  },
+  {
+    "id": "hsk1_0271",
+    "hanzi": "在",
+    "pinyin": "zài",
+    "meaning": { "vi": "ở; tại; đang", "en": "at; in; to be at" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在家学习。",
+      "pinyin": "Wǒ zài jiā xuéxí.",
+      "meaning": { "vi": "Tôi học ở nhà.", "en": "I study at home." }
+    }
+  },
+  {
+    "id": "hsk1_0272",
+    "hanzi": "再见",
+    "pinyin": "zàijiàn",
+    "meaning": { "vi": "tạm biệt", "en": "goodbye" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "老师，再见！",
+      "pinyin": "Lǎoshī, zàijiàn!",
+      "meaning": { "vi": "Thầy/cô, tạm biệt ạ!", "en": "Goodbye, teacher!" }
+    }
+  },
+  {
+    "id": "hsk1_0273",
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "meaning": { "vi": "sớm", "en": "early" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "今天我来得很早。",
+      "pinyin": "Jīntiān wǒ lái de hěn zǎo.",
+      "meaning": { "vi": "Hôm nay tôi đến rất sớm.", "en": "I came very early today." }
+    }
+  },
+  {
+    "id": "hsk1_0274",
+    "hanzi": "早饭",
+    "pinyin": "zǎofàn",
+    "meaning": { "vi": "bữa sáng; cơm sáng", "en": "breakfast" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我每天吃早饭。",
+      "pinyin": "Wǒ měitiān chī zǎofàn.",
+      "meaning": { "vi": "Mỗi ngày tôi ăn sáng.", "en": "I eat breakfast every day." }
+    }
+  },
+  {
+    "id": "hsk1_0275",
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "meaning": { "vi": "buổi sáng", "en": "morning" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "早上我去学校。",
+      "pinyin": "Zǎoshang wǒ qù xuéxiào.",
+      "meaning": { "vi": "Buổi sáng tôi đi học.", "en": "In the morning I go to school." }
+    }
+  },
+  {
+    "id": "hsk1_0276",
+    "hanzi": "怎么",
+    "pinyin": "zěnme",
+    "meaning": { "vi": "thế nào; làm sao", "en": "how; why" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "你怎么来学校？",
+      "pinyin": "Nǐ zěnme lái xuéxiào?",
+      "meaning": { "vi": "Bạn đến trường bằng cách nào?", "en": "How do you come to school?" }
+    }
+  },
+  {
+    "id": "hsk1_0277",
+    "hanzi": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "meaning": { "vi": "thế nào; ra sao", "en": "how about; how is it" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这本书怎么样？",
+      "pinyin": "Zhè běn shū zěnmeyàng?",
+      "meaning": { "vi": "Quyển sách này thế nào?", "en": "How is this book?" }
+    }
+  },
+  {
+    "id": "hsk1_0278",
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "meaning": { "vi": "tìm; tìm kiếm", "en": "to look for; to find" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在找我的手机。",
+      "pinyin": "Wǒ zài zhǎo wǒ de shǒujī.",
+      "meaning": { "vi": "Tôi đang tìm điện thoại của mình.", "en": "I am looking for my phone." }
+    }
+  },
+  {
+    "id": "hsk1_0279",
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "meaning": { "vi": "này; đây", "en": "this" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这是我的书。",
+      "pinyin": "Zhè shì wǒ de shū.",
+      "meaning": { "vi": "Đây là sách của tôi.", "en": "This is my book." }
+    }
+  },
+  {
+    "id": "hsk1_0280",
+    "hanzi": "这边",
+    "pinyin": "zhèbiān",
+    "meaning": { "vi": "bên này", "en": "this side; over here" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这边请。",
+      "pinyin": "Zhèbiān qǐng.",
+      "meaning": { "vi": "Mời đi bên này.", "en": "This way, please." }
+    }
+  },
+  {
+    "id": "hsk1_0281",
+    "hanzi": "这个",
+    "pinyin": "zhège",
+    "meaning": { "vi": "cái này", "en": "this one" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我要这个。",
+      "pinyin": "Wǒ yào zhège.",
+      "meaning": { "vi": "Tôi muốn cái này.", "en": "I want this one." }
+    }
+  },
+  {
+    "id": "hsk1_0282",
+    "hanzi": "这里",
+    "pinyin": "zhèlǐ",
+    "meaning": { "vi": "ở đây", "en": "here" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我住在这里。",
+      "pinyin": "Wǒ zhù zài zhèlǐ.",
+      "meaning": { "vi": "Tôi sống ở đây.", "en": "I live here." }
+    }
+  },
+  {
+    "id": "hsk1_0283",
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "meaning": { "vi": "thật; thực sự", "en": "really; true" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这家饭店真好。",
+      "pinyin": "Zhè jiā fàndiàn zhēn hǎo.",
+      "meaning": { "vi": "Nhà hàng này thật tốt.", "en": "This restaurant is really good." }
+    }
+  },
+  {
+    "id": "hsk1_0284",
+    "hanzi": "正在",
+    "pinyin": "zhèngzài",
+    "meaning": { "vi": "đang", "en": "in the process of; currently" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我正在学习汉语。",
+      "pinyin": "Wǒ zhèngzài xuéxí Hànyǔ.",
+      "meaning": { "vi": "Tôi đang học tiếng Trung.", "en": "I am studying Chinese right now." }
+    }
+  },
+  {
+    "id": "hsk1_0285",
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "meaning": { "vi": "chỗ này; ở đây", "en": "here" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在这儿等你。",
+      "pinyin": "Wǒ zài zhèr děng nǐ.",
+      "meaning": { "vi": "Tôi đợi bạn ở đây.", "en": "I will wait for you here." }
+    }
+  },
+  {
+    "id": "hsk1_0286",
+    "hanzi": "这些",
+    "pinyin": "zhèxiē",
+    "meaning": { "vi": "những cái này", "en": "these" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这些问题很简单。",
+      "pinyin": "Zhèxiē wèntí hěn jiǎndān.",
+      "meaning": { "vi": "Những câu hỏi này rất đơn giản.", "en": "These questions are very simple." }
+    }
+  },
+  {
+    "id": "hsk1_0287",
+    "hanzi": "只",
+    "pinyin": "zhī",
+    "meaning": { "vi": "con; chiếc (lượng từ cho động vật, vật nhỏ)", "en": "measure word for animals and small objects" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我家有一只猫。",
+      "pinyin": "Wǒ jiā yǒu yì zhī māo.",
+      "meaning": { "vi": "Nhà tôi có một con mèo.", "en": "My family has a cat." }
+    }
+  },
+  {
+    "id": "hsk1_0288",
+    "hanzi": "知道",
+    "pinyin": "zhīdào",
+    "meaning": { "vi": "biết; hiểu", "en": "to know" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我知道这件事。",
+      "pinyin": "Wǒ zhīdào zhè jiàn shì.",
+      "meaning": { "vi": "Tôi biết chuyện này.", "en": "I know about this matter." }
+    }
+  },
+  {
+    "id": "hsk1_0289",
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "meaning": { "vi": "Trung Quốc", "en": "China" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我想去中国学习。",
+      "pinyin": "Wǒ xiǎng qù Zhōngguó xuéxí.",
+      "meaning": { "vi": "Tôi muốn đi Trung Quốc học tập.", "en": "I want to go to China to study." }
+    }
+  },
+  {
+    "id": "hsk1_0290",
+    "hanzi": "中文",
+    "pinyin": "Zhōngwén",
+    "meaning": { "vi": "tiếng Trung", "en": "Chinese language" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "中文不太容易学。",
+      "pinyin": "Zhōngwén bú tài róngyì xué.",
+      "meaning": { "vi": "Tiếng Trung không dễ học lắm.", "en": "Chinese is not very easy to learn." }
+    }
+  },
+  {
+    "id": "hsk1_0291",
+    "hanzi": "中午",
+    "pinyin": "zhōngwǔ",
+    "meaning": { "vi": "buổi trưa", "en": "noon; midday" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "中午我们一起吃饭。",
+      "pinyin": "Zhōngwǔ wǒmen yìqǐ chīfàn.",
+      "meaning": { "vi": "Buổi trưa chúng tôi cùng ăn cơm.", "en": "We eat together at noon." }
+    }
+  },
+  {
+    "id": "hsk1_0292",
+    "hanzi": "中学",
+    "pinyin": "zhōngxué",
+    "meaning": { "vi": "trường trung học (THCS, THPT)", "en": "middle/high school" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "他在中学学习。",
+      "pinyin": "Tā zài zhōngxué xuéxí.",
+      "meaning": { "vi": "Cậu ấy học ở trường trung học.", "en": "He studies at a middle school." }
+    }
+  },
+  {
+    "id": "hsk1_0293",
+    "hanzi": "中学生",
+    "pinyin": "zhōngxuéshēng",
+    "meaning": { "vi": "học sinh trung học", "en": "middle/high school student" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "她是中学生。",
+      "pinyin": "Tā shì zhōngxuéshēng.",
+      "meaning": { "vi": "Cô ấy là học sinh trung học.", "en": "She is a middle school student." }
+    }
+  },
+  {
+    "id": "hsk1_0294",
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "meaning": { "vi": "ở; sống", "en": "to live; to stay" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我住在河内。",
+      "pinyin": "Wǒ zhù zài Hénèi.",
+      "meaning": { "vi": "Tôi sống ở Hà Nội.", "en": "I live in Hanoi." }
+    }
+  },
+  {
+    "id": "hsk1_0295",
+    "hanzi": "桌子",
+    "pinyin": "zhuōzi",
+    "meaning": { "vi": "cái bàn", "en": "table; desk" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "桌子上有书。",
+      "pinyin": "Zhuōzi shàng yǒu shū.",
+      "meaning": { "vi": "Trên bàn có sách.", "en": "There is a book on the table." }
+    }
+  },
+  {
+    "id": "hsk1_0296",
+    "hanzi": "字",
+    "pinyin": "zì",
+    "meaning": { "vi": "chữ; chữ viết", "en": "character; word" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "这个字很难写。",
+      "pinyin": "Zhège zì hěn nán xiě.",
+      "meaning": { "vi": "Chữ này rất khó viết.", "en": "This character is very hard to write." }
+    }
+  },
+  {
+    "id": "hsk1_0297",
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "meaning": { "vi": "ngồi; đi (bằng phương tiện)", "en": "to sit; to take (transport)" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "请坐这儿。",
+      "pinyin": "Qǐng zuò zhèr.",
+      "meaning": { "vi": "Mời ngồi ở đây.", "en": "Please sit here." }
+    }
+  },
+  {
+    "id": "hsk1_0298",
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "meaning": { "vi": "làm", "en": "to do; to make" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我在家做作业。",
+      "pinyin": "Wǒ zài jiā zuò zuòyè.",
+      "meaning": { "vi": "Tôi làm bài tập ở nhà.", "en": "I do homework at home." }
+    }
+  },
+  {
+    "id": "hsk1_0299",
+    "hanzi": "做饭",
+    "pinyin": "zuòfàn",
+    "meaning": { "vi": "nấu ăn; nấu cơm", "en": "to cook" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "我妈妈每天做饭。",
+      "pinyin": "Wǒ māma měitiān zuòfàn.",
+      "meaning": { "vi": "Mẹ tôi nấu ăn mỗi ngày.", "en": "My mom cooks every day." }
+    }
+  },
+  {
+    "id": "hsk1_0300",
+    "hanzi": "昨天",
+    "pinyin": "zuótiān",
+    "meaning": { "vi": "hôm qua", "en": "yesterday" },
+    "hsk_level": 1,
+    "example": {
+      "hanzi": "昨天我没有上班。",
+      "pinyin": "Zuótiān wǒ méiyǒu shàngbān.",
+      "meaning": { "vi": "Hôm qua tôi không đi làm.", "en": "I did not go to work yesterday." }
+    }
+  }
+]

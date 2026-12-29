@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_1501",
+    "hanzi": "眼光",
+    "pinyin": "yǎnguāng",
+    "meaning": {
+      "vi": "tầm nhìn; con mắt nhìn người, sự việc",
+      "en": "vision; insight; eye (for things)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他看问题的眼光很长远。",
+      "pinyin": "Tā kàn wèntí de yǎnguāng hěn chángyuǎn.",
+      "meaning": {
+        "vi": "Anh ấy có tầm nhìn rất xa khi nhìn nhận vấn đề.",
+        "en": "He has a very far-sighted vision when looking at problems."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1502",
+    "hanzi": "沿海",
+    "pinyin": "yánhǎi",
+    "meaning": {
+      "vi": "ven biển; duyên hải",
+      "en": "coastal; along the coast"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这几年沿海城市的经济发展很快。",
+      "pinyin": "Zhè jǐ nián yánhǎi chéngshì de jīngjì fāzhǎn hěn kuài.",
+      "meaning": {
+        "vi": "Mấy năm nay kinh tế của các thành phố ven biển phát triển rất nhanh.",
+        "en": "In recent years, the economy of coastal cities has developed rapidly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1503",
+    "hanzi": "严寒",
+    "pinyin": "yánhán",
+    "meaning": {
+      "vi": "giá rét; rét đậm",
+      "en": "severe cold; bitter cold"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "冬季的严寒让人不敢出门。",
+      "pinyin": "Dōngjì de yánhán ràng rén bù gǎn chūmén.",
+      "meaning": {
+        "vi": "Cái giá rét của mùa đông khiến người ta không dám ra ngoài.",
+        "en": "The bitter cold of winter makes people afraid to go outside."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1504",
+    "hanzi": "宴会",
+    "pinyin": "yànhuì",
+    "meaning": {
+      "vi": "bữa tiệc; tiệc chiêu đãi",
+      "en": "banquet; feast; dinner party"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们昨晚参加了公司的欢迎宴会。",
+      "pinyin": "Wǒmen zuówǎn cānjiā le gōngsī de huānyíng yànhuì.",
+      "meaning": {
+        "vi": "Tối qua chúng tôi đã tham dự tiệc chào mừng của công ty.",
+        "en": "We attended the company's welcome banquet last night."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1505",
+    "hanzi": "严禁",
+    "pinyin": "yánjìn",
+    "meaning": {
+      "vi": "nghiêm cấm; cấm nghiêm ngặt",
+      "en": "strictly prohibit; strictly forbid"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "公共场所严禁吸烟。",
+      "pinyin": "Gōnggòng chǎngsuǒ yánjìn xīyān.",
+      "meaning": {
+        "vi": "Nghiêm cấm hút thuốc ở nơi công cộng.",
+        "en": "Smoking is strictly prohibited in public places."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1506",
+    "hanzi": "眼看",
+    "pinyin": "yǎnkàn",
+    "meaning": {
+      "vi": "sắp sửa; thấy rõ ngay trước mắt",
+      "en": "soon; about to; right before one's eyes"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "眼看天要黑了，我们快点儿回去吧。",
+      "pinyin": "Yǎnkàn tiān yào hēi le, wǒmen kuài diǎnr huíqù ba.",
+      "meaning": {
+        "vi": "Trời sắp tối rồi, chúng ta mau quay về thôi.",
+        "en": "It is about to get dark; let's hurry back."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1507",
+    "hanzi": "严厉",
+    "pinyin": "yánlì",
+    "meaning": {
+      "vi": "nghiêm khắc; gay gắt",
+      "en": "strict; severe; stern"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师严厉地批评了他的错误。",
+      "pinyin": "Lǎoshī yánlì de pīpíng le tā de cuòwù.",
+      "meaning": {
+        "vi": "Cô giáo đã nghiêm khắc phê bình lỗi lầm của anh ấy.",
+        "en": "The teacher sternly criticized his mistake."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1508",
+    "hanzi": "淹没",
+    "pinyin": "yānmò",
+    "meaning": {
+      "vi": "nhấn chìm; ngập lụt",
+      "en": "submerge; flood; drown out"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大雨过后，洪水淹没了大片农田。",
+      "pinyin": "Dàyǔ guòhòu, hóngshuǐ yānmò le dàpiàn nóngtián.",
+      "meaning": {
+        "vi": "Sau cơn mưa lớn, nước lũ đã nhấn chìm nhiều vùng ruộng lúa.",
+        "en": "After the heavy rain, the flood submerged large areas of farmland."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1509",
+    "hanzi": "延期",
+    "pinyin": "yánqī",
+    "meaning": {
+      "vi": "hoãn lại; gia hạn",
+      "en": "postpone; delay; extend"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "由于下雨，运动会不得不延期举行。",
+      "pinyin": "Yóuyú xiàyǔ, yùndònghuì bùdébù yánqī jǔxíng.",
+      "meaning": {
+        "vi": "Do trời mưa, hội thao buộc phải hoãn lại.",
+        "en": "Due to the rain, the sports meeting had to be postponed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1510",
+    "hanzi": "炎热",
+    "pinyin": "yánrè",
+    "meaning": {
+      "vi": "nóng nực; oi bức",
+      "en": "scorching hot; blazing hot"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "夏天天气炎热，记得多喝水。",
+      "pinyin": "Xiàtiān tiānqì yánrè, jìde duō hē shuǐ.",
+      "meaning": {
+        "vi": "Mùa hè thời tiết nóng nực, nhớ uống nhiều nước nhé.",
+        "en": "The weather is scorching hot in summer; remember to drink more water."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1511",
+    "hanzi": "延伸",
+    "pinyin": "yánshēn",
+    "meaning": {
+      "vi": "kéo dài; vươn dài",
+      "en": "extend; stretch"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这条地铁线已经延伸到郊区了。",
+      "pinyin": "Zhè tiáo dìtiěxiàn yǐjīng yánshēn dào jiāoqū le.",
+      "meaning": {
+        "vi": "Tuyến tàu điện ngầm này đã kéo dài đến vùng ngoại ô rồi.",
+        "en": "This subway line has already been extended to the suburbs."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1512",
+    "hanzi": "研讨",
+    "pinyin": "yántǎo",
+    "meaning": {
+      "vi": "thảo luận; nghiên cứu thảo luận",
+      "en": "discuss; deliberate; hold a seminar"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "专家们正在研讨这个新问题。",
+      "pinyin": "Zhuānjiāmen zhèngzài yántǎo zhège xīn wèntí.",
+      "meaning": {
+        "vi": "Các chuyên gia đang thảo luận về vấn đề mới này.",
+        "en": "The experts are discussing this new issue."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1513",
+    "hanzi": "延续",
+    "pinyin": "yánxù",
+    "meaning": {
+      "vi": "tiếp tục; kéo dài; duy trì",
+      "en": "continue; carry on; last"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个传统在当地延续了很多年。",
+      "pinyin": "Zhège chuántǒng zài dāngdì yánxù le hěn duō nián.",
+      "meaning": {
+        "vi": "Truyền thống này đã được duy trì ở địa phương rất nhiều năm.",
+        "en": "This tradition has continued locally for many years."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1514",
+    "hanzi": "言语",
+    "pinyin": "yányǔ",
+    "meaning": {
+      "vi": "lời nói; ngôn từ",
+      "en": "words; speech; spoken language"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他的言语虽然简单，却很有力量。",
+      "pinyin": "Tā de yányǔ suīrán jiǎndān, què hěn yǒu lìliàng.",
+      "meaning": {
+        "vi": "Lời nói của anh ấy tuy đơn giản nhưng rất có sức nặng.",
+        "en": "Although his words are simple, they are very powerful."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1515",
+    "hanzi": "炎症",
+    "pinyin": "yánzhèng",
+    "meaning": {
+      "vi": "chứng viêm; tình trạng viêm",
+      "en": "inflammation"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "医生说他的喉咙有些炎症。",
+      "pinyin": "Yīshēng shuō tā de hóulóng yǒu xiē yánzhèng.",
+      "meaning": {
+        "vi": "Bác sĩ nói cổ họng anh ấy bị viêm nhẹ.",
+        "en": "The doctor said his throat has some inflammation."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1516",
+    "hanzi": "验证",
+    "pinyin": "yànzhèng",
+    "meaning": {
+      "vi": "kiểm chứng; xác minh",
+      "en": "verify; validate; test"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们需要通过实验来验证这个结果。",
+      "pinyin": "Wǒmen xūyào tōngguò shíyàn lái yànzhèng zhège jiéguǒ.",
+      "meaning": {
+        "vi": "Chúng ta cần thông qua thí nghiệm để kiểm chứng kết quả này.",
+        "en": "We need to verify this result through experiments."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1517",
+    "hanzi": "演奏",
+    "pinyin": "yǎnzòu",
+    "meaning": {
+      "vi": "biểu diễn nhạc cụ; trình tấu",
+      "en": "perform (music); play (an instrument)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她在音乐会上演奏了一首钢琴曲。",
+      "pinyin": "Tā zài yīnyuèhuì shàng yǎnzòu le yì shǒu gāngqínqǔ.",
+      "meaning": {
+        "vi": "Cô ấy đã trình tấu một bản nhạc piano tại buổi hòa nhạc.",
+        "en": "She performed a piano piece at the concert."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1518",
+    "hanzi": "要点",
+    "pinyin": "yàodiǎn",
+    "meaning": {
+      "vi": "điểm chính; ý chính",
+      "en": "main point; key point; essentials"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请把今天会议的要点记录下来。",
+      "pinyin": "Qǐng bǎ jīntiān huìyì de yàodiǎn jìlù xiàlái.",
+      "meaning": {
+        "vi": "Hãy ghi chép lại các điểm chính của cuộc họp hôm nay.",
+        "en": "Please write down the key points of today's meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1519",
+    "hanzi": "要么",
+    "pinyin": "yàome",
+    "meaning": {
+      "vi": "hoặc là",
+      "en": "or; either... or..."
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "周末我们要么去爬山，要么在家休息。",
+      "pinyin": "Zhōumò wǒmen yàome qù páshān, yàome zài jiā xiūxi.",
+      "meaning": {
+        "vi": "Cuối tuần chúng ta hoặc là đi leo núi, hoặc là ở nhà nghỉ ngơi.",
+        "en": "On the weekend, we will either go hiking or rest at home."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1520",
+    "hanzi": "要素",
+    "pinyin": "yàosù",
+    "meaning": {
+      "vi": "yếu tố; thành tố quan trọng",
+      "en": "element; essential factor"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "信任是团队合作的基本要素。",
+      "pinyin": "Xìnrèn shì tuánduì hézuò de jīběn yàosù.",
+      "meaning": {
+        "vi": "Sự tin tưởng là yếu tố cơ bản của việc làm việc nhóm.",
+        "en": "Trust is a basic element of teamwork."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1521",
+    "hanzi": "遥远",
+    "pinyin": "yáoyuǎn",
+    "meaning": {
+      "vi": "xa xôi; xa xăm",
+      "en": "distant; faraway; remote"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "那个小村子位于遥远的山区。",
+      "pinyin": "Nàge xiǎo cūnzi wèiyú yáoyuǎn de shānqū.",
+      "meaning": {
+        "vi": "Ngôi làng nhỏ đó nằm ở vùng núi xa xôi.",
+        "en": "That small village is located in a remote mountainous area."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1522",
+    "hanzi": "压缩",
+    "pinyin": "yāsuō",
+    "meaning": {
+      "vi": "nén; cắt giảm",
+      "en": "compress; condense; cut down"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他把照片压缩后才发给我。",
+      "pinyin": "Tā bǎ zhàopiàn yāsuō hòu cái fā gěi wǒ.",
+      "meaning": {
+        "vi": "Anh ấy nén ảnh lại rồi mới gửi cho tôi.",
+        "en": "He compressed the photos before sending them to me."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1523",
+    "hanzi": "业",
+    "pinyin": "yè",
+    "meaning": {
+      "vi": "ngành; nghề (hậu tố)",
+      "en": "industry; trade; business; line of work"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这几年旅游业发展得非常快。",
+      "pinyin": "Zhè jǐ nián lǚyóuyè fāzhǎn de fēicháng kuài.",
+      "meaning": {
+        "vi": "Mấy năm nay ngành du lịch phát triển rất nhanh.",
+        "en": "In recent years, the tourism industry has developed very fast."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1524",
+    "hanzi": "野",
+    "pinyin": "yě",
+    "meaning": {
+      "vi": "hoang; hoang dã",
+      "en": "wild; untamed"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "山里有很多漂亮的野花。",
+      "pinyin": "Shānlǐ yǒu hěn duō piàoliang de yěhuā.",
+      "meaning": {
+        "vi": "Trong núi có rất nhiều hoa dại đẹp.",
+        "en": "There are many beautiful wildflowers in the mountains."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1525",
+    "hanzi": "也好",
+    "pinyin": "yěhǎo",
+    "meaning": {
+      "vi": "cũng được; dù là... cũng được",
+      "en": "may as well; whether... or..."
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "去也好，不去也好，你自己决定吧。",
+      "pinyin": "Qù yěhǎo, bú qù yěhǎo, nǐ zìjǐ juédìng ba.",
+      "meaning": {
+        "vi": "Đi cũng được, không đi cũng được, bạn tự quyết định đi.",
+        "en": "Whether you go or not, decide for yourself."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1526",
+    "hanzi": "野生",
+    "pinyin": "yěshēng",
+    "meaning": {
+      "vi": "hoang dã; mọc tự nhiên",
+      "en": "wild; uncultivated"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们应该保护野生动物。",
+      "pinyin": "Wǒmen yīnggāi bǎohù yěshēng dòngwù.",
+      "meaning": {
+        "vi": "Chúng ta nên bảo vệ động vật hoang dã.",
+        "en": "We should protect wild animals."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1527",
+    "hanzi": "液体",
+    "pinyin": "yètǐ",
+    "meaning": {
+      "vi": "chất lỏng",
+      "en": "liquid"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "坐飞机时不能带太多液体。",
+      "pinyin": "Zuò fēijī shí bù néng dài tài duō yètǐ.",
+      "meaning": {
+        "vi": "Khi đi máy bay không được mang quá nhiều chất lỏng.",
+        "en": "You cannot bring too much liquid when taking a flight."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1528",
+    "hanzi": "野外",
+    "pinyin": "yěwài",
+    "meaning": {
+      "vi": "ngoài trời; nơi hoang dã",
+      "en": "outdoors; the wild; open field"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "周末我们去野外露营了。",
+      "pinyin": "Zhōumò wǒmen qù yěwài lùyíng le.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi đã đi cắm trại ngoài trời.",
+        "en": "We went camping outdoors over the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1529",
+    "hanzi": "姨",
+    "pinyin": "yí",
+    "meaning": {
+      "vi": "dì (em hoặc chị gái của mẹ); cô",
+      "en": "aunt (mother's sister)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "明天我们要去看望小姨。",
+      "pinyin": "Míngtiān wǒmen yào qù kànwàng xiǎoyí.",
+      "meaning": {
+        "vi": "Ngày mai chúng tôi sẽ đi thăm dì út.",
+        "en": "Tomorrow we are going to visit our youngest aunt."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1530",
+    "hanzi": "一辈子",
+    "pinyin": "yíbèizi",
+    "meaning": {
+      "vi": "cả đời; suốt đời",
+      "en": "a lifetime; all one's life"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这件事我一辈子也忘不了。",
+      "pinyin": "Zhè jiàn shì wǒ yíbèizi yě wàng bù liǎo.",
+      "meaning": {
+        "vi": "Chuyện này cả đời tôi cũng không quên được.",
+        "en": "I will never forget this matter for the rest of my life."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1531",
+    "hanzi": "以便",
+    "pinyin": "yǐbiàn",
+    "meaning": {
+      "vi": "để tiện; để dễ bề",
+      "en": "so that; in order to; so as to"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请留下电话，以便我们联系你。",
+      "pinyin": "Qǐng liúxià diànhuà, yǐbiàn wǒmen liánxì nǐ.",
+      "meaning": {
+        "vi": "Xin hãy để lại số điện thoại để chúng tôi tiện liên hệ với bạn.",
+        "en": "Please leave your phone number so that we can contact you."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1532",
+    "hanzi": "遗产",
+    "pinyin": "yíchǎn",
+    "meaning": {
+      "vi": "di sản; tài sản thừa kế",
+      "en": "heritage; legacy; inheritance"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座古城是珍贵的历史遗产。",
+      "pinyin": "Zhè zuò gǔchéng shì zhēnguì de lìshǐ yíchǎn.",
+      "meaning": {
+        "vi": "Thành cổ này là một di sản lịch sử quý giá.",
+        "en": "This ancient town is a precious historical heritage."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1533",
+    "hanzi": "异常",
+    "pinyin": "yìcháng",
+    "meaning": {
+      "vi": "bất thường; khác thường; vô cùng",
+      "en": "abnormal; unusual; exceptionally"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今天的天气异常冷，记得加衣服。",
+      "pinyin": "Jīntiān de tiānqì yìcháng lěng, jìde jiā yīfu.",
+      "meaning": {
+        "vi": "Thời tiết hôm nay lạnh bất thường, nhớ mặc thêm áo nhé.",
+        "en": "The weather is unusually cold today; remember to put on more clothes."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1534",
+    "hanzi": "益处",
+    "pinyin": "yìchù",
+    "meaning": {
+      "vi": "lợi ích; điều có ích",
+      "en": "benefit; advantage; good"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每天散步对身体有很多益处。",
+      "pinyin": "Měitiān sànbù duì shēntǐ yǒu hěn duō yìchù.",
+      "meaning": {
+        "vi": "Đi bộ mỗi ngày có rất nhiều lợi ích cho sức khỏe.",
+        "en": "Walking every day has many benefits for the body."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1535",
+    "hanzi": "遗传",
+    "pinyin": "yíchuán",
+    "meaning": {
+      "vi": "di truyền",
+      "en": "inherit; pass on genetically; heredity"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他的大眼睛是遗传自妈妈的。",
+      "pinyin": "Tā de dà yǎnjing shì yíchuán zì māma de.",
+      "meaning": {
+        "vi": "Đôi mắt to của cậu bé là di truyền từ mẹ.",
+        "en": "His big eyes were inherited from his mother."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1536",
+    "hanzi": "一带",
+    "pinyin": "yídài",
+    "meaning": {
+      "vi": "khu vực; vùng quanh",
+      "en": "region; area; vicinity"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "湖边一带的风景特别美。",
+      "pinyin": "Húbiān yídài de fēngjǐng tèbié měi.",
+      "meaning": {
+        "vi": "Phong cảnh khu vực ven hồ đặc biệt đẹp.",
+        "en": "The scenery in the area around the lake is especially beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1537",
+    "hanzi": "一道",
+    "pinyin": "yídào",
+    "meaning": {
+      "vi": "cùng nhau",
+      "en": "together; along with"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "下课后我们一道去吃饭吧。",
+      "pinyin": "Xiàkè hòu wǒmen yídào qù chīfàn ba.",
+      "meaning": {
+        "vi": "Tan học chúng ta cùng nhau đi ăn cơm nhé.",
+        "en": "Let's go eat together after class."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1538",
+    "hanzi": "一帆风顺",
+    "pinyin": "yìfān-fēngshùn",
+    "meaning": {
+      "vi": "thuận buồm xuôi gió",
+      "en": "smooth sailing; go without a hitch"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "祝你新的一年工作一帆风顺。",
+      "pinyin": "Zhù nǐ xīn de yì nián gōngzuò yìfān-fēngshùn.",
+      "meaning": {
+        "vi": "Chúc bạn năm mới công việc thuận buồm xuôi gió.",
+        "en": "Wishing you smooth sailing in your work in the new year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1539",
+    "hanzi": "一贯",
+    "pinyin": "yíguàn",
+    "meaning": {
+      "vi": "nhất quán; trước sau như một",
+      "en": "consistent; always"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "认真负责是他一贯的做事态度。",
+      "pinyin": "Rènzhēn fùzé shì tā yíguàn de zuòshì tàidù.",
+      "meaning": {
+        "vi": "Nghiêm túc và có trách nhiệm là thái độ làm việc trước nay của anh ấy.",
+        "en": "Being serious and responsible is his consistent attitude toward work."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1540",
+    "hanzi": "疑惑",
+    "pinyin": "yíhuò",
+    "meaning": {
+      "vi": "nghi ngờ; thắc mắc; nghi hoặc",
+      "en": "doubt; puzzle; feel uncertain"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "听了他的解释，我解开了心中的疑惑。",
+      "pinyin": "Tīng le tā de jiěshì, wǒ jiěkāi le xīnzhōng de yíhuò.",
+      "meaning": {
+        "vi": "Nghe xong lời giải thích của anh ấy, tôi đã giải tỏa được thắc mắc trong lòng.",
+        "en": "After hearing his explanation, I cleared up the doubts in my mind."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1541",
+    "hanzi": "依旧",
+    "pinyin": "yījiù",
+    "meaning": {
+      "vi": "vẫn như cũ; vẫn còn",
+      "en": "as before; still"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "十年过去了，他依旧那么年轻。",
+      "pinyin": "Shí nián guòqù le, tā yījiù nàme niánqīng.",
+      "meaning": {
+        "vi": "Mười năm trôi qua rồi mà anh ấy vẫn trẻ trung như cũ.",
+        "en": "Ten years have passed, and he is still so young."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1542",
+    "hanzi": "一口气",
+    "pinyin": "yìkǒuqì",
+    "meaning": {
+      "vi": "một hơi; một mạch",
+      "en": "in one breath; at a stretch"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他一口气跑完了三公里。",
+      "pinyin": "Tā yìkǒuqì pǎowán le sān gōnglǐ.",
+      "meaning": {
+        "vi": "Anh ấy chạy một mạch hết ba cây số.",
+        "en": "He ran three kilometers in one go."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1543",
+    "hanzi": "依赖",
+    "pinyin": "yīlài",
+    "meaning": {
+      "vi": "phụ thuộc; dựa dẫm",
+      "en": "rely on; depend on"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "孩子不能什么事都依赖父母。",
+      "pinyin": "Háizi bù néng shénme shì dōu yīlài fùmǔ.",
+      "meaning": {
+        "vi": "Con cái không thể việc gì cũng dựa dẫm vào bố mẹ.",
+        "en": "Children cannot rely on their parents for everything."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1544",
+    "hanzi": "一流",
+    "pinyin": "yīliú",
+    "meaning": {
+      "vi": "hạng nhất; hàng đầu",
+      "en": "first-class; top-notch"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家饭店的服务是一流的。",
+      "pinyin": "Zhè jiā fàndiàn de fúwù shì yīliú de.",
+      "meaning": {
+        "vi": "Dịch vụ của nhà hàng này thuộc hạng nhất.",
+        "en": "The service at this restaurant is first-class."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1545",
+    "hanzi": "一律",
+    "pinyin": "yílǜ",
+    "meaning": {
+      "vi": "đồng loạt; tất cả không ngoại lệ",
+      "en": "uniformly; without exception; all"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "所有申请材料一律不退还。",
+      "pinyin": "Suǒyǒu shēnqǐng cáiliào yílǜ bú tuìhuán.",
+      "meaning": {
+        "vi": "Toàn bộ hồ sơ đăng ký đều không hoàn trả lại.",
+        "en": "All application materials will not be returned without exception."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1546",
+    "hanzi": "议论",
+    "pinyin": "yìlùn",
+    "meaning": {
+      "vi": "bàn tán; thảo luận; lời bàn tán",
+      "en": "discuss; talk about; comment"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大家都在议论昨天发生的事。",
+      "pinyin": "Dàjiā dōu zài yìlùn zuótiān fāshēng de shì.",
+      "meaning": {
+        "vi": "Mọi người đều đang bàn tán về chuyện xảy ra hôm qua.",
+        "en": "Everyone is talking about what happened yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1547",
+    "hanzi": "以免",
+    "pinyin": "yǐmiǎn",
+    "meaning": {
+      "vi": "để tránh; kẻo",
+      "en": "so as to avoid; lest; in case"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请把重要文件保存好，以免丢失。",
+      "pinyin": "Qǐng bǎ zhòngyào wénjiàn bǎocún hǎo, yǐmiǎn diūshī.",
+      "meaning": {
+        "vi": "Hãy lưu kỹ tài liệu quan trọng để tránh bị thất lạc.",
+        "en": "Please save important files properly so as to avoid losing them."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1548",
+    "hanzi": "移民",
+    "pinyin": "yímín",
+    "meaning": {
+      "vi": "di cư; nhập cư; người nhập cư",
+      "en": "immigrate; migrate; immigrant"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他们一家几年前移民到了加拿大。",
+      "pinyin": "Tāmen yì jiā jǐ nián qián yímín dào le Jiānádà.",
+      "meaning": {
+        "vi": "Cả nhà họ đã di cư sang Canada vài năm trước.",
+        "en": "Their family immigrated to Canada a few years ago."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1549",
+    "hanzi": "一模一样",
+    "pinyin": "yìmú-yíyàng",
+    "meaning": {
+      "vi": "giống hệt nhau",
+      "en": "exactly alike; identical"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这对双胞胎长得一模一样。",
+      "pinyin": "Zhè duì shuāngbāotāi zhǎng de yìmú-yíyàng.",
+      "meaning": {
+        "vi": "Cặp song sinh này trông giống hệt nhau.",
+        "en": "This pair of twins looks exactly alike."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1550",
+    "hanzi": "银",
+    "pinyin": "yín",
+    "meaning": {
+      "vi": "bạc; màu bạc",
+      "en": "silver"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她戴着一条漂亮的银项链。",
+      "pinyin": "Tā dàizhe yì tiáo piàoliang de yín xiàngliàn.",
+      "meaning": {
+        "vi": "Cô ấy đeo một sợi dây chuyền bạc rất đẹp.",
+        "en": "She is wearing a pretty silver necklace."
+      }
+    }
+  }
+]

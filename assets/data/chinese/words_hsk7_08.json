@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0351",
+    "hanzi": "不约而同",
+    "pinyin": "bùyuē'értóng",
+    "meaning": {
+      "vi": "không hẹn mà cùng",
+      "en": "to do the same thing without prior agreement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家听到笑话后不约而同地笑起来。",
+      "pinyin": "Dàjiā tīngdào xiàohua hòu bùyuē'értóng de xiào qǐlái.",
+      "meaning": {
+        "vi": "Nghe xong câu chuyện cười, mọi người không hẹn mà cùng bật cười.",
+        "en": "After hearing the joke, everyone laughed in unison."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0352",
+    "hanzi": "不折不扣",
+    "pinyin": "bùzhé-búkòu",
+    "meaning": {
+      "vi": "đích thực; hoàn toàn; đúng nghĩa",
+      "en": "out-and-out; thorough; to the letter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是一个不折不扣的篮球爱好者。",
+      "pinyin": "Tā shì yígè bùzhé-búkòu de lánqiú àihàozhě.",
+      "meaning": {
+        "vi": "Anh ấy là một người mê bóng rổ đích thực.",
+        "en": "He is a true, out-and-out basketball enthusiast."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0353",
+    "hanzi": "不正之风",
+    "pinyin": "búzhèngzhīfēng",
+    "meaning": {
+      "vi": "thói xấu; xu hướng không lành mạnh",
+      "en": "unhealthy trend; improper practice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "单位必须坚决纠正这种不正之风。",
+      "pinyin": "Dānwèi bìxū jiānjué jiūzhèng zhèzhǒng búzhèngzhīfēng.",
+      "meaning": {
+        "vi": "Cơ quan phải kiên quyết chấn chỉnh thói xấu này.",
+        "en": "The organization must firmly correct this unhealthy practice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0354",
+    "hanzi": "不知不觉",
+    "pinyin": "bùzhī-bùjué",
+    "meaning": {
+      "vi": "không hay không biết; vô tình",
+      "en": "unconsciously; before one knows it"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "聊着天，时间不知不觉就过去了。",
+      "pinyin": "Liáozhe tiān, shíjiān bùzhī-bùjué jiù guòqù le.",
+      "meaning": {
+        "vi": "Vừa trò chuyện, thời gian trôi qua lúc nào không hay.",
+        "en": "While chatting, time passed before we knew it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0355",
+    "hanzi": "不知所措",
+    "pinyin": "bùzhī-suǒcuò",
+    "meaning": {
+      "vi": "bối rối; không biết làm sao",
+      "en": "at a loss; bewildered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对突发情况，她一时不知所措。",
+      "pinyin": "Miànduì tūfā qíngkuàng, tā yìshí bùzhī-suǒcuò.",
+      "meaning": {
+        "vi": "Đối mặt với tình huống đột ngột, cô ấy nhất thời không biết làm sao.",
+        "en": "Faced with the sudden situation, she was momentarily at a loss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0356",
+    "hanzi": "补助",
+    "pinyin": "bǔzhù",
+    "meaning": {
+      "vi": "trợ cấp; hỗ trợ tài chính",
+      "en": "subsidy; allowance; to subsidize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司每个月都会给员工发放餐费补助。",
+      "pinyin": "Gōngsī měi gè yuè dōu huì gěi yuángōng fāfàng cānfèi bǔzhù.",
+      "meaning": {
+        "vi": "Công ty mỗi tháng đều phát trợ cấp tiền ăn cho nhân viên.",
+        "en": "The company gives employees a meal allowance every month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0357",
+    "hanzi": "捕捉",
+    "pinyin": "bǔzhuō",
+    "meaning": {
+      "vi": "bắt lấy; chộp được; nắm bắt",
+      "en": "to capture; to catch; to seize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "摄影师敏锐地捕捉到了精彩的瞬间。",
+      "pinyin": "Shèyǐngshī mǐnruì de bǔzhuōdàole jīngcǎi de shùnjiān.",
+      "meaning": {
+        "vi": "Nhiếp ảnh gia nhạy bén nắm bắt được khoảnh khắc tuyệt vời.",
+        "en": "The photographer keenly captured the wonderful moment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0358",
+    "hanzi": "裁",
+    "pinyin": "cái",
+    "meaning": {
+      "vi": "cắt; cắt may; cắt bỏ",
+      "en": "to cut; to tailor; to reduce"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她用剪刀把彩纸裁成两个正方形。",
+      "pinyin": "Tā yòng jiǎndāo bǎ cǎizhǐ cáichéng liǎng gè zhèngfāngxíng.",
+      "meaning": {
+        "vi": "Cô ấy dùng kéo cắt giấy màu thành hai hình vuông.",
+        "en": "She used scissors to cut the colored paper into two squares."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0359",
+    "hanzi": "采",
+    "pinyin": "cǎi",
+    "meaning": {
+      "vi": "hái; thu thập; chọn lấy",
+      "en": "to pick; to gather; to collect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们在花园里采了很多野花。",
+      "pinyin": "Háizimen zài huāyuán lǐ cǎile hěn duō yěhuā.",
+      "meaning": {
+        "vi": "Lũ trẻ hái được rất nhiều hoa dại trong vườn.",
+        "en": "The children picked many wildflowers in the garden."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0360",
+    "hanzi": "裁定",
+    "pinyin": "cáidìng",
+    "meaning": {
+      "vi": "phán định; ra quyết định (theo quy định pháp luật)",
+      "en": "ruling; to rule; to adjudicate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法院最终裁定这份合同无效。",
+      "pinyin": "Fǎyuàn zuìzhōng cáidìng zhè fèn hétong wúxiào.",
+      "meaning": {
+        "vi": "Tòa án cuối cùng phán định bản hợp đồng này vô hiệu.",
+        "en": "The court finally ruled that this contract was invalid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0361",
+    "hanzi": "裁缝",
+    "pinyin": "cáifeng",
+    "meaning": {
+      "vi": "thợ may",
+      "en": "tailor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我把新裤子拿去请裁缝改短一点。",
+      "pinyin": "Wǒ bǎ xīn kùzi náqù qǐng cáifeng gǎi duǎn yìdiǎn.",
+      "meaning": {
+        "vi": "Tôi mang chiếc quần mới đi nhờ thợ may cắt ngắn một chút.",
+        "en": "I took my new pants to a tailor to have them shortened a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0362",
+    "hanzi": "才干",
+    "pinyin": "cáigàn",
+    "meaning": {
+      "vi": "tài năng; năng lực",
+      "en": "ability; capability; talent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人在新岗位上发挥了才干。",
+      "pinyin": "Niánqīngrén zài xīn gǎngwèi shàng fāhuīle cáigàn.",
+      "meaning": {
+        "vi": "Người trẻ đã phát huy được tài năng ở vị trí mới.",
+        "en": "The young person demonstrated their talent in the new role."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0363",
+    "hanzi": "财经",
+    "pinyin": "cáijīng",
+    "meaning": {
+      "vi": "tài chính và kinh tế",
+      "en": "finance and economics"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸每天早上都会看财经新闻。",
+      "pinyin": "Bàba měitiān zǎoshang dōu huì kàn cáijīng xīnwén.",
+      "meaning": {
+        "vi": "Bố tôi sáng nào cũng xem tin tức tài chính - kinh tế.",
+        "en": "Dad reads financial and economic news every morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0364",
+    "hanzi": "裁决",
+    "pinyin": "cáijué",
+    "meaning": {
+      "vi": "ra phán quyết; phán quyết",
+      "en": "to adjudicate; verdict; ruling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "仲裁委员会很快作出了公正裁决。",
+      "pinyin": "Zhòngcái wěiyuánhuì hěn kuài zuòchūle gōngzhèng cáijué.",
+      "meaning": {
+        "vi": "Hội đồng trọng tài đã nhanh chóng đưa ra phán quyết công bằng.",
+        "en": "The arbitration committee quickly issued a fair ruling."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0365",
+    "hanzi": "采矿",
+    "pinyin": "cǎikuàng",
+    "meaning": {
+      "vi": "khai thác mỏ",
+      "en": "mining; to mine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地严格禁止任何非法采矿活动。",
+      "pinyin": "Dāngdì yángé jìnzhǐ rènhé fēifǎ cǎikuàng huódòng.",
+      "meaning": {
+        "vi": "Địa phương nghiêm cấm mọi hoạt động khai thác mỏ trái phép.",
+        "en": "The local authorities strictly ban any illegal mining activities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0366",
+    "hanzi": "财力",
+    "pinyin": "cáilì",
+    "meaning": {
+      "vi": "tiềm lực tài chính; khả năng tài chính",
+      "en": "financial resources; financial capacity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司目前没有足够的财力扩建工厂。",
+      "pinyin": "Gōngsī mùqián méiyǒu zúgòu de cáilì kuòjiàn gōngchǎng.",
+      "meaning": {
+        "vi": "Hiện tại công ty không đủ tiềm lực tài chính để mở rộng nhà máy.",
+        "en": "The company currently lacks sufficient financial resources to expand the factory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0367",
+    "hanzi": "猜想",
+    "pinyin": "cāixiǎng",
+    "meaning": {
+      "vi": "phỏng đoán; đoán chừng",
+      "en": "to guess; to suppose; conjecture"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的解释听起来纯属个人猜想。",
+      "pinyin": "Tā de jiěshì tīngqǐlái chúnshǔ gèrén cāixiǎng.",
+      "meaning": {
+        "vi": "Lời giải thích của anh ấy nghe hoàn toàn chỉ là phỏng đoán cá nhân.",
+        "en": "His explanation sounds purely like personal conjecture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0368",
+    "hanzi": "菜肴",
+    "pinyin": "càiyáo",
+    "meaning": {
+      "vi": "món ăn (cách nói trang trọng)",
+      "en": "dishes; food (formal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "桌上摆满了色香味俱全的菜肴。",
+      "pinyin": "Zhuōshàng bǎimǎnle sèxiāngwèi jùquán de càiyáo.",
+      "meaning": {
+        "vi": "Trên bàn bày đầy những món ăn đủ sắc, hương và vị.",
+        "en": "The table was full of dishes rich in color, aroma, and flavor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0369",
+    "hanzi": "裁员",
+    "pinyin": "cáiyuán",
+    "meaning": {
+      "vi": "cắt giảm nhân sự; sa thải bớt nhân viên",
+      "en": "to lay off staff; to downsize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了降低成本，公司决定开始裁员。",
+      "pinyin": "Wèile jiàngdī chéngběn, gōngsī juédìng kāishǐ cáiyuán.",
+      "meaning": {
+        "vi": "Để giảm chi phí, công ty quyết định bắt đầu cắt giảm nhân sự.",
+        "en": "To reduce costs, the company decided to begin laying off staff."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0370",
+    "hanzi": "采摘",
+    "pinyin": "cǎizhāi",
+    "meaning": {
+      "vi": "hái (trái cây, rau củ, hoa)",
+      "en": "to pick; to pluck"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我们去郊区农场采摘草莓。",
+      "pinyin": "Zhōumò wǒmen qù jiāoqū nóngchǎng cǎizhāi cǎoméi.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi đi nông trại ngoại ô hái dâu tây.",
+        "en": "On the weekend we went to a suburban farm to pick strawberries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0371",
+    "hanzi": "财政",
+    "pinyin": "cáizhèng",
+    "meaning": {
+      "vi": "tài chính công; ngân sách nhà nước",
+      "en": "public finance; fiscal affairs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府公布了今年的财政预算报告。",
+      "pinyin": "Zhèngfǔ gōngbùle jīnnián de cáizhèng yùsuàn bàogào.",
+      "meaning": {
+        "vi": "Chính phủ đã công bố báo cáo ngân sách tài chính năm nay.",
+        "en": "The government released this year's fiscal budget report."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0372",
+    "hanzi": "残",
+    "pinyin": "cán",
+    "meaning": {
+      "vi": "còn sót; tàn; hư hại; tàn phá",
+      "en": "incomplete; remaining; cruel; damaged"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一场大雨过后，地上只剩几片残花。",
+      "pinyin": "Yìchǎng dàyǔ guòhòu, dìshàng zhǐ shèng jǐ piàn cánhuā.",
+      "meaning": {
+        "vi": "Sau một trận mưa lớn, trên đất chỉ còn lại vài cánh hoa tàn.",
+        "en": "After a heavy rain, only a few fallen petals remained on the ground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0373",
+    "hanzi": "惨",
+    "pinyin": "cǎn",
+    "meaning": {
+      "vi": "thảm; bi thảm; thê thảm",
+      "en": "miserable; tragic; terrible"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他这次考试考得很惨，非常难过。",
+      "pinyin": "Tā zhè cì kǎoshì kǎo de hěn cǎn, fēicháng nánguò.",
+      "meaning": {
+        "vi": "Lần thi này cậu ấy làm bài thê thảm, rất buồn bã.",
+        "en": "He did terribly on this exam and felt very sad."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0374",
+    "hanzi": "惨白",
+    "pinyin": "cǎnbái",
+    "meaning": {
+      "vi": "trắng bệch; tái mét",
+      "en": "deathly pale; ghastly white"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到坏消息，他的脸色变得惨白。",
+      "pinyin": "Tīngdào huài xiāoxi, tā de liǎnsè biànde cǎnbái.",
+      "meaning": {
+        "vi": "Nghe tin xấu, sắc mặt anh ấy trở nên trắng bệch.",
+        "en": "Upon hearing the bad news, his face turned deathly pale."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0375",
+    "hanzi": "舱",
+    "pinyin": "cāng",
+    "meaning": {
+      "vi": "khoang (tàu, máy bay)",
+      "en": "cabin; hold (of a ship or plane)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "飞机降落后，乘客依次走出机舱。",
+      "pinyin": "Fēijī jiàngluò hòu, chéngkè yīcì zǒuchū jīcāng.",
+      "meaning": {
+        "vi": "Sau khi máy bay hạ cánh, hành khách lần lượt bước ra khỏi khoang máy bay.",
+        "en": "After the plane landed, passengers exited the cabin one by one."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0376",
+    "hanzi": "苍白",
+    "pinyin": "cāngbái",
+    "meaning": {
+      "vi": "nhợt nhạt; xanh xao; yếu ớt (lý lẽ)",
+      "en": "pale; wan; weak (argument)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "生病好几天，她的面色看起来很苍白。",
+      "pinyin": "Shēngbìng hǎo jǐ tiān, tā de miànsè kànqǐlái hěn cāngbái.",
+      "meaning": {
+        "vi": "Ốm mấy ngày liền, sắc mặt cô ấy trông rất nhợt nhạt.",
+        "en": "After being sick for several days, her face looked very pale."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0377",
+    "hanzi": "仓促",
+    "pinyin": "cāngcù",
+    "meaning": {
+      "vi": "vội vàng; gấp gáp",
+      "en": "hasty; hurried; rushed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为准备仓促，演讲效果不太理想。",
+      "pinyin": "Yīnwèi zhǔnbèi cāngcù, yǎnjiǎng xiàoguǒ bú tài lǐxiǎng.",
+      "meaning": {
+        "vi": "Vì chuẩn bị vội vàng nên hiệu quả bài phát biểu không được lý tưởng.",
+        "en": "Because the preparation was hasty, the speech did not go very well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0378",
+    "hanzi": "藏匿",
+    "pinyin": "cángnì",
+    "meaning": {
+      "vi": "ẩn náu; giấu kín; che giấu",
+      "en": "to hide; to conceal; to go into hiding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警察在空房子里找到了藏匿的财物。",
+      "pinyin": "Jǐngchá zài kōng fángzi lǐ zhǎodàole cángnì de cáiwù.",
+      "meaning": {
+        "vi": "Cảnh sát tìm thấy tài sản bị giấu trong căn nhà trống.",
+        "en": "The police found the hidden valuables inside the empty house."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0379",
+    "hanzi": "藏品",
+    "pinyin": "cángpǐn",
+    "meaning": {
+      "vi": "hiện vật sưu tầm; đồ sưu tập",
+      "en": "collection item; collectible; exhibit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家博物馆展出了一批珍贵的藏品。",
+      "pinyin": "Zhè jiā bówùguǎn zhǎnchūle yìpī zhēnguì de cángpǐn.",
+      "meaning": {
+        "vi": "Bảo tàng này đã trưng bày một loạt hiện vật sưu tầm quý giá.",
+        "en": "This museum displayed a batch of precious collection items."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0380",
+    "hanzi": "沧桑",
+    "pinyin": "cāngsāng",
+    "meaning": {
+      "vi": "thăng trầm; biến đổi lớn theo thời gian",
+      "en": "vicissitudes of life; great changes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的一生历经沧桑，故事令人感动。",
+      "pinyin": "Tā de yìshēng lìjīng cāngsāng, gùshi lìng rén gǎndòng.",
+      "meaning": {
+        "vi": "Cả đời ông trải qua nhiều thăng trầm, câu chuyện khiến người ta xúc động.",
+        "en": "He experienced great vicissitudes in his life, and his story is deeply moving."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0381",
+    "hanzi": "藏身",
+    "pinyin": "cángshēn",
+    "meaning": {
+      "vi": "ẩn thân; trú ẩn; lẩn trốn",
+      "en": "to hide oneself; to take refuge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小狐狸跑进树林里寻找藏身之处。",
+      "pinyin": "Xiǎo húli pǎojìn shùlín lǐ xúnzhǎo cángshēn zhī chù.",
+      "meaning": {
+        "vi": "Con cáo nhỏ chạy vào rừng tìm chỗ ẩn thân.",
+        "en": "The little fox ran into the woods looking for a hiding place."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0382",
+    "hanzi": "苍蝇",
+    "pinyin": "cāngying",
+    "meaning": {
+      "vi": "con ruồi",
+      "en": "housefly; fly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天的厨房里经常有几只苍蝇。",
+      "pinyin": "Xiàtiān de chúfáng lǐ jīngcháng yǒu jǐ zhī cāngying.",
+      "meaning": {
+        "vi": "Mùa hè trong bếp thường có vài con ruồi.",
+        "en": "In summer, there are often a few flies in the kitchen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0383",
+    "hanzi": "参见",
+    "pinyin": "cānjiàn",
+    "meaning": {
+      "vi": "xem thêm; tham khảo",
+      "en": "see; refer to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "更多详细内容，请参见本书附录。",
+      "pinyin": "Gèng duō xiángxì nèiróng, qǐng cānjiàn běnshū fùlù.",
+      "meaning": {
+        "vi": "Để biết thêm nội dung chi tiết, vui lòng xem thêm phụ lục sách này.",
+        "en": "For more detailed content, please refer to the appendix of this book."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0384",
+    "hanzi": "残酷",
+    "pinyin": "cánkù",
+    "meaning": {
+      "vi": "tàn nhẫn; khốc liệt; nghiệt ngã",
+      "en": "cruel; brutal; harsh"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不得不面对这个残酷的现实。",
+      "pinyin": "Wǒmen bùdébù miànduì zhège cánkù de xiànshí.",
+      "meaning": {
+        "vi": "Chúng ta buộc phải đối mặt với hiện thực nghiệt ngã này.",
+        "en": "We have no choice but to face this harsh reality."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0385",
+    "hanzi": "惭愧",
+    "pinyin": "cánkuì",
+    "meaning": {
+      "vi": "xấu hổ; áy náy; hổ thẹn",
+      "en": "ashamed; embarrassed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "想起自己犯的错，他感到十分惭愧。",
+      "pinyin": "Xiǎngqǐ zìjǐ fàn de cuò, tā gǎndào shífēn cánkuì.",
+      "meaning": {
+        "vi": "Nhớ lại lỗi mình đã mắc, anh ấy cảm thấy vô cùng hổ thẹn.",
+        "en": "Thinking of the mistake he made, he felt deeply ashamed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0386",
+    "hanzi": "灿烂",
+    "pinyin": "cànlàn",
+    "meaning": {
+      "vi": "rực rỡ; tươi sáng",
+      "en": "bright; radiant; splendid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清晨，灿烂的阳光洒满了房间。",
+      "pinyin": "Qīngchén, cànlàn de yángguāng sǎmǎnle fángjiān.",
+      "meaning": {
+        "vi": "Sáng sớm, ánh nắng rực rỡ chiếu ngập căn phòng.",
+        "en": "In the early morning, bright sunlight filled the room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0387",
+    "hanzi": "残留",
+    "pinyin": "cánliú",
+    "meaning": {
+      "vi": "còn sót lại; tồn dư",
+      "en": "to remain; residual"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "桌上还残留着淡淡的茶香味。",
+      "pinyin": "Zhuōshàng hái cánliúzhe dàndàn de cháxiāngwèi.",
+      "meaning": {
+        "vi": "Trên bàn vẫn còn phảng phất mùi trà thơm nhẹ.",
+        "en": "A faint scent of tea still lingered on the table."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0388",
+    "hanzi": "参谋",
+    "pinyin": "cānmóu",
+    "meaning": {
+      "vi": "tham mưu; cố vấn; góp ý",
+      "en": "staff officer; advisor; to advise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "想换新工作，你能帮我当个参谋吗？",
+      "pinyin": "Xiǎng huàn xīn gōngzuò, nǐ néng bāng wǒ dāng gè cānmóu ma?",
+      "meaning": {
+        "vi": "Tôi muốn đổi công việc mới, bạn có thể làm cố vấn giúp tôi không?",
+        "en": "I want to switch to a new job; can you be an advisor for me?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_0389",
+    "hanzi": "残缺",
+    "pinyin": "cánquē",
+    "meaning": {
+      "vi": "thiếu hụt; sứt mẻ; không nguyên vẹn",
+      "en": "incomplete; defective; fragmented"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本古书虽然残缺，但依然很珍贵。",
+      "pinyin": "Zhè běn gǔshū suīrán cánquē, dàn yīrán hěn zhēnguì.",
+      "meaning": {
+        "vi": "Cuốn sách cổ này tuy không nguyên vẹn nhưng vẫn rất quý giá.",
+        "en": "Although this ancient book is incomplete, it is still very precious."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0390",
+    "hanzi": "残忍",
+    "pinyin": "cánrěn",
+    "meaning": {
+      "vi": "tàn nhẫn; độc ác",
+      "en": "cruel; ruthless; merciless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "伤害无辜动物的行为非常残忍。",
+      "pinyin": "Shānghài wúgū dòngwù de xíngwéi fēicháng cánrěn.",
+      "meaning": {
+        "vi": "Hành vi làm hại động vật vô tội là rất tàn nhẫn.",
+        "en": "Harming innocent animals is very cruel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0391",
+    "hanzi": "惨痛",
+    "pinyin": "cǎntòng",
+    "meaning": {
+      "vi": "đau đớn thê thảm; đau xót sâu sắc",
+      "en": "bitter; painful; tragic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次失败给我们留下了惨痛的教训。",
+      "pinyin": "Zhè cì shībài gěi wǒmen liúxiàle cǎntòng de jiàoxùn.",
+      "meaning": {
+        "vi": "Thất bại lần này đã để lại cho chúng tôi bài học đau xót.",
+        "en": "This failure left us with a bitter lesson."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0392",
+    "hanzi": "参照",
+    "pinyin": "cānzhào",
+    "meaning": {
+      "vi": "tham chiếu; đối chiếu; dựa theo",
+      "en": "to refer to; to consult; in reference to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新方案可以参照去年的标准来执行。",
+      "pinyin": "Xīn fāng'àn kěyǐ cānzhào qùnián de biāozhǔn lái zhíxíng.",
+      "meaning": {
+        "vi": "Phương án mới có thể tham chiếu tiêu chuẩn năm ngoái để thực hiện.",
+        "en": "The new plan can be implemented by referring to last year's standards."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0393",
+    "hanzi": "惨重",
+    "pinyin": "cǎnzhòng",
+    "meaning": {
+      "vi": "nặng nề; thảm khốc",
+      "en": "heavy; disastrous; grievous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那场台风造成了惨重的经济损失。",
+      "pinyin": "Nà chǎng táifēng zàochéngle cǎnzhòng de jīngjì sǔnshī.",
+      "meaning": {
+        "vi": "Trận bão đó đã gây ra thiệt hại kinh tế nặng nề.",
+        "en": "That typhoon caused heavy economic losses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0394",
+    "hanzi": "草案",
+    "pinyin": "cǎo'àn",
+    "meaning": {
+      "vi": "dự thảo; bản thảo văn bản",
+      "en": "draft (of a law, plan, or resolution)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "专家们正在讨论这份法律草案。",
+      "pinyin": "Zhuānjiāmen zhèngzài tǎolùn zhè fèn fǎlǜ cǎo'àn.",
+      "meaning": {
+        "vi": "Các chuyên gia đang thảo luận về bản dự thảo luật này.",
+        "en": "The experts are discussing this draft law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0395",
+    "hanzi": "草丛",
+    "pinyin": "cǎocóng",
+    "meaning": {
+      "vi": "bụi cỏ; đám cỏ rậm",
+      "en": "clump of grass; bushes; thicket"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一只小野兔迅速钻进了路边的草丛。",
+      "pinyin": "Yìzhī xiǎo yětù xùnsù zuānjìnle lùbiān de cǎocóng.",
+      "meaning": {
+        "vi": "Một con thỏ rừng nhỏ nhanh chóng chui vào bụi cỏ ven đường.",
+        "en": "A little wild rabbit quickly slipped into the grass by the roadside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0396",
+    "hanzi": "操控",
+    "pinyin": "cāokòng",
+    "meaning": {
+      "vi": "điều khiển; thao túng",
+      "en": "to control; to operate; to manipulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他熟练地操控着这台无人机。",
+      "pinyin": "Tā shúliàn de cāokòngzhe zhè tái wúrénjī.",
+      "meaning": {
+        "vi": "Anh ấy điều khiển thành thạo chiếc máy bay không người lái này.",
+        "en": "He skillfully operated this drone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0397",
+    "hanzi": "操劳",
+    "pinyin": "cāoláo",
+    "meaning": {
+      "vi": "vất vả lo toan; lao tâm khổ tứ",
+      "en": "to work hard; to toil and worry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈为了这个家日夜操劳。",
+      "pinyin": "Māma wèile zhège jiā rìyè cāoláo.",
+      "meaning": {
+        "vi": "Mẹ vì gia đình này mà ngày đêm vất vả lo toan.",
+        "en": "Mom works hard day and night taking care of this family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0398",
+    "hanzi": "操练",
+    "pinyin": "cāoliàn",
+    "meaning": {
+      "vi": "luyện tập; thao luyện",
+      "en": "to drill; to practice (military or skills)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "战士们每天清晨都在操场上操练。",
+      "pinyin": "Zhànshìmen měitiān qīngchén dōu zài cāochǎng shàng cāoliàn.",
+      "meaning": {
+        "vi": "Mỗi sáng sớm các chiến sĩ đều luyện tập trên thao trường.",
+        "en": "The soldiers drill on the training ground every early morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0399",
+    "hanzi": "草坪",
+    "pinyin": "cǎopíng",
+    "meaning": {
+      "vi": "bãi cỏ; thảm cỏ",
+      "en": "lawn; turf"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公园的草坪上有很多人在晒太阳。",
+      "pinyin": "Gōngyuán de cǎopíng shàng yǒu hěn duō rén zài shài tàiyáng.",
+      "meaning": {
+        "vi": "Trên bãi cỏ công viên có rất nhiều người đang phơi nắng.",
+        "en": "Many people are sunbathing on the park lawn."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0400",
+    "hanzi": "草率",
+    "pinyin": "cǎoshuài",
+    "meaning": {
+      "vi": "qua loa; cẩu thả; vội vã",
+      "en": "careless; rash; sloppy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这么重要的事，千万不能草率决定。",
+      "pinyin": "Zhème zhòngyào de shì, qiānwàn bù néng cǎoshuài juédìng.",
+      "meaning": {
+        "vi": "Chuyện quan trọng như vậy, tuyệt đối không được quyết định qua loa.",
+        "en": "Never make a rash decision about something this important."
+      }
+    }
+  }
+]

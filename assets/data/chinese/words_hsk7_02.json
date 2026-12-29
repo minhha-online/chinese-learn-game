@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0051",
+    "hanzi": "拜会",
+    "pinyin": "bàihuì",
+    "meaning": {
+      "vi": "viếng thăm, đến thăm (trang trọng)",
+      "en": "to pay a formal visit to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "主任明天要去拜会一位重要客户。",
+      "pinyin": "Zhǔrèn míngtiān yào qù bàihuì yí wèi zhòngyào kèhù.",
+      "meaning": {
+        "vi": "Trưởng phòng ngày mai sẽ đi thăm một khách hàng quan trọng.",
+        "en": "The director is going to pay a formal visit to an important client tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0052",
+    "hanzi": "拜见",
+    "pinyin": "bàijiàn",
+    "meaning": {
+      "vi": "yết kiến, đến chào (bề trên, sư phụ)",
+      "en": "to pay a respectful call on (an elder or master)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他特意带了茶叶去拜见老教授。",
+      "pinyin": "Tā tèyì dài le cháyè qù bàijiàn lǎo jiàoshòu.",
+      "meaning": {
+        "vi": "Anh ấy đặc biệt mang theo trà đến thăm vị giáo sư lớn tuổi.",
+        "en": "He specially brought tea to pay his respects to the old professor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0053",
+    "hanzi": "百科全书",
+    "pinyin": "bǎikē quánshū",
+    "meaning": {
+      "vi": "bách khoa toàn thư",
+      "en": "encyclopedia"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到不懂的问题，他总爱查百科全书。",
+      "pinyin": "Yùdào bù dǒng de wèntí, tā zǒng ài chá bǎikē quánshū.",
+      "meaning": {
+        "vi": "Gặp vấn đề chưa hiểu, cậu ấy luôn thích tra bách khoa toàn thư.",
+        "en": "Whenever he runs into something he doesn't know, he likes to check the encyclopedia."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0054",
+    "hanzi": "摆平",
+    "pinyin": "bǎipíng",
+    "meaning": {
+      "vi": "giải quyết ổn thỏa, dàn xếp xong",
+      "en": "to settle; to smooth over; to sort out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别担心，这件事我能帮你摆平。",
+      "pinyin": "Bié dānxīn, zhè jiàn shì wǒ néng bāng nǐ bǎipíng.",
+      "meaning": {
+        "vi": "Đừng lo, chuyện này tôi có thể giúp bạn giải quyết ổn thỏa.",
+        "en": "Don't worry, I can help you sort this matter out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0055",
+    "hanzi": "摆设",
+    "pinyin": "bǎishe",
+    "meaning": {
+      "vi": "đồ trưng bày; vật chỉ để làm cảnh",
+      "en": "ornament; decoration; something purely for show"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个花瓶既实用又是一件好摆设。",
+      "pinyin": "Zhège huāpíng jì shíyòng yòu shì yí jiàn hǎo bǎishe.",
+      "meaning": {
+        "vi": "Chiếc lọ hoa này vừa thiết thực lại vừa là món đồ trưng bày đẹp.",
+        "en": "This vase is both practical and a nice decorative piece."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0056",
+    "hanzi": "柏树",
+    "pinyin": "bǎishù",
+    "meaning": {
+      "vi": "cây bách",
+      "en": "cypress tree"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公园大门两旁种着几棵古柏树。",
+      "pinyin": "Gōngyuán dàmén liǎngpáng zhòngzhe jǐ kē gǔ bǎishù.",
+      "meaning": {
+        "vi": "Hai bên cổng công viên có trồng mấy cây bách cổ thụ.",
+        "en": "Several ancient cypress trees stand on both sides of the park gate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0057",
+    "hanzi": "拜托",
+    "pinyin": "bàituō",
+    "meaning": {
+      "vi": "nhờ vả, làm phiền",
+      "en": "to ask a favor; please; to entrust"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我明天出差，小狗就拜托你照顾了。",
+      "pinyin": "Wǒ míngtiān chūchāi, xiǎogǒu jiù bàituō nǐ zhàogù le.",
+      "meaning": {
+        "vi": "Ngày mai tôi đi công tác, chú chó nhỏ nhờ bạn chăm sóc nhé.",
+        "en": "I'm leaving on a business trip tomorrow; please take care of my puppy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0058",
+    "hanzi": "巴结",
+    "pinyin": "bājie",
+    "meaning": {
+      "vi": "nịnh nọt, lấy lòng",
+      "en": "to curry favor with; to flatter; to fawn on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他性格直爽，从不去巴结上司。",
+      "pinyin": "Tā xìnggé zhíshuǎng, cóng bú qù bājie shàngsi.",
+      "meaning": {
+        "vi": "Anh ấy tính tình thẳng thắn, chẳng bao giờ nịnh nọt cấp trên.",
+        "en": "He has a straightforward personality and never sucks up to his boss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0059",
+    "hanzi": "罢了",
+    "pinyin": "bàle",
+    "meaning": {
+      "vi": "thôi, chỉ vậy thôi (trợ từ cuối câu)",
+      "en": "that's all; nothing more (sentence-final particle)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别生气了，他只是开个玩笑罢了。",
+      "pinyin": "Bié shēngqì le, tā zhǐshì kāi ge wánxiào bàle.",
+      "meaning": {
+        "vi": "Đừng giận nữa, anh ấy chỉ nói đùa chút thôi.",
+        "en": "Don't be angry; he was just joking, that's all."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0060",
+    "hanzi": "芭蕾",
+    "pinyin": "bālěi",
+    "meaning": {
+      "vi": "múa ba lê",
+      "en": "ballet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "女儿从五岁就开始学习跳芭蕾。",
+      "pinyin": "Nǚ'ér cóng wǔ suì jiù kāishǐ xuéxí tiào bālěi.",
+      "meaning": {
+        "vi": "Con gái tôi bắt đầu học múa ba lê từ năm lên năm tuổi.",
+        "en": "My daughter started learning ballet at the age of five."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0061",
+    "hanzi": "罢免",
+    "pinyin": "bàmiǎn",
+    "meaning": {
+      "vi": "bãi nhiệm, miễn nhiệm chức vụ",
+      "en": "to remove from office; to dismiss; to recall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为失职，那位官员被依法罢免了。",
+      "pinyin": "Yīnwèi shīzhí, nà wèi guānyuán bèi yīfǎ bàmiǎn le.",
+      "meaning": {
+        "vi": "Vì tắc trách, vị quan chức đó đã bị bãi nhiệm theo pháp luật.",
+        "en": "Due to dereliction of duty, the official was removed from office according to law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0062",
+    "hanzi": "扮",
+    "pinyin": "bàn",
+    "meaning": {
+      "vi": "đóng vai, hóa trang, giả dạng",
+      "en": "to play the role of; to dress up as; to disguise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在这部话剧里，他扮成了一位老医生。",
+      "pinyin": "Zài zhè bù huàjù lǐ, tā bànchéng le yí wèi lǎo yīshēng.",
+      "meaning": {
+        "vi": "Trong vở kịch nói này, anh ấy hóa trang thành một bác sĩ lớn tuổi.",
+        "en": "In this stage play, he dressed up as an elderly doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0063",
+    "hanzi": "伴",
+    "pinyin": "bàn",
+    "meaning": {
+      "vi": "bạn đồng hành; đi cùng, bầu bạn",
+      "en": "companion; to accompany"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "漫长的旅途有音乐相伴就不无聊。",
+      "pinyin": "Màncháng de lǚtú yǒu yīnyuè xiāngbàn jiù bù wúliáo.",
+      "meaning": {
+        "vi": "Chuyến đi dài có âm nhạc bầu bạn thì không thấy chán.",
+        "en": "A long journey isn't boring with music to keep you company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0064",
+    "hanzi": "拌",
+    "pinyin": "bàn",
+    "meaning": {
+      "vi": "trộn, trộn đều",
+      "en": "to mix; to toss (a salad)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "放点儿醋和香油，把黄瓜拌均匀。",
+      "pinyin": "Fàng diǎnr cù hé xiāngyóu, bǎ huángguā bàn jūnyún.",
+      "meaning": {
+        "vi": "Cho chút giấm và dầu mè rồi trộn đều dưa chuột lên.",
+        "en": "Add some vinegar and sesame oil, then toss the cucumbers evenly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0065",
+    "hanzi": "绊",
+    "pinyin": "bàn",
+    "meaning": {
+      "vi": "vấp, làm vấp ngã; cản trở",
+      "en": "to trip; to stumble; to hinder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她跑得太快，差点儿被石头绊倒。",
+      "pinyin": "Tā pǎo de tài kuài, chàdiǎnr bèi shítou bàndǎo.",
+      "meaning": {
+        "vi": "Cô ấy chạy nhanh quá, suýt nữa bị hòn đá làm vấp ngã.",
+        "en": "She ran too fast and nearly tripped over a stone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0066",
+    "hanzi": "扳",
+    "pinyin": "bān",
+    "meaning": {
+      "vi": "bẻ, kéo, gạt (cần, tay nắm)",
+      "en": "to pull; to turn; to bend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "兄弟俩晚上经常一起比赛扳手腕。",
+      "pinyin": "Xiōngdì liǎ wǎnshang jīngcháng yìqǐ bǐsài bān shǒuwàn.",
+      "meaning": {
+        "vi": "Hai anh em buổi tối thường cùng nhau thi vật tay.",
+        "en": "The two brothers often arm-wrestle each other in the evening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0067",
+    "hanzi": "半边天",
+    "pinyin": "bànbiāntiān",
+    "meaning": {
+      "vi": "một nửa bầu trời (ví vai trò to lớn của phụ nữ)",
+      "en": "half the sky (referring to women's role in society)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现代女性在职场上撑起了半边天。",
+      "pinyin": "Xiàndài nǚxìng zài zhíchǎng shàng chēngqǐ le bànbiāntiān.",
+      "meaning": {
+        "vi": "Phụ nữ hiện đại đã gánh vác một nửa bầu trời nơi công sở.",
+        "en": "Modern women hold up half the sky in the workplace."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0068",
+    "hanzi": "颁布",
+    "pinyin": "bānbù",
+    "meaning": {
+      "vi": "ban hành, ban bố (luật, lệnh)",
+      "en": "to promulgate; to issue; to enact (laws)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "国家最近颁布了一项新的环保法规。",
+      "pinyin": "Guójiā zuìjìn bānbù le yí xiàng xīn de huánbǎo fǎguī.",
+      "meaning": {
+        "vi": "Nhà nước gần đây đã ban hành một quy định mới về bảo vệ môi trường.",
+        "en": "The government recently issued a new environmental protection regulation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0069",
+    "hanzi": "半岛",
+    "pinyin": "bàndǎo",
+    "meaning": {
+      "vi": "bán đảo",
+      "en": "peninsula"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们计划暑假去山东半岛旅游。",
+      "pinyin": "Wǒmen jìhuà shǔjià qù Shāndōng Bàndǎo lǚyóu.",
+      "meaning": {
+        "vi": "Chúng tôi dự định nghỉ hè sẽ đi du lịch bán đảo Sơn Đông.",
+        "en": "We plan to travel to the Shandong Peninsula during summer vacation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0070",
+    "hanzi": "半导体",
+    "pinyin": "bàndǎotǐ",
+    "meaning": {
+      "vi": "chất bán dẫn",
+      "en": "semiconductor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "半导体技术的发展推动了手机更新。",
+      "pinyin": "Bàndǎotǐ jìshù de fāzhǎn tuīdòng le shǒujī gēngxīn.",
+      "meaning": {
+        "vi": "Sự phát triển của công nghệ bán dẫn thúc đẩy việc đổi mới điện thoại.",
+        "en": "Advances in semiconductor technology drive smartphone upgrades."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0071",
+    "hanzi": "斑点",
+    "pinyin": "bāndiǎn",
+    "meaning": {
+      "vi": "đốm, vết lốm đốm",
+      "en": "spot; speck; freckle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那只小花狗身上长满了黑色斑点。",
+      "pinyin": "Nà zhī xiǎo huāgǒu shēnshang zhǎngmǎn le hēisè bāndiǎn.",
+      "meaning": {
+        "vi": "Trên mình chú chó nhỏ đó đầy những đốm đen.",
+        "en": "That little spotted dog is covered in black spots."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0072",
+    "hanzi": "颁发",
+    "pinyin": "bānfā",
+    "meaning": {
+      "vi": "trao, cấp (bằng cấp, giải thưởng, chứng nhận)",
+      "en": "to issue; to confer; to award (certificates, prizes)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "校长亲自给获奖学生颁发了证书。",
+      "pinyin": "Xiàozhǎng qīnzì gěi huòjiǎng xuésheng bānfā le zhèngshū.",
+      "meaning": {
+        "vi": "Hiệu trưởng đích thân trao giấy chứng nhận cho học sinh đạt giải.",
+        "en": "The principal personally presented certificates to the winning students."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0073",
+    "hanzi": "磅",
+    "pinyin": "bàng",
+    "meaning": {
+      "vi": "đơn vị cân Anh (pound)",
+      "en": "pound (unit of weight)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈在超市买了两磅新鲜牛肉。",
+      "pinyin": "Māma zài chāoshì mǎi le liǎng bàng xīnxiān niúròu.",
+      "meaning": {
+        "vi": "Mẹ mua hai pound thịt bò tươi ở siêu thị.",
+        "en": "Mom bought two pounds of fresh beef at the supermarket."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0074",
+    "hanzi": "绑",
+    "pinyin": "bǎng",
+    "meaning": {
+      "vi": "trói, buộc",
+      "en": "to tie; to bind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他用绳子把旧报纸紧紧地绑起来。",
+      "pinyin": "Tā yòng shéngzi bǎ jiù bàozhǐ jǐnjǐn de bǎngqǐlái.",
+      "meaning": {
+        "vi": "Anh ấy dùng dây buộc chặt đống báo cũ lại.",
+        "en": "He tied the old newspapers up tightly with string."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0075",
+    "hanzi": "绑架",
+    "pinyin": "bǎngjià",
+    "meaning": {
+      "vi": "bắt cóc",
+      "en": "to kidnap; to abduct"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电影里的主角被坏人绑架了。",
+      "pinyin": "Diànyǐng lǐ de zhǔjué bèi huàirén bǎngjià le.",
+      "meaning": {
+        "vi": "Nhân vật chính trong phim bị kẻ xấu bắt cóc.",
+        "en": "The main character in the movie was kidnapped by villains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0076",
+    "hanzi": "帮手",
+    "pinyin": "bāngshou",
+    "meaning": {
+      "vi": "người giúp việc, trợ thủ",
+      "en": "helper; assistant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "搬家太累了，我多找了几个帮手。",
+      "pinyin": "Bānjiā tài lèi le, wǒ duō zhǎo le jǐ ge bāngshou.",
+      "meaning": {
+        "vi": "Chuyển nhà mệt quá nên tôi gọi thêm mấy người phụ giúp.",
+        "en": "Moving is exhausting, so I found a few extra helpers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0077",
+    "hanzi": "颁奖",
+    "pinyin": "bānjiǎng",
+    "meaning": {
+      "vi": "trao giải thưởng",
+      "en": "to present an award; to give prizes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今晚八点电视上直播颁奖典礼。",
+      "pinyin": "Jīnwǎn bā diǎn diànshì shàng zhíbō bānjiǎng diǎnlǐ.",
+      "meaning": {
+        "vi": "Tám giờ tối nay trên tivi phát trực tiếp lễ trao giải.",
+        "en": "The award ceremony will be broadcast live on TV at 8 p.m. tonight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0078",
+    "hanzi": "绊脚石",
+    "pinyin": "bànjiǎoshí",
+    "meaning": {
+      "vi": "vật cản đường, trở ngại",
+      "en": "stumbling block; obstacle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "拖延往往是阻碍我们进步的绊脚石。",
+      "pinyin": "Tuōyán wǎngwǎng shì zǔ'ài wǒmen jìnbù de bànjiǎoshí.",
+      "meaning": {
+        "vi": "Sự trì hoãn thường là chướng ngại cản bước chúng ta tiến bộ.",
+        "en": "Procrastination is often a stumbling block to our progress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0079",
+    "hanzi": "半径",
+    "pinyin": "bànjìng",
+    "meaning": {
+      "vi": "bán kính",
+      "en": "radius"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请先测量一下这个圆的半径。",
+      "pinyin": "Qǐng xiān cèliáng yíxià zhège yuán de bànjìng.",
+      "meaning": {
+        "vi": "Hãy đo bán kính của hình tròn này trước nhé.",
+        "en": "Please measure the radius of this circle first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0080",
+    "hanzi": "板块",
+    "pinyin": "bǎnkuài",
+    "meaning": {
+      "vi": "mảng, khối (địa chất, kinh tế, chuyên mục)",
+      "en": "plate (geology); sector; section"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地震多发生在地球板块的交界处。",
+      "pinyin": "Dìzhèn duō fāshēng zài dìqiú bǎnkuài de jiāojièchù.",
+      "meaning": {
+        "vi": "Động đất thường xảy ra ở ranh giới các mảng kiến tạo của Trái Đất.",
+        "en": "Earthquakes mostly occur at the boundaries of tectonic plates."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0081",
+    "hanzi": "伴侣",
+    "pinyin": "bànlǚ",
+    "meaning": {
+      "vi": "bạn đời, người đồng hành",
+      "en": "partner; companion; spouse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "能找到彼此理解的伴侣真不容易。",
+      "pinyin": "Néng zhǎodào bǐcǐ lǐjiě de bànlǚ zhēn bù róngyì.",
+      "meaning": {
+        "vi": "Tìm được người bạn đời hiểu nhau thật không dễ dàng.",
+        "en": "It's truly not easy to find a partner who understands you."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0082",
+    "hanzi": "斑马线",
+    "pinyin": "bānmǎxiàn",
+    "meaning": {
+      "vi": "vạch kẻ đường cho người đi bộ",
+      "en": "zebra crossing; crosswalk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过马路时一定要走斑马线。",
+      "pinyin": "Guò mǎlù shí yídìng yào zǒu bānmǎxiàn.",
+      "meaning": {
+        "vi": "Khi qua đường nhất định phải đi trên vạch kẻ đường.",
+        "en": "Always use the crosswalk when crossing the street."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0083",
+    "hanzi": "搬迁",
+    "pinyin": "bānqiān",
+    "meaning": {
+      "vi": "di dời, chuyển chỗ ở hoặc trụ sở",
+      "en": "to relocate; to move (a house or facility)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司下个月要搬迁到新的办公楼。",
+      "pinyin": "Gōngsī xià ge yuè yào bānqiān dào xīn de bàngōnglóu.",
+      "meaning": {
+        "vi": "Tháng sau công ty sẽ di dời sang tòa nhà văn phòng mới.",
+        "en": "The company will relocate to a new office building next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0084",
+    "hanzi": "版权",
+    "pinyin": "bǎnquán",
+    "meaning": {
+      "vi": "bản quyền, quyền tác giả",
+      "en": "copyright"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "转载文章前必须取得作者的版权许可。",
+      "pinyin": "Zhuǎnzǎi wénzhāng qián bìxū qǔdé zuòzhě de bǎnquán xǔkě.",
+      "meaning": {
+        "vi": "Trước khi đăng lại bài viết phải xin phép bản quyền của tác giả.",
+        "en": "You must obtain copyright permission from the author before republishing the article."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0085",
+    "hanzi": "办事处",
+    "pinyin": "bànshìchù",
+    "meaning": {
+      "vi": "văn phòng đại diện",
+      "en": "branch office; liaison office; agency"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在上海设立了一个新的办事处。",
+      "pinyin": "Wǒmen zài Shànghǎi shèlì le yí ge xīn de bànshìchù.",
+      "meaning": {
+        "vi": "Chúng tôi đã mở một văn phòng đại diện mới ở Thượng Hải.",
+        "en": "We set up a new branch office in Shanghai."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0086",
+    "hanzi": "半数",
+    "pinyin": "bànshù",
+    "meaning": {
+      "vi": "một nửa, phân nửa (về số lượng)",
+      "en": "half (of a number or group)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "超过半数的员工都同意这个方案。",
+      "pinyin": "Chāoguò bànshù de yuángōng dōu tóngyì zhège fāng'àn.",
+      "meaning": {
+        "vi": "Hơn một nửa nhân viên đều đồng ý với phương án này.",
+        "en": "More than half of the employees agreed to this plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0087",
+    "hanzi": "半途而废",
+    "pinyin": "bàntú'érfèi",
+    "meaning": {
+      "vi": "bỏ dở giữa chừng",
+      "en": "to give up halfway"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学语言最怕三天打鱼、半途而废。",
+      "pinyin": "Xué yǔyán zuì pà sāntiān dǎyú, bàntú'érfèi.",
+      "meaning": {
+        "vi": "Học ngoại ngữ sợ nhất là làm vài ngày rồi bỏ dở giữa chừng.",
+        "en": "The biggest pitfall in learning a language is giving up halfway."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0088",
+    "hanzi": "半信半疑",
+    "pinyin": "bànxìn-bànyí",
+    "meaning": {
+      "vi": "nửa tin nửa ngờ",
+      "en": "half-believing, half-doubting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听完他的解释，大家还是半信半疑。",
+      "pinyin": "Tīngwán tā de jiěshì, dàjiā háishi bànxìn-bànyí.",
+      "meaning": {
+        "vi": "Nghe xong lời giải thích của anh ấy, mọi người vẫn nửa tin nửa ngờ.",
+        "en": "After hearing his explanation, everyone remained half-skeptical."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0089",
+    "hanzi": "办学",
+    "pinyin": "bànxué",
+    "meaning": {
+      "vi": "mở trường, tổ chức giáo dục",
+      "en": "to run a school"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这所大学的办学条件越来越好了。",
+      "pinyin": "Zhè suǒ dàxué de bànxué tiáojiàn yuèláiyuè hǎo le.",
+      "meaning": {
+        "vi": "Điều kiện đào tạo của trường đại học này ngày càng tốt hơn.",
+        "en": "The teaching conditions at this university are getting better and better."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0090",
+    "hanzi": "伴奏",
+    "pinyin": "bànzòu",
+    "meaning": {
+      "vi": "đệm nhạc, đệm đàn",
+      "en": "to accompany (musically); accompaniment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她唱歌的时候，弟弟用钢琴伴奏。",
+      "pinyin": "Tā chànggē de shíhou, dìdi yòng gāngqín bànzòu.",
+      "meaning": {
+        "vi": "Khi chị ấy hát, em trai đệm đàn piano.",
+        "en": "While she sang, her younger brother accompanied her on the piano."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0091",
+    "hanzi": "报",
+    "pinyin": "bào",
+    "meaning": {
+      "vi": "báo, thông báo; tờ báo",
+      "en": "to report; to announce; newspaper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸每天早上都有看报的习惯。",
+      "pinyin": "Bàba měitiān zǎoshang dōu yǒu kànbào de xíguàn.",
+      "meaning": {
+        "vi": "Bố có thói quen đọc báo mỗi buổi sáng.",
+        "en": "Dad has a habit of reading the newspaper every morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0092",
+    "hanzi": "豹",
+    "pinyin": "bào",
+    "meaning": {
+      "vi": "con báo",
+      "en": "leopard; panther"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种高原上的雪豹非常罕见。",
+      "pinyin": "Zhè zhǒng gāoyuán shàng de xuěbào fēicháng hǎnjiàn.",
+      "meaning": {
+        "vi": "Loài báo tuyết trên cao nguyên này vô cùng hiếm gặp.",
+        "en": "This kind of snow leopard on the plateau is very rare."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0093",
+    "hanzi": "煲",
+    "pinyin": "bāo",
+    "meaning": {
+      "vi": "hầm, ninh nhỏ lửa; nồi đất",
+      "en": "to simmer; to stew slowly; clay pot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天冷了，妈妈在厨房煲了一锅鸡汤。",
+      "pinyin": "Tiān lěng le, māma zài chúfáng bāo le yì guō jītāng.",
+      "meaning": {
+        "vi": "Trời lạnh rồi, mẹ hầm một nồi canh gà trong bếp.",
+        "en": "It's cold out, so Mom simmered a pot of chicken soup in the kitchen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0094",
+    "hanzi": "剥",
+    "pinyin": "bāo",
+    "meaning": {
+      "vi": "lột, bóc (vỏ)",
+      "en": "to peel; to shell"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶坐在院子里帮孙子剥花生。",
+      "pinyin": "Nǎinai zuò zài yuànzi lǐ bāng sūnzi bāo huāshēng.",
+      "meaning": {
+        "vi": "Bà nội ngồi ngoài sân bóc lạc giúp cháu trai.",
+        "en": "Grandma sat in the yard shelling peanuts for her grandson."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0095",
+    "hanzi": "报案",
+    "pinyin": "bào'àn",
+    "meaning": {
+      "vi": "trình báo vụ án, báo cảnh sát",
+      "en": "to report a crime to the police"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发现钱包被偷后，他马上报案了。",
+      "pinyin": "Fāxiàn qiánbāo bèi tōu hòu, tā mǎshàng bào'àn le.",
+      "meaning": {
+        "vi": "Phát hiện ví tiền bị mất trộm, anh ấy liền báo cảnh sát.",
+        "en": "After discovering his wallet was stolen, he immediately reported it to the police."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0096",
+    "hanzi": "包庇",
+    "pinyin": "bāobì",
+    "meaning": {
+      "vi": "bao che, che giấu sai phạm",
+      "en": "to shield; to harbor; to cover up for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不管谁犯了错，我们都绝不包庇。",
+      "pinyin": "Bùguǎn shéi fàn le cuò, wǒmen dōu jué bù bāobì.",
+      "meaning": {
+        "vi": "Bất kể ai mắc lỗi, chúng tôi tuyệt đối không bao che.",
+        "en": "No matter who makes a mistake, we will never cover it up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0097",
+    "hanzi": "褒贬",
+    "pinyin": "bāobiǎn",
+    "meaning": {
+      "vi": "khen chê, bình phẩm tốt xấu",
+      "en": "praise and blame; to judge the merits of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部新电影上映后，网上褒贬不一。",
+      "pinyin": "Zhè bù xīn diànyǐng shàngyìng hòu, wǎngshàng bāobiǎn bùyī.",
+      "meaning": {
+        "vi": "Bộ phim mới này sau khi ra mắt nhận được nhiều ý kiến khen chê trái chiều trên mạng.",
+        "en": "After this new movie came out, online reviews were mixed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0098",
+    "hanzi": "报酬",
+    "pinyin": "bàochou",
+    "meaning": {
+      "vi": "thù lao, tiền công",
+      "en": "reward; remuneration; pay"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他利用周末做翻译赚了点儿报酬。",
+      "pinyin": "Tā lìyòng zhōumò zuò fānyì zhuàn le diǎnr bàochou.",
+      "meaning": {
+        "vi": "Anh ấy tranh thủ cuối tuần đi dịch để kiếm thêm chút thù lao.",
+        "en": "He spent his weekends doing translation work to earn some extra pay."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0099",
+    "hanzi": "报仇",
+    "pinyin": "bàochóu",
+    "meaning": {
+      "vi": "trả thù, báo thù",
+      "en": "to avenge; to take revenge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他只想着往前走，不想再报仇了。",
+      "pinyin": "Tā zhǐ xiǎngzhe wǎng qián zǒu, bù xiǎng zài bàochóu le.",
+      "meaning": {
+        "vi": "Anh ấy chỉ muốn bước tiếp về phía trước, không muốn trả thù nữa.",
+        "en": "He only wants to move forward and no longer seeks revenge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0100",
+    "hanzi": "报答",
+    "pinyin": "bàodá",
+    "meaning": {
+      "vi": "đền đáp, báo đáp",
+      "en": "to repay; to reciprocate (a kindness)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她努力工作，想好好报答父母。",
+      "pinyin": "Tā nǔlì gōngzuò, xiǎng hǎohāo bàodá fùmǔ.",
+      "meaning": {
+        "vi": "Cô ấy làm việc chăm chỉ để báo đáp công ơn cha mẹ.",
+        "en": "She works hard to repay her parents' kindness."
+      }
+    }
+  }
+]

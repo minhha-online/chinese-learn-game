@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk4_0501",
+    "hanzi": "美丽",
+    "pinyin": "měilì",
+    "meaning": {
+      "vi": "xinh đẹp; tươi đẹp",
+      "en": "beautiful; lovely"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这里的风景非常美丽。",
+      "pinyin": "Zhèlǐ de fēngjǐng fēicháng měilì.",
+      "meaning": {
+        "vi": "Phong cảnh ở đây vô cùng xinh đẹp.",
+        "en": "The scenery here is very beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0502",
+    "hanzi": "美食",
+    "pinyin": "měishí",
+    "meaning": {
+      "vi": "món ngon; ẩm thực ngon",
+      "en": "delicious food; delicacy; gourmet food"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我想尝尝当地的美食。",
+      "pinyin": "Wǒ xiǎng chángchang dāngdì de měishí.",
+      "meaning": {
+        "vi": "Tôi muốn nếm thử các món ngon địa phương.",
+        "en": "I want to try the local delicacies."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0503",
+    "hanzi": "梦",
+    "pinyin": "mèng",
+    "meaning": {
+      "vi": "giấc mơ; mơ",
+      "en": "dream; to dream"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我昨晚做了一个奇怪的梦。",
+      "pinyin": "Wǒ zuówǎn zuò le yígè qíguài de mèng.",
+      "meaning": {
+        "vi": "Tối qua tôi mơ một giấc mơ kỳ lạ.",
+        "en": "I had a strange dream last night."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0504",
+    "hanzi": "梦想",
+    "pinyin": "mèngxiǎng",
+    "meaning": {
+      "vi": "ước mơ; mơ ước",
+      "en": "dream; aspiration; to dream of"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我的梦想是成为一名医生。",
+      "pinyin": "Wǒ de mèngxiǎng shì chéngwéi yìmíng yīshēng.",
+      "meaning": {
+        "vi": "Ước mơ của tôi là trở thành một bác sĩ.",
+        "en": "My dream is to become a doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0505",
+    "hanzi": "面对",
+    "pinyin": "miànduì",
+    "meaning": {
+      "vi": "đối mặt; đối diện",
+      "en": "to face; to confront"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们必须面对这个问题。",
+      "pinyin": "Wǒmen bìxū miànduì zhège wèntí.",
+      "meaning": {
+        "vi": "Chúng ta phải đối mặt với vấn đề này.",
+        "en": "We must face this problem."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0506",
+    "hanzi": "免费",
+    "pinyin": "miǎnfèi",
+    "meaning": {
+      "vi": "miễn phí",
+      "en": "free of charge; complimentary"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这家博物馆今天免费开放。",
+      "pinyin": "Zhè jiā bówùguǎn jīntiān miǎnfèi kāifàng.",
+      "meaning": {
+        "vi": "Bảo tàng này hôm nay mở cửa miễn phí.",
+        "en": "This museum is open free of charge today."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0507",
+    "hanzi": "面试",
+    "pinyin": "miànshì",
+    "meaning": {
+      "vi": "phỏng vấn",
+      "en": "interview; to interview"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她明天要去公司参加面试。",
+      "pinyin": "Tā míngtiān yào qù gōngsī cānjiā miànshì.",
+      "meaning": {
+        "vi": "Ngày mai cô ấy sẽ đến công ty tham gia phỏng vấn.",
+        "en": "She is going to the company for an interview tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0508",
+    "hanzi": "秒",
+    "pinyin": "miǎo",
+    "meaning": {
+      "vi": "giây (đơn vị thời gian)",
+      "en": "second (unit of time)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请再等我十秒钟。",
+      "pinyin": "Qǐng zài děng wǒ shí miǎozhōng.",
+      "meaning": {
+        "vi": "Xin đợi tôi thêm mười giây nữa.",
+        "en": "Please wait another ten seconds for me."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0509",
+    "hanzi": "密码",
+    "pinyin": "mìmǎ",
+    "meaning": {
+      "vi": "mật khẩu; mật mã",
+      "en": "password; code; cipher"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我忘记手机的密码了。",
+      "pinyin": "Wǒ wàngjì shǒujī de mìmǎ le.",
+      "meaning": {
+        "vi": "Tôi quên mật khẩu điện thoại rồi.",
+        "en": "I forgot my phone's password."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0510",
+    "hanzi": "民族",
+    "pinyin": "mínzú",
+    "meaning": {
+      "vi": "dân tộc",
+      "en": "ethnic group; nationality; nation"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "中国有很多不同的民族。",
+      "pinyin": "Zhōngguó yǒu hěnduō bùtóng de mínzú.",
+      "meaning": {
+        "vi": "Trung Quốc có rất nhiều dân tộc khác nhau.",
+        "en": "China has many different ethnic groups."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0511",
+    "hanzi": "末",
+    "pinyin": "mò",
+    "meaning": {
+      "vi": "cuối (tháng, tuần, kỳ); kết thúc",
+      "en": "end; tip; last"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个月末我要去北京出差。",
+      "pinyin": "Zhège yuèmò wǒ yào qù Běijīng chūchāi.",
+      "meaning": {
+        "vi": "Cuối tháng này tôi phải đi công tác Bắc Kinh.",
+        "en": "I have a business trip to Beijing at the end of this month."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0512",
+    "hanzi": "目标",
+    "pinyin": "mùbiāo",
+    "meaning": {
+      "vi": "mục tiêu",
+      "en": "goal; target; objective"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他终于实现了自己的目标。",
+      "pinyin": "Tā zhōngyú shíxiàn le zìjǐ de mùbiāo.",
+      "meaning": {
+        "vi": "Cuối cùng anh ấy đã đạt được mục tiêu của mình.",
+        "en": "He finally achieved his goal."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0513",
+    "hanzi": "目的",
+    "pinyin": "mùdì",
+    "meaning": {
+      "vi": "mục đích",
+      "en": "purpose; aim; goal"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你学中文的目的是什么？",
+      "pinyin": "Nǐ xué Zhōngwén de mùdì shì shénme?",
+      "meaning": {
+        "vi": "Mục đích học tiếng Trung của bạn là gì?",
+        "en": "What is your purpose for learning Chinese?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0514",
+    "hanzi": "目的地",
+    "pinyin": "mùdìdì",
+    "meaning": {
+      "vi": "điểm đến; nơi đến",
+      "en": "destination"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们下午三点到达目的地。",
+      "pinyin": "Wǒmen xiàwǔ sān diǎn dàodá mùdìdì.",
+      "meaning": {
+        "vi": "Chúng tôi đến điểm đến vào lúc ba giờ chiều.",
+        "en": "We arrived at the destination at three in the afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0515",
+    "hanzi": "母女",
+    "pinyin": "mǔnǚ",
+    "meaning": {
+      "vi": "mẹ và con gái",
+      "en": "mother and daughter"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这对母女长得真像。",
+      "pinyin": "Zhè duì mǔnǚ zhǎng de zhēn xiàng.",
+      "meaning": {
+        "vi": "Hai mẹ con gái này trông giống nhau thật.",
+        "en": "This mother and daughter look really alike."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0516",
+    "hanzi": "目前",
+    "pinyin": "mùqián",
+    "meaning": {
+      "vi": "hiện tại; trước mắt",
+      "en": "at present; currently; for now"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "目前我还没有换工作的打算。",
+      "pinyin": "Mùqián wǒ hái méiyǒu huàn gōngzuò de dǎsuàn.",
+      "meaning": {
+        "vi": "Hiện tại tôi vẫn chưa có dự định đổi việc.",
+        "en": "At present, I have no plans to change jobs."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0517",
+    "hanzi": "母亲",
+    "pinyin": "mǔqīn",
+    "meaning": {
+      "vi": "mẹ; thân mẫu",
+      "en": "mother"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "周末我回家看望母亲。",
+      "pinyin": "Zhōumò wǒ huíjiā kànwàng mǔqīn.",
+      "meaning": {
+        "vi": "Cuối tuần tôi về nhà thăm mẹ.",
+        "en": "I go home to visit my mother on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0518",
+    "hanzi": "母子",
+    "pinyin": "mǔzǐ",
+    "meaning": {
+      "vi": "mẹ và con trai",
+      "en": "mother and son"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这对母子正在公园里散步。",
+      "pinyin": "Zhè duì mǔzǐ zhèngzài gōngyuán lǐ sànbù.",
+      "meaning": {
+        "vi": "Hai mẹ con trai này đang đi dạo trong công viên.",
+        "en": "This mother and son are taking a walk in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0519",
+    "hanzi": "耐心",
+    "pinyin": "nàixīn",
+    "meaning": {
+      "vi": "kiên nhẫn; sự kiên nhẫn",
+      "en": "patient; patience"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "老师非常有耐心。",
+      "pinyin": "Lǎoshī fēicháng yǒu nàixīn.",
+      "meaning": {
+        "vi": "Thầy cô giáo rất kiên nhẫn.",
+        "en": "The teacher is very patient."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0520",
+    "hanzi": "南部",
+    "pinyin": "nánbù",
+    "meaning": {
+      "vi": "miền nam; phần phía nam",
+      "en": "southern part; south"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "国家南部的天气很暖和。",
+      "pinyin": "Guójiā nánbù de tiānqì hěn nuǎnhuo.",
+      "meaning": {
+        "vi": "Thời tiết miền nam đất nước rất ấm áp.",
+        "en": "The weather in the southern part of the country is very warm."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0521",
+    "hanzi": "难道",
+    "pinyin": "nándào",
+    "meaning": {
+      "vi": "chẳng lẽ; há chẳng phải",
+      "en": "could it be that; don't tell me"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "难道你忘了吗？",
+      "pinyin": "Nándào nǐ wàng le ma?",
+      "meaning": {
+        "vi": "Chẳng lẽ bạn quên rồi sao?",
+        "en": "Don't tell me you forgot?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0522",
+    "hanzi": "男士",
+    "pinyin": "nánshì",
+    "meaning": {
+      "vi": "quý ông; nam giới",
+      "en": "gentleman; man"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "那位男士是我们的新经理。",
+      "pinyin": "Nà wèi nánshì shì wǒmen de xīn jīnglǐ.",
+      "meaning": {
+        "vi": "Quý ông kia là giám đốc mới của chúng tôi.",
+        "en": "That gentleman is our new manager."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0523",
+    "hanzi": "难受",
+    "pinyin": "nánshòu",
+    "meaning": {
+      "vi": "khó chịu; đau buồn",
+      "en": "uncomfortable; unwell; upset"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我感冒了，头有点儿难受。",
+      "pinyin": "Wǒ gǎnmào le, tóu yǒudiǎnr nánshòu.",
+      "meaning": {
+        "vi": "Tôi bị cảm rồi, đầu hơi khó chịu.",
+        "en": "I caught a cold and my head feels a bit uncomfortable."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0524",
+    "hanzi": "难忘",
+    "pinyin": "nánwàng",
+    "meaning": {
+      "vi": "khó quên",
+      "en": "unforgettable; memorable"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这是一次难忘的旅行。",
+      "pinyin": "Zhè shì yícì nánwàng de lǚxíng.",
+      "meaning": {
+        "vi": "Đây là một chuyến du lịch khó quên.",
+        "en": "This is an unforgettable trip."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0525",
+    "hanzi": "男性",
+    "pinyin": "nánxìng",
+    "meaning": {
+      "vi": "nam giới; đàn ông",
+      "en": "male; man"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个活动欢迎男性朋友参加。",
+      "pinyin": "Zhège huódòng huānyíng nánxìng péngyou cānjiā.",
+      "meaning": {
+        "vi": "Hoạt động này hoan nghênh các bạn nam tham gia.",
+        "en": "This event welcomes male friends to join."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0526",
+    "hanzi": "内",
+    "pinyin": "nèi",
+    "meaning": {
+      "vi": "bên trong; trong vòng",
+      "en": "inside; within"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请在三天内回复我。",
+      "pinyin": "Qǐng zài sān tiān nèi huífù wǒ.",
+      "meaning": {
+        "vi": "Xin hãy trả lời tôi trong vòng ba ngày.",
+        "en": "Please reply to me within three days."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0527",
+    "hanzi": "内容",
+    "pinyin": "nèiróng",
+    "meaning": {
+      "vi": "nội dung",
+      "en": "content; substance"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这本书的内容很有趣。",
+      "pinyin": "Zhè běn shū de nèiróng hěn yǒuqù.",
+      "meaning": {
+        "vi": "Nội dung cuốn sách này rất thú vị.",
+        "en": "The content of this book is very interesting."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0528",
+    "hanzi": "内心",
+    "pinyin": "nèixīn",
+    "meaning": {
+      "vi": "nội tâm; tận đáy lòng",
+      "en": "innermost being; heart"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他虽然没说，但内心很高兴。",
+      "pinyin": "Tā suīrán méi shuō, dàn nèixīn hěn gāoxìng.",
+      "meaning": {
+        "vi": "Tuy anh ấy không nói ra nhưng trong lòng rất vui.",
+        "en": "Although he didn't say it, he was very happy inside."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0529",
+    "hanzi": "能否",
+    "pinyin": "néngfǒu",
+    "meaning": {
+      "vi": "có thể hay không",
+      "en": "whether or not (one can)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请问您明天能否来开会？",
+      "pinyin": "Qǐngwèn nín míngtiān néngfǒu lái kāihuì?",
+      "meaning": {
+        "vi": "Xin hỏi ngày mai ông/bà có thể đến họp được không?",
+        "en": "May I ask whether you can come to the meeting tomorrow?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0530",
+    "hanzi": "能够",
+    "pinyin": "nénggòu",
+    "meaning": {
+      "vi": "có thể; có khả năng",
+      "en": "to be able to; can"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "希望我能够通过这次考试。",
+      "pinyin": "Xīwàng wǒ nénggòu tōngguò zhè cì kǎoshì.",
+      "meaning": {
+        "vi": "Hy vọng tôi có thể vượt qua kỳ thi lần này.",
+        "en": "I hope I can pass this exam."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0531",
+    "hanzi": "能力",
+    "pinyin": "nénglì",
+    "meaning": {
+      "vi": "năng lực; khả năng",
+      "en": "ability; capability; capacity"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他的工作能力很强。",
+      "pinyin": "Tā de gōngzuò nénglì hěn qiáng.",
+      "meaning": {
+        "vi": "Năng lực làm việc của anh ấy rất mạnh.",
+        "en": "His work ability is very strong."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0532",
+    "hanzi": "嗯",
+    "pinyin": "ǹg",
+    "meaning": {
+      "vi": "ừ; ờ (thán từ biểu thị đồng ý)",
+      "en": "mm-hmm; yeah; okay (interjection)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "嗯，我知道了。",
+      "pinyin": "Ǹg, wǒ zhīdào le.",
+      "meaning": {
+        "vi": "Ừ, tôi biết rồi.",
+        "en": "Mm-hmm, I got it."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0533",
+    "hanzi": "年底",
+    "pinyin": "niándǐ",
+    "meaning": {
+      "vi": "cuối năm",
+      "en": "end of the year"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们打算年底去日本旅游。",
+      "pinyin": "Wǒmen dǎsuàn niándǐ qù Rìběn lǚyóu.",
+      "meaning": {
+        "vi": "Chúng tôi dự định cuối năm đi du lịch Nhật Bản.",
+        "en": "We plan to travel to Japan at the end of the year."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0534",
+    "hanzi": "年龄",
+    "pinyin": "niánlíng",
+    "meaning": {
+      "vi": "tuổi; tuổi tác",
+      "en": "age"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "报名这个班没有年龄限制。",
+      "pinyin": "Bàomíng zhège bān méiyǒu niánlíng xiànzhì.",
+      "meaning": {
+        "vi": "Đăng ký lớp này không giới hạn độ tuổi.",
+        "en": "There is no age limit to sign up for this class."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0535",
+    "hanzi": "弄",
+    "pinyin": "nòng",
+    "meaning": {
+      "vi": "làm; xử lý; nghịch",
+      "en": "to do; to handle; to make"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "对不起，我把你的杯子弄坏了。",
+      "pinyin": "Duìbuqǐ, wǒ bǎ nǐ de bēizi nòng huài le.",
+      "meaning": {
+        "vi": "Xin lỗi, tôi làm hỏng cái cốc của bạn rồi.",
+        "en": "Sorry, I broke your cup."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0536",
+    "hanzi": "农村",
+    "pinyin": "nóngcūn",
+    "meaning": {
+      "vi": "nông thôn; vùng quê",
+      "en": "countryside; rural area; village"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我爷爷奶奶住在农村。",
+      "pinyin": "Wǒ yéye nǎinai zhù zài nóngcūn.",
+      "meaning": {
+        "vi": "Ông bà nội tôi sống ở nông thôn.",
+        "en": "My paternal grandparents live in the countryside."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0537",
+    "hanzi": "暖和",
+    "pinyin": "nuǎnhuo",
+    "meaning": {
+      "vi": "ấm áp; làm cho ấm",
+      "en": "warm; nice and warm"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "春天来了，天气暖和多了。",
+      "pinyin": "Chūntiān lái le, tiānqì nuǎnhuo duō le.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, trời ấm áp hơn nhiều.",
+        "en": "Spring has come and the weather is much warmer."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0538",
+    "hanzi": "女性",
+    "pinyin": "nǚxìng",
+    "meaning": {
+      "vi": "nữ giới; phụ nữ",
+      "en": "female; woman"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这家公司有很多女性员工。",
+      "pinyin": "Zhè jiā gōngsī yǒu hěnduō nǚxìng yuángōng.",
+      "meaning": {
+        "vi": "Công ty này có rất nhiều nhân viên nữ.",
+        "en": "This company has many female employees."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0539",
+    "hanzi": "偶尔",
+    "pinyin": "ǒu'ěr",
+    "meaning": {
+      "vi": "thỉnh thoảng; đôi khi",
+      "en": "occasionally; once in a while"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我平时很忙，偶尔去爬山。",
+      "pinyin": "Wǒ píngshí hěn máng, ǒu'ěr qù páshān.",
+      "meaning": {
+        "vi": "Ngày thường tôi rất bận, thỉnh thoảng mới đi leo núi.",
+        "en": "I'm usually very busy and only go hiking occasionally."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0540",
+    "hanzi": "排",
+    "pinyin": "pái",
+    "meaning": {
+      "vi": "xếp; sắp xếp; hàng (dãy)",
+      "en": "to arrange; to line up; row; line"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们坐在教室的第一排。",
+      "pinyin": "Wǒmen zuò zài jiàoshì de dì yī pái.",
+      "meaning": {
+        "vi": "Chúng tôi ngồi ở hàng đầu tiên trong lớp.",
+        "en": "We sit in the front row of the classroom."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0541",
+    "hanzi": "牌",
+    "pinyin": "pái",
+    "meaning": {
+      "vi": "biển, bảng; nhãn hiệu; quân bài",
+      "en": "plate; sign; brand; playing cards"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这辆车的车牌很容易记。",
+      "pinyin": "Zhè liàng chē de chēpái hěn róngyì jì.",
+      "meaning": {
+        "vi": "Biển số của chiếc xe này rất dễ nhớ.",
+        "en": "The license plate of this car is easy to remember."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0542",
+    "hanzi": "拍",
+    "pinyin": "pāi",
+    "meaning": {
+      "vi": "chụp (ảnh), quay (phim); vỗ",
+      "en": "to take (a photo); to shoot (a film); to clap; to pat"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们可以一起拍张照片吗？",
+      "pinyin": "Wǒmen kěyǐ yìqǐ pāi zhāng zhàopiàn ma?",
+      "meaning": {
+        "vi": "Chúng ta có thể chụp chung một tấm ảnh không?",
+        "en": "Can we take a photo together?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0543",
+    "hanzi": "排队",
+    "pinyin": "páiduì",
+    "meaning": {
+      "vi": "xếp hàng",
+      "en": "to line up; to queue"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "买票的人很多，需要排队。",
+      "pinyin": "Mǎi piào de rén hěnduō, xūyào páiduì.",
+      "meaning": {
+        "vi": "Người mua vé rất đông, cần phải xếp hàng.",
+        "en": "There are many people buying tickets, so we need to queue."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0544",
+    "hanzi": "排球",
+    "pinyin": "páiqiú",
+    "meaning": {
+      "vi": "bóng chuyền",
+      "en": "volleyball"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她每天下午都去打排球。",
+      "pinyin": "Tā měitiān xiàwǔ dōu qù dǎ páiqiú.",
+      "meaning": {
+        "vi": "Buổi chiều nào cô ấy cũng đi chơi bóng chuyền.",
+        "en": "She plays volleyball every afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0545",
+    "hanzi": "牌子",
+    "pinyin": "páizi",
+    "meaning": {
+      "vi": "thương hiệu, nhãn hiệu; tấm biển",
+      "en": "brand; label; sign; board"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你喜欢哪个牌子的衣服？",
+      "pinyin": "Nǐ xǐhuan nǎge páizi de yīfu?",
+      "meaning": {
+        "vi": "Bạn thích quần áo của thương hiệu nào?",
+        "en": "Which brand of clothes do you like?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0546",
+    "hanzi": "判断",
+    "pinyin": "pànduàn",
+    "meaning": {
+      "vi": "phán đoán; nhận định",
+      "en": "to judge; judgment"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你先仔细判断一下吧。",
+      "pinyin": "Nǐ xiān zǐxì pànduàn yíxià ba.",
+      "meaning": {
+        "vi": "Bạn hãy phán đoán kỹ một chút trước đi.",
+        "en": "Please judge it carefully first."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0547",
+    "hanzi": "陪",
+    "pinyin": "péi",
+    "meaning": {
+      "vi": "đi cùng; ở bên cạnh",
+      "en": "to accompany; to keep company"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "周末我陪妈妈去超市买菜。",
+      "pinyin": "Zhōumò wǒ péi māma qù chāoshì mǎi cài.",
+      "meaning": {
+        "vi": "Cuối tuần tôi đi siêu thị mua thức ăn cùng mẹ.",
+        "en": "I accompany my mom to the supermarket for groceries on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0548",
+    "hanzi": "片",
+    "pinyin": "piàn",
+    "meaning": {
+      "vi": "lát; miếng; chiếc; viên (lượng từ)",
+      "en": "slice; piece; leaf; tablet (measure word)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "早上我吃了两片面包。",
+      "pinyin": "Zǎoshang wǒ chī le liǎng piàn miànbāo.",
+      "meaning": {
+        "vi": "Buổi sáng tôi ăn hai lát bánh mì.",
+        "en": "I ate two slices of bread in the morning."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0549",
+    "hanzi": "篇",
+    "pinyin": "piān",
+    "meaning": {
+      "vi": "bài (văn, báo); thiên (lượng từ)",
+      "en": "piece (of writing); article (measure word)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她写了一篇关于旅行的文章。",
+      "pinyin": "Tā xiě le yìpiān guānyú lǚxíng de wénzhāng.",
+      "meaning": {
+        "vi": "Cô ấy đã viết một bài văn về du lịch.",
+        "en": "She wrote an article about traveling."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0550",
+    "hanzi": "皮肤",
+    "pinyin": "pífū",
+    "meaning": {
+      "vi": "da; làn da",
+      "en": "skin"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "冬天要多喝水，保护皮肤。",
+      "pinyin": "Dōngtiān yào duō hē shuǐ, bǎohù pífū.",
+      "meaning": {
+        "vi": "Mùa đông nên uống nhiều nước để bảo vệ da.",
+        "en": "Drink more water in winter to protect your skin."
+      }
+    }
+  }
+]

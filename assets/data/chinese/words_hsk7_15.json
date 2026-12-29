@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0701",
+    "hanzi": "错觉",
+    "pinyin": "cuòjué",
+    "meaning": {
+      "vi": "ảo giác; nhận thức sai",
+      "en": "illusion; misconception; false impression"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这只是光线造成的错觉。",
+      "pinyin": "Zhè zhǐshì guāngxiàn zàochéng de cuòjué.",
+      "meaning": {
+        "vi": "Đây chỉ là ảo giác do ánh sáng gây ra.",
+        "en": "This is just an illusion caused by the light."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0702",
+    "hanzi": "磋商",
+    "pinyin": "cuōshāng",
+    "meaning": {
+      "vi": "thương lượng; bàn bạc",
+      "en": "to consult; to negotiate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方正在磋商合同细节。",
+      "pinyin": "Shuāngfāng zhèngzài cuōshāng hétong xìjié.",
+      "meaning": {
+        "vi": "Hai bên đang bàn bạc chi tiết hợp đồng.",
+        "en": "Both sides are negotiating the details of the contract."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0703",
+    "hanzi": "措手不及",
+    "pinyin": "cuòshǒu-bùjí",
+    "meaning": {
+      "vi": "không kịp trở tay",
+      "en": "caught off guard; taken unawares"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "突来的大雨让人措手不及。",
+      "pinyin": "Tūlái de dàyǔ ràng rén cuòshǒu-bùjí.",
+      "meaning": {
+        "vi": "Cơn mưa lớn bất chợt khiến người ta không kịp trở tay.",
+        "en": "The sudden heavy rain caught everyone off guard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0704",
+    "hanzi": "错位",
+    "pinyin": "cuòwèi",
+    "meaning": {
+      "vi": "lệch vị trí; không khớp",
+      "en": "to be misaligned; out of place"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两块木板安装错位了。",
+      "pinyin": "Zhè liǎng kuài mùbǎn ānzhuāng cuòwèi le.",
+      "meaning": {
+        "vi": "Hai tấm gỗ này lắp bị lệch vị trí rồi.",
+        "en": "These two wooden boards were installed out of alignment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0705",
+    "hanzi": "错综复杂",
+    "pinyin": "cuòzōng-fùzá",
+    "meaning": {
+      "vi": "phức tạp chằng chịt",
+      "en": "intricate; tangled; complex"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地的交通情况错综复杂。",
+      "pinyin": "Dāngdì de jiāotōng qíngkuàng cuòzōng-fùzá.",
+      "meaning": {
+        "vi": "Tình hình giao thông địa phương phức tạp chằng chịt.",
+        "en": "The local traffic situation is intricate and complicated."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0706",
+    "hanzi": "粗心大意",
+    "pinyin": "cūxīn-dàyì",
+    "meaning": {
+      "vi": "cẩu thả; bất cẩn",
+      "en": "careless; negligent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做题时千万别粗心大意。",
+      "pinyin": "Zuòtí shí qiānwàn bié cūxīn-dàyì.",
+      "meaning": {
+        "vi": "Khi làm bài tuyệt đối đừng cẩu thả bất cẩn.",
+        "en": "Be sure not to be careless when solving problems."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0707",
+    "hanzi": "簇拥",
+    "pinyin": "cùyōng",
+    "meaning": {
+      "vi": "chen chúc; vây quanh",
+      "en": "to crowd around; to cluster around"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "粉丝们簇拥在舞台周围。",
+      "pinyin": "Fěnsīmen cùyōng zài wǔtái zhōuwéi.",
+      "meaning": {
+        "vi": "Người hâm mộ vây quanh sân khấu.",
+        "en": "Fans crowded around the stage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0708",
+    "hanzi": "打喷嚏",
+    "pinyin": "dǎpēntì",
+    "meaning": {
+      "vi": "hắt hơi",
+      "en": "to sneeze"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她感冒了，一直打喷嚏。",
+      "pinyin": "Tā gǎnmào le, yìzhí dǎpēntì.",
+      "meaning": {
+        "vi": "Cô ấy bị cảm rồi, cứ hắt hơi liên tục.",
+        "en": "She caught a cold and keeps sneezing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0709",
+    "hanzi": "打下手",
+    "pinyin": "dǎxiàshǒu",
+    "meaning": {
+      "vi": "làm phụ; trợ giúp",
+      "en": "to lend a hand; to assist as a helper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我在厨房给妈妈打下手。",
+      "pinyin": "Zhōumò wǒ zài chúfáng gěi māma dǎxiàshǒu.",
+      "meaning": {
+        "vi": "Cuối tuần tôi phụ mẹ trong bếp.",
+        "en": "On weekends I help my mom out in the kitchen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0710",
+    "hanzi": "答辩",
+    "pinyin": "dábiàn",
+    "meaning": {
+      "vi": "bảo vệ (luận văn); biện hộ",
+      "en": "to defend (a thesis); oral defense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "明天就是我的毕业答辩。",
+      "pinyin": "Míngtiān jiùshì wǒ de bìyè dábiàn.",
+      "meaning": {
+        "vi": "Ngày mai là buổi bảo vệ tốt nghiệp của tôi.",
+        "en": "Tomorrow is my graduation thesis defense."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0711",
+    "hanzi": "达标",
+    "pinyin": "dábiāo",
+    "meaning": {
+      "vi": "đạt chuẩn",
+      "en": "to meet the standard; up to standard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批产品的质量全部达标。",
+      "pinyin": "Zhè pī chǎnpǐn de zhìliàng quánbù dábiāo.",
+      "meaning": {
+        "vi": "Chất lượng của lô sản phẩm này đều đạt chuẩn.",
+        "en": "The quality of this batch of products all meets the standard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0712",
+    "hanzi": "大不了",
+    "pinyin": "dàbuliǎo",
+    "meaning": {
+      "vi": "cùng lắm thì",
+      "en": "at worst; if the worst comes to the worst"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大不了我们明天再试一次。",
+      "pinyin": "Dàbuliǎo wǒmen míngtiān zài shì yí cì.",
+      "meaning": {
+        "vi": "Cùng lắm thì ngày mai chúng ta thử lại lần nữa.",
+        "en": "At worst, we'll try again tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0713",
+    "hanzi": "打岔",
+    "pinyin": "dǎchà",
+    "meaning": {
+      "vi": "xen ngang; ngắt lời",
+      "en": "to interrupt; to butt in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别人说话时不要随便打岔。",
+      "pinyin": "Biérén shuōhuà shí bú yào suíbiàn dǎchà.",
+      "meaning": {
+        "vi": "Khi người khác đang nói, đừng tùy tiện ngắt lời.",
+        "en": "Don't carelessly interrupt while others are speaking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0714",
+    "hanzi": "搭乘",
+    "pinyin": "dāchéng",
+    "meaning": {
+      "vi": "đi bằng (phương tiện)",
+      "en": "to take; to ride (a vehicle or flight)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "明天我们要搭乘早班飞机。",
+      "pinyin": "Míngtiān wǒmen yào dāchéng zǎobān fēijī.",
+      "meaning": {
+        "vi": "Ngày mai chúng tôi phải đi chuyến bay sáng sớm.",
+        "en": "Tomorrow we are taking an early morning flight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0715",
+    "hanzi": "大大咧咧",
+    "pinyin": "dàdaliēliē",
+    "meaning": {
+      "vi": "xuề xòa; cẩu thả",
+      "en": "casual; carefree; careless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他性格大大咧咧，不计较。",
+      "pinyin": "Tā xìnggé dàdaliēliē, bú jìjiào.",
+      "meaning": {
+        "vi": "Anh ấy tính tình xuề xòa, không chấp nhặt.",
+        "en": "He has a carefree personality and doesn't hold grudges."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0716",
+    "hanzi": "搭档",
+    "pinyin": "dādàng",
+    "meaning": {
+      "vi": "cộng sự; đối tác",
+      "en": "partner; teammate; to team up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她是我工作上的好搭档。",
+      "pinyin": "Tā shì wǒ gōngzuò shàng de hǎo dādàng.",
+      "meaning": {
+        "vi": "Cô ấy là cộng sự ăn ý của tôi trong công việc.",
+        "en": "She is my great partner at work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0717",
+    "hanzi": "打倒",
+    "pinyin": "dǎdǎo",
+    "meaning": {
+      "vi": "đánh đổ; hạ gục",
+      "en": "to knock down; to overthrow; down with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要被眼前的困难打倒。",
+      "pinyin": "Bú yào bèi yǎnqián de kùnnan dǎdǎo.",
+      "meaning": {
+        "vi": "Đừng để khó khăn trước mắt đánh gục.",
+        "en": "Don't be defeated by the difficulties in front of you."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0718",
+    "hanzi": "打赌",
+    "pinyin": "dǎdǔ",
+    "meaning": {
+      "vi": "cá cược",
+      "en": "to bet; to make a wager"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我敢打赌明天肯定下雨。",
+      "pinyin": "Wǒ gǎn dǎdǔ míngtiān kěndìng xiàyǔ.",
+      "meaning": {
+        "vi": "Tôi dám cá rằng ngày mai chắc chắn trời mưa.",
+        "en": "I bet it will definitely rain tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0719",
+    "hanzi": "打盹儿",
+    "pinyin": "dǎdǔnr",
+    "meaning": {
+      "vi": "ngủ gật",
+      "en": "to doze off; to take a nap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷看报纸时爱打盹儿。",
+      "pinyin": "Yéye kàn bàozhǐ shí ài dǎdǔnr.",
+      "meaning": {
+        "vi": "Ông nội hay ngủ gật khi đọc báo.",
+        "en": "Grandpa likes to doze off while reading the newspaper."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0720",
+    "hanzi": "打发",
+    "pinyin": "dǎfa",
+    "meaning": {
+      "vi": "cho qua (thời gian); sai đi",
+      "en": "to pass (time); to send away; to dismiss"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他靠听歌来打发无聊时间。",
+      "pinyin": "Tā kào tīnggē lái dǎfa wúliáo shíjiān.",
+      "meaning": {
+        "vi": "Anh ấy nghe nhạc để giết thời gian buồn chán.",
+        "en": "He listens to music to pass the boring time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0721",
+    "hanzi": "大纲",
+    "pinyin": "dàgāng",
+    "meaning": {
+      "vi": "đề cương",
+      "en": "outline; syllabus; framework"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写作文前先列个大纲。",
+      "pinyin": "Xiě zuòwén qián xiān liè ge dàgāng.",
+      "meaning": {
+        "vi": "Trước khi viết bài văn, hãy lập đề cương trước.",
+        "en": "Make an outline first before writing an essay."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0722",
+    "hanzi": "大公无私",
+    "pinyin": "dàgōng-wúsī",
+    "meaning": {
+      "vi": "công bằng vô tư",
+      "en": "selfless; fair and impartial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都敬佩他大公无私。",
+      "pinyin": "Dàjiā dōu jìngpèi tā dàgōng-wúsī.",
+      "meaning": {
+        "vi": "Mọi người đều kính trọng sự công bằng vô tư của anh ấy.",
+        "en": "Everyone admires him for being selfless and fair."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0723",
+    "hanzi": "逮",
+    "pinyin": "dǎi",
+    "meaning": {
+      "vi": "bắt được",
+      "en": "to catch; to capture (colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "猫在院子里逮住一只老鼠。",
+      "pinyin": "Māo zài yuànzi lǐ dǎizhù yì zhī lǎoshǔ.",
+      "meaning": {
+        "vi": "Con mèo đã bắt được một con chuột trong sân.",
+        "en": "The cat caught a mouse in the courtyard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0724",
+    "hanzi": "逮捕",
+    "pinyin": "dàibǔ",
+    "meaning": {
+      "vi": "bắt giữ",
+      "en": "to arrest; to apprehend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方昨天依法逮捕了嫌犯。",
+      "pinyin": "Jǐngfāng zuótiān yīfǎ dàibǔ le xiánfàn.",
+      "meaning": {
+        "vi": "Hôm qua cảnh sát đã bắt giữ nghi phạm theo pháp luật.",
+        "en": "Police legally arrested the suspect yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0725",
+    "hanzi": "带队",
+    "pinyin": "dàiduì",
+    "meaning": {
+      "vi": "dẫn đội",
+      "en": "to lead a team or group"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "教练亲自带队参加比赛。",
+      "pinyin": "Jiàoliàn qīnzì dàiduì cānjiā bǐsài.",
+      "meaning": {
+        "vi": "Huấn luyện viên đích thân dẫn đội đi thi đấu.",
+        "en": "The coach personally led the team to the competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0726",
+    "hanzi": "怠工",
+    "pinyin": "dàigōng",
+    "meaning": {
+      "vi": "lãn công; làm việc cầm chừng",
+      "en": "to slack off at work; work slowdown"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不能因为不满就消极怠工。",
+      "pinyin": "Bù néng yīnwèi bùmǎn jiù xiāojí dàigōng.",
+      "meaning": {
+        "vi": "Không thể vì bất mãn mà làm việc cầm chừng tiêu cực.",
+        "en": "You shouldn't slack off on the job just because you are dissatisfied."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0727",
+    "hanzi": "代号",
+    "pinyin": "dàihào",
+    "meaning": {
+      "vi": "mật danh; mã hiệu",
+      "en": "code name; serial code"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次行动的代号是海燕。",
+      "pinyin": "Zhè cì xíngdòng de dàihào shì Hǎiyàn.",
+      "meaning": {
+        "vi": "Mật danh của chiến dịch này là Hải Yến.",
+        "en": "The code name for this operation is Petrel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0728",
+    "hanzi": "代理人",
+    "pinyin": "dàilǐrén",
+    "meaning": {
+      "vi": "người đại diện; đại lý",
+      "en": "agent; proxy; representative"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他委托律师担任代理人。",
+      "pinyin": "Tā wěituō lǜshī dānrèn dàilǐrén.",
+      "meaning": {
+        "vi": "Anh ấy ủy quyền cho luật sư làm người đại diện.",
+        "en": "He entrusted a lawyer to act as his representative."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0729",
+    "hanzi": "带路",
+    "pinyin": "dàilù",
+    "meaning": {
+      "vi": "dẫn đường",
+      "en": "to lead the way; to guide"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谢谢热心的大叔给我们带路。",
+      "pinyin": "Xièxie rèxīn de dàshū gěi wǒmen dàilù.",
+      "meaning": {
+        "vi": "Cảm ơn bác nhiệt tình đã dẫn đường cho chúng tôi.",
+        "en": "Thank you to the kind uncle for showing us the way."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0730",
+    "hanzi": "怠慢",
+    "pinyin": "dàimàn",
+    "meaning": {
+      "vi": "tiếp đãi không chu đáo; lơ là",
+      "en": "to neglect; to treat rudely or coldly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "招待不周，若有怠慢请原谅。",
+      "pinyin": "Zhāodài bù zhōu, ruò yǒu dàimàn qǐng yuánliàng.",
+      "meaning": {
+        "vi": "Tiếp đón không chu đáo, nếu có sơ suất xin lượng thứ.",
+        "en": "Please forgive us if our hospitality was in any way lacking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0731",
+    "hanzi": "带头",
+    "pinyin": "dàitóu",
+    "meaning": {
+      "vi": "đi đầu; làm gương",
+      "en": "to take the lead; to set an example"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "班长带头打扫教室卫生。",
+      "pinyin": "Bānzhǎng dàitóu dǎsǎo jiàoshì wèishēng.",
+      "meaning": {
+        "vi": "Lớp trưởng đi đầu trong việc dọn vệ sinh lớp học.",
+        "en": "The class monitor took the lead in cleaning the classroom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0732",
+    "hanzi": "歹徒",
+    "pinyin": "dǎitú",
+    "meaning": {
+      "vi": "kẻ xấu; tội phạm",
+      "en": "evildoer; ruffian; criminal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "勇敢的市民制服了歹徒。",
+      "pinyin": "Yǒnggǎn de shìmín zhìfú le dǎitú.",
+      "meaning": {
+        "vi": "Người dân dũng cảm đã khống chế được kẻ xấu.",
+        "en": "Brave citizens subdued the criminal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0733",
+    "hanzi": "代言",
+    "pinyin": "dàiyán",
+    "meaning": {
+      "vi": "đại diện phát ngôn; quảng cáo",
+      "en": "to endorse; to speak on behalf of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位运动员为新鞋代言。",
+      "pinyin": "Zhè wèi yùndòngyuán wèi xīn xié dàiyán.",
+      "meaning": {
+        "vi": "Vận động viên này làm đại sứ quảng cáo cho mẫu giày mới.",
+        "en": "This athlete endorses the new shoes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0734",
+    "hanzi": "搭建",
+    "pinyin": "dājiàn",
+    "meaning": {
+      "vi": "dựng lên; xây tạm",
+      "en": "to build; to erect; to set up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人们正在搭建演出舞台。",
+      "pinyin": "Gōngrénmen zhèngzài dājiàn yǎnchū wǔtái.",
+      "meaning": {
+        "vi": "Các công nhân đang dựng sân khấu biểu diễn.",
+        "en": "The workers are setting up the performance stage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0735",
+    "hanzi": "打搅",
+    "pinyin": "dǎjiǎo",
+    "meaning": {
+      "vi": "làm phiền",
+      "en": "to disturb; to bother"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "抱歉，这么晚还打搅你。",
+      "pinyin": "Bàoqiàn, zhème wǎn hái dǎjiǎo nǐ.",
+      "meaning": {
+        "vi": "Xin lỗi, muộn thế này rồi còn làm phiền bạn.",
+        "en": "Sorry to bother you so late at night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0736",
+    "hanzi": "大街小巷",
+    "pinyin": "dàjiē-xiǎoxiàng",
+    "meaning": {
+      "vi": "khắp phố phường",
+      "en": "every street and alley; all over town"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新年时大街小巷很热闹。",
+      "pinyin": "Xīnnián shí dàjiē-xiǎoxiàng hěn rènao.",
+      "meaning": {
+        "vi": "Dịp năm mới khắp phố phường đều rất nhộn nhịp.",
+        "en": "Every street and alley is lively during the New Year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0737",
+    "hanzi": "大惊小怪",
+    "pinyin": "dàjīng-xiǎoguài",
+    "meaning": {
+      "vi": "chuyện bé xé ra to",
+      "en": "to make a fuss over nothing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小事而已，别大惊小怪。",
+      "pinyin": "Xiǎoshì éryǐ, bié dàjīng-xiǎoguài.",
+      "meaning": {
+        "vi": "Chuyện nhỏ thôi mà, đừng làm quá lên.",
+        "en": "It's just a minor thing; don't make a fuss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0738",
+    "hanzi": "大局",
+    "pinyin": "dàjú",
+    "meaning": {
+      "vi": "cục diện chung; đại cục",
+      "en": "the overall situation; the big picture"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做决定要学会顾全大局。",
+      "pinyin": "Zuò juédìng yào xuéhuì gùquán dàjú.",
+      "meaning": {
+        "vi": "Khi đưa ra quyết định phải biết nghĩ đến đại cục.",
+        "en": "When making decisions, learn to consider the big picture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0739",
+    "hanzi": "打捞",
+    "pinyin": "dǎlāo",
+    "meaning": {
+      "vi": "trục vớt",
+      "en": "to salvage; to fish out of water"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "救援队正在打捞失事船只。",
+      "pinyin": "Jiùyuánduì zhèngzài dǎlāo shīshì chuánzhī.",
+      "meaning": {
+        "vi": "Đội cứu hộ đang trục vớt con tàu gặp nạn.",
+        "en": "The rescue team is salvaging the wrecked vessel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0740",
+    "hanzi": "打量",
+    "pinyin": "dǎliang",
+    "meaning": {
+      "vi": "nhìn kỹ; đánh giá",
+      "en": "to size up; to look carefully over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他抬头仔细打量了来人。",
+      "pinyin": "Tā táitóu zǐxì dǎliang le láirén.",
+      "meaning": {
+        "vi": "Anh ấy ngẩng đầu lên nhìn kỹ người vừa đến.",
+        "en": "He looked up and carefully sized up the newcomer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0741",
+    "hanzi": "打猎",
+    "pinyin": "dǎliè",
+    "meaning": {
+      "vi": "săn bắn",
+      "en": "to hunt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片森林严禁上山打猎。",
+      "pinyin": "Zhè piàn sēnlín yánjìn shàngshān dǎliè.",
+      "meaning": {
+        "vi": "Khu rừng này nghiêm cấm lên núi săn bắn.",
+        "en": "Hunting in this mountain forest is strictly prohibited."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0742",
+    "hanzi": "大陆",
+    "pinyin": "dàlù",
+    "meaning": {
+      "vi": "lục địa; đại lục",
+      "en": "continent; mainland"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "欧洲大陆有许多古老城市。",
+      "pinyin": "Ōuzhōu dàlù yǒu xǔduō gǔlǎo chéngshì.",
+      "meaning": {
+        "vi": "Lục địa châu Âu có rất nhiều thành phố cổ kính.",
+        "en": "The European continent has many ancient cities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0743",
+    "hanzi": "大名鼎鼎",
+    "pinyin": "dàmíng-dǐngdǐng",
+    "meaning": {
+      "vi": "rất nổi tiếng; lừng danh",
+      "en": "very famous; renowned"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是当地大名鼎鼎的厨师。",
+      "pinyin": "Tā shì dāngdì dàmíng-dǐngdǐng de chúshī.",
+      "meaning": {
+        "vi": "Ông ấy là đầu bếp lừng danh ở địa phương.",
+        "en": "He is a very famous chef in the area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0744",
+    "hanzi": "打磨",
+    "pinyin": "dǎmó",
+    "meaning": {
+      "vi": "mài giũa; trau chuốt",
+      "en": "to polish; to refine carefully"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个剧本需要再仔细打磨。",
+      "pinyin": "Zhège jùběn xūyào zài zǐxì dǎmó.",
+      "meaning": {
+        "vi": "Kịch bản này cần được trau chuốt kỹ hơn nữa.",
+        "en": "This script needs to be polished more carefully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0745",
+    "hanzi": "担",
+    "pinyin": "dàn",
+    "meaning": {
+      "vi": "gánh; đòn gánh (lượng từ, danh từ)",
+      "en": "carrying pole and loads; picul (measure word)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人挑着一担青菜去卖。",
+      "pinyin": "Lǎorén tiāo zhe yí dàn qīngcài qù mài.",
+      "meaning": {
+        "vi": "Ông lão gánh một gánh rau xanh đi bán.",
+        "en": "The old man carried a shoulder load of greens to sell."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0746",
+    "hanzi": "担",
+    "pinyin": "dān",
+    "meaning": {
+      "vi": "gánh vác; đảm nhiệm",
+      "en": "to undertake; to bear; to shoulder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出了问题我会担全部责任。",
+      "pinyin": "Chū le wèntí wǒ huì dān quánbù zérèn.",
+      "meaning": {
+        "vi": "Nếu xảy ra vấn đề, tôi sẽ chịu toàn bộ trách nhiệm.",
+        "en": "If anything goes wrong, I will bear full responsibility."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0747",
+    "hanzi": "担保",
+    "pinyin": "dānbǎo",
+    "meaning": {
+      "vi": "bảo lãnh; cam đoan",
+      "en": "to guarantee; to vouch for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我可以拿信誉向你担保。",
+      "pinyin": "Wǒ kěyǐ ná xìnyù xiàng nǐ dānbǎo.",
+      "meaning": {
+        "vi": "Tôi có thể lấy uy tín ra cam đoan với bạn.",
+        "en": "I can vouch for it to you with my reputation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0748",
+    "hanzi": "单边",
+    "pinyin": "dānbiān",
+    "meaning": {
+      "vi": "đơn phương; một phía",
+      "en": "unilateral; one-sided"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方都不应采取单边行动。",
+      "pinyin": "Shuāngfāng dōu bù yīng cǎiqǔ dānbiān xíngdòng.",
+      "meaning": {
+        "vi": "Cả hai bên đều không nên có hành động đơn phương.",
+        "en": "Neither side should take unilateral action."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0749",
+    "hanzi": "单薄",
+    "pinyin": "dānbó",
+    "meaning": {
+      "vi": "mỏng manh; ít ỏi",
+      "en": "thin; frail; meager; weak"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天凉了，你穿得太单薄。",
+      "pinyin": "Tiān liáng le, nǐ chuān de tài dānbó.",
+      "meaning": {
+        "vi": "Trời trở lạnh rồi, bạn mặc mỏng quá.",
+        "en": "It's getting chilly; you're dressed too thinly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0750",
+    "hanzi": "诞辰",
+    "pinyin": "dànchén",
+    "meaning": {
+      "vi": "ngày sinh (trang trọng)",
+      "en": "birthday (of a respected or historical figure)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年是作家百年诞辰。",
+      "pinyin": "Jīnnián shì zuòjiā bǎinián dànchén.",
+      "meaning": {
+        "vi": "Năm nay là kỷ niệm một trăm năm ngày sinh của nhà văn.",
+        "en": "This year marks the centenary of the writer's birth."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1451",
+    "hanzi": "光盘",
+    "pinyin": "guāngpán",
+    "meaning": {
+      "vi": "đĩa CD, đĩa quang; ăn sạch đĩa",
+      "en": "optical disc, CD; clean one's plate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸把家庭老照片都保存在这张光盘里。",
+      "pinyin": "Bàba bǎ jiātíng lǎo zhàopiàn dōu bǎocún zài zhè zhāng guāngpán lǐ.",
+      "meaning": {
+        "vi": "Bố lưu hết ảnh cũ của gia đình vào chiếc đĩa quang này.",
+        "en": "Dad saved all our old family photos onto this CD."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1452",
+    "hanzi": "光荣",
+    "pinyin": "guāngróng",
+    "meaning": {
+      "vi": "vinh dự; vẻ vang; quang vinh",
+      "en": "glorious; honorable; proud"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "能代表学校参加全国比赛，我感到很光荣。",
+      "pinyin": "Néng dàibiǎo xuéxiào cānjiā quánguó bǐsài, wǒ gǎndào hěn guāngróng.",
+      "meaning": {
+        "vi": "Được đại diện cho trường tham gia cuộc thi toàn quốc, tôi cảm thấy rất vinh dự.",
+        "en": "I feel very honored to represent our school in the national competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1453",
+    "hanzi": "广义",
+    "pinyin": "guǎngyì",
+    "meaning": {
+      "vi": "nghĩa rộng",
+      "en": "broad sense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "从广义上说，生活本身就是最好的老师。",
+      "pinyin": "Cóng guǎngyì shang shuō, shēnghuó běnshēn jiù shì zuìhǎo de lǎoshī.",
+      "meaning": {
+        "vi": "Nói theo nghĩa rộng, chính cuộc sống là người thầy tốt nhất.",
+        "en": "In a broad sense, life itself is the best teacher."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1454",
+    "hanzi": "光泽",
+    "pinyin": "guāngzé",
+    "meaning": {
+      "vi": "độ bóng; vẻ bóng mượt",
+      "en": "luster; sheen; gloss"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这块丝绸摸起来很软，还带着淡淡的光泽。",
+      "pinyin": "Zhè kuài sīchóu mō qǐlai hěn ruǎn, hái dài zhe dàndàn de guāngzé.",
+      "meaning": {
+        "vi": "Tấm lụa này sờ vào rất mềm, lại có độ bóng nhẹ nhàng.",
+        "en": "This piece of silk feels very soft and has a delicate sheen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1455",
+    "hanzi": "挂念",
+    "pinyin": "guàniàn",
+    "meaning": {
+      "vi": "nhớ nhung; lo nghĩ, nhớ tới",
+      "en": "miss; think fondly of; worry about"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我在这里一切都好，请妈妈不要太挂念。",
+      "pinyin": "Wǒ zài zhèlǐ yíqiè dōu hǎo, qǐng māma búyào tài guàniàn.",
+      "meaning": {
+        "vi": "Con ở đây mọi thứ đều ổn, mẹ đừng quá lo lắng nhớ mong nhé.",
+        "en": "Everything is fine with me here, so please don't worry too much, Mom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1456",
+    "hanzi": "管家",
+    "pinyin": "guǎnjiā",
+    "meaning": {
+      "vi": "quản gia; người trông coi nhà cửa",
+      "en": "housekeeper; butler; steward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位老管家把大宅子的日常打理得很好。",
+      "pinyin": "Nà wèi lǎo guǎnjiā bǎ dà zháizi de rìcháng dǎlǐ de hěn hǎo.",
+      "meaning": {
+        "vi": "Người quản gia lớn tuổi ấy lo liệu việc hằng ngày của tòa dinh thự rất chu đáo.",
+        "en": "The old butler managed the daily affairs of the mansion very well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1457",
+    "hanzi": "管教",
+    "pinyin": "guǎnjiào",
+    "meaning": {
+      "vi": "quản dạy; rèn giũa, giáo dục",
+      "en": "discipline; bring up; educate strictly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家长对孩子既要关心，也要适当管教。",
+      "pinyin": "Jiāzhǎng duì háizi jì yào guānxīn, yě yào shìdàng guǎnjiào.",
+      "meaning": {
+        "vi": "Cha mẹ đối với con cái vừa phải quan tâm, vừa cần uốn nắn đúng mực.",
+        "en": "Parents should both care for their children and discipline them appropriately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1458",
+    "hanzi": "关节",
+    "pinyin": "guānjié",
+    "meaning": {
+      "vi": "khớp xương; mấu chốt then chốt",
+      "en": "joint (anatomy); crucial link"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天冷的时候，爷爷的膝关节经常会疼。",
+      "pinyin": "Tiān lěng de shíhou, yéye de xīguānjié jīngcháng huì téng.",
+      "meaning": {
+        "vi": "Khi trời lạnh, khớp gối của ông nội thường xuyên bị đau.",
+        "en": "When the weather gets cold, Grandpa's knee joints often ache."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1459",
+    "hanzi": "惯例",
+    "pinyin": "guànlì",
+    "meaning": {
+      "vi": "thông lệ; lệ thường",
+      "en": "convention; customary practice; norm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "按照惯例，公司会在元旦前举办年会。",
+      "pinyin": "Ànzhào guànlì, gōngsī huì zài Yuándàn qián jǔbàn niánhuì.",
+      "meaning": {
+        "vi": "Theo thông lệ, công ty sẽ tổ chức tiệc tổng kết năm trước Tết Dương lịch.",
+        "en": "As is customary, the company holds its annual party before New Year's Day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1460",
+    "hanzi": "官吏",
+    "pinyin": "guānlì",
+    "meaning": {
+      "vi": "quan lại (thường dùng cho thời xưa)",
+      "en": "officials; bureaucrats (historical)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部历史书记录了当时地方官吏的生活。",
+      "pinyin": "Zhè bù lìshǐshū jìlù le dāngshí dìfāng guānlì de shēnghuó.",
+      "meaning": {
+        "vi": "Cuốn sách lịch sử này ghi chép cuộc sống của các quan lại địa phương thời bấy giờ.",
+        "en": "This history book records the lives of local officials at that time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1461",
+    "hanzi": "官僚",
+    "pinyin": "guānliáo",
+    "meaning": {
+      "vi": "quan liêu; tệ bàn giấy cứng nhắc",
+      "en": "bureaucrat; bureaucratic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "办事效率低下，往往源于严重的官僚作风。",
+      "pinyin": "Bànshì xiàolǜ dīxià, wǎngwǎng yuányú yánzhòng de guānliáo zuòfēng.",
+      "meaning": {
+        "vi": "Hiệu quả giải quyết công việc kém thường bắt nguồn từ tác phong quan liêu nặng nề.",
+        "en": "Low efficiency in getting things done often stems from serious bureaucratic habits."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1462",
+    "hanzi": "观摩",
+    "pinyin": "guānmó",
+    "meaning": {
+      "vi": "quan sát học hỏi; dự giờ rút kinh nghiệm",
+      "en": "observe and learn from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻教师们常去老教师的课堂观摩学习。",
+      "pinyin": "Niánqīng jiàoshīmen cháng qù lǎo jiàoshī de kètáng guānmó xuéxí.",
+      "meaning": {
+        "vi": "Các giáo viên trẻ thường đến lớp của giáo viên lâu năm để dự giờ học hỏi.",
+        "en": "Young teachers often observe senior teachers' classes to learn."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1463",
+    "hanzi": "关切",
+    "pinyin": "guānqiè",
+    "meaning": {
+      "vi": "quan tâm sâu sắc; ân cần lo lắng",
+      "en": "concern; deep care; show solicitude"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师用关切的目光询问他为什么还没回家。",
+      "pinyin": "Lǎoshī yòng guānqiè de mùguāng xúnwèn tā wèishénme hái méi huíjiā.",
+      "meaning": {
+        "vi": "Cô giáo nhìn cậu ấy với ánh mắt đầy quan tâm, hỏi vì sao vẫn chưa về nhà.",
+        "en": "With a concerned look, the teacher asked why he hadn't gone home yet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1464",
+    "hanzi": "灌输",
+    "pinyin": "guànshū",
+    "meaning": {
+      "vi": "nhồi nhét; truyền bá cứng nhắc (tư tưởng, kiến thức)",
+      "en": "instill; indoctrinate; cram into"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "教育应当启发思考，而不是简单地灌输知识。",
+      "pinyin": "Jiàoyù yīngdāng qǐfā sīkǎo, ér búshì jiǎndān de guànshū zhīshi.",
+      "meaning": {
+        "vi": "Giáo dục nên khơi gợi tư duy chứ không chỉ đơn thuần nhồi nhét kiến thức.",
+        "en": "Education should inspire thinking rather than simply cramming knowledge in."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1465",
+    "hanzi": "关税",
+    "pinyin": "guānshuì",
+    "meaning": {
+      "vi": "thuế quan",
+      "en": "tariff; customs duty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国签署协议，决定降低部分商品的关税。",
+      "pinyin": "Liǎng guó qiānshǔ xiéyì, juédìng jiàngdī bùfen shāngpǐn de guānshuì.",
+      "meaning": {
+        "vi": "Hai nước ký hiệp định quyết định giảm thuế quan cho một số mặt hàng.",
+        "en": "The two countries signed an agreement to lower tariffs on some goods."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1466",
+    "hanzi": "官司",
+    "pinyin": "guānsi",
+    "meaning": {
+      "vi": "vụ kiện; kiện tụng",
+      "en": "lawsuit; legal case"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场官司打了半年，最后终于有了结果。",
+      "pinyin": "Zhè chǎng guānsi dǎ le bànnián, zuìhòu zhōngyú yǒu le jiéguǒ.",
+      "meaning": {
+        "vi": "Vụ kiện này kéo dài nửa năm, cuối cùng cũng đã có kết quả.",
+        "en": "This lawsuit dragged on for half a year and finally reached a verdict."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1467",
+    "hanzi": "贯通",
+    "pinyin": "guàntōng",
+    "meaning": {
+      "vi": "thông suốt; nối thông (đường sá, kiến thức)",
+      "en": "connect through; link up; master thoroughly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条新修建的隧道下个月就要全线贯通了。",
+      "pinyin": "Zhè tiáo xīn xiūjiàn de suìdào xià gè yuè jiù yào quánxiàn guàntōng le.",
+      "meaning": {
+        "vi": "Đường hầm mới xây này tháng sau sẽ thông tuyến toàn bộ.",
+        "en": "This newly built tunnel will be fully opened along the entire route next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1468",
+    "hanzi": "罐头",
+    "pinyin": "guàntou",
+    "meaning": {
+      "vi": "đồ hộp; thực phẩm đóng hộp",
+      "en": "canned food; tin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们去超市买了几盒水果罐头带去野餐。",
+      "pinyin": "Wǒmen qù chāoshì mǎi le jǐ hé shuǐguǒ guàntou dài qù yěcān.",
+      "meaning": {
+        "vi": "Chúng tôi đi siêu thị mua vài hộp trái cây đóng hộp mang đi dã ngoại.",
+        "en": "We bought a few cans of fruit at the supermarket to bring on our picnic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1469",
+    "hanzi": "关头",
+    "pinyin": "guāntóu",
+    "meaning": {
+      "vi": "thời điểm then chốt; lúc nguy cấp",
+      "en": "critical juncture; crucial moment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在最紧要的关头，他保持冷静想出了办法。",
+      "pinyin": "Zài zuì jǐnyào de guāntóu, tā bǎochí lěngjìng xiǎngchū le bànfǎ.",
+      "meaning": {
+        "vi": "Vào thời điểm then chốt nhất, anh ấy vẫn giữ bình tĩnh và nghĩ ra cách.",
+        "en": "At the most critical moment, he stayed calm and came up with a solution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1470",
+    "hanzi": "观望",
+    "pinyin": "guānwàng",
+    "meaning": {
+      "vi": "chờ xem; nghe ngóng tình hình",
+      "en": "wait and see; sit on the fence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "房价不太稳定，很多人决定先观望一段时间。",
+      "pinyin": "Fángjià bú tài wěndìng, hěn duō rén juédìng xiān guānwàng yíduàn shíjiān.",
+      "meaning": {
+        "vi": "Giá nhà chưa ổn định lắm nên nhiều người quyết định chờ xem thêm một thời gian.",
+        "en": "House prices are unstable, so many people decided to wait and see for a while."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1471",
+    "hanzi": "管辖",
+    "pinyin": "guǎnxiá",
+    "meaning": {
+      "vi": "quản hạt; có thẩm quyền quản lý",
+      "en": "have jurisdiction over; govern"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这一带的治安问题由城南派出所管辖。",
+      "pinyin": "Zhè yídài de zhì'ān wèntí yóu Chéngnán pàichūsuǒ guǎnxiá.",
+      "meaning": {
+        "vi": "Vấn đề an ninh trật tự ở khu vực này thuộc thẩm quyền quản lý của đồn công an Thành Nam.",
+        "en": "Public security in this area falls under the jurisdiction of the Chengnan police station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1472",
+    "hanzi": "惯性",
+    "pinyin": "guànxìng",
+    "meaning": {
+      "vi": "quán tính; thói quen cũ khó bỏ",
+      "en": "inertia; force of habit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "汽车急刹车时，人会因为惯性向前倾。",
+      "pinyin": "Qìchē jíshāchē shí, rén huì yīnwèi guànxìng xiàng qián qīng.",
+      "meaning": {
+        "vi": "Khi xe phanh gấp, người ngồi trên xe sẽ bị chúi về phía trước do quán tính.",
+        "en": "When a car brakes suddenly, passengers lurch forward due to inertia."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1473",
+    "hanzi": "管用",
+    "pinyin": "guǎnyòng",
+    "meaning": {
+      "vi": "có hiệu quả; dùng được việc",
+      "en": "effective; useful; work well"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我试了你教的学习方法，真的非常管用。",
+      "pinyin": "Wǒ shì le nǐ jiāo de xuéxí fāngfǎ, zhēn de fēicháng guǎnyòng.",
+      "meaning": {
+        "vi": "Tôi đã thử phương pháp học bạn chỉ, quả thật rất hiệu quả.",
+        "en": "I tried the study method you taught me, and it really works well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1474",
+    "hanzi": "关照",
+    "pinyin": "guānzhào",
+    "meaning": {
+      "vi": "chiếu cố; quan tâm chăm sóc",
+      "en": "look after; show consideration for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我刚来公司报到，今后还请大家多多关照。",
+      "pinyin": "Wǒ gāng lái gōngsī bàodào, jīnhòu hái qǐng dàjiā duōduō guānzhào.",
+      "meaning": {
+        "vi": "Tôi mới đến công ty nhận việc, sau này mong mọi người chiếu cố giúp đỡ nhiều.",
+        "en": "I just started at the company; please look after me from now on."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1475",
+    "hanzi": "挂失",
+    "pinyin": "guàshī",
+    "meaning": {
+      "vi": "báo mất (thẻ, giấy tờ)",
+      "en": "report the loss of (a card or document)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "钱包丢了以后，他马上打电话去银行挂失。",
+      "pinyin": "Qiánbāo diū le yǐhòu, tā mǎshàng dǎ diànhuà qù yínháng guàshī.",
+      "meaning": {
+        "vi": "Sau khi mất ví, anh ấy lập tức gọi điện cho ngân hàng để báo mất thẻ.",
+        "en": "After losing his wallet, he immediately called the bank to report his card lost."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1476",
+    "hanzi": "瓜子",
+    "pinyin": "guāzǐ",
+    "meaning": {
+      "vi": "hạt dưa; hạt hướng dương",
+      "en": "melon seeds; sunflower seeds"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年时，一家人喜欢一边聊天一边嗑瓜子。",
+      "pinyin": "Guònián shí, yìjiārén xǐhuan yìbiān liáotiān yìbiān kē guāzǐ.",
+      "meaning": {
+        "vi": "Vào dịp Tết, cả nhà thích vừa trò chuyện vừa cắn hạt dưa.",
+        "en": "During the New Year, the family likes chatting while cracking melon seeds."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1477",
+    "hanzi": "孤单",
+    "pinyin": "gūdān",
+    "meaning": {
+      "vi": "cô đơn; lẻ loi",
+      "en": "lonely; alone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有这么多好朋友陪着，我一点儿也不孤单。",
+      "pinyin": "Yǒu zhème duō hǎo péngyou péi zhe, wǒ yìdiǎnr yě bù gūdān.",
+      "meaning": {
+        "vi": "Có nhiều bạn tốt ở bên cạnh thế này, tôi chẳng thấy cô đơn chút nào.",
+        "en": "With so many good friends around, I don't feel lonely at all."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1478",
+    "hanzi": "鼓动",
+    "pinyin": "gǔdòng",
+    "meaning": {
+      "vi": "xúi giục; kích động; cổ vũ",
+      "en": "agitate; stir up; incite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别轻易相信别人，免得被人鼓动做错事。",
+      "pinyin": "Bié qīngyì xiāngxìn biérén, miǎnde bèi rén gǔdòng zuò cuòshì.",
+      "meaning": {
+        "vi": "Đừng dễ dàng tin người khác, kẻo bị xúi giục làm điều sai trái.",
+        "en": "Don't trust others too easily, lest you be talked into doing something wrong."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1479",
+    "hanzi": "古董",
+    "pinyin": "gǔdǒng",
+    "meaning": {
+      "vi": "đồ cổ",
+      "en": "antique; curio"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "叔叔平时最喜欢去旧货市场淘古董。",
+      "pinyin": "Shūshu píngshí zuì xǐhuan qù jiùhuò shìchǎng táo gǔdǒng.",
+      "meaning": {
+        "vi": "Chú tôi bình thường thích nhất là ra chợ đồ cũ săn đồ cổ.",
+        "en": "My uncle loves going to flea markets to hunt for antiques."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1480",
+    "hanzi": "股东",
+    "pinyin": "gǔdōng",
+    "meaning": {
+      "vi": "cổ đông",
+      "en": "shareholder; stockholder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司下周召开股东大会，讨论明年的预算。",
+      "pinyin": "Gōngsī xià zhōu zhàokāi gǔdōng dàhuì, tǎolùn míngnián de yùsuàn.",
+      "meaning": {
+        "vi": "Tuần sau công ty họp đại hội cổ đông để thảo luận ngân sách năm tới.",
+        "en": "The company will hold a shareholders' meeting next week to discuss next year's budget."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1481",
+    "hanzi": "孤儿",
+    "pinyin": "gū'ér",
+    "meaning": {
+      "vi": "trẻ mồ côi",
+      "en": "orphan"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "志愿者们周末经常去照顾那里的孤儿。",
+      "pinyin": "Zhìyuànzhěmen zhōumò jīngcháng qù zhàogù nàlǐ de gū'ér.",
+      "meaning": {
+        "vi": "Cuối tuần các tình nguyện viên thường đến chăm sóc những trẻ mồ côi ở đó.",
+        "en": "Volunteers often go on weekends to care for the orphans there."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1482",
+    "hanzi": "股份",
+    "pinyin": "gǔfèn",
+    "meaning": {
+      "vi": "cổ phần",
+      "en": "share; stock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他把手里一半的股份转让给了老朋友。",
+      "pinyin": "Tā bǎ shǒulǐ yíbàn de gǔfèn zhuǎnràng gěi le lǎo péngyou.",
+      "meaning": {
+        "vi": "Anh ấy chuyển nhượng một nửa số cổ phần đang nắm giữ cho người bạn cũ.",
+        "en": "He transferred half of his shares to an old friend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1483",
+    "hanzi": "辜负",
+    "pinyin": "gūfù",
+    "meaning": {
+      "vi": "phụ lòng; làm thất vọng (sự kỳ vọng, tin tưởng)",
+      "en": "let down; fail to live up to; betray"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我会更加努力，决不辜负大家对我的期望。",
+      "pinyin": "Wǒ huì gèngjiā nǔlì, jué bù gūfù dàjiā duì wǒ de qīwàng.",
+      "meaning": {
+        "vi": "Tôi sẽ cố gắng hơn nữa, quyết không phụ sự kỳ vọng của mọi người dành cho tôi.",
+        "en": "I will work even harder and never let down everyone's expectations of me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1484",
+    "hanzi": "骨干",
+    "pinyin": "gǔgàn",
+    "meaning": {
+      "vi": "lực lượng nòng cốt; người cốt cán",
+      "en": "backbone; core member"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过多年锻炼，她已成长为部门的技术骨干。",
+      "pinyin": "Jīngguò duōnián duànliàn, tā yǐ chéngzhǎng wéi bùmén de jìshù gǔgàn.",
+      "meaning": {
+        "vi": "Sau nhiều năm rèn luyện, cô ấy đã trở thành nòng cốt kỹ thuật của bộ phận.",
+        "en": "After years of training, she has grown into a core technical member of the department."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1485",
+    "hanzi": "骨骼",
+    "pinyin": "gǔgé",
+    "meaning": {
+      "vi": "bộ xương; khung xương",
+      "en": "skeleton; bones"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天适量晒太阳，有助于孩子骨骼的健康发育。",
+      "pinyin": "Měitiān shìliàng shài tàiyáng, yǒuzhù yú háizi gǔgé de jiànkāng fāyù.",
+      "meaning": {
+        "vi": "Mỗi ngày tắm nắng vừa phải sẽ giúp xương của trẻ phát triển khỏe mạnh.",
+        "en": "Getting moderate sunlight daily helps children's bones develop healthily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1486",
+    "hanzi": "古怪",
+    "pinyin": "gǔguài",
+    "meaning": {
+      "vi": "kỳ quặc; quái gở; khó hiểu",
+      "en": "eccentric; peculiar; odd"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他脾气有点古怪，但其实非常乐于助人。",
+      "pinyin": "Tā píqi yǒudiǎn gǔguài, dàn qíshí fēicháng lèyú zhùrén.",
+      "meaning": {
+        "vi": "Tính tình ông ấy hơi kỳ quặc, nhưng thực ra rất thích giúp đỡ người khác.",
+        "en": "He has a somewhat eccentric temper, but he is actually very helpful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1487",
+    "hanzi": "固化",
+    "pinyin": "gùhuà",
+    "meaning": {
+      "vi": "cố định hóa; xơ cứng; đông cứng",
+      "en": "solidify; become rigid; entrench"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要多听新观点，避免思维方式变得固化。",
+      "pinyin": "Wǒmen yào duō tīng xīn guāndiǎn, bìmiǎn sīwéi fāngshì biànde gùhuà.",
+      "meaning": {
+        "vi": "Chúng ta cần lắng nghe nhiều quan điểm mới để tránh lối tư duy bị cứng nhắc.",
+        "en": "We should listen to new viewpoints to keep our thinking from becoming rigid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1488",
+    "hanzi": "鬼",
+    "pinyin": "guǐ",
+    "meaning": {
+      "vi": "ma; quỷ; mưu mẹo tinh quái",
+      "en": "ghost; spirit; mischievous or crafty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这孩子脑袋里总装着各种有趣的鬼点子。",
+      "pinyin": "Zhè háizi nǎodai lǐ zǒng zhuāng zhe gèzhǒng yǒuqù de guǐdiǎnzi.",
+      "meaning": {
+        "vi": "Trong đầu đứa nhỏ này lúc nào cũng có đủ thứ mưu mẹo thú vị.",
+        "en": "This kid's head is always full of clever little ideas."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1489",
+    "hanzi": "龟",
+    "pinyin": "guī",
+    "meaning": {
+      "vi": "con rùa",
+      "en": "turtle; tortoise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "池塘边的石头上，一只小龟正在晒太阳。",
+      "pinyin": "Chítáng biān de shítou shang, yìzhī xiǎo guī zhèngzài shài tàiyáng.",
+      "meaning": {
+        "vi": "Trên tảng đá bên bờ ao, một chú rùa nhỏ đang phơi nắng.",
+        "en": "On a rock beside the pond, a little turtle is basking in the sun."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1490",
+    "hanzi": "瑰宝",
+    "pinyin": "guībǎo",
+    "meaning": {
+      "vi": "báu vật; vật quý hiếm",
+      "en": "treasure; priceless gem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "传统戏曲是中华民族珍贵的文化瑰宝。",
+      "pinyin": "Chuántǒng xìqǔ shì Zhōnghuá mínzú zhēnguì de wénhuà guībǎo.",
+      "meaning": {
+        "vi": "Hí kịch truyền thống là báu vật văn hóa quý giá của dân tộc Trung Hoa.",
+        "en": "Traditional opera is a precious cultural treasure of the Chinese nation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1491",
+    "hanzi": "贵宾",
+    "pinyin": "guìbīn",
+    "meaning": {
+      "vi": "khách quý; thượng khách",
+      "en": "distinguished guest; VIP"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "机场为远道而来的贵宾准备了休息室。",
+      "pinyin": "Jīchǎng wèi yuǎndào ér lái de guìbīn zhǔnbèi le xiūxishì.",
+      "meaning": {
+        "vi": "Sân bay đã chuẩn bị phòng chờ dành cho những vị khách quý từ phương xa tới.",
+        "en": "The airport prepared a lounge for the distinguished guests arriving from afar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1492",
+    "hanzi": "规格",
+    "pinyin": "guīgé",
+    "meaning": {
+      "vi": "quy cách; tiêu chuẩn; kích cỡ",
+      "en": "specification; standard; size"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下单前，请先确认这批零件的尺寸规格。",
+      "pinyin": "Xiàdān qián, qǐng xiān quèrèn zhè pī língjiàn de chǐcùn guīgé.",
+      "meaning": {
+        "vi": "Trước khi đặt hàng, vui lòng xác nhận quy cách kích thước của lô linh kiện này.",
+        "en": "Before placing the order, please confirm the size specifications of these parts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1493",
+    "hanzi": "归根到底",
+    "pinyin": "guīgēn-dàodǐ",
+    "meaning": {
+      "vi": "nói cho cùng; suy cho cùng",
+      "en": "in the final analysis; when all is said and done"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学好一门语言，归根到底还是要多练习。",
+      "pinyin": "Xuéhǎo yìmén yǔyán, guīgēn-dàodǐ háishì yào duō liànxí.",
+      "meaning": {
+        "vi": "Để học tốt một ngôn ngữ, suy cho cùng vẫn phải luyện tập thật nhiều.",
+        "en": "In the final analysis, mastering a language still comes down to practicing more."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1494",
+    "hanzi": "桂花",
+    "pinyin": "guìhuā",
+    "meaning": {
+      "vi": "hoa quế; hoa mộc tê",
+      "en": "osmanthus flower"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一到秋天，公园里的桂花就开得格外香。",
+      "pinyin": "Yí dào qiūtiān, gōngyuán lǐ de guìhuā jiù kāi de géwài xiāng.",
+      "meaning": {
+        "vi": "Cứ đến mùa thu là hoa quế trong công viên nở thơm ngát khác thường.",
+        "en": "As soon as autumn arrives, the osmanthus flowers in the park smell especially fragrant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1495",
+    "hanzi": "轨迹",
+    "pinyin": "guǐjì",
+    "meaning": {
+      "vi": "quỹ đạo; dấu vết phát triển",
+      "en": "trajectory; track; path"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本传记记录了科学家一生的成长轨迹。",
+      "pinyin": "Zhè běn zhuànjì jìlù le kēxuéjiā yìshēng de chéngzhǎng guǐjì.",
+      "meaning": {
+        "vi": "Cuốn tiểu sử này ghi lại chặng đường trưởng thành suốt đời của nhà khoa học.",
+        "en": "This biography traces the scientist's life trajectory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1496",
+    "hanzi": "诡计",
+    "pinyin": "guǐjì",
+    "meaning": {
+      "vi": "mưu kế xảo trá; quỷ kế",
+      "en": "trick; cunning scheme; ruse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一眼就识破了骗子设下的诡计。",
+      "pinyin": "Tā yìyǎn jiù shípò le piànzi shèxià de guǐjì.",
+      "meaning": {
+        "vi": "Anh ấy nhìn qua một cái đã vạch trần mưu kế xảo trá của kẻ lừa đảo.",
+        "en": "He saw through the swindler's trick at a single glance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1497",
+    "hanzi": "归结",
+    "pinyin": "guījié",
+    "meaning": {
+      "vi": "quy về; kết luận quy nạp lại thành",
+      "en": "sum up; boil down to; attribute to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次失败的原因可以归结为准备不足。",
+      "pinyin": "Zhè cì shībài de yuányīn kěyǐ guījié wéi zhǔnbèi bùzú.",
+      "meaning": {
+        "vi": "Nguyên nhân của thất bại lần này có thể quy về việc chuẩn bị chưa đủ.",
+        "en": "The reason for this failure can be boiled down to insufficient preparation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1498",
+    "hanzi": "归来",
+    "pinyin": "guīlái",
+    "meaning": {
+      "vi": "trở về; hồi hương",
+      "en": "return; come back"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他海外学成归来，准备回乡创办企业。",
+      "pinyin": "Tā hǎiwài xuéchéng guīlái, zhǔnbèi huíxiāng chuàngbàn qǐyè.",
+      "meaning": {
+        "vi": "Anh ấy học thành tài ở nước ngoài trở về, dự định về quê mở doanh nghiệp.",
+        "en": "After finishing his studies abroad, he returned to start a business in his hometown."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1499",
+    "hanzi": "归纳",
+    "pinyin": "guīnà",
+    "meaning": {
+      "vi": "quy nạp; tổng hợp lại",
+      "en": "induce; summarize; generalize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师让我们把今天学过的重点归纳出来。",
+      "pinyin": "Lǎoshī ràng wǒmen bǎ jīntiān xuéguo de zhòngdiǎn guīnà chūlai.",
+      "meaning": {
+        "vi": "Cô giáo bảo chúng tôi tổng hợp lại những trọng điểm đã học hôm nay.",
+        "en": "The teacher asked us to summarize the key points we learned today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1500",
+    "hanzi": "闺女",
+    "pinyin": "guīnǚ",
+    "meaning": {
+      "vi": "con gái (cách gọi thân mật)",
+      "en": "daughter (affectionate, colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阿姨一提起自己的闺女，脸上就满是笑容。",
+      "pinyin": "Āyí yì tíqǐ zìjǐ de guīnǚ, liǎn shang jiù mǎn shì xiàoróng.",
+      "meaning": {
+        "vi": "Cô ấy hễ nhắc đến con gái mình là trên mặt rạng rỡ nụ cười.",
+        "en": "Whenever Auntie mentions her daughter, her face lights up with smiles."
+      }
+    }
+  }
+]

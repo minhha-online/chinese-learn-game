@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk4_0351",
+    "hanzi": "交通",
+    "pinyin": "jiāotōng",
+    "meaning": {
+      "vi": "giao thông",
+      "en": "traffic; transportation"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "早上上班时间交通很堵。",
+      "pinyin": "Zǎoshang shàngbān shíjiān jiāotōng hěn dǔ.",
+      "meaning": {
+        "vi": "Buổi sáng giờ đi làm giao thông rất tắc.",
+        "en": "Traffic is very congested during the morning rush hour."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0352",
+    "hanzi": "教学",
+    "pinyin": "jiàoxué",
+    "meaning": {
+      "vi": "giảng dạy; dạy học",
+      "en": "teaching; education; instruction"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这位老师的教学方法很有趣。",
+      "pinyin": "Zhè wèi lǎoshī de jiàoxué fāngfǎ hěn yǒuqù.",
+      "meaning": {
+        "vi": "Phương pháp giảng dạy của giáo viên này rất thú vị.",
+        "en": "This teacher's teaching method is very interesting."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0353",
+    "hanzi": "教育",
+    "pinyin": "jiàoyù",
+    "meaning": {
+      "vi": "giáo dục; dạy dỗ",
+      "en": "education; to educate"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "父母应该重视孩子的教育。",
+      "pinyin": "Fùmǔ yīnggāi zhòngshì háizi de jiàoyù.",
+      "meaning": {
+        "vi": "Cha mẹ nên coi trọng việc giáo dục con cái.",
+        "en": "Parents should attach importance to their children's education."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0354",
+    "hanzi": "叫作",
+    "pinyin": "jiàozuò",
+    "meaning": {
+      "vi": "gọi là; tên là",
+      "en": "to be called; to be known as"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "中国有一种动物叫作大熊猫。",
+      "pinyin": "Zhōngguó yǒu yì zhǒng dòngwù jiàozuò dàxióngmāo.",
+      "meaning": {
+        "vi": "Ở Trung Quốc có một loài động vật gọi là gấu trúc lớn.",
+        "en": "In China there is an animal called the giant panda."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0355",
+    "hanzi": "价钱",
+    "pinyin": "jiàqián",
+    "meaning": {
+      "vi": "giá tiền; giá cả",
+      "en": "price; cost"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们先问一下这个包的价钱。",
+      "pinyin": "Wǒmen xiān wèn yíxià zhè gè bāo de jiàqián.",
+      "meaning": {
+        "vi": "Chúng ta hỏi giá cái túi này trước đã.",
+        "en": "Let's ask the price of this bag first."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0356",
+    "hanzi": "加强",
+    "pinyin": "jiāqiáng",
+    "meaning": {
+      "vi": "tăng cường; củng cố",
+      "en": "to strengthen; to enhance; to reinforce"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "两个公司决定加强合作。",
+      "pinyin": "Liǎng gè gōngsī juédìng jiāqiáng hézuò.",
+      "meaning": {
+        "vi": "Hai công ty quyết định tăng cường hợp tác.",
+        "en": "The two companies decided to strengthen cooperation."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0357",
+    "hanzi": "假日",
+    "pinyin": "jiàrì",
+    "meaning": {
+      "vi": "ngày nghỉ; ngày lễ",
+      "en": "holiday; day off"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "假日里公园的游客非常多。",
+      "pinyin": "Jiàrì lǐ gōngyuán de yóukè fēicháng duō.",
+      "meaning": {
+        "vi": "Vào ngày nghỉ, du khách trong công viên rất đông.",
+        "en": "There are lots of visitors in the park on holidays."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0358",
+    "hanzi": "加入",
+    "pinyin": "jiārù",
+    "meaning": {
+      "vi": "tham gia; gia nhập",
+      "en": "to join; to become a member of; to add"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他去年加入了公司的足球队。",
+      "pinyin": "Tā qùnián jiārù le gōngsī de zúqiúduì.",
+      "meaning": {
+        "vi": "Năm ngoái anh ấy đã gia nhập đội bóng đá của công ty.",
+        "en": "He joined the company's soccer team last year."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0359",
+    "hanzi": "加上",
+    "pinyin": "jiāshàng",
+    "meaning": {
+      "vi": "cộng thêm; thêm vào đó",
+      "en": "in addition; plus; to add"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "今天下雨，加上堵车，我迟到了。",
+      "pinyin": "Jīntiān xiàyǔ, jiāshàng dǔchē, wǒ chídào le.",
+      "meaning": {
+        "vi": "Hôm nay trời mưa, thêm vào đó là tắc đường nên tôi đến muộn.",
+        "en": "It rained today, and with the traffic jam on top of that, I was late."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0360",
+    "hanzi": "家庭",
+    "pinyin": "jiātíng",
+    "meaning": {
+      "vi": "gia đình",
+      "en": "family; household"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她来自一个非常幸福的家庭。",
+      "pinyin": "Tā láizì yí gè fēicháng xìngfú de jiātíng.",
+      "meaning": {
+        "vi": "Cô ấy xuất thân từ một gia đình rất hạnh phúc.",
+        "en": "She comes from a very happy family."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0361",
+    "hanzi": "家乡",
+    "pinyin": "jiāxiāng",
+    "meaning": {
+      "vi": "quê hương",
+      "en": "hometown; native place"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "春节的时候我一定回家乡看看。",
+      "pinyin": "Chūnjié de shíhou wǒ yídìng huí jiāxiāng kànkan.",
+      "meaning": {
+        "vi": "Dịp Tết tôi nhất định về quê thăm.",
+        "en": "I will definitely go back to visit my hometown during the Spring Festival."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0362",
+    "hanzi": "加油",
+    "pinyin": "jiāyóu",
+    "meaning": {
+      "vi": "cố lên; cổ vũ; đổ xăng",
+      "en": "to cheer on; keep it up; to refuel"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "快要考试了，你一定要加油！",
+      "pinyin": "Kuàiyào kǎoshì le, nǐ yídìng yào jiāyóu!",
+      "meaning": {
+        "vi": "Sắp thi rồi, bạn nhất định phải cố lên nhé!",
+        "en": "The exam is coming up soon, so be sure to keep it up!"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0363",
+    "hanzi": "加油站",
+    "pinyin": "jiāyóuzhàn",
+    "meaning": {
+      "vi": "trạm xăng; cây xăng",
+      "en": "gas station; petrol station"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "车快没油了，我们去找加油站吧。",
+      "pinyin": "Chē kuài méi yóu le, wǒmen qù zhǎo jiāyóuzhàn ba.",
+      "meaning": {
+        "vi": "Xe sắp hết xăng rồi, chúng ta đi tìm trạm xăng đi.",
+        "en": "The car is almost out of gas; let's go find a gas station."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0364",
+    "hanzi": "家长",
+    "pinyin": "jiāzhǎng",
+    "meaning": {
+      "vi": "phụ huynh; cha mẹ học sinh",
+      "en": "parent; guardian (of a student)"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "星期五下午学校要开家长会。",
+      "pinyin": "Xīngqīwǔ xiàwǔ xuéxiào yào kāi jiāzhǎnghuì.",
+      "meaning": {
+        "vi": "Chiều thứ Sáu nhà trường sẽ tổ chức họp phụ huynh.",
+        "en": "The school is holding a parent-teacher meeting on Friday afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0365",
+    "hanzi": "基本",
+    "pinyin": "jīběn",
+    "meaning": {
+      "vi": "cơ bản; chủ yếu",
+      "en": "basic; fundamental; basically"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们已经了解了基本情况。",
+      "pinyin": "Wǒmen yǐjīng liǎojiě le jīběn qíngkuàng.",
+      "meaning": {
+        "vi": "Chúng tôi đã nắm rõ tình hình cơ bản rồi.",
+        "en": "We already understand the basic situation."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0366",
+    "hanzi": "基本上",
+    "pinyin": "jīběnshàng",
+    "meaning": {
+      "vi": "về cơ bản; hầu như",
+      "en": "basically; on the whole"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这个计划我们已经基本上完成了。",
+      "pinyin": "Zhè gè jìhuà wǒmen yǐjīng jīběnshàng wánchéng le.",
+      "meaning": {
+        "vi": "Kế hoạch này chúng tôi về cơ bản đã hoàn thành rồi.",
+        "en": "We have basically completed this plan."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0367",
+    "hanzi": "基础",
+    "pinyin": "jīchǔ",
+    "meaning": {
+      "vi": "nền tảng; cơ sở",
+      "en": "foundation; basis; base"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "学好拼音能为汉语打好基础。",
+      "pinyin": "Xuéhǎo pīnyīn néng wèi Hànyǔ dǎhǎo jīchǔ.",
+      "meaning": {
+        "vi": "Học tốt bính âm có thể đặt nền tảng vững cho tiếng Trung.",
+        "en": "Learning pinyin well builds a good foundation for Chinese."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0368",
+    "hanzi": "激动",
+    "pinyin": "jīdòng",
+    "meaning": {
+      "vi": "xúc động; phấn khích; kích động",
+      "en": "excited; moved; to excite"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "听到这个好消息，她非常激动。",
+      "pinyin": "Tīngdào zhè gè hǎo xiāoxi, tā fēicháng jīdòng.",
+      "meaning": {
+        "vi": "Nghe thấy tin vui này, cô ấy vô cùng xúc động.",
+        "en": "She was very excited to hear this good news."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0369",
+    "hanzi": "街道",
+    "pinyin": "jiēdào",
+    "meaning": {
+      "vi": "đường phố; khu phố",
+      "en": "street; road"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "雨后街道变得非常干净。",
+      "pinyin": "Yǔ hòu jiēdào biàn de fēicháng gānjìng.",
+      "meaning": {
+        "vi": "Sau cơn mưa đường phố trở nên rất sạch sẽ.",
+        "en": "After the rain, the streets became very clean."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0370",
+    "hanzi": "结果",
+    "pinyin": "jiéguǒ",
+    "meaning": {
+      "vi": "kết quả; cuối cùng thì",
+      "en": "result; outcome; as a result"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "考试结果明天才会出来。",
+      "pinyin": "Kǎoshì jiéguǒ míngtiān cái huì chūlái.",
+      "meaning": {
+        "vi": "Kết quả thi ngày mai mới có.",
+        "en": "The exam results won't come out until tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0371",
+    "hanzi": "节假日",
+    "pinyin": "jiéjiàrì",
+    "meaning": {
+      "vi": "ngày lễ; kỳ nghỉ lễ",
+      "en": "holidays; festivals and holidays"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "节假日期间火车票很难买。",
+      "pinyin": "Jiéjiàrì qījiān huǒchēpiào hěn nán mǎi.",
+      "meaning": {
+        "vi": "Trong dịp nghỉ lễ vé tàu hỏa rất khó mua.",
+        "en": "Train tickets are very hard to buy during the holidays."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0372",
+    "hanzi": "解释",
+    "pinyin": "jiěshì",
+    "meaning": {
+      "vi": "giải thích",
+      "en": "to explain; explanation"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你能再解释一遍这个问题吗？",
+      "pinyin": "Nǐ néng zài jiěshì yí biàn zhè gè wèntí ma?",
+      "meaning": {
+        "vi": "Bạn có thể giải thích lại câu hỏi này một lần nữa không?",
+        "en": "Can you explain this question one more time?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0373",
+    "hanzi": "接受",
+    "pinyin": "jiēshòu",
+    "meaning": {
+      "vi": "tiếp nhận; chấp nhận; tiếp thu",
+      "en": "to accept; to receive"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她很高兴地接受了我们的建议。",
+      "pinyin": "Tā hěn gāoxìng de jiēshòu le wǒmen de jiànyì.",
+      "meaning": {
+        "vi": "Cô ấy vui vẻ tiếp thu lời đề nghị của chúng tôi.",
+        "en": "She happily accepted our suggestion."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0374",
+    "hanzi": "节约",
+    "pinyin": "jiéyuē",
+    "meaning": {
+      "vi": "tiết kiệm",
+      "en": "to save; to economize; frugal"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我们平时要注意节约用水。",
+      "pinyin": "Wǒmen píngshí yào zhùyì jiéyuē yòngshuǐ.",
+      "meaning": {
+        "vi": "Ngày thường chúng ta cần chú ý tiết kiệm nước.",
+        "en": "We should pay attention to saving water in daily life."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0375",
+    "hanzi": "结账",
+    "pinyin": "jiézhàng",
+    "meaning": {
+      "vi": "thanh toán; tính tiền",
+      "en": "to pay the bill; to check out"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "服务员，我们要结账。",
+      "pinyin": "Fúwùyuán, wǒmen yào jiézhàng.",
+      "meaning": {
+        "vi": "Phục vụ ơi, chúng tôi muốn tính tiền.",
+        "en": "Waiter, we'd like to pay the bill."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0376",
+    "hanzi": "接着",
+    "pinyin": "jiēzhe",
+    "meaning": {
+      "vi": "tiếp theo; tiếp tục; sau đó",
+      "en": "then; next; to continue; to go on"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你休息一下再接着做吧。",
+      "pinyin": "Nǐ xiūxi yíxià zài jiēzhe zuò ba.",
+      "meaning": {
+        "vi": "Bạn nghỉ một chút rồi làm tiếp đi.",
+        "en": "Take a short rest and then continue doing it."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0377",
+    "hanzi": "计划",
+    "pinyin": "jìhuà",
+    "meaning": {
+      "vi": "kế hoạch; lên kế hoạch",
+      "en": "plan; to plan"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "你暑假有什么旅行计划？",
+      "pinyin": "Nǐ shǔjià yǒu shénme lǚxíng jìhuà?",
+      "meaning": {
+        "vi": "Kỳ nghỉ hè bạn có kế hoạch du lịch gì?",
+        "en": "What travel plans do you have for summer vacation?"
+      }
+    }
+  },
+  {
+    "id": "hsk4_0378",
+    "hanzi": "积极",
+    "pinyin": "jījí",
+    "meaning": {
+      "vi": "tích cực; năng nổ",
+      "en": "active; positive; proactive"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他每天都积极参加体育锻炼。",
+      "pinyin": "Tā měitiān dōu jījí cānjiā tǐyù duànliàn.",
+      "meaning": {
+        "vi": "Mỗi ngày anh ấy đều tích cực tham gia rèn luyện thể thao.",
+        "en": "He actively takes part in physical exercise every day."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0379",
+    "hanzi": "积累",
+    "pinyin": "jīlěi",
+    "meaning": {
+      "vi": "tích lũy",
+      "en": "to accumulate; accumulation"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "年轻人要在工作中多积累经验。",
+      "pinyin": "Niánqīngrén yào zài gōngzuò zhōng duō jīlěi jīngyàn.",
+      "meaning": {
+        "vi": "Người trẻ cần tích lũy nhiều kinh nghiệm trong công việc.",
+        "en": "Young people should accumulate more experience through work."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0380",
+    "hanzi": "仅",
+    "pinyin": "jǐn",
+    "meaning": {
+      "vi": "chỉ; chỉ có",
+      "en": "only; merely"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "从这里走路仅需要五分钟。",
+      "pinyin": "Cóng zhèlǐ zǒulù jǐn xūyào wǔ fēnzhōng.",
+      "meaning": {
+        "vi": "Đi bộ từ đây chỉ mất năm phút.",
+        "en": "It takes only five minutes to walk from here."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0381",
+    "hanzi": "精彩",
+    "pinyin": "jīngcǎi",
+    "meaning": {
+      "vi": "đặc sắc; xuất sắc; hấp dẫn",
+      "en": "wonderful; brilliant; splendid"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "昨晚的足球比赛非常精彩。",
+      "pinyin": "Zuówǎn de zúqiú bǐsài fēicháng jīngcǎi.",
+      "meaning": {
+        "vi": "Trận bóng đá tối qua vô cùng hấp dẫn.",
+        "en": "Last night's soccer match was very exciting."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0382",
+    "hanzi": "警察",
+    "pinyin": "jǐngchá",
+    "meaning": {
+      "vi": "cảnh sát; công an",
+      "en": "police; police officer"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "钱包丢了，我们去问问警察吧。",
+      "pinyin": "Qiánbāo diū le, wǒmen qù wènwen jǐngchá ba.",
+      "meaning": {
+        "vi": "Mất ví rồi, chúng ta đi hỏi cảnh sát đi.",
+        "en": "The wallet is lost; let's go ask a police officer."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0383",
+    "hanzi": "景点",
+    "pinyin": "jǐngdiǎn",
+    "meaning": {
+      "vi": "điểm tham quan; danh thắng",
+      "en": "scenic spot; tourist attraction"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "北京有很多著名的旅游景点。",
+      "pinyin": "Běijīng yǒu hěn duō zhùmíng de lǚyóu jǐngdiǎn.",
+      "meaning": {
+        "vi": "Bắc Kinh có rất nhiều điểm du lịch nổi tiếng.",
+        "en": "Beijing has many famous tourist attractions."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0384",
+    "hanzi": "经济",
+    "pinyin": "jīngjì",
+    "meaning": {
+      "vi": "kinh tế; tiết kiệm",
+      "en": "economy; economic; economical"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这几年这里的经济发展很快。",
+      "pinyin": "Zhè jǐ nián zhèlǐ de jīngjì fāzhǎn hěn kuài.",
+      "meaning": {
+        "vi": "Mấy năm nay kinh tế ở đây phát triển rất nhanh.",
+        "en": "The economy here has developed very quickly over the past few years."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0385",
+    "hanzi": "京剧",
+    "pinyin": "jīngjù",
+    "meaning": {
+      "vi": "Kinh kịch",
+      "en": "Peking Opera; Beijing Opera"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "爷爷非常喜欢看京剧。",
+      "pinyin": "Yéye fēicháng xǐhuan kàn Jīngjù.",
+      "meaning": {
+        "vi": "Ông nội rất thích xem Kinh kịch.",
+        "en": "Grandpa really likes watching Peking Opera."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0386",
+    "hanzi": "经历",
+    "pinyin": "jīnglì",
+    "meaning": {
+      "vi": "trải nghiệm; trải qua; kinh nghiệm",
+      "en": "to experience; experience"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "那次旅行是一段难忘的经历。",
+      "pinyin": "Nà cì lǚxíng shì yí duàn nánwàng de jīnglì.",
+      "meaning": {
+        "vi": "Chuyến du lịch đó là một trải nghiệm khó quên.",
+        "en": "That trip was an unforgettable experience."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0387",
+    "hanzi": "景区",
+    "pinyin": "jǐngqū",
+    "meaning": {
+      "vi": "khu thắng cảnh; khu du lịch",
+      "en": "scenic area; tourist zone"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "周末这个景区里人特别多。",
+      "pinyin": "Zhōumò zhè gè jǐngqū lǐ rén tèbié duō.",
+      "meaning": {
+        "vi": "Cuối tuần khu thắng cảnh này đặc biệt đông người.",
+        "en": "This scenic area is especially crowded on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0388",
+    "hanzi": "竟然",
+    "pinyin": "jìngrán",
+    "meaning": {
+      "vi": "không ngờ; thế mà lại; lại dám",
+      "en": "unexpectedly; to one's surprise; actually"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "这么简单的题她竟然做错了。",
+      "pinyin": "Zhème jiǎndān de tí tā jìngrán zuò cuò le.",
+      "meaning": {
+        "vi": "Câu hỏi đơn giản thế mà cô ấy lại làm sai.",
+        "en": "Surprisingly, she got such a simple question wrong."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0389",
+    "hanzi": "景色",
+    "pinyin": "jǐngsè",
+    "meaning": {
+      "vi": "phong cảnh; cảnh sắc",
+      "en": "scenery; view; landscape"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "秋天的山里景色美极了。",
+      "pinyin": "Qiūtiān de shān lǐ jǐngsè měi jí le.",
+      "meaning": {
+        "vi": "Phong cảnh trong núi mùa thu đẹp vô cùng.",
+        "en": "The scenery in the mountains in autumn is extremely beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0390",
+    "hanzi": "尽管",
+    "pinyin": "jǐnguǎn",
+    "meaning": {
+      "vi": "mặc dù; cứ tự nhiên",
+      "en": "although; even though; feel free to"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "尽管下着雨，他还是准时来了。",
+      "pinyin": "Jǐnguǎn xiàzhe yǔ, tā háishi zhǔnshí lái le.",
+      "meaning": {
+        "vi": "Mặc dù trời đang mưa, anh ấy vẫn đến đúng giờ.",
+        "en": "Although it was raining, he still arrived on time."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0391",
+    "hanzi": "经验",
+    "pinyin": "jīngyàn",
+    "meaning": {
+      "vi": "kinh nghiệm",
+      "en": "experience"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "她有五年的翻译工作经验。",
+      "pinyin": "Tā yǒu wǔ nián de fānyì gōngzuò jīngyàn.",
+      "meaning": {
+        "vi": "Cô ấy có năm năm kinh nghiệm làm phiên dịch.",
+        "en": "She has five years of work experience in translation."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0392",
+    "hanzi": "竞争",
+    "pinyin": "jìngzhēng",
+    "meaning": {
+      "vi": "cạnh tranh",
+      "en": "to compete; competition"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "现在的市场竞争越来越激烈。",
+      "pinyin": "Xiànzài de shìchǎng jìngzhēng yuè lái yuè jīliè.",
+      "meaning": {
+        "vi": "Cạnh tranh thị trường hiện nay ngày càng gay gắt.",
+        "en": "Market competition is becoming increasingly fierce nowadays."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0393",
+    "hanzi": "镜子",
+    "pinyin": "jìngzi",
+    "meaning": {
+      "vi": "gương; cái gương",
+      "en": "mirror"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "出门前他照了一下镜子。",
+      "pinyin": "Chūmén qián tā zhào le yíxià jìngzi.",
+      "meaning": {
+        "vi": "Trước khi ra ngoài anh ấy soi gương một lát.",
+        "en": "He glanced in the mirror before going out."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0394",
+    "hanzi": "今后",
+    "pinyin": "jīnhòu",
+    "meaning": {
+      "vi": "từ nay về sau; sau này",
+      "en": "from now on; in the future"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "我今后一定会更加努力学习。",
+      "pinyin": "Wǒ jīnhòu yídìng huì gèngjiā nǔlì xuéxí.",
+      "meaning": {
+        "vi": "Từ nay về sau tôi nhất định sẽ học tập chăm chỉ hơn nữa.",
+        "en": "From now on, I will definitely study even harder."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0395",
+    "hanzi": "仅仅",
+    "pinyin": "jǐnjǐn",
+    "meaning": {
+      "vi": "chỉ vỏn vẹn; chỉ mới",
+      "en": "only; merely; barely"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他来中国仅仅三个月，汉语就不错了。",
+      "pinyin": "Tā lái Zhōngguó jǐnjǐn sān gè yuè, Hànyǔ jiù búcuò le.",
+      "meaning": {
+        "vi": "Anh ấy đến Trung Quốc mới có ba tháng mà tiếng Trung đã khá rồi.",
+        "en": "He has only been in China for three months, and his Chinese is already quite good."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0396",
+    "hanzi": "进入",
+    "pinyin": "jìnrù",
+    "meaning": {
+      "vi": "đi vào; bước vào",
+      "en": "to enter; to get into"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "请排队进入会议室。",
+      "pinyin": "Qǐng páiduì jìnrù huìyìshì.",
+      "meaning": {
+        "vi": "Xin hãy xếp hàng đi vào phòng họp.",
+        "en": "Please line up to enter the meeting room."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0397",
+    "hanzi": "进行",
+    "pinyin": "jìnxíng",
+    "meaning": {
+      "vi": "tiến hành",
+      "en": "to carry out; to conduct; to proceed"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "他们正在教室里进行讨论。",
+      "pinyin": "Tāmen zhèngzài jiàoshì lǐ jìnxíng tǎolùn.",
+      "meaning": {
+        "vi": "Họ đang tiến hành thảo luận trong lớp học.",
+        "en": "They are holding a discussion in the classroom."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0398",
+    "hanzi": "紧张",
+    "pinyin": "jǐnzhāng",
+    "meaning": {
+      "vi": "căng thẳng; hồi hộp; khẩn trương",
+      "en": "nervous; tense; tight"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "第一次上台演讲，我有点儿紧张。",
+      "pinyin": "Dì yī cì shàngtái yǎnjiǎng, wǒ yǒudiǎnr jǐnzhāng.",
+      "meaning": {
+        "vi": "Lần đầu lên sân khấu phát biểu, tôi hơi hồi hộp.",
+        "en": "I'm a little nervous giving a speech on stage for the first time."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0399",
+    "hanzi": "禁止",
+    "pinyin": "jìnzhǐ",
+    "meaning": {
+      "vi": "cấm; nghiêm cấm",
+      "en": "to prohibit; to forbid; to ban"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "地铁站里禁止吸烟。",
+      "pinyin": "Dìtiězhàn lǐ jìnzhǐ xīyān.",
+      "meaning": {
+        "vi": "Trong ga tàu điện ngầm cấm hút thuốc.",
+        "en": "Smoking is prohibited inside the subway station."
+      }
+    }
+  },
+  {
+    "id": "hsk4_0400",
+    "hanzi": "既然",
+    "pinyin": "jìrán",
+    "meaning": {
+      "vi": "đã vậy thì; đã… thì…",
+      "en": "since; now that; as"
+    },
+    "hsk_level": 4,
+    "example": {
+      "hanzi": "既然你不想去，那我们就不去了。",
+      "pinyin": "Jìrán nǐ bù xiǎng qù, nà wǒmen jiù bú qù le.",
+      "meaning": {
+        "vi": "Đã là bạn không muốn đi thì chúng ta không đi nữa.",
+        "en": "Since you don't want to go, we won't go then."
+      }
+    }
+  }
+]

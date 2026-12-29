@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk5_0451",
+    "hanzi": "果实",
+    "pinyin": "guǒshí",
+    "meaning": {
+      "vi": "quả; thành quả",
+      "en": "fruit; fruits (of one's labor); outcome"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "秋天到了，树上的果实已经成熟了。",
+      "pinyin": "Qiūtiān dào le, shù shàng de guǒshí yǐjīng chéngshú le.",
+      "meaning": {
+        "vi": "Mùa thu đến rồi, quả trên cây đã chín rồi.",
+        "en": "Autumn has arrived, and the fruit on the trees is already ripe."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0452",
+    "hanzi": "过于",
+    "pinyin": "guòyú",
+    "meaning": {
+      "vi": "quá; quá mức",
+      "en": "excessively; too; overly"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "你别过于紧张，面试一定会顺利的。",
+      "pinyin": "Nǐ bié guòyú jǐnzhāng, miànshì yídìng huì shùnlì de.",
+      "meaning": {
+        "vi": "Đừng quá căng thẳng, buổi phỏng vấn chắc chắn sẽ suôn sẻ thôi.",
+        "en": "Don't be overly nervous; the interview will definitely go smoothly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0453",
+    "hanzi": "故乡",
+    "pinyin": "gùxiāng",
+    "meaning": {
+      "vi": "quê hương",
+      "en": "hometown; native place"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "每年春节我都会回故乡看望父母。",
+      "pinyin": "Měi nián Chūnjié wǒ dōu huì huí gùxiāng kànwàng fùmǔ.",
+      "meaning": {
+        "vi": "Mỗi năm dịp Tết Nguyên đán tôi đều về quê hương thăm bố mẹ.",
+        "en": "Every Spring Festival I go back to my hometown to visit my parents."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0454",
+    "hanzi": "鼓掌",
+    "pinyin": "gǔzhǎng",
+    "meaning": {
+      "vi": "vỗ tay",
+      "en": "to applaud; to clap hands"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "演出结束后，观众们热烈鼓掌。",
+      "pinyin": "Yǎnchū jiéshù hòu, guānzhòngmen rèliè gǔzhǎng.",
+      "meaning": {
+        "vi": "Sau khi buổi biểu diễn kết thúc, khán giả vỗ tay nhiệt liệt.",
+        "en": "After the performance ended, the audience applauded warmly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0455",
+    "hanzi": "哈",
+    "pinyin": "hā",
+    "meaning": {
+      "vi": "ha (tiếng cười); à; ồ (thán từ tỏ ý ngạc nhiên)",
+      "en": "ha (sound of laughter); aha; oh (interjection)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "哈，你今天穿的新衣服真好看！",
+      "pinyin": "Hā, nǐ jīntiān chuān de xīn yīfu zhēn hǎokàn!",
+      "meaning": {
+        "vi": "À, bộ quần áo mới hôm nay bạn mặc đẹp thật đấy!",
+        "en": "Aha, the new clothes you're wearing today look really nice!"
+      }
+    }
+  },
+  {
+    "id": "hsk5_0456",
+    "hanzi": "海关",
+    "pinyin": "hǎiguān",
+    "meaning": {
+      "vi": "hải quan",
+      "en": "customs; customhouse"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "下飞机后我们需要排队过海关。",
+      "pinyin": "Xià fēijī hòu wǒmen xūyào páiduì guò hǎiguān.",
+      "meaning": {
+        "vi": "Sau khi xuống máy bay, chúng tôi cần xếp hàng qua hải quan.",
+        "en": "After getting off the plane, we need to line up to pass through customs."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0457",
+    "hanzi": "海外",
+    "pinyin": "hǎiwài",
+    "meaning": {
+      "vi": "nước ngoài; hải ngoại",
+      "en": "overseas; abroad"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他毕业后去海外留学了三年。",
+      "pinyin": "Tā bìyè hòu qù hǎiwài liúxué le sān nián.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp, anh ấy đi du học ở nước ngoài ba năm.",
+        "en": "After graduating, he studied overseas for three years."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0458",
+    "hanzi": "海鲜",
+    "pinyin": "hǎixiān",
+    "meaning": {
+      "vi": "hải sản",
+      "en": "seafood"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这家餐厅的海鲜非常新鲜。",
+      "pinyin": "Zhè jiā cāntīng de hǎixiān fēicháng xīnxiān.",
+      "meaning": {
+        "vi": "Hải sản của nhà hàng này rất tươi.",
+        "en": "The seafood at this restaurant is very fresh."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0459",
+    "hanzi": "含",
+    "pinyin": "hán",
+    "meaning": {
+      "vi": "chứa; ngậm",
+      "en": "to contain; to hold in the mouth"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这些水果含糖不多，很健康。",
+      "pinyin": "Zhèxiē shuǐguǒ hán táng bù duō, hěn jiànkāng.",
+      "meaning": {
+        "vi": "Những loại trái cây này chứa không nhiều đường, rất tốt cho sức khỏe.",
+        "en": "These fruits don't contain much sugar and are very healthy."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0460",
+    "hanzi": "行",
+    "pinyin": "háng",
+    "meaning": {
+      "vi": "hàng; dòng; ngành nghề",
+      "en": "row; line; trade; profession"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "黑板上写着一行漂亮的汉字。",
+      "pinyin": "Hēibǎn shàng xiě zhe yì háng piàoliang de Hànzì.",
+      "meaning": {
+        "vi": "Trên bảng đen có viết một dòng chữ Hán rất đẹp.",
+        "en": "There is a line of neat Chinese characters written on the blackboard."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0461",
+    "hanzi": "行业",
+    "pinyin": "hángyè",
+    "meaning": {
+      "vi": "ngành nghề",
+      "en": "industry; trade; profession"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他在这个行业工作了十多年。",
+      "pinyin": "Tā zài zhège hángyè gōngzuò le shí duō nián.",
+      "meaning": {
+        "vi": "Anh ấy đã làm việc trong ngành nghề này hơn mười năm rồi.",
+        "en": "He has worked in this industry for over ten years."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0462",
+    "hanzi": "含量",
+    "pinyin": "hánliàng",
+    "meaning": {
+      "vi": "hàm lượng",
+      "en": "content (amount of a substance contained)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这瓶牛奶的蛋白质含量很高。",
+      "pinyin": "Zhè píng niúnǎi de dànbáizhì hánliàng hěn gāo.",
+      "meaning": {
+        "vi": "Hàm lượng đạm của chai sữa này rất cao.",
+        "en": "The protein content of this bottle of milk is very high."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0463",
+    "hanzi": "汗水",
+    "pinyin": "hànshuǐ",
+    "meaning": {
+      "vi": "mồ hôi",
+      "en": "sweat; perspiration"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "成功离不开辛勤的汗水。",
+      "pinyin": "Chénggōng lí bù kāi xīnqín de hànshuǐ.",
+      "meaning": {
+        "vi": "Thành công không thể tách rời những giọt mồ hôi chăm chỉ.",
+        "en": "Success cannot be separated from hard work and sweat."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0464",
+    "hanzi": "含有",
+    "pinyin": "hányǒu",
+    "meaning": {
+      "vi": "có chứa",
+      "en": "to contain; to consist of"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "蔬菜含有丰富的维生素。",
+      "pinyin": "Shūcài hányǒu fēngfù de wéishēngsù.",
+      "meaning": {
+        "vi": "Rau củ có chứa lượng vitamin dồi dào.",
+        "en": "Vegetables contain rich vitamins."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0465",
+    "hanzi": "好",
+    "pinyin": "hào",
+    "meaning": {
+      "vi": "thích; ham (như 好学, 好客)",
+      "en": "to be fond of; to love to (as in 好学, 好客)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他从小好学，喜欢看各种书。",
+      "pinyin": "Tā cóngxiǎo hàoxué, xǐhuan kàn gèzhǒng shū.",
+      "meaning": {
+        "vi": "Từ nhỏ anh ấy đã ham học, thích đọc đủ loại sách.",
+        "en": "He has loved learning since childhood and likes reading all kinds of books."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0466",
+    "hanzi": "好评",
+    "pinyin": "hǎopíng",
+    "meaning": {
+      "vi": "đánh giá tốt",
+      "en": "favorable review; praise; positive feedback"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这部新电影在网上获得了很多好评。",
+      "pinyin": "Zhè bù xīn diànyǐng zài wǎngshàng huòdé le hěn duō hǎopíng.",
+      "meaning": {
+        "vi": "Bộ phim mới này nhận được rất nhiều đánh giá tốt trên mạng.",
+        "en": "This new movie received many positive reviews online."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0467",
+    "hanzi": "好奇",
+    "pinyin": "hàoqí",
+    "meaning": {
+      "vi": "tò mò",
+      "en": "curious; inquisitive"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "小孩子对什么事情都很好奇。",
+      "pinyin": "Xiǎoháizi duì shénme shìqing dōu hěn hàoqí.",
+      "meaning": {
+        "vi": "Trẻ nhỏ đối với chuyện gì cũng rất tò mò.",
+        "en": "Little children are curious about everything."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0468",
+    "hanzi": "好运",
+    "pinyin": "hǎoyùn",
+    "meaning": {
+      "vi": "may mắn",
+      "en": "good luck; good fortune"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "祝你在新的工作岗位上好运！",
+      "pinyin": "Zhù nǐ zài xīn de gōngzuò gǎngwèi shàng hǎoyùn!",
+      "meaning": {
+        "vi": "Chúc bạn gặp nhiều may mắn ở vị trí công việc mới!",
+        "en": "I wish you good luck in your new job position!"
+      }
+    }
+  },
+  {
+    "id": "hsk5_0469",
+    "hanzi": "好转",
+    "pinyin": "hǎozhuǎn",
+    "meaning": {
+      "vi": "chuyển biến tốt",
+      "en": "to improve; to take a turn for the better"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "休息几天后，他的病情明显好转了。",
+      "pinyin": "Xiūxi jǐ tiān hòu, tā de bìngqíng míngxiǎn hǎozhuǎn le.",
+      "meaning": {
+        "vi": "Sau vài ngày nghỉ ngơi, bệnh tình của anh ấy đã chuyển biến tốt rõ rệt.",
+        "en": "After resting for a few days, his condition clearly improved."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0470",
+    "hanzi": "合",
+    "pinyin": "hé",
+    "meaning": {
+      "vi": "hợp; gộp",
+      "en": "to combine; to merge; to join together"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们把这两份资料合在一起看吧。",
+      "pinyin": "Wǒmen bǎ zhè liǎng fèn zīliào hé zài yìqǐ kàn ba.",
+      "meaning": {
+        "vi": "Chúng ta gộp hai bộ tài liệu này lại xem cùng nhau đi.",
+        "en": "Let's combine these two sets of materials and read them together."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0471",
+    "hanzi": "合法",
+    "pinyin": "héfǎ",
+    "meaning": {
+      "vi": "hợp pháp",
+      "en": "legal; lawful; legitimate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "每个公民都要保护自己的合法权益。",
+      "pinyin": "Měi gè gōngmín dōu yào bǎohù zìjǐ de héfǎ quányì.",
+      "meaning": {
+        "vi": "Mỗi công dân đều cần bảo vệ quyền lợi hợp pháp của mình.",
+        "en": "Every citizen should protect their legitimate rights and interests."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0472",
+    "hanzi": "盒饭",
+    "pinyin": "héfàn",
+    "meaning": {
+      "vi": "cơm hộp",
+      "en": "boxed meal; bento; lunchbox"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "中午忙得没时间，我买了一份盒饭。",
+      "pinyin": "Zhōngwǔ máng de méi shíjiān, wǒ mǎi le yí fèn héfàn.",
+      "meaning": {
+        "vi": "Buổi trưa bận quá không có thời gian, tôi đã mua một suất cơm hộp.",
+        "en": "I was so busy at noon that I had no time, so I bought a boxed meal."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0473",
+    "hanzi": "黑",
+    "pinyin": "hēi",
+    "meaning": {
+      "vi": "đen; tối",
+      "en": "black; dark"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "冬天到了，下午五点多天就黑了。",
+      "pinyin": "Dōngtiān dào le, xiàwǔ wǔ diǎn duō tiān jiù hēi le.",
+      "meaning": {
+        "vi": "Mùa đông đến rồi, hơn năm giờ chiều trời đã tối rồi.",
+        "en": "Winter has arrived, and it gets dark just past five in the afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0474",
+    "hanzi": "合理",
+    "pinyin": "hélǐ",
+    "meaning": {
+      "vi": "hợp lý",
+      "en": "reasonable; rational; sensible"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "请合理安排每天的学习时间。",
+      "pinyin": "Qǐng hélǐ ānpái měitiān de xuéxí shíjiān.",
+      "meaning": {
+        "vi": "Hãy sắp xếp hợp lý thời gian học tập mỗi ngày.",
+        "en": "Please arrange your daily study time reasonably."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0475",
+    "hanzi": "河流",
+    "pinyin": "héliú",
+    "meaning": {
+      "vi": "sông ngòi",
+      "en": "river"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这条河流穿过好几个城市。",
+      "pinyin": "Zhè tiáo héliú chuānguò hǎo jǐ gè chéngshì.",
+      "meaning": {
+        "vi": "Con sông này chảy qua mấy thành phố liền.",
+        "en": "This river flows through quite a few cities."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0476",
+    "hanzi": "合同",
+    "pinyin": "hétóng",
+    "meaning": {
+      "vi": "hợp đồng",
+      "en": "contract; agreement"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "双方昨天已经正式签合同了。",
+      "pinyin": "Shuāngfāng zuótiān yǐjīng zhèngshì qiān hétóng le.",
+      "meaning": {
+        "vi": "Hai bên hôm qua đã chính thức ký hợp đồng rồi.",
+        "en": "Both parties officially signed the contract yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0477",
+    "hanzi": "合影",
+    "pinyin": "héyǐng",
+    "meaning": {
+      "vi": "chụp ảnh chung",
+      "en": "to take a group photo; group photo"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "活动结束后，大家一起合影留念。",
+      "pinyin": "Huódòng jiéshù hòu, dàjiā yìqǐ héyǐng liúniàn.",
+      "meaning": {
+        "vi": "Sau khi hoạt động kết thúc, mọi người cùng nhau chụp ảnh chung làm kỷ niệm.",
+        "en": "After the event ended, everyone took a group photo together as a souvenir."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0478",
+    "hanzi": "合作",
+    "pinyin": "hézuò",
+    "meaning": {
+      "vi": "hợp tác",
+      "en": "to cooperate; to collaborate; cooperation"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这两家公司决定长期合作。",
+      "pinyin": "Zhè liǎng jiā gōngsī juédìng chángqī hézuò.",
+      "meaning": {
+        "vi": "Hai công ty này quyết định hợp tác lâu dài.",
+        "en": "These two companies decided to cooperate long term."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0479",
+    "hanzi": "红",
+    "pinyin": "hóng",
+    "meaning": {
+      "vi": "đỏ",
+      "en": "red"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "秋天山上的树叶都变红了。",
+      "pinyin": "Qiūtiān shān shàng de shùyè dōu biàn hóng le.",
+      "meaning": {
+        "vi": "Vào mùa thu, lá cây trên núi đều chuyển sang màu đỏ.",
+        "en": "In autumn, the leaves on the mountain all turn red."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0480",
+    "hanzi": "厚度",
+    "pinyin": "hòudù",
+    "meaning": {
+      "vi": "độ dày",
+      "en": "thickness"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "工人正在测量这面墙的厚度。",
+      "pinyin": "Gōngrén zhèngzài cèliáng zhè miàn qiáng de hòudù.",
+      "meaning": {
+        "vi": "Công nhân đang đo độ dày của bức tường này.",
+        "en": "The workers are measuring the thickness of this wall."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0481",
+    "hanzi": "后果",
+    "pinyin": "hòuguǒ",
+    "meaning": {
+      "vi": "hậu quả",
+      "en": "consequence; aftermath"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "做事之前要考虑可能的后果。",
+      "pinyin": "Zuòshì zhīqián yào kǎolǜ kěnéng de hòuguǒ.",
+      "meaning": {
+        "vi": "Trước khi làm việc gì cần cân nhắc hậu quả có thể xảy ra.",
+        "en": "Before doing anything, you should consider the possible consequences."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0482",
+    "hanzi": "猴子",
+    "pinyin": "hóuzi",
+    "meaning": {
+      "vi": "con khỉ",
+      "en": "monkey"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "动物园里的猴子特别聪明活泼。",
+      "pinyin": "Dòngwùyuán lǐ de hóuzi tèbié cōngming huópō.",
+      "meaning": {
+        "vi": "Những chú khỉ trong sở thú rất thông minh và tinh nghịch.",
+        "en": "The monkeys in the zoo are especially clever and lively."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0483",
+    "hanzi": "湖",
+    "pinyin": "hú",
+    "meaning": {
+      "vi": "hồ; hồ nước",
+      "en": "lake"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "周末我们喜欢去公园的湖边散步。",
+      "pinyin": "Zhōumò wǒmen xǐhuan qù gōngyuán de húbiān sànbù.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi thích ra bờ hồ trong công viên đi dạo.",
+        "en": "On weekends we like going for a walk by the lake in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0484",
+    "hanzi": "滑",
+    "pinyin": "huá",
+    "meaning": {
+      "vi": "trơn; trượt",
+      "en": "slippery; smooth; to slide; to skate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "刚下过雨，路上很滑，请慢点走。",
+      "pinyin": "Gāng xià guò yǔ, lù shàng hěn huá, qǐng màn diǎn zǒu.",
+      "meaning": {
+        "vi": "Trời vừa mưa xong, đường rất trơn, bạn đi chậm thôi nhé.",
+        "en": "It just rained and the road is very slippery, so please walk slowly."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0485",
+    "hanzi": "划",
+    "pinyin": "huá",
+    "meaning": {
+      "vi": "chèo (thuyền); cứa; rạch; đáng giá (như 划得来)",
+      "en": "to row (a boat); to scratch or slash; to be worthwhile"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "晴朗的周末，我们去公园划船了。",
+      "pinyin": "Qínglǎng de zhōumò, wǒmen qù gōngyuán huáchuán le.",
+      "meaning": {
+        "vi": "Cuối tuần trời nắng đẹp, chúng tôi đã đi chèo thuyền ở công viên.",
+        "en": "On a sunny weekend, we went rowing in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0486",
+    "hanzi": "化",
+    "pinyin": "huà",
+    "meaning": {
+      "vi": "-hóa (hậu tố); biến thành; tan chảy",
+      "en": "-ize / -ify (suffix); to transform; to melt"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "近年来这座城市变得越来越现代化了。",
+      "pinyin": "Jìnnián lái zhè zuò chéngshì biàn de yuè lái yuè xiàndàihuà le.",
+      "meaning": {
+        "vi": "Những năm gần đây thành phố này ngày càng trở nên hiện đại hóa hơn.",
+        "en": "In recent years, this city has become more and more modernized."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0487",
+    "hanzi": "话费",
+    "pinyin": "huàfèi",
+    "meaning": {
+      "vi": "cước điện thoại",
+      "en": "phone bill; call charges; mobile credit"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我的手机快停机了，得去充话费。",
+      "pinyin": "Wǒ de shǒujī kuài tíngjī le, děi qù chōng huàfèi.",
+      "meaning": {
+        "vi": "Điện thoại của tôi sắp bị cắt sóng rồi, phải đi nạp tiền thôi.",
+        "en": "My phone service is about to be suspended; I need to top up my credit."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0488",
+    "hanzi": "花费",
+    "pinyin": "huāfèi",
+    "meaning": {
+      "vi": "tốn (tiền bạc, thời gian, công sức)",
+      "en": "to spend; to cost (money, time, or effort)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我们在这个项目上花费了不少时间。",
+      "pinyin": "Wǒmen zài zhège xiàngmù shàng huāfèi le bù shǎo shíjiān.",
+      "meaning": {
+        "vi": "Chúng tôi đã tốn không ít thời gian cho dự án này.",
+        "en": "We spent quite a lot of time on this project."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0489",
+    "hanzi": "画面",
+    "pinyin": "huàmiàn",
+    "meaning": {
+      "vi": "khung hình; hình ảnh",
+      "en": "picture; frame; image; visual scene"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这台电视的画面非常清晰。",
+      "pinyin": "Zhè tái diànshì de huàmiàn fēicháng qīngxī.",
+      "meaning": {
+        "vi": "Hình ảnh của chiếc tivi này rất rõ nét.",
+        "en": "The picture on this TV is very clear."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0490",
+    "hanzi": "黄瓜",
+    "pinyin": "huángguā",
+    "meaning": {
+      "vi": "dưa leo; dưa chuột",
+      "en": "cucumber"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "妈妈做了一盘清爽的凉拌黄瓜。",
+      "pinyin": "Māma zuò le yì pán qīngshuǎng de liángbàn huángguā.",
+      "meaning": {
+        "vi": "Mẹ đã làm một đĩa nộm dưa leo thanh mát.",
+        "en": "Mom made a refreshing plate of cold cucumber salad."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0491",
+    "hanzi": "黄金",
+    "pinyin": "huángjīn",
+    "meaning": {
+      "vi": "vàng; thời kỳ hoàng kim",
+      "en": "gold; golden (age or period)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "青年时期是学习的黄金时代。",
+      "pinyin": "Qīngnián shíqī shì xuéxí de huángjīn shídài.",
+      "meaning": {
+        "vi": "Thời thanh niên là giai đoạn hoàng kim để học tập.",
+        "en": "Youth is the golden period for learning."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0492",
+    "hanzi": "环节",
+    "pinyin": "huánjié",
+    "meaning": {
+      "vi": "khâu; mắt xích; công đoạn",
+      "en": "link; step; stage (in a process)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "检查是保证质量的关键环节。",
+      "pinyin": "Jiǎnchá shì bǎozhèng zhìliàng de guānjiàn huánjié.",
+      "meaning": {
+        "vi": "Kiểm tra là khâu then chốt để đảm bảo chất lượng.",
+        "en": "Inspection is a key step in ensuring quality."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0493",
+    "hanzi": "缓解",
+    "pinyin": "huǎnjiě",
+    "meaning": {
+      "vi": "giảm nhẹ; xoa dịu",
+      "en": "to relieve; to ease; to alleviate"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "听轻音乐可以有效缓解工作压力。",
+      "pinyin": "Tīng qīngyīnyuè kěyǐ yǒuxiào huǎnjiě gōngzuò yālì.",
+      "meaning": {
+        "vi": "Nghe nhạc nhẹ có thể giúp giảm nhẹ áp lực công việc hiệu quả.",
+        "en": "Listening to light music can effectively relieve work stress."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0494",
+    "hanzi": "缓慢",
+    "pinyin": "huǎnmàn",
+    "meaning": {
+      "vi": "chậm chạp",
+      "en": "slow; sluggish"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "因为修路，这里车流移动很缓慢。",
+      "pinyin": "Yīnwèi xiūlù, zhèlǐ chēliú yídòng hěn huǎnmàn.",
+      "meaning": {
+        "vi": "Vì đang sửa đường nên dòng xe ở đây di chuyển rất chậm.",
+        "en": "Because of road repairs, traffic moves very slowly here."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0495",
+    "hanzi": "话题",
+    "pinyin": "huàtí",
+    "meaning": {
+      "vi": "chủ đề; đề tài",
+      "en": "topic; subject (of conversation)"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "这个话题引起了大家的热烈讨论。",
+      "pinyin": "Zhège huàtí yǐnqǐ le dàjiā de rèliè tǎolùn.",
+      "meaning": {
+        "vi": "Chủ đề này đã khơi lên cuộc thảo luận sôi nổi của mọi người.",
+        "en": "This topic sparked a lively discussion among everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0496",
+    "hanzi": "化学",
+    "pinyin": "huàxué",
+    "meaning": {
+      "vi": "hóa học",
+      "en": "chemistry"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "我妹妹在高中最喜欢上化学课。",
+      "pinyin": "Wǒ mèimei zài gāozhōng zuì xǐhuan shàng huàxué kè.",
+      "meaning": {
+        "vi": "Hồi học cấp ba, em gái tôi thích nhất là tiết hóa học.",
+        "en": "In high school, my younger sister liked chemistry class the most."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0497",
+    "hanzi": "蝴蝶",
+    "pinyin": "húdié",
+    "meaning": {
+      "vi": "bươm bướm; con bướm",
+      "en": "butterfly"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "花园里有几只彩色的蝴蝶在飞舞。",
+      "pinyin": "Huāyuán lǐ yǒu jǐ zhī cǎisè de húdié zài fēiwǔ.",
+      "meaning": {
+        "vi": "Trong vườn có vài con bướm sặc sỡ đang bay lượn.",
+        "en": "Several colorful butterflies are fluttering around in the garden."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0498",
+    "hanzi": "互动",
+    "pinyin": "hùdòng",
+    "meaning": {
+      "vi": "tương tác",
+      "en": "to interact; interaction"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "老师鼓励学生在课堂上积极互动。",
+      "pinyin": "Lǎoshī gǔlì xuésheng zài kètáng shàng jījí hùdòng.",
+      "meaning": {
+        "vi": "Giáo viên khuyến khích học sinh tích cực tương tác trên lớp.",
+        "en": "The teacher encourages students to interact actively in class."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0499",
+    "hanzi": "灰",
+    "pinyin": "huī",
+    "meaning": {
+      "vi": "tro; bụi; màu xám",
+      "en": "ash; dust; gray"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "桌子上很久没擦，落了一层灰。",
+      "pinyin": "Zhuōzi shàng hěn jiǔ méi cā, luò le yì céng huī.",
+      "meaning": {
+        "vi": "Mặt bàn lâu rồi chưa lau nên bám một lớp bụi.",
+        "en": "The table hasn't been wiped for a long time and is covered in a layer of dust."
+      }
+    }
+  },
+  {
+    "id": "hsk5_0500",
+    "hanzi": "挥",
+    "pinyin": "huī",
+    "meaning": {
+      "vi": "vung; vẫy",
+      "en": "to wave; to swing; to wield"
+    },
+    "hsk_level": 5,
+    "example": {
+      "hanzi": "他站在车站门口向我们挥手告别。",
+      "pinyin": "Tā zhàn zài chēzhàn ménkǒu xiàng wǒmen huīshǒu gàobié.",
+      "meaning": {
+        "vi": "Anh ấy đứng ở cổng nhà ga vẫy tay tạm biệt chúng tôi.",
+        "en": "He stood at the station entrance and waved goodbye to us."
+      }
+    }
+  }
+]

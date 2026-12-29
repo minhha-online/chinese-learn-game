@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0901",
+    "hanzi": "定心丸",
+    "pinyin": "dìngxīnwán",
+    "meaning": {
+      "vi": "liều thuốc trấn an; điều giúp yên tâm",
+      "en": "reassurance; something that puts one's mind at ease"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的话像一颗定心丸。",
+      "pinyin": "Tā de huà xiàng yì kē dìngxīnwán.",
+      "meaning": {
+        "vi": "Lời nói của anh ấy như một liều thuốc trấn an.",
+        "en": "His words acted like a dose of reassurance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0902",
+    "hanzi": "订阅",
+    "pinyin": "dìngyuè",
+    "meaning": {
+      "vi": "đặt mua (báo, tạp chí); đăng ký theo dõi",
+      "en": "to subscribe to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我订阅了这份财经杂志。",
+      "pinyin": "Wǒ dìngyuè le zhè fèn cáijīng zázhì.",
+      "meaning": {
+        "vi": "Tôi đã đặt mua dài hạn tạp chí tài chính này.",
+        "en": "I subscribed to this financial magazine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0903",
+    "hanzi": "叮嘱",
+    "pinyin": "dīngzhǔ",
+    "meaning": {
+      "vi": "dặn dò kỹ lưỡng; căn dặn",
+      "en": "to urge repeatedly; to remind carefully"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈再三叮嘱我路上小心。",
+      "pinyin": "Māma zàisān dīngzhǔ wǒ lùshang xiǎoxīn.",
+      "meaning": {
+        "vi": "Mẹ dặn đi dặn lại tôi đi đường cẩn thận.",
+        "en": "Mom repeatedly reminded me to be careful on the way."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0904",
+    "hanzi": "钉子",
+    "pinyin": "dīngzi",
+    "meaning": {
+      "vi": "cái đinh; (nghĩa bóng) sự cự tuyệt, trở ngại",
+      "en": "nail; (figurative) snag or rebuff"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "墙上还留着一颗钉子。",
+      "pinyin": "Qiángshang hái liú zhe yì kē dīngzi.",
+      "meaning": {
+        "vi": "Trên tường vẫn còn sót lại một cái đinh.",
+        "en": "There is still a nail left in the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0905",
+    "hanzi": "定做",
+    "pinyin": "dìngzuò",
+    "meaning": {
+      "vi": "đặt làm theo yêu cầu; đặt may đo",
+      "en": "to custom-make; to order tailored goods"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他去裁缝店定做了一套西装。",
+      "pinyin": "Tā qù cáifengdiàn dìngzuò le yí tào xīzhuāng.",
+      "meaning": {
+        "vi": "Anh ấy đến tiệm may đặt một bộ vest theo số đo.",
+        "en": "He went to the tailor's to have a suit custom-made."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0906",
+    "hanzi": "敌视",
+    "pinyin": "díshì",
+    "meaning": {
+      "vi": "thù địch; coi như kẻ thù",
+      "en": "to be hostile toward; to regard as an enemy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不应该敌视陌生的文化。",
+      "pinyin": "Wǒmen bù yīnggāi díshì mòshēng de wénhuà.",
+      "meaning": {
+        "vi": "Chúng ta không nên có thái độ thù địch với những nền văn hóa xa lạ.",
+        "en": "We should not be hostile toward unfamiliar cultures."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0907",
+    "hanzi": "地势",
+    "pinyin": "dìshì",
+    "meaning": {
+      "vi": "địa thế; thế đất; địa hình",
+      "en": "terrain; topography"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这里地势平坦，适合发展农业。",
+      "pinyin": "Zhèlǐ dìshì píngtǎn, shìhé fāzhǎn nóngyè.",
+      "meaning": {
+        "vi": "Nơi này địa hình bằng phẳng, thích hợp phát triển nông nghiệp.",
+        "en": "The terrain here is flat and suitable for agriculture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0908",
+    "hanzi": "地毯",
+    "pinyin": "dìtǎn",
+    "meaning": {
+      "vi": "thảm trải sàn",
+      "en": "carpet; rug"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "客厅里铺着一块厚厚的地毯。",
+      "pinyin": "Kètīng lǐ pū zhe yí kuài hòuhòu de dìtǎn.",
+      "meaning": {
+        "vi": "Trong phòng khách trải một tấm thảm dày.",
+        "en": "A thick carpet is laid out in the living room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0909",
+    "hanzi": "丢脸",
+    "pinyin": "diūliǎn",
+    "meaning": {
+      "vi": "mất mặt; xấu hổ",
+      "en": "to lose face; to be disgraced"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在大家面前说谎太丢脸了。",
+      "pinyin": "Zài dàjiā miànqián shuōhuǎng tài diūliǎn le.",
+      "meaning": {
+        "vi": "Nói dối trước mặt mọi người thật mất mặt quá.",
+        "en": "Lying in front of everyone is so embarrassing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0910",
+    "hanzi": "丢弃",
+    "pinyin": "diūqì",
+    "meaning": {
+      "vi": "vứt bỏ; bỏ đi",
+      "en": "to discard; to abandon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要随意丢弃废旧电池。",
+      "pinyin": "Bú yào suíyì diūqì fèijiù diànchí.",
+      "meaning": {
+        "vi": "Đừng tùy tiện vứt bỏ pin cũ đã hỏng.",
+        "en": "Do not casually discard used batteries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0911",
+    "hanzi": "丢人",
+    "pinyin": "diūrén",
+    "meaning": {
+      "vi": "mất mặt; xấu hổ; nhục nhã",
+      "en": "to lose face; shameful; embarrassing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "犯了这么简单的错误真丢人。",
+      "pinyin": "Fàn le zhème jiǎndān de cuòwù zhēn diūrén.",
+      "meaning": {
+        "vi": "Mắc phải lỗi đơn giản như vậy thật xấu hổ.",
+        "en": "Making such a simple mistake is really embarrassing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0912",
+    "hanzi": "丢三落四",
+    "pinyin": "diūsān-làsì",
+    "meaning": {
+      "vi": "đãng trí; hay quên; để quên lung tung",
+      "en": "forgetful; scatterbrained"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他出门总是丢三落四的。",
+      "pinyin": "Tā chūmén zǒngshì diūsān-làsì de.",
+      "meaning": {
+        "vi": "Anh ấy ra khỏi nhà lúc nào cũng hay quên thứ này thứ kia.",
+        "en": "He is always forgetting things when he goes out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0913",
+    "hanzi": "低下",
+    "pinyin": "dīxià",
+    "meaning": {
+      "vi": "thấp kém; yếu kém",
+      "en": "low; inferior; poor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老旧的设备导致生产效率低下。",
+      "pinyin": "Lǎojiù de shèbèi dǎozhì shēngchǎn xiàolǜ dīxià.",
+      "meaning": {
+        "vi": "Thiết bị cũ kỹ dẫn đến hiệu suất sản xuất thấp kém.",
+        "en": "Outdated equipment leads to low production efficiency."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0914",
+    "hanzi": "底线",
+    "pinyin": "dǐxiàn",
+    "meaning": {
+      "vi": "giới hạn tối thiểu; lằn ranh đỏ",
+      "en": "bottom line; minimum standard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "无论何时都要守住道德底线。",
+      "pinyin": "Wúlùn héshí dōu yào shǒuzhù dàodé dǐxiàn.",
+      "meaning": {
+        "vi": "Bất cứ lúc nào cũng phải giữ vững chuẩn mực đạo đức tối thiểu.",
+        "en": "We must always uphold our moral bottom line."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0915",
+    "hanzi": "抵消",
+    "pinyin": "dǐxiāo",
+    "meaning": {
+      "vi": "triệt tiêu; bù trừ",
+      "en": "to offset; to cancel out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两笔费用正好互相抵消了。",
+      "pinyin": "Zhè liǎng bǐ fèiyòng zhènghǎo hùxiāng dǐxiāo le.",
+      "meaning": {
+        "vi": "Hai khoản chi phí này vừa khéo bù trừ cho nhau.",
+        "en": "These two expenses happen to cancel each other out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0916",
+    "hanzi": "地下水",
+    "pinyin": "dìxiàshuǐ",
+    "meaning": {
+      "vi": "nước ngầm",
+      "en": "groundwater"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工厂废水污染了附近的地下水。",
+      "pinyin": "Gōngchǎng fèishuǐ wūrǎn le fùjìn de dìxiàshuǐ.",
+      "meaning": {
+        "vi": "Nước thải nhà máy đã làm ô nhiễm nguồn nước ngầm gần đó.",
+        "en": "Factory wastewater polluted the nearby groundwater."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0917",
+    "hanzi": "抵押",
+    "pinyin": "dǐyā",
+    "meaning": {
+      "vi": "thế chấp; cầm cố",
+      "en": "to mortgage; to pledge as collateral"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他把房子抵押给银行申请贷款。",
+      "pinyin": "Tā bǎ fángzi dǐyā gěi yínháng shēnqǐng dàikuǎn.",
+      "meaning": {
+        "vi": "Anh ấy thế chấp căn nhà cho ngân hàng để xin vay vốn.",
+        "en": "He mortgaged his house to the bank to apply for a loan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0918",
+    "hanzi": "第一手",
+    "pinyin": "dìyīshǒu",
+    "meaning": {
+      "vi": "trực tiếp; nguồn đầu tiên; tận tay",
+      "en": "firsthand; direct"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记者赴现场获取第一手资料。",
+      "pinyin": "Jìzhě fù xiànchǎng huòqǔ dìyīshǒu zīliào.",
+      "meaning": {
+        "vi": "Phóng viên đến hiện trường để thu thập tư liệu trực tiếp.",
+        "en": "The reporter went to the scene to get firsthand information."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0919",
+    "hanzi": "地狱",
+    "pinyin": "dìyù",
+    "meaning": {
+      "vi": "địa ngục; cảnh khổ cùng cực",
+      "en": "hell; living nightmare"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连日的战争让这里变成了地狱。",
+      "pinyin": "Liánrì de zhànzhēng ràng zhèlǐ biànchéng le dìyù.",
+      "meaning": {
+        "vi": "Chiến tranh liên miên đã biến nơi này thành địa ngục.",
+        "en": "Days of war turned this place into hell."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0920",
+    "hanzi": "抵御",
+    "pinyin": "dǐyù",
+    "meaning": {
+      "vi": "chống đỡ; kháng cự; phòng chống",
+      "en": "to resist; to defend against; to withstand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "厚羽绒服能有效抵御严寒。",
+      "pinyin": "Hòu yǔróngfú néng yǒuxiào dǐyù yánhán.",
+      "meaning": {
+        "vi": "Áo phao lông vũ dày có thể chống chọi hiệu quả với giá rét.",
+        "en": "A thick down jacket effectively protects against severe cold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0921",
+    "hanzi": "底蕴",
+    "pinyin": "dǐyùn",
+    "meaning": {
+      "vi": "chiều sâu; nền tảng tích lũy",
+      "en": "depth; underlying foundation; heritage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古城有着深厚的文化底蕴。",
+      "pinyin": "Zhè zuò gǔchéng yǒu zhe shēnhòu de wénhuà dǐyùn.",
+      "meaning": {
+        "vi": "Thành cổ này có chiều sâu văn hóa phong phú.",
+        "en": "This ancient city has a profound cultural heritage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0922",
+    "hanzi": "递增",
+    "pinyin": "dìzēng",
+    "meaning": {
+      "vi": "tăng dần",
+      "en": "to increase progressively; to ascend gradually"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "近五年来旅游人数逐年递增。",
+      "pinyin": "Jìn wǔ nián lái lǚyóu rénshù zhúnián dìzēng.",
+      "meaning": {
+        "vi": "Trong năm năm gần đây, lượng khách du lịch tăng dần qua từng năm.",
+        "en": "Over the past five years, the number of tourists has increased year by year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0923",
+    "hanzi": "抵制",
+    "pinyin": "dǐzhì",
+    "meaning": {
+      "vi": "tẩy chay; chống đối; phản kháng",
+      "en": "to boycott; to resist"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家要自觉抵制网络上的谣言。",
+      "pinyin": "Dàjiā yào zìjué dǐzhì wǎngluò shang de yáoyán.",
+      "meaning": {
+        "vi": "Mọi người cần tự giác tẩy chay các tin đồn trên mạng.",
+        "en": "Everyone should consciously resist rumors on the internet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0924",
+    "hanzi": "笛子",
+    "pinyin": "dízi",
+    "meaning": {
+      "vi": "sáo; sáo trúc",
+      "en": "flute; bamboo flute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷坐在树荫下安静地吹笛子。",
+      "pinyin": "Yéye zuò zài shùyīn xià ānjìng de chuī dízi.",
+      "meaning": {
+        "vi": "Ông nội ngồi dưới bóng cây lặng lẽ thổi sáo.",
+        "en": "Grandpa sat quietly under the shade of the tree playing the flute."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0925",
+    "hanzi": "弟子",
+    "pinyin": "dìzǐ",
+    "meaning": {
+      "vi": "đệ tử; học trò",
+      "en": "disciple; pupil"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老画家收了不少年轻弟子。",
+      "pinyin": "Zhè wèi lǎo huàjiā shōu le bùshǎo niánqīng dìzǐ.",
+      "meaning": {
+        "vi": "Vị họa sĩ già này đã nhận khá nhiều đệ tử trẻ.",
+        "en": "This veteran painter has taken on quite a few young disciples."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0926",
+    "hanzi": "底子",
+    "pinyin": "dǐzi",
+    "meaning": {
+      "vi": "nền tảng; căn bản; vốn liếng",
+      "en": "foundation; basis; physical constitution"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她从小练习，书法底子很扎实。",
+      "pinyin": "Tā cóngxiǎo liànxí, shūfǎ dǐzi hěn zhāshi.",
+      "meaning": {
+        "vi": "Cô ấy luyện tập từ nhỏ nên nền tảng thư pháp rất vững chắc.",
+        "en": "She practiced from a young age, so her calligraphy foundation is solid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0927",
+    "hanzi": "东奔西走",
+    "pinyin": "dōngbēn-xīzǒu",
+    "meaning": {
+      "vi": "chạy ngược chạy xuôi; bôn ba khắp nơi",
+      "en": "to run around busily; to rush about in all directions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他为筹集资金整天东奔西走。",
+      "pinyin": "Tā wèi chóují zījīn zhěngtiān dōngbēn-xīzǒu.",
+      "meaning": {
+        "vi": "Anh ấy chạy ngược chạy xuôi cả ngày để huy động vốn.",
+        "en": "He ran around all day trying to raise funds."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0928",
+    "hanzi": "动不动",
+    "pinyin": "dòngbudòng",
+    "meaning": {
+      "vi": "hễ một tí là; động chút là",
+      "en": "easily; frequently (at the slightest provocation)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他脾气不好，动不动就发火。",
+      "pinyin": "Tā píqi bù hǎo, dòngbudòng jiù fāhuǒ.",
+      "meaning": {
+        "vi": "Tính anh ấy không tốt, hễ một tí là nổi nóng.",
+        "en": "He has a bad temper and loses it at the drop of a hat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0929",
+    "hanzi": "动荡",
+    "pinyin": "dòngdàng",
+    "meaning": {
+      "vi": "biến động; bất ổn; chao đảo",
+      "en": "turbulent; unstable; unrest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政局动荡影响了当地的经济发展。",
+      "pinyin": "Zhèngjú dòngdàng yǐngxiǎng le dāngdì de jīngjì fāzhǎn.",
+      "meaning": {
+        "vi": "Tình hình chính trị bất ổn đã ảnh hưởng đến sự phát triển kinh tế địa phương.",
+        "en": "Political instability affected local economic development."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0930",
+    "hanzi": "东道主",
+    "pinyin": "dōngdàozhǔ",
+    "meaning": {
+      "vi": "chủ nhà; nước chủ nhà",
+      "en": "host (of an event or country)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市将作为东道主承办赛事。",
+      "pinyin": "Zhè zuò chéngshì jiāng zuòwéi dōngdàozhǔ chéngbàn sàishì.",
+      "meaning": {
+        "vi": "Thành phố này sẽ làm chủ nhà đăng cai giải đấu.",
+        "en": "This city will serve as the host for the competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0931",
+    "hanzi": "动感",
+    "pinyin": "dònggǎn",
+    "meaning": {
+      "vi": "cảm giác chuyển động; nét năng động",
+      "en": "sense of movement; dynamism"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首歌曲节奏轻快，很有动感。",
+      "pinyin": "Zhè shǒu gēqǔ jiézòu qīngkuài, hěn yǒu dònggǎn.",
+      "meaning": {
+        "vi": "Bài hát này tiết tấu vui tươi, rất sôi động.",
+        "en": "This song has a brisk rhythm and a strong sense of energy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0932",
+    "hanzi": "动工",
+    "pinyin": "dònggōng",
+    "meaning": {
+      "vi": "khởi công; bắt đầu xây dựng",
+      "en": "to break ground; to start construction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新图书馆将于下个月正式动工。",
+      "pinyin": "Xīn túshūguǎn jiāng yú xià ge yuè zhèngshì dònggōng.",
+      "meaning": {
+        "vi": "Thư viện mới sẽ chính thức khởi công vào tháng sau.",
+        "en": "Construction of the new library will officially begin next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0933",
+    "hanzi": "冻结",
+    "pinyin": "dòngjié",
+    "meaning": {
+      "vi": "đóng băng; phong tỏa",
+      "en": "to freeze (assets, water, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方依法冻结了嫌疑人的银行账户。",
+      "pinyin": "Jǐngfāng yīfǎ dòngjié le xiányírén de yínháng zhànghù.",
+      "meaning": {
+        "vi": "Cảnh sát đã phong tỏa tài khoản ngân hàng của nghi phạm theo pháp luật.",
+        "en": "Police froze the suspect's bank account in accordance with the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0934",
+    "hanzi": "动静",
+    "pinyin": "dòngjing",
+    "meaning": {
+      "vi": "động tĩnh; tiếng động; diễn biến",
+      "en": "sound of movement; stir; activity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "院子里好像有人在走动的动静。",
+      "pinyin": "Yuànzi lǐ hǎoxiàng yǒu rén zài zǒudòng de dòngjing.",
+      "meaning": {
+        "vi": "Trong sân hình như có tiếng người đi lại.",
+        "en": "There seems to be the sound of someone moving around in the yard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0935",
+    "hanzi": "栋梁",
+    "pinyin": "dòngliáng",
+    "meaning": {
+      "vi": "rường cột; nhân tài trụ cột",
+      "en": "pillar; mainstay; person of great talent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人终将成为国家的栋梁之才。",
+      "pinyin": "Niánqīngrén zhōngjiāng chéngwéi guójiā de dòngliáng zhī cái.",
+      "meaning": {
+        "vi": "Người trẻ cuối cùng sẽ trở thành nhân tài trụ cột của đất nước.",
+        "en": "Young people will eventually become the pillars of the nation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0936",
+    "hanzi": "动脉",
+    "pinyin": "dòngmài",
+    "meaning": {
+      "vi": "động mạch; tuyến huyết mạch",
+      "en": "artery; major trunk line"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条高速铁路是南北交通的大动脉。",
+      "pinyin": "Zhè tiáo gāosù tiělù shì nánběi jiāotōng de dà dòngmài.",
+      "meaning": {
+        "vi": "Tuyến đường sắt cao tốc này là tuyến giao thông huyết mạch Bắc - Nam.",
+        "en": "This high-speed railway is a major artery for north-south transport."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0937",
+    "hanzi": "动身",
+    "pinyin": "dòngshēn",
+    "meaning": {
+      "vi": "lên đường; khởi hành",
+      "en": "to set out; to depart on a journey"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们明天早上七点动身去机场。",
+      "pinyin": "Wǒmen míngtiān zǎoshang qī diǎn dòngshēn qù jīchǎng.",
+      "meaning": {
+        "vi": "Sáng mai 7 giờ chúng tôi khởi hành ra sân bay.",
+        "en": "We will set out for the airport at seven tomorrow morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0938",
+    "hanzi": "董事",
+    "pinyin": "dǒngshì",
+    "meaning": {
+      "vi": "ủy viên hội đồng quản trị; thành viên ban giám đốc",
+      "en": "director; board member"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "各位董事对新方案表示支持。",
+      "pinyin": "Gè wèi dǒngshì duì xīn fāng'àn biǎoshì zhīchí.",
+      "meaning": {
+        "vi": "Các thành viên hội đồng quản trị bày tỏ sự ủng hộ phương án mới.",
+        "en": "The board members expressed support for the new proposal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0939",
+    "hanzi": "懂事",
+    "pinyin": "dǒngshì",
+    "meaning": {
+      "vi": "hiểu chuyện; biết điều; ngoan ngoãn",
+      "en": "sensible; thoughtful; mature for one's age"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她妹妹虽然年纪小，却特别懂事。",
+      "pinyin": "Tā mèimei suīrán niánjì xiǎo, què tèbié dǒngshì.",
+      "meaning": {
+        "vi": "Em gái cô ấy tuy nhỏ tuổi nhưng rất hiểu chuyện.",
+        "en": "Although her younger sister is young, she is remarkably sensible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0940",
+    "hanzi": "董事会",
+    "pinyin": "dǒngshìhuì",
+    "meaning": {
+      "vi": "hội đồng quản trị",
+      "en": "board of directors"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司董事会投票通过了这项决议。",
+      "pinyin": "Gōngsī dǒngshìhuì tóupiào tōngguò le zhè xiàng juéyì.",
+      "meaning": {
+        "vi": "Hội đồng quản trị công ty đã bỏ phiếu thông qua nghị quyết này.",
+        "en": "The company's board of directors voted to pass this resolution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0941",
+    "hanzi": "董事长",
+    "pinyin": "dǒngshìzhǎng",
+    "meaning": {
+      "vi": "chủ tịch hội đồng quản trị",
+      "en": "chairman of the board"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新任董事长在年会上发表了讲话。",
+      "pinyin": "Xīnrèn dǒngshìzhǎng zài niánhuì shang fābiǎo le jiǎnghuà.",
+      "meaning": {
+        "vi": "Tân chủ tịch hội đồng quản trị đã phát biểu tại đại hội thường niên.",
+        "en": "The new chairman of the board delivered a speech at the annual meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0942",
+    "hanzi": "动弹",
+    "pinyin": "dòngtan",
+    "meaning": {
+      "vi": "cử động; nhúc nhích",
+      "en": "to move; to budge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他跑完马拉松累得几乎不能动弹。",
+      "pinyin": "Tā pǎowán mǎlāsōng lèi de jīhū bù néng dòngtan.",
+      "meaning": {
+        "vi": "Anh ấy chạy xong marathon mệt đến mức gần như không nhúc nhích nổi.",
+        "en": "After finishing the marathon, he was so tired he could barely move."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0943",
+    "hanzi": "动向",
+    "pinyin": "dòngxiàng",
+    "meaning": {
+      "vi": "xu hướng; động thái; chiều hướng",
+      "en": "trend; tendency; recent development"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经理每天都会关注行业的新动向。",
+      "pinyin": "Jīnglǐ měitiān dōu huì guānzhù hángyè de xīn dòngxiàng.",
+      "meaning": {
+        "vi": "Giám đốc mỗi ngày đều theo dõi các xu hướng mới của ngành.",
+        "en": "The manager keeps an eye on new industry trends every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0944",
+    "hanzi": "洞穴",
+    "pinyin": "dòngxué",
+    "meaning": {
+      "vi": "hang động; hốc đá",
+      "en": "cave; cavern"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "探险队员在山谷里发现了古老洞穴。",
+      "pinyin": "Tànxiǎn duìyuán zài shāngǔ lǐ fāxiàn le gǔlǎo dòngxué.",
+      "meaning": {
+        "vi": "Đội thám hiểm phát hiện một hang động cổ xưa trong thung lũng.",
+        "en": "The expedition team discovered an ancient cave in the valley."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0945",
+    "hanzi": "动摇",
+    "pinyin": "dòngyáo",
+    "meaning": {
+      "vi": "dao động; lung lay",
+      "en": "to waver; to shake; to vacillate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这点困难不会动摇我们的决心。",
+      "pinyin": "Zhè diǎn kùnnan bú huì dòngyáo wǒmen de juéxīn.",
+      "meaning": {
+        "vi": "Chút khó khăn này sẽ không làm lung lay quyết tâm của chúng tôi.",
+        "en": "This small difficulty will not shake our determination."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0946",
+    "hanzi": "动用",
+    "pinyin": "dòngyòng",
+    "meaning": {
+      "vi": "huy động; sử dụng (nguồn lực, quỹ)",
+      "en": "to draw on; to deploy; to put to use"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "紧急救援需要动用大量物资。",
+      "pinyin": "Jǐnjí jiùyuán xūyào dòngyòng dàliàng wùzī.",
+      "meaning": {
+        "vi": "Công tác cứu hộ khẩn cấp cần huy động lượng lớn vật tư.",
+        "en": "Emergency rescue requires deploying a large amount of supplies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0947",
+    "hanzi": "动员",
+    "pinyin": "dòngyuán",
+    "meaning": {
+      "vi": "huy động; vận động tham gia",
+      "en": "to mobilize; to rally"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "社区动员居民一起参与垃圾分类。",
+      "pinyin": "Shèqū dòngyuán jūmín yìqǐ cānyù lājī fēnlèi.",
+      "meaning": {
+        "vi": "Khu dân cư vận động người dân cùng tham gia phân loại rác.",
+        "en": "The community mobilized residents to participate in waste sorting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0948",
+    "hanzi": "东张西望",
+    "pinyin": "dōngzhāng-xīwàng",
+    "meaning": {
+      "vi": "ngó đông ngó tây; nhìn dáo dác",
+      "en": "to look around in all directions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过马路时不要边走边东张西望。",
+      "pinyin": "Guò mǎlù shí bú yào biān zǒu biān dōngzhāng-xīwàng.",
+      "meaning": {
+        "vi": "Khi qua đường đừng vừa đi vừa ngó đông ngó tây.",
+        "en": "Don't look around distractedly while crossing the street."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0949",
+    "hanzi": "斗",
+    "pinyin": "dòu",
+    "meaning": {
+      "vi": "đấu; tranh đấu; chống chọi",
+      "en": "to fight; to struggle; to contend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他凭着毅力一直与病魔斗。",
+      "pinyin": "Tā píngzhe yìlì yìzhí yǔ bìngmó dòu.",
+      "meaning": {
+        "vi": "Anh ấy dựa vào nghị lực kiên trì chiến đấu với bệnh tật.",
+        "en": "Through sheer willpower, he kept fighting against the illness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0950",
+    "hanzi": "抖",
+    "pinyin": "dǒu",
+    "meaning": {
+      "vi": "run; run rẩy; giũ",
+      "en": "to tremble; to shake off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外面太冷了，他的手不停地抖。",
+      "pinyin": "Wàimiàn tài lěng le, tā de shǒu bùtíng de dǒu.",
+      "meaning": {
+        "vi": "Bên ngoài lạnh quá, tay anh ấy cứ run không ngừng.",
+        "en": "It was so cold outside that his hands shook nonstop."
+      }
+    }
+  }
+]

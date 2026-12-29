@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0751",
+    "hanzi": "担当",
+    "pinyin": "dāndāng",
+    "meaning": {
+      "vi": "gánh vác; đảm nhiệm",
+      "en": "to shoulder; to take on responsibility"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是勇于担当重任。",
+      "pinyin": "Tā zǒngshì yǒngyú dāndāng zhòngrèn.",
+      "meaning": {
+        "vi": "Anh ấy luôn dũng cảm gánh vác trọng trách.",
+        "en": "He always bravely shoulders heavy responsibilities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0752",
+    "hanzi": "单方面",
+    "pinyin": "dānfāngmiàn",
+    "meaning": {
+      "vi": "đơn phương; một phía",
+      "en": "unilateral; one-sided"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不能单方面做这个决定。",
+      "pinyin": "Bù néng dānfāngmiàn zuò zhège juédìng.",
+      "meaning": {
+        "vi": "Không thể đơn phương đưa ra quyết định này.",
+        "en": "This decision cannot be made unilaterally."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0753",
+    "hanzi": "担负",
+    "pinyin": "dānfù",
+    "meaning": {
+      "vi": "gánh chịu; đảm nhận trách nhiệm",
+      "en": "to bear; to shoulder (responsibility)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她担负着照顾全家的责任。",
+      "pinyin": "Tā dānfùzhe zhàogù quánjiā de zérèn.",
+      "meaning": {
+        "vi": "Cô ấy gánh vác trách nhiệm chăm sóc cả gia đình.",
+        "en": "She bears the responsibility of taking care of the whole family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0754",
+    "hanzi": "党",
+    "pinyin": "dǎng",
+    "meaning": {
+      "vi": "đảng phái; tổ chức chính trị",
+      "en": "political party"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个党去年赢得了选举。",
+      "pinyin": "Zhège dǎng qùnián yíngdé le xuǎnjǔ.",
+      "meaning": {
+        "vi": "Đảng này đã thắng cuộc bầu cử năm ngoái.",
+        "en": "This political party won the election last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0755",
+    "hanzi": "档次",
+    "pinyin": "dàngcì",
+    "meaning": {
+      "vi": "cấp bậc; phân khúc",
+      "en": "grade; level; class"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家酒店的档次很高。",
+      "pinyin": "Zhè jiā jiǔdiàn de dàngcì hěn gāo.",
+      "meaning": {
+        "vi": "Khách sạn này thuộc phân khúc rất cao cấp.",
+        "en": "This hotel is of a very high grade."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0756",
+    "hanzi": "耽搁",
+    "pinyin": "dānge",
+    "meaning": {
+      "vi": "làm lỡ; trì hoãn",
+      "en": "to delay; to hold up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路上堵车耽搁了半小时。",
+      "pinyin": "Lùshang dǔchē dānge le bàn xiǎoshí.",
+      "meaning": {
+        "vi": "Tắc đường làm lỡ mất nửa tiếng.",
+        "en": "Traffic on the way delayed me by half an hour."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0757",
+    "hanzi": "当即",
+    "pinyin": "dāngjí",
+    "meaning": {
+      "vi": "ngay lập tức",
+      "en": "immediately; on the spot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经理当即同意了他的建议。",
+      "pinyin": "Jīnglǐ dāngjí tóngyì le tā de jiànyì.",
+      "meaning": {
+        "vi": "Giám đốc đã đồng ý ngay lập tức với đề xuất của anh ấy.",
+        "en": "The manager immediately agreed to his suggestion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0758",
+    "hanzi": "当机立断",
+    "pinyin": "dāngjī-lìduàn",
+    "meaning": {
+      "vi": "quyết đoán đúng lúc",
+      "en": "to make a prompt decision; decisive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "关键时刻必须当机立断。",
+      "pinyin": "Guānjiàn shíkè bìxū dāngjī-lìduàn.",
+      "meaning": {
+        "vi": "Vào thời khắc quan trọng phải quyết đoán kịp thời.",
+        "en": "At critical moments, one must act decisively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0759",
+    "hanzi": "当日",
+    "pinyin": "dāngrì",
+    "meaning": {
+      "vi": "ngày hôm đó; ngay trong ngày",
+      "en": "that very day; the same day"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份文件从当日开始生效。",
+      "pinyin": "Zhè fèn wénjiàn cóng dāngrì kāishǐ shēngxiào.",
+      "meaning": {
+        "vi": "Văn bản này bắt đầu có hiệu lực từ ngày hôm đó.",
+        "en": "This document takes effect from that very day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0760",
+    "hanzi": "当事人",
+    "pinyin": "dāngshìrén",
+    "meaning": {
+      "vi": "đương sự; người trong cuộc",
+      "en": "person concerned; party involved"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警察正在询问事件当事人。",
+      "pinyin": "Jǐngchá zhèngzài xúnwèn shìjiàn dāngshìrén.",
+      "meaning": {
+        "vi": "Cảnh sát đang lấy lời khai của đương sự vụ việc.",
+        "en": "The police are questioning the parties involved in the incident."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0761",
+    "hanzi": "当晚",
+    "pinyin": "dàngwǎn",
+    "meaning": {
+      "vi": "tối hôm đó",
+      "en": "that very evening; the same night"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演出当晚就坐满了观众。",
+      "pinyin": "Yǎnchū dàngwǎn jiù zuòmǎn le guānzhòng.",
+      "meaning": {
+        "vi": "Ngay tối hôm diễn ra buổi biểu diễn, khán giả đã ngồi chật kín.",
+        "en": "The venue was packed with audiences on the very night of the show."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0762",
+    "hanzi": "当务之急",
+    "pinyin": "dāngwùzhījí",
+    "meaning": {
+      "vi": "việc cấp bách trước mắt",
+      "en": "top priority; urgent task"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当务之急是尽快找到他。",
+      "pinyin": "Dāngwùzhījí shì jǐnkuài zhǎodào tā.",
+      "meaning": {
+        "vi": "Việc cấp bách trước mắt là tìm được anh ấy càng sớm càng tốt.",
+        "en": "The top priority is to find him as soon as possible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0763",
+    "hanzi": "当心",
+    "pinyin": "dāngxīn",
+    "meaning": {
+      "vi": "cẩn thận; đề phòng",
+      "en": "to be careful; to watch out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨天路滑，走路要当心。",
+      "pinyin": "Yǔtiān lù huá, zǒulù yào dāngxīn.",
+      "meaning": {
+        "vi": "Trời mưa đường trơn, đi lại phải cẩn thận.",
+        "en": "The road is slippery in the rain, so watch your step."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0764",
+    "hanzi": "荡漾",
+    "pinyin": "dàngyàng",
+    "meaning": {
+      "vi": "gợn sóng; lan tỏa nhẹ",
+      "en": "to ripple; to undulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "微风吹过，湖水轻轻荡漾。",
+      "pinyin": "Wēifēng chuīguò, húshuǐ qīngqīng dàngyàng.",
+      "meaning": {
+        "vi": "Gió nhẹ thổi qua, mặt hồ khẽ gợn sóng.",
+        "en": "A gentle breeze blew and the lake water rippled softly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0765",
+    "hanzi": "当真",
+    "pinyin": "dàngzhēn",
+    "meaning": {
+      "vi": "thật sự; coi là thật",
+      "en": "to take seriously; really"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我只是开玩笑，你别当真。",
+      "pinyin": "Wǒ zhǐshì kāi wánxiào, nǐ bié dàngzhēn.",
+      "meaning": {
+        "vi": "Tôi chỉ đùa thôi, bạn đừng coi là thật.",
+        "en": "I was only joking; don't take it seriously."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0766",
+    "hanzi": "当之无愧",
+    "pinyin": "dāngzhīwúkuì",
+    "meaning": {
+      "vi": "xứng đáng không hổ thẹn",
+      "en": "fully deserving; worthy of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她是当之无愧的冠军。",
+      "pinyin": "Tā shì dāngzhīwúkuì de guànjūn.",
+      "meaning": {
+        "vi": "Cô ấy là nhà vô địch hoàn toàn xứng đáng.",
+        "en": "She is a fully deserving champion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0767",
+    "hanzi": "当众",
+    "pinyin": "dāngzhòng",
+    "meaning": {
+      "vi": "trước đám đông; trước mặt mọi người",
+      "en": "in public; before a crowd"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他当众向大家道了歉。",
+      "pinyin": "Tā dāngzhòng xiàng dàjiā dào le qiàn.",
+      "meaning": {
+        "vi": "Anh ấy đã xin lỗi mọi người trước đám đông.",
+        "en": "He apologized to everyone in public."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0768",
+    "hanzi": "淡化",
+    "pinyin": "dànhuà",
+    "meaning": {
+      "vi": "làm nhạt đi; giảm nhẹ",
+      "en": "to downplay; to weaken; to desalinate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他有意淡化了这次冲突。",
+      "pinyin": "Tā yǒuyì dànhuà le zhè cì chōngtū.",
+      "meaning": {
+        "vi": "Anh ấy cố ý làm dịu nhẹ cuộc xung đột lần này.",
+        "en": "He deliberately downplayed this conflict."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0769",
+    "hanzi": "淡季",
+    "pinyin": "dànjì",
+    "meaning": {
+      "vi": "mùa thấp điểm; mùa vắng khách",
+      "en": "off-season; slack season"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天是这个海岛的淡季。",
+      "pinyin": "Dōngtiān shì zhège hǎidǎo de dànjì.",
+      "meaning": {
+        "vi": "Mùa đông là mùa thấp điểm của hòn đảo này.",
+        "en": "Winter is the off-season for this island."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0770",
+    "hanzi": "单价",
+    "pinyin": "dānjià",
+    "meaning": {
+      "vi": "đơn giá; giá đơn vị",
+      "en": "unit price"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种苹果的单价降了不少。",
+      "pinyin": "Zhè zhǒng píngguǒ de dānjià jiàng le bùshǎo.",
+      "meaning": {
+        "vi": "Đơn giá loại táo này đã giảm khá nhiều.",
+        "en": "The unit price of this kind of apple has dropped quite a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0771",
+    "hanzi": "胆量",
+    "pinyin": "dǎnliàng",
+    "meaning": {
+      "vi": "sự gan dạ; can đảm",
+      "en": "courage; guts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她一个人走夜路，胆量真大。",
+      "pinyin": "Tā yígè rén zǒu yèlù, dǎnliàng zhēn dà.",
+      "meaning": {
+        "vi": "Cô ấy đi đường đêm một mình, gan thật đấy.",
+        "en": "She walked alone at night—she really has courage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0772",
+    "hanzi": "胆怯",
+    "pinyin": "dǎnqiè",
+    "meaning": {
+      "vi": "nhút nhát; rụt rè",
+      "en": "timid; cowardly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他性格胆怯，不敢上台发言。",
+      "pinyin": "Tā xìnggé dǎnqiè, bù gǎn shàngtái fāyán.",
+      "meaning": {
+        "vi": "Tính anh ấy nhút nhát, không dám lên sân khấu phát biểu.",
+        "en": "He is timid by nature and dare not speak on stage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0773",
+    "hanzi": "单身",
+    "pinyin": "dānshēn",
+    "meaning": {
+      "vi": "độc thân",
+      "en": "single; unmarried"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥今年三十岁，还是单身。",
+      "pinyin": "Gēge jīnnián sānshí suì, háishì dānshēn.",
+      "meaning": {
+        "vi": "Anh trai tôi năm nay ba mươi tuổi, vẫn còn độc thân.",
+        "en": "My older brother is thirty this year and still single."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0774",
+    "hanzi": "淡水",
+    "pinyin": "dànshuǐ",
+    "meaning": {
+      "vi": "nước ngọt",
+      "en": "freshwater"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个淡水湖里有很多鱼。",
+      "pinyin": "Zhège dànshuǐhú lǐ yǒu hěn duō yú.",
+      "meaning": {
+        "vi": "Trong hồ nước ngọt này có rất nhiều cá.",
+        "en": "There are many fish in this freshwater lake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0775",
+    "hanzi": "胆小鬼",
+    "pinyin": "dǎnxiǎoguǐ",
+    "meaning": {
+      "vi": "kẻ nhát gan",
+      "en": "coward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别做胆小鬼，勇敢去试试。",
+      "pinyin": "Bié zuò dǎnxiǎoguǐ, yǒnggǎn qù shìshi.",
+      "meaning": {
+        "vi": "Đừng làm kẻ nhát gan, hãy dũng cảm thử xem.",
+        "en": "Don't be a coward; be brave and give it a try."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0776",
+    "hanzi": "但愿",
+    "pinyin": "dànyuàn",
+    "meaning": {
+      "vi": "chỉ mong rằng; ước gì",
+      "en": "to hope; if only"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "但愿明天不要下雨。",
+      "pinyin": "Dànyuàn míngtiān búyào xiàyǔ.",
+      "meaning": {
+        "vi": "Chỉ mong ngày mai trời đừng mưa.",
+        "en": "I hope it doesn't rain tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0777",
+    "hanzi": "担子",
+    "pinyin": "dànzi",
+    "meaning": {
+      "vi": "gánh nặng; trách nhiệm",
+      "en": "burden; load; responsibility"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他肩上的担子很重。",
+      "pinyin": "Tā jiānshang de dànzi hěn zhòng.",
+      "meaning": {
+        "vi": "Gánh nặng trên vai anh ấy rất lớn.",
+        "en": "The burden on his shoulders is very heavy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0778",
+    "hanzi": "盗",
+    "pinyin": "dào",
+    "meaning": {
+      "vi": "trộm cắp; ăn cắp",
+      "en": "to steal; to rob"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "门窗关好可以防盗。",
+      "pinyin": "Ménchuāng guānhǎo kěyǐ fángdào.",
+      "meaning": {
+        "vi": "Đóng kín cửa nẻo có thể phòng trộm.",
+        "en": "Closing doors and windows tightly helps prevent theft."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0779",
+    "hanzi": "盗版",
+    "pinyin": "dàobǎn",
+    "meaning": {
+      "vi": "lậu bản quyền; in lậu",
+      "en": "pirated; piracy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该抵制盗版书籍。",
+      "pinyin": "Wǒmen yīnggāi dǐzhì dàobǎn shūjí.",
+      "meaning": {
+        "vi": "Chúng ta nên tẩy chay sách lậu.",
+        "en": "We should boycott pirated books."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0780",
+    "hanzi": "道别",
+    "pinyin": "dàobié",
+    "meaning": {
+      "vi": "tạm biệt; từ biệt",
+      "en": "to say goodbye; to bid farewell"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "离开前他向朋友挥手道别。",
+      "pinyin": "Líkāi qián tā xiàng péngyou huīshǒu dàobié.",
+      "meaning": {
+        "vi": "Trước khi đi, anh ấy vẫy tay tạm biệt bạn bè.",
+        "en": "Before leaving, he waved goodbye to his friend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0781",
+    "hanzi": "稻草",
+    "pinyin": "dàocǎo",
+    "meaning": {
+      "vi": "rơm rạ",
+      "en": "rice straw"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "农田里立着一个稻草人。",
+      "pinyin": "Nóngtián lǐ lìzhe yígè dàocǎorén.",
+      "meaning": {
+        "vi": "Trên cánh đồng có dựng một bù nhìn rơm.",
+        "en": "A scarecrow stands in the farmland."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0782",
+    "hanzi": "导弹",
+    "pinyin": "dǎodàn",
+    "meaning": {
+      "vi": "tên lửa",
+      "en": "missile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这枚导弹准确击中了目标。",
+      "pinyin": "Zhè méi dǎodàn zhǔnquè jīzhòng le mùbiāo.",
+      "meaning": {
+        "vi": "Quả tên lửa này đã bắn trúng mục tiêu chính xác.",
+        "en": "This missile hit the target accurately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0783",
+    "hanzi": "导航",
+    "pinyin": "dǎoháng",
+    "meaning": {
+      "vi": "dẫn đường; định vị",
+      "en": "to navigate; navigation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开车时记得打开手机导航。",
+      "pinyin": "Kāichē shí jìde dǎkāi shǒujī dǎoháng.",
+      "meaning": {
+        "vi": "Khi lái xe nhớ bật định vị điện thoại.",
+        "en": "Remember to turn on phone navigation when driving."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0784",
+    "hanzi": "导火索",
+    "pinyin": "dǎohuǒsuǒ",
+    "meaning": {
+      "vi": "ngòi nổ (nghĩa đen và bóng)",
+      "en": "fuse; trigger (of a conflict)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一句误会成了争吵的导火索。",
+      "pinyin": "Yí jù wùhuì chéng le zhēngchǎo de dǎohuǒsuǒ.",
+      "meaning": {
+        "vi": "Một câu hiểu lầm đã trở thành ngòi nổ của cuộc cãi vã.",
+        "en": "A misunderstanding became the trigger for the argument."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0785",
+    "hanzi": "倒计时",
+    "pinyin": "dàojìshí",
+    "meaning": {
+      "vi": "đếm ngược",
+      "en": "countdown; to count down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新年倒计时已经开始了。",
+      "pinyin": "Xīnnián dàojìshí yǐjīng kāishǐ le.",
+      "meaning": {
+        "vi": "Màn đếm ngược đón năm mới đã bắt đầu rồi.",
+        "en": "The New Year countdown has already begun."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0786",
+    "hanzi": "道具",
+    "pinyin": "dàojù",
+    "meaning": {
+      "vi": "đạo cụ",
+      "en": "prop; stage property"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演员们正在准备舞台道具。",
+      "pinyin": "Yǎnyuánmen zhèngzài zhǔnbèi wǔtái dàojù.",
+      "meaning": {
+        "vi": "Các diễn viên đang chuẩn bị đạo cụ sân khấu.",
+        "en": "The actors are preparing the stage props."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0787",
+    "hanzi": "捣乱",
+    "pinyin": "dǎoluàn",
+    "meaning": {
+      "vi": "gây rối; quấy phá",
+      "en": "to make trouble; to disrupt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大人开会时，小孩别来捣乱。",
+      "pinyin": "Dàren kāihuì shí, xiǎohái bié lái dǎoluàn.",
+      "meaning": {
+        "vi": "Khi người lớn họp, trẻ con đừng vào quấy phá.",
+        "en": "Kids shouldn't cause trouble while adults are having a meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0788",
+    "hanzi": "倒霉",
+    "pinyin": "dǎoméi",
+    "meaning": {
+      "vi": "xui xẻo; không may",
+      "en": "unlucky; to have bad luck"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天丢了钱包，真是太倒霉了。",
+      "pinyin": "Jīntiān diū le qiánbāo, zhēnshì tài dǎoméi le.",
+      "meaning": {
+        "vi": "Hôm nay bị mất ví tiền, đúng là xui xẻo quá.",
+        "en": "I lost my wallet today—what terrible luck."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0789",
+    "hanzi": "悼念",
+    "pinyin": "dàoniàn",
+    "meaning": {
+      "vi": "tưởng niệm; chia buồn",
+      "en": "to mourn; to grieve over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家默哀悼念逝去的英雄。",
+      "pinyin": "Dàjiā mò'āi dàoniàn shìqù de yīngxióng.",
+      "meaning": {
+        "vi": "Mọi người mặc niệm tưởng nhớ người anh hùng đã khuất.",
+        "en": "Everyone observed a moment of silence to mourn the fallen hero."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0790",
+    "hanzi": "盗窃",
+    "pinyin": "dàoqiè",
+    "meaning": {
+      "vi": "trộm cắp; ăn trộm",
+      "en": "to steal; theft; burglary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方很快破获了这起盗窃案。",
+      "pinyin": "Jǐngfāng hěn kuài pòhuò le zhè qǐ dàoqiè'àn.",
+      "meaning": {
+        "vi": "Cảnh sát đã nhanh chóng phá được vụ trộm cắp này.",
+        "en": "The police quickly solved this theft case."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0791",
+    "hanzi": "倒数",
+    "pinyin": "dàoshǔ",
+    "meaning": {
+      "vi": "đếm ngược; tính từ cuối lên",
+      "en": "to count backward; from the bottom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她这次考试只排倒数第二。",
+      "pinyin": "Tā zhè cì kǎoshì zhǐ pái dàoshǔ dì'èr.",
+      "meaning": {
+        "vi": "Kỳ thi lần này cô ấy chỉ đứng thứ hai từ dưới lên.",
+        "en": "She finished second to last in this exam."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0792",
+    "hanzi": "倒塌",
+    "pinyin": "dǎotā",
+    "meaning": {
+      "vi": "sụp đổ; đổ sập",
+      "en": "to collapse; to fall down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暴雨导致那面旧墙倒塌了。",
+      "pinyin": "Bàoyǔ dǎozhì nà miàn jiù qiáng dǎotā le.",
+      "meaning": {
+        "vi": "Mưa lớn đã khiến bức tường cũ đó bị đổ sập.",
+        "en": "The heavy rain caused that old wall to collapse."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0793",
+    "hanzi": "到头来",
+    "pinyin": "dàotóulái",
+    "meaning": {
+      "vi": "rốt cuộc thì; cuối cùng",
+      "en": "in the end; after all"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "忙了半天，到头来一场空。",
+      "pinyin": "Máng le bàntiān, dàotóulái yì chǎng kōng.",
+      "meaning": {
+        "vi": "Bận rộn cả buổi, rốt cuộc lại công cốc.",
+        "en": "Busy for so long, only to end up with nothing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0794",
+    "hanzi": "倒退",
+    "pinyin": "dàotuì",
+    "meaning": {
+      "vi": "thụt lùi; đi lùi",
+      "en": "to regress; to fall backward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不学习，成绩就会很快倒退。",
+      "pinyin": "Bù xuéxí, chéngjì jiù huì hěn kuài dàotuì.",
+      "meaning": {
+        "vi": "Không học thì thành tích sẽ nhanh chóng thụt lùi.",
+        "en": "Without studying, your grades will quickly slip backward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0795",
+    "hanzi": "到位",
+    "pinyin": "dàowèi",
+    "meaning": {
+      "vi": "đúng chỗ; chu đáo; đầy đủ",
+      "en": "in place; thorough; proper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家餐厅的服务非常到位。",
+      "pinyin": "Zhè jiā cāntīng de fúwù fēicháng dàowèi.",
+      "meaning": {
+        "vi": "Dịch vụ của nhà hàng này rất chu đáo.",
+        "en": "The service at this restaurant is very thorough."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0796",
+    "hanzi": "导向",
+    "pinyin": "dǎoxiàng",
+    "meaning": {
+      "vi": "định hướng; hướng dẫn",
+      "en": "guidance; orientation; to guide"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司坚持以市场为导向。",
+      "pinyin": "Gōngsī jiānchí yǐ shìchǎng wéi dǎoxiàng.",
+      "meaning": {
+        "vi": "Công ty kiên trì lấy thị trường làm định hướng.",
+        "en": "The company insists on being market-oriented."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0797",
+    "hanzi": "岛屿",
+    "pinyin": "dǎoyǔ",
+    "meaning": {
+      "vi": "đảo; hòn đảo",
+      "en": "island"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片海域有许多美丽的岛屿。",
+      "pinyin": "Zhè piàn hǎiyù yǒu xǔduō měilì de dǎoyǔ.",
+      "meaning": {
+        "vi": "Vùng biển này có rất nhiều hòn đảo đẹp.",
+        "en": "There are many beautiful islands in this sea area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0798",
+    "hanzi": "大片",
+    "pinyin": "dàpiàn",
+    "meaning": {
+      "vi": "mảng lớn; phim bom tấn",
+      "en": "large expanse; blockbuster movie"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山坡上种着一大片茶树。",
+      "pinyin": "Shānpō shang zhòngzhe yí dàpiàn cháshù.",
+      "meaning": {
+        "vi": "Trên sườn đồi trồng một mảng lớn cây chè.",
+        "en": "A large expanse of tea trees is planted on the hillside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0799",
+    "hanzi": "大气",
+    "pinyin": "dàqì",
+    "meaning": {
+      "vi": "khí quyển; phóng khoáng",
+      "en": "atmosphere; generous; grand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他做事很大气，不计较细节。",
+      "pinyin": "Tā zuòshì hěn dàqì, bú jìjiào xìjié.",
+      "meaning": {
+        "vi": "Anh ấy làm việc rất phóng khoáng, không so đo tiểu tiết.",
+        "en": "He handles things generously and doesn't fuss over minor details."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0800",
+    "hanzi": "大数据",
+    "pinyin": "dàshùjù",
+    "meaning": {
+      "vi": "dữ liệu lớn",
+      "en": "big data"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医院开始用大数据分析病情。",
+      "pinyin": "Yīyuàn kāishǐ yòng dàshùjù fēnxī bìngqíng.",
+      "meaning": {
+        "vi": "Bệnh viện bắt đầu dùng dữ liệu lớn để phân tích tình trạng bệnh.",
+        "en": "The hospital has started using big data to analyze patients' conditions."
+      }
+    }
+  }
+]
