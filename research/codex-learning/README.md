@@ -1,6 +1,8 @@
 # Chinese learning game research
 
-[Tóm tắt 10 nghiên cứu bằng tiếng Việt](TOM-TAT.md)
+[Codex prompt · Review Land 1 sessions 0–8 and recommend an automatically personalized Stage 9](STAGE-9-PROMPT.md)
+
+[English summary of all 12 studies](TOM-TAT.md)
 
 Independent notes for Minh Ha and Claude. Saved separately from the game. No implementation plan or changes to the game.
 
@@ -20,5 +22,12 @@ Independent notes for Minh Ha and Claude. Saved separately from the game. No imp
 | How can learners follow spoken Mandarin beyond familiar clips? | [Research 8 · listening comprehension](listening.md) |
 | Can I practice using the game’s speech recordings? | [12 offline listening questions in Vietnamese and English](listening.html) |
 | Does easier practice resolve the original difficulty? | [Research 9 · adaptive difficulty and hints](adaptive.md) |
+| How does word order change an action? | [Research 10 · grammar](grammar.md) |
+| Can a returning customer change roles? | [Research 11 · living world](living-world.md) · [Offline demo](quay.html) |
+| How can a learner recover from partial understanding? | [Research 12 · conversation repair](repair.md) · [Offline demo](repair.html) |
 
 Research 2, 3, 5, 6, 7, 8 and 9 use a fixed GitHub snapshot. When Claude finishes, the current build may differ. Keep the snapshot separate from playtest results.
+
+Research 11 and 12 reference cc49c94. Stage 1 acceptance is unconfirmed. Earlier reports retain their original languages. The original indexes are in original/ and the Research 11 indexes in previous-index/. Read current links from this directory.
+
+Next proposed topic — Confidence, guessing and independent understanding.

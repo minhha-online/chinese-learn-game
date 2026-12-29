@@ -1,0 +1,28 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Chợ bên phà</title>
+<style>body{background:#113936;color:#fdf2d9;font:18px/1.6 system-ui;margin:7vh auto;max-width:590px;padding:18px}small{color:#ffd287;letter-spacing:3px}article{background:#fffaed;color:#183c37;padding:6%;border-radius:20px}button{background:#98421f;color:white;border:0;padding:14px;margin:5px;border-radius:10px;font:inherit;cursor:pointer}button:hover{background:#74280c}strong{font-size:2em;display:block}summary{cursor:pointer;margin:16px 0}</style>
+<small>NGHIÊN CỨU 11 · TỰ THỬ</small><h1>Chợ bên phà</h1><article aria-live="polite"></article><p>Thử lại với lựa chọn khác để xem điều gì thay đổi. Không lưu dữ liệu.</p>
+<script>
+const box=document.querySelector('article')
+let memory,buy,round
+function show(t,options){
+ box.innerHTML=t
+ for(const [label,fn] of options){
+ let b=document.createElement('button');b.textContent=label;b.onclick=fn;box.append(b)
+ }
+}
+function start(){
+ round=0;buy=Math.random()<.5
+ show('Cha của A Lan vừa xuống phà. Ông muốn nghỉ một lát hoặc đi bộ về cùng bạn.<p>Bạn sẽ làm gì?</p>',[['Cho mượn ghế',()=>visit('Ông trả ghế. Chân ghế đã được buộc lại, hết lung lay.')],['Đi bộ cùng ông',()=>visit('Ông đợi bạn ở đường tắt hai người đã đi cùng nhau.')]])
+}
+function visit(m){
+ memory=m
+ show('<b>'+['Sáng hôm sau','Một tuần sau','Ở một chợ khác'][round]+'</b><p>'+(round===2?'Một người lạ':memory+' A Lan')+' nói</p><strong lang="zh">'+(buy?'我买鸡蛋。':'我卖鸡蛋。')+'</strong><details><summary>Gợi ý cho người mới</summary>我 wǒ là người đang nói. 买 mǎi là mua, 卖 mài là bán. 鸡蛋 jīdàn là trứng.</details>Bạn có cả trứng và tiền. Bạn đưa gì?<p></p>',[['Đưa tiền',()=>answer(false)],['Đưa trứng',()=>answer(true)]].sort(()=>Math.random()-.5))
+}
+function answer(v){
+ show((v===buy?'Đúng rồi. ':buy?'Cả hai cùng chìa tiền! ':'Hai bên đều chìa trứng! ')+(buy?'Người kia mua trứng, nên bạn đưa trứng.':'Người kia bán trứng, nên bạn đưa tiền.'),[['Tiếp tục',()=>{
+ if(++round<3){buy=round===1?!buy:Math.random()<.5;visit(memory)}
+ else show('Hãy tự viết bằng tiếng Trung “Tôi bán trứng” lên giấy.<details><summary>Đối chiếu sau khi viết</summary><strong>我卖鸡蛋。</strong>Wǒ mài jīdàn.</details><p>Chiếc ghế nhắc chuyện cũ. Động từ cho biết việc cần làm. Đây là lượt luyện ngay, chưa đo trí nhớ dài hạn.</p>',[['Chơi lại',start]])
+ }]])
+}
+start()
+</script></html>
