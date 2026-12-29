@@ -10,11 +10,11 @@ import type { Both } from '../game/types';
 import { PARTS, pictureCard, wonCard } from '../play/cards';
 import { CARD_AFTER, WIDE } from '../play/craft';
 import { setHere } from '../play/here';
-import { standAt } from '../play/move';
+import { onScreen, standAt } from '../play/move';
 import { setTitles } from '../play/panel';
 import { RULES, SKILLS, V, addSteps, deaf, g, hasStep, helped, me, nextRound, paint, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
 import { SEAT, clearCloth, evening, guests, picnic, spread, type Drink, type Food, type Guest, type Thing } from '../world/picnic';
-import { burst, putBoard, setSky, showPlace } from '../world/scene';
+import { burst, cast, putBoard, setSky, showPlace } from '../world/scene';
 
 /** The words this picnic is about. */
 export const NEW = ['牛奶', '苹果', '水果', '喜欢'];
@@ -273,8 +273,14 @@ export function onMeadow(steps: Record<string, Step>, from: string): void { for 
 onMeadow(STEPS, 'pc_intro');
 
 function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(save.at.picnic && hasStep(save.at.picnic) ? save.at.picnic : 'pc_intro'); }
+/** For the checks: where the nameless child is on the screen, and whether nobody stands in front of them. */
+function inSight(): { x: number; y: number; clear: boolean } | null {
+  const c = guests.di, at = c && onScreen(c.x, .8, c.z); if (!c || !at) return null;
+  const others = [me, ...Object.entries(guests).filter(([k]) => k !== 'di').map(([, o]) => o), ...spread.values(), cast.tripitaka.position, cast.sandy.position];
+  return { ...at, clear: !others.some(o => { const p = o.z > c.z + .1 && onScreen(o.x, .8, o.z); return p && Math.abs(p.x - at.x) < innerHeight * .06; }) };
+}
 /** Goes to the picnic, to the step the player left. */
-export function enterPicnic(): void { setTitles({ place: V('Chiếc ghế trống', 'The Empty Seat') }); setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '' }) }); start(); }
+export function enterPicnic(): void { setTitles({ place: V('Chiếc ghế trống', 'The Empty Seat') }); setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '', child: inSight() }) }); start(); }
 
 /** A made-up player for a trial: what they know, and how their last tries went. */
 export function samplePlayer(p: { words: string[]; skills: Save['skills'] }): Save {

@@ -106,5 +106,9 @@ The child who gets it has no name, which leads to Stage 10.
 - 面条儿 and 一点儿 are not asked in writing at the gate: nobody wrote 儿 yet.
 - Open: the Morning Gate keeps 4 places for new words (`gate_new`), and a chapter has up to 8, so a chapter's words need two days to come back.
 
+### Found while testing
+- One slip on 做 or 吃 cost 多, 少, 一点儿 and 一些 as well.
+- The child was hidden by the cow, by Wukong or by the edge of a phone in every scene that is about them. A test now checks that they are in plain sight.
+
 ### Not checked
 - A real phone; the voice by a native speaker; the Vietnamese by the user; how long and how hard a chapter is for a person; whether giving the seat away moves anybody.

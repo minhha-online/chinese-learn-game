@@ -66,10 +66,10 @@ const wantsLittle = (): Wish => { spoke = 'short'; const full = speech(true) !==
   no: { ricehigh: no(FULL, '一点儿'), dumplings: no(V('Cô xua tay: cô xin một chút cơm, đâu phải sủi cảo.', 'She waves it away: a little rice, not dumplings.'), '一点儿') },
 }); };
 const wantsSome = (): Wish => {
-  const how = spoke = speech(false), bread = no(V('Bác cất ổ bánh mì làm gối. Bác xin một ít 饺子 cơ!', 'He keeps the loaf as a pillow. It was some 饺子 he asked for!'), '一些', '些');
+  const how = spoke = speech(false), word = how === 'contrast' ? '些' : '一些', bread = no(V('Bác cất ổ bánh mì làm gối. Bác xin một ít 饺子 cơ!', 'He keeps the loaf as a pillow. It was some 饺子 he asked for!'), word);
   if (how === 'order') return wish({ by: 'ba', line: 'ft_some_order', again: ['ft_how_much', 'ft_re_some'], needs: ['dumplings', 'ricelow'], from: ['dumplings', 'ricelow', 'ricehigh', 'bread'], words: ['一些', '一点儿'], no: {
     ricehigh: no(V('Bác chỉ xin 一点儿, một chút cơm. Cả núi cơm đè bẹp cái mũ!', 'He asked for 一点儿, a little rice. The hill of rice flattens his hat!'), '一点儿'), bread: no(V('Bác vừa nói 不要面包: không lấy bánh mì mà!', 'He did say 不要面包: no bread!'), '一些') } });
-  return wish({ by: 'ba', line: how === 'short' ? 'ft_some' : 'ft_some_not', again: ['ft_how_much', 'ft_re_some'], needs: ['dumplings'], from: ['dumplings', 'ricelow', 'bread'], words: how === 'short' ? ['一些'] : ['些'], no: { ricelow: no(V('Bác lục tung bát cơm tìm sủi cảo. Không có cái nào!', 'He digs through the rice for a dumpling. Not one!'), '一些', '些'), bread } });
+  return wish({ by: 'ba', line: how === 'short' ? 'ft_some' : 'ft_some_not', again: ['ft_how_much', 'ft_re_some'], needs: ['dumplings'], from: ['dumplings', 'ricelow', 'bread'], words: [word], no: { ricelow: no(V('Bác lục tung bát cơm tìm sủi cảo. Không có cái nào!', 'He digs through the rice for a dumpling. Not one!'), word), bread } });
 };
 
 // ---- Pigsy does as he is told --------------------------------------------------------------------------------------------
@@ -96,15 +96,17 @@ const HOW = [['多', '少'], ['做', '吃']];
 // ---- The child who has no seat --------------------------------------------------------------------------------------------
 const child = (more: Partial<Guest> = {}): void => put('di', SEAT.x, SEAT.z + .1, { r: 0, ...more });
 /** All of them sit around the cloth, and the seat in the middle is the child's. */
-const everybody = (more: Partial<Guest> = {}): void => { party({ x: -3.1, bowl: true }); put('mei', 2.9, -3, { r: -.3, mood: 'cheer' }); put('ma', -1.6, -3.9, { r: .15, bowl: true }); put('ba', 1.5, -3.9, { r: -.15, bowl: true }); child(more); show('dumplings', -1.35, -1.9, .7); show('ricelow', 1.35, -1.9, .7); place(.1, -.4); me.r = Math.PI; };
+const everybody = (more: Partial<Guest> = {}): void => { party({ x: -3.1, bowl: true }); put('mei', 2.9, -3, { r: -.3, mood: 'cheer' }); put('ma', -1.2, -4.5, { r: .15, bowl: true }); put('ba', 2.1, -4.3, { r: -.15, bowl: true }); child(more); show('dumplings', -1.3, -2.1, .7); place(1.25, -2.7); me.r = -.2; /* beside the child, never in front */ };
+/** The child waits beside the boards while the player looks for the words. */
+const waitsThere: Craft = { ...craft, settle: () => { clearCloth(); put('di', -3.1, .5, { r: .4, mood: 'sad' }); } };
 const invite = (got: string[], right: boolean): void => {
-  clearCloth(); put('di', right ? .1 : 1.2, .2, { mood: right ? 'cheer' : got[1] === '吃' && got[0] === '请' ? '' : 'sad', bowl: got[1] === '吃' && got[0] === '请' }); poof(right);
+  clearCloth(); put('di', 0, right ? 1.4 : .8, { mood: right ? 'cheer' : got[1] === '吃' && got[0] === '请' ? '' : 'sad', bowl: got[1] === '吃' && got[0] === '请' }); poof(right);
 };
-const inviteGag = ([first, verb]: string[]): Both => first === '不要' ? V(`不要${verb}: đừng ${verb === '坐' ? 'ngồi' : 'ăn'}! Đứa trẻ cúi đầu, lùi lại sau gốc cây. Mau mời lại đi!`, `不要${verb}: do not ${verb === '坐' ? 'sit' : 'eat'}! The child looks down and steps back behind the tree. Quick, ask again!`)
+const inviteGag = ([first, verb]: string[]): Both => first === '不要' ? V(`不要${verb}: đừng ${verb === '坐' ? 'ngồi' : 'ăn'}! Đứa trẻ cúi đầu, lùi lại một bước. Mau mời lại đi!`, `不要${verb}: do not ${verb === '坐' ? 'sit' : 'eat'}! The child looks down and takes a step back. Quick, ask again!`)
   : V('请吃: mời ăn. Đứa trẻ đỡ lấy bát, nhưng vẫn đứng đó mà ăn. Phải mời NGỒI cơ!', '请吃: please eat. The child takes the bowl, but eats it standing up. Invite them to SIT!');
 
 const fresh = (): void => { Object.assign(g, { won: [], clean: 0, asked: 0 }); };
-const crowdIn = (): void => { party({ mood: 'wave' }); put('ma', -4, -1.6, { r: .5, mood: 'wave' }); put('ba', 3.9, -1.2, { r: -.5, mood: 'wave' }); };
+const crowdIn = (): void => { party({ mood: 'wave' }); put('ma', -.9, -4.7, { r: .1, mood: 'wave' }); put('ba', .9, -4.7, { r: -.1, mood: 'wave' }); };
 const RICE_OK = V('Hạt cơm trắng tinh: 米饭 đúng rồi.', 'White grains of rice: 米饭 is right.'), BREAD_OK = V('Bóp nhẹ một cái: mềm và thơm. 面包 là bánh mì, đúng rồi.', 'A gentle squeeze: soft and warm. 面包 is bread, that is right.'), NOODLE_OK = V('Sợi nào cũng dài: 条 là sợi dài. 面条儿 đúng rồi.', 'Every one of them is long: 条 is a long strip. 面条儿 is right.');
 const FEW_OK = V('Có mỗi hai cái: ít thật. 少 đúng rồi.', 'Only two of them: few indeed. 少 is right.'), MANY_OK = V('Đếm mãi không hết: nhiều thật. 多 đúng rồi.', 'You lose count: many indeed. 多 is right.');
 
@@ -152,7 +154,7 @@ const TWO: Record<string, Step> = {
 };
 
 const THREE: Record<string, Step> = {
-  fm_intro: { who: 'wukong', next: 'fm_teach1', read: true, apart: true, watch: () => CLOTH, enter: () => { fresh(); crowdIn(); put('ge', -5, -3.4, { r: .8, mood: 'wave' }); put('jie', 5, -3, { r: -.8, mood: 'wave' }); show('two', 0, -1.9, .8); place(1.9, -1.2); q.look = 0; },
+  fm_intro: { who: 'wukong', next: 'fm_teach1', read: true, apart: true, watch: () => CLOTH, enter: () => { fresh(); crowdIn(); put('ge', -3.5, -4.6, { r: .3, mood: 'wave' }); put('jie', 3.4, -4.8, { r: -.3, mood: 'wave' }); show('two', 0, -1.9, .8); place(1.9, -1.2); q.look = 0; },
     say: V('Tiếng lành đồn xa: cả làng bên cũng tới! Người thì đông, mà trên bàn còn đúng hai cái sủi cảo. Chia sao cho đủ đây?', 'Word gets around: the next village is here too! So many people, and two dumplings left on the table. How do we share?') },
   fm_teach1: teach({ who: 'sandy', next: 'fm_signs', list: [
     { ch: '多', word: '多', say: V('Hai miếng 夕 chồng lên nhau. Viết xem đĩa bánh biến thành gì!', 'Two pieces 夕, one on the other. Write it and watch the plate!'), does: appears('heap') },
@@ -165,8 +167,8 @@ const THREE: Record<string, Step> = {
   fm_teach2: ((s: Step): Step => ({ ...s, words: [...s.words!, '些'] }))(teach({ who: 'tripitaka', next: 'fm_pot', list: [
     { ch: '点', word: '一点儿', say: V('Bốn chấm nhỏ ở dưới. Một chấm, một tí thôi!', 'Four little dots below. Just a dot, just a bit!'), does: appears('ricelow') },
     { ch: '些', word: '一些', say: V('Ở dưới là 二, hai: hơn một cái rồi. Một ít, một vài.', '二, two, is at the bottom: more than one. Some, a few.'), does: appears('dumplings') },
-  ], after: V('一点儿 là một chút. 一些 là một ít, một vài. Sau động từ thường bỏ 一: 吃些饺子.', '一点儿 is a little. 一些 is some, a few. After a verb, 一 is often dropped: 吃些饺子.') })),
-  fm_pot: order({ who: 'pigsy', words: ['多', '少', '一点儿', '一些'], whole: true, next: 'fm_serve', after: V('Nấu thêm một ít, ăn bớt một chút: thế là đủ cho cả hai làng!', 'Cook some more, eat a little less: now there is enough for two villages!'), rounds: [
+  ], after: V('一点儿 là một chút. 一些 là một ít, một vài. Trong 吃些饺子, chữ 一 được bỏ đi cho gọn.', '一点儿 is a little. 一些 is some, a few. In 吃些饺子, 一 is dropped to keep it short.') })),
+  fm_pot: order({ who: 'pigsy', words: ['多', '少', '做', '吃'], whole: true, next: 'fm_serve', after: V('Nấu thêm một ít, ăn bớt một chút: thế là đủ cho cả hai làng!', 'Cook some more, eat a little less: now there is enough for two villages!'), rounds: [
     { slots: HOW, want: ['多', '做'], line: lineOf('ft_make_more'), does: portion, gag: portionGag, say: V('Thiếu sủi cảo rồi! Bảo Bát Giới LÀM THÊM. Tiếng Trung nói “nhiều” trước, “làm” sau.', 'We are short of dumplings! Tell Pigsy to MAKE MORE. In Chinese, “more” comes first, then “make”.'), said: V('多做一些饺子: làm thêm một ít sủi cảo. Đĩa đầy lại rồi! Nhưng khoan...', '多做一些饺子: make some more dumplings. The plate is full again! But wait...') },
     { slots: HOW, want: ['少', '吃'], line: lineOf('ft_eat_less'), does: portion, gag: portionGag, say: V('Hắn vừa nấu vừa ăn vụng! Bảo hắn ĂN ÍT ĐI.', 'He nibbles while he cooks! Tell him to EAT LESS.') },
   ] }),
@@ -183,9 +185,9 @@ const THREE: Record<string, Step> = {
   fm_ink: mend({ who: 'tripitaka', words: ['多', '少', '些', '一些', '坐'], next: 'fm_child', get only() { return gaps({ 多: [3, 4, 5], 些: [6, 7], 坐: [4, 5, 6] }); },
     holes: [{ hz: '多', at: 0, caption: V('nhiều', 'many') }, { hz: '少', at: 0, caption: V('ít', 'few') }, { hz: '一些', at: 1, caption: V('một ít', 'some') }, { hz: '坐', at: 0, caption: V('ngồi', 'to sit') }],
     say: i => [V('Viết biển cho bàn ăn, từ trí nhớ. Đầu tiên là “nhiều”.', 'Write the signs for the table, from memory. First, “many”.'), V('Rồi tới “ít”: nhỏ, thêm một nét gạt đi.', 'Then “few”: small, and one more stroke.'), V('“Một ít”: chữ sau, có 二 ở dưới.', '“Some”: the second character, with 二 at the bottom.'), V('Cuối cùng là “ngồi”: hai người trên mặt đất.', 'And last, “to sit”: two people on the ground.')][i], after: V('Bàn đã bày xong. Chỗ nào cũng có người ngồi...', 'The table is laid. Every place is taken...') }),
-  fm_child: { who: 'villager', next: 'fm_seat', read: true, apart: true, watch: () => ({ ...CLOTH, d: 9.6, tall: { y: 1, d: 14 } }), enter: () => { party({ bowl: true }); seated(); put('di', 4.3, -2.4, { r: -.6, mood: 'sad' }); sfx.tap(); },
-    say: V('Khoan. Dưới gốc cây có một đứa trẻ. Không ai gọi, không ai biết. Hết chỗ rồi, chỉ còn chiếc ghế ông lão để dành cho BẠN.', 'Wait. There is a child under the tree. Nobody called them, nobody knows them. Every place is taken, but for the seat that was kept for YOU.') },
-  fm_seat: order({ who: 'wukong', words: ['坐'], whole: true, next: 'fm_home', after: V('Hôm trước người ta mời bạn. Hôm nay bạn mời người khác.', 'Last time, somebody asked you. Today you asked somebody else.'), rounds: [
+  fm_child: { who: 'villager', next: 'fm_seat', read: true, apart: true, watch: () => ({ ...CLOTH, d: 9.6, tall: { y: 1, d: 14 } }), enter: () => { party({ bowl: true }); seated(); put('di', 1.2, .2, { r: -.5, mood: 'sad' }); sfx.tap(); },
+    say: V('Khoan. Ngoài rìa tấm khăn có một đứa trẻ. Không ai gọi, không ai biết. Hết chỗ rồi, chỉ còn chiếc ghế ông lão để dành cho BẠN.', 'Wait. There is a child at the edge of the cloth. Nobody called them, nobody knows them. Every place is taken, but for the seat that was kept for YOU.') },
+  fm_seat: errands(waitsThere, { who: 'wukong', words: ['请', '坐'], whole: true, next: 'fm_home', after: V('Hôm trước người ta mời bạn. Hôm nay bạn mời người khác.', 'Last time, somebody asked you. Today you asked somebody else.'), rounds: [
     { slots: [['请', '不要'], ['坐', '吃']], want: ['请', '坐'], line: lineOf('ft_sit'), does: invite, gag: inviteGag, say: V('Nhường ghế của bạn nhé? Lần này không ai nói giúp. Hãy MỜI NGỒI, bằng tiếng Trung.', 'Will you give up your seat? Nobody says it for you this time. INVITE THE CHILD TO SIT, in Chinese.') },
   ] }),
   fm_home: tell({ who: 'villager', line: () => 'ft_all_here', next: 'fm_end', watch: { ...CLOTH, d: 9.4, tall: { y: 1, d: 13 } }, enter: () => { everybody({ mood: 'cheer' }); sfx.win(); later(.3, () => burst(0, 2.4, -3, 60, GOLD, 7)); }, text: () => V('Đứa trẻ ngồi xuống, và mọi ngọn đèn cùng sáng. Không còn chiếc ghế nào trống.', 'The child sits down, and every lantern glows. No seat is empty any more.') }),

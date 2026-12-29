@@ -42,11 +42,12 @@ for (const c of CHAPTERS) {
 
   for (const who of ['picnic', 'picnic-strong', 'picnic-reader']) test(`${who}: every mistake in chapter ${c.n} is answered, and it can still be finished`, async ({ page }) => {
     const p = await visit(page, who, { step: c.first, query: '' }), tried = new Set<string>();
-    for (let i = 0; i < 260; i++) {
+    for (let i = 0; i < 320; i++) {
       const s = await p.state();
       if (s.quest === c.last) break;
       expect(s.stray, s.quest).toEqual([]);
-      const heard = (await spoken(page)).at(-1), key = (id: string): string => `${s.quest} ${heard} ${s.targets.map(t => t.id).sort()} ${id}`, wrong = s.solved ? -1 : s.targets.findIndex(t => !t.right && !tried.has(key(t.id)));
+      // Pigsy's boards: what was put together so far, as every round has the same ones. Anything else: what was heard, so each round is tried.
+      const heard = s.kind === 'T6' ? /(?:đang nói: )(\S+)/.exec(await page.locator('#say').innerText())?.[1] : (await spoken(page)).at(-1), key = (id: string): string => `${s.quest} ${heard} ${s.targets.map(t => t.id).sort()} ${id}`, wrong = s.solved ? -1 : s.targets.findIndex(t => !t.right && !tried.has(key(t.id)));
       if (wrong < 0) { await p.answer(); continue; }
       tried.add(key(s.targets[wrong].id));
       const id = s.targets[wrong].id;
@@ -99,8 +100,9 @@ for (const c of CHAPTERS) {
       const p = await visit(page, 'picnic-strong', { step, at: { picnic_ear: 'ok' } });
       await p.wait(90);
       for (let i = 0; i < 120 && !(await p.state()).solved; i++) {
-        const t = (await p.state()).targets.find(o => o.right)?.at;
-        if (t) { expect(t.x > 5 && t.x < 385 && t.y > 60 && t.y < 620, JSON.stringify(t)).toBe(true); await page.touchscreen.tap(t.x, t.y); }
+        const right = async (): Promise<{ x: number; y: number } | null | undefined> => (await p.state()).targets.find(o => o.right)?.at, there = (o: { x: number; y: number }): boolean => o.x > 5 && o.x < 385 && o.y > 60 && o.y < 620;
+        let t = await right(); if (t && !there(t)) { await p.wait(90); t = await right(); } // the camera is still on its way to a wider row
+        if (t) { expect(there(t), JSON.stringify(t)).toBe(true); await page.touchscreen.tap(t.x, t.y); }
         await p.wait(45);
       }
       expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
@@ -140,4 +142,14 @@ test('good Chinese that is not what was asked gets its own answer: 请吃 is no 
   await expect(page.locator('#msg')).toContainText('NGỒI');
   await p.wait(220); await p.until('fm_end');
   expect((await spoken(page)).slice(-1)).toEqual(['say 人都来了！']);
+});
+
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const step of ['fm_child', 'fm_seat', 'fm_home']) test(`the child is in plain sight at ${step} (${name})`, async ({ page }) => {
+  await page.setViewportSize(viewport);
+  const p = await visit(page, 'picnic', { step, query: '' });
+  await p.wait(140); await p.shot(`child-${name}-${step}`);
+  const { child } = (await p.state()).place as unknown as { child: { x: number; y: number; clear: boolean } | null };
+  expect(child).not.toBeNull();
+  expect(child!.x > 20 && child!.x < viewport.width - 20, JSON.stringify(child)).toBe(true);
+  expect(child!.clear, 'nobody stands in front').toBe(true);
 });
