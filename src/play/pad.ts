@@ -12,8 +12,8 @@ import { burst } from '../world/scene';
 import { V, g, helped, me, missed, paint, plug, q, solved, step } from './play';
 
 export type PadMode = 'trace' | 'fade' | 'blank';
-/** What to write: one character after the other, each in one or more rounds. only: just these strokes, the rest is there; by character when they differ. */
-export interface PadPlan { text: string; rounds: PadMode[]; only?: number[] | Record<string, number[]>; reveal?: string; onStroke?: (part: number) => void; splash?: () => { x: number; z: number } }
+/** What to write: one character after the other, each in one or more rounds. only: just these strokes, the rest is there; by character when they differ. done: called instead of solving the step, for a sheet opened on the way; the sheet then goes. */
+export interface PadPlan { text: string; rounds: PadMode[]; only?: number[] | Record<string, number[]>; reveal?: string; onStroke?: (part: number) => void; splash?: () => { x: number; z: number }; done?: () => void }
 
 export interface Pad {
   plan: PadPlan; at: number; round: number; ch: string; mode: PadMode;
@@ -75,6 +75,7 @@ export function ink(): void {
   p.plan.onStroke?.((p.at * p.plan.rounds.length + p.round + 1) / parts);
   if (p.round < p.plan.rounds.length - 1) { p.round++; lay(p); p.sweep = 1; sfx.bite(); q.msg = V('Quỷ Nuốt Chữ liếm sạch mực rồi! Viết lại từ trí nhớ.', 'The Word-Eater licked the ink off! Write it again from memory.'); return paint(); }
   if (p.at < [...p.plan.text].length - 1) { p.at++; p.round = 0; lay(p); return paint(); }
+  if (p.plan.done) { q.pad = null; p.plan.done(); return paint(); }
   solved(p.plan.reveal);
 }
 

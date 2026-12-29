@@ -25,4 +25,6 @@ holds no comments. The values themselves are in `data/config.json`.
 - `rush_seconds`: how long the first customer of Order Rush waits before calling again
 - `rush_shorter`: each next customer waits this share of the one before
 - `rush_least`: no customer waits less than this
+- `sun_click`: seconds the rolling sun of The Stuck Day takes for half an hour
+- `sunrise_seconds`: how long the first new sunrise of The Stuck Day lasts before one can go on
 - `review_days`: days until a learned word comes back, one after the other

@@ -137,6 +137,9 @@ export function plug(o: { paint?: Hook; pad?: typeof openPad; enter?: (id: strin
 }
 export const paint = (): void => repaint();
 
+/** Opens a sheet in the middle of a step. Its plan says what follows (done). */
+export function openSheet(plan: PadPlan): void { me.goal = null; q.pad = openPad(plan); paint(); }
+
 /** Goes to a step. */
 export function to(id: string): void {
   q = fresh(id);

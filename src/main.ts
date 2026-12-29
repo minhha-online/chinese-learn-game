@@ -108,7 +108,7 @@ function frame(): void { tick(); requestAnimationFrame(frame); }
 install({
   get scene() { return g.scene; },
   get state() {
-    return { quest: q.id, solved: q.done, failed: q.failed, miss: q.miss, x: +me.x.toFixed(2), z: +me.z.toFixed(2), strokes: q.pad?.cur ?? 0, targets: targets().map(o => ({ id: o.id ?? '', x: o.x, z: o.z, right: !o.no && !o.poor, at: onScreen(o.x, o.plain ? 1.2 : (1.2 + o.y) / 2, o.z) })), clean: g.clean, asked: g.asked, words: Object.keys(save.words).length, won: g.won.join(' '), kind: g.scene === 'play' ? storyStep().kind ?? '' : '', pad: q.pad ? { ch: q.pad.ch, mode: q.pad.mode, next: q.pad.todo[q.pad.cur] } : null };
+    return { quest: q.id, place: here().probe?.(), solved: q.done, failed: q.failed, miss: q.miss, x: +me.x.toFixed(2), z: +me.z.toFixed(2), strokes: q.pad?.cur ?? 0, targets: targets().map(o => ({ id: o.id ?? '', x: o.x, z: o.z, right: !o.no && !o.poor, at: onScreen(o.x, o.plain ? 1.2 : (1.2 + o.y) / 2, o.z) })), clean: g.clean, asked: g.asked, words: Object.keys(save.words).length, won: g.won.join(' '), kind: g.scene === 'play' ? storyStep().kind ?? '' : '', pad: q.pad ? { ch: q.pad.ch, mode: q.pad.mode, next: q.pad.todo[q.pad.cur] } : null };
   },
   press(c) { hit.add(c); }, hold(c, on) { if (on) down.add(c); else down.delete(c); },
   get events() { return events; },

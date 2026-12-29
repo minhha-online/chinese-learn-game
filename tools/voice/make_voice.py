@@ -69,7 +69,8 @@ class Speaker:
         self.voice = Kokoro(str(home / "kokoro-v1.1-zh.onnx"), str(home / "voices-v1.1-zh.bin"))
 
     def sounds(self, text):
-        return self.g2p(text)[0]
+        # 早上 is written with a light second syllable, like 晚上; the tool gives only 晚上 one.
+        return self.g2p(text)[0].replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5")
 
     def say(self, text, tone=None):
         """The samples of one text. tone: the written tone of a one-syllable word, to pick the clearest take."""

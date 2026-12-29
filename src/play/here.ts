@@ -10,6 +10,8 @@ export interface Here {
   draw: (t: number) => void;
   /** Wukong, when he is not simply walking about. */
   hero?: () => Hero | null;
+  /** What the checks read about the place, as state.place. */
+  probe?: () => unknown;
 }
 
 let now: Here = { tick: () => {}, draw: () => {} };
