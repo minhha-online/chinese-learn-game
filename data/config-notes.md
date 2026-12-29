@@ -25,4 +25,5 @@ holds no comments. The values themselves are in `data/config.json`.
 - `rush_seconds`: how long the first customer of Order Rush waits before calling again
 - `rush_shorter`: each next customer waits this share of the one before
 - `rush_least`: no customer waits less than this
+- `wake_seconds`: how long a machine just made in the Lightning Workshop is watched before the next wish
 - `review_days`: days until a learned word comes back, one after the other

@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 
 export interface State {
   quest: string; solved: boolean; failed: boolean; miss: number; x: number; z: number; strokes: number; kind: string;
-  targets: { id: string; x: number; z: number; right: boolean; at: { x: number; y: number } | null }[]; clean: number; asked: number; words: number; won: string;
+  targets: { id: string; x: number; z: number; right: boolean; at: { x: number; y: number } | null }[]; clean: number; asked: number; words: number; won: string; stray: string[];
   pad: { ch: string; mode: string; next: number } | null;
 }
 export const KEY = 'stolen-words';
@@ -16,6 +16,8 @@ const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`n
 export class Player {
   readonly errors: string[] = [];
   readonly kinds: string[] = [];
+  /** What a slip could have named that is no word of its step: it would have cost the step's other words too. */
+  readonly strays: string[] = [];
   constructor(readonly page: Page) {
     page.on('pageerror', e => this.errors.push(e.message));
     page.on('console', m => { if (m.type() === 'error') this.errors.push(m.text()); });
@@ -36,7 +38,7 @@ export class Player {
     for (let k = 0; k < 40; k++) {
       await this.page.evaluate(() => window.game!.step(30, false));
       const s = await this.state();
-      if (s.quest !== before.quest || s.solved !== before.solved || s.miss !== before.miss || s.targets.length !== before.targets.length || (s.kind === 'T6' && s.targets.map(t => t.id).join() !== before.targets.map(t => t.id).join())) break;
+      if (s.quest !== before.quest || s.solved !== before.solved || s.miss !== before.miss || s.targets.length !== before.targets.length || ((s.kind === 'T6' || s.kind === 'T10') && s.targets.map(t => t.id).join() !== before.targets.map(t => t.id).join())) break;
     }
     await this.wait(1);
   }
@@ -60,6 +62,7 @@ export class Player {
   async answer(o: { done?: (quest: string) => Promise<void> } = {}): Promise<void> {
     let s = await this.state();
     if (s.kind && this.kinds.at(-1) !== `${s.quest}:${s.kind}`) this.kinds.push(`${s.quest}:${s.kind}`);
+    this.strays.push(...s.stray.map(x => `${s.quest}: ${x}`));
     if (s.pad) { await this.write(); s = await this.state(); expect(s.solved, `${s.quest} written`).toBe(true); }
     else if (s.targets.length && !s.solved) { const was = s.quest; await this.walkTo(s.targets.findIndex(t => t.right)); s = await this.state(); if (s.quest !== was) return; }
     if (s.solved) await o.done?.(s.quest);

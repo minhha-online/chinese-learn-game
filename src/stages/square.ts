@@ -61,7 +61,7 @@ function hiding(): { id: string; x: number; z: number } | null {
 function chase(id: string): void {
   const r = save.words[id], can = kindsFor(id, pool().length), kind = pickKind(can, { prev: r.missed_in, missedIn: r.missed_in, misses: r.misses, easierAfter: tune.easier_after, rng }) ?? can[0];
   const others = othersFor(id, pool(), alike, rng), lies = kind === 'T9' && others.length > 0 && rng() < .5;
-  addSteps({ chase: { ...ask({ id, kind, others, shown: lies ? others[0] : id }, ARENA, { who: 'wukong', next: 'free' }), after: V('Bắt được rồi! Chữ này lại là của bạn.', 'Caught! This word is yours again.') } });
+  addSteps({ chase: { ...ask({ id, kind, others, shown: lies ? others[0] : id }, ARENA, { who: 'wukong', next: 'free' }), after: V('Bắt được rồi! Chữ này lại là của bạn.', 'Caught! This word is yours again.') } }, 'square');
   standAt(ARENA.px, ARENA.pz, Math.PI);
   to('chase');
 }
@@ -156,7 +156,7 @@ const STEPS: Record<string, Step> = {
     buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };
-addSteps(STEPS);
+addSteps(STEPS, 'square');
 
 /** Steps a visit may start from again. Half-done ones go back to the last safe place. */
 const SAFE: Record<string, string> = { listen: 'meet', carry: 'fetch', ink: 'fetch', lie: 'pigsy', bowl: 'offer', thanks: 'offer', cards: 'free', chase: 'free' };

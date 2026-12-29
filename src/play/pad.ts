@@ -6,6 +6,7 @@ import { tune } from '../config';
 import { HZ } from '../content/content';
 import { clamp } from '../game/math';
 import { fitsCurrent, resample, strokeMatches } from '../game/strokes';
+import { holding } from '../game/order';
 import type { Pt } from '../game/types';
 import { muted, sfx, startAudio } from '../audio';
 import { burst } from '../world/scene';
@@ -61,7 +62,7 @@ function endStroke(p: Pad): void {
   p.miss++;
   if (step().once) { if (p.miss >= tune.hint_after) { missed(V('Chữ này trốn mất rồi. Đây là cách viết:', 'This word got away. Here it is:')); return; } q.msg = m; sfx.bad(); paint(); return; }
   if (p.mode === 'trace') { p.dot = true; if (p.miss >= tune.hint_after) p.demo = 0; q.msg = m; sfx.bad(); paint(); return; } // practice: no miss
-  if (p.miss >= tune.hint_after) { p.dot = true; p.demo = 0; missed(m, undefined, [p.ch]); } else { q.msg = m; sfx.bad(); paint(); }
+  if (p.miss >= tune.hint_after) { p.dot = true; p.demo = 0; missed(m, undefined, holding(step().words ?? [], p.ch)); } else { q.msg = m; sfx.bad(); paint(); }
 }
 
 /** The current stroke is written: by the player, or for them. */
@@ -79,7 +80,7 @@ export function ink(): void {
 }
 
 /** Writes one stroke for the player. */
-export function drawOne(): void { if (q.pad && !q.done && !inkShows(q.pad)) { if (q.pad.mode !== 'trace') helped([q.pad.ch]); ink(); } }
+export function drawOne(): void { if (q.pad && !q.done && !inkShows(q.pad)) { if (q.pad.mode !== 'trace') helped(holding(step().words ?? [], q.pad.ch)); ink(); } }
 
 /** Moves the brush and the fading ink. */
 export function tickPad(dt: number): void {

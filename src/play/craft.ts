@@ -9,7 +9,7 @@ import type { Both } from '../game/types';
 import { bar, setBar } from '../world/cloud';
 import { burst, finger, putBoard } from '../world/scene';
 import { pictureCard } from './cards';
-import { T, V, deaf, me, nextRound, q, rng, solved, step, type Focus, type Quest, type Step, type Target } from './play';
+import { T, V, deaf, me, nextRound, paint, q, rng, solved, step, type Focus, type Quest, type Step, type Target } from './play';
 
 /** What a stage lends to its tests. later: does something after t seconds, unless the step is over. settle: puts the place back to how
  *  the step began. place: where the player stands. host: puts Pigsy where he speaks to a guest. */
@@ -117,7 +117,8 @@ export function naming(c: Craft, o: { who: Step['who']; things: Thing[]; only?: 
 export interface Spot { x: number; z: number; y?: number; button: Both }
 /** One thing heard: need is the right spot, wrong what each other spot answers, win what happens at the right one. who: which of the folk speaks. */
 export interface Heard { line: string; need: string; say?: Both; wrong: (id: string) => Both; win: () => void; next?: Both; words?: string[]; who?: number }
-export interface Listening { who: Step['who']; kind: 'T7' | 'T10'; words: string[]; from: [number, number]; spots: Record<string, Spot>; rounds: () => Heard[]; next: string; say: Both; after: () => Both; watch: Focus; enter?: () => void; /** Where the customers stand. */ folk: readonly (readonly [number, number])[]; /** Puts the customers back between two orders. */ calm?: () => void; /** What happens when a customer has to call again. */ onLate?: () => void }
+export interface Listening { who: Step['who']; kind: 'T7' | 'T10'; words: string[]; from: [number, number]; spots: Record<string, Spot>; rounds: () => Heard[]; next: string; say: Both; after: () => Both; watch: Focus; enter?: () => void; /** Where the customers stand. */ folk: readonly (readonly [number, number])[]; /** Puts the customers back between two orders. */ calm?: () => void; /** What happens when a customer has to call again. */ onLate?: () => void;
+  /** In the dark, going to a thing for the first time only touches it: it makes its noise. The next time it is chosen. */ touch?: (id: string) => void }
 
 /** The customer of Order Rush who is waiting. Belongs to one step only. */
 let rush: { of: Quest; left: number; full: number; at: readonly [number, number]; late: number; held: boolean; onLate?: () => void } | null = null;
@@ -129,7 +130,7 @@ export function onTime(n: number, text: Both): Both { const l = lateCalls(); ret
 
 /** Order Rush (T7) and In the Dark (T10): a sentence is heard, and the player walks to what it asks for. */
 export function byEar(c: Craft, o: Listening): Step {
-  let r = 0, list: Heard[] = [], still = false;
+  let r = 0, list: Heard[] = [], still = false; const known = new Set<string>();
   const call = (): void => {
     const h = list[r]; if (o.kind !== 'T7') return;
     const full = patience(r, { first: tune.rush_seconds, shorter: tune.rush_shorter, least: tune.rush_least }), at = o.folk[h.who ?? r % 4];
@@ -138,6 +139,7 @@ export function byEar(c: Craft, o: Listening): Step {
   };
   const target = ([id, s]: [string, Spot]): Target => {
     const h = list[r], at = { x: s.x, z: s.z, reach: 1.3, y: s.y ?? 2.6, id, words: h.words, button: s.button };
+    if (o.touch && !known.has(id)) return { ...at, id: `?${id}`, poor: id !== h.need, button: V('Sờ thử xem', 'Touch it'), act: () => { known.add(id); o.touch!(id); paint(); } };
     if (id !== h.need) return { ...at, no: h.wrong(id), act: () => { burst(s.x, 1.4, s.z, 16, GREY); q.t = -1.4; } };
     return { ...at, act: () => {
       h.win(); burst(s.x, 1.4, s.z, 26, GOLD);
@@ -149,7 +151,7 @@ export function byEar(c: Craft, o: Listening): Step {
   return {
     who: o.who, kind: o.kind, words: o.words, hear: true, ears: true, get line() { return list[r]?.line; }, next: o.next, get after() { return o.after(); }, apart: true, max: 4,
     at: () => me, say: () => list[r]?.say ?? o.say, watch: () => o.watch,
-    enter: () => { r = 0; still = false; list = o.rounds(); rush = null; c.place(...o.from); q.look = 0; o.enter?.(); call(); },
+    enter: () => { r = 0; still = false; known.clear(); list = o.rounds(); rush = null; c.place(...o.from); q.look = 0; o.enter?.(); call(); },
     go: () => still ? [] : Object.entries(o.spots).map(target),
   };
 }
