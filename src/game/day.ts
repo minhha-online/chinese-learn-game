@@ -31,12 +31,12 @@ export function readTime(zh: string): number | null {
 /** An hour on a clock's face, as digits: 14.5 is 2:30. */
 export const digits = (h: number): string => `${Math.floor(h) % 12 || 12}:${h % 1 ? '30' : '00'}`;
 
-/** A favour: whom to see, and what they must be doing. opening: only the moment they start work. */
+/** A favour: whom to see, and what they must be doing. opening: only the moment they begin. */
 export interface Visit { who: Folk; ok: Does[]; opening?: boolean }
 /** The four favours that need the right hour. */
 export const VISITS: Record<'tea' | 'paper' | 'fire' | 'glass', Visit> = {
   tea: { who: 'ma', ok: ['work'], opening: true },
-  paper: { who: 'jie', ok: ['free', 'dinner'] },
+  paper: { who: 'jie', ok: ['free'], opening: true },
   fire: { who: 'ge', ok: ['up', 'breakfast', 'free'] },
   glass: { who: 'mei', ok: ['play'] },
 };

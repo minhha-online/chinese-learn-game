@@ -75,6 +75,7 @@ test('a clean run brings every word through three kinds of test, one of them fro
     expect(r.due).not.toBeNull();
   }
   expect((await p.state()).clean).toBe((await p.state()).asked);
+  expect(p.strays, 'every slip names a word of its step').toEqual([]);
   await p.key('Enter');
   expect((await p.state()).quest).toBe('free');
   expect((await p.save()).at).toMatchObject({ here: 'square', day: 'done' });
@@ -125,11 +126,14 @@ test('link 1: a wrong hour sends the sun there, and two misses bring the notice,
   expect(await p.state()).toMatchObject({ miss: 1, place: { h: 16, links: 0, hand: null } });
   expect(await read(page, '#msg')).not.toContain('Gợi ý');
   await p.shot('day-link1-wrong'); await p.wait(200);
-  await say('晚上', '九点半');
+  await say('上午', '八点');
   expect(await read(page, '#msg')).toContain('Gợi ý: 下午四点半下班');
   await p.shot('day-link1-help'); await p.wait(200);
-  await say('上午', '九点半');
+  await say('晚上', '八点');
+  expect(await read(page, '#msg')).toContain('diều');
   expect(await read(page, '#msg')).toContain('tan làm');
+  const blamed = (await p.save()).words;
+  expect([IDS.半, IDS.下班, IDS.下午].map(id => blamed['hsk1_' + id].escaped)).toEqual([true, true, true]);
   await p.wait(200);
   await say('下午', '四点半');
   expect(place(await p.state())).toMatchObject({ h: 16.5, hand: 'paper' });
@@ -178,6 +182,48 @@ test('link 2: every hour is answered, two misses bring help, and a day that ends
   expect(await p.state()).toMatchObject({ solved: true, place: { links: 2 } });
   expect((await p.save()).words['hsk1_' + IDS.早]?.escaped ?? false, 'a wrong hour blames no word').toBe(false);
   expect(p.errors).toEqual([]);
+});
+
+test('link 2: the clock stops at the hour it shows, rolling on and rolling back', async ({ page }) => {
+  await putSave(page, at('dy_link2'));
+  const p = new Player(page);
+  await p.open('scene=play');
+  await p.wait(60);
+  for (const [way, hour] of [['late', 15], ['early', 10], ['late', 12.5], ['early', 9]] as const) {
+    await to(p, way); await p.write();
+    for (let k = 0; k < 2000 && place(await p.state()).h !== hour; k++) await p.wait(1);
+    await p.wait(12); // the hand needs about half a click to arrive, then it stands: press in every part of that click
+    const seen = place(await p.state()).h;
+    await p.wait(12); expect(place(await p.state()).h, `${way} ${hour}`).toBe(seen);
+    await p.key('Enter', 20);
+    expect(place(await p.state()), `${way} ${hour}`).toMatchObject({ h: hour, rolling: 0 });
+  }
+});
+
+test('link 3: the sun of an old round does not come back in the next one', async ({ page }) => {
+  await putSave(page, at('dy_link3'));
+  const p = new Player(page);
+  await p.open('scene=play');
+  await p.wait(60);
+  await p.answer(); await p.wait(200); // round 2: come at half past six
+  await to(p, 'c18'); await to(p, 'c18.5');
+  for (let i = 0; i < 12; i++) { await p.wait(20); expect(place(await p.state()).h, `after ${i * 20} frames`).toBe(18.5); }
+});
+
+test('no story of Pigsy goes true, false, true, false all the way', async ({ page }) => {
+  const seen: string[] = [];
+  for (const step of ['dy_lie1', 'dy_lie2', 'dy_lie3']) {
+    await page.addInitScript(([k, v]) => localStorage.setItem(k, v), ['stolen-words', JSON.stringify(at(step))]);
+    const p = new Player(page); let row = '';
+    await p.open('scene=play&render=cheap');
+    await p.wait(60);
+    for (let i = 0; i < 12 && !(await p.state()).solved; i++) { const s = await p.state(), k = s.targets.findIndex(t => t.right); row += s.targets[k].x < 0 ? 'T' : 'F'; await p.walkTo(k); await p.wait(60); }
+    expect(row.length, step).toBeGreaterThan(4);
+    expect(row, step).toMatch(/TT|FF/);
+    expect(row, step).toMatch(/T.*F|F.*T/);
+    seen.push(row);
+  }
+  expect(new Set(seen).size).toBe(3);
 });
 
 test('link 2: the notice can be read, in Chinese only', async ({ page }) => {
@@ -233,7 +279,10 @@ test('the first new sunrise can not be skipped by accident, then goes on, and a 
   await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
   expect((await p.state()).quest).toBe('dy_rise');
   expect(place(await p.state()).rise).toBe(0);
-  await p.wait(900);
+  expect(await read(page, '#panel')).toContain('Mười hai giờ đêm');
+  await p.wait(270);
+  expect(await read(page, '#panel')).toContain('Trời sáng dần');
+  await p.wait(630);
   await expect(page.getByText('Tiếp tục')).toHaveCount(1);
   await p.key('Enter');
   expect((await p.state()).quest).toBe('dy_end');

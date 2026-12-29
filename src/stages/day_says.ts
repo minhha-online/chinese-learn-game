@@ -35,8 +35,8 @@ export const pigsyGag = (w: Wish) => (got: string[]): Both => { const d = DID[go
 export interface SunOrder { visit: 'tea' | 'paper'; slots: [string[], string[]]; want: [string, string]; line: string; say: Both; said?: Both }
 const PARTS = ['上午', '下午', '晚上'];
 export const LINK1: SunOrder[] = [
-  { visit: 'paper', slots: [PARTS, ['四点', '四点半', '九点半']], want: ['下午', '四点半'], line: 'dy_at_430', say: V('Cần giấy làm đèn. Chị có giấy, nhưng chỉ rảnh khi tan làm. Đọc bảng của chị rồi ra lệnh cho mặt trời: tới đúng lúc chị vừa tan làm!', 'We need paper for the lantern. Big Sister has some, but she is free only after work. Read her notice, then order the sun: the moment she gets off work!'), said: V('Có giấy rồi! Giờ tới ấm trà.', 'We have the paper! Now for the tea.') },
-  { visit: 'tea', slots: [PARTS, ['六点', '九点', '九点半']], want: ['上午', '九点半'], line: 'dy_at_930', say: V('Cần ấm trà đầu tiên trong ngày, pha đúng lúc mẹ mở quán. Trễ một chút là khách uống hết! Đọc bảng của mẹ rồi ra lệnh.', 'We need the first pot of tea of the day, made the moment Mum opens. A little later, and the guests have drunk it! Read her notice, then give the order.') },
+  { visit: 'paper', slots: [PARTS, ['八点', '四点', '四点半']], want: ['下午', '四点半'], line: 'dy_at_430', say: V('Cần giấy làm đèn. Chị vừa tan làm là lấy hết giấy ra gấp diều! Đọc bảng của chị, rồi ra lệnh cho mặt trời: tới đúng lúc chị tan làm.', 'We need paper for the lantern. As soon as Big Sister is off work, she folds it all into kites! Read her notice, then order the sun: the very moment she finishes work.'), said: V('Có giấy rồi! Giờ tới ấm trà.', 'We have the paper! Now for the tea.') },
+  { visit: 'tea', slots: [PARTS, ['五点', '九点', '九点半']], want: ['上午', '九点半'], line: 'dy_at_930', say: V('Cần ấm trà đầu tiên trong ngày, pha đúng lúc mẹ mở quán. Trễ một chút là khách uống hết! Đọc bảng của mẹ rồi ra lệnh.', 'We need the first pot of tea of the day, made the moment Mum opens. A little later, and the guests have drunk it! Read her notice, then give the order.') },
 ];
 /** The hour an order sends the sun to. */
 export const orderHour = (order: string): number => readTime(order)!;
@@ -44,7 +44,7 @@ interface Answer { does: Does; text: Both }
 /** What one finds at an hour that is not the right one. */
 export function linkGag(visit: 'tea' | 'paper', order: string): Answer {
   const h = orderHour(order), does = doesAt(VISITS[visit].who, h), late = h > 12;
-  if (visit === 'paper') return { does, text: does === 'work' ? V('Chị đang đứng lớp: “我很忙!” Chưa tan làm đâu.', 'She is in the middle of a lesson: “我很忙!” Not off work yet.') : V('Trời tối om, đèn nhà chị đã tắt. Chị đang ngủ say.', 'It is dark, and so is her window. Big Sister is fast asleep.') };
+  if (visit === 'paper') return { does, text: does === 'free' ? V('Chậm mất rồi! Giấy đã thành diều, bay phấp phới trên mái nhà.', 'Too late! The paper has turned into kites, dancing over the roof.') : does === 'work' ? V('Chị đang đứng lớp: “我很忙!” Chưa tan làm đâu.', 'She is in the middle of a lesson: “我很忙!” Not off work yet.') : V('Trời tối om, đèn nhà chị đã tắt. Chị đang ngủ say.', 'It is dark, and so is her window. Big Sister is fast asleep.') };
   if (does === 'up') return { does, text: V('Mẹ vừa thức dậy, tóc còn rối bù. Quán chưa mở!', 'Mum has just got up, her hair all in a tangle. The tea house is still shut!') };
   if (does === 'sleep') return { does, text: V('Trời tối, mẹ ngủ rồi. Ấm trà úp trên kệ.', 'It is dark, and Mum is asleep. The teapot stands empty on its shelf.') };
   return { does, text: late ? V('Mẹ tan làm rồi, cửa quán đã khép. Trà bán hết từ lâu.', 'Mum is off work and the shutters are down. The tea sold out long ago.') : V('Cửa quán vẫn đóng im ỉm, mẹ còn đang lau ấm. Đợi thêm một chút nữa!', 'The shutters are still down, and Mum is wiping the pot. Just a little longer!') };
@@ -54,7 +54,7 @@ export function linkGag(visit: 'tea' | 'paper', order: string): Answer {
 /** What someone says and shows at an hour that does not suit them; null when it does. zh: a line of data/stages/day_lines.json. */
 export function visitSays(name: 'fire' | 'glass', h: number): (Answer & { zh?: string }) | null {
   const v = VISITS[name], does = doesAt(v.who, h); if (serves(v, h)) return null;
-  if (name === 'fire') return does === 'work' ? { does, zh: 'dy_at_work', text: V('Anh đang cầm chiêng đi tuần: “我现在上班!” Lúc này anh không uống trà.', 'He is on his round with the gong: “我现在上班!” No time for tea now.') } : { does, zh: 'dy_sleeping', text: V('Khò khò... Anh nói mớ: “我在睡觉!” Gọi mãi không dậy.', 'Zzz... He mumbles: “我在睡觉!” Nothing wakes him.') };
+  if (name === 'fire') return does === 'work' ? { does, zh: 'dy_at_work', text: V('Anh đang cầm chiêng đi tuần: “我在上班!” Lúc này anh không uống trà.', 'He is on his round with the gong: “我在上班!” No time for tea now.') } : { does, zh: 'dy_sleeping', text: V('Khò khò... Anh nói mớ: “我在睡觉!” Gọi mãi không dậy.', 'Zzz... He mumbles: “我在睡觉!” Nothing wakes him.') };
   const at: Partial<Record<Does, Both>> = {
     up: V('Trên cầu chẳng có ai. Em vừa thức dậy, còn dụi mắt ở nhà.', 'Nobody on the bridge. She has just got up and is still rubbing her eyes at home.'),
     breakfast: V('Trên cầu chẳng có ai. Em đang ăn sáng ở nhà.', 'Nobody on the bridge. She is at home, having breakfast.'),

@@ -50,7 +50,7 @@
   "dy_n_mei1": {"zh": "上午十点来。", "py": "Shàngwǔ shí diǎn lái.", "vi": "Mười giờ sáng đến.", "en": "Comes at ten in the morning.", "words": ["上午", "十", "点", "来"]},
   "dy_n_mei2": {"zh": "十二点去吃午饭。", "py": "Shí'èr diǎn qù chī wǔfàn.", "vi": "Mười hai giờ đi ăn trưa.", "en": "Goes to have lunch at twelve.", "words": ["十", "二", "点", "去", "吃", "午饭"]},
   "dy_sleeping": {"zh": "我在睡觉。", "py": "Wǒ zài shuìjiào.", "vi": "Tôi đang ngủ.", "en": "I am sleeping.", "words": ["我", "在", "睡觉"]},
-  "dy_at_work": {"zh": "我现在上班。", "py": "Wǒ xiànzài shàngbān.", "vi": "Bây giờ tôi đang làm việc.", "en": "I am at work now.", "words": ["我", "现在", "上班"]},
+  "dy_at_work": {"zh": "我在上班。", "py": "Wǒ zài shàngbān.", "vi": "Tôi đang làm việc.", "en": "I am at work.", "words": ["我", "在", "上班"]},
   "dy_630": {"zh": "我现在很忙，六点半来！", "py": "Wǒ xiànzài hěn máng, liù diǎn bàn lái!", "vi": "Giờ tôi bận lắm, sáu giờ rưỡi hãy đến!", "en": "I am very busy now. Come at half past six!", "words": ["我", "现在", "很", "忙", "六", "点", "半", "来"]},
   "dy_come_930": {"zh": "九点半来！", "py": "Jiǔ diǎn bàn lái!", "vi": "Chín giờ rưỡi hãy đến!", "en": "Come at half past nine!", "words": ["九", "点", "半", "来"]},
   "dy_go_bed": {"zh": "你去睡觉。", "py": "Nǐ qù shuìjiào.", "vi": "Em đi ngủ đi.", "en": "You go to bed.", "words": ["你", "去", "睡觉"]},
