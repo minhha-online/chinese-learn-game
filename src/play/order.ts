@@ -14,7 +14,7 @@ export interface Errand { slots: string[][]; want: string[]; line: string; say: 
 const SHOW = 3;
 
 /** A step in which Pigsy obeys. */
-export function order(c: Craft, o: { who: Step['who']; words: string[]; rounds: Errand[]; next: string; after: Both }): Step {
+export function order(c: Craft, o: { who: Step['who']; words: string[]; rounds: Errand[]; next: string; after: Both; /** A slip is about the whole word of a slot (and the order, if that is a word too), not about each of its characters. */ whole?: boolean }): Step {
   let r = 0, got: string[] = [], choices: string[] = [], still = false;
   const X = (i: number): number => (i - (choices.length - 1) / 2) * 3.1, Z = .4;
   const phrase = (): void => putBoard(3, { hz: got.join('') + '□'.repeat(o.rounds[r].slots.length - got.length) }, 0, -2.6, 0, 9, 2.35);
@@ -30,7 +30,7 @@ export function order(c: Craft, o: { who: Step['who']; words: string[]; rounds: 
       if (r === o.rounds.length - 1) { solved(e.line); return; }
       still = true; nextRound(e.said ?? V('Hắn làm đúng y như bạn nói! Lệnh tiếp theo.', 'He did just what you said! Next order.')); say(e.line); q.t = -SHOW; c.later(SHOW, () => { r++; again(); });
     } };
-    return { ...at, words: slips(now, e.want), no: e.gag(now), act: () => { got = now; still = true; obey(false); c.later(SHOW, again); } };
+    return { ...at, words: o.whole ? [...e.want.filter((w, i) => now[i] !== w), ...o.words.includes(e.line) ? [e.line] : []] : slips(now, e.want), no: e.gag(now), act: () => { got = now; still = true; obey(false); c.later(SHOW, again); } };
   };
   return {
     who: o.who, kind: 'T6', words: o.words, next: o.next, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 2.3, pitch: .2, d: 12 }),

@@ -6,8 +6,9 @@ import { T, me, q, type Step } from './play';
 
 /** hz: the text on the board, whole. at: which of its characters are written. caption: what it means. line: what is said when it is whole. */
 export interface Hole { hz: string; at: number | number[]; caption: Both; line?: string }
-/** only: the strokes that are gone, for characters of which a part is left. fade: the ink shows for a moment first (T8). */
-export interface Mending { who: Step['who']; words: string[]; holes: Hole[]; only?: Record<string, number[]>; next: string; say: (at: number) => Both; after: Both; fade?: boolean; onWhole?: (at: number) => void; done?: () => void }
+/** only: the strokes that are gone, for characters of which a part is left. fade: the ink shows for a moment first (T8).
+ *  trace: each character is written over its guide first, as practice, and then from memory (T8). */
+export interface Mending { who: Step['who']; words: string[]; holes: Hole[]; only?: Record<string, number[]>; next: string; say: (at: number) => Both; after: Both; fade?: boolean; trace?: boolean; onWhole?: (at: number) => void; done?: () => void }
 
 /** A step that mends boards standing side by side. */
 export function mend(o: Mending): Step {
@@ -19,13 +20,13 @@ export function mend(o: Mending): Step {
     putBoard(i, { hz: rest ? h.hz : chars.map(c => gone.includes(c) || o.fade && gone.length ? '□' : c).join(''), missing: rest ? part : undefined, caption: T(h.caption) }, X(i), Z, X(i), 8);
   };
   return {
-    who: o.who, kind: o.fade ? 'T8' : 'T12', words: o.words, next: o.next, aside: true, at: () => ({ x: 0, z: Z }),
+    who: o.who, kind: o.fade || o.trace ? 'T8' : 'T12', words: o.words, next: o.next, aside: true, at: () => ({ x: 0, z: Z }),
     focus: () => ({ x: q.done ? 0 : X(on()), y: 1.75, z: Z, d: q.done ? 11.6 : 6.2, side: .2, yaw: 0, pitch: .12, tall: { d: q.done ? 13 : 6 } }),
     enter: () => { Object.assign(me, { x: 7.4, z: 1.6, r: Math.PI, goal: null }); o.holes.forEach((_, i) => show(i, 0)); },
     say: () => q.done ? o.after : o.say(on()),
     pad: {
-      text: cells.map(c => c.ch).join(''), rounds: [o.fade ? 'fade' : 'blank'], only: o.only, splash: () => ({ x: X(on()), z: Z }),
-      onStroke: part => { const k = Math.round(part * cells.length), { i, last } = cells[k - 1], h = o.holes[i]; show(i, k); if (last) { say(h.line ?? h.hz); o.onWhole?.(i); } if (k === cells.length) o.done?.(); },
+      text: cells.map(c => c.ch).join(''), rounds: o.trace ? ['trace', 'blank'] : [o.fade ? 'fade' : 'blank'], only: o.only, splash: () => ({ x: X(on()), z: Z }),
+      onStroke: part => { const k = Math.round(part * cells.length); if (Math.abs(part * cells.length - k) > .1) return; /* only the guide round */ const { i, last } = cells[k - 1], h = o.holes[i]; show(i, k); if (last) { say(h.line ?? h.hz); o.onWhole?.(i); } if (k === cells.length) o.done?.(); },
     },
   };
 }

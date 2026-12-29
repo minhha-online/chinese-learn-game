@@ -27,4 +27,5 @@ holds no comments. The values themselves are in `data/config.json`.
 - `rush_least`: no customer waits less than this
 - `sun_click`: seconds the rolling sun of The Stuck Day takes for half an hour
 - `sunrise_seconds`: how long the first new sunrise of The Stuck Day lasts before one can go on
+- `wake_seconds`: how long a machine just made in the Lightning Workshop is watched before the next wish
 - `review_days`: days until a learned word comes back, one after the other
