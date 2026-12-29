@@ -74,7 +74,7 @@ HSK 7 to 9 waits: its word files are about a third done.
 ### Sessions 7 to 9: where the work stands (2026-12-29)
 Written for whoever continues, from any account. Check `git log origin/main` first: newer notes above this one win.
 - **Stage 7, Who Ate the Egg?:** built and reviewed, its corrections are being made in the session that wrote this. On `main` door 七 is still closed and `src/stages/egg.ts` is a placeholder. Do not start it again: it arrives as one merge.
-- **Stage 8, the boss and the movie:** being built in the same session, after a plan that was reviewed. The mouth in the village still says "not yet". Do not start it again either.
+- **Stage 8, the boss and the movie:** written but not reviewed. The work is on the branch `stage-8`; read `design/boss-handover.md` there for what is left. The session that wrote this has stopped working on it, so anyone may continue it there. The mouth in the village on `main` still says "not yet".
 - **Session 9, look back:** needs the user's real Morning Gate results from later days. Nobody may make them up. Not started.
 - **Free to work on meanwhile:** the word corrections below (Antigravity), and playing Stages 1 to 6.
 
