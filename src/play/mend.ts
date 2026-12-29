@@ -4,23 +4,28 @@ import type { Both } from '../game/types';
 import { putBoard } from '../world/scene';
 import { T, me, q, type Step } from './play';
 
-/** hz: the text on the board, whole. at: which of its characters is written. caption: what it means. line: what is said when it is whole. */
-export interface Hole { hz: string; at: number; caption: Both; line?: string }
+/** hz: the text on the board, whole. at: which of its characters are written. caption: what it means. line: what is said when it is whole. */
+export interface Hole { hz: string; at: number | number[]; caption: Both; line?: string }
 /** only: the strokes that are gone, for characters of which a part is left. fade: the ink shows for a moment first (T8). */
 export interface Mending { who: Step['who']; words: string[]; holes: Hole[]; only?: Record<string, number[]>; next: string; say: (at: number) => Both; after: Both; fade?: boolean; onWhole?: (at: number) => void; done?: () => void }
 
 /** A step that mends boards standing side by side. */
 export function mend(o: Mending): Step {
-  const n = o.holes.length, X = (i: number): number => (i - (n - 1) / 2) * 2.7, Z = -.6, text = o.holes.map(h => [...h.hz][h.at]).join('');
-  const show = (i: number, whole: boolean): void => {
-    const h = o.holes[i], chars = [...h.hz], ch = chars[h.at], part = o.only?.[ch], one = chars.length === 1, rest = !!part && one && !o.fade;
-    putBoard(i, { hz: whole || rest ? h.hz : chars.map(c => c === ch || o.fade ? '□' : c).join(''), missing: !whole && rest ? part : undefined, caption: T(h.caption) }, X(i), Z, X(i), 8);
+  const n = o.holes.length, X = (i: number): number => (i - (n - 1) / 2) * 2.7, Z = -.6;
+  const cells = o.holes.flatMap((h, i) => [h.at].flat().map((k, j, l) => ({ i, ch: [...h.hz][k], last: j === l.length - 1 }))), on = (): number => cells[q.pad?.at ?? 0].i;
+  /** Shows board i with this many of all the characters written. */
+  const show = (i: number, written: number): void => {
+    const h = o.holes[i], chars = [...h.hz], gone = cells.filter((c, k) => c.i === i && k >= written).map(c => c.ch), part = o.only?.[gone[0]], rest = !!part && chars.length === 1 && !o.fade;
+    putBoard(i, { hz: rest ? h.hz : chars.map(c => gone.includes(c) || o.fade && gone.length ? '□' : c).join(''), missing: rest ? part : undefined, caption: T(h.caption) }, X(i), Z, X(i), 8);
   };
   return {
     who: o.who, kind: o.fade ? 'T8' : 'T12', words: o.words, next: o.next, aside: true, at: () => ({ x: 0, z: Z }),
-    focus: () => { const i = q.done ? (n - 1) / 2 : q.pad?.at ?? 0; return { x: q.done ? 0 : X(i), y: 1.75, z: Z, d: q.done ? 11.6 : 6.2, side: .2, yaw: 0, pitch: .12, tall: { d: q.done ? 13 : 6 } }; },
-    enter: () => { Object.assign(me, { x: 7.4, z: 1.6, r: Math.PI, goal: null }); o.holes.forEach((_, i) => show(i, false)); },
-    say: () => q.done ? o.after : o.say(q.pad!.at),
-    pad: { text, rounds: [o.fade ? 'fade' : 'blank'], only: o.only, splash: () => ({ x: X(q.pad?.at ?? 0), z: Z }), onStroke: part => { const i = Math.round(part * n) - 1; show(i, true); say(o.holes[i].line ?? o.holes[i].hz); o.onWhole?.(i); if (i === n - 1) o.done?.(); } },
+    focus: () => ({ x: q.done ? 0 : X(on()), y: 1.75, z: Z, d: q.done ? 11.6 : 6.2, side: .2, yaw: 0, pitch: .12, tall: { d: q.done ? 13 : 6 } }),
+    enter: () => { Object.assign(me, { x: 7.4, z: 1.6, r: Math.PI, goal: null }); o.holes.forEach((_, i) => show(i, 0)); },
+    say: () => q.done ? o.after : o.say(on()),
+    pad: {
+      text: cells.map(c => c.ch).join(''), rounds: [o.fade ? 'fade' : 'blank'], only: o.only, splash: () => ({ x: X(on()), z: Z }),
+      onStroke: part => { const k = Math.round(part * cells.length), { i, last } = cells[k - 1], h = o.holes[i]; show(i, k); if (last) { say(h.line ?? h.hz); o.onWhole?.(i); } if (k === cells.length) o.done?.(); },
+    },
   };
 }

@@ -4,6 +4,7 @@ import squareLines from '../../data/stages/square_lines.json';
 import mountainLines from '../../data/stages/mountain_lines.json';
 import cloudLines from '../../data/stages/cloud_lines.json';
 import houseLines from '../../data/stages/house_lines.json';
+import marketLines from '../../data/stages/market_lines.json';
 import hanViet from '../../data/han_viet.json';
 import { Book, type Strokes } from '../game/words';
 import type { Both } from '../game/types';
@@ -17,7 +18,7 @@ export const HZ: Record<string, Strokes> = {};
 /** A line a character says. */
 export interface Line extends Both { zh: string; py: string; words: string[] }
 
-const LINES: Record<string, Line> = { ...squareLines, ...mountainLines, ...cloudLines, ...houseLines };
+const LINES: Record<string, Line> = { ...squareLines, ...mountainLines, ...cloudLines, ...houseLines, ...marketLines };
 const byText = new Map(Object.entries(LINES).map(([key, l]) => [l.zh, { key, ...l }]));
 const loaded = new Map<number, Promise<void>>();
 

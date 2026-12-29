@@ -5,16 +5,16 @@ import { tune } from '../config';
 import { book, lineOf } from '../content/content';
 import { clamp, shuffle } from '../game/math';
 import { helpGone } from '../game/progress';
-import { patience } from '../game/rush';
 import { flightAt, shapeKey, tonesOf, type Tone } from '../game/tones';
 import type { Both } from '../game/types';
 import { PARTS, pictureCard, wonCard } from '../play/cards';
+import { byEar as hearing, drawEar, onTime, tickEar, type Heard, type Listening, type Spot } from '../play/craft';
 import { setHere, type Hero } from '../play/here';
 import { mend } from '../play/mend';
 import { standAt } from '../play/move';
 import { setTitles } from '../play/panel';
-import { RULES, T, V, addSteps, deaf, g, me, nextRound, paint, q, rng, save, solved, store, to, type Focus, type Step, type Target } from '../play/play';
-import { BELLS, COUNTERS, COUNTER_Z, FAIR, FOLK, SPRINGS, acting, bar, bowl, drawSnore, isles, nap, nimbus, setBar, sip, zeds, type IsleId, type Weather } from '../world/cloud';
+import { RULES, T, V, addSteps, g, me, nextRound, paint, q, rng, save, solved, store, to, type Focus, type Step, type Target } from '../play/play';
+import { BELLS, COUNTERS, COUNTER_Z, FAIR, FOLK, SPRINGS, acting, bar, bowl, drawSnore, isles, nap, nimbus, sip, zeds, type IsleId, type Weather } from '../world/cloud';
 import { TALL, dropRibbons, putRibbon } from '../world/ribbons';
 import { burst, cast, finger, putBoard, putProp, setSky, showPlace } from '../world/scene';
 
@@ -30,8 +30,6 @@ let pigsy: { x: number; z: number; r: number; does?: 'nap' | 'sip' | 'read' } | 
 let ride: { tones: readonly Tone[]; t: number; who: 'wukong' | 'pigsy'; end: () => void } | null = null;
 /** Wukong stands on his cloud. */
 let aloft = false;
-/** The customer of Order Rush who is waiting. */
-let rush: { left: number; full: number; who: number; late: number } | null = null;
 /** Until when a ride or its effect is being watched. */
 let watching = false;
 const CARD_AFTER = 1.5, EFFECT = 1.9;
@@ -42,7 +40,7 @@ function tick(dt: number): void {
   if (ride && (ride.t += dt / tune.flight_seconds) >= 1) { const { end } = ride; ride = null; end(); paint(); }
   for (const w of waiting.slice()) if ((w.t -= dt) <= 0) { waiting.splice(waiting.indexOf(w), 1); w.f(); paint(); }
   for (const k of Object.keys(now) as (keyof Weather)[]) now[k] += clamp(goal[k] - now[k], -dt * 1.6, dt * 1.6);
-  if (rush && !q.done && !watching && !deaf() && q.t > 0 && (rush.left -= dt) <= 0) { rush.late++; rush.left = rush.full; if (step().line) say(step().line!); sfx.thud(); }
+  tickEar(dt);
   if (q.done && q.pad && !carded && q.t >= CARD_AFTER) { carded = true; paint(); }
 }
 const step = (): Step => byId.get(q.id)!.step;
@@ -68,8 +66,8 @@ function draw(t: number): void {
   const fly = ride?.who === 'pigsy' ? along(ride.tones, ride.t) : null;
   if (fly) { p.position.set(fly.x, fly.y, fly.z); p.rotation.y = Math.PI / 2 - .5; }
   nimbus.visible = !!h || !!fly; const on = fly ?? h; if (on) { nimbus.position.set(on.x, on.y - .12, on.z); nimbus.rotation.z = Math.sin(t * 3) * .05; }
-  if (rush && !q.done) { const [x, z] = FOLK[rush.who]; setBar(x, 2.75, z, rush.left / rush.full); } else bar.visible = false;
   if (finger.visible) finger.position.y = finger.userData.top + Math.sin(t * 5) * .15;
+  drawEar(t);
 }
 /** The green arrow over something. */
 function point(x: number, y: number, z: number): void { finger.visible = true; finger.userData.top = y; finger.position.set(x, y, z); }
@@ -88,7 +86,7 @@ function add(p: Part): void {
   const { enter } = p.step;
   p.step.enter = () => {
     const moved = scene !== p.scene || restoring;
-    waiting = []; carded = watching = aloft = false; ride = null; rush = null; pigsy = null;
+    waiting = []; carded = watching = aloft = false; ride = null; pigsy = null;
     Object.assign(acting, { first: null, glad: -1, lamps: 0, counters: false, folk: true }); goal = base(p);
     if (moved) { scene = p.scene; now = { ...goal }; showPlace(isles()[scene]); standAt(p.from[0], p.from[1], Math.PI); }
     restoring = false;
@@ -101,7 +99,7 @@ function add(p: Part): void {
 let goHome: () => void = () => {};
 /** What happens when the player leaves the Cloud Road. */
 export function onLeaveCloud(f: () => void): void { goHome = f; }
-function leave(): void { scene = null; ride = null; rush = null; aloft = false; pigsy = null; for (const o of [nimbus, bowl, zeds, bar]) o.visible = false; save.at.here = 'square'; store(); goHome(); }
+function leave(): void { scene = null; ride = null; aloft = false; pigsy = null; for (const o of [nimbus, bowl, zeds, bar]) o.visible = false; save.at.here = 'square'; store(); goHome(); }
 const homeButton: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: leave }];
 const place = (x: number, z: number): void => { Object.assign(me, { x, z, r: Math.PI, goal: null }); };
 
@@ -162,35 +160,7 @@ function fly(o: { who: Step['who']; wishes: Wish[]; next: string; after: Both; p
   };
 }
 
-interface Spot { x: number; z: number; y?: number; button: Both }
-/** One thing heard: need is the right spot, wrong what each other spot answers, win what happens at the right one. */
-interface Heard { line: string; need: string; say?: Both; wrong: (id: string) => Both; win: () => void; next?: Both; words?: string[]; who?: number }
-/** Order Rush (T7) and In the Dark (T10): a sentence is heard, and the player walks to what it asks for. */
-function byEar(o: { who: Step['who']; kind: 'T7' | 'T10'; words: string[]; from: [number, number]; spots: Record<string, Spot>; rounds: () => Heard[]; next: string; say: Both; after: () => Both; watch: Focus; enter?: () => void }): Step {
-  let r = 0, list: Heard[] = [];
-  const call = (): void => {
-    const h = list[r];
-    if (o.kind !== 'T7') return;
-    const full = patience(r, { first: tune.rush_seconds, shorter: tune.rush_shorter, least: tune.rush_least }); rush = { left: full, full, who: h.who ?? r % 4, late: rush?.late ?? 0 };
-    point(FOLK[rush.who][0], 3.4, FOLK[rush.who][1]);
-  };
-  const target = ([id, s]: [string, Spot]): Target => {
-    const h = list[r], at = { x: s.x, z: s.z, reach: 1.3, y: s.y ?? 2.6, id, words: h.words, button: s.button };
-    if (id !== h.need) return { ...at, no: h.wrong(id), act: () => { burst(s.x, 1.4, s.z, 16, GREY); q.t = -1.4; } };
-    return { ...at, act: () => {
-      h.win(); burst(s.x, 1.4, s.z, 26, GOLD);
-      if (r === list.length - 1) { solved(); return; }
-      r++; nextRound(h.next ?? V('Đúng rồi! Người tiếp theo.', 'Right! Who is next?')); q.t = -1.7; watching = true;
-      later(1.5, () => { watching = false; acting.glad = -1; place(...o.from); q.look = 0; call(); });
-    } };
-  };
-  return {
-    who: o.who, kind: o.kind, words: o.words, hear: true, ears: true, get line() { return list[r]?.line; }, next: o.next, get after() { return o.after(); }, apart: true, max: 4,
-    at: () => me, say: () => list[r]?.say ?? o.say, watch: () => o.watch,
-    enter: () => { r = 0; list = o.rounds(); rush = null; place(...o.from); q.look = 0; o.enter?.(); call(); },
-    go: () => watching ? [] : Object.entries(o.spots).map(target),
-  };
-}
+const byEar = (o: Omit<Listening, 'folk' | 'calm'>): Step => hearing({ later, settle: calm, place }, { ...o, folk: FOLK, calm: () => { acting.glad = -1; } });
 
 interface Told { line: string; honest: boolean; words?: string[]; no: Both; scene: () => void }
 /** Lie Detector (T9): Pigsy says something, and it is true to what the player sees, or it is not. */
@@ -274,7 +244,6 @@ function build(): void {
   }));
   const GOODS = (names: [string, Both][]): Record<string, Spot> => Object.fromEntries(names.map(([id, button], i) => [id, { x: COUNTERS[i], z: COUNTER_Z, button }]));
   const RUSH: Focus = { x: 0, y: 1.5, z: -.8, d: 12, yaw: 0, pitch: .4, tall: { y: 1, d: 19 } };
-  const onTime = (n: number, text: Both): Both => { const l = rush?.late ?? 0; return V(`${text.vi} ${l ? `Có ${l} lần khách phải gọi lại.` : `Cả ${n} khách đều được phục vụ kịp lúc!`}`, `${text.en} ${l ? `Customers had to call again ${l === 1 ? 'once' : `${l} times`}.` : `All ${n} customers were served in time!`}`); };
   one('c_rush', byEar({
     who: 'wukong', kind: 'T7', words: ['水', '睡', '喝', '我', '要', '不要'], from: [0, 4.8], next: 'c_signs', watch: RUSH,
     spots: GOODS([['water', V('Đưa nước', 'Give water')], ['tea', V('Đưa trà', 'Give tea')], ['buns', V('Đưa bánh bao', 'Give buns')], ['bed', V('Đưa gối', 'Give a pillow')]]),

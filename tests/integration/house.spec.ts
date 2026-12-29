@@ -183,7 +183,7 @@ test('the Morning Gate can ask with the forge, and shows the answer after a wron
 
 test.describe('with taps only, on a phone', () => {
   test.use({ viewport: { width: 390, height: 780 }, hasTouch: true, isMobile: true });
-  for (const step of ['h_forge2', 'h_signs1', 'h_fix1', 'f_guess', 'f_lie']) test(`${step} can be answered`, async ({ page }) => {
+  for (const step of ['h_forge2', 'h_signs1', 'h_fix1', 'f_guess', 'f_hunt', 'f_lie']) test(`${step} can be answered`, async ({ page }) => {
     await putSave(page, at(step));
     const p = new Player(page);
     await p.open('scene=play&render=cheap');

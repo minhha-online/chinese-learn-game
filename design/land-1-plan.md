@@ -71,6 +71,31 @@ HSK 7 to 9 waits: its word files are about a third done.
 ## Notes from each session
 (Newest first. Results of the Morning Gate and the user's own words go here.)
 
+### Session 4 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- Door 四 in the village is open. It leads to a night market by a river, where the heroes run a stall to save one hundred coins for the ferry. The coins pile up on the stall, and at the end the ferry sails. The game saves at every step, with a rest at midnight.
+- 21 words (吃 茶 包子 鸡蛋 好吃 买 卖 个 两 五 六, then 七 八 九 百 钱 块 多少 太 贵 便宜). 19 tests: T5 ×3, T6 ×3, T12 ×3, T7 ×2, T8 ×2, T9 ×2, T11 ×2, T4, T13. Never the same kind twice in a row. A clean run passes every word in 3 kinds, one from memory; an automatic check plays it and counts.
+- T6, Do As I Say, is new: the player builds an order word by word, and Pigsy does exactly that. Say 买 in place of 卖 and he buys the guest's buns with your stool. Only the wrong word counts as missed.
+- T7, Rush: guests order in spoken Chinese. When they wait too long they ask again, and Pigsy eats from the stock.
+- 70 new voice clips. The check of all 204 clips found none to listen to again.
+
+**Choices made while building**
+- T5, T8, T11 and T12 were added to the kinds the spec names, so that every word gets three kinds and one from memory.
+- 两 is taught as the two for counting things, next to 二 for the number.
+- Tests that several stages share are now in `src/play/craft.ts`, and T6 is in `src/play/order.ts`. Stages 2 and 3 use the shared ones too.
+- When characters run about (T4) in Stages 3 and 4, the camera now shows the whole yard. On a phone they used to run out of the picture.
+- GitHub runs the browser tests on three machines at once, because one machine was near its 15-minute limit.
+
+**Word check, to pass on to Antigravity**
+- To correct: hsk1_0157 便宜 and hsk1_0065 贵, "Bộ quần áo này" should be "Chiếc áo này". hsk1_0167 去, "Ngày mai tôi đi học" should be "Ngày mai tôi đến trường".
+- Could be better: hsk1_0091 鸡蛋 uses 早餐 (HSK 4 in our list): 早饭. hsk1_0155 uses 礼貌, above its level.
+- HSK levels were not compared with the published list.
+
+**Not checked**
+- On a real phone, only at phone size on a computer.
+- The voice by a native speaker, and the 18 new Hán Việt readings and the Vietnamese by the user.
+- How long the stage takes a person, and the results of the Morning Gate for Stages 1 to 3.
+
 ### Session 3 (2026-12-29): built, waiting for the user to play
 **What there is now**
 - Door 三 in the village is open. It leads to Pigsy's yard: first the ruined house comes together piece by piece, then a borrowed family moves in. The game saves at every step, with a rest between the two.
@@ -94,7 +119,7 @@ HSK 7 to 9 waits: its word files are about a third done.
 - HSK levels were not compared with the published list.
 
 **For the next sessions**
-- `src/play/forge.ts` (T3) and `src/play/mend.ts` (T8, T12 on boards) work in any place. T5, T9, T11 and T14 are still in `src/stages/house.ts`.
+- `src/play/forge.ts` (T3) and `src/play/mend.ts` (T8, T12 on boards) work in any place. T5, T9, T11 and T13 moved to `src/play/craft.ts` in Session 4; T14 is still in `src/stages/house.ts`.
 - `kin()` in `src/world/models.ts` makes the six people of the family.
 
 **Not checked:** a real phone, how long it takes a person, the new clips by a native ear, the Vietnamese wording and the 15 new Hán Việt readings by the user.

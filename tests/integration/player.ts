@@ -36,7 +36,7 @@ export class Player {
     for (let k = 0; k < 40; k++) {
       await this.page.evaluate(() => window.game!.step(30, false));
       const s = await this.state();
-      if (s.quest !== before.quest || s.solved !== before.solved || s.miss !== before.miss || s.targets.length !== before.targets.length) break;
+      if (s.quest !== before.quest || s.solved !== before.solved || s.miss !== before.miss || s.targets.length !== before.targets.length || (s.kind === 'T6' && s.targets.map(t => t.id).join() !== before.targets.map(t => t.id).join())) break;
     }
     await this.wait(1);
   }

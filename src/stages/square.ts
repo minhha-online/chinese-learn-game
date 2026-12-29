@@ -149,7 +149,7 @@ const STEPS: Record<string, Step> = {
   cards: { who: 'wukong', say: V('Những chữ này là của bạn. Mai quay lại nhé: cổng làng sẽ hỏi thăm chúng!', 'These words are yours. Come back tomorrow: the village gate will ask after them!'), card: () => wonCard(g.won, g), enter: () => { putSigns('包子'); sfx.win(); }, read: true, next: 'free' },
   free: {
     who: 'wukong', enter: () => putSigns('包子'), go: wander, max: 5,
-    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V('Cửa 一, 二 và 三 đã mở! Vào đó, hoặc đi dạo quanh làng.', 'Doors 一, 二 and 三 are open! Go in, or wander around the village.'),
+    say: () => hiding() ? V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V('Bốn cửa đã mở: 一, 二, 三 và 四! Vào đó, hoặc đi dạo quanh làng.', 'Doors 一, 二, 三 and 四 are open! Go in, or wander around the village.'),
     buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };

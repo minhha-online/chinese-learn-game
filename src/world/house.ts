@@ -17,6 +17,11 @@ export const KINS: Kin[] = ['ba', 'ma', 'ge', 'jie', 'di', 'mei'];
 export const ROOM: Record<Kin, [number, number]> = { ma: [-3.75, -5.7], ba: [-2.45, -5.9], ge: [-.65, -5.9], di: [.6, -5.6], jie: [2.5, -5.9], mei: [3.75, -5.6] };
 /** What one of the family does. */
 export type Mood = 'cheer' | 'nap' | 'sad' | 'angry' | 'wave' | '';
+/** Moves a figure to its mood. */
+export function feel(f: THREE.Group, mood: Mood, t: number): void {
+  if (mood === 'nap') nap(f, t); else animate(f, t, 0, { cheer: mood === 'cheer', sad: mood === 'sad', hurt: mood === 'angry', talk: mood === 'wave' });
+  if (mood === 'wave') { const j: Loose = f.userData.j; j.armR.rotation.set(0, 0, 2.5 + Math.sin(t * 9) * .35); }
+}
 export interface Actor { x: number; z: number; r?: number; mood?: Mood }
 /** Who stands where; whoever is not named is not there. */
 export const actors: Partial<Record<Kin, Actor>> = {};
@@ -116,8 +121,7 @@ function build(): HousePlace {
       for (const k of KINS) {
         const f = family[k], a = actors[k]; f.visible = !!a; if (!a) continue;
         f.position.set(a.x, a.z < -4.4 ? .22 : 0, a.z); f.rotation.y = a.r ?? 0;
-        if (a.mood === 'nap') nap(f, t); else animate(f, t, 0, { cheer: a.mood === 'cheer', sad: a.mood === 'sad', hurt: a.mood === 'angry', talk: a.mood === 'wave' });
-        if (a.mood === 'wave') { const j: Loose = f.userData.j; j.armR.rotation.set(0, 0, 2.5 + Math.sin(t * 9) * .35); }
+        feel(f, a.mood ?? '', t);
       }
       for (const [k, o] of Object.entries(more) as [Extra, THREE.Object3D][]) { const at = extras[k]; o.visible = !!at; if (at) { o.position.set(at.x, 0, at.z); o.rotation.y = at.r ?? 0; } }
     },

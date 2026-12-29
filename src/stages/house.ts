@@ -4,7 +4,9 @@ import { say, sfx, talk } from '../audio';
 import { book, lineOf } from '../content/content';
 import { clamp, shuffle } from '../game/math';
 import type { Both } from '../game/types';
-import { PARTS, pictureCard, wonCard } from '../play/cards';
+import { PARTS, wonCard } from '../play/cards';
+import * as shared from '../play/craft';
+import { CARD_AFTER, WIDE, YARD, start, type Craft } from '../play/craft';
 import { hunt } from '../play/crowd';
 import { forge, type Smithing } from '../play/forge';
 import { setHere } from '../play/here';
@@ -16,7 +18,7 @@ import { ANVIL, KINS, ROOM, RUIN, actors, extras, treat, yard, type Extra, type 
 import type { Kin } from '../world/models';
 import { nap } from '../world/cloud';
 import { animate } from '../world/models';
-import { burst, cast, glyphs, putBoard, putGlyph, putProp, setSky, showPlace } from '../world/scene';
+import { burst, cast, glyphs, putBoard, putGlyph, setSky, showPlace } from '../world/scene';
 
 /** The words of the two chapters. */
 export const CHAPTER1 = ['家', '女', '男', '好', '字', '他', '她', '你好'], CHAPTER2 = ['妈妈', '爸爸', '哥哥', '弟弟', '姐姐', '妹妹', '爱', '谢谢', '是'];
@@ -26,7 +28,6 @@ const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff], DUST =
 let goal: Yard = { ...RUIN }, now: Yard = { ...RUIN }, inside = false, restoring = false, carded = false, waiting: { t: number; f: () => void }[] = [];
 /** Pigsy, when a step needs him in one place. */
 let pigsy: { x: number; z: number; r: number; does?: 'nap' | 'eat' | 'cheer' } | null = null;
-const CARD_AFTER = 1.6;
 const later = (t: number, f: () => void): void => { waiting.push({ t, f }); };
 const step = (): Step => byId.get(q.id)!.step;
 
@@ -83,52 +84,12 @@ export function onLeaveHouse(f: () => void): void { goHome = f; }
 function leave(): void { inside = false; pigsy = null; big = null; treat.visible = false; clear(); save.at.here = 'square'; store(); goHome(); }
 const homeButton: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: leave }];
 
-/** New words: ch is written once over a faint guide, the word is said, and the yard answers. */
-interface Lesson { ch: string; word: string; only?: number[]; say: Both; does: () => void }
-function teach(o: { who: Step['who']; list: Lesson[]; next: string; after: Both; view?: Partial<Focus>; enter?: () => void }): Step {
-  const VIEW: Focus = { x: 0, y: 2, z: -2.4, d: 10.5, side: .2, yaw: 0, pitch: .12, tall: { y: 1.4, d: 13 }, ...o.view }, words = o.list.map(l => l.word);
-  return {
-    who: o.who, teach: true, words, next: o.next, focus: () => VIEW, aside: true, at: () => me,
-    enter: () => { place(5.2, 2.4); o.enter?.(); }, say: () => q.done ? o.after : o.list[q.pad!.at].say,
-    pad: {
-      text: o.list.map(l => l.ch).join(''), rounds: ['trace'], only: Object.fromEntries(o.list.filter(l => l.only).map(l => [l.ch, l.only!])), splash: () => ({ x: 0, z: -2 }),
-      onStroke: part => { const l = o.list[Math.round(part * o.list.length) - 1]; say(l.word); l.does(); },
-    },
-    card: () => pictureCard(words), cardAfter: CARD_AFTER,
-    buttons: () => q.done ? o.list.map((l, i) => ({ text: V(o.list.length > 3 ? `♪ ${book.get(l.word).pinyin}` : `Nghe “${book.get(l.word).pinyin}”`, o.list.length > 3 ? `♪ ${book.get(l.word).pinyin}` : `Hear “${book.get(l.word).pinyin}”`), key: String(i + 1), press: () => say(l.word) })) : [],
-  };
-}
-
-/** The player starts between two of the marks, so as not to stand in front of the middle one. */
-const back = (x = 1.55): void => { place(x, 4.8); q.look = 0; };
-const WIDE: Focus = { x: 0, y: 2, z: -1, d: 11.6, yaw: 0, pitch: .26, tall: { y: 1.6, d: 17 } };
+const craft: Craft = { later, settle: () => settle(), place, host: () => { pigsy = { x: -.75, z: .2, r: .15 }; } }, back = (x?: number): void => start(craft, x);
+const teach = shared.teach.bind(null, craft), impostor = shared.impostor.bind(null, craft), guess = shared.guess.bind(null, craft), lies = shared.lies.bind(null, craft);
 /** Word Forge (T3) in Pigsy's yard. */
 function smithy(o: { who: Step['who']; rounds: Smithing[]; also?: string[]; next: string; after: Both }): Step {
   const f = forge({ rounds: o.rounds, also: o.also, where: (i, n) => ({ x: (i - (n - 1) / 2) * 2.3, z: .9 + Math.abs(i - (n - 1) / 2) * .25 }), anvil: { x: ANVIL.x, y: 2.5, z: ANVIL.z + .2, turn: 0 }, again: () => back(0) });
   return { who: o.who, ...f, next: o.next, after: o.after, apart: true, at: () => ANVIL, watch: () => WIDE, enter: () => { back(0); show('anvil', ANVIL.x, ANVIL.z); f.enter?.(); } };
-}
-
-/** One stand: a sign and what is under it. lies: the sign does not fit; truth: the one that does. no: what an honest one answers. */
-interface Stand { hz: string; under: (x: number, z: number) => void; lies?: boolean; truth?: string; no?: Both }
-/** Impostor (T5): of three signs, one hangs over the wrong thing. */
-function impostor(o: { who: Step['who']; words: string[]; rounds: { stands: Stand[]; said: Both }[]; next: string; say: Both; after: Both }): Step {
-  let r = 0, order: Stand[] = [], still = false;
-  const X = (i: number): number => (i - 1) * 3.1, Z = .1;
-  const lay = (): void => { settle(); order = shuffle(o.rounds[r].stands, rng); order.forEach((s, i) => { putBoard(i, { hz: s.hz }, X(i), Z - 1, X(i), 9, 1.35); s.under(X(i), Z); }); };
-  const target = (s: Stand, i: number): Target => {
-    const at = { x: X(i), z: Z + .5, reach: 1.2, y: 5.2, id: `s${i}`, button: V('Biển này sai', 'This sign lies'), words: s.lies && s.truth ? [s.hz, s.truth] : [s.hz] };
-    if (!s.lies) return { ...at, no: s.no! };
-    return { ...at, act: () => {
-      if (s.truth) putBoard(i, { hz: s.truth }, X(i), Z - 1, X(i), 9, 1.35); burst(X(i), 3, Z - 1, 30, GOLD);
-      if (r === o.rounds.length - 1) { solved(s.truth ?? s.hz); return; }
-      still = true; nextRound(o.rounds[r].said); if (s.truth) say(s.truth); q.t = -2;
-      later(2, () => { still = false; r++; lay(); back(); });
-    } };
-  };
-  return {
-    who: o.who, kind: 'T5', words: o.words, next: o.next, say: o.say, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 2.2, pitch: .2 }),
-    enter: () => { r = 0; still = false; back(); lay(); }, go: () => still ? [] : order.map(target),
-  };
 }
 
 /** claim: what Pigsy says of a word. proof: the part that shows he is wrong. */
@@ -149,40 +110,6 @@ function correct(o: { claims: Claim[]; next: string; after: Both }): Step {
   return {
     who: 'pigsy', kind: 'T14', words: o.claims.map(c => c.word), next: o.next, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), say: () => o.claims[r].claim, watch: () => ({ ...WIDE, y: 2.5, pitch: .16, d: 12, tall: { y: 2, d: 17 } }),
     enter: () => { r = 0; still = false; back(); lay(); }, go: () => still ? [] : order.map(target),
-  };
-}
-
-/** who: what stands there. no: what a wrong guess gets. */
-interface Guess { word: string; say: Both; spots: { put: (x: number, z: number) => void; no?: Both; button: Both }[]; said: Both }
-/** First Guess (T11): a word nobody taught, made of parts the player knows. */
-function guess(o: { who: Step['who']; list: Guess[]; next: string; after: Both; onRight?: (i: number) => void }): Step {
-  let r = 0, order: Guess['spots'] = [], still = false;
-  const X = (i: number): number => (i - 1) * 3.1, Z = .1;
-  const lay = (): void => { settle(); const n = o.list[r]; putBoard(0, { hz: n.word }, 0, -2.4, 0, 9, 2.1); order = shuffle(n.spots, rng); order.forEach((s, i) => s.put(X(i), Z)); };
-  const target = (s: Guess['spots'][number], i: number): Target => {
-    const n = o.list[r], at = { x: X(i), z: Z + .6, reach: 1.2, y: 3.1, id: `g${i}`, words: [n.word], button: s.button };
-    if (s.no) return { ...at, no: s.no };
-    return { ...at, act: () => {
-      burst(X(i), 1.6, Z, 34, GOLD); o.onRight?.(r); if (r === o.list.length - 1) { solved(n.word); return; }
-      still = true; nextRound(n.said); say(n.word); q.t = -2.4; later(2.4, () => { still = false; r++; lay(); back(); });
-    } };
-  };
-  return {
-    who: o.who, kind: 'T11', guess: true, words: o.list.map(n => n.word), next: o.next, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), say: () => o.list[r].say, watch: () => ({ ...WIDE, y: 2.3, pitch: .2 }),
-    enter: () => { r = 0; still = false; back(); lay(); }, go: () => still ? [] : order.map(target),
-  };
-}
-
-interface Told { line: string; honest: boolean; words: string[]; no: Both; scene: () => void }
-/** Lie Detector (T9): Pigsy speaks of the one beside him, or of himself. */
-function lies(o: { words: string[]; rounds: Told[]; next: string; say: Both; after: Both }): Step {
-  let r = 0; const X = 3.4, Z = .2;
-  const lay = (): void => { settle(); pigsy = { x: -.75, z: .2, r: .15 }; o.rounds[r].scene(); };
-  const answer = (yes: boolean): Partial<Target> => { const n = o.rounds[r]; return yes !== n.honest ? { no: n.no, words: n.words } : { words: n.words, act: () => { if (r === o.rounds.length - 1) { solved(n.line); return; } r++; nextRound(V('Đúng! Lại nhìn, lại nghe.', 'Right! Look and listen again.')); back(0); lay(); } }; };
-  return {
-    who: 'pigsy', kind: 'T9', words: o.words, hear: true, ears: true, get line() { return o.rounds[r]?.line; }, next: o.next, say: o.say, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 1.6, pitch: .4, d: 11.4 }),
-    enter: () => { r = 0; back(0); putBoard(0, { hz: '对' }, -X, Z, 0, 6); putBoard(1, { hz: '不对' }, X, Z, 0, 6); lay(); },
-    go: () => [{ x: -X, z: Z, reach: 1.35, y: 3.4, id: 'yes', button: V('Đúng: nói thật', 'Right: it is true'), ...answer(true) }, { x: X, z: Z, reach: 1.35, y: 3.4, id: 'no', button: V('Sai: nói dối', 'Wrong: it is a lie'), ...answer(false) }],
   };
 }
 
@@ -356,7 +283,7 @@ function build(): void {
     after: V('爱 là yêu. 谢谢 là cảm ơn. 是 là “là”: 他是爸爸, ông ấy là bố.', '爱 is to love. 谢谢 is thank you. 是 is “to be”: 他是爸爸, he is Dad.'),
   }) });
   add({ id: 'f_hunt', built: 7, family: ALL, step: {
-    who: 'pigsy', next: 'f_signs', at: () => me, after: V('Bắt lại đủ cả rồi, không chữ nào bỏ nhà đi nữa!', 'All of them caught, and none will run away from home again!'),
+    who: 'pigsy', next: 'f_signs', at: () => me, watch: () => YARD, after: V('Bắt lại đủ cả rồi, không chữ nào bỏ nhà đi nữa!', 'All of them caught, and none will run away from home again!'),
     ...hunt({
       chars: ['爱', '谢', '是', '字', '好'], seek: ['谢', '爱', '是'], ring: { x: 0, z: .8, r: 4 },
       ask: ch => ({ 谢: V('Ồn quá, mấy chữ hoảng chạy khắp sân! Bắt chữ trong “cảm ơn”.', 'Such noise! The characters run all over the yard. Catch the one in “thank you”.'), 爱: V('Giờ bắt chữ “yêu”.', 'Now catch “love”.'), 是: V('Còn chữ “là” nữa!', 'And now “to be”!') })[ch]!,
