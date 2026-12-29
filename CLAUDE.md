@@ -11,11 +11,11 @@ You are Claude in that table. `assets/data/chinese/` belongs to Antigravity: rea
 
 ## Technology Stack
 
-- **Engine**: [CHOOSE: Web / Godot 4 / Unity / Unreal Engine 5]
-- **Language**: [CHOOSE: TypeScript / GDScript / C# / C++ / Blueprint]
+- **Engine**: Web (Vite 8.3.4)
+- **Language**: TypeScript
 - **Version Control**: Git with trunk-based development
-- **Build System**: [SPECIFY after choosing engine]
-- **Asset Pipeline**: [SPECIFY after choosing engine]
+- **Build System**: Vite — `npm run build` for `dist/`, `npm run build:single` for one self-contained HTML file
+- **Asset Pipeline**: plain files in `assets/`, imported in the code
 
 > **Note**: Engine-specialist agents exist for Godot, Unity, and Unreal with
 > dedicated sub-specialists. Use the set matching your engine.
@@ -31,6 +31,7 @@ You are Claude in that table. `assets/data/chinese/` belongs to Antigravity: rea
      step and /project-settings (engine.name) write
      @docs/engine-reference/<engine>/VERSION.md here for the chosen engine. Skills
      that need the pinned version read that file on demand either way. -->
+@docs/engine-reference/web/VERSION.md
 
 
 ## Technical Preferences

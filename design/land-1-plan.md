@@ -59,7 +59,7 @@ Builds no new stage. It makes the later ones quick to build.
 ## Risks
 | Risk | What we do |
 |---|---|
-| The free voice service limits or changes its voice | Tested in Session 0, before anything depends on it |
+| The free voice service limits or changes its voice | Tested in Session 0: it does both. The clips are now made by our own script with an open voice, no limit and no cost |
 | Fun, but nothing stays in memory | The Morning Gate shows it. Under 5 of 10, we redesign before going on |
 | Stages 6 and 7 are too hard for a beginner | They come last, in two chapters, with help that returns after 2 misses |
 | Slow on a phone | The user tries a real phone in Session 1 |
@@ -70,3 +70,24 @@ HSK 7 to 9 waits: its word files are about a third done.
 
 ## Notes from each session
 (Newest first. Results of the Morning Gate and the user's own words go here.)
+
+### Session 0 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- The game lives in `src/`, `data/`, `assets/` and `tests/`. The prototypes are untouched.
+- The Dry Well is the village square: seven stage doors, all still closed. The fire quiz is gone. 门 and 山 went too, as they are not in HSK 1.
+- Words come from `assets/data/chinese/`. A new `words_hsk1_07.json` was tried on a copy and got in without any list to change. Each land is its own download.
+- Test kinds T5, T8, T9, T12, T13, escaped words and the Morning Gate all work and are played by automatic checks.
+
+**The voice service (item 6)**
+- The free service (Fish Audio through OpenRouter) made 45 of 45 clips in one go, but allows only 50 requests a day, and without a named voice the speaker changes each time. The one steady named voice was low and creaky, with tones hard to hear.
+- So the clips now come from Kokoro, a free open voice, run by `tools/voice/make_voice.py`: 45 of 45 clips, one speaker. A pitch check found the written tone in all 28 single words. No native speaker has listened yet.
+- To decide: is this voice good enough to keep for Land 1?
+
+**For the next sessions**
+- Help fades word by word, with each word's own run of right answers, not once for the whole game.
+- Stages 1 and 2 may meet words the square has already taught: 我, 想, 喝, 水, 包子, 茶.
+- `data/han_viet.json` holds the Hán Việt readings shown on the cards. They were written by Claude and need the user's eye: 包子 "bao tử" is right as a reading, but also means "stomach" in Vietnamese.
+
+**Not checked:** a real phone, the voice by a native ear, the Vietnamese wording by the user.
+
+**Morning Gate result and the user's words:** to come.

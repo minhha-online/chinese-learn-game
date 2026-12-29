@@ -9,30 +9,26 @@
 #   date: 2026-01-31
 #   ships: true               # false for a file only the build uses
 #   placeholder: true         # until it is replaced; leave the line out otherwise
-- path: vendor/three.js
+- path: node_modules/three
   origin: licensed
+  tool: "npm, pinned in package.json"
   source: {product: three.js, version: "0.186.1", url: https://threejs.org}
-  licence: {id: MIT}
-  tool: "esbuild 0.28.2, one plain script for play from a file"
+  licence: {id: MIT}   # text shipped as LICENCES.txt by tools/build/licences.ts
   date: 2026-12-29
   ships: true
-- path: vendor/hanzi-data.js
+- path: node_modules/hanzi-writer-data
   origin: licensed
-  tool: "subset joined into one file by a script"
+  tool: "npm, pinned in package.json; tools/build/lands.ts picks each land's characters"
   source: {vendor: "Make Me a Hanzi / Hanzi Writer", product: "hanzi-writer-data 2.0.1", url: "https://www.npmjs.com/package/hanzi-writer-data"}
-  licence: {id: Arphic-1999}
+  licence: {id: Arphic-1999}   # text shipped as LICENCES.txt by tools/build/licences.ts
   date: 2026-12-29
   ships: true
-- path: vendor/ARPHICPL.TXT
-  origin: licensed
-  source: {vendor: "Arphic Technology", product: "Arphic Public License text", url: "https://www.npmjs.com/package/hanzi-writer-data"}
-  licence: {id: Arphic-1999}
-  date: 2026-12-29
-  ships: true
-- path: voice.js
+- path: assets/audio/voice/*.mp3
   origin: ai
-  tool: "Fish Audio s3-pro (free tier) through OpenRouter; cut and slowed with ffmpeg"
-  model: "fish-audio/s3-pro:free"
+  tool: "tools/voice/make_voice.py, run locally; checked by tools/voice/check_voice.py"
+  model: "Kokoro 82M v1.1-zh, voice zf_008"
+  source: {vendor: hexgrad, product: "Kokoro-82M-v1.1-zh", url: "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh"}
+  licence: {id: Apache-2.0}
   date: 2026-12-29
   ships: true
-  placeholder: true   # check the provider's terms, or record a native speaker, before any release
+  placeholder: true   # until a native speaker has listened to it
