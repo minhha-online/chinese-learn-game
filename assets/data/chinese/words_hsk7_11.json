@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0501",
+    "hanzi": "沉稳",
+    "pinyin": "chénwěn",
+    "meaning": {
+      "vi": "điềm đạm; vững vàng; chín chắn",
+      "en": "calm and steady; composed; mature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他性格沉稳，遇到突发状况从不慌张。",
+      "pinyin": "Tā xìnggé chénwěn, yùdào tūfā zhuàngkuàng cóng bù huāngzhāng.",
+      "meaning": {
+        "vi": "Tính anh ấy điềm đạm, gặp tình huống bất ngờ không bao giờ hoảng hốt.",
+        "en": "He has a steady personality and never panics in sudden situations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0502",
+    "hanzi": "称心如意",
+    "pinyin": "chènxīn-rúyì",
+    "meaning": {
+      "vi": "vừa lòng mãn ý; như ý nguyện",
+      "en": "to one's complete satisfaction; just as one wishes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业后，他找到了一份称心如意的工作。",
+      "pinyin": "Bìyè hòu, tā zhǎodào le yí fèn chènxīn-rúyì de gōngzuò.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp, anh ấy đã tìm được một công việc vừa ý.",
+        "en": "After graduating, he found a job completely to his liking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0503",
+    "hanzi": "趁早",
+    "pinyin": "chènzǎo",
+    "meaning": {
+      "vi": "càng sớm càng tốt; tranh thủ sớm",
+      "en": "while there is still time; as soon as possible"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事既然早晚要做，不如趁早动手。",
+      "pinyin": "Zhè jiàn shì jìrán zǎowǎn yào zuò, bùrú chènzǎo dòngshǒu.",
+      "meaning": {
+        "vi": "Việc này sớm muộn gì cũng phải làm, chi bằng tranh thủ làm sớm.",
+        "en": "Since this has to be done sooner or later, you might as well start early."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0504",
+    "hanzi": "沉着",
+    "pinyin": "chénzhuó",
+    "meaning": {
+      "vi": "bình tĩnh; điềm nhiên",
+      "en": "calm; composed; cool-headed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对强敌，这位年轻选手表现十分沉着。",
+      "pinyin": "Miànduì qiángdí, zhè wèi niánqīng xuǎnshǒu biǎoxiàn shífēn chénzhuó.",
+      "meaning": {
+        "vi": "Đối mặt với đối thủ mạnh, vận động viên trẻ này tỏ ra vô cùng bình tĩnh.",
+        "en": "Facing a strong opponent, this young athlete stayed remarkably calm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0505",
+    "hanzi": "撤退",
+    "pinyin": "chètuì",
+    "meaning": {
+      "vi": "rút lui",
+      "en": "to retreat; to pull back; to withdraw"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发现火情失控后，大家迅速向外撤退。",
+      "pinyin": "Fāxiàn huǒqíng shīkòng hòu, dàjiā xùnsù xiàng wài chètuì.",
+      "meaning": {
+        "vi": "Phát hiện đám cháy mất kiểm soát, mọi người nhanh chóng rút ra ngoài.",
+        "en": "After realizing the fire was out of control, everyone quickly retreated outside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0506",
+    "hanzi": "彻夜",
+    "pinyin": "chèyè",
+    "meaning": {
+      "vi": "suốt đêm; thâu đêm",
+      "en": "all night; throughout the night"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了赶完报告，他昨晚彻夜未眠。",
+      "pinyin": "Wèile gǎnwán bàogào, tā zuówǎn chèyè wèi mián.",
+      "meaning": {
+        "vi": "Để hoàn thành kịp bản báo cáo, tối qua anh ấy thức trắng cả đêm.",
+        "en": "To finish the report on time, he did not sleep a wink all night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0507",
+    "hanzi": "持",
+    "pinyin": "chí",
+    "meaning": {
+      "vi": "giữ; cầm; duy trì; có (ý kiến)",
+      "en": "to hold; to keep; to maintain; to possess"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "对这项提议，两位专家持不同的看法。",
+      "pinyin": "Duì zhè xiàng tíyì, liǎng wèi zhuānjiā chí bùtóng de kànfǎ.",
+      "meaning": {
+        "vi": "Đối với đề xuất này, hai chuyên gia có quan điểm khác nhau.",
+        "en": "The two experts hold different views on this proposal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0508",
+    "hanzi": "迟迟",
+    "pinyin": "chíchí",
+    "meaning": {
+      "vi": "chậm chạp; mãi chưa",
+      "en": "slowly; tardily; belatedly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨下得很大，公交车迟迟没有到站。",
+      "pinyin": "Yǔ xià de hěn dà, gōngjiāochē chíchí méiyǒu dàozhàn.",
+      "meaning": {
+        "vi": "Trời mưa rất to, xe buýt mãi vẫn chưa tới trạm.",
+        "en": "It was raining heavily, and the bus was long overdue at the stop."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0509",
+    "hanzi": "痴呆",
+    "pinyin": "chīdāi",
+    "meaning": {
+      "vi": "đần độn; sa sút trí tuệ",
+      "en": "dementia; dull-witted; blankly staring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生提醒要关爱老年痴呆患者。",
+      "pinyin": "Yīshēng tíxǐng yào guān'ài lǎonián chīdāi huànzhě.",
+      "meaning": {
+        "vi": "Bác sĩ nhắc nhở cần quan tâm chăm sóc bệnh nhân sa sút trí tuệ tuổi già.",
+        "en": "The doctor reminded people to care for elderly dementia patients."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0510",
+    "hanzi": "赤道",
+    "pinyin": "chìdào",
+    "meaning": {
+      "vi": "đường xích đạo",
+      "en": "equator"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "赤道附近的国家全年气温都很高。",
+      "pinyin": "Chìdào fùjìn de guójiā quánnián qìwēn dōu hěn gāo.",
+      "meaning": {
+        "vi": "Các quốc gia gần xích đạo có nhiệt độ cao quanh năm.",
+        "en": "Countries near the equator have high temperatures all year round."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0511",
+    "hanzi": "尺度",
+    "pinyin": "chǐdù",
+    "meaning": {
+      "vi": "mức độ; chuẩn mực; thước đo",
+      "en": "scale; standard; degree; limit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "说话和做事都要把握好尺度。",
+      "pinyin": "Shuōhuà hé zuòshì dōu yào bǎwò hǎo chǐdù.",
+      "meaning": {
+        "vi": "Nói năng và làm việc đều phải nắm vững chừng mực.",
+        "en": "One should keep proper bounds in both speech and action."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0512",
+    "hanzi": "迟钝",
+    "pinyin": "chídùn",
+    "meaning": {
+      "vi": "chậm chạp; kém nhạy",
+      "en": "slow; sluggish; dull; obtuse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨晚没睡好，我今天反应有点迟钝。",
+      "pinyin": "Zuówǎn méi shuì hǎo, wǒ jīntiān fǎnyìng yǒudiǎn chídùn.",
+      "meaning": {
+        "vi": "Tối qua ngủ không ngon, hôm nay phản ứng của tôi hơi chậm chạp.",
+        "en": "I didn't sleep well last night, so my reactions are a bit slow today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0513",
+    "hanzi": "吃喝玩乐",
+    "pinyin": "chī-hē-wán-lè",
+    "meaning": {
+      "vi": "ăn chơi hưởng thụ",
+      "en": "to eat, drink, and be merry; to indulge in pleasure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人不能整天只顾着吃喝玩乐。",
+      "pinyin": "Niánqīngrén bù néng zhěngtiān zhǐ gù zhe chī-hē-wán-lè.",
+      "meaning": {
+        "vi": "Người trẻ không thể cả ngày chỉ mải ăn chơi hưởng thụ.",
+        "en": "Young people should not spend all day only eating, drinking, and having fun."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0514",
+    "hanzi": "迟缓",
+    "pinyin": "chíhuǎn",
+    "meaning": {
+      "vi": "chậm chạp; trì trệ",
+      "en": "slow; sluggish; retarded"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气太冷，小动物的行动变得很迟缓。",
+      "pinyin": "Tiānqì tài lěng, xiǎo dòngwù de xíngdòng biàn de hěn chíhuǎn.",
+      "meaning": {
+        "vi": "Trời quá lạnh, cử động của các loài vật nhỏ trở nên rất chậm chạp.",
+        "en": "Because the weather is too cold, the small animals move very sluggishly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0515",
+    "hanzi": "吃苦",
+    "pinyin": "chīkǔ",
+    "meaning": {
+      "vi": "chịu khổ; chịu khó",
+      "en": "to bear hardships; to endure suffering"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶年轻时特别能吃苦，也很勤劳。",
+      "pinyin": "Nǎinai niánqīng shí tèbié néng chīkǔ, yě hěn qínláo.",
+      "meaning": {
+        "vi": "Bà nội hồi trẻ rất chịu khó chịu khổ, lại còn rất chăm chỉ.",
+        "en": "Grandma could endure great hardship and was very hardworking when she was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0516",
+    "hanzi": "吃亏",
+    "pinyin": "chīkuī",
+    "meaning": {
+      "vi": "chịu thiệt; thua thiệt",
+      "en": "to suffer a loss; to get the worst of it"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不听劝告，他这次真的吃亏了。",
+      "pinyin": "Bù tīng quàngào, tā zhè cì zhēn de chīkuī le.",
+      "meaning": {
+        "vi": "Không nghe lời khuyên, lần này anh ấy chịu thiệt thật rồi.",
+        "en": "By ignoring the advice, he really suffered a loss this time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0517",
+    "hanzi": "吃力",
+    "pinyin": "chīlì",
+    "meaning": {
+      "vi": "tốn sức; vất vả; khó khăn",
+      "en": "strenuous; exhausting; difficult"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "箱子太重了，我搬起来非常吃力。",
+      "pinyin": "Xiāngzi tài zhòng le, wǒ bān qǐlái fēicháng chīlì.",
+      "meaning": {
+        "vi": "Cái thùng nặng quá, tôi bê lên rất tốn sức.",
+        "en": "The box is too heavy, so it takes a lot of effort for me to lift it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0518",
+    "hanzi": "痴迷",
+    "pinyin": "chīmí",
+    "meaning": {
+      "vi": "mê mẩn; say mê cuồng nhiệt",
+      "en": "to be infatuated with; to be obsessed with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "表哥从小就十分痴迷中国古典音乐。",
+      "pinyin": "Biǎogē cóngxiǎo jiù shífēn chīmí Zhōngguó gǔdiǎn yīnyuè.",
+      "meaning": {
+        "vi": "Anh họ từ nhỏ đã rất mê mẩn âm nhạc cổ điển Trung Quốc.",
+        "en": "My cousin has been deeply fascinated by classical Chinese music since childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0519",
+    "hanzi": "驰名",
+    "pinyin": "chímíng",
+    "meaning": {
+      "vi": "nổi tiếng khắp nơi; lừng danh",
+      "en": "famous; renowned; celebrated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这里的陶瓷工艺精湛，早已驰名中外。",
+      "pinyin": "Zhèlǐ de táocí gōngyì jīngzhàn, zǎoyǐ chímíng zhōngwài.",
+      "meaning": {
+        "vi": "Nghề gốm sứ ở đây vô cùng tinh xảo, từ lâu đã nổi tiếng trong và ngoài nước.",
+        "en": "The exquisite ceramic craftsmanship here has long been famous at home and abroad."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0520",
+    "hanzi": "持平",
+    "pinyin": "chípíng",
+    "meaning": {
+      "vi": "ngang bằng; giữ nguyên mức",
+      "en": "to stay level; to remain flat; to break even"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "本季度的销售额与去年同期基本持平。",
+      "pinyin": "Běn jìdù de xiāoshòu'é yǔ qùnián tóngqī jīběn chípíng.",
+      "meaning": {
+        "vi": "Doanh thu quý này cơ bản ngang bằng với cùng kỳ năm ngoái.",
+        "en": "This quarter's sales are basically flat compared with the same period last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0521",
+    "hanzi": "耻辱",
+    "pinyin": "chǐrǔ",
+    "meaning": {
+      "vi": "nỗi nhục; sự nhục nhã",
+      "en": "shame; disgrace; humiliation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场惨痛的失败是球队最大的耻辱。",
+      "pinyin": "Zhè chǎng cǎntòng de shībài shì qiúduì zuìdà de chǐrǔ.",
+      "meaning": {
+        "vi": "Thất bại cay đắng này là nỗi nhục lớn nhất của đội bóng.",
+        "en": "This bitter defeat is the greatest disgrace for the team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0522",
+    "hanzi": "池塘",
+    "pinyin": "chítáng",
+    "meaning": {
+      "vi": "ao hồ; cái ao",
+      "en": "pond; pool"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天，公园池塘里开满了粉色的荷花。",
+      "pinyin": "Xiàtiān, gōngyuán chítáng lǐ kāimǎn le fěnsè de héhuā.",
+      "meaning": {
+        "vi": "Mùa hè, trong ao ở công viên nở đầy hoa sen hồng.",
+        "en": "In summer, pink lotuses bloom all over the park pond."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0523",
+    "hanzi": "耻笑",
+    "pinyin": "chǐxiào",
+    "meaning": {
+      "vi": "chế giễu; cười nhạo",
+      "en": "to ridicule; to sneer at; to laugh at scornfully"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别人犯了错，我们应该帮助而不是耻笑。",
+      "pinyin": "Biérén fàn le cuò, wǒmen yīnggāi bāngzhù ér bú shì chǐxiào.",
+      "meaning": {
+        "vi": "Khi người khác mắc lỗi, chúng ta nên giúp đỡ chứ không nên cười nhạo.",
+        "en": "When others make mistakes, we should help rather than ridicule them."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0524",
+    "hanzi": "痴心",
+    "pinyin": "chīxīn",
+    "meaning": {
+      "vi": "si mê; một lòng chung thủy",
+      "en": "infatuated; deeply devoted; wishful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她一片痴心，等了那个人整整五年。",
+      "pinyin": "Tā yí piàn chīxīn, děng le nàge rén zhěngzhěng wǔ nián.",
+      "meaning": {
+        "vi": "Cô ấy một lòng chung thủy, chờ đợi người đó suốt năm năm trời.",
+        "en": "Deeply devoted, she waited for that person for five whole years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0525",
+    "hanzi": "迟疑",
+    "pinyin": "chíyí",
+    "meaning": {
+      "vi": "do dự; chần chừ",
+      "en": "to hesitate; to waver"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到求救声，他毫不迟疑地冲了过去。",
+      "pinyin": "Tīngdào qiújiùshēng, tā háo bù chíyí de chōng le guòqù.",
+      "meaning": {
+        "vi": "Nghe thấy tiếng kêu cứu, anh ấy không chút do dự lao tới ngay.",
+        "en": "Hearing the cry for help, he rushed over without hesitation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0526",
+    "hanzi": "迟早",
+    "pinyin": "chízǎo",
+    "meaning": {
+      "vi": "sớm muộn; trước sau gì",
+      "en": "sooner or later"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要坚持努力，你迟早会实现这个目标。",
+      "pinyin": "Zhǐyào jiānchí nǔlì, nǐ chízǎo huì shíxiàn zhège mùbiāo.",
+      "meaning": {
+        "vi": "Chỉ cần kiên trì cố gắng, sớm muộn gì bạn cũng đạt được mục tiêu này.",
+        "en": "As long as you keep working hard, you will achieve this goal sooner or later."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0527",
+    "hanzi": "持之以恒",
+    "pinyin": "chízhī-yǐhéng",
+    "meaning": {
+      "vi": "kiên trì bền bỉ",
+      "en": "to persevere unremittingly; to keep at it consistently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学好一门外语，最关键的是持之以恒。",
+      "pinyin": "Xuéhǎo yì mén wàiyǔ, zuì guānjiàn de shì chízhī-yǐhéng.",
+      "meaning": {
+        "vi": "Để học giỏi một ngoại ngữ, điều then chốt nhất là kiên trì bền bỉ.",
+        "en": "The most crucial factor in mastering a foreign language is perseverance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0528",
+    "hanzi": "赤字",
+    "pinyin": "chìzì",
+    "meaning": {
+      "vi": "thâm hụt (ngân sách)",
+      "en": "deficit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府正在努力减少今年的财政赤字。",
+      "pinyin": "Zhèngfǔ zhèngzài nǔlì jiǎnshǎo jīnnián de cáizhèng chìzì.",
+      "meaning": {
+        "vi": "Chính phủ đang nỗ lực giảm bớt thâm hụt ngân sách năm nay.",
+        "en": "The government is working hard to reduce this year's fiscal deficit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0529",
+    "hanzi": "宠",
+    "pinyin": "chǒng",
+    "meaning": {
+      "vi": "cưng chiều; chiều chuộng",
+      "en": "to spoil; to pamper; to dote on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷奶奶平时可宠这个小孙子了。",
+      "pinyin": "Yéye nǎinai píngshí kě chǒng zhège xiǎo sūnzi le.",
+      "meaning": {
+        "vi": "Ông bà bình thường cực kỳ cưng chiều đứa cháu trai nhỏ này.",
+        "en": "Grandpa and grandma usually dote heavily on this little grandson."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0530",
+    "hanzi": "充",
+    "pinyin": "chōng",
+    "meaning": {
+      "vi": "làm đầy; nạp; đóng vai",
+      "en": "to fill; to charge; to act as; to pose as"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出门前记得先把手机电充好。",
+      "pinyin": "Chūmén qián jìde xiān bǎ shǒujī diàn chōng hǎo.",
+      "meaning": {
+        "vi": "Trước khi ra ngoài nhớ sạc đầy pin điện thoại trước nhé.",
+        "en": "Remember to charge your phone fully before going out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0531",
+    "hanzi": "宠爱",
+    "pinyin": "chǒng'ài",
+    "meaning": {
+      "vi": "yêu chiều; sủng ái",
+      "en": "to dote on; to pamper; to lavish affection on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母虽然宠爱孩子，但也很注重教育。",
+      "pinyin": "Fùmǔ suīrán chǒng'ài háizi, dàn yě hěn zhùzhòng jiàoyù.",
+      "meaning": {
+        "vi": "Cha mẹ tuy yêu chiều con cái, nhưng cũng rất chú trọng việc giáo dục.",
+        "en": "Although parents dote on their children, they also value education."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0532",
+    "hanzi": "充斥",
+    "pinyin": "chōngchì",
+    "meaning": {
+      "vi": "tràn ngập; đầy rẫy (nghĩa tiêu cực)",
+      "en": "to be flooded with; to be full of (negative things)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过去的市场一度充斥着不少假冒商品。",
+      "pinyin": "Guòqù de shìchǎng yídù chōngchì zhe bù shǎo jiǎmào shāngpǐn.",
+      "meaning": {
+        "vi": "Thị trường trước đây có lúc tràn ngập khá nhiều hàng giả.",
+        "en": "The market was once flooded with many counterfeit goods."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0533",
+    "hanzi": "重重",
+    "pinyin": "chóngchóng",
+    "meaning": {
+      "vi": "lớp lớp; tầng tầng; chồng chất",
+      "en": "layer upon layer; numerous; countless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然困难重重，我们还是完成了任务。",
+      "pinyin": "Suīrán kùnnan chóngchóng, wǒmen háishi wánchéng le rènwu.",
+      "meaning": {
+        "vi": "Mặc dù khó khăn chồng chất, chúng tôi vẫn hoàn thành nhiệm vụ.",
+        "en": "Despite numerous difficulties, we still completed the task."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0534",
+    "hanzi": "冲刺",
+    "pinyin": "chōngcì",
+    "meaning": {
+      "vi": "chạy nước rút; dồn sức giai đoạn cuối",
+      "en": "to sprint; to make a final push"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "离高考只剩一个月，大家都在全力冲刺。",
+      "pinyin": "Lí gāokǎo zhǐ shèng yí gè yuè, dàjiā dōu zài quánlì chōngcì.",
+      "meaning": {
+        "vi": "Chỉ còn một tháng nữa là thi đại học, mọi người đều đang dốc sức nước rút.",
+        "en": "With only a month left before the college entrance exam, everyone is going all out in the final sprint."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0535",
+    "hanzi": "充当",
+    "pinyin": "chōngdāng",
+    "meaning": {
+      "vi": "đảm nhiệm; đóng vai",
+      "en": "to serve as; to act as"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次活动由林老师充当我们的翻译。",
+      "pinyin": "Zhè cì huódòng yóu Lín lǎoshī chōngdāng wǒmen de fānyì.",
+      "meaning": {
+        "vi": "Trong hoạt động lần này, cô Lâm đảm nhiệm vai trò phiên dịch cho chúng tôi.",
+        "en": "Teacher Lin is acting as our interpreter for this event."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0536",
+    "hanzi": "重叠",
+    "pinyin": "chóngdié",
+    "meaning": {
+      "vi": "chồng lên nhau; trùng lặp",
+      "en": "to overlap; to superimpose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两场会议的时间重叠了，我只能参加一场。",
+      "pinyin": "Liǎng chǎng huìyì de shíjiān chóngdié le, wǒ zhǐ néng cānjiā yì chǎng.",
+      "meaning": {
+        "vi": "Thời gian của hai cuộc họp bị trùng nhau, tôi chỉ có thể dự một cuộc.",
+        "en": "The times of the two meetings overlap, so I can only attend one."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0537",
+    "hanzi": "重返",
+    "pinyin": "chóngfǎn",
+    "meaning": {
+      "vi": "quay trở lại",
+      "en": "to return to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "休养半年后，她终于重返工作岗位。",
+      "pinyin": "Xiūyǎng bànnián hòu, tā zhōngyú chóngfǎn gōngzuò gǎngwèi.",
+      "meaning": {
+        "vi": "Sau nửa năm dưỡng sức, cô ấy cuối cùng đã quay trở lại vị trí làm việc.",
+        "en": "After resting and recovering for half a year, she finally returned to work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0538",
+    "hanzi": "崇高",
+    "pinyin": "chónggāo",
+    "meaning": {
+      "vi": "cao cả; cao quý",
+      "en": "lofty; noble; sublime"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医护人员拯救生命的精神十分崇高。",
+      "pinyin": "Yīhù rényuán zhěngjiù shēngmìng de jīngshén shífēn chónggāo.",
+      "meaning": {
+        "vi": "Tinh thần cứu người của đội ngũ y bác sĩ vô cùng cao cả.",
+        "en": "The spirit of medical staff in saving lives is truly noble."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0539",
+    "hanzi": "重合",
+    "pinyin": "chónghé",
+    "meaning": {
+      "vi": "trùng khớp; chồng khít lên nhau",
+      "en": "to coincide; to overlap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两个人的假期刚好重合，可以一起旅游。",
+      "pinyin": "Liǎng gè rén de jiàqī gānghǎo chónghé, kěyǐ yìqǐ lǚyóu.",
+      "meaning": {
+        "vi": "Kỳ nghỉ của hai người vừa khéo trùng nhau, có thể cùng nhau đi du lịch.",
+        "en": "Their vacations happen to coincide, so they can travel together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0540",
+    "hanzi": "崇敬",
+    "pinyin": "chóngjìng",
+    "meaning": {
+      "vi": "tôn kính; ngưỡng mộ",
+      "en": "to revere; to venerate; to respect deeply"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是一位深受学生们崇敬的老教授。",
+      "pinyin": "Tā shì yí wèi shēnshòu xuéshengmen chóngjìng de lǎo jiàoshòu.",
+      "meaning": {
+        "vi": "Ông là một vị giáo sư lớn tuổi rất được sinh viên tôn kính.",
+        "en": "He is an elderly professor deeply revered by his students."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0541",
+    "hanzi": "憧憬",
+    "pinyin": "chōngjǐng",
+    "meaning": {
+      "vi": "mơ ước; mong đợi; hướng tới",
+      "en": "to long for; to look forward to; to envision"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业生们都对未来的生活充满憧憬。",
+      "pinyin": "Bìyèshēngmen dōu duì wèilái de shēnghuó chōngmǎn chōngjǐng.",
+      "meaning": {
+        "vi": "Các sinh viên tốt nghiệp đều tràn đầy ước mơ về cuộc sống tương lai.",
+        "en": "The graduates are all full of longing for their future lives."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0542",
+    "hanzi": "冲浪",
+    "pinyin": "chōnglàng",
+    "meaning": {
+      "vi": "lướt sóng",
+      "en": "to surf; surfing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暑假我打算去海边学冲浪。",
+      "pinyin": "Shǔjià wǒ dǎsuàn qù hǎibiān xué chōnglàng.",
+      "meaning": {
+        "vi": "Nghỉ hè tôi dự định ra biển học lướt sóng.",
+        "en": "During summer vacation, I plan to go to the beach to learn surfing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0543",
+    "hanzi": "充沛",
+    "pinyin": "chōngpèi",
+    "meaning": {
+      "vi": "dồi dào; tràn đầy",
+      "en": "abundant; plentiful; energetic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人的精力总是特别充沛。",
+      "pinyin": "Niánqīngrén de jīnglì zǒngshì tèbié chōngpèi.",
+      "meaning": {
+        "vi": "Sức lực của người trẻ lúc nào cũng đặc biệt dồi dào.",
+        "en": "Young people are always exceptionally energetic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0544",
+    "hanzi": "崇尚",
+    "pinyin": "chóngshàng",
+    "meaning": {
+      "vi": "đề cao; tôn sùng; chuộng",
+      "en": "to advocate; to uphold; to esteem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现代社会越来越崇尚健康的生活方式。",
+      "pinyin": "Xiàndài shèhuì yuèláiyuè chóngshàng jiànkāng de shēnghuó fāngshì.",
+      "meaning": {
+        "vi": "Xã hội hiện đại ngày càng đề cao lối sống lành mạnh.",
+        "en": "Modern society increasingly advocates a healthy lifestyle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0545",
+    "hanzi": "重申",
+    "pinyin": "chóngshēn",
+    "meaning": {
+      "vi": "nhấn mạnh lại; nhắc lại",
+      "en": "to reiterate; to reaffirm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "校长在会上再次重申了安全的重要性。",
+      "pinyin": "Xiàozhǎng zài huì shàng zàicì chóngshēn le ānquán de zhòngyàoxìng.",
+      "meaning": {
+        "vi": "Hiệu trưởng trong cuộc họp một lần nữa nhấn mạnh lại tầm quan trọng của an toàn.",
+        "en": "The principal reiterated the importance of safety at the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0546",
+    "hanzi": "冲洗",
+    "pinyin": "chōngxǐ",
+    "meaning": {
+      "vi": "rửa trôi; xối rửa; tráng (ảnh)",
+      "en": "to rinse; to flush; to develop (photos)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "受伤后，要先用清水把伤口冲洗干净。",
+      "pinyin": "Shòushāng hòu, yào xiān yòng qīngshuǐ bǎ shāngkǒu chōngxǐ gānjìng.",
+      "meaning": {
+        "vi": "Sau khi bị thương, trước tiên phải dùng nước sạch rửa sạch vết thương.",
+        "en": "After getting hurt, rinse the wound clean with fresh water first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0547",
+    "hanzi": "重现",
+    "pinyin": "chóngxiàn",
+    "meaning": {
+      "vi": "tái hiện; xuất hiện trở lại",
+      "en": "to reappear; to recur; to recreate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老街经过修缮，重现了昔日的繁华。",
+      "pinyin": "Lǎojiē jīngguò xiūshàn, chóngxiàn le xīrì de fánhuá.",
+      "meaning": {
+        "vi": "Con phố cổ sau khi được trùng tu đã tái hiện lại vẻ phồn hoa xưa kia.",
+        "en": "After renovation, the old street has regained its former prosperity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0548",
+    "hanzi": "充裕",
+    "pinyin": "chōngyù",
+    "meaning": {
+      "vi": "dư dả; dồi dào",
+      "en": "abundant; ample; plentiful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "时间还很充裕，我们不用着急出门。",
+      "pinyin": "Shíjiān hái hěn chōngyù, wǒmen bú yòng zháojí chūmén.",
+      "meaning": {
+        "vi": "Thời gian vẫn còn rất dư dả, chúng ta không cần vội ra ngoài.",
+        "en": "We still have plenty of time, so there is no need to rush out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0549",
+    "hanzi": "冲撞",
+    "pinyin": "chōngzhuàng",
+    "meaning": {
+      "vi": "va chạm mạnh; xúc phạm",
+      "en": "to collide with; to ram; to offend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请说话注意分寸，不要轻易冲撞长辈。",
+      "pinyin": "Qǐng shuōhuà zhùyì fēncun, bú yào qīngyì chōngzhuàng zhǎngbèi.",
+      "meaning": {
+        "vi": "Hãy nói năng giữ chừng mực, đừng tùy tiện xúc phạm bậc bề trên.",
+        "en": "Please mind your words and do not casually offend your elders."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0550",
+    "hanzi": "重组",
+    "pinyin": "chóngzǔ",
+    "meaning": {
+      "vi": "tái tổ chức; tái cơ cấu",
+      "en": "to reorganize; to restructure; to recombine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了提高效率，公司决定进行内部重组。",
+      "pinyin": "Wèile tígāo xiàolǜ, gōngsī juédìng jìnxíng nèibù chóngzǔ.",
+      "meaning": {
+        "vi": "Để nâng cao hiệu quả, công ty quyết định tái cơ cấu nội bộ.",
+        "en": "To improve efficiency, the company decided to undergo internal restructuring."
+      }
+    }
+  }
+]

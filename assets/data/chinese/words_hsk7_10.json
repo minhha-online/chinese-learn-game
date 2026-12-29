@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0451",
+    "hanzi": "潮",
+    "pinyin": "cháo",
+    "meaning": {
+      "vi": "thủy triều; ẩm ướt; hợp mốt, sành điệu",
+      "en": "tide; damp; trendy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "南方雨季空气很潮，衣服不容易干。",
+      "pinyin": "Nánfāng yǔjì kōngqì hěn cháo, yīfu bù róngyì gān.",
+      "meaning": {
+        "vi": "Mùa mưa ở miền Nam không khí rất ẩm, quần áo không dễ khô.",
+        "en": "The air is very damp during the southern rainy season, so clothes do not dry easily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0452",
+    "hanzi": "超标",
+    "pinyin": "chāobiāo",
+    "meaning": {
+      "vi": "vượt mức quy định; vượt chuẩn",
+      "en": "to exceed the standard; above the limit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家工厂的废气排放严重超标。",
+      "pinyin": "Zhè jiā gōngchǎng de fèiqì páifàng yánzhòng chāobiāo.",
+      "meaning": {
+        "vi": "Lượng khí thải của nhà máy này vượt mức quy định nghiêm trọng.",
+        "en": "This factory's exhaust emissions seriously exceed the standard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0453",
+    "hanzi": "嘲弄",
+    "pinyin": "cháonòng",
+    "meaning": {
+      "vi": "chế giễu; mỉa mai",
+      "en": "to mock; to ridicule; to jeer at"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你不应该用这种语气嘲弄别人。",
+      "pinyin": "Nǐ bù yīnggāi yòng zhè zhǒng yǔqì cháonòng biérén.",
+      "meaning": {
+        "vi": "Bạn không nên dùng giọng điệu như vậy để chế giễu người khác.",
+        "en": "You should not mock others in that tone of voice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0454",
+    "hanzi": "钞票",
+    "pinyin": "chāopiào",
+    "meaning": {
+      "vi": "tiền giấy",
+      "en": "banknote; paper money; bill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷把整叠钞票放进了包里。",
+      "pinyin": "Yéye bǎ zhěng dié chāopiào fàngjìn le bāo lǐ.",
+      "meaning": {
+        "vi": "Ông nội cất cả xấp tiền giấy vào trong túi.",
+        "en": "Grandpa put the whole stack of banknotes into his bag."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0455",
+    "hanzi": "超前",
+    "pinyin": "chāoqián",
+    "meaning": {
+      "vi": "đi trước thời đại; vượt trước",
+      "en": "ahead of its time; forward-looking; advanced"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的设计理念非常超前，很有创意。",
+      "pinyin": "Tā de shèjì lǐniàn fēicháng chāoqián, hěn yǒu chuàngyì.",
+      "meaning": {
+        "vi": "Ý tưởng thiết kế của anh ấy rất đi trước thời đại và đầy sáng tạo.",
+        "en": "His design concept is very ahead of its time and full of creativity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0456",
+    "hanzi": "潮水",
+    "pinyin": "cháoshuǐ",
+    "meaning": {
+      "vi": "nước triều; thủy triều",
+      "en": "tidewater; tide"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "傍晚时分，海边的潮水慢慢退去了。",
+      "pinyin": "Bàngwǎn shífēn, hǎibiān de cháoshuǐ mànmàn tuìqù le.",
+      "meaning": {
+        "vi": "Lúc chạng vạng, nước triều bên bờ biển từ từ rút xuống.",
+        "en": "At dusk, the tide along the seashore slowly receded."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0457",
+    "hanzi": "抄袭",
+    "pinyin": "chāoxí",
+    "meaning": {
+      "vi": "đạo văn; sao chép",
+      "en": "to plagiarize; to copy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写毕业论文时，严禁抄袭他人的文章。",
+      "pinyin": "Xiě bìyè lùnwén shí, yánjìn chāoxí tārén de wénzhāng.",
+      "meaning": {
+        "vi": "Khi viết luận văn tốt nghiệp, nghiêm cấm đạo văn của người khác.",
+        "en": "Plagiarizing other people's articles is strictly forbidden when writing a thesis."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0458",
+    "hanzi": "巢穴",
+    "pinyin": "cháoxué",
+    "meaning": {
+      "vi": "hang ổ; sào huyệt; tổ",
+      "en": "lair; den; nest; hideout"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方成功捣毁了这个诈骗团伙的巢穴。",
+      "pinyin": "Jǐngfāng chénggōng dǎohuǐ le zhège zhàpiàn tuánhuǒ de cháoxué.",
+      "meaning": {
+        "vi": "Cảnh sát đã triệt phá thành công hang ổ của băng nhóm lừa đảo này.",
+        "en": "Police successfully raided and dismantled the fraud gang's hideout."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0459",
+    "hanzi": "炒作",
+    "pinyin": "chǎozuò",
+    "meaning": {
+      "vi": "thổi phồng; làm nóng; tạo chiêu trò",
+      "en": "to hype; to exaggerate for publicity; to speculate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有些媒体为了流量故意炒作虚假新闻。",
+      "pinyin": "Yǒuxiē méitǐ wèile liúliàng gùyì chǎozuò xūjiǎ xīnwén.",
+      "meaning": {
+        "vi": "Một số cơ quan truyền thông cố tình thổi phồng tin giả để câu lượt xem.",
+        "en": "Some media outlets deliberately hype fake news to attract traffic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0460",
+    "hanzi": "插曲",
+    "pinyin": "chāqǔ",
+    "meaning": {
+      "vi": "tình tiết xen vào; khúc nhạc chen",
+      "en": "interlude; episode; incidental music"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件小事只是旅途中的一个小插曲。",
+      "pinyin": "Zhè jiàn xiǎoshì zhǐshì lǚtú zhōng de yí gè xiǎo chāqǔ.",
+      "meaning": {
+        "vi": "Chuyện nhỏ này chỉ là một tình tiết xen vào trong chuyến đi thôi.",
+        "en": "This little incident was just a minor interlude during the trip."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0461",
+    "hanzi": "插手",
+    "pinyin": "chāshǒu",
+    "meaning": {
+      "vi": "can thiệp; nhúng tay vào",
+      "en": "to interfere; to meddle in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这是他们俩的事，我们就不要插手了。",
+      "pinyin": "Zhè shì tāmen liǎ de shì, wǒmen jiù bú yào chāshǒu le.",
+      "meaning": {
+        "vi": "Đây là chuyện của hai người họ, chúng ta đừng can thiệp vào nữa.",
+        "en": "This is between the two of them, so let's not interfere."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0462",
+    "hanzi": "插图",
+    "pinyin": "chātú",
+    "meaning": {
+      "vi": "hình minh họa",
+      "en": "illustration (in a book or article)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本儿童绘本里的插图画得十分精美。",
+      "pinyin": "Zhè běn értóng huìběn lǐ de chātú huà de shífēn jīngměi.",
+      "meaning": {
+        "vi": "Hình minh họa trong cuốn sách tranh thiếu nhi này được vẽ rất tinh xảo.",
+        "en": "The illustrations in this children's picture book are exquisitely drawn."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0463",
+    "hanzi": "诧异",
+    "pinyin": "chàyì",
+    "meaning": {
+      "vi": "ngạc nhiên; kinh ngạc",
+      "en": "astonished; surprised; amazed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个意外消息，大家都感到很诧异。",
+      "pinyin": "Tīngdào zhège yìwài xiāoxi, dàjiā dōu gǎndào hěn chàyì.",
+      "meaning": {
+        "vi": "Nghe thấy tin bất ngờ này, mọi người đều cảm thấy rất ngạc nhiên.",
+        "en": "Everyone felt very astonished upon hearing the unexpected news."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0464",
+    "hanzi": "插嘴",
+    "pinyin": "chāzuǐ",
+    "meaning": {
+      "vi": "xen miệng; ngắt lời",
+      "en": "to interrupt; to chip in; to butt in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大人谈话的时候，小孩子不要随便插嘴。",
+      "pinyin": "Dàren tánhuà de shíhou, xiǎo háizi bú yào suíbiàn chāzuǐ.",
+      "meaning": {
+        "vi": "Khi người lớn đang nói chuyện, trẻ con không nên tùy tiện xen miệng.",
+        "en": "Children should not casually interrupt when adults are talking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0465",
+    "hanzi": "撤",
+    "pinyin": "chè",
+    "meaning": {
+      "vi": "rút lui; hủy bỏ; bãi bỏ",
+      "en": "to withdraw; to remove; to revoke"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天色已晚，工人们只好先撤回去休息。",
+      "pinyin": "Tiānsè yǐ wǎn, gōngrénmen zhǐhǎo xiān chè huíqù xiūxi.",
+      "meaning": {
+        "vi": "Trời đã tối, các công nhân đành rút về nghỉ ngơi trước.",
+        "en": "It was getting dark, so the workers had to pull back and rest first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0466",
+    "hanzi": "扯",
+    "pinyin": "chě",
+    "meaning": {
+      "vi": "kéo; lôi; xé; nói lan man",
+      "en": "to pull; to tear; to chat idly; to ramble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们别再扯远了，还是回到正题吧。",
+      "pinyin": "Wǒmen bié zài chě yuǎn le, háishi huídào zhèngtí ba.",
+      "meaning": {
+        "vi": "Chúng ta đừng nói lan man nữa, hãy quay lại chủ đề chính đi.",
+        "en": "Let's not wander off-topic anymore; let's get back to the main point."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0467",
+    "hanzi": "车间",
+    "pinyin": "chējiān",
+    "meaning": {
+      "vi": "phân xưởng",
+      "en": "workshop (in a factory)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人每天早晨八点准时进入生产车间。",
+      "pinyin": "Gōngrén měitiān zǎochén bā diǎn zhǔnshí jìnrù shēngchǎn chējiān.",
+      "meaning": {
+        "vi": "Công nhân vào phân xưởng sản xuất đúng 8 giờ sáng mỗi ngày.",
+        "en": "Workers enter the production workshop promptly at eight every morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0468",
+    "hanzi": "撤离",
+    "pinyin": "chèlí",
+    "meaning": {
+      "vi": "rút khỏi; sơ tán",
+      "en": "to withdraw from; to evacuate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风来临前，沿海居民已全部安全撤离。",
+      "pinyin": "Táifēng láilín qián, yánhǎi jūmín yǐ quánbù ānquán chèlí.",
+      "meaning": {
+        "vi": "Trước khi bão đến, người dân ven biển đều đã sơ tán an toàn.",
+        "en": "Before the typhoon arrived, all coastal residents had safely evacuated."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0469",
+    "hanzi": "沉淀",
+    "pinyin": "chéndiàn",
+    "meaning": {
+      "vi": "lắng đọng; kết tủa; tích lũy",
+      "en": "to settle; to precipitate; sediment; accumulation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "把浑水静置一会儿，泥沙就会慢慢沉淀。",
+      "pinyin": "Bǎ húnshuǐ jìngzhì yíhuìr, níshā jiù huì mànmàn chéndiàn.",
+      "meaning": {
+        "vi": "Để nước đục yên một lát, bùn cát sẽ từ từ lắng đọng xuống.",
+        "en": "Leave the muddy water still for a while, and the silt will slowly settle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0470",
+    "hanzi": "沉甸甸",
+    "pinyin": "chéndiàndiàn",
+    "meaning": {
+      "vi": "nặng trĩu",
+      "en": "heavy; weighty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋天到了，果树上挂满了沉甸甸的苹果。",
+      "pinyin": "Qiūtiān dào le, guǒshù shàng guàmǎn le chéndiàndiàn de píngguǒ.",
+      "meaning": {
+        "vi": "Mùa thu đến rồi, trên cây ăn quả treo đầy những quả táo nặng trĩu.",
+        "en": "Autumn has arrived, and the fruit trees are laden with heavy apples."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0471",
+    "hanzi": "呈",
+    "pinyin": "chéng",
+    "meaning": {
+      "vi": "thể hiện; trình ra; có dạng",
+      "en": "to show; to present; to assume (a form); to submit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "检测结果显示，这项指标呈上升趋势。",
+      "pinyin": "Jiǎncè jiéguǒ xiǎnshì, zhè xiàng zhǐbiāo chéng shàngshēng qūshì.",
+      "meaning": {
+        "vi": "Kết quả kiểm tra cho thấy chỉ số này đang có xu hướng tăng lên.",
+        "en": "Test results show that this indicator is showing an upward trend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0472",
+    "hanzi": "秤",
+    "pinyin": "chèng",
+    "meaning": {
+      "vi": "cái cân",
+      "en": "scale; steelyard; balance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "菜市场门口摆着一台新的电子秤。",
+      "pinyin": "Càishìchǎng ménkǒu bǎi zhe yì tái xīn de diànzǐ chèng.",
+      "meaning": {
+        "vi": "Trước cổng chợ có đặt một chiếc cân điện tử mới.",
+        "en": "A new electronic scale is placed at the entrance of the market."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0473",
+    "hanzi": "承包",
+    "pinyin": "chéngbāo",
+    "meaning": {
+      "vi": "nhận thầu; thầu",
+      "en": "to contract for; to undertake a contract"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他今年在村里承包了十亩果园。",
+      "pinyin": "Tā jīnnián zài cūnlǐ chéngbāo le shí mǔ guǒyuán.",
+      "meaning": {
+        "vi": "Năm nay anh ấy nhận thầu mười mẫu vườn cây ăn quả trong làng.",
+        "en": "This year he contracted ten mu of orchard in the village."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0474",
+    "hanzi": "成才",
+    "pinyin": "chéngcái",
+    "meaning": {
+      "vi": "trở thành người tài; thành tài",
+      "en": "to become a capable or talented person"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师希望每个学生都能顺利成才。",
+      "pinyin": "Lǎoshī xīwàng měi gè xuésheng dōu néng shùnlì chéngcái.",
+      "meaning": {
+        "vi": "Giáo viên hy vọng mỗi học sinh đều có thể thuận lợi thành tài.",
+        "en": "The teacher hopes every student can smoothly grow into a capable person."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0475",
+    "hanzi": "成家",
+    "pinyin": "chéngjiā",
+    "meaning": {
+      "vi": "lập gia đình",
+      "en": "to get married; to start a family"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥二十六岁就已经成家了。",
+      "pinyin": "Gēge èrshíliù suì jiù yǐjīng chéngjiā le.",
+      "meaning": {
+        "vi": "Anh trai mới 26 tuổi đã lập gia đình rồi.",
+        "en": "My older brother already started a family at the age of twenty-six."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0476",
+    "hanzi": "成家立业",
+    "pinyin": "chéngjiā-lìyè",
+    "meaning": {
+      "vi": "lập gia đình và gây dựng sự nghiệp",
+      "en": "to get married and establish a career"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母盼着孩子早日成家立业，生活安稳。",
+      "pinyin": "Fùmǔ pàn zhe háizi zǎorì chéngjiā-lìyè, shēnghuó ānwěn.",
+      "meaning": {
+        "vi": "Cha mẹ mong con sớm lập gia đình, gây dựng sự nghiệp và sống ổn định.",
+        "en": "Parents hope their child will settle down with a family and career soon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0477",
+    "hanzi": "承接",
+    "pinyin": "chéngjiē",
+    "meaning": {
+      "vi": "tiếp nhận; nối tiếp",
+      "en": "to undertake; to take on; to link up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家建筑公司今年承接了不少新项目。",
+      "pinyin": "Zhè jiā jiànzhù gōngsī jīnnián chéngjiē le bù shǎo xīn xiàngmù.",
+      "meaning": {
+        "vi": "Công ty xây dựng này năm nay tiếp nhận khá nhiều dự án mới.",
+        "en": "This construction company has taken on quite a few new projects this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0478",
+    "hanzi": "诚恳",
+    "pinyin": "chéngkěn",
+    "meaning": {
+      "vi": "chân thành; thành khẩn",
+      "en": "sincere; earnest; genuine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他态度诚恳地向大家承认了错误。",
+      "pinyin": "Tā tàidù chéngkěn de xiàng dàjiā chéngrèn le cuòwù.",
+      "meaning": {
+        "vi": "Anh ấy với thái độ chân thành đã nhận lỗi trước mọi người.",
+        "en": "He sincerely admitted his mistake to everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0479",
+    "hanzi": "成品",
+    "pinyin": "chéngpǐn",
+    "meaning": {
+      "vi": "thành phẩm; sản phẩm hoàn chỉnh",
+      "en": "finished product"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批成品经过严格检验后才能发货。",
+      "pinyin": "Zhè pī chéngpǐn jīngguò yángé jiǎnyàn hòu cái néng fāhuò.",
+      "meaning": {
+        "vi": "Lô thành phẩm này sau khi kiểm tra nghiêm ngặt mới được xuất hàng.",
+        "en": "This batch of finished products can only be shipped after strict inspection."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0480",
+    "hanzi": "城墙",
+    "pinyin": "chéngqiáng",
+    "meaning": {
+      "vi": "tường thành",
+      "en": "city wall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "游客们沿着古老的城墙慢慢散步。",
+      "pinyin": "Yóukèmen yánzhe gǔlǎo de chéngqiáng mànmàn sànbù.",
+      "meaning": {
+        "vi": "Du khách thong thả tản bộ dọc theo bức tường thành cổ kính.",
+        "en": "Tourists strolled slowly along the ancient city wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0481",
+    "hanzi": "逞强",
+    "pinyin": "chěngqiáng",
+    "meaning": {
+      "vi": "cố tỏ ra mạnh mẽ; gồng mình",
+      "en": "to try to appear strong; to act tough"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "身体不舒服就休息，千万别硬逞强。",
+      "pinyin": "Shēntǐ bù shūfu jiù xiūxi, qiānwàn bié yìng chěngqiáng.",
+      "meaning": {
+        "vi": "Trong người không khỏe thì cứ nghỉ ngơi, tuyệt đối đừng cố gồng mình.",
+        "en": "If you do not feel well, rest and definitely do not try to act tough."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0482",
+    "hanzi": "澄清",
+    "pinyin": "chéngqīng",
+    "meaning": {
+      "vi": "làm sáng tỏ; đính chính; làm trong",
+      "en": "to clarify; to clear up; to make clear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了避免误会，他及时澄清了事实。",
+      "pinyin": "Wèile bìmiǎn wùhuì, tā jíshí chéngqīng le shìshí.",
+      "meaning": {
+        "vi": "Để tránh hiểu lầm, anh ấy đã kịp thời làm sáng tỏ sự thật.",
+        "en": "To avoid misunderstandings, he promptly clarified the facts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0483",
+    "hanzi": "成全",
+    "pinyin": "chéngquán",
+    "meaning": {
+      "vi": "giúp ai đạt được; tác thành",
+      "en": "to help someone achieve a wish; to fulfill for someone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都很支持，愿意成全他的梦想。",
+      "pinyin": "Dàjiā dōu hěn zhīchí, yuànyì chéngquán tā de mèngxiǎng.",
+      "meaning": {
+        "vi": "Mọi người đều rất ủng hộ, sẵn sàng giúp anh ấy thực hiện ước mơ.",
+        "en": "Everyone is very supportive and willing to help him fulfill his dream."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0484",
+    "hanzi": "成群结队",
+    "pinyin": "chéngqún-jiéduì",
+    "meaning": {
+      "vi": "tụ tập thành từng đàn, từng nhóm",
+      "en": "in groups; in flocks; in droves"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公园里，小朋友们成群结队地去秋游。",
+      "pinyin": "Gōngyuán lǐ, xiǎo péngyoumen chéngqún-jiéduì de qù qiūyóu.",
+      "meaning": {
+        "vi": "Trong công viên, các em nhỏ kéo nhau thành từng nhóm đi dã ngoại mùa thu.",
+        "en": "In the park, children went on an autumn outing in groups."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0485",
+    "hanzi": "成天",
+    "pinyin": "chéngtiān",
+    "meaning": {
+      "vi": "suốt ngày; cả ngày",
+      "en": "all day long; every day"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟放假后成天在家玩电脑游戏。",
+      "pinyin": "Dìdi fàngjià hòu chéngtiān zài jiā wán diànnǎo yóuxì.",
+      "meaning": {
+        "vi": "Từ lúc nghỉ học, em trai suốt ngày ở nhà chơi trò chơi máy tính.",
+        "en": "Since school break started, my younger brother plays computer games at home all day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0486",
+    "hanzi": "成心",
+    "pinyin": "chéngxīn",
+    "meaning": {
+      "vi": "cố ý; cố tình",
+      "en": "intentionally; on purpose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别生气，他真的不是成心瞒着你的。",
+      "pinyin": "Bié shēngqì, tā zhēn de bú shì chéngxīn mán zhe nǐ de.",
+      "meaning": {
+        "vi": "Đừng giận nữa, anh ấy thật sự không cố ý giấu bạn đâu.",
+        "en": "Don't be angry; he really didn't keep it from you on purpose."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0487",
+    "hanzi": "成型",
+    "pinyin": "chéngxíng",
+    "meaning": {
+      "vi": "định hình; thành hình",
+      "en": "to take shape; to form; to mold"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过反复修改，设计方案已经基本成型。",
+      "pinyin": "Jīngguò fǎnfù xiūgǎi, shèjì fāng'àn yǐjīng jīběn chéngxíng.",
+      "meaning": {
+        "vi": "Sau nhiều lần chỉnh sửa, phương án thiết kế về cơ bản đã thành hình.",
+        "en": "After repeated revisions, the design plan has basically taken shape."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0488",
+    "hanzi": "诚意",
+    "pinyin": "chéngyì",
+    "meaning": {
+      "vi": "thành ý; thiện chí",
+      "en": "sincerity; good faith"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要拿出足够的诚意，双方就能谈妥。",
+      "pinyin": "Zhǐyào náchū zúgòu de chéngyì, shuāngfāng jiù néng tántuǒ.",
+      "meaning": {
+        "vi": "Chỉ cần thể hiện đủ thành ý, hai bên sẽ có thể đạt được thỏa thuận.",
+        "en": "As long as both sides show enough sincerity, they can reach an agreement."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0489",
+    "hanzi": "承载",
+    "pinyin": "chéngzài",
+    "meaning": {
+      "vi": "gánh vác; chứa đựng; chịu tải",
+      "en": "to bear; to carry; to support"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座老桥承载着许多人的童年记忆。",
+      "pinyin": "Zhè zuò lǎo qiáo chéngzài zhe xǔduō rén de tóngnián jìyì.",
+      "meaning": {
+        "vi": "Cây cầu cũ này chứa đựng ký ức tuổi thơ của rất nhiều người.",
+        "en": "This old bridge carries the childhood memories of many people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0490",
+    "hanzi": "诚挚",
+    "pinyin": "chéngzhì",
+    "meaning": {
+      "vi": "chân thành; tha thiết",
+      "en": "sincere; cordial; heartfelt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在此，我向各位老师致以诚挚的感谢。",
+      "pinyin": "Zàicǐ, wǒ xiàng gèwèi lǎoshī zhìyǐ chéngzhì de gǎnxiè.",
+      "meaning": {
+        "vi": "Nhân đây, em xin gửi lời cảm ơn chân thành tới các thầy cô.",
+        "en": "Here, I would like to extend my heartfelt thanks to all the teachers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0491",
+    "hanzi": "趁机",
+    "pinyin": "chènjī",
+    "meaning": {
+      "vi": "nhân cơ hội; thừa cơ",
+      "en": "to take the opportunity; to seize the chance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "对手出现失误，他趁机追回了两分。",
+      "pinyin": "Duìshǒu chūxiàn shīwù, tā chènjī zhuīhuí le liǎng fēn.",
+      "meaning": {
+        "vi": "Đối thủ mắc sai lầm, anh ấy nhân cơ hội gỡ lại hai điểm.",
+        "en": "The opponent made a mistake, and he seized the chance to win back two points."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0492",
+    "hanzi": "沉浸",
+    "pinyin": "chénjìn",
+    "meaning": {
+      "vi": "đắm chìm; say sưa",
+      "en": "to immerse oneself in; to be absorbed in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她完全沉浸在优美的钢琴音乐里。",
+      "pinyin": "Tā wánquán chénjìn zài yōuměi de gāngqín yīnyuè lǐ.",
+      "meaning": {
+        "vi": "Cô ấy hoàn toàn đắm chìm trong tiếng đàn piano du dương.",
+        "en": "She was completely immersed in the beautiful piano music."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0493",
+    "hanzi": "陈旧",
+    "pinyin": "chénjiù",
+    "meaning": {
+      "vi": "cũ kỹ; lỗi thời",
+      "en": "outdated; old-fashioned; antiquated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这些设备太陈旧了，影响生产效率。",
+      "pinyin": "Zhèxiē shèbèi tài chénjiù le, yǐngxiǎng shēngchǎn xiàolǜ.",
+      "meaning": {
+        "vi": "Những thiết bị này quá lỗi thời rồi, làm ảnh hưởng đến hiệu suất sản xuất.",
+        "en": "This equipment is too outdated and affects production efficiency."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0494",
+    "hanzi": "陈列",
+    "pinyin": "chénliè",
+    "meaning": {
+      "vi": "trưng bày; bày biện",
+      "en": "to display; to exhibit; to lay out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆里陈列着许多珍贵的古代瓷器。",
+      "pinyin": "Bówùguǎn lǐ chénliè zhe xǔduō zhēnguì de gǔdài cíqì.",
+      "meaning": {
+        "vi": "Trong bảo tàng trưng bày rất nhiều đồ gốm sứ cổ quý giá.",
+        "en": "Many precious ancient porcelains are displayed in the museum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0495",
+    "hanzi": "沉闷",
+    "pinyin": "chénmèn",
+    "meaning": {
+      "vi": "u ám; ngột ngạt; buồn tẻ",
+      "en": "oppressive; stifling; dull; gloomy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阴雨天空气潮湿，让人觉得十分沉闷。",
+      "pinyin": "Yīnyǔtiān kōngqì cháoshī, ràng rén juéde shífēn chénmèn.",
+      "meaning": {
+        "vi": "Ngày mưa âm u không khí ẩm ướt, khiến người ta cảm thấy vô cùng ngột ngạt.",
+        "en": "The air is damp on rainy days, making people feel very oppressive and gloomy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0496",
+    "hanzi": "沉迷",
+    "pinyin": "chénmí",
+    "meaning": {
+      "vi": "mê mải; nghiện; đắm đuối",
+      "en": "to indulge in; to be obsessed with; to be addicted to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "青少年不应该长时间沉迷于手机游戏。",
+      "pinyin": "Qīngshàonián bù yīnggāi cháng shíjiān chénmí yú shǒujī yóuxì.",
+      "meaning": {
+        "vi": "Thanh thiếu niên không nên mê mải chơi game trên điện thoại quá lâu.",
+        "en": "Teenagers should not indulge in mobile games for long periods."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0497",
+    "hanzi": "陈述",
+    "pinyin": "chénshù",
+    "meaning": {
+      "vi": "trình bày; tường thuật",
+      "en": "to state; to set forth; to explain in detail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请你冷静下来，把事情的经过陈述清楚。",
+      "pinyin": "Qǐng nǐ lěngjìng xiàlái, bǎ shìqing de jīngguò chénshù qīngchu.",
+      "meaning": {
+        "vi": "Xin bạn hãy bình tĩnh lại, trình bày rõ ràng diễn biến sự việc.",
+        "en": "Please calm down and state clearly how things happened."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0498",
+    "hanzi": "沉睡",
+    "pinyin": "chénshuì",
+    "meaning": {
+      "vi": "ngủ say; chìm vào giấc ngủ sâu",
+      "en": "to be fast asleep; to lie dormant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夜深了，整个小山村都陷入了沉睡。",
+      "pinyin": "Yè shēn le, zhěnggè xiǎo shāncūn dōu xiànrù le chénshuì.",
+      "meaning": {
+        "vi": "Đêm đã khuya, cả ngôi làng nhỏ trên núi đều chìm vào giấc ngủ say.",
+        "en": "It was late at night, and the whole small mountain village fell fast asleep."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0499",
+    "hanzi": "沉思",
+    "pinyin": "chénsī",
+    "meaning": {
+      "vi": "suy ngẫm; trầm tư",
+      "en": "to ponder; to meditate; to be lost in thought"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听完老师的建议，他独自坐在窗边沉思。",
+      "pinyin": "Tīngwán lǎoshī de jiànyì, tā dúzì zuò zài chuāngbiān chénsī.",
+      "meaning": {
+        "vi": "Nghe xong lời khuyên của thầy, anh ấy ngồi một mình bên cửa sổ suy ngẫm.",
+        "en": "After hearing the teacher's advice, he sat alone by the window pondering."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0500",
+    "hanzi": "衬托",
+    "pinyin": "chèntuō",
+    "meaning": {
+      "vi": "làm nổi bật; tôn lên",
+      "en": "to set off; to serve as a foil; to highlight by contrast"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "绿叶把这朵红花衬托得更加鲜艳。",
+      "pinyin": "Lǜyè bǎ zhè duǒ hónghuā chèntuō de gèngjiā xiānyàn.",
+      "meaning": {
+        "vi": "Lá xanh làm tôn lên bông hoa đỏ này thêm phần rực rỡ.",
+        "en": "The green leaves set off the red flower, making it look even brighter."
+      }
+    }
+  }
+]

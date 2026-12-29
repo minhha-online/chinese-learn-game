@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0251",
+    "hanzi": "秉承",
+    "pinyin": "bǐngchéng",
+    "meaning": {
+      "vi": "kế thừa và làm theo; tuân thủ (truyền thống, tôn chỉ)",
+      "en": "to adhere to; to inherit and follow (a tradition or principle)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司始终秉承客户至上的服务理念。",
+      "pinyin": "Gōngsī shǐzhōng bǐngchéng kèhù zhìshàng de fúwù lǐniàn.",
+      "meaning": {
+        "vi": "Công ty luôn tuân theo triết lý phục vụ lấy khách hàng làm trọng.",
+        "en": "The company has always adhered to a customer-first service philosophy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0252",
+    "hanzi": "秉持",
+    "pinyin": "bǐngchí",
+    "meaning": {
+      "vi": "kiên trì giữ vững; giữ nguyên (lập trường, niềm tin)",
+      "en": "to uphold; to maintain (a stance or belief)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记者报道新闻时应当秉持客观立场。",
+      "pinyin": "Jìzhě bàodào xīnwén shí yīngdāng bǐngchí kèguān lìchǎng.",
+      "meaning": {
+        "vi": "Phóng viên khi đưa tin nên giữ vững lập trường khách quan.",
+        "en": "Journalists should uphold an objective stance when reporting news."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0253",
+    "hanzi": "并发症",
+    "pinyin": "bìngfāzhèng",
+    "meaning": {
+      "vi": "biến chứng (y học)",
+      "en": "complication (medical)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生提醒他术后要注意预防并发症。",
+      "pinyin": "Yīshēng tíxǐng tā shùhòu yào zhùyì yùfáng bìngfāzhèng.",
+      "meaning": {
+        "vi": "Bác sĩ nhắc anh ấy sau khi mổ phải chú ý phòng ngừa biến chứng.",
+        "en": "The doctor reminded him to watch out for postoperative complications."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0254",
+    "hanzi": "并非",
+    "pinyin": "bìngfēi",
+    "meaning": {
+      "vi": "không phải là; chẳng phải",
+      "en": "really isn't; is not actually"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学好一门语言并非一朝一夕的事。",
+      "pinyin": "Xuéhǎo yì mén yǔyán bìngfēi yìzhāo-yìxī de shì.",
+      "meaning": {
+        "vi": "Học giỏi một ngôn ngữ không phải là chuyện ngày một ngày hai.",
+        "en": "Mastering a language is not something that happens overnight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0255",
+    "hanzi": "并购",
+    "pinyin": "bìnggòu",
+    "meaning": {
+      "vi": "sáp nhập và mua lại (M&A)",
+      "en": "merger and acquisition; to merge and acquire"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两家科技企业去年完成了并购。",
+      "pinyin": "Zhè liǎng jiā kējì qǐyè qùnián wánchéng le bìnggòu.",
+      "meaning": {
+        "vi": "Hai doanh nghiệp công nghệ này đã hoàn tất việc sáp nhập vào năm ngoái.",
+        "en": "These two tech companies completed a merger last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0256",
+    "hanzi": "冰棍儿",
+    "pinyin": "bīnggùnr",
+    "meaning": {
+      "vi": "kem que",
+      "en": "popsicle; ice pop"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天吃一根冰棍儿真是太凉快了。",
+      "pinyin": "Xiàtiān chī yì gēn bīnggùnr zhēn shì tài liángkuai le.",
+      "meaning": {
+        "vi": "Mùa hè ăn một que kem thật sự quá mát luôn.",
+        "en": "Eating a popsicle in summer feels so refreshing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0257",
+    "hanzi": "并肩",
+    "pinyin": "bìngjiān",
+    "meaning": {
+      "vi": "vai kề vai; sát cánh cùng nhau",
+      "en": "side by side; shoulder to shoulder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到困难时，我们应该并肩面对。",
+      "pinyin": "Yùdào kùnnan shí, wǒmen yīnggāi bìngjiān miànduì.",
+      "meaning": {
+        "vi": "Khi gặp khó khăn, chúng ta nên sát cánh đối mặt cùng nhau.",
+        "en": "When facing difficulties, we should confront them side by side."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0258",
+    "hanzi": "病历",
+    "pinyin": "bìnglì",
+    "meaning": {
+      "vi": "hồ sơ bệnh án; bệnh án",
+      "en": "medical record; case history"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "去复查时别忘了带上以前的病历。",
+      "pinyin": "Qù fùchá shí bié wàng le dàishàng yǐqián de bìnglì.",
+      "meaning": {
+        "vi": "Khi đi tái khám đừng quên mang theo hồ sơ bệnh án trước đây.",
+        "en": "Don't forget to bring your previous medical records for the follow-up visit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0259",
+    "hanzi": "并列",
+    "pinyin": "bìngliè",
+    "meaning": {
+      "vi": "xếp song song; đồng hạng",
+      "en": "to stand side by side; parallel; tied for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们俩这次考试成绩并列第一。",
+      "pinyin": "Tāmen liǎ zhè cì kǎoshì chéngjì bìngliè dì-yī.",
+      "meaning": {
+        "vi": "Điểm thi lần này của hai người họ đồng hạng nhất.",
+        "en": "The two of them tied for first place on this exam."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0260",
+    "hanzi": "冰山一角",
+    "pinyin": "bīngshān-yìjiǎo",
+    "meaning": {
+      "vi": "phần nổi của tảng băng; phần rất nhỏ của vấn đề",
+      "en": "tip of the iceberg"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "目前发现的问题只是冰山一角。",
+      "pinyin": "Mùqián fāxiàn de wèntí zhǐshì bīngshān-yìjiǎo.",
+      "meaning": {
+        "vi": "Vấn đề phát hiện hiện nay mới chỉ là phần nổi của tảng băng chìm.",
+        "en": "The problems discovered so far are just the tip of the iceberg."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0261",
+    "hanzi": "冰天雪地",
+    "pinyin": "bīngtiān-xuědì",
+    "meaning": {
+      "vi": "trời băng đất tuyết; băng giá tuyết phủ",
+      "en": "world of ice and snow; freezing cold landscape"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "北方的冬天常常是一片冰天雪地。",
+      "pinyin": "Běifāng de dōngtiān chángcháng shì yí piàn bīngtiān-xuědì.",
+      "meaning": {
+        "vi": "Mùa đông ở miền bắc thường là một vùng trời băng đất tuyết.",
+        "en": "Winters in the north are often a landscape of ice and snow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0262",
+    "hanzi": "并行",
+    "pinyin": "bìngxíng",
+    "meaning": {
+      "vi": "tiến hành song song; cùng tồn tại và phát triển",
+      "en": "to run in parallel; to proceed simultaneously"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经济发展与环境保护应当并行推进。",
+      "pinyin": "Jīngjì fāzhǎn yǔ huánjìng bǎohù yīngdāng bìngxíng tuījìn.",
+      "meaning": {
+        "vi": "Phát triển kinh tế và bảo vệ môi trường cần được thúc đẩy song song.",
+        "en": "Economic development and environmental protection should advance in parallel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0263",
+    "hanzi": "病症",
+    "pinyin": "bìngzhèng",
+    "meaning": {
+      "vi": "triệu chứng bệnh; căn bệnh",
+      "en": "disease; illness; symptom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "吃药两天后，他的病症明显减轻了。",
+      "pinyin": "Chīyào liǎng tiān hòu, tā de bìngzhèng míngxiǎn jiǎnqīng le.",
+      "meaning": {
+        "vi": "Sau khi uống thuốc hai ngày, triệu chứng bệnh của anh ấy giảm rõ rệt.",
+        "en": "After two days of medicine, his symptoms eased noticeably."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0264",
+    "hanzi": "濒临",
+    "pinyin": "bīnlín",
+    "meaning": {
+      "vi": "cận kề; đứng trên bờ vực (nguy hiểm)",
+      "en": "to be on the verge of; to border on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家老店因为经营不善，濒临倒闭。",
+      "pinyin": "Zhè jiā lǎodiàn yīnwèi jīngyíng búshàn, bīnlín dǎobì.",
+      "meaning": {
+        "vi": "Cửa hàng lâu năm này vì kinh doanh yếu kém nên đứng trước bờ vực phá sản.",
+        "en": "Because of poor management, this old shop is on the verge of closing down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0265",
+    "hanzi": "濒危",
+    "pinyin": "bīnwēi",
+    "meaning": {
+      "vi": "bị đe dọa nghiêm trọng; có nguy cơ tuyệt chủng",
+      "en": "endangered; in critical danger"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保护濒危动物是全社会的共同责任。",
+      "pinyin": "Bǎohù bīnwēi dòngwù shì quán shèhuì de gòngtóng zérèn.",
+      "meaning": {
+        "vi": "Bảo vệ động vật có nguy cơ tuyệt chủng là trách nhiệm chung của toàn xã hội.",
+        "en": "Protecting endangered animals is the shared responsibility of all society."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0266",
+    "hanzi": "逼迫",
+    "pinyin": "bīpò",
+    "meaning": {
+      "vi": "ép buộc; bức ép",
+      "en": "to force; to compel; to coerce"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没有人能逼迫你做不愿意做的事。",
+      "pinyin": "Méiyǒu rén néng bīpò nǐ zuò bú yuànyì zuò de shì.",
+      "meaning": {
+        "vi": "Không ai có thể ép buộc bạn làm điều bạn không muốn làm.",
+        "en": "Nobody can force you to do something you're unwilling to do."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0267",
+    "hanzi": "避让",
+    "pinyin": "bìràng",
+    "meaning": {
+      "vi": "tránh nhường; né tránh",
+      "en": "to give way to; to yield; to avoid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开车经过斑马线时，应当主动避让行人。",
+      "pinyin": "Kāichē jīngguò bānmǎxiàn shí, yīngdāng zhǔdòng bìràng xíngrén.",
+      "meaning": {
+        "vi": "Khi lái xe qua vạch kẻ đường cho người đi bộ, nên chủ động nhường đường.",
+        "en": "When driving past a crosswalk, you should yield to pedestrians."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0268",
+    "hanzi": "毕生",
+    "pinyin": "bìshēng",
+    "meaning": {
+      "vi": "cả đời; suốt cuộc đời",
+      "en": "lifetime; all one's life"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老教授把毕生精力都献给了教育事业。",
+      "pinyin": "Lǎo jiàoshòu bǎ bìshēng jīnglì dōu xiàn gěi le jiàoyù shìyè.",
+      "meaning": {
+        "vi": "Vị giáo sư già đã cống hiến cả đời mình cho sự nghiệp giáo dục.",
+        "en": "The old professor devoted his entire life's energy to education."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0269",
+    "hanzi": "比试",
+    "pinyin": "bǐshi",
+    "meaning": {
+      "vi": "so tài; thử sức",
+      "en": "to have a contest; to compete; to measure up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们决定周末去球场比试一下。",
+      "pinyin": "Tāmen juédìng zhōumò qù qiúchǎng bǐshi yíxià.",
+      "meaning": {
+        "vi": "Họ quyết định cuối tuần ra sân bóng so tài một phen.",
+        "en": "They decided to go to the court this weekend for a friendly match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0270",
+    "hanzi": "鄙视",
+    "pinyin": "bǐshì",
+    "meaning": {
+      "vi": "khinh thường; khinh bỉ",
+      "en": "to despise; to look down upon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种不讲诚信的行为让人非常鄙视。",
+      "pinyin": "Zhè zhǒng bù jiǎng chéngxìn de xíngwéi ràng rén fēicháng bǐshì.",
+      "meaning": {
+        "vi": "Hành vi thiếu trung thực như vậy khiến người ta rất khinh bỉ.",
+        "en": "Such dishonest behavior makes people feel great contempt."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0271",
+    "hanzi": "避暑",
+    "pinyin": "bìshǔ",
+    "meaning": {
+      "vi": "tránh nóng; nghỉ mát mùa hè",
+      "en": "to escape the summer heat; to go to a summer resort"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每年七八月，很多人去海边避暑。",
+      "pinyin": "Měinián qī-bā yuè, hěn duō rén qù hǎibiān bìshǔ.",
+      "meaning": {
+        "vi": "Mỗi năm vào tháng bảy tháng tám, rất nhiều người đi biển tránh nóng.",
+        "en": "Every July and August, many people go to the coast to escape the heat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0272",
+    "hanzi": "鼻涕",
+    "pinyin": "bítì",
+    "meaning": {
+      "vi": "nước mũi",
+      "en": "nasal mucus; snot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "感冒以后，他一直流鼻涕。",
+      "pinyin": "Gǎnmào yǐhòu, tā yìzhí liú bítì.",
+      "meaning": {
+        "vi": "Sau khi bị cảm, anh ấy cứ chảy nước mũi suốt.",
+        "en": "Since catching a cold, he has had a runny nose constantly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0273",
+    "hanzi": "逼真",
+    "pinyin": "bīzhēn",
+    "meaning": {
+      "vi": "rất giống thật; sống động như thật",
+      "en": "lifelike; realistic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅油画画得非常逼真。",
+      "pinyin": "Zhè fú yóuhuà huà de fēicháng bīzhēn.",
+      "meaning": {
+        "vi": "Bức tranh sơn dầu này vẽ rất giống thật.",
+        "en": "This oil painting is drawn very realistically."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0274",
+    "hanzi": "拨",
+    "pinyin": "bō",
+    "meaning": {
+      "vi": "quay số; gạt; nhóm, tốp (lượng từ)",
+      "en": "to dial; to push aside; group or batch (measure word)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有急事的话，请直接拨这个号码。",
+      "pinyin": "Yǒu jíshì dehuà, qǐng zhíjiē bō zhè ge hàomǎ.",
+      "meaning": {
+        "vi": "Nếu có việc gấp, xin hãy gọi trực tiếp vào số này.",
+        "en": "If it's urgent, please dial this number directly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0275",
+    "hanzi": "伯伯",
+    "pinyin": "bóbo",
+    "meaning": {
+      "vi": "bác; bác trai (anh trai của bố)",
+      "en": "uncle (father's older brother)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年时，我们全家去伯伯家拜年。",
+      "pinyin": "Guònián shí, wǒmen quán jiā qù bóbo jiā bàinián.",
+      "meaning": {
+        "vi": "Dịp Tết, cả nhà tôi sang nhà bác trai chúc Tết.",
+        "en": "During the New Year, our whole family visits my uncle to pay respects."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0276",
+    "hanzi": "博大精深",
+    "pinyin": "bódà-jīngshēn",
+    "meaning": {
+      "vi": "sâu rộng uyên thâm",
+      "en": "broad and profound"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中国传统文化博大精深，值得深入学习。",
+      "pinyin": "Zhōngguó chuántǒng wénhuà bódà-jīngshēn, zhídé shēnrù xuéxí.",
+      "meaning": {
+        "vi": "Văn hóa truyền thống Trung Quốc sâu rộng uyên thâm, rất đáng tìm hiểu kỹ.",
+        "en": "Traditional Chinese culture is broad and profound, worth studying in depth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0277",
+    "hanzi": "波动",
+    "pinyin": "bōdòng",
+    "meaning": {
+      "vi": "dao động; biến động",
+      "en": "to fluctuate; fluctuation; undulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近蔬菜价格波动比较大。",
+      "pinyin": "Zuìjìn shūcài jiàgé bōdòng bǐjiào dà.",
+      "meaning": {
+        "vi": "Gần đây giá rau củ biến động tương đối lớn.",
+        "en": "Vegetable prices have been fluctuating quite a bit lately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0278",
+    "hanzi": "搏斗",
+    "pinyin": "bódòu",
+    "meaning": {
+      "vi": "vật lộn; đánh nhau quyết liệt; chiến đấu",
+      "en": "to wrestle; to fight fiercely; to struggle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警察经过一番搏斗终于制服了歹徒。",
+      "pinyin": "Jǐngchá jīngguò yì fān bódòu zhōngyú zhìfú le dǎitú.",
+      "meaning": {
+        "vi": "Sau một hồi vật lộn, cảnh sát cuối cùng đã khống chế được tên tội phạm.",
+        "en": "After a fierce struggle, the police finally subdued the suspect."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0279",
+    "hanzi": "剥夺",
+    "pinyin": "bōduó",
+    "meaning": {
+      "vi": "tước đoạt; tước bỏ",
+      "en": "to deprive of; to strip of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谁也没有权力剥夺别人追求幸福的权利。",
+      "pinyin": "Shuí yě méiyǒu quánlì bōduó biérén zhuīqiú xìngfú de quánlì.",
+      "meaning": {
+        "vi": "Không ai có quyền tước đoạt quyền mưu cầu hạnh phúc của người khác.",
+        "en": "No one has the power to deprive others of the right to pursue happiness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0280",
+    "hanzi": "伯父",
+    "pinyin": "bófù",
+    "meaning": {
+      "vi": "bác trai (cách gọi trang trọng)",
+      "en": "uncle (father's older brother, formal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我和爸爸一起去看望了伯父。",
+      "pinyin": "Zhōumò wǒ hé bàba yìqǐ qù kànwàng le bófù.",
+      "meaning": {
+        "vi": "Cuối tuần tôi cùng bố đi thăm bác trai.",
+        "en": "Over the weekend, my dad and I went to visit my uncle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0281",
+    "hanzi": "驳回",
+    "pinyin": "bóhuí",
+    "meaning": {
+      "vi": "bác bỏ; từ chối (đơn, kháng cáo)",
+      "en": "to reject; to turn down; to dismiss (an appeal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为材料不全，他的申请被驳回了。",
+      "pinyin": "Yīnwèi cáiliào bùquán, tā de shēnqǐng bèi bóhuí le.",
+      "meaning": {
+        "vi": "Vì hồ sơ chưa đầy đủ nên đơn xin của anh ấy đã bị bác bỏ.",
+        "en": "Because the documents were incomplete, his application was rejected."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0282",
+    "hanzi": "波及",
+    "pinyin": "bōjí",
+    "meaning": {
+      "vi": "lan tới; ảnh hưởng lan rộng tới",
+      "en": "to spread to; to affect; to involve"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场暴雨波及了周边的好几个城市。",
+      "pinyin": "Zhè chǎng bàoyǔ bōjí le zhōubiān de hǎo jǐ ge chéngshì.",
+      "meaning": {
+        "vi": "Trận mưa lớn này đã lan tới mấy thành phố lân cận.",
+        "en": "This heavy rainstorm affected several surrounding cities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0283",
+    "hanzi": "拨款",
+    "pinyin": "bōkuǎn",
+    "meaning": {
+      "vi": "cấp tiền; giải ngân; khoản tiền cấp",
+      "en": "to allocate funds; government allocation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府决定拨款修复这座古老的桥。",
+      "pinyin": "Zhèngfǔ juédìng bōkuǎn xiūfù zhè zuò gǔlǎo de qiáo.",
+      "meaning": {
+        "vi": "Chính phủ quyết định cấp kinh phí tu sửa cây cầu cổ này.",
+        "en": "The government decided to allocate funds to restore this ancient bridge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0284",
+    "hanzi": "波澜",
+    "pinyin": "bōlán",
+    "meaning": {
+      "vi": "sóng gió; gợn sóng; biến động",
+      "en": "billows; ripples; commotion; upheaval"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个消息在网上引起了不小的波澜。",
+      "pinyin": "Zhè ge xiāoxi zài wǎngshàng yǐnqǐ le bù xiǎo de bōlán.",
+      "meaning": {
+        "vi": "Tin tức này đã gây ra làn sóng xôn xao không nhỏ trên mạng.",
+        "en": "This news stirred up quite a commotion online."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0285",
+    "hanzi": "波浪",
+    "pinyin": "bōlàng",
+    "meaning": {
+      "vi": "sóng biển; con sóng",
+      "en": "wave"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海面上的波浪一波接着一波涌来。",
+      "pinyin": "Hǎimiàn shang de bōlàng yì bō jiē zhe yì bō yǒng lái.",
+      "meaning": {
+        "vi": "Những con sóng trên mặt biển cuộn trào đợt này nối tiếp đợt kia.",
+        "en": "Waves on the sea surged in one after another."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0286",
+    "hanzi": "伯母",
+    "pinyin": "bómǔ",
+    "meaning": {
+      "vi": "bác gái (vợ anh trai bố; cách gọi trang trọng)",
+      "en": "aunt (wife of father's older brother)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "伯母做菜的手艺特别好，我每次都吃很多。",
+      "pinyin": "Bómǔ zuòcài de shǒuyì tèbié hǎo, wǒ měicì dōu chī hěn duō.",
+      "meaning": {
+        "vi": "Bác gái nấu ăn rất ngon, lần nào tôi cũng ăn rất nhiều.",
+        "en": "My aunt is a great cook, so I eat a lot every time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0287",
+    "hanzi": "波涛",
+    "pinyin": "bōtāo",
+    "meaning": {
+      "vi": "sóng lớn; sóng trào dữ dội",
+      "en": "great waves; billows"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小船在波涛汹涌的大海上艰难前行。",
+      "pinyin": "Xiǎochuán zài bōtāo xiōngyǒng de dàhǎi shang jiānnán qiánxíng.",
+      "meaning": {
+        "vi": "Con thuyền nhỏ chật vật tiến về phía trước giữa biển cả sóng gió dữ dội.",
+        "en": "The small boat struggled forward across the surging ocean waves."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0288",
+    "hanzi": "博学",
+    "pinyin": "bóxué",
+    "meaning": {
+      "vi": "học rộng; uyên bác",
+      "en": "learned; erudite; well-read"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位历史老师非常博学，大家都很佩服他。",
+      "pinyin": "Zhè wèi lìshǐ lǎoshī fēicháng bóxué, dàjiā dōu hěn pèifú tā.",
+      "meaning": {
+        "vi": "Thầy giáo lịch sử này rất uyên bác, ai cũng ngưỡng mộ thầy.",
+        "en": "This history teacher is very erudite, and everyone admires him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0289",
+    "hanzi": "剥削",
+    "pinyin": "bōxuē",
+    "meaning": {
+      "vi": "bóc lột",
+      "en": "to exploit; exploitation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律严禁任何企业非法剥削劳动者。",
+      "pinyin": "Fǎlǜ yánjìn rènhé qǐyè fēifǎ bōxuē láodòngzhě.",
+      "meaning": {
+        "vi": "Pháp luật nghiêm cấm mọi doanh nghiệp bóc lột người lao động trái phép.",
+        "en": "The law strictly forbids any company from illegally exploiting workers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0290",
+    "hanzi": "博弈",
+    "pinyin": "bóyì",
+    "meaning": {
+      "vi": "đấu trí; cạnh tranh; mặc cả chiến lược",
+      "en": "game (as in game theory); strategic competition; contest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "国际贸易中常常伴随着复杂的利益博弈。",
+      "pinyin": "Guójì màoyì zhōng chángcháng bànsuí zhe fùzá de lìyì bóyì.",
+      "meaning": {
+        "vi": "Trong thương mại quốc tế thường kèm theo những cuộc đấu trí lợi ích phức tạp.",
+        "en": "International trade often involves complex games of competing interests."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0291",
+    "hanzi": "波折",
+    "pinyin": "bōzhé",
+    "meaning": {
+      "vi": "trắc trở; sóng gió",
+      "en": "twists and turns; setbacks; ups and downs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "尽管过程充满波折，项目还是顺利完成了。",
+      "pinyin": "Jǐnguǎn guòchéng chōngmǎn bōzhé, xiàngmù háishi shùnlì wánchéng le.",
+      "meaning": {
+        "vi": "Dù quá trình đầy rẫy trắc trở nhưng dự án vẫn hoàn thành thuận lợi.",
+        "en": "Although the process was full of setbacks, the project was still completed smoothly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0292",
+    "hanzi": "不经意",
+    "pinyin": "bùjīngyì",
+    "meaning": {
+      "vi": "vô tình; không để ý; bất giác",
+      "en": "carelessly; unintentionally; without noticing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不经意间说出了事情的真相。",
+      "pinyin": "Tā bùjīngyì jiān shuōchū le shìqing de zhēnxiàng.",
+      "meaning": {
+        "vi": "Anh ấy vô tình nói ra sự thật của chuyện này.",
+        "en": "He unintentionally let out the truth of the matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0293",
+    "hanzi": "不算",
+    "pinyin": "búsuàn",
+    "meaning": {
+      "vi": "không kể là; chưa tính là; không quá",
+      "en": "not to count as; not considered; not too"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这套房子地段不错，价格也不算太贵。",
+      "pinyin": "Zhè tào fángzi dìduàn búcuò, jiàgé yě búsuàn tài guì.",
+      "meaning": {
+        "vi": "Căn nhà này vị trí tốt, giá cả cũng không tính là quá đắt.",
+        "en": "This apartment has a good location, and the price isn't considered too expensive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0294",
+    "hanzi": "不予",
+    "pinyin": "bùyǔ",
+    "meaning": {
+      "vi": "không cấp; không cho phép; từ chối (trang trọng)",
+      "en": "not to grant; to refuse to (formal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "对于不符合规定的申请，一律不予批准。",
+      "pinyin": "Duìyú bù fúhé guīdìng de shēnqǐng, yílǜ bùyǔ pīzhǔn.",
+      "meaning": {
+        "vi": "Đối với những đơn xin không đúng quy định, tất cả đều không phê duyệt.",
+        "en": "Applications that do not meet the regulations will all be denied approval."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0295",
+    "hanzi": "不准",
+    "pinyin": "bùzhǔn",
+    "meaning": {
+      "vi": "không cho phép; cấm",
+      "en": "not allowed; forbidden"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "图书馆里面不准大声打电话。",
+      "pinyin": "Túshūguǎn lǐmiàn bùzhǔn dàshēng dǎ diànhuà.",
+      "meaning": {
+        "vi": "Trong thư viện không được phép nói chuyện điện thoại lớn tiếng.",
+        "en": "Making loud phone calls is not allowed inside the library."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0296",
+    "hanzi": "不耻下问",
+    "pinyin": "bùchǐ-xiàwèn",
+    "meaning": {
+      "vi": "không ngại hỏi người kém hơn mình; khiêm tốn học hỏi",
+      "en": "not ashamed to ask and learn from one's inferiors or juniors"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到不懂的地方，我们应当不耻下问。",
+      "pinyin": "Yùdào bùdǒng de dìfang, wǒmen yīngdāng bùchǐ-xiàwèn.",
+      "meaning": {
+        "vi": "Gặp chỗ chưa hiểu, chúng ta nên khiêm tốn hỏi người khác.",
+        "en": "When we run into something we don't understand, we shouldn't be ashamed to ask anyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0297",
+    "hanzi": "不辞而别",
+    "pinyin": "bùcí'érbié",
+    "meaning": {
+      "vi": "ra đi không lời từ biệt",
+      "en": "to leave without saying goodbye"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他昨晚没打招呼就不辞而别了。",
+      "pinyin": "Tā zuówǎn méi dǎ zhāohu jiù bùcí'érbié le.",
+      "meaning": {
+        "vi": "Tối qua anh ấy không chào một tiếng đã bỏ đi rồi.",
+        "en": "Last night he left without saying a word of goodbye."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0298",
+    "hanzi": "不当",
+    "pinyin": "búdàng",
+    "meaning": {
+      "vi": "không thích đáng; không đúng cách",
+      "en": "improper; inappropriate; unsuitable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事如果处理不当，可能会引发误会。",
+      "pinyin": "Zhè jiàn shì rúguǒ chǔlǐ búdàng, kěnéng huì yǐnfā wùhuì.",
+      "meaning": {
+        "vi": "Việc này nếu xử lý không thích đáng có thể sẽ gây ra hiểu lầm.",
+        "en": "If this matter is handled improperly, it may cause misunderstandings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0299",
+    "hanzi": "不得而知",
+    "pinyin": "bùdé'érzhī",
+    "meaning": {
+      "vi": "không thể biết được; chưa rõ",
+      "en": "impossible to know; unknown"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他究竟为什么辞职，外人不得而知。",
+      "pinyin": "Tā jiūjìng wèishénme cízhí, wàirén bùdé'érzhī.",
+      "meaning": {
+        "vi": "Rốt cuộc vì sao anh ấy nghỉ việc thì người ngoài không thể biết được.",
+        "en": "Exactly why he resigned is impossible for outsiders to know."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0300",
+    "hanzi": "不得已",
+    "pinyin": "bùdéyǐ",
+    "meaning": {
+      "vi": "bất đắc dĩ; cực chẳng đã",
+      "en": "to have no choice; reluctant; forced by circumstances"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果不是不得已，他不会借钱。",
+      "pinyin": "Rúguǒ búshì bùdéyǐ, tā búhuì jièqián.",
+      "meaning": {
+        "vi": "Nếu không phải bất đắc dĩ, anh ấy sẽ không vay tiền đâu.",
+        "en": "If he weren't forced by circumstances, he wouldn't borrow money."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0951",
+    "hanzi": "陡",
+    "pinyin": "dǒu",
+    "meaning": {
+      "vi": "dốc đứng; đột ngột",
+      "en": "steep; sudden"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "前面这段山路特别陡，请慢点走。",
+      "pinyin": "Qiánmiàn zhè duàn shānlù tèbié dǒu, qǐng màn diǎn zǒu.",
+      "meaning": {
+        "vi": "Đoạn đường núi phía trước rất dốc, xin hãy đi chậm lại.",
+        "en": "The mountain path ahead is very steep, so please walk slowly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0952",
+    "hanzi": "兜",
+    "pinyin": "dōu",
+    "meaning": {
+      "vi": "cái túi; bọc lại; đi vòng",
+      "en": "pocket; to wrap up; to circle around"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们吃完晚饭去公园兜了一圈。",
+      "pinyin": "Wǒmen chīwán wǎnfàn qù gōngyuán dōu le yì quān.",
+      "meaning": {
+        "vi": "Ăn tối xong, chúng tôi ra công viên đi dạo một vòng.",
+        "en": "After dinner, we took a stroll around the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0953",
+    "hanzi": "逗留",
+    "pinyin": "dòuliú",
+    "meaning": {
+      "vi": "nán lại; lưu lại",
+      "en": "to stay; to linger"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们计划在这座海滨小城逗留三天。",
+      "pinyin": "Wǒmen jìhuà zài zhè zuò hǎibīn xiǎochéng dòuliú sān tiān.",
+      "meaning": {
+        "vi": "Chúng tôi dự định lưu lại thị trấn ven biển nhỏ này ba ngày.",
+        "en": "We plan to stay in this small coastal town for three days."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0954",
+    "hanzi": "陡峭",
+    "pinyin": "dǒuqiào",
+    "meaning": {
+      "vi": "dốc đứng; cheo leo",
+      "en": "steep; precipitous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "游客们沿着陡峭的石阶慢慢往上爬。",
+      "pinyin": "Yóukèmen yánzhe dǒuqiào de shíjiē mànmàn wǎng shàng pá.",
+      "meaning": {
+        "vi": "Du khách men theo bậc đá dốc đứng từ từ leo lên trên.",
+        "en": "The tourists slowly climbed up the steep stone steps."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0955",
+    "hanzi": "兜售",
+    "pinyin": "dōushòu",
+    "meaning": {
+      "vi": "chào bán; rao bán (thường mang nghĩa tiêu cực)",
+      "en": "to peddle; to hawk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "车站门口常有人向旅客兜售假票。",
+      "pinyin": "Chēzhàn ménkǒu cháng yǒu rén xiàng lǚkè dōushòu jiǎpiào.",
+      "meaning": {
+        "vi": "Trước cổng nhà ga thường có người chào bán vé giả cho hành khách.",
+        "en": "Outside the station, people often try to peddle fake tickets to travelers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0956",
+    "hanzi": "斗志",
+    "pinyin": "dòuzhì",
+    "meaning": {
+      "vi": "ý chí chiến đấu; tinh thần phấn đấu",
+      "en": "fighting spirit; morale"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "教练的鼓励重新激发了队员们的斗志。",
+      "pinyin": "Jiàoliàn de gǔlì chóngxīn jīfā le duìyuánmen de dòuzhì.",
+      "meaning": {
+        "vi": "Lời động viên của huấn luyện viên đã khơi dậy lại ý chí chiến đấu của các cầu thủ.",
+        "en": "The coach's encouragement rekindled the players' fighting spirit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0957",
+    "hanzi": "豆子",
+    "pinyin": "dòuzi",
+    "meaning": {
+      "vi": "hạt đậu; đậu",
+      "en": "bean; pea"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶在阳台晒了一竹篮豆子。",
+      "pinyin": "Nǎinai zài yángtái shài le yì zhúlán dòuzi.",
+      "meaning": {
+        "vi": "Bà nội phơi một rổ tre đậu ngoài ban công.",
+        "en": "Grandma dried a bamboo basket of beans on the balcony."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0958",
+    "hanzi": "独",
+    "pinyin": "dú",
+    "meaning": {
+      "vi": "một mình; riêng; duy nhất",
+      "en": "alone; solely; only"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都走了，独有她还留在教室里。",
+      "pinyin": "Dàjiā dōu zǒu le, dú yǒu tā hái liú zài jiàoshì lǐ.",
+      "meaning": {
+        "vi": "Mọi người đều đã đi cả rồi, chỉ riêng cô ấy vẫn ở lại trong lớp.",
+        "en": "Everyone else had left; she alone remained in the classroom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0959",
+    "hanzi": "赌",
+    "pinyin": "dǔ",
+    "meaning": {
+      "vi": "đánh cược; cá cược",
+      "en": "to bet; to gamble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我敢赌他今天一定不会迟到。",
+      "pinyin": "Wǒ gǎn dǔ tā jīntiān yídìng bú huì chídào.",
+      "meaning": {
+        "vi": "Tôi dám cá hôm nay anh ấy chắc chắn không đi muộn.",
+        "en": "I bet he definitely won't be late today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0960",
+    "hanzi": "断定",
+    "pinyin": "duàndìng",
+    "meaning": {
+      "vi": "khẳng định chắc chắn; kết luận",
+      "en": "to conclude; to assert with certainty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "仅凭这一点还不能断定是他做的。",
+      "pinyin": "Jǐn píng zhè yì diǎn hái bù néng duàndìng shì tā zuò de.",
+      "meaning": {
+        "vi": "Chỉ dựa vào điểm này thì chưa thể kết luận là do anh ấy làm.",
+        "en": "Based on this alone, we cannot conclude that he did it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0961",
+    "hanzi": "断断续续",
+    "pinyin": "duànduànxùxù",
+    "meaning": {
+      "vi": "đứt quãng; lúc có lúc không",
+      "en": "intermittent; off and on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山区信号差，电话声断断续续。",
+      "pinyin": "Shānqū xìnhào chà, diànhuàshēng duànduànxùxù.",
+      "meaning": {
+        "vi": "Tín hiệu vùng núi kém, tiếng điện thoại cứ đứt quãng.",
+        "en": "The signal in the mountains is poor, so the call kept cutting in and out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0962",
+    "hanzi": "断绝",
+    "pinyin": "duànjué",
+    "meaning": {
+      "vi": "cắt đứt; đoạn tuyệt",
+      "en": "to sever; to break off completely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两人因为误会断绝了多年联系。",
+      "pinyin": "Liǎng rén yīnwèi wùhuì duànjué le duō nián liánxì.",
+      "meaning": {
+        "vi": "Hai người vì hiểu lầm mà cắt đứt liên lạc nhiều năm.",
+        "en": "Because of a misunderstanding, the two cut off contact for years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0963",
+    "hanzi": "断裂",
+    "pinyin": "duànliè",
+    "meaning": {
+      "vi": "nứt gãy; đứt gãy",
+      "en": "to fracture; to snap; to break"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暴雨冲刷导致那条输水管道断裂。",
+      "pinyin": "Bàoyǔ chōngshuā dǎozhì nà tiáo shūshuǐ guǎndào duànliè.",
+      "meaning": {
+        "vi": "Mưa lớn xói mòn làm đường ống dẫn nước đó bị đứt gãy.",
+        "en": "Torrential rain eroded the ground and caused the water pipe to break."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0964",
+    "hanzi": "段落",
+    "pinyin": "duànluò",
+    "meaning": {
+      "vi": "đoạn văn; phần; hồi",
+      "en": "paragraph; passage; stage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这篇文章每个段落的中心都很明确。",
+      "pinyin": "Zhè piān wénzhāng měi ge duànluò de zhōngxīn dōu hěn míngquè.",
+      "meaning": {
+        "vi": "Ý chính của mỗi đoạn văn trong bài này đều rất rõ ràng.",
+        "en": "The main idea of each paragraph in this essay is very clear."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0965",
+    "hanzi": "断然",
+    "pinyin": "duànrán",
+    "meaning": {
+      "vi": "dứt khoát; kiên quyết",
+      "en": "resolutely; flatly; categorically"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他断然拒绝了对方不合理的要求。",
+      "pinyin": "Tā duànrán jùjué le duìfāng bù hélǐ de yāoqiú.",
+      "meaning": {
+        "vi": "Anh ấy dứt khoát từ chối yêu cầu vô lý của đối phương.",
+        "en": "He flatly refused the other party's unreasonable demand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0966",
+    "hanzi": "短暂",
+    "pinyin": "duǎnzàn",
+    "meaning": {
+      "vi": "ngắn ngủi; tạm thời",
+      "en": "brief; short-lived; fleeting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过短暂的休息，大家继续出发。",
+      "pinyin": "Jīngguò duǎnzàn de xiūxi, dàjiā jìxù chūfā.",
+      "meaning": {
+        "vi": "Sau khi nghỉ ngơi ngắn ngủi, mọi người tiếp tục lên đường.",
+        "en": "After a brief rest, everyone set off again."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0967",
+    "hanzi": "断章取义",
+    "pinyin": "duànzhāng-qǔyì",
+    "meaning": {
+      "vi": "cắt xén lấy nghĩa; hiểu sai ngữ cảnh",
+      "en": "to quote out of context; to misinterpret selectively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "引用别人的话不能断章取义。",
+      "pinyin": "Yǐnyòng biérén de huà bù néng duànzhāng-qǔyì.",
+      "meaning": {
+        "vi": "Trích dẫn lời người khác không được cắt câu lấy nghĩa.",
+        "en": "When quoting others, you shouldn't take their words out of context."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0968",
+    "hanzi": "端正",
+    "pinyin": "duānzhèng",
+    "meaning": {
+      "vi": "ngay ngắn; nghiêm chỉnh; chấn chỉnh",
+      "en": "upright; proper; to rectify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只有态度端正，才能把事情做好。",
+      "pinyin": "Zhǐyǒu tàidu duānzhèng, cái néng bǎ shìqing zuòhǎo.",
+      "meaning": {
+        "vi": "Chỉ khi thái độ nghiêm túc mới có thể làm tốt công việc.",
+        "en": "Only with a proper attitude can you do things well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0969",
+    "hanzi": "赌博",
+    "pinyin": "dǔbó",
+    "meaning": {
+      "vi": "cờ bạc; đánh bạc",
+      "en": "to gamble; gambling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "赌博不仅输钱，还会毁掉家庭。",
+      "pinyin": "Dǔbó bùjǐn shūqián, hái huì huǐdiào jiātíng.",
+      "meaning": {
+        "vi": "Cờ bạc không chỉ thua tiền mà còn phá hủy cả gia đình.",
+        "en": "Gambling not only loses money, it can also ruin a family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0970",
+    "hanzi": "督促",
+    "pinyin": "dūcù",
+    "meaning": {
+      "vi": "đốc thúc; thúc giục; giám sát",
+      "en": "to supervise and urge; to push"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师定期督促学生按时交作业。",
+      "pinyin": "Lǎoshī dìngqī dūcù xuésheng ànshí jiāo zuòyè.",
+      "meaning": {
+        "vi": "Giáo viên định kỳ đốc thúc học sinh nộp bài tập đúng hạn.",
+        "en": "The teacher regularly urges students to hand in their homework on time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0971",
+    "hanzi": "都会",
+    "pinyin": "dūhuì",
+    "meaning": {
+      "vi": "đô thị lớn; thành phố sầm uất",
+      "en": "metropolis; major city"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "上海是一座充满活力的国际都会。",
+      "pinyin": "Shànghǎi shì yí zuò chōngmǎn huólì de guójì dūhuì.",
+      "meaning": {
+        "vi": "Thượng Hải là một đô thị quốc tế tràn đầy sức sống.",
+        "en": "Shanghai is a vibrant international metropolis."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0972",
+    "hanzi": "兑",
+    "pinyin": "duì",
+    "meaning": {
+      "vi": "đổi (tiền); pha thêm; trộn",
+      "en": "to exchange (currency); to dilute or mix"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "喝杯热茶前先兑点凉白开吧。",
+      "pinyin": "Hē bēi rèchá qián xiān duì diǎn liángbáikāi ba.",
+      "meaning": {
+        "vi": "Trước khi uống trà nóng hãy pha thêm chút nước lọc nguội đi.",
+        "en": "Mix a little cool boiled water into the hot tea before drinking it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0973",
+    "hanzi": "对岸",
+    "pinyin": "duì'àn",
+    "meaning": {
+      "vi": "bờ bên kia",
+      "en": "opposite bank; opposite shore"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "站在河边可以清楚看到对岸的灯光。",
+      "pinyin": "Zhàn zài hébiān kěyǐ qīngchu kàndào duì'àn de dēngguāng.",
+      "meaning": {
+        "vi": "Đứng bên bờ sông có thể nhìn rõ ánh đèn ở bờ bên kia.",
+        "en": "Standing by the river, you can clearly see the lights on the opposite bank."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0974",
+    "hanzi": "对白",
+    "pinyin": "duìbái",
+    "meaning": {
+      "vi": "lời thoại (phim, kịch)",
+      "en": "dialogue (in a film or play)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的对白既自然又生动。",
+      "pinyin": "Zhè bù diànyǐng de duìbái jì zìrán yòu shēngdòng.",
+      "meaning": {
+        "vi": "Lời thoại của bộ phim này vừa tự nhiên vừa sinh động.",
+        "en": "The dialogue in this movie is both natural and vivid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0975",
+    "hanzi": "对策",
+    "pinyin": "duìcè",
+    "meaning": {
+      "vi": "đối sách; biện pháp ứng phó",
+      "en": "countermeasure; strategy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "团队连夜讨论应对危机的对策。",
+      "pinyin": "Tuánduì liányè tǎolùn yìngduì wēijī de duìcè.",
+      "meaning": {
+        "vi": "Cả đội thảo luận xuyên đêm về đối sách ứng phó khủng hoảng.",
+        "en": "The team worked through the night discussing countermeasures for the crisis."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0976",
+    "hanzi": "对得起",
+    "pinyin": "duìdeqǐ",
+    "meaning": {
+      "vi": "xứng đáng với; không phụ lòng",
+      "en": "to be worthy of; to not let down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "努力工作才能对得起父母的期望。",
+      "pinyin": "Nǔlì gōngzuò cái néng duìdeqǐ fùmǔ de qīwàng.",
+      "meaning": {
+        "vi": "Chăm chỉ làm việc mới có thể không phụ sự kỳ vọng của cha mẹ.",
+        "en": "Only by working hard can you live up to your parents' expectations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0977",
+    "hanzi": "对付",
+    "pinyin": "duìfu",
+    "meaning": {
+      "vi": "đối phó; xử lý; dùng tạm",
+      "en": "to deal with; to handle; to make do with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种棘手的故障很难对付。",
+      "pinyin": "Zhè zhǒng jíshǒu de gùzhàng hěn nán duìfu.",
+      "meaning": {
+        "vi": "Loại sự cố hóc búa này rất khó xử lý.",
+        "en": "This kind of tricky malfunction is hard to deal with."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0978",
+    "hanzi": "兑换",
+    "pinyin": "duìhuàn",
+    "meaning": {
+      "vi": "đổi (tiền, điểm); quy đổi",
+      "en": "to exchange (currency); to redeem (points)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我打算去银行兑换一些外币。",
+      "pinyin": "Wǒ dǎsuàn qù yínháng duìhuàn yìxiē wàibì.",
+      "meaning": {
+        "vi": "Tôi định ra ngân hàng đổi một ít ngoại tệ.",
+        "en": "I plan to go to the bank to exchange some foreign currency."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0979",
+    "hanzi": "堆积",
+    "pinyin": "duījī",
+    "meaning": {
+      "vi": "chất đống; tích tụ",
+      "en": "to pile up; to accumulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "桌子上堆积着不少还没看的文件。",
+      "pinyin": "Zhuōzi shang duījī zhe bùshǎo hái méi kàn de wénjiàn.",
+      "meaning": {
+        "vi": "Trên bàn chất đống khá nhiều tài liệu chưa xem.",
+        "en": "A pile of unread documents has accumulated on the desk."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0980",
+    "hanzi": "对联",
+    "pinyin": "duìlián",
+    "meaning": {
+      "vi": "câu đối",
+      "en": "antithetical couplet (usually displayed on doorways)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过春节时家家户户都会贴对联。",
+      "pinyin": "Guò chūnjié shí jiājiā-hùhù dōu huì tiē duìlián.",
+      "meaning": {
+        "vi": "Dịp Tết Nguyên đán, nhà nhà đều dán câu đối.",
+        "en": "During the Spring Festival, every household puts up couplets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0981",
+    "hanzi": "对流",
+    "pinyin": "duìliú",
+    "meaning": {
+      "vi": "đối lưu (không khí, nước)",
+      "en": "convection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "打开窗户可以加快室内空气对流。",
+      "pinyin": "Dǎkāi chuānghu kěyǐ jiākuài shìnèi kōngqì duìliú.",
+      "meaning": {
+        "vi": "Mở cửa sổ có thể giúp không khí trong phòng đối lưu nhanh hơn.",
+        "en": "Opening the window helps speed up indoor air convection."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0982",
+    "hanzi": "对牛弹琴",
+    "pinyin": "duìniú-tánqín",
+    "meaning": {
+      "vi": "đàn gảy tai trâu",
+      "en": "to cast pearls before swine; to talk to a brick wall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "跟不听劝的人讲道理真是对牛弹琴。",
+      "pinyin": "Gēn bù tīng quàn de rén jiǎng dàolǐ zhēn shì duìniú-tánqín.",
+      "meaning": {
+        "vi": "Nói lý lẽ với người không chịu nghe khuyên đúng là đàn gảy tai trâu.",
+        "en": "Reasoning with someone who refuses to listen is like talking to a brick wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0983",
+    "hanzi": "堆砌",
+    "pinyin": "duīqì",
+    "meaning": {
+      "vi": "chồng chất; nhồi nhét (từ ngữ, vật liệu)",
+      "en": "to pile up; to cram in (excessive wording or material)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写文章重在真诚，不要堆砌词藻。",
+      "pinyin": "Xiě wénzhāng zhòng zài zhēnchéng, bú yào duīqì cízǎo.",
+      "meaning": {
+        "vi": "Viết văn quan trọng ở sự chân thành, đừng nhồi nhét hoa mỹ.",
+        "en": "Good writing values sincerity; don't pile on flowery words."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0984",
+    "hanzi": "兑现",
+    "pinyin": "duìxiàn",
+    "meaning": {
+      "vi": "thực hiện lời hứa; quy đổi thành tiền mặt",
+      "en": "to fulfill (a promise); to cash (a check)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他向来守信，答应的事一定会兑现。",
+      "pinyin": "Tā xiànglái shǒuxìn, dāying de shì yídìng huì duìxiàn.",
+      "meaning": {
+        "vi": "Anh ấy vốn giữ chữ tín, việc đã hứa nhất định sẽ thực hiện.",
+        "en": "He always keeps his word and fulfills what he promises."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0985",
+    "hanzi": "队形",
+    "pinyin": "duìxíng",
+    "meaning": {
+      "vi": "đội hình",
+      "en": "formation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "仪仗队保持着整齐的队形前进。",
+      "pinyin": "Yízhàngduì bǎochí zhe zhěngqí de duìxíng qiánjìn.",
+      "meaning": {
+        "vi": "Đội danh dự giữ đội hình ngay ngắn tiến bước.",
+        "en": "The honor guard marched forward in a neat formation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0986",
+    "hanzi": "对弈",
+    "pinyin": "duìyì",
+    "meaning": {
+      "vi": "đấu cờ; đánh cờ",
+      "en": "to play chess or Go"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末他喜欢和朋友在公园里对弈。",
+      "pinyin": "Zhōumò tā xǐhuan hé péngyou zài gōngyuán lǐ duìyì.",
+      "meaning": {
+        "vi": "Cuối tuần anh ấy thích cùng bạn đánh cờ trong công viên.",
+        "en": "On weekends he likes to play chess with friends in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0987",
+    "hanzi": "对照",
+    "pinyin": "duìzhào",
+    "meaning": {
+      "vi": "đối chiếu; so sánh",
+      "en": "to contrast; to compare; to check against"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请对照说明书一步一步地安装。",
+      "pinyin": "Qǐng duìzhào shuōmíngshū yíbù-yíbù de ānzhuāng.",
+      "meaning": {
+        "vi": "Xin hãy đối chiếu theo sách hướng dẫn để lắp đặt từng bước.",
+        "en": "Please follow the manual and install it step by step."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0988",
+    "hanzi": "对症下药",
+    "pinyin": "duìzhèng-xiàyào",
+    "meaning": {
+      "vi": "bốc thuốc đúng bệnh; giải quyết đúng trọng tâm",
+      "en": "to prescribe the right remedy for the illness; to tailor the solution to the problem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "解决问题要先找原因，再对症下药。",
+      "pinyin": "Jiějué wèntí yào xiān zhǎo yuányīn, zài duìzhèng-xiàyào.",
+      "meaning": {
+        "vi": "Giải quyết vấn đề cần tìm nguyên nhân trước rồi mới xử lý đúng cách.",
+        "en": "To solve a problem, find the root cause first and then apply the right remedy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0989",
+    "hanzi": "对峙",
+    "pinyin": "duìzhì",
+    "meaning": {
+      "vi": "đối đầu; giằng co",
+      "en": "to stand off; to confront each other"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方在门口对峙了整整半小时。",
+      "pinyin": "Shuāngfāng zài ménkǒu duìzhì le zhěngzhěng bàn xiǎoshí.",
+      "meaning": {
+        "vi": "Hai bên giằng co trước cổng trọn nửa tiếng đồng hồ.",
+        "en": "The two sides stood off at the entrance for a full half hour."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0990",
+    "hanzi": "独家",
+    "pinyin": "dújiā",
+    "meaning": {
+      "vi": "độc quyền; độc nhất",
+      "en": "exclusive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家电视台获得了比赛的独家转播权。",
+      "pinyin": "Zhè jiā diànshìtái huòdé le bǐsài de dújiā zhuǎnbōquán.",
+      "meaning": {
+        "vi": "Đài truyền hình này đã giành được quyền phát sóng độc quyền giải đấu.",
+        "en": "This TV station obtained the exclusive broadcasting rights to the match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0991",
+    "hanzi": "杜绝",
+    "pinyin": "dùjué",
+    "meaning": {
+      "vi": "chấm dứt hẳn; loại bỏ triệt để",
+      "en": "to put an end to; to eliminate completely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校采取多项措施杜绝考试作弊。",
+      "pinyin": "Xuéxiào cǎiqǔ duō xiàng cuòshī dùjué kǎoshì zuòbì.",
+      "meaning": {
+        "vi": "Nhà trường áp dụng nhiều biện pháp để loại bỏ triệt để tình trạng gian lận thi cử.",
+        "en": "The school took multiple measures to put an end to exam cheating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0992",
+    "hanzi": "炖",
+    "pinyin": "dùn",
+    "meaning": {
+      "vi": "hầm; ninh",
+      "en": "to stew; to simmer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈用小火慢炖了一锅鸡汤。",
+      "pinyin": "Māma yòng xiǎohuǒ màn dùn le yì guō jītāng.",
+      "meaning": {
+        "vi": "Mẹ dùng lửa nhỏ hầm kỹ một nồi canh gà.",
+        "en": "Mom slowly simmered a pot of chicken soup over low heat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0993",
+    "hanzi": "敦促",
+    "pinyin": "dūncù",
+    "meaning": {
+      "vi": "thúc giục; đôn đốc (trang trọng)",
+      "en": "to urge; to press (formally)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有关部门敦促企业尽快落实整改。",
+      "pinyin": "Yǒuguān bùmén dūncù qǐyè jǐnkuài luòshí zhěnggǎi.",
+      "meaning": {
+        "vi": "Cơ quan chức năng thúc giục doanh nghiệp sớm thực hiện việc chấn chỉnh.",
+        "en": "Relevant authorities urged the company to implement rectifications promptly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0994",
+    "hanzi": "敦厚",
+    "pinyin": "dūnhòu",
+    "meaning": {
+      "vi": "đôn hậu; chất phác; hiền hậu",
+      "en": "honest and kindhearted; sincere"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老师傅为人敦厚，大家都很敬重他。",
+      "pinyin": "Zhè wèi lǎo shīfu wéirén dūnhòu, dàjiā dōu hěn jìngzhòng tā.",
+      "meaning": {
+        "vi": "Bác thợ cả này ăn ở đôn hậu, mọi người đều rất kính trọng bác.",
+        "en": "This veteran craftsman is honest and kind, so everyone respects him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0995",
+    "hanzi": "多年来",
+    "pinyin": "duō niánlái",
+    "meaning": {
+      "vi": "nhiều năm qua",
+      "en": "for many years; over the years"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多年来他一直坚持每天早上跑步。",
+      "pinyin": "Duō niánlái tā yìzhí jiānchí měitiān zǎoshang pǎobù.",
+      "meaning": {
+        "vi": "Nhiều năm qua anh ấy vẫn kiên trì chạy bộ mỗi sáng.",
+        "en": "For many years, he has kept running every morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0996",
+    "hanzi": "多半",
+    "pinyin": "duōbàn",
+    "meaning": {
+      "vi": "phần lớn; có lẽ; chắc là",
+      "en": "most likely; probably; the majority"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天阴得厉害，下午多半要下雨了。",
+      "pinyin": "Tiān yīn de lìhai, xiàwǔ duōbàn yào xiàyǔ le.",
+      "meaning": {
+        "vi": "Trời âm u quá, chiều nay có lẽ sắp mưa rồi.",
+        "en": "The sky is heavily overcast; it will probably rain this afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0997",
+    "hanzi": "多边",
+    "pinyin": "duōbiān",
+    "meaning": {
+      "vi": "đa phương",
+      "en": "multilateral"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "各国应加强多边合作，共同应对挑战。",
+      "pinyin": "Gè guó yīng jiāqiáng duōbiān hézuò, gòngtóng yìngduì tiǎozhàn.",
+      "meaning": {
+        "vi": "Các nước nên tăng cường hợp tác đa phương để cùng ứng phó thách thức.",
+        "en": "Countries should strengthen multilateral cooperation to meet challenges together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0998",
+    "hanzi": "夺冠",
+    "pinyin": "duóguàn",
+    "meaning": {
+      "vi": "giành chức vô địch",
+      "en": "to win the championship"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我国选手在跳水比赛中成功夺冠。",
+      "pinyin": "Wǒguó xuǎnshǒu zài tiàoshuǐ bǐsài zhōng chénggōng duóguàn.",
+      "meaning": {
+        "vi": "Vận động viên nước tôi đã xuất sắc giành chức vô địch môn nhảy cầu.",
+        "en": "Our athlete successfully won the championship in the diving competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0999",
+    "hanzi": "夺魁",
+    "pinyin": "duókuí",
+    "meaning": {
+      "vi": "đoạt giải nhất; đứng đầu",
+      "en": "to take first place; to win the top prize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在全国钢琴大赛中一举夺魁。",
+      "pinyin": "Tā zài quánguó gāngqín dàsài zhōng yìjǔ duókuí.",
+      "meaning": {
+        "vi": "Anh ấy đã xuất sắc đoạt giải nhất tại cuộc thi piano toàn quốc.",
+        "en": "He took first place at once in the national piano competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1000",
+    "hanzi": "堕落",
+    "pinyin": "duòluò",
+    "meaning": {
+      "vi": "sa đọa; suy đồi",
+      "en": "to degenerate; to become corrupt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他交了坏朋友，整个人渐渐堕落了。",
+      "pinyin": "Tā jiāo le huài péngyou, zhěnggè rén jiànjiàn duòluò le.",
+      "meaning": {
+        "vi": "Anh ấy kết giao với bạn xấu nên con người dần sa đọa.",
+        "en": "He fell in with bad company and gradually went downhill."
+      }
+    }
+  }
+]

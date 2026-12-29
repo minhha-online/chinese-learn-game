@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0301",
+    "hanzi": "不定",
+    "pinyin": "búdìng",
+    "meaning": {
+      "vi": "không cố định; bất định; không chắc chắn",
+      "en": "uncertain; unfixed; indefinite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场会议的开始时间还不定。",
+      "pinyin": "Zhè chǎng huìyì de kāishǐ shíjiān hái búdìng.",
+      "meaning": {
+        "vi": "Thời gian bắt đầu của cuộc họp này vẫn chưa cố định.",
+        "en": "The start time of this meeting is still unfixed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0302",
+    "hanzi": "不动产",
+    "pinyin": "búdòngchǎn",
+    "meaning": {
+      "vi": "bất động sản; tài sản không thể di dời",
+      "en": "real estate; immovable property"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他去年在市中心买了一处不动产。",
+      "pinyin": "Tā qùnián zài shìzhōngxīn mǎile yíchù búdòngchǎn.",
+      "meaning": {
+        "vi": "Năm ngoái anh ấy mua một bất động sản ở trung tâm thành phố.",
+        "en": "He bought a piece of real estate in the city center last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0303",
+    "hanzi": "不乏",
+    "pinyin": "bùfá",
+    "meaning": {
+      "vi": "không thiếu",
+      "en": "there is no lack of; not short of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个团队里不乏经验丰富的专家。",
+      "pinyin": "Zhège tuánduì lǐ bùfá jīngyàn fēngfù de zhuānjiā.",
+      "meaning": {
+        "vi": "Trong đội ngũ này không thiếu chuyên gia giàu kinh nghiệm.",
+        "en": "This team has no lack of experienced experts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0304",
+    "hanzi": "步伐",
+    "pinyin": "bùfá",
+    "meaning": {
+      "vi": "nhịp bước; bước đi; tiến độ",
+      "en": "pace; step; stride"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们必须加快改革和发展的步伐。",
+      "pinyin": "Wǒmen bìxū jiākuài gǎigé hé fāzhǎn de bùfá.",
+      "meaning": {
+        "vi": "Chúng ta phải đẩy nhanh nhịp độ cải cách và phát triển.",
+        "en": "We must speed up the pace of reform and development."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0305",
+    "hanzi": "不法",
+    "pinyin": "bùfǎ",
+    "meaning": {
+      "vi": "trái pháp luật; bất hợp pháp",
+      "en": "illegal; unlawful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方正在严厉打击各种不法行为。",
+      "pinyin": "Jǐngfāng zhèngzài yánlì dǎjī gèzhǒng bùfǎ xíngwéi.",
+      "meaning": {
+        "vi": "Cảnh sát đang trấn áp nghiêm khắc các hành vi trái pháp luật.",
+        "en": "The police are cracking down strictly on all kinds of illegal acts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0306",
+    "hanzi": "不妨",
+    "pinyin": "bùfáng",
+    "meaning": {
+      "vi": "chẳng ngại; có thể; cứ thử",
+      "en": "might as well; there is no harm in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果你有空，不妨去公园走一走。",
+      "pinyin": "Rúguǒ nǐ yǒukòng, bùfáng qù gōngyuán zǒuyizǒu.",
+      "meaning": {
+        "vi": "Nếu bạn rảnh, cứ ra công viên đi dạo một chút.",
+        "en": "If you are free, you might as well take a walk in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0307",
+    "hanzi": "不服",
+    "pinyin": "bùfú",
+    "meaning": {
+      "vi": "không phục; không cam chịu; không chấp nhận",
+      "en": "to refuse to accept; to be unconvinced"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他对这个比赛结果心里很不服。",
+      "pinyin": "Tā duì zhège bǐsài jiéguǒ xīnlǐ hěn bùfú.",
+      "meaning": {
+        "vi": "Trong lòng anh ấy rất không phục kết quả cuộc thi này.",
+        "en": "He feels very reluctant to accept the result of this match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0308",
+    "hanzi": "不敢当",
+    "pinyin": "bùgǎndāng",
+    "meaning": {
+      "vi": "không dám nhận (lời khiêm tốn)",
+      "en": "I don't deserve such praise; you flatter me"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "您太夸奖我了，我实在不敢当。",
+      "pinyin": "Nín tài kuājiǎng wǒ le, wǒ shízài bùgǎndāng.",
+      "meaning": {
+        "vi": "Ông khen quá lời rồi, tôi thực sự không dám nhận.",
+        "en": "You praise me too much; I really don't deserve it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0309",
+    "hanzi": "捕获",
+    "pinyin": "bǔhuò",
+    "meaning": {
+      "vi": "bắt được; thu giữ được",
+      "en": "to capture; to catch"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "渔民昨晚在海边捕获了一条大鱼。",
+      "pinyin": "Yúmín zuówǎn zài hǎibiān bǔhuòle yìtiáo dàyú.",
+      "meaning": {
+        "vi": "Tối qua ngư dân đã bắt được một con cá lớn ở ven biển.",
+        "en": "The fishermen caught a big fish by the sea last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0310",
+    "hanzi": "不及",
+    "pinyin": "bùjí",
+    "meaning": {
+      "vi": "không kịp; không bằng; kém hơn",
+      "en": "not in time; not as good as; inferior to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的中文水平还远不及姐姐。",
+      "pinyin": "Tā de Zhōngwén shuǐpíng hái yuǎn bùjí jiějie.",
+      "meaning": {
+        "vi": "Trình độ tiếng Trung của cậu ấy còn kém xa chị gái.",
+        "en": "His Chinese level is still far inferior to his older sister's."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0311",
+    "hanzi": "补给",
+    "pinyin": "bǔjǐ",
+    "meaning": {
+      "vi": "tiếp tế; cung ứng; nguồn tiếp tế",
+      "en": "to supply; to replenish; supplies"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "救援队迅速向山区运送补给物资。",
+      "pinyin": "Jiùyuánduì xùnsù xiàng shānqū yùnsòng bǔjǐ wùzī.",
+      "meaning": {
+        "vi": "Đội cứu hộ nhanh chóng vận chuyển vật tư tiếp tế đến vùng núi.",
+        "en": "The rescue team quickly transported supplies to the mountainous area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0312",
+    "hanzi": "部件",
+    "pinyin": "bùjiàn",
+    "meaning": {
+      "vi": "bộ phận; linh kiện",
+      "en": "component; part; assembly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这台机器的关键部件已经坏了。",
+      "pinyin": "Zhè tái jīqì de guānjiàn bùjiàn yǐjīng huài le.",
+      "meaning": {
+        "vi": "Linh kiện quan trọng của cỗ máy này đã hỏng rồi.",
+        "en": "A key component of this machine is already broken."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0313",
+    "hanzi": "不见得",
+    "pinyin": "bújiàndé",
+    "meaning": {
+      "vi": "chưa chắc; không hẳn",
+      "en": "not necessarily; not likely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "价格贵的东西不见得质量最好。",
+      "pinyin": "Jiàgé guì de dōngxi bújiàndé zhìliàng zuìhǎo.",
+      "meaning": {
+        "vi": "Đồ đắt tiền chưa chắc đã có chất lượng tốt nhất.",
+        "en": "Expensive things are not necessarily of the best quality."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0314",
+    "hanzi": "不假思索",
+    "pinyin": "bùjiǎ-sīsuǒ",
+    "meaning": {
+      "vi": "không cần suy nghĩ; buột miệng ngay",
+      "en": "without hesitation; without thinking twice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不假思索地答应了朋友的请求。",
+      "pinyin": "Tā bùjiǎ-sīsuǒ de dāyingle péngyou de qǐngqiú.",
+      "meaning": {
+        "vi": "Anh ấy đồng ý lời nhờ vả của bạn mà không cần suy nghĩ.",
+        "en": "He agreed to his friend's request without hesitation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0315",
+    "hanzi": "不解",
+    "pinyin": "bùjiě",
+    "meaning": {
+      "vi": "không hiểu; khó hiểu",
+      "en": "puzzled; to not understand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他突然离职的决定让人十分不解。",
+      "pinyin": "Tā tūrán lízhí de juédìng ràng rén shífēn bùjiě.",
+      "meaning": {
+        "vi": "Quyết định đột ngột nghỉ việc của anh ấy khiến mọi người rất khó hiểu.",
+        "en": "His sudden decision to resign left everyone very puzzled."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0316",
+    "hanzi": "不景气",
+    "pinyin": "bùjǐngqì",
+    "meaning": {
+      "vi": "suy thoái; trì trệ; không phát đạt",
+      "en": "sluggish; depressed; in a slump"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年这边的餐饮市场很不景气。",
+      "pinyin": "Jīnnián zhèbiān de cānyǐn shìchǎng hěn bùjǐngqì.",
+      "meaning": {
+        "vi": "Năm nay thị trường ăn uống ở đây rất trì trệ.",
+        "en": "The restaurant market here is in a deep slump this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0317",
+    "hanzi": "补救",
+    "pinyin": "bǔjiù",
+    "meaning": {
+      "vi": "khắc phục; cứu vãn; sửa chữa",
+      "en": "to remedy; to salvage; to make up for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发现错误后，我们要及时采取补救措施。",
+      "pinyin": "Fāxiàn cuòwù hòu, wǒmen yào jíshí cǎiqǔ bǔjiù cuòshī.",
+      "meaning": {
+        "vi": "Sau khi phát hiện sai sót, chúng ta cần kịp thời thực hiện biện pháp khắc phục.",
+        "en": "After finding an error, we must take remedial measures promptly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0318",
+    "hanzi": "布局",
+    "pinyin": "bùjú",
+    "meaning": {
+      "vi": "bố cục; sắp xếp tổng thể; bố trí",
+      "en": "layout; arrangement; to plan out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这间新办公室的布局非常合理。",
+      "pinyin": "Zhè jiān xīn bàngōngshì de bùjú fēicháng hélǐ.",
+      "meaning": {
+        "vi": "Bố cục của văn phòng mới này rất hợp lý.",
+        "en": "The layout of this new office is very reasonable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0319",
+    "hanzi": "不堪",
+    "pinyin": "bùkān",
+    "meaning": {
+      "vi": "không chịu nổi; khôn xiết; hết sức",
+      "en": "cannot bear; unbearable; utterly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那段往事痛苦得让人不堪回首。",
+      "pinyin": "Nà duàn wǎngshì tòngkǔ de ràng rén bùkān huíshǒu.",
+      "meaning": {
+        "vi": "Quãng chuyện cũ đó đau đớn đến mức không nỡ nhìn lại.",
+        "en": "That past memory is too painful to bear looking back on."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0320",
+    "hanzi": "不可或缺",
+    "pinyin": "bùkě-huòquē",
+    "meaning": {
+      "vi": "không thể thiếu",
+      "en": "indispensable; essential"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "水是人类生存不可或缺的资源。",
+      "pinyin": "Shuǐ shì rénlèi shēngcún bùkě-huòquē de zīyuán.",
+      "meaning": {
+        "vi": "Nước là tài nguyên không thể thiếu đối với sự sinh tồn của con người.",
+        "en": "Water is an indispensable resource for human survival."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0321",
+    "hanzi": "不可思议",
+    "pinyin": "bùkě-sīyì",
+    "meaning": {
+      "vi": "không thể tưởng tượng nổi; kỳ lạ khó tin",
+      "en": "inconceivable; unbelievable; astonishing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在一天内完成任务，真不可思议。",
+      "pinyin": "Tā zài yìtiān nèi wánchéng rènwu, zhēn bùkě-sīyì.",
+      "meaning": {
+        "vi": "Anh ấy hoàn thành nhiệm vụ chỉ trong một ngày, thật khó tin.",
+        "en": "He finished the task in one day; it's truly unbelievable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0322",
+    "hanzi": "不愧",
+    "pinyin": "búkuì",
+    "meaning": {
+      "vi": "xứng đáng; không hổ là",
+      "en": "worthy of; well deserving of the name"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不愧是全国最优秀的钢琴家。",
+      "pinyin": "Tā búkuì shì quánguó zuì yōuxiù de gāngqínjiā.",
+      "meaning": {
+        "vi": "Anh ấy quả không hổ là nghệ sĩ dương cầm xuất sắc nhất cả nước.",
+        "en": "He is truly worthy of being the nation's finest pianist."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0323",
+    "hanzi": "不力",
+    "pinyin": "búlì",
+    "meaning": {
+      "vi": "không hiệu quả; yếu kém; thiếu quyết liệt",
+      "en": "ineffective; lacking effort; inadequate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为管理不力，这个项目失败了。",
+      "pinyin": "Yīnwèi guǎnlǐ búlì, zhège xiàngmù shībài le.",
+      "meaning": {
+        "vi": "Vì quản lý yếu kém nên dự án này đã thất bại.",
+        "en": "Due to ineffective management, this project failed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0324",
+    "hanzi": "不了了之",
+    "pinyin": "bùliǎo-liǎozhī",
+    "meaning": {
+      "vi": "bỏ lửng; kết thúc mà không giải quyết",
+      "en": "to leave unfinished; to let drop without resolution"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那件事拖了半年，最后不了了之。",
+      "pinyin": "Nà jiàn shì tuōle bànnián, zuìhòu bùliǎo-liǎozhī.",
+      "meaning": {
+        "vi": "Việc đó kéo dài nửa năm, cuối cùng cũng bị bỏ lửng.",
+        "en": "That matter dragged on for half a year and ended up unresolved."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0325",
+    "hanzi": "不免",
+    "pinyin": "bùmiǎn",
+    "meaning": {
+      "vi": "khó tránh; không khỏi",
+      "en": "inevitably; cannot help but"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一个人出门在外，心里不免担心。",
+      "pinyin": "Yígè rén chūmén zàiwài, xīnlǐ bùmiǎn dānxīn.",
+      "meaning": {
+        "vi": "Ở bên ngoài một mình, trong lòng không khỏi lo lắng.",
+        "en": "Being away from home alone, one cannot help feeling worried."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0326",
+    "hanzi": "不妙",
+    "pinyin": "búmiào",
+    "meaning": {
+      "vi": "không ổn; xấu; bất lợi",
+      "en": "not good; unfavorable; ominous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天色突然变暗，看起来情况不妙。",
+      "pinyin": "Tiānsè tūrán biàn àn, kànqǐlái qíngkuàng búmiào.",
+      "meaning": {
+        "vi": "Trời đột nhiên tối sầm, xem ra tình hình không ổn rồi.",
+        "en": "The sky suddenly turned dark; things don't look good."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0327",
+    "hanzi": "不平",
+    "pinyin": "bùpíng",
+    "meaning": {
+      "vi": "bất công; bất bình; không bằng phẳng",
+      "en": "unfair; indignant; uneven"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到不平的事，他总是勇敢站出来。",
+      "pinyin": "Yùdào bùpíng de shì, tā zǒngshì yǒnggǎn zhàn chūlái.",
+      "meaning": {
+        "vi": "Gặp chuyện bất công, anh ấy luôn dũng cảm đứng ra.",
+        "en": "When facing injustice, he always steps forward bravely."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0328",
+    "hanzi": "不容",
+    "pinyin": "bùróng",
+    "meaning": {
+      "vi": "không cho phép; không thể",
+      "en": "to not tolerate; to allow no"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "食品安全问题绝对不容忽视。",
+      "pinyin": "Shípǐn ānquán wèntí juéduì bùróng hūshì.",
+      "meaning": {
+        "vi": "Vấn đề an toàn thực phẩm tuyệt đối không thể xem nhẹ.",
+        "en": "Food safety issues must never be ignored."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0329",
+    "hanzi": "步入",
+    "pinyin": "bùrù",
+    "meaning": {
+      "vi": "bước vào",
+      "en": "to step into; to enter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大学毕业后，他顺利步入了社会。",
+      "pinyin": "Dàxué bìyè hòu, tā shùnlì bùrùle shèhuì.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp đại học, anh ấy thuận lợi bước vào xã hội.",
+        "en": "After graduating from college, he smoothly entered society."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0330",
+    "hanzi": "哺乳",
+    "pinyin": "bǔrǔ",
+    "meaning": {
+      "vi": "cho bú; nuôi con bằng sữa mẹ",
+      "en": "to breastfeed; to nurse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "母亲正在安静地给孩子哺乳。",
+      "pinyin": "Mǔqīn zhèngzài ānjìng de gěi háizi bǔrǔ.",
+      "meaning": {
+        "vi": "Người mẹ đang lặng lẽ cho con bú.",
+        "en": "The mother is quietly breastfeeding her baby."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0331",
+    "hanzi": "不慎",
+    "pinyin": "búshèn",
+    "meaning": {
+      "vi": "sơ ý; bất cẩn; lỡ",
+      "en": "carelessly; inadvertently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他下楼梯时不慎扭伤了右脚。",
+      "pinyin": "Tā xià lóutī shí búshèn niǔshāngle yòujiǎo.",
+      "meaning": {
+        "vi": "Anh ấy bất cẩn trẹo chân phải khi đi xuống cầu thang.",
+        "en": "He carelessly sprained his right foot while going downstairs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0332",
+    "hanzi": "捕食",
+    "pinyin": "bǔshí",
+    "meaning": {
+      "vi": "săn mồi; bắt mồi",
+      "en": "to prey on; to hunt for food"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "猫头鹰通常在安静的夜晚出来捕食。",
+      "pinyin": "Māotóuyīng tōngcháng zài ānjìng de yèwǎn chūlái bǔshí.",
+      "meaning": {
+        "vi": "Cú mèo thường ra ngoài săn mồi vào ban đêm yên tĩnh.",
+        "en": "Owls usually come out to hunt during the quiet night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0333",
+    "hanzi": "部首",
+    "pinyin": "bùshǒu",
+    "meaning": {
+      "vi": "bộ thủ (chữ Hán)",
+      "en": "radical (of a Chinese character)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "查中文字典时，可以先找汉字的部首。",
+      "pinyin": "Chá Zhōngwén zìdiǎn shí, kěyǐ xiān zhǎo hànzì de bùshǒu.",
+      "meaning": {
+        "vi": "Khi tra từ điển tiếng Trung, bạn có thể tìm bộ thủ của chữ Hán trước.",
+        "en": "When looking up a Chinese dictionary, you can find the character's radical first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0334",
+    "hanzi": "部署",
+    "pinyin": "bùshǔ",
+    "meaning": {
+      "vi": "bố trí; triển khai; kế hoạch triển khai",
+      "en": "to deploy; to arrange; deployment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经理正在详细部署下个月的工作。",
+      "pinyin": "Jīnglǐ zhèngzài xiángxì bùshǔ xià gè yuè de gōngzuò.",
+      "meaning": {
+        "vi": "Quản lý đang triển khai chi tiết công việc của tháng tới.",
+        "en": "The manager is detailing the deployment of next month's work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0335",
+    "hanzi": "不惜",
+    "pinyin": "bùxī",
+    "meaning": {
+      "vi": "không tiếc; sẵn sàng trả giá",
+      "en": "to not hesitate to; to spare no"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了保护家人，他不惜付出一切。",
+      "pinyin": "Wèile bǎohù jiārén, tā bùxī fùchū yíqiè.",
+      "meaning": {
+        "vi": "Để bảo vệ gia đình, anh ấy không tiếc đánh đổi mọi thứ.",
+        "en": "To protect his family, he would spare nothing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0336",
+    "hanzi": "不下",
+    "pinyin": "búxià",
+    "meaning": {
+      "vi": "không dưới; ít nhất; không kém",
+      "en": "no less than; at least"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "参加今天活动的人数不下两百人。",
+      "pinyin": "Cānjiā jīntiān huódòng de rénshù búxià liǎngbǎi rén.",
+      "meaning": {
+        "vi": "Số người tham gia hoạt động hôm nay không dưới hai trăm người.",
+        "en": "No fewer than two hundred people attended today's event."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0337",
+    "hanzi": "不像话",
+    "pinyin": "búxiànghuà",
+    "meaning": {
+      "vi": "quá đáng; vô lý; không ra làm sao",
+      "en": "outrageous; absurd; unreasonable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你这样乱花钱，真是太不像话了。",
+      "pinyin": "Nǐ zhèyàng luàn huāqián, zhēnshì tài búxiànghuà le.",
+      "meaning": {
+        "vi": "Bạn tiêu tiền bừa bãi như vậy, thật quá đáng rồi.",
+        "en": "Spending money recklessly like that is truly outrageous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0338",
+    "hanzi": "不相上下",
+    "pinyin": "bùxiāng-shàngxià",
+    "meaning": {
+      "vi": "ngang tài ngang sức; tương đương nhau",
+      "en": "equally matched; on a par"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两支球队的实力几乎不相上下。",
+      "pinyin": "Zhè liǎng zhī qiúduì de shílì jīhū bùxiāng-shàngxià.",
+      "meaning": {
+        "vi": "Thực lực của hai đội bóng này gần như ngang tài ngang sức.",
+        "en": "The two teams are almost equally matched in strength."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0339",
+    "hanzi": "不肖",
+    "pinyin": "búxiào",
+    "meaning": {
+      "vi": "không xứng đáng; thoái hóa; hư hỏng",
+      "en": "unworthy; degenerate; good-for-nothing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人痛心自己有个不肖的孙子。",
+      "pinyin": "Lǎorén tòngxīn zìjǐ yǒu gè búxiào de sūnzi.",
+      "meaning": {
+        "vi": "Ông cụ đau lòng vì có một đứa cháu hư hỏng.",
+        "en": "The old man was heartbroken to have an unworthy grandson."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0340",
+    "hanzi": "不屑",
+    "pinyin": "búxiè",
+    "meaning": {
+      "vi": "khinh thường; không thèm",
+      "en": "to disdain; to think beneath one"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他对这种毫无根据的谣言不屑一顾。",
+      "pinyin": "Tā duì zhèzhǒng háowú gēnjù de yáoyán búxiè yígù.",
+      "meaning": {
+        "vi": "Anh ấy chẳng thèm để mắt tới tin đồn vô căn cứ kiểu này.",
+        "en": "He disdains to pay attention to such baseless rumors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0341",
+    "hanzi": "不懈",
+    "pinyin": "búxiè",
+    "meaning": {
+      "vi": "không ngừng; bền bỉ; kiên trì",
+      "en": "unremitting; tireless; persistent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过多年不懈努力，她终于成功了。",
+      "pinyin": "Jīngguò duōnián búxiè nǔlì, tā zhōngyú chénggōng le.",
+      "meaning": {
+        "vi": "Trải qua nhiều năm nỗ lực không ngừng, cô ấy cuối cùng đã thành công.",
+        "en": "After years of tireless effort, she finally succeeded."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0342",
+    "hanzi": "不言而喻",
+    "pinyin": "bùyán'éryù",
+    "meaning": {
+      "vi": "hiển nhiên; không cần nói cũng biết",
+      "en": "self-evident; goes without saying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "读书的重要性对每个人都不言而喻。",
+      "pinyin": "Dúshū de zhòngyàoxìng duì měi gè rén dōu bùyán'éryù.",
+      "meaning": {
+        "vi": "Tầm quan trọng của việc đọc sách với ai cũng là điều hiển nhiên.",
+        "en": "The importance of reading goes without saying for everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0343",
+    "hanzi": "不厌其烦",
+    "pinyin": "búyàn-qífán",
+    "meaning": {
+      "vi": "không ngại phiền; kiên nhẫn tỉ mỉ",
+      "en": "patiently; without minding the trouble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师不厌其烦地帮我们解答问题。",
+      "pinyin": "Lǎoshī búyàn-qífán de bāng wǒmen jiědá wèntí.",
+      "meaning": {
+        "vi": "Thầy giáo không ngại phiền hà giúp chúng tôi giải đáp thắc mắc.",
+        "en": "The teacher patiently helped us answer our questions without minding the trouble."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0344",
+    "hanzi": "不亚于",
+    "pinyin": "búyàyú",
+    "meaning": {
+      "vi": "không kém; không thua gì",
+      "en": "no less than; on a par with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的工作热情绝对不亚于年轻人。",
+      "pinyin": "Tā de gōngzuò rèqíng juéduì búyàyú niánqīngrén.",
+      "meaning": {
+        "vi": "Nhiệt huyết làm việc của bác ấy tuyệt đối không thua kém người trẻ.",
+        "en": "His enthusiasm for work is definitely no less than that of young people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0345",
+    "hanzi": "不翼而飞",
+    "pinyin": "búyì'érfēi",
+    "meaning": {
+      "vi": "biến mất không dấu vết; bỗng dưng mất tích",
+      "en": "to vanish without a trace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我刚放在桌上的钱包不翼而飞了。",
+      "pinyin": "Wǒ gāng fàngzài zhuōshàng de qiánbāo búyì'érfēi le.",
+      "meaning": {
+        "vi": "Cái ví tôi vừa đặt trên bàn đã biến mất không dấu vết.",
+        "en": "The wallet I just put on the table vanished without a trace."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0346",
+    "hanzi": "不亦乐乎",
+    "pinyin": "búyìlèhū",
+    "meaning": {
+      "vi": "rất vui vẻ; vô cùng; hết sức",
+      "en": "delightedly; to one's heart's content; extremely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们在雪地里玩得不亦乐乎。",
+      "pinyin": "Háizimen zài xuědì lǐ wán de búyìlèhū.",
+      "meaning": {
+        "vi": "Lũ trẻ chơi trên bãi tuyết vui vẻ vô cùng.",
+        "en": "The children played in the snow to their heart's content."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0347",
+    "hanzi": "不以为然",
+    "pinyin": "bùyǐwéirán",
+    "meaning": {
+      "vi": "không cho là đúng; tỏ ý không tán thành",
+      "en": "to disapprove; to think otherwise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听了这个建议，他显然不以为然。",
+      "pinyin": "Tīngle zhège jiànyì, tā xiǎnrán bùyǐwéirán.",
+      "meaning": {
+        "vi": "Nghe đề nghị này, rõ ràng anh ấy không cho là đúng.",
+        "en": "After hearing this suggestion, he clearly did not agree with it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0348",
+    "hanzi": "不由得",
+    "pinyin": "bùyóude",
+    "meaning": {
+      "vi": "không kìm được; bất giác",
+      "en": "cannot help (doing something); involuntarily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看到老照片，他不由得笑了起来。",
+      "pinyin": "Kàndào lǎo zhàopiàn, tā bùyóude xiàole qǐlái.",
+      "meaning": {
+        "vi": "Nhìn thấy bức ảnh cũ, anh ấy bất giác bật cười.",
+        "en": "Seeing the old photo, he couldn't help bursting into laughter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0349",
+    "hanzi": "不由自主",
+    "pinyin": "bùyóu-zìzhǔ",
+    "meaning": {
+      "vi": "không tự chủ được; vô thức",
+      "en": "involuntarily; unable to control oneself"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这首歌，我也不由自主地哼起来。",
+      "pinyin": "Tīngdào zhè shǒu gē, wǒ yě bùyóu-zìzhǔ de hēng qǐlái.",
+      "meaning": {
+        "vi": "Nghe bài hát này, tôi cũng không tự chủ được mà ngâm nga theo.",
+        "en": "Hearing this song, I involuntarily started humming along."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0350",
+    "hanzi": "哺育",
+    "pinyin": "bǔyù",
+    "meaning": {
+      "vi": "nuôi dưỡng; dưỡng dục",
+      "en": "to nurture; to feed; to bring up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "母亲用爱和耐心哺育着孩子长大。",
+      "pinyin": "Mǔqīn yòng ài hé nàixīn bǔyùzhe háizi zhǎngdà.",
+      "meaning": {
+        "vi": "Người mẹ dùng tình yêu và sự kiên nhẫn nuôi dưỡng con lớn lên.",
+        "en": "The mother nurtured her child as they grew up with love and patience."
+      }
+    }
+  }
+]

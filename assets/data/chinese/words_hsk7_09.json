@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0401",
+    "hanzi": "操心",
+    "pinyin": "cāoxīn",
+    "meaning": {
+      "vi": "lo lắng; bận tâm; để tâm lo liệu",
+      "en": "to worry about; to take trouble over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子都长大了，你不必太操心。",
+      "pinyin": "Háizi dōu zhǎngdà le, nǐ búbì tài cāoxīn.",
+      "meaning": {
+        "vi": "Con cái đều lớn cả rồi, bạn không cần phải quá lo lắng.",
+        "en": "The children are all grown up; you don't need to worry so much."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0402",
+    "hanzi": "草药",
+    "pinyin": "cǎoyào",
+    "meaning": {
+      "vi": "thảo dược; thuốc nam",
+      "en": "herbal medicine; medicinal herb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人经常上山去采一些新鲜草药。",
+      "pinyin": "Lǎorén jīngcháng shàngshān qù cǎi yìxiē xīnxiān cǎoyào.",
+      "meaning": {
+        "vi": "Ông cụ thường xuyên lên núi hái một ít thảo dược tươi.",
+        "en": "The old man often goes up the mountain to gather fresh herbs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0403",
+    "hanzi": "嘈杂",
+    "pinyin": "cáozá",
+    "meaning": {
+      "vi": "ồn ào; hỗn tạp; ầm ĩ",
+      "en": "noisy; clamorous; chaotic (sound)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "车站里人声嘈杂，很难听清广播。",
+      "pinyin": "Chēzhàn lǐ rénshēng cáozá, hěn nán tīngqīng guǎngbō.",
+      "meaning": {
+        "vi": "Trong nhà ga tiếng người ồn ào, rất khó nghe rõ loa thông báo.",
+        "en": "The crowd noise in the station was chaotic, making the announcements hard to hear."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0404",
+    "hanzi": "操纵",
+    "pinyin": "cāozòng",
+    "meaning": {
+      "vi": "điều khiển; thao túng",
+      "en": "to operate; to control; to manipulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律严禁任何人暗中操纵市场价格。",
+      "pinyin": "Fǎlǜ yánjìn rènhé rén ànzhōng cāozòng shìchǎng jiàgé.",
+      "meaning": {
+        "vi": "Pháp luật nghiêm cấm bất kỳ ai ngấm ngầm thao túng giá cả thị trường.",
+        "en": "The law strictly forbids anyone from secretly manipulating market prices."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0405",
+    "hanzi": "测定",
+    "pinyin": "cèdìng",
+    "meaning": {
+      "vi": "đo đạc; kiểm định; xác định bằng đo lường",
+      "en": "to measure; to determine; to test"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "研究人员正在测定这批水样的成分。",
+      "pinyin": "Yánjiū rényuán zhèngzài cèdìng zhè pī shuǐyàng de chéngfèn.",
+      "meaning": {
+        "vi": "Các nhà nghiên cứu đang kiểm định thành phần của loạt mẫu nước này.",
+        "en": "The researchers are determining the composition of these water samples."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0406",
+    "hanzi": "侧面",
+    "pinyin": "cèmiàn",
+    "meaning": {
+      "vi": "mặt bên; khía cạnh; gián tiếp",
+      "en": "side; aspect; indirectly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "从侧面看，这座建筑显得更加高大。",
+      "pinyin": "Cóng cèmiàn kàn, zhè zuò jiànzhù xiǎnde gèngjiā gāodà.",
+      "meaning": {
+        "vi": "Nhìn từ mặt bên, tòa kiến trúc này trông càng cao lớn hơn.",
+        "en": "Viewed from the side, this building appears even taller."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0407",
+    "hanzi": "蹭",
+    "pinyin": "cèng",
+    "meaning": {
+      "vi": "cọ; quẹt; đi ké; ăn ké",
+      "en": "to rub against; to graze; to freeload"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我的胳膊不小心在墙上蹭破了皮。",
+      "pinyin": "Wǒ de gēbo bù xiǎoxīn zài qiángshàng cèngpòle pí.",
+      "meaning": {
+        "vi": "Cánh tay tôi không cẩn thận cọ vào tường bị trầy da.",
+        "en": "I accidentally scraped my arm against the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0408",
+    "hanzi": "层出不穷",
+    "pinyin": "céngchū-bùqióng",
+    "meaning": {
+      "vi": "xuất hiện liên tục; nảy sinh không ngừng",
+      "en": "to emerge in an endless stream"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "近年来，各种智能产品层出不穷。",
+      "pinyin": "Jìnniánlái, gèzhǒng zhìnéng chǎnpǐn céngchū-bùqióng.",
+      "meaning": {
+        "vi": "Những năm gần đây, các sản phẩm thông minh xuất hiện liên tục.",
+        "en": "In recent years, various smart products have emerged endlessly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0409",
+    "hanzi": "测算",
+    "pinyin": "cèsuàn",
+    "meaning": {
+      "vi": "ước tính; tính toán sơ bộ",
+      "en": "to calculate; to estimate; to measure and compute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请先测算一下这个项目的总成本。",
+      "pinyin": "Qǐng xiān cèsuàn yíxià zhège xiàngmù de zǒng chéngběn.",
+      "meaning": {
+        "vi": "Vui lòng ước tính trước tổng chi phí của dự án này.",
+        "en": "Please estimate the total cost of this project first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0410",
+    "hanzi": "测验",
+    "pinyin": "cèyàn",
+    "meaning": {
+      "vi": "bài kiểm tra; kiểm tra; trắc nghiệm",
+      "en": "test; quiz; to test"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "明天上午老师要举行一次小测验。",
+      "pinyin": "Míngtiān shàngwǔ lǎoshī yào jǔxíng yícì xiǎo cèyàn.",
+      "meaning": {
+        "vi": "Sáng mai cô giáo sẽ tổ chức một bài kiểm tra nhỏ.",
+        "en": "Tomorrow morning the teacher will hold a short quiz."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0411",
+    "hanzi": "侧重",
+    "pinyin": "cèzhòng",
+    "meaning": {
+      "vi": "chú trọng; thiên về",
+      "en": "to lay particular emphasis on; to focus on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这门课程更加侧重实际的口语练习。",
+      "pinyin": "Zhè mén kèchéng gèngjiā cèzhòng shíjì de kǒuyǔ liànxí.",
+      "meaning": {
+        "vi": "Khóa học này chú trọng hơn vào việc luyện nói thực tế.",
+        "en": "This course places greater emphasis on practical speaking practice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0412",
+    "hanzi": "岔",
+    "pinyin": "chà",
+    "meaning": {
+      "vi": "nhánh rẽ; ngã rẽ; rẽ; làm gián đoạn",
+      "en": "branch; fork (in a road); to diverge; to interrupt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在前面的岔路口往右边转吧。",
+      "pinyin": "Wǒmen zài qiánmiàn de chàlùkǒu wǎng yòubiān zhuǎn ba.",
+      "meaning": {
+        "vi": "Chúng ta rẽ phải ở ngã rẽ phía trước nhé.",
+        "en": "Let's turn right at the fork in the road ahead."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0413",
+    "hanzi": "查处",
+    "pinyin": "cháchǔ",
+    "meaning": {
+      "vi": "điều tra và xử lý",
+      "en": "to investigate and deal with (a violation)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有关部门依法查处了这家违法工厂。",
+      "pinyin": "Yǒuguān bùmén yīfǎ cháchǔle zhè jiā wéifǎ gōngchǎng.",
+      "meaning": {
+        "vi": "Cơ quan chức năng đã điều tra và xử lý nhà máy vi phạm này theo pháp luật.",
+        "en": "The relevant authorities investigated and penalized this illegal factory according to law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0414",
+    "hanzi": "差错",
+    "pinyin": "chācuò",
+    "meaning": {
+      "vi": "sai sót; nhầm lẫn",
+      "en": "mistake; error; slip-up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做财务工作必须认真，不能出差错。",
+      "pinyin": "Zuò cáiwù gōngzuò bìxū rènzhēn, bù néng chū chācuò.",
+      "meaning": {
+        "vi": "Làm công việc tài chính phải cẩn thận, không được để xảy ra sai sót.",
+        "en": "Financial work must be done carefully without making mistakes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0415",
+    "hanzi": "差额",
+    "pinyin": "chā'é",
+    "meaning": {
+      "vi": "chênh lệch; số tiền chênh lệch",
+      "en": "difference; balance; margin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这笔差额会由公司财务部门补上。",
+      "pinyin": "Zhè bǐ chā'é huì yóu gōngsī cáiwù bùmén bǔshàng.",
+      "meaning": {
+        "vi": "Khoản chênh lệch này sẽ do bộ phận tài chính của công ty bù vào.",
+        "en": "This difference will be covered by the company's finance department."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0416",
+    "hanzi": "查获",
+    "pinyin": "cháhuò",
+    "meaning": {
+      "vi": "phát hiện và thu giữ; bắt giữ",
+      "en": "to track down and seize; to uncover and arrest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海关人员在机场查获了一批违禁品。",
+      "pinyin": "Hǎiguān rényuán zài jīchǎng cháhuòle yìpī wéijìnpǐn.",
+      "meaning": {
+        "vi": "Nhân viên hải quan đã phát hiện và thu giữ một lô hàng cấm tại sân bay.",
+        "en": "Customs officers seized a batch of contraband at the airport."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0417",
+    "hanzi": "拆迁",
+    "pinyin": "chāiqiān",
+    "meaning": {
+      "vi": "phá dỡ và di dời; giải tỏa",
+      "en": "to demolish and relocate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片老房子明年要进行拆迁改造。",
+      "pinyin": "Zhè piàn lǎo fángzi míngnián yào jìnxíng chāiqiān gǎizào.",
+      "meaning": {
+        "vi": "Khu nhà cũ này sang năm sẽ tiến hành giải tỏa cải tạo.",
+        "en": "This area of old houses will undergo demolition and renovation next year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0418",
+    "hanzi": "柴油",
+    "pinyin": "cháiyóu",
+    "meaning": {
+      "vi": "dầu diesel",
+      "en": "diesel oil; diesel fuel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这辆大货车需要加满柴油才能上路。",
+      "pinyin": "Zhè liàng dà huòchē xūyào jiāmǎn cháiyóu cáinéng shànglù.",
+      "meaning": {
+        "vi": "Chiếc xe tải lớn này cần đổ đầy dầu diesel mới có thể lên đường.",
+        "en": "This big truck needs to be filled with diesel before hitting the road."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0419",
+    "hanzi": "察觉",
+    "pinyin": "chájué",
+    "meaning": {
+      "vi": "nhận ra; phát giác",
+      "en": "to notice; to become aware of; to detect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他很快察觉到房间里的气氛不对。",
+      "pinyin": "Tā hěn kuài chájuédào fángjiān lǐ de qìfēn búduì.",
+      "meaning": {
+        "vi": "Anh ấy nhanh chóng nhận ra bầu không khí trong phòng không ổn.",
+        "en": "He quickly noticed that something was off with the atmosphere in the room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0420",
+    "hanzi": "察看",
+    "pinyin": "chákàn",
+    "meaning": {
+      "vi": "xem xét; kiểm tra tại chỗ",
+      "en": "to inspect; to examine on site"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工程师到现场察看设备受损情况。",
+      "pinyin": "Gōngchéngshī dào xiànchǎng chákàn shèbèi shòusǔn qíngkuàng.",
+      "meaning": {
+        "vi": "Kỹ sư đến hiện trường kiểm tra tình trạng hư hỏng của thiết bị.",
+        "en": "The engineer went to the site to inspect the damage to the equipment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0421",
+    "hanzi": "查明",
+    "pinyin": "chámíng",
+    "meaning": {
+      "vi": "điều tra làm rõ; xác minh",
+      "en": "to find out; to ascertain; to verify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方已经查明了这起事故的原因。",
+      "pinyin": "Jǐngfāng yǐjīng chámíngle zhè qǐ shìgù de yuányīn.",
+      "meaning": {
+        "vi": "Cảnh sát đã điều tra làm rõ nguyên nhân của vụ tai nạn này.",
+        "en": "The police have already ascertained the cause of this accident."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0422",
+    "hanzi": "馋",
+    "pinyin": "chán",
+    "meaning": {
+      "vi": "thèm ăn; thèm",
+      "en": "gluttonous; greedy for food; craving"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "闻到烤鸭的香味，他馋得流口水。",
+      "pinyin": "Wéndào kǎoyā de xiāngwèi, tā chán de liú kǒushuǐ.",
+      "meaning": {
+        "vi": "Ngửi thấy mùi vịt quay thơm phức, cậu ấy thèm đến chảy nước miếng.",
+        "en": "Smelling the aroma of roast duck, his mouth watered with craving."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0423",
+    "hanzi": "缠",
+    "pinyin": "chán",
+    "meaning": {
+      "vi": "quấn; dây dưa; quấy rầy",
+      "en": "to wind; to wrap; to pester"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小猫把毛线缠得乱七八糟。",
+      "pinyin": "Xiǎomāo bǎ máoxiàn chán de luànqībāzāo.",
+      "meaning": {
+        "vi": "Con mèo nhỏ quấn cuộn len rối tung cả lên.",
+        "en": "The kitten tangled the yarn into a complete mess."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0424",
+    "hanzi": "铲",
+    "pinyin": "chǎn",
+    "meaning": {
+      "vi": "cái xẻng; xúc; dọn; diệt trừ",
+      "en": "shovel; to shovel; to root out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下雪后，大家一起铲门前的积雪。",
+      "pinyin": "Xiàxuě hòu, dàjiā yìqǐ chǎn ménqián de jīxuě.",
+      "meaning": {
+        "vi": "Sau khi tuyết rơi, mọi người cùng nhau xúc tuyết đọng trước cửa.",
+        "en": "After it snowed, everyone shoveled the snow in front of the door together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0425",
+    "hanzi": "掺",
+    "pinyin": "chān",
+    "meaning": {
+      "vi": "pha trộn; trộn lẫn",
+      "en": "to mix in; to mingle; to adulterate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这杯牛奶的味道不对，好像掺了水。",
+      "pinyin": "Zhè bēi niúnǎi de wèidào búduì, hǎoxiàng chānle shuǐ.",
+      "meaning": {
+        "vi": "Cốc sữa này có vị lạ, hình như bị pha nước.",
+        "en": "This glass of milk tastes off, as if water was mixed into it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0426",
+    "hanzi": "搀",
+    "pinyin": "chān",
+    "meaning": {
+      "vi": "dìu; đỡ",
+      "en": "to support by the arm; to help walk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他小心地搀着奶奶慢慢走下楼梯。",
+      "pinyin": "Tā xiǎoxīn de chānzhe nǎinai mànmàn zǒuxià lóutī.",
+      "meaning": {
+        "vi": "Cậu ấy cẩn thận dìu bà từ từ đi xuống cầu thang.",
+        "en": "He carefully supported his grandmother as she walked slowly downstairs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0427",
+    "hanzi": "刹那",
+    "pinyin": "chànà",
+    "meaning": {
+      "vi": "khoảnh khắc; giây lát",
+      "en": "instant; split second"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "闪电在刹那间照亮了整个夜空。",
+      "pinyin": "Shǎndiàn zài chànà jiān zhàoliàngle zhěnggè yèkōng.",
+      "meaning": {
+        "vi": "Tia chớp chiếu sáng cả bầu trời đêm trong khoảnh khắc.",
+        "en": "Lightning lit up the entire night sky in an instant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0428",
+    "hanzi": "颤抖",
+    "pinyin": "chàndǒu",
+    "meaning": {
+      "vi": "run rẩy; rung lên",
+      "en": "to tremble; to shiver; to shake"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气太冷了，他的双手不停颤抖。",
+      "pinyin": "Tiānqì tài lěng le, tā de shuāngshǒu bùtíng chàndǒu.",
+      "meaning": {
+        "vi": "Trời lạnh quá, hai bàn tay anh ấy run rẩy không ngừng.",
+        "en": "It was so cold that his hands kept trembling."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0429",
+    "hanzi": "倡导",
+    "pinyin": "chàngdǎo",
+    "meaning": {
+      "vi": "khởi xướng; cổ vũ; đề xướng",
+      "en": "to advocate; to promote; to initiate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校一直倡导绿色环保的生活方式。",
+      "pinyin": "Xuéxiào yìzhí chàngdǎo lǜsè huánbǎo de shēnghuó fāngshì.",
+      "meaning": {
+        "vi": "Nhà trường luôn khởi xướng lối sống xanh và bảo vệ môi trường.",
+        "en": "The school has always advocated an eco-friendly lifestyle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0430",
+    "hanzi": "偿还",
+    "pinyin": "chánghuán",
+    "meaning": {
+      "vi": "hoàn trả; đền trả; trả nợ",
+      "en": "to repay; to pay back"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他努力工作，按时偿还银行贷款。",
+      "pinyin": "Tā nǔlì gōngzuò, ànshí chánghuán yínháng dàikuǎn.",
+      "meaning": {
+        "vi": "Anh ấy làm việc chăm chỉ, trả khoản vay ngân hàng đúng hạn.",
+        "en": "He worked hard to repay his bank loan on time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0431",
+    "hanzi": "敞开",
+    "pinyin": "chǎngkāi",
+    "meaning": {
+      "vi": "mở toang; rộng mở; thoải mái",
+      "en": "to open wide; to throw open"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气真好，快把窗户都敞开吧。",
+      "pinyin": "Tiānqì zhēn hǎo, kuài bǎ chuānghu dōu chǎngkāi ba.",
+      "meaning": {
+        "vi": "Thời tiết đẹp thật, mau mở toang hết cửa sổ ra đi.",
+        "en": "The weather is great; quickly open all the windows wide."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0432",
+    "hanzi": "猖狂",
+    "pinyin": "chāngkuáng",
+    "meaning": {
+      "vi": "hung hăng; điên cuồng; ngông cuồng",
+      "en": "rampant; unbridled; ferocious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方绝不会允许诈骗行为如此猖狂。",
+      "pinyin": "Jǐngfāng jué búhuì yǔnxǔ zhàpiàn xíngwéi rúcǐ chāngkuáng.",
+      "meaning": {
+        "vi": "Cảnh sát tuyệt đối không cho phép hành vi lừa đảo lộng hành như vậy.",
+        "en": "The police will never allow fraud to run so rampant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0433",
+    "hanzi": "常理",
+    "pinyin": "chánglǐ",
+    "meaning": {
+      "vi": "lẽ thường; lý lẽ thông thường",
+      "en": "common sense; normal logic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的做法完全不符合常理。",
+      "pinyin": "Tā de zuòfǎ wánquán bù fúhé chánglǐ.",
+      "meaning": {
+        "vi": "Cách làm của anh ấy hoàn toàn không hợp lẽ thường.",
+        "en": "His approach goes completely against common sense."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0434",
+    "hanzi": "唱片",
+    "pinyin": "chàngpiàn",
+    "meaning": {
+      "vi": "đĩa nhạc; đĩa hát",
+      "en": "vinyl record; music record; album"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷收藏了很多珍贵的老唱片。",
+      "pinyin": "Yéye shōucángle hěn duō zhēnguì de lǎo chàngpiàn.",
+      "meaning": {
+        "vi": "Ông nội sưu tầm được rất nhiều đĩa nhạc cũ quý giá.",
+        "en": "Grandpa collected many precious old records."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0435",
+    "hanzi": "长期以来",
+    "pinyin": "chángqī yǐlái",
+    "meaning": {
+      "vi": "từ lâu đến nay; trong thời gian dài",
+      "en": "for a long time; over the long term"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期以来，他一直坚持每天跑步。",
+      "pinyin": "Chángqī yǐlái, tā yìzhí jiānchí měitiān pǎobù.",
+      "meaning": {
+        "vi": "Từ lâu nay, anh ấy vẫn kiên trì chạy bộ mỗi ngày.",
+        "en": "For a long time, he has insisted on running every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0436",
+    "hanzi": "常人",
+    "pinyin": "chángrén",
+    "meaning": {
+      "vi": "người bình thường",
+      "en": "ordinary person; average person"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的记忆力远远超出常人。",
+      "pinyin": "Tā de jìyìlì yuǎnyuǎn chāochū chángrén.",
+      "meaning": {
+        "vi": "Trí nhớ của cậu ấy vượt xa người bình thường.",
+        "en": "His memory far surpasses that of an ordinary person."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0437",
+    "hanzi": "昌盛",
+    "pinyin": "chāngshèng",
+    "meaning": {
+      "vi": "phồn thịnh; hưng thịnh",
+      "en": "prosperous; flourishing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都祝愿国家越来越繁荣昌盛。",
+      "pinyin": "Dàjiā dōu zhùyuàn guójiā yuèláiyuè fánróng chāngshèng.",
+      "meaning": {
+        "vi": "Mọi người đều chúc đất nước ngày càng phồn vinh hưng thịnh.",
+        "en": "Everyone wishes for the country to grow increasingly prosperous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0438",
+    "hanzi": "常态",
+    "pinyin": "chángtài",
+    "meaning": {
+      "vi": "trạng thái bình thường; điều thường thấy",
+      "en": "normal state; the norm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在居家办公已经成为一种常态。",
+      "pinyin": "Xiànzài jūjiā bàngōng yǐjīng chéngwéi yìzhǒng chángtài.",
+      "meaning": {
+        "vi": "Hiện nay làm việc tại nhà đã trở thành một điều bình thường.",
+        "en": "Working from home has now become a norm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0439",
+    "hanzi": "畅谈",
+    "pinyin": "chàngtán",
+    "meaning": {
+      "vi": "trò chuyện thoải mái; hàn huyên sôi nổi",
+      "en": "to talk freely; to chat enthusiastically"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两位老朋友喝着茶畅谈过去的事。",
+      "pinyin": "Liǎng wèi lǎo péngyou hēzhe chá chàngtán guòqù de shì.",
+      "meaning": {
+        "vi": "Hai người bạn cũ vừa uống trà vừa trò chuyện thoải mái về chuyện xưa.",
+        "en": "The two old friends chatted freely about the past over tea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0440",
+    "hanzi": "长效",
+    "pinyin": "chángxiào",
+    "meaning": {
+      "vi": "hiệu quả lâu dài; tác dụng dài hạn",
+      "en": "long-acting; long-term (effect)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们需要建立一套长效管理机制。",
+      "pinyin": "Wǒmen xūyào jiànlì yítào chángxiào guǎnlǐ jīzhì.",
+      "meaning": {
+        "vi": "Chúng ta cần xây dựng một cơ chế quản lý có hiệu quả lâu dài.",
+        "en": "We need to establish a long-term management mechanism."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0441",
+    "hanzi": "倡议",
+    "pinyin": "chàngyì",
+    "meaning": {
+      "vi": "đề xướng; sáng kiến; kiến nghị",
+      "en": "initiative; proposal; to propose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "社区发出了垃圾分类的倡议。",
+      "pinyin": "Shèqū fāchūle lājī fēnlèi de chàngyì.",
+      "meaning": {
+        "vi": "Khu dân cư đã đưa ra sáng kiến phân loại rác.",
+        "en": "The community launched an initiative for waste sorting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0442",
+    "hanzi": "长征",
+    "pinyin": "chángzhēng",
+    "meaning": {
+      "vi": "cuộc trường chinh; hành trình dài gian khổ",
+      "en": "long march; arduous long journey"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这段艰难的历程就像一次人生长征。",
+      "pinyin": "Zhè duàn jiānnán de lìchéng jiù xiàng yícì rénshēng chángzhēng.",
+      "meaning": {
+        "vi": "Chặng đường gian nan này giống như một cuộc trường chinh của đời người.",
+        "en": "This difficult journey is like a long march in life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0443",
+    "hanzi": "长足",
+    "pinyin": "chángzú",
+    "meaning": {
+      "vi": "vượt bậc; tiến bộ lớn",
+      "en": "great; remarkable; by leaps and bounds"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这几年，当地教育取得了长足进步。",
+      "pinyin": "Zhè jǐ nián, dāngdì jiàoyù qǔdéle chángzú jìnbù.",
+      "meaning": {
+        "vi": "Mấy năm nay, giáo dục địa phương đã đạt được bước tiến vượt bậc.",
+        "en": "In recent years, local education has made remarkable progress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0444",
+    "hanzi": "产权",
+    "pinyin": "chǎnquán",
+    "meaning": {
+      "vi": "quyền sở hữu tài sản",
+      "en": "property rights; ownership"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律明确规定要保护个人产权。",
+      "pinyin": "Fǎlǜ míngquè guīdìng yào bǎohù gèrén chǎnquán.",
+      "meaning": {
+        "vi": "Pháp luật quy định rõ ràng phải bảo vệ quyền sở hữu tài sản cá nhân.",
+        "en": "The law clearly stipulates that personal property rights must be protected."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0445",
+    "hanzi": "缠绕",
+    "pinyin": "chánrào",
+    "meaning": {
+      "vi": "quấn quanh; vướng víu",
+      "en": "to twine around; to wrap around; to entangle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "绿色的藤蔓紧紧缠绕在墙上。",
+      "pinyin": "Lǜsè de téngwàn jǐnjǐn chánrào zài qiángshàng.",
+      "meaning": {
+        "vi": "Những dây leo xanh quấn chặt trên bức tường.",
+        "en": "Green vines twined tightly around the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0446",
+    "hanzi": "阐释",
+    "pinyin": "chǎnshì",
+    "meaning": {
+      "vi": "giải thích rõ; diễn giải (học thuật)",
+      "en": "to interpret; to elucidate; to expound"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "教授深入阐释了这个理论的核心含义。",
+      "pinyin": "Jiàoshòu shēnrù chǎnshìle zhège lǐlùn de héxīn hányì.",
+      "meaning": {
+        "vi": "Giáo sư đã giải thích sâu sắc ý nghĩa cốt lõi của lý thuyết này.",
+        "en": "The professor thoroughly elucidated the core meaning of this theory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0447",
+    "hanzi": "阐述",
+    "pinyin": "chǎnshù",
+    "meaning": {
+      "vi": "trình bày rõ ràng; diễn đạt có hệ thống",
+      "en": "to expound; to elaborate on; to state clearly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在会上清楚地阐述了自己的观点。",
+      "pinyin": "Tā zài huìshàng qīngchu de chǎnshùle zìjǐ de guāndiǎn.",
+      "meaning": {
+        "vi": "Trong cuộc họp, anh ấy đã trình bày rõ ràng quan điểm của mình.",
+        "en": "He clearly elaborated on his viewpoint at the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0448",
+    "hanzi": "产物",
+    "pinyin": "chǎnwù",
+    "meaning": {
+      "vi": "sản phẩm; kết quả tạo ra",
+      "en": "product; outcome; result"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "互联网是现代科技发展的产物。",
+      "pinyin": "Hùliánwǎng shì xiàndài kējì fāzhǎn de chǎnwù.",
+      "meaning": {
+        "vi": "Internet là sản phẩm của sự phát triển khoa học công nghệ hiện đại.",
+        "en": "The internet is a product of the development of modern technology."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0449",
+    "hanzi": "产业链",
+    "pinyin": "chǎnyèliàn",
+    "meaning": {
+      "vi": "chuỗi ngành; chuỗi công nghiệp",
+      "en": "industrial chain; industry supply chain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市已经形成了完整的产业链。",
+      "pinyin": "Zhè zuò chéngshì yǐjīng xíngchéngle wánzhěng de chǎnyèliàn.",
+      "meaning": {
+        "vi": "Thành phố này đã hình thành chuỗi công nghiệp hoàn chỉnh.",
+        "en": "This city has already formed a complete industrial chain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0450",
+    "hanzi": "产值",
+    "pinyin": "chǎnzhí",
+    "meaning": {
+      "vi": "giá trị sản lượng",
+      "en": "output value; production value"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家工厂今年的工业产值增长了。",
+      "pinyin": "Zhè jiā gōngchǎng jīnnián de gōngyè chǎnzhí zēngzhǎng le.",
+      "meaning": {
+        "vi": "Giá trị sản lượng công nghiệp năm nay của nhà máy này đã tăng lên.",
+        "en": "This factory's industrial output value grew this year."
+      }
+    }
+  }
+]

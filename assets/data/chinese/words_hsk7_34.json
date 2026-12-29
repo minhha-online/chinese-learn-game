@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1651",
+    "hanzi": "贺信",
+    "pinyin": "hèxìn",
+    "meaning": {
+      "vi": "thư chúc mừng",
+      "en": "congratulatory letter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "校长给获奖学生发了一封贺信。",
+      "pinyin": "Xiàozhǎng gěi huòjiǎng xuésheng fā le yì fēng hèxìn.",
+      "meaning": {
+        "vi": "Hiệu trưởng đã gửi một bức thư chúc mừng cho học sinh đạt giải.",
+        "en": "The principal sent a congratulatory letter to the award-winning student."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1652",
+    "hanzi": "合约",
+    "pinyin": "héyuē",
+    "meaning": {
+      "vi": "hợp đồng; khế ước",
+      "en": "contract; agreement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方昨天正式签订了合作合约。",
+      "pinyin": "Shuāngfāng zuótiān zhèngshì qiāndìng le hézuò héyuē.",
+      "meaning": {
+        "vi": "Hai bên hôm qua đã chính thức ký kết hợp đồng hợp tác.",
+        "en": "Both sides formally signed the cooperation contract yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1653",
+    "hanzi": "何止",
+    "pinyin": "hézhǐ",
+    "meaning": {
+      "vi": "đâu chỉ; không chỉ",
+      "en": "far more than; not only"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他来中国何止一次，早就很熟悉了。",
+      "pinyin": "Tā lái Zhōngguó hézhǐ yí cì, zǎo jiù hěn shúxi le.",
+      "meaning": {
+        "vi": "Anh ấy đến Trung Quốc đâu chỉ một lần, từ lâu đã rất quen thuộc rồi.",
+        "en": "He has been to China far more than once and has long been familiar with it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1654",
+    "hanzi": "合资",
+    "pinyin": "hézī",
+    "meaning": {
+      "vi": "liên doanh; góp vốn chung",
+      "en": "joint venture; to pool capital"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家汽车厂是两国合资建成的。",
+      "pinyin": "Zhè jiā qìchēchǎng shì liǎng guó hézī jiànchéng de.",
+      "meaning": {
+        "vi": "Nhà máy ô tô này do hai nước liên doanh xây dựng nên.",
+        "en": "This car factory was built as a joint venture between the two countries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1655",
+    "hanzi": "哄",
+    "pinyin": "hǒng",
+    "meaning": {
+      "vi": "dỗ dành; lừa gạt; đùa vui",
+      "en": "to coax; to deceive; to humor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈正在轻声哄孩子睡觉。",
+      "pinyin": "Māma zhèngzài qīngshēng hǒng háizi shuìjiào.",
+      "meaning": {
+        "vi": "Mẹ đang khẽ khàng dỗ con đi ngủ.",
+        "en": "Mom is softly coaxing the child to sleep."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1656",
+    "hanzi": "轰",
+    "pinyin": "hōng",
+    "meaning": {
+      "vi": "ầm (tiếng nổ lớn); oanh kích; xua đuổi",
+      "en": "boom; rumble; to bomb; to drive away"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "窗外轰的一声打了个响雷。",
+      "pinyin": "Chuāngwài hōng de yì shēng dǎ le ge xiǎngléi.",
+      "meaning": {
+        "vi": "Ngoài cửa sổ vang lên một tiếng sấm nổ ầm.",
+        "en": "Outside the window, a loud thunderclap boomed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1657",
+    "hanzi": "烘",
+    "pinyin": "hōng",
+    "meaning": {
+      "vi": "sấy; hong khô; nướng bằng nhiệt",
+      "en": "to dry or warm over heat; to bake"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她坐在炉火旁烘湿了的手套。",
+      "pinyin": "Tā zuò zài lúhuǒ páng hōng shī le de shǒutào.",
+      "meaning": {
+        "vi": "Cô ấy ngồi cạnh bếp lửa hong khô đôi găng tay bị ướt.",
+        "en": "She sat by the stove warming and drying her wet gloves."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1658",
+    "hanzi": "烘焙",
+    "pinyin": "hōngbèi",
+    "meaning": {
+      "vi": "làm bánh; nướng bánh; rang (cà phê, trà)",
+      "en": "to bake; to roast (coffee, tea)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "姐姐周末去上了烘焙课程。",
+      "pinyin": "Jiějie zhōumò qù shàng le hōngbèi kèchéng.",
+      "meaning": {
+        "vi": "Chị gái cuối tuần đã đi học lớp làm bánh.",
+        "en": "My older sister went to a baking class on the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1659",
+    "hanzi": "轰动",
+    "pinyin": "hōngdòng",
+    "meaning": {
+      "vi": "gây chấn động; gây xôn xao",
+      "en": "to cause a sensation; sensational"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影上映后引起了轰动。",
+      "pinyin": "Zhè bù diànyǐng shàngyìng hòu yǐnqǐ le hōngdòng.",
+      "meaning": {
+        "vi": "Bộ phim này sau khi ra rạp đã gây chấn động.",
+        "en": "This movie caused a sensation after its release."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1660",
+    "hanzi": "烘干",
+    "pinyin": "hōnggān",
+    "meaning": {
+      "vi": "sấy khô",
+      "en": "to dry with heat; to tumble dry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阴雨天只能用机器把衣服烘干。",
+      "pinyin": "Yīnyǔtiān zhǐ néng yòng jīqì bǎ yīfu hōnggān.",
+      "meaning": {
+        "vi": "Ngày mưa âm u chỉ có thể dùng máy sấy khô quần áo.",
+        "en": "On rainy days, you can only use a machine to dry the clothes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1661",
+    "hanzi": "宏观",
+    "pinyin": "hóngguān",
+    "meaning": {
+      "vi": "vĩ mô",
+      "en": "macro; macroscopic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "分析问题不能只看局部，要看宏观。",
+      "pinyin": "Fēnxī wèntí bù néng zhǐ kàn júbù, yào kàn hóngguān.",
+      "meaning": {
+        "vi": "Phân tích vấn đề không thể chỉ nhìn cục bộ, phải nhìn ở tầm vĩ mô.",
+        "en": "When analyzing problems, one cannot only look at the parts but must take a macro view."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1662",
+    "hanzi": "红火",
+    "pinyin": "hónghuo",
+    "meaning": {
+      "vi": "phát đạt; nhộn nhịp; đỏ rực",
+      "en": "thriving; bustling; fiery red"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条街上的餐馆生意很红火。",
+      "pinyin": "Zhè tiáo jiē shang de cānguǎn shēngyi hěn hónghuo.",
+      "meaning": {
+        "vi": "Việc buôn bán của quán ăn trên con phố này rất phát đạt.",
+        "en": "The restaurants on this street are doing thriving business."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1663",
+    "hanzi": "红利",
+    "pinyin": "hónglì",
+    "meaning": {
+      "vi": "cổ tức; lợi ích (từ chính sách, xu thế)",
+      "en": "dividend; bonus; benefit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司年底给员工发了不少红利。",
+      "pinyin": "Gōngsī niándǐ gěi yuángōng fā le bùshǎo hónglì.",
+      "meaning": {
+        "vi": "Cuối năm công ty đã chia cho nhân viên không ít cổ tức.",
+        "en": "The company distributed generous dividends to employees at year-end."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1664",
+    "hanzi": "洪亮",
+    "pinyin": "hóngliàng",
+    "meaning": {
+      "vi": "vang dội; to rõ",
+      "en": "loud and clear; resonant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老教授讲话的声音非常洪亮。",
+      "pinyin": "Lǎo jiàoshòu jiǎnghuà de shēngyīn fēicháng hóngliàng.",
+      "meaning": {
+        "vi": "Giọng nói khi giảng bài của vị giáo sư già rất vang dội.",
+        "en": "The old professor speaks in a very loud and resonant voice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1665",
+    "hanzi": "红扑扑",
+    "pinyin": "hóngpūpū",
+    "meaning": {
+      "vi": "hồng hồng; đỏ hây (gương mặt)",
+      "en": "rosy; flushed (of cheeks or face)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冷风吹过，孩子的脸红扑扑的。",
+      "pinyin": "Lěngfēng chuī guò, háizi de liǎn hóngpūpū de.",
+      "meaning": {
+        "vi": "Gió lạnh thổi qua, khuôn mặt đứa trẻ đỏ hây hây.",
+        "en": "With the cold wind blowing, the child's cheeks turned rosy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1666",
+    "hanzi": "红润",
+    "pinyin": "hóngrùn",
+    "meaning": {
+      "vi": "hồng hào; tươi tắn",
+      "en": "rosy; glowing with health"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坚持锻炼后，他的脸色红润多了。",
+      "pinyin": "Jiānchí duànliàn hòu, tā de liǎnsè hóngrùn duō le.",
+      "meaning": {
+        "vi": "Sau khi kiên trì tập luyện, sắc mặt anh ấy hồng hào hơn nhiều.",
+        "en": "After sticking to exercise, his complexion looks much rosier."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1667",
+    "hanzi": "红薯",
+    "pinyin": "hóngshǔ",
+    "meaning": {
+      "vi": "khoai lang",
+      "en": "sweet potato"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天在街角买个烤红薯真暖和。",
+      "pinyin": "Dōngtiān zài jiējiǎo mǎi ge kǎo hóngshǔ zhēn nuǎnhuo.",
+      "meaning": {
+        "vi": "Mùa đông mua một củ khoai lang nướng ở góc phố thật ấm áp.",
+        "en": "Buying a roasted sweet potato on the street corner in winter feels so warm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1668",
+    "hanzi": "哄堂大笑",
+    "pinyin": "hōngtáng-dàxiào",
+    "meaning": {
+      "vi": "cười ầm cả hội trường; cười vang",
+      "en": "the whole room bursts into laughter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的笑话逗得大家哄堂大笑。",
+      "pinyin": "Tā de xiàohua dòu de dàjiā hōngtáng-dàxiào.",
+      "meaning": {
+        "vi": "Câu chuyện cười của anh ấy khiến mọi người cười ầm lên.",
+        "en": "His joke made everyone burst into roaring laughter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1669",
+    "hanzi": "烘托",
+    "pinyin": "hōngtuō",
+    "meaning": {
+      "vi": "làm nổi bật; tôn lên (bằng không khí, đối chiếu)",
+      "en": "to set off; to enhance (atmosphere, mood)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "柔和的灯光烘托出温馨的气氛。",
+      "pinyin": "Róuhé de dēngguāng hōngtuō chū wēnxīn de qìfēn.",
+      "meaning": {
+        "vi": "Ánh đèn dịu nhẹ làm nổi bật bầu không khí ấm cúng.",
+        "en": "The soft lighting sets off a warm and cozy atmosphere."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1670",
+    "hanzi": "宏伟",
+    "pinyin": "hóngwěi",
+    "meaning": {
+      "vi": "hùng vĩ; to lớn",
+      "en": "magnificent; grand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古代宫殿显得格外宏伟。",
+      "pinyin": "Zhè zuò gǔdài gōngdiàn xiǎnde géwài hóngwěi.",
+      "meaning": {
+        "vi": "Cung điện cổ đại này trông vô cùng hùng vĩ.",
+        "en": "This ancient palace looks extraordinarily magnificent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1671",
+    "hanzi": "弘扬",
+    "pinyin": "hóngyáng",
+    "meaning": {
+      "vi": "phát huy; quảng bá",
+      "en": "to promote; to carry forward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该保护并弘扬传统文化。",
+      "pinyin": "Wǒmen yīnggāi bǎohù bìng hóngyáng chuántǒng wénhuà.",
+      "meaning": {
+        "vi": "Chúng ta nên bảo vệ và phát huy văn hóa truyền thống.",
+        "en": "We should protect and carry forward traditional culture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1672",
+    "hanzi": "轰炸",
+    "pinyin": "hōngzhà",
+    "meaning": {
+      "vi": "ném bom; dội liên tục (nghĩa bóng)",
+      "en": "to bomb; to bombard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他每天被各种广告信息轰炸。",
+      "pinyin": "Tā měitiān bèi gèzhǒng guǎnggào xìnxī hōngzhà.",
+      "meaning": {
+        "vi": "Mỗi ngày anh ấy đều bị đủ loại tin quảng cáo dội tới tấp.",
+        "en": "He gets bombarded by all kinds of advertising messages every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1673",
+    "hanzi": "吼",
+    "pinyin": "hǒu",
+    "meaning": {
+      "vi": "gầm; rống; hét lớn",
+      "en": "to roar; to shout loudly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "生气时不要对别人大声吼。",
+      "pinyin": "Shēngqì shí bú yào duì biérén dàshēng hǒu.",
+      "meaning": {
+        "vi": "Khi tức giận đừng hét lớn vào người khác.",
+        "en": "Do not shout loudly at others when you are angry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1674",
+    "hanzi": "后备",
+    "pinyin": "hòubèi",
+    "meaning": {
+      "vi": "dự bị; hậu bị",
+      "en": "reserve; backup"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校注重培养年轻的后备力量。",
+      "pinyin": "Xuéxiào zhùzhòng péiyǎng niánqīng de hòubèi lìliàng.",
+      "meaning": {
+        "vi": "Nhà trường chú trọng bồi dưỡng lực lượng dự bị trẻ.",
+        "en": "The school focuses on cultivating young reserve talent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1675",
+    "hanzi": "后备箱",
+    "pinyin": "hòubèixiāng",
+    "meaning": {
+      "vi": "cốp xe (khoang hành lý phía sau)",
+      "en": "car trunk; boot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把行李箱放进汽车后备箱。",
+      "pinyin": "Qǐng bǎ xínglixiāng fàng jìn qìchē hòubèixiāng.",
+      "meaning": {
+        "vi": "Vui lòng đặt vali vào trong cốp xe ô tô.",
+        "en": "Please put the suitcase in the car trunk."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1676",
+    "hanzi": "厚道",
+    "pinyin": "hòudao",
+    "meaning": {
+      "vi": "tử tế; chân thành; đôn hậu",
+      "en": "honest and kind; generous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位邻居为人很厚道，大家都喜欢他。",
+      "pinyin": "Zhè wèi línjū wéirén hěn hòudao, dàjiā dōu xǐhuan tā.",
+      "meaning": {
+        "vi": "Người hàng xóm này sống rất tử tế, ai cũng quý anh ấy.",
+        "en": "This neighbor is very kind and honest, so everyone likes him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1677",
+    "hanzi": "后盾",
+    "pinyin": "hòudùn",
+    "meaning": {
+      "vi": "chỗ dựa; hậu thuẫn",
+      "en": "backing; strong support"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家人永远是我最坚强的后盾。",
+      "pinyin": "Jiārén yǒngyuǎn shì wǒ zuì jiānqiáng de hòudùn.",
+      "meaning": {
+        "vi": "Gia đình mãi mãi là chỗ dựa vững chắc nhất của tôi.",
+        "en": "My family is always my strongest backing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1678",
+    "hanzi": "后顾之忧",
+    "pinyin": "hòugùzhīyōu",
+    "meaning": {
+      "vi": "nỗi lo phía sau; mối bận tâm hậu phương",
+      "en": "worries about what is left behind; fears of trouble in the rear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "完善的保障消除了他的后顾之忧。",
+      "pinyin": "Wánshàn de bǎozhàng xiāochú le tā de hòugùzhīyōu.",
+      "meaning": {
+        "vi": "Sự bảo đảm chu đáo đã xóa bỏ nỗi lo phía sau của anh ấy.",
+        "en": "The comprehensive safeguards eliminated all his worries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1679",
+    "hanzi": "喉咙",
+    "pinyin": "hóulóng",
+    "meaning": {
+      "vi": "cổ họng",
+      "en": "throat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我感冒了，今天喉咙有点疼。",
+      "pinyin": "Wǒ gǎnmào le, jīntiān hóulóng yǒudiǎn téng.",
+      "meaning": {
+        "vi": "Tôi bị cảm rồi, hôm nay cổ họng hơi đau.",
+        "en": "I caught a cold, and my throat is a bit sore today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1680",
+    "hanzi": "后勤",
+    "pinyin": "hòuqín",
+    "meaning": {
+      "vi": "hậu cần",
+      "en": "logistics; rear service"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛顺利离不开后勤人员的努力。",
+      "pinyin": "Bǐsài shùnlì líbukāi hòuqín rényuán de nǔlì.",
+      "meaning": {
+        "vi": "Cuộc thi diễn ra suôn sẻ không thể thiếu nỗ lực của đội ngũ hậu cần.",
+        "en": "The smooth competition relies on the efforts of the logistics staff."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1681",
+    "hanzi": "后世",
+    "pinyin": "hòushì",
+    "meaning": {
+      "vi": "đời sau; hậu thế",
+      "en": "later generations; posterity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这些宝贵的书画被完整留给后世。",
+      "pinyin": "Zhèxiē bǎoguì de shūhuà bèi wánzhěng liú gěi hòushì.",
+      "meaning": {
+        "vi": "Những bức thư họa quý giá này được lưu giữ nguyên vẹn cho đời sau.",
+        "en": "These precious paintings and calligraphy were preserved intact for posterity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1682",
+    "hanzi": "后台",
+    "pinyin": "hòutái",
+    "meaning": {
+      "vi": "hậu trường; phần quản trị hệ thống; chỗ dựa",
+      "en": "backstage; backend; behind-the-scenes backer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演员们正在后台紧张地化妆。",
+      "pinyin": "Yǎnyuánmen zhèngzài hòutái jǐnzhāng de huàzhuāng.",
+      "meaning": {
+        "vi": "Các diễn viên đang khẩn trương trang điểm ở hậu trường.",
+        "en": "The performers are busily putting on makeup backstage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1683",
+    "hanzi": "后续",
+    "pinyin": "hòuxù",
+    "meaning": {
+      "vi": "tiếp theo; tiếp diễn",
+      "en": "follow-up; subsequent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请大家及时关注会议的后续安排。",
+      "pinyin": "Qǐng dàjiā jíshí guānzhù huìyì de hòuxù ānpái.",
+      "meaning": {
+        "vi": "Mọi người vui lòng theo dõi kịp thời kế hoạch tiếp theo của cuộc họp.",
+        "en": "Please stay updated on the follow-up arrangements for the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1684",
+    "hanzi": "候选人",
+    "pinyin": "hòuxuǎnrén",
+    "meaning": {
+      "vi": "ứng cử viên",
+      "en": "candidate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每位候选人都有五分钟演讲时间。",
+      "pinyin": "Měi wèi hòuxuǎnrén dōu yǒu wǔ fēnzhōng yǎnjiǎng shíjiān.",
+      "meaning": {
+        "vi": "Mỗi ứng cử viên đều có năm phút phát biểu.",
+        "en": "Each candidate has five minutes to give a speech."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1685",
+    "hanzi": "后裔",
+    "pinyin": "hòuyì",
+    "meaning": {
+      "vi": "hậu duệ; con cháu đời sau",
+      "en": "descendant; offspring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是当地一位著名画家的后裔。",
+      "pinyin": "Tā shì dāngdì yí wèi zhùmíng huàjiā de hòuyì.",
+      "meaning": {
+        "vi": "Anh ấy là hậu duệ của một họa sĩ nổi tiếng ở địa phương.",
+        "en": "He is a descendant of a famous local painter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1686",
+    "hanzi": "后遗症",
+    "pinyin": "hòuyízhèng",
+    "meaning": {
+      "vi": "di chứng",
+      "en": "aftereffect; sequela"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "幸好这次手术没有留下后遗症。",
+      "pinyin": "Xìnghǎo zhè cì shǒushù méiyǒu liúxià hòuyízhèng.",
+      "meaning": {
+        "vi": "May mắn là ca phẫu thuật này không để lại di chứng.",
+        "en": "Fortunately, this surgery left no aftereffects."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1687",
+    "hanzi": "糊",
+    "pinyin": "hú",
+    "meaning": {
+      "vi": "dán bằng hồ; phết lên",
+      "en": "to paste with glue or starch; to cover with paste"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷把新买的墙纸仔细糊好了。",
+      "pinyin": "Yéye bǎ xīn mǎi de qiángzhǐ zǐxì hú hǎo le.",
+      "meaning": {
+        "vi": "Ông nội đã cẩn thận dán xong giấy dán tường mới mua.",
+        "en": "Grandpa carefully pasted up the newly bought wallpaper."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1688",
+    "hanzi": "护",
+    "pinyin": "hù",
+    "meaning": {
+      "vi": "bảo vệ; che chở",
+      "en": "to protect; to shield"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过马路时妈妈紧紧护着孩子。",
+      "pinyin": "Guò mǎlù shí māma jǐnjǐn hù zhe háizi.",
+      "meaning": {
+        "vi": "Khi qua đường mẹ ôm sát che chở cho con.",
+        "en": "While crossing the street, the mother closely shielded her child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1689",
+    "hanzi": "呼",
+    "pinyin": "hū",
+    "meaning": {
+      "vi": "gọi; thở ra",
+      "en": "to exhale; to call out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "深吸一口气，再慢慢呼出去。",
+      "pinyin": "Shēn xī yì kǒu qì, zài mànmàn hū chūqù.",
+      "meaning": {
+        "vi": "Hít một hơi thật sâu, rồi từ từ thở ra.",
+        "en": "Take a deep breath in, then slowly exhale."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1690",
+    "hanzi": "花瓣",
+    "pinyin": "huābàn",
+    "meaning": {
+      "vi": "cánh hoa",
+      "en": "petal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "微风吹过，粉色花瓣轻轻飘落。",
+      "pinyin": "Wēifēng chuī guò, fěnsè huābàn qīngqīng piāoluò.",
+      "meaning": {
+        "vi": "Gió nhẹ thổi qua, những cánh hoa hồng khẽ bay rơi.",
+        "en": "As the breeze blew past, pink petals drifted down gently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1691",
+    "hanzi": "划不来",
+    "pinyin": "huábulái",
+    "meaning": {
+      "vi": "không đáng; không lời",
+      "en": "not worthwhile; not cost-effective"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "花这么多钱买它实在划不来。",
+      "pinyin": "Huā zhème duō qián mǎi tā shízài huábulái.",
+      "meaning": {
+        "vi": "Bỏ ra nhiều tiền như vậy để mua nó thật không đáng.",
+        "en": "Spending so much money to buy it is really not worth it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1692",
+    "hanzi": "画册",
+    "pinyin": "huàcè",
+    "meaning": {
+      "vi": "tập ảnh; album tranh",
+      "en": "picture album; brochure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我在书店买了一本风景画册。",
+      "pinyin": "Wǒ zài shūdiàn mǎi le yì běn fēngjǐng huàcè.",
+      "meaning": {
+        "vi": "Tôi đã mua một cuốn tập ảnh phong cảnh ở hiệu sách.",
+        "en": "I bought a scenic picture album at the bookstore."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1693",
+    "hanzi": "划得来",
+    "pinyin": "huádelái",
+    "meaning": {
+      "vi": "đáng; có lời",
+      "en": "worthwhile; cost-effective"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这双鞋质量好又便宜，很划得来。",
+      "pinyin": "Zhè shuāng xié zhìliàng hǎo yòu piányi, hěn huádelái.",
+      "meaning": {
+        "vi": "Đôi giày này chất lượng tốt lại rẻ, rất đáng tiền.",
+        "en": "These shoes are good quality and cheap, really worth it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1694",
+    "hanzi": "化肥",
+    "pinyin": "huàféi",
+    "meaning": {
+      "vi": "phân hóa học",
+      "en": "chemical fertilizer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "农民们现在尽量少用化肥。",
+      "pinyin": "Nóngmínmen xiànzài jǐnliàng shǎo yòng huàféi.",
+      "meaning": {
+        "vi": "Nông dân hiện nay cố gắng dùng ít phân hóa học nhất có thể.",
+        "en": "Farmers now try to use as little chemical fertilizer as possible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1695",
+    "hanzi": "花卉",
+    "pinyin": "huāhuì",
+    "meaning": {
+      "vi": "các loài hoa; hoa cỏ",
+      "en": "flowers and plants"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我和朋友去逛了花卉市场。",
+      "pinyin": "Zhōumò wǒ hé péngyou qù guàng le huāhuì shìchǎng.",
+      "meaning": {
+        "vi": "Cuối tuần tôi và bạn đi dạo chợ hoa.",
+        "en": "On the weekend, my friend and I strolled through the flower market."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1696",
+    "hanzi": "怀抱",
+    "pinyin": "huáibào",
+    "meaning": {
+      "vi": "ôm vào lòng; lòng ấp ủ; vòng tay",
+      "en": "embrace; bosom; to cherish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈温柔地把孩子拥入怀抱。",
+      "pinyin": "Māma wēnróu de bǎ háizi yōngrù huáibào.",
+      "meaning": {
+        "vi": "Mẹ dịu dàng ôm con vào lòng.",
+        "en": "Mom gently pulled the child into her embrace."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1697",
+    "hanzi": "怀旧",
+    "pinyin": "huáijiù",
+    "meaning": {
+      "vi": "hoài niệm; nhớ xưa",
+      "en": "nostalgic; to reminisce about the past"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这间咖啡馆的装修很有怀旧风格。",
+      "pinyin": "Zhè jiān kāfēiguǎn de zhuāngxiū hěn yǒu huáijiù fēnggé.",
+      "meaning": {
+        "vi": "Cách bài trí của quán cà phê này mang đậm phong cách hoài cổ.",
+        "en": "This café's decor has a very nostalgic style."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1698",
+    "hanzi": "槐树",
+    "pinyin": "huáishù",
+    "meaning": {
+      "vi": "cây hòe",
+      "en": "pagoda tree; Chinese scholar tree"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "村口有几棵很高大的老槐树。",
+      "pinyin": "Cūnkǒu yǒu jǐ kē hěn gāodà de lǎo huáishù.",
+      "meaning": {
+        "vi": "Đầu làng có mấy cây hòe già rất cao lớn.",
+        "en": "There are several tall old scholar trees at the entrance of the village."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1699",
+    "hanzi": "滑稽",
+    "pinyin": "huájī",
+    "meaning": {
+      "vi": "khôi hài; buồn cười",
+      "en": "comical; funny; amusing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小丑滑稽的表演逗笑了所有人。",
+      "pinyin": "Xiǎochǒu huájī de biǎoyǎn dòuxiào le suǒyǒu rén.",
+      "meaning": {
+        "vi": "Màn biểu diễn khôi hài của chú hề khiến mọi người bật cười.",
+        "en": "The clown's comical performance made everyone laugh."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1700",
+    "hanzi": "化解",
+    "pinyin": "huàjiě",
+    "meaning": {
+      "vi": "hóa giải; giải tỏa (mâu thuẫn, nguy cơ)",
+      "en": "to resolve; to defuse (conflict, crisis)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坦诚沟通可以很快化解误会。",
+      "pinyin": "Tǎnchéng gōutōng kěyǐ hěn kuài huàjiě wùhuì.",
+      "meaning": {
+        "vi": "Giao tiếp thẳng thắn có thể nhanh chóng hóa giải hiểu lầm.",
+        "en": "Candid communication can quickly resolve misunderstandings."
+      }
+    }
+  }
+]

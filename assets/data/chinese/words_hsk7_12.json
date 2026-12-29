@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0551",
+    "hanzi": "仇",
+    "pinyin": "chóu",
+    "meaning": {
+      "vi": "mối thù; thù hận; kẻ thù",
+      "en": "hatred; enmity; feud; enemy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们俩结下仇已经好几年了。",
+      "pinyin": "Tāmen liǎ jiéxià chóu yǐjīng hǎo jǐ nián le.",
+      "meaning": {
+        "vi": "Hai người họ đã kết thù với nhau mấy năm nay rồi.",
+        "en": "The two of them have held a grudge against each other for several years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0552",
+    "hanzi": "稠",
+    "pinyin": "chóu",
+    "meaning": {
+      "vi": "đặc; sánh; dày đặc",
+      "en": "thick; viscous; dense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈熬的小米粥又香又稠。",
+      "pinyin": "Māma áo de xiǎomǐzhōu yòu xiāng yòu chóu.",
+      "meaning": {
+        "vi": "Cháo kê mẹ nấu vừa thơm vừa sánh.",
+        "en": "The millet porridge Mom cooked is both fragrant and thick."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0553",
+    "hanzi": "筹",
+    "pinyin": "chóu",
+    "meaning": {
+      "vi": "chuẩn bị; lo liệu; huy động",
+      "en": "to raise (funds); to plan; to prepare"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "社区正在为困难家庭筹善款。",
+      "pinyin": "Shèqū zhèngzài wèi kùnnan jiātíng chóu shànkuǎn.",
+      "meaning": {
+        "vi": "Khu dân cư đang quyên góp tiền từ thiện cho các gia đình khó khăn.",
+        "en": "The community is raising charitable donations for families in need."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0554",
+    "hanzi": "瞅",
+    "pinyin": "chǒu",
+    "meaning": {
+      "vi": "liếc nhìn; nhìn",
+      "en": "to glance at; to look at"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他紧张得时不时往门外瞅一眼。",
+      "pinyin": "Tā jǐnzhāng de shíbùshí wǎng ménwài chǒu yì yǎn.",
+      "meaning": {
+        "vi": "Anh ấy hồi hộp đến mức thỉnh thoảng lại liếc nhìn ra ngoài cửa.",
+        "en": "He was so nervous that he kept glancing outside the door."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0555",
+    "hanzi": "筹办",
+    "pinyin": "chóubàn",
+    "meaning": {
+      "vi": "tổ chức; lo liệu; trù bị",
+      "en": "to organize; to prepare for; to arrange"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "姐姐正在忙着筹办下个月的婚礼。",
+      "pinyin": "Jiějie zhèngzài máng zhe chóubàn xià gè yuè de hūnlǐ.",
+      "meaning": {
+        "vi": "Chị gái đang bận rộn lo liệu đám cưới vào tháng sau.",
+        "en": "My older sister is busy preparing for her wedding next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0556",
+    "hanzi": "抽查",
+    "pinyin": "chōuchá",
+    "meaning": {
+      "vi": "kiểm tra đột xuất; kiểm tra lấy mẫu",
+      "en": "to make a spot check; to inspect randomly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师今天随机抽查了大家的笔记。",
+      "pinyin": "Lǎoshī jīntiān suíjī chōuchá le dàjiā de bǐjì.",
+      "meaning": {
+        "vi": "Hôm nay thầy giáo kiểm tra đột xuất vở ghi chép của mọi người.",
+        "en": "The teacher randomly checked everyone's notes today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0557",
+    "hanzi": "筹措",
+    "pinyin": "chóucuò",
+    "meaning": {
+      "vi": "xoay xở; thu xếp (kinh phí)",
+      "en": "to raise (funds); to scrape together"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司正在四处筹措新项目的启动资金。",
+      "pinyin": "Gōngsī zhèngzài sìchù chóucuò xīn xiàngmù de qǐdòng zījīn.",
+      "meaning": {
+        "vi": "Công ty đang xoay xở khắp nơi nguồn vốn khởi động cho dự án mới.",
+        "en": "The company is trying everywhere to raise startup funds for the new project."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0558",
+    "hanzi": "丑恶",
+    "pinyin": "chǒu'è",
+    "meaning": {
+      "vi": "xấu xa; đê tiện",
+      "en": "ugly; hideous; vile; despicable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要勇敢揭露这种丑恶的行为。",
+      "pinyin": "Wǒmen yào yǒnggǎn jiēlù zhè zhǒng chǒu'è de xíngwéi.",
+      "meaning": {
+        "vi": "Chúng ta phải dũng cảm vạch trần hành vi xấu xa này.",
+        "en": "We must bravely expose this despicable behavior."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0559",
+    "hanzi": "仇恨",
+    "pinyin": "chóuhèn",
+    "meaning": {
+      "vi": "thù hằn; căm ghét",
+      "en": "hatred; enmity; to hate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "战争只会加深人们之间的仇恨。",
+      "pinyin": "Zhànzhēng zhǐ huì jiāshēn rénmen zhījiān de chóuhèn.",
+      "meaning": {
+        "vi": "Chiến tranh chỉ làm sâu sắc thêm mối thù hằn giữa con người với nhau.",
+        "en": "War only deepens hatred between people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0560",
+    "hanzi": "筹划",
+    "pinyin": "chóuhuà",
+    "meaning": {
+      "vi": "hoạch định; lập kế hoạch",
+      "en": "to plan and prepare; to scheme"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "团队已经开始筹划明年的发展方案。",
+      "pinyin": "Tuánduì yǐjīng kāishǐ chóuhuà míngnián de fāzhǎn fāng'àn.",
+      "meaning": {
+        "vi": "Nhóm đã bắt đầu hoạch định phương án phát triển cho năm tới.",
+        "en": "The team has already begun planning next year's development strategy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0561",
+    "hanzi": "筹集",
+    "pinyin": "chóují",
+    "meaning": {
+      "vi": "quyên góp; gom góp; huy động",
+      "en": "to raise (money); to collect (supplies)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家齐心协力，很快就筹集了足够的物资。",
+      "pinyin": "Dàjiā qíxīn-xiélì, hěn kuài jiù chóují le zúgòu de wùzī.",
+      "meaning": {
+        "vi": "Mọi người đồng lòng chung sức, chẳng mấy chốc đã gom đủ vật tư.",
+        "en": "Working together, everyone quickly collected enough supplies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0562",
+    "hanzi": "丑陋",
+    "pinyin": "chǒulòu",
+    "meaning": {
+      "vi": "xấu xí; xấu xa",
+      "en": "ugly; unsightly; hideous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不能因为外表丑陋就轻视别人。",
+      "pinyin": "Bù néng yīnwèi wàibiǎo chǒulòu jiù qīngshì biérén.",
+      "meaning": {
+        "vi": "Không thể chỉ vì ngoại hình xấu xí mà coi thường người khác.",
+        "en": "You must not look down on others just because of an ugly appearance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0563",
+    "hanzi": "筹码",
+    "pinyin": "chóumǎ",
+    "meaning": {
+      "vi": "con bài; lợi thế (đàm phán); phỉnh",
+      "en": "bargaining chip; leverage; casino chip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "掌握关键技术是我们谈判的重要筹码。",
+      "pinyin": "Zhǎngwò guānjiàn jìshù shì wǒmen tánpàn de zhòngyào chóumǎ.",
+      "meaning": {
+        "vi": "Nắm giữ công nghệ then chốt là lợi thế quan trọng trong cuộc đàm phán của chúng ta.",
+        "en": "Mastering key technology is an important bargaining chip in our negotiations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0564",
+    "hanzi": "愁眉苦脸",
+    "pinyin": "chóuméi-kǔliǎn",
+    "meaning": {
+      "vi": "mặt mày ủ rũ; rầu rĩ",
+      "en": "to look worried and depressed; to pull a long face"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你遇到什么难事了，整天愁眉苦脸的？",
+      "pinyin": "Nǐ yùdào shénme nánshì le, zhěngtiān chóuméi-kǔliǎn de?",
+      "meaning": {
+        "vi": "Bạn gặp chuyện khó khăn gì mà suốt ngày mặt mày ủ rũ thế?",
+        "en": "What trouble have you run into that makes you look gloomy all day?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_0565",
+    "hanzi": "稠密",
+    "pinyin": "chóumì",
+    "meaning": {
+      "vi": "dày đặc; đông đúc",
+      "en": "dense; thick; densely populated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个城市东部地区人口十分稠密。",
+      "pinyin": "Zhège chéngshì dōngbù dìqū rénkǒu shífēn chóumì.",
+      "meaning": {
+        "vi": "Khu vực phía đông của thành phố này có mật độ dân số rất dày đặc.",
+        "en": "The eastern part of this city is very densely populated."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0566",
+    "hanzi": "抽签",
+    "pinyin": "chōuqiān",
+    "meaning": {
+      "vi": "bốc thăm; rút thăm",
+      "en": "to draw lots"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛前，选手们先通过抽签决定顺序。",
+      "pinyin": "Bǐsài qián, xuǎnshǒumen xiān tōngguò chōuqiān juédìng shùnxù.",
+      "meaning": {
+        "vi": "Trước khi thi đấu, các thí sinh bốc thăm để quyết định thứ tự.",
+        "en": "Before the competition, the contestants draw lots to decide the order."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0567",
+    "hanzi": "仇人",
+    "pinyin": "chóurén",
+    "meaning": {
+      "vi": "kẻ thù",
+      "en": "enemy; foe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两位昔日的仇人终于握手言和了。",
+      "pinyin": "Liǎng wèi xīrì de chóurén zhōngyú wòshǒu-yánhé le.",
+      "meaning": {
+        "vi": "Hai kẻ thù năm xưa cuối cùng cũng bắt tay làm hòa.",
+        "en": "The two former enemies finally shook hands and made peace."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0568",
+    "hanzi": "抽屉",
+    "pinyin": "chōuti",
+    "meaning": {
+      "vi": "ngăn kéo",
+      "en": "drawer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我把备用钥匙放在书桌的抽屉里了。",
+      "pinyin": "Wǒ bǎ bèiyòng yàoshi fàng zài shūzhuō de chōuti lǐ le.",
+      "meaning": {
+        "vi": "Tôi đã cất chìa khóa dự phòng trong ngăn kéo bàn học rồi.",
+        "en": "I put the spare key in the desk drawer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0569",
+    "hanzi": "丑闻",
+    "pinyin": "chǒuwén",
+    "meaning": {
+      "vi": "bê bối; vụ tai tiếng",
+      "en": "scandal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这起商业丑闻曝光后，公司股价大跌。",
+      "pinyin": "Zhè qǐ shāngyè chǒuwén bàoguāng hòu, gōngsī gǔjià dàdiē.",
+      "meaning": {
+        "vi": "Sau khi vụ bê bối thương mại này bị phanh phui, cổ phiếu công ty rớt giá mạnh.",
+        "en": "After the business scandal came to light, the company's stock price plunged."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0570",
+    "hanzi": "抽样",
+    "pinyin": "chōuyàng",
+    "meaning": {
+      "vi": "lấy mẫu",
+      "en": "to take a sample; sampling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "研究人员对全市居民进行了抽样调查。",
+      "pinyin": "Yánjiū rényuán duì quán shì jūmín jìnxíng le chōuyàng diàochá.",
+      "meaning": {
+        "vi": "Các nhà nghiên cứu đã tiến hành điều tra lấy mẫu đối với cư dân toàn thành phố.",
+        "en": "Researchers conducted a sample survey of residents across the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0571",
+    "hanzi": "锄",
+    "pinyin": "chú",
+    "meaning": {
+      "vi": "cái cuốc; cuốc (đất, cỏ)",
+      "en": "hoe; to hoe; to weed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸一早就扛着工具去菜园里锄草。",
+      "pinyin": "Bàba yìzǎo jiù káng zhe gōngjù qù càiyuán lǐ chúcǎo.",
+      "meaning": {
+        "vi": "Từ sáng sớm bố đã vác dụng cụ ra vườn rau cuốc cỏ.",
+        "en": "Dad carried his tools to the vegetable garden early in the morning to hoe weeds."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0572",
+    "hanzi": "踹",
+    "pinyin": "chuài",
+    "meaning": {
+      "vi": "đá mạnh; đạp mạnh",
+      "en": "to kick hard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "消防员一脚踹开房门，救出了孩子。",
+      "pinyin": "Xiāofángyuán yì jiǎo chuàikāi fángmén, jiùchū le háizi.",
+      "meaning": {
+        "vi": "Lính cứu hỏa đạp mạnh một cú bật cánh cửa phòng, cứu được đứa bé ra ngoài.",
+        "en": "The firefighter kicked the door open in one blow and rescued the child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0573",
+    "hanzi": "揣",
+    "pinyin": "chuāi",
+    "meaning": {
+      "vi": "nhét vào; cất trong túi hoặc ngực",
+      "en": "to tuck into; to put inside one's pocket or bosom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天冷了，他把双手揣进了衣兜里。",
+      "pinyin": "Tiān lěng le, tā bǎ shuāngshǒu chuāijìn le yīdōu lǐ.",
+      "meaning": {
+        "vi": "Trời lạnh rồi, anh ấy đút hai tay vào trong túi áo.",
+        "en": "It got cold, so he tucked both hands into his coat pockets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0574",
+    "hanzi": "揣测",
+    "pinyin": "chuǎicè",
+    "meaning": {
+      "vi": "suy đoán; phỏng đoán",
+      "en": "to conjecture; to guess; to speculate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没有证据之前，不要随意揣测别人的意图。",
+      "pinyin": "Méiyǒu zhèngjù zhīqián, bú yào suíyì chuǎicè biérén de yìtú.",
+      "meaning": {
+        "vi": "Khi chưa có bằng chứng, đừng tùy tiện suy đoán ý đồ của người khác.",
+        "en": "Do not casually speculate about others' intentions without evidence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0575",
+    "hanzi": "揣摩",
+    "pinyin": "chuǎimó",
+    "meaning": {
+      "vi": "nghiền ngẫm; suy xét; phỏng đoán",
+      "en": "to ponder; to try to fathom; to figure out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演员在反复揣摩这个角色的内心变化。",
+      "pinyin": "Yǎnyuán zài fǎnfù chuǎimó zhège juésè de nèixīn biànhuà.",
+      "meaning": {
+        "vi": "Diễn viên đang liên tục nghiền ngẫm diễn biến nội tâm của nhân vật này.",
+        "en": "The actor is repeatedly pondering the inner changes of this character."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0576",
+    "hanzi": "喘",
+    "pinyin": "chuǎn",
+    "meaning": {
+      "vi": "thở gấp; thở dốc",
+      "en": "to pant; to gasp for breath"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一口气爬到六楼，他累得直喘气。",
+      "pinyin": "Yì kǒuqì pá dào liù lóu, tā lèi de zhí chuǎnqì.",
+      "meaning": {
+        "vi": "Leo một mạch lên tầng sáu, anh ấy mệt đến thở không ra hơi.",
+        "en": "Having climbed six flights of stairs in one go, he was panting hard with exhaustion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0577",
+    "hanzi": "船舶",
+    "pinyin": "chuánbó",
+    "meaning": {
+      "vi": "tàu thuyền",
+      "en": "ships; vessels; watercraft"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大雾天气，港口的所有船舶都暂停出航。",
+      "pinyin": "Dàwù tiānqì, gǎngkǒu de suǒyǒu chuánbó dōu zàntíng chūháng.",
+      "meaning": {
+        "vi": "Thời tiết sương mù dày đặc, mọi tàu thuyền ở cảng đều tạm ngừng xuất bến.",
+        "en": "Due to heavy fog, all vessels in the port suspended departure."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0578",
+    "hanzi": "传单",
+    "pinyin": "chuándān",
+    "meaning": {
+      "vi": "tờ rơi",
+      "en": "flyer; leaflet; handout"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地铁站门口有人在发健身房的传单。",
+      "pinyin": "Dìtiězhàn ménkǒu yǒu rén zài fā jiànshēnfáng de chuándān.",
+      "meaning": {
+        "vi": "Trước cửa ga tàu điện ngầm có người đang phát tờ rơi phòng tập thể hình.",
+        "en": "Someone is handing out gym flyers at the entrance of the subway station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0579",
+    "hanzi": "创",
+    "pinyin": "chuàng",
+    "meaning": {
+      "vi": "sáng tạo; gây dựng; lập ra",
+      "en": "to create; to establish; to set (a record)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在这次比赛中又创下了新纪录。",
+      "pinyin": "Tā zài zhè cì bǐsài zhōng yòu chuàngxià le xīn jìlù.",
+      "meaning": {
+        "vi": "Trong cuộc thi lần này, cô ấy lại lập thêm kỷ lục mới.",
+        "en": "She set a new record again in this competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0580",
+    "hanzi": "窗帘",
+    "pinyin": "chuānglián",
+    "meaning": {
+      "vi": "rèm cửa",
+      "en": "curtain; drape"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阳光太刺眼了，把窗帘拉上吧。",
+      "pinyin": "Yángguāng tài cìyǎn le, bǎ chuānglián lāshàng ba.",
+      "meaning": {
+        "vi": "Ánh nắng chói mắt quá, kéo rèm cửa lại đi.",
+        "en": "The sunlight is too glaring; please draw the curtains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0581",
+    "hanzi": "创伤",
+    "pinyin": "chuāngshāng",
+    "meaning": {
+      "vi": "vết thương; tổn thương tinh thần",
+      "en": "wound; injury; trauma"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "时间会慢慢抚平他心里的创伤。",
+      "pinyin": "Shíjiān huì mànmàn fǔpíng tā xīnlǐ de chuāngshāng.",
+      "meaning": {
+        "vi": "Thời gian sẽ dần xoa dịu vết thương trong lòng anh ấy.",
+        "en": "Time will gradually heal the trauma in his heart."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0582",
+    "hanzi": "创始人",
+    "pinyin": "chuàngshǐrén",
+    "meaning": {
+      "vi": "người sáng lập",
+      "en": "founder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老人是这家百年老店的创始人。",
+      "pinyin": "Zhè wèi lǎorén shì zhè jiā bǎinián lǎodiàn de chuàngshǐrén.",
+      "meaning": {
+        "vi": "Cụ ông này là người sáng lập cửa hàng trăm năm tuổi này.",
+        "en": "This elderly man is the founder of this century-old shop."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0583",
+    "hanzi": "床位",
+    "pinyin": "chuángwèi",
+    "meaning": {
+      "vi": "giường bệnh; giường ngủ (bệnh viện, ký túc xá)",
+      "en": "bed (in a hospital, dorm, or hotel); berth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "流感高峰期，医院的床位非常紧张。",
+      "pinyin": "Liúgǎn gāofēngqī, yīyuàn de chuángwèi fēicháng jǐnzhāng.",
+      "meaning": {
+        "vi": "Vào mùa cao điểm cúm, giường bệnh ở bệnh viện rất khan hiếm.",
+        "en": "During peak flu season, hospital beds are very scarce."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0584",
+    "hanzi": "川流不息",
+    "pinyin": "chuānliú-bùxī",
+    "meaning": {
+      "vi": "tấp nập không ngớt; qua lại như nước chảy",
+      "en": "to flow past in an endless stream; bustling with traffic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "早高峰的马路上，车辆川流不息。",
+      "pinyin": "Zǎogāofēng de mǎlù shàng, chēliàng chuānliú-bùxī.",
+      "meaning": {
+        "vi": "Trên đường vào giờ cao điểm sáng, xe cộ đi lại tấp nập không ngớt.",
+        "en": "During the morning rush hour, traffic flows along the road in an endless stream."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0585",
+    "hanzi": "传媒",
+    "pinyin": "chuánméi",
+    "meaning": {
+      "vi": "truyền thông",
+      "en": "media; mass media"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "表妹大学学的是新闻传媒专业。",
+      "pinyin": "Biǎomèi dàxué xué de shì xīnwén chuánméi zhuānyè.",
+      "meaning": {
+        "vi": "Em họ tôi học chuyên ngành báo chí truyền thông ở đại học.",
+        "en": "My cousin studies journalism and media at university."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0586",
+    "hanzi": "串门",
+    "pinyin": "chuànmén",
+    "meaning": {
+      "vi": "đi thăm nhà hàng xóm, người quen",
+      "en": "to drop by; to visit neighbors or friends"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年的时候，亲戚们喜欢互相串门。",
+      "pinyin": "Guònián de shíhou, qīnqimen xǐhuan hùxiāng chuànmén.",
+      "meaning": {
+        "vi": "Vào dịp Tết, họ hàng thích đi thăm hỏi nhà nhau.",
+        "en": "During the New Year, relatives like to visit each other's homes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0587",
+    "hanzi": "传奇",
+    "pinyin": "chuánqí",
+    "meaning": {
+      "vi": "chuyện kỳ lạ; huyền thoại",
+      "en": "legend; legendary story"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位老科学家的一生就像一部传奇。",
+      "pinyin": "Nà wèi lǎo kēxuéjiā de yìshēng jiù xiàng yí bù chuánqí.",
+      "meaning": {
+        "vi": "Cuộc đời của nhà khoa học già ấy giống như một huyền thoại vậy.",
+        "en": "The life of that veteran scientist reads like a legend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0588",
+    "hanzi": "传人",
+    "pinyin": "chuánrén",
+    "meaning": {
+      "vi": "người kế thừa; truyền nhân",
+      "en": "heir; successor; inheritor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位师傅是当地传统剪纸的传人。",
+      "pinyin": "Zhè wèi shīfu shì dāngdì chuántǒng jiǎnzhǐ de chuánrén.",
+      "meaning": {
+        "vi": "Vị nghệ nhân này là truyền nhân của nghề cắt giấy truyền thống địa phương.",
+        "en": "This master is the inheritor of the local traditional paper-cutting craft."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0589",
+    "hanzi": "穿梭",
+    "pinyin": "chuānsuō",
+    "meaning": {
+      "vi": "đi lại liên tục; đan xen như con thoi",
+      "en": "to shuttle back and forth; to weave through"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地铁在城市地下不停地穿梭。",
+      "pinyin": "Dìtiě zài chéngshì dìxià bù tíng de chuānsuō.",
+      "meaning": {
+        "vi": "Tàu điện ngầm không ngừng đi lại dưới lòng đất thành phố.",
+        "en": "Subway trains shuttle endlessly beneath the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0590",
+    "hanzi": "传闻",
+    "pinyin": "chuánwén",
+    "meaning": {
+      "vi": "tin đồn; lời đồn",
+      "en": "rumor; hearsay"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个传闻还没有得到官方证实。",
+      "pinyin": "Zhège chuánwén hái méiyǒu dédào guānfāng zhèngshí.",
+      "meaning": {
+        "vi": "Tin đồn này vẫn chưa được cơ quan chức năng xác nhận.",
+        "en": "This rumor has not yet been officially confirmed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0591",
+    "hanzi": "喘息",
+    "pinyin": "chuǎnxī",
+    "meaning": {
+      "vi": "thở dốc; nghỉ ngơi đôi chút",
+      "en": "to gasp for breath; to take a breather; respite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续忙了三天，今天终于有喘息的机会。",
+      "pinyin": "Liánxù máng le sān tiān, jīntiān zhōngyú yǒu chuǎnxī de jīhuì.",
+      "meaning": {
+        "vi": "Bận rộn liên tục ba ngày, hôm nay cuối cùng cũng có lúc nghỉ ngơi lấy hơi.",
+        "en": "After being busy for three straight days, I finally have a chance to catch my breath today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0592",
+    "hanzi": "传言",
+    "pinyin": "chuányán",
+    "meaning": {
+      "vi": "lời đồn; tin đồn",
+      "en": "rumor; gossip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要轻信网上未经证实的传言。",
+      "pinyin": "Bú yào qīngxìn wǎngshàng wèi jīng zhèngshí de chuányán.",
+      "meaning": {
+        "vi": "Đừng nhẹ dạ tin vào những lời đồn chưa được kiểm chứng trên mạng.",
+        "en": "Do not easily believe unverified rumors online."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0593",
+    "hanzi": "穿越",
+    "pinyin": "chuānyuè",
+    "meaning": {
+      "vi": "băng qua; xuyên qua; vượt thời gian",
+      "en": "to pass through; to cross; to travel through time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这支队伍花了五天时间穿越沙漠。",
+      "pinyin": "Zhè zhī duìwu huā le wǔ tiān shíjiān chuānyuè shāmò.",
+      "meaning": {
+        "vi": "Đội này mất năm ngày để băng qua sa mạc.",
+        "en": "The team spent five days crossing the desert."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0594",
+    "hanzi": "穿着",
+    "pinyin": "chuānzhuó",
+    "meaning": {
+      "vi": "trang phục; cách ăn mặc",
+      "en": "attire; dress; clothing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她今天出席正式场合，穿着十分得体。",
+      "pinyin": "Tā jīntiān chūxí zhèngshì chǎnghé, chuānzhuó shífēn détǐ.",
+      "meaning": {
+        "vi": "Hôm nay cô ấy dự sự kiện trang trọng, cách ăn mặc vô cùng lịch sự.",
+        "en": "She is attending a formal occasion today and is dressed very appropriately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0595",
+    "hanzi": "储备",
+    "pinyin": "chǔbèi",
+    "meaning": {
+      "vi": "dự trữ; tích trữ",
+      "en": "to store up; to reserve; reserve"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬眠前，小动物会储备大量的食物。",
+      "pinyin": "Dōngmián qián, xiǎo dòngwù huì chǔbèi dàliàng de shíwù.",
+      "meaning": {
+        "vi": "Trước khi ngủ đông, động vật nhỏ sẽ tích trữ một lượng lớn thức ăn.",
+        "en": "Before hibernating, small animals store up large amounts of food."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0596",
+    "hanzi": "出厂",
+    "pinyin": "chūchǎng",
+    "meaning": {
+      "vi": "xuất xưởng",
+      "en": "to leave the factory"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每台机器出厂前都要经过质量测试。",
+      "pinyin": "Měi tái jīqì chūchǎng qián dōu yào jīngguò zhìliàng cèshì.",
+      "meaning": {
+        "vi": "Mỗi chiếc máy trước khi xuất xưởng đều phải qua kiểm tra chất lượng.",
+        "en": "Every machine must undergo quality testing before leaving the factory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0597",
+    "hanzi": "出丑",
+    "pinyin": "chūchǒu",
+    "meaning": {
+      "vi": "làm xấu mặt; mất mặt; bẽ mặt",
+      "en": "to make a fool of oneself; to lose face"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我不做好准备就上台，怕当众出丑。",
+      "pinyin": "Wǒ bù zuò hǎo zhǔnbèi jiù shàngtái, pà dāngzhòng chūchǒu.",
+      "meaning": {
+        "vi": "Tôi chưa chuẩn bị kỹ mà lên sân khấu thì sợ bẽ mặt trước đám đông.",
+        "en": "I'm afraid of making a fool of myself in public if I go on stage unprepared."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0598",
+    "hanzi": "橱窗",
+    "pinyin": "chúchuāng",
+    "meaning": {
+      "vi": "tủ trưng bày; tủ kính cửa hàng",
+      "en": "shop window; display window; showcase"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "节日到了，商场橱窗装饰得非常漂亮。",
+      "pinyin": "Jiérì dào le, shāngchǎng chúchuāng zhuāngshì de fēicháng piàoliang.",
+      "meaning": {
+        "vi": "Ngày lễ đến rồi, tủ kính trưng bày ở trung tâm thương mại trang trí rất đẹp.",
+        "en": "The holiday has arrived, and the mall display windows are beautifully decorated."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0599",
+    "hanzi": "触动",
+    "pinyin": "chùdòng",
+    "meaning": {
+      "vi": "chạm đến cảm xúc; lay động; tác động",
+      "en": "to touch (emotionally); to move; to stir"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人的这番话深深触动了在场的每个人。",
+      "pinyin": "Lǎorén de zhè fān huà shēnshēn chùdòng le zàichǎng de měi gè rén.",
+      "meaning": {
+        "vi": "Những lời này của cụ già đã chạm sâu vào lòng mỗi người có mặt.",
+        "en": "The old man's words deeply moved everyone present."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0600",
+    "hanzi": "出动",
+    "pinyin": "chūdòng",
+    "meaning": {
+      "vi": "xuất quân; điều động; triển khai",
+      "en": "to dispatch; to deploy; to send out; to turn out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暴雨导致积水，消防员立即出动救援。",
+      "pinyin": "Bàoyǔ dǎozhì jīshuǐ, xiāofángyuán lìjí chūdòng jiùyuán.",
+      "meaning": {
+        "vi": "Mưa lớn gây ngập úng, lính cứu hỏa lập tức triển khai cứu hộ.",
+        "en": "Heavy rain caused flooding, and firefighters immediately deployed for rescue."
+      }
+    }
+  }
+]

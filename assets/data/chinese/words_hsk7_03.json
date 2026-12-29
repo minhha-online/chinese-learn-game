@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0101",
+    "hanzi": "报废",
+    "pinyin": "bàofèi",
+    "meaning": {
+      "vi": "loại bỏ vì hư hỏng, thanh lý phế liệu",
+      "en": "to scrap; to write off as unusable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那辆老旧的卡车去年就报废了。",
+      "pinyin": "Nà liàng lǎojiù de kǎchē qùnián jiù bàofèi le.",
+      "meaning": {
+        "vi": "Chiếc xe tải cũ kỹ đó đã bị loại bỏ từ năm ngoái.",
+        "en": "That old truck was scrapped last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0102",
+    "hanzi": "暴风骤雨",
+    "pinyin": "bàofēng-zhòuyǔ",
+    "meaning": {
+      "vi": "mưa to gió lớn; dữ dội, kịch liệt",
+      "en": "violent storm; fierce and sudden (criticism, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海上突然刮起了暴风骤雨。",
+      "pinyin": "Hǎishàng tūrán guāqǐ le bàofēng-zhòuyǔ.",
+      "meaning": {
+        "vi": "Trên biển đột nhiên nổi lên mưa to gió lớn dữ dội.",
+        "en": "A violent storm suddenly swept across the sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0103",
+    "hanzi": "报复",
+    "pinyin": "bàofù",
+    "meaning": {
+      "vi": "trả đũa, trả thù",
+      "en": "to retaliate; to take revenge on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他担心说真话会遭到对方报复。",
+      "pinyin": "Tā dānxīn shuō zhēnhuà huì zāodào duìfāng bàofù.",
+      "meaning": {
+        "vi": "Anh ấy lo nói sự thật sẽ bị đối phương trả đũa.",
+        "en": "He worries that telling the truth will lead to retaliation from the other side."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0104",
+    "hanzi": "抱负",
+    "pinyin": "bàofù",
+    "meaning": {
+      "vi": "hoài bão, chí hướng",
+      "en": "aspiration; ambition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人都应该怀有远大的抱负。",
+      "pinyin": "Niánqīngrén dōu yīnggāi huáiyǒu yuǎndà de bàofù.",
+      "meaning": {
+        "vi": "Người trẻ ai cũng nên ấp ủ những hoài bão lớn lao.",
+        "en": "Young people should all harbor great ambitions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0105",
+    "hanzi": "包袱",
+    "pinyin": "bāofu",
+    "meaning": {
+      "vi": "tay nải; gánh nặng (tâm lý, tư tưởng)",
+      "en": "bundle wrapped in cloth; mental burden"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "放下思想包袱，才能轻松面对挑战。",
+      "pinyin": "Fàngxià sīxiǎng bāofu, cáinéng qīngsōng miànduì tiǎozhàn.",
+      "meaning": {
+        "vi": "Buông bỏ gánh nặng tư tưởng thì mới có thể nhẹ nhàng đối mặt với thử thách.",
+        "en": "Only by letting go of mental burdens can you face challenges with ease."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0106",
+    "hanzi": "曝光",
+    "pinyin": "bàoguāng",
+    "meaning": {
+      "vi": "phơi bày, công khai (ra công chúng); phơi sáng",
+      "en": "to expose; to bring to light; exposure (photo)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事被媒体曝光后引起了热议。",
+      "pinyin": "Zhè jiàn shì bèi méitǐ bàoguāng hòu yǐnqǐ le rèyì.",
+      "meaning": {
+        "vi": "Vụ việc này sau khi bị truyền thông phơi bày đã gây xôn xao dư luận.",
+        "en": "After the media exposed this incident, it sparked heated debate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0107",
+    "hanzi": "饱和",
+    "pinyin": "bǎohé",
+    "meaning": {
+      "vi": "bão hòa, đạt mức tối đa",
+      "en": "saturated; to reach saturation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "本地的咖啡店市场已经接近饱和。",
+      "pinyin": "Běndì de kāfēidiàn shìchǎng yǐjīng jiējìn bǎohé.",
+      "meaning": {
+        "vi": "Thị trường quán cà phê ở địa phương đã gần bão hòa.",
+        "en": "The local coffee shop market is nearly saturated."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0108",
+    "hanzi": "饱经沧桑",
+    "pinyin": "bǎojīng-cāngsāng",
+    "meaning": {
+      "vi": "từng trải nhiều biến cố thăng trầm",
+      "en": "having experienced many vicissitudes of life; weathered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人饱经沧桑的脸上写满了故事。",
+      "pinyin": "Lǎorén bǎojīng-cāngsāng de liǎn shàng xiěmǎn le gùshi.",
+      "meaning": {
+        "vi": "Trên khuôn mặt từng trải nhiều biến cố của cụ già đầy ắp những câu chuyện.",
+        "en": "The old man's weathered face seemed full of stories."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0109",
+    "hanzi": "宝库",
+    "pinyin": "bǎokù",
+    "meaning": {
+      "vi": "kho báu, kho tàng",
+      "en": "treasure house; treasury"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "图书馆就像一座巨大的知识宝库。",
+      "pinyin": "Túshūguǎn jiù xiàng yí zuò jùdà de zhīshi bǎokù.",
+      "meaning": {
+        "vi": "Thư viện giống như một kho tàng tri thức khổng lồ.",
+        "en": "A library is like a vast treasure house of knowledge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0110",
+    "hanzi": "堡垒",
+    "pinyin": "bǎolěi",
+    "meaning": {
+      "vi": "thành lũy, pháo đài; chỗ dựa vững chắc",
+      "en": "fortress; stronghold; bastion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山顶上还保留着一座古老的堡垒。",
+      "pinyin": "Shāndǐng shàng hái bǎoliúzhe yí zuò gǔlǎo de bǎolěi.",
+      "meaning": {
+        "vi": "Trên đỉnh núi vẫn còn giữ lại một pháo đài cổ.",
+        "en": "An ancient fortress still remains on the mountaintop."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0111",
+    "hanzi": "暴利",
+    "pinyin": "bàolì",
+    "meaning": {
+      "vi": "lợi nhuận khổng lồ (thường bất chính)",
+      "en": "huge or exorbitant profits; windfall profits"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律严厉打击哄抬物价谋取暴利。",
+      "pinyin": "Fǎlǜ yánlì dǎjī hōngtái wùjià móuqǔ bàolì.",
+      "meaning": {
+        "vi": "Pháp luật xử lý nghiêm hành vi đẩy giá lên cao để trục lợi.",
+        "en": "The law strictly cracks down on price gouging for exorbitant profits."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0112",
+    "hanzi": "包罗万象",
+    "pinyin": "bāoluó-wànxiàng",
+    "meaning": {
+      "vi": "bao gồm mọi thứ, phong phú đủ loại",
+      "en": "all-embracing; all-inclusive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座博物馆的展品真是包罗万象。",
+      "pinyin": "Zhè zuò bówùguǎn de zhǎnpǐn zhēn shì bāoluó-wànxiàng.",
+      "meaning": {
+        "vi": "Hiện vật của bảo tàng này đúng là bao quát đủ mọi thứ.",
+        "en": "The exhibits in this museum truly cover everything imaginable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0113",
+    "hanzi": "爆满",
+    "pinyin": "bàomǎn",
+    "meaning": {
+      "vi": "chật kín, đông nghịt, kín chỗ",
+      "en": "packed to capacity; completely full"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末的演唱会现场几乎场场爆满。",
+      "pinyin": "Zhōumò de yǎnchànghuì xiànchǎng jīhū chǎngchǎng bàomǎn.",
+      "meaning": {
+        "vi": "Các buổi hòa nhạc cuối tuần hầu như đêm nào cũng chật kín khán giả.",
+        "en": "Almost every weekend concert was packed to capacity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0114",
+    "hanzi": "饱满",
+    "pinyin": "bǎomǎn",
+    "meaning": {
+      "vi": "đầy đặn, căng mẩy; sung mãn, tràn đầy",
+      "en": "plump; full; energetic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她每天都精神饱满地去上班。",
+      "pinyin": "Tā měitiān dōu jīngshén bǎomǎn de qù shàngbān.",
+      "meaning": {
+        "vi": "Ngày nào cô ấy cũng đi làm với tinh thần tràn đầy năng lượng.",
+        "en": "She goes to work full of energy every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0115",
+    "hanzi": "保密",
+    "pinyin": "bǎomì",
+    "meaning": {
+      "vi": "giữ bí mật, bảo mật",
+      "en": "to keep secret; confidential"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个计划还没公布，请你一定保密。",
+      "pinyin": "Zhège jìhuà hái méi gōngbù, qǐng nǐ yídìng bǎomì.",
+      "meaning": {
+        "vi": "Kế hoạch này chưa công bố, bạn nhất định giữ bí mật nhé.",
+        "en": "This plan hasn't been announced yet; please keep it strictly confidential."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0116",
+    "hanzi": "保姆",
+    "pinyin": "bǎomǔ",
+    "meaning": {
+      "vi": "người giữ trẻ, người giúp việc gia đình",
+      "en": "nanny; babysitter; housekeeper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夫妻俩工作忙，请了一位保姆带孩子。",
+      "pinyin": "Fūqī liǎ gōngzuò máng, qǐng le yí wèi bǎomǔ dài háizi.",
+      "meaning": {
+        "vi": "Hai vợ chồng bận đi làm nên thuê một cô bảo mẫu trông con.",
+        "en": "The couple was busy with work, so they hired a nanny to care for their child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0117",
+    "hanzi": "包容",
+    "pinyin": "bāoróng",
+    "meaning": {
+      "vi": "dung chứa, bao dung, khoan dung",
+      "en": "to tolerate; to be inclusive; forgiving"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "朋友之间需要互相理解与包容。",
+      "pinyin": "Péngyou zhījiān xūyào hùxiāng lǐjiě yǔ bāoróng.",
+      "meaning": {
+        "vi": "Giữa bạn bè với nhau cần biết thông cảm và bao dung cho nhau.",
+        "en": "Friends need to understand and be tolerant of one another."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0118",
+    "hanzi": "宝石",
+    "pinyin": "bǎoshí",
+    "meaning": {
+      "vi": "đá quý",
+      "en": "gemstone; precious stone; jewel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这枚戒指上镶嵌着一颗蓝色宝石。",
+      "pinyin": "Zhè méi jièzhi shàng xiāngqiànzhe yì kē lánsè bǎoshí.",
+      "meaning": {
+        "vi": "Chiếc nhẫn này có đính một viên đá quý màu xanh lam.",
+        "en": "This ring is set with a blue gemstone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0119",
+    "hanzi": "保守",
+    "pinyin": "bǎoshǒu",
+    "meaning": {
+      "vi": "giữ kín (bí mật); bảo thủ",
+      "en": "to keep (a secret); conservative"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的想法比较保守，不太接受新事物。",
+      "pinyin": "Tā de xiǎngfǎ bǐjiào bǎoshǒu, bú tài jiēshòu xīn shìwù.",
+      "meaning": {
+        "vi": "Suy nghĩ của anh ấy khá bảo thủ, không dễ tiếp nhận cái mới.",
+        "en": "His thinking is fairly conservative, and he doesn't easily accept new things."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0120",
+    "hanzi": "保卫",
+    "pinyin": "bǎowèi",
+    "meaning": {
+      "vi": "bảo vệ, phòng thủ",
+      "en": "to defend; to safeguard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "战士们日夜坚守，保卫着国家和平。",
+      "pinyin": "Zhànshìmen rìyè jiānshǒu, bǎowèizhe guójiā hépíng.",
+      "meaning": {
+        "vi": "Các chiến sĩ ngày đêm canh giữ để bảo vệ hòa bình của đất nước.",
+        "en": "The soldiers stand guard day and night to defend the nation's peace."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0121",
+    "hanzi": "包围",
+    "pinyin": "bāowéi",
+    "meaning": {
+      "vi": "bao vây, vây quanh",
+      "en": "to surround; to encircle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座小城四周被青山绿水包围着。",
+      "pinyin": "Zhè zuò xiǎochéng sìzhōu bèi qīngshān lǜshuǐ bāowéizhe.",
+      "meaning": {
+        "vi": "Thành phố nhỏ này bốn bề được núi xanh nước biếc bao quanh.",
+        "en": "This small town is surrounded on all sides by green hills and clear waters."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0122",
+    "hanzi": "保鲜",
+    "pinyin": "bǎoxiān",
+    "meaning": {
+      "vi": "giữ tươi (thực phẩm)",
+      "en": "to keep fresh"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "蔬菜洗干净后放冰箱里可以保鲜。",
+      "pinyin": "Shūcài xǐ gānjìng hòu fàng bīngxiāng lǐ kěyǐ bǎoxiān.",
+      "meaning": {
+        "vi": "Rau củ rửa sạch rồi cho vào tủ lạnh có thể giữ được độ tươi.",
+        "en": "Washing vegetables and putting them in the fridge keeps them fresh."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0123",
+    "hanzi": "报销",
+    "pinyin": "bàoxiāo",
+    "meaning": {
+      "vi": "thanh toán lại chi phí, quyết toán",
+      "en": "to reimburse; to claim expenses"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出差的火车票留好，回来可以报销。",
+      "pinyin": "Chūchāi de huǒchēpiào liúhǎo, huílai kěyǐ bàoxiāo.",
+      "meaning": {
+        "vi": "Giữ kỹ vé tàu đi công tác, về có thể thanh toán lại.",
+        "en": "Keep your business-trip train tickets; you can get them reimbursed when you return."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0124",
+    "hanzi": "保养",
+    "pinyin": "bǎoyǎng",
+    "meaning": {
+      "vi": "chăm sóc (sức khỏe, da); bảo dưỡng (xe, máy)",
+      "en": "to take good care of (health); to maintain (a vehicle/machine)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "汽车每跑一万公里就应该保养一次。",
+      "pinyin": "Qìchē měi pǎo yíwàn gōnglǐ jiù yīnggāi bǎoyǎng yícì.",
+      "meaning": {
+        "vi": "Ô tô cứ chạy được một vạn km thì nên bảo dưỡng một lần.",
+        "en": "A car should be serviced every 10,000 kilometers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0125",
+    "hanzi": "保佑",
+    "pinyin": "bǎoyòu",
+    "meaning": {
+      "vi": "phù hộ, che chở",
+      "en": "to bless and protect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶希望一家人平平安安，老天保佑。",
+      "pinyin": "Nǎinai xīwàng yìjiārén píngpíng-ān'ān, lǎotiān bǎoyòu.",
+      "meaning": {
+        "vi": "Bà nội mong cả nhà bình an, được trời phù hộ.",
+        "en": "Grandma hopes heaven blesses and keeps the whole family safe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0126",
+    "hanzi": "包扎",
+    "pinyin": "bāozā",
+    "meaning": {
+      "vi": "băng bó (vết thương)",
+      "en": "to bandage; to dress (a wound)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "护士仔细地替他包扎了手上的伤口。",
+      "pinyin": "Hùshi zǐxì de tì tā bāozā le shǒu shàng de shāngkǒu.",
+      "meaning": {
+        "vi": "Y tá cẩn thận băng bó vết thương trên tay cho anh ấy.",
+        "en": "The nurse carefully bandaged the wound on his hand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0127",
+    "hanzi": "宝藏",
+    "pinyin": "bǎozàng",
+    "meaning": {
+      "vi": "kho báu, tài nguyên quý",
+      "en": "treasure; buried treasure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "故事里的船长找到了海岛上的宝藏。",
+      "pinyin": "Gùshi lǐ de chuánzhǎng zhǎodào le hǎidǎo shàng de bǎozàng.",
+      "meaning": {
+        "vi": "Vị thuyền trưởng trong truyện đã tìm thấy kho báu trên hòn đảo.",
+        "en": "The captain in the story found the treasure on the island."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0128",
+    "hanzi": "暴躁",
+    "pinyin": "bàozào",
+    "meaning": {
+      "vi": "nóng nảy, cáu gắt",
+      "en": "irritable; short-tempered; hot-tempered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到问题别暴躁，冷静下来慢慢想。",
+      "pinyin": "Yùdào wèntí bié bàozào, lěngjìng xiàlai mànmàn xiǎng.",
+      "meaning": {
+        "vi": "Gặp chuyện đừng nóng nảy, hãy bình tĩnh lại rồi từ từ suy nghĩ.",
+        "en": "Don't lose your temper when facing problems; calm down and think it through."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0129",
+    "hanzi": "保重",
+    "pinyin": "bǎozhòng",
+    "meaning": {
+      "vi": "giữ gìn sức khỏe, bảo trọng",
+      "en": "to take care of oneself"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外面降温了，你出门一定多保重。",
+      "pinyin": "Wàimiàn jiàngwēn le, nǐ chūmén yídìng duō bǎozhòng.",
+      "meaning": {
+        "vi": "Bên ngoài trở lạnh rồi, bạn ra đường nhớ giữ gìn sức khỏe nhé.",
+        "en": "It's gotten colder outside, so be sure to take good care of yourself when you go out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0130",
+    "hanzi": "爆竹",
+    "pinyin": "bàozhú",
+    "meaning": {
+      "vi": "pháo nổ, pháo Tết",
+      "en": "firecracker"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在城市里已经禁止燃放爆竹了。",
+      "pinyin": "Xiànzài chéngshì lǐ yǐjīng jìnzhǐ ránfàng bàozhú le.",
+      "meaning": {
+        "vi": "Hiện nay trong thành phố đã cấm đốt pháo nổ rồi.",
+        "en": "Setting off firecrackers is now banned in the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0131",
+    "hanzi": "把手",
+    "pinyin": "bǎshou",
+    "meaning": {
+      "vi": "tay cầm, tay nắm (cửa, ngăn kéo)",
+      "en": "handle; knob; grip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个旧抽屉的把手突然松掉了。",
+      "pinyin": "Zhège jiù chōuti de bǎshou tūrán sōngdiào le.",
+      "meaning": {
+        "vi": "Tay nắm của cái ngăn kéo cũ này bỗng nhiên bị lỏng ra.",
+        "en": "The handle on this old drawer suddenly came loose."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0132",
+    "hanzi": "罢休",
+    "pinyin": "bàxiū",
+    "meaning": {
+      "vi": "thôi, dừng lại, chịu bỏ qua",
+      "en": "to give up; to leave off; to let the matter drop"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没弄明白原因之前，他绝不肯罢休。",
+      "pinyin": "Méi nòng míngbai yuányīn zhīqián, tā jué bù kěn bàxiū.",
+      "meaning": {
+        "vi": "Trước khi làm rõ nguyên nhân, anh ấy tuyệt đối không chịu dừng lại.",
+        "en": "He refuses to give up until he figures out the cause."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0133",
+    "hanzi": "霸占",
+    "pinyin": "bàzhàn",
+    "meaning": {
+      "vi": "chiếm giữ trái phép, độc chiếm",
+      "en": "to forcibly occupy; to seize; to monopolize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公共座位不能由一个人长期霸占。",
+      "pinyin": "Gōnggòng zuòwèi bù néng yóu yí ge rén chángqī bàzhàn.",
+      "meaning": {
+        "vi": "Ghế công cộng không thể để một người chiếm giữ lâu dài.",
+        "en": "Public seats shouldn't be monopolized by one person for long."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0134",
+    "hanzi": "巴掌",
+    "pinyin": "bāzhang",
+    "meaning": {
+      "vi": "bàn tay; cái tát",
+      "en": "palm of the hand; slap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那只小奶猫只有巴掌那么大。",
+      "pinyin": "Nà zhī xiǎo nǎimāo zhǐyǒu bāzhang nàme dà.",
+      "meaning": {
+        "vi": "Chú mèo con đó chỉ bé bằng lòng bàn tay thôi.",
+        "en": "That little kitten is only the size of a palm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0135",
+    "hanzi": "靶子",
+    "pinyin": "bǎzi",
+    "meaning": {
+      "vi": "bia bắn, mục tiêu",
+      "en": "target (for shooting)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "运动员举起弓，稳稳瞄准了靶子。",
+      "pinyin": "Yùndòngyuán jǔqǐ gōng, wěnwěn miáozhǔn le bǎzi.",
+      "meaning": {
+        "vi": "Vận động viên giương cung, ngắm chắc vào bia bắn.",
+        "en": "The athlete raised the bow and aimed steadily at the target."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0136",
+    "hanzi": "备",
+    "pinyin": "bèi",
+    "meaning": {
+      "vi": "chuẩn bị; dự phòng",
+      "en": "to prepare; to have ready; backup"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出门多带把伞，以备下雨时用。",
+      "pinyin": "Chūmén duō dài bǎ sǎn, yǐ bèi xiàyǔ shí yòng.",
+      "meaning": {
+        "vi": "Ra ngoài mang thêm cái ô để phòng khi trời mưa.",
+        "en": "Bring an extra umbrella in case it rains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0137",
+    "hanzi": "碑",
+    "pinyin": "bēi",
+    "meaning": {
+      "vi": "bia đá, tấm bia",
+      "en": "stone tablet; stele; monument"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "广场中央矗立着一座高大的纪念碑。",
+      "pinyin": "Guǎngchǎng zhōngyāng chùlìzhe yí zuò gāodà de jìniànbēi.",
+      "meaning": {
+        "vi": "Giữa quảng trường sừng sững một tấm bia tưởng niệm cao lớn.",
+        "en": "A tall monument stands in the center of the square."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0138",
+    "hanzi": "悲哀",
+    "pinyin": "bēi'āi",
+    "meaning": {
+      "vi": "đau buồn, bi ai, đáng buồn",
+      "en": "grieved; sorrowful; pathetic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看到老街被拆掉，他心里一阵悲哀。",
+      "pinyin": "Kàndào lǎojiē bèi chāidiào, tā xīnlǐ yízhèn bēi'āi.",
+      "meaning": {
+        "vi": "Nhìn thấy con phố cổ bị dỡ bỏ, lòng anh ấy dâng lên nỗi buồn sâu sắc.",
+        "en": "Seeing the old street torn down filled him with a wave of sorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0139",
+    "hanzi": "卑鄙",
+    "pinyin": "bēibǐ",
+    "meaning": {
+      "vi": "hèn hạ, đê tiện, ti bỉ",
+      "en": "despicable; base; contemptible"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "靠造谣赢比赛的手段实在太卑鄙了。",
+      "pinyin": "Kào zàoyáo yíng bǐsài de shǒuduàn shízài tài bēibǐ le.",
+      "meaning": {
+        "vi": "Thủ đoạn tung tin đồn để thắng cuộc thi thật quá hèn hạ.",
+        "en": "Spreading rumors to win a competition is truly despicable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0140",
+    "hanzi": "悲惨",
+    "pinyin": "bēicǎn",
+    "meaning": {
+      "vi": "bi thảm, thảm khốc",
+      "en": "miserable; tragic; wretched"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本小说描写了主人公悲惨的童年。",
+      "pinyin": "Zhè běn xiǎoshuō miáoxiě le zhǔréngōng bēicǎn de tóngnián.",
+      "meaning": {
+        "vi": "Cuốn tiểu thuyết này miêu tả tuổi thơ bi thảm của nhân vật chính.",
+        "en": "This novel depicts the protagonist's tragic childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0141",
+    "hanzi": "备份",
+    "pinyin": "bèifèn",
+    "meaning": {
+      "vi": "sao lưu; bản sao lưu",
+      "en": "to back up; backup"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "重要的文件最好在云端备份一份。",
+      "pinyin": "Zhòngyào de wénjiàn zuìhǎo zài yúnduān bèifèn yí fèn.",
+      "meaning": {
+        "vi": "Tài liệu quan trọng tốt nhất nên sao lưu một bản trên đám mây.",
+        "en": "It's best to back up important files to the cloud."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0142",
+    "hanzi": "背负",
+    "pinyin": "bēifù",
+    "meaning": {
+      "vi": "gánh vác, mang trên vai (trách nhiệm, gánh nặng)",
+      "en": "to shoulder; to bear (a burden or responsibility)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他年轻时就背负起了养家的重担。",
+      "pinyin": "Tā niánqīng shí jiù bēifùqǐ le yǎngjiā de zhòngdàn.",
+      "meaning": {
+        "vi": "Ngay từ khi còn trẻ anh ấy đã gánh vác trọng trách nuôi gia đình.",
+        "en": "He shouldered the heavy responsibility of supporting his family when he was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0143",
+    "hanzi": "被告",
+    "pinyin": "bèigào",
+    "meaning": {
+      "vi": "bị cáo, bị đơn",
+      "en": "defendant; accused"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法官要求被告详细说明当天的经过。",
+      "pinyin": "Fǎguān yāoqiú bèigào xiángxì shuōmíng dàngtiān de jīngguò.",
+      "meaning": {
+        "vi": "Thẩm phán yêu cầu bị cáo trình bày chi tiết diễn biến ngày hôm đó.",
+        "en": "The judge asked the defendant to describe what happened that day in detail."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0144",
+    "hanzi": "悲欢离合",
+    "pinyin": "bēihuān-líhé",
+    "meaning": {
+      "vi": "vui buồn hợp tan",
+      "en": "joys and sorrows, partings and reunions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部剧写尽了普通人家的悲欢离合。",
+      "pinyin": "Zhè bù jù xiějìn le pǔtōng rénjiā de bēihuān-líhé.",
+      "meaning": {
+        "vi": "Bộ phim này khắc họa trọn vẹn nỗi vui buồn hợp tan của những gia đình bình thường.",
+        "en": "This drama vividly portrays the joys, sorrows, partings, and reunions of ordinary families."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0145",
+    "hanzi": "贝壳",
+    "pinyin": "bèiké",
+    "meaning": {
+      "vi": "vỏ sò, vỏ ốc",
+      "en": "shell; seashell"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们在沙滩上捡了许多漂亮贝壳。",
+      "pinyin": "Háizimen zài shātān shàng jiǎn le xǔduō piàoliang bèiké.",
+      "meaning": {
+        "vi": "Lũ trẻ nhặt được rất nhiều vỏ sò đẹp trên bãi biển.",
+        "en": "The children picked up many pretty seashells on the beach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0146",
+    "hanzi": "备课",
+    "pinyin": "bèikè",
+    "meaning": {
+      "vi": "soạn bài, chuẩn bị bài giảng",
+      "en": "to prepare lessons"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王老师昨晚在灯下认真备课到十点。",
+      "pinyin": "Wáng lǎoshī zuówǎn zài dēng xià rènzhēn bèikè dào shí diǎn.",
+      "meaning": {
+        "vi": "Tối qua cô Vương chăm chú soạn bài dưới đèn đến mười giờ.",
+        "en": "Teacher Wang carefully prepared lessons under the lamp until 10 p.m. last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0147",
+    "hanzi": "背面",
+    "pinyin": "bèimiàn",
+    "meaning": {
+      "vi": "mặt sau",
+      "en": "back side; reverse side"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请在这张表格的背面写上你的地址。",
+      "pinyin": "Qǐng zài zhè zhāng biǎogé de bèimiàn xiěshàng nǐ de dìzhǐ.",
+      "meaning": {
+        "vi": "Hãy ghi địa chỉ của bạn vào mặt sau của tờ đơn này.",
+        "en": "Please write your address on the back of this form."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0148",
+    "hanzi": "背叛",
+    "pinyin": "bèipàn",
+    "meaning": {
+      "vi": "phản bội",
+      "en": "to betray; betrayal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他怎么也没想到好朋友会背叛自己。",
+      "pinyin": "Tā zěnme yě méi xiǎngdào hǎo péngyou huì bèipàn zìjǐ.",
+      "meaning": {
+        "vi": "Anh ấy không thể ngờ người bạn thân lại phản bội mình.",
+        "en": "He never imagined his close friend would betray him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0149",
+    "hanzi": "背诵",
+    "pinyin": "bèisòng",
+    "meaning": {
+      "vi": "học thuộc lòng, đọc thuộc lòng",
+      "en": "to recite from memory; to memorize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师要求我们明天背诵这首古诗。",
+      "pinyin": "Lǎoshī yāoqiú wǒmen míngtiān bèisòng zhè shǒu gǔshī.",
+      "meaning": {
+        "vi": "Cô giáo yêu cầu ngày mai chúng tôi đọc thuộc bài thơ cổ này.",
+        "en": "The teacher asked us to recite this classical poem from memory tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0150",
+    "hanzi": "悲痛",
+    "pinyin": "bēitòng",
+    "meaning": {
+      "vi": "đau buồn sâu sắc, bi thống",
+      "en": "deeply grieved; heartbroken; sorrowful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到爷爷去世的消息，全家十分悲痛。",
+      "pinyin": "Tīngdào yéye qùshì de xiāoxi, quánjiā shífēn bēitòng.",
+      "meaning": {
+        "vi": "Nghe tin ông nội mất, cả gia đình vô cùng đau buồn.",
+        "en": "Upon hearing of Grandpa's passing, the whole family was deeply grieved."
+      }
+    }
+  }
+]

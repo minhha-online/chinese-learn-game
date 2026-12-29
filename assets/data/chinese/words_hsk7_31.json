@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1501",
+    "hanzi": "归属",
+    "pinyin": "guīshǔ",
+    "meaning": {
+      "vi": "thuộc về; quy thuộc",
+      "en": "to belong to; attribution; affiliation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份工作让我找到了强烈的归属感。",
+      "pinyin": "Zhè fèn gōngzuò ràng wǒ zhǎodào le qiángliè de guīshǔgǎn.",
+      "meaning": {
+        "vi": "Công việc này giúp tôi tìm thấy cảm giác thuộc về mạnh mẽ.",
+        "en": "This job gave me a strong sense of belonging."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1502",
+    "hanzi": "归宿",
+    "pinyin": "guīsù",
+    "meaning": {
+      "vi": "nơi dừng chân cuối cùng; chốn về; bến đỗ",
+      "en": "final destination; place to settle down; spiritual home"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个人都在寻找自己心灵的归宿。",
+      "pinyin": "Měi gè rén dōu zài xúnzhǎo zìjǐ xīnlíng de guīsù.",
+      "meaning": {
+        "vi": "Mỗi người đều đang tìm kiếm chốn bình yên cuối cùng cho tâm hồn mình.",
+        "en": "Everyone is searching for a final home for their soul."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1503",
+    "hanzi": "柜台",
+    "pinyin": "guìtái",
+    "meaning": {
+      "vi": "quầy bán hàng; quầy giao dịch",
+      "en": "counter; service desk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请您拿着小票去那边的柜台结账。",
+      "pinyin": "Qǐng nín názhe xiǎopiào qù nàbiān de guìtái jiézhàng.",
+      "meaning": {
+        "vi": "Xin quý khách cầm hóa đơn sang quầy bên kia thanh toán.",
+        "en": "Please take the receipt and pay at the counter over there."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1504",
+    "hanzi": "归于",
+    "pinyin": "guīyú",
+    "meaning": {
+      "vi": "quy vào; dẫn tới; trở về trạng thái",
+      "en": "to come down to; to end in; to return to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过一番争论，会议室渐渐归于平静。",
+      "pinyin": "Jīngguò yì fān zhēnglùn, huìyìshì jiànjiàn guīyú píngjìng.",
+      "meaning": {
+        "vi": "Sau một hồi tranh luận, phòng họp dần trở lại yên tĩnh.",
+        "en": "After a round of debate, the meeting room gradually fell calm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1505",
+    "hanzi": "规章",
+    "pinyin": "guīzhāng",
+    "meaning": {
+      "vi": "quy định; điều lệ; nội quy",
+      "en": "rules; regulations"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "所有员工都必须严格遵守公司的规章。",
+      "pinyin": "Suǒyǒu yuángōng dōu bìxū yángé zūnshǒu gōngsī de guīzhāng.",
+      "meaning": {
+        "vi": "Tất cả nhân viên đều phải nghiêm túc tuân thủ nội quy của công ty.",
+        "en": "All employees must strictly follow the company regulations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1506",
+    "hanzi": "贵族",
+    "pinyin": "guìzú",
+    "meaning": {
+      "vi": "quý tộc; tầng lớp quý tộc",
+      "en": "aristocrat; nobility"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影讲述了古代贵族的生活。",
+      "pinyin": "Zhè bù diànyǐng jiǎngshù le gǔdài guìzú de shēnghuó.",
+      "meaning": {
+        "vi": "Bộ phim này kể về cuộc sống của giới quý tộc thời xưa.",
+        "en": "This film tells the story of ancient aristocrats' lives."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1507",
+    "hanzi": "顾及",
+    "pinyin": "gùjí",
+    "meaning": {
+      "vi": "xét đến; để ý tới; nghĩ đến",
+      "en": "to take into account; to have consideration for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "说话时要顾及别人的感受。",
+      "pinyin": "Shuōhuà shí yào gùjí biérén de gǎnshòu.",
+      "meaning": {
+        "vi": "Khi nói chuyện cần để ý tới cảm xúc của người khác.",
+        "en": "You should consider other people's feelings when speaking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1508",
+    "hanzi": "古籍",
+    "pinyin": "gǔjí",
+    "meaning": {
+      "vi": "sách cổ; cổ tịch",
+      "en": "ancient books; classical texts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "图书馆里保存着很多珍贵的古籍。",
+      "pinyin": "Túshūguǎn lǐ bǎocúnzhe hěn duō zhēnguì de gǔjí.",
+      "meaning": {
+        "vi": "Trong thư viện lưu giữ rất nhiều sách cổ quý giá.",
+        "en": "The library preserves many precious ancient books."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1509",
+    "hanzi": "骨架",
+    "pinyin": "gǔjià",
+    "meaning": {
+      "vi": "khung xương; bộ khung; sườn bài",
+      "en": "skeleton; framework; frame"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写作前先列出文章的骨架会更清晰。",
+      "pinyin": "Xiězuò qián xiān lièchū wénzhāng de gǔjià huì gèng qīngxī.",
+      "meaning": {
+        "vi": "Trước khi viết mà lập sẵn khung sườn bài viết thì sẽ rõ ràng hơn.",
+        "en": "Outlining the framework before writing makes the article clearer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1510",
+    "hanzi": "古今中外",
+    "pinyin": "gǔjīn-zhōngwài",
+    "meaning": {
+      "vi": "xưa nay trong ngoài (mọi thời đại và khắp nơi)",
+      "en": "at all times and in all countries; ancient and modern, Chinese and foreign"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "古今中外的学者都讨论过这个问题。",
+      "pinyin": "Gǔjīn-zhōngwài de xuézhě dōu tǎolùn guo zhè ge wèntí.",
+      "meaning": {
+        "vi": "Các học giả xưa nay ở cả Trung Quốc lẫn nước ngoài đều từng thảo luận vấn đề này.",
+        "en": "Scholars past and present, both domestic and foreign, have discussed this issue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1511",
+    "hanzi": "孤立",
+    "pinyin": "gūlì",
+    "meaning": {
+      "vi": "cô lập; đơn lẻ; tách biệt",
+      "en": "isolated; to isolate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不能孤立地看待这件事。",
+      "pinyin": "Wǒmen bù néng gūlì de kàndài zhè jiàn shì.",
+      "meaning": {
+        "vi": "Chúng ta không thể nhìn nhận sự việc này một cách cô lập.",
+        "en": "We cannot look at this matter in isolation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1512",
+    "hanzi": "孤零零",
+    "pinyin": "gūlínglíng",
+    "meaning": {
+      "vi": "trơ trọi; lẻ loi; đơn độc",
+      "en": "solitary; lonely; all alone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那棵老树孤零零地立在山坡上。",
+      "pinyin": "Nà kē lǎoshù gūlínglíng de lì zài shānpō shàng.",
+      "meaning": {
+        "vi": "Cái cây cổ thụ đó đứng trơ trọi trên sườn núi.",
+        "en": "That old tree stands all alone on the hillside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1513",
+    "hanzi": "孤陋寡闻",
+    "pinyin": "gūlòu-guǎwén",
+    "meaning": {
+      "vi": "hiểu biết hạn hẹp; ít nghe thấy biết ít",
+      "en": "ignorant and ill-informed; poorly informed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果不常读书，人就容易孤陋寡闻。",
+      "pinyin": "Rúguǒ bù cháng dúshū, rén jiù róngyì gūlòu-guǎwén.",
+      "meaning": {
+        "vi": "Nếu không thường xuyên đọc sách, con người rất dễ hiểu biết hạn hẹp.",
+        "en": "Without reading regularly, one easily becomes ill-informed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1514",
+    "hanzi": "顾虑",
+    "pinyin": "gùlǜ",
+    "meaning": {
+      "vi": "băn khoăn; lo ngại; e dè",
+      "en": "to worry about; misgiving; concern"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你有什么顾虑，可以直接说出来。",
+      "pinyin": "Nǐ yǒu shénme gùlǜ, kěyǐ zhíjiē shuō chūlái.",
+      "meaning": {
+        "vi": "Bạn có băn khoăn gì thì cứ nói thẳng ra.",
+        "en": "If you have any concerns, you can speak them out directly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1515",
+    "hanzi": "股民",
+    "pinyin": "gǔmín",
+    "meaning": {
+      "vi": "nhà đầu tư chứng khoán cá nhân",
+      "en": "stock investor; retail shareholder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "股市波动让很多股民感到不安。",
+      "pinyin": "Gǔshì bōdòng ràng hěn duō gǔmín gǎndào bù'ān.",
+      "meaning": {
+        "vi": "Thị trường chứng khoán biến động khiến nhiều nhà đầu tư lo lắng.",
+        "en": "Stock market volatility makes many retail investors uneasy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1516",
+    "hanzi": "顾名思义",
+    "pinyin": "gùmíng-sīyì",
+    "meaning": {
+      "vi": "nhìn tên đoán nghĩa; đúng như tên gọi",
+      "en": "as the name implies"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "顾名思义，午饭就是中午吃的饭。",
+      "pinyin": "Gùmíng-sīyì, wǔfàn jiù shì zhōngwǔ chī de fàn.",
+      "meaning": {
+        "vi": "Đúng như tên gọi, cơm trưa chính là bữa ăn vào buổi trưa.",
+        "en": "As the name implies, lunch is the meal eaten at noon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1517",
+    "hanzi": "滚动",
+    "pinyin": "gǔndòng",
+    "meaning": {
+      "vi": "lăn; cuộn; luân chuyển",
+      "en": "to roll; to scroll; to circulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "足球顺着草地一路滚动到门边。",
+      "pinyin": "Zúqiú shùnzhe cǎodì yílù gǔndòng dào ménbiān.",
+      "meaning": {
+        "vi": "Quả bóng đá lăn dọc theo bãi cỏ tới tận khung thành.",
+        "en": "The soccer ball rolled across the grass all the way to the goal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1518",
+    "hanzi": "裹",
+    "pinyin": "guǒ",
+    "meaning": {
+      "vi": "bọc; quấn; gói",
+      "en": "to wrap; to bind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外面太冷了，她紧紧裹住了围巾。",
+      "pinyin": "Wàimiàn tài lěng le, tā jǐnjǐn guǒzhù le wéijīn.",
+      "meaning": {
+        "vi": "Bên ngoài lạnh quá, cô ấy quấn chặt chiếc khăn quàng cổ.",
+        "en": "It was freezing outside, so she wrapped her scarf tightly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1519",
+    "hanzi": "过意不去",
+    "pinyin": "guò yì bú qù",
+    "meaning": {
+      "vi": "áy náy; ngại ngùng; cảm thấy có lỗi",
+      "en": "to feel apologetic; to feel guilty; to feel bad about troubling someone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "总是麻烦你帮忙，我真过意不去。",
+      "pinyin": "Zǒngshì máfan nǐ bāngmáng, wǒ zhēn guò yì bú qù.",
+      "meaning": {
+        "vi": "Cứ làm phiền bạn giúp đỡ mãi, tôi thật sự rất áy náy.",
+        "en": "I feel really bad about always troubling you for help."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1520",
+    "hanzi": "过半",
+    "pinyin": "guòbàn",
+    "meaning": {
+      "vi": "quá nửa; hơn một nửa",
+      "en": "more than half; over half"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项工程目前已经完成过半了。",
+      "pinyin": "Zhè xiàng gōngchéng mùqián yǐjīng wánchéng guòbàn le.",
+      "meaning": {
+        "vi": "Công trình này hiện đã hoàn thành được hơn một nửa.",
+        "en": "This project is now more than half completed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1521",
+    "hanzi": "过不去",
+    "pinyin": "guòbuqù",
+    "meaning": {
+      "vi": "không đi qua được; không bỏ qua được; khó chịu trong lòng",
+      "en": "cannot get through; cannot let it go; to be hard on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路太窄了，这辆大卡车过不去。",
+      "pinyin": "Lù tài zhǎi le, zhè liàng dà kǎchē guòbuqù.",
+      "meaning": {
+        "vi": "Đường hẹp quá, chiếc xe tải lớn này không đi qua được.",
+        "en": "The road is too narrow for this big truck to get through."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1522",
+    "hanzi": "过错",
+    "pinyin": "guòcuò",
+    "meaning": {
+      "vi": "lỗi lầm; sai phạm",
+      "en": "fault; mistake; wrongdoing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "勇于承认自己的过错是一种美德。",
+      "pinyin": "Yǒngyú chéngrèn zìjǐ de guòcuò shì yì zhǒng měidé.",
+      "meaning": {
+        "vi": "Dũng cảm thừa nhận lỗi lầm của bản thân là một đức tính tốt.",
+        "en": "Having the courage to admit one's faults is a virtue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1523",
+    "hanzi": "过道",
+    "pinyin": "guòdào",
+    "meaning": {
+      "vi": "lối đi; hành lang",
+      "en": "aisle; passageway; corridor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请不要把行李箱放在过道中间。",
+      "pinyin": "Qǐng bú yào bǎ xínglǐxiāng fàng zài guòdào zhōngjiān.",
+      "meaning": {
+        "vi": "Xin đừng đặt vali ở giữa lối đi.",
+        "en": "Please do not leave your suitcase in the middle of the aisle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1524",
+    "hanzi": "果断",
+    "pinyin": "guǒduàn",
+    "meaning": {
+      "vi": "quyết đoán; dứt khoát",
+      "en": "decisive; resolute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "关键时刻，他果断做出了决定。",
+      "pinyin": "Guānjiàn shíkè, tā guǒduàn zuòchū le juédìng.",
+      "meaning": {
+        "vi": "Vào thời khắc then chốt, anh ấy đã dứt khoát đưa ra quyết định.",
+        "en": "At the critical moment, he decisively made up his mind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1525",
+    "hanzi": "国防",
+    "pinyin": "guófáng",
+    "meaning": {
+      "vi": "quốc phòng",
+      "en": "national defense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个国家都非常重视国防安全。",
+      "pinyin": "Měi gè guójiā dōu fēicháng zhòngshì guófáng ānquán.",
+      "meaning": {
+        "vi": "Mỗi quốc gia đều rất coi trọng an ninh quốc phòng.",
+        "en": "Every country attaches great importance to national defense security."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1526",
+    "hanzi": "过关",
+    "pinyin": "guòguān",
+    "meaning": {
+      "vi": "qua ải; vượt qua; đạt tiêu chuẩn",
+      "en": "to pass a test; to clear a hurdle; to be up to standard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只有质量过关的产品才能出售。",
+      "pinyin": "Zhǐyǒu zhìliàng guòguān de chǎnpǐn cáinéng chūshòu.",
+      "meaning": {
+        "vi": "Chỉ những sản phẩm đạt chuẩn chất lượng mới được phép bán ra.",
+        "en": "Only products whose quality meets the standard can be sold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1527",
+    "hanzi": "国徽",
+    "pinyin": "guóhuī",
+    "meaning": {
+      "vi": "quốc huy",
+      "en": "national emblem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大楼正门上方悬挂着庄严的国徽。",
+      "pinyin": "Dàlóu zhèngmén shàngfāng xuánguàzhe zhuāngyán de guóhuī.",
+      "meaning": {
+        "vi": "Phía trên cửa chính tòa nhà treo tấm quốc huy trang nghiêm.",
+        "en": "A solemn national emblem hangs above the main entrance of the building."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1528",
+    "hanzi": "过奖",
+    "pinyin": "guòjiǎng",
+    "meaning": {
+      "vi": "khen quá lời; quá khen",
+      "en": "to overpraise; to flatter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "您过奖了，我还有很多要学习的。",
+      "pinyin": "Nín guòjiǎng le, wǒ hái yǒu hěn duō yào xuéxí de.",
+      "meaning": {
+        "vi": "Ngài quá khen rồi, tôi vẫn còn nhiều điều phải học hỏi lắm.",
+        "en": "You flatter me; I still have a lot to learn."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1529",
+    "hanzi": "过境",
+    "pinyin": "guòjìng",
+    "meaning": {
+      "vi": "quá cảnh; đi qua lãnh thổ",
+      "en": "to transit; to pass through a country's territory"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这趟航班在新加坡过境两小时。",
+      "pinyin": "Zhè tàng hángbān zài Xīnjiāpō guòjìng liǎng xiǎoshí.",
+      "meaning": {
+        "vi": "Chuyến bay này quá cảnh tại Singapore hai tiếng đồng hồ.",
+        "en": "This flight transits through Singapore for two hours."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1530",
+    "hanzi": "过量",
+    "pinyin": "guòliàng",
+    "meaning": {
+      "vi": "quá liều; quá mức cho phép",
+      "en": "excessive; to overdose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生提醒他切勿过量饮酒。",
+      "pinyin": "Yīshēng tíxǐng tā qièwù guòliàng yǐnjiǔ.",
+      "meaning": {
+        "vi": "Bác sĩ nhắc nhở anh ấy tuyệt đối không uống rượu quá mức.",
+        "en": "The doctor reminded him not to drink alcohol excessively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1531",
+    "hanzi": "过滤",
+    "pinyin": "guòlǜ",
+    "meaning": {
+      "vi": "lọc; sàng lọc",
+      "en": "to filter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这台机器可以有效过滤水里的杂质。",
+      "pinyin": "Zhè tái jīqì kěyǐ yǒuxiào guòlǜ shuǐ lǐ de zázhì.",
+      "meaning": {
+        "vi": "Chiếc máy này có thể lọc sạch tạp chất trong nước rất hiệu quả.",
+        "en": "This machine can effectively filter out impurities in water."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1532",
+    "hanzi": "国民",
+    "pinyin": "guómín",
+    "meaning": {
+      "vi": "quốc dân; công dân; nhân dân",
+      "en": "citizen; national; people of a country"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "国民的整体素质正在不断提高。",
+      "pinyin": "Guómín de zhěngtǐ sùzhì zhèngzài bùduàn tígāo.",
+      "meaning": {
+        "vi": "Trình độ tổng thể của người dân đang không ngừng được nâng cao.",
+        "en": "The overall quality of citizens is steadily improving."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1533",
+    "hanzi": "过剩",
+    "pinyin": "guòshèng",
+    "meaning": {
+      "vi": "dư thừa; thừa mứa",
+      "en": "excess; surplus; oversupply"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "营养过剩也会影响身体健康。",
+      "pinyin": "Yíngyǎng guòshèng yě huì yǐngxiǎng shēntǐ jiànkāng.",
+      "meaning": {
+        "vi": "Thừa dinh dưỡng cũng sẽ ảnh hưởng tới sức khỏe cơ thể.",
+        "en": "Excess nutrition can also harm physical health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1534",
+    "hanzi": "过失",
+    "pinyin": "guòshī",
+    "meaning": {
+      "vi": "sai sót; lỗi vô ý",
+      "en": "error; fault; negligence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次事故是操作过失造成的。",
+      "pinyin": "Zhè cì shìgù shì cāozuò guòshī zàochéng de.",
+      "meaning": {
+        "vi": "Vụ tai nạn lần này là do sai sót trong thao tác gây ra.",
+        "en": "This accident was caused by an operational error."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1535",
+    "hanzi": "过头",
+    "pinyin": "guòtóu",
+    "meaning": {
+      "vi": "quá trớn; quá mức",
+      "en": "to go too far; excessive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚才那个玩笑开得有点过头了。",
+      "pinyin": "Gāngcái nà ge wánxiào kāi de yǒudiǎn guòtóu le.",
+      "meaning": {
+        "vi": "Câu đùa vừa rồi hơi quá trớn rồi.",
+        "en": "That joke just now went a little too far."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1536",
+    "hanzi": "国土",
+    "pinyin": "guótǔ",
+    "meaning": {
+      "vi": "lãnh thổ; đất nước",
+      "en": "territory; national land"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个国家的国土面积非常辽阔。",
+      "pinyin": "Zhè ge guójiā de guótǔ miànjī fēicháng liáokuò.",
+      "meaning": {
+        "vi": "Diện tích lãnh thổ của đất nước này vô cùng rộng lớn.",
+        "en": "This country has a very vast territory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1537",
+    "hanzi": "过往",
+    "pinyin": "guòwǎng",
+    "meaning": {
+      "vi": "qua lại; đi qua; quá khứ",
+      "en": "to pass by; passing; the past"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路边过往的行人都停下来看热闹。",
+      "pinyin": "Lùbiān guòwǎng de xíngrén dōu tíng xiàlái kàn rènao.",
+      "meaning": {
+        "vi": "Người đi đường qua lại bên đường đều dừng lại xem náo nhiệt.",
+        "en": "Passersby along the road all stopped to watch the commotion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1538",
+    "hanzi": "过问",
+    "pinyin": "guòwèn",
+    "meaning": {
+      "vi": "hỏi đến; can thiệp; quan tâm đến",
+      "en": "to take an interest in; to intervene; to look into"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事他从来没有过问过。",
+      "pinyin": "Zhè jiàn shì tā cónglái méiyǒu guòwèn guo.",
+      "meaning": {
+        "vi": "Chuyện này anh ấy chưa từng hỏi tới bao giờ.",
+        "en": "He has never intervened in this matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1539",
+    "hanzi": "国务院",
+    "pinyin": "guówùyuàn",
+    "meaning": {
+      "vi": "Quốc vụ viện (cơ quan hành pháp tối cao của Trung Quốc)",
+      "en": "State Council (of China)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "国务院昨天发布了一项新规定。",
+      "pinyin": "Guówùyuàn zuótiān fābù le yí xiàng xīn guīdìng.",
+      "meaning": {
+        "vi": "Quốc vụ viện hôm qua đã ban hành một quy định mới.",
+        "en": "The State Council issued a new regulation yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1540",
+    "hanzi": "国学",
+    "pinyin": "guóxué",
+    "meaning": {
+      "vi": "quốc học (học thuật truyền thống Trung Quốc)",
+      "en": "traditional Chinese studies; sinology"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "越来越多年轻人开始喜欢国学。",
+      "pinyin": "Yuèláiyuè duō niánqīngrén kāishǐ xǐhuan guóxué.",
+      "meaning": {
+        "vi": "Ngày càng có nhiều bạn trẻ bắt đầu yêu thích quốc học.",
+        "en": "More and more young people are starting to enjoy traditional Chinese studies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1541",
+    "hanzi": "过瘾",
+    "pinyin": "guòyǐn",
+    "meaning": {
+      "vi": "đã đời; thỏa thích; sướng tay",
+      "en": "to satisfy a craving; thoroughly enjoyable; gratifying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨晚那场球赛看得真过瘾。",
+      "pinyin": "Zuówǎn nà chǎng qiúsài kàn de zhēn guòyǐn.",
+      "meaning": {
+        "vi": "Trận bóng tối qua xem thật đã đời.",
+        "en": "Watching last night's ball game was truly thrilling."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1542",
+    "hanzi": "过硬",
+    "pinyin": "guòyìng",
+    "meaning": {
+      "vi": "vững vàng; xuất sắc; đạt chất lượng cao",
+      "en": "rock-solid; top-notch; able to pass strict tests"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位师傅的维修技术非常过硬。",
+      "pinyin": "Zhè wèi shīfu de wéixiū jìshù fēicháng guòyìng.",
+      "meaning": {
+        "vi": "Tay nghề sửa chữa của bác thợ này rất vững vàng.",
+        "en": "This technician's repair skills are top-notch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1543",
+    "hanzi": "国有",
+    "pinyin": "guóyǒu",
+    "meaning": {
+      "vi": "thuộc sở hữu nhà nước; quốc doanh",
+      "en": "state-owned"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家大型工厂是一家国有企业。",
+      "pinyin": "Zhè jiā dàxíng gōngchǎng shì yì jiā guóyǒu qǐyè.",
+      "meaning": {
+        "vi": "Nhà máy lớn này là một doanh nghiệp nhà nước.",
+        "en": "This large factory is a state-owned enterprise."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1544",
+    "hanzi": "果真",
+    "pinyin": "guǒzhēn",
+    "meaning": {
+      "vi": "quả nhiên; đúng như dự đoán",
+      "en": "really; sure enough; as expected"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气预报说有雨，下午果真下了。",
+      "pinyin": "Tiānqì yùbào shuō yǒu yǔ, xiàwǔ guǒzhēn xià le.",
+      "meaning": {
+        "vi": "Dự báo thời tiết nói có mưa, buổi chiều quả nhiên đổ mưa thật.",
+        "en": "The forecast said rain, and sure enough it rained in the afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1545",
+    "hanzi": "古朴",
+    "pinyin": "gǔpǔ",
+    "meaning": {
+      "vi": "cổ kính; mộc mạc; giản dị theo nét xưa",
+      "en": "simple and unsophisticated; quaint; rustic and antique"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古镇保留着古朴的建筑风格。",
+      "pinyin": "Zhè zuò gǔzhèn bǎoliúzhe gǔpǔ de jiànzhù fēnggé.",
+      "meaning": {
+        "vi": "Cổ trấn này vẫn giữ nguyên phong cách kiến trúc cổ kính, mộc mạc.",
+        "en": "This ancient town preserves a simple, traditional architectural style."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1546",
+    "hanzi": "骨气",
+    "pinyin": "gǔqì",
+    "meaning": {
+      "vi": "khí phách; cốt cách; lòng tự trọng",
+      "en": "backbone; moral integrity; strength of character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做人要有骨气，不能轻易低头。",
+      "pinyin": "Zuòrén yào yǒu gǔqì, bù néng qīngyì dītóu.",
+      "meaning": {
+        "vi": "Làm người phải có khí phách, không thể dễ dàng cúi đầu.",
+        "en": "A person must have backbone and not give in easily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1547",
+    "hanzi": "姑且",
+    "pinyin": "gūqiě",
+    "meaning": {
+      "vi": "tạm thời; cứ... đã",
+      "en": "for the time being; tentatively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "时间紧迫，我们就姑且按这个办法做。",
+      "pinyin": "Shíjiān jǐnpò, wǒmen jiù gūqiě àn zhè ge bànfǎ zuò.",
+      "meaning": {
+        "vi": "Thời gian gấp gáp, chúng ta tạm thời làm theo cách này đã.",
+        "en": "Time is tight, so let's tentatively go with this approach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1548",
+    "hanzi": "顾全大局",
+    "pinyin": "gùquán-dàjú",
+    "meaning": {
+      "vi": "coi trọng đại cục; vì lợi ích chung",
+      "en": "to consider the overall situation; to take the big picture into account"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在这个时候，大家都应该顾全大局。",
+      "pinyin": "Zài zhè ge shíhou, dàjiā dōu yīnggāi gùquán-dàjú.",
+      "meaning": {
+        "vi": "Vào lúc này, mọi người đều nên vì đại cục chung.",
+        "en": "At a time like this, everyone should consider the bigger picture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1549",
+    "hanzi": "固然",
+    "pinyin": "gùrán",
+    "meaning": {
+      "vi": "tuy... nhưng...; quả thật là",
+      "en": "admittedly; of course (usually followed by 但是/可是)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "成功固然重要，但健康更重要。",
+      "pinyin": "Chénggōng gùrán zhòngyào, dàn jiànkāng gèng zhòngyào.",
+      "meaning": {
+        "vi": "Thành công tuy quan trọng, nhưng sức khỏe còn quan trọng hơn.",
+        "en": "Success is admittedly important, yet health is even more important."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1550",
+    "hanzi": "估算",
+    "pinyin": "gūsuàn",
+    "meaning": {
+      "vi": "ước tính; dự tính",
+      "en": "to estimate; to roughly calculate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们需要先估算一下这次旅行的费用。",
+      "pinyin": "Wǒmen xūyào xiān gūsuàn yíxià zhè cì lǚxíng de fèiyòng.",
+      "meaning": {
+        "vi": "Chúng ta cần ước tính trước chi phí cho chuyến du lịch lần này.",
+        "en": "We need to roughly estimate the cost of this trip first."
+      }
+    }
+  }
+]

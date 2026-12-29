@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1301",
+    "hanzi": "甘心",
+    "pinyin": "gānxīn",
+    "meaning": {
+      "vi": "cam tâm; cam lòng; chịu đành",
+      "en": "to be willing; to resign oneself to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他努力了这么久，怎么甘心放弃。",
+      "pinyin": "Tā nǔlì le zhème jiǔ, zěnme gānxīn fàngqì.",
+      "meaning": {
+        "vi": "Anh ấy đã cố gắng lâu như vậy, sao cam lòng từ bỏ được.",
+        "en": "After working so hard for so long, how could he be willing to give up?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_1302",
+    "hanzi": "感性",
+    "pinyin": "gǎnxìng",
+    "meaning": {
+      "vi": "cảm tính; thiên về cảm xúc",
+      "en": "emotional; perceptual; sensory"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她是个感性的人，看电影总掉眼泪。",
+      "pinyin": "Tā shì ge gǎnxìng de rén, kàn diànyǐng zǒng diào yǎnlèi.",
+      "meaning": {
+        "vi": "Cô ấy là người sống cảm tính, xem phim lúc nào cũng rơi nước mắt.",
+        "en": "She is an emotional person who always cries when watching movies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1303",
+    "hanzi": "干预",
+    "pinyin": "gānyù",
+    "meaning": {
+      "vi": "can thiệp; can dự (hành động điều chỉnh)",
+      "en": "to intervene; intervention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "必要时相关部门会适度干预市场。",
+      "pinyin": "Bìyào shí xiāngguān bùmén huì shìdù gānyù shìchǎng.",
+      "meaning": {
+        "vi": "Khi cần thiết, cơ quan chức năng sẽ can thiệp thị trường ở mức độ phù hợp.",
+        "en": "When necessary, the relevant authorities will moderately intervene in the market."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1304",
+    "hanzi": "告",
+    "pinyin": "gào",
+    "meaning": {
+      "vi": "tố cáo; kiện; báo cho biết",
+      "en": "to sue; to accuse; to inform"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "房东无故扣押金，他气得告到法院。",
+      "pinyin": "Fángdōng wúgù kòu yājīn, tā qìde gào dào fǎyuàn.",
+      "meaning": {
+        "vi": "Chủ nhà vô cớ giữ tiền cọc, anh ấy tức giận kiện ra tòa.",
+        "en": "The landlord kept the deposit without reason, so he angrily took it to court."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1305",
+    "hanzi": "高额",
+    "pinyin": "gāo'é",
+    "meaning": {
+      "vi": "mức cao; số tiền lớn",
+      "en": "high (amount/sum); hefty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "酒后开车将会面临高额罚款。",
+      "pinyin": "Jiǔhòu kāichē jiāng huì miànlín gāo'é fákuǎn.",
+      "meaning": {
+        "vi": "Lái xe sau khi uống rượu sẽ phải đối mặt với mức phạt cao.",
+        "en": "Drunk driving will face a hefty fine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1306",
+    "hanzi": "高昂",
+    "pinyin": "gāo'áng",
+    "meaning": {
+      "vi": "đắt đỏ; dâng cao; ngẩng cao",
+      "en": "exorbitant; high (spirits); held high"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "市中心的房租让人觉得太高昂了。",
+      "pinyin": "Shì zhōngxīn de fángzū ràng rén juéde tài gāo'áng le.",
+      "meaning": {
+        "vi": "Giá thuê nhà ở trung tâm thành phố khiến người ta thấy quá đắt đỏ.",
+        "en": "Rent in the city center feels far too exorbitant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1307",
+    "hanzi": "高傲",
+    "pinyin": "gāo'ào",
+    "meaning": {
+      "vi": "kiêu ngạo; cao ngạo",
+      "en": "arrogant; haughty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他态度太高傲，同事都不爱跟他聊。",
+      "pinyin": "Tā tàidu tài gāo'ào, tóngshì dōu bú ài gēn tā liáo.",
+      "meaning": {
+        "vi": "Thái độ anh ấy quá kiêu ngạo, đồng nghiệp đều không thích trò chuyện cùng.",
+        "en": "His attitude is so arrogant that colleagues don't like chatting with him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1308",
+    "hanzi": "高潮",
+    "pinyin": "gāocháo",
+    "meaning": {
+      "vi": "cao trào; đỉnh điểm",
+      "en": "climax; high tide; peak"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演唱会临近尾声时气氛到了高潮。",
+      "pinyin": "Yǎnchànghuì línjìn wěishēng shí qìfēn dào le gāocháo.",
+      "meaning": {
+        "vi": "Khi buổi hòa nhạc sắp kết thúc, không khí lên đến cao trào.",
+        "en": "As the concert neared its end, the atmosphere reached a climax."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1309",
+    "hanzi": "告辞",
+    "pinyin": "gàocí",
+    "meaning": {
+      "vi": "cáo từ; xin phép ra về",
+      "en": "to take one's leave; to say goodbye"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "时间不早了，我先向大家告辞了。",
+      "pinyin": "Shíjiān bù zǎo le, wǒ xiān xiàng dàjiā gàocí le.",
+      "meaning": {
+        "vi": "Cũng không còn sớm nữa, tôi xin phép chào mọi người về trước.",
+        "en": "It's getting late; I'll take my leave now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1310",
+    "hanzi": "高调",
+    "pinyin": "gāodiào",
+    "meaning": {
+      "vi": "phô trương; ồn ào; cao giọng",
+      "en": "high-profile; ostentatious; loud"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新产品昨天举办了高调发布会。",
+      "pinyin": "Xīn chǎnpǐn zuótiān jǔbàn le gāodiào fābùhuì.",
+      "meaning": {
+        "vi": "Sản phẩm mới hôm qua đã tổ chức buổi ra mắt rất phô trương.",
+        "en": "A high-profile launch event was held for the new product yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1311",
+    "hanzi": "搞鬼",
+    "pinyin": "gǎoguǐ",
+    "meaning": {
+      "vi": "giở trò; làm chuyện mờ ám",
+      "en": "to play tricks; to be up to something shady"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "机器无缘无故停了，肯定有人搞鬼。",
+      "pinyin": "Jīqì wúyuán-wúgù tíng le, kěndìng yǒurén gǎoguǐ.",
+      "meaning": {
+        "vi": "Máy móc tự dưng ngừng chạy, chắc chắn có người giở trò.",
+        "en": "The machine stopped for no reason; someone must be playing tricks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1312",
+    "hanzi": "高贵",
+    "pinyin": "gāoguì",
+    "meaning": {
+      "vi": "cao quý; sang trọng",
+      "en": "noble; dignified; elegant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她穿着黑色礼服，气质非常高贵。",
+      "pinyin": "Tā chuānzhe hēisè lǐfú, qìzhì fēicháng gāoguì.",
+      "meaning": {
+        "vi": "Cô ấy mặc lễ phục màu đen, khí chất vô cùng sang trọng.",
+        "en": "In her black evening gown, she looks very noble and elegant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1313",
+    "hanzi": "高见",
+    "pinyin": "gāojiàn",
+    "meaning": {
+      "vi": "cao kiến; ý kiến hay",
+      "en": "wise opinion; brilliant idea (polite)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "关于这个难题，不知您有何高见？",
+      "pinyin": "Guānyú zhège nántí, bù zhī nín yǒu hé gāojiàn?",
+      "meaning": {
+        "vi": "Về vấn đề khó này, không biết ông có cao kiến gì không ạ?",
+        "en": "Regarding this difficult problem, may I ask for your wise opinion?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_1314",
+    "hanzi": "告诫",
+    "pinyin": "gàojiè",
+    "meaning": {
+      "vi": "răn dạy; cảnh cáo; căn dặn",
+      "en": "to warn; to admonish; to exhort"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸再三告诫我出门要注意安全。",
+      "pinyin": "Bàba zàisān gàojiè wǒ chūmén yào zhùyì ānquán.",
+      "meaning": {
+        "vi": "Bố hết lần này đến lần khác căn dặn tôi ra ngoài phải chú ý an toàn.",
+        "en": "Dad repeatedly warned me to stay safe when going out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1315",
+    "hanzi": "高空",
+    "pinyin": "gāokōng",
+    "meaning": {
+      "vi": "trên cao; độ cao lớn; không trung",
+      "en": "high altitude; high in the air"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人在高空作业时必须系好安全绳。",
+      "pinyin": "Gōngrén zài gāokōng zuòyè shí bìxū jìhǎo ānquánshéng.",
+      "meaning": {
+        "vi": "Công nhân khi làm việc trên cao bắt buộc phải thắt dây an toàn.",
+        "en": "Workers must fasten their safety ropes when working at high altitudes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1316",
+    "hanzi": "高龄",
+    "pinyin": "gāolíng",
+    "meaning": {
+      "vi": "tuổi cao; cao niên",
+      "en": "advanced age; elderly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶虽已高龄，但每天仍坚持散步。",
+      "pinyin": "Nǎinai suī yǐ gāolíng, dàn měitiān réng jiānchí sànbù.",
+      "meaning": {
+        "vi": "Bà nội tuy đã tuổi cao nhưng ngày nào vẫn kiên trì đi dạo.",
+        "en": "Although Grandma is advanced in age, she still insists on walking every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1317",
+    "hanzi": "高明",
+    "pinyin": "gāomíng",
+    "meaning": {
+      "vi": "cao tay; sáng suốt; tài giỏi",
+      "en": "wise; brilliant; clever; skillful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你想到这个办法实在是太高明了。",
+      "pinyin": "Nǐ xiǎngdào zhège bànfǎ shízài shì tài gāomíng le.",
+      "meaning": {
+        "vi": "Bạn nghĩ ra cách này thực sự quá tài tình đi.",
+        "en": "Coming up with this method is really brilliant of you."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1318",
+    "hanzi": "告示",
+    "pinyin": "gàoshi",
+    "meaning": {
+      "vi": "thông báo (dán, niêm yết); cáo thị",
+      "en": "notice; public announcement; bulletin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小区门口贴了明天停水的告示。",
+      "pinyin": "Xiǎoqū ménkǒu tiē le míngtiān tíngshuǐ de gàoshi.",
+      "meaning": {
+        "vi": "Cổng khu dân cư dán thông báo ngày mai cắt nước.",
+        "en": "A notice about tomorrow's water outage is posted at the compound entrance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1319",
+    "hanzi": "搞笑",
+    "pinyin": "gǎoxiào",
+    "meaning": {
+      "vi": "hài hước; gây cười; buồn cười",
+      "en": "funny; hilarious; comical"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这段搞笑视频把全家人都逗乐了。",
+      "pinyin": "Zhè duàn gǎoxiào shìpín bǎ quánjiārén dōu dòulè le.",
+      "meaning": {
+        "vi": "Đoạn video hài hước này làm cả nhà ai cũng bật cười.",
+        "en": "This funny video made the whole family laugh."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1320",
+    "hanzi": "高血压",
+    "pinyin": "gāoxuèyā",
+    "meaning": {
+      "vi": "bệnh cao huyết áp; tăng huyết áp",
+      "en": "high blood pressure; hypertension"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生提醒高血压患者要少吃盐。",
+      "pinyin": "Yīshēng tíxǐng gāoxuèyā huànzhě yào shǎo chī yán.",
+      "meaning": {
+        "vi": "Bác sĩ nhắc bệnh nhân cao huyết áp cần ăn ít muối.",
+        "en": "The doctor reminded hypertension patients to eat less salt."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1321",
+    "hanzi": "高雅",
+    "pinyin": "gāoyǎ",
+    "meaning": {
+      "vi": "tao nhã; thanh cao",
+      "en": "elegant; refined; tasteful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家茶馆装修风格非常高雅。",
+      "pinyin": "Zhè jiā cháguǎn zhuāngxiū fēnggé fēicháng gāoyǎ.",
+      "meaning": {
+        "vi": "Phong cách trang trí của quán trà này rất tao nhã.",
+        "en": "The decor style of this teahouse is very elegant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1322",
+    "hanzi": "高压",
+    "pinyin": "gāoyā",
+    "meaning": {
+      "vi": "cao áp; áp suất cao; áp lực lớn",
+      "en": "high voltage; high pressure; oppressive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "高压电线附近绝对不能放风筝。",
+      "pinyin": "Gāoyā diànxiàn fùjìn juéduì bù néng fàng fēngzheng.",
+      "meaning": {
+        "vi": "Gần đường dây điện cao thế tuyệt đối không được thả diều.",
+        "en": "You must never fly kites near high-voltage power lines."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1323",
+    "hanzi": "高涨",
+    "pinyin": "gāozhǎng",
+    "meaning": {
+      "vi": "dâng cao; tăng mạnh; sôi nổi",
+      "en": "to surge; to run high; to soar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛开始后，观众的热情迅速高涨。",
+      "pinyin": "Bǐsài kāishǐ hòu, guānzhòng de rèqíng xùnsù gāozhǎng.",
+      "meaning": {
+        "vi": "Sau khi trận đấu bắt đầu, sự hào hứng của khán giả dâng cao nhanh chóng.",
+        "en": "Once the match began, the audience's enthusiasm quickly surged."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1324",
+    "hanzi": "告知",
+    "pinyin": "gàozhī",
+    "meaning": {
+      "vi": "thông báo cho biết",
+      "en": "to inform; to notify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "行程若有变动，请及时告知我们。",
+      "pinyin": "Xíngchéng ruò yǒu biàndòng, qǐng jíshí gàozhī wǒmen.",
+      "meaning": {
+        "vi": "Nếu lịch trình có thay đổi, xin hãy thông báo kịp thời cho chúng tôi.",
+        "en": "If there are any changes to the itinerary, please notify us promptly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1325",
+    "hanzi": "告状",
+    "pinyin": "gàozhuàng",
+    "meaning": {
+      "vi": "kiện cáo; mách lẻo",
+      "en": "to file a lawsuit; to tattle; to complain to someone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟一被抢玩具就跑去跟妈妈告状。",
+      "pinyin": "Dìdi yí bèi qiǎng wánjù jiù pǎoqù gēn māma gàozhuàng.",
+      "meaning": {
+        "vi": "Em trai hễ bị giật đồ chơi là chạy đi mách mẹ ngay.",
+        "en": "As soon as his toy is taken, my little brother runs to tattle to Mom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1326",
+    "hanzi": "搁",
+    "pinyin": "gē",
+    "meaning": {
+      "vi": "đặt xuống; để; gác lại",
+      "en": "to put; to place; to put aside"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你先把行李搁在客厅角落里吧。",
+      "pinyin": "Nǐ xiān bǎ xíngli gē zài kètīng jiǎoluò lǐ ba.",
+      "meaning": {
+        "vi": "Bạn cứ để hành lý ở góc phòng khách trước đi.",
+        "en": "Just put your luggage in the corner of the living room for now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1327",
+    "hanzi": "个案",
+    "pinyin": "gè'àn",
+    "meaning": {
+      "vi": "trường hợp cá biệt; ca bệnh; vụ việc riêng lẻ",
+      "en": "individual case; isolated incident"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "专家对这个特殊个案进行了分析。",
+      "pinyin": "Zhuānjiā duì zhège tèshū gè'àn jìnxíng le fēnxī.",
+      "meaning": {
+        "vi": "Chuyên gia đã tiến hành phân tích trường hợp đặc biệt này.",
+        "en": "The experts analyzed this special individual case."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1328",
+    "hanzi": "戈壁",
+    "pinyin": "gēbì",
+    "meaning": {
+      "vi": "sa mạc Gobi; hoang mạc sỏi đá",
+      "en": "the Gobi Desert; rocky desert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "火车窗外是一望无际的戈壁滩。",
+      "pinyin": "Huǒchē chuāngwài shì yíwàng-wújì de gēbìtān.",
+      "meaning": {
+        "vi": "Ngoài cửa sổ tàu hỏa là hoang mạc Gobi trải dài bất tận.",
+        "en": "Outside the train window stretches the boundless Gobi Desert."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1329",
+    "hanzi": "疙瘩",
+    "pinyin": "gēda",
+    "meaning": {
+      "vi": "cục u; nốt sưng; khúc mắc trong lòng",
+      "en": "bump; lump; knot (in one's heart)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "把话说清楚，心里就没疙瘩了。",
+      "pinyin": "Bǎ huà shuō qīngchu, xīnlǐ jiù méi gēda le.",
+      "meaning": {
+        "vi": "Nói rõ mọi chuyện ra rồi trong lòng sẽ không còn khúc mắc nữa.",
+        "en": "Once you talk things through, there won't be any knot left in your heart."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1330",
+    "hanzi": "格格不入",
+    "pinyin": "gégé-búrù",
+    "meaning": {
+      "vi": "không hòa hợp; lạc lõng",
+      "en": "incompatible; out of place; like a square peg in a round hole"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的穿着打扮和晚会格格不入。",
+      "pinyin": "Tā de chuānzhuó dǎbàn hé wǎnhuì gégé búrù.",
+      "meaning": {
+        "vi": "Cách ăn mặc của anh ấy lạc lõng với buổi tiệc tối.",
+        "en": "His attire was completely out of place at the evening party."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1331",
+    "hanzi": "隔阂",
+    "pinyin": "géhé",
+    "meaning": {
+      "vi": "hiềm khích; rào cản; khoảng cách (tình cảm)",
+      "en": "estrangement; barrier; rift"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多沟通才能消除彼此之间的隔阂。",
+      "pinyin": "Duō gōutōng cái néng xiāochú bǐcǐ zhījiān de géhé.",
+      "meaning": {
+        "vi": "Giao tiếp nhiều mới có thể xóa bỏ khoảng cách giữa hai bên.",
+        "en": "Only by communicating more can we remove the barrier between us."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1332",
+    "hanzi": "格局",
+    "pinyin": "géjú",
+    "meaning": {
+      "vi": "cục diện; bố cục; tầm nhìn",
+      "en": "pattern; layout; structure; breadth of vision"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这套房子的室内格局非常合理。",
+      "pinyin": "Zhè tào fángzi de shìnèi géjú fēicháng hélǐ.",
+      "meaning": {
+        "vi": "Bố cục bên trong căn nhà này rất hợp lý.",
+        "en": "The interior layout of this apartment is very sensible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1333",
+    "hanzi": "歌剧",
+    "pinyin": "gējù",
+    "meaning": {
+      "vi": "opera; nhạc kịch",
+      "en": "opera"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我想买两张票去听歌剧。",
+      "pinyin": "Zhōumò wǒ xiǎng mǎi liǎng zhāng piào qù tīng gējù.",
+      "meaning": {
+        "vi": "Cuối tuần tôi muốn mua hai vé đi nghe opera.",
+        "en": "This weekend I want to buy two tickets to go to the opera."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1334",
+    "hanzi": "隔离",
+    "pinyin": "gélí",
+    "meaning": {
+      "vi": "cách ly; ngăn cách",
+      "en": "to isolate; to quarantine; to separate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚领养的小猫需要先隔离观察。",
+      "pinyin": "Gāng lǐngyǎng de xiǎomāo xūyào xiān gélí guānchá.",
+      "meaning": {
+        "vi": "Mèo con mới nhận nuôi cần được cách ly theo dõi trước.",
+        "en": "The newly adopted kitten needs to be isolated for observation first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1335",
+    "hanzi": "阁楼",
+    "pinyin": "gélóu",
+    "meaning": {
+      "vi": "gác mái; áp mái",
+      "en": "attic; loft; garret"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶把旧照片都收在了阁楼上。",
+      "pinyin": "Nǎinai bǎ jiù zhàopiàn dōu shōu zài le gélóu shàng.",
+      "meaning": {
+        "vi": "Bà nội cất hết ảnh cũ trên gác mái.",
+        "en": "Grandma kept all the old photos up in the attic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1336",
+    "hanzi": "耕",
+    "pinyin": "gēng",
+    "meaning": {
+      "vi": "cày; canh tác",
+      "en": "to plow; to till; to cultivate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天一到，农民们就开始下地耕田。",
+      "pinyin": "Chūntiān yí dào, nóngmínmen jiù kāishǐ xiàdì gēngtián.",
+      "meaning": {
+        "vi": "Vừa sang xuân, nông dân liền bắt đầu xuống ruộng cày cấy.",
+        "en": "As soon as spring arrives, farmers begin plowing the fields."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1337",
+    "hanzi": "耕地",
+    "pinyin": "gēngdì",
+    "meaning": {
+      "vi": "đất canh tác; cày ruộng",
+      "en": "arable land; farmland; to plow land"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "村里规定大家要珍惜有限的耕地。",
+      "pinyin": "Cūn lǐ guīdìng dàjiā yào zhēnxī yǒuxiàn de gēngdì.",
+      "meaning": {
+        "vi": "Trong làng quy định mọi người phải trân trọng diện tích đất canh tác ít ỏi.",
+        "en": "The village stipulates that everyone must cherish the limited farmland."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1338",
+    "hanzi": "更改",
+    "pinyin": "gēnggǎi",
+    "meaning": {
+      "vi": "thay đổi; sửa đổi (chính thức)",
+      "en": "to change; to modify; to amend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出发前我得先更改一下航班时间。",
+      "pinyin": "Chūfā qián wǒ děi xiān gēnggǎi yíxià hángbān shíjiān.",
+      "meaning": {
+        "vi": "Trước khi khởi hành tôi phải đổi giờ chuyến bay đã.",
+        "en": "Before departing, I need to change my flight time first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1339",
+    "hanzi": "哽咽",
+    "pinyin": "gěngyè",
+    "meaning": {
+      "vi": "nghẹn ngào; nấc nghẹn",
+      "en": "to choke with sobs; to choke up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "说到告别时，她的声音突然哽咽了。",
+      "pinyin": "Shuōdào gàobié shí, tā de shēngyīn tūrán gěngyè le.",
+      "meaning": {
+        "vi": "Khi nói đến lời chia tay, giọng cô ấy bỗng nghẹn ngào.",
+        "en": "When talking about saying goodbye, her voice suddenly choked up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1340",
+    "hanzi": "更衣室",
+    "pinyin": "gēngyīshì",
+    "meaning": {
+      "vi": "phòng thay đồ",
+      "en": "locker room; changing room; dressing room"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "游完泳后请去左边更衣室换衣服。",
+      "pinyin": "Yóuwán yǒng hòu qǐng qù zuǒbiān gēngyīshì huàn yīfu.",
+      "meaning": {
+        "vi": "Sau khi bơi xong, xin vui lòng sang phòng thay đồ bên trái thay quần áo.",
+        "en": "After swimming, please go to the changing room on the left to change."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1341",
+    "hanzi": "耕耘",
+    "pinyin": "gēngyún",
+    "meaning": {
+      "vi": "cày cấy; miệt mài dốc sức",
+      "en": "to plow and weed; to work hard (in a field)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在教育行业默默耕耘了三十年。",
+      "pinyin": "Tā zài jiàoyù hángyè mòmò gēngyún le sānshí nián.",
+      "meaning": {
+        "vi": "Bà ấy đã âm thầm cống hiến trong ngành giáo dục suốt ba mươi năm.",
+        "en": "She quietly devoted herself to the education field for thirty years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1342",
+    "hanzi": "更正",
+    "pinyin": "gēngzhèng",
+    "meaning": {
+      "vi": "đính chính; sửa sai",
+      "en": "to correct; to rectify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "报纸第二天发表了更正声明。",
+      "pinyin": "Bàozhǐ dì èr tiān fābiǎo le gēngzhèng shēngmíng.",
+      "meaning": {
+        "vi": "Tờ báo đã đăng thông báo đính chính vào ngày hôm sau.",
+        "en": "The newspaper published a correction statement the next day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1343",
+    "hanzi": "耿直",
+    "pinyin": "gěngzhí",
+    "meaning": {
+      "vi": "thẳng thắn; ngay thẳng; bộc trực",
+      "en": "honest and frank; upright; straightforward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我爸性格耿直，有话从来直说。",
+      "pinyin": "Wǒ bà xìnggé gěngzhí, yǒu huà cónglái zhí shuō.",
+      "meaning": {
+        "vi": "Bố tôi tính tình thẳng thắn, có chuyện gì luôn nói thẳng.",
+        "en": "My dad is straightforward by nature and always speaks his mind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1344",
+    "hanzi": "根基",
+    "pinyin": "gēnjī",
+    "meaning": {
+      "vi": "nền tảng; gốc rễ; căn cơ",
+      "en": "foundation; base; footing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学语言必须把基础词汇的根基打好。",
+      "pinyin": "Xué yǔyán bìxū bǎ jīchǔ cíhuì de gēnjī dǎhǎo.",
+      "meaning": {
+        "vi": "Học ngoại ngữ nhất định phải xây chắc nền tảng từ vựng cơ bản.",
+        "en": "When learning a language, you must build a solid foundation in basic vocabulary."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1345",
+    "hanzi": "跟进",
+    "pinyin": "gēnjìn",
+    "meaning": {
+      "vi": "theo sát; bám sát tiến độ",
+      "en": "to follow up; to keep up with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "客户的需求需要我们及时跟进。",
+      "pinyin": "Kèhù de xūqiú xūyào wǒmen jíshí gēnjìn.",
+      "meaning": {
+        "vi": "Nhu cầu của khách hàng cần được chúng tôi theo sát kịp thời.",
+        "en": "We need to follow up promptly on the client's needs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1346",
+    "hanzi": "根深蒂固",
+    "pinyin": "gēnshēn-dìgù",
+    "meaning": {
+      "vi": "ăn sâu bén rễ",
+      "en": "deep-rooted; ingrained"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一些老习惯根深蒂固，一时难改。",
+      "pinyin": "Yìxiē lǎo xíguàn gēnshēn dìgù, yìshí nán gǎi.",
+      "meaning": {
+        "vi": "Một số thói quen cũ đã ăn sâu bén rễ, nhất thời khó sửa.",
+        "en": "Some old habits are deeply ingrained and hard to change overnight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1347",
+    "hanzi": "根源",
+    "pinyin": "gēnyuán",
+    "meaning": {
+      "vi": "căn nguyên; nguồn gốc",
+      "en": "root cause; origin; source"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只有找到问题根源才能彻底解决。",
+      "pinyin": "Zhǐyǒu zhǎodào wèntí gēnyuán cái néng chèdǐ jiějué.",
+      "meaning": {
+        "vi": "Chỉ khi tìm ra căn nguyên vấn đề mới có thể giải quyết triệt để.",
+        "en": "Only by finding the root cause can the problem be completely solved."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1348",
+    "hanzi": "根治",
+    "pinyin": "gēnzhì",
+    "meaning": {
+      "vi": "trị tận gốc; giải quyết triệt để",
+      "en": "to cure completely; to eradicate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "要根治河道污染还得靠大家配合。",
+      "pinyin": "Yào gēnzhì hédào wūrǎn hái děi kào dàjiā pèihé.",
+      "meaning": {
+        "vi": "Muốn xử lý tận gốc ô nhiễm sông ngòi vẫn phải nhờ mọi người hợp tác.",
+        "en": "Completely eliminating river pollution still requires everyone's cooperation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1349",
+    "hanzi": "搁浅",
+    "pinyin": "gēqiǎn",
+    "meaning": {
+      "vi": "mắc cạn; đình trệ; bị gác lại",
+      "en": "to run aground; to stall; to be shelved"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为资金不足，这个计划暂时搁浅。",
+      "pinyin": "Yīnwèi zījīn bùzú, zhège jìhuà zànshí gēqiǎn.",
+      "meaning": {
+        "vi": "Vì thiếu vốn, kế hoạch này tạm thời bị đình trệ.",
+        "en": "Due to insufficient funding, the plan has been temporarily stalled."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1350",
+    "hanzi": "格式",
+    "pinyin": "géshi",
+    "meaning": {
+      "vi": "định dạng; thể thức; hình thức",
+      "en": "format; form; layout"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把作业存成指定的文档格式。",
+      "pinyin": "Qǐng bǎ zuòyè cún chéng zhǐdìng de wéndàng géshi.",
+      "meaning": {
+        "vi": "Xin hãy lưu bài tập theo định dạng tài liệu đã quy định.",
+        "en": "Please save the homework in the specified document format."
+      }
+    }
+  }
+]

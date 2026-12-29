@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0001",
+    "hanzi": "挨",
+    "pinyin": "ái",
+    "meaning": {
+      "vi": "chịu, bị (điều xấu như đói, mắng, đánh)",
+      "en": "to suffer; to endure (something unpleasant)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他小时候家里穷，经常挨饿。",
+      "pinyin": "Tā xiǎoshíhou jiālǐ qióng, jīngcháng ái'è.",
+      "meaning": {
+        "vi": "Hồi nhỏ nhà anh ấy nghèo, thường xuyên bị đói.",
+        "en": "His family was poor when he was young, so he often went hungry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0002",
+    "hanzi": "癌",
+    "pinyin": "ái",
+    "meaning": {
+      "vi": "ung thư",
+      "en": "cancer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生说她得了早期的肺癌。",
+      "pinyin": "Yīshēng shuō tā déle zǎoqī de fèi'ái.",
+      "meaning": {
+        "vi": "Bác sĩ nói cô ấy bị ung thư phổi giai đoạn đầu.",
+        "en": "The doctor said she has early-stage lung cancer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0003",
+    "hanzi": "挨",
+    "pinyin": "āi",
+    "meaning": {
+      "vi": "sát, liền kề; lần lượt",
+      "en": "next to; close to; one by one"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电影开始了，我们挨着坐吧。",
+      "pinyin": "Diànyǐng kāishǐ le, wǒmen āizhe zuò ba.",
+      "meaning": {
+        "vi": "Phim bắt đầu rồi, chúng ta ngồi cạnh nhau nhé.",
+        "en": "The movie is starting; let's sit next to each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0004",
+    "hanzi": "爱不释手",
+    "pinyin": "àibúshìshǒu",
+    "meaning": {
+      "vi": "rất yêu thích, không nỡ rời tay",
+      "en": "to love something too much to put it down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本小说太好看了，他爱不释手。",
+      "pinyin": "Zhè běn xiǎoshuō tài hǎokàn le, tā àibúshìshǒu.",
+      "meaning": {
+        "vi": "Cuốn tiểu thuyết này hay quá, anh ấy mê đến mức không nỡ rời tay.",
+        "en": "This novel is so gripping that he can't put it down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0005",
+    "hanzi": "爱戴",
+    "pinyin": "àidài",
+    "meaning": {
+      "vi": "kính yêu, yêu mến (cấp trên, người đáng kính)",
+      "en": "to love and respect (a leader or elder)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老校长深受大家爱戴。",
+      "pinyin": "Zhè wèi lǎo xiàozhǎng shēn shòu dàjiā àidài.",
+      "meaning": {
+        "vi": "Vị hiệu trưởng lớn tuổi này rất được mọi người kính yêu.",
+        "en": "This veteran principal is deeply loved and respected by everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0006",
+    "hanzi": "挨家挨户",
+    "pinyin": "āijiā-āihù",
+    "meaning": {
+      "vi": "từng nhà một",
+      "en": "from door to door; every household"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "志愿者挨家挨户送去了温暖。",
+      "pinyin": "Zhìyuànzhě āijiā-āihù sòngqù le wēnnuǎn.",
+      "meaning": {
+        "vi": "Các tình nguyện viên đi từng nhà một mang theo sự ấm áp.",
+        "en": "Volunteers went door to door bringing warmth and care."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0007",
+    "hanzi": "暧昧",
+    "pinyin": "àimèi",
+    "meaning": {
+      "vi": "mập mờ, không rõ ràng; ám muội",
+      "en": "ambiguous; vague; equivocal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的态度一直很暧昧，不肯表态。",
+      "pinyin": "Tā de tàidù yìzhí hěn àimèi, bù kěn biǎotài.",
+      "meaning": {
+        "vi": "Thái độ của anh ấy cứ mập mờ mãi, không chịu nói rõ.",
+        "en": "His attitude has remained ambiguous, and he refuses to take a stand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0008",
+    "hanzi": "爱慕",
+    "pinyin": "àimù",
+    "meaning": {
+      "vi": "ngưỡng mộ, đem lòng thương mến",
+      "en": "to admire; to adore; to have a crush on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在心里默默地爱慕着这位学长。",
+      "pinyin": "Tā zài xīnlǐ mòmò de àimùzhe zhè wèi xuézhǎng.",
+      "meaning": {
+        "vi": "Cô ấy thầm ngưỡng mộ anh khóa trên này trong lòng.",
+        "en": "She secretly admired this senior student in her heart."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0009",
+    "hanzi": "哀求",
+    "pinyin": "āiqiú",
+    "meaning": {
+      "vi": "van xin, cầu khẩn",
+      "en": "to beg; to implore; to entreat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他哭着哀求老师再给他一次机会。",
+      "pinyin": "Tā kūzhe āiqiú lǎoshī zài gěi tā yícì jīhuì.",
+      "meaning": {
+        "vi": "Cậu ấy khóc lóc van xin thầy cho mình thêm một cơ hội.",
+        "en": "He cried and begged the teacher to give him one more chance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0010",
+    "hanzi": "碍事",
+    "pinyin": "àishì",
+    "meaning": {
+      "vi": "vướng víu, gây phiền, cản trở",
+      "en": "to be in the way; to be a hindrance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大箱子放门口太碍事了，搬走吧。",
+      "pinyin": "Dà xiāngzi fàng ménkǒu tài àishì le, bānzǒu ba.",
+      "meaning": {
+        "vi": "Cái thùng to để ở cửa vướng quá, dọn đi nhé.",
+        "en": "The big box in the doorway is really in the way; let's move it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0011",
+    "hanzi": "爱惜",
+    "pinyin": "àixī",
+    "meaning": {
+      "vi": "trân trọng, giữ gìn, quý trọng",
+      "en": "to cherish; to treasure; to take good care of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该爱惜时间，努力学习。",
+      "pinyin": "Wǒmen yīnggāi àixī shíjiān, nǔlì xuéxí.",
+      "meaning": {
+        "vi": "Chúng ta nên trân trọng thời gian và cố gắng học tập.",
+        "en": "We should value our time and study hard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0012",
+    "hanzi": "癌症",
+    "pinyin": "áizhèng",
+    "meaning": {
+      "vi": "bệnh ung thư",
+      "en": "cancer (disease)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "定期体检可以及时发现癌症。",
+      "pinyin": "Dìngqī tǐjiǎn kěyǐ jíshí fāxiàn áizhèng.",
+      "meaning": {
+        "vi": "Khám sức khỏe định kỳ có thể phát hiện kịp thời bệnh ung thư.",
+        "en": "Regular checkups can detect cancer in time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0013",
+    "hanzi": "艾滋病",
+    "pinyin": "àizībìng",
+    "meaning": {
+      "vi": "bệnh AIDS",
+      "en": "AIDS"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要科学地预防艾滋病。",
+      "pinyin": "Wǒmen yào kēxué de yùfáng àizībìng.",
+      "meaning": {
+        "vi": "Chúng ta cần phòng ngừa bệnh AIDS một cách khoa học.",
+        "en": "We should prevent AIDS in a scientific way."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0014",
+    "hanzi": "暗地里",
+    "pinyin": "àndìlǐ",
+    "meaning": {
+      "vi": "âm thầm, lén lút, trong bí mật",
+      "en": "secretly; behind the scenes; in private"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他表面平静，暗地里却很努力。",
+      "pinyin": "Tā biǎomiàn píngjìng, àndìlǐ què hěn nǔlì.",
+      "meaning": {
+        "vi": "Bề ngoài anh ấy bình tĩnh nhưng âm thầm rất cố gắng.",
+        "en": "He appears calm on the surface, yet works hard behind the scenes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0015",
+    "hanzi": "安定",
+    "pinyin": "āndìng",
+    "meaning": {
+      "vi": "ổn định; làm ổn định",
+      "en": "stable; settled; to stabilize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "搬进新家后，生活终于安定下来。",
+      "pinyin": "Bānjìn xīnjiā hòu, shēnghuó zhōngyú āndìng xiàlai.",
+      "meaning": {
+        "vi": "Sau khi chuyển vào nhà mới, cuộc sống cuối cùng đã ổn định.",
+        "en": "After moving into the new home, life finally settled down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0016",
+    "hanzi": "安抚",
+    "pinyin": "ānfǔ",
+    "meaning": {
+      "vi": "trấn an, xoa dịu",
+      "en": "to placate; to soothe; to comfort"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈轻轻拍着孩子，安抚他的情绪。",
+      "pinyin": "Māma qīngqīng pāizhe háizi, ānfǔ tā de qíngxù.",
+      "meaning": {
+        "vi": "Mẹ khẽ vỗ về con để xoa dịu cảm xúc của bé.",
+        "en": "The mother gently patted her child to calm his feelings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0017",
+    "hanzi": "案件",
+    "pinyin": "ànjiàn",
+    "meaning": {
+      "vi": "vụ án, vụ việc pháp lý",
+      "en": "legal case; criminal case"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方很快就破获了这起案件。",
+      "pinyin": "Jǐngfāng hěn kuài jiù pòhuò le zhè qǐ ànjiàn.",
+      "meaning": {
+        "vi": "Cảnh sát đã nhanh chóng phá được vụ án này.",
+        "en": "The police solved this case very quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0018",
+    "hanzi": "按理",
+    "pinyin": "ànlǐ",
+    "meaning": {
+      "vi": "theo lý mà nói, đáng lẽ",
+      "en": "according to reason; normally"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "按理说，他今天应该到了。",
+      "pinyin": "Ànlǐ shuō, tā jīntiān yīnggāi dào le.",
+      "meaning": {
+        "vi": "Theo lý mà nói, hôm nay anh ấy lẽ ra phải đến rồi.",
+        "en": "Logically speaking, he should have arrived today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0019",
+    "hanzi": "安眠药",
+    "pinyin": "ānmiányào",
+    "meaning": {
+      "vi": "thuốc ngủ",
+      "en": "sleeping pill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "失眠的时候不要随便吃安眠药。",
+      "pinyin": "Shīmián de shíhou bú yào suíbiàn chī ānmiányào.",
+      "meaning": {
+        "vi": "Khi mất ngủ đừng tùy tiện uống thuốc ngủ.",
+        "en": "Don't take sleeping pills casually when you have insomnia."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0020",
+    "hanzi": "安宁",
+    "pinyin": "ānníng",
+    "meaning": {
+      "vi": "yên bình, thanh thản",
+      "en": "peaceful; tranquil; calm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "战争结束以后，百姓过上了安宁的生活。",
+      "pinyin": "Zhànzhēng jiéshù yǐhòu, bǎixìng guòshàng le ānníng de shēnghuó.",
+      "meaning": {
+        "vi": "Sau khi chiến tranh kết thúc, người dân sống cuộc sống yên bình.",
+        "en": "After the war ended, the people lived peaceful lives."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0021",
+    "hanzi": "按钮",
+    "pinyin": "ànniǔ",
+    "meaning": {
+      "vi": "nút bấm",
+      "en": "button; push button"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电梯门快关了，请按开门按钮。",
+      "pinyin": "Diàntī mén kuài guān le, qǐng àn kāimén ànniǔ.",
+      "meaning": {
+        "vi": "Cửa thang máy sắp đóng rồi, xin hãy bấm nút mở cửa.",
+        "en": "The elevator door is closing; please press the open button."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0022",
+    "hanzi": "按说",
+    "pinyin": "ànshuō",
+    "meaning": {
+      "vi": "theo lẽ ra, đáng lý ra",
+      "en": "in the ordinary course of things; theoretically"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "按说这个时间商店还没关门。",
+      "pinyin": "Ànshuō zhège shíjiān shāngdiàn hái méi guānmén.",
+      "meaning": {
+        "vi": "Theo lẽ ra giờ này cửa hàng vẫn chưa đóng cửa.",
+        "en": "The shop shouldn't be closed at this hour."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0023",
+    "hanzi": "安稳",
+    "pinyin": "ānwěn",
+    "meaning": {
+      "vi": "ổn định, yên ổn, vững vàng",
+      "en": "smooth and steady; peaceful and stable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她昨晚心里踏实，睡得很安稳。",
+      "pinyin": "Tā zuówǎn xīnlǐ tāshi, shuì de hěn ānwěn.",
+      "meaning": {
+        "vi": "Tối qua lòng cô ấy thanh thản nên ngủ rất yên giấc.",
+        "en": "Feeling at ease last night, she slept very soundly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0024",
+    "hanzi": "安详",
+    "pinyin": "ānxiáng",
+    "meaning": {
+      "vi": "điềm tĩnh, hiền hòa, thanh thản",
+      "en": "serene; composed; peaceful (of expression)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人闭着眼睛，面容十分安详。",
+      "pinyin": "Lǎorén bìzhe yǎnjing, miànróng shífēn ānxiáng.",
+      "meaning": {
+        "vi": "Cụ già nhắm mắt, gương mặt vô cùng thanh thản.",
+        "en": "The elderly person kept their eyes closed with a serene expression."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0025",
+    "hanzi": "安心",
+    "pinyin": "ānxīn",
+    "meaning": {
+      "vi": "yên tâm, an tâm",
+      "en": "at ease; relieved; peaceful in mind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "事情办好了，你现在可以安心休息。",
+      "pinyin": "Shìqing bànhǎo le, nǐ xiànzài kěyǐ ānxīn xiūxi.",
+      "meaning": {
+        "vi": "Mọi việc đã xong xuôi, giờ bạn có thể yên tâm nghỉ ngơi.",
+        "en": "Everything is taken care of; you can rest easy now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0026",
+    "hanzi": "安逸",
+    "pinyin": "ānyì",
+    "meaning": {
+      "vi": "nhàn nhã, an nhàn, thoải mái",
+      "en": "easy and comfortable; leisurely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "退休以后，他过着安逸的生活。",
+      "pinyin": "Tuìxiū yǐhòu, tā guòzhe ānyì de shēnghuó.",
+      "meaning": {
+        "vi": "Sau khi nghỉ hưu, ông ấy sống một cuộc sống an nhàn.",
+        "en": "After retiring, he leads a comfortable, leisurely life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0027",
+    "hanzi": "安置",
+    "pinyin": "ānzhì",
+    "meaning": {
+      "vi": "sắp xếp, bố trí (người, chỗ ở)",
+      "en": "to settle; to accommodate; to place properly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府已经妥善安置了受灾群众。",
+      "pinyin": "Zhèngfǔ yǐjīng tuǒshàn ānzhì le shòuzāi qúnzhòng.",
+      "meaning": {
+        "vi": "Chính quyền đã sắp xếp ổn thỏa cho người dân vùng thiên tai.",
+        "en": "The government has properly relocated the disaster-affected residents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0028",
+    "hanzi": "暗中",
+    "pinyin": "ànzhōng",
+    "meaning": {
+      "vi": "ngầm, bí mật, âm thầm",
+      "en": "in secret; covertly; secretly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "非常感谢你一直在暗中帮助我。",
+      "pinyin": "Fēicháng gǎnxiè nǐ yìzhí zài ànzhōng bāngzhù wǒ.",
+      "meaning": {
+        "vi": "Rất cảm ơn bạn đã luôn âm thầm giúp đỡ tôi.",
+        "en": "Thank you so much for always helping me behind the scenes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0029",
+    "hanzi": "熬",
+    "pinyin": "áo",
+    "meaning": {
+      "vi": "chịu đựng, ráng qua (thời gian, khó khăn); ninh, sắc",
+      "en": "to endure; to hold out; to simmer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这段难过的日子总算熬过去了。",
+      "pinyin": "Zhè duàn nánguò de rìzi zǒngsuàn áoguòqu le.",
+      "meaning": {
+        "vi": "Quãng ngày khó khăn này cuối cùng cũng đã qua được.",
+        "en": "These difficult days have finally been endured and left behind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0030",
+    "hanzi": "傲",
+    "pinyin": "ào",
+    "meaning": {
+      "vi": "kiêu ngạo, kiêu hãnh",
+      "en": "proud; arrogant; haughty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他虽然有点儿傲，其实心地很善良。",
+      "pinyin": "Tā suīrán yǒudiǎnr ào, qíshí xīndì hěn shànliáng.",
+      "meaning": {
+        "vi": "Tuy anh ấy hơi kiêu một chút nhưng thực ra rất tốt bụng.",
+        "en": "Although he is a bit proud, he is actually very kind-hearted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0031",
+    "hanzi": "凹",
+    "pinyin": "āo",
+    "meaning": {
+      "vi": "lõm vào, trũng xuống",
+      "en": "concave; sunken; dented"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这块木板中间微微凹了进去。",
+      "pinyin": "Zhè kuài mùbǎn zhōngjiān wēiwēi āo le jìnqù.",
+      "meaning": {
+        "vi": "Ở giữa tấm gỗ này hơi lõm vào một chút.",
+        "en": "The middle of this wooden board is slightly sunken in."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0032",
+    "hanzi": "傲慢",
+    "pinyin": "àomàn",
+    "meaning": {
+      "vi": "kiêu ngạo, ngạo mạn, thiếu lễ độ",
+      "en": "arrogant; haughty; overbearing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他对人说话的态度十分傲慢。",
+      "pinyin": "Tā duì rén shuōhuà de tàidù shífēn àomàn.",
+      "meaning": {
+        "vi": "Thái độ nói chuyện của anh ấy với mọi người rất ngạo mạn.",
+        "en": "His manner of speaking to others is very arrogant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0033",
+    "hanzi": "奥秘",
+    "pinyin": "àomì",
+    "meaning": {
+      "vi": "bí ẩn, điều huyền bí",
+      "en": "mystery; profound secret"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科学家一直在探索宇宙的奥秘。",
+      "pinyin": "Kēxuéjiā yìzhí zài tànsuǒ yǔzhòu de àomì.",
+      "meaning": {
+        "vi": "Các nhà khoa học luôn khám phá những bí ẩn của vũ trụ.",
+        "en": "Scientists have been exploring the mysteries of the universe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0034",
+    "hanzi": "拔",
+    "pinyin": "bá",
+    "meaning": {
+      "vi": "nhổ, rút ra",
+      "en": "to pull out; to extract; to uproot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子这颗松动的牙齿需要拔掉。",
+      "pinyin": "Háizi zhè kē sōngdòng de yáchǐ xūyào bádiào.",
+      "meaning": {
+        "vi": "Chiếc răng lung lay này của bé cần phải nhổ đi.",
+        "en": "The child's loose tooth needs to be pulled out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0035",
+    "hanzi": "坝",
+    "pinyin": "bà",
+    "meaning": {
+      "vi": "đập nước, đê chắn",
+      "en": "dam; dike; embankment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "洪水来了，大家一起加固大坝。",
+      "pinyin": "Hóngshuǐ lái le, dàjiā yìqǐ jiāgù dàbà.",
+      "meaning": {
+        "vi": "Nước lũ về rồi, mọi người cùng nhau gia cố con đập.",
+        "en": "With the flood coming, everyone worked together to reinforce the dam."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0036",
+    "hanzi": "扒",
+    "pinyin": "bā",
+    "meaning": {
+      "vi": "bới, lột; bám víu vào",
+      "en": "to dig up; to strip off; to cling to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟踮起脚，扒着窗户往外看。",
+      "pinyin": "Dìdi diǎnqǐ jiǎo, bāzhe chuānghu wǎng wài kàn.",
+      "meaning": {
+        "vi": "Em trai kiễng chân, bám vào cửa sổ nhìn ra ngoài.",
+        "en": "My little brother stood on tiptoe and clung to the window to look out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0037",
+    "hanzi": "疤",
+    "pinyin": "bā",
+    "meaning": {
+      "vi": "sẹo, vết sẹo",
+      "en": "scar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他额头上留着一道小时候的疤。",
+      "pinyin": "Tā étóu shàng liúzhe yídào xiǎoshíhou de bā.",
+      "meaning": {
+        "vi": "Trên trán anh ấy vẫn còn vết sẹo từ hồi nhỏ.",
+        "en": "He has a scar on his forehead from childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0038",
+    "hanzi": "把柄",
+    "pinyin": "bǎbǐng",
+    "meaning": {
+      "vi": "nhược điểm, sơ hở (để người khác nắm lấy)",
+      "en": "weakness; leverage; handle (against someone)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做事要守规矩，别让人抓住把柄。",
+      "pinyin": "Zuòshì yào shǒu guīju, bié ràng rén zhuāzhù bǎbǐng.",
+      "meaning": {
+        "vi": "Làm việc phải giữ quy tắc, đừng để người khác nắm thóp.",
+        "en": "Follow the rules when doing things so no one gets leverage over you."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0039",
+    "hanzi": "巴不得",
+    "pinyin": "bābudé",
+    "meaning": {
+      "vi": "rất mong, nóng lòng muốn",
+      "en": "to be eager to; to long for; can't wait to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天太热了，我巴不得马上跳进泳池。",
+      "pinyin": "Tiān tài rè le, wǒ bābudé mǎshàng tiàojìn yǒngchí.",
+      "meaning": {
+        "vi": "Trời nóng quá, tôi chỉ mong được nhảy ngay xuống hồ bơi.",
+        "en": "It's so hot that I can't wait to jump straight into the pool."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0040",
+    "hanzi": "八成",
+    "pinyin": "bāchéng",
+    "meaning": {
+      "vi": "rất có khả năng, tám phần mười",
+      "en": "most likely; probably; eight times out of ten"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外面乌云密布，下午八成要下雨。",
+      "pinyin": "Wàimiàn wūyún mìbù, xiàwǔ bāchéng yào xiàyǔ.",
+      "meaning": {
+        "vi": "Bên ngoài mây đen kéo đầy trời, chiều nay rất dễ mưa.",
+        "en": "Dark clouds are gathering outside; it will most likely rain this afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0041",
+    "hanzi": "霸道",
+    "pinyin": "bàdào",
+    "meaning": {
+      "vi": "ngang ngược, chuyên quyền, độc đoán",
+      "en": "domineering; overbearing; bossy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她平时说话做事有点儿太霸道了。",
+      "pinyin": "Tā píngshí shuōhuà zuòshì yǒudiǎnr tài bàdào le.",
+      "meaning": {
+        "vi": "Bình thường cô ấy ăn nói và làm việc hơi độc đoán quá.",
+        "en": "She is usually a bit too bossy in the way she talks and acts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0042",
+    "hanzi": "罢工",
+    "pinyin": "bàgōng",
+    "meaning": {
+      "vi": "đình công",
+      "en": "to go on strike; strike"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为工资问题，工厂的工人罢工了。",
+      "pinyin": "Yīnwèi gōngzī wèntí, gōngchǎng de gōngrén bàgōng le.",
+      "meaning": {
+        "vi": "Vì vấn đề tiền lương, công nhân nhà máy đã đình công.",
+        "en": "Because of wage issues, the factory workers went on strike."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0043",
+    "hanzi": "八卦",
+    "pinyin": "bāguà",
+    "meaning": {
+      "vi": "chuyện tán gẫu, tin đồn hậu trường; bát quái",
+      "en": "gossip; tabloid news; Eight Trigrams"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "午休时同事们最爱聊明星八卦。",
+      "pinyin": "Wǔxiū shí tóngshìmen zuì ài liáo míngxīng bāguà.",
+      "meaning": {
+        "vi": "Giờ nghỉ trưa đồng nghiệp thích nhất là tán chuyện về người nổi tiếng.",
+        "en": "During lunch break, coworkers love chatting about celebrity gossip."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0044",
+    "hanzi": "把关",
+    "pinyin": "bǎguān",
+    "meaning": {
+      "vi": "kiểm soát chặt chẽ, giám sát chất lượng",
+      "en": "to guard a pass; to strictly inspect quality"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批产品的质量由张经理亲自把关。",
+      "pinyin": "Zhè pī chǎnpǐn de zhìliàng yóu Zhāng jīnglǐ qīnzì bǎguān.",
+      "meaning": {
+        "vi": "Chất lượng lô sản phẩm này do giám đốc Trương đích thân kiểm soát.",
+        "en": "Manager Zhang personally oversees the quality control for this batch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0045",
+    "hanzi": "掰",
+    "pinyin": "bāi",
+    "meaning": {
+      "vi": "bẻ, tách ra bằng tay",
+      "en": "to break off or split with both hands"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他把面包掰成两半，分给了妹妹。",
+      "pinyin": "Tā bǎ miànbāo bāichéng liǎng bàn, fēngěi le mèimei.",
+      "meaning": {
+        "vi": "Cậu ấy bẻ đôi ổ bánh mì rồi chia cho em gái.",
+        "en": "He broke the bread in half and shared it with his younger sister."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0046",
+    "hanzi": "百般",
+    "pinyin": "bǎibān",
+    "meaning": {
+      "vi": "trăm cách, đủ mọi cách",
+      "en": "in every possible way; by all means"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对质疑，他百般解释也没人信。",
+      "pinyin": "Miànduì zhìyí, tā bǎibān jiěshì yě méi rén xìn.",
+      "meaning": {
+        "vi": "Trước sự nghi ngờ, anh ấy giải thích đủ mọi cách mà vẫn chẳng ai tin.",
+        "en": "Facing doubts, he tried every way to explain, yet nobody believed him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0047",
+    "hanzi": "摆动",
+    "pinyin": "bǎidòng",
+    "meaning": {
+      "vi": "đung đưa, dao động",
+      "en": "to swing; to sway; to oscillate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "风一吹，树枝就在空中轻轻摆动。",
+      "pinyin": "Fēng yì chuī, shùzhī jiù zài kōngzhōng qīngqīng bǎidòng.",
+      "meaning": {
+        "vi": "Gió thổi qua là cành cây lại khẽ đung đưa trong không trung.",
+        "en": "Whenever the wind blows, the branches sway gently in the air."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0048",
+    "hanzi": "百分比",
+    "pinyin": "bǎifēnbǐ",
+    "meaning": {
+      "vi": "phần trăm, tỷ lệ phần trăm",
+      "en": "percentage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请用百分比来表示今年的增长率。",
+      "pinyin": "Qǐng yòng bǎifēnbǐ lái biǎoshì jīnnián de zēngzhǎnglǜ.",
+      "meaning": {
+        "vi": "Hãy dùng phần trăm để biểu thị tỷ lệ tăng trưởng năm nay.",
+        "en": "Please express this year's growth rate as a percentage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0049",
+    "hanzi": "百合",
+    "pinyin": "bǎihé",
+    "meaning": {
+      "vi": "hoa bách hợp; hoa ly; củ bách hợp",
+      "en": "lily; lily bulb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在客厅的花瓶里插了一束百合。",
+      "pinyin": "Tā zài kètīng de huāpíng lǐ chā le yí shù bǎihé.",
+      "meaning": {
+        "vi": "Cô ấy cắm một bó hoa bách hợp vào lọ hoa ở phòng khách.",
+        "en": "She arranged a bouquet of lilies in the living room vase."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0050",
+    "hanzi": "败坏",
+    "pinyin": "bàihuài",
+    "meaning": {
+      "vi": "làm hỏng, hủy hoại (thanh danh, đạo đức)",
+      "en": "to ruin; to corrupt; to undermine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种谣言会严重败坏他的名声。",
+      "pinyin": "Zhè zhǒng yáoyán huì yánzhòng bàihuài tā de míngshēng.",
+      "meaning": {
+        "vi": "Lời đồn này sẽ làm hủy hoại nghiêm trọng danh tiếng của anh ấy.",
+        "en": "This kind of rumor will seriously ruin his reputation."
+      }
+    }
+  }
+]

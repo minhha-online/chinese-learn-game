@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1101",
+    "hanzi": "犯罪",
+    "pinyin": "fànzuì",
+    "meaning": {
+      "vi": "phạm tội",
+      "en": "to commit a crime; crime"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "全社会都要共同预防犯罪。",
+      "pinyin": "Quánshèhuì dōu yào gòngtóng yùfáng fànzuì.",
+      "meaning": {
+        "vi": "Toàn xã hội đều cần chung tay phòng ngừa tội phạm.",
+        "en": "The whole society must work together to prevent crime."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1102",
+    "hanzi": "发热",
+    "pinyin": "fārè",
+    "meaning": {
+      "vi": "sốt; nóng lên",
+      "en": "to have a fever; to heat up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电脑用久了以后容易发热。",
+      "pinyin": "Diànnǎo yòng jiǔle yǐhòu róngyì fārè.",
+      "meaning": {
+        "vi": "Máy tính dùng lâu rồi rất dễ bị nóng lên.",
+        "en": "Computers tend to heat up after being used for a long time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1103",
+    "hanzi": "法人",
+    "pinyin": "fǎrén",
+    "meaning": {
+      "vi": "pháp nhân",
+      "en": "legal person; legal entity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份合同必须由公司法人签字。",
+      "pinyin": "Zhè fèn hétong bìxū yóu gōngsī fǎrén qiānzì.",
+      "meaning": {
+        "vi": "Bản hợp đồng này phải do pháp nhân công ty ký tên.",
+        "en": "This contract must be signed by the company's legal representative."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1104",
+    "hanzi": "发射",
+    "pinyin": "fāshè",
+    "meaning": {
+      "vi": "phóng; bắn; phát ra",
+      "en": "to launch; to fire; to transmit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科学家昨晚成功发射了一颗卫星。",
+      "pinyin": "Kēxuéjiā zuówǎn chénggōng fāshèle yìkē wèixīng.",
+      "meaning": {
+        "vi": "Các nhà khoa học đã phóng thành công một vệ tinh tối qua.",
+        "en": "Scientists successfully launched a satellite last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1105",
+    "hanzi": "发誓",
+    "pinyin": "fāshì",
+    "meaning": {
+      "vi": "thề; thề thốt",
+      "en": "to swear; to vow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他发誓以后再也不熬夜了。",
+      "pinyin": "Tā fāshì yǐhòu zài yě bù áoyè le.",
+      "meaning": {
+        "vi": "Anh ấy thề sau này sẽ không bao giờ thức khuya nữa.",
+        "en": "He swore that he would never stay up late again."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1106",
+    "hanzi": "法庭",
+    "pinyin": "fǎtíng",
+    "meaning": {
+      "vi": "tòa án; pháp đình",
+      "en": "courtroom; court of law"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "证人昨天在法庭上说出了真相。",
+      "pinyin": "Zhèngrén zuótiān zài fǎtíng shang shuōchūle zhēnxiàng.",
+      "meaning": {
+        "vi": "Nhân chứng hôm qua đã nói ra sự thật tại tòa án.",
+        "en": "The witness told the truth in court yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1107",
+    "hanzi": "发泄",
+    "pinyin": "fāxiè",
+    "meaning": {
+      "vi": "xả (cảm xúc); trút giận",
+      "en": "to vent; to let off (emotions)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "跑步是发泄压力的好办法。",
+      "pinyin": "Pǎobù shì fāxiè yālì de hǎo bànfǎ.",
+      "meaning": {
+        "vi": "Chạy bộ là cách tốt để giải tỏa áp lực.",
+        "en": "Running is a good way to vent stress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1108",
+    "hanzi": "发型",
+    "pinyin": "fàxíng",
+    "meaning": {
+      "vi": "kiểu tóc",
+      "en": "hairstyle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你换的新发型看起来真精神。",
+      "pinyin": "Nǐ huàn de xīn fàxíng kànqǐlái zhēn jīngshen.",
+      "meaning": {
+        "vi": "Kiểu tóc mới bạn đổi trông thật bảnh bao.",
+        "en": "Your new hairstyle looks really sharp."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1109",
+    "hanzi": "发芽",
+    "pinyin": "fāyá",
+    "meaning": {
+      "vi": "nảy mầm",
+      "en": "to sprout; to germinate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天来了，花盆里的种子发芽了。",
+      "pinyin": "Chūntiān láile, huāpén lǐ de zhǒngzi fāyá le.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, hạt giống trong chậu hoa đã nảy mầm.",
+        "en": "Spring has come, and the seeds in the flowerpot have sprouted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1110",
+    "hanzi": "发扬",
+    "pinyin": "fāyáng",
+    "meaning": {
+      "vi": "phát huy; nêu cao",
+      "en": "to carry forward; to promote; to develop"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人应该发扬吃苦耐劳的精神。",
+      "pinyin": "Niánqīngrén yīnggāi fāyáng chīkǔ-nàiláo de jīngshén.",
+      "meaning": {
+        "vi": "Người trẻ nên phát huy tinh thần chịu thương chịu khó.",
+        "en": "Young people should carry forward the spirit of hard work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1111",
+    "hanzi": "发扬光大",
+    "pinyin": "fāyáng-guāngdà",
+    "meaning": {
+      "vi": "phát huy rạng rỡ; làm rạng danh",
+      "en": "to carry forward and enhance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们有责任把传统文化发扬光大。",
+      "pinyin": "Wǒmen yǒu zérèn bǎ chuántǒng wénhuà fāyáng-guāngdà.",
+      "meaning": {
+        "vi": "Chúng ta có trách nhiệm phát huy rạng rỡ văn hóa truyền thống.",
+        "en": "We have a responsibility to carry forward traditional culture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1112",
+    "hanzi": "发言人",
+    "pinyin": "fāyánrén",
+    "meaning": {
+      "vi": "người phát ngôn",
+      "en": "spokesperson"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发言人在记者会上回应了提问。",
+      "pinyin": "Fāyánrén zài jìzhěhuì shang huíyìngle tíwèn.",
+      "meaning": {
+        "vi": "Người phát ngôn đã trả lời câu hỏi tại buổi họp báo.",
+        "en": "The spokesperson responded to questions at the press conference."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1113",
+    "hanzi": "发源",
+    "pinyin": "fāyuán",
+    "meaning": {
+      "vi": "bắt nguồn; khởi nguồn",
+      "en": "to originate; to rise (of a river)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "黄河发源于青藏高原。",
+      "pinyin": "Huánghé fāyuán yú Qīngzàng Gāoyuán.",
+      "meaning": {
+        "vi": "Hoàng Hà bắt nguồn từ cao nguyên Thanh Hải - Tây Tạng.",
+        "en": "The Yellow River originates on the Qinghai-Tibet Plateau."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1114",
+    "hanzi": "发源地",
+    "pinyin": "fāyuándì",
+    "meaning": {
+      "vi": "nơi phát tích; nơi khởi nguồn",
+      "en": "birthplace; place of origin; source"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古城是当地文化的发源地。",
+      "pinyin": "Zhè zuò gǔchéng shì dāngdì wénhuà de fāyuándì.",
+      "meaning": {
+        "vi": "Cổ trấn này là nơi khởi nguồn của văn hóa địa phương.",
+        "en": "This ancient city is the birthplace of the local culture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1115",
+    "hanzi": "法则",
+    "pinyin": "fǎzé",
+    "meaning": {
+      "vi": "quy tắc; nguyên tắc; quy luật",
+      "en": "law; rule; principle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要尊重自然界的基本法则。",
+      "pinyin": "Wǒmen yào zūnzhòng zìránjiè de jīběn fǎzé.",
+      "meaning": {
+        "vi": "Chúng ta phải tôn trọng những quy luật cơ bản của tự nhiên.",
+        "en": "We must respect the basic laws of nature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1116",
+    "hanzi": "法制",
+    "pinyin": "fǎzhì",
+    "meaning": {
+      "vi": "pháp chế; hệ thống pháp luật",
+      "en": "legal system; legality"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "国家正在不断健全法制体系。",
+      "pinyin": "Guójiā zhèngzài búduàn jiànquán fǎzhì tǐxì.",
+      "meaning": {
+        "vi": "Đất nước đang không ngừng hoàn thiện hệ thống pháp chế.",
+        "en": "The country is continuously improving its legal system."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1117",
+    "hanzi": "法治",
+    "pinyin": "fǎzhì",
+    "meaning": {
+      "vi": "pháp quyền; trị nước theo pháp luật",
+      "en": "rule of law"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "建设法治社会需要大家共同努力。",
+      "pinyin": "Jiànshè fǎzhì shèhuì xūyào dàjiā gòngtóng nǔlì.",
+      "meaning": {
+        "vi": "Xây dựng xã hội pháp quyền cần sự nỗ lực chung của mọi người.",
+        "en": "Building a society ruled by law requires everyone's joint effort."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1118",
+    "hanzi": "发作",
+    "pinyin": "fāzuò",
+    "meaning": {
+      "vi": "phát tác (bệnh); bùng lên (cảm xúc)",
+      "en": "to have an attack (of illness); to flare up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的老毛病最近又发作了。",
+      "pinyin": "Tā de lǎo máobìng zuìjìn yòu fāzuò le.",
+      "meaning": {
+        "vi": "Căn bệnh cũ của anh ấy gần đây lại tái phát.",
+        "en": "His old ailment flared up again recently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1119",
+    "hanzi": "废",
+    "pinyin": "fèi",
+    "meaning": {
+      "vi": "bỏ; phế bỏ; vô dụng",
+      "en": "waste; abandoned; to abolish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把用过的废纸放进回收箱。",
+      "pinyin": "Qǐng bǎ yòngguò de fèizhǐ fàngjìn huíshōuxiāng.",
+      "meaning": {
+        "vi": "Vui lòng bỏ giấy vụn đã dùng vào thùng tái chế.",
+        "en": "Please put used waste paper into the recycling bin."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1120",
+    "hanzi": "非",
+    "pinyin": "fēi",
+    "meaning": {
+      "vi": "không phải; phi-",
+      "en": "non-; not; wrong"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "非工作人员请勿进入这个房间。",
+      "pinyin": "Fēi gōngzuò rényuán qǐngwù jìnrù zhège fángjiān.",
+      "meaning": {
+        "vi": "Người không có nhiệm vụ vui lòng không vào căn phòng này.",
+        "en": "Non-staff personnel please do not enter this room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1121",
+    "hanzi": "诽谤",
+    "pinyin": "fěibàng",
+    "meaning": {
+      "vi": "phỉ báng; vu khống",
+      "en": "to slander; to defame"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在网上恶意诽谤他人是违法的。",
+      "pinyin": "Zài wǎngshang èyì fěibàng tārén shì wéifǎ de.",
+      "meaning": {
+        "vi": "Ác ý phỉ báng người khác trên mạng là hành vi vi phạm pháp luật.",
+        "en": "Maliciously slandering others online is illegal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1122",
+    "hanzi": "废除",
+    "pinyin": "fèichú",
+    "meaning": {
+      "vi": "bãi bỏ; hủy bỏ",
+      "en": "to abolish; to repeal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项不合理的旧规定已经被废除。",
+      "pinyin": "Zhè xiàng bù hélǐ de jiù guīdìng yǐjīng bèi fèichú.",
+      "meaning": {
+        "vi": "Quy định cũ bất hợp lý này đã được bãi bỏ.",
+        "en": "This unreasonable old regulation has been abolished."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1123",
+    "hanzi": "飞船",
+    "pinyin": "fēichuán",
+    "meaning": {
+      "vi": "tàu vũ trụ; phi thuyền",
+      "en": "spaceship; spacecraft"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "载人飞船已经安全返回地面。",
+      "pinyin": "Zàirén fēichuán yǐjīng ānquán fǎnhuí dìmiàn.",
+      "meaning": {
+        "vi": "Tàu vũ trụ có người lái đã quay trở về mặt đất an toàn.",
+        "en": "The crewed spacecraft has safely returned to Earth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1124",
+    "hanzi": "非但",
+    "pinyin": "fēidàn",
+    "meaning": {
+      "vi": "không những; không chỉ",
+      "en": "not only (used with 反而 or 还)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他非但没生气，反而笑着安慰我。",
+      "pinyin": "Tā fēidàn méi shēngqì, fǎn'ér xiàozhe ānwèi wǒ.",
+      "meaning": {
+        "vi": "Anh ấy không những không giận mà còn cười an ủi tôi.",
+        "en": "Not only did he not get angry, he smiled and comforted me instead."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1125",
+    "hanzi": "非得",
+    "pinyin": "fēiděi",
+    "meaning": {
+      "vi": "nhất định phải; bắt buộc phải",
+      "en": "must; to have to; to insist on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天都黑了，你非得现在出门吗？",
+      "pinyin": "Tiān dōu hēile, nǐ fēiděi xiànzài chūmén ma?",
+      "meaning": {
+        "vi": "Trời tối rồi, bạn nhất định phải ra ngoài bây giờ sao?",
+        "en": "It's already dark; do you really have to go out right now?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_1126",
+    "hanzi": "飞碟",
+    "pinyin": "fēidié",
+    "meaning": {
+      "vi": "đĩa bay (UFO)",
+      "en": "flying saucer; UFO"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电影里出现了一个会发光的飞碟。",
+      "pinyin": "Diànyǐng lǐ chūxiànle yígè huì fāguāng de fēidié.",
+      "meaning": {
+        "vi": "Trong phim xuất hiện một chiếc đĩa bay biết phát sáng.",
+        "en": "A glowing flying saucer appeared in the movie."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1127",
+    "hanzi": "非法",
+    "pinyin": "fēifǎ",
+    "meaning": {
+      "vi": "bất hợp pháp; phi pháp",
+      "en": "illegal; unlawful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方查处了一个非法经营的工厂。",
+      "pinyin": "Jǐngfāng cháchǔle yígè fēifǎ jīngyíng de gōngchǎng.",
+      "meaning": {
+        "vi": "Cảnh sát đã xử lý một nhà máy hoạt động trái phép.",
+        "en": "Police cracked down on a factory operating illegally."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1128",
+    "hanzi": "非凡",
+    "pinyin": "fēifán",
+    "meaning": {
+      "vi": "phi thường; xuất chúng",
+      "en": "extraordinary; exceptional"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位年轻的音乐家才华非凡。",
+      "pinyin": "Zhè wèi niánqīng de yīnyuèjiā cáihuá fēifán.",
+      "meaning": {
+        "vi": "Nhạc sĩ trẻ này có tài năng phi thường.",
+        "en": "This young musician has extraordinary talent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1129",
+    "hanzi": "沸沸扬扬",
+    "pinyin": "fèifèiyángyáng",
+    "meaning": {
+      "vi": "xôn xao; rầm rộ",
+      "en": "bubbling with noise; buzzing with rumors"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个消息很快传得沸沸扬扬。",
+      "pinyin": "Zhège xiāoxi hěn kuài chuán de fèifèiyángyáng.",
+      "meaning": {
+        "vi": "Tin tức này nhanh chóng lan truyền xôn xao.",
+        "en": "The news quickly became the talk of the town."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1130",
+    "hanzi": "废话",
+    "pinyin": "fèihuà",
+    "meaning": {
+      "vi": "lời vô ích; nói nhảm",
+      "en": "nonsense; rubbish; to talk nonsense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "时间紧迫，别说废话，直接讲重点。",
+      "pinyin": "Shíjiān jǐnpò, bié shuō fèihuà, zhíjiē jiǎng zhòngdiǎn.",
+      "meaning": {
+        "vi": "Thời gian gấp lắm, đừng nói nhảm nữa, vào thẳng trọng tâm đi.",
+        "en": "Time is tight; stop talking nonsense and get straight to the point."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1131",
+    "hanzi": "费劲",
+    "pinyin": "fèijìn",
+    "meaning": {
+      "vi": "tốn sức; vất vả; khó nhọc",
+      "en": "strenuous; requiring a lot of effort"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这箱子太沉了，搬起来真费劲。",
+      "pinyin": "Zhè xiāngzi tài chénle, bānqǐlái zhēn fèijìn.",
+      "meaning": {
+        "vi": "Cái thùng này nặng quá, bê lên thật tốn sức.",
+        "en": "This box is too heavy; it takes a lot of effort to lift."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1132",
+    "hanzi": "费力",
+    "pinyin": "fèilì",
+    "meaning": {
+      "vi": "tốn công; mất sức",
+      "en": "laborious; exhausting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "用这个新工具修自行车毫不费力。",
+      "pinyin": "Yòng zhège xīn gōngjù xiū zìxíngchē háo bù fèilì.",
+      "meaning": {
+        "vi": "Dùng dụng cụ mới này sửa xe đạp chẳng tốn chút sức nào.",
+        "en": "Fixing the bicycle with this new tool takes no effort at all."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1133",
+    "hanzi": "肥料",
+    "pinyin": "féiliào",
+    "meaning": {
+      "vi": "phân bón",
+      "en": "fertilizer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "农民伯伯给果树施了有机肥料。",
+      "pinyin": "Nóngmín bóbo gěi guǒshù shīle yǒujī féiliào.",
+      "meaning": {
+        "vi": "Bác nông dân đã bón phân hữu cơ cho cây ăn quả.",
+        "en": "The farmer applied organic fertilizer to the fruit trees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1134",
+    "hanzi": "废品",
+    "pinyin": "fèipǐn",
+    "meaning": {
+      "vi": "đồ phế thải; phế phẩm",
+      "en": "scrap; waste product; reject"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷常把旧报纸送到废品站。",
+      "pinyin": "Yéye cháng bǎ jiù bàozhǐ sòngdào fèipǐnzhàn.",
+      "meaning": {
+        "vi": "Ông nội thường mang báo cũ đến trạm thu mua phế liệu.",
+        "en": "Grandpa often takes old newspapers to the recycling station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1135",
+    "hanzi": "废弃",
+    "pinyin": "fèiqì",
+    "meaning": {
+      "vi": "bỏ đi; bỏ hoang; phế bỏ",
+      "en": "to abandon; to discard; derelict"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那座废弃的工厂改成了艺术园。",
+      "pinyin": "Nà zuò fèiqì de gōngchǎng gǎichéngle yìshùyuán.",
+      "meaning": {
+        "vi": "Nhà máy bỏ hoang đó đã được cải tạo thành công viên nghệ thuật.",
+        "en": "That abandoned factory was turned into an art park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1136",
+    "hanzi": "废寝忘食",
+    "pinyin": "fèiqǐn-wàngshí",
+    "meaning": {
+      "vi": "quên ăn quên ngủ",
+      "en": "to forget to eat and sleep (absorbed in work or study)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了完成实验，他废寝忘食地工作。",
+      "pinyin": "Wèile wánchéng shíyàn, tā fèiqǐn-wàngshí de gōngzuò.",
+      "meaning": {
+        "vi": "Để hoàn thành thí nghiệm, anh ấy làm việc quên ăn quên ngủ.",
+        "en": "To finish the experiment, he worked tirelessly, forgetting to eat and sleep."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1137",
+    "hanzi": "飞禽走兽",
+    "pinyin": "fēiqín-zǒushòu",
+    "meaning": {
+      "vi": "chim muông thú vật",
+      "en": "birds and beasts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片原始森林里有很多飞禽走兽。",
+      "pinyin": "Zhè piàn yuánshǐ sēnlín lǐ yǒu hěn duō fēiqín-zǒushòu.",
+      "meaning": {
+        "vi": "Trong khu rừng nguyên sinh này có rất nhiều chim muông thú vật.",
+        "en": "There are many birds and beasts in this primeval forest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1138",
+    "hanzi": "沸腾",
+    "pinyin": "fèiténg",
+    "meaning": {
+      "vi": "sôi; sôi sục; dâng trào (cảm xúc)",
+      "en": "to boil; to seethe with excitement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "锅里的水已经开始沸腾了。",
+      "pinyin": "Guō lǐ de shuǐ yǐjīng kāishǐ fèiténg le.",
+      "meaning": {
+        "vi": "Nước trong nồi đã bắt đầu sôi rồi.",
+        "en": "The water in the pot has already started to boil."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1139",
+    "hanzi": "绯闻",
+    "pinyin": "fēiwén",
+    "meaning": {
+      "vi": "tin đồn tình ái; bê bối tình cảm",
+      "en": "romantic rumor; love scandal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位演员从来不回应任何绯闻。",
+      "pinyin": "Nà wèi yǎnyuán cónglái bù huíyìng rènhé fēiwén.",
+      "meaning": {
+        "vi": "Diễn viên đó chưa bao giờ phản hồi bất kỳ tin đồn tình ái nào.",
+        "en": "That actor never responds to any romantic rumors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1140",
+    "hanzi": "废物",
+    "pinyin": "fèiwù",
+    "meaning": {
+      "vi": "đồ bỏ; rác thải; kẻ vô dụng",
+      "en": "waste; trash; good-for-nothing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "把旧瓶子做成花盆也算废物利用。",
+      "pinyin": "Bǎ jiù píngzi zuòchéng huāpén yě suàn fèiwù lìyòng.",
+      "meaning": {
+        "vi": "Dùng chai cũ làm chậu hoa cũng là cách tận dụng đồ phế thải.",
+        "en": "Turning old bottles into flowerpots counts as making good use of waste."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1141",
+    "hanzi": "飞翔",
+    "pinyin": "fēixiáng",
+    "meaning": {
+      "vi": "bay lượn",
+      "en": "to soar; to fly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几只白鸥在蓝天上自由飞翔。",
+      "pinyin": "Jǐ zhī bái'ōu zài lántiān shang zìyóu fēixiáng.",
+      "meaning": {
+        "vi": "Vài con hải âu trắng tự do bay lượn trên bầu trời xanh.",
+        "en": "Several white seagulls soared freely in the blue sky."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1142",
+    "hanzi": "废墟",
+    "pinyin": "fèixū",
+    "meaning": {
+      "vi": "đống đổ nát; tàn tích",
+      "en": "ruins"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地震过后，这里变成了一片废墟。",
+      "pinyin": "Dìzhèn guòhòu, zhèlǐ biànchéngle yípiàn fèixū.",
+      "meaning": {
+        "vi": "Sau trận động đất, nơi đây trở thành một đống đổ nát.",
+        "en": "After the earthquake, this place became a field of ruins."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1143",
+    "hanzi": "飞跃",
+    "pinyin": "fēiyuè",
+    "meaning": {
+      "vi": "nhảy vọt; bứt phá",
+      "en": "to leap; a dramatic breakthrough"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这几年我国科技实现了质的飞跃。",
+      "pinyin": "Zhè jǐ nián wǒguó kējì shíxiànle zhì de fēiyuè.",
+      "meaning": {
+        "vi": "Mấy năm nay khoa học công nghệ nước ta đã có bước nhảy vọt về chất.",
+        "en": "In recent years, our country's technology has achieved a qualitative leap."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1144",
+    "hanzi": "肥皂",
+    "pinyin": "féizào",
+    "meaning": {
+      "vi": "xà phòng",
+      "en": "soap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "吃饭前记得用肥皂把手洗干净。",
+      "pinyin": "Chīfàn qián jìde yòng féizào bǎ shǒu xǐ gānjìng.",
+      "meaning": {
+        "vi": "Trước khi ăn cơm nhớ rửa tay sạch sẽ bằng xà phòng.",
+        "en": "Remember to wash your hands clean with soap before eating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1145",
+    "hanzi": "坟",
+    "pinyin": "fén",
+    "meaning": {
+      "vi": "mộ; ngôi mộ",
+      "en": "grave; tomb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每年清明节我们都会回乡上坟。",
+      "pinyin": "Měinián Qīngmíngjié wǒmen dōu huì huíxiāng shàngfén.",
+      "meaning": {
+        "vi": "Mỗi năm vào tiết Thanh minh chúng tôi đều về quê tảo mộ.",
+        "en": "Every year at Qingming Festival, we go back to our hometown to visit the graves."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1146",
+    "hanzi": "粪",
+    "pinyin": "fèn",
+    "meaning": {
+      "vi": "phân (chất thải)",
+      "en": "dung; manure; feces"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "村里人常把牛粪晒干当作肥料。",
+      "pinyin": "Cūnlǐ rén cháng bǎ niúfèn shàigān dàngzuò féiliào.",
+      "meaning": {
+        "vi": "Người trong làng thường phơi khô phân bò để làm phân bón.",
+        "en": "Villagers often dry cow dung to use as fertilizer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1147",
+    "hanzi": "粪便",
+    "pinyin": "fènbiàn",
+    "meaning": {
+      "vi": "phân (chất thải tiêu hóa)",
+      "en": "feces; excrement; stool"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生建议他明天做一次粪便检查。",
+      "pinyin": "Yīshēng jiànyì tā míngtiān zuò yícì fènbiàn jiǎnchá.",
+      "meaning": {
+        "vi": "Bác sĩ khuyên anh ấy ngày mai làm xét nghiệm phân một lần.",
+        "en": "The doctor suggested he take a stool test tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1148",
+    "hanzi": "分辨",
+    "pinyin": "fēnbiàn",
+    "meaning": {
+      "vi": "phân biệt; nhận ra",
+      "en": "to distinguish; to tell apart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天太黑了，我分辨不出是谁来了。",
+      "pinyin": "Tiān tài hēile, wǒ fēnbiàn buchū shì shéi lái le.",
+      "meaning": {
+        "vi": "Trời tối quá, tôi không nhận ra được ai vừa đến.",
+        "en": "It's too dark; I can't tell who is coming."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1149",
+    "hanzi": "分成",
+    "pinyin": "fēnchéng",
+    "meaning": {
+      "vi": "chia thành; chia lợi nhuận",
+      "en": "to divide into; profit share"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师把全班同学分成四个小组。",
+      "pinyin": "Lǎoshī bǎ quánbān tóngxué fēnchéng sì gè xiǎozǔ.",
+      "meaning": {
+        "vi": "Cô giáo chia cả lớp thành bốn nhóm nhỏ.",
+        "en": "The teacher divided the whole class into four small groups."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1150",
+    "hanzi": "分寸",
+    "pinyin": "fēncun",
+    "meaning": {
+      "vi": "chừng mực; mức độ; sự vừa phải",
+      "en": "proper measure; tact; sense of proportion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他说话做事总是很有分寸。",
+      "pinyin": "Tā shuōhuà zuòshì zǒngshì hěn yǒu fēncun.",
+      "meaning": {
+        "vi": "Anh ấy ăn nói làm việc lúc nào cũng rất có chừng mực.",
+        "en": "He always shows a good sense of proportion in what he says and does."
+      }
+    }
+  }
+]
