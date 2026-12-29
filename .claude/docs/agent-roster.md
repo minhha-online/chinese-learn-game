@@ -7,7 +7,8 @@ domain lead) should delegate to specialists.
 
 Which model an agent runs on is set by the `model:` line in its own file;
 `model-tiers.md` lists the agents that pin one. Every other agent runs on the
-session's model.
+session's model. The main session can pass another model for one job: see
+"Supervisor and Workers" in `coordination-rules.md`.
 
 ## Tier 1 -- Leadership Agents
 | Agent | Domain | When to Use |
@@ -53,6 +54,7 @@ session's model.
 | `security-engineer` | Security | Anti-cheat, exploit prevention, save encryption, network security |
 | `accessibility-specialist` | Accessibility | WCAG compliance, colorblind modes, remapping, text scaling |
 | `live-ops-designer` | Live operations | Seasons, events, battle passes, retention, live economy |
+| `helper` | Easy jobs (Haiku) | Searches, test and build runs, asset counts; never writes files |
 | `community-manager` | Community | Patch notes, player feedback, crisis comms, community health |
 
 ## Engine-Specific Agents (use the set matching your engine)

@@ -31,6 +31,32 @@ pin in auto mode. Started by Claude through the Skill tool: no. Never tell a
 user a `haiku` skill saves money; an `opus` skill typed in a Sonnet session
 costs more. The agent-side `model:` is a different mechanism, and is applied.
 
+## Supervisor and Workers
+
+The main session runs on Opus and is the supervisor: it plans, assigns jobs,
+checks results and talks to the user. It picks each job's model by difficulty:
+
+| Difficulty | `model` | Jobs |
+|---|---|---|
+| **Easy**: no judgment needed | `haiku` (use `helper`) | Find files, run tests or a build and report, list missing voice clips |
+| **Normal**: clear plan, easy to check | `sonnet` | Build a test kind or a screen, write automated tests, fix a clear bug |
+| **Hard**: a mistake is costly or easy to miss | `opus` | Tones, readings and Vietnamese, saved progress, stage and puzzle design, final code review |
+
+An agent's own `model:` line is its default. Pass `model` in the `Agent` call
+when the job is harder or easier than that default. An agent marked `inherit`
+runs on Opus here, so pass `sonnet` for a Normal job.
+
+1. **Do very small jobs yourself.** A new agent must read the project first.
+2. **Brief each agent fully:** the goal, its files, what it must not touch, and
+   how to check the work.
+3. **Never let two agents edit the same file at once.**
+4. **Check the work, not only the report:** read the diff and the test result.
+5. **After two failed tries, move the job up one model.** If Opus fails twice,
+   stop and tell the user.
+
+The user has approved delegating this way. File writes and commits still follow
+the Collaboration Protocol: a worker writes only what the user approved.
+
 ## Subagents vs Agent Teams
 
 This project uses two distinct multi-agent patterns:

@@ -70,13 +70,17 @@ declares a tier except `/prototype`, which has no `model:` line, so it runs on
 the session's model. Whether the tier takes effect depends on how the skill starts
 (see the table at the top of this file).
 
-**Agent model tiers.** 30 agents use `model: inherit` and run on the session's
-model. 19 are pinned:
+**Which model for which job:** "Supervisor and Workers" in
+`coordination-rules.md`. A `model` passed in the `Agent` call beats the pin.
+
+**Agent model tiers.** 26 agents use `model: inherit` and run on the session's
+model, which `.claude/settings.json` sets to `opus`. 24 are pinned:
 
 - **opus (3):** `creative-director`, `producer`, `technical-director`. Under an
   Opus session an `opus` pin runs on the session's exact model, `[1m]` included,
   so it never gets a smaller window than its parent.
-- **sonnet (16):** `lead-programmer`, `prototyper`, `devops-engineer`,
+- **sonnet (20):** `gameplay-programmer`, `ui-programmer`, `tools-programmer`,
+  `qa-tester`, `lead-programmer`, `prototyper`, `devops-engineer`,
   `community-manager` and the 12 engine sub-specialists:
   `godot-csharp-specialist`, `godot-gdextension-specialist`,
   `godot-gdscript-specialist`, `godot-shader-specialist`,
@@ -88,8 +92,8 @@ model. 19 are pinned:
   `unity-ui-specialist` and `ue-umg-specialist`; `/team-release` spawns
   `devops-engineer` and `community-manager`, and `/team-live-ops` spawns
   `community-manager`.
-- **haiku (0):** no agent. The Haiku row above is for read-only lookups and
-  formatting; every agent drafts, writes or judges. Building CI pipelines and
+- **haiku (1):** `helper`, for searches and test runs. Every other agent drafts,
+  writes or judges. Building CI pipelines and
   writing player-facing text are Sonnet work, as they are for `/patch-notes`.
 
 Every agent not named above is `inherit`. The `model:` line in the agent's own
