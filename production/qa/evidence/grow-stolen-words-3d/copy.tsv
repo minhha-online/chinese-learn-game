@@ -1,0 +1,151 @@
+browser	/usr/bin/google-chrome
+time	2026-12-29 02:38:49
+render	cheap
+webgl	ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+ua	HeadlessChrome/159.0.0.0
+scene	0	title
+state	0	title	{"t":0.02,"score":0,"quest":"intro","solved":false,"miss":0,"x":0,"z":13.4,"strokes":0,"clean":0,"won":false,"gained":""}
+scene	1	play
+state	1	play	{"t":0.03,"score":0,"quest":"intro","solved":false,"miss":0,"x":0,"z":13.4,"strokes":0,"clean":0,"won":false,"gained":""}
+playinput	64	Enter
+saved	416	localstorage	stolen-words-3d
+frame	3481	8fec6b95
+frame	3482	576444a4
+frame	3483	9c49d0fc
+frame	3484	715300
+frame	3485	e43ff3f
+frame	3486	8c04a43f
+frame	3487	5d9f3924
+frame	3488	a1030900
+frame	3489	d2e5ac15
+frame	3490	e0d74118
+frame	3491	832aa022
+frame	3492	779bca97
+frame	3493	a8474f03
+frame	3494	c08c8dee
+frame	3495	83e7a8c9
+frame	3496	c9c8a7ae
+frame	3497	7a8cf353
+frame	3498	2982c8de
+frame	3499	27d0275c
+frame	3500	43d30a80
+frame	3501	87a3a406
+frame	3502	c34e5715
+frame	3503	22ac4fc7
+frame	3504	8eeef751
+frame	3505	1c4cd684
+frame	3506	e94e68be
+frame	3507	b31d884e
+frame	3508	3de37b49
+frame	3509	1976eebf
+frame	3510	4a4ab053
+frame	3511	36332a70
+frame	3512	fd2c29a
+frame	3513	fda0ea7e
+frame	3514	ee2fd825
+frame	3515	927ec788
+frame	3516	72bbcb0d
+frame	3517	eebc0126
+frame	3518	62a837f
+frame	3519	de3f0555
+frame	3520	1bdcad72
+frame	3521	6865b08e
+frame	3522	7e9f6763
+frame	3523	f6046d97
+frame	3524	9a6a8a5a
+frame	3525	f9b6b254
+frame	3526	19f5e3ae
+frame	3527	14e09986
+frame	3528	d2e3340e
+frame	3529	f2e3cd78
+frame	3530	dfd9ce56
+frame	3531	93d0de67
+frame	3532	4356cafe
+frame	3533	4cae4aad
+frame	3534	d865e020
+frame	3535	644032c5
+frame	3536	1b25b9e6
+frame	3537	a28cd703
+frame	3538	ed8271d
+frame	3539	b80ce3df
+frame	3540	a9771b29
+frame	3541	22c1bc42
+frame	3542	b98ac45c
+frame	3543	f4f4ba1
+frame	3544	67a74e87
+frame	3545	5bbc55f3
+frame	3546	b378c0f
+frame	3547	2c49a7c0
+frame	3548	7d0d4f11
+frame	3549	36227790
+frame	3550	18537764
+frame	3551	b457a591
+frame	3552	31fb1e74
+frame	3553	6a6fffa8
+frame	3554	fc36d1f9
+frame	3555	2c7a7ab5
+frame	3556	7924af3c
+frame	3557	1e63d673
+frame	3558	da61f9eb
+frame	3559	1e7b24fd
+frame	3560	2ecc6363
+frame	3561	1904ad8e
+frame	3562	7919ef9
+frame	3563	3f9c8aac
+frame	3564	2247996b
+frame	3565	376b3e7e
+frame	3566	24cac09b
+frame	3567	a383e99b
+frame	3568	a069c9c9
+frame	3569	8ccc69f9
+frame	3570	113a25cd
+frame	3571	ca4aa84d
+frame	3572	db8f2f13
+frame	3573	80e1dc87
+frame	3574	b33f7703
+frame	3575	8a1cbdd2
+frame	3576	18cfd9b9
+frame	3577	9a777886
+frame	3578	46452f8b
+frame	3579	2924fe6e
+frame	3580	9b5e0fc
+frame	3581	bc56e377
+frame	3582	84e9c028
+frame	3583	caa88e67
+frame	3584	70c92d39
+frame	3585	20089880
+frame	3586	74eeeb3b
+frame	3587	9a3be5d3
+frame	3588	53420e2f
+frame	3589	c249476d
+frame	3590	726d6e3d
+frame	3591	4666ce2
+frame	3592	fbc2bfb5
+frame	3593	20dc0997
+frame	3594	5d23a2fc
+frame	3595	3e3d7f92
+frame	3596	826c1927
+frame	3597	764a113a
+frame	3598	e0af34a6
+frame	3599	35b7d084
+frame	3600	59e95091
+state	3600	play	{"t":60.02,"score":4,"quest":"build","solved":false,"miss":0,"x":2.06,"z":-0.09,"strokes":0,"clean":2,"won":false,"gained":"我 想 喝 水"}
+loop	log	none	no loop() step was marked
+first	log	none	no state.beat
+pressure	none	the game set no number state.margin in play
+steptime	3600	0.045	2.800
+frametime	60	27.0	50.0	120	60	0
+done	3600	play	stop	60.0	6605
+console	0	[.WebGL-0x295c0035c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console	0	[.WebGL-0x295c0035c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console	0	[.WebGL-0x295c0035c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console	0	[.WebGL-0x295c0035c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+measured	1280x720
+text	play	html	28,20,135,42	28.5	12.44	inside	Giếng cạn
+text	play	html	1092,21,1144,41	25.5	10.38	inside	VI   en
+text	play	html	1182,21,1255,41	25.5	10.38	inside	Tắt tiếng
+text	play	html	210,636,287,656	25.5	12.44	inside	Sa Tăng
+text	play	html	210,661,673,685	30.0	15.37	inside	Nói: “Mời uống nước.” Chạm các chữ theo thứ tự.
+screen	3600	play	4c69d509	drawn
+uncaught	0
+shot	/home/user/chinese-learn-game/production/qa/evidence/grow-stolen-words-3d/copy.png	378826

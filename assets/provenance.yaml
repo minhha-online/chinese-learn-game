@@ -1,0 +1,38 @@
+# Where each file in assets/ and vendor/ came from, one entry per file. The field names are the
+# provenance record's, so the entries carry over when the game grows.
+# - path: assets/hit.wav      # relative to this game's folder
+#   origin: ai                # ai | bought | cc0 | you | outsourced | template | plugin | licensed | code | unknown
+#   tool: "what made or fetched it: the generator, or the script for code"
+#   model: "the model ID, when a model made it or an AI wrote its code"
+#   source: {vendor: "who made or sold it", product: "its name", url: "where from"}   # a download
+#   licence: {id: CC0-1.0}    # a download: the SPDX id where one exists
+#   date: 2026-01-31
+#   ships: true               # false for a file only the build uses
+#   placeholder: true         # until it is replaced; leave the line out otherwise
+- path: vendor/three.js
+  origin: licensed
+  source: {product: three.js, version: "0.186.1", url: https://threejs.org}
+  licence: {id: MIT}
+  tool: "esbuild 0.28.2, one plain script for play from a file"
+  date: 2026-12-29
+  ships: true
+- path: vendor/hanzi-data.js
+  origin: licensed
+  tool: "subset joined into one file by a script"
+  source: {vendor: "Make Me a Hanzi / Hanzi Writer", product: "hanzi-writer-data 2.0.1", url: "https://www.npmjs.com/package/hanzi-writer-data"}
+  licence: {id: Arphic-1999}
+  date: 2026-12-29
+  ships: true
+- path: vendor/ARPHICPL.TXT
+  origin: licensed
+  source: {vendor: "Arphic Technology", product: "Arphic Public License text", url: "https://www.npmjs.com/package/hanzi-writer-data"}
+  licence: {id: Arphic-1999}
+  date: 2026-12-29
+  ships: true
+- path: voice.js
+  origin: ai
+  tool: "Fish Audio s3-pro (free tier) through OpenRouter; cut and slowed with ffmpeg"
+  model: "fish-audio/s3-pro:free"
+  date: 2026-12-29
+  ships: true
+  placeholder: true   # check the provider's terms, or record a native speaker, before any release
