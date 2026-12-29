@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_5251",
+    "hanzi": "侦探",
+    "pinyin": "zhēntàn",
+    "meaning": {
+      "vi": "thám tử; điều tra, trinh sát",
+      "en": "detective; to investigate secretly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥很喜欢看侦探小说。",
+      "pinyin": "Gēge hěn xǐhuan kàn zhēntàn xiǎoshuō.",
+      "meaning": {
+        "vi": "Anh trai rất thích đọc tiểu thuyết trinh thám.",
+        "en": "My older brother really likes reading detective novels."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5252",
+    "hanzi": "珍稀",
+    "pinyin": "zhēnxī",
+    "meaning": {
+      "vi": "quý hiếm",
+      "en": "rare and precious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大熊猫是一种珍稀动物。",
+      "pinyin": "Dàxióngmāo shì yì zhǒng zhēnxī dòngwù.",
+      "meaning": {
+        "vi": "Gấu trúc lớn là một loài động vật quý hiếm.",
+        "en": "The giant panda is a rare and precious animal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5253",
+    "hanzi": "真心",
+    "pinyin": "zhēnxīn",
+    "meaning": {
+      "vi": "thật lòng; chân thành",
+      "en": "sincere; wholehearted; true heart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我真心感谢你这些年的帮助。",
+      "pinyin": "Wǒ zhēnxīn gǎnxiè nǐ zhèxiē nián de bāngzhù.",
+      "meaning": {
+        "vi": "Tôi thật lòng cảm ơn sự giúp đỡ của bạn suốt những năm qua.",
+        "en": "I sincerely thank you for your help over the years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5254",
+    "hanzi": "振兴",
+    "pinyin": "zhènxīng",
+    "meaning": {
+      "vi": "chấn hưng; phục hưng; phát triển mạnh",
+      "en": "to revitalize; to invigorate; to develop vigorously"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个地区正在大力振兴乡村经济。",
+      "pinyin": "Zhège dìqū zhèngzài dàlì zhènxīng xiāngcūn jīngjì.",
+      "meaning": {
+        "vi": "Khu vực này đang nỗ lực chấn hưng kinh tế nông thôn.",
+        "en": "This region is vigorously revitalizing its rural economy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5255",
+    "hanzi": "阵营",
+    "pinyin": "zhènyíng",
+    "meaning": {
+      "vi": "phe; phe phái; trận tuyến",
+      "en": "camp; faction; side"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场辩论分成了两个不同的阵营。",
+      "pinyin": "Zhè chǎng biànlùn fēnchéng le liǎng gè bùtóng de zhènyíng.",
+      "meaning": {
+        "vi": "Cuộc tranh luận này đã chia thành hai phe khác nhau.",
+        "en": "This debate divided into two different camps."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5256",
+    "hanzi": "真挚",
+    "pinyin": "zhēnzhì",
+    "meaning": {
+      "vi": "chân thành; tha thiết",
+      "en": "sincere; earnest; heartfelt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她向新婚的朋友送上了真挚的祝福。",
+      "pinyin": "Tā xiàng xīnhūn de péngyou sòngshàng le zhēnzhì de zhùfú.",
+      "meaning": {
+        "vi": "Cô ấy đã gửi lời chúc phúc chân thành đến người bạn mới cưới.",
+        "en": "She offered heartfelt blessings to her newlywed friend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5257",
+    "hanzi": "珍重",
+    "pinyin": "zhēnzhòng",
+    "meaning": {
+      "vi": "giữ gìn sức khỏe; trân trọng",
+      "en": "to take good care of oneself; to treasure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一路顺风，请多多珍重身体。",
+      "pinyin": "Yílù shùnfēng, qǐng duōduō zhēnzhòng shēntǐ.",
+      "meaning": {
+        "vi": "Thượng lộ bình an, xin hãy giữ gìn sức khỏe nhé.",
+        "en": "Have a safe trip, and please take good care of your health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5258",
+    "hanzi": "斟酌",
+    "pinyin": "zhēnzhuó",
+    "meaning": {
+      "vi": "cân nhắc; suy xét kỹ",
+      "en": "to consider carefully; to deliberate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在写这封信时反复斟酌用词。",
+      "pinyin": "Tā zài xiě zhè fēng xìn shí fǎnfù zhēnzhuó yòngcí.",
+      "meaning": {
+        "vi": "Anh ấy cân nhắc từ ngữ nhiều lần khi viết bức thư này.",
+        "en": "He carefully weighed his wording repeatedly while writing this letter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5259",
+    "hanzi": "振作",
+    "pinyin": "zhènzuò",
+    "meaning": {
+      "vi": "vực dậy tinh thần; phấn chấn lên",
+      "en": "to cheer up; to pull oneself together"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "失败并不可怕，你要尽快振作起来。",
+      "pinyin": "Shībài bìng bù kěpà, nǐ yào jǐnkuài zhènzuò qǐlái.",
+      "meaning": {
+        "vi": "Thất bại không đáng sợ, bạn cần nhanh chóng lấy lại tinh thần.",
+        "en": "Failure is nothing to fear; you need to pull yourself together quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5260",
+    "hanzi": "折射",
+    "pinyin": "zhéshè",
+    "meaning": {
+      "vi": "khúc xạ; phản ánh gián tiếp",
+      "en": "to refract; to reflect indirectly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个故事折射出当时的社会现实。",
+      "pinyin": "Zhège gùshi zhéshè chū dāngshí de shèhuì xiànshí.",
+      "meaning": {
+        "vi": "Câu chuyện này phản ánh thực trạng xã hội thời bấy giờ.",
+        "en": "This story reflects the social reality of that time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5261",
+    "hanzi": "折腾",
+    "pinyin": "zhēteng",
+    "meaning": {
+      "vi": "làm khổ; giày vò; lăn lộn; xoay xở tốn công",
+      "en": "to toss and turn; to cause trouble; to go back and forth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场重感冒把我折腾得够呛。",
+      "pinyin": "Zhè chǎng zhòng gǎnmào bǎ wǒ zhēteng de gòuqiàng.",
+      "meaning": {
+        "vi": "Trận cảm nặng này hành tôi khổ sở quá chừng.",
+        "en": "This bad cold really wore me out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5262",
+    "hanzi": "致",
+    "pinyin": "zhì",
+    "meaning": {
+      "vi": "gửi tới; bày tỏ; gây ra; dẫn đến",
+      "en": "to send; to extend; to cause; to result in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谨向各位老师致以诚挚的问候。",
+      "pinyin": "Jǐn xiàng gèwèi lǎoshī zhì yǐ chéngzhì de wènhòu.",
+      "meaning": {
+        "vi": "Xin trân trọng gửi lời thăm hỏi chân thành tới quý thầy cô.",
+        "en": "I respectfully extend sincere greetings to all the teachers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5263",
+    "hanzi": "置",
+    "pinyin": "zhì",
+    "meaning": {
+      "vi": "đặt; để; sắp đặt",
+      "en": "to place; to put; to set up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是把大家的利益置于首位。",
+      "pinyin": "Tā zǒngshì bǎ dàjiā de lìyì zhìyú shǒuwèi.",
+      "meaning": {
+        "vi": "Anh ấy luôn đặt lợi ích của mọi người lên hàng đầu.",
+        "en": "He always puts everyone's interests first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5264",
+    "hanzi": "织",
+    "pinyin": "zhī",
+    "meaning": {
+      "vi": "dệt; đan",
+      "en": "to weave; to knit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外婆正在给小孙子织毛衣。",
+      "pinyin": "Wàipó zhèngzài gěi xiǎo sūnzi zhī máoyī.",
+      "meaning": {
+        "vi": "Bà ngoại đang đan áo len cho cháu trai nhỏ.",
+        "en": "Grandma is knitting a sweater for her little grandson."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5265",
+    "hanzi": "治安",
+    "pinyin": "zhì'ān",
+    "meaning": {
+      "vi": "trị an; an ninh trật tự",
+      "en": "public security; law and order"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这一带的治安一直很好。",
+      "pinyin": "Zhè yídài de zhì'ān yìzhí hěn hǎo.",
+      "meaning": {
+        "vi": "An ninh trật tự khu vực này xưa nay luôn rất tốt.",
+        "en": "Public security in this area has always been very good."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5266",
+    "hanzi": "纸币",
+    "pinyin": "zhǐbì",
+    "meaning": {
+      "vi": "tiền giấy",
+      "en": "paper money; banknote"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在出门很少有人使用纸币了。",
+      "pinyin": "Xiànzài chūmén hěn shǎo yǒu rén shǐyòng zhǐbì le.",
+      "meaning": {
+        "vi": "Bây giờ ra ngoài rất ít người dùng tiền giấy nữa.",
+        "en": "Nowadays very few people use banknotes when going out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5267",
+    "hanzi": "指标",
+    "pinyin": "zhǐbiāo",
+    "meaning": {
+      "vi": "chỉ tiêu; chỉ số",
+      "en": "target; quota; indicator"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们部门提前完成了今年的销售指标。",
+      "pinyin": "Wǒmen bùmén tíqián wánchéng le jīnnián de xiāoshòu zhǐbiāo.",
+      "meaning": {
+        "vi": "Bộ phận của chúng tôi đã hoàn thành trước hạn chỉ tiêu doanh số năm nay.",
+        "en": "Our department met this year's sales target ahead of schedule."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5268",
+    "hanzi": "止步",
+    "pinyin": "zhǐbù",
+    "meaning": {
+      "vi": "dừng bước; dừng lại",
+      "en": "to halt; to stop advancing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "取得一点成绩后，我们不能止步不前。",
+      "pinyin": "Qǔdé yìdiǎn chéngjì hòu, wǒmen bù néng zhǐbù bùqián.",
+      "meaning": {
+        "vi": "Sau khi đạt được chút thành tích, chúng ta không được dừng bước.",
+        "en": "After achieving a little success, we must not stop moving forward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5269",
+    "hanzi": "制裁",
+    "pinyin": "zhìcái",
+    "meaning": {
+      "vi": "trừng phạt; chế tài",
+      "en": "to sanction; sanctions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "违法行为一定会受到法律的制裁。",
+      "pinyin": "Wéifǎ xíngwéi yídìng huì shòudào fǎlǜ de zhìcái.",
+      "meaning": {
+        "vi": "Hành vi vi phạm pháp luật nhất định sẽ bị pháp luật trừng phạt.",
+        "en": "Illegal acts will certainly face legal sanctions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5270",
+    "hanzi": "职称",
+    "pinyin": "zhíchēng",
+    "meaning": {
+      "vi": "chức danh nghề nghiệp",
+      "en": "professional title"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "张老师最近评上了高级职称。",
+      "pinyin": "Zhāng lǎoshī zuìjìn píngshàng le gāojí zhíchēng.",
+      "meaning": {
+        "vi": "Cô Trương gần đây đã được xét lên chức danh cao cấp.",
+        "en": "Teacher Zhang was recently awarded a senior professional title."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5271",
+    "hanzi": "致辞",
+    "pinyin": "zhìcí",
+    "meaning": {
+      "vi": "phát biểu; đọc diễn văn chào mừng",
+      "en": "to deliver a speech; to make remarks"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "校长在开幕式上发表了简短致辞。",
+      "pinyin": "Xiàozhǎng zài kāimùshì shàng fābiǎo le jiǎnduǎn zhìcí.",
+      "meaning": {
+        "vi": "Hiệu trưởng đã có bài phát biểu ngắn tại lễ khai mạc.",
+        "en": "The principal delivered a brief speech at the opening ceremony."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5272",
+    "hanzi": "至此",
+    "pinyin": "zhìcǐ",
+    "meaning": {
+      "vi": "đến đây; đến mức này",
+      "en": "up to this point; thus far"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛至此结束，双方表现都很出色。",
+      "pinyin": "Bǐsài zhìcǐ jiéshù, shuāngfāng biǎoxiàn dōu hěn chūsè.",
+      "meaning": {
+        "vi": "Trận đấu kết thúc tại đây, cả hai bên đều thể hiện rất xuất sắc.",
+        "en": "The match ends here, and both sides performed very well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5273",
+    "hanzi": "直达",
+    "pinyin": "zhídá",
+    "meaning": {
+      "vi": "đi thẳng tới; trực tiếp tới",
+      "en": "direct; nonstop (flight, train, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这趟列车可以直达北京。",
+      "pinyin": "Zhè tàng lièchē kěyǐ zhídá Běijīng.",
+      "meaning": {
+        "vi": "Chuyến tàu này có thể đi thẳng tới Bắc Kinh.",
+        "en": "This train goes directly to Beijing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5274",
+    "hanzi": "质地",
+    "pinyin": "zhìdì",
+    "meaning": {
+      "vi": "chất liệu; kết cấu bề mặt",
+      "en": "texture; quality of material"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这块布料质地非常柔软。",
+      "pinyin": "Zhè kuài bùliào zhìdì fēicháng róuruǎn.",
+      "meaning": {
+        "vi": "Mảnh vải này có chất liệu rất mềm mại.",
+        "en": "This piece of fabric has a very soft texture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5275",
+    "hanzi": "指点",
+    "pinyin": "zhǐdiǎn",
+    "meaning": {
+      "vi": "chỉ bảo; hướng dẫn; góp ý",
+      "en": "to give pointers; to guide; to advise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多亏老师耐心指点，我才进步这么快。",
+      "pinyin": "Duōkuī lǎoshī nàixīn zhǐdiǎn, wǒ cái jìnbù zhème kuài.",
+      "meaning": {
+        "vi": "Nhờ thầy kiên nhẫn chỉ bảo nên tôi mới tiến bộ nhanh như vậy.",
+        "en": "Thanks to the teacher's patient guidance, I made such rapid progress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5276",
+    "hanzi": "执法",
+    "pinyin": "zhífǎ",
+    "meaning": {
+      "vi": "chấp pháp; thi hành pháp luật",
+      "en": "to enforce the law; law enforcement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "执法人员在工作中必须公正无私。",
+      "pinyin": "Zhífǎ rényuán zài gōngzuò zhōng bìxū gōngzhèng wúsī.",
+      "meaning": {
+        "vi": "Nhân viên thi hành pháp luật phải công tâm vô tư trong công việc.",
+        "en": "Law enforcement officers must be fair and impartial in their work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5277",
+    "hanzi": "制服",
+    "pinyin": "zhìfú",
+    "meaning": {
+      "vi": "đồng phục; khuất phục, khống chế",
+      "en": "uniform; to subdue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家酒店的员工都穿着整齐的制服。",
+      "pinyin": "Zhè jiā jiǔdiàn de yuángōng dōu chuān zhe zhěngqí de zhìfú.",
+      "meaning": {
+        "vi": "Nhân viên khách sạn này đều mặc đồng phục chỉnh tề.",
+        "en": "All the staff at this hotel wear neat uniforms."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5278",
+    "hanzi": "致富",
+    "pinyin": "zhìfù",
+    "meaning": {
+      "vi": "làm giàu",
+      "en": "to become wealthy; to get rich"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他靠种植水果带领全村人一起致富。",
+      "pinyin": "Tā kào zhòngzhí shuǐguǒ dàilǐng quán cūn rén yìqǐ zhìfù.",
+      "meaning": {
+        "vi": "Anh ấy nhờ trồng trái cây mà dẫn dắt cả làng cùng làm giàu.",
+        "en": "By growing fruit, he led the whole village to become prosperous together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5279",
+    "hanzi": "直观",
+    "pinyin": "zhíguān",
+    "meaning": {
+      "vi": "trực quan; dễ thấy; sinh động",
+      "en": "visual; intuitive; direct"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "用图表展示数据会更加直观。",
+      "pinyin": "Yòng túbiǎo zhǎnshì shùjù huì gèngjiā zhíguān.",
+      "meaning": {
+        "vi": "Dùng biểu đồ để trình bày số liệu sẽ trực quan hơn.",
+        "en": "Presenting data with charts is much more intuitive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5280",
+    "hanzi": "只管",
+    "pinyin": "zhǐguǎn",
+    "meaning": {
+      "vi": "cứ việc; cứ yên tâm mà làm",
+      "en": "just go ahead and; feel free to; by all means"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有什么困难你只管告诉我。",
+      "pinyin": "Yǒu shénme kùnnan nǐ zhǐguǎn gàosu wǒ.",
+      "meaning": {
+        "vi": "Có khó khăn gì bạn cứ việc nói với tôi.",
+        "en": "If you have any difficulties, just feel free to tell me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5281",
+    "hanzi": "滞后",
+    "pinyin": "zhìhòu",
+    "meaning": {
+      "vi": "chậm trễ; tụt hậu; lạc hậu so với",
+      "en": "to lag behind; delayed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地的交通建设明显滞后于经济发展。",
+      "pinyin": "Dāngdì de jiāotōng jiànshè míngxiǎn zhìhòu yú jīngjì fāzhǎn.",
+      "meaning": {
+        "vi": "Hạ tầng giao thông địa phương rõ ràng chậm hơn so với phát triển kinh tế.",
+        "en": "Local transport infrastructure clearly lags behind economic development."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5282",
+    "hanzi": "之际",
+    "pinyin": "zhījì",
+    "meaning": {
+      "vi": "lúc; dịp; thời điểm",
+      "en": "at the time of; on the occasion of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春节来临之际，祝大家身体健康。",
+      "pinyin": "Chūnjié láilín zhījì, zhù dàjiā shēntǐ jiànkāng.",
+      "meaning": {
+        "vi": "Nhân dịp Tết đến, chúc mọi người sức khỏe dồi dào.",
+        "en": "On the occasion of Spring Festival, I wish everyone good health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5283",
+    "hanzi": "知己",
+    "pinyin": "zhījǐ",
+    "meaning": {
+      "vi": "tri kỷ; người hiểu rõ mình",
+      "en": "bosom friend; confidant; soulmate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人生难得遇到一位真正的知己。",
+      "pinyin": "Rénshēng nándé yùdào yí wèi zhēnzhèng de zhījǐ.",
+      "meaning": {
+        "vi": "Đời người khó gặp được một người tri kỷ thực sự.",
+        "en": "It is rare in life to meet a true confidant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5284",
+    "hanzi": "指甲",
+    "pinyin": "zhǐjia",
+    "meaning": {
+      "vi": "móng tay; móng chân",
+      "en": "fingernail; toenail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "饭前洗手，还要记得经常剪指甲。",
+      "pinyin": "Fàn qián xǐshǒu, hái yào jìde jīngcháng jiǎn zhǐjia.",
+      "meaning": {
+        "vi": "Rửa tay trước khi ăn, còn phải nhớ thường xuyên cắt móng tay.",
+        "en": "Wash your hands before meals, and remember to trim your nails regularly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5285",
+    "hanzi": "支架",
+    "pinyin": "zhījià",
+    "meaning": {
+      "vi": "giá đỡ; khung đỡ",
+      "en": "stand; bracket; support frame"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他买了一个手机支架放在桌子上。",
+      "pinyin": "Tā mǎi le yígè shǒujī zhījià fàng zài zhuōzi shàng.",
+      "meaning": {
+        "vi": "Anh ấy mua một chiếc giá đỡ điện thoại đặt trên bàn.",
+        "en": "He bought a phone stand and put it on the desk."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5286",
+    "hanzi": "指教",
+    "pinyin": "zhǐjiào",
+    "meaning": {
+      "vi": "chỉ bảo; góp ý (lời khiêm nhường)",
+      "en": "to give advice; to comment (polite)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我刚来公司，以后请大家多多指教。",
+      "pinyin": "Wǒ gāng lái gōngsī, yǐhòu qǐng dàjiā duōduō zhǐjiào.",
+      "meaning": {
+        "vi": "Tôi mới vào công ty, sau này mong mọi người chỉ bảo nhiều hơn.",
+        "en": "I am new to the company; please give me your guidance going forward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5287",
+    "hanzi": "直径",
+    "pinyin": "zhíjìng",
+    "meaning": {
+      "vi": "đường kính",
+      "en": "diameter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张圆桌的直径大约两米。",
+      "pinyin": "Zhè zhāng yuánzhuō de zhíjìng dàyuē liǎng mǐ.",
+      "meaning": {
+        "vi": "Đường kính của chiếc bàn tròn này khoảng hai mét.",
+        "en": "The diameter of this round table is about two meters."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5288",
+    "hanzi": "致敬",
+    "pinyin": "zhìjìng",
+    "meaning": {
+      "vi": "bày tỏ kính trọng; tri ân",
+      "en": "to pay tribute to; to salute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部作品旨在向经典电影致敬。",
+      "pinyin": "Zhè bù zuòpǐn zhǐzài xiàng jīngdiǎn diànyǐng zhìjìng.",
+      "meaning": {
+        "vi": "Tác phẩm này nhằm tri ân các bộ phim kinh điển.",
+        "en": "This work aims to pay tribute to classic films."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5289",
+    "hanzi": "直觉",
+    "pinyin": "zhíjué",
+    "meaning": {
+      "vi": "trực giác",
+      "en": "intuition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "直觉告诉我，今天可能会下雨。",
+      "pinyin": "Zhíjué gàosu wǒ, jīntiān kěnéng huì xiàyǔ.",
+      "meaning": {
+        "vi": "Trực giác mách bảo tôi hôm nay có thể sẽ mưa.",
+        "en": "My intuition tells me it might rain today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5290",
+    "hanzi": "知觉",
+    "pinyin": "zhījué",
+    "meaning": {
+      "vi": "cảm giác; tri giác",
+      "en": "consciousness; sensation; perception"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气太冷，我的手指都快失去知觉了。",
+      "pinyin": "Tiānqì tài lěng, wǒ de shǒuzhǐ dōu kuài shīqù zhījué le.",
+      "meaning": {
+        "vi": "Trời lạnh quá, ngón tay tôi sắp mất cảm giác rồi.",
+        "en": "It is so cold that my fingers are almost losing sensation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5291",
+    "hanzi": "指控",
+    "pinyin": "zhǐkòng",
+    "meaning": {
+      "vi": "cáo buộc; buộc tội",
+      "en": "to accuse; to charge; accusation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他坚决否认了对方的指控。",
+      "pinyin": "Tā jiānjué fǒurèn le duìfāng de zhǐkòng.",
+      "meaning": {
+        "vi": "Anh ấy kiên quyết phủ nhận cáo buộc của đối phương.",
+        "en": "He firmly denied the other side's accusation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5292",
+    "hanzi": "指令",
+    "pinyin": "zhǐlìng",
+    "meaning": {
+      "vi": "chỉ thị; lệnh",
+      "en": "instruction; command; directive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "机器人会严格按照指令完成任务。",
+      "pinyin": "Jīqìrén huì yángé ànzhào zhǐlìng wánchéng rènwu.",
+      "meaning": {
+        "vi": "Robot sẽ thực hiện nhiệm vụ nghiêm ngặt theo lệnh.",
+        "en": "The robot will strictly follow the instructions to complete the task."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5293",
+    "hanzi": "滞留",
+    "pinyin": "zhìliú",
+    "meaning": {
+      "vi": "mắc kẹt lại; lưu lại do bị cản trở",
+      "en": "to be stranded; to stay detained"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大雪导致许多旅客滞留在机场。",
+      "pinyin": "Dàxuě dǎozhì xǔduō lǚkè zhìliú zài jīchǎng.",
+      "meaning": {
+        "vi": "Tuyết rơi dày khiến nhiều hành khách bị mắc kẹt ở sân bay.",
+        "en": "Heavy snow left many travelers stranded at the airport."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5294",
+    "hanzi": "支流",
+    "pinyin": "zhīliú",
+    "meaning": {
+      "vi": "phụ lưu; nhánh sông",
+      "en": "tributary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条河是长江的一条重要支流。",
+      "pinyin": "Zhè tiáo hé shì Chángjiāng de yì tiáo zhòngyào zhīliú.",
+      "meaning": {
+        "vi": "Con sông này là một phụ lưu quan trọng của sông Trường Giang.",
+        "en": "This river is an important tributary of the Yangtze River."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5295",
+    "hanzi": "致力于",
+    "pinyin": "zhìlìyú",
+    "meaning": {
+      "vi": "dốc sức vào; chuyên tâm cống hiến cho",
+      "en": "to be dedicated to; to devote oneself to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们团队长期致力于环保技术研究。",
+      "pinyin": "Tāmen tuánduì chángqī zhìlìyú huánbǎo jìshù yánjiū.",
+      "meaning": {
+        "vi": "Nhóm của họ lâu nay chuyên tâm nghiên cứu công nghệ bảo vệ môi trường.",
+        "en": "Their team has long been dedicated to environmental technology research."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5296",
+    "hanzi": "芝麻",
+    "pinyin": "zhīma",
+    "meaning": {
+      "vi": "vừng; mè",
+      "en": "sesame"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面包上面撒了一层香香的芝麻。",
+      "pinyin": "Miànbāo shàngmiàn sǎ le yì céng xiāngxiāng de zhīma.",
+      "meaning": {
+        "vi": "Trên mặt bánh mì rắc một lớp mè thơm phức.",
+        "en": "A layer of fragrant sesame seeds is sprinkled on top of the bread."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5297",
+    "hanzi": "致命",
+    "pinyin": "zhìmìng",
+    "meaning": {
+      "vi": "chí mạng; gây chết người",
+      "en": "fatal; deadly; lethal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个致命的错误导致整个计划失败。",
+      "pinyin": "Zhège zhìmìng de cuòwù dǎozhì zhěnggè jìhuà shībài.",
+      "meaning": {
+        "vi": "Sai lầm chí mạng này đã khiến toàn bộ kế hoạch thất bại.",
+        "en": "This fatal mistake caused the entire plan to fail."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5298",
+    "hanzi": "指南",
+    "pinyin": "zhǐnán",
+    "meaning": {
+      "vi": "cẩm nang; tài liệu hướng dẫn",
+      "en": "guide; guidebook; manual"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出发前我买了一本旅游指南。",
+      "pinyin": "Chūfā qián wǒ mǎi le yì běn lǚyóu zhǐnán.",
+      "meaning": {
+        "vi": "Trước khi khởi hành tôi đã mua một cuốn cẩm nang du lịch.",
+        "en": "I bought a travel guide before setting off."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5299",
+    "hanzi": "稚嫩",
+    "pinyin": "zhìnèn",
+    "meaning": {
+      "vi": "non nớt; trẻ con; ngây ngô",
+      "en": "immature; tender; childish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的想法虽然有点儿稚嫩，但很有创意。",
+      "pinyin": "Tā de xiǎngfǎ suīrán yǒudiǎnr zhìnèn, dàn hěn yǒu chuàngyì.",
+      "meaning": {
+        "vi": "Ý tưởng của anh ấy tuy hơi non nớt nhưng rất sáng tạo.",
+        "en": "Although his idea is a bit immature, it is very creative."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5300",
+    "hanzi": "职能",
+    "pinyin": "zhínéng",
+    "meaning": {
+      "vi": "chức năng; nhiệm vụ",
+      "en": "function; role; duty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个部门都要认真履行自己的职能。",
+      "pinyin": "Měi gè bùmén dōu yào rènzhēn lǚxíng zìjǐ de zhínéng.",
+      "meaning": {
+        "vi": "Mỗi bộ phận đều phải thực hiện nghiêm túc chức năng của mình.",
+        "en": "Every department must earnestly fulfill its own functions."
+      }
+    }
+  }
+]

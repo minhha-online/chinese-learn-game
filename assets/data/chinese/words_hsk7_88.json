@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4351",
+    "hanzi": "物资",
+    "pinyin": "wùzī",
+    "meaning": {
+      "vi": "vật tư; hàng tiếp tế",
+      "en": "materials; supplies; goods"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "卡车连夜把救灾物资送往山区。",
+      "pinyin": "Kǎchē liányè bǎ jiùzāi wùzī sòngwǎng shānqū.",
+      "meaning": {
+        "vi": "Xe tải xuyên đêm chở hàng tiếp tế cứu trợ đến vùng núi.",
+        "en": "Trucks delivered disaster-relief supplies to the mountain area overnight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4352",
+    "hanzi": "席",
+    "pinyin": "xí",
+    "meaning": {
+      "vi": "chiếu; bàn tiệc; chỗ ngồi; (lượng từ) cuộc, tràng",
+      "en": "mat; banquet; seat; measure word for talks or banquets"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老先生的一席话让我茅塞顿开。",
+      "pinyin": "Lǎo xiānsheng de yì xí huà ràng wǒ máosè-dùnkāi.",
+      "meaning": {
+        "vi": "Một tràng lời khuyên của cụ ông khiến tôi vỡ lẽ ra.",
+        "en": "The old gentleman's words suddenly enlightened me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4353",
+    "hanzi": "稀",
+    "pinyin": "xī",
+    "meaning": {
+      "vi": "hiếm; loãng; thưa",
+      "en": "rare; watery; thin; sparse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这锅粥熬得太稀了，再煮一会儿吧。",
+      "pinyin": "Zhè guō zhōu áo de tài xī le, zài zhǔ yíhuìr ba.",
+      "meaning": {
+        "vi": "Nồi cháo này nấu loãng quá rồi, đun thêm một lát đi.",
+        "en": "This pot of porridge is too watery; let's simmer it a bit longer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4354",
+    "hanzi": "溪",
+    "pinyin": "xī",
+    "meaning": {
+      "vi": "suối nhỏ; khe suối",
+      "en": "stream; brook; creek"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山脚下有一条清澈见底的小溪。",
+      "pinyin": "Shānjiǎo xià yǒu yì tiáo qīngchè-jiàndǐ de xiǎoxī.",
+      "meaning": {
+        "vi": "Dưới chân núi có một con suối nhỏ trong vắt thấy đáy.",
+        "en": "At the foot of the mountain flows a crystal-clear little stream."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4355",
+    "hanzi": "虾",
+    "pinyin": "xiā",
+    "meaning": {
+      "vi": "tôm",
+      "en": "shrimp; prawn"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈在海鲜市场买了两斤新鲜的虾。",
+      "pinyin": "Māma zài hǎixiān shìchǎng mǎi le liǎng jīn xīnxiān de xiā.",
+      "meaning": {
+        "vi": "Mẹ mua hai cân tôm tươi ở chợ hải sản.",
+        "en": "Mom bought two jin of fresh shrimp at the seafood market."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4356",
+    "hanzi": "瞎",
+    "pinyin": "xiā",
+    "meaning": {
+      "vi": "mù; bừa bãi; nói mò",
+      "en": "blind; aimlessly; recklessly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你不清楚事实，千万别在旁边瞎说。",
+      "pinyin": "Nǐ bù qīngchu shìshí, qiānwàn bié zài pángbiān xiāshuō.",
+      "meaning": {
+        "vi": "Bạn không rõ sự thật, tuyệt đối đừng đứng bên nói bừa.",
+        "en": "You do not know the facts, so don't talk nonsense on the side."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4357",
+    "hanzi": "狭隘",
+    "pinyin": "xiá'ài",
+    "meaning": {
+      "vi": "hẹp hòi; chật hẹp; hạn hẹp",
+      "en": "narrow-minded; narrow; limited"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们看问题不能过于狭隘，要多角度思考。",
+      "pinyin": "Wǒmen kàn wèntí bùnéng guòyú xiá'ài, yào duō jiǎodù sīkǎo.",
+      "meaning": {
+        "vi": "Chúng ta nhìn nhận vấn đề không nên quá hẹp hòi, cần suy nghĩ từ nhiều góc độ.",
+        "en": "We should not view problems too narrowly; we need to think from multiple angles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4358",
+    "hanzi": "下半场",
+    "pinyin": "xiàbànchǎng",
+    "meaning": {
+      "vi": "hiệp hai; nửa sau (trận đấu, biểu diễn)",
+      "en": "second half (of a game or match)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "主队在下半场连进两球逆转获胜。",
+      "pinyin": "Zhǔduì zài xiàbànchǎng lián jìn liǎng qiú nìzhuǎn huòshèng.",
+      "meaning": {
+        "vi": "Đội chủ nhà ghi liền hai bàn trong hiệp hai để lội ngược dòng giành chiến thắng.",
+        "en": "The home team scored two consecutive goals in the second half to come from behind and win."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4359",
+    "hanzi": "下场",
+    "pinyin": "xiàchǎng",
+    "meaning": {
+      "vi": "rời sân; ra sân; kết cục (đọc xiàchang)",
+      "en": "to leave the field; to step onto the court; outcome (as xiàchang)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "队长脚踝扭伤了，只好提前下场休息。",
+      "pinyin": "Duìzhǎng jiǎohuái niǔshāng le, zhǐhǎo tíqián xiàchǎng xiūxi.",
+      "meaning": {
+        "vi": "Đội trưởng bị trật cổ chân nên đành rời sân nghỉ sớm.",
+        "en": "The captain sprained his ankle and had to leave the field early to rest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4360",
+    "hanzi": "瑕疵",
+    "pinyin": "xiácī",
+    "meaning": {
+      "vi": "tì vết; khuyết điểm nhỏ",
+      "en": "flaw; blemish; minor defect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件瓷器外观很美，几乎没有瑕疵。",
+      "pinyin": "Zhè jiàn cíqì wàiguān hěn měi, jīhū méiyǒu xiácī.",
+      "meaning": {
+        "vi": "Món đồ sứ này có vẻ ngoài rất đẹp, hầu như không có tì vết.",
+        "en": "This piece of porcelain looks beautiful and has almost no flaws."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4361",
+    "hanzi": "下达",
+    "pinyin": "xiàdá",
+    "meaning": {
+      "vi": "ban hành; truyền đạt (lệnh, chỉ thị)",
+      "en": "to issue; to transmit down (orders or instructions)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "总部昨晚已经下达了新的工作任务。",
+      "pinyin": "Zǒngbù zuówǎn yǐjīng xiàdá le xīn de gōngzuò rènwu.",
+      "meaning": {
+        "vi": "Trụ sở chính đã ban hành nhiệm vụ công việc mới từ tối qua.",
+        "en": "Headquarters already issued the new work tasks last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4362",
+    "hanzi": "下跌",
+    "pinyin": "xiàdiē",
+    "meaning": {
+      "vi": "sụt giảm; rớt giá",
+      "en": "to fall; to drop; to decline (in price or value)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近蔬菜价格比上个月明显下跌了。",
+      "pinyin": "Zuìjìn shūcài jiàgé bǐ shàng gè yuè míngxiǎn xiàdiē le.",
+      "meaning": {
+        "vi": "Gần đây giá rau củ đã giảm rõ rệt so với tháng trước.",
+        "en": "Vegetable prices have dropped noticeably recently compared to last month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4363",
+    "hanzi": "峡谷",
+    "pinyin": "xiágǔ",
+    "meaning": {
+      "vi": "hẻm núi",
+      "en": "canyon; gorge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条峡谷两岸峭壁陡峭，风景十分壮观。",
+      "pinyin": "Zhè tiáo xiágǔ liǎng'àn qiàobì dǒuqiào, fēngjǐng shífēn zhuàngguān.",
+      "meaning": {
+        "vi": "Hai bên hẻm núi này vách đá dựng đứng, phong cảnh vô cùng hùng vĩ.",
+        "en": "Both sides of this gorge have steep cliffs and magnificent scenery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4364",
+    "hanzi": "吓唬",
+    "pinyin": "xiàhu",
+    "meaning": {
+      "vi": "hù dọa; dọa nạt",
+      "en": "to frighten; to scare; to intimidate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他只是开个玩笑，别故意吓唬小朋友。",
+      "pinyin": "Tā zhǐshì kāi ge wánxiào, bié gùyì xiàhu xiǎopéngyou.",
+      "meaning": {
+        "vi": "Anh ấy chỉ đùa thôi, đừng cố tình dọa trẻ nhỏ.",
+        "en": "He is just joking; don't deliberately scare the little kids."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4365",
+    "hanzi": "下滑",
+    "pinyin": "xiàhuá",
+    "meaning": {
+      "vi": "trượt xuống; suy giảm",
+      "en": "to slide down; to decline; to slip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家老店近两年来的业绩持续下滑。",
+      "pinyin": "Zhè jiā lǎodiàn jìn liǎng nián lái de yèjì chíxù xiàhuá.",
+      "meaning": {
+        "vi": "Kết quả kinh doanh của cửa hàng lâu năm này liên tục suy giảm trong hai năm gần đây.",
+        "en": "This long-standing shop's performance has continued to decline over the past two years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4366",
+    "hanzi": "下级",
+    "pinyin": "xiàjí",
+    "meaning": {
+      "vi": "cấp dưới",
+      "en": "subordinate; lower level"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "好领导应该多听取下级的合理建议。",
+      "pinyin": "Hǎo lǐngdǎo yīnggāi duō tīngqǔ xiàjí de hélǐ jiànyì.",
+      "meaning": {
+        "vi": "Người lãnh đạo tốt nên lắng nghe nhiều ý kiến hợp lý từ cấp dưới.",
+        "en": "A good leader should listen more to reasonable suggestions from subordinates."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4367",
+    "hanzi": "下令",
+    "pinyin": "xiàlìng",
+    "meaning": {
+      "vi": "ra lệnh; hạ lệnh",
+      "en": "to give an order; to order"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "指挥员下令全体队员立刻撤离现场。",
+      "pinyin": "Zhǐhuīyuán xiàlìng quántǐ duìyuán lìkè chèlí xiànchǎng.",
+      "meaning": {
+        "vi": "Người chỉ huy ra lệnh cho toàn bộ thành viên lập tức rút khỏi hiện trường.",
+        "en": "The commander ordered all team members to evacuate the scene immediately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4368",
+    "hanzi": "下落",
+    "pinyin": "xiàluò",
+    "meaning": {
+      "vi": "tung tích; nơi ở; rơi xuống",
+      "en": "whereabouts; to drop; to fall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警察已经查明了那位失踪老人的下落。",
+      "pinyin": "Jǐngchá yǐjīng chámíng le nà wèi shīzōng lǎorén de xiàluò.",
+      "meaning": {
+        "vi": "Cảnh sát đã tìm ra tung tích của cụ già mất tích đó.",
+        "en": "The police have already determined the whereabouts of the missing elderly man."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4369",
+    "hanzi": "弦",
+    "pinyin": "xián",
+    "meaning": {
+      "vi": "dây đàn; dây cung",
+      "en": "string (of a musical instrument or bow)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "表演刚进行到一半，琴弦突然断了。",
+      "pinyin": "Biǎoyǎn gāng jìnxíng dào yíbàn, qínxián tūrán duàn le.",
+      "meaning": {
+        "vi": "Buổi biểu diễn mới đi được nửa chừng thì dây đàn bỗng đứt.",
+        "en": "Halfway through the performance, an instrument string suddenly snapped."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4370",
+    "hanzi": "陷",
+    "pinyin": "xiàn",
+    "meaning": {
+      "vi": "sa vào; lún xuống; mắc kẹt",
+      "en": "to sink into; to get stuck; to fall into"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下过雨后，汽车轮子陷在泥里出不来。",
+      "pinyin": "Xià guo yǔ hòu, qìchē lúnzi xiàn zài ní lǐ chū bù lái.",
+      "meaning": {
+        "vi": "Sau cơn mưa, bánh xe ô tô bị lún trong bùn không ra được.",
+        "en": "After the rain, the car tires got stuck in the mud and couldn't get out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4371",
+    "hanzi": "馅",
+    "pinyin": "xiàn",
+    "meaning": {
+      "vi": "nhân (bánh, sủi cảo)",
+      "en": "filling; stuffing (of dumplings or pastries)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我最爱吃韭菜鸡蛋馅的饺子。",
+      "pinyin": "Wǒ zuì ài chī jiǔcài jīdàn xiàn de jiǎozi.",
+      "meaning": {
+        "vi": "Tôi thích nhất ăn sủi cảo nhân hẹ trứng.",
+        "en": "My favorite dumplings are the ones with chive and egg filling."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4372",
+    "hanzi": "献",
+    "pinyin": "xiàn",
+    "meaning": {
+      "vi": "dâng; hiến; hiến tặng",
+      "en": "to donate; to dedicate; to present"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "许多年轻人周末排队去献血。",
+      "pinyin": "Xǔduō niánqīngrén zhōumò páiduì qù xiànxuè.",
+      "meaning": {
+        "vi": "Nhiều bạn trẻ xếp hàng đi hiến máu vào cuối tuần.",
+        "en": "Many young people line up to donate blood on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4373",
+    "hanzi": "掀",
+    "pinyin": "xiān",
+    "meaning": {
+      "vi": "hất; lật mở; dấy lên",
+      "en": "to lift; to flip over; to open"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他轻轻掀开锅盖，一股香味扑面而来。",
+      "pinyin": "Tā qīngqīng xiānkāi guōgài, yì gǔ xiāngwèi pūmiàn-érlái.",
+      "meaning": {
+        "vi": "Anh ấy khẽ nhấc nắp nồi lên, một làn hương thơm phả vào mặt.",
+        "en": "He gently lifted the pot lid, and a rich aroma wafted straight out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4374",
+    "hanzi": "显而易见",
+    "pinyin": "xiǎn'éryìjiàn",
+    "meaning": {
+      "vi": "rõ như ban ngày; hiển nhiên",
+      "en": "obvious; self-evident; plain to see"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坚持每天复习，成绩提高是显而易见的。",
+      "pinyin": "Jiānchí měitiān fùxí, chéngjì tígāo shì xiǎn'éryìjiàn de.",
+      "meaning": {
+        "vi": "Kiên trì ôn tập mỗi ngày thì việc nâng cao thành tích là điều hiển nhiên.",
+        "en": "If you persist in reviewing every day, improved grades are obvious."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4375",
+    "hanzi": "现成",
+    "pinyin": "xiànchéng",
+    "meaning": {
+      "vi": "sẵn có; làm sẵn",
+      "en": "ready-made; off-the-shelf; already available"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家里没有现成的菜，我们得去买。",
+      "pinyin": "Jiālǐ méiyǒu xiànchéng de cài, wǒmen děi qù mǎi.",
+      "meaning": {
+        "vi": "Ở nhà không có đồ ăn sẵn, chúng ta phải đi mua thôi.",
+        "en": "There is no ready-made food at home, so we have to go buy some."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4376",
+    "hanzi": "限定",
+    "pinyin": "xiàndìng",
+    "meaning": {
+      "vi": "hạn định; giới hạn quy định",
+      "en": "to limit; to restrict; to set a limit on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次比赛限定每队最多只能有五人。",
+      "pinyin": "Zhè cì bǐsài xiàndìng měi duì zuìduō zhǐnéng yǒu wǔ rén.",
+      "meaning": {
+        "vi": "Cuộc thi này giới hạn mỗi đội tối đa chỉ được có năm người.",
+        "en": "This competition restricts each team to a maximum of five people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4377",
+    "hanzi": "宪法",
+    "pinyin": "xiànfǎ",
+    "meaning": {
+      "vi": "hiến pháp",
+      "en": "constitution (of a country)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个公民都应当遵守宪法和法律。",
+      "pinyin": "Měi gè gōngmín dōu yīngdāng zūnshǒu xiànfǎ hé fǎlǜ.",
+      "meaning": {
+        "vi": "Mỗi công dân đều nên tuân thủ hiến pháp và pháp luật.",
+        "en": "Every citizen should abide by the constitution and the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4378",
+    "hanzi": "先锋",
+    "pinyin": "xiānfēng",
+    "meaning": {
+      "vi": "tiên phong; người đi đầu",
+      "en": "pioneer; vanguard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位科学家是新能源研究领域的先锋。",
+      "pinyin": "Zhè wèi kēxuéjiā shì xīn néngyuán yánjiū lǐngyù de xiānfēng.",
+      "meaning": {
+        "vi": "Nhà khoa học này là người tiên phong trong lĩnh vực nghiên cứu năng lượng mới.",
+        "en": "This scientist is a pioneer in the field of new energy research."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4379",
+    "hanzi": "巷",
+    "pinyin": "xiàng",
+    "meaning": {
+      "vi": "ngõ; hẻm",
+      "en": "lane; alley"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨后的小巷显得格外安静。",
+      "pinyin": "Yǔ hòu de xiǎoxiàng xiǎnde géwài ānjìng.",
+      "meaning": {
+        "vi": "Con hẻm nhỏ sau cơn mưa trông yên tĩnh lạ thường.",
+        "en": "The little alley seems extraordinarily quiet after the rain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4380",
+    "hanzi": "享",
+    "pinyin": "xiǎng",
+    "meaning": {
+      "vi": "hưởng; hưởng thụ; tận hưởng",
+      "en": "to enjoy; to share in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人辛苦了一辈子，现在终于可以享福了。",
+      "pinyin": "Lǎorén xīnkǔ le yíbèizi, xiànzài zhōngyú kěyǐ xiǎngfú le.",
+      "meaning": {
+        "vi": "Ông lão vất vả cả đời rồi, giờ cuối cùng cũng được hưởng phước.",
+        "en": "The old man worked hard his whole life and can finally enjoy a comfortable life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4381",
+    "hanzi": "镶",
+    "pinyin": "xiāng",
+    "meaning": {
+      "vi": "khảm; nạm; viền",
+      "en": "to inlay; to set; to mount; to border"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这枚戒指上面镶着一颗小小的钻石。",
+      "pinyin": "Zhè méi jièzhi shàngmian xiāngzhe yì kē xiǎoxiǎo de zuànshí.",
+      "meaning": {
+        "vi": "Trên chiếc nhẫn này có nạm một viên kim cương nho nhỏ.",
+        "en": "This ring is set with a tiny diamond."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4382",
+    "hanzi": "相伴",
+    "pinyin": "xiāngbàn",
+    "meaning": {
+      "vi": "đồng hành; bầu bạn bên nhau",
+      "en": "to accompany each other; to stay together"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们相伴走过了五十年的风风雨雨。",
+      "pinyin": "Tāmen xiāngbàn zǒuguò le wǔshí nián de fēngfēng-yǔyǔ.",
+      "meaning": {
+        "vi": "Họ đã đồng hành cùng nhau đi qua năm mươi năm sóng gió.",
+        "en": "They have accompanied each other through fifty years of ups and downs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4383",
+    "hanzi": "向导",
+    "pinyin": "xiàngdǎo",
+    "meaning": {
+      "vi": "người dẫn đường; hướng dẫn viên",
+      "en": "guide (person)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "进山徒步前，我们请了一位当地向导。",
+      "pinyin": "Jìnshān túbù qián, wǒmen qǐng le yí wèi dāngdì xiàngdǎo.",
+      "meaning": {
+        "vi": "Trước khi vào núi đi bộ, chúng tôi đã thuê một người dẫn đường địa phương.",
+        "en": "Before hiking into the mountains, we hired a local guide."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4384",
+    "hanzi": "想方设法",
+    "pinyin": "xiǎngfāng-shèfǎ",
+    "meaning": {
+      "vi": "tìm mọi cách; xoay xở đủ cách",
+      "en": "to try every possible means; to find a way"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家正在想方设法降低生产成本。",
+      "pinyin": "Dàjiā zhèngzài xiǎngfāng-shèfǎ jiàngdī shēngchǎn chéngběn.",
+      "meaning": {
+        "vi": "Mọi người đang tìm mọi cách giảm chi phí sản xuất.",
+        "en": "Everyone is trying every possible means to reduce production costs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4385",
+    "hanzi": "相辅相成",
+    "pinyin": "xiāngfǔ-xiāngchéng",
+    "meaning": {
+      "vi": "bổ trợ lẫn nhau; tương hỗ lẫn nhau",
+      "en": "to complement each other"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "理论学习与实践操作是相辅相成的。",
+      "pinyin": "Lǐlùn xuéxí yǔ shíjiàn cāozuò shì xiāngfǔ-xiāngchéng de.",
+      "meaning": {
+        "vi": "Học lý thuyết và thực hành luôn bổ trợ lẫn nhau.",
+        "en": "Theoretical study and practical operation complement each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4386",
+    "hanzi": "祥和",
+    "pinyin": "xiánghé",
+    "meaning": {
+      "vi": "yên bình; hài hòa; an lành",
+      "en": "peaceful; harmonious; serene"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春节期间，整个小区充满了祥和的气氛。",
+      "pinyin": "Chūnjié qījiān, zhěnggè xiǎoqū chōngmǎn le xiánghé de qìfēn.",
+      "meaning": {
+        "vi": "Dịp Tết, cả khu dân cư tràn ngập bầu không khí an lành.",
+        "en": "During the Spring Festival, the entire neighborhood was filled with a peaceful atmosphere."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4387",
+    "hanzi": "相继",
+    "pinyin": "xiāngjì",
+    "meaning": {
+      "vi": "lần lượt; nối tiếp nhau",
+      "en": "one after another; in succession"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛快开始时，观众们相继入座。",
+      "pinyin": "Bǐsài kuài kāishǐ shí, guānzhòngmen xiāngjì rùzuò.",
+      "meaning": {
+        "vi": "Khi trận đấu sắp bắt đầu, khán giả lần lượt ngồi vào chỗ.",
+        "en": "As the match was about to start, the spectators took their seats one after another."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4388",
+    "hanzi": "橡胶",
+    "pinyin": "xiàngjiāo",
+    "meaning": {
+      "vi": "cao su",
+      "en": "rubber"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做实验时最好戴上橡胶手套。",
+      "pinyin": "Zuò shíyàn shí zuìhǎo dài shàng xiàngjiāo shǒutào.",
+      "meaning": {
+        "vi": "Khi làm thí nghiệm tốt nhất nên đeo găng tay cao su.",
+        "en": "It is best to wear rubber gloves when doing experiments."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4389",
+    "hanzi": "详尽",
+    "pinyin": "xiángjìn",
+    "meaning": {
+      "vi": "tường tận; chi tiết đầy đủ",
+      "en": "detailed; thorough; exhaustive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "报告对此次调查的结果作了详尽说明。",
+      "pinyin": "Bàogào duì cǐcì diàochá de jiéguǒ zuò le xiángjìn shuōmíng.",
+      "meaning": {
+        "vi": "Bản báo cáo đã giải thích tường tận về kết quả đợt điều tra này.",
+        "en": "The report gave a thorough explanation of the results of this survey."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4390",
+    "hanzi": "相近",
+    "pinyin": "xiāngjìn",
+    "meaning": {
+      "vi": "gần giống; tương đồng; sát nhau",
+      "en": "similar; close (in meaning, age, or distance)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两个词意思相近，但用法不同。",
+      "pinyin": "Zhè liǎng gè cí yìsi xiāngjìn, dàn yòngfǎ bùtóng.",
+      "meaning": {
+        "vi": "Hai từ này có nghĩa gần giống nhau nhưng cách dùng khác nhau.",
+        "en": "These two words are similar in meaning, but used differently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4391",
+    "hanzi": "向来",
+    "pinyin": "xiànglái",
+    "meaning": {
+      "vi": "xưa nay; từ trước đến giờ",
+      "en": "always; all along"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他向来守时，很少迟到。",
+      "pinyin": "Tā xiànglái shǒushí, hěn shǎo chídào.",
+      "meaning": {
+        "vi": "Anh ấy xưa nay luôn đúng giờ, rất hiếm khi đến muộn.",
+        "en": "He has always been punctual and is rarely late."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4392",
+    "hanzi": "响亮",
+    "pinyin": "xiǎngliàng",
+    "meaning": {
+      "vi": "vang dội; to rõ; nổi tiếng",
+      "en": "loud and clear; resonant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "操场上传来孩子们响亮的歌声。",
+      "pinyin": "Cāochǎng shàng chuánlái háizimen xiǎngliàng de gēshēng.",
+      "meaning": {
+        "vi": "Từ sân tập vọng lên tiếng hát vang dội của lũ trẻ.",
+        "en": "The children's loud and clear singing drifted from the playground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4393",
+    "hanzi": "香料",
+    "pinyin": "xiāngliào",
+    "meaning": {
+      "vi": "gia vị thơm; hương liệu",
+      "en": "spices; flavorings; fragrance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "炖肉时加点香料会更香。",
+      "pinyin": "Dùnròu shí jiā diǎn xiāngliào huì gèng xiāng.",
+      "meaning": {
+        "vi": "Khi hầm thịt thêm chút gia vị thơm sẽ càng dậy mùi hơn.",
+        "en": "Adding some spices when stewing meat makes it more fragrant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4394",
+    "hanzi": "相貌",
+    "pinyin": "xiàngmào",
+    "meaning": {
+      "vi": "diện mạo; ngoại hình; tướng mạo",
+      "en": "appearance; looks; facial features"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这对双胞胎的相貌几乎一模一样。",
+      "pinyin": "Zhè duì shuāngbāotāi de xiàngmào jīhū yìmú-yíyàng.",
+      "meaning": {
+        "vi": "Ngoại hình của cặp song sinh này gần như giống hệt nhau.",
+        "en": "These twins look almost identical in appearance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4395",
+    "hanzi": "镶嵌",
+    "pinyin": "xiāngqiàn",
+    "meaning": {
+      "vi": "khảm; nạm; gắn vào",
+      "en": "to inlay; to embed; to set"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "木盒表面镶嵌着精美的贝壳图案。",
+      "pinyin": "Mùhé biǎomiàn xiāngqiànzhe jīngměi de bèiké tú'àn.",
+      "meaning": {
+        "vi": "Trên bề mặt hộp gỗ khảm hoa văn vỏ sò tinh xảo.",
+        "en": "The surface of the wooden box is inlaid with exquisite seashell patterns."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4396",
+    "hanzi": "乡亲",
+    "pinyin": "xiāngqīn",
+    "meaning": {
+      "vi": "bà con quê; người cùng quê",
+      "en": "fellow villagers; folks from one's hometown"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年回老家时，乡亲们都热情地来打招呼。",
+      "pinyin": "Guònián huí lǎojiā shí, xiāngqīnmen dōu rèqíng de lái dǎ zhāohu.",
+      "meaning": {
+        "vi": "Tết về quê, bà con lối xóm đều nhiệt tình đến hỏi thăm.",
+        "en": "When I returned home for the New Year, the fellow villagers warmly came over to greet me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4397",
+    "hanzi": "相识",
+    "pinyin": "xiāngshí",
+    "meaning": {
+      "vi": "quen biết; sự quen biết",
+      "en": "to know each other; to be acquainted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们是在一次志愿活动中相识的。",
+      "pinyin": "Wǒmen shì zài yícì zhìyuàn huódòng zhōng xiāngshí de.",
+      "meaning": {
+        "vi": "Chúng tôi quen biết nhau trong một hoạt động tình nguyện.",
+        "en": "We got to know each other during a volunteer activity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4398",
+    "hanzi": "相提并论",
+    "pinyin": "xiāngtí-bìnglùn",
+    "meaning": {
+      "vi": "đặt ngang hàng để so sánh; đánh đồng",
+      "en": "to mention in the same breath; to equate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两件事性质不同，不能相提并论。",
+      "pinyin": "Zhè liǎng jiàn shì xìngzhì bùtóng, bùnéng xiāngtí-bìnglùn.",
+      "meaning": {
+        "vi": "Hai chuyện này có bản chất khác nhau, không thể đặt ngang hàng so sánh.",
+        "en": "These two matters differ in nature and cannot be lumped together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4399",
+    "hanzi": "相通",
+    "pinyin": "xiāngtōng",
+    "meaning": {
+      "vi": "thông nhau; tương đồng",
+      "en": "interconnected; in common; aligned"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "很多语言的语法规律其实是相通的。",
+      "pinyin": "Hěn duō yǔyán de yǔfǎ guīlǜ qíshí shì xiāngtōng de.",
+      "meaning": {
+        "vi": "Quy luật ngữ pháp của nhiều ngôn ngữ thực ra có điểm tương đồng.",
+        "en": "The grammatical rules of many languages actually have much in common."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4400",
+    "hanzi": "乡下",
+    "pinyin": "xiāngxia",
+    "meaning": {
+      "vi": "nông thôn; miền quê",
+      "en": "countryside; rural area"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每到周末，我就喜欢去乡下呼吸新鲜空气。",
+      "pinyin": "Měi dào zhōumò, wǒ jiù xǐhuan qù xiāngxia hūxī xīnxiān kōngqì.",
+      "meaning": {
+        "vi": "Cứ đến cuối tuần là tôi thích về vùng quê hít thở không khí trong lành.",
+        "en": "Every weekend, I like to go to the countryside to breathe fresh air."
+      }
+    }
+  }
+]

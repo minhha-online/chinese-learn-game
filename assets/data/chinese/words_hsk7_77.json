@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3801",
+    "hanzi": "顺差",
+    "pinyin": "shùnchā",
+    "meaning": {
+      "vi": "thặng dư (thường dùng cho thương mại)",
+      "en": "surplus; favorable balance (usually of trade)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "该国去年的对外贸易实现了较大的顺差。",
+      "pinyin": "Gāi guó qùnián de duìwài màoyì shíxiànle jiàodà de shùnchā.",
+      "meaning": {
+        "vi": "Ngoại thương của nước này năm ngoái đạt mức thặng dư khá lớn.",
+        "en": "The country achieved a fairly large foreign trade surplus last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3802",
+    "hanzi": "顺畅",
+    "pinyin": "shùnchàng",
+    "meaning": {
+      "vi": "trôi chảy; thông suốt",
+      "en": "smooth; unimpeded; unobstructed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新修的高速公路通车后，交通变得顺畅多了。",
+      "pinyin": "Xīn xiū de gāosù gōnglù tōngchē hòu, jiāotōng biànde shùnchàng duō le.",
+      "meaning": {
+        "vi": "Sau khi tuyến đường cao tốc mới thông xe, giao thông trở nên thông suốt hơn nhiều.",
+        "en": "After the newly built expressway opened, traffic became much smoother."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3803",
+    "hanzi": "顺从",
+    "pinyin": "shùncóng",
+    "meaning": {
+      "vi": "tuân theo; nghe lời; phục tùng",
+      "en": "to obey; to submit to; compliant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他并不愿意盲目顺从别人的安排。",
+      "pinyin": "Tā bìng bú yuànyì mángmù shùncóng biérén de ānpái.",
+      "meaning": {
+        "vi": "Anh ấy không muốn mù quáng nghe theo sự sắp xếp của người khác.",
+        "en": "He is unwilling to blindly obey other people's arrangements."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3804",
+    "hanzi": "枢纽",
+    "pinyin": "shūniǔ",
+    "meaning": {
+      "vi": "đầu mối; trung tâm (giao thông, hệ thống)",
+      "en": "hub; pivot; key junction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市是全国重要的铁路交通枢纽。",
+      "pinyin": "Zhè zuò chéngshì shì quánguó zhòngyào de tiělù jiāotōng shūniǔ.",
+      "meaning": {
+        "vi": "Thành phố này là đầu mối giao thông đường sắt quan trọng của cả nước.",
+        "en": "This city is an important national railway hub."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3805",
+    "hanzi": "顺理成章",
+    "pinyin": "shùnlǐ-chéngzhāng",
+    "meaning": {
+      "vi": "hợp lý đương nhiên; thuận lý thành chương",
+      "en": "logical and natural; a matter of course"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她工作一直很出色，升职也是顺理成章的事。",
+      "pinyin": "Tā gōngzuò yìzhí hěn chūsè, shēngzhí yě shì shùnlǐ-chéngzhāng de shì.",
+      "meaning": {
+        "vi": "Cô ấy làm việc luôn xuất sắc, nên chuyện được thăng chức cũng là lẽ đương nhiên.",
+        "en": "Her work has always been outstanding, so her promotion is a matter of course."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3806",
+    "hanzi": "顺路",
+    "pinyin": "shùnlù",
+    "meaning": {
+      "vi": "tiện đường; nhân tiện trên đường",
+      "en": "on the way; convenient along one's route"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我回家顺路，可以开车送你到地铁站。",
+      "pinyin": "Wǒ huíjiā shùnlù, kěyǐ kāichē sòng nǐ dào dìtiězhàn.",
+      "meaning": {
+        "vi": "Trên đường về nhà tôi tiện đường, có thể lái xe chở bạn ra ga tàu điện ngầm.",
+        "en": "It's on my way home, so I can drive you to the subway station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3807",
+    "hanzi": "顺其自然",
+    "pinyin": "shùnqízìrán",
+    "meaning": {
+      "vi": "thuận theo tự nhiên",
+      "en": "to let nature take its course"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "既然已经尽力了，结果就顺其自然吧。",
+      "pinyin": "Jìrán yǐjīng jìnlì le, jiéguǒ jiù shùnqízìrán ba.",
+      "meaning": {
+        "vi": "Đã cố hết sức rồi thì kết quả cứ để thuận theo tự nhiên đi.",
+        "en": "Since we have already done our best, let's let the outcome take its course."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3808",
+    "hanzi": "顺势",
+    "pinyin": "shùnshì",
+    "meaning": {
+      "vi": "thuận đà; nhân đà; theo xu thế",
+      "en": "taking advantage of the momentum or trend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "企业应该顺势调整方向，抓住市场新机遇。",
+      "pinyin": "Qǐyè yīnggāi shùnshì tiáozhěng fāngxiàng, zhuāzhù shìchǎng xīn jīyù.",
+      "meaning": {
+        "vi": "Doanh nghiệp nên thuận theo xu thế điều chỉnh định hướng để nắm bắt cơ hội thị trường mới.",
+        "en": "Companies should adjust their direction with the trend to seize new market opportunities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3809",
+    "hanzi": "顺手",
+    "pinyin": "shùnshǒu",
+    "meaning": {
+      "vi": "tiện tay; thuận tay",
+      "en": "conveniently while doing something else; handy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "离开会议室时，请顺手把灯关掉。",
+      "pinyin": "Líkāi huìyìshì shí, qǐng shùnshǒu bǎ dēng guāndiào.",
+      "meaning": {
+        "vi": "Khi rời phòng họp, vui lòng tiện tay tắt đèn giúp nhé.",
+        "en": "Please turn off the lights on your way out of the meeting room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3810",
+    "hanzi": "顺心",
+    "pinyin": "shùnxīn",
+    "meaning": {
+      "vi": "vừa ý; như ý; suôn sẻ",
+      "en": "satisfactory; going as one wishes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "祝你新的一年工作顺利，事事顺心。",
+      "pinyin": "Zhù nǐ xīn de yì nián gōngzuò shùnlì, shìshì shùnxīn.",
+      "meaning": {
+        "vi": "Chúc bạn năm mới công việc thuận lợi, vạn sự như ý.",
+        "en": "Wishing you smooth work and everything going your way in the new year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3811",
+    "hanzi": "顺延",
+    "pinyin": "shùnyán",
+    "meaning": {
+      "vi": "lùi lại; hoãn nối tiếp (thời gian)",
+      "en": "to postpone accordingly; to carry over (a deadline or date)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "报名截止日期遇到周末将顺延至下周一。",
+      "pinyin": "Bàomíng jiézhǐ rìqī yùdào zhōumò jiāng shùnyán zhì xià zhōuyī.",
+      "meaning": {
+        "vi": "Nếu hạn đăng ký rơi vào cuối tuần thì sẽ lùi sang thứ Hai tuần sau.",
+        "en": "If the registration deadline falls on a weekend, it will be extended to the following Monday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3812",
+    "hanzi": "顺应",
+    "pinyin": "shùnyìng",
+    "meaning": {
+      "vi": "thích ứng; thuận theo (xu thế, lòng dân)",
+      "en": "to comply with; to adapt to; to go along with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要顺应时代变化，不断学习新技能。",
+      "pinyin": "Wǒmen yào shùnyìng shídài biànhuà, búduàn xuéxí xīn jìnéng.",
+      "meaning": {
+        "vi": "Chúng ta cần thuận theo sự thay đổi của thời đại, không ngừng học hỏi kỹ năng mới.",
+        "en": "We should adapt to the changing times and constantly learn new skills."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3813",
+    "hanzi": "说不上",
+    "pinyin": "shuōbushàng",
+    "meaning": {
+      "vi": "không thể nói là; không gọi là; không nói rõ được",
+      "en": "cannot be called; cannot really say; can't tell"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我平时说不上特别喜欢喝茶，偶尔喝一点。",
+      "pinyin": "Wǒ píngshí shuōbushàng tèbié xǐhuan hē chá, ǒu'ěr hē yìdiǎn.",
+      "meaning": {
+        "vi": "Bình thường tôi không hẳn là đặc biệt thích uống trà, thỉnh thoảng uống một chút thôi.",
+        "en": "I can't say I especially love drinking tea; I just have some occasionally."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3814",
+    "hanzi": "硕果",
+    "pinyin": "shuòguǒ",
+    "meaning": {
+      "vi": "thành quả lớn; quả ngọt to lớn",
+      "en": "great achievements; abundant fruit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过多年努力，团队的科研工作硕果累累。",
+      "pinyin": "Jīngguò duō nián nǔlì, tuánduì de kēyán gōngzuò shuòguǒ léiléi.",
+      "meaning": {
+        "vi": "Sau nhiều năm nỗ lực, công tác nghiên cứu khoa học của nhóm đã gặt hái vô số thành quả.",
+        "en": "After years of hard work, the team's research has yielded abundant achievements."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3815",
+    "hanzi": "说谎",
+    "pinyin": "shuōhuǎng",
+    "meaning": {
+      "vi": "nói dối",
+      "en": "to tell a lie; to lie"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做错了事应该诚实道歉，不要说谎。",
+      "pinyin": "Zuòcuòle shì yīnggāi chéngshí dàoqiàn, bú yào shuōhuǎng.",
+      "meaning": {
+        "vi": "Làm sai thì nên thành thật xin lỗi, đừng nói dối.",
+        "en": "If you do something wrong, apologize honestly instead of lying."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3816",
+    "hanzi": "说情",
+    "pinyin": "shuōqíng",
+    "meaning": {
+      "vi": "nói đỡ; xin xỏ giúp",
+      "en": "to plead for mercy; to intercede on someone's behalf"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他违背了原则，谁来替他说情都没用。",
+      "pinyin": "Tā wéibèile yuánzé, shéi lái tì tā shuōqíng dōu méi yòng.",
+      "meaning": {
+        "vi": "Anh ấy đã vi phạm nguyên tắc, ai đến nói đỡ giúp cũng vô ích.",
+        "en": "He violated the principles, so no matter who pleads for him, it won't help."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3817",
+    "hanzi": "抒情",
+    "pinyin": "shūqíng",
+    "meaning": {
+      "vi": "bộc lộ cảm xúc; trữ tình",
+      "en": "to express one's emotions; lyric; lyrical"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "古代诗人常常喜欢借景抒情。",
+      "pinyin": "Gǔdài shīrén chángcháng xǐhuan jièjǐng shūqíng.",
+      "meaning": {
+        "vi": "Các nhà thơ thời xưa thường thích mượn cảnh tả tình.",
+        "en": "Ancient poets often liked to express their feelings through scenery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3818",
+    "hanzi": "疏散",
+    "pinyin": "shūsàn",
+    "meaning": {
+      "vi": "sơ tán; phân tán (đám đông)",
+      "en": "to evacuate; to disperse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发生火灾时，工作人员迅速疏散了人群。",
+      "pinyin": "Fāshēng huǒzāi shí, gōngzuò rényuán xùnsù shūsànle rénqún.",
+      "meaning": {
+        "vi": "Khi xảy ra hỏa hoạn, nhân viên đã nhanh chóng sơ tán đám đông.",
+        "en": "When the fire broke out, staff quickly evacuated the crowd."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3819",
+    "hanzi": "树梢",
+    "pinyin": "shùshāo",
+    "meaning": {
+      "vi": "ngọn cây",
+      "en": "treetop"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几只小鸟停在高高的树梢上欢快地歌唱。",
+      "pinyin": "Jǐ zhī xiǎoniǎo tíng zài gāogāo de shùshāo shàng huānkuài de gēchàng.",
+      "meaning": {
+        "vi": "Mấy chú chim nhỏ đậu trên ngọn cây cao hót vang vui vẻ.",
+        "en": "Several little birds perched on the high treetop and sang cheerfully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3820",
+    "hanzi": "束手无策",
+    "pinyin": "shùshǒu-wúcè",
+    "meaning": {
+      "vi": "bó tay; không có cách giải quyết",
+      "en": "at one's wit's end; helpless; unable to come up with a solution"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对突如其来的故障，大家都束手无策。",
+      "pinyin": "Miànduì tūrú-qílái de gùzhàng, dàjiā dōu shùshǒu-wúcè.",
+      "meaning": {
+        "vi": "Trước sự cố bất ngờ ập đến, ai nấy đều bó tay không biết làm sao.",
+        "en": "Faced with the sudden breakdown, everyone was helpless."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3821",
+    "hanzi": "疏通",
+    "pinyin": "shūtōng",
+    "meaning": {
+      "vi": "khơi thông; làm thông suốt; điều hòa quan hệ",
+      "en": "to dredge; to unclog; to mediate or smooth relations"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨季来临前，物业派人疏通了小区下水道。",
+      "pinyin": "Yǔjì láilín qián, wùyè pài rén shūtōngle xiǎoqū xiàshuǐdào.",
+      "meaning": {
+        "vi": "Trước mùa mưa, ban quản lý đã cử người khơi thông cống thoát nước khu dân cư.",
+        "en": "Before the rainy season arrived, property management sent workers to unclog the drains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3822",
+    "hanzi": "属相",
+    "pinyin": "shǔxiàng",
+    "meaning": {
+      "vi": "con giáp; tuổi theo 12 con giáp",
+      "en": "Chinese zodiac sign"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我和哥哥虽然差十二岁，但属相一样。",
+      "pinyin": "Wǒ hé gēge suīrán chà shí'èr suì, dàn shǔxiàng yíyàng.",
+      "meaning": {
+        "vi": "Tôi và anh trai tuy hơn kém nhau mười hai tuổi nhưng cùng con giáp.",
+        "en": "Although my older brother and I are twelve years apart, we share the same zodiac sign."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3823",
+    "hanzi": "属性",
+    "pinyin": "shǔxìng",
+    "meaning": {
+      "vi": "thuộc tính; đặc tính",
+      "en": "attribute; property"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "点击右键就可以查看这个文件的属性。",
+      "pinyin": "Diǎnjī yòujiàn jiù kěyǐ chákàn zhè ge wénjiàn de shǔxìng.",
+      "meaning": {
+        "vi": "Bấm chuột phải là có thể xem thuộc tính của tệp này.",
+        "en": "Right-click to view the properties of this file."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3824",
+    "hanzi": "输血",
+    "pinyin": "shūxuè",
+    "meaning": {
+      "vi": "truyền máu; (ẩn dụ) bơm nguồn lực hỗ trợ",
+      "en": "to give a blood transfusion; (fig.) to inject resources"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位伤者失血过多，急需进行输血。",
+      "pinyin": "Nà wèi shāngzhě shīxuè guòduō, jíxū jìnxíng shūxuè.",
+      "meaning": {
+        "vi": "Người bị thương đó mất máu quá nhiều, cần gấp được truyền máu.",
+        "en": "That injured person lost too much blood and urgently needs a blood transfusion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3825",
+    "hanzi": "输液",
+    "pinyin": "shūyè",
+    "meaning": {
+      "vi": "truyền dịch; truyền nước biển",
+      "en": "to give an IV drip; intravenous infusion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他发高烧了，医生建议先在医院输液。",
+      "pinyin": "Tā fā gāoshāo le, yīshēng jiànyì xiān zài yīyuàn shūyè.",
+      "meaning": {
+        "vi": "Anh ấy bị sốt cao, bác sĩ khuyên nên ở lại bệnh viện truyền dịch trước.",
+        "en": "He has a high fever, and the doctor suggested getting an IV drip at the hospital first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3826",
+    "hanzi": "树荫",
+    "pinyin": "shùyīn",
+    "meaning": {
+      "vi": "bóng râm dưới tán cây",
+      "en": "shade of a tree"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天的午后，老人们爱在树荫下乘凉。",
+      "pinyin": "Xiàtiān de wǔhòu, lǎorénmen ài zài shùyīn xià chéngliáng.",
+      "meaning": {
+        "vi": "Chiều mùa hè, các cụ già thích ngồi hóng mát dưới bóng râm cây.",
+        "en": "On summer afternoons, elderly people love cooling off in the shade of trees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3827",
+    "hanzi": "数一数二",
+    "pinyin": "shǔyī-shǔ'èr",
+    "meaning": {
+      "vi": "hàng đầu; đứng nhất đứng nhì",
+      "en": "second to none; among the very best"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在我们学校是数一数二的钢琴高手。",
+      "pinyin": "Tā zài wǒmen xuéxiào shì shǔyī-shǔ'èr de gāngqín gāoshǒu.",
+      "meaning": {
+        "vi": "Ở trường chúng tôi, anh ấy là cao thủ đàn piano thuộc hàng nhất nhì.",
+        "en": "He is one of the very best pianists in our school."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3828",
+    "hanzi": "疏远",
+    "pinyin": "shūyuǎn",
+    "meaning": {
+      "vi": "xa cách; lạnh nhạt",
+      "en": "to drift apart; to alienate; estranged"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多年没联系，他们之间的关系逐渐疏远了。",
+      "pinyin": "Duō nián méi liánxì, tāmen zhījiān de guānxì zhújiàn shūyuǎnle.",
+      "meaning": {
+        "vi": "Nhiều năm không liên lạc, mối quan hệ giữa họ dần trở nên xa cách.",
+        "en": "After years without contact, their relationship gradually grew distant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3829",
+    "hanzi": "舒展",
+    "pinyin": "shūzhǎn",
+    "meaning": {
+      "vi": "giãn ra; duỗi ra; thư giãn",
+      "en": "to stretch; to unfold; relaxed (of expression or body)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到好消息，她紧锁的眉头终于舒展了。",
+      "pinyin": "Tīngdào hǎo xiāoxi, tā jǐnsuǒ de méitóu zhōngyú shūzhǎnle.",
+      "meaning": {
+        "vi": "Nghe tin vui, đôi mày đang nhíu chặt của cô ấy cuối cùng cũng giãn ra.",
+        "en": "Upon hearing the good news, her knitted brow finally relaxed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3830",
+    "hanzi": "梳子",
+    "pinyin": "shūzi",
+    "meaning": {
+      "vi": "cái lược",
+      "en": "comb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我出门前把木梳子装进了旅行包里。",
+      "pinyin": "Wǒ chūmén qián bǎ mù shūzi zhuāngjìnle lǚxíngbāo lǐ.",
+      "meaning": {
+        "vi": "Trước khi ra ngoài tôi đã bỏ chiếc lược gỗ vào túi du lịch.",
+        "en": "Before leaving, I packed the wooden comb into my travel bag."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3831",
+    "hanzi": "寺",
+    "pinyin": "sì",
+    "meaning": {
+      "vi": "chùa",
+      "en": "Buddhist temple; monastery"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山顶那座古寺已有五百多年的历史。",
+      "pinyin": "Shāndǐng nà zuò gǔsì yǐ yǒu wǔbǎi duō nián de lìshǐ.",
+      "meaning": {
+        "vi": "Ngôi chùa cổ trên đỉnh núi đã có hơn năm trăm năm lịch sử.",
+        "en": "The ancient temple on the mountaintop has a history of over five hundred years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3832",
+    "hanzi": "丝",
+    "pinyin": "sī",
+    "meaning": {
+      "vi": "tơ; sợi mảnh; chút",
+      "en": "silk; thread; filament; a tiny trace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要还有一丝希望，我们就不能放弃。",
+      "pinyin": "Zhǐyào hái yǒu yì sī xīwàng, wǒmen jiù bùnéng fàngqì.",
+      "meaning": {
+        "vi": "Chỉ cần vẫn còn một tia hy vọng, chúng ta không thể bỏ cuộc.",
+        "en": "As long as there is even a shred of hope, we must not give up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3833",
+    "hanzi": "撕",
+    "pinyin": "sī",
+    "meaning": {
+      "vi": "xé; xé rách",
+      "en": "to tear; to rip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他生气地把那张写错的纸撕成了两半。",
+      "pinyin": "Tā shēngqì de bǎ nà zhāng xiěcuò de zhǐ sīchéngle liǎng bàn.",
+      "meaning": {
+        "vi": "Anh ấy tức giận xé tờ giấy viết sai đó làm đôi.",
+        "en": "He angrily tore the sheet with mistakes in half."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3834",
+    "hanzi": "似曾相识",
+    "pinyin": "sìcéng-xiāngshí",
+    "meaning": {
+      "vi": "quen quen như đã từng gặp",
+      "en": "deja vu; seemingly familiar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "眼前的这条小街让我觉得似曾相识。",
+      "pinyin": "Yǎnqián de zhè tiáo xiǎojiē ràng wǒ juéde sìcéng-xiāngshí.",
+      "meaning": {
+        "vi": "Con phố nhỏ trước mắt khiến tôi có cảm giác quen quen như đã từng thấy.",
+        "en": "This little street in front of me feels strangely familiar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3835",
+    "hanzi": "丝绸",
+    "pinyin": "sīchóu",
+    "meaning": {
+      "vi": "lụa; tơ lụa",
+      "en": "silk; silk cloth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "杭州自古以来就以精美的丝绸闻名。",
+      "pinyin": "Hángzhōu zìgǔ yǐlái jiù yǐ jīngměi de sīchóu wénmíng.",
+      "meaning": {
+        "vi": "Hàng Châu từ xa xưa đã nổi tiếng với tơ lụa tinh xảo.",
+        "en": "Hangzhou has been famous since ancient times for its fine silk."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3836",
+    "hanzi": "司法",
+    "pinyin": "sīfǎ",
+    "meaning": {
+      "vi": "tư pháp; hoạt động xét xử",
+      "en": "judicial; administration of justice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "完善司法制度是保障社会公平的关键。",
+      "pinyin": "Wánshàn sīfǎ zhìdù shì bǎozhàng shèhuì gōngpíng de guānjiàn.",
+      "meaning": {
+        "vi": "Hoàn thiện hệ thống tư pháp là chìa khóa bảo đảm công bằng xã hội.",
+        "en": "Improving the judicial system is key to safeguarding social fairness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3837",
+    "hanzi": "四方",
+    "pinyin": "sìfāng",
+    "meaning": {
+      "vi": "bốn phương; vuông vức",
+      "en": "all directions; everywhere; square"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春节庙会吸引了来自四方的游客。",
+      "pinyin": "Chūnjié miàohuì xīyǐnle láizì sìfāng de yóukè.",
+      "meaning": {
+        "vi": "Hội đền dịp Tết đã thu hút du khách từ bốn phương đổ về.",
+        "en": "The Spring Festival temple fair attracted visitors from all directions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3838",
+    "hanzi": "丝毫",
+    "pinyin": "sīháo",
+    "meaning": {
+      "vi": "chút nào; tí nào (thường dùng câu phủ định)",
+      "en": "the slightest amount; at all (usually in negatives)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对如此巨大的困难，他丝毫没有退缩。",
+      "pinyin": "Miànduì rúcǐ jùdà de kùnnan, tā sīháo méiyǒu tuìsuō.",
+      "meaning": {
+        "vi": "Đối mặt với khó khăn to lớn như vậy, anh ấy không hề chùn bước chút nào.",
+        "en": "Faced with such enormous difficulty, he did not flinch in the slightest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3839",
+    "hanzi": "伺机",
+    "pinyin": "sìjī",
+    "meaning": {
+      "vi": "rình thời cơ; chờ cơ hội",
+      "en": "to wait for an opportunity; to bide one's time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小偷躲在暗处，伺机偷走路人的钱包。",
+      "pinyin": "Xiǎotōu duǒ zài ànchù, sìjī tōuzǒu lùrén de qiánbāo.",
+      "meaning": {
+        "vi": "Tên trộm nấp trong bóng tối, rình cơ hội lấy cắp ví của người qua đường.",
+        "en": "The thief hid in the shadows, waiting for a chance to steal a passerby's wallet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3840",
+    "hanzi": "私家车",
+    "pinyin": "sījiāchē",
+    "meaning": {
+      "vi": "xe ô tô cá nhân",
+      "en": "private car"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "随着生活水平提高，城市里的私家车越来越多。",
+      "pinyin": "Suízhe shēnghuó shuǐpíng tígāo, chéngshì lǐ de sījiāchē yuèláiyuè duō.",
+      "meaning": {
+        "vi": "Cùng với mức sống nâng cao, xe ô tô cá nhân trong thành phố ngày càng nhiều.",
+        "en": "As living standards rise, there are more and more private cars in the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3841",
+    "hanzi": "司空见惯",
+    "pinyin": "sīkōng-jiànguàn",
+    "meaning": {
+      "vi": "quá quen; chuyện thường thấy",
+      "en": "a common sight; nothing unusual"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "高峰期地铁拥挤早就是司空见惯的事了。",
+      "pinyin": "Gāofēngqī dìtiě yōngjǐ zǎo jiùshì sīkōng-jiànguàn de shì le.",
+      "meaning": {
+        "vi": "Tàu điện ngầm đông đúc vào giờ cao điểm từ lâu đã là chuyện quá đỗi quen thuộc.",
+        "en": "Crowded subways during rush hour have long been a common sight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3842",
+    "hanzi": "私立",
+    "pinyin": "sīlì",
+    "meaning": {
+      "vi": "tư lập; tư thục",
+      "en": "private (of schools, hospitals, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他把孩子送进了一所环境很好的私立学校。",
+      "pinyin": "Tā bǎ háizi sòngjìnle yì suǒ huánjìng hěn hǎo de sīlì xuéxiào.",
+      "meaning": {
+        "vi": "Anh ấy gửi con vào một trường tư thục có môi trường rất tốt.",
+        "en": "He sent his child to a private school with a very nice environment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3843",
+    "hanzi": "饲料",
+    "pinyin": "sìliào",
+    "meaning": {
+      "vi": "thức ăn chăn nuôi",
+      "en": "fodder; animal feed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "养殖场每天都会按时给奶牛喂新鲜饲料。",
+      "pinyin": "Yǎngzhíchǎng měitiān dōu huì ànshí gěi nǎiniú wèi xīnxiān sìliào.",
+      "meaning": {
+        "vi": "Trang trại mỗi ngày đều cho bò sữa ăn thức ăn tươi đúng giờ.",
+        "en": "The farm feeds fresh fodder to the dairy cows on schedule every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3844",
+    "hanzi": "司令",
+    "pinyin": "sīlìng",
+    "meaning": {
+      "vi": "tư lệnh; chỉ huy",
+      "en": "commander"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "司令亲自视察了前线的防御工事。",
+      "pinyin": "Sīlìng qīnzì shìchále qiánxiàn de fángyù gōngshì.",
+      "meaning": {
+        "vi": "Vị tư lệnh đã đích thân thị sát công sự phòng thủ ở tiền tuyến.",
+        "en": "The commander personally inspected the defensive works on the front line."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3845",
+    "hanzi": "四面八方",
+    "pinyin": "sìmiàn-bāfāng",
+    "meaning": {
+      "vi": "tứ phía; khắp mọi hướng",
+      "en": "all directions; far and wide"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "救灾物资从四面八方源源不断地运来。",
+      "pinyin": "Jiùzāi wùzī cóng sìmiàn-bāfāng yuányuán-búduàn de yùnlái.",
+      "meaning": {
+        "vi": "Vật tư cứu trợ từ khắp tứ phía đổ về không ngừng.",
+        "en": "Relief supplies flowed in continuously from all directions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3846",
+    "hanzi": "寺庙",
+    "pinyin": "sìmiào",
+    "meaning": {
+      "vi": "chùa miếu; đền chùa",
+      "en": "temple; shrine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我们去郊外参观了一座古老的寺庙。",
+      "pinyin": "Zhōumò wǒmen qù jiāowài cānguānle yí zuò gǔlǎo de sìmiào.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi ra ngoại ô tham quan một ngôi chùa cổ.",
+        "en": "Over the weekend, we visited an ancient temple in the suburbs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3847",
+    "hanzi": "思前想后",
+    "pinyin": "sīqián-xiǎnghòu",
+    "meaning": {
+      "vi": "nghĩ trước nghĩ sau; suy tính kỹ càng",
+      "en": "to think over carefully; to turn something over in one's mind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他思前想后，最后还是决定接受这份工作。",
+      "pinyin": "Tā sīqián-xiǎnghòu, zuìhòu háishì juédìng jiēshòu zhè fèn gōngzuò.",
+      "meaning": {
+        "vi": "Anh ấy nghĩ trước nghĩ sau, cuối cùng vẫn quyết định nhận công việc này.",
+        "en": "He thought it over carefully and finally decided to accept the job."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3848",
+    "hanzi": "私事",
+    "pinyin": "sīshì",
+    "meaning": {
+      "vi": "việc riêng; chuyện cá nhân",
+      "en": "private matter; personal affairs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下午我有点私事要处理，想请半天假。",
+      "pinyin": "Xiàwǔ wǒ yǒudiǎn sīshì yào chǔlǐ, xiǎng qǐng bàntiān jià.",
+      "meaning": {
+        "vi": "Buổi chiều tôi có chút việc riêng cần giải quyết, muốn xin nghỉ nửa ngày.",
+        "en": "I have some personal business to take care of this afternoon and would like a half-day off."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3849",
+    "hanzi": "似是而非",
+    "pinyin": "sìshì-érfēi",
+    "meaning": {
+      "vi": "nửa đúng nửa sai; có vẻ đúng nhưng thực ra sai",
+      "en": "apparently right but actually wrong; specious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "网上传播的许多健康谣言都是似是而非的。",
+      "pinyin": "Wǎngshàng chuánbō de xǔduō jiànkāng yáoyán dōu shì sìshì-érfēi de.",
+      "meaning": {
+        "vi": "Nhiều tin đồn về sức khỏe lan truyền trên mạng đều nghe có vẻ đúng nhưng thực chất sai.",
+        "en": "Many health rumors spreading online sound plausible but are actually false."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3850",
+    "hanzi": "思索",
+    "pinyin": "sīsuǒ",
+    "meaning": {
+      "vi": "suy nghĩ; nghiền ngẫm; tư duy sâu sắc",
+      "en": "to think deeply; to ponder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他坐在窗边安静地思索着未来的规划。",
+      "pinyin": "Tā zuò zài chuāngbiān ānjìng de sīsuǒzhe wèilái de guīhuà.",
+      "meaning": {
+        "vi": "Anh ấy ngồi bên cửa sổ lặng lẽ suy ngẫm về kế hoạch tương lai.",
+        "en": "He sat quietly by the window pondering his plans for the future."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4901",
+    "hanzi": "以身作则",
+    "pinyin": "yǐshēnzuòzé",
+    "meaning": {
+      "vi": "làm gương; lấy mình làm chuẩn mực",
+      "en": "to set a good example by one's own conduct; to lead by example"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母应该以身作则，给孩子树立好榜样。",
+      "pinyin": "Fùmǔ yīnggāi yǐshēnzuòzé, gěi háizi shùlì hǎo bǎngyàng.",
+      "meaning": {
+        "vi": "Cha mẹ nên làm gương để tạo hình mẫu tốt cho con cái.",
+        "en": "Parents should lead by example and set a good role model for their children."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4902",
+    "hanzi": "遗失",
+    "pinyin": "yíshī",
+    "meaning": {
+      "vi": "đánh mất; thất lạc",
+      "en": "to lose; to misplace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在去机场的路上不小心遗失了护照。",
+      "pinyin": "Tā zài qù jīchǎng de lùshang bù xiǎoxīn yíshī le hùzhào.",
+      "meaning": {
+        "vi": "Trên đường ra sân bay, anh ấy vô tình làm mất hộ chiếu.",
+        "en": "He accidentally lost his passport on the way to the airport."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4903",
+    "hanzi": "一事无成",
+    "pinyin": "yíshìwúchéng",
+    "meaning": {
+      "vi": "chẳng làm nên trò trống gì; không đạt được thành tựu nào",
+      "en": "to achieve nothing; to accomplish nothing at all"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果天天只说不做，最后只会一事无成。",
+      "pinyin": "Rúguǒ tiāntiān zhǐ shuō bú zuò, zuìhòu zhǐ huì yíshìwúchéng.",
+      "meaning": {
+        "vi": "Nếu ngày nào cũng chỉ nói mà không làm thì cuối cùng sẽ chẳng làm nên trò trống gì.",
+        "en": "If you only talk and never act every day, you will end up achieving nothing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4904",
+    "hanzi": "一手",
+    "pinyin": "yìshǒu",
+    "meaning": {
+      "vi": "một tay (tự mình làm); trực tiếp (nguồn tin, tư liệu)",
+      "en": "single-handedly; all by oneself; first-hand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次展览是她一手策划和组织的。",
+      "pinyin": "Zhè cì zhǎnlǎn shì tā yìshǒu cèhuà hé zǔzhī de.",
+      "meaning": {
+        "vi": "Triển lãm lần này do một tay cô ấy lên kế hoạch và tổ chức.",
+        "en": "This exhibition was planned and organized single-handedly by her."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4905",
+    "hanzi": "一丝不苟",
+    "pinyin": "yìsībùgǒu",
+    "meaning": {
+      "vi": "tỉ mỉ; cẩn thận từng li từng tí",
+      "en": "meticulous; scrupulous; extremely careful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师检查每一份试卷都一丝不苟。",
+      "pinyin": "Lǎoshī jiǎnchá měi yí fèn shìjuàn dōu yìsībùgǒu.",
+      "meaning": {
+        "vi": "Thầy giáo chấm từng bài kiểm tra đều vô cùng tỉ mỉ.",
+        "en": "The teacher checks every exam paper meticulously."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4906",
+    "hanzi": "一塌糊涂",
+    "pinyin": "yìtāhútú",
+    "meaning": {
+      "vi": "rối tung rối mù; tệ hại không thể tả",
+      "en": "in a complete mess; utterly hopeless; dreadful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风过后，街道变得一塌糊涂。",
+      "pinyin": "Táifēng guòhòu, jiēdào biàn de yìtāhútú.",
+      "meaning": {
+        "vi": "Sau cơn bão, đường phố trở nên ngổn ngang tệ hại.",
+        "en": "After the typhoon, the streets were left in a complete mess."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4907",
+    "hanzi": "遗体",
+    "pinyin": "yítǐ",
+    "meaning": {
+      "vi": "thi thể; di hài",
+      "en": "remains; corpse; body (of a deceased person)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家属正在筹备遗体告别仪式。",
+      "pinyin": "Jiāshǔ zhèngzài chóubèi yítǐ gàobié yíshì.",
+      "meaning": {
+        "vi": "Gia đình đang chuẩn bị lễ viếng đưa tiễn di hài.",
+        "en": "The family is preparing the farewell ceremony for the deceased."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4908",
+    "hanzi": "议题",
+    "pinyin": "yìtí",
+    "meaning": {
+      "vi": "chủ đề thảo luận; nghị đề",
+      "en": "topic for discussion; agenda item"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "环境保护是今天会议的核心议题。",
+      "pinyin": "Huánjìng bǎohù shì jīntiān huìyì de héxīn yìtí.",
+      "meaning": {
+        "vi": "Bảo vệ môi trường là chủ đề trọng tâm của cuộc họp hôm nay.",
+        "en": "Environmental protection is the core topic of today's meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4909",
+    "hanzi": "一体",
+    "pinyin": "yìtǐ",
+    "meaning": {
+      "vi": "một khối; một thể thống nhất",
+      "en": "an organic whole; unified entity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座建筑集办公、餐饮和休闲于一体。",
+      "pinyin": "Zhè zuò jiànzhù jí bàngōng, cānyǐn hé xiūxián yú yìtǐ.",
+      "meaning": {
+        "vi": "Tòa nhà này tích hợp văn phòng, ẩm thực và giải trí thành một thể thống nhất.",
+        "en": "This building integrates offices, dining, and leisure into one entity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4910",
+    "hanzi": "一头",
+    "pinyin": "yìtóu",
+    "meaning": {
+      "vi": "một đầu; chúi đầu vào; lao thẳng vào",
+      "en": "one end; headlong; straight into"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他吃完午饭就一头扎进了实验室。",
+      "pinyin": "Tā chīwán wǔfàn jiù yìtóu zhājìn le shíyànshì.",
+      "meaning": {
+        "vi": "Ăn trưa xong, anh ấy liền lao ngay vào phòng thí nghiệm.",
+        "en": "Right after lunch, he threw himself straight into the laboratory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4911",
+    "hanzi": "意图",
+    "pinyin": "yìtú",
+    "meaning": {
+      "vi": "ý định; ý đồ; mưu đồ",
+      "en": "intention; purpose; design"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我一时没听明白他话里的真实意图。",
+      "pinyin": "Wǒ yìshí méi tīng míngbai tā huà lǐ de zhēnshí yìtú.",
+      "meaning": {
+        "vi": "Lúc đó tôi chưa hiểu rõ ý đồ thực sự trong lời nói của anh ấy.",
+        "en": "For a moment I didn't understand the real intention behind his words."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4912",
+    "hanzi": "依托",
+    "pinyin": "yītuō",
+    "meaning": {
+      "vi": "dựa vào; nương vào",
+      "en": "to rely on; to depend on; to be backed by"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家公司依托互联网平台迅速发展起来。",
+      "pinyin": "Zhè jiā gōngsī yītuō hùliánwǎng píngtái xùnsù fāzhǎn qǐlái.",
+      "meaning": {
+        "vi": "Công ty này dựa vào nền tảng internet để phát triển nhanh chóng.",
+        "en": "This company developed rapidly by relying on internet platforms."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4913",
+    "hanzi": "亿万",
+    "pinyin": "yìwàn",
+    "meaning": {
+      "vi": "hàng trăm triệu; hàng tỷ; vô số",
+      "en": "hundreds of millions; countless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款应用吸引了亿万年轻用户的关注。",
+      "pinyin": "Zhè kuǎn yìngyòng xīyǐn le yìwàn niánqīng yònghù de guānzhù.",
+      "meaning": {
+        "vi": "Ứng dụng này đã thu hút sự chú ý của hàng trăm triệu người dùng trẻ.",
+        "en": "This app has attracted the attention of hundreds of millions of young users."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4914",
+    "hanzi": "遗忘",
+    "pinyin": "yíwàng",
+    "meaning": {
+      "vi": "quên lãng; rơi vào quên lãng",
+      "en": "to forget; to fall into oblivion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "许多古老的手艺正在逐渐被人遗忘。",
+      "pinyin": "Xǔduō gǔlǎo de shǒuyì zhèngzài zhújiàn bèi rén yíwàng.",
+      "meaning": {
+        "vi": "Nhiều nghề thủ công lâu đời đang dần bị con người lãng quên.",
+        "en": "Many ancient crafts are gradually being forgotten by people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4915",
+    "hanzi": "一味",
+    "pinyin": "yíwèi",
+    "meaning": {
+      "vi": "một mực; cứ khăng khăng; chỉ biết",
+      "en": "blindly; persistently; invariably"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一味指责别人解决不了任何问题。",
+      "pinyin": "Yíwèi zhǐzé biérén jiějué bùliǎo rènhé wèntí.",
+      "meaning": {
+        "vi": "Cứ một mực đổ lỗi cho người khác sẽ không giải quyết được vấn đề gì.",
+        "en": "Blindly blaming others will not solve any problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4916",
+    "hanzi": "意味",
+    "pinyin": "yìwèi",
+    "meaning": {
+      "vi": "hàm ý; ý vị; dư vị",
+      "en": "meaning; implication; overtone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她看了我一眼，露出了意味深长的微笑。",
+      "pinyin": "Tā kàn le wǒ yì yǎn, lùchū le yìwèi shēncháng de wēixiào.",
+      "meaning": {
+        "vi": "Cô ấy nhìn tôi một cái rồi nở nụ cười đầy hàm ý.",
+        "en": "She glanced at me and gave a meaningful smile."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4917",
+    "hanzi": "遗物",
+    "pinyin": "yíwù",
+    "meaning": {
+      "vi": "di vật; đồ vật người đã khuất để lại",
+      "en": "belongings of a deceased person; relic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷的遗物被家人妥善地保存着。",
+      "pinyin": "Yéye de yíwù bèi jiārén tuǒshàn de bǎocún zhe.",
+      "meaning": {
+        "vi": "Di vật của ông nội được gia đình gìn giữ cẩn thận.",
+        "en": "Grandfather's belongings are carefully preserved by the family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4918",
+    "hanzi": "医务",
+    "pinyin": "yīwù",
+    "meaning": {
+      "vi": "y vụ; công tác y tế",
+      "en": "medical affairs; medical service"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校的医务室就在操场的东边。",
+      "pinyin": "Xuéxiào de yīwùshì jiù zài cāochǎng de dōngbian.",
+      "meaning": {
+        "vi": "Phòng y tế của trường nằm ngay ở phía đông sân tập.",
+        "en": "The school infirmary is right on the east side of the playground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4919",
+    "hanzi": "一无所有",
+    "pinyin": "yìwúsuǒyǒu",
+    "meaning": {
+      "vi": "trắng tay; không có gì cả",
+      "en": "to have nothing at all; penniless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他年轻时是从一无所有开始创业的。",
+      "pinyin": "Tā niánqīng shí shì cóng yìwúsuǒyǒu kāishǐ chuàngyè de.",
+      "meaning": {
+        "vi": "Hồi trẻ anh ấy bắt đầu khởi nghiệp từ hai bàn tay trắng.",
+        "en": "When he was young, he started his business from nothing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4920",
+    "hanzi": "一无所知",
+    "pinyin": "yìwúsuǒzhī",
+    "meaning": {
+      "vi": "không biết gì cả; mù tịt",
+      "en": "to know nothing at all; completely ignorant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我对电脑编程几乎一无所知。",
+      "pinyin": "Wǒ duì diànnǎo biānchéng jīhū yìwúsuǒzhī.",
+      "meaning": {
+        "vi": "Tôi gần như không biết gì về lập trình máy tính.",
+        "en": "I know almost nothing about computer programming."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4921",
+    "hanzi": "一线",
+    "pinyin": "yīxiàn",
+    "meaning": {
+      "vi": "tuyến đầu; hạng nhất (đô thị)",
+      "en": "front line; first-tier"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "很多年轻人选择去一线城市工作。",
+      "pinyin": "Hěn duō niánqīng rén xuǎnzé qù yīxiàn chéngshì gōngzuò.",
+      "meaning": {
+        "vi": "Nhiều người trẻ chọn đến làm việc ở các thành phố hạng nhất.",
+        "en": "Many young people choose to work in first-tier cities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4922",
+    "hanzi": "意向",
+    "pinyin": "yìxiàng",
+    "meaning": {
+      "vi": "ý định; ý hướng (hợp tác, mua bán)",
+      "en": "intention; inclination; intent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方已经达成了初步的合作意向。",
+      "pinyin": "Shuāngfāng yǐjīng dáchéng le chūbù de hézuò yìxiàng.",
+      "meaning": {
+        "vi": "Hai bên đã đạt được ý định hợp tác bước đầu.",
+        "en": "Both sides have reached a preliminary intention to cooperate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4923",
+    "hanzi": "意想不到",
+    "pinyin": "yìxiǎngbúdào",
+    "meaning": {
+      "vi": "không ngờ tới; ngoài sức tưởng tượng",
+      "en": "unexpected; unforeseen"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛的最后结果让人意想不到。",
+      "pinyin": "Bǐsài de zuìhòu jiéguǒ ràng rén yìxiǎngbúdào.",
+      "meaning": {
+        "vi": "Kết quả cuối cùng của trận đấu khiến mọi người không ngờ tới.",
+        "en": "The final result of the match was completely unexpected."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4924",
+    "hanzi": "异想天开",
+    "pinyin": "yìxiǎngtiānkāi",
+    "meaning": {
+      "vi": "viển vông; mơ mộng hão huyền",
+      "en": "to indulge in wild fantasies; unrealistic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别再异想天开了，还是脚踏实地干吧。",
+      "pinyin": "Bié zài yìxiǎngtiānkāi le, háishi jiǎotàshídì gàn ba.",
+      "meaning": {
+        "vi": "Đừng mơ mộng viển vông nữa, hãy làm việc thực tế đi.",
+        "en": "Stop indulging in wild fantasies and get down to earth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4925",
+    "hanzi": "一心",
+    "pinyin": "yìxīn",
+    "meaning": {
+      "vi": "một lòng; chuyên tâm",
+      "en": "wholeheartedly; with all one's heart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一心想考上那所著名的大学。",
+      "pinyin": "Tā yìxīn xiǎng kǎoshàng nà suǒ zhùmíng de dàxué.",
+      "meaning": {
+        "vi": "Anh ấy một lòng muốn thi đỗ vào trường đại học nổi tiếng đó.",
+        "en": "He has his heart set on getting into that famous university."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4926",
+    "hanzi": "一行",
+    "pinyin": "yìxíng",
+    "meaning": {
+      "vi": "một đoàn (người đi cùng nhau)",
+      "en": "a party; a delegation; a group traveling together"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "代表团一行五人将于明天抵达北京。",
+      "pinyin": "Dàibiǎotuán yìxíng wǔ rén jiāng yú míngtiān dǐdá Běijīng.",
+      "meaning": {
+        "vi": "Đoàn đại biểu gồm năm người sẽ đến Bắc Kinh vào ngày mai.",
+        "en": "The delegation of five will arrive in Beijing tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4927",
+    "hanzi": "异性",
+    "pinyin": "yìxìng",
+    "meaning": {
+      "vi": "khác giới; người khác giới",
+      "en": "the opposite sex"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他平时在异性面前总是有点儿害羞。",
+      "pinyin": "Tā píngshí zài yìxìng miànqián zǒngshì yǒudiǎnr hàixiū.",
+      "meaning": {
+        "vi": "Bình thường anh ấy luôn hơi ngại trước người khác giới.",
+        "en": "He is usually a bit shy around the opposite sex."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4928",
+    "hanzi": "一心一意",
+    "pinyin": "yìxīnyíyì",
+    "meaning": {
+      "vi": "một lòng một dạ; toàn tâm toàn ý",
+      "en": "wholeheartedly; with single-minded devotion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要一心一意做好手头的工作。",
+      "pinyin": "Wǒmen yào yìxīnyíyì zuòhǎo shǒutóu de gōngzuò.",
+      "meaning": {
+        "vi": "Chúng ta cần toàn tâm toàn ý làm tốt công việc trước mắt.",
+        "en": "We should devote ourselves wholeheartedly to the work at hand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4929",
+    "hanzi": "一言不发",
+    "pinyin": "yìyánbùfā",
+    "meaning": {
+      "vi": "im lặng không nói lời nào",
+      "en": "to remain silent; without saying a word"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他生气以后一言不发地走出了房间。",
+      "pinyin": "Tā shēngqì yǐhòu yìyánbùfā de zǒuchū le fángjiān.",
+      "meaning": {
+        "vi": "Sau khi tức giận, anh ấy lặng lẽ bước ra khỏi phòng không nói lời nào.",
+        "en": "After getting angry, he walked out of the room without saying a word."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4930",
+    "hanzi": "抑扬顿挫",
+    "pinyin": "yìyáng-dùncuò",
+    "meaning": {
+      "vi": "trầm bổng; nhịp điệu lên xuống hài hòa",
+      "en": "cadenced; rising and falling in tone (of voice or reading)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她朗诵诗歌时声音抑扬顿挫，非常动听。",
+      "pinyin": "Tā lǎngsòng shīgē shí shēngyīn yìyáng dùncuò, fēicháng dòngtīng.",
+      "meaning": {
+        "vi": "Khi cô ấy ngâm thơ, giọng nói trầm bổng rất dễ nghe.",
+        "en": "When she recites poetry, her voice rises and falls gracefully and sounds lovely."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4931",
+    "hanzi": "一言一行",
+    "pinyin": "yìyán-yìxíng",
+    "meaning": {
+      "vi": "từng lời nói và việc làm; mọi cử chỉ",
+      "en": "every word and deed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "作为教师，应该时刻注意自己的一言一行。",
+      "pinyin": "Zuòwéi jiàoshī, yīnggāi shíkè zhùyì zìjǐ de yìyán yìxíng.",
+      "meaning": {
+        "vi": "Là giáo viên, cần luôn chú ý đến từng lời nói và hành động của mình.",
+        "en": "As a teacher, one should always mind every word and deed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4932",
+    "hanzi": "异议",
+    "pinyin": "yìyì",
+    "meaning": {
+      "vi": "ý kiến phản đối; ý kiến khác biệt",
+      "en": "objection; dissent; disagreement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家对这个新方案有没有异议？",
+      "pinyin": "Dàjiā duì zhège xīn fāng'àn yǒu méiyǒu yìyì?",
+      "meaning": {
+        "vi": "Mọi người có ý kiến phản đối gì với phương án mới này không?",
+        "en": "Does anyone have any objection to this new plan?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_4933",
+    "hanzi": "依依不舍",
+    "pinyin": "yīyī-bùshě",
+    "meaning": {
+      "vi": "lưu luyến; bịn rịn không nỡ rời xa",
+      "en": "reluctant to part; lingering with affection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业那天，同学们依依不舍地相互告别。",
+      "pinyin": "Bìyè nà tiān, tóngxuémen yīyī bùshě de xiānghù gàobié.",
+      "meaning": {
+        "vi": "Ngày tốt nghiệp, các bạn học lưu luyến chia tay nhau.",
+        "en": "On graduation day, the classmates reluctantly said goodbye to each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4934",
+    "hanzi": "一应俱全",
+    "pinyin": "yìyīng-jùquán",
+    "meaning": {
+      "vi": "đầy đủ mọi thứ; thứ gì cần đều có",
+      "en": "everything needed is available; complete in every detail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家酒店的设施一应俱全，住得很舒服。",
+      "pinyin": "Zhè jiā jiǔdiàn de shèshī yìyīng jùquán, zhù de hěn shūfu.",
+      "meaning": {
+        "vi": "Tiện nghi của khách sạn này đầy đủ mọi thứ, ở rất thoải mái.",
+        "en": "This hotel has every facility you need and is very comfortable to stay in."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4935",
+    "hanzi": "抑郁",
+    "pinyin": "yìyù",
+    "meaning": {
+      "vi": "u uất; trầm uất; buồn rầu",
+      "en": "depressed; gloomy; despondent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期缺乏运动和交流容易让人感到抑郁。",
+      "pinyin": "Chángqī quēfá yùndòng hé jiāoliú róngyì ràng rén gǎndào yìyù.",
+      "meaning": {
+        "vi": "Thiếu vận động và giao tiếp lâu ngày dễ khiến người ta cảm thấy u uất.",
+        "en": "A long-term lack of exercise and communication can easily make people feel depressed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4936",
+    "hanzi": "意愿",
+    "pinyin": "yìyuàn",
+    "meaning": {
+      "vi": "nguyện vọng; mong muốn",
+      "en": "wish; desire; willingness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该尊重他个人的选择和意愿。",
+      "pinyin": "Wǒmen yīnggāi zūnzhòng tā gèrén de xuǎnzé hé yìyuàn.",
+      "meaning": {
+        "vi": "Chúng ta nên tôn trọng lựa chọn và nguyện vọng cá nhân của anh ấy.",
+        "en": "We should respect his personal choices and wishes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4937",
+    "hanzi": "抑郁症",
+    "pinyin": "yìyùzhèng",
+    "meaning": {
+      "vi": "bệnh trầm cảm",
+      "en": "depression (clinical)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "抑郁症需要专业医生的诊断和治疗。",
+      "pinyin": "Yìyùzhèng xūyào zhuānyè yīshēng de zhěnduàn hé zhìliáo.",
+      "meaning": {
+        "vi": "Bệnh trầm cảm cần sự chẩn đoán và điều trị của bác sĩ chuyên khoa.",
+        "en": "Depression requires diagnosis and treatment by a professional doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4938",
+    "hanzi": "一早",
+    "pinyin": "yìzǎo",
+    "meaning": {
+      "vi": "sáng sớm; từ sáng tinh mơ",
+      "en": "early in the morning; first thing in the morning"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们明天一早就出发去爬山。",
+      "pinyin": "Wǒmen míngtiān yìzǎo jiù chūfā qù páshān.",
+      "meaning": {
+        "vi": "Sáng sớm ngày mai chúng tôi sẽ xuất phát đi leo núi.",
+        "en": "We will set off early tomorrow morning to go hiking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4939",
+    "hanzi": "依照",
+    "pinyin": "yīzhào",
+    "meaning": {
+      "vi": "chiểu theo; căn cứ theo; tuân theo",
+      "en": "according to; in accordance with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请大家依照规定提交相关材料。",
+      "pinyin": "Qǐng dàjiā yīzhào guīdìng tíjiāo xiāngguān cáiliào.",
+      "meaning": {
+        "vi": "Mọi người vui lòng nộp tài liệu liên quan theo đúng quy định.",
+        "en": "Please submit the relevant materials in accordance with the regulations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4940",
+    "hanzi": "一针见血",
+    "pinyin": "yìzhēn-jiànxiě",
+    "meaning": {
+      "vi": "nói trúng vấn đề; châm đúng chỗ hiểm",
+      "en": "to hit the nail on the head; incisive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "教授对这个问题的评论可谓一针见血。",
+      "pinyin": "Jiàoshòu duì zhège wèntí de pínglùn kěwèi yìzhēn jiànxiě.",
+      "meaning": {
+        "vi": "Nhận xét của giáo sư về vấn đề này có thể nói là nói trúng tim đen.",
+        "en": "The professor's comment on this issue really hit the nail on the head."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4941",
+    "hanzi": "移植",
+    "pinyin": "yízhí",
+    "meaning": {
+      "vi": "cấy ghép (cơ quan); di thực (cây); chuyển giao (công nghệ)",
+      "en": "to transplant; to graft; to transfer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生成功地为病人完成了器官移植手术。",
+      "pinyin": "Yīshēng chénggōng de wèi bìngrén wánchéng le qìguān yízhí shǒushù.",
+      "meaning": {
+        "vi": "Bác sĩ đã hoàn thành thành công ca phẫu thuật cấy ghép nội tạng cho bệnh nhân.",
+        "en": "The doctor successfully completed the organ transplant surgery for the patient."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4942",
+    "hanzi": "意志",
+    "pinyin": "yìzhì",
+    "meaning": {
+      "vi": "ý chí; nghị lực",
+      "en": "will; willpower; determination"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她凭着坚强的意志克服了所有困难。",
+      "pinyin": "Tā píngzhe jiānqiáng de yìzhì kèfú le suǒyǒu kùnnan.",
+      "meaning": {
+        "vi": "Cô ấy dựa vào ý chí kiên cường để vượt qua mọi khó khăn.",
+        "en": "She overcame all difficulties with her strong willpower."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4943",
+    "hanzi": "以致",
+    "pinyin": "yǐzhì",
+    "meaning": {
+      "vi": "đến nỗi; dẫn đến (kết quả không tốt)",
+      "en": "so that; to the extent that; with the result that (negative)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他昨晚熬夜太晚，以致今天上课打瞌睡。",
+      "pinyin": "Tā zuówǎn áoyè tài wǎn, yǐzhì jīntiān shàngkè dǎkēshuì.",
+      "meaning": {
+        "vi": "Tối qua anh ấy thức khuya quá nên hôm nay lên lớp ngủ gật.",
+        "en": "He stayed up too late last night, with the result that he dozed off in class today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4944",
+    "hanzi": "以至于",
+    "pinyin": "yǐzhìyú",
+    "meaning": {
+      "vi": "đến mức; đến nỗi mà",
+      "en": "to such an extent that; so much so that"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他看得太入迷了，以至于没听见门铃响。",
+      "pinyin": "Tā kàn de tài rùmí le, yǐzhìyú méi tīngjiàn ménlíng xiǎng.",
+      "meaning": {
+        "vi": "Anh ấy xem say mê đến mức không nghe thấy chuông cửa reo.",
+        "en": "He was so absorbed in reading that he didn't hear the doorbell ring."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4945",
+    "hanzi": "遗嘱",
+    "pinyin": "yízhǔ",
+    "meaning": {
+      "vi": "di chúc",
+      "en": "will; testament"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人在生前就已经立好了遗嘱。",
+      "pinyin": "Lǎorén zài shēngqián jiù yǐjīng lìhǎo le yízhǔ.",
+      "meaning": {
+        "vi": "Cụ già đã lập sẵn di chúc khi còn sống.",
+        "en": "The old man had already made his will before passing away."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4946",
+    "hanzi": "涌",
+    "pinyin": "yǒng",
+    "meaning": {
+      "vi": "trào lên; ùa ra; tuôn trào",
+      "en": "to gush; to surge; to well up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个好消息，她眼里涌出了泪水。",
+      "pinyin": "Tīngdào zhège hǎo xiāoxi, tā yǎn lǐ yǒngchū le lèishuǐ.",
+      "meaning": {
+        "vi": "Nghe thấy tin vui này, nước mắt cô ấy trào ra.",
+        "en": "Hearing the good news, tears welled up in her eyes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4947",
+    "hanzi": "永恒",
+    "pinyin": "yǒnghéng",
+    "meaning": {
+      "vi": "vĩnh hằng; vĩnh cửu; bất biến",
+      "en": "eternal; everlasting; perpetual"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "友情和亲情是文学作品中永恒的主题。",
+      "pinyin": "Yǒuqíng hé qīnqíng shì wénxué zuòpǐn zhōng yǒnghéng de zhǔtí.",
+      "meaning": {
+        "vi": "Tình bạn và tình thân là chủ đề vĩnh hằng trong các tác phẩm văn học.",
+        "en": "Friendship and family love are eternal themes in literary works."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4948",
+    "hanzi": "拥护",
+    "pinyin": "yōnghù",
+    "meaning": {
+      "vi": "ủng hộ; tán thành (chính sách, lãnh đạo)",
+      "en": "to support; to uphold; to endorse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项新政策得到了广大群众的拥护。",
+      "pinyin": "Zhè xiàng xīn zhèngcè dédào le guǎngdà qúnzhòng de yōnghù.",
+      "meaning": {
+        "vi": "Chính sách mới này nhận được sự ủng hộ của đông đảo quần chúng.",
+        "en": "This new policy gained the support of the general public."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4949",
+    "hanzi": "永久",
+    "pinyin": "yǒngjiǔ",
+    "meaning": {
+      "vi": "vĩnh viễn; lâu dài",
+      "en": "permanent; lasting; forever"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这些珍贵的档案会被永久保存在博物馆里。",
+      "pinyin": "Zhèxiē zhēnguì de dàng'àn huì bèi yǒngjiǔ bǎocún zài bówùguǎn lǐ.",
+      "meaning": {
+        "vi": "Những tài liệu quý giá này sẽ được lưu giữ vĩnh viễn trong bảo tàng.",
+        "en": "These precious archives will be permanently preserved in the museum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4950",
+    "hanzi": "庸俗",
+    "pinyin": "yōngsú",
+    "meaning": {
+      "vi": "tầm thường; dung tục; thiếu tao nhã",
+      "en": "vulgar; philistine; tacky"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的内容显得过于庸俗。",
+      "pinyin": "Zhè bù diànyǐng de nèiróng xiǎn de guòyú yōngsú.",
+      "meaning": {
+        "vi": "Nội dung của bộ phim này tỏ ra quá tầm thường và dung tục.",
+        "en": "The content of this movie seems overly vulgar."
+      }
+    }
+  }
+]

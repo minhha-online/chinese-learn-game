@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4951",
+    "hanzi": "勇往直前",
+    "pinyin": "yǒngwǎng-zhíqián",
+    "meaning": {
+      "vi": "dũng cảm tiến lên; kiên cường xông tới",
+      "en": "to march forward courageously; to press ahead fearlessly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对困难，我们要保持勇往直前的精神。",
+      "pinyin": "Miànduì kùnnan, wǒmen yào bǎochí yǒngwǎng zhíqián de jīngshén.",
+      "meaning": {
+        "vi": "Đối mặt với khó khăn, chúng ta phải giữ vững tinh thần dũng cảm tiến lên.",
+        "en": "In the face of difficulties, we should maintain the spirit of marching forward courageously."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4952",
+    "hanzi": "用意",
+    "pinyin": "yòngyì",
+    "meaning": {
+      "vi": "dụng ý; mục đích ngầm",
+      "en": "intention; underlying purpose; motive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我终于明白了老师提出这个问题的用意。",
+      "pinyin": "Wǒ zhōngyú míngbai le lǎoshī tíchū zhège wèntí de yòngyì.",
+      "meaning": {
+        "vi": "Cuối cùng tôi cũng hiểu dụng ý của cô giáo khi đặt câu hỏi này.",
+        "en": "I finally understood the teacher's intention in asking this question."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4953",
+    "hanzi": "踊跃",
+    "pinyin": "yǒngyuè",
+    "meaning": {
+      "vi": "hăng hái; nhiệt tình; sôi nổi",
+      "en": "enthusiastic; eager; active"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "同学们都踊跃参加这次志愿者活动。",
+      "pinyin": "Tóngxuémen dōu yǒngyuè cānjiā zhè cì zhìyuànzhě huódòng.",
+      "meaning": {
+        "vi": "Các bạn học đều hăng hái tham gia hoạt động tình nguyện lần này.",
+        "en": "The students all enthusiastically participated in this volunteer activity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4954",
+    "hanzi": "邮编",
+    "pinyin": "yóubiān",
+    "meaning": {
+      "vi": "mã bưu chính",
+      "en": "postal code; ZIP code"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "寄信之前别忘了填写正确的邮编。",
+      "pinyin": "Jìxìn zhīqián bié wàng le tiánxiě zhèngquè de yóubiān.",
+      "meaning": {
+        "vi": "Trước khi gửi thư đừng quên điền đúng mã bưu chính.",
+        "en": "Don't forget to fill in the correct postal code before mailing the letter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4955",
+    "hanzi": "忧愁",
+    "pinyin": "yōuchóu",
+    "meaning": {
+      "vi": "buồn lo; ưu sầu; lo âu",
+      "en": "worried; sorrowful; anxious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这几天她总是满脸忧愁，好像有心事。",
+      "pinyin": "Zhè jǐ tiān tā zǒngshì mǎnliǎn yōuchóu, hǎoxiàng yǒu xīnshì.",
+      "meaning": {
+        "vi": "Mấy hôm nay nét mặt cô ấy lúc nào cũng buồn lo, hình như có tâm sự.",
+        "en": "These past few days she has looked full of worry, as if something is on her mind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4956",
+    "hanzi": "游船",
+    "pinyin": "yóuchuán",
+    "meaning": {
+      "vi": "thuyền du lịch; du thuyền tham quan",
+      "en": "pleasure boat; tour boat; cruise boat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚上坐游船看两岸的夜景特别美。",
+      "pinyin": "Wǎnshang zuò yóuchuán kàn liǎng'àn de yèjǐng tèbié měi.",
+      "meaning": {
+        "vi": "Buổi tối ngồi thuyền du lịch ngắm cảnh đêm hai bên bờ đặc biệt đẹp.",
+        "en": "Taking a tour boat at night to view the scenery on both banks is especially beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4957",
+    "hanzi": "有待",
+    "pinyin": "yǒudài",
+    "meaning": {
+      "vi": "còn cần phải; còn phải chờ",
+      "en": "to remain to be; to wait to be; to need further"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个计划的可行性还有待进一步验证。",
+      "pinyin": "Zhège jìhuà de kěxíngxìng hái yǒudài jìnyíbù yànzhèng.",
+      "meaning": {
+        "vi": "Tính khả thi của kế hoạch này vẫn cần được kiểm chứng thêm.",
+        "en": "The feasibility of this plan still remains to be further verified."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4958",
+    "hanzi": "有的放矢",
+    "pinyin": "yǒudì-fàngshǐ",
+    "meaning": {
+      "vi": "có mục tiêu rõ ràng; nhắm đúng đích",
+      "en": "to shoot with a target in mind; to act with a clear objective"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "复习时要找出薄弱点，才能有的放矢。",
+      "pinyin": "Fùxí shí yào zhǎochū bóruò diǎn, cái néng yǒudì fàngshǐ.",
+      "meaning": {
+        "vi": "Khi ôn tập cần tìm ra điểm yếu thì mới có thể tập trung đúng mục tiêu.",
+        "en": "When reviewing, you need to identify your weak points so you can study with a clear focus."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4959",
+    "hanzi": "诱饵",
+    "pinyin": "yòu'ěr",
+    "meaning": {
+      "vi": "mồi nhử; bả",
+      "en": "bait; lure; decoy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "骗子常用高额回报作为诱饵吸引受害者。",
+      "pinyin": "Piànzi cháng yòng gāo'é huíbào zuòwéi yòu'ěr xīyǐn shòuhàizhě.",
+      "meaning": {
+        "vi": "Kẻ lừa đảo thường dùng lợi nhuận cao làm mồi nhử để dụ nạn nhân.",
+        "en": "Scammers often use high returns as bait to lure victims."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4960",
+    "hanzi": "诱发",
+    "pinyin": "yòufā",
+    "meaning": {
+      "vi": "kích phát; khơi mào; gây ra",
+      "en": "to induce; to trigger; to bring on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天的花粉容易诱发过敏反应。",
+      "pinyin": "Chūntiān de huāfěn róngyì yòufā guòmǐn fǎnyìng.",
+      "meaning": {
+        "vi": "Phấn hoa mùa xuân dễ gây ra phản ứng dị ứng.",
+        "en": "Spring pollen can easily trigger allergic reactions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4961",
+    "hanzi": "油画",
+    "pinyin": "yóuhuà",
+    "meaning": {
+      "vi": "tranh sơn dầu",
+      "en": "oil painting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "客厅的墙上挂着一幅风景油画。",
+      "pinyin": "Kètīng de qiáng shang guà zhe yì fú fēngjǐng yóuhuà.",
+      "meaning": {
+        "vi": "Trên tường phòng khách treo một bức tranh sơn dầu phong cảnh.",
+        "en": "A landscape oil painting hangs on the living room wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4962",
+    "hanzi": "诱惑",
+    "pinyin": "yòuhuò",
+    "meaning": {
+      "vi": "cám dỗ; dụ dỗ; sức hấp dẫn",
+      "en": "to tempt; to entice; temptation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他抵挡住了甜品的诱惑，坚持减肥。",
+      "pinyin": "Tā dǐdǎng zhù le tiánpǐn de yòuhuò, jiānchí jiǎnféi.",
+      "meaning": {
+        "vi": "Anh ấy đã cưỡng lại được sự cám dỗ của đồ ngọt và kiên trì giảm cân.",
+        "en": "He resisted the temptation of desserts and stuck to his diet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4963",
+    "hanzi": "忧虑",
+    "pinyin": "yōulǜ",
+    "meaning": {
+      "vi": "lo lắng; ưu tư; lo ngại",
+      "en": "to worry; to be concerned; anxiety"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生说病情不重，让我们不必过于忧虑。",
+      "pinyin": "Yīshēng shuō bìngqíng bú zhòng, ràng wǒmen búbì guòyú yōulǜ.",
+      "meaning": {
+        "vi": "Bác sĩ nói bệnh tình không nặng nên bảo chúng tôi không cần quá lo lắng.",
+        "en": "The doctor said the condition is not serious and told us not to worry too much."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4964",
+    "hanzi": "油腻",
+    "pinyin": "yóunì",
+    "meaning": {
+      "vi": "ngấy; nhiều dầu mỡ",
+      "en": "greasy; oily; heavy (of food)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天天气热，少吃一点油腻的食物。",
+      "pinyin": "Xiàtiān tiānqì rè, shǎo chī yìdiǎn yóunì de shíwù.",
+      "meaning": {
+        "vi": "Mùa hè trời nóng, nên ăn ít đồ ăn nhiều dầu mỡ.",
+        "en": "When it's hot in summer, eat less greasy food."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4965",
+    "hanzi": "油漆",
+    "pinyin": "yóuqī",
+    "meaning": {
+      "vi": "sơn; sơn phủ",
+      "en": "paint; oil paint; to paint"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "门口的长椅刚刷了油漆，小心别蹭到。",
+      "pinyin": "Ménkǒu de chángyǐ gāng shuā le yóuqī, xiǎoxīn bié cèngdào.",
+      "meaning": {
+        "vi": "Chiếc ghế dài ở cửa vừa mới sơn xong, cẩn thận kẻo quẹt vào.",
+        "en": "The bench at the entrance was just painted, so be careful not to brush against it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4966",
+    "hanzi": "诱人",
+    "pinyin": "yòurén",
+    "meaning": {
+      "vi": "hấp dẫn; quyến rũ; lôi cuốn",
+      "en": "alluring; tempting; enticing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "厨房里飘出阵阵诱人的饭菜香味。",
+      "pinyin": "Chúfáng lǐ piāochū zhènzhèn yòurén de fàncài xiāngwèi.",
+      "meaning": {
+        "vi": "Từ trong bếp thoang thoảng mùi thức ăn thơm lừng hấp dẫn.",
+        "en": "Waves of tempting cooking aromas drifted out from the kitchen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4967",
+    "hanzi": "友人",
+    "pinyin": "yǒurén",
+    "meaning": {
+      "vi": "bạn bè; bằng hữu (trang trọng)",
+      "en": "friend (formal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我们接待了几位远道而来的外国友人。",
+      "pinyin": "Zhōumò wǒmen jiēdài le jǐ wèi yuǎndào ér lái de wàiguó yǒurén.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi đón tiếp vài người bạn nước ngoài từ xa tới.",
+        "en": "Over the weekend we hosted several foreign friends who came from afar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4968",
+    "hanzi": "友善",
+    "pinyin": "yǒushàn",
+    "meaning": {
+      "vi": "thân thiện; tử tế; hòa nhã",
+      "en": "friendly; amicable; kind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地居民对游客都非常热情友善。",
+      "pinyin": "Dāngdì jūmín duì yóukè dōu fēicháng rèqíng yǒushàn.",
+      "meaning": {
+        "vi": "Người dân địa phương đều rất nhiệt tình và thân thiện với du khách.",
+        "en": "The local residents are all very warm and friendly to tourists."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4969",
+    "hanzi": "优胜劣汰",
+    "pinyin": "yōushèng-liètài",
+    "meaning": {
+      "vi": "chọn lọc tự nhiên; kẻ mạnh thắng, kẻ yếu bị đào thải",
+      "en": "survival of the fittest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "市场竞争遵循优胜劣汰的规律。",
+      "pinyin": "Shìchǎng jìngzhēng zūnxún yōushèng liètài de guīlǜ.",
+      "meaning": {
+        "vi": "Cạnh tranh thị trường tuân theo quy luật đào thải tự nhiên, tốt thắng kém thua.",
+        "en": "Market competition follows the law of survival of the fittest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4970",
+    "hanzi": "有声有色",
+    "pinyin": "yǒushēng-yǒusè",
+    "meaning": {
+      "vi": "sinh động; hấp dẫn; đầy màu sắc",
+      "en": "vivid and lively; full of sound and color"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷把以前的故事讲得有声有色。",
+      "pinyin": "Yéye bǎ yǐqián de gùshi jiǎng de yǒushēng yǒusè.",
+      "meaning": {
+        "vi": "Ông nội kể những câu chuyện ngày xưa vô cùng sinh động.",
+        "en": "Grandfather told stories from the past very vividly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4971",
+    "hanzi": "有条不紊",
+    "pinyin": "yǒutiáo-bùwěn",
+    "meaning": {
+      "vi": "ngăn nắp; có trật tự; đâu ra đấy",
+      "en": "orderly; methodical; systematically"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她把每天的工作安排得有条不紊。",
+      "pinyin": "Tā bǎ měitiān de gōngzuò ānpái de yǒutiáo bùwěn.",
+      "meaning": {
+        "vi": "Cô ấy sắp xếp công việc mỗi ngày rất ngăn nắp và có trật tự.",
+        "en": "She arranges her daily work in an orderly and methodical way."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4972",
+    "hanzi": "有望",
+    "pinyin": "yǒuwàng",
+    "meaning": {
+      "vi": "có hy vọng; có triển vọng",
+      "en": "to be hopeful; to be likely; to have good prospects"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条新地铁线路有望在今年年底通车。",
+      "pinyin": "Zhè tiáo xīn dìtiě xiànlù yǒuwàng zài jīnnián niándǐ tōngchē.",
+      "meaning": {
+        "vi": "Tuyến tàu điện ngầm mới này có hy vọng thông xe vào cuối năm nay.",
+        "en": "This new subway line is expected to open to traffic by the end of this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4973",
+    "hanzi": "尤为",
+    "pinyin": "yóuwéi",
+    "meaning": {
+      "vi": "đặc biệt là; nhất là",
+      "en": "especially; particularly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬季早晚温差大，保暖显得尤为重要。",
+      "pinyin": "Dōngjì zǎowǎn wēnchā dà, bǎonuǎn xiǎn de yóuwéi zhòngyào.",
+      "meaning": {
+        "vi": "Mùa đông chênh lệch nhiệt độ sáng tối lớn, việc giữ ấm đặc biệt quan trọng.",
+        "en": "The temperature difference between morning and evening in winter is large, so keeping warm is especially important."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4974",
+    "hanzi": "悠闲",
+    "pinyin": "yōuxián",
+    "meaning": {
+      "vi": "nhàn nhã; thong thả; thư thái",
+      "en": "leisurely; carefree; unhurried"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下午他坐在阳台上悠闲地喝着茶。",
+      "pinyin": "Xiàwǔ tā zuò zài yángtái shang yōuxián de hē zhe chá.",
+      "meaning": {
+        "vi": "Buổi chiều anh ấy ngồi ngoài ban công thong thả uống trà.",
+        "en": "In the afternoon he sat on the balcony drinking tea leisurely."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4975",
+    "hanzi": "游行",
+    "pinyin": "yóuxíng",
+    "meaning": {
+      "vi": "diễu hành; tuần hành; biểu tình",
+      "en": "to parade; to march; demonstration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "节日那天市中心举行了热闹的游行活动。",
+      "pinyin": "Jiérì nà tiān shìzhōngxīn jǔxíng le rènao de yóuxíng huódòng.",
+      "meaning": {
+        "vi": "Ngày lễ hôm đó, trung tâm thành phố đã tổ chức cuộc diễu hành náo nhiệt.",
+        "en": "On the holiday, a lively parade was held in the city center."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4976",
+    "hanzi": "有幸",
+    "pinyin": "yǒuxìng",
+    "meaning": {
+      "vi": "may mắn được; vinh hạnh được",
+      "en": "to be fortunate enough to; to have the honor to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我去年有幸参加了那位作家的见面会。",
+      "pinyin": "Wǒ qùnián yǒuxìng cānjiā le nà wèi zuòjiā de jiànmiànhuì.",
+      "meaning": {
+        "vi": "Năm ngoái tôi may mắn được tham dự buổi gặp mặt của nhà văn đó.",
+        "en": "Last year I was fortunate enough to attend that writer's meet-and-greet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4977",
+    "hanzi": "优雅",
+    "pinyin": "yōuyǎ",
+    "meaning": {
+      "vi": "thanh lịch; tao nhã; duyên dáng",
+      "en": "graceful; elegant; refined"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位舞者的动作十分优雅。",
+      "pinyin": "Zhè wèi wǔzhě de dòngzuò shífēn yōuyǎ.",
+      "meaning": {
+        "vi": "Động tác của vũ công này vô cùng uyển chuyển và tao nhã.",
+        "en": "This dancer's movements are very graceful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4978",
+    "hanzi": "有意",
+    "pinyin": "yǒuyì",
+    "meaning": {
+      "vi": "cố ý; có ý định",
+      "en": "intentionally; to have a mind to; to be interested in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不是有意撞到你的，请别生气。",
+      "pinyin": "Tā bú shì yǒuyì zhuàngdào nǐ de, qǐng bié shēngqì.",
+      "meaning": {
+        "vi": "Anh ấy không cố ý va vào bạn đâu, xin đừng giận.",
+        "en": "He didn't bump into you on purpose, so please don't be angry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4979",
+    "hanzi": "忧郁",
+    "pinyin": "yōuyù",
+    "meaning": {
+      "vi": "u sầu; buồn bã; trầm buồn",
+      "en": "melancholy; brooding; downcast"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首钢琴曲听起来带有一点忧郁的情绪。",
+      "pinyin": "Zhè shǒu gāngqínqǔ tīng qǐlái dài yǒu yìdiǎn yōuyù de qíngxù.",
+      "meaning": {
+        "vi": "Bản nhạc piano này nghe phảng phất chút cảm xúc u sầu.",
+        "en": "This piano piece sounds slightly melancholy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4980",
+    "hanzi": "犹豫不决",
+    "pinyin": "yóuyù-bùjué",
+    "meaning": {
+      "vi": "do dự không quyết; lưỡng lự",
+      "en": "indecisive; hesitant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对两个工作机会，他一直犹豫不决。",
+      "pinyin": "Miànduì liǎng gè gōngzuò jīhuì, tā yìzhí yóuyù bùjué.",
+      "meaning": {
+        "vi": "Trước hai cơ hội việc làm, anh ấy vẫn luôn do dự chưa quyết.",
+        "en": "Facing two job offers, he has remained indecisive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4981",
+    "hanzi": "优越",
+    "pinyin": "yōuyuè",
+    "meaning": {
+      "vi": "ưu việt; vượt trội; thuận lợi",
+      "en": "superior; advantageous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家酒店地理位置优越，离地铁站很近。",
+      "pinyin": "Zhè jiā jiǔdiàn dìlǐ wèizhì yōuyuè, lí dìtiězhàn hěn jìn.",
+      "meaning": {
+        "vi": "Khách sạn này có vị trí địa lý thuận lợi, rất gần ga tàu điện ngầm.",
+        "en": "This hotel has a superior location, very close to the subway station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4982",
+    "hanzi": "有朝一日",
+    "pinyin": "yǒuzhāo-yírì",
+    "meaning": {
+      "vi": "một ngày nào đó; có ngày",
+      "en": "someday; one day (in the future)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我希望有朝一日能亲自去长城看看。",
+      "pinyin": "Wǒ xīwàng yǒuzhāo yírì néng qīnzì qù Chángchéng kànkan.",
+      "meaning": {
+        "vi": "Tôi hy vọng một ngày nào đó có thể tự mình đến thăm Vạn Lý Trường Thành.",
+        "en": "I hope one day I can visit the Great Wall in person."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4983",
+    "hanzi": "邮政",
+    "pinyin": "yóuzhèng",
+    "meaning": {
+      "vi": "bưu chính; dịch vụ bưu điện",
+      "en": "postal service; post"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "附近的邮政储蓄银行下午五点关门。",
+      "pinyin": "Fùjìn de yóuzhèng chǔxù yínháng xiàwǔ wǔ diǎn guānmén.",
+      "meaning": {
+        "vi": "Ngân hàng tiết kiệm bưu chính gần đây đóng cửa lúc năm giờ chiều.",
+        "en": "The nearby postal savings bank closes at five in the afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4984",
+    "hanzi": "幼稚",
+    "pinyin": "yòuzhì",
+    "meaning": {
+      "vi": "ấu trĩ; non nớt; trẻ con",
+      "en": "childish; naive; immature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在回头看，我当时的想法实在太幼稚了。",
+      "pinyin": "Xiànzài huítóu kàn, wǒ dāngshí de xiǎngfǎ shízài tài yòuzhì le.",
+      "meaning": {
+        "vi": "Bây giờ nhìn lại, suy nghĩ của tôi lúc đó quả thực quá ngây thơ.",
+        "en": "Looking back now, my thinking back then was really too naive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4985",
+    "hanzi": "由衷",
+    "pinyin": "yóuzhōng",
+    "meaning": {
+      "vi": "từ đáy lòng; chân thành",
+      "en": "heartfelt; sincere; from the bottom of one's heart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我由衷感谢大家这段时间的支持和帮助。",
+      "pinyin": "Wǒ yóuzhōng gǎnxiè dàjiā zhè duàn shíjiān de zhīchí hé bāngzhù.",
+      "meaning": {
+        "vi": "Tôi chân thành cảm ơn mọi người đã ủng hộ và giúp đỡ trong thời gian qua.",
+        "en": "I sincerely thank everyone for your support and help during this time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4986",
+    "hanzi": "余",
+    "pinyin": "yú",
+    "meaning": {
+      "vi": "thừa; còn lại; hơn (sau số từ)",
+      "en": "surplus; remaining; odd (after a round number)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场讲座吸引了两百余名学生前来聆听。",
+      "pinyin": "Zhè chǎng jiǎngzuò xīyǐn le liǎngbǎi yú míng xuésheng qiánlái língtīng.",
+      "meaning": {
+        "vi": "Buổi tọa đàm này đã thu hút hơn hai trăm sinh viên đến lắng nghe.",
+        "en": "This lecture attracted over two hundred students to attend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4987",
+    "hanzi": "玉",
+    "pinyin": "yù",
+    "meaning": {
+      "vi": "ngọc; đá ngọc",
+      "en": "jade"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这块玉色泽温润，做工非常精致。",
+      "pinyin": "Zhè kuài yù sèzé wēnrùn, zuògōng fēicháng jīngzhì.",
+      "meaning": {
+        "vi": "Miếng ngọc này màu sắc dịu ấm, chế tác rất tinh xảo.",
+        "en": "This piece of jade has a soft luster and very fine craftsmanship."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4988",
+    "hanzi": "愈",
+    "pinyin": "yù",
+    "meaning": {
+      "vi": "càng; ngày càng",
+      "en": "more and more; increasingly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过治疗，他的身体状况愈来愈好了。",
+      "pinyin": "Jīngguò zhìliáo, tā de shēntǐ zhuàngkuàng yù lái yù hǎo le.",
+      "meaning": {
+        "vi": "Sau khi điều trị, tình trạng sức khỏe của anh ấy ngày càng tốt hơn.",
+        "en": "After treatment, his physical condition is getting better and better."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4989",
+    "hanzi": "与否",
+    "pinyin": "yǔ fǒu",
+    "meaning": {
+      "vi": "hay không; có hay không",
+      "en": "whether or not"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "计划成功与否，关键在于大家的执行力。",
+      "pinyin": "Jìhuà chénggōng yǔ fǒu, guānjiàn zàiyú dàjiā de zhíxínglì.",
+      "meaning": {
+        "vi": "Kế hoạch có thành công hay không, mấu chốt nằm ở năng lực thực hiện của mọi người.",
+        "en": "Whether the plan succeeds or not depends on everyone's execution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4990",
+    "hanzi": "怨",
+    "pinyin": "yuàn",
+    "meaning": {
+      "vi": "oán trách; trách móc",
+      "en": "to blame; to complain; resentment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事都怪我粗心，真不能怨你。",
+      "pinyin": "Zhè jiàn shì dōu guài wǒ cūxīn, zhēn bù néng yuàn nǐ.",
+      "meaning": {
+        "vi": "Chuyện này đều tại tôi bất cẩn, thật sự không thể trách bạn được.",
+        "en": "This is all my fault for being careless; I really can't blame you."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4991",
+    "hanzi": "冤",
+    "pinyin": "yuān",
+    "meaning": {
+      "vi": "oan; oan ức; bị đối xử bất công",
+      "en": "wronged; injustice; grievance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "东西根本不是他拿的，他真是太冤了。",
+      "pinyin": "Dōngxi gēnběn bú shì tā ná de, tā zhēn shì tài yuān le.",
+      "meaning": {
+        "vi": "Đồ vốn không phải anh ấy lấy, anh ấy thật sự quá oan ức.",
+        "en": "He didn't take the thing at all; he was truly wronged."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4992",
+    "hanzi": "原创",
+    "pinyin": "yuánchuàng",
+    "meaning": {
+      "vi": "sáng tác gốc; nguyên bản",
+      "en": "original (creative work); to create originally"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个平台非常重视保护作者的原创内容。",
+      "pinyin": "Zhège píngtái fēicháng zhòngshì bǎohù zuòzhě de yuánchuàng nèiróng.",
+      "meaning": {
+        "vi": "Nền tảng này rất chú trọng bảo vệ nội dung gốc của tác giả.",
+        "en": "This platform attaches great importance to protecting authors' original content."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4993",
+    "hanzi": "缘分",
+    "pinyin": "yuánfèn",
+    "meaning": {
+      "vi": "duyên phận; nhân duyên",
+      "en": "fate; destiny (that brings people together)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "能在异国他乡相遇，真是难得的缘分。",
+      "pinyin": "Néng zài yìguó tāxiāng xiāngyù, zhēn shì nándé de yuánfèn.",
+      "meaning": {
+        "vi": "Có thể gặp gỡ nhau nơi đất khách quê người quả là nhân duyên hiếm có.",
+        "en": "Being able to meet in a foreign land is truly a rare twist of fate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4994",
+    "hanzi": "原告",
+    "pinyin": "yuángào",
+    "meaning": {
+      "vi": "nguyên đơn; bên khởi kiện",
+      "en": "plaintiff"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "原告向法院提交了新的书面证据。",
+      "pinyin": "Yuángào xiàng fǎyuàn tíjiāo le xīn de shūmiàn zhèngjù.",
+      "meaning": {
+        "vi": "Nguyên đơn đã nộp bằng chứng văn bản mới lên tòa án.",
+        "en": "The plaintiff submitted new written evidence to the court."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4995",
+    "hanzi": "缘故",
+    "pinyin": "yuángù",
+    "meaning": {
+      "vi": "nguyên do; nguyên nhân; lý do",
+      "en": "cause; reason"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "由于天气的缘故，今天的航班晚点了。",
+      "pinyin": "Yóuyú tiānqì de yuángù, jīntiān de hángbān wǎndiǎn le.",
+      "meaning": {
+        "vi": "Vì lý do thời tiết, chuyến bay hôm nay bị trễ.",
+        "en": "Because of the weather, today's flight was delayed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4996",
+    "hanzi": "怨恨",
+    "pinyin": "yuànhèn",
+    "meaning": {
+      "vi": "oán hận; hận thù",
+      "en": "to resent; resentment; hatred"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期心怀怨恨只会让自己更不开心。",
+      "pinyin": "Chángqī xīnhuái yuànhèn zhǐ huì ràng zìjǐ gèng bù kāixīn.",
+      "meaning": {
+        "vi": "Ôm ấp oán hận lâu dài chỉ khiến bản thân càng không vui.",
+        "en": "Harboring resentment for a long time will only make yourself unhappier."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4997",
+    "hanzi": "远见",
+    "pinyin": "yuǎnjiàn",
+    "meaning": {
+      "vi": "tầm nhìn xa; sự nhìn xa trông rộng",
+      "en": "foresight; vision"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "领导当年决定投资环保行业，很有远见。",
+      "pinyin": "Lǐngdǎo dāngnián juédìng tóuzī huánbǎo hángyè, hěn yǒu yuǎnjiàn.",
+      "meaning": {
+        "vi": "Năm xưa lãnh đạo quyết định đầu tư vào ngành môi trường quả thật có tầm nhìn xa.",
+        "en": "The leader showed great foresight in deciding to invest in the environmental industry back then."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4998",
+    "hanzi": "远近闻名",
+    "pinyin": "yuǎnjìn-wénmíng",
+    "meaning": {
+      "vi": "nổi tiếng gần xa",
+      "en": "famous far and wide; renowned near and far"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家老字号小吃店在当地远近闻名。",
+      "pinyin": "Zhè jiā lǎozìhào xiǎochīdiàn zài dāngdì yuǎnjìn wénmíng.",
+      "meaning": {
+        "vi": "Quán ăn vặt lâu đời này nổi tiếng gần xa ở địa phương.",
+        "en": "This time-honored snack shop is famous far and wide locally."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4999",
+    "hanzi": "元老",
+    "pinyin": "yuánlǎo",
+    "meaning": {
+      "vi": "nguyên lão; người kỳ cựu",
+      "en": "veteran; elder; founding figure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是公司成立以来资历最深的元老。",
+      "pinyin": "Tā shì gōngsī chénglì yǐlái zīlì zuì shēn de yuánlǎo.",
+      "meaning": {
+        "vi": "Ông ấy là người kỳ cựu giàu thâm niên nhất từ khi công ty thành lập.",
+        "en": "He is the most senior veteran since the company was founded."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5000",
+    "hanzi": "怨气",
+    "pinyin": "yuànqì",
+    "meaning": {
+      "vi": "oán khí; sự uất ức bất mãn",
+      "en": "grievance; resentment; pent-up frustration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家加班太多，心里难免会有些怨气。",
+      "pinyin": "Dàjiā jiābān tài duō, xīnli nánmiǎn huì yǒuxiē yuànqì.",
+      "meaning": {
+        "vi": "Mọi người tăng ca nhiều quá, trong lòng khó tránh khỏi có chút bất mãn.",
+        "en": "Everyone has been working too much overtime, so it's hard to avoid some resentment."
+      }
+    }
+  }
+]

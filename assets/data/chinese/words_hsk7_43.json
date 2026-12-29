@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2101",
+    "hanzi": "井底之蛙",
+    "pinyin": "jǐngdǐzhīwā",
+    "meaning": {
+      "vi": "ếch ngồi đáy giếng; tầm nhìn hạn hẹp",
+      "en": "a frog at the bottom of a well; a person with a narrow outlook"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多出去看看世界，才不会变成井底之蛙。",
+      "pinyin": "Duō chūqù kànkan shìjiè, cái búhuì biànchéng jǐngdǐzhīwā.",
+      "meaning": {
+        "vi": "Ra ngoài ngắm nhìn thế giới nhiều hơn thì mới không trở thành ếch ngồi đáy giếng.",
+        "en": "Go out and see more of the world so you won't become a frog at the bottom of a well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2102",
+    "hanzi": "惊动",
+    "pinyin": "jīngdòng",
+    "meaning": {
+      "vi": "làm kinh động; đánh động",
+      "en": "to alarm; to disturb; to alert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这么晚回家，我怕惊动熟睡的邻居。",
+      "pinyin": "Zhème wǎn huíjiā, wǒ pà jīngdòng shúshuì de línjū.",
+      "meaning": {
+        "vi": "Về nhà muộn thế này, tôi sợ làm kinh động hàng xóm đang ngủ say.",
+        "en": "Coming home so late, I'm afraid of disturbing the sleeping neighbors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2103",
+    "hanzi": "经度",
+    "pinyin": "jīngdù",
+    "meaning": {
+      "vi": "kinh độ",
+      "en": "longitude"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地图上用经度和纬度来确定位置。",
+      "pinyin": "Dìtú shàng yòng jīngdù hé wěidù lái quèdìng wèizhì.",
+      "meaning": {
+        "vi": "Trên bản đồ người ta dùng kinh độ và vĩ độ để xác định vị trí.",
+        "en": "Longitude and latitude are used on maps to determine locations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2104",
+    "hanzi": "精度",
+    "pinyin": "jīngdù",
+    "meaning": {
+      "vi": "độ chính xác",
+      "en": "precision; accuracy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这台仪器的测量精度非常高。",
+      "pinyin": "Zhè tái yíqì de cèliáng jīngdù fēicháng gāo.",
+      "meaning": {
+        "vi": "Độ chính xác đo lường của thiết bị này rất cao.",
+        "en": "The measurement accuracy of this instrument is very high."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2105",
+    "hanzi": "经费",
+    "pinyin": "jīngfèi",
+    "meaning": {
+      "vi": "kinh phí",
+      "en": "funds; expenditure; budget"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为经费不足，这个活动只好延期。",
+      "pinyin": "Yīnwèi jīngfèi bùzú, zhège huódòng zhǐhǎo yánqī.",
+      "meaning": {
+        "vi": "Vì thiếu kinh phí nên hoạt động này đành phải hoãn lại.",
+        "en": "Because funds were insufficient, this event had to be postponed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2106",
+    "hanzi": "净化",
+    "pinyin": "jìnghuà",
+    "meaning": {
+      "vi": "làm sạch; thanh lọc",
+      "en": "to purify; to cleanse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家里放几盆绿植可以净化空气。",
+      "pinyin": "Jiālǐ fàng jǐ pén lǜzhí kěyǐ jìnghuà kōngqì.",
+      "meaning": {
+        "vi": "Đặt vài chậu cây xanh trong nhà có thể thanh lọc không khí.",
+        "en": "Keeping a few potted plants at home can purify the air."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2107",
+    "hanzi": "精华",
+    "pinyin": "jīnghuá",
+    "meaning": {
+      "vi": "tinh hoa; phần tinh túy",
+      "en": "essence; cream; best part"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本选集收集了中国古诗的精华。",
+      "pinyin": "Zhè běn xuǎnjí shōují le Zhōngguó gǔshī de jīnghuá.",
+      "meaning": {
+        "vi": "Tuyển tập này tập hợp tinh hoa của thơ cổ Trung Quốc.",
+        "en": "This anthology gathers the very best of classical Chinese poetry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2108",
+    "hanzi": "惊慌",
+    "pinyin": "jīnghuāng",
+    "meaning": {
+      "vi": "hoảng hốt; lo sợ",
+      "en": "panicked; alarmed; frightened"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到突发情况时，千万不要惊慌。",
+      "pinyin": "Yùdào tūfā qíngkuàng shí, qiānwàn búyào jīnghuāng.",
+      "meaning": {
+        "vi": "Khi gặp tình huống bất ngờ, tuyệt đối đừng hoảng hốt.",
+        "en": "When encountering an emergency, be sure not to panic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2109",
+    "hanzi": "惊慌失措",
+    "pinyin": "jīnghuāng-shīcuò",
+    "meaning": {
+      "vi": "hoảng loạn; luống cuống",
+      "en": "panic-stricken; frightened out of one's wits"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到停电的消息，大家并没有惊慌失措。",
+      "pinyin": "Tīngdào tíngdiàn de xiāoxi, dàjiā bìng méiyǒu jīnghuāng-shīcuò.",
+      "meaning": {
+        "vi": "Nghe tin mất điện, mọi người không hề hoảng loạn.",
+        "en": "Upon hearing about the power outage, people did not panic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2110",
+    "hanzi": "竞技",
+    "pinyin": "jìngjì",
+    "meaning": {
+      "vi": "thi đấu; tranh tài",
+      "en": "athletic competition; competitive sports"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电子竞技已经成为一项正式比赛。",
+      "pinyin": "Diànzǐ jìngjì yǐjīng chéngwéi yí xiàng zhèngshì bǐsài.",
+      "meaning": {
+        "vi": "Thể thao điện tử đã trở thành một bộ môn thi đấu chính thức.",
+        "en": "Esports has become an official competitive event."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2111",
+    "hanzi": "荆棘",
+    "pinyin": "jīngjí",
+    "meaning": {
+      "vi": "bụi gai; gai góc (nghĩa đen và bóng)",
+      "en": "brambles; thorns; obstacles"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "创业的道路上总是充满了荆棘。",
+      "pinyin": "Chuàngyè de dàolù shàng zǒngshì chōngmǎn le jīngjí.",
+      "meaning": {
+        "vi": "Con đường khởi nghiệp luôn đầy rẫy những chông gai.",
+        "en": "The path of starting a business is always full of thorns."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2112",
+    "hanzi": "精简",
+    "pinyin": "jīngjiǎn",
+    "meaning": {
+      "vi": "tinh giản; rút gọn",
+      "en": "to streamline; to simplify; to cut down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了提高效率，公司精简了报销流程。",
+      "pinyin": "Wèile tígāo xiàolǜ, gōngsī jīngjiǎn le bàoxiāo liúchéng.",
+      "meaning": {
+        "vi": "Để nâng cao hiệu quả, công ty đã rút gọn quy trình thanh toán chi phí.",
+        "en": "To improve efficiency, the company streamlined the reimbursement process."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2113",
+    "hanzi": "境界",
+    "pinyin": "jìngjiè",
+    "meaning": {
+      "vi": "cảnh giới; trình độ; cõi",
+      "en": "realm; level; state of mind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她的画已经达到了很高的艺术境界。",
+      "pinyin": "Tā de huà yǐjīng dádào le hěn gāo de yìshù jìngjiè.",
+      "meaning": {
+        "vi": "Tranh của cô ấy đã đạt đến cảnh giới nghệ thuật rất cao.",
+        "en": "Her paintings have reached a very high artistic level."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2114",
+    "hanzi": "警戒",
+    "pinyin": "jǐngjiè",
+    "meaning": {
+      "vi": "cảnh giới; canh gác; đề phòng",
+      "en": "to be on alert; to guard; warning"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "事故发生后，警察迅速拉起了警戒线。",
+      "pinyin": "Shìgù fāshēng hòu, jǐngchá xùnsù lāqǐ le jǐngjièxiàn.",
+      "meaning": {
+        "vi": "Sau khi sự cố xảy ra, cảnh sát nhanh chóng giăng dây phong tỏa.",
+        "en": "After the accident, the police quickly put up a cordon line."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2115",
+    "hanzi": "兢兢业业",
+    "pinyin": "jīngjīngyèyè",
+    "meaning": {
+      "vi": "cần cù; tận tụy; cẩn trọng",
+      "en": "conscientious and hardworking; diligent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "李老师兢兢业业地教了三十年书。",
+      "pinyin": "Lǐ lǎoshī jīngjīngyèyè de jiāo le sānshí nián shū.",
+      "meaning": {
+        "vi": "Thầy Lý đã tận tụy dạy học suốt ba mươi năm.",
+        "en": "Teacher Li has taught conscientiously for thirty years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2116",
+    "hanzi": "经久不息",
+    "pinyin": "jīngjiǔ-bùxī",
+    "meaning": {
+      "vi": "lâu dài không dứt; vang dội hồi lâu",
+      "en": "prolonged; unceasing; lasting a long time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演出结束时，台下响起了经久不息的掌声。",
+      "pinyin": "Yǎnchū jiéshù shí, táixià xiǎngqǐ le jīngjiǔ-bùxī de zhǎngshēng.",
+      "meaning": {
+        "vi": "Khi buổi biểu diễn kết thúc, dưới khán đài vang lên tràng pháo tay không dứt.",
+        "en": "When the performance ended, prolonged applause broke out in the audience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2117",
+    "hanzi": "敬礼",
+    "pinyin": "jìnglǐ",
+    "meaning": {
+      "vi": "chào; kính lễ",
+      "en": "to salute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "升国旗时，大家立正并敬礼。",
+      "pinyin": "Shēng guóqí shí, dàjiā lìzhèng bìng jìnglǐ.",
+      "meaning": {
+        "vi": "Khi kéo quốc kỳ, mọi người đứng nghiêm và chào.",
+        "en": "During the flag-raising ceremony, everyone stood at attention and saluted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2118",
+    "hanzi": "精练",
+    "pinyin": "jīngliàn",
+    "meaning": {
+      "vi": "cô đọng; súc tích",
+      "en": "concise; succinct; refined"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这篇新闻稿的语言非常精练。",
+      "pinyin": "Zhè piān xīnwéngǎo de yǔyán fēicháng jīngliàn.",
+      "meaning": {
+        "vi": "Ngôn ngữ của bài báo này vô cùng súc tích.",
+        "en": "The language of this press release is very concise."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2119",
+    "hanzi": "经贸",
+    "pinyin": "jīngmào",
+    "meaning": {
+      "vi": "kinh tế và thương mại",
+      "en": "economy and trade"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国的经贸往来近年来越来越密切。",
+      "pinyin": "Liǎng guó de jīngmào wǎnglái jìnniánlái yuèláiyuè mìqiè.",
+      "meaning": {
+        "vi": "Giao lưu kinh tế thương mại giữa hai nước những năm gần đây ngày càng mật thiết.",
+        "en": "Economic and trade exchanges between the two countries have grown closer in recent years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2120",
+    "hanzi": "精密",
+    "pinyin": "jīngmì",
+    "meaning": {
+      "vi": "tinh vi; có độ chính xác cao",
+      "en": "precise; accurate; intricate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "手表里面有很多精密的小零件。",
+      "pinyin": "Shǒubiǎo lǐmiàn yǒu hěn duō jīngmì de xiǎo língjiàn.",
+      "meaning": {
+        "vi": "Bên trong đồng hồ đeo tay có rất nhiều linh kiện nhỏ tinh vi.",
+        "en": "There are many precise little parts inside a wristwatch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2121",
+    "hanzi": "精妙",
+    "pinyin": "jīngmiào",
+    "meaning": {
+      "vi": "tinh xảo; tuyệt diệu",
+      "en": "exquisite; ingenious; delicate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部小说的构思十分精妙。",
+      "pinyin": "Zhè bù xiǎoshuō de gòusī shífēn jīngmiào.",
+      "meaning": {
+        "vi": "Ý tưởng cấu trúc của cuốn tiểu thuyết này hết sức tinh tế tuyệt diệu.",
+        "en": "The plot conception of this novel is truly ingenious."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2122",
+    "hanzi": "精明",
+    "pinyin": "jīngmíng",
+    "meaning": {
+      "vi": "khôn ngoan; lanh lợi; sắc sảo",
+      "en": "shrewd; astute; savvy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王叔叔是个精明能干的生意人。",
+      "pinyin": "Wáng shūshu shì gè jīngmíng nénggàn de shēngyirén.",
+      "meaning": {
+        "vi": "Chú Vương là một người làm ăn khôn ngoan và tháo vát.",
+        "en": "Uncle Wang is a shrewd and capable businessman."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2123",
+    "hanzi": "境内",
+    "pinyin": "jìngnèi",
+    "meaning": {
+      "vi": "trong lãnh thổ; trong nước",
+      "en": "within the border; domestic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年很多人选择了境内旅游。",
+      "pinyin": "Jīnnián hěn duō rén xuǎnzé le jìngnèi lǚyóu.",
+      "meaning": {
+        "vi": "Năm nay rất nhiều người chọn đi du lịch trong nước.",
+        "en": "Many people chose domestic travel this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2124",
+    "hanzi": "进攻",
+    "pinyin": "jìngōng",
+    "meaning": {
+      "vi": "tấn công; tiến công",
+      "en": "to attack; to launch an offensive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下半场我们的球队加强了进攻。",
+      "pinyin": "Xiàbànchǎng wǒmen de qiúduì jiāqiáng le jìngōng.",
+      "meaning": {
+        "vi": "Hiệp hai đội bóng của chúng tôi đã tăng cường tấn công.",
+        "en": "In the second half, our team stepped up its attack."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2125",
+    "hanzi": "敬佩",
+    "pinyin": "jìngpèi",
+    "meaning": {
+      "vi": "kính phục",
+      "en": "to admire; to respect deeply"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她坚持梦想的勇气令人敬佩。",
+      "pinyin": "Tā jiānchí mèngxiǎng de yǒngqì lìng rén jìngpèi.",
+      "meaning": {
+        "vi": "Sự dũng cảm kiên trì theo đuổi ước mơ của cô ấy khiến người ta kính phục.",
+        "en": "Her courage in pursuing her dream is admirable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2126",
+    "hanzi": "精疲力竭",
+    "pinyin": "jīngpí-lìjié",
+    "meaning": {
+      "vi": "kiệt sức; mệt lả",
+      "en": "exhausted; completely worn out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爬了一整天山，大家累得精疲力竭。",
+      "pinyin": "Pá le yì zhěng tiān shān, dàjiā lèi de jīngpí-lìjié.",
+      "meaning": {
+        "vi": "Leo núi cả ngày trời, mọi người mệt đến kiệt sức.",
+        "en": "After hiking all day, everyone was completely exhausted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2127",
+    "hanzi": "精品",
+    "pinyin": "jīngpǐn",
+    "meaning": {
+      "vi": "hàng tinh phẩm; sản phẩm chất lượng cao",
+      "en": "high-quality product; boutique item; masterpiece"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家店专门卖手工制作的精品。",
+      "pinyin": "Zhè jiā diàn zhuānmén mài shǒugōng zhìzuò de jīngpǐn.",
+      "meaning": {
+        "vi": "Cửa hàng này chuyên bán các mặt hàng cao cấp làm thủ công.",
+        "en": "This shop specializes in handmade boutique goods."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2128",
+    "hanzi": "惊奇",
+    "pinyin": "jīngqí",
+    "meaning": {
+      "vi": "ngạc nhiên; kinh ngạc",
+      "en": "amazed; astonished; surprised"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他惊奇地发现院子里的花都开了。",
+      "pinyin": "Tā jīngqí de fāxiàn yuànzi lǐ de huā dōu kāi le.",
+      "meaning": {
+        "vi": "Anh ấy ngạc nhiên phát hiện hoa trong sân đều đã nở.",
+        "en": "He was amazed to find that all the flowers in the yard had bloomed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2129",
+    "hanzi": "精巧",
+    "pinyin": "jīngqiǎo",
+    "meaning": {
+      "vi": "tinh xảo; khéo léo",
+      "en": "exquisite; ingenious; delicate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她送给我一个做工精巧的小木盒。",
+      "pinyin": "Tā sònggěi wǒ yígè zuògōng jīngqiǎo de xiǎo mùhé.",
+      "meaning": {
+        "vi": "Cô ấy tặng tôi một chiếc hộp gỗ nhỏ có đường nét tinh xảo.",
+        "en": "She gave me a finely crafted little wooden box."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2130",
+    "hanzi": "敬请",
+    "pinyin": "jìngqǐng",
+    "meaning": {
+      "vi": "kính mời; xin trân trọng mời",
+      "en": "please (respectful/formal); kindly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新活动即将开始，敬请大家期待。",
+      "pinyin": "Xīn huódòng jíjiāng kāishǐ, jìngqǐng dàjiā qīdài.",
+      "meaning": {
+        "vi": "Sự kiện mới sắp bắt đầu, kính mời mọi người cùng đón chờ.",
+        "en": "The new event is about to begin; please look forward to it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2131",
+    "hanzi": "警犬",
+    "pinyin": "jǐngquǎn",
+    "meaning": {
+      "vi": "chó nghiệp vụ; chó cảnh sát",
+      "en": "police dog"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那只警犬很快找到了丢失的包裹。",
+      "pinyin": "Nà zhī jǐngquǎn hěn kuài zhǎodào le diūshī de bāoguǒ.",
+      "meaning": {
+        "vi": "Con chó nghiệp vụ đó nhanh chóng tìm thấy kiện hàng bị mất.",
+        "en": "That police dog quickly found the missing package."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2132",
+    "hanzi": "精神",
+    "pinyin": "jīngshén",
+    "meaning": {
+      "vi": "tinh thần",
+      "en": "spirit; mind; essence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "打起精神来，明天的比赛加油。",
+      "pinyin": "Dǎqǐ jīngshén lái, míngtiān de bǐsài jiāyóu.",
+      "meaning": {
+        "vi": "Xốc lại tinh thần nào, cố lên cho trận đấu ngày mai nhé.",
+        "en": "Cheer up and give it your best in tomorrow's match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2133",
+    "hanzi": "精神病",
+    "pinyin": "jīngshénbìng",
+    "meaning": {
+      "vi": "bệnh tâm thần",
+      "en": "mental illness; psychiatric disorder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该多关心身边的精神病患者。",
+      "pinyin": "Wǒmen yīnggāi duō guānxīn shēnbiān de jīngshénbìng huànzhě.",
+      "meaning": {
+        "vi": "Chúng ta nên quan tâm hơn đến những bệnh nhân tâm thần xung quanh mình.",
+        "en": "We should show more care for people around us living with mental illness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2134",
+    "hanzi": "警示",
+    "pinyin": "jǐngshì",
+    "meaning": {
+      "vi": "cảnh báo; nhắc nhở",
+      "en": "to warn; to alert; warning"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路口立着一个醒目的安全警示牌。",
+      "pinyin": "Lùkǒu lìzhe yígè xǐngmù de ānquán jǐngshìpái.",
+      "meaning": {
+        "vi": "Ở ngã tư dựng một biển cảnh báo an toàn rất dễ thấy.",
+        "en": "A prominent safety warning sign stands at the intersection."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2135",
+    "hanzi": "经受",
+    "pinyin": "jīngshòu",
+    "meaning": {
+      "vi": "chịu đựng; trải qua",
+      "en": "to undergo; to withstand; to endure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们的友谊经受住了时间的考验。",
+      "pinyin": "Tāmen de yǒuyì jīngshòuzhù le shíjiān de kǎoyàn.",
+      "meaning": {
+        "vi": "Tình bạn của họ đã trải qua được thử thách của thời gian.",
+        "en": "Their friendship has stood the test of time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2136",
+    "hanzi": "精髓",
+    "pinyin": "jīngsuǐ",
+    "meaning": {
+      "vi": "tinh túy; cốt lõi",
+      "en": "essence; quintessence; marrow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学习书法要慢慢体会其中的精髓。",
+      "pinyin": "Xuéxí shūfǎ yào mànmàn tǐhuì qízhōng de jīngsuǐ.",
+      "meaning": {
+        "vi": "Học thư pháp cần từ từ cảm nhận phần tinh túy bên trong đó.",
+        "en": "When learning calligraphy, you must gradually grasp its essence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2137",
+    "hanzi": "惊叹",
+    "pinyin": "jīngtàn",
+    "meaning": {
+      "vi": "kinh ngạc thán phục",
+      "en": "to marvel at; to exclaim in admiration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山顶的风景美得让人惊叹。",
+      "pinyin": "Shāndǐng de fēngjǐng měi de ràng rén jīngtàn.",
+      "meaning": {
+        "vi": "Phong cảnh trên đỉnh núi đẹp đến mức khiến người ta thán phục.",
+        "en": "The scenery on top of the mountain is breathtakingly beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2138",
+    "hanzi": "警惕",
+    "pinyin": "jǐngtì",
+    "meaning": {
+      "vi": "cảnh giác",
+      "en": "to be vigilant; to be on guard against"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "接到陌生电话时要保持警惕。",
+      "pinyin": "Jiēdào mòshēng diànhuà shí yào bǎochí jǐngtì.",
+      "meaning": {
+        "vi": "Khi nhận cuộc gọi từ số lạ cần giữ cảnh giác.",
+        "en": "Stay vigilant when answering calls from unknown numbers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2139",
+    "hanzi": "惊天动地",
+    "pinyin": "jīngtiān-dòngdì",
+    "meaning": {
+      "vi": "long trời lở đất; chấn động",
+      "en": "earth-shaking; world-shattering"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他没有做过惊天动地的大事，却很善良。",
+      "pinyin": "Tā méiyǒu zuòguò jīngtiān-dòngdì de dàshì, què hěn shànliáng.",
+      "meaning": {
+        "vi": "Anh ấy chưa từng làm việc lớn long trời lở đất, nhưng rất lương thiện.",
+        "en": "He has never done anything earth-shaking, yet he is very kind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2140",
+    "hanzi": "境外",
+    "pinyin": "jìngwài",
+    "meaning": {
+      "vi": "ngoài lãnh thổ; nước ngoài",
+      "en": "outside the border; overseas; abroad"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张信用卡支持境外消费。",
+      "pinyin": "Zhè zhāng xìnyòngkǎ zhīchí jìngwài xiāofèi.",
+      "meaning": {
+        "vi": "Thẻ tín dụng này hỗ trợ thanh toán ở nước ngoài.",
+        "en": "This credit card supports overseas purchases."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2141",
+    "hanzi": "敬畏",
+    "pinyin": "jìngwèi",
+    "meaning": {
+      "vi": "kính sợ; kính nể",
+      "en": "to stand in awe of; awe and reverence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人类应该对大自然心怀敬畏。",
+      "pinyin": "Rénlèi yīnggāi duì dàzìrán xīnhuái jìngwèi.",
+      "meaning": {
+        "vi": "Con người nên giữ lòng kính nể đối với thiên nhiên.",
+        "en": "Humanity should hold a sense of awe toward nature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2142",
+    "hanzi": "精细",
+    "pinyin": "jīngxì",
+    "meaning": {
+      "vi": "tỉ mỉ; tinh tế; cẩn thận",
+      "en": "fine; meticulous; exquisite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项手工活儿需要非常精细的操作。",
+      "pinyin": "Zhè xiàng shǒugōng huór xūyào fēicháng jīngxì de cāozuò.",
+      "meaning": {
+        "vi": "Công việc thủ công này đòi hỏi thao tác rất tỉ mỉ.",
+        "en": "This craftwork requires very meticulous handling."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2143",
+    "hanzi": "惊吓",
+    "pinyin": "jīngxià",
+    "meaning": {
+      "vi": "làm giật mình; làm hoảng sợ",
+      "en": "to frighten; to startle; fright"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小猫被突如其来的雷声惊吓到了。",
+      "pinyin": "Xiǎomāo bèi tūrúqílái de léishēng jīngxià dào le.",
+      "meaning": {
+        "vi": "Chú mèo con bị tiếng sấm bất ngờ làm giật mình hoảng sợ.",
+        "en": "The kitten was startled by the sudden clap of thunder."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2144",
+    "hanzi": "惊险",
+    "pinyin": "jīngxiǎn",
+    "meaning": {
+      "vi": "gay cấn; mạo hiểm; hồi hộp",
+      "en": "thrilling; breathtaking; perilous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电影里的追车场面十分惊险。",
+      "pinyin": "Diànyǐng lǐ de zhuīchē chǎngmiàn shífēn jīngxiǎn.",
+      "meaning": {
+        "vi": "Cảnh rượt đuổi bằng xe trong phim vô cùng gay cấn.",
+        "en": "The car chase scene in the movie is extremely thrilling."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2145",
+    "hanzi": "竞相",
+    "pinyin": "jìngxiāng",
+    "meaning": {
+      "vi": "đua nhau; tranh nhau",
+      "en": "to vie with one another; to rush to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天来了，公园里的花儿竞相开放。",
+      "pinyin": "Chūntiān lái le, gōngyuán lǐ de huār jìngxiāng kāifàng.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, hoa trong công viên đua nhau nở rộ.",
+        "en": "Spring has come, and the flowers in the park are vying to bloom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2146",
+    "hanzi": "惊心动魄",
+    "pinyin": "jīngxīn-dòngpò",
+    "meaning": {
+      "vi": "thót tim; kinh hồn bạt vía",
+      "en": "soul-stirring; heart-stopping; thrilling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他向我们讲述了那段惊心动魄的经历。",
+      "pinyin": "Tā xiàng wǒmen jiǎngshù le nà duàn jīngxīn-dòngpò de jīnglì.",
+      "meaning": {
+        "vi": "Anh ấy kể lại cho chúng tôi trải nghiệm thót tim đó.",
+        "en": "He told us about that heart-stopping experience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2147",
+    "hanzi": "竞选",
+    "pinyin": "jìngxuǎn",
+    "meaning": {
+      "vi": "tranh cử; ứng cử",
+      "en": "to run for office; to campaign"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他打算今年竞选学生会主席。",
+      "pinyin": "Tā dǎsuàn jīnnián jìngxuǎn xuéshēnghuì zhǔxí.",
+      "meaning": {
+        "vi": "Anh ấy dự định năm nay tranh cử chức chủ tịch hội sinh viên.",
+        "en": "He plans to run for student union president this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2148",
+    "hanzi": "敬业",
+    "pinyin": "jìngyè",
+    "meaning": {
+      "vi": "tận tụy với nghề; yêu nghề",
+      "en": "dedicated to one's work; professional"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位医生非常敬业，经常加班看诊。",
+      "pinyin": "Zhè wèi yīshēng fēicháng jìngyè, jīngcháng jiābān kànzhěn.",
+      "meaning": {
+        "vi": "Vị bác sĩ này rất tận tụy với nghề, thường xuyên tăng ca khám bệnh.",
+        "en": "This doctor is very dedicated and often works overtime to see patients."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2149",
+    "hanzi": "敬意",
+    "pinyin": "jìngyì",
+    "meaning": {
+      "vi": "sự kính trọng; lòng tôn kính",
+      "en": "respect; esteem; tribute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们向所有志愿者致以崇高的敬意。",
+      "pinyin": "Wǒmen xiàng suǒyǒu zhìyuànzhě zhìyǐ chónggāo de jìngyì.",
+      "meaning": {
+        "vi": "Chúng tôi xin bày tỏ lòng kính trọng sâu sắc đến tất cả các tình nguyện viên.",
+        "en": "We pay our highest respect to all the volunteers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2150",
+    "hanzi": "晶莹",
+    "pinyin": "jīngyíng",
+    "meaning": {
+      "vi": "trong suốt lấp lánh; long lanh",
+      "en": "sparkling and crystal-clear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "早晨的草叶上挂着晶莹的露珠。",
+      "pinyin": "Zǎochen de cǎoyè shàng guàzhe jīngyíng de lùzhū.",
+      "meaning": {
+        "vi": "Buổi sáng trên lá cỏ đọng những giọt sương long lanh.",
+        "en": "Sparkling dewdrops hung on the blades of grass in the morning."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2451",
+    "hanzi": "苦笑",
+    "pinyin": "kǔxiào",
+    "meaning": {
+      "vi": "cười gượng, cười chua chát",
+      "en": "to force a smile; to smile bitterly; wry smile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对大家的误会，他无奈地苦笑了一下。",
+      "pinyin": "Miànduì dàjiā de wùhuì, tā wúnài de kǔxiào le yíxià.",
+      "meaning": {
+        "vi": "Trước sự hiểu lầm của mọi người, anh ấy bất đắc dĩ cười gượng một cái.",
+        "en": "Faced with everyone's misunderstanding, he forced a bitter smile helplessly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2452",
+    "hanzi": "哭笑不得",
+    "pinyin": "kūxiào-bùdé",
+    "meaning": {
+      "vi": "dở khóc dở cười",
+      "en": "not to know whether to laugh or cry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子说的理由让人真是哭笑不得。",
+      "pinyin": "Háizi shuō de lǐyóu ràng rén zhēn shì kūxiào-bùdé.",
+      "meaning": {
+        "vi": "Lý do đứa trẻ nói khiến người ta thật dở khóc dở cười.",
+        "en": "The reason the child gave left people not knowing whether to laugh or cry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2453",
+    "hanzi": "苦心",
+    "pinyin": "kǔxīn",
+    "meaning": {
+      "vi": "khổ tâm, tâm huyết; dụng tâm, dày công",
+      "en": "painstaking effort; good intentions; painstakingly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我希望你能理解父母的一片苦心。",
+      "pinyin": "Wǒ xīwàng nǐ néng lǐjiě fùmǔ de yí piàn kǔxīn.",
+      "meaning": {
+        "vi": "Tôi hy vọng bạn có thể hiểu được tấm lòng khổ tâm của cha mẹ.",
+        "en": "I hope you can understand your parents' earnest intentions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2454",
+    "hanzi": "蜡",
+    "pinyin": "là",
+    "meaning": {
+      "vi": "sáp (sáp ong, sáp nến)",
+      "en": "wax"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他把这根木头擦干净后涂上了一层蜡。",
+      "pinyin": "Tā bǎ zhè gēn mùtou cā gānjìng hòu tú shàng le yì céng là.",
+      "meaning": {
+        "vi": "Anh ấy lau sạch thanh gỗ này rồi phủ lên một lớp sáp.",
+        "en": "He wiped this piece of wood clean and applied a coat of wax."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2455",
+    "hanzi": "喇叭",
+    "pinyin": "lǎba",
+    "meaning": {
+      "vi": "loa; kèn; còi (xe)",
+      "en": "loudspeaker; horn; trumpet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "楼下车子一直按喇叭，吵得人睡不着。",
+      "pinyin": "Lóuxià chēzi yìzhí àn lǎba, chǎo de rén shuì bùzháo.",
+      "meaning": {
+        "vi": "Xe dưới lầu cứ bấm còi liên tục, ồn đến mức không ngủ được.",
+        "en": "Cars downstairs kept honking their horns so loudly that I couldn't sleep."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2456",
+    "hanzi": "拉动",
+    "pinyin": "lādòng",
+    "meaning": {
+      "vi": "thúc đẩy, kéo theo (kinh tế, tiêu dùng, tăng trưởng)",
+      "en": "to drive; to boost; to stimulate (demand, growth)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "假期旅游有效地拉动了当地消费。",
+      "pinyin": "Jiàqī lǚyóu yǒuxiào de lādòng le dāngdì xiāofèi.",
+      "meaning": {
+        "vi": "Du lịch dịp nghỉ lễ đã thúc đẩy hiệu quả tiêu dùng địa phương.",
+        "en": "Holiday tourism effectively boosted local consumption."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2457",
+    "hanzi": "来宾",
+    "pinyin": "láibīn",
+    "meaning": {
+      "vi": "khách mời, quan khách",
+      "en": "guest; visitor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "欢迎各位来宾参加今天的开幕式。",
+      "pinyin": "Huānyíng gèwèi láibīn cānjiā jīntiān de kāimùshì.",
+      "meaning": {
+        "vi": "Chào mừng quý khách mời đến tham dự lễ khai mạc hôm nay.",
+        "en": "Welcome, all guests, to today's opening ceremony."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2458",
+    "hanzi": "来电",
+    "pinyin": "láidiàn",
+    "meaning": {
+      "vi": "gọi điện đến; cuộc gọi đến; có điện lại",
+      "en": "incoming call; to call in; power restored"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚才我没接到您的来电，真不好意思。",
+      "pinyin": "Gāngcái wǒ méi jiēdào nín de láidiàn, zhēn bù hǎoyìsi.",
+      "meaning": {
+        "vi": "Vừa nãy tôi không nghe được cuộc gọi đến của ngài, thật ngại quá.",
+        "en": "Sorry I missed your call just now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2459",
+    "hanzi": "来访",
+    "pinyin": "láifǎng",
+    "meaning": {
+      "vi": "đến thăm, viếng thăm",
+      "en": "to come to visit; visiting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "所有来访人员都需要在前台登记。",
+      "pinyin": "Suǒyǒu láifǎng rényuán dōu xūyào zài qiántái dēngjì.",
+      "meaning": {
+        "vi": "Tất cả khách đến thăm đều cần đăng ký ở quầy lễ tân.",
+        "en": "All visitors need to register at the front desk."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2460",
+    "hanzi": "来回",
+    "pinyin": "láihuí",
+    "meaning": {
+      "vi": "qua lại, đi đi lại lại; lượt đi về (khứ hồi)",
+      "en": "back and forth; round trip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他急得在屋子里来回走动。",
+      "pinyin": "Tā jí de zài wūzi lǐ láihuí zǒudòng.",
+      "meaning": {
+        "vi": "Anh ấy sốt ruột đến mức đi đi lại lại trong phòng.",
+        "en": "He was so anxious that he paced back and forth in the room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2461",
+    "hanzi": "来历",
+    "pinyin": "láilì",
+    "meaning": {
+      "vi": "lai lịch, nguồn gốc",
+      "en": "origin; background; antecedents"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要随便收下不明来历的包裹。",
+      "pinyin": "Búyào suíbiàn shōuxià bùmíng láilì de bāoguǒ.",
+      "meaning": {
+        "vi": "Đừng tùy tiện nhận những kiện hàng không rõ lai lịch.",
+        "en": "Do not casually accept parcels of unknown origin."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2462",
+    "hanzi": "来龙去脉",
+    "pinyin": "láilóng-qùmài",
+    "meaning": {
+      "vi": "đầu đuôi, nguyên do toàn bộ sự việc",
+      "en": "origin and development; the whole story from start to finish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把整件事的来龙去脉讲清楚。",
+      "pinyin": "Qǐng bǎ zhěng jiàn shì de láilóng-qùmài jiǎng qīngchu.",
+      "meaning": {
+        "vi": "Hãy kể rõ đầu đuôi toàn bộ sự việc này.",
+        "en": "Please explain the whole story of this matter clearly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2463",
+    "hanzi": "来年",
+    "pinyin": "láinián",
+    "meaning": {
+      "vi": "năm sau, năm tới",
+      "en": "next year; the coming year"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天种下的麦子，来年夏天就能收获。",
+      "pinyin": "Dōngtiān zhòng xià de màizi, láinián xiàtiān jiù néng shōuhuò.",
+      "meaning": {
+        "vi": "Lúa mì gieo vào mùa đông, mùa hè năm sau là có thể thu hoạch.",
+        "en": "Wheat planted in winter can be harvested the following summer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2464",
+    "hanzi": "来之不易",
+    "pinyin": "láizhī-búyì",
+    "meaning": {
+      "vi": "có được không dễ dàng",
+      "en": "hard-won; not easily come by"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天的生活来之不易，我们要好好珍惜。",
+      "pinyin": "Jīntiān de shēnghuó láizhī-búyì, wǒmen yào hǎohāo zhēnxī.",
+      "meaning": {
+        "vi": "Cuộc sống hôm nay có được không dễ dàng, chúng ta phải biết trân trọng.",
+        "en": "Today's life was not easily won, so we should cherish it well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2465",
+    "hanzi": "啦啦队",
+    "pinyin": "lālāduì",
+    "meaning": {
+      "vi": "đội cổ vũ",
+      "en": "cheerleading squad; cheering team"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛开始前，啦啦队上场表演了一段舞蹈。",
+      "pinyin": "Bǐsài kāishǐ qián, lālāduì shàngchǎng biǎoyǎn le yí duàn wǔdǎo.",
+      "meaning": {
+        "vi": "Trước khi trận đấu bắt đầu, đội cổ vũ đã ra sân biểu diễn một điệu nhảy.",
+        "en": "Before the match started, the cheerleading squad performed a dance routine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2466",
+    "hanzi": "拉链",
+    "pinyin": "lāliàn",
+    "meaning": {
+      "vi": "khóa kéo, dây kéo",
+      "en": "zipper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外面风大，把外套的拉链拉上吧。",
+      "pinyin": "Wàimiàn fēng dà, bǎ wàitào de lāliàn lā shàng ba.",
+      "meaning": {
+        "vi": "Bên ngoài gió to lắm, kéo khóa áo khoác lên đi.",
+        "en": "It is windy outside; zip up your jacket."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2467",
+    "hanzi": "拉拢",
+    "pinyin": "lālǒng",
+    "meaning": {
+      "vi": "lôi kéo, tranh thủ (người khác về phía mình)",
+      "en": "to win over; to draw to one's side; to rope in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他想方设法拉拢大家支持他的计划。",
+      "pinyin": "Tā xiǎngfāng-shèfǎ lālǒng dàjiā zhīchí tā de jìhuà.",
+      "meaning": {
+        "vi": "Anh ấy tìm đủ mọi cách để lôi kéo mọi người ủng hộ kế hoạch của mình.",
+        "en": "He tried every way to win everyone over to support his plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2468",
+    "hanzi": "揽",
+    "pinyin": "lǎn",
+    "meaning": {
+      "vi": "ôm vào lòng; nhận, gánh (việc, trách nhiệm)",
+      "en": "to hold in one's arms; to take on (work or responsibility)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别什么活儿都一个人揽下来。",
+      "pinyin": "Bié shénme huór dōu yígèrén lǎn xiàlái.",
+      "meaning": {
+        "vi": "Đừng có việc gì cũng ôm hết vào một mình.",
+        "en": "Do not take on every single task all by yourself."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2469",
+    "hanzi": "缆车",
+    "pinyin": "lǎnchē",
+    "meaning": {
+      "vi": "cáp treo",
+      "en": "cable car"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爬山累了，我们可以坐缆车下山。",
+      "pinyin": "Páshān lèi le, wǒmen kěyǐ zuò lǎnchē xiàshān.",
+      "meaning": {
+        "vi": "Leo núi mệt rồi, chúng ta có thể đi cáp treo xuống núi.",
+        "en": "If we are tired from hiking, we can take the cable car down the mountain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2470",
+    "hanzi": "懒得",
+    "pinyin": "lǎnde",
+    "meaning": {
+      "vi": "lười, chẳng buồn (làm gì)",
+      "en": "not feel like (doing something); too lazy to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨下得这么大，我实在懒得出门了。",
+      "pinyin": "Yǔ xià de zhème dà, wǒ shízài lǎnde chūmén le.",
+      "meaning": {
+        "vi": "Mưa to thế này, tôi thực sự chẳng buồn ra ngoài nữa.",
+        "en": "It is raining so heavily that I really don't feel like going out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2471",
+    "hanzi": "懒惰",
+    "pinyin": "lǎnduò",
+    "meaning": {
+      "vi": "lười biếng",
+      "en": "lazy; indolent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要克服懒惰，学习成绩就会慢慢提高。",
+      "pinyin": "Zhǐyào kèfú lǎnduò, xuéxí chéngjì jiù huì mànmàn tígāo.",
+      "meaning": {
+        "vi": "Chỉ cần khắc phục sự lười biếng thì kết quả học tập sẽ dần tiến bộ.",
+        "en": "As long as you overcome laziness, your grades will gradually improve."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2472",
+    "hanzi": "栏杆",
+    "pinyin": "lángān",
+    "meaning": {
+      "vi": "lan can, tay vịn, hàng rào",
+      "en": "railing; balustrade; handrail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "站在桥上时不要靠在栏杆上。",
+      "pinyin": "Zhàn zài qiáo shàng shí búyào kào zài lángān shàng.",
+      "meaning": {
+        "vi": "Khi đứng trên cầu đừng tựa vào lan can.",
+        "en": "Do not lean against the railing when standing on the bridge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2473",
+    "hanzi": "狼狈",
+    "pinyin": "lángbèi",
+    "meaning": {
+      "vi": "chật vật, bẽ bàng, nhếch nhác",
+      "en": "in a sorry plight; embarrassed; disheveled"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没带伞被大雨淋了一身，样子真狼狈。",
+      "pinyin": "Méi dài sǎn bèi dàyǔ lín le yìshēn, yàngzi zhēn lángbèi.",
+      "meaning": {
+        "vi": "Không mang ô nên bị mưa to dầm ướt hết cả người, trông thật chật vật.",
+        "en": "I got drenched in the heavy rain without an umbrella and looked a total mess."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2474",
+    "hanzi": "朗诵",
+    "pinyin": "lǎngsòng",
+    "meaning": {
+      "vi": "đọc diễn cảm, ngâm thơ",
+      "en": "to recite with expression; to read aloud expressively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在晚会上朗诵了一首自己写的诗。",
+      "pinyin": "Tā zài wǎnhuì shàng lǎngsòng le yì shǒu zìjǐ xiě de shī.",
+      "meaning": {
+        "vi": "Cô ấy đã đọc diễn cảm một bài thơ do mình tự sáng tác tại buổi tiệc tối.",
+        "en": "She recited a poem she wrote herself at the evening party."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2475",
+    "hanzi": "狼吞虎咽",
+    "pinyin": "lángtūn-hǔyàn",
+    "meaning": {
+      "vi": "ăn ngấu nghiến, ăn vội vàng",
+      "en": "to gobble up; to wolf down food"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "慢点吃，别像饿了好几天似的狼吞虎咽。",
+      "pinyin": "Màn diǎn chī, bié xiàng è le hǎo jǐ tiān shìde lángtūn-hǔyàn.",
+      "meaning": {
+        "vi": "Ăn chậm thôi, đừng ăn ngấu nghiến như bị đói mấy ngày thế.",
+        "en": "Eat slowly; don't wolf down your food as if you've starved for days."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2476",
+    "hanzi": "栏目",
+    "pinyin": "lánmù",
+    "meaning": {
+      "vi": "chuyên mục (báo chí, truyền hình)",
+      "en": "column (in a newspaper); program section (TV/radio)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我每天晚上都会看这个新闻栏目。",
+      "pinyin": "Wǒ měitiān wǎnshang dōu huì kàn zhège xīnwén lánmù.",
+      "meaning": {
+        "vi": "Tối nào tôi cũng xem chuyên mục tin tức này.",
+        "en": "I watch this news segment every evening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2477",
+    "hanzi": "蓝图",
+    "pinyin": "lántú",
+    "meaning": {
+      "vi": "bản thiết kế xanh; kế hoạch tổng thể, viễn cảnh",
+      "en": "blueprint; master plan"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "市政府公布了未来五年的发展蓝图。",
+      "pinyin": "Shìzhèngfǔ gōngbù le wèilái wǔ nián de fāzhǎn lántú.",
+      "meaning": {
+        "vi": "Chính quyền thành phố đã công bố kế hoạch phát triển tổng thể cho năm năm tới.",
+        "en": "The city government announced the development blueprint for the next five years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2478",
+    "hanzi": "滥用",
+    "pinyin": "lànyòng",
+    "meaning": {
+      "vi": "lạm dụng",
+      "en": "to abuse; to misuse; to overuse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "生病了要听医生的，不要滥用药物。",
+      "pinyin": "Shēngbìng le yào tīng yīshēng de, búyào lànyòng yàowù.",
+      "meaning": {
+        "vi": "Bị ốm thì phải nghe lời bác sĩ, đừng lạm dụng thuốc.",
+        "en": "When you are sick, follow the doctor's advice and do not misuse medicine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2479",
+    "hanzi": "涝",
+    "pinyin": "lào",
+    "meaning": {
+      "vi": "úng ngập, ngập lụt",
+      "en": "waterlogged; flooded"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续下了几天暴雨，低洼处都涝了。",
+      "pinyin": "Liánxù xià le jǐ tiān bàoyǔ, dīwāchù dōu lào le.",
+      "meaning": {
+        "vi": "Mưa lớn liên tiếp mấy ngày, các vùng trũng đều bị úng ngập.",
+        "en": "After several days of continuous heavy rain, all the low-lying areas were waterlogged."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2480",
+    "hanzi": "捞",
+    "pinyin": "lāo",
+    "meaning": {
+      "vi": "vớt; (bóng) kiếm chác, vơ vét",
+      "en": "to scoop out of water; to fish out; (figurative) to gain by improper means"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的帽子掉进河里，朋友帮忙捞了上来。",
+      "pinyin": "Tā de màozi diào jìn hé lǐ, péngyou bāngmáng lāo le shànglái.",
+      "meaning": {
+        "vi": "Mũ của anh ấy rơi xuống sông, bạn anh ấy giúp vớt lên.",
+        "en": "His hat fell into the river, and his friend helped fish it out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2481",
+    "hanzi": "老伴儿",
+    "pinyin": "lǎobànr",
+    "meaning": {
+      "vi": "bạn đời (vợ hoặc chồng khi đã già)",
+      "en": "old spouse; life partner (of an elderly person)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚饭后，张爷爷经常陪老伴儿去散步。",
+      "pinyin": "Wǎnfàn hòu, Zhāng yéye jīngcháng péi lǎobànr qù sànbù.",
+      "meaning": {
+        "vi": "Sau bữa tối, ông Trương thường cùng bạn đời đi dạo.",
+        "en": "After dinner, Grandpa Zhang often goes for a walk with his wife."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2482",
+    "hanzi": "老大",
+    "pinyin": "lǎodà",
+    "meaning": {
+      "vi": "con cả, lớn nhất; anh cả, trùm; rất, khá (mức độ, khẩu ngữ)",
+      "en": "eldest child; boss; leader; very (colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在家里排行老大，下面还有两个妹妹。",
+      "pinyin": "Tā zài jiālǐ páiháng lǎodà, xiàmiàn hái yǒu liǎng gè mèimei.",
+      "meaning": {
+        "vi": "Anh ấy là con cả trong nhà, dưới còn có hai cô em gái.",
+        "en": "He is the eldest child in his family and has two younger sisters."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2483",
+    "hanzi": "唠叨",
+    "pinyin": "láodao",
+    "meaning": {
+      "vi": "cằn nhằn, lải nhải",
+      "en": "to nag; to go on and on; long-winded"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈虽然爱唠叨，但都是为了我好。",
+      "pinyin": "Māma suīrán ài láodao, dàn dōu shì wèile wǒ hǎo.",
+      "meaning": {
+        "vi": "Mẹ tuy hay cằn nhằn, nhưng đều là vì muốn tốt cho tôi.",
+        "en": "Although Mom likes to nag, it is all for my own good."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2484",
+    "hanzi": "牢固",
+    "pinyin": "láogù",
+    "meaning": {
+      "vi": "vững chắc, kiên cố, bền chặt",
+      "en": "firm; sturdy; secure; solid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座桥的结构十分牢固，经历了几十年依然如新。",
+      "pinyin": "Zhè zuò qiáo de jiégòu shífēn láogù, jīnglì le jǐshí nián yīrán rú xīn.",
+      "meaning": {
+        "vi": "Kết cấu của cây cầu này vô cùng vững chắc, trải qua mấy chục năm vẫn như mới.",
+        "en": "The structure of this bridge is very solid; after decades it still looks new."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2485",
+    "hanzi": "老化",
+    "pinyin": "lǎohuà",
+    "meaning": {
+      "vi": "lão hóa, cũ hỏng, xuống cấp",
+      "en": "to age; aging; deterioration (of equipment, materials, or people)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这栋老楼的电线已经严重老化，需要更换。",
+      "pinyin": "Zhè dòng lǎo lóu de diànxiàn yǐjīng yánzhòng lǎohuà, xūyào gēnghuàn.",
+      "meaning": {
+        "vi": "Dây điện của tòa nhà cũ này đã xuống cấp nghiêm trọng, cần thay thế.",
+        "en": "The wiring in this old building has severely deteriorated and needs to be replaced."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2486",
+    "hanzi": "牢记",
+    "pinyin": "láojì",
+    "meaning": {
+      "vi": "ghi nhớ kỹ, khắc ghi",
+      "en": "to bear firmly in mind; to remember clearly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我会牢记老师说过的每一句话。",
+      "pinyin": "Wǒ huì láojì lǎoshī shuōguò de měi yí jù huà.",
+      "meaning": {
+        "vi": "Tôi sẽ ghi nhớ kỹ từng lời thầy cô đã dặn.",
+        "en": "I will keep firmly in mind every word the teacher said."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2487",
+    "hanzi": "劳驾",
+    "pinyin": "láojià",
+    "meaning": {
+      "vi": "phiền bạn, làm ơn (cách nói lịch sự)",
+      "en": "excuse me; may I trouble you (polite)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "劳驾，请问去地铁站怎么走？",
+      "pinyin": "Láojià, qǐngwèn qù dìtiězhàn zěnme zǒu?",
+      "meaning": {
+        "vi": "Phiền bạn cho hỏi, đường đến ga tàu điện ngầm đi thế nào ạ?",
+        "en": "Excuse me, could you tell me how to get to the subway station?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_2488",
+    "hanzi": "牢牢",
+    "pinyin": "láoláo",
+    "meaning": {
+      "vi": "chặt chẽ, chắc chắn, không rời",
+      "en": "firmly; tightly; securely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人多的时候，妈妈牢牢抓着孩子的手。",
+      "pinyin": "Rén duō de shíhou, māma láoláo zhuāzhe háizi de shǒu.",
+      "meaning": {
+        "vi": "Lúc đông người, mẹ nắm chặt lấy tay con.",
+        "en": "In the crowd, the mother held tightly onto her child's hand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2489",
+    "hanzi": "劳累",
+    "pinyin": "láolèi",
+    "meaning": {
+      "vi": "mệt nhọc, mệt mỏi (do làm việc vất vả)",
+      "en": "tired; exhausted; overworked"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续工作了一整天，他显得有些劳累。",
+      "pinyin": "Liánxù gōngzuò le yì zhěngtiān, tā xiǎnde yǒuxiē láolèi.",
+      "meaning": {
+        "vi": "Làm việc liên tục cả một ngày, anh ấy trông hơi mệt mỏi.",
+        "en": "After working continuously all day, he looked somewhat exhausted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2490",
+    "hanzi": "老人家",
+    "pinyin": "lǎorenjia",
+    "meaning": {
+      "vi": "người già; (kính trọng) cụ, ông, bà",
+      "en": "elderly person; respected elder (polite)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老人家今年八十岁了，身体还很硬朗。",
+      "pinyin": "Zhè wèi lǎorenjia jīnnián bāshí suì le, shēntǐ hái hěn yìnglang.",
+      "meaning": {
+        "vi": "Cụ già này năm nay đã tám mươi tuổi rồi, sức khỏe vẫn rất dẻo dai.",
+        "en": "This elderly person is eighty years old this year and still very hale and hearty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2491",
+    "hanzi": "牢骚",
+    "pinyin": "láosāo",
+    "meaning": {
+      "vi": "lời than phiền, càu nhàu, bất mãn",
+      "en": "complaint; grumble; grievance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到问题要积极解决，光发牢骚没用。",
+      "pinyin": "Yùdào wèntí yào jījí jiějué, guāng fā láosāo méiyòng.",
+      "meaning": {
+        "vi": "Gặp vấn đề phải tích cực giải quyết, chỉ than phiền thì chẳng ích gì.",
+        "en": "When problems arise, solve them proactively; just grumbling does not help."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2492",
+    "hanzi": "劳务",
+    "pinyin": "láowù",
+    "meaning": {
+      "vi": "lao vụ, dịch vụ lao động",
+      "en": "labor services"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "签劳务合同前，一定要仔细阅读条款。",
+      "pinyin": "Qiān láowù hétong qián, yídìng yào zǐxì yuèdú tiáokuǎn.",
+      "meaning": {
+        "vi": "Trước khi ký hợp đồng lao vụ, nhất định phải đọc kỹ các điều khoản.",
+        "en": "Before signing a labor service contract, be sure to read the terms carefully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2493",
+    "hanzi": "老乡",
+    "pinyin": "lǎoxiāng",
+    "meaning": {
+      "vi": "đồng hương, người cùng quê",
+      "en": "fellow townsman; someone from the same hometown"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没想到在这里还能遇到一位老乡。",
+      "pinyin": "Méi xiǎngdào zài zhèlǐ hái néng yùdào yí wèi lǎoxiāng.",
+      "meaning": {
+        "vi": "Không ngờ ở đây lại có thể gặp một người đồng hương.",
+        "en": "I didn't expect to run into someone from my hometown here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2494",
+    "hanzi": "老字号",
+    "pinyin": "lǎozìhao",
+    "meaning": {
+      "vi": "thương hiệu lâu đời, cửa hàng lâu năm",
+      "en": "time-honored brand; old-established shop"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "北京有很多值得品尝的老字号饭馆。",
+      "pinyin": "Běijīng yǒu hěn duō zhídé pǐncháng de lǎozìhao fànguǎn.",
+      "meaning": {
+        "vi": "Bắc Kinh có rất nhiều quán ăn lâu đời đáng để thưởng thức.",
+        "en": "Beijing has many time-honored restaurants worth trying."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2495",
+    "hanzi": "腊月",
+    "pinyin": "làyuè",
+    "meaning": {
+      "vi": "tháng Chạp (tháng 12 âm lịch)",
+      "en": "twelfth month of the lunar calendar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一进腊月，家里就开始准备过年的东西了。",
+      "pinyin": "Yí jìn làyuè, jiālǐ jiù kāishǐ zhǔnbèi guònián de dōngxi le.",
+      "meaning": {
+        "vi": "Vừa sang tháng Chạp, trong nhà đã bắt đầu chuẩn bị đồ Tết rồi.",
+        "en": "As soon as the twelfth lunar month begins, the family starts preparing for the New Year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2496",
+    "hanzi": "蜡烛",
+    "pinyin": "làzhú",
+    "meaning": {
+      "vi": "nến, cây nến",
+      "en": "candle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "突然停电了，我们赶紧点起几根蜡烛。",
+      "pinyin": "Tūrán tíngdiàn le, wǒmen gǎnjǐn diǎnqǐ jǐ gēn làzhú.",
+      "meaning": {
+        "vi": "Đột nhiên mất điện, chúng tôi vội vàng thắp mấy cây nến lên.",
+        "en": "The power suddenly went out, so we hurried to light a few candles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2497",
+    "hanzi": "乐此不疲",
+    "pinyin": "lècǐ-bùpí",
+    "meaning": {
+      "vi": "say mê làm gì không biết mệt mỏi",
+      "en": "to never tire of doing something one enjoys"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他每天研究做菜，对此总是乐此不疲。",
+      "pinyin": "Tā měitiān yánjiū zuòcài, duìcǐ zǒngshì lècǐ-bùpí.",
+      "meaning": {
+        "vi": "Anh ấy ngày nào cũng nghiên cứu nấu ăn, lúc nào cũng say mê không biết mệt.",
+        "en": "He studies cooking every day and never tires of it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2498",
+    "hanzi": "勒",
+    "pinyin": "lēi",
+    "meaning": {
+      "vi": "siết chặt, kéo chặt, buộc chặt",
+      "en": "to tighten; to tie tightly; to strangle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条皮带勒得太紧了，我有点喘不过气。",
+      "pinyin": "Zhè tiáo pídài lēi de tài jǐn le, wǒ yǒudiǎn chuǎn búguò qì.",
+      "meaning": {
+        "vi": "Chiếc thắt lưng này siết chặt quá, tôi hơi khó thở.",
+        "en": "This belt is cinched too tight; I can hardly catch my breath."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2499",
+    "hanzi": "雷达",
+    "pinyin": "léidá",
+    "meaning": {
+      "vi": "ra-đa",
+      "en": "radar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现代飞机大多装有先进的雷达系统。",
+      "pinyin": "Xiàndài fēijī dàduō zhuāngyǒu xiānjìn de léidá xìtǒng.",
+      "meaning": {
+        "vi": "Máy bay hiện đại phần lớn đều trang bị hệ thống ra-đa tiên tiến.",
+        "en": "Most modern aircraft are equipped with advanced radar systems."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2500",
+    "hanzi": "累计",
+    "pinyin": "lěijì",
+    "meaning": {
+      "vi": "cộng dồn, lũy kế",
+      "en": "to accumulate; cumulative; total to date"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "截至目前，这部电影的累计票房已突破十亿元。",
+      "pinyin": "Jiézhì mùqián, zhè bù diànyǐng de lěijì piàofáng yǐ tūpò shí yì yuán.",
+      "meaning": {
+        "vi": "Tính đến hiện tại, doanh thu phòng vé lũy kế của bộ phim này đã vượt mốc một tỷ tệ.",
+        "en": "So far, the film's cumulative box office has surpassed one billion yuan."
+      }
+    }
+  }
+]

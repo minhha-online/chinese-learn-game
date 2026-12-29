@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3051",
+    "hanzi": "偏偏",
+    "pinyin": "piānpiān",
+    "meaning": {
+      "vi": "cứ lại; trớ trêu thay; cố tình",
+      "en": "unfortunately; contrary to expectations; stubbornly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我忘带雨伞的那天，下午偏偏下起了大雨。",
+      "pinyin": "Wǒ wàng dài yǔsǎn de nà tiān, xiàwǔ piānpiān xiàqǐ le dàyǔ.",
+      "meaning": {
+        "vi": "Cái hôm tôi quên mang ô thì buổi chiều trớ trêu thay trời lại đổ mưa lớn.",
+        "en": "On the exact day I forgot my umbrella, it unfortunately started pouring in the afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3052",
+    "hanzi": "偏向",
+    "pinyin": "piānxiàng",
+    "meaning": {
+      "vi": "thiên về; nghiêng về; xu hướng lệch",
+      "en": "to tend toward; to lean toward; bias"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写报告时要保持中立，不能明显偏向一方。",
+      "pinyin": "Xiě bàogào shí yào bǎochí zhōnglì, bùnéng míngxiǎn piānxiàng yìfāng.",
+      "meaning": {
+        "vi": "Khi viết báo cáo cần giữ trung lập, không được thiên vị rõ rệt về một bên.",
+        "en": "When writing a report, remain neutral and do not clearly favor one side."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3053",
+    "hanzi": "偏远",
+    "pinyin": "piānyuǎn",
+    "meaning": {
+      "vi": "xa xôi; hẻo lánh",
+      "en": "remote; faraway"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在网络已经覆盖了许多偏远地区。",
+      "pinyin": "Xiànzài wǎngluò yǐjīng fùgài le xǔduō piānyuǎn dìqū.",
+      "meaning": {
+        "vi": "Hiện nay mạng internet đã phủ sóng nhiều khu vực xa xôi.",
+        "en": "Now the internet already covers many remote areas."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3054",
+    "hanzi": "片子",
+    "pinyin": "piānzi",
+    "meaning": {
+      "vi": "phim (khẩu ngữ); cuộn phim",
+      "en": "film; movie (colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家电影院周末会放几部经典的老片子。",
+      "pinyin": "Zhè jiā diànyǐngyuàn zhōumò huì fàng jǐ bù jīngdiǎn de lǎo piānzi.",
+      "meaning": {
+        "vi": "Rạp chiếu phim này cuối tuần sẽ chiếu mấy bộ phim kinh điển cũ.",
+        "en": "This cinema will screen several classic old movies on the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3055",
+    "hanzi": "漂泊",
+    "pinyin": "piāobó",
+    "meaning": {
+      "vi": "phiêu bạt; sống nay đây mai đó",
+      "en": "to drift; to wander; to lead a nomadic life"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在外漂泊多年以后，他非常想念自己的家乡。",
+      "pinyin": "Zài wài piāobó duōnián yǐhòu, tā fēicháng xiǎngniàn zìjǐ de jiāxiāng.",
+      "meaning": {
+        "vi": "Sau nhiều năm phiêu bạt bên ngoài, anh ấy rất nhớ quê hương của mình.",
+        "en": "After drifting away from home for many years, he missed his hometown very much."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3056",
+    "hanzi": "票房",
+    "pinyin": "piàofáng",
+    "meaning": {
+      "vi": "doanh thu phòng vé; phòng vé",
+      "en": "box office; ticket revenue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那部新电影上映后，票房收入很快突破了十亿。",
+      "pinyin": "Nà bù xīn diànyǐng shàngyìng hòu, piàofáng shōurù hěn kuài tūpò le shí yì.",
+      "meaning": {
+        "vi": "Sau khi bộ phim mới đó công chiếu, doanh thu phòng vé nhanh chóng vượt mốc một tỷ.",
+        "en": "After the new movie was released, box office revenue quickly surpassed one billion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3057",
+    "hanzi": "飘浮",
+    "pinyin": "piāofú",
+    "meaning": {
+      "vi": "lơ lửng; bay lơ lửng (trong không khí)",
+      "en": "to float (in the air); to drift"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清晨的山谷里飘浮着白色的雾气。",
+      "pinyin": "Qīngchén de shāngǔ lǐ piāofú zhe báisè de wùqì.",
+      "meaning": {
+        "vi": "Trong thung lũng buổi sớm có làn sương trắng lơ lửng.",
+        "en": "White mist floated in the valley in the early morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3058",
+    "hanzi": "漂浮",
+    "pinyin": "piāofú",
+    "meaning": {
+      "vi": "trôi nổi; nổi lềnh bềnh (trên mặt nước)",
+      "en": "to float (on water); to drift"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几片金黄色的落叶漂浮在平静的湖面上。",
+      "pinyin": "Jǐ piàn jīnhuángsè de luòyè piāofú zài píngjìng de húmiàn shàng.",
+      "meaning": {
+        "vi": "Mấy chiếc lá rụng vàng óng trôi nổi trên mặt hồ phẳng lặng.",
+        "en": "Several golden fallen leaves floated on the calm surface of the lake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3059",
+    "hanzi": "漂流",
+    "pinyin": "piāoliú",
+    "meaning": {
+      "vi": "trôi theo dòng; đi bè vượt thác",
+      "en": "to drift; to raft; whitewater rafting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "去年夏天我们全家去河谷体验了漂流。",
+      "pinyin": "Qùnián xiàtiān wǒmen quánjiā qù hégǔ tǐyàn le piāoliú.",
+      "meaning": {
+        "vi": "Mùa hè năm ngoái cả nhà tôi đã đến thung lũng sông trải nghiệm chèo bè vượt thác.",
+        "en": "Last summer our whole family went to the river valley to experience rafting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3060",
+    "hanzi": "飘扬",
+    "pinyin": "piāoyáng",
+    "meaning": {
+      "vi": "bay phấp phới; tung bay",
+      "en": "to wave; to flutter; to fly in the wind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "操场上空，鲜艳的国旗迎风飘扬。",
+      "pinyin": "Cāochǎng shàngkōng, xiānyàn de guóqí yíngfēng piāoyáng.",
+      "meaning": {
+        "vi": "Phía trên sân tập, lá quốc kỳ tươi thắm bay phấp phới trong gió.",
+        "en": "Above the playground, the bright national flag fluttered in the wind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3061",
+    "hanzi": "疲惫",
+    "pinyin": "píbèi",
+    "meaning": {
+      "vi": "mệt mỏi rã rời; kiệt sức",
+      "en": "exhausted; fatigued; weary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "加班到深夜，他拖着疲惫的身体回到了家。",
+      "pinyin": "Jiābān dào shēnyè, tā tuō zhe píbèi de shēntǐ huídào le jiā.",
+      "meaning": {
+        "vi": "Tăng ca đến khuya, anh ấy lê thân thể mệt mỏi rã rời trở về nhà.",
+        "en": "After working overtime late into the night, he dragged his exhausted body home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3062",
+    "hanzi": "撇",
+    "pinyin": "piě",
+    "meaning": {
+      "vi": "hất sang; phẩy bỏ; bĩu (môi); nét phẩy",
+      "en": "to cast aside; to purse (one's lips); left-falling stroke"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听了大家的建议，他不以为然地撇了撇嘴。",
+      "pinyin": "Tīng le dàjiā de jiànyì, tā bù yǐwéirán de piě le piě zuǐ.",
+      "meaning": {
+        "vi": "Nghe xong góp ý của mọi người, anh ta tỏ vẻ không đồng tình và bĩu môi.",
+        "en": "After hearing everyone's suggestions, he pursed his lips dismissively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3063",
+    "hanzi": "批发",
+    "pinyin": "pīfā",
+    "meaning": {
+      "vi": "bán sỉ; bán buôn",
+      "en": "wholesale; to sell wholesale"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个市场专门做服装批发，价格比较便宜。",
+      "pinyin": "Zhège shìchǎng zhuānmén zuò fúzhuāng pīfā, jiàgé bǐjiào piányi.",
+      "meaning": {
+        "vi": "Khu chợ này chuyên bán sỉ quần áo nên giá cả khá rẻ.",
+        "en": "This market specializes in wholesale clothing, so the prices are relatively cheap."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3064",
+    "hanzi": "皮革",
+    "pinyin": "pígé",
+    "meaning": {
+      "vi": "da thuộc",
+      "en": "leather"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个包是用天然皮革制作的，非常耐用。",
+      "pinyin": "Zhège bāo shì yòng tiānrán pígé zhìzuò de, fēicháng nàiyòng.",
+      "meaning": {
+        "vi": "Chiếc túi này được làm từ da thuộc tự nhiên nên rất bền.",
+        "en": "This bag is made of natural leather and is very durable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3065",
+    "hanzi": "屁股",
+    "pinyin": "pìgu",
+    "meaning": {
+      "vi": "mông (khẩu ngữ)",
+      "en": "buttocks; bottom (colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小孩在地上滑了一下，摔疼了屁股。",
+      "pinyin": "Xiǎohái zài dìshàng huá le yíxià, shuāiténg le pìgu.",
+      "meaning": {
+        "vi": "Đứa bé trượt chân trên đất, ngã đau cả mông.",
+        "en": "The child slipped on the floor and fell on their bottom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3066",
+    "hanzi": "僻静",
+    "pinyin": "pìjìng",
+    "meaning": {
+      "vi": "yên tĩnh; vắng vẻ; hẻo lánh",
+      "en": "quiet and secluded; out-of-the-way"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他喜欢住在僻静的小巷里，远离城市的喧闹。",
+      "pinyin": "Tā xǐhuan zhù zài pìjìng de xiǎoxiàng lǐ, yuǎnlí chéngshì de xuānnào.",
+      "meaning": {
+        "vi": "Anh ấy thích sống trong con hẻm yên tĩnh, tránh xa sự ồn ào của thành phố.",
+        "en": "He likes living in a quiet lane, far from the noise of the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3067",
+    "hanzi": "疲倦",
+    "pinyin": "píjuàn",
+    "meaning": {
+      "vi": "mệt mỏi; uể oải",
+      "en": "tired; weary; fatigued"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续开了四个小时的车，爸爸显得有些疲倦。",
+      "pinyin": "Liánxù kāi le sì gè xiǎoshí de chē, bàba xiǎnde yǒuxiē píjuàn.",
+      "meaning": {
+        "vi": "Lái xe liên tục bốn tiếng đồng hồ, bố trông có vẻ hơi mệt mỏi.",
+        "en": "After driving for four straight hours, Dad looked somewhat tired."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3068",
+    "hanzi": "披露",
+    "pinyin": "pīlù",
+    "meaning": {
+      "vi": "tiết lộ; công bố",
+      "en": "to disclose; to reveal; to publish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司按照规定及时披露了年度财务报告。",
+      "pinyin": "Gōngsī ànzhào guīdìng jíshí pīlù le niándù cáiwù bàogào.",
+      "meaning": {
+        "vi": "Công ty đã kịp thời công bố báo cáo tài chính thường niên theo đúng quy định.",
+        "en": "The company promptly disclosed its annual financial report in accordance with regulations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3069",
+    "hanzi": "媲美",
+    "pinyin": "pìměi",
+    "meaning": {
+      "vi": "sánh ngang; sánh vai",
+      "en": "to rival; to match; to be comparable to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家小馆子的菜品味道足以媲美五星级酒店。",
+      "pinyin": "Zhè jiā xiǎoguǎnzi de càipǐn wèidào zúyǐ pìměi wǔxīngjí jiǔdiàn.",
+      "meaning": {
+        "vi": "Hương vị món ăn ở quán nhỏ này đủ sức sánh ngang với khách sạn năm sao.",
+        "en": "The taste of the dishes at this small eatery rivals a five-star hotel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3070",
+    "hanzi": "聘",
+    "pinyin": "pìn",
+    "meaning": {
+      "vi": "thuê; tuyển dụng; mời làm",
+      "en": "to hire; to employ; to engage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "董事会决定聘他担任公司的财务顾问。",
+      "pinyin": "Dǒngshìhuì juédìng pìn tā dānrèn gōngsī de cáiwù gùwèn.",
+      "meaning": {
+        "vi": "Hội đồng quản trị quyết định thuê ông ấy làm cố vấn tài chính của công ty.",
+        "en": "The board decided to hire him as the company's financial advisor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3071",
+    "hanzi": "拼搏",
+    "pinyin": "pīnbó",
+    "meaning": {
+      "vi": "phấn đấu hết sức; nỗ lực chiến đấu",
+      "en": "to strive; to struggle hard; to fight with all one's might"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "运动员们在赛场上顽强拼搏，赢得了观众的掌声。",
+      "pinyin": "Yùndòngyuán men zài sàichǎng shàng wánqiáng pīnbó, yíngdé le guānzhòng de zhǎngshēng.",
+      "meaning": {
+        "vi": "Các vận động viên thi đấu ngoan cường trên sân và giành được tràng pháo tay của khán giả.",
+        "en": "The athletes fought tenaciously on the field and won applause from the audience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3072",
+    "hanzi": "品德",
+    "pinyin": "pǐndé",
+    "meaning": {
+      "vi": "phẩm chất đạo đức; đạo đức",
+      "en": "moral character; virtue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "除了学习成绩好，良好的品德也同样重要。",
+      "pinyin": "Chúle xuéxí chéngjì hǎo, liánghǎo de pǐndé yě tóngyàng zhòngyào.",
+      "meaning": {
+        "vi": "Ngoài thành tích học tập tốt, phẩm chất đạo đức tốt cũng quan trọng không kém.",
+        "en": "In addition to good grades, good moral character is equally important."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3073",
+    "hanzi": "贫乏",
+    "pinyin": "pínfá",
+    "meaning": {
+      "vi": "nghèo nàn; thiếu thốn; hạn hẹp",
+      "en": "poor; lacking; meager; deficient"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这里水资源贫乏，大家平时都很注意节约用水。",
+      "pinyin": "Zhèlǐ shuǐzīyuán pínfá, dàjiā píngshí dōu hěn zhùyì jiéyuē yòngshuǐ.",
+      "meaning": {
+        "vi": "Nơi đây thiếu thốn nguồn nước nên mọi người thường rất chú ý tiết kiệm nước.",
+        "en": "Water resources are scarce here, so everyone pays close attention to saving water."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3074",
+    "hanzi": "屏蔽",
+    "pinyin": "píngbì",
+    "meaning": {
+      "vi": "che chắn; chặn (tín hiệu, thông tin)",
+      "en": "to shield; to block (signals, messages)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了专注工作，他暂时屏蔽了手机上的群消息。",
+      "pinyin": "Wèile zhuānzhù gōngzuò, tā zànshí píngbì le shǒujī shàng de qún xiāoxi.",
+      "meaning": {
+        "vi": "Để tập trung làm việc, anh ấy tạm thời chặn thông báo tin nhắn nhóm trên điện thoại.",
+        "en": "To focus on work, he temporarily muted group messages on his phone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3075",
+    "hanzi": "平淡",
+    "pinyin": "píngdàn",
+    "meaning": {
+      "vi": "bình thường; nhạt nhẽo; đạm bạc",
+      "en": "ordinary; plain; flat; uneventful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "其实平淡的日子里也藏着许多小小的幸福。",
+      "pinyin": "Qíshí píngdàn de rìzi lǐ yě cáng zhe xǔduō xiǎoxiǎo de xìngfú.",
+      "meaning": {
+        "vi": "Thực ra trong những ngày bình dị cũng ẩn chứa rất nhiều niềm hạnh phúc nhỏ bé.",
+        "en": "Actually, even ordinary days hold many little moments of happiness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3076",
+    "hanzi": "评定",
+    "pinyin": "píngdìng",
+    "meaning": {
+      "vi": "đánh giá; xếp loại; xác định (mức, hạng)",
+      "en": "to evaluate; to assess; to determine (a grade or rank)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师们正在根据考核标准评定奖学金等级。",
+      "pinyin": "Lǎoshī men zhèngzài gēnjù kǎohé biāozhǔn píngdìng jiǎngxuéjīn děngjí.",
+      "meaning": {
+        "vi": "Các thầy cô đang dựa vào tiêu chuẩn đánh giá để xếp loại học bổng.",
+        "en": "The teachers are assessing scholarship tiers according to the evaluation criteria."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3077",
+    "hanzi": "平房",
+    "pinyin": "píngfáng",
+    "meaning": {
+      "vi": "nhà một tầng; nhà cấp bốn",
+      "en": "single-story house; bungalow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小时候，我们一家人住在胡同里的一间平房里。",
+      "pinyin": "Xiǎoshíhou, wǒmen yìjiārén zhù zài hútong lǐ de yìjiān píngfáng lǐ.",
+      "meaning": {
+        "vi": "Hồi nhỏ, cả nhà tôi sống trong một căn nhà một tầng ở trong ngõ.",
+        "en": "When I was young, my family lived in a single-story house inside a hutong."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3078",
+    "hanzi": "平和",
+    "pinyin": "pínghé",
+    "meaning": {
+      "vi": "ôn hòa; điềm đạm; bình thản",
+      "en": "gentle; mild; calm; peaceful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "李老师总是用平和的语气跟学生沟通。",
+      "pinyin": "Lǐ lǎoshī zǒngshì yòng pínghé de yǔqì gēn xuésheng gōutōng.",
+      "meaning": {
+        "vi": "Cô Lý luôn dùng giọng điệu ôn hòa để trò chuyện với học sinh.",
+        "en": "Teacher Li always communicates with students in a gentle tone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3079",
+    "hanzi": "平价",
+    "pinyin": "píngjià",
+    "meaning": {
+      "vi": "giá bình ổn; giá bình dân; bán đúng giá",
+      "en": "fair price; affordable price; at parity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "社区附近新开了一家平价超市，购物很方便。",
+      "pinyin": "Shèqū fùjìn xīnkāi le yìjiā píngjià chāoshì, gòuwù hěn fāngbiàn.",
+      "meaning": {
+        "vi": "Gần khu dân cư mới mở một siêu thị giá bình dân, mua sắm rất tiện lợi.",
+        "en": "A budget-friendly supermarket just opened near the neighborhood, making shopping very convenient."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3080",
+    "hanzi": "瓶颈",
+    "pinyin": "píngjǐng",
+    "meaning": {
+      "vi": "nút thắt; điểm nghẽn; giai đoạn chững lại",
+      "en": "bottleneck; impasse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "研发团队经过反复试验，终于突破了技术瓶颈。",
+      "pinyin": "Yánfā tuánduì jīngguò fǎnfù shìyàn, zhōngyú tūpò le jìshù píngjǐng.",
+      "meaning": {
+        "vi": "Đội ngũ nghiên cứu sau nhiều lần thử nghiệm cuối cùng đã vượt qua được nút thắt kỹ thuật.",
+        "en": "After repeated trials, the R&D team finally broke through the technical bottleneck."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3081",
+    "hanzi": "平面",
+    "pinyin": "píngmiàn",
+    "meaning": {
+      "vi": "mặt phẳng; đồ họa phẳng",
+      "en": "plane; flat surface; graphic (design)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他大学学的是平面设计，现在在广告公司工作。",
+      "pinyin": "Tā dàxué xué de shì píngmiàn shèjì, xiànzài zài guǎnggào gōngsī gōngzuò.",
+      "meaning": {
+        "vi": "Đại học anh ấy học thiết kế đồ họa, hiện đang làm việc ở công ty quảng cáo.",
+        "en": "He studied graphic design in college and now works at an advertising agency."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3082",
+    "hanzi": "评判",
+    "pinyin": "píngpàn",
+    "meaning": {
+      "vi": "phán xét; đánh giá; xét đoán",
+      "en": "to judge; to evaluate; to pass judgment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在了解事情的全部经过之前，不要急着评判别人。",
+      "pinyin": "Zài liǎojiě shìqing de quánbù jīngguò zhīqián, búyào jí zhe píngpàn biérén.",
+      "meaning": {
+        "vi": "Trước khi hiểu rõ toàn bộ câu chuyện, đừng vội vàng phán xét người khác.",
+        "en": "Don't rush to judge others before understanding the whole story."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3083",
+    "hanzi": "平日",
+    "pinyin": "píngrì",
+    "meaning": {
+      "vi": "ngày thường",
+      "en": "ordinary days; weekdays; usually"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥平日里工作很忙，只有周末才有空回家。",
+      "pinyin": "Gēge píngrì lǐ gōngzuò hěn máng, zhǐyǒu zhōumò cái yǒukòng huíjiā.",
+      "meaning": {
+        "vi": "Ngày thường anh trai làm việc rất bận, chỉ có cuối tuần mới rảnh về nhà.",
+        "en": "My older brother is very busy on weekdays and only has time to come home on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3084",
+    "hanzi": "评审",
+    "pinyin": "píngshěn",
+    "meaning": {
+      "vi": "thẩm định; xét duyệt; ban giám khảo",
+      "en": "to review and evaluate; appraisal; panel of judges"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个设计方案顺利通过了专家组的评审。",
+      "pinyin": "Zhège shèjì fāng'àn shùnlì tōngguò le zhuānjiāzǔ de píngshěn.",
+      "meaning": {
+        "vi": "Phương án thiết kế này đã thuận lợi vượt qua vòng thẩm định của hội đồng chuyên gia.",
+        "en": "This design proposal smoothly passed the expert panel's review."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3085",
+    "hanzi": "萍水相逢",
+    "pinyin": "píngshuǐ-xiāngféng",
+    "meaning": {
+      "vi": "gặp nhau tình cờ; bèo nước gặp nhau",
+      "en": "to meet by chance (like duckweed drifting together)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然我们只是萍水相逢，但聊得非常投缘。",
+      "pinyin": "Suīrán wǒmen zhǐshì píngshuǐ-xiāngféng, dàn liáo de fēicháng tóuyuán.",
+      "meaning": {
+        "vi": "Tuy chúng tôi chỉ tình cờ gặp nhau nhưng nói chuyện rất hợp ý.",
+        "en": "Although we only met by chance, we hit it off right away."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3086",
+    "hanzi": "平坦",
+    "pinyin": "píngtǎn",
+    "meaning": {
+      "vi": "bằng phẳng; suôn sẻ",
+      "en": "flat; level; smooth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "通往村庄的公路宽阔又平坦，开车很舒服。",
+      "pinyin": "Tōngwǎng cūnzhuāng de gōnglù kuānkuò yòu píngtǎn, kāichē hěn shūfu.",
+      "meaning": {
+        "vi": "Con đường dẫn vào làng vừa rộng vừa bằng phẳng, lái xe rất thoải mái.",
+        "en": "The road leading to the village is wide and smooth, making it very comfortable to drive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3087",
+    "hanzi": "评委",
+    "pinyin": "píngwěi",
+    "meaning": {
+      "vi": "giám khảo; ủy viên ban giám khảo",
+      "en": "judge; panel member"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "参赛选手的精彩表演赢得了评委们的一致好评。",
+      "pinyin": "Cānsài xuǎnshǒu de jīngcǎi biǎoyǎn yíngdé le píngwěi men de yízhì hǎopíng.",
+      "meaning": {
+        "vi": "Phần biểu diễn xuất sắc của thí sinh đã nhận được đánh giá cao từ tất cả ban giám khảo.",
+        "en": "The contestant's wonderful performance won unanimous praise from the judges."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3088",
+    "hanzi": "平稳",
+    "pinyin": "píngwěn",
+    "meaning": {
+      "vi": "ổn định; êm; vững vàng",
+      "en": "smooth; steady; stable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "高铁运行十分平稳，在车厢里几乎感觉不到晃动。",
+      "pinyin": "Gāotiě yùnxíng shífēn píngwěn, zài chēxiāng lǐ jīhū gǎnjué búdào huàngdòng.",
+      "meaning": {
+        "vi": "Tàu cao tốc chạy rất êm, trong toa gần như không cảm nhận được sự rung lắc.",
+        "en": "The high-speed train runs very smoothly; you can barely feel any shaking inside the carriage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3089",
+    "hanzi": "平息",
+    "pinyin": "píngxī",
+    "meaning": {
+      "vi": "dập tắt; làm dịu đi; lắng xuống",
+      "en": "to calm down; to subside; to quell"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过经理的耐心解释，客户的怒火终于平息了。",
+      "pinyin": "Jīngguò jīnglǐ de nàixīn jiěshì, kèhù de nùhuǒ zhōngyú píngxī le.",
+      "meaning": {
+        "vi": "Sau lời giải thích kiên nhẫn của quản lý, cơn giận của khách hàng cuối cùng đã nguôi ngoai.",
+        "en": "After the manager's patient explanation, the customer's anger finally subsided."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3090",
+    "hanzi": "平行",
+    "pinyin": "píngxíng",
+    "meaning": {
+      "vi": "song song; chạy song song",
+      "en": "parallel; simultaneous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两条铁路线在城区北面几乎是平行的。",
+      "pinyin": "Zhè liǎng tiáo tiělùxiàn zài chéngqū běimiàn jīhū shì píngxíng de.",
+      "meaning": {
+        "vi": "Hai tuyến đường sắt này ở phía bắc nội thành gần như chạy song song với nhau.",
+        "en": "These two railway lines run almost parallel to each other on the north side of the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3091",
+    "hanzi": "平庸",
+    "pinyin": "píngyōng",
+    "meaning": {
+      "vi": "tầm thường; xoàng; bình thường quá mức",
+      "en": "mediocre; ordinary; commonplace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不甘于平庸，每天都在努力提升自己的能力。",
+      "pinyin": "Tā bù gānyú píngyōng, měitiān dōu zài nǔlì tíshēng zìjǐ de nénglì.",
+      "meaning": {
+        "vi": "Anh ấy không cam chịu tầm thường, ngày nào cũng nỗ lực nâng cao năng lực của bản thân.",
+        "en": "Refusing to settle for mediocrity, he works hard every day to improve his abilities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3092",
+    "hanzi": "平原",
+    "pinyin": "píngyuán",
+    "meaning": {
+      "vi": "đồng bằng",
+      "en": "plain; flatland"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片广阔的平原是当地重要的粮食产区。",
+      "pinyin": "Zhè piàn guǎngkuò de píngyuán shì dāngdì zhòngyào de liángshi chǎnqū.",
+      "meaning": {
+        "vi": "Vùng đồng bằng rộng lớn này là khu vực sản xuất lương thực quan trọng của địa phương.",
+        "en": "This vast plain is an important grain-producing area for the region."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3093",
+    "hanzi": "屏障",
+    "pinyin": "píngzhàng",
+    "meaning": {
+      "vi": "lá chắn; bình phong; rào chắn",
+      "en": "barrier; shield; screen"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "茂密的森林是保护农田免受风沙侵袭的天然屏障。",
+      "pinyin": "Màomì de sēnlín shì bǎohù nóngtián miǎnshòu fēngshā qīnxí de tiānrán píngzhàng.",
+      "meaning": {
+        "vi": "Khu rừng rậm rạp là lá chắn tự nhiên bảo vệ ruộng đồng khỏi bão cát.",
+        "en": "The dense forest is a natural barrier protecting the farmland from sandstorms."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3094",
+    "hanzi": "凭证",
+    "pinyin": "píngzhèng",
+    "meaning": {
+      "vi": "chứng từ; giấy tờ làm căn cứ; biên lai",
+      "en": "voucher; receipt; proof; certificate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "退货时请务必保留好当初的付款凭证。",
+      "pinyin": "Tuìhuò shí qǐng wùbì bǎoliú hǎo dāngchū de fùkuǎn píngzhèng.",
+      "meaning": {
+        "vi": "Khi trả hàng xin hãy nhớ giữ kỹ biên lai thanh toán ban đầu.",
+        "en": "When returning goods, please be sure to keep the original payment receipt."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3095",
+    "hanzi": "拼接",
+    "pinyin": "pīnjiē",
+    "meaning": {
+      "vi": "ghép nối; chắp nối (mảnh, đoạn)",
+      "en": "to splice; to piece together; to join"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他用软件把几张风景照拼接成了一幅全景图。",
+      "pinyin": "Tā yòng ruǎnjiàn bǎ jǐ zhāng fēngjǐngzhào pīnjiē chéng le yìfú quánjǐngtú.",
+      "meaning": {
+        "vi": "Anh ấy dùng phần mềm ghép mấy tấm ảnh phong cảnh thành một bức ảnh toàn cảnh.",
+        "en": "He used software to stitch several landscape photos into a panorama."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3096",
+    "hanzi": "拼命",
+    "pinyin": "pīnmìng",
+    "meaning": {
+      "vi": "liều mạng; cố hết sức",
+      "en": "to do one's utmost; desperately; with all one's might"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了按时完成任务，大家最近都在拼命加班。",
+      "pinyin": "Wèile ànshí wánchéng rènwu, dàjiā zuìjìn dōu zài pīnmìng jiābān.",
+      "meaning": {
+        "vi": "Để hoàn thành nhiệm vụ đúng hạn, gần đây mọi người đều đang cố hết sức tăng ca.",
+        "en": "To finish the task on time, everyone has been working overtime relentlessly lately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3097",
+    "hanzi": "频频",
+    "pinyin": "pínpín",
+    "meaning": {
+      "vi": "liên tiếp; nhiều lần; thường xuyên",
+      "en": "frequently; repeatedly; again and again"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听着教授精彩的演讲，台下的学生频频点头。",
+      "pinyin": "Tīng zhe jiàoshòu jīngcǎi de yǎnjiǎng, táixià de xuésheng pínpín diǎntóu.",
+      "meaning": {
+        "vi": "Nghe bài diễn thuyết xuất sắc của giáo sư, sinh viên phía dưới liên tục gật đầu.",
+        "en": "Listening to the professor's wonderful lecture, the students below nodded repeatedly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3098",
+    "hanzi": "贫穷",
+    "pinyin": "pínqióng",
+    "meaning": {
+      "vi": "nghèo; nghèo khó",
+      "en": "poor; impoverished; poverty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "通过发展特色农业，这个山村逐步摆脱了贫穷。",
+      "pinyin": "Tōngguò fāzhǎn tèsè nóngyè, zhège shāncūn zhúbù bǎituō le pínqióng.",
+      "meaning": {
+        "vi": "Thông qua phát triển nông nghiệp đặc thù, ngôi làng trên núi này đã từng bước thoát nghèo.",
+        "en": "By developing specialty agriculture, this mountain village gradually overcame poverty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3099",
+    "hanzi": "聘任",
+    "pinyin": "pìnrèn",
+    "meaning": {
+      "vi": "bổ nhiệm; tuyển dụng và giao chức",
+      "en": "to appoint; to employ (for a position)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大学今年正式聘任他为历史系教授。",
+      "pinyin": "Dàxué jīnnián zhèngshì pìnrèn tā wéi lìshǐxì jiàoshòu.",
+      "meaning": {
+        "vi": "Năm nay trường đại học chính thức bổ nhiệm ông ấy làm giáo sư khoa lịch sử.",
+        "en": "The university officially appointed him as a professor in the history department this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3100",
+    "hanzi": "品位",
+    "pinyin": "pǐnwèi",
+    "meaning": {
+      "vi": "gu thẩm mỹ; đẳng cấp; phẩm vị",
+      "en": "taste (aesthetic); refinement; grade"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家书店装修得很有艺术品位，很多人喜欢来拍照。",
+      "pinyin": "Zhè jiā shūdiàn zhuāngxiū de hěn yǒu yìshù pǐnwèi, hěn duō rén xǐhuan lái pāizhào.",
+      "meaning": {
+        "vi": "Hiệu sách này được trang trí rất có gu nghệ thuật, nhiều người thích đến chụp ảnh.",
+        "en": "This bookstore is decorated with great artistic taste, and many people like coming here to take photos."
+      }
+    }
+  }
+]

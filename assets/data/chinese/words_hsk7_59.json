@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2901",
+    "hanzi": "纳闷儿",
+    "pinyin": "nàmènr",
+    "meaning": {
+      "vi": "thắc mắc; lấy làm lạ; khó hiểu",
+      "en": "puzzled; bewildered; wondering"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电话怎么一直没人接呢？他心里挺纳闷儿。",
+      "pinyin": "Diànhuà zěnme yìzhí méi rén jiē ne? Tā xīnlǐ tǐng nàmènr.",
+      "meaning": {
+        "vi": "Sao điện thoại mãi không ai nghe máy nhỉ? Trong lòng anh ấy rất thắc mắc.",
+        "en": "Why isn't anyone answering the phone? He felt quite puzzled."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2902",
+    "hanzi": "难处",
+    "pinyin": "nánchù",
+    "meaning": {
+      "vi": "chỗ khó; nỗi khó khăn; trở ngại",
+      "en": "difficulty; trouble; predicament"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你有什么难处可以直接跟大家说。",
+      "pinyin": "Nǐ yǒu shénme nánchù kěyǐ zhíjiē gēn dàjiā shuō.",
+      "meaning": {
+        "vi": "Bạn có khó khăn gì thì cứ nói thẳng với mọi người.",
+        "en": "If you have any difficulties, you can tell everyone directly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2903",
+    "hanzi": "难得一见",
+    "pinyin": "nándé-yíjiàn",
+    "meaning": {
+      "vi": "hiếm thấy; khó gặp được một lần",
+      "en": "rarely seen; once in a lifetime"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这是今年难得一见的美丽流星雨。",
+      "pinyin": "Zhè shì jīnnián nándé-yíjiàn de měilì liúxīngyǔ.",
+      "meaning": {
+        "vi": "Đây là trận mưa sao băng tuyệt đẹp hiếm thấy trong năm nay.",
+        "en": "This is a rarely seen, beautiful meteor shower this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2904",
+    "hanzi": "男方",
+    "pinyin": "nánfāng",
+    "meaning": {
+      "vi": "phía nhà trai; bên nam",
+      "en": "the groom's side; the male party"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "婚礼的具体时间由男方和女方共同商量。",
+      "pinyin": "Hūnlǐ de jùtǐ shíjiān yóu nánfāng hé nǚfāng gòngtóng shāngliang.",
+      "meaning": {
+        "vi": "Thời gian cụ thể của đám cưới do nhà trai và nhà gái cùng bàn bạc.",
+        "en": "The exact date of the wedding is decided jointly by the groom's and bride's families."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2905",
+    "hanzi": "南瓜",
+    "pinyin": "nánguā",
+    "meaning": {
+      "vi": "bí đỏ; bí ngô",
+      "en": "pumpkin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天喝一碗热乎乎的南瓜汤很舒服。",
+      "pinyin": "Dōngtiān hē yì wǎn rèhūhū de nánguā tāng hěn shūfu.",
+      "meaning": {
+        "vi": "Mùa đông uống một bát canh bí đỏ nóng hổi thật dễ chịu.",
+        "en": "Having a bowl of warm pumpkin soup in winter feels wonderful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2906",
+    "hanzi": "难怪",
+    "pinyin": "nánguài",
+    "meaning": {
+      "vi": "chẳng trách; bảo sao; thảo nào",
+      "en": "no wonder; small wonder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "原来今天放假，难怪街上人这么多。",
+      "pinyin": "Yuánlái jīntiān fàngjià, nánguài jiēshang rén zhème duō.",
+      "meaning": {
+        "vi": "Hóa ra hôm nay là ngày nghỉ, chẳng trách ngoài đường đông người thế.",
+        "en": "So today is a holiday; no wonder there are so many people on the street."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2907",
+    "hanzi": "难关",
+    "pinyin": "nánguān",
+    "meaning": {
+      "vi": "cửa ải khó khăn; giai đoạn nan giải",
+      "en": "difficulty; crisis; tough hurdle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家齐心协力，终于渡过了这个难关。",
+      "pinyin": "Dàjiā qíxīn-xiélì, zhōngyú dùguò le zhège nánguān.",
+      "meaning": {
+        "vi": "Mọi người đồng lòng hiệp lực, cuối cùng đã vượt qua cửa ải khó khăn này.",
+        "en": "Working together with one heart, everyone finally overcame this difficult hurdle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2908",
+    "hanzi": "难堪",
+    "pinyin": "nánkān",
+    "meaning": {
+      "vi": "khó xử; bẽ mặt; xấu hổ",
+      "en": "embarrassed; awkward; humiliated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他当众说错了名字，场面一时非常难堪。",
+      "pinyin": "Tā dāngzhòng shuōcuò le míngzi, chǎngmiàn yìshí fēicháng nánkān.",
+      "meaning": {
+        "vi": "Anh ấy đọc nhầm tên trước mặt mọi người, tình huống nhất thời rất khó xử.",
+        "en": "He got the name wrong in public, making the situation very awkward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2909",
+    "hanzi": "难能可贵",
+    "pinyin": "nánnéng-kěguì",
+    "meaning": {
+      "vi": "đáng quý vì hiếm có; hiếm có khó tìm",
+      "en": "praiseworthy and rare; commendable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他这种诚实守信的品质真是难能可贵。",
+      "pinyin": "Tā zhè zhǒng chéngshí shǒuxìn de pǐnzhì zhēn shì nánnéng-kěguì.",
+      "meaning": {
+        "vi": "Phẩm chất trung thực giữ chữ tín này của anh ấy thật hiếm có đáng quý.",
+        "en": "His honesty and trustworthiness are truly rare and commendable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2910",
+    "hanzi": "难为情",
+    "pinyin": "nánwéiqíng",
+    "meaning": {
+      "vi": "ngại ngùng; xấu hổ; e thẹn",
+      "en": "shy; embarrassed; ashamed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "被大家这么一夸，她有点儿难为情了。",
+      "pinyin": "Bèi dàjiā zhème yì kuā, tā yǒudiǎnr nánwéiqíng le.",
+      "meaning": {
+        "vi": "Được mọi người khen như vậy, cô ấy hơi ngại ngùng.",
+        "en": "Praised like that by everyone, she felt a little embarrassed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2911",
+    "hanzi": "难以置信",
+    "pinyin": "nányǐ-zhìxìn",
+    "meaning": {
+      "vi": "khó tin; không thể tin nổi",
+      "en": "unbelievable; incredible; hard to believe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这支弱队居然赢了冠军，令人难以置信。",
+      "pinyin": "Zhè zhī ruòduì jūrán yíng le guànjūn, lìng rén nányǐ-zhìxìn.",
+      "meaning": {
+        "vi": "Đội yếu này lại bất ngờ thắng nhà vô địch, thật khó mà tin nổi.",
+        "en": "This underdog team actually beat the champion—it's hard to believe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2912",
+    "hanzi": "南辕北辙",
+    "pinyin": "nányuán-běizhé",
+    "meaning": {
+      "vi": "làm ngược hướng; hành động trái ngược với mục đích",
+      "en": "at cross-purposes; acting contrary to one's goal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你这样做与原来的目标简直南辕北辙。",
+      "pinyin": "Nǐ zhèyàng zuò yǔ yuánlái de mùbiāo jiǎnzhí nányuán-běizhé.",
+      "meaning": {
+        "vi": "Bạn làm như vậy hoàn toàn trái ngược với mục tiêu ban đầu.",
+        "en": "What you are doing is completely contrary to the original goal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2913",
+    "hanzi": "挠",
+    "pinyin": "náo",
+    "meaning": {
+      "vi": "gãi; cào; quấy rối",
+      "en": "to scratch; to obstruct; to hinder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到不会做的题，他忍不住挠了挠头。",
+      "pinyin": "Yùdào bú huì zuò de tí, tā rěnbuzhù náo le náo tóu.",
+      "meaning": {
+        "vi": "Gặp bài không biết làm, cậu ấy không kìm được liền gãi đầu.",
+        "en": "When he ran into a question he couldn't solve, he couldn't help scratching his head."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2914",
+    "hanzi": "脑海",
+    "pinyin": "nǎohǎi",
+    "meaning": {
+      "vi": "tâm trí; trong đầu; ký ức",
+      "en": "mind; brain (figurative); memory"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那段童年的回忆一直深深印在我脑海里。",
+      "pinyin": "Nà duàn tóngnián de huíyì yìzhí shēnshēn yìn zài wǒ nǎohǎi lǐ.",
+      "meaning": {
+        "vi": "Ký ức tuổi thơ đó luôn in sâu trong tâm trí tôi.",
+        "en": "That childhood memory has always been deeply imprinted in my mind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2915",
+    "hanzi": "恼火",
+    "pinyin": "nǎohuǒ",
+    "meaning": {
+      "vi": "bực tức; khó chịu; nổi cáu",
+      "en": "annoyed; irritated; angry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电脑突然死机，没保存的文件全丢了，真恼火。",
+      "pinyin": "Diànnǎo tūrán sǐjī, méi bǎocún de wénjiàn quán diū le, zhēn nǎohuǒ.",
+      "meaning": {
+        "vi": "Máy tính đột nhiên treo, tài liệu chưa lưu mất hết rồi, thật bực mình.",
+        "en": "The computer suddenly crashed and all unsaved files were lost—so frustrating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2916",
+    "hanzi": "闹事",
+    "pinyin": "nàoshì",
+    "meaning": {
+      "vi": "gây rối; làm loạn",
+      "en": "to make trouble; to create a disturbance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保安很快制止了那两个酒后闹事的人。",
+      "pinyin": "Bǎo'ān hěn kuài zhìzhǐ le nà liǎng gè jiǔhòu nàoshì de rén.",
+      "meaning": {
+        "vi": "Bảo vệ nhanh chóng ngăn chặn hai người gây rối sau khi uống rượu đó.",
+        "en": "The security guard quickly stopped the two people making trouble after drinking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2917",
+    "hanzi": "恼羞成怒",
+    "pinyin": "nǎoxiū-chéngnù",
+    "meaning": {
+      "vi": "thẹn quá hóa giận",
+      "en": "to fly into a rage out of shame or embarrassment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "被指出错误后，他竟然恼羞成怒。",
+      "pinyin": "Bèi zhǐchū cuòwù hòu, tā jìngrán nǎoxiū-chéngnù.",
+      "meaning": {
+        "vi": "Sau khi bị chỉ ra lỗi sai, anh ta lại thẹn quá hóa giận.",
+        "en": "After his mistake was pointed out, he surprisingly flew into a rage out of embarrassment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2918",
+    "hanzi": "纳入",
+    "pinyin": "nàrù",
+    "meaning": {
+      "vi": "đưa vào; sáp nhập vào; liệt kê vào",
+      "en": "to bring into; to incorporate into; to include in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项建议已经被纳入明年的工作计划。",
+      "pinyin": "Zhè xiàng jiànyì yǐjīng bèi nàrù míngnián de gōngzuò jìhuà.",
+      "meaning": {
+        "vi": "Đề xuất này đã được đưa vào kế hoạch công tác năm sau.",
+        "en": "This suggestion has already been incorporated into next year's work plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2919",
+    "hanzi": "拿手",
+    "pinyin": "náshǒu",
+    "meaning": {
+      "vi": "sở trường; giỏi nhất về",
+      "en": "skilled at; adept at; specialty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做红烧肉是爸爸最拿手的菜。",
+      "pinyin": "Zuò hóngshāoròu shì bàba zuì náshǒu de cài.",
+      "meaning": {
+        "vi": "Thịt kho tàu là món ăn sở trường nhất của bố tôi.",
+        "en": "Braised pork is my dad's signature dish."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2920",
+    "hanzi": "纳税",
+    "pinyin": "nàshuì",
+    "meaning": {
+      "vi": "nộp thuế; đóng thuế",
+      "en": "to pay taxes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个公民都有依法纳税的义务。",
+      "pinyin": "Měi gè gōngmín dōu yǒu yīfǎ nàshuì de yìwù.",
+      "meaning": {
+        "vi": "Mỗi công dân đều có nghĩa vụ đóng thuế theo pháp luật.",
+        "en": "Every citizen has the obligation to pay taxes according to the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2921",
+    "hanzi": "纳税人",
+    "pinyin": "nàshuìrén",
+    "meaning": {
+      "vi": "người nộp thuế",
+      "en": "taxpayer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "税务部门应当保护纳税人的合法权益。",
+      "pinyin": "Shuìwù bùmén yīngdāng bǎohù nàshuìrén de héfǎ quányì.",
+      "meaning": {
+        "vi": "Cơ quan thuế cần bảo vệ quyền lợi hợp pháp của người nộp thuế.",
+        "en": "Tax authorities should protect the legitimate rights and interests of taxpayers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2922",
+    "hanzi": "内存",
+    "pinyin": "nèicún",
+    "meaning": {
+      "vi": "bộ nhớ (máy tính, điện thoại)",
+      "en": "memory; RAM (computing)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "手机内存快满了，我得删掉一些旧照片。",
+      "pinyin": "Shǒujī nèicún kuài mǎn le, wǒ děi shāndiào yìxiē jiù zhàopiàn.",
+      "meaning": {
+        "vi": "Bộ nhớ điện thoại sắp đầy rồi, tôi phải xóa bớt vài ảnh cũ.",
+        "en": "My phone's memory is almost full; I need to delete some old photos."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2923",
+    "hanzi": "内地",
+    "pinyin": "nèidì",
+    "meaning": {
+      "vi": "đất liền; nội địa",
+      "en": "inland; interior; mainland"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他毕业后选择去内地城市工作。",
+      "pinyin": "Tā bìyè hòu xuǎnzé qù nèidì chéngshì gōngzuò.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp, anh ấy chọn đến làm việc ở một thành phố nội địa.",
+        "en": "After graduating, he chose to work in an inland city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2924",
+    "hanzi": "内行",
+    "pinyin": "nèiháng",
+    "meaning": {
+      "vi": "người trong nghề; rành nghề; sành sỏi",
+      "en": "expert; insider; knowledgeable in a field"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他对古董非常有研究，是个真正的内行。",
+      "pinyin": "Tā duì gǔdǒng fēicháng yǒu yánjiū, shì ge zhēnzhèng de nèiháng.",
+      "meaning": {
+        "vi": "Ông ấy rất am hiểu về đồ cổ, thực sự là người trong nghề.",
+        "en": "He knows a lot about antiques and is a true expert."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2925",
+    "hanzi": "内幕",
+    "pinyin": "nèimù",
+    "meaning": {
+      "vi": "chuyện bên trong; bí mật hậu trường",
+      "en": "inside story; behind-the-scenes details"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位记者在文章中揭露了事件的内幕。",
+      "pinyin": "Zhè wèi jìzhě zài wénzhāng zhōng jiēlù le shìjiàn de nèimù.",
+      "meaning": {
+        "vi": "Nhà báo này đã tiết lộ bí mật bên trong sự việc trong bài viết.",
+        "en": "The journalist exposed the inside story of the incident in the article."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2926",
+    "hanzi": "内向",
+    "pinyin": "nèixiàng",
+    "meaning": {
+      "vi": "hướng nội; ít nói",
+      "en": "introverted; reserved; shy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我妹妹性格有点内向，不太爱说话。",
+      "pinyin": "Wǒ mèimei xìnggé yǒudiǎn nèixiàng, bú tài ài shuōhuà.",
+      "meaning": {
+        "vi": "Em gái tôi tính cách hơi hướng nội, không thích nói nhiều lắm.",
+        "en": "My younger sister is a bit introverted and doesn't talk much."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2927",
+    "hanzi": "内需",
+    "pinyin": "nèixū",
+    "meaning": {
+      "vi": "nhu cầu trong nước; sức mua nội địa",
+      "en": "domestic demand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "扩大内需有助于推动经济稳定增长。",
+      "pinyin": "Kuòdà nèixū yǒuzhùyú tuīdòng jīngjì wěndìng zēngzhǎng.",
+      "meaning": {
+        "vi": "Mở rộng nhu cầu trong nước giúp thúc đẩy kinh tế tăng trưởng ổn định.",
+        "en": "Expanding domestic demand helps drive steady economic growth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2928",
+    "hanzi": "内在",
+    "pinyin": "nèizài",
+    "meaning": {
+      "vi": "bên trong; nội tại; bản chất",
+      "en": "internal; inner; intrinsic; inherent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两个现象之间存在一定的内在联系。",
+      "pinyin": "Zhè liǎng gè xiànxiàng zhījiān cúnzài yídìng de nèizài liánxì.",
+      "meaning": {
+        "vi": "Giữa hai hiện tượng này tồn tại mối liên hệ nội tại nhất định.",
+        "en": "There is a certain intrinsic connection between these two phenomena."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2929",
+    "hanzi": "内脏",
+    "pinyin": "nèizàng",
+    "meaning": {
+      "vi": "nội tạng",
+      "en": "internal organs; viscera"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "定期体检可以及时了解内脏的健康状况。",
+      "pinyin": "Dìngqī tǐjiǎn kěyǐ jíshí liǎojiě nèizàng de jiànkāng zhuàngkuàng.",
+      "meaning": {
+        "vi": "Khám sức khỏe định kỳ giúp kịp thời nắm rõ tình trạng sức khỏe của nội tạng.",
+        "en": "Regular checkups help you keep track of the health of your internal organs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2930",
+    "hanzi": "嫩",
+    "pinyin": "nèn",
+    "meaning": {
+      "vi": "non; mềm; mỏng manh",
+      "en": "tender; soft; delicate; young"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这道清蒸鱼火候刚好，肉特别嫩。",
+      "pinyin": "Zhè dào qīngzhēng yú huǒhou gānghǎo, ròu tèbié nèn.",
+      "meaning": {
+        "vi": "Món cá hấp này lửa vừa chuẩn, thịt đặc biệt mềm.",
+        "en": "This steamed fish is cooked just right and the meat is very tender."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2931",
+    "hanzi": "能耗",
+    "pinyin": "nénghào",
+    "meaning": {
+      "vi": "mức tiêu hao năng lượng",
+      "en": "energy consumption"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这台新冰箱的能耗比旧的降低了很多。",
+      "pinyin": "Zhè tái xīn bīngxiāng de nénghào bǐ jiù de jiàngdī le hěn duō.",
+      "meaning": {
+        "vi": "Mức tiêu hao năng lượng của chiếc tủ lạnh mới này giảm nhiều so với chiếc cũ.",
+        "en": "This new refrigerator consumes much less energy than the old one."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2932",
+    "hanzi": "能耐",
+    "pinyin": "néngnai",
+    "meaning": {
+      "vi": "năng lực; bản lĩnh; tài cán",
+      "en": "ability; capability; skill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他年纪不大，解决问题的能耐却不小。",
+      "pinyin": "Tā niánjì bú dà, jiějué wèntí de néngnai què bù xiǎo.",
+      "meaning": {
+        "vi": "Cậu ấy tuổi còn trẻ nhưng bản lĩnh giải quyết vấn đề không hề nhỏ.",
+        "en": "He isn't old, yet his ability to solve problems is impressive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2933",
+    "hanzi": "能人",
+    "pinyin": "néngrén",
+    "meaning": {
+      "vi": "người giỏi; người tài năng",
+      "en": "capable person; talented person"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们公司最近招聘了不少技术能人。",
+      "pinyin": "Wǒmen gōngsī zuìjìn zhāopìn le bùshǎo jìshù néngrén.",
+      "meaning": {
+        "vi": "Công ty chúng tôi gần đây đã tuyển được không ít nhân tài kỹ thuật.",
+        "en": "Our company recently hired quite a few talented technicians."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2934",
+    "hanzi": "逆",
+    "pinyin": "nì",
+    "meaning": {
+      "vi": "ngược; đi ngược; chống lại",
+      "en": "contrary; against; reverse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小船在水里逆流而上，开得很慢。",
+      "pinyin": "Xiǎochuán zài shuǐ lǐ nìliú ér shàng, kāi de hěn màn.",
+      "meaning": {
+        "vi": "Con thuyền nhỏ ngược dòng mà đi trên mặt nước, chạy rất chậm.",
+        "en": "The small boat moved slowly upstream against the current."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2935",
+    "hanzi": "拟",
+    "pinyin": "nǐ",
+    "meaning": {
+      "vi": "soạn thảo; dự định; dự kiến",
+      "en": "to draft; to plan; to intend to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秘书已经按照要求拟好了一封通知。",
+      "pinyin": "Mìshū yǐjīng ànzhào yāoqiú nǐhǎo le yì fēng tōngzhī.",
+      "meaning": {
+        "vi": "Thư ký đã soạn xong một bản thông báo theo đúng yêu cầu.",
+        "en": "The secretary has drafted a notice according to the requirements."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2936",
+    "hanzi": "黏",
+    "pinyin": "nián",
+    "meaning": {
+      "vi": "dính; nhớp; dẻo quánh",
+      "en": "sticky; glutinous; viscous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这锅糯米饭蒸得又香又黏。",
+      "pinyin": "Zhè guō nuòmǐfàn zhēng de yòu xiāng yòu nián.",
+      "meaning": {
+        "vi": "Nồi xôi này đồ lên vừa thơm vừa dẻo.",
+        "en": "This pot of glutinous rice is steamed fragrant and sticky."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2937",
+    "hanzi": "撵",
+    "pinyin": "niǎn",
+    "meaning": {
+      "vi": "đuổi đi; xua đuổi",
+      "en": "to drive out; to chase away; to oust"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "店员把那只偷偷跑进来的流浪狗撵了出去。",
+      "pinyin": "Diànyuán bǎ nà zhī tōutōu pǎo jìnlái de liúlànggǒu niǎn le chūqù.",
+      "meaning": {
+        "vi": "Nhân viên cửa hàng đã đuổi con chó hoang lén chạy vào ra ngoài.",
+        "en": "The clerk chased out the stray dog that had sneaked inside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2938",
+    "hanzi": "年报",
+    "pinyin": "niánbào",
+    "meaning": {
+      "vi": "báo cáo thường niên; báo cáo năm",
+      "en": "annual report"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司昨天正式发布了去年的年报。",
+      "pinyin": "Gōngsī zuótiān zhèngshì fābù le qùnián de niánbào.",
+      "meaning": {
+        "vi": "Hôm qua công ty đã chính thức công bố báo cáo thường niên của năm ngoái.",
+        "en": "The company officially released last year's annual report yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2939",
+    "hanzi": "娘",
+    "pinyin": "niáng",
+    "meaning": {
+      "vi": "mẹ; bác gái (phụ nữ lớn tuổi)",
+      "en": "mother; mom; older woman (aunt)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位大娘人特别热心，经常帮助邻居。",
+      "pinyin": "Zhè wèi dàniáng rén tèbié rèxīn, jīngcháng bāngzhù línjū.",
+      "meaning": {
+        "vi": "Bác gái này rất nhiệt tình, thường xuyên giúp đỡ hàng xóm.",
+        "en": "This auntie is very warmhearted and often helps her neighbors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2940",
+    "hanzi": "酿造",
+    "pinyin": "niàngzào",
+    "meaning": {
+      "vi": "ủ; lên men chế biến (rượu, nước tương); gây nên",
+      "en": "to brew; to ferment (wine, soy sauce)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家酒厂坚持用传统工艺酿造黄酒。",
+      "pinyin": "Zhè jiā jiǔchǎng jiānchí yòng chuántǒng gōngyì niàngzào huángjiǔ.",
+      "meaning": {
+        "vi": "Nhà máy rượu này kiên trì dùng kỹ thuật truyền thống để ủ rượu vàng.",
+        "en": "This brewery insists on brewing yellow rice wine using traditional methods."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2941",
+    "hanzi": "年画",
+    "pinyin": "niánhuà",
+    "meaning": {
+      "vi": "tranh Tết",
+      "en": "New Year picture (traditional woodblock print)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "快过年了，家家户户都忙着贴年画。",
+      "pinyin": "Kuài guònián le, jiājiā-hùhù dōu máng zhe tiē niánhuà.",
+      "meaning": {
+        "vi": "Sắp đến Tết rồi, nhà nhà đều bận rộn dán tranh Tết.",
+        "en": "Chinese New Year is coming, and every household is busy putting up New Year pictures."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2942",
+    "hanzi": "年均",
+    "pinyin": "niánjūn",
+    "meaning": {
+      "vi": "trung bình hằng năm; bình quân năm",
+      "en": "annual average; per year on average"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过去五年，这里的年均收入稳步增长。",
+      "pinyin": "Guòqù wǔ nián, zhèlǐ de niánjūn shōurù wěnbù zēngzhǎng.",
+      "meaning": {
+        "vi": "Năm năm qua, thu nhập bình quân năm ở đây tăng trưởng ổn định.",
+        "en": "Over the past five years, the annual average income here has grown steadily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2943",
+    "hanzi": "年轮",
+    "pinyin": "niánlún",
+    "meaning": {
+      "vi": "vòng năm (trên thân cây)",
+      "en": "annual growth ring (of a tree)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "从树干上的年轮可以看出大树的年龄。",
+      "pinyin": "Cóng shùgàn shàng de niánlún kěyǐ kànchū dàshù de niánlíng.",
+      "meaning": {
+        "vi": "Từ các vòng năm trên thân cây có thể biết được tuổi của cây lớn.",
+        "en": "You can tell the age of a tree from the growth rings on its trunk."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2944",
+    "hanzi": "年迈",
+    "pinyin": "niánmài",
+    "meaning": {
+      "vi": "cao tuổi; già yếu",
+      "en": "elderly; advanced in years"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他辞去外地工作，回家照顾年迈的父母。",
+      "pinyin": "Tā cíqù wàidì gōngzuò, huíjiā zhàogù niánmài de fùmǔ.",
+      "meaning": {
+        "vi": "Anh ấy nghỉ việc ở nơi xa, về nhà chăm sóc cha mẹ già.",
+        "en": "He quit his out-of-town job and returned home to care for his elderly parents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2945",
+    "hanzi": "念念不忘",
+    "pinyin": "niànniàn-búwàng",
+    "meaning": {
+      "vi": "luôn ghi nhớ; khôn nguôi nhớ về",
+      "en": "to constantly bear in mind; unforgettable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶对家乡的那碗面条总是念念不忘。",
+      "pinyin": "Nǎinai duì jiāxiāng de nà wǎn miàntiáo zǒngshì niànniàn-búwàng.",
+      "meaning": {
+        "vi": "Bà nội lúc nào cũng nhớ mãi không quên bát mì ở quê hương.",
+        "en": "Grandma can never forget that bowl of noodles from her hometown."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2946",
+    "hanzi": "念头",
+    "pinyin": "niàntou",
+    "meaning": {
+      "vi": "ý nghĩ; ý định thoáng qua",
+      "en": "thought; idea; notion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他突然打消了辞职创业的念头。",
+      "pinyin": "Tā tūrán dǎxiāo le cízhí chuàngyè de niàntou.",
+      "meaning": {
+        "vi": "Anh ấy đột nhiên từ bỏ ý định nghỉ việc để khởi nghiệp.",
+        "en": "He suddenly gave up the idea of quitting his job to start a business."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2947",
+    "hanzi": "年限",
+    "pinyin": "niánxiàn",
+    "meaning": {
+      "vi": "thời hạn năm; niên hạn",
+      "en": "fixed number of years; service life; time limit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批设备已经超过了规定的使用年限。",
+      "pinyin": "Zhè pī shèbèi yǐjīng chāoguò le guīdìng de shǐyòng niánxiàn.",
+      "meaning": {
+        "vi": "Lô thiết bị này đã vượt quá niên hạn sử dụng quy định.",
+        "en": "This batch of equipment has exceeded its specified service life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2948",
+    "hanzi": "年薪",
+    "pinyin": "niánxīn",
+    "meaning": {
+      "vi": "lương năm; thu nhập hằng năm",
+      "en": "annual salary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家企业开出了很高的年薪吸引人才。",
+      "pinyin": "Zhè jiā qǐyè kāichū le hěn gāo de niánxīn xīyǐn réncái.",
+      "meaning": {
+        "vi": "Doanh nghiệp này đưa ra mức lương năm rất cao để thu hút nhân tài.",
+        "en": "This company offered a very high annual salary to attract talent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2949",
+    "hanzi": "尿",
+    "pinyin": "niào",
+    "meaning": {
+      "vi": "nước tiểu; đi tiểu",
+      "en": "urine; to urinate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项指标可以从尿中检测出来。",
+      "pinyin": "Zhè xiàng zhǐbiāo kěyǐ cóng niào zhōng jiǎncè chūlái.",
+      "meaning": {
+        "vi": "Chỉ số này có thể được phát hiện thông qua xét nghiệm nước tiểu.",
+        "en": "This indicator can be detected in the urine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2950",
+    "hanzi": "鸟巢",
+    "pinyin": "niǎocháo",
+    "meaning": {
+      "vi": "tổ chim",
+      "en": "bird's nest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "院子里的大树上有一个小小的鸟巢。",
+      "pinyin": "Yuànzi lǐ de dàshù shàng yǒu yígè xiǎoxiǎo de niǎocháo.",
+      "meaning": {
+        "vi": "Trên cái cây lớn trong sân có một tổ chim nhỏ.",
+        "en": "There is a tiny bird's nest in the big tree in the courtyard."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2801",
+    "hanzi": "苗头",
+    "pinyin": "miáotou",
+    "meaning": {
+      "vi": "manh mối; dấu hiệu ban đầu; điềm báo",
+      "en": "sign of a developing trend; symptom; early indication"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们必须及时发现问题的苗头。",
+      "pinyin": "Wǒmen bìxū jíshí fāxiàn wèntí de miáotou.",
+      "meaning": {
+        "vi": "Chúng ta phải kịp thời phát hiện dấu hiệu ban đầu của vấn đề.",
+        "en": "We must spot the early signs of problems in time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2802",
+    "hanzi": "渺小",
+    "pinyin": "miǎoxiǎo",
+    "meaning": {
+      "vi": "nhỏ bé; bé mọn",
+      "en": "tiny; insignificant; paltry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在大自然面前，人类显得十分渺小。",
+      "pinyin": "Zài dà zìrán miànqián, rénlèi xiǎnde shífēn miǎoxiǎo.",
+      "meaning": {
+        "vi": "Trước thiên nhiên rộng lớn, con người trở nên vô cùng nhỏ bé.",
+        "en": "In front of nature, humans appear very tiny."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2803",
+    "hanzi": "瞄准",
+    "pinyin": "miáozhǔn",
+    "meaning": {
+      "vi": "ngắm; nhắm vào; nhắm mục tiêu",
+      "en": "to aim at; to target"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家公司正瞄准年轻人的消费市场。",
+      "pinyin": "Zhè jiā gōngsī zhèng miáozhǔn niánqīngrén de xiāofèi shìchǎng.",
+      "meaning": {
+        "vi": "Công ty này đang nhắm vào thị trường tiêu dùng của giới trẻ.",
+        "en": "This company is targeting the youth consumer market."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2804",
+    "hanzi": "密布",
+    "pinyin": "mìbù",
+    "meaning": {
+      "vi": "phân bố dày đặc; giăng kín",
+      "en": "densely covered; thickly dotted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天上乌云密布，看来很快要下雨了。",
+      "pinyin": "Tiānshàng wūyún mìbù, kànlái hěn kuài yào xiàyǔ le.",
+      "meaning": {
+        "vi": "Trên trời mây đen giăng kín, xem chừng sắp mưa rồi.",
+        "en": "The sky is covered with dark clouds; it looks like it will rain soon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2805",
+    "hanzi": "谜底",
+    "pinyin": "mídǐ",
+    "meaning": {
+      "vi": "đáp án câu đố; lời giải bí ẩn; sự thật",
+      "en": "answer to a riddle; truth of a mystery"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家猜了半天，终于揭开了这个谜底。",
+      "pinyin": "Dàjiā cāi le bàntiān, zhōngyú jiēkāi le zhège mídǐ.",
+      "meaning": {
+        "vi": "Mọi người đoán mãi, cuối cùng cũng giải được bí ẩn này.",
+        "en": "Everyone guessed for a long time and finally uncovered the answer to the riddle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2806",
+    "hanzi": "灭绝",
+    "pinyin": "mièjué",
+    "meaning": {
+      "vi": "tuyệt chủng; tiêu diệt sạch",
+      "en": "to become extinct; to wipe out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "许多珍稀动物正面临灭绝的危险。",
+      "pinyin": "Xǔduō zhēnxī dòngwù zhèng miànlín mièjué de wēixiǎn.",
+      "meaning": {
+        "vi": "Nhiều loài động vật quý hiếm đang đứng trước nguy cơ tuyệt chủng.",
+        "en": "Many rare animals are facing the danger of extinction."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2807",
+    "hanzi": "蔑视",
+    "pinyin": "mièshì",
+    "meaning": {
+      "vi": "khinh rẻ; khinh miệt; coi thường",
+      "en": "to despise; to scorn; to look down upon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不应该因为贫穷而蔑视别人。",
+      "pinyin": "Wǒmen bù yīnggāi yīnwèi pínqióng ér mièshì biérén.",
+      "meaning": {
+        "vi": "Chúng ta không nên vì nghèo khó mà khinh rẻ người khác.",
+        "en": "We should not look down upon others because of poverty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2808",
+    "hanzi": "灭亡",
+    "pinyin": "mièwáng",
+    "meaning": {
+      "vi": "diệt vong; sụp đổ",
+      "en": "to perish; to be destroyed; to fall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那个古老的王朝最终走向了灭亡。",
+      "pinyin": "Nàge gǔlǎo de wángcháo zuìzhōng zǒuxiàng le mièwáng.",
+      "meaning": {
+        "vi": "Triều đại cổ xưa đó cuối cùng đã đi đến chỗ diệt vong.",
+        "en": "That ancient dynasty eventually went to its downfall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2809",
+    "hanzi": "秘方",
+    "pinyin": "mìfāng",
+    "meaning": {
+      "vi": "bí phương; bài thuốc bí truyền; công thức bí mật",
+      "en": "secret recipe; secret prescription"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这道菜的味道源于家族的祖传秘方。",
+      "pinyin": "Zhè dào cài de wèidào yuányú jiāzú de zǔchuán mìfāng.",
+      "meaning": {
+        "vi": "Hương vị của món ăn này bắt nguồn từ công thức gia truyền của gia đình.",
+        "en": "The flavor of this dish comes from a secret family recipe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2810",
+    "hanzi": "密封",
+    "pinyin": "mìfēng",
+    "meaning": {
+      "vi": "niêm phong; đóng kín; hàn kín",
+      "en": "to seal airtight; to seal up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "茶叶必须密封保存，以免受潮。",
+      "pinyin": "Cháyè bìxū mìfēng bǎocún, yǐmiǎn shòucháo.",
+      "meaning": {
+        "vi": "Lá trà phải được bảo quản kín để tránh bị ẩm.",
+        "en": "Tea leaves must be kept sealed airtight to avoid dampness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2811",
+    "hanzi": "迷惑",
+    "pinyin": "míhuò",
+    "meaning": {
+      "vi": "bối rối; mơ hồ; làm mê hoặc",
+      "en": "confused; puzzled; to confuse; to mislead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他奇怪的态度让我感到十分迷惑。",
+      "pinyin": "Tā qíguài de tàidù ràng wǒ gǎndào shífēn míhuò.",
+      "meaning": {
+        "vi": "Thái độ kỳ lạ của anh ấy khiến tôi cảm thấy vô cùng khó hiểu.",
+        "en": "His strange attitude left me feeling completely puzzled."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2812",
+    "hanzi": "秘诀",
+    "pinyin": "mìjué",
+    "meaning": {
+      "vi": "bí quyết",
+      "en": "secret of success; key trick; knack"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坚持每天练习是学好外语的秘诀。",
+      "pinyin": "Jiānchí měitiān liànxí shì xuéhǎo wàiyǔ de mìjué.",
+      "meaning": {
+        "vi": "Kiên trì luyện tập mỗi ngày là bí quyết để học tốt ngoại ngữ.",
+        "en": "Practicing persistently every day is the secret to learning a foreign language well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2813",
+    "hanzi": "迷恋",
+    "pinyin": "míliàn",
+    "meaning": {
+      "vi": "mê mẩn; say mê; si mê",
+      "en": "to be obsessed with; to be infatuated with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他最近迷恋上了摄影，周末常去拍照。",
+      "pinyin": "Tā zuìjìn míliànshàng le shèyǐng, zhōumò cháng qù pāizhào.",
+      "meaning": {
+        "vi": "Dạo này anh ấy say mê nhiếp ảnh, cuối tuần thường đi chụp hình.",
+        "en": "He has recently become obsessed with photography and often takes pictures on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2814",
+    "hanzi": "弥漫",
+    "pinyin": "mímàn",
+    "meaning": {
+      "vi": "lan tỏa; bao phủ (khói, mùi hương, bầu không khí)",
+      "en": "to fill the air; to permeate; to spread widely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清晨的空气中弥漫着淡淡的花香。",
+      "pinyin": "Qīngchén de kōngqì zhōng mímàn zhe dàndàn de huāxiāng.",
+      "meaning": {
+        "vi": "Trong không khí buổi sáng sớm lan tỏa hương hoa thoang thoảng.",
+        "en": "A faint scent of flowers fills the early morning air."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2815",
+    "hanzi": "民办",
+    "pinyin": "mínbàn",
+    "meaning": {
+      "vi": "dân lập; do tư nhân tổ chức",
+      "en": "privately run; non-governmental"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这所民办学校的教学质量非常高。",
+      "pinyin": "Zhè suǒ mínbàn xuéxiào de jiàoxué zhìliàng fēicháng gāo.",
+      "meaning": {
+        "vi": "Chất lượng giảng dạy của trường dân lập này rất cao.",
+        "en": "The teaching quality of this privately run school is very high."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2816",
+    "hanzi": "鸣",
+    "pinyin": "míng",
+    "meaning": {
+      "vi": "kêu; hót; vang lên",
+      "en": "to chirp; to cry; to sound; to ring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "火车出发前发出了长长的鸣笛声。",
+      "pinyin": "Huǒchē chūfā qián fāchū le chángcháng de míngdí shēng.",
+      "meaning": {
+        "vi": "Trước khi khởi hành, đoàn tàu phát ra tiếng còi vang dài.",
+        "en": "Before departing, the train let out a long whistle."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2817",
+    "hanzi": "名次",
+    "pinyin": "míngcì",
+    "meaning": {
+      "vi": "thứ hạng; vị trí xếp hạng",
+      "en": "ranking; place in a competition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在这次跑步比赛中获得了不错的名次。",
+      "pinyin": "Tā zài zhè cì pǎobù bǐsài zhōng huòdé le búcuò de míngcì.",
+      "meaning": {
+        "vi": "Anh ấy đã đạt được thứ hạng khá tốt trong cuộc thi chạy này.",
+        "en": "He got a good ranking in this running competition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2818",
+    "hanzi": "名副其实",
+    "pinyin": "míngfùqíshí",
+    "meaning": {
+      "vi": "danh đúng với thực; xứng đáng với danh tiếng",
+      "en": "worthy of the name; true to one's reputation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是咱们学校名副其实的写作高手。",
+      "pinyin": "Tā shì zánmen xuéxiào míngfùqíshí de xiězuò gāoshǒu.",
+      "meaning": {
+        "vi": "Cậu ấy thực sự là cây viết cừ khôi đúng như lời đồn của trường chúng ta.",
+        "en": "He is a true master writer in our school, worthy of the name."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2819",
+    "hanzi": "名贵",
+    "pinyin": "míngguì",
+    "meaning": {
+      "vi": "nổi tiếng và quý hiếm; quý giá",
+      "en": "famous and precious; rare and valuable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座山上生长着许多名贵药材。",
+      "pinyin": "Zhè zuò shān shàng shēngzhǎng zhe xǔduō míngguì yàocái.",
+      "meaning": {
+        "vi": "Trên ngọn núi này mọc nhiều loại dược liệu quý hiếm.",
+        "en": "Many rare and precious medicinal herbs grow on this mountain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2820",
+    "hanzi": "铭记",
+    "pinyin": "míngjì",
+    "meaning": {
+      "vi": "khắc ghi; ghi nhớ sâu sắc",
+      "en": "to engrave in one's mind; to keep firmly in mind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我会永远铭记老师对我的帮助。",
+      "pinyin": "Wǒ huì yǒngyuǎn míngjì lǎoshī duì wǒ de bāngzhù.",
+      "meaning": {
+        "vi": "Tôi sẽ mãi mãi khắc ghi sự giúp đỡ của thầy cô dành cho mình.",
+        "en": "I will always remember the help my teacher gave me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2821",
+    "hanzi": "明朗",
+    "pinyin": "mínglǎng",
+    "meaning": {
+      "vi": "sáng sủa; rõ ràng; tươi sáng",
+      "en": "bright and clear; obvious; promising"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过沟通，事情的进展渐渐明朗起来。",
+      "pinyin": "Jīngguò gōutōng, shìqing de jìnzhǎn jiànjiàn mínglǎng qǐlái.",
+      "meaning": {
+        "vi": "Sau khi trao đổi, tiến triển của sự việc dần trở nên rõ ràng.",
+        "en": "After communicating, the progress of the matter gradually became clear."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2822",
+    "hanzi": "名利",
+    "pinyin": "mínglì",
+    "meaning": {
+      "vi": "danh lợi; danh tiếng và lợi ích",
+      "en": "fame and fortune; reputation and profit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老科学家一生都看淡名利。",
+      "pinyin": "Zhè wèi lǎo kēxuéjiā yìshēng dōu kàndàn mínglì.",
+      "meaning": {
+        "vi": "Vị nhà khoa học lớn tuổi này cả đời đều xem nhẹ danh lợi.",
+        "en": "This veteran scientist has stayed indifferent to fame and fortune all his life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2823",
+    "hanzi": "明媚",
+    "pinyin": "míngmèi",
+    "meaning": {
+      "vi": "tươi sáng; rạng rỡ (ánh nắng, cảnh sắc)",
+      "en": "bright and charming; radiant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天阳光明媚，很适合去公园散步。",
+      "pinyin": "Jīntiān yángguāng míngmèi, hěn shìhé qù gōngyuán sànbù.",
+      "meaning": {
+        "vi": "Hôm nay nắng rất đẹp, thích hợp đi dạo trong công viên.",
+        "en": "The sunshine is bright and lovely today, great for a walk in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2824",
+    "hanzi": "名声",
+    "pinyin": "míngshēng",
+    "meaning": {
+      "vi": "danh tiếng; thanh danh",
+      "en": "reputation; fame; good name"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家老饭店在当地名声很好。",
+      "pinyin": "Zhè jiā lǎo fàndiàn zài dāngdì míngshēng hěn hǎo.",
+      "meaning": {
+        "vi": "Quán ăn lâu năm này có danh tiếng rất tốt ở địa phương.",
+        "en": "This old restaurant has a very good reputation locally."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2825",
+    "hanzi": "名言",
+    "pinyin": "míngyán",
+    "meaning": {
+      "vi": "danh ngôn; câu nói nổi tiếng",
+      "en": "famous saying; maxim; proverb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在演讲中引用了一句著名的名言。",
+      "pinyin": "Tā zài yǎnjiǎng zhōng yǐnyòng le yí jù zhùmíng de míngyán.",
+      "meaning": {
+        "vi": "Anh ấy đã trích dẫn một câu danh ngôn nổi tiếng trong bài diễn thuyết.",
+        "en": "He quoted a well-known saying in his speech."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2826",
+    "hanzi": "名义",
+    "pinyin": "míngyì",
+    "meaning": {
+      "vi": "danh nghĩa; trên danh nghĩa",
+      "en": "name; nominal; in the name of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他以个人名义向学校捐了一批书。",
+      "pinyin": "Tā yǐ gèrén míngyì xiàng xuéxiào juān le yì pī shū.",
+      "meaning": {
+        "vi": "Anh ấy lấy danh nghĩa cá nhân quyên tặng một lô sách cho nhà trường.",
+        "en": "He donated a batch of books to the school in his personal name."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2827",
+    "hanzi": "名誉",
+    "pinyin": "míngyù",
+    "meaning": {
+      "vi": "danh dự; tiếng tăm; uy tín",
+      "en": "reputation; honor; honorary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要用实际行动维护公司的名誉。",
+      "pinyin": "Wǒmen yào yòng shíjì xíngdòng wéihù gōngsī de míngyù.",
+      "meaning": {
+        "vi": "Chúng ta phải dùng hành động thực tế để bảo vệ danh dự của công ty.",
+        "en": "We must protect the company's reputation through concrete actions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2828",
+    "hanzi": "明智",
+    "pinyin": "míngzhì",
+    "meaning": {
+      "vi": "sáng suốt; khôn ngoan",
+      "en": "wise; sensible; judicious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "放弃那个高风险的项目是个明智的选择。",
+      "pinyin": "Fàngqì nàge gāo fēngxiǎn de xiàngmù shì ge míngzhì de xuǎnzé.",
+      "meaning": {
+        "vi": "Từ bỏ dự án rủi ro cao đó là một lựa chọn sáng suốt.",
+        "en": "Giving up that high-risk project was a wise choice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2829",
+    "hanzi": "名著",
+    "pinyin": "míngzhù",
+    "meaning": {
+      "vi": "tác phẩm nổi tiếng; danh tác",
+      "en": "famous literary work; classic masterpiece"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暑假期间，我读了两本世界名著。",
+      "pinyin": "Shǔjià qījiān, wǒ dú le liǎng běn shìjiè míngzhù.",
+      "meaning": {
+        "vi": "Trong kỳ nghỉ hè, tôi đã đọc hai tác phẩm nổi tiếng thế giới.",
+        "en": "During the summer vacation, I read two world classics."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2830",
+    "hanzi": "敏捷",
+    "pinyin": "mǐnjié",
+    "meaning": {
+      "vi": "nhanh nhẹn; linh hoạt; mau lẹ",
+      "en": "nimble; agile; quick-witted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这只猫身手敏捷，一下子跳上了树。",
+      "pinyin": "Zhè zhī māo shēnshǒu mǐnjié, yíxiàzi tiàoshàng le shù.",
+      "meaning": {
+        "vi": "Con mèo này động tác nhanh nhẹn, thoắt cái đã nhảy lên cây.",
+        "en": "This cat is agile and leaped up the tree in an instant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2831",
+    "hanzi": "民居",
+    "pinyin": "mínjū",
+    "meaning": {
+      "vi": "nhà dân; nhà ở dân cư",
+      "en": "residential house; traditional dwelling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座古镇保留了许多传统民居。",
+      "pinyin": "Zhè zuò gǔzhèn bǎoliú le xǔduō chuántǒng mínjū.",
+      "meaning": {
+        "vi": "Thị trấn cổ này vẫn giữ lại rất nhiều ngôi nhà dân truyền thống.",
+        "en": "This ancient town preserves many traditional residential houses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2832",
+    "hanzi": "敏锐",
+    "pinyin": "mǐnruì",
+    "meaning": {
+      "vi": "nhạy bén; sắc sảo",
+      "en": "sharp; keen; acute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她凭着敏锐的观察力发现了问题。",
+      "pinyin": "Tā píngzhe mǐnruì de guānchálì fāxiàn le wèntí.",
+      "meaning": {
+        "vi": "Cô ấy nhờ khả năng quan sát nhạy bén mà phát hiện ra vấn đề.",
+        "en": "She spotted the problem thanks to her keen powers of observation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2833",
+    "hanzi": "民生",
+    "pinyin": "mínshēng",
+    "meaning": {
+      "vi": "dân sinh; đời sống người dân",
+      "en": "people's livelihood"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "改善民生一直是政府工作的重点。",
+      "pinyin": "Gǎishàn mínshēng yìzhí shì zhèngfǔ gōngzuò de zhòngdiǎn.",
+      "meaning": {
+        "vi": "Cải thiện đời sống dân sinh luôn là trọng tâm công tác của chính phủ.",
+        "en": "Improving people's livelihood has always been a focus of the government's work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2834",
+    "hanzi": "民事",
+    "pinyin": "mínshì",
+    "meaning": {
+      "vi": "dân sự",
+      "en": "civil (law, affairs)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这起合同纠纷属于民事案件。",
+      "pinyin": "Zhè qǐ hétong jiūfēn shǔyú mínshì ànjiàn.",
+      "meaning": {
+        "vi": "Vụ tranh chấp hợp đồng này thuộc án dân sự.",
+        "en": "This contract dispute is a civil case."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2835",
+    "hanzi": "民意",
+    "pinyin": "mínyì",
+    "meaning": {
+      "vi": "ý dân; dư luận nhân dân",
+      "en": "public opinion; popular will"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新政策实施前进行了广泛的民意调查。",
+      "pinyin": "Xīn zhèngcè shíshī qián jìnxíng le guǎngfàn de mínyì diàochá.",
+      "meaning": {
+        "vi": "Trước khi thực hiện chính sách mới đã tiến hành khảo sát ý dân rộng rãi.",
+        "en": "An extensive public opinion survey was conducted before implementing the new policy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2836",
+    "hanzi": "民营",
+    "pinyin": "mínyíng",
+    "meaning": {
+      "vi": "dân doanh; tư nhân (doanh nghiệp)",
+      "en": "privately operated; private-sector"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "近年来，本地的民营企业发展很快。",
+      "pinyin": "Jìnniánlái, běndì de mínyíng qǐyè fāzhǎn hěn kuài.",
+      "meaning": {
+        "vi": "Những năm gần đây, doanh nghiệp tư nhân địa phương phát triển rất nhanh.",
+        "en": "In recent years, local private enterprises have developed rapidly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2837",
+    "hanzi": "民用",
+    "pinyin": "mínyòng",
+    "meaning": {
+      "vi": "dân dụng",
+      "en": "civilian use; for civil purposes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项技术已经被广泛用于民用产品。",
+      "pinyin": "Zhè xiàng jìshù yǐjīng bèi guǎngfàn yòngyú mínyòng chǎnpǐn.",
+      "meaning": {
+        "vi": "Công nghệ này đã được ứng dụng rộng rãi trong các sản phẩm dân dụng.",
+        "en": "This technology has been widely used in civilian products."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2838",
+    "hanzi": "迷失",
+    "pinyin": "míshī",
+    "meaning": {
+      "vi": "lạc lối; mất phương hướng",
+      "en": "to lose one's way; to get lost"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们在浓雾中不小心迷失了方向。",
+      "pinyin": "Tāmen zài nóngwù zhōng bù xiǎoxīn míshī le fāngxiàng.",
+      "meaning": {
+        "vi": "Họ vô tình bị mất phương hướng trong màn sương mù dày đặc.",
+        "en": "They accidentally lost their direction in the thick fog."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2839",
+    "hanzi": "谜团",
+    "pinyin": "mítuán",
+    "meaning": {
+      "vi": "bí ẩn; nghi vấn",
+      "en": "mystery; riddle; puzzle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警察经过调查，终于解开了这个谜团。",
+      "pinyin": "Jǐngchá jīngguò diàochá, zhōngyú jiěkāi le zhège mítuán.",
+      "meaning": {
+        "vi": "Sau khi điều tra, cảnh sát cuối cùng đã giải mã được bí ẩn này.",
+        "en": "After investigating, the police finally solved this mystery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2840",
+    "hanzi": "迷信",
+    "pinyin": "míxìn",
+    "meaning": {
+      "vi": "mê tín; sự mê tín",
+      "en": "superstition; to be superstitious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要相信科学，不要相信迷信。",
+      "pinyin": "Wǒmen yào xiāngxìn kēxué, bú yào xiāngxìn míxìn.",
+      "meaning": {
+        "vi": "Chúng ta phải tin vào khoa học, đừng tin vào mê tín.",
+        "en": "We should believe in science and not in superstition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2841",
+    "hanzi": "谜语",
+    "pinyin": "míyǔ",
+    "meaning": {
+      "vi": "câu đố",
+      "en": "riddle; conundrum"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们围坐在一起开心地猜谜语。",
+      "pinyin": "Háizimen wéizuò zài yìqǐ kāixīn de cāi míyǔ.",
+      "meaning": {
+        "vi": "Lũ trẻ ngồi quây quần bên nhau vui vẻ đoán câu đố.",
+        "en": "The children sat together happily guessing riddles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2842",
+    "hanzi": "蜜月",
+    "pinyin": "mìyuè",
+    "meaning": {
+      "vi": "tuần trăng mật",
+      "en": "honeymoon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们结婚后打算去海边度蜜月。",
+      "pinyin": "Tāmen jiéhūn hòu dǎsuàn qù hǎibiān dù mìyuè.",
+      "meaning": {
+        "vi": "Sau khi kết hôn, họ dự định ra biển hưởng tuần trăng mật.",
+        "en": "They plan to go to the seaside for their honeymoon after getting married."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2843",
+    "hanzi": "膜",
+    "pinyin": "mó",
+    "meaning": {
+      "vi": "màng (sinh học); lớp màng mỏng",
+      "en": "membrane; thin film"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "吃剩的菜可以用保鲜膜盖起来。",
+      "pinyin": "Chīshèng de cài kěyǐ yòng bǎoxiānmó gài qǐlái.",
+      "meaning": {
+        "vi": "Thức ăn còn thừa có thể dùng màng bọc thực phẩm bọc lại.",
+        "en": "Leftover dishes can be covered with plastic wrap."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2844",
+    "hanzi": "磨",
+    "pinyin": "mó",
+    "meaning": {
+      "vi": "mài; cọ xát; rèn giũa",
+      "en": "to sharpen; to grind; to polish; to rub"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷正在院子里认真地磨刀。",
+      "pinyin": "Yéye zhèngzài yuànzi lǐ rènzhēn de mó dāo.",
+      "meaning": {
+        "vi": "Ông nội đang chăm chú mài dao trong sân.",
+        "en": "Grandpa is carefully sharpening a knife in the courtyard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2845",
+    "hanzi": "墨",
+    "pinyin": "mò",
+    "meaning": {
+      "vi": "mực; thỏi mực tàu; màu đen mực",
+      "en": "Chinese ink; inkstick; dark black"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写毛笔字之前要先准备笔和墨。",
+      "pinyin": "Xiě máobǐzì zhīqián yào xiān zhǔnbèi bǐ hé mò.",
+      "meaning": {
+        "vi": "Trước khi viết thư pháp cần chuẩn bị bút và mực trước.",
+        "en": "Before practicing calligraphy, you need to prepare the brush and ink first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2846",
+    "hanzi": "抹",
+    "pinyin": "mǒ",
+    "meaning": {
+      "vi": "bôi; thoa; quẹt; (lượng từ) một vệt",
+      "en": "to apply; to smear; to wipe; a streak of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她每天早晚都给伤口抹药。",
+      "pinyin": "Tā měitiān zǎowǎn dōu gěi shāngkǒu mǒ yào.",
+      "meaning": {
+        "vi": "Mỗi ngày sáng tối cô ấy đều bôi thuốc lên vết thương.",
+        "en": "She applies medicine to the wound every morning and evening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2847",
+    "hanzi": "摩擦",
+    "pinyin": "mócā",
+    "meaning": {
+      "vi": "ma sát; cọ xát; xích mích",
+      "en": "friction; rubbing; clash; conflict"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "给机器加润滑油可以减少摩擦。",
+      "pinyin": "Gěi jīqì jiā rùnhuáyóu kěyǐ jiǎnshǎo mócā.",
+      "meaning": {
+        "vi": "Tra dầu bôi trơn cho máy móc có thể giảm ma sát.",
+        "en": "Adding lubricating oil to a machine can reduce friction."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2848",
+    "hanzi": "莫大",
+    "pinyin": "mòdà",
+    "meaning": {
+      "vi": "cực kỳ lớn; vô cùng to lớn",
+      "en": "greatest; utmost; enormous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "能得到您的鼓励，我感到莫大的荣幸。",
+      "pinyin": "Néng dédào nín de gǔlì, wǒ gǎndào mòdà de róngxìng.",
+      "meaning": {
+        "vi": "Nhận được sự động viên của ngài, tôi cảm thấy vô cùng vinh hạnh.",
+        "en": "It is the greatest honor for me to receive your encouragement."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2849",
+    "hanzi": "魔法",
+    "pinyin": "mófǎ",
+    "meaning": {
+      "vi": "phép thuật; ma pháp",
+      "en": "magic; sorcery; witchcraft"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们特别喜欢看关于魔法的故事书。",
+      "pinyin": "Háizimen tèbié xǐhuan kàn guānyú mófǎ de gùshishū.",
+      "meaning": {
+        "vi": "Trẻ em đặc biệt thích đọc sách truyện về phép thuật.",
+        "en": "Children especially like reading storybooks about magic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2850",
+    "hanzi": "模范",
+    "pinyin": "mófàn",
+    "meaning": {
+      "vi": "gương mẫu; kiểu mẫu; tấm gương",
+      "en": "model; example; exemplary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他工作认真，是大家学习的模范。",
+      "pinyin": "Tā gōngzuò rènzhēn, shì dàjiā xuéxí de mófàn.",
+      "meaning": {
+        "vi": "Anh ấy làm việc nghiêm túc, là tấm gương để mọi người học tập.",
+        "en": "He works diligently and is a role model for everyone to learn from."
+      }
+    }
+  }
+]

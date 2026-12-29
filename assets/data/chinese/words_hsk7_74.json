@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3651",
+    "hanzi": "侍候",
+    "pinyin": "shìhòu",
+    "meaning": {
+      "vi": "hầu hạ; chăm sóc phục vụ",
+      "en": "to wait upon; to serve; to tend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她每天细心侍候生病的母亲。",
+      "pinyin": "Tā měitiān xìxīn shìhòu shēngbìng de mǔqīn.",
+      "meaning": {
+        "vi": "Cô ấy mỗi ngày đều tận tình chăm sóc người mẹ đang ốm.",
+        "en": "She carefully tends to her sick mother every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3652",
+    "hanzi": "使唤",
+    "pinyin": "shǐhuan",
+    "meaning": {
+      "vi": "sai khiến; sai bảo",
+      "en": "to order around; to send on errands"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你别老把弟弟当成工人一样使唤。",
+      "pinyin": "Nǐ bié lǎo bǎ dìdi dāngchéng gōngrén yíyàng shǐhuan.",
+      "meaning": {
+        "vi": "Cậu đừng lúc nào cũng sai khiến em trai như người làm công thế.",
+        "en": "Stop always ordering your younger brother around like a worker."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3653",
+    "hanzi": "实话实说",
+    "pinyin": "shíhuà-shíshuō",
+    "meaning": {
+      "vi": "nói thật; nói thẳng sự thật",
+      "en": "to speak the truth; to tell it like it is"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "既然你问起了，我就实话实说吧。",
+      "pinyin": "Jìrán nǐ wènqǐ le, wǒ jiù shíhuà-shíshuō ba.",
+      "meaning": {
+        "vi": "Đã vậy bạn hỏi thì tôi xin nói thật luôn.",
+        "en": "Since you brought it up, I'll tell you the truth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3654",
+    "hanzi": "事迹",
+    "pinyin": "shìjì",
+    "meaning": {
+      "vi": "sự tích; thành tích tiêu biểu",
+      "en": "deeds; notable achievements"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的感人事迹登上了今天的报纸。",
+      "pinyin": "Tā de gǎnrén shìjì dēngshàng le jīntiān de bàozhǐ.",
+      "meaning": {
+        "vi": "Câu chuyện cảm động về việc làm của anh ấy đã lên báo hôm nay.",
+        "en": "His touching deeds appeared in today's newspaper."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3655",
+    "hanzi": "施加",
+    "pinyin": "shījiā",
+    "meaning": {
+      "vi": "áp đặt; tác động (áp lực, ảnh hưởng)",
+      "en": "to exert; to apply (pressure, influence)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家长不要给孩子施加太大的压力。",
+      "pinyin": "Jiāzhǎng búyào gěi háizi shījiā tài dà de yālì.",
+      "meaning": {
+        "vi": "Phụ huynh đừng tạo áp lực quá lớn cho con cái.",
+        "en": "Parents shouldn't put too much pressure on their children."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3656",
+    "hanzi": "世间",
+    "pinyin": "shìjiān",
+    "meaning": {
+      "vi": "thế gian; trên đời",
+      "en": "in the world; on earth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "世间最珍贵的东西往往买不到。",
+      "pinyin": "Shìjiān zuì zhēnguì de dōngxi wǎngwǎng mǎibudào.",
+      "meaning": {
+        "vi": "Những thứ quý giá nhất trên đời thường không mua được bằng tiền.",
+        "en": "The most precious things in the world often cannot be bought."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3657",
+    "hanzi": "视角",
+    "pinyin": "shìjiǎo",
+    "meaning": {
+      "vi": "góc nhìn; quan điểm nhìn nhận",
+      "en": "perspective; angle; viewpoint"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "换个视角看问题，也许会有新发现。",
+      "pinyin": "Huàn ge shìjiǎo kàn wèntí, yěxǔ huì yǒu xīn fāxiàn.",
+      "meaning": {
+        "vi": "Đổi góc nhìn khi xem xét vấn đề, có lẽ sẽ có phát hiện mới.",
+        "en": "Looking at the problem from a different angle might lead to new discoveries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3658",
+    "hanzi": "时节",
+    "pinyin": "shíjié",
+    "meaning": {
+      "vi": "mùa; tiết trời; thời điểm",
+      "en": "season; time of year"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在正是秋高气爽的好时节。",
+      "pinyin": "Xiànzài zhèng shì qiūgāo-qìshuǎng de hǎo shíjié.",
+      "meaning": {
+        "vi": "Hiện tại đúng là tiết trời mùa thu mát mẻ dễ chịu.",
+        "en": "Right now is a crisp, pleasant autumn season."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3659",
+    "hanzi": "时空",
+    "pinyin": "shíkōng",
+    "meaning": {
+      "vi": "không gian và thời gian; thời không",
+      "en": "time and space; spacetime"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影讲述了主角穿越时空的故事。",
+      "pinyin": "Zhè bù diànyǐng jiǎngshù le zhǔjué chuānyuè shíkōng de gùshi.",
+      "meaning": {
+        "vi": "Bộ phim này kể câu chuyện nhân vật chính xuyên không qua thời gian và không gian.",
+        "en": "This movie tells the story of the protagonist traveling through time and space."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3660",
+    "hanzi": "失控",
+    "pinyin": "shīkòng",
+    "meaning": {
+      "vi": "mất kiểm soát",
+      "en": "to lose control; out of control"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雪天路滑，那辆车差点儿失控。",
+      "pinyin": "Xuětiān lù huá, nà liàng chē chàdiǎnr shīkòng.",
+      "meaning": {
+        "vi": "Trời tuyết đường trơn, chiếc xe đó suýt nữa mất lái.",
+        "en": "The snowy road was slippery, and that car nearly lost control."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3661",
+    "hanzi": "实况",
+    "pinyin": "shíkuàng",
+    "meaning": {
+      "vi": "tình hình thực tế; tường thuật trực tiếp",
+      "en": "live situation; actual conditions; live broadcast"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今晚八点电视将转播足球比赛实况。",
+      "pinyin": "Jīnwǎn bā diǎn diànshì jiāng zhuǎnbō zúqiú bǐsài shíkuàng.",
+      "meaning": {
+        "vi": "Tám giờ tối nay tivi sẽ truyền hình trực tiếp trận đấu bóng đá.",
+        "en": "At eight tonight, TV will broadcast the football match live."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3662",
+    "hanzi": "失利",
+    "pinyin": "shīlì",
+    "meaning": {
+      "vi": "thất bại; thua cuộc; bất lợi",
+      "en": "to suffer a setback; to lose (a match)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然这次比赛失利了，但大家没有灰心。",
+      "pinyin": "Suīrán zhè cì bǐsài shīlì le, dàn dàjiā méiyǒu huīxīn.",
+      "meaning": {
+        "vi": "Tuy trận đấu lần này thất bại, nhưng mọi người không nản lòng.",
+        "en": "Although they lost this match, everyone didn't lose heart."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3663",
+    "hanzi": "失礼",
+    "pinyin": "shīlǐ",
+    "meaning": {
+      "vi": "thất lễ; vô lễ; thiếu lịch sự",
+      "en": "impolite; rude; lacking in manners"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚才说话太冲动，如有失礼请多包涵。",
+      "pinyin": "Gāngcái shuōhuà tài chōngdòng, rú yǒu shīlǐ qǐng duō bāohan.",
+      "meaning": {
+        "vi": "Lúc nãy tôi nói chuyện hơi nóng vội, nếu có chỗ nào thất lễ mong bạn bỏ qua.",
+        "en": "I spoke too impulsively just now; please forgive me if I was impolite."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3664",
+    "hanzi": "适量",
+    "pinyin": "shìliàng",
+    "meaning": {
+      "vi": "vừa phải; lượng thích hợp",
+      "en": "appropriate amount; moderate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天适量运动对身体非常有好处。",
+      "pinyin": "Měitiān shìliàng yùndòng duì shēntǐ fēicháng yǒu hǎochù.",
+      "meaning": {
+        "vi": "Vận động vừa phải mỗi ngày rất có lợi cho sức khỏe.",
+        "en": "Exercising in moderation every day is very good for your health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3665",
+    "hanzi": "失灵",
+    "pinyin": "shīlíng",
+    "meaning": {
+      "vi": "hỏng; không còn tác dụng; mất hiệu lực",
+      "en": "to malfunction; to fail; to stop working"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遥控器好像失灵了，按什么都没反应。",
+      "pinyin": "Yáokòngqì hǎoxiàng shīlíng le, àn shénme dōu méi fǎnyìng.",
+      "meaning": {
+        "vi": "Điều khiển từ xa hình như hỏng rồi, bấm nút nào cũng không ăn.",
+        "en": "The remote control seems to have stopped working; pressing any button does nothing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3666",
+    "hanzi": "失落",
+    "pinyin": "shīluò",
+    "meaning": {
+      "vi": "hụt hẫng; buồn bã; đánh mất",
+      "en": "disappointed; feeling lost; dejected"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没通过面试，他心里感到很失落。",
+      "pinyin": "Méi tōngguò miànshì, tā xīnlǐ gǎndào hěn shīluò.",
+      "meaning": {
+        "vi": "Không vượt qua vòng phỏng vấn, trong lòng cậu ấy thấy rất hụt hẫng.",
+        "en": "Having failed the interview, he felt very disappointed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3667",
+    "hanzi": "时髦",
+    "pinyin": "shímáo",
+    "meaning": {
+      "vi": "thời thượng; hợp mốt; sành điệu",
+      "en": "fashionable; trendy; stylish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶虽然七十多了，穿着却很时髦。",
+      "pinyin": "Nǎinai suīrán qīshí duō le, chuānzhuó què hěn shímáo.",
+      "meaning": {
+        "vi": "Bà nội tuy đã hơn bảy mươi nhưng ăn mặc lại rất hợp mốt.",
+        "en": "Although Grandma is over seventy, she dresses very fashionably."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3668",
+    "hanzi": "使命",
+    "pinyin": "shǐmìng",
+    "meaning": {
+      "vi": "sứ mệnh; nhiệm vụ quan trọng",
+      "en": "mission; important calling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生把救死扶伤当作自己的使命。",
+      "pinyin": "Yīshēng bǎ jiùsǐ-fúshāng dàngzuò zìjǐ de shǐmìng.",
+      "meaning": {
+        "vi": "Bác sĩ coi việc cứu người trị bệnh là sứ mệnh của mình.",
+        "en": "Doctors regard saving lives and healing the wounded as their mission."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3669",
+    "hanzi": "失明",
+    "pinyin": "shīmíng",
+    "meaning": {
+      "vi": "bị mù; mất thị lực",
+      "en": "to lose one's sight; to go blind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他虽然双目失明，却依然热爱生活。",
+      "pinyin": "Tā suīrán shuāngmù shīmíng, què yīrán rè'ài shēnghuó.",
+      "meaning": {
+        "vi": "Tuy hai mắt bị mù, nhưng anh ấy vẫn yêu đời.",
+        "en": "Although he is blind in both eyes, he still loves life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3670",
+    "hanzi": "士气",
+    "pinyin": "shìqì",
+    "meaning": {
+      "vi": "sĩ khí; tinh thần chiến đấu",
+      "en": "morale; fighting spirit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "赢得这一分后，全队士气大振。",
+      "pinyin": "Yíngdé zhè yì fēn hòu, quánduì shìqì dàzhèn.",
+      "meaning": {
+        "vi": "Sau khi giành được điểm này, tinh thần cả đội phấn chấn hẳn lên.",
+        "en": "After winning this point, the whole team's morale soared."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3671",
+    "hanzi": "世人",
+    "pinyin": "shìrén",
+    "meaning": {
+      "vi": "người đời; thế nhân",
+      "en": "people in general; the world"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部经典作品早已被世人所熟知。",
+      "pinyin": "Zhè bù jīngdiǎn zuòpǐn zǎoyǐ bèi shìrén suǒ shúzhī.",
+      "meaning": {
+        "vi": "Tác phẩm kinh điển này từ lâu đã được người đời biết đến rộng rãi.",
+        "en": "This classic work has long been well known to the world."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3672",
+    "hanzi": "湿润",
+    "pinyin": "shīrùn",
+    "meaning": {
+      "vi": "ẩm ướt; ẩm dịu",
+      "en": "moist; damp; humid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨后的森林里空气非常清新湿润。",
+      "pinyin": "Yǔhòu de sēnlín lǐ kōngqì fēicháng qīngxīn shīrùn.",
+      "meaning": {
+        "vi": "Không khí trong rừng sau cơn mưa vô cùng trong lành và ẩm dịu.",
+        "en": "The air in the forest after the rain is very fresh and moist."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3673",
+    "hanzi": "时时",
+    "pinyin": "shíshí",
+    "meaning": {
+      "vi": "luôn luôn; thường xuyên",
+      "en": "constantly; always; often"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开车时要时时注意观察路况。",
+      "pinyin": "Kāichē shí yào shíshí zhùyì guānchá lùkuàng.",
+      "meaning": {
+        "vi": "Khi lái xe phải luôn luôn chú ý quan sát tình hình đường sá.",
+        "en": "When driving, you must constantly pay attention to road conditions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3674",
+    "hanzi": "时事",
+    "pinyin": "shíshì",
+    "meaning": {
+      "vi": "thời sự",
+      "en": "current affairs; current events"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷每天早上都会看新闻了解时事。",
+      "pinyin": "Yéye měitiān zǎoshang dōu huì kàn xīnwén liǎojiě shíshì.",
+      "meaning": {
+        "vi": "Ông nội sáng nào cũng xem tin tức để nắm bắt tình hình thời sự.",
+        "en": "Grandpa watches the news every morning to keep up with current affairs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3675",
+    "hanzi": "适时",
+    "pinyin": "shìshí",
+    "meaning": {
+      "vi": "đúng lúc; kịp thời",
+      "en": "timely; at the right time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们会根据情况适时调整计划。",
+      "pinyin": "Wǒmen huì gēnjù qíngkuàng shìshí tiáozhěng jìhuà.",
+      "meaning": {
+        "vi": "Chúng tôi sẽ căn cứ vào tình hình để điều chỉnh kế hoạch kịp thời.",
+        "en": "We will adjust the plan at the right time according to the situation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3676",
+    "hanzi": "逝世",
+    "pinyin": "shìshì",
+    "meaning": {
+      "vi": "qua đời; từ trần",
+      "en": "to pass away; to die (respectful)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位受人尊敬的老作家去年逝世了。",
+      "pinyin": "Nà wèi shòu rén zūnjìng de lǎo zuòjiā qùnián shìshì le.",
+      "meaning": {
+        "vi": "Nhà văn lão thành đáng kính đó đã qua đời vào năm ngoái.",
+        "en": "That respected veteran writer passed away last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3677",
+    "hanzi": "失事",
+    "pinyin": "shīshì",
+    "meaning": {
+      "vi": "gặp tai nạn; gặp nạn (máy bay, tàu xe)",
+      "en": "to meet with an accident (of a plane, ship, vehicle)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新闻报道说一架小飞机在山区失事了。",
+      "pinyin": "Xīnwén bàodào shuō yí jià xiǎo fēijī zài shānqū shīshì le.",
+      "meaning": {
+        "vi": "Bản tin đưa rằng một chiếc máy bay nhỏ đã gặp nạn ở vùng núi.",
+        "en": "The news reported that a small plane crashed in the mountains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3678",
+    "hanzi": "实事求是",
+    "pinyin": "shíshì-qiúshì",
+    "meaning": {
+      "vi": "thực sự cầu thị; tôn trọng sự thật",
+      "en": "to seek truth from facts; practical and realistic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做学问一定要保持实事求是的态度。",
+      "pinyin": "Zuò xuéwen yídìng yào bǎochí shíshì-qiúshì de tàidu.",
+      "meaning": {
+        "vi": "Làm nghiên cứu học thuật nhất định phải giữ thái độ tôn trọng sự thật.",
+        "en": "When doing scholarship, you must keep a realistic, fact-based attitude."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3679",
+    "hanzi": "食宿",
+    "pinyin": "shísù",
+    "meaning": {
+      "vi": "ăn ở; ăn uống và chỗ ở",
+      "en": "food and lodging; board and lodging"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司出差都会统一安排食宿。",
+      "pinyin": "Gōngsī chūchāi dōu huì tǒngyī ānpái shísù.",
+      "meaning": {
+        "vi": "Đi công tác công ty đều sắp xếp thống nhất chỗ ăn ở.",
+        "en": "The company arranges food and lodging uniformly for business trips."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3680",
+    "hanzi": "事态",
+    "pinyin": "shìtài",
+    "meaning": {
+      "vi": "tình hình sự việc; diễn biến tình thế",
+      "en": "situation; state of affairs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们必须马上采取措施防止事态恶化。",
+      "pinyin": "Wǒmen bìxū mǎshàng cǎiqǔ cuòshī fángzhǐ shìtài èhuà.",
+      "meaning": {
+        "vi": "Chúng ta phải lập tức áp dụng biện pháp ngăn tình hình xấu đi.",
+        "en": "We must immediately take measures to prevent the situation from worsening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3681",
+    "hanzi": "失态",
+    "pinyin": "shītài",
+    "meaning": {
+      "vi": "mất bình tĩnh; thất thố; mất phong độ",
+      "en": "to lose composure; to forget one's manners"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "再怎么生气，也不应该在客人面前失态。",
+      "pinyin": "Zài zěnme shēngqì, yě bù yīnggāi zài kèrén miànqián shītài.",
+      "meaning": {
+        "vi": "Dù tức giận đến đâu cũng không nên mất bình tĩnh trước mặt khách.",
+        "en": "No matter how angry you are, you shouldn't lose your composure in front of guests."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3682",
+    "hanzi": "试探",
+    "pinyin": "shìtan",
+    "meaning": {
+      "vi": "thăm dò; dò hỏi",
+      "en": "to probe; to sound out; to test the waters"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我先发消息试探一下他的态度。",
+      "pinyin": "Wǒ xiān fā xiāoxi shìtan yíxià tā de tàidu.",
+      "meaning": {
+        "vi": "Tôi nhắn tin trước để thăm dò thái độ của anh ấy một chút.",
+        "en": "I'll send a message first to sound out his attitude."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3683",
+    "hanzi": "实体",
+    "pinyin": "shítǐ",
+    "meaning": {
+      "vi": "thực thể; (cửa hàng) thực tế",
+      "en": "entity; physical (store)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在很多品牌都同时开了实体店和网店。",
+      "pinyin": "Xiànzài hěn duō pǐnpái dōu tóngshí kāi le shítǐdiàn hé wǎngdiàn.",
+      "meaning": {
+        "vi": "Hiện nay nhiều thương hiệu đều mở đồng thời cửa hàng thực tế và cửa hàng trực tuyến.",
+        "en": "Nowadays many brands operate both physical stores and online shops."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3684",
+    "hanzi": "尸体",
+    "pinyin": "shītǐ",
+    "meaning": {
+      "vi": "thi thể; xác chết",
+      "en": "corpse; dead body"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方在河边发现了一具不明尸体。",
+      "pinyin": "Jǐngfāng zài hébiān fāxiàn le yí jù bùmíng shītǐ.",
+      "meaning": {
+        "vi": "Cảnh sát đã phát hiện một thi thể chưa rõ danh tính bên bờ sông.",
+        "en": "Police discovered an unidentified body by the river."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3685",
+    "hanzi": "势头",
+    "pinyin": "shìtou",
+    "meaning": {
+      "vi": "đà phát triển; xu thế",
+      "en": "momentum; trend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家新店开业以来发展势头很好。",
+      "pinyin": "Zhè jiā xīn diàn kāiyè yǐlái fāzhǎn shìtou hěn hǎo.",
+      "meaning": {
+        "vi": "Cửa hàng mới này từ khi khai trương đến nay có đà phát triển rất tốt.",
+        "en": "This new shop has had strong growth momentum since it opened."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3686",
+    "hanzi": "示威",
+    "pinyin": "shìwēi",
+    "meaning": {
+      "vi": "biểu tình; thị uy",
+      "en": "to demonstrate; to protest; show of force"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨天市中心有人举行了和平示威。",
+      "pinyin": "Zuótiān shìzhōngxīn yǒu rén jǔxíng le hépíng shìwēi.",
+      "meaning": {
+        "vi": "Hôm qua có người tổ chức biểu tình ôn hòa ở trung tâm thành phố.",
+        "en": "Yesterday people held a peaceful demonstration downtown."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3687",
+    "hanzi": "实物",
+    "pinyin": "shíwù",
+    "meaning": {
+      "vi": "vật thật; hiện vật",
+      "en": "real object; physical item; in kind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "网购收到的东西有时和实物不太一样。",
+      "pinyin": "Wǎnggòu shōudào de dōngxi yǒushí hé shíwù bú tài yíyàng.",
+      "meaning": {
+        "vi": "Đồ mua qua mạng nhận được đôi khi không giống lắm với sản phẩm thật.",
+        "en": "Things received from online shopping sometimes look different from the real item."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3688",
+    "hanzi": "史无前例",
+    "pinyin": "shǐwúqiánlì",
+    "meaning": {
+      "vi": "chưa từng có tiền lệ trong lịch sử",
+      "en": "unprecedented in history"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次科技展会取得了史无前例的成功。",
+      "pinyin": "Zhè cì kējì zhǎnhuì qǔdé le shǐwúqiánlì de chénggōng.",
+      "meaning": {
+        "vi": "Triển lãm công nghệ lần này đã đạt được thành công chưa từng có.",
+        "en": "This tech expo achieved unprecedented success."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3689",
+    "hanzi": "事务所",
+    "pinyin": "shìwùsuǒ",
+    "meaning": {
+      "vi": "văn phòng chuyên môn (luật sư, kế toán...)",
+      "en": "office; firm (law firm, accounting firm, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在一家有名的律师事务所工作。",
+      "pinyin": "Tā zài yì jiā yǒumíng de lǜshī shìwùsuǒ gōngzuò.",
+      "meaning": {
+        "vi": "Cô ấy làm việc tại một văn phòng luật sư nổi tiếng.",
+        "en": "She works at a well-known law firm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3690",
+    "hanzi": "视线",
+    "pinyin": "shìxiàn",
+    "meaning": {
+      "vi": "tầm nhìn; đường nhìn",
+      "en": "line of sight; view; visibility"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大雾让司机的视线变得很模糊。",
+      "pinyin": "Dàwù ràng sījī de shìxiàn biànde hěn móhu.",
+      "meaning": {
+        "vi": "Sương mù dày đặc làm tầm nhìn của tài xế trở nên rất mờ.",
+        "en": "Heavy fog made the driver's visibility very blurry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3691",
+    "hanzi": "失效",
+    "pinyin": "shīxiào",
+    "meaning": {
+      "vi": "mất hiệu lực; hết tác dụng",
+      "en": "to become invalid; to expire; to lose effect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张优惠券月底就要失效了。",
+      "pinyin": "Zhè zhāng yōuhuìquàn yuèdǐ jiù yào shīxiào le.",
+      "meaning": {
+        "vi": "Phiếu giảm giá này cuối tháng sẽ hết hạn sử dụng.",
+        "en": "This coupon will expire at the end of the month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3692",
+    "hanzi": "试行",
+    "pinyin": "shìxíng",
+    "meaning": {
+      "vi": "áp dụng thử; thi hành thí điểm",
+      "en": "to try out; to implement on a trial basis"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新的考核办法下个月开始试行。",
+      "pinyin": "Xīn de kǎohé bànfǎ xià ge yuè kāishǐ shìxíng.",
+      "meaning": {
+        "vi": "Cách đánh giá mới sẽ bắt đầu áp dụng thử từ tháng sau.",
+        "en": "The new evaluation method will be trialed starting next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3693",
+    "hanzi": "施行",
+    "pinyin": "shīxíng",
+    "meaning": {
+      "vi": "thi hành; thực hiện (luật, quy định)",
+      "en": "to put into effect; to enforce; to implement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项法律条文从明年起正式施行。",
+      "pinyin": "Zhè xiàng fǎlǜ tiáowén cóng míngnián qǐ zhèngshì shīxíng.",
+      "meaning": {
+        "vi": "Điều luật này sẽ chính thức thi hành từ năm sau.",
+        "en": "This legal provision will officially go into effect next year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3694",
+    "hanzi": "施压",
+    "pinyin": "shīyā",
+    "meaning": {
+      "vi": "gây sức ép; tạo áp lực",
+      "en": "to put pressure on; to pressure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外界不断施压，但团队依然坚持原计划。",
+      "pinyin": "Wàijiè búduàn shīyā, dàn tuánduì yīrán jiānchí yuán jìhuà.",
+      "meaning": {
+        "vi": "Bên ngoài liên tục gây sức ép, nhưng cả nhóm vẫn kiên trì kế hoạch ban đầu.",
+        "en": "Outside parties kept applying pressure, yet the team stuck to the original plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3695",
+    "hanzi": "视野",
+    "pinyin": "shìyě",
+    "meaning": {
+      "vi": "tầm nhìn; tầm hiểu biết",
+      "en": "horizon; field of vision; perspective"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多读书多旅行可以开阔我们的视野。",
+      "pinyin": "Duō dúshū duō lǚxíng kěyǐ kāikuò wǒmen de shìyě.",
+      "meaning": {
+        "vi": "Đọc nhiều sách và đi du lịch nhiều có thể mở rộng tầm nhìn của chúng ta.",
+        "en": "Reading more and traveling more can broaden our horizons."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3696",
+    "hanzi": "事宜",
+    "pinyin": "shìyí",
+    "meaning": {
+      "vi": "các việc liên quan cần xử lý; sự việc",
+      "en": "matters; arrangements; affairs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "关于合作的具体事宜，我们明天再商量。",
+      "pinyin": "Guānyú hézuò de jùtǐ shìyí, wǒmen míngtiān zài shāngliang.",
+      "meaning": {
+        "vi": "Về các vấn đề cụ thể của việc hợp tác, ngày mai chúng ta bàn tiếp nhé.",
+        "en": "We'll discuss the specific arrangements for the cooperation tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3697",
+    "hanzi": "示意",
+    "pinyin": "shìyì",
+    "meaning": {
+      "vi": "ra hiệu; ám hiệu",
+      "en": "to signal; to motion; to gesture"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师点头示意他可以坐下。",
+      "pinyin": "Lǎoshī diǎntóu shìyì tā kěyǐ zuòxià.",
+      "meaning": {
+        "vi": "Thầy giáo gật đầu ra hiệu cho cậu ấy có thể ngồi xuống.",
+        "en": "The teacher nodded to signal that he could sit down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3698",
+    "hanzi": "施展",
+    "pinyin": "shīzhǎn",
+    "meaning": {
+      "vi": "phát huy; thi triển (tài năng)",
+      "en": "to display; to put to good use (talent, skill)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个岗位给了她充分施展才华的机会。",
+      "pinyin": "Zhège gǎngwèi gěi le tā chōngfèn shīzhǎn cáihuá de jīhuì.",
+      "meaning": {
+        "vi": "Vị trí này mang lại cho cô ấy cơ hội phát huy hết tài năng.",
+        "en": "This position gives her a chance to fully showcase her talents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3699",
+    "hanzi": "师长",
+    "pinyin": "shīzhǎng",
+    "meaning": {
+      "vi": "thầy cô; bậc sư trưởng",
+      "en": "teacher; mentor (respectful)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们从小就被教育要尊敬师长。",
+      "pinyin": "Wǒmen cóngxiǎo jiù bèi jiàoyù yào zūnjìng shīzhǎng.",
+      "meaning": {
+        "vi": "Chúng tôi từ nhỏ đã được dạy phải kính trọng thầy cô.",
+        "en": "We were taught from a young age to respect our teachers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3700",
+    "hanzi": "使者",
+    "pinyin": "shǐzhě",
+    "meaning": {
+      "vi": "sứ giả; người đại diện",
+      "en": "envoy; messenger; representative"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "志愿者们就像是传递友谊的使者。",
+      "pinyin": "Zhìyuànzhěmen jiù xiàng shì chuándì yǒuyì de shǐzhě.",
+      "meaning": {
+        "vi": "Các tình nguyện viên giống như những sứ giả truyền đi tình hữu nghị.",
+        "en": "The volunteers are like messengers spreading friendship."
+      }
+    }
+  }
+]

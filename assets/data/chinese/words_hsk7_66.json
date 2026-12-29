@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3251",
+    "hanzi": "请柬",
+    "pinyin": "qǐngjiǎn",
+    "meaning": {
+      "vi": "thiệp mời",
+      "en": "invitation card"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我收到了朋友寄来的婚礼请柬。",
+      "pinyin": "Wǒ shōudào le péngyou jìlái de hūnlǐ qǐngjiǎn.",
+      "meaning": {
+        "vi": "Tôi đã nhận được thiệp mời đám cưới bạn tôi gửi đến.",
+        "en": "I received the wedding invitation card my friend sent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3252",
+    "hanzi": "情结",
+    "pinyin": "qíngjié",
+    "meaning": {
+      "vi": "mặc cảm; nút thắt tâm lý; tình cảm sâu nặng",
+      "en": "complex; deep-seated emotional attachment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他心里一直有一个童年情结。",
+      "pinyin": "Tā xīnli yìzhí yǒu yí gè tóngnián qíngjié.",
+      "meaning": {
+        "vi": "Trong lòng anh ấy luôn có một nút thắt tâm lý từ thời thơ ấu.",
+        "en": "He has always had a childhood complex in his heart."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3253",
+    "hanzi": "情境",
+    "pinyin": "qíngjìng",
+    "meaning": {
+      "vi": "hoàn cảnh; tình huống",
+      "en": "situation; context; scenario"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师模拟了一个真实的生活情境。",
+      "pinyin": "Lǎoshī mónǐ le yí gè zhēnshí de shēnghuó qíngjìng.",
+      "meaning": {
+        "vi": "Giáo viên đã mô phỏng một tình huống đời sống thực tế.",
+        "en": "The teacher simulated a realistic everyday situation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3254",
+    "hanzi": "清静",
+    "pinyin": "qīngjìng",
+    "meaning": {
+      "vi": "yên tĩnh; thanh tĩnh",
+      "en": "quiet; peaceful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我想找个清静的地方看看书。",
+      "pinyin": "Wǒ xiǎng zhǎo gè qīngjìng de dìfang kànkan shū.",
+      "meaning": {
+        "vi": "Tôi muốn tìm một nơi yên tĩnh để đọc sách một chút.",
+        "en": "I want to find a quiet place to read for a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3255",
+    "hanzi": "青睐",
+    "pinyin": "qīnglài",
+    "meaning": {
+      "vi": "ưu ái; coi trọng",
+      "en": "favor; high regard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款产品备受年轻消费者的青睐。",
+      "pinyin": "Zhè kuǎn chǎnpǐn bèishòu niánqīng xiāofèizhě de qīnglài.",
+      "meaning": {
+        "vi": "Sản phẩm này rất được người tiêu dùng trẻ ưa chuộng.",
+        "en": "This product is greatly favored by young consumers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3256",
+    "hanzi": "情理",
+    "pinyin": "qínglǐ",
+    "meaning": {
+      "vi": "tình và lý; lẽ phải",
+      "en": "reason; sense; what is fair and reasonable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他提出的这个要求完全合乎情理。",
+      "pinyin": "Tā tíchū de zhège yāoqiú wánquán héhū qínglǐ.",
+      "meaning": {
+        "vi": "Yêu cầu mà anh ấy đưa ra hoàn toàn hợp tình hợp lý.",
+        "en": "The request he made is completely reasonable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3257",
+    "hanzi": "清凉",
+    "pinyin": "qīngliáng",
+    "meaning": {
+      "vi": "mát mẻ; thanh mát",
+      "en": "cool; refreshing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚上吹着清凉的风，感觉很舒服。",
+      "pinyin": "Wǎnshang chuīzhe qīngliáng de fēng, gǎnjué hěn shūfu.",
+      "meaning": {
+        "vi": "Buổi tối đón làn gió mát mẻ, cảm giác rất dễ chịu.",
+        "en": "Enjoying the cool breeze at night feels very comfortable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3258",
+    "hanzi": "情侣",
+    "pinyin": "qínglǚ",
+    "meaning": {
+      "vi": "cặp đôi; đôi tình nhân",
+      "en": "couple; lovers"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公园里有许多散步的情侣。",
+      "pinyin": "Gōngyuán lǐ yǒu xǔduō sànbù de qínglǚ.",
+      "meaning": {
+        "vi": "Trong công viên có rất nhiều cặp đôi đang đi dạo.",
+        "en": "There are many couples taking a walk in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3259",
+    "hanzi": "轻蔑",
+    "pinyin": "qīngmiè",
+    "meaning": {
+      "vi": "khinh miệt; coi khinh",
+      "en": "scorn; disdain; despise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他用轻蔑的语气回答了我的问题。",
+      "pinyin": "Tā yòng qīngmiè de yǔqì huídá le wǒ de wèntí.",
+      "meaning": {
+        "vi": "Anh ta trả lời câu hỏi của tôi bằng giọng điệu khinh miệt.",
+        "en": "He answered my question in a scornful tone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3260",
+    "hanzi": "勤工俭学",
+    "pinyin": "qíngōng-jiǎnxué",
+    "meaning": {
+      "vi": "vừa làm vừa học tiết kiệm",
+      "en": "work-study program; work part-time while studying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她上大学时靠勤工俭学交学费。",
+      "pinyin": "Tā shàng dàxué shí kào qíngōng-jiǎnxué jiāo xuéfèi.",
+      "meaning": {
+        "vi": "Thời học đại học, cô ấy nhờ vừa làm vừa học để đóng học phí.",
+        "en": "She paid her tuition through a work-study program in college."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3261",
+    "hanzi": "情人",
+    "pinyin": "qíngrén",
+    "meaning": {
+      "vi": "người yêu; tình nhân",
+      "en": "lover; sweetheart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "情人节那天，花店里人特别多。",
+      "pinyin": "Qíngrénjié nà tiān, huādiàn lǐ rén tèbié duō.",
+      "meaning": {
+        "vi": "Vào ngày Lễ tình nhân, trong tiệm hoa đông người đặc biệt.",
+        "en": "On Valentine's Day, the flower shop was especially crowded."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3262",
+    "hanzi": "情商",
+    "pinyin": "qíngshāng",
+    "meaning": {
+      "vi": "trí tuệ cảm xúc; EQ",
+      "en": "emotional intelligence; EQ"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小王情商很高，大家都很喜欢他。",
+      "pinyin": "Xiǎo Wáng qíngshāng hěn gāo, dàjiā dōu hěn xǐhuan tā.",
+      "meaning": {
+        "vi": "Tiểu Vương có trí tuệ cảm xúc rất cao, ai cũng quý anh ấy.",
+        "en": "Xiao Wang has high emotional intelligence, and everyone likes him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3263",
+    "hanzi": "请示",
+    "pinyin": "qǐngshì",
+    "meaning": {
+      "vi": "xin chỉ thị; báo cáo xin ý kiến",
+      "en": "ask for instructions; consult a superior"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事你先向经理请示再决定。",
+      "pinyin": "Zhè jiàn shì nǐ xiān xiàng jīnglǐ qǐngshì zài juédìng.",
+      "meaning": {
+        "vi": "Việc này bạn hãy xin ý kiến giám đốc trước rồi mới quyết định.",
+        "en": "Ask the manager for instructions on this matter before deciding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3264",
+    "hanzi": "轻视",
+    "pinyin": "qīngshì",
+    "meaning": {
+      "vi": "coi thường; xem nhẹ",
+      "en": "look down on; underestimate; despise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛中我们绝不可轻视对手。",
+      "pinyin": "Bǐsài zhōng wǒmen jué bù kě qīngshì duìshǒu.",
+      "meaning": {
+        "vi": "Trong trận đấu, chúng ta tuyệt đối không được coi thường đối thủ.",
+        "en": "We must never underestimate our opponent during a match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3265",
+    "hanzi": "倾诉",
+    "pinyin": "qīngsù",
+    "meaning": {
+      "vi": "giãi bày; tâm sự",
+      "en": "pour out one's feelings; confide"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她喜欢向好朋友倾诉心里的烦恼。",
+      "pinyin": "Tā xǐhuan xiàng hǎo péngyou qīngsù xīnli de fánnǎo.",
+      "meaning": {
+        "vi": "Cô ấy thích giãi bày những nỗi phiền muộn trong lòng với bạn thân.",
+        "en": "She likes to pour out her worries to her close friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3266",
+    "hanzi": "请帖",
+    "pinyin": "qǐngtiě",
+    "meaning": {
+      "vi": "thiệp mời",
+      "en": "invitation card; written invitation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下周他结婚，已经给我发了请帖。",
+      "pinyin": "Xià zhōu tā jiéhūn, yǐjīng gěi wǒ fā le qǐngtiě.",
+      "meaning": {
+        "vi": "Tuần sau anh ấy kết hôn, đã gửi thiệp mời cho tôi rồi.",
+        "en": "He is getting married next week and has already sent me an invitation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3267",
+    "hanzi": "青铜器",
+    "pinyin": "qīngtóngqì",
+    "meaning": {
+      "vi": "đồ đồng; đồ thanh đồng",
+      "en": "bronze ware; ancient bronze object"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆里展出了很多古代青铜器。",
+      "pinyin": "Bówùguǎn lǐ zhǎnchū le hěn duō gǔdài qīngtóngqì.",
+      "meaning": {
+        "vi": "Trong bảo tàng trưng bày rất nhiều đồ đồng cổ đại.",
+        "en": "Many ancient bronze wares are displayed in the museum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3268",
+    "hanzi": "轻微",
+    "pinyin": "qīngwēi",
+    "meaning": {
+      "vi": "nhẹ; chút ít",
+      "en": "slight; mild; minor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生说这只是轻微的感冒。",
+      "pinyin": "Yīshēng shuō zhè zhǐshì qīngwēi de gǎnmào.",
+      "meaning": {
+        "vi": "Bác sĩ nói đây chỉ là cơn cảm nhẹ thôi.",
+        "en": "The doctor said it is just a mild cold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3269",
+    "hanzi": "倾销",
+    "pinyin": "qīngxiāo",
+    "meaning": {
+      "vi": "bán phá giá; xả hàng",
+      "en": "dump goods; sell off at abnormally low prices"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府采取措施防止外国商品倾销。",
+      "pinyin": "Zhèngfǔ cǎiqǔ cuòshī fángzhǐ wàiguó shāngpǐn qīngxiāo.",
+      "meaning": {
+        "vi": "Chính phủ áp dụng biện pháp ngăn chặn hàng hóa nước ngoài bán phá giá.",
+        "en": "The government took measures to prevent the dumping of foreign goods."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3270",
+    "hanzi": "倾斜",
+    "pinyin": "qīngxié",
+    "meaning": {
+      "vi": "nghiêng; dốc",
+      "en": "tilt; slant; incline"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那棵大树被风吹得向左倾斜了。",
+      "pinyin": "Nà kē dàshù bèi fēng chuī de xiàng zuǒ qīngxié le.",
+      "meaning": {
+        "vi": "Cái cây lớn đó bị gió thổi nghiêng sang bên trái rồi.",
+        "en": "That big tree was blown tilting to the left by the wind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3271",
+    "hanzi": "清新",
+    "pinyin": "qīngxīn",
+    "meaning": {
+      "vi": "trong lành; tươi mới",
+      "en": "fresh; refreshing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨后的空气特别清新。",
+      "pinyin": "Yǔhòu de kōngqì tèbié qīngxīn.",
+      "meaning": {
+        "vi": "Không khí sau cơn mưa đặc biệt trong lành.",
+        "en": "The air after the rain is especially fresh."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3272",
+    "hanzi": "庆幸",
+    "pinyin": "qìngxìng",
+    "meaning": {
+      "vi": "mừng vì may mắn; cảm thấy may mắn",
+      "en": "feel fortunate; be glad; rejoice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都很庆幸他没有受伤。",
+      "pinyin": "Dàjiā dōu hěn qìngxìng tā méiyǒu shòushāng.",
+      "meaning": {
+        "vi": "Mọi người đều rất mừng vì anh ấy không bị thương.",
+        "en": "Everyone felt fortunate that he was not hurt."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3273",
+    "hanzi": "轻型",
+    "pinyin": "qīngxíng",
+    "meaning": {
+      "vi": "loại nhẹ; hạng nhẹ",
+      "en": "light; light-duty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条路只允许轻型汽车通行。",
+      "pinyin": "Zhè tiáo lù zhǐ yǔnxǔ qīngxíng qìchē tōngxíng.",
+      "meaning": {
+        "vi": "Con đường này chỉ cho phép xe ô tô hạng nhẹ đi qua.",
+        "en": "This road only allows light vehicles to pass."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3274",
+    "hanzi": "情谊",
+    "pinyin": "qíngyì",
+    "meaning": {
+      "vi": "tình nghĩa; tình cảm thân thiết",
+      "en": "friendship; deep affection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们很珍惜多年的同窗情谊。",
+      "pinyin": "Wǒmen hěn zhēnxī duōnián de tóngchuāng qíngyì.",
+      "meaning": {
+        "vi": "Chúng tôi rất trân trọng tình nghĩa bạn học nhiều năm.",
+        "en": "We deeply cherish our many years of friendship as classmates."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3275",
+    "hanzi": "情愿",
+    "pinyin": "qíngyuàn",
+    "meaning": {
+      "vi": "sẵn lòng; thà rằng",
+      "en": "willing; would rather"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他情愿多花点时间，也要做好这件事。",
+      "pinyin": "Tā qíngyuàn duō huā diǎn shíjiān, yě yào zuòhǎo zhè jiàn shì.",
+      "meaning": {
+        "vi": "Anh ấy thà bỏ thêm chút thời gian cũng muốn làm thật tốt việc này.",
+        "en": "He would rather spend more time to do this job well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3276",
+    "hanzi": "侵害",
+    "pinyin": "qīnhài",
+    "meaning": {
+      "vi": "xâm hại; làm hại",
+      "en": "infringe on; violate; harm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "任何人都不能侵害他人的合法权益。",
+      "pinyin": "Rènhé rén dōu bù néng qīnhài tārén de héfǎ quányì.",
+      "meaning": {
+        "vi": "Bất kỳ ai cũng không được xâm hại quyền lợi hợp pháp của người khác.",
+        "en": "No one may infringe upon the lawful rights and interests of others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3277",
+    "hanzi": "亲和力",
+    "pinyin": "qīnhélì",
+    "meaning": {
+      "vi": "sức hút; sự thân thiện",
+      "en": "affinity; approachability; likability"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老师讲话很有亲和力。",
+      "pinyin": "Zhè wèi lǎoshī jiǎnghuà hěn yǒu qīnhélì.",
+      "meaning": {
+        "vi": "Giáo viên này nói chuyện rất thân thiện và gần gũi.",
+        "en": "This teacher has a very approachable way of speaking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3278",
+    "hanzi": "勤俭",
+    "pinyin": "qínjiǎn",
+    "meaning": {
+      "vi": "cần cù tiết kiệm",
+      "en": "hardworking and thrifty; frugal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶一辈子勤俭持家，从不浪费。",
+      "pinyin": "Nǎinai yíbèizi qínjiǎn chíjiā, cóng bú làngfèi.",
+      "meaning": {
+        "vi": "Bà nội cả đời cần kiệm lo liệu việc nhà, chưa bao giờ lãng phí.",
+        "en": "Grandma has been hardworking and thrifty all her life and never wastes anything."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3279",
+    "hanzi": "亲近",
+    "pinyin": "qīnjìn",
+    "meaning": {
+      "vi": "thân thiết; gần gũi",
+      "en": "close; intimate; get close to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我喜欢去郊外亲近自然。",
+      "pinyin": "Zhōumò wǒ xǐhuan qù jiāowài qīnjìn zìrán.",
+      "meaning": {
+        "vi": "Cuối tuần tôi thích ra ngoại ô để gần gũi với thiên nhiên.",
+        "en": "On weekends I like to go to the suburbs to get close to nature."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3280",
+    "hanzi": "勤快",
+    "pinyin": "qínkuai",
+    "meaning": {
+      "vi": "siêng năng; chăm chỉ",
+      "en": "diligent; hardworking"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小李干活非常勤快。",
+      "pinyin": "Xiǎo Lǐ gànhuó fēicháng qínkuai.",
+      "meaning": {
+        "vi": "Tiểu Lý làm việc rất siêng năng.",
+        "en": "Xiao Li is very hardworking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3281",
+    "hanzi": "侵略",
+    "pinyin": "qīnlüè",
+    "meaning": {
+      "vi": "xâm lược",
+      "en": "invade; aggression"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "全世界人民都反对侵略战争。",
+      "pinyin": "Quán shìjiè rénmín dōu fǎnduì qīnlüè zhànzhēng.",
+      "meaning": {
+        "vi": "Nhân dân toàn thế giới đều phản đối chiến tranh xâm lược.",
+        "en": "People all over the world oppose wars of aggression."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3282",
+    "hanzi": "钦佩",
+    "pinyin": "qīnpèi",
+    "meaning": {
+      "vi": "khâm phục; ngưỡng mộ",
+      "en": "admire; esteem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她的勇气让人十分钦佩。",
+      "pinyin": "Tā de yǒngqì ràng rén shífēn qīnpèi.",
+      "meaning": {
+        "vi": "Lòng dũng cảm của cô ấy khiến người ta vô cùng khâm phục.",
+        "en": "Her courage makes people admire her deeply."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3283",
+    "hanzi": "琴棋书画",
+    "pinyin": "qín-qí-shū-huà",
+    "meaning": {
+      "vi": "cầm kỳ thư họa (bốn môn nghệ thuật truyền thống)",
+      "en": "music, chess, calligraphy, and painting; the four traditional arts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷退休后天天练习琴棋书画。",
+      "pinyin": "Yéye tuìxiū hòu tiāntiān liànxí qín-qí-shū-huà.",
+      "meaning": {
+        "vi": "Ông nội sau khi nghỉ hưu ngày nào cũng luyện tập cầm kỳ thư họa.",
+        "en": "After retiring, Grandpa practices music, chess, calligraphy, and painting every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3284",
+    "hanzi": "侵权",
+    "pinyin": "qīnquán",
+    "meaning": {
+      "vi": "xâm phạm quyền; vi phạm bản quyền",
+      "en": "infringe rights; commit copyright infringement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "未经同意使用别人照片属于侵权。",
+      "pinyin": "Wèijīng tóngyì shǐyòng biérén zhàopiàn shǔyú qīnquán.",
+      "meaning": {
+        "vi": "Sử dụng ảnh của người khác mà chưa được đồng ý là xâm phạm bản quyền.",
+        "en": "Using someone else's photo without permission constitutes infringement."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3285",
+    "hanzi": "亲热",
+    "pinyin": "qīnrè",
+    "meaning": {
+      "vi": "thân mật; âu yếm",
+      "en": "affectionate; intimate; warm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "姐妹俩好久不见，显得特别亲热。",
+      "pinyin": "Jiěmèi liǎ hǎojiǔ bú jiàn, xiǎnde tèbié qīnrè.",
+      "meaning": {
+        "vi": "Hai chị em lâu ngày không gặp, tỏ ra đặc biệt thân mật.",
+        "en": "Having not seen each other for a long time, the two sisters seemed especially affectionate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3286",
+    "hanzi": "亲身",
+    "pinyin": "qīnshēn",
+    "meaning": {
+      "vi": "đích thân; tự mình",
+      "en": "personal; firsthand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这是我亲身经历过的事情。",
+      "pinyin": "Zhè shì wǒ qīnshēn jīnglì guo de shìqing.",
+      "meaning": {
+        "vi": "Đây là chuyện mà chính tôi đã đích thân trải qua.",
+        "en": "This is something I experienced firsthand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3287",
+    "hanzi": "亲生",
+    "pinyin": "qīnshēng",
+    "meaning": {
+      "vi": "ruột thịt; do mình sinh ra",
+      "en": "biological; one's own"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然不是亲生的，但他很爱这个孩子。",
+      "pinyin": "Suīrán bú shì qīnshēng de, dàn tā hěn ài zhège háizi.",
+      "meaning": {
+        "vi": "Tuy không phải con ruột nhưng anh ấy rất yêu thương đứa bé này.",
+        "en": "Although not his biological child, he loves the kid very much."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3288",
+    "hanzi": "寝室",
+    "pinyin": "qǐnshì",
+    "meaning": {
+      "vi": "phòng ký túc xá; phòng ngủ",
+      "en": "dormitory room; bedroom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚上十点以后，我就要回寝室了。",
+      "pinyin": "Wǎnshang shí diǎn yǐhòu, wǒ jiù yào huí qǐnshì le.",
+      "meaning": {
+        "vi": "Sau mười giờ tối là tôi phải về ký túc xá rồi.",
+        "en": "After ten o'clock at night, I have to go back to the dorm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3289",
+    "hanzi": "亲手",
+    "pinyin": "qīnshǒu",
+    "meaning": {
+      "vi": "tự tay",
+      "en": "with one's own hands; personally"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个蛋糕是妈妈亲手给我做的。",
+      "pinyin": "Zhège dàngāo shì māma qīnshǒu gěi wǒ zuò de.",
+      "meaning": {
+        "vi": "Chiếc bánh kem này là mẹ tự tay làm cho tôi.",
+        "en": "Mom made this cake for me with her own hands."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3290",
+    "hanzi": "亲眼",
+    "pinyin": "qīnyǎn",
+    "meaning": {
+      "vi": "tận mắt",
+      "en": "with one's own eyes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我亲眼看见他走进了图书馆。",
+      "pinyin": "Wǒ qīnyǎn kànjiàn tā zǒujìn le túshūguǎn.",
+      "meaning": {
+        "vi": "Tôi tận mắt nhìn thấy anh ấy bước vào thư viện.",
+        "en": "I saw him walk into the library with my own eyes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3291",
+    "hanzi": "侵占",
+    "pinyin": "qīnzhàn",
+    "meaning": {
+      "vi": "chiếm đoạt; xâm chiếm",
+      "en": "invade and occupy; seize; misappropriate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律禁止任何人侵占公共财产。",
+      "pinyin": "Fǎlǜ jìnzhǐ rènhé rén qīnzhàn gōnggòng cáichǎn.",
+      "meaning": {
+        "vi": "Pháp luật cấm bất kỳ ai chiếm đoạt tài sản công cộng.",
+        "en": "The law forbids anyone from misappropriating public property."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3292",
+    "hanzi": "气派",
+    "pinyin": "qìpài",
+    "meaning": {
+      "vi": "phong thái; oai vệ; hoành tráng",
+      "en": "imposing; grand; impressive style"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座新建筑看起来真气派。",
+      "pinyin": "Zhè zuò xīn jiànzhù kàn qǐlai zhēn qìpài.",
+      "meaning": {
+        "vi": "Tòa nhà mới này trông thật hoành tráng.",
+        "en": "This new building looks really imposing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3293",
+    "hanzi": "期盼",
+    "pinyin": "qīpàn",
+    "meaning": {
+      "vi": "mong mỏi; kỳ vọng",
+      "en": "look forward to; eagerly expect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们都在期盼着你的好消息。",
+      "pinyin": "Wǒmen dōu zài qīpànzhe nǐ de hǎo xiāoxi.",
+      "meaning": {
+        "vi": "Chúng tôi đều đang mong mỏi tin vui từ bạn.",
+        "en": "We are all eagerly looking forward to your good news."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3294",
+    "hanzi": "旗袍",
+    "pinyin": "qípáo",
+    "meaning": {
+      "vi": "sườn xám",
+      "en": "cheongsam; qipao"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她穿了一件红色的旗袍去参加婚礼。",
+      "pinyin": "Tā chuān le yí jiàn hóngsè de qípáo qù cānjiā hūnlǐ.",
+      "meaning": {
+        "vi": "Cô ấy mặc một chiếc sườn xám màu đỏ đi dự đám cưới.",
+        "en": "She wore a red cheongsam to attend the wedding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3295",
+    "hanzi": "气泡",
+    "pinyin": "qìpào",
+    "meaning": {
+      "vi": "bọt khí",
+      "en": "air bubble; gas bubble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "玻璃杯里的水不断冒出气泡。",
+      "pinyin": "Bōlibēi lǐ de shuǐ búduàn màochū qìpào.",
+      "meaning": {
+        "vi": "Nước trong cốc thủy tinh liên tục nổi bọt khí.",
+        "en": "Bubbles kept rising from the water in the glass."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3296",
+    "hanzi": "起跑线",
+    "pinyin": "qǐpǎoxiàn",
+    "meaning": {
+      "vi": "vạch xuất phát",
+      "en": "starting line"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "运动员们已经站在起跑线上了。",
+      "pinyin": "Yùndòngyuán men yǐjīng zhàn zài qǐpǎoxiàn shàng le.",
+      "meaning": {
+        "vi": "Các vận động viên đã đứng trên vạch xuất phát rồi.",
+        "en": "The athletes are already standing at the starting line."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3297",
+    "hanzi": "气魄",
+    "pinyin": "qìpò",
+    "meaning": {
+      "vi": "khí phách; bản lĩnh",
+      "en": "boldness; courage; grandeur"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做大事的人往往很有气魄。",
+      "pinyin": "Zuò dàshì de rén wǎngwǎng hěn yǒu qìpò.",
+      "meaning": {
+        "vi": "Người làm việc lớn thường rất có khí phách.",
+        "en": "People who accomplish great things often have great boldness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3298",
+    "hanzi": "蹊跷",
+    "pinyin": "qīqiao",
+    "meaning": {
+      "vi": "kỳ quặc; đáng ngờ",
+      "en": "suspicious; fishy; odd"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事突然发生，感觉有点儿蹊跷。",
+      "pinyin": "Zhè jiàn shì tūrán fāshēng, gǎnjué yǒudiǎnr qīqiao.",
+      "meaning": {
+        "vi": "Chuyện này xảy ra đột ngột, cảm thấy hơi đáng ngờ.",
+        "en": "This happened so suddenly; it feels a bit fishy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3299",
+    "hanzi": "乞求",
+    "pinyin": "qǐqiú",
+    "meaning": {
+      "vi": "van xin; cầu xin",
+      "en": "beg; implore; plead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他流着眼泪乞求大家的原谅。",
+      "pinyin": "Tā liúzhe yǎnlèi qǐqiú dàjiā de yuánliàng.",
+      "meaning": {
+        "vi": "Anh ấy rơi nước mắt van xin mọi người tha thứ.",
+        "en": "With tears in his eyes, he begged everyone for forgiveness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3300",
+    "hanzi": "崎岖",
+    "pinyin": "qíqū",
+    "meaning": {
+      "vi": "gồ ghề; hiểm trở",
+      "en": "rugged; bumpy; uneven"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山路十分崎岖，开车要小心。",
+      "pinyin": "Shānlù shífēn qíqū, kāichē yào xiǎoxīn.",
+      "meaning": {
+        "vi": "Đường núi rất gồ ghề, lái xe phải cẩn thận.",
+        "en": "The mountain road is very rugged, so drive carefully."
+      }
+    }
+  }
+]

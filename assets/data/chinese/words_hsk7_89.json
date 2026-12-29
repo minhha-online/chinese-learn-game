@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4401",
+    "hanzi": "像样",
+    "pinyin": "xiàngyàng",
+    "meaning": {
+      "vi": "ra hồn; đàng hoàng; tươm tất",
+      "en": "presentable; decent; up to standard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "去面试的时候，记得穿得像样一点。",
+      "pinyin": "Qù miànshì de shíhou, jìde chuān de xiàngyàng yìdiǎn.",
+      "meaning": {
+        "vi": "Khi đi phỏng vấn, nhớ ăn mặc tươm tất một chút.",
+        "en": "When going to an interview, remember to dress decently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4402",
+    "hanzi": "响应",
+    "pinyin": "xiǎngyìng",
+    "meaning": {
+      "vi": "hưởng ứng; đáp lại",
+      "en": "to respond to; to answer (a call)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "居民们积极响应社区的垃圾分类号召。",
+      "pinyin": "Jūmínmen jījí xiǎngyìng shèqū de lājī fēnlèi hàozhào.",
+      "meaning": {
+        "vi": "Cư dân tích cực hưởng ứng lời kêu gọi phân loại rác của khu dân cư.",
+        "en": "Residents actively responded to the community's call for waste sorting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4403",
+    "hanzi": "享用",
+    "pinyin": "xiǎngyòng",
+    "meaning": {
+      "vi": "thưởng thức; dùng (đồ ăn, thức uống, đồ tốt)",
+      "en": "to enjoy (food, drink, or facilities)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "菜已经上齐了，请大家慢慢享用。",
+      "pinyin": "Cài yǐjīng shàngqí le, qǐng dàjiā mànmàn xiǎngyòng.",
+      "meaning": {
+        "vi": "Món ăn đã lên đủ cả rồi, mời mọi người từ từ thưởng thức.",
+        "en": "All the dishes have been served; please take your time and enjoy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4404",
+    "hanzi": "享有",
+    "pinyin": "xiǎngyǒu",
+    "meaning": {
+      "vi": "được hưởng (quyền lợi, danh tiếng)",
+      "en": "to enjoy (rights, reputation, or privileges)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每一位公民都依法享有受教育的权利。",
+      "pinyin": "Měi yí wèi gōngmín dōu yīfǎ xiǎngyǒu shòu jiàoyù de quánlì.",
+      "meaning": {
+        "vi": "Mỗi công dân đều được hưởng quyền đi học theo pháp luật.",
+        "en": "Every citizen enjoys the right to education under the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4405",
+    "hanzi": "香油",
+    "pinyin": "xiāngyóu",
+    "meaning": {
+      "vi": "dầu mè; dầu vừng",
+      "en": "sesame oil"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出锅前滴几滴香油，面条会更香。",
+      "pinyin": "Chūguō qián dī jǐ dī xiāngyóu, miàntiáo huì gèng xiāng.",
+      "meaning": {
+        "vi": "Trước khi bắc ra nhỏ vài giọt dầu mè thì mì sẽ thơm hơn.",
+        "en": "Drizzle a few drops of sesame oil before serving to make the noodles more fragrant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4406",
+    "hanzi": "相遇",
+    "pinyin": "xiāngyù",
+    "meaning": {
+      "vi": "gặp nhau; tình cờ hội ngộ",
+      "en": "to meet; to encounter one another"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没想到我们会在机场偶然相遇。",
+      "pinyin": "Méi xiǎngdào wǒmen huì zài jīchǎng ǒurán xiāngyù.",
+      "meaning": {
+        "vi": "Không ngờ chúng ta lại tình cờ gặp nhau ở sân bay.",
+        "en": "I did not expect us to run into each other by chance at the airport."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4407",
+    "hanzi": "相约",
+    "pinyin": "xiāngyuē",
+    "meaning": {
+      "vi": "hẹn nhau; ước hẹn",
+      "en": "to make an appointment with each other; to arrange to meet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几个老同学相约这周六一起去爬山。",
+      "pinyin": "Jǐ gè lǎo tóngxué xiāngyuē zhè zhōuliù yìqǐ qù páshān.",
+      "meaning": {
+        "vi": "Mấy bạn học cũ hẹn nhau thứ Bảy này cùng đi leo núi.",
+        "en": "Several old classmates made plans to go hiking together this Saturday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4408",
+    "hanzi": "陷害",
+    "pinyin": "xiànhài",
+    "meaning": {
+      "vi": "hãm hại; vu cáo để hại người",
+      "en": "to frame up; to plot against; to victimize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小说里的主角遭到了奸人的陷害。",
+      "pinyin": "Xiǎoshuō lǐ de zhǔjué zāodào le jiānrén de xiànhài.",
+      "meaning": {
+        "vi": "Nhân vật chính trong tiểu thuyết bị kẻ gian hãm hại.",
+        "en": "The protagonist in the novel was framed by a villain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4409",
+    "hanzi": "显赫",
+    "pinyin": "xiǎnhè",
+    "meaning": {
+      "vi": "hiển hách; lẫy lừng",
+      "en": "illustrious; prominent; distinguished"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然家世显赫，他做人依然很低调。",
+      "pinyin": "Suīrán jiāshì xiǎnhè, tā zuòrén yīrán hěn dīdiào.",
+      "meaning": {
+        "vi": "Tuy gia thế hiển hách nhưng anh ấy sống vẫn rất khiêm tốn.",
+        "en": "Although he comes from a prominent family, he remains very low-key."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4410",
+    "hanzi": "仙鹤",
+    "pinyin": "xiānhè",
+    "meaning": {
+      "vi": "chim hạc; tiên hạc",
+      "en": "crane (symbolizing longevity)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅水墨画画着两只展翅飞翔的仙鹤。",
+      "pinyin": "Zhè fú shuǐmòhuà huàzhe liǎng zhī zhǎnchì fēixiáng de xiānhè.",
+      "meaning": {
+        "vi": "Bức tranh thủy mặc này vẽ hai con hạc đang sải cánh bay.",
+        "en": "This ink painting depicts two cranes spreading their wings in flight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4411",
+    "hanzi": "闲话",
+    "pinyin": "xiánhuà",
+    "meaning": {
+      "vi": "lời đồn; chuyện phiếm; nói chuyện tán gẫu",
+      "en": "gossip; idle talk; to chat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你专心做好自己的事，别管别人说闲话。",
+      "pinyin": "Nǐ zhuānxīn zuòhǎo zìjǐ de shì, bié guǎn biérén shuō xiánhuà.",
+      "meaning": {
+        "vi": "Bạn cứ tập trung làm tốt việc của mình, đừng bận tâm người khác nói lời đồn.",
+        "en": "Focus on doing your own job well and ignore other people's gossip."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4412",
+    "hanzi": "鲜活",
+    "pinyin": "xiānhuó",
+    "meaning": {
+      "vi": "tươi sống; sinh động; sống động",
+      "en": "fresh and live; vivid; lively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师举了一个非常鲜活的例子来讲解。",
+      "pinyin": "Lǎoshī jǔ le yígè fēicháng xiānhuó de lìzi lái jiǎngjiě.",
+      "meaning": {
+        "vi": "Giáo viên đã đưa ra một ví dụ rất sinh động để giảng giải.",
+        "en": "The teacher gave a very vivid example to explain the point."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4413",
+    "hanzi": "衔接",
+    "pinyin": "xiánjiē",
+    "meaning": {
+      "vi": "kết nối; nối tiếp; liên kết",
+      "en": "to link up; to connect smoothly; transition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两个部门之间的工作衔接得十分顺畅。",
+      "pinyin": "Liǎng gè bùmén zhījiān de gōngzuò xiánjiē de shífēn shùnchàng.",
+      "meaning": {
+        "vi": "Công việc giữa hai phòng ban được kết nối rất trôi chảy.",
+        "en": "The handoff of work between the two departments went very smoothly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4414",
+    "hanzi": "陷阱",
+    "pinyin": "xiànjǐng",
+    "meaning": {
+      "vi": "cái bẫy; cạm bẫy",
+      "en": "trap; pitfall; snare"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "签合同前一定要仔细阅读，避免掉进陷阱。",
+      "pinyin": "Qiān hétong qián yídìng yào zǐxì yuèdú, bìmiǎn diàojìn xiànjǐng.",
+      "meaning": {
+        "vi": "Trước khi ký hợp đồng nhất định phải đọc kỹ để tránh sập bẫy.",
+        "en": "Be sure to read carefully before signing a contract to avoid falling into a trap."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4415",
+    "hanzi": "先例",
+    "pinyin": "xiānlì",
+    "meaning": {
+      "vi": "tiền lệ",
+      "en": "precedent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项改革在本市历史上没有先例。",
+      "pinyin": "Zhè xiàng gǎigé zài běnshì lìshǐ shàng méiyǒu xiānlì.",
+      "meaning": {
+        "vi": "Cuộc cải cách này chưa từng có tiền lệ trong lịch sử thành phố.",
+        "en": "This reform has no precedent in the city's history."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4416",
+    "hanzi": "显露",
+    "pinyin": "xiǎnlù",
+    "meaning": {
+      "vi": "bộc lộ; lộ ra; để lộ",
+      "en": "to reveal; to show; to display"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续加班后，他的脸上显露出疲倦。",
+      "pinyin": "Liánxù jiābān hòu, tā de liǎn shàng xiǎnlù chū píjuàn.",
+      "meaning": {
+        "vi": "Sau khi tăng ca liên tiếp, trên khuôn mặt anh ấy lộ rõ vẻ mệt mỏi.",
+        "en": "After working overtime consecutively, fatigue showed on his face."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4417",
+    "hanzi": "鲜美",
+    "pinyin": "xiānměi",
+    "meaning": {
+      "vi": "tươi ngon; thơm ngon",
+      "en": "delicious; fresh and tasty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这碗炖鱼汤味道特别鲜美。",
+      "pinyin": "Zhè wǎn dùn yútāng wèidào tèbié xiānměi.",
+      "meaning": {
+        "vi": "Bát canh cá hầm này có hương vị đặc biệt tươi ngon.",
+        "en": "This bowl of stewed fish soup tastes remarkably fresh and delicious."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4418",
+    "hanzi": "仙女",
+    "pinyin": "xiānnǚ",
+    "meaning": {
+      "vi": "tiên nữ; nàng tiên",
+      "en": "fairy; celestial maiden"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "古老的民间故事常讲到善良的仙女。",
+      "pinyin": "Gǔlǎo de mínjiān gùshi cháng jiǎngdào shànliáng de xiānnǚ.",
+      "meaning": {
+        "vi": "Những câu chuyện dân gian xưa thường kể về các nàng tiên nhân hậu.",
+        "en": "Old folk tales often tell of kind-hearted fairies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4419",
+    "hanzi": "嫌弃",
+    "pinyin": "xiánqì",
+    "meaning": {
+      "vi": "chê bai; coi thường; ghét bỏ",
+      "en": "to disdain; to dislike; to turn one's nose up at"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然房间有点旧，但她一点也不嫌弃。",
+      "pinyin": "Suīrán fángjiān yǒudiǎn jiù, dàn tā yìdiǎn yě bù xiánqì.",
+      "meaning": {
+        "vi": "Dù căn phòng hơi cũ nhưng cô ấy không hề chê bai chút nào.",
+        "en": "Although the room is a bit old, she does not mind it at all."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4420",
+    "hanzi": "掀起",
+    "pinyin": "xiānqǐ",
+    "meaning": {
+      "vi": "dấy lên; làm bùng lên; hất lên",
+      "en": "to set off; to spark; to whip up (a wave or trend)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影上映后掀起了热烈讨论。",
+      "pinyin": "Zhè bù diànyǐng shàngyìng hòu xiānqǐ le rèliè tǎolùn.",
+      "meaning": {
+        "vi": "Sau khi công chiếu, bộ phim này đã dấy lên cuộc thảo luận sôi nổi.",
+        "en": "After its release, this movie sparked heated discussion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4421",
+    "hanzi": "现任",
+    "pinyin": "xiànrèn",
+    "meaning": {
+      "vi": "đương nhiệm; hiện đang giữ chức",
+      "en": "incumbent; currently in office"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现任校长十分重视学生的体育锻炼。",
+      "pinyin": "Xiànrèn xiàozhǎng shífēn zhòngshì xuésheng de tǐyù duànliàn.",
+      "meaning": {
+        "vi": "Hiệu trưởng đương nhiệm rất coi trọng việc rèn luyện thể chất của học sinh.",
+        "en": "The current principal attaches great importance to students' physical exercise."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4422",
+    "hanzi": "显示器",
+    "pinyin": "xiǎnshìqì",
+    "meaning": {
+      "vi": "màn hình (máy tính, thiết bị điện tử)",
+      "en": "monitor; display screen"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "设计师换了一台更大尺寸的显示器。",
+      "pinyin": "Shèjìshī huàn le yì tái gèng dà chǐcùn de xiǎnshìqì.",
+      "meaning": {
+        "vi": "Nhà thiết kế đã đổi sang một chiếc màn hình kích thước lớn hơn.",
+        "en": "The designer switched to a larger monitor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4423",
+    "hanzi": "先天",
+    "pinyin": "xiāntiān",
+    "meaning": {
+      "vi": "bẩm sinh; thiên bẩm",
+      "en": "congenital; innate; inborn"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "后天努力可以弥补先天条件的不足。",
+      "pinyin": "Hòutiān nǔlì kěyǐ míbǔ xiāntiān tiáojiàn de bùzú.",
+      "meaning": {
+        "vi": "Sự nỗ lực về sau có thể bù đắp những thiếu sót bẩm sinh.",
+        "en": "Later hard work can make up for shortcomings in innate conditions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4424",
+    "hanzi": "线条",
+    "pinyin": "xiàntiáo",
+    "meaning": {
+      "vi": "đường nét",
+      "en": "lines; contours"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座现代建筑的线条非常简洁流畅。",
+      "pinyin": "Zhè zuò xiàndài jiànzhù de xiàntiáo fēicháng jiǎnjié liúchàng.",
+      "meaning": {
+        "vi": "Đường nét của tòa kiến trúc hiện đại này rất gọn gàng và mềm mại.",
+        "en": "The lines of this modern building are very clean and flowing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4425",
+    "hanzi": "纤维",
+    "pinyin": "xiānwéi",
+    "meaning": {
+      "vi": "sợi; chất xơ",
+      "en": "fiber; dietary fiber"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多吃蔬菜能补充身体所需的纤维。",
+      "pinyin": "Duō chī shūcài néng bǔchōng shēntǐ suǒxū de xiānwéi.",
+      "meaning": {
+        "vi": "Ăn nhiều rau xanh có thể bổ sung chất xơ cần thiết cho cơ thể.",
+        "en": "Eating more vegetables can supplement the fiber your body needs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4426",
+    "hanzi": "显微镜",
+    "pinyin": "xiǎnwēijìng",
+    "meaning": {
+      "vi": "kính hiển vi",
+      "en": "microscope"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学生在生物课上用显微镜观察细胞。",
+      "pinyin": "Xuésheng zài shēngwùkè shàng yòng xiǎnwēijìng guānchá xìbāo.",
+      "meaning": {
+        "vi": "Học sinh dùng kính hiển vi quan sát tế bào trong giờ sinh học.",
+        "en": "Students observed cells under a microscope in biology class."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4427",
+    "hanzi": "鲜为人知",
+    "pinyin": "xiǎnwéirénzhī",
+    "meaning": {
+      "vi": "ít ai biết đến; hiếm người biết",
+      "en": "little-known; rarely known"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这里藏着一段鲜为人知的历史故事。",
+      "pinyin": "Zhèlǐ cángzhe yí duàn xiǎnwéirénzhī de lìshǐ gùshi.",
+      "meaning": {
+        "vi": "Nơi đây ẩn giấu một câu chuyện lịch sử ít ai biết đến.",
+        "en": "Hidden here is a little-known historical story."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4428",
+    "hanzi": "显现",
+    "pinyin": "xiǎnxiàn",
+    "meaning": {
+      "vi": "hiện ra; lộ ra; biểu hiện rõ",
+      "en": "to appear; to become visible; to emerge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过半年训练，她的进步逐渐显现出来。",
+      "pinyin": "Jīngguò bànnián xùnliàn, tā de jìnbù zhújiàn xiǎnxiàn chūlái.",
+      "meaning": {
+        "vi": "Sau nửa năm tập luyện, sự tiến bộ của cô ấy dần hiện rõ.",
+        "en": "After half a year of training, her progress gradually became visible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4429",
+    "hanzi": "现行",
+    "pinyin": "xiànxíng",
+    "meaning": {
+      "vi": "hiện hành; đang áp dụng",
+      "en": "current; currently in effect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "所有企业都必须遵守现行的环保标准。",
+      "pinyin": "Suǒyǒu qǐyè dōu bìxū zūnshǒu xiànxíng de huánbǎo biāozhǔn.",
+      "meaning": {
+        "vi": "Tất cả doanh nghiệp đều phải tuân thủ tiêu chuẩn bảo vệ môi trường hiện hành.",
+        "en": "All enterprises must comply with the current environmental protection standards."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4430",
+    "hanzi": "显性",
+    "pinyin": "xiǎnxìng",
+    "meaning": {
+      "vi": "hiển tính; rõ rệt; tính trội (di truyền)",
+      "en": "explicit; overt; dominant (genetics)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种变化属于很容易观察到的显性特征。",
+      "pinyin": "Zhè zhǒng biànhuà shǔyú hěn róngyì guānchá dào de xiǎnxìng tèzhēng.",
+      "meaning": {
+        "vi": "Sự thay đổi này thuộc đặc điểm rõ rệt rất dễ quan sát.",
+        "en": "This change is an overt characteristic that is easy to observe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4431",
+    "hanzi": "鲜血",
+    "pinyin": "xiānxuè",
+    "meaning": {
+      "vi": "máu tươi; dòng máu",
+      "en": "fresh blood; blood"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的手指被碎玻璃划破，流出了鲜血。",
+      "pinyin": "Tā de shǒuzhǐ bèi suì bōli huápò, liúchū le xiānxuè.",
+      "meaning": {
+        "vi": "Ngón tay anh ấy bị mảnh kính vỡ cứa rách, chảy máu tươi.",
+        "en": "His finger was cut by broken glass and fresh blood flowed out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4432",
+    "hanzi": "显眼",
+    "pinyin": "xiǎnyǎn",
+    "meaning": {
+      "vi": "dễ thấy; nổi bật; đập vào mắt",
+      "en": "conspicuous; eye-catching; prominent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把通知贴在门口最显眼的位置。",
+      "pinyin": "Qǐng bǎ tōngzhī tiē zài ménkǒu zuì xiǎnyǎn de wèizhi.",
+      "meaning": {
+        "vi": "Vui lòng dán thông báo ở vị trí dễ thấy nhất ngay cửa ra vào.",
+        "en": "Please post the notice in the most conspicuous spot at the entrance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4433",
+    "hanzi": "嫌疑",
+    "pinyin": "xiányí",
+    "meaning": {
+      "vi": "nghi vấn; sự tình nghi; nghi can",
+      "en": "suspicion (of wrongdoing)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "证据表明他与这起案件无关，洗清了嫌疑。",
+      "pinyin": "Zhèngjù biǎomíng tā yǔ zhè qǐ ànjiàn wúguān, xǐqīng le xiányí.",
+      "meaning": {
+        "vi": "Bằng chứng cho thấy anh ta không liên quan đến vụ án, được xóa bỏ nghi vấn.",
+        "en": "The evidence showed he had nothing to do with the case, clearing him of suspicion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4434",
+    "hanzi": "闲置",
+    "pinyin": "xiánzhì",
+    "meaning": {
+      "vi": "để không; bỏ không; không dùng đến",
+      "en": "to leave idle; to sit unused"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "厂里那批旧设备已经闲置半年多了。",
+      "pinyin": "Chǎng lǐ nà pī jiù shèbèi yǐjīng xiánzhì bànnián duō le.",
+      "meaning": {
+        "vi": "Lô thiết bị cũ trong xưởng đó đã bỏ không hơn nửa năm rồi.",
+        "en": "That batch of old equipment in the factory has been sitting idle for over half a year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4435",
+    "hanzi": "消",
+    "pinyin": "xiāo",
+    "meaning": {
+      "vi": "tiêu tan; tan hết; xóa; trừ",
+      "en": "to disappear; to subside; to eliminate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "敷了一会儿冰袋后，他的脸消肿了不少。",
+      "pinyin": "Fū le yíhuìr bīngdài hòu, tā de liǎn xiāozhǒng le bù shǎo.",
+      "meaning": {
+        "vi": "Sau khi chườm túi đá một lúc, mặt anh ấy đã giảm sưng nhiều.",
+        "en": "After applying an ice pack for a while, the swelling on his face went down quite a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4436",
+    "hanzi": "销",
+    "pinyin": "xiāo",
+    "meaning": {
+      "vi": "bán; tiêu thụ; xóa bỏ (hồ sơ, sổ sách)",
+      "en": "to sell; to market; to cancel or write off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家工厂生产的产品远销海外多个国家。",
+      "pinyin": "Zhè jiā gōngchǎng shēngchǎn de chǎnpǐn yuǎnxiāo hǎiwài duō gè guójiā.",
+      "meaning": {
+        "vi": "Sản phẩm do nhà máy này sản xuất được xuất bán sang nhiều nước ở nước ngoài.",
+        "en": "The products made by this factory are sold far and wide to many overseas countries."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4437",
+    "hanzi": "削",
+    "pinyin": "xiāo",
+    "meaning": {
+      "vi": "gọt; bào; vót",
+      "en": "to peel; to pare; to sharpen (with a knife)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她坐在餐桌旁认真地给孩子削苹果。",
+      "pinyin": "Tā zuò zài cānzhuō páng rènzhēn de gěi háizi xiāo píngguǒ.",
+      "meaning": {
+        "vi": "Cô ấy ngồi bên bàn ăn cẩn thận gọt táo cho con.",
+        "en": "She sat beside the dining table carefully peeling an apple for her child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4438",
+    "hanzi": "小菜一碟",
+    "pinyin": "xiǎocài-yìdié",
+    "meaning": {
+      "vi": "chuyện nhỏ như con thỏ; dễ như trở bàn tay",
+      "en": "a piece of cake; child's play"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这点小事对经验丰富的他来说只是小菜一碟。",
+      "pinyin": "Zhè diǎn xiǎoshì duì jīngyàn fēngfù de tā láishuō zhǐshì xiǎocài-yìdié.",
+      "meaning": {
+        "vi": "Chút chuyện nhỏ này đối với người giàu kinh nghiệm như anh ấy chỉ là chuyện nhỏ.",
+        "en": "This little task is a piece of cake for someone as experienced as him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4439",
+    "hanzi": "消沉",
+    "pinyin": "xiāochén",
+    "meaning": {
+      "vi": "u sầu; sa sút tinh thần; chán nản",
+      "en": "depressed; downhearted; dispirited"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一次失败不算什么，千万别因此情绪消沉。",
+      "pinyin": "Yícì shībài bú suàn shénme, qiānwàn bié yīncǐ qíngxù xiāochén.",
+      "meaning": {
+        "vi": "Một lần thất bại chẳng là gì, đừng vì thế mà tinh thần sa sút.",
+        "en": "One failure is no big deal; don't let it make you feel downhearted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4440",
+    "hanzi": "小丑",
+    "pinyin": "xiǎochǒu",
+    "meaning": {
+      "vi": "chú hề; kẻ lố bịch",
+      "en": "clown; buffoon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "马戏团的小丑把观众们逗得哈哈大笑。",
+      "pinyin": "Mǎxìtuán de xiǎochǒu bǎ guānzhòngmen dòu de hāhā dàxiào.",
+      "meaning": {
+        "vi": "Chú hề trong gánh xiếc chọc khán giả cười ha hả.",
+        "en": "The circus clown made the audience burst out laughing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4441",
+    "hanzi": "效仿",
+    "pinyin": "xiàofǎng",
+    "meaning": {
+      "vi": "noi theo; bắt chước làm theo",
+      "en": "to imitate; to follow the example of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们的成功做法值得其他团队效仿。",
+      "pinyin": "Tāmen de chénggōng zuòfǎ zhídé qítā tuánduì xiàofǎng.",
+      "meaning": {
+        "vi": "Cách làm thành công của họ đáng để các nhóm khác noi theo.",
+        "en": "Their successful approach is worth emulating by other teams."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4442",
+    "hanzi": "小费",
+    "pinyin": "xiǎofèi",
+    "meaning": {
+      "vi": "tiền tip; tiền boa",
+      "en": "tip; gratuity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在有些国家，吃完饭需要给服务员小费。",
+      "pinyin": "Zài yǒuxiē guójiā, chīwán fàn xūyào gěi fúwùyuán xiǎofèi.",
+      "meaning": {
+        "vi": "Ở một số nước, ăn xong cần đưa tiền boa cho nhân viên phục vụ.",
+        "en": "In some countries, you need to leave a tip for the server after a meal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4443",
+    "hanzi": "销毁",
+    "pinyin": "xiāohuǐ",
+    "meaning": {
+      "vi": "tiêu hủy; hủy bỏ hoàn toàn",
+      "en": "to destroy (by burning, shredding, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过期的机密文件必须按规定集中销毁。",
+      "pinyin": "Guòqī de jīmì wénjiàn bìxū àn guīdìng jízhōng xiāohuǐ.",
+      "meaning": {
+        "vi": "Tài liệu mật hết hạn bắt buộc phải tập trung tiêu hủy theo quy định.",
+        "en": "Expired confidential documents must be centrally destroyed according to regulations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4444",
+    "hanzi": "孝敬",
+    "pinyin": "xiàojìng",
+    "meaning": {
+      "vi": "hiếu kính; phụng dưỡng (cha mẹ, bề trên)",
+      "en": "to show filial respect to; to give gifts to elders"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发工资后，他买了补品回家孝敬父母。",
+      "pinyin": "Fā gōngzī hòu, tā mǎi le bǔpǐn huíjiā xiàojìng fùmǔ.",
+      "meaning": {
+        "vi": "Sau khi nhận lương, anh ấy mua đồ bổ về nhà hiếu kính bố mẹ.",
+        "en": "After getting paid, he bought health supplements to honor his parents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4445",
+    "hanzi": "小看",
+    "pinyin": "xiǎokàn",
+    "meaning": {
+      "vi": "coi thường; đánh giá thấp",
+      "en": "to look down upon; to underestimate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "千万别小看这位新人，他的实力很强。",
+      "pinyin": "Qiānwàn bié xiǎokàn zhè wèi xīnrén, tā de shílì hěn qiáng.",
+      "meaning": {
+        "vi": "Tuyệt đối đừng coi thường người mới này, thực lực của anh ấy rất mạnh.",
+        "en": "Never underestimate this newcomer; his abilities are very strong."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4446",
+    "hanzi": "小康",
+    "pinyin": "xiǎokāng",
+    "meaning": {
+      "vi": "khá giả; mức sống đầy đủ (tiểu khang)",
+      "en": "moderately prosperous; well-off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过多年努力，村里人过上了小康生活。",
+      "pinyin": "Jīngguò duōnián nǔlì, cūnlǐ rén guò shàng le xiǎokāng shēnghuó.",
+      "meaning": {
+        "vi": "Sau nhiều năm phấn đấu, người dân trong làng đã có cuộc sống khá giả.",
+        "en": "After years of hard work, the villagers are now living a moderately prosperous life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4447",
+    "hanzi": "效力",
+    "pinyin": "xiàolì",
+    "meaning": {
+      "vi": "hiệu lực; phục vụ, cống hiến sức lực",
+      "en": "effect; validity; to serve (a country or team)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份协议经双方签字后正式具有法律效力。",
+      "pinyin": "Zhè fèn xiéyì jīng shuāngfāng qiānzì hòu zhèngshì jùyǒu fǎlǜ xiàolì.",
+      "meaning": {
+        "vi": "Thỏa thuận này sau khi hai bên ký tên sẽ chính thức có hiệu lực pháp lý.",
+        "en": "Once signed by both parties, this agreement officially takes legal effect."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4448",
+    "hanzi": "消磨",
+    "pinyin": "xiāomó",
+    "meaning": {
+      "vi": "giết thời gian; bào mòn (ý chí, sức lực)",
+      "en": "to while away (time); to wear down (willpower or energy)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长途坐车时，我喜欢听音乐消磨时间。",
+      "pinyin": "Chángtú zuòchē shí, wǒ xǐhuan tīng yīnyuè xiāomó shíjiān.",
+      "meaning": {
+        "vi": "Khi đi xe đường dài, tôi thích nghe nhạc để giết thời gian.",
+        "en": "During long bus rides, I like to listen to music to pass the time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4449",
+    "hanzi": "小品",
+    "pinyin": "xiǎopǐn",
+    "meaning": {
+      "vi": "tiểu phẩm (hài, sân khấu); tác phẩm văn học ngắn",
+      "en": "short comic skit; short literary essay"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚会上的那个喜剧小品演得非常精彩。",
+      "pinyin": "Wǎnhuì shàng de nàge xǐjù xiǎopǐn yǎn de fēicháng jīngcǎi.",
+      "meaning": {
+        "vi": "Tiểu phẩm hài trong buổi gala đêm đó diễn rất xuất sắc.",
+        "en": "That comic skit at the evening gala was wonderfully performed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4450",
+    "hanzi": "消遣",
+    "pinyin": "xiāoqiǎn",
+    "meaning": {
+      "vi": "giải khuây; tiêu khiển",
+      "en": "to divert oneself; pastime; recreation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "退休后，下象棋成了爷爷最爱的消遣。",
+      "pinyin": "Tuìxiū hòu, xià xiàngqí chéng le yéye zuì ài de xiāoqiǎn.",
+      "meaning": {
+        "vi": "Sau khi nghỉ hưu, đánh cờ tướng trở thành thú giải khuây yêu thích nhất của ông nội.",
+        "en": "After retiring, playing Chinese chess became Grandpa's favorite pastime."
+      }
+    }
+  }
+]

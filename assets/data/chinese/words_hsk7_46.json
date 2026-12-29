@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2251",
+    "hanzi": "觉悟",
+    "pinyin": "juéwù",
+    "meaning": {
+      "vi": "giác ngộ; nhận thức; trình độ tư tưởng",
+      "en": "to awaken to the truth; awareness; consciousness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家对环保的觉悟越来越高。",
+      "pinyin": "Dàjiā duì huánbǎo de juéwù yuèláiyuè gāo.",
+      "meaning": {
+        "vi": "Nhận thức của mọi người về bảo vệ môi trường ngày càng cao.",
+        "en": "Everyone's awareness of environmental protection is growing higher."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2252",
+    "hanzi": "觉醒",
+    "pinyin": "juéxǐng",
+    "meaning": {
+      "vi": "thức tỉnh; tỉnh ngộ",
+      "en": "to awaken; to wake up (mentally or socially)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人们的健康意识正在逐渐觉醒。",
+      "pinyin": "Rénmen de jiànkāng yìshí zhèngzài zhújiàn juéxǐng.",
+      "meaning": {
+        "vi": "Ý thức về sức khỏe của mọi người đang dần thức tỉnh.",
+        "en": "People's awareness of health is gradually awakening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2253",
+    "hanzi": "决议",
+    "pinyin": "juéyì",
+    "meaning": {
+      "vi": "nghị quyết; quyết nghị",
+      "en": "resolution; formal decision"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "会议一致通过了这项决议。",
+      "pinyin": "Huìyì yízhì tōngguò le zhè xiàng juéyì.",
+      "meaning": {
+        "vi": "Cuộc họp đã nhất trí thông qua nghị quyết này.",
+        "en": "The meeting unanimously passed this resolution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2254",
+    "hanzi": "绝缘",
+    "pinyin": "juéyuán",
+    "meaning": {
+      "vi": "cách điện; cách biệt, không liên quan",
+      "en": "to insulate (from electricity); to be cut off from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种塑料是最好的绝缘材料。",
+      "pinyin": "Zhè zhǒng sùliào shì zuì hǎo de juéyuán cáiliào.",
+      "meaning": {
+        "vi": "Loại nhựa này là vật liệu cách điện tốt nhất.",
+        "en": "This kind of plastic is the best insulating material."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2255",
+    "hanzi": "抉择",
+    "pinyin": "juézé",
+    "meaning": {
+      "vi": "lựa chọn dứt khoát; quyết định lựa chọn",
+      "en": "to make a difficult choice; choice; decision"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业后他面临着人生的重要抉择。",
+      "pinyin": "Bìyè hòu tā miànlínzhe rénshēng de zhòngyào juézé.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp anh ấy đối mặt với lựa chọn quan trọng của cuộc đời.",
+        "en": "After graduating, he faced an important life choice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2256",
+    "hanzi": "角逐",
+    "pinyin": "juézhú",
+    "meaning": {
+      "vi": "tranh giành; tranh tài",
+      "en": "to compete fiercely; to contend for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几支队伍将激烈角逐冠军。",
+      "pinyin": "Jǐ zhī duìwu jiāng jīliè juézhú guànjūn.",
+      "meaning": {
+        "vi": "Mấy đội sẽ tranh tài quyết liệt để giành chức vô địch.",
+        "en": "Several teams will compete fiercely for the championship."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2257",
+    "hanzi": "居高不下",
+    "pinyin": "jūgāo búxià",
+    "meaning": {
+      "vi": "giữ ở mức cao không giảm",
+      "en": "to remain persistently high"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近机票价格一直居高不下。",
+      "pinyin": "Zuìjìn jīpiào jiàgé yìzhí jūgāo búxià.",
+      "meaning": {
+        "vi": "Gần đây giá vé máy bay cứ giữ ở mức cao mãi không giảm.",
+        "en": "Recently, airfare prices have remained persistently high."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2258",
+    "hanzi": "鞠躬",
+    "pinyin": "jūgōng",
+    "meaning": {
+      "vi": "cúi chào; khom người hành lễ",
+      "en": "to bow (in greeting or respect)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演出结束后演员向观众鞠躬。",
+      "pinyin": "Yǎnchū jiéshù hòu yǎnyuán xiàng guānzhòng jūgōng.",
+      "meaning": {
+        "vi": "Sau khi buổi biểu diễn kết thúc, các diễn viên cúi chào khán giả.",
+        "en": "After the show ended, the performers bowed to the audience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2259",
+    "hanzi": "聚焦",
+    "pinyin": "jùjiāo",
+    "meaning": {
+      "vi": "tập trung vào; lấy nét (quang học)",
+      "en": "to focus on; to focus (a lens)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次讨论主要聚焦环保问题。",
+      "pinyin": "Zhè cì tǎolùn zhǔyào jùjiāo huánbǎo wèntí.",
+      "meaning": {
+        "vi": "Buổi thảo luận lần này chủ yếu tập trung vào vấn đề bảo vệ môi trường.",
+        "en": "This discussion focuses mainly on environmental issues."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2260",
+    "hanzi": "聚精会神",
+    "pinyin": "jùjīng-huìshén",
+    "meaning": {
+      "vi": "tập trung cao độ; chăm chú hết mực",
+      "en": "with full concentration; completely absorbed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们都在聚精会神地听故事。",
+      "pinyin": "Háizimen dōu zài jùjīng-huìshén de tīng gùshi.",
+      "meaning": {
+        "vi": "Lũ trẻ đều đang chăm chú lắng nghe câu chuyện.",
+        "en": "The children are all listening to the story with full attention."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2261",
+    "hanzi": "咀嚼",
+    "pinyin": "jǔjué",
+    "meaning": {
+      "vi": "nhai; nghiền ngẫm (nghĩa bóng)",
+      "en": "to chew; to ruminate on; to mull over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "吃饭时要慢慢咀嚼食物。",
+      "pinyin": "Chīfàn shí yào mànmàn jǔjué shíwù.",
+      "meaning": {
+        "vi": "Khi ăn cơm cần nhai chậm thức ăn.",
+        "en": "When eating, you should chew your food slowly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2262",
+    "hanzi": "拘留",
+    "pinyin": "jūliú",
+    "meaning": {
+      "vi": "tạm giữ; câu lưu",
+      "en": "to detain; to hold in custody"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因酒后驾车被警方拘留了。",
+      "pinyin": "Tā yīn jiǔhòu jiàchē bèi jǐngfāng jūliú le.",
+      "meaning": {
+        "vi": "Anh ta bị cảnh sát tạm giữ vì lái xe sau khi uống rượu.",
+        "en": "He was detained by the police for drunk driving."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2263",
+    "hanzi": "剧目",
+    "pinyin": "jùmù",
+    "meaning": {
+      "vi": "tiết mục kịch; vở diễn",
+      "en": "repertoire; play; theatrical production"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "剧院下个月会上演几个经典剧目。",
+      "pinyin": "Jùyuàn xià gè yuè huì shàngyǎn jǐ gè jīngdiǎn jùmù.",
+      "meaning": {
+        "vi": "Tháng sau nhà hát sẽ công diễn vài vở kịch kinh điển.",
+        "en": "The theater will stage several classic plays next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2264",
+    "hanzi": "俊",
+    "pinyin": "jùn",
+    "meaning": {
+      "vi": "đẹp trai, tuấn tú; tài giỏi",
+      "en": "handsome; good-looking; talented"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这小伙子长得真俊，人也善良。",
+      "pinyin": "Zhè xiǎohuǒzi zhǎng de zhēn jùn, rén yě shànliáng.",
+      "meaning": {
+        "vi": "Chàng trai trẻ này trông thật tuấn tú, người lại tốt bụng.",
+        "en": "This young man is really handsome and kind-hearted as well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2265",
+    "hanzi": "均",
+    "pinyin": "jūn",
+    "meaning": {
+      "vi": "đều; bình quân; trung bình",
+      "en": "all; equally; average; balanced"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "本次考试的成绩均高于去年。",
+      "pinyin": "Běncì kǎoshì de chéngjì jūn gāoyú qùnián.",
+      "meaning": {
+        "vi": "Điểm thi lần này đều cao hơn năm ngoái.",
+        "en": "The scores for this exam are all higher than last year's."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2266",
+    "hanzi": "竣工",
+    "pinyin": "jùngōng",
+    "meaning": {
+      "vi": "hoàn công; hoàn thành công trình",
+      "en": "to complete a construction project"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那座新大桥将于年底竣工。",
+      "pinyin": "Nà zuò xīn dàqiáo jiāng yú niándǐ jùngōng.",
+      "meaning": {
+        "vi": "Cây cầu lớn mới đó sẽ hoàn công vào cuối năm.",
+        "en": "That new bridge is scheduled to be completed by the end of the year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2267",
+    "hanzi": "军官",
+    "pinyin": "jūnguān",
+    "meaning": {
+      "vi": "sĩ quan quân đội",
+      "en": "military officer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位年轻的军官非常负责任。",
+      "pinyin": "Zhè wèi niánqīng de jūnguān fēicháng fù zérèn.",
+      "meaning": {
+        "vi": "Vị sĩ quan trẻ tuổi này rất có trách nhiệm.",
+        "en": "This young military officer is very responsible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2268",
+    "hanzi": "均衡",
+    "pinyin": "jūnhéng",
+    "meaning": {
+      "vi": "cân bằng; đồng đều",
+      "en": "balanced; even; well-proportioned"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天的饮食一定要注意营养均衡。",
+      "pinyin": "Měitiān de yǐnshí yídìng yào zhùyì yíngyǎng jūnhéng.",
+      "meaning": {
+        "vi": "Ăn uống mỗi ngày nhất định phải chú ý cân bằng dinh dưỡng.",
+        "en": "You must pay attention to balanced nutrition in your daily diet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2269",
+    "hanzi": "军舰",
+    "pinyin": "jūnjiàn",
+    "meaning": {
+      "vi": "tàu chiến; chiến hạm",
+      "en": "warship; naval vessel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几艘军舰正在海面上航行。",
+      "pinyin": "Jǐ sōu jūnjiàn zhèngzài hǎimiàn shàng hángxíng.",
+      "meaning": {
+        "vi": "Mấy chiếc tàu chiến đang di chuyển trên mặt biển.",
+        "en": "Several warships are sailing across the sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2270",
+    "hanzi": "骏马",
+    "pinyin": "jùnmǎ",
+    "meaning": {
+      "vi": "ngựa tốt; ngựa quý chạy nhanh",
+      "en": "fine horse; steed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "草原上有几匹骏马在奔跑。",
+      "pinyin": "Cǎoyuán shàng yǒu jǐ pǐ jùnmǎ zài bēnpǎo.",
+      "meaning": {
+        "vi": "Trên thảo nguyên có mấy con tuấn mã đang phi nước đại.",
+        "en": "Several fine horses are galloping across the grassland."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2271",
+    "hanzi": "俊俏",
+    "pinyin": "jùnqiào",
+    "meaning": {
+      "vi": "xinh xắn; duyên dáng; tuấn tú",
+      "en": "pretty; charming; handsome"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那位姑娘眉眼长得十分俊俏。",
+      "pinyin": "Nà wèi gūniang méiyǎn zhǎng de shífēn jùnqiào.",
+      "meaning": {
+        "vi": "Cô gái ấy có đôi mắt và hàng mày rất xinh xắn.",
+        "en": "That young woman has very pretty features."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2272",
+    "hanzi": "军事",
+    "pinyin": "jūnshì",
+    "meaning": {
+      "vi": "quân sự",
+      "en": "military affairs; military"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他对历史和军事很感兴趣。",
+      "pinyin": "Tā duì lìshǐ hé jūnshì hěn gǎn xìngqù.",
+      "meaning": {
+        "vi": "Anh ấy rất hứng thú với lịch sử và quân sự.",
+        "en": "He is very interested in history and military affairs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2273",
+    "hanzi": "君子",
+    "pinyin": "jūnzǐ",
+    "meaning": {
+      "vi": "người quân tử; người có đạo đức",
+      "en": "gentleman; person of noble character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "真正的君子懂得尊重别人。",
+      "pinyin": "Zhēnzhèng de jūnzǐ dǒngde zūnzhòng biérén.",
+      "meaning": {
+        "vi": "Người quân tử thực sự biết tôn trọng người khác.",
+        "en": "A true gentleman knows how to respect others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2274",
+    "hanzi": "举棋不定",
+    "pinyin": "jǔqí-búdìng",
+    "meaning": {
+      "vi": "do dự; chần chừ không quyết đoán",
+      "en": "to hesitate; to be indecisive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对两个好机会，他一时举棋不定。",
+      "pinyin": "Miànduì liǎng gè hǎo jīhuì, tā yìshí jǔqí-búdìng.",
+      "meaning": {
+        "vi": "Đứng trước hai cơ hội tốt, nhất thời anh ấy do dự không biết chọn bên nào.",
+        "en": "Facing two good opportunities, he hesitated and couldn't decide."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2275",
+    "hanzi": "剧情",
+    "pinyin": "jùqíng",
+    "meaning": {
+      "vi": "cốt truyện (phim hoặc kịch)",
+      "en": "plot; storyline"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的剧情非常吸引人。",
+      "pinyin": "Zhè bù diànyǐng de jùqíng fēicháng xīyǐn rén.",
+      "meaning": {
+        "vi": "Cốt truyện của bộ phim này rất hấp dẫn.",
+        "en": "The plot of this movie is very engaging."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2276",
+    "hanzi": "巨人",
+    "pinyin": "jùrén",
+    "meaning": {
+      "vi": "người khổng lồ; nhân vật vĩ đại; ông lớn",
+      "en": "giant; colossus"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "故事里住着一个善良的巨人。",
+      "pinyin": "Gùshi lǐ zhùzhe yígè shànliáng de jùrén.",
+      "meaning": {
+        "vi": "Trong câu chuyện có một người khổng lồ tốt bụng.",
+        "en": "In the story, there lives a kind-hearted giant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2277",
+    "hanzi": "沮丧",
+    "pinyin": "jǔsàng",
+    "meaning": {
+      "vi": "chán nản; thất vọng; nản lòng",
+      "en": "depressed; discouraged; dejected"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "考试没考好，他感到非常沮丧。",
+      "pinyin": "Kǎoshì méi kǎohǎo, tā gǎndào fēicháng jǔsàng.",
+      "meaning": {
+        "vi": "Thi không tốt nên cậu ấy cảm thấy rất chán nản.",
+        "en": "He didn't do well on the exam and felt very discouraged."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2278",
+    "hanzi": "局势",
+    "pinyin": "júshì",
+    "meaning": {
+      "vi": "cục diện; tình hình; thời thế",
+      "en": "situation; state of affairs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地局势最近变得紧张起来。",
+      "pinyin": "Dāngdì júshì zuìjìn biànde jǐnzhāng qǐlái.",
+      "meaning": {
+        "vi": "Tình hình địa phương gần đây trở nên căng thẳng.",
+        "en": "The local situation has recently grown tense."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2279",
+    "hanzi": "举世瞩目",
+    "pinyin": "jǔshì-zhǔmù",
+    "meaning": {
+      "vi": "được cả thế giới chú ý",
+      "en": "to attract worldwide attention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项工程取得了举世瞩目的成就。",
+      "pinyin": "Zhè xiàng gōngchéng qǔdé le jǔshì-zhǔmù de chéngjiù.",
+      "meaning": {
+        "vi": "Công trình này đã đạt được những thành tựu được cả thế giới chú ý.",
+        "en": "This project has achieved results that draw worldwide attention."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2280",
+    "hanzi": "拘束",
+    "pinyin": "jūshù",
+    "meaning": {
+      "vi": "gò bó; ngại ngùng; ràng buộc",
+      "en": "constrained; awkward; to restrain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "到了这里就像回家一样，别拘束。",
+      "pinyin": "Dào le zhèlǐ jiù xiàng huíjiā yíyàng, bié jūshù.",
+      "meaning": {
+        "vi": "Đến đây cứ coi như ở nhà nhé, đừng ngại ngùng.",
+        "en": "Make yourself at home here; don't feel constrained."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2281",
+    "hanzi": "巨头",
+    "pinyin": "jùtóu",
+    "meaning": {
+      "vi": "tập đoàn lớn; ông lớn trong ngành",
+      "en": "giant; tycoon; major player (in an industry)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两家公司都是科技巨头。",
+      "pinyin": "Zhè liǎng jiā gōngsī dōu shì kējì jùtóu.",
+      "meaning": {
+        "vi": "Hai công ty này đều là những ông lớn ngành công nghệ.",
+        "en": "Both of these companies are tech giants."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2282",
+    "hanzi": "据悉",
+    "pinyin": "jùxī",
+    "meaning": {
+      "vi": "được biết rằng; theo nguồn tin",
+      "en": "it is reported that; according to reports"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "据悉，他下周就会回国工作。",
+      "pinyin": "Jùxī, tā xià zhōu jiù huì huíguó gōngzuò.",
+      "meaning": {
+        "vi": "Được biết tuần sau anh ấy sẽ về nước làm việc.",
+        "en": "It is reported that he will return home to work next week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2283",
+    "hanzi": "举一反三",
+    "pinyin": "jǔyī-fǎnsān",
+    "meaning": {
+      "vi": "suy một ra ba; biết vận dụng linh hoạt",
+      "en": "to draw inferences from one example"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师鼓励我们学会举一反三。",
+      "pinyin": "Lǎoshī gǔlì wǒmen xuéhuì jǔyī-fǎnsān.",
+      "meaning": {
+        "vi": "Cô giáo khuyến khích chúng tôi học cách suy một ra ba.",
+        "en": "The teacher encourages us to learn how to generalize from one example."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2284",
+    "hanzi": "居于",
+    "pinyin": "jūyú",
+    "meaning": {
+      "vi": "ở vị trí; nằm ở; chiếm giữ vị trí",
+      "en": "to rank at; to occupy a position"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家商店的销量居于全市首位。",
+      "pinyin": "Zhè jiā shāngdiàn de xiāoliàng jūyú quánshì shǒuwèi.",
+      "meaning": {
+        "vi": "Doanh số của cửa hàng này đứng đầu toàn thành phố.",
+        "en": "This store's sales rank first in the entire city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2285",
+    "hanzi": "举止",
+    "pinyin": "jǔzhǐ",
+    "meaning": {
+      "vi": "cử chỉ; hành vi; tác phong",
+      "en": "bearing; manner; demeanor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她说话温和，举止十分得体。",
+      "pinyin": "Tā shuōhuà wēnhé, jǔzhǐ shífēn détǐ.",
+      "meaning": {
+        "vi": "Cô ấy nói năng nhẹ nhàng, cử chỉ rất chừng mực.",
+        "en": "She speaks gently and conducts herself very gracefully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2286",
+    "hanzi": "举重",
+    "pinyin": "jǔzhòng",
+    "meaning": {
+      "vi": "môn cử tạ",
+      "en": "weightlifting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥从小就喜欢看举重比赛。",
+      "pinyin": "Gēge cóngxiǎo jiù xǐhuan kàn jǔzhòng bǐsài.",
+      "meaning": {
+        "vi": "Anh trai từ nhỏ đã thích xem thi đấu cử tạ.",
+        "en": "My older brother has liked watching weightlifting matches since he was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2287",
+    "hanzi": "举足轻重",
+    "pinyin": "jǔzú-qīngzhòng",
+    "meaning": {
+      "vi": "có vai trò then chốt; cực kỳ quan trọng",
+      "en": "to play a decisive role; pivotal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在团队里起着举足轻重的作用。",
+      "pinyin": "Tā zài tuánduì lǐ qǐzhe jǔzú-qīngzhòng de zuòyòng.",
+      "meaning": {
+        "vi": "Anh ấy giữ vai trò then chốt trong nhóm.",
+        "en": "He plays a pivotal role on the team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2288",
+    "hanzi": "卡车",
+    "pinyin": "kǎchē",
+    "meaning": {
+      "vi": "xe tải",
+      "en": "truck; lorry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一辆大卡车停在路口。",
+      "pinyin": "Yíliàng dà kǎchē tíng zài lùkǒu.",
+      "meaning": {
+        "vi": "Một chiếc xe tải lớn đang đỗ ở ngã tư.",
+        "en": "A big truck is parked at the intersection."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2289",
+    "hanzi": "开办",
+    "pinyin": "kāibàn",
+    "meaning": {
+      "vi": "mở ra; thành lập (cơ sở hoặc hoạt động)",
+      "en": "to open; to set up; to run (a business or school)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "村里今年新开办了一所幼儿园。",
+      "pinyin": "Cūn lǐ jīnnián xīn kāibàn le yìsuǒ yòu'éryuán.",
+      "meaning": {
+        "vi": "Năm nay trong làng mới mở thêm một trường mẫu giáo.",
+        "en": "A new kindergarten opened in the village this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2290",
+    "hanzi": "开采",
+    "pinyin": "kāicǎi",
+    "meaning": {
+      "vi": "khai thác (tài nguyên khoáng sản, dầu mỏ)",
+      "en": "to mine; to extract (natural resources)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片海域正在计划开采石油。",
+      "pinyin": "Zhè piàn hǎiyù zhèngzài jìhuà kāicǎi shíyóu.",
+      "meaning": {
+        "vi": "Vùng biển này đang có kế hoạch khai thác dầu mỏ.",
+        "en": "There are plans to extract oil in this sea area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2291",
+    "hanzi": "开场",
+    "pinyin": "kāichǎng",
+    "meaning": {
+      "vi": "mở màn; bắt đầu (chương trình, trận đấu)",
+      "en": "to begin; to open (a show or event)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚会八点正式开场，别迟到。",
+      "pinyin": "Wǎnhuì bā diǎn zhèngshì kāichǎng, bié chídào.",
+      "meaning": {
+        "vi": "Đêm hội chính thức mở màn lúc tám giờ, đừng đến muộn nhé.",
+        "en": "The evening show officially opens at eight; don't be late."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2292",
+    "hanzi": "开场白",
+    "pinyin": "kāichǎngbái",
+    "meaning": {
+      "vi": "lời mở đầu; lời dẫn mở màn",
+      "en": "opening remarks; prologue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "主持人的开场白幽默又简短。",
+      "pinyin": "Zhǔchírén de kāichǎngbái yōumò yòu jiǎnduǎn.",
+      "meaning": {
+        "vi": "Lời mở đầu của người dẫn chương trình vừa hài hước vừa ngắn gọn.",
+        "en": "The host's opening remarks were short and humorous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2293",
+    "hanzi": "开除",
+    "pinyin": "kāichú",
+    "meaning": {
+      "vi": "đuổi việc; đuổi học; khai trừ",
+      "en": "to dismiss; to expel; to fire"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因为严重违反规定被开除了。",
+      "pinyin": "Tā yīnwèi yánzhòng wéifǎn guīdìng bèi kāichú le.",
+      "meaning": {
+        "vi": "Anh ta bị sa thải vì vi phạm nghiêm trọng quy định.",
+        "en": "He was dismissed for seriously violating the rules."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2294",
+    "hanzi": "开动",
+    "pinyin": "kāidòng",
+    "meaning": {
+      "vi": "khởi động; bắt đầu vận hành; vận động",
+      "en": "to start up; to set in motion; to use (one's brain)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家遇到难题要多开动脑筋。",
+      "pinyin": "Dàjiā yùdào nántí yào duō kāidòng nǎojīn.",
+      "meaning": {
+        "vi": "Khi gặp câu hỏi khó mọi người cần động não nhiều hơn.",
+        "en": "When facing a tough problem, everyone needs to use their head."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2295",
+    "hanzi": "开发区",
+    "pinyin": "kāifāqū",
+    "meaning": {
+      "vi": "khu phát triển (khu công nghiệp, khu kinh tế)",
+      "en": "development zone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸的公司搬到了经济开发区。",
+      "pinyin": "Bàba de gōngsī bāndào le jīngjì kāifāqū.",
+      "meaning": {
+        "vi": "Công ty của bố đã chuyển đến khu phát triển kinh tế.",
+        "en": "My dad's company moved to the economic development zone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2296",
+    "hanzi": "开发商",
+    "pinyin": "kāifāshāng",
+    "meaning": {
+      "vi": "chủ đầu tư; nhà phát triển bất động sản",
+      "en": "real estate developer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开发商承诺年底前交房。",
+      "pinyin": "Kāifāshāng chéngnuò niándǐ qián jiāofáng.",
+      "meaning": {
+        "vi": "Chủ đầu tư cam kết bàn giao nhà trước cuối năm.",
+        "en": "The developer promised to hand over the apartments before year-end."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2297",
+    "hanzi": "开工",
+    "pinyin": "kāigōng",
+    "meaning": {
+      "vi": "khởi công; bắt đầu thi công; bắt đầu làm việc",
+      "en": "to start construction; to begin work"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条地铁线将在下个月开工。",
+      "pinyin": "Zhè tiáo dìtiěxiàn jiāng zài xià gè yuè kāigōng.",
+      "meaning": {
+        "vi": "Tuyến tàu điện ngầm này sẽ khởi công vào tháng sau.",
+        "en": "Construction on this subway line will begin next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2298",
+    "hanzi": "开垦",
+    "pinyin": "kāikěn",
+    "meaning": {
+      "vi": "khai khẩn; khai hoang",
+      "en": "to reclaim (wasteland); to cultivate virgin land"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人们当年开垦了这片荒地。",
+      "pinyin": "Lǎorénmen dāngnián kāikěn le zhè piàn huāngdì.",
+      "meaning": {
+        "vi": "Những người lớn tuổi năm xưa đã khai hoang mảnh đất này.",
+        "en": "The older generation reclaimed this wasteland back in those years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2299",
+    "hanzi": "开阔",
+    "pinyin": "kāikuò",
+    "meaning": {
+      "vi": "rộng rãi, thoáng đãng; mở rộng (tầm nhìn, tư duy)",
+      "en": "wide; open; to broaden (one's mind or view)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "站在山顶上，视野非常开阔。",
+      "pinyin": "Zhàn zài shāndǐng shàng, shìyě fēicháng kāikuò.",
+      "meaning": {
+        "vi": "Đứng trên đỉnh núi, tầm nhìn rất rộng mở.",
+        "en": "Standing on top of the mountain, the view is wide open."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2300",
+    "hanzi": "开朗",
+    "pinyin": "kāilǎng",
+    "meaning": {
+      "vi": "vui vẻ; cởi mở; lạc quan",
+      "en": "cheerful; outgoing; optimistic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妹妹性格开朗，很容易交朋友。",
+      "pinyin": "Mèimei xìnggé kāilǎng, hěn róngyì jiāo péngyou.",
+      "meaning": {
+        "vi": "Em gái tính tình cởi mở, rất dễ kết bạn.",
+        "en": "My younger sister has an outgoing personality and makes friends easily."
+      }
+    }
+  }
+]
