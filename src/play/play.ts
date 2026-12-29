@@ -27,6 +27,8 @@ export interface Step {
   who: Who;
   /** Who speaks now, when it is none of the five. */
   name?: () => Both | null;
+  /** What the kind of test is called here, when its own name does not fit the story. */
+  label?: Both;
   /** Help text. A function when it depends on what happened. */
   say?: Both | (() => Both);
   /** The Chinese this step is about: heard at the start when hear is set, shown when it is solved. */

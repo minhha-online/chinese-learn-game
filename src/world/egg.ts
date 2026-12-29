@@ -108,6 +108,8 @@ function model(k: string): THREE.Group {
   return g;
 }
 
+/** What can be seen only at the end. */
+export const reveal = { yolk: false };
 /** The sentence the player is building, on a wide scroll. □ is a place still open. */
 export const banner: { text: string | null; x: number; y: number; z: number } = { text: null, x: 0, y: 4, z: -2.6 };
 const scroll = document.createElement('canvas'); scroll.width = 1280; scroll.height = 250;
@@ -152,7 +154,7 @@ function build(): EggPlace {
   for (let x = -6.4; x <= 2.6; x += 1.2) solids.push([x, -7, .6]); for (const z of [-6.4, -5.4, -4.6]) solids.push([2.7, z, .3], [-6.6, z, .3]); solids.push([-5.6, -6.3, .8], [7.1, -5.7, 1.1], [TABLE[0], TABLE[1], 1], [CHAIR[0], CHAIR[1], .55]);
 
   const family = Object.fromEntries(KINS.map(k => { const f = live(kin(k)); root.add(f); return [k, f]; })) as Record<Kin, THREE.Group>;
-  // Seen from the first moment by those who look closely: a spot of yolk on Dad's moustache.
+  // A spot of yolk on Dad's moustache, seen only once he has owned up: nobody should know him without reading.
   const yolk = live(M((family.ba.userData.j as Loose).head, ball(.042, 10), mat(0xffc21a, { glow: .35 }), .13, .15, .375, 0, 0, 0, [1.3, .8, .6])); yolk.castShadow = false;
   const beasts = { cat: cat(), dog: dog(), hen: hen() }; for (const o of Object.values(beasts)) root.add(o);
   const paper = scrollModel(); root.add(paper);
@@ -175,7 +177,7 @@ function build(): EggPlace {
         head.rotation.set(a.mood === 'sad' ? .5 : a.mood === 'nap' ? .55 : says ? Math.sin(t * 15) * .16 : Math.sin(t * 1.4 + n) * .05, Math.sin(t * .9 + n) * .18, a.mood === 'think' ? .35 : a.mood === 'angry' ? Math.sin(t * 26) * .12 : 0);
         tail.rotation.set(0, Math.sin(t * (k === 'dog' ? 11 : 2.2)) * (k === 'dog' ? .5 : .25), 0);
       }
-      paper.visible = banner.text !== null; if (banner.text !== null) { write(banner.text); paper.position.set(banner.x, banner.y + Math.sin(t * 1.6) * .03, banner.z); }
+      yolk.visible = reveal.yolk; paper.visible = banner.text !== null; if (banner.text !== null) { write(banner.text); paper.position.set(banner.x, banner.y + Math.sin(t * 1.6) * .03, banner.z); }
       for (const o of made.values()) o.visible = false;
       for (const [k, at] of stuff) { const o = model(k); o.visible = true; o.position.set(at.x, at.y ?? 0, at.z); o.rotation.set(at.tilt ?? 0, at.r ?? 0, 0); o.scale.setScalar(at.size ?? 1); }
     },

@@ -18,7 +18,7 @@ import { showNotes, type Note } from '../play/notes';
 import { setTitles } from '../play/panel';
 import { V, addSteps, g, me, missed, nextRound, paint, q, rng, save, solved, step, store, to, type Focus, type Step, type Target } from '../play/play';
 import { bar } from '../world/cloud';
-import { CHAIR, PLACES, SEAT, TABLE, TOP, YARD_AT, banner, clearHouse, folk, house, show, stuff, voice, type Body, type Mood, type Thing } from '../world/egg';
+import { CHAIR, PLACES, SEAT, TABLE, TOP, YARD_AT, banner, clearHouse, folk, house, reveal, show, stuff, voice, type Body, type Mood, type Thing } from '../world/egg';
 import { burst, clearProps, glyphs, putBoard, putGlyph, setSky, showPlace } from '../world/scene';
 
 /** The words of the two chapters. */
@@ -62,7 +62,7 @@ const parts: Part[] = [], byId = new Map<string, Part>();
 function add(p: Part): void {
   const { enter, onSolved } = p.step;
   p.step.enter = () => {
-    waiting = []; carded = false; big = null; speaker = null; settle(); goal = { ...MORNING, ...p.begin };
+    waiting = []; carded = false; big = null; speaker = null; reveal.yolk = ['ea_truth', 'ea_ten', 'ea_end'].includes(p.id); settle(); goal = { ...MORNING, ...p.begin };
     if (!inside || restoring) { inside = true; now = { ...goal }; showPlace(house()); standAt(0, 6.4, Math.PI); }
     restoring = false;
     save.at.egg = p.id; save.at.here = 'egg'; store();
@@ -81,7 +81,7 @@ const homeButton: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest
 // ---- The suspects and the notebook ---------------------------------------------------------------------------------------
 const NAME: Record<Suspect, Both> = { pigsy: V('Bát Giới', 'Pigsy'), cat: V('Con mèo', 'The cat'), dog: V('Con chó', 'The dog'), dad: V('Bố', 'Dad') };
 const BODY: Record<Suspect, Body> = { pigsy: 'pigsy', cat: 'cat', dog: 'dog', dad: 'ba' };
-const nameNow = (): Both | null => speaker && NAME[speaker];
+const nameNow = (): Both | null => q.note && !q.done && speaker ? NAME[speaker] : null;
 const TITLE = V('Sổ tay: họ đã nói gì', 'Notebook: what they said');
 /** The clues found so far, kept in the save, so the player can leave in the middle of the questioning. */
 const found = (): string[] => (save.at.egg_clues ?? '').split(' ').filter(Boolean);
@@ -93,7 +93,7 @@ function drawNotes(): void {
   const open = inside && !!byId.get(q.id)?.notes && g.scene === 'play', got = clueIds(), all = q.id === 'ea_accuse';
   // The buns he has say less than the buns he ate: one line for Pigsy is enough.
   const list: Note[] | null = open ? [...CLUES.first, ...CLUES.second].filter(c => (all || got.includes(c.id)) && !(c.id === 'buns' && (all || got.includes('ate')))).map(c => ({ id: c.id, who: NAME[c.who], zh: lineOf(lineOfClue(c)) })) : null;
-  showNotes(TITLE, list?.length ? list : null, n => { say(n.zh); if (!q.done) { const a = about(n.zh); if (a) { q.note = { text: V(a.mean.vi, a.mean.en), word: n.zh, x: me.x, z: me.z, reach: .5 }; speaker = [...CLUES.first, ...CLUES.second].find(c => c.id === n.id)!.who; paint(); } } }, fresh);
+  showNotes(TITLE, list?.length ? list : null, n => { say(n.zh); if (!q.done) { const a = about(n.zh); if (a) { q.note = { text: V('Trong sổ tay của bạn.', 'From your notebook.'), word: n.zh, x: me.x, z: me.z, reach: .5 }; q.msg = null; speaker = [...CLUES.first, ...CLUES.second].find(c => c.id === n.id)!.who; paint(); } } }, fresh, !!banner.text?.endsWith('？'));
 }
 
 /** The house on the morning after: everyone in their place. */
@@ -111,14 +111,21 @@ const phrase = (text: string, x = 0, z = -2.6): void => { Object.assign(banner, 
 /** Seconds something silly is watched before the boards come back. */
 const SHOW = 3.2;
 
+const REDO = V('Xếp lại', 'Start over');
+
 /** slots: the boards, one row after the other. want: every sentence that is right. slip: the words a wrong one used wrongly; none: it
- *  was good Chinese, so nothing is counted. */
-interface Errand { slots: readonly (readonly string[])[]; want: string[][]; line: (got: string[]) => string; say: Both; does: (got: string[], right: boolean) => void; gag: (got: string[]) => Both; slip: (got: string[]) => string[]; said?: Both }
+ *  was good Chinese, so nothing is counted. look: what is shown alone before the boards of this round come. */
+interface Errand { slots: readonly (readonly string[])[]; want: string[][]; line: (got: string[]) => string; say: Both; does: (got: string[], right: boolean) => void; gag: (got: string[]) => Both; slip: (got: string[]) => string[]; said?: Both; look?: Focus }
 /** Do As I Say (T6), with more than one right way to say it. */
 function orders(o: { who: Step['who']; words: string[]; rounds: Errand[]; next: string; after: Both }): Step {
-  let r = 0, got: string[] = [], choices: string[] = [], still = false;
+  let r = 0, got: string[] = [], choices: string[] = [], still = false, look: Focus | null = null;
   const lay = (): void => { clearProps(); q.gone = []; choices = shuffle(o.rounds[r].slots[got.length], rng); choices.forEach((ch, i) => putBoard(i, { hz: ch }, X(i, choices.length), Z - .7, X(i, choices.length), 9)); phrase(got.join('') + '□'.repeat(o.rounds[r].slots.length - got.length)); };
   const again = (): void => { got = []; still = false; settle(); o.rounds[r].does([], false); lay(); start(craft); };
+  /** The next round. What must be seen first stands there alone for a moment. */
+  const open = (): void => {
+    const e = o.rounds[r]; if (!e.look) { again(); return; }
+    got = []; still = true; look = e.look; settle(); e.does([], false); place(-5.4, -.6); paint(); later(SHOW, () => { look = null; again(); });
+  };
   const obey = (right: boolean): void => { clearProps(); place(-5.4, -.6); o.rounds[r].does(got, right); phrase(got.join('')); };
   const target = (ch: string, i: number): Target => {
     const e = o.rounds[r], all = [...got, ch], fits = e.want.some(w => all.every((x, k) => x === w[k])), at = { x: X(i, choices.length), z: Z, reach: 1.25, y: 3.4, id: ch, button: V('Chọn chữ này', 'Take this one'), poor: !fits };
@@ -126,14 +133,15 @@ function orders(o: { who: Step['who']; words: string[]; rounds: Errand[]; next: 
     if (fits) return { ...at, act: () => {
       got = all; obey(true); const line = e.line(got);
       if (r === o.rounds.length - 1) { solved(line); return; }
-      still = true; nextRound(e.said ?? V('Đúng y như bạn nói! Tiếp nào.', 'Just as you said! Next one.')); say(line); q.t = -SHOW; later(SHOW, () => { r++; again(); });
+      still = true; nextRound(e.said ?? V('Đúng y như bạn nói! Tiếp nào.', 'Just as you said! Next one.')); say(line); q.t = -SHOW; later(SHOW, () => { r++; open(); });
     } };
     return { ...at, act: () => { const text = e.gag(all), words = e.slip(all); if (words.length) missed(text, undefined, words); else { q.msg = text; sfx.thud(); } got = all; still = true; obey(false); paint(); later(SHOW, again); } };
   };
   return {
-    who: o.who, kind: 'T6', words: o.words, next: o.next, after: o.after, apart: true, max: 4, at: () => ({ x: 0, z: 0 }), watch: () => still || q.done ? ROOM : ROW(choices.length),
+    who: o.who, name: nameNow, kind: 'T6', words: o.words, next: o.next, after: o.after, apart: true, max: 4, at: () => ({ x: 0, z: 0 }), watch: () => look ?? (still || q.done ? ROOM : ROW(choices.length)),
+    buttons: () => got.length && !still && !q.done ? [{ text: REDO, key: 'R', press: () => { again(); paint(); } }] : [],
     say: () => { const s = o.rounds[r].say, zh = got.join(''); return zh && !still ? V(`${s.vi} Bạn đang nói: ${zh}...`, `${s.en} You are saying: ${zh}...`) : s; },
-    enter: () => { r = 0; again(); }, go: () => still ? [] : choices.map(target),
+    enter: () => { r = 0; look = null; open(); }, go: () => still ? [] : choices.map(target),
   };
 }
 
@@ -141,11 +149,11 @@ function orders(o: { who: Step['who']; words: string[]; rounds: Errand[]; next: 
 /** What people do beside what they say. Never what it means. */
 const ASIDE: Record<string, Both> = {
   eg_a_two: V('Hắn chìa tay ra. Đếm xem!', 'He holds out his hands. Count them!'), eg_a_no2: V('Hắn chìa tay ra: chỉ có bánh bao.', 'He holds out his hands: nothing but buns.'),
-  eg_a_one: V('Con chó đẩy cái bánh ra khoe. Ai cho nó thế?', 'The dog pushes it forward to show you. Who gave it that?'), eg_a_cup: V('Bố đứng sát vào cái ghế hơn một chút.', 'Dad moves a little closer to the chair.'),
+  eg_a_one: V('Con chó đẩy cái bánh ra khoe. Ai cho nó thế?', 'The dog pushes it forward to show you. Who gave it that?'), eg_a_cup: V('Cái cốc ấy ở trên ghế.', 'That cup is on the chair.'),
   eg_a_havenot: V('Tay không, chẳng có quả trứng nào.', 'Empty hands, and no egg.'), eg_a_pighas: V('Bát Giới kêu oai oái: “Ta á? Đâu nào?”', 'Pigsy squeals: “Me? Where?”'),
   eg_cup_thing: V('Con mèo liếm chân, không nói thêm.', 'The cat licks its paw, and says no more.'), eg_a_loves: V('Mắt sáng lên long lanh.', 'What a sparkle in those eyes.'),
   eg_a_nobody: V('Cả nhà lùi lại một bước. Hỏi gì mà ghê thế!', 'Everyone takes a step back. What a question!'), eg_a_sawpig: V('Con chó hất mũi về phía mấy cái lá gói bánh ngoài sân.', 'The dog points its nose at the bun leaves in the yard.'),
-  eg_a_sawdad: V('Con mèo nhìn lên trần nhà. Mèo thức cả đêm mà.', 'The cat looks at the ceiling. Cats are up all night.'), eg_a_tea: V('Bố lấy tay che miệng cốc.', 'Dad covers the cup with his hand.'),
+  eg_a_sawdad: V('Con mèo nhìn lên trần nhà. Mèo thức cả đêm mà.', 'The cat looks at the ceiling. Cats are up all night.'), eg_a_tea: V('Từ đây không nhìn được vào trong cốc.', 'You cannot see into the cup from here.'),
   eg_a_secret: V('Muốn mèo nói thì phải hỏi đúng câu.', 'To make a cat talk, ask it the right question.'), eg_a_empty: V('Cái cốc bé tí thế kia, ai chui cho lọt?', 'Who would fit into such a small cup?'),
   eg_a_pigate: V('Bố chỉ thẳng vào Bát Giới. Bát Giới há hốc mồm.', 'Dad points straight at Pigsy. Pigsy’s jaw drops.'), eg_a_ate2: V('Hắn xoa bụng, hơi đỏ mặt.', 'He pats his belly and blushes a little.'),
 };
@@ -156,33 +164,37 @@ function gag(kind: string, [who, verb, what]: string[]): Both {
   if (kind === 'place') return what === '鸡蛋' ? V(`${zh}: “ở quả trứng”?! Bát Giới cố ngồi lên một quả trứng và lăn quay ra đất. Sau 在 phải là một nơi chốn.`, `${zh}: “at egg”?! Pigsy tries to sit on an egg and rolls over. After 在 comes a place.`) : V(`${zh}: “ở cái gì”?! Bát Giới nhìn xuống: “Ta ở trong... quần áo của ta.” 在 cần một nơi chốn: hỏi 哪儿.`, `${zh}: “at what”?! Pigsy looks down: “I am in... my clothes.” 在 wants a place: ask with 哪儿.`);
   if (kind === 'where') return V(`${zh}: “có ở đâu”?! Bát Giới lộn hết túi ra tìm một cái “ở đâu”. 哪儿 đi với 在.`, `${zh}: “has where”?! Pigsy turns out his pockets, looking for a “where”. 哪儿 goes with 在.`);
   if (kind === 'inside') return V(`${zh}: “trong cốc” mà cũng biết ${verb.startsWith('看') ? 'nhìn' : 'ăn'} à? Bát Giới cố chui đầu vào cốc để thử, và mắc kẹt. Nơi chốn thì chỉ 有 thôi.`, `${zh}: can “in the cup” ${verb.startsWith('看') ? 'see' : 'eat'}? Pigsy tries it with his head in a cup, and gets stuck. A place only 有, has.`);
-  if (kind === 'double') { const w = [what, who].find(x => ['谁', '什么', '哪儿'].includes(x))!; return V(`Hỏi hai lần một lúc! Bát Giới chóng mặt ngã ngồi. ${w} đã là câu hỏi rồi, không cần thêm 吗.`, `Two questions at once! Pigsy gets dizzy and sits down. ${w} asks already, so it needs no 吗.`); }
+  if (kind === 'double') return who === '谁' ? V('Hỏi hai lần một lúc! Bát Giới chóng mặt ngã ngồi. Câu bắt đầu bằng 谁 đã là câu hỏi rồi, bỏ 吗 đi.', 'Two questions at once! Pigsy gets dizzy and sits down. A sentence that begins with 谁 asks already: leave 吗 out.') : V('Hỏi hai lần một lúc! Bát Giới chóng mặt ngã ngồi. 哪儿 đã là câu hỏi rồi, bỏ 吗 đi.', 'Two questions at once! Pigsy gets dizzy and sits down. 哪儿 asks already: leave 吗 out.');
+  if (kind === 'any') {
+    const one = what === '谁', gi = one ? 'ai' : 'gì', any = one ? 'anyone' : 'anything', [vi, en] = who === '杯子里' ? [`trong cốc có ${gi} không?`, `is there ${any} in the cup?`] : verb === '有' ? [`bạn có ${gi} không?`, `do you have ${any}?`] : verb === '看见了' ? [`bạn có nhìn thấy ${gi} không?`, `did you see ${any}?`] : verb === '吃了' ? [`bạn đã ăn ${gi} chưa?`, `did you eat ${any}?`] : [`bạn có ăn ${gi} không?`, `do you eat ${any}?`];
+    return V(`${zh}吗: câu này đúng, nhưng nghĩa là “${vi}”, chỉ để trả lời có hay không. Muốn hỏi “${one ? 'ai' : 'cái gì'}” thì bỏ 吗 đi.`, `${zh}吗: good Chinese, but it means “${en}”, a yes-or-no question. To ask “${one ? 'who' : 'what'}”, leave 吗 out.`);
+  }
   if (kind === 'tell') return who === '杯子里' ? V(`Bạn vừa nói: “Trong cốc có trứng.” Cả nhà gật gù: “Ồ, thế à?” Đó là kể, chưa phải hỏi. Thêm 吗 vào cuối!`, 'You just said: “There is an egg in the cup.” Everyone nods: “Oh, is there?” That tells, it does not ask. Add 吗 at the end!') : V(`${zh}: bạn KỂ chứ chưa HỎI! Bát Giới sờ khắp người: “Ta á? Thật à? Lúc nào?” Thêm 吗 vào cuối để hỏi.`, `${zh}: you TOLD him, you did not ask! Pigsy pats himself all over: “I did? Really? When?” Add 吗 at the end to ask.`);
   if (who === '鸡蛋') return what === '鸡蛋' ? V('Trong trứng có trứng? Con gà mái ngoài sân tự hào ngẩng cao đầu.', 'An egg that has an egg? The hen in the yard looks very proud.') : V('Quả trứng thì có gì? Bát Giới đáp ngay: “Có vị ngon!” Đúng ngữ pháp, nhưng chẳng giúp được gì.', 'What does an egg have? “A good taste!” says Pigsy. Good Chinese, but no help at all.');
-  if (verb === '有') return V('“Ai có ai?” Con mèo đáp: “Tôi có tất cả các người.” Đúng ngữ pháp, nhưng chẳng ai hiểu để làm gì.', '“Who has whom?” The cat says: “I have you all.” Good Chinese, but what is it good for?');
+  if (verb === '有') return V(`“${who === '你' ? 'Bạn' : 'Ai'} có ai?” Con mèo đáp: “Tôi có tất cả các người.” Đúng ngữ pháp, nhưng chẳng ai hiểu để làm gì.`, `“${who === '你' ? 'Whom do you have' : 'Who has whom'}?” The cat says: “I have you all.” Good Chinese, but what is it good for?`);
   return V('“Ăn thịt ai?!” Cả nhà nhìn nhau rồi cùng nhìn con mèo. Đúng ngữ pháp, nhưng nghe sợ quá!', '“Eat whom?!” They look at each other, then all look at the cat. Good Chinese, but how scary!');
 }
 const DEFENCE: Record<string, Both> = {
   八戒: V('“Ta biết ngay mà! Mất gì cũng tại ta!” Bát Giới giậm chân. “Chứng cứ đâu?” Hỏi thêm rồi hãy đánh chiêng.', '“I knew it! It is always me!” Pigsy stamps his foot. “Where is your proof?” Ask some more before you strike the gong.'),
   猫: V('Con mèo chậm rãi giơ hai cái chân mềm ra, rồi ngáp. Chưa có chứng cứ thì nó chẳng buồn cãi. Hỏi thêm đã!', 'The cat slowly holds up two soft paws, and yawns. Without proof it will not even argue. Ask some more!'),
   狗: V('Con chó nghiêng đầu, vẫy đuôi, rồi mang trả bạn... cái dép. Chưa có chứng cứ đâu. Hỏi thêm đã!', 'The dog tilts its head, wags its tail, and brings you... a slipper. That is no proof. Ask some more!'),
-  爸爸: V('“Tôi á?!” Bố ho sặc sụa. “Thám tử phải có chứng cứ chứ!” Hỏi thêm rồi hãy đánh chiêng.', '“ME?!” Dad has a coughing fit. “A detective needs proof!” Ask some more before you strike the gong.'),
+  爸爸: V('“Tôi á?!” Bố chống nạnh. “Thám tử phải có chứng cứ chứ!” Hỏi thêm rồi hãy đánh chiêng.', '“ME?!” Dad puts his hands on his hips. “A detective needs proof!” Ask some more before you strike the gong.'),
 };
 const HINT: Record<string, Both> = {
   buns: V('Đường Tăng nói nhỏ: Bát Giới giấu tay sau lưng. Hỏi thẳng xem hắn có trứng không, và nhớ chữ 吗.', 'Tripitaka whispers: Pigsy hides his hands. Ask him straight out if he has an egg, and remember 吗.'),
-  cup: V('Đường Tăng nói nhỏ: bố đang giữ khư khư một thứ. Hỏi bố có 什么.', 'Tripitaka whispers: Dad guards something. Ask him 什么 he has.'),
+  cup: V('Đường Tăng nói nhỏ: ai cũng đang có một thứ. Hỏi từng người xem họ có 什么.', 'Tripitaka whispers: everyone has something. Ask each of them 什么 they have.'),
   thing: V('Đường Tăng nói nhỏ: mèo biết mọi ngóc ngách. Hỏi nó quả trứng ở 哪儿.', 'Tripitaka whispers: the cat knows every corner. Ask it 哪儿 the egg is.'),
   ate: V('Đường Tăng nói nhỏ: Bát Giới no căng bụng. Hắn đã ăn 什么?', 'Tripitaka whispers: Pigsy’s belly is full. 什么 did he eat?'),
   alibi: V('Đường Tăng nói nhỏ: con chó ở ngoài sân cả đêm. Nó đã nhìn thấy 谁?', 'Tripitaka whispers: the dog was in the yard all night. 谁 did it see?'),
   night: V('Đường Tăng nói nhỏ: con mèo thức cả đêm trong nhà. Nó đã nhìn thấy 谁?', 'Tripitaka whispers: the cat was up all night in the house. 谁 did it see?'),
-  tea: V('Đường Tăng nói nhỏ: cái cốc trên ghế là của bố. Trong đó có gì? Hỏi bố xem.', 'Tripitaka whispers: the cup on the chair is Dad’s. What is in it? Ask him.'),
+  tea: V('Đường Tăng nói nhỏ: cái cốc trên ghế ấy, bên trong có 什么? Hỏi từng người xem.', 'Tripitaka whispers: that cup on the chair, 什么 is in it? Ask each of them.'),
 };
 
 /** The questioning (T6): the player builds a question from boards, then puts it to whom they like. base: the words nobody gets round. */
 function interrogate(o: { round: Round; base: string[]; next: string; say: Both; after: Both }): Step {
   type Mode = 'build' | 'ask' | 'show' | 'name';
   const slots = SLOTS[o.round] as readonly (readonly string[])[], extra = new Set<string>(), first = o.round === 'first';
-  let mode: Mode = 'build', got: string[] = [], choices: string[] = [], held: string | null = null, asked: Suspect[] = [], dry = 0, watching: Suspect | null = null, sideX = 4.7, sideZ = .9, again = false;
+  let mode: Mode = 'build', got: string[] = [], choices: string[] = [], held: string | null = null, asked: Suspect[] = [], dry = 0, watching: Suspect | null = null, sideX = 4.7, sideZ = .9, again = false, tip: Both | null = null;
   const open = (): Clue[] => missing(o.round, clueIds());
   const full = (): boolean => got.length === slots.length;
   const hush = (): void => { q.note = null; speaker = null; voice.of = null; watching = null; };
@@ -195,15 +207,18 @@ function interrogate(o: { round: Round; base: string[]; next: string; say: Both;
     else { banner.text = null; if (held) { if (watching) phrase(held, PLACES[watching][0] * .8, -4.8); else phrase(held, .2); } if (mode === 'ask') { [sideX, sideZ] = innerHeight > innerWidth ? [2.2, 1.9] : [4.7, 0]; putBoard(0, { hz: '□□□' }, -sideX, sideZ, -sideX, 9, -1.15); if (!first) show('gong', sideX, sideZ, { size: .72 }); } }
   };
   const turn = (m: Mode): void => { mode = m; q.gone = []; lay(); };
-  const build = (): void => { got = []; held = null; asked = []; hush(); q.msg = null; turn('build'); start(craft); paint(); };
+  const build = (): void => { got = []; held = null; asked = []; hush(); q.msg = tip; turn('build'); start(craft); paint(); };
+  /** A hint from Tripitaka once enough went by without a clue. It stays until the next clue. */
+  const help = (): boolean => { if (dry < tune.ask_hint_after || !open().length) return false; tip = HINT[open()[0].id]; dry = 0; return true; };
   const oops = (kind: string, blame?: string): void => {
+    dry += 2; // a sentence that does not work counts double
     const text = gag(kind, got); if (blame) { extra.add(blame); missed(text, undefined, [blame]); } else { q.msg = text; sfx.thud(); }
-    held = got.join(''); turn('show'); put('pigsy', PLACES.pigsy[0], PLACES.pigsy[1] + .6, kind === 'double' ? 'sad' : 'angry'); poof(PLACES.pigsy[0], PLACES.pigsy[1], GREY); place(-5.4, -.4); paint();
-    later(SHOW, () => { put('pigsy', PLACES.pigsy[0], PLACES.pigsy[1], 'hide'); const text2 = q.msg; build(); q.msg = text2; });
+    held = got.join(''); turn('show'); put('pigsy', PLACES.pigsy[0], PLACES.pigsy[1] + .6, kind === 'double' ? 'sad' : kind === 'any' ? 'think' : 'angry'); poof(PLACES.pigsy[0], PLACES.pigsy[1], GREY); place(-5.4, -.4); paint();
+    later(SHOW, () => { put('pigsy', PLACES.pigsy[0], PLACES.pigsy[1], 'hide'); help(); build(); q.msg = text; });
   };
   const finish = (ma: boolean): void => {
     const v = judge(got, ma);
-    if (v.kind !== 'ask') { if (ma) got.push('吗'); oops(v.kind, v.kind === 'odd' ? undefined : v.about); return; }
+    if (v.kind !== 'ask') { if (ma) got.push('吗'); oops(v.kind, 'about' in v ? v.about : undefined); return; }
     held = v.q; asked = []; q.msg = null; sfx.good(); turn('ask'); again = true; place(0, 1.6); say(held); paint();
   };
   const answer = (s: Suspect): void => {
@@ -212,10 +227,10 @@ function interrogate(o: { round: Round; base: string[]; next: string; say: Both;
     asked.push(s); speaker = s; voice.of = BODY[s]; watching = s; q.msg = null;
     if (key === 'eg_a_two' || key === 'eg_a_no2') { show('buns2', PLACES.pigsy[0], PLACES.pigsy[1] + .95, { size: .72 }); put('pigsy', ...PLACES.pigsy, ''); }
     else put(BODY[s], PLACES[s][0], PLACES[s][1], key === 'eg_a_havenot' ? '' : s === 'dad' && (key === 'eg_a_pighas' || key === 'eg_a_pigate') ? 'angry' : 'think');
-    if (news) { save.at.egg_clues = [...found(), `${clue.id}:${key}`].join(' '); store(); fresh = clue.id; dry = 0; for (const w of ['谁', '什么', '哪儿', '吗', '鸡蛋']) if (held!.includes(w) && w !== '鸡蛋') extra.add(w); sfx.good(); poof(PLACES[s][0], PLACES[s][1] + .6); } else dry++;
+    if (news) { save.at.egg_clues = [...found(), `${clue.id}:${key}`].join(' '); store(); fresh = clue.id; dry = 0; tip = null; for (const w of ['谁', '什么', '哪儿', '吗', '鸡蛋']) if (held!.includes(w) && w !== '鸡蛋') extra.add(w); sfx.good(); poof(PLACES[s][0], PLACES[s][1] + .6); } else dry++;
     q.note = { text: ASIDE[key] ?? MORE, word: line, x: me.x, z: me.z, reach: 99 };
     turn('show'); say(line); paint();
-    later(2.6, () => { voice.of = null; watching = null; put(BODY[s], PLACES[s][0], PLACES[s][1], s === 'pigsy' && !stuff.has('buns2') ? 'hide' : ''); if (first && !open().length) { hush(); solved(line); return; } if (dry >= tune.ask_hint_after && open().length) { q.msg = HINT[open()[0].id]; dry = 0; } turn('ask'); });
+    later(2.6, () => { voice.of = null; watching = null; put(BODY[s], PLACES[s][0], PLACES[s][1], s === 'pigsy' && !stuff.has('buns2') ? 'hide' : ''); if (first && !open().length) { hush(); lay(); solved(line); return; } if (help() && q.note) q.note.text = tip!; turn('ask'); paint(); });
   };
   const accuse = (ch: string): void => {
     const s = SUSPECTS[['八戒', '猫', '狗', '爸爸'].indexOf(ch)]; q.msg = DEFENCE[ch]; watching = s; sfx.thud(); turn('show'); put(BODY[s], PLACES[s][0], PLACES[s][1], s === 'pigsy' ? 'angry' : 'think'); place(-5.4, -.4); paint();
@@ -230,7 +245,7 @@ function interrogate(o: { round: Round; base: string[]; next: string; say: Both;
       { x: -1.9, z: Z + .1, reach: 1.2, y: 3.4, id: '吗', button: V('Thêm chữ này rồi hỏi', 'Add this and ask'), poor: !promising(o.round, got, true, ids), act: () => finish(true) },
       { x: 1.9, z: Z + .3, reach: 1.2, y: 3, id: 'bell', button: V('Hỏi luôn', 'Ask it as it is'), poor: !promising(o.round, got, false, ids), act: () => finish(false) },
     ];
-    if (mode === 'build') return choices.map((ch, i) => ({ x: X(i, choices.length), z: Z, reach: 1.2, y: 3.4, id: ch, button, poor: !promising(o.round, [...got, ch], null, ids), act: () => { got = [...got, ch]; q.msg = null; if (recorded(ch)) say(ch); sfx.good(); burst(X(i, choices.length), 1.8, Z, 14, GOLD); lay(); start(craft); paint(); } }));
+    if (mode === 'build') return choices.map((ch, i) => ({ x: X(i, choices.length), z: Z, reach: 1.2, y: 3.4, id: ch, button, poor: !promising(o.round, [...got, ch], null, ids), act: () => { got = [...got, ch]; q.msg = tip; if (recorded(ch)) say(ch); sfx.good(); burst(X(i, choices.length), 1.8, Z, 14, GOLD); lay(); start(craft); paint(); } }));
     const list: Target[] = held ? SUSPECTS.filter(s => !asked.includes(s)).map(s => ({ x: PLACES[s][0], z: PLACES[s][1] + 1.35, reach: 1, y: s === 'cat' ? 2.1 : 2.9, id: s, button: V(`Hỏi ${NAME[s].vi.toLowerCase().replace('bát giới', 'Bát Giới')}`, `Ask ${NAME[s].en.replace('The', 'the')}`), poor: !useful(s), act: () => answer(s) })) : [];
     const none = !SUSPECTS.some(useful);
     list.push({ x: -sideX, z: sideZ + .7, reach: 1.1, y: 2.3, id: 'new', button: V('Đặt câu hỏi mới', 'Build a new question'), poor: !none || !open().length, act: build });
@@ -240,9 +255,10 @@ function interrogate(o: { round: Round; base: string[]; next: string; say: Both;
   return {
     who: 'wukong', name: nameNow, kind: 'T6', get words() { return [...new Set([...o.base, ...extra])]; }, next: o.next, after: o.after, apart: true, max: 6, at: () => me,
     say: () => { const zh = got.join(''); return mode === 'name' ? V('Cả nhà nín thở. Bạn gọi tên ai? (八戒 là Bát Giới.)', 'They all hold their breath. Whose name do you call? (八戒 is Pigsy.)') : mode === 'ask' && held ? V(`Câu hỏi của bạn: ${held} Đi tới người bạn muốn hỏi.`, `Your question: ${held} Walk to anyone you want to ask.`) : mode === 'ask' ? V('Đủ lời khai trong sổ rồi: đánh chiêng, hoặc hỏi thêm.', 'The notebook is full: strike the gong, or ask some more.') : full() && mode === 'build' ? V(`Bạn đang nói: ${zh}. Thêm 吗, hay rung chuông để hỏi luôn?`, `You are saying: ${zh}. Add 吗, or ring the bell and ask it as it is?`) : zh && mode === 'build' ? V(`Bạn đang nói: ${zh}... Tiếp theo là chữ nào?`, `You are saying: ${zh}... What comes next?`) : again ? V('Câu hỏi tiếp theo là gì? Xem sổ tay: còn ai chưa nói, còn điều gì chưa rõ?', 'What is your next question? Look at the notebook: who has not spoken, and what is still unclear?') : o.say; },
-    watch: () => mode === 'show' ? watching ? { x: PLACES[watching][0] * .8, y: 1.6, z: -4, d: 8.6, yaw: 0, pitch: .16, tall: { y: 1.5, d: 11.5 } } : ROOM : mode === 'ask' ? { ...ROOM, y: q.note ? .9 : 1.9, z: -2.2, d: 12.4, pitch: .3, tall: { y: q.note ? .1 : 1.7, d: 18 } } : ROW(mode === 'name' ? 4 : full() ? 2 : choices.length),
+    watch: () => mode === 'show' ? watching ? { x: PLACES[watching][0] * .8, y: 1.6, z: -4, d: 8.6, yaw: 0, pitch: .16, tall: { y: 1.5, d: 11.5 } } : ROOM : mode === 'ask' ? { ...ROOM, y: q.note ? .9 : 1.9, z: -2.2, d: 12.4, pitch: .3, tall: { y: q.note ? -.5 : 1.7, d: 18 } } : ROW(mode === 'name' ? 4 : full() ? 2 : choices.length),
+    buttons: () => mode === 'build' && got.length ? [{ text: REDO, key: 'R', press: () => { got = []; q.msg = tip; lay(); start(craft); paint(); } }] : [],
     enter: () => {
-      extra.clear(); dry = 0; again = false; fresh = undefined; got = []; held = null; asked = []; hush();
+      tip = null; extra.clear(); dry = 0; again = false; fresh = undefined; got = []; held = null; asked = []; hush();
       // The first questioning starts with what was found in it; the second one has the whole first page.
       if (!first) { const have = clueIds(), page = CLUES.first.filter(c => !have.includes(c.id)).map(c => `${c.id}:${c.lines[0]}`); if (page.length) { save.at.egg_clues = [...page, ...found()].join(' '); store(); } }
       gather(); mode = open().length ? 'build' : 'ask'; lay(); start(craft); if (first && !open().length) later(.3, () => solved(lineOf('eg_cup_thing')));
@@ -423,7 +439,7 @@ function build(): void {
   }) });
   add({ id: 'ea_ask1', notes: true, step: interrogate({
     round: 'first', base: ['在', '有', '哪儿', '什么'], next: 'ea_mend1',
-    say: V('Hỏi gì cũng được, hỏi ai cũng được! Bát Giới giấu tay sau lưng. Bố giữ khư khư một thứ. Còn con mèo thì biết mọi chỗ trong nhà. Ghép câu hỏi từ các tấm biển.', 'Ask anything, ask anyone! Pigsy hides his hands. Dad guards something. And the cat knows every place in the house. Build your question from the boards.'),
+    say: V('Hỏi gì cũng được, hỏi ai cũng được! Bát Giới giấu tay sau lưng. Mỗi người đang có một thứ. Còn con mèo thì biết mọi chỗ trong nhà. Ghép câu hỏi từ các tấm biển.', 'Ask anything, ask anyone! Pigsy hides his hands. Everyone has something. And the cat knows every place in the house. Build your question from the boards.'),
     after: V('Ba lời khai đầu tiên đã vào sổ. Câu hỏi nào cũng do bạn tự ghép!', 'Three answers are in the notebook, and you built every question yourself!'),
   }) });
   add({ id: 'ea_mend1', step: mend({ hide: true,
@@ -490,7 +506,7 @@ function build(): void {
   }) });
   add({ id: 'ea_ask2', notes: true, step: interrogate({
     round: 'second', base: ['谁', '看见', '了', '有', '里'], next: 'ea_rush',
-    say: V('Thẩm vấn thật đây! Bát Giới no căng bụng. Con mèo và con chó thức cả đêm, một đứa trong nhà, một đứa ngoài sân. Còn cái cốc của bố... Nghĩ xem cần hỏi gì. Đủ lời khai thì đánh chiêng.', 'The real questioning! Pigsy’s belly is full. The cat and the dog were up all night, one in the house, one in the yard. And then there is Dad’s cup... Think what you need to ask. When you know enough, strike the gong.'),
+    say: V('Thẩm vấn thật đây! Bát Giới no căng bụng. Con mèo và con chó thức cả đêm, một đứa trong nhà, một đứa ngoài sân. Còn cái cốc trên ghế... Nghĩ xem cần hỏi gì. Đủ lời khai thì đánh chiêng.', 'The real questioning! Pigsy’s belly is full. The cat and the dog were up all night, one in the house, one in the yard. And then there is the cup on the chair... Think what you need to ask. When you know enough, strike the gong.'),
     after: V('Sổ tay đủ lời khai. Có ai nói không khớp với căn phòng không nhỉ?', 'The notebook has every answer. Does one of them not fit the room?'),
   }) });
   // The family wants to know: four answers on boards, and only the word that asks tells which.
@@ -499,13 +515,14 @@ function build(): void {
   const calm = (): void => CROWD.forEach((k, i) => put(k, STAND[i][0], STAND[i][1], '', -STAND[i][0] * .06));
   const wonders = (who: number, key: string, need: string, words: string[], want: Both): Heard => ({ line: lineOf(key), need, words, who, wrong: id => { const r = REPLY.find(x => x[0] === id)![2]; return V(`${r.vi} ${want.vi}`, `${r.en} ${want.en}`); }, next: V('Đúng rồi! Người khác lại hỏi.', 'Right! Somebody else wants to know.'), win: () => put(CROWD[who], STAND[who][0], STAND[who][1], 'cheer') });
   const WHO = V('Họ hỏi 谁: AI.', 'They asked 谁: WHO.'), WHERE = V('Họ hỏi 哪儿: Ở ĐÂU.', 'They asked 哪儿: WHERE.'), WHAT = V('Họ hỏi 什么: CÁI GÌ.', 'They asked 什么: WHAT.'), YES = V('Câu có 吗 ở cuối: chỉ cần đáp đúng hay không.', 'It ends in 吗: they only want a yes or a no.');
-  add({ id: 'ea_rush', step: byEar({
+  const rush = byEar({
     who: 'wukong', kind: 'T7', words: ['谁', '什么', '哪儿', '吗', '对'], from: [0, 4.9], next: 'ea_lie', folk: STAND, calm, watch: { x: 0, y: 1.6, z: -.6, d: 12.4, yaw: 0, pitch: .36, tall: { y: 1, d: 19 } },
     enter: () => { calm(); REPLY.forEach(([, hz], i) => putBoard(i, { hz }, RX[i], .2, RX[i], 9, -.85)); }, spots: Object.fromEntries(REPLY.map(([id], i): [string, Spot] => [id, { x: RX[i], z: .9, y: 2.7, button: V('Trả lời thế này', 'Answer this') }])),
     say: V('Cả nhà sốt ruột quá, tranh nhau hỏi thám tử! Nghe người dưới mũi tên, rồi đi tới câu trả lời.', 'The family cannot wait, and they all question the detective! Listen to the one under the arrow, then walk to the answer.'),
     after: () => V('Hỏi giỏi, trả lời cũng giỏi! Cả nhà hết thắc mắc rồi.', 'You ask well, and you answer well! Nobody has a question left.'),
     rounds: () => [wonders(1, 'eg_r_who', 'cat', ['谁'], WHO), wonders(2, 'eg_r_pigate', 'bun', ['什么'], WHAT), wonders(0, 'eg_r_catwhere', 'under', ['哪儿'], WHERE), wonders(3, 'eg_r_catunder', 'yes', ['吗', '对'], YES), wonders(1, 'eg_r_doghas', 'bun', ['什么'], WHAT), wonders(2, 'eg_r_dogout', 'yes', ['吗', '对'], YES)],
-  }) });
+  });
+  rush.label = V('Trả lời nhanh', 'Quick answers'); add({ id: 'ea_rush', step: rush });
   const says = (s: Suspect, f: () => void) => (): void => { delete folk.pigsy; speaker = s; f(); };
   const lie2 = lies({
     who: 'sandy', plain: true, words: ['对', '不', '里'], next: 'ea_mend2', say: V('Giờ so lời nói với đồ thật. Từng người nói lại, còn vật chứng ở ngay trước mặt. Khớp thì tới 对, không khớp thì tới 不对.', 'Now compare words with things. They speak again, one by one, and the evidence is right there. If it fits, walk to 对. If not, walk to 不对.'),
@@ -518,7 +535,7 @@ function build(): void {
       { line: lineOf('eg_a_tea'), honest: false, words: ['不', '里'], no: V('Nhìn kỹ vào trong cốc! Có giọt trà nào đâu?', 'Take a good look inside the cup! Is there a single drop of tea?'), scene: says('dad', () => { put('ba', -1.25, -.2, '', .4); stuff.delete('cup'); show('shellcup', .7, .9, { tilt: .75, size: 1.25, y: .25 }); }) },
     ],
   });
-  lie2.name = nameNow; add({ id: 'ea_lie', step: lie2 });
+  lie2.name = () => speaker && NAME[speaker]; add({ id: 'ea_lie', step: lie2 });
   add({ id: 'ea_mend2', step: mend({ hide: true,
     who: 'tripitaka', words: ['看见', '知道', '哪个', '了'], only: { 道: PARTS.道 }, next: 'ea_accuse',
     holes: [{ hz: '我不知道', at: [2, 3], caption: V('Tôi không biết.', 'I do not know.'), line: lineOf('eg_a_dunno') }, { hz: '我看见爸爸了', at: [1, 2], caption: V('Tôi thấy bố.', 'I saw Dad.'), line: lineOf('eg_a_sawdad') }, { hz: '哪个杯子里有东西', at: [0, 1], caption: V('Trong cốc nào có đồ?', 'Which cup has something in it?'), line: lineOf('eg_which') }, { hz: '八戒吃了两个包子', at: 3, caption: V('Bát Giới đã ăn hai cái bánh bao.', 'Pigsy ate two buns.'), line: lineOf('eg_pig_ate2') }],
@@ -532,15 +549,23 @@ function build(): void {
     if (!got.length) return;
     if (right) { put('ba', ...PLACES.dad, last ? 'sad' : 'angry'); poof(PLACES.dad[0], PLACES.dad[1]); if (last) put('pigsy', ...PLACES.pigsy, 'cheer'); } else poof(0, -3, GREY);
   };
+  /** What the house says to something that is no accusation, or not about the egg. Null: an accusation. */
+  const truly = (who: string, verb: string, what: string): Both | null => {
+    const n = NAME[who === '八戒' ? 'pigsy' : who === '猫' ? 'cat' : who === '狗' ? 'dog' : 'dad'], vi = who === '八戒' ? n.vi : n.vi.toLowerCase(), en = n.en.replace('The', 'the');
+    if (who === '爸爸') return verb === '没有吃' && what === '包子' ? V('Đúng, bố không ăn bánh bao. Nhưng ta đang tìm kẻ ăn trứng.', 'True, Dad did not eat the buns. But we are looking for the egg thief.') : null;
+    if (verb === '没有吃') return what === '鸡蛋' ? V(`Đúng, ${vi} không ăn trứng. Nhưng vậy thì ai ăn?`, `True, ${en} did not eat it. But then who did?`) : who === '八戒' ? V('Bát Giới ho khẽ: hắn ăn hai cái rồi mà! Nhưng ta đang tìm kẻ ăn trứng.', 'Pigsy coughs a little: he did eat two! But we are looking for the egg thief.') : V(`Đúng, ${vi} không ăn bánh bao. Nhưng ta đang tìm kẻ ăn trứng.`, `True, ${en} did not eat the buns. But we are looking for the egg thief.`);
+    if (verb === '不吃') return V('不吃 là không ăn, thói quen ngày nào cũng vậy. Ta cần chuyện đêm qua: ai ĐÃ ăn quả trứng?', '不吃 is does not eat, on any day. We need last night: who ATE the egg?');
+    return what === '鸡蛋' ? null : who === '八戒' ? V('Đúng, hai cái! Nhưng ta đang tìm kẻ ăn trứng.', 'True, two of them! But we are looking for the egg thief.') : V(`Không, bánh bao đâu phải ${vi} ăn. Và ta đang tìm kẻ ăn trứng cơ!`, `No, ${en} ate no buns. And we are looking for the egg thief!`);
+  };
   add({ id: 'ea_accuse', notes: true, step: orders({
     who: 'wukong', words: ['知道', '了', '没有', '里'], next: 'ea_truth', after: V('Trong cốc không có trà, chỉ có vỏ trứng bóc sạch sẽ. Bố đỏ bừng mặt...', 'There is no tea in the cup, only a neatly peeled egg shell. Dad turns bright red...'),
     rounds: [
-      { slots: KNOW, want: [['我知道', '爸爸', '吃了', '鸡蛋']], line: () => lineOf('eg_iknow'), does: court(false), slip: got => got[1] !== '爸爸' ? [] : got[0] !== '我知道' ? ['知道'] : got[2] !== '吃了' ? ['了'] : [], said: V('Bố bật dậy: “Tôi á?! Trong cốc của tôi chỉ có trà thôi!”', 'Dad jumps up: “ME?! There is nothing but tea in my cup!”'),
+      { slots: KNOW, want: [['我知道', '爸爸', '吃了', '鸡蛋']], line: () => lineOf('eg_iknow'), does: court(false), slip: got => got[1] !== '爸爸' ? [] : got[0] === '我不知道' ? ['知道'] : got[2] !== '吃了' && got[3] === '鸡蛋' ? ['了'] : [], said: V('Bố bật dậy: “Tôi á?! Trong cốc của tôi chỉ có trà thôi!”', 'Dad jumps up: “ME?! There is nothing but tea in my cup!”'),
         say: V('Cả nhà im phăng phắc. Mở sổ tay ra xem, nhớ lại những gì bạn đã thấy, rồi nói: bạn biết ai đã làm gì? (八戒 là Bát Giới.)', 'The whole house holds its breath. Read your notebook, remember what you saw, and say it: who did what, and how sure are you? (八戒 is Pigsy.)'),
-        gag: ([a, who, verb, what]) => who === '八戒' ? V('Con chó sủa ầm ĩ, đứng chắn trước Bát Giới. Đọc lại lời nó khai trong sổ: đêm qua hắn ở đâu, ăn gì?', 'The dog barks and stands in front of Pigsy. Read what it told you: where was he, and what did he eat?') : who === '猫' ? V('Con mèo giơ hai cái chân mềm ra: chân này mà bóc được vỏ trứng sạch thế à?', 'The cat holds up two soft paws: could these peel an egg so neatly?') : who === '狗' ? V('Con chó nghiêng đầu. Nó ở ngoài sân cả đêm, mà vỏ trứng thì ở trong nhà!', 'The dog tilts its head. It was in the yard all night, and the shell is in the house!')
-          : a === '我看见了' ? V('“Nhìn thấy á?” Bố chống nạnh. “Đêm qua cậu ngủ ngáy khò khò cơ mà!” Bạn không thấy tận mắt. Nhưng bạn thì...', '“You SAW it?” says Dad. “You were snoring all night!” You did not see it with your own eyes. But you do...') : a === '我不知道' ? V('“Tôi không biết” mà lại buộc tội? Bát Giới ôm trán. Thám tử phải chắc chắn chứ!', '“I do not know”, and yet you accuse? Pigsy holds his head. A detective must be sure!')
-          : what === '包子' ? V('Bố thở phào: “Phải rồi, bánh bao, chỉ có bánh bao thôi!” Còn Bát Giới thì ho khẽ. Ta đang tìm thủ phạm vụ quả trứng cơ!', 'Dad breathes again: “Yes, buns, only a bun!” And Pigsy coughs a little. But we are looking for the egg thief!') : verb === '没有吃' ? V('Bố cười tươi rói: “Đúng! Bố KHÔNG ăn! Cảm ơn thám tử!” 没有吃 là chưa ăn mà.', 'Dad beams: “Right! I did NOT eat it! Thank you, detective!” 没有吃 means did not eat.') : V('“Bố không ăn trứng?” Cả nhà lắc đầu: bố mê trứng nhất nhà. 不吃 là không ăn. Ta cần: đã ăn!', '“Dad does not eat eggs?” They all shake their heads: he loves them. 不吃 is does not eat. We need: ate!') },
-      { slots: CUP, want: [['杯子里', '没有', '茶']], line: () => lineOf('eg_notea'), does: court(true), slip: ([a, b, c]) => a === '杯子里' && c === '茶' && b === '有' ? ['没有'] : [],
+        gag: ([a, who, verb, what]) => a !== '我不知道' && truly(who, verb, what) || (a === '我不知道' ? V('“Tôi không biết” mà lại phá án? Bát Giới ôm trán. Thám tử phải chắc chắn chứ!', '“I do not know”? Pigsy holds his head. A detective must be sure!') : null) || (who === '八戒' ? V('Con chó sủa ầm ĩ, đứng chắn trước Bát Giới. Đọc lại lời nó khai trong sổ: đêm qua hắn ở đâu, ăn gì?', 'The dog barks and stands in front of Pigsy. Read what it told you: where was he, and what did he eat?') : who === '猫' ? V('Con mèo giơ hai cái chân mềm ra: chân này mà bóc được vỏ trứng sạch thế à?', 'The cat holds up two soft paws: could these peel an egg so neatly?') : who === '狗' ? V('Con chó nghiêng đầu. Nó ở ngoài sân cả đêm, mà vỏ trứng thì ở trong nhà!', 'The dog tilts its head. It was in the yard all night, and the shell is in the house!')
+          : a === '我看见了' ? V('“Nhìn thấy á?” Bố chống nạnh. “Đêm qua cậu ngủ ngáy khò khò cơ mà!” Bạn không thấy tận mắt. Nhưng bạn thì...', '“You SAW it?” says Dad. “You were snoring all night!” You did not see it with your own eyes. But you do...')
+          : what === '包子' ? V('Bố thở phào: “Phải rồi, bánh bao, chỉ có bánh bao thôi!” Còn Bát Giới thì ho khẽ. Ta đang tìm thủ phạm vụ quả trứng cơ!', 'Dad breathes again: “Yes, buns, only a bun!” And Pigsy coughs a little. But we are looking for the egg thief!') : verb === '没有吃' ? V('Bố cười tươi rói: “Đúng! Bố KHÔNG ăn! Cảm ơn thám tử!” 没有吃 là chưa ăn mà.', 'Dad beams: “Right! I did NOT eat it! Thank you, detective!” 没有吃 means did not eat.') : V('“Bố không ăn trứng?” Cả nhà lắc đầu: bố mê trứng nhất nhà. 不吃 là không ăn. Ta cần: đã ăn!', '“Dad does not eat eggs?” They all shake their heads: he loves them. 不吃 is does not eat. We need: ate!')) },
+      { slots: CUP, want: [['杯子里', '没有', '茶']], line: () => lineOf('eg_notea'), does: court(true), look: { x: .3, y: .75, z: -3, d: 6, yaw: 0, pitch: .42, tall: { y: .3, d: 8 } }, slip: ([a, b, c]) => a === '杯子里' && c === '茶' && b === '有' ? ['没有'] : [],
         say: V('“Trong cốc của tôi chỉ có trà!” Cái cốc ở ngay kia. Nhìn vào trong, rồi nói thẳng cho bố nghe: bố sai ở chỗ nào.', '“There is only tea in my cup!” The cup is right there. Look inside, and tell him straight what is wrong with that.'),
         gag: ([a, b, c]) => a !== '杯子里' ? V(`Cả nhà cùng nhìn ${a === '桌子上' ? 'lên bàn' : 'xuống gầm ghế'}. Bố mừng quá: “Đấy! Cứ nhìn chỗ đó đi!” Nhưng bố vừa nói về cái cốc cơ mà.`, `Everyone looks ${a === '桌子上' ? 'at the table' : 'under the chair'}. Dad is delighted: “Yes! Keep looking there!” But he was talking about the cup.`) : c === '茶' ? V('Bố gật lia lịa: “Thấy chưa! Thám tử cũng bảo có trà!” Nhìn lại vào trong cốc xem.', 'Dad nods and nods: “See? The detective says so too!” Look into that cup again.') : c === '东西' ? b === '有' ? V('Đúng, trong cốc có gì đó. Bố gật ngay: “Có trà!” Hãy nói thẳng vào chuyện trà.', 'True, there is something in it. Dad is quick: “Yes, tea!” Say it straight, about the tea.') : V('“Trong cốc không có gì?” Mấy mảnh vỏ kêu lạo xạo. Có đấy chứ!', '“Nothing in the cup?” Something rattles in there. Oh yes, there is!') : b === '有' ? V('Suýt đúng: trứng thì hết rồi, chỉ còn vỏ thôi! Hãy bắt bẻ đúng lời bố vừa nói.', 'Almost: the egg is gone, only its shell is left! Answer what Dad just said.') : V('“Không có trứng, đúng chưa!” Bố đồng ý ngay. Hãy bắt bẻ đúng lời bố vừa nói về cái cốc.', '“No egg, quite right!” Dad agrees at once. Answer what he just said about the cup.') },
     ],

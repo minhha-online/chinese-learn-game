@@ -14,9 +14,10 @@ export type Round = keyof typeof SLOTS;
 
 /** What the boards came to.
  *  ask: a question anyone can answer. odd: said correctly, but nobody can make sense of it. tell: a statement, as 吗 is missing.
- *  double: 吗 after a word that asks already. place: 在 with no place after it. where: 哪儿 with no 在 before it.
+ *  any: 什么 or 谁 as the object, with 吗: good Chinese for “anything” or “anyone”, a yes-or-no question that brings no clue.
+ *  double: 吗 after 哪儿, or after a sentence that 谁 begins: these ask already. place: 在 with no place after it. where: 哪儿 with no 在 before it.
  *  inside: a place that eats or sees. about: the word that was misused. */
-export type Verdict = { kind: 'ask'; q: string } | { kind: 'odd' } | { kind: 'tell' | 'double' | 'place' | 'where' | 'inside'; about: string };
+export type Verdict = { kind: 'ask'; q: string } | { kind: 'odd' | 'any' } | { kind: 'tell' | 'double' | 'place' | 'where' | 'inside'; about: string };
 
 /** Judges a sentence of three boards, with or without 吗. */
 export function judge([who, verb, what]: readonly string[], ma: boolean): Verdict {
@@ -24,8 +25,9 @@ export function judge([who, verb, what]: readonly string[], ma: boolean): Verdic
   if (what === '哪儿' && verb !== '在') return { kind: 'where', about: '哪儿' };
   if (who === '杯子里' && verb !== '有') return { kind: 'inside', about: '里' };
   const asks = who === '谁' || what === '谁' || what === '什么' || what === '哪儿';
-  if (asks && ma) return { kind: 'double', about: '吗' };
+  if (ma && (who === '谁' || what === '哪儿')) return { kind: 'double', about: '吗' };
   if (who === '鸡蛋' && verb === '有') return { kind: 'odd' };
+  if (asks && ma) return { kind: 'any' };
   if (what === '谁' && who !== '杯子里' && (verb === '有' || verb === '吃' || (verb === '吃了' && who === '谁'))) return { kind: 'odd' };
   if (!asks && !ma) return { kind: 'tell', about: '吗' };
   return { kind: 'ask', q: `${who}${verb}${what}${ma ? '吗' : ''}？` };

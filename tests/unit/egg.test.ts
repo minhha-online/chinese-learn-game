@@ -11,9 +11,25 @@ const ROUNDS: Round[] = ['first', 'second'];
 const asked = (round: Round): string[] => all(round).flatMap(({ got, ma }) => { const v = judge(got, ma); return v.kind === 'ask' ? [v.q] : []; });
 
 describe('what the boards can say', () => {
-  it('is 36 and 72 sentences, and every one has a verdict', () => {
+  // Written by hand, by someone who reads Chinese, not taken from judge().
+  const EXPECTED: [Round, ma: boolean, kind: string, about: string | undefined, sentences: string][] = [
+    ['first', false, 'ask', undefined, '你在哪儿 谁在哪儿 鸡蛋在哪儿 你有什么 谁有什么 谁有鸡蛋'], ['first', false, 'tell', '吗', '你有鸡蛋'], ['first', false, 'odd', undefined, '鸡蛋有什么 鸡蛋有鸡蛋'],
+    ['first', false, 'place', '在', '你在什么 谁在什么 鸡蛋在什么 你在鸡蛋 谁在鸡蛋 鸡蛋在鸡蛋'], ['first', false, 'where', '哪儿', '你有哪儿 谁有哪儿 鸡蛋有哪儿'],
+    ['first', true, 'ask', undefined, '你有鸡蛋'], ['first', true, 'any', undefined, '你有什么'], ['first', true, 'odd', undefined, '鸡蛋有什么 鸡蛋有鸡蛋'], ['first', true, 'double', '吗', '你在哪儿 谁在哪儿 鸡蛋在哪儿 谁有什么 谁有鸡蛋'],
+    ['first', true, 'place', '在', '你在什么 谁在什么 鸡蛋在什么 你在鸡蛋 谁在鸡蛋 鸡蛋在鸡蛋'], ['first', true, 'where', '哪儿', '你有哪儿 谁有哪儿 鸡蛋有哪儿'],
+    ['second', false, 'ask', undefined, '你有什么 你吃什么 你吃了谁 你吃了什么 你看见了谁 你看见了什么 谁有什么 谁有鸡蛋 谁吃什么 谁吃鸡蛋 谁吃了什么 谁吃了鸡蛋 谁看见了谁 谁看见了什么 谁看见了鸡蛋 杯子里有谁 杯子里有什么'],
+    ['second', false, 'tell', '吗', '你有鸡蛋 你吃鸡蛋 你吃了鸡蛋 你看见了鸡蛋 杯子里有鸡蛋'], ['second', false, 'odd', undefined, '你有谁 谁有谁 你吃谁 谁吃谁 谁吃了谁'],
+    ['second', true, 'ask', undefined, '你有鸡蛋 你吃鸡蛋 你吃了鸡蛋 你看见了鸡蛋 杯子里有鸡蛋'],
+    ['second', true, 'any', undefined, '你有谁 你有什么 你吃谁 你吃什么 你吃了谁 你吃了什么 你看见了谁 你看见了什么 杯子里有谁 杯子里有什么'],
+    ['second', true, 'double', '吗', '谁有谁 谁有什么 谁有鸡蛋 谁吃谁 谁吃什么 谁吃鸡蛋 谁吃了谁 谁吃了什么 谁吃了鸡蛋 谁看见了谁 谁看见了什么 谁看见了鸡蛋'],
+    ...[false, true].map((ma): [Round, boolean, string, string, string] => ['second', ma, 'inside', '里', '杯子里吃谁 杯子里吃什么 杯子里吃鸡蛋 杯子里吃了谁 杯子里吃了什么 杯子里吃了鸡蛋 杯子里看见了谁 杯子里看见了什么 杯子里看见了鸡蛋']),
+  ];
+  it('is 36 and 72 sentences, and every one has the right verdict', () => {
     expect(all('first')).toHaveLength(36); expect(all('second')).toHaveLength(72);
-    for (const r of ROUNDS) for (const { got, ma } of all(r)) expect(['ask', 'odd', 'tell', 'double', 'place', 'where', 'inside'], got.join('')).toContain(judge(got, ma).kind);
+    for (const r of ROUNDS) for (const { got, ma } of all(r)) {
+      const zh = got.join(''), rows = EXPECTED.filter(e => e[0] === r && e[1] === ma && e[4].split(' ').includes(zh)), v = judge(got, ma);
+      expect(rows, zh).toHaveLength(1); expect([v.kind, 'about' in v ? v.about : undefined], zh + (ma ? '吗' : '')).toEqual([rows[0][2], rows[0][3]]);
+    }
   });
   it('is a question when it is well built', () => {
     expect(judge(['你', '吃了', '什么'], false)).toEqual({ kind: 'ask', q: '你吃了什么？' });
@@ -22,7 +38,7 @@ describe('what the boards can say', () => {
     expect(judge(['杯子里', '有', '谁'], false)).toEqual({ kind: 'ask', q: '杯子里有谁？' });
   });
   it('names the word that went wrong', () => {
-    expect(judge(['你', '有', '什么'], true)).toEqual({ kind: 'double', about: '吗' });
+    expect(judge(['你', '在', '哪儿'], true)).toEqual({ kind: 'double', about: '吗' });
     expect(judge(['谁', '有', '鸡蛋'], true)).toEqual({ kind: 'double', about: '吗' });
     expect(judge(['你', '有', '鸡蛋'], false)).toEqual({ kind: 'tell', about: '吗' });
     expect(judge(['你', '在', '什么'], false)).toEqual({ kind: 'place', about: '在' });

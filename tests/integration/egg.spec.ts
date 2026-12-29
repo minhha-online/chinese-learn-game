@@ -108,7 +108,7 @@ for (const [round, step, ma] of [['first', 'ea_ask1', false], ['second', 'ea_ask
       await p.wait(170);
       expect((await p.state()).miss, `${zh}: nor is a useless one`).toBe(last);
     } else {
-      expect(s.miss, `${zh}: ${v.kind}`).toBe(v.kind === 'odd' ? last : last + 1); last = s.miss;
+      expect(s.miss, `${zh}: ${v.kind}`).toBe('about' in v ? last + 1 : last); last = s.miss;
       await expect(page.locator('#msg')).not.toBeEmpty();
       await p.wait(210);
       expect((await p.state()).targets.length, `${zh}: the boards come back`).toBe(SLOTS[round][0].length);
@@ -183,6 +183,30 @@ test('the questioning can be left in the middle: the notebook is kept, and it ca
   expect(p.errors).toEqual([]);
 });
 
+test('two sentences that do not work bring a hint, and Start over takes back a board', async ({ page }) => {
+  await putSave(page, at('ea_ask1'));
+  const p = new Player(page);
+  await p.open('scene=play&render=cheap');
+  await p.wait(40);
+  await pick(p, '谁'); await p.key('KeyR');
+  expect((await p.state()).targets.map(t => t.id).sort()).toEqual([...SLOTS.first[0]].sort());
+  for (let i = 0; i < 2; i++) { await build(p, ['你', '在', '什么'], false); await p.wait(210); }
+  await pick(p, '你');
+  await expect(page.locator('#msg')).toContainText('Đường Tăng');
+  expect((await p.state()).miss).toBe(2);
+});
+
+test('a line of the notebook is read out under its own name, and only while it is open', async ({ page }) => {
+  await putSave(page, at('ea_ask2'));
+  const p = new Player(page);
+  await p.open('scene=play&render=cheap');
+  await p.wait(40);
+  await page.locator('#notes button').nth(1).click(); await p.wait(5);
+  await expect(page.locator('#who')).toContainText('Bố');
+  await pick(p, '你'); await p.wait(30);
+  await expect(page.locator('#who')).toContainText('Ngộ Không');
+});
+
 test('after some questions that lead nowhere, a hint comes', async ({ page }) => {
   await putSave(page, at('ea_ask2'));
   const p = new Player(page);
@@ -190,7 +214,9 @@ test('after some questions that lead nowhere, a hint comes', async ({ page }) =>
   await p.wait(40);
   await build(p, ['你', '吃了', '谁'], false);
   for (const who of ['pigsy', 'cat', 'dog', 'dad']) { await pick(p, who); await p.wait(170); }
-  await expect(page.locator('#msg')).toContainText('Đường Tăng');
+  await expect(page.locator('#panel')).toContainText('Đường Tăng');
+  await pick(p, 'new'); await expect(page.locator('#msg')).toContainText('Đường Tăng'); // it stays while the next question is built
+  await pick(p, '你'); await expect(page.locator('#msg')).toContainText('Đường Tăng');
   expect((await p.state()).miss).toBe(0);
 });
 
@@ -216,7 +242,7 @@ test('naming the thief: every wrong word gets its own answer, and naming the wro
   await p.open('scene=play');
   await p.wait(60);
   await expect(page.locator('#notes button')).toHaveCount(6);
-  const wrong: [string[], number][] = [[['我知道', '八戒', '吃了', '鸡蛋'], 0], [['我知道', '猫', '吃了', '鸡蛋'], 0], [['我知道', '狗', '吃了', '鸡蛋'], 0], [['我知道', '爸爸', '吃了', '包子'], 0], [['我看见了', '爸爸', '吃了', '鸡蛋'], 1], [['我不知道', '爸爸', '吃了', '鸡蛋'], 1], [['我知道', '爸爸', '没有吃', '鸡蛋'], 1], [['我知道', '爸爸', '不吃', '鸡蛋'], 1]];
+  const wrong: [string[], number][] = [[['我知道', '八戒', '吃了', '鸡蛋'], 0], [['我知道', '猫', '吃了', '鸡蛋'], 0], [['我知道', '狗', '吃了', '鸡蛋'], 0], [['我知道', '爸爸', '吃了', '包子'], 0], [['我看见了', '爸爸', '吃了', '鸡蛋'], 0], [['我知道', '猫', '没有吃', '鸡蛋'], 0], [['我知道', '八戒', '吃了', '包子'], 0], [['我看见了', '爸爸', '没有吃', '包子'], 0], [['我不知道', '爸爸', '吃了', '鸡蛋'], 1], [['我知道', '爸爸', '没有吃', '鸡蛋'], 1], [['我知道', '爸爸', '不吃', '鸡蛋'], 1]];
   for (const [i, [words, slip]] of wrong.entries()) { const before = (await p.state()).miss; for (const w of words) await pick(p, w); expect((await p.state()).miss, words.join('')).toBe(before + slip); texts.add(await page.locator('#msg').innerText()); await p.wait(50); await p.shot(`egg-accuse-${i}`); await p.wait(220); }
   expect(texts.size).toBe(wrong.length);
   for (const w of ['我知道', '爸爸', '吃了', '鸡蛋']) await pick(p, w);
