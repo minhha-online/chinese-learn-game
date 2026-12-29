@@ -1,12 +1,11 @@
 # Rules for every AI in this repo
 
-A game for learning Chinese. Three AIs work here and meet only through GitHub.
+A game for learning Chinese. Claude and Antigravity work here and meet only through GitHub. Codex is not working on this project for now.
 
 | AI | Job | May change |
 |---|---|---|
 | Claude | Builds the game | Everything except the word lists |
 | Antigravity | Writes the Chinese data | `assets/data/chinese/` only |
-| Codex | Reviews commits on `main` | Nothing: it reports, the owner fixes |
 
 - Commit and push directly to `main`. No pull request or manual merge needed.
 - Pull the latest `main` before you start and again before you push. Never force-push.
@@ -33,6 +32,8 @@ python tools/data/check_data.py
 ```
 
 ## Review guidelines
+
+Not in use while Codex is away.
 
 The checker in GitHub Actions covers the format. Look for what it can't see.
 
