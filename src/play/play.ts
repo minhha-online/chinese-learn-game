@@ -5,7 +5,7 @@ import { params } from '../hook';
 import { book, about } from '../content/content';
 import { clamp } from '../game/math';
 import { KINDS, type KindId } from '../game/kinds';
-import { dayOf, helpGone, meet, miss, readSave, right, type Rules } from '../game/progress';
+import { adopt, dayOf, helpGone, meet, miss, readSave, right, type Rules } from '../game/progress';
 import type { Both } from '../game/types';
 import { say, sfx } from '../audio';
 import { burst, clearProps, rng } from '../world/scene';
@@ -64,6 +64,12 @@ export const save = readSave(stored());
 if (params.get('lang')) save.lang = params.get('lang') === 'en' ? 'en' : 'vi';
 /** Writes the save. In private mode there is nowhere to write: play on. A trial day starts from the real save but writes elsewhere. */
 export function store(): void { try { localStorage.setItem(AHEAD ? `${KEY}-trial` : KEY, JSON.stringify(save)); } catch { /* nowhere to write */ } }
+// Every tab writes the whole save, so a tab first takes over what another one wrote: at once, or when Back brings the page out of
+// the browser's cache. A trial day keeps its own.
+if (!AHEAD) {
+  addEventListener('storage', e => { if (e.key === KEY) adopt(save, stored()); });
+  addEventListener('pageshow', e => { if (e.persisted) adopt(save, stored()); });
+}
 
 export const RULES: Rules = {
   reviewDays: CONFIG.review_days,

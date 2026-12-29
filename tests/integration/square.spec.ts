@@ -47,6 +47,19 @@ test('a reload goes on from the same step', async ({ page }) => {
   expect((await p.state()).quest).toBe('fetch');
 });
 
+test('two open tabs: the older one keeps what the newer one learned', async ({ page, context }) => {
+  const older = new Player(page), newer = new Player(await context.newPage());
+  await older.open('scene=play');
+  await newer.open('scene=play');
+  await newer.until('fetch');
+  const before = await newer.save();
+  expect(Object.keys(before.words).length).toBeGreaterThan(0);
+  await older.wait(1);
+  await older.key('KeyL'); // any save from the older tab
+  expect(await older.save()).toEqual({ ...before, lang: 'en' });
+  expect([...older.errors, ...newer.errors]).toEqual([]);
+});
+
 test('the same seed plays the same', async ({ page, context }) => {
   const run = async (p: Player): Promise<string> => { await p.open('scene=play'); await p.until('ink'); return JSON.stringify(await p.state()); };
   const first = await run(new Player(page));

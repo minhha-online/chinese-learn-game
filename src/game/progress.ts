@@ -71,6 +71,13 @@ export function readSave(text: string | null): Save {
   return save;
 }
 
+/** Takes over a save written by another tab, keeping this tab's language. An emptied or broken store changes nothing. */
+export function adopt(save: Save, text: string | null): void {
+  let raw: unknown;
+  try { raw = JSON.parse(text ?? ''); } catch { return; }
+  if (isObject(raw)) Object.assign(save, readSave(text), { lang: save.lang });
+}
+
 /** A calendar day as a whole number, in the player's own time zone. */
 export const dayOf = (d: Date): number => Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
 

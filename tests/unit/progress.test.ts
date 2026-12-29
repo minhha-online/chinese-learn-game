@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayOf, helpGone, learned, miss, newSave, readSave, right } from '../../src/game/progress';
+import { adopt, dayOf, helpGone, learned, miss, newSave, readSave, right } from '../../src/game/progress';
 import { DAY, RULES } from './fixtures';
 
 const W = 'hsk1_0193';
@@ -94,6 +94,23 @@ describe('readSave', () => {
     expect(Object.keys(back.words)).toEqual([W, 'hsk1_0002']);
     expect(back.words[W]).toEqual(s.words[W]);
     expect(back.words.hsk1_0002).toMatchObject({ heard: 0, kinds: ['T5'] });
+  });
+});
+
+describe('adopt', () => {
+  it('takes over what another tab saved, but not its language', () => {
+    const mine = newSave(), theirs = newSave();
+    right(theirs, W, 'T8', DAY, RULES);
+    theirs.lang = 'en'; theirs.day = DAY; theirs.at.square = 'free'; theirs.gates.push({ day: DAY, asked: 8, right: 7 });
+    adopt(mine, JSON.stringify(theirs));
+    expect(mine).toEqual({ ...theirs, lang: 'vi' });
+  });
+
+  it('keeps this tab\'s progress when the store was emptied or is broken', () => {
+    const mine = newSave();
+    right(mine, W, 'T8', DAY, RULES);
+    const before = structuredClone(mine);
+    for (const t of [null, '', '{', '[]', 'null']) { adopt(mine, t); expect(mine).toEqual(before); }
   });
 });
 
