@@ -16,8 +16,9 @@ import type { Pad, PadPlan } from './pad';
 export const V = (vi: string, en: string): Both => ({ vi, en });
 
 /** A place to walk to. no: what a wrong choice says. act: what happens there, right or wrong. words: the ones a wrong choice
- *  mixes up, the step's own if left out. follow: it moves, and the walk goes after it. plain: no beam of light over it. */
-export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void; words?: string[]; follow?: { x: number; z: number }; plain?: boolean }
+ *  mixes up, the step's own if left out. follow: it moves, and the walk goes after it. plain: no beam of light over it.
+ *  poor: allowed, but it leads to a wrong answer (the checks read this). */
+export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void; words?: string[]; follow?: { x: number; z: number }; plain?: boolean; poor?: boolean }
 
 /** What the camera frames instead of following. tall: changes for an upright phone, where the sheet is above and the panel below. */
 export interface Focus { tall?: { y?: number; d?: number }; x: number; y: number; z: number; d: number; side?: number; up?: number; yaw?: number; pitch?: number }
@@ -38,6 +39,8 @@ export interface Step {
   words?: string[];
   /** Shows words for the first time: nothing is counted, right or wrong. */
   teach?: boolean;
+  /** A first guess at a word nobody taught yet: right counts, wrong costs nothing. */
+  guess?: boolean;
   go?: () => Target[];
   /** Marked places at once, three if left out. */
   max?: number;
@@ -180,7 +183,7 @@ const blame = (words?: string[]): string[] => { const all = step().words ?? [], 
 export function missed(msg: Both, id?: string, words?: string[]): void {
   if (q.done) return;
   const s = step();
-  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); for (const w of lost) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
+  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); if (!s.guess) for (const w of lost) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
   q.miss++; q.msg = msg; q.hurt = 1; me.goal = null;
   if (id) q.gone.push(id);
   sfx.bad();

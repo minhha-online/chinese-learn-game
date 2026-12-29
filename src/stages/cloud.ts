@@ -10,6 +10,7 @@ import { flightAt, shapeKey, tonesOf, type Tone } from '../game/tones';
 import type { Both } from '../game/types';
 import { PARTS, pictureCard, wonCard } from '../play/cards';
 import { setHere, type Hero } from '../play/here';
+import { mend } from '../play/mend';
 import { standAt } from '../play/move';
 import { setTitles } from '../play/panel';
 import { RULES, T, V, addSteps, deaf, g, me, nextRound, paint, q, rng, save, solved, store, to, type Focus, type Step, type Target } from '../play/play';
@@ -206,24 +207,6 @@ function lies(o: { words: string[]; rounds: () => Told[]; next: string; say: Bot
     watch: () => ({ x: 0, y: 1.5, z: .6, d: 11, yaw: 0, pitch: .42, tall: { y: 1, d: 15 } }),
     enter: () => { r = 0; list = shuffle(o.rounds(), rng); place(0, 4.6); q.look = 0; putBoard(0, { hz: '对' }, -X, Z, 0, 6); putBoard(1, { hz: '不对' }, X, Z, 0, 6); show(); },
     go: () => [{ x: -X, z: Z, reach: 1.35, y: 3.4, id: 'yes', button: V('Đúng: nói thật', 'Right: it is true'), ...answer(true) }, { x: X, z: Z, reach: 1.35, y: 3.4, id: 'no', button: V('Sai: nói dối', 'Wrong: it is a lie'), ...answer(false) }],
-  };
-}
-
-/** hz: the text on the board, whole. at: which of its characters is written. caption: what it means. */
-interface Hole { hz: string; at: number; caption: Both; line?: string }
-/** Missing Piece (T12): boards with a bite out of them, mended one after the other from memory. */
-function mend(o: { who: Step['who']; words: string[]; holes: Hole[]; only?: Record<string, number[]>; next: string; say: (at: number) => Both; after: Both; done?: () => void; from?: Partial<Weather> }): Step {
-  const n = o.holes.length, X = (i: number): number => (i - (n - 1) / 2) * 2.7, Z = -.6, text = o.holes.map(h => [...h.hz][h.at]).join('');
-  const show = (i: number, whole: boolean): void => {
-    const h = o.holes[i], ch = [...h.hz][h.at], part = o.only?.[ch], one = [...h.hz].length === 1;
-    putBoard(i, { hz: whole ? h.hz : one && part ? h.hz : [...h.hz].map((c, k) => k === h.at ? '□' : c).join(''), missing: whole || !one ? undefined : part, caption: T(h.caption) }, X(i), Z, X(i), 8);
-  };
-  return {
-    who: o.who, kind: 'T12', words: o.words, next: o.next, aside: true, at: () => ({ x: 0, z: Z }),
-    focus: () => { const i = q.done ? (n - 1) / 2 : q.pad?.at ?? 0; return { x: q.done ? 0 : X(i), y: 1.75, z: Z, d: q.done ? 11.6 : 6.2, side: .2, yaw: 0, pitch: .12, tall: { d: q.done ? 13 : 6 } }; },
-    enter: () => { place(7.4, 1.6); o.holes.forEach((_, i) => show(i, false)); },
-    say: () => q.done ? o.after : o.say(q.pad!.at),
-    pad: { text, rounds: ['blank'], only: o.only, splash: () => ({ x: X(q.pad?.at ?? 0), z: Z }), onStroke: part => { const i = Math.round(part * n) - 1; show(i, true); say(o.holes[i].line ?? o.holes[i].hz); if (i === n - 1) o.done?.(); } },
   };
 }
 

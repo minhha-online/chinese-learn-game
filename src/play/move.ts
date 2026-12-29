@@ -84,12 +84,12 @@ export function walk(dt: number): void {
   if (me.goal) { me.stuck = moved < .03 ? me.stuck + dt : 0; if (me.stuck > .7) { me.goal = null; me.stuck = 0; } }
   if (moved > .02 && Math.floor(g.t * 3.4) !== Math.floor((g.t - dt) * 3.4)) pluck(95 + rng() * 25, .07, 'sine', .1);
 }
-/** The friends walk at Wukong's sides as the camera sees him, never between the two. */
+/** The friends walk at Wukong's sides as the camera sees him, never between the two; wide of the parts at the forge. */
 export function follow(dt: number): void {
   FRIENDS.forEach((n, i) => {
     const u = cast[n].userData;
     if (g.scene === 'title') { u.x = [-1.7, 1.6, 3.3][i]; u.z = 13.2 - Number(i === 2) * .4; u.r = 0; u.walk = 0; return; }
-    const gap = tune.friend_gap, sn = Math.sin(view.yaw), cs = Math.cos(view.yaw), [ax, back] = [[-1, .3], [1, .3], [-2.1, 0]][i];
+    const gap = tune.friend_gap * (step().kind === 'T3' ? 2.5 : 1), sn = Math.sin(view.yaw), cs = Math.cos(view.yaw), [ax, back] = [[-1, .3], [1, .3], [-2.1, 0]][i];
     let x = me.x + cs * ax * gap + sn * back, z = me.z - sn * ax * gap + cs * back;
     if (crowd.all.length) { // around the ring, out of the way
       const r = crowd.ring, a = [-1.25, 1.25, -1.75][i], far = r.r + 2; x = r.x + Math.sin(a) * far; z = r.z + Math.cos(a) * far;

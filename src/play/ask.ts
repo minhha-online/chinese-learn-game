@@ -10,6 +10,8 @@ import { hanziOf, type Word } from '../game/words';
 import { putRibbon } from '../world/ribbons';
 import { putBoard, putProp, type Prop } from '../world/scene';
 import { PARTS } from './cards';
+import { SPLIT, strayParts } from '../game/forge';
+import { forge } from './forge';
 import { hunt } from './crowd';
 import { V, me, save, solved, T, type Step, type Target } from './play';
 
@@ -23,7 +25,8 @@ const LIFT = .95;
 
 const word = (id: string): Word => book.byId.get(id)!;
 const single = (w: Word): boolean => [...w.hanzi].length === 1 && !!HZ[w.hanzi];
-const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && HZ[c].s.length <= tune.write_max_strokes);
+const short = (c: string): boolean => HZ[c].s.length <= tune.write_max_strokes;
+const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && short(c));
 
 /** One syllable with a tone of its own and a recording: it can be flown. */
 const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyin).length === 1 && recorded(w.hanzi);
@@ -35,11 +38,12 @@ export function kindsFor(id: string, poolSize: number): KindId[] {
   if (poolSize >= 3 && single(w)) out.push('T4');
   if (recorded(w.hanzi)) out.push('T9');
   if (flies(w)) out.push('T2');
+  if (SPLIT[w.hanzi]) out.push('T3');
   if (writable(w)) {
     if (hanziOf(w.hanzi).length === 1) out.push('T8');
     if (w.example.hanzi.includes(w.hanzi)) out.push('T12');
     if (PROP[w.hanzi]) out.push('T13');
-  } else if (PARTS[w.hanzi] && w.example.hanzi.includes(w.hanzi)) out.push('T12'); // too long to write whole: the part with the meaning
+  } else if (hanziOf(w.hanzi).every(c => HZ[c] && (short(c) || PARTS[c])) && w.example.hanzi.includes(w.hanzi)) out.push('T12'); // too long to write whole: the part with the meaning
   return out;
 }
 
@@ -104,10 +108,19 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
       go: () => shapes.map((s, i) => go((i - 1) * gap, { id: shapeKey(s), ...(s === mine ? { act: () => solved() } : { no: V(`Không phải! ${w.hanzi} đọc là “${w.pinyin}”.`, `No! ${w.hanzi} is said “${w.pinyin}”.`) }) })),
     };
   }
+  if (qn.kind === 'T3') {
+    const turn = Math.atan2(-ux, -uz), middle = row(0, -.6), gap = innerHeight > innerWidth ? 1.5 : 1.9;
+    return {
+      ...all, ...forge({
+        rounds: [{ ch: w.hanzi, word: w.hanzi, stray: strayParts(w.hanzi, 2, Number(qn.id.slice(-1))), say: V(`Rèn chữ có nghĩa là “${w.meaning.vi}”: nhặt hai mảnh ghép lại.`, `Forge the word that means “${w.meaning.en}”: pick up two parts that join.`) }],
+        where: (i, n) => row((i - (n - 1) / 2) * gap, .9), anvil: { ...middle, y: 2.9, turn }, size: 1.2,
+      }), line: w.hanzi,
+    };
+  }
   if (qn.kind === 'T12') {
     const hole = w.example.hanzi.replace(w.hanzi, '□'.repeat(hanziOf(w.hanzi).length)).replace(/[。！？]$/, '');
     return {
-      ...all, focus, aside: true, line: w.example.hanzi, pad: { text: w.hanzi, rounds: ['blank'], only: writable(w) ? undefined : PARTS },
+      ...all, focus, aside: true, line: w.example.hanzi, pad: { text: w.hanzi, rounds: ['blank'], only: Object.fromEntries(hanziOf(w.hanzi).filter(c => !short(c)).map(c => [c, PARTS[c]])) },
       say: V(`Câu này bị cắn mất một chỗ: ${hole}. Viết lại chữ còn thiếu.`, `A bite is missing from this sentence: ${hole}. Write what is gone.`),
       enter: () => { stepAside(); stand(0, 0, { hz: hole, caption: T(w.example.meaning) }); },
     };

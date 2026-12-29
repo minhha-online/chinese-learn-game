@@ -71,6 +71,36 @@ HSK 7 to 9 waits: its word files are about a third done.
 ## Notes from each session
 (Newest first. Results of the Morning Gate and the user's own words go here.)
 
+### Session 3 (2026-12-29): built, waiting for the user to play
+**What there is now**
+- Door 三 in the village is open. It leads to Pigsy's yard: first the ruined house comes together piece by piece, then a borrowed family moves in. The game saves at every step, with a rest between the two.
+- 17 words (家 女 男 好 字 他 她 你好, then 妈妈 爸爸 哥哥 弟弟 姐姐 妹妹 爱 谢谢 是). 17 tests: T3 ×3, T5 ×3, T12 ×3, T8 ×2, T11 ×2, T14 ×2, T4, T9. Never the same kind twice in a row. A clean run passes every word in 3 kinds, one from memory; an automatic check plays it and counts.
+- T3, Word Forge: pick up two parts and join them. A wrong pair can make another real character (宀 + 女 = 安), and the game says what it means.
+- T11, First Guess: guess a word nobody taught from its parts (你好, 妈妈, 妹妹). A wrong guess costs nothing.
+- T14, Correct Pigsy: he reads a character wrongly, and the player walks to the part that proves it.
+- The Morning Gate and the escaped words use T3 too.
+- New voice clips for all 17 words, their examples and 8 lines of the stage. The check of all 134 clips found none to listen to again.
+
+**Choices made while building**
+- T4, T9 and T12 were added to the kinds the spec names, so that every word gets three kinds and one from memory.
+- As before, each word (or its meaning part) is written once over a faint guide before its other tests. It counts for nothing.
+- The neighbours play the family, so 女 and 男 in the first half are the same people as 妈妈 and 爸爸 in the second.
+- 女 counts as tested in the forge when it is a part of 好 and 她.
+- A paper card no longer covers the panel and its Continue button, in every stage.
+
+**Word check, to pass on to Antigravity**
+- To correct: hsk1_0114 吗 and hsk1_0149 你们, xuéshēng should be xuésheng, as in hsk1_0249. hsk1_0105 块, "Bộ quần áo này" should be "Chiếc áo này". hsk1_0132 哪, example 你是哪国人？ "Bạn là người nước nào?"
+- Could be better: hsk1_0125 面包 uses 早餐 (HSK 4 in our list): 早饭我吃面包。; hsk1_0130 你叫什么名字？
+- HSK levels were not compared with the published list.
+
+**For the next sessions**
+- `src/play/forge.ts` (T3) and `src/play/mend.ts` (T8, T12 on boards) work in any place. T5, T9, T11 and T14 are still in `src/stages/house.ts`.
+- `kin()` in `src/world/models.ts` makes the six people of the family.
+
+**Not checked:** a real phone, how long it takes a person, the new clips by a native ear, the Vietnamese wording and the 15 new Hán Việt readings by the user.
+
+**Morning Gate result and the user's words:** to come.
+
 ### Session 2 (2026-12-29): built, waiting for the user to play
 **What there is now**
 - Door 二 in the village is open. It leads to two islands in the sky: the cliff village and the springs. The game saves at every step, with a rest between the two.

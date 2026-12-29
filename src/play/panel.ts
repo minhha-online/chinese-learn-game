@@ -31,7 +31,7 @@ const safe2 = (s: string): string => [...s].map(safe).join('');
 let near: Target | null = null;
 /** What each key does now. */
 export let keyed: Record<string, () => void> = {};
-const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', N: 'KeyN', G: 'KeyG', 1: 'Digit1', 2: 'Digit2', 3: 'Digit3' };
+const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', N: 'KeyN', G: 'KeyG', 1: 'Digit1', 2: 'Digit2', 3: 'Digit3', 4: 'Digit4' };
 
 export function toggleLang(): void { save.lang = save.lang === 'vi' ? 'en' : 'vi'; store(); refresh(); paintPanel(); }
 export function toggleSound(): void { startAudio(); setMuted(!muted); paintPanel(); }
@@ -42,6 +42,13 @@ export function onLang(f: () => void): void { refresh = f; }
 let title = V('Quảng trường làng', 'The Village Square'), start = V('Bắt đầu', 'Start');
 /** The name of the place, and what the start button says. */
 export function setTitles(o: { place?: Both; start?: Both }): void { title = o.place ?? title; start = o.start ?? start; }
+
+/** Keeps a card clear of the panel, so that it never hides Continue; what does not fit can be scrolled. */
+function fit(card: HTMLElement): void {
+  card.style.maxHeight = ''; if (innerHeight <= 480) return;
+  const r = card.getBoundingClientRect(), low = $('panel').getBoundingClientRect().top - 8;
+  if (r.bottom > low) card.style.maxHeight = `${Math.max(160, innerWidth <= 640 ? low - r.top : 2 * (low - (r.top + r.bottom) / 2))}px`;
+}
 
 export function paintPanel(): void {
   const inPlay = g.scene === 'play';
@@ -81,8 +88,8 @@ export function paintPanel(): void {
     keyed[CODES[o.key] ?? o.key] = o.press;
   }
   const sheet = $('sheet');
-  if (s.card && (!s.pad || q.done && q.t >= (s.cardAfter ?? 0))) { sheet.className = 'cards'; sheet.hidden = false; sheet.innerHTML = s.card(); }
-  else if (!q.pad) sheet.hidden = true;
+  if (s.card && (!s.pad || q.done && q.t >= (s.cardAfter ?? 0))) { sheet.className = 'cards'; sheet.hidden = false; sheet.innerHTML = s.card(); fit(sheet); }
+  else { sheet.style.maxHeight = ''; if (!q.pad) sheet.hidden = true; }
 }
 
 /** Notices what the player stands at, and paints when it changed. */

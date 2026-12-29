@@ -97,6 +97,42 @@ const FIGURES: Record<Who, () => THREE.Group> = {
     const st = j.staff = G(j.armR, .02, -.5, .06); M(st, wire('stick', [[0, -.55, 0], [.03, 0, 0], [0, .5, 0], [.12, .62, 0], [.2, .5, 0]], .035), 0x6b3a18); return p.g;
   },
 };
+/** Pigsy's neighbours, who play his family: mother, father, big and little brother, big and little sister. */
+export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
+const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
+const KIN: Record<Kin, { size: number; make: () => THREE.Group }> = {
+  ma: { size: 1, make() {
+    const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
+    M(h, ball(.37, 22), C.ink, 0, .37, -.08); M(h, ball(.2, 16), C.ink, 0, .78, -.1); M(h, ring(.15, .035), C.gold, 0, .67, -.1, Math.PI / 2); M(h, ball(.06, 10), C.verm, .3, .52, .12);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); M(b, box(.36, .5, .04), C.cream, 0, .52, .34, -.18); return g;
+  } },
+  ba: { size: 1.06, make() {
+    const { g, h } = person({ id: 'ba', wide: .36, shape: slim, coat: 0x2f5f94, legs: 0x3a3f5c, cuff: 0xc9d6ea, skin: 0xf0c090, belt: [C.wood, .29, .84], mood: .12 });
+    M(h, ball(.37, 22), C.ink, 0, .38, -.08, 0, 0, 0, [1, .96, 1]); M(h, ball(.12, 12), C.ink, 0, .8, -.06); M(h, tube(.09, .11, .1, 12), 0x2f5f94, 0, .72, -.06);
+    for (const s of [-1, 1]) M(h, pill(.03, .13), C.ink, s * .08, .17, .34, 0, 0, Math.PI / 2 - s * .35); M(h, cone(.07, .2, 10), C.ink, 0, .0, .29, Math.PI - .2); M(h, ball(.05, 10), 0xe0a070, 0, .25, .36); return g;
+  } },
+  ge: { size: .92, make() {
+    const { g, h } = person({ id: 'ge', shape: slim, coat: 0x1f8a6a, legs: 0x4a5a3a, cuff: C.gold, skin: 0xf6c49a, belt: [C.gold, .29, .84], mood: .2 });
+    M(h, ball(.37, 22), C.ink, 0, .38, -.08); M(h, ball(.15, 14), C.ink, 0, .8, -.08, 0, 0, 0, [1, 1.3, 1]); M(h, ring(.11, .035), C.verm, 0, .7, -.08, Math.PI / 2); M(h, wire('smile3', [[-.09, .17, .335], [0, .12, .35], [.09, .17, .335]], .014), C.ink); return g;
+  } },
+  di: { size: .6, make() {
+    const { g, h } = person({ id: 'di', shape: slim, coat: 0xf08a2a, legs: 0x2f6f8f, cuff: C.cream, skin: 0xf9cda4, belt: [C.verm, .29, .84], mood: -.1 });
+    M(h, ball(.35, 20), 0xf9cda4, 0, .33, -.03); for (const [x, y, z, r] of [[0, .68, .14, .11], [.05, .72, .2, .07], [-.05, .71, .2, .07]]) M(h, ball(r, 10), C.ink, x, y, z); for (const s of [-1, 1]) { M(h, ball(.09, 10), 0xf9cda4, s * .37, .27, 0, 0, 0, 0, [.5, 1.1, .9]); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]); }
+    M(h, ball(.06, 10), 0x8f3a3a, 0, .13, .335, 0, 0, 0, [1.1, .8, .4]); return g;
+  } },
+  jie: { size: .9, make() {
+    const { g, h } = person({ id: 'jie', long: 1, wide: .3, shape: gown, coat: cloth('jie', '#2f8f9a', '#c9f0ec', 'moon', 5, 3), legs: C.cream, cuff: 0xc9f0ec, sleeve: 0x2f8f9a, skin: 0xfbdcb6, belt: [C.cream, .29, .86], mood: .02 });
+    M(h, ball(.37, 22), C.ink, 0, .37, -.08); for (const s of [-1, 1]) { M(h, wire('braid' + s, [[s * .3, .4, -.02], [s * .42, .1, .1], [s * .36, -.25, .22], [s * .33, -.5, .24]], .075), C.ink); M(h, ball(.08, 10), C.verm, s * .33, -.52, .24); } M(h, ball(.09, 10), 0xf6a6b8, .2, .68, .14); M(h, ball(.05, 8), C.gold, .21, .7, .22);
+    M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  mei: { size: .58, make() {
+    const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });
+    M(h, ball(.37, 22), C.ink, 0, .37, -.08); for (const s of [-1, 1]) { M(h, ball(.18, 14), C.ink, s * .3, .7, -.04); M(h, ring(.13, .04), C.verm, s * .24, .6, -.03, Math.PI / 2, s * .5); M(h, ball(.06, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(h, ball(.05, 10), 0x8f3a3a, 0, .13, .33, 0, 0, 0, [1.2, .8, .4]); return g;
+  } },
+};
+/** One of the family, at their own size: the big ones are older. */
+function kin(name: Kin): THREE.Group { const g = KIN[name].make(); g.userData.phase = 260 + name.charCodeAt(0) * 37; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); bake(g); g.scale.setScalar(KIN[name].size); return g; }
 /** Build a figure and keep its outline switch from leaking into the scenery. */
 const PHASE = { wukong: 359, pigsy: 452, tripitaka: 559, sandy: 639, villager: 748 }; // so the five never sway in step
 function figure(name: Who): THREE.Group { const g = FIGURES[name](); g.userData.phase = PHASE[name]; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); return bake(g); }
@@ -235,4 +271,4 @@ function skyLamp(kind: 'sun' | 'moon'): THREE.Group { const g = new THREE.Group(
 function sunBall(): THREE.Group { const g = new THREE.Group(), m = mat(0xffc23a, { glow: .9 }); M(g, ball(.8, 24), m, 0, 0, 0, 0, 0, 0, [1, 1, .4]).castShadow = false; for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283; M(g, cone(.13, .42, 5), mat(0xff8a2a, { glow: .8 }), Math.sin(a) * 1.08, Math.cos(a) * 1.08, 0, 0, 0, -a).castShadow = false; } return g; }
 /** A crescent moon. */
 function moonBall(): THREE.Group { const g = new THREE.Group(); M(g, geo('crescent', () => { const s = new THREE.Shape(); s.absarc(0, 0, 1, .9, 5.38, false); s.absarc(.55, 0, .82, 4.95, 1.33, true); return new THREE.ExtrudeGeometry(s, { depth: .22, bevelEnabled: true, bevelSize: .04, bevelThickness: .04, curveSegments: 24 }); }), mat(0xfff2b8, { glow: .85 }), .2, 0, -.1, 0, 0, .35).castShadow = false; return g; }
-export { house, peaches, skyLamp, sunBall, moonBall, many, geo, lathe, wire, roofGeo, board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome };
+export { kin, house, peaches, skyLamp, sunBall, moonBall, many, geo, lathe, wire, roofGeo, board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome };

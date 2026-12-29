@@ -1,0 +1,10 @@
+{
+  "he_brother": { "zh": "他是我哥哥。", "py": "Tā shì wǒ gēge.", "vi": "Anh ấy là anh trai tôi.", "en": "He is my older brother.", "words": ["他", "是", "我", "哥哥"] },
+  "he_little": { "zh": "他是我弟弟。", "py": "Tā shì wǒ dìdi.", "vi": "Cậu ấy là em trai tôi.", "en": "He is my younger brother.", "words": ["他", "是", "我", "弟弟"] },
+  "she_little": { "zh": "她是我妹妹。", "py": "Tā shì wǒ mèimei.", "vi": "Cô bé là em gái tôi.", "en": "She is my younger sister.", "words": ["她", "是", "我", "妹妹"] },
+  "she_sister": { "zh": "她是我姐姐。", "py": "Tā shì wǒ jiějie.", "vi": "Chị ấy là chị gái tôi.", "en": "She is my older sister.", "words": ["她", "是", "我", "姐姐"] },
+  "thanks_ma": { "zh": "谢谢妈妈。", "py": "Xièxie māma.", "vi": "Con cảm ơn mẹ.", "en": "Thank you, Mom.", "words": ["谢谢", "妈妈"] },
+  "thanks_ba": { "zh": "谢谢爸爸。", "py": "Xièxie bàba.", "vi": "Con cảm ơn bố.", "en": "Thank you, Dad.", "words": ["谢谢", "爸爸"] },
+  "love_buns": { "zh": "我爱包子。", "py": "Wǒ ài bāozi.", "vi": "Tôi yêu bánh bao.", "en": "I love steamed buns.", "words": ["我", "爱", "包子"] },
+  "love_ma": { "zh": "我爱妈妈。", "py": "Wǒ ài māma.", "vi": "Con yêu mẹ.", "en": "I love Mom.", "words": ["我", "爱", "妈妈"] }
+}
