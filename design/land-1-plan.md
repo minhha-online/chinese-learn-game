@@ -81,12 +81,12 @@ HSK 7 to 9 waits: its word files are about a third done.
 **The voice service (item 6)**
 - The free service (Fish Audio through OpenRouter) made 45 of 45 clips in one go, but allows only 50 requests a day, and without a named voice the speaker changes each time. The one steady named voice was low and creaky, with tones hard to hear.
 - So the clips now come from Kokoro, a free open voice, run by `tools/voice/make_voice.py`: 45 of 45 clips, one speaker. A pitch check found the written tone in all 28 single words. No native speaker has listened yet.
-- To decide: is this voice good enough to keep for Land 1?
+- Decided by the user (2026-12-29): keep this voice for Land 1.
 
 **For the next sessions**
 - Help fades word by word, with each word's own run of right answers, not once for the whole game.
 - Stages 1 and 2 may meet words the square has already taught: 我, 想, 喝, 水, 包子, 茶.
-- `data/han_viet.json` holds the Hán Việt readings shown on the cards. They were written by Claude and need the user's eye: 包子 "bao tử" is right as a reading, but also means "stomach" in Vietnamese.
+- `data/han_viet.json` holds the Hán Việt readings shown on the cards. They were written by Claude and the user has not gone through them all. Decided by the user (2026-12-29): 包子 keeps "bao tử", though it also means "stomach" in Vietnamese.
 
 **Not checked:** a real phone, the voice by a native ear, the Vietnamese wording by the user.
 
