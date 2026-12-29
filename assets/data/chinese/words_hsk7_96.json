@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4751",
+    "hanzi": "演习",
+    "pinyin": "yǎnxí",
+    "meaning": {
+      "vi": "diễn tập",
+      "en": "drill; exercise; maneuver"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校今天下午举行了一次消防演习。",
+      "pinyin": "Xuéxiào jīntiān xiàwǔ jǔxíng le yícì xiāofáng yǎnxí.",
+      "meaning": {
+        "vi": "Chiều nay trường học đã tổ chức một buổi diễn tập phòng cháy chữa cháy.",
+        "en": "The school held a fire drill this afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4752",
+    "hanzi": "眼下",
+    "pinyin": "yǎnxià",
+    "meaning": {
+      "vi": "hiện tại; lúc này; trước mắt",
+      "en": "at present; right now; for the moment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "眼下最重要的事情是先把合同签好。",
+      "pinyin": "Yǎnxià zuì zhòngyào de shìqing shì xiān bǎ hétong qiānhǎo.",
+      "meaning": {
+        "vi": "Việc quan trọng nhất lúc này là ký xong hợp đồng trước.",
+        "en": "The most important thing right now is to get the contract signed first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4753",
+    "hanzi": "沿线",
+    "pinyin": "yánxiàn",
+    "meaning": {
+      "vi": "dọc tuyến (đường, sông, đường sắt)",
+      "en": "along the line; along the route"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条新铁路让沿线城市的发展快了很多。",
+      "pinyin": "Zhè tiáo xīn tiělù ràng yánxiàn chéngshì de fāzhǎn kuài le hěn duō.",
+      "meaning": {
+        "vi": "Tuyến đường sắt mới này giúp các thành phố dọc tuyến phát triển nhanh hơn nhiều.",
+        "en": "This new railway has sped up the development of cities along the line."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4754",
+    "hanzi": "言行",
+    "pinyin": "yánxíng",
+    "meaning": {
+      "vi": "lời nói và việc làm",
+      "en": "words and deeds; speech and conduct"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要注意自己的言行，学会尊重别人。",
+      "pinyin": "Wǒmen yào zhùyì zìjǐ de yánxíng, xuéhuì zūnzhòng biérén.",
+      "meaning": {
+        "vi": "Chúng ta cần chú ý lời nói và việc làm của mình, học cách tôn trọng người khác.",
+        "en": "We should pay attention to our words and deeds and learn to respect others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4755",
+    "hanzi": "演绎",
+    "pinyin": "yǎnyì",
+    "meaning": {
+      "vi": "diễn dịch; thể hiện (nghệ thuật, vai diễn)",
+      "en": "to deduce; to perform; to interpret (a role)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她把那个古老的故事演绎得非常感人。",
+      "pinyin": "Tā bǎ nàge gǔlǎo de gùshi yǎnyì de fēicháng gǎnrén.",
+      "meaning": {
+        "vi": "Cô ấy thể hiện câu chuyện cổ đó vô cùng cảm động.",
+        "en": "She performed that ancient story very movingly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4756",
+    "hanzi": "沿用",
+    "pinyin": "yányòng",
+    "meaning": {
+      "vi": "tiếp tục dùng (cách cũ, quy định cũ)",
+      "en": "to continue to use (an old method, rule, or name)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个老字号至今还沿用着当年的名字。",
+      "pinyin": "Zhège lǎozìhào zhìjīn hái yányòng zhe dāngnián de míngzi.",
+      "meaning": {
+        "vi": "Cửa hàng lâu đời này đến nay vẫn tiếp tục dùng tên từ năm xưa.",
+        "en": "This time-honored shop still continues to use its original name today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4757",
+    "hanzi": "燕子",
+    "pinyin": "yànzi",
+    "meaning": {
+      "vi": "chim én",
+      "en": "swallow (bird)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天来了，燕子又飞回屋檐下做窝了。",
+      "pinyin": "Chūntiān lái le, yànzi yòu fēihuí wūyán xià zuò wō le.",
+      "meaning": {
+        "vi": "Mùa xuân đến rồi, chim én lại bay về dưới mái hiên làm tổ.",
+        "en": "Spring is here, and the swallows have flown back under the eaves to build nests."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4758",
+    "hanzi": "窑",
+    "pinyin": "yáo",
+    "meaning": {
+      "vi": "lò nung (gạch, gốm)",
+      "en": "kiln; cave dwelling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "村口那座烧陶瓷的旧窑已经有百年历史了。",
+      "pinyin": "Cūnkǒu nà zuò shāo táocí de jiù yáo yǐjīng yǒu bǎinián lìshǐ le.",
+      "meaning": {
+        "vi": "Lò nung gốm cũ ở đầu làng đã có lịch sử trăm năm rồi.",
+        "en": "That old pottery kiln at the village entrance has a hundred-year history."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4759",
+    "hanzi": "邀",
+    "pinyin": "yāo",
+    "meaning": {
+      "vi": "mời; mời mọc",
+      "en": "to invite; to ask"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我邀了几个老朋友来家里吃晚饭。",
+      "pinyin": "Zhōumò wǒ yāo le jǐ gè lǎo péngyou lái jiā lǐ chī wǎnfàn.",
+      "meaning": {
+        "vi": "Cuối tuần tôi mời vài người bạn cũ đến nhà ăn tối.",
+        "en": "This weekend I invited a few old friends over for dinner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4760",
+    "hanzi": "摇摆",
+    "pinyin": "yáobǎi",
+    "meaning": {
+      "vi": "lắc lư; dao động (thái độ, lập trường)",
+      "en": "to sway; to swing; to waver"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做决定的时候不要一直摇摆不定。",
+      "pinyin": "Zuò juédìng de shíhou búyào yìzhí yáobǎi búdìng.",
+      "meaning": {
+        "vi": "Khi đưa ra quyết định đừng cứ mãi dao động do dự.",
+        "en": "Don't keep wavering when making a decision."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4761",
+    "hanzi": "药材",
+    "pinyin": "yàocái",
+    "meaning": {
+      "vi": "dược liệu",
+      "en": "medicinal herbs; medicinal materials"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈去市场买了一些煲汤用的药材。",
+      "pinyin": "Māma qù shìchǎng mǎi le yìxiē bāotāng yòng de yàocái.",
+      "meaning": {
+        "vi": "Mẹ ra chợ mua một ít dược liệu để nấu canh.",
+        "en": "Mom went to the market to buy some medicinal herbs for making soup."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4762",
+    "hanzi": "药方",
+    "pinyin": "yàofāng",
+    "meaning": {
+      "vi": "toa thuốc; đơn thuốc",
+      "en": "prescription; medical recipe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请拿着这张药方到一楼药房去拿药。",
+      "pinyin": "Qǐng názhe zhè zhāng yàofāng dào yīlóu yàofáng qù ná yào.",
+      "meaning": {
+        "vi": "Xin cầm đơn thuốc này xuống nhà thuốc tầng một lấy thuốc.",
+        "en": "Please take this prescription to the pharmacy on the first floor to pick up your medicine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4763",
+    "hanzi": "妖怪",
+    "pinyin": "yāoguài",
+    "meaning": {
+      "vi": "yêu quái; quái vật",
+      "en": "monster; demon; goblin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟最爱听孙悟空打妖怪的故事。",
+      "pinyin": "Dìdi zuì ài tīng Sūn Wùkōng dǎ yāoguài de gùshi.",
+      "meaning": {
+        "vi": "Em trai thích nghe nhất truyện Tôn Ngộ Không đánh yêu quái.",
+        "en": "My younger brother loves listening to stories about Sun Wukong fighting demons."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4764",
+    "hanzi": "要害",
+    "pinyin": "yàohài",
+    "meaning": {
+      "vi": "chỗ hiểm yếu; điểm mấu chốt",
+      "en": "vital part; crucial point; key issue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的分析一下子就抓住了问题的要害。",
+      "pinyin": "Tā de fēnxī yíxiàzi jiù zhuāzhù le wèntí de yàohài.",
+      "meaning": {
+        "vi": "Phân tích của anh ấy lập tức nắm trúng điểm mấu chốt của vấn đề.",
+        "en": "His analysis immediately got to the crux of the problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4765",
+    "hanzi": "要好",
+    "pinyin": "yàohǎo",
+    "meaning": {
+      "vi": "thân thiết; chơi thân",
+      "en": "on good terms; close (friends)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们俩从小一起长大，关系非常要好。",
+      "pinyin": "Wǒmen liǎ cóngxiǎo yìqǐ zhǎngdà, guānxì fēicháng yàohǎo.",
+      "meaning": {
+        "vi": "Hai đứa tôi lớn lên cùng nhau từ nhỏ, quan hệ rất thân thiết.",
+        "en": "The two of us grew up together and are very close."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4766",
+    "hanzi": "摇晃",
+    "pinyin": "yáohuàng",
+    "meaning": {
+      "vi": "lắc lư; rung lắc",
+      "en": "to rock; to sway; to shake"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公交车开动的时候有点摇晃，请抓稳扶手。",
+      "pinyin": "Gōngjiāochē kāidòng de shíhou yǒudiǎn yáohuàng, qǐng zhuāwěn fúshǒu.",
+      "meaning": {
+        "vi": "Khi xe buýt chạy hơi rung lắc, xin hãy bám chắc tay vịn.",
+        "en": "The bus shakes a bit when it moves, so please hold onto the handrail."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4767",
+    "hanzi": "要紧",
+    "pinyin": "yàojǐn",
+    "meaning": {
+      "vi": "quan trọng; nghiêm trọng",
+      "en": "important; serious; matter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这点小伤不要紧，擦点药过几天就好了。",
+      "pinyin": "Zhè diǎn xiǎo shāng búyàojǐn, cā diǎn yào guò jǐ tiān jiù hǎo le.",
+      "meaning": {
+        "vi": "Vết thương nhỏ này không nghiêm trọng đâu, bôi chút thuốc vài hôm là khỏi.",
+        "en": "This minor injury isn't serious; put on some medicine and it will heal in a few days."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4768",
+    "hanzi": "遥控",
+    "pinyin": "yáokòng",
+    "meaning": {
+      "vi": "điều khiển từ xa",
+      "en": "to remote-control; remote control"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这台空调可以用手机直接遥控开关。",
+      "pinyin": "Zhè tái kōngtiáo kěyǐ yòng shǒujī zhíjiē yáokòng kāiguān.",
+      "meaning": {
+        "vi": "Chiếc điều hòa này có thể dùng điện thoại bật tắt từ xa trực tiếp.",
+        "en": "This air conditioner can be turned on and off remotely via a phone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4769",
+    "hanzi": "摇篮",
+    "pinyin": "yáolán",
+    "meaning": {
+      "vi": "cái nôi; nơi khởi nguồn",
+      "en": "cradle; birthplace (fig.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "宝宝躺在摇篮里，很快就安静地睡着了。",
+      "pinyin": "Bǎobao tǎng zài yáolán lǐ, hěn kuài jiù ānjìng de shuìzháo le.",
+      "meaning": {
+        "vi": "Em bé nằm trong nôi, chẳng mấy chốc đã yên lặng ngủ thiếp đi.",
+        "en": "The baby lay in the cradle and quickly fell peacefully asleep."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4770",
+    "hanzi": "要领",
+    "pinyin": "yàolǐng",
+    "meaning": {
+      "vi": "điểm chính; yếu lĩnh",
+      "en": "main points; essentials; knack"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要掌握了要领，学游泳其实并不难。",
+      "pinyin": "Zhǐyào zhǎngwò le yàolǐng, xué yóuyǒng qíshí bìng bù nán.",
+      "meaning": {
+        "vi": "Chỉ cần nắm vững yếu lĩnh, học bơi thực ra không hề khó.",
+        "en": "As long as you grasp the essentials, learning to swim is actually not hard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4771",
+    "hanzi": "要命",
+    "pinyin": "yàomìng",
+    "meaning": {
+      "vi": "chết người; cực kỳ, vô cùng",
+      "en": "deadly; extreme; awful (intensifier)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天外面热得要命，我都不想出门了。",
+      "pinyin": "Jīntiān wàimiàn rè de yàomìng, wǒ dōu bù xiǎng chūmén le.",
+      "meaning": {
+        "vi": "Hôm nay ngoài trời nóng kinh khủng, tôi chẳng muốn ra khỏi nhà nữa.",
+        "en": "It's terribly hot outside today; I don't even want to go out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4772",
+    "hanzi": "要强",
+    "pinyin": "yàoqiáng",
+    "meaning": {
+      "vi": "hiếu thắng; có chí tiến thủ, không chịu thua kém",
+      "en": "eager to excel; ambitious; competitive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她性格很要强，什么事都想做到最好。",
+      "pinyin": "Tā xìnggé hěn yàoqiáng, shénme shì dōu xiǎng zuòdào zuì hǎo.",
+      "meaning": {
+        "vi": "Cô ấy tính rất hiếu thắng, việc gì cũng muốn làm tốt nhất.",
+        "en": "She is very driven and wants to do everything to the very best."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4773",
+    "hanzi": "谣言",
+    "pinyin": "yáoyán",
+    "meaning": {
+      "vi": "tin đồn; lời đồn thất thiệt",
+      "en": "rumor; groundless story"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "网上的消息不一定都可靠，别轻信谣言。",
+      "pinyin": "Wǎngshàng de xiāoxi bù yídìng dōu kěkào, bié qīngxìn yáoyán.",
+      "meaning": {
+        "vi": "Tin tức trên mạng chưa chắc đã đáng tin cả, đừng nhẹ dạ tin lời đồn.",
+        "en": "Online news isn't always reliable; don't easily believe rumors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4774",
+    "hanzi": "耀眼",
+    "pinyin": "yàoyǎn",
+    "meaning": {
+      "vi": "chói mắt; rực rỡ, nổi bật",
+      "en": "dazzling; glaring; brilliant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中午的阳光特别耀眼，出门记得戴墨镜。",
+      "pinyin": "Zhōngwǔ de yángguāng tèbié yàoyǎn, chūmén jìde dài mòjìng.",
+      "meaning": {
+        "vi": "Ánh nắng buổi trưa rất chói mắt, ra ngoài nhớ đeo kính râm.",
+        "en": "The midday sunlight is especially dazzling; remember to wear sunglasses when going out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4775",
+    "hanzi": "摇摇欲坠",
+    "pinyin": "yáoyáo-yùzhuì",
+    "meaning": {
+      "vi": "lung lay sắp đổ",
+      "en": "tottering; shaky; on the verge of collapse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "狂风吹过，院子里那棵老树看起来摇摇欲坠。",
+      "pinyin": "Kuángfēng chuīguò, yuànzi lǐ nà kē lǎoshù kànqǐlai yáoyáo-yùzhuì.",
+      "meaning": {
+        "vi": "Gió lớn thổi qua, cây cổ thụ trong sân trông lung lay sắp đổ.",
+        "en": "As the fierce wind blew, the old tree in the yard looked ready to topple."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4776",
+    "hanzi": "压迫",
+    "pinyin": "yāpò",
+    "meaning": {
+      "vi": "áp bức; chèn ép; đè nặng",
+      "en": "to oppress; to repress; to constrict"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期低头看手机会压迫颈椎，对身体不好。",
+      "pinyin": "Chángqī dītóu kàn shǒujī huì yāpò jǐngzhuī, duì shēntǐ bù hǎo.",
+      "meaning": {
+        "vi": "Cúi đầu xem điện thoại lâu ngày sẽ chèn ép đốt sống cổ, không tốt cho sức khỏe.",
+        "en": "Looking down at your phone for long periods puts pressure on your neck and is bad for your health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4777",
+    "hanzi": "鸦雀无声",
+    "pinyin": "yāquè-wúshēng",
+    "meaning": {
+      "vi": "im phăng phắc; lặng ngắt như tờ",
+      "en": "completely silent; not a sound to be heard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师一走进教室，里面立刻鸦雀无声。",
+      "pinyin": "Lǎoshī yì zǒujìn jiàoshì, lǐmiàn lìkè yāquè-wúshēng.",
+      "meaning": {
+        "vi": "Giáo viên vừa bước vào lớp, bên trong lập tức im phăng phắc.",
+        "en": "As soon as the teacher walked into the classroom, it immediately fell completely silent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4778",
+    "hanzi": "丫头",
+    "pinyin": "yātou",
+    "meaning": {
+      "vi": "cô bé, con bé (thân mật); nha hoàn (xưa)",
+      "en": "girl; lass; maidservant (old)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这小丫头嘴真甜，见人就笑着打招呼。",
+      "pinyin": "Zhè xiǎo yātou zuǐ zhēn tián, jiàn rén jiù xiàozhe dǎ zhāohu.",
+      "meaning": {
+        "vi": "Con bé này khéo nói thật đấy, gặp ai cũng cười chào hỏi.",
+        "en": "This little girl is so sweet-spoken, smiling and greeting everyone she sees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4779",
+    "hanzi": "压抑",
+    "pinyin": "yāyì",
+    "meaning": {
+      "vi": "đè nén, kìm nén; ngột ngạt, u uất",
+      "en": "to suppress; to restrain; stifling; depressed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "难过的时候可以哭出来，别总是压抑自己的情绪。",
+      "pinyin": "Nánguò de shíhou kěyǐ kūchūlai, bié zǒngshì yāyì zìjǐ de qíngxù.",
+      "meaning": {
+        "vi": "Lúc buồn có thể khóc ra, đừng lúc nào cũng kìm nén cảm xúc của mình.",
+        "en": "It's okay to cry when you're sad; don't always bottle up your emotions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4780",
+    "hanzi": "压榨",
+    "pinyin": "yāzhà",
+    "meaning": {
+      "vi": "bóc lột; ép (dầu, nước)",
+      "en": "to exploit; to squeeze; to press (oil or juice)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家店卖的花生油是用新鲜花生直接压榨的。",
+      "pinyin": "Zhè jiā diàn mài de huāshēngyóu shì yòng xīnxiān huāshēng zhíjiē yāzhà de.",
+      "meaning": {
+        "vi": "Dầu lạc cửa hàng này bán được ép trực tiếp từ lạc tươi.",
+        "en": "The peanut oil sold in this shop is pressed directly from fresh peanuts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4781",
+    "hanzi": "压制",
+    "pinyin": "yāzhì",
+    "meaning": {
+      "vi": "áp chế; đè nén; kiềm chế",
+      "en": "to suppress; to hold down; to overpower"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "主队在下半场完全压制了对手的进攻。",
+      "pinyin": "Zhǔduì zài xiàbànchǎng wánquán yāzhì le duìshǒu de jìngōng.",
+      "meaning": {
+        "vi": "Đội chủ nhà đã áp chế hoàn toàn hàng công đối thủ trong hiệp hai.",
+        "en": "The home team completely suppressed the opponent's attack in the second half."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4782",
+    "hanzi": "压轴",
+    "pinyin": "yāzhòu",
+    "meaning": {
+      "vi": "tiết mục đinh cuối chương trình; diễn áp chót",
+      "en": "finale; highlight act (usually near the end of a show)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚会最后的压轴节目非常精彩，全场掌声不断。",
+      "pinyin": "Wǎnhuì zuìhòu de yāzhòu jiémù fēicháng jīngcǎi, quánchǎng zhǎngshēng búduàn.",
+      "meaning": {
+        "vi": "Tiết mục đinh cuối cùng của buổi dạ hội vô cùng đặc sắc, cả hội trường vỗ tay không ngớt.",
+        "en": "The finale act of the evening show was wonderful, drawing nonstop applause from the whole audience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4783",
+    "hanzi": "夜班",
+    "pinyin": "yèbān",
+    "meaning": {
+      "vi": "ca đêm",
+      "en": "night shift"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸这周上夜班，白天得在家里睡觉。",
+      "pinyin": "Bàba zhè zhōu shàng yèbān, báitiān děi zài jiā lǐ shuìjiào.",
+      "meaning": {
+        "vi": "Tuần này bố làm ca đêm, ban ngày phải ngủ ở nhà.",
+        "en": "Dad is on the night shift this week and has to sleep at home during the day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4784",
+    "hanzi": "野餐",
+    "pinyin": "yěcān",
+    "meaning": {
+      "vi": "đi dã ngoại ăn uống; picnic",
+      "en": "picnic; to have a picnic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "明天天气不错，我们带些水果去公园野餐吧。",
+      "pinyin": "Míngtiān tiānqì búcuò, wǒmen dài xiē shuǐguǒ qù gōngyuán yěcān ba.",
+      "meaning": {
+        "vi": "Ngày mai thời tiết đẹp đấy, chúng ta mang ít trái cây ra công viên dã ngoại đi.",
+        "en": "The weather is nice tomorrow; let's bring some fruit and have a picnic in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4785",
+    "hanzi": "业绩",
+    "pinyin": "yèjì",
+    "meaning": {
+      "vi": "thành tích công việc; doanh số",
+      "en": "performance; achievement; sales results"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为她今年业绩突出，公司决定给她升职。",
+      "pinyin": "Yīnwèi tā jīnnián yèjì tūchū, gōngsī juédìng gěi tā shēngzhí.",
+      "meaning": {
+        "vi": "Vì thành tích năm nay của cô ấy nổi bật, công ty quyết định thăng chức cho cô ấy.",
+        "en": "Because her performance this year was outstanding, the company decided to promote her."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4786",
+    "hanzi": "液晶",
+    "pinyin": "yèjīng",
+    "meaning": {
+      "vi": "tinh thể lỏng (LCD)",
+      "en": "liquid crystal (LCD)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在大多数电视机都采用高清液晶屏幕。",
+      "pinyin": "Xiànzài dàduōshù diànshìjī dōu cǎiyòng gāoqīng yèjīng píngmù.",
+      "meaning": {
+        "vi": "Hiện nay phần lớn TV đều dùng màn hình tinh thể lỏng độ nét cao.",
+        "en": "Nowadays most televisions use high-definition LCD screens."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4787",
+    "hanzi": "野蛮",
+    "pinyin": "yěmán",
+    "meaning": {
+      "vi": "dã man; thô bạo; man rợ",
+      "en": "barbaric; brutal; uncivilized"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应当反对任何形式的野蛮行为。",
+      "pinyin": "Wǒmen yīngdāng fǎnduì rènhé xíngshì de yěmán xíngwéi.",
+      "meaning": {
+        "vi": "Chúng ta nên phản đối mọi hình thức hành vi thô bạo.",
+        "en": "We should oppose all forms of barbaric behavior."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4788",
+    "hanzi": "野兽",
+    "pinyin": "yěshòu",
+    "meaning": {
+      "vi": "thú dữ; thú hoang",
+      "en": "wild beast; wild animal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片深山里经常有野兽出没，游客不要乱跑。",
+      "pinyin": "Zhè piàn shēnshān lǐ jīngcháng yǒu yěshòu chūmò, yóukè búyào luàn pǎo.",
+      "meaning": {
+        "vi": "Trong vùng núi sâu này thường có thú dữ lui tới, du khách đừng đi lung tung.",
+        "en": "Wild beasts frequently appear in these deep mountains, so tourists shouldn't wander off."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4789",
+    "hanzi": "夜校",
+    "pinyin": "yèxiào",
+    "meaning": {
+      "vi": "trường học ban đêm; lớp học buổi tối",
+      "en": "night school; evening school"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下班后他去夜校学英语，已经坚持一年了。",
+      "pinyin": "Xiàbān hòu tā qù yèxiào xué Yīngyǔ, yǐjīng jiānchí yìnián le.",
+      "meaning": {
+        "vi": "Sau giờ tan làm anh ấy đi học tiếng Anh ở lớp buổi tối, đã kiên trì được một năm rồi.",
+        "en": "After work, he goes to night school to learn English and has kept it up for a year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4790",
+    "hanzi": "夜宵",
+    "pinyin": "yèxiāo",
+    "meaning": {
+      "vi": "đồ ăn khuya; bữa ăn đêm",
+      "en": "late-night snack; midnight meal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "加班到十一点，同事们一起去街边吃夜宵。",
+      "pinyin": "Jiābān dào shíyī diǎn, tóngshìmen yìqǐ qù jiēbiān chī yèxiāo.",
+      "meaning": {
+        "vi": "Tăng ca đến mười một giờ, các đồng nghiệp cùng nhau ra quán ven đường ăn khuya.",
+        "en": "After working overtime until eleven, the colleagues went to a street stall for a late-night snack."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4791",
+    "hanzi": "野心",
+    "pinyin": "yěxīn",
+    "meaning": {
+      "vi": "tham vọng; dã tâm",
+      "en": "ambition; wild ambition (often negative)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的野心很大，总想一个人控制整个公司。",
+      "pinyin": "Tā de yěxīn hěn dà, zǒng xiǎng yígè rén kòngzhì zhěnggè gōngsī.",
+      "meaning": {
+        "vi": "Dã tâm của anh ta rất lớn, lúc nào cũng muốn một mình kiểm soát cả công ty.",
+        "en": "He has huge ambition and always wants to control the entire company by himself."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4792",
+    "hanzi": "夜以继日",
+    "pinyin": "yèyǐjìrì",
+    "meaning": {
+      "vi": "ngày đêm liên tục; thâu đêm suốt sáng",
+      "en": "day and night; around the clock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科研人员夜以继日地工作，终于完成了实验。",
+      "pinyin": "Kēyán rényuán yèyǐjìrì de gōngzuò, zhōngyú wánchéng le shíyàn.",
+      "meaning": {
+        "vi": "Các nhà nghiên cứu làm việc ngày đêm liên tục, cuối cùng cũng hoàn thành thí nghiệm.",
+        "en": "The researchers worked day and night and finally completed the experiment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4793",
+    "hanzi": "椰子",
+    "pinyin": "yēzi",
+    "meaning": {
+      "vi": "quả dừa; trái dừa",
+      "en": "coconut"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "去海边玩的时候，我喝了一个冰凉的椰子。",
+      "pinyin": "Qù hǎibiān wán de shíhou, wǒ hē le yígè bīngliáng de yēzi.",
+      "meaning": {
+        "vi": "Khi đi chơi biển, tôi đã uống một quả dừa mát lạnh.",
+        "en": "When I visited the beach, I drank a chilled coconut."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4794",
+    "hanzi": "议",
+    "pinyin": "yì",
+    "meaning": {
+      "vi": "bàn luận; nghị luận; đề nghị",
+      "en": "to discuss; to deliberate; to propose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事比较复杂，等大家回来再议吧。",
+      "pinyin": "Zhè jiàn shì bǐjiào fùzá, děng dàjiā huílai zài yì ba.",
+      "meaning": {
+        "vi": "Việc này khá phức tạp, đợi mọi người về rồi bàn tiếp nhé.",
+        "en": "This matter is rather complicated; let's discuss it again once everyone is back."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4795",
+    "hanzi": "亦",
+    "pinyin": "yì",
+    "meaning": {
+      "vi": "cũng (văn viết)",
+      "en": "also; too (literary)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这样做可以省时间，效果亦非常不错。",
+      "pinyin": "Zhèyàng zuò kěyǐ shěng shíjiān, xiàoguǒ yì fēicháng búcuò.",
+      "meaning": {
+        "vi": "Làm như vậy có thể tiết kiệm thời gian, hiệu quả cũng rất tốt.",
+        "en": "Doing it this way saves time, and the effect is also very good."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4796",
+    "hanzi": "译",
+    "pinyin": "yì",
+    "meaning": {
+      "vi": "dịch; phiên dịch",
+      "en": "to translate; to interpret"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本小说已经被译成十多种语言出版了。",
+      "pinyin": "Zhè běn xiǎoshuō yǐjīng bèi yì chéng shí duō zhǒng yǔyán chūbǎn le.",
+      "meaning": {
+        "vi": "Cuốn tiểu thuyết này đã được dịch ra hơn mười thứ tiếng và xuất bản rồi.",
+        "en": "This novel has already been translated and published in more than ten languages."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4797",
+    "hanzi": "溢",
+    "pinyin": "yì",
+    "meaning": {
+      "vi": "tràn; tràn ra; quá mức",
+      "en": "to overflow; to spill over; excessive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "杯子倒得太满了，水都快溢出来了。",
+      "pinyin": "Bēizi dào de tài mǎn le, shuǐ dōu kuài yì chūlái le.",
+      "meaning": {
+        "vi": "Cốc rót đầy quá rồi, nước sắp tràn ra ngoài mất rồi.",
+        "en": "The cup is poured too full; the water is about to overflow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4798",
+    "hanzi": "矣",
+    "pinyin": "yǐ",
+    "meaning": {
+      "vi": "rồi, đấy, vậy (trợ từ văn ngôn đặt cuối câu)",
+      "en": "classical sentence-final particle indicating completion or emphasis"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "能交到你这样真诚的朋友，我已足矣。",
+      "pinyin": "Néng jiāodào nǐ zhèyàng zhēnchéng de péngyou, wǒ yǐ zú yǐ.",
+      "meaning": {
+        "vi": "Kết giao được người bạn chân thành như bạn, tôi đã mãn nguyện rồi.",
+        "en": "Having made a sincere friend like you is already enough for me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4799",
+    "hanzi": "倚",
+    "pinyin": "yǐ",
+    "meaning": {
+      "vi": "dựa; tựa; ỷ lại",
+      "en": "to lean on; to rest against; to rely on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老人累了，轻轻倚在窗边休息了一会儿。",
+      "pinyin": "Lǎorén lèi le, qīngqīng yǐ zài chuāngbiān xiūxi le yíhuìr.",
+      "meaning": {
+        "vi": "Cụ già mệt rồi, khẽ tựa bên cửa sổ nghỉ ngơi một lát.",
+        "en": "The elderly man was tired and gently leaned by the window to rest for a while."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4800",
+    "hanzi": "依",
+    "pinyin": "yī",
+    "meaning": {
+      "vi": "dựa vào; theo; nghe theo",
+      "en": "to rely on; according to; to comply with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "依我看，我们还是明天一早出发比较好。",
+      "pinyin": "Yī wǒ kàn, wǒmen háishi míngtiān yìzǎo chūfā bǐjiào hǎo.",
+      "meaning": {
+        "vi": "Theo tôi thấy, chúng ta vẫn nên sáng sớm mai xuất phát thì tốt hơn.",
+        "en": "In my view, it's better if we set off early tomorrow morning."
+      }
+    }
+  }
+]

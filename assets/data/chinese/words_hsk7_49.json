@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2401",
+    "hanzi": "夸大",
+    "pinyin": "kuādà",
+    "meaning": {
+      "vi": "phóng đại, thổi phồng",
+      "en": "to exaggerate; to overstate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "报道事情时应该实事求是，不要夸大。",
+      "pinyin": "Bàodào shìqing shí yīnggāi shíshì-qiúshì, búyào kuādà.",
+      "meaning": {
+        "vi": "Khi đưa tin sự việc nên tôn trọng sự thật, đừng phóng đại.",
+        "en": "When reporting events, one should stick to the facts and not exaggerate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2402",
+    "hanzi": "跨度",
+    "pinyin": "kuàdù",
+    "meaning": {
+      "vi": "nhịp, khẩu độ (cầu); khoảng thời gian hoặc phạm vi trải dài",
+      "en": "span; range; stretch (of space or time)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个研究项目的时间跨度长达十年。",
+      "pinyin": "Zhège yánjiū xiàngmù de shíjiān kuàdù chángdá shí nián.",
+      "meaning": {
+        "vi": "Khoảng thời gian của dự án nghiên cứu này kéo dài tới mười năm.",
+        "en": "The time span of this research project is as long as ten years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2403",
+    "hanzi": "跨国",
+    "pinyin": "kuàguó",
+    "meaning": {
+      "vi": "xuyên quốc gia, đa quốc gia",
+      "en": "transnational; multinational; cross-border"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她毕业后在一家跨国公司做翻译。",
+      "pinyin": "Tā bìyè hòu zài yì jiā kuàguó gōngsī zuò fānyì.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp, cô ấy làm phiên dịch tại một công ty đa quốc gia.",
+        "en": "After graduating, she worked as a translator at a multinational company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2404",
+    "hanzi": "快活",
+    "pinyin": "kuàihuo",
+    "meaning": {
+      "vi": "vui vẻ, khoan khoái, thoải mái",
+      "en": "cheerful; happy; carefree"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们在草地上跑来跑去，玩得真快活。",
+      "pinyin": "Háizimen zài cǎodì shàng pǎolái-pǎoqù, wán de zhēn kuàihuo.",
+      "meaning": {
+        "vi": "Lũ trẻ chạy qua chạy lại trên bãi cỏ, chơi vui vẻ quá chừng.",
+        "en": "The children ran around on the grass, having a really cheerful time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2405",
+    "hanzi": "夸夸其谈",
+    "pinyin": "kuākuā-qítán",
+    "meaning": {
+      "vi": "nói khoác, ba hoa, tán hươu tán vượn",
+      "en": "to talk big; to indulge in boastful or empty talk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做事要踏实，别只会夸夸其谈。",
+      "pinyin": "Zuòshì yào tāshi, bié zhǐ huì kuākuā-qítán.",
+      "meaning": {
+        "vi": "Làm việc phải thiết thực, đừng chỉ biết nói khoác.",
+        "en": "Be down-to-earth in your work instead of just talking big."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2406",
+    "hanzi": "宽敞",
+    "pinyin": "kuānchang",
+    "meaning": {
+      "vi": "rộng rãi, thoáng đãng",
+      "en": "spacious; roomy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新搬的教室又宽敞又明亮。",
+      "pinyin": "Xīn bān de jiàoshì yòu kuānchang yòu míngliàng.",
+      "meaning": {
+        "vi": "Phòng học mới chuyển sang vừa rộng rãi vừa sáng sủa.",
+        "en": "The new classroom is both spacious and bright."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2407",
+    "hanzi": "款待",
+    "pinyin": "kuǎndài",
+    "meaning": {
+      "vi": "tiếp đãi, khoản đãi nồng hậu",
+      "en": "to entertain hospitably; to treat warmly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "感谢您昨晚的热情款待。",
+      "pinyin": "Gǎnxiè nín zuówǎn de rèqíng kuǎndài.",
+      "meaning": {
+        "vi": "Cảm ơn sự tiếp đãi nhiệt tình của ngài tối qua.",
+        "en": "Thank you for your warm hospitality last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2408",
+    "hanzi": "宽泛",
+    "pinyin": "kuānfàn",
+    "meaning": {
+      "vi": "rộng, bao quát; chung chung, không cụ thể",
+      "en": "broad; wide-ranging; general; vague"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你选的论文题目太宽泛，最好缩小一点。",
+      "pinyin": "Nǐ xuǎn de lùnwén tímù tài kuānfàn, zuìhǎo suōxiǎo yìdiǎn.",
+      "meaning": {
+        "vi": "Đề tài luận văn bạn chọn quá rộng, tốt nhất nên thu hẹp lại một chút.",
+        "en": "The thesis topic you chose is too broad; it is best to narrow it down a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2409",
+    "hanzi": "狂",
+    "pinyin": "kuáng",
+    "meaning": {
+      "vi": "điên cuồng, dữ dội; ngông cuồng, thái quá",
+      "en": "wild; frenzied; mad; arrogant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "赢得一点成绩后，他说话变得很狂。",
+      "pinyin": "Yíngdé yìdiǎn chéngjì hòu, tā shuōhuà biànde hěn kuáng.",
+      "meaning": {
+        "vi": "Sau khi đạt được chút thành tích, anh ấy ăn nói trở nên rất ngông cuồng.",
+        "en": "After achieving a little success, he started talking very arrogantly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2410",
+    "hanzi": "矿",
+    "pinyin": "kuàng",
+    "meaning": {
+      "vi": "mỏ; khoáng sản, quặng",
+      "en": "mine; ore; mineral deposit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座山的地下埋藏着丰富的煤矿。",
+      "pinyin": "Zhè zuò shān de dìxià máicángzhe fēngfù de méikuàng.",
+      "meaning": {
+        "vi": "Dưới lòng ngọn núi này chôn giấu mỏ than phong phú.",
+        "en": "Rich coal deposits lie beneath this mountain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2411",
+    "hanzi": "框",
+    "pinyin": "kuàng",
+    "meaning": {
+      "vi": "khung; đóng khung, bao quanh",
+      "en": "frame; to frame; to circle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师用红笔把文章里的重点词框了出来。",
+      "pinyin": "Lǎoshī yòng hóngbǐ bǎ wénzhāng lǐ de zhòngdiǎn cí kuàng le chūlái.",
+      "meaning": {
+        "vi": "Giáo viên dùng bút đỏ khoanh khung các từ trọng điểm trong bài viết.",
+        "en": "The teacher drew a box around the key words in the passage with a red pen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2412",
+    "hanzi": "筐",
+    "pinyin": "kuāng",
+    "meaning": {
+      "vi": "cái giỏ, cái sọt, cái thúng",
+      "en": "basket"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "果农刚摘了满满一筐新鲜苹果。",
+      "pinyin": "Guǒnóng gāng zhāi le mǎnmǎn yì kuāng xīnxiān píngguǒ.",
+      "meaning": {
+        "vi": "Người trồng cây ăn quả vừa hái đầy một sọt táo tươi.",
+        "en": "The orchard farmer just picked a full basket of fresh apples."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2413",
+    "hanzi": "矿藏",
+    "pinyin": "kuàngcáng",
+    "meaning": {
+      "vi": "trữ lượng khoáng sản, mỏ khoáng sản",
+      "en": "mineral deposits; mineral reserves"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个地区的矿藏非常丰富。",
+      "pinyin": "Zhège dìqū de kuàngcáng fēicháng fēngfù.",
+      "meaning": {
+        "vi": "Trữ lượng khoáng sản ở khu vực này rất phong phú.",
+        "en": "The mineral reserves in this region are very rich."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2414",
+    "hanzi": "矿产",
+    "pinyin": "kuàngchǎn",
+    "meaning": {
+      "vi": "khoáng sản",
+      "en": "minerals; mineral resources"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "合理开发矿产资源有助于经济发展。",
+      "pinyin": "Hélǐ kāifā kuàngchǎn zīyuán yǒuzhùyú jīngjì fāzhǎn.",
+      "meaning": {
+        "vi": "Khai thác hợp lý tài nguyên khoáng sản có ích cho sự phát triển kinh tế.",
+        "en": "Rationally developing mineral resources helps economic development."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2415",
+    "hanzi": "狂欢",
+    "pinyin": "kuánghuān",
+    "meaning": {
+      "vi": "ăn mừng cuồng nhiệt, vui chơi thỏa thích",
+      "en": "to revel; to carnival; wild celebration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "球队夺冠后，球迷们在广场上狂欢。",
+      "pinyin": "Qiúduì duóguàn hòu, qiúmímen zài guǎngchǎng shàng kuánghuān.",
+      "meaning": {
+        "vi": "Sau khi đội bóng vô địch, người hâm mộ ăn mừng cuồng nhiệt trên quảng trường.",
+        "en": "After the team won the championship, fans celebrated wildly in the square."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2416",
+    "hanzi": "框架",
+    "pinyin": "kuàngjià",
+    "meaning": {
+      "vi": "khung; khuôn khổ, dàn ý",
+      "en": "framework; structure; outline"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写报告之前，先搭好基本框架。",
+      "pinyin": "Xiě bàogào zhīqián, xiān dā hǎo jīběn kuàngjià.",
+      "meaning": {
+        "vi": "Trước khi viết báo cáo, hãy dựng sẵn khung sườn cơ bản.",
+        "en": "Before writing the report, build the basic framework first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2417",
+    "hanzi": "旷课",
+    "pinyin": "kuàngkè",
+    "meaning": {
+      "vi": "trốn học, bỏ tiết không phép",
+      "en": "to skip class; to play truant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有事应该提前请假，不要随便旷课。",
+      "pinyin": "Yǒushì yīnggāi tíqián qǐngjià, búyào suíbiàn kuàngkè.",
+      "meaning": {
+        "vi": "Có việc thì nên xin phép trước, đừng tự ý bỏ tiết.",
+        "en": "If something comes up, ask for leave in advance instead of skipping class."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2418",
+    "hanzi": "况且",
+    "pinyin": "kuàngqiě",
+    "meaning": {
+      "vi": "huống chi, vả lại, hơn nữa",
+      "en": "moreover; besides; let alone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在天色晚了，况且外面还在下雨。",
+      "pinyin": "Xiànzài tiānsè wǎn le, kuàngqiě wàimiàn hái zài xiàyǔ.",
+      "meaning": {
+        "vi": "Bây giờ trời đã tối rồi, vả lại bên ngoài vẫn đang mưa.",
+        "en": "It is getting late now, and besides, it is still raining outside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2419",
+    "hanzi": "狂热",
+    "pinyin": "kuángrè",
+    "meaning": {
+      "vi": "cuồng nhiệt, say mê thái quá",
+      "en": "fanatical; frenzied; passionate to excess"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是那位歌手的狂热粉丝。",
+      "pinyin": "Tā shì nà wèi gēshǒu de kuángrè fěnsī.",
+      "meaning": {
+        "vi": "Anh ấy là người hâm mộ cuồng nhiệt của ca sĩ đó.",
+        "en": "He is a die-hard fan of that singer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2420",
+    "hanzi": "宽广",
+    "pinyin": "kuānguǎng",
+    "meaning": {
+      "vi": "rộng lớn, bao la (không gian, tầm nhìn, tấm lòng)",
+      "en": "vast; wide; broad-minded"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "远处是一片宽广的草原。",
+      "pinyin": "Yuǎnchù shì yí piàn kuānguǎng de cǎoyuán.",
+      "meaning": {
+        "vi": "Ở đằng xa là một vùng thảo nguyên bao la.",
+        "en": "In the distance lies a vast stretch of grassland."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2421",
+    "hanzi": "宽厚",
+    "pinyin": "kuānhòu",
+    "meaning": {
+      "vi": "khoan hậu, độ lượng; rộng và dày",
+      "en": "generous and kind; tolerant; thick and broad"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷为人宽厚，从不跟别人计较。",
+      "pinyin": "Yéye wéirén kuānhòu, cóng bù gēn biérén jìjiào.",
+      "meaning": {
+        "vi": "Ông nội sống rất khoan hậu, chưa bao giờ so đo với người khác.",
+        "en": "Grandpa is generous and kind, and never holds grudges against others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2422",
+    "hanzi": "宽阔",
+    "pinyin": "kuānkuò",
+    "meaning": {
+      "vi": "rộng, rộng mở (mặt đường, mặt sông, quảng trường)",
+      "en": "wide; broad; expansive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条新修的马路非常宽阔。",
+      "pinyin": "Zhè tiáo xīn xiū de mǎlù fēicháng kuānkuò.",
+      "meaning": {
+        "vi": "Con đường mới làm này rất rộng rãi.",
+        "en": "This newly built road is very wide."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2423",
+    "hanzi": "宽容",
+    "pinyin": "kuānróng",
+    "meaning": {
+      "vi": "khoan dung, bao dung, tha thứ",
+      "en": "tolerant; forgiving; lenient"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "朋友之间应该互相理解和宽容。",
+      "pinyin": "Péngyou zhījiān yīnggāi hùxiāng lǐjiě hé kuānróng.",
+      "meaning": {
+        "vi": "Giữa bạn bè với nhau nên thấu hiểu và bao dung cho nhau.",
+        "en": "Friends should understand and be tolerant of each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2424",
+    "hanzi": "宽恕",
+    "pinyin": "kuānshù",
+    "meaning": {
+      "vi": "tha thứ, bỏ qua (lỗi lầm)",
+      "en": "to forgive; to pardon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他真诚道歉后，请求大家宽恕他的过错。",
+      "pinyin": "Tā zhēnchéng dàoqiàn hòu, qǐngqiú dàjiā kuānshù tā de guòcuò.",
+      "meaning": {
+        "vi": "Sau khi xin lỗi chân thành, anh ấy mong mọi người tha thứ lỗi lầm của mình.",
+        "en": "After apologizing sincerely, he asked everyone to forgive his mistake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2425",
+    "hanzi": "宽松",
+    "pinyin": "kuānsōng",
+    "meaning": {
+      "vi": "rộng rãi (quần áo); thoải mái, nới lỏng (chính sách, điều kiện)",
+      "en": "loose-fitting; relaxed; lenient"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天穿宽松一点的衣服更舒服。",
+      "pinyin": "Xiàtiān chuān kuānsōng yìdiǎn de yīfu gèng shūfu.",
+      "meaning": {
+        "vi": "Mùa hè mặc quần áo rộng rãi một chút sẽ thoải mái hơn.",
+        "en": "Wearing looser clothes in summer is more comfortable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2426",
+    "hanzi": "款项",
+    "pinyin": "kuǎnxiàng",
+    "meaning": {
+      "vi": "khoản tiền, số tiền",
+      "en": "sum of money; fund; payment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这笔款项预计下周一到账。",
+      "pinyin": "Zhè bǐ kuǎnxiàng yùjì xià zhōuyī dàozhàng.",
+      "meaning": {
+        "vi": "Khoản tiền này dự kiến thứ Hai tuần sau sẽ vào tài khoản.",
+        "en": "This payment is expected to arrive in the account next Monday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2427",
+    "hanzi": "夸耀",
+    "pinyin": "kuāyào",
+    "meaning": {
+      "vi": "khoe khoang, khoe mẽ",
+      "en": "to boast; to show off; to brag"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是喜欢在别人面前夸耀自己的成绩。",
+      "pinyin": "Tā zǒngshì xǐhuan zài biérén miànqián kuāyào zìjǐ de chéngjì.",
+      "meaning": {
+        "vi": "Anh ấy lúc nào cũng thích khoe khoang thành tích của mình trước mặt người khác.",
+        "en": "He always likes to show off his achievements in front of others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2428",
+    "hanzi": "跨越",
+    "pinyin": "kuàyuè",
+    "meaning": {
+      "vi": "vượt qua, băng qua (chướng ngại, biên giới, thời đại)",
+      "en": "to cross; to stride across; to surmount"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们一起努力，一定能跨越眼前的困难。",
+      "pinyin": "Wǒmen yìqǐ nǔlì, yídìng néng kuàyuè yǎnqián de kùnnan.",
+      "meaning": {
+        "vi": "Chúng ta cùng nhau cố gắng thì nhất định vượt qua được khó khăn trước mắt.",
+        "en": "If we work hard together, we can surely overcome the difficulties ahead."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2429",
+    "hanzi": "库存",
+    "pinyin": "kùcún",
+    "meaning": {
+      "vi": "hàng tồn kho, lượng hàng lưu kho",
+      "en": "inventory; stock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款手机目前库存不足，需要提前预订。",
+      "pinyin": "Zhè kuǎn shǒujī mùqián kùcún bùzú, xūyào tíqián yùdìng.",
+      "meaning": {
+        "vi": "Mẫu điện thoại này hiện không đủ hàng tồn kho, cần đặt trước.",
+        "en": "This phone model is currently low in stock and needs to be pre-ordered."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2430",
+    "hanzi": "亏本",
+    "pinyin": "kuīběn",
+    "meaning": {
+      "vi": "lỗ vốn, thua lỗ",
+      "en": "to lose money in business; to sell at a loss"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了清仓，这家店只好把商品亏本出售。",
+      "pinyin": "Wèile qīngcāng, zhè jiā diàn zhǐhǎo bǎ shāngpǐn kuīběn chūshòu.",
+      "meaning": {
+        "vi": "Để xả hàng tồn, cửa hàng này đành phải bán lỗ vốn sản phẩm.",
+        "en": "To clear out inventory, this shop had to sell its goods at a loss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2431",
+    "hanzi": "亏待",
+    "pinyin": "kuīdài",
+    "meaning": {
+      "vi": "đối xử tệ, bạc đãi, để ai chịu thiệt",
+      "en": "to treat unfairly; to shortchange; to mistreat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工作再忙，也不能亏待自己的身体。",
+      "pinyin": "Gōngzuò zài máng, yě bùnéng kuīdài zìjǐ de shēntǐ.",
+      "meaning": {
+        "vi": "Công việc bận đến đâu cũng không được bạc đãi sức khỏe của bản thân.",
+        "en": "No matter how busy work is, you must not neglect your own health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2432",
+    "hanzi": "枯竭",
+    "pinyin": "kūjié",
+    "meaning": {
+      "vi": "cạn kiệt, khô cạn",
+      "en": "to dry up; to be exhausted or depleted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们必须珍惜能源，防止资源枯竭。",
+      "pinyin": "Wǒmen bìxū zhēnxī néngyuán, fángzhǐ zīyuán kūjié.",
+      "meaning": {
+        "vi": "Chúng ta phải trân trọng năng lượng, ngăn ngừa tài nguyên cạn kiệt.",
+        "en": "We must cherish energy and prevent resource depletion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2433",
+    "hanzi": "苦尽甘来",
+    "pinyin": "kǔjìn-gānlái",
+    "meaning": {
+      "vi": "hết khổ đến sướng, khổ tận cam lai",
+      "en": "after suffering comes happiness; bitter ends, sweet begins"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "熬过那段艰难的日子，他们终于苦尽甘来。",
+      "pinyin": "Áoguò nà duàn jiānnán de rìzi, tāmen zhōngyú kǔjìn-gānlái.",
+      "meaning": {
+        "vi": "Vượt qua giai đoạn khó khăn ấy, cuối cùng họ cũng hết khổ đến sướng.",
+        "en": "After getting through those hard times, happiness finally followed hardship for them."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2434",
+    "hanzi": "窟窿",
+    "pinyin": "kūlong",
+    "meaning": {
+      "vi": "lỗ thủng, hốc; (bóng) khoản thiếu hụt, lỗ hổng",
+      "en": "hole; cavity; (figurative) deficit; gap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "旧墙角被老鼠咬出了一个窟窿。",
+      "pinyin": "Jiù qiángjiǎo bèi lǎoshǔ yǎo chū le yígè kūlong.",
+      "meaning": {
+        "vi": "Góc tường cũ bị chuột cắn thủng một cái lỗ.",
+        "en": "A mouse chewed a hole in the corner of the old wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2435",
+    "hanzi": "捆",
+    "pinyin": "kǔn",
+    "meaning": {
+      "vi": "bó, trói, buộc; lượng từ: bó",
+      "en": "to tie up; to bundle; classifier: bundle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请用绳子把这些旧报纸捆起来。",
+      "pinyin": "Qǐng yòng shéngzi bǎ zhèxiē jiù bàozhǐ kǔn qǐlái.",
+      "meaning": {
+        "vi": "Hãy dùng dây buộc những tờ báo cũ này lại.",
+        "en": "Please tie these old newspapers together with a rope."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2436",
+    "hanzi": "苦难",
+    "pinyin": "kǔnàn",
+    "meaning": {
+      "vi": "khổ nạn, đau khổ, gian truân",
+      "en": "suffering; hardship; tribulation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老一辈人年轻时经历过很多苦难。",
+      "pinyin": "Lǎo yíbèi rén niánqīng shí jīnglì guo hěn duō kǔnàn.",
+      "meaning": {
+        "vi": "Thế hệ đi trước thời trẻ từng trải qua rất nhiều khổ nạn.",
+        "en": "The older generation went through a lot of suffering when they were young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2437",
+    "hanzi": "苦恼",
+    "pinyin": "kǔnǎo",
+    "meaning": {
+      "vi": "phiền muộn, đau đầu, khổ não",
+      "en": "vexed; distressed; worried; troubled"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "找不到合适的工作让他非常苦恼。",
+      "pinyin": "Zhǎo búdào héshì de gōngzuò ràng tā fēicháng kǔnǎo.",
+      "meaning": {
+        "vi": "Không tìm được công việc phù hợp khiến anh ấy rất phiền muộn.",
+        "en": "Not being able to find a suitable job makes him very distressed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2438",
+    "hanzi": "困惑",
+    "pinyin": "kùnhuò",
+    "meaning": {
+      "vi": "bối rối, hoang mang, khó hiểu; làm bối rối",
+      "en": "confused; perplexed; puzzled; to perplex"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听了他的解释，我心里反而更困惑了。",
+      "pinyin": "Tīng le tā de jiěshì, wǒ xīnlǐ fǎn'ér gèng kùnhuò le.",
+      "meaning": {
+        "vi": "Nghe anh ấy giải thích xong, lòng tôi trái lại càng thêm bối rối.",
+        "en": "After hearing his explanation, I felt even more confused."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2439",
+    "hanzi": "困境",
+    "pinyin": "kùnjìng",
+    "meaning": {
+      "vi": "hoàn cảnh khó khăn, tình thế tiến thoái lưỡng nan",
+      "en": "predicament; plight; dilemma"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在朋友的帮助下，他终于走出了困境。",
+      "pinyin": "Zài péngyou de bāngzhù xià, tā zhōngyú zǒuchū le kùnjìng.",
+      "meaning": {
+        "vi": "Nhờ sự giúp đỡ của bạn bè, cuối cùng anh ấy cũng thoát khỏi khó khăn.",
+        "en": "With the help of friends, he finally got out of his predicament."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2440",
+    "hanzi": "扩",
+    "pinyin": "kuò",
+    "meaning": {
+      "vi": "mở rộng, khuếch trương",
+      "en": "to expand; to enlarge; to extend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司计划明年进一步扩大生产规模。",
+      "pinyin": "Gōngsī jìhuà míngnián jìnyíbù kuòdà shēngchǎn guīmó.",
+      "meaning": {
+        "vi": "Công ty dự định năm sau tiếp tục mở rộng quy mô sản xuất.",
+        "en": "The company plans to further expand its production scale next year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2441",
+    "hanzi": "扩充",
+    "pinyin": "kuòchōng",
+    "meaning": {
+      "vi": "mở rộng, bổ sung thêm (lực lượng, nội dung, thiết bị)",
+      "en": "to expand; to augment; to replenish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了应对业务增长，公司决定扩充团队。",
+      "pinyin": "Wèile yìngduì yèwù zēngzhǎng, gōngsī juédìng kuòchōng tuánduì.",
+      "meaning": {
+        "vi": "Để đáp ứng tăng trưởng nghiệp vụ, công ty quyết định mở rộng đội ngũ.",
+        "en": "To handle business growth, the company decided to expand the team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2442",
+    "hanzi": "阔绰",
+    "pinyin": "kuòchuò",
+    "meaning": {
+      "vi": "hào phóng, xông xênh, chơi sang",
+      "en": "lavish; extravagant; ostentatious in spending"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他平时很节俭，招待朋友时却出手阔绰。",
+      "pinyin": "Tā píngshí hěn jiéjiǎn, zhāodài péngyou shí què chūshǒu kuòchuò.",
+      "meaning": {
+        "vi": "Ngày thường anh ấy rất tiết kiệm, nhưng khi chiêu đãi bạn bè lại rất hào phóng.",
+        "en": "He is usually frugal, yet very lavish when entertaining friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2443",
+    "hanzi": "括号",
+    "pinyin": "kuòhào",
+    "meaning": {
+      "vi": "dấu ngoặc (ngoặc đơn, ngoặc vuông, ngoặc nhọn)",
+      "en": "parentheses; brackets"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把补充说明写在括号里。",
+      "pinyin": "Qǐng bǎ bǔchōng shuōmíng xiě zài kuòhào lǐ.",
+      "meaning": {
+        "vi": "Vui lòng viết phần giải thích bổ sung vào trong dấu ngoặc.",
+        "en": "Please put the additional note inside the brackets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2444",
+    "hanzi": "扩建",
+    "pinyin": "kuòjiàn",
+    "meaning": {
+      "vi": "mở rộng xây dựng, xây mở rộng",
+      "en": "to expand (a building, road, or facility)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "机场正在扩建，完工后能接待更多航班。",
+      "pinyin": "Jīchǎng zhèngzài kuòjiàn, wángōng hòu néng jiēdài gèng duō hángbān.",
+      "meaning": {
+        "vi": "Sân bay đang được xây mở rộng, sau khi hoàn thành có thể đón thêm nhiều chuyến bay hơn.",
+        "en": "The airport is being expanded and will handle more flights once completed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2445",
+    "hanzi": "扩散",
+    "pinyin": "kuòsàn",
+    "meaning": {
+      "vi": "khuếch tán, lan rộng",
+      "en": "to spread; to diffuse; to proliferate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发现火灾隐患后要及时处理，防止火势扩散。",
+      "pinyin": "Fāxiàn huǒzāi yǐnhuàn hòu yào jíshí chǔlǐ, fángzhǐ huǒshì kuòsàn.",
+      "meaning": {
+        "vi": "Sau khi phát hiện nguy cơ cháy nổ phải xử lý kịp thời, tránh để lửa lan rộng.",
+        "en": "Fire hazards must be handled promptly to prevent flames from spreading."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2446",
+    "hanzi": "扩张",
+    "pinyin": "kuòzhāng",
+    "meaning": {
+      "vi": "mở rộng, bành trướng",
+      "en": "to expand; to enlarge (territory, power, market)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "盲目扩张往往会给企业带来很大的风险。",
+      "pinyin": "Mángmù kuòzhāng wǎngwǎng huì gěi qǐyè dàilái hěn dà de fēngxiǎn.",
+      "meaning": {
+        "vi": "Mở rộng mù quáng thường mang lại rủi ro rất lớn cho doanh nghiệp.",
+        "en": "Blind expansion often brings huge risks to a business."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2447",
+    "hanzi": "哭泣",
+    "pinyin": "kūqì",
+    "meaning": {
+      "vi": "khóc, khóc nức nở",
+      "en": "to weep; to cry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个好消息，她激动得忍不住哭泣起来。",
+      "pinyin": "Tīngdào zhège hǎo xiāoxi, tā jīdòng de rěn búzhù kūqì qǐlái.",
+      "meaning": {
+        "vi": "Nghe tin vui này, cô ấy xúc động đến mức không kìm được bật khóc.",
+        "en": "Upon hearing the good news, she was so moved that she could not help weeping."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2448",
+    "hanzi": "苦涩",
+    "pinyin": "kǔsè",
+    "meaning": {
+      "vi": "đắng chát; cay đắng, chua xót",
+      "en": "bitter and astringent; pained; sorrowful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这杯浓茶喝起来味道有点苦涩。",
+      "pinyin": "Zhè bēi nóngchá hē qǐlái wèidào yǒudiǎn kǔsè.",
+      "meaning": {
+        "vi": "Chén trà đặc này uống vào có vị hơi đắng chát.",
+        "en": "This cup of strong tea tastes a bit bitter and astringent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2449",
+    "hanzi": "酷似",
+    "pinyin": "kùsì",
+    "meaning": {
+      "vi": "giống y hệt, giống như đúc",
+      "en": "to closely resemble; to look strikingly like"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这孩子长得酷似他父亲年轻时的样子。",
+      "pinyin": "Zhè háizi zhǎng de kùsì tā fùqīn niánqīng shí de yàngzi.",
+      "meaning": {
+        "vi": "Đứa trẻ này lớn lên giống y hệt bố nó hồi trẻ.",
+        "en": "This child looks remarkably like his father did when he was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2450",
+    "hanzi": "枯萎",
+    "pinyin": "kūwěi",
+    "meaning": {
+      "vi": "héo khô, tàn úa",
+      "en": "to wither; to wilt; to shrivel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "太久没浇水，阳台上的花都枯萎了。",
+      "pinyin": "Tài jiǔ méi jiāoshuǐ, yángtái shàng de huā dōu kūwěi le.",
+      "meaning": {
+        "vi": "Lâu quá không tưới nước, hoa trên ban công héo khô hết cả rồi.",
+        "en": "Having gone without water for too long, the flowers on the balcony all withered."
+      }
+    }
+  }
+]

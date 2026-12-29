@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2501",
+    "hanzi": "累积",
+    "pinyin": "lěijī",
+    "meaning": {
+      "vi": "tích lũy; dồn lại dần dần",
+      "en": "to accumulate; to build up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他通过多年的工作累积了丰富的经验。",
+      "pinyin": "Tā tōngguò duō nián de gōngzuò lěijī le fēngfù de jīngyàn.",
+      "meaning": {
+        "vi": "Anh ấy đã tích lũy được nhiều kinh nghiệm phong phú qua nhiều năm làm việc.",
+        "en": "He has accumulated rich experience through years of work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2502",
+    "hanzi": "雷同",
+    "pinyin": "léitóng",
+    "meaning": {
+      "vi": "giống hệt nhau; na ná; trùng lặp",
+      "en": "identical; overly similar; redundant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两篇文章的观点几乎完全雷同。",
+      "pinyin": "Zhè liǎng piān wénzhāng de guāndiǎn jīhū wánquán léitóng.",
+      "meaning": {
+        "vi": "Quan điểm của hai bài viết này gần như giống hệt nhau.",
+        "en": "The viewpoints of these two articles are almost completely identical."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2503",
+    "hanzi": "累赘",
+    "pinyin": "léizhui",
+    "meaning": {
+      "vi": "rườm rà; vướng víu; gánh nặng",
+      "en": "cumbersome; wordy; a burden"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这段文字太累赘，可以删掉几句。",
+      "pinyin": "Zhè duàn wénzì tài léizhui, kěyǐ shāndiào jǐ jù.",
+      "meaning": {
+        "vi": "Đoạn văn này rườm rà quá, có thể lược bỏ vài câu.",
+        "en": "This passage is too wordy; a few sentences can be deleted."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2504",
+    "hanzi": "愣",
+    "pinyin": "lèng",
+    "meaning": {
+      "vi": "ngơ ra; sững người; đơ ra",
+      "en": "stunned; dumbfounded; blank"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个消息，他一时愣住了。",
+      "pinyin": "Tīngdào zhège xiāoxi, tā yìshí lèngzhù le.",
+      "meaning": {
+        "vi": "Nghe tin này, anh ấy nhất thời sững người lại.",
+        "en": "Hearing this news, he stood stunned for a moment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2505",
+    "hanzi": "冷淡",
+    "pinyin": "lěngdàn",
+    "meaning": {
+      "vi": "lạnh nhạt; thờ ơ",
+      "en": "cold; indifferent; to treat coldly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近他对我的态度突然变得很冷淡。",
+      "pinyin": "Zuìjìn tā duì wǒ de tàidù tūrán biàn de hěn lěngdàn.",
+      "meaning": {
+        "vi": "Gần đây thái độ của anh ấy đối với tôi bỗng trở nên rất lạnh nhạt.",
+        "en": "Lately, his attitude toward me has suddenly turned very cold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2506",
+    "hanzi": "冷冻",
+    "pinyin": "lěngdòng",
+    "meaning": {
+      "vi": "làm đông lạnh; cấp đông",
+      "en": "to freeze; to refrigerate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这些肉买回来以后要先冷冻保存。",
+      "pinyin": "Zhèxiē ròu mǎi huílai yǐhòu yào xiān lěngdòng bǎocún.",
+      "meaning": {
+        "vi": "Số thịt này mua về xong cần cấp đông để bảo quản trước.",
+        "en": "After buying this meat, you should freeze it for storage first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2507",
+    "hanzi": "棱角",
+    "pinyin": "léngjiǎo",
+    "meaning": {
+      "vi": "góc cạnh; cạnh sắc; cá tính sắc bén",
+      "en": "edges and corners; sharp character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张木桌子的棱角已经磨平了。",
+      "pinyin": "Zhè zhāng mù zhuōzi de léngjiǎo yǐjīng mópíng le.",
+      "meaning": {
+        "vi": "Các góc cạnh của chiếc bàn gỗ này đã được mài nhẵn rồi.",
+        "en": "The edges and corners of this wooden table have been smoothed down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2508",
+    "hanzi": "冷酷",
+    "pinyin": "lěngkù",
+    "meaning": {
+      "vi": "lạnh lùng; tàn nhẫn; vô tình",
+      "en": "cold-blooded; ruthless; unfeeling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电影里的反派角色显得非常冷酷。",
+      "pinyin": "Diànyǐng lǐ de fǎnpài juésè xiǎnde fēicháng lěngkù.",
+      "meaning": {
+        "vi": "Nhân vật phản diện trong phim trông vô cùng lạnh lùng.",
+        "en": "The villain in the movie appears very cold-blooded."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2509",
+    "hanzi": "冷落",
+    "pinyin": "lěngluò",
+    "meaning": {
+      "vi": "hờ hững; ghẻ lạnh; vắng vẻ",
+      "en": "to neglect; to cold-shoulder; desolate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "忙着工作也不要冷落了身边的朋友。",
+      "pinyin": "Mángzhe gōngzuò yě búyào lěngluò le shēnbiān de péngyou.",
+      "meaning": {
+        "vi": "Dù bận làm việc cũng đừng hờ hững với bạn bè bên cạnh.",
+        "en": "Even when busy with work, don't neglect the friends around you."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2510",
+    "hanzi": "冷门",
+    "pinyin": "lěngmén",
+    "meaning": {
+      "vi": "ít người quan tâm; ngách; kết quả bất ngờ",
+      "en": "unpopular field; dark horse; upset"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她大学时选了一个比较冷门的专业。",
+      "pinyin": "Tā dàxué shí xuǎn le yígè bǐjiào lěngmén de zhuānyè.",
+      "meaning": {
+        "vi": "Hồi đại học cô ấy chọn một chuyên ngành khá ít người theo học.",
+        "en": "In college, she chose a relatively unpopular major."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2511",
+    "hanzi": "冷漠",
+    "pinyin": "lěngmò",
+    "meaning": {
+      "vi": "thờ ơ; lãnh đạm; vô cảm",
+      "en": "indifferent; aloof; apathetic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对别人的求助，他不能那么冷漠。",
+      "pinyin": "Miànduì biérén de qiúzhù, tā bùnéng nàme lěngmò.",
+      "meaning": {
+        "vi": "Trước lời cầu cứu của người khác, anh ấy không thể thờ ơ như vậy.",
+        "en": "Facing someone's plea for help, he shouldn't be so indifferent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2512",
+    "hanzi": "冷气",
+    "pinyin": "lěngqì",
+    "meaning": {
+      "vi": "hơi lạnh; máy lạnh; điều hòa lạnh",
+      "en": "cold air; air conditioning"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地铁里的冷气开得有点儿太强了。",
+      "pinyin": "Dìtiě lǐ de lěngqì kāi de yǒudiǎnr tài qiáng le.",
+      "meaning": {
+        "vi": "Máy lạnh trong tàu điện ngầm bật hơi mạnh quá.",
+        "en": "The air conditioning in the subway is turned up a bit too high."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2513",
+    "hanzi": "冷却",
+    "pinyin": "lěngquè",
+    "meaning": {
+      "vi": "làm nguội; nguội đi; hạ nhiệt",
+      "en": "to cool down; cooling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "汤煮好后先放一会儿，等它冷却再喝。",
+      "pinyin": "Tāng zhǔhǎo hòu xiān fàng yíhuìr, děng tā lěngquè zài hē.",
+      "meaning": {
+        "vi": "Canh nấu xong cứ để một lát, chờ nguội bớt rồi hãy uống.",
+        "en": "After the soup is cooked, leave it for a while to cool down before drinking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2514",
+    "hanzi": "冷战",
+    "pinyin": "lěngzhàn",
+    "meaning": {
+      "vi": "chiến tranh lạnh; giận nhau không nói chuyện",
+      "en": "Cold War; silent treatment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们吵架后已经冷战了好几天。",
+      "pinyin": "Tāmen chǎojià hòu yǐjīng lěngzhàn le hǎo jǐ tiān.",
+      "meaning": {
+        "vi": "Sau khi cãi nhau, họ đã chiến tranh lạnh mấy ngày rồi.",
+        "en": "They have been giving each other the silent treatment for days since the argument."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2515",
+    "hanzi": "乐意",
+    "pinyin": "lèyì",
+    "meaning": {
+      "vi": "sẵn lòng; vui lòng; bằng lòng",
+      "en": "willing; happy to; glad to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果你需要帮忙，我非常乐意。",
+      "pinyin": "Rúguǒ nǐ xūyào bāngmáng, wǒ fēicháng lèyì.",
+      "meaning": {
+        "vi": "Nếu bạn cần giúp đỡ, tôi rất sẵn lòng.",
+        "en": "If you need help, I am more than happy to help."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2516",
+    "hanzi": "乐园",
+    "pinyin": "lèyuán",
+    "meaning": {
+      "vi": "công viên vui chơi; thiên đường",
+      "en": "paradise; amusement park"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末爸妈带孩子去儿童乐园玩了。",
+      "pinyin": "Zhōumò bàmā dài háizi qù értóng lèyuán wán le.",
+      "meaning": {
+        "vi": "Cuối tuần bố mẹ đưa con đi khu vui chơi trẻ em.",
+        "en": "Over the weekend, the parents took their child to play at the children's park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2517",
+    "hanzi": "炼",
+    "pinyin": "liàn",
+    "meaning": {
+      "vi": "luyện; tinh luyện; nấu chảy",
+      "en": "to refine; to smelt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家工厂主要是用铁矿石炼钢。",
+      "pinyin": "Zhè jiā gōngchǎng zhǔyào shì yòng tiěkuàngshí liàngāng.",
+      "meaning": {
+        "vi": "Nhà máy này chủ yếu dùng quặng sắt để luyện thép.",
+        "en": "This factory mainly uses iron ore to make steel."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2518",
+    "hanzi": "立案",
+    "pinyin": "lì'àn",
+    "meaning": {
+      "vi": "lập hồ sơ vụ án; khởi tố điều tra",
+      "en": "to file a case; to put on record for investigation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方已经对这起诈骗案立案调查。",
+      "pinyin": "Jǐngfāng yǐjīng duì zhè qǐ zhàpiàn'àn lì'àn diàochá.",
+      "meaning": {
+        "vi": "Cảnh sát đã lập hồ sơ điều tra vụ án lừa đảo này.",
+        "en": "The police have opened an investigation into this fraud case."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2519",
+    "hanzi": "良",
+    "pinyin": "liáng",
+    "meaning": {
+      "vi": "rất; nhiều; tốt",
+      "en": "very; much; good"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听了老师的一番话，我获益良多。",
+      "pinyin": "Tīng le lǎoshī de yì fān huà, wǒ huòyì liángduō.",
+      "meaning": {
+        "vi": "Nghe xong lời thầy nói, tôi thu hoạch được rất nhiều.",
+        "en": "After hearing what the teacher said, I benefited greatly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2520",
+    "hanzi": "亮点",
+    "pinyin": "liàngdiǎn",
+    "meaning": {
+      "vi": "điểm sáng; điểm nổi bật",
+      "en": "highlight; bright spot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "精彩的开场表演是整场晚会的最大亮点。",
+      "pinyin": "Jīngcǎi de kāichǎng biǎoyǎn shì zhěng chǎng wǎnhuì de zuìdà liàngdiǎn.",
+      "meaning": {
+        "vi": "Tiết mục mở màn đặc sắc là điểm nổi bật lớn nhất của cả đêm tiệc.",
+        "en": "The wonderful opening performance was the biggest highlight of the evening gala."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2521",
+    "hanzi": "量化",
+    "pinyin": "liànghuà",
+    "meaning": {
+      "vi": "lượng hóa; đo lường bằng con số",
+      "en": "to quantify; quantification"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们需要用数据把工作目标量化。",
+      "pinyin": "Wǒmen xūyào yòng shùjù bǎ gōngzuò mùbiāo liànghuà.",
+      "meaning": {
+        "vi": "Chúng ta cần dùng số liệu để lượng hóa mục tiêu công việc.",
+        "en": "We need to quantify our work goals using data."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2522",
+    "hanzi": "谅解",
+    "pinyin": "liàngjiě",
+    "meaning": {
+      "vi": "thông cảm; lượng thứ; thấu hiểu",
+      "en": "to understand and forgive; understanding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "由于天气原因航班延误，请大家谅解。",
+      "pinyin": "Yóuyú tiānqì yuányīn hángbān yánwù, qǐng dàjiā liàngjiě.",
+      "meaning": {
+        "vi": "Chuyến bay bị trễ do thời tiết, mong mọi người thông cảm.",
+        "en": "The flight is delayed due to weather; thank you for your understanding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2523",
+    "hanzi": "两口子",
+    "pinyin": "liǎngkǒuzi",
+    "meaning": {
+      "vi": "hai vợ chồng",
+      "en": "husband and wife; married couple"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们两口子平时很少红脸吵架。",
+      "pinyin": "Tāmen liǎngkǒuzi píngshí hěn shǎo hóngliǎn chǎojià.",
+      "meaning": {
+        "vi": "Hai vợ chồng họ bình thường rất ít khi cãi cọ to tiếng.",
+        "en": "The couple rarely loses their temper or argues with each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2524",
+    "hanzi": "亮丽",
+    "pinyin": "liànglì",
+    "meaning": {
+      "vi": "tươi sáng; rạng rỡ; nổi bật",
+      "en": "bright and beautiful; striking"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她今天穿了一件颜色亮丽的外套。",
+      "pinyin": "Tā jīntiān chuān le yí jiàn yánsè liànglì de wàitào.",
+      "meaning": {
+        "vi": "Hôm nay cô ấy mặc một chiếc áo khoác có màu sắc tươi sáng.",
+        "en": "She is wearing a brightly colored coat today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2525",
+    "hanzi": "两栖",
+    "pinyin": "liǎngqī",
+    "meaning": {
+      "vi": "lưỡng cư; hoạt động ở hai môi trường",
+      "en": "amphibious; dual-environment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "青蛙是一种常见的两栖动物。",
+      "pinyin": "Qīngwā shì yì zhǒng chángjiàn de liǎngqī dòngwù.",
+      "meaning": {
+        "vi": "Ếch là một loài động vật lưỡng cư phổ biến.",
+        "en": "Frogs are a common type of amphibian."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2526",
+    "hanzi": "两手",
+    "pinyin": "liǎngshǒu",
+    "meaning": {
+      "vi": "hai tay; hai phương án dự phòng",
+      "en": "both hands; dual approach; backup plan"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出门旅行最好提前做好两手准备。",
+      "pinyin": "Chūmén lǚxíng zuìhǎo tíqián zuòhǎo liǎngshǒu zhǔnbèi.",
+      "meaning": {
+        "vi": "Đi du lịch tốt nhất nên chuẩn bị sẵn hai phương án từ trước.",
+        "en": "When traveling, it is best to have a backup plan ready in advance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2527",
+    "hanzi": "凉爽",
+    "pinyin": "liángshuǎng",
+    "meaning": {
+      "vi": "mát mẻ; dễ chịu",
+      "en": "cool and refreshing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下过雨以后，晚上的风非常凉爽。",
+      "pinyin": "Xià guo yǔ yǐhòu, wǎnshang de fēng fēicháng liángshuǎng.",
+      "meaning": {
+        "vi": "Sau cơn mưa, gió buổi tối rất mát mẻ.",
+        "en": "After the rain, the evening breeze feels very cool and refreshing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2528",
+    "hanzi": "连贯",
+    "pinyin": "liánguàn",
+    "meaning": {
+      "vi": "liền mạch; mạch lạc; liên tục",
+      "en": "coherent; continuous; connected"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的发言思路清晰，前后非常连贯。",
+      "pinyin": "Tā de fāyán sīlù qīngxī, qiánhòu fēicháng liánguàn.",
+      "meaning": {
+        "vi": "Bài phát biểu của anh ấy tư duy rõ ràng, trước sau rất mạch lạc.",
+        "en": "His speech has clear logic and flows very coherently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2529",
+    "hanzi": "亮相",
+    "pinyin": "liàngxiàng",
+    "meaning": {
+      "vi": "ra mắt; xuất hiện trước công chúng",
+      "en": "to make a public appearance; to debut"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款新手机今天首次公开亮相。",
+      "pinyin": "Zhè kuǎn xīn shǒujī jīntiān shǒucì gōngkāi liàngxiàng.",
+      "meaning": {
+        "vi": "Mẫu điện thoại mới này hôm nay lần đầu tiên ra mắt công chúng.",
+        "en": "This new smartphone makes its first public debut today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2530",
+    "hanzi": "两下子",
+    "pinyin": "liǎngxiàzi",
+    "meaning": {
+      "vi": "vài chiêu; có tay nghề; có bản lĩnh",
+      "en": "a few tricks; some real skill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别小看他，他做菜真有两下子。",
+      "pinyin": "Bié xiǎokàn tā, tā zuòcài zhēn yǒu liǎngxiàzi.",
+      "meaning": {
+        "vi": "Đừng xem thường anh ấy, anh ấy nấu ăn giỏi thật đấy.",
+        "en": "Don't underestimate him; he really knows his stuff when it comes to cooking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2531",
+    "hanzi": "良心",
+    "pinyin": "liángxīn",
+    "meaning": {
+      "vi": "lương tâm",
+      "en": "conscience"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做生意一定要讲诚信，对得起良心。",
+      "pinyin": "Zuò shēngyi yídìng yào jiǎng chéngxìn, duìdeqǐ liángxīn.",
+      "meaning": {
+        "vi": "Làm ăn nhất định phải giữ chữ tín, không thẹn với lương tâm.",
+        "en": "When doing business, one must value honesty and have a clear conscience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2532",
+    "hanzi": "良性",
+    "pinyin": "liángxìng",
+    "meaning": {
+      "vi": "lành tính; tích cực; có lợi",
+      "en": "benign; positive; healthy (cycle)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "健康的市场需要良性竞争来推动。",
+      "pinyin": "Jiànkāng de shìchǎng xūyào liángxìng jìngzhēng lái tuīdòng.",
+      "meaning": {
+        "vi": "Một thị trường lành mạnh cần cạnh tranh tích cực để thúc đẩy.",
+        "en": "A healthy market needs positive competition to drive it forward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2533",
+    "hanzi": "两翼",
+    "pinyin": "liǎngyì",
+    "meaning": {
+      "vi": "hai cánh; hai sườn (chiến lược, quân đội)",
+      "en": "both flanks; two wings"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "城市正朝着东西两翼稳步发展。",
+      "pinyin": "Chéngshì zhèng cháozhe dōng xī liǎngyì wěnbù fāzhǎn.",
+      "meaning": {
+        "vi": "Thành phố đang phát triển vững chắc về cả hai cánh đông và tây.",
+        "en": "The city is steadily developing along both its eastern and western wings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2534",
+    "hanzi": "联欢",
+    "pinyin": "liánhuān",
+    "meaning": {
+      "vi": "liên hoan; giao lưu vui vẻ",
+      "en": "to hold a get-together; to celebrate together"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "元旦前夕，全校举行了联欢晚会。",
+      "pinyin": "Yuándàn qiánxī, quánxiào jǔxíng le liánhuān wǎnhuì.",
+      "meaning": {
+        "vi": "Đêm trước Tết Dương lịch, toàn trường đã tổ chức đêm liên hoan.",
+        "en": "On New Year's Eve, the whole school held a festive gala."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2535",
+    "hanzi": "廉价",
+    "pinyin": "liánjià",
+    "meaning": {
+      "vi": "rẻ tiền; giá rẻ",
+      "en": "cheap; inexpensive; low-cost"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这些廉价商品的质量往往不太可靠。",
+      "pinyin": "Zhèxiē liánjià shāngpǐn de zhìliàng wǎngwǎng bú tài kěkào.",
+      "meaning": {
+        "vi": "Chất lượng của những món hàng rẻ tiền này thường không đáng tin lắm.",
+        "en": "The quality of these cheap goods is often not very reliable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2536",
+    "hanzi": "脸颊",
+    "pinyin": "liǎnjiá",
+    "meaning": {
+      "vi": "má (khuôn mặt)",
+      "en": "cheek"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "吹了一会儿冷风，她的脸颊通红。",
+      "pinyin": "Chuī le yíhuìr lěngfēng, tā de liǎnjiá tōnghóng.",
+      "meaning": {
+        "vi": "Bị gió lạnh thổi một lát, đôi má cô ấy đỏ bừng lên.",
+        "en": "After being in the cold wind for a while, her cheeks turned bright red."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2537",
+    "hanzi": "廉洁",
+    "pinyin": "liánjié",
+    "meaning": {
+      "vi": "liêm khiết; trong sạch",
+      "en": "honest and upright; uncorrupted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老校长一生都保持廉洁自律。",
+      "pinyin": "Zhè wèi lǎo xiàozhǎng yìshēng dōu bǎochí liánjié zìlǜ.",
+      "meaning": {
+        "vi": "Vị hiệu trưởng già này cả đời luôn giữ mình liêm khiết, kỷ luật.",
+        "en": "This veteran principal remained honest and self-disciplined his entire life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2538",
+    "hanzi": "连连",
+    "pinyin": "liánlián",
+    "meaning": {
+      "vi": "liên tục; liên tiếp",
+      "en": "repeatedly; incessantly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "尝了一口菜后，客人连连称赞。",
+      "pinyin": "Cháng le yì kǒu cài hòu, kèrén liánlián chēngzàn.",
+      "meaning": {
+        "vi": "Nếm thử một miếng thức ăn, khách liền khen ngợi liên tục.",
+        "en": "After taking a bite of the dish, the guest praised it repeatedly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2539",
+    "hanzi": "恋恋不舍",
+    "pinyin": "liànliàn-bùshě",
+    "meaning": {
+      "vi": "lưu luyến không nỡ rời",
+      "en": "reluctant to part; unable to tear oneself away"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们恋恋不舍地离开了海边。",
+      "pinyin": "Háizimen liànliàn-bùshě de líkāi le hǎibiān.",
+      "meaning": {
+        "vi": "Bọn trẻ lưu luyến không nỡ rời khỏi bãi biển.",
+        "en": "The children reluctantly left the seaside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2540",
+    "hanzi": "联络",
+    "pinyin": "liánluò",
+    "meaning": {
+      "vi": "liên lạc; kết nối",
+      "en": "to contact; to liaise; liaison"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业以后我们一直保持联络。",
+      "pinyin": "Bìyè yǐhòu wǒmen yìzhí bǎochí liánluò.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp chúng tôi vẫn luôn giữ liên lạc.",
+        "en": "We have stayed in touch ever since graduation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2541",
+    "hanzi": "联盟",
+    "pinyin": "liánméng",
+    "meaning": {
+      "vi": "liên minh; đồng minh",
+      "en": "alliance; coalition; league"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几家科技公司决定组建合作联盟。",
+      "pinyin": "Jǐ jiā kējì gōngsī juédìng zǔjiàn hézuò liánméng.",
+      "meaning": {
+        "vi": "Mấy công ty công nghệ quyết định thành lập liên minh hợp tác.",
+        "en": "Several tech companies decided to form a cooperative alliance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2542",
+    "hanzi": "连绵",
+    "pinyin": "liánmián",
+    "meaning": {
+      "vi": "liên miên; kéo dài không dứt",
+      "en": "continuous; unbroken; stretching on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "窗外下起了连绵不断的细雨。",
+      "pinyin": "Chuāngwài xiàqǐ le liánmián búduàn de xìyǔ.",
+      "meaning": {
+        "vi": "Ngoài cửa sổ bắt đầu đổ mưa phùn liên miên không dứt.",
+        "en": "Outside the window, a continuous drizzle began to fall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2543",
+    "hanzi": "连年",
+    "pinyin": "liánnián",
+    "meaning": {
+      "vi": "nhiều năm liền; liên tiếp qua các năm",
+      "en": "for successive years; year after year"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个地区的粮食产量连年增长。",
+      "pinyin": "Zhège dìqū de liángshi chǎnliàng liánnián zēngzhǎng.",
+      "meaning": {
+        "vi": "Sản lượng lương thực của khu vực này tăng trưởng nhiều năm liền.",
+        "en": "Grain production in this region has grown year after year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2544",
+    "hanzi": "连任",
+    "pinyin": "liánrèn",
+    "meaning": {
+      "vi": "tái nhiệm; liên tiếp giữ chức",
+      "en": "to be re-elected; to serve consecutive terms"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她已经连任两届学生会主席了。",
+      "pinyin": "Tā yǐjīng liánrèn liǎng jiè xuéshēnghuì zhǔxí le.",
+      "meaning": {
+        "vi": "Cô ấy đã tái nhiệm hai nhiệm kỳ chủ tịch hội sinh viên rồi.",
+        "en": "She has already served two consecutive terms as student council president."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2545",
+    "hanzi": "联赛",
+    "pinyin": "liánsài",
+    "meaning": {
+      "vi": "giải đấu liên đoàn",
+      "en": "league tournament; league match"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们校队今年获得了足球联赛冠军。",
+      "pinyin": "Wǒmen xiàoduì jīnnián huòdé le zúqiú liánsài guànjūn.",
+      "meaning": {
+        "vi": "Đội trường chúng tôi năm nay đã giành chức vô địch giải bóng đá.",
+        "en": "Our school team won the football league championship this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2546",
+    "hanzi": "联手",
+    "pinyin": "liánshǒu",
+    "meaning": {
+      "vi": "bắt tay hợp tác; chung sức",
+      "en": "to join hands; to team up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两家医院联手完成了这台高难度手术。",
+      "pinyin": "Liǎng jiā yīyuàn liánshǒu wánchéng le zhè tái gāonándù shǒushù.",
+      "meaning": {
+        "vi": "Hai bệnh viện đã bắt tay hoàn thành ca phẫu thuật khó này.",
+        "en": "The two hospitals teamed up to complete this difficult surgery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2547",
+    "hanzi": "连锁",
+    "pinyin": "liánsuǒ",
+    "meaning": {
+      "vi": "chuỗi; liên hoàn",
+      "en": "chain (stores); interlocking"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "街角新开了一家全国连锁的咖啡店。",
+      "pinyin": "Jiējiǎo xīn kāi le yì jiā quánguó liánsuǒ de kāfēidiàn.",
+      "meaning": {
+        "vi": "Ở góc phố mới mở một quán cà phê thuộc chuỗi toàn quốc.",
+        "en": "A branch of a nationwide coffee chain just opened on the street corner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2548",
+    "hanzi": "连同",
+    "pinyin": "liántóng",
+    "meaning": {
+      "vi": "cùng với; kèm theo",
+      "en": "together with; along with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请把报名表连同证件照片一起交上来。",
+      "pinyin": "Qǐng bǎ bàomíngbiǎo liántóng zhèngjiàn zhàopiàn yìqǐ jiāo shànglai.",
+      "meaning": {
+        "vi": "Vui lòng nộp đơn đăng ký kèm theo ảnh thẻ.",
+        "en": "Please submit the registration form along with your ID photo."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2549",
+    "hanzi": "怜惜",
+    "pinyin": "liánxī",
+    "meaning": {
+      "vi": "thương xót; nâng niu; trân trọng",
+      "en": "to take pity on; to cherish tenderly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看到淋湿的小猫，她心生怜惜。",
+      "pinyin": "Kàndào línshī de xiǎomāo, tā xīnshēng liánxī.",
+      "meaning": {
+        "vi": "Thấy chú mèo con bị ướt mưa, cô ấy nảy lòng thương xót.",
+        "en": "Seeing the soaked kitten, she felt a wave of pity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2550",
+    "hanzi": "连夜",
+    "pinyin": "liányè",
+    "meaning": {
+      "vi": "suốt đêm; ngay trong đêm",
+      "en": "overnight; through the night"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人们连夜抢修好了受损的道路。",
+      "pinyin": "Gōngrénmen liányè qiǎngxiū hǎo le shòusǔn de dàolù.",
+      "meaning": {
+        "vi": "Các công nhân đã làm xuyên đêm để sửa xong đoạn đường bị hư hại.",
+        "en": "The workers worked overnight to repair the damaged road."
+      }
+    }
+  }
+]

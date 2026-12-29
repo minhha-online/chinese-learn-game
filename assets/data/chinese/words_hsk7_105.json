@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_5201",
+    "hanzi": "震动",
+    "pinyin": "zhèndòng",
+    "meaning": {
+      "vi": "chấn động; rung chuyển; gây ảnh hưởng mạnh",
+      "en": "to shake; to vibrate; to shock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个消息震动了整个行业。",
+      "pinyin": "Zhège xiāoxi zhèndòng le zhěnggè hángyè.",
+      "meaning": {
+        "vi": "Tin tức này đã làm chấn động cả ngành.",
+        "en": "This news shocked the entire industry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5202",
+    "hanzi": "振奋",
+    "pinyin": "zhènfèn",
+    "meaning": {
+      "vi": "phấn chấn; làm phấn chấn",
+      "en": "inspired; excited; to inspire"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "胜利的消息非常振奋人心。",
+      "pinyin": "Shènglì de xiāoxi fēicháng zhènfèn rénxīn.",
+      "meaning": {
+        "vi": "Tin chiến thắng khiến lòng người vô cùng phấn chấn.",
+        "en": "The news of victory greatly inspired everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5203",
+    "hanzi": "针锋相对",
+    "pinyin": "zhēnfēng-xiāngduì",
+    "meaning": {
+      "vi": "đối đầu gay gắt; đối chọi từng li từng tí",
+      "en": "to give tit for tat; sharply opposed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两位专家在会上针锋相对地辩论。",
+      "pinyin": "Liǎng wèi zhuānjiā zài huì shàng zhēnfēng-xiāngduì de biànlùn.",
+      "meaning": {
+        "vi": "Hai chuyên gia đã tranh luận đối đầu gay gắt tại cuộc họp.",
+        "en": "The two experts debated sharply against each other at the meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5204",
+    "hanzi": "征",
+    "pinyin": "zhēng",
+    "meaning": {
+      "vi": "chinh phạt; thu; trưng thu; tuyển mộ",
+      "en": "to go on a military campaign; to levy; to recruit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府决定对豪华汽车多征一点儿税。",
+      "pinyin": "Zhèngfǔ juédìng duì háohuá qìchē duō zhēng yìdiǎnr shuì.",
+      "meaning": {
+        "vi": "Chính phủ quyết định thu thêm một ít thuế đối với ô tô hạng sang.",
+        "en": "The government decided to levy a little more tax on luxury cars."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5205",
+    "hanzi": "蒸",
+    "pinyin": "zhēng",
+    "meaning": {
+      "vi": "hấp; chưng",
+      "en": "to steam"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈正在厨房里蒸鱼。",
+      "pinyin": "Māma zhèngzài chúfáng lǐ zhēng yú.",
+      "meaning": {
+        "vi": "Mẹ đang hấp cá trong bếp.",
+        "en": "Mom is steaming fish in the kitchen."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5206",
+    "hanzi": "正版",
+    "pinyin": "zhèngbǎn",
+    "meaning": {
+      "vi": "bản gốc; bản quyền chính hãng",
+      "en": "genuine; licensed; authentic edition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "支持正版软件非常重要。",
+      "pinyin": "Zhīchí zhèngbǎn ruǎnjiàn fēicháng zhòngyào.",
+      "meaning": {
+        "vi": "Ủng hộ phần mềm bản quyền chính hãng rất quan trọng.",
+        "en": "Supporting genuine licensed software is very important."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5207",
+    "hanzi": "争辩",
+    "pinyin": "zhēngbiàn",
+    "meaning": {
+      "vi": "tranh luận; cãi lý",
+      "en": "to argue; to debate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不想为了小事和朋友争辩。",
+      "pinyin": "Tā bù xiǎng wèile xiǎoshì hé péngyou zhēngbiàn.",
+      "meaning": {
+        "vi": "Anh ấy không muốn tranh cãi với bạn bè vì chuyện nhỏ.",
+        "en": "He does not want to argue with friends over trivial matters."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5208",
+    "hanzi": "正当",
+    "pinyin": "zhèngdàng",
+    "meaning": {
+      "vi": "chính đáng; hợp lý; hợp pháp",
+      "en": "legitimate; proper; justified"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该保护自己的正当权益。",
+      "pinyin": "Wǒmen yīnggāi bǎohù zìjǐ de zhèngdàng quányì.",
+      "meaning": {
+        "vi": "Chúng ta nên bảo vệ quyền lợi chính đáng của mình.",
+        "en": "We should protect our legitimate rights and interests."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5209",
+    "hanzi": "政党",
+    "pinyin": "zhèngdǎng",
+    "meaning": {
+      "vi": "chính đảng; đảng phái chính trị",
+      "en": "political party"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不同政党对这个问题有不同看法。",
+      "pinyin": "Bùtóng zhèngdǎng duì zhège wèntí yǒu bùtóng kànfǎ.",
+      "meaning": {
+        "vi": "Các chính đảng khác nhau có quan điểm khác nhau về vấn đề này.",
+        "en": "Different political parties hold different views on this issue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5210",
+    "hanzi": "争端",
+    "pinyin": "zhēngduān",
+    "meaning": {
+      "vi": "tranh chấp; xung đột",
+      "en": "dispute; conflict"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方希望和平解决贸易争端。",
+      "pinyin": "Shuāngfāng xīwàng hépíng jiějué màoyì zhēngduān.",
+      "meaning": {
+        "vi": "Hai bên hy vọng giải quyết tranh chấp thương mại một cách hòa bình.",
+        "en": "Both sides hope to resolve the trade dispute peacefully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5211",
+    "hanzi": "整顿",
+    "pinyin": "zhěngdùn",
+    "meaning": {
+      "vi": "chấn chỉnh; chỉnh đốn",
+      "en": "to rectify; to reorganize; to straighten out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地政府正在整顿市场秩序。",
+      "pinyin": "Dāngdì zhèngfǔ zhèngzài zhěngdùn shìchǎng zhìxù.",
+      "meaning": {
+        "vi": "Chính quyền địa phương đang chấn chỉnh trật tự thị trường.",
+        "en": "The local government is straightening out market order."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5212",
+    "hanzi": "蒸发",
+    "pinyin": "zhēngfā",
+    "meaning": {
+      "vi": "bay hơi; bốc hơi; biến mất",
+      "en": "to evaporate; to vanish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "太阳出来后，地上的水很快蒸发了。",
+      "pinyin": "Tàiyáng chūlái hòu, dì shàng de shuǐ hěn kuài zhēngfā le.",
+      "meaning": {
+        "vi": "Sau khi mặt trời mọc, nước trên mặt đất nhanh chóng bốc hơi.",
+        "en": "After the sun came out, the water on the ground quickly evaporated."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5213",
+    "hanzi": "争分夺秒",
+    "pinyin": "zhēngfēn-duómiǎo",
+    "meaning": {
+      "vi": "tranh thủ từng phút từng giây",
+      "en": "to race against time; to make every second count"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生们正在争分夺秒地抢救病人。",
+      "pinyin": "Yīshēngmen zhèngzài zhēngfēn-duómiǎo de qiǎngjiù bìngrén.",
+      "meaning": {
+        "vi": "Các bác sĩ đang tranh thủ từng phút từng giây để cứu chữa bệnh nhân.",
+        "en": "The doctors are racing against time to save the patient."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5214",
+    "hanzi": "征服",
+    "pinyin": "zhēngfú",
+    "meaning": {
+      "vi": "chinh phục; khuất phục",
+      "en": "to conquer; to win over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她用精彩的表演征服了所有观众。",
+      "pinyin": "Tā yòng jīngcǎi de biǎoyǎn zhēngfú le suǒyǒu guānzhòng.",
+      "meaning": {
+        "vi": "Cô ấy đã chinh phục toàn bộ khán giả bằng màn trình diễn tuyệt vời.",
+        "en": "She won over the entire audience with her wonderful performance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5215",
+    "hanzi": "争光",
+    "pinyin": "zhēngguāng",
+    "meaning": {
+      "vi": "làm vẻ vang; mang vinh dự về",
+      "en": "to win honor; to bring glory to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "运动员们刻苦训练，为国家争光。",
+      "pinyin": "Yùndòngyuánmen kèkǔ xùnliàn, wèi guójiā zhēngguāng.",
+      "meaning": {
+        "vi": "Các vận động viên khổ luyện để mang vinh quang về cho đất nước.",
+        "en": "The athletes train hard to bring honor to their country."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5216",
+    "hanzi": "整合",
+    "pinyin": "zhěnghé",
+    "meaning": {
+      "vi": "tích hợp; hợp nhất; sáp nhập",
+      "en": "to integrate; to consolidate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司计划整合现有的技术资源。",
+      "pinyin": "Gōngsī jìhuà zhěnghé xiànyǒu de jìshù zīyuán.",
+      "meaning": {
+        "vi": "Công ty dự định tích hợp các nguồn lực công nghệ hiện có.",
+        "en": "The company plans to integrate its existing technical resources."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5217",
+    "hanzi": "征集",
+    "pinyin": "zhēngjí",
+    "meaning": {
+      "vi": "thu thập theo lời kêu gọi; kêu gọi đóng góp",
+      "en": "to collect; to solicit (ideas, entries, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校正在向学生征集意见。",
+      "pinyin": "Xuéxiào zhèngzài xiàng xuésheng zhēngjí yìjiàn.",
+      "meaning": {
+        "vi": "Nhà trường đang kêu gọi học sinh đóng góp ý kiến.",
+        "en": "The school is soliciting opinions from students."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5218",
+    "hanzi": "整洁",
+    "pinyin": "zhěngjié",
+    "meaning": {
+      "vi": "gọn gàng; sạch sẽ",
+      "en": "neat and clean; tidy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她的房间总是收拾得非常整洁。",
+      "pinyin": "Tā de fángjiān zǒngshì shōushi de fēicháng zhěngjié.",
+      "meaning": {
+        "vi": "Phòng của cô ấy lúc nào cũng được dọn dẹp rất gọn gàng sạch sẽ.",
+        "en": "Her room is always kept very neat and tidy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5219",
+    "hanzi": "症结",
+    "pinyin": "zhēngjié",
+    "meaning": {
+      "vi": "mấu chốt vấn đề; điểm then chốt",
+      "en": "crux; root cause of a problem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家终于找到了问题的症结。",
+      "pinyin": "Dàjiā zhōngyú zhǎodào le wèntí de zhēngjié.",
+      "meaning": {
+        "vi": "Mọi người cuối cùng cũng đã tìm ra mấu chốt của vấn đề.",
+        "en": "Everyone finally found the crux of the problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5220",
+    "hanzi": "正经",
+    "pinyin": "zhèngjing",
+    "meaning": {
+      "vi": "nghiêm túc; đứng đắn",
+      "en": "serious; proper; respectable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别开玩笑了，我们来谈点儿正经事吧。",
+      "pinyin": "Bié kāiwánxiào le, wǒmen lái tán diǎnr zhèngjing shì ba.",
+      "meaning": {
+        "vi": "Đừng đùa nữa, chúng ta bàn chuyện nghiêm túc chút đi.",
+        "en": "Stop joking and let's talk about something serious."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5221",
+    "hanzi": "拯救",
+    "pinyin": "zhěngjiù",
+    "meaning": {
+      "vi": "cứu vớt; cứu giúp",
+      "en": "to save; to rescue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们必须采取行动拯救濒危动物。",
+      "pinyin": "Wǒmen bìxū cǎiqǔ xíngdòng zhěngjiù bīnwēi dòngwù.",
+      "meaning": {
+        "vi": "Chúng ta phải hành động để cứu giúp các loài động vật có nguy cơ tuyệt chủng.",
+        "en": "We must take action to save endangered animals."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5222",
+    "hanzi": "正能量",
+    "pinyin": "zhèngnéngliàng",
+    "meaning": {
+      "vi": "năng lượng tích cực",
+      "en": "positive energy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她的故事给我们带来了很多正能量。",
+      "pinyin": "Tā de gùshi gěi wǒmen dàilái le hěn duō zhèngnéngliàng.",
+      "meaning": {
+        "vi": "Câu chuyện của cô ấy đã mang lại cho chúng tôi rất nhiều năng lượng tích cực.",
+        "en": "Her story brought us a lot of positive energy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5223",
+    "hanzi": "正气",
+    "pinyin": "zhèngqì",
+    "meaning": {
+      "vi": "chính khí; khí chất ngay thẳng",
+      "en": "righteousness; upright spirit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位法官一身正气，受人尊敬。",
+      "pinyin": "Zhè wèi fǎguān yì shēn zhèngqì, shòu rén zūnjìng.",
+      "meaning": {
+        "vi": "Vị thẩm phán này đầy chính khí, được mọi người kính trọng.",
+        "en": "This judge is full of uprightness and widely respected."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5224",
+    "hanzi": "争气",
+    "pinyin": "zhēngqì",
+    "meaning": {
+      "vi": "cố gắng để nở mày nở mặt; không chịu thua kém",
+      "en": "to strive to make a good showing; to live up to expectations"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟很争气，考上了理想的大学。",
+      "pinyin": "Dìdi hěn zhēngqì, kǎoshàng le lǐxiǎng de dàxué.",
+      "meaning": {
+        "vi": "Em trai rất cố gắng, đã thi đỗ trường đại học mơ ước.",
+        "en": "My younger brother did everyone proud and got into his dream university."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5225",
+    "hanzi": "政权",
+    "pinyin": "zhèngquán",
+    "meaning": {
+      "vi": "chính quyền; chế độ cầm quyền",
+      "en": "political power; regime"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那个国家发生了政权更替。",
+      "pinyin": "Nàge guójiā fāshēng le zhèngquán gēngtì.",
+      "meaning": {
+        "vi": "Đất nước đó đã xảy ra sự chuyển giao chính quyền.",
+        "en": "A change of regime took place in that country."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5226",
+    "hanzi": "证券",
+    "pinyin": "zhèngquàn",
+    "meaning": {
+      "vi": "chứng khoán",
+      "en": "securities; stocks and bonds"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在一家证券公司工作。",
+      "pinyin": "Tā zài yì jiā zhèngquàn gōngsī gōngzuò.",
+      "meaning": {
+        "vi": "Anh ấy làm việc tại một công ty chứng khoán.",
+        "en": "He works at a securities firm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5227",
+    "hanzi": "证人",
+    "pinyin": "zhèngrén",
+    "meaning": {
+      "vi": "nhân chứng",
+      "en": "witness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "证人昨天出庭说明了当时的情况。",
+      "pinyin": "Zhèngrén zuótiān chūtíng shuōmíng le dāngshí de qíngkuàng.",
+      "meaning": {
+        "vi": "Hôm qua nhân chứng đã ra tòa trình bày tình huống lúc đó.",
+        "en": "The witness appeared in court yesterday to explain what happened."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5228",
+    "hanzi": "正视",
+    "pinyin": "zhèngshì",
+    "meaning": {
+      "vi": "nhìn thẳng; đối mặt trực tiếp",
+      "en": "to face squarely; to confront"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们必须正视自己的不足。",
+      "pinyin": "Wǒmen bìxū zhèngshì zìjǐ de bùzú.",
+      "meaning": {
+        "vi": "Chúng ta phải nhìn thẳng vào những thiếu sót của bản thân.",
+        "en": "We must face our own shortcomings squarely."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5229",
+    "hanzi": "征收",
+    "pinyin": "zhēngshōu",
+    "meaning": {
+      "vi": "thu (thuế, phí); trưng thu",
+      "en": "to levy; to collect (tax); to expropriate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有关部门依法征收税款。",
+      "pinyin": "Yǒuguān bùmén yīfǎ zhēngshōu shuìkuǎn.",
+      "meaning": {
+        "vi": "Các cơ quan liên quan thu thuế theo đúng pháp luật.",
+        "en": "The relevant authorities collect taxes in accordance with the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5230",
+    "hanzi": "整数",
+    "pinyin": "zhěngshù",
+    "meaning": {
+      "vi": "số nguyên; số tròn",
+      "en": "integer; whole number; round number"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "计算结果需要保留整数。",
+      "pinyin": "Jìsuàn jiéguǒ xūyào bǎoliú zhěngshù.",
+      "meaning": {
+        "vi": "Kết quả tính toán cần giữ lại phần số nguyên.",
+        "en": "The calculation result needs to be rounded to an integer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5231",
+    "hanzi": "争相",
+    "pinyin": "zhēngxiāng",
+    "meaning": {
+      "vi": "tranh nhau; đua nhau",
+      "en": "to vie with one another; to rush to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新品上市后，顾客们争相购买。",
+      "pinyin": "Xīnpǐn shàngshì hòu, gùkèmen zhēngxiāng gòumǎi.",
+      "meaning": {
+        "vi": "Sau khi sản phẩm mới ra mắt, khách hàng đua nhau mua.",
+        "en": "After the new product launched, customers rushed to buy it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5232",
+    "hanzi": "争先恐后",
+    "pinyin": "zhēngxiān-kǒnghòu",
+    "meaning": {
+      "vi": "tranh nhau đi trước; chen nhau không chịu tụt lại",
+      "en": "to strive to be the first; to rush ahead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们争先恐后地跑进教室。",
+      "pinyin": "Háizimen zhēngxiān-kǒnghòu de pǎo jìn jiàoshì.",
+      "meaning": {
+        "vi": "Lũ trẻ tranh nhau chạy ùa vào lớp học.",
+        "en": "The children rushed into the classroom vying to be first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5233",
+    "hanzi": "正月",
+    "pinyin": "zhēngyuè",
+    "meaning": {
+      "vi": "tháng giêng âm lịch",
+      "en": "first month of the lunar year"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "正月十五是元宵节。",
+      "pinyin": "Zhēngyuè shíwǔ shì Yuánxiāojié.",
+      "meaning": {
+        "vi": "Ngày rằm tháng giêng là Tết Nguyên tiêu.",
+        "en": "The fifteenth day of the first lunar month is the Lantern Festival."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5234",
+    "hanzi": "挣扎",
+    "pinyin": "zhēngzhá",
+    "meaning": {
+      "vi": "vùng vẫy; vật lộn",
+      "en": "to struggle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在困境中不断挣扎。",
+      "pinyin": "Tā zài kùnjìng zhōng búduàn zhēngzhá.",
+      "meaning": {
+        "vi": "Anh ấy không ngừng vật lộn trong hoàn cảnh khó khăn.",
+        "en": "He kept struggling amid difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5235",
+    "hanzi": "正直",
+    "pinyin": "zhèngzhí",
+    "meaning": {
+      "vi": "ngay thẳng; chính trực",
+      "en": "upright; honest; straightforward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老王为人正直，从不说谎。",
+      "pinyin": "Lǎo Wáng wéirén zhèngzhí, cóng bù shuōhuǎng.",
+      "meaning": {
+        "vi": "Ông Vương sống ngay thẳng, chưa bao giờ nói dối.",
+        "en": "Lao Wang is an upright person who never lies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5236",
+    "hanzi": "整治",
+    "pinyin": "zhěngzhì",
+    "meaning": {
+      "vi": "chỉnh đốn; xử lý; cải tạo",
+      "en": "to overhaul; to crack down on; to renovate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个小区正在整治环境卫生。",
+      "pinyin": "Zhège xiǎoqū zhèngzài zhěngzhì huánjìng wèishēng.",
+      "meaning": {
+        "vi": "Khu dân cư này đang cải tạo vệ sinh môi trường.",
+        "en": "This residential community is cleaning up and improving its environment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5237",
+    "hanzi": "争执",
+    "pinyin": "zhēngzhí",
+    "meaning": {
+      "vi": "tranh cãi; bất đồng gay gắt",
+      "en": "to dispute; to argue; disagreement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们因为一点小事发生了争执。",
+      "pinyin": "Tāmen yīnwèi yìdiǎn xiǎoshì fāshēng le zhēngzhí.",
+      "meaning": {
+        "vi": "Họ đã xảy ra tranh cãi vì một chuyện nhỏ.",
+        "en": "They got into a dispute over a trivial matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5238",
+    "hanzi": "郑重",
+    "pinyin": "zhèngzhòng",
+    "meaning": {
+      "vi": "trịnh trọng; nghiêm túc",
+      "en": "solemn; earnest; serious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他郑重地向大家道了歉。",
+      "pinyin": "Tā zhèngzhòng de xiàng dàjiā dào le qiàn.",
+      "meaning": {
+        "vi": "Anh ấy đã trịnh trọng xin lỗi mọi người.",
+        "en": "He solemnly apologized to everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5239",
+    "hanzi": "正宗",
+    "pinyin": "zhèngzōng",
+    "meaning": {
+      "vi": "chính gốc; chuẩn vị; chính tông",
+      "en": "authentic; genuine; orthodox"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家饭馆的川菜非常正宗。",
+      "pinyin": "Zhè jiā fànguǎn de Chuāncài fēicháng zhèngzōng.",
+      "meaning": {
+        "vi": "Món Tứ Xuyên ở quán ăn này rất chuẩn vị.",
+        "en": "The Sichuan food at this restaurant is very authentic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5240",
+    "hanzi": "震撼",
+    "pinyin": "zhènhàn",
+    "meaning": {
+      "vi": "gây chấn động mạnh; làm rung động",
+      "en": "to shock; to stun; deeply moving"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的画面让人非常震撼。",
+      "pinyin": "Zhè bù diànyǐng de huàmiàn ràng rén fēicháng zhènhàn.",
+      "meaning": {
+        "vi": "Hình ảnh của bộ phim này khiến người xem vô cùng choáng ngợp.",
+        "en": "The visuals of this movie are deeply stunning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5241",
+    "hanzi": "镇静",
+    "pinyin": "zhènjìng",
+    "meaning": {
+      "vi": "bình tĩnh; trấn tĩnh",
+      "en": "calm; composed; to calm down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到紧急情况时要保持镇静。",
+      "pinyin": "Yùdào jǐnjí qíngkuàng shí yào bǎochí zhènjìng.",
+      "meaning": {
+        "vi": "Khi gặp tình huống khẩn cấp cần giữ bình tĩnh.",
+        "en": "Stay calm when facing an emergency."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5242",
+    "hanzi": "震惊",
+    "pinyin": "zhènjīng",
+    "meaning": {
+      "vi": "kinh ngạc; chấn động; làm sững sờ",
+      "en": "shocked; to shock; to astonish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个消息，大家都感到非常震惊。",
+      "pinyin": "Tīngdào zhège xiāoxi, dàjiā dōu gǎndào fēicháng zhènjīng.",
+      "meaning": {
+        "vi": "Nghe tin này, ai nấy đều cảm thấy vô cùng bàng hoàng.",
+        "en": "Hearing this news, everyone felt deeply shocked."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5243",
+    "hanzi": "针灸",
+    "pinyin": "zhēnjiǔ",
+    "meaning": {
+      "vi": "châm cứu",
+      "en": "acupuncture and moxibustion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶每周去医院做一次针灸。",
+      "pinyin": "Nǎinai měi zhōu qù yīyuàn zuò yí cì zhēnjiǔ.",
+      "meaning": {
+        "vi": "Bà nội mỗi tuần đến bệnh viện châm cứu một lần.",
+        "en": "Grandma goes to the hospital for acupuncture once a week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5244",
+    "hanzi": "真空",
+    "pinyin": "zhēnkōng",
+    "meaning": {
+      "vi": "chân không; khoảng trống",
+      "en": "vacuum"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种食品采用了真空包装。",
+      "pinyin": "Zhè zhǒng shípǐn cǎiyòng le zhēnkōng bāozhuāng.",
+      "meaning": {
+        "vi": "Loại thực phẩm này sử dụng bao bì hút chân không.",
+        "en": "This kind of food uses vacuum packaging."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5245",
+    "hanzi": "真理",
+    "pinyin": "zhēnlǐ",
+    "meaning": {
+      "vi": "chân lý; sự thật đúng đắn",
+      "en": "truth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "实践是检验真理的标准。",
+      "pinyin": "Shíjiàn shì jiǎnyàn zhēnlǐ de biāozhǔn.",
+      "meaning": {
+        "vi": "Thực tiễn là tiêu chuẩn để kiểm nghiệm chân lý.",
+        "en": "Practice is the standard for testing truth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5246",
+    "hanzi": "真情",
+    "pinyin": "zhēnqíng",
+    "meaning": {
+      "vi": "tình cảm thật; chân tình",
+      "en": "genuine feelings; true affection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这封信里流露出她的真情。",
+      "pinyin": "Zhè fēng xìn lǐ liúlù chū tā de zhēnqíng.",
+      "meaning": {
+        "vi": "Trong bức thư này bộc lộ tình cảm chân thật của cô ấy.",
+        "en": "This letter reveals her genuine feelings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5247",
+    "hanzi": "阵容",
+    "pinyin": "zhènróng",
+    "meaning": {
+      "vi": "đội hình; lực lượng tham gia",
+      "en": "lineup; cast; formation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今晚演出的演员阵容很强大。",
+      "pinyin": "Jīnwǎn yǎnchū de yǎnyuán zhènróng hěn qiángdà.",
+      "meaning": {
+        "vi": "Dàn diễn viên biểu diễn tối nay rất hùng hậu.",
+        "en": "The cast lineup for tonight's show is very strong."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5248",
+    "hanzi": "真是",
+    "pinyin": "zhēnshi",
+    "meaning": {
+      "vi": "thật là (nhấn mạnh cảm thán)",
+      "en": "really; truly (exclamatory)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你帮了我这么大忙，真是太感谢了。",
+      "pinyin": "Nǐ bāng le wǒ zhème dà máng, zhēnshi tài gǎnxiè le.",
+      "meaning": {
+        "vi": "Bạn giúp tôi chuyện lớn như vậy, thật sự vô cùng cảm ơn.",
+        "en": "Thank you so much for doing me such a big favor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5249",
+    "hanzi": "珍视",
+    "pinyin": "zhēnshì",
+    "meaning": {
+      "vi": "trân trọng; coi trọng",
+      "en": "to cherish; to treasure; to value"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该珍视彼此的友谊。",
+      "pinyin": "Wǒmen yīnggāi zhēnshì bǐcǐ de yǒuyì.",
+      "meaning": {
+        "vi": "Chúng ta nên trân trọng tình bạn giữa đôi bên.",
+        "en": "We should cherish our friendship with each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5250",
+    "hanzi": "诊所",
+    "pinyin": "zhěnsuǒ",
+    "meaning": {
+      "vi": "phòng khám",
+      "en": "clinic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他牙疼，去附近的牙科诊所看了医生。",
+      "pinyin": "Tā yá téng, qù fùjìn de yákē zhěnsuǒ kàn le yīshēng.",
+      "meaning": {
+        "vi": "Anh ấy đau răng nên đã đến phòng khám nha khoa gần đó khám bác sĩ.",
+        "en": "He had a toothache and went to see a doctor at a nearby dental clinic."
+      }
+    }
+  }
+]

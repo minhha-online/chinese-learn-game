@@ -1,0 +1,596 @@
+[
+  {
+    "id": "hsk7_5551",
+    "hanzi": "罪犯",
+    "pinyin": "zuìfàn",
+    "meaning": {
+      "vi": "tội phạm",
+      "en": "criminal; offender"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警察昨晚抓住了那名罪犯。",
+      "pinyin": "Jǐngchá zuówǎn zhuāzhù le nà míng zuìfàn.",
+      "meaning": {
+        "vi": "Tối qua cảnh sát đã bắt được tên tội phạm đó.",
+        "en": "The police caught that criminal last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5552",
+    "hanzi": "罪魁祸首",
+    "pinyin": "zuìkuí-huòshǒu",
+    "meaning": {
+      "vi": "kẻ chủ mưu; đầu sỏ gây họa",
+      "en": "chief culprit; arch-criminal; root cause of a disaster"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "调查显示，疏忽才是事故的罪魁祸首。",
+      "pinyin": "Diàochá xiǎnshì, shūhu cái shì shìgù de zuìkuí-huòshǒu.",
+      "meaning": {
+        "vi": "Điều tra cho thấy sự cẩu thả mới chính là nguyên nhân gốc rễ của vụ tai nạn.",
+        "en": "Investigation shows that carelessness was the main culprit behind the accident."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5553",
+    "hanzi": "足迹",
+    "pinyin": "zújì",
+    "meaning": {
+      "vi": "dấu chân; dấu vết hoạt động",
+      "en": "footprint; tracks; trace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "沙滩上留着一串小小的足迹。",
+      "pinyin": "Shātān shang liú zhe yí chuàn xiǎoxiǎo de zújì.",
+      "meaning": {
+        "vi": "Trên bãi biển lưu lại một dãy dấu chân nho nhỏ.",
+        "en": "A trail of tiny footprints was left on the beach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5554",
+    "hanzi": "祖籍",
+    "pinyin": "zǔjí",
+    "meaning": {
+      "vi": "quê quán tổ tiên; nguyên quán",
+      "en": "ancestral home; place of origin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他虽然住在上海，但祖籍是广东。",
+      "pinyin": "Tā suīrán zhù zài Shànghǎi, dàn zǔjí shì Guǎngdōng.",
+      "meaning": {
+        "vi": "Tuy anh ấy sống ở Thượng Hải nhưng quê gốc tổ tiên là Quảng Đông.",
+        "en": "Although he lives in Shanghai, his ancestral home is Guangdong."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5555",
+    "hanzi": "组建",
+    "pinyin": "zǔjiàn",
+    "meaning": {
+      "vi": "thành lập (nhóm, đội, tổ chức)",
+      "en": "to establish; to set up; to form (a team or organization)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司决定组建一个新的研发团队。",
+      "pinyin": "Gōngsī juédìng zǔjiàn yí gè xīn de yánfā tuánduì.",
+      "meaning": {
+        "vi": "Công ty quyết định thành lập một nhóm nghiên cứu và phát triển mới.",
+        "en": "The company decided to form a new R&D team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5556",
+    "hanzi": "阻拦",
+    "pinyin": "zǔlán",
+    "meaning": {
+      "vi": "ngăn cản; chặn lại",
+      "en": "to stop; to block; to hold back"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他想去参加比赛，谁也阻拦不住。",
+      "pinyin": "Tā xiǎng qù cānjiā bǐsài, shéi yě zǔlán bú zhù.",
+      "meaning": {
+        "vi": "Anh ấy muốn đi tham gia cuộc thi, không ai ngăn cản nổi.",
+        "en": "He wants to enter the competition, and no one can stop him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5557",
+    "hanzi": "阻力",
+    "pinyin": "zǔlì",
+    "meaning": {
+      "vi": "lực cản; trở ngại",
+      "en": "resistance; obstruction; drag"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项改革刚开始时遇到了很大的阻力。",
+      "pinyin": "Zhè xiàng gǎigé gāng kāishǐ shí yùdào le hěn dà de zǔlì.",
+      "meaning": {
+        "vi": "Cuộc cải cách này khi mới bắt đầu đã gặp phải trở lực rất lớn.",
+        "en": "This reform encountered strong resistance when it first began."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5558",
+    "hanzi": "租赁",
+    "pinyin": "zūlìn",
+    "meaning": {
+      "vi": "thuê; cho thuê (theo hợp đồng)",
+      "en": "to lease; to rent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在市中心租赁了一间办公室。",
+      "pinyin": "Wǒmen zài shìzhōngxīn zūlìn le yì jiān bàngōngshì.",
+      "meaning": {
+        "vi": "Chúng tôi đã thuê một văn phòng ở trung tâm thành phố.",
+        "en": "We leased an office in the city center."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5559",
+    "hanzi": "祖母",
+    "pinyin": "zǔmǔ",
+    "meaning": {
+      "vi": "bà nội",
+      "en": "paternal grandmother; grandmother"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小时候我经常在祖母家过暑假。",
+      "pinyin": "Xiǎoshíhou wǒ jīngcháng zài zǔmǔ jiā guò shǔjià.",
+      "meaning": {
+        "vi": "Hồi nhỏ tôi thường nghỉ hè ở nhà bà nội.",
+        "en": "When I was little, I often spent my summer vacation at my paternal grandmother's house."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5560",
+    "hanzi": "阻挠",
+    "pinyin": "zǔnáo",
+    "meaning": {
+      "vi": "cản trở; phá rối",
+      "en": "to obstruct; to thwart; to interfere with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "无论谁阻挠，我们都不会放弃计划。",
+      "pinyin": "Wúlùn shéi zǔnáo, wǒmen dōu bú huì fàngqì jìhuà.",
+      "meaning": {
+        "vi": "Dù ai cản trở, chúng tôi cũng sẽ không từ bỏ kế hoạch.",
+        "en": "No matter who gets in the way, we will not give up the plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5561",
+    "hanzi": "尊贵",
+    "pinyin": "zūnguì",
+    "meaning": {
+      "vi": "tôn quý; cao sang",
+      "en": "noble; honorable; prestigious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "酒店经理亲自迎接了尊贵的客人。",
+      "pinyin": "Jiǔdiàn jīnglǐ qīnzì yíngjiē le zūnguì de kèren.",
+      "meaning": {
+        "vi": "Quản lý khách sạn đã đích thân ra đón những vị khách tôn quý.",
+        "en": "The hotel manager personally welcomed the distinguished guests."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5562",
+    "hanzi": "遵循",
+    "pinyin": "zūnxún",
+    "meaning": {
+      "vi": "tuân theo (nguyên tắc, quy định)",
+      "en": "to follow; to abide by; to adhere to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家在工作中必须遵循安全规定。",
+      "pinyin": "Dàjiā zài gōngzuò zhōng bìxū zūnxún ānquán guīdìng.",
+      "meaning": {
+        "vi": "Mọi người khi làm việc nhất định phải tuân theo quy định an toàn.",
+        "en": "Everyone must follow safety regulations at work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5563",
+    "hanzi": "尊严",
+    "pinyin": "zūnyán",
+    "meaning": {
+      "vi": "phẩm giá; tôn nghiêm",
+      "en": "dignity; honor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个人都应该维护自己的尊严。",
+      "pinyin": "Měi gè rén dōu yīnggāi wéihù zìjǐ de zūnyán.",
+      "meaning": {
+        "vi": "Mỗi người đều nên giữ gìn phẩm giá của bản thân.",
+        "en": "Everyone should uphold their own dignity."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5564",
+    "hanzi": "遵照",
+    "pinyin": "zūnzhào",
+    "meaning": {
+      "vi": "chiếu theo; làm theo (văn bản, chỉ thị)",
+      "en": "to act in accordance with; to comply with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请您严格遵照医嘱按时吃药。",
+      "pinyin": "Qǐng nín yángé zūnzhào yīzhǔ ànshí chī yào.",
+      "meaning": {
+        "vi": "Xin bác làm theo đúng dặn dò của bác sĩ và uống thuốc đúng giờ.",
+        "en": "Please strictly follow the doctor's instructions and take your medicine on time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5565",
+    "hanzi": "作弊",
+    "pinyin": "zuòbì",
+    "meaning": {
+      "vi": "gian lận",
+      "en": "to cheat; to commit fraud"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师严禁学生在考试中作弊。",
+      "pinyin": "Lǎoshī yánjìn xuésheng zài kǎoshì zhōng zuòbì.",
+      "meaning": {
+        "vi": "Giáo viên nghiêm cấm học sinh gian lận trong kỳ thi.",
+        "en": "The teacher strictly forbids students from cheating on the exam."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5566",
+    "hanzi": "作对",
+    "pinyin": "zuòduì",
+    "meaning": {
+      "vi": "làm trái ý; đối đầu",
+      "en": "to oppose; to set oneself against; to cross someone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你为什么总是故意跟我作对？",
+      "pinyin": "Nǐ wèishénme zǒngshì gùyì gēn wǒ zuòduì?",
+      "meaning": {
+        "vi": "Tại sao bạn lúc nào cũng cố tình đối đầu với tôi vậy?",
+        "en": "Why are you always deliberately going against me?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_5567",
+    "hanzi": "作废",
+    "pinyin": "zuòfèi",
+    "meaning": {
+      "vi": "vô hiệu; bị hủy bỏ",
+      "en": "to become invalid; to be voided; to expire"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张优惠券已经过期作废了。",
+      "pinyin": "Zhè zhāng yōuhuìquàn yǐjīng guòqī zuòfèi le.",
+      "meaning": {
+        "vi": "Phiếu giảm giá này đã hết hạn và vô hiệu rồi.",
+        "en": "This coupon has already expired and is no longer valid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5568",
+    "hanzi": "作风",
+    "pinyin": "zuòfēng",
+    "meaning": {
+      "vi": "tác phong; lối làm việc",
+      "en": "style of work; way of doing things; conduct"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一向保持着严谨的工作作风。",
+      "pinyin": "Tā yíxiàng bǎochí zhe yánjǐn de gōngzuò zuòfēng.",
+      "meaning": {
+        "vi": "Anh ấy trước giờ luôn giữ tác phong làm việc nghiêm túc, chặt chẽ.",
+        "en": "He has always maintained a rigorous work ethic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5569",
+    "hanzi": "左顾右盼",
+    "pinyin": "zuǒgù-yòupàn",
+    "meaning": {
+      "vi": "ngoảnh trái nhìn phải; ngó nghiêng",
+      "en": "to glance left and right; to look around"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他站在门口左顾右盼，好像在等人。",
+      "pinyin": "Tā zhàn zài ménkǒu zuǒgù-yòupàn, hǎoxiàng zài děng rén.",
+      "meaning": {
+        "vi": "Anh ấy đứng trước cửa ngó nghiêng trái phải, hình như đang đợi ai đó.",
+        "en": "He stood at the door looking left and right, as if waiting for someone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5570",
+    "hanzi": "作客",
+    "pinyin": "zuòkè",
+    "meaning": {
+      "vi": "làm khách; đến thăm nhà ai",
+      "en": "to be a guest; to visit as a guest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我受邀去朋友家作客。",
+      "pinyin": "Zhōumò wǒ shòuyāo qù péngyou jiā zuòkè.",
+      "meaning": {
+        "vi": "Cuối tuần tôi được mời đến nhà bạn làm khách.",
+        "en": "On the weekend I was invited to visit a friend's home as a guest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5571",
+    "hanzi": "作料",
+    "pinyin": "zuòliao",
+    "meaning": {
+      "vi": "gia vị; đồ nêm",
+      "en": "seasoning; condiments"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做这道汤只需要放一点儿作料。",
+      "pinyin": "Zuò zhè dào tāng zhǐ xūyào fàng yìdiǎnr zuòliao.",
+      "meaning": {
+        "vi": "Nấu món canh này chỉ cần cho một chút gia vị thôi.",
+        "en": "You only need to add a little seasoning when making this soup."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5572",
+    "hanzi": "坐落",
+    "pinyin": "zuòluò",
+    "meaning": {
+      "vi": "tọa lạc",
+      "en": "to be situated; to be located"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这所古老的大学坐落在山脚下。",
+      "pinyin": "Zhè suǒ gǔlǎo de dàxué zuòluò zài shānjiǎo xià.",
+      "meaning": {
+        "vi": "Trường đại học cổ kính này tọa lạc dưới chân núi.",
+        "en": "This old university is situated at the foot of the mountain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5573",
+    "hanzi": "琢磨",
+    "pinyin": "zuómo",
+    "meaning": {
+      "vi": "suy nghĩ kỹ; mày mò",
+      "en": "to ponder; to think over; to figure out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事我得再仔细琢磨一下。",
+      "pinyin": "Zhè jiàn shì wǒ děi zài zǐxì zuómo yíxià.",
+      "meaning": {
+        "vi": "Chuyện này tôi phải suy nghĩ kỹ lại một chút nữa.",
+        "en": "I need to think this matter over carefully again."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5574",
+    "hanzi": "座谈",
+    "pinyin": "zuòtán",
+    "meaning": {
+      "vi": "tọa đàm; trao đổi",
+      "en": "to hold a discussion; to have an informal talk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校邀请校友回来座谈交流。",
+      "pinyin": "Xuéxiào yāoqǐng xiàoyǒu huílái zuòtán jiāoliú.",
+      "meaning": {
+        "vi": "Nhà trường mời cựu sinh viên về tọa đàm và giao lưu.",
+        "en": "The school invited alumni back for a discussion and exchange."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5575",
+    "hanzi": "作物",
+    "pinyin": "zuòwù",
+    "meaning": {
+      "vi": "cây trồng",
+      "en": "crop; cultivated plant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天是农民播种作物的季节。",
+      "pinyin": "Chūntiān shì nóngmín bōzhǒng zuòwù de jìjié.",
+      "meaning": {
+        "vi": "Mùa xuân là mùa nông dân gieo trồng cây trồng.",
+        "en": "Spring is the season when farmers plant crops."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5576",
+    "hanzi": "作息",
+    "pinyin": "zuòxī",
+    "meaning": {
+      "vi": "sinh hoạt (giờ giấc làm việc, nghỉ ngơi)",
+      "en": "daily routine; schedule of work and rest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保持规律的作息对身体很好。",
+      "pinyin": "Bǎochí guīlǜ de zuòxī duì shēntǐ hěn hǎo.",
+      "meaning": {
+        "vi": "Duy trì giờ giấc sinh hoạt điều độ rất tốt cho sức khỏe.",
+        "en": "Maintaining a regular daily routine is very good for your health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5577",
+    "hanzi": "座右铭",
+    "pinyin": "zuòyòumíng",
+    "meaning": {
+      "vi": "châm ngôn (nhắc mình)",
+      "en": "motto; maxim"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的座右铭是每天进步一点点。",
+      "pinyin": "Tā de zuòyòumíng shì měitiān jìnbù yìdiǎndiǎn.",
+      "meaning": {
+        "vi": "Châm ngôn của anh ấy là mỗi ngày tiến bộ thêm một chút.",
+        "en": "His motto is to improve a little bit every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5578",
+    "hanzi": "作战",
+    "pinyin": "zuòzhàn",
+    "meaning": {
+      "vi": "tác chiến; chiến đấu",
+      "en": "to fight a battle; to conduct military operations"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这支队伍制定了详细的作战计划。",
+      "pinyin": "Zhè zhī duìwu zhìdìng le xiángxì de zuòzhàn jìhuà.",
+      "meaning": {
+        "vi": "Đội quân này đã vạch ra kế hoạch tác chiến chi tiết.",
+        "en": "This unit drew up a detailed battle plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5579",
+    "hanzi": "做证",
+    "pinyin": "zuòzhèng",
+    "meaning": {
+      "vi": "làm chứng",
+      "en": "to testify; to bear witness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我当时在场，可以出庭为他做证。",
+      "pinyin": "Wǒ dāngshí zàichǎng, kěyǐ chūtíng wèi tā zuòzhèng.",
+      "meaning": {
+        "vi": "Lúc đó tôi có mặt, có thể ra tòa làm chứng cho anh ấy.",
+        "en": "I was there at the time and can testify in court for him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5580",
+    "hanzi": "做主",
+    "pinyin": "zuòzhǔ",
+    "meaning": {
+      "vi": "làm chủ; quyết định",
+      "en": "to decide; to take charge; to call the shots"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事你自己做主就行，不用问我。",
+      "pinyin": "Zhè jiàn shì nǐ zìjǐ zuòzhǔ jiù xíng, búyòng wèn wǒ.",
+      "meaning": {
+        "vi": "Chuyện này bạn tự quyết định là được rồi, không cần hỏi tôi đâu.",
+        "en": "You can decide this matter yourself; there's no need to ask me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5581",
+    "hanzi": "足智多谋",
+    "pinyin": "zúzhì-duōmóu",
+    "meaning": {
+      "vi": "mưu trí; nhiều mưu kế",
+      "en": "wise and resourceful; full of stratagems"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位足智多谋的教练帮球队赢了比赛。",
+      "pinyin": "Zhè wèi zúzhì-duōmóu de jiàoliàn bāng qiúduì yíng le bǐsài.",
+      "meaning": {
+        "vi": "Huấn luyện viên mưu trí này đã giúp đội bóng giành chiến thắng.",
+        "en": "This resourceful coach helped the team win the game."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5582",
+    "hanzi": "组装",
+    "pinyin": "zǔzhuāng",
+    "meaning": {
+      "vi": "lắp ráp",
+      "en": "to assemble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸周末教我怎么组装新电脑。",
+      "pinyin": "Bàba zhōumò jiāo wǒ zěnme zǔzhuāng xīn diànnǎo.",
+      "meaning": {
+        "vi": "Cuối tuần bố dạy tôi cách lắp ráp máy tính mới.",
+        "en": "Dad taught me how to assemble a new computer on the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5583",
+    "hanzi": "祖宗",
+    "pinyin": "zǔzong",
+    "meaning": {
+      "vi": "tổ tiên; (đùa) ông tổ, bà tổ",
+      "en": "ancestors; forebears; (jokingly) spoiled darling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年时全家人都会去祭拜祖宗。",
+      "pinyin": "Guònián shí quánjiārén dōu huì qù jìbài zǔzong.",
+      "meaning": {
+        "vi": "Vào dịp Tết cả gia đình đều đi cúng bái tổ tiên.",
+        "en": "During the New Year, the whole family goes to pay respects to the ancestors."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2151",
+    "hanzi": "精英",
+    "pinyin": "jīngyīng",
+    "meaning": {
+      "vi": "tinh anh; nhân tài xuất sắc",
+      "en": "elite; top talent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个团队聚集了很多行业精英。",
+      "pinyin": "Zhège tuánduì jùjí le hěn duō hángyè jīngyīng.",
+      "meaning": {
+        "vi": "Đội ngũ này quy tụ rất nhiều nhân tài tinh anh trong ngành.",
+        "en": "This team brings together many top talents in the industry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2152",
+    "hanzi": "精益求精",
+    "pinyin": "jīngyìqiújīng",
+    "meaning": {
+      "vi": "cầu toàn; không ngừng hoàn thiện hơn nữa",
+      "en": "to constantly strive for perfection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工匠们对每一件作品都精益求精。",
+      "pinyin": "Gōngjiàngmen duì měi yí jiàn zuòpǐn dōu jīngyìqiújīng.",
+      "meaning": {
+        "vi": "Các nghệ nhân đều không ngừng trau chuốt hoàn thiện từng tác phẩm.",
+        "en": "The craftsmen constantly strive for perfection in every piece of work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2153",
+    "hanzi": "境遇",
+    "pinyin": "jìngyù",
+    "meaning": {
+      "vi": "cảnh ngộ; hoàn cảnh sống",
+      "en": "circumstances; lot in life; plight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都很同情他目前的境遇。",
+      "pinyin": "Dàjiā dōu hěn tóngqíng tā mùqián de jìngyù.",
+      "meaning": {
+        "vi": "Mọi người đều rất đồng cảm với cảnh ngộ hiện tại của anh ấy.",
+        "en": "Everyone feels great sympathy for his current circumstances."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2154",
+    "hanzi": "精湛",
+    "pinyin": "jīngzhàn",
+    "meaning": {
+      "vi": "tinh xảo; điêu luyện; xuất sắc",
+      "en": "consummate; exquisite; superb (skill)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老演员的演技十分精湛。",
+      "pinyin": "Zhè wèi lǎo yǎnyuán de yǎnjì shífēn jīngzhàn.",
+      "meaning": {
+        "vi": "Diễn xuất của vị diễn viên gạo cội này vô cùng điêu luyện.",
+        "en": "This veteran actor's performance is truly superb."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2155",
+    "hanzi": "径直",
+    "pinyin": "jìngzhí",
+    "meaning": {
+      "vi": "thẳng một mạch; đi thẳng",
+      "en": "straight; directly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他下车后径直走进了咖啡馆。",
+      "pinyin": "Tā xiàchē hòu jìngzhí zǒujìn le kāfēiguǎn.",
+      "meaning": {
+        "vi": "Sau khi xuống xe, anh ấy đi thẳng một mạch vào quán cà phê.",
+        "en": "After getting out of the car, he walked straight into the café."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2156",
+    "hanzi": "静止",
+    "pinyin": "jìngzhǐ",
+    "meaning": {
+      "vi": "đứng yên; không chuyển động",
+      "en": "still; motionless; stationary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "拍照时请尽量保持静止不动。",
+      "pinyin": "Pāizhào shí qǐng jǐnliàng bǎochí jìngzhǐ búdòng.",
+      "meaning": {
+        "vi": "Khi chụp ảnh xin hãy cố gắng đứng yên không cử động.",
+        "en": "Please try to stay completely still when taking the photo."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2157",
+    "hanzi": "敬重",
+    "pinyin": "jìngzhòng",
+    "meaning": {
+      "vi": "kính trọng",
+      "en": "to deeply respect; to revere"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他为人正直，很受周围人的敬重。",
+      "pinyin": "Tā wéirén zhèngzhí, hěn shòu zhōuwéi rén de jìngzhòng.",
+      "meaning": {
+        "vi": "Anh ấy sống ngay thẳng nên rất được mọi người xung quanh kính trọng.",
+        "en": "He is upright in character and deeply respected by those around him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2158",
+    "hanzi": "警钟",
+    "pinyin": "jǐngzhōng",
+    "meaning": {
+      "vi": "hồi chuông cảnh tỉnh",
+      "en": "alarm bell; wake-up call"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次事故给大家敲响了安全警钟。",
+      "pinyin": "Zhè cì shìgù gěi dàjiā qiāoxiǎng le ānquán jǐngzhōng.",
+      "meaning": {
+        "vi": "Vụ tai nạn lần này đã gióng lên hồi chuông cảnh tỉnh về an toàn cho mọi người.",
+        "en": "This accident sounded a safety wake-up call for everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2159",
+    "hanzi": "纪念碑",
+    "pinyin": "jìniànbēi",
+    "meaning": {
+      "vi": "bia kỷ niệm; đài tưởng niệm",
+      "en": "monument; memorial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "广场中央矗立着一座高大的纪念碑。",
+      "pinyin": "Guǎngchǎng zhōngyāng chùlìzhe yí zuò gāodà de jìniànbēi.",
+      "meaning": {
+        "vi": "Ở giữa quảng trường sừng sững một đài tưởng niệm cao lớn.",
+        "en": "A tall monument stands in the center of the square."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2160",
+    "hanzi": "晋级",
+    "pinyin": "jìnjí",
+    "meaning": {
+      "vi": "vào vòng trong; thăng hạng",
+      "en": "to advance to the next round; to be promoted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她表现出色，成功晋级决赛。",
+      "pinyin": "Tā biǎoxiàn chūsè, chénggōng jìnjí juésài.",
+      "meaning": {
+        "vi": "Cô ấy thể hiện xuất sắc và đã thành công vào vòng chung kết.",
+        "en": "She performed brilliantly and successfully advanced to the finals."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2161",
+    "hanzi": "禁忌",
+    "pinyin": "jìnjì",
+    "meaning": {
+      "vi": "điều cấm kỵ; cấm kỵ",
+      "en": "taboo; to abstain from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出国前最好先了解一下当地的禁忌。",
+      "pinyin": "Chūguó qián zuìhǎo xiān liǎojiě yíxià dāngdì de jìnjì.",
+      "meaning": {
+        "vi": "Trước khi ra nước ngoài tốt nhất nên tìm hiểu trước các điều cấm kỵ ở địa phương.",
+        "en": "Before going abroad, it's best to learn about local taboos."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2162",
+    "hanzi": "津津有味",
+    "pinyin": "jīnjīn-yǒuwèi",
+    "meaning": {
+      "vi": "ngon lành; say sưa thích thú",
+      "en": "with relish; with great interest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们正津津有味地听奶奶讲故事。",
+      "pinyin": "Háizimen zhèng jīnjīn-yǒuwèi de tīng nǎinai jiǎng gùshi.",
+      "meaning": {
+        "vi": "Lũ trẻ đang say sưa nghe bà nội kể chuyện.",
+        "en": "The children are listening to Grandma's story with great interest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2163",
+    "hanzi": "进军",
+    "pinyin": "jìnjūn",
+    "meaning": {
+      "vi": "tiến quân; tiến vào (thị trường, lĩnh vực)",
+      "en": "to march into; to advance into (a market)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家公司计划明年进军海外市场。",
+      "pinyin": "Zhè jiā gōngsī jìhuà míngnián jìnjūn hǎiwài shìchǎng.",
+      "meaning": {
+        "vi": "Công ty này có kế hoạch tiến vào thị trường nước ngoài vào năm sau.",
+        "en": "This company plans to expand into overseas markets next year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2164",
+    "hanzi": "浸泡",
+    "pinyin": "jìnpào",
+    "meaning": {
+      "vi": "ngâm",
+      "en": "to soak; to steep"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "煮豆子之前先用清水浸泡一晚。",
+      "pinyin": "Zhǔ dòuzi zhīqián xiān yòng qīngshuǐ jìnpào yì wǎn.",
+      "meaning": {
+        "vi": "Trước khi nấu đậu hãy ngâm nước sạch một đêm trước.",
+        "en": "Soak the beans in clean water overnight before cooking them."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2165",
+    "hanzi": "紧迫",
+    "pinyin": "jǐnpò",
+    "meaning": {
+      "vi": "cấp bách; khẩn trương",
+      "en": "urgent; pressing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "离截止日期只有两天，时间非常紧迫。",
+      "pinyin": "Lí jiézhǐ rìqī zhǐ yǒu liǎng tiān, shíjiān fēicháng jǐnpò.",
+      "meaning": {
+        "vi": "Chỉ còn hai ngày nữa là đến hạn chót, thời gian rất cấp bách.",
+        "en": "With only two days left before the deadline, time is very tight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2166",
+    "hanzi": "锦旗",
+    "pinyin": "jǐnqí",
+    "meaning": {
+      "vi": "cờ gấm; cờ khen tặng",
+      "en": "silk banner (awarded as a token of thanks or honor)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "病人家属给医生送来了一面锦旗。",
+      "pinyin": "Bìngrén jiāshǔ gěi yīshēng sònglái le yí miàn jǐnqí.",
+      "meaning": {
+        "vi": "Người nhà bệnh nhân gửi tặng bác sĩ một lá cờ lưu niệm cảm ơn.",
+        "en": "The patient's family presented a silk banner of thanks to the doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2167",
+    "hanzi": "尽情",
+    "pinyin": "jìnqíng",
+    "meaning": {
+      "vi": "thỏa thích; hết mình",
+      "en": "to one's heart's content; freely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末大家可以尽情享受美好的阳光。",
+      "pinyin": "Zhōumò dàjiā kěyǐ jìnqíng xiǎngshòu měihǎo de yángguāng.",
+      "meaning": {
+        "vi": "Cuối tuần mọi người có thể thỏa thích tận hưởng ánh nắng đẹp.",
+        "en": "Everyone can enjoy the lovely sunshine to their heart's content over the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2168",
+    "hanzi": "进取",
+    "pinyin": "jìnqǔ",
+    "meaning": {
+      "vi": "tiến thủ; cầu tiến",
+      "en": "to be enterprising; to strive to make progress"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人应该保持积极进取的态度。",
+      "pinyin": "Niánqīngrén yīnggāi bǎochí jījí jìnqǔ de tàidu.",
+      "meaning": {
+        "vi": "Người trẻ nên giữ thái độ tích cực và cầu tiến.",
+        "en": "Young people should maintain a positive and enterprising attitude."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2169",
+    "hanzi": "禁区",
+    "pinyin": "jìnqū",
+    "meaning": {
+      "vi": "khu vực cấm; vùng cấm",
+      "en": "restricted area; forbidden zone; taboo area"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "前方是施工禁区，请不要进入。",
+      "pinyin": "Qiánfāng shì shīgōng jìnqū, qǐng búyào jìnrù.",
+      "meaning": {
+        "vi": "Phía trước là khu vực thi công cấm vào, xin đừng đi vào.",
+        "en": "Ahead is a restricted construction zone; please do not enter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2170",
+    "hanzi": "紧缺",
+    "pinyin": "jǐnquē",
+    "meaning": {
+      "vi": "khan hiếm; thiếu hụt nghiêm trọng",
+      "en": "in short supply; scarce"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家医院目前非常紧缺护理人才。",
+      "pinyin": "Zhè jiā yīyuàn mùqián fēicháng jǐnquē hùlǐ réncái.",
+      "meaning": {
+        "vi": "Bệnh viện này hiện đang rất khan hiếm nhân lực điều dưỡng.",
+        "en": "This hospital is currently facing a severe shortage of nursing staff."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2171",
+    "hanzi": "锦上添花",
+    "pinyin": "jǐnshàng-tiānhuā",
+    "meaning": {
+      "vi": "thêm hoa lên gấm; làm điều vốn tốt càng thêm tốt đẹp",
+      "en": "adding flowers to brocade; making something good even better"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这道甜点让今晚的聚餐锦上添花。",
+      "pinyin": "Zhè dào tiándiǎn ràng jīnwǎn de jùcān jǐnshàng-tiānhuā.",
+      "meaning": {
+        "vi": "Món tráng miệng này khiến bữa tiệc tối nay càng thêm hoàn hảo.",
+        "en": "This dessert is the icing on the cake for tonight's dinner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2172",
+    "hanzi": "晋升",
+    "pinyin": "jìnshēng",
+    "meaning": {
+      "vi": "thăng chức; thăng cấp",
+      "en": "to promote; to be promoted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他工作勤奋，去年晋升为部门经理。",
+      "pinyin": "Tā gōngzuò qínfèn, qùnián jìnshēng wéi bùmén jīnglǐ.",
+      "meaning": {
+        "vi": "Anh ấy làm việc chăm chỉ, năm ngoái đã được thăng chức làm trưởng phòng.",
+        "en": "He works diligently and was promoted to department manager last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2173",
+    "hanzi": "紧缩",
+    "pinyin": "jǐnsuō",
+    "meaning": {
+      "vi": "thắt chặt; thu hẹp",
+      "en": "to tighten; to cut back; to shrink"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年市场不好，公司决定紧缩开支。",
+      "pinyin": "Jīnnián shìchǎng bùhǎo, gōngsī juédìng jǐnsuō kāizhī.",
+      "meaning": {
+        "vi": "Năm nay thị trường không tốt, công ty quyết định thắt chặt chi tiêu.",
+        "en": "With the market weak this year, the company decided to tighten spending."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2174",
+    "hanzi": "尽头",
+    "pinyin": "jìntóu",
+    "meaning": {
+      "vi": "điểm cuối; tận cùng",
+      "en": "the end; limit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条走廊的尽头就是图书馆。",
+      "pinyin": "Zhè tiáo zǒuláng de jìntóu jiùshì túshūguǎn.",
+      "meaning": {
+        "vi": "Cuối hành lang này chính là thư viện.",
+        "en": "The library is right at the end of this corridor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2175",
+    "hanzi": "劲头",
+    "pinyin": "jìntóu",
+    "meaning": {
+      "vi": "khí thế; tinh thần hăng hái; đà",
+      "en": "vigor; drive; enthusiasm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚开学，大家的学习劲头都很足。",
+      "pinyin": "Gāng kāixué, dàjiā de xuéxí jìntóu dōu hěn zú.",
+      "meaning": {
+        "vi": "Mới khai giảng, tinh thần học tập của mọi người đều rất hăng hái.",
+        "en": "At the start of the term, everyone is full of enthusiasm for studying."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2176",
+    "hanzi": "进修",
+    "pinyin": "jìnxiū",
+    "meaning": {
+      "vi": "học bồi dưỡng; học nâng cao",
+      "en": "to pursue further study; to take refresher courses"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她今年夏天要去国外进修语言课程。",
+      "pinyin": "Tā jīnnián xiàtiān yào qù guówài jìnxiū yǔyán kèchéng.",
+      "meaning": {
+        "vi": "Mùa hè năm nay cô ấy sẽ ra nước ngoài học bồi dưỡng khóa ngôn ngữ.",
+        "en": "She is going abroad this summer to take advanced language courses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2177",
+    "hanzi": "尽早",
+    "pinyin": "jǐnzǎo",
+    "meaning": {
+      "vi": "càng sớm càng tốt",
+      "en": "as early as possible"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "身体不舒服，最好尽早去医院检查。",
+      "pinyin": "Shēntǐ bù shūfu, zuìhǎo jǐnzǎo qù yīyuàn jiǎnchá.",
+      "meaning": {
+        "vi": "Trong người không khỏe thì tốt nhất nên đi bệnh viện khám càng sớm càng tốt.",
+        "en": "If you're not feeling well, it's best to see a doctor as soon as possible."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2178",
+    "hanzi": "窘迫",
+    "pinyin": "jiǒngpò",
+    "meaning": {
+      "vi": "túng quẫn; khó xử; lúng túng",
+      "en": "poverty-stricken; hard-pressed; embarrassed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那段日子他经济上有些窘迫。",
+      "pinyin": "Nà duàn rìzi tā jīngjì shàng yǒuxiē jiǒngpò.",
+      "meaning": {
+        "vi": "Khoảng thời gian đó anh ấy có hơi túng quẫn về kinh tế.",
+        "en": "During that period, he was somewhat hard-pressed financially."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2179",
+    "hanzi": "急迫",
+    "pinyin": "jípò",
+    "meaning": {
+      "vi": "gấp gáp; cấp bách",
+      "en": "urgent; pressing; eager"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "解决这个问题是我们目前最急迫的任务。",
+      "pinyin": "Jiějué zhège wèntí shì wǒmen mùqián zuì jípò de rènwu.",
+      "meaning": {
+        "vi": "Giải quyết vấn đề này là nhiệm vụ cấp bách nhất của chúng tôi hiện nay.",
+        "en": "Solving this problem is our most urgent task right now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2180",
+    "hanzi": "激起",
+    "pinyin": "jīqǐ",
+    "meaning": {
+      "vi": "khơi dậy; kích động lên",
+      "en": "to arouse; to evoke; to stir up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首老歌激起了我对童年的回忆。",
+      "pinyin": "Zhè shǒu lǎogē jīqǐ le wǒ duì tóngnián de huíyì.",
+      "meaning": {
+        "vi": "Bài hát cũ này khơi dậy ký ức tuổi thơ trong tôi.",
+        "en": "This old song evoked memories of my childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2181",
+    "hanzi": "汲取",
+    "pinyin": "jíqǔ",
+    "meaning": {
+      "vi": "rút ra; thu nhận; hấp thụ",
+      "en": "to draw (lessons/experience); to absorb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要学会从失败中汲取经验教训。",
+      "pinyin": "Wǒmen yào xuéhuì cóng shībài zhōng jíqǔ jīngyàn jiàoxùn.",
+      "meaning": {
+        "vi": "Chúng ta cần học cách rút ra kinh nghiệm và bài học từ thất bại.",
+        "en": "We need to learn how to draw lessons from failure."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2182",
+    "hanzi": "即日",
+    "pinyin": "jírì",
+    "meaning": {
+      "vi": "ngay trong ngày; từ hôm nay",
+      "en": "this very day; immediately; effective today"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项新规定从即日起正式生效。",
+      "pinyin": "Zhè xiàng xīn guīdìng cóng jírì qǐ zhèngshì shēngxiào.",
+      "meaning": {
+        "vi": "Quy định mới này chính thức có hiệu lực từ hôm nay.",
+        "en": "This new regulation takes effect immediately as of today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2183",
+    "hanzi": "即时",
+    "pinyin": "jíshí",
+    "meaning": {
+      "vi": "ngay lập tức; tức thì",
+      "en": "instant; immediate; real-time"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "软件可以提供即时的翻译服务。",
+      "pinyin": "Ruǎnjiàn kěyǐ tígōng jíshí de fānyì fúwù.",
+      "meaning": {
+        "vi": "Phần mềm có thể cung cấp dịch vụ dịch thuật tức thì.",
+        "en": "The software can provide real-time translation services."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2184",
+    "hanzi": "集市",
+    "pinyin": "jíshì",
+    "meaning": {
+      "vi": "chợ phiên; hội chợ",
+      "en": "country fair; market"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每逢周末，小镇上的集市都非常热闹。",
+      "pinyin": "Měiféng zhōumò, xiǎozhèn shàng de jíshì dōu fēicháng rènao.",
+      "meaning": {
+        "vi": "Cứ mỗi dịp cuối tuần, chợ phiên ở thị trấn nhỏ lại rất nhộn nhịp.",
+        "en": "Every weekend, the market in the small town is very lively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2185",
+    "hanzi": "纪实",
+    "pinyin": "jìshí",
+    "meaning": {
+      "vi": "ghi chép chân thực; phóng sự; ký sự",
+      "en": "documentary; factual record; reportage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部纪实作品反映了真实的乡村生活。",
+      "pinyin": "Zhè bù jìshí zuòpǐn fǎnyìng le zhēnshí de xiāngcūn shēnghuó.",
+      "meaning": {
+        "vi": "Tác phẩm ký sự này phản ánh cuộc sống nông thôn chân thực.",
+        "en": "This documentary work reflects real rural life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2186",
+    "hanzi": "棘手",
+    "pinyin": "jíshǒu",
+    "meaning": {
+      "vi": "hóc búa; khó giải quyết",
+      "en": "thorny; tricky; troublesome"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这是一个非常棘手的技术难题。",
+      "pinyin": "Zhè shì yígè fēicháng jíshǒu de jìshù nántí.",
+      "meaning": {
+        "vi": "Đây là một bài toán kỹ thuật vô cùng hóc búa.",
+        "en": "This is a very thorny technical problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2187",
+    "hanzi": "祭祀",
+    "pinyin": "jìsì",
+    "meaning": {
+      "vi": "cúng tế; tế lễ",
+      "en": "to offer sacrifices; to worship (ancestors)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清明节人们会回乡祭祀祖先。",
+      "pinyin": "Qīngmíngjié rénmen huì huíxiāng jìsì zǔxiān.",
+      "meaning": {
+        "vi": "Vào tiết Thanh minh mọi người thường về quê cúng tế tổ tiên.",
+        "en": "During the Qingming Festival, people return home to pay respects to their ancestors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2188",
+    "hanzi": "集思广益",
+    "pinyin": "jísī-guǎngyì",
+    "meaning": {
+      "vi": "tập hợp ý kiến số đông để đạt hiệu quả tốt hơn",
+      "en": "to pool collective wisdom; to draw on everyone's ideas"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家坐下来集思广益，很快就想出了好办法。",
+      "pinyin": "Dàjiā zuò xiàlái jísī-guǎngyì, hěn kuài jiù xiǎngchū le hǎo bànfǎ.",
+      "meaning": {
+        "vi": "Mọi người ngồi lại góp ý cùng nhau, chẳng mấy chốc đã nghĩ ra cách hay.",
+        "en": "Everyone sat down to pool their ideas and quickly came up with a good solution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2189",
+    "hanzi": "激素",
+    "pinyin": "jīsù",
+    "meaning": {
+      "vi": "hoóc-môn; nội tiết tố",
+      "en": "hormone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期熬夜会影响人体的激素水平。",
+      "pinyin": "Chángqī áoyè huì yǐngxiǎng réntǐ de jīsù shuǐpíng.",
+      "meaning": {
+        "vi": "Thức khuya kéo dài sẽ ảnh hưởng đến mức hoóc-môn của cơ thể.",
+        "en": "Staying up late for long periods affects the body's hormone levels."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2190",
+    "hanzi": "吉他",
+    "pinyin": "jítā",
+    "meaning": {
+      "vi": "đàn ghi-ta",
+      "en": "guitar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥周末经常在阳台弹吉他。",
+      "pinyin": "Gēge zhōumò jīngcháng zài yángtái tán jítā.",
+      "meaning": {
+        "vi": "Anh trai cuối tuần thường chơi đàn ghi-ta ngoài ban công.",
+        "en": "My older brother often plays the guitar on the balcony on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2191",
+    "hanzi": "寄托",
+    "pinyin": "jìtuō",
+    "meaning": {
+      "vi": "gửi gắm; ký thác",
+      "en": "to place (hopes/feelings) on; to entrust to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母把所有的希望都寄托在孩子身上。",
+      "pinyin": "Fùmǔ bǎ suǒyǒu de xīwàng dōu jìtuō zài háizi shēnshàng.",
+      "meaning": {
+        "vi": "Bố mẹ gửi gắm tất cả hy vọng vào con cái.",
+        "en": "The parents placed all their hopes on their child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2192",
+    "hanzi": "揪",
+    "pinyin": "jiū",
+    "meaning": {
+      "vi": "túm; giật; lôi",
+      "en": "to grab tightly; to yank; to pull"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小男孩生气地揪住了哥哥的衣领。",
+      "pinyin": "Xiǎo nánhái shēngqì de jiūzhù le gēge de yīlǐng.",
+      "meaning": {
+        "vi": "Cậu bé tức giận túm lấy cổ áo của anh trai.",
+        "en": "The little boy angrily grabbed his older brother's collar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2193",
+    "hanzi": "就餐",
+    "pinyin": "jiùcān",
+    "meaning": {
+      "vi": "dùng bữa; ăn uống",
+      "en": "to dine; to have a meal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中午食堂就餐的人特别多。",
+      "pinyin": "Zhōngwǔ shítáng jiùcān de rén tèbié duō.",
+      "meaning": {
+        "vi": "Buổi trưa số người dùng bữa ở căng-tin đặc biệt đông.",
+        "en": "The cafeteria is especially crowded with diners at lunchtime."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2194",
+    "hanzi": "纠缠",
+    "pinyin": "jiūchán",
+    "meaning": {
+      "vi": "quấy rầy; dây dưa; rối rắm",
+      "en": "to pester; to entangle; to dwell on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不要再纠缠过去的那些小矛盾了。",
+      "pinyin": "Wǒmen búyào zài jiūchán guòqù de nàxiē xiǎo máodùn le.",
+      "meaning": {
+        "vi": "Chúng ta đừng dây dưa với những mâu thuẫn nhỏ trong quá khứ nữa.",
+        "en": "Let's stop dwelling on those minor conflicts from the past."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2195",
+    "hanzi": "就此",
+    "pinyin": "jiùcǐ",
+    "meaning": {
+      "vi": "từ đây; nhân đây; đến đây",
+      "en": "hereby; at this point; with this"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天的会议就到此为止，就此结束吧。",
+      "pinyin": "Jīntiān de huìyì jiù dàocǐ wéizhǐ, jiùcǐ jiéshù ba.",
+      "meaning": {
+        "vi": "Cuộc họp hôm nay dừng ở đây, kết thúc tại đây nhé.",
+        "en": "Let's stop here and conclude today's meeting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2196",
+    "hanzi": "就地",
+    "pinyin": "jiùdì",
+    "meaning": {
+      "vi": "ngay tại chỗ",
+      "en": "on the spot; right where one is"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家走累了，就地坐下休息一会儿。",
+      "pinyin": "Dàjiā zǒulèi le, jiùdì zuòxià xiūxi yíhuìr.",
+      "meaning": {
+        "vi": "Mọi người đi mỏi rồi, ngồi ngay tại chỗ nghỉ một lát đi.",
+        "en": "Everyone was tired from walking, so they sat down right there to rest for a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2197",
+    "hanzi": "救济",
+    "pinyin": "jiùjì",
+    "meaning": {
+      "vi": "cứu trợ; cứu tế (về vật chất)",
+      "en": "to relieve; to provide aid or relief"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府正在发放物资救济受灾的群众。",
+      "pinyin": "Zhèngfǔ zhèngzài fāfàng wùzī jiùjì shòuzāi de qúnzhòng.",
+      "meaning": {
+        "vi": "Chính phủ đang phát vật tư để cứu trợ người dân vùng thiên tai.",
+        "en": "The government is distributing supplies to relieve disaster-affected residents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2198",
+    "hanzi": "就近",
+    "pinyin": "jiùjìn",
+    "meaning": {
+      "vi": "tại nơi gần nhất; gần đâu làm đó",
+      "en": "nearby; at the nearest place"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子可以就近在小区旁边的学校上学。",
+      "pinyin": "Háizi kěyǐ jiùjìn zài xiǎoqū pángbiān de xuéxiào shàngxué.",
+      "meaning": {
+        "vi": "Con có thể học gần nhà ở ngôi trường bên cạnh khu chung cư.",
+        "en": "The child can attend the nearest school right next to the neighborhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2199",
+    "hanzi": "酒楼",
+    "pinyin": "jiǔlóu",
+    "meaning": {
+      "vi": "tửu lầu; nhà hàng lớn",
+      "en": "large restaurant; banquet hall"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们打算在那家老字号酒楼办婚礼。",
+      "pinyin": "Tāmen dǎsuàn zài nà jiā lǎozìhào jiǔlóu bàn hūnlǐ.",
+      "meaning": {
+        "vi": "Họ dự định tổ chức đám cưới ở nhà hàng lâu đời đó.",
+        "en": "They plan to hold their wedding at that time-honored restaurant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2200",
+    "hanzi": "就任",
+    "pinyin": "jiùrèn",
+    "meaning": {
+      "vi": "nhậm chức; nhận chức",
+      "en": "to take office; to assume a post"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新校长下个月正式就任。",
+      "pinyin": "Xīn xiàozhǎng xià gè yuè zhèngshì jiùrèn.",
+      "meaning": {
+        "vi": "Hiệu trưởng mới sẽ chính thức nhậm chức vào tháng sau.",
+        "en": "The new principal will officially take office next month."
+      }
+    }
+  }
+]

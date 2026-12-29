@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_5301",
+    "hanzi": "支配",
+    "pinyin": "zhīpèi",
+    "meaning": {
+      "vi": "chi phối; điều khiển; phân bổ sử dụng",
+      "en": "to dominate; to control; to allocate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学会合理支配时间非常重要。",
+      "pinyin": "Xuéhuì hélǐ zhīpèi shíjiān fēicháng zhòngyào.",
+      "meaning": {
+        "vi": "Học cách phân bổ thời gian hợp lý rất quan trọng.",
+        "en": "Learning to allocate time reasonably is very important."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5302",
+    "hanzi": "支票",
+    "pinyin": "zhīpiào",
+    "meaning": {
+      "vi": "séc; ngân phiếu",
+      "en": "check; cheque"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他开了一张支票来支付这笔费用。",
+      "pinyin": "Tā kāi le yì zhāng zhīpiào lái zhīfù zhè bǐ fèiyòng.",
+      "meaning": {
+        "vi": "Anh ấy viết một tờ séc để thanh toán khoản chi phí này.",
+        "en": "He wrote a check to pay this expense."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5303",
+    "hanzi": "质朴",
+    "pinyin": "zhìpǔ",
+    "meaning": {
+      "vi": "mộc mạc; chất phác; giản dị",
+      "en": "simple and unadorned; honest and unaffected"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个山村的民风非常质朴。",
+      "pinyin": "Zhège shāncūn de mínfēng fēicháng zhìpǔ.",
+      "meaning": {
+        "vi": "Phong tục của ngôi làng vùng núi này rất mộc mạc, chất phác.",
+        "en": "The customs of this mountain village are very simple and honest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5304",
+    "hanzi": "志气",
+    "pinyin": "zhìqì",
+    "meaning": {
+      "vi": "chí khí; ý chí vươn lên",
+      "en": "ambition; aspiration; backbone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人应该有志气，不怕吃苦。",
+      "pinyin": "Niánqīngrén yīnggāi yǒu zhìqì, bú pà chīkǔ.",
+      "meaning": {
+        "vi": "Người trẻ nên có chí khí, không sợ gian khổ.",
+        "en": "Young people should have ambition and not fear hardship."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5305",
+    "hanzi": "值钱",
+    "pinyin": "zhíqián",
+    "meaning": {
+      "vi": "đáng giá; có giá trị",
+      "en": "valuable; worth money"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅古画现在非常值钱。",
+      "pinyin": "Zhè fú gǔhuà xiànzài fēicháng zhíqián.",
+      "meaning": {
+        "vi": "Bức tranh cổ này hiện nay rất có giá trị.",
+        "en": "This ancient painting is very valuable now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5306",
+    "hanzi": "智商",
+    "pinyin": "zhìshāng",
+    "meaning": {
+      "vi": "chỉ số thông minh; IQ",
+      "en": "IQ (intelligence quotient)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "成功不仅靠智商，还靠坚持。",
+      "pinyin": "Chénggōng bùjǐn kào zhìshāng, hái kào jiānchí.",
+      "meaning": {
+        "vi": "Thành công không chỉ dựa vào IQ mà còn dựa vào sự kiên trì.",
+        "en": "Success depends not only on IQ, but also on perseverance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5307",
+    "hanzi": "纸上谈兵",
+    "pinyin": "zhǐshàng-tánbīng",
+    "meaning": {
+      "vi": "nói suông trên giấy; lý thuyết suông",
+      "en": "to be an armchair strategist; empty talk without practice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做事不能只靠纸上谈兵，还要去实践。",
+      "pinyin": "Zuòshì bù néng zhǐ kào zhǐshàng-tánbīng, hái yào qù shíjiàn.",
+      "meaning": {
+        "vi": "Làm việc không thể chỉ dựa vào lý thuyết suông, còn phải thực hành nữa.",
+        "en": "When doing things, you cannot rely only on empty talk; you must put ideas into practice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5308",
+    "hanzi": "直升机",
+    "pinyin": "zhíshēngjī",
+    "meaning": {
+      "vi": "máy bay trực thăng",
+      "en": "helicopter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "救援队派出了直升机去搜索失踪者。",
+      "pinyin": "Jiùyuánduì pàichū le zhíshēngjī qù sōusuǒ shīzōngzhě.",
+      "meaning": {
+        "vi": "Đội cứu hộ đã điều trực thăng đi tìm kiếm người mất tích.",
+        "en": "The rescue team dispatched a helicopter to search for the missing person."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5309",
+    "hanzi": "直视",
+    "pinyin": "zhíshì",
+    "meaning": {
+      "vi": "nhìn thẳng",
+      "en": "to look straight at; to face directly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他说话时总是直视对方的眼睛。",
+      "pinyin": "Tā shuōhuà shí zǒngshì zhíshì duìfāng de yǎnjing.",
+      "meaning": {
+        "vi": "Khi nói chuyện anh ấy luôn nhìn thẳng vào mắt đối phương.",
+        "en": "He always looks straight into the other person's eyes when speaking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5310",
+    "hanzi": "致使",
+    "pinyin": "zhìshǐ",
+    "meaning": {
+      "vi": "khiến cho; dẫn đến (thường là kết quả xấu)",
+      "en": "to cause; to lead to; to result in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暴雨致使这座桥被迫关闭。",
+      "pinyin": "Bàoyǔ zhìshǐ zhè zuò qiáo bèipò guānbì.",
+      "meaning": {
+        "vi": "Mưa lớn khiến cây cầu này buộc phải đóng cửa.",
+        "en": "The heavy rain caused this bridge to be forced to close."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5311",
+    "hanzi": "知识分子",
+    "pinyin": "zhīshifènzǐ",
+    "meaning": {
+      "vi": "trí thức; người có học thức",
+      "en": "intellectual"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷是上世纪五十年代的知识分子。",
+      "pinyin": "Yéye shì shàng shìjì wǔshí niándài de zhīshifènzǐ.",
+      "meaning": {
+        "vi": "Ông nội là một trí thức từ thập niên năm mươi thế kỷ trước.",
+        "en": "Grandpa was an intellectual from the 1950s."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5312",
+    "hanzi": "指手画脚",
+    "pinyin": "zhǐshǒu-huàjiǎo",
+    "meaning": {
+      "vi": "chỉ trỏ, phán xét; ra lệnh lung tung",
+      "en": "to boss around; to make indiscreet criticisms"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你什么都不了解，别在旁边指手画脚。",
+      "pinyin": "Nǐ shénme dōu bù liǎojiě, bié zài pángbiān zhǐshǒu-huàjiǎo.",
+      "meaning": {
+        "vi": "Bạn chẳng hiểu gì cả, đừng đứng bên cạnh chỉ trỏ phán xét.",
+        "en": "You don't understand anything, so stop standing by and bossing people around."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5313",
+    "hanzi": "指数",
+    "pinyin": "zhǐshù",
+    "meaning": {
+      "vi": "chỉ số (thống kê, kinh tế); số mũ (toán)",
+      "en": "index; exponent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天的空气质量指数明显上升了。",
+      "pinyin": "Jīntiān de kōngqì zhìliàng zhǐshù míngxiǎn shàngshēng le.",
+      "meaning": {
+        "vi": "Chỉ số chất lượng không khí hôm nay đã tăng rõ rệt.",
+        "en": "Today's air quality index rose noticeably."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5314",
+    "hanzi": "肢体",
+    "pinyin": "zhītǐ",
+    "meaning": {
+      "vi": "tứ chi; tay chân; cơ thể",
+      "en": "limbs; body"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演讲时适当的肢体语言很有帮助。",
+      "pinyin": "Yǎnjiǎng shí shìdàng de zhītǐ yǔyán hěn yǒu bāngzhù.",
+      "meaning": {
+        "vi": "Ngôn ngữ cơ thể phù hợp khi thuyết trình rất hữu ích.",
+        "en": "Appropriate body language is very helpful when giving a speech."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5315",
+    "hanzi": "指望",
+    "pinyin": "zhǐwàng",
+    "meaning": {
+      "vi": "trông mong; kỳ vọng; hy vọng vào",
+      "en": "to count on; to look forward to; hope"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事只能靠自己，别指望别人帮忙。",
+      "pinyin": "Zhè jiàn shì zhǐ néng kào zìjǐ, bié zhǐwàng biérén bāngmáng.",
+      "meaning": {
+        "vi": "Việc này chỉ có thể tự dựa vào mình, đừng trông mong người khác giúp.",
+        "en": "You can only rely on yourself for this matter; don't count on others to help."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5316",
+    "hanzi": "质问",
+    "pinyin": "zhìwèn",
+    "meaning": {
+      "vi": "chất vấn; vặn hỏi; hỏi tội",
+      "en": "to question sharply; to call to account"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记者当面质问他为什么隐瞒真相。",
+      "pinyin": "Jìzhě dāngmiàn zhìwèn tā wèishénme yǐnmán zhēnxiàng.",
+      "meaning": {
+        "vi": "Phóng viên chất vấn thẳng mặt anh ta vì sao giấu giếm sự thật.",
+        "en": "The reporter confronted him directly about why he hid the truth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5317",
+    "hanzi": "指纹",
+    "pinyin": "zhǐwén",
+    "meaning": {
+      "vi": "dấu vân tay",
+      "en": "fingerprint"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部手机支持指纹解锁。",
+      "pinyin": "Zhè bù shǒujī zhīchí zhǐwén jiěsuǒ.",
+      "meaning": {
+        "vi": "Chiếc điện thoại này hỗ trợ mở khóa bằng vân tay.",
+        "en": "This phone supports fingerprint unlocking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5318",
+    "hanzi": "窒息",
+    "pinyin": "zhìxī",
+    "meaning": {
+      "vi": "ngạt thở; nghẹt thở",
+      "en": "to suffocate; stifling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "房间里烟味太重，让人几乎窒息。",
+      "pinyin": "Fángjiān lǐ yānwèi tài zhòng, ràng rén jīhū zhìxī.",
+      "meaning": {
+        "vi": "Mùi khói trong phòng nặng quá, khiến người ta gần như ngạt thở.",
+        "en": "The smoke smell in the room is so strong that it is almost suffocating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5319",
+    "hanzi": "直线",
+    "pinyin": "zhíxiàn",
+    "meaning": {
+      "vi": "đường thẳng; thẳng tắp",
+      "en": "straight line; straight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两地之间的直线距离只有五公里。",
+      "pinyin": "Liǎng dì zhījiān de zhíxiàn jùlí zhǐ yǒu wǔ gōnglǐ.",
+      "meaning": {
+        "vi": "Khoảng cách đường chim bay giữa hai nơi chỉ năm cây số.",
+        "en": "The straight-line distance between the two places is only five kilometers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5320",
+    "hanzi": "志向",
+    "pinyin": "zhìxiàng",
+    "meaning": {
+      "vi": "chí hướng; hoài bão; lý tưởng",
+      "en": "aspiration; ambition; ideal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他从小就立下了当医生的志向。",
+      "pinyin": "Tā cóngxiǎo jiù lìxià le dāng yīshēng de zhìxiàng.",
+      "meaning": {
+        "vi": "Từ nhỏ anh ấy đã ấp ủ chí hướng trở thành bác sĩ.",
+        "en": "Since childhood he set his ambition on becoming a doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5321",
+    "hanzi": "指向",
+    "pinyin": "zhǐxiàng",
+    "meaning": {
+      "vi": "chỉ về; hướng tới; chỉ hướng",
+      "en": "to point to; to be directed toward; orientation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "所有证据都指向同一个结论。",
+      "pinyin": "Suǒyǒu zhèngjù dōu zhǐxiàng tóng yígè jiélùn.",
+      "meaning": {
+        "vi": "Mọi bằng chứng đều chỉ về cùng một kết luận.",
+        "en": "All the evidence points to the same conclusion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5322",
+    "hanzi": "直辖市",
+    "pinyin": "zhíxiáshì",
+    "meaning": {
+      "vi": "thành phố trực thuộc trung ương",
+      "en": "municipality directly under the central government"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "北京和上海都是中国的直辖市。",
+      "pinyin": "Běijīng hé Shànghǎi dōu shì Zhōngguó de zhíxiáshì.",
+      "meaning": {
+        "vi": "Bắc Kinh và Thượng Hải đều là thành phố trực thuộc trung ương của Trung Quốc.",
+        "en": "Beijing and Shanghai are both direct-administered municipalities of China."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5323",
+    "hanzi": "执意",
+    "pinyin": "zhíyì",
+    "meaning": {
+      "vi": "khăng khăng; nhất quyết",
+      "en": "to insist stubbornly on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "尽管下着大雨，他还是执意要出门。",
+      "pinyin": "Jǐnguǎn xià zhe dàyǔ, tā háishi zhíyì yào chūmén.",
+      "meaning": {
+        "vi": "Dù trời đang mưa to, anh ấy vẫn nhất quyết ra ngoài.",
+        "en": "Although it was raining heavily, he still insisted on going out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5324",
+    "hanzi": "指引",
+    "pinyin": "zhǐyǐn",
+    "meaning": {
+      "vi": "chỉ dẫn; dẫn đường; định hướng",
+      "en": "to guide; to point the way"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路边的标志牌指引我们走出了山谷。",
+      "pinyin": "Lùbiān de biāozhìpái zhǐyǐn wǒmen zǒuchū le shāngǔ.",
+      "meaning": {
+        "vi": "Biển chỉ dẫn bên đường đã dẫn chúng tôi đi ra khỏi thung lũng.",
+        "en": "The road signs guided us out of the valley."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5325",
+    "hanzi": "治愈",
+    "pinyin": "zhìyù",
+    "meaning": {
+      "vi": "chữa khỏi; chữa lành",
+      "en": "to cure; to heal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过三个月的治疗，他的病终于治愈了。",
+      "pinyin": "Jīngguò sān gè yuè de zhìliáo, tā de bìng zhōngyú zhìyù le.",
+      "meaning": {
+        "vi": "Sau ba tháng điều trị, bệnh của anh ấy cuối cùng đã được chữa khỏi.",
+        "en": "After three months of treatment, his illness was finally cured."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5326",
+    "hanzi": "志愿",
+    "pinyin": "zhìyuàn",
+    "meaning": {
+      "vi": "tình nguyện; nguyện vọng",
+      "en": "volunteer; voluntary; aspiration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他周末经常去社区参加志愿服务。",
+      "pinyin": "Tā zhōumò jīngcháng qù shèqū cānjiā zhìyuàn fúwù.",
+      "meaning": {
+        "vi": "Cuối tuần anh ấy thường đến khu dân cư tham gia hoạt động tình nguyện.",
+        "en": "He often goes to the community to do volunteer work on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5327",
+    "hanzi": "支援",
+    "pinyin": "zhīyuán",
+    "meaning": {
+      "vi": "chi viện; hỗ trợ; tiếp sức",
+      "en": "to support; to come to the aid of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "各地派出了医疗队支援灾区。",
+      "pinyin": "Gèdì pàichū le yīliáoduì zhīyuán zāiqū.",
+      "meaning": {
+        "vi": "Các địa phương đã cử đội ngũ y tế tới hỗ trợ vùng bị thiên tai.",
+        "en": "Various regions sent medical teams to support the disaster area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5328",
+    "hanzi": "制约",
+    "pinyin": "zhìyuē",
+    "meaning": {
+      "vi": "ràng buộc; kìm hãm; hạn chế",
+      "en": "to restrict; to constrain; constraint"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "资金不足制约了公司的发展。",
+      "pinyin": "Zījīn bùzú zhìyuē le gōngsī de fāzhǎn.",
+      "meaning": {
+        "vi": "Thiếu vốn đã kìm hãm sự phát triển của công ty.",
+        "en": "A lack of funds constrained the company's development."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5329",
+    "hanzi": "旨在",
+    "pinyin": "zhǐzài",
+    "meaning": {
+      "vi": "nhằm mục đích; hướng tới",
+      "en": "to be aimed at; intended to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项活动旨在提高大家的环保意识。",
+      "pinyin": "Zhè xiàng huódòng zhǐzài tígāo dàjiā de huánbǎo yìshí.",
+      "meaning": {
+        "vi": "Hoạt động này nhằm nâng cao ý thức bảo vệ môi trường của mọi người.",
+        "en": "This campaign aims to raise everyone's environmental awareness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5330",
+    "hanzi": "执照",
+    "pinyin": "zhízhào",
+    "meaning": {
+      "vi": "giấy phép; bằng (lái xe, kinh doanh)",
+      "en": "license; permit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开饭馆之前必须先办好营业执照。",
+      "pinyin": "Kāi fànguǎn zhīqián bìxū xiān bànhǎo yíngyè zhízhào.",
+      "meaning": {
+        "vi": "Trước khi mở quán ăn phải làm xong giấy phép kinh doanh.",
+        "en": "Before opening a restaurant, you must first obtain a business license."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5331",
+    "hanzi": "直至",
+    "pinyin": "zhízhì",
+    "meaning": {
+      "vi": "cho tới; cho tới khi",
+      "en": "up until; right up to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他昨晚一直在办公室工作，直至深夜。",
+      "pinyin": "Tā zuówǎn yìzhí zài bàngōngshì gōngzuò, zhízhì shēnyè.",
+      "meaning": {
+        "vi": "Tối qua anh ấy làm việc suốt ở văn phòng cho tới tận đêm khuya.",
+        "en": "He worked continuously in the office last night until late at night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5332",
+    "hanzi": "制止",
+    "pinyin": "zhìzhǐ",
+    "meaning": {
+      "vi": "ngăn chặn; chấm dứt",
+      "en": "to curb; to stop; to put a stop to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保安及时赶到，制止了这场冲突。",
+      "pinyin": "Bǎo'ān jíshí gǎndào, zhìzhǐ le zhè chǎng chōngtū.",
+      "meaning": {
+        "vi": "Bảo vệ kịp thời có mặt và ngăn chặn cuộc xung đột này.",
+        "en": "Security guards arrived in time and stopped the conflict."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5333",
+    "hanzi": "支柱",
+    "pinyin": "zhīzhù",
+    "meaning": {
+      "vi": "trụ cột; chỗ dựa vững chắc",
+      "en": "pillar; mainstay; backbone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "旅游业是这个城市的主要经济支柱。",
+      "pinyin": "Lǚyóuyè shì zhège chéngshì de zhǔyào jīngjì zhīzhù.",
+      "meaning": {
+        "vi": "Ngành du lịch là trụ cột kinh tế chính của thành phố này.",
+        "en": "Tourism is the main economic pillar of this city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5334",
+    "hanzi": "执着",
+    "pinyin": "zhízhuó",
+    "meaning": {
+      "vi": "kiên định; theo đuổi bền bỉ; cố chấp",
+      "en": "persistent; dedicated; overly attached"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她对音乐有着非常执着的追求。",
+      "pinyin": "Tā duì yīnyuè yǒu zhe fēicháng zhízhuó de zhuīqiú.",
+      "meaning": {
+        "vi": "Cô ấy có sự theo đuổi rất kiên định đối với âm nhạc.",
+        "en": "She has a very persistent passion for music."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5335",
+    "hanzi": "知足",
+    "pinyin": "zhīzú",
+    "meaning": {
+      "vi": "biết đủ; hài lòng với hiện tại",
+      "en": "content; satisfied with what one has"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学会知足，生活才会更轻松快乐。",
+      "pinyin": "Xuéhuì zhīzú, shēnghuó cái huì gèng qīngsōng kuàilè.",
+      "meaning": {
+        "vi": "Học cách biết đủ thì cuộc sống mới nhẹ nhàng vui vẻ hơn.",
+        "en": "Only by learning to be content will life become lighter and happier."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5336",
+    "hanzi": "知足常乐",
+    "pinyin": "zhīzú-chánglè",
+    "meaning": {
+      "vi": "biết đủ thì luôn vui vẻ",
+      "en": "he who is content is always happy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸常说，做人要懂得知足常乐。",
+      "pinyin": "Bàba cháng shuō, zuòrén yào dǒngde zhīzú-chánglè.",
+      "meaning": {
+        "vi": "Bố thường nói làm người phải hiểu biết đủ là vui.",
+        "en": "Dad often says one should know that contentment brings lasting happiness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5337",
+    "hanzi": "钟",
+    "pinyin": "zhōng",
+    "meaning": {
+      "vi": "chuông; đồng hồ treo tường hoặc để bàn",
+      "en": "bell; clock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "客厅墙上挂着一个古老的钟。",
+      "pinyin": "Kètīng qiáng shàng guà zhe yígè gǔlǎo de zhōng.",
+      "meaning": {
+        "vi": "Trên tường phòng khách treo một chiếc đồng hồ cổ.",
+        "en": "An old clock hangs on the living room wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5338",
+    "hanzi": "仲裁",
+    "pinyin": "zhòngcái",
+    "meaning": {
+      "vi": "trọng tài; phân xử tranh chấp",
+      "en": "to arbitrate; arbitration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方决定向机构申请劳动仲裁。",
+      "pinyin": "Shuāngfāng juédìng xiàng jīgòu shēnqǐng láodòng zhòngcái.",
+      "meaning": {
+        "vi": "Hai bên quyết định nộp đơn xin trọng tài lao động.",
+        "en": "Both sides decided to apply for labor arbitration."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5339",
+    "hanzi": "忠诚",
+    "pinyin": "zhōngchéng",
+    "meaning": {
+      "vi": "trung thành; tận tâm",
+      "en": "loyal; faithful; devoted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是我多年来最忠诚的朋友。",
+      "pinyin": "Tā shì wǒ duōnián lái zuì zhōngchéng de péngyou.",
+      "meaning": {
+        "vi": "Anh ấy là người bạn trung thành nhất của tôi suốt nhiều năm qua.",
+        "en": "He has been my most loyal friend for many years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5340",
+    "hanzi": "重创",
+    "pinyin": "zhòngchuāng",
+    "meaning": {
+      "vi": "gây thiệt hại nặng; giáng đòn nặng nề",
+      "en": "to inflict heavy losses on; to deal a severe blow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次危机给当地旅游业造成了重创。",
+      "pinyin": "Zhè cì wēijī gěi dāngdì lǚyóuyè zàochéng le zhòngchuāng.",
+      "meaning": {
+        "vi": "Cuộc khủng hoảng lần này đã giáng đòn nặng nề vào ngành du lịch địa phương.",
+        "en": "This crisis dealt a severe blow to the local tourism industry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5341",
+    "hanzi": "终端",
+    "pinyin": "zhōngduān",
+    "meaning": {
+      "vi": "thiết bị đầu cuối; khâu cuối",
+      "en": "terminal; end user device"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款应用支持多种移动终端。",
+      "pinyin": "Zhè kuǎn yìngyòng zhīchí duō zhǒng yídòng zhōngduān.",
+      "meaning": {
+        "vi": "Ứng dụng này hỗ trợ nhiều loại thiết bị di động đầu cuối.",
+        "en": "This app supports a variety of mobile terminal devices."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5342",
+    "hanzi": "忠告",
+    "pinyin": "zhōnggào",
+    "meaning": {
+      "vi": "lời khuyên chân thành; khuyên bảo",
+      "en": "sincere advice; to advise earnestly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我希望你能认真听取老师的忠告。",
+      "pinyin": "Wǒ xīwàng nǐ néng rènzhēn tīngqǔ lǎoshī de zhōnggào.",
+      "meaning": {
+        "vi": "Tôi hy vọng bạn có thể nghiêm túc lắng nghe lời khuyên chân thành của thầy.",
+        "en": "I hope you will seriously listen to the teacher's sincere advice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5343",
+    "hanzi": "终极",
+    "pinyin": "zhōngjí",
+    "meaning": {
+      "vi": "tối hậu; cuối cùng; tối thượng",
+      "en": "ultimate; final"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "实现共同富裕是我们的终极目标。",
+      "pinyin": "Shíxiàn gòngtóng fùyù shì wǒmen de zhōngjí mùbiāo.",
+      "meaning": {
+        "vi": "Đạt được sự thịnh vượng chung là mục tiêu cuối cùng của chúng ta.",
+        "en": "Achieving common prosperity is our ultimate goal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5344",
+    "hanzi": "终结",
+    "pinyin": "zhōngjié",
+    "meaning": {
+      "vi": "kết thúc; chấm dứt",
+      "en": "to end; to bring to an end; to terminate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新协议的签署终结了长达三年的争端。",
+      "pinyin": "Xīn xiéyì de qiānshǔ zhōngjié le chángdá sān nián de zhēngduān.",
+      "meaning": {
+        "vi": "Việc ký kết thỏa thuận mới đã chấm dứt tranh chấp kéo dài suốt ba năm.",
+        "en": "The signing of the new agreement ended a three-year dispute."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5345",
+    "hanzi": "终究",
+    "pinyin": "zhōngjiū",
+    "meaning": {
+      "vi": "rốt cuộc; cuối cùng thì",
+      "en": "eventually; in the end; after all"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要坚持努力，梦想终究会实现。",
+      "pinyin": "Zhǐyào jiānchí nǔlì, mèngxiǎng zhōngjiū huì shíxiàn.",
+      "meaning": {
+        "vi": "Chỉ cần kiên trì nỗ lực, ước mơ rốt cuộc rồi sẽ thành hiện thực.",
+        "en": "As long as you keep working hard, your dreams will eventually come true."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5346",
+    "hanzi": "中立",
+    "pinyin": "zhōnglì",
+    "meaning": {
+      "vi": "trung lập; không thiên vị",
+      "en": "neutral; impartial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在这场争论中他保持中立立场。",
+      "pinyin": "Zài zhè chǎng zhēnglùn zhōng tā bǎochí zhōnglì lìchǎng.",
+      "meaning": {
+        "vi": "Trong cuộc tranh luận này anh ấy giữ lập trường trung lập.",
+        "en": "He maintained a neutral stance during this debate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5347",
+    "hanzi": "重量级",
+    "pinyin": "zhòngliàngjí",
+    "meaning": {
+      "vi": "hạng nặng; có tầm cỡ lớn",
+      "en": "heavyweight; major figure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大会邀请了几位重量级专家演讲。",
+      "pinyin": "Dàhuì yāoqǐng le jǐ wèi zhòngliàngjí zhuānjiā yǎnjiǎng.",
+      "meaning": {
+        "vi": "Đại hội đã mời vài chuyên gia tầm cỡ phát biểu.",
+        "en": "The conference invited several heavyweight experts to speak."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5348",
+    "hanzi": "肿瘤",
+    "pinyin": "zhǒngliú",
+    "meaning": {
+      "vi": "khối u",
+      "en": "tumor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "检查结果显示这个肿瘤是良性的。",
+      "pinyin": "Jiǎnchá jiéguǒ xiǎnshì zhège zhǒngliú shì liángxìng de.",
+      "meaning": {
+        "vi": "Kết quả kiểm tra cho thấy khối u này là lành tính.",
+        "en": "The test results show that this tumor is benign."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5349",
+    "hanzi": "重任",
+    "pinyin": "zhòngrèn",
+    "meaning": {
+      "vi": "trọng trách; nhiệm vụ nặng nề",
+      "en": "heavy responsibility; important task"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他勇敢地承担起了这个项目的重任。",
+      "pinyin": "Tā yǒnggǎn de chéngdān qǐle zhège xiàngmù de zhòngrèn.",
+      "meaning": {
+        "vi": "Anh ấy dũng cảm gánh vác trọng trách của dự án này.",
+        "en": "He bravely took on the heavy responsibility of this project."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5350",
+    "hanzi": "终生",
+    "pinyin": "zhōngshēng",
+    "meaning": {
+      "vi": "suốt đời; cả đời",
+      "en": "lifelong; all one's life"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次旅行给了我终生难忘的回忆。",
+      "pinyin": "Zhè cì lǚxíng gěi le wǒ zhōngshēng nánwàng de huíyì.",
+      "meaning": {
+        "vi": "Chuyến du lịch này đã cho tôi những kỷ niệm khó quên suốt đời.",
+        "en": "This trip gave me memories I will never forget for the rest of my life."
+      }
+    }
+  }
+]

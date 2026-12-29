@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3201",
+    "hanzi": "器材",
+    "pinyin": "qìcái",
+    "meaning": {
+      "vi": "thiết bị; dụng cụ",
+      "en": "equipment; apparatus; gear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校新买了一批体育器材供学生使用。",
+      "pinyin": "Xuéxiào xīn mǎi le yì pī tǐyù qìcái gōng xuésheng shǐyòng.",
+      "meaning": {
+        "vi": "Nhà trường mới mua một lô dụng cụ thể thao cho học sinh sử dụng.",
+        "en": "The school bought a new batch of sports equipment for students to use."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3202",
+    "hanzi": "起草",
+    "pinyin": "qǐcǎo",
+    "meaning": {
+      "vi": "soạn thảo (văn bản, hợp đồng)",
+      "en": "to draft (a document or plan)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法务部门正在起草新的合作合同。",
+      "pinyin": "Fǎwù bùmén zhèngzài qǐcǎo xīn de hézuò hétong.",
+      "meaning": {
+        "vi": "Bộ phận pháp chế đang soạn thảo hợp đồng hợp tác mới.",
+        "en": "The legal department is drafting the new cooperation contract."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3203",
+    "hanzi": "启程",
+    "pinyin": "qǐchéng",
+    "meaning": {
+      "vi": "lên đường; khởi hành",
+      "en": "to set out on a journey; to depart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们计划明天清晨启程前往海边。",
+      "pinyin": "Wǒmen jìhuà míngtiān qīngchén qǐchéng qiánwǎng hǎibiān.",
+      "meaning": {
+        "vi": "Chúng tôi dự định sáng sớm mai sẽ lên đường ra biển.",
+        "en": "We plan to set out for the coast early tomorrow morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3204",
+    "hanzi": "起程",
+    "pinyin": "qǐchéng",
+    "meaning": {
+      "vi": "lên đường; khởi hành",
+      "en": "to set off; to start a journey"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "收拾好行李后，他们马上起程回家了。",
+      "pinyin": "Shōushi hǎo xíngli hòu, tāmen mǎshàng qǐchéng huíjiā le.",
+      "meaning": {
+        "vi": "Thu dọn hành lý xong, họ lập tức lên đường về nhà.",
+        "en": "After packing their luggage, they set off for home right away."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3205",
+    "hanzi": "祈祷",
+    "pinyin": "qídǎo",
+    "meaning": {
+      "vi": "cầu nguyện; cầu mong",
+      "en": "to pray"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家在心里默默为灾区人民祈祷平安。",
+      "pinyin": "Dàjiā zài xīnli mòmò wèi zāiqū rénmín qídǎo píng'ān.",
+      "meaning": {
+        "vi": "Mọi người thầm cầu nguyện bình an cho người dân vùng thiên tai.",
+        "en": "Everyone silently prayed for the safety of the people in the disaster area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3206",
+    "hanzi": "启迪",
+    "pinyin": "qǐdí",
+    "meaning": {
+      "vi": "gợi mở; khai sáng",
+      "en": "to enlighten; to inspire; inspiration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这段简短的演讲给了我很大的启迪。",
+      "pinyin": "Zhè duàn jiǎnduǎn de yǎnjiǎng gěi le wǒ hěn dà de qǐdí.",
+      "meaning": {
+        "vi": "Bài diễn thuyết ngắn này đã gợi mở cho tôi rất nhiều điều.",
+        "en": "This brief speech gave me great inspiration."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3207",
+    "hanzi": "且",
+    "pinyin": "qiě",
+    "meaning": {
+      "vi": "hơn nữa, lại còn; tạm, hãy",
+      "en": "moreover; and; for the time being; just"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你且慢走，我有件事要告诉你。",
+      "pinyin": "Nǐ qiě màn zǒu, wǒ yǒu jiàn shì yào gàosu nǐ.",
+      "meaning": {
+        "vi": "Bạn khoan đi vội, tôi có việc muốn nói với bạn.",
+        "en": "Hold on before you go; I have something to tell you."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3208",
+    "hanzi": "锲而不舍",
+    "pinyin": "qiè'érbùshě",
+    "meaning": {
+      "vi": "kiên trì không bỏ cuộc; bền bỉ theo đuổi",
+      "en": "to persevere unremittingly; never give up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要锲而不舍地努力，梦想终会实现。",
+      "pinyin": "Zhǐyào qiè'érbùshě de nǔlì, mèngxiǎng zhōng huì shíxiàn.",
+      "meaning": {
+        "vi": "Chỉ cần kiên trì nỗ lực không bỏ cuộc, ước mơ rồi sẽ thành hiện thực.",
+        "en": "As long as you persevere unremittingly, your dream will come true."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3209",
+    "hanzi": "切除",
+    "pinyin": "qiēchú",
+    "meaning": {
+      "vi": "cắt bỏ (phẫu thuật y học)",
+      "en": "to remove surgically; to excise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生通过手术成功切除了她体内的肿瘤。",
+      "pinyin": "Yīshēng tōngguò shǒushù chénggōng qiēchú le tā tǐnèi de zhǒngliú.",
+      "meaning": {
+        "vi": "Bác sĩ đã phẫu thuật cắt bỏ thành công khối u trong cơ thể cô ấy.",
+        "en": "The doctor successfully removed the tumor from her body through surgery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3210",
+    "hanzi": "切磋",
+    "pinyin": "qiēcuō",
+    "meaning": {
+      "vi": "trao đổi, học hỏi lẫn nhau (kỹ năng, chuyên môn)",
+      "en": "to learn from each other; to exchange skills and ideas"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两位棋手经常聚在一起切磋技艺。",
+      "pinyin": "Liǎng wèi qíshǒu jīngcháng jù zài yìqǐ qiēcuō jìyì.",
+      "meaning": {
+        "vi": "Hai kỳ thủ thường tụ tập cùng nhau trao đổi, học hỏi kỹ năng đánh cờ.",
+        "en": "The two chess players often get together to sharpen their skills with each other."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3211",
+    "hanzi": "切割",
+    "pinyin": "qiēgē",
+    "meaning": {
+      "vi": "cắt; chia cắt, tách rời",
+      "en": "to cut; to slice; to separate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人正在用机器把钢板切割成合适的尺寸。",
+      "pinyin": "Gōngrén zhèngzài yòng jīqì bǎ gāngbǎn qiēgē chéng héshì de chǐcùn.",
+      "meaning": {
+        "vi": "Công nhân đang dùng máy cắt tấm thép thành kích thước phù hợp.",
+        "en": "The worker is using a machine to cut the steel plate to the right size."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3212",
+    "hanzi": "切换",
+    "pinyin": "qiēhuàn",
+    "meaning": {
+      "vi": "chuyển đổi (chế độ, kênh, giao diện)",
+      "en": "to switch; to toggle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你可以在设置里一键切换成深色模式。",
+      "pinyin": "Nǐ kěyǐ zài shèzhì lǐ yí jiàn qiēhuàn chéng shēnsè móshì.",
+      "meaning": {
+        "vi": "Bạn có thể nhấn một lần trong phần cài đặt để chuyển sang chế độ tối.",
+        "en": "You can switch to dark mode with one click in settings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3213",
+    "hanzi": "切记",
+    "pinyin": "qièjì",
+    "meaning": {
+      "vi": "hãy nhớ kỹ; tuyệt đối ghi nhớ",
+      "en": "to be sure to remember; to keep firmly in mind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "操作机器时切记要注意安全。",
+      "pinyin": "Cāozuò jīqì shí qièjì yào zhùyì ānquán.",
+      "meaning": {
+        "vi": "Khi vận hành máy móc hãy nhớ kỹ phải chú ý an toàn.",
+        "en": "Be sure to pay attention to safety when operating the machine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3214",
+    "hanzi": "切忌",
+    "pinyin": "qièjì",
+    "meaning": {
+      "vi": "tuyệt đối kiêng kỵ; tránh tuyệt đối",
+      "en": "to strictly avoid; must never"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做决定时切忌一时冲动。",
+      "pinyin": "Zuò juédìng shí qièjì yìshí chōngdòng.",
+      "meaning": {
+        "vi": "Khi đưa ra quyết định tuyệt đối kỵ sự bốc đồng nhất thời.",
+        "en": "When making decisions, strictly avoid acting on impulse."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3215",
+    "hanzi": "窃取",
+    "pinyin": "qièqǔ",
+    "meaning": {
+      "vi": "trộm lấy; đánh cắp (thông tin, bí mật)",
+      "en": "to steal; to pilfer (data or secrets)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因窃取公司商业机密而被开除。",
+      "pinyin": "Tā yīn qièqǔ gōngsī shāngyè jīmì ér bèi kāichú.",
+      "meaning": {
+        "vi": "Anh ta bị sa thải vì đánh cắp bí mật thương mại của công ty.",
+        "en": "He was fired for stealing the company's trade secrets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3216",
+    "hanzi": "切身",
+    "pinyin": "qièshēn",
+    "meaning": {
+      "vi": "thiết thân; sát sườn, liên quan trực tiếp đến bản thân",
+      "en": "personal; firsthand; vital (to oneself)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项政策关系到每位居民的切身利益。",
+      "pinyin": "Zhè xiàng zhèngcè guānxì dào měi wèi jūmín de qièshēn lìyì.",
+      "meaning": {
+        "vi": "Chính sách này liên quan đến lợi ích sát sườn của mỗi cư dân.",
+        "en": "This policy affects the vital interests of every resident."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3217",
+    "hanzi": "惬意",
+    "pinyin": "qièyì",
+    "meaning": {
+      "vi": "thoải mái; dễ chịu, khoan khoái",
+      "en": "comfortable; pleasant; cozy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "午后在阳台喝茶看书，感觉十分惬意。",
+      "pinyin": "Wǔhòu zài yángtái hēchá kànshū, gǎnjué shífēn qièyì.",
+      "meaning": {
+        "vi": "Buổi chiều uống trà đọc sách ngoài ban công, cảm giác vô cùng dễ chịu.",
+        "en": "Drinking tea and reading on the balcony in the afternoon feels so pleasant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3218",
+    "hanzi": "气愤",
+    "pinyin": "qìfèn",
+    "meaning": {
+      "vi": "tức giận; phẫn nộ",
+      "en": "indignant; furious; angry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个不公平的结果，大家都非常气愤。",
+      "pinyin": "Tīngdào zhège bù gōngpíng de jiéguǒ, dàjiā dōu fēicháng qìfèn.",
+      "meaning": {
+        "vi": "Nghe thấy kết quả bất công này, ai nấy đều vô cùng phẫn nộ.",
+        "en": "Hearing this unfair result, everyone felt indignant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3219",
+    "hanzi": "起伏",
+    "pinyin": "qǐfú",
+    "meaning": {
+      "vi": "lên xuống; nhấp nhô, thăng trầm",
+      "en": "to rise and fall; undulating; ups and downs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "远处的山峰高低起伏，风景非常美。",
+      "pinyin": "Yuǎnchù de shānfēng gāodī qǐfú, fēngjǐng fēicháng měi.",
+      "meaning": {
+        "vi": "Những ngọn núi phía xa nhấp nhô cao thấp, phong cảnh rất đẹp.",
+        "en": "The distant mountain peaks rise and fall, making the scenery very beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3220",
+    "hanzi": "欺负",
+    "pinyin": "qīfu",
+    "meaning": {
+      "vi": "bắt nạt; ức hiếp",
+      "en": "to bully; to pick on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们不能欺负比自己弱小的同学。",
+      "pinyin": "Wǒmen bù néng qīfu bǐ zìjǐ ruòxiǎo de tóngxué.",
+      "meaning": {
+        "vi": "Chúng ta không được bắt nạt bạn học nhỏ yếu hơn mình.",
+        "en": "We must not bully classmates who are weaker than us."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3221",
+    "hanzi": "乞丐",
+    "pinyin": "qǐgài",
+    "meaning": {
+      "vi": "người ăn mày; kẻ ăn xin",
+      "en": "beggar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天很冷，他把多余的棉衣送给了街边的乞丐。",
+      "pinyin": "Dōngtiān hěn lěng, tā bǎ duōyú de miányī sònggěi le jiēbiān de qǐgài.",
+      "meaning": {
+        "vi": "Mùa đông rất lạnh, anh ấy đem chiếc áo bông thừa tặng cho người ăn xin bên đường.",
+        "en": "It was freezing in winter, so he gave his spare padded coat to a beggar on the street."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3222",
+    "hanzi": "奇观",
+    "pinyin": "qíguān",
+    "meaning": {
+      "vi": "kỳ quan; cảnh tượng kỳ lạ",
+      "en": "wonder; marvel; spectacular sight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "日出时的云海是一道难得的自然奇观。",
+      "pinyin": "Rìchū shí de yúnhǎi shì yí dào nándé de zìrán qíguān.",
+      "meaning": {
+        "vi": "Biển mây lúc bình minh là một kỳ quan thiên nhiên hiếm có.",
+        "en": "The sea of clouds at sunrise is a rare natural wonder."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3223",
+    "hanzi": "气管",
+    "pinyin": "qìguǎn",
+    "meaning": {
+      "vi": "khí quản",
+      "en": "trachea; windpipe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一到换季就容易气管发炎咳嗽。",
+      "pinyin": "Tā yí dào huànjì jiù róngyì qìguǎn fāyán késou.",
+      "meaning": {
+        "vi": "Anh ấy cứ đến lúc giao mùa là dễ bị viêm khí quản và ho.",
+        "en": "Whenever the seasons change, he easily gets trachea inflammation and coughs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3224",
+    "hanzi": "器官",
+    "pinyin": "qìguān",
+    "meaning": {
+      "vi": "cơ quan (cơ thể, nội tạng)",
+      "en": "organ (of the body)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "心脏是人体非常重要的器官。",
+      "pinyin": "Xīnzàng shì réntǐ fēicháng zhòngyào de qìguān.",
+      "meaning": {
+        "vi": "Trái tim là một cơ quan vô cùng quan trọng của cơ thể người.",
+        "en": "The heart is a vital organ of the human body."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3225",
+    "hanzi": "漆黑",
+    "pinyin": "qīhēi",
+    "meaning": {
+      "vi": "đen kịt; tối đen như mực",
+      "en": "pitch-black; pitch-dark"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "停电以后，整个屋子里漆黑一片。",
+      "pinyin": "Tíngdiàn yǐhòu, zhěnggè wūzi lǐ qīhēi yípiàn.",
+      "meaning": {
+        "vi": "Sau khi mất điện, cả căn phòng tối đen như mực.",
+        "en": "After the power went out, the entire room was pitch-dark."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3226",
+    "hanzi": "起哄",
+    "pinyin": "qǐhòng",
+    "meaning": {
+      "vi": "hò hét kích động; làm ồn gây rối",
+      "en": "to jeer; to heckle; to egg on noisily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他本来就害羞，大家别起哄了。",
+      "pinyin": "Tā běnlái jiù hàixiū, dàjiā bié qǐhòng le.",
+      "meaning": {
+        "vi": "Anh ấy vốn đã hay ngại rồi, mọi người đừng hò hét trêu nữa.",
+        "en": "He's already shy, so stop egging him on."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3227",
+    "hanzi": "契机",
+    "pinyin": "qìjī",
+    "meaning": {
+      "vi": "thời cơ; cơ hội then chốt",
+      "en": "opportunity; turning point; catalyst"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次展会为公司提供了拓展市场的新契机。",
+      "pinyin": "Zhè cì zhǎnhuì wèi gōngsī tígōng le tuòzhǎn shìchǎng de xīn qìjī.",
+      "meaning": {
+        "vi": "Triển lãm lần này mang đến cho công ty một thời cơ mới để mở rộng thị trường.",
+        "en": "This exhibition gave the company a new opportunity to expand its market."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3228",
+    "hanzi": "迄今",
+    "pinyin": "qìjīn",
+    "meaning": {
+      "vi": "cho đến nay",
+      "en": "so far; to date; up to now"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "迄今为止，还没有人打破这项世界纪录。",
+      "pinyin": "Qìjīn wéizhǐ, hái méiyǒu rén dǎpò zhè xiàng shìjiè jìlù.",
+      "meaning": {
+        "vi": "Cho đến nay, vẫn chưa có ai phá vỡ kỷ lục thế giới này.",
+        "en": "To date, no one has broken this world record."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3229",
+    "hanzi": "起劲",
+    "pinyin": "qǐjìn",
+    "meaning": {
+      "vi": "hăng hái; nhiệt tình, hào hứng",
+      "en": "energetically; enthusiastically; with gusto"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们聊起旅行的经历来，越说越起劲。",
+      "pinyin": "Tāmen liáoqǐ lǚxíng de jīnglì lái, yuè shuō yuè qǐjìn.",
+      "meaning": {
+        "vi": "Họ nhắc đến chuyện du lịch, càng nói càng hăng say.",
+        "en": "As they talked about their travel experiences, they grew more and more enthusiastic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3230",
+    "hanzi": "器具",
+    "pinyin": "qìjù",
+    "meaning": {
+      "vi": "dụng cụ; đồ dùng",
+      "en": "utensil; implement; tool"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做完饭后，要把厨房里的器具洗干净。",
+      "pinyin": "Zuòwán fàn hòu, yào bǎ chúfáng lǐ de qìjù xǐ gānjìng.",
+      "meaning": {
+        "vi": "Nấu cơm xong phải rửa sạch các dụng cụ trong bếp.",
+        "en": "After cooking, you should wash the kitchen utensils clean."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3231",
+    "hanzi": "凄凉",
+    "pinyin": "qīliáng",
+    "meaning": {
+      "vi": "thê lương; hiu quạnh, buồn bã",
+      "en": "desolate; bleak; dreary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋风吹过空荡荡的街道，显得有些凄凉。",
+      "pinyin": "Qiūfēng chuīguò kōngdàngdàng de jiēdào, xiǎnde yǒuxiē qīliáng.",
+      "meaning": {
+        "vi": "Gió thu thổi qua con phố vắng vẻ, trông có phần hiu quạnh.",
+        "en": "The autumn wind blew down the empty street, making it feel rather desolate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3232",
+    "hanzi": "气流",
+    "pinyin": "qìliú",
+    "meaning": {
+      "vi": "luồng khí; dòng không khí",
+      "en": "airflow; air current; turbulence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "飞机遇到强气流时会产生颠簸。",
+      "pinyin": "Fēijī yùdào qiáng qìliú shí huì chǎnshēng diānbǒ.",
+      "meaning": {
+        "vi": "Máy bay khi gặp luồng khí mạnh sẽ bị rung lắc.",
+        "en": "When an airplane encounters strong air currents, it experiences turbulence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3233",
+    "hanzi": "起码",
+    "pinyin": "qǐmǎ",
+    "meaning": {
+      "vi": "ít nhất; tối thiểu",
+      "en": "at least; minimum; elementary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "从这里开车去机场起码需要一个小时。",
+      "pinyin": "Cóng zhèlǐ kāichē qù jīchǎng qǐmǎ xūyào yí ge xiǎoshí.",
+      "meaning": {
+        "vi": "Lái xe từ đây ra sân bay ít nhất cần một tiếng đồng hồ.",
+        "en": "Driving from here to the airport takes at least an hour."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3234",
+    "hanzi": "启蒙",
+    "pinyin": "qǐméng",
+    "meaning": {
+      "vi": "khai sáng; vỡ lòng",
+      "en": "to enlighten; elementary instruction; initiation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位小学老师是他学习画画的启蒙老师。",
+      "pinyin": "Zhè wèi xiǎoxué lǎoshī shì tā xuéxí huàhuà de qǐméng lǎoshī.",
+      "meaning": {
+        "vi": "Cô giáo tiểu học này là người thầy vỡ lòng dạy anh ấy học vẽ.",
+        "en": "This elementary school teacher was the first teacher who introduced him to painting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3235",
+    "hanzi": "奇妙",
+    "pinyin": "qímiào",
+    "meaning": {
+      "vi": "kỳ diệu; tuyệt vời khó tả",
+      "en": "wonderful; marvelous; magical"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大自然里藏着许多奇妙的变化。",
+      "pinyin": "Dàzìrán lǐ cáng zhe xǔduō qímiào de biànhuà.",
+      "meaning": {
+        "vi": "Trong thiên nhiên ẩn chứa rất nhiều biến đổi kỳ diệu.",
+        "en": "Nature holds many marvelous changes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3236",
+    "hanzi": "气馁",
+    "pinyin": "qìněi",
+    "meaning": {
+      "vi": "nản chí; nhụt chí",
+      "en": "to lose heart; to feel discouraged"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到一次失败不要气馁，继续加油吧。",
+      "pinyin": "Yùdào yí cì shībài búyào qìněi, jìxù jiāyóu ba.",
+      "meaning": {
+        "vi": "Gặp một lần thất bại đừng nản chí, hãy tiếp tục cố lên nhé.",
+        "en": "Don't lose heart after one failure—keep going."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3237",
+    "hanzi": "侵犯",
+    "pinyin": "qīnfàn",
+    "meaning": {
+      "vi": "xâm phạm (quyền lợi, riêng tư, lãnh thổ)",
+      "en": "to infringe upon; to violate; to invade"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "未经允许公开他人照片会侵犯隐私。",
+      "pinyin": "Wèijīng yǔnxǔ gōngkāi tārén zhàopiàn huì qīnfàn yǐnsī.",
+      "meaning": {
+        "vi": "Công khai ảnh của người khác khi chưa được phép sẽ xâm phạm quyền riêng tư.",
+        "en": "Posting someone else's photos without permission violates their privacy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3238",
+    "hanzi": "轻而易举",
+    "pinyin": "qīng'éryìjǔ",
+    "meaning": {
+      "vi": "dễ như trở bàn tay; nhẹ nhàng dễ dàng",
+      "en": "easy as pie; effortless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这道简单的数学题对他来说轻而易举。",
+      "pinyin": "Zhè dào jiǎndān de shùxué tí duì tā lái shuō qīng'éryìjǔ.",
+      "meaning": {
+        "vi": "Bài toán đơn giản này đối với anh ấy dễ như trở bàn tay.",
+        "en": "This simple math problem is effortless for him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3239",
+    "hanzi": "情报",
+    "pinyin": "qíngbào",
+    "meaning": {
+      "vi": "tin tình báo; thông tin mật",
+      "en": "intelligence; classified information"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影讲述了他秘密收集情报的故事。",
+      "pinyin": "Zhè bù diànyǐng jiǎngshù le tā mìmì shōují qíngbào de gùshi.",
+      "meaning": {
+        "vi": "Bộ phim này kể về câu chuyện anh ấy bí mật thu thập tin tình báo.",
+        "en": "This movie tells the story of how he secretly gathered intelligence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3240",
+    "hanzi": "情不自禁",
+    "pinyin": "qíngbúzìjīn",
+    "meaning": {
+      "vi": "không kìm được; bất giác (cảm xúc)",
+      "en": "unable to restrain oneself; involuntarily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个好消息，大家情不自禁地鼓起掌来。",
+      "pinyin": "Tīngdào zhège hǎo xiāoxi, dàjiā qíngbúzìjīn de gǔqǐ zhǎng lái.",
+      "meaning": {
+        "vi": "Nghe tin vui này, mọi người bất giác vỗ tay không kìm được.",
+        "en": "Hearing the good news, everyone couldn't help bursting into applause."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3241",
+    "hanzi": "清澈",
+    "pinyin": "qīngchè",
+    "meaning": {
+      "vi": "trong vắt; trong suốt (nước, ánh mắt)",
+      "en": "limpid; crystal clear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小河的水非常清澈，能看见水底的石头。",
+      "pinyin": "Xiǎohé de shuǐ fēicháng qīngchè, néng kànjiàn shuǐdǐ de shítou.",
+      "meaning": {
+        "vi": "Nước con suối nhỏ trong vắt, có thể nhìn thấy đá dưới đáy.",
+        "en": "The water in the stream is crystal clear; you can see the stones at the bottom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3242",
+    "hanzi": "清除",
+    "pinyin": "qīngchú",
+    "meaning": {
+      "vi": "dọn sạch; loại bỏ triệt để",
+      "en": "to clear away; to eliminate; to remove"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人们正在清除道路上的积雪。",
+      "pinyin": "Gōngrénmen zhèngzài qīngchú dàolù shàng de jīxuě.",
+      "meaning": {
+        "vi": "Các công nhân đang dọn sạch lớp tuyết đọng trên đường.",
+        "en": "The workers are clearing the snow from the road."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3243",
+    "hanzi": "清脆",
+    "pinyin": "qīngcuì",
+    "meaning": {
+      "vi": "trong trẻo (âm thanh); giòn (đồ ăn)",
+      "en": "clear and melodious; crisp"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "窗外传来清脆的鸟叫声。",
+      "pinyin": "Chuāngwài chuánlái qīngcuì de niǎojiào shēng.",
+      "meaning": {
+        "vi": "Ngoài cửa sổ vang lên tiếng chim hót trong trẻo.",
+        "en": "Clear birdsong drifted in from outside the window."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3244",
+    "hanzi": "清单",
+    "pinyin": "qīngdān",
+    "meaning": {
+      "vi": "danh sách; bảng kê",
+      "en": "list; checklist; inventory"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "去超市前，她先列好了一份购物清单。",
+      "pinyin": "Qù chāoshì qián, tā xiān lièhǎo le yí fèn gòuwù qīngdān.",
+      "meaning": {
+        "vi": "Trước khi đi siêu thị, cô ấy lên sẵn một danh sách mua sắm.",
+        "en": "Before going to the supermarket, she made a shopping list."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3245",
+    "hanzi": "倾倒",
+    "pinyin": "qīngdǎo",
+    "meaning": {
+      "vi": "đổ nghiêng, sụp đổ; say mê, ngưỡng mộ",
+      "en": "to topple over; to collapse; to be captivated by"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她优美的歌声让全场观众为之倾倒。",
+      "pinyin": "Tā yōuměi de gēshēng ràng quánchǎng guānzhòng wèi zhī qīngdǎo.",
+      "meaning": {
+        "vi": "Giọng hát du dương của cô ấy khiến toàn bộ khán giả say mê.",
+        "en": "Her lovely singing voice captivated the entire audience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3246",
+    "hanzi": "庆典",
+    "pinyin": "qìngdiǎn",
+    "meaning": {
+      "vi": "lễ kỷ niệm; đại lễ chúc mừng",
+      "en": "celebration; grand ceremony"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校下周将举办建校一百周年庆典。",
+      "pinyin": "Xuéxiào xià zhōu jiāng jǔbàn jiànxiào yìbǎi zhōunián qìngdiǎn.",
+      "meaning": {
+        "vi": "Tuần sau nhà trường sẽ tổ chức lễ kỷ niệm 100 năm thành lập.",
+        "en": "Next week the school will hold its 100th anniversary celebration."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3247",
+    "hanzi": "情调",
+    "pinyin": "qíngdiào",
+    "meaning": {
+      "vi": "phong vị; không khí, tình điệu",
+      "en": "mood; ambience; romantic atmosphere"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家小咖啡馆装修得很有情调。",
+      "pinyin": "Zhè jiā xiǎo kāfēiguǎn zhuāngxiū de hěn yǒu qíngdiào.",
+      "meaning": {
+        "vi": "Quán cà phê nhỏ này được trang trí rất có phong vị.",
+        "en": "This little cafe is decorated with great ambience."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3248",
+    "hanzi": "庆贺",
+    "pinyin": "qìnghè",
+    "meaning": {
+      "vi": "chúc mừng; ăn mừng",
+      "en": "to congratulate; to celebrate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家举杯庆贺新项目的顺利完成。",
+      "pinyin": "Dàjiā jǔbēi qìnghè xīn xiàngmù de shùnlì wánchéng.",
+      "meaning": {
+        "vi": "Mọi người nâng ly chúc mừng dự án mới hoàn thành suôn sẻ.",
+        "en": "Everyone raised their glasses to celebrate the smooth completion of the new project."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3249",
+    "hanzi": "情怀",
+    "pinyin": "qínghuái",
+    "meaning": {
+      "vi": "tâm tình; hoài niệm, tình cảm sâu sắc",
+      "en": "sentiments; feelings; noble devotion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首老歌勾起了人们对家乡的深厚情怀。",
+      "pinyin": "Zhè shǒu lǎogē gōuqǐ le rénmen duì jiāxiāng de shēnhòu qínghuái.",
+      "meaning": {
+        "vi": "Bài hát cũ này khơi dậy tình cảm sâu sắc của mọi người dành cho quê hương.",
+        "en": "This old song evoked deep feelings for one's hometown."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3250",
+    "hanzi": "倾家荡产",
+    "pinyin": "qīngjiā-dàngchǎn",
+    "meaning": {
+      "vi": "tán gia bại sản; mất sạch gia sản",
+      "en": "to lose one's entire fortune; to be financially ruined"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期沉迷赌博让他最终倾家荡产。",
+      "pinyin": "Chángqī chénmí dǔbó ràng tā zuìzhōng qīngjiā-dàngchǎn.",
+      "meaning": {
+        "vi": "Mê đắm cờ bạc lâu ngày khiến anh ta cuối cùng tán gia bại sản.",
+        "en": "Years of gambling addiction eventually left him financially ruined."
+      }
+    }
+  }
+]

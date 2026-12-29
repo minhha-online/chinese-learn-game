@@ -18,10 +18,9 @@ const clear = async (page: Page): Promise<boolean> => {
   return both;
 };
 /** The words on a picture card at the moment their characters show, and whether each one stays inside its own card. */
-const inked = (page: Page): Promise<boolean> => page.evaluate(() => {
-  for (const a of document.getAnimations()) if (/^(ink|draw)$/.test((a as CSSAnimation).animationName)) { a.pause(); a.currentTime = 3500; }
+const inked = async (page: Page): Promise<boolean> => { await page.addStyleTag({ content: '.pic .hz { animation: none !important; opacity: 1; } .pic .draw { animation: none !important; opacity: .22 !important; }' }); return page.evaluate(() => {
   return [...document.querySelectorAll('#sheet .pic')].every(p => { const box = p.closest('.card')!.getBoundingClientRect(), l = [...p.querySelectorAll('.hz')].map(c => c.getBoundingClientRect()); return l.length > 0 && l.every((c, i) => c.width > 20 && c.left >= box.left - 1 && c.right <= box.right + 1 && (!i || c.left >= l[i - 1].right - 1)); });
-});
+}); };
 const go = async (p: Player, id: string): Promise<void> => p.walkTo((await p.state()).targets.findIndex(t => t.id.replace(/^\?|\d+$/g, '') === id));
 
 for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [part, first, last, tests] of [['1a', 'wa_intro', 'wa_lie1', 4], ['1b', 'wa_lie1', 'wa_dark', 4], ['1c', 'wa_dark', 'wb_intro', 2], ['2a', 'wb_intro', 'wb_teach2', 3], ['2b', 'wb_teach2', 'wb_name', 3], ['2c', 'wb_name', 'free', 3]] as const) {

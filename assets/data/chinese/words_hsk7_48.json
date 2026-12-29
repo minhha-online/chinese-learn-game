@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2351",
+    "hanzi": "坑",
+    "pinyin": "kēng",
+    "meaning": {
+      "vi": "hố, rãnh; (khẩu ngữ) lừa, hại ai",
+      "en": "pit; hole; (colloquial) to rip off or cheat someone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路上有一个深坑，骑车要小心。",
+      "pinyin": "Lùshàng yǒu yígè shēn kēng, qíchē yào xiǎoxīn.",
+      "meaning": {
+        "vi": "Trên đường có một cái hố sâu, đi xe phải cẩn thận.",
+        "en": "There is a deep pit on the road, so be careful when riding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2352",
+    "hanzi": "恳切",
+    "pinyin": "kěnqiè",
+    "meaning": {
+      "vi": "chân thành, tha thiết",
+      "en": "earnest; sincere"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的态度非常恳切，大家都很感动。",
+      "pinyin": "Tā de tàidù fēicháng kěnqiè, dàjiā dōu hěn gǎndòng.",
+      "meaning": {
+        "vi": "Thái độ của anh ấy rất chân thành, mọi người đều cảm động.",
+        "en": "His attitude was very sincere, and everyone was touched."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2353",
+    "hanzi": "恳求",
+    "pinyin": "kěnqiú",
+    "meaning": {
+      "vi": "khẩn cầu, van xin",
+      "en": "to beg; to implore; to entreat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她恳求老师再给一次机会。",
+      "pinyin": "Tā kěnqiú lǎoshī zài gěi yícì jīhuì.",
+      "meaning": {
+        "vi": "Cô ấy khẩn cầu giáo viên cho thêm một cơ hội nữa.",
+        "en": "She begged the teacher to give her one more chance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2354",
+    "hanzi": "可谓",
+    "pinyin": "kěwèi",
+    "meaning": {
+      "vi": "có thể nói là, quả là",
+      "en": "may be called; can truly be said to be"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场演出的准备可谓十分用心。",
+      "pinyin": "Zhè chǎng yǎnchū de zhǔnbèi kěwèi shífēn yòngxīn.",
+      "meaning": {
+        "vi": "Sự chuẩn bị cho buổi biểu diễn này có thể nói là vô cùng tận tâm.",
+        "en": "The preparation for this performance can truly be called very thoughtful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2355",
+    "hanzi": "可恶",
+    "pinyin": "kěwù",
+    "meaning": {
+      "vi": "đáng ghét; đáng giận",
+      "en": "hateful; detestable; abominable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "骗走老人积蓄的骗子实在可恶。",
+      "pinyin": "Piànzǒu lǎorén jīxù de piànzi shízài kěwù.",
+      "meaning": {
+        "vi": "Kẻ lừa đảo lừa mất tiền tiết kiệm của người già thật đáng ghét.",
+        "en": "The scammer who cheated the elderly man out of his savings is truly detestable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2356",
+    "hanzi": "可想而知",
+    "pinyin": "kěxiǎng'érzhī",
+    "meaning": {
+      "vi": "có thể tưởng tượng được, đương nhiên là vậy",
+      "en": "one can well imagine; it goes without saying"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他天天熬夜，身体状况可想而知。",
+      "pinyin": "Tā tiāntiān áoyè, shēntǐ zhuàngkuàng kěxiǎng'érzhī.",
+      "meaning": {
+        "vi": "Anh ấy ngày nào cũng thức khuya, tình trạng sức khỏe có thể tưởng tượng được.",
+        "en": "He stays up late every day, so one can imagine how his health is."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2357",
+    "hanzi": "可笑",
+    "pinyin": "kěxiào",
+    "meaning": {
+      "vi": "buồn cười; lố bịch",
+      "en": "laughable; ridiculous; absurd"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你找的这个借口听起来太可笑了。",
+      "pinyin": "Nǐ zhǎo de zhège jièkǒu tīng qǐlái tài kěxiào le.",
+      "meaning": {
+        "vi": "Cái cớ bạn tìm nghe thật buồn cười.",
+        "en": "The excuse you came up with sounds ridiculous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2358",
+    "hanzi": "刻意",
+    "pinyin": "kèyì",
+    "meaning": {
+      "vi": "cố ý, có chủ đích",
+      "en": "deliberately; intentionally; painstakingly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她说话很自然，没有刻意讨好谁。",
+      "pinyin": "Tā shuōhuà hěn zìrán, méiyǒu kèyì tǎohǎo shéi.",
+      "meaning": {
+        "vi": "Cô ấy nói chuyện rất tự nhiên, không cố ý lấy lòng ai cả.",
+        "en": "She speaks very naturally and does not deliberately try to please anyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2359",
+    "hanzi": "可疑",
+    "pinyin": "kěyí",
+    "meaning": {
+      "vi": "đáng ngờ, khả nghi",
+      "en": "suspicious; dubious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保安发现门口有一个可疑的人。",
+      "pinyin": "Bǎo'ān fāxiàn ménkǒu yǒu yígè kěyí de rén.",
+      "meaning": {
+        "vi": "Bảo vệ phát hiện có một người đáng ngờ ở trước cửa.",
+        "en": "The security guard noticed a suspicious person at the entrance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2360",
+    "hanzi": "客运",
+    "pinyin": "kèyùn",
+    "meaning": {
+      "vi": "vận tải hành khách",
+      "en": "passenger transport"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春节期间，客运站里挤满了旅客。",
+      "pinyin": "Chūnjié qījiān, kèyùnzhàn lǐ jǐmǎn le lǚkè.",
+      "meaning": {
+        "vi": "Trong dịp Tết, bến xe khách chật kín hành khách.",
+        "en": "During the Spring Festival, the passenger terminal is packed with travelers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2361",
+    "hanzi": "克制",
+    "pinyin": "kèzhì",
+    "meaning": {
+      "vi": "kiềm chế, tự chế",
+      "en": "to restrain; to control; self-restraint"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "生气时要学会克制自己的情绪。",
+      "pinyin": "Shēngqì shí yào xuéhuì kèzhì zìjǐ de qíngxù.",
+      "meaning": {
+        "vi": "Khi tức giận phải học cách kiềm chế cảm xúc của bản thân.",
+        "en": "When angry, you need to learn to control your emotions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2362",
+    "hanzi": "刻舟求剑",
+    "pinyin": "kèzhōu-qiújiàn",
+    "meaning": {
+      "vi": "khắc thuyền tìm kiếm; máy móc, không biết ứng biến",
+      "en": "to cling rigidly to outdated methods; to fail to adapt to change"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "时代变了，做事不能刻舟求剑。",
+      "pinyin": "Shídài biàn le, zuòshì bùnéng kèzhōu-qiújiàn.",
+      "meaning": {
+        "vi": "Thời đại đã thay đổi, làm việc không thể máy móc bảo thủ.",
+        "en": "Times have changed, and we cannot handle things rigidly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2363",
+    "hanzi": "孔",
+    "pinyin": "kǒng",
+    "meaning": {
+      "vi": "lỗ, lỗ hổng; họ Khổng",
+      "en": "hole; opening; aperture; surname Kong"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在纸的左上角打了一个小孔。",
+      "pinyin": "Tā zài zhǐ de zuǒshàngjiǎo dǎ le yígè xiǎo kǒng.",
+      "meaning": {
+        "vi": "Anh ấy đục một cái lỗ nhỏ ở góc trên bên trái tờ giấy.",
+        "en": "He punched a small hole in the top left corner of the paper."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2364",
+    "hanzi": "空白",
+    "pinyin": "kòngbái",
+    "meaning": {
+      "vi": "chỗ trống; khoảng trắng; lĩnh vực bỏ trống",
+      "en": "blank space; gap; void"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请在表格的空白处填写联系方式。",
+      "pinyin": "Qǐng zài biǎogé de kòngbáichù tiánxiě liánxì fāngshì.",
+      "meaning": {
+        "vi": "Vui lòng điền thông tin liên hệ vào chỗ trống trong biểu mẫu.",
+        "en": "Please fill in your contact information in the blank space of the form."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2365",
+    "hanzi": "恐怖",
+    "pinyin": "kǒngbù",
+    "meaning": {
+      "vi": "đáng sợ, kinh hoàng; khủng bố",
+      "en": "terrifying; scary; terrible; terror"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚上一个人看恐怖电影有点吓人。",
+      "pinyin": "Wǎnshang yígèrén kàn kǒngbù diànyǐng yǒudiǎn xiàrén.",
+      "meaning": {
+        "vi": "Buổi tối xem phim kinh dị một mình hơi đáng sợ.",
+        "en": "Watching a horror movie alone at night is a bit scary."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2366",
+    "hanzi": "空荡荡",
+    "pinyin": "kōngdàngdàng",
+    "meaning": {
+      "vi": "trống trơn, trống trải",
+      "en": "completely empty; deserted; hollow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "搬完家后，房间显得空荡荡的。",
+      "pinyin": "Bānwán jiā hòu, fángjiān xiǎnde kōngdàngdàng de.",
+      "meaning": {
+        "vi": "Sau khi chuyển nhà xong, căn phòng trông trống trơn.",
+        "en": "After the move, the room looked completely empty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2367",
+    "hanzi": "空洞",
+    "pinyin": "kōngdòng",
+    "meaning": {
+      "vi": "rỗng tuếch, trống rỗng (nội dung, lời nói); hang rỗng",
+      "en": "hollow; empty; devoid of substance; cavity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这篇文章辞藻华丽，但内容很空洞。",
+      "pinyin": "Zhè piān wénzhāng cízǎo huálì, dàn nèiróng hěn kōngdòng.",
+      "meaning": {
+        "vi": "Bài viết này câu chữ hoa mỹ, nhưng nội dung rất rỗng tuếch.",
+        "en": "This article uses ornate language, but its content is very hollow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2368",
+    "hanzi": "控告",
+    "pinyin": "kònggào",
+    "meaning": {
+      "vi": "kiện cáo, tố cáo",
+      "en": "to accuse; to bring charges against; to sue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "受害人决定向法院控告对方。",
+      "pinyin": "Shòuhàirén juédìng xiàng fǎyuàn kònggào duìfāng.",
+      "meaning": {
+        "vi": "Nạn nhân quyết định kiện bên kia ra tòa.",
+        "en": "The victim decided to bring charges against the other party in court."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2369",
+    "hanzi": "恐吓",
+    "pinyin": "kǒnghè",
+    "meaning": {
+      "vi": "đe dọa, hăm dọa",
+      "en": "to threaten; to intimidate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他收到了一封恐吓信，立刻报了警。",
+      "pinyin": "Tā shōudào le yì fēng kǒnghèxìn, lìkè bào le jǐng.",
+      "meaning": {
+        "vi": "Anh ấy nhận được một bức thư đe dọa, lập tức báo cảnh sát.",
+        "en": "He received a threatening letter and immediately called the police."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2370",
+    "hanzi": "恐慌",
+    "pinyin": "kǒnghuāng",
+    "meaning": {
+      "vi": "hoảng loạn, hoang mang",
+      "en": "panic; panicked; terrified"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谣言在人群中引发了一阵恐慌。",
+      "pinyin": "Yáoyán zài rénqún zhōng yǐnfā le yí zhèn kǒnghuāng.",
+      "meaning": {
+        "vi": "Tin đồn đã gây ra một cơn hoảng loạn trong đám đông.",
+        "en": "The rumor sparked a wave of panic among the crowd."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2371",
+    "hanzi": "空间站",
+    "pinyin": "kōngjiānzhàn",
+    "meaning": {
+      "vi": "trạm không gian, trạm vũ trụ",
+      "en": "space station"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "宇航员将在空间站工作六个月。",
+      "pinyin": "Yǔhángyuán jiāng zài kōngjiānzhàn gōngzuò liù gè yuè.",
+      "meaning": {
+        "vi": "Các phi hành gia sẽ làm việc trên trạm không gian sáu tháng.",
+        "en": "The astronauts will work on the space station for six months."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2372",
+    "hanzi": "空军",
+    "pinyin": "kōngjūn",
+    "meaning": {
+      "vi": "không quân",
+      "en": "air force"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的哥哥年轻时在空军服役。",
+      "pinyin": "Tā de gēge niánqīng shí zài kōngjūn fúyì.",
+      "meaning": {
+        "vi": "Anh trai của anh ấy thời trẻ từng phục vụ trong không quân.",
+        "en": "His older brother served in the air force when he was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2373",
+    "hanzi": "恐龙",
+    "pinyin": "kǒnglóng",
+    "meaning": {
+      "vi": "khủng long",
+      "en": "dinosaur"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆里展出了一具巨大的恐龙化石。",
+      "pinyin": "Bówùguǎn lǐ zhǎnchū le yí jù jùdà de kǒnglóng huàshí.",
+      "meaning": {
+        "vi": "Trong bảo tàng trưng bày một bộ hóa thạch khủng long khổng lồ.",
+        "en": "The museum displays a huge dinosaur fossil."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2374",
+    "hanzi": "空难",
+    "pinyin": "kōngnàn",
+    "meaning": {
+      "vi": "tai nạn hàng không",
+      "en": "air crash; plane disaster"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "调查组正在查明这次空难的原因。",
+      "pinyin": "Diàocházǔ zhèngzài chámíng zhè cì kōngnàn de yuányīn.",
+      "meaning": {
+        "vi": "Nhóm điều tra đang làm rõ nguyên nhân vụ tai nạn hàng không này.",
+        "en": "The investigation team is looking into the cause of this plane crash."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2375",
+    "hanzi": "空前",
+    "pinyin": "kōngqián",
+    "meaning": {
+      "vi": "chưa từng có, trước nay chưa có",
+      "en": "unprecedented"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年的展览规模空前，游客特别多。",
+      "pinyin": "Jīnnián de zhǎnlǎn guīmó kōngqián, yóukè tèbié duō.",
+      "meaning": {
+        "vi": "Quy mô triển lãm năm nay lớn chưa từng có, khách tham quan đặc biệt đông.",
+        "en": "The scale of this year's exhibition is unprecedented, with huge crowds of visitors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2376",
+    "hanzi": "空隙",
+    "pinyin": "kòngxì",
+    "meaning": {
+      "vi": "khe hở, kẽ hở; khoảng thời gian trống",
+      "en": "gap; crevice; spare interval"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "书架和墙之间留了一点空隙。",
+      "pinyin": "Shūjià hé qiáng zhījiān liú le yìdiǎn kòngxì.",
+      "meaning": {
+        "vi": "Giữa giá sách và tường chừa lại một chút khe hở.",
+        "en": "A small gap was left between the bookshelf and the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2377",
+    "hanzi": "空想",
+    "pinyin": "kōngxiǎng",
+    "meaning": {
+      "vi": "mơ tưởng hão huyền, viển vông; sự không tưởng",
+      "en": "to daydream; to indulge in wishful thinking; fantasy; utopia"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "光靠空想不行动，什么都实现不了。",
+      "pinyin": "Guāng kào kōngxiǎng bù xíngdòng, shénme dōu shíxiàn bùliǎo.",
+      "meaning": {
+        "vi": "Chỉ dựa vào mơ tưởng hão huyền mà không hành động thì không thực hiện được gì cả.",
+        "en": "If you only daydream without taking action, you cannot achieve anything."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2378",
+    "hanzi": "空虚",
+    "pinyin": "kōngxū",
+    "meaning": {
+      "vi": "trống rỗng (tinh thần); hư không, yếu kém",
+      "en": "empty; hollow (emotionally); void"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没有目标的日子让人觉得很空虚。",
+      "pinyin": "Méiyǒu mùbiāo de rìzi ràng rén juéde hěn kōngxū.",
+      "meaning": {
+        "vi": "Những ngày không có mục tiêu khiến người ta cảm thấy rất trống rỗng.",
+        "en": "Days without a goal make people feel very empty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2379",
+    "hanzi": "抠",
+    "pinyin": "kōu",
+    "meaning": {
+      "vi": "móc, cạy, khều; (khẩu ngữ) keo kiệt, bủn xỉn",
+      "en": "to dig out; to pick; (colloquial) stingy; miserly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "墙上的贴纸太牢了，半天也抠不下来。",
+      "pinyin": "Qiángshàng de tiēzhǐ tài láo le, bàntiān yě kōu bú xiàlái.",
+      "meaning": {
+        "vi": "Miếng dán trên tường dính chắc quá, cạy mãi cũng không ra.",
+        "en": "The sticker on the wall is stuck so firmly that I cannot pick it off."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2380",
+    "hanzi": "口岸",
+    "pinyin": "kǒu'àn",
+    "meaning": {
+      "vi": "cửa khẩu, cảng khẩu",
+      "en": "port of entry; border crossing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批货物已经通过边境口岸进入国内。",
+      "pinyin": "Zhè pī huòwù yǐjīng tōngguò biānjìng kǒu'àn jìnrù guónèi.",
+      "meaning": {
+        "vi": "Lô hàng này đã đi qua cửa khẩu biên giới vào trong nước.",
+        "en": "This batch of goods has already entered the country through the border port."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2381",
+    "hanzi": "口碑",
+    "pinyin": "kǒubēi",
+    "meaning": {
+      "vi": "danh tiếng, uy tín (qua truyền miệng)",
+      "en": "reputation; word of mouth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家小饭馆虽然地方不大，但口碑很好。",
+      "pinyin": "Zhè jiā xiǎo fànguǎn suīrán dìfang bú dà, dàn kǒubēi hěn hǎo.",
+      "meaning": {
+        "vi": "Quán ăn nhỏ này tuy không rộng nhưng rất có tiếng.",
+        "en": "Although this small restaurant is not big, it has a great reputation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2382",
+    "hanzi": "口才",
+    "pinyin": "kǒucái",
+    "meaning": {
+      "vi": "tài ăn nói, khiếu hùng biện",
+      "en": "eloquence; gift of speech"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他口才很好，很适合当主持人。",
+      "pinyin": "Tā kǒucái hěn hǎo, hěn shìhé dāng zhǔchírén.",
+      "meaning": {
+        "vi": "Anh ấy có tài ăn nói rất tốt, rất hợp làm người dẫn chương trình.",
+        "en": "He is very eloquent and well suited to be a host."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2383",
+    "hanzi": "口吃",
+    "pinyin": "kǒuchī",
+    "meaning": {
+      "vi": "nói lắp",
+      "en": "to stutter; to stammer; stuttering"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一紧张，说话就会有点口吃。",
+      "pinyin": "Tā yì jǐnzhāng, shuōhuà jiù huì yǒudiǎn kǒuchī.",
+      "meaning": {
+        "vi": "Hễ anh ấy căng thẳng là nói chuyện lại hơi bị lắp.",
+        "en": "Whenever he gets nervous, he stutters a little when speaking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2384",
+    "hanzi": "扣除",
+    "pinyin": "kòuchú",
+    "meaning": {
+      "vi": "khấu trừ, trừ đi",
+      "en": "to deduct; to subtract"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "扣除税款后，他实际拿到手五千元。",
+      "pinyin": "Kòuchú shuìkuǎn hòu, tā shíjì nádàoshǒu wǔqiān yuán.",
+      "meaning": {
+        "vi": "Sau khi khấu trừ tiền thuế, anh ấy thực nhận năm nghìn tệ.",
+        "en": "After deducting taxes, he actually took home five thousand yuan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2385",
+    "hanzi": "口径",
+    "pinyin": "kǒujìng",
+    "meaning": {
+      "vi": "đường kính (ống, nòng); (bóng) cách nói, quan điểm thống nhất",
+      "en": "caliber; bore diameter; official line or stated position"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家要先统一口径，免得引起误会。",
+      "pinyin": "Dàjiā yào xiān tǒngyī kǒujìng, miǎnde yǐnqǐ wùhuì.",
+      "meaning": {
+        "vi": "Mọi người phải thống nhất cách nói trước, tránh gây hiểu lầm.",
+        "en": "Everyone should agree on a consistent statement first to avoid misunderstandings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2386",
+    "hanzi": "口令",
+    "pinyin": "kǒulìng",
+    "meaning": {
+      "vi": "khẩu lệnh; mật khẩu",
+      "en": "password; verbal command; drill command"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请输入正确的口令后再登录系统。",
+      "pinyin": "Qǐng shūrù zhèngquè de kǒulìng hòu zài dēnglù xìtǒng.",
+      "meaning": {
+        "vi": "Vui lòng nhập đúng mật khẩu trước khi đăng nhập vào hệ thống.",
+        "en": "Please enter the correct password before logging into the system."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2387",
+    "hanzi": "扣留",
+    "pinyin": "kòuliú",
+    "meaning": {
+      "vi": "giữ lại, khấu lưu (người, giấy tờ, hàng hóa)",
+      "en": "to detain; to withhold; to impound"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这批不合格的货物被海关扣留了。",
+      "pinyin": "Zhè pī bù hégé de huòwù bèi hǎiguān kòuliú le.",
+      "meaning": {
+        "vi": "Lô hàng không đạt chuẩn này đã bị hải quan giữ lại.",
+        "en": "This batch of substandard goods was detained by customs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2388",
+    "hanzi": "口气",
+    "pinyin": "kǒuqì",
+    "meaning": {
+      "vi": "giọng điệu, khẩu khí; hơi thở, mùi miệng",
+      "en": "tone of voice; manner of speaking; breath"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听他的口气，这件事大概有希望了。",
+      "pinyin": "Tīng tā de kǒuqì, zhè jiàn shì dàgài yǒu xīwàng le.",
+      "meaning": {
+        "vi": "Nghe giọng điệu của anh ấy, việc này chắc là có hy vọng rồi.",
+        "en": "Judging by his tone, there is probably hope for this matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2389",
+    "hanzi": "扣人心弦",
+    "pinyin": "kòurénxīnxián",
+    "meaning": {
+      "vi": "làm rung động lòng người, hồi hộp lôi cuốn",
+      "en": "exciting; thrilling; deeply moving"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部小说的故事情节扣人心弦。",
+      "pinyin": "Zhè bù xiǎoshuō de gùshi qíngjié kòurénxīnxián.",
+      "meaning": {
+        "vi": "Cốt truyện của cuốn tiểu thuyết này rất lôi cuốn hồi hộp.",
+        "en": "The plot of this novel is thrilling and gripping."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2390",
+    "hanzi": "口哨儿",
+    "pinyin": "kǒushàor",
+    "meaning": {
+      "vi": "tiếng huýt sáo; còi",
+      "en": "whistle (sound or blowing with lips)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他心情很好，一路上哼着歌吹口哨儿。",
+      "pinyin": "Tā xīnqíng hěn hǎo, yílùshàng hēngzhe gē chuī kǒushàor.",
+      "meaning": {
+        "vi": "Tâm trạng anh ấy rất vui, suốt đường vừa ngân nga hát vừa huýt sáo.",
+        "en": "He was in a great mood, humming and whistling all the way."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2391",
+    "hanzi": "口水",
+    "pinyin": "kǒushuǐ",
+    "meaning": {
+      "vi": "nước bọt, nước miếng; (mạng) khẩu chiến",
+      "en": "saliva; drool"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "烤鸭香味飘出来，我都快流口水了。",
+      "pinyin": "Kǎoyā xiāngwèi piāo chūlái, wǒ dōu kuài liú kǒushuǐ le.",
+      "meaning": {
+        "vi": "Mùi thơm vịt quay bay ra, tôi sắp chảy nước miếng rồi.",
+        "en": "The aroma of roast duck wafted out and nearly made me drool."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2392",
+    "hanzi": "口头禅",
+    "pinyin": "kǒutóuchán",
+    "meaning": {
+      "vi": "câu cửa miệng",
+      "en": "catchphrase; pet phrase; verbal tic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "“没问题”是他经常说的口头禅。",
+      "pinyin": "“Méi wèntí” shì tā jīngcháng shuō de kǒutóuchán.",
+      "meaning": {
+        "vi": "\"Không vấn đề gì\" là câu cửa miệng mà anh ấy hay nói.",
+        "en": "\"No problem\" is a catchphrase he uses all the time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2393",
+    "hanzi": "口香糖",
+    "pinyin": "kǒuxiāngtáng",
+    "meaning": {
+      "vi": "kẹo cao su",
+      "en": "chewing gum"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "吃完饭后，他习惯嚼一片口香糖。",
+      "pinyin": "Chīwán fàn hòu, tā xíguàn jiáo yí piàn kǒuxiāngtáng.",
+      "meaning": {
+        "vi": "Sau khi ăn cơm xong, anh ấy có thói quen nhai một thanh kẹo cao su.",
+        "en": "After eating, he is in the habit of chewing a piece of gum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2394",
+    "hanzi": "扣押",
+    "pinyin": "kòuyā",
+    "meaning": {
+      "vi": "tạm giữ, thu giữ (tài sản, tang vật, người)",
+      "en": "to detain; to seize; to impound"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "违法停放的车辆被交警依法扣押了。",
+      "pinyin": "Wéifǎ tíngfàng de chēliàng bèi jiāojǐng yīfǎ kòuyā le.",
+      "meaning": {
+        "vi": "Chiếc xe đỗ trái phép đã bị cảnh sát giao thông tạm giữ theo quy định pháp luật.",
+        "en": "The illegally parked vehicle was impounded by traffic police according to the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2395",
+    "hanzi": "口音",
+    "pinyin": "kǒuyīn",
+    "meaning": {
+      "vi": "giọng (vùng miền), âm giọng",
+      "en": "accent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听口音，你应该是南方人吧？",
+      "pinyin": "Tīng kǒuyīn, nǐ yīnggāi shì nánfāngrén ba?",
+      "meaning": {
+        "vi": "Nghe giọng, chắc bạn là người miền Nam phải không?",
+        "en": "Judging by your accent, you must be from the south, right?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_2396",
+    "hanzi": "口罩",
+    "pinyin": "kǒuzhào",
+    "meaning": {
+      "vi": "khẩu trang",
+      "en": "face mask"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "感冒了出门记得戴好口罩。",
+      "pinyin": "Gǎnmào le chūmén jìde dài hǎo kǒuzhào.",
+      "meaning": {
+        "vi": "Bị cảm rồi thì ra ngoài nhớ đeo khẩu trang cẩn thận.",
+        "en": "If you have a cold, remember to wear a face mask properly when going out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2397",
+    "hanzi": "口子",
+    "pinyin": "kǒuzi",
+    "meaning": {
+      "vi": "miệng lỗ, vết rách; vết đứt; (bóng) kẽ hở",
+      "en": "cut; tear; opening; loophole"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的外套不小心被树枝划了个口子。",
+      "pinyin": "Tā de wàitào bù xiǎoxīn bèi shùzhī huá le gè kǒuzi.",
+      "meaning": {
+        "vi": "Áo khoác của anh ấy vô tình bị cành cây cào rách một đường.",
+        "en": "His jacket was accidentally torn by a tree branch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2398",
+    "hanzi": "挎",
+    "pinyin": "kuà",
+    "meaning": {
+      "vi": "khoác, đeo (túi, giỏ trên vai hoặc cánh tay)",
+      "en": "to carry on one's arm or slung over the shoulder"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阿姨臂上挎着一个竹篮去买菜。",
+      "pinyin": "Āyí bì shàng kuàzhe yígè zhúlán qù mǎicài.",
+      "meaning": {
+        "vi": "Dì khoác một cái giỏ tre trên tay đi mua thức ăn.",
+        "en": "The woman carried a bamboo basket on her arm to go grocery shopping."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2399",
+    "hanzi": "跨",
+    "pinyin": "kuà",
+    "meaning": {
+      "vi": "bước qua; vượt qua; bắc qua; trải dài qua",
+      "en": "to step across; to stride over; to span"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他轻轻一跨就越过了那道小水沟。",
+      "pinyin": "Tā qīngqīng yí kuà jiù yuèguò le nà dào xiǎo shuǐgōu.",
+      "meaning": {
+        "vi": "Anh ấy khẽ bước một bước là qua được con mương nhỏ đó.",
+        "en": "With one light step, he stepped right over the small ditch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2400",
+    "hanzi": "垮",
+    "pinyin": "kuǎ",
+    "meaning": {
+      "vi": "sụp đổ, đổ nát; suy sụp, gục ngã",
+      "en": "to collapse; to fall apart; to break down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你可别因为太拼命把身体累垮了。",
+      "pinyin": "Nǐ kě bié yīnwèi tài pīnmìng bǎ shēntǐ lèi kuǎ le.",
+      "meaning": {
+        "vi": "Bạn đừng có vì làm việc quá sức mà khiến cơ thể suy sụp đấy.",
+        "en": "Do not exhaust yourself to the point of breaking down from overwork."
+      }
+    }
+  }
+]

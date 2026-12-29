@@ -294,7 +294,7 @@ function build(): void {
     after: V('Mưa tạnh, ba tấm biển vẫn còn nguyên.', 'The rain is over, and all three signs are still there.'),
   }) });
   add({ id: 'wa_rest', scene: ONE(ALL), step: {
-    who: 'sandy', say: V('Xưởng sống lại rồi! Lôi Công vẫn chưa nói được, nhưng ông đã biết cười. Nghỉ một chút nhé, hoặc đi tiếp: dân làng đang kéo tới xem.', 'The workshop is alive! The Thunder Spirit still cannot speak, but he has learned to smile. Take a rest, or go on: the whole village is on its way to see it.'),
+    who: 'sandy', say: V('Xưởng sống lại rồi! Lôi Công chưa nói được, nhưng đã biết cười. Nghỉ một chút, hay đi tiếp?', 'The workshop is alive! The Thunder Spirit cannot speak yet, but he can smile. Take a rest, or go on?'),
     card: () => wonCard(CHAPTER1, g), read: true, next: 'wb_intro', buttons: homeButton, watch: () => MEET, enter: () => { back(); spirit.mood = 'cheer'; sfx.win(); },
   } });
 

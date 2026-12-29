@@ -1,0 +1,996 @@
+id	level	hanzi	pinyin	land1_new_words_list	stage1_to_4_target	line_tags_in_square_or_stages1_to_4	other_ids_same_hanzi
+hsk1_0001	1	爱	ài	stage 3	yes	house/love_buns house/love_ma	
+hsk1_0002	1	吧	ba	unlisted			
+hsk1_0003	1	八	bā	stage 4	yes	market/tea_8 market/kuai_8 market/haggle_8	
+hsk1_0004	1	爸爸	bàba	stage 3	yes	house/thanks_ba	
+hsk1_0005	1	百	bǎi	stage 4	yes	market/buns_100 market/kuai_100 market/haggle_100	
+hsk1_0006	1	白天	báitiān	unlisted			
+hsk1_0007	1	半	bàn	stage 6			
+hsk1_0008	1	包子	bāozi	stage 4	yes	square/this_buns cloud/order_buns cloud/order_four cloud/order_ten house/love_buns market/eat_buns market/i_sell_buns market/i_buy_buns market/buns_good market/order_2buns market/order_5buns market/buy_2buns market/sell_2buns market/buns_7 market/buns_100 market/order_7buns	
+hsk1_0009	1	杯子	bēizi	stage 7			
+hsk1_0010	1	本	běn	unlisted			
+hsk1_0011	1	边	biān	unlisted			
+hsk1_0012	1	病	bìng	unlisted			
+hsk1_0013	1	不	bù	stage 7		square/wrong	
+hsk1_0014	1	不客气	bú kèqi	unlisted			
+hsk1_0015	1	不要	bú yào	stage 2	yes	cloud/order_not_tea cloud/order_buns cloud/no_tea cloud/order_cold	
+hsk1_0016	1	菜	cài	unlisted			
+hsk1_0017	1	茶	chá	stage 4	yes	square/please_tea square/this_tea cloud/order_drink_tea cloud/order_not_tea cloud/no_tea market/drink_tea market/tea_8	
+hsk1_0018	1	唱	chàng	unlisted			
+hsk1_0019	1	超市	chāoshì	unlisted			
+hsk1_0020	1	车	chē	stage 5			
+hsk1_0021	1	吃	chī	stage 4	yes	market/eat_buns market/eat_egg	
+hsk1_0022	1	穿	chuān	unlisted			
+hsk1_0023	1	出租车	chūzūchē	unlisted			
+hsk1_0024	1	大	dà	stage 1	yes	mountain/sky_big	
+hsk1_0025	1	打电话	dǎ diànhuà	stage 5			
+hsk1_0026	1	大家	dàjiā	unlisted			
+hsk1_0027	1	到	dào	unlisted			
+hsk1_0028	1	大学	dàxué	unlisted			
+hsk1_0029	1	大学生	dàxuéshēng	unlisted			
+hsk1_0030	1	的	de	unlisted			
+hsk1_0031	1	第	dì	unlisted			
+hsk1_0032	1	店	diàn	unlisted			
+hsk1_0033	1	点	diǎn	stage 6			
+hsk1_0034	1	电话	diànhuà	stage 5			
+hsk1_0035	1	电脑	diànnǎo	stage 5			
+hsk1_0036	1	电视	diànshì	stage 5			
+hsk1_0037	1	电影	diànyǐng	stage 5			
+hsk1_0038	1	电影院	diànyǐngyuàn	stage 5			
+hsk1_0039	1	弟弟	dìdi	stage 3	yes	house/he_little	
+hsk1_0040	1	东西	dōngxi	stage 7			
+hsk1_0041	1	都	dōu	unlisted			
+hsk1_0042	1	读	dú	unlisted			
+hsk1_0043	1	对	duì	stage 7		square/wrong	
+hsk1_0044	1	对不起	duìbuqǐ	unlisted			
+hsk1_0045	1	多	duō	unlisted			
+hsk1_0046	1	多少	duōshao	stage 4	yes	market/how_much	
+hsk1_0047	1	读书	dúshū	unlisted			
+hsk1_0048	1	二	èr	stage 1	yes		
+hsk1_0049	1	儿子	érzi	unlisted			
+hsk1_0050	1	饭	fàn	unlisted			
+hsk1_0051	1	饭店	fàndiàn	stage 5			
+hsk1_0052	1	房间	fángjiān	unlisted			
+hsk1_0053	1	非常	fēicháng	unlisted			
+hsk1_0054	1	飞机	fēijī	stage 5			
+hsk1_0055	1	分	fēn	unlisted			
+hsk1_0056	1	分钟	fēnzhōng	unlisted			
+hsk1_0057	1	高兴	gāoxìng	unlisted			
+hsk1_0058	1	个	gè	stage 4	yes	cloud/order_four cloud/order_ten market/order_2buns market/order_5buns market/order_6eggs market/buy_2buns market/sell_2buns market/buy_5eggs market/sell_6eggs market/two_of market/five_of market/six_of market/order_7buns market/order_9eggs	
+hsk1_0059	1	歌	gē	unlisted			
+hsk1_0060	1	哥哥	gēge	stage 3	yes	house/he_brother	
+hsk1_0061	1	给	gěi	unlisted			
+hsk1_0062	1	公司	gōngsī	unlisted			
+hsk1_0063	1	工作	gōngzuò	unlisted			
+hsk1_0064	1	狗	gǒu	stage 7			
+hsk1_0065	1	贵	guì	stage 4	yes	market/too_dear market/haggle_8	
+hsk1_0066	1	国	guó	unlisted			
+hsk1_0067	1	还	hái	unlisted			hsk3_0174
+hsk1_0068	1	孩子	háizi	unlisted			
+hsk1_0069	1	汉语	Hànyǔ	unlisted		cloud/i_learn	
+hsk1_0070	1	汉字	Hànzì	unlisted			
+hsk1_0071	1	号	hào	unlisted			
+hsk1_0072	1	好	hǎo	stage 3	yes		
+hsk1_0073	1	好吃	hǎochī	stage 4	yes	market/buns_good market/too_tasty	
+hsk1_0074	1	好看	hǎokàn	stage 5			
+hsk1_0075	1	好听	hǎotīng	stage 5			
+hsk1_0076	1	好玩儿	hǎowánr	unlisted			
+hsk1_0077	1	和	hé	unlisted			
+hsk1_0078	1	喝	hē	stage 2	yes	square/want_water square/please_water square/please_tea cloud/i_drink cloud/you_drink cloud/order_drink_tea market/drink_tea	
+hsk1_0079	1	很	hěn	unlisted			
+hsk1_0080	1	后	hòu	unlisted			
+hsk1_0081	1	回	huí	unlisted			
+hsk1_0082	1	会	huì	unlisted			
+hsk1_0083	1	火车	huǒchē	stage 5			
+hsk1_0084	1	几	jǐ	unlisted			
+hsk1_0085	1	家	jiā	stage 3	yes		
+hsk1_0086	1	见	jiàn	unlisted			
+hsk1_0087	1	件	jiàn	unlisted			
+hsk1_0088	1	叫	jiào	unlisted			
+hsk1_0089	1	饺子	jiǎozi	unlisted			
+hsk1_0090	1	家人	jiārén	unlisted			
+hsk1_0091	1	鸡蛋	jīdàn	stage 4	yes	market/eat_egg market/i_buy_eggs market/i_sell_eggs market/order_6eggs market/buy_5eggs market/sell_6eggs market/eggs_9 market/order_9eggs	
+hsk1_0092	1	姐姐	jiějie	stage 3	yes	house/she_sister	
+hsk1_0093	1	今年	jīnnián	unlisted			
+hsk1_0094	1	今天	jīntiān	stage 6			
+hsk1_0095	1	九	jiǔ	stage 4	yes	market/eggs_9 market/kuai_9 market/order_9eggs	
+hsk1_0096	1	觉得	juéde	unlisted			
+hsk1_0097	1	开	kāi	stage 5			
+hsk1_0098	1	开车	kāichē	stage 5			
+hsk1_0099	1	看	kàn	stage 5			
+hsk1_0100	1	看病	kànbìng	unlisted			
+hsk1_0101	1	看见	kànjiàn	stage 7			
+hsk1_0102	1	课	kè	unlisted			
+hsk1_0103	1	可以	kěyǐ	unlisted			
+hsk1_0104	1	口	kǒu	stage 1	yes		
+hsk1_0105	1	块	kuài	stage 4	yes	market/buns_7 market/eggs_9 market/tea_8 market/buns_100 market/kuai_7 market/kuai_8 market/kuai_9 market/kuai_100 market/haggle_8 market/haggle_100	
+hsk1_0106	1	来	lái	stage 6			
+hsk1_0107	1	老师	lǎoshī	unlisted			
+hsk1_0108	1	了	le	stage 7		cloud/i_sleep cloud/order_sleep cloud/it_rains cloud/it_snows	
+hsk1_0109	1	冷	lěng	stage 2	yes	cloud/order_cold	
+hsk1_0110	1	里	lǐ	stage 7			
+hsk1_0111	1	两	liǎng	stage 4	yes	market/order_2buns market/buy_2buns market/sell_2buns market/two_of	
+hsk1_0112	1	零	líng	unlisted			
+hsk1_0113	1	六	liù	stage 4	yes	market/order_6eggs market/sell_6eggs market/six_of	
+hsk1_0114	1	吗	ma	stage 7			
+hsk1_0115	1	卖	mài	stage 4	yes	market/i_sell_buns market/i_sell_eggs market/sell_2buns market/sell_6eggs	
+hsk1_0116	1	买	mǎi	stage 4	yes	market/i_buy_buns market/i_buy_eggs market/buy_2buns market/buy_5eggs	
+hsk1_0117	1	妈妈	māma	stage 3	yes	house/thanks_ma house/love_ma	
+hsk1_0118	1	忙	máng	stage 6			
+hsk1_0119	1	猫	māo	stage 7			
+hsk1_0120	1	没关系	méi guānxi	unlisted			
+hsk1_0121	1	妹妹	mèimei	stage 3	yes	house/she_little	
+hsk1_0122	1	没事	méishì	unlisted			
+hsk1_0123	1	没有	méiyǒu	stage 7			
+hsk1_0124	1	们	men	unlisted			
+hsk1_0125	1	面包	miànbāo	unlisted			
+hsk1_0126	1	面条儿	miàntiáor	unlisted			
+hsk1_0127	1	米饭	mǐfàn	unlisted			
+hsk1_0128	1	明年	míngnián	unlisted			
+hsk1_0129	1	明天	míngtiān	stage 6			
+hsk1_0130	1	名字	míngzi	unlisted			
+hsk1_0131	1	那	nà	stage 7			
+hsk1_0132	1	哪	nǎ	unlisted			
+hsk1_0133	1	那边	nàbiān	unlisted			
+hsk1_0134	1	那个	nàge	unlisted			
+hsk1_0135	1	哪个	nǎge	stage 7			
+hsk1_0136	1	那里	nàlǐ	unlisted			
+hsk1_0137	1	哪里	nǎlǐ	unlisted			
+hsk1_0138	1	男	nán	stage 3	yes		
+hsk1_0139	1	男朋友	nánpéngyou	unlisted			
+hsk1_0140	1	那儿	nàr	unlisted			
+hsk1_0141	1	哪儿	nǎr	stage 7			
+hsk1_0142	1	那些	nàxiē	unlisted			
+hsk1_0143	1	哪些	nǎxiē	unlisted			
+hsk1_0144	1	呢	ne	unlisted			
+hsk1_0145	1	能	néng	unlisted			
+hsk1_0146	1	你	nǐ	stage 2	yes	cloud/you_drink	
+hsk1_0147	1	你好	nǐ hǎo	stage 3	yes		
+hsk1_0148	1	年	nián	unlisted			
+hsk1_0149	1	你们	nǐmen	unlisted			
+hsk1_0150	1	您	nín	unlisted			
+hsk1_0151	1	牛奶	niúnǎi	unlisted			
+hsk1_0152	1	女	nǚ	stage 3	yes		
+hsk1_0153	1	女儿	nǚ'ér	unlisted			
+hsk1_0154	1	女朋友	nǚpéngyou	unlisted			
+hsk1_0155	1	女士	nǚshì	unlisted			
+hsk1_0156	1	朋友	péngyou	unlisted			
+hsk1_0157	1	便宜	piányi	stage 4	yes	market/too_cheap market/haggle_100 market/want_cheap	
+hsk1_0158	1	漂亮	piàoliang	unlisted			
+hsk1_0159	1	苹果	píngguǒ	unlisted			
+hsk1_0160	1	七	qī	stage 4	yes	market/buns_7 market/kuai_7 market/order_7buns	
+hsk1_0161	1	前	qián	unlisted			
+hsk1_0162	1	钱	qián	stage 4	yes	market/how_much	
+hsk1_0163	1	千	qiān	unlisted			
+hsk1_0164	1	起床	qǐchuáng	stage 6			
+hsk1_0165	1	请	qǐng	unlisted		square/please_water square/please_tea	
+hsk1_0166	1	请问	qǐngwèn	unlisted			
+hsk1_0167	1	去	qù	stage 6			
+hsk1_0168	1	去年	qùnián	unlisted			
+hsk1_0169	1	热	rè	stage 2	yes	cloud/order_hot cloud/order_cold	
+hsk1_0170	1	人	rén	stage 1	yes	mountain/sky_big	
+hsk1_0171	1	认识	rènshi	unlisted			
+hsk1_0172	1	日	rì	stage 1	yes		
+hsk1_0173	1	三	sān	stage 1	yes		
+hsk1_0174	1	上	shàng	stage 1	yes		
+hsk1_0175	1	上班	shàngbān	stage 6			
+hsk1_0176	1	商店	shāngdiàn	unlisted			
+hsk1_0177	1	上课	shàngkè	unlisted			
+hsk1_0178	1	上午	shàngwǔ	stage 6			
+hsk1_0179	1	上学	shàngxué	unlisted			
+hsk1_0180	1	少	shǎo	unlisted			
+hsk1_0181	1	谁	shéi	stage 7			
+hsk1_0182	1	生病	shēngbìng	unlisted			
+hsk1_0183	1	什么	shénme	stage 7			
+hsk1_0184	1	十	shí	stage 2	yes	cloud/order_ten	
+hsk1_0185	1	事	shì	unlisted			
+hsk1_0186	1	是	shì	stage 3	yes	square/this_water square/this_tea square/this_buns house/he_brother house/he_little house/she_little house/she_sister	
+hsk1_0187	1	时候	shíhou	unlisted			
+hsk1_0188	1	时间	shíjiān	unlisted			
+hsk1_0189	1	手机	shǒujī	stage 5			
+hsk1_0190	1	书	shū	stage 5			
+hsk1_0191	1	书店	shūdiàn	stage 5			
+hsk1_0192	1	睡	shuì	stage 2	yes	cloud/i_sleep cloud/order_sleep	
+hsk1_0193	1	水	shuǐ	stage 2	yes	square/want_water square/please_water square/this_water cloud/i_drink cloud/you_drink cloud/order_water cloud/order_not_tea cloud/order_buns cloud/order_hot cloud/order_cold	
+hsk1_0194	1	水果	shuǐguǒ	unlisted			
+hsk1_0195	1	睡觉	shuìjiào	stage 6			
+hsk1_0196	1	说	shuō	stage 7			
+hsk1_0197	1	说话	shuōhuà	stage 5			
+hsk1_0198	1	四	sì	stage 2	yes	cloud/order_four	
+hsk1_0199	1	岁	suì	unlisted			
+hsk1_0200	1	他	tā	stage 3	yes	house/he_brother house/he_little	
+hsk1_0201	1	它	tā	unlisted			
+hsk1_0202	1	她	tā	stage 3	yes	house/she_little house/she_sister	
+hsk1_0203	1	太	tài	stage 4	yes	market/too_dear market/too_cheap market/too_tasty market/haggle_8 market/haggle_100	
+hsk1_0204	1	他们	tāmen	unlisted			
+hsk1_0205	1	它们	tāmen	unlisted			
+hsk1_0206	1	她们	tāmen	unlisted			
+hsk1_0207	1	天	tiān	stage 1	yes	mountain/sky_big	
+hsk1_0208	1	天气	tiānqì	unlisted			
+hsk1_0209	1	听	tīng	stage 5			
+hsk1_0210	1	听见	tīngjiàn	unlisted			
+hsk1_0211	1	同学	tóngxué	unlisted			
+hsk1_0212	1	外	wài	unlisted			
+hsk1_0213	1	外边	wàibian	stage 7			
+hsk1_0214	1	玩	wán	unlisted			
+hsk1_0215	1	晚	wǎn	stage 6			
+hsk1_0216	1	晚饭	wǎnfàn	stage 6			
+hsk1_0217	1	晚上	wǎnshang	stage 6			
+hsk1_0218	1	喂	wèi	unlisted			
+hsk1_0219	1	问	wèn	stage 7			
+hsk1_0220	1	问题	wèntí	unlisted			
+hsk1_0221	1	我	wǒ	stage 2	yes	square/want_water cloud/i_drink cloud/i_sleep cloud/order_water cloud/order_sleep cloud/order_drink_tea cloud/order_not_tea cloud/order_buns cloud/no_tea cloud/i_learn cloud/order_hot cloud/order_cold cloud/order_four cloud/order_ten house/he_brother house/he_little house/she_little house/she_sister house/love_buns house/love_ma market/i_sell_buns market/i_buy_buns market/i_buy_eggs market/i_sell_eggs market/order_2buns market/order_5buns market/order_6eggs market/buy_2buns market/order_7buns market/order_9eggs market/want_cheap	
+hsk1_0222	1	我们	wǒmen	unlisted			
+hsk1_0223	1	五	wǔ	stage 4	yes	market/order_5buns market/buy_5eggs market/five_of	
+hsk1_0224	1	午饭	wǔfàn	stage 6			
+hsk1_0225	1	下	xià	stage 1	yes	cloud/it_rains cloud/it_snows	
+hsk1_0226	1	下雨	xiàyǔ	unlisted			
+hsk1_0227	1	下班	xiàbān	stage 6			
+hsk1_0228	1	下课	xiàkè	unlisted			
+hsk1_0229	1	想	xiǎng	unlisted		square/want_water	
+hsk1_0230	1	先生	xiānsheng	unlisted			
+hsk1_0231	1	现在	xiànzài	stage 6			
+hsk1_0232	1	小	xiǎo	stage 1	yes	mountain/sky_big	
+hsk1_0233	1	小朋友	xiǎopéngyou	unlisted			
+hsk1_0234	1	小时	xiǎoshí	unlisted			
+hsk1_0235	1	小学	xiǎoxué	unlisted			
+hsk1_0236	1	小学生	xiǎoxuéshēng	unlisted			
+hsk1_0237	1	下午	xiàwǔ	stage 6			
+hsk1_0238	1	写	xiě	unlisted			
+hsk1_0239	1	些	xiē	unlisted			
+hsk1_0240	1	谢谢	xièxie	stage 3	yes	square/thanks house/thanks_ma house/thanks_ba	
+hsk1_0241	1	喜欢	xǐhuan	unlisted			
+hsk1_0242	1	新	xīn	unlisted			
+hsk1_0243	1	星期	xīngqī	unlisted			
+hsk1_0244	1	星期日	xīngqīrì	unlisted			
+hsk1_0245	1	星期天	xīngqītiān	unlisted			
+hsk1_0246	1	休息	xiūxi	unlisted			
+hsk1_0247	1	学	xué	stage 2	yes	cloud/i_learn	
+hsk1_0248	1	雪	xuě	stage 2	yes	cloud/it_snows	
+hsk1_0249	1	学生	xuésheng	unlisted			
+hsk1_0250	1	学习	xuéxí	unlisted			
+hsk1_0251	1	学校	xuéxiào	unlisted			
+hsk1_0252	1	要	yào	stage 2	yes	cloud/order_water cloud/order_sleep cloud/order_drink_tea cloud/order_not_tea cloud/order_buns cloud/order_hot cloud/order_cold cloud/order_four cloud/order_ten market/order_2buns market/order_5buns market/order_6eggs market/order_7buns market/order_9eggs market/want_cheap	
+hsk1_0253	1	也	yě	unlisted			
+hsk1_0254	1	一	yī	stage 1	yes	market/buns_100 market/kuai_100	
+hsk1_0255	1	一半	yíbàn	unlisted			
+hsk1_0256	1	一点儿	yìdiǎnr	unlisted			
+hsk1_0257	1	衣服	yīfu	unlisted			
+hsk1_0258	1	医生	yīshēng	unlisted			
+hsk1_0259	1	一下	yíxià	unlisted			
+hsk1_0260	1	一些	yìxiē	unlisted			
+hsk1_0261	1	医院	yīyuàn	unlisted			
+hsk1_0262	1	椅子	yǐzi	stage 7			
+hsk1_0263	1	有	yǒu	stage 7			
+hsk1_0264	1	有的	yǒude	unlisted			
+hsk1_0265	1	有些	yǒuxiē	unlisted			
+hsk1_0266	1	有点儿	yǒudiǎnr	unlisted			
+hsk1_0267	1	雨	yǔ	stage 2	yes	cloud/it_rains	
+hsk1_0268	1	元	yuán	unlisted			
+hsk1_0269	1	月	yuè	stage 1	yes		
+hsk1_0270	1	再	zài	unlisted			
+hsk1_0271	1	在	zài	stage 7			
+hsk1_0272	1	再见	zàijiàn	boss			
+hsk1_0273	1	早	zǎo	stage 6			
+hsk1_0274	1	早饭	zǎofàn	stage 6			
+hsk1_0275	1	早上	zǎoshang	stage 6			
+hsk1_0276	1	怎么	zěnme	unlisted			
+hsk1_0277	1	怎么样	zěnmeyàng	unlisted			
+hsk1_0278	1	找	zhǎo	unlisted			
+hsk1_0279	1	这	zhè	stage 7		square/this_water square/this_tea square/this_buns	
+hsk1_0280	1	这边	zhèbiān	unlisted			
+hsk1_0281	1	这个	zhège	unlisted			
+hsk1_0282	1	这里	zhèlǐ	unlisted			
+hsk1_0283	1	真	zhēn	unlisted			
+hsk1_0284	1	正在	zhèngzài	unlisted			
+hsk1_0285	1	这儿	zhèr	unlisted			
+hsk1_0286	1	这些	zhèxiē	unlisted			
+hsk1_0287	1	只	zhī	unlisted			hsk3_0471
+hsk1_0288	1	知道	zhīdào	stage 7			
+hsk1_0289	1	中国	Zhōngguó	unlisted			
+hsk1_0290	1	中文	Zhōngwén	unlisted			
+hsk1_0291	1	中午	zhōngwǔ	stage 6			
+hsk1_0292	1	中学	zhōngxué	unlisted			
+hsk1_0293	1	中学生	zhōngxuéshēng	unlisted			
+hsk1_0294	1	住	zhù	unlisted			
+hsk1_0295	1	桌子	zhuōzi	stage 7			
+hsk1_0296	1	字	zì	stage 3	yes		
+hsk1_0297	1	坐	zuò	unlisted			
+hsk1_0298	1	做	zuò	unlisted			
+hsk1_0299	1	做饭	zuòfàn	unlisted			
+hsk1_0300	1	昨天	zuótiān	stage 6			
+hsk2_0001	2	啊	a	outside Land 1			
+hsk2_0002	2	爱好	àihào	outside Land 1			
+hsk2_0003	2	白色	báisè	outside Land 1			
+hsk2_0004	2	班	bān	outside Land 1			
+hsk2_0005	2	帮	bāng	outside Land 1			
+hsk2_0006	2	帮忙	bāngmáng	outside Land 1			
+hsk2_0007	2	包	bāo	outside Land 1			
+hsk2_0008	2	本子	běnzi	outside Land 1			
+hsk2_0009	2	比	bǐ	outside Land 1			
+hsk2_0010	2	笔	bǐ	outside Land 1			
+hsk2_0011	2	别	bié	outside Land 1			
+hsk2_0012	2	不好意思	bù hǎoyìsi	outside Land 1			
+hsk2_0013	2	不错	búcuò	outside Land 1			
+hsk2_0014	2	长	cháng	outside Land 1			hsk3_0464
+hsk2_0015	2	车站	chēzhàn	outside Land 1			
+hsk2_0016	2	出	chū	outside Land 1			
+hsk2_0017	2	床	chuáng	outside Land 1			
+hsk2_0018	2	出国	chūguó	outside Land 1			
+hsk2_0019	2	出来	chūlái	outside Land 1			
+hsk2_0020	2	出门	chūmén	outside Land 1			
+hsk2_0021	2	出去	chūqù	outside Land 1			
+hsk2_0022	2	词	cí	outside Land 1			
+hsk2_0023	2	次	cì	outside Land 1			
+hsk2_0024	2	从	cóng	outside Land 1			
+hsk2_0025	2	从小	cóngxiǎo	outside Land 1			
+hsk2_0026	2	错	cuò	outside Land 1			
+hsk2_0027	2	打	dǎ	outside Land 1			
+hsk2_0028	2	打车	dǎchē	outside Land 1			
+hsk2_0029	2	打开	dǎkāi	outside Land 1			
+hsk2_0030	2	但	dàn	outside Land 1			
+hsk2_0031	2	但是	dànshì	outside Land 1			
+hsk2_0032	2	得	de	outside Land 1			hsk3_0083 hsk3_0087
+hsk2_0033	2	地	de	outside Land 1			hsk3_0089
+hsk2_0034	2	等	děng	outside Land 1			
+hsk2_0035	2	地铁	dìtiě	outside Land 1			
+hsk2_0036	2	动	dòng	outside Land 1			
+hsk2_0037	2	懂	dǒng	outside Land 1			
+hsk2_0038	2	饭馆	fànguǎn	outside Land 1			
+hsk2_0039	2	飞	fēi	outside Land 1			
+hsk2_0040	2	高	gāo	outside Land 1			
+hsk2_0041	2	告诉	gàosu	outside Land 1			
+hsk2_0042	2	高中	gāozhōng	outside Land 1			
+hsk2_0043	2	跟	gēn	outside Land 1			
+hsk2_0044	2	个子	gèzi	outside Land 1			
+hsk2_0045	2	公交车	gōngjiāochē	outside Land 1			
+hsk2_0046	2	过	guo	outside Land 1			hsk2_0047
+hsk2_0047	2	过	guò	outside Land 1			hsk2_0046
+hsk2_0048	2	过来	guòlái	outside Land 1			
+hsk2_0049	2	过年	guònián	outside Land 1			
+hsk2_0050	2	过去	guòqù	outside Land 1			
+hsk2_0051	2	还是	háishi	outside Land 1			
+hsk2_0052	2	黑色	hēisè	outside Land 1			
+hsk2_0053	2	红茶	hóngchá	outside Land 1			
+hsk2_0054	2	红色	hóngsè	outside Land 1			
+hsk2_0055	2	后面	hòumiàn	outside Land 1			
+hsk2_0056	2	画	huà	outside Land 1			
+hsk2_0057	2	花	huā	outside Land 1			
+hsk2_0058	2	坏	huài	outside Land 1			
+hsk2_0059	2	回来	huílái	outside Land 1			
+hsk2_0060	2	回去	huíqù	outside Land 1			
+hsk2_0061	2	间	jiān	outside Land 1			
+hsk2_0062	2	教	jiāo	outside Land 1			
+hsk2_0063	2	教室	jiàoshì	outside Land 1			
+hsk2_0064	2	机场	jīchǎng	outside Land 1			
+hsk2_0065	2	记得	jìde	outside Land 1			
+hsk2_0066	2	介绍	jièshào	outside Land 1			
+hsk2_0067	2	进	jìn	outside Land 1			
+hsk2_0068	2	近	jìn	outside Land 1			
+hsk2_0069	2	经常	jīngcháng	outside Land 1			
+hsk2_0070	2	进来	jìnlái	outside Land 1			
+hsk2_0071	2	进去	jìnqù	outside Land 1			
+hsk2_0072	2	机票	jīpiào	outside Land 1			
+hsk2_0073	2	就	jiù	outside Land 1			
+hsk2_0074	2	酒店	jiǔdiàn	outside Land 1			
+hsk2_0075	2	咖啡	kāfēi	outside Land 1			
+hsk2_0076	2	开始	kāishǐ	outside Land 1			
+hsk2_0077	2	开学	kāixué	outside Land 1			
+hsk2_0078	2	考	kǎo	outside Land 1			
+hsk2_0079	2	考试	kǎoshì	outside Land 1			
+hsk2_0080	2	可能	kěnéng	outside Land 1			
+hsk2_0081	2	快	kuài	outside Land 1			
+hsk2_0082	2	快乐	kuàilè	outside Land 1			
+hsk2_0083	2	快要	kuàiyào	outside Land 1			
+hsk2_0084	2	裤子	kùzi	outside Land 1			
+hsk2_0085	2	篮球	lánqiú	outside Land 1			
+hsk2_0086	2	累	lèi	outside Land 1			
+hsk2_0087	2	离	lí	outside Land 1			
+hsk2_0088	2	里面	lǐmiàn	outside Land 1			
+hsk2_0089	2	楼	lóu	outside Land 1			
+hsk2_0090	2	路	lù	outside Land 1			
+hsk2_0091	2	绿茶	lǜchá	outside Land 1			
+hsk2_0092	2	绿色	lǜsè	outside Land 1			
+hsk2_0093	2	路上	lùshang	outside Land 1			
+hsk2_0094	2	旅游	lǚyóu	outside Land 1			
+hsk2_0095	2	慢	màn	outside Land 1			
+hsk2_0096	2	每	měi	outside Land 1			
+hsk2_0097	2	没意思	méi yìsi	outside Land 1			
+hsk2_0098	2	门	mén	outside Land 1			
+hsk2_0099	2	门口	ménkǒu	outside Land 1			
+hsk2_0100	2	门票	ménpiào	outside Land 1			
+hsk2_0101	2	面	miàn	outside Land 1			
+hsk2_0102	2	名	míng	outside Land 1			
+hsk2_0103	2	拿	ná	outside Land 1			
+hsk2_0104	2	奶茶	nǎichá	outside Land 1			
+hsk2_0105	2	奶奶	nǎinai	outside Land 1			
+hsk2_0106	2	那么	nàme	outside Land 1			
+hsk2_0107	2	男孩儿	nánháir	outside Land 1			
+hsk2_0108	2	那样	nàyàng	outside Land 1			
+hsk2_0109	2	鸟	niǎo	outside Land 1			
+hsk2_0110	2	女孩儿	nǚháir	outside Land 1			
+hsk2_0111	2	旁边	pángbiān	outside Land 1			
+hsk2_0112	2	跑	pǎo	outside Land 1			
+hsk2_0113	2	跑步	pǎobù	outside Land 1			
+hsk2_0114	2	票	piào	outside Land 1			
+hsk2_0115	2	前面	qiánmiàn	outside Land 1			
+hsk2_0116	2	起来	qǐlái	outside Land 1			
+hsk2_0117	2	晴	qíng	outside Land 1			
+hsk2_0118	2	球	qiú	outside Land 1			
+hsk2_0119	2	妻子	qīzi	outside Land 1			
+hsk2_0120	2	让	ràng	outside Land 1			
+hsk2_0121	2	肉	ròu	outside Land 1			
+hsk2_0122	2	商场	shāngchǎng	outside Land 1			
+hsk2_0123	2	上来	shànglái	outside Land 1			
+hsk2_0124	2	上面	shàngmiàn	outside Land 1			
+hsk2_0125	2	上去	shàngqù	outside Land 1			
+hsk2_0126	2	上网	shàngwǎng	outside Land 1			
+hsk2_0127	2	生日	shēngrì	outside Land 1			
+hsk2_0128	2	身体	shēntǐ	outside Land 1			
+hsk2_0129	2	时	shí	outside Land 1			
+hsk2_0130	2	事情	shìqing	outside Land 1			
+hsk2_0131	2	手	shǒu	outside Land 1			
+hsk2_0132	2	手表	shǒubiǎo	outside Land 1			
+hsk2_0133	2	书包	shūbāo	outside Land 1			
+hsk2_0134	2	舒服	shūfu	outside Land 1			
+hsk2_0135	2	送	sòng	outside Land 1			
+hsk2_0136	2	虽然	suīrán	outside Land 1			
+hsk2_0137	2	所以	suǒyǐ	outside Land 1			
+hsk2_0138	2	疼	téng	outside Land 1			
+hsk2_0139	2	题	tí	outside Land 1			
+hsk2_0140	2	踢	tī	outside Land 1			
+hsk2_0141	2	条	tiáo	outside Land 1			
+hsk2_0142	2	跳舞	tiàowǔ	outside Land 1			
+hsk2_0143	2	头	tóu	outside Land 1			
+hsk2_0144	2	外国	wàiguó	outside Land 1			
+hsk2_0145	2	外面	wàimiàn	outside Land 1			
+hsk2_0146	2	完	wán	outside Land 1			
+hsk2_0147	2	万	wàn	outside Land 1			
+hsk2_0148	2	忘	wàng	outside Land 1			
+hsk2_0149	2	往	wǎng	outside Land 1			
+hsk2_0150	2	网上	wǎngshang	outside Land 1			
+hsk2_0151	2	位	wèi	outside Land 1			
+hsk2_0152	2	为什么	wèi shénme	outside Land 1			
+hsk2_0153	2	洗	xǐ	outside Land 1			
+hsk2_0154	2	下来	xiàlái	outside Land 1			
+hsk2_0155	2	下面	xiàmiàn	outside Land 1			
+hsk2_0156	2	笑	xiào	outside Land 1			
+hsk2_0157	2	小孩儿	xiǎoháir	outside Land 1			
+hsk2_0158	2	小时候	xiǎoshíhou	outside Land 1			
+hsk2_0159	2	下去	xiàqù	outside Land 1			
+hsk2_0160	2	姓	xìng	outside Land 1			
+hsk2_0161	2	姓名	xìngmíng	outside Land 1			
+hsk2_0162	2	洗手间	xǐshǒujiān	outside Land 1			
+hsk2_0163	2	希望	xīwàng	outside Land 1			
+hsk2_0164	2	眼睛	yǎnjing	outside Land 1			
+hsk2_0165	2	颜色	yánsè	outside Land 1			
+hsk2_0166	2	药	yào	outside Land 1			
+hsk2_0167	2	药店	yàodiàn	outside Land 1			
+hsk2_0168	2	爷爷	yéye	outside Land 1			
+hsk2_0169	2	一会儿	yíhuìr	outside Land 1			
+hsk2_0170	2	已经	yǐjīng	outside Land 1			
+hsk2_0171	2	阴	yīn	outside Land 1			
+hsk2_0172	2	因为	yīnwèi	outside Land 1			
+hsk2_0173	2	一起	yìqǐ	outside Land 1			
+hsk2_0174	2	意思	yìsi	outside Land 1			
+hsk2_0175	2	游	yóu	outside Land 1			
+hsk2_0176	2	右	yòu	outside Land 1			
+hsk2_0177	2	有意思	yǒuyìsi	outside Land 1			
+hsk2_0178	2	右边	yòubian	outside Land 1			
+hsk2_0179	2	有时候	yǒushíhou	outside Land 1			
+hsk2_0180	2	游泳	yóuyǒng	outside Land 1			
+hsk2_0181	2	鱼	yú	outside Land 1			
+hsk2_0182	2	远	yuǎn	outside Land 1			
+hsk2_0183	2	运动	yùndòng	outside Land 1			
+hsk2_0184	2	站	zhàn	outside Land 1			
+hsk2_0185	2	丈夫	zhàngfu	outside Land 1			
+hsk2_0186	2	着	zhe	outside Land 1			
+hsk2_0187	2	这么	zhème	outside Land 1			
+hsk2_0188	2	正	zhèng	outside Land 1			
+hsk2_0189	2	这样	zhèyàng	outside Land 1			
+hsk2_0190	2	周	zhōu	outside Land 1			
+hsk2_0191	2	准备	zhǔnbèi	outside Land 1			
+hsk2_0192	2	自己	zìjǐ	outside Land 1			
+hsk2_0193	2	走	zǒu	outside Land 1			
+hsk2_0194	2	走路	zǒulù	outside Land 1			
+hsk2_0195	2	最	zuì	outside Land 1			
+hsk2_0196	2	左	zuǒ	outside Land 1			
+hsk2_0197	2	左边	zuǒbian	outside Land 1			
+hsk2_0198	2	足球	zúqiú	outside Land 1			
+hsk3_0001	3	矮	ǎi	outside Land 1			
+hsk3_0002	3	爱人	àiren	outside Land 1			
+hsk3_0003	3	安静	ānjìng	outside Land 1			
+hsk3_0004	3	安全	ānquán	outside Land 1			
+hsk3_0005	3	阿姨	āyí	outside Land 1			
+hsk3_0006	3	把	bǎ	outside Land 1			
+hsk3_0007	3	办	bàn	outside Land 1			
+hsk3_0008	3	搬	bān	outside Land 1			
+hsk3_0009	3	办法	bànfǎ	outside Land 1			
+hsk3_0010	3	办公室	bàngōngshì	outside Land 1			
+hsk3_0011	3	帮助	bāngzhù	outside Land 1			
+hsk3_0012	3	班级	bānjí	outside Land 1			
+hsk3_0013	3	搬家	bānjiā	outside Land 1			
+hsk3_0014	3	半天	bàntiān	outside Land 1			
+hsk3_0015	3	饱	bǎo	outside Land 1			
+hsk3_0016	3	报纸	bàozhǐ	outside Land 1			
+hsk3_0017	3	被	bèi	outside Land 1			
+hsk3_0018	3	北	běi	outside Land 1			
+hsk3_0019	3	北方	běifāng	outside Land 1			
+hsk3_0020	3	变	biàn	outside Land 1			
+hsk3_0021	3	遍	biàn	outside Land 1			
+hsk3_0022	3	变成	biànchéng	outside Land 1			
+hsk3_0023	3	变化	biànhuà	outside Land 1			
+hsk3_0024	3	表演	biǎoyǎn	outside Land 1			
+hsk3_0025	3	别的	biéde	outside Land 1			
+hsk3_0026	3	别人	biérén	outside Land 1			
+hsk3_0027	3	笔记	bǐjì	outside Land 1			
+hsk3_0028	3	比较	bǐjiào	outside Land 1			
+hsk3_0029	3	笔记本	bǐjìběn	outside Land 1			
+hsk3_0030	3	冰	bīng	outside Land 1			
+hsk3_0031	3	冰激凌	bīngjīlíng	outside Land 1			
+hsk3_0032	3	病人	bìngrén	outside Land 1			
+hsk3_0033	3	宾馆	bīnguǎn	outside Land 1			
+hsk3_0034	3	冰箱	bīngxiāng	outside Land 1			
+hsk3_0035	3	比如	bǐrú	outside Land 1			
+hsk3_0036	3	比赛	bǐsài	outside Land 1			
+hsk3_0037	3	必须	bìxū	outside Land 1			
+hsk3_0038	3	不同	bùtóng	outside Land 1			
+hsk3_0039	3	不但	búdàn	outside Land 1			
+hsk3_0040	3	不见	bújiàn	outside Land 1			
+hsk3_0041	3	不久	bùjiǔ	outside Land 1			
+hsk3_0042	3	不行	bùxíng	outside Land 1			
+hsk3_0043	3	不用	búyòng	outside Land 1			
+hsk3_0044	3	才	cái	outside Land 1			
+hsk3_0045	3	菜单	càidān	outside Land 1			
+hsk3_0046	3	参加	cānjiā	outside Land 1			
+hsk3_0047	3	草	cǎo	outside Land 1			
+hsk3_0048	3	草地	cǎodì	outside Land 1			
+hsk3_0049	3	层	céng	outside Land 1			
+hsk3_0050	3	查	chá	outside Land 1			
+hsk3_0051	3	差	chà	outside Land 1			
+hsk3_0052	3	差不多	chàbuduō	outside Land 1			
+hsk3_0053	3	尝	cháng	outside Land 1			
+hsk3_0054	3	常	cháng	outside Land 1			
+hsk3_0055	3	常见	chángjiàn	outside Land 1			
+hsk3_0056	3	常用	chángyòng	outside Land 1			
+hsk3_0057	3	常常	chángcháng	outside Land 1			
+hsk3_0058	3	成绩	chéngjì	outside Land 1			
+hsk3_0059	3	城市	chéngshì	outside Land 1			
+hsk3_0060	3	衬衫	chènshān	outside Land 1			
+hsk3_0061	3	迟到	chídào	outside Land 1			
+hsk3_0062	3	船	chuán	outside Land 1			
+hsk3_0063	3	出发	chūfā	outside Land 1			
+hsk3_0064	3	除了	chúle	outside Land 1			
+hsk3_0065	3	春天	chūntiān	outside Land 1			
+hsk3_0066	3	出生	chūshēng	outside Land 1			
+hsk3_0067	3	出院	chūyuàn	outside Land 1			
+hsk3_0068	3	初中	chūzhōng	outside Land 1			
+hsk3_0069	3	词典	cídiǎn	outside Land 1			
+hsk3_0070	3	聪明	cōngmíng	outside Land 1			
+hsk3_0071	3	大概	dàgài	outside Land 1			
+hsk3_0072	3	带	dài	outside Land 1			
+hsk3_0073	3	蛋糕	dàngāo	outside Land 1			
+hsk3_0074	3	当然	dāngrán	outside Land 1			
+hsk3_0075	3	担心	dānxīn	outside Land 1			
+hsk3_0076	3	到处	dàochù	outside Land 1			
+hsk3_0077	3	大人	dàren	outside Land 1			
+hsk3_0078	3	打扫	dǎsǎo	outside Land 1			
+hsk3_0079	3	打算	dǎsuàn	outside Land 1			
+hsk3_0080	3	大小	dàxiǎo	outside Land 1			
+hsk3_0081	3	大熊猫	dàxióngmāo	outside Land 1			
+hsk3_0082	3	大衣	dàyī	outside Land 1			
+hsk3_0083	3	得	dé	outside Land 1			hsk2_0032 hsk3_0087
+hsk3_0084	3	得到	dédào	outside Land 1			
+hsk3_0085	3	得分	défēn	outside Land 1			
+hsk3_0086	3	的话	dehuà	outside Land 1			
+hsk3_0087	3	得	děi	outside Land 1			hsk2_0032 hsk3_0083
+hsk3_0088	3	灯	dēng	outside Land 1			
+hsk3_0089	3	地	dì	outside Land 1			hsk2_0033
+hsk3_0090	3	电	diàn	outside Land 1			
+hsk3_0091	3	电梯	diàntī	outside Land 1			
+hsk3_0092	3	电子书	diànzǐshū	outside Land 1			
+hsk3_0093	3	地点	dìdiǎn	outside Land 1			
+hsk3_0094	3	地方	dìfang	outside Land 1			
+hsk3_0095	3	地图	dìtú	outside Land 1			
+hsk3_0096	3	丢	diū	outside Land 1			
+hsk3_0097	3	东	dōng	outside Land 1			
+hsk3_0098	3	东北	dōngběi	outside Land 1			
+hsk3_0099	3	懂得	dǒngde	outside Land 1			
+hsk3_0100	3	东方	dōngfāng	outside Land 1			
+hsk3_0101	3	东南	dōngnán	outside Land 1			
+hsk3_0102	3	冬天	dōngtiān	outside Land 1			
+hsk3_0103	3	动物	dòngwù	outside Land 1			
+hsk3_0104	3	动物园	dòngwùyuán	outside Land 1			
+hsk3_0105	3	段	duàn	outside Land 1			
+hsk3_0106	3	短	duǎn	outside Land 1			
+hsk3_0107	3	短裤	duǎnkù	outside Land 1			
+hsk3_0108	3	锻炼	duànliàn	outside Land 1			
+hsk3_0109	3	对话	duìhuà	outside Land 1			
+hsk3_0110	3	饿	è	outside Land 1			
+hsk3_0111	3	耳朵	ěrduo	outside Land 1			
+hsk3_0112	3	耳机	ěrjī	outside Land 1			
+hsk3_0113	3	而且	érqiě	outside Land 1			
+hsk3_0114	3	发	fā	outside Land 1			
+hsk3_0115	3	放	fàng	outside Land 1			
+hsk3_0116	3	方便	fāngbiàn	outside Land 1			
+hsk3_0117	3	方便面	fāngbiànmiàn	outside Land 1			
+hsk3_0118	3	方法	fāngfǎ	outside Land 1			
+hsk3_0119	3	放假	fàngjià	outside Land 1			
+hsk3_0120	3	方向	fāngxiàng	outside Land 1			
+hsk3_0121	3	放心	fàngxīn	outside Land 1			
+hsk3_0122	3	放学	fàngxué	outside Land 1			
+hsk3_0123	3	房子	fángzi	outside Land 1			
+hsk3_0124	3	发烧	fāshāo	outside Land 1			
+hsk3_0125	3	发生	fāshēng	outside Land 1			
+hsk3_0126	3	发现	fāxiàn	outside Land 1			
+hsk3_0127	3	发展	fāzhǎn	outside Land 1			
+hsk3_0128	3	风	fēng	outside Land 1			
+hsk3_0129	3	封	fēng	outside Land 1			
+hsk3_0130	3	分开	fēnkāi	outside Land 1			
+hsk3_0131	3	附近	fùjìn	outside Land 1			
+hsk3_0132	3	夫妻	fūqī	outside Land 1			
+hsk3_0133	3	服务	fúwù	outside Land 1			
+hsk3_0134	3	复习	fùxí	outside Land 1			
+hsk3_0135	3	该	gāi	outside Land 1			
+hsk3_0136	3	干	gàn	outside Land 1			
+hsk3_0137	3	感兴趣	gǎn xìngqù	outside Land 1			
+hsk3_0138	3	感到	gǎndào	outside Land 1			
+hsk3_0139	3	刚	gāng	outside Land 1			
+hsk3_0140	3	刚才	gāngcái	outside Land 1			
+hsk3_0141	3	刚刚	gānggāng	outside Land 1			
+hsk3_0142	3	干净	gānjìng	outside Land 1			
+hsk3_0143	3	感冒	gǎnmào	outside Land 1			
+hsk3_0144	3	高铁	gāotiě	outside Land 1			
+hsk3_0145	3	更	gèng	outside Land 1			
+hsk3_0146	3	根据	gēnjù	outside Land 1			
+hsk3_0147	3	公斤	gōngjīn	outside Land 1			
+hsk3_0148	3	公园	gōngyuán	outside Land 1			
+hsk3_0149	3	工作日	gōngzuòrì	outside Land 1			
+hsk3_0150	3	刮	guā	outside Land 1			
+hsk3_0151	3	关	guān	outside Land 1			
+hsk3_0152	3	关机	guānjī	outside Land 1			
+hsk3_0153	3	关系	guānxì	outside Land 1			
+hsk3_0154	3	关心	guānxīn	outside Land 1			
+hsk3_0155	3	关于	guānyú	outside Land 1			
+hsk3_0156	3	关注	guānzhù	outside Land 1			
+hsk3_0157	3	国家	guójiā	outside Land 1			
+hsk3_0158	3	过节	guòjié	outside Land 1			
+hsk3_0159	3	故事	gùshi	outside Land 1			
+hsk3_0160	3	海	hǎi	outside Land 1			
+hsk3_0161	3	害怕	hàipà	outside Land 1			
+hsk3_0162	3	好多	hǎoduō	outside Land 1			
+hsk3_0163	3	好久	hǎojiǔ	outside Land 1			
+hsk3_0164	3	号码	hàomǎ	outside Land 1			
+hsk3_0165	3	好像	hǎoxiàng	outside Land 1			
+hsk3_0166	3	河	hé	outside Land 1			
+hsk3_0167	3	黑板	hēibǎn	outside Land 1			
+hsk3_0168	3	合适	héshì	outside Land 1			
+hsk3_0169	3	红绿灯	hóng-lǜdēng	outside Land 1			
+hsk3_0170	3	后来	hòulái	outside Land 1			
+hsk3_0171	3	后年	hòunián	outside Land 1			
+hsk3_0172	3	后天	hòutiān	outside Land 1			
+hsk3_0173	3	画家	huàjiā	outside Land 1			
+hsk3_0174	3	还	huán	outside Land 1			hsk1_0067
+hsk3_0175	3	换	huàn	outside Land 1			
+hsk3_0176	3	黄色	huángsè	outside Land 1			
+hsk3_0177	3	环境	huánjìng	outside Land 1			
+hsk3_0178	3	欢迎	huānyíng	outside Land 1			
+hsk3_0179	3	花园	huāyuán	outside Land 1			
+hsk3_0180	3	回答	huídá	outside Land 1			
+hsk3_0181	3	会议	huìyì	outside Land 1			
+hsk3_0182	3	或	huò	outside Land 1			
+hsk3_0183	3	或者	huòzhě	outside Land 1			
+hsk3_0184	3	护照	hùzhào	outside Land 1			
+hsk3_0185	3	极	jí	outside Land 1			
+hsk3_0186	3	急	jí	outside Land 1			
+hsk3_0187	3	记	jì	outside Land 1			
+hsk3_0188	3	季	jì	outside Land 1			
+hsk3_0189	3	鸡	jī	outside Land 1			
+hsk3_0190	3	加	jiā	outside Land 1			
+hsk3_0191	3	检查	jiǎnchá	outside Land 1			
+hsk3_0192	3	坚持	jiānchí	outside Land 1			
+hsk3_0193	3	简单	jiǎndān	outside Land 1			
+hsk3_0194	3	讲	jiǎng	outside Land 1			
+hsk3_0195	3	健康	jiànkāng	outside Land 1			
+hsk3_0196	3	见面	jiànmiàn	outside Land 1			
+hsk3_0197	3	检票	jiǎnpiào	outside Land 1			
+hsk3_0198	3	角	jiǎo	outside Land 1			
+hsk3_0199	3	脚	jiǎo	outside Land 1			
+hsk3_0200	3	假期	jiàqī	outside Land 1			
+hsk3_0201	3	节	jié	outside Land 1			
+hsk3_0202	3	借	jiè	outside Land 1			
+hsk3_0203	3	接	jiē	outside Land 1			
+hsk3_0204	3	街	jiē	outside Land 1			
+hsk3_0205	3	结婚	jiéhūn	outside Land 1			
+hsk3_0206	3	解决	jiějué	outside Land 1			
+hsk3_0207	3	姐妹	jiěmèi	outside Land 1			
+hsk3_0208	3	节目	jiémù	outside Land 1			
+hsk3_0209	3	节日	jiérì	outside Land 1			
+hsk3_0210	3	结束	jiéshù	outside Land 1			
+hsk3_0211	3	几乎	jīhū	outside Land 1			
+hsk3_0212	3	机会	jīhuì	outside Land 1			
+hsk3_0213	3	季节	jìjié	outside Land 1			
+hsk3_0214	3	斤	jīn	outside Land 1			
+hsk3_0215	3	经过	jīngguò	outside Land 1			
+hsk3_0216	3	经理	jīnglǐ	outside Land 1			
+hsk3_0217	3	旧	jiù	outside Land 1			
+hsk3_0218	3	久	jiǔ	outside Land 1			
+hsk3_0219	3	酒	jiǔ	outside Land 1			
+hsk3_0220	3	句	jù	outside Land 1			
+hsk3_0221	3	决定	juédìng	outside Land 1			
+hsk3_0222	3	句子	jùzi	outside Land 1			
+hsk3_0223	3	卡	kǎ	outside Land 1			
+hsk3_0224	3	开花	kāihuā	outside Land 1			
+hsk3_0225	3	开会	kāihuì	outside Land 1			
+hsk3_0226	3	开机	kāijī	outside Land 1			
+hsk3_0227	3	开心	kāixīn	outside Land 1			
+hsk3_0228	3	看来	kànlái	outside Land 1			
+hsk3_0229	3	刻	kè	outside Land 1			
+hsk3_0230	3	可	kě	outside Land 1			
+hsk3_0231	3	渴	kě	outside Land 1			
+hsk3_0232	3	可爱	kě'ài	outside Land 1			
+hsk3_0233	3	课本	kèběn	outside Land 1			
+hsk3_0234	3	客人	kèrén	outside Land 1			
+hsk3_0235	3	可是	kěshì	outside Land 1			
+hsk3_0236	3	课文	kèwén	outside Land 1			
+hsk3_0237	3	空调	kōngtiáo	outside Land 1			
+hsk3_0238	3	哭	kū	outside Land 1			
+hsk3_0239	3	筷子	kuàizi	outside Land 1			
+hsk3_0240	3	矿泉水	kuàngquánshuǐ	outside Land 1			
+hsk3_0241	3	来自	láizì	outside Land 1			
+hsk3_0242	3	蓝	lán	outside Land 1			
+hsk3_0243	3	老	lǎo	outside Land 1			
+hsk3_0244	3	老人	lǎorén	outside Land 1			
+hsk3_0245	3	练	liàn	outside Land 1			
+hsk3_0246	3	脸	liǎn	outside Land 1			
+hsk3_0247	3	辆	liàng	outside Land 1			
+hsk3_0248	3	凉快	liángkuai	outside Land 1			
+hsk3_0249	3	练习	liànxí	outside Land 1			
+hsk3_0250	3	聊	liáo	outside Land 1			
+hsk3_0251	3	了解	liǎojiě	outside Land 1			
+hsk3_0252	3	聊天儿	liáotiānr	outside Land 1			
+hsk3_0253	3	离开	líkāi	outside Land 1			
+hsk3_0254	3	邻居	línjū	outside Land 1			
+hsk3_0255	3	历史	lìshǐ	outside Land 1			
+hsk3_0256	3	留学	liúxué	outside Land 1			
+hsk3_0257	3	留学生	liúxuéshēng	outside Land 1			
+hsk3_0258	3	礼物	lǐwù	outside Land 1			
+hsk3_0259	3	楼梯	lóutī	outside Land 1			
+hsk3_0260	3	路边	lùbiān	outside Land 1			
+hsk3_0261	3	路口	lùkǒu	outside Land 1			
+hsk3_0262	3	马	mǎ	outside Land 1			
+hsk3_0263	3	马路	mǎlù	outside Land 1			
+hsk3_0264	3	满意	mǎnyì	outside Land 1			
+hsk3_0265	3	毛	máo	outside Land 1			
+hsk3_0266	3	马上	mǎshàng	outside Land 1			
+hsk3_0267	3	米	mǐ	outside Land 1			
+hsk3_0268	3	面前	miànqián	outside Land 1			
+hsk3_0269	3	明白	míngbai	outside Land 1			
+hsk3_0270	3	名单	míngdān	outside Land 1			
+hsk3_0271	3	名人	míngrén	outside Land 1			
+hsk3_0272	3	南	nán	outside Land 1			
+hsk3_0273	3	难	nán	outside Land 1			
+hsk3_0274	3	南方	nánfāng	outside Land 1			
+hsk3_0275	3	难过	nánguò	outside Land 1			
+hsk3_0276	3	难看	nánkàn	outside Land 1			
+hsk3_0277	3	男人	nánrén	outside Land 1			
+hsk3_0278	3	男生	nánshēng	outside Land 1			
+hsk3_0279	3	难题	nántí	outside Land 1			
+hsk3_0280	3	难听	nántīng	outside Land 1			
+hsk3_0281	3	年级	niánjí	outside Land 1			
+hsk3_0282	3	年轻	niánqīng	outside Land 1			
+hsk3_0283	3	牛	niú	outside Land 1			
+hsk3_0284	3	努力	nǔlì	outside Land 1			
+hsk3_0285	3	女人	nǚrén	outside Land 1			
+hsk3_0286	3	女生	nǚshēng	outside Land 1			
+hsk3_0287	3	爬	pá	outside Land 1			
+hsk3_0288	3	怕	pà	outside Land 1			
+hsk3_0289	3	拍照	pāizhào	outside Land 1			
+hsk3_0290	3	胖	pàng	outside Land 1			
+hsk3_0291	3	盘子	pánzi	outside Land 1			
+hsk3_0292	3	啤酒	píjiǔ	outside Land 1			
+hsk3_0293	3	平时	píngshí	outside Land 1			
+hsk3_0294	3	瓶子	píngzi	outside Land 1			
+hsk3_0295	3	骑	qí	outside Land 1			
+hsk3_0296	3	起	qǐ	outside Land 1			
+hsk3_0297	3	铅笔	qiānbǐ	outside Land 1			
+hsk3_0298	3	前年	qiánnián	outside Land 1			
+hsk3_0299	3	前天	qiántiān	outside Land 1			
+hsk3_0300	3	汽车	qìchē	outside Land 1			
+hsk3_0301	3	起飞	qǐfēi	outside Land 1			
+hsk3_0302	3	奇怪	qíguài	outside Land 1			
+hsk3_0303	3	清楚	qīngchu	outside Land 1			
+hsk3_0304	3	请假	qǐngjià	outside Land 1			
+hsk3_0305	3	请客	qǐngkè	outside Land 1			
+hsk3_0306	3	其实	qíshí	outside Land 1			
+hsk3_0307	3	其他	qítā	outside Land 1			
+hsk3_0308	3	球场	qiúchǎng	outside Land 1			
+hsk3_0309	3	秋天	qiūtiān	outside Land 1			
+hsk3_0310	3	裙子	qúnzi	outside Land 1			
+hsk3_0311	3	然后	ránhòu	outside Land 1			
+hsk3_0312	3	认得	rènde	outside Land 1			
+hsk3_0313	3	认为	rènwéi	outside Land 1			
+hsk3_0314	3	认真	rènzhēn	outside Land 1			
+hsk3_0315	3	热情	rèqíng	outside Land 1			
+hsk3_0316	3	容易	róngyì	outside Land 1			
+hsk3_0317	3	如果	rúguǒ	outside Land 1			
+hsk3_0318	3	伞	sǎn	outside Land 1			
+hsk3_0319	3	扫	sǎo	outside Land 1			
+hsk3_0320	3	沙发	shāfā	outside Land 1			
+hsk3_0321	3	山	shān	outside Land 1			
+hsk3_0322	3	上衣	shàngyī	outside Land 1			
+hsk3_0323	3	勺子	sháozi	outside Land 1			
+hsk3_0324	3	身边	shēnbiān	outside Land 1			
+hsk3_0325	3	声	shēng	outside Land 1			
+hsk3_0326	3	身高	shēngāo	outside Land 1			
+hsk3_0327	3	生活	shēnghuó	outside Land 1			
+hsk3_0328	3	生气	shēngqì	outside Land 1			
+hsk3_0329	3	声音	shēngyīn	outside Land 1			
+hsk3_0330	3	市	shì	outside Land 1			
+hsk3_0331	3	试	shì	outside Land 1			
+hsk3_0332	3	室	shì	outside Land 1			
+hsk3_0333	3	世界	shìjiè	outside Land 1			
+hsk3_0334	3	受	shòu	outside Land 1			
+hsk3_0335	3	瘦	shòu	outside Land 1			
+hsk3_0336	3	收	shōu	outside Land 1			
+hsk3_0337	3	受到	shòudào	outside Land 1			
+hsk3_0338	3	收到	shōudào	outside Land 1			
+hsk3_0339	3	树	shù	outside Land 1			
+hsk3_0340	3	刷	shuā	outside Land 1			
+hsk3_0341	3	双	shuāng	outside Land 1			
+hsk3_0342	3	水平	shuǐpíng	outside Land 1			
+hsk3_0343	3	叔叔	shūshu	outside Land 1			
+hsk3_0344	3	数学	shùxué	outside Land 1			
+hsk3_0345	3	四季	sìjì	outside Land 1			
+hsk3_0346	3	司机	sījī	outside Land 1			
+hsk3_0347	3	太阳	tàiyáng	outside Land 1			
+hsk3_0348	3	糖	táng	outside Land 1			
+hsk3_0349	3	特别	tèbié	outside Land 1			
+hsk3_0350	3	甜	tián	outside Land 1			
+hsk3_0351	3	跳	tiào	outside Land 1			
+hsk3_0352	3	提高	tígāo	outside Land 1			
+hsk3_0353	3	挺	tǐng	outside Land 1			
+hsk3_0354	3	听说	tīngshuō	outside Land 1			
+hsk3_0355	3	体育	tǐyù	outside Land 1			
+hsk3_0356	3	体育馆	tǐyùguǎn	outside Land 1			
+hsk3_0357	3	同事	tóngshì	outside Land 1			
+hsk3_0358	3	同意	tóngyì	outside Land 1			
+hsk3_0359	3	头发	tóufa	outside Land 1			
+hsk3_0360	3	腿	tuǐ	outside Land 1			
+hsk3_0361	3	突然	tūrán	outside Land 1			
+hsk3_0362	3	图书馆	túshūguǎn	outside Land 1			
+hsk3_0363	3	外地	wàidì	outside Land 1			
+hsk3_0364	3	外卖	wàimài	outside Land 1			
+hsk3_0365	3	外语	wàiyǔ	outside Land 1			
+hsk3_0366	3	碗	wǎn	outside Land 1			
+hsk3_0367	3	完成	wánchéng	outside Land 1			
+hsk3_0368	3	晚点	wǎndiǎn	outside Land 1			
+hsk3_0369	3	忘记	wàngjì	outside Land 1			
+hsk3_0370	3	网球	wǎngqiú	outside Land 1			
+hsk3_0371	3	网站	wǎngzhàn	outside Land 1			
+hsk3_0372	3	晚会	wǎnhuì	outside Land 1			
+hsk3_0373	3	为	wèi	outside Land 1			
+hsk3_0374	3	为了	wèile	outside Land 1			
+hsk3_0375	3	卫生间	wèishēngjiān	outside Land 1			
+hsk3_0376	3	文化	wénhuà	outside Land 1			
+hsk3_0377	3	屋子	wūzi	outside Land 1			
+hsk3_0378	3	西	xī	outside Land 1			
+hsk3_0379	3	喜爱	xǐ'ài	outside Land 1			
+hsk3_0380	3	先	xiān	outside Land 1			
+hsk3_0381	3	向	xiàng	outside Land 1			
+hsk3_0382	3	像	xiàng	outside Land 1			
+hsk3_0383	3	相机	xiàngjī	outside Land 1			
+hsk3_0384	3	香蕉	xiāngjiāo	outside Land 1			
+hsk3_0385	3	相信	xiāngxìn	outside Land 1			
+hsk3_0386	3	箱子	xiāngzi	outside Land 1			
+hsk3_0387	3	小区	xiǎoqū	outside Land 1			
+hsk3_0388	3	小心	xiǎoxīn	outside Land 1			
+hsk3_0389	3	校园	xiàoyuán	outside Land 1			
+hsk3_0390	3	校长	xiàozhǎng	outside Land 1			
+hsk3_0391	3	夏天	xiàtiān	outside Land 1			
+hsk3_0392	3	西北	xīběi	outside Land 1			
+hsk3_0393	3	鞋	xié	outside Land 1			
+hsk3_0394	3	西方	xīfāng	outside Land 1			
+hsk3_0395	3	西瓜	xīguā	outside Land 1			
+hsk3_0396	3	习惯	xíguàn	outside Land 1			
+hsk3_0397	3	信	xìn	outside Land 1			
+hsk3_0398	3	西南	xīnán	outside Land 1			
+hsk3_0399	3	行	xíng	outside Land 1			
+hsk3_0400	3	行李	xíngli	outside Land 1			
+hsk3_0401	3	兴趣	xìngqù	outside Land 1			
+hsk3_0402	3	心里	xīnlǐ	outside Land 1			
+hsk3_0403	3	新年	xīnnián	outside Land 1			
+hsk3_0404	3	新闻	xīnwén	outside Land 1			
+hsk3_0405	3	新鲜	xīnxiān	outside Land 1			
+hsk3_0406	3	信用卡	xìnyòngkǎ	outside Land 1			
+hsk3_0407	3	休假	xiūjià	outside Land 1			
+hsk3_0408	3	洗衣机	xǐyījī	outside Land 1			
+hsk3_0409	3	洗澡	xǐzǎo	outside Land 1			
+hsk3_0410	3	选	xuǎn	outside Land 1			
+hsk3_0411	3	选择	xuǎnzé	outside Land 1			
+hsk3_0412	3	学期	xuéqī	outside Land 1			
+hsk3_0413	3	需要	xūyào	outside Land 1			
+hsk3_0414	3	牙	yá	outside Land 1			
+hsk3_0415	3	羊	yáng	outside Land 1			
+hsk3_0416	3	养	yǎng	outside Land 1			
+hsk3_0417	3	要求	yāoqiú	outside Land 1			
+hsk3_0418	3	牙刷	yáshuā	outside Land 1			
+hsk3_0419	3	页	yè	outside Land 1			
+hsk3_0420	3	一般	yìbān	outside Land 1			
+hsk3_0421	3	一边	yìbiān	outside Land 1			
+hsk3_0422	3	一定	yídìng	outside Land 1			
+hsk3_0423	3	一共	yígòng	outside Land 1			
+hsk3_0424	3	以后	yǐhòu	outside Land 1			
+hsk3_0425	3	一块儿	yíkuàir	outside Land 1			
+hsk3_0426	3	应该	yīnggāi	outside Land 1			
+hsk3_0427	3	影响	yǐngxiǎng	outside Land 1			
+hsk3_0428	3	银行	yínháng	outside Land 1			
+hsk3_0429	3	银行卡	yínhángkǎ	outside Land 1			
+hsk3_0430	3	饮料	yǐnliào	outside Land 1			
+hsk3_0431	3	音乐	yīnyuè	outside Land 1			
+hsk3_0432	3	以前	yǐqián	outside Land 1			
+hsk3_0433	3	以上	yǐshàng	outside Land 1			
+hsk3_0434	3	以外	yǐwài	outside Land 1			
+hsk3_0435	3	以为	yǐwéi	outside Land 1			
+hsk3_0436	3	以下	yǐxià	outside Land 1			
+hsk3_0437	3	一样	yíyàng	outside Land 1			
+hsk3_0438	3	一直	yìzhí	outside Land 1			
+hsk3_0439	3	用	yòng	outside Land 1			
+hsk3_0440	3	又	yòu	outside Land 1			
+hsk3_0441	3	有关	yǒuguān	outside Land 1			
+hsk3_0442	3	邮件	yóujiàn	outside Land 1			
+hsk3_0443	3	游客	yóukè	outside Land 1			
+hsk3_0444	3	有名	yǒumíng	outside Land 1			
+hsk3_0445	3	游戏	yóuxì	outside Land 1			
+hsk3_0446	3	邮箱	yóuxiāng	outside Land 1			
+hsk3_0447	3	有用	yǒuyòng	outside Land 1			
+hsk3_0448	3	园	yuán	outside Land 1			
+hsk3_0449	3	员	yuán	outside Land 1			
+hsk3_0450	3	愿意	yuànyì	outside Land 1			
+hsk3_0451	3	遇到	yùdào	outside Land 1			
+hsk3_0452	3	越	yuè	outside Land 1			
+hsk3_0453	3	月亮	yuèliang	outside Land 1			
+hsk3_0454	3	遇见	yùjiàn	outside Land 1			
+hsk3_0455	3	羽毛球	yǔmáoqiú	outside Land 1			
+hsk3_0456	3	运动会	yùndònghuì	outside Land 1			
+hsk3_0457	3	运动员	yùndòngyuán	outside Land 1			
+hsk3_0458	3	语言	yǔyán	outside Land 1			
+hsk3_0459	3	雨衣	yǔyī	outside Land 1			
+hsk3_0460	3	脏	zāng	outside Land 1			
+hsk3_0461	3	咱们	zánmen	outside Land 1			
+hsk3_0462	3	怎么办	zěnmebàn	outside Land 1			
+hsk3_0463	3	怎样	zěnyàng	outside Land 1			
+hsk3_0464	3	长	zhǎng	outside Land 1			hsk2_0014
+hsk3_0465	3	张	zhāng	outside Land 1			
+hsk3_0466	3	照	zhào	outside Land 1			
+hsk3_0467	3	照顾	zhàogù	outside Land 1			
+hsk3_0468	3	着急	zháojí	outside Land 1			
+hsk3_0469	3	照片	zhàopiàn	outside Land 1			
+hsk3_0470	3	照相	zhàoxiàng	outside Land 1			
+hsk3_0471	3	只	zhǐ	outside Land 1			hsk1_0287
+hsk3_0472	3	纸	zhǐ	outside Land 1			
+hsk3_0473	3	只能	zhǐnéng	outside Land 1			
+hsk3_0474	3	直到	zhídào	outside Land 1			
+hsk3_0475	3	只是	zhǐshì	outside Land 1			
+hsk3_0476	3	只要	zhǐyào	outside Land 1			
+hsk3_0477	3	只有	zhǐyǒu	outside Land 1			
+hsk3_0478	3	种	zhǒng	outside Land 1			
+hsk3_0479	3	中	zhōng	outside Land 1			
+hsk3_0480	3	中间	zhōngjiān	outside Land 1			
+hsk3_0481	3	重要	zhòngyào	outside Land 1			
+hsk3_0482	3	终于	zhōngyú	outside Land 1			
+hsk3_0483	3	周末	zhōumò	outside Land 1			
+hsk3_0484	3	主要	zhǔyào	outside Land 1			
+hsk3_0485	3	注意	zhùyì	outside Land 1			
+hsk3_0486	3	住院	zhùyuàn	outside Land 1			
+hsk3_0487	3	子	zi	outside Land 1			
+hsk3_0488	3	字典	zìdiǎn	outside Land 1			
+hsk3_0489	3	自行车	zìxíngchē	outside Land 1			
+hsk3_0490	3	总	zǒng	outside Land 1			
+hsk3_0491	3	总是	zǒngshì	outside Land 1			
+hsk3_0492	3	嘴	zuǐ	outside Land 1			
+hsk3_0493	3	最好	zuìhǎo	outside Land 1			
+hsk3_0494	3	最后	zuìhòu	outside Land 1			
+hsk3_0495	3	最近	zuìjìn	outside Land 1			
+hsk3_0496	3	做客	zuòkè	outside Land 1			
+hsk3_0497	3	作业	zuòyè	outside Land 1			

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_5001",
+    "hanzi": "园区",
+    "pinyin": "yuánqū",
+    "meaning": {
+      "vi": "khu (công nghiệp, công nghệ); khuôn viên",
+      "en": "industrial/technology park; campus; park zone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们公司去年搬进了新落成的科技园区。",
+      "pinyin": "Wǒmen gōngsī qùnián bānjìn le xīn luòchéng de kējì yuánqū.",
+      "meaning": {
+        "vi": "Năm ngoái công ty chúng tôi đã chuyển vào khu công nghệ mới khánh thành.",
+        "en": "Our company moved into the newly completed technology park last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5002",
+    "hanzi": "源泉",
+    "pinyin": "yuánquán",
+    "meaning": {
+      "vi": "nguồn suối; nguồn gốc; cội nguồn",
+      "en": "source; fountainhead; wellspring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "生活是艺术创作取之不尽的源泉。",
+      "pinyin": "Shēnghuó shì yìshù chuàngzuò qǔ zhī bú jìn de yuánquán.",
+      "meaning": {
+        "vi": "Cuộc sống là nguồn cảm hứng vô tận của sáng tạo nghệ thuật.",
+        "en": "Life is an inexhaustible source of artistic creation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5003",
+    "hanzi": "院士",
+    "pinyin": "yuànshì",
+    "meaning": {
+      "vi": "viện sĩ (học hàm)",
+      "en": "academician; fellow of an academy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位院士在医学研究领域做出了杰出贡献。",
+      "pinyin": "Zhè wèi yuànshì zài yīxué yánjiū lǐngyù zuòchū le jiéchū gòngxiàn.",
+      "meaning": {
+        "vi": "Vị viện sĩ này đã có những đóng góp kiệt xuất trong lĩnh vực nghiên cứu y học.",
+        "en": "This academician made outstanding contributions in the field of medical research."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5004",
+    "hanzi": "元首",
+    "pinyin": "yuánshǒu",
+    "meaning": {
+      "vi": "nguyên thủ quốc gia",
+      "en": "head of state"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国元首就气候变化问题交换了意见。",
+      "pinyin": "Liǎng guó yuánshǒu jiù qìhòu biànhuà wèntí jiāohuàn le yìjiàn.",
+      "meaning": {
+        "vi": "Nguyên thủ hai nước đã trao đổi ý kiến về vấn đề biến đổi khí hậu.",
+        "en": "The two heads of state exchanged views on climate change."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5005",
+    "hanzi": "源头",
+    "pinyin": "yuántóu",
+    "meaning": {
+      "vi": "đầu nguồn; nguồn gốc",
+      "en": "source; origin; headwaters"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "治理污染必须从源头抓起。",
+      "pinyin": "Zhìlǐ wūrǎn bìxū cóng yuántóu zhuāqǐ.",
+      "meaning": {
+        "vi": "Xử lý ô nhiễm phải bắt đầu từ tận nguồn gốc.",
+        "en": "Controlling pollution must start from the source."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5006",
+    "hanzi": "冤枉",
+    "pinyin": "yuānwang",
+    "meaning": {
+      "vi": "oan ức; vu oan; làm oan",
+      "en": "to wrong; to accuse falsely; unjust"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "事情还没查清楚，你可别冤枉好人。",
+      "pinyin": "Shìqing hái méi chá qīngchu, nǐ kě bié yuānwang hǎorén.",
+      "meaning": {
+        "vi": "Chuyện vẫn chưa điều tra rõ ràng, bạn đừng có đổ oan cho người tốt.",
+        "en": "The matter hasn't been investigated clearly yet, so don't wrongly accuse an innocent person."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5007",
+    "hanzi": "原型",
+    "pinyin": "yuánxíng",
+    "meaning": {
+      "vi": "nguyên mẫu; hình mẫu gốc",
+      "en": "prototype; archetype; original model"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "设计师已经完成了新产品的原型。",
+      "pinyin": "Shèjìshī yǐjīng wánchéng le xīn chǎnpǐn de yuánxíng.",
+      "meaning": {
+        "vi": "Nhà thiết kế đã hoàn thành nguyên mẫu của sản phẩm mới.",
+        "en": "The designer has already completed the prototype of the new product."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5008",
+    "hanzi": "怨言",
+    "pinyin": "yuànyán",
+    "meaning": {
+      "vi": "lời phàn nàn; lời oán trách",
+      "en": "complaint; grumbling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工作再累，他从来没有说过一句怨言。",
+      "pinyin": "Gōngzuò zài lèi, tā cónglái méiyǒu shuōguo yí jù yuànyán.",
+      "meaning": {
+        "vi": "Công việc có mệt đến đâu, anh ấy chưa từng than phiền một lời nào.",
+        "en": "No matter how tiring the work was, he never uttered a single complaint."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5009",
+    "hanzi": "渊源",
+    "pinyin": "yuānyuán",
+    "meaning": {
+      "vi": "nguồn gốc sâu xa; mối liên hệ lịch sử",
+      "en": "origin; deep-rooted connection; historical ties"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两座城市之间有着深厚的历史渊源。",
+      "pinyin": "Zhè liǎng zuò chéngshì zhījiān yǒu zhe shēnhòu de lìshǐ yuānyuán.",
+      "meaning": {
+        "vi": "Giữa hai thành phố này có mối liên hệ lịch sử sâu sắc.",
+        "en": "These two cities share deep historical ties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5010",
+    "hanzi": "源源不断",
+    "pinyin": "yuányuán-búduàn",
+    "meaning": {
+      "vi": "liên tục không dứt; tuôn trào mãi không thôi",
+      "en": "in an endless stream; continuously"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "游客们源源不断地走进博物馆参观。",
+      "pinyin": "Yóukèmen yuányuán búduàn de zǒujìn bówùguǎn cānguān.",
+      "meaning": {
+        "vi": "Du khách nối tiếp nhau không ngớt bước vào tham quan bảo tàng.",
+        "en": "Tourists walked into the museum in a steady stream."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5011",
+    "hanzi": "源远流长",
+    "pinyin": "yuányuǎn-liúcháng",
+    "meaning": {
+      "vi": "nguồn gốc lâu đời; lịch sử lâu năm",
+      "en": "of long standing and well established; long-standing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中国的茶文化源远流长，影响深远。",
+      "pinyin": "Zhōngguó de chá wénhuà yuányuǎn liúcháng, yǐngxiǎng shēnyuǎn.",
+      "meaning": {
+        "vi": "Văn hóa trà Trung Quốc có lịch sử lâu đời và ảnh hưởng sâu rộng.",
+        "en": "Chinese tea culture has a long history and far-reaching influence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5012",
+    "hanzi": "原汁原味",
+    "pinyin": "yuánzhī-yuánwèi",
+    "meaning": {
+      "vi": "nguyên chất nguyên vị; giữ trọn bản sắc gốc",
+      "en": "authentic; original flavor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家店保留了最原汁原味的地方做法。",
+      "pinyin": "Zhè jiā diàn bǎoliú le zuì yuánzhī yuánwèi de dìfang zuòfǎ.",
+      "meaning": {
+        "vi": "Quán này vẫn giữ nguyên cách làm địa phương chuẩn vị nhất.",
+        "en": "This shop preserves the most authentic local cooking method."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5013",
+    "hanzi": "援助",
+    "pinyin": "yuánzhù",
+    "meaning": {
+      "vi": "viện trợ; giúp đỡ; hỗ trợ",
+      "en": "to aid; to assist; relief aid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "灾区很快收到了来自各地的紧急援助。",
+      "pinyin": "Zāiqū hěn kuài shōudào le láizì gèdì de jǐnjí yuánzhù.",
+      "meaning": {
+        "vi": "Vùng thiên tai nhanh chóng nhận được viện trợ khẩn cấp từ khắp nơi.",
+        "en": "The disaster area quickly received emergency aid from all over."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5014",
+    "hanzi": "原装",
+    "pinyin": "yuánzhuāng",
+    "meaning": {
+      "vi": "nguyên bản; chính hãng; nguyên đai nguyên kiện",
+      "en": "original (parts or packaging); genuine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "给手机换电池最好选择原装配件。",
+      "pinyin": "Gěi shǒujī huàn diànchí zuìhǎo xuǎnzé yuánzhuāng pèijiàn.",
+      "meaning": {
+        "vi": "Thay pin điện thoại tốt nhất nên chọn linh kiện chính hãng.",
+        "en": "When replacing a phone battery, it's best to choose original parts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5015",
+    "hanzi": "预备",
+    "pinyin": "yùbèi",
+    "meaning": {
+      "vi": "chuẩn bị; dự bị; dự phòng",
+      "en": "to prepare; to get ready; reserve"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了应对突发情况，我们准备了预备方案。",
+      "pinyin": "Wèile yìngduì tūfā qíngkuàng, wǒmen zhǔnbèi le yùbèi fāng'àn.",
+      "meaning": {
+        "vi": "Để ứng phó với tình huống bất ngờ, chúng tôi đã chuẩn bị phương án dự phòng.",
+        "en": "To deal with emergencies, we prepared a backup plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5016",
+    "hanzi": "渔船",
+    "pinyin": "yúchuán",
+    "meaning": {
+      "vi": "tàu cá; thuyền đánh cá",
+      "en": "fishing boat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风来临前，所有渔船都已回港停靠。",
+      "pinyin": "Táifēng láilín qián, suǒyǒu yúchuán dōu yǐ huígǎng tíngkào.",
+      "meaning": {
+        "vi": "Trước khi bão tới, tất cả tàu cá đều đã quay về cảng neo đậu.",
+        "en": "Before the typhoon arrived, all fishing boats had returned to port."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5017",
+    "hanzi": "愚蠢",
+    "pinyin": "yúchǔn",
+    "meaning": {
+      "vi": "ngu ngốc; dại dột; khờ dại",
+      "en": "stupid; foolish; silly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了面子撒谎其实是一种很愚蠢的做法。",
+      "pinyin": "Wèile miànzi sāhuǎng qíshí shì yì zhǒng hěn yúchǔn de zuòfǎ.",
+      "meaning": {
+        "vi": "Nói dối chỉ vì sĩ diện thực ra là một cách làm rất dại dột.",
+        "en": "Lying just to save face is actually a very foolish thing to do."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5018",
+    "hanzi": "余地",
+    "pinyin": "yúdì",
+    "meaning": {
+      "vi": "dư địa; khoảng trống; đường lùi",
+      "en": "room; leeway; margin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "说话和做事最好都给自己留点儿余地。",
+      "pinyin": "Shuōhuà hé zuòshì zuìhǎo dōu gěi zìjǐ liú diǎnr yúdì.",
+      "meaning": {
+        "vi": "Nói năng và làm việc tốt nhất đều nên chừa cho mình chút đường lùi.",
+        "en": "It's best to leave yourself some leeway in what you say and do."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5019",
+    "hanzi": "曰",
+    "pinyin": "yuē",
+    "meaning": {
+      "vi": "nói rằng; bảo rằng (văn ngôn)",
+      "en": "to say; to speak (literary/classical)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "古人曰：读书破万卷，下笔如有神。",
+      "pinyin": "Gǔrén yuē: dúshū pò wànjuàn, xiàbǐ rú yǒu shén.",
+      "meaning": {
+        "vi": "Người xưa nói rằng: đọc nát vạn quyển sách, hạ bút như có thần.",
+        "en": "The ancients said: having read ten thousand books, one writes as if inspired."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5020",
+    "hanzi": "约定俗成",
+    "pinyin": "yuēdìng-súchéng",
+    "meaning": {
+      "vi": "thành lệ theo thói quen; được công nhận rộng rãi",
+      "en": "established by custom; conventionalized through usage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "语言中的很多用法都是约定俗成的。",
+      "pinyin": "Yǔyán zhōng de hěn duō yòngfǎ dōu shì yuēdìng súchéng de.",
+      "meaning": {
+        "vi": "Rất nhiều cách dùng trong ngôn ngữ đều hình thành theo thói quen quy ước chung.",
+        "en": "Many usages in language are established by common custom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5021",
+    "hanzi": "乐队",
+    "pinyin": "yuèduì",
+    "meaning": {
+      "vi": "ban nhạc; dàn nhạc",
+      "en": "band; orchestra"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他和几个朋友在大学里组建了一支摇滚乐队。",
+      "pinyin": "Tā hé jǐ gè péngyou zài dàxué lǐ zǔjiàn le yì zhī yáogǔn yuèduì.",
+      "meaning": {
+        "vi": "Anh ấy và vài người bạn lập một ban nhạc rock ở trường đại học.",
+        "en": "He and a few friends formed a rock band in college."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5022",
+    "hanzi": "悦耳",
+    "pinyin": "yuè'ěr",
+    "meaning": {
+      "vi": "êm tai; du dương; dễ nghe",
+      "en": "pleasant to the ear; melodious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "早晨窗外传来清脆悦耳的鸟叫声。",
+      "pinyin": "Zǎochen chuāngwài chuánlái qīngcuì yuè'ěr de niǎojiàoshēng.",
+      "meaning": {
+        "vi": "Buổi sáng ngoài cửa sổ vọng vào tiếng chim hót trong trẻo êm tai.",
+        "en": "In the morning, crisp and melodious birdsong came from outside the window."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5023",
+    "hanzi": "越发",
+    "pinyin": "yuèfā",
+    "meaning": {
+      "vi": "càng ngày càng; càng thêm",
+      "en": "even more; increasingly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天色越发暗了，我们赶紧回家吧。",
+      "pinyin": "Tiānsè yuèfā àn le, wǒmen gǎnjǐn huíjiā ba.",
+      "meaning": {
+        "vi": "Trời càng lúc càng tối rồi, chúng ta mau về nhà thôi.",
+        "en": "It's getting darker and darker; let's hurry home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5024",
+    "hanzi": "岳父",
+    "pinyin": "yuèfù",
+    "meaning": {
+      "vi": "bố vợ; nhạc phụ",
+      "en": "father-in-law (wife's father)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末他陪妻子回娘家看望岳父。",
+      "pinyin": "Zhōumò tā péi qīzi huí niángjiā kànwàng yuèfù.",
+      "meaning": {
+        "vi": "Cuối tuần anh ấy đi cùng vợ về nhà ngoại thăm bố vợ.",
+        "en": "Over the weekend he accompanied his wife to visit her father."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5025",
+    "hanzi": "越过",
+    "pinyin": "yuèguò",
+    "meaning": {
+      "vi": "vượt qua; băng qua",
+      "en": "to cross over; to surmount; to go beyond"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "登山队终于越过了最后一道山岭。",
+      "pinyin": "Dēngshānduì zhōngyú yuèguò le zuìhòu yí dào shānlǐng.",
+      "meaning": {
+        "vi": "Đội leo núi cuối cùng cũng đã vượt qua dãy núi cuối cùng.",
+        "en": "The mountaineering team finally crossed the last mountain ridge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5026",
+    "hanzi": "阅览",
+    "pinyin": "yuèlǎn",
+    "meaning": {
+      "vi": "đọc xem; duyệt đọc (báo, tài liệu)",
+      "en": "to read; to browse (in a library or reading room)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "图书馆三楼的阅览室环境很安静。",
+      "pinyin": "Túshūguǎn sānlóu de yuèlǎnshì huánjìng hěn ānjìng.",
+      "meaning": {
+        "vi": "Phòng đọc ở tầng ba thư viện có không gian rất yên tĩnh.",
+        "en": "The reading room on the third floor of the library is very quiet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5027",
+    "hanzi": "阅历",
+    "pinyin": "yuèlì",
+    "meaning": {
+      "vi": "sự từng trải; kinh nghiệm sống",
+      "en": "life experience; personal experience; to experience"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老人阅历丰富，看问题很透彻。",
+      "pinyin": "Zhè wèi lǎorén yuèlì fēngfù, kàn wèntí hěn tòuchè.",
+      "meaning": {
+        "vi": "Cụ già này rất từng trải, nhìn nhận vấn đề rất sâu sắc.",
+        "en": "This elderly man has rich life experience and sees things very clearly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5028",
+    "hanzi": "岳母",
+    "pinyin": "yuèmǔ",
+    "meaning": {
+      "vi": "mẹ vợ; nhạc mẫu",
+      "en": "mother-in-law (wife's mother)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "岳母做得一手好菜，每次去她家我都很开心。",
+      "pinyin": "Yuèmǔ zuò de yì shǒu hǎo cài, měi cì qù tā jiā wǒ dōu hěn kāixīn.",
+      "meaning": {
+        "vi": "Mẹ vợ nấu ăn rất ngon, lần nào đến nhà bà tôi cũng rất vui.",
+        "en": "My mother-in-law is a great cook, so I'm always happy to visit her home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5029",
+    "hanzi": "乐谱",
+    "pinyin": "yuèpǔ",
+    "meaning": {
+      "vi": "bản nhạc; khuông nhạc",
+      "en": "musical score; sheet music"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她正在照着乐谱练习一首新曲子。",
+      "pinyin": "Tā zhèngzài zhàozhe yuèpǔ liànxí yì shǒu xīn qǔzi.",
+      "meaning": {
+        "vi": "Cô ấy đang nhìn bản nhạc tập một bản mới.",
+        "en": "She is practicing a new piece from the sheet music."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5030",
+    "hanzi": "预感",
+    "pinyin": "yùgǎn",
+    "meaning": {
+      "vi": "dự cảm; linh cảm",
+      "en": "premonition; hunch; to have a feeling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我有一种预感，今天会有好消息。",
+      "pinyin": "Wǒ yǒu yì zhǒng yùgǎn, jīntiān huì yǒu hǎo xiāoxi.",
+      "meaning": {
+        "vi": "Tôi có linh cảm rằng hôm nay sẽ có tin vui.",
+        "en": "I have a feeling that there will be good news today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5031",
+    "hanzi": "预告",
+    "pinyin": "yùgào",
+    "meaning": {
+      "vi": "thông báo trước; dự báo; đoạn giới thiệu (phim)",
+      "en": "advance notice; forecast; trailer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部新电影的预告片已经发布了。",
+      "pinyin": "Zhè bù xīn diànyǐng de yùgàopiàn yǐjīng fābù le.",
+      "meaning": {
+        "vi": "Đoạn giới thiệu của bộ phim mới này đã được phát hành.",
+        "en": "The trailer for this new movie has already been released."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5032",
+    "hanzi": "愚公移山",
+    "pinyin": "yúgōng-yíshān",
+    "meaning": {
+      "vi": "kiên trì bền bỉ (điển tích Ngu Công dời núi)",
+      "en": "dogged perseverance (like the Foolish Old Man moving mountains)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学习外语需要有愚公移山一样的毅力。",
+      "pinyin": "Xuéxí wàiyǔ xūyào yǒu yúgōng yíshān yíyàng de yìlì.",
+      "meaning": {
+        "vi": "Học ngoại ngữ cần có nghị lực bền bỉ như Ngu Công dời núi.",
+        "en": "Learning a foreign language requires perseverance like moving mountains."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5033",
+    "hanzi": "愈合",
+    "pinyin": "yùhé",
+    "meaning": {
+      "vi": "lành lại; khép miệng (vết thương)",
+      "en": "to heal; to close up (of a wound)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "按时换药可以让伤口愈合得更快。",
+      "pinyin": "Ànshí huànyào kěyǐ ràng shāngkǒu yùhé de gèng kuài.",
+      "meaning": {
+        "vi": "Thay thuốc đúng giờ giúp vết thương lành nhanh hơn.",
+        "en": "Changing the dressing on time helps the wound heal faster."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5034",
+    "hanzi": "愈加",
+    "pinyin": "yùjiā",
+    "meaning": {
+      "vi": "càng thêm; ngày càng",
+      "en": "all the more; increasingly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "随着比赛临近，选手们的训练愈加刻苦。",
+      "pinyin": "Suízhe bǐsài línjìn, xuǎnshǒumen de xùnliàn yùjiā kèkǔ.",
+      "meaning": {
+        "vi": "Khi cuộc thi đến gần, các thí sinh luyện tập càng thêm chăm chỉ.",
+        "en": "As the competition approaches, the contestants train even harder."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5035",
+    "hanzi": "预见",
+    "pinyin": "yùjiàn",
+    "meaning": {
+      "vi": "dự đoán; nhìn thấy trước",
+      "en": "to foresee; to predict; foresight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谁也无法准确预见未来会发生什么。",
+      "pinyin": "Shéi yě wúfǎ zhǔnquè yùjiàn wèilái huì fāshēng shénme.",
+      "meaning": {
+        "vi": "Không ai có thể dự đoán chính xác điều gì sẽ xảy ra trong tương lai.",
+        "en": "No one can accurately foresee what will happen in the future."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5036",
+    "hanzi": "预警",
+    "pinyin": "yùjǐng",
+    "meaning": {
+      "vi": "cảnh báo sớm",
+      "en": "early warning; to issue an alert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "气象台刚刚发布了暴雨橙色预警。",
+      "pinyin": "Qìxiàngtái gānggāng fābù le bàoyǔ chéngsè yùjǐng.",
+      "meaning": {
+        "vi": "Đài khí tượng vừa phát đi cảnh báo mưa lớn màu cam.",
+        "en": "The meteorological station just issued an orange rainstorm warning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5037",
+    "hanzi": "舆论",
+    "pinyin": "yúlùn",
+    "meaning": {
+      "vi": "dư luận",
+      "en": "public opinion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事在网络上引发了强烈的舆论关注。",
+      "pinyin": "Zhè jiàn shì zài wǎngluò shang yǐnfā le qiángliè de yúlùn guānzhù.",
+      "meaning": {
+        "vi": "Chuyện này đã thu hút sự quan tâm mạnh mẽ của dư luận trên mạng.",
+        "en": "This incident sparked intense public opinion and attention online."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5038",
+    "hanzi": "愚昧",
+    "pinyin": "yúmèi",
+    "meaning": {
+      "vi": "ngu muội; lạc hậu; thiếu hiểu biết",
+      "en": "ignorant; benighted; backward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "普及教育是消除愚昧最有效的方法。",
+      "pinyin": "Pǔjí jiàoyù shì xiāochú yúmèi zuì yǒuxiào de fāngfǎ.",
+      "meaning": {
+        "vi": "Phổ cập giáo dục là cách hiệu quả nhất để xóa bỏ sự ngu muội.",
+        "en": "Universal education is the most effective way to eliminate ignorance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5039",
+    "hanzi": "郁闷",
+    "pinyin": "yùmèn",
+    "meaning": {
+      "vi": "bí bách; bực bội; buồn bực",
+      "en": "gloomy; depressed; frustrated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "连续下了几天雨，让人心里感觉很郁闷。",
+      "pinyin": "Liánxù xià le jǐ tiān yǔ, ràng rén xīnli gǎnjué hěn yùmèn.",
+      "meaning": {
+        "vi": "Mưa liền mấy ngày khiến trong lòng cảm thấy rất bực bội.",
+        "en": "Several consecutive days of rain made people feel quite gloomy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5040",
+    "hanzi": "渔民",
+    "pinyin": "yúmín",
+    "meaning": {
+      "vi": "ngư dân",
+      "en": "fisherman; fisherfolk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天还没亮，渔民们就出海打鱼去了。",
+      "pinyin": "Tiān hái méi liàng, yúmínmen jiù chūhǎi dǎyú qù le.",
+      "meaning": {
+        "vi": "Trời còn chưa sáng, các ngư dân đã ra khơi đánh cá.",
+        "en": "Before dawn, the fishermen set out to sea to fish."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5041",
+    "hanzi": "熨",
+    "pinyin": "yùn",
+    "meaning": {
+      "vi": "ủi; là (quần áo)",
+      "en": "to iron (clothes)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出门前我把皱巴巴的衬衫熨平整了。",
+      "pinyin": "Chūmén qián wǒ bǎ zhòubābā de chènshān yùn píngzhěng le.",
+      "meaning": {
+        "vi": "Trước khi ra ngoài, tôi đã ủi phẳng chiếc áo sơ mi nhăn nhúm.",
+        "en": "Before going out, I ironed the wrinkled shirt smooth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5042",
+    "hanzi": "遇难",
+    "pinyin": "yùnàn",
+    "meaning": {
+      "vi": "gặp nạn; tử nạn",
+      "en": "to be killed in an accident or disaster; to perish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人们在广场上悼念地震中的遇难者。",
+      "pinyin": "Rénmen zài guǎngchǎng shang dàoniàn dìzhèn zhōng de yùnànzhě.",
+      "meaning": {
+        "vi": "Mọi người tụ tập tại quảng trường để tưởng niệm các nạn nhân trong trận động đất.",
+        "en": "People gathered in the square to mourn those who perished in the earthquake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5043",
+    "hanzi": "蕴藏",
+    "pinyin": "yùncáng",
+    "meaning": {
+      "vi": "chứa đựng; tiềm tàng; ấp ủ",
+      "en": "to hold in store; to contain (deep within)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片海域下面蕴藏着丰富的自然资源。",
+      "pinyin": "Zhè piàn hǎiyù xiàmiàn yùncáng zhe fēngfù de zìrán zīyuán.",
+      "meaning": {
+        "vi": "Dưới vùng biển này chứa đựng nguồn tài nguyên thiên nhiên phong phú.",
+        "en": "Beneath this sea area lie abundant natural resources."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5044",
+    "hanzi": "运筹帷幄",
+    "pinyin": "yùnchóu-wéiwò",
+    "meaning": {
+      "vi": "vạch kế hoạch; thao lược; bày mưu tính kế",
+      "en": "to devise strategies; to mastermind a campaign"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多亏了主帅运筹帷幄，球队才能反败为胜。",
+      "pinyin": "Duōkuī le zhǔshuài yùnchóu wéiwò, qiúduì cái néng fǎnbàiwéishèng.",
+      "meaning": {
+        "vi": "Nhờ huấn luyện viên trưởng mưu lược giỏi, đội bóng mới lội ngược dòng giành chiến thắng.",
+        "en": "Thanks to the head coach's masterly strategy, the team turned defeat into victory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5045",
+    "hanzi": "孕妇",
+    "pinyin": "yùnfù",
+    "meaning": {
+      "vi": "phụ nữ mang thai; thai phụ",
+      "en": "pregnant woman; expectant mother"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公交车上有专门给孕妇留的座位。",
+      "pinyin": "Gōngjiāochē shang yǒu zhuānmén gěi yùnfù liú de zuòwèi.",
+      "meaning": {
+        "vi": "Trên xe buýt có ghế dành riêng cho phụ nữ mang thai.",
+        "en": "There are seats on the bus reserved especially for pregnant women."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5046",
+    "hanzi": "蕴含",
+    "pinyin": "yùnhán",
+    "meaning": {
+      "vi": "hàm chứa; ẩn chứa",
+      "en": "to contain; to embody; to imply"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这句简单的古诗蕴含着深刻的人生道理。",
+      "pinyin": "Zhè jù jiǎndān de gǔshī yùnhán zhe shēnkè de rénshēng dàolǐ.",
+      "meaning": {
+        "vi": "Câu thơ cổ giản dị này hàm chứa đạo lý nhân sinh sâu sắc.",
+        "en": "This simple classical poem embodies a profound lesson about life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5047",
+    "hanzi": "运河",
+    "pinyin": "yùnhé",
+    "meaning": {
+      "vi": "kênh đào",
+      "en": "canal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "京杭大运河是世界上最长的古代运河。",
+      "pinyin": "Jīng-Háng Dà Yùnhé shì shìjiè shang zuì cháng de gǔdài yùnhé.",
+      "meaning": {
+        "vi": "Đại Vận Hà Bắc Kinh–Hàng Châu là con kênh đào cổ dài nhất thế giới.",
+        "en": "The Beijing-Hangzhou Grand Canal is the longest ancient canal in the world."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5048",
+    "hanzi": "淤泥",
+    "pinyin": "yūní",
+    "meaning": {
+      "vi": "bùn lắng; bùn bồi",
+      "en": "silt; sludge; mud deposit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人们正在清理河底堆积的淤泥。",
+      "pinyin": "Gōngrénmen zhèngzài qīnglǐ hédǐ duījī de yūní.",
+      "meaning": {
+        "vi": "Các công nhân đang dọn sạch lớp bùn lắng tích tụ dưới đáy sông.",
+        "en": "Workers are clearing the silt accumulated at the bottom of the river."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5049",
+    "hanzi": "酝酿",
+    "pinyin": "yùnniàng",
+    "meaning": {
+      "vi": "ủ men; ấp ủ; thai nghén (kế hoạch, sự việc)",
+      "en": "to brew; to ferment; to be in the making"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们正在酝酿一个新的创业计划。",
+      "pinyin": "Tāmen zhèngzài yùnniàng yí gè xīn de chuàngyè jìhuà.",
+      "meaning": {
+        "vi": "Họ đang ấp ủ một kế hoạch khởi nghiệp mới.",
+        "en": "They are brewing a new startup plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5050",
+    "hanzi": "陨石",
+    "pinyin": "yǔnshí",
+    "meaning": {
+      "vi": "thiên thạch",
+      "en": "meteorite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科学家在沙漠里发现了一块巨大的陨石。",
+      "pinyin": "Kēxuéjiā zài shāmò lǐ fāxiàn le yí kuài jùdà de yǔnshí.",
+      "meaning": {
+        "vi": "Các nhà khoa học đã phát hiện một khối thiên thạch khổng lồ giữa sa mạc.",
+        "en": "Scientists discovered a huge meteorite in the desert."
+      }
+    }
+  }
+]

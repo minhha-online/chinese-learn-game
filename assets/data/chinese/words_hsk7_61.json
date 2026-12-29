@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3001",
+    "hanzi": "盼",
+    "pinyin": "pàn",
+    "meaning": {
+      "vi": "mong; trông ngóng",
+      "en": "to hope for; to look forward to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶天天盼着孙子放假回家。",
+      "pinyin": "Nǎinai tiāntiān pàn zhe sūnzi fàngjià huíjiā.",
+      "meaning": {
+        "vi": "Bà nội ngày nào cũng mong cháu trai được nghỉ lễ về nhà.",
+        "en": "Grandma looks forward every day to her grandson coming home for the holiday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3002",
+    "hanzi": "攀",
+    "pinyin": "pān",
+    "meaning": {
+      "vi": "leo; bám vào; trèo",
+      "en": "to climb; to cling to; to scale"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过三个小时的努力，他们终于攀上了山顶。",
+      "pinyin": "Jīngguò sān gè xiǎoshí de nǔlì, tāmen zhōngyú pānshàng le shāndǐng.",
+      "meaning": {
+        "vi": "Sau ba tiếng nỗ lực, họ cuối cùng đã leo lên tới đỉnh núi.",
+        "en": "After three hours of effort, they finally climbed to the mountaintop."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3003",
+    "hanzi": "判处",
+    "pinyin": "pànchǔ",
+    "meaning": {
+      "vi": "tuyên án; kết án",
+      "en": "to sentence (to a penalty)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法院依法判处他三年有期徒刑。",
+      "pinyin": "Fǎyuàn yīfǎ pànchǔ tā sān nián yǒuqī túxíng.",
+      "meaning": {
+        "vi": "Tòa án tuyên phạt anh ta ba năm tù giam theo đúng pháp luật.",
+        "en": "The court sentenced him to three years' imprisonment in accordance with the law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3004",
+    "hanzi": "攀登",
+    "pinyin": "pāndēng",
+    "meaning": {
+      "vi": "leo lên; trèo lên; chinh phục",
+      "en": "to climb; to ascend; to scale"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我们和朋友一起去攀登了附近的高山。",
+      "pinyin": "Zhōumò wǒmen hé péngyou yìqǐ qù pāndēng le fùjìn de gāoshān.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi cùng bạn bè đi leo ngọn núi cao gần đó.",
+        "en": "On the weekend we went climbing a nearby high mountain with friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3005",
+    "hanzi": "判定",
+    "pinyin": "pàndìng",
+    "meaning": {
+      "vi": "phán định; kết luận; xác định",
+      "en": "to judge; to determine; to decide"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "裁判根据录像回放判定这个进球有效。",
+      "pinyin": "Cáipàn gēnjù lùxiàng huífàng pàndìng zhège jìnqiú yǒuxiào.",
+      "meaning": {
+        "vi": "Trọng tài căn cứ vào video quay chậm để xác định bàn thắng này hợp lệ.",
+        "en": "Based on the video replay, the referee ruled that the goal was valid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3006",
+    "hanzi": "胖乎乎",
+    "pinyin": "pànghūhū",
+    "meaning": {
+      "vi": "mập mạp; béo tròn; mũm mĩm",
+      "en": "chubby; plump"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那个胖乎乎的小宝宝笑起来真可爱。",
+      "pinyin": "Nàge pànghūhū de xiǎo bǎobao xiào qǐlái zhēn kě'ài.",
+      "meaning": {
+        "vi": "Em bé mũm mĩm đó cười lên trông thật đáng yêu.",
+        "en": "That chubby little baby looks so cute when smiling."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3007",
+    "hanzi": "旁人",
+    "pinyin": "pángrén",
+    "meaning": {
+      "vi": "người ngoài; người khác",
+      "en": "bystander; outsider; other people"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事只有他自己最清楚，旁人不便多说。",
+      "pinyin": "Zhè jiàn shì zhǐyǒu tā zìjǐ zuì qīngchu, pángrén búbiàn duō shuō.",
+      "meaning": {
+        "vi": "Chuyện này chỉ mình anh ấy rõ nhất, người ngoài không tiện nói nhiều.",
+        "en": "Only he himself knows this matter best; outsiders shouldn't say much."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3008",
+    "hanzi": "螃蟹",
+    "pinyin": "pángxiè",
+    "meaning": {
+      "vi": "con cua",
+      "en": "crab"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋天到了，正是吃螃蟹的好季节。",
+      "pinyin": "Qiūtiān dào le, zhèng shì chī pángxiè de hǎo jìjié.",
+      "meaning": {
+        "vi": "Mùa thu đến rồi, đúng là mùa ngon nhất để ăn cua.",
+        "en": "Autumn has arrived; it's the best season to eat crabs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3009",
+    "hanzi": "判决",
+    "pinyin": "pànjué",
+    "meaning": {
+      "vi": "phán quyết (tòa án)",
+      "en": "to judge; court ruling; verdict"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方都表示尊重法院作出的最终判决。",
+      "pinyin": "Shuāngfāng dōu biǎoshì zūnzhòng fǎyuàn zuòchū de zuìzhōng pànjué.",
+      "meaning": {
+        "vi": "Cả hai bên đều bày tỏ sự tôn trọng đối với phán quyết cuối cùng của tòa án.",
+        "en": "Both sides stated that they respect the final ruling made by the court."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3010",
+    "hanzi": "叛逆",
+    "pinyin": "pànnì",
+    "meaning": {
+      "vi": "nổi loạn; phản nghịch",
+      "en": "rebellious; to rebel; rebellion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "青春期的孩子有时会表现出叛逆的心理。",
+      "pinyin": "Qīngchūnqī de háizi yǒushí huì biǎoxiàn chū pànnì de xīnlǐ.",
+      "meaning": {
+        "vi": "Trẻ ở tuổi dậy thì đôi khi sẽ bộc lộ tâm lý nổi loạn.",
+        "en": "Teenagers sometimes display a rebellious mindset."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3011",
+    "hanzi": "攀升",
+    "pinyin": "pānshēng",
+    "meaning": {
+      "vi": "tăng vọt; leo thang; tăng liên tục",
+      "en": "to climb; to rise steadily; to surge"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天的气温连续几天不断攀升。",
+      "pinyin": "Xiàtiān de qìwēn liánxù jǐ tiān búduàn pānshēng.",
+      "meaning": {
+        "vi": "Nhiệt độ mùa hè tăng liên tục trong mấy ngày liền.",
+        "en": "The summer temperature kept climbing for several consecutive days."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3012",
+    "hanzi": "盘算",
+    "pinyin": "pánsuan",
+    "meaning": {
+      "vi": "tính toán; dự tính; nhẩm tính",
+      "en": "to calculate; to plan; to mull over"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他心里一直盘算着暑假去哪里旅游。",
+      "pinyin": "Tā xīnlǐ yìzhí pánsuan zhe shǔjià qù nǎlǐ lǚyóu.",
+      "meaning": {
+        "vi": "Trong lòng anh ấy cứ tính toán mãi xem nghỉ hè đi du lịch ở đâu.",
+        "en": "He has been mulling over where to travel during the summer vacation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3013",
+    "hanzi": "盘旋",
+    "pinyin": "pánxuán",
+    "meaning": {
+      "vi": "lượn vòng; bay lượn; quanh quẩn",
+      "en": "to circle; to spiral; to linger (in the mind)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几只海鸥在蔚蓝的大海上空自由地盘旋。",
+      "pinyin": "Jǐ zhī hǎi'ōu zài wèilán de dàhǎi shàngkōng zìyóu de pánxuán.",
+      "meaning": {
+        "vi": "Mấy con hải âu tự do bay lượn trên bầu trời biển xanh thẳm.",
+        "en": "Several seagulls circled freely over the deep blue sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3014",
+    "hanzi": "刨",
+    "pinyin": "páo",
+    "meaning": {
+      "vi": "đào; bới; xới",
+      "en": "to dig; to excavate; to burrow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小狗在院子的角落里刨出了一个土坑。",
+      "pinyin": "Xiǎogǒu zài yuànzi de jiǎoluò lǐ páochū le yígè tǔkēng.",
+      "meaning": {
+        "vi": "Chú chó nhỏ đào một cái hố đất ở góc sân.",
+        "en": "The puppy dug a hole in the corner of the yard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3015",
+    "hanzi": "炮",
+    "pinyin": "pào",
+    "meaning": {
+      "vi": "pháo; súng đại bác",
+      "en": "cannon; artillery"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "庆典开始时，广场上鸣放了二十一响礼炮。",
+      "pinyin": "Qìngdiǎn kāishǐ shí, guǎngchǎng shàng míngfàng le èrshíyī xiǎng lǐpào.",
+      "meaning": {
+        "vi": "Khi lễ kỷ niệm bắt đầu, quảng trường đã bắn 21 loạt đại bác chào mừng.",
+        "en": "At the start of the ceremony, a twenty-one-gun salute was fired on the square."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3016",
+    "hanzi": "跑龙套",
+    "pinyin": "pǎo lóngtào",
+    "meaning": {
+      "vi": "đóng vai phụ; làm việc lặt vặt",
+      "en": "to play a bit part; to be an extra; to do odd jobs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位著名的演员年轻时也曾在剧组跑龙套。",
+      "pinyin": "Zhè wèi zhùmíng de yǎnyuán niánqīng shí yě céng zài jùzǔ pǎo lóngtào.",
+      "meaning": {
+        "vi": "Diễn viên nổi tiếng này hồi trẻ cũng từng đóng vai quần chúng trong đoàn phim.",
+        "en": "This famous actor also played bit parts on film crews when he was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3017",
+    "hanzi": "泡沫",
+    "pinyin": "pàomò",
+    "meaning": {
+      "vi": "bọt; bong bóng; bong bóng kinh tế",
+      "en": "foam; bubble; economic bubble"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小朋友吹出的肥皂泡沫在阳光下闪闪发光。",
+      "pinyin": "Xiǎopéngyou chuīchū de féizào pàomò zài yángguāng xià shǎnshǎn fāguāng.",
+      "meaning": {
+        "vi": "Những bong bóng xà phòng do trẻ con thổi ra lấp lánh dưới ánh nắng.",
+        "en": "The soap bubbles blown by the children sparkled in the sunlight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3018",
+    "hanzi": "抛弃",
+    "pinyin": "pāoqì",
+    "meaning": {
+      "vi": "vứt bỏ; ruồng bỏ; từ bỏ",
+      "en": "to abandon; to forsake; to discard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该勇于抛弃过时的观念，接受新事物。",
+      "pinyin": "Wǒmen yīnggāi yǒngyú pāoqì guòshí de guānniàn, jiēshòu xīn shìwù.",
+      "meaning": {
+        "vi": "Chúng ta nên dũng cảm từ bỏ những quan niệm lỗi thời để tiếp nhận điều mới.",
+        "en": "We should be brave enough to discard outdated ideas and embrace new things."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3019",
+    "hanzi": "佩戴",
+    "pinyin": "pèidài",
+    "meaning": {
+      "vi": "đeo; mang (phụ kiện, huy hiệu)",
+      "en": "to wear (accessories, badges, masks)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "进入实验室前，每个人都必须佩戴好护目镜。",
+      "pinyin": "Jìnrù shíyànshì qián, měi gè rén dōu bìxū pèidài hǎo hùmùjìng.",
+      "meaning": {
+        "vi": "Trước khi vào phòng thí nghiệm, mọi người đều phải đeo kính bảo hộ cẩn thận.",
+        "en": "Before entering the lab, everyone must wear protective goggles properly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3020",
+    "hanzi": "配方",
+    "pinyin": "pèifāng",
+    "meaning": {
+      "vi": "công thức pha chế; công thức",
+      "en": "formula; recipe; to formulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款饮料保留了老店传承下来的独特配方。",
+      "pinyin": "Zhè kuǎn yǐnliào bǎoliú le lǎodiàn chuánchéng xiàlái de dútè pèifāng.",
+      "meaning": {
+        "vi": "Loại đồ uống này vẫn giữ công thức độc đáo được truyền lại từ cửa tiệm lâu đời.",
+        "en": "This drink retains the unique recipe passed down from the old shop."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3021",
+    "hanzi": "配件",
+    "pinyin": "pèijiàn",
+    "meaning": {
+      "vi": "linh kiện; phụ tùng; phụ kiện",
+      "en": "accessory; fitting; spare part"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "购买电脑后，箱子里的配件都很齐全。",
+      "pinyin": "Gòumǎi diànnǎo hòu, xiāngzi lǐ de pèijiàn dōu hěn qíquán.",
+      "meaning": {
+        "vi": "Sau khi mua máy tính, các phụ kiện trong hộp đều rất đầy đủ.",
+        "en": "After buying the computer, all the accessories in the box were complete."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3022",
+    "hanzi": "配角",
+    "pinyin": "pèijué",
+    "meaning": {
+      "vi": "vai phụ; diễn viên phụ",
+      "en": "supporting role; minor role"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然他演的是配角，但演技非常出色。",
+      "pinyin": "Suīrán tā yǎn de shì pèijué, dàn yǎnjì fēicháng chūsè.",
+      "meaning": {
+        "vi": "Tuy anh ấy đóng vai phụ nhưng diễn xuất rất xuất sắc.",
+        "en": "Although he plays a supporting role, his acting is outstanding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3023",
+    "hanzi": "配偶",
+    "pinyin": "pèi'ǒu",
+    "meaning": {
+      "vi": "vợ hoặc chồng; bạn đời; phối ngẫu",
+      "en": "spouse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "填写表格时，需要注明配偶的姓名和联系方式。",
+      "pinyin": "Tiánxiě biǎogé shí, xūyào zhùmíng pèi'ǒu de xìngmíng hé liánxì fāngshì.",
+      "meaning": {
+        "vi": "Khi điền biểu mẫu, cần ghi rõ họ tên và thông tin liên hệ của vợ hoặc chồng.",
+        "en": "When filling out the form, you need to list your spouse's name and contact details."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3024",
+    "hanzi": "胚胎",
+    "pinyin": "pēitāi",
+    "meaning": {
+      "vi": "phôi thai",
+      "en": "embryo"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生通过检查确认胚胎发育一切正常。",
+      "pinyin": "Yīshēng tōngguò jiǎnchá quèrèn pēitāi fāyù yíqiè zhèngcháng.",
+      "meaning": {
+        "vi": "Bác sĩ qua kiểm tra xác nhận phôi thai phát triển hoàn toàn bình thường.",
+        "en": "Through examination, the doctor confirmed that the embryo is developing normally."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3025",
+    "hanzi": "配音",
+    "pinyin": "pèiyīn",
+    "meaning": {
+      "vi": "lồng tiếng",
+      "en": "to dub; voice acting; dubbing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她声音很好听，经常给动画配音。",
+      "pinyin": "Tā shēngyīn hěn hǎotīng, jīngcháng gěi dònghuà pèiyīn.",
+      "meaning": {
+        "vi": "Giọng cô ấy rất hay, thường xuyên lồng tiếng cho phim hoạt hình.",
+        "en": "She has a lovely voice and often does voice acting for cartoons."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3026",
+    "hanzi": "配置",
+    "pinyin": "pèizhì",
+    "meaning": {
+      "vi": "bố trí; phân bổ; cấu hình",
+      "en": "to allocate; to configure; configuration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "合理配置资源可以提高整个团队的效率。",
+      "pinyin": "Hélǐ pèizhì zīyuán kěyǐ tígāo zhěnggè tuánduì de xiàolǜ.",
+      "meaning": {
+        "vi": "Phân bổ nguồn lực hợp lý có thể nâng cao hiệu suất của cả đội.",
+        "en": "Properly allocating resources can improve the efficiency of the whole team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3027",
+    "hanzi": "盆地",
+    "pinyin": "péndì",
+    "meaning": {
+      "vi": "bồn địa; lòng chảo",
+      "en": "basin (geographical)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "四川盆地四周环山，土地非常肥沃。",
+      "pinyin": "Sìchuān péndì sìzhōu huánshān, tǔdì fēicháng féiwò.",
+      "meaning": {
+        "vi": "Bồn địa Tứ Xuyên bốn bề núi bao quanh, đất đai rất màu mỡ.",
+        "en": "The Sichuan Basin is surrounded by mountains and has very fertile soil."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3028",
+    "hanzi": "棚",
+    "pinyin": "péng",
+    "meaning": {
+      "vi": "lều; lán; nhà tạm; nhà kính",
+      "en": "shed; shack; canopy; greenhouse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "农民伯伯正在菜园里搭蔬菜大棚。",
+      "pinyin": "Nóngmín bóbo zhèngzài càiyuán lǐ dā shūcài dàpéng.",
+      "meaning": {
+        "vi": "Bác nông dân đang dựng nhà kính trồng rau trong vườn.",
+        "en": "The farmer is putting up a vegetable greenhouse in the garden."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3029",
+    "hanzi": "碰钉子",
+    "pinyin": "pèngdīngzi",
+    "meaning": {
+      "vi": "bị từ chối; gặp trắc trở; đụng tường",
+      "en": "to meet with a rebuff; to hit a snag"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他准备不充分，去谈合作时碰钉子了。",
+      "pinyin": "Tā zhǔnbèi bù chōngfèn, qù tán hézuò shí pèngdīngzi le.",
+      "meaning": {
+        "vi": "Anh ấy chuẩn bị chưa kỹ nên khi đi bàn chuyện hợp tác đã bị từ chối.",
+        "en": "He was not well prepared and met with a rebuff when discussing cooperation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3030",
+    "hanzi": "蓬勃",
+    "pinyin": "péngbó",
+    "meaning": {
+      "vi": "mạnh mẽ; sôi nổi; phát triển mạnh",
+      "en": "vigorous; flourishing; thriving"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "近年来，当地的旅游业发展得非常蓬勃。",
+      "pinyin": "Jìnniánlái, dāngdì de lǚyóuyè fāzhǎn de fēicháng péngbó.",
+      "meaning": {
+        "vi": "Những năm gần đây, ngành du lịch địa phương phát triển rất mạnh mẽ.",
+        "en": "In recent years, the local tourism industry has developed very vigorously."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3031",
+    "hanzi": "捧场",
+    "pinyin": "pěngchǎng",
+    "meaning": {
+      "vi": "ủng hộ; cổ vũ; đến xem ủng hộ",
+      "en": "to cheer on; to support (an event or performer)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新店开张那天，很多老朋友都来捧场。",
+      "pinyin": "Xīndiàn kāizhāng nà tiān, hěn duō lǎo péngyou dōu lái pěngchǎng.",
+      "meaning": {
+        "vi": "Ngày khai trương cửa hàng mới, rất nhiều bạn cũ đã đến ủng hộ.",
+        "en": "On the opening day of the new shop, many old friends came to show their support."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3032",
+    "hanzi": "鹏程万里",
+    "pinyin": "péngchéng-wànlǐ",
+    "meaning": {
+      "vi": "tiền đồ rộng mở; sự nghiệp bay xa",
+      "en": "to have a bright future; to soar to great heights"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "祝你毕业后鹏程万里，实现自己的梦想。",
+      "pinyin": "Zhù nǐ bìyè hòu péngchéng-wànlǐ, shíxiàn zìjǐ de mèngxiǎng.",
+      "meaning": {
+        "vi": "Chúc bạn sau khi tốt nghiệp tiền đồ rộng mở, thực hiện được ước mơ của mình.",
+        "en": "Wishing you a bright future after graduation and that all your dreams come true."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3033",
+    "hanzi": "抨击",
+    "pinyin": "pēngjī",
+    "meaning": {
+      "vi": "công kích; chỉ trích gay gắt",
+      "en": "to attack (verbally); to sharply criticize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "媒体纷纷发文抨击这种不诚实的行为。",
+      "pinyin": "Méitǐ fēnfēn fāwén pēngjī zhè zhǒng bù chéngshí de xíngwéi.",
+      "meaning": {
+        "vi": "Truyền thông đồng loạt đăng bài chỉ trích gay gắt hành vi thiếu trung thực này.",
+        "en": "The media published numerous articles criticizing this dishonest behavior."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3034",
+    "hanzi": "澎湃",
+    "pinyin": "péngpài",
+    "meaning": {
+      "vi": "dâng trào; cuộn trào; sục sôi",
+      "en": "surging; swelling (waves or emotions)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这首激昂的歌曲，大家心潮澎湃。",
+      "pinyin": "Tīngdào zhè shǒu jī'áng de gēqǔ, dàjiā xīncháo péngpài.",
+      "meaning": {
+        "vi": "Nghe ca khúc hào hùng này, cảm xúc của mọi người dâng trào.",
+        "en": "Hearing this stirring song, everyone's emotions surged."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3035",
+    "hanzi": "碰巧",
+    "pinyin": "pèngqiǎo",
+    "meaning": {
+      "vi": "tình cờ; đúng lúc",
+      "en": "by coincidence; as it happens; fortunately"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我出门买菜时，碰巧遇见了多年未见的老同学。",
+      "pinyin": "Wǒ chūmén mǎicài shí, pèngqiǎo yùjiàn le duōnián wèijiàn de lǎo tóngxué.",
+      "meaning": {
+        "vi": "Lúc ra ngoài mua đồ ăn, tôi tình cờ gặp lại bạn học cũ nhiều năm không gặp.",
+        "en": "When I went out grocery shopping, I happened to run into an old classmate I hadn't seen in years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3036",
+    "hanzi": "烹饪",
+    "pinyin": "pēngrèn",
+    "meaning": {
+      "vi": "nấu nướng; ẩm thực",
+      "en": "to cook; cooking; culinary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "退休后，爸爸报名学习了中式烹饪课程。",
+      "pinyin": "Tuìxiū hòu, bàba bàomíng xuéxí le zhōngshì pēngrèn kèchéng.",
+      "meaning": {
+        "vi": "Sau khi nghỉ hưu, bố đã đăng ký học khóa nấu món Trung Hoa.",
+        "en": "After retiring, Dad signed up for a Chinese cooking course."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3037",
+    "hanzi": "烹调",
+    "pinyin": "pēngtiáo",
+    "meaning": {
+      "vi": "chế biến (món ăn); nấu ăn",
+      "en": "to cook; to prepare dishes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这道菜的烹调方法很简单，新手也能学会。",
+      "pinyin": "Zhè dào cài de pēngtiáo fāngfǎ hěn jiǎndān, xīnshǒu yě néng xuéhuì.",
+      "meaning": {
+        "vi": "Cách chế biến món này rất đơn giản, người mới tập nấu cũng học được.",
+        "en": "The cooking method for this dish is very simple; even beginners can learn it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3038",
+    "hanzi": "膨胀",
+    "pinyin": "péngzhàng",
+    "meaning": {
+      "vi": "phình lên; giãn nở; lạm phát; bành trướng",
+      "en": "to expand; to swell; to inflate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气太热，汽车轮胎里的空气容易膨胀。",
+      "pinyin": "Tiānqì tài rè, qìchē lúntāi lǐ de kōngqì róngyì péngzhàng.",
+      "meaning": {
+        "vi": "Trời nóng quá, không khí trong lốp xe ô tô rất dễ giãn nở.",
+        "en": "When the weather is too hot, the air inside car tires easily expands."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3039",
+    "hanzi": "喷泉",
+    "pinyin": "pēnquán",
+    "meaning": {
+      "vi": "đài phun nước",
+      "en": "fountain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天晚上，市中心广场都有音乐喷泉表演。",
+      "pinyin": "Měitiān wǎnshang, shìzhōngxīn guǎngchǎng dōu yǒu yīnyuè pēnquán biǎoyǎn.",
+      "meaning": {
+        "vi": "Mỗi tối, quảng trường trung tâm thành phố đều có biểu diễn đài phun nước nhạc.",
+        "en": "Every evening there is a musical fountain show in the downtown square."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3040",
+    "hanzi": "脾",
+    "pinyin": "pí",
+    "meaning": {
+      "vi": "lá lách; (y học) tỳ",
+      "en": "spleen"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生说，平时饮食不规律容易伤到脾胃。",
+      "pinyin": "Yīshēng shuō, píngshí yǐnshí bù guīlǜ róngyì shāngdào píwèi.",
+      "meaning": {
+        "vi": "Bác sĩ nói ăn uống không điều độ dễ làm hại đến tỳ vị.",
+        "en": "The doctor said irregular eating habits can easily harm the spleen and stomach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3041",
+    "hanzi": "劈",
+    "pinyin": "pī",
+    "meaning": {
+      "vi": "bổ; chẻ; đánh xuống (sét)",
+      "en": "to split; to chop; to strike (lightning)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷挥动斧头，把那块木头劈成了两半。",
+      "pinyin": "Yéye huīdòng fǔtou, bǎ nà kuài mùtou pīchéng le liǎng bàn.",
+      "meaning": {
+        "vi": "Ông nội vung rìu bổ khúc gỗ đó thành hai nửa.",
+        "en": "Grandpa swung the axe and split the piece of wood in half."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3042",
+    "hanzi": "偏",
+    "pinyin": "piān",
+    "meaning": {
+      "vi": "lệch; nghiêng; thiên về; cứ lại",
+      "en": "to lean; tilted; partial; willfully"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这幅画挂得有点儿偏，再往左挪一点吧。",
+      "pinyin": "Zhè fú huà guà de yǒudiǎnr piān, zài wǎng zuǒ nuó yìdiǎn ba.",
+      "meaning": {
+        "vi": "Bức tranh này treo hơi lệch rồi, dịch sang trái thêm chút nữa đi.",
+        "en": "This painting is hung a bit crooked; shift it a little to the left."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3043",
+    "hanzi": "偏爱",
+    "pinyin": "piān'ài",
+    "meaning": {
+      "vi": "yêu thiên vị; thích đặc biệt",
+      "en": "to have a preference for; to favor; to show partiality to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妹妹性格安静，特别偏爱阅读和画画。",
+      "pinyin": "Mèimei xìnggé ānjìng, tèbié piān'ài yuèdú hé huàhuà.",
+      "meaning": {
+        "vi": "Em gái tính tình trầm lắng, đặc biệt thích đọc sách và vẽ tranh.",
+        "en": "My younger sister has a quiet personality and especially loves reading and painting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3044",
+    "hanzi": "偏差",
+    "pinyin": "piānchā",
+    "meaning": {
+      "vi": "sai lệch; độ lệch",
+      "en": "deviation; bias; error"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为测量工具不准确，结果出现了一些偏差。",
+      "pinyin": "Yīnwèi cèliáng gōngjù bù zhǔnquè, jiéguǒ chūxiàn le yìxiē piānchā.",
+      "meaning": {
+        "vi": "Vì dụng cụ đo không chính xác nên kết quả đã có một vài sai lệch.",
+        "en": "Because the measuring tool was inaccurate, some deviation appeared in the results."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3045",
+    "hanzi": "片段",
+    "pinyin": "piànduàn",
+    "meaning": {
+      "vi": "đoạn; phân đoạn; mảnh (ký ức, thông tin)",
+      "en": "fragment; excerpt; clip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首歌总能让我想起童年的美好片段。",
+      "pinyin": "Zhè shǒu gē zǒng néng ràng wǒ xiǎngqǐ tóngnián de měihǎo piànduàn.",
+      "meaning": {
+        "vi": "Bài hát này luôn khiến tôi nhớ lại những mảnh ký ức tươi đẹp thời thơ ấu.",
+        "en": "This song always reminds me of wonderful fragments from my childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3046",
+    "hanzi": "篇幅",
+    "pinyin": "piānfú",
+    "meaning": {
+      "vi": "độ dài bài viết; dung lượng bài",
+      "en": "length (of an article or book); space"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为篇幅有限，这里就不详细介绍了。",
+      "pinyin": "Yīnwèi piānfú yǒuxiàn, zhèlǐ jiù bù xiángxì jièshào le.",
+      "meaning": {
+        "vi": "Vì độ dài bài viết có hạn nên ở đây tôi sẽ không giới thiệu chi tiết nữa.",
+        "en": "Due to limited space, I won't go into detail about it here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3047",
+    "hanzi": "偏见",
+    "pinyin": "piānjiàn",
+    "meaning": {
+      "vi": "thành kiến; định kiến",
+      "en": "prejudice; bias"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要学会放下偏见，客观地看待问题。",
+      "pinyin": "Wǒmen yào xuéhuì fàngxià piānjiàn, kèguān de kàndài wèntí.",
+      "meaning": {
+        "vi": "Chúng ta cần học cách gạt bỏ thành kiến để nhìn nhận vấn đề một cách khách quan.",
+        "en": "We should learn to let go of prejudice and view problems objectively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3048",
+    "hanzi": "偏离",
+    "pinyin": "piānlí",
+    "meaning": {
+      "vi": "lệch khỏi; đi chệch khỏi",
+      "en": "to deviate from; to stray from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "讨论的时候大家注意不要偏离今天的主题。",
+      "pinyin": "Tǎolùn de shíhou dàjiā zhùyì búyào piānlí jīntiān de zhǔtí.",
+      "meaning": {
+        "vi": "Khi thảo luận mọi người chú ý đừng đi chệch khỏi chủ đề hôm nay.",
+        "en": "During the discussion, please be careful not to stray from today's topic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3049",
+    "hanzi": "偏旁",
+    "pinyin": "piānpáng",
+    "meaning": {
+      "vi": "bộ thủ; thành phần cấu tạo chữ Hán",
+      "en": "character component; radical"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记住常用偏旁，能帮助你更快地认识汉字。",
+      "pinyin": "Jìzhù chángyòng piānpáng, néng bāngzhù nǐ gèng kuài de rènshi Hànzì.",
+      "meaning": {
+        "vi": "Ghi nhớ các bộ thủ thường dùng có thể giúp bạn nhận mặt chữ Hán nhanh hơn.",
+        "en": "Remembering common radicals can help you recognize Chinese characters faster."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3050",
+    "hanzi": "偏僻",
+    "pinyin": "piānpì",
+    "meaning": {
+      "vi": "hẻo lánh; xa xôi vắng vẻ",
+      "en": "remote; secluded; out-of-the-way"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他大学毕业后，去了一个偏僻的山村支教。",
+      "pinyin": "Tā dàxué bìyè hòu, qù le yígè piānpì de shāncūn zhījiào.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp đại học, anh ấy đã đến một ngôi làng hẻo lánh trên núi dạy học tình nguyện.",
+        "en": "After graduating from college, he went to volunteer as a teacher in a remote mountain village."
+      }
+    }
+  }
+]

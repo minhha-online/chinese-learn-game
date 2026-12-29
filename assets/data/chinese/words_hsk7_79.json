@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3901",
+    "hanzi": "琐碎",
+    "pinyin": "suǒsuì",
+    "meaning": {
+      "vi": "vụn vặt; lặt vặt",
+      "en": "trivial; petty; fragmented"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "办公室里每天都有很多琐碎的小事要处理。",
+      "pinyin": "Bàngōngshì lǐ měitiān dōu yǒu hěn duō suǒsuì de xiǎoshì yào chǔlǐ.",
+      "meaning": {
+        "vi": "Ở văn phòng ngày nào cũng có rất nhiều việc vặt phải xử lý.",
+        "en": "There are many trivial tasks to handle in the office every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3902",
+    "hanzi": "所谓",
+    "pinyin": "suǒwèi",
+    "meaning": {
+      "vi": "cái gọi là",
+      "en": "so-called; what is called"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别轻易相信网上那些所谓的快速减肥法。",
+      "pinyin": "Bié qīngyì xiāngxìn wǎngshàng nàxiē suǒwèi de kuàisù jiǎnféifǎ.",
+      "meaning": {
+        "vi": "Đừng dễ dàng tin vào mấy cái gọi là cách giảm cân nhanh trên mạng.",
+        "en": "Do not easily believe those so-called quick weight-loss methods online."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3903",
+    "hanzi": "索性",
+    "pinyin": "suǒxìng",
+    "meaning": {
+      "vi": "dứt khoát; thẳng thắn làm luôn",
+      "en": "might as well; simply; just"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "反正雨越下越大，我们索性就在店里吃饭吧。",
+      "pinyin": "Fǎnzhèng yǔ yuè xià yuè dà, wǒmen suǒxìng jiù zài diànlǐ chīfàn ba.",
+      "meaning": {
+        "vi": "Đằng nào mưa cũng ngày càng to, chúng ta dứt khoát ăn ngay ở quán đi.",
+        "en": "Since the rain is getting heavier anyway, we might as well eat at the restaurant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3904",
+    "hanzi": "缩影",
+    "pinyin": "suōyǐng",
+    "meaning": {
+      "vi": "hình ảnh thu nhỏ; biểu tượng tiêu biểu",
+      "en": "epitome; miniature; microcosm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条老街是当地百年历史变迁的缩影。",
+      "pinyin": "Zhè tiáo lǎojiē shì dāngdì bǎinián lìshǐ biànqiān de suōyǐng.",
+      "meaning": {
+        "vi": "Con phố cổ này là hình ảnh thu nhỏ của trăm năm biến đổi lịch sử địa phương.",
+        "en": "This old street is a microcosm of a century of local historical change."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3905",
+    "hanzi": "所在",
+    "pinyin": "suǒzài",
+    "meaning": {
+      "vi": "nơi ở; nơi tọa lạc; chỗ (mấu chốt)",
+      "en": "location; place where something is located"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们已经找到了这次问题产生的原因所在。",
+      "pinyin": "Wǒmen yǐjīng zhǎodào le zhè cì wèntí chǎnshēng de yuányīn suǒzài.",
+      "meaning": {
+        "vi": "Chúng tôi đã tìm ra căn nguyên của vấn đề lần này rồi.",
+        "en": "We have found where the root cause of this problem lies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3906",
+    "hanzi": "所作所为",
+    "pinyin": "suǒzuò-suǒwéi",
+    "meaning": {
+      "vi": "những việc làm, hành vi (thường hàm ý chê trách)",
+      "en": "one's deeds and conduct (often disapproving)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个人都应该为自己的所作所为负责。",
+      "pinyin": "Měi ge rén dōu yīnggāi wèi zìjǐ de suǒzuò-suǒwéi fùzé.",
+      "meaning": {
+        "vi": "Mỗi người đều phải chịu trách nhiệm về những việc làm của mình.",
+        "en": "Everyone should be responsible for their own actions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3907",
+    "hanzi": "诉求",
+    "pinyin": "sùqiú",
+    "meaning": {
+      "vi": "yêu cầu; nguyện vọng chính đáng",
+      "en": "demand; appeal; aspiration"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "居民们通过合法途径表达了自己的合理诉求。",
+      "pinyin": "Jūmínmen tōngguò héfǎ tújìng biǎodá le zìjǐ de hélǐ sùqiú.",
+      "meaning": {
+        "vi": "Người dân đã bày tỏ nguyện vọng hợp lý của mình thông qua con đường hợp pháp.",
+        "en": "Residents expressed their reasonable demands through lawful channels."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3908",
+    "hanzi": "素食",
+    "pinyin": "sùshí",
+    "meaning": {
+      "vi": "đồ chay; ăn chay",
+      "en": "vegetarian food; to eat a vegetarian diet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校附近新开了一家味道很不错的素食餐厅。",
+      "pinyin": "Xuéxiào fùjìn xīn kāi le yì jiā wèidào hěn búcuò de sùshí cāntīng.",
+      "meaning": {
+        "vi": "Gần trường mới mở một nhà hàng chay có hương vị rất ngon.",
+        "en": "A very good vegetarian restaurant recently opened near the school."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3909",
+    "hanzi": "诉说",
+    "pinyin": "sùshuō",
+    "meaning": {
+      "vi": "kể lại; giãi bày tâm sự",
+      "en": "to pour out; to tell (one's story or feelings)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她坐在窗边，轻声向好友诉说着心中的烦恼。",
+      "pinyin": "Tā zuò zài chuāngbiān, qīngshēng xiàng hǎoyǒu sùshuōzhe xīnzhōng de fánnǎo.",
+      "meaning": {
+        "vi": "Cô ấy ngồi bên cửa sổ, khẽ giãi bày nỗi phiền muộn trong lòng với bạn thân.",
+        "en": "She sat by the window, softly pouring out her worries to her close friend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3910",
+    "hanzi": "诉讼",
+    "pinyin": "sùsòng",
+    "meaning": {
+      "vi": "khởi kiện; tố tụng",
+      "en": "lawsuit; litigation; to sue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "协商失败后，他决定向法院提起诉讼。",
+      "pinyin": "Xiéshāng shībài hòu, tā juédìng xiàng fǎyuàn tíqǐ sùsòng.",
+      "meaning": {
+        "vi": "Sau khi thương lượng thất bại, anh ấy quyết định khởi kiện ra tòa án.",
+        "en": "After negotiations failed, he decided to file a lawsuit in court."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3911",
+    "hanzi": "苏醒",
+    "pinyin": "sūxǐng",
+    "meaning": {
+      "vi": "tỉnh lại; hồi tỉnh",
+      "en": "to regain consciousness; to wake up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过医生的抢救，昏迷的病人终于苏醒了。",
+      "pinyin": "Jīngguò yīshēng de qiǎngjiù, hūnmí de bìngrén zhōngyú sūxǐng le.",
+      "meaning": {
+        "vi": "Sau khi được bác sĩ cấp cứu, bệnh nhân hôn mê cuối cùng đã tỉnh lại.",
+        "en": "After emergency treatment by the doctors, the unconscious patient finally regained consciousness."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3912",
+    "hanzi": "素养",
+    "pinyin": "sùyǎng",
+    "meaning": {
+      "vi": "năng lực; tu dưỡng; phẩm chất",
+      "en": "literacy; accomplishment; cultivation; competence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多读好书可以不断提高个人的文化素养。",
+      "pinyin": "Duō dú hǎo shū kěyǐ búduàn tígāo gèrén de wénhuà sùyǎng.",
+      "meaning": {
+        "vi": "Đọc nhiều sách hay có thể không ngừng nâng cao trình độ văn hóa của bản thân.",
+        "en": "Reading more good books can continuously improve one's cultural literacy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3913",
+    "hanzi": "俗语",
+    "pinyin": "súyǔ",
+    "meaning": {
+      "vi": "tục ngữ; câu nói dân gian",
+      "en": "common saying; folk proverb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中文里有很多形象生动的俗语。",
+      "pinyin": "Zhōngwén lǐ yǒu hěn duō xíngxiàng shēngdòng de súyǔ.",
+      "meaning": {
+        "vi": "Trong tiếng Trung có rất nhiều câu tục ngữ giàu hình ảnh và sinh động.",
+        "en": "Chinese has many vivid and colorful common sayings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3914",
+    "hanzi": "诉诸",
+    "pinyin": "sùzhū",
+    "meaning": {
+      "vi": "nhờ đến; đưa ra giải quyết bằng (biện pháp nào đó)",
+      "en": "to resort to; to appeal to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到纠纷时，我们应该理性沟通，而不是诉诸暴力。",
+      "pinyin": "Yùdào jiūfēn shí, wǒmen yīnggāi lǐxìng gōutōng, ér bú shì sùzhū bàolì.",
+      "meaning": {
+        "vi": "Khi gặp tranh chấp, chúng ta nên giao tiếp lý trí chứ không phải dùng đến bạo lực.",
+        "en": "When facing a dispute, we should communicate rationally instead of resorting to violence."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3915",
+    "hanzi": "踏",
+    "pinyin": "tà",
+    "meaning": {
+      "vi": "giẫm; đạp; bước lên",
+      "en": "to step on; to tread; to set foot on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业后，他带着梦想踏上了新的旅途。",
+      "pinyin": "Bìyè hòu, tā dàizhe mèngxiǎng tàshàng le xīn de lǚtú.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp, anh ấy mang theo ước mơ bước vào hành trình mới.",
+        "en": "After graduating, he embarked on a new journey with his dreams."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3916",
+    "hanzi": "塌",
+    "pinyin": "tā",
+    "meaning": {
+      "vi": "sập; đổ; sụp xuống",
+      "en": "to collapse; to cave in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下了三天暴雨，院子后面的旧墙塌了。",
+      "pinyin": "Xià le sān tiān bàoyǔ, yuànzi hòumiàn de jiù qiáng tā le.",
+      "meaning": {
+        "vi": "Mưa lớn suốt ba ngày, bức tường cũ sau sân bị đổ rồi.",
+        "en": "After three days of heavy rain, the old wall behind the yard collapsed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3917",
+    "hanzi": "胎",
+    "pinyin": "tāi",
+    "meaning": {
+      "vi": "thai; lứa sinh; lốp xe",
+      "en": "fetus; litter; birth; tire"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "姐姐去年生了二胎，家里现在热闹极了。",
+      "pinyin": "Jiějie qùnián shēng le èrtāi, jiālǐ xiànzài rènao jíle.",
+      "meaning": {
+        "vi": "Chị gái năm ngoái sinh bé thứ hai, trong nhà giờ vui lắm.",
+        "en": "My older sister had her second child last year, and the house is lively now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3918",
+    "hanzi": "泰斗",
+    "pinyin": "tàidǒu",
+    "meaning": {
+      "vi": "cây đại thụ; bậc thầy uy tín hàng đầu",
+      "en": "leading authority; master (in a field)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老教授是我国医学界公认的泰斗。",
+      "pinyin": "Zhè wèi lǎo jiàoshòu shì wǒguó yīxuéjiè gōngrèn de tàidǒu.",
+      "meaning": {
+        "vi": "Vị giáo sư lớn tuổi này là cây đại thụ được công nhận trong giới y học nước tôi.",
+        "en": "This veteran professor is a recognized leading authority in our country's medical field."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3919",
+    "hanzi": "胎儿",
+    "pinyin": "tāi'ér",
+    "meaning": {
+      "vi": "thai nhi",
+      "en": "fetus"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "定期检查有助于了解胎儿的发育情况。",
+      "pinyin": "Dìngqī jiǎnchá yǒuzhù yú liǎojiě tāi'ér de fāyù qíngkuàng.",
+      "meaning": {
+        "vi": "Khám thai định kỳ giúp nắm được tình hình phát triển của thai nhi.",
+        "en": "Regular checkups help monitor the development of the fetus."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3920",
+    "hanzi": "太极",
+    "pinyin": "tàijí",
+    "meaning": {
+      "vi": "thái cực (võ thuật, triết học)",
+      "en": "tai chi; Supreme Ultimate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天早上都有不少老人在公园里练太极。",
+      "pinyin": "Měitiān zǎoshang dōu yǒu bùshǎo lǎorén zài gōngyuán lǐ liàn tàijí.",
+      "meaning": {
+        "vi": "Sáng nào cũng có không ít người lớn tuổi tập thái cực trong công viên.",
+        "en": "Every morning many elderly people practice tai chi in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3921",
+    "hanzi": "太平",
+    "pinyin": "tàipíng",
+    "meaning": {
+      "vi": "yên bình; thái bình",
+      "en": "peaceful; tranquil; safe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这几年村里一直风调雨顺，日子过得很太平。",
+      "pinyin": "Zhè jǐ nián cūnlǐ yìzhí fēngtiáo-yǔshùn, rìzi guò de hěn tàipíng.",
+      "meaning": {
+        "vi": "Mấy năm nay trong làng mưa thuận gió hòa, cuộc sống rất yên bình.",
+        "en": "Over the past few years the weather in the village has been favorable and life has been very peaceful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3922",
+    "hanzi": "态势",
+    "pinyin": "tàishì",
+    "meaning": {
+      "vi": "xu thế; thế trận; tình thế",
+      "en": "situation; momentum; posture"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "目前当地经济保持着良好的发展态势。",
+      "pinyin": "Mùqián dāngdì jīngjì bǎochízhe liánghǎo de fāzhǎn tàishì.",
+      "meaning": {
+        "vi": "Hiện nay kinh tế địa phương đang duy trì đà phát triển tốt.",
+        "en": "Currently the local economy is maintaining good development momentum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3923",
+    "hanzi": "坛",
+    "pinyin": "tán",
+    "meaning": {
+      "vi": "đàn tế; bục; giới (văn đàn, thể thao)",
+      "en": "altar; raised terrace; circles (literary, sports, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在文坛上发表了不少有影响力的作品。",
+      "pinyin": "Tā zài wéntán shàng fābiǎo le bùshǎo yǒu yǐngxiǎnglì de zuòpǐn.",
+      "meaning": {
+        "vi": "Ông ấy đã công bố nhiều tác phẩm có sức ảnh hưởng trong văn đàn.",
+        "en": "He has published many influential works in literary circles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3924",
+    "hanzi": "痰",
+    "pinyin": "tán",
+    "meaning": {
+      "vi": "đờm",
+      "en": "phlegm; sputum"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在公共场所不要随地吐痰。",
+      "pinyin": "Zài gōnggòng chǎngsuǒ bú yào suídì tǔ tán.",
+      "meaning": {
+        "vi": "Ở nơi công cộng không được khạc nhổ bừa bãi.",
+        "en": "Do not spit phlegm on the ground in public places."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3925",
+    "hanzi": "炭",
+    "pinyin": "tàn",
+    "meaning": {
+      "vi": "than; than củi",
+      "en": "charcoal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "用木炭烤出来的羊肉串味道特别香。",
+      "pinyin": "Yòng mùtàn kǎo chūlái de yángròuchuàn wèidào tèbié xiāng.",
+      "meaning": {
+        "vi": "Xiên thịt cừu nướng bằng than củi có hương vị đặc biệt thơm.",
+        "en": "Lamb skewers grilled over charcoal taste especially fragrant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3926",
+    "hanzi": "探",
+    "pinyin": "tàn",
+    "meaning": {
+      "vi": "thăm dò; thò ra; thăm hỏi",
+      "en": "to probe; to explore; to stretch out; to visit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小朋友好奇地从门后探出头来。",
+      "pinyin": "Xiǎopéngyou hàoqí de cóng mén hòu tànchū tóu lái.",
+      "meaning": {
+        "vi": "Em bé tò mò thò đầu ra từ phía sau cánh cửa.",
+        "en": "The little child curiously poked their head out from behind the door."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3927",
+    "hanzi": "贪",
+    "pinyin": "tān",
+    "meaning": {
+      "vi": "tham lam; ham muốn quá mức",
+      "en": "greedy; corrupt; to be overly fond of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做生意要诚实守信，不能太贪。",
+      "pinyin": "Zuò shēngyi yào chéngshí shǒuxìn, bù néng tài tān.",
+      "meaning": {
+        "vi": "Làm ăn phải thành thật giữ chữ tín, không thể quá tham lam.",
+        "en": "In business you must be honest and trustworthy, not too greedy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3928",
+    "hanzi": "摊",
+    "pinyin": "tān",
+    "meaning": {
+      "vi": "trải ra; quầy hàng, sạp hàng",
+      "en": "to spread out; stall; vendor stand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他把地图摊在桌子上，仔细找路线。",
+      "pinyin": "Tā bǎ dìtú tānzài zhuōzi shàng, zǐxì zhǎo lùxiàn.",
+      "meaning": {
+        "vi": "Anh ấy trải tấm bản đồ lên bàn, cẩn thận tìm đường đi.",
+        "en": "He spread the map out on the table and carefully looked for the route."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3929",
+    "hanzi": "瘫",
+    "pinyin": "tān",
+    "meaning": {
+      "vi": "bị liệt; rũ xuống",
+      "en": "to be paralyzed; to slump limply"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "跑完马拉松后，他累得直接瘫在了地上。",
+      "pinyin": "Pǎowán mǎlāsōng hòu, tā lèi de zhíjiē tānzài le dìshàng.",
+      "meaning": {
+        "vi": "Chạy xong marathon, anh ấy mệt đến mức ngã rũ thẳng xuống đất.",
+        "en": "After finishing the marathon, he was so exhausted that he slumped straight onto the ground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3930",
+    "hanzi": "坦白",
+    "pinyin": "tǎnbái",
+    "meaning": {
+      "vi": "thẳng thắn; thú nhận",
+      "en": "frank; candid; to confess"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坦白说，我还没想好要不要接受这份工作。",
+      "pinyin": "Tǎnbái shuō, wǒ hái méi xiǎnghǎo yào bu yào jiēshòu zhè fèn gōngzuò.",
+      "meaning": {
+        "vi": "Nói thẳng nhé, tôi vẫn chưa nghĩ kỹ xem có nhận công việc này không.",
+        "en": "To be honest, I have not decided yet whether to accept this job."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3931",
+    "hanzi": "探测",
+    "pinyin": "tàncè",
+    "meaning": {
+      "vi": "thăm dò; dò tìm; đo đạc",
+      "en": "to probe; to detect; to explore"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科学家利用探测器了解火星表面的情况。",
+      "pinyin": "Kēxuéjiā lìyòng tàncèqì liǎojiě Huǒxīng biǎomiàn de qíngkuàng.",
+      "meaning": {
+        "vi": "Các nhà khoa học dùng tàu thăm dò để tìm hiểu bề mặt sao Hỏa.",
+        "en": "Scientists use probes to study the surface conditions of Mars."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3932",
+    "hanzi": "坦诚",
+    "pinyin": "tǎnchéng",
+    "meaning": {
+      "vi": "chân thành; cởi mở thẳng thắn",
+      "en": "candid; sincere; open and honest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过一次坦诚的沟通，他们终于消除了误会。",
+      "pinyin": "Jīngguò yí cì tǎnchéng de gōutōng, tāmen zhōngyú xiāochú le wùhuì.",
+      "meaning": {
+        "vi": "Sau một lần trao đổi thẳng thắn, họ cuối cùng đã xóa bỏ hiểu lầm.",
+        "en": "After a candid conversation, they finally cleared up the misunderstanding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3933",
+    "hanzi": "贪吃",
+    "pinyin": "tānchī",
+    "meaning": {
+      "vi": "ham ăn; háu ăn",
+      "en": "gluttonous; greedy for food"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这只小狗特别贪吃，闻到肉味就跑过来了。",
+      "pinyin": "Zhè zhī xiǎogǒu tèbié tānchī, wéndào ròuwèi jiù pǎo guòlái le.",
+      "meaning": {
+        "vi": "Chú chó con này rất ham ăn, ngửi thấy mùi thịt là chạy tới ngay.",
+        "en": "This puppy is really greedy for food and runs over as soon as it smells meat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3934",
+    "hanzi": "堂",
+    "pinyin": "táng",
+    "meaning": {
+      "vi": "gian phòng lớn; (anh em) họ bên nội; tiết (học)",
+      "en": "main hall; paternal cousin; (measure word) class/session"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天上午我们有一堂非常重要的数学课。",
+      "pinyin": "Jīntiān shàngwǔ wǒmen yǒu yì táng fēicháng zhòngyào de shùxué kè.",
+      "meaning": {
+        "vi": "Sáng nay chúng tôi có một tiết toán rất quan trọng.",
+        "en": "This morning we have a very important math class."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3935",
+    "hanzi": "淌",
+    "pinyin": "tǎng",
+    "meaning": {
+      "vi": "chảy ròng ròng (chất lỏng)",
+      "en": "to trickle; to drip; to flow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气太热了，他的汗水顺着脸颊直往下淌。",
+      "pinyin": "Tiānqì tài rè le, tā de hànshuǐ shùnzhe liǎnjiá zhí wǎng xià tǎng.",
+      "meaning": {
+        "vi": "Trời nóng quá, mồ hôi anh ấy chảy ròng ròng dọc theo má.",
+        "en": "It was so hot that sweat streamed straight down his cheeks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3936",
+    "hanzi": "糖尿病",
+    "pinyin": "tángniàobìng",
+    "meaning": {
+      "vi": "bệnh tiểu đường",
+      "en": "diabetes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "患有糖尿病的人平时要少吃甜食。",
+      "pinyin": "Huànyǒu tángniàobìng de rén píngshí yào shǎo chī tiánshí.",
+      "meaning": {
+        "vi": "Người mắc bệnh tiểu đường ngày thường cần ăn ít đồ ngọt.",
+        "en": "People with diabetes should usually eat fewer sweets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3937",
+    "hanzi": "倘若",
+    "pinyin": "tǎngruò",
+    "meaning": {
+      "vi": "nếu như; giả sử",
+      "en": "if; supposing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "倘若明天下雨，运动会就推迟到下周。",
+      "pinyin": "Tǎngruò míngtiān xiàyǔ, yùndònghuì jiù tuīchí dào xià zhōu.",
+      "meaning": {
+        "vi": "Nếu ngày mai trời mưa thì hội thao sẽ hoãn sang tuần sau.",
+        "en": "If it rains tomorrow, the sports meet will be postponed until next week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3938",
+    "hanzi": "瘫痪",
+    "pinyin": "tānhuàn",
+    "meaning": {
+      "vi": "tê liệt; bại liệt",
+      "en": "to be paralyzed; to come to a standstill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一场大雪导致全市的交通几乎瘫痪。",
+      "pinyin": "Yì chǎng dàxuě dǎozhì quánshì de jiāotōng jīhū tānhuàn.",
+      "meaning": {
+        "vi": "Một trận tuyết lớn khiến giao thông toàn thành phố gần như tê liệt.",
+        "en": "A heavy snowfall nearly paralyzed traffic across the entire city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3939",
+    "hanzi": "谈及",
+    "pinyin": "tánjí",
+    "meaning": {
+      "vi": "đề cập đến; nhắc tới",
+      "en": "to mention; to touch upon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在采访中，他很少谈及自己的家庭生活。",
+      "pinyin": "Zài cǎifǎng zhōng, tā hěn shǎo tánjí zìjǐ de jiātíng shēnghuó.",
+      "meaning": {
+        "vi": "Trong buổi phỏng vấn, anh ấy rất ít khi nhắc tới đời sống gia đình của mình.",
+        "en": "In interviews, he rarely mentions his family life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3940",
+    "hanzi": "探究",
+    "pinyin": "tànjiū",
+    "meaning": {
+      "vi": "tìm hiểu sâu; nghiên cứu truy tìm",
+      "en": "to explore in depth; to investigate thoroughly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师鼓励学生自己动手，探究科学原理。",
+      "pinyin": "Lǎoshī gǔlì xuésheng zìjǐ dòngshǒu, tànjiū kēxué yuánlǐ.",
+      "meaning": {
+        "vi": "Giáo viên khuyến khích học sinh tự tay thực hành để tìm hiểu sâu nguyên lý khoa học.",
+        "en": "The teacher encourages students to try things hands-on and explore scientific principles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3941",
+    "hanzi": "坦克",
+    "pinyin": "tǎnkè",
+    "meaning": {
+      "vi": "xe tăng",
+      "en": "tank (military vehicle)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟最喜欢的玩具就是那辆绿色的小坦克。",
+      "pinyin": "Dìdi zuì xǐhuan de wánjù jiùshì nà liàng lǜsè de xiǎo tǎnkè.",
+      "meaning": {
+        "vi": "Đồ chơi em trai thích nhất chính là chiếc xe tăng nhỏ màu xanh lá đó.",
+        "en": "My younger brother's favorite toy is that little green tank."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3942",
+    "hanzi": "贪婪",
+    "pinyin": "tānlán",
+    "meaning": {
+      "vi": "tham lam; tham vọng không đáy",
+      "en": "greedy; avaricious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "故事里的那个财主非常贪婪，总想得到更多金子。",
+      "pinyin": "Gùshi lǐ de nàge cáizhǔ fēicháng tānlán, zǒng xiǎng dédào gèng duō jīnzi.",
+      "meaning": {
+        "vi": "Tên địa chủ trong câu chuyện rất tham lam, lúc nào cũng muốn có thêm vàng.",
+        "en": "The wealthy landlord in the story was very greedy and always wanted more gold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3943",
+    "hanzi": "叹气",
+    "pinyin": "tànqì",
+    "meaning": {
+      "vi": "thở dài",
+      "en": "to sigh"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "看到考试成绩后，他无奈地叹气了。",
+      "pinyin": "Kàndào kǎoshì chéngjì hòu, tā wúnài de tànqì le.",
+      "meaning": {
+        "vi": "Nhìn thấy điểm thi xong, anh ấy bất lực thở dài.",
+        "en": "After seeing his exam score, he sighed helplessly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3944",
+    "hanzi": "探亲",
+    "pinyin": "tànqīn",
+    "meaning": {
+      "vi": "thăm người thân",
+      "en": "to visit relatives"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年春节，我们全家准备回南方探亲。",
+      "pinyin": "Jīnnián chūnjié, wǒmen quánjiā zhǔnbèi huí nánfāng tànqīn.",
+      "meaning": {
+        "vi": "Tết năm nay, cả nhà chúng tôi dự định về miền Nam thăm họ hàng.",
+        "en": "This Spring Festival, our whole family plans to go back south to visit relatives."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3945",
+    "hanzi": "探求",
+    "pinyin": "tànqiú",
+    "meaning": {
+      "vi": "tìm kiếm; truy cầu",
+      "en": "to seek; to pursue (truth, answers)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们一直致力于探求解决环境污染的新办法。",
+      "pinyin": "Tāmen yìzhí zhìlì yú tànqiú jiějué huánjìng wūrǎn de xīn bànfǎ.",
+      "meaning": {
+        "vi": "Họ luôn nỗ lực tìm kiếm phương pháp mới để giải quyết ô nhiễm môi trường.",
+        "en": "They have long been dedicated to seeking new ways to solve environmental pollution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3946",
+    "hanzi": "坦然",
+    "pinyin": "tǎnrán",
+    "meaning": {
+      "vi": "bình thản; thanh thản; điềm nhiên",
+      "en": "calm; composed; untroubled"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要尽力了，无论结果如何，我们都可以坦然面对。",
+      "pinyin": "Zhǐyào jìnlì le, wúlùn jiéguǒ rúhé, wǒmen dōu kěyǐ tǎnrán miànduì.",
+      "meaning": {
+        "vi": "Chỉ cần đã cố gắng hết sức thì dù kết quả thế nào, chúng ta cũng có thể bình thản đón nhận.",
+        "en": "As long as we do our best, we can calmly face whatever the result may be."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3947",
+    "hanzi": "坦率",
+    "pinyin": "tǎnshuài",
+    "meaning": {
+      "vi": "thẳng thắn; bộc trực",
+      "en": "frank; straightforward; outspoken"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他性格很坦率，有什么想法都会直接说出来。",
+      "pinyin": "Tā xìnggé hěn tǎnshuài, yǒu shénme xiǎngfǎ dōu huì zhíjiē shuō chūlái.",
+      "meaning": {
+        "vi": "Tính anh ấy rất thẳng thắn, có suy nghĩ gì đều nói thẳng ra.",
+        "en": "He has a very frank personality and says whatever he thinks directly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3948",
+    "hanzi": "探望",
+    "pinyin": "tànwàng",
+    "meaning": {
+      "vi": "thăm hỏi (người ốm, người thân)",
+      "en": "to visit (someone sick or a loved one)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我们买了一些水果去医院探望老师。",
+      "pinyin": "Zhōumò wǒmen mǎi le yìxiē shuǐguǒ qù yīyuàn tànwàng lǎoshī.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi mua ít hoa quả đến bệnh viện thăm cô giáo.",
+        "en": "Over the weekend we bought some fruit and went to the hospital to visit our teacher."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3949",
+    "hanzi": "贪污",
+    "pinyin": "tānwū",
+    "meaning": {
+      "vi": "tham ô; biển thủ công quỹ",
+      "en": "to embezzle; corruption"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那名官员因为贪污公款被判刑了。",
+      "pinyin": "Nà míng guānyuán yīnwèi tānwū gōngkuǎn bèi pànxíng le.",
+      "meaning": {
+        "vi": "Viên quan chức đó bị kết án vì tham ô công quỹ.",
+        "en": "That official was sentenced for embezzling public funds."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3950",
+    "hanzi": "探险",
+    "pinyin": "tànxiǎn",
+    "meaning": {
+      "vi": "thám hiểm",
+      "en": "to explore; expedition; adventure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "去年夏天，他跟着一支探险队去了西北沙漠。",
+      "pinyin": "Qùnián xiàtiān, tā gēnzhe yì zhī tànxiǎnduì qù le xīběi shāmò.",
+      "meaning": {
+        "vi": "Mùa hè năm ngoái, anh ấy đi theo một đoàn thám hiểm tới sa mạc tây bắc.",
+        "en": "Last summer he went with an expedition team to the northwestern desert."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_5451",
+    "hanzi": "着实",
+    "pinyin": "zhuóshí",
+    "meaning": {
+      "vi": "thật sự; quả thực",
+      "en": "really; indeed; truly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他突然推门进来，着实把我吓了一跳。",
+      "pinyin": "Tā tūrán tuīmén jìnlái, zhuóshí bǎ wǒ xià le yí tiào.",
+      "meaning": {
+        "vi": "Anh ấy bất ngờ đẩy cửa bước vào, quả thực làm tôi giật mình.",
+        "en": "He suddenly pushed the door open and really gave me a start."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5452",
+    "hanzi": "着手",
+    "pinyin": "zhuóshǒu",
+    "meaning": {
+      "vi": "bắt tay vào; khởi sự làm",
+      "en": "to set about; to start working on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "团队已经着手准备下个月的展览。",
+      "pinyin": "Tuánduì yǐjīng zhuóshǒu zhǔnbèi xià gè yuè de zhǎnlǎn.",
+      "meaning": {
+        "vi": "Đội ngũ đã bắt tay vào chuẩn bị cho buổi triển lãm tháng sau.",
+        "en": "The team has already started preparing for next month's exhibition."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5453",
+    "hanzi": "着想",
+    "pinyin": "zhuóxiǎng",
+    "meaning": {
+      "vi": "nghĩ cho (ai); tính đến lợi ích của",
+      "en": "to consider (someone's interests); to be thoughtful of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母做的很多决定都是为孩子着想。",
+      "pinyin": "Fùmǔ zuò de hěn duō juédìng dōu shì wèi háizi zhuóxiǎng.",
+      "meaning": {
+        "vi": "Rất nhiều quyết định của cha mẹ đều là nghĩ cho con cái.",
+        "en": "Many decisions parents make are out of consideration for their children."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5454",
+    "hanzi": "着眼",
+    "pinyin": "zhuóyǎn",
+    "meaning": {
+      "vi": "hướng tới; tập trung vào; nhìn vào",
+      "en": "to focus on; to have one's eye on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "制定城市规划时必须着眼未来。",
+      "pinyin": "Zhìdìng chéngshì guīhuà shí bìxū zhuóyǎn wèilái.",
+      "meaning": {
+        "vi": "Khi lập quy hoạch đô thị nhất định phải hướng tới tương lai.",
+        "en": "When making urban plans, one must focus on the future."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5455",
+    "hanzi": "卓越",
+    "pinyin": "zhuóyuè",
+    "meaning": {
+      "vi": "xuất sắc; vượt trội; kiệt xuất",
+      "en": "outstanding; remarkable; distinguished"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在医学研究领域取得了卓越的成就。",
+      "pinyin": "Tā zài yīxué yánjiū lǐngyù qǔdé le zhuóyuè de chéngjiù.",
+      "meaning": {
+        "vi": "Ông ấy đã đạt được những thành tựu xuất sắc trong lĩnh vực nghiên cứu y học.",
+        "en": "He has made outstanding achievements in the field of medical research."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5456",
+    "hanzi": "着重",
+    "pinyin": "zhuózhòng",
+    "meaning": {
+      "vi": "nhấn mạnh; coi trọng; tập trung vào",
+      "en": "to emphasize; to stress; to put emphasis on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师在课上着重强调了几个容易出错的地方。",
+      "pinyin": "Lǎoshī zài kè shang zhuózhòng qiángdiào le jǐ gè róngyì chūcuò de dìfang.",
+      "meaning": {
+        "vi": "Trên lớp, thầy giáo nhấn mạnh vài chỗ dễ mắc lỗi.",
+        "en": "In class, the teacher emphasized several places where mistakes easily occur."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5457",
+    "hanzi": "茁壮",
+    "pinyin": "zhuózhuàng",
+    "meaning": {
+      "vi": "khỏe mạnh; cứng cáp; phát triển tốt",
+      "en": "sturdy; thriving; growing vigorously"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "春天的雨水让院子里的小树苗茁壮成长。",
+      "pinyin": "Chūntiān de yǔshuǐ ràng yuànzi li de xiǎo shùmiáo zhuózhuàng chéngzhǎng.",
+      "meaning": {
+        "vi": "Mưa xuân giúp những cây con ngoài sân lớn lên khỏe mạnh.",
+        "en": "The spring rain helps the young saplings in the yard grow sturdily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5458",
+    "hanzi": "主权",
+    "pinyin": "zhǔquán",
+    "meaning": {
+      "vi": "chủ quyền (quốc gia)",
+      "en": "sovereignty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个国家都应当尊重别国的主权。",
+      "pinyin": "Měi gè guójiā dōu yīngdāng zūnzhòng biéguó de zhǔquán.",
+      "meaning": {
+        "vi": "Mỗi quốc gia đều nên tôn trọng chủ quyền của nước khác.",
+        "en": "Every country should respect the sovereignty of other nations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5459",
+    "hanzi": "主人公",
+    "pinyin": "zhǔréngōng",
+    "meaning": {
+      "vi": "nhân vật chính",
+      "en": "protagonist; main character"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本小说的主人公是一位勇敢的年轻医生。",
+      "pinyin": "Zhè běn xiǎoshuō de zhǔréngōng shì yí wèi yǒnggǎn de niánqīng yīshēng.",
+      "meaning": {
+        "vi": "Nhân vật chính của cuốn tiểu thuyết này là một bác sĩ trẻ dũng cảm.",
+        "en": "The protagonist of this novel is a brave young doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5460",
+    "hanzi": "诸如此类",
+    "pinyin": "zhūrú-cǐlèi",
+    "meaning": {
+      "vi": "những điều đại loại như vậy; vân vân",
+      "en": "and so on; things like that; such as this"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "迟到、忘记带文件，诸如此类的小问题要尽快解决。",
+      "pinyin": "Chídào, wàngjì dài wénjiàn, zhūrú-cǐlèi de xiǎo wèntí yào jǐnkuài jiějué.",
+      "meaning": {
+        "vi": "Đi muộn, quên mang tài liệu, những vấn đề nhỏ đại loại như vậy cần giải quyết sớm.",
+        "en": "Being late, forgetting documents, and similar small problems need to be resolved quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5461",
+    "hanzi": "注射",
+    "pinyin": "zhùshè",
+    "meaning": {
+      "vi": "tiêm; chích",
+      "en": "to inject; injection"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "护士温柔地给小朋友注射了疫苗。",
+      "pinyin": "Hùshi wēnróu de gěi xiǎopéngyou zhùshè le yìmiáo.",
+      "meaning": {
+        "vi": "Cô y tá nhẹ nhàng tiêm vắc-xin cho em bé.",
+        "en": "The nurse gently injected the vaccine into the child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5462",
+    "hanzi": "注视",
+    "pinyin": "zhùshì",
+    "meaning": {
+      "vi": "chăm chú nhìn; dõi theo",
+      "en": "to gaze at; to watch attentively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她安静地坐在窗边，注视着外面的大雨。",
+      "pinyin": "Tā ānjìng de zuò zài chuāngbiān, zhùshìzhe wàimian de dàyǔ.",
+      "meaning": {
+        "vi": "Cô ấy lặng lẽ ngồi bên cửa sổ, chăm chú nhìn cơn mưa lớn bên ngoài.",
+        "en": "She sat quietly by the window, gazing at the heavy rain outside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5463",
+    "hanzi": "注释",
+    "pinyin": "zhùshì",
+    "meaning": {
+      "vi": "chú thích; lời giải thích kèm theo",
+      "en": "annotation; note; commentary; to annotate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本古诗集每一页都有详细的注释。",
+      "pinyin": "Zhè běn gǔshījí měi yí yè dōu yǒu xiángxì de zhùshì.",
+      "meaning": {
+        "vi": "Tập thơ cổ này trang nào cũng có chú thích chi tiết.",
+        "en": "Every page of this classical poetry collection has detailed annotations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5464",
+    "hanzi": "主体",
+    "pinyin": "zhǔtǐ",
+    "meaning": {
+      "vi": "chủ thể; phần chính",
+      "en": "main body; subject; principal part"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这栋楼的主体工程已经顺利完成了。",
+      "pinyin": "Zhè dòng lóu de zhǔtǐ gōngchéng yǐjīng shùnlì wánchéng le.",
+      "meaning": {
+        "vi": "Phần công trình chính của tòa nhà này đã hoàn thành thuận lợi.",
+        "en": "The main structural work of this building has been smoothly completed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5465",
+    "hanzi": "主题曲",
+    "pinyin": "zhǔtíqǔ",
+    "meaning": {
+      "vi": "bài hát chủ đề",
+      "en": "theme song"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那部动画电影的主题曲非常动听。",
+      "pinyin": "Nà bù dònghuà diànyǐng de zhǔtíqǔ fēicháng dòngtīng.",
+      "meaning": {
+        "vi": "Bài hát chủ đề của bộ phim hoạt hình đó rất hay.",
+        "en": "The theme song of that animated movie is very pleasant to listen to."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5466",
+    "hanzi": "嘱托",
+    "pinyin": "zhǔtuō",
+    "meaning": {
+      "vi": "gửi gắm; dặn dò, nhờ cậy (trang trọng)",
+      "en": "to entrust; to urge solemnly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一直牢记着老校长当年的嘱托。",
+      "pinyin": "Tā yìzhí láojìzhe lǎo xiàozhǎng dāngnián de zhǔtuō.",
+      "meaning": {
+        "vi": "Anh ấy luôn ghi nhớ lời gửi gắm năm xưa của thầy hiệu trưởng cũ.",
+        "en": "He has always kept in mind what the former principal entrusted to him back then."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5467",
+    "hanzi": "助威",
+    "pinyin": "zhùwēi",
+    "meaning": {
+      "vi": "cổ vũ; tiếp sức tinh thần",
+      "en": "to cheer for; to boost morale"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末大家都去操场为班里的球队助威。",
+      "pinyin": "Zhōumò dàjiā dōu qù cāochǎng wèi bānli de qiúduì zhùwēi.",
+      "meaning": {
+        "vi": "Cuối tuần mọi người đều ra sân cổ vũ cho đội bóng của lớp.",
+        "en": "On the weekend, everyone went to the field to cheer for the class team."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5468",
+    "hanzi": "诸位",
+    "pinyin": "zhūwèi",
+    "meaning": {
+      "vi": "quý vị; các vị (lịch sự, trang trọng)",
+      "en": "everyone; ladies and gentlemen (polite/formal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "感谢诸位今天抽出时间来参加发布会。",
+      "pinyin": "Gǎnxiè zhūwèi jīntiān chōuchū shíjiān lái cānjiā fābùhuì.",
+      "meaning": {
+        "vi": "Cảm ơn quý vị hôm nay đã dành thời gian đến dự buổi họp báo.",
+        "en": "Thank you all for taking the time to attend today's press conference."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5469",
+    "hanzi": "注销",
+    "pinyin": "zhùxiāo",
+    "meaning": {
+      "vi": "hủy bỏ; xóa đăng ký (tài khoản, giấy phép)",
+      "en": "to cancel; to deregister; to deactivate (an account or license)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个旧手机号不用了，我打算去注销。",
+      "pinyin": "Zhè ge jiù shǒujīhào bú yòng le, wǒ dǎsuàn qù zhùxiāo.",
+      "meaning": {
+        "vi": "Số điện thoại cũ này không dùng nữa, tôi định đi hủy.",
+        "en": "I don't use this old phone number anymore, so I plan to cancel it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5470",
+    "hanzi": "蛀牙",
+    "pinyin": "zhùyá",
+    "meaning": {
+      "vi": "răng sâu; lỗ sâu răng",
+      "en": "cavity; decayed tooth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "睡前不刷牙，很容易长蛀牙。",
+      "pinyin": "Shuìqián bù shuāyá, hěn róngyì zhǎng zhùyá.",
+      "meaning": {
+        "vi": "Không đánh răng trước khi ngủ thì rất dễ bị sâu răng.",
+        "en": "If you don't brush your teeth before bed, it's easy to get cavities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5471",
+    "hanzi": "主页",
+    "pinyin": "zhǔyè",
+    "meaning": {
+      "vi": "trang chủ (trang web, ứng dụng)",
+      "en": "homepage (of a website or app)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "点击左上角的图标就能返回网站主页。",
+      "pinyin": "Diǎnjī zuǒshàngjiǎo de túbiāo jiù néng fǎnhuí wǎngzhàn zhǔyè.",
+      "meaning": {
+        "vi": "Bấm vào biểu tượng ở góc trên bên trái là có thể quay về trang chủ.",
+        "en": "Click the icon in the top-left corner to return to the website homepage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5472",
+    "hanzi": "逐一",
+    "pinyin": "zhúyī",
+    "meaning": {
+      "vi": "lần lượt; từng cái một",
+      "en": "one by one; individually"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生耐心地逐一回答了病人的问题。",
+      "pinyin": "Yīshēng nàixīn de zhúyī huídá le bìngrén de wèntí.",
+      "meaning": {
+        "vi": "Bác sĩ kiên nhẫn trả lời từng câu hỏi một của bệnh nhân.",
+        "en": "The doctor patiently answered the patient's questions one by one."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5473",
+    "hanzi": "主义",
+    "pinyin": "zhǔyì",
+    "meaning": {
+      "vi": "chủ nghĩa (hệ tư tưởng, học thuyết)",
+      "en": "-ism; doctrine; ideology"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部作品反映了十九世纪的现实主义风格。",
+      "pinyin": "Zhè bù zuòpǐn fǎnyìng le shíjiǔ shìjì de xiànshí zhǔyì fēnggé.",
+      "meaning": {
+        "vi": "Tác phẩm này phản ánh phong cách hiện thực chủ nghĩa của thế kỷ mười chín.",
+        "en": "This work reflects the realist style of the nineteenth century."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5474",
+    "hanzi": "主宰",
+    "pinyin": "zhǔzǎi",
+    "meaning": {
+      "vi": "chi phối; làm chủ; đấng chi phối",
+      "en": "to dominate; to control; master"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该努力用理性去主宰自己的情绪。",
+      "pinyin": "Wǒmen yīnggāi nǔlì yòng lǐxìng qù zhǔzǎi zìjǐ de qíngxù.",
+      "meaning": {
+        "vi": "Chúng ta nên cố gắng dùng lý trí để làm chủ cảm xúc của mình.",
+        "en": "We should try to use reason to govern our own emotions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5475",
+    "hanzi": "铸造",
+    "pinyin": "zhùzào",
+    "meaning": {
+      "vi": "đúc (kim loại); tạo dựng (thương hiệu, phẩm chất)",
+      "en": "to cast (metal); to forge; to build"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆里展出一口几百年前铸造的大钟。",
+      "pinyin": "Bówùguǎn li zhǎnchū yì kǒu jǐ bǎi nián qián zhùzào de dàzhōng.",
+      "meaning": {
+        "vi": "Trong bảo tàng trưng bày một chiếc chuông lớn được đúc từ vài trăm năm trước.",
+        "en": "The museum displays a large bell cast several hundred years ago."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5476",
+    "hanzi": "驻扎",
+    "pinyin": "zhùzhā",
+    "meaning": {
+      "vi": "đóng quân; đồn trú",
+      "en": "to be stationed; to be garrisoned"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那支部队常年驻扎在高山边境。",
+      "pinyin": "Nà zhī bùduì chángnián zhùzhā zài gāoshān biānjìng.",
+      "meaning": {
+        "vi": "Đơn vị đó quanh năm đóng quân ở vùng biên giới núi cao.",
+        "en": "That troop unit is stationed year-round in the high mountain border area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5477",
+    "hanzi": "柱子",
+    "pinyin": "zhùzi",
+    "meaning": {
+      "vi": "cột; trụ",
+      "en": "pillar; column; post"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大厅中间立着四根很高的石柱子。",
+      "pinyin": "Dàtīng zhōngjiān lìzhe sì gēn hěn gāo de shí zhùzi.",
+      "meaning": {
+        "vi": "Giữa đại sảnh dựng bốn cây cột đá rất cao.",
+        "en": "Four tall stone pillars stand in the middle of the hall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5478",
+    "hanzi": "驻足",
+    "pinyin": "zhùzú",
+    "meaning": {
+      "vi": "dừng chân; đứng lại (ngắm nhìn)",
+      "en": "to stop; to pause (to look or admire)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路边的花海吸引了不少行人驻足观看。",
+      "pinyin": "Lùbiān de huāhǎi xīyǐn le bùshǎo xíngrén zhùzú guānkàn.",
+      "meaning": {
+        "vi": "Biển hoa bên đường thu hút nhiều người đi đường dừng chân ngắm nhìn.",
+        "en": "The sea of flowers by the road attracted many passersby to stop and watch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5479",
+    "hanzi": "籽",
+    "pinyin": "zǐ",
+    "meaning": {
+      "vi": "hạt (hạt giống, hạt trong quả)",
+      "en": "seed; kernel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈把切开的西瓜籽一颗颗挑了出来。",
+      "pinyin": "Māma bǎ qiēkāi de xīguāzǐ yì kē kē tiāo le chūlái.",
+      "meaning": {
+        "vi": "Mẹ nhặt từng hạt dưa hấu trong miếng dưa đã bổ ra.",
+        "en": "Mom picked out the seeds from the sliced watermelon one by one."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5480",
+    "hanzi": "兹",
+    "pinyin": "zī",
+    "meaning": {
+      "vi": "nay; đây (dùng trong văn bản trang trọng)",
+      "en": "hereby; now (formal, used in official notices)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "兹定于本周五上午九点召开部门会议。",
+      "pinyin": "Zī dìng yú běn zhōuwǔ shàngwǔ jiǔ diǎn zhàokāi bùmén huìyì.",
+      "meaning": {
+        "vi": "Nay ấn định tổ chức cuộc họp phòng ban vào lúc chín giờ sáng thứ Sáu tuần này.",
+        "en": "Notice is hereby given that a department meeting will be held this Friday at 9:00 a.m."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5481",
+    "hanzi": "自卑",
+    "pinyin": "zìbēi",
+    "meaning": {
+      "vi": "tự ti; mặc cảm",
+      "en": "feeling inferior; having low self-esteem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别因为一次失败就感到自卑，要相信自己。",
+      "pinyin": "Bié yīnwèi yí cì shībài jiù gǎndào zìbēi, yào xiāngxìn zìjǐ.",
+      "meaning": {
+        "vi": "Đừng chỉ vì một lần thất bại mà cảm thấy tự ti, hãy tin vào bản thân.",
+        "en": "Don't feel inferior because of one failure; believe in yourself."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5482",
+    "hanzi": "资本主义",
+    "pinyin": "zīběn zhǔyì",
+    "meaning": {
+      "vi": "chủ nghĩa tư bản",
+      "en": "capitalism"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "历史课上老师讲到了早期资本主义的发展。",
+      "pinyin": "Lìshǐ kè shang lǎoshī jiǎngdào le zǎoqī zīběn zhǔyì de fāzhǎn.",
+      "meaning": {
+        "vi": "Trong tiết lịch sử, thầy giáo đã giảng về sự phát triển của chủ nghĩa tư bản sơ kỳ.",
+        "en": "In history class, the teacher talked about the development of early capitalism."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5483",
+    "hanzi": "自称",
+    "pinyin": "zìchēng",
+    "meaning": {
+      "vi": "tự xưng; tự nhận là",
+      "en": "to call oneself; to claim to be"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在网上自称是专业摄影师，其实刚学半年。",
+      "pinyin": "Tā zài wǎngshang zìchēng shì zhuānyè shèyǐngshī, qíshí gāng xué bànnián.",
+      "meaning": {
+        "vi": "Trên mạng anh ta tự xưng là nhiếp ảnh gia chuyên nghiệp, thật ra mới học được nửa năm.",
+        "en": "He claims online to be a professional photographer, though he actually only started learning six months ago."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5484",
+    "hanzi": "子弹",
+    "pinyin": "zǐdàn",
+    "meaning": {
+      "vi": "đạn; viên đạn",
+      "en": "bullet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电影里的警察在地上发现了一颗子弹。",
+      "pinyin": "Diànyǐng li de jǐngchá zài dìshang fāxiàn le yì kē zǐdàn.",
+      "meaning": {
+        "vi": "Viên cảnh sát trong phim phát hiện một viên đạn trên mặt đất.",
+        "en": "The police officer in the movie found a bullet on the ground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5485",
+    "hanzi": "子弟",
+    "pinyin": "zǐdì",
+    "meaning": {
+      "vi": "con em; thế hệ trẻ (trong gia đình, tập thể)",
+      "en": "children; younger generation (of a family or group)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这所小学专门招收附近矿工的子弟。",
+      "pinyin": "Zhè suǒ xiǎoxué zhuānmén zhāoshōu fùjìn kuànggōng de zǐdì.",
+      "meaning": {
+        "vi": "Trường tiểu học này chuyên nhận con em của các công nhân mỏ gần đó.",
+        "en": "This primary school specifically enrolls children of nearby miners."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5486",
+    "hanzi": "自发",
+    "pinyin": "zìfā",
+    "meaning": {
+      "vi": "tự phát; tự giác nảy sinh",
+      "en": "spontaneous; on one's own initiative"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大雪过后，邻居们自发到门口扫雪。",
+      "pinyin": "Dàxuě guòhòu, línjūmen zìfā dào ménkǒu sǎoxuě.",
+      "meaning": {
+        "vi": "Sau trận tuyết lớn, hàng xóm tự phát ra trước cửa quét tuyết.",
+        "en": "After the heavy snow, the neighbors spontaneously went outside to shovel snow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5487",
+    "hanzi": "自费",
+    "pinyin": "zìfèi",
+    "meaning": {
+      "vi": "tự túc chi phí; tự trả tiền",
+      "en": "at one's own expense; self-funded"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "姐姐大学毕业后打算自费去日本留学。",
+      "pinyin": "Jiějie dàxué bìyè hòu dǎsuàn zìfèi qù Rìběn liúxué.",
+      "meaning": {
+        "vi": "Chị gái sau khi tốt nghiệp đại học dự định tự túc sang Nhật du học.",
+        "en": "After graduating from college, my older sister plans to study in Japan at her own expense."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5488",
+    "hanzi": "自负",
+    "pinyin": "zìfù",
+    "meaning": {
+      "vi": "tự chịu, tự đảm trách (chi phí, trách nhiệm); tự phụ, tự cao",
+      "en": "to bear (costs or responsibility) oneself; conceited"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果不按安全规定操作，一切后果自负。",
+      "pinyin": "Rúguǒ bú àn ānquán guīdìng cāozuò, yíqiè hòuguǒ zìfù.",
+      "meaning": {
+        "vi": "Nếu không thao tác theo quy định an toàn thì mọi hậu quả tự chịu.",
+        "en": "If you do not operate according to safety regulations, you bear all consequences yourself."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5489",
+    "hanzi": "字迹",
+    "pinyin": "zìjì",
+    "meaning": {
+      "vi": "nét chữ; chữ viết tay",
+      "en": "handwriting; written characters"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "信封上的字迹很工整，一眼就能认出来。",
+      "pinyin": "Xìnfēng shang de zìjì hěn gōngzhěng, yì yǎn jiù néng rèn chūlái.",
+      "meaning": {
+        "vi": "Nét chữ trên phong bì rất ngay ngắn, nhìn thoáng qua là nhận ra ngay.",
+        "en": "The handwriting on the envelope is very neat and recognizable at a glance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5490",
+    "hanzi": "自立",
+    "pinyin": "zìlì",
+    "meaning": {
+      "vi": "tự lập; tự đứng trên đôi chân của mình",
+      "en": "independent; self-supporting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人应该早点学会在经济上自立。",
+      "pinyin": "Niánqīngrén yīnggāi zǎodiǎn xuéhuì zài jīngjì shang zìlì.",
+      "meaning": {
+        "vi": "Người trẻ nên sớm học cách tự lập về kinh tế.",
+        "en": "Young people should learn to be financially independent early."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5491",
+    "hanzi": "自理",
+    "pinyin": "zìlǐ",
+    "meaning": {
+      "vi": "tự lo liệu (sinh hoạt, chi phí); tự chăm sóc bản thân",
+      "en": "to take care of oneself; to manage on one's own"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷虽然八十岁了，但生活完全能够自理。",
+      "pinyin": "Yéye suīrán bāshí suì le, dàn shēnghuó wánquán nénggòu zìlǐ.",
+      "meaning": {
+        "vi": "Tuy ông nội đã tám mươi tuổi nhưng sinh hoạt hoàn toàn có thể tự lo.",
+        "en": "Although Grandpa is eighty years old, he can fully take care of his daily life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5492",
+    "hanzi": "资历",
+    "pinyin": "zīlì",
+    "meaning": {
+      "vi": "thâm niên; kinh nghiệm và lý lịch nghề nghiệp",
+      "en": "qualifications and seniority; length of service"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "申请这个经理职位需要五年以上的工作资历。",
+      "pinyin": "Shēnqǐng zhè ge jīnglǐ zhíwèi xūyào wǔ nián yǐshàng de gōngzuò zīlì.",
+      "meaning": {
+        "vi": "Ứng tuyển vị trí quản lý này cần ít nhất năm năm thâm niên làm việc.",
+        "en": "Applying for this manager position requires more than five years of work seniority."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5493",
+    "hanzi": "自力更生",
+    "pinyin": "zìlì-gēngshēng",
+    "meaning": {
+      "vi": "tự lực cánh sinh; tự lực tự cường",
+      "en": "self-reliance; relying on one's own efforts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "村民们靠自力更生修好了进村的新路。",
+      "pinyin": "Cūnmínmen kào zìlì-gēngshēng xiūhǎo le jìncūn de xīnlù.",
+      "meaning": {
+        "vi": "Dân làng nhờ tự lực cánh sinh đã làm xong con đường mới vào làng.",
+        "en": "The villagers relied on self-reliance to finish building the new road into the village."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5494",
+    "hanzi": "自满",
+    "pinyin": "zìmǎn",
+    "meaning": {
+      "vi": "tự mãn; hài lòng quá sớm",
+      "en": "complacent; self-satisfied"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "取得了好成绩也不能骄傲自满。",
+      "pinyin": "Qǔdé le hǎo chéngjì yě bù néng jiāo'ào zìmǎn.",
+      "meaning": {
+        "vi": "Dù đạt được thành tích tốt cũng không được kiêu ngạo tự mãn.",
+        "en": "Even after achieving good results, you must not become arrogant and complacent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5495",
+    "hanzi": "自强不息",
+    "pinyin": "zìqiáng-bùxī",
+    "meaning": {
+      "vi": "tự cường không ngừng; không ngừng vươn lên",
+      "en": "to strive unceasingly for self-improvement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他自强不息的精神深深打动了身边的朋友。",
+      "pinyin": "Tā zìqiáng-bùxī de jīngshén shēnshēn dǎdòng le shēnbiān de péngyou.",
+      "meaning": {
+        "vi": "Tinh thần không ngừng vươn lên của anh ấy khiến bạn bè xung quanh vô cùng cảm động.",
+        "en": "His spirit of relentless self-improvement deeply moved the friends around him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5496",
+    "hanzi": "自然而然",
+    "pinyin": "zìrán'érrán",
+    "meaning": {
+      "vi": "một cách tự nhiên; tự khắc như thế",
+      "en": "naturally; spontaneously; as a matter of course"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多听多说，语感自然而然就会提高。",
+      "pinyin": "Duō tīng duō shuō, yǔgǎn zìrán'érrán jiù huì tígāo.",
+      "meaning": {
+        "vi": "Nghe nhiều nói nhiều, cảm giác ngôn ngữ sẽ tự khắc được nâng cao.",
+        "en": "If you listen and speak more, your feel for the language will improve naturally."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5497",
+    "hanzi": "自然界",
+    "pinyin": "zìránjiè",
+    "meaning": {
+      "vi": "giới tự nhiên; thế giới tự nhiên",
+      "en": "nature; the natural world"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "自然界中有很多神奇的现象值得探索。",
+      "pinyin": "Zìránjiè zhōng yǒu hěn duō shénqí de xiànxiàng zhídé tànsuǒ.",
+      "meaning": {
+        "vi": "Trong giới tự nhiên có rất nhiều hiện tượng kỳ diệu đáng để khám phá.",
+        "en": "There are many wondrous phenomena in nature worth exploring."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5498",
+    "hanzi": "自如",
+    "pinyin": "zìrú",
+    "meaning": {
+      "vi": "tự nhiên; thành thạo; thoải mái dễ dàng",
+      "en": "freely; smoothly; with ease"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过长期练习，她已经能运用自如了。",
+      "pinyin": "Jīngguò chángqī liànxí, tā yǐjīng néng yùnyòng zìrú le.",
+      "meaning": {
+        "vi": "Sau thời gian dài luyện tập, cô ấy đã có thể vận dụng thành thạo rồi.",
+        "en": "After long-term practice, she can now use it with ease."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5499",
+    "hanzi": "滋润",
+    "pinyin": "zīrùn",
+    "meaning": {
+      "vi": "ẩm mượt; dưỡng ẩm; thoải mái sung túc",
+      "en": "moist; supple; to moisten; to nourish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋天气候干燥，记得涂一点护手霜滋润皮肤。",
+      "pinyin": "Qiūtiān qìhòu gānzào, jìde tú yìdiǎn hùshǒushuāng zīrùn pífū.",
+      "meaning": {
+        "vi": "Mùa thu khí hậu khô hanh, nhớ thoa chút kem dưỡng da tay để giữ ẩm cho da.",
+        "en": "The weather is dry in autumn, so remember to apply some hand cream to moisturize your skin."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5500",
+    "hanzi": "资深",
+    "pinyin": "zīshēn",
+    "meaning": {
+      "vi": "thâm niên; kỳ cựu; giàu kinh nghiệm",
+      "en": "senior; veteran; highly experienced"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是一名在报社工作了二十年的资深编辑。",
+      "pinyin": "Tā shì yì míng zài bàoshè gōngzuò le èrshí nián de zīshēn biānjí.",
+      "meaning": {
+        "vi": "Ông ấy là một biên tập viên kỳ cựu đã làm việc hai mươi năm tại tòa soạn báo.",
+        "en": "He is a senior editor who has worked at the newspaper for twenty years."
+      }
+    }
+  }
+]

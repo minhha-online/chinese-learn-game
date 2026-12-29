@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3301",
+    "hanzi": "弃权",
+    "pinyin": "qìquán",
+    "meaning": {
+      "vi": "bỏ quyền; bỏ cuộc",
+      "en": "abstain; forfeit; give up one's right"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因受伤不得不选择弃权。",
+      "pinyin": "Tā yīn shòushāng bùdébù xuǎnzé qìquán.",
+      "meaning": {
+        "vi": "Anh ấy vì bị thương nên đành phải chọn bỏ cuộc.",
+        "en": "Due to an injury, he had no choice but to forfeit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3302",
+    "hanzi": "气色",
+    "pinyin": "qìsè",
+    "meaning": {
+      "vi": "sắc mặt; thần sắc",
+      "en": "complexion; look of health"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "休息几天后，你的气色好多了。",
+      "pinyin": "Xiūxi jǐ tiān hòu, nǐ de qìsè hǎo duō le.",
+      "meaning": {
+        "vi": "Sau vài ngày nghỉ ngơi, sắc mặt của bạn tốt hơn nhiều rồi.",
+        "en": "After resting for a few days, your complexion looks much better."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3303",
+    "hanzi": "歧视",
+    "pinyin": "qíshì",
+    "meaning": {
+      "vi": "phân biệt đối xử; kỳ thị",
+      "en": "discriminate against; discrimination"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们反对任何形式的性别歧视。",
+      "pinyin": "Wǒmen fǎnduì rènhé xíngshì de xìngbié qíshì.",
+      "meaning": {
+        "vi": "Chúng tôi phản đối mọi hình thức phân biệt đối xử về giới tính.",
+        "en": "We oppose any form of gender discrimination."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3304",
+    "hanzi": "气势",
+    "pinyin": "qìshì",
+    "meaning": {
+      "vi": "khí thế; uy thế",
+      "en": "momentum; imposing manner; grandeur"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那座高山非常雄伟，气势磅礴。",
+      "pinyin": "Nà zuò gāoshān fēicháng xióngwěi, qìshì pángbó.",
+      "meaning": {
+        "vi": "Ngọn núi cao đó vô cùng hùng vĩ, khí thế tráng lệ.",
+        "en": "That tall mountain is magnificent and imposing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3305",
+    "hanzi": "起诉",
+    "pinyin": "qǐsù",
+    "meaning": {
+      "vi": "khởi kiện; truy tố",
+      "en": "sue; file a lawsuit; prosecute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司决定向法院起诉违约的一方。",
+      "pinyin": "Gōngsī juédìng xiàng fǎyuàn qǐsù wéiyuē de yì fāng.",
+      "meaning": {
+        "vi": "Công ty quyết định khởi kiện bên vi phạm hợp đồng ra tòa án.",
+        "en": "The company decided to sue the breaching party in court."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3306",
+    "hanzi": "乞讨",
+    "pinyin": "qǐtǎo",
+    "meaning": {
+      "vi": "ăn xin",
+      "en": "beg for food or money"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "车站附近禁止强行乞讨。",
+      "pinyin": "Chēzhàn fùjìn jìnzhǐ qiángxíng qǐtǎo.",
+      "meaning": {
+        "vi": "Khu vực gần nhà ga nghiêm cấm hành vi cưỡng ép ăn xin.",
+        "en": "Aggressive begging is prohibited near the station."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3307",
+    "hanzi": "奇特",
+    "pinyin": "qítè",
+    "meaning": {
+      "vi": "kỳ lạ; đặc biệt",
+      "en": "peculiar; unique; strange"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座建筑的造型非常奇特。",
+      "pinyin": "Zhè zuò jiànzhù de zàoxíng fēicháng qítè.",
+      "meaning": {
+        "vi": "Kiểu dáng của tòa nhà này rất kỳ lạ và độc đáo.",
+        "en": "The design of this building is very peculiar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3308",
+    "hanzi": "企图",
+    "pinyin": "qǐtú",
+    "meaning": {
+      "vi": "mưu đồ; toan tính",
+      "en": "attempt; plot; intention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小偷企图逃跑，结果被抓住了。",
+      "pinyin": "Xiǎotōu qǐtú táopǎo, jiéguǒ bèi zhuāzhù le.",
+      "meaning": {
+        "vi": "Tên trộm toan bỏ trốn nhưng cuối cùng đã bị bắt giữ.",
+        "en": "The thief attempted to flee, but ended up getting caught."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3309",
+    "hanzi": "囚犯",
+    "pinyin": "qiúfàn",
+    "meaning": {
+      "vi": "tù nhân",
+      "en": "prisoner; convict"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警察正在押送那名囚犯。",
+      "pinyin": "Jǐngchá zhèngzài yāsòng nà míng qiúfàn.",
+      "meaning": {
+        "vi": "Cảnh sát đang áp giải tên tù nhân đó.",
+        "en": "The police are escorting that prisoner."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3310",
+    "hanzi": "丘陵",
+    "pinyin": "qiūlíng",
+    "meaning": {
+      "vi": "đồi núi thấp; vùng đồi",
+      "en": "hills; hilly terrain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这一带主要是丘陵地形。",
+      "pinyin": "Zhè yídài zhǔyào shì qiūlíng dìxíng.",
+      "meaning": {
+        "vi": "Vùng này chủ yếu là địa hình đồi núi thấp.",
+        "en": "This area is mainly hilly terrain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3311",
+    "hanzi": "求同存异",
+    "pinyin": "qiútóng-cúnyì",
+    "meaning": {
+      "vi": "tìm điểm chung, giữ khác biệt",
+      "en": "seek common ground while reserving differences"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "合作时我们要学会求同存异。",
+      "pinyin": "Hézuò shí wǒmen yào xuéhuì qiútóng-cúnyì.",
+      "meaning": {
+        "vi": "Khi hợp tác chúng ta cần học cách tìm điểm chung, giữ khác biệt.",
+        "en": "When cooperating, we should learn to seek common ground while reserving differences."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3312",
+    "hanzi": "求学",
+    "pinyin": "qiúxué",
+    "meaning": {
+      "vi": "đi học; cầu học",
+      "en": "go to school; pursue studies"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他年轻时曾独自到国外求学。",
+      "pinyin": "Tā niánqīng shí céng dúzì dào guówài qiúxué.",
+      "meaning": {
+        "vi": "Thời trẻ anh ấy từng một mình ra nước ngoài du học.",
+        "en": "When he was young, he went abroad alone to pursue his studies."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3313",
+    "hanzi": "求医",
+    "pinyin": "qiúyī",
+    "meaning": {
+      "vi": "đi khám bệnh; tìm thầy chữa bệnh",
+      "en": "seek medical treatment; see a doctor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "身体不舒服就应该及时求医。",
+      "pinyin": "Shēntǐ bù shūfu jiù yīnggāi jíshí qiúyī.",
+      "meaning": {
+        "vi": "Cơ thể không khỏe thì nên kịp thời đi khám bệnh.",
+        "en": "If you don't feel well, you should seek medical treatment promptly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3314",
+    "hanzi": "求证",
+    "pinyin": "qiúzhèng",
+    "meaning": {
+      "vi": "xác minh; kiểm chứng",
+      "en": "verify; seek confirmation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记者正在向当事人求证这个消息。",
+      "pinyin": "Jìzhě zhèngzài xiàng dāngshìrén qiúzhèng zhège xiāoxi.",
+      "meaning": {
+        "vi": "Phóng viên đang xác minh tin tức này với người trong cuộc.",
+        "en": "The reporter is verifying this news with the person involved."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3315",
+    "hanzi": "气息",
+    "pinyin": "qìxī",
+    "meaning": {
+      "vi": "hơi thở; bầu không khí; hương vị",
+      "en": "breath; atmosphere; flavor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条老街充满了浓厚的生活气息。",
+      "pinyin": "Zhè tiáo lǎojiē chōngmǎn le nónghòu de shēnghuó qìxī.",
+      "meaning": {
+        "vi": "Con phố cổ này tràn ngập hơi thở đời sống đậm đà.",
+        "en": "This old street is full of a rich atmosphere of everyday life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3316",
+    "hanzi": "气象",
+    "pinyin": "qìxiàng",
+    "meaning": {
+      "vi": "khí tượng; thời tiết",
+      "en": "meteorology; weather; phenomenon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "气象台预报明天会有大雨。",
+      "pinyin": "Qìxiàngtái yùbào míngtiān huì yǒu dàyǔ.",
+      "meaning": {
+        "vi": "Đài khí tượng dự báo ngày mai sẽ có mưa lớn.",
+        "en": "The weather station forecasts heavy rain tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3317",
+    "hanzi": "器械",
+    "pinyin": "qìxiè",
+    "meaning": {
+      "vi": "dụng cụ; thiết bị (y tế, thể thao)",
+      "en": "apparatus; equipment; instrument"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "健身房里有很多新的运动器械。",
+      "pinyin": "Jiànshēnfáng lǐ yǒu hěn duō xīn de yùndòng qìxiè.",
+      "meaning": {
+        "vi": "Trong phòng tập có rất nhiều dụng cụ thể thao mới.",
+        "en": "There is a lot of new exercise equipment in the gym."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3318",
+    "hanzi": "齐心协力",
+    "pinyin": "qíxīn-xiélì",
+    "meaning": {
+      "vi": "đồng lòng hợp sức",
+      "en": "work together with one heart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家齐心协力，很快就完成了任务。",
+      "pinyin": "Dàjiā qíxīn-xiélì, hěn kuài jiù wánchéng le rènwu.",
+      "meaning": {
+        "vi": "Mọi người đồng lòng hợp sức nên nhanh chóng hoàn thành nhiệm vụ.",
+        "en": "Everyone worked together with one heart and quickly finished the task."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3319",
+    "hanzi": "气压",
+    "pinyin": "qìyā",
+    "meaning": {
+      "vi": "áp suất không khí; khí áp",
+      "en": "air pressure; atmospheric pressure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山顶的气压比山脚下低很多。",
+      "pinyin": "Shāndǐng de qìyā bǐ shānjiǎo xià dī hěn duō.",
+      "meaning": {
+        "vi": "Áp suất không khí trên đỉnh núi thấp hơn nhiều so với dưới chân núi.",
+        "en": "The air pressure at the mountaintop is much lower than at the foot."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3320",
+    "hanzi": "启用",
+    "pinyin": "qǐyòng",
+    "meaning": {
+      "vi": "đưa vào sử dụng; kích hoạt",
+      "en": "put into use; activate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校下个月将正式启用新图书馆。",
+      "pinyin": "Xuéxiào xià gè yuè jiāng zhèngshì qǐyòng xīn túshūguǎn.",
+      "meaning": {
+        "vi": "Tháng sau trường học sẽ chính thức đưa thư viện mới vào sử dụng.",
+        "en": "The school will officially open the new library next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3321",
+    "hanzi": "岂有此理",
+    "pinyin": "qǐyǒucǐlǐ",
+    "meaning": {
+      "vi": "thật vô lý; làm gì có chuyện đó",
+      "en": "outrageous; absurd; preposterous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不问清楚就骂人，真是岂有此理！",
+      "pinyin": "Tā bú wèn qīngchu jiù màrén, zhēn shì qǐyǒucǐlǐ!",
+      "meaning": {
+        "vi": "Anh ta chưa hỏi rõ đã mắng người, thật là vô lý!",
+        "en": "He scolded people without even asking clearly—how outrageous!"
+      }
+    }
+  },
+  {
+    "id": "hsk7_3322",
+    "hanzi": "契约",
+    "pinyin": "qìyuē",
+    "meaning": {
+      "vi": "khế ước; hợp đồng",
+      "en": "contract; deed; agreement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做生意要讲诚信，遵守契约。",
+      "pinyin": "Zuò shēngyi yào jiǎng chéngxìn, zūnshǒu qìyuē.",
+      "meaning": {
+        "vi": "Làm ăn phải giữ chữ tín và tuân thủ khế ước.",
+        "en": "In business, one must be trustworthy and honor contracts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3323",
+    "hanzi": "欺诈",
+    "pinyin": "qīzhà",
+    "meaning": {
+      "vi": "lừa đảo; gian lận",
+      "en": "cheat; defraud; fraud"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方正在调查这起网络欺诈案。",
+      "pinyin": "Jǐngfāng zhèngzài diàochá zhè qǐ wǎngluò qīzhà àn.",
+      "meaning": {
+        "vi": "Cảnh sát đang điều tra vụ án lừa đảo qua mạng này.",
+        "en": "The police are investigating this online fraud case."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3324",
+    "hanzi": "旗帜",
+    "pinyin": "qízhì",
+    "meaning": {
+      "vi": "lá cờ; biểu tượng",
+      "en": "flag; banner; symbol"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "广场上的旗帜在风中飘扬。",
+      "pinyin": "Guǎngchǎng shàng de qízhì zài fēng zhōng piāoyáng.",
+      "meaning": {
+        "vi": "Những lá cờ trên quảng trường tung bay trong gió.",
+        "en": "The flags on the square are fluttering in the wind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3325",
+    "hanzi": "器重",
+    "pinyin": "qìzhòng",
+    "meaning": {
+      "vi": "coi trọng; trọng dụng",
+      "en": "value highly; think highly of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他工作认真，深受老板的器重。",
+      "pinyin": "Tā gōngzuò rènzhēn, shēnshòu lǎobǎn de qìzhòng.",
+      "meaning": {
+        "vi": "Anh ấy làm việc chăm chỉ, rất được sếp trọng dụng.",
+        "en": "He works diligently and is highly valued by his boss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3326",
+    "hanzi": "七嘴八舌",
+    "pinyin": "qīzuǐ-bāshé",
+    "meaning": {
+      "vi": "nói xôn xao; người nói một kiểu",
+      "en": "everyone talking at once; chattering noisily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家七嘴八舌地讨论着周末计划。",
+      "pinyin": "Dàjiā qīzuǐ-bāshé de tǎolùnzhe zhōumò jìhuà.",
+      "meaning": {
+        "vi": "Mọi người xôn xao bàn tán về kế hoạch cuối tuần.",
+        "en": "Everyone talked all at once discussing the weekend plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3327",
+    "hanzi": "取而代之",
+    "pinyin": "qǔ'érdàizhī",
+    "meaning": {
+      "vi": "thay thế; thế chỗ",
+      "en": "take the place of; replace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果不够努力，你就会被别人取而代之。",
+      "pinyin": "Rúguǒ bú gòu nǔlì, nǐ jiù huì bèi biérén qǔ'érdàizhī.",
+      "meaning": {
+        "vi": "Nếu không đủ cố gắng, bạn sẽ bị người khác thay thế.",
+        "en": "If you don't work hard enough, you will be replaced by someone else."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3328",
+    "hanzi": "拳",
+    "pinyin": "quán",
+    "meaning": {
+      "vi": "nắm đấm; đấm",
+      "en": "fist; punch; boxing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他生气地握紧了双拳。",
+      "pinyin": "Tā shēngqì de wòjǐn le shuāng quán.",
+      "meaning": {
+        "vi": "Anh ấy tức giận siết chặt hai nắm đấm.",
+        "en": "He angrily clenched both fists."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3329",
+    "hanzi": "全方位",
+    "pinyin": "quánfāngwèi",
+    "meaning": {
+      "vi": "toàn diện; mọi mặt",
+      "en": "all-round; comprehensive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家酒店为客人提供全方位服务。",
+      "pinyin": "Zhè jiā jiǔdiàn wèi kèrén tígōng quánfāngwèi fúwù.",
+      "meaning": {
+        "vi": "Khách sạn này cung cấp dịch vụ toàn diện cho khách.",
+        "en": "This hotel provides comprehensive services for guests."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3330",
+    "hanzi": "劝告",
+    "pinyin": "quàngào",
+    "meaning": {
+      "vi": "khuyên bảo; lời khuyên",
+      "en": "advise; exhort; advice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他听从了父母的劝告，放弃了这个计划。",
+      "pinyin": "Tā tīngcóng le fùmǔ de quàngào, fàngqì le zhège jìhuà.",
+      "meaning": {
+        "vi": "Anh ấy đã nghe theo lời khuyên của bố mẹ và từ bỏ kế hoạch này.",
+        "en": "He followed his parents' advice and gave up on this plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3331",
+    "hanzi": "权衡",
+    "pinyin": "quánhéng",
+    "meaning": {
+      "vi": "cân nhắc; đong đo",
+      "en": "weigh; balance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要仔细权衡这件事的利弊。",
+      "pinyin": "Wǒmen yào zǐxì quánhéng zhè jiàn shì de lìbì.",
+      "meaning": {
+        "vi": "Chúng ta phải cân nhắc kỹ lưỡng lợi và hại của việc này.",
+        "en": "We need to carefully weigh the pros and cons of this matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3332",
+    "hanzi": "拳击",
+    "pinyin": "quánjī",
+    "meaning": {
+      "vi": "quyền anh; đấm bốc",
+      "en": "boxing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他每周去两次俱乐部练习拳击。",
+      "pinyin": "Tā měi zhōu qù liǎng cì jùlèbù liànxí quánjī.",
+      "meaning": {
+        "vi": "Mỗi tuần anh ấy đến câu lạc bộ tập quyền anh hai lần.",
+        "en": "He goes to the club twice a week to practice boxing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3333",
+    "hanzi": "全局",
+    "pinyin": "quánjú",
+    "meaning": {
+      "vi": "toàn cục; bức tranh chung",
+      "en": "overall situation; big picture"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做决定时要学会从全局出发。",
+      "pinyin": "Zuò juédìng shí yào xuéhuì cóng quánjú chūfā.",
+      "meaning": {
+        "vi": "Khi đưa ra quyết định phải học cách xuất phát từ toàn cục.",
+        "en": "When making decisions, you must learn to consider the big picture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3334",
+    "hanzi": "全力以赴",
+    "pinyin": "quánlìyǐfù",
+    "meaning": {
+      "vi": "dốc toàn lực; cố gắng hết sức",
+      "en": "go all out; spare no effort"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了明天的比赛，大家都全力以赴。",
+      "pinyin": "Wèile míngtiān de bǐsài, dàjiā dōu quánlìyǐfù.",
+      "meaning": {
+        "vi": "Vì trận đấu ngày mai, mọi người đều dốc toàn lực.",
+        "en": "Everyone is going all out for tomorrow's match."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3335",
+    "hanzi": "全能",
+    "pinyin": "quánnéng",
+    "meaning": {
+      "vi": "đa năng; toàn năng",
+      "en": "all-round; versatile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是一位非常出色的全能选手。",
+      "pinyin": "Tā shì yí wèi fēicháng chūsè de quánnéng xuǎnshǒu.",
+      "meaning": {
+        "vi": "Anh ấy là một vận động viên toàn năng rất xuất sắc.",
+        "en": "He is a very outstanding all-round athlete."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3336",
+    "hanzi": "全身心",
+    "pinyin": "quánshēnxīn",
+    "meaning": {
+      "vi": "toàn tâm toàn ý",
+      "en": "wholeheartedly; heart and soul"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她全身心地投入到新的工作中。",
+      "pinyin": "Tā quánshēnxīn de tóurù dào xīn de gōngzuò zhōng.",
+      "meaning": {
+        "vi": "Cô ấy toàn tâm toàn ý dồn sức vào công việc mới.",
+        "en": "She threw herself wholeheartedly into the new job."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3337",
+    "hanzi": "诠释",
+    "pinyin": "quánshì",
+    "meaning": {
+      "vi": "diễn giải; lý giải",
+      "en": "interpret; explain; expound"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演员用表情完美地诠释了这个角色。",
+      "pinyin": "Yǎnyuán yòng biǎoqíng wánměi de quánshì le zhège juésè.",
+      "meaning": {
+        "vi": "Diễn viên đã dùng biểu cảm để diễn giải hoàn hảo vai diễn này.",
+        "en": "The actor perfectly interpreted this role through facial expressions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3338",
+    "hanzi": "劝说",
+    "pinyin": "quànshuō",
+    "meaning": {
+      "vi": "thuyết phục; khuyên nhủ",
+      "en": "persuade; advise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过大家耐心劝说，他终于同意了。",
+      "pinyin": "Jīngguò dàjiā nàixīn quànshuō, tā zhōngyú tóngyì le.",
+      "meaning": {
+        "vi": "Sau khi mọi người kiên nhẫn thuyết phục, cuối cùng anh ấy đã đồng ý.",
+        "en": "After everyone's patient persuasion, he finally agreed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3339",
+    "hanzi": "圈套",
+    "pinyin": "quāntào",
+    "meaning": {
+      "vi": "cái bẫy; mưu kế",
+      "en": "trap; snare"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一眼就识破了对方的圈套。",
+      "pinyin": "Tā yìyǎn jiù shípò le duìfāng de quāntào.",
+      "meaning": {
+        "vi": "Anh ấy nhìn một cái đã nhận ra cái bẫy của đối phương.",
+        "en": "He saw through the other party's trap at a glance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3340",
+    "hanzi": "拳头",
+    "pinyin": "quántóu",
+    "meaning": {
+      "vi": "nắm đấm",
+      "en": "fist"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他挥着拳头向大家加油。",
+      "pinyin": "Tā huīzhe quántóu xiàng dàjiā jiāyóu.",
+      "meaning": {
+        "vi": "Anh ấy giơ nắm đấm cổ vũ mọi người.",
+        "en": "He waved his fist to cheer everyone on."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3341",
+    "hanzi": "权威",
+    "pinyin": "quánwēi",
+    "meaning": {
+      "vi": "thẩm quyền; uy tín; chuyên gia đầu ngành",
+      "en": "authority; authoritative"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是这个领域非常有名的权威。",
+      "pinyin": "Tā shì zhège lǐngyù fēicháng yǒumíng de quánwēi.",
+      "meaning": {
+        "vi": "Ông ấy là chuyên gia có uy tín rất nổi tiếng trong lĩnh vực này.",
+        "en": "He is a very famous authority in this field."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3342",
+    "hanzi": "权限",
+    "pinyin": "quánxiàn",
+    "meaning": {
+      "vi": "quyền hạn",
+      "en": "authority; permission; access rights"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "抱歉，我没有查看这份文件的权限。",
+      "pinyin": "Bàoqiàn, wǒ méiyǒu chákàn zhè fèn wénjiàn de quánxiàn.",
+      "meaning": {
+        "vi": "Xin lỗi, tôi không có quyền xem tài liệu này.",
+        "en": "Sorry, I don't have permission to view this file."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3343",
+    "hanzi": "全心全意",
+    "pinyin": "quánxīn-quányì",
+    "meaning": {
+      "vi": "hết lòng hết dạ; toàn tâm toàn ý",
+      "en": "wholeheartedly; with all one's heart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "护士们全心全意地照顾每一位病人。",
+      "pinyin": "Hùshi men quánxīn-quányì de zhàogù měi yí wèi bìngrén.",
+      "meaning": {
+        "vi": "Các y tá hết lòng hết dạ chăm sóc từng bệnh nhân.",
+        "en": "The nurses care for every patient wholeheartedly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3344",
+    "hanzi": "权益",
+    "pinyin": "quányì",
+    "meaning": {
+      "vi": "quyền lợi",
+      "en": "rights and interests"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部法律保护消费者的合法权益。",
+      "pinyin": "Zhè bù fǎlǜ bǎohù xiāofèizhě de héfǎ quányì.",
+      "meaning": {
+        "vi": "Bộ luật này bảo vệ quyền lợi hợp pháp của người tiêu dùng.",
+        "en": "This law protects the lawful rights and interests of consumers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3345",
+    "hanzi": "圈子",
+    "pinyin": "quānzi",
+    "meaning": {
+      "vi": "vòng quan hệ; giới",
+      "en": "circle; social circle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "来到新城市后，他的朋友圈子变大了。",
+      "pinyin": "Láidào xīn chéngshì hòu, tā de péngyou quānzi biàn dà le.",
+      "meaning": {
+        "vi": "Sau khi đến thành phố mới, vòng quan hệ bạn bè của anh ấy đã mở rộng hơn.",
+        "en": "After moving to a new city, his circle of friends grew bigger."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3346",
+    "hanzi": "劝阻",
+    "pinyin": "quànzǔ",
+    "meaning": {
+      "vi": "can ngăn",
+      "en": "dissuade; advise against"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工作人员及时劝阻了抽烟的乘客。",
+      "pinyin": "Gōngzuò rényuán jíshí quànzǔ le chōuyān de chéngkè.",
+      "meaning": {
+        "vi": "Nhân viên đã kịp thời can ngăn hành khách hút thuốc.",
+        "en": "The staff promptly dissuaded the passenger from smoking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3347",
+    "hanzi": "取材",
+    "pinyin": "qǔcái",
+    "meaning": {
+      "vi": "chọn chất liệu; lấy tư liệu",
+      "en": "select materials; draw material from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影取材于一个真实的故事。",
+      "pinyin": "Zhè bù diànyǐng qǔcái yú yí gè zhēnshí de gùshi.",
+      "meaning": {
+        "vi": "Bộ phim này lấy tư liệu từ một câu chuyện có thật.",
+        "en": "This movie draws its material from a true story."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3348",
+    "hanzi": "去除",
+    "pinyin": "qùchú",
+    "meaning": {
+      "vi": "loại bỏ; tẩy sạch",
+      "en": "remove; eliminate; get rid of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "用柠檬水可以有效去除冰箱里的异味。",
+      "pinyin": "Yòng níngméngshuǐ kěyǐ yǒuxiào qùchú bīngxiāng lǐ de yìwèi.",
+      "meaning": {
+        "vi": "Dùng nước chanh có thể loại bỏ hiệu quả mùi lạ trong tủ lạnh.",
+        "en": "Lemon water can effectively remove bad odors from the fridge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3349",
+    "hanzi": "去处",
+    "pinyin": "qùchù",
+    "meaning": {
+      "vi": "nơi để đi; chốn đến",
+      "en": "place to go; destination"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末带孩子去公园是个好去处。",
+      "pinyin": "Zhōumò dài háizi qù gōngyuán shì gè hǎo qùchù.",
+      "meaning": {
+        "vi": "Cuối tuần đưa con đi công viên là một chốn đi chơi rất lý tưởng.",
+        "en": "Taking the kids to the park is a great place to go on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3350",
+    "hanzi": "取缔",
+    "pinyin": "qǔdì",
+    "meaning": {
+      "vi": "triệt phá; cấm",
+      "en": "ban; outlaw; crack down on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有关部门依法取缔了这家黑店。",
+      "pinyin": "Yǒuguān bùmén yīfǎ qǔdì le zhè jiā hēidiàn.",
+      "meaning": {
+        "vi": "Cơ quan chức năng đã căn cứ pháp luật dẹp bỏ cửa hàng làm ăn phi pháp này.",
+        "en": "The relevant authorities shut down the illicit shop according to law."
+      }
+    }
+  }
+]

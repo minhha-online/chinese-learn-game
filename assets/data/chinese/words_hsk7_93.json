@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4601",
+    "hanzi": "秀丽",
+    "pinyin": "xiùlì",
+    "meaning": {
+      "vi": "xinh đẹp; thanh tú; tú lệ",
+      "en": "beautiful; graceful; picturesque"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座小城的山水非常秀丽。",
+      "pinyin": "Zhè zuò xiǎochéng de shānshuǐ fēicháng xiùlì.",
+      "meaning": {
+        "vi": "Sông núi của thị trấn nhỏ này vô cùng tươi đẹp.",
+        "en": "The scenery of this small town is very picturesque."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4602",
+    "hanzi": "秀美",
+    "pinyin": "xiùměi",
+    "meaning": {
+      "vi": "đẹp dịu dàng; thanh nhã; tươi đẹp",
+      "en": "graceful and beautiful; scenic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "桂林的景色十分秀美。",
+      "pinyin": "Guìlín de jǐngsè shífēn xiùměi.",
+      "meaning": {
+        "vi": "Cảnh sắc Quế Lâm vô cùng thanh nhã, tươi đẹp.",
+        "en": "The scenery of Guilin is remarkably beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4603",
+    "hanzi": "休眠",
+    "pinyin": "xiūmián",
+    "meaning": {
+      "vi": "ngủ đông; ở chế độ ngủ; tạm ngừng hoạt động",
+      "en": "hibernate; sleep mode; lie dormant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电脑不用时会自动进入休眠状态。",
+      "pinyin": "Diànnǎo bú yòng shí huì zìdòng jìnrù xiūmián zhuàngtài.",
+      "meaning": {
+        "vi": "Máy tính khi không dùng sẽ tự động chuyển sang chế độ ngủ.",
+        "en": "The computer automatically enters sleep mode when not in use."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4604",
+    "hanzi": "袖手旁观",
+    "pinyin": "xiùshǒu-pángguān",
+    "meaning": {
+      "vi": "khoanh tay đứng nhìn",
+      "en": "stand by with folded arms; look on indifferently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "朋友遇到困难，我们不能袖手旁观。",
+      "pinyin": "Péngyou yùdào kùnnan, wǒmen bù néng xiùshǒu-pángguān.",
+      "meaning": {
+        "vi": "Bạn bè gặp khó khăn, chúng ta không thể khoanh tay đứng nhìn.",
+        "en": "When a friend is in trouble, we cannot just stand by and watch."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4605",
+    "hanzi": "休想",
+    "pinyin": "xiūxiǎng",
+    "meaning": {
+      "vi": "đừng hòng; mơ đi",
+      "en": "don't even think about it; dream on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你休想用这种借口骗我。",
+      "pinyin": "Nǐ xiūxiǎng yòng zhè zhǒng jièkǒu piàn wǒ.",
+      "meaning": {
+        "vi": "Bạn đừng hòng dùng cái cớ này để lừa tôi.",
+        "en": "Don't even think about fooling me with that excuse."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4606",
+    "hanzi": "休养",
+    "pinyin": "xiūyǎng",
+    "meaning": {
+      "vi": "tĩnh dưỡng; nghỉ ngơi hồi phục",
+      "en": "recuperate; rest and recover"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生建议他在家休养一周。",
+      "pinyin": "Yīshēng jiànyì tā zài jiā xiūyǎng yì zhōu.",
+      "meaning": {
+        "vi": "Bác sĩ khuyên anh ấy ở nhà tĩnh dưỡng một tuần.",
+        "en": "The doctor advised him to rest and recuperate at home for a week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4607",
+    "hanzi": "修养",
+    "pinyin": "xiūyǎng",
+    "meaning": {
+      "vi": "sự tu dưỡng; trình độ văn hóa và ứng xử",
+      "en": "self-cultivation; refinement; good manners"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多读书可以提高个人的文化修养。",
+      "pinyin": "Duō dúshū kěyǐ tígāo gèrén de wénhuà xiūyǎng.",
+      "meaning": {
+        "vi": "Đọc nhiều sách có thể nâng cao sự tu dưỡng văn hóa của bản thân.",
+        "en": "Reading more books can improve one's cultural refinement."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4608",
+    "hanzi": "袖珍",
+    "pinyin": "xiùzhēn",
+    "meaning": {
+      "vi": "cỡ nhỏ; bỏ túi",
+      "en": "pocket-sized; miniature"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我买了一本袖珍词典随身带着。",
+      "pinyin": "Wǒ mǎi le yì běn xiùzhēn cídiǎn suíshēn dài zhe.",
+      "meaning": {
+        "vi": "Tôi mua một cuốn từ điển bỏ túi mang theo bên mình.",
+        "en": "I bought a pocket-sized dictionary to carry with me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4609",
+    "hanzi": "修正",
+    "pinyin": "xiūzhèng",
+    "meaning": {
+      "vi": "sửa đổi; hiệu chỉnh",
+      "en": "revise; amend; correct"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们根据测试结果修正了方案。",
+      "pinyin": "Tāmen gēnjù cèshì jiéguǒ xiūzhèng le fāng'àn.",
+      "meaning": {
+        "vi": "Họ đã sửa đổi phương án dựa trên kết quả kiểm tra.",
+        "en": "They revised the plan based on the test results."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4610",
+    "hanzi": "席位",
+    "pinyin": "xíwèi",
+    "meaning": {
+      "vi": "ghế (đại biểu); suất; chỗ ngồi",
+      "en": "seat (in an assembly or event); place"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场音乐会的席位非常有限。",
+      "pinyin": "Zhè chǎng yīnyuèhuì de xíwèi fēicháng yǒuxiàn.",
+      "meaning": {
+        "vi": "Chỗ ngồi của buổi hòa nhạc này rất có hạn.",
+        "en": "Seats for this concert are very limited."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4611",
+    "hanzi": "细微",
+    "pinyin": "xìwēi",
+    "meaning": {
+      "vi": "nhỏ bé; tinh vi; tế vi",
+      "en": "subtle; tiny; slight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两个颜色之间只有细微差别。",
+      "pinyin": "Zhè liǎng gè yánsè zhījiān zhǐyǒu xìwēi chābié.",
+      "meaning": {
+        "vi": "Giữa hai màu này chỉ có sự khác biệt rất nhỏ.",
+        "en": "There is only a subtle difference between these two colors."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4612",
+    "hanzi": "喜闻乐见",
+    "pinyin": "xǐwén-lèjiàn",
+    "meaning": {
+      "vi": "được mọi người yêu thích; ai cũng thích nghe thích xem",
+      "en": "loved by all; widely popular"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这是一档群众喜闻乐见的电视节目。",
+      "pinyin": "Zhè shì yí dàng qúnzhòng xǐwén-lèjiàn de diànshì jiémù.",
+      "meaning": {
+        "vi": "Đây là một chương trình truyền hình được công chúng rất yêu thích.",
+        "en": "This is a TV show widely loved by the public."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4613",
+    "hanzi": "嬉笑",
+    "pinyin": "xīxiào",
+    "meaning": {
+      "vi": "cười đùa; vui đùa",
+      "en": "laugh and play; joke around"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们在草地上嬉笑打闹。",
+      "pinyin": "Háizimen zài cǎodì shang xīxiào dǎnào.",
+      "meaning": {
+        "vi": "Lũ trẻ cười đùa, nô nghịch trên bãi cỏ.",
+        "en": "The children are laughing and horsing around on the lawn."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4614",
+    "hanzi": "熙熙攘攘",
+    "pinyin": "xīxī-rǎngrǎng",
+    "meaning": {
+      "vi": "tấp nập; nhộn nhịp",
+      "en": "bustling; crowded and lively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "节日期间，街上人流熙熙攘攘。",
+      "pinyin": "Jiérì qījiān, jiē shang rénliú xīxī-rǎngrǎng.",
+      "meaning": {
+        "vi": "Vào dịp lễ, dòng người trên phố tấp nập đông vui.",
+        "en": "During the holidays, the streets are bustling with crowds."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4615",
+    "hanzi": "息息相关",
+    "pinyin": "xīxī-xiāngguān",
+    "meaning": {
+      "vi": "liên quan mật thiết",
+      "en": "closely related; inextricably linked"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "空气质量与我们的健康息息相关。",
+      "pinyin": "Kōngqì zhìliàng yǔ wǒmen de jiànkāng xīxī-xiāngguān.",
+      "meaning": {
+        "vi": "Chất lượng không khí có liên quan mật thiết đến sức khỏe của chúng ta.",
+        "en": "Air quality is closely linked to our health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4616",
+    "hanzi": "夕阳",
+    "pinyin": "xīyáng",
+    "meaning": {
+      "vi": "mặt trời chiều; hoàng hôn",
+      "en": "setting sun; dusk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在海边安静地欣赏夕阳。",
+      "pinyin": "Wǒmen zài hǎibiān ānjìng de xīnshǎng xīyáng.",
+      "meaning": {
+        "vi": "Chúng tôi lặng lẽ ngắm hoàng hôn bên bờ biển.",
+        "en": "We quietly admired the setting sun by the sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4617",
+    "hanzi": "喜洋洋",
+    "pinyin": "xǐyángyáng",
+    "meaning": {
+      "vi": "vui rộn ràng; rạng rỡ niềm vui",
+      "en": "joyful; beaming with joy; festive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年的时候，大家脸上都喜洋洋的。",
+      "pinyin": "Guònián de shíhou, dàjiā liǎn shang dōu xǐyángyáng de.",
+      "meaning": {
+        "vi": "Vào dịp Tết, trên khuôn mặt mọi người đều rạng rỡ niềm vui.",
+        "en": "During the New Year, everyone's face is beaming with joy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4618",
+    "hanzi": "稀有",
+    "pinyin": "xīyǒu",
+    "meaning": {
+      "vi": "hiếm có; quý hiếm",
+      "en": "rare; scarce"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这片森林里生活着很多稀有动物。",
+      "pinyin": "Zhè piàn sēnlín lǐ shēnghuó zhe hěn duō xīyǒu dòngwù.",
+      "meaning": {
+        "vi": "Trong khu rừng này có rất nhiều loài động vật quý hiếm sinh sống.",
+        "en": "Many rare animals live in this forest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4619",
+    "hanzi": "喜悦",
+    "pinyin": "xǐyuè",
+    "meaning": {
+      "vi": "vui sướng; hân hoan",
+      "en": "joyful; delighted; joy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个好消息，她心中充满喜悦。",
+      "pinyin": "Tīngdào zhè gè hǎo xiāoxi, tā xīnzhōng chōngmǎn xǐyuè.",
+      "meaning": {
+        "vi": "Nghe tin tốt này, trong lòng cô ấy tràn ngập niềm vui sướng.",
+        "en": "Hearing the good news, her heart filled with joy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4620",
+    "hanzi": "锡纸",
+    "pinyin": "xīzhǐ",
+    "meaning": {
+      "vi": "giấy bạc",
+      "en": "tin foil; aluminum foil"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "烤鱼之前，先用锡纸把它包好。",
+      "pinyin": "Kǎoyú zhīqián, xiān yòng xīzhǐ bǎ tā bāo hǎo.",
+      "meaning": {
+        "vi": "Trước khi nướng cá, hãy dùng giấy bạc bọc kín nó lại.",
+        "en": "Before grilling the fish, wrap it up tightly in foil first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4621",
+    "hanzi": "序",
+    "pinyin": "xù",
+    "meaning": {
+      "vi": "thứ tự; lời tựa",
+      "en": "order; sequence; preface"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请大家把桌上的文件按序排列。",
+      "pinyin": "Qǐng dàjiā bǎ zhuō shang de wénjiàn àn xù páiliè.",
+      "meaning": {
+        "vi": "Xin mọi người sắp xếp tài liệu trên bàn theo đúng thứ tự.",
+        "en": "Please arrange the documents on the desk in order."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4622",
+    "hanzi": "续",
+    "pinyin": "xù",
+    "meaning": {
+      "vi": "tiếp tục; nối tiếp; châm thêm",
+      "en": "continue; follow; add more; renew"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "服务员走过来帮他续了一杯热茶。",
+      "pinyin": "Fúwùyuán zǒu guòlái bāng tā xù le yì bēi rèchá.",
+      "meaning": {
+        "vi": "Nhân viên phục vụ bước tới châm thêm cho anh ấy một tách trà nóng.",
+        "en": "The waiter came over and refilled his cup with hot tea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4623",
+    "hanzi": "许",
+    "pinyin": "xǔ",
+    "meaning": {
+      "vi": "cho phép; hứa; có lẽ",
+      "en": "allow; promise; perhaps"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "图书馆里面不许大声说话。",
+      "pinyin": "Túshūguǎn lǐmiàn bù xǔ dàshēng shuōhuà.",
+      "meaning": {
+        "vi": "Bên trong thư viện không được phép nói chuyện lớn tiếng.",
+        "en": "Talking loudly is not allowed inside the library."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4624",
+    "hanzi": "须",
+    "pinyin": "xū",
+    "meaning": {
+      "vi": "phải; cần phải",
+      "en": "must; have to; need to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "参观博物馆须提前在网上预约。",
+      "pinyin": "Cānguān bówùguǎn xū tíqián zài wǎngshang yùyuē.",
+      "meaning": {
+        "vi": "Tham quan bảo tàng cần phải đặt lịch trước trên mạng.",
+        "en": "Visiting the museum requires an online reservation in advance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4625",
+    "hanzi": "虚",
+    "pinyin": "xū",
+    "meaning": {
+      "vi": "hư; không thật; yếu; trống rỗng",
+      "en": "weak; empty; false; modest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚病好的人身体还有点虚。",
+      "pinyin": "Gāng bìnghǎo de rén shēntǐ hái yǒudiǎn xū.",
+      "meaning": {
+        "vi": "Người vừa khỏi bệnh cơ thể vẫn còn hơi yếu.",
+        "en": "Someone who just recovered from illness is still a bit weak."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4626",
+    "hanzi": "玄",
+    "pinyin": "xuán",
+    "meaning": {
+      "vi": "huyền bí; khó hiểu; khó tin",
+      "en": "mysterious; abstruse; hard to believe"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他说得太玄了，我实在不敢相信。",
+      "pinyin": "Tā shuō de tài xuán le, wǒ shízài bù gǎn xiāngxìn.",
+      "meaning": {
+        "vi": "Anh ấy nói nghe huyền ảo quá, tôi thực sự không dám tin.",
+        "en": "What he said sounds too far-fetched; I really can't believe it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4627",
+    "hanzi": "悬",
+    "pinyin": "xuán",
+    "meaning": {
+      "vi": "treo; lơ lửng; lo lắng",
+      "en": "hang; suspend; be anxious; unsettled"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "成绩没出来前，他的心一直悬着。",
+      "pinyin": "Chéngjì méi chūlái qián, tā de xīn yìzhí xuán zhe.",
+      "meaning": {
+        "vi": "Trước khi có kết quả thi, lòng anh ấy cứ thấp thỏm mãi.",
+        "en": "Before the grades came out, he was constantly on edge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4628",
+    "hanzi": "宣称",
+    "pinyin": "xuānchēng",
+    "meaning": {
+      "vi": "tuyên bố; tự nhận",
+      "en": "claim; declare; assert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那家公司宣称已经解决了技术难题。",
+      "pinyin": "Nà jiā gōngsī xuānchēng yǐjīng jiějué le jìshù nántí.",
+      "meaning": {
+        "vi": "Công ty đó tuyên bố đã giải quyết được bài toán kỹ thuật khó.",
+        "en": "That company claims to have solved the technical problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4629",
+    "hanzi": "宣读",
+    "pinyin": "xuāndú",
+    "meaning": {
+      "vi": "đọc công bố",
+      "en": "read out publicly; announce aloud"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "主持人当众宣读了比赛结果。",
+      "pinyin": "Zhǔchírén dāngzhòng xuāndú le bǐsài jiéguǒ.",
+      "meaning": {
+        "vi": "Người dẫn chương trình đọc công bố kết quả cuộc thi trước mọi người.",
+        "en": "The host read out the competition results in public."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4630",
+    "hanzi": "宣告",
+    "pinyin": "xuāngào",
+    "meaning": {
+      "vi": "tuyên bố (chính thức)",
+      "en": "proclaim; declare; announce officially"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "队长向大家宣告这次任务顺利结束。",
+      "pinyin": "Duìzhǎng xiàng dàjiā xuāngào zhè cì rènwu shùnlì jiéshù.",
+      "meaning": {
+        "vi": "Đội trưởng chính thức tuyên bố với mọi người nhiệm vụ lần này đã hoàn thành tốt đẹp.",
+        "en": "The captain announced to everyone that the mission ended smoothly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4631",
+    "hanzi": "悬挂",
+    "pinyin": "xuánguà",
+    "meaning": {
+      "vi": "treo; giăng",
+      "en": "hang; suspend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "门口悬挂着一排红灯笼。",
+      "pinyin": "Ménkǒu xuánguà zhe yì pái hóng dēnglong.",
+      "meaning": {
+        "vi": "Trước cổng treo một hàng đèn lồng đỏ.",
+        "en": "A row of red lanterns hangs at the entrance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4632",
+    "hanzi": "喧哗",
+    "pinyin": "xuānhuá",
+    "meaning": {
+      "vi": "ồn ào; làm ồn",
+      "en": "noisy; make a racket; clamor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "病房里请保持安静，不要大声喧哗。",
+      "pinyin": "Bìngfáng lǐ qǐng bǎochí ānjìng, bú yào dàshēng xuānhuá.",
+      "meaning": {
+        "vi": "Trong phòng bệnh xin giữ yên lặng, đừng làm ồn.",
+        "en": "Please keep quiet in the hospital room and do not make noise."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4633",
+    "hanzi": "玄机",
+    "pinyin": "xuánjī",
+    "meaning": {
+      "vi": "bí ẩn; huyền cơ; điều kín đáo bên trong",
+      "en": "hidden secret; mystery; subtle trick"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这句简单的话其实暗藏玄机。",
+      "pinyin": "Zhè jù jiǎndān de huà qíshí àncáng xuánjī.",
+      "meaning": {
+        "vi": "Câu nói đơn giản này thật ra ẩn chứa điều bí ẩn.",
+        "en": "This simple sentence actually hides a subtle secret."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4634",
+    "hanzi": "选举",
+    "pinyin": "xuǎnjǔ",
+    "meaning": {
+      "vi": "bầu cử; bầu chọn",
+      "en": "elect; election"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "班里下周要举行班长选举。",
+      "pinyin": "Bān lǐ xià zhōu yào jǔxíng bānzhǎng xuǎnjǔ.",
+      "meaning": {
+        "vi": "Tuần sau lớp sẽ tổ chức bầu chọn lớp trưởng.",
+        "en": "The class will hold a monitor election next week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4635",
+    "hanzi": "旋律",
+    "pinyin": "xuánlǜ",
+    "meaning": {
+      "vi": "giai điệu",
+      "en": "melody; tune"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这首歌的旋律非常优美动听。",
+      "pinyin": "Zhè shǒu gē de xuánlǜ fēicháng yōuměi dòngtīng.",
+      "meaning": {
+        "vi": "Giai điệu của bài hát này vô cùng du dương, dễ nghe.",
+        "en": "The melody of this song is very graceful and pleasant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4636",
+    "hanzi": "选民",
+    "pinyin": "xuǎnmín",
+    "meaning": {
+      "vi": "cử tri",
+      "en": "voter; electorate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "许多选民一大早就去排队投票。",
+      "pinyin": "Xǔduō xuǎnmín yídàzǎo jiù qù páiduì tóupiào.",
+      "meaning": {
+        "vi": "Nhiều cử tri đã đi xếp hàng bỏ phiếu từ sáng sớm.",
+        "en": "Many voters lined up early in the morning to vote."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4637",
+    "hanzi": "喧闹",
+    "pinyin": "xuānnào",
+    "meaning": {
+      "vi": "ồn ào; náo nhiệt",
+      "en": "noisy; bustling; clamor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我喜欢远离喧闹的市区去散步。",
+      "pinyin": "Wǒ xǐhuan yuǎnlí xuānnào de shìqū qù sànbù.",
+      "meaning": {
+        "vi": "Tôi thích đi dạo xa khỏi khu nội thành ồn ào.",
+        "en": "I like to take walks away from the noisy downtown area."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4638",
+    "hanzi": "悬念",
+    "pinyin": "xuánniàn",
+    "meaning": {
+      "vi": "sự hồi hộp; nút thắt bỏ ngỏ",
+      "en": "suspense; cliffhanger"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的结尾留下了一个大悬念。",
+      "pinyin": "Zhè bù diànyǐng de jiéwěi liúxià le yí gè dà xuánniàn.",
+      "meaning": {
+        "vi": "Phần kết của bộ phim này để lại một nút thắt rất hồi hộp.",
+        "en": "The ending of this movie left a huge cliffhanger."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4639",
+    "hanzi": "宣誓",
+    "pinyin": "xuānshì",
+    "meaning": {
+      "vi": "tuyên thệ",
+      "en": "take an oath; swear in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新任市长今天上午宣誓就职。",
+      "pinyin": "Xīnrèn shìzhǎng jīntiān shàngwǔ xuānshì jiùzhí.",
+      "meaning": {
+        "vi": "Thị trưởng mới đã tuyên thệ nhậm chức sáng nay.",
+        "en": "The new mayor was sworn into office this morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4640",
+    "hanzi": "悬殊",
+    "pinyin": "xuánshū",
+    "meaning": {
+      "vi": "chênh lệch lớn",
+      "en": "vastly different; wide gap"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两支球队的实力差距非常悬殊。",
+      "pinyin": "Liǎng zhī qiúduì de shílì chājù fēicháng xuánshū.",
+      "meaning": {
+        "vi": "Chênh lệch thực lực giữa hai đội bóng rất lớn.",
+        "en": "There is a huge gap in strength between the two teams."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4641",
+    "hanzi": "旋涡",
+    "pinyin": "xuánwō",
+    "meaning": {
+      "vi": "xoáy nước; vòng xoáy",
+      "en": "whirlpool; vortex; maelstrom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小船差点被水中的旋涡卷走。",
+      "pinyin": "Xiǎochuán chàdiǎn bèi shuǐzhōng de xuánwō juǎnzǒu.",
+      "meaning": {
+        "vi": "Chiếc thuyền nhỏ suýt nữa bị vòng xoáy dưới nước cuốn đi.",
+        "en": "The small boat was nearly swept away by the whirlpool in the water."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4642",
+    "hanzi": "选项",
+    "pinyin": "xuǎnxiàng",
+    "meaning": {
+      "vi": "lựa chọn; mục chọn",
+      "en": "option; choice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这道题一共有四个选项。",
+      "pinyin": "Zhè dào tí yígòng yǒu sì gè xuǎnxiàng.",
+      "meaning": {
+        "vi": "Câu hỏi này có tổng cộng bốn lựa chọn.",
+        "en": "This question has four options in total."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4643",
+    "hanzi": "宣泄",
+    "pinyin": "xuānxiè",
+    "meaning": {
+      "vi": "xả (cảm xúc); trút bầu tâm sự",
+      "en": "vent (emotions); release; let out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "跑步是宣泄压力的好方法。",
+      "pinyin": "Pǎobù shì xuānxiè yālì de hǎo fāngfǎ.",
+      "meaning": {
+        "vi": "Chạy bộ là một cách tốt để giải tỏa áp lực.",
+        "en": "Running is a good way to release stress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4644",
+    "hanzi": "悬崖",
+    "pinyin": "xuányá",
+    "meaning": {
+      "vi": "vách núi; vách đá dựng đứng",
+      "en": "cliff; precipice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "悬崖边上的风景虽然美，但很危险。",
+      "pinyin": "Xuányá biān shang de fēngjǐng suīrán měi, dàn hěn wēixiǎn.",
+      "meaning": {
+        "vi": "Cảnh bên mép vách núi tuy đẹp nhưng rất nguy hiểm.",
+        "en": "The view at the edge of the cliff is beautiful, yet dangerous."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4645",
+    "hanzi": "宣言",
+    "pinyin": "xuānyán",
+    "meaning": {
+      "vi": "tuyên ngôn; lời tuyên bố",
+      "en": "manifesto; declaration; declare"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "会议最后发表了一份联合宣言。",
+      "pinyin": "Huìyì zuìhòu fābiǎo le yí fèn liánhé xuānyán.",
+      "meaning": {
+        "vi": "Cuối hội nghị đã công bố một bản tuyên ngôn chung.",
+        "en": "At the end of the meeting, a joint declaration was issued."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4646",
+    "hanzi": "宣扬",
+    "pinyin": "xuānyáng",
+    "meaning": {
+      "vi": "tuyên truyền; quảng bá",
+      "en": "publicize; advocate; promote"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该多宣扬环保理念。",
+      "pinyin": "Wǒmen yīnggāi duō xuānyáng huánbǎo lǐniàn.",
+      "meaning": {
+        "vi": "Chúng ta nên tuyên truyền nhiều hơn về tư tưởng bảo vệ môi trường.",
+        "en": "We should promote the idea of environmental protection more."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4647",
+    "hanzi": "炫耀",
+    "pinyin": "xuànyào",
+    "meaning": {
+      "vi": "khoe khoang",
+      "en": "show off; flaunt; boast about"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他总是喜欢在别人面前炫耀成绩。",
+      "pinyin": "Tā zǒngshì xǐhuan zài biérén miànqián xuànyào chéngjì.",
+      "meaning": {
+        "vi": "Anh ấy luôn thích khoe khoang thành tích trước mặt người khác.",
+        "en": "He always likes to show off his grades in front of others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4648",
+    "hanzi": "选用",
+    "pinyin": "xuǎnyòng",
+    "meaning": {
+      "vi": "chọn dùng; lựa chọn sử dụng",
+      "en": "select and use; adopt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家餐厅选用的都是新鲜食材。",
+      "pinyin": "Zhè jiā cāntīng xuǎnyòng de dōu shì xīnxiān shícái.",
+      "meaning": {
+        "vi": "Nhà hàng này chọn dùng toàn nguyên liệu tươi ngon.",
+        "en": "This restaurant uses only fresh ingredients."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4649",
+    "hanzi": "絮叨",
+    "pinyin": "xùdao",
+    "meaning": {
+      "vi": "lải nhải; nói dai",
+      "en": "chatty; nag; ramble on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶年纪大了，总爱跟我们絮叨。",
+      "pinyin": "Nǎinai niánjì dà le, zǒng ài gēn wǒmen xùdao.",
+      "meaning": {
+        "vi": "Bà nội lớn tuổi rồi, cứ thích lải nhải trò chuyện với chúng tôi.",
+        "en": "Grandma is getting older and loves to ramble on to us."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4650",
+    "hanzi": "削减",
+    "pinyin": "xuējiǎn",
+    "meaning": {
+      "vi": "cắt giảm",
+      "en": "cut; reduce; slash"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了节约成本，公司决定削减开支。",
+      "pinyin": "Wèile jiéyuē chéngběn, gōngsī juédìng xuējiǎn kāizhī.",
+      "meaning": {
+        "vi": "Để tiết kiệm chi phí, công ty quyết định cắt giảm chi tiêu.",
+        "en": "To save costs, the company decided to cut expenses."
+      }
+    }
+  }
+]
