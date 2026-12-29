@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0001",
+    "hanzi": "岸",
+    "pinyin": "àn",
+    "meaning": {
+      "vi": "bờ",
+      "en": "bank; shore; coast"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "那艘小船正慢慢地靠岸。",
+      "pinyin": "Nà sōu xiǎochuán zhèng mànmàn de kào àn.",
+      "meaning": {
+        "vi": "Chiếc thuyền nhỏ đó đang từ từ cập bờ.",
+        "en": "That small boat is slowly pulling into the shore."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0002",
+    "hanzi": "昂贵",
+    "pinyin": "ángguì",
+    "meaning": {
+      "vi": "đắt đỏ",
+      "en": "expensive; costly"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家店的手表价格太昂贵了。",
+      "pinyin": "Zhè jiā diàn de shǒubiǎo jiàgé tài ángguì le.",
+      "meaning": {
+        "vi": "Giá đồng hồ ở cửa hàng này quá đắt đỏ.",
+        "en": "The prices of watches at this shop are too expensive."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0003",
+    "hanzi": "案例",
+    "pinyin": "ànlì",
+    "meaning": {
+      "vi": "trường hợp; ví dụ thực tế",
+      "en": "case; typical case; example"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师在课上分享了一个成功案例。",
+      "pinyin": "Lǎoshī zài kè shàng fēnxiǎng le yíge chénggōng ànlì.",
+      "meaning": {
+        "vi": "Thầy giáo đã chia sẻ một trường hợp thành công trên lớp.",
+        "en": "The teacher shared a successful case in class."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0004",
+    "hanzi": "按摩",
+    "pinyin": "ànmó",
+    "meaning": {
+      "vi": "xoa bóp; mát-xa",
+      "en": "to massage; massage"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "工作累了以后去按摩一下很舒服。",
+      "pinyin": "Gōngzuò lèi le yǐhòu qù ànmó yíxià hěn shūfu.",
+      "meaning": {
+        "vi": "Sau khi làm việc mệt mỏi, đi mát-xa một chút rất dễ chịu.",
+        "en": "Getting a massage after a tiring day of work feels very comfortable."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0005",
+    "hanzi": "暗示",
+    "pinyin": "ànshì",
+    "meaning": {
+      "vi": "ám chỉ; gợi ý",
+      "en": "to hint; to imply; hint"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他的话明显是在暗示我早点离开。",
+      "pinyin": "Tā de huà míngxiǎn shì zài ànshì wǒ zǎodiǎn líkāi.",
+      "meaning": {
+        "vi": "Lời nói của anh ấy rõ ràng đang ám chỉ tôi nên rời đi sớm.",
+        "en": "His words were clearly hinting that I should leave early."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0006",
+    "hanzi": "败",
+    "pinyin": "bài",
+    "meaning": {
+      "vi": "thua; thất bại",
+      "en": "to lose; to be defeated; to fail"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们队在决赛中遗憾地败给了对手。",
+      "pinyin": "Wǒmen duì zài juésài zhōng yíhàn de bài gěi le duìshǒu.",
+      "meaning": {
+        "vi": "Đội của chúng tôi đã đáng tiếc thua đối thủ trong trận chung kết.",
+        "en": "Our team regrettably lost to the opponent in the final."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0007",
+    "hanzi": "摆",
+    "pinyin": "bǎi",
+    "meaning": {
+      "vi": "bày; đặt; sắp đặt",
+      "en": "to place; to put; to arrange"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请把这些鲜花摆在窗边的桌子上。",
+      "pinyin": "Qǐng bǎ zhèxiē xiānhuā bǎi zài chuāngbiān de zhuōzi shàng.",
+      "meaning": {
+        "vi": "Xin hãy bày những bông hoa tươi này lên bàn cạnh cửa sổ.",
+        "en": "Please place these fresh flowers on the table by the window."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0008",
+    "hanzi": "白白",
+    "pinyin": "báibái",
+    "meaning": {
+      "vi": "uổng công; vô ích",
+      "en": "in vain; for nothing"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他没来开会，让我白白等了一小时。",
+      "pinyin": "Tā méi lái kāihuì, ràng wǒ báibái děng le yì xiǎoshí.",
+      "meaning": {
+        "vi": "Anh ấy không đến họp, làm tôi đợi uổng công một tiếng đồng hồ.",
+        "en": "He did not come to the meeting, leaving me waiting in vain for an hour."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0009",
+    "hanzi": "拜访",
+    "pinyin": "bàifǎng",
+    "meaning": {
+      "vi": "thăm viếng; đến thăm",
+      "en": "to visit; to pay a visit"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我周末打算去拜访我的大学老师。",
+      "pinyin": "Wǒ zhōumò dǎsuàn qù bàifǎng wǒ de dàxué lǎoshī.",
+      "meaning": {
+        "vi": "Cuối tuần này tôi định đến thăm thầy giáo đại học của mình.",
+        "en": "I plan to visit my university professor this weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0010",
+    "hanzi": "摆放",
+    "pinyin": "bǎifàng",
+    "meaning": {
+      "vi": "bày biện; sắp xếp",
+      "en": "to place; to arrange; to set out"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "书架上的书都摆放得非常整齐。",
+      "pinyin": "Shūjià shàng de shū dōu bǎifàng de fēicháng zhěngqí.",
+      "meaning": {
+        "vi": "Sách trên kệ đều được sắp xếp rất gọn gàng.",
+        "en": "The books on the shelf are all arranged very neatly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0011",
+    "hanzi": "百分点",
+    "pinyin": "bǎifēndiǎn",
+    "meaning": {
+      "vi": "điểm phần trăm",
+      "en": "percentage point"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今年的增长率提高了两个百分点。",
+      "pinyin": "Jīnnián de zēngzhǎnglǜ tígāo le liǎng ge bǎifēndiǎn.",
+      "meaning": {
+        "vi": "Tỷ lệ tăng trưởng năm nay tăng thêm hai điểm phần trăm.",
+        "en": "This year's growth rate increased by two percentage points."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0012",
+    "hanzi": "百货",
+    "pinyin": "bǎihuò",
+    "meaning": {
+      "vi": "bách hóa; hàng hóa tổng hợp",
+      "en": "general merchandise; department store goods"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "妈妈去那家百货商店买生活用品。",
+      "pinyin": "Māma qù nà jiā bǎihuò shāngdiàn mǎi shēnghuó yòngpǐn.",
+      "meaning": {
+        "vi": "Mẹ đi cửa hàng bách hóa đó để mua đồ dùng sinh hoạt.",
+        "en": "Mom went to that department store to buy daily necessities."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0013",
+    "hanzi": "白领",
+    "pinyin": "báilǐng",
+    "meaning": {
+      "vi": "nhân viên văn phòng",
+      "en": "white-collar worker; office worker"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "很多大城市的白领每天都很忙。",
+      "pinyin": "Hěn duō dà chéngshì de báilǐng měitiān dōu hěn máng.",
+      "meaning": {
+        "vi": "Nhiều nhân viên văn phòng ở các thành phố lớn ngày nào cũng rất bận.",
+        "en": "Many white-collar workers in big cities are busy every day."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0014",
+    "hanzi": "拜年",
+    "pinyin": "bàinián",
+    "meaning": {
+      "vi": "chúc Tết",
+      "en": "to pay a New Year visit; to wish someone a happy New Year"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "过年时我们都会去亲戚家拜年。",
+      "pinyin": "Guònián shí wǒmen dōu huì qù qīnqi jiā bàinián.",
+      "meaning": {
+        "vi": "Vào dịp Tết chúng tôi đều đến nhà họ hàng chúc Tết.",
+        "en": "During the New Year, we all visit relatives to wish them a happy New Year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0015",
+    "hanzi": "摆脱",
+    "pinyin": "bǎituō",
+    "meaning": {
+      "vi": "thoát khỏi",
+      "en": "to get rid of; to break free from"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他努力工作，终于摆脱了困境。",
+      "pinyin": "Tā nǔlì gōngzuò, zhōngyú bǎituō le kùnjìng.",
+      "meaning": {
+        "vi": "Anh ấy làm việc chăm chỉ và cuối cùng đã thoát khỏi hoàn cảnh khó khăn.",
+        "en": "He worked hard and finally broke free from his predicament."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0016",
+    "hanzi": "版",
+    "pinyin": "bǎn",
+    "meaning": {
+      "vi": "bản; ấn bản; phiên bản",
+      "en": "edition; version; print run"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这本词典今年出了第三版。",
+      "pinyin": "Zhè běn cídiǎn jīnnián chū le dì-sān bǎn.",
+      "meaning": {
+        "vi": "Cuốn từ điển này năm nay ra mắt ấn bản thứ ba.",
+        "en": "This dictionary released its third edition this year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0017",
+    "hanzi": "版本",
+    "pinyin": "bǎnběn",
+    "meaning": {
+      "vi": "phiên bản",
+      "en": "version; edition"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请先更新到这个软件的最新版本。",
+      "pinyin": "Qǐng xiān gēngxīn dào zhège ruǎnjiàn de zuìxīn bǎnběn.",
+      "meaning": {
+        "vi": "Vui lòng cập nhật lên phiên bản mới nhất của phần mềm này trước.",
+        "en": "Please update to the latest version of this software first."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0018",
+    "hanzi": "棒球",
+    "pinyin": "bàngqiú",
+    "meaning": {
+      "vi": "bóng chày",
+      "en": "baseball"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "弟弟每天放学后都喜欢去打棒球。",
+      "pinyin": "Dìdi měitiān fàngxué hòu dōu xǐhuan qù dǎ bàngqiú.",
+      "meaning": {
+        "vi": "Em trai ngày nào tan học xong cũng thích đi chơi bóng chày.",
+        "en": "My younger brother likes playing baseball every day after school."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0019",
+    "hanzi": "榜样",
+    "pinyin": "bǎngyàng",
+    "meaning": {
+      "vi": "tấm gương",
+      "en": "role model; example"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "姐姐一直是全家人学习的好榜样。",
+      "pinyin": "Jiějie yìzhí shì quán jiārén xuéxí de hǎo bǎngyàng.",
+      "meaning": {
+        "vi": "Chị gái luôn là tấm gương tốt để cả nhà noi theo.",
+        "en": "My older sister has always been a good role model for the whole family."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0020",
+    "hanzi": "伴随",
+    "pinyin": "bànsuí",
+    "meaning": {
+      "vi": "đi kèm",
+      "en": "to accompany; to go along with"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "机会常常伴随着一定的风险。",
+      "pinyin": "Jīhuì chángcháng bànsuí zhe yídìng de fēngxiǎn.",
+      "meaning": {
+        "vi": "Cơ hội thường đi kèm với một mức độ rủi ro nhất định.",
+        "en": "Opportunities are often accompanied by a certain level of risk."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0021",
+    "hanzi": "扮演",
+    "pinyin": "bànyǎn",
+    "meaning": {
+      "vi": "đóng vai",
+      "en": "to play a role; to act as"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他在那部电影里扮演一位医生。",
+      "pinyin": "Tā zài nà bù diànyǐng lǐ bànyǎn yí wèi yīshēng.",
+      "meaning": {
+        "vi": "Anh ấy đóng vai một bác sĩ trong bộ phim đó.",
+        "en": "He plays a doctor in that movie."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0022",
+    "hanzi": "爆",
+    "pinyin": "bào",
+    "meaning": {
+      "vi": "nổ; bùng nổ; nổ tung",
+      "en": "to burst; to explode; to break out"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "周末这家新餐厅里的人直接爆满了。",
+      "pinyin": "Zhōumò zhè jiā xīn cāntīng lǐ de rén zhíjiē bàomǎn le.",
+      "meaning": {
+        "vi": "Cuối tuần nhà hàng mới này đông chật kín người luôn.",
+        "en": "This new restaurant was completely packed over the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0023",
+    "hanzi": "爆发",
+    "pinyin": "bàofā",
+    "meaning": {
+      "vi": "bùng nổ",
+      "en": "to break out; to erupt; to burst forth"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "冬天容易爆发流感，要注意防护。",
+      "pinyin": "Dōngtiān róngyì bàofā liúgǎn, yào zhùyì fánghù.",
+      "meaning": {
+        "vi": "Mùa đông dễ bùng phát dịch cúm, cần chú ý phòng ngừa.",
+        "en": "Flu outbreaks happen easily in winter, so take precautions."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0024",
+    "hanzi": "保管",
+    "pinyin": "bǎoguǎn",
+    "meaning": {
+      "vi": "bảo quản; trông giữ",
+      "en": "to keep safely; to take care of; to store"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请把这些重要的文件妥善保管好。",
+      "pinyin": "Qǐng bǎ zhèxiē zhòngyào de wénjiàn tuǒshàn bǎoguǎn hǎo.",
+      "meaning": {
+        "vi": "Vui lòng bảo quản cẩn thận những tài liệu quan trọng này.",
+        "en": "Please keep these important documents safely stored."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0025",
+    "hanzi": "保健",
+    "pinyin": "bǎojiàn",
+    "meaning": {
+      "vi": "chăm sóc sức khỏe",
+      "en": "health care; keeping fit"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "现在年轻人也越来越重视健康保健。",
+      "pinyin": "Xiànzài niánqīngrén yě yuèláiyuè zhòngshì jiànkāng bǎojiàn.",
+      "meaning": {
+        "vi": "Hiện nay người trẻ cũng ngày càng coi trọng việc chăm sóc sức khỏe.",
+        "en": "Nowadays young people also pay increasing attention to health care."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0026",
+    "hanzi": "报刊",
+    "pinyin": "bàokān",
+    "meaning": {
+      "vi": "báo chí; ấn phẩm báo chí",
+      "en": "newspapers and periodicals; press"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "图书馆里有很多最新的报刊和杂志。",
+      "pinyin": "Túshūguǎn lǐ yǒu hěn duō zuìxīn de bàokān hé zázhì.",
+      "meaning": {
+        "vi": "Trong thư viện có rất nhiều báo chí và tạp chí mới nhất.",
+        "en": "There are many latest newspapers and magazines in the library."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0027",
+    "hanzi": "暴力",
+    "pinyin": "bàolì",
+    "meaning": {
+      "vi": "bạo lực",
+      "en": "violence"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们反对任何形式的暴力行为。",
+      "pinyin": "Wǒmen fǎnduì rènhé xíngshì de bàolì xíngwéi.",
+      "meaning": {
+        "vi": "Chúng tôi phản đối mọi hình thức hành vi bạo lực.",
+        "en": "We oppose any form of violent behavior."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0028",
+    "hanzi": "暴露",
+    "pinyin": "bàolù",
+    "meaning": {
+      "vi": "phơi bày; để lộ",
+      "en": "to expose; to reveal"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这次检查暴露出不少管理问题。",
+      "pinyin": "Zhè cì jiǎnchá bàolù chū bù shǎo guǎnlǐ wèntí.",
+      "meaning": {
+        "vi": "Đợt kiểm tra lần này đã phơi bày không ít vấn đề quản lý.",
+        "en": "This inspection exposed quite a few management problems."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0029",
+    "hanzi": "保暖",
+    "pinyin": "bǎonuǎn",
+    "meaning": {
+      "vi": "giữ ấm",
+      "en": "to keep warm"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "外面降温了，出门一定要注意保暖。",
+      "pinyin": "Wàimiàn jiàngwēn le, chūmén yídìng yào zhùyì bǎonuǎn.",
+      "meaning": {
+        "vi": "Ngoài trời giảm nhiệt rồi, ra ngoài nhất định phải chú ý giữ ấm.",
+        "en": "The temperature dropped outside, so make sure to keep warm when going out."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0030",
+    "hanzi": "报社",
+    "pinyin": "bàoshè",
+    "meaning": {
+      "vi": "tòa soạn báo",
+      "en": "newspaper office"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我叔叔在一家本地报社当记者。",
+      "pinyin": "Wǒ shūshu zài yì jiā běndì bàoshè dāng jìzhě.",
+      "meaning": {
+        "vi": "Chú tôi làm phóng viên ở một tòa soạn báo địa phương.",
+        "en": "My uncle works as a reporter at a local newspaper office."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0031",
+    "hanzi": "保修",
+    "pinyin": "bǎoxiū",
+    "meaning": {
+      "vi": "bảo hành",
+      "en": "warranty; to guarantee repairs"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这台电脑有一年的免费保修服务。",
+      "pinyin": "Zhè tái diànnǎo yǒu yì nián de miǎnfèi bǎoxiū fúwù.",
+      "meaning": {
+        "vi": "Chiếc máy tính này có dịch vụ bảo hành miễn phí một năm.",
+        "en": "This computer comes with a one-year free warranty service."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0032",
+    "hanzi": "爆炸",
+    "pinyin": "bàozhà",
+    "meaning": {
+      "vi": "nổ; nổ tung",
+      "en": "to explode; explosion"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "昨晚附近工厂突然传来一声爆炸。",
+      "pinyin": "Zuówǎn fùjìn gōngchǎng tūrán chuánlái yì shēng bàozhà.",
+      "meaning": {
+        "vi": "Tối qua nhà máy gần đó đột nhiên vang lên một tiếng nổ.",
+        "en": "Last night an explosion suddenly sounded from a nearby factory."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0033",
+    "hanzi": "保障",
+    "pinyin": "bǎozhàng",
+    "meaning": {
+      "vi": "bảo đảm; sự bảo đảm",
+      "en": "to safeguard; to ensure; guarantee"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "新法规更好地保障了消费者的权益。",
+      "pinyin": "Xīn fǎguī gèng hǎo de bǎozhàng le xiāofèizhě de quányì.",
+      "meaning": {
+        "vi": "Quy định mới bảo đảm quyền lợi của người tiêu dùng tốt hơn.",
+        "en": "The new regulation better safeguards consumers' rights."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0034",
+    "hanzi": "被动",
+    "pinyin": "bèidòng",
+    "meaning": {
+      "vi": "bị động",
+      "en": "passive"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "遇事要主动解决，不要总是太被动。",
+      "pinyin": "Yùshì yào zhǔdòng jiějué, búyào zǒngshì tài bèidòng.",
+      "meaning": {
+        "vi": "Gặp chuyện phải chủ động giải quyết, đừng lúc nào cũng quá bị động.",
+        "en": "You should solve problems proactively instead of always being too passive."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0035",
+    "hanzi": "悲观",
+    "pinyin": "bēiguān",
+    "meaning": {
+      "vi": "bi quan",
+      "en": "pessimistic"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "困难只是暂时的，别太悲观。",
+      "pinyin": "Kùnnan zhǐshì zànshí de, bié tài bēiguān.",
+      "meaning": {
+        "vi": "Khó khăn chỉ là tạm thời thôi, đừng quá bi quan.",
+        "en": "Difficulties are only temporary, so don't be too pessimistic."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0036",
+    "hanzi": "北极",
+    "pinyin": "běijí",
+    "meaning": {
+      "vi": "Bắc Cực",
+      "en": "the North Pole; the Arctic"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "北极的气候一年到头都非常寒冷。",
+      "pinyin": "Běijí de qìhòu yì nián dào tóu dōu fēicháng hánlěng.",
+      "meaning": {
+        "vi": "Khí hậu ở Bắc Cực vô cùng lạnh giá quanh năm.",
+        "en": "The climate in the Arctic is extremely cold all year round."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0037",
+    "hanzi": "悲剧",
+    "pinyin": "bēijù",
+    "meaning": {
+      "vi": "bi kịch",
+      "en": "tragedy"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部小说的结局是一场令人心痛的悲剧。",
+      "pinyin": "Zhè bù xiǎoshuō de jiéjú shì yì chǎng lìng rén xīntòng de bēijù.",
+      "meaning": {
+        "vi": "Kết cục của cuốn tiểu thuyết này là một bi kịch đau lòng.",
+        "en": "The ending of this novel is a heartbreaking tragedy."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0038",
+    "hanzi": "北美洲",
+    "pinyin": "Běiměizhōu",
+    "meaning": {
+      "vi": "Bắc Mỹ; châu Bắc Mỹ",
+      "en": "North America"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "加拿大位于北美洲的北部。",
+      "pinyin": "Jiānádà wèiyú Běiměizhōu de běibù.",
+      "meaning": {
+        "vi": "Canada nằm ở phía bắc của châu Bắc Mỹ.",
+        "en": "Canada is located in the northern part of North America."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0039",
+    "hanzi": "被迫",
+    "pinyin": "bèipò",
+    "meaning": {
+      "vi": "bị ép buộc",
+      "en": "to be forced; to be compelled"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "因为下大雨，比赛被迫推迟到明天。",
+      "pinyin": "Yīnwèi xià dà yǔ, bǐsài bèipò tuīchí dào míngtiān.",
+      "meaning": {
+        "vi": "Vì trời mưa to nên trận đấu buộc phải hoãn sang ngày mai.",
+        "en": "Because of heavy rain, the match was forced to be postponed until tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0040",
+    "hanzi": "悲伤",
+    "pinyin": "bēishāng",
+    "meaning": {
+      "vi": "đau buồn; bi thương",
+      "en": "sad; sorrowful"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "听到这个消息，她心里非常悲伤。",
+      "pinyin": "Tīngdào zhège xiāoxi, tā xīnlǐ fēicháng bēishāng.",
+      "meaning": {
+        "vi": "Nghe thấy tin này, trong lòng cô ấy vô cùng đau buồn.",
+        "en": "Upon hearing the news, she felt very sad."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0041",
+    "hanzi": "背心",
+    "pinyin": "bèixīn",
+    "meaning": {
+      "vi": "áo ba lỗ; áo gi-lê",
+      "en": "sleeveless top; tank top; vest"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "夏天跑步时他喜欢穿运动背心。",
+      "pinyin": "Xiàtiān pǎobù shí tā xǐhuan chuān yùndòng bèixīn.",
+      "meaning": {
+        "vi": "Mùa hè khi chạy bộ anh ấy thích mặc áo ba lỗ thể thao.",
+        "en": "He likes wearing a sports tank top when running in summer."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0042",
+    "hanzi": "备用",
+    "pinyin": "bèiyòng",
+    "meaning": {
+      "vi": "dự phòng",
+      "en": "spare; backup; for reserve use"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "出门旅行最好多带一个备用电池。",
+      "pinyin": "Chūmén lǚxíng zuìhǎo duō dài yíge bèiyòng diànchí.",
+      "meaning": {
+        "vi": "Đi du lịch tốt nhất nên mang thêm một cục pin dự phòng.",
+        "en": "It is best to bring an extra spare battery when traveling."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0043",
+    "hanzi": "倍增",
+    "pinyin": "bèizēng",
+    "meaning": {
+      "vi": "tăng gấp bội",
+      "en": "to multiply; to increase manifold"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家公司的用户数量在半年内倍增。",
+      "pinyin": "Zhè jiā gōngsī de yònghù shùliàng zài bàn nián nèi bèizēng.",
+      "meaning": {
+        "vi": "Số lượng người dùng của công ty này tăng gấp bội trong vòng nửa năm.",
+        "en": "This company's number of users multiplied within half a year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0044",
+    "hanzi": "本能",
+    "pinyin": "běnnéng",
+    "meaning": {
+      "vi": "bản năng",
+      "en": "instinct; instinctively"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "保护孩子是每一位父母的本能。",
+      "pinyin": "Bǎohù háizi shì měi yí wèi fùmǔ de běnnéng.",
+      "meaning": {
+        "vi": "Bảo vệ con cái là bản năng của mỗi bậc cha mẹ.",
+        "en": "Protecting their children is every parent's instinct."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0045",
+    "hanzi": "奔跑",
+    "pinyin": "bēnpǎo",
+    "meaning": {
+      "vi": "chạy; chạy băng băng",
+      "en": "to run"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "孩子们在公园的草地上开心地奔跑。",
+      "pinyin": "Háizimen zài gōngyuán de cǎodì shàng kāixīn de bēnpǎo.",
+      "meaning": {
+        "vi": "Lũ trẻ vui vẻ chạy nhảy trên bãi cỏ trong công viên.",
+        "en": "The children are running happily on the grass in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0046",
+    "hanzi": "本身",
+    "pinyin": "běnshēn",
+    "meaning": {
+      "vi": "bản thân",
+      "en": "itself; oneself; in itself"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这件事情本身其实并没有那么复杂。",
+      "pinyin": "Zhè jiàn shìqing běnshēn qíshí bìng méiyǒu nàme fùzá.",
+      "meaning": {
+        "vi": "Bản thân chuyện này thực ra không hề phức tạp đến thế.",
+        "en": "This matter itself is actually not that complicated."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0047",
+    "hanzi": "本土",
+    "pinyin": "běntǔ",
+    "meaning": {
+      "vi": "bản địa; trong nước",
+      "en": "local; native; domestic"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "越来越多年轻人喜欢支持本土品牌。",
+      "pinyin": "Yuèláiyuè duō niánqīngrén xǐhuan zhīchí běntǔ pǐnpái.",
+      "meaning": {
+        "vi": "Ngày càng nhiều người trẻ thích ủng hộ các thương hiệu bản địa.",
+        "en": "More and more young people like supporting local brands."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0048",
+    "hanzi": "闭",
+    "pinyin": "bì",
+    "meaning": {
+      "vi": "đóng; nhắm",
+      "en": "to close; to shut"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他闭上眼睛休息了一会儿。",
+      "pinyin": "Tā bì shàng yǎnjing xiūxi le yíhuìr.",
+      "meaning": {
+        "vi": "Anh ấy nhắm mắt nghỉ ngơi một lát.",
+        "en": "He closed his eyes and rested for a while."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0049",
+    "hanzi": "避",
+    "pinyin": "bì",
+    "meaning": {
+      "vi": "tránh; né tránh",
+      "en": "to avoid; to evade"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们早点出发，好避开上班高峰。",
+      "pinyin": "Wǒmen zǎodiǎn chūfā, hǎo bìkāi shàngbān gāofēng.",
+      "meaning": {
+        "vi": "Chúng ta xuất phát sớm một chút để tránh giờ cao điểm đi làm.",
+        "en": "Let's leave a bit early to avoid the morning rush hour."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0050",
+    "hanzi": "逼",
+    "pinyin": "bī",
+    "meaning": {
+      "vi": "ép buộc; bức ép",
+      "en": "to force; to compel; to press"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "如果他不愿意，就别再逼他了。",
+      "pinyin": "Rúguǒ tā bú yuànyì, jiù bié zài bī tā le.",
+      "meaning": {
+        "vi": "Nếu anh ấy không muốn thì đừng ép anh ấy nữa.",
+        "en": "If he is not willing, stop forcing him."
+      }
+    }
+  }
+]

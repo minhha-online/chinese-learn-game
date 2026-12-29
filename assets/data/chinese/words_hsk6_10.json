@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0451",
+    "hanzi": "公告",
+    "pinyin": "gōnggào",
+    "meaning": {
+      "vi": "thông báo; cáo thị",
+      "en": "announcement; public notice; to announce"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "学校昨天发布了最新的考试公告。",
+      "pinyin": "Xuéxiào zuótiān fābù le zuìxīn de kǎoshì gōnggào.",
+      "meaning": {
+        "vi": "Hôm qua nhà trường đã đăng thông báo thi mới nhất.",
+        "en": "Yesterday the school released the latest exam announcement."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0452",
+    "hanzi": "巩固",
+    "pinyin": "gǒnggù",
+    "meaning": {
+      "vi": "củng cố; làm vững chắc",
+      "en": "to consolidate; to strengthen; solid"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "多做练习可以巩固学过的知识。",
+      "pinyin": "Duō zuò liànxí kěyǐ gǒnggù xuéguo de zhīshi.",
+      "meaning": {
+        "vi": "Làm nhiều bài tập có thể củng cố kiến thức đã học.",
+        "en": "Doing more exercises can consolidate the knowledge you have learned."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0453",
+    "hanzi": "共计",
+    "pinyin": "gòngjì",
+    "meaning": {
+      "vi": "tổng cộng; cộng lại là",
+      "en": "to amount to; to total; in total"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这次旅行的花费共计三千元。",
+      "pinyin": "Zhè cì lǚxíng de huāfèi gòngjì sānqiān yuán.",
+      "meaning": {
+        "vi": "Chi phí chuyến du lịch lần này tổng cộng là ba nghìn tệ.",
+        "en": "The expenses for this trip totaled three thousand yuan."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0454",
+    "hanzi": "供给",
+    "pinyin": "gōngjǐ",
+    "meaning": {
+      "vi": "cung ứng; cung cấp",
+      "en": "to supply; to provide; supply"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "冬天要保证暖气的稳定供给。",
+      "pinyin": "Dōngtiān yào bǎozhèng nuǎnqì de wěndìng gōngjǐ.",
+      "meaning": {
+        "vi": "Mùa đông cần đảm bảo nguồn cung sưởi ấm ổn định.",
+        "en": "In winter, a stable supply of heating must be guaranteed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0455",
+    "hanzi": "攻击",
+    "pinyin": "gōngjī",
+    "meaning": {
+      "vi": "tấn công; công kích",
+      "en": "to attack; to assault; attack"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家公司的网站遭到了网络攻击。",
+      "pinyin": "Zhè jiā gōngsī de wǎngzhàn zāodào le wǎngluò gōngjī.",
+      "meaning": {
+        "vi": "Trang web của công ty này đã bị tấn công mạng.",
+        "en": "This company's website suffered a cyber attack."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0456",
+    "hanzi": "公开",
+    "pinyin": "gōngkāi",
+    "meaning": {
+      "vi": "công khai; mở rộng cho công chúng",
+      "en": "public; open; to make public"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "比赛结果明天将在网上公开宣布。",
+      "pinyin": "Bǐsài jiéguǒ míngtiān jiāng zài wǎngshàng gōngkāi xuānbù.",
+      "meaning": {
+        "vi": "Kết quả cuộc thi ngày mai sẽ được công bố công khai trên mạng.",
+        "en": "The competition results will be publicly announced online tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0457",
+    "hanzi": "公民",
+    "pinyin": "gōngmín",
+    "meaning": {
+      "vi": "công dân",
+      "en": "citizen"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每个公民都应该遵守国家法律。",
+      "pinyin": "Měi ge gōngmín dōu yīnggāi zūnshǒu guójiā fǎlǜ.",
+      "meaning": {
+        "vi": "Mỗi công dân đều nên tuân thủ pháp luật quốc gia.",
+        "en": "Every citizen should abide by national laws."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0458",
+    "hanzi": "公认",
+    "pinyin": "gōngrèn",
+    "meaning": {
+      "vi": "được công nhận rộng rãi; thừa nhận chung",
+      "en": "generally recognized; universally acknowledged"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他是大家公认的优秀运动员。",
+      "pinyin": "Tā shì dàjiā gōngrèn de yōuxiù yùndòngyuán.",
+      "meaning": {
+        "vi": "Anh ấy là vận động viên xuất sắc được mọi người công nhận.",
+        "en": "He is widely recognized as an outstanding athlete."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0459",
+    "hanzi": "功效",
+    "pinyin": "gōngxiào",
+    "meaning": {
+      "vi": "công hiệu; hiệu quả; tác dụng",
+      "en": "efficacy; effect; effectiveness"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种草药有很好的止痛功效。",
+      "pinyin": "Zhè zhǒng cǎoyào yǒu hěn hǎo de zhǐtòng gōngxiào.",
+      "meaning": {
+        "vi": "Loại thảo dược này có công hiệu giảm đau rất tốt.",
+        "en": "This herbal medicine has a very good pain-relieving effect."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0460",
+    "hanzi": "工序",
+    "pinyin": "gōngxù",
+    "meaning": {
+      "vi": "công đoạn; quy trình sản xuất",
+      "en": "working procedure; manufacturing process"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "工厂改进了产品的主要生产工序。",
+      "pinyin": "Gōngchǎng gǎijìn le chǎnpǐn de zhǔyào shēngchǎn gōngxù.",
+      "meaning": {
+        "vi": "Nhà máy đã cải tiến công đoạn sản xuất chính của sản phẩm.",
+        "en": "The factory improved the main production process of the product."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0461",
+    "hanzi": "公益",
+    "pinyin": "gōngyì",
+    "meaning": {
+      "vi": "công ích; lợi ích chung",
+      "en": "public welfare; public good"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大学生们周末经常参加公益活动。",
+      "pinyin": "Dàxuéshengmen zhōumò jīngcháng cānjiā gōngyì huódòng.",
+      "meaning": {
+        "vi": "Các sinh viên thường tham gia hoạt động công ích vào cuối tuần.",
+        "en": "College students often take part in public welfare activities on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0462",
+    "hanzi": "供应",
+    "pinyin": "gōngyìng",
+    "meaning": {
+      "vi": "cung cấp; cung ứng",
+      "en": "to supply; supply"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "超市保证每天新鲜蔬菜的供应。",
+      "pinyin": "Chāoshì bǎozhèng měitiān xīnxiān shūcài de gōngyìng.",
+      "meaning": {
+        "vi": "Siêu thị đảm bảo nguồn cung rau tươi mỗi ngày.",
+        "en": "The supermarket ensures a daily supply of fresh vegetables."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0463",
+    "hanzi": "公元",
+    "pinyin": "gōngyuán",
+    "meaning": {
+      "vi": "Công nguyên",
+      "en": "Common Era (CE); AD"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座古城建于公元一千多年前。",
+      "pinyin": "Zhè zuò gǔchéng jiàn yú gōngyuán yìqiān duō nián qián.",
+      "meaning": {
+        "vi": "Thành cổ này được xây dựng vào hơn một nghìn năm trước Công nguyên.",
+        "en": "This ancient city was built more than a thousand years BCE."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0464",
+    "hanzi": "公正",
+    "pinyin": "gōngzhèng",
+    "meaning": {
+      "vi": "công chính; công bằng",
+      "en": "fair; just; impartial"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "裁判对这场比赛做出了公正评价。",
+      "pinyin": "Cáipàn duì zhè chǎng bǐsài zuòchū le gōngzhèng píngjià.",
+      "meaning": {
+        "vi": "Trọng tài đã đưa ra đánh giá công bằng cho trận đấu này.",
+        "en": "The referee gave a fair evaluation of this match."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0465",
+    "hanzi": "公众",
+    "pinyin": "gōngzhòng",
+    "meaning": {
+      "vi": "công chúng",
+      "en": "the public; general public"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座博物馆免费向公众开放。",
+      "pinyin": "Zhè zuò bówùguǎn miǎnfèi xiàng gōngzhòng kāifàng.",
+      "meaning": {
+        "vi": "Bảo tàng này mở cửa miễn phí cho công chúng.",
+        "en": "This museum is open to the public free of charge."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0466",
+    "hanzi": "公主",
+    "pinyin": "gōngzhǔ",
+    "meaning": {
+      "vi": "công chúa",
+      "en": "princess"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "女儿非常喜欢听公主的童话故事。",
+      "pinyin": "Nǚ'ér fēicháng xǐhuan tīng gōngzhǔ de tónghuà gùshi.",
+      "meaning": {
+        "vi": "Con gái rất thích nghe truyện cổ tích về công chúa.",
+        "en": "My daughter really likes listening to fairy tales about princesses."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0467",
+    "hanzi": "沟",
+    "pinyin": "gōu",
+    "meaning": {
+      "vi": "rãnh; mương; khe",
+      "en": "ditch; trench; gully"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "下大雨后，路边的排水沟满了。",
+      "pinyin": "Xià dàyǔ hòu, lùbiān de páishuǐgōu mǎn le.",
+      "meaning": {
+        "vi": "Sau trận mưa to, rãnh thoát nước bên đường đã đầy.",
+        "en": "After the heavy rain, the drainage ditch along the road filled up."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0468",
+    "hanzi": "构造",
+    "pinyin": "gòuzào",
+    "meaning": {
+      "vi": "cấu tạo; kết cấu; xây dựng",
+      "en": "structure; construction; to construct"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这款新型机器的内部构造很复杂。",
+      "pinyin": "Zhè kuǎn xīnxíng jīqì de nèibù gòuzào hěn fùzá.",
+      "meaning": {
+        "vi": "Cấu tạo bên trong của chiếc máy kiểu mới này rất phức tạp.",
+        "en": "The internal structure of this new machine is very complex."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0469",
+    "hanzi": "顾",
+    "pinyin": "gù",
+    "meaning": {
+      "vi": "quan tâm; chăm lo; đoái hoài; ngoái nhìn",
+      "en": "to attend to; to look after; to take into consideration; to look back"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他工作太忙，经常顾不上吃饭。",
+      "pinyin": "Tā gōngzuò tài máng, jīngcháng gù bú shàng chīfàn.",
+      "meaning": {
+        "vi": "Anh ấy bận việc quá nên thường không kịp ăn cơm.",
+        "en": "He is so busy with work that he often has no time to eat."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0470",
+    "hanzi": "拐",
+    "pinyin": "guǎi",
+    "meaning": {
+      "vi": "rẽ; quẹo",
+      "en": "to turn (a corner); to limp; to abduct"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "往前走到十字路口向右拐。",
+      "pinyin": "Wǎng qián zǒu dào shízì lùkǒu xiàng yòu guǎi.",
+      "meaning": {
+        "vi": "Đi thẳng đến ngã tư rồi rẽ phải.",
+        "en": "Walk straight ahead to the crossroads and turn right."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0471",
+    "hanzi": "拐弯",
+    "pinyin": "guǎiwān",
+    "meaning": {
+      "vi": "rẽ ngoặt; vòng cua",
+      "en": "to turn a corner; to make a turn"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "前面拐弯的地方有一个书店。",
+      "pinyin": "Qiánmian guǎiwān de dìfang yǒu yí ge shūdiàn.",
+      "meaning": {
+        "vi": "Chỗ rẽ phía trước có một hiệu sách.",
+        "en": "There is a bookstore just around the corner ahead."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0472",
+    "hanzi": "罐",
+    "pinyin": "guàn",
+    "meaning": {
+      "vi": "lon; bình; lọ; hũ",
+      "en": "can; jar; pot; tin"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "妈妈把蜂蜜装进了玻璃罐里。",
+      "pinyin": "Māma bǎ fēngmì zhuāngjìn le bōliguàn li.",
+      "meaning": {
+        "vi": "Mẹ đổ mật ong vào trong lọ thủy tinh.",
+        "en": "Mom poured the honey into a glass jar."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0473",
+    "hanzi": "官",
+    "pinyin": "guān",
+    "meaning": {
+      "vi": "quan; quan chức",
+      "en": "official; government officer"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "故事里的那位县官非常清廉。",
+      "pinyin": "Gùshi li de nà wèi xiànguān fēicháng qīnglián.",
+      "meaning": {
+        "vi": "Vị quan huyện trong câu chuyện rất thanh liêm.",
+        "en": "The county magistrate in the story was very honest."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0474",
+    "hanzi": "关爱",
+    "pinyin": "guān'ài",
+    "meaning": {
+      "vi": "quan tâm; yêu thương; chăm sóc",
+      "en": "to care for; to show loving care for"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "全社会都应该关爱留守儿童。",
+      "pinyin": "Quán shèhuì dōu yīnggāi guān'ài liúshǒu értóng.",
+      "meaning": {
+        "vi": "Toàn xã hội đều nên quan tâm đến trẻ em xa cha mẹ.",
+        "en": "All of society should care for left-behind children."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0475",
+    "hanzi": "管道",
+    "pinyin": "guǎndào",
+    "meaning": {
+      "vi": "đường ống; kênh",
+      "en": "pipeline; pipe; channel"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "工人正在修理地下排水管道。",
+      "pinyin": "Gōngrén zhèngzài xiūlǐ dìxià páishuǐ guǎndào.",
+      "meaning": {
+        "vi": "Công nhân đang sửa đường ống thoát nước ngầm.",
+        "en": "Workers are repairing the underground drainage pipeline."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0476",
+    "hanzi": "官方",
+    "pinyin": "guānfāng",
+    "meaning": {
+      "vi": "chính thức; thuộc cơ quan nhà nước",
+      "en": "official; authoritative"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请大家以官方发布的消息为准。",
+      "pinyin": "Qǐng dàjiā yǐ guānfāng fābù de xiāoxi wéi zhǔn.",
+      "meaning": {
+        "vi": "Xin mọi người lấy thông tin chính thức được công bố làm chuẩn.",
+        "en": "Please rely on the officially released information."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0477",
+    "hanzi": "广阔",
+    "pinyin": "guǎngkuò",
+    "meaning": {
+      "vi": "rộng lớn; bao la",
+      "en": "vast; wide; extensive"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "草原上有着非常广阔的天地。",
+      "pinyin": "Cǎoyuán shàng yǒuzhe fēicháng guǎngkuò de tiāndì.",
+      "meaning": {
+        "vi": "Trên thảo nguyên có đất trời vô cùng rộng lớn.",
+        "en": "On the grasslands there is a vast open expanse."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0478",
+    "hanzi": "观光",
+    "pinyin": "guānguāng",
+    "meaning": {
+      "vi": "tham quan; du lịch ngắm cảnh",
+      "en": "to go sightseeing; sightseeing"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每年夏天有很多游客来这里观光。",
+      "pinyin": "Měinián xiàtiān yǒu hěn duō yóukè lái zhèlǐ guānguāng.",
+      "meaning": {
+        "vi": "Mỗi mùa hè có rất nhiều du khách đến đây tham quan.",
+        "en": "Every summer many tourists come here for sightseeing."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0479",
+    "hanzi": "关怀",
+    "pinyin": "guānhuái",
+    "meaning": {
+      "vi": "quan tâm; săn sóc; ân cần",
+      "en": "to care about; care; concern"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师对每位同学都十分关怀。",
+      "pinyin": "Lǎoshī duì měi wèi tóngxué dōu shífēn guānhuái.",
+      "meaning": {
+        "vi": "Thầy cô đều hết sức quan tâm đến từng học sinh.",
+        "en": "The teacher shows great care for every student."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0480",
+    "hanzi": "关联",
+    "pinyin": "guānlián",
+    "meaning": {
+      "vi": "liên quan; có mối liên hệ",
+      "en": "to be related; to be connected; correlation"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这两个事件之间有着密切关联。",
+      "pinyin": "Zhè liǎng ge shìjiàn zhījiān yǒuzhe mìqiè guānlián.",
+      "meaning": {
+        "vi": "Giữa hai sự kiện này có mối liên hệ mật thiết.",
+        "en": "There is a close connection between these two events."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0481",
+    "hanzi": "观赏",
+    "pinyin": "guānshǎng",
+    "meaning": {
+      "vi": "thưởng thức; ngắm nghía",
+      "en": "to view and admire; to watch; to appreciate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们站在山顶观赏美丽的日出。",
+      "pinyin": "Wǒmen zhàn zài shāndǐng guānshǎng měilì de rìchū.",
+      "meaning": {
+        "vi": "Chúng tôi đứng trên đỉnh núi ngắm bình minh tuyệt đẹp.",
+        "en": "We stood on the mountaintop admiring the beautiful sunrise."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0482",
+    "hanzi": "官员",
+    "pinyin": "guānyuán",
+    "meaning": {
+      "vi": "quan chức; viên chức chính phủ",
+      "en": "official; government official"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "几位政府官员出席了开幕式。",
+      "pinyin": "Jǐ wèi zhèngfǔ guānyuán chūxí le kāimùshì.",
+      "meaning": {
+        "vi": "Một vài quan chức chính phủ đã tham dự lễ khai mạc.",
+        "en": "Several government officials attended the opening ceremony."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0483",
+    "hanzi": "古典",
+    "pinyin": "gǔdiǎn",
+    "meaning": {
+      "vi": "cổ điển",
+      "en": "classical"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "爷爷每天晚上都听古典音乐。",
+      "pinyin": "Yéye měitiān wǎnshang dōu tīng gǔdiǎn yīnyuè.",
+      "meaning": {
+        "vi": "Ông nội tối nào cũng nghe nhạc cổ điển.",
+        "en": "Grandpa listens to classical music every evening."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0484",
+    "hanzi": "孤独",
+    "pinyin": "gūdú",
+    "meaning": {
+      "vi": "cô độc; cô đơn",
+      "en": "lonely; solitary"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "一个人住在国外有时会感到孤独。",
+      "pinyin": "Yí ge rén zhù zài guówài yǒushí huì gǎndào gūdú.",
+      "meaning": {
+        "vi": "Sống một mình ở nước ngoài đôi khi sẽ cảm thấy cô đơn.",
+        "en": "Living alone abroad can sometimes feel lonely."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0485",
+    "hanzi": "姑姑",
+    "pinyin": "gūgu",
+    "meaning": {
+      "vi": "cô (chị hoặc em gái của bố)",
+      "en": "paternal aunt (father's sister)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "姑姑周末带了很多水果来看我们。",
+      "pinyin": "Gūgu zhōumò dài le hěn duō shuǐguǒ lái kàn wǒmen.",
+      "meaning": {
+        "vi": "Cuối tuần cô mang rất nhiều hoa quả đến thăm chúng tôi.",
+        "en": "My aunt brought a lot of fruit to visit us over the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0486",
+    "hanzi": "跪",
+    "pinyin": "guì",
+    "meaning": {
+      "vi": "quỳ; quỳ xuống",
+      "en": "to kneel"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "孩子跪在地上找掉下的钥匙。",
+      "pinyin": "Háizi guì zài dìshang zhǎo diàoxià de yàoshi.",
+      "meaning": {
+        "vi": "Đứa bé quỳ trên sàn tìm chiếc chìa khóa bị rơi.",
+        "en": "The child knelt on the floor looking for the dropped key."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0487",
+    "hanzi": "归",
+    "pinyin": "guī",
+    "meaning": {
+      "vi": "trở về; thuộc về; do ai phụ trách",
+      "en": "to return; to belong to; to be in the charge of"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这些图书现在都归你来保管。",
+      "pinyin": "Zhèxiē túshū xiànzài dōu guī nǐ lái bǎoguǎn.",
+      "meaning": {
+        "vi": "Những cuốn sách này bây giờ đều do bạn phụ trách giữ gìn.",
+        "en": "These books are now all in your care to keep."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0488",
+    "hanzi": "轨道",
+    "pinyin": "guǐdào",
+    "meaning": {
+      "vi": "đường ray; quỹ đạo",
+      "en": "track; rail; orbit"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这颗卫星已经进入了预定轨道。",
+      "pinyin": "Zhè kē wèixīng yǐjīng jìnrù le yùdìng guǐdào.",
+      "meaning": {
+        "vi": "Vệ tinh này đã đi vào quỹ đạo dự kiến.",
+        "en": "This satellite has already entered its planned orbit."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0489",
+    "hanzi": "规范",
+    "pinyin": "guīfàn",
+    "meaning": {
+      "vi": "quy phạm; chuẩn mực; chuẩn hóa",
+      "en": "standard; norm; to standardize; to regulate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "写汉字时一定要注意笔顺规范。",
+      "pinyin": "Xiě Hànzì shí yídìng yào zhùyì bǐshùn guīfàn.",
+      "meaning": {
+        "vi": "Khi viết chữ Hán nhất định phải chú ý chuẩn mực thứ tự nét.",
+        "en": "When writing Chinese characters, always pay attention to standard stroke order."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0490",
+    "hanzi": "规划",
+    "pinyin": "guīhuà",
+    "meaning": {
+      "vi": "quy hoạch; lập kế hoạch dài hạn",
+      "en": "plan; planning; to plan"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "市政府公布了新的城市规划方案。",
+      "pinyin": "Shì zhèngfǔ gōngbù le xīn de chéngshì guīhuà fāng'àn.",
+      "meaning": {
+        "vi": "Chính quyền thành phố đã công bố phương án quy hoạch đô thị mới.",
+        "en": "The city government announced the new urban planning proposal."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0491",
+    "hanzi": "归还",
+    "pinyin": "guīhuán",
+    "meaning": {
+      "vi": "trả lại; hoàn trả",
+      "en": "to return (something borrowed)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "借的图书需要在两周内归还。",
+      "pinyin": "Jiè de túshū xūyào zài liǎng zhōu nèi guīhuán.",
+      "meaning": {
+        "vi": "Sách mượn cần được trả lại trong vòng hai tuần.",
+        "en": "Borrowed books need to be returned within two weeks."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0492",
+    "hanzi": "规矩",
+    "pinyin": "guīju",
+    "meaning": {
+      "vi": "quy củ; quy tắc; nề nếp; đàng hoàng",
+      "en": "rule; custom; well-behaved"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个孩子很有礼貌，也很守规矩。",
+      "pinyin": "Zhè ge háizi hěn yǒu lǐmào, yě hěn shǒu guīju.",
+      "meaning": {
+        "vi": "Đứa bé này rất lễ phép, cũng rất tuân thủ quy tắc.",
+        "en": "This child is very polite and well-behaved."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0493",
+    "hanzi": "贵重",
+    "pinyin": "guìzhòng",
+    "meaning": {
+      "vi": "quý giá; quý trọng",
+      "en": "valuable; precious"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "出门旅游时请保管好贵重物品。",
+      "pinyin": "Chūmén lǚyóu shí qǐng bǎoguǎn hǎo guìzhòng wùpǐn.",
+      "meaning": {
+        "vi": "Khi đi du lịch xin hãy giữ gìn cẩn thận đồ đạc quý giá.",
+        "en": "Please take good care of your valuables when traveling."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0494",
+    "hanzi": "古迹",
+    "pinyin": "gǔjì",
+    "meaning": {
+      "vi": "di tích cổ; cổ tích",
+      "en": "historic site; place of historic interest"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座城市保留着许多历史古迹。",
+      "pinyin": "Zhè zuò chéngshì bǎoliú zhe xǔduō lìshǐ gǔjì.",
+      "meaning": {
+        "vi": "Thành phố này còn lưu giữ nhiều di tích lịch sử.",
+        "en": "This city preserves many historic sites."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0495",
+    "hanzi": "棍",
+    "pinyin": "gùn",
+    "meaning": {
+      "vi": "gậy; côn",
+      "en": "stick; rod; club"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他捡起地上的木棍赶走了野狗。",
+      "pinyin": "Tā jiǎnqǐ dìshang de mùgùn gǎnzǒu le yěgǒu.",
+      "meaning": {
+        "vi": "Anh ấy nhặt cây gậy gỗ dưới đất đuổi con chó hoang đi.",
+        "en": "He picked up a wooden stick on the ground and chased away the stray dog."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0496",
+    "hanzi": "国宝",
+    "pinyin": "guóbǎo",
+    "meaning": {
+      "vi": "quốc bảo; bảo vật quốc gia",
+      "en": "national treasure"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大熊猫是中国珍贵的国宝。",
+      "pinyin": "Dàxióngmāo shì Zhōngguó zhēnguì de guóbǎo.",
+      "meaning": {
+        "vi": "Gấu trúc lớn là quốc bảo quý giá của Trung Quốc.",
+        "en": "The giant panda is a precious national treasure of China."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0497",
+    "hanzi": "国产",
+    "pinyin": "guóchǎn",
+    "meaning": {
+      "vi": "sản xuất trong nước; nội địa",
+      "en": "domestically produced; made in one's country"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "最近几年国产电影拍得越来越好。",
+      "pinyin": "Zuìjìn jǐ nián guóchǎn diànyǐng pāi de yuèláiyuè hǎo.",
+      "meaning": {
+        "vi": "Mấy năm gần đây phim nội địa làm ngày càng hay hơn.",
+        "en": "In recent years, domestic films have been made better and better."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0498",
+    "hanzi": "过渡",
+    "pinyin": "guòdù",
+    "meaning": {
+      "vi": "chuyển tiếp; quá độ",
+      "en": "transition; to transition"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "新制度实行前需要一个过渡期。",
+      "pinyin": "Xīn zhìdù shíxíng qián xūyào yí ge guòdùqī.",
+      "meaning": {
+        "vi": "Trước khi chế độ mới được thực hiện cần có một giai đoạn chuyển tiếp.",
+        "en": "A transition period is needed before the new system takes effect."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0499",
+    "hanzi": "国歌",
+    "pinyin": "guógē",
+    "meaning": {
+      "vi": "quốc ca",
+      "en": "national anthem"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "升旗仪式上，全场一起唱国歌。",
+      "pinyin": "Shēngqí yíshì shàng, quánchǎng yìqǐ chàng guógē.",
+      "meaning": {
+        "vi": "Trong lễ chào cờ, toàn trường cùng nhau hát quốc ca.",
+        "en": "At the flag-raising ceremony, everyone sang the national anthem together."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0500",
+    "hanzi": "过后",
+    "pinyin": "guòhòu",
+    "meaning": {
+      "vi": "sau đó; qua đi rồi",
+      "en": "afterwards; after (an event)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "春节过后，大家又开始忙起来了。",
+      "pinyin": "Chūnjié guòhòu, dàjiā yòu kāishǐ máng qǐlai le.",
+      "meaning": {
+        "vi": "Sau Tết Nguyên đán, mọi người lại bắt đầu bận rộn trở lại.",
+        "en": "After the Spring Festival, everyone started getting busy again."
+      }
+    }
+  }
+]

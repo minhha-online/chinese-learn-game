@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0101",
+    "hanzi": "采纳",
+    "pinyin": "cǎinà",
+    "meaning": {
+      "vi": "tiếp thu; chấp nhận",
+      "en": "to adopt; to accept"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "经理最终采纳了大家提出的建议。",
+      "pinyin": "Jīnglǐ zuìzhōng cǎinà le dàjiā tíchū de jiànyì.",
+      "meaning": {
+        "vi": "Giám đốc cuối cùng đã tiếp thu ý kiến đề xuất của mọi người.",
+        "en": "The manager finally adopted the suggestions everyone put forward."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0102",
+    "hanzi": "才能",
+    "pinyin": "cáinéng",
+    "meaning": {
+      "vi": "năng lực; tài năng",
+      "en": "talent; ability"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他在团队管理方面很有才能。",
+      "pinyin": "Tā zài tuánduì guǎnlǐ fāngmiàn hěn yǒu cáinéng.",
+      "meaning": {
+        "vi": "Anh ấy rất có năng lực trong lĩnh vực quản lý đội nhóm.",
+        "en": "He has great talent in team management."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0103",
+    "hanzi": "彩票",
+    "pinyin": "cǎipiào",
+    "meaning": {
+      "vi": "vé số",
+      "en": "lottery ticket"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他偶尔会买一张彩票试试运气。",
+      "pinyin": "Tā ǒu'ěr huì mǎi yì zhāng cǎipiào shìshi yùnqi.",
+      "meaning": {
+        "vi": "Thỉnh thoảng anh ấy lại mua một tờ vé số thử vận may.",
+        "en": "He occasionally buys a lottery ticket to try his luck."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0104",
+    "hanzi": "财务",
+    "pinyin": "cáiwù",
+    "meaning": {
+      "vi": "tài chính",
+      "en": "finance; financial affairs"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们需要每月检查一次公司财务状况。",
+      "pinyin": "Wǒmen xūyào měi yuè jiǎnchá yí cì gōngsī cáiwù zhuàngkuàng.",
+      "meaning": {
+        "vi": "Chúng tôi cần kiểm tra tình hình tài chính của công ty mỗi tháng một lần.",
+        "en": "We need to check the company's financial status once a month."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0105",
+    "hanzi": "财物",
+    "pinyin": "cáiwù",
+    "meaning": {
+      "vi": "của cải; tiền bạc và tài sản",
+      "en": "money and valuables; property"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "离开房间时请随身带好贵重财物。",
+      "pinyin": "Líkāi fángjiān shí qǐng suíshēn dài hǎo guìzhòng cáiwù.",
+      "meaning": {
+        "vi": "Khi rời khỏi phòng, xin vui lòng mang theo tài sản quý giá bên mình.",
+        "en": "Please take your valuable belongings with you when leaving the room."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0106",
+    "hanzi": "材质",
+    "pinyin": "cáizhì",
+    "meaning": {
+      "vi": "chất liệu",
+      "en": "material; texture"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个杯子的材质很轻，也很耐用。",
+      "pinyin": "Zhège bēizi de cáizhì hěn qīng, yě hěn nàiyòng.",
+      "meaning": {
+        "vi": "Chất liệu của chiếc cốc này rất nhẹ và cũng rất bền.",
+        "en": "The material of this cup is very light and durable."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0107",
+    "hanzi": "仓库",
+    "pinyin": "cāngkù",
+    "meaning": {
+      "vi": "nhà kho; kho hàng",
+      "en": "warehouse; depot"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "所有的货物都已经运进仓库了。",
+      "pinyin": "Suǒyǒu de huòwù dōu yǐjīng yùn jìn cāngkù le.",
+      "meaning": {
+        "vi": "Tất cả hàng hóa đều đã được vận chuyển vào kho rồi.",
+        "en": "All the goods have already been moved into the warehouse."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0108",
+    "hanzi": "残疾",
+    "pinyin": "cánjí",
+    "meaning": {
+      "vi": "khuyết tật; tàn tật",
+      "en": "disability; disabled"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "社会应该给残疾人提供更多方便。",
+      "pinyin": "Shèhuì yīnggāi gěi cánjírén tígōng gèng duō fāngbiàn.",
+      "meaning": {
+        "vi": "Xã hội nên tạo thêm nhiều điều kiện thuận lợi cho người khuyết tật.",
+        "en": "Society should provide more convenience for people with disabilities."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0109",
+    "hanzi": "参展",
+    "pinyin": "cānzhǎn",
+    "meaning": {
+      "vi": "tham gia triển lãm",
+      "en": "to exhibit; to participate in an exhibition"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今年有上百家企业来这里参展。",
+      "pinyin": "Jīnnián yǒu shàng bǎi jiā qǐyè lái zhèlǐ cānzhǎn.",
+      "meaning": {
+        "vi": "Năm nay có hơn một trăm doanh nghiệp đến đây tham gia triển lãm.",
+        "en": "Over a hundred companies came here to exhibit this year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0110",
+    "hanzi": "草原",
+    "pinyin": "cǎoyuán",
+    "meaning": {
+      "vi": "thảo nguyên",
+      "en": "grassland; prairie"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我一直想去内蒙古看一看辽阔的草原。",
+      "pinyin": "Wǒ yìzhí xiǎng qù Nèi Měnggǔ kàn yi kàn liáokuò de cǎoyuán.",
+      "meaning": {
+        "vi": "Tôi luôn muốn đến Nội Mông ngắm nhìn thảo nguyên bao la.",
+        "en": "I have always wanted to go to Inner Mongolia to see the vast grasslands."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0111",
+    "hanzi": "侧",
+    "pinyin": "cè",
+    "meaning": {
+      "vi": "bên; phía; nghiêng về một bên",
+      "en": "side; to lean to one side"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "道路两侧种满了高大的树木。",
+      "pinyin": "Dàolù liǎng cè zhòng mǎn le gāodà de shùmù.",
+      "meaning": {
+        "vi": "Hai bên đường được trồng kín những hàng cây cao lớn.",
+        "en": "Both sides of the road are lined with tall trees."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0112",
+    "hanzi": "策划",
+    "pinyin": "cèhuà",
+    "meaning": {
+      "vi": "hoạch định; lên kế hoạch",
+      "en": "to plan; to scheme; planning"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这次校园活动是学生会精心策划的。",
+      "pinyin": "Zhè cì xiàoyuán huódòng shì xuéshēnghuì jīngxīn cèhuà de.",
+      "meaning": {
+        "vi": "Hoạt động trong trường lần này do hội sinh viên lên kế hoạch tỉ mỉ.",
+        "en": "This campus event was carefully planned by the student union."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0113",
+    "hanzi": "测量",
+    "pinyin": "cèliáng",
+    "meaning": {
+      "vi": "đo lường",
+      "en": "to measure; to survey"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "工人正在测量这间房子的长和宽。",
+      "pinyin": "Gōngrén zhèngzài cèliáng zhè jiān fángzi de cháng hé kuān.",
+      "meaning": {
+        "vi": "Người thợ đang đo chiều dài và chiều rộng của căn phòng này.",
+        "en": "The worker is measuring the length and width of this room."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0114",
+    "hanzi": "策略",
+    "pinyin": "cèlüè",
+    "meaning": {
+      "vi": "chiến lược; sách lược",
+      "en": "strategy; tactics"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "面对市场变化，我们要调整销售策略。",
+      "pinyin": "Miànduì shìchǎng biànhuà, wǒmen yào tiáozhěng xiāoshòu cèlüè.",
+      "meaning": {
+        "vi": "Trước sự thay đổi của thị trường, chúng ta phải điều chỉnh chiến lược bán hàng.",
+        "en": "Facing market changes, we need to adjust our sales strategy."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0115",
+    "hanzi": "层次",
+    "pinyin": "céngcì",
+    "meaning": {
+      "vi": "tầng bậc; cấp độ",
+      "en": "level; layer; hierarchy"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他的文章结构清晰，层次非常分明。",
+      "pinyin": "Tā de wénzhāng jiégòu qīngxī, céngcì fēicháng fēnmíng.",
+      "meaning": {
+        "vi": "Bài viết của anh ấy có bố cục rõ ràng, các tầng ý rất rành mạch.",
+        "en": "His article has a clear structure and very distinct levels."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0116",
+    "hanzi": "层面",
+    "pinyin": "céngmiàn",
+    "meaning": {
+      "vi": "phương diện; tầng diện; cấp độ",
+      "en": "level; aspect; dimension"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们需要从技术层面解决这个问题。",
+      "pinyin": "Wǒmen xūyào cóng jìshù céngmiàn jiějué zhège wèntí.",
+      "meaning": {
+        "vi": "Chúng ta cần giải quyết vấn đề này từ phương diện kỹ thuật.",
+        "en": "We need to solve this problem from a technical perspective."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0117",
+    "hanzi": "叉",
+    "pinyin": "chā",
+    "meaning": {
+      "vi": "nĩa; rẽ nhánh; dang ra",
+      "en": "fork; to branch; to spread apart"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "吃蛋糕的时候用小叉子比较方便。",
+      "pinyin": "Chī dàngāo de shíhou yòng xiǎo chāzi bǐjiào fāngbiàn.",
+      "meaning": {
+        "vi": "Khi ăn bánh ngọt thì dùng chiếc nĩa nhỏ khá tiện lợi.",
+        "en": "It is more convenient to use a small fork when eating cake."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0118",
+    "hanzi": "拆除",
+    "pinyin": "chāichú",
+    "meaning": {
+      "vi": "tháo dỡ",
+      "en": "to dismantle; to demolish"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "那座旧桥下周就要开始拆除了。",
+      "pinyin": "Nà zuò jiù qiáo xià zhōu jiù yào kāishǐ chāichú le.",
+      "meaning": {
+        "vi": "Cây cầu cũ đó tuần sau sẽ bắt đầu được tháo dỡ.",
+        "en": "That old bridge will begin to be demolished next week."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0119",
+    "hanzi": "产出",
+    "pinyin": "chǎnchū",
+    "meaning": {
+      "vi": "sản lượng; sản xuất ra",
+      "en": "to produce; output"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "改进技术以后，工厂的产出提高了。",
+      "pinyin": "Gǎijìn jìshù yǐhòu, gōngchǎng de chǎnchū tígāo le.",
+      "meaning": {
+        "vi": "Sau khi cải tiến kỹ thuật, sản lượng của nhà máy đã tăng lên.",
+        "en": "After improving the technology, the factory's output increased."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0120",
+    "hanzi": "产地",
+    "pinyin": "chǎndì",
+    "meaning": {
+      "vi": "nơi sản xuất",
+      "en": "place of origin; production area"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "包装上清楚地标明了产品的产地。",
+      "pinyin": "Bāozhuāng shàng qīngchu de biāomíng le chǎnpǐn de chǎndì.",
+      "meaning": {
+        "vi": "Trên bao bì ghi rõ nơi sản xuất của sản phẩm.",
+        "en": "The packaging clearly states the product's place of origin."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0121",
+    "hanzi": "肠",
+    "pinyin": "cháng",
+    "meaning": {
+      "vi": "ruột",
+      "en": "intestine"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "少吃生冷食物对肠胃更有好处。",
+      "pinyin": "Shǎo chī shēnglěng shíwù duì chángwèi gèng yǒu hǎochu.",
+      "meaning": {
+        "vi": "Ăn ít đồ sống và lạnh sẽ tốt hơn cho đường ruột và dạ dày.",
+        "en": "Eating less raw and cold food is better for the stomach and intestines."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0122",
+    "hanzi": "场次",
+    "pinyin": "chǎngcì",
+    "meaning": {
+      "vi": "suất diễn; trận đấu; số buổi",
+      "en": "session; screening; match"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "由于观众太多，剧院增加了演出场次。",
+      "pinyin": "Yóuyú guānzhòng tài duō, jùyuàn zēngjiā le yǎnchū chǎngcì.",
+      "meaning": {
+        "vi": "Vì khán giả quá đông nên nhà hát đã tăng thêm suất diễn.",
+        "en": "Because there were too many spectators, the theater added more showtimes."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0123",
+    "hanzi": "场地",
+    "pinyin": "chǎngdì",
+    "meaning": {
+      "vi": "địa điểm; sân bãi",
+      "en": "venue; site; field"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们已经选好了举办婚礼的场地。",
+      "pinyin": "Wǒmen yǐjīng xuǎn hǎo le jǔbàn hūnlǐ de chǎngdì.",
+      "meaning": {
+        "vi": "Chúng tôi đã chọn xong địa điểm tổ chức đám cưới rồi.",
+        "en": "We have already chosen the venue for the wedding."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0124",
+    "hanzi": "长短",
+    "pinyin": "chángduǎn",
+    "meaning": {
+      "vi": "độ dài; dài ngắn",
+      "en": "length"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这两条裤子的长短差不多一样。",
+      "pinyin": "Zhè liǎng tiáo kùzi de chángduǎn chàbuduō yíyàng.",
+      "meaning": {
+        "vi": "Độ dài của hai chiếc quần này gần như giống nhau.",
+        "en": "These two pairs of pants are about the same length."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0125",
+    "hanzi": "场馆",
+    "pinyin": "chǎngguǎn",
+    "meaning": {
+      "vi": "sân vận động; nhà thi đấu; địa điểm tổ chức",
+      "en": "venue; stadium; hall"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "市里新建了一座现代化的体育场馆。",
+      "pinyin": "Shì lǐ xīnjiàn le yí zuò xiàndàihuà de tǐyù chǎngguǎn.",
+      "meaning": {
+        "vi": "Thành phố vừa xây mới một nhà thi đấu thể thao hiện đại.",
+        "en": "The city newly built a modern sports venue."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0126",
+    "hanzi": "常规",
+    "pinyin": "chángguī",
+    "meaning": {
+      "vi": "thông thường; lệ thường",
+      "en": "routine; conventional; regular"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他每年都会去医院做一次常规检查。",
+      "pinyin": "Tā měinián dōu huì qù yīyuàn zuò yí cì chángguī jiǎnchá.",
+      "meaning": {
+        "vi": "Năm nào anh ấy cũng đến bệnh viện kiểm tra sức khỏe định kỳ một lần.",
+        "en": "He goes to the hospital for a routine check-up every year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0127",
+    "hanzi": "场合",
+    "pinyin": "chǎnghé",
+    "meaning": {
+      "vi": "dịp; hoàn cảnh; tình huống",
+      "en": "occasion; situation"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "在正式场合说话应该注意礼貌。",
+      "pinyin": "Zài zhèngshì chǎnghé shuōhuà yīnggāi zhùyì lǐmào.",
+      "meaning": {
+        "vi": "Khi nói chuyện ở những dịp trang trọng nên chú ý phép lịch sự.",
+        "en": "You should mind your manners when speaking on formal occasions."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0128",
+    "hanzi": "厂家",
+    "pinyin": "chǎngjiā",
+    "meaning": {
+      "vi": "nhà sản xuất",
+      "en": "manufacturer; factory"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "直接从厂家进货价格会便宜很多。",
+      "pinyin": "Zhíjiē cóng chǎngjiā jìnhuò jiàgé huì piányi hěn duō.",
+      "meaning": {
+        "vi": "Nhập hàng trực tiếp từ nhà sản xuất thì giá sẽ rẻ hơn nhiều.",
+        "en": "Buying stock directly from the manufacturer is much cheaper."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0129",
+    "hanzi": "场景",
+    "pinyin": "chǎngjǐng",
+    "meaning": {
+      "vi": "bối cảnh; cảnh tượng; tình huống",
+      "en": "scene; scenario; setting"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这款软件适用于多种不同的使用场景。",
+      "pinyin": "Zhè kuǎn ruǎnjiàn shìyòng yú duō zhǒng bùtóng de shǐyòng chǎngjǐng.",
+      "meaning": {
+        "vi": "Phần mềm này phù hợp với nhiều tình huống sử dụng khác nhau.",
+        "en": "This software is suitable for many different usage scenarios."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0130",
+    "hanzi": "场面",
+    "pinyin": "chǎngmiàn",
+    "meaning": {
+      "vi": "quang cảnh; khung cảnh; tình thế",
+      "en": "scene; spectacle; occasion"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "演唱会现场的气氛十分热烈，场面壮观。",
+      "pinyin": "Yǎnchànghuì xiànchǎng de qìfēn shífēn rèliè, chǎngmiàn zhuàngguān.",
+      "meaning": {
+        "vi": "Không khí tại buổi hòa nhạc vô cùng sôi động, quang cảnh thật hoành tráng.",
+        "en": "The atmosphere at the concert was very lively, and the scene was spectacular."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0131",
+    "hanzi": "常年",
+    "pinyin": "chángnián",
+    "meaning": {
+      "vi": "quanh năm",
+      "en": "all year round; for years"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座高山山顶上常年积着厚厚的雪。",
+      "pinyin": "Zhè zuò gāoshān shāndǐng shàng chángnián jī zhe hòuhòu de xuě.",
+      "meaning": {
+        "vi": "Trên đỉnh ngọn núi cao này quanh năm phủ tuyết dày.",
+        "en": "The top of this high mountain is covered with thick snow all year round."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0132",
+    "hanzi": "厂商",
+    "pinyin": "chǎngshāng",
+    "meaning": {
+      "vi": "nhà sản xuất; nhà cung cấp",
+      "en": "manufacturer; vendor; supplier"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们正在联系几家知名的手机厂商。",
+      "pinyin": "Wǒmen zhèngzài liánxì jǐ jiā zhīmíng de shǒujī chǎngshāng.",
+      "meaning": {
+        "vi": "Chúng tôi đang liên hệ với một vài hãng sản xuất điện thoại nổi tiếng.",
+        "en": "We are contacting several well-known mobile phone manufacturers."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0133",
+    "hanzi": "长寿",
+    "pinyin": "chángshòu",
+    "meaning": {
+      "vi": "sống lâu; trường thọ",
+      "en": "longevity; long-lived"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "祝爷爷奶奶身体健康，幸福长寿。",
+      "pinyin": "Zhù yéye nǎinai shēntǐ jiànkāng, xìngfú chángshòu.",
+      "meaning": {
+        "vi": "Chúc ông bà mạnh khỏe, hạnh phúc và sống lâu.",
+        "en": "I wish Grandpa and Grandma good health, happiness, and longevity."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0134",
+    "hanzi": "畅通",
+    "pinyin": "chàngtōng",
+    "meaning": {
+      "vi": "thông suốt",
+      "en": "unobstructed; smooth; unimpeded"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今天早上的交通比平时畅通多了。",
+      "pinyin": "Jīntiān zǎoshang de jiāotōng bǐ píngshí chàngtōng duō le.",
+      "meaning": {
+        "vi": "Giao thông sáng nay thông suốt hơn ngày thường nhiều.",
+        "en": "Traffic this morning is much smoother than usual."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0135",
+    "hanzi": "常温",
+    "pinyin": "chángwēn",
+    "meaning": {
+      "vi": "nhiệt độ thường",
+      "en": "room temperature"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种饮料放在常温下保存就可以了。",
+      "pinyin": "Zhè zhǒng yǐnliào fàng zài chángwēn xià bǎocún jiù kěyǐ le.",
+      "meaning": {
+        "vi": "Loại đồ uống này chỉ cần bảo quản ở nhiệt độ thường là được.",
+        "en": "This kind of drink can simply be stored at room temperature."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0136",
+    "hanzi": "畅销",
+    "pinyin": "chàngxiāo",
+    "meaning": {
+      "vi": "bán chạy",
+      "en": "best-selling; to sell well"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "那位作家的新书一上市就很畅销。",
+      "pinyin": "Nà wèi zuòjiā de xīn shū yí shàngshì jiù hěn chàngxiāo.",
+      "meaning": {
+        "vi": "Cuốn sách mới của nhà văn đó vừa ra mắt đã rất bán chạy.",
+        "en": "That writer's new book became a bestseller as soon as it hit the market."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0137",
+    "hanzi": "抄",
+    "pinyin": "chāo",
+    "meaning": {
+      "vi": "chép; sao chép",
+      "en": "to copy"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师要求我们把这些生词抄三遍。",
+      "pinyin": "Lǎoshī yāoqiú wǒmen bǎ zhèxiē shēngcí chāo sān biàn.",
+      "meaning": {
+        "vi": "Cô giáo yêu cầu chúng tôi chép những từ mới này ba lần.",
+        "en": "The teacher asked us to copy these new words three times."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0138",
+    "hanzi": "朝代",
+    "pinyin": "cháodài",
+    "meaning": {
+      "vi": "triều đại",
+      "en": "dynasty"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "唐朝是中国历史上非常有名的朝代。",
+      "pinyin": "Tángcháo shì Zhōngguó lìshǐ shàng fēicháng yǒumíng de cháodài.",
+      "meaning": {
+        "vi": "Nhà Đường là một triều đại rất nổi tiếng trong lịch sử Trung Quốc.",
+        "en": "The Tang dynasty is a very famous dynasty in Chinese history."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0139",
+    "hanzi": "炒股",
+    "pinyin": "chǎogǔ",
+    "meaning": {
+      "vi": "chơi chứng khoán; đầu tư cổ phiếu",
+      "en": "to trade stocks"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "炒股有风险，千万不要盲目跟风。",
+      "pinyin": "Chǎogǔ yǒu fēngxiǎn, qiānwàn búyào mángmù gēnfēng.",
+      "meaning": {
+        "vi": "Chơi chứng khoán có rủi ro, tuyệt đối đừng chạy theo trào lưu một cách mù quáng.",
+        "en": "Trading stocks carries risks, so never blindly follow the crowd."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0140",
+    "hanzi": "吵架",
+    "pinyin": "chǎojià",
+    "meaning": {
+      "vi": "cãi nhau",
+      "en": "to quarrel; to argue"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他们俩昨天因为一点小事又吵架了。",
+      "pinyin": "Tāmen liǎ zuótiān yīnwèi yìdiǎn xiǎoshì yòu chǎojià le.",
+      "meaning": {
+        "vi": "Hôm qua hai người họ lại cãi nhau vì một chuyện nhỏ.",
+        "en": "The two of them argued again yesterday over a small matter."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0141",
+    "hanzi": "潮流",
+    "pinyin": "cháoliú",
+    "meaning": {
+      "vi": "xu hướng; trào lưu",
+      "en": "trend; tide"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "绿色环保已经成为当今世界的潮流。",
+      "pinyin": "Lǜsè huánbǎo yǐjīng chéngwéi dāngjīn shìjiè de cháoliú.",
+      "meaning": {
+        "vi": "Sống xanh bảo vệ môi trường đã trở thành xu hướng của thế giới ngày nay.",
+        "en": "Green environmental protection has become a global trend today."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0142",
+    "hanzi": "潮湿",
+    "pinyin": "cháoshī",
+    "meaning": {
+      "vi": "ẩm ướt",
+      "en": "damp; humid"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "南方春季的天气通常比较潮湿。",
+      "pinyin": "Nánfāng chūnjì de tiānqì tōngcháng bǐjiào cháoshī.",
+      "meaning": {
+        "vi": "Thời tiết mùa xuân ở miền Nam thường khá ẩm ướt.",
+        "en": "Spring weather in the south is usually quite humid."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0143",
+    "hanzi": "嘲笑",
+    "pinyin": "cháoxiào",
+    "meaning": {
+      "vi": "chế giễu",
+      "en": "to mock; to laugh at"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "别人犯错误时，我们不应该嘲笑他。",
+      "pinyin": "Biérén fàn cuòwù shí, wǒmen bù yīnggāi cháoxiào tā.",
+      "meaning": {
+        "vi": "Khi người khác mắc lỗi, chúng ta không nên chế giễu họ.",
+        "en": "When others make mistakes, we should not mock them."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0144",
+    "hanzi": "超越",
+    "pinyin": "chāoyuè",
+    "meaning": {
+      "vi": "vượt qua; vượt trội",
+      "en": "to surpass; to go beyond"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "最大的成功是每天都能超越昨天的自己。",
+      "pinyin": "Zuì dà de chénggōng shì měitiān dōu néng chāoyuè zuótiān de zìjǐ.",
+      "meaning": {
+        "vi": "Thành công lớn nhất là mỗi ngày đều vượt qua chính mình của ngày hôm qua.",
+        "en": "The greatest success is surpassing yesterday's self every day."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0145",
+    "hanzi": "查询",
+    "pinyin": "cháxún",
+    "meaning": {
+      "vi": "tra cứu",
+      "en": "to look up; to inquire; to check"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "你可以在网上查询考试成绩。",
+      "pinyin": "Nǐ kěyǐ zài wǎngshàng cháxún kǎoshì chéngjì.",
+      "meaning": {
+        "vi": "Bạn có thể tra cứu kết quả thi trên mạng.",
+        "en": "You can check your exam results online."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0146",
+    "hanzi": "差异",
+    "pinyin": "chāyì",
+    "meaning": {
+      "vi": "sự khác biệt; chênh lệch",
+      "en": "difference; disparity"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "不同国家之间存在一定的文化差异。",
+      "pinyin": "Bùtóng guójiā zhījiān cúnzài yídìng de wénhuà chāyì.",
+      "meaning": {
+        "vi": "Giữa các quốc gia khác nhau có sự khác biệt văn hóa nhất định.",
+        "en": "There are certain cultural differences between different countries."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0147",
+    "hanzi": "插座",
+    "pinyin": "chāzuò",
+    "meaning": {
+      "vi": "ổ cắm điện",
+      "en": "power socket; outlet"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请问房间里的电源插座在哪里？",
+      "pinyin": "Qǐngwèn fángjiān lǐ de diànyuán chāzuò zài nǎlǐ?",
+      "meaning": {
+        "vi": "Xin hỏi ổ cắm điện trong phòng ở đâu vậy?",
+        "en": "Excuse me, where is the power outlet in the room?"
+      }
+    }
+  },
+  {
+    "id": "hsk6_0148",
+    "hanzi": "撤回",
+    "pinyin": "chèhuí",
+    "meaning": {
+      "vi": "rút lại",
+      "en": "to withdraw; to revoke"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我发错消息了，赶紧撤回吧。",
+      "pinyin": "Wǒ fā cuò xiāoxi le, gǎnjǐn chèhuí ba.",
+      "meaning": {
+        "vi": "Tôi gửi nhầm tin nhắn rồi, mau rút lại thôi.",
+        "en": "I sent the wrong message; let me recall it quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0149",
+    "hanzi": "趁",
+    "pinyin": "chèn",
+    "meaning": {
+      "vi": "nhân lúc",
+      "en": "to take advantage of; while"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "趁今天天气好，我们出去散散步吧。",
+      "pinyin": "Chèn jīntiān tiānqì hǎo, wǒmen chūqù sànsanbù ba.",
+      "meaning": {
+        "vi": "Nhân lúc hôm nay thời tiết đẹp, chúng ta ra ngoài đi dạo nhé.",
+        "en": "While the weather is nice today, let's go out for a walk."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0150",
+    "hanzi": "成",
+    "pinyin": "chéng",
+    "meaning": {
+      "vi": "một phần mười (10%)",
+      "en": "ten percent; one-tenth"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今年这家店的收入增长了两成。",
+      "pinyin": "Jīnnián zhè jiā diàn de shōurù zēngzhǎng le liǎng chéng.",
+      "meaning": {
+        "vi": "Năm nay doanh thu của cửa hàng này tăng hai mươi phần trăm.",
+        "en": "This shop's revenue grew by twenty percent this year."
+      }
+    }
+  }
+]

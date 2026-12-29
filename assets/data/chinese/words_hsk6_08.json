@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0351",
+    "hanzi": "法定",
+    "pinyin": "fǎdìng",
+    "meaning": {
+      "vi": "theo luật định; pháp định",
+      "en": "statutory; legal; prescribed by law"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "明天是法定节假日，学校放假。",
+      "pinyin": "Míngtiān shì fǎdìng jiéjiàrì, xuéxiào fàngjià.",
+      "meaning": {
+        "vi": "Ngày mai là ngày nghỉ lễ theo luật định, trường học cho nghỉ.",
+        "en": "Tomorrow is a statutory holiday, so school is closed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0352",
+    "hanzi": "发动",
+    "pinyin": "fādòng",
+    "meaning": {
+      "vi": "phát động; khởi động (máy móc)",
+      "en": "to launch; to mobilize; to start (an engine)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "志愿者发动大家一起保护环境。",
+      "pinyin": "Zhìyuànzhě fādòng dàjiā yìqǐ bǎohù huánjìng.",
+      "meaning": {
+        "vi": "Các tình nguyện viên phát động mọi người cùng bảo vệ môi trường.",
+        "en": "The volunteers mobilized everyone to protect the environment together."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0353",
+    "hanzi": "发放",
+    "pinyin": "fāfàng",
+    "meaning": {
+      "vi": "phát; cấp phát (tiền, vật tư, tài liệu)",
+      "en": "to distribute; to issue; to give out"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "公司月底会向员工发放奖金。",
+      "pinyin": "Gōngsī yuèdǐ huì xiàng yuángōng fāfàng jiǎngjīn.",
+      "meaning": {
+        "vi": "Cuối tháng công ty sẽ phát tiền thưởng cho nhân viên.",
+        "en": "The company will distribute bonuses to employees at the end of the month."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0354",
+    "hanzi": "法官",
+    "pinyin": "fǎguān",
+    "meaning": {
+      "vi": "thẩm phán",
+      "en": "judge"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "法官认真听取了双方的意见。",
+      "pinyin": "Fǎguān rènzhēn tīngqǔ le shuāngfāng de yìjiàn.",
+      "meaning": {
+        "vi": "Thẩm phán chăm chú lắng nghe ý kiến của cả hai bên.",
+        "en": "The judge carefully listened to the opinions of both sides."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0355",
+    "hanzi": "发光",
+    "pinyin": "fāguāng",
+    "meaning": {
+      "vi": "phát sáng; tỏa sáng",
+      "en": "to emit light; to shine; to glow"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "漆黑的夜空中有东西在发光。",
+      "pinyin": "Qīhēi de yèkōng zhōng yǒu dōngxi zài fāguāng.",
+      "meaning": {
+        "vi": "Trên bầu trời đêm tối đen có thứ gì đó đang phát sáng.",
+        "en": "Something is glowing in the pitch-black night sky."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0356",
+    "hanzi": "法规",
+    "pinyin": "fǎguī",
+    "meaning": {
+      "vi": "quy định pháp luật; pháp quy",
+      "en": "laws and regulations"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每个公民都应该遵守国家法规。",
+      "pinyin": "Měi gè gōngmín dōu yīnggāi zūnshǒu guójiā fǎguī.",
+      "meaning": {
+        "vi": "Mỗi công dân đều nên tuân thủ quy định pháp luật nhà nước.",
+        "en": "Every citizen should abide by national laws and regulations."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0357",
+    "hanzi": "犯",
+    "pinyin": "fàn",
+    "meaning": {
+      "vi": "phạm (lỗi, tội); tái phát (bệnh)",
+      "en": "to commit (a mistake/crime); to violate; to have a relapse"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每个人都有可能犯错误。",
+      "pinyin": "Měi gè rén dōu yǒu kěnéng fàn cuòwù.",
+      "meaning": {
+        "vi": "Mỗi người đều có khả năng mắc lỗi.",
+        "en": "Everyone is liable to make mistakes."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0358",
+    "hanzi": "番",
+    "pinyin": "fān",
+    "meaning": {
+      "vi": "lượt; lần; hồi (lượng từ cho hành động, công sức, lời nói)",
+      "en": "time; turn (measure word for effort, talk, scene, etc.)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "经过一番努力，他终于成功了。",
+      "pinyin": "Jīngguò yì fān nǔlì, tā zhōngyú chénggōng le.",
+      "meaning": {
+        "vi": "Trải qua một phen nỗ lực, cuối cùng anh ấy đã thành công.",
+        "en": "After a round of hard effort, he finally succeeded."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0359",
+    "hanzi": "妨碍",
+    "pinyin": "fáng'ài",
+    "meaning": {
+      "vi": "cản trở; gây trở ngại",
+      "en": "to hinder; to obstruct; to interfere with"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大声说话会妨碍别人休息。",
+      "pinyin": "Dàshēng shuōhuà huì fáng'ài biérén xiūxi.",
+      "meaning": {
+        "vi": "Nói chuyện lớn tiếng sẽ làm phiền người khác nghỉ ngơi.",
+        "en": "Speaking loudly will disturb others resting."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0360",
+    "hanzi": "放大",
+    "pinyin": "fàngdà",
+    "meaning": {
+      "vi": "phóng to; phóng đại",
+      "en": "to enlarge; to magnify; to zoom in"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请把这张图片放大一点儿。",
+      "pinyin": "Qǐng bǎ zhè zhāng túpiàn fàngdà yìdiǎnr.",
+      "meaning": {
+        "vi": "Vui lòng phóng to bức ảnh này một chút.",
+        "en": "Please enlarge this picture a little."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0361",
+    "hanzi": "方方面面",
+    "pinyin": "fāngfāngmiànmiàn",
+    "meaning": {
+      "vi": "mọi mặt; đủ mọi khía cạnh",
+      "en": "all aspects; every facet"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "做决定前要考虑方方面面的问题。",
+      "pinyin": "Zuò juédìng qián yào kǎolǜ fāngfāngmiànmiàn de wèntí.",
+      "meaning": {
+        "vi": "Trước khi ra quyết định cần cân nhắc mọi mặt của vấn đề.",
+        "en": "Before making a decision, consider all aspects of the issue."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0362",
+    "hanzi": "放飞",
+    "pinyin": "fàngfēi",
+    "meaning": {
+      "vi": "thả bay; chắp cánh (ước mơ)",
+      "en": "to release into flight; to fly (a kite); to let soar"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "孩子们在公园里放飞风筝。",
+      "pinyin": "Háizimen zài gōngyuán lǐ fàngfēi fēngzheng.",
+      "meaning": {
+        "vi": "Lũ trẻ thả diều trong công viên.",
+        "en": "The children are flying kites in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0363",
+    "hanzi": "房价",
+    "pinyin": "fángjià",
+    "meaning": {
+      "vi": "giá nhà",
+      "en": "housing price; property price"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "近年来大城市的房价很高。",
+      "pinyin": "Jìnniánlái dà chéngshì de fángjià hěn gāo.",
+      "meaning": {
+        "vi": "Những năm gần đây giá nhà ở các thành phố lớn rất cao.",
+        "en": "In recent years, housing prices in big cities have been very high."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0364",
+    "hanzi": "访谈",
+    "pinyin": "fǎngtán",
+    "meaning": {
+      "vi": "phỏng vấn; trò chuyện chuyên đề",
+      "en": "interview; to interview"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "昨晚我看了那位作家的电视访谈。",
+      "pinyin": "Zuówǎn wǒ kàn le nà wèi zuòjiā de diànshì fǎngtán.",
+      "meaning": {
+        "vi": "Tối qua tôi đã xem buổi phỏng vấn trên truyền hình của nhà văn đó.",
+        "en": "Last night I watched the TV interview with that writer."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0365",
+    "hanzi": "方位",
+    "pinyin": "fāngwèi",
+    "meaning": {
+      "vi": "phương hướng; phương vị; vị trí",
+      "en": "direction; orientation; position"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他在森林里辨认不清方位了。",
+      "pinyin": "Tā zài sēnlín lǐ biànrèn bù qīng fāngwèi le.",
+      "meaning": {
+        "vi": "Anh ấy không phân biệt rõ phương hướng trong rừng nữa.",
+        "en": "He could no longer tell directions in the forest."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0366",
+    "hanzi": "方言",
+    "pinyin": "fāngyán",
+    "meaning": {
+      "vi": "phương ngữ; tiếng địa phương",
+      "en": "dialect; regional language"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我听不太懂他们那里的方言。",
+      "pinyin": "Wǒ tīng bú tài dǒng tāmen nàli de fāngyán.",
+      "meaning": {
+        "vi": "Tôi nghe không hiểu rõ lắm phương ngữ ở chỗ họ.",
+        "en": "I can't really understand their local dialect."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0367",
+    "hanzi": "防治",
+    "pinyin": "fángzhì",
+    "meaning": {
+      "vi": "phòng chống và điều trị; phòng trừ",
+      "en": "to prevent and treat; to prevent and control"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "社区正在加强疾病的防治工作。",
+      "pinyin": "Shèqū zhèngzài jiāqiáng jíbìng de fángzhì gōngzuò.",
+      "meaning": {
+        "vi": "Cộng đồng đang tăng cường công tác phòng chống dịch bệnh.",
+        "en": "The community is strengthening disease prevention and control work."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0368",
+    "hanzi": "反馈",
+    "pinyin": "fǎnkuì",
+    "meaning": {
+      "vi": "phản hồi; ý kiến đóng góp",
+      "en": "feedback; to give feedback"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "感谢大家对新产品的及时反馈。",
+      "pinyin": "Gǎnxiè dàjiā duì xīn chǎnpǐn de jíshí fǎnkuì.",
+      "meaning": {
+        "vi": "Cảm ơn mọi người đã phản hồi kịp thời về sản phẩm mới.",
+        "en": "Thank you all for your timely feedback on the new product."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0369",
+    "hanzi": "繁忙",
+    "pinyin": "fánmáng",
+    "meaning": {
+      "vi": "bận rộn; tấp nập",
+      "en": "busy; bustling; hectic"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "早晚高峰期，路上交通十分繁忙。",
+      "pinyin": "Zǎowǎn gāofēngqī, lùshang jiāotōng shífēn fánmáng.",
+      "meaning": {
+        "vi": "Vào giờ cao điểm sáng tối, giao thông trên đường vô cùng tấp nập.",
+        "en": "During morning and evening rush hours, traffic on the road is very busy."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0370",
+    "hanzi": "凡是",
+    "pinyin": "fánshì",
+    "meaning": {
+      "vi": "hễ là; phàm là; mọi",
+      "en": "every; any; all (who/that)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "凡是参加比赛的学生都会得到礼物。",
+      "pinyin": "Fánshì cānjiā bǐsài de xuésheng dōu huì dédào lǐwù.",
+      "meaning": {
+        "vi": "Hễ là học sinh tham gia cuộc thi đều sẽ nhận được quà.",
+        "en": "Every student who participates in the competition will receive a gift."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0371",
+    "hanzi": "反思",
+    "pinyin": "fǎnsī",
+    "meaning": {
+      "vi": "suy ngẫm; tự kiểm điểm; phản tư",
+      "en": "to reflect on; to introspect; reflection"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "失败后我们要认真反思原因。",
+      "pinyin": "Shībài hòu wǒmen yào rènzhēn fǎnsī yuányīn.",
+      "meaning": {
+        "vi": "Sau khi thất bại chúng ta cần nghiêm túc suy ngẫm nguyên nhân.",
+        "en": "After failing, we should carefully reflect on the reasons."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0372",
+    "hanzi": "繁殖",
+    "pinyin": "fánzhí",
+    "meaning": {
+      "vi": "sinh sản; sinh sôi nảy nở",
+      "en": "to reproduce; to breed; to propagate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种鱼在温暖的水里繁殖很快。",
+      "pinyin": "Zhè zhǒng yú zài wēnnuǎn de shuǐ lǐ fánzhí hěn kuài.",
+      "meaning": {
+        "vi": "Loài cá này sinh sản rất nhanh trong nước ấm.",
+        "en": "This species of fish reproduces very quickly in warm water."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0373",
+    "hanzi": "发票",
+    "pinyin": "fāpiào",
+    "meaning": {
+      "vi": "hóa đơn",
+      "en": "invoice; official receipt"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "买东西后请记得索要发票。",
+      "pinyin": "Mǎi dōngxi hòu qǐng jìde suǒyào fāpiào.",
+      "meaning": {
+        "vi": "Sau khi mua đồ xin hãy nhớ lấy hóa đơn.",
+        "en": "Please remember to ask for an invoice after buying something."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0374",
+    "hanzi": "发行",
+    "pinyin": "fāxíng",
+    "meaning": {
+      "vi": "phát hành; lưu hành",
+      "en": "to issue; to publish; to release"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这位歌手下个月将发行新专辑。",
+      "pinyin": "Zhè wèi gēshǒu xià gè yuè jiāng fāxíng xīn zhuānjí.",
+      "meaning": {
+        "vi": "Ca sĩ này sẽ phát hành album mới vào tháng sau.",
+        "en": "This singer will release a new album next month."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0375",
+    "hanzi": "发炎",
+    "pinyin": "fāyán",
+    "meaning": {
+      "vi": "bị viêm; sưng viêm",
+      "en": "to become inflamed; inflammation"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "要及时消毒，避免伤口发炎。",
+      "pinyin": "Yào jíshí xiāodú, bìmiǎn shāngkǒu fāyán.",
+      "meaning": {
+        "vi": "Cần sát trùng kịp thời để tránh vết thương bị viêm.",
+        "en": "Disinfect promptly to prevent the wound from becoming inflamed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0376",
+    "hanzi": "发育",
+    "pinyin": "fāyù",
+    "meaning": {
+      "vi": "phát triển (cơ thể, trí tuệ); trưởng thành",
+      "en": "to develop; to grow (physically or mentally)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "充足的睡眠有利于孩子身体发育。",
+      "pinyin": "Chōngzú de shuìmián yǒulìyú háizi shēntǐ fāyù.",
+      "meaning": {
+        "vi": "Ngủ đủ giấc có lợi cho sự phát triển thể chất của trẻ.",
+        "en": "Getting enough sleep is beneficial to a child's physical development."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0377",
+    "hanzi": "肥",
+    "pinyin": "féi",
+    "meaning": {
+      "vi": "béo; mỡ; màu mỡ; phân bón",
+      "en": "fat; fatty; fertile; fertilizer"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这块肥肉太油腻，我吃不下。",
+      "pinyin": "Zhè kuài féiròu tài yóunì, wǒ chī bú xià.",
+      "meaning": {
+        "vi": "Miếng thịt mỡ này ngấy quá, tôi ăn không nổi.",
+        "en": "This piece of fatty meat is too greasy; I can't eat it."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0378",
+    "hanzi": "肺",
+    "pinyin": "fèi",
+    "meaning": {
+      "vi": "phổi",
+      "en": "lung"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "经常吸烟对肺非常不好。",
+      "pinyin": "Jīngcháng xīyān duì fèi fēicháng bù hǎo.",
+      "meaning": {
+        "vi": "Thường xuyên hút thuốc rất có hại cho phổi.",
+        "en": "Smoking regularly is very bad for the lungs."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0379",
+    "hanzi": "肥胖",
+    "pinyin": "féipàng",
+    "meaning": {
+      "vi": "béo phì",
+      "en": "obese; overweight; obesity"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "少喝甜饮料可以预防肥胖。",
+      "pinyin": "Shǎo hē tián yǐnliào kěyǐ yùfáng féipàng.",
+      "meaning": {
+        "vi": "Uống ít nước ngọt có thể phòng ngừa béo phì.",
+        "en": "Drinking fewer sugary beverages can help prevent obesity."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0380",
+    "hanzi": "飞速",
+    "pinyin": "fēisù",
+    "meaning": {
+      "vi": "cực nhanh; thần tốc",
+      "en": "at flying speed; rapidly"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "近年来科学技术在飞速发展。",
+      "pinyin": "Jìnniánlái kēxué jìshù zài fēisù fāzhǎn.",
+      "meaning": {
+        "vi": "Những năm gần đây khoa học kỹ thuật phát triển cực nhanh.",
+        "en": "Science and technology have been developing rapidly in recent years."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0381",
+    "hanzi": "肥沃",
+    "pinyin": "féiwò",
+    "meaning": {
+      "vi": "màu mỡ; phì nhiêu",
+      "en": "fertile; rich (soil)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "河边的土地非常肥沃。",
+      "pinyin": "Hébiān de tǔdì fēicháng féiwò.",
+      "meaning": {
+        "vi": "Đất đai ven sông vô cùng màu mỡ.",
+        "en": "The land by the river is very fertile."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0382",
+    "hanzi": "肺炎",
+    "pinyin": "fèiyán",
+    "meaning": {
+      "vi": "viêm phổi",
+      "en": "pneumonia"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他发高烧，医生怀疑他得了肺炎。",
+      "pinyin": "Tā fā gāoshāo, yīshēng huáiyí tā dé le fèiyán.",
+      "meaning": {
+        "vi": "Anh ấy sốt cao, bác sĩ nghi ngờ anh ấy bị viêm phổi.",
+        "en": "He has a high fever, and the doctor suspects he has pneumonia."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0383",
+    "hanzi": "粉",
+    "pinyin": "fěn",
+    "meaning": {
+      "vi": "bột; phấn; màu hồng",
+      "en": "powder; flour; noodles; pink"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她用面粉做了一盘热包子。",
+      "pinyin": "Tā yòng miànfěn zuò le yì pán rè bāozi.",
+      "meaning": {
+        "vi": "Cô ấy dùng bột mì làm một đĩa bánh bao nóng hổi.",
+        "en": "She used flour to make a plate of hot steamed buns."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0384",
+    "hanzi": "封闭",
+    "pinyin": "fēngbì",
+    "meaning": {
+      "vi": "phong tỏa; đóng kín; khép kín",
+      "en": "to seal off; to close down; closed"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "因为施工，这条道路暂时封闭。",
+      "pinyin": "Yīnwèi shīgōng, zhè tiáo dàolù zànshí fēngbì.",
+      "meaning": {
+        "vi": "Vì thi công nên con đường này tạm thời bị phong tỏa.",
+        "en": "Due to construction, this road is temporarily closed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0385",
+    "hanzi": "风光",
+    "pinyin": "fēngguāng",
+    "meaning": {
+      "vi": "phong cảnh; cảnh đẹp",
+      "en": "scenery; view; sight"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这里四季的自然风光都很美。",
+      "pinyin": "Zhèlǐ sìjì de zìrán fēngguāng dōu hěn měi.",
+      "meaning": {
+        "vi": "Phong cảnh thiên nhiên bốn mùa ở đây đều rất đẹp.",
+        "en": "The natural scenery here is beautiful in all four seasons."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0386",
+    "hanzi": "风力",
+    "pinyin": "fēnglì",
+    "meaning": {
+      "vi": "sức gió; năng lượng gió",
+      "en": "wind force; wind power"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "沿海地区很适合发展风力发电。",
+      "pinyin": "Yánhǎi dìqū hěn shìhé fāzhǎn fēnglì fādiàn.",
+      "meaning": {
+        "vi": "Vùng ven biển rất thích hợp phát triển điện gió.",
+        "en": "Coastal areas are very suitable for developing wind power."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0387",
+    "hanzi": "分工",
+    "pinyin": "fēngōng",
+    "meaning": {
+      "vi": "phân công",
+      "en": "division of labor; to divide work"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "只要大家明确分工，任务很快就能完成。",
+      "pinyin": "Zhǐyào dàjiā míngquè fēngōng, rènwu hěn kuài jiù néng wánchéng.",
+      "meaning": {
+        "vi": "Chỉ cần mọi người phân công rõ ràng thì nhiệm vụ sẽ sớm hoàn thành.",
+        "en": "As long as everyone clearly divides the work, the task will be finished quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0388",
+    "hanzi": "丰收",
+    "pinyin": "fēngshōu",
+    "meaning": {
+      "vi": "bội thu; được mùa",
+      "en": "bumper harvest; to have a good harvest"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今年天气好，农民获得了大丰收。",
+      "pinyin": "Jīnnián tiānqì hǎo, nóngmín huòdé le dà fēngshōu.",
+      "meaning": {
+        "vi": "Năm nay thời tiết thuận lợi, nông dân được mùa lớn.",
+        "en": "The weather was good this year, and farmers had a bumper harvest."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0389",
+    "hanzi": "奉献",
+    "pinyin": "fèngxiàn",
+    "meaning": {
+      "vi": "cống hiến; hiến dâng",
+      "en": "to dedicate; to devote; to contribute"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "很多教师把一生都奉献给了教育。",
+      "pinyin": "Hěnduō jiàoshī bǎ yìshēng dōu fèngxiàn gěi le jiàoyù.",
+      "meaning": {
+        "vi": "Nhiều nhà giáo đã cống hiến cả đời cho giáo dục.",
+        "en": "Many teachers have dedicated their entire lives to education."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0390",
+    "hanzi": "风雨",
+    "pinyin": "fēngyǔ",
+    "meaning": {
+      "vi": "gió mưa; sóng gió; thử thách",
+      "en": "wind and rain; storms; hardships"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这对夫妻一起经历了许多风雨。",
+      "pinyin": "Zhè duì fūqī yìqǐ jīnglì le xǔduō fēngyǔ.",
+      "meaning": {
+        "vi": "Đôi vợ chồng này đã cùng nhau trải qua biết bao sóng gió.",
+        "en": "This couple has weathered many storms together."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0391",
+    "hanzi": "分级",
+    "pinyin": "fēnjí",
+    "meaning": {
+      "vi": "phân cấp; phân loại theo mức độ",
+      "en": "to classify; to grade; classification"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "图书馆把儿童读物进行了分级。",
+      "pinyin": "Túshūguǎn bǎ értóng dúwù jìnxíng le fēnjí.",
+      "meaning": {
+        "vi": "Thư viện đã tiến hành phân cấp cho sách thiếu nhi.",
+        "en": "The library has graded the children's reading materials."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0392",
+    "hanzi": "愤怒",
+    "pinyin": "fènnù",
+    "meaning": {
+      "vi": "phẫn nộ; tức giận",
+      "en": "angry; indignant; furious"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "听到那个不公平的消息，大家都很愤怒。",
+      "pinyin": "Tīngdào nàge bù gōngpíng de xiāoxi, dàjiā dōu hěn fènnù.",
+      "meaning": {
+        "vi": "Nghe thấy tin bất công đó, mọi người đều rất phẫn nộ.",
+        "en": "Hearing the unfair news, everyone was furious."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0393",
+    "hanzi": "分期",
+    "pinyin": "fēnqī",
+    "meaning": {
+      "vi": "chia kỳ; trả góp theo kỳ hạn",
+      "en": "in installments; by stages"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "买这台电脑可以选择分期付款。",
+      "pinyin": "Mǎi zhè tái diànnǎo kěyǐ xuǎnzé fēnqī fùkuǎn.",
+      "meaning": {
+        "vi": "Mua chiếc máy tính này có thể chọn trả góp.",
+        "en": "You can choose to pay in installments when buying this computer."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0394",
+    "hanzi": "分散",
+    "pinyin": "fēnsàn",
+    "meaning": {
+      "vi": "phân tán; tản ra; làm mất tập trung",
+      "en": "to scatter; to disperse; to distract; scattered"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "玩手机会分散学习时的注意力。",
+      "pinyin": "Wán shǒujī huì fēnsàn xuéxí shí de zhùyìlì.",
+      "meaning": {
+        "vi": "Chơi điện thoại sẽ làm phân tán sự chú ý khi học.",
+        "en": "Playing on your phone distracts your attention while studying."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0395",
+    "hanzi": "氛围",
+    "pinyin": "fēnwéi",
+    "meaning": {
+      "vi": "bầu không khí",
+      "en": "atmosphere; ambiance"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们办公室的工作氛围非常轻松。",
+      "pinyin": "Wǒmen bàngōngshì de gōngzuò fēnwéi fēicháng qīngsōng.",
+      "meaning": {
+        "vi": "Bầu không khí làm việc ở văn phòng chúng tôi rất thoải mái.",
+        "en": "The working atmosphere in our office is very relaxed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0396",
+    "hanzi": "服",
+    "pinyin": "fú",
+    "meaning": {
+      "vi": "phục tùng; uống/dùng (thuốc); tâm phục",
+      "en": "to obey; to take (medicine); to be convinced"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种药需要每天饭后服三次。",
+      "pinyin": "Zhè zhǒng yào xūyào měitiān fànhòu fú sān cì.",
+      "meaning": {
+        "vi": "Loại thuốc này cần uống mỗi ngày ba lần sau bữa ăn.",
+        "en": "This medicine needs to be taken three times a day after meals."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0397",
+    "hanzi": "浮",
+    "pinyin": "fú",
+    "meaning": {
+      "vi": "nổi; bồng bềnh; trôi nổi",
+      "en": "to float; superficial; unstable"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "几片树叶轻轻地浮在水面上。",
+      "pinyin": "Jǐ piàn shùyè qīngqīng de fú zài shuǐmiàn shang.",
+      "meaning": {
+        "vi": "Vài chiếc lá nhẹ nhàng nổi trên mặt nước.",
+        "en": "A few leaves floated gently on the surface of the water."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0398",
+    "hanzi": "服从",
+    "pinyin": "fúcóng",
+    "meaning": {
+      "vi": "tuân theo; phục tùng",
+      "en": "to obey; to comply with"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "在集体活动中，每个人都要服从安排。",
+      "pinyin": "Zài jítǐ huódòng zhōng, měi gè rén dōu yào fúcóng ānpái.",
+      "meaning": {
+        "vi": "Trong hoạt động tập thể, mọi người đều phải tuân theo sự sắp xếp.",
+        "en": "In group activities, everyone must follow the arrangements."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0399",
+    "hanzi": "辅导",
+    "pinyin": "fǔdǎo",
+    "meaning": {
+      "vi": "hướng dẫn; phụ đạo; kèm cặp",
+      "en": "to tutor; to coach; to give guidance"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "哥哥每天晚上都辅导妹妹做作业。",
+      "pinyin": "Gēge měitiān wǎnshang dōu fǔdǎo mèimei zuò zuòyè.",
+      "meaning": {
+        "vi": "Anh trai tối nào cũng kèm em gái làm bài tập về nhà.",
+        "en": "Every evening my older brother helps my younger sister with her homework."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0400",
+    "hanzi": "幅度",
+    "pinyin": "fúdù",
+    "meaning": {
+      "vi": "mức độ; biên độ; phạm vi dao động",
+      "en": "range; extent; amplitude"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今年蔬菜价格的波动幅度不大。",
+      "pinyin": "Jīnnián shūcài jiàgé de bōdòng fúdù bú dà.",
+      "meaning": {
+        "vi": "Biên độ biến động giá rau củ năm nay không lớn.",
+        "en": "The fluctuation range of vegetable prices this year is not large."
+      }
+    }
+  }
+]

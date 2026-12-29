@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_0301",
+    "hanzi": "地方",
+    "pinyin": "dìfāng",
+    "meaning": {
+      "vi": "địa phương (phân biệt với trung ương)",
+      "en": "local; regional (as opposed to central)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "中央和地方政府都支持这个项目。",
+      "pinyin": "Zhōngyāng hé dìfāng zhèngfǔ dōu zhīchí zhège xiàngmù.",
+      "meaning": {
+        "vi": "Chính quyền trung ương và địa phương đều ủng hộ dự án này.",
+        "en": "Both the central and local governments support this project."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0302",
+    "hanzi": "抵抗",
+    "pinyin": "dǐkàng",
+    "meaning": {
+      "vi": "chống lại; kháng cự; đề kháng",
+      "en": "to resist; to withstand"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "多运动能提高抵抗疾病的能力。",
+      "pinyin": "Duō yùndòng néng tígāo dǐkàng jíbìng de nénglì.",
+      "meaning": {
+        "vi": "Tập thể dục nhiều giúp nâng cao khả năng đề kháng bệnh tật.",
+        "en": "Exercising more improves the ability to resist disease."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0303",
+    "hanzi": "顶",
+    "pinyin": "dǐng",
+    "meaning": {
+      "vi": "đỉnh; đội; chịu đựng; chiếc (lượng từ cho mũ)",
+      "en": "top; peak; to carry on the head; to withstand; measure word for hats"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们终于爬到了山顶。",
+      "pinyin": "Wǒmen zhōngyú pá dào le shāndǐng.",
+      "meaning": {
+        "vi": "Cuối cùng chúng tôi cũng leo lên tới đỉnh núi.",
+        "en": "We finally climbed to the top of the mountain."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0304",
+    "hanzi": "订单",
+    "pinyin": "dìngdān",
+    "meaning": {
+      "vi": "đơn hàng; đơn đặt hàng",
+      "en": "order (commercial); purchase order"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请先确认您的订单信息。",
+      "pinyin": "Qǐng xiān quèrèn nín de dìngdān xìnxī.",
+      "meaning": {
+        "vi": "Vui lòng xác nhận thông tin đơn hàng của bạn trước.",
+        "en": "Please confirm your order information first."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0305",
+    "hanzi": "订婚",
+    "pinyin": "dìnghūn",
+    "meaning": {
+      "vi": "đính hôn",
+      "en": "to get engaged"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他们打算明年春天订婚。",
+      "pinyin": "Tāmen dǎsuàn míngnián chūntiān dìnghūn.",
+      "meaning": {
+        "vi": "Họ dự định đính hôn vào mùa xuân năm sau.",
+        "en": "They plan to get engaged next spring."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0306",
+    "hanzi": "定价",
+    "pinyin": "dìngjià",
+    "meaning": {
+      "vi": "định giá; giá niêm yết",
+      "en": "to set a price; pricing; listed price"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这款新手机的定价很合理。",
+      "pinyin": "Zhè kuǎn xīn shǒujī de dìngjià hěn hélǐ.",
+      "meaning": {
+        "vi": "Giá bán của mẫu điện thoại mới này rất hợp lý.",
+        "en": "The pricing of this new phone is very reasonable."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0307",
+    "hanzi": "定时",
+    "pinyin": "dìngshí",
+    "meaning": {
+      "vi": "định giờ; hẹn giờ; đúng kỳ hạn",
+      "en": "to set a timer; scheduled; regular"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "电脑可以设置定时关机。",
+      "pinyin": "Diànnǎo kěyǐ shèzhì dìngshí guānjī.",
+      "meaning": {
+        "vi": "Máy tính có thể cài đặt hẹn giờ tắt máy.",
+        "en": "The computer can be set to shut down on a timer."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0308",
+    "hanzi": "定位",
+    "pinyin": "dìngwèi",
+    "meaning": {
+      "vi": "định vị; xác định vị trí",
+      "en": "to locate; to position; positioning"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这款软件能精准定位车辆。",
+      "pinyin": "Zhè kuǎn ruǎnjiàn néng jīngzhǔn dìngwèi chēliàng.",
+      "meaning": {
+        "vi": "Phần mềm này có thể định vị chính xác phương tiện.",
+        "en": "This software can accurately locate vehicles."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0309",
+    "hanzi": "定义",
+    "pinyin": "dìngyì",
+    "meaning": {
+      "vi": "định nghĩa",
+      "en": "definition; to define"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师用例子解释了这个定义。",
+      "pinyin": "Lǎoshī yòng lìzi jiěshì le zhège dìngyì.",
+      "meaning": {
+        "vi": "Thầy giáo đã dùng ví dụ để giải thích định nghĩa này.",
+        "en": "The teacher explained this definition with an example."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0310",
+    "hanzi": "定制",
+    "pinyin": "dìngzhì",
+    "meaning": {
+      "vi": "đặt làm riêng; tùy chỉnh",
+      "en": "to customize; custom-made"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她为婚礼定制了一件礼服。",
+      "pinyin": "Tā wèi hūnlǐ dìngzhì le yí jiàn lǐfú.",
+      "meaning": {
+        "vi": "Cô ấy đã đặt may riêng một bộ lễ phục cho đám cưới.",
+        "en": "She had a dress custom-made for the wedding."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0311",
+    "hanzi": "低碳",
+    "pinyin": "dītàn",
+    "meaning": {
+      "vi": "ít cacbon; phát thải thấp",
+      "en": "low-carbon"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "骑自行车是低碳的出行方式。",
+      "pinyin": "Qí zìxíngchē shì dītàn de chūxíng fāngshì.",
+      "meaning": {
+        "vi": "Đi xe đạp là cách di chuyển ít phát thải cacbon.",
+        "en": "Cycling is a low-carbon way to get around."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0312",
+    "hanzi": "地形",
+    "pinyin": "dìxíng",
+    "meaning": {
+      "vi": "địa hình",
+      "en": "terrain; topography"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这一带的地形非常复杂。",
+      "pinyin": "Zhè yídài de dìxíng fēicháng fùzá.",
+      "meaning": {
+        "vi": "Địa hình khu vực này vô cùng phức tạp.",
+        "en": "The terrain in this area is very complex."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0313",
+    "hanzi": "地域",
+    "pinyin": "dìyù",
+    "meaning": {
+      "vi": "khu vực; vùng miền; địa vực",
+      "en": "region; area; locality"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "不同国家的饮食有地域差异。",
+      "pinyin": "Bùtóng guójiā de yǐnshí yǒu dìyù chāyì.",
+      "meaning": {
+        "vi": "Ẩm thực của các quốc gia khác nhau có sự khác biệt vùng miền.",
+        "en": "Cuisines in different countries have regional differences."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0314",
+    "hanzi": "地质",
+    "pinyin": "dìzhì",
+    "meaning": {
+      "vi": "địa chất",
+      "en": "geology"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "专家正在研究当地的地质结构。",
+      "pinyin": "Zhuānjiā zhèngzài yánjiū dāngdì de dìzhì jiégòu.",
+      "meaning": {
+        "vi": "Các chuyên gia đang nghiên cứu cấu trúc địa chất địa phương.",
+        "en": "Experts are studying the local geological structure."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0315",
+    "hanzi": "栋",
+    "pinyin": "dòng",
+    "meaning": {
+      "vi": "tòa; căn (lượng từ cho nhà, tòa nhà)",
+      "en": "measure word for buildings or houses"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "学校旁边新建了两栋教学楼。",
+      "pinyin": "Xuéxiào pángbiān xīnjiàn le liǎng dòng jiàoxuélóu.",
+      "meaning": {
+        "vi": "Bên cạnh trường học mới xây hai tòa nhà giảng đường.",
+        "en": "Two new teaching buildings were built next to the school."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0316",
+    "hanzi": "动机",
+    "pinyin": "dòngjī",
+    "meaning": {
+      "vi": "động cơ; mục đích",
+      "en": "motive; motivation"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们还不清楚他这么做的动机。",
+      "pinyin": "Wǒmen hái bù qīngchu tā zhème zuò de dòngjī.",
+      "meaning": {
+        "vi": "Chúng tôi vẫn chưa rõ động cơ khiến anh ấy làm vậy.",
+        "en": "We still don't know his motive for doing this."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0317",
+    "hanzi": "动力",
+    "pinyin": "dònglì",
+    "meaning": {
+      "vi": "động lực",
+      "en": "driving force; power; motivation"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "家人的支持是我前进的动力。",
+      "pinyin": "Jiārén de zhīchí shì wǒ qiánjìn de dònglì.",
+      "meaning": {
+        "vi": "Sự ủng hộ của gia đình là động lực để tôi tiến về phía trước.",
+        "en": "My family's support is the driving force pushing me forward."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0318",
+    "hanzi": "动漫",
+    "pinyin": "dòngmàn",
+    "meaning": {
+      "vi": "hoạt hình và truyện tranh; anime",
+      "en": "animation and comics; anime and manga"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "很多年轻人喜欢看日本动漫。",
+      "pinyin": "Hěnduō niánqīngrén xǐhuan kàn Rìběn dòngmàn.",
+      "meaning": {
+        "vi": "Nhiều bạn trẻ thích xem hoạt hình Nhật Bản.",
+        "en": "Many young people like watching Japanese anime."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0319",
+    "hanzi": "动态",
+    "pinyin": "dòngtài",
+    "meaning": {
+      "vi": "động thái; trạng thái động; diễn biến",
+      "en": "dynamic; latest developments; trend"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他每天都会关注行业动态。",
+      "pinyin": "Tā měitiān dōu huì guānzhù hángyè dòngtài.",
+      "meaning": {
+        "vi": "Ngày nào anh ấy cũng theo dõi diễn biến của ngành.",
+        "en": "He follows industry developments every day."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0320",
+    "hanzi": "动听",
+    "pinyin": "dòngtīng",
+    "meaning": {
+      "vi": "êm tai; du dương; dễ nghe",
+      "en": "pleasant to listen to; melodious"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她的歌声十分动听。",
+      "pinyin": "Tā de gēshēng shífēn dòngtīng.",
+      "meaning": {
+        "vi": "Giọng hát của cô ấy vô cùng du dương.",
+        "en": "Her singing voice is very pleasant to listen to."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0321",
+    "hanzi": "逗",
+    "pinyin": "dòu",
+    "meaning": {
+      "vi": "chọc; trêu; hài hước",
+      "en": "to tease; to amuse; funny"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "爷爷经常逗小孙子开心。",
+      "pinyin": "Yéye jīngcháng dòu xiǎo sūnzi kāixīn.",
+      "meaning": {
+        "vi": "Ông nội thường chọc cho cháu trai nhỏ vui cười.",
+        "en": "Grandpa often makes his little grandson laugh."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0322",
+    "hanzi": "斗争",
+    "pinyin": "dòuzhēng",
+    "meaning": {
+      "vi": "đấu tranh",
+      "en": "to struggle; to fight against; struggle"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "人们勇敢地同困难作斗争。",
+      "pinyin": "Rénmen yǒnggǎn de tóng kùnnan zuò dòuzhēng.",
+      "meaning": {
+        "vi": "Mọi người dũng cảm đấu tranh với khó khăn.",
+        "en": "People bravely struggle against difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0323",
+    "hanzi": "毒",
+    "pinyin": "dú",
+    "meaning": {
+      "vi": "độc; chất độc; có độc",
+      "en": "poison; toxin; poisonous; to poison"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种野蘑菇可能有毒。",
+      "pinyin": "Zhè zhǒng yě mógu kěnéng yǒudú.",
+      "meaning": {
+        "vi": "Loại nấm dại này có thể có độc.",
+        "en": "This kind of wild mushroom may be poisonous."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0324",
+    "hanzi": "渡",
+    "pinyin": "dù",
+    "meaning": {
+      "vi": "qua sông; vượt qua",
+      "en": "to cross (a river); to ferry; to tide over"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他们划船渡过了这条河。",
+      "pinyin": "Tāmen huáchuán dùguò le zhè tiáo hé.",
+      "meaning": {
+        "vi": "Họ chèo thuyền vượt qua con sông này.",
+        "en": "They rowed a boat across this river."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0325",
+    "hanzi": "端",
+    "pinyin": "duān",
+    "meaning": {
+      "vi": "bưng; bê; đầu mút",
+      "en": "to hold/carry with both hands; end; extremity"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "服务员微笑着端上热茶。",
+      "pinyin": "Fúwùyuán wēixiào zhe duān shàng rè chá.",
+      "meaning": {
+        "vi": "Nhân viên phục vụ mỉm cười bưng trà nóng lên.",
+        "en": "The waiter smiled and served hot tea."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0326",
+    "hanzi": "短缺",
+    "pinyin": "duǎnquē",
+    "meaning": {
+      "vi": "thiếu hụt; khan hiếm",
+      "en": "shortage; to be in short supply"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "当地夏季容易出现水资源短缺。",
+      "pinyin": "Dāngdì xiàjì róngyì chūxiàn shuǐ zīyuán duǎnquē.",
+      "meaning": {
+        "vi": "Mùa hè địa phương dễ xảy ra tình trạng thiếu hụt nguồn nước.",
+        "en": "Water shortages easily occur locally in summer."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0327",
+    "hanzi": "对称",
+    "pinyin": "duìchèn",
+    "meaning": {
+      "vi": "đối xứng",
+      "en": "symmetrical; symmetry"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座古建筑左右完全对称。",
+      "pinyin": "Zhè zuò gǔ jiànzhù zuǒyòu wánquán duìchèn.",
+      "meaning": {
+        "vi": "Công trình cổ này đối xứng hoàn toàn hai bên trái phải.",
+        "en": "This ancient building is completely symmetrical from left to right."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0328",
+    "hanzi": "对接",
+    "pinyin": "duìjiē",
+    "meaning": {
+      "vi": "kết nối; ghép nối; phối hợp công việc",
+      "en": "to dock; to connect; to link up; to coordinate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "两个部门已经开始项目对接。",
+      "pinyin": "Liǎng gè bùmén yǐjīng kāishǐ xiàngmù duìjiē.",
+      "meaning": {
+        "vi": "Hai bộ phận đã bắt đầu kết nối dự án.",
+        "en": "The two departments have started coordinating on the project."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0329",
+    "hanzi": "对抗",
+    "pinyin": "duìkàng",
+    "meaning": {
+      "vi": "đối kháng; đối đầu",
+      "en": "to confront; to antagonize; confrontation"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "两支球队进行了激烈的对抗。",
+      "pinyin": "Liǎng zhī qiúduì jìnxíng le jīliè de duìkàng.",
+      "meaning": {
+        "vi": "Hai đội bóng đã có màn đối đầu kịch liệt.",
+        "en": "The two teams engaged in a fierce confrontation."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0330",
+    "hanzi": "对立",
+    "pinyin": "duìlì",
+    "meaning": {
+      "vi": "đối lập",
+      "en": "to oppose; to be diametrically opposed; opposition"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "双方的观点完全对立。",
+      "pinyin": "Shuāngfāng de guāndiǎn wánquán duìlì.",
+      "meaning": {
+        "vi": "Quan điểm của hai bên hoàn toàn đối lập nhau.",
+        "en": "The views of the two sides are completely opposed."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0331",
+    "hanzi": "对应",
+    "pinyin": "duìyìng",
+    "meaning": {
+      "vi": "tương ứng",
+      "en": "to correspond to; corresponding"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请在表格里填入对应的数字。",
+      "pinyin": "Qǐng zài biǎogé lǐ tiánrù duìyìng de shùzì.",
+      "meaning": {
+        "vi": "Vui lòng điền con số tương ứng vào trong bảng.",
+        "en": "Please fill in the corresponding numbers in the form."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0332",
+    "hanzi": "蹲",
+    "pinyin": "dūn",
+    "meaning": {
+      "vi": "ngồi xổm",
+      "en": "to squat; to crouch"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "小朋友蹲在地上看蚂蚁。",
+      "pinyin": "Xiǎopéngyǒu dūn zài dìshang kàn mǎyǐ.",
+      "meaning": {
+        "vi": "Bé con ngồi xổm trên mặt đất ngắm kiến.",
+        "en": "The little kid squatted on the ground watching ants."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0333",
+    "hanzi": "顿时",
+    "pinyin": "dùnshí",
+    "meaning": {
+      "vi": "lập tức; bỗng chốc",
+      "en": "immediately; at once; suddenly"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "听到这个消息，教室顿时安静了。",
+      "pinyin": "Tīngdào zhège xiāoxi, jiàoshì dùnshí ānjìng le.",
+      "meaning": {
+        "vi": "Nghe thấy tin này, lớp học bỗng chốc im lặng.",
+        "en": "Upon hearing the news, the classroom fell silent at once."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0334",
+    "hanzi": "夺",
+    "pinyin": "duó",
+    "meaning": {
+      "vi": "đoạt lấy; giành lấy",
+      "en": "to seize; to snatch; to capture"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他希望在今年比赛中夺冠。",
+      "pinyin": "Tā xīwàng zài jīnnián bǐsài zhōng duóguàn.",
+      "meaning": {
+        "vi": "Anh ấy hy vọng giành chức vô địch trong giải đấu năm nay.",
+        "en": "He hopes to win the championship in this year's competition."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0335",
+    "hanzi": "躲避",
+    "pinyin": "duǒbì",
+    "meaning": {
+      "vi": "né tránh; trốn tránh",
+      "en": "to dodge; to avoid; to evade"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他赶快跑到树下躲避大雨。",
+      "pinyin": "Tā gǎnkuài pǎo dào shù xià duǒbì dàyǔ.",
+      "meaning": {
+        "vi": "Anh ấy vội vàng chạy xuống dưới gốc cây để tránh cơn mưa lớn.",
+        "en": "He quickly ran under a tree to shelter from the heavy rain."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0336",
+    "hanzi": "多才多艺",
+    "pinyin": "duōcái-duōyì",
+    "meaning": {
+      "vi": "đa tài đa nghệ; nhiều tài năng",
+      "en": "versatile; talented in many ways"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她会画画又会弹琴，非常多才多艺。",
+      "pinyin": "Tā huì huàhuà yòu huì tánqín, fēicháng duōcái-duōyì.",
+      "meaning": {
+        "vi": "Cô ấy vừa biết vẽ tranh vừa biết chơi đàn, rất đa tài đa nghệ.",
+        "en": "She can both paint and play an instrument; she is very versatile."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0337",
+    "hanzi": "多亏",
+    "pinyin": "duōkuī",
+    "meaning": {
+      "vi": "nhờ vào; may nhờ có",
+      "en": "thanks to; luckily"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "多亏你提醒，我才没忘带钥匙。",
+      "pinyin": "Duōkuī nǐ tíxǐng, wǒ cái méi wàng dài yàoshi.",
+      "meaning": {
+        "vi": "May nhờ bạn nhắc nhở nên tôi mới không quên mang chìa khóa.",
+        "en": "Thanks to your reminder, I didn't forget my keys."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0338",
+    "hanzi": "多媒体",
+    "pinyin": "duōméitǐ",
+    "meaning": {
+      "vi": "đa phương tiện",
+      "en": "multimedia"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "现在很多学校都采用多媒体教学。",
+      "pinyin": "Xiànzài hěnduō xuéxiào dōu cǎiyòng duōméitǐ jiàoxué.",
+      "meaning": {
+        "vi": "Hiện nay nhiều trường học đều áp dụng giảng dạy đa phương tiện.",
+        "en": "Many schools now use multimedia teaching."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0339",
+    "hanzi": "夺取",
+    "pinyin": "duóqǔ",
+    "meaning": {
+      "vi": "giành lấy; đoạt được",
+      "en": "to seize; to capture; to win"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "经过努力，他们终于夺取了胜利。",
+      "pinyin": "Jīngguò nǔlì, tāmen zhōngyú duóqǔ le shènglì.",
+      "meaning": {
+        "vi": "Sau bao nỗ lực, cuối cùng họ đã giành được chiến thắng.",
+        "en": "Through hard work, they finally won victory."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0340",
+    "hanzi": "多余",
+    "pinyin": "duōyú",
+    "meaning": {
+      "vi": "dư thừa; thừa thãi",
+      "en": "superfluous; unnecessary; surplus"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他从不说多余的废话。",
+      "pinyin": "Tā cóng bù shuō duōyú de fèihuà.",
+      "meaning": {
+        "vi": "Anh ấy không bao giờ nói những lời thừa thãi vô nghĩa.",
+        "en": "He never speaks unnecessary nonsense."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0341",
+    "hanzi": "多元",
+    "pinyin": "duōyuán",
+    "meaning": {
+      "vi": "đa nguyên; đa dạng",
+      "en": "diverse; pluralistic; multifaceted"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座城市拥有非常多元的文化。",
+      "pinyin": "Zhè zuò chéngshì yōngyǒu fēicháng duōyuán de wénhuà.",
+      "meaning": {
+        "vi": "Thành phố này sở hữu nền văn hóa vô cùng đa dạng.",
+        "en": "This city has a very diverse culture."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0342",
+    "hanzi": "都市",
+    "pinyin": "dūshì",
+    "meaning": {
+      "vi": "đô thị; thành thị lớn",
+      "en": "metropolis; big city"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他喜欢大都市忙碌的生活。",
+      "pinyin": "Tā xǐhuan dà dūshì mánglù de shēnghuó.",
+      "meaning": {
+        "vi": "Anh ấy thích cuộc sống bận rộn ở các đô thị lớn.",
+        "en": "He likes the busy life of a big metropolis."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0343",
+    "hanzi": "恶劣",
+    "pinyin": "èliè",
+    "meaning": {
+      "vi": "tồi tệ; xấu xa; khắc nghiệt",
+      "en": "harsh; terrible; vile"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "由于天气恶劣，航班取消了。",
+      "pinyin": "Yóuyú tiānqì èliè, hángbān qǔxiāo le.",
+      "meaning": {
+        "vi": "Do thời tiết xấu, chuyến bay đã bị hủy.",
+        "en": "Due to bad weather, the flight was canceled."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0344",
+    "hanzi": "耳环",
+    "pinyin": "ěrhuán",
+    "meaning": {
+      "vi": "hoa tai; bông tai",
+      "en": "earring"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她戴了一对漂亮的银耳环。",
+      "pinyin": "Tā dài le yí duì piàoliang de yín ěrhuán.",
+      "meaning": {
+        "vi": "Cô ấy đeo một đôi hoa tai bạc xinh xắn.",
+        "en": "She is wearing a pair of pretty silver earrings."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0345",
+    "hanzi": "儿科",
+    "pinyin": "érkē",
+    "meaning": {
+      "vi": "khoa nhi",
+      "en": "pediatrics"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我带孩子去医院挂儿科号。",
+      "pinyin": "Wǒ dài háizi qù yīyuàn guà érkē hào.",
+      "meaning": {
+        "vi": "Tôi đưa con đến bệnh viện đăng ký khám khoa nhi.",
+        "en": "I took my child to the hospital to register for pediatrics."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0346",
+    "hanzi": "二氧化碳",
+    "pinyin": "èryǎnghuàtàn",
+    "meaning": {
+      "vi": "khí cacbonic; CO₂",
+      "en": "carbon dioxide (CO₂)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "植树可以吸收空气中的二氧化碳。",
+      "pinyin": "Zhíshù kěyǐ xīshōu kōngqì zhōng de èryǎnghuàtàn.",
+      "meaning": {
+        "vi": "Trồng cây có thể hấp thụ khí CO₂ trong không khí.",
+        "en": "Planting trees can absorb carbon dioxide from the air."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0347",
+    "hanzi": "恶心",
+    "pinyin": "ěxin",
+    "meaning": {
+      "vi": "buồn nôn; ghê tởm; kinh tởm",
+      "en": "nauseous; disgusting; revolting"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "闻到这股怪味，他觉得有点恶心。",
+      "pinyin": "Wéndào zhè gǔ guàiwèi, tā juéde yǒudiǎn ěxin.",
+      "meaning": {
+        "vi": "Ngửi thấy mùi lạ này, anh ấy cảm thấy hơi buồn nôn.",
+        "en": "Smelling that strange odor, he felt a bit nauseous."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0348",
+    "hanzi": "发病",
+    "pinyin": "fābìng",
+    "meaning": {
+      "vi": "phát bệnh",
+      "en": "to fall ill; onset of a disease"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种病在冬天发病率比较高。",
+      "pinyin": "Zhè zhǒng bìng zài dōngtiān fābìnglǜ bǐjiào gāo.",
+      "meaning": {
+        "vi": "Loại bệnh này có tỷ lệ mắc khá cao vào mùa đông.",
+        "en": "This disease has a relatively high incidence in winter."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0349",
+    "hanzi": "发愁",
+    "pinyin": "fāchóu",
+    "meaning": {
+      "vi": "lo lắng; sầu muộn",
+      "en": "to worry; to be anxious"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他正在为找工作的事情发愁。",
+      "pinyin": "Tā zhèngzài wèi zhǎo gōngzuò de shìqing fāchóu.",
+      "meaning": {
+        "vi": "Anh ấy đang lo lắng về chuyện tìm việc làm.",
+        "en": "He is worrying about finding a job."
+      }
+    }
+  },
+  {
+    "id": "hsk6_0350",
+    "hanzi": "发电",
+    "pinyin": "fādiàn",
+    "meaning": {
+      "vi": "phát điện",
+      "en": "to generate electricity"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "风能和太阳能都可以用来发电。",
+      "pinyin": "Fēngnéng hé tàiyángnéng dōu kěyǐ yòng lái fādiàn.",
+      "meaning": {
+        "vi": "Năng lượng gió và mặt trời đều có thể dùng để phát điện.",
+        "en": "Both wind and solar energy can be used to generate electricity."
+      }
+    }
+  }
+]

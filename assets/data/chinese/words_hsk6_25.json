@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_1201",
+    "hanzi": "十足",
+    "pinyin": "shízú",
+    "meaning": {
+      "vi": "đầy đủ; hoàn toàn; tràn đầy",
+      "en": "full; complete; brimming with"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他对这次比赛有十足的信心。",
+      "pinyin": "Tā duì zhè cì bǐsài yǒu shízú de xìnxīn.",
+      "meaning": {
+        "vi": "Anh ấy có niềm tin tuyệt đối vào cuộc thi lần này.",
+        "en": "He has complete confidence in this competition."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1202",
+    "hanzi": "手臂",
+    "pinyin": "shǒubì",
+    "meaning": {
+      "vi": "cánh tay",
+      "en": "arm"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他在运动时不小心伤到了手臂。",
+      "pinyin": "Tā zài yùndòng shí bù xiǎoxīn shāngdào le shǒubì.",
+      "meaning": {
+        "vi": "Anh ấy vô tình bị thương ở cánh tay khi tập thể thao.",
+        "en": "He accidentally injured his arm while exercising."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1203",
+    "hanzi": "收藏",
+    "pinyin": "shōucáng",
+    "meaning": {
+      "vi": "sưu tầm; cất giữ",
+      "en": "collect; keep as a collection"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "爷爷喜欢收藏世界各地的邮票。",
+      "pinyin": "Yéye xǐhuan shōucáng shìjiè gèdì de yóupiào.",
+      "meaning": {
+        "vi": "Ông nội thích sưu tầm tem từ khắp nơi trên thế giới.",
+        "en": "Grandpa likes collecting stamps from all over the world."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1204",
+    "hanzi": "手法",
+    "pinyin": "shǒufǎ",
+    "meaning": {
+      "vi": "thủ pháp; kỹ xảo",
+      "en": "technique; artistic device; trick"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部电影的拍摄手法非常高明。",
+      "pinyin": "Zhè bù diànyǐng de pāishè shǒufǎ fēicháng gāomíng.",
+      "meaning": {
+        "vi": "Thủ pháp quay phim của bộ phim này rất cao tay.",
+        "en": "The filming technique of this movie is very skillful."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1205",
+    "hanzi": "收购",
+    "pinyin": "shōugòu",
+    "meaning": {
+      "vi": "mua lại; thu mua",
+      "en": "acquire; buy out; purchase"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家大企业计划收购一家小公司。",
+      "pinyin": "Zhè jiā dà qǐyè jìhuà shōugòu yì jiā xiǎo gōngsī.",
+      "meaning": {
+        "vi": "Doanh nghiệp lớn này dự định mua lại một công ty nhỏ.",
+        "en": "This large enterprise plans to acquire a small company."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1206",
+    "hanzi": "寿命",
+    "pinyin": "shòumìng",
+    "meaning": {
+      "vi": "tuổi thọ",
+      "en": "lifespan; service life"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种新电池的使用寿命很长。",
+      "pinyin": "Zhè zhǒng xīn diànchí de shǐyòng shòumìng hěn cháng.",
+      "meaning": {
+        "vi": "Tuổi thọ sử dụng của loại pin mới này rất dài.",
+        "en": "The service life of this new battery is very long."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1207",
+    "hanzi": "收取",
+    "pinyin": "shōuqǔ",
+    "meaning": {
+      "vi": "thu (phí, tiền)",
+      "en": "charge; collect (fees, money)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个公园不收取任何门票费用。",
+      "pinyin": "Zhège gōngyuán bù shōuqǔ rènhé ménpiào fèiyòng.",
+      "meaning": {
+        "vi": "Công viên này không thu bất kỳ phí vé vào cửa nào.",
+        "en": "This park does not charge any admission fee."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1208",
+    "hanzi": "手势",
+    "pinyin": "shǒushì",
+    "meaning": {
+      "vi": "cử chỉ tay; ra hiệu bằng tay",
+      "en": "gesture; hand signal"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他打了个手势，让大家安静下来。",
+      "pinyin": "Tā dǎ le ge shǒushì, ràng dàjiā ānjìng xiàlai.",
+      "meaning": {
+        "vi": "Anh ấy ra hiệu bằng tay bảo mọi người giữ trật tự.",
+        "en": "He made a hand gesture to ask everyone to quiet down."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1209",
+    "hanzi": "首要",
+    "pinyin": "shǒuyào",
+    "meaning": {
+      "vi": "quan trọng nhất; hàng đầu",
+      "en": "primary; foremost; of first importance"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "保护环境是我们当前的首要任务。",
+      "pinyin": "Bǎohù huánjìng shì wǒmen dāngqián de shǒuyào rènwu.",
+      "meaning": {
+        "vi": "Bảo vệ môi trường là nhiệm vụ hàng đầu hiện nay của chúng ta.",
+        "en": "Protecting the environment is our primary task right now."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1210",
+    "hanzi": "收益",
+    "pinyin": "shōuyì",
+    "meaning": {
+      "vi": "lợi nhuận; thu nhập",
+      "en": "profit; return; earnings"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个项目的投资收益比预期高。",
+      "pinyin": "Zhège xiàngmù de tóuzī shōuyì bǐ yùqī gāo.",
+      "meaning": {
+        "vi": "Lợi nhuận đầu tư của dự án này cao hơn dự kiến.",
+        "en": "The investment return of this project is higher than expected."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1211",
+    "hanzi": "受灾",
+    "pinyin": "shòuzāi",
+    "meaning": {
+      "vi": "bị thiên tai",
+      "en": "be hit by a disaster; suffer from a disaster"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "政府迅速帮助了受灾地区的群众。",
+      "pinyin": "Zhèngfǔ xùnsù bāngzhù le shòuzāi dìqū de qúnzhòng.",
+      "meaning": {
+        "vi": "Chính phủ đã nhanh chóng hỗ trợ người dân ở vùng bị thiên tai.",
+        "en": "The government quickly helped people in the disaster-stricken area."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1212",
+    "hanzi": "竖",
+    "pinyin": "shù",
+    "meaning": {
+      "vi": "dựng đứng; đặt dọc; nét sổ",
+      "en": "stand upright; vertical; vertical stroke"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请把这把雨伞靠墙竖起来。",
+      "pinyin": "Qǐng bǎ zhè bǎ yǔsǎn kào qiáng shù qǐlai.",
+      "meaning": {
+        "vi": "Xin hãy dựng chiếc ô này sát tường.",
+        "en": "Please stand this umbrella upright against the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1213",
+    "hanzi": "属",
+    "pinyin": "shǔ",
+    "meaning": {
+      "vi": "thuộc về; cầm tinh",
+      "en": "belong to; be born in the year of"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这座古城属国家重点保护文物。",
+      "pinyin": "Zhè zuò gǔchéng shǔ guójiā zhòngdiǎn bǎohù wénwù.",
+      "meaning": {
+        "vi": "Thành cổ này thuộc diện di tích được nhà nước trọng điểm bảo vệ.",
+        "en": "This ancient city belongs to the state's key protected cultural relics."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1214",
+    "hanzi": "衰老",
+    "pinyin": "shuāilǎo",
+    "meaning": {
+      "vi": "già yếu; lão hóa",
+      "en": "age; grow old and weak; aging"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "坚持锻炼可以延缓身体的衰老。",
+      "pinyin": "Jiānchí duànliàn kěyǐ yánhuǎn shēntǐ de shuāilǎo.",
+      "meaning": {
+        "vi": "Kiên trì tập thể dục có thể làm chậm quá trình lão hóa của cơ thể.",
+        "en": "Regular exercise can slow down the aging of the body."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1215",
+    "hanzi": "率领",
+    "pinyin": "shuàilǐng",
+    "meaning": {
+      "vi": "dẫn dắt; chỉ huy",
+      "en": "lead; command (a team or group)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "队长率领大家赢得了这场比赛。",
+      "pinyin": "Duìzhǎng shuàilǐng dàjiā yíngdé le zhè cì bǐsài.",
+      "meaning": {
+        "vi": "Đội trưởng dẫn dắt mọi người giành chiến thắng trong trận đấu này.",
+        "en": "The captain led everyone to win this match."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1216",
+    "hanzi": "率先",
+    "pinyin": "shuàixiān",
+    "meaning": {
+      "vi": "đi đầu; tiên phong",
+      "en": "take the lead in; be the first to"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他们团队率先完成了这项研究。",
+      "pinyin": "Tāmen tuánduì shuàixiān wánchéng le zhè xiàng yánjiū.",
+      "meaning": {
+        "vi": "Nhóm của họ đã đi đầu hoàn thành nghiên cứu này.",
+        "en": "Their team took the lead in completing this research."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1217",
+    "hanzi": "输出",
+    "pinyin": "shūchū",
+    "meaning": {
+      "vi": "xuất ra; đầu ra; xuất khẩu",
+      "en": "output; export"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请等待系统输出最终的计算结果。",
+      "pinyin": "Qǐng děngdài xìtǒng shūchū zuìzhōng de jìsuàn jiéguǒ.",
+      "meaning": {
+        "vi": "Vui lòng chờ hệ thống xuất ra kết quả tính toán cuối cùng.",
+        "en": "Please wait for the system to output the final calculation result."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1218",
+    "hanzi": "书画",
+    "pinyin": "shūhuà",
+    "meaning": {
+      "vi": "thư pháp và hội họa",
+      "en": "calligraphy and painting"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "博物馆周末举办了传统书画展。",
+      "pinyin": "Bówùguǎn zhōumò jǔbàn le chuántǒng shūhuà zhǎn.",
+      "meaning": {
+        "vi": "Cuối tuần bảo tàng đã tổ chức triển lãm thư họa truyền thống.",
+        "en": "The museum held a traditional calligraphy and painting exhibition over the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1219",
+    "hanzi": "水稻",
+    "pinyin": "shuǐdào",
+    "meaning": {
+      "vi": "lúa nước",
+      "en": "paddy rice; rice crop"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "南方的气候非常适合种植水稻。",
+      "pinyin": "Nánfāng de qìhòu fēicháng shìhé zhòngzhí shuǐdào.",
+      "meaning": {
+        "vi": "Khí hậu miền Nam rất thích hợp để trồng lúa nước.",
+        "en": "The climate in the south is very suitable for growing paddy rice."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1220",
+    "hanzi": "水库",
+    "pinyin": "shuǐkù",
+    "meaning": {
+      "vi": "hồ chứa nước",
+      "en": "reservoir"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "城外新建的水库能满足全城用水。",
+      "pinyin": "Chéngwài xīnjiàn de shuǐkù néng mǎnzú quán chéng yòngshuǐ.",
+      "meaning": {
+        "vi": "Hồ chứa nước mới xây ngoài thành phố có thể đáp ứng nhu cầu nước của cả thành phố.",
+        "en": "The newly built reservoir outside the city can meet the whole city's water needs."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1221",
+    "hanzi": "水流",
+    "pinyin": "shuǐliú",
+    "meaning": {
+      "vi": "dòng nước; dòng chảy",
+      "en": "water flow; current"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "下雨以后，河里的水流变得很急。",
+      "pinyin": "Xiàyǔ yǐhòu, hé lǐ de shuǐliú biàn de hěn jí.",
+      "meaning": {
+        "vi": "Sau cơn mưa, dòng nước trong sông trở nên rất xiết.",
+        "en": "After the rain, the current in the river became very swift."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1222",
+    "hanzi": "水面",
+    "pinyin": "shuǐmiàn",
+    "meaning": {
+      "vi": "mặt nước",
+      "en": "water surface"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "清晨的湖水很静，水面像镜子。",
+      "pinyin": "Qīngchén de húshuǐ hěn jìng, shuǐmiàn xiàng jìngzi.",
+      "meaning": {
+        "vi": "Nước hồ sáng sớm rất tĩnh lặng, mặt nước phẳng như gương.",
+        "en": "The lake is very calm in the early morning, with its surface like a mirror."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1223",
+    "hanzi": "水泥",
+    "pinyin": "shuǐní",
+    "meaning": {
+      "vi": "xi măng",
+      "en": "cement"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "村里去年修了一条宽阔的水泥路。",
+      "pinyin": "Cūn lǐ qùnián xiū le yì tiáo kuānkuò de shuǐní lù.",
+      "meaning": {
+        "vi": "Năm ngoái trong làng đã làm một con đường xi măng rộng rãi.",
+        "en": "Last year, a wide cement road was built in the village."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1224",
+    "hanzi": "书籍",
+    "pinyin": "shūjí",
+    "meaning": {
+      "vi": "sách; sách vở",
+      "en": "books; publications"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "图书馆里收藏了大量历史书籍。",
+      "pinyin": "Túshūguǎn lǐ shōucáng le dàliàng lìshǐ shūjí.",
+      "meaning": {
+        "vi": "Trong thư viện lưu giữ rất nhiều sách lịch sử.",
+        "en": "The library holds a large collection of history books."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1225",
+    "hanzi": "树立",
+    "pinyin": "shùlì",
+    "meaning": {
+      "vi": "xây dựng; thiết lập (hình ảnh, niềm tin)",
+      "en": "establish; build up; set up"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们需要为自己树立信心。",
+      "pinyin": "Wǒmen xūyào wèi zìjǐ shùlì xìnxīn.",
+      "meaning": {
+        "vi": "Chúng ta cần xây dựng niềm tin cho chính mình.",
+        "en": "We need to build confidence for ourselves."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1226",
+    "hanzi": "书面",
+    "pinyin": "shūmiàn",
+    "meaning": {
+      "vi": "bằng văn bản; văn viết",
+      "en": "written; in writing"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请大家在周五前提交书面申请。",
+      "pinyin": "Qǐng dàjiā zài Zhōuwǔ qián tíjiāo shūmiàn shēnqǐng.",
+      "meaning": {
+        "vi": "Mọi người vui lòng nộp đơn bằng văn bản trước thứ Sáu.",
+        "en": "Please submit your written application before Friday."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1227",
+    "hanzi": "数目",
+    "pinyin": "shùmù",
+    "meaning": {
+      "vi": "số lượng; con số",
+      "en": "number; amount; sum"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "付款前请仔细核对商品的数目。",
+      "pinyin": "Fùkuǎn qián qǐng zǐxì héduì shāngpǐn de shùmù.",
+      "meaning": {
+        "vi": "Trước khi thanh toán, vui lòng kiểm tra kỹ số lượng hàng hóa.",
+        "en": "Please carefully check the quantity of goods before paying."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1228",
+    "hanzi": "瞬间",
+    "pinyin": "shùnjiān",
+    "meaning": {
+      "vi": "khoảnh khắc; chớp mắt",
+      "en": "instant; moment; in a flash"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "天上的烟花在瞬间照亮了夜空。",
+      "pinyin": "Tiānshang de yānhuā zài shùnjiān zhàoliàng le yèkōng.",
+      "meaning": {
+        "vi": "Pháo hoa trên trời trong khoảnh khắc đã thắp sáng bầu trời đêm.",
+        "en": "The fireworks in the sky lit up the night sky in an instant."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1229",
+    "hanzi": "薯片",
+    "pinyin": "shǔpiàn",
+    "meaning": {
+      "vi": "khoai tây lát; khoai tây chiên",
+      "en": "potato chips; crisps"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "看电影时，孩子喜欢吃一包薯片。",
+      "pinyin": "Kàn diànyǐng shí, háizi xǐhuan chī yì bāo shǔpiàn.",
+      "meaning": {
+        "vi": "Khi xem phim, bọn trẻ thích ăn một gói khoai tây lát.",
+        "en": "When watching a movie, kids like eating a bag of potato chips."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1230",
+    "hanzi": "输送",
+    "pinyin": "shūsòng",
+    "meaning": {
+      "vi": "vận chuyển; cung cấp",
+      "en": "transport; convey; deliver; supply"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这条管道负责向市区输送气体。",
+      "pinyin": "Zhè tiáo guǎndào fùzé xiàng shìqū shūsòng qìtǐ.",
+      "meaning": {
+        "vi": "Đường ống này chịu trách nhiệm vận chuyển khí vào nội thành.",
+        "en": "This pipeline is responsible for transporting gas into the urban area."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1231",
+    "hanzi": "书写",
+    "pinyin": "shūxiě",
+    "meaning": {
+      "vi": "viết; chép",
+      "en": "write; penmanship"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "练习汉字时要注意规范书写。",
+      "pinyin": "Liànxí Hànzì shí yào zhùyì guīfàn shūxiě.",
+      "meaning": {
+        "vi": "Khi luyện viết chữ Hán cần chú ý viết đúng quy cách.",
+        "en": "When practicing Chinese characters, pay attention to writing them properly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1232",
+    "hanzi": "数字化",
+    "pinyin": "shùzìhuà",
+    "meaning": {
+      "vi": "số hóa",
+      "en": "digitalize; digitize; digital"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这家医院正在推进数字化管理。",
+      "pinyin": "Zhè jiā yīyuàn zhèngzài tuījìn shùzìhuà guǎnlǐ.",
+      "meaning": {
+        "vi": "Bệnh viện này đang đẩy mạnh quản lý số hóa.",
+        "en": "This hospital is advancing digitalized management."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1233",
+    "hanzi": "思路",
+    "pinyin": "sīlù",
+    "meaning": {
+      "vi": "tư duy; lối nghĩ; mạch suy nghĩ",
+      "en": "train of thought; thinking"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他的解题思路非常清晰，容易懂。",
+      "pinyin": "Tā de jiětí sīlù fēicháng qīngxī, róngyì dǒng.",
+      "meaning": {
+        "vi": "Hướng suy nghĩ giải bài của anh ấy rất rõ ràng, dễ hiểu.",
+        "en": "His line of thought for solving the problem is very clear and easy to follow."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1234",
+    "hanzi": "思念",
+    "pinyin": "sīniàn",
+    "meaning": {
+      "vi": "nhớ nhung",
+      "en": "miss; long for"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每逢过节，我都很思念远方的家人。",
+      "pinyin": "Měiféng guòjié, wǒ dōu hěn sīniàn yuǎnfāng de jiārén.",
+      "meaning": {
+        "vi": "Mỗi dịp lễ Tết, tôi đều rất nhớ nhung gia đình ở phương xa.",
+        "en": "Whenever holidays come, I deeply miss my family far away."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1235",
+    "hanzi": "死亡",
+    "pinyin": "sǐwáng",
+    "meaning": {
+      "vi": "chết; tử vong",
+      "en": "die; death"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "医生正在调查这起事故的死亡原因。",
+      "pinyin": "Yīshēng zhèngzài diàochá zhè qǐ shìgù de sǐwáng yuányīn.",
+      "meaning": {
+        "vi": "Bác sĩ đang điều tra nguyên nhân tử vong của vụ tai nạn này.",
+        "en": "Doctors are investigating the cause of death in this accident."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1236",
+    "hanzi": "松",
+    "pinyin": "sōng",
+    "meaning": {
+      "vi": "lỏng; thư giãn; thả lỏng",
+      "en": "loose; relaxed; loosen"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "听到好消息后，他终于松了一口气。",
+      "pinyin": "Tīngdào hǎo xiāoxi hòu, tā zhōngyú sōng le yì kǒu qì.",
+      "meaning": {
+        "vi": "Sau khi nghe tin vui, anh ấy cuối cùng cũng thở phào nhẹ nhõm.",
+        "en": "After hearing the good news, he finally breathed a sigh of relief."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1237",
+    "hanzi": "艘",
+    "pinyin": "sōu",
+    "meaning": {
+      "vi": "chiếc (lượng từ cho tàu, thuyền)",
+      "en": "measure word for ships and boats"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "远处有一艘大船正慢慢靠岸。",
+      "pinyin": "Yuǎnchù yǒu yì sōu dà chuán zhèng mànmàn kào'àn.",
+      "meaning": {
+        "vi": "Ở đằng xa có một chiếc tàu lớn đang từ từ cập bờ.",
+        "en": "In the distance, a large ship is slowly docking at the shore."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1238",
+    "hanzi": "搜集",
+    "pinyin": "sōují",
+    "meaning": {
+      "vi": "thu thập; sưu tầm",
+      "en": "collect; gather"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "写论文前需要先搜集相关资料。",
+      "pinyin": "Xiě lùnwén qián xūyào xiān sōují xiāngguān zīliào.",
+      "meaning": {
+        "vi": "Trước khi viết luận văn cần thu thập các tài liệu liên quan trước.",
+        "en": "Before writing a thesis, you need to gather relevant materials first."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1239",
+    "hanzi": "算了",
+    "pinyin": "suànle",
+    "meaning": {
+      "vi": "thôi bỏ đi; coi như xong",
+      "en": "forget it; never mind; let it go"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "天快黑了，今天我们就算了吧。",
+      "pinyin": "Tiān kuài hēi le, jīntiān wǒmen jiù suànle ba.",
+      "meaning": {
+        "vi": "Trời sắp tối rồi, hôm nay chúng ta thôi bỏ qua đi.",
+        "en": "It's getting dark, let's just forget it for today."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1240",
+    "hanzi": "算是",
+    "pinyin": "suànshì",
+    "meaning": {
+      "vi": "coi như là",
+      "en": "be considered as; count as"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "经过努力，这次活动算是成功了。",
+      "pinyin": "Jīngguò nǔlì, zhè cì huódòng suànshì chénggōng le.",
+      "meaning": {
+        "vi": "Sau bao nỗ lực, hoạt động lần này coi như đã thành công.",
+        "en": "After all the effort, this event can be considered a success."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1241",
+    "hanzi": "虽",
+    "pinyin": "suī",
+    "meaning": {
+      "vi": "tuy; tuy rằng",
+      "en": "although; though"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这件事虽小，但对大家很有意义。",
+      "pinyin": "Zhè jiàn shì suī xiǎo, dàn duì dàjiā hěn yǒu yìyì.",
+      "meaning": {
+        "vi": "Chuyện này tuy nhỏ nhưng lại rất có ý nghĩa với mọi người.",
+        "en": "Although this matter is small, it is very meaningful to everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1242",
+    "hanzi": "岁数",
+    "pinyin": "suìshu",
+    "meaning": {
+      "vi": "tuổi tác",
+      "en": "age (in years)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "奶奶上了岁数，走得比较慢。",
+      "pinyin": "Nǎinai shàng le suìshu, zǒu de bǐjiào màn.",
+      "meaning": {
+        "vi": "Bà nội đã có tuổi rồi nên đi hơi chậm.",
+        "en": "Grandma is getting on in years, so she walks rather slowly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1243",
+    "hanzi": "岁月",
+    "pinyin": "suìyuè",
+    "meaning": {
+      "vi": "năm tháng; thời gian trôi qua",
+      "en": "years; time gone by"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大学时光是我最难忘的青春岁月。",
+      "pinyin": "Dàxué shíguāng shì wǒ zuì nánwàng de qīngchūn suìyuè.",
+      "meaning": {
+        "vi": "Thời đại học là những năm tháng thanh xuân khó quên nhất của tôi.",
+        "en": "My college days are the most unforgettable years of my youth."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1244",
+    "hanzi": "损坏",
+    "pinyin": "sǔnhuài",
+    "meaning": {
+      "vi": "làm hỏng; hư hại",
+      "en": "damage; break"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请爱护公共设施，不要随意损坏。",
+      "pinyin": "Qǐng àihù gōnggòng shèshī, bú yào suíyì sǔnhuài.",
+      "meaning": {
+        "vi": "Xin hãy giữ gìn cơ sở vật chất công cộng, đừng tùy ý làm hỏng.",
+        "en": "Please take care of public facilities and do not damage them carelessly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1245",
+    "hanzi": "损伤",
+    "pinyin": "sǔnshāng",
+    "meaning": {
+      "vi": "làm tổn hại; tổn thương",
+      "en": "injure; damage; impair"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "长时间看手机会损伤视力。",
+      "pinyin": "Cháng shíjiān kàn shǒujī huì sǔnshāng shìlì.",
+      "meaning": {
+        "vi": "Nhìn điện thoại trong thời gian dài sẽ làm tổn hại thị lực.",
+        "en": "Looking at your phone for a long time will damage your eyesight."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1246",
+    "hanzi": "塑造",
+    "pinyin": "sùzào",
+    "meaning": {
+      "vi": "tạo dựng; khắc họa",
+      "en": "shape; mold; build"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "好的品牌需要长期塑造良好形象。",
+      "pinyin": "Hǎo de pǐnpái xūyào chángqī sùzào liánghǎo xíngxiàng.",
+      "meaning": {
+        "vi": "Một thương hiệu tốt cần lâu dài tạo dựng hình ảnh đẹp.",
+        "en": "A good brand needs to build a positive image over the long term."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1247",
+    "hanzi": "素质",
+    "pinyin": "sùzhì",
+    "meaning": {
+      "vi": "tố chất; chất lượng",
+      "en": "quality; caliber"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "现代社会很重视个人的综合素质。",
+      "pinyin": "Xiàndài shèhuì hěn zhòngshì gèrén de zōnghé sùzhì.",
+      "meaning": {
+        "vi": "Xã hội hiện đại rất coi trọng tố chất tổng hợp của cá nhân.",
+        "en": "Modern society places great value on a person's overall qualities."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1248",
+    "hanzi": "塔",
+    "pinyin": "tǎ",
+    "meaning": {
+      "vi": "tháp; bảo tháp",
+      "en": "tower; pagoda"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "山顶上有一座历史悠久的古塔。",
+      "pinyin": "Shāndǐng shang yǒu yí zuò lìshǐ yōujiǔ de gǔtǎ.",
+      "meaning": {
+        "vi": "Trên đỉnh núi có một ngôi tháp cổ có lịch sử lâu đời.",
+        "en": "On the mountaintop stands an ancient pagoda with a long history."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1249",
+    "hanzi": "台风",
+    "pinyin": "táifēng",
+    "meaning": {
+      "vi": "bão; bão nhiệt đới",
+      "en": "typhoon"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "明天有台风来临，大家尽量少出门。",
+      "pinyin": "Míngtiān yǒu táifēng láilín, dàjiā jǐnliàng shǎo chūmén.",
+      "meaning": {
+        "vi": "Ngày mai có bão đổ bộ, mọi người cố gắng hạn chế ra ngoài.",
+        "en": "A typhoon is coming tomorrow, so everyone should try to stay indoors."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1250",
+    "hanzi": "太空",
+    "pinyin": "tàikōng",
+    "meaning": {
+      "vi": "vũ trụ; không gian ngoài trái đất",
+      "en": "outer space; space"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "人类一直梦想着能够探索太空。",
+      "pinyin": "Rénlèi yìzhí mèngxiǎng zhe nénggòu tànsuǒ tàikōng.",
+      "meaning": {
+        "vi": "Loài người luôn mơ ước có thể khám phá vũ trụ.",
+        "en": "Humanity has always dreamed of being able to explore outer space."
+      }
+    }
+  }
+]

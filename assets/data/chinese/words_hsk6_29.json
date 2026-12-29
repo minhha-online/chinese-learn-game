@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_1401",
+    "hanzi": "线",
+    "pinyin": "xiàn",
+    "meaning": {
+      "vi": "dây; đường kẻ; tuyến",
+      "en": "thread; line; route"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请沿着这条白线排队站好。",
+      "pinyin": "Qǐng yánzhe zhè tiáo bái xiàn páiduì zhàn hǎo.",
+      "meaning": {
+        "vi": "Xin vui lòng xếp hàng ngay ngắn dọc theo vạch trắng này.",
+        "en": "Please line up neatly along this white line."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1402",
+    "hanzi": "显",
+    "pinyin": "xiǎn",
+    "meaning": {
+      "vi": "hiện rõ; tỏ ra; lộ rõ",
+      "en": "show; appear; obvious"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她穿这件黑色裙子很显瘦。",
+      "pinyin": "Tā chuān zhè jiàn hēisè qúnzi hěn xiǎn shòu.",
+      "meaning": {
+        "vi": "Cô ấy mặc chiếc váy đen này trông rất thon gọn.",
+        "en": "She looks very slim wearing this black dress."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1403",
+    "hanzi": "险",
+    "pinyin": "xiǎn",
+    "meaning": {
+      "vi": "nguy hiểm; hiểm trở",
+      "en": "dangerous; risky; narrow"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "山顶的地势很险，千万别靠近边上。",
+      "pinyin": "Shāndǐng de dìshì hěn xiǎn, qiānwàn bié kàojìn biānshang.",
+      "meaning": {
+        "vi": "Địa hình trên đỉnh núi rất hiểm trở, tuyệt đối đừng lại gần mép.",
+        "en": "The terrain at the mountaintop is dangerous; never go near the edge."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1404",
+    "hanzi": "现存",
+    "pinyin": "xiàncún",
+    "meaning": {
+      "vi": "hiện còn; còn tồn tại",
+      "en": "existing; extant; surviving"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这是当地现存最古老的一座木桥。",
+      "pinyin": "Zhè shì dāngdì xiàncún zuì gǔlǎo de yí zuò mùqiáo.",
+      "meaning": {
+        "vi": "Đây là cây cầu gỗ cổ nhất còn tồn tại ở địa phương.",
+        "en": "This is the oldest surviving wooden bridge in the area."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1405",
+    "hanzi": "限度",
+    "pinyin": "xiàndù",
+    "meaning": {
+      "vi": "mức giới hạn; hạn độ",
+      "en": "limit; bound"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每个人的忍耐都是有限度的。",
+      "pinyin": "Měi gè rén de rěnnài dōu shì yǒu xiàndù de.",
+      "meaning": {
+        "vi": "Sự nhẫn nại của mỗi người đều có giới hạn.",
+        "en": "Everyone's patience has its limits."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1406",
+    "hanzi": "相差",
+    "pinyin": "xiāngchà",
+    "meaning": {
+      "vi": "chênh lệch; khác nhau",
+      "en": "differ; be apart by"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我和弟弟的身高相差五厘米。",
+      "pinyin": "Wǒ hé dìdi de shēngāo xiāngchà wǔ límǐ.",
+      "meaning": {
+        "vi": "Chiều cao của tôi và em trai chênh lệch năm centimet.",
+        "en": "My younger brother and I differ in height by five centimeters."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1407",
+    "hanzi": "香肠",
+    "pinyin": "xiāngcháng",
+    "meaning": {
+      "vi": "xúc xích; lạp xưởng",
+      "en": "sausage"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "早餐我吃了一个面包和一根香肠。",
+      "pinyin": "Zǎocān wǒ chī le yí gè miànbāo hé yì gēn xiāngcháng.",
+      "meaning": {
+        "vi": "Bữa sáng tôi ăn một cái bánh mì và một cây xúc xích.",
+        "en": "I ate a piece of bread and a sausage for breakfast."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1408",
+    "hanzi": "相传",
+    "pinyin": "xiāngchuán",
+    "meaning": {
+      "vi": "tương truyền; truyền lại",
+      "en": "according to legend; hand down"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "民间相传这个节日已经有上千年历史。",
+      "pinyin": "Mínjiān xiāngchuán zhège jiérì yǐjīng yǒu shàng qiān nián lìshǐ.",
+      "meaning": {
+        "vi": "Dân gian tương truyền lễ hội này đã có lịch sử hơn nghìn năm.",
+        "en": "Legend has it that this festival has a history of over a thousand years."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1409",
+    "hanzi": "相等",
+    "pinyin": "xiāngděng",
+    "meaning": {
+      "vi": "bằng nhau; tương đương",
+      "en": "equal"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "正方形的四条边长度完全相等。",
+      "pinyin": "Zhèngfāngxíng de sì tiáo biān chángdù wánquán xiāngděng.",
+      "meaning": {
+        "vi": "Độ dài bốn cạnh của hình vuông hoàn toàn bằng nhau.",
+        "en": "The lengths of the four sides of a square are completely equal."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1410",
+    "hanzi": "项链",
+    "pinyin": "xiàngliàn",
+    "meaning": {
+      "vi": "dây chuyền; vòng cổ",
+      "en": "necklace"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这条项链是妈妈送我的生日礼物。",
+      "pinyin": "Zhè tiáo xiàngliàn shì māma sòng wǒ de shēngrì lǐwù.",
+      "meaning": {
+        "vi": "Sợi dây chuyền này là quà sinh nhật mẹ tặng tôi.",
+        "en": "This necklace is a birthday gift from my mom."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1411",
+    "hanzi": "相连",
+    "pinyin": "xiānglián",
+    "meaning": {
+      "vi": "nối liền; gắn liền",
+      "en": "linked; connected; adjoining"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "两个城市之间有高速铁路相连。",
+      "pinyin": "Liǎng gè chéngshì zhījiān yǒu gāosù tiělù xiānglián.",
+      "meaning": {
+        "vi": "Giữa hai thành phố có đường sắt cao tốc nối liền.",
+        "en": "The two cities are connected by a high-speed railway."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1412",
+    "hanzi": "象棋",
+    "pinyin": "xiàngqí",
+    "meaning": {
+      "vi": "cờ tướng",
+      "en": "Chinese chess; xiangqi"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "公园里有很多老人在下象棋。",
+      "pinyin": "Gōngyuán lǐ yǒu hěn duō lǎorén zài xià xiàngqí.",
+      "meaning": {
+        "vi": "Trong công viên có rất nhiều người lớn tuổi đang đánh cờ tướng.",
+        "en": "Many elderly people are playing Chinese chess in the park."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1413",
+    "hanzi": "相声",
+    "pinyin": "xiàngsheng",
+    "meaning": {
+      "vi": "tướng thanh; hài đối thoại",
+      "en": "crosstalk (traditional comedy dialogue)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "爸爸最爱看电视里的相声表演。",
+      "pinyin": "Bàba zuì ài kàn diànshì lǐ de xiàngsheng biǎoyǎn.",
+      "meaning": {
+        "vi": "Bố thích nhất là xem biểu diễn hài đối thoại trên tivi.",
+        "en": "Dad loves watching crosstalk performances on TV most."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1414",
+    "hanzi": "香水",
+    "pinyin": "xiāngshuǐ",
+    "meaning": {
+      "vi": "nước hoa",
+      "en": "perfume"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她喷了一点儿淡雅的香水。",
+      "pinyin": "Tā pēn le yìdiǎnr dànyǎ de xiāngshuǐ.",
+      "meaning": {
+        "vi": "Cô ấy xịt một chút nước hoa dịu nhẹ.",
+        "en": "She sprayed a little light perfume."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1415",
+    "hanzi": "向往",
+    "pinyin": "xiàngwǎng",
+    "meaning": {
+      "vi": "khao khát; hướng tới; mơ ước",
+      "en": "yearn for; look forward to; long for"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我一直很向往自由自在的乡村生活。",
+      "pinyin": "Wǒ yìzhí hěn xiàngwǎng zìyóu zìzài de xiāngcūn shēnghuó.",
+      "meaning": {
+        "vi": "Tôi luôn rất khao khát cuộc sống nông thôn tự do tự tại.",
+        "en": "I have always yearned for a carefree life in the countryside."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1416",
+    "hanzi": "相应",
+    "pinyin": "xiāngyìng",
+    "meaning": {
+      "vi": "tương ứng; phù hợp",
+      "en": "corresponding; relevant; appropriate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "遇到问题要及时采取相应的措施。",
+      "pinyin": "Yùdào wèntí yào jíshí cǎiqǔ xiāngyìng de cuòshī.",
+      "meaning": {
+        "vi": "Gặp vấn đề cần kịp thời áp dụng biện pháp tương ứng.",
+        "en": "When problems arise, corresponding measures should be taken promptly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1417",
+    "hanzi": "现货",
+    "pinyin": "xiànhuò",
+    "meaning": {
+      "vi": "hàng có sẵn",
+      "en": "in stock; spot goods"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这款电脑目前有现货，明天就能发货。",
+      "pinyin": "Zhè kuǎn diànnǎo mùqián yǒu xiànhuò, míngtiān jiù néng fāhuò.",
+      "meaning": {
+        "vi": "Mẫu máy tính này hiện có sẵn hàng, ngày mai là giao được.",
+        "en": "This computer model is currently in stock and can ship tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1418",
+    "hanzi": "鲜明",
+    "pinyin": "xiānmíng",
+    "meaning": {
+      "vi": "rõ ràng; sắc nét; nổi bật",
+      "en": "distinct; vivid; clear-cut"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这两幅画形成了鲜明的对比。",
+      "pinyin": "Zhè liǎng fú huà xíngchéng le xiānmíng de duìbǐ.",
+      "meaning": {
+        "vi": "Hai bức tranh này tạo nên sự tương phản rõ rệt.",
+        "en": "These two paintings form a sharp contrast."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1419",
+    "hanzi": "先前",
+    "pinyin": "xiānqián",
+    "meaning": {
+      "vi": "trước đó; lúc trước",
+      "en": "previously; before; formerly"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "现在的计划和先前的不太一样。",
+      "pinyin": "Xiànzài de jìhuà hé xiānqián de bú tài yíyàng.",
+      "meaning": {
+        "vi": "Kế hoạch hiện tại không giống lắm với kế hoạch trước đó.",
+        "en": "The current plan is a bit different from the previous one."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1420",
+    "hanzi": "陷入",
+    "pinyin": "xiànrù",
+    "meaning": {
+      "vi": "rơi vào; lún vào; chìm vào",
+      "en": "fall into; get caught in; sink into"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "听完消息后，大家都陷入了沉默。",
+      "pinyin": "Tīngwán xiāoxi hòu, dàjiā dōu xiànrù le chénmò.",
+      "meaning": {
+        "vi": "Sau khi nghe xong tin, mọi người đều rơi vào im lặng.",
+        "en": "After hearing the news, everyone fell into silence."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1421",
+    "hanzi": "线索",
+    "pinyin": "xiànsuǒ",
+    "meaning": {
+      "vi": "manh mối; đầu mối",
+      "en": "clue; lead"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "警察在现场找到了重要的线索。",
+      "pinyin": "Jǐngchá zài xiànchǎng zhǎodào le zhòngyào de xiànsuǒ.",
+      "meaning": {
+        "vi": "Cảnh sát đã tìm thấy manh mối quan trọng tại hiện trường.",
+        "en": "The police found an important clue at the scene."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1422",
+    "hanzi": "鲜艳",
+    "pinyin": "xiānyàn",
+    "meaning": {
+      "vi": "sặc sỡ; tươi sáng; rực rỡ",
+      "en": "bright-colored; vivid; vibrant"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "花园里的花朵开得非常鲜艳。",
+      "pinyin": "Huāyuán lǐ de huāduǒ kāi de fēicháng xiānyàn.",
+      "meaning": {
+        "vi": "Những bông hoa trong vườn nở vô cùng rực rỡ.",
+        "en": "The flowers in the garden are blooming in vivid colors."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1423",
+    "hanzi": "限于",
+    "pinyin": "xiànyú",
+    "meaning": {
+      "vi": "giới hạn ở; hạn chế bởi",
+      "en": "be limited to; restricted by"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "限于时间关系，我们明天再讨论吧。",
+      "pinyin": "Xiànyú shíjiān guānxi, wǒmen míngtiān zài tǎolùn ba.",
+      "meaning": {
+        "vi": "Do hạn chế về thời gian, ngày mai chúng ta thảo luận tiếp nhé.",
+        "en": "Due to limited time, let's discuss it tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1424",
+    "hanzi": "显著",
+    "pinyin": "xiǎnzhù",
+    "meaning": {
+      "vi": "rõ rệt; đáng kể; nổi bật",
+      "en": "remarkable; notable; significant"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "经过半年努力，他的汉语水平显著提高。",
+      "pinyin": "Jīngguò bàn nián nǔlì, tā de Hànyǔ shuǐpíng xiǎnzhù tígāo.",
+      "meaning": {
+        "vi": "Sau nửa năm cố gắng, trình độ tiếng Trung của anh ấy tiến bộ rõ rệt.",
+        "en": "After half a year of hard work, his Chinese level improved significantly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1425",
+    "hanzi": "消除",
+    "pinyin": "xiāochú",
+    "meaning": {
+      "vi": "loại bỏ; xóa bỏ",
+      "en": "eliminate; remove; dispel"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "多沟通可以消除彼此之间的误会。",
+      "pinyin": "Duō gōutōng kěyǐ xiāochú bǐcǐ zhījiān de wùhuì.",
+      "meaning": {
+        "vi": "Giao tiếp nhiều hơn có thể xóa bỏ hiểu lầm giữa hai bên.",
+        "en": "Communicating more can eliminate misunderstandings between each other."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1426",
+    "hanzi": "消毒",
+    "pinyin": "xiāodú",
+    "meaning": {
+      "vi": "khử trùng; sát khuẩn",
+      "en": "disinfect; sterilize"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "医生用酒精给伤口消毒。",
+      "pinyin": "Yīshēng yòng jiǔjīng gěi shāngkǒu xiāodú.",
+      "meaning": {
+        "vi": "Bác sĩ dùng cồn để sát trùng vết thương.",
+        "en": "The doctor disinfected the wound with alcohol."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1427",
+    "hanzi": "消防",
+    "pinyin": "xiāofáng",
+    "meaning": {
+      "vi": "phòng cháy; chữa cháy; cứu hỏa",
+      "en": "firefighting; fire protection"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "学校每年都会组织消防演练。",
+      "pinyin": "Xuéxiào měi nián dōu huì zǔzhī xiāofáng yǎnliàn.",
+      "meaning": {
+        "vi": "Trường học hàng năm đều tổ chức diễn tập phòng cháy chữa cháy.",
+        "en": "The school organizes fire drills every year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1428",
+    "hanzi": "消耗",
+    "pinyin": "xiāohào",
+    "meaning": {
+      "vi": "tiêu hao; tiêu tốn",
+      "en": "consume; use up; expend"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "长跑会消耗大量的体力。",
+      "pinyin": "Chángpǎo huì xiāohào dàliàng de tǐlì.",
+      "meaning": {
+        "vi": "Chạy đường dài sẽ tiêu hao rất nhiều thể lực.",
+        "en": "Long-distance running consumes a lot of physical energy."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1429",
+    "hanzi": "小麦",
+    "pinyin": "xiǎomài",
+    "meaning": {
+      "vi": "lúa mì",
+      "en": "wheat"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "北方很多农民主要种植小麦。",
+      "pinyin": "Běifāng hěn duō nóngmín zhǔyào zhòngzhí xiǎomài.",
+      "meaning": {
+        "vi": "Nhiều nông dân ở miền Bắc chủ yếu trồng lúa mì.",
+        "en": "Many farmers in the north mainly grow wheat."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1430",
+    "hanzi": "消灭",
+    "pinyin": "xiāomiè",
+    "meaning": {
+      "vi": "tiêu diệt; xóa sổ",
+      "en": "wipe out; eliminate; eradicate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这种药能有效消灭皮肤上的细菌。",
+      "pinyin": "Zhè zhǒng yào néng yǒuxiào xiāomiè pífū shàng de xìjūn.",
+      "meaning": {
+        "vi": "Loại thuốc này có thể tiêu diệt hiệu quả vi khuẩn trên da.",
+        "en": "This medicine can effectively eliminate bacteria on the skin."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1431",
+    "hanzi": "小气",
+    "pinyin": "xiǎoqi",
+    "meaning": {
+      "vi": "keo kiệt; bủn xỉn; nhỏ nhen",
+      "en": "stingy; mean; petty"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他很大方，从来不小气。",
+      "pinyin": "Tā hěn dàfang, cónglái bù xiǎoqi.",
+      "meaning": {
+        "vi": "Anh ấy rất hào phóng, chưa bao giờ keo kiệt.",
+        "en": "He is very generous and never stingy."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1432",
+    "hanzi": "笑容",
+    "pinyin": "xiàoróng",
+    "meaning": {
+      "vi": "nụ cười; vẻ mặt tươi cười",
+      "en": "smile; smiling expression"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她的脸上总是带着温暖的笑容。",
+      "pinyin": "Tā de liǎnshang zǒngshì dài zhe wēnnuǎn de xiàoróng.",
+      "meaning": {
+        "vi": "Trên khuôn mặt cô ấy luôn nở nụ cười ấm áp.",
+        "en": "There is always a warm smile on her face."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1433",
+    "hanzi": "小偷儿",
+    "pinyin": "xiǎotōur",
+    "meaning": {
+      "vi": "kẻ trộm; tên trộm",
+      "en": "thief; burglar"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "出门时要锁好门，小心小偷儿。",
+      "pinyin": "Chūmén shí yào suǒ hǎo mén, xiǎoxīn xiǎotōur.",
+      "meaning": {
+        "vi": "Khi ra ngoài phải khóa cửa cẩn thận, đề phòng kẻ trộm.",
+        "en": "Lock the door well when going out and watch out for thieves."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1434",
+    "hanzi": "效应",
+    "pinyin": "xiàoyìng",
+    "meaning": {
+      "vi": "hiệu ứng",
+      "en": "effect"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这次广告带来了很好的品牌效应。",
+      "pinyin": "Zhè cì guǎnggào dàilái le hěn hǎo de pǐnpái xiàoyìng.",
+      "meaning": {
+        "vi": "Lần quảng cáo này đã mang lại hiệu ứng thương hiệu rất tốt.",
+        "en": "This advertisement brought a very good brand effect."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1435",
+    "hanzi": "下线",
+    "pinyin": "xiàxiàn",
+    "meaning": {
+      "vi": "ngừng hoạt động; ngoại tuyến; gỡ xuống",
+      "en": "go offline; take down; roll off the line"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "旧版软件将于月底正式下线。",
+      "pinyin": "Jiù bǎn ruǎnjiàn jiāng yú yuèdǐ zhèngshì xiàxiàn.",
+      "meaning": {
+        "vi": "Phiên bản phần mềm cũ sẽ chính thức ngừng hoạt động vào cuối tháng.",
+        "en": "The old version of the software will officially go offline at the end of the month."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1436",
+    "hanzi": "下旬",
+    "pinyin": "xiàxún",
+    "meaning": {
+      "vi": "hạ tuần; 10 ngày cuối tháng",
+      "en": "late (of a month); last ten days of a month"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "会议安排在十月下旬举行。",
+      "pinyin": "Huìyì ānpái zài shí yuè xiàxún jǔxíng.",
+      "meaning": {
+        "vi": "Cuộc họp được sắp xếp tổ chức vào cuối tháng mười.",
+        "en": "The meeting is scheduled to be held in late October."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1437",
+    "hanzi": "细胞",
+    "pinyin": "xìbāo",
+    "meaning": {
+      "vi": "tế bào",
+      "en": "cell"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "人体是由无数个细胞组成的。",
+      "pinyin": "Réntǐ shì yóu wúshù gè xìbāo zǔchéng de.",
+      "meaning": {
+        "vi": "Cơ thể con người được cấu tạo từ vô số tế bào.",
+        "en": "The human body is made up of countless cells."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1438",
+    "hanzi": "歇",
+    "pinyin": "xiē",
+    "meaning": {
+      "vi": "nghỉ; nghỉ ngơi",
+      "en": "rest; take a break"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "你忙了一上午，快坐下来歇一会儿吧。",
+      "pinyin": "Nǐ máng le yí shàngwǔ, kuài zuò xiàlái xiē yíhuìr ba.",
+      "meaning": {
+        "vi": "Bạn bận cả buổi sáng rồi, mau ngồi xuống nghỉ một lát đi.",
+        "en": "You've been busy all morning; sit down and rest for a while."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1439",
+    "hanzi": "携带",
+    "pinyin": "xiédài",
+    "meaning": {
+      "vi": "mang theo",
+      "en": "carry; bring along"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "乘坐飞机时请不要携带危险品。",
+      "pinyin": "Chéngzuò fēijī shí qǐng bú yào xiédài wēixiǎnpǐn.",
+      "meaning": {
+        "vi": "Khi đi máy bay xin đừng mang theo vật phẩm nguy hiểm.",
+        "en": "Please do not carry dangerous items when taking a flight."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1440",
+    "hanzi": "协会",
+    "pinyin": "xiéhuì",
+    "meaning": {
+      "vi": "hiệp hội",
+      "en": "association; society"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他去年加入了当地的摄影协会。",
+      "pinyin": "Tā qùnián jiārù le dāngdì de shèyǐng xiéhuì.",
+      "meaning": {
+        "vi": "Năm ngoái anh ấy đã gia nhập hiệp hội nhiếp ảnh địa phương.",
+        "en": "He joined the local photography association last year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1441",
+    "hanzi": "协调",
+    "pinyin": "xiétiáo",
+    "meaning": {
+      "vi": "điều phối; phối hợp; hài hòa",
+      "en": "coordinate; harmonious"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们需要协调好各部门之间的工作。",
+      "pinyin": "Wǒmen xūyào xiétiáo hǎo gè bùmén zhījiān de gōngzuò.",
+      "meaning": {
+        "vi": "Chúng ta cần điều phối tốt công việc giữa các phòng ban.",
+        "en": "We need to coordinate the work among all departments well."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1442",
+    "hanzi": "协助",
+    "pinyin": "xiézhù",
+    "meaning": {
+      "vi": "hỗ trợ; giúp đỡ",
+      "en": "assist; help"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "非常感谢你协助我完成这个项目。",
+      "pinyin": "Fēicháng gǎnxiè nǐ xiézhù wǒ wánchéng zhège xiàngmù.",
+      "meaning": {
+        "vi": "Vô cùng cảm ơn bạn đã hỗ trợ tôi hoàn thành dự án này.",
+        "en": "Thank you very much for assisting me in completing this project."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1443",
+    "hanzi": "媳妇",
+    "pinyin": "xífu",
+    "meaning": {
+      "vi": "con dâu; vợ",
+      "en": "daughter-in-law; wife"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "奶奶夸奖新媳妇既聪明又勤快。",
+      "pinyin": "Nǎinai kuājiǎng xīn xífu jì cōngming yòu qínkuài.",
+      "meaning": {
+        "vi": "Bà nội khen người con dâu mới vừa thông minh vừa chăm chỉ.",
+        "en": "Grandma praised the new daughter-in-law as both smart and hardworking."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1444",
+    "hanzi": "喜剧",
+    "pinyin": "xǐjù",
+    "meaning": {
+      "vi": "hài kịch",
+      "en": "comedy"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部喜剧电影让大家笑个不停。",
+      "pinyin": "Zhè bù xǐjù diànyǐng ràng dàjiā xiào gè bù tíng.",
+      "meaning": {
+        "vi": "Bộ phim hài này khiến mọi người cười không ngớt.",
+        "en": "This comedy movie made everyone laugh nonstop."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1445",
+    "hanzi": "细菌",
+    "pinyin": "xìjūn",
+    "meaning": {
+      "vi": "vi khuẩn",
+      "en": "bacteria; germ"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "饭前洗手可以减少细菌进入体内。",
+      "pinyin": "Fànqián xǐshǒu kěyǐ jiǎnshǎo xìjūn jìnrù tǐnèi.",
+      "meaning": {
+        "vi": "Rửa tay trước khi ăn có thể giảm vi khuẩn xâm nhập vào cơ thể.",
+        "en": "Washing hands before meals reduces bacteria entering the body."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1446",
+    "hanzi": "系列",
+    "pinyin": "xìliè",
+    "meaning": {
+      "vi": "chuỗi; loạt; sê-ri",
+      "en": "series"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "书店推出了一系列儿童读物。",
+      "pinyin": "Shūdiàn tuīchū le yí xìliè értóng dúwù.",
+      "meaning": {
+        "vi": "Hiệu sách đã cho ra mắt một loạt sách đọc cho thiếu nhi.",
+        "en": "The bookstore launched a series of children's books."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1447",
+    "hanzi": "心爱",
+    "pinyin": "xīn'ài",
+    "meaning": {
+      "vi": "yêu quý; thân yêu",
+      "en": "beloved; treasured; favorite"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他把心爱的相机放在了包里。",
+      "pinyin": "Tā bǎ xīn'ài de xiàngjī fàng zài le bāo lǐ.",
+      "meaning": {
+        "vi": "Anh ấy đặt chiếc máy ảnh yêu quý vào trong túi.",
+        "en": "He put his treasured camera into his bag."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1448",
+    "hanzi": "心底",
+    "pinyin": "xīndǐ",
+    "meaning": {
+      "vi": "đáy lòng; sâu thẳm trong tim",
+      "en": "bottom of one's heart"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这段美好的回忆永远留在我的心底。",
+      "pinyin": "Zhè duàn měihǎo de huíyì yǒngyuǎn liú zài wǒ de xīndǐ.",
+      "meaning": {
+        "vi": "Kỷ niệm tươi đẹp này mãi mãi lưu giữ nơi đáy lòng tôi.",
+        "en": "This wonderful memory will stay in the bottom of my heart forever."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1449",
+    "hanzi": "型号",
+    "pinyin": "xínghào",
+    "meaning": {
+      "vi": "mẫu mã; kiểu máy; số hiệu",
+      "en": "model; type; specification"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请告诉我您需要哪种型号的产品。",
+      "pinyin": "Qǐng gàosu wǒ nín xūyào nǎ zhǒng xínghào de chǎnpǐn.",
+      "meaning": {
+        "vi": "Xin vui lòng cho tôi biết anh chị cần mẫu sản phẩm nào.",
+        "en": "Please tell me which model of the product you need."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1450",
+    "hanzi": "性价比",
+    "pinyin": "xìngjiàbǐ",
+    "meaning": {
+      "vi": "tỉ lệ hiệu năng trên giá; đáng tiền",
+      "en": "cost-performance ratio; value for money"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部手机的性价比非常高。",
+      "pinyin": "Zhè bù shǒujī de xìngjiàbǐ fēicháng gāo.",
+      "meaning": {
+        "vi": "Chiếc điện thoại này rất đáng đồng tiền.",
+        "en": "This smartphone offers great value for money."
+      }
+    }
+  }
+]

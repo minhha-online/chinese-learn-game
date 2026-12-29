@@ -1,0 +1,758 @@
+[
+  {
+    "id": "hsk6_1751",
+    "hanzi": "主播",
+    "pinyin": "zhǔbō",
+    "meaning": {
+      "vi": "người dẫn chương trình; streamer",
+      "en": "anchor; livestream host; streamer"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这位主播正在介绍当地特产。",
+      "pinyin": "Zhè wèi zhǔbō zhèngzài jièshào dāngdì tèchǎn.",
+      "meaning": {
+        "vi": "Streamer này đang giới thiệu đặc sản địa phương.",
+        "en": "This livestream host is introducing local specialties."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1752",
+    "hanzi": "主导",
+    "pinyin": "zhǔdǎo",
+    "meaning": {
+      "vi": "chủ đạo; dẫn dắt",
+      "en": "to lead; dominant; leading"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "科技创新在经济发展中起主导作用。",
+      "pinyin": "Kējì chuàngxīn zài jīngjì fāzhǎn zhōng qǐ zhǔdǎo zuòyòng.",
+      "meaning": {
+        "vi": "Đổi mới khoa học công nghệ giữ vai trò chủ đạo trong phát triển kinh tế.",
+        "en": "Technological innovation plays a leading role in economic development."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1753",
+    "hanzi": "诸多",
+    "pinyin": "zhūduō",
+    "meaning": {
+      "vi": "nhiều; rất nhiều",
+      "en": "numerous; many; a great deal of"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这项工程面临着诸多技术难题。",
+      "pinyin": "Zhè xiàng gōngchéng miànlín zhe zhūduō jìshù nántí.",
+      "meaning": {
+        "vi": "Công trình này đang đối mặt với rất nhiều bài toán kỹ thuật khó.",
+        "en": "This project faces numerous technical challenges."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1754",
+    "hanzi": "祝福",
+    "pinyin": "zhùfú",
+    "meaning": {
+      "vi": "chúc phúc; lời chúc tốt đẹp",
+      "en": "to bless; blessing; good wishes"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "新年到了，我送上真诚的祝福。",
+      "pinyin": "Xīnnián dào le, wǒ sòngshàng zhēnchéng de zhùfú.",
+      "meaning": {
+        "vi": "Năm mới đến rồi, tôi xin gửi những lời chúc chân thành nhất.",
+        "en": "The New Year has arrived, and I send my sincere wishes."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1755",
+    "hanzi": "主管",
+    "pinyin": "zhǔguǎn",
+    "meaning": {
+      "vi": "quản lý; người phụ trách",
+      "en": "supervisor; manager; to be in charge of"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "部门主管今天上午要开会。",
+      "pinyin": "Bùmén zhǔguǎn jīntiān shàngwǔ yào kāihuì.",
+      "meaning": {
+        "vi": "Trưởng bộ phận sáng nay phải họp.",
+        "en": "The department supervisor has a meeting this morning."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1756",
+    "hanzi": "追究",
+    "pinyin": "zhuījiū",
+    "meaning": {
+      "vi": "truy cứu; điều tra trách nhiệm",
+      "en": "to investigate; to look into; to hold accountable"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这件事必须追究相关人员的责任。",
+      "pinyin": "Zhè jiàn shì bìxū zhuījiū xiāngguān rényuán de zérèn.",
+      "meaning": {
+        "vi": "Việc này bắt buộc phải truy cứu trách nhiệm của những người liên quan.",
+        "en": "The relevant personnel must be held accountable for this matter."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1757",
+    "hanzi": "主角",
+    "pinyin": "zhǔjué",
+    "meaning": {
+      "vi": "nhân vật chính; vai chính",
+      "en": "leading role; protagonist"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她在那部新电影里演主角。",
+      "pinyin": "Tā zài nà bù xīn diànyǐng lǐ yǎn zhǔjué.",
+      "meaning": {
+        "vi": "Cô ấy đóng vai chính trong bộ phim mới đó.",
+        "en": "She plays the leading role in that new movie."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1758",
+    "hanzi": "助理",
+    "pinyin": "zhùlǐ",
+    "meaning": {
+      "vi": "trợ lý",
+      "en": "assistant"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老板让助理提前准备好会议材料。",
+      "pinyin": "Lǎobǎn ràng zhùlǐ tíqián zhǔnbèi hǎo huìyì cáiliào.",
+      "meaning": {
+        "vi": "Sếp bảo trợ lý chuẩn bị trước tài liệu cuộc họp.",
+        "en": "The boss asked the assistant to prepare the meeting materials in advance."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1759",
+    "hanzi": "主流",
+    "pinyin": "zhǔliú",
+    "meaning": {
+      "vi": "dòng chính; xu hướng chính",
+      "en": "mainstream"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "绿色出行已经成为社会主流观点。",
+      "pinyin": "Lǜsè chūxíng yǐjīng chéngwéi shèhuì zhǔliú guāndiǎn.",
+      "meaning": {
+        "vi": "Đi lại xanh đã trở thành quan điểm chủ đạo của xã hội.",
+        "en": "Green travel has become a mainstream view in society."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1760",
+    "hanzi": "捉",
+    "pinyin": "zhuō",
+    "meaning": {
+      "vi": "bắt; tóm",
+      "en": "to catch; to capture"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "孩子们正在院子里捉蝴蝶。",
+      "pinyin": "Háizimen zhèngzài yuànzi lǐ zhuō húdié.",
+      "meaning": {
+        "vi": "Lũ trẻ đang bắt bướm trong sân.",
+        "en": "The children are catching butterflies in the yard."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1761",
+    "hanzi": "助手",
+    "pinyin": "zhùshǒu",
+    "meaning": {
+      "vi": "phụ tá; trợ thủ",
+      "en": "helper; assistant"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "小王是教授做实验的好助手。",
+      "pinyin": "Xiǎo Wáng shì jiàoshòu zuò shíyàn de hǎo zhùshǒu.",
+      "meaning": {
+        "vi": "Tiểu Vương là trợ thủ đắc lực của giáo sư khi làm thí nghiệm.",
+        "en": "Xiao Wang is a good assistant to the professor in the lab."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1762",
+    "hanzi": "主演",
+    "pinyin": "zhǔyǎn",
+    "meaning": {
+      "vi": "đóng chính; diễn viên chính",
+      "en": "to star in; lead actor"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部电影由两位著名演员主演。",
+      "pinyin": "Zhè bù diànyǐng yóu liǎng wèi zhùmíng yǎnyuán zhǔyǎn.",
+      "meaning": {
+        "vi": "Bộ phim này do hai diễn viên nổi tiếng đóng vai chính.",
+        "en": "This film stars two famous actors."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1763",
+    "hanzi": "祝愿",
+    "pinyin": "zhùyuàn",
+    "meaning": {
+      "vi": "cầu chúc; chúc",
+      "en": "to wish (someone well)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "祝愿大家在新的一年里身体健康。",
+      "pinyin": "Zhùyuàn dàjiā zài xīn de yì nián lǐ shēntǐ jiànkāng.",
+      "meaning": {
+        "vi": "Cầu chúc mọi người dồi dào sức khỏe trong năm mới.",
+        "en": "I wish everyone good health in the new year."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1764",
+    "hanzi": "住宅",
+    "pinyin": "zhùzhái",
+    "meaning": {
+      "vi": "nhà ở; khu dân cư",
+      "en": "residence; residential building"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这一片是安静的居民住宅区。",
+      "pinyin": "Zhè yí piàn shì ānjìng de jūmín zhùzháiqū.",
+      "meaning": {
+        "vi": "Khu vực này là khu nhà ở yên tĩnh của người dân.",
+        "en": "This area is a quiet residential neighborhood."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1765",
+    "hanzi": "主张",
+    "pinyin": "zhǔzhāng",
+    "meaning": {
+      "vi": "chủ trương; quan điểm",
+      "en": "to advocate; view; proposition"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他主张用和平的方式解决矛盾。",
+      "pinyin": "Tā zhǔzhāng yòng hépíng de fāngshì jiějué máodùn.",
+      "meaning": {
+        "vi": "Ông ấy chủ trương giải quyết mâu thuẫn bằng biện pháp hòa bình.",
+        "en": "He advocates resolving conflicts through peaceful means."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1766",
+    "hanzi": "著作",
+    "pinyin": "zhùzuò",
+    "meaning": {
+      "vi": "tác phẩm; công trình (sách)",
+      "en": "work; book; writing"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这位学者一生写了许多重要著作。",
+      "pinyin": "Zhè wèi xuézhě yìshēng xiě le xǔduō zhòngyào zhùzuò.",
+      "meaning": {
+        "vi": "Học giả này cả đời đã viết nhiều tác phẩm quan trọng.",
+        "en": "This scholar wrote many important works in his lifetime."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1767",
+    "hanzi": "资本",
+    "pinyin": "zīběn",
+    "meaning": {
+      "vi": "vốn; tư bản",
+      "en": "capital"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "创办一家新公司需要一定的资本。",
+      "pinyin": "Chuàngbàn yì jiā xīn gōngsī xūyào yídìng de zīběn.",
+      "meaning": {
+        "vi": "Thành lập một công ty mới cần một số vốn nhất định.",
+        "en": "Starting a new company requires a certain amount of capital."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1768",
+    "hanzi": "资产",
+    "pinyin": "zīchǎn",
+    "meaning": {
+      "vi": "tài sản",
+      "en": "asset; property"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "房子和存款都是他的个人资产。",
+      "pinyin": "Fángzi hé cúnkuǎn dōu shì tā de gèrén zīchǎn.",
+      "meaning": {
+        "vi": "Nhà cửa và tiền tiết kiệm đều là tài sản cá nhân của anh ấy.",
+        "en": "The house and savings are all his personal assets."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1769",
+    "hanzi": "自豪",
+    "pinyin": "zìháo",
+    "meaning": {
+      "vi": "tự hào",
+      "en": "proud; to take pride in"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "女儿考上大学，父母感到非常自豪。",
+      "pinyin": "Nǚ'ér kǎoshàng dàxué, fùmǔ gǎndào fēicháng zìháo.",
+      "meaning": {
+        "vi": "Con gái thi đỗ đại học, bố mẹ cảm thấy vô cùng tự hào.",
+        "en": "Their daughter got into university, and her parents felt very proud."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1770",
+    "hanzi": "自来水",
+    "pinyin": "zìláishuǐ",
+    "meaning": {
+      "vi": "nước máy",
+      "en": "tap water; running water"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这里的自来水需要烧开后才能喝。",
+      "pinyin": "Zhèlǐ de zìláishuǐ xūyào shāokāi hòu cái néng hē.",
+      "meaning": {
+        "vi": "Nước máy ở đây cần đun sôi lên rồi mới uống được.",
+        "en": "The tap water here needs to be boiled before drinking."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1771",
+    "hanzi": "自律",
+    "pinyin": "zìlǜ",
+    "meaning": {
+      "vi": "tự giác; tự kỷ luật",
+      "en": "self-disciplined; self-discipline"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "只有足够自律，才能养成好习惯。",
+      "pinyin": "Zhǐyǒu zúgòu zìlǜ, cái néng yǎngchéng hǎo xíguàn.",
+      "meaning": {
+        "vi": "Chỉ có đủ tự kỷ luật thì mới có thể hình thành thói quen tốt.",
+        "en": "Only with enough self-discipline can you build good habits."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1772",
+    "hanzi": "字幕",
+    "pinyin": "zìmù",
+    "meaning": {
+      "vi": "phụ đề",
+      "en": "subtitles; captions"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我看外语电影时喜欢开着字幕。",
+      "pinyin": "Wǒ kàn wàiyǔ diànyǐng shí xǐhuan kāi zhe zìmù.",
+      "meaning": {
+        "vi": "Khi xem phim nước ngoài, tôi thích bật phụ đề.",
+        "en": "I like to turn on subtitles when watching foreign-language movies."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1773",
+    "hanzi": "自杀",
+    "pinyin": "zìshā",
+    "meaning": {
+      "vi": "tự tử; tự sát",
+      "en": "to commit suicide; suicide"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "社会应该关注心理健康，努力防止自杀。",
+      "pinyin": "Shèhuì yīnggāi guānzhù xīnlǐ jiànkāng, nǔlì fángzhǐ zìshā.",
+      "meaning": {
+        "vi": "Xã hội nên quan tâm đến sức khỏe tâm lý và nỗ lực phòng ngừa tự tử.",
+        "en": "Society should pay attention to mental health and work to prevent suicide."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1774",
+    "hanzi": "自我",
+    "pinyin": "zìwǒ",
+    "meaning": {
+      "vi": "bản thân; cái tôi",
+      "en": "self; oneself"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "面试开始时，请先做个自我介绍。",
+      "pinyin": "Miànshì kāishǐ shí, qǐng xiān zuò ge zìwǒ jièshào.",
+      "meaning": {
+        "vi": "Khi bắt đầu phỏng vấn, xin hãy tự giới thiệu bản thân trước.",
+        "en": "At the start of the interview, please introduce yourself first."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1775",
+    "hanzi": "自言自语",
+    "pinyin": "zìyán-zìyǔ",
+    "meaning": {
+      "vi": "lẩm bẩm; tự nói một mình",
+      "en": "to talk to oneself; to mutter"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他坐在桌前，低声自言自语起来。",
+      "pinyin": "Tā zuò zài zhuō qián, dīshēng zìyán-zìyǔ qǐlái.",
+      "meaning": {
+        "vi": "Anh ấy ngồi trước bàn, bắt đầu lẩm bẩm nói nhỏ một mình.",
+        "en": "He sat at the desk and began muttering to himself."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1776",
+    "hanzi": "自愿",
+    "pinyin": "zìyuàn",
+    "meaning": {
+      "vi": "tự nguyện",
+      "en": "voluntary; voluntarily; willing"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "本次活动完全按照自愿原则参加。",
+      "pinyin": "Běn cì huódòng wánquán ànzhào zìyuàn yuánzé cānjiā.",
+      "meaning": {
+        "vi": "Hoạt động lần này tham gia hoàn toàn theo nguyên tắc tự nguyện.",
+        "en": "Participation in this event is completely voluntary."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1777",
+    "hanzi": "自助",
+    "pinyin": "zìzhù",
+    "meaning": {
+      "vi": "tự phục vụ; tự trợ giúp",
+      "en": "self-service; self-help"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "周末我们打算去那家自助餐厅吃饭。",
+      "pinyin": "Zhōumò wǒmen dǎsuàn qù nà jiā zìzhù cāntīng chīfàn.",
+      "meaning": {
+        "vi": "Cuối tuần chúng tôi định đi ăn ở nhà hàng tự chọn đó.",
+        "en": "This weekend we plan to eat at that buffet restaurant."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1778",
+    "hanzi": "总裁",
+    "pinyin": "zǒngcái",
+    "meaning": {
+      "vi": "tổng giám đốc; chủ tịch",
+      "en": "CEO; president (of a company)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "公司总裁将出席明天的签约仪式。",
+      "pinyin": "Gōngsī zǒngcái jiāng chūxí míngtiān de qiānyuē yíshì.",
+      "meaning": {
+        "vi": "Tổng giám đốc công ty sẽ tham dự lễ ký kết ngày mai.",
+        "en": "The company president will attend tomorrow's signing ceremony."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1779",
+    "hanzi": "总计",
+    "pinyin": "zǒngjì",
+    "meaning": {
+      "vi": "tổng cộng; tính tổng",
+      "en": "to total; in total; sum"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这次旅行的费用总计三千元。",
+      "pinyin": "Zhè cì lǚxíng de fèiyòng zǒngjì sānqiān yuán.",
+      "meaning": {
+        "vi": "Chi phí cho chuyến du lịch lần này tổng cộng là ba nghìn tệ.",
+        "en": "The cost of this trip totals three thousand yuan."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1780",
+    "hanzi": "总理",
+    "pinyin": "zǒnglǐ",
+    "meaning": {
+      "vi": "thủ tướng",
+      "en": "prime minister; premier"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "总理今天下午会见了外国客人。",
+      "pinyin": "Zǒnglǐ jīntiān xiàwǔ huìjiàn le wàiguó kèrén.",
+      "meaning": {
+        "vi": "Chiều nay thủ tướng đã tiếp đón các vị khách nước ngoài.",
+        "en": "The premier met with foreign guests this afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1781",
+    "hanzi": "棕色",
+    "pinyin": "zōngsè",
+    "meaning": {
+      "vi": "màu nâu",
+      "en": "brown"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "爸爸新买了一双棕色的皮鞋。",
+      "pinyin": "Bàba xīn mǎi le yì shuāng zōngsè de píxié.",
+      "meaning": {
+        "vi": "Bố tôi mới mua một đôi giày da màu nâu.",
+        "en": "Dad just bought a pair of brown leather shoes."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1782",
+    "hanzi": "总算",
+    "pinyin": "zǒngsuàn",
+    "meaning": {
+      "vi": "cuối cùng thì; rốt cuộc cũng",
+      "en": "finally; at last"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "忙了一整天，任务总算完成了。",
+      "pinyin": "Máng le yì zhěng tiān, rènwu zǒngsuàn wánchéng le.",
+      "meaning": {
+        "vi": "Bận rộn cả một ngày, cuối cùng nhiệm vụ cũng hoàn thành rồi.",
+        "en": "After being busy all day, the task is finally done."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1783",
+    "hanzi": "粽子",
+    "pinyin": "zòngzi",
+    "meaning": {
+      "vi": "bánh ú; bánh tro",
+      "en": "zongzi (glutinous rice dumpling wrapped in leaves)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "端午节家家户户都要吃粽子。",
+      "pinyin": "Duānwǔjié jiājiāhùhù dōu yào chī zòngzi.",
+      "meaning": {
+        "vi": "Tết Đoan Ngọ nhà nào cũng ăn bánh ú.",
+        "en": "Every household eats zongzi during the Dragon Boat Festival."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1784",
+    "hanzi": "走廊",
+    "pinyin": "zǒuláng",
+    "meaning": {
+      "vi": "hành lang",
+      "en": "corridor; hallway"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "请不要在医院走廊里大声说话。",
+      "pinyin": "Qǐng búyào zài yīyuàn zǒuláng lǐ dàshēng shuōhuà.",
+      "meaning": {
+        "vi": "Xin đừng nói chuyện lớn tiếng ở hành lang bệnh viện.",
+        "en": "Please don't talk loudly in the hospital corridor."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1785",
+    "hanzi": "足",
+    "pinyin": "zú",
+    "meaning": {
+      "vi": "đủ; đầy đủ",
+      "en": "enough; sufficient; fully"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这棵大树足有十米高。",
+      "pinyin": "Zhè kē dàshù zú yǒu shí mǐ gāo.",
+      "meaning": {
+        "vi": "Cái cây lớn này cao đủ mười mét.",
+        "en": "This big tree is a full ten meters tall."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1786",
+    "hanzi": "阻碍",
+    "pinyin": "zǔ'ài",
+    "meaning": {
+      "vi": "cản trở; trở ngại",
+      "en": "to hinder; to obstruct; obstacle"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "落后的观念会阻碍社会的发展。",
+      "pinyin": "Luòhòu de guānniàn huì zǔ'ài shèhuì de fāzhǎn.",
+      "meaning": {
+        "vi": "Quan niệm lạc hậu sẽ cản trở sự phát triển của xã hội.",
+        "en": "Outdated ideas hinder the development of society."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1787",
+    "hanzi": "钻",
+    "pinyin": "zuān",
+    "meaning": {
+      "vi": "khoan; đục; chui vào; nghiên cứu sâu",
+      "en": "to drill; to bore; to squeeze into"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "工人正在墙上钻孔装空调。",
+      "pinyin": "Gōngrén zhèngzài qiáng shàng zuān kǒng zhuāng kōngtiáo.",
+      "meaning": {
+        "vi": "Người thợ đang khoan lỗ trên tường để lắp điều hòa.",
+        "en": "The worker is drilling a hole in the wall to install the air conditioner."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1788",
+    "hanzi": "阻挡",
+    "pinyin": "zǔdǎng",
+    "meaning": {
+      "vi": "ngăn cản; chặn đứng",
+      "en": "to block; to stop; to obstruct"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "大树能阻挡一部分风沙。",
+      "pinyin": "Dàshù néng zǔdǎng yíbùfen fēngshā.",
+      "meaning": {
+        "vi": "Cây lớn có thể chắn được một phần gió cát.",
+        "en": "Large trees can block some of the wind and sand."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1789",
+    "hanzi": "祖国",
+    "pinyin": "zǔguó",
+    "meaning": {
+      "vi": "tổ quốc",
+      "en": "homeland; motherland"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们都深深地热爱自己的祖国。",
+      "pinyin": "Wǒmen dōu shēnshēn de rè'ài zìjǐ de zǔguó.",
+      "meaning": {
+        "vi": "Chúng ta ai cũng tha thiết yêu tổ quốc của mình.",
+        "en": "We all deeply love our homeland."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1790",
+    "hanzi": "罪",
+    "pinyin": "zuì",
+    "meaning": {
+      "vi": "tội; tội lỗi",
+      "en": "crime; guilt; sin"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "法院最终判定他无罪。",
+      "pinyin": "Fǎyuàn zuìzhōng pàndìng tā wúzuì.",
+      "meaning": {
+        "vi": "Tòa án cuối cùng phán quyết anh ấy vô tội.",
+        "en": "The court finally ruled that he was not guilty."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1791",
+    "hanzi": "祖先",
+    "pinyin": "zǔxiān",
+    "meaning": {
+      "vi": "tổ tiên",
+      "en": "ancestor; forefather"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "清明节人们会去祭拜祖先。",
+      "pinyin": "Qīngmíngjié rénmen huì qù jìbài zǔxiān.",
+      "meaning": {
+        "vi": "Vào tiết Thanh minh, mọi người sẽ đi cúng bái tổ tiên.",
+        "en": "During the Qingming Festival, people go to pay respects to their ancestors."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1792",
+    "hanzi": "足以",
+    "pinyin": "zúyǐ",
+    "meaning": {
+      "vi": "đủ để",
+      "en": "enough to; sufficient to"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这些证据足以证明他是清白的。",
+      "pinyin": "Zhèxiē zhèngjù zúyǐ zhèngmíng tā shì qīngbái de.",
+      "meaning": {
+        "vi": "Những bằng chứng này đủ để chứng minh anh ấy vô tội.",
+        "en": "This evidence is sufficient to prove his innocence."
+      }
+    }
+  }
+]

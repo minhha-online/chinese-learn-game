@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk6_1001",
+    "hanzi": "破产",
+    "pinyin": "pòchǎn",
+    "meaning": {
+      "vi": "phá sản",
+      "en": "to go bankrupt; bankruptcy"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "那家小公司去年因为亏损破产了。",
+      "pinyin": "Nà jiā xiǎo gōngsī qùnián yīnwèi kuīsǔn pòchǎn le.",
+      "meaning": {
+        "vi": "Công ty nhỏ đó năm ngoái đã phá sản vì thua lỗ.",
+        "en": "That small company went bankrupt last year due to losses."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1002",
+    "hanzi": "迫切",
+    "pinyin": "pòqiè",
+    "meaning": {
+      "vi": "cấp bách; bức thiết",
+      "en": "urgent; pressing; eager"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "当地居民迫切需要干净的饮用水。",
+      "pinyin": "Dāngdì jūmín pòqiè xūyào gānjìng de yǐnyòngshuǐ.",
+      "meaning": {
+        "vi": "Người dân địa phương đang cần gấp nước uống sạch.",
+        "en": "Local residents urgently need clean drinking water."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1003",
+    "hanzi": "扑",
+    "pinyin": "pū",
+    "meaning": {
+      "vi": "nhào tới; lao vào; vồ",
+      "en": "to pounce on; to rush at; to throw oneself at"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "小狗高兴地扑到了主人怀里。",
+      "pinyin": "Xiǎogǒu gāoxìng de pū dào le zhǔrén huáilǐ.",
+      "meaning": {
+        "vi": "Chú chó con vui sướng nhào vào lòng chủ.",
+        "en": "The puppy happily threw itself into its owner's arms."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1004",
+    "hanzi": "铺",
+    "pinyin": "pū",
+    "meaning": {
+      "vi": "lát; trải; rải",
+      "en": "to pave; to lay; to spread"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "客厅里刚刚铺好了新地板。",
+      "pinyin": "Kètīng lǐ gānggāng pū hǎo le xīn dìbǎn.",
+      "meaning": {
+        "vi": "Phòng khách vừa mới lát xong sàn nhà mới.",
+        "en": "The new flooring was just laid in the living room."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1005",
+    "hanzi": "扑灭",
+    "pinyin": "pūmiè",
+    "meaning": {
+      "vi": "dập tắt",
+      "en": "to put out; to extinguish (a fire)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "消防队迅速扑灭了森林大火。",
+      "pinyin": "Xiāofángduì xùnsù pūmiè le sēnlín dàhuǒ.",
+      "meaning": {
+        "vi": "Đội cứu hỏa đã nhanh chóng dập tắt đám cháy rừng lớn.",
+        "en": "The fire brigade quickly extinguished the forest fire."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1006",
+    "hanzi": "朴素",
+    "pinyin": "pǔsù",
+    "meaning": {
+      "vi": "giản dị; mộc mạc; chất phác",
+      "en": "simple; plain; frugal"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她虽然很有钱，但穿着十分朴素。",
+      "pinyin": "Tā suīrán hěn yǒuqián, dàn chuānzhuó shífēn pǔsù.",
+      "meaning": {
+        "vi": "Tuy rất giàu có nhưng cô ấy ăn mặc vô cùng giản dị.",
+        "en": "Although she is very rich, she dresses very simply."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1007",
+    "hanzi": "恰当",
+    "pinyin": "qiàdàng",
+    "meaning": {
+      "vi": "thích hợp; thỏa đáng; phù hợp",
+      "en": "appropriate; suitable; proper"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "你用这个成语用得非常恰当。",
+      "pinyin": "Nǐ yòng zhège chéngyǔ yòng de fēicháng qiàdàng.",
+      "meaning": {
+        "vi": "Bạn dùng thành ngữ này rất thích hợp.",
+        "en": "You used this idiom very appropriately."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1008",
+    "hanzi": "恰好",
+    "pinyin": "qiàhǎo",
+    "meaning": {
+      "vi": "đúng lúc; vừa khéo; vừa hay",
+      "en": "just in time; by chance; just right"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我刚到车站，公交车恰好进站。",
+      "pinyin": "Wǒ gāng dào chēzhàn, gōngjiāochē qiàhǎo jìnzhàn.",
+      "meaning": {
+        "vi": "Tôi vừa tới bến thì xe buýt đúng lúc vào trạm.",
+        "en": "As soon as I arrived at the stop, the bus pulled in just in time."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1009",
+    "hanzi": "牵",
+    "pinyin": "qiān",
+    "meaning": {
+      "vi": "dắt; kéo; nắm (tay)",
+      "en": "to lead by the hand; to pull; to drag"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "爸爸牵着儿子的手过马路。",
+      "pinyin": "Bàba qiān zhe érzi de shǒu guò mǎlù.",
+      "meaning": {
+        "vi": "Bố dắt tay con trai băng qua đường.",
+        "en": "Dad held his son's hand while crossing the street."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1010",
+    "hanzi": "枪",
+    "pinyin": "qiāng",
+    "meaning": {
+      "vi": "súng",
+      "en": "gun; firearm; rifle"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "比赛开始前大家都等着发令枪响。",
+      "pinyin": "Bǐsài kāishǐ qián dàjiā dōu děng zhe fālìngqiāng xiǎng.",
+      "meaning": {
+        "vi": "Trước khi cuộc thi bắt đầu, ai cũng chờ tiếng súng lệnh.",
+        "en": "Before the race began, everyone waited for the starting gun to go off."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1011",
+    "hanzi": "墙壁",
+    "pinyin": "qiángbì",
+    "meaning": {
+      "vi": "tường; bức tường",
+      "en": "wall"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "卧室的墙壁刷成了淡蓝色。",
+      "pinyin": "Wòshì de qiángbì shuā chéng le dàn lánsè.",
+      "meaning": {
+        "vi": "Tường phòng ngủ được sơn thành màu xanh nhạt.",
+        "en": "The bedroom walls were painted light blue."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1012",
+    "hanzi": "强化",
+    "pinyin": "qiánghuà",
+    "meaning": {
+      "vi": "tăng cường; củng cố",
+      "en": "to strengthen; to intensify; to reinforce"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们必须不断强化安全意识。",
+      "pinyin": "Wǒmen bìxū búduàn qiánghuà ānquán yìshí.",
+      "meaning": {
+        "vi": "Chúng ta phải không ngừng tăng cường ý thức an toàn.",
+        "en": "We must continuously strengthen safety awareness."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1013",
+    "hanzi": "强迫",
+    "pinyin": "qiǎngpò",
+    "meaning": {
+      "vi": "ép buộc; cưỡng ép",
+      "en": "to force; to compel; to coerce"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "不要强迫孩子做不喜欢的事。",
+      "pinyin": "Búyào qiǎngpò háizi zuò bù xǐhuan de shì.",
+      "meaning": {
+        "vi": "Đừng ép buộc trẻ con làm điều chúng không thích.",
+        "en": "Do not force children to do things they dislike."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1014",
+    "hanzi": "强壮",
+    "pinyin": "qiángzhuàng",
+    "meaning": {
+      "vi": "khỏe mạnh; cường tráng",
+      "en": "strong; sturdy; robust"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "天天坚持跑步让他变得很强壮。",
+      "pinyin": "Tiāntiān jiānchí pǎobù ràng tā biàn de hěn qiángzhuàng.",
+      "meaning": {
+        "vi": "Kiên trì chạy bộ mỗi ngày khiến anh ấy trở nên rất cường tráng.",
+        "en": "Running every day made him become very strong."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1015",
+    "hanzi": "千家万户",
+    "pinyin": "qiānjiā-wànhù",
+    "meaning": {
+      "vi": "mọi nhà; muôn nhà",
+      "en": "thousands of households; every family"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "互联网已经走进了千家万户。",
+      "pinyin": "Hùliánwǎng yǐjīng zǒu jìn le qiānjiā-wànhù.",
+      "meaning": {
+        "vi": "Internet đã đi vào mọi nhà.",
+        "en": "The internet has already entered thousands of households."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1016",
+    "hanzi": "前景",
+    "pinyin": "qiánjǐng",
+    "meaning": {
+      "vi": "triển vọng; tương lai",
+      "en": "prospect; outlook; future"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "环保行业的发展前景非常广阔。",
+      "pinyin": "Huánbǎo hángyè de fāzhǎn qiánjǐng fēicháng guǎngkuò.",
+      "meaning": {
+        "vi": "Triển vọng phát triển của ngành bảo vệ môi trường rất rộng mở.",
+        "en": "The development prospects of the environmental protection industry are very broad."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1017",
+    "hanzi": "潜力",
+    "pinyin": "qiánlì",
+    "meaning": {
+      "vi": "tiềm năng; tiềm lực",
+      "en": "potential; latent capacity"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这个年轻运动员很有发展潜力。",
+      "pinyin": "Zhège niánqīng yùndòngyuán hěn yǒu fāzhǎn qiánlì.",
+      "meaning": {
+        "vi": "Vận động viên trẻ này rất có tiềm năng phát triển.",
+        "en": "This young athlete has great potential for development."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1018",
+    "hanzi": "前期",
+    "pinyin": "qiánqī",
+    "meaning": {
+      "vi": "giai đoạn đầu; thời kỳ đầu",
+      "en": "early stage; preliminary phase"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们需要做好项目的前期准备。",
+      "pinyin": "Wǒmen xūyào zuò hǎo xiàngmù de qiánqī zhǔnbèi.",
+      "meaning": {
+        "vi": "Chúng ta cần chuẩn bị tốt giai đoạn đầu của dự án.",
+        "en": "We need to do good preliminary preparations for the project."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1019",
+    "hanzi": "前提",
+    "pinyin": "qiántí",
+    "meaning": {
+      "vi": "điều kiện tiên quyết; tiền đề",
+      "en": "premise; prerequisite; precondition"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "相互信任是长期合作的前提。",
+      "pinyin": "Xiānghù xìnrèn shì chángqī hézuò de qiántí.",
+      "meaning": {
+        "vi": "Tin tưởng lẫn nhau là điều kiện tiên quyết để hợp tác lâu dài.",
+        "en": "Mutual trust is a prerequisite for long-term cooperation."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1020",
+    "hanzi": "谦虚",
+    "pinyin": "qiānxū",
+    "meaning": {
+      "vi": "khiêm tốn; khiêm nhường",
+      "en": "modest; humble"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他成绩这么好，态度却很谦虚。",
+      "pinyin": "Tā chéngjì zhème hǎo, tàidù què hěn qiānxū.",
+      "meaning": {
+        "vi": "Thành tích của anh ấy tốt như vậy nhưng thái độ lại rất khiêm tốn.",
+        "en": "His grades are so good, yet his attitude is very modest."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1021",
+    "hanzi": "前者",
+    "pinyin": "qiánzhě",
+    "meaning": {
+      "vi": "cái trước; người trước",
+      "en": "the former"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这两个方案中，我更同意前者。",
+      "pinyin": "Zhè liǎng gè fāng'àn zhōng, wǒ gèng tóngyì qiánzhě.",
+      "meaning": {
+        "vi": "Trong hai phương án này, tôi đồng ý với phương án trước hơn.",
+        "en": "Between these two plans, I agree more with the former."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1022",
+    "hanzi": "瞧",
+    "pinyin": "qiáo",
+    "meaning": {
+      "vi": "nhìn; xem; coi",
+      "en": "to look at; to see"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "快瞧，天边出现了一道彩虹！",
+      "pinyin": "Kuài qiáo, tiānbiān chūxiàn le yí dào cǎihóng!",
+      "meaning": {
+        "vi": "Nhìn mau, ở chân trời xuất hiện một cầu vồng kìa!",
+        "en": "Look quickly, a rainbow appeared on the horizon!"
+      }
+    }
+  },
+  {
+    "id": "hsk6_1023",
+    "hanzi": "桥梁",
+    "pinyin": "qiáoliáng",
+    "meaning": {
+      "vi": "cầu; cầu nối",
+      "en": "bridge; link"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "语言是不同文化交流的桥梁。",
+      "pinyin": "Yǔyán shì bùtóng wénhuà jiāoliú de qiáoliáng.",
+      "meaning": {
+        "vi": "Ngôn ngữ là cầu nối giao lưu giữa các nền văn hóa khác nhau.",
+        "en": "Language is a bridge for communication between different cultures."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1024",
+    "hanzi": "巧妙",
+    "pinyin": "qiǎomiào",
+    "meaning": {
+      "vi": "khéo léo; tài tình; tinh xảo",
+      "en": "ingenious; clever; skillful"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "设计师巧妙地利用了每一寸空间。",
+      "pinyin": "Shèjìshī qiǎomiào de lìyòng le měi yí cùn kōngjiān.",
+      "meaning": {
+        "vi": "Nhà thiết kế đã khéo léo tận dụng từng tấc không gian.",
+        "en": "The designer cleverly made use of every inch of space."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1025",
+    "hanzi": "恰恰",
+    "pinyin": "qiàqià",
+    "meaning": {
+      "vi": "đúng là; chính là; trái lại",
+      "en": "precisely; exactly; just"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "事实恰恰和他的猜测相反。",
+      "pinyin": "Shìshí qiàqià hé tā de cāicè xiāngfǎn.",
+      "meaning": {
+        "vi": "Sự thật lại hoàn toàn ngược với suy đoán của anh ấy.",
+        "en": "The fact is precisely the opposite of his guess."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1026",
+    "hanzi": "起初",
+    "pinyin": "qǐchū",
+    "meaning": {
+      "vi": "lúc đầu; ban đầu",
+      "en": "at first; initially; originally"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "起初我觉得很难，后来就习惯了。",
+      "pinyin": "Qǐchū wǒ juéde hěn nán, hòulái jiù xíguàn le.",
+      "meaning": {
+        "vi": "Lúc đầu tôi thấy rất khó, về sau thì quen dần.",
+        "en": "At first I found it very hard, but later I got used to it."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1027",
+    "hanzi": "起点",
+    "pinyin": "qǐdiǎn",
+    "meaning": {
+      "vi": "điểm bắt đầu; xuất phát điểm",
+      "en": "starting point"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "毕业是人生一个全新的起点。",
+      "pinyin": "Bìyè shì rénshēng yí gè quánxīn de qǐdiǎn.",
+      "meaning": {
+        "vi": "Tốt nghiệp là một điểm khởi đầu hoàn toàn mới của cuộc đời.",
+        "en": "Graduation is a brand-new starting point in life."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1028",
+    "hanzi": "启动",
+    "pinyin": "qǐdòng",
+    "meaning": {
+      "vi": "khởi động; bắt đầu triển khai",
+      "en": "to start; to launch; to activate"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "新的环保项目下个月正式启动。",
+      "pinyin": "Xīn de huánbǎo xiàngmù xià gè yuè zhèngshì qǐdòng.",
+      "meaning": {
+        "vi": "Dự án bảo vệ môi trường mới sẽ chính thức khởi động vào tháng sau.",
+        "en": "The new environmental project will officially launch next month."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1029",
+    "hanzi": "切实",
+    "pinyin": "qièshí",
+    "meaning": {
+      "vi": "thiết thực; thực tế; chắc chắn",
+      "en": "practical; feasible; earnest"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们需要制定切实可行的计划。",
+      "pinyin": "Wǒmen xūyào zhìdìng qièshí kěxíng de jìhuà.",
+      "meaning": {
+        "vi": "Chúng ta cần lập ra kế hoạch thiết thực và khả thi.",
+        "en": "We need to make a practical and feasible plan."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1030",
+    "hanzi": "启发",
+    "pinyin": "qǐfā",
+    "meaning": {
+      "vi": "gợi mở; khơi gợi; truyền cảm hứng",
+      "en": "to inspire; to enlighten; inspiration"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "老师的这番话让我深受启发。",
+      "pinyin": "Lǎoshī de zhè fān huà ràng wǒ shēn shòu qǐfā.",
+      "meaning": {
+        "vi": "Những lời này của thầy khiến tôi vô cùng được gợi mở.",
+        "en": "The teacher's words deeply inspired me."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1031",
+    "hanzi": "气氛",
+    "pinyin": "qìfēn",
+    "meaning": {
+      "vi": "bầu không khí; không khí",
+      "en": "atmosphere; mood; ambiance"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今天的晚会气氛非常热烈。",
+      "pinyin": "Jīntiān de wǎnhuì qìfēn fēicháng rèliè.",
+      "meaning": {
+        "vi": "Bầu không khí buổi tiệc tối nay vô cùng sôi nổi.",
+        "en": "The atmosphere at tonight's party is very lively."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1032",
+    "hanzi": "其间",
+    "pinyin": "qíjiān",
+    "meaning": {
+      "vi": "trong khoảng thời gian đó; trong đó",
+      "en": "in the meantime; during that time; among them"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "他出国三年，其间只回过一次家。",
+      "pinyin": "Tā chūguó sān nián, qíjiān zhǐ huí guo yí cì jiā.",
+      "meaning": {
+        "vi": "Anh ấy đi nước ngoài ba năm, trong thời gian đó chỉ về nhà một lần.",
+        "en": "He went abroad for three years and only came home once during that time."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1033",
+    "hanzi": "清",
+    "pinyin": "qīng",
+    "meaning": {
+      "vi": "trong; làm sạch; thanh toán",
+      "en": "clear; pure; to clear up; to settle"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这条小河的水特别清，能看见鱼。",
+      "pinyin": "Zhè tiáo xiǎohé de shuǐ tèbié qīng, néng kànjiàn yú.",
+      "meaning": {
+        "vi": "Nước con suối nhỏ này rất trong, có thể nhìn thấy cá.",
+        "en": "The water in this small river is very clear, and you can see fish."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1034",
+    "hanzi": "清晨",
+    "pinyin": "qīngchén",
+    "meaning": {
+      "vi": "sáng sớm; bình minh",
+      "en": "early morning"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "清晨的公园里空气格外新鲜。",
+      "pinyin": "Qīngchén de gōngyuán lǐ kōngqì géwài xīnxiān.",
+      "meaning": {
+        "vi": "Không khí trong công viên lúc sáng sớm đặc biệt trong lành.",
+        "en": "The air in the park in the early morning is exceptionally fresh."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1035",
+    "hanzi": "青春",
+    "pinyin": "qīngchūn",
+    "meaning": {
+      "vi": "tuổi trẻ; thanh xuân",
+      "en": "youth; youthful years"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "每个人都会怀念自己的青春岁月。",
+      "pinyin": "Měi gè rén dōu huì huáiniàn zìjǐ de qīngchūn suìyuè.",
+      "meaning": {
+        "vi": "Ai cũng sẽ hoài niệm những năm tháng thanh xuân của mình.",
+        "en": "Everyone remembers their youthful years fondly."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1036",
+    "hanzi": "青春期",
+    "pinyin": "qīngchūnqī",
+    "meaning": {
+      "vi": "tuổi dậy thì; thời kỳ thanh xuân",
+      "en": "puberty; adolescence"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "处于青春期的孩子需要更多理解。",
+      "pinyin": "Chǔyú qīngchūnqī de háizi xūyào gèng duō lǐjiě.",
+      "meaning": {
+        "vi": "Trẻ ở tuổi dậy thì cần được thấu hiểu nhiều hơn.",
+        "en": "Children in adolescence need more understanding."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1037",
+    "hanzi": "清淡",
+    "pinyin": "qīngdàn",
+    "meaning": {
+      "vi": "thanh đạm; nhẹ nhàng; nhạt",
+      "en": "light (food); mild; plain"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "医生建议他最近饮食清淡一点儿。",
+      "pinyin": "Yīshēng jiànyì tā zuìjìn yǐnshí qīngdàn yìdiǎnr.",
+      "meaning": {
+        "vi": "Bác sĩ khuyên gần đây anh ấy nên ăn uống thanh đạm một chút.",
+        "en": "The doctor advised him to eat a lighter diet lately."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1038",
+    "hanzi": "情节",
+    "pinyin": "qíngjié",
+    "meaning": {
+      "vi": "tình tiết; cốt truyện",
+      "en": "plot; storyline; circumstances"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这部小说的故事情节十分吸引人。",
+      "pinyin": "Zhè bù xiǎoshuō de gùshi qíngjié shífēn xīyǐn rén.",
+      "meaning": {
+        "vi": "Cốt truyện của cuốn tiểu thuyết này vô cùng hấp dẫn.",
+        "en": "The plot of this novel is very captivating."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1039",
+    "hanzi": "清洁",
+    "pinyin": "qīngjié",
+    "meaning": {
+      "vi": "sạch sẽ; vệ sinh",
+      "en": "clean; neat; to clean"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "我们应该共同保持环境清洁。",
+      "pinyin": "Wǒmen yīnggāi gòngtóng bǎochí huánjìng qīngjié.",
+      "meaning": {
+        "vi": "Chúng ta nên cùng nhau giữ gìn môi trường sạch sẽ.",
+        "en": "We should work together to keep the environment clean."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1040",
+    "hanzi": "晴朗",
+    "pinyin": "qínglǎng",
+    "meaning": {
+      "vi": "quang đãng; nắng đẹp",
+      "en": "sunny; clear (weather)"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "今天天气晴朗，很适合去郊游。",
+      "pinyin": "Jīntiān tiānqì qínglǎng, hěn shìhé qù jiāoyóu.",
+      "meaning": {
+        "vi": "Hôm nay trời quang đãng, rất thích hợp đi dã ngoại.",
+        "en": "The weather is sunny and clear today, great for an outing."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1041",
+    "hanzi": "清理",
+    "pinyin": "qīnglǐ",
+    "meaning": {
+      "vi": "dọn dẹp; thanh lý; làm sạch",
+      "en": "to clean up; to clear out; to sort out"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "周末我打算清理一下电脑文件。",
+      "pinyin": "Zhōumò wǒ dǎsuàn qīnglǐ yíxià diànnǎo wénjiàn.",
+      "meaning": {
+        "vi": "Cuối tuần tôi định dọn dẹp lại các tệp trên máy tính.",
+        "en": "This weekend I plan to clean up my computer files."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1042",
+    "hanzi": "清扫",
+    "pinyin": "qīngsǎo",
+    "meaning": {
+      "vi": "quét dọn; lau dọn",
+      "en": "to sweep; to clean up"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "环卫工人每天凌晨清扫街道。",
+      "pinyin": "Huánwèi gōngrén měitiān língchén qīngsǎo jiēdào.",
+      "meaning": {
+        "vi": "Công nhân vệ sinh môi trường quét dọn đường phố vào rạng sáng mỗi ngày.",
+        "en": "Sanitation workers sweep the streets early every morning."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1043",
+    "hanzi": "倾听",
+    "pinyin": "qīngtīng",
+    "meaning": {
+      "vi": "lắng nghe",
+      "en": "to listen attentively"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "好的老师懂得耐心倾听学生。",
+      "pinyin": "Hǎo de lǎoshī dǒngde nàixīn qīngtīng xuésheng.",
+      "meaning": {
+        "vi": "Người giáo viên tốt biết kiên nhẫn lắng nghe học sinh.",
+        "en": "A good teacher knows how to listen patiently to students."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1044",
+    "hanzi": "清洗",
+    "pinyin": "qīngxǐ",
+    "meaning": {
+      "vi": "rửa sạch; giặt sạch; làm sạch",
+      "en": "to wash; to clean; to rinse"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "做饭前要先把蔬菜清洗干净。",
+      "pinyin": "Zuòfàn qián yào xiān bǎ shūcài qīngxǐ gānjìng.",
+      "meaning": {
+        "vi": "Trước khi nấu cơm phải rửa sạch rau củ trước.",
+        "en": "Wash the vegetables clean before cooking."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1045",
+    "hanzi": "清晰",
+    "pinyin": "qīngxī",
+    "meaning": {
+      "vi": "rõ ràng; sắc nét",
+      "en": "clear; distinct; sharp"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "这张照片拍得非常清晰。",
+      "pinyin": "Zhè zhāng zhàopiàn pāi de fēicháng qīngxī.",
+      "meaning": {
+        "vi": "Bức ảnh này chụp rất rõ nét.",
+        "en": "This photo turned out very sharp."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1046",
+    "hanzi": "倾向",
+    "pinyin": "qīngxiàng",
+    "meaning": {
+      "vi": "xu hướng; khuynh hướng; nghiêng về",
+      "en": "tendency; inclination; to tend toward"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "面对选择时，我倾向于稳妥的方案。",
+      "pinyin": "Miànduì xuǎnzé shí, wǒ qīngxiàng yú wěntuǒ de fāng'àn.",
+      "meaning": {
+        "vi": "Khi đối mặt với lựa chọn, tôi nghiêng về phương án chắc chắn.",
+        "en": "When facing a choice, I tend toward the safer plan."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1047",
+    "hanzi": "情形",
+    "pinyin": "qíngxíng",
+    "meaning": {
+      "vi": "tình huống; tình cảnh; tình hình",
+      "en": "situation; condition; circumstances"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "遇到这种特殊情形，请立刻报警。",
+      "pinyin": "Yùdào zhè zhǒng tèshū qíngxíng, qǐng lìkè bàojǐng.",
+      "meaning": {
+        "vi": "Khi gặp tình huống đặc biệt này, xin hãy báo cảnh sát ngay lập tức.",
+        "en": "If you encounter this special situation, please call the police immediately."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1048",
+    "hanzi": "清醒",
+    "pinyin": "qīngxǐng",
+    "meaning": {
+      "vi": "tỉnh táo; minh mẫn",
+      "en": "clear-headed; sober; awake"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "喝了一杯咖啡后我清醒多了。",
+      "pinyin": "Hē le yì bēi kāfēi hòu wǒ qīngxǐng duō le.",
+      "meaning": {
+        "vi": "Sau khi uống một ly cà phê, tôi tỉnh táo hơn nhiều.",
+        "en": "After drinking a cup of coffee, I felt much more awake."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1049",
+    "hanzi": "勤劳",
+    "pinyin": "qínláo",
+    "meaning": {
+      "vi": "chăm chỉ; cần cù; siêng năng",
+      "en": "hardworking; industrious; diligent"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "勤劳的双手能创造美好的生活。",
+      "pinyin": "Qínláo de shuāngshǒu néng chuàngzào měihǎo de shēnghuó.",
+      "meaning": {
+        "vi": "Đôi bàn tay chăm chỉ có thể tạo nên cuộc sống tốt đẹp.",
+        "en": "Hardworking hands can create a wonderful life."
+      }
+    }
+  },
+  {
+    "id": "hsk6_1050",
+    "hanzi": "亲密",
+    "pinyin": "qīnmì",
+    "meaning": {
+      "vi": "thân thiết; thân mật; gắn bó",
+      "en": "intimate; close"
+    },
+    "hsk_level": 6,
+    "example": {
+      "hanzi": "她们从小学起就是亲密的朋友。",
+      "pinyin": "Tāmen cóng xiǎoxué qǐ jiù shì qīnmì de péngyou.",
+      "meaning": {
+        "vi": "Từ tiểu học họ đã là những người bạn thân thiết.",
+        "en": "They have been close friends since elementary school."
+      }
+    }
+  }
+]
