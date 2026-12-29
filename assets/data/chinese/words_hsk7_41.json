@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2001",
+    "hanzi": "揭",
+    "pinyin": "jiē",
+    "meaning": {
+      "vi": "bóc; mở ra; vạch ra; nêu lên",
+      "en": "to peel off; to uncover; to lift; to expose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈揭开锅盖，一股香味扑面而来。",
+      "pinyin": "Māma jiēkāi guōgài, yìgǔ xiāngwèi pūmiàn ér lái.",
+      "meaning": {
+        "vi": "Mẹ mở nắp nồi ra, một mùi thơm thoang thoảng phả vào mặt.",
+        "en": "Mom lifted the pot lid, and a rich aroma wafted over."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2002",
+    "hanzi": "接二连三",
+    "pinyin": "jiē'èr-liánsān",
+    "meaning": {
+      "vi": "liên tiếp; hết cái này đến cái khác",
+      "en": "one after another; in quick succession"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近家里接二连三地发生了很多好事。",
+      "pinyin": "Zuìjìn jiālǐ jiē'èr-liánsān de fāshēng le hěnduō hǎoshì.",
+      "meaning": {
+        "vi": "Gần đây trong nhà liên tiếp xảy ra rất nhiều chuyện vui.",
+        "en": "Recently, many good things have happened in our family one after another."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2003",
+    "hanzi": "洁白",
+    "pinyin": "jiébái",
+    "meaning": {
+      "vi": "trắng tinh; trắng muốt",
+      "en": "spotlessly white; pure white"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她今天穿了一件洁白的衬衫，非常精神。",
+      "pinyin": "Tā jīntiān chuān le yíjiàn jiébái de chènshān, fēicháng jīngshen.",
+      "meaning": {
+        "vi": "Hôm nay cô ấy mặc một chiếc áo sơ mi trắng tinh, trông rất tươi tắn.",
+        "en": "She wore a spotlessly white shirt today and looked very sharp."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2004",
+    "hanzi": "接班",
+    "pinyin": "jiēbān",
+    "meaning": {
+      "vi": "nhận ca; tiếp quản; kế nhiệm",
+      "en": "to take over a shift; to succeed (someone in a role)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夜班护士八点钟准时来医院接班。",
+      "pinyin": "Yèbān hùshi bā diǎnzhōng zhǔnshí lái yīyuàn jiēbān.",
+      "meaning": {
+        "vi": "Y tá trực đêm đến bệnh viện nhận ca đúng tám giờ.",
+        "en": "The night-shift nurse arrived at the hospital right at eight o'clock to take over."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2005",
+    "hanzi": "接班人",
+    "pinyin": "jiēbānrén",
+    "meaning": {
+      "vi": "người kế nhiệm; người nối nghiệp",
+      "en": "successor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老板正在重点培养年轻的接班人。",
+      "pinyin": "Lǎobǎn zhèngzài zhòngdiǎn péiyǎng niánqīng de jiēbānrén.",
+      "meaning": {
+        "vi": "Ông chủ đang tập trung bồi dưỡng người kế nhiệm trẻ tuổi.",
+        "en": "The boss is focusing on training a young successor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2006",
+    "hanzi": "戒备",
+    "pinyin": "jièbèi",
+    "meaning": {
+      "vi": "cảnh giác; phòng bị",
+      "en": "to be on guard; to take precautions; vigilant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保安们加强了夜间的安全戒备。",
+      "pinyin": "Bǎo'ānmen jiāqiáng le yèjiān de ānquán jièbèi.",
+      "meaning": {
+        "vi": "Các nhân viên bảo vệ đã tăng cường phòng bị an ninh vào ban đêm.",
+        "en": "The security guards tightened nighttime security vigilance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2007",
+    "hanzi": "阶层",
+    "pinyin": "jiēcéng",
+    "meaning": {
+      "vi": "tầng lớp (xã hội)",
+      "en": "social stratum; social class"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不同阶层的人对生活有不同的期待。",
+      "pinyin": "Bùtóng jiēcéng de rén duì shēnghuó yǒu bùtóng de qīdài.",
+      "meaning": {
+        "vi": "Người thuộc các tầng lớp khác nhau có những kỳ vọng khác nhau về cuộc sống.",
+        "en": "People from different social strata have different expectations of life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2008",
+    "hanzi": "劫持",
+    "pinyin": "jiéchí",
+    "meaning": {
+      "vi": "bắt cóc; không tặc; khống chế",
+      "en": "to hijack; to kidnap; to hold hostage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方成功解救了被劫持的人质。",
+      "pinyin": "Jǐngfāng chénggōng jiějiù le bèi jiéchí de rénzhì.",
+      "meaning": {
+        "vi": "Cảnh sát đã giải cứu thành công con tin bị khống chế.",
+        "en": "The police successfully rescued the hostages who had been seized."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2009",
+    "hanzi": "解除",
+    "pinyin": "jiěchú",
+    "meaning": {
+      "vi": "dỡ bỏ; giải trừ; xóa bỏ",
+      "en": "to lift; to remove; to terminate (a contract); to clear up (a misunderstanding)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方谈清楚后，终于解除了误会。",
+      "pinyin": "Shuāngfāng tán qīngchu hòu, zhōngyú jiěchú le wùhuì.",
+      "meaning": {
+        "vi": "Sau khi hai bên nói chuyện rõ ràng, cuối cùng đã xóa bỏ hiểu lầm.",
+        "en": "After talking things through, both sides finally cleared up the misunderstanding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2010",
+    "hanzi": "皆大欢喜",
+    "pinyin": "jiēdàhuānxǐ",
+    "meaning": {
+      "vi": "ai nấy đều vui vẻ; vẹn cả đôi đường",
+      "en": "everyone is delighted; happy ending for all"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个方案照顾到了各方利益，结果皆大欢喜。",
+      "pinyin": "Zhège fāng'àn zhàogù dào le gèfāng lìyì, jiéguǒ jiēdàhuānxǐ.",
+      "meaning": {
+        "vi": "Phương án này đã tính đến lợi ích các bên nên kết quả ai nấy đều vui.",
+        "en": "This plan considered everyone's interests, so the outcome delighted all parties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2011",
+    "hanzi": "界定",
+    "pinyin": "jièdìng",
+    "meaning": {
+      "vi": "xác định ranh giới; định nghĩa",
+      "en": "to define; to delimit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "合同里必须清楚地界定双方的责任。",
+      "pinyin": "Hétong lǐ bìxū qīngchu de jièdìng shuāngfāng de zérèn.",
+      "meaning": {
+        "vi": "Trong hợp đồng bắt buộc phải xác định rõ trách nhiệm của hai bên.",
+        "en": "The contract must clearly define the responsibilities of both parties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2012",
+    "hanzi": "揭发",
+    "pinyin": "jiēfā",
+    "meaning": {
+      "vi": "tố giác; vạch trần (hành vi sai trái)",
+      "en": "to expose; to denounce; to report (wrongdoing)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他勇敢地揭发了公司里的违规行为。",
+      "pinyin": "Tā yǒnggǎn de jiēfā le gōngsī lǐ de wéiguī xíngwéi.",
+      "meaning": {
+        "vi": "Anh ấy dũng cảm tố giác hành vi vi phạm quy định trong công ty.",
+        "en": "He bravely exposed the rule violations inside the company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2013",
+    "hanzi": "街坊",
+    "pinyin": "jiēfang",
+    "meaning": {
+      "vi": "hàng xóm; láng giềng",
+      "en": "neighbors; neighborhood"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "胡同里的街坊都很热情，经常互相帮忙。",
+      "pinyin": "Hútòng lǐ de jiēfang dōu hěn rèqíng, jīngcháng hùxiāng bāngmáng.",
+      "meaning": {
+        "vi": "Hàng xóm trong ngõ đều rất nhiệt tình, thường xuyên giúp đỡ lẫn nhau.",
+        "en": "The neighbors in the alley are all very warm and often help each other out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2014",
+    "hanzi": "解雇",
+    "pinyin": "jiěgù",
+    "meaning": {
+      "vi": "sa thải; cho thôi việc",
+      "en": "to fire; to dismiss; to lay off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为他经常无故旷工，公司决定解雇他。",
+      "pinyin": "Yīnwèi tā jīngcháng wúgù kuànggōng, gōngsī juédìng jiěgù tā.",
+      "meaning": {
+        "vi": "Vì anh ta thường xuyên tự ý bỏ làm không lý do nên công ty quyết định sa thải.",
+        "en": "Because he frequently skipped work without reason, the company decided to fire him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2015",
+    "hanzi": "接轨",
+    "pinyin": "jiēguǐ",
+    "meaning": {
+      "vi": "bắt nhịp; tiếp cận chuẩn; đồng bộ",
+      "en": "to connect; to align with; to integrate with (international standards)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家企业的管理标准正在逐步与国际接轨。",
+      "pinyin": "Zhè jiā qǐyè de guǎnlǐ biāozhǔn zhèngzài zhúbù yǔ guójì jiēguǐ.",
+      "meaning": {
+        "vi": "Tiêu chuẩn quản lý của doanh nghiệp này đang từng bước tiệm cận với quốc tế.",
+        "en": "This company's management standards are gradually aligning with international norms."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2016",
+    "hanzi": "阶级",
+    "pinyin": "jiējí",
+    "meaning": {
+      "vi": "giai cấp",
+      "en": "social class"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "历史课上老师讲了工业革命后的阶级变化。",
+      "pinyin": "Lìshǐkè shàng lǎoshī jiǎng le gōngyè gémìng hòu de jiējí biànhuà.",
+      "meaning": {
+        "vi": "Trong tiết lịch sử, thầy giáo giảng về sự thay đổi giai cấp sau cách mạng công nghiệp.",
+        "en": "In history class, the teacher talked about the class changes after the Industrial Revolution."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2017",
+    "hanzi": "接济",
+    "pinyin": "jiējì",
+    "meaning": {
+      "vi": "trợ giúp; cứu tế; chu cấp",
+      "en": "to give financial aid to; to help out materially"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他最困难的时候，全靠亲戚朋友们接济。",
+      "pinyin": "Tā zuì kùnnan de shíhou, quán kào qīnqi péngyoumen jiējì.",
+      "meaning": {
+        "vi": "Lúc anh ấy khó khăn nhất, hoàn toàn nhờ họ hàng bạn bè trợ giúp.",
+        "en": "During his hardest times, he relied entirely on help from relatives and friends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2018",
+    "hanzi": "节俭",
+    "pinyin": "jiéjiǎn",
+    "meaning": {
+      "vi": "tiết kiệm; giản dị không phung phí",
+      "en": "thrifty; frugal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷奶奶一辈子都保持着节俭的生活习惯。",
+      "pinyin": "Yéye nǎinai yíbèizi dōu bǎochí zhe jiéjiǎn de shēnghuó xíguàn.",
+      "meaning": {
+        "vi": "Ông bà nội cả đời đều giữ thói quen sống tiết kiệm.",
+        "en": "Grandpa and Grandma have kept frugal living habits all their lives."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2019",
+    "hanzi": "接见",
+    "pinyin": "jiējiàn",
+    "meaning": {
+      "vi": "tiếp đón; tiếp kiến",
+      "en": "to receive (a visitor or delegation); to grant an interview"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "市长今天下午接见了来访的代表团。",
+      "pinyin": "Shìzhǎng jīntiān xiàwǔ jiējiàn le láifǎng de dàibiǎotuán.",
+      "meaning": {
+        "vi": "Thị trưởng chiều nay đã tiếp kiến đoàn đại biểu đến thăm.",
+        "en": "The mayor received the visiting delegation this afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2020",
+    "hanzi": "洁净",
+    "pinyin": "jiéjìng",
+    "meaning": {
+      "vi": "sạch sẽ; tinh khiết",
+      "en": "clean; spotless; pure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "山里的空气十分清新，溪水也非常洁净。",
+      "pinyin": "Shānlǐ de kōngqì shífēn qīngxīn, xīshuǐ yě fēicháng jiéjìng.",
+      "meaning": {
+        "vi": "Không khí trên núi vô cùng trong lành, nước suối cũng rất sạch sẽ tinh khiết.",
+        "en": "The mountain air is very fresh, and the stream water is crystal clean."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2021",
+    "hanzi": "捷径",
+    "pinyin": "jiéjìng",
+    "meaning": {
+      "vi": "đường tắt; lối tắt",
+      "en": "shortcut"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学习语言没有捷径，只能天天坚持练习。",
+      "pinyin": "Xuéxí yǔyán méiyǒu jiéjìng, zhǐnéng tiāntiān jiānchí liànxí.",
+      "meaning": {
+        "vi": "Học ngôn ngữ không có đường tắt, chỉ có thể kiên trì luyện tập mỗi ngày.",
+        "en": "There is no shortcut to learning a language; you just have to practice every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2022",
+    "hanzi": "结晶",
+    "pinyin": "jiéjīng",
+    "meaning": {
+      "vi": "kết tinh; tinh thể",
+      "en": "crystal; crystallization; to crystallize"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部作品是他十年心血的结晶。",
+      "pinyin": "Zhè bù zuòpǐn shì tā shí nián xīnxuè de jiéjīng.",
+      "meaning": {
+        "vi": "Tác phẩm này là kết tinh của mười năm tâm huyết của ông ấy.",
+        "en": "This work is the culmination of ten years of his painstaking effort."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2023",
+    "hanzi": "竭尽全力",
+    "pinyin": "jiéjìn-quánlì",
+    "meaning": {
+      "vi": "dốc hết sức lực; cố gắng hết mình",
+      "en": "to spare no effort; to do one's utmost"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要竭尽全力去做，就不会留下遗憾。",
+      "pinyin": "Zhǐyào jiéjìn-quánlì qù zuò, jiù búhuì liúxià yíhàn.",
+      "meaning": {
+        "vi": "Chỉ cần dốc hết sức mình để làm thì sẽ không để lại hối tiếc.",
+        "en": "As long as you do your utmost, you won't leave any regrets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2024",
+    "hanzi": "解救",
+    "pinyin": "jiějiù",
+    "meaning": {
+      "vi": "giải cứu; cứu thoát",
+      "en": "to rescue; to save from danger"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "消防员及时把被困在电梯里的孩子解救出来了。",
+      "pinyin": "Xiāofángyuán jíshí bǎ bèi kùn zài diàntī lǐ de háizi jiějiù chūlái le.",
+      "meaning": {
+        "vi": "Lính cứu hỏa đã kịp thời giải cứu đứa trẻ bị mắc kẹt trong thang máy.",
+        "en": "The firefighters promptly rescued the child trapped in the elevator."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2025",
+    "hanzi": "结局",
+    "pinyin": "jiéjú",
+    "meaning": {
+      "vi": "kết cục; hồi kết",
+      "en": "ending; outcome; finale"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影的结局非常出人意料。",
+      "pinyin": "Zhè bù diànyǐng de jiéjú fēicháng chūrényìliào.",
+      "meaning": {
+        "vi": "Kết cục của bộ phim này vô cùng bất ngờ.",
+        "en": "The ending of this movie is very unexpected."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2026",
+    "hanzi": "解渴",
+    "pinyin": "jiěkě",
+    "meaning": {
+      "vi": "giải khát; đỡ khát",
+      "en": "to quench one's thirst"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大热天吃一块冰西瓜最解渴了。",
+      "pinyin": "Dàrètiān chī yíkuài bīng xīguā zuì jiěkě le.",
+      "meaning": {
+        "vi": "Ngày nắng nóng ăn một miếng dưa hấu mát lạnh là giải khát nhất.",
+        "en": "On a hot day, eating a slice of chilled watermelon is the best way to quench your thirst."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2027",
+    "hanzi": "借口",
+    "pinyin": "jièkǒu",
+    "meaning": {
+      "vi": "cái cớ; lý do thoái thác",
+      "en": "excuse; pretext; to use as an excuse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "迟到了就诚实道歉，别再找借口了。",
+      "pinyin": "Chídào le jiù chéngshí dàoqiàn, bié zài zhǎo jièkǒu le.",
+      "meaning": {
+        "vi": "Đi muộn thì thành thật xin lỗi đi, đừng tìm cớ nữa.",
+        "en": "If you're late, apologize honestly and stop making excuses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2028",
+    "hanzi": "竭力",
+    "pinyin": "jiélì",
+    "meaning": {
+      "vi": "hết sức; cố hết sức",
+      "en": "with all one's strength; to try one's utmost"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生正在竭力挽救病人的生命。",
+      "pinyin": "Yīshēng zhèngzài jiélì wǎnjiù bìngrén de shēngmìng.",
+      "meaning": {
+        "vi": "Bác sĩ đang cố hết sức để cứu sống bệnh nhân.",
+        "en": "The doctors are doing everything in their power to save the patient's life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2029",
+    "hanzi": "接力",
+    "pinyin": "jiēlì",
+    "meaning": {
+      "vi": "tiếp sức; chạy tiếp sức",
+      "en": "relay; to pass the baton"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们班在接力赛跑中拿了第一名。",
+      "pinyin": "Wǒmen bān zài jiēlì sàipǎo zhōng ná le dì-yī míng.",
+      "meaning": {
+        "vi": "Lớp chúng tôi giành giải nhất trong cuộc thi chạy tiếp sức.",
+        "en": "Our class won first place in the relay race."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2030",
+    "hanzi": "揭露",
+    "pinyin": "jiēlù",
+    "meaning": {
+      "vi": "vạch trần; phơi bày",
+      "en": "to expose; to unmask; to reveal (something hidden or bad)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这篇报道揭露了食品安全的隐患。",
+      "pinyin": "Zhè piān bàodào jiēlù le shípǐn ānquán de yǐnhuàn.",
+      "meaning": {
+        "vi": "Bài báo này đã vạch trần những nguy cơ tiềm ẩn về an toàn thực phẩm.",
+        "en": "This report exposed hidden dangers in food safety."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2031",
+    "hanzi": "接纳",
+    "pinyin": "jiēnà",
+    "meaning": {
+      "vi": "tiếp nhận; chấp nhận",
+      "en": "to accept; to admit; to take in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他虚心地接纳了大家提出的建议。",
+      "pinyin": "Tā xūxīn de jiēnà le dàjiā tíchū de jiànyì.",
+      "meaning": {
+        "vi": "Anh ấy khiêm tốn tiếp nhận những góp ý mà mọi người đưa ra.",
+        "en": "He humbly accepted the suggestions everyone put forward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2032",
+    "hanzi": "解剖",
+    "pinyin": "jiěpōu",
+    "meaning": {
+      "vi": "giải phẫu; mổ xẻ phân tích",
+      "en": "to dissect; anatomy; to analyze in depth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医学生大二时要上解剖实验课。",
+      "pinyin": "Yīxuéshēng dà'èr shí yào shàng jiěpōu shíyànkè.",
+      "meaning": {
+        "vi": "Sinh viên y khoa năm hai phải học tiết thực hành giải phẫu.",
+        "en": "Medical students have to take anatomy lab classes in their second year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2033",
+    "hanzi": "节气",
+    "pinyin": "jiéqì",
+    "meaning": {
+      "vi": "tiết khí (24 tiết trong năm)",
+      "en": "solar term (one of the 24 in the traditional Chinese calendar)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "立春是二十四节气中的第一个。",
+      "pinyin": "Lìchūn shì èrshísì jiéqì zhōng de dì-yī gè.",
+      "meaning": {
+        "vi": "Lập xuân là tiết đầu tiên trong hai mươi tư tiết khí.",
+        "en": "Start of Spring is the first of the twenty-four solar terms."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2034",
+    "hanzi": "截然不同",
+    "pinyin": "jiérán-bùtóng",
+    "meaning": {
+      "vi": "hoàn toàn khác biệt; khác hẳn nhau",
+      "en": "completely different; poles apart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这对双胞胎的性格却截然不同。",
+      "pinyin": "Zhè duì shuāngbāotāi de xìnggé què jiérán-bùtóng.",
+      "meaning": {
+        "vi": "Cặp song sinh này lại có tính cách hoàn toàn khác nhau.",
+        "en": "This pair of twins actually have completely different personalities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2035",
+    "hanzi": "介入",
+    "pinyin": "jièrù",
+    "meaning": {
+      "vi": "can thiệp; tham gia vào",
+      "en": "to intervene; to get involved in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "相关部门已经介入调查这起事故。",
+      "pinyin": "Xiāngguān bùmén yǐjīng jièrù diàochá zhè qǐ shìgù.",
+      "meaning": {
+        "vi": "Cơ quan liên quan đã vào cuộc điều tra vụ tai nạn này.",
+        "en": "The relevant authorities have stepped in to investigate the accident."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2036",
+    "hanzi": "解散",
+    "pinyin": "jiěsàn",
+    "meaning": {
+      "vi": "giải tán; giải thể",
+      "en": "to disband; to dissolve; to dismiss"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "集合结束后，教练就让大家解散休息了。",
+      "pinyin": "Jíhé jiéshù hòu, jiàoliàn jiù ràng dàjiā jiěsàn xiūxi le.",
+      "meaning": {
+        "vi": "Sau khi tập hợp xong, huấn luyện viên cho mọi người giải tán nghỉ ngơi.",
+        "en": "After the assembly ended, the coach dismissed everyone to rest."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2037",
+    "hanzi": "结识",
+    "pinyin": "jiéshí",
+    "meaning": {
+      "vi": "quen biết; kết giao",
+      "en": "to get to know; to make friends with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我在那次旅行中结识了几位好朋友。",
+      "pinyin": "Wǒ zài nà cì lǚxíng zhōng jiéshí le jǐ wèi hǎo péngyou.",
+      "meaning": {
+        "vi": "Trong chuyến du lịch đó tôi đã quen biết được vài người bạn tốt.",
+        "en": "I made several good friends during that trip."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2038",
+    "hanzi": "届时",
+    "pinyin": "jièshí",
+    "meaning": {
+      "vi": "đến lúc đó; khi ấy",
+      "en": "at that time; when the time comes"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "展览下周开幕，欢迎大家届时光临。",
+      "pinyin": "Zhǎnlǎn xiàzhōu kāimù, huānyíng dàjiā jièshí guānglín.",
+      "meaning": {
+        "vi": "Triển lãm sẽ khai mạc vào tuần tới, chào đón mọi người đến lúc đó ghé thăm.",
+        "en": "The exhibition opens next week, and everyone is welcome to attend when the time comes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2039",
+    "hanzi": "揭示",
+    "pinyin": "jiēshì",
+    "meaning": {
+      "vi": "làm sáng tỏ; chỉ rõ; tiết lộ",
+      "en": "to reveal; to bring to light; to disclose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项研究揭示了睡眠和记忆之间的关系。",
+      "pinyin": "Zhè xiàng yánjiū jiēshì le shuìmián hé jìyì zhījiān de guānxi.",
+      "meaning": {
+        "vi": "Nghiên cứu này làm sáng tỏ mối quan hệ giữa giấc ngủ và trí nhớ.",
+        "en": "This study reveals the relationship between sleep and memory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2040",
+    "hanzi": "接手",
+    "pinyin": "jiēshǒu",
+    "meaning": {
+      "vi": "tiếp nhận; nhận làm thay",
+      "en": "to take over (a task, job, or project)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王经理调走后，这个项目由我来接手。",
+      "pinyin": "Wáng jīnglǐ diàozǒu hòu, zhège xiàngmù yóu wǒ lái jiēshǒu.",
+      "meaning": {
+        "vi": "Sau khi giám đốc Vương chuyển đi, dự án này do tôi tiếp nhận.",
+        "en": "After Manager Wang was transferred, I took over this project."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2041",
+    "hanzi": "结算",
+    "pinyin": "jiésuàn",
+    "meaning": {
+      "vi": "quyết toán; thanh toán sổ sách",
+      "en": "to settle accounts; to check out and pay"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们的工资在每个月的最后一天结算。",
+      "pinyin": "Wǒmen de gōngzī zài měigè yuè de zuìhòu yìtiān jiésuàn.",
+      "meaning": {
+        "vi": "Lương của chúng tôi được quyết toán vào ngày cuối cùng mỗi tháng.",
+        "en": "Our salaries are settled on the last day of each month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2042",
+    "hanzi": "解体",
+    "pinyin": "jiětǐ",
+    "meaning": {
+      "vi": "tan rã; giải thể; sụp đổ",
+      "en": "to disintegrate; to break up; to collapse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为资金断裂，那个合作团队很快就解体了。",
+      "pinyin": "Yīnwèi zījīn duànliè, nàge hézuò tuánduì hěn kuài jiù jiětǐ le.",
+      "meaning": {
+        "vi": "Vì đứt gãy nguồn vốn nên nhóm hợp tác đó nhanh chóng tan rã.",
+        "en": "Due to a lack of funding, that collaborative team soon broke up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2043",
+    "hanzi": "接替",
+    "pinyin": "jiētì",
+    "meaning": {
+      "vi": "thay thế; tiếp nối (vị trí, công việc)",
+      "en": "to replace; to take someone's place"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老校长退休后，由副校长接替他的职务。",
+      "pinyin": "Lǎo xiàozhǎng tuìxiū hòu, yóu fùxiàozhǎng jiētì tā de zhíwù.",
+      "meaning": {
+        "vi": "Sau khi thầy hiệu trưởng cũ nghỉ hưu, thầy hiệu phó thay thế chức vụ của thầy.",
+        "en": "After the old principal retired, the vice principal took over his position."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2044",
+    "hanzi": "阶梯",
+    "pinyin": "jiētī",
+    "meaning": {
+      "vi": "bậc thang; nấc thang",
+      "en": "steps; stairs; ladder (figurative)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "书籍是人类进步的阶梯。",
+      "pinyin": "Shūjí shì rénlèi jìnbù de jiētī.",
+      "meaning": {
+        "vi": "Sách là nấc thang tiến bộ của nhân loại.",
+        "en": "Books are the ladder of human progress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2045",
+    "hanzi": "借条",
+    "pinyin": "jiètiáo",
+    "meaning": {
+      "vi": "giấy vay nợ; giấy biên nhận mượn tiền",
+      "en": "IOU; receipt for a loan"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "借给别人一大笔钱时，最好让对方写张借条。",
+      "pinyin": "Jiègěi biérén yídàbǐ qián shí, zuìhǎo ràng duìfāng xiě zhāng jiètiáo.",
+      "meaning": {
+        "vi": "Khi cho người khác vay một khoản tiền lớn, tốt nhất nên để đối phương viết giấy vay nợ.",
+        "en": "When lending someone a large sum of money, it's best to have them write an IOU."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2046",
+    "hanzi": "解脱",
+    "pinyin": "jiětuō",
+    "meaning": {
+      "vi": "giải thoát; thoát khỏi (nỗi khổ, rắc rối)",
+      "en": "to free oneself; to be relieved (from suffering or trouble)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做完这个大项目，我终于从压力中解脱出来了。",
+      "pinyin": "Zuòwán zhège dà xiàngmù, wǒ zhōngyú cóng yālì zhōng jiětuō chūlái le.",
+      "meaning": {
+        "vi": "Làm xong dự án lớn này, tôi cuối cùng cũng giải thoát khỏi áp lực rồi.",
+        "en": "After finishing this big project, I'm finally freed from the pressure."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2047",
+    "hanzi": "解围",
+    "pinyin": "jiěwéi",
+    "meaning": {
+      "vi": "giải vây; gỡ khó; cứu nguy",
+      "en": "to rescue from a difficult or awkward situation; to relieve a siege"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多亏你及时开口，替我解围。",
+      "pinyin": "Duōkuī nǐ jíshí kāikǒu, tì wǒ jiěwéi.",
+      "meaning": {
+        "vi": "May nhờ cậu kịp thời lên tiếng, gỡ khó giúp tớ.",
+        "en": "Thanks to you speaking up in time, you got me out of an awkward spot."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2048",
+    "hanzi": "解析",
+    "pinyin": "jiěxī",
+    "meaning": {
+      "vi": "phân tích; giải thích chi tiết",
+      "en": "to analyze; to parse; analysis"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师在黑板上详细解析了这道数学题。",
+      "pinyin": "Lǎoshī zài hēibǎn shàng xiángxì jiěxī le zhè dào shùxuétí.",
+      "meaning": {
+        "vi": "Thầy giáo phân tích chi tiết bài toán này trên bảng đen.",
+        "en": "The teacher analyzed this math problem in detail on the blackboard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2049",
+    "hanzi": "界限",
+    "pinyin": "jièxiàn",
+    "meaning": {
+      "vi": "ranh giới; giới hạn",
+      "en": "boundary; limit; dividing line"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工作和生活之间应该保持清晰的界限。",
+      "pinyin": "Gōngzuò hé shēnghuó zhījiān yīnggāi bǎochí qīngxī de jièxiàn.",
+      "meaning": {
+        "vi": "Giữa công việc và cuộc sống nên giữ ranh giới rõ ràng.",
+        "en": "You should keep a clear boundary between work and personal life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2050",
+    "hanzi": "界线",
+    "pinyin": "jièxiàn",
+    "meaning": {
+      "vi": "đường ranh giới; vạch phân chia",
+      "en": "boundary line; dividing line; border"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "地图上用红线标出了两国之间的界线。",
+      "pinyin": "Dìtú shàng yòng hóngxiàn biāochū le liǎngguó zhījiān de jièxiàn.",
+      "meaning": {
+        "vi": "Trên bản đồ dùng đường màu đỏ đánh dấu đường ranh giới giữa hai nước.",
+        "en": "A red line on the map marks the boundary line between the two countries."
+      }
+    }
+  }
+]

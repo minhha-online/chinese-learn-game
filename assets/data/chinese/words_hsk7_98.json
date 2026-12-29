@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4851",
+    "hanzi": "应急",
+    "pinyin": "yìngjí",
+    "meaning": {
+      "vi": "ứng phó khẩn cấp; dùng tạm lúc cần gấp",
+      "en": "to respond to an emergency; makeshift for urgent use"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "包里放点现金，平时不怎么用，关键时刻可以应急。",
+      "pinyin": "Bāo lǐ fàng diǎn xiànjīn, píngshí bù zěnme yòng, guānjiàn shíkè kěyǐ yìngjí.",
+      "meaning": {
+        "vi": "Trong túi để ít tiền mặt, ngày thường ít dùng nhưng lúc gấp có thể dùng tạm.",
+        "en": "Keep some cash in your bag—you rarely use it, but it helps in an emergency."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4852",
+    "hanzi": "赢家",
+    "pinyin": "yíngjiā",
+    "meaning": {
+      "vi": "người chiến thắng; bên thắng cuộc",
+      "en": "winner"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场合作让双方都成了真正的赢家。",
+      "pinyin": "Zhè chǎng hézuò ràng shuāngfāng dōu chéng le zhēnzhèng de yíngjiā.",
+      "meaning": {
+        "vi": "Lần hợp tác này khiến cả hai bên đều trở thành người chiến thắng thực sự.",
+        "en": "This collaboration made both sides true winners."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4853",
+    "hanzi": "营救",
+    "pinyin": "yíngjiù",
+    "meaning": {
+      "vi": "giải cứu; cứu thoát",
+      "en": "to rescue; to save"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "救援队连夜进山，成功营救出迷路的游客。",
+      "pinyin": "Jiùyuánduì liányè jìnshān, chénggōng yíngjiù chū mílù de yóukè.",
+      "meaning": {
+        "vi": "Đội cứu hộ xuyên đêm lên núi, giải cứu thành công du khách bị lạc.",
+        "en": "The rescue team went into the mountains overnight and successfully rescued the lost tourists."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4854",
+    "hanzi": "英俊",
+    "pinyin": "yīngjùn",
+    "meaning": {
+      "vi": "đẹp trai; tuấn tú; khôi ngô",
+      "en": "handsome; dashing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那个穿白衬衫的小伙子长得非常英俊。",
+      "pinyin": "Nàge chuān bái chènshān de xiǎohuǒzi zhǎng de fēicháng yīngjùn.",
+      "meaning": {
+        "vi": "Chàng trai mặc áo sơ mi trắng kia trông rất đẹp trai.",
+        "en": "That young man in the white shirt is very handsome."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4855",
+    "hanzi": "硬朗",
+    "pinyin": "yìnglang",
+    "meaning": {
+      "vi": "khỏe khoắn, tráng kiện (thường nói người già)",
+      "en": "hale and hearty; robust (usually of elderly people)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外公今年八十岁了，身体依然很硬朗。",
+      "pinyin": "Wàigōng jīnnián bāshí suì le, shēntǐ yīrán hěn yìnglang.",
+      "meaning": {
+        "vi": "Ông ngoại năm nay tám mươi tuổi rồi, sức khỏe vẫn rất khỏe khoắn.",
+        "en": "My maternal grandfather is eighty this year and still very hale and hearty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4856",
+    "hanzi": "盈利",
+    "pinyin": "yínglì",
+    "meaning": {
+      "vi": "lợi nhuận; có lãi",
+      "en": "profit; earnings; to make a profit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过两年努力，这家新公司终于开始盈利了。",
+      "pinyin": "Jīngguò liǎng nián nǔlì, zhè jiā xīn gōngsī zhōngyú kāishǐ yínglì le.",
+      "meaning": {
+        "vi": "Sau hai năm nỗ lực, công ty mới này cuối cùng cũng bắt đầu có lãi rồi.",
+        "en": "After two years of hard work, the new company has finally started making a profit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4857",
+    "hanzi": "营利",
+    "pinyin": "yínglì",
+    "meaning": {
+      "vi": "kiếm lời; nhằm mục đích lợi nhuận",
+      "en": "to seek profit; profit-making; for-profit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家慈善机构是非营利的，不向学员收费。",
+      "pinyin": "Zhè jiā císhàn jīgòu shì fēi yínglì de, bú xiàng xuéyuán shōufèi.",
+      "meaning": {
+        "vi": "Tổ chức từ thiện này là phi lợi nhuận, không thu phí học viên.",
+        "en": "This charity is nonprofit and does not charge participants any fees."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4858",
+    "hanzi": "迎面",
+    "pinyin": "yíngmiàn",
+    "meaning": {
+      "vi": "đối diện; trực diện; ngược chiều",
+      "en": "head-on; straight toward one; coming toward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我刚走出地铁站，就看见老同学迎面走来。",
+      "pinyin": "Wǒ gāng zǒuchū dìtiězhàn, jiù kànjiàn lǎo tóngxué yíngmiàn zǒulái.",
+      "meaning": {
+        "vi": "Tôi vừa bước ra khỏi ga tàu điện ngầm đã thấy bạn học cũ đi ngược chiều tới.",
+        "en": "As soon as I walked out of the subway station, I saw an old classmate walking toward me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4859",
+    "hanzi": "英明",
+    "pinyin": "yīngmíng",
+    "meaning": {
+      "vi": "anh minh; sáng suốt",
+      "en": "wise; brilliant; sagacious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在回头看，当年那个决定确实非常英明。",
+      "pinyin": "Xiànzài huítóu kàn, dāngnián nàge juédìng quèshí fēicháng yīngmíng.",
+      "meaning": {
+        "vi": "Bây giờ nhìn lại, quyết định năm xưa quả thực vô cùng sáng suốt.",
+        "en": "Looking back now, that decision back then was indeed very wise."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4860",
+    "hanzi": "硬盘",
+    "pinyin": "yìngpán",
+    "meaning": {
+      "vi": "ổ cứng",
+      "en": "hard drive; hard disk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记得把重要照片备份到移动硬盘里。",
+      "pinyin": "Jìde bǎ zhòngyào zhàopiàn bèifèn dào yídòng yìngpán lǐ.",
+      "meaning": {
+        "vi": "Nhớ sao lưu những bức ảnh quan trọng vào ổ cứng di động nhé.",
+        "en": "Remember to back up your important photos to an external hard drive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4861",
+    "hanzi": "影像",
+    "pinyin": "yǐngxiàng",
+    "meaning": {
+      "vi": "hình ảnh (phim ảnh, video, y học)",
+      "en": "image; visual footage; imaging"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆展出了很多珍贵的历史影像资料。",
+      "pinyin": "Bówùguǎn zhǎnchū le hěn duō zhēnguì de lìshǐ yǐngxiàng zīliào.",
+      "meaning": {
+        "vi": "Bảo tàng đã trưng bày rất nhiều tư liệu hình ảnh lịch sử quý giá.",
+        "en": "The museum exhibited a lot of precious historical visual footage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4862",
+    "hanzi": "营销",
+    "pinyin": "yíngxiāo",
+    "meaning": {
+      "vi": "tiếp thị; marketing",
+      "en": "marketing; to market"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "好的产品不仅靠营销，更要靠过硬的质量。",
+      "pinyin": "Hǎo de chǎnpǐn bùjǐn kào yíngxiāo, gèng yào kào guòyìng de zhìliàng.",
+      "meaning": {
+        "vi": "Sản phẩm tốt không chỉ dựa vào tiếp thị mà còn phải dựa vào chất lượng vững chắc.",
+        "en": "A good product relies not only on marketing, but even more on solid quality."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4863",
+    "hanzi": "应邀",
+    "pinyin": "yìngyāo",
+    "meaning": {
+      "vi": "nhận lời mời; theo lời mời",
+      "en": "by invitation; to accept an invitation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王教授今天应邀来我们大学做了一场讲座。",
+      "pinyin": "Wáng jiàoshòu jīntiān yìngyāo lái wǒmen dàxué zuò le yì chǎng jiǎngzuò.",
+      "meaning": {
+        "vi": "Giáo sư Vương hôm nay nhận lời mời đến trường đại học chúng tôi tổ chức một buổi diễn thuyết.",
+        "en": "Professor Wang came to our university by invitation today to give a lecture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4864",
+    "hanzi": "英勇",
+    "pinyin": "yīngyǒng",
+    "meaning": {
+      "vi": "anh dũng; dũng cảm",
+      "en": "heroic; brave; valiant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "消防员们英勇地冲进火场救出了所有居民。",
+      "pinyin": "Xiāofángyuánmen yīngyǒng de chōngjìn huǒchǎng jiùchū le suǒyǒu jūmín.",
+      "meaning": {
+        "vi": "Các chiến sĩ cứu hỏa anh dũng lao vào đám cháy cứu thoát toàn bộ cư dân.",
+        "en": "The firefighters bravely rushed into the fire and rescued all the residents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4865",
+    "hanzi": "应有尽有",
+    "pinyin": "yīngyǒu-jìnyǒu",
+    "meaning": {
+      "vi": "có đủ mọi thứ; không thiếu thứ gì",
+      "en": "to have everything one could expect or need"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家大超市里日用品和新鲜蔬菜应有尽有。",
+      "pinyin": "Zhè jiā dà chāoshì lǐ rìyòngpǐn hé xīnxiān shūcài yīngyǒu-jìnyǒu.",
+      "meaning": {
+        "vi": "Trong siêu thị lớn này đồ dùng hàng ngày và rau tươi có đủ mọi thứ.",
+        "en": "This big supermarket has everything from daily necessities to fresh vegetables."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4866",
+    "hanzi": "营造",
+    "pinyin": "yíngzào",
+    "meaning": {
+      "vi": "tạo dựng; xây dựng (bầu không khí, môi trường)",
+      "en": "to create; to build (an atmosphere or environment)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "轻柔的音乐为这家餐厅营造了舒适的氛围。",
+      "pinyin": "Qīngróu de yīnyuè wèi zhè jiā cāntīng yíngzào le shūshì de fēnwéi.",
+      "meaning": {
+        "vi": "Tiếng nhạc nhẹ nhàng tạo nên bầu không khí thoải mái cho nhà hàng này.",
+        "en": "Soft music creates a comfortable atmosphere for this restaurant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4867",
+    "hanzi": "隐含",
+    "pinyin": "yǐnhán",
+    "meaning": {
+      "vi": "hàm chứa; ẩn chứa",
+      "en": "to imply; to contain implicitly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他这句话表面客气，其实隐含着拒绝的意思。",
+      "pinyin": "Tā zhè jù huà biǎomiàn kèqi, qíshí yǐnhán zhe jùjué de yìsi.",
+      "meaning": {
+        "vi": "Câu nói này của anh ấy bề ngoài lịch sự, thực ra hàm chứa ý từ chối.",
+        "en": "His remark sounds polite on the surface, but actually implies a refusal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4868",
+    "hanzi": "隐患",
+    "pinyin": "yǐnhuàn",
+    "meaning": {
+      "vi": "nguy cơ tiềm ẩn; mối họa ngầm",
+      "en": "hidden danger; potential hazard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电线老化是很大的安全隐患，必须马上更换。",
+      "pinyin": "Diànxiàn lǎohuà shì hěn dà de ānquán yǐnhuàn, bìxū mǎshàng gēnghuàn.",
+      "meaning": {
+        "vi": "Dây điện xuống cấp là nguy cơ mất an toàn rất lớn, bắt buộc phải thay ngay.",
+        "en": "Aging wiring is a major safety hazard and must be replaced immediately."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4869",
+    "hanzi": "引荐",
+    "pinyin": "yǐnjiàn",
+    "meaning": {
+      "vi": "giới thiệu (tiến cử người); dẫn mối",
+      "en": "to recommend; to introduce (someone)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多亏朋友帮忙引荐，我才有机会认识这位设计师。",
+      "pinyin": "Duōkuī péngyou bāngmáng yǐnjiàn, wǒ cái yǒu jīhuì rènshi zhè wèi shèjìshī.",
+      "meaning": {
+        "vi": "Nhờ bạn giúp giới thiệu, tôi mới có cơ hội quen biết nhà thiết kế này.",
+        "en": "Thanks to my friend's introduction, I got the chance to meet this designer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4870",
+    "hanzi": "引经据典",
+    "pinyin": "yǐnjīng-jùdiǎn",
+    "meaning": {
+      "vi": "trích dẫn kinh điển",
+      "en": "to quote the classics; to cite authoritative sources"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位老师讲课喜欢引经据典，非常有意思。",
+      "pinyin": "Zhè wèi lǎoshī jiǎngkè xǐhuan yǐnjīng-jùdiǎn, fēicháng yǒuyìsi.",
+      "meaning": {
+        "vi": "Thầy giáo này giảng bài thích trích dẫn kinh điển, rất thú vị.",
+        "en": "This teacher likes to quote the classics in class, which makes his lectures very interesting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4871",
+    "hanzi": "阴历",
+    "pinyin": "yīnlì",
+    "meaning": {
+      "vi": "âm lịch",
+      "en": "lunar calendar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "奶奶过生日一直按阴历计算，不按阳历算。",
+      "pinyin": "Nǎinai guò shēngrì yìzhí àn yīnlì jìsuàn, bú àn yánglì suàn.",
+      "meaning": {
+        "vi": "Sinh nhật bà nội từ trước đến nay luôn tính theo âm lịch, không tính theo dương lịch.",
+        "en": "Grandma has always celebrated her birthday according to the lunar calendar rather than the solar calendar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4872",
+    "hanzi": "引领",
+    "pinyin": "yǐnlǐng",
+    "meaning": {
+      "vi": "dẫn dắt; đi đầu, tiên phong",
+      "en": "to lead; to guide; to spearhead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们的创新设计正在引领整个行业的新潮流。",
+      "pinyin": "Tāmen de chuàngxīn shèjì zhèngzài yǐnlǐng zhěnggè hángyè de xīn cháoliú.",
+      "meaning": {
+        "vi": "Thiết kế sáng tạo của họ đang dẫn dắt xu hướng mới của cả ngành.",
+        "en": "Their innovative design is leading a new trend across the entire industry."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4873",
+    "hanzi": "隐瞒",
+    "pinyin": "yǐnmán",
+    "meaning": {
+      "vi": "che giấu; giấu giếm",
+      "en": "to conceal; to hide (the truth)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出了问题要及时说明，千万不要隐瞒事实。",
+      "pinyin": "Chū le wèntí yào jíshí shuōmíng, qiānwàn búyào yǐnmán shìshí.",
+      "meaning": {
+        "vi": "Xảy ra vấn đề phải kịp thời trình bày, tuyệt đối đừng che giấu sự thật.",
+        "en": "When a problem arises, explain it promptly and never hide the facts."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4874",
+    "hanzi": "阴谋",
+    "pinyin": "yīnmóu",
+    "meaning": {
+      "vi": "âm mưu; mưu đồ xấu",
+      "en": "conspiracy; plot; scheme"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家很快识破了他的阴谋，没有上当。",
+      "pinyin": "Dàjiā hěn kuài shípò le tā de yīnmóu, méiyǒu shàngdàng.",
+      "meaning": {
+        "vi": "Mọi người nhanh chóng nhìn thấu âm mưu của hắn, không bị mắc lừa.",
+        "en": "Everyone quickly saw through his plot and didn't fall for it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4875",
+    "hanzi": "银幕",
+    "pinyin": "yínmù",
+    "meaning": {
+      "vi": "màn ảnh; màn bạc (điện ảnh)",
+      "en": "movie screen; silver screen"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部经典电影今年秋天将重新登上大银幕。",
+      "pinyin": "Zhè bù jīngdiǎn diànyǐng jīnnián qiūtiān jiāng chóngxīn dēngshàng dà yínmù.",
+      "meaning": {
+        "vi": "Bộ phim kinh điển này mùa thu năm nay sẽ trở lại màn ảnh rộng.",
+        "en": "This classic film will return to the big screen this autumn."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4876",
+    "hanzi": "殷勤",
+    "pinyin": "yīnqín",
+    "meaning": {
+      "vi": "ân cần; nhiệt tình, chu đáo",
+      "en": "attentive; solicitous; eager to please"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他今天突然对大家这么殷勤，肯定有事要帮忙。",
+      "pinyin": "Tā jīntiān tūrán duì dàjiā zhème yīnqín, kěndìng yǒu shì yào bāngmáng.",
+      "meaning": {
+        "vi": "Hôm nay anh ta đột nhiên ân cần với mọi người thế, chắc chắn có việc cần nhờ.",
+        "en": "He's suddenly being so attentive to everyone today—he must need a favor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4877",
+    "hanzi": "引擎",
+    "pinyin": "yǐnqíng",
+    "meaning": {
+      "vi": "động cơ; công cụ (tìm kiếm)",
+      "en": "engine; search engine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到不懂的词，我常会用搜索引擎查一下。",
+      "pinyin": "Yùdào bù dǒng de cí, wǒ cháng huì yòng sōusuǒ yǐnqíng chá yíxià.",
+      "meaning": {
+        "vi": "Gặp từ không hiểu, tôi thường dùng công cụ tìm kiếm tra thử.",
+        "en": "When I come across a word I don't know, I often look it up with a search engine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4878",
+    "hanzi": "隐情",
+    "pinyin": "yǐnqíng",
+    "meaning": {
+      "vi": "ẩn tình; tình tiết giấu kín",
+      "en": "hidden circumstances; untold story"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一直不肯说实话，看来这件事另有隐情。",
+      "pinyin": "Tā yìzhí bùkěn shuō shíhuà, kànlai zhè jiàn shì lìng yǒu yǐnqíng.",
+      "meaning": {
+        "vi": "Anh ấy mãi không chịu nói thật, xem ra chuyện này còn ẩn tình khác.",
+        "en": "He refuses to tell the truth—it seems there is more to this story."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4879",
+    "hanzi": "因人而异",
+    "pinyin": "yīnrén'éryì",
+    "meaning": {
+      "vi": "tùy người mà khác nhau",
+      "en": "to vary from person to person"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学习方法因人而异，找到适合自己的最重要。",
+      "pinyin": "Xuéxí fāngfǎ yīnrén'éryì, zhǎodào shìhé zìjǐ de zuì zhòngyào.",
+      "meaning": {
+        "vi": "Phương pháp học tập tùy người mà khác, tìm được cách hợp với mình là quan trọng nhất.",
+        "en": "Study methods vary from person to person; finding what suits you is most important."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4880",
+    "hanzi": "引人入胜",
+    "pinyin": "yǐnrén-rùshèng",
+    "meaning": {
+      "vi": "hấp dẫn; lôi cuốn, cuốn hút",
+      "en": "fascinating; captivating; alluring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本小说的故事情节非常引人入胜。",
+      "pinyin": "Zhè běn xiǎoshuō de gùshi qíngjié fēicháng yǐnrén-rùshèng.",
+      "meaning": {
+        "vi": "Tình tiết câu chuyện của cuốn tiểu thuyết này vô cùng lôi cuốn.",
+        "en": "The plot of this novel is extremely captivating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4881",
+    "hanzi": "引人注目",
+    "pinyin": "yǐnrén-zhùmù",
+    "meaning": {
+      "vi": "gây chú ý; nổi bật, thu hút ánh nhìn",
+      "en": "eye-catching; conspicuous; notable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她穿了一件红裙子，在人群中格外引人注目。",
+      "pinyin": "Tā chuān le yí jiàn hóng qúnzi, zài rénqún zhōng géwài yǐnrén-zhùmù.",
+      "meaning": {
+        "vi": "Cô ấy mặc một chiếc váy đỏ, đặc biệt nổi bật giữa đám đông.",
+        "en": "She wore a red dress and stood out especially in the crowd."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4882",
+    "hanzi": "音响",
+    "pinyin": "yīnxiǎng",
+    "meaning": {
+      "vi": "loa; dàn âm thanh",
+      "en": "speaker; stereo; sound system"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "晚上十点以后请把音响声音调小一点。",
+      "pinyin": "Wǎnshang shí diǎn yǐhòu qǐng bǎ yīnxiǎng shēngyīn tiáoxiǎo yìdiǎn.",
+      "meaning": {
+        "vi": "Sau mười giờ tối xin vui lòng vặn nhỏ tiếng loa xuống một chút.",
+        "en": "Please turn down the volume of the stereo after ten o'clock at night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4883",
+    "hanzi": "隐形",
+    "pinyin": "yǐnxíng",
+    "meaning": {
+      "vi": "tàng hình; ẩn (không nhìn thấy)",
+      "en": "invisible; stealth; contact (lens)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了运动方便，她最近开始戴隐形眼镜了。",
+      "pinyin": "Wèile yùndòng fāngbiàn, tā zuìjìn kāishǐ dài yǐnxíng yǎnjìng le.",
+      "meaning": {
+        "vi": "Để tiện vận động, gần đây cô ấy bắt đầu đeo kính áp tròng rồi.",
+        "en": "To make exercising easier, she recently started wearing contact lenses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4884",
+    "hanzi": "隐性",
+    "pinyin": "yǐnxìng",
+    "meaning": {
+      "vi": "tiềm ẩn; không bộc lộ rõ; lặn (di truyền)",
+      "en": "implicit; hidden; recessive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开店前一定要算清房租以外的各种隐性成本。",
+      "pinyin": "Kāidiàn qián yídìng yào suànqīng fángzū yǐwài de gèzhǒng yǐnxìng chéngběn.",
+      "meaning": {
+        "vi": "Trước khi mở cửa hàng nhất định phải tính kỹ các chi phí ẩn ngoài tiền thuê mặt bằng.",
+        "en": "Before opening a shop, be sure to calculate all the hidden costs beyond rent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4885",
+    "hanzi": "阴性",
+    "pinyin": "yīnxìng",
+    "meaning": {
+      "vi": "âm tính (kết quả xét nghiệm)",
+      "en": "negative (medical test result)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "检测结果是阴性，说明他已经没有感染了。",
+      "pinyin": "Jiǎncè jiéguǒ shì yīnxìng, shuōmíng tā yǐjīng méiyǒu gǎnrǎn le.",
+      "meaning": {
+        "vi": "Kết quả xét nghiệm là âm tính, cho thấy anh ấy không còn bị nhiễm nữa.",
+        "en": "The test result is negative, showing he is no longer infected."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4886",
+    "hanzi": "阴影",
+    "pinyin": "yīnyǐng",
+    "meaning": {
+      "vi": "bóng tối, bóng râm; ám ảnh tâm lý",
+      "en": "shadow; psychological trauma; dark cloud"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那次车祸给他留下了很深的心理阴影。",
+      "pinyin": "Nà cì chēhuò gěi tā liúxià le hěn shēn de xīnlǐ yīnyǐng.",
+      "meaning": {
+        "vi": "Vụ tai nạn xe lần đó để lại cho anh ấy nỗi ám ảnh tâm lý rất sâu.",
+        "en": "That car accident left him with deep psychological trauma."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4887",
+    "hanzi": "引用",
+    "pinyin": "yǐnyòng",
+    "meaning": {
+      "vi": "trích dẫn",
+      "en": "to quote; to cite"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写论文时引用别人的观点，必须注明来源。",
+      "pinyin": "Xiě lùnwén shí yǐnyòng biérén de guāndiǎn, bìxū zhùmíng láiyuán.",
+      "meaning": {
+        "vi": "Khi viết luận văn trích dẫn quan điểm của người khác, bắt buộc phải ghi rõ nguồn.",
+        "en": "When quoting others' views in a thesis, you must cite the source."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4888",
+    "hanzi": "引诱",
+    "pinyin": "yǐnyòu",
+    "meaning": {
+      "vi": "dụ dỗ; lôi kéo (vào việc xấu)",
+      "en": "to lure; to entice; to tempt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "骗子常用免费礼物引诱老年人购买假产品。",
+      "pinyin": "Piànzi cháng yòng miǎnfèi lǐwù yǐnyòu lǎoniánrén gòumǎi jiǎ chǎnpǐn.",
+      "meaning": {
+        "vi": "Kẻ lừa đảo thường dùng quà miễn phí để dụ dỗ người lớn tuổi mua hàng giả.",
+        "en": "Scammers often use free gifts to lure elderly people into buying fake products."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4889",
+    "hanzi": "隐约",
+    "pinyin": "yǐnyuē",
+    "meaning": {
+      "vi": "lờ mờ; mơ hồ; thoang thoảng",
+      "en": "faint; indistinct; vague"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "雨停后，我隐约听见远处传来了音乐声。",
+      "pinyin": "Yǔ tíng hòu, wǒ yǐnyuē tīngjiàn yuǎnchù chuánlái le yīnyuè shēng.",
+      "meaning": {
+        "vi": "Sau khi mưa tạnh, tôi nghe thoang thoảng tiếng nhạc vọng lại từ đằng xa.",
+        "en": "After the rain stopped, I faintly heard music coming from afar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4890",
+    "hanzi": "印章",
+    "pinyin": "yìnzhāng",
+    "meaning": {
+      "vi": "con dấu; ấn chương",
+      "en": "seal; stamp"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份合同需要盖上公司的正式印章才有效。",
+      "pinyin": "Zhè fèn hétong xūyào gàishàng gōngsī de zhèngshì yìnzhāng cái yǒuxiào.",
+      "meaning": {
+        "vi": "Bản hợp đồng này cần đóng con dấu chính thức của công ty mới có hiệu lực.",
+        "en": "This contract needs the company's official seal to be valid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4891",
+    "hanzi": "印证",
+    "pinyin": "yìnzhèng",
+    "meaning": {
+      "vi": "xác thực; chứng minh; kiểm chứng",
+      "en": "to confirm; to verify; to corroborate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新的调查数据正好印证了我们之前的判断。",
+      "pinyin": "Xīn de diàochá shùjù zhènghǎo yìnzhèng le wǒmen zhīqián de pànduàn.",
+      "meaning": {
+        "vi": "Số liệu khảo sát mới vừa vặn chứng thực phán đoán trước đó của chúng tôi.",
+        "en": "The new survey data neatly confirms our earlier judgment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4892",
+    "hanzi": "一旁",
+    "pinyin": "yìpáng",
+    "meaning": {
+      "vi": "một bên; bên cạnh",
+      "en": "aside; to the side"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥在一旁安静地看着妹妹拼积木。",
+      "pinyin": "Gēge zài yìpáng ānjìng de kànzhe mèimei pīn jīmù.",
+      "meaning": {
+        "vi": "Anh trai ngồi một bên lặng lẽ nhìn em gái xếp gỗ.",
+        "en": "The older brother sat aside quietly watching his little sister build with blocks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4893",
+    "hanzi": "遗弃",
+    "pinyin": "yíqì",
+    "meaning": {
+      "vi": "bỏ rơi; vứt bỏ",
+      "en": "to abandon; to desert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "既然决定养宠物，就不应该随便遗弃它们。",
+      "pinyin": "Jìrán juédìng yǎng chǒngwù, jiù bù yīnggāi suíbiàn yíqì tāmen.",
+      "meaning": {
+        "vi": "Đã quyết định nuôi thú cưng thì không nên tùy tiện bỏ rơi chúng.",
+        "en": "Once you decide to keep pets, you shouldn't casually abandon them."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4894",
+    "hanzi": "一齐",
+    "pinyin": "yìqí",
+    "meaning": {
+      "vi": "cùng nhau; đồng loạt",
+      "en": "together; all at once; in unison"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "演出结束后，全场观众一齐鼓起掌来。",
+      "pinyin": "Yǎnchū jiéshù hòu, quánchǎng guānzhòng yìqí gǔqǐ zhǎng lái.",
+      "meaning": {
+        "vi": "Sau khi buổi biểu diễn kết thúc, toàn bộ khán giả đồng loạt vỗ tay.",
+        "en": "After the performance ended, the whole audience applauded together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4895",
+    "hanzi": "毅然",
+    "pinyin": "yìrán",
+    "meaning": {
+      "vi": "kiên quyết; dứt khoát",
+      "en": "resolutely; firmly; decisively"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他辞掉了高薪工作，毅然回到家乡创业。",
+      "pinyin": "Tā cídiào le gāoxīn gōngzuò, yìrán huídào jiāxiāng chuàngyè.",
+      "meaning": {
+        "vi": "Anh ấy từ bỏ công việc lương cao, dứt khoát về quê khởi nghiệp.",
+        "en": "He quit his high-paying job and resolutely returned to his hometown to start a business."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4896",
+    "hanzi": "怡然自得",
+    "pinyin": "yíránzìdé",
+    "meaning": {
+      "vi": "tự tại; khoan khoái, ung dung",
+      "en": "happy and contented; carefree and pleased"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "午后的阳光暖暖的，老人坐在院子里喝茶，怡然自得。",
+      "pinyin": "Wǔhòu de yángguāng nuǎnnuǎn de, lǎorén zuò zài yuànzi lǐ hēchá, yíránzìdé.",
+      "meaning": {
+        "vi": "Nắng chiều ấm áp, cụ già ngồi trong sân uống trà đầy vẻ ung dung tự tại.",
+        "en": "The afternoon sun was warm, and the elderly man sat in the courtyard drinking tea, happy and content."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4897",
+    "hanzi": "宜人",
+    "pinyin": "yírén",
+    "meaning": {
+      "vi": "dễ chịu; khoan khoái (khí hậu, cảnh sắc)",
+      "en": "pleasant; delightful (weather or scenery)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座海滨小城气候宜人，很适合度假。",
+      "pinyin": "Zhè zuò hǎibīn xiǎochéng qìhòu yírén, hěn shìhé dùjià.",
+      "meaning": {
+        "vi": "Thị trấn ven biển nhỏ này khí hậu dễ chịu, rất thích hợp để nghỉ dưỡng.",
+        "en": "This small coastal town has a pleasant climate and is great for vacations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4898",
+    "hanzi": "一如既往",
+    "pinyin": "yìrújìwǎng",
+    "meaning": {
+      "vi": "vẫn như trước; trước sau như một",
+      "en": "just as before; as always"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不管遇到什么困难，家人都会一如既往地支持你。",
+      "pinyin": "Bùguǎn yùdào shénme kùnnan, jiārén dōu huì yìrújìwǎng de zhīchí nǐ.",
+      "meaning": {
+        "vi": "Dù gặp khó khăn gì, gia đình vẫn sẽ ủng hộ bạn như trước giờ vẫn vậy.",
+        "en": "No matter what difficulties you face, your family will support you as always."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4899",
+    "hanzi": "衣裳",
+    "pinyin": "yīshang",
+    "meaning": {
+      "vi": "quần áo; y phục",
+      "en": "clothes; clothing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年的时候，母亲给孩子们都换上了新衣裳。",
+      "pinyin": "Guònián de shíhou, mǔqīn gěi háizimen dōu huànshàng le xīn yīshang.",
+      "meaning": {
+        "vi": "Vào dịp Tết, mẹ đều cho các con mặc quần áo mới.",
+        "en": "For the New Year, the mother dressed all the children in new clothes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4900",
+    "hanzi": "一声不吭",
+    "pinyin": "yìshēngbùkēng",
+    "meaning": {
+      "vi": "im thin thít; không nói một lời nào",
+      "en": "without uttering a word; completely silent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他生完气以后就坐在沙发上，一声不吭。",
+      "pinyin": "Tā shēngwán qì yǐhòu jiù zuò zài shāfā shàng, yìshēngbùkēng.",
+      "meaning": {
+        "vi": "Sau khi nổi giận, anh ấy cứ ngồi trên ghế sofa, không nói lấy một lời.",
+        "en": "After getting angry, he just sat on the sofa without saying a single word."
+      }
+    }
+  }
+]

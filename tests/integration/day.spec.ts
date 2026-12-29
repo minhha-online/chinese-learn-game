@@ -7,8 +7,16 @@ test.setTimeout(240_000);
 /** The stage's twenty-three words. */
 const IDS = { 早: '0273', 晚: '0215', 早上: '0275', 上午: '0178', 中午: '0291', 下午: '0237', 晚上: '0217', 今天: '0094', 明天: '0129', 昨天: '0300', 现在: '0231', 点: '0033', 半: '0007', 起床: '0164', 睡觉: '0195', 上班: '0175', 下班: '0227', 早饭: '0274', 午饭: '0224', 晚饭: '0216', 忙: '0118', 来: '0106', 去: '0167' };
 const at = (step: string): object => ({ ...saveOf({ day: 99999 }), at: { square: 'free', here: 'day', day: step } });
-/** Does the card leave the panel and its buttons free? */
-const clear = (page: Page): Promise<boolean> => page.evaluate(() => document.getElementById('sheet')!.getBoundingClientRect().bottom <= document.getElementById('panel')!.getBoundingClientRect().top && (document.querySelector('#sheet .grid')?.getBoundingClientRect().bottom ?? 0) <= document.getElementById('sheet')!.getBoundingClientRect().bottom);
+/** Does the card leave the panel and its buttons free, and show all its words? Asked in our font and in a wide one, which phones without ours may use. */
+const clear = async (page: Page): Promise<boolean> => {
+  const fits = (): Promise<boolean> => page.evaluate(() => {
+    const bottom = (q: string): number => document.querySelector(q)!.getBoundingClientRect().bottom;
+    return bottom('#sheet') <= document.getElementById('panel')!.getBoundingClientRect().top && bottom('#sheet .grid') <= bottom('#sheet');
+  });
+  const own = await fits(), wide = await page.addStyleTag({ content: '* { font-family: "DejaVu Sans" !important; }' }), both = own && await fits();
+  await wide.evaluate(e => (e as Element).remove());
+  return both;
+};
 /** What an element says, with the Chinese the panel draws as pictures. */
 const read = (page: Page, where: string): Promise<string> => page.evaluate(w => { const c = document.querySelector(w)!.cloneNode(true) as HTMLElement; c.querySelectorAll('script, style').forEach(e => e.remove()); c.querySelectorAll('svg[aria-label]').forEach(e => e.replaceWith(e.getAttribute('aria-label')!)); return c.textContent!; }, where);
 const place = (s: State): NonNullable<State['place']> => s.place!;
@@ -366,8 +374,15 @@ for (const lang of ['vi', 'en']) test(`every card fits a phone, as pictures and 
     await p.write();
     for (const [phase, wait] of [['pictures', 95], ['characters', 260]] as const) {
       await p.wait(wait); await page.waitForTimeout(1500); await p.shot(`day-card-${lang}-${step}-${phase}`);
-      expect(await clear(page), `${step} ${phase}`).toBe(true);
+      expect.soft(await clear(page), `${step} ${phase}`).toBe(true);
       expect(await page.evaluate(() => { const box = document.querySelector('#sheet')!.getBoundingClientRect(); return [...document.querySelectorAll('#sheet *')].filter(e => { const b = e.getBoundingClientRect(); return b.width && (b.left < box.left - 1 || b.right > box.right + 1); }).length; }), `${step} ${phase}`).toBe(0);
     }
+  }
+  for (const step of ['dy_rest', 'dy_end']) {
+    await page.addInitScript(([k, v]) => localStorage.setItem(k, v), ['stolen-words', JSON.stringify({ ...at(step), lang })]);
+    const p = new Player(page);
+    await p.open(`scene=play&lang=${lang}`);
+    await p.wait(100); await p.shot(`day-card-${lang}-${step}`);
+    expect.soft(await clear(page), step).toBe(true);
   }
 });

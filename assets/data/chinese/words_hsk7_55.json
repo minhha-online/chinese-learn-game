@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2701",
+    "hanzi": "螺丝",
+    "pinyin": "luósī",
+    "meaning": {
+      "vi": "ốc vít; đinh vít",
+      "en": "screw"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "椅子的螺丝松了，快拿工具拧紧吧。",
+      "pinyin": "Yǐzi de luósī sōng le, kuài ná gōngjù nǐngjǐn ba.",
+      "meaning": {
+        "vi": "Ốc vít của cái ghế bị lỏng rồi, mau lấy dụng cụ vặn chặt lại đi.",
+        "en": "The screw on the chair is loose; hurry and grab a tool to tighten it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2702",
+    "hanzi": "啰唆",
+    "pinyin": "luōsuo",
+    "meaning": {
+      "vi": "lải nhải; rườm rà, dài dòng",
+      "en": "wordy; long-winded; nagging"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事很简单，别再啰唆半天了。",
+      "pinyin": "Zhè jiàn shì hěn jiǎndān, bié zài luōsuo bàntiān le.",
+      "meaning": {
+        "vi": "Chuyện này rất đơn giản, đừng lải nhải mãi nữa.",
+        "en": "This matter is very simple; stop going on and on about it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2703",
+    "hanzi": "裸体",
+    "pinyin": "luǒtǐ",
+    "meaning": {
+      "vi": "khỏa thân; cơ thể trần",
+      "en": "nude; naked"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "美术馆里展出了几件著名的裸体雕塑。",
+      "pinyin": "Měishùguǎn lǐ zhǎnchū le jǐ jiàn zhùmíng de luǒtǐ diāosù.",
+      "meaning": {
+        "vi": "Trong bảo tàng mỹ thuật trưng bày vài bức tượng điêu khắc khỏa thân nổi tiếng.",
+        "en": "Several famous nude sculptures are on display in the art museum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2704",
+    "hanzi": "络绎不绝",
+    "pinyin": "luòyì-bùjué",
+    "meaning": {
+      "vi": "nối tiếp nhau không dứt; tấp nập",
+      "en": "in an endless stream; continuous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "节假日期间，来这里参观的游客络绎不绝。",
+      "pinyin": "Jiéjiàrì qījiān, lái zhèlǐ cānguān de yóukè luòyì-bùjué.",
+      "meaning": {
+        "vi": "Vào dịp lễ Tết, du khách đến đây tham quan nối tiếp nhau không dứt.",
+        "en": "During the holidays, tourists visit this place in an endless stream."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2705",
+    "hanzi": "露天",
+    "pinyin": "lùtiān",
+    "meaning": {
+      "vi": "ngoài trời; lộ thiên",
+      "en": "open-air; outdoor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末晚上，小区广场上会放露天电影。",
+      "pinyin": "Zhōumò wǎnshang, xiǎoqū guǎngchǎng shang huì fàng lùtiān diànyǐng.",
+      "meaning": {
+        "vi": "Tối cuối tuần, trên quảng trường khu dân cư sẽ chiếu phim ngoài trời.",
+        "en": "On weekend evenings, open-air movies are shown in the residential square."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2706",
+    "hanzi": "路途",
+    "pinyin": "lùtú",
+    "meaning": {
+      "vi": "đường đi; hành trình, chặng đường",
+      "en": "journey; distance; way"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次路途遥远，大家记得多带点水。",
+      "pinyin": "Zhè cì lùtú yáoyuǎn, dàjiā jìde duō dài diǎn shuǐ.",
+      "meaning": {
+        "vi": "Chặng đường lần này xa xôi, mọi người nhớ mang thêm ít nước.",
+        "en": "This journey is long, so remember to bring extra water."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2707",
+    "hanzi": "卤味",
+    "pinyin": "lǔwèi",
+    "meaning": {
+      "vi": "món hầm nước tương/thảo mộc (đồ luwei)",
+      "en": "braised dishes in spiced soy broth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家小店做的卤味拼盘特别受欢迎。",
+      "pinyin": "Zhè jiā xiǎodiàn zuò de lǔwèi pīnpán tèbié shòu huānyíng.",
+      "meaning": {
+        "vi": "Đĩa thập cẩm đồ hầm ngũ vị của tiệm nhỏ này đặc biệt được ưa chuộng.",
+        "en": "The braised dish platter made by this little shop is especially popular."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2708",
+    "hanzi": "露营",
+    "pinyin": "lùyíng",
+    "meaning": {
+      "vi": "cắm trại ngoài trời",
+      "en": "to camp; camping"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气转暖了，我们计划下周末去山上露营。",
+      "pinyin": "Tiānqì zhuǎn nuǎn le, wǒmen jìhuà xià zhōumò qù shānshang lùyíng.",
+      "meaning": {
+        "vi": "Thời tiết ấm lên rồi, chúng tôi định cuối tuần sau lên núi cắm trại.",
+        "en": "The weather is getting warmer; we plan to go camping in the mountains next weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2709",
+    "hanzi": "绿洲",
+    "pinyin": "lǜzhōu",
+    "meaning": {
+      "vi": "ốc đảo",
+      "en": "oasis"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过几小时的跋涉，他们终于找到了沙漠绿洲。",
+      "pinyin": "Jīngguò jǐ xiǎoshí de báshè, tāmen zhōngyú zhǎodào le shāmò lǜzhōu.",
+      "meaning": {
+        "vi": "Sau vài giờ lặn lội vất vả, cuối cùng họ cũng tìm thấy ốc đảo giữa sa mạc.",
+        "en": "After several hours of trekking, they finally found a desert oasis."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2710",
+    "hanzi": "炉子",
+    "pinyin": "lúzi",
+    "meaning": {
+      "vi": "lò; bếp lò",
+      "en": "stove; furnace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天晚上，一家人围着炉子烤火聊天。",
+      "pinyin": "Dōngtiān wǎnshang, yìjiārén wéizhe lúzi kǎohuǒ liáotiān.",
+      "meaning": {
+        "vi": "Tối mùa đông, cả nhà quây quần bên bếp lò sưởi ấm và trò chuyện.",
+        "en": "On winter evenings, the family gathered around the stove to warm up and chat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2711",
+    "hanzi": "路子",
+    "pinyin": "lùzi",
+    "meaning": {
+      "vi": "cách làm; đường hướng; lối đi",
+      "en": "approach; way; method; channel"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个路子行得通，我们可以试一下。",
+      "pinyin": "Zhège lùzi xíngdetōng, wǒmen kěyǐ shì yíxià.",
+      "meaning": {
+        "vi": "Cách làm này khả thi đấy, chúng ta có thể thử xem sao.",
+        "en": "This approach works; we can give it a try."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2712",
+    "hanzi": "麻",
+    "pinyin": "má",
+    "meaning": {
+      "vi": "tê; râm ran, tê rần; cây gai, cây đay; vừng",
+      "en": "numb; tingling; hemp; flax; sesame"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坐得时间太长，我的两条腿都麻了。",
+      "pinyin": "Zuò de shíjiān tài cháng, wǒ de liǎng tiáo tuǐ dōu má le.",
+      "meaning": {
+        "vi": "Ngồi lâu quá nên cả hai chân tôi đều bị tê rồi.",
+        "en": "I sat for too long, and both of my legs went numb."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2713",
+    "hanzi": "码",
+    "pinyin": "mǎ",
+    "meaning": {
+      "vi": "thước Anh (yard); chuyện, việc (lượng từ); xếp, chồng (cho ngay ngắn)",
+      "en": "yard (unit of length); matter; thing; to stack; to pile neatly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事和那件事根本不是一码事。",
+      "pinyin": "Zhè jiàn shì hé nà jiàn shì gēnběn bú shì yì mǎ shì.",
+      "meaning": {
+        "vi": "Chuyện này với chuyện kia vốn chẳng hề giống nhau.",
+        "en": "This matter and that matter are completely different things."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2714",
+    "hanzi": "麻痹",
+    "pinyin": "mábì",
+    "meaning": {
+      "vi": "tê liệt; chủ quan, lơ là",
+      "en": "paralyzed; numb; careless; off one's guard"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "开车时千万不能麻痹大意。",
+      "pinyin": "Kāichē shí qiānwàn bùnéng mábì dàyì.",
+      "meaning": {
+        "vi": "Khi lái xe tuyệt đối không được chủ quan lơ là.",
+        "en": "You must never let your guard down when driving."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2715",
+    "hanzi": "马后炮",
+    "pinyin": "mǎhòupào",
+    "meaning": {
+      "vi": "nói vuốt đuôi; nhận xét sau khi việc đã rồi",
+      "en": "belated advice; hindsight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "事情都已经结束了，你现在别放马后炮了。",
+      "pinyin": "Shìqing dōu yǐjīng jiéshù le, nǐ xiànzài bié fàng mǎhòupào le.",
+      "meaning": {
+        "vi": "Mọi chuyện đã kết thúc cả rồi, giờ bạn đừng nói vuốt đuôi nữa.",
+        "en": "It is all over now, so stop offering belated advice."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2716",
+    "hanzi": "脉搏",
+    "pinyin": "màibó",
+    "meaning": {
+      "vi": "mạch; nhịp mạch",
+      "en": "pulse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "跑完步后，她的脉搏明显加快了。",
+      "pinyin": "Pǎowán bù hòu, tā de màibó míngxiǎn jiākuài le.",
+      "meaning": {
+        "vi": "Sau khi chạy bộ xong, mạch của cô ấy đập nhanh hơn rõ rệt.",
+        "en": "After finishing her run, her pulse noticeably sped up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2717",
+    "hanzi": "埋藏",
+    "pinyin": "máicáng",
+    "meaning": {
+      "vi": "chôn giấu; vùi lấp",
+      "en": "to bury; to hide deep down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "人们在这片地下发现了埋藏千年的文物。",
+      "pinyin": "Rénmen zài zhè piàn dìxià fāxiàn le máicáng qiānnián de wénwù.",
+      "meaning": {
+        "vi": "Người ta đã phát hiện những cổ vật bị vùi lấp hàng nghìn năm dưới lòng đất này.",
+        "en": "People discovered relics buried for a thousand years beneath this ground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2718",
+    "hanzi": "埋伏",
+    "pinyin": "máifú",
+    "meaning": {
+      "vi": "mai phục; phục kích",
+      "en": "to ambush; to lie in wait; ambush"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "侦察员早就发现前面有敌人埋伏。",
+      "pinyin": "Zhēncháyuán zǎo jiù fāxiàn qiánmiàn yǒu dírén máifú.",
+      "meaning": {
+        "vi": "Trinh sát đã sớm phát hiện phía trước có địch mai phục.",
+        "en": "The scout had already discovered an enemy ambush ahead."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2719",
+    "hanzi": "脉络",
+    "pinyin": "màiluò",
+    "meaning": {
+      "vi": "mạch lạc; trình tự, đường dây",
+      "en": "veins; thread of thought; logical sequence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写长篇文章之前，最好先理清脉络。",
+      "pinyin": "Xiě chángpiān wénzhāng zhīqián, zuìhǎo xiān lǐqīng màiluò.",
+      "meaning": {
+        "vi": "Trước khi viết bài dài, tốt nhất nên sắp xếp rõ mạch lạc trước.",
+        "en": "Before writing a long article, it is best to sort out the structure first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2720",
+    "hanzi": "埋没",
+    "pinyin": "máimò",
+    "meaning": {
+      "vi": "vùi lấp; làm lu mờ tài năng",
+      "en": "to bury; to stifle (talent); to obscure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只要你继续努力，才华就不会被埋没。",
+      "pinyin": "Zhǐyào nǐ jìxù nǔlì, cáihuá jiù bú huì bèi máimò.",
+      "meaning": {
+        "vi": "Chỉ cần bạn tiếp tục nỗ lực, tài năng sẽ không bị vùi lấp.",
+        "en": "As long as you keep working hard, your talent will not go unrecognized."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2721",
+    "hanzi": "埋头苦干",
+    "pinyin": "máitóu-kǔgàn",
+    "meaning": {
+      "vi": "cắm đầu làm việc vất vả; miệt mài làm việc",
+      "en": "to immerse oneself in hard work"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "团队成员埋头苦干了半年，终于完成了项目。",
+      "pinyin": "Tuánduì chéngyuán máitóu-kǔgàn le bànnián, zhōngyú wánchéng le xiàngmù.",
+      "meaning": {
+        "vi": "Các thành viên trong nhóm đã miệt mài làm việc suốt nửa năm và cuối cùng cũng hoàn thành dự án.",
+        "en": "The team members worked tirelessly for half a year and finally completed the project."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2722",
+    "hanzi": "埋葬",
+    "pinyin": "máizàng",
+    "meaning": {
+      "vi": "chôn cất; chôn vùi",
+      "en": "to bury"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部小说讲述了一段被时间埋葬的往事。",
+      "pinyin": "Zhè bù xiǎoshuō jiǎngshù le yí duàn bèi shíjiān máizàng de wǎngshì.",
+      "meaning": {
+        "vi": "Cuốn tiểu thuyết này kể về một câu chuyện xưa đã bị thời gian chôn vùi.",
+        "en": "This novel tells a past story buried by time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2723",
+    "hanzi": "麻将",
+    "pinyin": "májiàng",
+    "meaning": {
+      "vi": "mạt chược",
+      "en": "mahjong"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "外婆周末喜欢约邻居一起打麻将。",
+      "pinyin": "Wàipó zhōumò xǐhuan yuē línjū yìqǐ dǎ májiàng.",
+      "meaning": {
+        "vi": "Cuối tuần bà ngoại thích rủ hàng xóm chơi mạt chược cùng.",
+        "en": "Grandma likes inviting neighbors over to play mahjong on weekends."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2724",
+    "hanzi": "麻辣",
+    "pinyin": "málà",
+    "meaning": {
+      "vi": "tê cay (vị hoa tiêu và ớt)",
+      "en": "numbing and spicy (Sichuan flavor)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家川菜馆的麻辣火锅特别地道。",
+      "pinyin": "Zhè jiā Chuāncàiguǎn de málà huǒguō tèbié dìdao.",
+      "meaning": {
+        "vi": "Lẩu tê cay của quán ăn Tứ Xuyên này đặc biệt chuẩn vị.",
+        "en": "The numbing spicy hotpot at this Sichuan restaurant is especially authentic."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2725",
+    "hanzi": "马力",
+    "pinyin": "mǎlì",
+    "meaning": {
+      "vi": "mã lực (đơn vị công suất)",
+      "en": "horsepower"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这台新机器的马力比旧型号大了不少。",
+      "pinyin": "Zhè tái xīn jīqì de mǎlì bǐ jiù xínghào dà le bùshǎo.",
+      "meaning": {
+        "vi": "Mã lực của chiếc máy mới này lớn hơn mẫu cũ khá nhiều.",
+        "en": "This new machine has much greater horsepower than the old model."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2726",
+    "hanzi": "麻木",
+    "pinyin": "mámù",
+    "meaning": {
+      "vi": "tê dại; đờ đẫn, vô cảm",
+      "en": "numb; insensitive; apathetic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气太冷，我的手指冻得有点儿麻木了。",
+      "pinyin": "Tiānqì tài lěng, wǒ de shǒuzhǐ dòng de yǒudiǎnr mámù le.",
+      "meaning": {
+        "vi": "Trời lạnh quá, các ngón tay tôi lạnh cóng đến hơi tê dại rồi.",
+        "en": "It is so cold that my fingers have gone slightly numb."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2727",
+    "hanzi": "瞒",
+    "pinyin": "mán",
+    "meaning": {
+      "vi": "giấu giếm; che giấu sự thật",
+      "en": "to conceal; to hide the truth from"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你不用瞒着我，其实我已经猜到了。",
+      "pinyin": "Nǐ búyòng mánzhe wǒ, qíshí wǒ yǐjīng cāidào le.",
+      "meaning": {
+        "vi": "Bạn không cần giấu tôi đâu, thực ra tôi đã đoán ra rồi.",
+        "en": "You don't need to keep it from me; I already guessed it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2728",
+    "hanzi": "漫",
+    "pinyin": "màn",
+    "meaning": {
+      "vi": "tràn ra, tràn ngập; không giới hạn",
+      "en": "to overflow; to spill over; unrestrained"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "浴室的水没关好，水都漫到门外了。",
+      "pinyin": "Yùshì de shuǐ méi guānhǎo, shuǐ dōu màn dào ménwài le.",
+      "meaning": {
+        "vi": "Nước trong phòng tắm chưa khóa kỹ, nước tràn cả ra ngoài cửa rồi.",
+        "en": "The bathroom faucet wasn't turned off properly, and water overflowed out the door."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2729",
+    "hanzi": "忙活",
+    "pinyin": "mánghuo",
+    "meaning": {
+      "vi": "bận rộn lo việc; làm việc không ngơi tay",
+      "en": "to be busy doing things; to bustle about"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了准备晚宴，妈妈在厨房忙活了一整天。",
+      "pinyin": "Wèile zhǔnbèi wǎnyàn, māma zài chúfáng mánghuo le yìzhěngtiān.",
+      "meaning": {
+        "vi": "Để chuẩn bị bữa tiệc tối, mẹ đã bận rộn trong bếp suốt cả ngày.",
+        "en": "To prepare the dinner party, Mom bustled around in the kitchen all day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2730",
+    "hanzi": "忙乱",
+    "pinyin": "mángluàn",
+    "meaning": {
+      "vi": "bối rối, rối loạn vì bận rộn",
+      "en": "rushed and chaotic; hectic; flustered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "客人突然提前到了，家里一阵忙乱。",
+      "pinyin": "Kèrén tūrán tíqián dào le, jiālǐ yí zhèn mángluàn.",
+      "meaning": {
+        "vi": "Khách đột nhiên đến sớm, cả nhà cuống cuồng bận rộn lên.",
+        "en": "The guests suddenly arrived early, throwing the house into a hectic rush."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2731",
+    "hanzi": "茫茫",
+    "pinyin": "mángmáng",
+    "meaning": {
+      "vi": "mênh mông; bát ngát, bao la",
+      "en": "vast and boundless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在茫茫人海中找到彼此真不容易。",
+      "pinyin": "Wǒmen zài mángmáng rénhǎi zhōng zhǎodào bǐcǐ zhēn bù róngyì.",
+      "meaning": {
+        "vi": "Thật không dễ gì chúng ta tìm thấy nhau giữa biển người mênh mông.",
+        "en": "It wasn't easy for us to find each other in the vast sea of people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2732",
+    "hanzi": "盲目",
+    "pinyin": "mángmù",
+    "meaning": {
+      "vi": "mù quáng; thiếu suy xét",
+      "en": "blind; unthinking; reckless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "投资之前要做调查，不能盲目跟风。",
+      "pinyin": "Tóuzī zhīqián yào zuò diàochá, bùnéng mángmù gēnfēng.",
+      "meaning": {
+        "vi": "Trước khi đầu tư cần phải tìm hiểu kỹ, không thể mù quáng chạy theo trào lưu.",
+        "en": "You need to do research before investing rather than blindly following the crowd."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2733",
+    "hanzi": "茫然",
+    "pinyin": "mángrán",
+    "meaning": {
+      "vi": "mơ hồ; bàng hoàng, ngơ ngác",
+      "en": "at a loss; bewildered; blank"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个意外消息，他一脸茫然地站在原地。",
+      "pinyin": "Tīngdào zhège yìwài xiāoxi, tā yìliǎn mángrán de zhàn zài yuándì.",
+      "meaning": {
+        "vi": "Nghe tin bất ngờ này, anh ấy đứng chôn chân với vẻ mặt ngơ ngác.",
+        "en": "Hearing the unexpected news, he stood there with a blank, bewildered look."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2734",
+    "hanzi": "满怀",
+    "pinyin": "mǎnhuái",
+    "meaning": {
+      "vi": "tràn đầy (tâm trạng, tình cảm); ôm ấp đầy",
+      "en": "filled with (hope, gratitude, etc.); full of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "毕业生们满怀希望地踏上了新的旅程。",
+      "pinyin": "Bìyèshēngmen mǎnhuái xīwàng de tàshàng le xīn de lǚchéng.",
+      "meaning": {
+        "vi": "Các sinh viên tốt nghiệp mang đầy hy vọng bước vào hành trình mới.",
+        "en": "The graduates embarked on a new journey full of hope."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2735",
+    "hanzi": "慢性",
+    "pinyin": "mànxìng",
+    "meaning": {
+      "vi": "mãn tính",
+      "en": "chronic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种慢性病需要长期按时吃药。",
+      "pinyin": "Zhè zhǒng mànxìngbìng xūyào chángqī ànshí chīyào.",
+      "meaning": {
+        "vi": "Căn bệnh mãn tính này cần uống thuốc đúng giờ trong thời gian dài.",
+        "en": "This chronic disease requires taking medicine on time over the long term."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2736",
+    "hanzi": "蔓延",
+    "pinyin": "mànyán",
+    "meaning": {
+      "vi": "lan rộng; lan tràn",
+      "en": "to spread; to extend"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "消防员很快控制住了火势的蔓延。",
+      "pinyin": "Xiāofángyuán hěn kuài kòngzhì zhù le huǒshì de mànyán.",
+      "meaning": {
+        "vi": "Lính cứu hỏa nhanh chóng khống chế được đám cháy không cho lan rộng.",
+        "en": "Firefighters quickly brought the spread of the fire under control."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2737",
+    "hanzi": "漫游",
+    "pinyin": "mànyóu",
+    "meaning": {
+      "vi": "du ngoạn; dạo chơi; chuyển vùng (mạng)",
+      "en": "to roam; to wander; roaming"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他从小就梦想有一天能去太空漫游。",
+      "pinyin": "Tā cóngxiǎo jiù mèngxiǎng yǒu yìtiān néng qù tàikōng mànyóu.",
+      "meaning": {
+        "vi": "Từ nhỏ anh ấy đã mơ ước một ngày nào đó được du ngoạn ngoài không gian.",
+        "en": "Since childhood, he has dreamed of traveling through space one day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2738",
+    "hanzi": "埋怨",
+    "pinyin": "mányuàn",
+    "meaning": {
+      "vi": "oán trách; phàn nàn",
+      "en": "to complain; to blame"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到困难应该想办法，不要总是埋怨别人。",
+      "pinyin": "Yùdào kùnnan yīnggāi xiǎng bànfǎ, búyào zǒngshì mányuàn biérén.",
+      "meaning": {
+        "vi": "Gặp khó khăn nên tìm cách giải quyết, đừng lúc nào cũng oán trách người khác.",
+        "en": "When facing difficulties, find a solution instead of always blaming others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2739",
+    "hanzi": "冒充",
+    "pinyin": "màochōng",
+    "meaning": {
+      "vi": "mạo danh; giả mạo, giả làm",
+      "en": "to impersonate; to pretend to be; to pass off as"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近有人冒充客服人员打电话骗钱。",
+      "pinyin": "Zuìjìn yǒu rén màochōng kèfú rényuán dǎ diànhuà piànqián.",
+      "meaning": {
+        "vi": "Gần đây có người mạo danh nhân viên chăm sóc khách hàng gọi điện lừa tiền.",
+        "en": "Recently, someone impersonated customer service staff to scam people by phone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2740",
+    "hanzi": "冒犯",
+    "pinyin": "màofàn",
+    "meaning": {
+      "vi": "xúc phạm; mạo phạm",
+      "en": "to offend; to affront"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚才的话如果冒犯了您，请多原谅。",
+      "pinyin": "Gāngcái de huà rúguǒ màofàn le nín, qǐng duō yuánliàng.",
+      "meaning": {
+        "vi": "Nếu lời nói vừa rồi có mạo phạm đến ngài, xin thứ lỗi.",
+        "en": "If what I just said offended you, please forgive me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2741",
+    "hanzi": "冒昧",
+    "pinyin": "màomèi",
+    "meaning": {
+      "vi": "mạo muội; đường đột",
+      "en": "presumptuous; bold; taking the liberty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冒昧打扰一下，请问会议室在几楼？",
+      "pinyin": "Màomèi dǎrǎo yíxià, qǐngwèn huìyìshì zài jǐ lóu?",
+      "meaning": {
+        "vi": "Xin mạo muội làm phiền một chút, cho hỏi phòng họp ở tầng mấy ạ?",
+        "en": "Excuse me for bothering you, could you tell me which floor the meeting room is on?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_2742",
+    "hanzi": "茂密",
+    "pinyin": "màomì",
+    "meaning": {
+      "vi": "rậm rạp; dày đặc (cây cối)",
+      "en": "dense; thick (of vegetation)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座山上有大片茂密的原始森林。",
+      "pinyin": "Zhè zuò shānshang yǒu dàpiàn màomì de yuánshǐ sēnlín.",
+      "meaning": {
+        "vi": "Trên ngọn núi này có những mảng lớn rừng nguyên sinh rậm rạp.",
+        "en": "There are large stretches of dense primeval forest on this mountain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2743",
+    "hanzi": "茂盛",
+    "pinyin": "màoshèng",
+    "meaning": {
+      "vi": "tươi tốt; xum xuê, phát triển mạnh",
+      "en": "lush; flourishing; exuberant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夏天雨水充足，院子里的花草长得十分茂盛。",
+      "pinyin": "Xiàtiān yǔshuǐ chōngzú, yuànzi lǐ de huācǎo zhǎng de shífēn màoshèng.",
+      "meaning": {
+        "vi": "Mùa hè mưa nhiều, hoa cỏ trong sân mọc vô cùng tươi tốt.",
+        "en": "With plenty of rain in summer, the flowers and grass in the yard grow very lushly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2744",
+    "hanzi": "矛头",
+    "pinyin": "máotóu",
+    "meaning": {
+      "vi": "mũi nhọn; mũi giáo; mục tiêu công kích",
+      "en": "spearhead; target of criticism or attack"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在会上把矛头直接对准了管理漏洞。",
+      "pinyin": "Tā zài huì shang bǎ máotóu zhíjiē duìzhǔn le guǎnlǐ lòudòng.",
+      "meaning": {
+        "vi": "Trong cuộc họp, anh ấy hướng thẳng mũi nhọn phê bình vào các lỗ hổng quản lý.",
+        "en": "At the meeting, he aimed his criticism directly at the management loopholes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2745",
+    "hanzi": "马桶",
+    "pinyin": "mǎtǒng",
+    "meaning": {
+      "vi": "bồn cầu",
+      "en": "toilet; toilet bowl"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "卫生间的马桶堵了，得叫维修师傅来修。",
+      "pinyin": "Wèishēngjiān de mǎtǒng dǔ le, děi jiào wéixiū shīfu lái xiū.",
+      "meaning": {
+        "vi": "Bồn cầu trong nhà vệ sinh bị tắc rồi, phải gọi thợ đến sửa.",
+        "en": "The toilet in the bathroom is clogged; we need to call a repairman."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2746",
+    "hanzi": "麻醉",
+    "pinyin": "mázuì",
+    "meaning": {
+      "vi": "gây mê; gây tê; mê hoặc",
+      "en": "to anesthetize; anesthesia; to numb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "手术前，医生先对病人进行了局部麻醉。",
+      "pinyin": "Shǒushù qián, yīshēng xiān duì bìngrén jìnxíng le júbù mázuì.",
+      "meaning": {
+        "vi": "Trước khi phẫu thuật, bác sĩ tiến hành gây tê cục bộ cho bệnh nhân trước.",
+        "en": "Before the surgery, the doctor first gave the patient local anesthesia."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2747",
+    "hanzi": "枚",
+    "pinyin": "méi",
+    "meaning": {
+      "vi": "chiếc; cái; đồng; quả (lượng từ cho vật nhỏ, huy chương, đồng xu...)",
+      "en": "measure word for coins, stamps, medals, missiles, etc."
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我在口袋里找到了一枚旧硬币。",
+      "pinyin": "Wǒ zài kǒudài lǐ zhǎodào le yì méi jiù yìngbì.",
+      "meaning": {
+        "vi": "Tôi tìm thấy một đồng xu cũ trong túi áo.",
+        "en": "I found an old coin in my pocket."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2748",
+    "hanzi": "美德",
+    "pinyin": "měidé",
+    "meaning": {
+      "vi": "mỹ đức; đức tính tốt đẹp",
+      "en": "virtue; moral excellence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "尊老爱幼是中华民族的传统美德。",
+      "pinyin": "Zūnlǎo-àiyòu shì Zhōnghuá mínzú de chuántǒng měidé.",
+      "meaning": {
+        "vi": "Kính già yêu trẻ là đức tính tốt đẹp truyền thống của dân tộc Trung Hoa.",
+        "en": "Respecting the elderly and loving the young is a traditional Chinese virtue."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2749",
+    "hanzi": "美化",
+    "pinyin": "měihuà",
+    "meaning": {
+      "vi": "làm đẹp; tô điểm; tô hồng",
+      "en": "to beautify; to embellish; to glorify"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "志愿者们周末在社区种树，美化环境。",
+      "pinyin": "Zhìyuànzhěmen zhōumò zài shèqū zhòngshù, měihuà huánjìng.",
+      "meaning": {
+        "vi": "Cuối tuần các tình nguyện viên trồng cây trong khu dân cư để làm đẹp môi trường.",
+        "en": "Volunteers planted trees in the community over the weekend to beautify the environment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2750",
+    "hanzi": "媒介",
+    "pinyin": "méijiè",
+    "meaning": {
+      "vi": "môi giới; phương tiện trung gian; phương tiện truyền thông",
+      "en": "medium; intermediary; vehicle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "互联网已经成为现代人交流的重要媒介。",
+      "pinyin": "Hùliánwǎng yǐjīng chéngwéi xiàndàirén jiāoliú de zhòngyào méijiè.",
+      "meaning": {
+        "vi": "Internet đã trở thành phương tiện giao tiếp quan trọng của người hiện đại.",
+        "en": "The internet has become an important medium for modern communication."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_5501",
+    "hanzi": "滋生",
+    "pinyin": "zīshēng",
+    "meaning": {
+      "vi": "nảy sinh; sinh sôi (thường mang nghĩa xấu)",
+      "en": "to breed; to multiply; to spawn (often negative)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "潮湿的地方容易滋生细菌。",
+      "pinyin": "Cháoshī de dìfang róngyì zīshēng xìjūn.",
+      "meaning": {
+        "vi": "Nơi ẩm ướt rất dễ sinh sôi vi khuẩn.",
+        "en": "Damp places easily breed bacteria."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5502",
+    "hanzi": "自始至终",
+    "pinyin": "zìshǐ-zhìzhōng",
+    "meaning": {
+      "vi": "từ đầu đến cuối",
+      "en": "from start to finish; from beginning to end"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他自始至终都很支持我。",
+      "pinyin": "Tā zìshǐ-zhìzhōng dōu hěn zhīchí wǒ.",
+      "meaning": {
+        "vi": "Anh ấy từ đầu đến cuối đều rất ủng hộ tôi.",
+        "en": "He has supported me strongly from start to finish."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5503",
+    "hanzi": "自首",
+    "pinyin": "zìshǒu",
+    "meaning": {
+      "vi": "đầu thú; tự thú",
+      "en": "to turn oneself in; to surrender to the police"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "犯人昨天去警察局自首了。",
+      "pinyin": "Fànrén zuótiān qù jǐngchájú zìshǒu le.",
+      "meaning": {
+        "vi": "Hôm qua phạm nhân đã đến đồn cảnh sát đầu thú.",
+        "en": "The criminal went to the police station to turn himself in yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5504",
+    "hanzi": "自私",
+    "pinyin": "zìsī",
+    "meaning": {
+      "vi": "ích kỷ",
+      "en": "selfish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他太自私了，从不考虑别人。",
+      "pinyin": "Tā tài zìsī le, cóngbù kǎolǜ biérén.",
+      "meaning": {
+        "vi": "Anh ta ích kỷ quá, chẳng bao giờ nghĩ cho người khác.",
+        "en": "He is too selfish and never thinks of others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5505",
+    "hanzi": "子孙",
+    "pinyin": "zǐsūn",
+    "meaning": {
+      "vi": "con cháu; hậu duệ",
+      "en": "descendants; offspring; children and grandchildren"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保护环境可以造福子孙后代。",
+      "pinyin": "Bǎohù huánjìng kěyǐ zàofú zǐsūn hòudài.",
+      "meaning": {
+        "vi": "Bảo vệ môi trường có thể mang lại phúc lợi cho con cháu đời sau.",
+        "en": "Protecting the environment benefits future generations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5506",
+    "hanzi": "姿态",
+    "pinyin": "zītài",
+    "meaning": {
+      "vi": "tư thế; thái độ; lập trường",
+      "en": "posture; stance; attitude"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在谈判中保持了强硬的姿态。",
+      "pinyin": "Tā zài tánpàn zhōng bǎochí le qiángyìng de zītài.",
+      "meaning": {
+        "vi": "Trong cuộc đàm phán, anh ấy giữ thái độ cứng rắn.",
+        "en": "He maintained a tough stance during the negotiations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5507",
+    "hanzi": "字体",
+    "pinyin": "zìtǐ",
+    "meaning": {
+      "vi": "phông chữ; kiểu chữ",
+      "en": "font; typeface; calligraphic style"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我想换一个好看的字体。",
+      "pinyin": "Wǒ xiǎng huàn yí gè hǎokàn de zìtǐ.",
+      "meaning": {
+        "vi": "Tôi muốn đổi sang một phông chữ đẹp.",
+        "en": "I want to switch to a nice-looking font."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5508",
+    "hanzi": "自卫",
+    "pinyin": "zìwèi",
+    "meaning": {
+      "vi": "tự vệ",
+      "en": "to defend oneself; self-defense"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他这样做只是为了自卫。",
+      "pinyin": "Tā zhèyàng zuò zhǐshì wèile zìwèi.",
+      "meaning": {
+        "vi": "Anh ấy làm vậy chỉ để tự vệ.",
+        "en": "He only did that in self-defense."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5509",
+    "hanzi": "滋味",
+    "pinyin": "zīwèi",
+    "meaning": {
+      "vi": "hương vị; cảm giác",
+      "en": "flavor; taste; feeling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个消息，我心里不是滋味。",
+      "pinyin": "Tīngdào zhège xiāoxi, wǒ xīnli bú shì zīwèi.",
+      "meaning": {
+        "vi": "Nghe tin này, trong lòng tôi thấy khó chịu.",
+        "en": "Hearing this news left a bad feeling in my heart."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5510",
+    "hanzi": "自相矛盾",
+    "pinyin": "zìxiāng-máodùn",
+    "meaning": {
+      "vi": "tự mâu thuẫn",
+      "en": "self-contradictory; to contradict oneself"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你说的话前后自相矛盾。",
+      "pinyin": "Nǐ shuō de huà qiánhòu zìxiāng-máodùn.",
+      "meaning": {
+        "vi": "Lời bạn nói trước sau tự mâu thuẫn.",
+        "en": "What you said is self-contradictory."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5511",
+    "hanzi": "自行",
+    "pinyin": "zìxíng",
+    "meaning": {
+      "vi": "tự mình; tự động làm",
+      "en": "by oneself; on one's own; voluntarily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请大家自行前往会议室。",
+      "pinyin": "Qǐng dàjiā zìxíng qiánwǎng huìyìshì.",
+      "meaning": {
+        "vi": "Xin mời mọi người tự di chuyển đến phòng họp.",
+        "en": "Please go to the conference room on your own."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5512",
+    "hanzi": "资讯",
+    "pinyin": "zīxùn",
+    "meaning": {
+      "vi": "thông tin; tin tức",
+      "en": "information; news"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我每天都在网上看最新资讯。",
+      "pinyin": "Wǒ měitiān dōu zài wǎngshang kàn zuìxīn zīxùn.",
+      "meaning": {
+        "vi": "Ngày nào tôi cũng xem thông tin mới nhất trên mạng.",
+        "en": "I read the latest news online every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5513",
+    "hanzi": "字眼",
+    "pinyin": "zìyǎn",
+    "meaning": {
+      "vi": "từ ngữ; câu chữ (dùng trong câu)",
+      "en": "wording; choice of words; term"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "说话时要注意字眼，别伤人。",
+      "pinyin": "Shuōhuà shí yào zhùyì zìyǎn, bié shāng rén.",
+      "meaning": {
+        "vi": "Khi nói chuyện cần chú ý từ ngữ, đừng làm tổn thương người khác.",
+        "en": "Watch your wording when you speak so you don't hurt others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5514",
+    "hanzi": "自以为是",
+    "pinyin": "zìyǐwéishì",
+    "meaning": {
+      "vi": "tự cho mình đúng; cố chấp",
+      "en": "opinionated; self-righteous; to think one is always right"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做人千万不要太自以为是。",
+      "pinyin": "Zuòrén qiānwàn bú yào tài zìyǐwéishì.",
+      "meaning": {
+        "vi": "Làm người tuyệt đối đừng quá tự cho mình là đúng.",
+        "en": "Never be too self-righteous in life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5515",
+    "hanzi": "自在",
+    "pinyin": "zìzai",
+    "meaning": {
+      "vi": "thoải mái; tự do",
+      "en": "comfortable; at ease; carefree"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "退休以后，她过得很自在。",
+      "pinyin": "Tuìxiū yǐhòu, tā guò de hěn zìzai.",
+      "meaning": {
+        "vi": "Sau khi nghỉ hưu, bà ấy sống rất thoải mái.",
+        "en": "After retiring, she lives a very carefree life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5516",
+    "hanzi": "自责",
+    "pinyin": "zìzé",
+    "meaning": {
+      "vi": "tự trách; tự trách mình",
+      "en": "to blame oneself; to feel guilty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "事情已经过去了，你不必太自责。",
+      "pinyin": "Shìqing yǐjīng guòqù le, nǐ búbì tài zìzé.",
+      "meaning": {
+        "vi": "Chuyện đã qua rồi, bạn không cần quá tự trách mình đâu.",
+        "en": "It's already in the past; you don't need to blame yourself so much."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5517",
+    "hanzi": "资质",
+    "pinyin": "zīzhì",
+    "meaning": {
+      "vi": "tư chất; tố chất",
+      "en": "aptitude; natural talent; qualifications"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个孩子在音乐方面很有资质。",
+      "pinyin": "Zhège háizi zài yīnyuè fāngmiàn hěn yǒu zīzhì.",
+      "meaning": {
+        "vi": "Đứa trẻ này rất có tố chất về âm nhạc.",
+        "en": "This child has great aptitude for music."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5518",
+    "hanzi": "自治区",
+    "pinyin": "zìzhìqū",
+    "meaning": {
+      "vi": "khu tự trị",
+      "en": "autonomous region"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中国有五个少数民族自治区。",
+      "pinyin": "Zhōngguó yǒu wǔ gè shǎoshù mínzú zìzhìqū.",
+      "meaning": {
+        "vi": "Trung Quốc có năm khu tự trị dân tộc thiểu số.",
+        "en": "China has five ethnic autonomous regions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5519",
+    "hanzi": "自主",
+    "pinyin": "zìzhǔ",
+    "meaning": {
+      "vi": "tự chủ; tự quyết",
+      "en": "independent; autonomous; to decide for oneself"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大学生需要培养自主学习的能力。",
+      "pinyin": "Dàxuéshēng xūyào péiyǎng zìzhǔ xuéxí de nénglì.",
+      "meaning": {
+        "vi": "Sinh viên đại học cần rèn luyện khả năng tự học.",
+        "en": "College students need to develop the ability to study independently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5520",
+    "hanzi": "资助",
+    "pinyin": "zīzhù",
+    "meaning": {
+      "vi": "tài trợ; hỗ trợ tài chính",
+      "en": "to subsidize; to sponsor; to provide financial aid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家公司每年都资助贫困学生。",
+      "pinyin": "Zhè jiā gōngsī měinián dōu zīzhù pínkùn xuésheng.",
+      "meaning": {
+        "vi": "Công ty này mỗi năm đều tài trợ cho học sinh nghèo.",
+        "en": "This company financially supports underprivileged students every year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5521",
+    "hanzi": "自尊",
+    "pinyin": "zìzūn",
+    "meaning": {
+      "vi": "tự trọng",
+      "en": "self-respect; self-esteem; dignity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "批评别人时要注意保护对方的自尊。",
+      "pinyin": "Pīpíng biérén shí yào zhùyì bǎohù duìfāng de zìzūn.",
+      "meaning": {
+        "vi": "Khi phê bình người khác cần chú ý bảo vệ lòng tự trọng của đối phương.",
+        "en": "When criticizing others, be careful to protect their self-esteem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5522",
+    "hanzi": "宗",
+    "pinyin": "zōng",
+    "meaning": {
+      "vi": "vụ (lượng từ cho vụ án, giao dịch, sự việc)",
+      "en": "measure word for cases, transactions, or matters"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方昨天破获了一宗重要案件。",
+      "pinyin": "Jǐngfāng zuótiān pòhuò le yì zōng zhòngyào ànjiàn.",
+      "meaning": {
+        "vi": "Hôm qua cảnh sát đã phá được một vụ án quan trọng.",
+        "en": "Police cracked an important case yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5523",
+    "hanzi": "总额",
+    "pinyin": "zǒng'é",
+    "meaning": {
+      "vi": "tổng số tiền; tổng mức",
+      "en": "total amount; grand total"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年的销售总额比去年增加了。",
+      "pinyin": "Jīnnián de xiāoshòu zǒng'é bǐ qùnián zēngjiā le.",
+      "meaning": {
+        "vi": "Tổng doanh thu năm nay đã tăng so với năm ngoái.",
+        "en": "Total sales this year increased compared with last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5524",
+    "hanzi": "总而言之",
+    "pinyin": "zǒng'éryánzhī",
+    "meaning": {
+      "vi": "tóm lại; nói chung",
+      "en": "in short; in a word; to sum up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "总而言之，我们必须按时完成任务。",
+      "pinyin": "Zǒng'éryánzhī, wǒmen bìxū ànshí wánchéng rènwu.",
+      "meaning": {
+        "vi": "Tóm lại, chúng ta nhất định phải hoàn thành nhiệm vụ đúng hạn.",
+        "en": "In short, we must finish the task on time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5525",
+    "hanzi": "纵观",
+    "pinyin": "zòngguān",
+    "meaning": {
+      "vi": "nhìn tổng thể; xét toàn cục",
+      "en": "to take a broad view of; to survey"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "纵观历史，科技推动了社会进步。",
+      "pinyin": "Zòngguān lìshǐ, kējì tuīdòng le shèhuì jìnbù.",
+      "meaning": {
+        "vi": "Nhìn lại toàn bộ lịch sử, khoa học công nghệ đã thúc đẩy sự tiến bộ của xã hội.",
+        "en": "Looking across history, science and technology have driven social progress."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5526",
+    "hanzi": "总和",
+    "pinyin": "zǒnghé",
+    "meaning": {
+      "vi": "tổng cộng; tổng số",
+      "en": "sum; total"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两个数字的总和是一百。",
+      "pinyin": "Zhè liǎng gè shùzì de zǒnghé shì yìbǎi.",
+      "meaning": {
+        "vi": "Tổng của hai con số này là một trăm.",
+        "en": "The sum of these two numbers is one hundred."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5527",
+    "hanzi": "纵横",
+    "pinyin": "zònghéng",
+    "meaning": {
+      "vi": "dọc ngang; tung hoành",
+      "en": "lengthwise and crosswise; crisscrossing; to roam freely"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市里河道纵横，风景很美。",
+      "pinyin": "Zhè zuò chéngshì lǐ hédào zònghéng, fēngjǐng hěn měi.",
+      "meaning": {
+        "vi": "Trong thành phố này sông ngòi chằng chịt, phong cảnh rất đẹp.",
+        "en": "Canals crisscross this city, and the scenery is beautiful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5528",
+    "hanzi": "踪迹",
+    "pinyin": "zōngjì",
+    "meaning": {
+      "vi": "dấu vết; tung tích",
+      "en": "trace; track; whereabouts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大雪很快盖住了他的踪迹。",
+      "pinyin": "Dàxuě hěn kuài gàizhù le tā de zōngjì.",
+      "meaning": {
+        "vi": "Tuyết lớn nhanh chóng phủ kín dấu vết của anh ấy.",
+        "en": "Heavy snow quickly covered his tracks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5529",
+    "hanzi": "宗教",
+    "pinyin": "zōngjiào",
+    "meaning": {
+      "vi": "tôn giáo",
+      "en": "religion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们应该尊重不同的宗教信仰。",
+      "pinyin": "Wǒmen yīnggāi zūnzhòng bùtóng de zōngjiào xìnyǎng.",
+      "meaning": {
+        "vi": "Chúng ta nên tôn trọng các tín ngưỡng tôn giáo khác nhau.",
+        "en": "We should respect different religious beliefs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5530",
+    "hanzi": "纵然",
+    "pinyin": "zòngrán",
+    "meaning": {
+      "vi": "dù cho; cho dù",
+      "en": "even if; even though"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "纵然下大雨，比赛也会照常进行。",
+      "pinyin": "Zòngrán xià dàyǔ, bǐsài yě huì zhàocháng jìnxíng.",
+      "meaning": {
+        "vi": "Dù cho trời mưa to, trận đấu vẫn sẽ diễn ra như thường lệ.",
+        "en": "Even if it rains heavily, the match will still go ahead as scheduled."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5531",
+    "hanzi": "纵容",
+    "pinyin": "zòngróng",
+    "meaning": {
+      "vi": "dung túng",
+      "en": "to indulge; to connive at; to tolerate (wrongdoing)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "父母不能一味纵容孩子的错误。",
+      "pinyin": "Fùmǔ bù néng yíwèi zòngróng háizi de cuòwù.",
+      "meaning": {
+        "vi": "Cha mẹ không thể cứ mù quáng dung túng lỗi lầm của con cái.",
+        "en": "Parents must not blindly tolerate their children's mistakes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5532",
+    "hanzi": "纵深",
+    "pinyin": "zòngshēn",
+    "meaning": {
+      "vi": "chiều sâu",
+      "en": "depth (especially strategic or spatial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家店虽然门面小，但纵深很长。",
+      "pinyin": "Zhè jiā diàn suīrán ménmiàn xiǎo, dàn zòngshēn hěn cháng.",
+      "meaning": {
+        "vi": "Cửa hàng này tuy mặt tiền nhỏ nhưng chiều sâu rất dài.",
+        "en": "Although this shop has a small storefront, it goes very deep inside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5533",
+    "hanzi": "综艺",
+    "pinyin": "zōngyì",
+    "meaning": {
+      "vi": "chương trình giải trí tổng hợp",
+      "en": "variety show; general entertainment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我周末喜欢和家人一起看综艺节目。",
+      "pinyin": "Wǒ zhōumò xǐhuan hé jiārén yìqǐ kàn zōngyì jiémù.",
+      "meaning": {
+        "vi": "Cuối tuần tôi thích xem chương trình giải trí tổng hợp cùng gia đình.",
+        "en": "On weekends I like watching variety shows with my family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5534",
+    "hanzi": "宗旨",
+    "pinyin": "zōngzhǐ",
+    "meaning": {
+      "vi": "tôn chỉ; mục đích chủ đạo",
+      "en": "aim; purpose; guiding principle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们的服务宗旨是顾客第一。",
+      "pinyin": "Wǒmen de fúwù zōngzhǐ shì gùkè dì-yī.",
+      "meaning": {
+        "vi": "Tôn chỉ phục vụ của chúng tôi là khách hàng là trên hết.",
+        "en": "Our service principle is putting the customer first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5535",
+    "hanzi": "揍",
+    "pinyin": "zòu",
+    "meaning": {
+      "vi": "đánh (thô, khẩu ngữ)",
+      "en": "to beat up; to hit (colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你再敢骗我，我就揍你一顿。",
+      "pinyin": "Nǐ zài gǎn piàn wǒ, wǒ jiù zòu nǐ yí dùn.",
+      "meaning": {
+        "vi": "Cậu còn dám lừa tôi nữa thì tôi đánh cho một trận đấy.",
+        "en": "If you dare lie to me again, I'll beat you up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5536",
+    "hanzi": "走过场",
+    "pinyin": "zǒuguòchǎng",
+    "meaning": {
+      "vi": "làm cho có lệ; làm hình thức",
+      "en": "to go through the motions; to do something perfunctorily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "安全检查非常重要，绝对不能走过场。",
+      "pinyin": "Ānquán jiǎnchá fēicháng zhòngyào, juéduì bù néng zǒuguòchǎng.",
+      "meaning": {
+        "vi": "Kiểm tra an toàn rất quan trọng, tuyệt đối không được làm cho có lệ.",
+        "en": "Safety inspections are very important and must never just go through the motions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5537",
+    "hanzi": "走弯路",
+    "pinyin": "zǒuwānlù",
+    "meaning": {
+      "vi": "đi đường vòng; đi sai đường, tốn công",
+      "en": "to take a detour; to waste effort going the wrong way"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "提前做好计划可以少走弯路。",
+      "pinyin": "Tíqián zuòhǎo jìhuà kěyǐ shǎo zǒuwānlù.",
+      "meaning": {
+        "vi": "Lập kế hoạch trước có thể giúp đỡ đi đường vòng.",
+        "en": "Making a good plan in advance helps you avoid unnecessary detours."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5538",
+    "hanzi": "走漏",
+    "pinyin": "zǒulòu",
+    "meaning": {
+      "vi": "lọt ra; rò rỉ (tin tức)",
+      "en": "to leak out (news or secrets)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一定要小心，别把消息走漏出去。",
+      "pinyin": "Yídìng yào xiǎoxīn, bié bǎ xiāoxi zǒulòu chūqù.",
+      "meaning": {
+        "vi": "Nhất định phải cẩn thận, đừng để tin tức bị lộ ra ngoài.",
+        "en": "Be very careful not to let the news leak out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5539",
+    "hanzi": "走势",
+    "pinyin": "zǒushì",
+    "meaning": {
+      "vi": "xu hướng biến động (giá, thị trường)",
+      "en": "trend; trajectory (of prices or markets)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "专家正在分析今年的房价走势。",
+      "pinyin": "Zhuānjiā zhèngzài fēnxī jīnnián de fángjià zǒushì.",
+      "meaning": {
+        "vi": "Các chuyên gia đang phân tích xu hướng giá nhà năm nay.",
+        "en": "Experts are analyzing this year's housing price trend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5540",
+    "hanzi": "走私",
+    "pinyin": "zǒusī",
+    "meaning": {
+      "vi": "buôn lậu",
+      "en": "to smuggle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "海关查获了一批走私物品。",
+      "pinyin": "Hǎiguān cháhuò le yì pī zǒusī wùpǐn.",
+      "meaning": {
+        "vi": "Hải quan đã thu giữ một lô hàng buôn lậu.",
+        "en": "Customs seized a batch of smuggled goods."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5541",
+    "hanzi": "走投无路",
+    "pinyin": "zǒutóu-wúlù",
+    "meaning": {
+      "vi": "đường cùng; không còn lối thoát",
+      "en": "to have no way out; to be driven into a corner"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "欠了那么多债，他觉得自己走投无路了。",
+      "pinyin": "Qiàn le nàme duō zhài, tā juéde zìjǐ zǒutóu-wúlù le.",
+      "meaning": {
+        "vi": "Nợ nhiều như vậy, anh ấy cảm thấy mình đã rơi vào đường cùng.",
+        "en": "With so much debt, he felt he had no way out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5542",
+    "hanzi": "走向",
+    "pinyin": "zǒuxiàng",
+    "meaning": {
+      "vi": "xu hướng; hướng đi; đi tới",
+      "en": "direction; trend; to move toward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谁也说不清未来的经济走向。",
+      "pinyin": "Shéi yě shuōbuqīng wèilái de jīngjì zǒuxiàng.",
+      "meaning": {
+        "vi": "Không ai có thể nói rõ xu hướng kinh tế trong tương lai.",
+        "en": "No one can clearly predict the future direction of the economy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5543",
+    "hanzi": "奏效",
+    "pinyin": "zòuxiào",
+    "meaning": {
+      "vi": "phát huy hiệu quả; có tác dụng",
+      "en": "to take effect; to prove effective; to work"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生开的药很快就奏效了。",
+      "pinyin": "Yīshēng kāi de yào hěn kuài jiù zòuxiào le.",
+      "meaning": {
+        "vi": "Thuốc bác sĩ kê rất nhanh đã có tác dụng.",
+        "en": "The medicine the doctor prescribed quickly took effect."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5544",
+    "hanzi": "钻空子",
+    "pinyin": "zuān kòngzi",
+    "meaning": {
+      "vi": "lợi dụng kẽ hở; lách luật",
+      "en": "to exploit a loophole"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要把规则定清楚，不让人钻空子。",
+      "pinyin": "Wǒmen yào bǎ guīzé dìng qīngchu, bú ràng rén zuān kòngzi.",
+      "meaning": {
+        "vi": "Chúng ta cần quy định rõ ràng để không ai lợi dụng kẽ hở.",
+        "en": "We must set clear rules so no one can exploit loopholes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5545",
+    "hanzi": "钻石",
+    "pinyin": "zuànshí",
+    "meaning": {
+      "vi": "kim cương",
+      "en": "diamond"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他送给未婚妻一枚钻石戒指。",
+      "pinyin": "Tā sònggěi wèihūnqī yì méi zuànshí jièzhi.",
+      "meaning": {
+        "vi": "Anh ấy tặng vị hôn thê một chiếc nhẫn kim cương.",
+        "en": "He gave his fiancée a diamond ring."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5546",
+    "hanzi": "钻研",
+    "pinyin": "zuānyán",
+    "meaning": {
+      "vi": "nghiên cứu kỹ; đào sâu",
+      "en": "to study intensively; to delve into"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他每天都在实验室里钻研新技术。",
+      "pinyin": "Tā měitiān dōu zài shíyànshì lǐ zuānyán xīn jìshù.",
+      "meaning": {
+        "vi": "Ngày nào anh ấy cũng nghiên cứu sâu công nghệ mới trong phòng thí nghiệm.",
+        "en": "He delves into new technology in the lab every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5547",
+    "hanzi": "足不出户",
+    "pinyin": "zúbùchūhù",
+    "meaning": {
+      "vi": "không bước chân ra khỏi nhà",
+      "en": "without stepping out of the house; staying indoors"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现在网购很方便，足不出户就能买菜。",
+      "pinyin": "Xiànzài wǎnggòu hěn fāngbiàn, zúbùchūhù jiù néng mǎi cài.",
+      "meaning": {
+        "vi": "Bây giờ mua sắm trực tuyến rất tiện, không cần ra khỏi nhà cũng mua được rau.",
+        "en": "Online shopping is so convenient now that you can buy groceries without leaving home."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5548",
+    "hanzi": "祖传",
+    "pinyin": "zǔchuán",
+    "meaning": {
+      "vi": "gia truyền; truyền từ đời trước",
+      "en": "passed down from ancestors; family heirloom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这道菜用的是他们家的祖传秘方。",
+      "pinyin": "Zhè dào cài yòng de shì tāmen jiā de zǔchuán mìfāng.",
+      "meaning": {
+        "vi": "Món ăn này dùng công thức gia truyền của nhà họ.",
+        "en": "This dish uses their family's secret ancestral recipe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5549",
+    "hanzi": "祖父",
+    "pinyin": "zǔfù",
+    "meaning": {
+      "vi": "ông nội",
+      "en": "paternal grandfather; grandfather"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我和父母一起去看望祖父。",
+      "pinyin": "Zhōumò wǒ hé fùmǔ yìqǐ qù kànwàng zǔfù.",
+      "meaning": {
+        "vi": "Cuối tuần tôi cùng bố mẹ đi thăm ông nội.",
+        "en": "On the weekend I went with my parents to visit my paternal grandfather."
+      }
+    }
+  },
+  {
+    "id": "hsk7_5550",
+    "hanzi": "嘴唇",
+    "pinyin": "zuǐchún",
+    "meaning": {
+      "vi": "môi",
+      "en": "lips"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天天气太干，我的嘴唇裂开了。",
+      "pinyin": "Dōngtiān tiānqì tài gān, wǒ de zuǐchún lièkāi le.",
+      "meaning": {
+        "vi": "Mùa đông trời hanh khô quá, môi tôi bị nứt nẻ rồi.",
+        "en": "The weather is so dry in winter that my lips are chapped."
+      }
+    }
+  }
+]

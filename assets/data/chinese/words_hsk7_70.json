@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3451",
+    "hanzi": "弱项",
+    "pinyin": "ruòxiàng",
+    "meaning": {
+      "vi": "điểm yếu; mặt yếu",
+      "en": "weak point; weakness"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "口语一直是他学外语的弱项。",
+      "pinyin": "Kǒuyǔ yìzhí shì tā xué wàiyǔ de ruòxiàng.",
+      "meaning": {
+        "vi": "Khẩu ngữ luôn là điểm yếu khi anh ấy học ngoại ngữ.",
+        "en": "Speaking has always been his weak point in learning foreign languages."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3452",
+    "hanzi": "如期",
+    "pinyin": "rúqī",
+    "meaning": {
+      "vi": "đúng kỳ hạn; đúng hẹn",
+      "en": "on schedule; as scheduled"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过努力，工程终于如期完成了。",
+      "pinyin": "Jīngguò nǔlì, gōngchéng zhōngyú rúqī wánchéng le.",
+      "meaning": {
+        "vi": "Sau bao nỗ lực, công trình cuối cùng cũng hoàn thành đúng tiến độ.",
+        "en": "After hard work, the project was finally completed on schedule."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3453",
+    "hanzi": "入侵",
+    "pinyin": "rùqīn",
+    "meaning": {
+      "vi": "xâm nhập; xâm lược",
+      "en": "to invade; to intrude"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电脑装上防护软件，可以防止病毒入侵。",
+      "pinyin": "Diànnǎo zhuāngshàng fánghù ruǎnjiàn, kěyǐ fángzhǐ bìngdú rùqīn.",
+      "meaning": {
+        "vi": "Máy tính cài phần mềm bảo vệ có thể ngăn chặn virus xâm nhập.",
+        "en": "Installing security software on a computer helps prevent viruses from invading."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3454",
+    "hanzi": "如实",
+    "pinyin": "rúshí",
+    "meaning": {
+      "vi": "đúng sự thật; thành thật",
+      "en": "truthfully; faithfully"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请你把经过如实告诉大家。",
+      "pinyin": "Qǐng nǐ bǎ jīngguò rúshí gàosu dàjiā.",
+      "meaning": {
+        "vi": "Xin hãy kể lại đúng sự thật đầu đuôi sự việc cho mọi người nghe.",
+        "en": "Please tell everyone truthfully what happened."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3455",
+    "hanzi": "入手",
+    "pinyin": "rùshǒu",
+    "meaning": {
+      "vi": "bắt tay vào; bắt đầu từ",
+      "en": "to start with; to begin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个问题很复杂，不知该从哪里入手。",
+      "pinyin": "Zhège wèntí hěn fùzá, bù zhī gāi cóng nǎlǐ rùshǒu.",
+      "meaning": {
+        "vi": "Vấn đề này rất phức tạp, không biết nên bắt tay vào từ đâu.",
+        "en": "This problem is very complicated; I don't know where to start."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3456",
+    "hanzi": "如意",
+    "pinyin": "rúyì",
+    "meaning": {
+      "vi": "như ý; vừa ý",
+      "en": "as one wishes; satisfactory"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "祝你新的一年万事如意。",
+      "pinyin": "Zhù nǐ xīn de yì nián wànshì rúyì.",
+      "meaning": {
+        "vi": "Chúc bạn năm mới vạn sự như ý.",
+        "en": "Wishing you everything goes as you wish in the new year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3457",
+    "hanzi": "如一",
+    "pinyin": "rúyī",
+    "meaning": {
+      "vi": "như một; nhất quán",
+      "en": "consistent; unchanged"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他多年来对工作的热情始终如一。",
+      "pinyin": "Tā duōnián lái duì gōngzuò de rèqíng shǐzhōng rúyī.",
+      "meaning": {
+        "vi": "Nhiều năm qua, sự nhiệt huyết của anh ấy với công việc trước sau như một.",
+        "en": "For many years, his passion for work has remained consistently the same."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3458",
+    "hanzi": "如愿以偿",
+    "pinyin": "rúyuànyǐcháng",
+    "meaning": {
+      "vi": "toại nguyện; đạt được điều mong ước",
+      "en": "to have one's wish fulfilled"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过三年准备，她终于如愿以偿考上了大学。",
+      "pinyin": "Jīngguò sān nián zhǔnbèi, tā zhōngyú rúyuànyǐcháng kǎoshàng le dàxué.",
+      "meaning": {
+        "vi": "Sau ba năm chuẩn bị, cô ấy cuối cùng cũng toại nguyện thi đỗ đại học.",
+        "en": "After three years of preparation, she finally got her wish and entered university."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3459",
+    "hanzi": "乳制品",
+    "pinyin": "rǔzhìpǐn",
+    "meaning": {
+      "vi": "chế phẩm từ sữa; sản phẩm sữa",
+      "en": "dairy products"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他不能吃牛奶和其他乳制品。",
+      "pinyin": "Tā bù néng chī niúnǎi hé qítā rǔzhìpǐn.",
+      "meaning": {
+        "vi": "Anh ấy không thể dùng sữa bò và các sản phẩm từ sữa khác.",
+        "en": "He cannot have milk or other dairy products."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3460",
+    "hanzi": "撒",
+    "pinyin": "sā",
+    "meaning": {
+      "vi": "buông ra; thả lỏng; tung (lưới)",
+      "en": "to let go; to release; to cast (a net)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过马路时，千万别撒开孩子的手。",
+      "pinyin": "Guò mǎlù shí, qiānwàn bié sākāi háizi de shǒu.",
+      "meaning": {
+        "vi": "Khi sang đường, tuyệt đối đừng buông tay con ra.",
+        "en": "When crossing the street, never let go of the child's hand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3461",
+    "hanzi": "撒谎",
+    "pinyin": "sāhuǎng",
+    "meaning": {
+      "vi": "nói dối",
+      "en": "to tell a lie"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做错了事就承认，不要撒谎。",
+      "pinyin": "Zuòcuò le shì jiù chéngrèn, búyào sāhuǎng.",
+      "meaning": {
+        "vi": "Làm sai thì cứ nhận lỗi, đừng nói dối.",
+        "en": "If you do something wrong, admit it; don't lie."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3462",
+    "hanzi": "赛",
+    "pinyin": "sài",
+    "meaning": {
+      "vi": "thi đấu; so tài",
+      "en": "to compete; to race; contest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末我们去公园赛一场乒乓球吧。",
+      "pinyin": "Zhōumò wǒmen qù gōngyuán sài yì chǎng pīngpāngqiú ba.",
+      "meaning": {
+        "vi": "Cuối tuần chúng mình ra công viên đấu một trận bóng bàn đi.",
+        "en": "Let's go to the park and play a ping-pong match this weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3463",
+    "hanzi": "赛车",
+    "pinyin": "sàichē",
+    "meaning": {
+      "vi": "đua xe; xe đua",
+      "en": "car racing; race car"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "弟弟从小就喜欢看赛车比赛。",
+      "pinyin": "Dìdi cóngxiǎo jiù xǐhuan kàn sàichē bǐsài.",
+      "meaning": {
+        "vi": "Em trai tôi từ nhỏ đã thích xem giải đua xe.",
+        "en": "My younger brother has loved watching car races since he was little."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3464",
+    "hanzi": "赛季",
+    "pinyin": "sàijì",
+    "meaning": {
+      "vi": "mùa giải",
+      "en": "sports season"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个赛季我们球队的表现很不错。",
+      "pinyin": "Zhège sàijì wǒmen qiúduì de biǎoxiàn hěn búcuò.",
+      "meaning": {
+        "vi": "Mùa giải này đội bóng của chúng tôi thi đấu rất tốt.",
+        "en": "Our team has performed very well this season."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3465",
+    "hanzi": "赛跑",
+    "pinyin": "sàipǎo",
+    "meaning": {
+      "vi": "chạy đua",
+      "en": "to run a race; footrace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们在操场上开心地赛跑。",
+      "pinyin": "Háizimen zài cāochǎng shàng kāixīn de sàipǎo.",
+      "meaning": {
+        "vi": "Bọn trẻ vui vẻ chạy đua trên sân thể dục.",
+        "en": "The children are happily racing each other on the playground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3466",
+    "hanzi": "散布",
+    "pinyin": "sànbù",
+    "meaning": {
+      "vi": "tung tin; lan truyền; rải rác",
+      "en": "to spread; to disseminate; to scatter"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要随便散布没有证实的消息。",
+      "pinyin": "Búyào suíbiàn sànbù méiyǒu zhèngshí de xiāoxi.",
+      "meaning": {
+        "vi": "Đừng tùy tiện lan truyền những thông tin chưa được kiểm chứng.",
+        "en": "Do not casually spread unconfirmed news."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3467",
+    "hanzi": "三番五次",
+    "pinyin": "sānfān-wǔcì",
+    "meaning": {
+      "vi": "năm lần bảy lượt; nhiều lần",
+      "en": "time and again; repeatedly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师三番五次提醒大家注意安全。",
+      "pinyin": "Lǎoshī sānfān-wǔcì tíxǐng dàjiā zhùyì ānquán.",
+      "meaning": {
+        "vi": "Thầy giáo nhắc nhở mọi người chú ý an toàn hết lần này đến lần khác.",
+        "en": "The teacher reminded everyone time and again to stay safe."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3468",
+    "hanzi": "桑拿",
+    "pinyin": "sāngná",
+    "meaning": {
+      "vi": "xông hơi (sauna)",
+      "en": "sauna"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "运动完去蒸一下桑拿很解乏。",
+      "pinyin": "Yùndòng wán qù zhēng yíxià sāngná hěn jiěfá.",
+      "meaning": {
+        "vi": "Tập thể dục xong đi xông hơi một lát rất đỡ mệt.",
+        "en": "Having a sauna after exercising is very refreshing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3469",
+    "hanzi": "丧生",
+    "pinyin": "sàngshēng",
+    "meaning": {
+      "vi": "thiệt mạng; tử vong",
+      "en": "to lose one's life; to be killed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那场大雨导致好几个人不幸丧生。",
+      "pinyin": "Nà chǎng dàyǔ dǎozhì hǎo jǐ ge rén búxìng sàngshēng.",
+      "meaning": {
+        "vi": "Trận mưa lớn đó khiến mấy người không may thiệt mạng.",
+        "en": "That heavy rainstorm unfortunately caused several people to lose their lives."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3470",
+    "hanzi": "嗓音",
+    "pinyin": "sǎngyīn",
+    "meaning": {
+      "vi": "giọng hát; giọng nói; âm sắc giọng",
+      "en": "voice; singing voice"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她嗓音甜美，很适合唱歌。",
+      "pinyin": "Tā sǎngyīn tiánměi, hěn shìhé chànggē.",
+      "meaning": {
+        "vi": "Cô ấy có giọng hát ngọt ngào, rất hợp đi hát.",
+        "en": "She has a sweet voice and is very suited to singing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3471",
+    "hanzi": "三角",
+    "pinyin": "sānjiǎo",
+    "meaning": {
+      "vi": "tam giác; tay ba",
+      "en": "triangle; triangular; three-way"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "桌上放着一块三角形的蛋糕。",
+      "pinyin": "Zhuōshàng fàngzhe yí kuài sānjiǎoxíng de dàngāo.",
+      "meaning": {
+        "vi": "Trên bàn có đặt một miếng bánh ngọt hình tam giác.",
+        "en": "There is a triangular piece of cake on the table."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3472",
+    "hanzi": "散落",
+    "pinyin": "sànluò",
+    "meaning": {
+      "vi": "rơi rải rác; vương vãi",
+      "en": "to be scattered; to fall scattered"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋风吹过，树叶散落了一地。",
+      "pinyin": "Qiūfēng chuīguò, shùyè sànluò le yí dì.",
+      "meaning": {
+        "vi": "Gió thu thổi qua, lá cây rơi rải rác đầy mặt đất.",
+        "en": "As the autumn wind blew past, leaves lay scattered all over the ground."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3473",
+    "hanzi": "三维",
+    "pinyin": "sānwéi",
+    "meaning": {
+      "vi": "ba chiều (3D)",
+      "en": "three-dimensional; 3D"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "设计师用电脑建了一个三维模型。",
+      "pinyin": "Shèjìshī yòng diànnǎo jiàn le yí ge sānwéi móxíng.",
+      "meaning": {
+        "vi": "Nhà thiết kế đã dùng máy tính dựng một mô hình 3D.",
+        "en": "The designer built a 3D model on the computer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3474",
+    "hanzi": "扫除",
+    "pinyin": "sǎochú",
+    "meaning": {
+      "vi": "quét dọn; quét sạch; loại bỏ",
+      "en": "to sweep clean; to clear away; to eliminate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每逢春节，家家都会进行大扫除。",
+      "pinyin": "Měiféng Chūnjié, jiājiā dōu huì jìnxíng dà sǎochú.",
+      "meaning": {
+        "vi": "Cứ mỗi dịp Tết Nguyên đán, nhà nhà đều tổng vệ sinh sạch sẽ.",
+        "en": "Every Spring Festival, every household does a thorough cleaning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3475",
+    "hanzi": "骚乱",
+    "pinyin": "sāoluàn",
+    "meaning": {
+      "vi": "bạo loạn; náo loạn",
+      "en": "riot; disturbance; unrest"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方很快平息了街头的骚乱。",
+      "pinyin": "Jǐngfāng hěn kuài píngxī le jiētóu de sāoluàn.",
+      "meaning": {
+        "vi": "Cảnh sát đã nhanh chóng dập tắt vụ náo loạn trên đường phố.",
+        "en": "Police quickly quelled the disturbance in the streets."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3476",
+    "hanzi": "扫墓",
+    "pinyin": "sǎomù",
+    "meaning": {
+      "vi": "tảo mộ; viếng mộ",
+      "en": "to sweep a grave; to pay respects at a tomb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清明节我们全家回老家扫墓。",
+      "pinyin": "Qīngmíngjié wǒmen quánjiā huí lǎojiā sǎomù.",
+      "meaning": {
+        "vi": "Tết Thanh minh cả nhà tôi về quê tảo mộ.",
+        "en": "Our whole family goes back to our hometown to sweep graves during Qingming Festival."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3477",
+    "hanzi": "骚扰",
+    "pinyin": "sāorǎo",
+    "meaning": {
+      "vi": "quấy rối; làm phiền",
+      "en": "to harass; to bother; to disturb"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近我总是接到陌生人的骚扰电话。",
+      "pinyin": "Zuìjìn wǒ zǒngshì jiēdào mòshēngrén de sāorǎo diànhuà.",
+      "meaning": {
+        "vi": "Gần đây tôi cứ nhận được cuộc gọi quấy rối từ người lạ.",
+        "en": "Lately I keep getting spam calls from strangers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3478",
+    "hanzi": "扫兴",
+    "pinyin": "sǎoxìng",
+    "meaning": {
+      "vi": "cụt hứng; mất vui",
+      "en": "disappointed; to have one's spirits dampened"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "刚出门就下大雨，真是太扫兴了。",
+      "pinyin": "Gāng chūmén jiù xià dàyǔ, zhēn shì tài sǎoxìng le.",
+      "meaning": {
+        "vi": "Vừa ra khỏi cửa đã mưa to, thật là cụt hứng quá.",
+        "en": "It started pouring right as we stepped out—what a letdown."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3479",
+    "hanzi": "扫帚",
+    "pinyin": "sàozhou",
+    "meaning": {
+      "vi": "chổi",
+      "en": "broom"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈拿起扫帚把地上的垃圾扫干净。",
+      "pinyin": "Māma náqǐ sàozhou bǎ dìshàng de lājī sǎo gānjìng.",
+      "meaning": {
+        "vi": "Mẹ cầm chổi quét sạch rác trên sàn nhà.",
+        "en": "Mom picked up the broom and swept the trash off the floor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3480",
+    "hanzi": "嫂子",
+    "pinyin": "sǎozi",
+    "meaning": {
+      "vi": "chị dâu",
+      "en": "sister-in-law (older brother's wife)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我嫂子做饭特别好吃。",
+      "pinyin": "Wǒ sǎozi zuòfàn tèbié hǎochī.",
+      "meaning": {
+        "vi": "Chị dâu tôi nấu ăn cực kỳ ngon.",
+        "en": "My sister-in-law cooks delicious food."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3481",
+    "hanzi": "僧人",
+    "pinyin": "sēngrén",
+    "meaning": {
+      "vi": "nhà sư; tăng nhân",
+      "en": "Buddhist monk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "清晨能听到寺里的僧人在诵经。",
+      "pinyin": "Qīngchén néng tīngdào sì lǐ de sēngrén zài sòngjīng.",
+      "meaning": {
+        "vi": "Sáng sớm có thể nghe thấy các nhà sư trong chùa đang tụng kinh.",
+        "en": "In the early morning you can hear the monks in the temple chanting sutras."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3482",
+    "hanzi": "纱",
+    "pinyin": "shā",
+    "meaning": {
+      "vi": "vải voan; gạc; sợi mảnh",
+      "en": "gauze; sheer fabric; yarn"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "护士用白纱布包好了伤口。",
+      "pinyin": "Hùshi yòng bái shābù bāohǎo le shāngkǒu.",
+      "meaning": {
+        "vi": "Y tá dùng gạc trắng băng bó vết thương lại.",
+        "en": "The nurse wrapped the wound with white gauze."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3483",
+    "hanzi": "杀毒",
+    "pinyin": "shādú",
+    "meaning": {
+      "vi": "diệt virus; khử độc",
+      "en": "to scan for and remove viruses; to disinfect"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "电脑卡顿的时候，记得先杀毒。",
+      "pinyin": "Diànnǎo kǎdùn de shíhou, jìde xiān shādú.",
+      "meaning": {
+        "vi": "Khi máy tính bị giật lag, nhớ quét diệt virus trước.",
+        "en": "When your computer lags, remember to run a virus scan first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3484",
+    "hanzi": "傻瓜",
+    "pinyin": "shǎguā",
+    "meaning": {
+      "vi": "đồ ngốc; kẻ ngốc",
+      "en": "fool; idiot"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别担心，他才不是傻瓜呢。",
+      "pinyin": "Bié dānxīn, tā cái bú shì shǎguā ne.",
+      "meaning": {
+        "vi": "Đừng lo lắng, anh ấy chẳng phải đồ ngốc đâu.",
+        "en": "Don't worry; he's certainly no fool."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3485",
+    "hanzi": "杀害",
+    "pinyin": "shāhài",
+    "meaning": {
+      "vi": "giết hại; sát hại",
+      "en": "to murder; to kill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "法律严厉禁止非法杀害野生动物。",
+      "pinyin": "Fǎlǜ yánlì jìnzhǐ fēifǎ shāhài yěshēng dòngwù.",
+      "meaning": {
+        "vi": "Pháp luật nghiêm cấm giết hại trái phép động vật hoang dã.",
+        "en": "The law strictly forbids the illegal killing of wild animals."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3486",
+    "hanzi": "筛",
+    "pinyin": "shāi",
+    "meaning": {
+      "vi": "sàng; rây",
+      "en": "to sift; to sieve"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做蛋糕前，要把面粉先筛一遍。",
+      "pinyin": "Zuò dàngāo qián, yào bǎ miànfěn xiān shāi yí biàn.",
+      "meaning": {
+        "vi": "Trước khi làm bánh ngọt, cần rây bột mì qua một lượt.",
+        "en": "Before baking a cake, sift the flour once first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3487",
+    "hanzi": "筛查",
+    "pinyin": "shāichá",
+    "meaning": {
+      "vi": "sàng lọc; kiểm tra sàng lọc",
+      "en": "to screen; screening"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生建议老人每年做一次健康筛查。",
+      "pinyin": "Yīshēng jiànyì lǎorén měinián zuò yí cì jiànkāng shāichá.",
+      "meaning": {
+        "vi": "Bác sĩ khuyên người cao tuổi mỗi năm đi kiểm tra sàng lọc sức khỏe một lần.",
+        "en": "Doctors recommend seniors get a health screening once a year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3488",
+    "hanzi": "沙龙",
+    "pinyin": "shālóng",
+    "meaning": {
+      "vi": "salon; buổi tọa đàm giao lưu",
+      "en": "salon; cultural gathering"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每周五晚上书店都有读书沙龙。",
+      "pinyin": "Měi zhōuwǔ wǎnshang shūdiàn dōu yǒu dúshū shālóng.",
+      "meaning": {
+        "vi": "Tối thứ Sáu hằng tuần hiệu sách đều có buổi giao lưu đọc sách.",
+        "en": "The bookstore hosts a reading salon every Friday evening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3489",
+    "hanzi": "善",
+    "pinyin": "shàn",
+    "meaning": {
+      "vi": "thiện; tốt bụng; giỏi",
+      "en": "good; kind; skilled at"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他平时很善于和陌生人沟通。",
+      "pinyin": "Tā píngshí hěn shànyú hé mòshēngrén gōutōng.",
+      "meaning": {
+        "vi": "Bình thường anh ấy rất giỏi giao tiếp với người lạ.",
+        "en": "He is usually very good at communicating with strangers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3490",
+    "hanzi": "山川",
+    "pinyin": "shānchuān",
+    "meaning": {
+      "vi": "núi sông; non sông",
+      "en": "mountains and rivers; landscape"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "假期我们去游览了壮丽的山川。",
+      "pinyin": "Jiàqī wǒmen qù yóulǎn le zhuànglì de shānchuān.",
+      "meaning": {
+        "vi": "Kỳ nghỉ chúng tôi đã đi tham quan núi sông hùng vĩ.",
+        "en": "During the holiday we visited magnificent mountains and rivers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3491",
+    "hanzi": "煽动",
+    "pinyin": "shāndòng",
+    "meaning": {
+      "vi": "xúi giục; kích động",
+      "en": "to incite; to instigate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要被他煽动情绪，要保持冷静。",
+      "pinyin": "Búyào bèi tā shāndòng qíngxù, yào bǎochí lěngjìng.",
+      "meaning": {
+        "vi": "Đừng để anh ta kích động cảm xúc, hãy giữ bình tĩnh.",
+        "en": "Don't let him stir up your emotions; stay calm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3492",
+    "hanzi": "尚",
+    "pinyin": "shàng",
+    "meaning": {
+      "vi": "vẫn còn; chưa",
+      "en": "still; yet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "关于这件事，目前尚无明确消息。",
+      "pinyin": "Guānyú zhè jiàn shì, mùqián shàng wú míngquè xiāoxi.",
+      "meaning": {
+        "vi": "Về chuyện này, hiện tại vẫn chưa có thông tin rõ ràng.",
+        "en": "Regarding this matter, there is still no clear news yet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3493",
+    "hanzi": "伤脑筋",
+    "pinyin": "shāngnǎojīn",
+    "meaning": {
+      "vi": "đau đầu; nhức óc; khó xử",
+      "en": "troublesome; headache-inducing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "安排这么多人的座位真伤脑筋。",
+      "pinyin": "Ānpái zhème duō rén de zuòwèi zhēn shāngnǎojīn.",
+      "meaning": {
+        "vi": "Sắp xếp chỗ ngồi cho từng này người thật đau đầu.",
+        "en": "Arranging seats for so many people is a real headache."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3494",
+    "hanzi": "上半场",
+    "pinyin": "shàngbànchǎng",
+    "meaning": {
+      "vi": "hiệp một",
+      "en": "first half (of a match)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "上半场结束时，双方还是平局。",
+      "pinyin": "Shàngbànchǎng jiéshù shí, shuāngfāng háishì píngjú.",
+      "meaning": {
+        "vi": "Khi hết hiệp một, hai bên vẫn đang hòa nhau.",
+        "en": "At the end of the first half, the two sides were still tied."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3495",
+    "hanzi": "上报",
+    "pinyin": "shàngbào",
+    "meaning": {
+      "vi": "báo cáo lên cấp trên",
+      "en": "to report to higher authorities"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "发现问题后要及时上报领导。",
+      "pinyin": "Fāxiàn wèntí hòu yào jíshí shàngbào lǐngdǎo.",
+      "meaning": {
+        "vi": "Sau khi phát hiện vấn đề cần kịp thời báo cáo lên lãnh đạo.",
+        "en": "After discovering a problem, report it promptly to management."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3496",
+    "hanzi": "伤残",
+    "pinyin": "shāngcán",
+    "meaning": {
+      "vi": "thương tật; tàn tật",
+      "en": "disabled; maimed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府为伤残人士提供生活补助。",
+      "pinyin": "Zhèngfǔ wèi shāngcán rénshì tígōng shēnghuó bǔzhù.",
+      "meaning": {
+        "vi": "Chính phủ cung cấp trợ cấp sinh hoạt cho người khuyết tật.",
+        "en": "The government provides living allowances for people with disabilities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3497",
+    "hanzi": "上层",
+    "pinyin": "shàngcéng",
+    "meaning": {
+      "vi": "tầng trên; thượng tầng",
+      "en": "upper level; upper class; upper stratum"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "书放在柜子的上层，我够不到。",
+      "pinyin": "Shū fàng zài guìzi de shàngcéng, wǒ gòubudào.",
+      "meaning": {
+        "vi": "Sách đặt ở tầng trên của tủ, tôi với không tới.",
+        "en": "The books are on the upper shelf of the cabinet, and I can't reach them."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3498",
+    "hanzi": "上场",
+    "pinyin": "shàngchǎng",
+    "meaning": {
+      "vi": "ra sân; lên sân khấu",
+      "en": "to take the field; to go on stage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下一位歌手马上就要上场表演了。",
+      "pinyin": "Xià yí wèi gēshǒu mǎshàng jiù yào shàngchǎng biǎoyǎn le.",
+      "meaning": {
+        "vi": "Ca sĩ tiếp theo sắp sửa lên sân khấu biểu diễn rồi.",
+        "en": "The next singer is about to go on stage to perform."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3499",
+    "hanzi": "商贩",
+    "pinyin": "shāngfàn",
+    "meaning": {
+      "vi": "người buôn bán nhỏ; tiểu thương",
+      "en": "vendor; peddler; small trader"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "早市上有很多卖蔬菜的小商贩。",
+      "pinyin": "Zǎoshì shàng yǒu hěn duō mài shūcài de xiǎo shāngfàn.",
+      "meaning": {
+        "vi": "Ở chợ sáng có rất nhiều tiểu thương bán rau củ.",
+        "en": "There are many small vendors selling vegetables at the morning market."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3500",
+    "hanzi": "伤感",
+    "pinyin": "shānggǎn",
+    "meaning": {
+      "vi": "buồn bã; u sầu; đa cảm",
+      "en": "sentimental; sad; sorrowful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到离别的歌，心里有点儿伤感。",
+      "pinyin": "Tīngdào líbié de gē, xīnli yǒudiǎnr shānggǎn.",
+      "meaning": {
+        "vi": "Nghe bài hát chia tay, trong lòng thấy hơi buồn.",
+        "en": "Hearing a farewell song makes me feel a bit sentimental."
+      }
+    }
+  }
+]

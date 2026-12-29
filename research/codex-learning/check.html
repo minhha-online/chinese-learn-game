@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyond the village • Stage 1</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#143830;font:17px/1.55 system-ui}main{max-width:670px;margin:auto;padding:5vh 20px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}header{font:700 12px system-ui;letter-spacing:2px}article{margin:25px 0;padding:clamp(18px,5vw,36px);background:white;border-radius:20px;border:1px solid #dfe4da}h1{font:normal clamp(30px,6vw,43px)/1.1 Georgia;margin:0 0 20px}button{cursor:pointer;font:600 16px system-ui;border-radius:12px;border:1px solid #a9c0b9;color:inherit;background:white;padding:12px 16px}button:hover{border-color:#153b34}button.primary{color:white;background:#125745;border-color:transparent}small{color:#526b64}progress{width:100%;accent-color:#17735b;height:9px}.cue{text-align:center;padding:40px 0;font-size:36px;line-height:1.3}.zh{font:84px serif}label{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #e5ebe7;cursor:pointer}input{width:23px;height:23px;accent-color:#17735b}strong{font-size:26px}ol{padding-left:22px}li{margin:10px 0}@media print{button{display:none}}
+</style>
+<main><header>STAGE 01 &nbsp; / &nbsp; 12 <button id="lang">Tiếng Việt</button></header><article id="panel"></article><small id="note"></small></main>
+<script>
+const words=[
+['人','rén','person','người'],['大','dà','big','to, lớn'],['小','xiǎo','small','nhỏ'],['天','tiān','sky','trời'],
+['上','shàng','up / above','trên'],['下','xià','down / below','dưới'],['口','kǒu','mouth','miệng'],['日','rì','sun','mặt trời'],
+['月','yuè','moon','mặt trăng'],['一','yī','one','một'],['二','èr','two','hai'],['三','sān','three','ba']];
+const panel=document.querySelector('#panel'),lang=document.querySelector('#lang'),note=document.querySelector('#note');
+let vi=false,mode=-1,i=0,deck=[],marks=[];
+const t=(a,b)=>vi?b:a;
+const modes=()=>[t('Read → meaning','Đọc → nghĩa'),t('Meaning → write','Nghĩa → viết'),t('Listen → meaning','Nghe → nghĩa')];
+const btn=(id,s)=>'<button class="primary" id="'+id+'">'+s+'</button>';
+const meaning=w=>w[vi?3:2];
+const voice=()=>window.speechSynthesis?.getVoices().find(v=>/^zh[-_]CN/i.test(v.lang)&&v.localService);
+function play(){
+const v=voice();if(!v){document.querySelector('#status').textContent=t('No local Mandarin voice found. Try reading or writing.','Không có giọng phổ thông Trung Quốc trên máy. Hãy thử đọc hoặc viết.');return}
+speechSynthesis.cancel();const a=new SpeechSynthesisUtterance(deck[i][0]);a.lang=v.lang;a.voice=v;
+const status=document.querySelector('#status');a.onerror=()=>status.textContent=t('Audio unavailable. Skip this check.','Không phát được âm thanh. Bỏ qua bài nghe.');speechSynthesis.speak(a)}
+function render(){
+document.documentElement.lang=vi?'vi':'en';lang.textContent=t('Tiếng Việt','English');
+note.textContent=t('Private • Runs on this device. Nothing is uploaded or saved.','Riêng tư • Chạy trên thiết bị. Không tải lên hay lưu dữ liệu.');
+if(mode<0){
+panel.innerHTML='<h1>'+t('What stayed with you?','Bạn còn nhớ gì?')+'</h1><p>'+t('Try one round before opening the game. Number a sheet of paper 1–12. Write each first answer or a dash. Check answers only at the end.','Chọn một bài trước khi mở trò chơi. Đánh số từ 1 đến 12 trên giấy. Viết câu trả lời đầu tiên hoặc gạch ngang. Chỉ xem đáp án khi làm xong.')+'</p><p>'+t('Choose a single skill today. The answer key will give hints for the other rounds.','Hôm nay chỉ chọn một kỹ năng. Đáp án sẽ gợi ý cho các bài còn lại.')+'</p>'+modes().map((m,j)=>'<p>'+btn('m'+j,m)+'</p>').join('')+'<small>'+t('Listening requires a local Mandarin (China) voice. Synthetic speech can misread single characters. Check doubtful readings before scoring.','Bài nghe cần giọng phổ thông Trung Quốc trên máy. Máy có thể đọc sai chữ đơn. Hãy kiểm tra nếu nghi ngờ trước khi chấm.')+'</small>';
+modes().forEach((_,j)=>document.querySelector('#m'+j).onclick=()=>{mode=j;deck=words.slice();for(let k=11;k>0;k--){let n=Math.floor(Math.random()*(k+1));[deck[k],deck[n]]=[deck[n],deck[k]]}i=0;marks=deck.map(()=>false);render()});return}
+let html='<small>'+modes()[mode]+'</small>';
+if(i<12){
+html+='<p>'+(i+1)+' / 12</p><progress value="'+(i+1)+'" max="12"></progress><div class="cue">'+(mode===0?'<span class="zh" lang="zh-CN">'+deck[i][0]+'</span>':mode===1?meaning(deck[i]):btn('play',t('Play sound','Nghe')) )+'</div><p id="status"></p><p>'+ (mode===1?t('Write the character from memory.','Tự viết chữ Hán theo trí nhớ.'):t('Write the meaning in your own words.','Viết nghĩa bằng lời của bạn.'))+'</p>';
+}else{
+html+='<h1>'+t('Check your paper','Kiểm tra đáp án')+'</h1><p>'+t('Tick correct first answers. Accept equivalent meanings. For writing, check the character shape. Ignore penmanship.','Đánh dấu câu đúng ngay lần đầu. Chấp nhận nghĩa tương đương. Khi viết, kiểm tra hình dạng chữ, không chấm chữ đẹp.')+'</p>'+deck.map((w,k)=>'<label><input type="checkbox" '+(marks[k]?'checked':'')+'><small>'+(k+1)+'</small><strong lang="zh-CN">'+w[0]+'</strong> '+w[1]+' · '+meaning(w)+'</label>').join('')+'<p id="score" aria-live="polite"></p><p>'+t('Record the date, mode, score and missed items on paper before leaving.','Ghi ngày, dạng bài, điểm và các chữ sai ra giấy trước khi thoát.')+'</p>';
+}
+panel.innerHTML=html+'<footer><button id="home">'+t('Exit','Thoát')+'</button>'+(i<12?btn('next',i===11?t('Reveal answers','Xem đáp án'):t('Next','Tiếp')):btn('print',t('Print result','In kết quả')))+'</footer>';
+document.querySelector('#home').onclick=()=>{window.speechSynthesis?.cancel();mode=-1;render()};
+if(i<12){if(mode===2)document.querySelector('#play').onclick=play;document.querySelector('#next').onclick=()=>{window.speechSynthesis?.cancel();i++;render()}}
+else{const update=()=>document.querySelector('#score').textContent=marks.filter(Boolean).length+' / 12';update();panel.querySelectorAll('input').forEach((el,k)=>el.onchange=()=>{marks[k]=el.checked;update()});document.querySelector('#print').onclick=()=>window.print()}
+}
+window.speechSynthesis?.getVoices();lang.onclick=()=>{vi=!vi;render()};render()
+</script></html>

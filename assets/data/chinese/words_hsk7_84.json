@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4151",
+    "hanzi": "土生土长",
+    "pinyin": "tǔshēng-tǔzhǎng",
+    "meaning": {
+      "vi": "bản địa; sinh ra và lớn lên tại chỗ",
+      "en": "born and raised locally; native"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是土生土长的北京人，说话带着京腔。",
+      "pinyin": "Tā shì tǔshēng-tǔzhǎng de Běijīngrén, shuōhuà dàizhe jīngqiāng.",
+      "meaning": {
+        "vi": "Anh ấy là người Bắc Kinh gốc, nói chuyện mang giọng Bắc Kinh.",
+        "en": "He is a born-and-raised Beijinger and speaks with a Beijing accent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4152",
+    "hanzi": "突兀",
+    "pinyin": "tūwù",
+    "meaning": {
+      "vi": "đột ngột; lạc lõng; trơ trọi",
+      "en": "abrupt; sudden; sticking out awkwardly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个话题转得太突兀，大家一时没反应过来。",
+      "pinyin": "Zhège huàtí zhuǎn de tài tūwù, dàjiā yìshí méi fǎnyìng guòlái.",
+      "meaning": {
+        "vi": "Chủ đề này chuyển đột ngột quá, mọi người nhất thời chưa kịp phản ứng.",
+        "en": "The topic shifted so abruptly that everyone was caught off guard."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4153",
+    "hanzi": "凸显",
+    "pinyin": "tūxiǎn",
+    "meaning": {
+      "vi": "làm nổi bật; thể hiện rõ",
+      "en": "to highlight; to bring out prominently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这次比赛充分凸显了团队合作的重要性。",
+      "pinyin": "Zhè cì bǐsài chōngfèn tūxiǎn le tuánduì hézuò de zhòngyàoxìng.",
+      "meaning": {
+        "vi": "Cuộc thi lần này đã làm nổi bật tầm quan trọng của tinh thần hợp tác nhóm.",
+        "en": "This competition fully highlighted the importance of teamwork."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4154",
+    "hanzi": "图形",
+    "pinyin": "túxíng",
+    "meaning": {
+      "vi": "hình vẽ; đồ họa",
+      "en": "graphic; figure; diagram"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个软件可以很快画出各种复杂的图形。",
+      "pinyin": "Zhège ruǎnjiàn kěyǐ hěn kuài huàchū gè zhǒng fùzá de túxíng.",
+      "meaning": {
+        "vi": "Phần mềm này có thể nhanh chóng vẽ ra nhiều hình đồ họa phức tạp.",
+        "en": "This software can quickly draw all kinds of complex figures."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4155",
+    "hanzi": "图纸",
+    "pinyin": "túzhǐ",
+    "meaning": {
+      "vi": "bản vẽ kỹ thuật; bản thiết kế",
+      "en": "blueprint; design drawing; technical drawing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工人正在仔细查看新房子的设计图纸。",
+      "pinyin": "Gōngrén zhèngzài zǐxì chákàn xīn fángzi de shèjì túzhǐ.",
+      "meaning": {
+        "vi": "Công nhân đang xem xét kỹ bản vẽ thiết kế của ngôi nhà mới.",
+        "en": "The workers are carefully checking the design drawings for the new house."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4156",
+    "hanzi": "瓦",
+    "pinyin": "wǎ",
+    "meaning": {
+      "vi": "ngói; oát (đơn vị công suất W)",
+      "en": "roof tile; watt (W)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这间老房子屋顶上的瓦已经破了好几片。",
+      "pinyin": "Zhè jiān lǎo fángzi wūdǐng shàng de wǎ yǐjīng pò le hǎo jǐ piàn.",
+      "meaning": {
+        "vi": "Mấy viên ngói trên mái căn nhà cũ này đã bị vỡ rồi.",
+        "en": "Several tiles on the roof of this old house are already broken."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4157",
+    "hanzi": "外币",
+    "pinyin": "wàibì",
+    "meaning": {
+      "vi": "ngoại tệ",
+      "en": "foreign currency"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出国旅行前，最好先在银行兑换一些外币。",
+      "pinyin": "Chūguó lǚxíng qián, zuìhǎo xiān zài yínháng duìhuàn yìxiē wàibì.",
+      "meaning": {
+        "vi": "Trước khi đi du lịch nước ngoài, tốt nhất nên đổi ít ngoại tệ ở ngân hàng trước.",
+        "en": "Before traveling abroad, it is best to exchange some foreign currency at the bank first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4158",
+    "hanzi": "外行",
+    "pinyin": "wàiháng",
+    "meaning": {
+      "vi": "người không chuyên; không rành nghề",
+      "en": "layman; amateur; non-expert"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我对电脑维修是个外行，还是请专业人士来看吧。",
+      "pinyin": "Wǒ duì diànnǎo wéixiū shì gè wàiháng, háishi qǐng zhuānyè rénshì lái kàn ba.",
+      "meaning": {
+        "vi": "Tôi là dân ngoại đạo trong việc sửa máy tính, vẫn nên nhờ người chuyên nghiệp xem giúp.",
+        "en": "I am a layman when it comes to computer repair, so let's ask a professional to take a look."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4159",
+    "hanzi": "外号",
+    "pinyin": "wàihào",
+    "meaning": {
+      "vi": "biệt danh; tên gọi đùa",
+      "en": "nickname"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他小时候跑得特别快，同学都叫他小飞这个外号。",
+      "pinyin": "Tā xiǎoshíhou pǎo de tèbié kuài, tóngxué dōu jiào tā Xiǎofēi zhège wàihào.",
+      "meaning": {
+        "vi": "Hồi nhỏ anh ấy chạy rất nhanh, bạn cùng lớp đều gọi anh ấy bằng biệt danh Tiểu Phi.",
+        "en": "He ran really fast as a kid, so his classmates all called him by the nickname Xiaofei."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4160",
+    "hanzi": "外汇",
+    "pinyin": "wàihuì",
+    "meaning": {
+      "vi": "ngoại hối",
+      "en": "foreign exchange"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家公司每天都在关注外汇市场的变化。",
+      "pinyin": "Zhè jiā gōngsī měitiān dōu zài guānzhù wàihuì shìchǎng de biànhuà.",
+      "meaning": {
+        "vi": "Công ty này ngày nào cũng theo dõi biến động của thị trường ngoại hối.",
+        "en": "This company monitors changes in the foreign exchange market every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4161",
+    "hanzi": "外籍",
+    "pinyin": "wàijí",
+    "meaning": {
+      "vi": "quốc tịch nước ngoài; người nước ngoài",
+      "en": "foreign nationality; foreign"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们学校今年新聘请了三位外籍教师。",
+      "pinyin": "Wǒmen xuéxiào jīnnián xīn pìnqǐng le sān wèi wàijí jiàoshī.",
+      "meaning": {
+        "vi": "Năm nay trường chúng tôi mới tuyển ba giáo viên nước ngoài.",
+        "en": "Our school hired three new foreign teachers this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4162",
+    "hanzi": "外贸",
+    "pinyin": "wàimào",
+    "meaning": {
+      "vi": "ngoại thương; thương mại quốc tế",
+      "en": "foreign trade"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我表姐毕业后在一家外贸公司上班。",
+      "pinyin": "Wǒ biǎojiě bìyè hòu zài yì jiā wàimào gōngsī shàngbān.",
+      "meaning": {
+        "vi": "Chị họ tôi sau khi tốt nghiệp làm việc ở một công ty ngoại thương.",
+        "en": "My cousin works at a foreign trade company after graduating."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4163",
+    "hanzi": "外貌",
+    "pinyin": "wàimào",
+    "meaning": {
+      "vi": "ngoại hình; diện mạo bên ngoài",
+      "en": "appearance; looks"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "判断一个人不能只看他的外貌。",
+      "pinyin": "Pànduàn yígè rén bùnéng zhǐ kàn tā de wàimào.",
+      "meaning": {
+        "vi": "Đánh giá một người không thể chỉ nhìn vào ngoại hình của họ.",
+        "en": "You cannot judge a person solely by their appearance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4164",
+    "hanzi": "歪曲",
+    "pinyin": "wāiqū",
+    "meaning": {
+      "vi": "xuyên tạc; bóp méo",
+      "en": "to distort; to misrepresent; to twist"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这篇文章故意歪曲了事情的真相。",
+      "pinyin": "Zhè piān wénzhāng gùyì wāiqū le shìqing de zhēnxiàng.",
+      "meaning": {
+        "vi": "Bài viết này cố tình bóp méo sự thật của sự việc.",
+        "en": "This article deliberately distorted the truth of the matter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4165",
+    "hanzi": "外向",
+    "pinyin": "wàixiàng",
+    "meaning": {
+      "vi": "hướng ngoại; cởi mở",
+      "en": "extroverted; outgoing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妹妹性格很外向，到哪儿都能很快交到朋友。",
+      "pinyin": "Mèimei xìnggé hěn wàixiàng, dào nǎr dōu néng hěn kuài jiāodào péngyou.",
+      "meaning": {
+        "vi": "Em gái tính rất hướng ngoại, đi đâu cũng kết bạn rất nhanh.",
+        "en": "My younger sister is very outgoing and makes friends quickly wherever she goes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4166",
+    "hanzi": "外星人",
+    "pinyin": "wàixīngrén",
+    "meaning": {
+      "vi": "người ngoài hành tinh",
+      "en": "alien; extraterrestrial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们特别喜欢看关于外星人的电影。",
+      "pinyin": "Háizimen tèbié xǐhuan kàn guānyú wàixīngrén de diànyǐng.",
+      "meaning": {
+        "vi": "Bọn trẻ đặc biệt thích xem phim về người ngoài hành tinh.",
+        "en": "Children especially love watching movies about aliens."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4167",
+    "hanzi": "外援",
+    "pinyin": "wàiyuán",
+    "meaning": {
+      "vi": "viện trợ từ bên ngoài; cầu thủ ngoại",
+      "en": "outside aid; foreign player (in sports)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这支球队今年引进了两名实力很强的外援。",
+      "pinyin": "Zhè zhī qiúduì jīnnián yǐnjìn le liǎng míng shílì hěn qiáng de wàiyuán.",
+      "meaning": {
+        "vi": "Đội bóng này năm nay chiêu mộ hai ngoại binh rất mạnh.",
+        "en": "This team signed two very strong foreign players this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4168",
+    "hanzi": "外在",
+    "pinyin": "wàizài",
+    "meaning": {
+      "vi": "bên ngoài; hình thức bề ngoài",
+      "en": "external; outward; extrinsic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "除了外在条件，我们更应该看重内在品质。",
+      "pinyin": "Chúle wàizài tiáojiàn, wǒmen gèng yīnggāi kànzhòng nèizài pǐnzhì.",
+      "meaning": {
+        "vi": "Ngoài điều kiện bên ngoài, chúng ta càng nên coi trọng phẩm chất bên trong.",
+        "en": "Besides external conditions, we should value inner qualities even more."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4169",
+    "hanzi": "外资",
+    "pinyin": "wàizī",
+    "meaning": {
+      "vi": "vốn nước ngoài; đầu tư nước ngoài",
+      "en": "foreign capital; foreign investment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市最近几年吸引了很多外资企业。",
+      "pinyin": "Zhè zuò chéngshì zuìjìn jǐ nián xīyǐn le hěn duō wàizī qǐyè.",
+      "meaning": {
+        "vi": "Thành phố này mấy năm gần đây thu hút rất nhiều doanh nghiệp vốn nước ngoài.",
+        "en": "This city has attracted many foreign-invested enterprises in recent years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4170",
+    "hanzi": "瓦解",
+    "pinyin": "wǎjiě",
+    "meaning": {
+      "vi": "tan rã; sụp đổ; làm tan rã",
+      "en": "to disintegrate; to collapse; to break up"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "内部矛盾不断加深，这个组织最终瓦解了。",
+      "pinyin": "Nèibù máodùn búduàn jiāshēn, zhège zǔzhī zuìzhōng wǎjiě le.",
+      "meaning": {
+        "vi": "Mâu thuẫn nội bộ ngày càng sâu sắc, tổ chức này cuối cùng đã tan rã.",
+        "en": "As internal conflicts deepened, the organization eventually fell apart."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4171",
+    "hanzi": "挖掘",
+    "pinyin": "wājué",
+    "meaning": {
+      "vi": "đào bới; khai thác (tiềm năng)",
+      "en": "to excavate; to dig up; to tap into (potential)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师要善于挖掘每个学生的潜力。",
+      "pinyin": "Lǎoshī yào shànyú wājué měi gè xuésheng de qiánlì.",
+      "meaning": {
+        "vi": "Giáo viên cần khéo khai thác tiềm năng của từng học sinh.",
+        "en": "Teachers should be good at tapping into each student's potential."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4172",
+    "hanzi": "挖苦",
+    "pinyin": "wāku",
+    "meaning": {
+      "vi": "mỉa mai; châm chọc",
+      "en": "to speak sarcastically; to taunt; to mock"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别人已经很难过了，你别再挖苦他了。",
+      "pinyin": "Biérén yǐjīng hěn nánguò le, nǐ bié zài wāku tā le.",
+      "meaning": {
+        "vi": "Người ta đã buồn lắm rồi, bạn đừng châm chọc anh ấy nữa.",
+        "en": "He is already feeling terrible, so stop making sarcastic remarks at him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4173",
+    "hanzi": "丸",
+    "pinyin": "wán",
+    "meaning": {
+      "vi": "viên (thuốc); viên tròn",
+      "en": "pill; pellet; small ball"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种中药丸每天早晚各吃一丸。",
+      "pinyin": "Zhè zhǒng zhōngyào wán měitiān zǎowǎn gè chī yì wán.",
+      "meaning": {
+        "vi": "Loại viên thuốc bắc này mỗi ngày sáng tối uống mỗi lần một viên.",
+        "en": "Take one pill of this traditional Chinese medicine every morning and evening."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4174",
+    "hanzi": "挽",
+    "pinyin": "wǎn",
+    "meaning": {
+      "vi": "khoác (tay); xắn (tay áo); kéo lại",
+      "en": "to link (arms); to roll up (sleeves); to pull back"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老奶奶挽着孙女的胳膊在公园里散步。",
+      "pinyin": "Lǎo nǎinai wǎnzhe sūnnǚ de gēbo zài gōngyuán lǐ sànbù.",
+      "meaning": {
+        "vi": "Bà cụ khoác tay cháu gái đi dạo trong công viên.",
+        "en": "The elderly woman walked in the park arm in arm with her granddaughter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4175",
+    "hanzi": "完备",
+    "pinyin": "wánbèi",
+    "meaning": {
+      "vi": "đầy đủ; hoàn chỉnh; hoàn bị",
+      "en": "complete; comprehensive; well-equipped"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家医院的医疗设施非常完备。",
+      "pinyin": "Zhè jiā yīyuàn de yīliáo shèshī fēicháng wánbèi.",
+      "meaning": {
+        "vi": "Cơ sở vật chất y tế của bệnh viện này rất đầy đủ.",
+        "en": "The medical facilities at this hospital are very comprehensive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4176",
+    "hanzi": "完毕",
+    "pinyin": "wánbì",
+    "meaning": {
+      "vi": "hoàn tất; xong xuôi",
+      "en": "to finish; to conclude; to be completed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "所有材料都已经准备完毕，明天可以出发了。",
+      "pinyin": "Suǒyǒu cáiliào dōu yǐjīng zhǔnbèi wánbì, míngtiān kěyǐ chūfā le.",
+      "meaning": {
+        "vi": "Tất cả tài liệu đã chuẩn bị xong xuôi, ngày mai có thể lên đường rồi.",
+        "en": "All materials have been prepared, so we can set off tomorrow."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4177",
+    "hanzi": "万分",
+    "pinyin": "wànfēn",
+    "meaning": {
+      "vi": "vô cùng; cực kỳ",
+      "en": "extremely; exceedingly; very much"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "得到大家的帮助，我感到万分感谢。",
+      "pinyin": "Dédào dàjiā de bāngzhù, wǒ gǎndào wànfēn gǎnxiè.",
+      "meaning": {
+        "vi": "Nhận được sự giúp đỡ của mọi người, tôi cảm thấy vô cùng biết ơn.",
+        "en": "I feel extremely grateful for everyone's help."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4178",
+    "hanzi": "旺",
+    "pinyin": "wàng",
+    "meaning": {
+      "vi": "thịnh; vượng; đắt khách; cháy lớn (lửa)",
+      "en": "prosperous; thriving; booming; blazing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家小饭馆虽然地方不大，但生意很旺。",
+      "pinyin": "Zhè jiā xiǎo fànguǎn suīrán dìfang bú dà, dàn shēngyi hěn wàng.",
+      "meaning": {
+        "vi": "Quán ăn nhỏ này tuy không rộng nhưng làm ăn rất phát đạt.",
+        "en": "Although this small restaurant is not big, business is booming."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4179",
+    "hanzi": "往常",
+    "pinyin": "wǎngcháng",
+    "meaning": {
+      "vi": "thường ngày; như trước đây",
+      "en": "usual; as usual; in the past"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天他像往常一样，七点就到办公室了。",
+      "pinyin": "Jīntiān tā xiàng wǎngcháng yíyàng, qī diǎn jiù dào bàngōngshì le.",
+      "meaning": {
+        "vi": "Hôm nay anh ấy như thường lệ, bảy giờ đã đến văn phòng rồi.",
+        "en": "As usual, he arrived at the office at seven o'clock today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4180",
+    "hanzi": "王朝",
+    "pinyin": "wángcháo",
+    "meaning": {
+      "vi": "triều đại; vương triều",
+      "en": "dynasty"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "历史上很多王朝都曾经在这里定都。",
+      "pinyin": "Lìshǐ shàng hěn duō wángcháo dōu céngjīng zài zhèlǐ dìngdū.",
+      "meaning": {
+        "vi": "Trong lịch sử có nhiều triều đại từng chọn nơi này làm kinh đô.",
+        "en": "Many dynasties in history once established their capital here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4181",
+    "hanzi": "网点",
+    "pinyin": "wǎngdiǎn",
+    "meaning": {
+      "vi": "điểm mạng lưới; điểm giao dịch",
+      "en": "branch; outlet; service point (in a network)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家银行在市区设有很多服务网点。",
+      "pinyin": "Zhè jiā yínháng zài shìqū shèyǒu hěn duō fúwù wǎngdiǎn.",
+      "meaning": {
+        "vi": "Ngân hàng này có rất nhiều điểm giao dịch trong khu vực nội thành.",
+        "en": "This bank has many service branches across the city."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4182",
+    "hanzi": "王国",
+    "pinyin": "wángguó",
+    "meaning": {
+      "vi": "vương quốc",
+      "en": "kingdom; realm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本绘本讲述了一个发生在森林王国里的故事。",
+      "pinyin": "Zhè běn huìběn jiǎngshù le yígè fāshēng zài sēnlín wángguó lǐ de gùshi.",
+      "meaning": {
+        "vi": "Cuốn sách tranh này kể một câu chuyện xảy ra trong vương quốc rừng xanh.",
+        "en": "This picture book tells a story set in a forest kingdom."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4183",
+    "hanzi": "旺季",
+    "pinyin": "wàngjì",
+    "meaning": {
+      "vi": "mùa cao điểm",
+      "en": "peak season; busy season"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暑假是旅游旺季，机票和酒店价格都比较贵。",
+      "pinyin": "Shǔjià shì lǚyóu wàngjì, jīpiào hé jiǔdiàn jiàgé dōu bǐjiào guì.",
+      "meaning": {
+        "vi": "Kỳ nghỉ hè là mùa cao điểm du lịch, vé máy bay và khách sạn đều khá đắt.",
+        "en": "Summer vacation is peak travel season, so flights and hotels are relatively expensive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4184",
+    "hanzi": "网民",
+    "pinyin": "wǎngmín",
+    "meaning": {
+      "vi": "cư dân mạng",
+      "en": "netizen; internet user"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条消息很快引起了广大网民的热烈讨论。",
+      "pinyin": "Zhè tiáo xiāoxi hěn kuài yǐnqǐ le guǎngdà wǎngmín de rèliè tǎolùn.",
+      "meaning": {
+        "vi": "Tin tức này nhanh chóng thu hút sự bàn luận sôi nổi của đông đảo cư dân mạng.",
+        "en": "This news quickly sparked heated discussion among netizens."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4185",
+    "hanzi": "王牌",
+    "pinyin": "wángpái",
+    "meaning": {
+      "vi": "át chủ bài; lá bài tẩy",
+      "en": "trump card; ace"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款手机是他们公司今年推出的王牌产品。",
+      "pinyin": "Zhè kuǎn shǒujī shì tāmen gōngsī jīnnián tuīchū de wángpái chǎnpǐn.",
+      "meaning": {
+        "vi": "Mẫu điện thoại này là sản phẩm chủ lực công ty họ ra mắt năm nay.",
+        "en": "This phone is the flagship product their company launched this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4186",
+    "hanzi": "往日",
+    "pinyin": "wǎngrì",
+    "meaning": {
+      "vi": "ngày xưa; những ngày đã qua",
+      "en": "former days; bygone days; the past"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "回到母校，我常常想起往日的快乐时光。",
+      "pinyin": "Huídào mǔxiào, wǒ chángcháng xiǎngqǐ wǎngrì de kuàilè shíguāng.",
+      "meaning": {
+        "vi": "Trở về trường cũ, tôi thường nhớ lại quãng thời gian vui vẻ ngày xưa.",
+        "en": "Returning to my alma mater, I often recall the happy days of the past."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4187",
+    "hanzi": "旺盛",
+    "pinyin": "wàngshèng",
+    "meaning": {
+      "vi": "mạnh mẽ; dồi dào; sung sức",
+      "en": "vigorous; exuberant; flourishing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人精力旺盛，学东西也特别快。",
+      "pinyin": "Niánqīngrén jīnglì wàngshèng, xué dōngxi yě tèbié kuài.",
+      "meaning": {
+        "vi": "Người trẻ tràn đầy năng lượng, học cái gì cũng rất nhanh.",
+        "en": "Young people are full of energy and learn things very quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4188",
+    "hanzi": "往事",
+    "pinyin": "wǎngshì",
+    "meaning": {
+      "vi": "chuyện cũ; dĩ vãng",
+      "en": "past events; bygones"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷一打开老相册，就开始讲述起往事。",
+      "pinyin": "Yéye yì dǎkāi lǎo xiàngcè, jiù kāishǐ jiǎngshù qǐ wǎngshì.",
+      "meaning": {
+        "vi": "Ông nội vừa mở cuốn album cũ là bắt đầu kể về chuyện ngày xưa.",
+        "en": "As soon as Grandpa opened the old photo album, he started talking about the past."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4189",
+    "hanzi": "顽固",
+    "pinyin": "wángù",
+    "meaning": {
+      "vi": "cố chấp; ngoan cố",
+      "en": "stubborn; obstinate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的想法很顽固，别人怎么劝也不肯改变。",
+      "pinyin": "Tā de xiǎngfǎ hěn wángù, biérén zěnme quàn yě bù kěn gǎibiàn.",
+      "meaning": {
+        "vi": "Suy nghĩ của anh ấy rất cố chấp, người khác khuyên thế nào cũng không chịu đổi.",
+        "en": "His views are very stubborn; no matter how others try to persuade him, he refuses to change."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4190",
+    "hanzi": "妄想",
+    "pinyin": "wàngxiǎng",
+    "meaning": {
+      "vi": "ảo tưởng; vọng tưởng",
+      "en": "wishful thinking; delusion; to vainly hope"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不努力学习就想考高分，简直是妄想。",
+      "pinyin": "Bù nǔlì xuéxí jiù xiǎng kǎo gāofēn, jiǎnzhí shì wàngxiǎng.",
+      "meaning": {
+        "vi": "Không chịu cố gắng học mà muốn điểm cao, đúng là ảo tưởng.",
+        "en": "Wanting high scores without studying hard is simply wishful thinking."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4191",
+    "hanzi": "汪洋",
+    "pinyin": "wāngyáng",
+    "meaning": {
+      "vi": "mênh mông (biển cả); đại dương bao la",
+      "en": "vast expanse of water; boundless ocean"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风过后，低洼的农田变成了一片汪洋。",
+      "pinyin": "Táifēng guòhòu, dīwā de nóngtián biànchéng le yí piàn wāngyáng.",
+      "meaning": {
+        "vi": "Sau cơn bão, những thửa ruộng vùng trũng biến thành một biển nước mênh mông.",
+        "en": "After the typhoon, the low-lying farmland turned into a vast expanse of water."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4192",
+    "hanzi": "亡羊补牢",
+    "pinyin": "wángyáng-bǔláo",
+    "meaning": {
+      "vi": "mất bò mới lo làm chuồng; sửa sai khi vẫn còn kịp",
+      "en": "to mend the fold after losing a sheep; better late than never"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "既然发现了错误，现在亡羊补牢还不算晚。",
+      "pinyin": "Jìrán fāxiàn le cuòwù, xiànzài wángyáng-bǔláo hái bú suàn wǎn.",
+      "meaning": {
+        "vi": "Đã phát hiện ra sai sót rồi, bây giờ sửa chữa vẫn chưa muộn.",
+        "en": "Now that we have spotted the mistake, it is still not too late to fix it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4193",
+    "hanzi": "望远镜",
+    "pinyin": "wàngyuǎnjìng",
+    "meaning": {
+      "vi": "ống nhòm; kính viễn vọng",
+      "en": "telescope; binoculars"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥用天文望远镜看到了月亮上的环形山。",
+      "pinyin": "Gēge yòng tiānwén wàngyuǎnjìng kàndào le yuèliang shàng de huánxíngshān.",
+      "meaning": {
+        "vi": "Anh trai dùng kính thiên văn nhìn thấy các hố va chạm trên Mặt Trăng.",
+        "en": "My older brother saw the craters on the moon through an astronomical telescope."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4194",
+    "hanzi": "完好",
+    "pinyin": "wánhǎo",
+    "meaning": {
+      "vi": "nguyên vẹn; còn tốt",
+      "en": "intact; in good condition; undamaged"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然过了几百年，这座古桥依然保存完好。",
+      "pinyin": "Suīrán guò le jǐ bǎi nián, zhè zuò gǔqiáo yīrán bǎocún wánhǎo.",
+      "meaning": {
+        "vi": "Tuy đã qua mấy trăm năm, cây cầu cổ này vẫn được bảo tồn nguyên vẹn.",
+        "en": "Although several hundred years have passed, this ancient bridge is still well preserved."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4195",
+    "hanzi": "挽回",
+    "pinyin": "wǎnhuí",
+    "meaning": {
+      "vi": "vãn hồi; cứu vãn; lấy lại",
+      "en": "to salvage; to retrieve; to redeem"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司正在想尽办法挽回这次事件造成的损失。",
+      "pinyin": "Gōngsī zhèngzài xiǎngjìn bànfǎ wǎnhuí zhè cì shìjiàn zàochéng de sǔnshī.",
+      "meaning": {
+        "vi": "Công ty đang tìm mọi cách cứu vãn thiệt hại do sự cố lần này gây ra.",
+        "en": "The company is trying every means to recover the losses caused by this incident."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4196",
+    "hanzi": "挽救",
+    "pinyin": "wǎnjiù",
+    "meaning": {
+      "vi": "cứu vớt; cứu sống",
+      "en": "to save; to rescue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生全力抢救，终于挽救了病人的生命。",
+      "pinyin": "Yīshēng quánlì qiǎngjiù, zhōngyú wǎnjiù le bìngrén de shēngmìng.",
+      "meaning": {
+        "vi": "Bác sĩ dốc sức cấp cứu, cuối cùng đã cứu được tính mạng bệnh nhân.",
+        "en": "The doctors did everything they could and finally saved the patient's life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4197",
+    "hanzi": "万能",
+    "pinyin": "wànnéng",
+    "meaning": {
+      "vi": "vạn năng; đa năng",
+      "en": "all-purpose; omnipotent; universal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "世上没有万能的办法，遇到问题要具体分析。",
+      "pinyin": "Shìshàng méiyǒu wànnéng de bànfǎ, yùdào wèntí yào jùtǐ fēnxī.",
+      "meaning": {
+        "vi": "Trên đời không có cách vạn năng nào cả, gặp vấn đề phải phân tích cụ thể.",
+        "en": "There is no one-size-fits-all solution in the world; problems must be analyzed case by case."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4198",
+    "hanzi": "晚年",
+    "pinyin": "wǎnnián",
+    "meaning": {
+      "vi": "tuổi già; những năm cuối đời",
+      "en": "old age; one's later years"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "退休以后，外公在乡下过着安静幸福的晚年。",
+      "pinyin": "Tuìxiū yǐhòu, wàigōng zài xiāngxià guòzhe ānjìng xìngfú de wǎnnián.",
+      "meaning": {
+        "vi": "Sau khi nghỉ hưu, ông ngoại sống tuổi già bình yên hạnh phúc ở quê.",
+        "en": "After retiring, my grandfather lived a quiet and happy old age in the countryside."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4199",
+    "hanzi": "玩弄",
+    "pinyin": "wánnòng",
+    "meaning": {
+      "vi": "đùa giỡn; lợi dụng; thao túng",
+      "en": "to toy with; to trifle with; to manipulate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "真诚是交友的基础，千万不要玩弄别人的感情。",
+      "pinyin": "Zhēnchéng shì jiāoyǒu de jīchǔ, qiānwàn búyào wánnòng biérén de gǎnqíng.",
+      "meaning": {
+        "vi": "Chân thành là nền tảng của tình bạn, đừng bao giờ đùa giỡn tình cảm của người khác.",
+        "en": "Sincerity is the basis of friendship; never toy with other people's feelings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4200",
+    "hanzi": "顽皮",
+    "pinyin": "wánpí",
+    "meaning": {
+      "vi": "nghịch ngợm; tinh nghịch",
+      "en": "naughty; mischievous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "邻居家的那只小狗有点顽皮，总爱咬鞋子。",
+      "pinyin": "Línjū jiā de nà zhī xiǎogǒu yǒudiǎn wánpí, zǒng ài yǎo xiézi.",
+      "meaning": {
+        "vi": "Con chó nhỏ nhà hàng xóm hơi nghịch, cứ thích cắn giày dép.",
+        "en": "The neighbor's puppy is a bit mischievous and always loves chewing on shoes."
+      }
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_2051",
+    "hanzi": "揭晓",
+    "pinyin": "jiēxiǎo",
+    "meaning": {
+      "vi": "công bố kết quả",
+      "en": "to announce; to reveal (results)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛的结果终于揭晓了。",
+      "pinyin": "Bǐsài de jiéguǒ zhōngyú jiēxiǎo le.",
+      "meaning": {
+        "vi": "Kết quả của cuộc thi cuối cùng cũng đã được công bố.",
+        "en": "The result of the competition has finally been announced."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2052",
+    "hanzi": "介意",
+    "pinyin": "jièyì",
+    "meaning": {
+      "vi": "để ý; bận tâm",
+      "en": "to mind; to care"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果你不介意，我想坐在这里。",
+      "pinyin": "Rúguǒ nǐ bú jièyì, wǒ xiǎng zuò zài zhèlǐ.",
+      "meaning": {
+        "vi": "Nếu bạn không phiền, tôi muốn ngồi ở đây.",
+        "en": "If you don't mind, I'd like to sit here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2053",
+    "hanzi": "节衣缩食",
+    "pinyin": "jiéyī-suōshí",
+    "meaning": {
+      "vi": "thắt lưng buộc bụng; tiết kiệm ăn mặc",
+      "en": "to economize on food and clothing; to scrimp and save"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了供孩子上学，父母一直节衣缩食。",
+      "pinyin": "Wèile gōng háizi shàngxué, fùmǔ yìzhí jiéyī-suōshí.",
+      "meaning": {
+        "vi": "Để nuôi con ăn học, bố mẹ luôn thắt lưng buộc bụng.",
+        "en": "To put their children through school, the parents scrimped and saved."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2054",
+    "hanzi": "借用",
+    "pinyin": "jièyòng",
+    "meaning": {
+      "vi": "mượn dùng",
+      "en": "to borrow (for use)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请问我可以借用一下你的笔吗？",
+      "pinyin": "Qǐngwèn wǒ kěyǐ jièyòng yíxià nǐ de bǐ ma?",
+      "meaning": {
+        "vi": "Xin hỏi tôi có thể mượn dùng bút của bạn một chút được không?",
+        "en": "Excuse me, may I borrow your pen for a moment?"
+      }
+    }
+  },
+  {
+    "id": "hsk7_2055",
+    "hanzi": "介于",
+    "pinyin": "jièyú",
+    "meaning": {
+      "vi": "nằm giữa",
+      "en": "to lie between; to fall between"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个项目的预算介于五万到八万之间。",
+      "pinyin": "Zhège xiàngmù de yùsuàn jièyú wǔ wàn dào bā wàn zhījiān.",
+      "meaning": {
+        "vi": "Ngân sách của dự án này nằm trong khoảng từ năm mươi nghìn đến tám mươi nghìn.",
+        "en": "The budget for this project lies between fifty thousand and eighty thousand."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2056",
+    "hanzi": "解约",
+    "pinyin": "jiěyuē",
+    "meaning": {
+      "vi": "hủy hợp đồng; chấm dứt hợp đồng",
+      "en": "to terminate a contract; to cancel an agreement"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方协商后决定提前解约。",
+      "pinyin": "Shuāngfāng xiéshāng hòu juédìng tíqián jiěyuē.",
+      "meaning": {
+        "vi": "Sau khi thương lượng, hai bên quyết định chấm dứt hợp đồng trước thời hạn.",
+        "en": "After negotiation, both sides decided to terminate the contract early."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2057",
+    "hanzi": "节制",
+    "pinyin": "jiézhì",
+    "meaning": {
+      "vi": "tiết chế; kiềm chế",
+      "en": "to restrain; to moderate; self-restraint"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "年轻人饮食要有节制，少喝甜饮料。",
+      "pinyin": "Niánqīngrén yǐnshí yào yǒu jiézhì, shǎo hē tián yǐnliào.",
+      "meaning": {
+        "vi": "Người trẻ ăn uống cần có tiết chế, ít uống đồ uống ngọt.",
+        "en": "Young people should be moderate in their diet and drink fewer sugary beverages."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2058",
+    "hanzi": "继父",
+    "pinyin": "jìfù",
+    "meaning": {
+      "vi": "cha dượng",
+      "en": "stepfather"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "继父对她一直像亲生女儿一样好。",
+      "pinyin": "Jìfù duì tā yìzhí xiàng qīnshēng nǚ'ér yíyàng hǎo.",
+      "meaning": {
+        "vi": "Cha dượng luôn đối xử tốt với cô ấy như con gái ruột.",
+        "en": "Her stepfather has always treated her as kindly as his own daughter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2059",
+    "hanzi": "肌肤",
+    "pinyin": "jīfū",
+    "meaning": {
+      "vi": "da thịt; làn da",
+      "en": "skin"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天天气干燥，要注意保护肌肤。",
+      "pinyin": "Dōngtiān tiānqì gānzào, yào zhùyì bǎohù jīfū.",
+      "meaning": {
+        "vi": "Mùa đông thời tiết hanh khô, cần chú ý bảo vệ làn da.",
+        "en": "The weather is dry in winter, so you should take care to protect your skin."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2060",
+    "hanzi": "急功近利",
+    "pinyin": "jígōng-jìnlì",
+    "meaning": {
+      "vi": "nóng vội cầu lợi trước mắt",
+      "en": "eager for quick success and instant benefit"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做研究不能急功近利，要踏踏实实。",
+      "pinyin": "Zuò yánjiū bùnéng jígōng-jìnlì, yào tātāshíshí.",
+      "meaning": {
+        "vi": "Làm nghiên cứu không thể nóng vội cầu lợi trước mắt, phải làm việc vững chắc.",
+        "en": "When doing research, one must not chase quick results, but work steadily."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2061",
+    "hanzi": "籍贯",
+    "pinyin": "jíguàn",
+    "meaning": {
+      "vi": "quê quán; nguyên quán",
+      "en": "native place; ancestral home"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张表格需要填写姓名和籍贯。",
+      "pinyin": "Zhè zhāng biǎogé xūyào tiánxiě xìngmíng hé jíguàn.",
+      "meaning": {
+        "vi": "Tờ đơn này cần điền họ tên và quê quán.",
+        "en": "This form requires your name and native place."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2062",
+    "hanzi": "机关",
+    "pinyin": "jīguān",
+    "meaning": {
+      "vi": "cơ quan; đơn vị; cơ cấu máy móc; mưu kế",
+      "en": "office; agency; mechanism; trick"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在一家国家机关工作了很多年。",
+      "pinyin": "Tā zài yì jiā guójiā jīguān gōngzuò le hěn duō nián.",
+      "meaning": {
+        "vi": "Anh ấy đã làm việc nhiều năm ở một cơ quan nhà nước.",
+        "en": "He has worked in a government agency for many years."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2063",
+    "hanzi": "激光",
+    "pinyin": "jīguāng",
+    "meaning": {
+      "vi": "tia laser",
+      "en": "laser"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医院现在可以用激光做眼科手术。",
+      "pinyin": "Yīyuàn xiànzài kěyǐ yòng jīguāng zuò yǎnkē shǒushù.",
+      "meaning": {
+        "vi": "Bệnh viện hiện nay có thể dùng tia laser để phẫu thuật mắt.",
+        "en": "Hospitals can now use lasers to perform eye surgery."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2064",
+    "hanzi": "记号",
+    "pinyin": "jìhao",
+    "meaning": {
+      "vi": "ký hiệu; dấu hiệu",
+      "en": "mark; sign"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我在书上做了一个记号，方便下次找。",
+      "pinyin": "Wǒ zài shū shàng zuò le yígè jìhao, fāngbiàn xià cì zhǎo.",
+      "meaning": {
+        "vi": "Tôi đánh một dấu hiệu trên sách để lần sau dễ tìm.",
+        "en": "I made a mark in the book so it's easy to find next time."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2065",
+    "hanzi": "激化",
+    "pinyin": "jīhuà",
+    "meaning": {
+      "vi": "làm gay gắt; làm trầm trọng thêm",
+      "en": "to intensify; to sharpen (conflict)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种做法只会进一步激化双方的矛盾。",
+      "pinyin": "Zhè zhǒng zuòfǎ zhǐ huì jìnyíbù jīhuà shuāngfāng de máodùn.",
+      "meaning": {
+        "vi": "Cách làm này chỉ khiến mâu thuẫn giữa hai bên thêm gay gắt.",
+        "en": "This approach will only further intensify the conflict between the two sides."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2066",
+    "hanzi": "集会",
+    "pinyin": "jíhuì",
+    "meaning": {
+      "vi": "tụ họp; mít-tinh; cuộc họp mặt",
+      "en": "to assemble; to rally; assembly; gathering"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末广场上举行了一场和平集会。",
+      "pinyin": "Zhōumò guǎngchǎng shàng jǔxíng le yì chǎng hépíng jíhuì.",
+      "meaning": {
+        "vi": "Cuối tuần trên quảng trường đã diễn ra một cuộc mít-tinh hòa bình.",
+        "en": "A peaceful gathering was held in the square over the weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2067",
+    "hanzi": "忌讳",
+    "pinyin": "jìhuì",
+    "meaning": {
+      "vi": "kiêng kỵ; điều kiêng kỵ",
+      "en": "to avoid as taboo; taboo"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "聊天时尽量别谈别人忌讳的话题。",
+      "pinyin": "Liáotiān shí jǐnliàng bié tán biérén jìhuì de huàtí.",
+      "meaning": {
+        "vi": "Khi trò chuyện cố gắng đừng nhắc đến chủ đề người khác kiêng kỵ.",
+        "en": "When chatting, try not to bring up topics that others consider taboo."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2068",
+    "hanzi": "激活",
+    "pinyin": "jīhuó",
+    "meaning": {
+      "vi": "kích hoạt",
+      "en": "to activate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "拿到新银行卡后，需要去柜台激活。",
+      "pinyin": "Nádào xīn yínhángkǎ hòu, xūyào qù guìtái jīhuó.",
+      "meaning": {
+        "vi": "Sau khi nhận thẻ ngân hàng mới, cần ra quầy để kích hoạt.",
+        "en": "After receiving your new bank card, you need to go to the counter to activate it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2069",
+    "hanzi": "基建",
+    "pinyin": "jījiàn",
+    "meaning": {
+      "vi": "xây dựng cơ sở hạ tầng",
+      "en": "infrastructure construction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这座城市今年加大了基建投资。",
+      "pinyin": "Zhè zuò chéngshì jīnnián jiādà le jījiàn tóuzī.",
+      "meaning": {
+        "vi": "Thành phố này năm nay đã tăng cường đầu tư xây dựng cơ sở hạ tầng.",
+        "en": "This city increased its investment in infrastructure this year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2070",
+    "hanzi": "计较",
+    "pinyin": "jìjiào",
+    "meaning": {
+      "vi": "so đo; tính toán chi li",
+      "en": "to haggle over; to fuss about; to mind"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "朋友之间不要总是计较一点儿小事。",
+      "pinyin": "Péngyou zhījiān búyào zǒngshì jìjiào yìdiǎnr xiǎoshì.",
+      "meaning": {
+        "vi": "Giữa bạn bè đừng luôn so đo vài chuyện nhỏ nhặt.",
+        "en": "Friends shouldn't always fuss over little things."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2071",
+    "hanzi": "寂静",
+    "pinyin": "jìjìng",
+    "meaning": {
+      "vi": "yên tĩnh; tĩnh mịch",
+      "en": "quiet; silent; still"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "深夜的小巷显得格外寂静。",
+      "pinyin": "Shēnyè de xiǎoxiàng xiǎnde géwài jìjìng.",
+      "meaning": {
+        "vi": "Con hẻm nhỏ về đêm khuya trông vô cùng tĩnh mịch.",
+        "en": "The little alley feels unusually quiet late at night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2072",
+    "hanzi": "基金会",
+    "pinyin": "jījīnhuì",
+    "meaning": {
+      "vi": "quỹ; tổ chức quỹ",
+      "en": "foundation (organization)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家慈善基金会资助了许多学生。",
+      "pinyin": "Zhè jiā císhàn jījīnhuì zīzhù le xǔduō xuésheng.",
+      "meaning": {
+        "vi": "Quỹ từ thiện này đã tài trợ cho rất nhiều học sinh.",
+        "en": "This charitable foundation has sponsored many students."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2073",
+    "hanzi": "急剧",
+    "pinyin": "jíjù",
+    "meaning": {
+      "vi": "đột ngột; dữ dội; nhanh chóng",
+      "en": "rapid; sharp; drastic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨晚冷空气来了，气温急剧下降。",
+      "pinyin": "Zuówǎn lěng kōngqì lái le, qìwēn jíjù xiàjiàng.",
+      "meaning": {
+        "vi": "Tối qua không khí lạnh tràn về, nhiệt độ giảm đột ngột.",
+        "en": "A cold front arrived last night, and the temperature dropped sharply."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2074",
+    "hanzi": "即可",
+    "pinyin": "jíkě",
+    "meaning": {
+      "vi": "là có thể ngay; chỉ cần... là được",
+      "en": "will do; is enough; can immediately"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你只需在网上提交申请即可。",
+      "pinyin": "Nǐ zhǐ xū zài wǎngshàng tíjiāo shēnqǐng jíkě.",
+      "meaning": {
+        "vi": "Bạn chỉ cần nộp đơn trên mạng là được.",
+        "en": "You only need to submit the application online."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2075",
+    "hanzi": "忌口",
+    "pinyin": "jìkǒu",
+    "meaning": {
+      "vi": "kiêng ăn; ăn kiêng (khi bệnh)",
+      "en": "to avoid certain foods (for health reasons)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生叮嘱他吃药期间要注意忌口。",
+      "pinyin": "Yīshēng dīngzhǔ tā chīyào qījiān yào zhùyì jìkǒu.",
+      "meaning": {
+        "vi": "Bác sĩ dặn anh ấy trong thời gian uống thuốc phải chú ý kiêng khem ăn uống.",
+        "en": "The doctor reminded him to avoid certain foods while taking the medicine."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2076",
+    "hanzi": "吉利",
+    "pinyin": "jílì",
+    "meaning": {
+      "vi": "may mắn; cát lợi; tốt lành",
+      "en": "auspicious; lucky"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "过年时大家总爱说一些吉利的话。",
+      "pinyin": "Guònián shí dàjiā zǒng ài shuō yìxiē jílì de huà.",
+      "meaning": {
+        "vi": "Dịp Tết mọi người luôn thích nói những lời may mắn tốt lành.",
+        "en": "During the New Year, people always like to say auspicious words."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2077",
+    "hanzi": "极力",
+    "pinyin": "jílì",
+    "meaning": {
+      "vi": "ra sức; hết sức",
+      "en": "to do one's utmost; strongly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他极力向我们推荐这家小餐馆。",
+      "pinyin": "Tā jílì xiàng wǒmen tuījiàn zhè jiā xiǎo cānguǎn.",
+      "meaning": {
+        "vi": "Anh ấy hết sức giới thiệu với chúng tôi quán ăn nhỏ này.",
+        "en": "He strongly recommended this little restaurant to us."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2078",
+    "hanzi": "剂量",
+    "pinyin": "jìliàng",
+    "meaning": {
+      "vi": "liều lượng",
+      "en": "dosage; dose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请严格按照医生开的剂量吃药。",
+      "pinyin": "Qǐng yángé ànzhào yīshēng kāi de jìliàng chīyào.",
+      "meaning": {
+        "vi": "Xin hãy uống thuốc nghiêm ngặt theo liều lượng bác sĩ kê.",
+        "en": "Please take the medicine strictly according to the dosage prescribed by the doctor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2079",
+    "hanzi": "脊梁",
+    "pinyin": "jǐliáng",
+    "meaning": {
+      "vi": "xương sống; trụ cột",
+      "en": "spine; backbone"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坐着看书时要把脊梁挺直。",
+      "pinyin": "Zuòzhe kànshū shí yào bǎ jǐliáng tǐngzhí.",
+      "meaning": {
+        "vi": "Khi ngồi đọc sách cần giữ thẳng sống lưng.",
+        "en": "Keep your spine straight when sitting and reading."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2080",
+    "hanzi": "机灵",
+    "pinyin": "jīling",
+    "meaning": {
+      "vi": "lanh lợi; nhanh trí",
+      "en": "clever; quick-witted; smart"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这孩子真机灵，一教就会。",
+      "pinyin": "Zhè háizi zhēn jīling, yì jiāo jiù huì.",
+      "meaning": {
+        "vi": "Đứa bé này thật lanh lợi, dạy một lần là biết ngay.",
+        "en": "This child is really quick-witted and learns as soon as she's taught."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2081",
+    "hanzi": "机密",
+    "pinyin": "jīmì",
+    "meaning": {
+      "vi": "cơ mật; bí mật quan trọng",
+      "en": "confidential; top secret"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份文件属于公司机密，不能外传。",
+      "pinyin": "Zhè fèn wénjiàn shǔyú gōngsī jīmì, bùnéng wàichuán.",
+      "meaning": {
+        "vi": "Tài liệu này thuộc cơ mật của công ty, không được tiết lộ ra ngoài.",
+        "en": "This document is a company secret and cannot be shared externally."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2082",
+    "hanzi": "继母",
+    "pinyin": "jìmǔ",
+    "meaning": {
+      "vi": "mẹ kế",
+      "en": "stepmother"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的继母每天都早起为他做早饭。",
+      "pinyin": "Tā de jìmǔ měitiān dōu zǎoqǐ wèi tā zuò zǎofàn.",
+      "meaning": {
+        "vi": "Mẹ kế của anh ấy ngày nào cũng dậy sớm nấu bữa sáng cho anh ấy.",
+        "en": "His stepmother gets up early every day to make breakfast for him."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2083",
+    "hanzi": "劲",
+    "pinyin": "jìn",
+    "meaning": {
+      "vi": "sức; lực; hứng thú",
+      "en": "strength; energy; vigor"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他使了很大的劲才把门推开。",
+      "pinyin": "Tā shǐ le hěn dà de jìn cái bǎ mén tuīkāi.",
+      "meaning": {
+        "vi": "Anh ấy dùng rất nhiều sức mới đẩy được cửa ra.",
+        "en": "He used a lot of strength to push the door open."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2084",
+    "hanzi": "尽",
+    "pinyin": "jǐn",
+    "meaning": {
+      "vi": "cố hết mức; ưu tiên trước",
+      "en": "to try one's best; to give priority to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "明天早上有课，请你尽量早点来。",
+      "pinyin": "Míngtiān zǎoshang yǒu kè, qǐng nǐ jǐnliàng zǎodiǎn lái.",
+      "meaning": {
+        "vi": "Sáng mai có tiết học, bạn hãy cố gắng đến sớm một chút nhé.",
+        "en": "There is class tomorrow morning, so please try to come a little early."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2085",
+    "hanzi": "筋",
+    "pinyin": "jīn",
+    "meaning": {
+      "vi": "gân",
+      "en": "tendon; sinew; muscle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "游泳前要先热身，以免腿抽筋。",
+      "pinyin": "Yóuyǒng qián yào xiān rèshēn, yǐmiǎn tuǐ chōujīn.",
+      "meaning": {
+        "vi": "Trước khi bơi cần khởi động trước để tránh bị chuột rút chân.",
+        "en": "Warm up before swimming so your legs don't cramp up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2086",
+    "hanzi": "禁不住",
+    "pinyin": "jīnbuzhù",
+    "meaning": {
+      "vi": "không kìm được; không nhịn được",
+      "en": "cannot help (doing something); unable to bear"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听了他的笑话，大家都禁不住笑了。",
+      "pinyin": "Tīng le tā de xiàohua, dàjiā dōu jīnbuzhù xiào le.",
+      "meaning": {
+        "vi": "Nghe xong chuyện cười của anh ấy, mọi người đều không nhịn được cười.",
+        "en": "Hearing his joke, everyone couldn't help laughing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2087",
+    "hanzi": "进程",
+    "pinyin": "jìnchéng",
+    "meaning": {
+      "vi": "tiến trình",
+      "en": "process; course; progress"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们正在想办法加快项目的进程。",
+      "pinyin": "Wǒmen zhèngzài xiǎng bànfǎ jiākuài xiàngmù de jìnchéng.",
+      "meaning": {
+        "vi": "Chúng tôi đang tìm cách đẩy nhanh tiến trình của dự án.",
+        "en": "We are figuring out ways to speed up the progress of the project."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2088",
+    "hanzi": "紧凑",
+    "pinyin": "jǐncòu",
+    "meaning": {
+      "vi": "dày đặc; gọn gàng; chặt chẽ",
+      "en": "tight; compact; well-paced"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这两天的行程安排得非常紧凑。",
+      "pinyin": "Zhè liǎng tiān de xíngchéng ānpái de fēicháng jǐncòu.",
+      "meaning": {
+        "vi": "Lịch trình hai ngày này được sắp xếp rất dày đặc.",
+        "en": "The schedule for these two days is packed very tightly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2089",
+    "hanzi": "竟",
+    "pinyin": "jìng",
+    "meaning": {
+      "vi": "không ngờ lại; vậy mà lại",
+      "en": "unexpectedly; actually"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没想到他竟把这么重要的事忘了。",
+      "pinyin": "Méi xiǎngdào tā jìng bǎ zhème zhòngyào de shì wàng le.",
+      "meaning": {
+        "vi": "Không ngờ anh ấy lại quên mất chuyện quan trọng như vậy.",
+        "en": "I didn't expect that he would actually forget something so important."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2090",
+    "hanzi": "敬",
+    "pinyin": "jìng",
+    "meaning": {
+      "vi": "kính trọng; mời (rượu, trà)",
+      "en": "to respect; to offer respectfully (a drink)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家举起杯子，向老师敬了一杯茶。",
+      "pinyin": "Dàjiā jǔqǐ bēizi, xiàng lǎoshī jìng le yì bēi chá.",
+      "meaning": {
+        "vi": "Mọi người nâng cốc, kính mời thầy giáo một chén trà.",
+        "en": "Everyone raised their cups to respectfully offer the teacher a cup of tea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2091",
+    "hanzi": "茎",
+    "pinyin": "jīng",
+    "meaning": {
+      "vi": "thân cây; cuống",
+      "en": "stem; stalk"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这朵花的茎折断了，要赶紧插在水里。",
+      "pinyin": "Zhè duǒ huā de jīng zhéduàn le, yào gǎnjǐn chā zài shuǐ lǐ.",
+      "meaning": {
+        "vi": "Cuống của bông hoa này gãy rồi, phải mau cắm vào nước.",
+        "en": "The stem of this flower broke, so put it in water right away."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2092",
+    "hanzi": "经",
+    "pinyin": "jīng",
+    "meaning": {
+      "vi": "trải qua; chịu đựng được",
+      "en": "to undergo; to endure; to withstand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种布料很结实，经得起反复洗。",
+      "pinyin": "Zhè zhǒng bùliào hěn jiēshi, jīngdeqǐ fǎnfù xǐ.",
+      "meaning": {
+        "vi": "Loại vải này rất bền, chịu được giặt đi giặt lại.",
+        "en": "This fabric is very sturdy and can withstand repeated washing."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2093",
+    "hanzi": "精",
+    "pinyin": "jīng",
+    "meaning": {
+      "vi": "tinh túy; tinh tế; khéo léo; lanh lợi",
+      "en": "refined; shrewd; skilled; exact"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷虽然年纪大了，算账却很精。",
+      "pinyin": "Yéye suīrán niánjì dà le, suànzhàng què hěn jīng.",
+      "meaning": {
+        "vi": "Ông nội tuy đã lớn tuổi nhưng tính toán sổ sách vẫn rất sắc sảo.",
+        "en": "Although Grandpa is old, he is very sharp with numbers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2094",
+    "hanzi": "鲸",
+    "pinyin": "jīng",
+    "meaning": {
+      "vi": "cá voi",
+      "en": "whale"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "蓝鲸是地球上体型最大的动物。",
+      "pinyin": "Lánjīng shì dìqiú shàng tǐxíng zuì dà de dòngwù.",
+      "meaning": {
+        "vi": "Cá voi xanh là loài động vật có kích thước lớn nhất trên Trái Đất.",
+        "en": "The blue whale is the largest animal on Earth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2095",
+    "hanzi": "敬爱",
+    "pinyin": "jìng'ài",
+    "meaning": {
+      "vi": "kính yêu",
+      "en": "to respect and love; beloved"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "同学们都非常敬爱这位老校长。",
+      "pinyin": "Tóngxuémen dōu fēicháng jìng'ài zhè wèi lǎo xiàozhǎng.",
+      "meaning": {
+        "vi": "Các bạn học sinh đều vô cùng kính yêu vị hiệu trưởng già này.",
+        "en": "The students all deeply respect and love this veteran principal."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2096",
+    "hanzi": "敬而远之",
+    "pinyin": "jìng'éryuǎnzhī",
+    "meaning": {
+      "vi": "kính trọng nhưng tránh xa; giữ khoảng cách",
+      "en": "to respect someone from a distance; to keep at arm's length"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他脾气太怪，大家都对他敬而远之。",
+      "pinyin": "Tā píqi tài guài, dàjiā dōu duì tā jìng'éryuǎnzhī.",
+      "meaning": {
+        "vi": "Tính tình anh ấy kỳ quặc quá nên mọi người đều giữ khoảng cách với anh ấy.",
+        "en": "His temper is so strange that everyone keeps him at arm's length."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2097",
+    "hanzi": "警报",
+    "pinyin": "jǐngbào",
+    "meaning": {
+      "vi": "báo động; còi báo động",
+      "en": "alarm; alert; warning"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大楼的消防警报突然响了起来。",
+      "pinyin": "Dàlóu de xiāofáng jǐngbào tūrán xiǎng le qǐlái.",
+      "meaning": {
+        "vi": "Còi báo cháy của tòa nhà bỗng nhiên vang lên.",
+        "en": "The building's fire alarm suddenly went off."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2098",
+    "hanzi": "精彩纷呈",
+    "pinyin": "jīngcǎi-fēnchéng",
+    "meaning": {
+      "vi": "đặc sắc phong phú; liên tiếp xuất hiện nhiều tiết mục hay",
+      "en": "brilliant and varied; full of wonderful highlights"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "昨晚的文艺晚会节目精彩纷呈。",
+      "pinyin": "Zuówǎn de wényì wǎnhuì jiémù jīngcǎi-fēnchéng.",
+      "meaning": {
+        "vi": "Các tiết mục trong đêm văn nghệ tối qua vô cùng đặc sắc và phong phú.",
+        "en": "Last night's gala was full of varied and wonderful performances."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2099",
+    "hanzi": "精打细算",
+    "pinyin": "jīngdǎ-xìsuàn",
+    "meaning": {
+      "vi": "tính toán chi li; chi tiêu tiết kiệm",
+      "en": "to budget carefully; to calculate down to the penny"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈过日子一向精打细算，从不浪费。",
+      "pinyin": "Māma guò rìzi yíxiàng jīngdǎ-xìsuàn, cóngbù làngfèi.",
+      "meaning": {
+        "vi": "Mẹ sống trước giờ luôn tính toán chi li, chưa bao giờ lãng phí.",
+        "en": "Mom has always budgeted carefully and never wastes money."
+      }
+    }
+  },
+  {
+    "id": "hsk7_2100",
+    "hanzi": "境地",
+    "pinyin": "jìngdì",
+    "meaning": {
+      "vi": "hoàn cảnh; tình thế",
+      "en": "situation; plight; condition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司目前陷入了非常尴尬的境地。",
+      "pinyin": "Gōngsī mùqián xiànrù le fēicháng gāngà de jìngdì.",
+      "meaning": {
+        "vi": "Công ty hiện đang rơi vào tình thế vô cùng khó xử.",
+        "en": "The company is currently stuck in a very awkward situation."
+      }
+    }
+  }
+]

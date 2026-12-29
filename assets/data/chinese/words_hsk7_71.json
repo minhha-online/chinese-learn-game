@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_3501",
+    "hanzi": "上岗",
+    "pinyin": "shànggǎng",
+    "meaning": {
+      "vi": "vào ca; nhận việc; lên vị trí công tác",
+      "en": "to go on duty; to take up one's post"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新员工必须先培训才能正式上岗。",
+      "pinyin": "Xīn yuángōng bìxū xiān péixùn cáinéng zhèngshì shànggǎng.",
+      "meaning": {
+        "vi": "Nhân viên mới bắt buộc phải qua đào tạo rồi mới chính thức nhận việc.",
+        "en": "New employees must complete training before officially starting on the job."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3502",
+    "hanzi": "商贾",
+    "pinyin": "shānggǔ",
+    "meaning": {
+      "vi": "thương nhân; giới buôn bán (trang trọng)",
+      "en": "merchants; traders (formal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "古时候各地商贾都来这座小镇做生意。",
+      "pinyin": "Gǔ shíhou gèdì shānggǔ dōu lái zhè zuò xiǎozhèn zuò shēngyi.",
+      "meaning": {
+        "vi": "Thời xưa thương nhân khắp nơi đều đến thị trấn nhỏ này buôn bán.",
+        "en": "In ancient times, merchants from everywhere came to this small town to do business."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3503",
+    "hanzi": "伤痕",
+    "pinyin": "shānghén",
+    "meaning": {
+      "vi": "vết thương; vết sẹo (cả nghĩa bóng)",
+      "en": "scar; wound (also figurative)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的手臂上还留着小时候的伤痕。",
+      "pinyin": "Tā de shǒubì shàng hái liúzhe xiǎoshíhou de shānghén.",
+      "meaning": {
+        "vi": "Trên cánh tay anh ấy vẫn còn vết sẹo từ hồi nhỏ.",
+        "en": "He still has a scar on his arm from childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3504",
+    "hanzi": "上火",
+    "pinyin": "shànghuǒ",
+    "meaning": {
+      "vi": "nóng trong người; bốc hỏa",
+      "en": "to suffer from excessive internal heat; to get angry"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近吃辣太多，嗓子疼得上火了。",
+      "pinyin": "Zuìjìn chī là tài duō, sǎngzi téng de shànghuǒ le.",
+      "meaning": {
+        "vi": "Gần đây ăn cay nhiều quá, nóng trong đến mức đau họng.",
+        "en": "I've been eating too much spicy food lately and got a sore throat from internal heat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3505",
+    "hanzi": "商机",
+    "pinyin": "shāngjī",
+    "meaning": {
+      "vi": "cơ hội kinh doanh",
+      "en": "business opportunity"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他很快发现了这里的巨大商机。",
+      "pinyin": "Tā hěn kuài fāxiàn le zhèlǐ de jùdà shāngjī.",
+      "meaning": {
+        "vi": "Anh ấy nhanh chóng phát hiện ra cơ hội kinh doanh to lớn ở đây.",
+        "en": "He quickly spotted the huge business opportunity here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3506",
+    "hanzi": "上空",
+    "pinyin": "shàngkōng",
+    "meaning": {
+      "vi": "bầu trời phía trên; không phận phía trên",
+      "en": "sky above; overhead"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几只白鸟在湖面上空自由地飞翔。",
+      "pinyin": "Jǐ zhī báiniǎo zài húmiàn shàngkōng zìyóu de fēixiáng.",
+      "meaning": {
+        "vi": "Mấy con chim trắng đang tự do bay lượn trên bầu trời mặt hồ.",
+        "en": "Several white birds are soaring freely over the lake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3507",
+    "hanzi": "尚且",
+    "pinyin": "shàngqiě",
+    "meaning": {
+      "vi": "ngay cả… còn…; huống hồ",
+      "en": "even (often paired with 何况, let alone)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大人尚且觉得难，何况是小孩子呢？",
+      "pinyin": "Dàren shàngqiě juéde nán, hékuàng shì xiǎoháizi ne?",
+      "meaning": {
+        "vi": "Ngay cả người lớn còn thấy khó, huống chi là trẻ con?",
+        "en": "Even adults find it difficult, let alone children."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3508",
+    "hanzi": "上任",
+    "pinyin": "shàngrèn",
+    "meaning": {
+      "vi": "nhậm chức; lên nhận chức",
+      "en": "to take office; to assume a post"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新校长下个月正式上任。",
+      "pinyin": "Xīn xiàozhǎng xià ge yuè zhèngshì shàngrèn.",
+      "meaning": {
+        "vi": "Hiệu trưởng mới sẽ chính thức nhậm chức vào tháng sau.",
+        "en": "The new principal officially takes office next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3509",
+    "hanzi": "赏识",
+    "pinyin": "shǎngshí",
+    "meaning": {
+      "vi": "đánh giá cao; trọng dụng; coi trọng",
+      "en": "to appreciate; to recognize the worth of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他工作认真，很受老板赏识。",
+      "pinyin": "Tā gōngzuò rènzhēn, hěn shòu lǎobǎn shǎngshí.",
+      "meaning": {
+        "vi": "Anh ấy làm việc chăm chỉ, rất được sếp đánh giá cao.",
+        "en": "He works diligently and is greatly appreciated by the boss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3510",
+    "hanzi": "伤势",
+    "pinyin": "shāngshì",
+    "meaning": {
+      "vi": "tình trạng vết thương; mức độ chấn thương",
+      "en": "condition of an injury"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过治疗，他的伤势已经稳定下来。",
+      "pinyin": "Jīngguò zhìliáo, tā de shāngshì yǐjīng wěndìng xiàlái.",
+      "meaning": {
+        "vi": "Sau khi điều trị, tình trạng vết thương của anh ấy đã ổn định.",
+        "en": "After treatment, his injury has stabilized."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3511",
+    "hanzi": "上司",
+    "pinyin": "shàngsi",
+    "meaning": {
+      "vi": "cấp trên; sếp",
+      "en": "superior; boss"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每个周五他都要向上司汇报进度。",
+      "pinyin": "Měi ge zhōuwǔ tā dōu yào xiàng shàngsi huìbào jìndù.",
+      "meaning": {
+        "vi": "Mỗi thứ Sáu anh ấy đều phải báo cáo tiến độ cho cấp trên.",
+        "en": "Every Friday he has to report progress to his boss."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3512",
+    "hanzi": "上诉",
+    "pinyin": "shàngsù",
+    "meaning": {
+      "vi": "kháng cáo",
+      "en": "to appeal (a court ruling)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果对判决不满，可以依法上诉。",
+      "pinyin": "Rúguǒ duì pànjué bùmǎn, kěyǐ yīfǎ shàngsù.",
+      "meaning": {
+        "vi": "Nếu không hài lòng với phán quyết, có thể kháng cáo theo pháp luật.",
+        "en": "If dissatisfied with the ruling, you may appeal according to law."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3513",
+    "hanzi": "商讨",
+    "pinyin": "shāngtǎo",
+    "meaning": {
+      "vi": "bàn bạc; thảo luận",
+      "en": "to discuss; to confer"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家坐下来一起商讨解决办法。",
+      "pinyin": "Dàjiā zuò xiàlái yìqǐ shāngtǎo jiějué bànfǎ.",
+      "meaning": {
+        "vi": "Mọi người ngồi xuống cùng bàn bạc cách giải quyết.",
+        "en": "Everyone sat down to discuss a solution together."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3514",
+    "hanzi": "上调",
+    "pinyin": "shàngtiáo",
+    "meaning": {
+      "vi": "điều chỉnh tăng",
+      "en": "to adjust upward; to raise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今年夏天水电价格略有上调。",
+      "pinyin": "Jīnnián xiàtiān shuǐdiàn jiàgé lüè yǒu shàngtiáo.",
+      "meaning": {
+        "vi": "Mùa hè năm nay giá điện nước tăng nhẹ.",
+        "en": "Water and electricity prices have been slightly raised this summer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3515",
+    "hanzi": "山谷",
+    "pinyin": "shāngǔ",
+    "meaning": {
+      "vi": "thung lũng",
+      "en": "valley"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在安静的山谷里搭起帐篷。",
+      "pinyin": "Wǒmen zài ānjìng de shāngǔ lǐ dāqǐ zhàngpeng.",
+      "meaning": {
+        "vi": "Chúng tôi dựng lều trong một thung lũng yên tĩnh.",
+        "en": "We pitched our tent in a quiet valley."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3516",
+    "hanzi": "尚未",
+    "pinyin": "shàngwèi",
+    "meaning": {
+      "vi": "vẫn chưa",
+      "en": "not yet"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛的最终结果尚未公布。",
+      "pinyin": "Bǐsài de zuìzhōng jiéguǒ shàngwèi gōngbù.",
+      "meaning": {
+        "vi": "Kết quả cuối cùng của cuộc thi vẫn chưa được công bố.",
+        "en": "The final results of the competition have not yet been announced."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3517",
+    "hanzi": "上限",
+    "pinyin": "shàngxiàn",
+    "meaning": {
+      "vi": "giới hạn trên; mức tối đa",
+      "en": "upper limit; ceiling"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这张银行卡每天的消费有上限。",
+      "pinyin": "Zhè zhāng yínhángkǎ měitiān de xiāofèi yǒu shàngxiàn.",
+      "meaning": {
+        "vi": "Thẻ ngân hàng này có giới hạn chi tiêu hằng ngày.",
+        "en": "This bank card has a daily spending limit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3518",
+    "hanzi": "上行",
+    "pinyin": "shàngxíng",
+    "meaning": {
+      "vi": "đi lên; hướng lên",
+      "en": "to go upward; northbound"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请注意，这部电梯正在上行。",
+      "pinyin": "Qǐng zhùyì, zhè bù diàntī zhèngzài shàngxíng.",
+      "meaning": {
+        "vi": "Xin chú ý, thang máy này đang đi lên.",
+        "en": "Please note, this elevator is going up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3519",
+    "hanzi": "上演",
+    "pinyin": "shàngyǎn",
+    "meaning": {
+      "vi": "công diễn; diễn ra",
+      "en": "to stage; to perform; to unfold"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部经典话剧下周将在大剧院上演。",
+      "pinyin": "Zhè bù jīngdiǎn huàjù xiàzhōu jiāng zài dà jùyuàn shàngyǎn.",
+      "meaning": {
+        "vi": "Vở kịch kinh điển này tuần sau sẽ công diễn tại nhà hát lớn.",
+        "en": "This classic play will be staged at the grand theater next week."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3520",
+    "hanzi": "商议",
+    "pinyin": "shāngyì",
+    "meaning": {
+      "vi": "thương lượng; bàn bạc",
+      "en": "to discuss; to negotiate; to consult"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事等他和家人商议后再决定。",
+      "pinyin": "Zhè jiàn shì děng tā hé jiārén shāngyì hòu zài juédìng.",
+      "meaning": {
+        "vi": "Chuyện này đợi anh ấy bàn bạc với gia đình rồi mới quyết định.",
+        "en": "Wait until he discusses this with his family before deciding."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3521",
+    "hanzi": "上瘾",
+    "pinyin": "shàngyǐn",
+    "meaning": {
+      "vi": "nghiện; say mê đến khó bỏ",
+      "en": "to get addicted"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这游戏好玩归好玩，可别玩上瘾了。",
+      "pinyin": "Zhè yóuxì hǎowán guī hǎowán, kě bié wán shàngyǐn le.",
+      "meaning": {
+        "vi": "Trò chơi này vui thì vui thật, nhưng đừng chơi đến mức nghiện nhé.",
+        "en": "Fun as this game is, don't get addicted to it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3522",
+    "hanzi": "上映",
+    "pinyin": "shàngyìng",
+    "meaning": {
+      "vi": "công chiếu; ra rạp",
+      "en": "to be released (in cinemas); to be shown"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我最期待的电影下个月就要上映了。",
+      "pinyin": "Wǒ zuì qīdài de diànyǐng xià ge yuè jiù yào shàngyìng le.",
+      "meaning": {
+        "vi": "Bộ phim tôi mong chờ nhất tháng sau sẽ công chiếu rồi.",
+        "en": "The movie I'm looking forward to most is coming out next month."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3523",
+    "hanzi": "商用",
+    "pinyin": "shāngyòng",
+    "meaning": {
+      "vi": "dùng cho thương mại; thương dụng",
+      "en": "commercial; for commercial use"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这套软件有免费版和商用版两种。",
+      "pinyin": "Zhè tào ruǎnjiàn yǒu miǎnfèibǎn hé shāngyòngbǎn liǎng zhǒng.",
+      "meaning": {
+        "vi": "Bộ phần mềm này có hai phiên bản là miễn phí và thương mại.",
+        "en": "This software comes in two versions: free and commercial."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3524",
+    "hanzi": "上游",
+    "pinyin": "shàngyóu",
+    "meaning": {
+      "vi": "thượng nguồn; khâu đầu (chuỗi ngành)",
+      "en": "upper reaches; upstream"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条河的上游水质非常清澈。",
+      "pinyin": "Zhè tiáo hé de shàngyóu shuǐzhì fēicháng qīngchè.",
+      "meaning": {
+        "vi": "Nước ở thượng nguồn con sông này rất trong xanh.",
+        "en": "The water in the upper reaches of this river is crystal clear."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3525",
+    "hanzi": "山岭",
+    "pinyin": "shānlǐng",
+    "meaning": {
+      "vi": "dãy núi; sườn núi; đồi núi",
+      "en": "mountain ridge; mountain range"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "汽车翻过一道道山岭，终于到了村子。",
+      "pinyin": "Qìchē fānguò yídàodào shānlǐng, zhōngyú dào le cūnzi.",
+      "meaning": {
+        "vi": "Chiếc xe vượt qua từng dãy núi, cuối cùng cũng đến ngôi làng.",
+        "en": "The car crossed ridge after ridge and finally reached the village."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3526",
+    "hanzi": "山脉",
+    "pinyin": "shānmài",
+    "meaning": {
+      "vi": "dãy núi",
+      "en": "mountain range"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条山脉横跨了两个省。",
+      "pinyin": "Zhè tiáo shānmài héngkuà le liǎng ge shěng.",
+      "meaning": {
+        "vi": "Dãy núi này trải dài qua hai tỉnh.",
+        "en": "This mountain range stretches across two provinces."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3527",
+    "hanzi": "膳食",
+    "pinyin": "shànshí",
+    "meaning": {
+      "vi": "bữa ăn; chế độ ăn uống; khẩu phần",
+      "en": "diet; meals"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保持健康要注意均衡膳食。",
+      "pinyin": "Bǎochí jiànkāng yào zhùyì jūnhéng shànshí.",
+      "meaning": {
+        "vi": "Để giữ gìn sức khỏe cần chú ý chế độ ăn uống cân bằng.",
+        "en": "To stay healthy, you need to maintain a balanced diet."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3528",
+    "hanzi": "闪烁",
+    "pinyin": "shǎnshuò",
+    "meaning": {
+      "vi": "lấp lánh; nhấp nháy",
+      "en": "to twinkle; to flicker; to blink"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夜晚的天空中，星星在不停地闪烁。",
+      "pinyin": "Yèwǎn de tiānkōng zhōng, xīngxing zài bùtíng de shǎnshuò.",
+      "meaning": {
+        "vi": "Trên bầu trời đêm, những ngôi sao không ngừng lấp lánh.",
+        "en": "In the night sky, the stars keep twinkling."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3529",
+    "hanzi": "赡养",
+    "pinyin": "shànyǎng",
+    "meaning": {
+      "vi": "phụng dưỡng (cha mẹ, người già)",
+      "en": "to support (one's parents or elders)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "子女有责任好好赡养父母。",
+      "pinyin": "Zǐnǚ yǒu zérèn hǎohǎo shànyǎng fùmǔ.",
+      "meaning": {
+        "vi": "Con cái có trách nhiệm phụng dưỡng cha mẹ chu đáo.",
+        "en": "Children have a responsibility to properly support their parents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3530",
+    "hanzi": "善意",
+    "pinyin": "shànyì",
+    "meaning": {
+      "vi": "thiện ý; ý tốt",
+      "en": "goodwill; kind intention"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我很感谢朋友给我的善意提醒。",
+      "pinyin": "Wǒ hěn gǎnxiè péngyou gěi wǒ de shànyì tíxǐng.",
+      "meaning": {
+        "vi": "Tôi rất cảm ơn lời nhắc nhở đầy thiện ý của bạn bè.",
+        "en": "I'm very grateful for my friend's kind reminder."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3531",
+    "hanzi": "山寨",
+    "pinyin": "shānzhài",
+    "meaning": {
+      "vi": "hàng nhái; làm giả",
+      "en": "knockoff; counterfeit; copycat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "买电子产品时要小心山寨货。",
+      "pinyin": "Mǎi diànzǐ chǎnpǐn shí yào xiǎoxīn shānzhài huò.",
+      "meaning": {
+        "vi": "Khi mua đồ điện tử phải cẩn thận hàng nhái.",
+        "en": "Be careful of knockoff goods when buying electronics."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3532",
+    "hanzi": "擅自",
+    "pinyin": "shànzì",
+    "meaning": {
+      "vi": "tự ý; tùy tiện (không được phép)",
+      "en": "without authorization; arbitrarily"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没有经过同意，谁也不能擅自离开。",
+      "pinyin": "Méiyǒu jīngguò tóngyì, shéi yě bù néng shànzì líkāi.",
+      "meaning": {
+        "vi": "Chưa được sự đồng ý, không ai được tự ý rời đi.",
+        "en": "Without permission, no one may leave on their own."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3533",
+    "hanzi": "哨",
+    "pinyin": "shào",
+    "meaning": {
+      "vi": "còi; chòi gác",
+      "en": "whistle; sentry post"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "裁判吹了一声哨，比赛正式开始。",
+      "pinyin": "Cáipàn chuī le yì shēng shào, bǐsài zhèngshì kāishǐ.",
+      "meaning": {
+        "vi": "Trọng tài thổi một tiếng còi, trận đấu chính thức bắt đầu.",
+        "en": "The referee blew the whistle, and the match officially began."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3534",
+    "hanzi": "捎",
+    "pinyin": "shāo",
+    "meaning": {
+      "vi": "tiện mang giúp; gửi nhờ",
+      "en": "to bring along for someone; to pass on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你回老家时，帮我捎两盒点心给奶奶。",
+      "pinyin": "Nǐ huí lǎojiā shí, bāng wǒ shāo liǎng hé diǎnxin gěi nǎinai.",
+      "meaning": {
+        "vi": "Khi cậu về quê, mang giúp tớ hai hộp bánh cho bà nội nhé.",
+        "en": "When you head back to our hometown, please bring two boxes of pastries to Grandma for me."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3535",
+    "hanzi": "少不了",
+    "pinyin": "shǎobuliǎo",
+    "meaning": {
+      "vi": "không thể thiếu; chắc chắn có",
+      "en": "cannot do without; bound to have"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "朋友聚会总是少不了欢声笑语。",
+      "pinyin": "Péngyou jùhuì zǒngshì shǎobuliǎo huānshēng-xiàoyǔ.",
+      "meaning": {
+        "vi": "Những buổi tụ tập bạn bè luôn không thể thiếu tiếng cười nói rộn ràng.",
+        "en": "Gatherings with friends are always full of laughter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3536",
+    "hanzi": "稍后",
+    "pinyin": "shāohòu",
+    "meaning": {
+      "vi": "lát nữa; một lát sau",
+      "en": "shortly; in a moment; later"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "医生正在忙，请您稍后再进来。",
+      "pinyin": "Yīshēng zhèngzài máng, qǐng nín shāohòu zài jìnlái.",
+      "meaning": {
+        "vi": "Bác sĩ đang bận, xin ông lát nữa hãy vào.",
+        "en": "The doctor is busy right now; please come in shortly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3537",
+    "hanzi": "烧毁",
+    "pinyin": "shāohuǐ",
+    "meaning": {
+      "vi": "thiêu rụi; đốt cháy",
+      "en": "to burn down; to destroy by fire"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一场大火烧毁了山上的小木屋。",
+      "pinyin": "Yì chǎng dàhuǒ shāohuǐ le shānshàng de xiǎo mùwū.",
+      "meaning": {
+        "vi": "Một trận hỏa hoạn lớn đã thiêu rụi ngôi nhà gỗ nhỏ trên núi.",
+        "en": "A big fire burned down the small wooden cabin on the mountain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3538",
+    "hanzi": "少女",
+    "pinyin": "shàonǚ",
+    "meaning": {
+      "vi": "thiếu nữ; cô gái trẻ",
+      "en": "young girl; maiden"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "画中的少女笑得非常灿烂。",
+      "pinyin": "Huà zhōng de shàonǚ xiào de fēicháng cànlàn.",
+      "meaning": {
+        "vi": "Cô thiếu nữ trong tranh cười rất rạng rỡ.",
+        "en": "The young girl in the painting is smiling brightly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3539",
+    "hanzi": "稍稍",
+    "pinyin": "shāoshāo",
+    "meaning": {
+      "vi": "hơi hơi; một chút",
+      "en": "slightly; a little"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "休息了十分钟，他感觉稍稍轻松了点儿。",
+      "pinyin": "Xiūxi le shí fēnzhōng, tā gǎnjué shāoshāo qīngsōng le diǎnr.",
+      "meaning": {
+        "vi": "Nghỉ mười phút, anh ấy thấy đỡ mệt hơn đôi chút.",
+        "en": "After resting for ten minutes, he felt slightly more relaxed."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3540",
+    "hanzi": "杀手",
+    "pinyin": "shāshǒu",
+    "meaning": {
+      "vi": "sát thủ; mối đe dọa chết người",
+      "en": "killer; assassin; deadly threat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期熬夜是健康的隐形杀手。",
+      "pinyin": "Chángqī áoyè shì jiànkāng de yǐnxíng shāshǒu.",
+      "meaning": {
+        "vi": "Thức khuya kéo dài là kẻ thù thầm lặng của sức khỏe.",
+        "en": "Staying up late long-term is a silent killer of health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3541",
+    "hanzi": "沙滩",
+    "pinyin": "shātān",
+    "meaning": {
+      "vi": "bãi cát; bãi biển",
+      "en": "beach; sandy shore"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "傍晚我们喜欢在柔软的沙滩上散步。",
+      "pinyin": "Bàngwǎn wǒmen xǐhuan zài róuruǎn de shātān shàng sànbù.",
+      "meaning": {
+        "vi": "Chiều tối chúng tôi thích đi dạo trên bãi cát mềm mịn.",
+        "en": "In the evening we like to stroll along the soft sandy beach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3542",
+    "hanzi": "折",
+    "pinyin": "shé",
+    "meaning": {
+      "vi": "gãy (đọc shé)",
+      "en": "to break; to snap (a bone, stick, etc.)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他跑步不小心摔了一跤，腿摔折了。",
+      "pinyin": "Tā pǎobù bù xiǎoxīn shuāi le yì jiāo, tuǐ shuāishé le.",
+      "meaning": {
+        "vi": "Anh ấy chạy bộ sơ ý bị ngã, gãy mất chân rồi.",
+        "en": "He accidentally tripped while running and broke his leg."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3543",
+    "hanzi": "设",
+    "pinyin": "shè",
+    "meaning": {
+      "vi": "đặt; thiết lập",
+      "en": "to set up; to establish; to set"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "手机最好设一个安全点的密码。",
+      "pinyin": "Shǒujī zuìhǎo shè yí ge ānquán diǎn de mìmǎ.",
+      "meaning": {
+        "vi": "Điện thoại tốt nhất nên đặt một mật khẩu an toàn hơn.",
+        "en": "It's best to set a safer password on your phone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3544",
+    "hanzi": "奢侈",
+    "pinyin": "shēchǐ",
+    "meaning": {
+      "vi": "xa xỉ; hoang phí",
+      "en": "luxurious; extravagant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "平时生活还是节俭些，别太奢侈。",
+      "pinyin": "Píngshí shēnghuó háishì jiéjiǎn xiē, bié tài shēchǐ.",
+      "meaning": {
+        "vi": "Cuộc sống hằng ngày vẫn nên tiết kiệm chút, đừng quá xa xỉ.",
+        "en": "It's better to live frugally and not be too extravagant."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3545",
+    "hanzi": "设定",
+    "pinyin": "shèdìng",
+    "meaning": {
+      "vi": "thiết lập; cài đặt",
+      "en": "to set; to configure; to establish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我把闹钟设定在明天早上六点半。",
+      "pinyin": "Wǒ bǎ nàozhōng shèdìng zài míngtiān zǎoshang liù diǎn bàn.",
+      "meaning": {
+        "vi": "Tôi đặt báo thức vào sáu giờ rưỡi sáng mai.",
+        "en": "I set my alarm for six thirty tomorrow morning."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3546",
+    "hanzi": "设法",
+    "pinyin": "shèfǎ",
+    "meaning": {
+      "vi": "tìm cách; xoay xở",
+      "en": "to try to; to find a way to; to manage to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不管多难，我们也要设法解决。",
+      "pinyin": "Bùguǎn duō nán, wǒmen yě yào shèfǎ jiějué.",
+      "meaning": {
+        "vi": "Dù khó đến đâu, chúng ta cũng phải tìm cách giải quyết.",
+        "en": "No matter how hard it is, we'll find a way to solve it."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3547",
+    "hanzi": "社会主义",
+    "pinyin": "shèhuì zhǔyì",
+    "meaning": {
+      "vi": "chủ nghĩa xã hội",
+      "en": "socialism"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们在课堂上讨论社会主义制度的历史。",
+      "pinyin": "Tāmen zài kètáng shàng tǎolùn shèhuì zhǔyì zhìdù de lìshǐ.",
+      "meaning": {
+        "vi": "Họ thảo luận về lịch sử chế độ xã hội chủ nghĩa trên lớp.",
+        "en": "They discussed the history of the socialist system in class."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3548",
+    "hanzi": "社交",
+    "pinyin": "shèjiāo",
+    "meaning": {
+      "vi": "giao tiếp xã hội; xã giao",
+      "en": "socializing; social interaction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "良好的社交能力在工作中很重要。",
+      "pinyin": "Liánghǎo de shèjiāo nénglì zài gōngzuò zhōng hěn zhòngyào.",
+      "meaning": {
+        "vi": "Kỹ năng giao tiếp xã hội tốt rất quan trọng trong công việc.",
+        "en": "Good social skills are very important at work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3549",
+    "hanzi": "涉猎",
+    "pinyin": "shèliè",
+    "meaning": {
+      "vi": "tiếp xúc; tìm hiểu rộng; đọc nhiều lĩnh vực",
+      "en": "to dabble in; to read widely in"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他知识面很广，历史和科学都有涉猎。",
+      "pinyin": "Tā zhīshimiàn hěn guǎng, lìshǐ hé kēxué dōu yǒu shèliè.",
+      "meaning": {
+        "vi": "Kiến thức của anh ấy rất rộng, cả lịch sử lẫn khoa học đều có tìm hiểu.",
+        "en": "He has broad knowledge, having explored both history and science."
+      }
+    }
+  },
+  {
+    "id": "hsk7_3550",
+    "hanzi": "肾",
+    "pinyin": "shèn",
+    "meaning": {
+      "vi": "thận",
+      "en": "kidney"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "平时多喝水，对保护肾很有好处。",
+      "pinyin": "Píngshí duō hē shuǐ, duì bǎohù shèn hěn yǒu hǎochu.",
+      "meaning": {
+        "vi": "Hằng ngày uống nhiều nước rất tốt cho việc bảo vệ thận.",
+        "en": "Drinking plenty of water every day is very good for protecting your kidneys."
+      }
+    }
+  }
+]

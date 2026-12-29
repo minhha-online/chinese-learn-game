@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4101",
+    "hanzi": "团聚",
+    "pinyin": "tuánjù",
+    "meaning": {
+      "vi": "đoàn tụ; sum họp",
+      "en": "to reunite; reunion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "中秋节是一家人团聚的日子。",
+      "pinyin": "Zhōngqiūjié shì yì jiā rén tuánjù de rìzi.",
+      "meaning": {
+        "vi": "Tết Trung thu là ngày cả gia đình sum họp đoàn tụ.",
+        "en": "The Mid-Autumn Festival is a day for families to reunite."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4102",
+    "hanzi": "团员",
+    "pinyin": "tuányuán",
+    "meaning": {
+      "vi": "đoàn viên (tổ chức đoàn)",
+      "en": "Youth League member; group member"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他上中学时就成了一名团员。",
+      "pinyin": "Tā shàng zhōngxué shí jiù chéng le yì míng tuányuán.",
+      "meaning": {
+        "vi": "Từ hồi học trung học cậu ấy đã trở thành đoàn viên.",
+        "en": "He became a Youth League member while in middle school."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4103",
+    "hanzi": "徒步",
+    "pinyin": "túbù",
+    "meaning": {
+      "vi": "đi bộ (đường dài); đi bộ dã ngoại",
+      "en": "on foot; to hike; to trek"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末他们打算去郊外徒步旅行。",
+      "pinyin": "Zhōumò tāmen dǎsuàn qù jiāowài túbù lǚxíng.",
+      "meaning": {
+        "vi": "Cuối tuần họ dự định đi bộ dã ngoại ở ngoại ô.",
+        "en": "They plan to go hiking in the countryside this weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4104",
+    "hanzi": "吐槽",
+    "pinyin": "tǔcáo",
+    "meaning": {
+      "vi": "than phiền; chê bai; cà khịa",
+      "en": "to vent; to complain; to roast"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都在网上吐槽这部电影的结局。",
+      "pinyin": "Dàjiā dōu zài wǎngshàng tǔcáo zhè bù diànyǐng de jiéjú.",
+      "meaning": {
+        "vi": "Mọi người đều lên mạng than phiền về cái kết của bộ phim này.",
+        "en": "Everyone is complaining online about the ending of this movie."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4105",
+    "hanzi": "退步",
+    "pinyin": "tuìbù",
+    "meaning": {
+      "vi": "thụt lùi; giảm sút",
+      "en": "to regress; to fall behind; to decline"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这段时间不常练习，他的成绩有点退步。",
+      "pinyin": "Zhè duàn shíjiān bù cháng liànxí, tā de chéngjì yǒudiǎn tuìbù.",
+      "meaning": {
+        "vi": "Thời gian này ít luyện tập nên thành tích của cậu ấy hơi thụt lùi.",
+        "en": "Because he hasn't practiced much lately, his grades have slipped a bit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4106",
+    "hanzi": "推崇",
+    "pinyin": "tuīchóng",
+    "meaning": {
+      "vi": "tôn sùng; đề cao; đánh giá cao",
+      "en": "to admire; to hold in high esteem; to advocate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种简单健康的生活方式很受年轻人推崇。",
+      "pinyin": "Zhè zhǒng jiǎndān jiànkāng de shēnghuó fāngshì hěn shòu niánqīngrén tuīchóng.",
+      "meaning": {
+        "vi": "Lối sống đơn giản và lành mạnh này rất được giới trẻ đề cao.",
+        "en": "This simple and healthy lifestyle is widely praised by young people."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4107",
+    "hanzi": "推辞",
+    "pinyin": "tuīcí",
+    "meaning": {
+      "vi": "từ chối (khéo)",
+      "en": "to decline politely; to refuse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "朋友热情邀请他留下来吃饭，他不好意思推辞。",
+      "pinyin": "Péngyou rèqíng yāoqǐng tā liú xiàlái chīfàn, tā bù hǎoyìsi tuīcí.",
+      "meaning": {
+        "vi": "Bạn nhiệt tình mời anh ấy ở lại ăn cơm, anh ấy ngại không tiện từ chối.",
+        "en": "His friend warmly invited him to stay for dinner, and he felt awkward declining."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4108",
+    "hanzi": "推断",
+    "pinyin": "tuīduàn",
+    "meaning": {
+      "vi": "suy đoán; phán đoán",
+      "en": "to infer; to deduce; inference"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "根据现有线索，我们很难推断真正的原因。",
+      "pinyin": "Gēnjù xiànyǒu xiànsuǒ, wǒmen hěn nán tuīduàn zhēnzhèng de yuányīn.",
+      "meaning": {
+        "vi": "Dựa vào manh mối hiện có, chúng ta rất khó suy đoán nguyên nhân thật sự.",
+        "en": "Based on current clues, it is hard to deduce the real cause."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4109",
+    "hanzi": "推翻",
+    "pinyin": "tuīfān",
+    "meaning": {
+      "vi": "lật đổ; bác bỏ",
+      "en": "to overthrow; to overturn; to refute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新的实验结果推翻了以前的结论。",
+      "pinyin": "Xīn de shíyàn jiéguǒ tuīfān le yǐqián de jiélùn.",
+      "meaning": {
+        "vi": "Kết quả thí nghiệm mới đã bác bỏ kết luận trước đây.",
+        "en": "The new experimental results overturned the previous conclusion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4110",
+    "hanzi": "颓废",
+    "pinyin": "tuífèi",
+    "meaning": {
+      "vi": "sa sút; suy đồi; chán nản buông xuôi",
+      "en": "decadent; dispirited; demoralized"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "失败并不可怕，不能因此变得颓废。",
+      "pinyin": "Shībài bìng bù kěpà, bù néng yīncǐ biàn de tuífèi.",
+      "meaning": {
+        "vi": "Thất bại không hề đáng sợ, không thể vì thế mà trở nên suy sụp.",
+        "en": "Failure is not scary; you mustn't let it make you dispirited."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4111",
+    "hanzi": "退化",
+    "pinyin": "tuìhuà",
+    "meaning": {
+      "vi": "thoái hóa; suy giảm",
+      "en": "to degenerate; to deteriorate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "长期缺乏锻炼会导致肌肉功能退化。",
+      "pinyin": "Chángqī quēfá duànliàn huì dǎozhì jīròu gōngnéng tuìhuà.",
+      "meaning": {
+        "vi": "Thiếu vận động lâu ngày sẽ dẫn đến thoái hóa chức năng cơ bắp.",
+        "en": "Lack of exercise over a long period can cause muscle function to deteriorate."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4112",
+    "hanzi": "退回",
+    "pinyin": "tuìhuí",
+    "meaning": {
+      "vi": "trả lại; hoàn trả; quay lại",
+      "en": "to return; to send back; to retreat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为材料不全，他的申请被退回了。",
+      "pinyin": "Yīnwèi cáiliào bù quán, tā de shēnqǐng bèi tuìhuí le.",
+      "meaning": {
+        "vi": "Vì hồ sơ chưa đầy đủ nên đơn xin của anh ấy bị trả lại.",
+        "en": "Because the documents were incomplete, his application was sent back."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4113",
+    "hanzi": "推理",
+    "pinyin": "tuīlǐ",
+    "meaning": {
+      "vi": "suy luận",
+      "en": "to reason; reasoning; deduction"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我从小就非常喜欢看推理小说。",
+      "pinyin": "Wǒ cóngxiǎo jiù fēicháng xǐhuan kàn tuīlǐ xiǎoshuō.",
+      "meaning": {
+        "vi": "Từ nhỏ tôi đã rất thích đọc tiểu thuyết trinh thám suy luận.",
+        "en": "I have loved reading mystery and detective novels since I was young."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4114",
+    "hanzi": "推论",
+    "pinyin": "tuīlùn",
+    "meaning": {
+      "vi": "suy ra; kết luận suy diễn",
+      "en": "to infer; inference; corollary"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "没有充分的证据，就不要轻易作出推论。",
+      "pinyin": "Méiyǒu chōngfèn de zhèngjù, jiù búyào qīngyì zuòchū tuīlùn.",
+      "meaning": {
+        "vi": "Không có bằng chứng đầy đủ thì đừng vội đưa ra kết luận suy diễn.",
+        "en": "Without sufficient evidence, do not jump to a conclusion."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4115",
+    "hanzi": "推敲",
+    "pinyin": "tuīqiāo",
+    "meaning": {
+      "vi": "cân nhắc kỹ; trau chuốt (câu chữ, ý tứ)",
+      "en": "to ponder; to weigh carefully (words or ideas)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "作者对文章里的每个词都进行了反复推敲。",
+      "pinyin": "Zuòzhě duì wénzhāng lǐ de měi gè cí dōu jìnxíng le fǎnfù tuīqiāo.",
+      "meaning": {
+        "vi": "Tác giả đã cân nhắc kỹ lưỡng từng từ ngữ trong bài viết.",
+        "en": "The author carefully weighed every word in the article repeatedly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4116",
+    "hanzi": "退却",
+    "pinyin": "tuìquè",
+    "meaning": {
+      "vi": "thoái lui; rút lui",
+      "en": "to retreat; to draw back"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到困难时，我们应该勇敢面对而不是退却。",
+      "pinyin": "Yùdào kùnnan shí, wǒmen yīnggāi yǒnggǎn miànduì ér bú shì tuìquè.",
+      "meaning": {
+        "vi": "Khi gặp khó khăn, chúng ta nên dũng cảm đối mặt chứ không phải rút lui.",
+        "en": "When facing difficulties, we should confront them bravely rather than retreat."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4117",
+    "hanzi": "退让",
+    "pinyin": "tuìràng",
+    "meaning": {
+      "vi": "nhường nhịn; nhân nhượng",
+      "en": "to give in; to yield; to make concessions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "只有双方互相退让，问题才能顺利解决。",
+      "pinyin": "Zhǐyǒu shuāngfāng hùxiāng tuìràng, wèntí cáinéng shùnlì jiějué.",
+      "meaning": {
+        "vi": "Chỉ khi hai bên cùng nhường nhịn nhau thì vấn đề mới giải quyết suôn sẻ được.",
+        "en": "Only if both sides make concessions can the issue be resolved smoothly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4118",
+    "hanzi": "推算",
+    "pinyin": "tuīsuàn",
+    "meaning": {
+      "vi": "tính suy ra; ước tính",
+      "en": "to calculate; to estimate; to reckon"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "按这个速度推算，我们下午三点就能到达。",
+      "pinyin": "Àn zhège sùdù tuīsuàn, wǒmen xiàwǔ sān diǎn jiù néng dàodá.",
+      "meaning": {
+        "vi": "Tính theo tốc độ này, ba giờ chiều chúng ta có thể tới nơi.",
+        "en": "Calculating at this speed, we can arrive at three in the afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4119",
+    "hanzi": "退缩",
+    "pinyin": "tuìsuō",
+    "meaning": {
+      "vi": "rụt lui; chùn bước",
+      "en": "to shrink back; to flinch; to back down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不管挑战有多大，她从未想过退缩。",
+      "pinyin": "Bùguǎn tiǎozhàn yǒu duō dà, tā cóng wèi xiǎngguò tuìsuō.",
+      "meaning": {
+        "vi": "Dù thử thách lớn đến đâu, cô ấy chưa từng nghĩ đến việc chùn bước.",
+        "en": "No matter how big the challenge, she has never thought about backing down."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4120",
+    "hanzi": "推卸",
+    "pinyin": "tuīxiè",
+    "meaning": {
+      "vi": "đùn đẩy; thoái thác (trách nhiệm)",
+      "en": "to shirk; to evade (responsibility)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "出了问题要积极解决，不要互相推卸责任。",
+      "pinyin": "Chū le wèntí yào jījí jiějué, búyào hùxiāng tuīxiè zérèn.",
+      "meaning": {
+        "vi": "Xảy ra vấn đề phải tích cực giải quyết, đừng đùn đẩy trách nhiệm cho nhau.",
+        "en": "When problems arise, solve them proactively instead of shifting blame."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4121",
+    "hanzi": "推选",
+    "pinyin": "tuīxuǎn",
+    "meaning": {
+      "vi": "bầu chọn; đề cử chọn ra",
+      "en": "to elect; to choose"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家一致推选他担任班长。",
+      "pinyin": "Dàjiā yízhì tuīxuǎn tā dānrèn bānzhǎng.",
+      "meaning": {
+        "vi": "Mọi người nhất trí bầu chọn cậu ấy làm lớp trưởng.",
+        "en": "Everyone unanimously elected him as class monitor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4122",
+    "hanzi": "退役",
+    "pinyin": "tuìyì",
+    "meaning": {
+      "vi": "giải ngũ; nghỉ thi đấu (thể thao)",
+      "en": "to retire (from military or sports)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位著名的运动员去年正式宣布退役。",
+      "pinyin": "Zhè wèi zhùmíng de yùndòngyuán qùnián zhèngshì xuānbù tuìyì.",
+      "meaning": {
+        "vi": "Vận động viên nổi tiếng này đã chính thức tuyên bố giải nghệ năm ngoái.",
+        "en": "This famous athlete officially announced retirement last year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4123",
+    "hanzi": "推移",
+    "pinyin": "tuīyí",
+    "meaning": {
+      "vi": "trôi qua (thời gian); chuyển dời",
+      "en": "to pass (of time); to shift; to elapse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "随着时间的推移，大家的想法也发生了变化。",
+      "pinyin": "Suízhe shíjiān de tuīyí, dàjiā de xiǎngfǎ yě fāshēng le biànhuà.",
+      "meaning": {
+        "vi": "Theo dòng thời gian trôi qua, suy nghĩ của mọi người cũng thay đổi.",
+        "en": "As time passed, everyone's ideas changed as well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4124",
+    "hanzi": "突击",
+    "pinyin": "tūjī",
+    "meaning": {
+      "vi": "đột kích; làm gấp rút",
+      "en": "to make a sudden attack; to rush (a task)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今天上午部门进行了卫生突击检查。",
+      "pinyin": "Jīntiān shàngwǔ bùmén jìnxíng le wèishēng tūjī jiǎnchá.",
+      "meaning": {
+        "vi": "Sáng nay phòng ban đã tiến hành kiểm tra đột xuất về vệ sinh.",
+        "en": "This morning the department conducted a surprise hygiene inspection."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4125",
+    "hanzi": "徒劳",
+    "pinyin": "túláo",
+    "meaning": {
+      "vi": "công cốc; vô ích",
+      "en": "futile; in vain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "如果不找准方法，再怎么努力也是徒劳的。",
+      "pinyin": "Rúguǒ bù zhǎozhǔn fāngfǎ, zài zěnme nǔlì yě shì túláo de.",
+      "meaning": {
+        "vi": "Nếu không tìm đúng phương pháp, có cố gắng đến mấy cũng công cốc.",
+        "en": "If you don't find the right method, any effort will be in vain."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4126",
+    "hanzi": "臀",
+    "pinyin": "tún",
+    "meaning": {
+      "vi": "mông",
+      "en": "buttocks; hip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天久坐办公室，容易觉得臀部酸痛。",
+      "pinyin": "Měitiān jiǔzuò bàngōngshì, róngyì juéde túnbù suāntòng.",
+      "meaning": {
+        "vi": "Mỗi ngày ngồi lâu ở văn phòng rất dễ thấy đau mỏi vùng mông.",
+        "en": "Sitting in the office for long hours every day easily makes the hips sore."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4127",
+    "hanzi": "吞吞吐吐",
+    "pinyin": "tūntūntǔtǔ",
+    "meaning": {
+      "vi": "ấp úng; nói không rõ ràng",
+      "en": "to hum and haw; hesitant in speech"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有话就直说，别吞吞吐吐的。",
+      "pinyin": "Yǒu huà jiù zhíshuō, bié tūntūntǔtǔ de.",
+      "meaning": {
+        "vi": "Có chuyện gì thì nói thẳng, đừng ấp úng nữa.",
+        "en": "If you have something to say, just say it directly without hedging."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4128",
+    "hanzi": "驮",
+    "pinyin": "tuó",
+    "meaning": {
+      "vi": "cõng; chở trên lưng",
+      "en": "to carry on the back (of an animal)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几匹马正驮着沉重的货物走过山路。",
+      "pinyin": "Jǐ pǐ mǎ zhèng tuó zhe chénzhòng de huòwù zǒuguò shānlù.",
+      "meaning": {
+        "vi": "Mấy con ngựa đang thồ hàng hóa nặng đi qua đường núi.",
+        "en": "Several horses are carrying heavy loads along the mountain path."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4129",
+    "hanzi": "妥",
+    "pinyin": "tuǒ",
+    "meaning": {
+      "vi": "ổn thỏa; thỏa đáng; xong xuôi",
+      "en": "appropriate; settled; ready"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "明天的行程已经全部安排妥了。",
+      "pinyin": "Míngtiān de xíngchéng yǐjīng quánbù ānpái tuǒ le.",
+      "meaning": {
+        "vi": "Lịch trình ngày mai đã được sắp xếp ổn thỏa cả rồi.",
+        "en": "Tomorrow's itinerary has been completely settled."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4130",
+    "hanzi": "托",
+    "pinyin": "tuō",
+    "meaning": {
+      "vi": "nhờ; nâng, đỡ; cái khay, giá đỡ",
+      "en": "to entrust; to support on the palm; tray"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我托朋友帮忙买了一本很难找的书。",
+      "pinyin": "Wǒ tuō péngyou bāngmáng mǎi le yì běn hěn nán zhǎo de shū.",
+      "meaning": {
+        "vi": "Tôi nhờ bạn mua giúp một quyển sách rất khó tìm.",
+        "en": "I asked a friend to help me buy a hard-to-find book."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4131",
+    "hanzi": "妥当",
+    "pinyin": "tuǒdàng",
+    "meaning": {
+      "vi": "thỏa đáng; ổn thỏa",
+      "en": "appropriate; proper; well-arranged"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件事你处理得非常妥当，请放心。",
+      "pinyin": "Zhè jiàn shì nǐ chǔlǐ de fēicháng tuǒdàng, qǐng fàngxīn.",
+      "meaning": {
+        "vi": "Chuyện này bạn xử lý rất thỏa đáng, xin cứ yên tâm.",
+        "en": "You handled this matter very properly; please rest assured."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4132",
+    "hanzi": "托付",
+    "pinyin": "tuōfù",
+    "meaning": {
+      "vi": "gửi gắm; giao phó",
+      "en": "to entrust; to place in someone's care"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她出门几天，把小猫托付给邻居照顾。",
+      "pinyin": "Tā chūmén jǐ tiān, bǎ xiǎomāo tuōfù gěi línjū zhàogù.",
+      "meaning": {
+        "vi": "Cô ấy đi vắng mấy ngày nên gửi gắm con mèo cho hàng xóm chăm sóc.",
+        "en": "She went away for a few days and entrusted her cat to a neighbor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4133",
+    "hanzi": "脱节",
+    "pinyin": "tuōjié",
+    "meaning": {
+      "vi": "không ăn khớp; tách rời; rời rạc",
+      "en": "to be out of sync; disconnected"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学习不能只背书，否则会和实际脱节。",
+      "pinyin": "Xuéxí bù néng zhǐ bèishū, fǒuzé huì hé shíjì tuōjié.",
+      "meaning": {
+        "vi": "Học tập không thể chỉ học thuộc lòng, nếu không sẽ xa rời thực tế.",
+        "en": "Studying can't be just memorizing books, or it becomes disconnected from reality."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4134",
+    "hanzi": "脱口而出",
+    "pinyin": "tuōkǒu'érchū",
+    "meaning": {
+      "vi": "buột miệng nói ra",
+      "en": "to blurt out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "一着急，我把他的秘密脱口而出了。",
+      "pinyin": "Yì zháojí, wǒ bǎ tā de mìmì tuōkǒu'érchū le.",
+      "meaning": {
+        "vi": "Vừa sốt ruột, tôi liền buột miệng nói ra bí mật của anh ấy.",
+        "en": "In a moment of panic, I blurted out his secret."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4135",
+    "hanzi": "拓宽",
+    "pinyin": "tuòkuān",
+    "meaning": {
+      "vi": "mở rộng",
+      "en": "to broaden; to widen; to expand"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多读书、多旅行能够拓宽我们的视野。",
+      "pinyin": "Duō dúshū, duō lǚxíng nénggòu tuòkuān wǒmen de shìyě.",
+      "meaning": {
+        "vi": "Đọc nhiều sách và đi du lịch nhiều có thể mở rộng tầm nhìn của chúng ta.",
+        "en": "Reading and traveling more can broaden our horizons."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4136",
+    "hanzi": "拖累",
+    "pinyin": "tuōlěi",
+    "meaning": {
+      "vi": "liên lụy; làm vướng bận, kéo theo",
+      "en": "to implicate; to be a burden to; to drag down"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他怕自己生病会拖累整个家庭。",
+      "pinyin": "Tā pà zìjǐ shēngbìng huì tuōlěi zhěnggè jiātíng.",
+      "meaning": {
+        "vi": "Anh ấy sợ mình bị ốm sẽ làm khổ cả gia đình.",
+        "en": "He feared his illness would become a burden to the whole family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4137",
+    "hanzi": "脱离",
+    "pinyin": "tuōlí",
+    "meaning": {
+      "vi": "tách khỏi; thoát khỏi; xa rời",
+      "en": "to separate from; to break away from; to escape"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过抢救，病人终于脱离了危险。",
+      "pinyin": "Jīngguò qiǎngjiù, bìngrén zhōngyú tuōlí le wēixiǎn.",
+      "meaning": {
+        "vi": "Sau khi cấp cứu, bệnh nhân cuối cùng đã qua cơn nguy hiểm.",
+        "en": "After emergency treatment, the patient is finally out of danger."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4138",
+    "hanzi": "脱落",
+    "pinyin": "tuōluò",
+    "meaning": {
+      "vi": "rụng; bong ra; rơi ra",
+      "en": "to fall off; to shed; to peel off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "房子太老了，墙壁上的油漆开始脱落。",
+      "pinyin": "Fángzi tài lǎo le, qiángbì shàng de yóuqī kāishǐ tuōluò.",
+      "meaning": {
+        "vi": "Ngôi nhà quá cũ rồi, lớp sơn trên tường bắt đầu bong tróc.",
+        "en": "The house is too old; the paint on the walls has started to peel off."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4139",
+    "hanzi": "唾弃",
+    "pinyin": "tuòqì",
+    "meaning": {
+      "vi": "khinh bỉ; phỉ nhổ; ruồng bỏ",
+      "en": "to spurn; to despise; to cast aside"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这种不讲信用的行为遭到大家唾弃。",
+      "pinyin": "Zhè zhǒng bù jiǎng xìnyòng de xíngwéi zāodào dàjiā tuòqì.",
+      "meaning": {
+        "vi": "Hành vi không giữ chữ tín này bị mọi người khinh bỉ.",
+        "en": "Such untrustworthy behavior is spurned by everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4140",
+    "hanzi": "拖欠",
+    "pinyin": "tuōqiàn",
+    "meaning": {
+      "vi": "nợ đọng; chậm trả",
+      "en": "to be in arrears; to delay payment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司不能随意拖欠员工的工资。",
+      "pinyin": "Gōngsī bù néng suíyì tuōqiàn yuángōng de gōngzī.",
+      "meaning": {
+        "vi": "Công ty không được tùy tiện nợ lương của nhân viên.",
+        "en": "A company must not arbitrarily delay paying employees' wages."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4141",
+    "hanzi": "妥善",
+    "pinyin": "tuǒshàn",
+    "meaning": {
+      "vi": "thỏa đáng; chu đáo; cẩn thận",
+      "en": "proper; appropriate; well-managed"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这些重要文件一定要妥善保管。",
+      "pinyin": "Zhèxiē zhòngyào wénjiàn yídìng yào tuǒshàn bǎoguǎn.",
+      "meaning": {
+        "vi": "Những tài liệu quan trọng này nhất định phải cất giữ cẩn thận.",
+        "en": "These important documents must be properly kept."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4142",
+    "hanzi": "脱身",
+    "pinyin": "tuōshēn",
+    "meaning": {
+      "vi": "thoát thân; rút ra khỏi",
+      "en": "to get away; to extricate oneself"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "会议还没结束，我一时很难脱身。",
+      "pinyin": "Huìyì hái méi jiéshù, wǒ yìshí hěn nán tuōshēn.",
+      "meaning": {
+        "vi": "Cuộc họp vẫn chưa kết thúc, nhất thời tôi rất khó rút ra được.",
+        "en": "The meeting isn't over yet, so it's hard for me to get away right now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4143",
+    "hanzi": "妥协",
+    "pinyin": "tuǒxié",
+    "meaning": {
+      "vi": "thỏa hiệp; nhượng bộ",
+      "en": "to compromise; compromise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谈判双方各退一步，最终达成了妥协。",
+      "pinyin": "Tánpàn shuāngfāng gè tuì yí bù, zuìzhōng dáchéng le tuǒxié.",
+      "meaning": {
+        "vi": "Hai bên đàm phán mỗi bên lùi một bước, cuối cùng đã đạt được thỏa hiệp.",
+        "en": "Both negotiating sides stepped back and finally reached a compromise."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4144",
+    "hanzi": "唾液",
+    "pinyin": "tuòyè",
+    "meaning": {
+      "vi": "nước bọt",
+      "en": "saliva"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "口腔里的唾液可以帮助我们消化食物。",
+      "pinyin": "Kǒuqiāng lǐ de tuòyè kěyǐ bāngzhù wǒmen xiāohuà shíwù.",
+      "meaning": {
+        "vi": "Nước bọt trong khoang miệng có thể giúp chúng ta tiêu hóa thức ăn.",
+        "en": "Saliva in the mouth helps us digest food."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4145",
+    "hanzi": "脱颖而出",
+    "pinyin": "tuōyǐng'érchū",
+    "meaning": {
+      "vi": "nổi bật hẳn lên; xuất chúng",
+      "en": "to stand out; to show one's talent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在这次全国比赛中脱颖而出，获得了第一名。",
+      "pinyin": "Tā zài zhè cì quánguó bǐsài zhōng tuōyǐng'érchū, huòdé le dì-yī míng.",
+      "meaning": {
+        "vi": "Cô ấy đã nổi bật hẳn lên trong cuộc thi toàn quốc này và giành giải nhất.",
+        "en": "She stood out in this national competition and won first place."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4146",
+    "hanzi": "椭圆",
+    "pinyin": "tuǒyuán",
+    "meaning": {
+      "vi": "hình elip; hình bầu dục",
+      "en": "ellipse; oval"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在纸上画了一个漂亮的椭圆。",
+      "pinyin": "Tā zài zhǐ shàng huà le yí gè piàoliang de tuǒyuán.",
+      "meaning": {
+        "vi": "Cậu ấy vẽ một hình elip thật đẹp trên giấy.",
+        "en": "He drew a neat oval on the paper."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4147",
+    "hanzi": "拓展",
+    "pinyin": "tuòzhǎn",
+    "meaning": {
+      "vi": "mở rộng; phát triển",
+      "en": "to expand; to develop"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公司计划明年进一步拓展海外市场。",
+      "pinyin": "Gōngsī jìhuà míngnián jìnyíbù tuòzhǎn hǎiwài shìchǎng.",
+      "meaning": {
+        "vi": "Công ty dự kiến sang năm tiếp tục mở rộng thị trường nước ngoài.",
+        "en": "The company plans to further expand overseas markets next year."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4148",
+    "hanzi": "突破口",
+    "pinyin": "tūpòkǒu",
+    "meaning": {
+      "vi": "điểm đột phá; khâu đột phá",
+      "en": "breakthrough point"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "研究团队终于找到了解决难题的突破口。",
+      "pinyin": "Yánjiū tuánduì zhōngyú zhǎodào le jiějué nántí de tūpòkǒu.",
+      "meaning": {
+        "vi": "Nhóm nghiên cứu cuối cùng đã tìm ra điểm đột phá để giải quyết vấn đề khó.",
+        "en": "The research team finally found a breakthrough to solve the difficult problem."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4149",
+    "hanzi": "突如其来",
+    "pinyin": "tūrú-qílái",
+    "meaning": {
+      "vi": "đột nhiên ập đến; bất thình lình",
+      "en": "sudden and unexpected"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这场突如其来的大雨把大家都淋湿了。",
+      "pinyin": "Zhè chǎng tūrú-qílái de dàyǔ bǎ dàjiā dōu línshī le.",
+      "meaning": {
+        "vi": "Cơn mưa lớn đột ngột ập đến này đã làm mọi người ướt hết.",
+        "en": "This sudden heavy rain soaked everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4150",
+    "hanzi": "屠杀",
+    "pinyin": "túshā",
+    "meaning": {
+      "vi": "tàn sát; thảm sát",
+      "en": "to massacre; to slaughter; massacre"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "历史书记录了那场惨痛的屠杀事件。",
+      "pinyin": "Lìshǐshū jìlù le nà chǎng cǎntòng de túshā shìjiàn.",
+      "meaning": {
+        "vi": "Sách lịch sử đã ghi lại sự kiện thảm sát đau thương đó.",
+        "en": "History books record that tragic massacre."
+      }
+    }
+  }
+]

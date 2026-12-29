@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4001",
+    "hanzi": "挑拨",
+    "pinyin": "tiǎobō",
+    "meaning": {
+      "vi": "kích động; xúi giục chia rẽ",
+      "en": "to instigate; to sow discord"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "别听他在背后挑拨我们之间的关系。",
+      "pinyin": "Bié tīng tā zài bèihòu tiǎobō wǒmen zhījiān de guānxi.",
+      "meaning": {
+        "vi": "Đừng nghe anh ta sau lưng kích động chia rẽ quan hệ giữa chúng ta.",
+        "en": "Don't listen to him sowing discord between us behind our backs."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4002",
+    "hanzi": "跳槽",
+    "pinyin": "tiàocáo",
+    "meaning": {
+      "vi": "nhảy việc; đổi công ty",
+      "en": "to job-hop; to switch jobs"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了更好的发展，他决定跳槽去另一家公司。",
+      "pinyin": "Wèile gèng hǎo de fāzhǎn, tā juédìng tiàocáo qù lìng yì jiā gōngsī.",
+      "meaning": {
+        "vi": "Để phát triển tốt hơn, anh ấy quyết định nhảy việc sang một công ty khác.",
+        "en": "For better career growth, he decided to switch to another company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4003",
+    "hanzi": "跳动",
+    "pinyin": "tiàodòng",
+    "meaning": {
+      "vi": "đập; nhảy động",
+      "en": "to beat; to throb; to bounce"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "听到这个好消息，我的心脏不停地跳动。",
+      "pinyin": "Tīngdào zhège hǎo xiāoxi, wǒ de xīnzàng bùtíng de tiàodòng.",
+      "meaning": {
+        "vi": "Nghe tin vui này, tim tôi đập không ngừng.",
+        "en": "Hearing this good news, my heart kept beating fast."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4004",
+    "hanzi": "调和",
+    "pinyin": "tiáohé",
+    "meaning": {
+      "vi": "hòa hợp; điều hòa; làm dịu mâu thuẫn",
+      "en": "harmonious; to reconcile; to mediate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方分歧太大，很难调和这个矛盾。",
+      "pinyin": "Shuāngfāng fēnqí tài dà, hěn nán tiáohé zhège máodùn.",
+      "meaning": {
+        "vi": "Bất đồng hai bên quá lớn, rất khó điều hòa mâu thuẫn này.",
+        "en": "The disagreement between the two sides is too big to reconcile this conflict."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4005",
+    "hanzi": "调剂",
+    "pinyin": "tiáojì",
+    "meaning": {
+      "vi": "điều chỉnh; pha chế thuốc; điều hòa (cuộc sống, tâm trạng)",
+      "en": "to adjust; to diversify; to dispense medicine"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "周末去爬山，可以很好地调剂一下生活。",
+      "pinyin": "Zhōumò qù páshān, kěyǐ hěn hǎo de tiáojì yíxià shēnghuó.",
+      "meaning": {
+        "vi": "Cuối tuần đi leo núi có thể điều hòa cuộc sống rất tốt.",
+        "en": "Going hiking on weekends is a great way to add variety to life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4006",
+    "hanzi": "调解",
+    "pinyin": "tiáojiě",
+    "meaning": {
+      "vi": "hòa giải; dàn xếp",
+      "en": "to mediate; to reconcile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过老师调解，两位同学终于和好了。",
+      "pinyin": "Jīngguò lǎoshī tiáojiě, liǎng wèi tóngxué zhōngyú héhǎo le.",
+      "meaning": {
+        "vi": "Qua sự hòa giải của thầy cô, hai bạn học cuối cùng cũng làm hòa.",
+        "en": "After the teacher mediated, the two classmates finally made up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4007",
+    "hanzi": "调侃",
+    "pinyin": "tiáokǎn",
+    "meaning": {
+      "vi": "trêu chọc; đùa cợt",
+      "en": "to tease; to banter; to poke fun at"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "朋友之间常常互相调侃，气氛很轻松。",
+      "pinyin": "Péngyou zhījiān chángcháng hùxiāng tiáokǎn, qìfēn hěn qīngsōng.",
+      "meaning": {
+        "vi": "Giữa bạn bè thường hay trêu đùa nhau, bầu không khí rất thoải mái.",
+        "en": "Friends often banter with each other, creating a relaxed atmosphere."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4008",
+    "hanzi": "调控",
+    "pinyin": "tiáokòng",
+    "meaning": {
+      "vi": "điều tiết; kiểm soát",
+      "en": "to regulate and control"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府出台了新政策来调控房价。",
+      "pinyin": "Zhèngfǔ chūtái le xīn zhèngcè lái tiáokòng fángjià.",
+      "meaning": {
+        "vi": "Chính phủ đã ban hành chính sách mới để điều tiết giá nhà.",
+        "en": "The government introduced new policies to regulate housing prices."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4009",
+    "hanzi": "条款",
+    "pinyin": "tiáokuǎn",
+    "meaning": {
+      "vi": "điều khoản",
+      "en": "clause; provision; term"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "签合同前，一定要仔细看清每一项条款。",
+      "pinyin": "Qiān hétong qián, yídìng yào zǐxì kànqīng měi yí xiàng tiáokuǎn.",
+      "meaning": {
+        "vi": "Trước khi ký hợp đồng, nhất định phải đọc kỹ từng điều khoản.",
+        "en": "Before signing a contract, be sure to read every clause carefully."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4010",
+    "hanzi": "条例",
+    "pinyin": "tiáolì",
+    "meaning": {
+      "vi": "điều lệ; quy định",
+      "en": "regulations; rules; ordinance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家必须严格遵守公司的管理条例。",
+      "pinyin": "Dàjiā bìxū yángé zūnshǒu gōngsī de guǎnlǐ tiáolì.",
+      "meaning": {
+        "vi": "Mọi người phải nghiêm chỉnh tuân thủ điều lệ quản lý của công ty.",
+        "en": "Everyone must strictly follow the company's management regulations."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4011",
+    "hanzi": "条理",
+    "pinyin": "tiáolǐ",
+    "meaning": {
+      "vi": "mạch lạc; trật tự; ngăn nắp",
+      "en": "orderliness; coherence; logic"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她做事认真，说话也很有条理。",
+      "pinyin": "Tā zuòshì rènzhēn, shuōhuà yě hěn yǒu tiáolǐ.",
+      "meaning": {
+        "vi": "Cô ấy làm việc cẩn thận, nói năng cũng rất mạch lạc.",
+        "en": "She works carefully and speaks very coherently."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4012",
+    "hanzi": "调料",
+    "pinyin": "tiáoliào",
+    "meaning": {
+      "vi": "gia vị",
+      "en": "seasoning; condiment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这道菜少放点盐和其他调料更健康。",
+      "pinyin": "Zhè dào cài shǎo fàng diǎn yán hé qítā tiáoliào gèng jiànkāng.",
+      "meaning": {
+        "vi": "Món này cho ít muối và các loại gia vị khác sẽ lành mạnh hơn.",
+        "en": "This dish is healthier with less salt and other seasonings."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4013",
+    "hanzi": "跳伞",
+    "pinyin": "tiàosǎn",
+    "meaning": {
+      "vi": "nhảy dù",
+      "en": "to skydive; to parachute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一直想体验一次高空跳伞。",
+      "pinyin": "Tā yìzhí xiǎng tǐyàn yí cì gāokōng tiàosǎn.",
+      "meaning": {
+        "vi": "Anh ấy luôn muốn trải nghiệm nhảy dù từ trên cao một lần.",
+        "en": "He has always wanted to try skydiving once."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4014",
+    "hanzi": "调试",
+    "pinyin": "tiáoshì",
+    "meaning": {
+      "vi": "chạy thử; hiệu chỉnh (máy móc, chương trình)",
+      "en": "to debug; to test and adjust"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "工程师正在认真调试新安装的设备。",
+      "pinyin": "Gōngchéngshī zhèngzài rènzhēn tiáoshì xīn ānzhuāng de shèbèi.",
+      "meaning": {
+        "vi": "Kỹ sư đang cẩn thận hiệu chỉnh thiết bị mới lắp đặt.",
+        "en": "The engineer is carefully testing and adjusting the newly installed equipment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4015",
+    "hanzi": "挑剔",
+    "pinyin": "tiāoti",
+    "meaning": {
+      "vi": "kén chọn; bắt bẻ; khó tính",
+      "en": "to be picky; to find fault; fastidious"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你对细节太挑剔了，其实已经很不错了。",
+      "pinyin": "Nǐ duì xìjié tài tiāoti le, qíshí yǐjīng hěn búcuò le.",
+      "meaning": {
+        "vi": "Bạn bắt bẻ chi tiết quá rồi, thực ra đã rất tốt rồi.",
+        "en": "You're too picky about details; it's actually already very good."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4016",
+    "hanzi": "眺望",
+    "pinyin": "tiàowàng",
+    "meaning": {
+      "vi": "nhìn ra xa; phóng tầm mắt nhìn xa",
+      "en": "to look into the distance; to gaze afar"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们站在山顶，静静地眺望远方的大海。",
+      "pinyin": "Wǒmen zhàn zài shāndǐng, jìngjìng de tiàowàng yuǎnfāng de dàhǎi.",
+      "meaning": {
+        "vi": "Chúng tôi đứng trên đỉnh núi, lặng lẽ phóng tầm mắt nhìn ra biển xa.",
+        "en": "We stood on the mountaintop, quietly gazing at the distant sea."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4017",
+    "hanzi": "挑衅",
+    "pinyin": "tiǎoxìn",
+    "meaning": {
+      "vi": "khiêu khích",
+      "en": "to provoke; provocation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对对方的故意挑衅，他依然保持冷静。",
+      "pinyin": "Miànduì duìfāng de gùyì tiǎoxìn, tā yīrán bǎochí lěngjìng.",
+      "meaning": {
+        "vi": "Trước sự khiêu khích cố ý của đối phương, anh ấy vẫn giữ bình tĩnh.",
+        "en": "Faced with the other side's deliberate provocation, he remained calm."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4018",
+    "hanzi": "条约",
+    "pinyin": "tiáoyuē",
+    "meaning": {
+      "vi": "hiệp ước",
+      "en": "treaty; pact"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国代表正式签署了新的贸易条约。",
+      "pinyin": "Liǎng guó dàibiǎo zhèngshì qiānshǔ le xīn de màoyì tiáoyuē.",
+      "meaning": {
+        "vi": "Đại diện hai nước đã chính thức ký kết hiệp ước thương mại mới.",
+        "en": "Representatives of the two countries formally signed the new trade treaty."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4019",
+    "hanzi": "跳跃",
+    "pinyin": "tiàoyuè",
+    "meaning": {
+      "vi": "nhảy; nhảy vọt; chuyển biến nhanh",
+      "en": "to jump; to leap; to skip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他的思维很跳跃，有时让人跟不上。",
+      "pinyin": "Tā de sīwéi hěn tiàoyuè, yǒushí ràng rén gēn bú shàng.",
+      "meaning": {
+        "vi": "Tư duy của anh ấy rất nhảy vọt, đôi khi khiến người khác không theo kịp.",
+        "en": "His thinking jumps around a lot, making it hard to follow sometimes."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4020",
+    "hanzi": "提拔",
+    "pinyin": "tíbá",
+    "meaning": {
+      "vi": "đề bạt; cất nhắc",
+      "en": "to promote (to a higher position)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "因为表现突出，她很快被提拔为经理。",
+      "pinyin": "Yīnwèi biǎoxiàn tūchū, tā hěn kuài bèi tíbá wéi jīnglǐ.",
+      "meaning": {
+        "vi": "Nhờ thể hiện xuất sắc, cô ấy nhanh chóng được đề bạt làm quản lý.",
+        "en": "Because of her outstanding performance, she was quickly promoted to manager."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4021",
+    "hanzi": "替补",
+    "pinyin": "tìbǔ",
+    "meaning": {
+      "vi": "dự bị; thay thế vào chỗ trống",
+      "en": "substitute; backup; to fill a vacancy"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下半场，教练派了一名替补队员上场。",
+      "pinyin": "Xiàbànchǎng, jiàoliàn pài le yì míng tìbǔ duìyuán shàngchǎng.",
+      "meaning": {
+        "vi": "Hiệp hai, huấn luyện viên tung một cầu thủ dự bị vào sân.",
+        "en": "In the second half, the coach sent a substitute player onto the field."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4022",
+    "hanzi": "体裁",
+    "pinyin": "tǐcái",
+    "meaning": {
+      "vi": "thể loại (văn học, bài viết)",
+      "en": "literary form; genre"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这本书收录了多种体裁的文学作品。",
+      "pinyin": "Zhè běn shū shōulù le duō zhǒng tǐcái de wénxué zuòpǐn.",
+      "meaning": {
+        "vi": "Cuốn sách này tập hợp tác phẩm văn học thuộc nhiều thể loại.",
+        "en": "This book collects literary works of various genres."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4023",
+    "hanzi": "剔除",
+    "pinyin": "tīchú",
+    "meaning": {
+      "vi": "loại bỏ; gạt ra",
+      "en": "to eliminate; to remove; to weed out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要先剔除报告里的错误数据。",
+      "pinyin": "Wǒmen yào xiān tīchú bàogào lǐ de cuòwù shùjù.",
+      "meaning": {
+        "vi": "Chúng ta cần loại bỏ dữ liệu sai trong báo cáo trước.",
+        "en": "We need to remove the erroneous data from the report first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4024",
+    "hanzi": "铁",
+    "pinyin": "tiě",
+    "meaning": {
+      "vi": "sắt; cứng rắn; vững chắc",
+      "en": "iron; firm; unyielding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这扇大门是用铁做的，非常结实。",
+      "pinyin": "Zhè shàn dàmén shì yòng tiě zuò de, fēicháng jiēshi.",
+      "meaning": {
+        "vi": "Cánh cổng này làm bằng sắt, rất chắc chắn.",
+        "en": "This gate is made of iron and is very sturdy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4025",
+    "hanzi": "贴切",
+    "pinyin": "tiēqiè",
+    "meaning": {
+      "vi": "sát thực; phù hợp; đúng chỗ",
+      "en": "apt; appropriate; fitting"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他用这个比喻来解释问题非常贴切。",
+      "pinyin": "Tā yòng zhège bǐyù lái jiěshì wèntí fēicháng tiēqiè.",
+      "meaning": {
+        "vi": "Anh ấy dùng phép so sánh này để giải thích vấn đề rất sát thực.",
+        "en": "The metaphor he used to explain the issue is very apt."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4026",
+    "hanzi": "帖子",
+    "pinyin": "tiězi",
+    "meaning": {
+      "vi": "bài đăng (trên mạng, diễn đàn); thiệp",
+      "en": "online post; thread; invitation card"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她昨晚在论坛上发了一个求助帖子。",
+      "pinyin": "Tā zuówǎn zài lùntán shàng fā le yí gè qiúzhù tiězi.",
+      "meaning": {
+        "vi": "Tối qua cô ấy đã đăng một bài nhờ giúp đỡ trên diễn đàn.",
+        "en": "Last night she posted a request for help on the forum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4027",
+    "hanzi": "提纲",
+    "pinyin": "tígāng",
+    "meaning": {
+      "vi": "đề cương; dàn ý",
+      "en": "outline; synopsis"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "写论文之前，先列一个提纲会更容易。",
+      "pinyin": "Xiě lùnwén zhīqián, xiān liè yí gè tígāng huì gèng róngyì.",
+      "meaning": {
+        "vi": "Trước khi viết luận văn, lập dàn ý trước sẽ dễ hơn.",
+        "en": "Making an outline first makes writing a paper much easier."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4028",
+    "hanzi": "替换",
+    "pinyin": "tìhuàn",
+    "meaning": {
+      "vi": "thay thế",
+      "en": "to replace; to substitute"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个零件坏了，需要马上替换掉。",
+      "pinyin": "Zhège língjiàn huài le, xūyào mǎshàng tìhuàn diào.",
+      "meaning": {
+        "vi": "Linh kiện này hỏng rồi, cần phải thay thế ngay.",
+        "en": "This part is broken and needs to be replaced right away."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4029",
+    "hanzi": "提及",
+    "pinyin": "tíjí",
+    "meaning": {
+      "vi": "nhắc đến; đề cập tới",
+      "en": "to mention; to refer to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他在信里完全没有提及这件事。",
+      "pinyin": "Tā zài xìn lǐ wánquán méiyǒu tíjí zhè jiàn shì.",
+      "meaning": {
+        "vi": "Trong thư anh ấy hoàn toàn không nhắc đến chuyện này.",
+        "en": "He did not mention this matter at all in his letter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4030",
+    "hanzi": "提炼",
+    "pinyin": "tíliàn",
+    "meaning": {
+      "vi": "chắt lọc; tinh luyện",
+      "en": "to extract; to refine; to distill"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们要从大量资料中提炼出核心观点。",
+      "pinyin": "Wǒmen yào cóng dàliàng zīliào zhōng tíliàn chū héxīn guāndiǎn.",
+      "meaning": {
+        "vi": "Chúng ta cần chắt lọc ra quan điểm cốt lõi từ lượng lớn tài liệu.",
+        "en": "We need to distill the core viewpoints from a large amount of material."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4031",
+    "hanzi": "体谅",
+    "pinyin": "tǐliàng",
+    "meaning": {
+      "vi": "thấu hiểu; thông cảm",
+      "en": "to be considerate; to empathize with"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "谢谢你一直体谅我的难处。",
+      "pinyin": "Xièxie nǐ yìzhí tǐliàng wǒ de nánchu.",
+      "meaning": {
+        "vi": "Cảm ơn bạn đã luôn thông cảm cho khó khăn của tôi.",
+        "en": "Thank you for always being understanding of my difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4032",
+    "hanzi": "体面",
+    "pinyin": "tǐmiàn",
+    "meaning": {
+      "vi": "thể diện; đàng hoàng; lịch sự",
+      "en": "dignity; face; decent; respectable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他找了一份体面的工作，父母很高兴。",
+      "pinyin": "Tā zhǎo le yí fèn tǐmiàn de gōngzuò, fùmǔ hěn gāoxìng.",
+      "meaning": {
+        "vi": "Anh ấy tìm được một công việc đàng hoàng, bố mẹ rất vui.",
+        "en": "He found a respectable job, and his parents are very happy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4033",
+    "hanzi": "提名",
+    "pinyin": "tímíng",
+    "meaning": {
+      "vi": "đề cử",
+      "en": "to nominate; nomination"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部电影获得了最佳导演提名。",
+      "pinyin": "Zhè bù diànyǐng huòdé le zuìjiā dǎoyǎn tímíng.",
+      "meaning": {
+        "vi": "Bộ phim này đã nhận được đề cử đạo diễn xuất sắc nhất.",
+        "en": "This film received a nomination for Best Director."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4034",
+    "hanzi": "体能",
+    "pinyin": "tǐnéng",
+    "meaning": {
+      "vi": "thể lực; năng lực thể chất",
+      "en": "physical fitness; stamina"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "运动员每天都要进行严格的体能训练。",
+      "pinyin": "Yùndòngyuán měitiān dōu yào jìnxíng yángé de tǐnéng xùnliàn.",
+      "meaning": {
+        "vi": "Vận động viên mỗi ngày đều phải tập luyện thể lực nghiêm ngặt.",
+        "en": "Athletes must do strict physical fitness training every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4035",
+    "hanzi": "挺拔",
+    "pinyin": "tǐngbá",
+    "meaning": {
+      "vi": "thẳng tắp; vươn cao; oai phong",
+      "en": "tall and straight; upright and strong"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "路边种着一排挺拔的大树。",
+      "pinyin": "Lùbiān zhòng zhe yì pái tǐngbá de dàshù.",
+      "meaning": {
+        "vi": "Bên đường trồng một hàng cây cao thẳng vươn lên.",
+        "en": "A row of tall, straight trees is planted along the road."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4036",
+    "hanzi": "停泊",
+    "pinyin": "tíngbó",
+    "meaning": {
+      "vi": "neo đậu (tàu thuyền)",
+      "en": "to anchor; to moor; to berth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "几艘渔船静静地停泊在港口里。",
+      "pinyin": "Jǐ sōu yúchuán jìngjìng de tíngbó zài gǎngkǒu lǐ.",
+      "meaning": {
+        "vi": "Mấy chiếc thuyền đánh cá lặng lẽ neo đậu trong cảng.",
+        "en": "Several fishing boats are quietly moored in the harbor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4037",
+    "hanzi": "听从",
+    "pinyin": "tīngcóng",
+    "meaning": {
+      "vi": "nghe theo; tuân theo",
+      "en": "to obey; to follow (advice/orders)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "在户外活动时，大家要听从老师的指挥。",
+      "pinyin": "Zài hùwài huódòng shí, dàjiā yào tīngcóng lǎoshī de zhǐhuī.",
+      "meaning": {
+        "vi": "Khi hoạt động ngoài trời, mọi người phải nghe theo chỉ dẫn của thầy cô.",
+        "en": "During outdoor activities, everyone should follow the teacher's directions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4038",
+    "hanzi": "停顿",
+    "pinyin": "tíngdùn",
+    "meaning": {
+      "vi": "tạm dừng; ngắt quãng",
+      "en": "to pause; pause; halt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他说到这里，略微停顿了一下。",
+      "pinyin": "Tā shuō dào zhèlǐ, lüèwēi tíngdùn le yíxià.",
+      "meaning": {
+        "vi": "Nói đến đây, anh ấy hơi tạm dừng một chút.",
+        "en": "When he got to this point, he paused briefly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4039",
+    "hanzi": "停放",
+    "pinyin": "tíngfàng",
+    "meaning": {
+      "vi": "đỗ; để (xe cộ)",
+      "en": "to park (a vehicle)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大门旁边禁止停放任何车辆。",
+      "pinyin": "Dàmén pángbiān jìnzhǐ tíngfàng rènhé chēliàng.",
+      "meaning": {
+        "vi": "Cấm đỗ mọi loại xe cộ cạnh cổng chính.",
+        "en": "Parking any vehicles next to the main gate is prohibited."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4040",
+    "hanzi": "停业",
+    "pinyin": "tíngyè",
+    "meaning": {
+      "vi": "ngừng kinh doanh; đóng cửa",
+      "en": "to close down; to suspend business"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那家老饭店因为装修暂时停业了。",
+      "pinyin": "Nà jiā lǎo fàndiàn yīnwèi zhuāngxiū zànshí tíngyè le.",
+      "meaning": {
+        "vi": "Nhà hàng cũ đó tạm thời ngừng kinh doanh để sửa chữa.",
+        "en": "That old restaurant has temporarily closed for renovation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4041",
+    "hanzi": "停滞",
+    "pinyin": "tíngzhì",
+    "meaning": {
+      "vi": "đình trệ; trì trệ",
+      "en": "to stagnate; stagnation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "由于资金不足，这个项目几乎停滞了。",
+      "pinyin": "Yóuyú zījīn bùzú, zhège xiàngmù jīhū tíngzhì le.",
+      "meaning": {
+        "vi": "Do thiếu vốn, dự án này gần như đình trệ.",
+        "en": "Due to insufficient funding, this project has nearly stagnated."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4042",
+    "hanzi": "亭子",
+    "pinyin": "tíngzi",
+    "meaning": {
+      "vi": "cái đình; chòi nghỉ",
+      "en": "pavilion; gazebo"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下雨了，我们快到湖边的亭子里躲雨吧。",
+      "pinyin": "Xiàyǔ le, wǒmen kuài dào húbiān de tíngzi lǐ duǒyǔ ba.",
+      "meaning": {
+        "vi": "Trời mưa rồi, chúng ta mau vào cái đình ven hồ trú mưa đi.",
+        "en": "It's raining; let's hurry into the pavilion by the lake for shelter."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4043",
+    "hanzi": "体魄",
+    "pinyin": "tǐpò",
+    "meaning": {
+      "vi": "thể phách; thể lực và vóc dáng khỏe mạnh",
+      "en": "physique; physical build"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "坚持运动可以锻炼出强健的体魄。",
+      "pinyin": "Jiānchí yùndòng kěyǐ duànliàn chū qiángjiàn de tǐpò.",
+      "meaning": {
+        "vi": "Kiên trì tập thể dục có thể rèn luyện được thể lực khỏe mạnh.",
+        "en": "Regular exercise helps build a strong physique."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4044",
+    "hanzi": "提速",
+    "pinyin": "tísù",
+    "meaning": {
+      "vi": "tăng tốc; đẩy nhanh tiến độ",
+      "en": "to speed up; to accelerate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这条铁路升级以后，列车明显提速了。",
+      "pinyin": "Zhè tiáo tiělù shēngjí yǐhòu, lièchē míngxiǎn tísù le.",
+      "meaning": {
+        "vi": "Sau khi tuyến đường sắt này nâng cấp, tàu chạy nhanh hơn rõ rệt.",
+        "en": "After this railway was upgraded, the trains noticeably sped up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4045",
+    "hanzi": "体态",
+    "pinyin": "tǐtài",
+    "meaning": {
+      "vi": "dáng vóc; tư thế",
+      "en": "posture; figure; bearing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她经常练舞蹈，体态显得非常优美。",
+      "pinyin": "Tā jīngcháng liàn wǔdǎo, tǐtài xiǎnde fēicháng yōuměi.",
+      "meaning": {
+        "vi": "Cô ấy thường tập múa nên dáng vóc trông rất uyển chuyển.",
+        "en": "She practices dancing regularly, so her posture looks very graceful."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4046",
+    "hanzi": "体贴",
+    "pinyin": "tǐtiē",
+    "meaning": {
+      "vi": "chu đáo; ân cần; quan tâm",
+      "en": "considerate; thoughtful; caring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她对家人十分体贴，总是先想到别人。",
+      "pinyin": "Tā duì jiārén shífēn tǐtiē, zǒngshì xiān xiǎngdào biérén.",
+      "meaning": {
+        "vi": "Cô ấy rất chu đáo với người nhà, luôn nghĩ cho người khác trước.",
+        "en": "She is very considerate toward her family and always thinks of others first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4047",
+    "hanzi": "提心吊胆",
+    "pinyin": "tíxīn-diàodǎn",
+    "meaning": {
+      "vi": "lo nơm nớp; thấp thỏm lo âu",
+      "en": "to be on tenterhooks; full of anxiety"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "结果还没出来，我一直提心吊胆的。",
+      "pinyin": "Jiéguǒ hái méi chūlái, wǒ yìzhí tíxīn-diàodǎn de.",
+      "meaning": {
+        "vi": "Kết quả vẫn chưa có, tôi cứ lo nơm nớp mãi.",
+        "en": "The results aren't out yet, and I've been on tenterhooks."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4048",
+    "hanzi": "提议",
+    "pinyin": "tíyì",
+    "meaning": {
+      "vi": "đề nghị; đề xuất",
+      "en": "to propose; proposal; suggestion"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家都同意她提出的那个提议。",
+      "pinyin": "Dàjiā dōu tóngyì tā tíchū de nàge tíyì.",
+      "meaning": {
+        "vi": "Mọi người đều đồng ý với đề xuất mà cô ấy đưa ra.",
+        "en": "Everyone agreed with the proposal she put forward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4049",
+    "hanzi": "体制",
+    "pinyin": "tǐzhì",
+    "meaning": {
+      "vi": "thể chế; cơ chế",
+      "en": "system; institutional structure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "教育体制需要随着时代不断改革。",
+      "pinyin": "Jiàoyù tǐzhì xūyào suízhe shídài búduàn gǎigé.",
+      "meaning": {
+        "vi": "Thể chế giáo dục cần liên tục cải cách theo thời đại.",
+        "en": "The education system needs continuous reform with the times."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4050",
+    "hanzi": "体质",
+    "pinyin": "tǐzhì",
+    "meaning": {
+      "vi": "thể chất; cơ địa",
+      "en": "constitution; physical condition"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我从小就是容易过敏的体质。",
+      "pinyin": "Wǒ cóngxiǎo jiù shì róngyì guòmǐn de tǐzhì.",
+      "meaning": {
+        "vi": "Từ nhỏ tôi đã có cơ địa dễ bị dị ứng.",
+        "en": "Since childhood, I have had a constitution prone to allergies."
+      }
+    }
+  }
+]

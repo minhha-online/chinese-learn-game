@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_0851",
+    "hanzi": "点缀",
+    "pinyin": "diǎnzhuì",
+    "meaning": {
+      "vi": "tô điểm; điểm xuyết; làm đẹp thêm",
+      "en": "to adorn; to embellish; to decorate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "桌上的几朵鲜花点缀了整个房间。",
+      "pinyin": "Zhuōshàng de jǐ duǒ xiānhuā diǎnzhuì le zhěnggè fángjiān.",
+      "meaning": {
+        "vi": "Vài bông hoa tươi trên bàn đã tô điểm cho cả căn phòng.",
+        "en": "A few fresh flowers on the table brightened up the whole room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0852",
+    "hanzi": "垫子",
+    "pinyin": "diànzi",
+    "meaning": {
+      "vi": "tấm đệm; miếng lót",
+      "en": "cushion; pad; mat"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她在地板上铺了一张柔软的瑜伽垫子。",
+      "pinyin": "Tā zài dìbǎn shàng pū le yì zhāng róuruǎn de yújiā diànzi.",
+      "meaning": {
+        "vi": "Cô ấy trải một tấm thảm yoga mềm mại lên sàn nhà.",
+        "en": "She laid a soft yoga mat on the floor."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0853",
+    "hanzi": "点子",
+    "pinyin": "diǎnzi",
+    "meaning": {
+      "vi": "ý tưởng; sáng kiến; mẹo",
+      "en": "idea; clever plan; tip"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小王总是能想出很多好点子。",
+      "pinyin": "Xiǎo Wáng zǒngshì néng xiǎngchū hěn duō hǎo diǎnzi.",
+      "meaning": {
+        "vi": "Tiểu Vương luôn nghĩ ra được rất nhiều ý tưởng hay.",
+        "en": "Xiao Wang can always come up with lots of good ideas."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0854",
+    "hanzi": "叼",
+    "pinyin": "diāo",
+    "meaning": {
+      "vi": "ngậm (bằng miệng); kẹp (trong miệng)",
+      "en": "to hold in the mouth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "那只小狗嘴里叼着一根骨头跑过来了。",
+      "pinyin": "Nà zhī xiǎogǒu zuǐlǐ diāozhe yì gēn gǔtou pǎo guòlái le.",
+      "meaning": {
+        "vi": "Chú chó nhỏ kia ngậm một khúc xương chạy lại đây.",
+        "en": "The puppy ran over with a bone held in its mouth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0855",
+    "hanzi": "雕",
+    "pinyin": "diāo",
+    "meaning": {
+      "vi": "chạm khắc; điêu khắc",
+      "en": "to carve; to engrave; to sculpt"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷用木头雕了一只可爱的小鸟。",
+      "pinyin": "Yéye yòng mùtou diāo le yì zhī kě'ài de xiǎoniǎo.",
+      "meaning": {
+        "vi": "Ông nội đã dùng gỗ chạm khắc một chú chim nhỏ đáng yêu.",
+        "en": "Grandpa carved a cute little bird out of wood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0856",
+    "hanzi": "调度",
+    "pinyin": "diàodù",
+    "meaning": {
+      "vi": "điều phối; điều động (xe, người, nguồn lực)",
+      "en": "to dispatch; to schedule; to allocate; dispatcher"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "台风来了，公司正在紧急调度车辆。",
+      "pinyin": "Táifēng lái le, gōngsī zhèngzài jǐnjí diàodù chēliàng.",
+      "meaning": {
+        "vi": "Bão sắp đến rồi, công ty đang khẩn cấp điều động xe cộ.",
+        "en": "With the typhoon coming, the company is urgently dispatching vehicles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0857",
+    "hanzi": "掉队",
+    "pinyin": "diàoduì",
+    "meaning": {
+      "vi": "tụt lại phía sau; rời đội hình",
+      "en": "to fall behind; to drop out of line"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家走快一点，别在队伍里掉队了。",
+      "pinyin": "Dàjiā zǒu kuài yìdiǎn, bié zài duìwu lǐ diàoduì le.",
+      "meaning": {
+        "vi": "Mọi người đi nhanh hơn chút, đừng tụt lại phía sau trong hàng nhé.",
+        "en": "Walk a little faster, everyone—don't fall behind the group."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0858",
+    "hanzi": "雕刻",
+    "pinyin": "diāokè",
+    "meaning": {
+      "vi": "chạm khắc; điêu khắc; tác phẩm điêu khắc",
+      "en": "to carve; to engrave; sculpture; carving"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "博物馆里展出着许多精美的木头雕刻。",
+      "pinyin": "Bówùguǎn lǐ zhǎnchūzhe xǔduō jīngměi de mùtou diāokè.",
+      "meaning": {
+        "vi": "Trong bảo tàng đang trưng bày rất nhiều tác phẩm điêu khắc gỗ tinh xảo.",
+        "en": "Many exquisite wood carvings are on display in the museum."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0859",
+    "hanzi": "刁难",
+    "pinyin": "diāonàn",
+    "meaning": {
+      "vi": "làm khó; gây khó dễ",
+      "en": "to make things difficult for; to put obstacles in someone's way"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他从不无缘无故刁难刚来的新员工。",
+      "pinyin": "Tā cóngbù wúyuán-wúgù diāonàn gāng lái de xīn yuángōng.",
+      "meaning": {
+        "vi": "Anh ấy không bao giờ vô cớ làm khó nhân viên mới đến.",
+        "en": "He never makes things difficult for new employees without reason."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0860",
+    "hanzi": "雕塑",
+    "pinyin": "diāosù",
+    "meaning": {
+      "vi": "tạc tượng; tượng điêu khắc; nghệ thuật điêu khắc",
+      "en": "to sculpt; sculpture; statue"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "公园门口有一座很特别的城市雕塑。",
+      "pinyin": "Gōngyuán ménkǒu yǒu yí zuò hěn tèbié de chéngshì diāosù.",
+      "meaning": {
+        "vi": "Trước cổng công viên có một tác phẩm điêu khắc đô thị rất đặc biệt.",
+        "en": "There is a very unique city sculpture at the entrance of the park."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0861",
+    "hanzi": "掉头",
+    "pinyin": "diàotóu",
+    "meaning": {
+      "vi": "quay đầu; quay xe",
+      "en": "to turn around; to make a U-turn"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "前面正在修路，请你在这里掉头。",
+      "pinyin": "Qiánmian zhèngzài xiūlù, qǐng nǐ zài zhèlǐ diàotóu.",
+      "meaning": {
+        "vi": "Phía trước đang sửa đường, phiền bạn quay đầu xe ở đây.",
+        "en": "The road ahead is under repair; please make a U-turn here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0862",
+    "hanzi": "雕像",
+    "pinyin": "diāoxiàng",
+    "meaning": {
+      "vi": "tượng; bức tượng (người, vật)",
+      "en": "statue; sculpture"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "广场中央有一座著名音乐家的雕像。",
+      "pinyin": "Guǎngchǎng zhōngyāng yǒu yí zuò zhùmíng yīnyuèjiā de diāoxiàng.",
+      "meaning": {
+        "vi": "Ở giữa quảng trường có một bức tượng của một nhạc sĩ nổi tiếng.",
+        "en": "In the center of the square stands a statue of a famous musician."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0863",
+    "hanzi": "吊销",
+    "pinyin": "diàoxiāo",
+    "meaning": {
+      "vi": "tước; thu hồi; hủy bỏ (giấy phép)",
+      "en": "to revoke; to cancel (a license)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他因为酒后驾车被吊销了驾照。",
+      "pinyin": "Tā yīnwèi jiǔhòu jiàchē bèi diàoxiāo le jiàzhào.",
+      "meaning": {
+        "vi": "Anh ấy bị tước bằng lái vì lái xe sau khi uống rượu.",
+        "en": "His driver's license was revoked for drunk driving."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0864",
+    "hanzi": "凋谢",
+    "pinyin": "diāoxiè",
+    "meaning": {
+      "vi": "tàn úa; héo tàn (hoa lá); suy tàn",
+      "en": "to wither; to wilt; to fade away"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "秋天来了，花园里的花都慢慢凋谢了。",
+      "pinyin": "Qiūtiān lái le, huāyuán lǐ de huā dōu mànmàn diāoxiè le.",
+      "meaning": {
+        "vi": "Mùa thu đến rồi, hoa trong vườn đều từ từ tàn úa.",
+        "en": "Autumn has arrived, and the flowers in the garden are slowly withering."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0865",
+    "hanzi": "堤坝",
+    "pinyin": "dībà",
+    "meaning": {
+      "vi": "đê; đập",
+      "en": "dike; dam; embankment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下大雨前，工人们加紧加固了河边的堤坝。",
+      "pinyin": "Xià dàyǔ qián, gōngrénmen jiājǐn jiāgù le hébiān de dībà.",
+      "meaning": {
+        "vi": "Trước khi mưa lớn, các công nhân đã gấp rút gia cố con đê ven sông.",
+        "en": "Before the heavy rain, the workers rushed to reinforce the riverbank dike."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0866",
+    "hanzi": "地板",
+    "pinyin": "dìbǎn",
+    "meaning": {
+      "vi": "sàn nhà; ván sàn",
+      "en": "floor; flooring"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "妈妈刚擦完地板，走路时小心滑倒。",
+      "pinyin": "Māma gāng cāwán dìbǎn, zǒulù shí xiǎoxīn huádǎo.",
+      "meaning": {
+        "vi": "Mẹ vừa lau xong sàn nhà, đi lại cẩn thận kẻo trượt ngã.",
+        "en": "Mom just mopped the floor, so watch your step so you don't slip."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0867",
+    "hanzi": "地步",
+    "pinyin": "dìbù",
+    "meaning": {
+      "vi": "mức độ; tình thế",
+      "en": "extent; stage; situation"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "真没想到事情会发展到这种地步。",
+      "pinyin": "Zhēn méi xiǎngdào shìqing huì fāzhǎn dào zhè zhǒng dìbù.",
+      "meaning": {
+        "vi": "Thật không ngờ sự việc lại phát triển đến mức độ này.",
+        "en": "I really didn't expect things to reach this point."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0868",
+    "hanzi": "底层",
+    "pinyin": "dǐcéng",
+    "meaning": {
+      "vi": "tầng đáy; tầng lớp dưới cùng",
+      "en": "bottom layer; ground floor; lowest stratum of society"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他是从公司最底层一步一步做起来的。",
+      "pinyin": "Tā shì cóng gōngsī zuì dǐcéng yíbù yíbù zuò qǐlái de.",
+      "meaning": {
+        "vi": "Anh ấy đi lên từng bước một từ vị trí thấp nhất trong công ty.",
+        "en": "He worked his way up step by step from the very bottom of the company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0869",
+    "hanzi": "抵触",
+    "pinyin": "dǐchù",
+    "meaning": {
+      "vi": "mâu thuẫn; xung đột; trái ngược; phản kháng",
+      "en": "to conflict with; to contradict; to resist"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家对这个突然的新规定有点抵触情绪。",
+      "pinyin": "Dàjiā duì zhège tūrán de xīn guīdìng yǒudiǎn dǐchù qíngxù.",
+      "meaning": {
+        "vi": "Mọi người có chút tâm lý phản kháng với quy định mới đột ngột này.",
+        "en": "Everyone feels a bit resistant to this sudden new rule."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0870",
+    "hanzi": "地带",
+    "pinyin": "dìdài",
+    "meaning": {
+      "vi": "khu vực; vùng; dải đất",
+      "en": "zone; belt; area; region"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这一沿海地带风景很美，游客很多。",
+      "pinyin": "Zhè yì yánhǎi dìdài fēngjǐng hěn měi, yóukè hěn duō.",
+      "meaning": {
+        "vi": "Vùng ven biển này phong cảnh rất đẹp, khách du lịch rất đông.",
+        "en": "This coastal belt has beautiful scenery and attracts many tourists."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0871",
+    "hanzi": "抵挡",
+    "pinyin": "dǐdǎng",
+    "meaning": {
+      "vi": "chống đỡ; ngăn chặn",
+      "en": "to resist; to withstand; to fend off"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这件厚外套能抵挡冬天的冷风。",
+      "pinyin": "Zhè jiàn hòu wàitào néng dǐdǎng dōngtiān de lěngfēng.",
+      "meaning": {
+        "vi": "Chiếc áo khoác dày này có thể chắn được gió lạnh mùa đông.",
+        "en": "This thick coat can keep out the cold winter wind."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0872",
+    "hanzi": "地道",
+    "pinyin": "dìdào",
+    "meaning": {
+      "vi": "đường hầm; chính gốc (âm nhẹ: dìdao)",
+      "en": "tunnel; authentic, genuine (when read dìdao)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "以前人们为了躲避战争挖了很多地道。",
+      "pinyin": "Yǐqián rénmen wèile duǒbì zhànzhēng wā le hěn duō dìdào.",
+      "meaning": {
+        "vi": "Trước đây người ta đào rất nhiều đường hầm để tránh chiến tranh.",
+        "en": "In the past, people dug many tunnels to take shelter from war."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0873",
+    "hanzi": "低调",
+    "pinyin": "dīdiào",
+    "meaning": {
+      "vi": "kín đáo; khiêm tốn; không phô trương",
+      "en": "low-key; understated"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他虽然很有钱，但是平时为人很低调。",
+      "pinyin": "Tā suīrán hěn yǒuqián, dànshì píngshí wéirén hěn dīdiào.",
+      "meaning": {
+        "vi": "Tuy anh ấy rất giàu có nhưng bình thường sống rất kín đáo.",
+        "en": "Although he is very wealthy, he keeps a very low profile."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0874",
+    "hanzi": "地段",
+    "pinyin": "dìduàn",
+    "meaning": {
+      "vi": "vị trí đất; khu vực; đoạn đường",
+      "en": "sector; district; section; location"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这套房子虽然小，但是地段非常好。",
+      "pinyin": "Zhè tào fángzi suīrán xiǎo, dànshì dìduàn fēicháng hǎo.",
+      "meaning": {
+        "vi": "Căn nhà này tuy nhỏ nhưng vị trí rất đẹp.",
+        "en": "Although this apartment is small, it is in a prime location."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0875",
+    "hanzi": "叠",
+    "pinyin": "dié",
+    "meaning": {
+      "vi": "gấp; xếp; chồng lên",
+      "en": "to fold; to pile up; to stack"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "起床后别忘了把被子叠整齐。",
+      "pinyin": "Qǐchuáng hòu bié wàng le bǎ bèizi dié zhěngqí.",
+      "meaning": {
+        "vi": "Sau khi thức dậy đừng quên gấp chăn cho gọn gàng nhé.",
+        "en": "Don't forget to fold your quilt neatly after getting up."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0876",
+    "hanzi": "碟",
+    "pinyin": "dié",
+    "meaning": {
+      "vi": "đĩa nhỏ; đĩa đựng thức ăn",
+      "en": "small dish; saucer; plate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老板先给我们端来了一碟免费的小菜。",
+      "pinyin": "Lǎobǎn xiān gěi wǒmen duānlái le yì dié miǎnfèi de xiǎocài.",
+      "meaning": {
+        "vi": "Ông chủ bưng ra cho chúng tôi trước một đĩa đồ ăn kèm miễn phí.",
+        "en": "The owner first brought us a complimentary plate of appetizers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0877",
+    "hanzi": "爹",
+    "pinyin": "diē",
+    "meaning": {
+      "vi": "bố; cha (khẩu ngữ)",
+      "en": "dad; father (colloquial)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "小时候，他总是跟着爹去地里干活。",
+      "pinyin": "Xiǎoshíhou, tā zǒngshì gēnzhe diē qù dìlǐ gànhuó.",
+      "meaning": {
+        "vi": "Hồi nhỏ, anh ấy luôn đi theo cha ra đồng làm việc.",
+        "en": "When he was little, he always followed his dad to work in the fields."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0878",
+    "hanzi": "跌幅",
+    "pinyin": "diēfú",
+    "meaning": {
+      "vi": "mức giảm; biên độ giảm (giá, chỉ số)",
+      "en": "extent of a drop; decline range"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "受新闻影响，今天这只股票的跌幅不小。",
+      "pinyin": "Shòu xīnwén yǐngxiǎng, jīntiān zhè zhī gǔpiào de diēfú bù xiǎo.",
+      "meaning": {
+        "vi": "Chịu ảnh hưởng từ tin tức, mức giảm của cổ phiếu này hôm nay không nhỏ.",
+        "en": "Affected by the news, this stock saw a notable drop today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0879",
+    "hanzi": "迭起",
+    "pinyin": "diéqǐ",
+    "meaning": {
+      "vi": "liên tiếp xảy ra; nổi lên liên tục",
+      "en": "to occur repeatedly; to happen one after another"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部小说情节精彩，让人感觉高潮迭起。",
+      "pinyin": "Zhè bù xiǎoshuō qíngjié jīngcǎi, ràng rén gǎnjué gāocháo diéqǐ.",
+      "meaning": {
+        "vi": "Tình tiết cuốn tiểu thuyết này rất hấp dẫn, khiến người đọc cảm thấy cao trào nối tiếp nhau.",
+        "en": "The plot of this novel is thrilling, with one climax following another."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0880",
+    "hanzi": "提防",
+    "pinyin": "dīfang",
+    "meaning": {
+      "vi": "đề phòng; cảnh giác",
+      "en": "to guard against; to watch out for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "网上信息真假难辨，一定要提防骗子。",
+      "pinyin": "Wǎngshàng xìnxī zhēnjiǎ nán biàn, yídìng yào dīfang piànzi.",
+      "meaning": {
+        "vi": "Thông tin trên mạng thật giả khó phân biệt, nhất định phải đề phòng kẻ lừa đảo.",
+        "en": "It is hard to tell true from false online, so be sure to watch out for scammers."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0881",
+    "hanzi": "嘀咕",
+    "pinyin": "dígu",
+    "meaning": {
+      "vi": "lẩm bẩm; thì thầm; nghi ngờ trong lòng",
+      "en": "to mutter; to whisper; to have misgivings"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "有问题直接说出来，别在后面小声嘀咕。",
+      "pinyin": "Yǒu wèntí zhíjiē shuō chūlái, bié zài hòumian xiǎoshēng dígu.",
+      "meaning": {
+        "vi": "Có vấn đề thì nói thẳng ra, đừng đứng sau lưng thì thầm lẩm bẩm.",
+        "en": "If there's a problem, just say it directly instead of muttering behind my back."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0882",
+    "hanzi": "低谷",
+    "pinyin": "dīgǔ",
+    "meaning": {
+      "vi": "đáy; giai đoạn suy thoái; lúc trầm lắng nhất",
+      "en": "trough; low point; slump"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经过两年的努力，他终于走出了人生低谷。",
+      "pinyin": "Jīngguò liǎng nián de nǔlì, tā zhōngyú zǒuchū le rénshēng dīgǔ.",
+      "meaning": {
+        "vi": "Sau hai năm nỗ lực, anh ấy cuối cùng đã bước qua giai đoạn trầm lắng của cuộc đời.",
+        "en": "After two years of hard work, he finally climbed out of a low point in his life."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0883",
+    "hanzi": "低估",
+    "pinyin": "dīgū",
+    "meaning": {
+      "vi": "đánh giá thấp; xem nhẹ",
+      "en": "to underestimate"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这项任务很复杂，我们不能低估困难。",
+      "pinyin": "Zhè xiàng rènwu hěn fùzá, wǒmen bùnéng dīgū kùnnan.",
+      "meaning": {
+        "vi": "Nhiệm vụ này rất phức tạp, chúng ta không được đánh giá thấp khó khăn.",
+        "en": "This task is complex, and we must not underestimate the difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0884",
+    "hanzi": "帝国",
+    "pinyin": "dìguó",
+    "meaning": {
+      "vi": "đế quốc; đế chế",
+      "en": "empire"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "老师在课上讲了古代罗马帝国的历史。",
+      "pinyin": "Lǎoshī zài kèshàng jiǎng le gǔdài Luómǎ dìguó de lìshǐ.",
+      "meaning": {
+        "vi": "Trên lớp thầy giáo đã giảng về lịch sử Đế quốc La Mã cổ đại.",
+        "en": "In class, the teacher talked about the history of the ancient Roman Empire."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0885",
+    "hanzi": "递交",
+    "pinyin": "dìjiāo",
+    "meaning": {
+      "vi": "nộp; trình; giao (giấy tờ, đơn từ)",
+      "en": "to submit; to hand in; to present"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "请在周五下午之前递交您的申请材料。",
+      "pinyin": "Qǐng zài Zhōuwǔ xiàwǔ zhīqián dìjiāo nín de shēnqǐng cáiliào.",
+      "meaning": {
+        "vi": "Vui lòng nộp hồ sơ đăng ký của bạn trước chiều thứ Sáu.",
+        "en": "Please submit your application materials before Friday afternoon."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0886",
+    "hanzi": "低落",
+    "pinyin": "dīluò",
+    "meaning": {
+      "vi": "sa sút; buồn bã; trầm xuống",
+      "en": "low; depressed; downcast; declining"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "考试没考好，他这几天情绪有点低落。",
+      "pinyin": "Kǎoshì méi kǎohǎo, tā zhè jǐ tiān qíngxù yǒudiǎn dīluò.",
+      "meaning": {
+        "vi": "Thi không tốt nên mấy hôm nay tâm trạng anh ấy hơi sa sút.",
+        "en": "He didn't do well on the exam, so he's been feeling a bit down these days."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0887",
+    "hanzi": "低迷",
+    "pinyin": "dīmí",
+    "meaning": {
+      "vi": "trì trệ; ảm đạm; suy giảm",
+      "en": "sluggish; depressed; stagnant"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "最近天气太冷，这家店的生意比较低迷。",
+      "pinyin": "Zuìjìn tiānqì tài lěng, zhè jiā diàn de shēngyi bǐjiào dīmí.",
+      "meaning": {
+        "vi": "Dạo này trời lạnh quá, việc kinh doanh của cửa hàng này khá ảm đạm.",
+        "en": "Business at this shop has been quite sluggish lately because of the cold weather."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0888",
+    "hanzi": "钉",
+    "pinyin": "dìng",
+    "meaning": {
+      "vi": "đóng đinh; đính; ghim",
+      "en": "to nail; to fasten; to sew on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爸爸用锤子把木板紧紧钉在了墙上。",
+      "pinyin": "Bàba yòng chuízi bǎ mùbǎn jǐnjǐn dìng zài le qiángshàng.",
+      "meaning": {
+        "vi": "Bố dùng búa đóng chặt tấm ván gỗ lên tường.",
+        "en": "Dad used a hammer to nail the wooden board firmly onto the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0889",
+    "hanzi": "丁",
+    "pinyin": "dīng",
+    "meaning": {
+      "vi": "chữ Đinh; người đàn ông (cổ); đinh tráng",
+      "en": "fourth heavenly stem; man (archaic); T-shaped"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "前面是一个丁字路口，请在这里左转。",
+      "pinyin": "Qiánmian shì yígè dīngzì lùkǒu, qǐng zài zhèlǐ zuǒzhuǎn.",
+      "meaning": {
+        "vi": "Phía trước là ngã ba chữ T, phiền bạn rẽ trái ở đây.",
+        "en": "There is a T-junction ahead; please turn left here."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0890",
+    "hanzi": "盯",
+    "pinyin": "dīng",
+    "meaning": {
+      "vi": "nhìn chằm chằm; theo sát",
+      "en": "to stare at; to keep a close eye on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他一直盯着手机屏幕，连我进来都没看见。",
+      "pinyin": "Tā yìzhí dīngzhe shǒujī píngmù, lián wǒ jìnlái dōu méi kànjiàn.",
+      "meaning": {
+        "vi": "Anh ấy cứ nhìn chằm chằm vào màn hình điện thoại, tôi đi vào còn không thấy.",
+        "en": "He kept staring at his phone screen and didn't even see me come in."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0891",
+    "hanzi": "顶多",
+    "pinyin": "dǐngduō",
+    "meaning": {
+      "vi": "nhiều nhất là; tối đa",
+      "en": "at most"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "从我家坐地铁去机场顶多需要一个小时。",
+      "pinyin": "Cóng wǒ jiā zuò dìtiě qù jīchǎng dǐngduō xūyào yígè xiǎoshí.",
+      "meaning": {
+        "vi": "Từ nhà tôi đi tàu điện ngầm ra sân bay nhiều nhất chỉ mất một tiếng.",
+        "en": "Taking the subway from my home to the airport takes an hour at most."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0892",
+    "hanzi": "订购",
+    "pinyin": "dìnggòu",
+    "meaning": {
+      "vi": "đặt mua",
+      "en": "to order (goods or tickets)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我在网上订购了两张下个月的演唱会门票。",
+      "pinyin": "Wǒ zài wǎngshàng dìnggòu le liǎng zhāng xià gè yuè de yǎnchànghuì ménpiào.",
+      "meaning": {
+        "vi": "Tôi đã đặt mua trên mạng hai vé xem buổi hòa nhạc tháng sau.",
+        "en": "I ordered two tickets online for next month's concert."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0893",
+    "hanzi": "顶级",
+    "pinyin": "dǐngjí",
+    "meaning": {
+      "vi": "đỉnh cấp; hàng đầu; cao cấp nhất",
+      "en": "top-grade; top-tier; top-level"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位厨师用顶级的食材做了一道好菜。",
+      "pinyin": "Zhè wèi chúshī yòng dǐngjí de shícái zuò le yí dào hǎo cài.",
+      "meaning": {
+        "vi": "Người đầu bếp này dùng nguyên liệu thượng hạng nấu một món ăn ngon.",
+        "en": "The chef used top-grade ingredients to make a wonderful dish."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0894",
+    "hanzi": "顶尖",
+    "pinyin": "dǐngjiān",
+    "meaning": {
+      "vi": "mũi nhọn; hàng đầu; xuất sắc nhất",
+      "en": "top; cutting-edge; pinnacle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她毕业后去了一家顶尖的科技公司工作。",
+      "pinyin": "Tā bìyè hòu qù le yì jiā dǐngjiān de kējì gōngsī gōngzuò.",
+      "meaning": {
+        "vi": "Sau khi tốt nghiệp, cô ấy vào làm việc tại một công ty công nghệ hàng đầu.",
+        "en": "After graduating, she went to work for a leading technology company."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0895",
+    "hanzi": "定金",
+    "pinyin": "dìngjīn",
+    "meaning": {
+      "vi": "tiền đặt cọc",
+      "en": "deposit; down payment"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们已经为这套新家具付了五百元定金。",
+      "pinyin": "Wǒmen yǐjīng wèi zhè tào xīn jiājù fù le wǔbǎi yuán dìngjīn.",
+      "meaning": {
+        "vi": "Chúng tôi đã đặt cọc năm trăm tệ cho bộ nội thất mới này rồi.",
+        "en": "We have already paid a 500-yuan deposit for this new set of furniture."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0896",
+    "hanzi": "定居",
+    "pinyin": "dìngjū",
+    "meaning": {
+      "vi": "định cư",
+      "en": "to settle down; to take up residence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他们结婚后决定去气候温暖的南方定居。",
+      "pinyin": "Tāmen jiéhūn hòu juédìng qù qìhòu wēnnuǎn de nánfāng dìngjū.",
+      "meaning": {
+        "vi": "Sau khi kết hôn, họ quyết định đến miền Nam khí hậu ấm áp để định cư.",
+        "en": "After getting married, they decided to settle down in the warm south."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0897",
+    "hanzi": "订立",
+    "pinyin": "dìnglì",
+    "meaning": {
+      "vi": "ký kết; thiết lập (hợp đồng, hiệp ước)",
+      "en": "to conclude; to draw up (a contract or treaty)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方公司昨天正式订立了合作协议。",
+      "pinyin": "Shuāngfāng gōngsī zuótiān zhèngshì dìnglì le hézuò xiéyì.",
+      "meaning": {
+        "vi": "Hai công ty đã chính thức ký kết thỏa thuận hợp tác vào hôm qua.",
+        "en": "Both companies formally signed a cooperation agreement yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0898",
+    "hanzi": "定律",
+    "pinyin": "dìnglǜ",
+    "meaning": {
+      "vi": "định luật",
+      "en": "law; theorem (science)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "科学课上我们学习了几个基本的物理定律。",
+      "pinyin": "Kēxué kè shàng wǒmen xuéxí le jǐ gè jīběn de wùlǐ dìnglǜ.",
+      "meaning": {
+        "vi": "Trong giờ khoa học chúng tôi đã học vài định luật vật lý cơ bản.",
+        "en": "In science class, we learned several basic laws of physics."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0899",
+    "hanzi": "定论",
+    "pinyin": "dìnglùn",
+    "meaning": {
+      "vi": "kết luận cuối cùng; kết luận chắc chắn",
+      "en": "final conclusion; definitive verdict"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "关于这个历史问题，目前还没有定论。",
+      "pinyin": "Guānyú zhège lìshǐ wèntí, mùqián hái méiyǒu dìnglùn.",
+      "meaning": {
+        "vi": "Về vấn đề lịch sử này, hiện tại vẫn chưa có kết luận cuối cùng.",
+        "en": "There is still no final conclusion regarding this historical question."
+      }
+    }
+  },
+  {
+    "id": "hsk7_0900",
+    "hanzi": "定向",
+    "pinyin": "dìngxiàng",
+    "meaning": {
+      "vi": "định hướng; hướng tới mục tiêu cụ thể",
+      "en": "directional; targeted; oriented"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校今年专门为农村地区定向培养医生。",
+      "pinyin": "Xuéxiào jīnnián zhuānmén wèi nóngcūn dìqū dìngxiàng péiyǎng yīshēng.",
+      "meaning": {
+        "vi": "Năm nay nhà trường chuyên đào tạo bác sĩ theo định hướng cho vùng nông thôn.",
+        "en": "This year, the school is specifically training doctors targeted for rural areas."
+      }
+    }
+  }
+]

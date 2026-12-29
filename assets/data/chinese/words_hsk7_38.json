@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_1851",
+    "hanzi": "煎",
+    "pinyin": "jiān",
+    "meaning": {
+      "vi": "chiên; rán; sắc (thuốc)",
+      "en": "to pan-fry; to decoct (Chinese medicine)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "早上我给孩子煎了一个鸡蛋，热了牛奶。",
+      "pinyin": "Zǎoshang wǒ gěi háizi jiān le yígè jīdàn, rè le niúnǎi.",
+      "meaning": {
+        "vi": "Buổi sáng tôi chiên cho con một quả trứng gà và hâm nóng sữa.",
+        "en": "In the morning, I fried an egg and warmed up some milk for my child."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1852",
+    "hanzi": "煎熬",
+    "pinyin": "jiān'áo",
+    "meaning": {
+      "vi": "dằn vặt; dày vò; chịu đựng gian khổ",
+      "en": "to suffer; to endure torment; agony"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "等待手术结果的那几个小时真是煎熬。",
+      "pinyin": "Děngdài shǒushù jiéguǒ de nà jǐ gè xiǎoshí zhēn shì jiān'áo.",
+      "meaning": {
+        "vi": "Mấy tiếng đồng hồ chờ kết quả ca phẫu thuật thực sự vô cùng dày vò.",
+        "en": "Those few hours waiting for the surgery results were pure agony."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1853",
+    "hanzi": "鉴别",
+    "pinyin": "jiànbié",
+    "meaning": {
+      "vi": "phân biệt; giám định; nhận định",
+      "en": "to differentiate; to identify; to appraise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位专家一眼就能鉴别出画作的真假。",
+      "pinyin": "Zhè wèi zhuānjiā yìyǎn jiù néng jiànbié chū huàzuò de zhēnjiǎ.",
+      "meaning": {
+        "vi": "Vị chuyên gia này chỉ nhìn thoáng qua là giám định được thật giả của bức tranh.",
+        "en": "This expert can tell at a glance whether a painting is genuine or fake."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1854",
+    "hanzi": "剪彩",
+    "pinyin": "jiǎncǎi",
+    "meaning": {
+      "vi": "cắt băng khánh thành",
+      "en": "to cut the ribbon (at an opening ceremony)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "新图书馆今天正式开馆，校长来参加了剪彩。",
+      "pinyin": "Xīn túshūguǎn jīntiān zhèngshì kāiguǎn, xiàozhǎng lái cānjiā le jiǎncǎi.",
+      "meaning": {
+        "vi": "Thư viện mới hôm nay chính thức mở cửa, hiệu trưởng đến tham dự lễ cắt băng khánh thành.",
+        "en": "The new library officially opened today, and the principal attended the ribbon-cutting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1855",
+    "hanzi": "检察",
+    "pinyin": "jiǎnchá",
+    "meaning": {
+      "vi": "kiểm sát; thanh tra pháp lý",
+      "en": "to prosecute; procuratorial; prosecution"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "检察官在法庭上提出了充分的证据。",
+      "pinyin": "Jiǎncháguān zài fǎtíng shàng tíchū le chōngfèn de zhèngjù.",
+      "meaning": {
+        "vi": "Kiểm sát viên đã đưa ra đầy đủ bằng chứng tại tòa án.",
+        "en": "The prosecutor presented sufficient evidence in court."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1856",
+    "hanzi": "监察",
+    "pinyin": "jiānchá",
+    "meaning": {
+      "vi": "giám sát; thanh tra",
+      "en": "to supervise; to inspect; oversight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个部门负责监察公司内部的各项开支。",
+      "pinyin": "Zhège bùmén fùzé jiānchá gōngsī nèibù de gè xiàng kāizhī.",
+      "meaning": {
+        "vi": "Bộ phận này phụ trách giám sát các khoản chi tiêu nội bộ của công ty.",
+        "en": "This department is responsible for overseeing all internal company expenses."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1857",
+    "hanzi": "简称",
+    "pinyin": "jiǎnchēng",
+    "meaning": {
+      "vi": "gọi tắt; tên viết tắt",
+      "en": "abbreviation; to refer to for short"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "北京大学通常被大家简称为北大。",
+      "pinyin": "Běijīng Dàxué tōngcháng bèi dàjiā jiǎnchēng wéi Běidà.",
+      "meaning": {
+        "vi": "Đại học Bắc Kinh thường được mọi người gọi tắt là Bắc Đại.",
+        "en": "Peking University is commonly referred to as Beida for short."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1858",
+    "hanzi": "间谍",
+    "pinyin": "jiàndié",
+    "meaning": {
+      "vi": "gián điệp; điệp viên",
+      "en": "spy; espionage agent"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我昨晚看了一部非常紧张的间谍电影。",
+      "pinyin": "Wǒ zuówǎn kàn le yí bù fēicháng jǐnzhāng de jiàndié diànyǐng.",
+      "meaning": {
+        "vi": "Tối qua tôi đã xem một bộ phim gián điệp vô cùng hồi hộp.",
+        "en": "I watched a very suspenseful spy movie last night."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1859",
+    "hanzi": "间断",
+    "pinyin": "jiànduàn",
+    "meaning": {
+      "vi": "gián đoạn; ngắt quãng",
+      "en": "to be interrupted; to break off; discontinuous"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然下了大雨，但是救援工作一直没有间断。",
+      "pinyin": "Suīrán xià le dàyǔ, dànshì jiùyuán gōngzuò yìzhí méiyǒu jiànduàn.",
+      "meaning": {
+        "vi": "Tuy trời mưa rất to nhưng công tác cứu hộ vẫn không hề gián đoạn.",
+        "en": "Even though it rained heavily, the rescue efforts continued without interruption."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1860",
+    "hanzi": "简短",
+    "pinyin": "jiǎnduǎn",
+    "meaning": {
+      "vi": "ngắn gọn; súc tích",
+      "en": "brief; short; concise"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "会议开始前，经理做了简短的开场发言。",
+      "pinyin": "Huìyì kāishǐ qián, jīnglǐ zuò le jiǎnduǎn de kāichǎng fāyán.",
+      "meaning": {
+        "vi": "Trước khi cuộc họp bắt đầu, giám đốc đã có bài phát biểu mở đầu ngắn gọn.",
+        "en": "Before the meeting started, the manager gave a brief opening remark."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1861",
+    "hanzi": "尖端",
+    "pinyin": "jiānduān",
+    "meaning": {
+      "vi": "mũi nhọn; tiên tiến; đỉnh cao",
+      "en": "cutting-edge; sophisticated; tip; peak"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这所大学在尖端科技研究方面非常有名。",
+      "pinyin": "Zhè suǒ dàxué zài jiānduān kējì yánjiū fāngmiàn fēicháng yǒumíng.",
+      "meaning": {
+        "vi": "Trường đại học này rất nổi tiếng trong lĩnh vực nghiên cứu công nghệ mũi nhọn.",
+        "en": "This university is well known for cutting-edge scientific research."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1862",
+    "hanzi": "见多识广",
+    "pinyin": "jiànduō-shíguǎng",
+    "meaning": {
+      "vi": "từng trải; hiểu biết rộng",
+      "en": "experienced and knowledgeable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷年轻时去过很多国家，真是见多识广。",
+      "pinyin": "Yéye niánqīng shí qùguo hěn duō guójiā, zhēn shì jiànduō-shíguǎng.",
+      "meaning": {
+        "vi": "Ông nội hồi trẻ từng đi rất nhiều quốc gia, thực sự rất từng trải và hiểu biết rộng.",
+        "en": "Grandpa visited many countries when he was young; he is really worldly and knowledgeable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1863",
+    "hanzi": "减负",
+    "pinyin": "jiǎnfù",
+    "meaning": {
+      "vi": "giảm gánh nặng; giảm áp lực",
+      "en": "to reduce burdens; to ease pressure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学校采取了新措施，帮小学生切实减负。",
+      "pinyin": "Xuéxiào cǎiqǔ le xīn cuòshī, bāng xiǎoxuéshēng qièshí jiǎnfù.",
+      "meaning": {
+        "vi": "Nhà trường đã áp dụng biện pháp mới để thực sự giảm bớt áp lực cho học sinh tiểu học.",
+        "en": "The school adopted new measures to effectively lighten the workload for primary students."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1864",
+    "hanzi": "肩负",
+    "pinyin": "jiānfù",
+    "meaning": {
+      "vi": "gánh vác; đảm nhận",
+      "en": "to shoulder; to bear (a responsibility or mission)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她是项目负责人，肩负着很重要的责任。",
+      "pinyin": "Tā shì xiàngmù fùzérén, jiānfùzhe hěn zhòngyào de zérèn.",
+      "meaning": {
+        "vi": "Cô ấy là người phụ trách dự án, gánh vác trách nhiệm rất quan trọng.",
+        "en": "She is the project leader and shoulders very important responsibilities."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1865",
+    "hanzi": "桨",
+    "pinyin": "jiǎng",
+    "meaning": {
+      "vi": "mái chèo",
+      "en": "oar; paddle"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们在湖上划船时，不小心掉了一支桨。",
+      "pinyin": "Wǒmen zài húshàng huáchuán shí, bù xiǎoxīn diào le yì zhī jiǎng.",
+      "meaning": {
+        "vi": "Khi chúng tôi chèo thuyền trên hồ, sơ ý làm rơi mất một mái chèo.",
+        "en": "When we were boating on the lake, we accidentally dropped an oar."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1866",
+    "hanzi": "姜",
+    "pinyin": "jiāng",
+    "meaning": {
+      "vi": "gừng",
+      "en": "ginger"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做鱼汤时放点姜，既能去腥又暖胃。",
+      "pinyin": "Zuò yútāng shí fàng diǎn jiāng, jì néng qùxīng yòu nuǎnwèi.",
+      "meaning": {
+        "vi": "Khi nấu canh cá cho thêm chút gừng, vừa khử mùi tanh lại vừa ấm bụng.",
+        "en": "Adding a little ginger to fish soup removes the fishy smell and warms the stomach."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1867",
+    "hanzi": "僵",
+    "pinyin": "jiāng",
+    "meaning": {
+      "vi": "cứng đờ; tê cứng; bế tắc; căng thẳng",
+      "en": "stiff; numb; deadlocked; strained"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "冬天在外面站太久，我的手指都冻僵了。",
+      "pinyin": "Dōngtiān zài wàimian zhàn tài jiǔ, wǒ de shǒuzhǐ dōu dòngjiāng le.",
+      "meaning": {
+        "vi": "Mùa đông đứng ngoài lâu quá, ngón tay tôi đều lạnh cứng đờ rồi.",
+        "en": "I stood outside too long in the winter, and my fingers went numb with cold."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1868",
+    "hanzi": "奖杯",
+    "pinyin": "jiǎngbēi",
+    "meaning": {
+      "vi": "cúp; cúp giải thưởng",
+      "en": "trophy; cup"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "比赛结束后，冠军队伍开心地捧起了奖杯。",
+      "pinyin": "Bǐsài jiéshù hòu, guànjūn duìwu kāixīn de pěngqǐ le jiǎngbēi.",
+      "meaning": {
+        "vi": "Sau khi trận đấu kết thúc, đội vô địch vui vẻ nâng cao chiếc cúp.",
+        "en": "After the match ended, the winning team happily lifted the trophy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1869",
+    "hanzi": "僵化",
+    "pinyin": "jiānghuà",
+    "meaning": {
+      "vi": "cứng nhắc; thiếu linh hoạt",
+      "en": "rigid; ossified; to become inflexible"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做事要灵活变通，思想不能太僵化。",
+      "pinyin": "Zuòshì yào línghuó biàntōng, sīxiǎng bùnéng tài jiānghuà.",
+      "meaning": {
+        "vi": "Làm việc phải linh hoạt ứng biến, tư duy không được quá cứng nhắc.",
+        "en": "You need to be flexible in how you do things; your thinking shouldn't be too rigid."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1870",
+    "hanzi": "将就",
+    "pinyin": "jiāngjiu",
+    "meaning": {
+      "vi": "tạm bợ; qua loa; đành dùng tạm",
+      "en": "to make do with; to put up with; to settle for"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "今晚饭菜简单点，咱们先将就着吃吧。",
+      "pinyin": "Jīnwǎn fàncài jiǎndān diǎn, zánmen xiān jiāngjiuzhe chī ba.",
+      "meaning": {
+        "vi": "Tối nay cơm nước đơn giản chút, chúng ta cứ tạm ăn qua bữa nhé.",
+        "en": "Dinner is simple tonight, so let's just make do with it for now."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1871",
+    "hanzi": "僵局",
+    "pinyin": "jiāngjú",
+    "meaning": {
+      "vi": "thế bế tắc; cục diện bế tắc",
+      "en": "deadlock; stalemate; impasse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "双方谈了好几个小时，终于打破了僵局。",
+      "pinyin": "Shuāngfāng tán le hǎojǐ gè xiǎoshí, zhōngyú dǎpò le jiāngjú.",
+      "meaning": {
+        "vi": "Hai bên đàm phán mấy tiếng đồng hồ, cuối cùng cũng phá vỡ thế bế tắc.",
+        "en": "After talking for several hours, both sides finally broke the deadlock."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1872",
+    "hanzi": "讲理",
+    "pinyin": "jiǎnglǐ",
+    "meaning": {
+      "vi": "nói lý lẽ; biết điều",
+      "en": "to reason; to be reasonable"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位阿姨非常讲理，大家都很尊重她。",
+      "pinyin": "Zhè wèi āyí fēicháng jiǎnglǐ, dàjiā dōu hěn zūnzhòng tā.",
+      "meaning": {
+        "vi": "Cô này rất biết điều và nói lý lẽ, mọi người đều rất tôn trọng cô ấy.",
+        "en": "This auntie is very reasonable, and everyone respects her."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1873",
+    "hanzi": "降临",
+    "pinyin": "jiànglín",
+    "meaning": {
+      "vi": "giáng xuống; ập đến; buông xuống",
+      "en": "to descend; to arrive; to fall (of night, disaster)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夜幕渐渐降临，城市里的灯光亮了起来。",
+      "pinyin": "Yèmù jiànjiàn jiànglín, chéngshì lǐ de dēngguāng liàng le qǐlái.",
+      "meaning": {
+        "vi": "Màn đêm dần buông xuống, ánh đèn trong thành phố sáng bừng lên.",
+        "en": "Night gradually fell, and the city lights came on."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1874",
+    "hanzi": "江山",
+    "pinyin": "jiāngshān",
+    "meaning": {
+      "vi": "giang sơn; đất nước; non sông",
+      "en": "country; land; realm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "无数前辈为了守护这片江山付出了很多。",
+      "pinyin": "Wúshù qiánbèi wèile shǒuhù zhè piàn jiāngshān fùchū le hěn duō.",
+      "meaning": {
+        "vi": "Vô số thế hệ đi trước đã hy sinh rất nhiều để bảo vệ mảnh giang sơn này.",
+        "en": "Countless predecessors gave a great deal to guard this land."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1875",
+    "hanzi": "奖赏",
+    "pinyin": "jiǎngshǎng",
+    "meaning": {
+      "vi": "khen thưởng; phần thưởng",
+      "en": "to reward; reward"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "为了表扬他的进步，爸爸给了他一份奖赏。",
+      "pinyin": "Wèile biǎoyáng tā de jìnbù, bàba gěi le tā yífèn jiǎngshǎng.",
+      "meaning": {
+        "vi": "Để khen ngợi sự tiến bộ của cậu bé, bố đã tặng cậu một phần thưởng.",
+        "en": "To praise his progress, Dad gave him a reward."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1876",
+    "hanzi": "兼顾",
+    "pinyin": "jiāngù",
+    "meaning": {
+      "vi": "kiêm lo; cân bằng; chăm lo cả hai mặt",
+      "en": "to give consideration to both; to balance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "现代人常常要努力兼顾工作和家庭。",
+      "pinyin": "Xiàndàirén chángcháng yào nǔlì jiāngù gōngzuò hé jiātíng.",
+      "meaning": {
+        "vi": "Người hiện đại thường phải cố gắng cân bằng giữa công việc và gia đình.",
+        "en": "People today often have to try hard to balance work and family."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1877",
+    "hanzi": "监管",
+    "pinyin": "jiānguǎn",
+    "meaning": {
+      "vi": "giám sát và quản lý",
+      "en": "to regulate; to supervise and manage"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "食品安全问题需要政府部门加强监管。",
+      "pinyin": "Shípǐn ānquán wèntí xūyào zhèngfǔ bùmén jiāqiáng jiānguǎn.",
+      "meaning": {
+        "vi": "Vấn đề an toàn thực phẩm cần cơ quan chính phủ tăng cường giám sát quản lý.",
+        "en": "Food safety issues require government agencies to strengthen oversight."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1878",
+    "hanzi": "坚果",
+    "pinyin": "jiānguǒ",
+    "meaning": {
+      "vi": "hạt dinh dưỡng; quả hạch",
+      "en": "nut; nuts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "每天吃一小把坚果对身体很有益处。",
+      "pinyin": "Měitiān chī yì xiǎo bǎ jiānguǒ duì shēntǐ hěn yǒu yìchù.",
+      "meaning": {
+        "vi": "Mỗi ngày ăn một nắm nhỏ hạt dinh dưỡng rất có lợi cho sức khỏe.",
+        "en": "Eating a small handful of nuts every day is very good for your health."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1879",
+    "hanzi": "奖项",
+    "pinyin": "jiǎngxiàng",
+    "meaning": {
+      "vi": "giải thưởng; hạng mục giải thưởng",
+      "en": "award; prize; award category"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部短片在电影节上获得了两个重要奖项。",
+      "pinyin": "Zhè bù duǎnpiàn zài diànyǐngjié shàng huòdé le liǎng gè zhòngyào jiǎngxiàng.",
+      "meaning": {
+        "vi": "Bộ phim ngắn này đã giành được hai giải thưởng quan trọng tại liên hoan phim.",
+        "en": "This short film won two major awards at the film festival."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1880",
+    "hanzi": "僵硬",
+    "pinyin": "jiāngyìng",
+    "meaning": {
+      "vi": "cứng đơ; cứng nhắc",
+      "en": "stiff; rigid"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他紧张地站在台上，表情看起来有点僵硬。",
+      "pinyin": "Tā jǐnzhāng de zhàn zài táishàng, biǎoqíng kàn qǐlái yǒudiǎn jiāngyìng.",
+      "meaning": {
+        "vi": "Anh ấy hồi hộp đứng trên sân khấu, vẻ mặt trông hơi cứng đờ.",
+        "en": "He stood nervously on stage with a somewhat stiff expression."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1881",
+    "hanzi": "监护",
+    "pinyin": "jiānhù",
+    "meaning": {
+      "vi": "giám hộ; theo dõi chăm sóc",
+      "en": "to act as a guardian; to monitor (a patient)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子还小，平时离不开父母的细心监护。",
+      "pinyin": "Háizi hái xiǎo, píngshí lí bù kāi fùmǔ de xìxīn jiānhù.",
+      "meaning": {
+        "vi": "Đứa trẻ còn nhỏ, bình thường không thể thiếu sự trông nom cẩn thận của cha mẹ.",
+        "en": "The child is still young and needs the careful supervision of parents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1882",
+    "hanzi": "嘉年华",
+    "pinyin": "jiāniánhuá",
+    "meaning": {
+      "vi": "lễ hội carnival; ngày hội vui chơi",
+      "en": "carnival; festival"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个周末，公园里将举办一场音乐嘉年华。",
+      "pinyin": "Zhège zhōumò, gōngyuán lǐ jiāng jǔbàn yì chǎng yīnyuè jiāniánhuá.",
+      "meaning": {
+        "vi": "Cuối tuần này, trong công viên sẽ tổ chức một lễ hội âm nhạc carnival.",
+        "en": "A music carnival will be held in the park this weekend."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1883",
+    "hanzi": "剪辑",
+    "pinyin": "jiǎnjí",
+    "meaning": {
+      "vi": "biên tập cắt ghép (video, âm thanh)",
+      "en": "to edit; to cut and splice (film or audio)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他熬夜剪辑好了昨天拍的旅行视频。",
+      "pinyin": "Tā áoyè jiǎnjí hǎo le zuótiān pāi de lǚxíng shìpín.",
+      "meaning": {
+        "vi": "Anh ấy thức khuya cắt ghép xong video du lịch quay hôm qua.",
+        "en": "He stayed up late editing the travel video he filmed yesterday."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1884",
+    "hanzi": "见解",
+    "pinyin": "jiànjiě",
+    "meaning": {
+      "vi": "quan điểm; nhận định; kiến giải",
+      "en": "view; opinion; insight"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她对这次设计方案提出了很多独到的见解。",
+      "pinyin": "Tā duì zhè cì shèjì fāng'àn tíchū le hěn duō dúdào de jiànjiě.",
+      "meaning": {
+        "vi": "Cô ấy đã đưa ra nhiều nhận định rất độc đáo về phương án thiết kế lần này.",
+        "en": "She offered many original insights on this design plan."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1885",
+    "hanzi": "简洁",
+    "pinyin": "jiǎnjié",
+    "meaning": {
+      "vi": "súc tích; ngắn gọn; tinh gọn",
+      "en": "concise; succinct; clean and simple"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这份报告语言简洁，重点非常清楚。",
+      "pinyin": "Zhè fèn bàogào yǔyán jiǎnjié, zhòngdiǎn fēicháng qīngchu.",
+      "meaning": {
+        "vi": "Bản báo cáo này ngôn ngữ súc tích, trọng tâm rất rõ ràng.",
+        "en": "This report uses concise language and makes its key points very clear."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1886",
+    "hanzi": "艰巨",
+    "pinyin": "jiānjù",
+    "meaning": {
+      "vi": "gian nan; nặng nề; khó khăn",
+      "en": "arduous; formidable; demanding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "按时完成这项任务是一个很艰巨的挑战。",
+      "pinyin": "Ànshí wánchéng zhè xiàng rènwu shì yígè hěn jiānjù de tiǎozhàn.",
+      "meaning": {
+        "vi": "Hoàn thành nhiệm vụ này đúng hạn là một thử thách rất gian nan.",
+        "en": "Finishing this task on time is a very demanding challenge."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1887",
+    "hanzi": "监控",
+    "pinyin": "jiānkòng",
+    "meaning": {
+      "vi": "giám sát; theo dõi (qua hệ thống, camera)",
+      "en": "to monitor; surveillance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方通过街边的监控画面很快找到了线索。",
+      "pinyin": "Jǐngfāng tōngguò jiēbiān de jiānkòng huàmiàn hěn kuài zhǎodào le xiànsuǒ.",
+      "meaning": {
+        "vi": "Cảnh sát đã nhanh chóng tìm được manh mối qua hình ảnh camera giám sát ven đường.",
+        "en": "Police quickly found a clue through street surveillance footage."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1888",
+    "hanzi": "简练",
+    "pinyin": "jiǎnliàn",
+    "meaning": {
+      "vi": "ngắn gọn và chặt chẽ; súc tích",
+      "en": "terse; concise and forceful"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位作家的文风简练有力，读起来很舒服。",
+      "pinyin": "Zhè wèi zuòjiā de wénfēng jiǎnliàn yǒulì, dú qǐlái hěn shūfu.",
+      "meaning": {
+        "vi": "Văn phong của nhà văn này ngắn gọn mà chắc chắn, đọc rất dễ chịu.",
+        "en": "This writer's style is concise and forceful, making it a pleasure to read."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1889",
+    "hanzi": "见利忘义",
+    "pinyin": "jiànlì-wàngyì",
+    "meaning": {
+      "vi": "thấy lợi quên nghĩa",
+      "en": "to forget principles for personal gain"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "做生意要讲诚信，绝对不能见利忘义。",
+      "pinyin": "Zuò shēngyi yào jiǎng chéngxìn, juéduì bùnéng jiànlì-wàngyì.",
+      "meaning": {
+        "vi": "Làm ăn kinh doanh phải giữ chữ tín, tuyệt đối không được thấy lợi quên nghĩa.",
+        "en": "In business you must act with integrity and never abandon principles for profit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1890",
+    "hanzi": "简陋",
+    "pinyin": "jiǎnlòu",
+    "meaning": {
+      "vi": "sơ sài; đơn sơ; tồi tàn",
+      "en": "simple and crude; shabby; makeshift"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "虽然住处比较简陋，但大家依然工作得很开心。",
+      "pinyin": "Suīrán zhùchù bǐjiào jiǎnlòu, dàn dàjiā yīrán gōngzuò de hěn kāixīn.",
+      "meaning": {
+        "vi": "Tuy chỗ ở hơi sơ sài nhưng mọi người vẫn làm việc rất vui vẻ.",
+        "en": "Although the lodging is fairly basic, everyone still enjoys working there."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1891",
+    "hanzi": "健美",
+    "pinyin": "jiànměi",
+    "meaning": {
+      "vi": "khỏe đẹp; môn thể hình",
+      "en": "fit and shapely; bodybuilding"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "哥哥坚持锻炼多年，身材变得非常健美。",
+      "pinyin": "Gēge jiānchí duànliàn duōnián, shēncái biàn de fēicháng jiànměi.",
+      "meaning": {
+        "vi": "Anh trai kiên trì tập luyện nhiều năm, vóc dáng trở nên vô cùng khỏe đẹp.",
+        "en": "My older brother has worked out for years and now has a very fit build."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1892",
+    "hanzi": "减免",
+    "pinyin": "jiǎnmiǎn",
+    "meaning": {
+      "vi": "giảm và miễn (thuế, phí)",
+      "en": "to reduce or exempt (taxes or fees)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "政府决定为困难家庭减免部分学费。",
+      "pinyin": "Zhèngfǔ juédìng wèi kùnnan jiātíng jiǎnmiǎn bùfen xuéfèi.",
+      "meaning": {
+        "vi": "Chính phủ quyết định giảm và miễn một phần học phí cho các gia đình khó khăn.",
+        "en": "The government decided to reduce or waive part of the tuition for needy families."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1893",
+    "hanzi": "歼灭",
+    "pinyin": "jiānmiè",
+    "meaning": {
+      "vi": "tiêu diệt; xóa sổ",
+      "en": "to annihilate; to wipe out"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这部历史电影讲的是如何歼灭敌人的故事。",
+      "pinyin": "Zhè bù lìshǐ diànyǐng jiǎng de shì rúhé jiānmiè dírén de gùshi.",
+      "meaning": {
+        "vi": "Bộ phim lịch sử này kể về câu chuyện tiêu diệt quân địch như thế nào.",
+        "en": "This historical movie tells the story of how the enemy forces were wiped out."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1894",
+    "hanzi": "坚韧",
+    "pinyin": "jiānrèn",
+    "meaning": {
+      "vi": "kiên cường; bền bỉ; dẻo dai",
+      "en": "tenacious; resilient; tough"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她拥有坚韧的性格，从未向困难低头。",
+      "pinyin": "Tā yōngyǒu jiānrèn de xìnggé, cóngwèi xiàng kùnnan dītóu.",
+      "meaning": {
+        "vi": "Cô ấy sở hữu tính cách kiên cường, chưa từng cúi đầu trước khó khăn.",
+        "en": "She has a resilient character and has never bowed to difficulties."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1895",
+    "hanzi": "兼任",
+    "pinyin": "jiānrèn",
+    "meaning": {
+      "vi": "kiêm nhiệm",
+      "en": "to hold a concurrent post; to serve concurrently as"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "王教授同时兼任两个实验室的主任。",
+      "pinyin": "Wáng jiàoshòu tóngshí jiānrèn liǎng gè shíyànshì de zhǔrèn.",
+      "meaning": {
+        "vi": "Giáo sư Vương đồng thời kiêm nhiệm chức trưởng hai phòng thí nghiệm.",
+        "en": "Professor Wang concurrently serves as the director of two laboratories."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1896",
+    "hanzi": "见仁见智",
+    "pinyin": "jiànrén-jiànzhì",
+    "meaning": {
+      "vi": "mỗi người một ý; tùy cách nhìn của mỗi người",
+      "en": "opinions vary; each sees it differently"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "对这部新电影的评价，大家见仁见智。",
+      "pinyin": "Duì zhè bù xīn diànyǐng de píngjià, dàjiā jiànrén-jiànzhì.",
+      "meaning": {
+        "vi": "Về đánh giá bộ phim mới này, mỗi người lại có một ý kiến khác nhau.",
+        "en": "People have differing opinions about this new movie."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1897",
+    "hanzi": "兼容",
+    "pinyin": "jiānróng",
+    "meaning": {
+      "vi": "tương thích; dung hợp; bao dung",
+      "en": "compatible; to be compatible with; inclusive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这款新软件同时兼容苹果和安卓系统。",
+      "pinyin": "Zhè kuǎn xīn ruǎnjiàn tóngshí jiānróng Píngguǒ hé Ānzhuó xìtǒng.",
+      "meaning": {
+        "vi": "Phần mềm mới này đồng thời tương thích với cả hệ điều hành Apple và Android.",
+        "en": "This new software is compatible with both Apple and Android systems."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1898",
+    "hanzi": "尖锐",
+    "pinyin": "jiānruì",
+    "meaning": {
+      "vi": "sắc bén; nhọn; gay gắt",
+      "en": "sharp; acute; pointed; incisive"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "记者在发布会上提出了一个非常尖锐的问题。",
+      "pinyin": "Jìzhě zài fābùhuì shàng tíchū le yígè fēicháng jiānruì de wèntí.",
+      "meaning": {
+        "vi": "Phóng viên tại buổi họp báo đã đặt ra một câu hỏi rất sắc bén.",
+        "en": "A reporter raised a very sharp question at the press conference."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1899",
+    "hanzi": "鉴赏",
+    "pinyin": "jiànshǎng",
+    "meaning": {
+      "vi": "thưởng thức; thẩm định; đánh giá (nghệ thuật)",
+      "en": "to appreciate and evaluate (art, antiques)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这门选修课主要教大家如何鉴赏中国画。",
+      "pinyin": "Zhè mén xuǎnxiūkè zhǔyào jiāo dàjiā rúhé jiànshǎng Zhōngguóhuà.",
+      "meaning": {
+        "vi": "Môn tự chọn này chủ yếu dạy mọi người cách thưởng thức tranh Trung Quốc.",
+        "en": "This elective course mainly teaches students how to appreciate Chinese painting."
+      }
+    }
+  },
+  {
+    "id": "hsk7_1900",
+    "hanzi": "见识",
+    "pinyin": "jiànshi",
+    "meaning": {
+      "vi": "kiến thức; sự từng trải; mở mang hiểu biết",
+      "en": "knowledge; experience; to widen one's horizons"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "多出去走走，可以开阔眼界，增长见识。",
+      "pinyin": "Duō chūqù zǒuzou, kěyǐ kāikuò yǎnjiè, zēngzhǎng jiànshi.",
+      "meaning": {
+        "vi": "Ra ngoài đi đây đi đó nhiều hơn có thể mở rộng tầm mắt và tăng thêm kiến thức.",
+        "en": "Going out and traveling more can broaden your horizons and increase your knowledge."
+      }
+    }
+  }
+]

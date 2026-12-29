@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsk7_4301",
+    "hanzi": "无辜",
+    "pinyin": "wúgū",
+    "meaning": {
+      "vi": "vô tội; người vô tội",
+      "en": "innocent; blameless; innocent person"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "律师正在努力为那名无辜的工人辩护。",
+      "pinyin": "Lǜshī zhèngzài nǔlì wèi nà míng wúgū de gōngrén biànhù.",
+      "meaning": {
+        "vi": "Luật sư đang nỗ lực bào chữa cho người công nhân vô tội đó.",
+        "en": "The lawyer is working hard to defend the innocent worker."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4302",
+    "hanzi": "五官",
+    "pinyin": "wǔguān",
+    "meaning": {
+      "vi": "ngũ quan; các nét trên khuôn mặt",
+      "en": "five facial features; facial features"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这位小姑娘五官端正，笑起来很好看。",
+      "pinyin": "Zhè wèi xiǎo gūniang wǔguān duānzhèng, xiào qǐlái hěn hǎokàn.",
+      "meaning": {
+        "vi": "Cô bé này có ngũ quan hài hòa, khi cười trông rất xinh.",
+        "en": "This young girl has well-proportioned facial features and looks lovely when she smiles."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4303",
+    "hanzi": "无关紧要",
+    "pinyin": "wúguān-jǐnyào",
+    "meaning": {
+      "vi": "không quan trọng; không đáng kể",
+      "en": "unimportant; insignificant; trivial"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "不要把时间浪费在无关紧要的小事上。",
+      "pinyin": "Búyào bǎ shíjiān làngfèi zài wúguān-jǐnyào de xiǎoshì shàng.",
+      "meaning": {
+        "vi": "Đừng lãng phí thời gian vào những chuyện nhỏ không quan trọng.",
+        "en": "Do not waste time on unimportant little things."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4304",
+    "hanzi": "五花八门",
+    "pinyin": "wǔhuā-bāmén",
+    "meaning": {
+      "vi": "muôn hình muôn vẻ; đủ loại",
+      "en": "of a wide variety; multifarious; all sorts of"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "网上卖的小商品五花八门，价格也不贵。",
+      "pinyin": "Wǎngshàng mài de xiǎoshāngpǐn wǔhuā-bāmén, jiàgé yě bú guì.",
+      "meaning": {
+        "vi": "Đồ lặt vặt bán trên mạng đủ mọi loại, giá lại không đắt.",
+        "en": "The small goods sold online come in all varieties and are not expensive."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4305",
+    "hanzi": "无话可说",
+    "pinyin": "wúhuà-kěshuō",
+    "meaning": {
+      "vi": "không còn gì để nói; cạn lời",
+      "en": "to have nothing to say; speechless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对这么多证据，他顿时无话可说。",
+      "pinyin": "Miànduì zhème duō zhèngjù, tā dùnshí wúhuà-kěshuō.",
+      "meaning": {
+        "vi": "Trước bao nhiêu bằng chứng như vậy, anh ta bỗng dưng cạn lời.",
+        "en": "Faced with so much evidence, he was immediately left speechless."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4306",
+    "hanzi": "污秽",
+    "pinyin": "wūhuì",
+    "meaning": {
+      "vi": "bẩn thỉu; ô uế; chất bẩn",
+      "en": "filthy; dirty; filth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大家一起动手清理了墙角的污秽。",
+      "pinyin": "Dàjiā yìqǐ dòngshǒu qīnglǐ le qiángjiǎo de wūhuì.",
+      "meaning": {
+        "vi": "Mọi người cùng bắt tay dọn sạch chất bẩn ở góc tường.",
+        "en": "Everyone pitched in to clean up the filth in the corner of the wall."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4307",
+    "hanzi": "五湖四海",
+    "pinyin": "wǔhú-sìhǎi",
+    "meaning": {
+      "vi": "bốn phương; khắp mọi miền",
+      "en": "all corners of the country; everywhere"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这所大学的学生来自五湖四海。",
+      "pinyin": "Zhè suǒ dàxué de xuésheng láizì wǔhú-sìhǎi.",
+      "meaning": {
+        "vi": "Sinh viên của trường đại học này đến từ khắp mọi miền.",
+        "en": "The students of this university come from all corners of the country."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4308",
+    "hanzi": "无家可归",
+    "pinyin": "wújiā-kěguī",
+    "meaning": {
+      "vi": "không nhà để về; vô gia cư",
+      "en": "homeless; having no home to return to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "大水冲毁了村庄，很多人无家可归。",
+      "pinyin": "Dàshuǐ chōnghuǐ le cūnzhuāng, hěn duō rén wújiā-kěguī.",
+      "meaning": {
+        "vi": "Lũ lớn cuốn trôi ngôi làng, rất nhiều người rơi vào cảnh vô gia cư.",
+        "en": "The flood destroyed the village, leaving many people homeless."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4309",
+    "hanzi": "无价之宝",
+    "pinyin": "wújiàzhībǎo",
+    "meaning": {
+      "vi": "báu vật vô giá",
+      "en": "priceless treasure"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "爷爷把那幅古画视为无价之宝。",
+      "pinyin": "Yéye bǎ nà fú gǔhuà shìwéi wújiàzhībǎo.",
+      "meaning": {
+        "vi": "Ông nội coi bức tranh cổ đó như báu vật vô giá.",
+        "en": "Grandpa regards that ancient painting as a priceless treasure."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4310",
+    "hanzi": "无精打采",
+    "pinyin": "wújīng-dǎcǎi",
+    "meaning": {
+      "vi": "uể oải; ủ rũ; thiếu sức sống",
+      "en": "listless; dispirited; out of sorts"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他昨晚没睡好，今天显得无精打采。",
+      "pinyin": "Tā zuówǎn méi shuìhǎo, jīntiān xiǎnde wújīng-dǎcǎi.",
+      "meaning": {
+        "vi": "Tối qua anh ấy ngủ không ngon, hôm nay trông uể oải.",
+        "en": "He did not sleep well last night and looks listless today."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4311",
+    "hanzi": "无济于事",
+    "pinyin": "wújìyúshì",
+    "meaning": {
+      "vi": "không ích gì; không giải quyết được gì",
+      "en": "to be of no avail; useless; futile"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "事情已经发生了，现在后悔也无济于事。",
+      "pinyin": "Shìqing yǐjīng fāshēng le, xiànzài hòuhuǐ yě wújìyúshì.",
+      "meaning": {
+        "vi": "Chuyện đã xảy ra rồi, bây giờ có hối hận cũng chẳng ích gì.",
+        "en": "What is done is done; regretting it now is of no avail."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4312",
+    "hanzi": "无可厚非",
+    "pinyin": "wúkěhòufēi",
+    "meaning": {
+      "vi": "không đáng trách; có thể thông cảm",
+      "en": "above reproach; understandable; not open to much criticism"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他想多赚点钱改善生活，这无可厚非。",
+      "pinyin": "Tā xiǎng duō zhuàn diǎn qián gǎishàn shēnghuó, zhè wúkěhòufēi.",
+      "meaning": {
+        "vi": "Anh ấy muốn kiếm thêm tiền cải thiện cuộc sống, điều đó không có gì đáng trách.",
+        "en": "He wants to earn a bit more money to improve his life, which is understandable."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4313",
+    "hanzi": "无可奈何",
+    "pinyin": "wúkěnàihé",
+    "meaning": {
+      "vi": "bất lực; đành chịu; không còn cách nào",
+      "en": "helpless; having no alternative"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "航班被取消，大家只能无可奈何地等待。",
+      "pinyin": "Hángbān bèi qǔxiāo, dàjiā zhǐnéng wúkěnàihé de děngdài.",
+      "meaning": {
+        "vi": "Chuyến bay bị hủy, mọi người chỉ biết bất lực ngồi chờ.",
+        "en": "With the flight canceled, everyone could only wait helplessly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4314",
+    "hanzi": "无赖",
+    "pinyin": "wúlài",
+    "meaning": {
+      "vi": "vô lại; trơ trẽn; kẻ lưu manh",
+      "en": "shameless; scoundrel; rascal"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "遇到这种无赖，最好先报警处理。",
+      "pinyin": "Yùdào zhè zhǒng wúlài, zuìhǎo xiān bàojǐng chǔlǐ.",
+      "meaning": {
+        "vi": "Gặp hạng vô lại này, tốt nhất cứ báo cảnh sát xử lý trước.",
+        "en": "When dealing with a scoundrel like that, it is best to call the police first."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4315",
+    "hanzi": "无力",
+    "pinyin": "wúlì",
+    "meaning": {
+      "vi": "không có sức; không đủ khả năng",
+      "en": "powerless; unable; lacking strength"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他生病住院后，暂时无力工作。",
+      "pinyin": "Tā shēngbìng zhùyuàn hòu, zànshí wúlì gōngzuò.",
+      "meaning": {
+        "vi": "Sau khi bị ốm nhập viện, anh ấy tạm thời không đủ sức làm việc.",
+        "en": "After falling ill and being hospitalized, he is temporarily unable to work."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4316",
+    "hanzi": "无理",
+    "pinyin": "wúlǐ",
+    "meaning": {
+      "vi": "vô lý; thiếu lý lẽ",
+      "en": "unreasonable; irrational"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他提出的条件太无理，我们无法接受。",
+      "pinyin": "Tā tíchū de tiáojiàn tài wúlǐ, wǒmen wúfǎ jiēshòu.",
+      "meaning": {
+        "vi": "Điều kiện anh ta đưa ra quá vô lý, chúng tôi không thể chấp nhận.",
+        "en": "The conditions he put forward are too unreasonable for us to accept."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4317",
+    "hanzi": "物力",
+    "pinyin": "wùlì",
+    "meaning": {
+      "vi": "vật lực; nguồn lực vật chất",
+      "en": "material resources"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "修建这个地铁站投入了大量物力。",
+      "pinyin": "Xiūjiàn zhège dìtiězhàn tóurù le dàliàng wùlì.",
+      "meaning": {
+        "vi": "Việc xây dựng ga tàu điện ngầm này đã đầu tư rất nhiều vật lực.",
+        "en": "Building this subway station required massive material resources."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4318",
+    "hanzi": "武力",
+    "pinyin": "wǔlì",
+    "meaning": {
+      "vi": "vũ lực; sức mạnh quân sự",
+      "en": "military force; armed force"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "两国同意通过谈判解决争端，不动用武力。",
+      "pinyin": "Liǎng guó tóngyì tōngguò tánpàn jiějué zhēngduān, bú dòngyòng wǔlì.",
+      "meaning": {
+        "vi": "Hai nước đồng ý giải quyết tranh chấp qua đàm phán, không dùng vũ lực.",
+        "en": "The two countries agreed to resolve the dispute through negotiation without using force."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4319",
+    "hanzi": "物流",
+    "pinyin": "wùliú",
+    "meaning": {
+      "vi": "logistics; hậu cần; luân chuyển hàng hóa",
+      "en": "logistics; distribution of goods"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家物流公司的送货速度非常快。",
+      "pinyin": "Zhè jiā wùliú gōngsī de sònghuò sùdù fēicháng kuài.",
+      "meaning": {
+        "vi": "Tốc độ giao hàng của công ty logistics này rất nhanh.",
+        "en": "This logistics company delivers goods very quickly."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4320",
+    "hanzi": "无论如何",
+    "pinyin": "wúlùn-rúhé",
+    "meaning": {
+      "vi": "dù thế nào đi nữa; bằng mọi giá",
+      "en": "in any case; no matter what; anyhow"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天气再冷，我无论如何也要去见他。",
+      "pinyin": "Tiānqì zài lěng, wǒ wúlùn-rúhé yě yào qù jiàn tā.",
+      "meaning": {
+        "vi": "Trời có lạnh đến mấy, dù thế nào tôi cũng phải đi gặp anh ấy.",
+        "en": "No matter how cold it gets, I will go see him no matter what."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4321",
+    "hanzi": "物美价廉",
+    "pinyin": "wùměi-jiàlián",
+    "meaning": {
+      "vi": "hàng tốt giá rẻ; chất lượng cao giá hợp lý",
+      "en": "good quality at a low price; great value"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "街角那家小饭馆物美价廉，天天客满。",
+      "pinyin": "Jiējiǎo nà jiā xiǎo fànguǎn wùměi-jiàlián, tiāntiān kèmǎn.",
+      "meaning": {
+        "vi": "Quán ăn nhỏ ở góc phố ngon bổ rẻ, ngày nào cũng đông kín khách.",
+        "en": "The little restaurant on the corner offers great food at cheap prices and is packed every day."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4322",
+    "hanzi": "污蔑",
+    "pinyin": "wūmiè",
+    "meaning": {
+      "vi": "vu khống; bôi nhọ",
+      "en": "to slander; to smear; to defame"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他绝不容许别人污蔑自己的名声。",
+      "pinyin": "Tā jué bù róngxǔ biérén wūmiè zìjǐ de míngshēng.",
+      "meaning": {
+        "vi": "Anh ấy tuyệt đối không cho phép người khác bôi nhọ danh tiếng của mình.",
+        "en": "He refuses to allow anyone to slander his reputation."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4323",
+    "hanzi": "无能",
+    "pinyin": "wúnéng",
+    "meaning": {
+      "vi": "bất tài; kém cỏi; vô năng",
+      "en": "incompetent; incapable; inept"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "面对突发危机，他显得非常无能。",
+      "pinyin": "Miànduì tūfā wēijī, tā xiǎnde fēicháng wúnéng.",
+      "meaning": {
+        "vi": "Trước cuộc khủng hoảng bất ngờ, anh ta tỏ ra hết sức bất tài.",
+        "en": "Faced with the sudden crisis, he appeared completely incompetent."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4324",
+    "hanzi": "无能为力",
+    "pinyin": "wúnéngwéilì",
+    "meaning": {
+      "vi": "bất lực; lực bất tòng tâm",
+      "en": "powerless; unable to help"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这个问题太专业了，我也无能为力。",
+      "pinyin": "Zhège wèntí tài zhuānyè le, wǒ yě wúnéngwéilì.",
+      "meaning": {
+        "vi": "Vấn đề này quá chuyên sâu rồi, tôi cũng đành bất lực.",
+        "en": "This issue is too specialized; I am powerless to help as well."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4325",
+    "hanzi": "无情",
+    "pinyin": "wúqíng",
+    "meaning": {
+      "vi": "vô tình; tàn nhẫn; lạnh lùng",
+      "en": "merciless; ruthless; heartless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "洪水无情地冲走了河边的农田。",
+      "pinyin": "Hóngshuǐ wúqíng de chōngzǒu le hébiān de nóngtián.",
+      "meaning": {
+        "vi": "Nước lũ tàn nhẫn cuốn trôi ruộng đồng ven sông.",
+        "en": "The flood ruthlessly washed away the farmland along the river."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4326",
+    "hanzi": "无穷",
+    "pinyin": "wúqióng",
+    "meaning": {
+      "vi": "vô tận; vô cùng",
+      "en": "endless; infinite; boundless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "阅读能给我们带来无穷的乐趣。",
+      "pinyin": "Yuèdú néng gěi wǒmen dàilái wúqióng de lèqù.",
+      "meaning": {
+        "vi": "Đọc sách có thể mang lại cho chúng ta niềm vui vô tận.",
+        "en": "Reading can bring us endless joy."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4327",
+    "hanzi": "误区",
+    "pinyin": "wùqū",
+    "meaning": {
+      "vi": "chỗ hiểu sai; quan niệm sai lầm",
+      "en": "misconception; pitfall; common mistake"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "学外语时，不少人容易掉进死记硬背的误区。",
+      "pinyin": "Xué wàiyǔ shí, bù shǎo rén róngyì diàojìn sǐjì-yìngbèi de wùqū.",
+      "meaning": {
+        "vi": "Khi học ngoại ngữ, không ít người dễ rơi vào sai lầm học vẹt máy móc.",
+        "en": "When learning a foreign language, many people easily fall into the trap of rote memorization."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4328",
+    "hanzi": "侮辱",
+    "pinyin": "wǔrǔ",
+    "meaning": {
+      "vi": "làm nhục; sỉ nhục; xúc phạm",
+      "en": "to insult; to humiliate; insult"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "任何人都不应该用言语侮辱他人。",
+      "pinyin": "Rènhé rén dōu bù yīnggāi yòng yányǔ wǔrǔ tārén.",
+      "meaning": {
+        "vi": "Không ai nên dùng lời lẽ để sỉ nhục người khác.",
+        "en": "No one should use words to insult others."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4329",
+    "hanzi": "物色",
+    "pinyin": "wùsè",
+    "meaning": {
+      "vi": "tìm kiếm; tuyển chọn (người hoặc vật)",
+      "en": "to look for; to seek out (talent or items)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "经理正在物色一名合适的设计师。",
+      "pinyin": "Jīnglǐ zhèngzài wùsè yì míng héshì de shèjìshī.",
+      "meaning": {
+        "vi": "Giám đốc đang tìm kiếm một nhà thiết kế phù hợp.",
+        "en": "The manager is looking for a suitable designer."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4330",
+    "hanzi": "务实",
+    "pinyin": "wùshí",
+    "meaning": {
+      "vi": "thực tế; thiết thực",
+      "en": "pragmatic; practical; down-to-earth"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "她是个务实的人，从不说空话。",
+      "pinyin": "Tā shì ge wùshí de rén, cóng bù shuō kōnghuà.",
+      "meaning": {
+        "vi": "Cô ấy là người thực tế, chẳng bao giờ nói suông.",
+        "en": "She is a pragmatic person and never makes empty promises."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4331",
+    "hanzi": "无私",
+    "pinyin": "wúsī",
+    "meaning": {
+      "vi": "vô tư; không vụ lợi; vị tha",
+      "en": "selfless; unselfish"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们感谢志愿者们的无私奉献。",
+      "pinyin": "Wǒmen gǎnxiè zhìyuànzhěmen de wúsī fèngxiàn.",
+      "meaning": {
+        "vi": "Chúng tôi cảm ơn sự cống hiến vô tư của các tình nguyện viên.",
+        "en": "We thank the volunteers for their selfless dedication."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4332",
+    "hanzi": "无所事事",
+    "pinyin": "wúsuǒshìshì",
+    "meaning": {
+      "vi": "nhàn rỗi không có việc gì làm; lêu lổng",
+      "en": "to idle away one's time; to have nothing to do"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "暑假别整天在家无所事事，多出去锻炼。",
+      "pinyin": "Shǔjià bié zhěngtiān zài jiā wúsuǒshìshì, duō chūqù duànliàn.",
+      "meaning": {
+        "vi": "Nghỉ hè đừng suốt ngày ở nhà không làm gì, hãy ra ngoài tập luyện nhiều hơn.",
+        "en": "During summer break, don't sit around at home doing nothing; go out and exercise more."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4333",
+    "hanzi": "无所作为",
+    "pinyin": "wúsuǒzuòwéi",
+    "meaning": {
+      "vi": "không làm nên trò trống gì; khoanh tay đứng nhìn",
+      "en": "to accomplish nothing; to remain passive and do nothing"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我们绝不能在关键时刻无所作为。",
+      "pinyin": "Wǒmen jué bùnéng zài guānjiàn shíkè wúsuǒzuòwéi.",
+      "meaning": {
+        "vi": "Chúng ta tuyệt đối không thể khoanh tay đứng nhìn vào thời khắc then chốt.",
+        "en": "We must never sit back and do nothing at a critical moment."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4334",
+    "hanzi": "无条件",
+    "pinyin": "wútiáojiàn",
+    "meaning": {
+      "vi": "không điều kiện; vô điều kiện",
+      "en": "unconditional; without conditions"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "家人总是无条件支持我的决定。",
+      "pinyin": "Jiārén zǒngshì wútiáojiàn zhīchí wǒ de juédìng.",
+      "meaning": {
+        "vi": "Gia đình luôn ủng hộ vô điều kiện quyết định của tôi.",
+        "en": "My family always unconditionally supports my decisions."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4335",
+    "hanzi": "无微不至",
+    "pinyin": "wúwēi-búzhì",
+    "meaning": {
+      "vi": "tỉ mỉ chu đáo; chăm lo từng chút một",
+      "en": "meticulously attentive; considerate in every detail"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "护士对每位病人都照顾得无微不至。",
+      "pinyin": "Hùshi duì měi wèi bìngrén dōu zhàogù de wúwēi-búzhì.",
+      "meaning": {
+        "vi": "Y tá chăm sóc từng bệnh nhân rất tỉ mỉ chu đáo.",
+        "en": "The nurse takes meticulously attentive care of every patient."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4336",
+    "hanzi": "武侠",
+    "pinyin": "wǔxiá",
+    "meaning": {
+      "vi": "võ hiệp",
+      "en": "martial arts fiction; wuxia"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我哥哥从小就喜欢读武侠小说。",
+      "pinyin": "Wǒ gēge cóngxiǎo jiù xǐhuan dú wǔxiá xiǎoshuō.",
+      "meaning": {
+        "vi": "Anh trai tôi từ nhỏ đã thích đọc tiểu thuyết võ hiệp.",
+        "en": "My older brother has loved reading martial arts novels since childhood."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4337",
+    "hanzi": "无线",
+    "pinyin": "wúxiàn",
+    "meaning": {
+      "vi": "không dây",
+      "en": "wireless"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "这家咖啡店的无线网络信号很好。",
+      "pinyin": "Zhè jiā kāfēidiàn de wúxiàn wǎngluò xìnhào hěn hǎo.",
+      "meaning": {
+        "vi": "Tín hiệu mạng không dây ở quán cà phê này rất tốt.",
+        "en": "The wireless network signal at this cafe is very strong."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4338",
+    "hanzi": "诬陷",
+    "pinyin": "wūxiàn",
+    "meaning": {
+      "vi": "vu oan; gài bẫy; vu khống",
+      "en": "to frame; to falsely accuse"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他被同事诬陷偷了公司的文件。",
+      "pinyin": "Tā bèi tóngshì wūxiàn tōu le gōngsī de wénjiàn.",
+      "meaning": {
+        "vi": "Anh ấy bị đồng nghiệp vu oan là lấy trộm tài liệu công ty.",
+        "en": "He was falsely accused by a colleague of stealing company documents."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4339",
+    "hanzi": "无形",
+    "pinyin": "wúxíng",
+    "meaning": {
+      "vi": "vô hình; một cách vô hình",
+      "en": "intangible; invisible; imperceptibly"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "考试延期给了大家无形的压力。",
+      "pinyin": "Kǎoshì yánqī gěi le dàjiā wúxíng de yālì.",
+      "meaning": {
+        "vi": "Việc hoãn thi tạo ra áp lực vô hình cho mọi người.",
+        "en": "The postponement of the exam put invisible pressure on everyone."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4340",
+    "hanzi": "无须",
+    "pinyin": "wúxū",
+    "meaning": {
+      "vi": "không cần; chẳng cần thiết",
+      "en": "need not; no need to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "你已经尽力了，无须过分自责。",
+      "pinyin": "Nǐ yǐjīng jìnlì le, wúxū guòfèn zìzé.",
+      "meaning": {
+        "vi": "Bạn đã cố gắng hết sức rồi, không cần tự trách quá mức.",
+        "en": "You have already done your best; there is no need to blame yourself excessively."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4341",
+    "hanzi": "屋檐",
+    "pinyin": "wūyán",
+    "meaning": {
+      "vi": "mái hiên; diềm mái",
+      "en": "eaves (of a roof)"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "下雨了，几只小燕子躲在屋檐下。",
+      "pinyin": "Xiàyǔ le, jǐ zhī xiǎo yànzi duǒ zài wūyán xià.",
+      "meaning": {
+        "vi": "Trời mưa rồi, mấy chú én nhỏ nép dưới mái hiên.",
+        "en": "It is raining, and a few little swallows are sheltering under the eaves."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4342",
+    "hanzi": "呜咽",
+    "pinyin": "wūyè",
+    "meaning": {
+      "vi": "nghẹn ngào; nức nở; rên rỉ (tiếng gió)",
+      "en": "to sob; to whimper"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "夜深了，屋里传来她低声呜咽的声音。",
+      "pinyin": "Yè shēn le, wūlǐ chuánlái tā dīshēng wūyè de shēngyīn.",
+      "meaning": {
+        "vi": "Đêm đã khuya, trong phòng vọng ra tiếng cô ấy khóc nức nở khe khẽ.",
+        "en": "Late at night, the sound of her quiet sobbing came from inside the room."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4343",
+    "hanzi": "无意",
+    "pinyin": "wúyì",
+    "meaning": {
+      "vi": "vô tình; không có ý định",
+      "en": "unintentional; accidentally; not intending to"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "我无意冒犯您，只是实话实说。",
+      "pinyin": "Wǒ wúyì màofàn nín, zhǐshì shíhuà-shíshuō.",
+      "meaning": {
+        "vi": "Tôi không có ý xúc phạm ngài, chỉ là nói thật lòng thôi.",
+        "en": "I did not mean to offend you; I am just telling the truth."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4344",
+    "hanzi": "无忧无虑",
+    "pinyin": "wúyōu-wúlǜ",
+    "meaning": {
+      "vi": "vô tư vô lo; không lo âu",
+      "en": "carefree; free of worries"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "孩子们在草地上无忧无虑地奔跑。",
+      "pinyin": "Háizimen zài cǎodì shàng wúyōu-wúlǜ de bēnpǎo.",
+      "meaning": {
+        "vi": "Lũ trẻ vô tư vô lo chạy nhảy trên bãi cỏ.",
+        "en": "The children are running carefree across the lawn."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4345",
+    "hanzi": "无缘",
+    "pinyin": "wúyuán",
+    "meaning": {
+      "vi": "không có duyên; bỏ lỡ cơ hội",
+      "en": "to have no affinity; to miss out on"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "由于发挥失常，她遗憾地无缘决赛。",
+      "pinyin": "Yóuyú fāhuī shīcháng, tā yíhàn de wúyuán juésài.",
+      "meaning": {
+        "vi": "Do thi đấu dưới sức, cô ấy đáng tiếc không có duyên vào chung kết.",
+        "en": "Due to an off performance, she unfortunately missed out on the finals."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4346",
+    "hanzi": "乌云",
+    "pinyin": "wūyún",
+    "meaning": {
+      "vi": "mây đen",
+      "en": "dark clouds; black clouds"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "天空乌云密布，看起来马上要下暴雨了。",
+      "pinyin": "Tiānkōng wūyún mìbù, kàn qǐlái mǎshàng yào xià bàoyǔ le.",
+      "meaning": {
+        "vi": "Bầu trời mây đen dày đặc, trông sắp có mưa bão lớn.",
+        "en": "Dark clouds cover the sky; it looks like a heavy storm is about to hit."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4347",
+    "hanzi": "物证",
+    "pinyin": "wùzhèng",
+    "meaning": {
+      "vi": "vật chứng; bằng chứng vật chất",
+      "en": "material evidence; physical evidence"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "警方在现场找到了关键的物证。",
+      "pinyin": "Jǐngfāng zài xiànchǎng zhǎodào le guānjiàn de wùzhèng.",
+      "meaning": {
+        "vi": "Cảnh sát đã tìm thấy vật chứng then chốt tại hiện trường.",
+        "en": "Police found crucial physical evidence at the scene."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4348",
+    "hanzi": "无知",
+    "pinyin": "wúzhī",
+    "meaning": {
+      "vi": "vô tri; thiếu hiểu biết",
+      "en": "ignorant; ignorance"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "他年轻时因为无知犯过不少错。",
+      "pinyin": "Tā niánqīng shí yīnwèi wúzhī fàn guo bù shǎo cuò.",
+      "meaning": {
+        "vi": "Thời trẻ vì thiếu hiểu biết nên anh ấy đã mắc không ít sai lầm.",
+        "en": "He made quite a few mistakes in his youth out of ignorance."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4349",
+    "hanzi": "物种",
+    "pinyin": "wùzhǒng",
+    "meaning": {
+      "vi": "loài (sinh học)",
+      "en": "species"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "保护森林有助于留住珍稀物种。",
+      "pinyin": "Bǎohù sēnlín yǒuzhù yú liúzhù zhēnxī wùzhǒng.",
+      "meaning": {
+        "vi": "Bảo vệ rừng giúp gìn giữ các loài quý hiếm.",
+        "en": "Protecting forests helps preserve rare species."
+      }
+    }
+  },
+  {
+    "id": "hsk7_4350",
+    "hanzi": "武装",
+    "pinyin": "wǔzhuāng",
+    "meaning": {
+      "vi": "vũ trang; trang bị vũ khí",
+      "en": "armed; arms; to arm"
+    },
+    "hsk_level": 7,
+    "example": {
+      "hanzi": "当地派出了武装人员维护治安。",
+      "pinyin": "Dāngdì pàichū le wǔzhuāng rényuán wéihù zhì'ān.",
+      "meaning": {
+        "vi": "Địa phương đã cử lực lượng vũ trang giữ gìn an ninh trật tự.",
+        "en": "Local authorities dispatched armed personnel to maintain public order."
+      }
+    }
+  }
+]
