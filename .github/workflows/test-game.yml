@@ -12,11 +12,11 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    # The browser tests take the time, so eight machines play a part of them each.
+    # The browser tests take the time, so twelve machines play a part of them each.
     strategy:
       fail-fast: false
       matrix:
-        part: [1, 2, 3, 4, 5, 6, 7, 8]
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,4 +29,4 @@ jobs:
       - run: npm run test:unit
         if: matrix.part == 1
       # The browser is the runner's own Chrome, found by .claude/scripts/page-shot.sh.
-      - run: npm run test:e2e -- --shard=${{ matrix.part }}/8
+      - run: npm run test:e2e -- --shard=${{ matrix.part }}/12
