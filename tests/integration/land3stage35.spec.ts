@@ -72,6 +72,7 @@ test('sealed bottles: alcohol belongs on the high shelf, and after a mix-up the 
     await pick(p, right); await p.wait(20); expect((await spoken(page)).at(-1)).toContain(zh); await p.wait(200);
   }
   expect(texts.size).toBe(4);
+  expect(await panel(page), 'the closing line').toContain('Kệ của người lớn đã khóa');
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 }); expect(p.errors).toEqual([]);
 });
 

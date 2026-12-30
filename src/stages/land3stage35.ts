@@ -264,8 +264,9 @@ const shelfStep = (): Step => {
     if (shelf !== b.shelf) {
       rings = true; lay(); sfx.thud(); q.msg = b.shelf ? V(`Reng! Cái cốc rỗng kêu ầm lên. Nhãn ghi ${b.zh}: ${b.is.vi}, không để cho trẻ con!`, `Ring! The empty glass makes a racket. The label says ${b.zh}: ${b.is.en}, not for the children!`) : V(`Reng! Cái cốc rỗng kêu ầm lên. Nhãn ghi ${b.zh}: ${b.is.vi}, trẻ con uống được mà!`, `Ring! The empty glass makes a racket. The label says ${b.zh}: ${b.is.en}, that is fine for the children!`); paint(); return;
     }
-    rings = false; burst(x, 1.8, .2, 30, GOLD); say(b.zh);
-    if (r === BOTTLES.length - 1) { spread.delete(b.what); if (spread.delete('dnringing')) show('dnglass', 1.7, .9, .8); solved(); return; }
+    rings = false; burst(x, 1.8, .2, 30, GOLD);
+    if (r === BOTTLES.length - 1) { spread.delete(b.what); if (spread.delete('dnringing')) show('dnglass', 1.7, .9, .8); solved(lineOf('l3s35_kids')); return; }
+    say(b.zh);
     still = true; nextRound(V('Đúng chỗ! Cái cốc im lặng. Chai tiếp theo.', 'That is its place! The glass keeps still. Next bottle.')); q.t = -1.6; spread.delete(b.what); if (spread.delete('dnringing')) show('dnglass', 1.7, .9, .8);
     later(1.6, () => { still = false; r++; lay(); place(0, 5.2); q.look = 0; paint(); });
   };
@@ -483,10 +484,10 @@ const tasteStep = (): Step => {
     who: 'villager', name: () => COOK, label: V('Nếm hay không, tùy bạn', 'Taste it or not, as you like'), next: 'l3s35c_end', apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }), line: lineOf('l3s35_taste'),
     say: V('Cô đầu bếp mời: 你尝一下。 Muốn nếm thì tới bát canh. No rồi thì cứ nói, cô không giận đâu!', 'The cook offers: 你尝一下。 Go to the soup for a taste. If you are full, just say so: she will not mind!'),
     get after() { return ate ? V('Ngon quá! Cô đầu bếp cười, múc cho cả chiếc ghế trống.', 'Delicious! The cook smiles, and ladles some out for the empty chair too.') : V('“Không sao, để phần cho bạn!” Cô đầu bếp đậy nắp lại, vẫn cười.', '“Never mind, I will keep some for you!” The cook puts the lid on, still smiling.'); },
-    enter: () => { ate = false; place(0, 5.2); q.look = 0; cook(-1.3, -.8, { mood: 'wave' }); show('dntaste', -3.4, -.1, 1); show('dnfull', 3.4, -.1, 1); later(.5, () => say(lineOf('l3s35_taste'))); },
+    enter: () => { ate = false; place(0, 5.2); q.look = 0; cook(-1.6, -.8, { mood: 'wave' }); show('dntaste', -3.4, -.1, 1); show('dnfull', 3.4, -.1, 1); later(.5, () => say(lineOf('l3s35_taste'))); },
     go: () => [
-      { x: -3.4, z: 1.2, reach: 1.3, y: 3, id: 'taste', button: V('Nếm thử', 'Have a taste'), act: () => { ate = true; cook(-1.3, -.8, { mood: 'cheer' }); burst(-3.4, 1.4, .4, 34, GOLD); solved(lineOf('l3s35_taste')); } },
-      { x: 3.4, z: 1.2, reach: 1.3, y: 3, id: 'decline', button: V('Mình ăn no rồi', 'I am full, thank you'), act: () => { cook(-1.3, -.8, { mood: 'cheer' }); burst(3.4, 1.4, .4, 34, GOLD); solved(lineOf('l3s35_full')); } },
+      { x: -3.4, z: 1.2, reach: 1.3, y: 3, id: 'taste', button: V('Nếm thử', 'Have a taste'), act: () => { ate = true; cook(-1.6, -.8, { mood: 'cheer' }); burst(-3.4, 1.4, .4, 34, GOLD); solved(lineOf('l3s35_taste')); } },
+      { x: 3.4, z: 1.2, reach: 1.3, y: 3, id: 'decline', button: V('Mình ăn no rồi', 'I am full, thank you'), act: () => { cook(-1.6, -.8, { mood: 'cheer' }); burst(3.4, 1.4, .4, 34, GOLD); solved(lineOf('l3s35_full')); } },
     ] as Target[],
   };
 };
@@ -603,7 +604,7 @@ const THREE: Record<string, Step> = {
     who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(DINNER_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s35a_intro') }],
     enter: () => { show('dnset', .6, -3.5, .8); show('dnchair', .6, -4.6, .95); cook(-1.1, -3.3, { r: .3, mood: 'cheer' }); host(-2.6, -2.5, { r: .4, mood: 'cheer' }); pig(2.4, -2.4, { r: -.4, mood: 'cheer' }); place(4.9, .7); tomorrow(...DINNER_C); sfx.win(); later(.6, () => say(lineOf('l3s35_not_here'))); },
-    say: V('Cô đầu bếp đã ngồi vào bàn. Còn chiếc ghế kia? Người khách ấy luôn đứng dậy chụp ảnh trước miếng đầu tiên. Món bánh cô thích nhất vẫn ở ngoài chợ. Mai mình đi tiếp nhé!', 'The cook has a seat at last. And the other chair? That guest always stood up to take pictures before the first bite. Her favourite cake is still at the market. To be continued!'),
+    say: V('Cô đầu bếp đã ngồi vào bàn. Người khách vắng mặt luôn đứng dậy chụp ảnh trước miếng đầu tiên. Bánh cô thích vẫn ở ngoài chợ!', 'The cook has a seat at last. The missing guest always stood up to take pictures before the first bite. Her favourite cake is still at the market!'),
   }),
 };
 
