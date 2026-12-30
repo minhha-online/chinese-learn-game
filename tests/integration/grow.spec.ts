@@ -13,6 +13,7 @@ CHAPTERS.forEach(checkChapter);
 test('Stage 13 leads on to Stage 14, and one chapter to the next, to the end', async ({ page }) => {
   const p = await visit(page, 'picnic', { step: 'tc_end' });
   await p.until('ua_intro', 3); await p.until('ub_intro', 60); await p.until('uc_intro', 60); await p.until('uc_end', 60);
+  await p.key('Enter'); expect((await p.state()).quest).toBe('da_intro');
   const s = await kept(page, 'picnic');
   for (const c of CHAPTERS) for (const w of c.words) expect(s.words[IDS[w]], w).toMatchObject({ due: s.day + 1, escaped: false });
   expect(p.errors).toEqual([]);
@@ -20,7 +21,7 @@ test('Stage 13 leads on to Stage 14, and one chapter to the next, to the end', a
 
 test('whoever has played the stages before elsewhere can go straight to Stage 14, and play it again', async ({ page }) => {
   const p = await visit(page, 'picnic');
-  await p.key('KeyB');
+  await p.key('KeyT');
   expect((await p.state()).quest).toBe('ua_intro');
   await p.until('uc_end', 120); await p.key('KeyN');
   expect((await p.state()).quest).toBe('ua_intro');

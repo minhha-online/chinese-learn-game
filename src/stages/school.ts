@@ -27,7 +27,7 @@ const room = (s: Step): Step => { const { enter } = s; return at('school')(Objec
 /** The Word-Eater, in its own new coat. */
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more }), teacher = (x: number, z: number, more: Partial<Guest> = {}): void => put('teacher', x, z, more);
 /** A long line breaks between its two halves, and never inside a word. */
-const halves = (s: Step): Step => Object.assign(s, { clauses: true });
+export const halves = (s: Step): Step => Object.assign(s, { clauses: true });
 /** Somebody at a desk with a sheet of paper. */
 const atDesk = (who: 'mei' | 'di' | 'ge', x: number, z: number, desk: Thing = 'desk', more: Partial<Guest> = {}): void => { show(desk, x, z + .35, .8); put(who, x, z - .45, more); };
 /** Those who learn: they hold books. */
@@ -49,7 +49,7 @@ const MET: Record<string, Both> = {
   teacher: V('Râu bạc, mũ đen, kính tròn: đây là 老师, lǎoshī, thầy giáo.', 'A grey beard, a black cap and round glasses: this is the 老师, lǎoshī, the teacher.'),
   student: V('Hai người ôm sách: đây là 学生, xuésheng, học sinh.', 'Two of them with books: these are 学生, xuésheng, students.'),
 }, SOUGHT: Record<string, Both> = { school: V('Người ta hỏi 学校 cơ!', 'They asked for the 学校!'), teacher: V('Người ta tìm 老师 cơ!', 'They asked for the 老师!'), student: V('Người ta tìm 学生 cơ!', 'They asked for the 学生!') };
-const both = (a: Both, b: Both): Both => V(`${a.vi} ${b.vi}`, `${a.en} ${b.en}`);
+export const both = (a: Both, b: Both): Both => V(`${a.vi} ${b.vi}`, `${a.en} ${b.en}`);
 const lead = (): Step => {
   const s = byEar(craft, {
     who: 'sandy', kind: 'T10', words: ['学校', '老师', '学生'], from: [1.6, 4.8], folk: [], next: 'ta_teach2', watch: { ...WIDE, y: 1.6, d: 11.4, pitch: .2, tall: { y: 1.2, d: 18 } }, enter: () => { turn = 0; gate(); }, calm: () => { turn++; gate(); }, spots: GATES,

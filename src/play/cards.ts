@@ -238,6 +238,22 @@ export const PICTURES: Record<string, Picture> = {
   公司: W('<path d="M34 10L10 42M62 10L90 42M46 42L26 76H74M64 62L78 84"/>', '公 chung + 司 quản lý: CÔNG TY, nơi nhiều người cùng làm.', '公 shared + 司 to manage: a COMPANY.'),
   会: P('<path d="M50 8L10 44M50 8L90 44M32 46H68M18 62H82M50 62L30 90L72 86M62 76L80 94"/>', 'người 人 che ở trên, 云 ở dưới. Học rồi thì BIẾT làm: 我会写字.', 'a person 人 above, 云 below. What one has learned, one CAN do: 我会写字.', false),
   到: P('<path d="M50 10V56M34 40L50 56L66 40M14 72H86M26 84H74"/>', '至 xưa vẽ mũi tên cắm xuống đất: TỚI nơi! 刂 (dao, đọc dāo) cho biết âm.', '至 was once an arrow landing in the ground: it has ARRIVED! 刂, a knife, dāo, gives the sound.'),
+  /* Stage 15, The sick dragon */
+  怎么: W('<path d="M10 40Q10 14 36 14Q62 14 62 40Q62 58 40 62L22 80L24 60Q10 56 10 40ZM28 34Q30 26 37 26Q46 27 46 35Q46 41 37 44V49M70 50Q92 54 90 72Q88 84 80 86L82 96L70 88"/><circle cx="37" cy="55" r="1.5"/>', '怎 có trái tim 心 ở dưới: hỏi bằng cả tấm lòng. 怎么了？ là “bị sao vậy?”', '怎 has a heart 心 below: one asks because one cares. 怎么了？ asks “what is wrong?”'),
+  怎么样: W('<path d="M14 88V34M14 34Q34 20 50 34T86 34V66Q66 80 50 66T14 66"/><path d="M40 46Q42 38 50 38Q60 40 58 48Q56 53 50 55V60"/>', '怎么 thế nào + 样 dáng vẻ: trông ra sao, thấy thế nào?', '怎么 how + 样 the look of a thing: how is it, how does it feel?'),
+  觉得: W('<path d="M50 88Q10 60 12 36Q14 16 32 16Q46 16 50 32Q54 16 68 16Q86 16 88 36Q90 60 50 88ZM30 44H42L48 34L56 56L62 44H72"/>', '觉 như trong 睡觉 (ở đó đọc jiào, ở đây đọc jué) + 得 có được: có cảm giác, thấy trong người.', '觉 as in 睡觉 (jiào there, jué here) + 得 to get: to get a feeling.'),
+  有点儿: W('<path d="M14 60H86Q84 88 50 88Q16 88 14 60ZM50 18Q62 34 50 42Q38 34 50 18Z"/>', '有 có + 点儿 một chút (như trong 一点儿): có một chút, HƠI.', '有 there is + 点儿 a bit, as in 一点儿: A LITTLE, rather.'),
+  没事: W('<circle cx="50" cy="50" r="38"/><path d="M32 40V46M68 40V46M30 60Q50 80 70 60"/>', '没 không có + 事 chuyện: không có chuyện gì, không sao.', '没 there is no + 事 matter: it is nothing.'),
+  病: P('<path d="M8 80H92M14 80V44M86 80V62M14 62H86M24 62Q26 50 38 50H50V62M62 20Q74 34 62 42Q50 34 62 20"/>', '疒 vẽ người nằm trên giường bệnh. 丙, bǐng, cho biết âm.', '疒 was once a person lying on a sickbed. 丙, bǐng, gives the sound.'),
+  生病: W('<path d="M8 86H92M14 86V50M14 68H86V86M50 60V24M50 40Q30 40 28 22Q46 22 50 40M50 34Q70 34 72 16Q54 16 50 34"/>', '生 mọc ra, sinh ra + 病 bệnh: sinh bệnh, bị ốm.', '生 to grow, to come up + 病 illness: an illness comes up, one falls ill.'),
+  医生: W('<circle cx="50" cy="26" r="15"/><path d="M36 18H64M50 41V58M22 90V68Q24 54 40 52M78 90V68Q76 54 60 52M42 74H58M50 66V82"/>', '医 chữa bệnh + 生 như trong 学生, 先生: người chữa bệnh. Hán Việt: “y sinh”.', '医 to heal + 生 as in 学生, one who does it: a doctor.'),
+  医院: W('<path d="M14 90V36H86V90ZM14 36L50 10L86 36M42 90V70H58V90M50 40V60M40 50H60M24 54H32M68 54H76"/>', '医 chữa bệnh + 院 cái viện, như trong 电影院: bệnh viện, y viện.', '医 to heal + 院 a large house, as in 电影院: the house where people are healed.'),
+  看病: W('<circle cx="28" cy="30" r="12"/><circle cx="74" cy="40" r="11"/><path d="M28 42V72M10 90V72Q14 58 28 58M28 58Q46 60 62 62M74 51V90M58 90H92"/><circle cx="62" cy="62" r="4"/>', '看 xem + 病 bệnh: xem bệnh, tức là khám bệnh.', '看 to look at + 病 an illness: to have it looked at by a doctor.'),
+  休息: W('<path d="M74 92V48M74 48Q50 48 52 28Q56 10 74 10Q92 10 96 28Q98 48 74 48M10 88H66M56 86Q54 64 44 60M34 88L44 60L36 44"/><circle cx="36" cy="32" r="10"/>', '休: một người 亻 tựa gốc cây 木. 息: 自 là cái mũi, 心 là trái tim: ngồi yên mà thở.', '休: a person 亻 who leans on a tree 木. 息: 自 a nose, 心 a heart: sit still and breathe.'),
+  一下: W('<circle cx="50" cy="54" r="34"/><path d="M50 54V32M50 54L64 46M42 10H58M50 10V20M74 26L82 18"/>', '一 một + 下 lần: một lát, một chút. Thêm vào sau việc cần làm cho nhẹ lời: 看一下.', '一 one + 下 a time: for a moment. Put it after what is to be done, and it sounds gentle: 看一下.'),
+  能: P('<path d="M20 26Q14 8 30 12Q38 8 50 12Q62 8 70 12Q86 8 80 26Q92 48 78 66Q66 82 50 82Q34 82 22 66Q8 48 20 26ZM34 40V46M66 40V46M42 56H58L50 64Z"/>', 'xưa vẽ một con gấu. Gấu khỏe, nên chữ này thành “có sức, làm được”.', 'once a picture of a bear. A bear is strong, so it came to mean “to be able to”.'),
+  可以: W('<path d="M14 54L38 78L88 22"/><circle cx="50" cy="50" r="44"/>', '可 có cái miệng 口 bật ra tiếng “được!” + 以: có thể, được phép.', '可 has a mouth 口 that says “yes!” + 以: may, to be allowed.'),
+  呢: P('<path d="M6 36Q6 14 28 14Q50 14 50 36Q50 54 30 56L16 72V54Q6 50 6 36ZM94 64Q94 46 76 46Q60 46 58 62Q58 78 74 80L88 92V78Q94 74 94 64ZM56 20Q82 14 86 34M78 28L86 36L92 26"/>', '口 cái miệng + 尼 cho biết âm. Đặt sau một từ là ném câu hỏi trở lại: 你呢？', '口 a mouth + 尼 for the sound. After a word it throws the question back: 你呢？'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -250,6 +266,7 @@ export const PARTS: Record<string, number[]> = { 睡: [0, 1, 2, 3, 4], 喝: [0, 
   /* Stage 12: 氵 of 漂; the mouth of 商; 召 of 超, as 走 is also in 起; the axe of 新; the feet of 真 */ 漂: [0, 1, 2], 商: [8, 9, 10], 超: [7, 8, 9, 10, 11], 新: [9, 10, 11, 12], 真: [7, 8, 9],
   /* Stage 13: 木 of 校 and 讠 of 课 and 读 are in many characters, so the other side is written; the foot of 第, as 竹 is only its hat; 页 of 题 */ 校: [4, 5, 6, 7, 8, 9], 课: [2, 3, 4, 5, 6, 7, 8, 9], 读: [2, 3, 4, 5, 6, 7, 8, 9], 第: [6, 7, 8, 9, 10], 题: [9, 10, 11, 12, 13, 14],
   /* Stage 14: 日 of 明 is in 早 and 晚, so of 明 it is 月 that is written */ 明: [4, 5, 6, 7],
+  /* Stage 15: the heart of 怎 and the nose of 息; 羊 of 样, 完 of 院 and the right side of 得, as their left sides are in many characters; the claws of 能; 尼 of 呢 */ 怎: [5, 6, 7, 8], 息: [0, 1, 2, 3, 4, 5], 样: [4, 5, 6, 7, 8, 9], 院: [2, 3, 4, 5, 6, 7, 8], 得: [3, 4, 5, 6, 7, 8, 9, 10], 病: [5, 6, 7, 8, 9], 能: [6, 7, 8, 9], 呢: [3, 4, 5, 6, 7],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

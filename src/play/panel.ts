@@ -41,7 +41,7 @@ const safe2 = (s: string): string => [...s].map(safe).join('');
 let near: Target | null = null;
 /** What each key does now. */
 export let keyed: Record<string, () => void> = {};
-const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', B: 'KeyB', N: 'KeyN', G: 'KeyG', R: 'KeyR', 1: 'Digit1', 2: 'Digit2', 3: 'Digit3', 4: 'Digit4' };
+const CODES: Record<string, string> = { F: 'KeyF', H: 'KeyH', V: 'KeyV', N: 'KeyN', G: 'KeyG', R: 'KeyR', B: 'KeyB', T: 'KeyT', 1: 'Digit1', 2: 'Digit2', 3: 'Digit3', 4: 'Digit4' };
 
 export function toggleLang(): void { save.lang = save.lang === 'vi' ? 'en' : 'vi'; store(); refresh(); paintPanel(); }
 export function toggleSound(): void { startAudio(); setMuted(!muted); paintPanel(); }

@@ -47,7 +47,7 @@ The story, the goal and the ending are the same for everybody. Speaking is never
 | Pigsy wants a job | listen |
 | 我想工作！ and then: 你想做什么？ | story |
 
-It ends with a cough from under the river, which leads to Stage 15, The sick dragon.
+It ends with a cough from out on the meadow, which leads to Stage 15, The sick dragon (`design/stage-15-plan.md`). The ending does not say who coughs: Stage 15 opens by finding out.
 
 ## Support
 
@@ -59,7 +59,7 @@ As in Stages 9 to 13 (`src/game/skill.ts`), fitted anew at the start of each cha
 - The three schools are told apart by the size of who learns there.
 - Never against each other, here or at the Morning Gate: 年 with 今年, 明年, 去年 and 岁; 国 with 中国; 工作 with 上班; 公司 with 商店; 会 with 想.
 - Step prefixes in use now: also ua, ub, uc. Lines begin with `gr_`.
-- The key B on the first screen of the trial goes straight to Stage 14.
+- The key T on the first screen of the trial goes straight to Stage 14.
 - New scenery: a tall office house and a map on a stand (`src/world/school.ts`).
 
 ## Not checked
