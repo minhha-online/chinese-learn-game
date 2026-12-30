@@ -51,5 +51,7 @@
   "mn_maybe_broken": {"zh": "手表可能坏了。", "py": "Shǒubiǎo kěnéng huài le.", "vi": "Có thể đồng hồ bị hỏng.", "en": "The watch might be broken.", "words": ["手表", "可能", "坏", "了"]},
   "mn_home": {"zh": "她可能在家。", "py": "Tā kěnéng zài jiā.", "vi": "Có thể bà ấy ở nhà.", "en": "She might be at home.", "words": ["她", "可能", "在", "家"]},
   "mn_home_not": {"zh": "她不在车上，她可能在家。", "py": "Tā bú zài chē shàng, tā kěnéng zài jiā.", "vi": "Bà ấy không ở trên xe, có thể bà ấy ở nhà.", "en": "She is not on the bus; she might be at home.", "words": ["她", "不", "在", "车", "上", "可能", "家"]},
-  "mn_good_a": {"zh": "好啊！", "py": "Hǎo a!", "vi": "Được thôi!", "en": "Sure!", "words": ["好", "啊"]}
+  "mn_good_a": {"zh": "好啊！", "py": "Hǎo a!", "vi": "Được thôi!", "en": "Sure!", "words": ["好", "啊"]},
+  "mn_running": {"zh": "手表正在走。", "py": "Shǒubiǎo zhèngzài zǒu.", "vi": "Đồng hồ đang chạy.", "en": "The watch is running.", "words": ["手表", "正", "在", "走"]},
+  "mn_washed": {"zh": "我洗手了。", "py": "Wǒ xǐ shǒu le.", "vi": "Mình rửa tay rồi.", "en": "I have washed my hands.", "words": ["我", "洗", "手", "了"]}
 }
