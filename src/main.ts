@@ -33,10 +33,16 @@ import './stages/phone';
 import './stages/river';
 import './stages/stop';
 import './stages/door';
+import './stages/noodle';
 import './stages/hotel';
 import './stages/classphoto';
+import './stages/race';
+import './stages/minute';
+import './stages/kitchen';
 import './stages/journey';
+import './stages/onemore';
 import './stages/land3stage29';
+import './stages/land3stage30';
 import './stages/land3stage31';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
@@ -101,7 +107,8 @@ function step(): void {
 }
 
 const drawn = { w: 0, h: 0 };
-function drawFrame(): void {
+/** picture false: all in its place, but the 3D picture is not painted (GameHook.step). */
+function drawFrame(picture = true): void {
   if (g.scene === 'figures') return;
   const w = innerWidth, h = innerHeight, tall = h > w * 1.05, t = g.t, title = g.scene === 'title';
   if (w !== drawn.w || h !== drawn.h) { renderer.setSize(w, h, false); drawn.w = w; drawn.h = h; }
@@ -122,7 +129,7 @@ function drawFrame(): void {
   const ts = targets();
   markers.forEach((m, i) => { const o = ts[i]; m.visible = !!o && !o.plain; if (!o || o.plain) return; m.position.set(o.x, 0, o.z); m.userData.tip.position.y = o.y + Math.sin(t * 4 + i) * .16; m.userData.tip.rotation.y = t * 2; m.children[0].scale.setScalar(1 + Math.sin(t * 4 + i) * .06); });
   goalRing.visible = !!me.goal && !me.goal.o; if (me.goal) goalRing.position.set(me.goal.x, .07, me.goal.z);
-  clearView(); renderer.render(world, cam); pointers(w, h);
+  clearView(); if (picture) renderer.render(world, cam); else { world.updateMatrixWorld(); cam.updateMatrixWorld(); } pointers(w, h);
 }
 
 /** ?scene=figures: every figure side by side, each with its name, for a look at the models. */
@@ -148,7 +155,7 @@ install({
   },
   press(c) { hit.add(c); }, hold(c, on) { if (on) down.add(c); else down.delete(c); },
   get events() { return events; },
-  step(n = 1, draw = true) { for (let i = 0; i < n; i++) step(); if (draw) drawFrame(); },
+  step(n = 1, draw = true, picture = true) { for (let i = 0; i < n; i++) step(); if (draw) drawFrame(picture); },
 });
 
 hangLanterns(save.gates.length);

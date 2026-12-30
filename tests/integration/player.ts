@@ -31,7 +31,7 @@ export async function serve(page: Page): Promise<void> {
     return existsSync(file) ? r.fulfill({ contentType: TYPES[extname(file)], body: readFileSync(file) }) : r.fulfill({ status: 404 });
   });
 }
-const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians;
+export const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians;
 
 export class Player {
   readonly errors: string[] = [];
@@ -50,8 +50,11 @@ export class Player {
     await expect.poll(() => this.page.evaluate(() => typeof window.game?.step), { timeout: 15_000 }).toBe('function');
   }
   state(): Promise<State> { return this.page.evaluate(() => window.game!.state as never); }
-  async wait(steps: number): Promise<void> { await this.page.evaluate(n => window.game!.step(n), steps); }
-  async key(code: string, steps = 40): Promise<void> { await this.page.evaluate(([c, n]) => { window.game!.press(c as string); window.game!.step(n as number); }, [code, steps]); }
+  /** Everything is in its place afterwards, but the 3D picture is only painted by look(), as painting it takes most of the time of a check. */
+  async wait(steps: number): Promise<void> { await this.page.evaluate(n => window.game!.step(n, true, false), steps); }
+  /** Paints the picture as it is now. Needed before a screenshot; shot() does it. */
+  async look(): Promise<void> { await this.page.evaluate(() => window.game!.step(0)); }
+  async key(code: string, steps = 40): Promise<void> { await this.page.evaluate(([c, n]) => { window.game!.press(c as string); window.game!.step(n as number, true, false); }, [code, steps]); }
   /** Walks to a target by its place in the list and stays until something happens. */
   async walkTo(i: number): Promise<void> {
     const from = JSON.stringify(await this.state());
@@ -97,6 +100,6 @@ export class Player {
     throw new Error(`never reached ${quest}: ${JSON.stringify(await this.state())}`);
   }
   /** Saves a picture; dir is EVIDENCE=production/qa/evidence/<name> when it should be kept. */
-  async shot(name: string): Promise<void> { await this.page.screenshot({ path: `${process.env.EVIDENCE ?? 'test-results/shots'}/${name}.jpg` }); }
+  async shot(name: string): Promise<void> { await this.look(); await this.page.screenshot({ path: `${process.env.EVIDENCE ?? 'test-results/shots'}/${name}.jpg` }); }
   save(): Promise<{ words: Record<string, Record<string, unknown>>; at: Record<string, string>; day: number; gates: { asked: number; right: number }[] }> { return this.page.evaluate(k => JSON.parse(localStorage.getItem(k)!), KEY); }
 }
