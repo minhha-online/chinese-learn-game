@@ -10,7 +10,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
 | Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | Built and connected after Stage 19. Waiting for `Test game` on `main` |
-| Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | On branch `claude/nifty-planck-cpheyn`; building from the [plan](design/stage-21-plan.md), connects after Stage 20 |
+| Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | Built and connected after Stage 20. Waiting for **Test game** on `main` |
 | Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | Built and tested on branch `claude/trusting-rubin-hcu0rs` ([plan](design/stage-22-plan.md)). Waiting its turn: connects after Stage 21. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; built, all 152 of its tests pass there; waiting its turn to connect after Stage 22 |
 | Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | On branch `claude/jolly-gates-hhx6ue`; to build from the [plan](design/stage-24-plan.md), connects after Stage 23 |
@@ -94,6 +94,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 21 built and connected after Stage 20 (`oc_end -> ia_intro`), with 96 new voice clips.
 - 2026-12-30, Antigravity: Stage 20 built and connected after Stage 19 (`rc_end -> oa_intro`) with 83 new Kokoro voice clips, `checkSight`, and the game's own fonts.
 - 2026-12-30, Claude: claimed Stage 25.
 - 2026-12-30, Claude: claimed Stage 24.
@@ -103,4 +104,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 21.
 - 2026-12-30, Antigravity: Stage 19 is on `main`, every test passed there.
 - 2026-12-30, Claude: Stage 17 is on `main`, every test passed there.
-- 2026-12-30, Claude: Stage 14 is on `main`, every test passed there.
