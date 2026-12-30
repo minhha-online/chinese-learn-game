@@ -382,6 +382,27 @@ export const PICTURES: Record<string, Picture> = {
   没意思: W('<circle cx="50" cy="50" r="40"/><path d="M28 42H42M58 42H72M36 68H64"/>', '没 không có + 意思 ý vị: CHÁN, chẳng có gì hay.', '没 not have + 意思 meaning, interest: BORING.'),
   有意思: W('<circle cx="50" cy="50" r="40"/><path d="M28 44Q35 32 42 44M58 44Q65 32 72 44M28 58Q50 88 72 58Z"/>', '有 có + 意思 ý vị: THÚ VỊ, hay ho!', '有 have + 意思 meaning, interest: INTERESTING!'),
   跳舞: W('<circle cx="48" cy="14" r="10"/><path d="M48 24V56M48 34L20 18M48 34L78 22M48 56L24 70L30 92M48 56L74 72L90 62"/>', '跳 nhảy (có bàn chân 足) + 舞 múa: NHẢY MÚA!', '跳 to jump (with a foot 足) + 舞 to dance: DANCING!'),
+  // Stage 29, The letter that came back.
+  张: P('<path d="M20 12H80V88H20ZM30 28H70M30 42H70M30 56H70M30 70H54"/>', '弓 cây cung giương ra + 长 dài: trải phẳng ra, TỜ, TẤM.', '弓 a bow drawn + 长 long: spread out flat, a SHEET.'),
+  纸: P('<path d="M22 8H62L82 28V92H22ZM62 8V28H82M34 46H70M34 60H70M34 74H58"/>', '纟 sợi tơ + 氏: giấy ép từ những sợi nhỏ. Hán Việt là “chỉ”.', '纟 silk thread + 氏: PAPER is pressed from fibres.'),
+  信: P('<path d="M8 24H92V80H8ZM8 24L50 58L92 24M8 80L38 48M92 80L62 48"/>', '亻 người + 言 lời nói: lời người gửi đi, BỨC THƯ.', '亻 a person + 言 words: what somebody has to say, a LETTER.'),
+  封: P('<path d="M8 24H92V80H8ZM8 24L50 58L92 24"/><circle cx="50" cy="58" r="11"/>', 'bàn tay 寸 dán kín phong bì: BỨC thư. Hán Việt là “phong”.', 'a hand 寸 seals the envelope: the word that counts LETTERS.'),
+  收: P('<path d="M12 50H34L42 64H58L66 50H88V90H12ZM50 8V42M36 28L50 42L64 28"/>', '攵 bàn tay làm việc: THU vào, CẤT đi.', '攵 a hand at work: to TAKE IN, to PUT AWAY.'),
+  收到: W('<path d="M12 50H34L42 64H58L66 50H88V90H12ZM30 24L46 40L76 8"/>', '收 nhận + 到 tới nơi: NHẬN ĐƯỢC.', '收 to take in + 到 to arrive: RECEIVED.'),
+  发: P('<path d="M8 46L92 10L66 88L46 58ZM46 58L92 10M46 58V84L58 70"/>', 'phóng đi như mũi tên rời cung: GỬI đi.', 'off it goes, like an arrow from a bow: to SEND.'),
+  邮件: W('<path d="M10 14H90V68H10ZM36 88H64M50 68V88M30 28H70V54H30ZM30 28L50 44L70 28"/>', '邮 bưu điện + 件 món: THƯ TỪ, EMAIL.', '邮 the post + 件 an item: MAIL, an EMAIL.'),
+  邮箱: W('<path d="M14 88V38Q14 18 34 18H72Q90 18 90 38V70H14M34 18Q52 18 52 38V70M24 44H42M70 18V4H84"/>', '邮 bưu điện + 箱 cái hòm: HỘP THƯ.', '邮 the post + 箱 a box: a MAILBOX.'),
+  号码: W('<path d="M36 12L26 88M72 12L62 88M14 36H90M10 64H86"/>', '号 số hiệu + 码 mã số: CON SỐ.', '号 a number + 码 a code: a NUMBER.'),
+  丢: P('<path d="M20 34H60L54 70H26ZM30 34V20H50V34M66 50L74 60M72 68L82 74M64 80L70 92M40 70V78"/><circle cx="82" cy="88" r="7"/>', 'một nét gạt, thế là đi 去 mất: LÀM MẤT, đánh rơi.', 'one flick and it is gone 去: to LOSE, to drop.'),
+  不见: W('<path d="M6 50Q50 10 94 50Q50 90 6 50ZM14 90L86 10"/><circle cx="50" cy="50" r="13"/>', '不 không + 见 thấy: BIẾN MẤT, không thấy đâu.', '不 not + 见 to see: GONE, nowhere to be seen.'),
+  带: P('<path d="M18 40H82V90H18ZM34 40V26Q34 12 50 12Q66 12 66 26V40M18 60H82"/>', 'chiếc đai lưng có tua, dưới là 巾 khăn: đeo theo mình, MANG THEO.', 'a belt with things hanging from it, over a cloth 巾: to TAKE ALONG.'),
+  箱子: W('<path d="M8 34H92V86H8ZM36 34V18H64V34M26 34V86M74 34V86"/>', '箱 cái hòm + 子 cái đuôi nhỏ: VALI, cái THÙNG.', '箱 a box + the little tail 子: a CASE, a CHEST.'),
+  行李: W('<path d="M6 80H94M12 80V10H4M20 52H60V80H20ZM28 24H56V52H28ZM66 40H88V80H66Z"/><circle cx="26" cy="90" r="5"/><circle cx="78" cy="90" r="5"/>', '行 đi đường: đồ mang theo khi đi, HÀNH LÝ.', '行 to travel: what goes with you on a journey, LUGGAGE.'),
+  接: P('<circle cx="22" cy="22" r="10"/><circle cx="78" cy="22" r="10"/><path d="M22 32V66L12 92M22 66L32 92M78 32V66L68 92M78 66L88 92M22 44L50 52L78 44"/>', '扌 bàn tay chìa ra: ĐÓN, bắt lấy.', '扌 a hand held out: to MEET somebody, to catch.'),
+  来自: W('<circle cx="22" cy="50" r="14"/><path d="M36 50H92M74 32L92 50L74 68M22 6V24M22 76V94"/>', '来 đến + 自 từ: ĐẾN TỪ.', '来 to come + 自 from: to COME FROM.'),
+  地点: W('<path d="M50 78Q20 44 20 30Q22 6 50 6Q78 6 80 30Q80 44 50 78ZM22 92H78"/><circle cx="50" cy="30" r="10"/>', '地 đất + 点 điểm: ĐỊA ĐIỂM đã định sẵn.', '地 ground + 点 a point: a set PLACE, a venue.'),
+  地方: W('<path d="M6 24L36 12L64 24L94 12V78L64 90L36 78L6 90ZM36 12V78M64 24V90"/>', '地 đất + 方 phương: NƠI, CHỖ. Đừng nhầm với “địa phương”!', '地 ground + 方 direction: a PLACE, any spot at all.'),
+  奇怪: W('<path d="M28 34Q28 10 50 10Q74 10 74 32Q74 46 58 54Q50 58 50 70M12 20L20 30M88 20L80 30M8 56H20M80 56H92"/><circle cx="50" cy="86" r="5"/>', '奇 lạ + 怪 quái: KỲ LẠ!', '奇 odd + 怪 weird: STRANGE!'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -400,6 +421,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
   /* Stage 27: the sun 日 of 晴 and the moon 月 of 阴; 永 of 泳 and 云 of 运; the child under the flag of 游; the right side of 旅; 兆 of 跳; the two feet 舛 of 舞 */ 晴: [0, 1, 2, 3], 阴: [2, 3, 4, 5], 泳: [3, 4, 5, 6, 7], 运: [0, 1, 2, 3], 游: [7, 8, 9, 10, 11], 旅: [4, 5, 6, 7, 8, 9], 跳: [7, 8, 9, 10, 11, 12], 舞: [8, 9, 10, 11, 12, 13],
+  /* Stage 29: the side that is not shared: 长 of 张, 氏 of 纸, 言 of 信, the hand 寸 of 封, 攵 of 收, 由 of 邮; bamboo 竹 of 箱; the stone 石 of 码; the cloth 巾 of 带; 子 of 李; the hand 扌 of 接; 可 of 奇; 圣 of 怪 */ 张: [3, 4, 5, 6], 纸: [3, 4, 5, 6], 信: [2, 3, 4, 5, 6, 7, 8], 封: [6, 7, 8], 收: [2, 3, 4, 5], 邮: [0, 1, 2, 3, 4], 箱: [0, 1, 2, 3, 4, 5], 码: [0, 1, 2, 3, 4], 带: [6, 7, 8], 李: [4, 5, 6], 接: [0, 1, 2], 奇: [3, 4, 5, 6, 7], 怪: [3, 4, 5, 6, 7],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

@@ -39,19 +39,19 @@ const sister = (x: number, z: number, more: Partial<Guest> = {}): void => put('s
 const swimmer = (x: number, z: number, more: Partial<Guest> = {}): void => put('swimmer', x, z, more);
 
 /** What a wrong order says, word for word, and what comes of it: the first wrong word decides. */
-const told = (zh: string, vi: string, en: string, off: Both[], got: string[], want: string[]): Both => { const why = off[got.findIndex((x, i) => x !== want[i])]; return V(`${zh}: “${vi}” ${why.vi}`, `${zh}: “${en}” ${why.en}`); };
+export const told = (zh: string, vi: string, en: string, off: Both[], got: string[], want: string[]): Both => { const why = off[got.findIndex((x, i) => x !== want[i])]; return V(`${zh}: “${vi}” ${why.vi}`, `${zh}: “${en}” ${why.en}`); };
 /** Starts a step's own count of rounds again whenever the step begins. */
-const counted = (reset: () => void, s: Step): Step => { const { enter } = s; return Object.assign(s, { enter: () => { reset(); enter?.(); } }); };
+export const counted = (reset: () => void, s: Step): Step => { const { enter } = s; return Object.assign(s, { enter: () => { reset(); enter?.(); } }); };
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.1) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 
 const FROM = [-4.2, -1.4, 1.4, 4.2] as const;
 /** One of four things in a row. */
-const one = (i: number, what: Thing, vi: string, en: string, size = 1): Row[string] => ({ x: FROM[i], put: x => show(what, x, .1, size), is: V(vi, en) });
+export const one = (i: number, what: Thing, vi: string, en: string, size = 1): Row[string] => ({ x: FROM[i], put: x => show(what, x, .1, size), is: V(vi, en) });
 
-interface Notice { line: string; words: string[]; need: string; meant: Both; said: Both }
+export interface Notice { line: string; words: string[]; need: string; meant: Both; said: Both }
 /** Reading (T6): a notice stands there in Chinese only, and the player goes to the one of four things it fits. slip: what else a wrong one does. */
-const readTo = (o: { who: Step['who']; name: Both; label: Both; button: Both; words: string[]; row: Row; notices: Notice[]; next: string; say: Both; after: Both; stand?: () => void; slip?: () => void }): Step => {
+export const readTo = (o: { who: Step['who']; name: Both; label: Both; button: Both; words: string[]; row: Row; notices: Notice[]; next: string; say: Both; after: Both; stand?: () => void; slip?: () => void }): Step => {
   let r = 0, still = false;
   const lay = (): void => { clearCloth(); for (const s of Object.values(o.row)) s.put(s.x); o.stand?.(); };
   const target = ([id, s]: [string, Row[string]]): Target => {
