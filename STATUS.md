@@ -9,7 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-30 18:55 UTC.** Built and tested on branch `claude/beautiful-mendel-axhj4v` ([plan](design/stage-25-plan.md)). Waiting its turn: connects after Stage 24. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-30 18:55 UTC.** Built and connected after Stage 24 (`qc_end -> ma_intro`), from branch `claude/beautiful-mendel-axhj4v` ([plan](design/stage-25-plan.md)). Waiting for **Test game** on `main`. Its last step is `mc_end`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | Built and tested on branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)): the build, the unit tests, its own 155 browser tests, the gate's and the story test pass; its 95 voice clips are made (Stages 9, 19 and 21 share code with it: their tests passed before the clips and the last fix at the gate). Waiting its turn: connects after Stage 25, whose `mc_end` must lead on to `ga_intro`; add its three chapters to the story test then. Stage 25's `tests/unit/voice.test.ts` must then also find `过:hsk2_0047`, the second 过. Not checked by a person: voice (above all 过 alone, guo and guò), Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 27, Ten thousand journeys | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir` ([plan](design/stage-27-plan.md)): its own 158 browser tests, the unit tests and the build pass there; the story test waits for Stage 26. Waiting its turn: connects after Stage 26. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 28, One more minute | doing | Claude, 2026-12-30 | Built and tested on branch `claude/wonderful-allen-i5bjxl` ([plan](design/stage-28-plan.md)): build, unit tests, its own browser tests, those of Stage 19 and the story test pass there. Waiting its turn: connects after Stage 27, whose last step must lead on to `za_intro`. **When connecting:** keep `book.key` from Stage 26 in `src/play/ask.ts`, and check that both 过 can be learned in the Land 2 ticket book, or it never reaches 198/198. Not checked by a person: voice, Vietnamese and 18 Hán Việt readings, a real phone |
@@ -120,6 +120,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude, scheduled: Stage 25 is connected after Stage 24 (`qc_end -> ma_intro`), with 20 new words; its own tests, Stage 24's, the gate's and the story test pass, and **Test game** on `main` comes next. In the checks, the state of An's watch is now `place.hands`, as `place.watch` belongs to Stage 24.
 - 2026-12-30, Claude: Stages 47 and 50 are built and tested on their branches, with 197 new voice clips, and wait to connect after Stages 46 and 49.
 - 2026-12-30, Claude: Stages 49 and 51 are built and tested on their branches, and wait to connect after Stages 48 and 50.
 - 2026-12-30, Claude: Stage 44 is built and tested on its branch, with 101 new voice clips, and waits to connect after Stage 43.
@@ -129,4 +130,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 48 is built and tested on its branch, with 97 new voice clips, and waits to connect after Stage 47.
 - 2026-12-30, Claude: Stage 42 is built and tested on its branch and waits to connect after Stage 41. Its branch also fixes the morning gate, which credited an answer about 得 to another word written the same.
 - 2026-12-30, Claude: Stage 46 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 45.
-- 2026-12-30, Claude: **Test game** takes 10.5 minutes instead of 27 to 35, with every test still played.
