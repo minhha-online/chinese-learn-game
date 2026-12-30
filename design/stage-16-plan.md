@@ -80,6 +80,7 @@ As in Stages 9 to 13 (`src/game/skill.ts`), fitted anew at the start of each cha
 - On a phone the text of `kb_intro` covered the child and the Word-Eater, and in `kc_when` it covered them for a beginner, whose panel also shows pinyin and meaning. The tests look at beginners too now.
 - The long first line of chapter 2 was cut on a phone in the middle of 大家. It breaks only at its comma now. The shared check looks at names of two characters only, so the tests of this stage also look for every HSK 1 word that starts in one row and ends in the next.
 - The keeper stood too close to the sleepers on a phone when he speaks of them.
+- GitHub draws the text a little taller, and there it covered the people of `kc_run` and `kc_intro` on a phone. They stand higher now, and the test keeps 50 pixels free for such a font.
 
 ## In the one story
 

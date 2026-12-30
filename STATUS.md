@@ -10,7 +10,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
-| Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and connected after Stage 15. The tests on `main` still have to pass |
+| Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and connected after Stage 15. GitHub found two scenes where the text covered people on a phone; fixed, and the tests on `main` have to pass again |
 | Stage 17, The phone call home | doing | Claude, 2026-12-30 | Plan and build. The person asked: the link from Stage 16 is checked after Stage 18 is finished |
 | Stage 18, The lanterns return | doing | Claude, 2026-12-30 | Plan and build |
 
