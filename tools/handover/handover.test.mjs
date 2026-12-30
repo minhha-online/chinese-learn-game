@@ -71,6 +71,8 @@ test('finds names that two stages share, and the later one renames', () => {
 test('a branch built on top of another, or the same file in both, is no clash', () => {
   const a = part(11, ['ya_intro'], ['cp_a'], 'x.ts', 'one'), b = part(12, ['ya_intro', 'za_end'], ['cp_a'], 'x.ts', 'two');
   assert.deepEqual(clashes([a, b]).map(c => c.kind), ['steps', 'lines', 'files']); assert.match(clashText(clashes([a, b])[2]), /1 new file \(`x\.ts`\)/);
+  const c = part(13, ['ya_intro'], [], 'x.ts', 'three'), built = (x, y) => new Set(x.n === 11 ? ['x.ts'] : []); // 12 and 13 each built on 11, from two moments of it
+  assert.deepEqual(clashes([a, b, c], built), []); assert.deepEqual(clashes([a, b, c]).map(k => [k.first.n, k.second.n, k.kind]), [[11, 12, 'steps'], [11, 12, 'lines'], [11, 12, 'files'], [11, 13, 'steps'], [11, 13, 'files']]);
   assert.deepEqual(clashes([a, b], () => new Set(['x.ts'])), []); assert.deepEqual(clashes([a, { ...a, n: 12 }]), []);
 });
 
