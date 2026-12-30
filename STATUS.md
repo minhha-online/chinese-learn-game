@@ -40,12 +40,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 |---|---|---|---|
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
-| Play online, GitHub Pages | Claude | blocked | The person turns it on: repository Settings, Pages, Source: GitHub Actions |
+| Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 
 ## Waiting for the person
 
-- Turn on GitHub Pages, to get a link to play: Settings, Pages, Source: GitHub Actions.
 - Play Stages 1 to 12 and say which are approved.
 - Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 12.
 - Have a native speaker listen to the recorded voice.
