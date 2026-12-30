@@ -361,6 +361,27 @@ export const PICTURES: Record<string, Picture> = {
   帮忙: W('<path d="M26 44H74V84H26ZM40 44V34H60V44M26 62H8M74 62H92"/><circle cx="12" cy="36" r="8"/><circle cx="88" cy="36" r="8"/>', '帮 giúp + 忙 bận: giúp lúc người ta bận, GIÚP MỘT TAY.', '帮 help + 忙 busy: to help somebody busy, to LEND A HAND.'),
   帮: P('<path d="M8 56L30 40L50 52L70 40L92 56M30 40V70M70 40V70M50 52V74"/>', '邦 (cho biết âm bāng) + 巾 tấm vải: buộc thêm một mảnh cho chắc, GIÚP.', '邦 for the sound bāng + 巾 a cloth: tie one more piece on, to HELP.', false),
   位: P('<circle cx="50" cy="20" r="11"/><path d="M50 31V62M32 44H68M50 62L38 82M50 62L62 82M20 90H80"/>', '亻 người + 立 đứng: chỗ một người đứng, một VỊ (nói lịch sự).', '亻 a person + 立 to stand: where someone stands, a polite word for one PERSON.'),
+  // Stage 27, Ten thousand journeys.
+  鸟: P('<path d="M20 34Q22 12 44 12Q62 12 64 32Q92 40 90 64Q88 84 60 84H40Q18 80 22 50L6 40ZM46 84V96M62 84V96M44 48Q60 66 82 54"/><circle cx="40" cy="28" r="4"/>', 'hình con CHIM: cái đầu có mắt ở trên, cánh ở dưới.', 'the picture of a BIRD: a head with an eye on top, a wing below.'),
+  飞: P('<path d="M8 40Q34 10 50 44Q66 10 92 40Q70 34 50 62Q30 34 8 40ZM30 78H70M40 92H60"/>', 'hình đôi cánh đang vỗ: BAY lên!', 'a pair of beating wings: to FLY!'),
+  晴: P('<circle cx="50" cy="50" r="20"/><path d="M50 6V20M50 80V94M6 50H20M80 50H94M19 19L29 29M71 71L81 81M19 81L29 71M71 29L81 19"/>', '日 mặt trời + 青 xanh: trời xanh có nắng, trời QUANG.', '日 the sun + 青 blue: a blue sky with sun, FINE weather.'),
+  阴: P('<path d="M24 76Q4 74 8 56Q12 42 28 44Q32 20 56 22Q76 24 78 44Q96 46 92 62Q88 76 74 76ZM60 14Q74 2 86 16Q80 30 88 34"/>', '月 mặt trăng nấp sau sườn đồi 阝: trời ÂM U.', '月 the moon behind a hillside 阝: a dull, CLOUDY sky.'),
+  运动: W('<circle cx="60" cy="14" r="10"/><path d="M56 26L44 56L66 70L58 94M44 56L30 76L10 76M54 32L30 38L22 54M54 32L74 46L90 36"/>', '运 di chuyển + 动 cử động: THỂ THAO, vận động.', '运 to move along + 动 to move: SPORT, exercise.'),
+  游: P('<path d="M14 40Q36 16 60 34L82 22V60L60 48Q36 66 14 40ZM6 78Q20 66 34 78T62 78T94 78M6 92Q20 80 34 92T62 92T94 92"/><circle cx="30" cy="38" r="3"/>', '氵 là nước ở bên trái: BƠI, đi dạo khắp nơi.', '氵 is water on the left: to SWIM, to roam about.'),
+  游泳: W('<circle cx="72" cy="36" r="12"/><path d="M62 48L30 40L46 18M30 40L12 56M6 70Q20 58 34 70T62 70T94 70M6 88Q20 76 34 88T62 88T94 88"/>', '游 bơi + 泳 lặn ngụp. Cả hai chữ đều có 氵, nước: BƠI LỘI!', '游 to swim + 泳 to swim. Both have 氵, water: SWIMMING!'),
+  爱好: W('<path d="M50 90Q12 62 14 38Q18 18 34 20Q46 22 50 36Q54 22 66 20Q82 18 86 38Q88 62 50 90ZM50 44L55 56H68L58 64L62 76L50 68L38 76L42 64L32 56H45Z"/>', '爱 yêu + 好 (đọc hào) ham thích: SỞ THÍCH.', '爱 love + 好 (said hào) to be fond of: a HOBBY.'),
+  旅游: W('<path d="M26 36H74V92H26ZM38 36V20H62V36M38 36V92M62 36V92M6 92H94"/>', '旅 chuyến đi + 游 dạo chơi: DU LỊCH.', '旅 a trip + 游 to roam: to TRAVEL.'),
+  外国: W('<circle cx="50" cy="50" r="42"/><path d="M8 50H92M50 8Q24 50 50 92M50 8Q76 50 50 92M16 28H84M16 72H84"/>', '外 bên ngoài + 国 nước: NƯỚC NGOÀI.', '外 outside + 国 country: a FOREIGN COUNTRY.'),
+  出国: W('<path d="M8 20H48V84H8ZM30 52H92M76 36L92 52L76 68"/>', '出 đi ra + 国 nước: RA NƯỚC NGOÀI.', '出 to go out + 国 country: to GO ABROAD.'),
+  机场: W('<path d="M34 92V44H50V92M26 44L22 22H62L58 44ZM42 22V8M4 92H96M66 74L92 62M74 70L70 60M80 67L86 78"/>', '机 máy bay + 场 bãi rộng: SÂN BAY.', '机 plane + 场 an open field: an AIRPORT.'),
+  机票: W('<path d="M6 26H94V44Q84 50 94 56V74H6V56Q16 50 6 44ZM24 58L66 40M44 49L34 34M44 49L52 64M28 56L22 48"/>', '机 máy bay + 票 vé: VÉ MÁY BAY.', '机 plane + 票 ticket: a PLANE TICKET.'),
+  门票: W('<path d="M6 26H94V44Q84 50 94 56V74H6V56Q16 50 6 44ZM36 68V34H64V68M56 50V54"/>', '门 cửa + 票 vé: vé qua cửa, VÉ VÀO CỬA.', '门 door + 票 ticket: the ticket that lets you in, an ADMISSION TICKET.'),
+  上网: W('<path d="M10 14H90V68H10ZM36 88H64M50 68V88M50 56V26M36 40L50 26L64 40"/>', '上 lên + 网 mạng: LÊN MẠNG.', '上 to go on + 网 the net: to GO ONLINE.'),
+  网上: W('<path d="M10 14H90V68H10ZM36 88H64M50 68V88M10 32H90M10 50H90M30 14V68M50 14V68M70 14V68"/>', '网 mạng + 上 ở trên: TRÊN MẠNG.', '网 the net + 上 on: ON THE INTERNET.'),
+  万: P('<path d="M8 80H28V92H8ZM30 80H50V92H30ZM52 80H72V92H52ZM74 80H94V92H74ZM18 62H38V74H18ZM40 62H60V74H40ZM62 62H82V74H62ZM28 44H48V56H28ZM52 44H72V56H52ZM40 26H60V38H40Z"/>', 'mười chồng một nghìn: MỘT VẠN, 10 000. Tiếng Việt cũng có chữ “vạn”!', 'ten piles of one thousand: TEN THOUSAND, 10,000.'),
+  没意思: W('<circle cx="50" cy="50" r="40"/><path d="M28 42H42M58 42H72M36 68H64"/>', '没 không có + 意思 ý vị: CHÁN, chẳng có gì hay.', '没 not have + 意思 meaning, interest: BORING.'),
+  有意思: W('<circle cx="50" cy="50" r="40"/><path d="M28 44Q35 32 42 44M58 44Q65 32 72 44M28 58Q50 88 72 58Z"/>', '有 có + 意思 ý vị: THÚ VỊ, hay ho!', '有 have + 意思 meaning, interest: INTERESTING!'),
+  跳舞: W('<circle cx="48" cy="14" r="10"/><path d="M48 24V56M48 34L20 18M48 34L78 22M48 56L24 70L30 92M48 56L74 72L90 62"/>', '跳 nhảy (có bàn chân 足) + 舞 múa: NHẢY MÚA!', '跳 to jump (with a foot 足) + 舞 to dance: DANCING!'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -378,6 +399,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
+  /* Stage 27: the sun 日 of 晴 and the moon 月 of 阴; 永 of 泳 and 云 of 运; the child under the flag of 游; the right side of 旅; 兆 of 跳; the two feet 舛 of 舞 */ 晴: [0, 1, 2, 3], 阴: [2, 3, 4, 5], 泳: [3, 4, 5, 6, 7], 运: [0, 1, 2, 3], 游: [7, 8, 9, 10, 11], 旅: [4, 5, 6, 7, 8, 9], 跳: [7, 8, 9, 10, 11, 12], 舞: [8, 9, 10, 11, 12, 13],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

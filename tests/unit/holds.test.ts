@@ -16,4 +16,8 @@ describe('words that could both be true', () => {
     expect(holds('出来', '出去')).toBe(false); expect(holds('进来', '进去')).toBe(false); expect(holds('里面', '外面')).toBe(false); expect(holds('前面', '后面')).toBe(false); expect(holds('左', '右')).toBe(false); expect(holds('左边', '右边')).toBe(false); expect(holds('过来', '过去')).toBe(false);
     expect(holds('上来', '上去')).toBe(false); expect(holds('下来', '下去')).toBe(false); expect(holds('上面', '下面')).toBe(false); expect(holds('回来', '回去')).toBe(false); expect(holds('床', '桌子')).toBe(false);
   });
+  it('know the words of the airport (Stage 27)', () => {
+    for (const [a, b] of [['游', '游泳'], ['运动', '游泳'], ['爱好', '喜欢'], ['旅游', '出国'], ['机票', '票'], ['门票', '票'], ['上网', '网上'], ['有意思', '好看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['晴', '阴'], ['鸟', '飞'], ['机票', '门票'], ['有意思', '没意思'], ['外国', '中国'], ['万', '千'], ['机场', '车站']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
