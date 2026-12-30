@@ -11,7 +11,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 |---|---|---|---|
 | Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | Built and connected after Stage 19. Waiting for `Test game` on `main` |
 | Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | On branch `claude/nifty-planck-cpheyn`; building from the [plan](design/stage-21-plan.md), connects after Stage 20 |
-| Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | On branch `claude/trusting-rubin-hcu0rs`; building from the [plan](design/stage-22-plan.md), connects after Stage 21 |
+| Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | Built and tested on branch `claude/trusting-rubin-hcu0rs` ([plan](design/stage-22-plan.md)). Waiting its turn: connects after Stage 21. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; building from the [plan](design/stage-23-plan.md), connects after Stage 22 |
 | Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | On branch `claude/jolly-gates-hhx6ue`; to build from the [plan](design/stage-24-plan.md), connects after Stage 23 |
 | Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | On branch `claude/beautiful-mendel-axhj4v`; to build from the [plan](design/stage-25-plan.md), connects after Stage 24 |
