@@ -362,6 +362,26 @@ export const PICTURES: Record<string, Picture> = {
   长: P('<path d="M6 60Q20 30 34 60T62 60T90 60M6 48V72M94 48V72"/>', 'người xưa vẽ mái tóc bay thật DÀI.', 'once a drawing of somebody with very LONG hair.', false),
   花: P('<circle cx="50" cy="34" r="8"/><circle cx="50" cy="16" r="9"/><circle cx="67" cy="28" r="9"/><circle cx="61" cy="48" r="9"/><circle cx="39" cy="48" r="9"/><circle cx="33" cy="28" r="9"/><path d="M50 58V92M50 78Q66 76 72 64"/>', '艹 cỏ cây + 化 (cho biết âm): bông HOA.', '艹 plants + 化 for the sound: a FLOWER.', false),
   不错: W('<path d="M14 46H30V86H14ZM30 50L46 14Q58 14 54 40H82Q88 62 78 86H30"/>', '不 không + 错 sai: không sai tí nào, tức là KHÁ LẮM.', '不 not + 错 wrong: nothing wrong with it, so it is PRETTY GOOD.'),
+  /* Stage 21, The hotel in the luggage rack */
+  楼: P('<path d="M22 90V12H78V90ZM22 38H78M22 64H78M42 90V74H58V90M34 24H44M56 24H66M34 50H44M56 50H66"/>', '木 gỗ + 娄 (cho biết âm lóu): nhà gỗ nhiều TẦNG, tòa nhà.', '木 wood + 娄 for the sound lóu: a wooden house of many FLOORS, a building.', false),
+  上面: W('<path d="M12 60H88M22 60V90M78 60V90"/><circle cx="50" cy="38" r="14"/><path d="M50 20V6M42 14L50 6L58 14"/>', '上 trên + 面 phía: PHÍA TRÊN.', '上 up + 面 side: the top, ABOVE.'),
+  下面: W('<path d="M12 24H88M22 24V90M78 24V90"/><circle cx="50" cy="52" r="14"/><path d="M50 72V90M42 82L50 90L58 82"/>', '下 dưới + 面 phía: PHÍA DƯỚI.', '下 down + 面 side: the bottom, BELOW.'),
+  上来: W('<path d="M10 90H34V68H58V46H90M18 52L44 24M30 24H44V38"/><circle cx="74" cy="28" r="9"/>', '上 lên + 来 về phía người nói: LÊN ĐÂY (người nói ở trên).', '上 up + 来 toward the speaker: COME UP here (the speaker is above).'),
+  上去: W('<path d="M10 90H34V68H58V46H90M46 38L72 12M58 12H72V26"/><circle cx="20" cy="54" r="9"/>', '上 lên + 去 rời xa người nói: LÊN ĐÓ (người nói ở dưới).', '上 up + 去 away from the speaker: GO UP there (the speaker is below).'),
+  下来: W('<path d="M90 90H66V68H42V46H10M46 16L72 42M58 42H72V28"/><circle cx="86" cy="58" r="9"/>', '下 xuống + 来 về phía người nói: XUỐNG ĐÂY (người nói ở dưới).', '下 down + 来 toward the speaker: COME DOWN here (the speaker is below).'),
+  下去: W('<path d="M90 90H66V68H42V46H10M50 22L78 50M64 50H78V36"/><circle cx="24" cy="28" r="9"/>', '下 xuống + 去 rời xa người nói: XUỐNG ĐÓ (người nói ở trên).', '下 down + 去 away from the speaker: GO DOWN there (the speaker is above).'),
+  酒店: W('<path d="M16 90V26H84V90M8 90H92M42 90V66H58V90M28 40H38M62 40H72M28 56H38M62 56H72M30 26V10H70V26"/>', '酒 rượu + 店 cửa tiệm: ngày nay là KHÁCH SẠN.', '酒 wine + 店 shop: today it means a HOTEL.'),
+  间: P('<path d="M16 90V14H84V90M34 38H66V78H34ZM34 58H66"/>', '日 ánh sáng lọt giữa hai cánh cửa 门: khoảng ở giữa, một GIAN phòng.', '日 light between the leaves of a door 门: the space between, one ROOM.'),
+  床: P('<path d="M10 82V34M10 60H90V82M10 46H34V60M34 50H78Q90 50 90 60"/>', '广 mái nhà + 木 gỗ: đồ gỗ để ngủ dưới mái nhà, cái GIƯỜNG.', '广 a roof + 木 wood: the wooden thing you sleep on under a roof, a BED.', false),
+  拿: P('<path d="M50 8L20 32H80ZM38 44H62V56H38ZM22 72H78M50 62V92M30 82H70"/>', '合 khép lại + 手 bàn tay: khép tay lại là CẦM, lấy.', '合 to close + 手 a hand: close your hand on it, to HOLD, to take.', false),
+  打开: W('<path d="M14 46H86V88H14ZM14 46L26 18H92L86 46M50 58V74"/>', '打 đánh (tay 扌) + 开 mở: MỞ ra.', '打 to strike (hand 扌) + 开 open: to OPEN up.'),
+  回来: W('<path d="M80 26H40Q18 26 18 48Q18 70 40 70H66M52 56L66 70L52 84"/><circle cx="84" cy="70" r="9"/>', '回 quay về + 来 về phía người nói: QUAY LẠI ĐÂY.', '回 return + 来 toward the speaker: COME BACK here.'),
+  回去: W('<path d="M36 26H62Q84 26 84 48Q84 70 62 70H30M44 56L30 70L44 84"/><circle cx="20" cy="26" r="9"/>', '回 quay về + 去 rời xa người nói: ĐI VỀ chỗ cũ.', '回 return + 去 away from the speaker: GO BACK there.'),
+  起来: W('<path d="M12 90H88M34 90V56H56M50 48V10M36 24L50 10L64 24"/><circle cx="74" cy="44" r="10"/><path d="M74 54V90"/>', '起 đứng lên (走 đi + 己) + 来: ĐỨNG DẬY.', '起 to rise (走 walk + 己) + 来: to GET UP.'),
+  不好意思: W('<circle cx="50" cy="50" r="38"/><path d="M34 40H42M58 40H66M38 68Q50 60 62 68M22 54L30 60M70 60L78 54"/>', '不好 không ổn + 意思 ý: thấy NGẠI QUÁ, xin lỗi nhẹ nhàng.', '不好 not good + 意思 meaning: feeling awkward, EXCUSE ME.'),
+  帮忙: W('<path d="M26 44H74V84H26ZM40 44V34H60V44M26 62H8M74 62H92"/><circle cx="12" cy="36" r="8"/><circle cx="88" cy="36" r="8"/>', '帮 giúp + 忙 bận: giúp lúc người ta bận, GIÚP MỘT TAY.', '帮 help + 忙 busy: to help somebody busy, to LEND A HAND.'),
+  帮: P('<path d="M8 56L30 40L50 52L70 40L92 56M30 40V70M70 40V70M50 52V74"/>', '邦 (cho biết âm bāng) + 巾 tấm vải: buộc thêm một mảnh cho chắc, GIÚP.', '邦 for the sound bāng + 巾 a cloth: tie one more piece on, to HELP.', false),
+  位: P('<circle cx="50" cy="20" r="11"/><path d="M50 31V62M32 44H68M50 62L38 82M50 62L62 82M20 90H80"/>', '亻 người + 立 đứng: chỗ một người đứng, một VỊ (nói lịch sự).', '亻 a person + 立 to stand: where someone stands, a polite word for one PERSON.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -379,6 +399,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* Stage 24: the fire 灬 of 黑; 录 of 绿; the head 页 of 颜; 车 of 裤; 官 of 馆; 非 of 啡; 昔 of 错 */ 黑: [8, 9, 10, 11], 绿: [3, 4, 5, 6, 7, 8, 9, 10], 颜: [9, 10, 11, 12, 13, 14], 裤: [8, 9, 10, 11], 馆: [3, 4, 5, 6, 7, 8, 9, 10], 啡: [3, 4, 5, 6, 7, 8, 9, 10], 错: [5, 6, 7, 8, 9, 10, 11, 12],
+  /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

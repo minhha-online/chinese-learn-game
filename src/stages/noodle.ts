@@ -88,13 +88,13 @@ const hueGag = (need: [string, string], more: Record<string, Both>) => ([many, c
 };
 
 const ONE: Record<string, Step> = {
-  ya_intro: street(halves(tell({
-    who: 'villager', name: () => COOK, line: () => 'nd_my_noodle', next: 'ya_teach1', watch: LONG,
+  qa_intro: street(halves(tell({
+    who: 'villager', name: () => COOK, line: () => 'nd_my_noodle', next: 'qa_teach1', watch: LONG,
     enter: () => { fresh(); show('longnoodle', 0, -1.5, .8); show('swatches', .3, -4.2, .95); cook(-1.8, -2.5, { r: .4, mood: 'wave' }); an(1.7, -2.5, { r: -.4 }); it(2.9, -2.6, { r: -.4 }); place(4.8, .6); },
     text: () => V('Đến giờ ăn trưa, cả con phố tự trải ra! Bác đầu bếp kéo một sợi mì dài tới mức chạy xuyên qua chợ, và xe buýt tưởng đó là đường. Đầu sợi mì chui vào hàng vải mất rồi. Đi theo nó!', 'At lunchtime a whole street unrolls! A cook has pulled one noodle so long that it runs through the market, and the bus takes it for a road. Its end has slipped in among the cloth. Follow it!'),
   }))),
-  ya_teach1: street(teach({
-    who: 'sandy', next: 'ya_signs1',
+  qa_teach1: street(teach({
+    who: 'sandy', next: 'qa_signs1',
     list: [
       { ch: '白', word: '白色', say: V('白 trắng + 色 màu: 白色, vải trắng có bông tuyết!', '白 white + 色 colour: 白色, the white cloth has snowflakes!'), does: see('swatchwhite') },
       { ch: '黑', word: '黑色', only: PARTS.黑, say: V('Khói bám đen trên bếp lửa 灬: 黑色, vải đen có trăng sao! Viết phần lửa.', 'Soot above a fire 灬: 黑色, the black cloth has moon and stars! Write the fire.'), does: see('swatchblack') },
@@ -103,8 +103,8 @@ const ONE: Record<string, Step> = {
     ],
     after: V('白色 trắng, 黑色 đen, 红色 đỏ, 绿色 xanh lá!', '白色 white, 黑色 black, 红色 red, 绿色 green!'),
   })),
-  ya_signs1: street(impostor({
-    who: 'sandy', words: ['白色', '黑色', '红色', '绿色'], next: 'ya_hear1',
+  qa_signs1: street(impostor({
+    who: 'sandy', words: ['白色', '黑色', '红色', '绿色'], next: 'qa_hear1',
     say: V('Sợi mì làm rơi mấy tấm nhãn vải. Một nhãn treo nhầm. Nhãn nào?', 'The noodle knocked the labels off the cloth. One hangs in the wrong place. Which one?'),
     after: V('Nhãn đúng hết! Bà thợ may có việc nhờ bạn.', 'All labels are right! The tailor needs you.'),
     rounds: [
@@ -120,14 +120,14 @@ const ONE: Record<string, Step> = {
       ] },
     ],
   })),
-  ya_hear1: street(fourByEar({
-    row: CLOTHS, calls: CLOTH_CALLS, next: 'ya_cloth', name: TAILOR, stand: () => tailor(0, -2.6, { mood: 'wave' }),
+  qa_hear1: street(fourByEar({
+    row: CLOTHS, calls: CLOTH_CALLS, next: 'qa_cloth', name: TAILOR, stand: () => tailor(0, -2.6, { mood: 'wave' }),
     label: V('Nghe bà thợ may', 'Listen to the tailor'), button: V('Hình này', 'This picture'), next1: V('Đúng rồi! Nghe bà nói tiếp.', 'Right! Listen to her again.'),
     say: V('Bà thợ may nói về màu nào? Nghe rồi đi tới đúng hình!', 'Which colour does the tailor talk about? Listen, and go to the right picture!'),
     after: V('Tai bạn nghe ra cả màu sắc!', 'You can hear colours!'),
   })),
-  ya_cloth: street(assign({
-    who: 'villager', name: V('Phiếu của khách', 'A customer’s note'), label: V('Đọc rồi lấy vải', 'Read and take the cloth'), words: ['白色', '红色', '绿色'], next: 'ya_ink1', spots: SHELF,
+  qa_cloth: street(assign({
+    who: 'villager', name: V('Phiếu của khách', 'A customer’s note'), label: V('Đọc rồi lấy vải', 'Read and take the cloth'), words: ['白色', '红色', '绿色'], next: 'qa_ink1', spots: SHELF,
     say: V('Khách viết ra giấy. Đọc xem họ muốn màu nào, rồi tới tấm vải ấy.', 'The customers wrote it down. Read which colour they want, then go to that cloth.'),
     after: V('Ai cũng có vải ưng ý! Mà sợi mì vẫn chạy tiếp...', 'Everybody has the right cloth! And the noodle runs on...'),
     wishes: [
@@ -136,8 +136,8 @@ const ONE: Record<string, Step> = {
       { line: 'nd_where_green', words: ['绿色'], need: 'green', meant: V('Phiếu hỏi 绿色的在哪儿: cái màu XANH LÁ ở đâu.', 'The note asks 绿色的在哪儿: where the GREEN one is.'), win: () => put('ba', FROM[0], .9, { mood: 'cheer' }), said: V('', '') },
     ],
   })),
-  ya_ink1: street(mend({
-    who: 'tripitaka', words: ['白色', '黑色', '红色', '绿色'], trace: true, hide: true, next: 'ya_teach2',
+  qa_ink1: street(mend({
+    who: 'tripitaka', words: ['白色', '黑色', '红色', '绿色'], trace: true, hide: true, next: 'qa_teach2',
     get only() { return { 黑: PARTS.黑, 绿: PARTS.绿, ...gaps({ 白: [2, 3, 4], 色: [2, 3, 4, 5], 红: [3, 4, 5] }) }; },
     holes: [
       { hz: '白色', at: [0, 1], caption: V('màu trắng', 'white'), line: lineOf('nd_like_white') },
@@ -153,8 +153,8 @@ const ONE: Record<string, Step> = {
     ][i],
     after: V('Nhãn vải lại rõ ràng! Sợi mì chui vào tiệm quần kìa.', 'The labels can be read again! And there goes the noodle, into the trousers.'),
   })),
-  ya_teach2: street(teach({
-    who: 'tripitaka', next: 'ya_signs2',
+  qa_teach2: street(teach({
+    who: 'tripitaka', next: 'qa_signs2',
     list: [
       { ch: '颜', word: '颜色', only: PARTS.颜, say: V('Trắng, đen, đỏ, xanh đều là 颜色, MÀU SẮC. Viết phần đầu người 页!', 'White, black, red, green: each is a 颜色, a COLOUR. Write the head 页!'), does: see('palette') },
       { ch: '商', word: '商场', only: PARTS.商, say: V('商 buôn bán + 场 khoảng rộng: 商场, TRUNG TÂM THƯƠNG MẠI! Viết cái miệng 口 rao hàng.', '商 trade + 场 a big place: 商场, a MALL! Write the mouth 口 that calls the customers.'), does: see('mallfront') },
@@ -163,8 +163,8 @@ const ONE: Record<string, Step> = {
     ],
     after: V('颜色 màu sắc, 商场 trung tâm thương mại, 裤子 quần, 条 đếm đồ dài!', '颜色 a colour, 商场 a mall, 裤子 trousers, 条 counts long things!'),
   })),
-  ya_signs2: street(impostor({
-    who: 'sandy', words: ['颜色', '商场', '裤子', '条'], next: 'ya_hear2',
+  qa_signs2: street(impostor({
+    who: 'sandy', words: ['颜色', '商场', '裤子', '条'], next: 'qa_hear2',
     say: V('Ba tấm biển trong tiệm. Đọc và đếm cho kỹ: biển nào sai?', 'Three signs in the shop. Read them, and count: which one is wrong?'),
     after: V('Đếm đúng, đọc đúng! Giờ nghe khách nói.', 'Well read and well counted! Now hear the customers.'),
     rounds: [
@@ -180,14 +180,14 @@ const ONE: Record<string, Step> = {
       ] },
     ],
   })),
-  ya_hear2: street(fourByEar({
-    row: SHOPS, calls: SHOP_CALLS, next: 'ya_say', name: GUEST, stand: () => put('ba', 0, -2.6, { mood: 'wave' }),
+  qa_hear2: street(fourByEar({
+    row: SHOPS, calls: SHOP_CALLS, next: 'qa_say', name: GUEST, stand: () => put('ba', 0, -2.6, { mood: 'wave' }),
     label: V('Nghe khách rồi chọn hình', 'Listen to the customer'), button: V('Hình này', 'This picture'), next1: V('Đúng rồi! Nghe khách nói tiếp.', 'Right! Listen to the customer again.'),
     say: V('Khách nói hay hỏi về cái gì? Đi tới đúng hình!', 'What does the customer talk or ask about? Go to the right picture!'),
     after: V('Nghe ra cả đồ lẫn số!', 'You heard the thing and the number!'),
   })),
-  ya_say: street(errands(host, {
-    who: 'wukong', words: ['条', '裤子', '黑色', '绿色'], whole: true, next: 'ya_ink2',
+  qa_say: street(errands(host, {
+    who: 'wukong', words: ['条', '裤子', '黑色', '绿色'], whole: true, next: 'qa_ink2',
     after: V('Bà thợ may giũ chiếc quần xanh... và đầu sợi mì rơi ra khỏi ống quần!', 'The tailor shakes out the green trousers... and the end of the noodle drops from a trouser leg!'),
     rounds: [
       { slots: [['我要', '我不要'], ['两条', '一条'], ['裤子', '衣服']], want: ['我要', '两条', '裤子'], about: ['条', '条', '裤子'], line: lineOf('nd_two_pants'), does: pantsAct, gag: pantsGag, say: V('Một chiếc cho bạn, một chiếc cho An An. Nói: TÔI MUỐN HAI CHIẾC QUẦN!', 'One pair for you, one for An. Say: I WANT TWO PAIRS OF TROUSERS!'), said: V('Đúng rồi! Giờ vải cất đi, bạn tự nhớ màu nhé.', 'Right! Now the cloth is put away: remember the colours yourself.') },
@@ -195,8 +195,8 @@ const ONE: Record<string, Step> = {
       { slots: [['我要一条', '我要两条'], ['绿色的', '红色的'], ['裤子', '衣服']], want: ['我要一条', '绿色的', '裤子'], about: ['条', '绿色', '裤子'], line: lineOf('nd_one_green'), does: hueAct, gag: hueGag(['我要一条', '绿色的'], { 衣服: V('trong áo chẳng có sợi mì nào. Nó nằm trong ống quần: 裤子!', 'no noodle in a coat. It hides in a trouser leg: 裤子!') }), say: V('Có gì ngọ nguậy trong ống quần xanh! TÔI MUỐN MỘT CHIẾC QUẦN MÀU XANH LÁ!', 'Something moves inside the green trouser leg! I WANT ONE PAIR OF GREEN TROUSERS!') },
     ],
   })),
-  ya_ink2: street(mend({
-    who: 'tripitaka', words: ['颜色', '商场', '裤子', '条'], hide: true, next: 'ya_pig',
+  qa_ink2: street(mend({
+    who: 'tripitaka', words: ['颜色', '商场', '裤子', '条'], hide: true, next: 'qa_pig',
     get only() { return { 颜: PARTS.颜, 商: PARTS.商, 裤: PARTS.裤, ...gaps({ 场: [3, 4, 5], 条: [3, 4, 5, 6] }) }; },
     holes: [
       { hz: '什么颜色', at: 2, caption: V('màu gì', 'which colour'), line: lineOf('nd_what_colour') },
@@ -212,8 +212,8 @@ const ONE: Record<string, Step> = {
     ][i],
     after: V('Sổ sách đâu vào đấy!', 'The book is in order!'),
   })),
-  ya_pig: street(readable(lies({
-    words: ['白色', '条', '裤子', '黑色'], next: 'ya_end',
+  qa_pig: street(readable(lies({
+    words: ['白色', '条', '裤子', '黑色'], next: 'qa_end',
     say: V('Bát Giới trông hàng giúp bà thợ may. Khớp hình = 对, không khớp = 不对!', 'Pigsy minds the tailor’s shop. It fits = 对, it does not = 不对!'),
     after: V('Bán hàng thế là xong! Bát Giới chỉ mải nhìn sợi mì.', 'Shop closed! Pigsy only had eyes for the noodle.'),
     rounds: [
@@ -223,8 +223,8 @@ const ONE: Record<string, Step> = {
       { line: lineOf('nd_is_black'), honest: false, words: ['黑色'], no: V('Vải có chiếc lá là vải xanh: 绿色, không phải 黑色!', 'The cloth with leaves is green: 绿色, not 黑色!'), scene: () => show('swatchgreen', 1.4, .1, 1) },
     ],
   }))),
-  ya_end: street({
-    who: 'wukong', read: true, apart: true, next: 'yb_intro', watch: () => END_VIEW, card: () => wonCard(NOODLE_A, g),
+  qa_end: street({
+    who: 'wukong', read: true, apart: true, next: 'qb_intro', watch: () => END_VIEW, card: () => wonCard(NOODLE_A, g),
     enter: () => { show('noodleend', .1, -1.9, 1); show('pantsonegreen', .1, -3.7, 1); cook(-1.7, -2.5, { r: .4, mood: 'cheer' }); tailor(1.6, -2.6, { r: -.4, mood: 'cheer' }); an(2.9, -2.4, { r: -.4, mood: 'cheer' }); place(4.8, .4); tomorrow(...NOODLE_A); sfx.win(); },
     say: V('Sợi mì thoát khỏi hàng vải rồi! Nghỉ ở làng, hay lần theo nó tới ô cửa quán ăn?', 'The noodle is free of the cloth! Rest in the village, or follow it to the restaurant window?'),
   }),
@@ -285,13 +285,13 @@ const milkGag = ([like, what]: string[]): Both => {
 };
 
 const TWO: Record<string, Step> = {
-  yb_intro: street(halves(tell({
-    who: 'villager', name: () => AN, line: () => 'nd_where_eatery', next: 'yb_teach1', watch: LONG,
+  qb_intro: street(halves(tell({
+    who: 'villager', name: () => AN, line: () => 'nd_where_eatery', next: 'qb_teach1', watch: LONG,
     enter: () => { fresh(); show('hatch', -.2, -4.6, 1.15); show('noodleend', .2, -1.9, .9); cook(-1.8, -2.6, { r: .4, mood: 'wave' }); an(1.7, -2.5, { r: -.4, mood: 'wave' }); it(2.9, -2.6, { r: -.4 }); place(4.8, .6); },
     text: () => V('Sợi mì dẫn thẳng tới ô cửa của quán ăn. Hàng tuần nay, bác đầu bếp chỉ kịp hét hai chữ đầu là xe buýt đã chạy mất. Hôm nay xe dừng hẳn lại. Không ai phải vội!', 'The noodle leads straight to a restaurant window. For weeks the cook could only shout two words before the bus was gone. Today the bus stands still. Nobody has to hurry!'),
   }))),
-  yb_teach1: street(teach({
-    who: 'sandy', next: 'yb_signs1',
+  qb_teach1: street(teach({
+    who: 'sandy', next: 'qb_signs1',
     list: [
       { ch: '馆', word: '饭馆', only: PARTS.馆, say: V('饭 cơm + 馆 nhà tiếp khách: 饭馆, QUÁN ĂN! Viết phần 官.', '饭 meals + 馆 a house for guests: 饭馆, a RESTAURANT! Write the 官 part.'), does: see('noodleshop') },
       { ch: '肉', word: '肉', say: V('Miếng thịt với những thớ ở trong: 肉, THỊT!', 'A cut of meat with the lines inside: 肉, MEAT!'), does: see('meat', 1.1) },
@@ -299,8 +299,8 @@ const TWO: Record<string, Step> = {
     ],
     after: V('饭馆 quán ăn, 肉 thịt, 鱼 cá!', '饭馆 a restaurant, 肉 meat, 鱼 fish!'),
   })),
-  yb_signs1: street(impostor({
-    who: 'sandy', words: ['饭馆', '肉', '鱼'], next: 'yb_hear1',
+  qb_signs1: street(impostor({
+    who: 'sandy', words: ['饭馆', '肉', '鱼'], next: 'qb_hear1',
     say: V('Hơi nước làm bay mấy tấm thực đơn. Tấm nào dán nhầm?', 'The steam blew the menu cards about. Which one is in the wrong place?'),
     after: V('Thực đơn chuẩn rồi! Khách bắt đầu nói.', 'The menu is right! And the customers begin to talk.'),
     rounds: [
@@ -316,14 +316,14 @@ const TWO: Record<string, Step> = {
       ] },
     ],
   })),
-  yb_hear1: street(fourByEar({
-    row: DISHES, calls: DISH_CALLS, next: 'yb_ink1', name: GUEST, stand: () => put('ma', 0, -2.6, { mood: 'wave' }),
+  qb_hear1: street(fourByEar({
+    row: DISHES, calls: DISH_CALLS, next: 'qb_ink1', name: GUEST, stand: () => put('ma', 0, -2.6, { mood: 'wave' }),
     label: V('Nghe khách rồi chọn hình', 'Listen to the customer'), button: V('Hình này', 'This picture'), next1: V('Đúng rồi! Nghe khách nói tiếp.', 'Right! Listen to the customer again.'),
     say: V('Khách hỏi đường, từ chối, hay gọi món? Đi tới đúng hình!', 'Is the customer asking the way, saying no, or ordering? Go to the right picture!'),
     after: V('Ăn gì, không ăn gì, bạn nghe ra hết!', 'What they eat and what they don’t: you heard it all!'),
   })),
-  yb_ink1: street(mend({
-    who: 'tripitaka', words: ['饭馆', '肉', '鱼'], trace: true, hide: true, next: 'yb_teach2',
+  qb_ink1: street(mend({
+    who: 'tripitaka', words: ['饭馆', '肉', '鱼'], trace: true, hide: true, next: 'qb_teach2',
     get only() { return { 馆: PARTS.馆, ...gaps({ 肉: [2, 3, 4, 5], 鱼: [3, 4, 5, 6, 7], 饭: [3, 4, 5, 6] }) }; },
     holes: [
       { hz: '饭馆', at: [0, 1], caption: V('quán ăn', 'restaurant'), line: lineOf('nd_where_eatery') },
@@ -337,8 +337,8 @@ const TWO: Record<string, Step> = {
     ][i],
     after: V('Biển sáng bóng! Giờ tới đồ uống.', 'A shining sign! Now for the drinks.'),
   })),
-  yb_teach2: street(teach({
-    who: 'tripitaka', next: 'yb_signs2',
+  qb_teach2: street(teach({
+    who: 'tripitaka', next: 'qb_signs2',
     list: [
       { ch: '茶', word: '红茶', say: V('红 đỏ + 茶 trà: 红茶, HỒNG TRÀ. Tách trắng, túi trà đỏ!', '红 red + 茶 tea: 红茶, which English calls BLACK TEA. A white cup with a red tag!'), does: see('redtea', 1.1) },
       { ch: '绿', word: '绿茶', only: PARTS.绿, say: V('绿 xanh + 茶 trà: 绿茶, TRÀ XANH, có lá ở trên!', '绿 green + 茶 tea: 绿茶, GREEN TEA, with leaves on top!'), does: see('greentea', 1.1) },
@@ -347,8 +347,8 @@ const TWO: Record<string, Step> = {
     ],
     after: V('红茶 hồng trà, 绿茶 trà xanh, 咖啡 cà phê, 奶茶 trà sữa!', '红茶 black tea, 绿茶 green tea, 咖啡 coffee, 奶茶 milk tea!'),
   })),
-  yb_signs2: street(impostor({
-    who: 'sandy', words: ['红茶', '绿茶', '咖啡', '奶茶'], next: 'yb_hear2',
+  qb_signs2: street(impostor({
+    who: 'sandy', words: ['红茶', '绿茶', '咖啡', '奶茶'], next: 'qb_hear2',
     say: V('Nhãn cốc bị hơi nóng làm bong. Cốc nào mang nhầm nhãn?', 'The steam loosened the labels on the cups. Which cup has the wrong one?'),
     after: V('Nhãn đúng cả! Giờ nghe khách gọi đồ uống.', 'All labels are right! Now hear what they want to drink.'),
     rounds: [
@@ -364,14 +364,14 @@ const TWO: Record<string, Step> = {
       ] },
     ],
   })),
-  yb_hear2: street(fourByEar({
-    row: DRINKS, calls: DRINK_CALLS, next: 'yb_say', name: GUEST, stand: () => put('jie', 0, -2.6, { mood: 'wave' }),
+  qb_hear2: street(fourByEar({
+    row: DRINKS, calls: DRINK_CALLS, next: 'qb_say', name: GUEST, stand: () => put('jie', 0, -2.6, { mood: 'wave' }),
     label: V('Nghe rồi chọn đồ uống', 'Listen and choose the drink'), button: V('Cốc này', 'This cup'), next1: V('Đúng cốc rồi! Nghe tiếp nhé.', 'The right cup! Listen again.'),
     say: V('Nghe cả câu: khách nói tới đồ uống nào? Xe không chạy đâu, cứ từ từ!', 'Hear the whole sentence: which drink is it? The bus is waiting, take your time!'),
     after: V('Bốn cốc, không cốc nào nhầm!', 'Four cups, and not one mistake!'),
   })),
-  yb_say: street(errands(host, {
-    who: 'wukong', words: ['肉', '红茶', '奶茶'], whole: true, next: 'yb_ink2',
+  qb_say: street(errands(host, {
+    who: 'wukong', words: ['肉', '红茶', '奶茶'], whole: true, next: 'qb_ink2',
     after: V('Bát Giới bưng ra đúng MỘT cốc trà sữa. Lần đầu tiên!', 'Pigsy brings exactly ONE cup of milk tea. For the first time ever!'),
     rounds: [
       { slots: [['我', '你'], ['不吃', '想吃'], ['肉', '鱼']], want: ['我', '不吃', '肉'], about: ['肉', '肉', '肉'], line: lineOf('nd_no_meat'), does: eatAct, gag: eatGag, say: V('Bác đầu bếp sắp múc một núi thịt. Nói: TÔI KHÔNG ĂN THỊT!', 'The cook is about to serve a mountain of meat. Say: I DO NOT EAT MEAT!'), said: V('Đĩa thịt được cất đi. Giờ gọi đồ uống.', 'The meat goes away. Now order a drink.') },
@@ -379,8 +379,8 @@ const TWO: Record<string, Step> = {
       { slots: [['我喜欢', '我不喜欢'], ['奶茶', '牛奶和茶']], want: ['我喜欢', '奶茶'], about: ['奶茶', '奶茶'], line: lineOf('nd_like_milktea'), does: milkAct, gag: milkGag, say: V('Lần này Bát Giới bưng. Nói hộ An An: TÔI THÍCH TRÀ SỮA!', 'Pigsy is the waiter now. Say it for An: I LIKE MILK TEA!') },
     ],
   })),
-  yb_ink2: street(mend({
-    who: 'tripitaka', words: ['红茶', '绿茶', '咖啡', '奶茶'], hide: true, next: 'yb_tray',
+  qb_ink2: street(mend({
+    who: 'tripitaka', words: ['红茶', '绿茶', '咖啡', '奶茶'], hide: true, next: 'qb_tray',
     get only() { return { 绿: PARTS.绿, 啡: PARTS.啡, ...gaps({ 红: [3, 4, 5], 茶: [5, 6, 7, 8], 咖: [3, 4, 5, 6, 7], 奶: [3, 4] }) }; },
     holes: [
       { hz: '喝红茶', at: [1, 2], caption: V('uống hồng trà', 'drink black tea'), line: lineOf('nd_drink_red') },
@@ -396,8 +396,8 @@ const TWO: Record<string, Step> = {
     ][i],
     after: V('Phiếu nào cũng đọc được! Giờ bưng khay ra.', 'Every slip can be read! Now serve the trays.'),
   })),
-  yb_tray: street(assign({
-    who: 'villager', name: V('Phiếu gọi món', 'The order slip'), label: V('Đọc rồi đưa đúng khay', 'Read and serve the tray'), words: ['肉', '鱼', '绿茶', '咖啡', '奶茶'], next: 'yb_pig', spots: TRAYS,
+  qb_tray: street(assign({
+    who: 'villager', name: V('Phiếu gọi món', 'The order slip'), label: V('Đọc rồi đưa đúng khay', 'Read and serve the tray'), words: ['肉', '鱼', '绿茶', '咖啡', '奶茶'], next: 'qb_pig', spots: TRAYS,
     // The window shuts after the first order, and only then does the customer change it.
     stand: r => { show(r ? 'hatchshut' : 'hatch', 0, -4.4, 1); cook(0, -2.9, { mood: r ? undefined : 'wave' }); },
     say: V('Đọc cả món ăn lẫn đồ uống, rồi tới đúng khay.', 'Read both the dish and the drink, then go to the right tray.'),
@@ -408,8 +408,8 @@ const TWO: Record<string, Step> = {
       { line: 'nd_meat_milktea', words: ['肉', '奶茶'], need: 'meatmilk', meant: V('Phiếu viết 肉和奶茶: THỊT và TRÀ SỮA.', 'The slip says 肉和奶茶: MEAT and MILK TEA.'), win: () => put('ba', FROM[3], .95, { mood: 'cheer' }), said: V('', '') },
     ],
   })),
-  yb_pig: street(readable(lies({
-    words: ['鱼', '咖啡', '奶茶'], next: 'yb_out',
+  qb_pig: street(readable(lies({
+    words: ['鱼', '咖啡', '奶茶'], next: 'qb_out',
     say: V('Bát Giới nếm thử từng món rồi gọi tên. Khớp hình = 对, không khớp = 不对!', 'Pigsy tastes everything and names it. It fits = 对, it does not = 不对!'),
     after: V('Nếm xong thì chẳng còn gì trên đĩa...', 'When he has tasted it all, the plates are empty...'),
     rounds: [
@@ -419,13 +419,13 @@ const TWO: Record<string, Step> = {
       { line: lineOf('nd_is_coffee'), honest: true, words: ['咖啡'], no: V('Cốc đậm, có hạt cà phê: 咖啡 là thật!', 'A dark mug with coffee beans: 咖啡 is true!'), scene: () => show('coffee', 1.4, .1, 1.1) },
     ],
   }))),
-  yb_out: street(halves(tell({
-    who: 'villager', name: () => AN, line: () => 'nd_thanks_tea', next: 'yb_end', watch: LONG,
+  qb_out: street(halves(tell({
+    who: 'villager', name: () => AN, line: () => 'nd_thanks_tea', next: 'qb_end', watch: LONG,
     enter: () => { show('hatch', -.2, -4.6, 1.15); show('milktea', .1, -2.2, .9); cook(-1.8, -2.6, { r: .4, mood: 'cheer' }); an(1.7, -2.5, { r: -.4, mood: 'cheer' }); it(2.9, -2.6, { r: -.4 }); place(4.8, .6); },
     text: () => V('Bác đầu bếp chuyền đồ uống qua cửa sổ. Lần đầu tiên có người ở lại đủ lâu để nói cảm ơn!', 'The cook passes the drinks through the window. For the first time somebody stays long enough to say thank you!'),
   }))),
-  yb_end: street({
-    who: 'wukong', read: true, apart: true, next: 'yc_intro', watch: () => END_VIEW, card: () => wonCard(NOODLE_B, g),
+  qb_end: street({
+    who: 'wukong', read: true, apart: true, next: 'qc_intro', watch: () => END_VIEW, card: () => wonCard(NOODLE_B, g),
     enter: () => { show('hatch', -.2, -4.6, 1.15); show('coffee', -.5, -2.1, .85); show('milktea', .7, -2.1, .85); cook(-1.8, -2.6, { r: .4, mood: 'cheer' }); an(1.8, -2.5, { r: -.4, mood: 'cheer' }); it(2.9, -2.5, { r: -.4 }); place(4.8, .4); tomorrow(...NOODLE_B); sfx.win(); },
     say: V('Đồ uống ra đủ cả rồi! Nghỉ ở làng, hay ở lại nghe trọn câu hỏi của bác đầu bếp?', 'Every drink is served! Rest in the village, or stay and hear the cook’s whole question at last?'),
   }),
@@ -493,21 +493,21 @@ const praiseGag = ([where, how]: string[]): Both => {
 };
 
 const THREE: Record<string, Step> = {
-  yc_intro: street(halves(tell({
-    who: 'villager', name: () => COOK, line: () => 'nd_noodle_or_rice', next: 'yc_teach1', watch: LONG,
+  qc_intro: street(halves(tell({
+    who: 'villager', name: () => COOK, line: () => 'nd_noodle_or_rice', next: 'qc_teach1', watch: LONG,
     enter: () => { fresh(); show('hatch', -.2, -4.6, 1.15); show('eitheror', .1, -2.3, .85); cook(-1.8, -2.5, { r: .4, mood: 'wave' }); an(1.9, -2.5, { r: -.4 }); it(3, -2.5, { r: -.4 }); place(4.8, .6); },
     text: () => V('Bao tuần nay người ta chỉ nghe thấy 您要... rồi xe chạy mất. Hôm nay bác đầu bếp nói được trọn câu. Bác đợi câu trả lời của bạn!', 'For weeks people only heard 您要... and the bus was gone. Today the cook gets to the end of his question. And he waits for your answer!'),
   }))),
-  yc_teach1: street(teach({
-    who: 'sandy', next: 'yc_pick',
+  qc_teach1: street(teach({
+    who: 'sandy', next: 'qc_pick',
     list: [
       { ch: '面', word: '面', only: PARTS.面, say: V('面 bạn đã gặp trong 上面. Ở quán ăn, 面 là MÌ!', 'You met 面 in 上面. In a restaurant, 面 is NOODLES!'), does: see('noodles', 1.1) },
       { ch: '还', word: '还是', say: V('Cái này HAY cái kia? Đặt 还是 ở giữa: 面还是米饭?', 'This one OR that one? Put 还是 between them: 面还是米饭?'), does: see('eitheror', 1.1) },
     ],
     after: V('面 mì, 还是 hay là. Giờ trả lời bác đầu bếp nào!', '面 noodles, 还是 or. Now give the cook your answer!'),
   })),
-  yc_pick: street({
-    who: 'villager', name: () => q.done ? V('Bạn', 'You') : COOK, line: lineOf('nd_noodle_or_rice'), talk: true, max: 3, apart: true, next: 'yc_reply', at: () => me, watch: () => ({ ...WIDE, y: 2.1, d: 12.6, pitch: .2, tall: { y: 1.4, d: 21.5 } }),
+  qc_pick: street({
+    who: 'villager', name: () => q.done ? V('Bạn', 'You') : COOK, line: lineOf('nd_noodle_or_rice'), talk: true, max: 3, apart: true, next: 'qc_reply', at: () => me, watch: () => ({ ...WIDE, y: 2.1, d: 12.6, pitch: .2, tall: { y: 1.4, d: 21.5 } }),
     enter: () => {
       cook(-4.9, .2, { r: .4, mood: 'wave' }); an(4.9, .2, { r: -.4 }); place(0, 5); q.look = 0; TASTE.forEach((m, i) => putBoard(i, { hz: m.hz }, (i - 1) * 3.1, -.4, (i - 1) * 3.1, 9)); later(.6, () => say(lineOf('nd_noodle_or_rice')));
       q.note = { text: V('Bác đầu bếp hỏi BẠN: mì hay cơm? Thích gì nói nấy. Câu nào cũng đúng.', 'The cook asks YOU: noodles or rice? Say what you like. Every answer is right.'), x: me.x, z: me.z, reach: 99 };
@@ -515,14 +515,14 @@ const THREE: Record<string, Step> = {
     go: () => TASTE.map((m, i): Target => ({ x: (i - 1) * 3.1, z: .7, reach: 1.25, y: 3.8, id: m.id, button: V('Tôi muốn món này', 'This is what I want'), act: () => { taste = m; clearCloth(); clearProps(); show(m.what, 0, .2, 1.2); cook(-1.9, .2, { r: .4, mood: 'cheer' }); an(1.9, .2, { r: -.4, mood: 'cheer' }); solved(lineOf(m.line)); } })),
     get after() { return taste.back; },
   }),
-  yc_reply: street(fourByEar({
-    row: POTS, calls: POT_CALLS, next: 'yc_ink1', name: GUEST, stand: () => put('ma', 0, -2.6, { mood: 'wave' }),
+  qc_reply: street(fourByEar({
+    row: POTS, calls: POT_CALLS, next: 'qc_ink1', name: GUEST, stand: () => put('ma', 0, -2.6, { mood: 'wave' }),
     label: V('Nghe câu trả lời', 'Listen to the answer'), button: V('Món này', 'This dish'), next1: V('Đúng món rồi! Khách tiếp theo.', 'The right dish! Next customer.'),
     say: V('Khách nhắc lại câu hỏi rồi trả lời. Họ CHỌN món nào?', 'The customer repeats the question and then answers. Which dish do they CHOOSE?'),
     after: V('Nghe tới cuối câu mới biết: giỏi lắm!', 'You have to listen to the very end: well done!'),
   })),
-  yc_ink1: street(mend({
-    who: 'tripitaka', words: ['还是', '面'], trace: true, hide: true, next: 'yc_teach2',
+  qc_ink1: street(mend({
+    who: 'tripitaka', words: ['还是', '面'], trace: true, hide: true, next: 'qc_teach2',
     get only() { return { 面: PARTS.面, ...gaps({ 还: [3, 4, 5, 6], 是: [4, 5, 6, 7, 8] }) }; },
     holes: [
       { hz: '想吃面', at: 2, caption: V('muốn ăn mì', 'would like noodles'), line: lineOf('nd_want_noodles') },
@@ -534,8 +534,8 @@ const THREE: Record<string, Step> = {
     ][i],
     after: V('Bảng rõ rồi! Giờ chuẩn bị bát mì đặc biệt.', 'The board is clear! Now for one very special bowl.'),
   })),
-  yc_teach2: street(teach({
-    who: 'tripitaka', next: 'yc_signs',
+  qc_teach2: street(teach({
+    who: 'tripitaka', next: 'qc_signs',
     list: [
       { ch: '长', word: '长', say: V('Ngày xưa là hình mái tóc bay: 长, DÀI! Con đường, sợi mì, chiếc quần đều có thể 长.', 'Once a picture of flowing hair: 长, LONG! A road, a noodle or trousers can be 长.'), does: see('endlessroad') },
       { ch: '花', word: '花', say: V('艹 cỏ cây + 化 (cho biết âm): 花, bông HOA!', '艹 plants + 化 for the sound: 花, a FLOWER!'), does: see('flowertable', 1.1) },
@@ -543,8 +543,8 @@ const THREE: Record<string, Step> = {
     ],
     after: V('长 dài, 花 hoa, 不错 khá lắm!', '长 long, 花 a flower, 不错 pretty good!'),
   })),
-  yc_signs: street(impostor({
-    who: 'sandy', words: ['面', '长', '花', '还是', '不错'], next: 'yc_hear',
+  qc_signs: street(impostor({
+    who: 'sandy', words: ['面', '长', '花', '还是', '不错'], next: 'qc_hear',
     say: V('Bác đầu bếp dán giấy nhớ khắp bếp, một tờ dán nhầm. Tờ nào?', 'The cook sticks notes all over his kitchen, and one is in the wrong place. Which one?'),
     after: V('Bếp gọn gàng rồi! Nghe mọi người nói chuyện nào.', 'A tidy kitchen! Now hear what people are saying.'),
     rounds: [
@@ -560,14 +560,14 @@ const THREE: Record<string, Step> = {
       ] },
     ],
   })),
-  yc_hear: street(fourByEar({
-    row: VIEWS, calls: VIEW_CALLS, next: 'yc_say', name: AN, stand: () => {},
+  qc_hear: street(fourByEar({
+    row: VIEWS, calls: VIEW_CALLS, next: 'qc_say', name: AN, stand: () => {},
     label: V('Nghe An An kể', 'Listen to An'), button: V('Hình này', 'This picture'), next1: V('Đúng rồi! Nghe tiếp nhé.', 'Right! Listen again.'),
     say: V('Hỏi, tả hay khen? Nghe An An rồi đi tới đúng hình!', 'A question, a description or praise? Listen to An, and go to the right picture!'),
     after: V('An An nói gì bạn cũng hiểu!', 'You understand everything An says!'),
   })),
-  yc_say: street(errands(host, {
-    who: 'wukong', words: ['还是', '面', '花', '不错', '饭馆'], whole: true, next: 'yc_ink2',
+  qc_say: street(errands(host, {
+    who: 'wukong', words: ['还是', '面', '花', '不错', '饭馆'], whole: true, next: 'qc_ink2',
     after: V('Bác đầu bếp đỏ mặt vì được khen. Bác lấy chiếc bát đẹp nhất ra!', 'The cook blushes at the praise. He takes out his finest bowl!'),
     rounds: [
       { slots: [['您要面', '您要花'], ['还是', '和'], ['米饭', '花']], want: ['您要面', '还是', '米饭'], about: ['面', '还是', '花'], line: lineOf('nd_noodle_or_rice'), does: orAct, gag: orGag, say: V('Đổi vai: giờ BẠN là đầu bếp! Hỏi khách: BÁC MUỐN MÌ HAY CƠM?', 'Now YOU are the cook! Ask the customer: WOULD YOU LIKE NOODLES OR RICE?'), said: V('Khách gật gù chọn món! Giờ bày bàn cho đẹp.', 'The customer nods and chooses! Now make the table pretty.') },
@@ -575,8 +575,8 @@ const THREE: Record<string, Step> = {
       { slots: [['这家饭馆', '这家商场'], ['不错', '很长']], want: ['这家饭馆', '不错'], about: ['饭馆', '不错'], line: lineOf('nd_not_bad'), does: praiseAct, gag: praiseGag, say: V('Khen bác đầu bếp: QUÁN ĂN NÀY KHÁ LẮM!', 'Praise the cook: THIS RESTAURANT IS PRETTY GOOD!') },
     ],
   })),
-  yc_ink2: street(mend({
-    who: 'tripitaka', words: ['长', '花', '不错'], hide: true, next: 'yc_bowl',
+  qc_ink2: street(mend({
+    who: 'tripitaka', words: ['长', '花', '不错'], hide: true, next: 'qc_bowl',
     get only() { return { 错: PARTS.错, ...gaps({ 长: [2, 3], 花: [3, 4, 5, 6] }) }; },
     holes: [
       { hz: '很长', at: 1, caption: V('rất dài', 'very long'), line: lineOf('nd_noodle_long') },
@@ -590,8 +590,8 @@ const THREE: Record<string, Step> = {
     ][i],
     after: V('Phiếu viết xong rồi! Bưng bát ra thôi.', 'The slip is written! Time to serve the bowl.'),
   })),
-  yc_bowl: street(assign({
-    who: 'villager', name: V('Phiếu dài thật dài', 'The very long slip'), label: V('Đọc rồi bưng đúng bát', 'Read and serve the bowl'), words: ['长', '面', '花'], next: 'yc_pig', spots: BOWLS,
+  qc_bowl: street(assign({
+    who: 'villager', name: V('Phiếu dài thật dài', 'The very long slip'), label: V('Đọc rồi bưng đúng bát', 'Read and serve the bowl'), words: ['长', '面', '花'], next: 'qc_pig', spots: BOWLS,
     say: V('Đọc phiếu: mì hay cơm, dài hay không, hoa màu gì? Rồi tới đúng bát.', 'Read the slip: noodles or rice, long or not, which flower? Then go to the right bowl.'),
     after: V('Bát nào cũng tới đúng người!', 'Every bowl has found its guest!'),
     wishes: [
@@ -600,8 +600,8 @@ const THREE: Record<string, Step> = {
       { line: 'nd_pick_rice', words: ['面'], need: 'ricered', meant: V('Phiếu viết 米饭: CƠM, không phải mì.', 'The slip says 米饭: RICE, not noodles.'), win: () => put('ba', FROM[2], 1.35, { mood: 'cheer' }), said: V('', '') },
     ],
   })),
-  yc_pig: street(readable(lies({
-    words: ['长', '面', '花'], next: 'yc_taste',
+  qc_pig: street(readable(lies({
+    words: ['长', '面', '花'], next: 'qc_taste',
     say: V('Bát Giới bưng món và tả lại. Khớp hình = 对, không khớp = 不对!', 'Pigsy serves and tells what he carries. It fits = 对, it does not = 不对!'),
     after: V('Còn lại đúng một bát, dài nhất, đẹp nhất...', 'Only one bowl is left, the longest and the finest...'),
     rounds: [
@@ -611,22 +611,22 @@ const THREE: Record<string, Step> = {
       { line: lineOf('nd_red_flower'), honest: true, words: ['花'], no: V('Trên bàn có hoa, và hoa màu đỏ: thật mà!', 'There is a flower on the table, and it is red: true!'), scene: () => show('flowertable', 1.4, .1, 1.05) },
     ],
   }))),
-  yc_taste: street(halves(tell({
-    who: 'villager', name: () => COOK, line: () => 'nd_taste', next: 'yc_watch', watch: LONG,
+  qc_taste: street(halves(tell({
+    who: 'villager', name: () => COOK, line: () => 'nd_taste', next: 'qc_watch', watch: LONG,
     enter: () => { show('bowbowl', .1, -2.3, 1.05); cook(-1.8, -2.5, { r: .4, mood: 'cheer' }); an(1.9, -2.5, { r: -.4 }); it(3, -2.5, { r: -.4 }); place(4.8, .6); },
     text: () => V('Bác đầu bếp nếm một miếng, gật đầu, rồi thắt sợi mì dài nhất đời mình thành một chiếc nơ. Bát này không bán. Nó dành cho bác tài đầu tiên!', 'The cook tastes it, nods, and ties the longest noodle of his life into a bow. This bowl is not for sale. It is for the first driver!'),
   }))),
-  yc_watch: street(halves(tell({
-    who: 'villager', name: () => AN, line: () => 'nd_wait_watch', next: 'yc_end', watch: LONG,
+  qc_watch: street(halves(tell({
+    who: 'villager', name: () => AN, line: () => 'nd_wait_watch', next: 'qc_end', watch: LONG,
     enter: () => { show('coveredbowl', -.4, -2.3, 1); show('watch', .75, -1.8, .95); cook(-1.9, -2.5, { r: .4 }); an(1.9, -2.4, { r: -.6, mood: 'wave' }); it(3, -2.5, { r: -.4 }); place(4.8, .6); },
     text: () => V('Bác đậy nắp bát lại. An An vừa ôm bát lên thì đồng hồ tuột khỏi cổ tay! Nó lăn đi, lăn mãi, và hai cái kim đang chạy NGƯỢC...', 'He puts a lid on the bowl. An lifts it, and her watch slips off her wrist! Away it rolls, and its hands are running BACKWARDS...'),
   }))),
-  yc_end: street({
+  qc_end: street({
     who: 'wukong', read: true, apart: true, watch: () => END_VIEW, card: () => wonCard(NOODLE_C, g),
-    buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ya_intro') }],
+    buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('qa_intro') }],
     enter: () => { show('coveredbowl', -.4, -2.3, 1); show('watch', .75, -1.8, .95); cook(-1.9, -2.5, { r: .4, mood: 'cheer' }); an(1.9, -2.4, { r: -.4 }); it(3, -2.5, { r: -.4 }); place(4.8, .4); tomorrow(...NOODLE_C); sfx.win(); },
     say: V('Bát mì đã đậy nắp, còn chiếc đồng hồ thì lăn vào hiệu thuốc bên cạnh. Nghỉ ở làng rồi đi tìm nó nhé!', 'The bowl is covered, but the watch has rolled into the pharmacy next door. Rest in the village, then go and find it!'),
   }),
 };
 
-for (const [steps, from] of [[ONE, 'ya_intro'], [TWO, 'yb_intro'], [THREE, 'yc_intro']] as const) onMeadow(steps, from, V('Sợi mì xuyên phố', 'Noodles as long as the road'));
+for (const [steps, from] of [[ONE, 'qa_intro'], [TWO, 'qb_intro'], [THREE, 'qc_intro']] as const) onMeadow(steps, from, V('Sợi mì xuyên phố', 'Noodles as long as the road'));
