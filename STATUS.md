@@ -33,7 +33,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 44, A laugh behind the lens | doing | Claude, 2026-12-30 | On branch `claude/nice-cerf-fu30i5` ([plan](design/stage-44-plan.md)). Being built there; connects after Stage 43 |
 | Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Being built there; connects after Stage 44 |
 | Stage 46, Everyone was there | doing | Claude, 2026-12-30 | On branch `claude/quirky-lamport-merm6e` ([plan](design/stage-46-plan.md)). Being built there; connects after Stage 45 |
-| Stage 47, The name on the list | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-next` ([plan](design/stage-47-plan.md)). Being built there; connects after Stage 46 |
+| Stage 47, The name on the list | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-47` ([plan](design/stage-47-plan.md)). Being built there; connects after Stage 46 |
 
 ## Stages
 
