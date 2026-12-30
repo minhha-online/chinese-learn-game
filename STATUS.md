@@ -33,7 +33,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Being built there; connects after Stage 44 |
 | Stage 46, Everyone was there | doing | Claude, 2026-12-30 | Built and tested on branch `claude/quirky-lamport-merm6e` ([plan](design/stage-46-plan.md)): its own 166 browser tests, those of Stage 29, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 45, whose last step must lead on to `l3s46a_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 47, The name on the list | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-47` ([plan](design/stage-47-plan.md)). Being built there; connects after Stage 46 |
-| Stage 48, The guest nobody announced | doing | Claude, 2026-12-30 | On branch `claude/project-thread-0mlsdc` ([plan](design/stage-48-plan.md)). Being built there; connects after Stage 47 |
+| Stage 48, The guest nobody announced | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-0mlsdc` ([plan](design/stage-48-plan.md)): 161 browser tests, the unit tests and the story test pass there. Waiting its turn: connects after Stage 47, whose last step must lead on to `l3s48a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 49, The quiet bank | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-49` ([plan](design/stage-49-plan.md)). Being built there; connects after Stage 48 |
 | Stage 50, A class of twenty-one | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-50` ([plan](design/stage-50-plan.md)). Being built there; connects after Stage 49 |
 | Stage 51, The line under the picture | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-51` ([plan](design/stage-51-plan.md)). Being built there; connects after Stage 50 |
@@ -121,6 +121,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 48 is built and tested on its branch, with 97 new voice clips, and waits to connect after Stage 47.
 - 2026-12-30, Claude: Stage 42 is built and tested on its branch and waits to connect after Stage 41. Its branch also fixes the morning gate, which credited an answer about 得 to another word written the same.
 - 2026-12-30, Claude: Stage 46 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 45.
 - 2026-12-30, Claude: **Test game** takes 10.5 minutes instead of 27 to 35, with every test still played.
@@ -130,4 +131,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 41 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 40.
 - 2026-12-30, Claude: Stage 43 is built and all its tests pass; it waits for Stage 42.
 - 2026-12-30, Claude: claimed Stage 52.
-- 2026-12-30, Claude: claimed Stage 51.
