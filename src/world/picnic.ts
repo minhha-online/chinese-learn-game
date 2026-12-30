@@ -16,6 +16,7 @@ import { handset, wired, type Wired } from './phone';
 import { afloat, riverbank, type Afloat, type Bank } from './river';
 import { hotelHall, hotelProp, type HotelProp } from './hotel';
 import { stopProp, stopSquare, type StopProp } from './stop';
+import { classy, dayroom, type Classy, type Pupil } from './classphoto';
 import { doorBackdrop, doorProp, type DoorProp } from './door';
 import { WEAR, WARES, shop, type Ware, type Wear } from './shop';
 import { addPlace, cast, world } from './scene';
@@ -32,13 +33,13 @@ export type Food = 'rice' | 'bread' | 'noodles' | 'dumplings' | 'dish' | 'ricelo
 /** A lantern with a name on it; a + behind the name adds how it is said, and without a name the paper is bitten. */
 export type Lamp = `lamp${string}`;
 /** A number tells several of one kind apart. */
-export type Thing = Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp | DoorProp | HotelProp | `${'stopsign' | 'ticket' | 'bus' | 'metro' | 'taxi'}${1 | 2}` | `${'heatlow' | 'heatmid' | 'heathigh' | 'dayview' | 'nightview'}${1 | 2 | 3}` | `desk${1 | 2 | 3}` | Ware | `${Ware}${1 | 2 | 3}` | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | `${'cat' | 'dog' | 'home' | 'apples'}${1 | 2 | 3}` | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
+export type Thing = Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp | DoorProp | HotelProp | Classy | `${'stopsign' | 'ticket' | 'bus' | 'metro' | 'taxi'}${1 | 2}` | `${'heatlow' | 'heatmid' | 'heathigh' | 'dayview' | 'nightview'}${1 | 2 | 3}` | `desk${1 | 2 | 3}` | Ware | `${Ware}${1 | 2 | 3}` | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | `${'cat' | 'dog' | 'home' | 'apples'}${1 | 2 | 3}` | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
 /** What stands where. open: a hamper with its lid up. crown: the cow is a guest now. */
 export const spread = new Map<Thing, { x: number; z: number; y?: number; r?: number; open?: boolean; crown?: boolean; size?: number }>();
 /** The lantern at the end: the word on it, and how far it has risen, 0 to 1. The hour is as in setSky. */
 export const evening: { word: string; rise: number; day: number } = { word: '', rise: 0, day: .4 };
-/** Where all this stands: on the meadow, in the middle of the lantern festival, in the quiet lane behind it (Stage 11), in the tailor's shop (Stage 12), in the classroom of the night school (Stage 13), in the yard of the hospital (Stage 15), in the room behind the clock of the tower (Stage 16), on the bank of the river (Stage 18), at the village well bus stop (Stage 19), at the chalk doorway on the bus (Stage 20), or in the hotel inside a bag (Stage 21). bank: how it is at the river. robe: the coat still hangs in the shop's window. ticks: when the clock began to run again, or null while it stands. unfold: how far the paper bus ticket strip has unrolled (0..3). hotel: whether the upstairs luggage-rack hotel lights up. */
-export const scenery: { now: 'field' | 'fair' | 'lane' | 'shop' | 'school' | 'yard' | 'clock' | 'river' | 'stop' | 'door' | 'hotel'; robe: boolean; ticks: number | null; unfold: number; hotel: boolean; bank: Bank } = { now: 'field', robe: true, ticks: null, unfold: 0, hotel: false, bank: { rain: false, roof: '', fleet: false } };
+/** Where all this stands: on the meadow, in the middle of the lantern festival, in the quiet lane behind it (Stage 11), in the tailor's shop (Stage 12), in the classroom of the night school (Stage 13), in the yard of the hospital (Stage 15), in the room behind the clock of the tower (Stage 16), on the bank of the river (Stage 18), at the village well bus stop (Stage 19), at the chalk doorway on the bus (Stage 20), in the hotel inside a bag (Stage 21), or in the classroom of An's school by day (Stage 22). pupil: how the one outside its window is seen. bank: how it is at the river. robe: the coat still hangs in the shop's window. ticks: when the clock began to run again, or null while it stands. unfold: how far the paper bus ticket strip has unrolled (0..3). hotel: whether the upstairs luggage-rack hotel lights up. */
+export const scenery: { now: 'field' | 'fair' | 'lane' | 'shop' | 'school' | 'yard' | 'clock' | 'river' | 'stop' | 'door' | 'hotel' | 'class'; pupil: Pupil; robe: boolean; ticks: number | null; unfold: number; hotel: boolean; bank: Bank } = { now: 'field', pupil: 0, robe: true, ticks: null, unfold: 0, hotel: false, bank: { rain: false, roof: '', fleet: false } };
 /** The empty seat, in the middle of the cloth. */
 export const SEAT = { x: 0, z: -3.3 };
 
@@ -106,7 +107,7 @@ const made = new Map<Thing, THREE.Group>();
 /** The model of a thing, made at the first call. */
 function model(k: Thing): THREE.Group {
   let g = made.get(k);
-  if (!g) { const what = counted(k) ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? doorProp(what) ?? hotelProp(what) ?? MADE[what](); if (!['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep', 'thisone'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
+  if (!g) { const what = counted(k) ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? doorProp(what) ?? hotelProp(what) ?? classy(what) ?? MADE[what](); if (!['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep', 'thisone'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
   return g;
 }
 
@@ -130,7 +131,7 @@ function build(): PicnicPlace {
   // Lanterns on a string, and the seat.
   for (let i = 0; i < 8; i++) lanternOn(field, -6.4 + i * 1.75, 4.5 - Math.sin((i + .5) / 8 * Math.PI) * .7, -6.3); for (const x of [-7.4, 7.2]) M(field, tube(.07, .09, 4.9, 8), C.wood, x, 2.45, -6.3);
   M(field, tube(.62, .7, .22, 24), 0x8a3a6a, SEAT.x, .12, SEAT.z); M(field, ring(.62, .06, 26), C.gold, SEAT.x, .22, SEAT.z, Math.PI / 2);
-  root.add(bake(field)); const fair = festival(), lane = backLane(), tailors = shop(), classroom = school(), hospital = yard(), tower = clockroom(), river = riverbank(), stop = stopSquare(), doorway = doorBackdrop(), hall = hotelHall(); root.add(hall, fair, lane, tailors, classroom, hospital, tower, river, stop, doorway);
+  root.add(bake(field)); const fair = festival(), lane = backLane(), tailors = shop(), classroom = school(), hospital = yard(), tower = clockroom(), river = riverbank(), stop = stopSquare(), doorway = doorBackdrop(), hall = hotelHall(), dayclass = dayroom(); root.add(dayclass, hall, fair, lane, tailors, classroom, hospital, tower, river, stop, doorway);
 
   const family = new Map<Kin | Folk, THREE.Group>(), someone = (k: Kin | Folk): THREE.Group => { let f = family.get(k); if (!f) { f = live(kin(k)); root.add(f); family.set(k, f); } return f; };
   const cups = Object.fromEntries((Object.keys(POUR) as Drink[]).map(k => { const g = live(new THREE.Group()); M(g, tube(.17, .11, .22, 14), C.cream, 0, 0, 0); M(g, tube(.15, .15, .02, 14), POUR[k], 0, .11, 0); root.add(pack(g)); return [k, g]; })) as unknown as Record<Drink, THREE.Group>;
@@ -152,6 +153,7 @@ function build(): PicnicPlace {
     draw: t => {
       field.visible = scenery.now === 'field'; fair.visible = scenery.now === 'fair'; lane.visible = scenery.now === 'lane'; tailors.visible = scenery.now === 'shop'; classroom.visible = scenery.now === 'school'; hospital.visible = scenery.now === 'yard'; tower.visible = scenery.now === 'clock'; river.visible = scenery.now === 'river'; if (river.visible) river.userData.flow(t, scenery.bank); stop.visible = scenery.now === 'stop'; doorway.visible = scenery.now === 'door'; hall.visible = scenery.now === 'hotel'; tailors.userData.robe.visible = scenery.robe;
       if (tower.visible) { if (scenery.ticks === 0) scenery.ticks = t; tower.userData.run(t, scenery.ticks === null ? null : Math.min(1, (t - scenery.ticks) / 2) + Math.max(0, t - scenery.ticks - 2) / 60); }
+      dayclass.visible = scenery.now === 'class'; if (dayclass.visible) dayclass.userData.pupil(t, scenery.pupil);
       if (stop.visible) stop.userData.unfold(t, scenery.unfold);
       if (doorway.visible) doorway.userData.glow(t, scenery.hotel);
       for (const o of [...Object.values(cups), ...steam, bite, bowl, foam, lamp, ...books, ...calls, ...words.values()]) o.visible = false;

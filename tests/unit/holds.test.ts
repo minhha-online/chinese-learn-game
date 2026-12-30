@@ -15,5 +15,7 @@ describe('words that could both be true', () => {
     expect(holds('公交车', '地铁')).toBe(false); expect(holds('近', '远')).toBe(false); expect(holds('车站', '学校')).toBe(false); expect(holds('打车', '走路')).toBe(false);
     expect(holds('出来', '出去')).toBe(false); expect(holds('进来', '进去')).toBe(false); expect(holds('里面', '外面')).toBe(false); expect(holds('前面', '后面')).toBe(false); expect(holds('左', '右')).toBe(false); expect(holds('左边', '右边')).toBe(false); expect(holds('过来', '过去')).toBe(false);
     expect(holds('上来', '上去')).toBe(false); expect(holds('下来', '下去')).toBe(false); expect(holds('上面', '下面')).toBe(false); expect(holds('回来', '回去')).toBe(false); expect(holds('床', '桌子')).toBe(false);
+    for (const [a, b] of [['考', '考试'], ['姓', '姓名'], ['题', '问题'], ['词', '字'], ['懂', '知道'], ['本子', '书'], ['高中', '学校'], ['开学', '上学'], ['名', '名字'], ['错', '不对']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    expect(holds('高中', '小学')).toBe(false); expect(holds('教', '学')).toBe(false); expect(holds('本子', '笔')).toBe(false); expect(holds('画', '写')).toBe(false);
   });
 });
