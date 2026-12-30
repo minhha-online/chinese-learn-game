@@ -100,7 +100,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 /** Pigsy's neighbours, who play his family: mother, father, big and little brother, big and little sister. */
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
-const KIN: Record<Kin, { size: number; make: () => THREE.Group }> = {
+const KIN: Record<Kin | 'mama', { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
     M(h, ball(.37, 22), C.ink, 0, .37, -.08); M(h, ball(.2, 16), C.ink, 0, .78, -.1); M(h, ring(.15, .035), C.gold, 0, .67, -.1, Math.PI / 2); M(h, ball(.06, 10), C.verm, .3, .52, .12);
@@ -125,6 +125,12 @@ const KIN: Record<Kin, { size: number; make: () => THREE.Group }> = {
     M(h, ball(.37, 22), C.ink, 0, .37, -.08); for (const s of [-1, 1]) { M(h, wire('braid' + s, [[s * .3, .4, -.02], [s * .42, .1, .1], [s * .36, -.25, .22], [s * .33, -.5, .24]], .075), C.ink); M(h, ball(.08, 10), C.verm, s * .33, -.52, .24); } M(h, ball(.09, 10), 0xf6a6b8, .2, .68, .14); M(h, ball(.05, 8), C.gold, .21, .7, .22);
     M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
+  /** Xiaoming's mother (Stage 11): the orange of his coat, and his red belt. */
+  mama: { size: 1, make() {
+    const { g, h } = person({ id: 'mama', long: 1, wide: .3, shape: gown, coat: cloth('mama', '#e07a2a', '#ffe6bd', 'moon', 5, 3), legs: C.cream, cuff: C.cream, sleeve: 0xe07a2a, skin: 0xf9cda4, belt: [C.verm, .29, .86], mood: -.06 });
+    M(h, ball(.37, 22), 0x4a2a1c, 0, .37, -.08); M(h, ball(.19, 16), 0x4a2a1c, 0, .3, -.44); M(h, ring(.13, .035), C.verm, 0, .33, -.36); M(h, ball(.07, 10), 0xffe6bd, -.27, .56, .13); M(h, ball(.04, 8), C.gold, -.28, .57, .19);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
   mei: { size: .58, make() {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });
     M(h, ball(.37, 22), C.ink, 0, .37, -.08); for (const s of [-1, 1]) { M(h, ball(.18, 14), C.ink, s * .3, .7, -.04); M(h, ring(.13, .04), C.verm, s * .24, .6, -.03, Math.PI / 2, s * .5); M(h, ball(.06, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
@@ -132,7 +138,7 @@ const KIN: Record<Kin, { size: number; make: () => THREE.Group }> = {
   } },
 };
 /** One of the family, at their own size: the big ones are older. */
-function kin(name: Kin): THREE.Group { const g = KIN[name].make(); g.userData.phase = 260 + name.charCodeAt(0) * 37; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); bake(g); g.scale.setScalar(KIN[name].size); return g; }
+function kin(name: Kin | 'mama'): THREE.Group { const g = KIN[name].make(); g.userData.phase = 260 + name.charCodeAt(0) * 37; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); bake(g); g.scale.setScalar(KIN[name].size); return g; }
 /** Build a figure and keep its outline switch from leaking into the scenery. */
 const PHASE = { wukong: 359, pigsy: 452, tripitaka: 559, sandy: 639, villager: 748 }; // so the five never sway in step
 function figure(name: Who): THREE.Group { const g = FIGURES[name](); g.userData.phase = PHASE[name]; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); return bake(g); }

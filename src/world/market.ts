@@ -68,7 +68,7 @@ function model(k: Thing): THREE.Group {
 }
 
 /** A stall with a striped roof. */
-function stall(w: number, a: number, b: number): THREE.Group {
+export function stall(w: number, a: number, b: number): THREE.Group {
   const g = new THREE.Group(); M(g, box(w, .95, .9), C.wood, 0, .48, 0); M(g, box(w + .2, .1, 1.1), 0xc98f58, 0, 1, 0);
   for (const x of [-1, 1]) for (const z of [.5, -1.2]) M(g, tube(.07, .08, 3, 8), C.dark, x * w / 2, 1.5, z);
   const n = Math.round(w / .6); for (let i = 0; i < n; i++) M(g, box(w / n, .07, 2.5), i % 2 ? a : b, (i - (n - 1) / 2) * w / n, 3.05, -.3, .24);
