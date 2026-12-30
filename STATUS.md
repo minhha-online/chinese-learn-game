@@ -12,7 +12,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 17, The phone call home | doing | Claude, 2026-12-30 | Built and connected after Stage 16. GitHub found scenes too tight for its taller text on a phone; fixed, and the tests on `main` have to pass again. The person checks the step from Stage 16 after Stage 18 is finished |
 | Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Built and connected after Stage 18. Waiting for `Test game` on `main` |
 | Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | Building and testing after Stage 19 |
-| The same text on every device: the game brings its own fonts, and one check watches every scene | doing | Claude, 2026-12-30 | Every test passed on its branch; the tests on `main` still have to pass |
 
 ## Stages
 
@@ -68,7 +67,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-30, Claude: Stage 14 is on `main`, every test passed there.
-- 2026-12-30, Claude: the game brings its own fonts (Noto Sans, Noto Serif), so text no longer hides people on some devices. New stages use `checkSight` (`AGENTS.md`).
+- 2026-12-30, Claude: on `main`, every test passed: the game brings its own fonts (Noto Sans, Noto Serif), so text no longer hides people on some devices. New stages use `checkSight` (`AGENTS.md`).
 - 2026-12-30, Claude: Stage 18 is on `main`, every test passed there.
 - 2026-12-30, Claude: Stage 16 is on `main`, every test passed there. A push that changes only documents starts no game tests now.
 - 2026-12-30, Antigravity: claimed Stage 20.
