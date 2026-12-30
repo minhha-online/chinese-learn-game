@@ -92,13 +92,15 @@ const NO_ROOM = [
   V('Bác lái đò lắc đầu, nhìn về phía cái đèn: 我想拿灯. Muốn cầm đèn thì đứng đâu?', 'The ferryman shakes his head, and looks at the lamp: 我想拿灯. Where would he stand to hold it?'),
   V('我来拍照: nó xin được bấm máy mà! Chỗ này đâu có nút nào để bấm.', '我来拍照: it has asked to press the button! There is nothing to press here.'),
 ];
+/** Where somebody was led by mistake. */
+const LED: Record<typeof FITS[number], Both> = { in: V('Đứng giữa khung hình à?', 'In the middle of the frame?'), lamp: V('Đứng cạnh cái đèn à?', 'Beside the lamp?'), button: V('Đứng sau máy ảnh à?', 'Behind the camera?') };
 const NOW_IN = [
   V('Cô Lâm đứng vào ảnh, cười thật tươi. Tới lượt bác lái đò: bác muốn gì?', 'Lin steps into the picture with a big smile. Now the ferryman: what would he like?'), V('Bác lái đò giơ đèn lên, ai cũng sáng bừng. Bác đứng ngoài khung, và rất vui! Còn ai nữa?', 'The ferryman lifts the lamp, and every face lights up. He stands outside the frame, and is happy there! Who is next?'),
   V('Nó đứng sau máy ảnh, ngón tay đặt sẵn. Rồi nó nhìn chỗ trống bên cạnh An... Còn bạn, 你呢？ Chọn chỗ nào cũng được!', 'It stands behind the camera, one claw at the ready. Then it looks at the empty place beside An... And you, 你呢？ Any place will do!'),
 ];
 const goesTo = (id: typeof FITS[number], x: number, button: Both): Trial => ({ id, x, z: 1.9, y: 2.1, button, right: () => placed === 3 || FITS[placed] === id, act: () => {
   if (placed === 3) { placed = 4; save.at[PLACE] = id; store(); return null; }
-  if (FITS[placed] !== id) return NO_ROOM[placed];
+  if (FITS[placed] !== id) { const [a, b] = [LED[id], NO_ROOM[placed]]; return V(`${a.vi} ${b.vi}`, `${a.en} ${b.en}`); }
   return NOW_IN[placed++];
 } });
 const placesStep = (): Step => tryOut({

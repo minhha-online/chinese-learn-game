@@ -71,8 +71,9 @@ const TRIED: [string, [string, boolean][]][] = [
 ];
 for (const [step, tries] of TRIED) test(`${step}: only what helps now goes on`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step }); await p.wait(40); let last = '';
-  for (const [id, good] of tries) {
-    const n = (await p.state()).targets.filter(t => t.right).length; expect(n).toBe(good && step === 'l3s53a_places' ? 3 : 1);
+  for (const [k, [id, good]] of tries.entries()) {
+    // Once the other three have their places, the player may choose any of them.
+    const n = (await p.state()).targets.filter(t => t.right).length; expect(n).toBe(step === 'l3s53a_places' && k >= tries.length - 2 ? 3 : 1);
     await pick(p, id); await p.wait(20); const s = await p.state(); expect(s, id).toMatchObject({ solved: good, miss: 0 });
     if (good) break; const now = await page.locator('#msg').innerText(); expect(now.length).toBeGreaterThan(20); expect(now).not.toBe(last); last = now;
   }
