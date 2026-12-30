@@ -13,6 +13,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | On branch `claude/nifty-planck-cpheyn`; building from the [plan](design/stage-21-plan.md), connects after Stage 20 |
 | Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | On branch `claude/trusting-rubin-hcu0rs`; building from the [plan](design/stage-22-plan.md), connects after Stage 21 |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; building from the [plan](design/stage-23-plan.md), connects after Stage 22 |
+| Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | On branch `claude/jolly-gates-hhx6ue`; to build from the [plan](design/stage-24-plan.md), connects after Stage 23 |
 
 ## Stages
 
@@ -41,7 +42,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 21, The hotel in the luggage rack | doing | - | See "Going on now" |
 | 22, The pupil too big for the photograph | doing | - | See "Going on now" |
 | 23, First place, empty seats | doing | - | See "Going on now" |
-| 24, Noodles as long as the road | todo | - | [Plan](design/stage-24-plan.md) ready. Build and test after Stage 23 |
+| 24, Noodles as long as the road | doing | - | See "Going on now" |
 | 25, The minute that went missing | todo | - | [Plan](design/stage-25-plan.md) ready. Build and test after Stage 24 |
 | 26, The first driver's kitchen | todo | - | [Plan](design/stage-26-plan.md) ready. Build and test after Stage 25 |
 | 27, Ten thousand journeys | todo | - | [Plan](design/stage-27-plan.md) ready. Build and test after Stage 26 |
@@ -92,6 +93,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 24.
 - 2026-12-30, Codex: [HSK 3 plans and parallel work instructions](design/land-3-plan.md) ready. Verified [497 IDs](design/land-3-words.csv), 75 chapters and 24 handoffs. Stages 29–53 are open for implementation.
 - 2026-12-30, Claude: claimed Stage 23.
 - 2026-12-30, Claude: claimed Stage 22.
@@ -101,4 +103,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 14 is on `main`, every test passed there.
 - 2026-12-30, Claude: on `main`, every test passed: the game brings its own fonts (Noto Sans, Noto Serif), so text no longer hides people on some devices. New stages use `checkSight` (`AGENTS.md`).
 - 2026-12-30, Claude: Stage 18 is on `main`, every test passed there.
-- 2026-12-30, Claude: Stage 16 is on `main`, every test passed there. A push that changes only documents starts no game tests now.
