@@ -15,7 +15,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | Built and tested on branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)): the build, the unit tests, its own 153 browser tests and those of the scenes it shares code with pass; its 95 voice clips are made. Waiting its turn: connects after Stage 25, whose `mc_end` must lead on to `ga_intro`; add its three chapters to the story test then. Stage 25's `tests/unit/voice.test.ts` must then also find `过:hsk2_0047`, the second 过. Not checked by a person: voice (above all 过 alone, guo and guò), Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 27, Ten thousand journeys | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir` ([plan](design/stage-27-plan.md)): its own 158 browser tests, the unit tests and the build pass there; the story test waits for Stage 26. Waiting its turn: connects after Stage 26. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 28, One more minute | doing | Claude, 2026-12-30 | Built and tested on branch `claude/wonderful-allen-i5bjxl` ([plan](design/stage-28-plan.md)): build, unit tests, its own browser tests, those of Stage 19 and the story test pass there. Waiting its turn: connects after Stage 27, whose last step must lead on to `za_intro`. **When connecting:** keep `book.key` from Stage 26 in `src/play/ask.ts`, and check that both 过 can be learned in the Land 2 ticket book, or it never reaches 198/198. Not checked by a person: voice, Vietnamese and 18 Hán Việt readings, a real phone |
-| Stage 29, The letter that came back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)). Being built there; connects after Stage 28 |
+| Stage 29, The letter that came back | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)): its own 157 browser tests, the unit tests and the build pass there; the story test waits for Stage 28. Waiting its turn: connects after Stage 28. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 30, Yesterday's train | doing | Antigravity, 2026-12-30 | On branch `antigravity/stage-30` ([plan](design/stage-30-plan.md)). Being built there; connects after Stage 29 |
 | Stage 31, North on the back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-31` ([plan](design/stage-31-plan.md)). Being built there; connects after Stage 30 |
 | Stage 32, The crossing that never ends | doing | Claude, 2026-12-30 | On branch `claude/vigilant-davinci-04g64a` ([plan](design/stage-32-plan.md)). Being built there; connects after Stage 31 |
@@ -109,6 +109,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 29 is built and tested on its branch, with its voice clips, and waits to connect after Stage 28.
 - 2026-12-30, Claude: claimed Stage 41.
 - 2026-12-30, Claude: Stage 22 is on `main` after Stage 21 (`ic_end -> ya_intro`), with 95 new voice clips; every test passed there.
 - 2026-12-30, Claude: claimed Stage 40.
@@ -118,4 +119,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 26 is built and tested on its branch, with 95 new voice clips, and waits to connect after Stage 25.
 - 2026-12-30, Claude: claimed Stage 37.
 - 2026-12-30, Claude: claimed Stage 36.
-- 2026-12-30, Claude: claimed Stage 35.
