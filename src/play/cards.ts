@@ -423,6 +423,27 @@ export const PICTURES: Record<string, Picture> = {
   地点: W('<path d="M50 78Q20 44 20 30Q22 6 50 6Q78 6 80 30Q80 44 50 78ZM22 92H78"/><circle cx="50" cy="30" r="10"/>', '地 đất + 点 điểm: ĐỊA ĐIỂM đã định sẵn.', '地 ground + 点 a point: a set PLACE, a venue.'),
   地方: W('<path d="M6 24L36 12L64 24L94 12V78L64 90L36 78L6 90ZM36 12V78M64 24V90"/>', '地 đất + 方 phương: NƠI, CHỖ. Đừng nhầm với “địa phương”!', '地 ground + 方 direction: a PLACE, any spot at all.'),
   奇怪: W('<path d="M28 34Q28 10 50 10Q74 10 74 32Q74 46 58 54Q50 58 50 70M12 20L20 30M88 20L80 30M8 56H20M80 56H92"/><circle cx="50" cy="86" r="5"/>', '奇 lạ + 怪 quái: KỲ LẠ!', '奇 odd + 怪 weird: STRANGE!'),
+  // Stage 33, Room zero.
+  宾馆: W('<path d="M10 92V24H90V92ZM4 92H96M42 92V70H58V92M20 60V46M20 56H78V48Q78 42 72 42H36M78 56V62"/><circle cx="28" cy="46" r="4"/>', '宾 khách quý + 馆 nhà lớn: KHÁCH SẠN.', '宾 an honoured guest + 馆 a large house: a HOTEL.'),
+  服务: W('<path d="M10 62H90M18 62Q18 26 50 26Q82 26 82 62M50 26V16M42 16H58M22 74Q50 92 78 74"/>', '服 phục + 务 việc: PHỤC VỤ.', '服 to serve + 务 a duty: SERVICE.'),
+  员: P('<circle cx="50" cy="26" r="15"/><path d="M20 92V72Q20 50 50 50Q80 50 80 72V92M56 66H72V78H56Z"/>', '口 + 贝: người có việc trong một nhóm, NHÂN VIÊN. Luôn đứng sau chữ khác: 服务员.', '口 + 贝: somebody with a job in a group. It follows another word: 服务员, an attendant.', false),
+  客人: W('<circle cx="40" cy="18" r="11"/><path d="M40 29V60M22 42H58L70 58M40 60L26 90M40 60L54 90M66 62H92V90H66ZM74 62V54H84V62"/>', '客 khách dưới mái nhà 宀 + 人 người: KHÁCH.', '客 a visitor under a roof 宀 + 人 a person: a GUEST.'),
+  欢迎: W('<circle cx="50" cy="20" r="12"/><path d="M50 32V66M50 42L18 24M50 42L82 24M50 66L36 92M50 66L64 92M8 46L16 40M92 46L84 40"/>', '欢 vui + 迎 đón: vui mừng ra đón, CHÀO MỪNG.', '欢 glad + 迎 to go and meet: WELCOME.'),
+  层: P('<path d="M16 92V10H84V92M16 36H84M16 64H84M8 92H92M44 50H56"/>', '尸 mái che + 云 mây: lớp này chồng lên lớp kia, TẦNG.', '尸 a cover + 云 clouds: one layer upon another, a FLOOR.', false),
+  电梯: W('<path d="M14 92V8H86V92ZM50 8V92M32 34L24 46H40ZM68 58L60 46H76ZM6 92H94"/>', '电 điện + 梯 cái thang: THANG MÁY.', '电 power + 梯 a ladder: an ELEVATOR.'),
+  楼梯: W('<path d="M6 90H26V72H44V54H62V36H80V18H94M10 58L70 6"/>', '楼 tầng lầu + 梯 cái thang: CẦU THANG BỘ.', '楼 a storey + 梯 a ladder: the STAIRS.'),
+  室: P('<path d="M50 6V16M8 34V18H92V34M18 34V92H82V34M40 92V58H60V92"/>', '宀 mái nhà + 至 tới nơi: chỗ để vào, PHÒNG. Hay đi sau chữ khác: 教室.', '宀 a roof + 至 to arrive: a ROOM. It mostly follows another word: 教室, a classroom.'),
+  卫生间: W('<path d="M20 12H48V40H20ZM14 48H58Q56 74 40 76V92H22V76Q16 70 14 48ZM78 22Q92 44 92 54Q90 68 78 68Q66 68 64 54Q64 44 78 22Z"/>', '卫生 vệ sinh + 间 gian: NHÀ VỆ SINH.', '卫生 hygiene + 间 a room: the BATHROOM.'),
+  空调: W('<path d="M8 14H92V46H8ZM20 36H80M24 58Q34 68 24 78T24 94M50 58Q60 68 50 78T50 94M76 58Q86 68 76 78T76 94"/>', '空 không khí + 调 điều chỉnh: MÁY ĐIỀU HÒA.', '空 air + 调 to adjust: an AIR CONDITIONER.'),
+  电: P('<path d="M58 4L22 54H46L38 96L80 40H54Z"/>', 'tia chớp có cái đuôi dài: ĐIỆN.', 'lightning with a long tail: ELECTRICITY, power.'),
+  灯: P('<path d="M50 12Q22 12 22 40Q22 56 38 66V76H62V66Q78 56 78 40Q78 12 50 12ZM40 86H60M42 44L50 54L58 44M8 40H14M86 40H92"/>', '火 lửa + 丁 (cho biết âm): ngọn lửa thắp sáng, cái ĐÈN.', '火 fire + 丁 for the sound: a flame to see by, a LAMP.'),
+  关: P('<path d="M18 92V10H82V92M18 10L50 20V92L18 92M82 10L50 20M42 56V64M58 56V64M34 60H66"/>', 'hai cánh cửa khép lại, cài then: ĐÓNG, TẮT.', 'two doors pulled shut and barred: to CLOSE, to TURN OFF.'),
+  开机: W('<path d="M32 26Q12 40 14 60Q18 90 50 90Q82 90 86 60Q88 40 68 26M50 8V48M62 62L74 50M44 62L54 72L72 50"/>', '开 bật + 机 máy: BẬT MÁY.', '开 to switch on + 机 a machine: to TURN ON a device.'),
+  关机: W('<path d="M32 26Q12 40 14 60Q18 90 50 90Q82 90 86 60Q88 40 68 26M50 8V48M8 92L92 8"/>', '关 tắt + 机 máy: TẮT MÁY.', '关 to switch off + 机 a machine: to TURN OFF a device.'),
+  卡: P('<path d="M6 22H94V80H6ZM6 38H94M18 56H40V68H18ZM60 62H82"/>', '上 trên và 下 dưới dính vào nhau: cái kẹp ở giữa, tấm THẺ.', '上 above and 下 below stuck together: what is held between, a CARD.', false),
+  换: P('<path d="M10 36H78M62 18L80 36L62 54M90 68H22M38 50L20 68L38 86"/>', '扌 bàn tay + 奂 (cho biết âm): đưa cái này lấy cái kia, ĐỔI.', '扌 a hand + 奂 for the sound: one thing for another, to CHANGE.', false),
+  方便: W('<path d="M14 24H86V72H14ZM14 48H86M50 24V48M30 72V82M70 72V82M4 92H96"/><circle cx="30" cy="80" r="8"/><circle cx="70" cy="80" r="8"/>', '方 phương + 便 tiện: TIỆN LỢI, xe tới tận cửa! Đừng nhầm với “phương tiện” đi lại.', '方 a way + 便 easy: CONVENIENT, like a bus at the door.'),
+  满意: W('<circle cx="50" cy="50" r="40"/><path d="M30 42Q36 32 42 42M58 42Q64 32 70 42M28 58Q50 86 72 58"/>', '满 đầy + 意 ý muốn: ý muốn được đủ đầy, HÀI LÒNG. Hán Việt là “mãn ý”.', '满 full + 意 a wish: every wish filled, SATISFIED.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -443,6 +464,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 27: the sun 日 of 晴 and the moon 月 of 阴; 永 of 泳 and 云 of 运; the child under the flag of 游; the right side of 旅; 兆 of 跳; the two feet 舛 of 舞 */ 晴: [0, 1, 2, 3], 阴: [2, 3, 4, 5], 泳: [3, 4, 5, 6, 7], 运: [0, 1, 2, 3], 游: [7, 8, 9, 10, 11], 旅: [4, 5, 6, 7, 8, 9], 跳: [7, 8, 9, 10, 11, 12], 舞: [8, 9, 10, 11, 12, 13],
   /* Stage 29: the side that is not shared: 长 of 张, 氏 of 纸, 言 of 信, the hand 寸 of 封, 攵 of 收, 由 of 邮; bamboo 竹 of 箱; the stone 石 of 码; the cloth 巾 of 带; 子 of 李; the hand 扌 of 接; 可 of 奇; 圣 of 怪 */ 张: [3, 4, 5, 6], 纸: [3, 4, 5, 6], 信: [2, 3, 4, 5, 6, 7, 8], 封: [6, 7, 8], 收: [2, 3, 4, 5], 邮: [0, 1, 2, 3, 4], 箱: [0, 1, 2, 3, 4, 5], 码: [0, 1, 2, 3, 4], 带: [6, 7, 8], 李: [4, 5, 6], 接: [0, 1, 2], 奇: [3, 4, 5, 6, 7], 怪: [3, 4, 5, 6, 7],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
+  /* Stage 33: 兵 of 宾 and 官 of 馆; the right side of 服; 各 of 客; the open mouth 欠 of 欢; 卬 of 迎; the cloud 云 of 层; 弟 of 梯; 至 of 室; 工 of 空; 周 of 调; the fire 火 of 灯; 奂 of 换; 两 of 满 */ 宾: [3, 4, 5, 6, 7, 8, 9], 馆: [3, 4, 5, 6, 7, 8, 9, 10], 服: [4, 5, 6, 7], 客: [3, 4, 5, 6, 7, 8], 欢: [2, 3, 4, 5], 迎: [0, 1, 2, 3], 层: [3, 4, 5, 6], 梯: [4, 5, 6, 7, 8, 9, 10], 室: [3, 4, 5, 6, 7, 8], 空: [5, 6, 7], 调: [2, 3, 4, 5, 6, 7, 8, 9], 灯: [0, 1, 2, 3], 换: [3, 4, 5, 6, 7, 8, 9], 满: [6, 7, 8, 9, 10, 11, 12],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

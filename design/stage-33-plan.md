@@ -97,3 +97,13 @@ Behind the screen is a full-sized house. A neighbour is trying to carry it out o
 - **Exit** · `l3s33c_end` → l3s34a_intro. Leave the outgoing link for the Stage 34 owner. Preserve Rest and resume.
 - **Specific test** · Test power off, reload, then restart. Resolve 员 within 服务员 and 室 within 教室 without crediting a whole compound for free.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built
+
+Code: `src/stages/land3stage33.ts`, `src/world/roomzero.ts`; lines: `data/stages/roomzero_lines.json`; tests: `tests/integration/land3stage33.spec.ts`.
+
+- **33A.** After the reading, listening, writing and order turns, the player runs the elevator: each guest names a floor, and the doors change places for the next one. A floor too high sends back Pigsy's cap, and one too low a mop bucket.
+- **33B.** When the power fails, only the lit stairs, the bathroom light, the air conditioner and the clerk's own lamp are left. The clerk asks for one at a time. Any other wakes the paper rooster.
+- **33C.** The clerk asks for the player's opinion of the room, and both answers go on. Then the desk computer is started, card 0 is taken from cards 0, 3 and 8, and the glowing screen is turned off. Turning off the desk computer instead only means starting it again, with the card still in it. None of this scene counts as a mistake.
+- 员 and 室 are credited alone, in 服务员 and 教室. The first writing board of each chapter asks only for the key character of each word, so that nobody writes 80 strokes in a row.
+- The film shows the house behind the screen and the neighbour with one chair. `l3s33c_end` has no way on yet: Stage 34 links it to `l3s34a_intro`.
