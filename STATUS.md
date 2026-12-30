@@ -18,7 +18,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 28, One more minute | doing | Claude, 2026-12-30 | On branch `claude/wonderful-allen-i5bjxl` ([plan](design/stage-28-plan.md)). Being built there; connects after Stage 27 |
 | Stage 29, The letter that came back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)). Being built there; connects after Stage 28 |
 | Stage 30, Yesterday's train | doing | Antigravity, 2026-12-30 | On branch `antigravity/stage-30` ([plan](design/stage-30-plan.md)). Being built there; connects after Stage 29 |
-| Stage 31, North on the back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-30` ([plan](design/stage-31-plan.md)). Being built there; connects after Stage 30 |
+| Stage 31, North on the back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-31` ([plan](design/stage-31-plan.md)). Being built there; connects after Stage 30 |
 
 ## Stages
 
