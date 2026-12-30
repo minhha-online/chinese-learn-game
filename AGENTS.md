@@ -13,6 +13,14 @@ A game for learning Chinese. Claude and Antigravity work here and meet only thro
 
 `CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude's own workflow. Other AIs can ignore them.
 
+## One connected story
+
+The person's rule, for every AI:
+
+- The game is one story to play day to day and learn through, not many stories stuck together.
+- Always connect every stage to the others in the main game, even a stage that starts a whole new adventure.
+- A player starting from the beginning must be able to reach every stage by playing. Never leave a stage that opens only by a hidden address.
+
 ## Writing data (Antigravity)
 
 - Format: `tools/data/words.schema.json`. Example to copy: `tools/data/words_sample.json`.
