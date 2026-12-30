@@ -28,7 +28,10 @@ export function landsIn(names: readonly string[]): number[] {
   return [...new Set(found)].sort((a, b) => a - b);
 }
 
-/** The loaded words. A word that is written twice (two readings) keeps its first entry under hanzi. */
+/** The characters of a key: 过 for both 过 and 过:hsk2_0047 (Book.key). */
+export const spelled = (key: string): string => key.split(':')[0];
+
+/** The loaded words. A word that is written twice (two readings) keeps its first entry under hanzi; the others are found by their key. */
 export class Book {
   readonly byId = new Map<string, Word>();
   private readonly byHanzi = new Map<string, Word>();
@@ -41,12 +44,18 @@ export class Book {
     }
   }
 
-  /** The word written so, or undefined. */
-  find(hanzi: string): Word | undefined { return this.byHanzi.get(hanzi); }
+  /** The word written so, or with this key, or undefined. */
+  find(key: string): Word | undefined { return this.byHanzi.get(key) ?? this.byId.get(key.split(':')[1] ?? ''); }
 
-  /** The word written so. A stage that names a word no list has is a mistake in the stage: fail loudly. */
+  /** What a stage and its tests call a word: its characters, and for a later entry of the same characters also its id, as in 过:hsk2_0047. */
+  key(w: Word): string { return this.byHanzi.get(w.hanzi)?.id === w.id ? w.hanzi : `${w.hanzi}:${w.id}`; }
+
+  /** Is another word written the same? Then its characters alone do not tell which one is meant. */
+  shared(w: Word): boolean { for (const x of this.byId.values()) if (x.hanzi === w.hanzi && x.id !== w.id) return true; return false; }
+
+  /** The word written so, or with this key. A stage that names a word no list has is a mistake in the stage: fail loudly. */
   get(hanzi: string): Word {
-    const w = this.byHanzi.get(hanzi);
+    const w = this.find(hanzi);
     if (!w) throw new Error(`No word list loaded has ${hanzi}`);
     return w;
   }

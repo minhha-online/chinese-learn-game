@@ -9,7 +9,7 @@ import { T, me, q, type Step } from './play';
 export interface Hole { hz: string; at: number | number[]; caption: Both; line?: string }
 /** only: the strokes that are gone, for characters of which a part is left. fade: the ink shows for a moment first (T8).
  *  trace: each character is written over its guide first, as practice, and then from memory (T8). hide: the other boards do not show a character that is being written now. */
-export interface Mending { who: Step['who']; words: string[]; holes: Hole[]; only?: Record<string, number[]>; next: string; say: (at: number) => Both; after: Both; fade?: boolean; trace?: boolean; hide?: boolean; onWhole?: (at: number) => void; done?: () => void }
+export interface Mending { who: Step['who']; words: string[]; holes: Hole[]; only?: Record<string, number[]>; next: NonNullable<Step['next']>; say: (at: number) => Both; after: Both; fade?: boolean; trace?: boolean; hide?: boolean; onWhole?: (at: number) => void; done?: () => void }
 
 /** A step that mends boards standing side by side. */
 export function mend(o: Mending): Step {
