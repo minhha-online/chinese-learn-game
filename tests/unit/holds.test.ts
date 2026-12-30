@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { holds } from '../../src/game/holds';
 import type { Word } from '../../src/game/words';
 
-const vocab = readdirSync('assets/data/chinese').filter(f => /^words_hsk[123]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi);
+const vocab = [...new Set(readdirSync('assets/data/chinese').filter(f => /^words_hsk[123]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi))];
 
 describe('words that could both be true', () => {
   it('never stand against each other, whichever is asked for', () => {
@@ -25,5 +25,9 @@ describe('words that could both be true', () => {
   it('know the words of the sorting hall (Stage 29)', () => {
     for (const [a, b] of [['收', '收到'], ['丢', '不见'], ['地点', '地方'], ['信', '邮件'], ['箱子', '行李']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['收', '发'], ['张', '封'], ['纸', '信'], ['接', '带'], ['邮箱', '邮件']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the library (Stage 41)', () => {
+    for (const [a, b] of [['字典', '词典'], ['电子书', '书'], ['句', '句子'], ['遍', '次'], ['记', '写'], ['讲', '说'], ['对话', '说话'], ['语言', '外语'], ['查', '找']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['借', '还'], ['页', '句'], ['故事', '历史'], ['文化', '语言'], ['图书馆', '学校'], ['外语', '汉语']]) expect(holds(a, b), a + b).toBe(false);
   });
 });
