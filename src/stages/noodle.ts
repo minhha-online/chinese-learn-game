@@ -622,7 +622,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Bác đậy nắp bát lại. An An vừa ôm bát lên thì đồng hồ tuột khỏi cổ tay! Nó lăn đi, lăn mãi, và hai cái kim đang chạy NGƯỢC...', 'He puts a lid on the bowl. An lifts it, and her watch slips off her wrist! Away it rolls, and its hands are running BACKWARDS...'),
   }))),
   qc_end: street({
-    who: 'wukong', read: true, apart: true, watch: () => END_VIEW, card: () => wonCard(NOODLE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'ma_intro', watch: () => END_VIEW, card: () => wonCard(NOODLE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('qa_intro') }],
     enter: () => { show('coveredbowl', -.4, -2.3, 1); show('watch', .75, -1.8, .95); cook(-1.9, -2.5, { r: .4, mood: 'cheer' }); an(1.9, -2.4, { r: -.4 }); it(3, -2.5, { r: -.4 }); place(4.8, .4); tomorrow(...NOODLE_C); sfx.win(); },
     say: V('Bát mì đã đậy nắp, còn chiếc đồng hồ thì lăn vào hiệu thuốc bên cạnh. Nghỉ ở làng rồi đi tìm nó nhé!', 'The bowl is covered, but the watch has rolled into the pharmacy next door. Rest in the village, then go and find it!'),

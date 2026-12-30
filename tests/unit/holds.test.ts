@@ -20,6 +20,14 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['考', '考试'], ['姓', '姓名'], ['题', '问题'], ['词', '字'], ['懂', '知道'], ['本子', '书'], ['高中', '学校'], ['开学', '上学'], ['名', '名字'], ['错', '不对']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     expect(holds('高中', '小学')).toBe(false); expect(holds('教', '学')).toBe(false); expect(holds('本子', '笔')).toBe(false); expect(holds('画', '写')).toBe(false);
   });
+  it('know the words of the pharmacy (Stage 25)', () => {
+    for (const [a, b] of [['药', '药店'], ['洗', '洗手间'], ['一会儿', '一下'], ['时', '时候'], ['正', '正在'], ['快要', '要'], ['可能', '可以'], ['啊', '吧']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['手', '头'], ['疼', '累'], ['疼', '舒服'], ['已经', '快要'], ['正', '已经'], ['手表', '手']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the kitchen (Stage 26)', () => {
+    for (const [a, b] of [['从小', '小时候'], ['快乐', '高兴'], ['周', '星期'], ['事情', '事'], ['每', '经常'], ['记得', '知道']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['奶奶', '爷爷'], ['妻子', '丈夫'], ['记得', '忘'], ['生日', '过年'], ['经常', '有时候']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the airport (Stage 27)', () => {
     for (const [a, b] of [['游', '游泳'], ['运动', '游泳'], ['爱好', '喜欢'], ['旅游', '出国'], ['机票', '票'], ['门票', '票'], ['上网', '网上'], ['有意思', '好看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['晴', '阴'], ['鸟', '飞'], ['机票', '门票'], ['有意思', '没意思'], ['外国', '中国'], ['万', '千'], ['机场', '车站']]) expect(holds(a, b), a + b).toBe(false);

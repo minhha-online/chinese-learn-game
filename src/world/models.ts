@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'sister' | 'swimmer';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -169,6 +169,23 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'grandson', shape: slim, coat: 0x3f9a8a, legs: 0x4a4470, cuff: C.cream, skin: 0xf8cfa6, belt: [C.dark, .29, .84], mood: -.1 });
     M(h, ball(.36, 20), 0x2e1c28, 0, .35, -.06); M(h, ball(.37, 20), C.verm, 0, .47, -.02, 0, 0, 0, [1, .72, 1]); M(h, box(.5, .05, .3), C.verm, 0, .5, .38, .12); M(h, ball(.06, 8), C.gold, 0, .76, -.02); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]);
     M(b, ring(.2, .07, 18), 0xffc23a, 0, 1.14, .02, Math.PI / 2 - .2); M(h, ball(.055, 10), 0x8f3a3a, 0, .13, .335, 0, 0, 0, [1.1, .8, .4]); return g;
+  } },
+  /** The pharmacist (Stage 25): a mint coat, a white apron with a green leaf on it, and round glasses. */
+  chemist: { size: 1, make() {
+    const { g, b, h } = person({ id: 'chemist', long: 1, wide: .31, shape: gown, coat: 0x6fc0a4, legs: C.cream, cuff: C.cream, sleeve: 0x6fc0a4, skin: 0xf3c89c, belt: [C.cream, .29, .86], mood: .02 });
+    M(h, ball(.37, 22), 0x5a2f22, 0, .37, -.08); M(h, ball(.17, 16), 0x5a2f22, .2, .74, -.1); M(h, ring(.12, .03), C.cream, .17, .64, -.08, Math.PI / 2); M(b, box(.4, .74, .05), 0xffffff, 0, .56, .345, -.16); M(b, ball(.09, 12), 0x2f9a76, 0, .74, .36, 0, 0, .6, [.6, 1.1, .35]);
+    for (const s of [-1, 1]) { M(h, ring(.1, .014, 18), C.dark, s * .135, .33, .36); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); } M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The first driver (Stage 26): An's grandmother, in the blue coat and cap of her route. */
+  granny: { size: .96, make() {
+    const { g, b, h } = person({ id: 'granny', long: 1, wide: .32, shape: gown, coat: 0x2f5f8a, legs: C.cream, cuff: C.gold, sleeve: 0x2f5f8a, skin: 0xf6cba6, belt: [C.gold, .3, .86], mood: -.04 });
+    M(h, ball(.37, 22), 0xc9c4d0, 0, .35, -.09); M(h, ball(.17, 16), 0xc9c4d0, 0, .22, -.42); M(h, tube(.4, .37, .17, 24), 0x2f5f8a, 0, .62, -.02); M(h, ball(.4, 22), 0x2f5f8a, 0, .7, -.03, 0, 0, 0, [1.06, .4, 1.06]); M(h, ball(.3, 18), C.ink, 0, .56, .26, 0, 0, 0, [1, .14, .75]); M(h, ball(.06, 12), C.gold, 0, .66, .38);
+    for (const s of [-1, 1]) { M(h, ring(.1, .013, 18), 0x6a5a48, s * .135, .33, .36); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(b, ball(.035, 8), C.gold, s * .1, 1, .3); } M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** Her husband, An's grandfather: bald, a white moustache, and a cook's apron. */
+  grandpa: { size: 1, make() {
+    const { g, b, h } = person({ id: 'grandpa', wide: .36, shape: slim, coat: 0x8a5a34, legs: 0x5a4a6a, cuff: 0xf2d9a0, sleeve: 0x8a5a34, skin: 0xf0c08c, belt: [C.dark, .3, .84], brow: 0xf6efe0, mood: -.12 });
+    for (const s of [-1, 1]) { M(h, ball(.12, 14), 0xf6efe0, s * .33, .3, -.06); M(h, ball(.085, 12), 0xf6efe0, s * .08, .2, .345, 0, 0, s * -.35, [1.3, .55, .6]); } M(b, box(.5, .62, .05), 0xfff1cf, 0, .72, .33, -.1); M(b, box(.2, .16, .04), C.verm, 0, .66, .38, -.1); M(h, ball(.06, 10), 0xe8a878, 0, .26, .37); return g;
   } },
   /** The porter of the hotel in the luggage rack (Stage 21): a red coat with two rows of gold buttons, and a round cap. */
   porter: { size: 1, make() {

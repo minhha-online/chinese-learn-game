@@ -37,6 +37,8 @@ import './stages/noodle';
 import './stages/hotel';
 import './stages/classphoto';
 import './stages/race';
+import './stages/minute';
+import './stages/kitchen';
 import './stages/journey';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';

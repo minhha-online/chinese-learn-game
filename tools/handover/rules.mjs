@@ -52,6 +52,16 @@ export function clashes(parts, common = () => new Set()) {
   return out;
 }
 
+/**
+ * The files that two commits had already where they parted: one is built on top of the other. git: runs git with these words and gives its text.
+ * A branch that took in both main and an earlier stage parted from that stage in more than one place, and git names only one of them unless asked for all.
+ */
+export function commonFiles(git) {
+  const trees = new Map(), list = text => text.split('\n').filter(Boolean);
+  const tree = base => { if (!trees.has(base)) trees.set(base, list(git('ls-tree', '-r', '--name-only', base))); return trees.get(base); };
+  return (a, b) => new Set(list(git('merge-base', '--all', a, b)).flatMap(tree));
+}
+
 /** The names of the steps that a stage's code makes, such as ya_intro. */
 export const stepsIn = code => [...code.matchAll(/^\s*(?:\{ )?([a-z]{2}_\w+)\s*:/gm)].map(m => m[1]);
 
