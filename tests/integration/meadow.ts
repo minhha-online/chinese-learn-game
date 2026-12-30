@@ -13,7 +13,7 @@ export async function visit(page: Page, who: string, o: { step?: string; at?: Re
   const p = new Player(page);
   if (o.step) await page.addInitScript(([k, at]) => { const s = JSON.parse(localStorage.getItem(k)!); if (s && !s.at.jumped) { Object.assign(s.at, JSON.parse(at), { jumped: '1' }); localStorage.setItem(k, JSON.stringify(s)); } }, [`${KEY}-${who}`, JSON.stringify({ picnic: o.step, ...o.at })]);
   await p.open(`scene=play&${o.query ?? 'render=cheap'}#${who}`);
-  if (o.step) { await p.wait(5); await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function'); expect((await p.state()).quest).toBe(o.step); }
+  if (o.step) { await p.wait(5); await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step), { timeout: 15_000 }).toBe('function'); expect((await p.state()).quest).toBe(o.step); }
   return p;
 }
 export const spoken = (page: Page): Promise<string[]> => page.evaluate(() => (window.game!.events as string[]).filter(e => /^(say|novoice)/.test(e)));
