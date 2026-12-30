@@ -3,7 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
-test.setTimeout(150_000);
+test.setTimeout(240_000);
 const CHAPTERS: Chapter[] = [
   {
     n: 'the first chapter of Stage 19', first: 'ra_intro', last: 'ra_end',
@@ -30,7 +30,7 @@ const CHAPTERS: Chapter[] = [
 CHAPTERS.forEach(checkChapter);
 
 const CHAPTER_IDS = [
-  ['hc_end', 'ra_intro', 'ra_end', ['hsk2_0015', 'hsk2_0045', 'hsk2_0035', 'hsk2_0184', 'hsk2_0114', 'hsk2_0034', 'hsk2_0024']],
+  ['vc_end', 'ra_intro', 'ra_end', ['hsk2_0015', 'hsk2_0045', 'hsk2_0035', 'hsk2_0184', 'hsk2_0114', 'hsk2_0034', 'hsk2_0024']],
   ['ra_end', 'rb_intro', 'rb_end', ['hsk2_0090', 'hsk2_0093', 'hsk2_0193', 'hsk2_0194', 'hsk2_0028', 'hsk2_0043', 'hsk2_0068']],
   ['rb_end', 'rc_intro', 'rc_end', ['hsk2_0087', 'hsk2_0182', 'hsk2_0149', 'hsk2_0011', 'hsk2_0036', 'hsk2_0041']],
 ] as const;

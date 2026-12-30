@@ -26,8 +26,11 @@ export const rich = (s: string | Both): string => T(s).split(/([“(]*\p{Script=
   return (cut ? drawn(start + chars.slice(0, cut).join('')) : '') + ([...kept].length > 1 ? `<span style="white-space:nowrap">${drawn(kept)}</span>` : drawn(kept));
 }).join('');
 
-/** A line on its own: a full stop never stands alone at the start of a row. */
-const whole = (zh: string): string => (zh.match(/[^。！？，][。！？，]|./gu) ?? []).map(p => p.length > 1 ? `<span style="white-space:nowrap">${rich(p)}</span>` : rich(p)).join('');
+/** A line on its own: no word is torn in two, and a full stop never stands alone at the start of a row. */
+const whole = (zh: string): string => {
+  const words = (about(zh)?.words ?? []).filter(w => w.length > 1 && w.length < 5).sort((a, b) => b.length - a.length);
+  return (zh.match(new RegExp(`(?:${[...words, '[^。！？，]'].join('|')})[。！？，]|${[...words, '.'].join('|')}`, 'gu')) ?? []).map(p => p.length > 1 ? `<span style="white-space:nowrap">${rich(p)}</span>` : rich(p)).join('');
+};
 /** A line of the film: a part between two marks stays in one row. */
 const parted = (zh: string): string => (zh.match(/“?[^，。！？：…“]+[，。！？：…”]*/gu) ?? []).map(p => `<span style="white-space:nowrap">${rich(p)}</span>`).join('<wbr>');
 /** A Chinese text with as much help as the player still needs. */

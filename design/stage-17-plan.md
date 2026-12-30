@@ -97,7 +97,7 @@ As in Stages 9 to 16 (`src/game/skill.ts`), fitted anew at the start of each cha
 
 - The end of Stage 16 (`kc_end`) leads on to `ha_intro`, and `tests/integration/story.spec.ts` plays it. The person checks this step by playing after Stage 18 is finished.
 - The three chapters lead on to each other already, each begins and ends with “Nghỉ, về làng”, and `tests/integration/phone.spec.ts` plays them.
-- After `hc_end` the story waits. Stage 18 begins where `hc_end` gets its `next`: the first lanterns are on the river, seen from the tower, in the evening.
+- `hc_end` leads on to `va_intro` of Stage 18: the lanterns come up the river (`design/stage-18-plan.md`).
 
 ## Not checked
 
