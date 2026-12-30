@@ -7,7 +7,7 @@ Each agent owns a specific domain, enforcing separation of concerns and quality.
 
 @AGENTS.md
 
-You are Claude in that table. `assets/data/chinese/` belongs to Antigravity: read it, never edit it.
+Edit `assets/data/chinese/` only when you have claimed a data job in `STATUS.md`; otherwise read it only.
 
 ## Technology Stack
 

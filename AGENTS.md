@@ -1,19 +1,21 @@
 # Rules for every AI in this repo
 
-A game for learning Chinese. Claude and Antigravity work here and meet only through GitHub. Codex is not working on this project for now.
+A game for learning Chinese. Any AI may work here (Claude, Codex, Antigravity or another), and they meet only through GitHub.
 
-| AI | Job | May change |
-|---|---|---|
-| Claude | Builds the game and reviews commits on `main` | Everything except `assets/data/chinese/` |
-| Antigravity | Writes the Chinese data | `assets/data/chinese/` and `STATUS.md` only |
+No job belongs to one AI. Take any unclaimed work in `STATUS.md`, and write your own name on the claim. The claim decides what you may change:
+
+| Job | May change |
+|---|---|
+| Game: build, fix, review | Everything except `assets/data/chinese/` |
+| Chinese data | `assets/data/chinese/` and `STATUS.md` only |
 
 - Commit and push directly to `main`. No pull request or manual merge needed.
 - This includes every stage: put stage work on `main`, never leave it on another branch. If your tool starts you on its own branch, push your commits to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
 - **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (`npm run build:single`, then `npx playwright test <file>`). Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. Never skip a test.
 - Pull the latest `main` before you start and again before you push. Never force-push.
-- Found a problem in a file you don't own? Tell the person. Don't edit it.
+- Found a problem in files outside the job you claimed? Tell the person, or claim that job too. Never edit what another AI has claimed.
 
-`CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude's own workflow. Other AIs can ignore them, except a plan that `STATUS.md` links to.
+`CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude Code's workflow. Other AIs can ignore its tooling, but read the plan and design notes for the work they claim.
 
 ## One connected story
 
@@ -39,7 +41,7 @@ The person's rule, for every AI:
 
 A push that changes a stage (`src/stages/`, `data/stages/`) without `STATUS.md` fails the check **Check status**.
 
-## Writing data (Antigravity)
+## Writing data
 
 - Format: `tools/data/words.schema.json`. Example to copy: `tools/data/words_sample.json`.
 - Files: `assets/data/chinese/words_hsk<level>_<part>.json`, such as `words_hsk1_01.json`. At most 50 words each, so a person can review one.
@@ -57,12 +59,12 @@ pip install -r tools/data/requirements.txt
 python tools/data/check_data.py
 ```
 
-## Review guidelines (Claude)
+## Review guidelines
 
-Report problems in the word lists to the person. Don't edit them.
+When reviewing, report problems in the word lists to the person. Edit them only under a data claim.
 
 The checker in GitHub Actions covers the format. Look for what it can't see.
 
 - **Data:** check every word. Wrong tone or reading (多音字 such as 行, 长, 了), wrong or unnatural Vietnamese or English, unnatural example sentence, wrong HSK level. Give the `id`, the current text and the correction.
 - **Code:** bugs a player would hit, lost or corrupted progress, wrong answers marked right or right ones marked wrong, word lists loaded in a way that breaks when a file is added. Skip style remarks.
-- A commit that changes files its author doesn't own is a problem to report.
+- A commit that changes files outside its author's claimed job is a problem to report.
