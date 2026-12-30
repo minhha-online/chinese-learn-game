@@ -117,7 +117,7 @@ describe('a lost round', () => {
 
 describe('a question', () => {
   const known = new Set(ALL), can = canOf(ALL);
-  it('puts only words beside the right one that must be told apart: same class or look-alikes, never near ones', () => {
+  it('puts only words beside the right one that must be told apart: same class or look-alikes, never near ones', { timeout: 30_000 }, () => { // every word in every kind, among all sentences: pure work, and more with each stage
     for (const w of ALL) for (const kind of can(w)) for (let seed = 1; seed <= 12; seed++) {
       const z = pose({ w, k: kind }, known, ['茶', '我', '大', '买'], f, makeRng(seed)), tag = `${w} ${kind}`, side = [w, ...z.others];
       if (['T1', 'T7', 'T10'].includes(kind)) expect(z.others.length, tag).toBe(2);

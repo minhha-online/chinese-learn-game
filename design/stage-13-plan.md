@@ -84,6 +84,14 @@ As in Stages 9 to 12 (`src/game/skill.ts`), fitted anew at the start of each cha
 - In 写一个汉字 a slip was put down to 一个, which is no word of the list: the step has to name the word of each row (`about`).
 - 课 and 读 were taught and then never tested on their own.
 - The name over the panel fell back to the old villager after the last answer of a listening scene. `name` must not become empty where the speaker is no one of the five.
+- With six more beginnings and ends, one test that visits all of them ran out of time. The story test now takes three chapters at a time, and a new stage gets its own part by itself.
+- On a phone with a slightly taller font, the text of `tc_tailor` covered the tailor and the Word-Eater. GitHub's machine found it, this one had 36 pixels left. Everybody stands higher there now; the other scenes have 60 or more.
+
+## In the one story
+
+- `sc_end` leads on to `ta_intro`, also for a player whose save already waits there. Each chapter begins and ends with “Nghỉ, về làng”, and the old villager by the well leads back to where the story was left.
+- After `tc_end` the story waits. Stage 14 begins where `tc_end` gets its `next`.
+- `tests/integration/story.spec.ts` plays the three chapters on the normal save.
 
 ## Not checked
 
