@@ -5,7 +5,7 @@ import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { test } from 'node:test';
-import { board, claim, clashText, clashes, readRuns, readStages, stepsIn, turn } from './rules.mjs';
+import { board, claim, clashText, clashes, connecting, lock, readRuns, readStages, stepsIn, turn } from './rules.mjs';
 
 const TOOL = resolve('tools/handover/handover.mjs');
 const STATUS = `# Status
@@ -88,6 +88,17 @@ test('a stage that is taken, or a branch that has a stage, cannot claim', () => 
 test('the board says whose turn it is, what clashes and what is free', () => {
   const stages = readStages(STATUS), o = { stages, onMain: new Set([10]), tested: new Set([10]), runs: readRuns([RUN]), built: new Set([11]), dates: new Map(), clash: [] };
   const text = board({ ...o, turn: turn(o) }); assert.match(text, /\*\*Stage 11, Two\*\* .*may connect now/); assert.match(text, /Next free: \*\*Stage 13, Four\*\*/);
+});
+
+test('only one AI connects a stage, until its mark is three hours old', () => {
+  const now = new Date('2026-12-30T16:00:00Z'), later = h => new Date(+now + h * 3600e3), one = lock(STATUS, { n: 11, who: 'Claude', now }), left = t => readStages(t).find(s => s.n === 11).left;
+  assert.equal(connecting(left(one), later(1)), 'Claude'); assert.match(left(one), /^\*\*Connecting now: Claude, 2026-12-30 16:00 UTC\.\*\* Built on branch/); assert.equal(readStages(one)[1].branch, 'claude/two');
+  assert.throws(() => lock(one, { n: 11, who: 'Codex', now: later(2) }), /by Claude/);
+  const two = lock(one, { n: 11, who: 'Codex', now: later(4) }); assert.equal(connecting(left(two), later(4)), 'Codex'); assert.equal(two.match(/Connecting now/g).length, 1);
+});
+
+test('a stage that is still being built, or that nobody claimed, cannot connect', () => {
+  assert.throws(() => lock(STATUS, { n: 12, who: 'Claude', now: new Date() }), /still being built/); assert.throws(() => lock(STATUS, { n: 13, who: 'Claude', now: new Date() }), /not claimed/);
 });
 
 test('two chats that claim at the same moment get two different stages', async () => {
