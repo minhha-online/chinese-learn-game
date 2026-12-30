@@ -45,8 +45,6 @@ export interface Step {
   /** The test this is, and the words it is about. A step with words and no kind teaches and tests nothing. */
   kind?: KindId;
   words?: string[];
-  /** Overrides hanzi -> word id for polyphones in this step (e.g. { 得: 'hsk3_0087' }). */
-  ids?: Record<string, string>;
   /** Shows words for the first time: nothing is counted, right or wrong. */
   teach?: boolean;
   /** A first guess at a word nobody taught yet: right counts, wrong costs nothing. */
@@ -188,9 +186,9 @@ export function to(id: string): void {
 }
 
 const GOOD = [0xf2b32c, 0xfff1cf, 0xd8342b, 0x2fb58c];
-const idOf = (hanzi: string, s = step()): string => s?.ids?.[hanzi] ?? (book.byId.has(hanzi) ? hanzi : book.get(hanzi).id);
+const idOf = (hanzi: string): string => book.get(hanzi).id;
 /** Notes that a word was seen, without testing it. */
-export function seen(hanzi: string, id?: string): void { meet(save, id ?? idOf(hanzi)); store(); }
+export function seen(hanzi: string): void { meet(save, idOf(hanzi)); store(); }
 
 function win(words: readonly string[]): void { for (const w of words) if (!g.won.includes(w)) g.won.push(w); }
 
@@ -199,17 +197,17 @@ export function solved(reveal?: string): void {
   if (q.done) return;
   const s = step(), words = s.words ?? [], at = s.at?.() ?? me;
   q.done = true; q.t = 0; q.msg = null; q.reveal = reveal ?? s.line;
-  if (words.length && s.teach) for (const w of words) meet(save, idOf(w, s));
+  if (words.length && s.teach) for (const w of words) meet(save, idOf(w));
   else if (words.length) {
     g.asked++;
     if (!q.miss) g.clean++;
-    for (const w of words) if (!q.spoiled.includes(w)) right(save, idOf(w, s), s.kind ?? null, today(), RULES);
+    for (const w of words) if (!q.spoiled.includes(w)) right(save, idOf(w), s.kind ?? null, today(), RULES);
     win(words); noteSkill(s);
   }
   s.onSolved?.();
   store();
   sfx.good(); burst(at.x, 1.4, at.z, 36, GOOD);
-  if (q.reveal && !(s.hear && !s.once && !reveal)) say(q.reveal, false, s.ids?.[q.reveal]);
+  if (q.reveal && !(s.hear && !s.once && !reveal)) say(q.reveal);
   paint();
 }
 
@@ -220,13 +218,13 @@ const blame = (words?: string[]): string[] => blamed(step().words ?? [], words).
 export function missed(msg: Both, id?: string, words?: string[]): void {
   if (q.done) return;
   const s = step();
-  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); if (!s.guess) for (const w of lost) if (!s.spare?.includes(w)) miss(save, idOf(w, s), s.kind ?? null, today(), RULES); if (lost.length) store(); }
+  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); if (!s.guess) for (const w of lost) if (!s.spare?.includes(w)) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
   q.miss++; q.slips++; q.msg = msg; q.hurt = 1; me.goal = null;
   if (id) q.gone.push(id);
   sfx.bad();
   if (s.once) {
     q.done = q.failed = true; q.t = 0; q.reveal = s.line; g.asked++; noteSkill(s); store();
-    if (q.reveal) say(q.reveal, false, s.ids?.[q.reveal]);
+    if (q.reveal) say(q.reveal);
   } else if (s.hear) { q.spoke = false; q.t = -.8; }
   s.onMiss?.();
   paint();
@@ -258,7 +256,7 @@ export const stray = (): string[] => { const all = step()?.words ?? [], names = 
 /** How much help to show for a Chinese text: that of its least known word. */
 export function help(zh: string): { mean: boolean; py: boolean } {
   if (q.peek) return { mean: true, py: true };
-  const s = step(), words = about(zh, s?.ids?.[zh])?.words ?? [], gone = words.length ? Math.min(...words.map(w => helpGone(save.words[s?.ids?.[w] ?? book.find(w)?.id ?? ''], RULES))) : 0;
+  const words = about(zh)?.words ?? [], gone = words.length ? Math.min(...words.map(w => helpGone(save.words[book.find(w)?.id ?? ''], RULES))) : 0;
   return { mean: gone < 1, py: gone < 2 };
 }
 /** Shows the hidden help again. */
@@ -268,7 +266,7 @@ export function peek(): void { q.peek = true; paint(); }
 export function tickQuest(dt: number): void {
   const s = step();
   q.t += dt; q.hurt = clamp(q.hurt - dt * 1.4, 0, 1);
-  if (s.hear && s.line && !q.spoke && !q.done && q.t > .45) { q.spoke = true; say(s.line, false, s.ids?.[s.line]); }
+  if (s.hear && s.line && !q.spoke && !q.done && q.t > .45) { q.spoke = true; say(s.line); }
   if (q.note && dist(q.note) > q.note.reach + 1.6) { q.note = null; paint(); }
 }
 /** The name of a kind of test, for the panel. */

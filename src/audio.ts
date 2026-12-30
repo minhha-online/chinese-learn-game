@@ -7,7 +7,7 @@ import { about } from './content/content';
 export const events: string[] = [];
 
 const FILES = import.meta.glob<string>('../assets/audio/voice/*.mp3', { query: '?url', import: 'default', eager: true });
-const fileOf = (zh: string, slow?: boolean, id?: string): string | undefined => { const a = about(zh, id); return a ? FILES[`../assets/audio/voice/${a.voice}${slow ? '_slow' : ''}.mp3`] : undefined; };
+const fileOf = (zh: string, slow?: boolean): string | undefined => { const a = about(zh); return a ? FILES[`../assets/audio/voice/${a.voice}${slow ? '_slow' : ''}.mp3`] : undefined; };
 
 let audio: { ac: AudioContext; out: GainNode } | null = null, device: SpeechSynthesisVoice | null = null;
 export let muted = false;
@@ -80,7 +80,7 @@ if (window.speechSynthesis) { findDevice(); speechSynthesis.addEventListener?.('
 export const canHear = (zh: string): boolean => !muted && (!!fileOf(zh) || !!device);
 
 /** Whether there is a recording, sound on or off: a listening test needs one. */
-export const recorded = (zh: string, id?: string): boolean => !!fileOf(zh, false, id);
+export const recorded = (zh: string): boolean => !!fileOf(zh);
 
 const clips = new Map<string, AudioBuffer>();
 let playing: { stop?: () => void } | null = null;
@@ -111,12 +111,12 @@ async function playClip(url: string, zh: string): Promise<void> {
 export const talk = { t: 0 };
 
 /** Says a Chinese text: the recording, else the device's own voice. */
-export function say(zh: string, slow?: boolean, id?: string): void {
+export function say(zh: string, slow?: boolean): void {
   talk.t = .5 + [...zh].length * .28 * (slow ? 1.6 : 1);
   events.push('say ' + zh);
   hush();
   if (muted || swallowed) return;
-  const url = fileOf(zh, slow, id);
+  const url = fileOf(zh, slow);
   if (url) { void playClip(url, zh); return; }
   if (!device) return;
   const u = new SpeechSynthesisUtterance(zh);

@@ -30,17 +30,17 @@ const short = (c: string): boolean => HZ[c].s.length <= tune.write_max_strokes;
 const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && short(c));
 
 /** One syllable with a tone of its own and a recording: it can be flown. */
-const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyin).length === 1 && recorded(w.hanzi, w.id);
+const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyin).length === 1 && recorded(w.hanzi);
 
 /** Words of Stages 9 to 11 that are met by ear and eye only, so far: nobody showed the player how to write all of them. */
 const UNWRITTEN = ['牛奶', '苹果', '水果', '喜欢', '面条儿', '一点儿', '孩子', '小朋友', '认识', '高兴', '没关系', '不客气'];
-/** The kinds of test this word can be asked in, of those built so far. */
-export function kindsFor(id: string, poolSize: number): KindId[] {
-  const w = word(id), out: KindId[] = [], written = !UNWRITTEN.includes(w.hanzi);
+/** The kinds of test this word can be asked in, of those built so far. all: also in writing where nobody showed it yet, for a word that is still missing at the end of a land. */
+export function kindsFor(id: string, poolSize: number, all = false): KindId[] {
+  const w = word(id), out: KindId[] = [], twin = book.shared(w), written = all || !UNWRITTEN.includes(w.hanzi);
   if (poolSize >= 3) out.push('T5');
   if (poolSize >= 3 && single(w)) out.push('T4');
-  if (recorded(w.hanzi, w.id)) out.push('T9');
-  if (flies(w)) out.push('T2');
+  if (recorded(twin ? w.example.hanzi : w.hanzi)) out.push('T9');
+  if (!twin && flies(w)) out.push('T2'); // 过 by itself could be either word
   if (SPLIT[w.hanzi]) out.push('T3');
   if (!written) return out;
   if (writable(w)) {
@@ -60,13 +60,15 @@ export function alike(a: string, b: string): boolean {
 
 /** A step that asks one question at a spot. */
 export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'once' | 'buttons' | 'onSolved'>): Step {
-  const w = word(qn.id), shown = word(qn.shown), len = Math.hypot(at.x - at.px, at.z - at.pz), ux = (at.x - at.px) / len, uz = (at.z - at.pz) / len;
+  const w = word(qn.id), key = book.key(w), twin = book.shared(w), shown = word(qn.shown), len = Math.hypot(at.x - at.px, at.z - at.pz), ux = (at.x - at.px) / len, uz = (at.z - at.pz) / len;
   /** A point of the row the boards stand in: side steps to the player's right. */
   const row = (side: number, near = 0): { x: number; z: number } => ({ x: at.x - uz * side - ux * near, z: at.z + ux * side - uz * near });
   const stand = (i: number, side: number, text: Parameters<typeof putBoard>[1]): void => { const p = row(side); putBoard(i, text, p.x, p.z, at.px, at.pz, LIFT); };
   const go = (side: number, o: Partial<Target>): Target => ({ ...row(side, .9), reach: 1.1, y: 4.3, ...o });
-  const all = { ...base, kind: qn.kind, words: [w.hanzi], ids: { [w.hanzi]: w.id }, line: w.hanzi, at: () => at };
+  const all = { ...base, kind: qn.kind, words: [key], line: key, at: () => at };
   const prop = qn.kind === 'T13';
+  /** A game that names its word by the character alone, made to count for the word that was asked: 过 is two. */
+  const mine = (s: ReturnType<typeof hunt>): ReturnType<typeof hunt> => ({ ...s, words: [key], go: () => (s.go?.() ?? []).map(t => ({ ...t, words: t.words?.map(x => x === w.hanzi ? key : x) })) });
   /** Wukong steps to the right, so the question is in plain sight. */
   const stepAside = (): void => { const p = row(2.9, .6); Object.assign(me, { x: p.x, z: p.z, r: Math.atan2(at.x - p.x, at.z - p.z) }); };
   const focus = (): ReturnType<NonNullable<Step['focus']>> => ({ x: at.x, y: prop ? 1 : 1.75 + LIFT, z: at.z, d: prop ? 5.6 : 6.4, side: .2, yaw: Math.atan2(-ux, -uz) });
@@ -85,18 +87,18 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
   if (qn.kind === 'T4') {
     const chars = [w, ...qn.others.map(word)].flatMap(x => hanziOf(x.hanzi).slice(0, 1)), name = (ch: string): Word => [w, ...qn.others.map(word)].find(x => x.hanzi.startsWith(ch))!;
     return {
-      ...all, ...hunt({
+      ...all, ...mine(hunt({
         chars: [...new Set(chars)], seek: [w.hanzi], ring: { x: at.x, z: at.z, r: Math.min(2.6, len * .75) },
         ask: () => V(`Mấy chữ chạy tán loạn! Bắt chữ có nghĩa là “${w.meaning.vi}”.`, `The characters are running about! Catch the one that means “${w.meaning.en}”.`),
         wrong: ch => { const x = name(ch); return V(`Nhầm rồi! Đây là ${x.hanzi}: “${x.meaning.vi}”.`, `Not this one! This is ${x.hanzi}: “${x.meaning.en}”.`); },
-      }), line: w.hanzi,
+      })), line: key,
     };
   }
   if (qn.kind === 'T9') {
     const honest = shown.id === w.id, no = V(`Không phải! Bạn vừa nghe ${w.hanzi}, là “${w.meaning.vi}”.`, `No! You heard ${w.hanzi}, which means “${w.meaning.en}”.`);
     return {
-      ...all, hear: true,
-      say: V('Nghe một từ, rồi nhìn tấm biển ở giữa. Khớp nhau thì tới 对 (đúng), không khớp thì tới 不对 (sai).', 'Hear a word, then look at the middle board. If they match, walk to 对 (right). If not, walk to 不对 (wrong).'),
+      ...all, hear: true, ...twin && { line: w.example.hanzi },
+      say: twin ? V(`Nghe cả câu. Chữ ${w.hanzi} trong câu có nghĩa như tấm biển ở giữa không? Có thì tới 对, không thì tới 不对.`, `Hear the whole sentence. Does its ${w.hanzi} mean what the middle board says? If so, walk to 对. If not, to 不对.`) : V('Nghe một từ, rồi nhìn tấm biển ở giữa. Khớp nhau thì tới 对 (đúng), không khớp thì tới 不对 (sai).', 'Hear a word, then look at the middle board. If they match, walk to 对 (right). If not, walk to 不对 (wrong).'),
       enter: () => { stand(0, 0, { caption: T(shown.meaning) }); stand(1, -2.8, { hz: '对' }); stand(2, 2.8, { hz: '不对' }); },
       go: () => [go(-2.8, { id: 'yes', ...(honest ? { act: () => solved() } : { no }) }), go(2.8, { id: 'no', ...(honest ? { no } : { act: () => solved() }) })],
     };
@@ -115,10 +117,10 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
   if (qn.kind === 'T3') {
     const turn = Math.atan2(-ux, -uz), middle = row(0, -.6), gap = innerHeight > innerWidth ? 1.5 : 1.9;
     return {
-      ...all, ...forge({
+      ...all, ...mine(forge({
         rounds: [{ ch: w.hanzi, word: w.hanzi, stray: strayParts(w.hanzi, 2, Number(qn.id.slice(-1))), say: V(`Rèn chữ có nghĩa là “${w.meaning.vi}”: nhặt hai mảnh ghép lại.`, `Forge the word that means “${w.meaning.en}”: pick up two parts that join.`) }],
         where: (i, n) => row((i - (n - 1) / 2) * gap, .9), anvil: { ...middle, y: 2.9, turn }, size: 1.2,
-      }), line: w.hanzi,
+      })), line: key,
     };
   }
   if (qn.kind === 'T12') {

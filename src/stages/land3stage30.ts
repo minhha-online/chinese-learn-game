@@ -21,10 +21,10 @@ import { ROOM, hears, shine, thing } from './shop';
 
 /** The new words of the three chapters (HSK 3, 20 entries). */
 export const SPLIT_BOARD = ['出发', '高铁', '晚点', '起飞', '检票', '护照', '检查'];
-export const NINE_MINUS_FIVE = ['必须', '得', '迟到', '刻', '差', '才', '急'];
+/** 得 as děi, must: an entry of its own, never 得 (de) or 得 (dé). */
+const DEI = '得:hsk3_0087';
+export const NINE_MINUS_FIVE = ['必须', DEI, '迟到', '刻', '差', '才', '急'];
 export const LONG_EXPOSURE = ['着急', '马上', '半天', '相机', '照片', '拍照'];
-/** Polyphone override: hsk3_0087 is 得 (děi, must). Never touch hsk2_0032 (de) or hsk3_0083 (dé). */
-const DEI: Record<string, string> = { 得: 'hsk3_0087' };
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
 const AN = V('An An', 'An'), ATTENDANT = V('Nhân viên ga', 'The attendant');
 const FOUR: Focus = { ...WIDE, y: 1.5, d: 12.6, tall: { y: .8, d: 21 } };
@@ -47,10 +47,10 @@ const attendant = (x: number, z: number, more: Partial<Guest> = {}): void => put
 
 interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
 interface Call { need: string; words: string[]; short: string; full: string; meant: Both; win?: () => void }
-const fourByEar = (o: { who: Both; row: Row; calls: Call[]; ids?: Record<string, string>; next: string; say: Both; after: Both; label: Both; stand: () => void; state?: Partial<StationState>; keepState?: boolean }): Step => {
+const fourByEar = (o: { who: Both; row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; stand: () => void; state?: Partial<StationState>; keepState?: boolean }): Step => {
   const lay = (): void => { clearCloth(); for (const s of Object.values(o.row)) s.put(s.x); o.stand(); };
   const s = byEar(craft, {
-    who: 'villager', kind: 'T10', words: [...new Set(o.calls.flatMap(c => c.words))], ids: o.ids, from: [2.8, 4.8], folk: [], next: o.next, watch: FOUR, enter: lay, calm: lay,
+    who: 'villager', kind: 'T10', words: [...new Set(o.calls.flatMap(c => c.words))], from: [2.8, 4.8], folk: [], next: o.next, watch: FOUR, enter: lay, calm: lay,
     spots: Object.fromEntries(Object.entries(o.row).map(([k, { x }]): [string, Spot] => [k, { x, z: 1, y: 3.3, button: V('Chọn cái này', 'This one') }])),
     say: o.say, after: () => o.after,
     rounds: () => o.calls.map((c): Heard => ({
@@ -211,7 +211,7 @@ const CLOCK_ROW: Row = {
 };
 const CLOCK_CALLS: Call[] = [
   { need: 'must', words: ['必须'], short: 'l3s30_must_go', full: 'l3s30_must_go_not', meant: V('Bạn nghe 我必须走了: BẮT BUỘC phải đi.', 'You heard 我必须走了: I MUST go.') },
-  { need: 'dei', words: ['得'], short: 'l3s30_dei_go', full: 'l3s30_dei_go_not', meant: V('Bạn nghe 我得走了 (děi): PHẢI đi rồi.', 'You heard 我得走了 (děi): I HAVE TO go.') },
+  { need: 'dei', words: [DEI], short: 'l3s30_dei_go', full: 'l3s30_dei_go_not', meant: V('Bạn nghe 我得走了 (děi): PHẢI đi rồi.', 'You heard 我得走了 (děi): I HAVE TO go.') },
   { need: 'tardy', words: ['迟到'], short: 'l3s30_he_late', full: 'l3s30_he_late_not', meant: V('Bạn nghe 他迟到了: cậu ấy ĐẾN MUỘN.', 'You heard 他迟到了: he is LATE.') },
   { need: 'quarter', words: ['刻'], short: 'l3s30_quarter', full: 'l3s30_quarter_not', meant: V('Bạn nghe 八点一刻: tám giờ MỘT KHẮC (15 phút).', 'You heard 八点一刻: a QUARTER past eight.') },
 ];
@@ -272,29 +272,29 @@ const TWO: Record<string, Step> = {
     enter: () => { fresh(); show('l30clock815', 0, -4.3, .95); an(-2.4, -2.9, { r: .35 }); attendant(2.4, -2.9, { r: -.35, mood: 'wave' }); place(5, .8); },
     text: () => V('Trên bảng chỉ còn giờ 9:00. Chỉnh tới 9:05 thì sân ga trống không rồi kim phút tự quay ngược! Hãy nghe lời nhắc cuối để chỉnh đúng 差五分九点 (8:55). Chú ý: 得 ở đây đọc là děi (phải).', 'Only 9:00 stays on the board. Setting 9:05 plays an empty platform and rewinds the minute hand! Listen for the last check to set 差五分九点 (8:55). Note: 得 is read děi (must) here.'),
   })), { clock: '8:15' }),
-  l3s30b_teach1: station(teach({ who: 'sandy', ids: DEI, next: 'l3s30b_signs1', list: [
+  l3s30b_teach1: station(teach({ who: 'sandy', next: 'l3s30b_signs1', list: [
     { ch: '必', word: '必须', say: V('必 chắc chắn + 须 cần: bắt buộc phải làm là...', '必 certainly + 须 need: must do is...'), does: () => { clearCloth(); show('l30must', 0, -2.2, 1.05); shine(); } },
-    { ch: '得', word: '得', id: 'hsk3_0087', only: PARTS.得, say: V('Ở đây 得 đọc là děi: PHẢI đi! Khác hẳn de và dé.', 'Here 得 is read děi: MUST go! Distinct from de and dé.'), does: () => { clearCloth(); show('l30dei', 0, -2.2, 1.05); shine(); } },
+    { ch: '得', word: DEI, only: PARTS.得, say: V('Ở đây 得 đọc là děi: PHẢI đi! Khác hẳn de và dé.', 'Here 得 is read děi: MUST go! Distinct from de and dé.'), does: () => { clearCloth(); show('l30dei', 0, -2.2, 1.05); shine(); } },
     { ch: '迟', word: '迟到', say: V('迟 chậm + 到 tới: đến muộn là...', '迟 slow + 到 arrive: being late is...'), does: () => { clearCloth(); show('l30tardy', 0, -2.2, 1.05); shine(); } },
     { ch: '刻', word: '刻', say: V('Một vạch 15 phút trên đồng hồ: một khắc, 一刻.', 'One 15-minute notch on the clock: a quarter, 一刻.'), does: () => { clearCloth(); show('l30quarter', 0, -2.2, 1.05); shine(); } },
   ], after: V('必须 bắt buộc, 得 (děi) phải, 迟到 đến muộn, 刻 15 phút.', '必须 must, 得 (děi) have to, 迟到 late, 刻 quarter hour.') })),
-  l3s30b_signs1: station(impostor({ who: 'sandy', words: ['必须', '得', '迟到', '刻'], ids: DEI, next: 'l3s30b_hear1', say: V('Bảng giờ quanh đồng hồ bị xáo trộn. Tấm nào sai?', 'Signs around the clock got mixed up. Which one is wrong?'), after: V('Chính xác! Nghe lời nhắc cuối cùng trước giờ tàu chạy.', 'Right! Now hear the last check before departure.'), rounds: [
+  l3s30b_signs1: station(impostor({ who: 'sandy', words: ['必须', DEI, '迟到', '刻'], next: 'l3s30b_hear1', say: V('Bảng giờ quanh đồng hồ bị xáo trộn. Tấm nào sai?', 'Signs around the clock got mixed up. Which one is wrong?'), after: V('Chính xác! Nghe lời nhắc cuối cùng trước giờ tàu chạy.', 'Right! Now hear the last check before departure.'), rounds: [
     { said: NEXT, stands: [
       { hz: '刻', under: thing('l30quarter'), no: V('8:15 là 八点一刻: 刻 đúng rồi.', '8:15 is 八点一刻: 刻 is right.') },
-      { hz: '迟到', under: thing('l30dei'), lies: true, truth: '得' },
+      { hz: '迟到', under: thing('l30dei'), lies: true, truth: '得', words: ['迟到', DEI], said: DEI },
       { hz: '必须', under: thing('l30must'), no: V('Dấu chấm than đỏ: 必须 đúng rồi.', 'Red exclamation badge: 必须 is right.') },
     ] },
     { said: NONE, stands: [
       { hz: '刻', under: thing('l30tardy'), lies: true, truth: '迟到' },
-      { hz: '得', under: thing('l30dei'), no: V('Chữ děi bên chiếc vali vội: 得 đúng rồi.', 'The děi tag on the rushing bag: 得 is right.') },
+      { hz: '得', under: thing('l30dei'), words: [DEI], no: V('Chữ děi bên chiếc vali vội: 得 đúng rồi.', 'The děi tag on the rushing bag: 得 is right.') },
       { hz: '刻', under: thing('l30quarter'), no: V('Một khắc (15 phút): 刻 đúng thật!', 'One quarter (15 minutes): 刻 is right here!') },
     ] },
   ] })),
-  l3s30b_hear1: fourByEar({ who: ATTENDANT, row: CLOCK_ROW, calls: CLOCK_CALLS, ids: DEI, next: 'l3s30b_ink1', stand: () => attendant(0, -2.7, { mood: 'wave' }), label: V('Nghe lời nhắc giờ tàu', 'Listen to the clock check'), say: V('Nghe kỹ từng câu (nhớ děi là phải!). Đi tới đúng hình!', 'Listen to each check (děi means must!). Walk to the matching prop!'), after: V('Giờ tới lượt viết lại lời nhắc lên bảng đồng hồ.', 'Now write the checks onto the clock board.') }),
-  l3s30b_ink1: station(mend({ who: 'tripitaka', words: ['必须', '得', '迟到', '刻'], ids: DEI, trace: true, next: 'l3s30b_teach2', get only() { return { 得: PARTS.得, ...gaps({ 必: [2, 3, 4], 迟: [4, 5, 6], 刻: [4, 5, 6, 7] }) }; },
+  l3s30b_hear1: fourByEar({ who: ATTENDANT, row: CLOCK_ROW, calls: CLOCK_CALLS, next: 'l3s30b_ink1', stand: () => attendant(0, -2.7, { mood: 'wave' }), label: V('Nghe lời nhắc giờ tàu', 'Listen to the clock check'), say: V('Nghe kỹ từng câu (nhớ děi là phải!). Đi tới đúng hình!', 'Listen to each check (děi means must!). Walk to the matching prop!'), after: V('Giờ tới lượt viết lại lời nhắc lên bảng đồng hồ.', 'Now write the checks onto the clock board.') }),
+  l3s30b_ink1: station(mend({ who: 'tripitaka', words: ['必须', DEI, '迟到', '刻'], trace: true, next: 'l3s30b_teach2', get only() { return { 得: PARTS.得, ...gaps({ 必: [2, 3, 4], 迟: [4, 5, 6], 刻: [4, 5, 6, 7] }) }; },
     holes: [
       { hz: '我必须走了。', at: 1, caption: V('tôi bắt buộc phải đi', 'I must go'), line: lineOf('l3s30_must_go') },
-      { hz: '我得走了。', at: 1, caption: V('tôi phải đi (děi)', 'I have to go (děi)'), line: '得', id: 'hsk3_0087' },
+      { hz: '我得走了。', at: 1, caption: V('tôi phải đi (děi)', 'I have to go (děi)'), line: DEI },
       { hz: '他迟到了。', at: 1, caption: V('cậu ấy đến muộn rồi', 'he is late'), line: lineOf('l3s30_he_late') },
       { hz: '现在八点一刻。', at: 5, caption: V('tám giờ mười lăm', 'quarter past eight'), line: lineOf('l3s30_quarter') },
     ],
@@ -318,8 +318,8 @@ const TWO: Record<string, Step> = {
     ] },
   ] })),
   l3s30b_hear2: fourByEar({ who: ATTENDANT, row: WAIT_ROW, calls: WAIT_CALLS, next: 'l3s30b_say', stand: () => attendant(0, -2.7, { mood: 'wave' }), label: V('Nghe cách đọc giờ', 'Listen to the time'), say: V('Kém năm chín giờ, chín giờ mới tới, hay đừng vội? Đi tới đúng tấm!', 'Five to nine, not until nine, or don’t rush? Walk there!'), after: V('Rõ cả ba! Giờ đọc lệnh mở cửa lúc 8:55.', 'Clear! Now call out the 8:55 boarding order.') }),
-  l3s30b_say: station(errands(beside(() => attendant(-3.3, .2, { r: .5 })), { who: 'pigsy', words: ['迟到', '得', '走', '差', '开始', '检票'], ids: DEI, whole: true, next: 'l3s30b_ink2', after: V('Câu nào cũng chuẩn! Chỉ còn chỉnh đúng đồng hồ sân ga.', 'Both orders exact! Now set the station clock itself.'), rounds: [
-    { slots: [['别迟到', '别急'], ['我得', '我才'], ['走了', '来了']], want: ['别迟到', '我得', '走了'], about: ['迟到', '得', '走'], line: lineOf('l3s30_order_no_late'), does: timeOrder, gag: TIME_GAG, say: V('Nhắc trước khi đi: ĐỪNG ĐẾN MUỘN, TÔI PHẢI ĐI RỒI.', 'Say before leaving: DON’T BE LATE, I HAVE TO GO.'), said: NEXT },
+  l3s30b_say: station(errands(beside(() => attendant(-3.3, .2, { r: .5 })), { who: 'pigsy', words: ['迟到', DEI, '走', '差', '开始', '检票'], whole: true, next: 'l3s30b_ink2', after: V('Câu nào cũng chuẩn! Chỉ còn chỉnh đúng đồng hồ sân ga.', 'Both orders exact! Now set the station clock itself.'), rounds: [
+    { slots: [['别迟到', '别急'], ['我得', '我才'], ['走了', '来了']], want: ['别迟到', '我得', '走了'], about: ['迟到', DEI, '走'], line: lineOf('l3s30_order_no_late'), does: timeOrder, gag: TIME_GAG, say: V('Nhắc trước khi đi: ĐỪNG ĐẾN MUỘN, TÔI PHẢI ĐI RỒI.', 'Say before leaving: DON’T BE LATE, I HAVE TO GO.'), said: NEXT },
     { slots: [['差五分九点', '九点五分'], ['开始', '不'], ['检票', '迟到']], want: ['差五分九点', '开始', '检票'], about: ['差', '开始', '检票'], line: lineOf('l3s30_gate_5to9'), does: gateOrder, gag: GATE_GAG, say: V('Báo giờ mở cổng: CHÍN GIỜ KÉM NĂM, BẮT ĐẦU SOÁT VÉ.', 'Announce boarding: FIVE TO NINE, CHECK TICKETS.') },
   ] })),
   l3s30b_ink2: station(mend({ who: 'tripitaka', words: ['差', '才', '急'], hide: true, next: 'l3s30b_clock', get only() { return gaps({ 差: [4, 5, 6, 7, 8], 急: [5, 6, 7, 8] }); },
@@ -350,14 +350,14 @@ const TWO: Record<string, Step> = {
       wrong: id => V(`${SET_CLOCK_ROW[id].is.vi} Cần 差五分九点 (8:55)!`, `${SET_CLOCK_ROW[id].is.en} We need 差五分九点 (8:55)!`),
     }],
   }), { label: V('Chỉnh đồng hồ sân ga', 'Set the station clock'), name: () => ATTENDANT })), { clock: '8:15', barrier: false }),
-  l3s30b_pig: station(readable(lies({ words: ['必须', '得', '刻', '差'], ids: DEI, next: 'l3s30b_end', say: V('Bát Giới thử đọc giờ trên sân ga. Đúng thì 对, sai thì 不对!', 'Pigsy tries to read the platform clock. True: 对. False: 不对!'), after: V('Đồng hồ dừng ngay ngắn ở 8:55!', 'The clock holds steady at 8:55!'), rounds: [
+  l3s30b_pig: station(readable(lies({ words: ['必须', DEI, '刻', '差'], next: 'l3s30b_end', say: V('Bát Giới thử đọc giờ trên sân ga. Đúng thì 对, sai thì 不对!', 'Pigsy tries to read the platform clock. True: 对. False: 不对!'), after: V('Đồng hồ dừng ngay ngắn ở 8:55!', 'The clock holds steady at 8:55!'), rounds: [
     { line: lineOf('l3s30_five_to_9'), honest: true, words: ['差'], no: V('8:55 đúng là 差五分九点!', '8:55 really is 差五分九点!'), scene: () => show('l30clock855', 1.3, .1, .95) },
     { line: lineOf('l3s30_quarter'), honest: false, words: ['刻'], no: V('9:05 không phải 八点一刻 (8:15)!', '9:05 is not 八点一刻 (8:15)!'), scene: () => show('l30clock905', 1.3, .1, .95) },
-    { line: lineOf('l3s30_dei_go'), honest: true, words: ['得'], no: V('Chiếc vali gấp có chữ děi: 我得走了 đúng thật!', 'Rushing bag marked děi: 我得走了 is right!'), scene: () => show('l30dei', 1.3, .1, .95) },
+    { line: lineOf('l3s30_dei_go'), honest: true, words: [DEI], no: V('Chiếc vali gấp có chữ děi: 我得走了 đúng thật!', 'Rushing bag marked děi: 我得走了 is right!'), scene: () => show('l30dei', 1.3, .1, .95) },
     { line: lineOf('l3s30_must_go'), honest: false, words: ['必须'], no: V('Đây là đồng hồ 8:15, không phải dấu đỏ 必须!', 'That is 8:15, not the red badge 必须!'), scene: () => show('l30clock815', 1.3, .1, .95) },
   ] })), { clock: '8:55', barrier: true }),
-  l3s30b_end: station({ who: 'wukong', read: true, apart: true, next: 'l3s30c_intro', watch: () => FRONT, card: () => wonCard(NINE_MINUS_FIVE, g, DEI),
-    enter: () => { show('l30clock855', 0, -4.2, .95); an(-2.4, -2.9, { r: .35, mood: 'cheer' }); attendant(2.4, -2.9, { r: -.35, mood: 'cheer' }); place(5, .8); tomorrow('必须', 'hsk3_0087', '迟到', '刻', '差', '才', '急'); sfx.win(); },
+  l3s30b_end: station({ who: 'wukong', read: true, apart: true, next: 'l3s30c_intro', watch: () => FRONT, card: () => wonCard(NINE_MINUS_FIVE, g),
+    enter: () => { show('l30clock855', 0, -4.2, .95); an(-2.4, -2.9, { r: .35, mood: 'cheer' }); attendant(2.4, -2.9, { r: -.35, mood: 'cheer' }); place(5, .8); tomorrow(...NINE_MINUS_FIVE); sfx.win(); },
     say: V('8:55! Cánh cổng đã đứng yên. An giơ máy ảnh lên chờ thông báo thứ hai. Học tiếp hay nghỉ?', '8:55! The gate holds open. An lifts the camera to wait for the second announcement. Continue, or rest?') }, { clock: '8:55', barrier: true }),
 };
 
@@ -497,7 +497,6 @@ const THREE: Record<string, Step> = {
     enter: () => { show('l30final', 0, -4.3, 1.05); an(-2.4, -2.9, { r: .35, mood: 'cheer' }); attendant(2.4, -2.9, { r: -.35, mood: 'cheer' }); place(5, .8); sfx.win(); },
     text: () => V('Trong ảnh, “hôm qua” chỉ là ngày in trên tấm áp phích. Đoàn tàu thật ra tới vào HÔM NAY! Lật nhẹ tờ giấy ảnh, một tấm bản đồ phố xá hiện ngược mờ mờ phía sau...', 'In the photograph, “yesterday” is only the date on a poster. The train arrives TODAY! Behind the paper, a street map shows through in reverse...'),
   })), { clock: '8:55', barrier: true, photo: true }),
-  // Exit l3s30c_end: leave outgoing next link for Stage 31 owner (l3s31a_intro).
   l3s30c_end: station({ who: 'wukong', read: true, apart: true, watch: () => FRONT, card: () => wonCard(LONG_EXPOSURE, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s30a_intro') }],
     enter: () => { show('l30final', 0, -4.3, 1.05); an(-2.4, -2.9, { r: .35, mood: 'cheer' }); attendant(2.4, -2.9, { r: -.35, mood: 'cheer' }); place(5, .8); tomorrow(...LONG_EXPOSURE); sfx.win(); },
