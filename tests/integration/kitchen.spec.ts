@@ -24,9 +24,8 @@ const CHAPTERS: Chapter[] = [
 ];
 CHAPTERS.forEach(checkChapter);
 
-/** Stage 25 is not there yet: the first chapter opens by itself until it is linked. */
 const CHAPTER_IDS = [
-  ['ga_intro', 'ga_intro', 'ga_end', ['hsk2_0105', 'hsk2_0168', 'hsk2_0119', 'hsk2_0185', 'hsk2_0025', 'hsk2_0158', 'hsk2_0065', 'hsk2_0148']],
+  ['mc_end', 'ga_intro', 'ga_end', ['hsk2_0105', 'hsk2_0168', 'hsk2_0119', 'hsk2_0185', 'hsk2_0025', 'hsk2_0158', 'hsk2_0065', 'hsk2_0148']],
   ['ga_end', 'gb_intro', 'gb_end', ['hsk2_0127', 'hsk2_0049', 'hsk2_0082', 'hsk2_0046', 'hsk2_0047', 'hsk2_0023']],
   ['gb_end', 'gc_intro', 'gc_end', ['hsk2_0069', 'hsk2_0179', 'hsk2_0096', 'hsk2_0190', 'hsk2_0135', 'hsk2_0130']],
 ] as const;

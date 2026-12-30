@@ -55,6 +55,7 @@ for (const [id, zh] of [['family', '我想见家人。'], ['friends', '我想见
   await pick(p, id); await p.wait(20);
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 }); expect((await spoken(page)).at(-1)).toContain(zh);
   expect(p.errors).toEqual([]);
+  expect(await page.locator('#who').innerText(), 'the player speaks').toMatch(/^Bạn$/i);
 });
 
 /** What is said, and the thing that it means: whom somebody asks for, who is on the photo, and what one travels in. */
