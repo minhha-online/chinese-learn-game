@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { holds } from '../../src/game/holds';
 import type { Word } from '../../src/game/words';
 
-const vocab = readdirSync('assets/data/chinese').filter(f => /^words_hsk[12]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi);
+const vocab = readdirSync('assets/data/chinese').filter(f => /^words_hsk[123]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi);
 
 describe('words that could both be true', () => {
   it('never stand against each other, whichever is asked for', () => {
@@ -17,5 +17,13 @@ describe('words that could both be true', () => {
     expect(holds('上来', '上去')).toBe(false); expect(holds('下来', '下去')).toBe(false); expect(holds('上面', '下面')).toBe(false); expect(holds('回来', '回去')).toBe(false); expect(holds('床', '桌子')).toBe(false);
     for (const [a, b] of [['考', '考试'], ['姓', '姓名'], ['题', '问题'], ['词', '字'], ['懂', '知道'], ['本子', '书'], ['高中', '学校'], ['开学', '上学'], ['名', '名字'], ['错', '不对']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     expect(holds('高中', '小学')).toBe(false); expect(holds('教', '学')).toBe(false); expect(holds('本子', '笔')).toBe(false); expect(holds('画', '写')).toBe(false);
+  });
+  it('know the words of the airport (Stage 27)', () => {
+    for (const [a, b] of [['游', '游泳'], ['运动', '游泳'], ['爱好', '喜欢'], ['旅游', '出国'], ['机票', '票'], ['门票', '票'], ['上网', '网上'], ['有意思', '好看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['晴', '阴'], ['鸟', '飞'], ['机票', '门票'], ['有意思', '没意思'], ['外国', '中国'], ['万', '千'], ['机场', '车站']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the sorting hall (Stage 29)', () => {
+    for (const [a, b] of [['收', '收到'], ['丢', '不见'], ['地点', '地方'], ['信', '邮件'], ['箱子', '行李']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['收', '发'], ['张', '封'], ['纸', '信'], ['接', '带'], ['邮箱', '邮件']]) expect(holds(a, b), a + b).toBe(false);
   });
 });
