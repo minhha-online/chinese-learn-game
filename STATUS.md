@@ -32,6 +32,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 43, The visitor's toothbrush | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-43` ([plan](design/stage-43-plan.md)). Being built there; connects after Stage 42 |
 | Stage 44, A laugh behind the lens | doing | Claude, 2026-12-30 | On branch `claude/nice-cerf-fu30i5` ([plan](design/stage-44-plan.md)). Being built there; connects after Stage 43 |
 | Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Being built there; connects after Stage 44 |
+| Stage 46, Everyone was there | doing | Claude, 2026-12-30 | On branch `claude/quirky-lamport-merm6e` ([plan](design/stage-46-plan.md)). Being built there; connects after Stage 45 |
 
 ## Stages
 
@@ -82,7 +83,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 43, The visitor's toothbrush | doing | - | See "Going on now" |
 | 44, A laugh behind the lens | doing | - | See "Going on now" |
 | 45, Two sisters, one sleeve | doing | - | See "Going on now" |
-| 46, Everyone was there | todo | - | [Plan](design/stage-46-plan.md) ready. Connect after Stage 45 |
+| 46, Everyone was there | doing | - | See "Going on now" |
 | 47, The name on the list | todo | - | [Plan](design/stage-47-plan.md) ready. Connect after Stage 46 |
 | 48, The guest nobody announced | todo | - | [Plan](design/stage-48-plan.md) ready. Connect after Stage 47 |
 | 49, The quiet bank | todo | - | [Plan](design/stage-49-plan.md) ready. Connect after Stage 48 |
@@ -113,6 +114,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 46.
 - 2026-12-30, Claude: claimed Stage 45.
 - 2026-12-30, Claude: Stage 40 is built and tested on its branch, with 98 new voice clips, and waits to connect after Stage 39.
 - 2026-12-30, Claude: claimed Stage 44.
@@ -122,4 +124,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 37 is built and tested on its branch, with its voice clips, and waits to connect after Stage 36. Five older clips that misread 长 and 只 are corrected there.
 - 2026-12-30, Claude: claimed Stage 43.
 - 2026-12-30, Claude: Stage 31 is built and tested on its branch, with its voice clips, and waits to connect after Stage 30.
-- 2026-12-30, Claude: claimed Stage 42.
