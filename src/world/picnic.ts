@@ -106,7 +106,7 @@ const made = new Map<Thing, THREE.Group>();
 /** The model of a thing, made at the first call. */
 function model(k: Thing): THREE.Group {
   let g = made.get(k);
-  if (!g) { const what = counted(k) ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? doorProp(what) ?? hotelProp(what) ?? MADE[what](); if (!['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
+  if (!g) { const what = counted(k) ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? doorProp(what) ?? hotelProp(what) ?? MADE[what](); if (!['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep', 'thisone'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
   return g;
 }
 
@@ -159,7 +159,7 @@ function build(): PicnicPlace {
       let held = 0, called = 0; const e = guests.eater; eater.root.visible = !!e;
       if (e) {
         const mood = e.mood === 'cheer' ? 'cheer' : e.mood === 'wave' ? 'talk' : e.mood ? 'sad' : '', r = e.r ?? 0;
-        eater.root.position.set(e.x, mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0, e.z); eater.root.rotation.y = r + (e.full ? Math.sin(t * 5) * .1 : 0); feelLittle(eater.j, mood, t);
+        eater.root.position.set(e.x, (e.y ?? 0) + (mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0), e.z); eater.root.rotation.y = r + (e.full ? Math.sin(t * 5) * .1 : 0); feelLittle(eater.j, mood, t);
         eater.j.b.scale.x = e.full ? 1.18 : 1; eater.j.mouth.visible = !e.full; for (const [k, o] of Object.entries(clothes)) o.visible = e.wears === k;
         const cup = e.drink ? cups[e.drink] : null; if (cup) { cup.visible = true; cup.position.set(e.x + Math.sin(r) * .78, .62, e.z + Math.cos(r) * .78); cup.rotation.y = r; cup.scale.setScalar(1.1); }
         if (e.book) { const o = books[held++]; o.visible = true; o.position.set(e.x + Math.sin(r) * .86, .44, e.z + Math.cos(r) * .86); o.rotation.y = r; o.scale.setScalar(1.15); }

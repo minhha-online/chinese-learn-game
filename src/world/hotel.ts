@@ -7,7 +7,7 @@ import { C, G, M, bake, ball, box, canvasTex, cone, geo, kin, mat, ring, roofGeo
 export type HotelProp =
   | 'floortwo' | 'floorthree' | 'booktop' | 'catunder' | 'upcome' | 'upgo' | 'downcome' | 'downgo' | 'landing' | 'slippers' | 'trunk'
   | 'hotelfront' | 'roomtwo' | 'roomone' | 'bedman' | 'bedbig' | 'bedsmall' | 'bigbag' | 'nook' | 'bagshut' | 'bagopen' | 'bagpillows' | 'dooropening' | 'offer' | 'bagonbed' | 'bagunderbed' | 'invites'
-  | 'backcome' | 'backgo' | 'getup' | 'asleep' | 'askclock' | 'bagpile' | 'carrytwo' | 'armchair' | 'portersleep' | 'classphoto';
+  | 'backcome' | 'backgo' | 'getup' | 'asleep' | 'askclock' | 'bagpile' | 'carrytwo' | 'armchair' | 'portersleep' | 'classphoto' | 'thisone';
 
 const WALL = 0xf0d6a4, WOOD = 0x9a6236, RED = 0xb8323a, LEATHER = 0x8a5230, SHEET = 0xf7f1e4, GREY = 0x6b7a90, SKIN = 0xf6c49a, PATH = 0x3e7cc0;
 /** How high the upper floor of 'landing' is: whoever stands up there is put at this height. */
@@ -38,8 +38,8 @@ function flight(g: THREE.Object3D, high: number): void {
 }
 /** Somebody goes up or down, and somebody else (or they themselves) speaks: at the top, or at the bottom. */
 function stairs(way: 'up' | 'down', speaker: 'top' | 'bottom', itself = false): THREE.Group {
-  const g = new THREE.Group(), high = 1.02, at = { top: [.78, high] as const, bottom: [-.86, .1] as const }; flight(g, high);
-  peg(g, ...at[speaker], .1, true);
+  const g = new THREE.Group(), high = 1.02, at = { top: [.78, high] as [number, number], bottom: [-.86, .1] as [number, number] }; flight(g, high);
+  peg(g, at[speaker][0], at[speaker][1], .1, true);
   // Who walks has just set out: at the foot of the stairs, or on the highest step.
   if (!itself) { if (way === 'up') peg(g, -.5, .1, .62); else peg(g, .42, high * .98, .1); }
   if (way === 'up') arrow(g, [-.4, .5], [.5, 1.36], .7); else arrow(g, [.5, 1.3], [-.4, .44], .7);
@@ -123,14 +123,16 @@ const MADE: Record<HotelProp, () => THREE.Group> = {
   invites() { const g = new THREE.Group(); for (let i = 0; i < 7; i++) M(g, box(.8, .07, .54), i % 2 ? 0xfff6dc : 0xffd9d2, (i % 3 - 1) * .05, .06 + i * .075, 0, 0, (i - 3) * .1); M(g, box(.1, .04, .56), C.verm, 0, .59, 0); M(g, ball(.08, 10), C.verm, 0, .63, 0, 0, 0, 0, [1.6, .6, 1]); return g; },
   backcome: () => turnBack('come'), backgo: () => turnBack('go'),
   getup() { const g = new THREE.Group(); chair(g); M(g, tube(.17, .28, .8, 14), 0x2f7a5a, 0, .85, .55); M(g, ball(.23, 16), 0xf2a5a0, 0, 1.45, .55); for (const s of [-1, 1]) M(g, tube(.05, .05, .5, 8), 0x2f7a5a, s * .3, 1.35, .55, 0, 0, s * -.5); arrow(g, [.95, .5], [.95, 1.7], .5); return g; },
-  asleep() { const g = new THREE.Group(); chair(g); M(g, ball(.3, 16), 0x2f7a5a, 0, .72, .05, 0, 0, 0, [1, 1.1, .9]); M(g, ball(.23, 16), 0xf2a5a0, .12, 1.16, .08); leaf(g, 'zzz', .7, .5, (c, w, h) => { c.clearRect(0, 0, w, h); c.fillStyle = '#dfe9ff'; c.beginPath(); c.ellipse(w / 2, h / 2, w * .48, h * .46, 0, 0, 7); c.fill(); c.fillStyle = '#3a4a86'; c.font = `800 ${Math.round(h * .5)}px ${FONT}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('Zzz', w / 2, h / 2); }, .62, 1.62, .1); return g; },
+  asleep() { const g = new THREE.Group(); chair(g); M(g, ball(.3, 16), 0x2f7a5a, 0, .72, .05, 0, 0, 0, [1, 1.1, .9]); M(g, ball(.23, 16), 0xf2a5a0, .12, 1.16, .08); leaf(g, 'zzz', .7, .5, (c, w, h) => { c.fillStyle = '#dfe9ff'; c.fillRect(0, 0, w, h); c.fillStyle = '#3a4a86'; c.font = `800 ${Math.round(h * .5)}px ${FONT}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('Zzz', w / 2, h / 2); }, .62, 1.62, .1); return g; },
   askclock() { const g = new THREE.Group(); M(g, tube(.06, .08, 1.5, 8), C.dark, .55, .75, -.1); M(g, tube(.4, .4, .12, 26), C.gold, .55, 1.6, -.1, Math.PI / 2); M(g, tube(.34, .34, .14, 26), 0xfff8e6, .55, 1.6, -.1, Math.PI / 2); M(g, box(.05, .26, .02), C.ink, .55, 1.7, 0); M(g, box(.18, .05, .02), C.ink, .62, 1.59, 0); const p = G(g, -.4, 0, .1); p.rotation.z = -.22; M(p, tube(.18, .3, .85, 14), 0x7a3f8a, 0, .43, 0); M(p, ball(.25, 16), SKIN, 0, 1.08, 0); M(p, ball(.26, 16), C.ink, -.02, 1.17, -.05, 0, 0, 0, [1, .8, 1]); M(p, tube(.05, .05, .5, 8), 0x7a3f8a, .28, 1.02, .05, 0, 0, -.6); for (const y of [1.25, 1.42]) M(p, ball(.05, 8), 0x7ad0f5, -.36, y, .1, 0, 0, 0, [.8, 1.3, .8]); return g; },
   bagpile() { const g = new THREE.Group(); suitcase(g, -.35, 0, 0, 1, LEATHER); suitcase(g, .5, 0, .05, .8, 0x5f7f4a); suitcase(g, -.1, .8, 0, .85, 0x3f7a9a); suitcase(g, .1, 1.45, 0, .55, 0xd08a3c); M(g, ball(.2, 14), SKIN, .95, .62, .25); M(g, tube(.2, .2, .13, 16), RED, .95, .8, .25); for (const s of [-1, 1]) M(g, tube(.045, .045, .42, 8), RED, .95 + s * .22, .82, .25, 0, 0, s * -.4); return g; },
   carrytwo() { const g = new THREE.Group(); suitcase(g, 0, .55, 0, .85, LEATHER); peg(g, -.78, 0, .05, true); M(g, tube(.13, .22, .58, 14), RED, .78, .29, .05); M(g, ball(.18, 14), SKIN, .78, .74, .05); M(g, tube(.16, .16, .1, 16), RED, .78, .92, .05); for (const s of [-1, 1]) M(g, tube(.045, .045, .34, 8), SKIN, s * .6, .55, .12, 0, 0, Math.PI / 2 - s * .3); return g; },
   armchair() { const g = new THREE.Group(); chair(g); return g; },
+  /** The golden one points at a guest of honour, who stands on a small stage. */
+  thisone() { const g = new THREE.Group(); peg(g, -.72, 0, .2, true); M(g, tube(.5, .55, .14, 24), RED, .55, .07, 0); M(g, ring(.5, .035), C.gold, .55, .15, 0, Math.PI / 2); const t = kin('teacher'); t.scale.multiplyScalar(.72); t.position.set(.55, .14, 0); g.add(t); arrow(g, [-.5, .4], [.12, .4], .5); return g; },
   portersleep() {
     const g = new THREE.Group(); M(g, box(2.3, .14, 1), C.gold, 0, .34, 0); for (const x of [-.9, .9]) for (const z of [-.4, .4]) M(g, tube(.14, .14, .1, 14), C.ink, x, .16, z, Math.PI / 2); for (const z of [-.42, .42]) M(g, tube(.04, .04, 1.3, 8), C.gold, 1.1, .95, z); M(g, box(.06, .06, .9), C.gold, 1.1, 1.58, 0);
-    M(g, box(.6, .14, .7), 0x2f7fc0, -.74, .48, 0); M(g, box(.56, .1, .72), 0xfff6e0, -.72, .48, 0); const p = kin('porter'); p.rotation.set(-Math.PI / 2, 0, Math.PI / 2 + Math.PI, 'ZXY'); p.position.set(.72, .72, 0); p.rotation.set(0, 0, 0); const lie = G(g, .62, .68, 0); lie.rotation.set(0, 0, Math.PI / 2); p.position.set(0, 0, 0); p.rotation.y = Math.PI / 2; lie.add(p);
+    M(g, box(.6, .14, .7), 0x2f7fc0, -.74, .48, 0); M(g, box(.56, .1, .72), 0xfff6e0, -.72, .48, 0); const p = kin('porter'), lie = G(g, .62, .68, 0); lie.rotation.z = Math.PI / 2; p.rotation.y = Math.PI / 2; lie.add(p);
     return g;
   },
   classphoto() {
