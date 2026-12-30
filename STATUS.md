@@ -13,6 +13,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and connected after Stage 15. The tests on `main` still have to pass |
 | Stage 17, The phone call home | doing | Claude, 2026-12-30 | Plan and build. The person asked: the link from Stage 16 is checked after Stage 18 is finished |
 | Stage 18, The lanterns return | doing | Claude, 2026-12-30 | Plan and build |
+| HSK 2 story and plans, Stages 19–28 | doing | Codex, 2026-12-30 | Plan every chapter and verify coverage of the HSK 2 files. Design only |
 
 ## Stages
 
