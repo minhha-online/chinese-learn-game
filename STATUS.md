@@ -9,7 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 13, The Night School | doing | Claude, 2026-12-30 | Built, connected to the story and pushed. Waits for the full test on `main` |
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
 
 ## Stages
@@ -28,7 +27,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 10, The Child With No Name | on main | - | |
 | 11, Lost at the Festival | on main | - | |
 | 12, The Costume Shop | on main | - | |
-| 13, The Night School | doing | - | See "Going on now" |
+| 13, The Night School | on main | - | |
 | 14, Who will you become? | doing | - | See "Going on now" |
 | 15, The sick dragon | todo | - | Same plan |
 | 16, The broken clock | todo | - | Same plan |
