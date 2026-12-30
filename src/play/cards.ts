@@ -320,6 +320,27 @@ export const PICTURES: Record<string, Picture> = {
   别: P('<circle cx="50" cy="50" r="38"/><path d="M24 24L76 76"/>', 'có con dao 刂 bên phải: tách rời; dùng trước việc cần cấm nghĩa là ĐỪNG!', 'a knife 刂 on the right: to part; before an action it means DON’T!', false),
   动: P('<path d="M16 50H54M38 36L54 50L38 64M68 24V76M68 50H88"/>', '云 mây ở bên trái + 力 sức lực ở bên phải: có sức là DI CHUYỂN, cử động!', '云 cloud + 力 strength: with force, something begins to MOVE!', false),
   告诉: W('<path d="M12 22H68V60H38L20 76V60H12ZM74 36Q92 42 90 60Q88 76 76 80"/>', '告 báo tin (có miệng 口) + 诉 kể lại (có 讠): NÓI CHO BIẾT, bảo.', '告 to report (mouth 口) + 诉 to recount (speech 讠): to TELL someone.'),
+  // Stage 25, The minute that went missing.
+  手: P('<path d="M50 94V52M50 52Q22 50 16 26M50 52Q36 34 36 12M50 52V6M50 52Q64 34 66 12M50 52Q76 46 86 32"/>', 'hình bàn tay xòe năm ngón. Đứng bên trái chữ khác thì viết gọn thành 扌.', 'a hand with its fingers spread. On the left of other characters it shrinks to 扌.'),
+  头: P('<circle cx="50" cy="46" r="32"/><path d="M34 40V46M66 40V46M36 60Q50 72 64 60M34 18Q50 4 66 18M50 78V94"/>', 'người 大 thêm hai chấm ở trên: chỉ vào cái ĐẦU đấy!', 'a person 大 with two dots up high: they point at the HEAD!', false),
+  眼睛: W('<path d="M6 50Q50 10 94 50Q50 90 6 50Z"/><circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="6"/>', '眼 mắt + 睛 con ngươi. Cả hai đều có 目, hình con mắt!', '眼 eye + 睛 eyeball. Both have 目, the picture of an eye!'),
+  身体: W('<circle cx="50" cy="16" r="10"/><path d="M50 26V60M50 34L26 52M50 34L74 52M50 60L34 92M50 60L66 92"/>', '身 thân mình + 体 (người 亻 + gốc 本): cả CƠ THỂ, và cả SỨC KHỎE.', '身 the body + 体 (a person 亻 + the root 本): the whole BODY, and HEALTH.'),
+  疼: P('<path d="M50 6L58 36L88 20L68 48L94 60L64 64L72 94L50 72L28 94L36 64L6 60L32 48L12 20L42 36Z"/>', '疒 là ốm đau. 冬 mùa đông, đọc dōng, cho biết âm: đau buốt như mùa đông!', '疒 is about illness. 冬, winter, said dōng, hints at the sound: it aches like winter!'),
+  舒服: W('<path d="M18 44V24Q18 12 32 12H68Q82 12 82 24V44M8 46H26V66H74V46H92V84H8ZM18 84V94M82 84V94"/>', '舒 duỗi ra + 服 (như trong 衣服): duỗi người trong bộ đồ rộng, THOẢI MÁI!', '舒 to stretch out + 服 (as in 衣服): stretched out in loose clothes, COMFORTABLE!'),
+  累: P('<path d="M26 8H74V40H26ZM50 8V40M26 24H74M50 40L34 56H62L36 74H68M50 74V94M34 82L26 92M66 82L74 92"/>', 'ruộng 田 đè lên trên, sợi tơ 糸 ở dưới: vác cả thửa ruộng thì MỆT!', 'a field 田 on top of silk threads 糸: carry a whole field and you are TIRED!', false),
+  药: P('<path d="M12 16H88M34 6V26M66 6V26M22 40H78L70 92H30ZM40 62H60M50 52V72"/>', '艹 là cây cỏ: ngày xưa THUỐC làm từ cây lá.', '艹 is plants: long ago MEDICINE was made from leaves and roots.'),
+  药店: W('<path d="M8 36L50 8L92 36M16 36V92H84V36M40 60H60M50 50V70M28 92V78"/>', '药 thuốc + 店 cửa tiệm: HIỆU THUỐC.', '药 medicine + 店 shop: a PHARMACY.'),
+  洗: P('<path d="M18 10H50V24M50 24V34M40 44Q34 56 40 62Q46 56 40 44M60 40Q54 52 60 58Q66 52 60 40M10 68H90Q88 92 62 92H38Q12 92 10 68Z"/>', '氵 là nước. 先 bên phải cho biết âm.', '氵 is water. 先 on the right hints at the sound.'),
+  洗手间: W('<path d="M18 8H82V94H18Z"/><circle cx="36" cy="34" r="6"/><path d="M36 42V62M30 76L36 62L42 76M28 48H44"/><circle cx="64" cy="34" r="6"/><path d="M64 42L54 62H74ZM60 62V76M68 62V76"/>', '洗 rửa + 手 tay + 间 gian phòng: phòng rửa tay, NHÀ VỆ SINH.', '洗 wash + 手 hand + 间 room: the room to wash your hands, the WASHROOM.'),
+  手表: W('<path d="M38 4H62L66 26H34ZM34 74H66L62 96H38Z"/><circle cx="50" cy="50" r="26"/><path d="M50 50V34M50 50L62 56"/>', '手 tay + 表 đồng hồ: ĐỒNG HỒ ĐEO TAY.', '手 hand + 表 a watch or meter: a WRISTWATCH.'),
+  一会儿: W('<path d="M24 8H76M24 92H76M30 8Q30 40 50 50Q70 40 70 8M30 92Q30 60 50 50Q70 60 70 92M40 84H60"/>', '一 một + 会 dịp, lúc: MỘT LÁT thôi. 儿 ở cuối chỉ uốn lưỡi.', '一 one + 会 an occasion: just A MOMENT. The 儿 only curls the tongue.'),
+  时: P('<circle cx="34" cy="50" r="22"/><path d="M34 18V10M34 82V90M8 50H2M60 50H96M78 26V84Q78 92 66 88"/>', '日 mặt trời: ngày xưa nhìn mặt trời để biết GIỜ.', '日 is the sun: people once told the TIME by it.'),
+  正: P('<path d="M12 14H88M50 14V86M50 48H80M26 44V86M8 88H92"/>', '止 bàn chân dừng ngay dưới vạch 一: ĐÚNG chỗ, ĐÚNG lúc, đang ngay lúc này.', 'a foot 止 that stops right at the line 一: just there, just then, RIGHT NOW.'),
+  已经: W('<circle cx="50" cy="50" r="38"/><path d="M30 52L46 68L74 34"/>', '已 xong + 经 đi qua: ĐÃ qua rồi.', '已 done + 经 to pass through: ALREADY over.'),
+  快要: W('<path d="M14 20H40M8 40H34M14 60H40M50 20L86 50L50 80Z"/>', '快 nhanh + 要 sẽ: nhanh thôi là tới, SẮP!', '快 quick + 要 going to: it will be quick, ABOUT TO!'),
+  坏: P('<path d="M50 6L20 30V92H80V30ZM50 6L42 34L58 48L44 66L54 92"/>', '土 đất + 不 không: tường đất KHÔNG còn nguyên, HỎNG rồi!', '土 earth + 不 not: an earth wall that is NOT whole, BROKEN!', false),
+  可能: W('<path d="M30 34Q30 10 50 10Q72 10 72 32Q72 46 50 56V70M50 82V90"/>', '可 có thể + 能 làm được: CÓ THỂ là thế, chưa chắc đâu.', '可 may + 能 can: it MAY be so, nobody is sure yet.'),
+  啊: P('<path d="M12 40Q12 24 34 24Q56 24 56 40V60Q56 78 34 78Q12 78 12 60ZM68 34Q78 50 68 66M82 24Q98 50 82 76"/>', '口 cái miệng mở ra kêu “a”! 阿 bên phải cho biết âm.', '口, a mouth that opens and says “ah”! 阿 on the right gives the sound.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -335,6 +356,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 15: the heart of 怎 and the nose of 息; 羊 of 样, 完 of 院 and the right side of 得, as their left sides are in many characters; the claws of 能; 尼 of 呢 */ 怎: [5, 6, 7, 8], 息: [0, 1, 2, 3, 4, 5], 样: [4, 5, 6, 7, 8, 9], 院: [2, 3, 4, 5, 6, 7, 8], 得: [3, 4, 5, 6, 7, 8, 9, 10], 病: [5, 6, 7, 8, 9], 能: [6, 7, 8, 9], 呢: [3, 4, 5, 6, 7],
   /* Stage 16: 令 of 零, as 雨 is also in 雪; the arrow 矢 of 候; the moon of 期 */ 零: [8, 9, 10, 11, 12], 候: [5, 6, 7, 8, 9], 期: [8, 9, 10, 11],
   /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
+  /* Stage 25: 艮 of 眼 and 青 of 睛, as 目 is in both; 冬 of 疼; 予 of 舒; the field 田 of 累; 阿 of 啊 */ 眼: [5, 6, 7, 8, 9, 10], 睛: [5, 6, 7, 8, 9, 10, 11, 12], 疼: [5, 6, 7, 8, 9], 舒: [8, 9, 10, 11], 累: [0, 1, 2, 3, 4], 啊: [3, 4, 5, 6, 7, 8, 9],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
