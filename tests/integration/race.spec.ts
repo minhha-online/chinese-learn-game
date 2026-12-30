@@ -14,7 +14,7 @@ const CHAPTERS: Chapter[] = [
   },
   {
     n: 'the second chapter of Stage 23', first: 'xb_intro', last: 'xb_end', words: B,
-    steps: ['xb_teach1', 'xb_signs1', 'xb_hear1', 'xb_ink1', 'xb_teach2', 'xb_signs2', 'xb_hear2', 'xb_say', 'xb_ink2', 'xb_pig'],
+    steps: ['xb_teach1', 'xb_feet', 'xb_signs1', 'xb_hear1', 'xb_ink1', 'xb_teach2', 'xb_signs2', 'xb_hear2', 'xb_say', 'xb_ink2', 'xb_pig'],
     serve: [], lies: ['xb_hear1', 'xb_hear2', 'xb_pig'],
     tap: ['xb_signs1', 'xb_hear1', 'xb_signs2', 'xb_hear2', 'xb_say', 'xb_pig'], wrong: 20,
   },
@@ -49,7 +49,7 @@ for (const [step, left, line] of [['xa_end', { marks: true }, ''], ['xb_end', { 
   for (let i = 0; i < 2; i++) {
     await p.wait(60); const s = await p.state();
     expect(s.quest).toBe(step); expect(s.place).toMatchObject(left);
-    expect((await spoken(page)).some(e => e.includes(line))).toBe(true);
+    if (line) expect((await spoken(page)).some(e => e.includes(line))).toBe(true);
     await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
   }
   expect(p.errors).toEqual([]);

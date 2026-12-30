@@ -150,7 +150,7 @@ const ONE: Record<string, Step> = {
   })),
   xa_stool: track(Object.assign(tell({
     who: 'pigsy', name: () => PIGSY, line: () => 'sf_im_tallest', next: 'xa_teach2',
-    enter: () => { shown = false; coach(-1.5, -2.7, { r: .2 }); pigsy(0, -2.6, { y: .85, mood: 'cheer' }); show('stool', 0, -2.6); tian(1.5, -2.6, { r: -.2 }); place(4.8, .5); later(2.4, () => { shown = true; }); },
+    enter: () => { shown = false; coach(-1.5, -2.7, { r: .2 }); pigsy(0, -2.6, { y: .85, mood: 'cheer' }); show('stool', 0, -2.6); tian(1.5, -2.6, { r: -.2 }); place(4.8, .5); later(1.4, () => { shown = true; }); },
     text: () => V('Bát Giới tự phong vô địch: 我最高, TA CAO NHẤT! Trên đầu ai cũng thấy hắn thật. Lùi máy quay lại một chút xem... Hắn đứng trên GHẾ! Bỏ ghế ra, đo lại từ đầu.', 'Pigsy crowns himself champion: 我最高, I AM THE TALLEST! His head really is above everybody’s. Now step back with the camera... He stands on a STOOL! Away with it, and measure again.'),
   }), { watch: () => shown ? { ...ROOM, y: 1.7 } : HEADS })),
   xa_teach2: track(teach({
@@ -279,11 +279,18 @@ const TWO: Record<string, Step> = {
     text: () => V('Tuýt! Một tiếng còi, mà sân có hai quả bóng và một đường chạy. Bóng nào của đội nào? Chia xong, ta dời dải băng về đích ra tận cửa xe buýt!', 'Tweet! One whistle, but two balls and a running track. Which ball is for which team? Sort them out, and we carry the finish line to the very door of the bus!'),
   }))),
   xb_teach1: track(teach({
-    who: 'sandy', next: 'xb_signs1',
+    who: 'sandy', next: 'xb_feet',
     list: [
       { ch: '球', word: '球', only: PARTS.球, say: V('王 ở bên trái. Viết 求 bên phải: quả BÓNG!', '王 on the left. Write 求 on the right: a BALL!'), does: () => { clearCloth(); show('smallball', 0, -2, 1.6); shine(); } },
       { ch: '篮', word: '篮球', only: PARTS.篮, say: V('竹 tre ở trên, vì cái rổ đan bằng tre. Viết phần dưới: 篮球, BÓNG RỔ!', '竹, bamboo, on top: that is what a basket is made of. Write the rest: 篮球, BASKETBALL!'), does: () => { clearCloth(); show('hoop', -.7, -2.4); show('basketball', .9, -2); shine(); } },
       { ch: '打', word: '打', say: V('扌 bàn tay ở bên trái: ĐÁNH, chơi bằng tay. 打篮球!', '扌, a hand, on the left: to HIT, to play with the hands. 打篮球!'), does: () => { clearCloth(); tian(-.7, -2, { mood: 'wave' }); show('basketball', .8, -2); shine(); } },
+    ],
+    after: V('球 là bóng, 篮球 là bóng rổ. Bộ 扌 mách rằng 打 là việc của bàn TAY!', '球 is a ball, 篮球 a basketball. The part 扌 tells you that 打 is for the HANDS!'),
+  })),
+  /** A lesson of its own: five words in one are too many to take in, and their card would cover the panel. */
+  xb_feet: track(teach({
+    who: 'sandy', next: 'xb_signs1',
+    list: [
       { ch: '足', word: '足球', say: V('足 là bàn CHÂN: 足球, bóng dùng chân, BÓNG ĐÁ!', '足 is a FOOT: 足球, FOOTBALL!'), does: () => { clearCloth(); show('football', 0, -2, 1.1); shine(); } },
       { ch: '踢', word: '踢', only: PARTS.踢, say: V('Lại có 足 bàn chân bên trái! Viết 易 bên phải: ĐÁ. 踢足球!', 'A foot 足 again, on the left! Write 易 on the right: to KICK. 踢足球!'), does: () => { clearCloth(); ming(-.7, -2, { r: .5, mood: 'kick' }); show('football', .4, -1.8, .7); shine(); } },
     ],
@@ -312,14 +319,14 @@ const TWO: Record<string, Step> = {
     after: V('Đội nào về sân đội ấy! Chỉ có bát cơm là không ai nhận.', 'Every team is in its place! Only the bowl of rice belongs to nobody now.'),
   })),
   xb_ink1: track(mend({
-    who: 'tripitaka', words: ['球', '打', '篮球', '踢', '足球'], trace: true, hide: true, next: 'xb_teach2',
+    who: 'tripitaka', words: ['球', '打', '篮球', '踢', '足球'], hide: true, next: 'xb_teach2',
     get only() { return { 篮: PARTS.篮, 踢: PARTS.踢, ...gaps({ 球: PARTS.球, 打: [2, 3, 4], 足: [3, 4, 5, 6] }) }; },
     holes: [
       { hz: '我的球', at: 2, caption: V('bóng của mình', 'my ball'), line: '球' },
       { hz: '打篮球', at: [0, 1], caption: V('chơi bóng rổ', 'play basketball'), line: lineOf('sf_we_basket') },
       { hz: '踢足球', at: [0, 1], caption: V('đá bóng', 'play football'), line: lineOf('sf_they_football') },
     ],
-    say: i => [V('Kẻ bảng thi đấu! “BÓNG của mình”.', 'Write the match board! “My BALL”.'), V('“Chơi bóng rổ”: CHƠI bằng tay, rồi phần dưới của cái RỔ.', '“Play basketball”: PLAY with the hand, then the lower part of BASKET.'), V('“Đá bóng”: nửa phải của ĐÁ, rồi bàn CHÂN.', '“Play football”: the right half of KICK, then the FOOT.')][i],
+    say: i => [V('Kẻ bảng thi đấu, từ trí nhớ! “BÓNG của mình”.', 'Write the match board from memory! “My BALL”.'), V('“Chơi bóng rổ”: CHƠI bằng tay, rồi phần dưới của cái RỔ.', '“Play basketball”: PLAY with the hand, then the lower part of BASKET.'), V('“Đá bóng”: nửa phải của ĐÁ, rồi bàn CHÂN.', '“Play football”: the right half of KICK, then the FOOT.')][i],
     after: V('Bảng thi đấu xong! Giờ còn đường chạy.', 'The match board is done! That leaves the running track.'),
   })),
   xb_teach2: track(teach({
