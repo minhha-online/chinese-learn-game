@@ -88,11 +88,12 @@ As in Stages 9 to 13 (`src/game/skill.ts`), fitted anew at the start of each cha
 - The small fan stood right in front of the dragon's face. The low quilt is in the middle now.
 - At the last question the middle board hid the dragon, just when it bows its head to the player. It hovers above the boards now, and it is well enough to fly.
 
+- With a way on, the end of Stage 13 has three buttons, and on GitHub's slightly taller font its card covered the text on a phone. The text is shorter now, and no longer says “until next time”. `dc_end` has the same three buttons since Stage 16, and a shorter text too.
+
 ## In the one story
 
-- `tc_end`, the end of Stage 13, leads on to `da_intro`, because Stage 14 was not on `main` yet when this stage was finished. A stage that opens only by a hidden address is not allowed.
-- **For Stage 14:** let `tc_end` (`src/stages/school.ts`) lead on to its own first step, and its last step to `da_intro`. The first test of `tests/integration/dragon.spec.ts` starts from `tc_end` and has to start from the end of Stage 14 then. Whoever has gone past `tc_end` before that will not be sent back to it.
-- **For Stage 16:** it begins where `dc_end` gets its `next`.
+- `tc_end`, the end of Stage 13, leads on to `ua_intro` (Stage 14), and `uc_end`, the end of Stage 14, to `da_intro`. A save that went from Stage 13 straight to this stage, before Stage 14 was there, is not sent back.
+- `dc_end` leads on to `ka_intro`, the first step of Stage 16.
 - Each chapter begins and ends with “Nghỉ, về làng”. `tests/integration/story.spec.ts` plays the three chapters on the normal save.
 
 ## Not checked
