@@ -8,7 +8,7 @@ test.setTimeout(90_000);
 
 test('the game opens on its title and starts @boot', async ({ page }) => {
   const p = new Player(page);
-  await p.open('');
+  await p.open('render=full'); // the one check that always draws with shadows, as players see it
   expect(await page.evaluate(() => window.game!.scene)).toBe('title');
   await page.screenshot({ path: `${SHOTS}/title.jpg` });
   await p.key('Enter');

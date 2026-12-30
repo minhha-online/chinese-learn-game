@@ -28,7 +28,10 @@ export class Player {
   }
   async open(query: string): Promise<void> {
     await this.page.route(`${HOME}**`, r => r.fulfill({ contentType: 'text/html', body: readFileSync('dist-single/index.html', 'utf8') }));
-    await this.page.goto(`${HOME}?manual=1&seed=7&${query}`);
+    // Drawing in software is most of a check's time, so checks draw small and without shadows (?render=cheap).
+    // Kept pictures (EVIDENCE) draw as players see them, and so does a check that asks with render=full.
+    const look = process.env.EVIDENCE || query.includes('render=') ? '' : '&render=cheap';
+    await this.page.goto(`${HOME}?manual=1&seed=7&${query}${look}`);
     await expect.poll(() => this.page.evaluate(() => typeof window.game?.step)).toBe('function');
   }
   state(): Promise<State> { return this.page.evaluate(() => window.game!.state as never); }
