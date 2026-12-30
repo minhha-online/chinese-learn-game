@@ -13,7 +13,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | On branch `claude/nifty-planck-cpheyn`; building from the [plan](design/stage-21-plan.md), connects after Stage 20 |
 | Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | On branch `claude/trusting-rubin-hcu0rs`; building from the [plan](design/stage-22-plan.md), connects after Stage 21 |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; building from the [plan](design/stage-23-plan.md), connects after Stage 22 |
-| HSK 3 story and plans, Stages 29–53 | doing | Codex, 2026-12-30 | Design and coverage of all 497 entries only. Implementation stays unclaimed |
 
 ## Stages
 
@@ -47,6 +46,31 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 26, The first driver's kitchen | todo | - | [Plan](design/stage-26-plan.md) ready. Build and test after Stage 25 |
 | 27, Ten thousand journeys | todo | - | [Plan](design/stage-27-plan.md) ready. Build and test after Stage 26 |
 | 28, One more minute | todo | - | [Plan](design/stage-28-plan.md) ready. Build and test after Stage 27 |
+| 29, The letter that came back | todo | - | [Plan](design/stage-29-plan.md) ready. Connect after Stage 28 |
+| 30, Yesterday's train | todo | - | [Plan](design/stage-30-plan.md) ready. Connect after Stage 29 |
+| 31, North on the back | todo | - | [Plan](design/stage-31-plan.md) ready. Connect after Stage 30 |
+| 32, The crossing that never ends | todo | - | [Plan](design/stage-32-plan.md) ready. Connect after Stage 31 |
+| 33, Room zero | todo | - | [Plan](design/stage-33-plan.md) ready. Connect after Stage 32 |
+| 34, A house in a suitcase | todo | - | [Plan](design/stage-34-plan.md) ready. Connect after Stage 33 |
+| 35, Dinner for an empty chair | todo | - | [Plan](design/stage-35-plan.md) ready. Connect after Stage 34 |
+| 36, A cake by the half kilo | todo | - | [Plan](design/stage-36-plan.md) ready. Connect after Stage 35 |
+| 37, The coat with nobody in it | todo | - | [Plan](design/stage-37-plan.md) ready. Connect after Stage 36 |
+| 38, The panda's second shadow | todo | - | [Plan](design/stage-38-plan.md) ready. Connect after Stage 37 |
+| 39, Four seasons before lunch | todo | - | [Plan](design/stage-39-plan.md) ready. Connect after Stage 38 |
+| 40, The class that never graduates | todo | - | [Plan](design/stage-40-plan.md) ready. Connect after Stage 39 |
+| 41, The borrowed ending | todo | - | [Plan](design/stage-41-plan.md) ready. Connect after Stage 40 |
+| 42, The other winner | todo | - | [Plan](design/stage-42-plan.md) ready. Connect after Stage 41 |
+| 43, The visitor's toothbrush | todo | - | [Plan](design/stage-43-plan.md) ready. Connect after Stage 42 |
+| 44, A laugh behind the lens | todo | - | [Plan](design/stage-44-plan.md) ready. Connect after Stage 43 |
+| 45, Two sisters, one sleeve | todo | - | [Plan](design/stage-45-plan.md) ready. Connect after Stage 44 |
+| 46, Everyone was there | todo | - | [Plan](design/stage-46-plan.md) ready. Connect after Stage 45 |
+| 47, The name on the list | todo | - | [Plan](design/stage-47-plan.md) ready. Connect after Stage 46 |
+| 48, The guest nobody announced | todo | - | [Plan](design/stage-48-plan.md) ready. Connect after Stage 47 |
+| 49, The quiet bank | todo | - | [Plan](design/stage-49-plan.md) ready. Connect after Stage 48 |
+| 50, A class of twenty-one | todo | - | [Plan](design/stage-50-plan.md) ready. Connect after Stage 49 |
+| 51, The line under the picture | todo | - | [Plan](design/stage-51-plan.md) ready. Connect after Stage 50 |
+| 52, The invitation that can say no | todo | - | [Plan](design/stage-52-plan.md) ready. Connect after Stage 51 |
+| 53, One second after | todo | - | [Plan](design/stage-53-plan.md) ready. Connect after Stage 52 |
 
 ## Data and other work
 
@@ -68,6 +92,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Codex: [HSK 3 plans and parallel work instructions](design/land-3-plan.md) ready. Verified [497 IDs](design/land-3-words.csv), 75 chapters and 24 handoffs. Stages 29–53 are open for implementation.
 - 2026-12-30, Claude: claimed Stage 23.
 - 2026-12-30, Claude: claimed Stage 22.
 - 2026-12-30, Claude: claimed Stage 21.
@@ -77,4 +102,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: on `main`, every test passed: the game brings its own fonts (Noto Sans, Noto Serif), so text no longer hides people on some devices. New stages use `checkSight` (`AGENTS.md`).
 - 2026-12-30, Claude: Stage 18 is on `main`, every test passed there.
 - 2026-12-30, Claude: Stage 16 is on `main`, every test passed there. A push that changes only documents starts no game tests now.
-- 2026-12-30, Antigravity: claimed Stage 20.
