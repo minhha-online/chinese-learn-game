@@ -25,16 +25,17 @@ VOICE, SPEED, RATE = "zf_008", 0.85, 24000
 SLOW = 0.7
 SHORT = 3  # characters: up to this many, the text is said in a list of other words and cut out
 AMONG = ["包子", None, "大", None, "茶", None, "一", None, "四"]  # None: the word itself, four takes
+AFTER = {"过": "坐"}  # a light word that still falls when it is said alone: it is cut out behind this verb, where it is short and low
 TRIM = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
 CLEAN = f"{TRIM},areverse,{TRIM},areverse,loudnorm=I=-18:TP=-2:LRA=7,apad=pad_dur=0.12"
 
 
 def words_by_hanzi():
-    """The first entry of every word, lowest level first."""
+    """Every word, lowest level first. A later one of the same characters has its id behind them, as in the game (过:hsk2_0047)."""
     words = {}
     for f in sorted((ROOT / "assets/data/chinese").glob("words_hsk*.json")):
         for w in json.loads(f.read_text("utf-8")):
-            words.setdefault(w["hanzi"], w)
+            words.setdefault(w["hanzi"] if w["hanzi"] not in words else f'{w["hanzi"]}:{w["id"]}', w)
     return words
 
 
@@ -43,7 +44,7 @@ def wanted():
     words = words_by_hanzi()
     todo, pick = {}, json.loads((ROOT / "data/voice_list.json").read_text("utf-8"))
     for h in pick["words"]:
-        todo[words[h]["id"]] = h + "。"
+        todo[words[h]["id"]] = words[h]["hanzi"] + "。"
     for h in pick["examples"]:
         todo[words[h]["id"] + "_ex"] = words[h]["example"]["hanzi"]
     for f in sorted((ROOT / "data/stages").glob("*_lines.json")):
@@ -68,10 +69,18 @@ class Speaker:
         self.g2p = zh.ZHG2P(version="1.1")
         self.voice = Kokoro(str(home / "kokoro-v1.1-zh.onnx"), str(home / "voices-v1.1-zh.bin"))
 
-    def sounds(self, text):
+    def sounds(self, text, light=False, tone=None):
+        """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò. tone: the written one, where two words share a character."""
+        if text.rstrip("。") == "长" and tone in (2, 3):  # cháng is long, zhǎng is to grow
+            return {2: "ㄔㄤ2", 3: "ㄓㄤ3"}[tone]
+        if "草地" in text:  # a lawn ends in a full fourth tone; the tool makes it light
+            return self.g2p(text)[0].replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4")
+        if light:
+            return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
         # second syllable, like 晚上; the tool gives only 晚上 one. The 一 of a number that is read out, as in 零一分 and 五月一号, keeps its first tone.
         # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice.
+        # 过 behind a verb, have done before, is light: 去过, 坐过. In 时间过得很快 it is the verb, guò.
         if text.rstrip("。") == "只":
             return "ㄓ十1"
         # 教 alone and after 她 is the verb jiāo here, not the jiào of 教室; 一班 is the name of a class, so its 一 keeps the first tone; 画画 is a verb with
@@ -82,16 +91,24 @@ class Speaker:
             return self.g2p(text)[0].replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
         if any(w in text for w in ("她教", "画画", "介绍")):
             return self.g2p(text)[0].replace("ㄊㄚ1/ㄐ要4", "ㄊㄚ1/ㄐ要1").replace("ㄏ穵4ㄏ穵5", "ㄏ穵4ㄏ穵4").replace("ㄐㄝ4ㄕㄠ5", "ㄐㄝ4ㄕㄠ4")
-        return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5")
+        return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄗ我4ㄍ我4", "ㄗ我4ㄍ我5").replace("ㄐ言1/ㄍ我5/ㄉㄜ5", "ㄐ言1/ㄍ我4/ㄉㄜ5")
 
     def say(self, text, tone=None):
-        """The samples of one text. tone: the written tone of a one-syllable word, to pick the clearest take."""
+        """The samples of one text. tone: the written tone of a one-syllable word, to pick the clearest take; 0 for a light one."""
         import numpy as np
         from pitch import RATE as LOW, fits, pitch
         body = text.rstrip("。！？!?.")
         if len(body) > SHORT:
             return self.voice.create(self.sounds(text), voice=VOICE, speed=SPEED, is_phonemes=True)[0]
-        one = self.sounds(body).rstrip(".")
+        one = self.sounds(body, tone == 0, tone).rstrip(".")
+        if tone == 0 and body in AFTER:
+            pair = self.sounds(AFTER[body]).rstrip(".") + one
+            x, _, times = self.voice.create_timed(", ".join([pair] * 3) + ".", voice=VOICE, speed=SPEED * .8, is_phonemes=True)
+            commas = [i for i, t in enumerate(times) if t.phoneme == ","]
+            first = times[commas[1] - len(one)]  # the middle one: the first is said high, the last sinks and drags
+            y = x[int((first.start - .02) * RATE):int((times[commas[1]].start + .02) * RATE)].copy()
+            y[-480:] *= np.linspace(1, 0, 480)
+            return y
         line = ", ".join(one if n is None else self.sounds(n).rstrip(".") for n in AMONG) + "."
         x, _, times = self.voice.create_timed(line, voice=VOICE, speed=SPEED * .9, is_phonemes=True)
         commas = [t for t in times if t.phoneme in ",."]
@@ -139,7 +156,7 @@ def main(args):
             failed += 1
             print(f"FAILED\t{key}\t{text}\t{e}")
         if key in written:  # a character with two readings must be said as the list writes it
-            said = re.sub(r"[^1-4]", "", speaker.sounds(text))
+            said = re.sub(r"[^1-4]", "", speaker.sounds(text, not tones(written[key]["pinyin"]), int(tones(written[key]["pinyin"]) or 0) if len(written[key]["hanzi"]) == 1 else None))
             if said != tones(written[key]["pinyin"]):
                 print(f"READING\t{key}\t{text}\twritten {written[key]['pinyin']}\tsaid with tones {said}")
     print(f"made {len(jobs) - failed} of {len(jobs)} clips in {time.time() - start:.0f} s")
