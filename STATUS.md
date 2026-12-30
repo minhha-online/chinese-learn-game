@@ -13,7 +13,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; built, all 152 of its tests pass there; waiting its turn to connect after Stage 22 |
 | Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | Built and tested on branch `claude/jolly-gates-hhx6ue` ([plan](design/stage-24-plan.md)). Waiting its turn: connects after Stage 23, whose last step must lead on to `qa_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | Built and tested on branch `claude/beautiful-mendel-axhj4v` ([plan](design/stage-25-plan.md)). Waiting its turn: connects after Stage 24. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | On branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)). Being built there; connects after Stage 25 |
+| Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | On branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)). Built there; the build, unit tests, its own 153 browser tests and those of the scenes it shares code with pass; it is not in the story test yet. **Do not connect yet: its 95 voice clips are not made** (`python tools/voice/make_voice.py --list` on the branch names them; the voice model could not be downloaded in this session). Then it connects after Stage 25, whose `mc_end` must lead on to `ga_intro`. Not checked by a person: Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 27, Ten thousand journeys | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir` ([plan](design/stage-27-plan.md)): its own 158 browser tests, the unit tests and the build pass there; the story test waits for Stage 26. Waiting its turn: connects after Stage 26. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 28, One more minute | doing | Claude, 2026-12-30 | On branch `claude/wonderful-allen-i5bjxl` ([plan](design/stage-28-plan.md)). Being built there; connects after Stage 27 |
 | Stage 29, The letter that came back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)). Being built there; connects after Stage 28 |
@@ -102,6 +102,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 26 is built and tested on its branch. Its voice clips are still to be made.
 - 2026-12-30, Claude: claimed Stage 33.
 - 2026-12-30, Claude: claimed Stage 32.
 - 2026-12-30, Claude: claimed Stage 31.
@@ -111,4 +112,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: one command and one GitHub board say whose turn it is and which stage is free. Claim a stage with `node tools/handover/handover.mjs claim next <your name>`.
 - 2026-12-30, Claude: claimed Stage 28.
 - 2026-12-30, Claude: claimed Stage 27.
-- 2026-12-30, Claude: claimed Stage 26.
