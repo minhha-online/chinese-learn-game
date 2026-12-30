@@ -87,6 +87,9 @@ class Speaker:
         # 得 before 想个 is děi, must; 照相 and 休假 keep their falling ends after 不, and 打算 the full suàn that the word list writes.
         if any(w in text for w in ("得想个", "不照相", "不休假", "打算")):
             return self.g2p(text)[0].replace("ㄉㄜ5/ㄒ阳3ㄍㄜ4", "ㄉㄟ3/ㄒ阳3ㄍㄜ5").replace("ㄓㄠ4ㄒ阳1", "ㄓㄠ4ㄒ阳4").replace("ㄒ又1ㄐ压3", "ㄒ又1ㄐ压4").replace("ㄉㄚ3ㄙ万5", "ㄉㄚ3ㄙ万4")
+        # 照片, 以上 and 聪明 keep the full second syllable that the word list writes; the 一 of 十一 before 岁 or 个 keeps its first tone, as in every number.
+        if any(w in text for w in ("照片", "以上", "聪明", "十一")):
+            return self.g2p(text)[0].replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄧ3ㄕㄤ5", "ㄧ3ㄕㄤ4").replace("ㄘ中1ㄇ应5", "ㄘ中1ㄇ应2").replace("ㄕ十2ㄧ2", "ㄕ十2ㄧ1")
         if "脏" in text or "扫地" in text:
             return self.g2p(text)[0].replace("ㄅㄨ2ㄗㄤ4", "ㄅㄨ4ㄗㄤ1").replace("ㄗㄤ4", "ㄗㄤ1").replace("ㄙㄠ3ㄉㄧ5", "ㄙㄠ3ㄉㄧ4")
         if text.rstrip("。") == "教":

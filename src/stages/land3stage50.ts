@@ -428,7 +428,7 @@ const LEFT_CALLS: Call[] = [
 
 let turnC = 0;
 const askLast = (): void => { (turnC === 0 ? head : lin)(-3.6, .2, { r: .4, mood: turnC === 0 ? 'wave' : '' }); show((['ctup', 'ctpencil', 'ctexcept'] as const)[turnC] ?? 'ctexcept', 3.6, -.3, .7); };
-const actC = acts(() => turnC, ['cta10', 'ctpencil', 'ctexcept'], ['ctdesk', 'ctears', 'ctears']);
+const actC = acts(() => turnC, ['ctaten', 'ctpencil', 'ctexcept'], ['ctdesk', 'ctears', 'ctears']);
 const lastAct = (_: string[], right: boolean): void => { actC(right); if (right) turnC++; };
 const LAST_ASKS: Errand[] = [
   { slots: [['十岁', '一岁'], ['以下', '以上'], ['不能参加', '可以参加']], want: ['十岁', '以上', '可以参加'], about: ['岁', '以上', '可以'], line: lineOf('l3s50_up'), does: lastAct,
@@ -447,13 +447,13 @@ const LAST_ASKS: Errand[] = [
 
 /** The ten-year-old at both gates, each time beside somebody who is one year too young or too old. */
 const GATES: Scene[] = [
-  { strip: 'cta10', start: '□参加。', want: '可以', signs: ['不可以', '可以', '大概可以'], line: 'l3s50_up', words: ['以上'], about: V('Biển ghi 十岁以上. Bạn này đúng mười tuổi.', 'The sign says 十岁以上. This child is exactly ten.'), said: V('Đúng: 以上 tính cả mười. Bạn tiếp theo!', 'Right: 以上 includes ten. Next, please!'),
+  { strip: 'ctaten', start: '□参加。', want: '可以', signs: ['不可以', '可以', '大概可以'], line: 'l3s50_up', words: ['以上'], about: V('Biển ghi 十岁以上. Bạn này đúng mười tuổi.', 'The sign says 十岁以上. This child is exactly ten.'), said: V('Đúng: 以上 tính cả mười. Bạn tiếp theo!', 'Right: 以上 includes ten. Next, please!'),
     oops: { 不可以: ['ctup', V('Nhìn thước này: số 10 cũng có dấu tích. 以上 tính luôn cả mốc, mười tuổi vào được!', 'Look at the scale: 10 has a tick as well. 以上 includes the number itself, so ten may come in!')], 大概可以: ['ctears', V('Ở cổng thì không 大概 được: vào hay không vào? 以上 tính cả mười, nên vào được!', 'There is no 大概 at a gate. In or out? 以上 includes ten, so in!')] } },
-  { strip: 'cta9', start: '□参加。', want: '不可以', signs: ['可以', '几乎可以', '不可以'], line: 'l3s50_nine', words: ['以上'], about: V('Vẫn cổng 十岁以上. Bạn này chín tuổi.', 'The same gate, 十岁以上. This child is nine.'), said: V('Đúng: chín thì chưa tới mười. Giờ sang cổng bên kia!', 'Right: nine is not ten yet. Now for the other gate!'),
+  { strip: 'ctanine', start: '□参加。', want: '不可以', signs: ['可以', '几乎可以', '不可以'], line: 'l3s50_nine', words: ['以上'], about: V('Vẫn cổng 十岁以上. Bạn này chín tuổi.', 'The same gate, 十岁以上. This child is nine.'), said: V('Đúng: chín thì chưa tới mười. Giờ sang cổng bên kia!', 'Right: nine is not ten yet. Now for the other gate!'),
     oops: { 可以: ['ctup', V('Trên thước, số 9 không có dấu tích. 以上 là từ mười TRỞ LÊN, mà chín thì nhỏ hơn mười.', 'On the scale there is no tick at 9. 以上 is ten AND OVER, and nine is less.')], 几乎可以: ['ctears', V('几乎可以 là suýt nữa thì được. Suýt thì vẫn là chưa: 不可以! Sang năm nhé.', '几乎可以 is almost allowed. And almost is still no: 不可以! Next year.')] } },
-  { strip: 'ctb10', start: '□参加。', want: '可以', signs: ['大概可以', '不可以', '可以'], line: 'l3s50_down', words: ['以下'], about: V('Cổng này ghi 十岁以下. Lại là bạn mười tuổi!', 'This gate says 十岁以下. And here is the ten-year-old again!'), said: V('Đúng: 以下 cũng tính cả mười. Mười tuổi vào được cả hai cổng! Còn một bạn nữa.', 'Right: 以下 includes ten as well. A ten-year-old may use both gates! One more.'),
+  { strip: 'ctbten', start: '□参加。', want: '可以', signs: ['大概可以', '不可以', '可以'], line: 'l3s50_down', words: ['以下'], about: V('Cổng này ghi 十岁以下. Lại là bạn mười tuổi!', 'This gate says 十岁以下. And here is the ten-year-old again!'), said: V('Đúng: 以下 cũng tính cả mười. Mười tuổi vào được cả hai cổng! Còn một bạn nữa.', 'Right: 以下 includes ten as well. A ten-year-old may use both gates! One more.'),
     oops: { 不可以: ['ctdown', V('Nhìn thước này: số 10 cũng có dấu tích. 以下 tính luôn cả mốc, mười tuổi vào được!', 'Look at the scale: 10 has a tick as well. 以下 includes the number itself, so ten may come in!')], 大概可以: ['ctears', V('Ở cổng thì không 大概 được: vào hay không vào? 以下 tính cả mười, nên vào được!', 'There is no 大概 at a gate. In or out? 以下 includes ten, so in!')] } },
-  { strip: 'ctb11', start: '□参加。', want: '不可以', signs: ['不可以', '可以', '几乎可以'], line: 'l3s50_eleven', words: ['以下'], about: V('Vẫn cổng 十岁以下. Bạn này mười một tuổi.', 'The same gate, 十岁以下. This child is eleven.'), said: V('', ''),
+  { strip: 'ctbeleven', start: '□参加。', want: '不可以', signs: ['不可以', '可以', '几乎可以'], line: 'l3s50_eleven', words: ['以下'], about: V('Vẫn cổng 十岁以下. Bạn này mười một tuổi.', 'The same gate, 十岁以下. This child is eleven.'), said: V('', ''),
     oops: { 可以: ['ctdown', V('Trên thước, số 11 không có dấu tích. 以下 là từ mười TRỞ XUỐNG, mà mười một thì lớn hơn mười.', 'On the scale there is no tick at 11. 以下 is ten AND UNDER, and eleven is more.')], 几乎可以: ['ctears', V('几乎可以 là suýt nữa thì được. Suýt thì vẫn là không: 不可以! Bạn ấy sang cổng 以上 nhé.', '几乎可以 is almost allowed. And almost is still no: 不可以! The 以上 gate is the one to use.')] } },
 ];
 
