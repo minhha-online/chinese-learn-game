@@ -12,7 +12,7 @@ No job belongs to one AI. Take any unclaimed work in `STATUS.md`, and write your
 - Commit and push directly to `main`. No pull request or manual merge needed.
 - A new stage is the one exception while it is being built: keep it on its own branch until it is ready to connect ("Many stages at the same time" below). Then push it to `main`; never leave a finished stage on a branch.
 - If your tool starts you on its own branch, push all other work to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
-- **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (`npm run build:single`, then `npx playwright test <file>`). On your own computer, that means your own stage's test file and `tests/integration/story.spec.ts`, which checks the way from one stage to the next; **Test game** on `main` runs all the rest. Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. A push that changes only documents starts no **Test game**. Never skip a test.
+- **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (after that same `npm run build`, `npx playwright test <file>`; the checks play `dist/` and refuse an old one). On your own computer, that means your own stage's test file and `tests/integration/story.spec.ts`, which checks the way from one stage to the next; **Test game** on `main` runs all the rest. Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. A push that changes only documents starts no **Test game**. Never skip a test.
 - The person's standing approval to commit, for every AI (2026-12-30): "I always approve you can do, don't need to wait for my approve", and then: "I mean approved here is commit". Commit without waiting for them to approve it. The testing rule above still applies.
 - Pull the latest `main` before you start and again before you push. Never force-push.
 - Found a problem in files outside the job you claimed? Tell the person, or claim that job too. Never edit what another AI has claimed.
@@ -29,6 +29,8 @@ The person's rule, for every AI:
 - From the end of a stage the player can go on, or rest in the village and carry on another day.
 - Stages can be built side by side, but link them into the story one at a time, in order (next section).
 - Add each new stage to `tests/integration/story.spec.ts`, which plays the story from one stage to the next.
+- Who has to be seen in each scene goes into `checkSight([...])` (`tests/integration/meadow.ts`): it opens each scene once, for everybody in it, on a desktop and a phone. Don't write a copy of it for one stage.
+- The game brings its own fonts (`src/fonts.ts`), so text is as tall here as on GitHub and on a player's phone. Text painted on a sign uses its `FONT`. Never set room aside for another machine's font.
 
 ## Many stages at the same time
 

@@ -34,7 +34,7 @@ A missing way is a finding. Write the test in `tests/integration/` if asked to f
 
 ## Phase 3: Look once, cheaply
 
-Run `npm run build:single`, then the stage's picture test with
+Run `npm run build`, then the stage's picture test with
 `EVIDENCE=production/qa/evidence/session-N`, once for computer and once for phone
 (`PHONE=1` where the test reads it). Do not open the pictures one by one. Join them:
 
