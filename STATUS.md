@@ -27,6 +27,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | On branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)). Being built there; connects after Stage 36 |
 | Stage 38, The panda's second shadow | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-38` ([plan](design/stage-38-plan.md)). Being built there; connects after Stage 37 |
 | Stage 39, Four seasons before lunch | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-39` ([plan](design/stage-39-plan.md)). Being built there; connects after Stage 38 |
+| Stage 40, The class that never graduates | doing | Claude, 2026-12-30 | On branch `claude/peaceful-cerf-ktfjwr` ([plan](design/stage-40-plan.md)). Being built there; connects after Stage 39 |
 
 ## Stages
 
@@ -71,7 +72,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 37, The coat with nobody in it | doing | - | See "Going on now" |
 | 38, The panda's second shadow | doing | - | See "Going on now" |
 | 39, Four seasons before lunch | doing | - | See "Going on now" |
-| 40, The class that never graduates | todo | - | [Plan](design/stage-40-plan.md) ready. Connect after Stage 39 |
+| 40, The class that never graduates | doing | - | See "Going on now" |
 | 41, The borrowed ending | todo | - | [Plan](design/stage-41-plan.md) ready. Connect after Stage 40 |
 | 42, The other winner | todo | - | [Plan](design/stage-42-plan.md) ready. Connect after Stage 41 |
 | 43, The visitor's toothbrush | todo | - | [Plan](design/stage-43-plan.md) ready. Connect after Stage 42 |
@@ -108,6 +109,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 40.
 - 2026-12-30, Claude: claimed Stage 39.
 - 2026-12-30, Claude: claimed Stage 38.
 - 2026-12-30, Claude: Stage 28 is built and tested on its branch, with 68 new voice clips and a ticket book that counts the 198 words of Land 2, and waits to connect after Stage 27.
@@ -117,4 +119,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 35.
 - 2026-12-30, Claude: claimed Stage 34.
 - 2026-12-30, Claude: claimed Stage 33.
-- 2026-12-30, Claude: claimed Stage 32.
