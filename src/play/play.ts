@@ -96,6 +96,8 @@ export const save = readSave(stored());
 if (params.get('lang')) save.lang = params.get('lang') === 'en' ? 'en' : 'vi';
 /** Writes the save. In private mode there is nowhere to write: play on. A trial day starts from the real save but writes elsewhere. */
 export function store(): void { try { localStorage.setItem(AHEAD ? `${slot}-trial` : slot, JSON.stringify(save)); } catch { /* nowhere to write */ } }
+/** Is this a trial, on a save of its own, and not the player's game? */
+export const onTrial = (): boolean => slot !== KEY;
 /** Plays on another save, so that a trial never touches the player's own. It goes on where it was left, or begins as `first` says. */
 export function openSlot(name: string, first: Save): void { const lang = save.lang; slot = `${KEY}-${name}`; const was = stored(); Object.assign(save, was ? readSave(was) : first, { lang }); }
 // Every tab writes the whole save, so a tab first takes over what another one wrote: at once, or when Back brings the page out of

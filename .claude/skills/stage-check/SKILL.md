@@ -18,6 +18,8 @@ Name each way the stage can go, then check that a test plays each one:
 - A clean run, and a run that fails as often as it can.
 - "Play without sound", from the start and after a fall. Nothing may need hearing.
 - A reload in the middle, and a second visit after the stage is done.
+- The way in from the stage before it and the way on, on the normal save (`tests/integration/story.spec.ts`).
+  A stage that only opens by a special address is a finding (`AGENTS.md`, One connected story).
 
 A missing way is a finding. Write the test in `tests/integration/` if asked to fix.
 

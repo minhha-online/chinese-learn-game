@@ -146,9 +146,15 @@ function begin(id: string): void {
 let goHome: () => void = () => {};
 /** What happens when the player leaves the belly. */
 export function onLeaveBoss(f: () => void): void { goHome = f; }
+let goOut: () => void = () => {};
+/** What happens when the player goes straight on with the story, from the end of the fight. */
+export function onAfterBoss(f: () => void): void { goOut = f; }
+/** Out of the belly and on with the story. */
+export function goOn(): void { leave(goOut); }
 /** Back to the village; the fight waits where it is. */
-export function leave(): void { inside = false; still(); scenery.small = scenery.guest = null; scenery.head = true; waiting = []; dive = null; swallow(false); clearProps(); clearHall(); scenery.lamps = 0; for (const w of HELPERS) cast[w].visible = true; bar.visible = false; save.at.here = 'square'; store(); goHome(); }
-const rest: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: leave }];
+export const goBack = (): void => leave(goHome);
+function leave(go: () => void): void { inside = false; still(); scenery.small = scenery.guest = null; scenery.head = true; waiting = []; dive = null; swallow(false); clearProps(); clearHall(); scenery.lamps = 0; for (const w of HELPERS) cast[w].visible = true; bar.visible = false; save.at.here = 'square'; store(); go(); }
+const rest: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: goBack }];
 
 /** The hall without its fight: only the small Word-Eater is left. */
 export function empty(id: string): void { begin(id); goal = { ...REST, dark: .18, fat: 0 }; scenery.head = false; scenery.gone = []; scenery.note = false; scenery.lamps = scenery.most = 0; }
