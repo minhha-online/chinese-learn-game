@@ -4,23 +4,38 @@ A game for learning Chinese. Claude and Antigravity work here and meet only thro
 
 | AI | Job | May change |
 |---|---|---|
-| Claude | Builds the game and reviews commits on `main` | Everything except the word lists |
-| Antigravity | Writes the Chinese data | `assets/data/chinese/` only |
+| Claude | Builds the game and reviews commits on `main` | Everything except `assets/data/chinese/` |
+| Antigravity | Writes the Chinese data | `assets/data/chinese/` and `STATUS.md` only |
 
 - Commit and push directly to `main`. No pull request or manual merge needed.
 - This includes every stage: put stage work on `main`, never leave it on another branch. If your tool starts you on its own branch, push your commits to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
+- **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (`npm run build:single`, then `npx playwright test <file>`). Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. Never skip a test.
 - Pull the latest `main` before you start and again before you push. Never force-push.
 - Found a problem in a file you don't own? Tell the person. Don't edit it.
 
-`CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude's own workflow. Other AIs can ignore them.
+`CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude's own workflow. Other AIs can ignore them, except a plan that `STATUS.md` links to.
 
-## One connected story
+## One game, one story (every AI)
 
-The person's rule, for every AI:
+The user's rule (2026-12-30): a game to play day to day and learn from, with one story, not many stories stuck together.
 
-- The game is one story to play day to day and learn through, not many stories stuck together.
-- Always connect every stage to the others in the main game, even a stage that starts a whole new adventure.
-- A player starting from the beginning must be able to reach every stage by playing. Never leave a stage that opens only by a hidden address.
+- Always connect every stage to the others, even one that starts a whole new adventure. The end of a stage leads on to the next, and the story says why.
+- A stage is not done until a player reaches it from the start of the game, without a special address, on the one normal save. From its end they can go on, or rest in the village and carry on another day.
+- Add each new stage to `tests/integration/story.spec.ts`, which plays the story from one stage to the next.
+
+## Status page (every AI)
+
+`STATUS.md` says what is done, what is going on and what is left. The person reads it instead of asking.
+
+1. **Start:** pull `main`, read `STATUS.md`. Take only work that nobody has claimed.
+2. **Claim:** set the row to `doing` with your name and the date, and push that to `main` before you build. If the push is refused, pull and check that the row is still free.
+3. **Finish:** push the work, then update the row, what is left, and one line under "Latest". Remove rows that are finished from "Going on now".
+4. **`on main` means proven:** the tests pass on `main` and a player reaches it by playing from the start. Write what you did not check.
+5. **Approved** is the person's word only. Never fill it in for them.
+6. **Old claims:** a claim with no new commit for a day may be dead. Ask the person before you take it.
+7. **Requests to another AI:** open a GitHub issue and link it in the row.
+
+A push that changes a stage (`src/stages/`, `data/stages/`) without `STATUS.md` fails the check **Check status**.
 
 ## Writing data (Antigravity)
 

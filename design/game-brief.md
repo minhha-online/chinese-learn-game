@@ -59,7 +59,8 @@ Stages 1 and 2 are gentle: a wrong answer gets a joke and another try. In stage 
 - [x] Stage 2, Cloud Road: hear a tone, fly its shape, and the wish comes true (Session 2)
 - [x] Stage 3, Pigsy's House: forge characters from their parts, and house and family come together (Session 3)
 - [x] Stage 4, Night Market: sell buns, haggle, and tell Pigsy what to do in Chinese, for the ferry fare (Session 4)
-- [ ] Land 1, Stages 5 to 7 and the boss (`design/land-1-plan.md`, Sessions 5 to 8)
+
+Later stages, and what is left: `STATUS.md`.
 
 The first eight lines are the 2D prototype's. The 3D game in `src/` has the writing, the help, the voice and the progress per word so far.
 

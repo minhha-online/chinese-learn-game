@@ -1,1 +1,9 @@
 # chinese-learn-game
+
+A story game for learning Chinese, played in the browser, with help in Vietnamese and English.
+
+- **What is done and what is left:** [STATUS.md](STATUS.md)
+- **Rules for every AI working here:** [AGENTS.md](AGENTS.md)
+- **How to work with the AIs:** [docs/working-with-ais.md](docs/working-with-ais.md)
+
+To play it from the code: `npm ci`, then `npm run dev`.

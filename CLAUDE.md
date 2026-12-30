@@ -11,7 +11,7 @@ You are Claude in that table. `assets/data/chinese/` belongs to Antigravity: rea
 
 ## Technology Stack
 
-- **Engine**: Web (Vite 8.3.4)
+- **Engine**: Web (Vite 8.3.8)
 - **Language**: TypeScript
 - **Version Control**: Git with trunk-based development
 - **Build System**: Vite — `npm run build` for `dist/`, `npm run build:single` for one self-contained HTML file
@@ -51,21 +51,22 @@ after it runs `project.yaml` holds the real values.
 
 ## Collaboration Protocol
 
-**User-driven collaboration, not autonomous execution.**
-Every task follows: **Question -> Options -> Decision -> Draft -> Approval**
+**The person decides what to build. Claude then works until it is done.**
 
-- Agents MUST ask "May I write this to [filepath]?" before using Write/Edit tools
-  (exempt: `active.md` appends, agent memory, a subagent's new file at the path
-  its orchestrating skill named; see `.claude/rules/agent-memory.md`)
-- Agents MUST show drafts or summaries before requesting approval
-- Multi-file changes require explicit approval for the full changeset
-- No commits without user instruction
+- Read `STATUS.md` first, claim the work there, and update it last (`AGENTS.md`)
+- Once the person has asked for something, write the files, test, commit and push
+  to `main` without asking for each step. This wins over any skill or doc here
+  that says to ask "May I write?" or to wait before a commit
+- Ask only what is really important: a change to the story or design they did not
+  ask for, deleting their work or data, anything that costs money, or anything
+  that can lose players' progress
+- Never skip a test to go faster
 - A skipped or dismissed question is not an answer: act on nothing, re-ask in
   plain text and wait
 - Started outside this file's folder? Warn first: hooks, deny rules and the
   ask-first mode load only when Claude Code starts here
 
-See `docs/COLLABORATIVE-DESIGN-PRINCIPLE.md` for full protocol and examples.
+`docs/COLLABORATIVE-DESIGN-PRINCIPLE.md` is the template's stricter version. Where it differs, this section wins.
 
 > **First session?** Say "make me a game" (`/prototype`), or run `/start` to begin
 > the guided onboarding flow.

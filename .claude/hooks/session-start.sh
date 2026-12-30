@@ -163,6 +163,16 @@ if [ -n "$STAGE_YAML" ] && [ -n "$STAGE_TXT" ] && [ "$STAGE_YAML" != "$STAGE_TXT
     echo "    silence this."
 fi
 
+# The status page every AI shares (AGENTS.md, "Status page"), from the latest
+# main: a resumed session's own copy can be old. No network: the copy it has.
+if [ -f STATUS.md ]; then
+    command -v timeout >/dev/null 2>&1 && GIT_TERMINAL_PROMPT=0 timeout 6 git fetch -q origin main 2>/dev/null
+    echo ""
+    echo "Status page (STATUS.md on main; claim your row there before you build):"
+    { git show origin/main:STATUS.md 2>/dev/null || cat STATUS.md; } \
+        | awk '/^## (Going on now|Stages|Data)/ { on = 1 } /^## (Waiting|Latest)/ { on = 0 } on && NF { c += length($0); if (c > 4500) { print "... read STATUS.md for the rest"; exit } print }'
+fi
+
 # Current sprint (find most recent sprint file)
 LATEST_SPRINT=$(ls -t production/sprints/sprint-*.md 2>/dev/null | head -1)
 if [ -n "$LATEST_SPRINT" ]; then

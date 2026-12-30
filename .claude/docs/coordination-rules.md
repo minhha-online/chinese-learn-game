@@ -54,8 +54,8 @@ runs on Opus here, so pass `sonnet` for a Normal job.
 5. **After two failed tries, move the job up one model.** If Opus fails twice,
    stop and tell the user.
 
-The user has approved delegating this way. File writes and commits still follow
-the Collaboration Protocol: a worker writes only what the user approved.
+The user has approved delegating this way. A worker writes only the files its
+brief names; the supervisor checks, commits and pushes.
 
 ## Subagents vs Agent Teams
 
