@@ -15,6 +15,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 18, The lanterns return | doing | Claude, 2026-12-30 | Built and connected after Stage 17. The tests on `main` still have to pass |
 | Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Built and connected after Stage 18. Waiting for `Test game` on `main` |
 | Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | Building and testing after Stage 19 |
+| The same text on every device: the game brings its own font, and the phone checks load each scene once | doing | Claude, 2026-12-30, branch `claude/exciting-franklin-fnjjq6` | Changes `index.html`, `src/play/panel.ts`, `assets/fonts/` and the phone checks of every stage. Please leave the text layout of finished stages alone until this is on `main` |
 
 ## Stages
 
