@@ -100,7 +100,8 @@ export function lock(status, { n, who, now }) {
 const few = names => names.slice(0, 3).map(x => `\`${x}\``).join(', ') + (names.length > 3 ? ', …' : '');
 const KIND = { steps: 'step name', lines: 'line name', files: 'new file' };
 const count = c => `${c.same.length} ${KIND[c.kind]}${c.same.length > 1 ? 's' : ''}`;
-export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${count(c)} that main has already (${few(c.same)}). It renames.` : `Stages ${c.first.n} and ${c.second.n} both use ${count(c)} (${few(c.same)}). Stage ${c.second.n} connects later, so it renames.`;
+const what = c => c.kind === 'files' ? 'merges the two when they are the same thing, and else renames its own' : 'renames';
+export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${count(c)} that main has already (${few(c.same)}). It ${what(c)}.` : `Stages ${c.first.n} and ${c.second.n} both use ${count(c)} (${few(c.same)}). Stage ${c.second.n} connects later, so it ${what(c)}.`;
 
 /** The files that a merge cannot join by itself. pairs: [a, b, files], where a and b are stage numbers, or a is 'main'. One list for main, by stage, and one for the stages between themselves, by file. */
 export function sharedFiles(pairs) {
