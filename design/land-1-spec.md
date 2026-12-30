@@ -140,7 +140,7 @@ About 130 words are taught by the stages. The others live in the world as signs,
 and can be tapped to hear. They are not tested until a stage uses them.
 
 ## Data rules
-- `assets/data/chinese/` belongs to Antigravity: read it, never edit it. Report mistakes to the user.
+- `assets/data/chinese/` is changed only under a data claim (`AGENTS.md`). Otherwise read it and report mistakes to the user.
 - New files load by themselves. Progress is saved by word `id`, never by position.
 - The source list is marked non-commercial. Permission is needed before the game is sold.
 

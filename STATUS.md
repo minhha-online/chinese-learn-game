@@ -56,6 +56,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: any AI may work on any unclaimed job now, Codex included (`AGENTS.md`).
 - 2026-12-30, Claude: claimed Stage 18.
 - 2026-12-30, Claude: Stage 16 built and connected to the story after Stage 15.
 - 2026-12-30, Claude: Stage 15 is on `main`, every test passed there. The end of Stage 13 fits a phone again.
@@ -65,4 +66,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 13 built and connected to the story after Stage 12.
 - 2026-12-30, Claude: claimed Stage 14.
 - 2026-12-30, Claude: this page, its rules and the automatic check.
-- 2026-12-30, Claude: Stages 9 to 12 connected to the main story.
