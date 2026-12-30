@@ -528,6 +528,27 @@ export const PICTURES: Record<string, Picture> = {
   好久: W('<path d="M8 14H44V56H8ZM8 26H44M56 30H92V72H56ZM56 42H92M46 78L56 88L46 98M4 88H54"/><path d="M18 36H34M18 46H28M66 52H82M66 62H76"/>', '好 rất + 久 lâu: LÂU LẮM RỒI.', '好 quite + 久 long: a LONG TIME.'),
   见面: W('<circle cx="24" cy="36" r="17"/><circle cx="76" cy="36" r="17"/><path d="M30 32H32M68 32H70M28 44Q34 46 36 42M64 42Q66 46 72 44M6 90Q6 62 24 62Q36 62 42 72H58Q64 62 76 62Q94 62 94 90"/>', '见 thấy + 面 mặt: GẶP MẶT.', '见 to see + 面 a face: to MEET.'),
   遇见: W('<path d="M4 88Q20 60 42 50M96 88Q80 60 58 50M34 44L46 48L42 60M66 44L54 48L58 60M50 6V26M50 34V36M28 14L36 24M72 14L64 24"/>', '遇 gặp trên đường, có 辶 + 见 thấy: TÌNH CỜ GẶP.', '遇 to meet on the way, with 辶 + 见 to see: to RUN INTO.'),
+  // Stage 51, The line under the picture.
+  聊: P('<path d="M6 12H64V52H34L20 66V52H6ZM18 26H52M18 38H42"/><path d="M74 34H96V72H86V86L70 72H44V62"/>', 'có tai 耳 để nghe nhau: TRÒ CHUYỆN.', 'with an ear 耳 for each other: to CHAT.'),
+  聊天儿: W('<path d="M4 34H50V66H26L14 78V66H4ZM54 50H96V80H88V92L76 80H54Z"/><circle cx="74" cy="20" r="10"/><path d="M74 2V6M74 34V38M56 20H60M88 20H92M14 46H40M14 56H32M64 62H86"/>', '聊 trò chuyện + 天 trời + 儿: nói chuyện trên trời dưới đất, TÁN GẪU.', '聊 to chat + 天 the sky + 儿: to have a CHAT about everything under the sun.'),
+  了解: W('<circle cx="40" cy="40" r="30"/><path d="M62 62L94 94M40 58Q20 46 26 34Q34 26 40 36Q46 26 54 34Q60 46 40 58Z"/>', '了 rõ ràng + 解 gỡ ra: HIỂU RÕ một người, một việc.', '了 clear + 解 to take apart: to KNOW WELL, to get to know.'),
+  关系: W('<circle cx="22" cy="24" r="12"/><circle cx="78" cy="24" r="12"/><circle cx="50" cy="78" r="12"/><path d="M34 24H66M28 35L44 68M72 35L56 68"/>', '关 liên quan + 系 sợi tơ 糸 buộc lại: QUAN HỆ.', '关 to concern + 系, tied with a silk thread 糸: a RELATIONSHIP.'),
+  认得: W('<circle cx="34" cy="46" r="26"/><path d="M24 40V46M44 40V46M24 58Q34 66 44 58M66 34L76 46L96 20M8 92Q10 78 34 78Q58 78 60 92"/>', '认 nhận + 得 được: NHẬN RA.', '认 to know by sight + 得 to manage: to RECOGNISE.'),
+  忘记: W('<path d="M18 40Q18 8 50 8Q82 8 82 40Q82 60 66 68V84H40V72Q18 68 18 40Z"/><path d="M38 34Q38 22 50 22Q62 22 62 34Q62 42 50 46V54M50 62V64"/>', '忘 có 亡 mất + 心 lòng, 记 ghi nhớ: QUÊN.', '忘, 亡 lost from the heart 心, + 记 to remember: to FORGET.'),
+  明白: W('<path d="M34 62Q20 50 24 34Q30 16 50 16Q70 16 76 34Q80 50 66 62V72H34ZM38 80H62M42 90H58M42 46L50 54L62 38M50 2V8M8 40H14M86 40H92M18 12L24 18M82 12L76 18"/>', '明 sáng + 白 trắng: rõ như ban ngày, HIỂU RÕ.', '明 bright + 白 white: as clear as day, to UNDERSTAND.'),
+  懂得: W('<path d="M50 92Q8 64 16 34Q30 12 50 36Q70 12 84 34Q92 64 50 92ZM32 52L46 66L70 42"/>', '懂 hiểu, có trái tim 忄 + 得: hiểu ra, BIẾT cách làm.', '懂 to understand, with a heart 忄 + 得: to KNOW HOW.'),
+  好多: W('<circle cx="18" cy="34" r="9"/><circle cx="50" cy="24" r="9"/><circle cx="82" cy="34" r="9"/><circle cx="34" cy="62" r="9"/><circle cx="66" cy="62" r="9"/><path d="M4 60Q6 46 18 46Q26 46 30 50M36 48Q40 36 50 36Q60 36 64 48M70 50Q74 46 82 46Q94 46 96 60M18 94Q18 74 34 74Q50 74 50 94Q50 74 66 74Q82 74 82 94"/>', '好 rất + 多 nhiều: RẤT NHIỀU.', '好 quite + 多 many: A LOT of.'),
+  别人: W('<circle cx="24" cy="36" r="10" stroke-dasharray="4 5"/><path d="M8 82Q8 52 24 52Q40 52 40 82" stroke-dasharray="4 5"/><circle cx="70" cy="28" r="14"/><path d="M46 88Q46 48 70 48Q94 48 94 88Z"/>', '别 khác + 人 người: NGƯỜI KHÁC.', '别 other + 人 a person: OTHER people.'),
+  别的: W('<path d="M6 20H36V50H6ZM6 60H36V90H6Z"/><circle cx="72" cy="54" r="22"/><path d="M44 54H46M72 44V64M62 54H82"/>', '别 khác + 的: cái KHÁC.', '别 other + 的: something ELSE.'),
+  其他: W('<circle cx="20" cy="50" r="13"/><path d="M14 50L19 56L27 44M36 14V86"/><circle cx="54" cy="50" r="9" stroke-dasharray="4 4"/><circle cx="82" cy="30" r="9" stroke-dasharray="4 4"/><circle cx="82" cy="70" r="9" stroke-dasharray="4 4"/>', '其 phần ấy + 他 khác: NHỮNG cái còn lại, KHÁC.', '其 those + 他 other: the OTHERS, the rest.'),
+  受: P('<path d="M26 6Q50 -2 74 6L66 26M34 26L26 6M50 22V46M40 38L50 48L60 38M8 62Q20 58 30 68H70Q80 58 92 62L76 92H24Z"/>', 'tay trên 爫 trao, tay dưới 又 nhận: NHẬN, ĐƯỢC, CHỊU.', 'one hand 爫 gives, another 又 takes: to RECEIVE, to BEAR.'),
+  受到: W('<path d="M30 8H70V34H30ZM50 8V34M50 40V56M40 48L50 58L60 48M6 66Q18 62 28 72H72Q82 62 94 66L78 94H22Z"/>', '受 nhận + 到 tới nơi: NHẬN ĐƯỢC.', '受 to receive + 到 to arrive: to have RECEIVED, to be given.'),
+  影响: W('<circle cx="24" cy="50" r="10"/><path d="M42 32Q54 50 42 68M56 22Q74 50 56 78M70 12Q94 50 70 88"/>', '影 bóng + 响 tiếng: lan sang người khác, ẢNH HƯỞNG.', '影 a shadow + 响 a sound, which reach others: to AFFECT, an INFLUENCE.'),
+  一样: W('<path d="M6 16H36V60H6ZM64 16H94V60H64ZM12 28H30M12 40H30M70 28H88M70 40H88M42 32H58M42 44H58M36 82L46 92L66 72"/>', '一 một + 样 kiểu: cùng một kiểu, GIỐNG NHAU.', '一 one + 样 a kind: the SAME.'),
+  不同: W('<path d="M6 34H36V68H6Z"/><circle cx="80" cy="51" r="16"/><path d="M42 44H58M42 58H58M56 32L44 70"/>', '不 không + 同 cùng: KHÁC NHAU.', '不 not + 同 alike: DIFFERENT.'),
+  不但: W('<path d="M8 58H38V88H8ZM14 72L22 80L34 64"/><path d="M58 28H92V62H58ZM75 34V56M64 45H86M42 58Q42 42 52 42" stroke-dasharray="5 4"/>', '不 không + 但 chỉ: KHÔNG NHỮNG.', '不 not + 但 only: NOT ONLY.'),
+  而且: W('<path d="M4 60H34V90H4ZM10 74L18 82L30 66M54 22H94V62H54ZM62 42L72 52L88 32M34 58Q36 42 48 40M42 34L50 40L44 48"/>', '而 mà + 且 lại còn: HƠN NỮA.', '而 and yet + 且 besides: and WHAT IS MORE.'),
+  又: P('<path d="M84 50A34 34 0 1 1 72 24M72 24L58 26M72 24L74 10"/><path d="M38 42Q38 32 49 32Q60 32 58 44L38 66H62"/>', 'một bàn tay, đưa ra lần nữa: LẠI.', 'a hand, held out once more: AGAIN.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -552,6 +573,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 38: the four drops of 熊; the tree 木 of 树 */ 熊: [10, 11, 12, 13], 树: [0, 1, 2, 3],
   /* Stage 43: the fire 火 of 烧; 退 of 腿; 却 of 脚; the mouth 口 of 嘴; 而 of 需 */ 烧: [0, 1, 2, 3], 腿: [4, 5, 6, 7, 8, 9, 10, 11, 12], 脚: [4, 5, 6, 7, 8, 9, 10], 嘴: [0, 1, 2], 需: [8, 9, 10, 11, 12, 13],
   /* Stage 49: 舟 of 船; 争 of 静; 贯 of 惯; 禺 of 遇 */ 船: [0, 1, 2, 3, 4, 5], 静: [8, 9, 10, 11, 12, 13], 惯: [3, 4, 5, 6, 7, 8, 9, 10], 遇: [0, 1, 2, 3, 4, 5, 6, 7, 8],
+  /* Stage 51: 卯 of 聊; the right side of 解 */ 聊: [6, 7, 8, 9, 10], 解: [7, 8, 9, 10, 11, 12],
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
