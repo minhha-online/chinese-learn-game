@@ -266,7 +266,7 @@ const bagsStep = (): Step => tryOut({
   start: () => { sorted = packed = false; delete save.at[BAGS]; }, from: -.2,
   lay: () => {
     show('wdkitred', -2.4, -2.2, 1.12); if (!packed) show(sorted ? 'wdkitblue' : 'wdcups', 0, -2.2, 1.12); show(sorted ? 'wdkitgreen' : 'wdbrushes', 2.4, -2.2, 1.12);
-    if (packed) show('wdpacked', 0, -.5, .95); else { show('wdbigbag', -2.65, .8, .58); show('wdsmallbag', 2.65, .8, .66); } nurse(-4.4, -1.4, { r: .5, mood: packed ? 'cheer' : 'wave' }); runner(4.4, -1.4, { r: -.5, mood: packed ? 'cheer' : '' });
+    if (packed) show('wdpacked', 0, -.5, .95); else { show('wdbigbag', -2.45, .8, .58); show('wdsmallbag', 2.45, .8, .66); } nurse(-4.4, -1.4, { r: .5, mood: packed ? 'cheer' : 'wave' }); runner(4.4, -1.4, { r: -.5, mood: packed ? 'cheer' : '' });
   },
   trials: [
     { id: 'big', x: -3.3, z: 1.9, y: 2.5, button: V('Xếp đồ xanh vào túi đỏ', 'Pack the blue kit into the red bag'), right: () => false, act: () => sorted ? V('Túi đỏ có huy chương: là của người chạy cuối. Đồ chấm trắng đâu phải của cô ấy.', 'The red bag has a medal on it: it belongs to the last runner. The dotted kit is not hers.') : V('Khoan đã! Hai bộ đồ còn lẫn vào nhau.', 'Not yet! Two of the kits are still mixed up.') },
