@@ -9,7 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 17, The phone call home | doing | Claude, 2026-12-30 | Built and connected after Stage 16. GitHub found scenes too tight for its taller text on a phone; fixed, and the tests on `main` have to pass again. The person checks the step from Stage 16 after Stage 18 is finished |
 | Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Built and connected after Stage 18. Waiting for `Test game` on `main` |
 | Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | Building and testing after Stage 19 |
 
@@ -33,7 +32,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 14, Who will you become? | on main | - | Not checked by a person: voice, Vietnamese and 16 Hán Việt readings, a real phone |
 | 15, The sick dragon | on main | - | It follows Stage 14. Not checked by a person: voice, Vietnamese, a real phone |
 | 16, The broken clock | on main | - | Not checked by a person: voice, Vietnamese, a real phone |
-| 17, The phone call home | doing | - | See "Going on now" |
+| 17, The phone call home | on main | - | Not checked by a person: voice, Vietnamese and 13 Hán Việt readings, a real phone, and the step from Stage 16, which the person checks now that Stage 18 is finished |
 | 18, The lanterns return | on main | - | Not checked by a person: voice and song, Vietnamese and 9 Hán Việt readings, a real phone |
 | 19, The stop that ran away | doing | - | See "Going on now" |
 | 20, A door with two outsides | doing | - | See "Going on now" |
@@ -66,6 +65,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 17 is on `main`, every test passed there.
 - 2026-12-30, Claude: Stage 14 is on `main`, every test passed there.
 - 2026-12-30, Claude: on `main`, every test passed: the game brings its own fonts (Noto Sans, Noto Serif), so text no longer hides people on some devices. New stages use `checkSight` (`AGENTS.md`).
 - 2026-12-30, Claude: Stage 18 is on `main`, every test passed there.
@@ -75,4 +75,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 18 built and connected to the story, between Stages 17 and 19. In every stage, a Chinese line no longer tears a word at the end of a row.
 - 2026-12-30, Antigravity: Stage 19 built and connected after Stage 17 (`hc_end -> ra_intro`), opening Land 2 / HSK 2 with 79 new Kokoro voice clips.
 - 2026-12-30, Claude: Stage 17 built and connected to the story after Stage 16.
-- 2026-12-30, Antigravity: claimed Stage 19.
