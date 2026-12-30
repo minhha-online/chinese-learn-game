@@ -23,9 +23,9 @@ const CHAPTERS: Chapter[] = [
 ];
 CHAPTERS.forEach(checkChapter);
 
-/** Stage 24 is not there yet: the first chapter opens by itself until it is linked. */
+/** The last step of the chapter before (of Stage 24, for the first), the first step, the last one, and its words. */
 const CHAPTER_IDS = [
-  ['ma_intro', 'ma_intro', 'ma_end', ['hsk2_0131', 'hsk2_0143', 'hsk2_0164', 'hsk2_0128', 'hsk2_0138', 'hsk2_0134', 'hsk2_0086']],
+  ['qc_end', 'ma_intro', 'ma_end', ['hsk2_0131', 'hsk2_0143', 'hsk2_0164', 'hsk2_0128', 'hsk2_0138', 'hsk2_0134', 'hsk2_0086']],
   ['ma_end', 'mb_intro', 'mb_end', ['hsk2_0166', 'hsk2_0167', 'hsk2_0153', 'hsk2_0162', 'hsk2_0132', 'hsk2_0169', 'hsk2_0129']],
   ['mb_end', 'mc_intro', 'mc_end', ['hsk2_0188', 'hsk2_0170', 'hsk2_0083', 'hsk2_0058', 'hsk2_0080', 'hsk2_0001']],
 ] as const;
@@ -60,7 +60,7 @@ for (const [step, who] of [['ma_end', ['an', 'villager', 'chemist']], ['mb_end',
 });
 
 const events = (page: Page): Promise<string[]> => page.evaluate(() => window.game!.events as string[]);
-const running = async (p: Player): Promise<{ aboard: boolean; folding: boolean; held: boolean }> => ((await p.state()).place as unknown as { watch: { aboard: boolean; folding: boolean; held: boolean } }).watch;
+const running = async (p: Player): Promise<{ aboard: boolean; folding: boolean; held: boolean }> => ((await p.state()).place as unknown as { hands: { aboard: boolean; folding: boolean; held: boolean } }).hands;
 
 test('the watch runs forwards on the pavement, and backwards on board only while the paper folds', async ({ page }) => {
   const p = await visit(page, 'picnic', { step: 'mc_watch' });

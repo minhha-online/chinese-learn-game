@@ -634,10 +634,10 @@ const THREE: Record<string, Step> = {
     text: () => V('Cô bé tên là An An! Tấm vé trên tay cô trùng khớp với vé trên đèn lồng. Phía trên nóc xe, khách sạn trên giá hành lý bật đèn sáng rực — nơi mấy tấm thiệp mời của cô đang chờ.', 'Her name is An! Her ticket matches the one on the lantern. Above the bus roof, the hotel in the luggage rack lights up — where the rest of her invitations went.'),
   }), true),
   oc_end: doorway({
-    who: 'wukong', read: true, apart: true, watch: () => END_VIEW, card: () => wonCard(DOOR_C, g),
+    who: 'wukong', read: true, apart: true, next: 'ia_intro', watch: () => END_VIEW, card: () => wonCard(DOOR_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('oa_intro') }],
     enter: () => { show('anaboard', -.2, -3.1, .95); show('doorhandle', -3.0, -3.0, .78); an(1.75, -2.5, { r: -.4, mood: 'cheer' }); ming(-1.85, -2.5, { r: .4, mood: 'cheer' }); it(2.85, -2.5, { r: -.5, mood: 'cheer' }); place(4.8, .5); tomorrow(...DOOR_C); sfx.win(); later(.6, () => say(lineOf('do_an_name'))); },
-    say: V('An An đã lên xe và khách sạn trên nóc sáng đèn rồi! Nghỉ ở làng hay chuẩn bị bước lên tầng hai nhé.', 'An is aboard and the hotel upstairs is lit! Rest in the village or wait for the luggage-rack hotel next.'),
+    say: V('An An đã lên xe và khách sạn trên nóc sáng đèn rồi! Nghỉ ở làng, hay lên khách sạn tìm mấy tấm thiệp mời của An An?', 'An is aboard and the hotel upstairs is lit! Rest in the village, or go up to the hotel and look for An’s invitations?'),
   }, true),
 };
 
