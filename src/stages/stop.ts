@@ -629,10 +629,10 @@ const THREE: Record<string, Step> = {
     text: () => V('Ông lão ngồi xuống ghế, áp tay lên dấu bàn tay nhỏ trên kính. Phía bên kia cánh cửa vẽ, giọng một đứa trẻ đáp khẽ: “我在这儿!”', 'The villager gets on and presses his hand over the little print on the glass. From the other side of a painted door a child answers: “我在这儿!”'),
   }), 3),
   rc_end: stop({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(STOP_C, g),
+    who: 'wukong', read: true, apart: true, next: 'oa_intro', watch: () => ROOM, card: () => wonCard(STOP_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ra_intro') }],
     enter: () => { show('busseated', -.8, -3.0, .92); show('painteddoor', 2.2, -3.0, .92); show('stopstill', -3.0, -3.0, .78); it(.7, -2.5, { r: -.3, mood: 'cheer' }); place(4.8, .4); tomorrow(...STOP_C); sfx.win(); later(.6, () => say(lineOf('st_im_here'))); },
-    say: V('Hành khách đầu tiên đã yên vị, đoạn đường đầu đã mở! Nghỉ ở làng hay chờ cánh cửa vẽ kể tiếp nhé.', 'First passenger seated, first stop unfolded! Rest in the village or wait for what lies beyond the painted door.'),
+    say: V('Hành khách đầu tiên đã yên vị, đoạn đường đầu đã mở! Nghỉ ở làng hay bước qua cánh cửa vẽ nhé.', 'First passenger seated, first stop unfolded! Rest in the village or step through the painted door next.'),
   }, 3),
 };
 

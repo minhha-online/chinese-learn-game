@@ -320,6 +320,27 @@ export const PICTURES: Record<string, Picture> = {
   别: P('<circle cx="50" cy="50" r="38"/><path d="M24 24L76 76"/>', 'có con dao 刂 bên phải: tách rời; dùng trước việc cần cấm nghĩa là ĐỪNG!', 'a knife 刂 on the right: to part; before an action it means DON’T!', false),
   动: P('<path d="M16 50H54M38 36L54 50L38 64M68 24V76M68 50H88"/>', '云 mây ở bên trái + 力 sức lực ở bên phải: có sức là DI CHUYỂN, cử động!', '云 cloud + 力 strength: with force, something begins to MOVE!', false),
   告诉: W('<path d="M12 22H68V60H38L20 76V60H12ZM74 36Q92 42 90 60Q88 76 76 80"/>', '告 báo tin (có miệng 口) + 诉 kể lại (có 讠): NÓI CHO BIẾT, bảo.', '告 to report (mouth 口) + 诉 to recount (speech 讠): to TELL someone.'),
+  /* Stage 20, A door with two outsides */
+  门: P('<path d="M18 90V16H82V90M32 30H68M32 30V74M50 30V74"/><circle cx="64" cy="54" r="5"/>', 'hai cánh cửa khép mở: CÁNH CỬA, cổng.', 'two door leaves in a frame: a DOOR, a gate.'),
+  门口: W('<path d="M18 88V14H82V88M10 88H90M36 42H64V88H36Z"/><circle cx="50" cy="64" r="6"/>', '门 cửa + 口 miệng, lối mở: CỬA RA VÀO, ngay trước cổng.', '门 door + 口 opening: the DOORWAY, entrance.'),
+  出门: W('<path d="M14 88V18H56V88M60 52H90M76 38L90 52L76 66"/><circle cx="44" cy="54" r="4"/>', '出 bước ra + 门 cửa: RA NGOÀI, ra khỏi nhà.', '出 go out + 门 door: to LEAVE the house, go out.'),
+  出: P('<path d="M22 86V52H78V86M50 18V86M32 24V46H68V24"/>', 'bàn chân bước ra khỏi hang động: RA, đi ra.', 'a foot stepping out of a hollow: to go or come OUT.'),
+  出来: W('<path d="M16 86V18H46V86M52 52H88M66 38L52 52L66 66"/><circle cx="84" cy="24" r="9"/>', '出 ra + 来 lại phía người nói: ĐI RA ĐÂY (về phía mình).', '出 out + 来 toward the speaker: to COME OUT here.'),
+  出去: W('<path d="M16 86V18H46V86M52 52H88M74 38L88 52L74 66"/><circle cx="22" cy="24" r="9"/>', '出 ra + 去 rời xa người nói: ĐI RA NGOÀI (xa mình).', '出 out + 去 away from the speaker: to GO OUT away.'),
+  进: P('<path d="M36 28H84M36 52H84M50 14V72M70 14V72M14 64L30 78L90 82"/>', '辶 bước đi + 井 (cho biết âm): bước chân vào trong, VÀO.', '辶 walking + 井 for sound: step inside, to ENTER.', false),
+  进来: W('<path d="M54 86V18H84V86M14 52H50M36 38L50 52L36 66"/><circle cx="80" cy="24" r="9"/>', '进 vào + 来 lại phía người nói: ĐI VÀO ĐÂY (về phía mình).', '进 enter + 来 toward the speaker: to COME IN here.'),
+  进去: W('<path d="M54 86V18H84V86M14 52H50M36 38L50 52L36 66"/><circle cx="18" cy="24" r="9"/>', '进 vào + 去 rời xa người nói: ĐI VÀO TRONG (xa mình).', '进 enter + 去 away from the speaker: to GO IN away.'),
+  里面: W('<path d="M14 18H86V86H14Z"/><circle cx="50" cy="54" r="14"/>', '里 bên trong + 面 bề mặt, phía: BÊN TRONG.', '里 inside + 面 side/face: INSIDE.'),
+  外面: W('<path d="M14 18H60V86H14Z"/><circle cx="80" cy="52" r="12"/>', '外 bên ngoài + 面 phía: BÊN NGOÀI.', '外 outside + 面 side/face: OUTSIDE.'),
+  后面: W('<path d="M48 20H84V86H48Z"/><circle cx="24" cy="54" r="12"/><path d="M24 66V86"/>', '后 sau + 面 phía: PHÍA SAU.', '后 back + 面 side/face: BEHIND, at the back.'),
+  前面: W('<path d="M16 20H52V86H16Z"/><circle cx="76" cy="54" r="12"/><path d="M76 66V86"/>', '前 trước + 面 phía: PHÍA TRƯỚC.', '前 front + 面 side/face: IN FRONT, ahead.'),
+  右: P('<path d="M16 32H84M48 12L28 60M44 54H78V84H44Z"/>', 'bàn tay 又 + cái miệng 口: tay thuận cầm đũa, BÊN PHẢI!', 'a hand + mouth 口: the hand that feeds you, RIGHT!', false),
+  右边: W('<path d="M16 20H48V86H16Z"/><path d="M56 52H88M74 36L88 52L74 68"/>', '右 phải + 边 bên: BÊN PHẢI.', '右 right + 边 side: the RIGHT side.'),
+  左: P('<path d="M16 32H84M48 12L26 64M44 56H80M62 56V84M40 84H84"/>', 'bàn tay + 工 dụng cụ thợ: tay phụ giữ đồ, BÊN TRÁI!', 'a hand + tool 工: the helping hand, LEFT!', false),
+  左边: W('<path d="M52 20H84V86H52Z"/><path d="M44 52H12M26 36L12 52L26 68"/>', '左 trái + 边 bên: BÊN TRÁI.', '左 left + 边 side: the LEFT side.'),
+  旁边: W('<circle cx="32" cy="36" r="10"/><path d="M32 46V82"/><circle cx="68" cy="36" r="10"/><path d="M68 46V82M42 60H58"/>', '旁 bên hông + 边 cạnh: đứng ngay BÊN CẠNH.', '旁 beside + 边 side: NEXT TO, beside.'),
+  过来: W('<path d="M16 52H82M68 38L82 52L68 66"/><circle cx="82" cy="24" r="9"/><path d="M48 18V86"/>', '过 đi qua + 来 về phía người nói: QUA ĐÂY, lại đây!', '过 cross over + 来 toward the speaker: COME OVER here!'),
+  过去: W('<path d="M16 52H82M68 38L82 52L68 66"/><circle cx="18" cy="24" r="9"/><path d="M48 18V86"/>', '过 đi qua + 去 rời xa người nói: QUA ĐÓ (và còn nghĩa là quá khứ)!', '过 cross over + 去 away from speaker: GO OVER there (or the past)!'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -335,6 +356,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 15: the heart of 怎 and the nose of 息; 羊 of 样, 完 of 院 and the right side of 得, as their left sides are in many characters; the claws of 能; 尼 of 呢 */ 怎: [5, 6, 7, 8], 息: [0, 1, 2, 3, 4, 5], 样: [4, 5, 6, 7, 8, 9], 院: [2, 3, 4, 5, 6, 7, 8], 得: [3, 4, 5, 6, 7, 8, 9, 10], 病: [5, 6, 7, 8, 9], 能: [6, 7, 8, 9], 呢: [3, 4, 5, 6, 7],
   /* Stage 16: 令 of 零, as 雨 is also in 雪; the arrow 矢 of 候; the moon of 期 */ 零: [8, 9, 10, 11, 12], 候: [5, 6, 7, 8, 9], 期: [8, 9, 10, 11],
   /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
+  /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
