@@ -16,11 +16,14 @@ export const KINS: Kin[] = ['ba', 'ma', 'ge', 'jie', 'di', 'mei'];
 /** Each one's place in the three rooms. */
 export const ROOM: Record<Kin, [number, number]> = { ma: [-3.75, -5.7], ba: [-2.45, -5.9], ge: [-.65, -5.9], di: [.6, -5.6], jie: [2.5, -5.9], mei: [3.75, -5.6] };
 /** What one of the family does. */
-export type Mood = 'cheer' | 'nap' | 'sad' | 'angry' | 'wave' | '';
+/** run, walk: on the spot. kick: one foot swings at something in front. */
+export type Mood = 'cheer' | 'nap' | 'sad' | 'angry' | 'wave' | 'run' | 'walk' | 'kick' | '';
 /** Moves a figure to its mood. */
 export function feel(f: THREE.Group, mood: Mood, t: number): void {
-  if (mood === 'nap') nap(f, t); else animate(f, t, 0, { cheer: mood === 'cheer', sad: mood === 'sad', hurt: mood === 'angry', talk: mood === 'wave' });
+  if (mood === 'nap') nap(f, t); else if (mood === 'run' || mood === 'walk') animate(f, mood === 'run' ? t * 1.2 : t * .4, mood === 'run' ? 1 : .5); else animate(f, t, 0, { cheer: mood === 'cheer', sad: mood === 'sad', hurt: mood === 'angry', talk: mood === 'wave' });
   if (mood === 'wave') { const j: Loose = f.userData.j; j.armR.rotation.set(0, 0, 2.5 + Math.sin(t * 9) * .35); }
+  if (mood === 'run') f.userData.j.body.rotation.x = .24;
+  if (mood === 'kick') { const j: Loose = f.userData.j; j.legR.rotation.x = -.55 - Math.max(0, Math.sin(t * 4)) * .75; j.body.rotation.x = -.12; }
 }
 export interface Actor { x: number; z: number; r?: number; mood?: Mood }
 /** Who stands where; whoever is not named is not there. */
