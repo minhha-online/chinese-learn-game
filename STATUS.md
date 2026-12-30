@@ -11,7 +11,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 |---|---|---|---|
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
 | Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and connected after Stage 15. GitHub found two scenes where the text covered people on a phone; fixed, and the tests on `main` have to pass again |
-| Stage 17, The phone call home | doing | Claude, 2026-12-30 | Plan and build. The person asked: the link from Stage 16 is checked after Stage 18 is finished |
+| Stage 17, The phone call home | doing | Claude, 2026-12-30 | Built and connected after Stage 16. The tests on `main` still have to pass. The person checks the step from Stage 16 after Stage 18 is finished |
 | Stage 18, The lanterns return | doing | Claude, 2026-12-30 | Plan and build |
 | Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Claimed. Building and testing Land 2 opening stage |
 
@@ -59,14 +59,15 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 ## Waiting for the person
 
-- Play Stages 1 to 13, 15 and 16, and say which are approved.
-- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 13, 15 and 16.
+- Play Stages 1 to 13 and 15 to 17, and say which are approved.
+- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 13 and 15 to 17.
 - Have a native speaker listen to the recorded voice.
 
 ## Latest
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 17 built and connected to the story after Stage 16.
 - 2026-12-30, Antigravity: claimed Stage 19.
 - 2026-12-30, Codex: [HSK 2 story and stage plans](design/land-2-plan.md) ready. Checked all 198 [word IDs](design/land-2-words.csv) across 30 chapters. Stages 19–28 await implementation and playtesting.
 - 2026-12-30, Claude: any AI may work on any unclaimed job now, Codex included (`AGENTS.md`).
@@ -75,5 +76,4 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 15 is on `main`, every test passed there. The end of Stage 13 fits a phone again.
 - 2026-12-30, Claude: Stage 15 built and connected to the story after Stage 13, until Stage 14 is there.
 - 2026-12-30, Claude: claimed Stage 17.
-- 2026-12-30, Claude: claimed Stage 15.
 - 2026-12-30, Claude: Stage 13 built and connected to the story after Stage 12.

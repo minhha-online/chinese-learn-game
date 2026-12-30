@@ -6,7 +6,7 @@ import { putSave, saveOf } from './saves';
 
 test.setTimeout(170_000);
 /** The chapters after the boss, in the order they are told: the first step and the last one. Add each new one at the end. */
-const CHAPTERS = [['pc_intro', 'pc_end'], ['ft_intro', 'ft_end'], ['fm_intro', 'fm_end'], ['na_intro', 'na_end'], ['nb_intro', 'nb_end'], ['nc_intro', 'nc_end'], ['la_intro', 'la_end'], ['lb_intro', 'lb_end'], ['lc_intro', 'lc_end'], ['sa_intro', 'sa_end'], ['sb_intro', 'sb_end'], ['sc_intro', 'sc_end'], ['ta_intro', 'ta_end'], ['tb_intro', 'tb_end'], ['tc_intro', 'tc_end'], ['da_intro', 'da_end'], ['db_intro', 'db_end'], ['dc_intro', 'dc_end'], ['ka_intro', 'ka_end'], ['kb_intro', 'kb_end'], ['kc_intro', 'kc_end']];
+const CHAPTERS = [['pc_intro', 'pc_end'], ['ft_intro', 'ft_end'], ['fm_intro', 'fm_end'], ['na_intro', 'na_end'], ['nb_intro', 'nb_end'], ['nc_intro', 'nc_end'], ['la_intro', 'la_end'], ['lb_intro', 'lb_end'], ['lc_intro', 'lc_end'], ['sa_intro', 'sa_end'], ['sb_intro', 'sb_end'], ['sc_intro', 'sc_end'], ['ta_intro', 'ta_end'], ['tb_intro', 'tb_end'], ['tc_intro', 'tc_end'], ['da_intro', 'da_end'], ['db_intro', 'db_end'], ['dc_intro', 'dc_end'], ['ka_intro', 'ka_end'], ['kb_intro', 'kb_end'], ['kc_intro', 'kc_end'], ['ha_intro', 'ha_end'], ['hb_intro', 'hb_end'], ['hc_intro', 'hc_end']];
 /** Three chapters at a time, so that no test grows with the story. */
 const PARTS = Array.from({ length: Math.ceil(CHAPTERS.length / 3) }, (_, i) => [i * 3, Math.min(i * 3 + 3, CHAPTERS.length)]);
 const OPEN = { square: 'free', boss_open: '1' }, WON = { ...OPEN, boss_done: '1', boss: 'bo_end' };
