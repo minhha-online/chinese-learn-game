@@ -3,6 +3,8 @@ name: Test game
 on:
   push:
     branches: [main]
+    # A push that changes only documents cannot break the game. The tests use a script in .claude, so that folder is not on this list.
+    paths-ignore: ['*.md', 'design/**', 'docs/**', 'production/**']
   pull_request:
 
 permissions:
