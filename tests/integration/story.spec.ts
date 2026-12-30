@@ -6,7 +6,7 @@ import { putSave, saveOf } from './saves';
 
 test.setTimeout(170_000);
 /** The chapters after the boss, in the order they are told: the first step and the last one. Add each new one at the end. */
-const CHAPTERS = [['pc_intro', 'pc_end'], ['ft_intro', 'ft_end'], ['fm_intro', 'fm_end'], ['na_intro', 'na_end'], ['nb_intro', 'nb_end'], ['nc_intro', 'nc_end'], ['la_intro', 'la_end'], ['lb_intro', 'lb_end'], ['lc_intro', 'lc_end'], ['sa_intro', 'sa_end'], ['sb_intro', 'sb_end'], ['sc_intro', 'sc_end']];
+const CHAPTERS = [['pc_intro', 'pc_end'], ['ft_intro', 'ft_end'], ['fm_intro', 'fm_end'], ['na_intro', 'na_end'], ['nb_intro', 'nb_end'], ['nc_intro', 'nc_end'], ['la_intro', 'la_end'], ['lb_intro', 'lb_end'], ['lc_intro', 'lc_end'], ['sa_intro', 'sa_end'], ['sb_intro', 'sb_end'], ['sc_intro', 'sc_end'], ['ta_intro', 'ta_end'], ['tb_intro', 'tb_end'], ['tc_intro', 'tc_end']];
 const OPEN = { square: 'free', boss_open: '1' }, WON = { ...OPEN, boss_done: '1', boss: 'bo_end' };
 const REST = 'Nghỉ, về làng';
 /** Opens the game itself, with a save that has this story behind it. */
@@ -22,7 +22,7 @@ async function toStory(p: Player): Promise<void> {
   await p.walkTo(i); for (let k = 0; k < 20 && await quest(p) === 'free'; k++) await p.wait(40);
 }
 
-for (const [a, b] of [[0, 3], [3, 6], [6, 9], [9, 12]]) test(`chapters ${a + 1} to ${b} are told one after the other on the normal save`, async ({ page }) => {
+for (const [a, b] of [[0, 3], [3, 6], [6, 9], [9, 12], [12, 15]]) test(`chapters ${a + 1} to ${b} are told one after the other on the normal save`, async ({ page }) => {
   const p = await play(page, { ...WON, here: 'picnic', picnic: CHAPTERS[a][0] });
   for (let i = a; i < b; i++) {
     await p.until(CHAPTERS[i][0], 5); await p.until(CHAPTERS[i][1], 90);
@@ -70,7 +70,7 @@ for (const [lang, name] of [['vi', REST], ['en', 'Rest, back to the village']]) 
     await page.evaluate(x => { const s = JSON.parse(localStorage.getItem('stolen-words')!); s.at.picnic = x; s.at.here = 'picnic'; localStorage.setItem('stolen-words', JSON.stringify(s)); }, id);
     await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function'); await p.wait(60);
     expect(await quest(p)).toBe(id); await expect(page.getByRole('button', { name }), id).toBeInViewport({ ratio: 1 }); expect(await clear(page), id).toBe(true);
-    if (/^(pc|sc)_/.test(id)) await p.shot(`phone-${lang}-${id}`);
+    if (/^(pc|sc|tc)_/.test(id)) await p.shot(`phone-${lang}-${id}`);
   }
   expect(p.errors).toEqual([]);
 });

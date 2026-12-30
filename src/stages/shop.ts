@@ -20,19 +20,19 @@ import { CLOTH, fit, hour, later, near, onMeadow, place, put, speech, tell, tomo
 /** The new words of the three chapters. */
 export const FIND = ['店', '商店', '超市', '衣服', '穿', '件'], CHOOSE = ['这个', '那个', '哪', '这些', '那些', '哪些'], EARN = ['新', '漂亮', '真', '几', '元', '千'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
-const TAILOR = V('Bà thợ may', 'The tailor'), LADY = V('Vị khách sang trọng', 'The fine lady');
+export const TAILOR = V('Bà thợ may', 'The tailor'), LADY = V('Vị khách sang trọng', 'The fine lady');
 const lane = at('lane');
 /** In the shop by lamplight. robe: does the coat still hang in the window? */
 const inside = (s: Step, robe = true): Step => { const { enter } = s; return at('shop')(Object.assign(s, { enter: () => { hour(-.12); scenery.robe = robe; enter?.(); } })); };
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'rags', ...more }), tailor = (x: number, z: number, more: Partial<Guest> = {}): void => put('tailor', x, z, more);
-const shine = (y = 1.6): void => burst(0, y, -2, 28, GOLD);
-const thing = (k: Thing, size = 1) => (x: number, z: number): void => show(k, x, z, size);
-const its = (): Both => V(itsName(), itsName());
+export const shine = (y = 1.6): void => burst(0, y, -2, 28, GOLD);
+export const thing = (k: Thing, size = 1) => (x: number, z: number): void => show(k, x, z, size);
+export const its = (): Both => V(itsName(), itsName());
 /** What a player who listens well hears, and what anybody else does. */
-const hears = (short: string, full: string): string => lineOf(speech(false) === 'short' ? short : full);
+export const hears = (short: string, full: string): string => lineOf(speech(false) === 'short' ? short : full);
 /** A little closer. An upright phone steps back, so that nobody is cut off at its edges. */
-const close = (x: number, d = 5.6): Focus => ({ ...near(x, d), tall: { y: .9, d: d + 3.4 } });
-const ROOM: Focus = { ...CLOTH, d: 8.8, tall: { y: 1, d: 13 } };
+export const close = (x: number, d = 5.6): Focus => ({ ...near(x, d), tall: { y: .9, d: d + 3.4 } });
+export const ROOM: Focus = { ...CLOTH, d: 8.8, tall: { y: 1, d: 13 } };
 
 // ---- Chapter 1: the shop nobody finds ------------------------------------------------------------------------------------------
 const PLACES: Record<string, Spot & { hz: string; under: Thing }> = {
@@ -301,7 +301,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Áo mới, của RIÊNG nó. Còn bộ đồ bằng giấy vụn, bà vuốt phẳng từng mảnh, cất vào ngăn kéo: “Chữ mà, ai lại vứt đi.”', 'New clothes, and all its OWN. As for the rags of paper, she smooths out every scrap and puts it in a drawer: “These are words. One does not throw words away.”') }), false),
   sc_collar: inside(tell({ who: 'villager', name: its, line: () => 'bo_c_word', next: 'sc_end', watch: close(.5, 5.2), enter: () => { it(.5, -2.9, { wears: 'new', mood: 'wave', r: -.3 }); tailor(-1, -3.1, { r: .4 }); putBoard(0, { hz: itsName() }, 2.3, -4.3, 1.4, 6, .3); place(-4.4, .2); },
     text: () => V(`Bà thêu hai chữ lên cổ áo. Nó xoay ngang, xoay ngược, rồi thì thầm hỏi. Đó là tên của chính nó: ${itsName()}. Nó đã nuốt cả nghìn chữ, mà chưa đọc được chữ nào.`, `She stitches two characters into the collar. It turns the coat this way and that, and then it whispers its question. It is its own name: ${itsName()}. It has swallowed characters by the thousand, and cannot read a single one.`) }), false),
-  sc_end: lane({ who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(EARN, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('sa_intro') }], enter: () => { it(-.6, -2.6, { wears: 'new', r: .3 }); child(.8, -2.7, { r: -.2, mood: 'wave' }); mother(2, -3, { r: -.3 }); place(3.9, -.6); me.r = 0; tomorrow(...EARN); sfx.win(); later(1, () => say('一')); },
-    say: () => V(`Khách về hết, ngõ lại yên tĩnh. Sau một ô cửa sáng đèn, có tiếng trẻ con đọc bài: 一, 二, 三... ${itsName()} dừng lại, nắm cổ áo có tên mình, lắng nghe. Hẹn bạn lần sau.`, `The customers have gone home, and the lane is quiet again. Behind a lighted window, children are reading aloud: 一, 二, 三... ${itsName()} stops, holds on to the collar with its name in it, and listens. Until next time.`) }),
+  sc_end: lane({ who: 'wukong', read: true, apart: true, next: 'ta_intro', watch: () => ROOM, card: () => wonCard(EARN, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('sa_intro') }], enter: () => { it(-.6, -2.6, { wears: 'new', r: .3 }); child(.8, -2.7, { r: -.2, mood: 'wave' }); mother(2, -3, { r: -.3 }); place(3.9, -.6); me.r = 0; tomorrow(...EARN); sfx.win(); later(1, () => say('一')); },
+    say: () => V(`Khách về hết, ngõ lại yên tĩnh. Sau một ô cửa sáng đèn, có tiếng trẻ con đọc bài: 一, 二, 三... ${itsName()} dừng lại, nắm cổ áo có tên mình, lắng nghe. Nghỉ ở đây cũng được, mai đi tiếp.`, `The customers have gone home, and the lane is quiet again. Behind a lighted window, children are reading aloud: 一, 二, 三... ${itsName()} stops, holds on to the collar with its name in it, and listens. A good place to stop for today, or go on.`) }),
 };
 for (const [steps, from] of [[ONE, 'sa_intro'], [TWO, 'sb_intro'], [THREE, 'sc_intro']] as const) onMeadow(steps, from, V('Tiệm may cuối ngõ', 'The Costume Shop'));

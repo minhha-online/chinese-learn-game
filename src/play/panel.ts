@@ -33,8 +33,8 @@ const parted = (zh: string): string => (zh.match(/“?[^，。！？：…“]+[
 /** A Chinese text with as much help as the player still needs. */
 function shown(zh: string): { html: string; hidden: boolean } {
   const a = about(zh), h = help(zh);
-  if (!a) return { html: `<div class="line" style="text-wrap:balance">${whole(zh)}</div>`, hidden: false };
-  return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line" style="text-wrap:balance">${whole(zh)}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
+  if (!a) return { html: `<div class="line" style="text-wrap:balance">${step().clauses ? parted(zh) : whole(zh)}</div>`, hidden: false };
+  return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line" style="text-wrap:balance">${step().clauses ? parted(zh) : whole(zh)}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
 }
 const safe2 = (s: string): string => [...s].map(safe).join('');
 
