@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -169,6 +169,12 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'grandson', shape: slim, coat: 0x3f9a8a, legs: 0x4a4470, cuff: C.cream, skin: 0xf8cfa6, belt: [C.dark, .29, .84], mood: -.1 });
     M(h, ball(.36, 20), 0x2e1c28, 0, .35, -.06); M(h, ball(.37, 20), C.verm, 0, .47, -.02, 0, 0, 0, [1, .72, 1]); M(h, box(.5, .05, .3), C.verm, 0, .5, .38, .12); M(h, ball(.06, 8), C.gold, 0, .76, -.02); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]);
     M(b, ring(.2, .07, 18), 0xffc23a, 0, 1.14, .02, Math.PI / 2 - .2); M(h, ball(.055, 10), 0x8f3a3a, 0, .13, .335, 0, 0, 0, [1.1, .8, .4]); return g;
+  } },
+  /** The porter of the hotel in the luggage rack (Stage 21): a red coat with two rows of gold buttons, and a round cap. */
+  porter: { size: 1, make() {
+    const { g, b, h } = person({ id: 'porter', wide: .35, shape: slim, coat: 0xb8323a, legs: 0x2f3a5c, cuff: C.gold, skin: 0xf0c49a, belt: [C.gold, .29, .84], brow: 0x7a6a62, mood: -.24 });
+    M(h, ball(.36, 22), 0x7a6a62, 0, .33, -.07); M(h, tube(.28, .3, .22, 22), 0xb8323a, 0, .68, 0); M(h, ring(.29, .03), C.gold, 0, .6, 0, Math.PI / 2); M(h, ball(.05, 8), C.gold, 0, .81, 0);
+    for (const s of [-1, 1]) { M(h, pill(.035, .13), 0x7a6a62, s * .08, .17, .345, 0, 0, Math.PI / 2 - s * .3); for (const y of [.7, .88, 1.05]) M(b, ball(.035, 8), C.gold, s * .11, y, y > 1 ? .29 : .3); M(b, ball(.11, 12), C.gold, s * .3, 1.16, 0, 0, 0, 0, [1.1, .5, 1]); } M(h, ball(.055, 10), 0xe0a070, 0, .25, .36); return g;
   } },
   mei: { size: .58, make() {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });

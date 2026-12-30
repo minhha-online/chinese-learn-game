@@ -6,15 +6,15 @@ import { KEY } from './player';
 test.setTimeout(240_000);
 const steps = (p: string, more: string[] = []): string[] => [...['teach1', 'signs1', 'hear1', 'ink1', 'teach2', 'signs2', 'hear2', 'say', 'ink2'].map(s => `${p}_${s}`), ...more];
 const CHAPTERS: Chapter[] = [
-  { n: 'the first chapter of Stage 22', first: 'xa_intro', last: 'xa_end', words: ['班', '高中', '教室', '开学', '教', '本子', '笔', '书包'], steps: steps('xa', ['xa_pig']), serve: [], lies: ['xa_hear1', 'xa_hear2', 'xa_pig'], tap: ['xa_signs1', 'xa_hear1', 'xa_signs2', 'xa_hear2', 'xa_say', 'xa_pig'], wrong: 20 },
-  { n: 'the second chapter of Stage 22', first: 'xb_intro', last: 'xb_end', words: ['词', '懂', '意思', '考', '考试', '题'], steps: steps('xb', ['xb_pig']), serve: [], lies: ['xb_hear1', 'xb_hear2', 'xb_pig'], tap: ['xb_signs1', 'xb_hear1', 'xb_signs2', 'xb_hear2', 'xb_say', 'xb_pig'], wrong: 20 },
-  { n: 'the third chapter of Stage 22', first: 'xc_intro', last: 'xc_end', words: ['错', '画', '名', '姓', '姓名', '介绍'], steps: steps('xc', ['xc_roll', 'xc_pig', 'xc_friend', 'xc_photo']), serve: [], lies: ['xc_hear1', 'xc_hear2', 'xc_roll', 'xc_pig'], tap: ['xc_signs1', 'xc_hear1', 'xc_signs2', 'xc_hear2', 'xc_say', 'xc_roll', 'xc_pig', 'xc_friend'], wrong: 20 },
+  { n: 'the first chapter of Stage 22', first: 'ya_intro', last: 'ya_end', words: ['班', '高中', '教室', '开学', '教', '本子', '笔', '书包'], steps: steps('ya', ['ya_pig']), serve: [], lies: ['ya_hear1', 'ya_hear2', 'ya_pig'], tap: ['ya_signs1', 'ya_hear1', 'ya_signs2', 'ya_hear2', 'ya_say', 'ya_pig'], wrong: 20 },
+  { n: 'the second chapter of Stage 22', first: 'yb_intro', last: 'yb_end', words: ['词', '懂', '意思', '考', '考试', '题'], steps: steps('yb', ['yb_pig']), serve: [], lies: ['yb_hear1', 'yb_hear2', 'yb_pig'], tap: ['yb_signs1', 'yb_hear1', 'yb_signs2', 'yb_hear2', 'yb_say', 'yb_pig'], wrong: 20 },
+  { n: 'the third chapter of Stage 22', first: 'yc_intro', last: 'yc_end', words: ['错', '画', '名', '姓', '姓名', '介绍'], steps: steps('yc', ['yc_roll', 'yc_pig', 'yc_friend', 'yc_photo']), serve: [], lies: ['yc_hear1', 'yc_hear2', 'yc_roll', 'yc_pig'], tap: ['yc_signs1', 'yc_hear1', 'yc_signs2', 'yc_hear2', 'yc_say', 'yc_roll', 'yc_pig', 'yc_friend'], wrong: 20 },
 ];
 CHAPTERS.forEach(checkChapter);
 
-const CHAPTER_IDS = [['xa_intro', 'xa_intro', 'xa_end'], ['xa_end', 'xb_intro', 'xb_end'], ['xb_end', 'xc_intro', 'xc_end']].map(([a, b, c], i) => [a, b, c, CHAPTERS[i].words.map(w => IDS[w])] as const);
+const CHAPTER_IDS = [['ya_intro', 'ya_intro', 'ya_end'], ['ya_end', 'yb_intro', 'yb_end'], ['yb_end', 'yc_intro', 'yc_end']].map(([a, b, c], i) => [a, b, c, CHAPTERS[i].words.map(w => IDS[w])] as const);
 
-for (const [prev, start, end, ids] of CHAPTER_IDS) test(`${prev} leads on to ${start} -> ${end}, every word gets reading, listening and writing turns${end === 'xc_end' ? ', and it replays' : ''}`, async ({ page }) => {
+for (const [prev, start, end, ids] of CHAPTER_IDS) test(`${prev} leads on to ${start} -> ${end}, every word gets reading, listening and writing turns${end === 'yc_end' ? ', and it replays' : ''}`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: prev });
   if (prev !== start) await p.until(start, 3); await p.until(end, 90);
   const s = await kept(page, 'picnic');
@@ -26,19 +26,19 @@ for (const [prev, start, end, ids] of CHAPTER_IDS) test(`${prev} leads on to ${s
     expect(r.heard, `${id} heard`).toBeGreaterThanOrEqual(1);
     expect(r.used, `${id} used`).toBeGreaterThanOrEqual(1);
   }
-  if (end === 'xc_end') {
+  if (end === 'yc_end') {
     await p.key('KeyN');
-    expect((await p.state()).quest).toBe('xa_intro');
+    expect((await p.state()).quest).toBe('ya_intro');
   }
   expect(p.errors).toEqual([]);
 });
 
 test('after a reload, and after a rest in between, the photograph with its blank line is still there', async ({ page }) => {
-  const p = await visit(page, 'picnic', { step: 'xc_end' });
+  const p = await visit(page, 'picnic', { step: 'yc_end' });
   for (let i = 0; i < 2; i++) {
     await p.wait(50);
     const s = await p.state();
-    expect(s.quest).toBe('xc_end'); expect(s.place).toMatchObject({ photo: true });
+    expect(s.quest).toBe('yc_end'); expect(s.place).toMatchObject({ photo: true });
     expect((await spoken(page)).some(e => e.includes('这是我们的朋友'))).toBe(true);
     await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
   }
@@ -47,7 +47,7 @@ test('after a reload, and after a rest in between, the photograph with its blank
 
 test('every way to introduce the missing pupil is right, and each has its own answer', async ({ page }) => {
   const told = new Set<string>(), said = ['这是我们的朋友', '它是我的好朋友', '它是我们班的学生'];
-  const p = await visit(page, 'picnic', { step: 'xc_friend' });
+  const p = await visit(page, 'picnic', { step: 'yc_friend' });
   for (const [i, id] of ['ours', 'good', 'pupil'].entries()) {
     await p.wait(60); expect((await p.state()).targets.map(t => t.right)).toEqual([true, true, true]);
     await pick(p, id); expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
@@ -59,9 +59,9 @@ test('every way to introduce the missing pupil is right, and each has its own an
 
 /** Order-building steps: every wrong combination gets its own distinct gag, only the right order advances. */
 const BUILT: [string, string[][], string[]][][] = [
-  [['xa_say', [['她', '我'], ['教', '吃'], ['汉语', '面包']], ['她', '教', '汉语']], ['xa_say', [['请', '不'], ['给她', '给猫'], ['笔', '书包']], ['请', '给她', '笔']]],
-  [['xb_say', [['这个词', '这只猫'], ['是什么', '吃什么'], ['意思', '衣服']], ['这个词', '是什么', '意思']], ['xb_say', [['第一题', '第一课'], ['怎么', '什么时候'], ['做', '吃']], ['第一题', '怎么', '做']]],
-  [['xc_say', [['我们班', '我们家'], ['有', '吃'], ['十名学生', '十个包子']], ['我们班', '有', '十名学生']], ['xc_say', [['请介绍', '请画'], ['你的朋友', '你的书包']], ['请介绍', '你的朋友']]],
+  [['ya_say', [['她', '我'], ['教', '吃'], ['汉语', '面包']], ['她', '教', '汉语']], ['ya_say', [['请', '不'], ['给她', '给猫'], ['笔', '书包']], ['请', '给她', '笔']]],
+  [['yb_say', [['这个词', '这只猫'], ['是什么', '吃什么'], ['意思', '衣服']], ['这个词', '是什么', '意思']], ['yb_say', [['第一题', '第一课'], ['怎么', '什么时候'], ['做', '吃']], ['第一题', '怎么', '做']]],
+  [['yc_say', [['我们班', '我们家'], ['有', '吃'], ['十名学生', '十个包子']], ['我们班', '有', '十名学生']], ['yc_say', [['请介绍', '请画'], ['你的朋友', '你的书包']], ['请介绍', '你的朋友']]],
 ];
 for (const rounds of BUILT) test(`${rounds[0][0]}: every wrong order is answered in its own way, and only the right one goes on`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: rounds[0][0] });
@@ -83,9 +83,9 @@ for (const rounds of BUILT) test(`${rounds[0][0]}: every wrong order is answered
 
 /** Listening match tests: what is heard corresponds to the exact matching prop out of four. */
 const MEANT: [string, string, [string, string][]][] = [
-  ['xa_signs1', 'xa_hear1', [['高中', 'gate'], ['开学', 'day'], ['一班', 'class'], ['教室', 'room']]], ['xa_signs2', 'xa_hear2', [['书包', 'bag'], ['没有笔', 'pen'], ['本子', 'note'], ['教汉语', 'teach']]],
-  ['xb_signs1', 'xb_hear1', [['怎么读', 'word'], ['听懂', 'got'], ['意思', 'mean']]], ['xb_signs2', 'xb_hear2', [['考什么', 'sheet'], ['第一题', 'quiz'], ['明天有考试', 'eve']]],
-  ['xc_signs1', 'xc_hear1', [['十名', 'ten'], ['写错', 'wrong'], ['画了', 'cat']]], ['xc_signs2', 'xc_hear2', [['姓名', 'full'], ['介绍', 'meet'], ['姓什么', 'sur']]], ['xc_ink2', 'xc_roll', [['姓马', 'ma'], ['白明', 'ming'], ['白月', 'yue']]],
+  ['ya_signs1', 'ya_hear1', [['高中', 'gate'], ['开学', 'day'], ['一班', 'class'], ['教室', 'room']]], ['ya_signs2', 'ya_hear2', [['书包', 'bag'], ['没有笔', 'pen'], ['本子', 'note'], ['教汉语', 'teach']]],
+  ['yb_signs1', 'yb_hear1', [['怎么读', 'word'], ['听懂', 'got'], ['意思', 'mean']]], ['yb_signs2', 'yb_hear2', [['考什么', 'sheet'], ['第一题', 'quiz'], ['明天有考试', 'eve']]],
+  ['yc_signs1', 'yc_hear1', [['十名', 'ten'], ['写错', 'wrong'], ['画了', 'cat']]], ['yc_signs2', 'yc_hear2', [['姓名', 'full'], ['介绍', 'meet'], ['姓什么', 'sur']]], ['yc_ink2', 'yc_roll', [['姓马', 'ma'], ['白明', 'ming'], ['白月', 'yue']]],
 ];
 for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard matches one of four props`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
@@ -98,7 +98,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [...MEANT.map(([a, b]) => [a, b]), ['xa_ink2', 'xa_pig'], ['xb_ink2', 'xb_pig'], ['xc_ink2', 'xc_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [...MEANT.map(([a, b]) => [a, b]), ['ya_ink2', 'ya_pig'], ['yb_ink2', 'yb_pig'], ['yc_ink2', 'yc_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;
@@ -140,6 +140,6 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 const SIGHT = [
-  ['xa_intro', ['an', 'eater']], ['xa_end', ['an', 'eater']], ['xb_intro', 'eater'], ['xb_end', 'eater'], ['xc_intro', 'an'], ['xc_friend', 'an'], ['xc_photo', ['an', 'child', 'eater']], ['xc_end', ['an', 'eater']],
+  ['ya_intro', ['an', 'eater']], ['ya_end', ['an', 'eater']], ['yb_intro', 'eater'], ['yb_end', 'eater'], ['yc_intro', 'an'], ['yc_friend', 'an'], ['yc_photo', ['an', 'child', 'eater']], ['yc_end', ['an', 'eater']],
 ] as const;
 checkSight(SIGHT);

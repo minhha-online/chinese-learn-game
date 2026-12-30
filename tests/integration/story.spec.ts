@@ -6,7 +6,7 @@ import { putSave, saveOf } from './saves';
 
 test.setTimeout(170_000);
 /** The chapters after the boss, in the order they are told: the first step and the last one. Add each new one at the end. */
-const CHAPTERS = [['pc_intro', 'pc_end'], ['ft_intro', 'ft_end'], ['fm_intro', 'fm_end'], ['na_intro', 'na_end'], ['nb_intro', 'nb_end'], ['nc_intro', 'nc_end'], ['la_intro', 'la_end'], ['lb_intro', 'lb_end'], ['lc_intro', 'lc_end'], ['sa_intro', 'sa_end'], ['sb_intro', 'sb_end'], ['sc_intro', 'sc_end'], ['ta_intro', 'ta_end'], ['tb_intro', 'tb_end'], ['tc_intro', 'tc_end'], ['ua_intro', 'ua_end'], ['ub_intro', 'ub_end'], ['uc_intro', 'uc_end'], ['da_intro', 'da_end'], ['db_intro', 'db_end'], ['dc_intro', 'dc_end'], ['ka_intro', 'ka_end'], ['kb_intro', 'kb_end'], ['kc_intro', 'kc_end'], ['ha_intro', 'ha_end'], ['hb_intro', 'hb_end'], ['hc_intro', 'hc_end'], ['va_intro', 'va_end'], ['vb_intro', 'vb_end'], ['vc_intro', 'vc_end'], ['ra_intro', 'ra_end'], ['rb_intro', 'rb_end'], ['rc_intro', 'rc_end']];
+const CHAPTERS = [['pc_intro', 'pc_end'], ['ft_intro', 'ft_end'], ['fm_intro', 'fm_end'], ['na_intro', 'na_end'], ['nb_intro', 'nb_end'], ['nc_intro', 'nc_end'], ['la_intro', 'la_end'], ['lb_intro', 'lb_end'], ['lc_intro', 'lc_end'], ['sa_intro', 'sa_end'], ['sb_intro', 'sb_end'], ['sc_intro', 'sc_end'], ['ta_intro', 'ta_end'], ['tb_intro', 'tb_end'], ['tc_intro', 'tc_end'], ['ua_intro', 'ua_end'], ['ub_intro', 'ub_end'], ['uc_intro', 'uc_end'], ['da_intro', 'da_end'], ['db_intro', 'db_end'], ['dc_intro', 'dc_end'], ['ka_intro', 'ka_end'], ['kb_intro', 'kb_end'], ['kc_intro', 'kc_end'], ['ha_intro', 'ha_end'], ['hb_intro', 'hb_end'], ['hc_intro', 'hc_end'], ['va_intro', 'va_end'], ['vb_intro', 'vb_end'], ['vc_intro', 'vc_end'], ['ra_intro', 'ra_end'], ['rb_intro', 'rb_end'], ['rc_intro', 'rc_end'], ['oa_intro', 'oa_end'], ['ob_intro', 'ob_end'], ['oc_intro', 'oc_end'], ['ia_intro', 'ia_end'], ['ib_intro', 'ib_end'], ['ic_intro', 'ic_end'], ['ya_intro', 'ya_end'], ['yb_intro', 'yb_end'], ['yc_intro', 'yc_end']];
 /** Three chapters at a time, so that no test grows with the story. */
 const PARTS = Array.from({ length: Math.ceil(CHAPTERS.length / 3) }, (_, i) => [i * 3, Math.min(i * 3 + 3, CHAPTERS.length)]);
 const OPEN = { square: 'free', boss_open: '1' }, WON = { ...OPEN, boss_done: '1', boss: 'bo_end' };
@@ -72,7 +72,7 @@ for (const [lang, name] of [['vi', REST], ['en', 'Rest, back to the village']]) 
     await page.evaluate(x => { const s = JSON.parse(localStorage.getItem('stolen-words')!); s.at.picnic = x; s.at.here = 'picnic'; localStorage.setItem('stolen-words', JSON.stringify(s)); }, id);
     await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function'); await p.wait(60);
     expect(await quest(p)).toBe(id); await expect(page.getByRole('button', { name }), id).toBeInViewport({ ratio: 1 }); expect(await clear(page), id).toBe(true);
-    if (/^(pc|sc|ta|tb|tc|da|db|dc|ka|kb|kc|ha|hb|hc|va|vb|vc|ra|rb|rc)_/.test(id)) await p.shot(`phone-${lang}-${id}`);
+    if (/^(pc|sc|ta|tb|tc|da|db|dc|ka|kb|kc|ha|hb|hc|va|vb|vc|ra|rb|rc|oa|ob|oc|ia|ib|ic)_/.test(id)) await p.shot(`phone-${lang}-${id}`);
   }
   expect(p.errors).toEqual([]);
 });

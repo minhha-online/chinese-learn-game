@@ -32,6 +32,8 @@ import './stages/clock';
 import './stages/phone';
 import './stages/river';
 import './stages/stop';
+import './stages/door';
+import './stages/hotel';
 import './stages/classphoto';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
