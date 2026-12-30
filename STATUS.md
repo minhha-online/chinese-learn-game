@@ -11,7 +11,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 |---|---|---|---|
 | Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | On branch `stage-20`; updating to `checkSight` and the game's own fonts, testing and connecting after Stage 19 |
 | Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | On branch `claude/nifty-planck-cpheyn`; building from the [plan](design/stage-21-plan.md), connects after Stage 20 |
-| Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | On branch `claude/trusting-rubin-hcu0rs`; building from the [plan](design/stage-22-plan.md), connects after Stage 21 |
+| Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | Built and tested on branch `claude/trusting-rubin-hcu0rs` ([plan](design/stage-22-plan.md)). Waiting its turn: connects after Stage 21. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 
 ## Stages
 

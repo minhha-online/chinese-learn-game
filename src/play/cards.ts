@@ -320,6 +320,26 @@ export const PICTURES: Record<string, Picture> = {
   别: P('<circle cx="50" cy="50" r="38"/><path d="M24 24L76 76"/>', 'có con dao 刂 bên phải: tách rời; dùng trước việc cần cấm nghĩa là ĐỪNG!', 'a knife 刂 on the right: to part; before an action it means DON’T!', false),
   动: P('<path d="M16 50H54M38 36L54 50L38 64M68 24V76M68 50H88"/>', '云 mây ở bên trái + 力 sức lực ở bên phải: có sức là DI CHUYỂN, cử động!', '云 cloud + 力 strength: with force, something begins to MOVE!', false),
   告诉: W('<path d="M12 22H68V60H38L20 76V60H12ZM74 36Q92 42 90 60Q88 76 76 80"/>', '告 báo tin (có miệng 口) + 诉 kể lại (có 讠): NÓI CHO BIẾT, bảo.', '告 to report (mouth 口) + 诉 to recount (speech 讠): to TELL someone.'),
+  /* Stage 22, The pupil too big for the photograph */
+  高中: W('<path d="M14 90V40H86V90ZM26 40V18H74V40M50 18V6L64 11L50 15M42 90V68H58V90M24 52H36V62H24ZM64 52H76V62H64ZM44 26H56V36H44Z"/>', '高 cao + 中 của 中学: trường CẤP BA, bậc cao hơn cấp hai.', '高 high + the 中 of 中学: HIGH SCHOOL, one step up from middle school.'),
+  教室: W('<path d="M8 40L50 10L92 40V90H8ZM26 44H74V62H26ZM20 78H40M60 78H80M24 78V90M36 78V90M64 78V90M76 78V90"/>', '教 dạy + 室 căn phòng dưới mái nhà: PHÒNG HỌC.', '教 to teach + 室 a room under a roof: a CLASSROOM.'),
+  开学: W('<path d="M50 90V20M50 20L14 12V82L50 90L86 82V12ZM42 50H44M56 50H58M6 90H94"/>', '开 mở + 学 học: cổng trường mở ra, KHAI GIẢNG.', '开 to open + 学 to study: the school gate opens, and SCHOOL STARTS.'),
+  教: P('<circle cx="28" cy="34" r="9"/><path d="M28 43V66L18 88M28 66L38 88M14 54H42M94 88L82 46M82 46L62 58M62 58L46 30"/><circle cx="82" cy="34" r="11"/>', 'đứa trẻ 子 bên trái, bàn tay cầm que chỉ bài bên phải: DẠY.', 'a child 子 on the left, a hand with a pointer on the right: to TEACH.'),
+  本子: W('<path d="M22 10H82V90H22ZM34 10V90M46 30H72M46 44H72M46 58H64M14 22H28M14 38H28M14 54H28M14 70H28"/>', '本 xưa là gốc cây, rồi thành tập giấy đóng lại + 子: QUYỂN VỞ.', '本 was the root of a tree, and then sheets bound together + 子: a NOTEBOOK.'),
+  笔: P('<path d="M30 8L22 20M30 14H46M66 8L58 20M66 14H84M50 26V60M38 60H62L56 84L50 94L44 84Z"/>', '⺮ tre ở trên, chùm lông ở dưới: cây BÚT lông, giờ là mọi loại bút.', '⺮ bamboo on top, a tuft of hair below: a writing brush, and now any PEN.'),
+  书包: W('<path d="M18 34H82V90H18ZM36 34V20Q50 6 64 20V34M18 54H82M44 54V66H56V54M30 72H40M60 72H70"/>', '书 sách + 包 bọc lại: cái bọc sách, CẶP SÁCH.', '书 book + 包 to wrap: what your books are wrapped in, a SCHOOLBAG.'),
+  词: P('<path d="M10 16H90V66H46L26 86V66H10ZM24 32H44V50H24ZM54 32H76V50H54Z"/>', '讠 lời nói + 司 cho biết âm: một mẩu lời nói, một TỪ.', '讠 speech + 司 for the sound: a piece of speech, a WORD.', false),
+  懂: P('<path d="M50 10A26 26 0 0 0 36 58V70H64V58A26 26 0 0 0 50 10ZM40 80H60M44 90H56M12 36H4M88 36H96M20 12L14 6M80 12L86 6"/>', '忄 trái tim bên trái: lòng đã thông, HIỂU rồi!', 'a heart 忄 on the left: it has reached the heart, you UNDERSTAND!', false),
+  意思: W('<path d="M50 88L20 58A17 17 0 0 1 50 34A17 17 0 0 1 80 58ZM30 10H70M50 4V24M36 24H64M42 54H58"/>', 'Cả hai chữ đều có trái tim 心 ở dưới: điều để trong lòng, Ý NGHĨA.', 'Both have a heart 心 below: what is kept in the heart, the MEANING.'),
+  考: P('<path d="M24 8H76V92H24ZM36 26H64M36 40H64M36 54H50M56 74L64 82L84 56"/>', 'nửa trên giống chữ 老 của 老师: thầy cô ra bài, KIỂM TRA, thi.', 'the top is like the 老 of 老师: your teacher sets you a TEST.', false),
+  考试: W('<path d="M10 8H62V92H10ZM22 26H50M22 40H50M22 54H40"/><circle cx="76" cy="60" r="18"/><path d="M76 48V60L84 66M70 36H82"/>', '考 kiểm tra + 试 thử sức: KỲ THI.', '考 to test + 试 to try: an EXAM.'),
+  题: P('<path d="M8 10H92V90H8ZM20 28H32M42 28H80M20 50H32M42 50H80M20 72H32M42 72H66"/>', '是 bên trái, cái đầu người bên phải: điều phải nghĩ trong đầu, CÂU HỎI trong bài.', '是 on the left, a head on the right: something for your head, a QUESTION in a test.', false),
+  错: P('<path d="M16 16L84 84M84 16L16 84"/>', '钅 kim loại bên trái, bên phải cho biết âm. Dấu gạch chéo to: SAI rồi!', '钅 metal on the left, the sound on the right. A big cross: WRONG!', false),
+  画: P('<path d="M10 12H90M14 26V88H86V26M30 34H70V74H30ZM50 34V74M30 54H70"/>', 'ruộng 田 nằm trong khung: VẼ, bức tranh.', 'a field 田 inside a frame: to DRAW, a picture.'),
+  名: P('<path d="M58 6A20 20 0 1 0 76 32A17 17 0 0 1 58 6ZM30 58H74V92H30Z"/>', 'buổi tối 夕 + cái miệng 口: tối om, phải xưng TÊN. Cũng dùng để đếm người: 十名学生.', 'evening 夕 + a mouth 口: in the dark you call out your NAME. It also counts people: 十名学生.'),
+  姓: P('<circle cx="30" cy="18" r="10"/><path d="M30 28L12 66H48ZM22 66V90M38 66V90M74 24V88M58 40H90M62 62H86M54 88H94"/>', '女 người mẹ + 生 sinh ra: HỌ của mình.', '女 a woman + 生 to be born: the SURNAME you are born with.'),
+  姓名: W('<path d="M6 26H94V80H6ZM20 42H40V64H20ZM50 42H60V64H50ZM70 42H82V64H70Z"/>', '姓 họ + 名 tên, họ đứng trước: HỌ VÀ TÊN.', '姓 surname + 名 given name, surname first: your FULL NAME.'),
+  介绍: W('<circle cx="16" cy="34" r="9"/><circle cx="84" cy="34" r="9"/><circle cx="50" cy="20" r="10"/><path d="M50 30V62L38 90M50 62L62 90M50 40L28 52M50 40L72 52M16 43V86M84 43V86"/>', '介 có người 人 đứng ở giữa + 绍 nối lại: GIỚI THIỆU hai bên với nhau.', '介 a person 人 in between + 绍 to join: to INTRODUCE one to the other.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -335,6 +355,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 15: the heart of 怎 and the nose of 息; 羊 of 样, 完 of 院 and the right side of 得, as their left sides are in many characters; the claws of 能; 尼 of 呢 */ 怎: [5, 6, 7, 8], 息: [0, 1, 2, 3, 4, 5], 样: [4, 5, 6, 7, 8, 9], 院: [2, 3, 4, 5, 6, 7, 8], 得: [3, 4, 5, 6, 7, 8, 9, 10], 病: [5, 6, 7, 8, 9], 能: [6, 7, 8, 9], 呢: [3, 4, 5, 6, 7],
   /* Stage 16: 令 of 零, as 雨 is also in 雪; the arrow 矢 of 候; the moon of 期 */ 零: [8, 9, 10, 11, 12], 候: [5, 6, 7, 8, 9], 期: [8, 9, 10, 11],
   /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
+  /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂 and of 意; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 意: [9, 10, 11, 12], 错: [5, 6, 7, 8, 9, 10, 11, 12],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
