@@ -5,31 +5,31 @@ import { KEY } from './player';
 
 test.setTimeout(150_000);
 const CHAPTERS: Chapter[] = [
-  { n: 'the first chapter of Stage 18', first: 'ra_intro', last: 'ra_end', words: ['它', '只', '玩', '好玩儿', '歌'], steps: ['ra_dragon', 'ra_teach1', 'ra_signs', 'ra_hear', 'ra_teach2', 'ra_guess', 'ra_say', 'ra_hunt', 'ra_ask', 'ra_teach3', 'ra_ink', 'ra_pig', 'ra_none', 'ra_alone'], serve: [], lies: ['ra_hear', 'ra_pig'], tap: ['ra_signs', 'ra_hear', 'ra_guess', 'ra_say', 'ra_pig'], wrong: 20 },
-  { n: 'the second chapter of Stage 18', first: 'rb_intro', last: 'rb_end', words: ['天气', '下雨', '非常', '有的', '有些'], steps: ['rb_guess', 'rb_teach1', 'rb_signs', 'rb_hear', 'rb_teach2', 'rb_say', 'rb_pig', 'rb_know', 'rb_ink', 'rb_tell', 'rb_why', 'rb_here'], serve: [], lies: ['rb_hear', 'rb_pig'], tap: ['rb_guess', 'rb_signs', 'rb_hear', 'rb_say', 'rb_pig', 'rb_tell'], wrong: 20 },
-  { n: 'the third chapter of Stage 18', first: 'rc_intro', last: 'rc_end', words: ['事', '唱', '给', '吧'], steps: ['rc_guess', 'rc_teach1', 'rc_like', 'rc_gone', 'rc_teach2', 'rc_hear', 'rc_say', 'rc_song', 'rc_song2', 'rc_still', 'rc_signs', 'rc_ink', 'rc_pig', 'rc_you', 'rc_go', 'rc_all', 'rc_all2'], serve: [], lies: ['rc_hear', 'rc_pig'], tap: ['rc_guess', 'rc_hear', 'rc_say', 'rc_signs', 'rc_pig'], wrong: 20 },
+  { n: 'the first chapter of Stage 18', first: 'va_intro', last: 'va_end', words: ['它', '只', '玩', '好玩儿', '歌'], steps: ['va_dragon', 'va_teach1', 'va_signs', 'va_hear', 'va_teach2', 'va_guess', 'va_say', 'va_hunt', 'va_ask', 'va_teach3', 'va_ink', 'va_pig', 'va_none', 'va_alone'], serve: [], lies: ['va_hear', 'va_pig'], tap: ['va_signs', 'va_hear', 'va_guess', 'va_say', 'va_pig'], wrong: 20 },
+  { n: 'the second chapter of Stage 18', first: 'vb_intro', last: 'vb_end', words: ['天气', '下雨', '非常', '有的', '有些'], steps: ['vb_guess', 'vb_teach1', 'vb_signs', 'vb_hear', 'vb_teach2', 'vb_say', 'vb_pig', 'vb_know', 'vb_ink', 'vb_tell', 'vb_why', 'vb_here'], serve: [], lies: ['vb_hear', 'vb_pig'], tap: ['vb_guess', 'vb_signs', 'vb_hear', 'vb_say', 'vb_pig', 'vb_tell'], wrong: 20 },
+  { n: 'the third chapter of Stage 18', first: 'vc_intro', last: 'vc_end', words: ['事', '唱', '给', '吧'], steps: ['vc_guess', 'vc_teach1', 'vc_like', 'vc_gone', 'vc_teach2', 'vc_hear', 'vc_say', 'vc_song', 'vc_song2', 'vc_still', 'vc_signs', 'vc_ink', 'vc_pig', 'vc_you', 'vc_go', 'vc_all', 'vc_all2'], serve: [], lies: ['vc_hear', 'vc_pig'], tap: ['vc_guess', 'vc_hear', 'vc_say', 'vc_signs', 'vc_pig'], wrong: 20 },
 ];
 CHAPTERS.forEach(checkChapter);
 
 test('one chapter of Stage 18 leads on to the next, to the end, and then it can be played again', async ({ page }) => {
-  const p = await visit(page, 'picnic', { step: 'ra_intro' });
-  await p.until('rb_intro', 60); await p.until('rc_intro', 60); await p.until('rc_end', 60);
+  const p = await visit(page, 'picnic', { step: 'va_intro' });
+  await p.until('vb_intro', 60); await p.until('vc_intro', 60); await p.until('vc_end', 60);
   const s = await kept(page, 'picnic');
-  expect(s.at).toMatchObject({ picnic: 'rc_end' });
+  expect(s.at).toMatchObject({ picnic: 'vc_end' });
   for (const c of CHAPTERS) for (const w of c.words) expect(s.words[IDS[w]], w).toMatchObject({ due: s.day + 1, escaped: false });
   // The last text counts the words of HSK 1 the player has met, from the save itself.
   expect(await panel(page)).toContain(`${Object.entries(s.words).filter(([id, w]) => id.startsWith('hsk1_') && w.met).length} từ của HSK 1`);
   await p.key('KeyN');
-  expect((await p.state()).quest).toBe('ra_intro');
+  expect((await p.state()).quest).toBe('va_intro');
   expect(p.errors).toEqual([]);
 });
 
 /** The steps in which a sentence is put together, round by round: the rows to choose from, and the one order that is right. */
 const BUILT: [string, string[][], string[]][][] = [
-  [['ra_say', [['它', '我'], ['想', '不想'], ['玩', '睡觉']], ['它', '想', '玩']], ['ra_say', [['很', '不'], ['好玩儿', '好吃', '好看']], ['很', '好玩儿']]],
-  [['rb_say', [['今天', '昨天'], ['不要', '要'], ['下雨', '上课']], ['今天', '不要', '下雨']], ['rb_say', [['天气', '包子'], ['非常', '不'], ['好', '冷']], ['天气', '非常', '好']]],
-  [['rb_tell', [['有些人', '没有人'], ['知道', '吃'], ['一点儿', '很多']], ['有些人', '知道', '一点儿']]],
-  [['rc_say', [['没事', '不好'], ['唱', '吃'], ['吧', '吗']], ['没事', '唱', '吧']], ['rc_say', [['给我们', '我们'], ['唱歌', '做饭'], ['吧', '了']], ['给我们', '唱歌', '吧']]],
+  [['va_say', [['它', '我'], ['想', '不想'], ['玩', '睡觉']], ['它', '想', '玩']], ['va_say', [['很', '不'], ['好玩儿', '好吃', '好看']], ['很', '好玩儿']]],
+  [['vb_say', [['今天', '昨天'], ['不要', '要'], ['下雨', '上课']], ['今天', '不要', '下雨']], ['vb_say', [['天气', '包子'], ['非常', '不'], ['好', '冷']], ['天气', '非常', '好']]],
+  [['vb_tell', [['有些人', '没有人'], ['知道', '吃'], ['一点儿', '很多']], ['有些人', '知道', '一点儿']]],
+  [['vc_say', [['没事', '不好'], ['唱', '吃'], ['吧', '吗']], ['没事', '唱', '吧']], ['vc_say', [['给我们', '我们'], ['唱歌', '做饭'], ['吧', '了']], ['给我们', '唱歌', '吧']]],
 ];
 for (const rounds of BUILT) test(`${rounds[0][0]}: every wrong order is answered in its own way, and only the right one goes on`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: rounds[0][0] });
@@ -49,8 +49,8 @@ for (const rounds of BUILT) test(`${rounds[0][0]}: every wrong order is answered
   expect(p.errors).toEqual([]);
 });
 
-for (const [id, zh] of [['sing', '我们唱歌吧。'], ['play', '我们玩吧。'], ['home', '我们回家吧。']]) test(`rc_you: ${id} is a right answer, and is said aloud`, async ({ page }) => {
-  const p = await visit(page, 'picnic', { step: 'rc_you' });
+for (const [id, zh] of [['sing', '我们唱歌吧。'], ['play', '我们玩吧。'], ['home', '我们回家吧。']]) test(`vc_you: ${id} is a right answer, and is said aloud`, async ({ page }) => {
+  const p = await visit(page, 'picnic', { step: 'vc_you' });
   await p.wait(60); const s = await p.state();
   expect(s.targets.map(t => t.right)).toEqual([true, true, true]);
   await pick(p, id); await p.wait(20);
@@ -60,9 +60,9 @@ for (const [id, zh] of [['sing', '我们唱歌吧。'], ['play', '我们玩吧�
 
 /** What is said, and the thing that it means: what is counted, which weather, and who gets the light. */
 const MEANT: [string, string, [string, string][]][] = [
-  ['ra_signs', 'ra_hear', [['要一只', 'cat'], ['要一件', 'coat'], ['要一本', 'book']]],
-  ['rb_signs', 'rb_hear', [['晚上下雨', 'nightrain'], ['白天下雨', 'dayrain'], ['晚上天气很好', 'nightfine']]],
-  ['rc_teach2', 'rc_hear', [['给老师', 'teacher'], ['给它', 'dog'], ['给孩子', 'kid']]],
+  ['va_signs', 'va_hear', [['要一只', 'cat'], ['要一件', 'coat'], ['要一本', 'book']]],
+  ['vb_signs', 'vb_hear', [['晚上下雨', 'nightrain'], ['白天下雨', 'dayrain'], ['晚上天气很好', 'nightfine']]],
+  ['vc_teach2', 'vc_hear', [['给老师', 'teacher'], ['给它', 'dog'], ['给孩子', 'kid']]],
 ];
 for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard means one of four things, and that one is right`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
@@ -75,7 +75,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [['ra_signs', 'ra_hear'], ['ra_ink', 'ra_pig'], ['rb_signs', 'rb_hear'], ['rb_teach2', 'rb_pig'], ['rc_teach2', 'rc_hear'], ['rc_ink', 'rc_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [['va_signs', 'va_hear'], ['va_ink', 'va_pig'], ['vb_signs', 'vb_hear'], ['vb_teach2', 'vb_pig'], ['vc_teach2', 'vc_hear'], ['vc_ink', 'vc_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;
@@ -118,9 +118,9 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 /** Who has to be in plain sight at which step. */
-const SIGHT: [string, string[]][] = [['ra_intro', ['grandson', 'keeper', 'eater']], ['ra_dragon', ['dragon', 'child', 'eater']], ['ra_hear', ['ferryman']], ['ra_ask', ['child', 'grandson', 'keeper']], ['ra_none', ['ferryman', 'keeper', 'daughter', 'grandson']], ['ra_alone', ['eater']],
-  ['rb_intro', ['ferryman', 'grandson', 'keeper', 'eater']], ['rb_hear', ['dragon']], ['rb_say', ['grandson']], ['rb_know', ['keeper', 'daughter', 'grandson', 'ferryman']], ['rb_tell', ['ferryman']], ['rb_why', ['dragon', 'eater', 'child']], ['rb_here', ['eater', 'child', 'keeper']], ['rb_end', ['eater', 'child', 'keeper']],
-  ['rc_intro', ['eater', 'child', 'keeper', 'daughter']], ['rc_like', ['eater', 'child', 'keeper']], ['rc_gone', ['eater', 'child', 'keeper']], ['rc_hear', ['eater']], ['rc_say', ['child']], ['rc_song', ['eater', 'child', 'grandson', 'keeper']], ['rc_song2', ['eater', 'child', 'grandson']], ['rc_still', ['eater', 'keeper', 'daughter']], ['rc_you', ['eater', 'child', 'keeper', 'grandson']], ['rc_go', ['ferryman', 'eater', 'dragon']], ['rc_all', ['eater', 'child', 'grandson', 'keeper', 'daughter']], ['rc_all2', ['eater', 'child', 'grandson', 'keeper', 'daughter']], ['rc_end', ['eater', 'child', 'grandson', 'keeper', 'daughter']]];
+const SIGHT: [string, string[]][] = [['va_intro', ['grandson', 'keeper', 'eater']], ['va_dragon', ['dragon', 'child', 'eater']], ['va_hear', ['villager']], ['va_ask', ['child', 'grandson', 'keeper']], ['va_none', ['villager', 'keeper', 'daughter', 'grandson']], ['va_alone', ['eater']],
+  ['vb_intro', ['villager', 'grandson', 'keeper', 'eater']], ['vb_hear', ['dragon']], ['vb_say', ['grandson']], ['vb_know', ['keeper', 'daughter', 'grandson', 'villager']], ['vb_tell', ['villager']], ['vb_why', ['dragon', 'eater', 'child']], ['vb_here', ['eater', 'child', 'keeper']], ['vb_end', ['eater', 'child', 'keeper']],
+  ['vc_intro', ['eater', 'child', 'keeper', 'daughter']], ['vc_like', ['eater', 'child', 'keeper']], ['vc_gone', ['eater', 'child', 'keeper']], ['vc_hear', ['eater']], ['vc_say', ['child']], ['vc_song', ['eater', 'child', 'grandson', 'keeper']], ['vc_song2', ['eater', 'child', 'grandson']], ['vc_still', ['eater', 'keeper', 'daughter']], ['vc_you', ['eater', 'child', 'keeper', 'grandson']], ['vc_go', ['villager', 'eater', 'dragon']], ['vc_all', ['eater', 'child', 'grandson', 'keeper', 'daughter']], ['vc_all2', ['eater', 'child', 'grandson', 'keeper', 'daughter']], ['vc_end', ['eater', 'child', 'grandson', 'keeper', 'daughter']]];
 type Seen = Record<string, { x: number; y: number; clear: boolean } | null>;
 for (const [name, viewport] of SCREENS) for (const [step, all] of SIGHT) test(`${all.join(', ')}: in plain sight at ${step} (${name})`, async ({ page }) => {
   await page.setViewportSize(viewport);

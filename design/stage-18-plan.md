@@ -86,19 +86,19 @@ As in Stages 9 to 17 (`src/game/skill.ts`), fitted anew at the start of each cha
 - The last text counts the words of HSK 1 that the player has met, from the save. It promises no number.
 - 只 alone was read zhǐ by the voice tool. `tools/voice/make_voice.py` now says zhī, and 喝喝 with a light second syllable.
 - The bank, the floating lanterns, the weather windows and the notes are in `src/world/river.ts`. The keeper, the listening scene with four things and the errands are those of Stages 9 to 16.
-- Step prefixes in use now: also ra, rb, rc. Lines begin with `rv_`.
+- Step prefixes in use now: also va, vb, vc. Lines begin with `rv_`.
 
 ## Found while testing
 
 - The windows with the weather stood in front of the signs, and the ferryman's roof hid the big board. The windows are smaller there, and the roof stands further back during tests.
-- The card with the words covered the Word-Eater alone at the water. It has a step of its own now (`ra_alone`).
+- The card with the words covered the Word-Eater alone at the water. It has a step of its own now (`va_alone`).
 - 知道 was torn in two at the end of a row on a phone. A line on its own never tears a word now, in any stage (`src/play/panel.ts`).
 
 ## In the one story
 
-- `hc_end` of Stage 17 leads on to `ra_intro`, and `tests/integration/story.spec.ts` plays it. Its last text now looks forward to the river.
+- `hc_end` of Stage 17 leads on to `va_intro`, and `tests/integration/story.spec.ts` plays it. Its last text now looks forward to the river.
 - The three chapters lead on to each other, and each begins and ends with “Nghỉ, về làng”.
-- After `rc_end` the story waits. One of the lanterns has just turned round: that is the one with a bus ticket on it, with which Stage 19 begins (`design/land-2-plan.md`). It begins where `rc_end` gets its `next`.
+- After `vc_end` the story waits. One of the lanterns has just turned round: that is the one with a bus ticket on it, with which Stage 19 begins (`design/land-2-plan.md`). It begins where `vc_end` gets its `next`.
 
 ## Not checked
 
