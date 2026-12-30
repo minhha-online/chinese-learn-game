@@ -9,7 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 13, The Night School | doing | Claude, 2026-12-30 | On branch `claude/stage-13`: connect it to the story, test, bring to `main` |
+| Stage 13, The Night School | doing | Claude, 2026-12-30 | Built, connected to the story and pushed. Waits for the full test on `main` |
 
 ## Stages
 
@@ -45,14 +45,15 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 ## Waiting for the person
 
-- Play Stages 1 to 12 and say which are approved.
-- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 12.
+- Play Stages 1 to 13 and say which are approved.
+- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 13.
 - Have a native speaker listen to the recorded voice.
 
 ## Latest
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 13 built and connected to the story after Stage 12.
 - 2026-12-30, Claude: this page, its rules and the automatic check.
 - 2026-12-30, Claude: Stages 9 to 12 connected to the main story.
 - 2026-12-30, Claude: Stage 12 built.
