@@ -38,6 +38,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 49, The quiet bank | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-49` ([plan](design/stage-49-plan.md)). Being built there; connects after Stage 48 |
 | Stage 50, A class of twenty-one | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-50` ([plan](design/stage-50-plan.md)). Being built there; connects after Stage 49 |
 | Stage 51, The line under the picture | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-51` ([plan](design/stage-51-plan.md)). Being built there; connects after Stage 50 |
+| Stage 52, The invitation that can say no | doing | Claude, 2026-12-30 | On branch `claude/project-thread-0mlsdc-stage-52` ([plan](design/stage-52-plan.md)). Being built there; connects after Stage 51 |
 
 ## Stages
 
@@ -94,7 +95,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 49, The quiet bank | doing | - | See "Going on now" |
 | 50, A class of twenty-one | doing | - | See "Going on now" |
 | 51, The line under the picture | doing | - | See "Going on now" |
-| 52, The invitation that can say no | todo | - | [Plan](design/stage-52-plan.md) ready. Connect after Stage 51 |
+| 52, The invitation that can say no | doing | - | See "Going on now" |
 | 53, One second after | todo | - | [Plan](design/stage-53-plan.md) ready. Connect after Stage 52 |
 
 ## Data and other work
@@ -120,6 +121,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 52.
 - 2026-12-30, Claude: claimed Stage 51.
 - 2026-12-30, Claude: claimed Stage 50.
 - 2026-12-30: Stage 36, A cake by the half kilo, is built and tested on its branch, and waits for Stage 35 (Claude)
@@ -129,4 +131,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 48.
 - 2026-12-30, Claude: claimed Stage 47.
 - 2026-12-30, Claude: claimed Stage 46.
-- 2026-12-30, Claude: claimed Stage 45.
