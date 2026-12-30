@@ -83,7 +83,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
-| Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues?q=is%3Aissue+%22Handover+board%22), which updates itself |
+| Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 
 ## Waiting for the person

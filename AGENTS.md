@@ -34,7 +34,7 @@ The person's rule, for every AI:
 
 ## Many stages at the same time
 
-Build side by side, connect one at a time. The issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues?q=is%3Aissue+%22Handover+board%22) shows whose turn it is, which names clash and which stage is free. `node tools/handover/handover.mjs` says the same, fresh from GitHub, in any account.
+Build side by side, connect one at a time. The issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3) shows whose turn it is, which names clash and which stage is free. `node tools/handover/handover.mjs` says the same, fresh from GitHub, in any account.
 
 1. **Claim** the stage: make your branch, then `node tools/handover/handover.mjs claim next <your name>` (or a stage's number for `next`). It changes `STATUS.md` on `main` for you, and two chats cannot get the same stage.
 2. **Build and test** on that branch, and push the branch so the work is not lost. Change files that other stages share (such as `src/main.ts`, `data/stages/stages.json`, `src/play/cards.ts`) as little as possible.
