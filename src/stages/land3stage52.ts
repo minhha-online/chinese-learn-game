@@ -200,10 +200,10 @@ const ONE: Record<string, Step> = {
     say: V('Mưa thì sao? Rảnh thì sao? Nghe rồi tới đúng cảnh!', 'What if it rains? What if there is time? Listen, and go to the right scene!'),
     after: V('Nếu, thì, chỉ cần: bạn nghe ra cả! Giờ tự mình mời khách nhé.', 'If, then, as long as: you heard it all! Now you do the inviting.'),
   })),
-  l3s52a_say: paper(counted(() => { turnA.n = 0; }, errands(beside(asking(turnA, ['ivpick', 'iviffy', 'ivtime'])), {
+  l3s52a_say: halves(paper(counted(() => { turnA.n = 0; }, errands(beside(asking(turnA, ['ivpick', 'iviffy', 'ivtime'])), {
     who: 'wukong', words: ['请', '选', '一', '如果', '我们', '家', '只要', '我', '高兴'], whole: true, next: 'l3s52a_ink2',
     after: V('Khách vào đông rồi! Mà mấy tấm thiệp cuối còn thiếu chữ.', 'The guests are coming in! But the last cards still have holes in them.'), rounds: CHOICE_ASKS,
-  }))),
+  })))),
   l3s52a_ink2: paper(mend({
     who: 'tripitaka', words: ['如果', '的话', '只要'], hide: true, next: 'l3s52a_places',
     get only() { return { 如: PARTS.如, ...gaps({ 果: [4, 5, 6, 7], 的: [5, 6, 7], 话: [2, 3, 4, 5, 6, 7], 只: [3, 4], 要: [6, 7, 8] }) }; },
@@ -226,7 +226,7 @@ const ONE: Record<string, Step> = {
       { need: 'either', words: ['或者'], key: 'l3s52_p_either', wrong: misplaced(V('椅子或者灯都可以: ghế HOẶC đèn đều được. Một trong hai thôi, và khách sẽ tự chọn!', '椅子或者灯都可以: the chair OR the lamp, both are fine. One of the two, and the guest will decide!')) },
     ],
   })),
-  l3s52a_pig: paper(readable(lies({
+  l3s52a_pig: halves(paper(readable(lies({
     words: ['如果', '选择', '或者', '只要'], next: 'l3s52a_end',
     say: V('Lượt hai: các cảnh đã đổi chỗ, và Bát Giới đứng ra mời khách. Khớp thì tới 对, không khớp thì tới 不对!', 'Second pass: the scenes have changed places, and Pigsy does the inviting. If it fits, walk to 对. If not, to 不对!'),
     after: V('Bát Giới cũng có lựa chọn của mình: cả ba hộp.', 'Pigsy has made a choice too: all three boxes.'),
@@ -236,7 +236,7 @@ const ONE: Record<string, Step> = {
       { line: lineOf('l3s52_choice'), honest: false, words: ['选择'], no: V('Chưa chọn xong mà, ngón tay còn phân vân: chưa có 选择 nào cả!', 'The finger is still wondering: there is no 选择 yet!'), scene: () => show('ivpick', 1.4, .1) },
       { line: lineOf('l3s52_come'), honest: true, words: ['只要'], no: V('Hai người bạn mừng rỡ, chẳng cần quà: 只要你来，我就高兴 là đúng!', 'Two friends, happy without any gift: 只要你来，我就高兴 is true!'), scene: () => show('ivcome', 1.4, .1) },
     ],
-  }))),
+  })))),
   l3s52a_end: paper({
     who: 'wukong', read: true, apart: true, next: 'l3s52b_intro', watch: () => ROOM, card: () => wonCard(ASK_A, g),
     enter: () => { crowd('ivtwo', .85, ['cheer', '', 'cheer']); tomorrow(...ASK_A); sfx.win(); },

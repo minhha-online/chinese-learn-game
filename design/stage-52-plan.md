@@ -99,3 +99,15 @@ Lin says yes. The ferryman would rather hold the light. The Word-Eater volunteer
 - **Exit** · `l3s52c_end` → l3s53a_intro. Leave the outgoing link for the Stage 53 owner. Preserve Rest and resume.
 - **Specific test** · Test a refusal, a yes and a changed mind before the shutter. Silence never authorises a photo. Keep the two lamp rules separate from consent.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built
+
+- **Module** `src/stages/land3stage52.ts` (steps `l3s52a_*`, `l3s52b_*`, `l3s52c_*`), set and props `src/world/shutter.ts` (prefix `iv`, place `shutter`), lines `data/stages/shutter_lines.json` (`l3s52_*`), test `tests/integration/land3stage52.spec.ts`. Lin is the figure `lin` of Stage 49. The two guests are the ferryman and the Word-Eater, called by its saved name.
+- **52A** `l3s52a_places`: a guest wants the chair, the lamp, or either of the two. The first says it with 如果, the second says the same with 的话. The mechanical hand is one of the four answers and always puts a guest in both places; every wrong answer shows it, until the player separates the two.
+- **52B** `l3s52b_test`: two lamps, four tries in any order, no word at stake. The green lamp also lights by its cord with no card, so for it a card is enough and not needed; the purple one needs a card and a switch. Without the cord, 只有拿到卡才能开 would be true of both lamps. `l3s52b_rules` then reads out one rule for each, and 只 (zhǐ) counts one card.
+- **52C** `l3s52c_ask`: the Word-Eater is asked and says nothing, Lin says yes, the ferryman would rather hold the lamp, and Lin changes her mind before the click. The answers are to open the shutter, to draw the curtain and offer the lamp, to wait, or to let the mechanical hand press, which is never right. Nobody is asked twice before the next guest has had a turn. The silent round counts for no word.
+- **只** zhǐ is `只:hsk3_0471` everywhere. 只 zhī (hsk1_0287) keeps its own record, and a test checks that these chapters leave it alone. `tools/voice/make_voice.py` says the one zhǐ and the other zhī.
+- **The two lamp rules** are about lamps only. The chapter ends with Lin saying that people have to be asked.
+- **Entry and exit** `l3s52a_intro` is not linked yet: Stage 51's last step must lead to it. `l3s52c_end` has no `next`: Stage 53 links it.
+- **Base** The branch holds Stage 49's branch, for Lin and for the loading of the HSK 3 lists.
+- **Checked** 2026-12-30: 164 browser tests (one phone line broke between 我 and 就; its two steps now keep each clause on one row, and that test and those of the two steps pass again), 147 unit tests, 2432 voice clips. Pictures: [phone and desktop](../production/qa/evidence/stage-52-session-1/). Not checked by a person: voice, Vietnamese, 20 Hán Việt readings, a real phone.

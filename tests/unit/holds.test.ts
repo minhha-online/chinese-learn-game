@@ -46,4 +46,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['动物', '马'], ['草', '草地'], ['公园', '园'], ['花园', '公园'], ['喜爱', '喜欢'], ['害怕', '怕'], ['可爱', '好看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['马', '牛'], ['牛', '羊'], ['草', '树'], ['爬', '跳'], ['常见', '喜爱'], ['养', '吃']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the paper theatre (Stage 52)', () => {
+    for (const [a, b] of [['选', '选择'], ['或', '或者'], ['如果', '的话'], ['可', '可是'], ['可是', '但是'], ['行', '可以'], ['怎样', '怎么样']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['不行', '不用'], ['行', '不行'], ['只能', '只是'], ['怕', '有用'], ['怎么办', '怎样']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
