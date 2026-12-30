@@ -28,6 +28,7 @@ import './stages/school';
 import './stages/dragon';
 import './stages/clock';
 import './stages/phone';
+import './stages/stop';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';

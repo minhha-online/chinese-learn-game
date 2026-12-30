@@ -268,6 +268,27 @@ export const PICTURES: Record<string, Picture> = {
   能: P('<path d="M20 26Q14 8 30 12Q38 8 50 12Q62 8 70 12Q86 8 80 26Q92 48 78 66Q66 82 50 82Q34 82 22 66Q8 48 20 26ZM34 40V46M66 40V46M42 56H58L50 64Z"/>', 'xưa vẽ một con gấu. Gấu khỏe, nên chữ này thành “có sức, làm được”.', 'once a picture of a bear. A bear is strong, so it came to mean “to be able to”.'),
   可以: W('<path d="M14 54L38 78L88 22"/><circle cx="50" cy="50" r="44"/>', '可 có cái miệng 口 bật ra tiếng “được!” + 以: có thể, được phép.', '可 has a mouth 口 that says “yes!” + 以: may, to be allowed.'),
   呢: P('<path d="M6 36Q6 14 28 14Q50 14 50 36Q50 54 30 56L16 72V54Q6 50 6 36ZM94 64Q94 46 76 46Q60 46 58 62Q58 78 74 80L88 92V78Q94 74 94 64ZM56 20Q82 14 86 34M78 28L86 36L92 26"/>', '口 cái miệng + 尼 cho biết âm. Đặt sau một từ là ném câu hỏi trở lại: 你呢？', '口 a mouth + 尼 for the sound. After a word it throws the question back: 你呢？'),
+  /* Stage 19, The stop that ran away */
+  车站: W('<path d="M12 34H74V72H12ZM74 44H90V72H74ZM24 20V34M62 20V34"/><circle cx="28" cy="76" r="10"/><circle cx="64" cy="76" r="10"/><path d="M88 12V72"/><circle cx="88" cy="14" r="7"/>', '车 xe + 站 bến, trạm: nơi xe dừng đón khách.', '车 a vehicle + 站 a stop: the place where vehicles stop for passengers.'),
+  公交车: W('<path d="M10 26H86Q92 26 92 34V72H10ZM18 36H34V54H18ZM42 36H58V54H42ZM66 36H84V54H66Z"/><circle cx="28" cy="76" r="10"/><circle cx="72" cy="76" r="10"/>', '公 chung + 交 giao thông + 车 xe: xe buýt chạy cho mọi người.', '公 public + 交 transit + 车 vehicle: a bus for everyone.'),
+  地铁: W('<path d="M12 48Q12 14 50 14Q88 14 88 48V78H12ZM24 38H76V58H24ZM28 78L18 92M72 78L82 92"/><circle cx="34" cy="68" r="4"/><circle cx="66" cy="68" r="4"/>', '地 đất + 铁 sắt: đoàn tàu chạy trên đường sắt dưới lòng đất.', '地 ground + 铁 iron: a train that runs on iron rails underground.'),
+  站: P('<path d="M50 14V34M22 34H78M32 34L26 76M68 34L74 76M14 78H86"/>', '立 đứng ở bên trái, 占 bên phải cho biết âm: ĐỨNG, hoặc bến dừng.', '立, to stand, on the left; 占 on the right gives the sound: to stand, or a stop.'),
+  票: P('<path d="M12 24H88V76H12ZM28 24V76M44 42H74M44 58H66"/>', '西 xưa vẽ hai tay nâng đồ; 示 ở dưới: mảnh giấy có dấu là tấm VÉ.', '示 sits underneath: a stamped slip of paper is a TICKET.', false),
+  等: P('<path d="M22 22H78M32 10V34M68 10V34M16 54H84M50 38V90M26 74H74"/>', '竹 tre ở trên (thẻ tre xếp hàng), 寺 ở dưới cho biết âm: ĐỨNG CHỜ.', '竹, bamboo, on top; 寺 below gives the sound: to stand in line and WAIT.', false),
+  从: P('<circle cx="30" cy="24" r="9"/><path d="M30 34V62L14 90M30 62L46 90"/><circle cx="70" cy="24" r="9"/><path d="M70 34V62L54 90M70 62L86 90"/>', 'hai người 人 đi nối nhau: theo sau, và cũng nghĩa là TỪ một nơi.', 'two people 人, one following the other: to follow, and FROM a place.'),
+  路: P('<path d="M10 66H90M10 34H90M24 50H38M52 50H66M80 50H90"/>', '足 bàn chân ở bên trái, 各 bên phải: nơi chân đi qua thành CON ĐƯỜNG.', '足, a foot, on the left; 各 on the right: where feet pass becomes a ROAD.'),
+  路上: W('<path d="M8 72L36 28H64L92 72M50 34V44M50 52V66"/>', '路 đường + 上 trên: đang ở TRÊN ĐƯỜNG đi.', '路 road + 上 on: ON THE WAY.'),
+  走: P('<circle cx="48" cy="16" r="9"/><path d="M48 26L40 54L18 68M40 54L60 72L50 92M42 36L68 48M42 36L20 46M14 90H86"/>', 'người đang vung tay sải bước trên đường: ĐI, rời đi.', 'a person swinging arms and striding out: to WALK, to leave.'),
+  走路: W('<path d="M12 78H88"/><circle cx="44" cy="18" r="8"/><path d="M44 26L38 52L22 76M38 52L58 76M40 36L66 48M40 36L22 48"/>', '走 bước đi + 路 đường: ĐI BỘ bằng chân.', '走 to walk + 路 road: to go ON FOOT.'),
+  打车: W('<path d="M14 42H82V74H14ZM26 24H70L82 42H14Z"/><rect x="38" y="14" width="24" height="10"/><circle cx="28" cy="76" r="9"/><circle cx="68" cy="76" r="9"/>', '打 gọi (như 打电话) + 车 xe: gọi taxi, ĐI TAXI.', '打 to hail/call + 车 vehicle: to take a TAXI.'),
+  跟: P('<circle cx="28" cy="22" r="8"/><path d="M28 30V58L14 88M28 58L42 88"/><circle cx="68" cy="22" r="8"/><path d="M68 30V58L54 88M68 58L82 88M42 54H54"/>', '足 bàn chân ở bên trái, 艮 bên phải: bước chân sát gót, ĐI THEO.', '足, a foot, on the left; 艮 on the right: right at someone’s heel, to FOLLOW.'),
+  近: P('<path d="M16 54H58M44 38L58 54L44 70M74 20V88"/>', '辶 bước đi + 斤 (cho biết âm): chỉ vài bước chân là tới, GẦN.', '辶 walking + 斤 for sound: just a few steps away, NEAR.', false),
+  离: P('<path d="M16 26H38V74H16ZM62 26H84V74H62ZM38 50H62"/><path d="M46 42L38 50L46 58M54 42L62 50L54 58"/>', 'đo giữa hai nơi cách nhau bao xa: CÁCH, rời xa.', 'measuring the gap between two places: AWAY FROM (distance).', false),
+  远: P('<path d="M10 62H44M62 26L88 62H56ZM74 14V26"/>', '辶 bước đi + 元 (cho biết âm): đi mãi vẫn chưa tới, XA.', '辶 walking + 元 for sound: a long road still ahead, FAR.', false),
+  往: P('<path d="M12 50H86M62 28L86 50L62 72"/>', '彳 bước chân ở bên trái, 主 bên phải: đi HƯỚNG VỀ phía trước.', '彳, stepping, on the left; 主 on the right: heading TOWARD a direction.'),
+  别: P('<circle cx="50" cy="50" r="38"/><path d="M24 24L76 76"/>', 'có con dao 刂 bên phải: tách rời; dùng trước việc cần cấm nghĩa là ĐỪNG!', 'a knife 刂 on the right: to part; before an action it means DON’T!', false),
+  动: P('<path d="M16 50H54M38 36L54 50L38 64M68 24V76M68 50H88"/>', '云 mây ở bên trái + 力 sức lực ở bên phải: có sức là DI CHUYỂN, cử động!', '云 cloud + 力 strength: with force, something begins to MOVE!', false),
+  告诉: W('<path d="M12 22H68V60H38L20 76V60H12ZM74 36Q92 42 90 60Q88 76 76 80"/>', '告 báo tin (có miệng 口) + 诉 kể lại (có 讠): NÓI CHO BIẾT, bảo.', '告 to report (mouth 口) + 诉 to recount (speech 讠): to TELL someone.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -281,6 +302,7 @@ export const PARTS: Record<string, number[]> = { 喂: [3, 4, 5, 6, 7], 您: [7, 
   /* Stage 13: 木 of 校 and 讠 of 课 and 读 are in many characters, so the other side is written; the foot of 第, as 竹 is only its hat; 页 of 题 */ 校: [4, 5, 6, 7, 8, 9], 课: [2, 3, 4, 5, 6, 7, 8, 9], 读: [2, 3, 4, 5, 6, 7, 8, 9], 第: [6, 7, 8, 9, 10], 题: [9, 10, 11, 12, 13, 14],
   /* Stage 15: the heart of 怎 and the nose of 息; 羊 of 样, 完 of 院 and the right side of 得, as their left sides are in many characters; the claws of 能; 尼 of 呢 */ 怎: [5, 6, 7, 8], 息: [0, 1, 2, 3, 4, 5], 样: [4, 5, 6, 7, 8, 9], 院: [2, 3, 4, 5, 6, 7, 8], 得: [3, 4, 5, 6, 7, 8, 9, 10], 病: [5, 6, 7, 8, 9], 能: [6, 7, 8, 9], 呢: [3, 4, 5, 6, 7],
   /* Stage 16: 令 of 零, as 雨 is also in 雪; the arrow 矢 of 候; the moon of 期 */ 零: [8, 9, 10, 11, 12], 候: [5, 6, 7, 8, 9], 期: [8, 9, 10, 11],
+  /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
