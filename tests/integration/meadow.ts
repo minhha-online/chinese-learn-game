@@ -43,8 +43,18 @@ export const torn = (page: Page): Promise<string[]> => page.evaluate(() => {
   return out;
 });
 
-/** The id of every HSK 1 word. */
-export const IDS: Record<string, string> = Object.fromEntries(readdirSync('assets/data/chinese').filter(f => f.startsWith('words_hsk1_')).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as { id: string; hanzi: string }[]).map(w => [w.hanzi, w.id]));
+/** The id of every HSK 1 and HSK 2 word (first entry per hanzi, matching Book). */
+export const IDS: Record<string, string> = (() => {
+  const map: Record<string, string> = {};
+  for (const prefix of ['words_hsk1_', 'words_hsk2_']) {
+    for (const f of readdirSync('assets/data/chinese').filter(n => n.startsWith(prefix)).sort()) {
+      for (const w of JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as { id: string; hanzi: string }[]) {
+        if (!(w.hanzi in map)) map[w.hanzi] = w.id;
+      }
+    }
+  }
+  return map;
+})();
 /** A chapter on the meadow. serve: steps where guests ask for things by ear. lies: the other steps for the ear. tap: what is tried with taps on a phone.
  *  order: a part of the line with two wishes, which only the strong player hears. wrong: the fewest mistakes there are to make. */
 export interface Chapter { n: string; first: string; last: string; words: string[]; steps: string[]; serve: string[]; lies: string[]; tap: string[]; order?: string; wrong: number }

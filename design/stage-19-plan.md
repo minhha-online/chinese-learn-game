@@ -101,3 +101,27 @@ The villager gets on. He puts his hand over the little print on the glass. From 
 - Recall 等 when a second passenger calls. The villager must stay seated after a reload and the painted door must still answer.
 - Check all 20 IDs in the [register](land-2-words.csv) against this stage. Offer each learner a reading turn, a listening turn and an unaided writing turn per entry. Keep incomplete turns available after departure.
 - Restore each chapter checkpoint after a reload. Test both help languages, a guided retry and a clean run. Continue must reach Stage 20 on the same save. Test Rest and resume separately.
+
+## Choices made while building
+
+- Land 2 loads sequentially right after Land 1 (`src/content/land1.ts`) and is included in `data/stages/stages.json` (`"lands": [1, 2]`), keeping all Land 1 entries first in `book.byHanzi`.
+- Step prefixes in use now: `ra`, `rb`, `rc`. Lines begin with `st_` in `data/stages/stop_lines.json`.
+- The village well plaza and props (`bus`, `busopen`, `busseated`, `metro`, `lift`, `stopsign`, `stopstill`, `ticketwell`, `ticketpunched`, `taxi`, `shortroad`, `longroad`, `chalkroads`, `schoolnear`, `schoolfar`, `stopnear`, `stopfar`, `arrowleft`, `arrowright`, `wellprop`, `painteddoor`) live in `src/world/stop.ts` and are toggled as `scenery.now = 'stop'` with `scenery.unfold` (`0..3`) unrolling the paper ticket strip along the curb.
+- Never against each other in `src/game/holds.ts`: `车站`/`站`, `公交车`/`车`, `打车`/`车`, `路`/`路上`, `走`/`走路`, `走`/`去`, `别`/`不要`, `告诉`/`说`.
+- Characters with 10+ strokes (`站`, `铁`, `票`, `等`, `路`, `跟`, `离`) write their meaningful component part from `PARTS` in `src/play/cards.ts`.
+- Every single one of the 20 HSK 2 entries receives a teaching turn, a reading turn (`T5`/`T6`), a listening turn (`T10`/`T9`), and a writing-from-memory turn (`T8`/`T12`), with no two consecutive scored steps sharing the same `kind`.
+- At `rc_end`, reloading restores the seated villager inside `busseated` beside `painteddoor`, and re-voices `我在这儿。`.
+
+## In the one story
+
+- `hc_end` (end of Stage 17) temporarily leads on to `ra_intro` until Stage 18 is built and merged, so every player can reach Land 2 / Stage 19 by playing from the start on the normal save.
+- **For Stage 18:** when Stage 18 is finished, point `hc_end` to Stage 18's start and Stage 18's ending to `ra_intro`, and update the first test in `tests/integration/stop.spec.ts`.
+- Each chapter begins and ends with “Nghỉ, về làng”. `tests/integration/story.spec.ts` plays all three chapters (`ra`, `rb`, `rc`) on the normal save.
+- After `rc_end` the story waits. Stage 20 begins where `rc_end` gets its `next`.
+
+## Not checked
+
+- All 79 Stage 19 voice clips (`hsk2_*` words & examples, `st_*` lines, normal and `_slow`) were generated with Kokoro 82M v1.1-zh (0 failures, 0 reading warnings) and measured by `tools/voice/check_voice.py` (1215/1215 clips; 0 `<- listen` tone flags among Stage 19 clips, 5 pre-existing overall). A native speaker has not listened to them yet.
+- The 20 new Hán Việt readings and Vietnamese dialogue lines have not been read by a second person.
+- Not tested on a real physical phone.
+- `tests/integration/stop.spec.ts` checks `hc_end -> ra_intro -> rc_end`; `rc_end -> Stage 20` waits for Stage 20.

@@ -13,7 +13,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and connected after Stage 15. GitHub found two scenes where the text covered people on a phone; fixed, and the tests on `main` have to pass again |
 | Stage 17, The phone call home | doing | Claude, 2026-12-30 | Built and connected after Stage 16. The tests on `main` still have to pass. The person checks the step from Stage 16 after Stage 18 is finished |
 | Stage 18, The lanterns return | doing | Claude, 2026-12-30 | Built and connected after Stage 17. The tests on `main` still have to pass |
-| Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Claimed. Building and testing Land 2 opening stage |
+| Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Built and connected after Stage 18. Waiting for `Test game` on `main` |
 
 ## Stages
 
@@ -67,7 +67,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2026-12-30, Claude: Stage 18 built and connected to the story after Stage 17. In every stage, a Chinese line no longer tears a word at the end of a row.
+- 2026-12-30, Claude: Stage 18 built and connected to the story, between Stages 17 and 19. In every stage, a Chinese line no longer tears a word at the end of a row.
+- 2026-12-30, Antigravity: Stage 19 built and connected after Stage 17 (`hc_end -> ra_intro`), opening Land 2 / HSK 2 with 79 new Kokoro voice clips.
 - 2026-12-30, Claude: Stage 17 built and connected to the story after Stage 16.
 - 2026-12-30, Antigravity: claimed Stage 19.
 - 2026-12-30, Codex: [HSK 2 story and stage plans](design/land-2-plan.md) ready. Checked all 198 [word IDs](design/land-2-words.csv) across 30 chapters. Stages 19–28 await implementation and playtesting.
@@ -76,4 +77,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 16 built and connected to the story after Stage 15.
 - 2026-12-30, Claude: Stage 15 is on `main`, every test passed there. The end of Stage 13 fits a phone again.
 - 2026-12-30, Claude: Stage 15 built and connected to the story after Stage 13, until Stage 14 is there.
-- 2026-12-30, Claude: claimed Stage 17.

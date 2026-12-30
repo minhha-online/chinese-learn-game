@@ -98,7 +98,7 @@ As in Stages 9 to 17 (`src/game/skill.ts`), fitted anew at the start of each cha
 
 - `hc_end` of Stage 17 leads on to `va_intro`, and `tests/integration/story.spec.ts` plays it. Its last text now looks forward to the river.
 - The three chapters lead on to each other, and each begins and ends with “Nghỉ, về làng”.
-- After `vc_end` the story waits. One of the lanterns has just turned round: that is the one with a bus ticket on it, with which Stage 19 begins (`design/land-2-plan.md`). It begins where `vc_end` gets its `next`.
+- `vc_end` leads on to `ra_intro` of Stage 19: one of the lanterns turns round with a bus ticket stuck to it. Stage 19 was on `main` first and followed Stage 17 until now. It uses the step names ra, rb and rc, so this stage has va, vb and vc.
 
 ## Not checked
 
