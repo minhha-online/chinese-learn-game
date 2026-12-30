@@ -381,6 +381,27 @@ export const PICTURES: Record<string, Picture> = {
   姓: P('<circle cx="30" cy="18" r="10"/><path d="M30 28L12 66H48ZM22 66V90M38 66V90M74 24V88M58 40H90M62 62H86M54 88H94"/>', '女 người mẹ + 生 sinh ra: HỌ của mình.', '女 a woman + 生 to be born: the SURNAME you are born with.'),
   姓名: W('<path d="M6 26H94V80H6ZM20 42H40V64H20ZM50 42H60V64H50ZM70 42H82V64H70Z"/>', '姓 họ + 名 tên, họ đứng trước: HỌ VÀ TÊN.', '姓 surname + 名 given name, surname first: your FULL NAME.'),
   介绍: W('<circle cx="16" cy="34" r="9"/><circle cx="84" cy="34" r="9"/><circle cx="50" cy="20" r="10"/><path d="M50 30V62L38 90M50 62L62 90M50 40L28 52M50 40L72 52M16 43V86M84 43V86"/>', '介 có người 人 đứng ở giữa + 绍 nối lại: GIỚI THIỆU hai bên với nhau.', '介 a person 人 in between + 绍 to join: to INTRODUCE one to the other.'),
+  // Stage 32, The crossing that never ends.
+  街: P('<path d="M4 92H96M10 92V40H34V92M66 92V28H90V92M16 52H28M16 66H28M72 42H84M72 58H84M72 74H84M50 92V80M50 68V56M50 44V32"/>', '行 (đi lại) ôm lấy 圭 (đất) ở giữa: CON PHỐ. Hán Việt là “nhai”.', '行 to walk, around 圭, earth on earth: a STREET.'),
+  马路: W('<path d="M30 8L6 92M70 8L94 92M50 10V24M50 38V54M50 68V88"/>', '马 ngựa + 路 đường: đường cho ngựa chạy, ĐƯỜNG LỚN.', '马 horse + 路 way: a way for horses, a ROAD.'),
+  路口: W('<path d="M36 4V36H4M64 4V36H96M36 96V64H4M64 96V64H96M50 8V22M50 78V92M8 50H22M78 50H92"/>', '路 đường + 口 miệng: chỗ đường mở ra, NGÃ TƯ.', '路 way + 口 mouth: where roads open into each other, a CROSSROADS.'),
+  路边: W('<path d="M4 72H96M4 92H96M14 82H30M46 82H62M78 82H94M34 44V72M34 52L22 62M34 52L46 62M66 72V24H84V34"/><circle cx="34" cy="32" r="10"/>', '路 đường + 边 bên: LỀ ĐƯỜNG, chỗ đứng đợi.', '路 way + 边 side: the ROADSIDE, where you wait.'),
+  红绿灯: W('<path d="M34 6H66V80H34ZM50 80V96M34 96H66"/><circle cx="50" cy="22" r="9"/><circle cx="50" cy="43" r="9"/><circle cx="50" cy="64" r="9"/>', '红 đỏ + 绿 xanh + 灯 đèn: ĐÈN GIAO THÔNG.', '红 red + 绿 green + 灯 lamp: TRAFFIC LIGHTS.'),
+  辆: P('<path d="M10 60H90V76H10ZM22 60L32 42H66L78 60M12 26H20M30 26H38M48 26H56"/><circle cx="28" cy="80" r="9"/><circle cx="72" cy="80" r="9"/>', '车 xe + 两 (cho biết âm liàng): chữ để đếm những CHIẾC xe.', '车 vehicle + 两 for the sound liàng: the word that counts VEHICLES.'),
+  汽车: W('<path d="M6 52H94V74H6ZM20 52L32 28H66L80 52M48 28V52"/><circle cx="26" cy="78" r="11"/><circle cx="74" cy="78" r="11"/>', '汽 hơi nước + 车 xe: xe chạy máy, Ô TÔ.', '汽 steam + 车 vehicle: it runs on an engine, a CAR.'),
+  司机: W('<circle cx="50" cy="26" r="14"/><path d="M34 20H70M22 92Q24 50 50 48Q76 50 78 92"/><circle cx="50" cy="74" r="17"/><path d="M33 74H67M50 74V91"/>', '司 trông coi + 机 máy: TÀI XẾ.', '司 to be in charge of + 机 machine: a DRIVER.'),
+  自行车: W('<circle cx="24" cy="68" r="19"/><circle cx="76" cy="68" r="19"/><path d="M24 68L40 38H66L76 68M40 38L50 68L66 38M32 32H46M66 38L62 22H76M24 68H50"/>', '自 tự + 行 đi + 车 xe: XE ĐẠP.', '自 self + 行 go + 车 vehicle: a BICYCLE.'),
+  骑: P('<circle cx="46" cy="14" r="9"/><path d="M46 24L40 50L58 60L54 78M44 34L68 40"/><circle cx="24" cy="76" r="17"/><circle cx="78" cy="76" r="17"/><path d="M24 76L40 52M78 76L68 40"/>', '马 ngựa + 奇 (gần âm qí): CƯỠI ngựa, ĐẠP xe.', '马 horse + 奇 for the sound qí: to RIDE a horse or a bicycle.'),
+  安全: W('<path d="M50 6L88 20V50Q84 80 50 96Q16 80 12 50V20ZM32 50L46 64L70 36"/>', '安 bình an + 全 trọn vẹn: AN TOÀN.', '安 at peace + 全 whole: SAFE.'),
+  小心: W('<path d="M50 90Q12 62 14 38Q18 18 34 20Q46 22 50 36Q54 22 66 20Q82 18 86 38Q88 62 50 90ZM50 44V62"/><circle cx="50" cy="72" r="3"/>', '小 nhỏ + 心 tim: để tim vào từng chuyện nhỏ, CẨN THẬN.', '小 small + 心 heart: put your heart into small things, BE CAREFUL.'),
+  注意: W('<path d="M50 8L94 88H6ZM50 34V62"/><circle cx="50" cy="75" r="4"/>', '注 rót vào + 意 ý nghĩ: CHÚ Ý.', '注 to pour in + 意 the mind: to PAY ATTENTION.'),
+  经过: W('<path d="M56 88V40L76 22L96 40V88ZM70 88V64H82V88M4 74H40M28 62L40 74L28 86"/><circle cx="20" cy="38" r="9"/><path d="M20 48V60"/>', '经 đi dọc theo + 过 qua: ĐI NGANG QUA.', '经 to go along + 过 across: to PASS BY.'),
+  米: P('<path d="M4 38H96V66H4ZM18 38V54M32 38V48M46 38V54M60 38V48M74 38V54M88 38V48"/>', 'hình hạt gạo: vừa là GẠO, vừa là MÉT.', 'the picture of grains of rice: RICE, and a METRE too.'),
+  段: P('<path d="M4 58H96M4 78H96M26 58V16L46 26L26 36M74 58V16L94 26L74 36M34 68H46M56 68H68"/>', '殳 bàn tay cầm búa: chặt ra từng ĐOẠN.', '殳 a hand with a hammer: cut into STRETCHES.'),
+  先: P('<path d="M50 12V50M38 26L50 12L62 26M8 92V72H34V52H66V80H92V92Z"/>', '儿 đôi chân ở dưới: chân bước đi TRƯỚC.', '儿 legs below: the feet that go FIRST.'),
+  然后: W('<path d="M6 30H36V70H6ZM64 30H94V70H64ZM42 50H58M52 42L60 50L52 58"/>', '然 như vậy + 后 sau: SAU ĐÓ.', '然 so + 后 after: THEN, after that.'),
+  遇到: W('<circle cx="24" cy="30" r="11"/><circle cx="76" cy="30" r="11"/><path d="M24 42V68L14 92M24 68L34 92M76 42V68L66 92M76 68L86 92M24 52L46 46M76 52L54 46M50 10V26"/>', '遇 gặp (có 辶 bước chân) + 到 tới: TÌNH CỜ GẶP.', '遇 to meet (with 辶, feet on the road) + 到 to reach: to RUN INTO.'),
+  离开: W('<path d="M8 10H52V90H8ZM60 50H94M82 36L94 50L82 64"/><circle cx="30" cy="34" r="9"/><path d="M30 44V64L22 80M30 64L38 80"/>', '离 cách xa + 开 tách ra: RỜI KHỎI.', '离 away from + 开 apart: to LEAVE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -399,6 +420,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
+  /* Stage 32: 圭 between the two halves of 街; 工 of 红 and 录 of 绿 (纟 is shared); the fire 火 of 灯; the vehicle 车 of 辆; the water 氵 of 汽; the horse 马 of 骑; 女 of 安 and 王 of 全; 主 of 注; the right side of 经; 殳 of 段; the legs 儿 of 先; the fire 灬 of 然; the road 辶 of 遇 */ 街: [3, 4, 5, 6, 7, 8], 红: [3, 4, 5], 绿: [3, 4, 5, 6, 7, 8, 9, 10], 灯: [0, 1, 2, 3], 辆: [0, 1, 2, 3], 汽: [0, 1, 2], 骑: [0, 1, 2], 安: [3, 4, 5], 全: [2, 3, 4, 5], 注: [3, 4, 5, 6, 7], 经: [3, 4, 5, 6, 7], 段: [5, 6, 7, 8], 先: [4, 5], 然: [8, 9, 10, 11], 遇: [9, 10, 11],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

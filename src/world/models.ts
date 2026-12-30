@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'cyclist' | 'carman';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -175,6 +175,18 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'porter', wide: .35, shape: slim, coat: 0xb8323a, legs: 0x2f3a5c, cuff: C.gold, skin: 0xf0c49a, belt: [C.gold, .29, .84], brow: 0x7a6a62, mood: -.24 });
     M(h, ball(.36, 22), 0x7a6a62, 0, .33, -.07); M(h, tube(.28, .3, .22, 22), 0xb8323a, 0, .68, 0); M(h, ring(.29, .03), C.gold, 0, .6, 0, Math.PI / 2); M(h, ball(.05, 8), C.gold, 0, .81, 0);
     for (const s of [-1, 1]) { M(h, pill(.035, .13), 0x7a6a62, s * .08, .17, .345, 0, 0, Math.PI / 2 - s * .3); for (const y of [.7, .88, 1.05]) M(b, ball(.035, 8), C.gold, s * .11, y, y > 1 ? .29 : .3); M(b, ball(.11, 12), C.gold, s * .3, 1.16, 0, 0, 0, 0, [1.1, .5, 1]); } M(h, ball(.055, 10), 0xe0a070, 0, .25, .36); return g;
+  } },
+  /** The cyclist of the crossing (Stage 32): an orange jacket, a teal helmet with a white stripe, and a short plait. */
+  cyclist: { size: .95, make() {
+    const { g, b, h } = person({ id: 'cyclist', shape: slim, coat: 0xe58a2a, legs: 0x2f4a78, cuff: C.cream, skin: 0xf8cfa6, belt: [C.cream, .29, .84], mood: -.08 });
+    M(h, ball(.36, 22), 0x4a2a1c, 0, .34, -.07); M(h, ball(.4, 22), 0x1f9d9a, 0, .48, -.04, 0, 0, 0, [.98, .7, 1.08]); M(h, box(.09, .07, .7), C.cream, 0, .76, -.06); for (let i = 0; i < 3; i++) M(h, ball(.1 - i * .015, 12), 0x4a2a1c, .28, .1 - i * .15, -.1);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(b, box(.36, .42, .2), C.verm, 0, .98, -.36); M(h, wire('smilecy', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The driver who has been waving for three days (Stage 32): a brown jacket, a navy cap and a grey moustache. */
+  carman: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'carman', wide: .36, shape: slim, coat: 0x9a6a3a, legs: 0x3a4460, cuff: 0xf8f4ea, skin: 0xf0c49a, belt: [C.dark, .29, .84], brow: 0x6a625c, mood: -.2 });
+    M(h, ball(.36, 22), 0x6a625c, 0, .33, -.07); M(h, ball(.4, 22), 0x2f4a78, 0, .56, -.02, 0, 0, 0, [1.02, .5, 1.02]); M(h, box(.46, .05, .26), C.ink, 0, .52, .36, .16); M(h, ball(.05, 10), C.gold, 0, .62, .36);
+    for (const s of [-1, 1]) { M(h, pill(.04, .14), 0x6a625c, s * .08, .17, .345, 0, 0, Math.PI / 2 - s * .25); M(b, ball(.035, 8), C.gold, s * .1, .92, .3); } M(h, ball(.055, 10), 0xe0a070, 0, .25, .36); return g;
   } },
   mei: { size: .58, make() {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });
