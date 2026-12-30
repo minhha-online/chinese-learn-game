@@ -165,7 +165,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [['l3s48a_read', 'l3s48a_hear1'], ['l3s48a_signs', 'l3s48a_hear2'], ['l3s48a_ink2', 'l3s48a_gifts'], ['l3s48a_ink2', 'l3s48a_pig'], ['l3s48b_read', 'l3s48b_hear1'], ['l3s48b_signs', 'l3s48b_hear2'], ['l3s48b_ink2', 'l3s48b_board'], ['l3s48b_ink2', 'l3s48b_pig'], ['l3s48c_read', 'l3s48c_hear1'], ['l3s48c_signs', 'l3s48c_hear2'], ['l3s48c_ink2', 'l3s48c_puppet'], ['l3s48c_puppet', 'l3s48c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [['l3s48a_read', 'l3s48a_hear1'], ['l3s48a_signs', 'l3s48a_hear2'], ['l3s48a_ink2', 'l3s48a_gifts'], ['l3s48a_ink2', 'l3s48a_pig'], ['l3s48b_read', 'l3s48b_hear1'], ['l3s48b_signs', 'l3s48b_hear2'], ['l3s48b_ink2', 'l3s48b_board'], ['l3s48b_ink2', 'l3s48b_pig'], ['l3s48c_read', 'l3s48c_hear1'], ['l3s48c_signs', 'l3s48c_hear2'], ['l3s48c_ink2', 'l3s48c_puppet'], ['l3s48c_ink2', 'l3s48c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;

@@ -110,3 +110,4 @@ The parcel contains a photograph of a ferry. On the back Lin has written that th
 - **Entry and exit** `l3s48a_intro` is not linked yet: Stage 47's last step must lead to it. `l3s48c_end` has no `next`: Stage 49 links it.
 - **Voice** `tools/voice/make_voice.py` now gives 外地 its falling 地 and 去过 its light 过.
 - **Base** The branch holds Stage 29's branch, for the loading of the HSK 3 lists.
+- **Checked** on 2026-12-30: all 161 browser tests of the stage, the unit tests and the story test pass on the branch. Pictures: [stage-48-session-1](../production/qa/evidence/stage-48-session-1/) (`p` phone, `d` desktop). Not checked by a person: the voice, the Vietnamese, the 20 Hán Việt readings and a real phone.
