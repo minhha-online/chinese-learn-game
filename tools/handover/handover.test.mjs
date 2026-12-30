@@ -33,7 +33,7 @@ ${Array.from({ length: 10 }, (_, i) => `- 2026-12-29, Claude: line ${i}.`).join(
 `;
 const RUN = { event: 'push', status: 'completed', conclusion: 'success', created_at: '2026-12-30T10:00:00Z', head_sha: 'a', html_url: 'url' };
 const at = (runs, onMain = [10], tested = [10]) => turn({ stages: readStages(STATUS), onMain: new Set(onMain), tested: new Set(tested), runs: runs && readRuns(runs) });
-const part = (n, steps, lines = [], files = []) => ({ n, steps: new Set(steps), lines: new Set(lines), files: new Set(files) });
+const part = (n, steps, lines = [], path = `${n}.ts`, blob = `${n}`) => ({ n, files: new Map([[path, { blob, steps, lines }]]) });
 
 test('reads each stage, its branch and its state', () => {
   const s = readStages(STATUS); assert.deepEqual(s.map(x => [x.n, x.state, x.branch]), [[10, 'on main', null], [11, 'doing', 'claude/two'], [12, 'doing', 'codex/three'], [13, 'todo', null], [14, 'todo', null]]);
@@ -66,6 +66,12 @@ test('finds names that two stages share, and the later one renames', () => {
   const [c, ...more] = clashes([part('main', ['pc_intro']), part(11, ['ya_intro', 'ya_end'], ['cp_a']), part(12, ['ya_intro', 'za_end'], ['cp_b'])]);
   assert.deepEqual(more, []); assert.deepEqual([c.first.n, c.second.n, c.kind, c.same], [11, 12, 'steps', ['ya_intro']]); assert.match(clashText(c), /Stage 12 connects later, so it renames/);
   assert.match(clashText(clashes([part('main', [], ['x']), part(11, [], ['x'])])[0]), /main has already/);
+});
+
+test('a branch built on top of another, or the same file in both, is no clash', () => {
+  const a = part(11, ['ya_intro'], ['cp_a'], 'x.ts', 'one'), b = part(12, ['ya_intro', 'za_end'], ['cp_a'], 'x.ts', 'two');
+  assert.deepEqual(clashes([a, b]).map(c => c.kind), ['steps', 'lines', 'files']); assert.match(clashText(clashes([a, b])[2]), /1 new file \(`x\.ts`\)/);
+  assert.deepEqual(clashes([a, b], () => new Set(['x.ts'])), []); assert.deepEqual(clashes([a, { ...a, n: 12 }]), []);
 });
 
 test('reads the step names out of the code', () => {

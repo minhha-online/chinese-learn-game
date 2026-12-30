@@ -36,11 +36,17 @@ export function turn({ stages, onMain, tested, runs }) {
   return end(true, `Stage ${before} is on main and Test game passed there: ${finished.html_url}`);
 }
 
-/** Names that two stages both use. The game keeps one of the two, so the other stage breaks. The later stage renames. */
-export function clashes(parts) {
+/**
+ * Names that two stages both use. The game keeps one of the two, so the other stage breaks. The later stage renames.
+ * A part has files: path -> { blob, steps, lines }. common(a, b): the files that both branches got from the same place, as when one is built on top of the other.
+ * Those files, and files that are the same to the letter, are one thing and not a clash.
+ */
+export function clashes(parts, common = () => new Set()) {
   const out = [];
-  parts.forEach((a, i) => { for (const b of parts.slice(i + 1)) for (const kind of ['steps', 'lines', 'files']) {
-    const same = [...a[kind]].filter(x => b[kind].has(x)).sort(); if (same.length) out.push({ first: a, second: b, kind, same });
+  parts.forEach((a, i) => { for (const b of parts.slice(i + 1)) {
+    const one = common(a, b), own = (x, y) => [...x.files].filter(([path, f]) => !one.has(path) && y.files.get(path)?.blob !== f.blob);
+    const A = own(a, b), B = own(b, a), names = (list, kind) => new Set(kind === 'files' ? list.map(([path]) => path) : list.flatMap(([, f]) => f[kind]));
+    for (const kind of ['steps', 'lines', 'files']) { const has = names(B, kind), same = [...names(A, kind)].filter(x => has.has(x)).sort(); if (same.length) out.push({ first: a, second: b, kind, same }); }
   } });
   return out;
 }
@@ -81,8 +87,9 @@ export function lock(status, { n, who, now }) {
 }
 
 const few = names => names.slice(0, 3).map(x => `\`${x}\``).join(', ') + (names.length > 3 ? ', …' : '');
-const KIND = { steps: 'step names', lines: 'line names', files: 'new files' };
-export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${c.same.length} ${KIND[c.kind]} that main has already (${few(c.same)}). It renames.` : `Stages ${c.first.n} and ${c.second.n} both use ${c.same.length} ${KIND[c.kind]} (${few(c.same)}). Stage ${c.second.n} connects later, so it renames.`;
+const KIND = { steps: 'step name', lines: 'line name', files: 'new file' };
+const count = c => `${c.same.length} ${KIND[c.kind]}${c.same.length > 1 ? 's' : ''}`;
+export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${count(c)} that main has already (${few(c.same)}). It renames.` : `Stages ${c.first.n} and ${c.second.n} both use ${count(c)} (${few(c.same)}). Stage ${c.second.n} connects later, so it renames.`;
 
 /** What a claimed stage is doing now. */
 export function doing(s, { onMain, tested, runs, built }) {

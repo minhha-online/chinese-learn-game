@@ -33,29 +33,33 @@ function stagesAt(ref) {
   return out;
 }
 
-/** What a branch adds to main: its step names, line names and files. */
-function added(n, ref) {
-  const files = list(git('diff', '--no-renames', '--name-only', '--diff-filter=A', `${MAIN}...${ref}`)), show = f => git('show', `${ref}:${f}`);
-  return { n, steps: new Set(files.filter(f => /^src\/stages\/.*\.ts$/.test(f)).flatMap(f => stepsIn(show(f)))), lines: new Set(files.filter(f => /^data\/stages\/.*_lines\.json$/.test(f)).flatMap(f => Object.keys(JSON.parse(show(f))))), files: new Set(files) };
+/** Files of a commit with the step names and line names in each. */
+function part(n, ref, paths) {
+  const blobs = new Map(list(git('ls-tree', '-r', ref)).map(l => { const [head, path] = l.split('\t'); return [path, head.split(' ')[2]]; })), show = f => git('show', `${ref}:${f}`);
+  return { n, ref, files: new Map((paths ?? [...blobs.keys()]).map(f => [f, { blob: blobs.get(f), steps: /^src\/stages\/.*\.ts$/.test(f) ? stepsIn(show(f)) : [], lines: /^data\/stages\/.*_lines\.json$/.test(f) ? Object.keys(JSON.parse(show(f))) : [] }])) };
 }
-/** What main holds already, but for the files a branch would bring again. */
-function held() {
-  const files = list(git('ls-tree', '-r', '--name-only', MAIN)), show = f => git('show', `${MAIN}:${f}`);
-  return { n: 'main', steps: new Set(files.filter(f => /^src\/stages\/.*\.ts$/.test(f)).flatMap(f => stepsIn(show(f)))), lines: new Set(files.filter(f => /^data\/stages\/.*_lines\.json$/.test(f)).flatMap(f => Object.keys(JSON.parse(show(f))))), files: new Set(files) };
-}
+/** What a branch adds to main. */
+const added = (n, ref) => part(n, ref, list(git('diff', '--no-renames', '--name-only', '--diff-filter=A', `${MAIN}...${ref}`)));
+/** The files that two branches had already where they parted: one is built on top of the other. */
+const common = (a, b) => {
+  if (a.n === 'main') return new Set();
+  const base = git('merge-base', a.ref, b.ref).trim(); if (!trees.has(base)) trees.set(base, new Set(list(git('ls-tree', '-r', '--name-only', base))));
+  return trees.get(base);
+};
+const trees = new Map();
 
 async function look() {
   git('fetch', '-q', '--prune', 'origin', '+refs/heads/*:refs/remotes/origin/*');
   const stages = readStages(git('show', `${MAIN}:STATUS.md`)), onMain = new Set(stagesAt(MAIN).keys()), runs = await testRuns();
   const sha = runs?.finished?.head_sha, tested = new Set(sha && has(sha) ? stagesAt(sha).keys() : []);
-  const built = new Set(), dates = new Map(), parts = [held()];
+  const built = new Set(), dates = new Map(), parts = [part('main', MAIN)];
   for (const s of stages.filter(x => x.state === 'doing' && x.branch)) {
     const ref = `refs/remotes/origin/${s.branch}`; if (!has(ref)) continue;
     dates.set(s.n, git('log', '-1', '--format=%cd', '--date=format-local:%Y-%m-%d %H:%M UTC', ref).trim());
     if (stagesAt(ref).has(s.n)) built.add(s.n);
     if (!onMain.has(s.n)) parts.push(added(s.n, ref));
   }
-  return { stages, onMain, runs, tested, built, dates, clash: clashes(parts), turn: turn({ stages, onMain, tested, runs }) };
+  return { stages, onMain, runs, tested, built, dates, clash: clashes(parts, common), turn: turn({ stages, onMain, tested, runs }) };
 }
 
 /** May this stage connect? Prints the answer. */
