@@ -381,6 +381,27 @@ export const PICTURES: Record<string, Picture> = {
   姓: P('<circle cx="30" cy="18" r="10"/><path d="M30 28L12 66H48ZM22 66V90M38 66V90M74 24V88M58 40H90M62 62H86M54 88H94"/>', '女 người mẹ + 生 sinh ra: HỌ của mình.', '女 a woman + 生 to be born: the SURNAME you are born with.'),
   姓名: W('<path d="M6 26H94V80H6ZM20 42H40V64H20ZM50 42H60V64H50ZM70 42H82V64H70Z"/>', '姓 họ + 名 tên, họ đứng trước: HỌ VÀ TÊN.', '姓 surname + 名 given name, surname first: your FULL NAME.'),
   介绍: W('<circle cx="16" cy="34" r="9"/><circle cx="84" cy="34" r="9"/><circle cx="50" cy="20" r="10"/><path d="M50 30V62L38 90M50 62L62 90M50 40L28 52M50 40L72 52M16 43V86M84 43V86"/>', '介 có người 人 đứng ở giữa + 绍 nối lại: GIỚI THIỆU hai bên với nhau.', '介 a person 人 in between + 绍 to join: to INTRODUCE one to the other.'),
+  // Stage 44, A laugh behind the lens.
+  照相: W('<path d="M6 32H28L36 18H64L72 32H94V84H6Z"/><circle cx="50" cy="57" r="17"/><circle cx="50" cy="57" r="7"/><path d="M78 42H86"/>', '照 rọi sáng, có lửa 灬 ở dưới + 相 hình dáng: CHỤP ẢNH.', '照 to shine, with fire 灬 below + 相 looks: to TAKE A PHOTO.'),
+  面前: W('<circle cx="32" cy="26" r="11"/><path d="M32 38V66L20 92M32 66L44 92M32 48L60 48M84 34V80M70 80H98M84 18V28"/><path d="M60 40L70 48L60 56"/>', '面 mặt + 前 trước: ngay TRƯỚC MẶT.', '面 face + 前 front: right IN FRONT OF you.'),
+  画家: W('<path d="M44 12H94V66H44ZM54 56L66 38L76 50L84 42M56 66L50 94M82 66L88 94"/><circle cx="20" cy="30" r="10"/><path d="M8 20Q20 6 32 20M20 42V70L10 94M20 70L30 94M20 52L42 44"/>', '画 vẽ + 家 người giỏi một nghề: HỌA SĨ.', '画 to paint + 家 somebody at home in a craft: a PAINTER.'),
+  表演: W('<path d="M4 10H96M8 10V86Q24 60 26 10M92 10V86Q76 60 74 10M4 90H96M50 48V70L40 88M50 70L60 88M50 54L34 42M50 54L66 42"/><circle cx="50" cy="36" r="9"/>', '表 bày ra ngoài + 演 diễn: BIỂU DIỄN, buổi diễn.', '表 to show outside + 演 to act: to PERFORM, a show.'),
+  节目: W('<path d="M18 6H82V94H18ZM28 26H38M48 26H72M28 50H38M48 50H72M28 74H38M48 74H72"/>', '节 từng đốt, từng đoạn + 目 mục: một TIẾT MỤC, chương trình.', '节 a section + 目 an item: one ITEM of a show, a PROGRAMME.'),
+  音乐: W('<path d="M34 74V18L82 8V64"/><circle cx="24" cy="76" r="12"/><circle cx="72" cy="66" r="12"/><path d="M34 34L82 24"/>', '音 âm thanh + 乐 nhạc: ÂM NHẠC.', '音 sound + 乐 music: MUSIC.'),
+  耳机: W('<path d="M14 62V48A36 36 0 0 1 86 48V62M8 54H24V86H8ZM76 54H92V86H76Z"/>', '耳 tai + 机 máy: cái máy đeo vào tai, TAI NGHE.', '耳 ear + 机 machine: a machine for the ears, HEADPHONES.'),
+  耳朵: W('<path d="M34 60Q18 40 30 20Q46 0 68 14Q86 28 74 50Q66 62 62 74Q56 94 42 90Q32 86 34 74M44 38Q46 24 58 28Q68 34 60 46Q52 52 54 62"/>', '耳 cái tai + 朵 vành tai như bông hoa: TAI.', '耳 an ear + 朵, its lobe like a flower: an EAR.'),
+  声音: W('<path d="M8 38H26L46 20V80L26 62H8ZM58 36Q68 50 58 64M70 26Q88 50 70 74M82 16Q106 50 82 84"/>', '声 tiếng + 音 âm: ÂM THANH, giọng nói.', '声 a sound + 音 a tone: a SOUND, a VOICE.'),
+  声: P('<circle cx="28" cy="50" r="20"/><path d="M34 58Q42 50 34 44M58 34Q68 50 58 66M72 24Q90 50 72 76"/>', '士 ở trên, tai nghe được từ xa: TIẾNG. 大声 là nói to.', '士 on top, and the ear hears it from afar: a SOUND, a VOICE. 大声 is aloud.', false),
+  难听: W('<circle cx="50" cy="50" r="26"/><path d="M14 38V62M86 38V62M14 50L30 50M86 50L70 50M40 44L46 48M60 44L54 48M40 66Q50 56 60 66M30 10L38 20L46 10L54 20L62 10L70 20"/>', '难 khó + 听 nghe: KHÓ NGHE, ngược với 好听.', '难 hard + 听 to listen: HORRIBLE TO HEAR, the opposite of 好听.'),
+  难过: W('<path d="M20 34A16 16 0 0 1 36 16A20 20 0 0 1 72 18A15 15 0 0 1 80 46H26A12 12 0 0 1 20 34ZM30 58L24 72M50 58L44 72M70 58L64 72M20 90Q50 76 80 90"/>', '难 khó + 过 qua: lòng khó mà qua được, BUỒN.', '难 hard + 过 to get through: it is hard to get through, SAD.'),
+  哭: P('<circle cx="50" cy="46" r="34"/><path d="M28 38L42 42M72 38L58 42M38 64Q50 52 62 64M32 50V74M68 50V74M32 84V92M68 84V92"/>', 'hai cái miệng 口口 kêu to, 犬 con chó tru ở dưới: KHÓC.', 'two mouths 口口 wide open over a howling dog 犬: to CRY.'),
+  生气: W('<circle cx="50" cy="58" r="28"/><path d="M34 46L46 54M66 46L54 54M40 74Q50 64 60 74M20 34Q12 24 20 16Q28 8 20 0M80 34Q72 24 80 16Q88 8 80 0"/>', '生 sinh ra + 气 hơi: bốc hơi lên đầu, TỨC GIẬN.', '生 to grow + 气 steam: steam comes out of your ears, ANGRY.'),
+  感到: W('<path d="M50 88L18 54A19 19 0 0 1 50 28A19 19 0 0 1 82 54ZM4 50H34L42 38L52 64L60 50H96"/>', '感 có trái tim 心 ở dưới + 到 tới: CẢM THẤY.', '感, with a heart 心 below + 到 to reach: to FEEL.'),
+  心里: W('<path d="M50 92L10 50A24 24 0 0 1 50 18A24 24 0 0 1 90 50ZM36 44H64V66H36ZM50 44V66"/>', '心 trái tim + 里 trong: TRONG LÒNG.', '心 heart + 里 inside: IN ONE’S HEART.'),
+  身边: W('<circle cx="32" cy="22" r="11"/><circle cx="68" cy="22" r="11"/><path d="M32 34V66L22 92M32 66L42 92M68 34V66L58 92M68 66L78 92M32 46L50 56L68 46"/>', '身 thân mình + 边 bên: BÊN CẠNH mình.', '身 body + 边 side: AT ONE’S SIDE.'),
+  好像: W('<path d="M8 88L22 40L34 60L46 40L58 88M70 20Q70 8 82 8Q94 8 92 20Q90 30 81 34V44M81 56V60"/>', '好 rất + 像 giống: rất giống, HÌNH NHƯ.', '好 quite + 像 to look like: it SEEMS.'),
+  突然: W('<path d="M14 92V54H86V92ZM50 54V44Q34 38 50 30Q66 22 50 14M28 34L18 26M72 34L82 26M26 14L20 4M74 14L80 4"/>', '突: con chó 犬 vọt ra khỏi hang 穴: ĐỘT NHIÊN.', '突: a dog 犬 bursts out of a hole 穴: SUDDENLY.'),
+  发现: W('<circle cx="42" cy="42" r="28"/><path d="M62 62L90 90M42 28V46M42 54V58"/>', '发 mở ra + 现 hiện ra trước mắt: PHÁT HIỆN.', '发 to open up + 现 to appear: to DISCOVER.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -399,6 +420,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
+  /* Stage 44: the fire 灬 of 照 and 然; the eye 目 of 相; the water 氵 of 演; 日 of 音; 木 of 朵; 士 of 声; 又 of 难; the mouth of 听; the dog 犬 of 哭 and 突; the heart of 感; 亻 of 像; 见 of 现 */ 照: [9, 10, 11, 12], 相: [4, 5, 6, 7, 8], 演: [0, 1, 2], 音: [5, 6, 7, 8], 朵: [2, 3, 4, 5], 声: [0, 1, 2], 难: [0, 1], 听: [0, 1, 2], 哭: [6, 7, 8, 9], 突: [5, 6, 7, 8], 感: [9, 10, 11, 12], 像: [0, 1], 然: [8, 9, 10, 11], 现: [4, 5, 6, 7],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
