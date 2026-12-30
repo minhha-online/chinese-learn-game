@@ -12,6 +12,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
 | Stage 15, The sick dragon | doing | Claude, 2026-12-30 | Built and connected after Stage 13. The tests on `main` still have to pass |
 | Stage 16, The broken clock | doing | Claude, 2026-12-30 | Plan and build. It starts where Stage 15 ends, so the link between them waits until Stage 15 is on `main` |
+| Stage 17, The phone call home | doing | Claude, 2026-12-30 | Plan and build. The person asked: the link from Stage 16 is checked after Stage 18 is finished |
 
 ## Stages
 
@@ -33,7 +34,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 14, Who will you become? | doing | - | See "Going on now" |
 | 15, The sick dragon | doing | - | See "Going on now" |
 | 16, The broken clock | doing | - | See "Going on now" |
-| 17, The phone call home | todo | - | Same plan |
+| 17, The phone call home | doing | - | See "Going on now" |
 | 18, The lanterns return | todo | - | Same plan |
 
 ## Data and other work
@@ -56,6 +57,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-30, Claude: Stage 15 built and connected to the story after Stage 13, until Stage 14 is there.
+- 2026-12-30, Claude: claimed Stage 17.
 - 2026-12-30, Claude: claimed Stage 16.
 - 2026-12-30, Claude: claimed Stage 15.
 - 2026-12-30, Claude: Stage 13 built and connected to the story after Stage 12.
