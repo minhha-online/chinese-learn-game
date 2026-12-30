@@ -8,17 +8,20 @@ A game for learning Chinese. Claude and Antigravity work here and meet only thro
 | Antigravity | Writes the Chinese data | `assets/data/chinese/` only |
 
 - Commit and push directly to `main`. No pull request or manual merge needed.
+- This includes every stage: put stage work on `main`, never leave it on another branch. If your tool starts you on its own branch, push your commits to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
 - Pull the latest `main` before you start and again before you push. Never force-push.
 - Found a problem in a file you don't own? Tell the person. Don't edit it.
 
 `CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude's own workflow. Other AIs can ignore them.
 
-## One game, one story (every AI)
+## One connected story
 
-The user's rule (2026-12-30): a game to play day to day and learn from, with one story, not many stories stuck together.
+The person's rule, for every AI:
 
-- Always connect every stage to the others, even one that starts a whole new adventure. The end of a stage leads on to the next, and the story says why.
-- A stage is not done until a player reaches it from the start of the game, without a special address, on the one normal save. From its end they can go on, or rest in the village and carry on another day.
+- The game is one story to play day to day and learn through, not many stories stuck together.
+- Always connect every stage to the others in the main game, even a stage that starts a whole new adventure. The end of a stage leads on to the next, and the story says why.
+- A player starting from the beginning must be able to reach every stage by playing, on the one normal save. Never leave a stage that opens only by a hidden address.
+- From the end of a stage the player can go on, or rest in the village and carry on another day.
 - Add each new stage to `tests/integration/story.spec.ts`, which plays the story from one stage to the next.
 
 ## Writing data (Antigravity)
