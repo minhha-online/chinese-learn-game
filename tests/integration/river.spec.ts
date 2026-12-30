@@ -1,6 +1,6 @@
 // Stage 18, The lanterns return (design/stage-18-plan.md), played in the single-file build, on the place of the stages before it.
 import { expect, test, type Page } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, tallFont, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -136,12 +136,11 @@ for (const [name, viewport] of SCREENS) for (const [step, all] of SIGHT) test(`$
   }
 });
 
-/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest. Another device may draw the text a row or two taller, as GitHub's does: SPARE is kept free for it. On GitHub the text is that tall already, so only the usual gap is asked for. */
-const SPARE = process.env.CI ? 12 : 50;
+/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest; tallFont makes it as tall as on GitHub's machines. */
 for (const [step, all] of SIGHT.filter(([s]) => /_(intro|dragon|ask|none|know|why|here|like|gone|song|song2|still|go|all|all2)$/.test(s))) test(`a beginner's longer text leaves ${all.join(', ')} in plain sight at ${step} on a phone`, async ({ page }) => {
   await page.setViewportSize(SCREENS[1][1]);
   const p = await visit(page, 'picnic-beginner', { step });
-  await p.wait(140);
+  await tallFont(page); await p.wait(140);
   const seen = (await p.state()).place as unknown as Seen, top = await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top);
-  for (const who of all) expect(seen[who]!.y, who).toBeLessThan(top - SPARE);
+  for (const who of all) expect(seen[who]!.y, who).toBeLessThan(top - 12);
 });
