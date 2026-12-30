@@ -33,8 +33,8 @@ export default defineConfig({
   // Every test has its own page and its own storage, so tests of one file may run side by side too.
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
-  // A test machine does nothing else, so it plays one test per core (4 on GitHub): the same 41 tests took 2.7 minutes, and 4.5 with Playwright's own half of the cores.
-  workers: process.env.CI ? '100%' : undefined,
+  // Two tests at once on GitHub's 4 cores. Four at once looked faster on another computer, but there 25 tests ran out of time (run 52793158770).
+  workers: process.env.CI ? 2 : undefined,
   // share.ts prints nothing: it gives each machine of Test game an even part. --reporter would leave it out, --add-reporter keeps it.
   reporter: [[process.env.CI ? 'dot' : 'list'], ['./tests/integration/share.ts']],
   use: {
