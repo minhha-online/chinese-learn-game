@@ -443,6 +443,27 @@ export const PICTURES: Record<string, Picture> = {
   附近: W('<path d="M6 50L26 30L46 50V88H6ZM54 50L74 30L94 50V88H54ZM22 88V68H32V88M70 88V68H80V88"/>', '附 kề bên + 近 gần: GẦN ĐÂY.', '附 close beside + 近 near: NEARBY.'),
   到处: W('<circle cx="20" cy="22" r="8"/><circle cx="54" cy="16" r="8"/><circle cx="84" cy="28" r="8"/><circle cx="34" cy="54" r="8"/><circle cx="68" cy="58" r="8"/><circle cx="16" cy="82" r="8"/><circle cx="50" cy="86" r="8"/><circle cx="86" cy="84" r="8"/>', '到 tới + 处 chỗ: tới chỗ nào cũng có, KHẮP NƠI.', '到 to get to + 处 a spot: wherever you get to, EVERYWHERE.'),
   中间: W('<path d="M12 12V88M88 12V88"/><circle cx="50" cy="34" r="12"/><path d="M50 46V68L38 88M50 68L62 88M34 54H66"/>', '中 giữa + 间 khoảng: Ở GIỮA.', '中 centre + 间 the space between: the MIDDLE.'),
+  // Stage 36, A cake by the half kilo.
+  银行: W('<path d="M6 38L50 10L94 38ZM10 90H90M16 80H84M24 44V74M42 44V74M58 44V74M76 44V74"/><circle cx="50" cy="28" r="5"/>', '银 bạc + 行 (háng) cửa hàng: NGÂN HÀNG. Hán Việt y hệt.', '银 silver + 行 (háng) a trading house: a BANK.'),
+  银行卡: W('<rect x="6" y="20" width="88" height="60" rx="8"/><path d="M16 46L32 34L48 46ZM20 50V62M32 50V62M44 50V62M14 66H50M62 34H84V48H62ZM60 62H86"/>', '银行 ngân hàng + 卡 thẻ: THẺ NGÂN HÀNG.', '银行 bank + 卡 card: a BANK CARD.'),
+  信用卡: W('<rect x="6" y="20" width="88" height="60" rx="8"/><path d="M6 34H94M14 46H40M14 68H34"/><circle cx="64" cy="62" r="11"/><circle cx="78" cy="62" r="11"/>', '信用 tín dụng + 卡 thẻ: THẺ TÍN DỤNG, mua trước trả sau.', '信用 trust, credit + 卡 card: a CREDIT CARD, buy now and pay later.'),
+  角: P('<circle cx="50" cy="50" r="42"/><circle cx="50" cy="50" r="34"/><path d="M34 36L42 26M42 26V62M58 40H70M58 40V50Q72 48 70 58Q66 66 56 62"/>', 'cái sừng, rồi thành HÀO: mười 角 là một tệ. Khi nói thì bảo 毛.', 'a horn, and then a coin: ten JIAO make a yuan. People say 毛.'),
+  毛: P('<path d="M74 12Q50 22 26 24M20 44L78 36M16 64L82 54M50 22V76Q50 88 64 88H78Q88 88 88 76"/>', 'sợi lông. Khi nói tiền thì 毛 là HÀO, cũng là 角.', 'a hair. For money it is what people say for 角: a tenth of a yuan.'),
+  斤: P('<path d="M20 90H80M30 90V76H70V90M22 46H78M50 46V76"/><circle cx="50" cy="26" r="16"/><path d="M50 26L58 18"/>', 'cái rìu. CÂN của Trung Quốc: một 斤 là nửa ki-lô-gam.', 'an axe. The Chinese pound: one JIN is half a kilogram.'),
+  公斤: W('<path d="M26 92L34 38H66L74 92ZM40 38V28H60V38"/><circle cx="50" cy="18" r="9"/><path d="M42 54V78M56 54L42 67L58 78"/>', '公 chung + 斤 cân: KI-LÔ-GAM, bằng hai 斤.', '公 shared + 斤 pound: a KILOGRAM, as much as two 斤.'),
+  一共: W('<path d="M12 14H56M12 34H56M12 54H56M72 14V54M52 34H92M8 68H92M30 80H70M30 90H70"/>', 'tất cả gộp chung 共 làm một 一: TỔNG CỘNG.', 'everything together, 共, as one, 一: IN ALL.'),
+  香蕉: W('<path d="M20 14Q14 60 54 84Q76 94 90 82Q58 72 38 14ZM38 14Q50 58 90 82M20 14L22 6H36L38 14"/>', '香 thơm + 蕉 cây chuối: CHUỐI. Hán Việt là “hương tiêu”.', '香 fragrant + 蕉 a broad-leaved plant: a BANANA.'),
+  西瓜: W('<path d="M6 40H94Q90 88 50 90Q10 88 6 40ZM16 48H84Q78 78 50 80Q22 78 16 48M34 56V62M50 60V66M66 56V62M42 70V74M58 70V74"/>', '西 phía tây + 瓜 dưa: quả dưa từ phía tây tới, DƯA HẤU.', '西 west + 瓜 melon: it came from the west, a WATERMELON.'),
+  新鲜: W('<path d="M50 34Q22 20 16 48Q14 84 40 90Q50 86 60 90Q86 84 84 48Q78 20 50 34ZM50 34Q48 18 58 8M78 6V22M70 14H86M8 20V32M2 26H14"/>', '新 mới + 鲜 tươi: TƯƠI, vừa hái xong.', '新 new + 鲜 fresh: FRESH, just picked.'),
+  糖: P('<path d="M12 46H40V74H12ZM40 46L48 36V64L40 74M12 46L20 36H48M54 60H82V88H54ZM82 60L90 50V78L82 88M54 60L62 50H90M34 30L42 14H66L74 30"/>', '米 gạo + 唐: mật nấu từ gạo, ĐƯỜNG.', '米 rice + 唐 (táng) for the sound: SUGAR, once cooked from rice.'),
+  加: P('<path d="M50 14V86M14 50H86"/><circle cx="50" cy="50" r="44"/>', '力 sức + 口 miệng: THÊM vào, cũng là dấu cộng.', '力 strength + 口 mouth: to ADD, and the plus sign too.'),
+  甜: P('<circle cx="50" cy="50" r="42"/><path d="M28 40Q34 32 40 40M60 40Q66 32 72 40M26 58Q50 84 74 58M52 70Q52 86 62 84Q70 80 64 66"/>', '舌 lưỡi + 甘 vị ngon: NGỌT.', '舌 the tongue + 甘 a good taste: SWEET.'),
+  蛋糕: W('<path d="M10 90H90M16 88V56H84V88M16 66Q26 76 34 66Q42 76 50 66Q58 76 66 66Q74 76 84 66M28 56V44H72V56M50 44V28"/><path d="M50 26Q42 18 50 8Q58 18 50 26"/>', '蛋 trứng + 糕 bánh: BÁNH KEM, bánh ngọt.', '蛋 egg + 糕 a cake: a CAKE.'),
+  冰: P('<path d="M14 34L50 16L86 34V70L50 90L14 70ZM14 34L50 52L86 34M50 52V90M26 48V60M66 60L76 54"/>', '冫 giá lạnh + 水 nước: ĐÁ, băng.', '冫 the cold + 水 water: ICE.'),
+  冰激凌: W('<path d="M30 48L50 94L70 48ZM38 66L62 66"/><circle cx="50" cy="20" r="14"/><circle cx="35" cy="36" r="14"/><circle cx="65" cy="36" r="14"/>', '冰 đá, còn 激凌 phỏng theo “cream”: KEM.', '冰 ice, and 激凌 sounds like “cream”: ICE CREAM.'),
+  种: P('<circle cx="20" cy="52" r="14"/><path d="M38 66L52 38L66 66ZM74 38H96V66H74ZM8 84H92"/><path d="M42 16Q50 6 58 14Q60 22 50 24V28"/>', '禾 lúa + 中: hạt giống nào ra LOẠI ấy.', '禾 grain + 中 (zhōng) for the sound: from each seed its own KIND.'),
+  差不多: W('<path d="M8 86H92M16 86V34H42V86M58 86V30H84V86M10 34H48M52 30H90M44 14Q48 8 52 14T60 14M44 22Q48 16 52 22T60 22"/>', '差 chênh lệch + 不多 không nhiều: XẤP XỈ, gần như nhau.', '差 to differ + 不多 not much: ABOUT THE SAME, nearly.'),
+  极: P('<path d="M4 90L36 34L52 58L64 38L96 90ZM36 34V8M36 8L60 16L36 24"/>', '木 cây + 及 với tới: tới tận ngọn, CỰC KỲ.', '木 tree + 及 to reach: up to the very top, EXTREMELY.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -463,6 +484,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 27: the sun 日 of 晴 and the moon 月 of 阴; 永 of 泳 and 云 of 运; the child under the flag of 游; the right side of 旅; 兆 of 跳; the two feet 舛 of 舞 */ 晴: [0, 1, 2, 3], 阴: [2, 3, 4, 5], 泳: [3, 4, 5, 6, 7], 运: [0, 1, 2, 3], 游: [7, 8, 9, 10, 11], 旅: [4, 5, 6, 7, 8, 9], 跳: [7, 8, 9, 10, 11, 12], 舞: [8, 9, 10, 11, 12, 13],
   /* Stage 29: the side that is not shared: 长 of 张, 氏 of 纸, 言 of 信, the hand 寸 of 封, 攵 of 收, 由 of 邮; bamboo 竹 of 箱; the stone 石 of 码; the cloth 巾 of 带; 子 of 李; the hand 扌 of 接; 可 of 奇; 圣 of 怪 */ 张: [3, 4, 5, 6], 纸: [3, 4, 5, 6], 信: [2, 3, 4, 5, 6, 7, 8], 封: [6, 7, 8], 收: [2, 3, 4, 5], 邮: [0, 1, 2, 3, 4], 箱: [0, 1, 2, 3, 4, 5], 码: [0, 1, 2, 3, 4], 带: [6, 7, 8], 李: [4, 5, 6], 接: [0, 1, 2], 奇: [3, 4, 5, 6, 7], 怪: [3, 4, 5, 6, 7],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
+  /* Stage 36: the four drops of 蕉; 羊 of 鲜; 米 of 糖; 甘 of 甜; the right side of 凌; 中 of 种; 及 of 极 */ 蕉: [11, 12, 13, 14], 鲜: [8, 9, 10, 11, 12, 13], 糖: [0, 1, 2, 3, 4, 5], 甜: [6, 7, 8, 9, 10], 凌: [2, 3, 4, 5, 6, 7, 8, 9], 种: [5, 6, 7, 8], 极: [4, 5, 6],
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 

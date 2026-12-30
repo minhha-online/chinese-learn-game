@@ -30,4 +30,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['市', '城市'], ['东', '东方'], ['东北', '北'], ['附近', '近'], ['向', '往']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['东', '西'], ['东北', '西北'], ['东北', '东南'], ['南方', '北方'], ['附近', '远'], ['中间', '左边']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the market (Stage 36)', () => {
+    for (const [a, b] of [['角', '毛'], ['斤', '公斤'], ['银行卡', '信用卡'], ['甜', '好吃'], ['差不多', '一样']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['香蕉', '西瓜'], ['冰', '糖'], ['蛋糕', '冰激凌'], ['角', '斤'], ['银行', '商店']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
