@@ -58,8 +58,9 @@ function tap(g: THREE.Group): void {
 /** A watch as tall as a child, on a cushion. hands: moving parts to turn, or the time they stand at. */
 function bigWatch(g: THREE.Object3D, y: number, k: number, crack = false): { long: THREE.Group; short: THREE.Group } {
   const f = G(g, 0, y, 0); f.scale.setScalar(k);
-  for (const s of [-1, 1]) { M(f, box(.52, .72, .1), 0x3a8aa8, 0, s * .86, -.06, s * -.12); M(f, box(.4, .06, .12), 0xe6f5fa, 0, s * .98, -.05, s * -.12); }
-  M(f, tube(.62, .62, .2, 32), BRASS, 0, 0, 0, Math.PI / 2); M(f, box(.12, .16, .12), BRASS, .68, 0, 0);
+  if (crack) f.rotation.z = .55;
+  for (const s of crack ? [-1] : [-1, 1]) { M(f, box(.52, .72, .1), 0x3a8aa8, 0, s * .86, -.06, s * -.12); M(f, box(.4, .06, .12), 0xe6f5fa, 0, s * .98, -.05, s * -.12); }
+  M(f, tube(.62, .62, .2, 32), crack ? 0x77728a : BRASS, 0, 0, 0, Math.PI / 2); M(f, box(.12, .16, .12), BRASS, .68, 0, 0);
   M(f, geo('mnface', () => new THREE.CircleGeometry(.54, 36)), mat(0xffffff, { k: 'mnface' + crack, map: canvasTex(256, 256, c => {
     c.fillStyle = crack ? '#ded8c8' : '#fff8e6'; c.fillRect(0, 0, 256, 256); c.translate(128, 128); c.fillStyle = '#3a2430'; for (let i = 0; i < 12; i++) { c.save(); c.rotate(i * Math.PI / 6); c.fillRect(-5, -116, 10, i % 3 ? 14 : 28); c.restore(); }
     if (crack) { c.strokeStyle = '#3a2430'; c.lineWidth = 6; for (const l of [[[-20, -10], [-70, -60], [-60, -110]], [[-20, -10], [40, -50], [100, -40]], [[-20, -10], [10, 60], [-20, 112]], [[10, 60], [70, 80]]]) { c.beginPath(); l.forEach(([x, z], i) => i ? c.lineTo(x, z) : c.moveTo(x, z)); c.stroke(); } }
@@ -128,7 +129,7 @@ const MADE: Record<MinuteProp, () => THREE.Group> = {
     M(arrow, geo('mnturn', () => new THREE.TorusGeometry(.76, .035, 8, 30, 1.3)), mat(0xff8a2a, { glow: .7 }), 0, 0, 0, 0, 0, .15); M(arrow, cone(.12, .26, 10), mat(0xff8a2a, { glow: .7 }), .755, .06, 0, 0, 0, Math.PI);
     g.userData.breathe = (t: number): void => { const dt = last < 0 ? 0 : Math.min(.1, Math.max(0, t - last)), way = turn(watch); last = t; m += dt * way * (way < 0 ? 2.4 : 1.1); long.rotation.z = -.6 - m; short.rotation.z = 1.1 - m / 12; arrow.visible = way !== 0; arrow.scale.x = way < 0 ? -1 : 1; }; return bake(g);
   },
-  mnbroken() { const g = new THREE.Group(); stand(g); const { long, short } = bigWatch(g, 1.35, .95, true); long.rotation.z = 2.6; long.position.y -= .2; short.rotation.z = 1; M(g, wire('mnspring', Array.from({ length: 22 }, (_, i) => [.5 + Math.sin(i * 1.3) * .13, 1.7 + i * .035, .12 + Math.cos(i * 1.3) * .1]), .022), 0x8a8aa0); for (const [x, z, r] of [[-.7, .5, .13], [.66, .6, .1], [.1, .72, .08]]) M(g, geo('mncog' + r, () => new THREE.TorusGeometry(r, r * .35, 6, 9)), BRASS, x, .06, z, Math.PI / 2); return bake(g); },
+  mnbroken() { const g = new THREE.Group(); stand(g); const { long, short } = bigWatch(g, 1.35, .95, true); long.rotation.z = 2.6; long.position.y -= .2; short.rotation.z = 1; M(g, wire('mnspring', Array.from({ length: 22 }, (_, i) => [.25 + i * .012 + Math.sin(i * 1.3) * .17, 1.75 + i * .045, .12 + Math.cos(i * 1.3) * .1]), .034), 0x55506a); for (const [x, z, r] of [[-.7, .5, .13], [.66, .6, .1], [.1, .72, .08]]) M(g, geo('mncog' + r, () => new THREE.TorusGeometry(r, r * .35, 6, 9)), BRASS, x, .06, z, Math.PI / 2); return bake(g); },
   mnlid() {
     const g = new THREE.Group(); stand(g); const { long, short } = bigWatch(g, 1.3, .95); long.rotation.z = -.5; short.rotation.z = 1; const l = G(g, -1.2, 1.36, .12); l.rotation.y = .35; M(l, tube(.64, .64, .1, 32), BRASS, 0, 0, -.06, Math.PI / 2);
     M(l, geo('mnport', () => new THREE.CircleGeometry(.56, 36)), mat(0xffffff, { k: 'mnport', map: canvasTex(512, 512, c => {

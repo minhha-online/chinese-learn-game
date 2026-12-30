@@ -188,7 +188,7 @@ const ONE: Record<string, Step> = {
     after: V('Bốn câu, bốn người, không nhầm ai cả. Giờ tìm ghế!', 'Four answers, four speakers, and nobody mixed up. Now for the chairs!'),
   }), true),
   ma_say: inside(counted(() => { turnA = 0; }, errands(beside(askWell), {
-    who: 'wukong', words: ['手', '疼', '累', '身体'], whole: true, next: 'ma_ink2',
+    who: 'wukong', words: ['手', '疼', '累', '身体', '你', '他', '您', '好', '有点儿'], whole: true, next: 'ma_ink2',
     after: V('Cả hai đã có ghế! Ba chiếc gối thì Bát Giới giữ.', 'Both of them have a chair! Pigsy keeps the three cushions.'), rounds: CHAIRS,
   })), true),
   ma_ink2: inside(mend({
@@ -216,7 +216,7 @@ const ONE: Record<string, Step> = {
   })), true),
   ma_end: inside({
     who: 'wukong', read: true, apart: true, next: 'mb_intro', watch: () => ROOM, card: () => wonCard(MINUTE_A, g),
-    enter: () => { seated('an', .2, -2.9, { mood: 'cheer' }); seated('villager', -2.2, -3.3); chemist(2.1, -3, { r: -.4 }); it(3.5, -2.3, { r: -.5, mood: 'cheer' }); place(4.9, .6); tomorrow(...MINUTE_A); sfx.win(); },
+    enter: () => { seated('an', .1, -2.8, { mood: 'cheer' }); seated('villager', -1.8, -3.2); chemist(1.4, -3.2, { r: -.4 }); it(2.6, -2.4, { r: -.5, mood: 'cheer' }); place(4.9, .6); tomorrow(...MINUTE_A); sfx.win(); },
     say: V('An An đã ngồi yên. Nghỉ ở đây hay đi rửa tay và tìm đồng hồ nào?', 'An is seated, safe and sound. Rest here, or go and wash up and look for the watch?'),
   }, true),
 };
@@ -269,7 +269,7 @@ const FINDS: Errand[] = [
 const TWO: Record<string, Step> = {
   mb_intro: inside(halves(tell({
     who: 'villager', name: () => CHEMIST, line: () => 'mn_wait', next: 'mb_teach1', watch: ROOM,
-    enter: () => { fresh(); chemist(-2.2, -3.1, { r: .4, mood: 'wave' }); an(-.4, -2.6, { r: -.2 }); put('pigsy', 1.4, -3, { r: -.3 }); show('mnflour', 1.4, -3); it(3.1, -2.4, { r: -.5 }); place(4.9, .7); },
+    enter: () => { fresh(); chemist(-2.2, -3.1, { r: .4, mood: 'wave' }); an(-.4, -2.6, { r: -.2 }); put('pigsy', 1.4, -3, { r: -.3 }); show('mnflour', 1.4, -3); it(2.75, -2.4, { r: -.5 }); place(4.9, .7); },
     text: () => V('Bát Giới còn nguyên bột mì trên tay, thò luôn vào hũ kẹo. Cô dược sĩ chặn lại: rửa tay đã! Mà chiếc đồng hồ vẫn chưa thấy đâu.', 'Pigsy still has noodle flour all over his hands, and reaches into the sweets. The pharmacist stops him: wash first! And the watch is still missing.'),
   }))),
   mb_teach1: inside(teach({
@@ -350,7 +350,7 @@ const TWO: Record<string, Step> = {
     after: V('Lên xe, nhìn thấy bà ấy, rồi mới mất đồng hồ. Giờ kể lại cho rõ!', 'On the bus, she saw her, and then the watch was gone. Now put it into words!'),
   }))),
   mb_say: inside(holding(counted(() => { turnB = 0; }, errands(beside(findCraft), {
-    who: 'wukong', words: ['时', '手表', '洗手间'], whole: true, next: 'mb_ink2',
+    who: 'wukong', words: ['时', '手表', '洗手间', '我', '看见'], whole: true, next: 'mb_ink2',
     after: V('Nó kia, dưới bồn rửa! Kim vẫn chạy tích tắc.', 'There it is, under the basin! And it is still ticking.'), rounds: FINDS,
   })))),
   mb_ink2: inside(mend({
@@ -432,7 +432,7 @@ const fold = (): void => {
 };
 let turnW = 0;
 const watchCraft = (): void => { an(-3.6, .3, { r: .4 }); if (turnW === 0) show('mnwatch', 3.7, -.2, .95); else { show('busopen', 3.6, -1.9, .85); show('mnwatch', 3.7, -.2, .95); if (!watch.aboard) { watch.aboard = true; fold(); } } };
-const watchAct = (_: string[], right: boolean): void => { clearCloth(); an(-1.4, .4, { r: .4, mood: right ? 'cheer' : 'sad' }); if (watch.aboard) show('busopen', 1.3, -1.7, .85); show('mnwatch', 1.1, .1, 1.1); poof(right); if (right) turnW++; };
+const watchAct = (_: string[], right: boolean): void => { clearCloth(); an(-1.4, .4, { r: .4, mood: right ? 'cheer' : 'sad' }); if (watch.aboard) show('busopen', 2.3, -1.6, .85); show('mnwatch', .5, .1, 1.1); poof(right); if (right) turnW++; };
 const TRIES: Errand[] = [
   { slots: [['车', '手表'], ['没走', '正在走']], want: ['手表', '正在走'], about: ['手表', '正'], line: lineOf('mn_running'), does: watchAct,
     say: V('Đặt đồng hồ xuống vỉa hè: kim chạy tới đều đều. Cho An An thấy: ĐỒNG HỒ ĐANG CHẠY!', 'Put the watch down on the pavement: its hands go forward, steadily. Tell An: THE WATCH IS RUNNING!'), said: V('Vậy là chưa hỏng! Giờ mang nó lên xe.', 'So it is not broken! Now take it on board.'),
@@ -451,7 +451,7 @@ const guessText = (): Both => guessed === 'broken' ? V('Bạn đoán: hỏng r�
 const THREE: Record<string, Step> = {
   mc_intro: outside(halves(tell({
     who: 'villager', name: () => AN, line: () => 'mn_leaving', next: 'mc_teach1', watch: ROOM,
-    enter: () => { fresh(); show('mnmoving', 0, -4.1, 1.05); show('mnleaving', -2.9, -3.1, .95); show('mngone', 2.9, -3.1, .95); an(-.5, -2.2, { r: .2, mood: 'wave' }); it(.9, -2.1, { r: -.2 }); place(4.9, .8); },
+    enter: () => { fresh(); show('mnmoving', 0, -4.6, .95); show('mnleaving', -2.1, -3.2, .8); show('mngone', 2.2, -3.2, .8); an(-.5, -2.2, { r: .2, mood: 'wave' }); it(.9, -2.1, { r: -.2 }); place(4.9, .8); },
     text: () => V('Trên vỉa hè có ba chiếc xe giấy: một chiếc sắp đi, một chiếc đang đi, một chiếc đã đi mất. Ba chiếc xe, ba cái đồng hồ!', 'Three paper buses on the pavement: one is about to go, one is going, and one has gone. Three buses, three clocks!'),
   }))),
   mc_teach1: outside(teach({
@@ -520,7 +520,7 @@ const THREE: Record<string, Step> = {
   mc_guess: outside(counted(() => { guessed = null; }, halves(tell({
     who: 'villager', name: () => AN, line: () => 'mn_maybe_broken', next: 'mc_watch', watch: ROOM, text: guessText,
     enter: () => { show('mnwatch', 1.4, -3.1, 1.05); an(-.6, -2.7, { r: .3, mood: 'sad' }); it(-2.2, -2.4, { r: .4 }); place(4.9, .7); },
-    buttons: () => [{ text: V('Đoán: hỏng rồi', 'Guess: broken'), key: '1', press: () => setGuess('broken') }, { text: V('Đoán: chạy tốt', 'Guess: it works'), key: '2', press: () => setGuess('fine') }],
+    buttons: () => [{ text: V('Hỏng', 'Broken'), key: '1', press: () => setGuess('broken') }, { text: V('Tốt', 'Fine'), key: '2', press: () => setGuess('fine') }],
   })))),
   mc_watch: outside(holding(counted(() => { turnW = 0; }, errands(beside(watchCraft), {
     who: 'wukong', words: ['手表', '正', '坏'], whole: true, next: 'mc_ink2',
@@ -550,7 +550,7 @@ const THREE: Record<string, Step> = {
   }))),
   mc_lid: outside(halves(tell({
     who: 'villager', name: () => AN, line: () => 'mn_home', next: 'mc_end', watch: ROOM,
-    enter: () => { show('mnlid', 1.2, -3.1, 1.15); an(-1, -2.7, { r: .3, mood: 'cheer' }); it(-2.5, -2.4, { r: .4, mood: 'cheer' }); place(4.9, .7); sfx.good(); },
+    enter: () => { show('mnlid', 1.5, -3.1, 1.15); an(-1.15, -2.7, { r: .3, mood: 'cheer' }); it(-2.6, -2.4, { r: .4, mood: 'cheer' }); place(4.9, .7); sfx.good(); },
     text: () => V('An An bật nắp đồng hồ. Dưới nắp là một cô gái trẻ đang lái chính chiếc xe này! “Lúc lên xe, mình đã nhìn thấy bà ấy. Bà lái chuyến đầu tiên.”', 'An opens the watch. Under the lid, a young woman is driving this very bus! “I saw her when I got on. She drove the first one.”'),
   }))),
   mc_end: outside({

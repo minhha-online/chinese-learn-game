@@ -81,6 +81,14 @@ test('the first guess may be changed, and costs nothing', async ({ page }) => {
   await p.until('mc_watch', 3); expect(p.errors).toEqual([]);
 });
 
+for (const lang of ['vi', 'en']) test(`every button of the first guess fits on a phone (${lang})`, async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 780 });
+  const p = await visit(page, 'picnic-beginner', { step: 'mc_guess', query: `render=cheap&lang=${lang}` }); await p.wait(40);
+  const buttons = page.locator('#btns button'); expect(await buttons.count()).toBe(5);
+  for (const b of await buttons.all()) await expect(b).toBeInViewport({ ratio: 1 });
+  expect(p.errors).toEqual([]);
+});
+
 for (const who of ['picnic', 'picnic-beginner', 'picnic-strong']) test(`${who}: each moment of the bus gets its own slip, whatever the order`, async ({ page }) => {
   const p = await visit(page, who, { step: 'mc_place' }), asked: string[] = [];
   for (let i = 0; i < 3; i++) { await p.wait(i ? 230 : 40); const right = (await p.state()).targets.find(t => t.right)!; asked.push(right.id!); await pick(p, right.id!); }
