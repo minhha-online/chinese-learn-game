@@ -1,6 +1,6 @@
 // Stage 14, Who Will You Become? (design/stage-14-plan.md), played in the single-file build. It goes on from the end of Stage 13.
 import { expect, test } from '@playwright/test';
-import { IDS, checkChapter, kept, pick, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, kept, pick, tallFont, torn, visit, type Chapter } from './meadow';
 
 test.setTimeout(150_000);
 const CHAPTERS: Chapter[] = [
@@ -68,4 +68,13 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
   expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
   expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
   expect(at!.clear, 'nobody stands in front').toBe(true);
+});
+
+/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest; tallFont makes it as tall as on GitHub's machines. */
+for (const [step, who] of SIGHT) test(`a beginner's longer text leaves the ${who} in plain sight at ${step} on a phone`, async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 780 });
+  const p = await visit(page, 'picnic-beginner', { step });
+  await tallFont(page); await p.wait(140);
+  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number } | null>)[who]!;
+  expect(at.y).toBeLessThan(await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top) - 12);
 });
