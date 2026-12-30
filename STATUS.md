@@ -107,7 +107,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
 | Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
-| Faster **Test game**: share the tests evenly over the 20 machines (`tests/integration/share.ts`) | Claude, 2026-12-30 | doing | Being built; the person asked for it |
+| Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | HSK 4 story and plans, Stages 54–103 | Codex, 2026-12-30 | doing | Design and vocabulary audit only. No stage implementation claims |
 
@@ -122,6 +122,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: **Test game** takes 10.5 minutes instead of 27 to 35, with every test still played.
 - 2026-12-30, Claude: claimed Stage 53.
 - 2026-12-30, Claude: Stage 38 is built and all its tests pass; it waits for Stage 37.
 - 2026-12-30, Claude: Stage 41 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 40.
@@ -131,4 +132,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 50.
 - 2026-12-30: Stage 36, A cake by the half kilo, is built and tested on its branch, and waits for Stage 35 (Claude)
 - 2026-12-30, Claude: Stages 34 and 39 are built and tested on their branches, with their voice clips, and wait for Stages 33 and 38. Stage 34 also brings a fix: the morning gate noted an answer about 得 (dé) down for 得 (de).
-- 2026-12-30, Claude: Stage 35 is built and tested on its branch, with 88 new voice clips, and waits to connect after Stage 34.
