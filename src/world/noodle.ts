@@ -8,7 +8,7 @@ import { C, G, M, bake, ball, box, canvasTex, cone, geo, lanternOn, mat, ring, r
 export type Hue = 'white' | 'black' | 'red' | 'green';
 export type NoodleProp =
   | `swatch${Hue}` | 'swatches' | 'palette' | 'longnoodle' | 'mallfront' | 'pantsmine' | `${'pantsone' | 'pantstwo'}${'' | Hue}` | 'pantstangled' | 'pantsfree' | 'noodleend'
-  | 'eatery' | 'nomeat' | 'meat' | 'fish' | 'redtea' | 'greentea' | 'coffee' | 'milktea' | 'milkandtea' | 'trayfishgreen' | 'trayfishcoffee' | 'traymeatmilk' | 'traymeatgreen' | 'hatch' | 'hatchshut'
+  | 'noodleshop' | 'nomeat' | 'meat' | 'fish' | 'redtea' | 'greentea' | 'coffee' | 'milktea' | 'milkandtea' | 'trayfishgreen' | 'trayfishcoffee' | 'traymeatmilk' | 'traymeatgreen' | 'hatch' | 'hatchshut'
   | 'eitheror' | 'teaorwater' | 'endlessroad' | 'flowertable' | 'flowerwhite' | 'booktable' | 'undertable' | 'goodeatery' | 'shortbowl' | 'longbowl' | 'bowllongred' | 'bowllongwhite' | 'bowlshortred' | 'ricered' | 'bowbowl' | 'coveredbowl' | 'watch';
 
 const NOODLE = 0xffe08a, BOWL = 0xd8342b, PLATE = 0xe8eef6, SKIN = 0xf6c49a, SOUP = 0xc98a3a, WALL = 0xf3dcb0, WOOD = 0x9a6236, MEAT = 0xa04a2c, FISH = 0x5f9fc8;
@@ -116,7 +116,7 @@ const MADE = {
   pantsmine() { const g = new THREE.Group(); M(g, box(1.8, .1, .9), C.dark, 0, .05, 0); speaker(g, -.5, .1, .1); trousers(g, .42, 1.3, .12, 1, BLUE); for (const y of [1.18, 1.24]) M(g, tube(.045, .045, .6, 8), 0xffc23a, -.12, y - .5, .16, 0, 0, -1.05); M(g, ball(.08, 10), SKIN, .12, .9, .2); return g; },
   pantstangled() { const g = rail(1, 'green'); strand(g, 'tangle', [[-1.6, .07, .7], [-.7, .07, .6], [-.2, .5, .32], [.35, .8, .3], [.1, 1.1, .32], [-.35, .75, .3], [.1, .35, .32], [.55, .1, .5]], .07); return g; },
   pantsfree() { const g = rail(1, 'green'); coil(g, 1.35, 0, .4, 1.1); strand(g, 'loose', [[.2, .2, .2], [.3, .08, .45], [.7, .07, .6], [.95, .1, .4]], .06); return g; },
-  eatery() { const g = new THREE.Group(); eatery(g); return g; },
+  noodleshop() { const g = new THREE.Group(); eatery(g); return g; },
   goodeatery() { const g = new THREE.Group(); eatery(g, .35, .88); speaker(g, -.95, 0, .55, true); return g; },
   /** The golden one pushes a dish away. */
   nomeat() { const g = new THREE.Group(); table(g, 1.7); meat(g, .35, .8, 0, .95); speaker(g, -.62, .62, .1); M(g, tube(.05, .05, .5, 8), 0xffc23a, -.36, .98, .2, 0, 0, -1.25); const x = G(g, .38, 1.62, .1); for (const s of [-1, 1]) M(x, box(.62, .13, .06), C.verm, 0, 0, 0, 0, 0, s * .785); return g; },

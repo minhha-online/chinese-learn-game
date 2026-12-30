@@ -13,7 +13,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | On branch `claude/nifty-planck-cpheyn`; building from the [plan](design/stage-21-plan.md), connects after Stage 20 |
 | Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | On branch `claude/trusting-rubin-hcu0rs`; building from the [plan](design/stage-22-plan.md), connects after Stage 21 |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; building from the [plan](design/stage-23-plan.md), connects after Stage 22 |
-| Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | Built on branch `claude/jolly-gates-hhx6ue` and tested there: build, unit tests, its own browser tests and the story test. Waiting its turn: connects after Stage 23, whose last step must lead on to `xa_intro` |
+| Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | Built on branch `claude/jolly-gates-hhx6ue` and tested there: build, unit tests, its own browser tests and the story test. Waiting its turn: connects after Stage 23, whose last step must lead on to `ya_intro`. **For Stages 22 and 23: both branches name their steps `xa_`, `xb_`, `xc_`; the one that connects second must rename, or its steps overwrite the other's.** Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | On branch `claude/beautiful-mendel-axhj4v`; to build from the [plan](design/stage-25-plan.md), connects after Stage 24 |
 
 ## Stages
