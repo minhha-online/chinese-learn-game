@@ -8,6 +8,7 @@ A game for learning Chinese. Claude and Antigravity work here and meet only thro
 | Antigravity | Writes the Chinese data | `assets/data/chinese/` only |
 
 - Commit and push directly to `main`. No pull request or manual merge needed.
+- This includes every stage: put stage work on `main`, never leave it on another branch. If your tool starts you on its own branch, push your commits to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
 - Pull the latest `main` before you start and again before you push. Never force-push.
 - Found a problem in a file you don't own? Tell the person. Don't edit it.
 
