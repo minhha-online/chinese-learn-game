@@ -73,8 +73,10 @@ class Speaker:
         """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò. tone: the written one, where two words share a character."""
         if text.rstrip("。") == "长" and tone in (2, 3):  # cháng is long, zhǎng is to grow
             return {2: "ㄔㄤ2", 3: "ㄓㄤ3"}[tone]
-        if "草地" in text:  # a lawn ends in a full fourth tone; the tool makes it light
-            return self.g2p(text)[0].replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4")
+        # A second syllable that the word list writes in full, and the tool makes light.
+        for word, short, full in (("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")):
+            if word in text:
+                return self.g2p(text)[0].replace(short, full)
         if light:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
