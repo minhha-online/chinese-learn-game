@@ -26,7 +26,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 36, A cake by the half kilo | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-36` ([plan](design/stage-36-plan.md)). Being built there; connects after Stage 35 |
 | Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | On branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)). Being built there; connects after Stage 36 |
 | Stage 38, The panda's second shadow | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-38` ([plan](design/stage-38-plan.md)). Being built there; connects after Stage 37 |
-| Stage 39, Four seasons before lunch | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-38` ([plan](design/stage-39-plan.md)). Being built there; connects after Stage 38 |
+| Stage 39, Four seasons before lunch | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-39` ([plan](design/stage-39-plan.md)). Being built there; connects after Stage 38 |
 
 ## Stages
 
