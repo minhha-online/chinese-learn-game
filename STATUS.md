@@ -9,8 +9,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 13, The Night School | doing | Claude, 2026-12-30 | Built, connected to the story and pushed. Waits for the full test on `main` |
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
+| Stage 15, The sick dragon | doing | Claude, 2026-12-30 | Plan and build. It starts where Stage 14 ends, so the link between them waits until Stage 14 is on `main` |
+| Stage 16, The broken clock | doing | Claude, 2026-12-30 | Plan and build. It starts where Stage 15 ends, so the link between them waits until Stage 15 is on `main` |
 
 ## Stages
 
@@ -28,10 +29,10 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 10, The Child With No Name | on main | - | |
 | 11, Lost at the Festival | on main | - | |
 | 12, The Costume Shop | on main | - | |
-| 13, The Night School | doing | - | See "Going on now" |
+| 13, The Night School | on main | - | |
 | 14, Who will you become? | doing | - | See "Going on now" |
-| 15, The sick dragon | todo | - | Same plan |
-| 16, The broken clock | todo | - | Same plan |
+| 15, The sick dragon | doing | - | See "Going on now" |
+| 16, The broken clock | doing | - | See "Going on now" |
 | 17, The phone call home | todo | - | Same plan |
 | 18, The lanterns return | todo | - | Same plan |
 
@@ -54,6 +55,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 16.
+- 2026-12-30, Claude: claimed Stage 15.
 - 2026-12-30, Claude: Stage 13 built and connected to the story after Stage 12.
 - 2026-12-30, Claude: claimed Stage 14.
 - 2026-12-30, Claude: this page, its rules and the automatic check.
