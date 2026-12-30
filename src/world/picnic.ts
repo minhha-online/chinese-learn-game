@@ -12,6 +12,7 @@ import { KINS, feel, type Mood } from './house';
 import { gear, reader, school, type Gear } from './school';
 import { clockroom, counted, timepiece, type Timepiece } from './clock';
 import { handset, wired, type Wired } from './phone';
+import { afloat, riverbank, type Afloat, type Bank } from './river';
 import { WEAR, WARES, shop, type Ware, type Wear } from './shop';
 import { addPlace, cast, world } from './scene';
 
@@ -27,13 +28,13 @@ export type Food = 'rice' | 'bread' | 'noodles' | 'dumplings' | 'dish' | 'ricelo
 /** A lantern with a name on it; a + behind the name adds how it is said, and without a name the paper is bitten. */
 export type Lamp = `lamp${string}`;
 /** A number tells several of one kind apart. */
-export type Thing = Lamp | Gear | Care | Timepiece | Wired | `${'heatlow' | 'heatmid' | 'heathigh' | 'dayview' | 'nightview'}${1 | 2 | 3}` | `desk${1 | 2 | 3}` | Ware | `${Ware}${1 | 2 | 3}` | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | `${'cat' | 'dog' | 'home' | 'apples'}${1 | 2 | 3}` | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
+export type Thing = Lamp | Gear | Care | Timepiece | Wired | Afloat | `${'heatlow' | 'heatmid' | 'heathigh' | 'dayview' | 'nightview'}${1 | 2 | 3}` | `desk${1 | 2 | 3}` | Ware | `${Ware}${1 | 2 | 3}` | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | `${'cat' | 'dog' | 'home' | 'apples'}${1 | 2 | 3}` | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
 /** What stands where. open: a hamper with its lid up. crown: the cow is a guest now. */
 export const spread = new Map<Thing, { x: number; z: number; y?: number; r?: number; open?: boolean; crown?: boolean; size?: number }>();
 /** The lantern at the end: the word on it, and how far it has risen, 0 to 1. The hour is as in setSky. */
 export const evening: { word: string; rise: number; day: number } = { word: '', rise: 0, day: .4 };
-/** Where all this stands: on the meadow, in the middle of the lantern festival, in the quiet lane behind it (Stage 11), in the tailor's shop (Stage 12), in the classroom of the night school (Stage 13), in the yard of the hospital (Stage 15), or in the room behind the clock of the tower (Stage 16). robe: the coat still hangs in the shop's window. ticks: when the clock began to run again, or null while it stands. */
-export const scenery: { now: 'field' | 'fair' | 'lane' | 'shop' | 'school' | 'yard' | 'clock'; robe: boolean; ticks: number | null } = { now: 'field', robe: true, ticks: null };
+/** Where all this stands: on the meadow, in the middle of the lantern festival, in the quiet lane behind it (Stage 11), in the tailor's shop (Stage 12), in the classroom of the night school (Stage 13), in the yard of the hospital (Stage 15), in the room behind the clock of the tower (Stage 16), or on the bank of the river (Stage 18). bank: how it is there. robe: the coat still hangs in the shop's window. ticks: when the clock began to run again, or null while it stands. */
+export const scenery: { now: 'field' | 'fair' | 'lane' | 'shop' | 'school' | 'yard' | 'clock' | 'river'; robe: boolean; ticks: number | null; bank: Bank } = { now: 'field', robe: true, ticks: null, bank: { rain: false, roof: '', fleet: false } };
 /** The empty seat, in the middle of the cloth. */
 export const SEAT = { x: 0, z: -3.3 };
 
@@ -101,7 +102,7 @@ const made = new Map<Thing, THREE.Group>();
 /** The model of a thing, made at the first call. */
 function model(k: Thing): THREE.Group {
   let g = made.get(k);
-  if (!g) { const what = counted(k) ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? MADE[what](); if (!['cow', 'hamper', 'cat', 'dog'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
+  if (!g) { const what = counted(k) ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? MADE[what](); if (!['cow', 'hamper', 'cat', 'dog'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
   return g;
 }
 
@@ -125,7 +126,7 @@ function build(): PicnicPlace {
   // Lanterns on a string, and the seat.
   for (let i = 0; i < 8; i++) lanternOn(field, -6.4 + i * 1.75, 4.5 - Math.sin((i + .5) / 8 * Math.PI) * .7, -6.3); for (const x of [-7.4, 7.2]) M(field, tube(.07, .09, 4.9, 8), C.wood, x, 2.45, -6.3);
   M(field, tube(.62, .7, .22, 24), 0x8a3a6a, SEAT.x, .12, SEAT.z); M(field, ring(.62, .06, 26), C.gold, SEAT.x, .22, SEAT.z, Math.PI / 2);
-  root.add(bake(field)); const fair = festival(), lane = backLane(), tailors = shop(), classroom = school(), hospital = yard(), tower = clockroom(); root.add(fair, lane, tailors, classroom, hospital, tower);
+  root.add(bake(field)); const fair = festival(), lane = backLane(), tailors = shop(), classroom = school(), hospital = yard(), tower = clockroom(), river = riverbank(); root.add(fair, lane, tailors, classroom, hospital, tower, river);
 
   const family = new Map<Kin | Folk, THREE.Group>(), someone = (k: Kin | Folk): THREE.Group => { let f = family.get(k); if (!f) { f = live(kin(k)); root.add(f); family.set(k, f); } return f; };
   const cups = Object.fromEntries((Object.keys(POUR) as Drink[]).map(k => { const g = live(new THREE.Group()); M(g, tube(.17, .11, .22, 14), C.cream, 0, 0, 0); M(g, tube(.15, .15, .02, 14), POUR[k], 0, .11, 0); root.add(pack(g)); return [k, g]; })) as unknown as Record<Drink, THREE.Group>;
@@ -145,7 +146,7 @@ function build(): PicnicPlace {
   return {
     root, solids: [[5.9, -7.4, .7]], bounds: { x: 0, z: 0, r: 8.6 },
     draw: t => {
-      field.visible = scenery.now === 'field'; fair.visible = scenery.now === 'fair'; lane.visible = scenery.now === 'lane'; tailors.visible = scenery.now === 'shop'; classroom.visible = scenery.now === 'school'; hospital.visible = scenery.now === 'yard'; tower.visible = scenery.now === 'clock'; tailors.userData.robe.visible = scenery.robe;
+      field.visible = scenery.now === 'field'; fair.visible = scenery.now === 'fair'; lane.visible = scenery.now === 'lane'; tailors.visible = scenery.now === 'shop'; classroom.visible = scenery.now === 'school'; hospital.visible = scenery.now === 'yard'; tower.visible = scenery.now === 'clock'; river.visible = scenery.now === 'river'; if (river.visible) river.userData.flow(t, scenery.bank); tailors.userData.robe.visible = scenery.robe;
       if (tower.visible) { if (scenery.ticks === 0) scenery.ticks = t; tower.userData.run(t, scenery.ticks === null ? null : Math.min(1, (t - scenery.ticks) / 2) + Math.max(0, t - scenery.ticks - 2) / 60); }
       for (const o of [...Object.values(cups), ...steam, bite, bowl, foam, lamp, ...books, ...calls, ...words.values()]) o.visible = false;
       for (const [k, f] of family) f.visible = !!guests[k];
