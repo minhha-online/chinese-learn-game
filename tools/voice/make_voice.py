@@ -30,11 +30,11 @@ CLEAN = f"{TRIM},areverse,{TRIM},areverse,loudnorm=I=-18:TP=-2:LRA=7,apad=pad_du
 
 
 def words_by_hanzi():
-    """The first entry of every word, lowest level first."""
+    """Every word, lowest level first. A later one of the same characters has its id behind them, as in the game (过:hsk2_0047)."""
     words = {}
     for f in sorted((ROOT / "assets/data/chinese").glob("words_hsk*.json")):
         for w in json.loads(f.read_text("utf-8")):
-            words.setdefault(w["hanzi"], w)
+            words.setdefault(w["hanzi"] if w["hanzi"] not in words else f'{w["hanzi"]}:{w["id"]}', w)
     return words
 
 
@@ -43,7 +43,7 @@ def wanted():
     words = words_by_hanzi()
     todo, pick = {}, json.loads((ROOT / "data/voice_list.json").read_text("utf-8"))
     for h in pick["words"]:
-        todo[words[h]["id"]] = h + "。"
+        todo[words[h]["id"]] = words[h]["hanzi"] + "。"
     for h in pick["examples"]:
         todo[words[h]["id"] + "_ex"] = words[h]["example"]["hanzi"]
     for f in sorted((ROOT / "data/stages").glob("*_lines.json")):

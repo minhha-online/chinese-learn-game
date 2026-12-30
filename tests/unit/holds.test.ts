@@ -16,4 +16,8 @@ describe('words that could both be true', () => {
     expect(holds('出来', '出去')).toBe(false); expect(holds('进来', '进去')).toBe(false); expect(holds('里面', '外面')).toBe(false); expect(holds('前面', '后面')).toBe(false); expect(holds('左', '右')).toBe(false); expect(holds('左边', '右边')).toBe(false); expect(holds('过来', '过去')).toBe(false);
     expect(holds('上来', '上去')).toBe(false); expect(holds('下来', '下去')).toBe(false); expect(holds('上面', '下面')).toBe(false); expect(holds('回来', '回去')).toBe(false); expect(holds('床', '桌子')).toBe(false);
   });
+  it('know the words of the kitchen (Stage 26)', () => {
+    for (const [a, b] of [['从小', '小时候'], ['快乐', '高兴'], ['周', '星期'], ['事情', '事'], ['每', '经常'], ['记得', '知道']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['奶奶', '爷爷'], ['妻子', '丈夫'], ['记得', '忘'], ['生日', '过年'], ['经常', '有时候']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

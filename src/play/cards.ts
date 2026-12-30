@@ -3,6 +3,7 @@ import { tune } from '../config';
 import { book, hanVietOf } from '../content/content';
 import type { Both } from '../game/types';
 import { learned } from '../game/progress';
+import { spelled } from '../game/words';
 import { RULES, T, V, save } from './play';
 import { drawn, svg } from './panel';
 
@@ -361,6 +362,27 @@ export const PICTURES: Record<string, Picture> = {
   帮忙: W('<path d="M26 44H74V84H26ZM40 44V34H60V44M26 62H8M74 62H92"/><circle cx="12" cy="36" r="8"/><circle cx="88" cy="36" r="8"/>', '帮 giúp + 忙 bận: giúp lúc người ta bận, GIÚP MỘT TAY.', '帮 help + 忙 busy: to help somebody busy, to LEND A HAND.'),
   帮: P('<path d="M8 56L30 40L50 52L70 40L92 56M30 40V70M70 40V70M50 52V74"/>', '邦 (cho biết âm bāng) + 巾 tấm vải: buộc thêm một mảnh cho chắc, GIÚP.', '邦 for the sound bāng + 巾 a cloth: tie one more piece on, to HELP.', false),
   位: P('<circle cx="50" cy="20" r="11"/><path d="M50 31V62M32 44H68M50 62L38 82M50 62L62 82M20 90H80"/>', '亻 người + 立 đứng: chỗ một người đứng, một VỊ (nói lịch sự).', '亻 a person + 立 to stand: where someone stands, a polite word for one PERSON.'),
+  /* Stage 26, The first driver's kitchen */
+  奶奶: W('<circle cx="50" cy="38" r="24"/><circle cx="50" cy="9" r="8"/><path d="M40 36H44M56 36H60M42 48Q50 54 58 48M16 92Q20 64 50 64Q80 64 84 92"/>', '奶 hai lần, có 女 người nữ ở bên trái: BÀ NỘI, mẹ của bố.', '奶 twice, with 女, a woman, on the left: GRANDMA, your father’s mother.'),
+  爷爷: W('<circle cx="50" cy="34" r="24"/><path d="M40 30H44M56 30H60M34 48Q42 40 50 46Q58 40 66 48M50 58V76M16 94Q20 66 40 62M84 94Q80 66 60 62"/>', '父 người cha ở trên. Nói hai lần 爷爷: ÔNG NỘI, bố của bố.', '父, a father, on top. Said twice, 爷爷: GRANDPA, your father’s father.'),
+  妻子: W('<circle cx="34" cy="50" r="22"/><circle cx="68" cy="50" r="22"/><path d="M62 24L68 14L74 24L68 30Z"/>', '妻 có 女 người nữ ở dưới + 子: người VỢ.', '妻 has 女, a woman, at the bottom, + 子: a WIFE.'),
+  丈夫: W('<circle cx="34" cy="50" r="22"/><circle cx="68" cy="50" r="22"/><path d="M22 16H46M34 16V28"/>', '丈 + 夫 (người lớn 大 cài thêm chiếc trâm 一): người CHỒNG.', '丈 + 夫 (a grown person 大 with a hairpin 一): a HUSBAND.'),
+  从小: W('<circle cx="16" cy="66" r="6"/><path d="M16 72V88"/><circle cx="44" cy="50" r="8"/><path d="M44 58V88"/><circle cx="78" cy="28" r="10"/><path d="M78 38V88M8 94H92"/>', '从 từ + 小 nhỏ: TỪ NHỎ cho tới giờ.', '从 from + 小 small: SINCE childhood, until now.'),
+  小时候: W('<path d="M10 50L36 28L62 50M16 46V88H56V46M30 88V66H42V88"/><circle cx="80" cy="58" r="9"/><path d="M80 67V88M70 74H90"/>', '小 nhỏ + 时候 lúc: HỒI NHỎ, nay đã qua rồi.', '小 small + 时候 the time when: WHEN YOU WERE LITTLE, long ago.'),
+  记得: W('<circle cx="60" cy="36" r="28"/><circle cx="60" cy="34" r="10"/><path d="M44 54Q60 40 76 54"/><circle cx="26" cy="74" r="6"/><circle cx="12" cy="88" r="4"/>', '记 ghi lại (讠 lời nói) + 得 được: giữ lại được trong đầu, NHỚ.', '记 to note down (讠 speech) + 得 to get: you still have it, you REMEMBER.'),
+  忘: P('<path d="M50 88Q12 60 14 36Q18 16 36 18Q48 20 50 34Q52 20 64 18Q82 16 86 36Q88 60 50 88ZM30 40L70 70" stroke-dasharray="9 8"/>', '亡 mất đi + 心 trái tim: mất khỏi lòng mình, QUÊN.', '亡 lost + 心 heart: gone from your heart, you FORGET.'),
+  生日: W('<path d="M16 88V56H84V88ZM30 56V38H70V56M50 38V24M50 18V10M16 70Q28 80 40 70T62 70T84 70"/>', '生 sinh ra + 日 ngày: ngày sinh ra, SINH NHẬT.', '生 to be born + 日 day: the day you were born, a BIRTHDAY.'),
+  过年: W('<path d="M50 6V18M30 18H70M50 18Q18 26 18 44Q18 64 50 68Q82 64 82 44Q82 26 50 18ZM30 68H70M50 68V92M40 74V88M60 74V88"/>', '过 qua + 年 năm: đón năm mới, ĂN TẾT.', '过 to pass + 年 a year: to see the NEW YEAR in.'),
+  快乐: W('<circle cx="50" cy="50" r="38"/><path d="M30 42Q36 34 42 42M58 42Q64 34 70 42M30 58Q50 86 70 58Z"/>', '快 vui, nhanh + 乐 niềm vui: VUI VẺ.', '快 glad, quick + 乐 joy: HAPPY.'),
+  过: P('<path d="M10 74H90M26 74L20 58M44 74L38 58M62 60L74 74L94 46"/><circle cx="24" cy="36" r="9"/>', 'đứng SAU một động từ, đọc nhẹ “guo”: việc ấy TỪNG làm rồi. 坐过 là từng ngồi.', 'AFTER a verb, said lightly, “guo”: you HAVE done it before. 坐过 is have ridden.', false),
+  '过:hsk2_0047': P('<path d="M50 10V34M10 58H78M64 44L80 58L64 72M50 82V94"/><circle cx="20" cy="34" r="9"/>', '辶 bước đi, đọc rõ “guò”: đi QUA, TRẢI QUA một ngày. 过生日 là mừng sinh nhật.', '辶 walking, said in full, “guò”: to PASS, to SPEND a day. 过生日 is to spend a birthday.'),
+  次: P('<path d="M18 20V80M36 20V80M54 20V80M72 20V80M8 66L84 34"/>', 'mỗi vạch là một LẦN: 一次, 两次, 三次.', 'one line for each TIME: 一次, 两次, 三次.', false),
+  经常: W('<path d="M10 18H90V90H10ZM10 36H90M22 50H34M44 50H56M66 50H78M22 64H34M66 64H78M22 78H34M44 78H56M66 78H78"/>', '经 trải qua + 常 thường: gần như ngày nào cũng thế, THƯỜNG XUYÊN.', '经 to go through + 常 usual: nearly every day, OFTEN.'),
+  有时候: W('<path d="M10 18H90V90H10ZM10 36H90M22 50H34M66 78H78"/>', '有 có + 时候 lúc: có lúc thôi, THỈNH THOẢNG.', '有 there are + 时候 times: at times, SOMETIMES.'),
+  每: P('<path d="M10 18H90V90H10ZM10 36H90M22 50H34M44 50H56M66 50H78M22 64H34M44 64H56M66 64H78M22 78H34M44 78H56M66 78H78"/>', 'không sót một ô nào: MỖI ngày, NGÀY NÀO cũng vậy.', 'not one box left out: EVERY day, EACH one.', false),
+  周: P('<path d="M50 12A38 38 0 1 1 18 30M18 30V10M18 30H38"/><path d="M26 52H74M32 46V58M42 46V58M52 46V58M62 46V58"/>', 'đi hết một vòng bảy ngày: một TUẦN.', 'once round through seven days: a WEEK.', false),
+  送: P('<circle cx="22" cy="34" r="9"/><path d="M22 43V70M22 52L40 56M36 48H56V62H36ZM64 56H90M80 46L90 56L80 66M10 84H90"/>', '辶 bước đi: mang tới tận nơi, hoặc ĐƯA ai về tận nhà.', '辶 walking: to DELIVER something, or to SEE somebody home.', false),
+  事情: W('<path d="M18 10H74L84 22V92H18ZM30 34H70M30 50H70M30 66H54"/><path d="M68 62V74M68 82V84"/>', '事 việc + 情 tình hình: SỰ VIỆC, một câu CHUYỆN cần kể.', '事 a matter + 情 how things stand: a MATTER, something to tell.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -378,6 +400,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
+  /* Stage 26: 青 of 情, as 忄 is in 快 and 忙 */ 情: [3, 4, 5, 6, 7, 8, 9, 10],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
@@ -386,10 +409,10 @@ const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
 const SHORT: Record<string, Both> = { 了: V('', 'done'), 吗: V('', '...?') };
 /** The words won, and how far each one has come: the card at the end of a stage. */
 export function wonCard(words: readonly string[], o: { clean: number; asked: number }): string {
-  const many = words.length > 8 || words.length > 6 && save.lang === 'vi' && words.some(hanVietOf); // a line more on each card
+  const many = words.length > 8 || words.length > 6 && save.lang === 'vi' && words.some(w => hanVietOf(spelled(w))); // a line more on each card
   const one = (w: string): string => {
-    const e = book.get(w), r = save.words[e.id], hv = hanVietOf(w), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
-    return `<div class="card"><b${!many && w.length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${drawn(w)}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
+    const e = book.get(w), r = save.words[e.id], hv = hanVietOf(spelled(w)), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
+    return `<div class="card"><b${!many && spelled(w).length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${drawn(spelled(w))}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
   };
   return `<h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${many ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
 }
@@ -397,8 +420,8 @@ export function wonCard(words: readonly string[], o: { clean: number; asked: num
 /** New words, each with the picture that turns into its (first) character. by: another character to show for a word. */
 export function pictureCard(words: readonly string[], by: Record<string, string> = {}): string {
   const one = (w: string): string => {
-    const e = book.get(w), ch = by[w] ?? (PICTURES[w] ? w : [...w][0]), p = PICTURES[ch], hv = hanVietOf(w);
-    return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:${ch.length > 2 ? 28 : 42}px">${[...ch].map(svg).join('')}</b>` : svg(ch)}</div><span class="p">${e.pinyin}</span><span class="m">${words.length > 3 ? few(T(e.meaning)) : T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${drawn(p.text)}</span></div>`;
+    const e = book.get(w), ch = by[w] ?? (PICTURES[w] ? w : [...w][0]), p = PICTURES[ch], hv = hanVietOf(spelled(w)), hz = spelled(ch);
+    return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:${hz.length > 2 ? 28 : 42}px">${[...hz].map(svg).join('')}</b>` : svg(hz)}</div><span class="p">${e.pinyin}</span><span class="m">${words.length > 3 ? few(T(e.meaning)) : T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${drawn(p.text)}</span></div>`;
   };
   return `<h2>${T(V('Bạn có thấy hình trong chữ không?', 'Can you see the picture inside?'))}</h2><div class="grid pics">${words.map(one).join('')}</div>`;
 }
