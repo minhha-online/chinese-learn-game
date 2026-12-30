@@ -12,7 +12,7 @@ No job belongs to one AI. Take any unclaimed work in `STATUS.md`, and write your
 - Commit and push directly to `main`. No pull request or manual merge needed.
 - This includes every stage: put stage work on `main`, never leave it on another branch. If your tool starts you on its own branch, push your commits to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
 - **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (`npm run build:single`, then `npx playwright test <file>`). On your own computer, that means your own stage's test file and `tests/integration/story.spec.ts`, which checks the way from one stage to the next; **Test game** on `main` runs all the rest. Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. Never skip a test.
-- The person's standing approval, for every AI (2026-12-30): "I always approve you can do, don't need to wait for my approve". Do the work without waiting for them to approve it.
+- The person's standing approval to commit, for every AI (2026-12-30): "I always approve you can do, don't need to wait for my approve", and then: "I mean approved here is commit". Commit without waiting for them to approve it. The testing rule above still applies.
 - Pull the latest `main` before you start and again before you push. Never force-push.
 - Found a problem in files outside the job you claimed? Tell the person, or claim that job too. Never edit what another AI has claimed.
 
