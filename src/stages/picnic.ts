@@ -283,7 +283,7 @@ export function onMeadow(steps: Record<string, Step>, from: string, title = V('C
   story[id] = s;
   if (/_(intro|end)$/.test(id)) s.buttons = () => { const list = buttons?.() ?? []; return onTrial() ? list : [...list, { text: V('Nghỉ, về làng', 'Rest, back to the village'), key: list.some(b => b.key === 'N') ? 'G' : 'N', press: leave }]; };
   s.enter = () => {
-    waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field';
+    waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field'; scenery.ticks = null;
     if (!inside) { inside = true; evening.rise = 0; evening.day = dusk; showPlace(picnic()); standAt(0, 3.6, Math.PI); }
     if (id === from) begin();
     setTitles({ place: title }); save.at.picnic = id; save.at.here = 'picnic'; store();
@@ -294,13 +294,13 @@ onMeadow(STEPS, 'pc_intro');
 
 function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(save.at.picnic && hasStep(save.at.picnic) ? save.at.picnic : 'pc_intro'); }
 /** For the checks: where somebody is on the screen, the nameless child or the Word-Eater, and whether nobody stands in front of them. */
-function inSight(who: 'di' | 'eater' | 'mama' | 'tailor' | 'teacher'): { x: number; y: number; clear: boolean } | null {
+function inSight(who: 'di' | 'eater' | 'mama' | 'tailor' | 'teacher' | 'keeper'): { x: number; y: number; clear: boolean } | null {
   const c = guests[who], at = c && onScreen(c.x, .8, c.z); if (!c || !at) return null;
   const others = [me, ...Object.entries(guests).filter(([k]) => k !== who).map(([, o]) => o), ...spread.values(), cast.tripitaka.position, cast.sandy.position];
   return { ...at, clear: !others.some(o => { const p = o.z > c.z + .1 && onScreen(o.x, .8, o.z); return p && Math.abs(p.x - at.x) < innerHeight * .06; }) };
 }
 /** Goes to the picnic, to the step the player left. */
-export function enterPicnic(): void { setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '', child: inSight('di'), eater: inSight('eater'), mother: inSight('mama'), tailor: inSight('tailor'), teacher: inSight('teacher') }) }); start(); }
+export function enterPicnic(): void { setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '', child: inSight('di'), eater: inSight('eater'), mother: inSight('mama'), tailor: inSight('tailor'), teacher: inSight('teacher'), keeper: inSight('keeper') }) }); start(); }
 
 /** A made-up player for a trial: what they know, and how their last tries went. */
 export function samplePlayer(p: { words: string[]; skills: Save['skills'] }): Save {

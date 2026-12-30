@@ -11,7 +11,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 |---|---|---|---|
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
 | Stage 15, The sick dragon | doing | Claude, 2026-12-30 | Plan and build. It starts where Stage 14 ends, so the link between them waits until Stage 14 is on `main` |
-| Stage 16, The broken clock | doing | Claude, 2026-12-30 | Plan and build. It starts where Stage 15 ends, so the link between them waits until Stage 15 is on `main` |
+| Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and tested (`design/stage-16-plan.md`). Only the link is left: a player can't reach it yet, because it starts where Stage 15 ends. Whoever puts Stage 15 on `main` gives its last step `next: 'ka_intro'` and adds the three chapters to `story.spec.ts` |
 
 ## Stages
 
@@ -32,7 +32,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 13, The Night School | on main | - | |
 | 14, Who will you become? | doing | - | See "Going on now" |
 | 15, The sick dragon | doing | - | See "Going on now" |
-| 16, The broken clock | doing | - | See "Going on now" |
+| 16, The broken clock | doing | - | Built. Waits for Stage 15 to lead to it |
 | 17, The phone call home | todo | - | Same plan |
 | 18, The lanterns return | todo | - | Same plan |
 
@@ -48,14 +48,14 @@ What is done, what is going on and what is left. Every AI reads this page first 
 ## Waiting for the person
 
 - Play Stages 1 to 13 and say which are approved.
-- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 13.
+- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 13 and 16.
 - Have a native speaker listen to the recorded voice.
 
 ## Latest
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2026-12-30, Claude: claimed Stage 16.
+- 2026-12-30, Claude: Stage 16 built. It can't be reached by playing until Stage 15 is on `main`.
 - 2026-12-30, Claude: claimed Stage 15.
 - 2026-12-30, Claude: Stage 13 built and connected to the story after Stage 12.
 - 2026-12-30, Claude: claimed Stage 14.

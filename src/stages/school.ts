@@ -27,7 +27,7 @@ const room = (s: Step): Step => { const { enter } = s; return at('school')(Objec
 /** The Word-Eater, in its own new coat. */
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more }), teacher = (x: number, z: number, more: Partial<Guest> = {}): void => put('teacher', x, z, more);
 /** A long line breaks between its two halves, and never inside a word. */
-const halves = (s: Step): Step => Object.assign(s, { clauses: true });
+export const halves = (s: Step): Step => Object.assign(s, { clauses: true });
 /** Somebody at a desk with a sheet of paper. */
 const atDesk = (who: 'mei' | 'di' | 'ge', x: number, z: number, desk: Thing = 'desk', more: Partial<Guest> = {}): void => { show(desk, x, z + .35, .8); put(who, x, z - .45, more); };
 /** Those who learn: they hold books. */
