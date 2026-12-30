@@ -30,4 +30,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['市', '城市'], ['东', '东方'], ['东北', '北'], ['附近', '近'], ['向', '往']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['东', '西'], ['东北', '西北'], ['东北', '东南'], ['南方', '北方'], ['附近', '远'], ['中间', '左边']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the tailor (Stage 37)', () => {
+    for (const [a, b] of [['衬衫', '上衣'], ['大衣', '上衣'], ['短裤', '裤子'], ['身高', '高'], ['像', '一样'], ['头发', '头'], ['双', '两']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['胖', '瘦'], ['短', '矮'], ['短裤', '裙子'], ['黄色', '蓝'], ['脸', '头发'], ['难看', '像']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

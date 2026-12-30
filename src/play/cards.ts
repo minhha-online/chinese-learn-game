@@ -443,6 +443,27 @@ export const PICTURES: Record<string, Picture> = {
   附近: W('<path d="M6 50L26 30L46 50V88H6ZM54 50L74 30L94 50V88H54ZM22 88V68H32V88M70 88V68H80V88"/>', '附 kề bên + 近 gần: GẦN ĐÂY.', '附 close beside + 近 near: NEARBY.'),
   到处: W('<circle cx="20" cy="22" r="8"/><circle cx="54" cy="16" r="8"/><circle cx="84" cy="28" r="8"/><circle cx="34" cy="54" r="8"/><circle cx="68" cy="58" r="8"/><circle cx="16" cy="82" r="8"/><circle cx="50" cy="86" r="8"/><circle cx="86" cy="84" r="8"/>', '到 tới + 处 chỗ: tới chỗ nào cũng có, KHẮP NƠI.', '到 to get to + 处 a spot: wherever you get to, EVERYWHERE.'),
   中间: W('<path d="M12 12V88M88 12V88"/><circle cx="50" cy="34" r="12"/><path d="M50 46V68L38 88M50 68L62 88M34 54H66"/>', '中 giữa + 间 khoảng: Ở GIỮA.', '中 centre + 间 the space between: the MIDDLE.'),
+  // Stage 37, The coat with nobody in it.
+  衬衫: W('<path d="M36 12L12 26L20 46L28 42V90H72V42L80 46L88 26L64 12L50 26ZM36 12L42 32L50 26L58 32L64 12M50 26V90"/><circle cx="58" cy="50" r="2"/><circle cx="58" cy="66" r="2"/>', '衬 lót + 衫 áo mỏng. Cả hai đều có 衤, quần áo, ở bên trái: ÁO SƠ MI.', '衬 a lining + 衫 a light top. Both have 衤, clothes, on the left: a SHIRT.'),
+  大衣: W('<path d="M36 8L14 22L10 58L22 60L26 40L20 94H80L74 40L78 60L90 58L86 22L64 8L50 24ZM50 24V94M34 62H42M58 62H66"/>', '大 to + 衣 áo: chiếc áo to nhất, ÁO KHOÁC DÀI.', '大 big + 衣 clothes: the biggest of them all, an OVERCOAT.'),
+  上衣: W('<path d="M36 24L12 36L20 54L28 50V84H72V50L80 54L88 36L64 24Q50 36 36 24ZM50 4V16M42 11L50 3L58 11"/>', '上 trên + 衣 áo: đồ mặc ở nửa TRÊN người.', '上 up + 衣 clothes: what you wear on your UPPER half.'),
+  短裤: W('<path d="M20 18H80L88 72H56L50 44L44 72H12ZM18 30H82"/>', '短 ngắn + 裤 quần: QUẦN ĐÙI.', '短 short + 裤 trousers: SHORTS.'),
+  裙子: W('<path d="M34 10H66L90 88H10ZM34 10L30 22H70M42 24L30 88M58 24L70 88M50 24V88"/>', '衤 quần áo + 君. Hán Việt là “quần”, mà lại là cái VÁY!', '衤 clothes + 君 for the sound, with the little tail 子: a SKIRT.'),
+  鞋: P('<path d="M12 30H40L52 52L84 60Q94 64 92 78H12ZM12 68H92M44 46L36 52M52 54L44 60"/>', '革 da ở bên trái: GIÀY làm bằng da. Hán Việt là “hài”.', '革, leather, is on the left: a SHOE is made of it.'),
+  双: P('<path d="M6 36H20L26 50L42 54V66H6ZM54 36H68L74 50L90 54V66H54ZM14 84H82"/>', 'hai chữ 又 đứng cạnh nhau: một ĐÔI!', 'two 又 side by side: a PAIR!'),
+  试: P('<path d="M20 8H80V94H20ZM50 26A9 9 0 1 0 50.1 26M34 58L50 48L66 58L62 84H38Z"/>', '讠 lời nói + 式 kiểu: hỏi xem, mặc THỬ xem.', '讠 speech + 式 a style: ask, and TRY it on.'),
+  合适: W('<path d="M30 14L14 28L22 44L30 40V84H70V40L78 44L86 28L70 14Q50 28 30 14ZM38 60L47 70L64 48"/>', '合 khớp + 适 hợp: VỪA VẶN, PHÙ HỢP.', '合 to close up + 适 to suit: a good FIT.'),
+  短: P('<path d="M10 24H52M10 16V32M52 16V32M10 66H90M10 58V74M90 58V74"/>', '矢 mũi tên + 豆 hạt đậu: vật nhỏ thì đo bằng mũi tên. NGẮN!', '矢 an arrow + 豆 a bean: small things are measured with an arrow. SHORT!'),
+  身高: W('<circle cx="38" cy="22" r="10"/><path d="M38 32V62L26 90M38 62L50 90M22 46H54M74 10V92M66 10H82M66 92H82M74 30H80M74 50H80M74 70H80"/>', '身 thân người + 高 cao: CHIỀU CAO.', '身 the body + 高 tall: somebody’s HEIGHT.'),
+  矮: P('<path d="M14 62H86V72H14ZM22 72V90M78 72V90M50 8V44M38 34L50 46L62 34"/>', '矢 mũi tên + 委 cúi xuống: THẤP.', '矢 an arrow + 委 bending down: LOW.'),
+  黄色: W('<circle cx="50" cy="50" r="20"/><path d="M50 8V20M50 80V92M8 50H20M80 50H92M20 20L29 29M71 71L80 80M20 80L29 71M71 29L80 20"/>', '黄 vàng (Hán Việt: hoàng) + 色 màu: MÀU VÀNG.', '黄 yellow + 色 colour: YELLOW.'),
+  蓝: P('<path d="M6 60Q20 46 34 60T62 60T94 60M6 78Q20 64 34 78T62 78T94 78M24 34Q28 16 46 22Q58 8 68 24Q82 24 80 36H26Z"/>', '艹 cỏ ở trên: cây chàm cho màu XANH LAM.', '艹, a plant, is on top: the indigo plant gives BLUE.'),
+  头发: W('<circle cx="50" cy="40" r="20"/><path d="M28 86Q18 20 50 14Q82 20 72 86M36 32Q50 20 64 32M22 86H32M68 86H78"/>', '头 cái đầu + 发: thứ mọc trên đầu, TÓC.', '头 the head + 发: what grows on it, HAIR.'),
+  脸: P('<circle cx="50" cy="50" r="38"/><circle cx="37" cy="44" r="4"/><circle cx="63" cy="44" r="4"/><path d="M34 62Q50 76 66 62"/>', '月 là phần thân thể, 佥 cho biết âm: KHUÔN MẶT.', '月 means a part of the body, 佥 gives the sound: the FACE.'),
+  胖: P('<path d="M30 30L28 10L44 22H56L72 10L70 30Q92 42 88 66Q82 90 50 90Q18 90 12 66Q8 42 30 30Z"/><circle cx="40" cy="42" r="3"/><circle cx="60" cy="42" r="3"/>', '月 thịt + 半 một nửa: thêm nửa phần thịt, MẬP!', '月 flesh + 半 half: half as much again, CHUBBY!'),
+  瘦: P('<path d="M40 28L38 10L47 20H53L62 10L60 28Q64 36 60 44L60 84L66 92M40 28Q36 36 40 44V84L34 92M40 84H60"/><circle cx="46" cy="32" r="2"/><circle cx="54" cy="32" r="2"/>', '疒 giường bệnh bao quanh 叟 ông lão: GẦY.', '疒, a sickbed, round 叟, an old man: THIN.'),
+  像: P('<path d="M8 20H40V80H8ZM60 20H92V80H60Z"/><circle cx="24" cy="42" r="8"/><circle cx="76" cy="42" r="8"/><path d="M14 72Q24 50 34 72M66 72Q76 50 86 72M46 46H54M46 54H54"/>', '亻 người + 象 con voi: người vẽ lại cho GIỐNG.', '亻 a person + 象 an elephant: somebody draws one that looks LIKE it.'),
+  难看: W('<path d="M16 18L88 10L84 84L10 88ZM30 38L40 46M40 38L30 46M62 34L72 42M72 34L62 42M32 70Q50 52 68 68"/>', '难 khó + 看 nhìn: khó mà nhìn nổi, XẤU!', '难 hard + 看 to look at: hard to look at, UGLY!'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -464,6 +485,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 29: the side that is not shared: 长 of 张, 氏 of 纸, 言 of 信, the hand 寸 of 封, 攵 of 收, 由 of 邮; bamboo 竹 of 箱; the stone 石 of 码; the cloth 巾 of 带; 子 of 李; the hand 扌 of 接; 可 of 奇; 圣 of 怪 */ 张: [3, 4, 5, 6], 纸: [3, 4, 5, 6], 信: [2, 3, 4, 5, 6, 7, 8], 封: [6, 7, 8], 收: [2, 3, 4, 5], 邮: [0, 1, 2, 3, 4], 箱: [0, 1, 2, 3, 4, 5], 码: [0, 1, 2, 3, 4], 带: [6, 7, 8], 李: [4, 5, 6], 接: [0, 1, 2], 奇: [3, 4, 5, 6, 7], 怪: [3, 4, 5, 6, 7],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
+  /* Stage 37: 寸 of 衬 and 彡 of 衫, as 衤 is in both; 库 of 裤, 君 of 裙; 圭 of 鞋; 舌 of 适; 豆 of 短 and 委 of 矮, as both begin with 矢; the lower part of 黄; 皿 of 蓝; 佥 of 脸, 半 of 胖; 叟 of 瘦; the legs and tail of the elephant in 像; 隹 of 难 */ 衬: [5, 6, 7], 衫: [5, 6, 7], 裤: [5, 6, 7, 8, 9, 10, 11], 裙: [5, 6, 7, 8, 9, 10, 11], 鞋: [9, 10, 11, 12, 13, 14], 适: [0, 1, 2, 3, 4, 5], 短: [5, 6, 7, 8, 9, 10, 11], 矮: [5, 6, 7, 8, 9, 10, 11, 12], 黄: [4, 5, 6, 7, 8, 9, 10], 蓝: [8, 9, 10, 11, 12], 脸: [4, 5, 6, 7, 8, 9, 10], 胖: [4, 5, 6, 7, 8], 瘦: [5, 6, 7, 8, 9, 10, 11, 12, 13], 像: [7, 8, 9, 10, 11, 12], 难: [2, 3, 4, 5, 6, 7, 8, 9],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
