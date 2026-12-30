@@ -11,7 +11,7 @@ import { order as errands } from '../play/order';
 import { V, g, me, q, save, solved, to, type Focus, type Step, type Target } from '../play/play';
 import { clearCloth, scenery, spread, type Guest, type Thing } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
-import { KEEPER, fourByEar, it, keeper, type Call, type Row } from './clock';
+import { KEEPER, LONG, fourByEar, it, keeper, type Call, type Row } from './clock';
 import { fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
 import { about, at, beside, child, readable } from './lost';
 import { itsName } from './name';
@@ -179,7 +179,7 @@ const TWO: Record<string, Step> = {
     { line: lineOf('rv_some_read'), honest: false, words: ['有些'], no: V('Cả hai đều đang ngủ, chẳng ai đọc sách.', 'Both of them are asleep. Nobody is reading.'), scene: () => { put('ma', .7, .1, { mood: 'nap' }); put('ge', 2.4, .1, { mood: 'nap' }); } },
     { line: lineOf('rv_rains_out'), honest: true, words: ['下雨'], no: V('Trời tối, và mưa: 外边在下雨, đúng thật!', 'It is dark, and it rains: 外边在下雨 is true!'), scene: () => show('rainnight', 1.5, .1) },
   ] })))),
-  rb_know: dark(halves(tell({ who: 'villager', name: () => KEEPER, line: () => 'rv_some_know', next: 'rb_ink', watch: ROOM, enter: () => { keeper(-.8, -3.1, { mood: 'wave' }); daughter(.7, -3.4, { mood: 'wave' }); grandson(2, -2.9, { r: -.3 }); ferryman(-2.5, -3.4, { r: .3 }); place(4.9, .3); },
+  rb_know: dark(halves(tell({ who: 'villager', name: () => KEEPER, line: () => 'rv_some_know', next: 'rb_ink', watch: LONG, enter: () => { keeper(-.8, -3.1, { mood: 'wave' }); daughter(.7, -3.4, { mood: 'wave' }); grandson(2, -2.9, { r: -.3 }); ferryman(-2.5, -3.4, { r: .3 }); place(4.9, .3); },
     text: () => V('Mưa mãi, người ta nghĩ mãi. Ông giữ đồng hồ nhớ được hai chữ của một bài hát cũ. Con gái ông nhớ thêm ba chữ. Chữ nào cũng mẻ một góc, như miếng bánh bị ai cắn dở.', 'It rains and rains, and they think and think. The clock keeper remembers two words of an old song. His daughter knows three more. And each of them has a piece missing, like a cake that somebody has bitten.') }))),
   rb_ink: darkTest(mend({ who: 'tripitaka', words: ['天气', '下雨', '非常', '有些'], trace: true, hide: true, next: 'rb_tell', get only() { return { 雨: PARTS.雨, 非: PARTS.非, ...gaps({ 气: [2, 3], 有: [2, 3, 4, 5] }) }; },
     holes: [{ hz: '天气', at: 1, caption: V('thời tiết', 'weather'), line: '天气' }, { hz: '下雨', at: 1, caption: V('mưa rơi', 'to rain'), line: '下雨' }, { hz: '非常', at: 0, caption: V('vô cùng', 'extremely'), line: '非常' }, { hz: '有些', at: 0, caption: V('một số', 'some'), line: '有些' }],
