@@ -1,6 +1,6 @@
 // Stage 10, The Child With No Name (design/stage-10-plan.md), played in the single-file build. It goes on from the end of Stage 9, on the same meadow.
 import { expect, test } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -90,13 +90,4 @@ test('the two days after, the gate asks for every new word of a chapter, in ways
   expect(p.errors).toEqual([]);
 });
 
-for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [step, who] of [['na_intro', 'child'], ['na_blank', 'child'], ['nb_look', 'eater'], ['nc_intro', 'child'], ['nc_intro', 'eater'], ['nc_greet', 'eater'], ['nc_too', 'eater'], ['nc_ming', 'child'], ['nc_ask', 'child'], ['nc_ask', 'eater'], ['nc_none', 'eater'], ['nc_name', 'eater'], ['nc_friend', 'eater'], ['nc_home', 'child'], ['nc_home', 'eater']] as const) test(`the ${who} is in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const at = ((await p.state()).place as unknown as Record<'child' | 'eater', { x: number; y: number; clear: boolean } | null>)[who];
-  expect(at).not.toBeNull();
-  expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
-  expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
-  expect(at!.clear, 'nobody stands in front').toBe(true);
-});
+checkSight([['na_intro', 'child'], ['na_blank', 'child'], ['nb_look', 'eater'], ['nc_intro', 'child'], ['nc_intro', 'eater'], ['nc_greet', 'eater'], ['nc_too', 'eater'], ['nc_ming', 'child'], ['nc_ask', 'child'], ['nc_ask', 'eater'], ['nc_none', 'eater'], ['nc_name', 'eater'], ['nc_friend', 'eater'], ['nc_home', 'child'], ['nc_home', 'eater']]);

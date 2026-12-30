@@ -1,6 +1,6 @@
 // Stage 12, The Costume Shop (design/stage-12-plan.md), played in the single-file build. It goes on from the end of Stage 11, on the same place.
 import { expect, test } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -112,13 +112,4 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
 });
 
 const SIGHT = [['sa_intro', 'eater'], ['sa_intro', 'mother'], ['sa_intro', 'child'], ['sa_door', 'tailor'], ['sa_dress', 'eater'], ['sa_tooth', 'eater'], ['sa_tooth', 'tailor'], ['sa_tooth', 'child'], ['sb_intro', 'eater'], ['sb_intro', 'tailor'], ['sb_point', 'eater'], ['sb_point', 'child'], ['sb_ask', 'eater'], ['sb_fit', 'eater'], ['sb_window', 'eater'], ['sc_intro', 'eater'], ['sc_intro', 'tailor'], ['sc_price', 'tailor'], ['sc_lady', 'eater'], ['sc_give', 'eater'], ['sc_not', 'eater'], ['sc_not', 'tailor'], ['sc_say', 'eater'], ['sc_mine', 'eater'], ['sc_collar', 'eater'], ['sc_end', 'eater']] as const;
-for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [step, who] of SIGHT) test(`the ${who} is in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number; clear: boolean } | null>)[who];
-  expect(at).not.toBeNull();
-  expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
-  expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
-  expect(at!.clear, 'nobody stands in front').toBe(true);
-});
+checkSight(SIGHT);

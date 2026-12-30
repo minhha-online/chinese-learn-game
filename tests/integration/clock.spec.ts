@@ -1,6 +1,6 @@
 // Stage 16, The broken clock (design/stage-16-plan.md), played in the single-file build, on the place of the stages before it.
 import { expect, test, type Page } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, tallFont, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -108,22 +108,4 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 const SIGHT = [['ka_intro', 'eater'], ['ka_intro', 'child'], ['ka_up', 'keeper'], ['ka_up', 'eater'], ['ka_up', 'child'], ['ka_lead', 'keeper'], ['ka_say', 'keeper'], ['ka_end', 'keeper'], ['ka_end', 'eater'], ['kb_intro', 'keeper'], ['kb_intro', 'child'], ['kb_intro', 'eater'], ['kb_wake', 'keeper'], ['kb_say', 'eater'], ['kb_ask', 'keeper'], ['kb_note', 'eater'], ['kb_note', 'child'], ['kb_end', 'keeper'], ['kb_end', 'eater'], ['kc_intro', 'keeper'], ['kc_intro', 'eater'], ['kc_note', 'eater'], ['kc_hear', 'keeper'], ['kc_say', 'eater'], ['kc_still', 'keeper'], ['kc_when', 'keeper'], ['kc_when', 'eater'], ['kc_have', 'keeper'], ['kc_run', 'keeper'], ['kc_run', 'eater'], ['kc_run', 'child'], ['kc_ring', 'keeper'], ['kc_ring', 'eater'], ['kc_ring', 'child'], ['kc_end', 'keeper'], ['kc_end', 'eater']] as const;
-for (const [name, viewport] of SCREENS) for (const [step, who] of SIGHT) test(`the ${who} is in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number; clear: boolean } | null>)[who];
-  expect(at).not.toBeNull();
-  expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
-  expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
-  expect(at!.clear, 'nobody stands in front').toBe(true);
-});
-
-/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest; tallFont makes it as tall as on GitHub's machines. */
-for (const [step, who] of SIGHT.filter(([s]) => /_(intro|up|note|still|when|run|ring)$/.test(s))) test(`a beginner's longer text leaves the ${who} in plain sight at ${step} on a phone`, async ({ page }) => {
-  await page.setViewportSize(SCREENS[1][1]);
-  const p = await visit(page, 'picnic-beginner', { step });
-  await tallFont(page); await p.wait(140);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number } | null>)[who]!;
-  expect(at.y).toBeLessThan(await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top) - 12);
-});
+checkSight(SIGHT);

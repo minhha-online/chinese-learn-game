@@ -10,8 +10,9 @@ No job belongs to one AI. Take any unclaimed work in `STATUS.md`, and write your
 | Chinese data | `assets/data/chinese/` and `STATUS.md` only |
 
 - Commit and push directly to `main`. No pull request or manual merge needed.
-- This includes every stage: put stage work on `main`, never leave it on another branch. If your tool starts you on its own branch, push your commits to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
-- **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (`npm run build:single`, then `npx playwright test <file>`). On your own computer, that means your own stage's test file and `tests/integration/story.spec.ts`, which checks the way from one stage to the next; **Test game** on `main` runs all the rest. Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. Never skip a test.
+- A new stage is the one exception while it is being built: keep it on its own branch until it is ready to connect ("Many stages at the same time" below). Then push it to `main`; never leave a finished stage on a branch.
+- If your tool starts you on its own branch, push all other work to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
+- **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (after that same `npm run build`, `npx playwright test <file>`; the checks play `dist/` and refuse an old one). On your own computer, that means your own stage's test file and `tests/integration/story.spec.ts`, which checks the way from one stage to the next; **Test game** on `main` runs all the rest. Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. A push that changes only documents starts no **Test game**. Never skip a test.
 - The person's standing approval to commit, for every AI (2026-12-30): "I always approve you can do, don't need to wait for my approve", and then: "I mean approved here is commit". Commit without waiting for them to approve it. The testing rule above still applies.
 - Pull the latest `main` before you start and again before you push. Never force-push.
 - Found a problem in files outside the job you claimed? Tell the person, or claim that job too. Never edit what another AI has claimed.
@@ -26,8 +27,22 @@ The person's rule, for every AI:
 - Always connect every stage to the others in the main game, even a stage that starts a whole new adventure. The end of a stage leads on to the next, and the story says why.
 - A player starting from the beginning must be able to reach every stage by playing, on the one normal save. Never leave a stage that opens only by a hidden address.
 - From the end of a stage the player can go on, or rest in the village and carry on another day.
-- Stages can be built side by side, but link them into the story one at a time, in order: pull `main`, link yours after the last stage there, run the story test, push.
+- Stages can be built side by side, but link them into the story one at a time, in order (next section).
 - Add each new stage to `tests/integration/story.spec.ts`, which plays the story from one stage to the next.
+- Who has to be seen in each scene goes into `checkSight([...])` (`tests/integration/meadow.ts`): it opens each scene once, for everybody in it, on a desktop and a phone. Don't write a copy of it for one stage.
+- The game brings its own fonts (`src/fonts.ts`), so text is as tall here as on GitHub and on a player's phone. Text painted on a sign uses its `FONT`. Never set room aside for another machine's font.
+
+## Many stages at the same time
+
+Build side by side, connect one at a time:
+
+1. **Claim** the stage in `STATUS.md` on `main`, and name your branch in the row.
+2. **Build and test** on that branch, and push the branch so the work is not lost. Change files that other stages share (such as `src/main.ts`, `data/stages/stages.json`, `src/play/cards.ts`) as little as possible.
+3. **Wait your turn:** connect only when the stage before yours is on `main` and the newest finished **Test game** there passes. While you wait, change nothing on `main` for this stage except its `STATUS.md` row.
+4. **Connect:** pull `main` into your branch, link your stage after the last one, run the tests listed above and the story test, then push to `main`.
+5. **Stay** until **Test game** passes with your stage in it. If it fails, fix it; the next stage waits.
+
+On one computer, give each AI its own copy of the project folder, so they don't overwrite each other's work.
 
 ## Status page (every AI)
 
@@ -38,7 +53,7 @@ The person's rule, for every AI:
 3. **Finish:** push the work, then update the row, what is left, and one line under "Latest". Remove rows that are finished from "Going on now".
 4. **`on main` means proven:** the tests pass on `main` and a player reaches it by playing from the start. Write what you did not check.
 5. **Approved** is the person's word only. Never fill it in for them.
-6. **Old claims:** a claim with no new commit for a day may be dead. Ask the person before you take it.
+6. **Old claims:** a claim with no new commit for a day, on `main` or on its branch, may be dead, unless its row says it is waiting its turn. Ask the person before you take it.
 7. **Requests to another AI:** open a GitHub issue and link it in the row.
 
 A push that changes a stage (`src/stages/`, `data/stages/`) without `STATUS.md` fails the check **Check status**.

@@ -2,6 +2,8 @@ name: Check data
 
 on:
   push:
+    # Other branches are checked when they reach main, so one commit is not checked twice.
+    branches: [main, 'data/**']
   pull_request:
 
 permissions:

@@ -5,6 +5,8 @@ import type { Plugin } from 'vite';
 const CARRIED = [
   ['three.js (MIT)', 'node_modules/three/LICENSE'],
   ['Stroke shapes: Make Me a Hanzi / hanzi-writer-data, from Arphic fonts (Arphic Public License)', 'node_modules/hanzi-writer-data/ARPHICPL.TXT'],
+  ['Noto Sans (SIL Open Font License 1.1)', 'assets/fonts/noto-sans-LICENSE.txt'],
+  ['Noto Serif (SIL Open Font License 1.1)', 'assets/fonts/noto-serif-LICENSE.txt'],
 ];
 
 /** The licence texts of everything from others that ships in a build. */

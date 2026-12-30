@@ -1,6 +1,6 @@
 // Stage 11, Lost at the Festival (design/stage-11-plan.md), played in the single-file build. It goes on from the end of Stage 10, on the same place.
 import { expect, test, type Page } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -103,13 +103,4 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
 });
 
 const SIGHT = [['la_intro', 'child'], ['la_intro', 'eater'], ['la_dunno', 'child'], ['la_mama', 'mother'], ['la_name', 'mother'], ['lb_sit', 'child'], ['lb_found', 'child'], ['lb_home', 'child'], ['lc_intro', 'child'], ['lc_out', 'child'], ['lc_out', 'mother'], ['lc_say', 'mother'], ['lc_say', 'child'], ['lc_hug', 'child'], ['lc_hug', 'mother'], ['lc_sorry', 'eater'], ['lc_fine', 'eater'], ['lc_fine', 'mother'], ['lc_thanks', 'mother'], ['lc_end', 'eater']] as const;
-for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [step, who] of SIGHT) test(`the ${who} is in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number; clear: boolean } | null>)[who];
-  expect(at).not.toBeNull();
-  expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
-  expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
-  expect(at!.clear, 'nobody stands in front').toBe(true);
-});
+checkSight(SIGHT);

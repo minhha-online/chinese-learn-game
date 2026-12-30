@@ -1,6 +1,7 @@
-// A player for the checks: opens the single-file build at a web address, walks by the hook and writes with a real pointer.
+// A player for the checks: opens the website build (dist/) at a web address, walks by the hook and writes with a real pointer.
 import { expect, type Page } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { extname, join } from 'node:path';
 
 /** What the boss reports: the shake and the held breath, and the movements that are going on. */
 export interface Feeling { shake: number; still: number; reel: number; shrink: number | null; out: number | null }
@@ -15,6 +16,21 @@ export const KEY = 'stolen-words';
 /** The address the checks open; route() answers it with the build. From disk (file://) Chrome can hand a page an old
  *  copy of its own localStorage when it is read as the page opens, which players online never meet. */
 const HOME = 'http://game.test/';
+const TYPES: Record<string, string> = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg', '.txt': 'text/plain' };
+const newest = (path: string): number => { const s = statSync(path); return s.isDirectory() ? Math.max(0, ...readdirSync(path).map(f => newest(join(path, f)))) : s.mtimeMs; };
+/** The checks play dist/, the build players get online: a page of a few MB, where the single file is close to 50. An old build would check an old game. */
+const fresh = (() => {
+  let known: boolean | undefined;
+  return (): boolean => known ??= existsSync('dist/index.html') && statSync('dist/index.html').mtimeMs >= Math.max(...['src', 'data', 'index.html', 'assets/data', 'assets/fonts'].map(newest));
+})();
+/** Answers the address of the checks with the build. */
+export async function serve(page: Page): Promise<void> {
+  expect(fresh(), 'dist/ is missing or older than the game: npm run build').toBe(true);
+  await page.route(`${HOME}**`, r => {
+    const { pathname } = new URL(r.request().url()), file = join('dist', pathname === '/' ? 'index.html' : decodeURIComponent(pathname));
+    return existsSync(file) ? r.fulfill({ contentType: TYPES[extname(file)], body: readFileSync(file) }) : r.fulfill({ status: 404 });
+  });
+}
 const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians;
 
 export class Player {
@@ -26,8 +42,10 @@ export class Player {
     page.on('pageerror', e => this.errors.push(e.message));
     page.on('console', m => { if (m.type() === 'error') this.errors.push(m.text()); });
   }
-  async open(query: string): Promise<void> {
-    await this.page.route(`${HOME}**`, r => r.fulfill({ contentType: 'text/html', body: readFileSync('dist-single/index.html', 'utf8') }));
+  /** without: files that never arrive. */
+  async open(query: string, o: { without?: string } = {}): Promise<void> {
+    await serve(this.page);
+    if (o.without) await this.page.route(o.without, r => r.abort());
     await this.page.goto(`${HOME}?manual=1&seed=7&${query}`);
     await expect.poll(() => this.page.evaluate(() => typeof window.game?.step)).toBe('function');
   }

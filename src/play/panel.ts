@@ -72,7 +72,7 @@ export function paintPanel(): void {
   $('bLang').textContent = save.lang === 'vi' ? 'VI | en' : 'vi | EN';
   $('bMute').textContent = T(muted ? V('Bật tiếng', 'Sound on') : V('Tắt tiếng', 'Mute'));
   if (!inPlay) {
-    $('title').querySelector('h1')!.innerHTML = `${svg('西')}${svg('游')}<br>${T(V('Những chữ bị đánh cắp', 'The Stolen Words'))}`;
+    $('title').querySelector('h1')!.innerHTML = `${svg('西')}${svg('游')}<span style="display:block">${T(V('Những chữ bị đánh cắp', 'The Stolen Words'))}</span>`;
     $('bStart').textContent = T(start); $('bStart').hidden = false;
     $('how').textContent = T(V('Chạm nơi muốn đến, hoặc dùng WASD / phím mũi tên  ·  Kéo để xoay góc nhìn', 'Tap where to go, or use WASD / arrow keys  ·  Drag to turn the view'));
     return;

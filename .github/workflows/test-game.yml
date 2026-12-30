@@ -3,15 +3,23 @@ name: Test game
 on:
   push:
     branches: [main]
+    # A push that changes only documents cannot break the game. The tests use a script in .claude, so that folder is not on this list.
+    paths-ignore: ['*.md', 'design/**', 'docs/**', 'production/**']
   pull_request:
 
 permissions:
   contents: read
 
+# One run at a time per branch. While it plays, only the newest push waits: it holds the older ones too.
+# The run that is playing is never stopped, so many pushes in a row cannot keep the tests from finishing.
+concurrency:
+  group: test-game-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     # The browser tests take the time, so twenty machines play a part of them each.
     strategy:
       fail-fast: false

@@ -1,3 +1,4 @@
+import { FONT } from '../fonts';
 import * as THREE from 'three';
 import { HZ } from '../content/content';
 import type { Loose } from '../game/types';
@@ -259,7 +260,6 @@ function skyDome() { return new THREE.Mesh(new THREE.SphereGeometry(110, 24, 16)
 // ---- Boards, doors and what stands in the village square ------------------------------------------------
 /** What a board shows. missing: strokes of a one-character text that are bitten off. */
 export interface BoardText { hz?: string; caption?: string; missing?: number[] }
-const FONT = '"Be Vietnam Pro","Segoe UI","Helvetica Neue",Roboto,"Noto Sans","DejaVu Sans",sans-serif';
 function drawBoard(c: CanvasRenderingContext2D, w: number, h: number, b: BoardText): void {
   c.fillStyle = '#e9bd62'; c.fillRect(0, 0, w, h); c.strokeStyle = '#8a4a1c'; c.lineWidth = 12; c.strokeRect(12, 12, w - 24, h - 24);
   const hz = [...(b.hz ?? '')], tall = b.caption ? .6 : 1;
@@ -267,7 +267,7 @@ function drawBoard(c: CanvasRenderingContext2D, w: number, h: number, b: BoardTe
     const size = Math.min(h * (b.caption ? .56 : .82), (w - 60) / hz.length), y = h * (b.caption ? .34 : .5);
     hz.forEach((ch, i) => {
       const x = w / 2 + (i - (hz.length - 1) / 2) * size;
-      if (HZ[ch]) paintHanzi(c, ch, x, y, size, '#5a1020', b.missing); else { c.fillStyle = '#5a1020'; c.font = `700 ${size * .8}px sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(ch, x, y); }
+      if (HZ[ch]) paintHanzi(c, ch, x, y, size, '#5a1020', b.missing); else { c.fillStyle = '#5a1020'; c.font = `700 ${size * .8}px ${FONT}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(ch, x, y); }
     });
   }
   if (b.caption) {
