@@ -589,6 +589,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 38: the four drops of 熊; the tree 木 of 树 */ 熊: [10, 11, 12, 13], 树: [0, 1, 2, 3],
   /* Stage 43: the fire 火 of 烧; 退 of 腿; 却 of 脚; the mouth 口 of 嘴; 而 of 需 */ 烧: [0, 1, 2, 3], 腿: [4, 5, 6, 7, 8, 9, 10, 11, 12], 脚: [4, 5, 6, 7, 8, 9, 10], 嘴: [0, 1, 2], 需: [8, 9, 10, 11, 12, 13],
   /* Stage 49: 舟 of 船; 争 of 静; 贯 of 惯; 禺 of 遇 */ 船: [0, 1, 2, 3, 4, 5], 静: [8, 9, 10, 11, 12, 13], 惯: [3, 4, 5, 6, 7, 8, 9, 10], 遇: [0, 1, 2, 3, 4, 5, 6, 7, 8],
+  /* Stage 53: 日 on top of 最; the heart 心 of 愿 */ 最: [0, 1, 2, 3], 愿: [10, 11, 12, 13],
   /* Stage 51: 卯 of 聊; the right side of 解 */ 聊: [6, 7, 8, 9, 10], 解: [7, 8, 9, 10, 11, 12],
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };

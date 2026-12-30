@@ -40,7 +40,7 @@ const alone = (what: Thing, size = 1.1) => (): void => { clearCloth(); show(what
 /** Something to find out by trying, with no word at stake: only the right thing at the right time goes on, and every other answers in its own way. */
 interface Trial { id: string; x: number; z?: number; /** How high its arrow hangs. */ y?: number; button: Both; /** Is this what helps now? */ right: () => boolean; act: () => Both | null }
 const tryOut = (o: { next: string; line: string; name: Both; label: Both; say: Both; after: Both; lay: () => void; start: () => void; /** Where Wukong stands at first, so that he hides nothing. */ from?: number; trials: Trial[] }): Step => ({
-  who: 'villager', name: () => o.name, label: o.label, next: o.next, max: 4, apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }), line: lineOf(o.line), say: o.say, after: o.after,
+  who: 'villager', name: () => o.name, label: o.label, next: o.next, clauses: true, max: 4, apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }), line: lineOf(o.line), say: o.say, after: o.after,
   enter: () => { place(o.from ?? -1.6, 5.2); q.look = 0; o.start(); clearCloth(); o.lay(); },
   go: () => o.trials.map((t): Target => ({ x: t.x, z: t.z ?? 1.4, reach: .95, y: t.y ?? 3.6, id: t.id, button: t.button, poor: !t.right(), act: () => {
     const good = t.right(), told = t.act();
@@ -105,7 +105,7 @@ const placesStep = (): Step => tryOut({
   next: 'l3s53a_teach2', line: 'l3s53_places', name: LIN, label: V('Ai muốn đứng ở đâu?', 'Who would like to be where?'),
   say: V('Mỗi người có một ý. Đọc điều ước trên bong bóng, rồi đưa người ấy tới đúng chỗ. Không muốn vào ảnh cũng không sao!', 'Everybody has a wish of their own. Read it in the bubble, and lead them to the right place. Not to be in the picture is fine, too!'),
   after: V('Ai cũng ở đúng chỗ mình muốn, kể cả bạn. Đứng trong hay ngoài khung, vẫn là một nhóm!', 'Everybody is where they want to be, and so are you. In the frame or out of it, you all belong together!'),
-  start: () => { placed = 0; delete save.at[PLACE]; }, from: 3.9,
+  start: () => { placed = 0; delete save.at[PLACE]; }, from: 4.35,
   lay: () => {
     show('gwframe', 0, -4.6, .85); if (placed < 4) show(WISHES[placed], 0, -3.3, 1.25); show('gwspot', -2.6, .1, .8); show('gwlamp', -.87, .1, .8); show('gwcamera', .87, .1, .8); show('gwask', 2.6, .1, .75);
     if (placed) lin(-2.5, -3.4, { r: .1, mood: 'cheer' }); else lin(-4.5, -1.3, { r: .5, mood: 'wave' });
@@ -288,7 +288,7 @@ const timerStep = (): Step => tryOut({
   next: 'l3s53b_teach2', line: 'l3s53_everyone', name: LIN, label: V('Đặt máy ảnh xuống', 'Put the camera down'),
   say: V('Vé có ghi 桌, nhưng thiếu mất đuôi, nên cái bàn chỉ là hình vẽ tí hon! Trả lại chữ thiếu, đặt máy lên bàn, rồi để đồng hồ hẹn giờ bấm máy.', 'The ticket says 桌, but its ending is gone, and so the table is only a tiny drawing! Give it back, put the camera on the table, and let the timer press the button.'),
   after: V('Tích, tắc, tích, tắc... Máy tự bấm được! Không ai phải đứng ngoài nữa, và chỗ trống bên cạnh An đã có chủ.', 'Tick, tock, tick, tock... It can do it by itself! Nobody has to stay out any more, and the empty place beside An is taken.'),
-  start: () => { laid = 0; delete save.at[TIMER]; }, from: 3.9,
+  start: () => { laid = 0; delete save.at[TIMER]; }, from: 4.35,
   lay: () => { show((['gwdrawn', 'gwopen', 'gwset', 'gwticking'] as const)[laid], 0, -2.9, .95); show('gwhold', -2.6, .1, .82); show(laid < 2 ? 'gwcamera' : 'gwspot', -.87, .1, .8); show('gwsuffix', .87, .1, .85); show('gwknob', 2.6, .1, .8); lin(-4.5, -1.3, { r: .5, mood: laid === 3 ? 'cheer' : '' }); it(4.5, -1.3, { r: -.5, mood: laid === 3 ? 'cheer' : 'sad' }); },
   trials: [
     { id: 'hold', x: -2.9, z: 1.9, y: 2.6, button: V('Nhờ ai đó cầm máy', 'Ask somebody to hold it'), right: () => false, act: () => laid ? V('Bàn đã mở ra rồi, sao lại bắt ai đó đứng ngoài? Lần này ai cũng được vào.', 'The table is there: why should anybody stay out? This time everybody gets in.') : V('Ai cầm máy thì người đó lại vắng mặt trong ảnh, y như cô Lâm hôm sinh nhật!', 'Whoever holds it will be missing again, just like Lin at the birthday!') },
@@ -452,7 +452,7 @@ const secondStep = (): Step => tryOut({
   next: 'l3s53c_pig', line: 'l3s53_together', name: LIN, label: V('Một giây sau', 'One second after'),
   say: V('Tách! Tấm đầu tiên chụp rồi. Rửa ra xem thử, để máy chạy thêm một giây, rồi gọi mọi người quay sang nhau. Đừng vội tắt máy!', 'Click! The first one is taken. Have a look at it, let the camera run for one more second, and then call to everybody. Don’t switch it off too soon!'),
   after: V('Không ai tạo dáng nữa, ai cũng quay sang nhau mà cười. Tấm thứ hai mới là tấm thật!', 'Nobody poses any more: they turn to one another and laugh. The second picture is the real one!'),
-  start: () => { shots = 0; delete save.at[SECOND]; }, from: 3.9,
+  start: () => { shots = 0; delete save.at[SECOND]; }, from: 4.35,
   lay: () => { show((['gwblank', 'gwstiff', 'gwsecond', 'gwwarm'] as const)[shots], 0, -2.9, 1); show('gwoff', -2.6, .1, .85); show('gwreel', -.87, .1, .85); show('gwcall', .87, .1, .82); show('gwtray', 2.6, .1, .85); lin(-4.5, -1.3, { r: .5, mood: shots === 3 ? 'cheer' : '' }); it(4.5, -1.3, { r: -.5, mood: shots === 3 ? 'cheer' : shots ? 'sad' : 'wave' }); },
   trials: [
     { id: 'off', x: -2.9, z: 1.9, y: 2.4, button: V('Tắt máy', 'Switch it off'), right: () => false, act: () => shots ? V('Cô Lâm giữ tay bạn lại: “Khoan! Chuyện hay nhất luôn xảy ra sau tiếng tách.”', 'Lin holds your hand back: “Wait! The best part always comes just after the click.”') : V('Đã xem tấm nào đâu mà tắt? Trong khay có một tấm đang hiện ra kìa.', 'You have not even seen the first one! It is just coming up in the tray.') },

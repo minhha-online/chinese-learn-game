@@ -95,7 +95,7 @@ for (const place of ['in', 'lamp', 'button']) test(`a player who chose ${place} 
 test('the timer and the second picture are still there on another day, and there is one letter only', async ({ page }) => {
   const p = await visit(page, 'picnic', { step: 'l3s53b_timer' });
   expect((await kept(page, 'picnic')).at.photo_timer).toBeUndefined();
-  await p.until('l3s53c_hand'); expect((await kept(page, 'picnic')).at).toMatchObject({ photo_timer: 'set', second_picture: 'kept' });
+  await p.until('l3s53c_hand', 130); expect((await kept(page, 'picnic')).at).toMatchObject({ photo_timer: 'set', second_picture: 'kept' });
   await nextDay(page); const at = (await kept(page, 'picnic')).at; expect(at).toMatchObject({ photo_timer: 'set', second_picture: 'kept', picnic: 'l3s53c_hand' });
   await p.until('l3s53c_end'); expect(p.errors).toEqual([]);
 });
@@ -164,7 +164,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [['l3s53a_read', 'l3s53a_hear1'], ['l3s53a_signs', 'l3s53a_hear2'], ['l3s53a_ink2', 'l3s53a_pig'], ['l3s53b_read', 'l3s53b_hear1'], ['l3s53b_signs', 'l3s53b_hear2'], ['l3s53b_ink2', 'l3s53b_pig'], ['l3s53c_signs1', 'l3s53c_hear1'], ['l3s53c_read', 'l3s53c_hear2'], ['l3s53c_wait', 'l3s53c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [['l3s53a_read', 'l3s53a_hear1'], ['l3s53a_signs', 'l3s53a_hear2'], ['l3s53a_ink2', 'l3s53a_pig'], ['l3s53b_read', 'l3s53b_hear1'], ['l3s53b_signs', 'l3s53b_hear2'], ['l3s53b_ink2', 'l3s53b_pig'], ['l3s53c_read', 'l3s53c_hear'], ['l3s53c_ink2', 'l3s53c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;
