@@ -568,7 +568,7 @@ const THREE: Record<string, Step> = {
   }))),
   zc_guest: road(3, halves(tell({
     who: 'villager', name: () => ALL, line: () => 'om_hbd', next: 'zc_photo', watch: ROOM,
-    enter: () => { show('omtable', -1.3, -3.4, .95); show('omguest', 1.6, -3.3, 1.05); granny(-1.7, -4.7, { r: .1, mood: 'cheer' }); it(2.9, -1.9, { r: -.5, mood: 'cheer' }); place(4.9, .7); sfx.win(); },
+    enter: () => { show('omtable', -1.3, -3.4, .95); show('omguest', 1.6, -3.3, 1.05); granny(-2.7, -4.3, { r: .3, mood: 'cheer' }); it(2.9, -1.9, { r: -.5, mood: 'cheer' }); place(4.9, .7); sfx.win(); },
     text: () => V('Là chính chiếc xe! Bọn trẻ vẽ nó bằng giấy, nhỏ vừa đúng một chỗ ngồi. Bà mở nắp tô mì: sợi mì dài bằng cả con đường. Chúc mừng sinh nhật!', 'It is the bus itself! The children drew it on paper, just small enough for a seat at the table. Grandma lifts the lid: a noodle as long as the road. Happy birthday!'),
   }))),
   zc_photo: road(3, halves(tell({
@@ -578,7 +578,7 @@ const THREE: Record<string, Step> = {
   }))),
   zc_candles: road(3, halves(tell({
     who: 'villager', name: () => BUS, line: () => 'om_here', next: () => save.at.onemore_help ? 'zc_again' : 'zc_end', watch: ROOM,
-    enter: () => { show('omtableout', -1.3, -3.4, .95); show('omguest', 1.6, -3.3, 1.05); granny(-1.7, -4.7, { r: .1, mood: 'cheer' }); it(2.9, -1.9, { r: -.5, mood: 'cheer' }); place(4.9, .7); sfx.win(); },
+    enter: () => { show('omtableout', -1.3, -3.4, .95); show('omguest', 1.6, -3.3, 1.05); granny(-2.7, -4.3, { r: .3, mood: 'cheer' }); it(2.9, -1.9, { r: -.5, mood: 'cheer' }); place(4.9, .7); sfx.win(); },
     text: () => V('Chiếc xe không có miệng, nên nó thổi nến bằng CỬA: phụt! Tắt hết, bay luôn cả mũ Bát Giới. Tối đó nó không chạy đi đâu cả. Nó đợi mọi người ăn xong.', 'A bus has no mouth, so it blows out the candles with its DOORS: whoosh! Out they go, and Pigsy’s hat as well. That night it drives nowhere. It waits until everyone has eaten.'),
   }))),
   zc_again: waitInk('zc_end',
