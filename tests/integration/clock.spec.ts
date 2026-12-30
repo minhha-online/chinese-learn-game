@@ -11,9 +11,9 @@ const CHAPTERS: Chapter[] = [
 ];
 CHAPTERS.forEach(checkChapter);
 
-test('one chapter of Stage 16 leads on to the next, to the end, and then it can be played again', async ({ page }) => {
-  const p = await visit(page, 'picnic', { step: 'ka_intro' });
-  await p.until('kb_intro', 60); await p.until('kc_intro', 60); await p.until('kc_end', 60);
+test('Stage 15 leads on to Stage 16, and one chapter to the next, to the end, and then it can be played again', async ({ page }) => {
+  const p = await visit(page, 'picnic', { step: 'dc_end' });
+  await p.until('ka_intro', 3); await p.until('kb_intro', 60); await p.until('kc_intro', 60); await p.until('kc_end', 60);
   const s = await kept(page, 'picnic');
   expect(s.at).toMatchObject({ picnic: 'kc_end' });
   for (const c of CHAPTERS) for (const w of c.words) expect(s.words[IDS[w]], w).toMatchObject({ due: s.day + 1, escaped: false });

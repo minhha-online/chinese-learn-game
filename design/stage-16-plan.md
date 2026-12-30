@@ -1,11 +1,11 @@
 # Stage 16, The Broken Clock: plan and notes
 
-It will go straight on from the end of Stage 15, as soon as that is on `main`. The title and the 15 words come from the plan of ten stages (`design/stage-9-plan.md`). The story below was written in this session.
+It goes straight on from the end of Stage 15 (`design/stage-15-plan.md`, step `dc_end`), where the dragon's last sneeze stops the big clock of the village. The title and the 15 words come from the plan of ten stages (`design/stage-9-plan.md`). The story below was written in this session.
 
 ## The idea
 
 The clock of the tower stands at midnight, and the village lives by it: whoever wakes up by day looks at the tower, reads midnight and sleeps on. The player climbs the ninety-nine steps to mend the clock and finds nothing broken.
-A folded note is stuck between two wheels. The Word-Eater would once have swallowed it. Now it opens it and reads, until it comes to a word it does not know: 我……来. At the end of chapter 3 it can read all of it: 我星期天来。 The child of the clock keeper wrote it long ago, and never came. The keeper stopped the clock himself, a minute before Monday: 现在还是星期天。 As long as the hand does not move, nobody is late.
+A folded note is stuck between two wheels. The Word-Eater would once have swallowed it. Now it opens it and reads, until it comes to a word it does not know: 我……来. At the end of chapter 3 it can read all of it: 我星期天来。 The child of the clock keeper wrote it long ago, and never came. The dragon had nothing to do with it: its sneeze held the clock up for a while, and gave the keeper an idea. At midnight, before it could turn Monday, he stopped it himself: 现在还是星期天。 As long as the hand does not move, nobody is late.
 It is the Word-Eater who understands him, because it once swallowed 明天 and shut a whole village in one day (Stage 6): 没有明天，他什么时候来？ Nobody tells him to get over it. They tell him 我们有时间, and stay while he starts the clock. Then the telephone rings.
 
 What the words are for is what happens: 零点 is where the hands stand; 还 is his whole trouble, 还是星期天; 什么时候 is what he does not dare to ask; 时间 is what he is given. 三点 and 三个小时 are the two ways to speak of time, a point and a stretch, and the stage keeps coming back to them.
@@ -83,9 +83,8 @@ As in Stages 9 to 13 (`src/game/skill.ts`), fitted anew at the start of each cha
 
 ## In the one story
 
-- Stages 14 and 15 are being built by other sessions. Until they are on `main`, no step of the story leads here, and none may: a link from Stage 13 would let the player skip two stages.
-- To connect it: give the last step of Stage 15 `next: 'ka_intro'`, and add `['ka_intro', 'ka_end'], ['kb_intro', 'kb_end'], ['kc_intro', 'kc_end']` to `CHAPTERS` in `tests/integration/story.spec.ts`. Then read `ka_intro` against the end of Stage 15: it begins on the lane at dusk, with the player, 小明 and the Word-Eater.
-- The three chapters lead on to each other already, each begins and ends with “Nghỉ, về làng”, and `tests/integration/clock.spec.ts` plays them.
+- `dc_end`, the end of Stage 15, leads on to `ka_intro`, also for a player whose save already waits there. The village blames the dragon, and the end of chapter 1 clears its name.
+- Each chapter begins and ends with “Nghỉ, về làng”. `tests/integration/story.spec.ts` plays the three chapters on the normal save.
 - After `kc_end` the story waits. Stage 17 begins where `kc_end` gets its `next`.
 
 ## Not checked
@@ -93,4 +92,4 @@ As in Stages 9 to 13 (`src/game/skill.ts`), fitted anew at the start of each cha
 - The voice clips were compared with the written tones by a tool, not listened to by a person. The same goes for the feel on a real phone.
 - The 15 new Hán Việt readings and the Vietnamese lines were not read by a second person.
 - With a person: how long and how hard a chapter is, and whether the keeper's reason moves anybody.
-- The trial page is 15.4 MB of the 16 MB it may have. The next stage does not fit any more: the trial has to leave out the stages the person has already seen.
+- The trial page (`npm run build:trial`) is 18.1 MB with Stages 15 and 16, more than the 16 MiB a published page may have. To share it again it has to leave out stages the person has seen. The game itself has no such limit.

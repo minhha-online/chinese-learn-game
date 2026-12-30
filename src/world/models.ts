@@ -150,7 +150,7 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'doctor', long: 1, wide: .31, shape: gown, coat: 0xf8f4ea, legs: C.cream, cuff: 0x2f9a76, sleeve: 0xf8f4ea, skin: 0xf6cfa4, belt: [0x2f9a76, .29, .86], mood: .04 });
     M(h, ball(.37, 22), 0x3a2230, 0, .36, -.08); M(h, ball(.16, 14), 0x3a2230, 0, .22, -.44); M(h, tube(.3, .35, .2, 22), 0xffffff, 0, .62, -.02); M(h, box(.2, .06, .03), 0x2f9a76, 0, .63, .33); M(h, box(.06, .18, .03), 0x2f9a76, 0, .63, .33);
     for (const s of [-1, 1]) { M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(b, wire('tubes' + s, [[s * .16, 1.16, .1], [s * .17, 1, .27], [0, .72, .36]], .022), 0x3a4a5a); } M(b, ball(.06, 12), C.gold, 0, .68, .38, 0, 0, 0, [1, 1, .5]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
-    } },
+  } },
   /** The keeper of the clock tower (Stage 16): a leather apron, a big grey moustache, and a watchmaker's lens pushed up on the bald head. */
   keeper: { size: 1.02, make() {
     const { g, b, h } = person({ id: 'keeper', wide: .36, shape: slim, coat: 0x7a3f4a, legs: 0x3a3f5c, cuff: 0xe6c9a0, skin: 0xf0c49a, belt: [C.dark, .29, .84], brow: 0xd9d6e0, mood: -.2 });

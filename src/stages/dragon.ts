@@ -307,7 +307,7 @@ const THREE: Record<string, Step> = {
     go: () => MINE.map((m, i): Target => ({ x: (i - 1) * 3.1, z: .7, reach: 1.25, y: 3.8, id: m.id, button: V('Đây là câu của tôi', 'This is my answer'), act: () => { mine = m; solved(lineOf(m.line)); } })),
     get after() { return mine.back; },
   }),
-  dc_end: field({ who: 'wukong', read: true, apart: true, watch: () => FAR, card: () => wonCard(REST, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('da_intro') }], enter: () => { all(); place(4.6, -.4); tomorrow(...REST); sfx.win(); cough(1.2); },
-    say: V('Rồng bay lên, và... HẮT XÌ! Cái hắt hơi cuối cùng thổi thẳng vào chiếc đồng hồ lớn của làng. Tích, tắc, tích... rồi im bặt. Hẹn bạn lần sau. Giờ thì 休息一下 nhé!', 'The dragon takes to the air, and... ATCHOO! Its very last sneeze goes straight into the big village clock. Tick, tock, tick... and then nothing. Until next time. And now, 休息一下!') }),
+  dc_end: field({ who: 'wukong', read: true, apart: true, next: 'ka_intro', watch: () => FAR, card: () => wonCard(REST, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('da_intro') }], enter: () => { all(); place(4.6, -.4); tomorrow(...REST); sfx.win(); cough(1.2); },
+    say: V('HẮT XÌ! Cái hắt hơi cuối cùng của rồng thổi thẳng vào đồng hồ lớn của làng. Tích, tắc, tích... rồi im bặt. Lên tháp xem sao!', 'ATCHOO! The dragon’s very last sneeze goes straight into the big village clock. Tick, tock, tick... and then nothing. Up the tower, and let us see!') }),
 };
 for (const [steps, from] of [[ONE, 'da_intro'], [TWO, 'db_intro'], [THREE, 'dc_intro']] as const) onMeadow(steps, from, V('Con rồng bị ốm', 'The Sick Dragon'));
