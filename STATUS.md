@@ -84,6 +84,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
 | Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
+| Faster **Test game**: share the tests evenly over the 20 machines (`tests/integration/share.ts`) | Claude, 2026-12-30 | doing | Being built; the person asked for it |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 
 ## Waiting for the person
