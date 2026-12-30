@@ -109,6 +109,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 17 now names the player ("Bạn"), not the old man, after the answer to the daughter; a test guards it.
 - 2026-12-30, Claude: Stage 29 is built and tested on its branch, with its voice clips, and waits to connect after Stage 28.
 - 2026-12-30, Claude: claimed Stage 41.
 - 2026-12-30, Claude: Stage 22 is on `main` after Stage 21 (`ic_end -> ya_intro`), with 95 new voice clips; every test passed there.
@@ -118,4 +119,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 28 is built and tested on its branch, with 68 new voice clips and a ticket book that counts the 198 words of Land 2, and waits to connect after Stage 27.
 - 2026-12-30, Claude: Stage 26 is built and tested on its branch, with 95 new voice clips, and waits to connect after Stage 25.
 - 2026-12-30, Claude: claimed Stage 37.
-- 2026-12-30, Claude: claimed Stage 36.
