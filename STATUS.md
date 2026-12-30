@@ -29,7 +29,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 42, The other winner | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-lndyxd-stage-42` ([plan](design/stage-42-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 41, whose `l3s41c_end` must lead on to `l3s42a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 43, The visitor's toothbrush | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-43` ([plan](design/stage-43-plan.md)): its own 167 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 42. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 44, A laugh behind the lens | doing | Claude, 2026-12-30 | On branch `claude/nice-cerf-fu30i5` ([plan](design/stage-44-plan.md)). Being built there; connects after Stage 43 |
-| Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Being built there; connects after Stage 44 |
+| Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Built and tested there: its own browser tests, those of Stage 29, the picnic, journey, class photo and font tests, the story test, the unit tests and both builds pass. Waiting its turn: connects after Stage 44, whose last step must lead on to `l3s45a_intro`; add its three chapters to the story test then, and link `l3s45c_end` to `l3s46a_intro` when Stage 46 connects. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 46, Everyone was there | doing | Claude, 2026-12-30 | Built and tested on branch `claude/quirky-lamport-merm6e` ([plan](design/stage-46-plan.md)): its own 166 browser tests, those of Stage 29, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 45, whose last step must lead on to `l3s46a_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 47, The name on the list | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-47` ([plan](design/stage-47-plan.md)). Being built there; connects after Stage 46 |
 | Stage 48, The guest nobody announced | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-0mlsdc` ([plan](design/stage-48-plan.md)): 161 browser tests, the unit tests and the story test pass there. Waiting its turn: connects after Stage 47, whose last step must lead on to `l3s48a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
@@ -120,6 +120,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 45 is built and tested on its branch, with 100 new voice lines, and waits to connect after Stage 44.
 - 2026-12-30, Claude: Stage 52 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 51. The handover board no longer reports names as clashing when a later stage was built on top of an earlier one.
 - 2026-12-30, Claude: Stage 24 is on `main` after Stage 23 (`xc_end -> qa_intro`), with 20 new words; every test passed there.
 - 2026-12-30, Claude: Stage 48 is built and tested on its branch, with 97 new voice clips, and waits to connect after Stage 47.
@@ -129,4 +130,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 23 is on `main` after Stage 22 (`yc_end -> xa_intro`), with 20 new words; every test passed there.
 - 2026-12-30, Claude: claimed Stage 53.
 - 2026-12-30, Claude: Stage 38 is built and all its tests pass; it waits for Stage 37.
-- 2026-12-30, Claude: Stage 41 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 40.
