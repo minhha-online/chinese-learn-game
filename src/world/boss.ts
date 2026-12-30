@@ -35,12 +35,18 @@ function bigHead(): { root: THREE.Group; top: THREE.Group; jaw: THREE.Group; pup
   return { root, top, jaw, pupils };
 }
 /** What is left of it when the words are out: as small as a cat, all mouth and eyes. */
-function little(): { root: THREE.Group; j: Loose } {
+export function little(): { root: THREE.Group; j: Loose } {
   const root = live(new THREE.Group()), b = live(G(root)); M(b, ball(.55, 22), HIDE, 0, .62, 0, 0, 0, 0, [1.1, 1, 1]); M(b, ball(.36, 16), 0x7a5aa8, 0, .5, .28, 0, 0, 0, [1.05, .8, .85]);
   for (const s of [-1, 1]) { M(b, cone(.13, .36, 7), DEEP, s * .32, 1.2, -.02, 0, 0, -s * .4); M(b, ball(.17, 14), EYE, s * .22, .88, .42); M(b, ball(.075, 10), C.ink, s * .21, .87, .56, 0, 0, 0, [.8, 1.3, .6]); M(b, ball(.14, 10), DEEP, s * .28, .1, .14, 0, 0, 0, [1, .7, 1.4]); M(b, ball(.07, 8), 0xf39ab4, s * .42, .68, .4, 0, 0, 0, [1, .6, .5]); }
   const mouth = live(G(b, 0, .62, .54)); M(mouth, ball(.13, 12), C.ink, 0, 0, 0, 0, 0, 0, [1.5, .7, .4]); for (const s of [-1, 1]) M(mouth, cone(.035, .09, 5), C.cream, s * .1, .03, .04, Math.PI); pack(mouth);
   const arms = [-1, 1].map(s => { const a = live(G(b, s * .52, .62, .1)); M(a, ball(.11, 10), HIDE, s * .06, -.14, .06, 0, 0, 0, [1, 1.7, 1]); return pack(a); }); pack(b);
   return { root, j: { b, mouth, arms } };
+}
+
+/** Moves the small one to its mood. */
+export function feelLittle(j: Loose, mood: '' | 'sad' | 'half' | 'cheer' | 'talk', t: number): void {
+  j.b.rotation.x = mood === 'sad' || mood === 'half' ? .16 : 0; j.b.scale.y = 1 + Math.sin(t * 2.6) * .02; j.mouth.scale.y = mood === 'talk' ? .8 + Math.abs(Math.sin(t * 11)) * 1.4 : mood === 'cheer' ? 1.6 : 1;
+  j.arms.forEach((a: Loose, i: number) => { a.rotation.z = mood === 'cheer' ? (i ? 1 : -1) * 2.2 : mood === 'half' && i ? 1.35 : 0; });
 }
 
 export interface HallPlace { root: THREE.Group; solids: number[][]; bounds: { x: number; z: number; r: number }; draw: (h: Hall, t: number) => void }
@@ -93,7 +99,7 @@ function build(): HallPlace {
         small.root.visible = false; head.root.visible = true; head.root.position.set(l.x * e + Math.sin(sh * 17) * 1.3 * wild, wild * 1.6, -12.2 + (l.z + 12.2) * e); head.root.scale.set(s * size * (1 + Math.sin(sh * 40) * .1 * wild), size * (1 - Math.sin(sh * 40) * .1 * wild), s * size); head.root.rotation.set(0, l.r * e, Math.sin(sh * 21) * .35 * wild);
       } else head.root.rotation.z = 0;
       const land = squash(sh === null || scenery.gentle ? 1 : (sh - 1) / .5); small.root.scale.set(land.wide, land.tall, land.wide);
-      if (l) { const hop = l.mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0; small.root.position.set(l.x, (l.y ?? 0) + hop, l.z); small.root.rotation.y = l.r; small.j.b.rotation.x = l.mood === 'sad' || l.mood === 'half' ? .16 : 0; small.j.b.scale.y = 1 + Math.sin(t * 2.6) * .02; small.j.mouth.scale.y = l.mood === 'talk' ? .8 + Math.abs(Math.sin(t * 11)) * 1.4 : l.mood === 'cheer' ? 1.6 : 1; small.j.arms.forEach((a: Loose, i: number) => { a.rotation.z = l.mood === 'cheer' ? (i ? 1 : -1) * 2.2 : l.mood === 'half' && i ? 1.35 : 0; }); }
+      if (l) { const hop = l.mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0; small.root.position.set(l.x, (l.y ?? 0) + hop, l.z); small.root.rotation.y = l.r; feelLittle(small.j, l.mood, t); }
       for (const w of ['pigsy', 'tripitaka', 'sandy'] as Who[]) cast[w].visible = !scenery.gone.includes(w);
     },
   };

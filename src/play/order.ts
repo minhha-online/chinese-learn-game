@@ -9,7 +9,7 @@ import { V, nextRound, paint, q, rng, solved, type Step, type Target } from './p
 
 /** slots: the boards to choose from, one row after the other. want: the order that is needed. line: the whole order as it is said.
  *  does: what Pigsy does with any order, right or wrong. gag: what the game says of a wrong one. */
-export interface Errand { slots: string[][]; want: string[]; line: string; say: Both; does: (got: string[], right: boolean) => void; gag: (got: string[]) => Both; said?: Both }
+export interface Errand { slots: string[][]; want: string[]; line: string; say: Both; does: (got: string[], right: boolean) => void; gag: (got: string[]) => Both; said?: Both; /** The word a wrong board of each row is about, when a board holds more than that word. */ about?: string[] }
 /** Seconds an order is watched before the next one. */
 const SHOW = 3;
 
@@ -30,7 +30,7 @@ export function order(c: Craft, o: { who: Step['who']; words: string[]; rounds: 
       if (r === o.rounds.length - 1) { solved(e.line); return; }
       still = true; nextRound(e.said ?? V('Hắn làm đúng y như bạn nói! Lệnh tiếp theo.', 'He did just what you said! Next order.')); say(e.line); q.t = -SHOW; c.later(SHOW, () => { r++; again(); });
     } };
-    return { ...at, words: o.whole ? [...e.want.filter((w, i) => now[i] !== w), ...o.words.includes(e.line) ? [e.line] : []] : slips(now, e.want), no: e.gag(now), act: () => { got = now; still = true; obey(false); c.later(SHOW, again); } };
+    return { ...at, words: o.whole ? [...(e.about ?? e.want).filter((_, i) => now[i] !== e.want[i]), ...o.words.includes(e.line) ? [e.line] : []] : slips(now, e.want), no: e.gag(now), act: () => { got = now; still = true; obey(false); c.later(SHOW, again); } };
   };
   return {
     who: o.who, kind: 'T6', words: o.words, next: o.next, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 2.3, pitch: .2, d: 12 }),

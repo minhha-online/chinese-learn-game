@@ -1,0 +1,16 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { holds } from '../../src/game/holds';
+import type { Word } from '../../src/game/words';
+
+const hsk1 = readdirSync('assets/data/chinese').filter(f => f.startsWith('words_hsk1_')).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi);
+
+describe('words that could both be true', () => {
+  it('never stand against each other, whichever is asked for', () => {
+    for (const [a, b] of [['孩子', '小朋友'], ['小朋友', '朋友'], ['我们', '大家'], ['他们', '她们'], ['它们', '他们'], ['们', '你们'], ['你', '朋友'], ['苹果', '水果'], ['少', '一点儿']]) { expect(holds(a, b), a + b).toBe(true); expect(holds(b, a), b + a).toBe(true); }
+  });
+  it('are few: every word keeps many others to be asked against', () => {
+    for (const w of hsk1) expect(hsk1.filter(x => holds(w, x)).length, w).toBeLessThanOrEqual(7);
+    expect(holds('孩子', '名字')).toBe(false); expect(holds('我', '我们')).toBe(false); expect(holds('很', '很')).toBe(false);
+  });
+});

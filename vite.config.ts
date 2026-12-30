@@ -2,7 +2,7 @@
 // npm run build:single -> dist-single/index.html: one file with everything
 //                         inlined, which every check opens from disk
 // npm run build:trial  -> dist-trial/index.html: the same, small enough to share as a page:
-//                         it opens the picnic of Stage 9 and leaves out the other stages' voices
+//                         it opens the picnic of Stage 9, which leads on to Stage 10, and leaves out the other stages' voices
 // Vitest reads the test block; Playwright has its own config.
 import { defineConfig } from 'vitest/config';
 import { viteSingleFile } from 'vite-plugin-singlefile';

@@ -21,6 +21,7 @@ import { enterBoss, onLeaveBoss } from './stages/boss';
 import './stages/ending';
 import { enterPicnic, samplePlayer } from './stages/picnic';
 import './stages/feast';
+import './stages/name';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';

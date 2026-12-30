@@ -1,6 +1,6 @@
 // What the checks of Stage 9 share: opening the meadow as one of its players, and looking at what was kept and said.
-import { expect, type Page } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+import { expect, test, type Page } from '@playwright/test';
+import { readFileSync, readdirSync } from 'node:fs';
 import { KEY, Player, type State } from './player';
 
 /** The player's own words, and every made-up player. */
@@ -24,3 +24,112 @@ export const clear = (page: Page): Promise<boolean> => page.evaluate(() => {
   const b = (e: Element): number => e.getBoundingClientRect().bottom;
   return b(s) <= document.getElementById('panel')!.getBoundingClientRect().top && b(grid) <= b(s);
 });
+
+/** Reads the panel as text: characters are drawn, so their names stand in for them. */
+export const panel = (page: Page): Promise<string> => page.locator('#say').evaluate(e => { const c = e.cloneNode(true) as HTMLElement; c.querySelectorAll('svg').forEach(s => s.replaceWith(s.getAttribute('aria-label') ?? '')); return c.textContent ?? ''; });
+
+/** The id of every HSK 1 word. */
+export const IDS: Record<string, string> = Object.fromEntries(readdirSync('assets/data/chinese').filter(f => f.startsWith('words_hsk1_')).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as { id: string; hanzi: string }[]).map(w => [w.hanzi, w.id]));
+/** A chapter on the meadow. serve: steps where guests ask for things by ear. lies: the other steps for the ear. tap: what is tried with taps on a phone.
+ *  order: a part of the line with two wishes, which only the strong player hears. wrong: the fewest mistakes there are to make. */
+export interface Chapter { n: string; first: string; last: string; words: string[]; steps: string[]; serve: string[]; lies: string[]; tap: string[]; order?: string; wrong: number }
+
+/** The checks every chapter must pass, for every kind of player. */
+export function checkChapter(c: Chapter): void {
+  for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const who of ['picnic-beginner', 'picnic-strong']) {
+    test(`${who} can finish ${c.n} (${name})`, async ({ page }) => {
+      await page.setViewportSize(viewport);
+      const p = await visit(page, who, { step: c.first, query: '' });
+      let seen = '';
+      for (let i = 0; i < 90; i++) {
+        const s = await p.state(), n = `${who}-${name}-${s.quest}`;
+        if (s.quest !== seen) { seen = s.quest; await p.wait(100); await p.shot(n); expect(await clear(page), s.quest).toBe(true); }
+        if (s.quest === c.last) break;
+        await p.answer({ done: async quest => { await p.wait(110); await p.shot(`${n}-done`); expect(await clear(page), `${quest}: the card hides the panel`).toBe(true); } });
+      }
+      expect((await p.state()).quest).toBe(c.last);
+      expect((await spoken(page)).filter(e => e.startsWith('novoice'))).toEqual([]);
+      expect(p.errors).toEqual([]);
+    });
+  }
+
+  for (const who of WHO) test(`${who}: ${c.n}, without a slip, asks in many ways, and its words are due tomorrow`, async ({ page }) => {
+    const p = await visit(page, who, { step: c.first });
+    await p.until(c.last, 90);
+    const s = await kept(page, who), kinds = p.kinds.map(k => k.split(':')[1]);
+    expect(kinds.every((k, i) => k !== kinds[i - 1]), kinds.join()).toBe(true);
+    expect(p.strays).toEqual([]);
+    for (const w of c.words) expect(s.words[IDS[w]], w).toMatchObject({ met: true, due: s.day + 1, escaped: false });
+    if (c.order) expect((await spoken(page)).some(e => e.includes(c.order!)), 'two wishes at once').toBe(who === 'picnic-strong');
+    expect(p.errors).toEqual([]);
+  });
+
+  for (const who of ['picnic', 'picnic-strong', 'picnic-reader']) test(`${who}: every mistake in ${c.n} is answered, and it can still be finished`, async ({ page }) => {
+    const p = await visit(page, who, { step: c.first, query: who === 'picnic' ? '' : 'render=cheap' }), tried = new Set<string>();
+    for (let i = 0; i < 320; i++) {
+      const s = await p.state();
+      if (s.quest === c.last) break;
+      expect(s.stray, s.quest).toEqual([]);
+      // Pigsy's boards: what was put together so far, as every round has the same ones. Anything else: what was heard, so each round is tried.
+      const heard = s.kind === 'T6' ? await panel(page) : (await spoken(page)).at(-1), key = (id: string): string => `${s.quest} ${heard} ${s.targets.map(t => t.id).sort()} ${id}`, wrong = s.solved ? -1 : s.targets.findIndex(t => !t.right && !tried.has(key(t.id)));
+      if (wrong < 0) { await p.answer(); continue; }
+      tried.add(key(s.targets[wrong].id));
+      const id = s.targets[wrong].id;
+      await p.walkTo(wrong);
+      const now = await p.state();
+      expect(now).toMatchObject({ quest: s.quest, solved: false });
+      if (now.miss > s.miss) await expect(page.locator('#msg')).not.toBeEmpty();
+      if (who === 'picnic' && now.miss > s.miss) { await p.wait(50); await p.shot(`wrong-${s.quest}-${tried.size}-${id}`); }
+      await p.wait(200);
+    }
+    expect((await p.state()).quest).toBe(c.last);
+    expect(tried.size).toBeGreaterThanOrEqual(c.wrong);
+    const s = await kept(page, who);
+    for (const w of c.words) expect(s.words[IDS[w]], w).toMatchObject({ met: true, due: s.day + 1 });
+    expect(p.errors).toEqual([]);
+  });
+
+  for (const step of c.steps) test(`a reload at ${step} goes on from there`, async ({ page }) => {
+    const p = await visit(page, 'picnic-nopen', { step });
+    await p.until(c.last, 90);
+    expect(p.errors).toEqual([]);
+  });
+
+  test(`English shows no Vietnamese in ${c.n}`, async ({ page }) => {
+    const vi = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i, found: string[] = [];
+    const p = await visit(page, 'picnic-nopen', { step: c.first, query: 'render=cheap&lang=en' });
+    const look = async (): Promise<void> => { const text = await page.locator('body').innerText(); if (vi.test(text)) found.push(text); };
+    for (let i = 0; i < 90 && (await p.state()).quest !== c.last; i++) { await look(); await p.answer({ done: async () => { await p.wait(110); await look(); } }); }
+    await look();
+    expect((await p.state()).quest).toBe(c.last);
+    expect(found).toEqual([]);
+  });
+
+  test(`${c.n} can be played without sound`, async ({ page }) => {
+    const p = await visit(page, 'picnic', { step: c.first });
+    await p.key('KeyM', 5);
+    for (let i = 0; i < 90 && (await p.state()).quest !== c.last; i++) {
+      const s = await p.state();
+      if (c.serve.includes(s.quest) && !s.solved && !s.targets.length) await p.key('KeyG', 10);
+      if (c.lies.includes(s.quest) && !s.targets.length) await p.key('KeyM', 5);
+      await p.answer();
+    }
+    expect((await p.state()).quest).toBe(c.last);
+    expect((await kept(page, 'picnic')).skills.listen.length).toBeLessThanOrEqual(1);
+  });
+
+  test.describe('with taps only, on a phone', () => {
+    test.use({ viewport: { width: 390, height: 780 }, hasTouch: true, isMobile: true });
+    for (const step of c.tap) test(`${step} can be answered`, async ({ page }) => {
+      const p = await visit(page, 'picnic-strong', { step, at: { picnic_ear: 'ok' } });
+      await p.wait(90);
+      for (let i = 0; i < 120 && !(await p.state()).solved; i++) {
+        const right = async (): Promise<{ x: number; y: number } | null | undefined> => (await p.state()).targets.find(o => o.right)?.at, there = (o: { x: number; y: number }): boolean => o.x > 5 && o.x < 385 && o.y > 60 && o.y < 620;
+        let t = await right(); if (t && !there(t)) { await p.wait(90); t = await right(); } // the camera is still on its way to a wider row
+        if (t) { expect(there(t), JSON.stringify(t)).toBe(true); await page.touchscreen.tap(t.x, t.y); }
+        await p.wait(45);
+      }
+      expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
+    });
+  });
+}

@@ -43,14 +43,14 @@ const BUN = 0xfff4e2, SHELL = 0xe8b98a;
 function animal(make: (g: THREE.Group, head: THREE.Group, tail: THREE.Group) => void, head: number[], tail: number[]): THREE.Group {
   const g = new THREE.Group(), h = G(g, ...head as [number, number, number]) as THREE.Group, t = G(g, ...tail as [number, number, number]) as THREE.Group; make(g, h, t); g.userData = { head: h, tail: t }; bake(g); return live(g);
 }
-const cat = (): THREE.Group => animal((g, h, t) => {
+export const cat = (): THREE.Group => animal((g, h, t) => {
   const FUR = 0xf0a040, DARK = 0xc9702a;
   M(g, ball(.3, 18), FUR, 0, .3, -.06, 0, 0, 0, [.92, 1.1, 1.05]); M(g, ball(.2, 14), C.cream, 0, .3, .13, 0, 0, 0, [.8, 1.1, .7]); for (const s of [-1, 1]) { M(g, pill(.07, .2), FUR, s * .11, .17, .2); M(g, ball(.085, 10), C.cream, s * .11, .06, .25, 0, 0, 0, [1, .7, 1.2]); M(g, ball(.15, 12), FUR, s * .22, .16, -.02); }
   M(h, ball(.27, 20), FUR, 0, 0, 0, 0, 0, 0, [1.08, .95, .92]); for (const s of [-1, 1]) { M(h, cone(.11, .24, 4), FUR, s * .17, .25, 0, 0, .6, -s * .25); M(h, cone(.06, .15, 4), 0xf7a6a0, s * .17, .24, .045, 0, .6, -s * .25); M(h, ball(.055, 12), 0x3fae5a, s * .105, .04, .225, 0, 0, 0, [1, 1.2, .5]); M(h, ball(.03, 8), C.ink, s * .105, .04, .25, 0, 0, 0, [.6, 1.5, .5]); M(h, ball(.075, 10), C.cream, s * .055, -.08, .215, 0, 0, 0, [1, .75, .8]); for (const y of [-.06, -.1]) M(h, box(.22, .012, .012), C.cream, s * .2, y, .22, 0, 0, s * (y + .08) * 6); }
   M(h, ball(.03, 8), 0xe0707a, 0, -.035, .27); for (const x of [-.08, 0, .08]) M(h, box(.035, .13, .02), DARK, x, .2, .17, -.6); for (const y of [.35, .48]) M(g, ring(.29, .025, 18), DARK, 0, y, -.07, Math.PI / 2);
   M(t, wire('cattail', [[0, 0, 0], [.18, .02, -.12], [.34, .16, -.05], [.36, .4, .02], [.28, .5, .04]], .06), FUR); M(t, ball(.075, 10), DARK, .27, .51, .04);
 }, [0, .78, .08], [0, .1, -.28]);
-const dog = (): THREE.Group => animal((g, h, t) => {
+export const dog = (): THREE.Group => animal((g, h, t) => {
   const FUR = 0xb87a4a, PALE = 0xfbe8c8;
   M(g, ball(.38, 18), FUR, 0, .42, -.1, 0, 0, 0, [.9, 1.12, 1]); M(g, ball(.25, 14), PALE, 0, .46, .13, 0, 0, 0, [.85, 1.15, .7]); for (const s of [-1, 1]) { M(g, pill(.09, .34), FUR, s * .15, .26, .24); M(g, ball(.11, 10), PALE, s * .15, .07, .3, 0, 0, 0, [1, .7, 1.3]); M(g, ball(.19, 12), FUR, s * .28, .2, -.05); }
   M(h, ball(.31, 20), FUR, 0, 0, 0, 0, 0, 0, [1, .95, .95]); M(h, ball(.18, 14), PALE, 0, -.09, .25, 0, 0, 0, [1, .75, 1.05]); M(h, ball(.065, 10), C.ink, 0, -.01, .43); M(h, ball(.06, 10), 0xf07a80, .02, -.21, .33, 0, 0, 0, [.8, 1.5, .5]);

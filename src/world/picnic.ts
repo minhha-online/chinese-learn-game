@@ -3,20 +3,25 @@
 import * as THREE from 'three';
 import { makeRng } from '../game/math';
 import type { Loose } from '../game/types';
-import { type Kin, C, G, M, bake, ball, box, bucket, bunStall, canvasTex, cone, geo, hanziGeo, kin, lanternOn, many, mat, pill, ring, teaTable, tube } from './models';
+import { type Kin, C, G, M, bake, ball, box, bucket, bunStall, canvasTex, cone, geo, hanziGeo, kin, lanternOn, many, mat, pill, ring, teaTable, tube, house, paintHanzi } from './models';
+import { feelLittle, little } from './boss';
+import { cat, dog } from './egg';
 import { KINS, feel, type Mood } from './house';
 import { addPlace, cast, world } from './scene';
 
 export type Drink = 'tea' | 'milk' | 'water';
-/** drink: what is in the hands. foam: milk above the lip. bite: an apple in the hands. bowl: a bowl of food. */
-export interface Guest { x: number; z: number; r?: number; mood?: Mood; drink?: Drink; foam?: boolean; bite?: boolean; bowl?: boolean }
-type Who = 'villager' | 'pigsy' | Kin;
+/** drink: what is in the hands. foam: milk above the lip. bite: an apple in the hands. bowl: a bowl of food. full: the Word-Eater keeps its mouth shut over something. sit: legs crossed on the cloth. */
+export interface Guest { x: number; z: number; r?: number; mood?: Mood; drink?: Drink; foam?: boolean; bite?: boolean; bowl?: boolean; full?: boolean; sit?: boolean }
+/** eater: the Word-Eater, as small as a cat since the end of Land 1. */
+type Who = 'villager' | 'pigsy' | 'eater' | Kin;
 /** Who stands where; whoever is not named is not there. Pigsy goes with the friends when he is not named. */
 export const guests: Partial<Record<Who, Guest>> = {};
 /** ricelow, two: only a little. ricehigh, heap: far too much. pot: a wok over a fire. */
 export type Food = 'rice' | 'bread' | 'noodles' | 'dumplings' | 'dish' | 'ricelow' | 'ricehigh' | 'two' | 'heap' | 'pot';
+/** A lantern with a name on it; a + behind the name adds how it is said, and without a name the paper is bitten. */
+export type Lamp = `lamp${string}`;
 /** A number tells several of one kind apart. */
-export type Thing = Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
+export type Thing = Lamp | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
 /** What stands where. open: a hamper with its lid up. crown: the cow is a guest now. */
 export const spread = new Map<Thing, { x: number; z: number; y?: number; r?: number; open?: boolean; crown?: boolean; size?: number }>();
 /** The lantern at the end: the word on it, and how far it has risen, 0 to 1. The hour is as in setSky. */
@@ -50,7 +55,8 @@ function cow(): THREE.Group {
 }
 const table = (g: THREE.Group): void => { M(g, tube(.62, .62, .1, 22), C.wood, 0, .7, 0); M(g, tube(.1, .28, .7, 12), C.dark, 0, .35, 0); };
 const MADE: Record<string, () => THREE.Group> = {
-  tea: teaTable, buns: bunStall, cow, hamper,
+  tea: teaTable, buns: bunStall, cow, hamper, cat, dog,
+  home() { const g = new THREE.Group(), h = house(0xf3dcb0); h.scale.setScalar(.42); g.add(h); return g; },
   spill() { const g = new THREE.Group(); for (const [x, z] of [[-1.1, .1], [-.75, .75], [-.3, .35], [.35, .8], [.7, .2], [1.15, .65], [.1, 1.2]]) apple(g, x, .19, z); return g; },
   water() { const g = new THREE.Group(); table(g); const b = bucket(); b.position.y = .75; g.add(b); return g; },
   milk() { const g = new THREE.Group(); table(g); M(g, tube(.2, .3, .5, 18), 0xe8eef6, -.12, 1, 0); M(g, tube(.24, .2, .16, 18), 0xe8eef6, -.12, 1.3, 0); M(g, tube(.21, .21, .03, 18), MILK, -.12, 1.38, 0); M(g, ring(.17, .035, 16), C.blue, -.44, 1.08, 0); M(g, tube(.13, .1, .24, 14), 0xe8eef6, .34, .87, .15); M(g, tube(.11, .11, .02, 14), MILK, .34, .99, .15); return g; },
@@ -69,11 +75,24 @@ Object.assign(MADE, {
   dish() { const g = new THREE.Group(); table(g); M(g, tube(.6, .42, .08, 26), 0xe8eef6, 0, .8, 0); for (let i = 0; i < 11; i++) { const a = i * 2.4, r = i / 11 * .42; M(g, ball(.17, 10), [0x5fa85a, 0x86c46a, 0x3f8a4a][i % 3], Math.sin(a) * r, .96 + (1 - r) * .16, Math.cos(a) * r, a, a, 0, [1.3, .4, .8]); } for (const [x, z] of [[.2, .2], [-.24, .06], [.05, -.22]]) M(g, ball(.08, 10), C.verm, x, 1.12, z); return g; },
   pot() { const g = new THREE.Group(); for (let i = 0; i < 7; i++) { const a = i * .9; M(g, ball(.2, 8), 0x8d8aa6, Math.sin(a) * .55, .14, Math.cos(a) * .55); } for (const [x, z, h] of [[0, 0, .5], [.2, .1, .38], [-.2, .06, .4]]) M(g, cone(.14, h, 7), mat(0xff8a2a, { glow: .8 }), x, .3, z); M(g, tube(.72, .4, .34, 24), C.ink, 0, .72, 0); M(g, tube(.64, .64, .03, 24), 0xc98a3a, 0, .88, 0); for (const x of [-.8, .8]) M(g, ring(.12, .035, 14), C.ink, x, .84, 0); return g; },
 });
+const SAID: Record<string, string> = { 小月: 'Xiǎoyuè', 小雪: 'Xiǎoxuě', 小雨: 'Xiǎoyǔ', 小天: 'Xiǎotiān' };
+/** A lantern on a stand, with a sheet of paper for the name. */
+function nameLamp(text: string): THREE.Group {
+  const g = new THREE.Group(), name = text.replace('+', ''), py = text.endsWith('+') ? SAID[name] : '';
+  M(g, tube(.4, .5, .12, 18), C.wood, 0, .06, 0); M(g, tube(.06, .08, .9, 8), C.verm, 0, .5, 0); M(g, ball(.62, 20), mat(0xff5a34, { glow: .75 }), 0, 1.4, 0, 0, 0, 0, [1.1, .95, .8]); for (const y of [.83, 1.97]) M(g, tube(.3, .3, .12, 16), C.gold, 0, y, 0);
+  const map = canvasTex(384, 256, c => {
+    c.fillStyle = '#fff4d2'; c.fillRect(0, 0, 384, 256); c.strokeStyle = '#c9a34e'; c.lineWidth = 12; c.strokeRect(6, 6, 372, 244);
+    [...name].forEach((ch, i, l) => paintHanzi(c, ch, 192 + (i - (l.length - 1) / 2) * 160, py ? 104 : 128, py ? 148 : 168, '#5a1020'));
+    if (py) { c.fillStyle = '#5a1020'; c.font = '600 46px sans-serif'; c.textAlign = 'center'; c.fillText(py, 192, 224); }
+    if (!name) { c.fillStyle = '#7a1c20'; for (const [x, y, r] of [[384, 40, 62], [384, 118, 58], [340, 0, 56], [262, 0, 34]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); } }
+  });
+  live(M(g, geo('nametag', () => new THREE.PlaneGeometry(1.38, .92)), mat(0xffffff, { k: 'tag' + text, map }), 0, 1.4, .56)); return g;
+}
 const made = new Map<Thing, THREE.Group>();
 /** The model of a thing, made at the first call. */
 function model(k: Thing): THREE.Group {
   let g = made.get(k);
-  if (!g) { const what = k.replace(/\d/, ''); g = MADE[what](); if (what !== 'cow' && what !== 'hamper') pack(g); g.visible = false; world.add(g); made.set(k, g); }
+  if (!g) { const what = k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : MADE[what](); if (!['cow', 'hamper', 'cat', 'dog'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
   return g;
 }
 
@@ -103,6 +122,7 @@ function build(): PicnicPlace {
   const cups = Object.fromEntries((Object.keys(POUR) as Drink[]).map(k => { const g = live(new THREE.Group()); M(g, tube(.17, .11, .22, 14), C.cream, 0, 0, 0); M(g, tube(.15, .15, .02, 14), POUR[k], 0, .11, 0); root.add(pack(g)); return [k, g]; })) as unknown as Record<Drink, THREE.Group>;
   const bite = live(new THREE.Group()); apple(bite, 0, 0, 0, .24); root.add(pack(bite));
   const bowl = live(new THREE.Group()); M(bowl, tube(.22, .12, .2, 18), 0xe8eef6, 0, 0, 0); M(bowl, ball(.19, 14), 0xffffff, 0, .09, 0, 0, 0, 0, [1, .5, 1]); root.add(pack(bowl));
+  const eater = little(); root.add(eater.root);
   const foam = live(new THREE.Group()); M(foam, pill(.075, .26), MILK, 0, 0, 0, 0, 0, Math.PI / 2); root.add(pack(foam));
   const steam = Array.from({ length: 3 }, () => { const p = live(M(root, ball(.075, 8), mat(0xffffff, { glow: .3 }))); p.castShadow = false; return p; });
   const lamp = live(new THREE.Group()); lanternOn(lamp, 0, 0, 0); pack(lamp); lamp.scale.setScalar(3.4); root.add(lamp);
@@ -115,11 +135,18 @@ function build(): PicnicPlace {
     draw: t => {
       for (const o of [...Object.values(cups), ...steam, bite, bowl, foam, lamp, ...words.values()]) o.visible = false;
       for (const [k, f] of family) f.visible = !!guests[k];
+      const e = guests.eater; eater.root.visible = !!e;
+      if (e) {
+        const mood = e.mood === 'cheer' ? 'cheer' : e.mood === 'wave' ? 'talk' : e.mood ? 'sad' : '', r = e.r ?? 0;
+        eater.root.position.set(e.x, mood === 'cheer' ? Math.abs(Math.sin(t * 6)) * .25 : 0, e.z); eater.root.rotation.y = r + (e.full ? Math.sin(t * 5) * .1 : 0); feelLittle(eater.j, mood, t);
+        eater.j.b.scale.x = e.full ? 1.18 : 1; eater.j.mouth.visible = !e.full;
+        const cup = e.drink ? cups[e.drink] : null; if (cup) { cup.visible = true; cup.position.set(e.x + Math.sin(r) * .78, .62, e.z + Math.cos(r) * .78); cup.rotation.y = r; cup.scale.setScalar(1.1); }
+      }
       for (const k of ['villager', 'pigsy', ...KINS] as const) {
         const a = guests[k]; if (k === 'villager') cast[k].visible = !!a; if (!a) continue;
         const f = k === 'villager' || k === 'pigsy' ? cast[k] : someone(k); f.visible = true;
         const r = a.r ?? 0, size = f.scale.x, j: Loose = f.userData.j, out = (d: number, y: number, o: THREE.Object3D): void => { o.visible = true; o.position.set(a.x + Math.sin(r) * d * size, y * size, a.z + Math.cos(r) * d * size); o.rotation.y = r; o.scale.setScalar(Math.max(size, .72)); };
-        f.position.set(a.x, 0, a.z); f.rotation.y = r; feel(f, a.mood ?? '', t);
+        f.position.set(a.x, a.sit ? -.42 * size : 0, a.z); f.rotation.y = r; feel(f, a.mood ?? '', t);
         if (a.drink || a.bite || a.bowl) { j.armL.rotation.set(-1.5, 0, .45); if (!j.staff) j.armR.rotation.set(-1.5, 0, -.45); out(.62, (a.foam ? .92 : 1.12) + Math.sin(t * 2) * .02, a.drink ? cups[a.drink] : a.bowl ? bowl : bite); }
         if (a.drink === 'tea' && a.mood === 'cheer') steam.forEach((p, i) => { const u = (t * .5 + i / 3) % 1; p.visible = true; p.position.set(a.x + Math.sin(r) * .62 * size + Math.sin(t * 2 + i * 2) * .06, (1.35 + u * .8) * size, a.z + Math.cos(r) * .62 * size); p.scale.setScalar(.4 + u * .8); });
         if (a.foam) { f.rotation.y = r + Math.sin(t * 6) * .28; out(.5, 1.36, foam); foam.position.x = a.x + Math.sin(f.rotation.y) * .5 * size; foam.position.z = a.z + Math.cos(f.rotation.y) * .5 * size; foam.rotation.y = f.rotation.y; }
@@ -128,6 +155,7 @@ function build(): PicnicPlace {
       for (const [k, at] of spread) {
         const o = model(k), u = o.userData; o.visible = true; o.position.set(at.x, at.y ?? 0, at.z); o.rotation.y = at.r ?? 0; o.scale.setScalar(at.size ?? 1);
         if (u.lid) u.lid.rotation.x = at.open ? -2.75 : 0;
+        if (u.tail) { u.head.rotation.y = Math.sin(t * .9 + at.x) * .2; u.tail.rotation.y = Math.sin(t * (k === 'dog' ? 11 : 2.2)) * (k === 'dog' ? .5 : .25); }
         if (u.crown) { u.crown.visible = !!at.crown; u.head.rotation.set(Math.sin(t * 1.3) * .08, Math.sin(t * .7) * .25, Math.sin(t * 6) * .02); }
       }
       if (evening.word) { const y = 1.6 + evening.rise * 3.1, sway = Math.sin(t * .9) * .15 * evening.rise, w = written(evening.word); for (const o of [lamp, w]) { o.visible = true; o.position.set(SEAT.x + sway, y, SEAT.z); } w.position.z += .82; }
