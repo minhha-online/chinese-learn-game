@@ -23,6 +23,7 @@ import { enterPicnic, samplePlayer } from './stages/picnic';
 import './stages/feast';
 import './stages/name';
 import './stages/lost';
+import './stages/shop';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';

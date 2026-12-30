@@ -100,7 +100,9 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 /** Pigsy's neighbours, who play his family: mother, father, big and little brother, big and little sister. */
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
-const KIN: Record<Kin | 'mama', { size: number; make: () => THREE.Group }> = {
+/** People of the later stages, who are no part of Pigsy's family. */
+export type Folk = 'mama' | 'tailor';
+const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
     M(h, ball(.37, 22), C.ink, 0, .37, -.08); M(h, ball(.2, 16), C.ink, 0, .78, -.1); M(h, ring(.15, .035), C.gold, 0, .67, -.1, Math.PI / 2); M(h, ball(.06, 10), C.verm, .3, .52, .12);
@@ -131,6 +133,12 @@ const KIN: Record<Kin | 'mama', { size: number; make: () => THREE.Group }> = {
     M(h, ball(.37, 22), 0x4a2a1c, 0, .37, -.08); M(h, ball(.19, 16), 0x4a2a1c, 0, .3, -.44); M(h, ring(.13, .035), C.verm, 0, .33, -.36); M(h, ball(.07, 10), 0xffe6bd, -.27, .56, .13); M(h, ball(.04, 8), C.gold, -.28, .57, .19);
     for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
+  /** The tailor (Stage 12): grey hair, a tape around her neck, and pins on her sleeve. */
+  tailor: { size: .96, make() {
+    const { g, b, h } = person({ id: 'tailor', long: 1, wide: .31, shape: gown, coat: cloth('tailor', '#3f6a58', '#cfe6d2', 'petal', 5, 3), legs: C.cream, cuff: 0xcfe6d2, sleeve: 0x3f6a58, skin: 0xf3cda6, belt: [C.wood, .29, .86], mood: .08 });
+    M(h, ball(.37, 22), 0xc9c6d2, 0, .37, -.08); M(h, ball(.18, 16), 0xc9c6d2, 0, .76, -.12); M(h, tube(.02, .02, .5, 6), C.gold, 0, .78, -.1, 0, 0, 1.2); for (const s of [-1, 1]) { M(h, ring(.1, .013, 18), C.gold, s * .13, .33, .355); M(b, box(.07, .62, .03), 0xffe08a, s * .14, .78, .3, -.12); }
+    M(b, ring(.17, .035, 18), 0xffe08a, 0, 1.12, .02, Math.PI / 2 - .3); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
   mei: { size: .58, make() {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });
     M(h, ball(.37, 22), C.ink, 0, .37, -.08); for (const s of [-1, 1]) { M(h, ball(.18, 14), C.ink, s * .3, .7, -.04); M(h, ring(.13, .04), C.verm, s * .24, .6, -.03, Math.PI / 2, s * .5); M(h, ball(.06, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
@@ -138,7 +146,7 @@ const KIN: Record<Kin | 'mama', { size: number; make: () => THREE.Group }> = {
   } },
 };
 /** One of the family, at their own size: the big ones are older. */
-function kin(name: Kin | 'mama'): THREE.Group { const g = KIN[name].make(); g.userData.phase = 260 + name.charCodeAt(0) * 37; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); bake(g); g.scale.setScalar(KIN[name].size); return g; }
+function kin(name: Kin | Folk): THREE.Group { const g = KIN[name].make(); g.userData.phase = 260 + name.charCodeAt(0) * 37; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); bake(g); g.scale.setScalar(KIN[name].size); return g; }
 /** Build a figure and keep its outline switch from leaking into the scenery. */
 const PHASE = { wukong: 359, pigsy: 452, tripitaka: 559, sandy: 639, villager: 748 }; // so the five never sway in step
 function figure(name: Who): THREE.Group { const g = FIGURES[name](); g.userData.phase = PHASE[name]; outlined = false; g.traverse(o => { if (o.userData.edge) o.castShadow = o.receiveShadow = false; }); return bake(g); }
