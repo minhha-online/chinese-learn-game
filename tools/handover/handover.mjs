@@ -3,12 +3,14 @@
 //   node tools/handover/handover.mjs                    the board
 //   node tools/handover/handover.mjs turn 23            may Stage 23 connect now? Ends with 0 for yes, 1 for not yet, 2 for not known
 //   node tools/handover/handover.mjs wait 23            asks again every 5 minutes, for at most 100, and ends when it may
+//   node tools/handover/handover.mjs connect 23 Claude  marks on main that you connect Stage 23 now, so that nobody else does (or "next" for the stage whose turn it is)
+//                                                       --idle 60: not when its branch had a commit in the last 60 minutes, as its own chat is still there
 //   node tools/handover/handover.mjs claim next Claude  claims the first free stage (or a number) for the branch you are on, and pushes that to main
 import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { board, claim, clashText, clashes, readRuns, readStages, stepsIn, turn } from './rules.mjs';
+import { board, claim, clashText, clashes, lock, readRuns, readStages, stepsIn, turn } from './rules.mjs';
 
 const REPO = 'minhha-online/chinese-learn-game', MAIN = 'refs/remotes/origin/main';
 process.env.TZ = 'UTC'; // for the times that git writes
@@ -67,25 +69,44 @@ function answer(o, n) {
   console.log(`${t.open ? 'Yes, connect now.' : t.open === null ? 'Not known.' : 'Not yet:'} ${t.why}`); return t.open ? 0 : t.open === null ? 2 : 1;
 }
 
-/** Claims a stage on main. A push that is refused means somebody was faster, so it reads main again. */
-function take(which, who, branch) {
-  if (!who) throw new Error('Say who claims it: claim next Claude');
-  if (!branch || ['main', 'HEAD'].includes(branch)) throw new Error('Make the branch for the stage first, or name it: claim next Claude --branch claude/stage-29');
+/** Changes STATUS.md on main. A push that is refused means somebody was faster, so it reads main again. edit: gives the new text and the message, or throws. */
+function write(edit) {
   // The commit is made beside your own files, so nothing you are working on is touched.
   const env = { ...process.env, GIT_INDEX_FILE: join(mkdtempSync(join(tmpdir(), 'claim-')), 'index') };
   const make = (args, input) => execFileSync('git', args, { encoding: 'utf8', env, input }).trim();
   for (let i = 0; i < 5; i++) {
     git('fetch', '-q', 'origin', `+refs/heads/main:${MAIN}`);
-    const old = git('show', `${MAIN}:STATUS.md`), n = which === 'next' ? readStages(old).find(s => s.state === 'todo')?.n : Number(which);
-    if (!n) throw new Error(which === 'next' ? 'No stage is free.' : 'Name a stage by its number, or say next.');
-    const blob = make(['hash-object', '-w', '--stdin'], claim(old, { n, who, branch, date: new Date().toISOString().slice(0, 10) }));
+    const { text, message, done } = edit(git('show', `${MAIN}:STATUS.md`)), blob = make(['hash-object', '-w', '--stdin'], text);
     make(['read-tree', MAIN]); make(['update-index', '--cacheinfo', `100644,${blob},STATUS.md`]);
-    const commit = make(['commit-tree', make(['write-tree']), '-p', MAIN, '-m', `docs: claim Stage ${n} (design/stage-${n}-plan.md)`]);
+    const commit = make(['commit-tree', make(['write-tree']), '-p', MAIN, '-m', message]);
     const push = spawnSync('git', ['push', '-q', 'origin', `${commit}:refs/heads/main`], { encoding: 'utf8' });
-    if (push.status === 0) { console.log(`Stage ${n} is yours, on branch ${branch}. Read design/stage-${n}-plan.md, and pull main into your branch.`); return 0; }
+    if (push.status === 0) { console.log(done); return 0; }
     if (!/fetch first|non-fast-forward|cannot lock ref|failed to update ref/.test(push.stderr)) throw new Error(`The push failed:\n${push.stderr}`);
   }
   throw new Error('Others pushed to main five times in a row. Try again.');
+}
+
+/** Claims a stage. */
+function take(which, who, branch) {
+  if (!who) throw new Error('Say who claims it: claim next Claude');
+  if (!branch || ['main', 'HEAD'].includes(branch)) throw new Error('Make the branch for the stage first, or name it: claim next Claude --branch claude/stage-29');
+  return write(old => {
+    const n = which === 'next' ? readStages(old).find(s => s.state === 'todo')?.n : Number(which);
+    if (!n) throw new Error(which === 'next' ? 'No stage is free.' : 'Name a stage by its number, or say next.');
+    return { text: claim(old, { n, who, branch, date: new Date().toISOString().slice(0, 10) }), message: `docs: claim Stage ${n} (design/stage-${n}-plan.md)`, done: `Stage ${n} is yours, on branch ${branch}. Read design/stage-${n}-plan.md, and pull main into your branch.` };
+  });
+}
+
+/** Marks that a stage is being connected, once it may. */
+function begin(o, which, who, idle) {
+  if (!who) throw new Error('Say who connects it: connect 23 Claude');
+  const t = o.turn, n = which === 'next' ? t.next?.n : Number(which);
+  if (!t.next || t.next.n !== n || !t.open) { console.log(`Not yet: ${t.next && t.next.n !== n ? `Stage ${t.next.n} connects first. ` : ''}${t.why}`); return t.open === null ? 2 : 1; }
+  const quiet = (Date.now() - Date.parse((o.dates.get(n) ?? '').replace(' UTC', 'Z').replace(' ', 'T'))) / 60e3;
+  if (idle && !(quiet >= idle)) { console.log(`Not yet: the branch of Stage ${n} ${o.dates.has(n) ? `had a commit ${Math.round(quiet)} minutes ago, so its own chat may still be there` : 'was not found'}.`); return 1; }
+  const code = write(old => ({ text: lock(old, { n, who, now: new Date() }), message: `docs: connecting Stage ${n} now (design/stage-${n}-plan.md)`, done: `Connect Stage ${n} now, from branch ${t.next.branch}. ${t.why}` }));
+  for (const c of o.clash.filter(c => c.second.n === n)) console.log(`Do this first: ${clashText(c)}`);
+  return code;
 }
 
 const [what = 'board', ...rest] = process.argv.slice(2);
@@ -97,5 +118,8 @@ try {
   } else if (what === 'claim') {
     const at = rest.indexOf('--branch'), branch = at < 0 ? git('rev-parse', '--abbrev-ref', 'HEAD').trim() : rest[at + 1]; if (at >= 0) rest.splice(at, 2);
     process.exitCode = take(rest[0], rest.slice(1).join(' '), branch);
-  } else throw new Error('Use: board, turn <stage>, wait <stage>, claim <stage or next> <your name>');
+  } else if (what === 'connect') {
+    const at = rest.indexOf('--idle'), idle = at < 0 ? 0 : Number(rest[at + 1]); if (at >= 0) rest.splice(at, 2);
+    process.exitCode = begin(await look(), rest[0], rest.slice(1).join(' '), idle);
+  } else throw new Error('Use: board, turn <stage>, wait <stage>, connect <stage or next> <your name>, claim <stage or next> <your name>');
 } catch (e) { console.error(`ERROR: ${e.message}`); process.exitCode = 3; }

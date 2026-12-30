@@ -65,6 +65,21 @@ export function claim(status, { n, who, branch, date }) {
   return lines.join('\n');
 }
 
+const LOCK = /\*\*Connecting now: (.+?), (\d{4}-\d\d-\d\d) (\d\d:\d\d) UTC\.\*\* ?/, HOURS = 3;
+/** Who is connecting a stage at this time, or null. A mark older than three hours counts no more: that chat has stopped. */
+export function connecting(left, now) { const m = LOCK.exec(left); return m && now - new Date(`${m[2]}T${m[3]}Z`) < HOURS * 3600e3 ? m[1] : null; }
+
+/** STATUS.md with the mark that this AI connects the stage now, or an error that says why it may not. */
+export function lock(status, { n, who, now }) {
+  const s = readStages(status).find(x => x.n === n), other = s && connecting(s.left, now);
+  if (!s || s.state !== 'doing' || !s.claims) throw new Error(`Stage ${n} is not claimed in "Going on now".`);
+  if (other) throw new Error(`Stage ${n} is being connected already, by ${other}. Leave it to them.`);
+  if (!/waiting its turn|connecting/i.test(s.left)) throw new Error(`Stage ${n} is still being built: its row does not say "Waiting its turn".`);
+  const lines = status.split('\n'), row = lines.findIndex(l => l.startsWith(`| Stage ${n},`)), mark = `**Connecting now: ${who}, ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC.** `;
+  lines[row] = lines[row].replace(LOCK, '').replace(s.left.replace(LOCK, ''), t => mark + t);
+  return lines.join('\n');
+}
+
 const few = names => names.slice(0, 3).map(x => `\`${x}\``).join(', ') + (names.length > 3 ? ', …' : '');
 const KIND = { steps: 'step names', lines: 'line names', files: 'new files' };
 export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${c.same.length} ${KIND[c.kind]} that main has already (${few(c.same)}). It renames.` : `Stages ${c.first.n} and ${c.second.n} both use ${c.same.length} ${KIND[c.kind]} (${few(c.same)}). Stage ${c.second.n} connects later, so it renames.`;
@@ -72,7 +87,7 @@ export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses $
 /** What a claimed stage is doing now. */
 export function doing(s, { onMain, tested, runs, built }) {
   if (onMain.has(s.n)) return !runs?.finished ? 'on main, not tested yet' : !tested.has(s.n) ? 'on main, being tested' : runs.finished.conclusion === 'success' ? 'on main and tested: its row in STATUS.md can say so' : 'on main, tests fail';
-  if (/connecting/i.test(s.left)) return 'connecting';
+  const by = connecting(s.left, new Date()); if (by) return `connecting now, by ${by}`;
   if (/waiting its turn/i.test(s.left)) return 'built, waiting its turn';
   return built.has(s.n) ? 'being built, code is on its branch' : 'claimed, no code on its branch yet';
 }
