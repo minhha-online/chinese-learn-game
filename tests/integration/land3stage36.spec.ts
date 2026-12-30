@@ -76,12 +76,9 @@ for (const [step, tries] of TRIED) test(`${step}: only what the scale has shown 
   expect(p.errors).toEqual([]);
 });
 
-test('units that weigh or cost the same never stand against each other', async ({ page }) => {
-  const same = [['two', 'kilo'], ['jiao', 'mao']];
-  for (const [i, step] of ['l3s36a_read', 'l3s36a_signs', 'l3s36a_hear2', 'l3s36a_say'].entries()) {
-    const p = i ? await visit(await page.context().newPage(), 'picnic', { step }) : await visit(page, 'picnic', { step });
-    const ids = (await p.state()).targets.map(t => t.id); for (const [a, b] of same) expect(ids.includes(a) && ids.includes(b), `${step}: ${a} and ${b}`).toBe(false);
-  }
+for (const step of ['l3s36a_read', 'l3s36a_signs', 'l3s36a_hear2', 'l3s36a_say', 'l3s36a_jin']) test(`${step}: units that weigh or cost the same never stand against each other`, async ({ page }) => {
+  const p = await visit(page, 'picnic', { step }), ids = (await p.state()).targets.map(t => t.id);
+  expect(ids.length).toBeGreaterThan(1); for (const [a, b] of [['two', 'kilo'], ['jiao', 'mao']]) expect(ids.includes(a) && ids.includes(b), `${a} and ${b}`).toBe(false);
 });
 
 /** Reading steps: a notice in Chinese only, and one of four places. */
