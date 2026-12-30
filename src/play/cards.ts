@@ -423,6 +423,27 @@ export const PICTURES: Record<string, Picture> = {
   地点: W('<path d="M50 78Q20 44 20 30Q22 6 50 6Q78 6 80 30Q80 44 50 78ZM22 92H78"/><circle cx="50" cy="30" r="10"/>', '地 đất + 点 điểm: ĐỊA ĐIỂM đã định sẵn.', '地 ground + 点 a point: a set PLACE, a venue.'),
   地方: W('<path d="M6 24L36 12L64 24L94 12V78L64 90L36 78L6 90ZM36 12V78M64 24V90"/>', '地 đất + 方 phương: NƠI, CHỖ. Đừng nhầm với “địa phương”!', '地 ground + 方 direction: a PLACE, any spot at all.'),
   奇怪: W('<path d="M28 34Q28 10 50 10Q74 10 74 32Q74 46 58 54Q50 58 50 70M12 20L20 30M88 20L80 30M8 56H20M80 56H92"/><circle cx="50" cy="86" r="5"/>', '奇 lạ + 怪 quái: KỲ LẠ!', '奇 odd + 怪 weird: STRANGE!'),
+  // Stage 45, Two sisters, one sleeve.
+  大人: W('<circle cx="36" cy="16" r="11"/><path d="M36 27V60L24 92M36 60L48 92M36 38L16 54M36 38L56 54M74 60V76L68 92M74 76L80 92M64 66L84 66"/><circle cx="74" cy="50" r="8"/>', '大 to, lớn + 人 người: NGƯỜI LỚN.', '大 big + 人 a person: a GROWN-UP.'),
+  阿姨: W('<circle cx="42" cy="20" r="12"/><path d="M30 16Q22 32 28 42M54 16Q62 32 56 42M42 32L22 74H62ZM34 74V92M50 74V92M56 46L78 56M66 58H92L86 82H72ZM72 58Q78 42 86 58"/>', '阿 tiếng gọi thân mật + 姨 (có 女 phụ nữ): CÔ, DÌ.', '阿 a friendly way to call + 姨 (with 女, a woman): AUNTIE.'),
+  叔叔: W('<path d="M8 46L50 14L92 46M18 40V90H82V40M36 90V74Q36 64 50 64Q64 64 64 74V90"/><circle cx="50" cy="50" r="11"/>', '叔 có bàn tay 又 bên phải; gọi hai lần cho thân: CHÚ.', '叔 has a hand 又 on the right; said twice, as in a family: UNCLE.'),
+  老人: W('<circle cx="44" cy="20" r="12"/><path d="M44 32Q30 46 36 64L28 92M36 64L50 92M38 44L66 56M68 50Q76 42 78 54V92"/>', '老 già + 人 người: NGƯỜI GIÀ.', '老 old + 人 a person: an OLD PERSON.'),
+  老: P('<circle cx="44" cy="20" r="12"/><path d="M32 16Q20 26 26 40M44 32Q30 46 36 64L28 92M36 64L50 92M38 44L66 56M68 50Q76 42 78 54V92"/>', 'người tóc dài, lưng còng, chống gậy: GIÀ. Bạn 老 là bạn CŨ.', 'long hair, a bent back and a stick: OLD. A 老 friend is one you have known for long.'),
+  年轻: W('<path d="M50 92V44M50 62Q26 62 22 40Q46 38 50 62M50 50Q74 50 78 26Q54 26 50 50M20 92H80"/>', '年 năm tuổi + 轻 nhẹ: tuổi còn nhẹ, TRẺ.', '年 years + 轻 light: the years weigh little, YOUNG.'),
+  男人: W('<circle cx="50" cy="18" r="12"/><path d="M42 24H58M50 30V62L36 94M50 62L64 94M24 48L50 38L76 48M50 40L45 56L50 62L55 56Z"/>', '男 nam + 人 người: ĐÀN ÔNG.', '男 male + 人 a person: a MAN.'),
+  女人: W('<circle cx="50" cy="18" r="12"/><path d="M38 14Q28 32 34 44M62 14Q72 32 66 44M50 30L26 74H74ZM42 74V94M58 74V94"/>', '女 nữ + 人 người: PHỤ NỮ.', '女 female + 人 a person: a WOMAN.'),
+  姐妹: W('<circle cx="32" cy="22" r="11"/><circle cx="70" cy="32" r="10"/><path d="M32 33L16 72H48ZM26 72V92M38 72V92M70 42L56 74H84ZM64 74V92M76 74V92M42 52L60 54"/>', '姐 chị + 妹 em gái: CHỊ EM.', '姐 a big sister + 妹 a little sister: SISTERS.'),
+  夫妻: W('<circle cx="38" cy="56" r="24"/><circle cx="62" cy="56" r="24"/><path d="M50 8L58 18L50 28L42 18Z"/>', '夫 chồng + 妻 vợ: VỢ CHỒNG, cả hai người.', '夫 a husband + 妻 a wife: HUSBAND AND WIFE, both of them.'),
+  爱人: W('<path d="M14 12H86V92H14ZM50 40Q42 26 34 34Q28 44 50 60Q72 44 66 34Q58 26 50 40M30 76H70"/>', '爱 yêu + 人 người: VỢ hoặc CHỒNG của mình.', '爱 to love + 人 a person: one’s own HUSBAND or WIFE.'),
+  结婚: W('<path d="M30 30Q30 12 44 12Q50 12 50 20Q50 12 56 12Q70 12 70 30Q70 42 50 54Q30 42 30 30M50 54V66M10 66H90M22 66V92M78 66V92M34 80H66"/>', '结 thắt nút + 婚 hôn lễ lúc hoàng hôn: KẾT HÔN.', '结 to tie a knot + 婚 a wedding at dusk: to GET MARRIED.'),
+  出生: W('<path d="M10 50H90Q88 80 50 80Q12 80 10 50ZM22 78L14 92M78 78L86 92M44 50Q60 40 86 50"/><circle cx="32" cy="38" r="12"/>', '出 ra + 生 sống: ra đời, SINH RA.', '出 to come out + 生 life: to BE BORN.'),
+  前年: W('<path d="M4 12H28V40H4ZM38 12H62V40H38ZM72 12H96V40H72ZM84 48Q66 74 50 48Q32 74 16 48M16 48L12 62M16 48L30 54M76 90H92"/>', '去年 là năm ngoái, 前 trước nữa: NĂM KIA, lùi hai năm.', '去年 is last year, 前 is before that: THE YEAR BEFORE LAST, two years back.'),
+  前天: W('<circle cx="16" cy="26" r="10"/><circle cx="50" cy="26" r="10"/><circle cx="84" cy="26" r="10"/><path d="M84 46Q66 72 50 46Q32 72 16 46M16 46L12 60M16 46L30 52"/>', '昨天 là hôm qua, 前 trước nữa: HÔM KIA, lùi hai ngày.', '昨天 is yesterday, 前 is before that: THE DAY BEFORE YESTERDAY.'),
+  后年: W('<path d="M4 12H28V40H4ZM38 12H62V40H38ZM72 12H96V40H72ZM16 48Q34 74 50 48Q68 74 84 48M84 48L88 62M84 48L70 54M8 90H24"/>', '明年 là sang năm, 后 sau nữa: SANG NĂM NỮA, tới hai năm.', '明年 is next year, 后 is after that: THE YEAR AFTER NEXT, two years on.'),
+  后天: W('<circle cx="16" cy="26" r="10"/><circle cx="50" cy="26" r="10"/><circle cx="84" cy="26" r="10"/><path d="M16 46Q34 72 50 46Q68 72 84 46M84 46L88 60M84 46L70 52"/>', '明天 là ngày mai, 后 sau nữa: NGÀY KIA, tới hai ngày.', '明天 is tomorrow, 后 is after that: THE DAY AFTER TOMORROW.'),
+  以前: W('<path d="M92 50H10M28 32L10 50L28 68M80 32V68M62 40V60"/>', '以 từ đó + 前 trước: TRƯỚC ĐÂY.', '以 from there + 前 before: IN THE PAST, before.'),
+  以后: W('<path d="M8 50H90M72 32L90 50L72 68M20 32V68M38 40V60"/>', '以 từ đó + 后 sau: SAU NÀY.', '以 from there + 后 after: LATER ON, afterwards.'),
+  旧: P('<path d="M12 12H88V88H36L12 66ZM36 88V66H12M60 12L54 34L64 50L56 70M26 28H44M26 42H40"/>', 'một vạch bên mặt trời 日: đã qua ngày, đồ CŨ.', 'a line beside the sun 日: its day has passed, an OLD thing.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */

@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer' | 'linsis';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -181,6 +181,12 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'sister', long: 1, wide: .3, shape: gown, coat: 0x4fa8d8, legs: C.cream, cuff: C.cream, sleeve: 0x4fa8d8, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
     M(h, ball(.37, 22), 0x2e1c28, 0, .37, -.08); for (let i = 0; i < 4; i++) M(h, ball(.13 - i * .015, 12), 0x2e1c28, .3, .12 - i * .17, -.08); M(h, ball(.07, 10), C.verm, .3, -.52, -.08); M(b, ring(.21, .08, 18), C.verm, 0, 1.14, .02, Math.PI / 2 - .2); M(b, box(.13, .4, .06), C.verm, -.14, .92, .3, -.15); M(b, tube(.32, .32, .12, 24), 0x4a3b6b, 0, .82, -.36, Math.PI / 2);
     for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** Teacher Lin's elder sister (Stage 45): the checked coat that both of them wore, grey in her hair, and a wooden spoon in her belt. */
+  linsis: { size: 1, make() {
+    const { g, b, h } = person({ id: 'linsis', long: 1, wide: .31, shape: gown, coat: cloth('linsis', '#c8452e', '#ffe08a', 'grid', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xc8452e, skin: 0xf6cfa4, belt: [C.cream, .3, .86], brow: 0x6a5a6a, mood: .02 });
+    M(h, ball(.37, 22), 0x4a3440, 0, .37, -.08); for (const s of [-1, 1]) { M(h, ball(.13, 12), 0xb9b3c4, s * .27, .42, .12, 0, 0, 0, [.7, 1.2, .9]); M(h, ball(.14, 12), 0x4a3440, s * .3, .08, -.1, 0, 0, 0, [.8, 1.5, .8]); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(b, tube(.025, .025, .5, 8), C.wood, .22, .98, .27, 0, 0, -.25); M(b, ball(.08, 12), C.wood, .28, 1.24, .27, 0, 0, 0, [1, 1.3, .5]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The swimmer (Stage 27): a yellow bathing cap, goggles pushed up, and a red robe with a white towel. */
   swimmer: { size: .96, make() {

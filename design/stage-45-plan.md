@@ -97,3 +97,13 @@ The newspaper printed a family picture with the words “Everyone was there.” 
 - **Exit** · `l3s45c_end` → l3s46a_intro. Leave the outgoing link for the Stage 46 owner. Preserve Rest and resume.
 - **Specific test** · Use a fixed calendar anchor across reload. Show both sisters in the same frame before asking which speaker remembers it.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built
+
+- **Module** `src/stages/land3stage45.ts` (steps `l3s45a_*`, `l3s45b_*`, `l3s45c_*`), set and props `src/world/album.ts` (prefix `al`, place `album`), lines `data/stages/album_lines.json` (`l3s45_*`), test `tests/integration/land3stage45.spec.ts`. New figure: `linsis`, Lin's elder sister.
+- **45A** A voice says who somebody is to Lin, the gold star. Every frame has a family tree with a red dot on its speaker, so the relation decides and not the looks. A wrong frame swings round and says whose words those were. The sister's own frame never speaks, and the last scene says so.
+- **45B** Four year pages, 1988 to 1991, and a pin that says 今年. Each photo goes on the year the sister tells. The pin starts on 1990 and then moves to 1991, so the same words point at other pages.
+- **45C** The calendar is fixed: today is day 10, this year is 1990. 前天 and 后天 are counted on days, 前年 and 后年 on years. Then the old picture is asked for and lifted at three corners, which shows the newspaper credit. That last step counts for no word and saves nothing: a reload starts it again.
+- **Entry and exit** `l3s45a_intro` is not linked yet: Stage 44's last step must lead to it. `l3s45c_end` has no `next`: Stage 46 links it.
+- **Voice** 照相 after 不 was read with a wrong tone (*xiāng*). `tools/voice/make_voice.py` now corrects it.
+- **Base** The branch holds Stage 29's branch, for the loading of the HSK 3 lists. `tests/unit/holds.test.ts` allows 8 look-alike words for one word, as in Stage 40.
