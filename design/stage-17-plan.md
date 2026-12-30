@@ -90,13 +90,14 @@ As in Stages 9 to 16 (`src/game/skill.ts`), fitted anew at the start of each cha
 - Four rooms and photos side by side were cut off at both edges of a phone.
 - On the photos the gold ring was too thin to see on a phone.
 - 吗 was missing in the words of `ha_ask`, so a slip there would have counted for no word.
+- GitHub draws text a little taller than here, as Stage 16 found. With 50 pixels kept free for it, the telephone box in `ha_sunday` was covered; it stands higher now, and the test keeps those 50 pixels.
 - Two lines were as wide as the panel of a phone. They are shorter now, or break at a comma.
 
 ## In the one story
 
 - The end of Stage 16 (`kc_end`) leads on to `ha_intro`, and `tests/integration/story.spec.ts` plays it. The person checks this step by playing after Stage 18 is finished.
 - The three chapters lead on to each other already, each begins and ends with “Nghỉ, về làng”, and `tests/integration/phone.spec.ts` plays them.
-- After `hc_end` the story waits. Stage 18 begins where `hc_end` gets its `next`: the first lanterns are on the river, seen from the tower, in the evening.
+- `hc_end` leads on to `ra_intro` of Stage 18: the lanterns come up the river (`design/stage-18-plan.md`).
 
 ## Not checked
 
