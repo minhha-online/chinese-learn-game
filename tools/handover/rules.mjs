@@ -39,14 +39,15 @@ export function turn({ stages, onMain, tested, runs }) {
 /**
  * Names that two stages both use. The game keeps one of the two, so the other stage breaks. The later stage renames.
  * A part has files: path -> { blob, steps, lines }. common(a, b): the files that both branches got from the same place, as when one is built on top of the other.
- * Those files, and files that are the same to the letter, are one thing and not a clash.
+ * Those files, and files that are the same to the letter, are one thing and not a clash. A name that an earlier stage has too is compared with that stage alone: both may have built on it.
  */
 export function clashes(parts, common = () => new Set()) {
-  const out = [];
+  const out = [], first = { steps: new Map(), lines: new Map(), files: new Map() }, keep = (kind, x, n) => { if (!first[kind].has(x)) first[kind].set(x, n); };
+  for (const p of parts) for (const [path, f] of p.files) { keep('files', path, p.n); for (const x of f.steps) keep('steps', x, p.n); for (const x of f.lines) keep('lines', x, p.n); }
   parts.forEach((a, i) => { for (const b of parts.slice(i + 1)) {
     const one = common(a, b), own = (x, y) => [...x.files].filter(([path, f]) => !one.has(path) && y.files.get(path)?.blob !== f.blob);
     const A = own(a, b), B = own(b, a), names = (list, kind) => new Set(kind === 'files' ? list.map(([path]) => path) : list.flatMap(([, f]) => f[kind]));
-    for (const kind of ['steps', 'lines', 'files']) { const has = names(B, kind), same = [...names(A, kind)].filter(x => has.has(x)).sort(); if (same.length) out.push({ first: a, second: b, kind, same }); }
+    for (const kind of ['steps', 'lines', 'files']) { const has = names(B, kind), same = [...names(A, kind)].filter(x => has.has(x) && first[kind].get(x) === a.n).sort(); if (same.length) out.push({ first: a, second: b, kind, same }); }
   } });
   return out;
 }
