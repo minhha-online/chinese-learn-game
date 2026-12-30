@@ -58,6 +58,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 ## Waiting for the person
 
+- The person plays when every stage is done (their word, 2026-12-30). Until then, don't wait for them to play or approve: go on with the next stage.
 - Play Stages 1 to 18, and say which are approved.
 - Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 18.
 - Have a native speaker listen to the recorded voice.
