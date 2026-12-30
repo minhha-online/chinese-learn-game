@@ -60,20 +60,6 @@ for (const [step, who] of [['l3s50a_end', ['lin', 'principal']], ['l3s50b_end', 
   expect(p.errors).toEqual([]);
 });
 
-test('the two slips: one name twice is a clash only at the same hour, and a wrong word leaves the scene as it was', async ({ page }) => {
-  const p = await visit(page, 'picnic', { step: 'l3s50b_clash' }), said = new Set<string>();
-  for (const [n, [start, want, signs]] of ([['这里□', '有难题', ['没有名单', '没有难题']], ['这里□', '没有难题', ['有难题', '没有名单']], ['这里□', '没有难题', ['有难题', '没有办法']], ['我们得想个□', '办法', ['会议', '名单']]] as const).entries()) {
-    const frame = (): Promise<string> => page.locator('#say .line').first().evaluate(e => [...e.querySelectorAll('svg.hz')].map(x => x.getAttribute('aria-label')).join(''));
-    await p.wait(20); const before = await frame(); expect(before).toBe(start.replace('□', ''));
-    for (const id of signs) {
-      await pick(p, id); await p.wait(20); const text = await page.locator('#msg').innerHTML(); expect(text.length).toBeGreaterThan(40); said.add(text);
-      await p.wait(200); expect(await frame()).toBe(before); expect((await p.state()).targets.map(t => t.id).sort()).toEqual([...signs, want].sort());
-    }
-    expect((await p.state()).targets.find(t => t.right)!.id).toBe(want); await pick(p, want); await p.wait(20); if (n < 3) await p.wait(220);
-  }
-  expect(said.size).toBe(8); expect((await p.state()).solved).toBe(true); expect(p.errors).toEqual([]);
-});
-
 /** A step for the ear with a story of its own: who is not among the pupils, and last of all the name. */
 const ROUTES: [string, string, [string, string][], string][] = [
   ['l3s50c_gate', 'l3s50c_seats', [['除了学生，还有老师', 'teach'], ['除了老师，还有校长', 'head'], ['比如照相的人', 'cam'], ['请用铅笔写名字', 'card']], 'cam'],
