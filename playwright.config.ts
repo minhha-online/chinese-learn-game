@@ -43,7 +43,9 @@ export default defineConfig({
       executablePath: checkBrowser(),
       // WebGL in software (SwiftShader), the same flags page-shot.sh --software
       // passes, so a check draws the same with a GPU or none. For checks only.
-      args: ['--use-gl=angle', '--use-angle=swiftshader-webgl', '--enable-unsafe-swiftshader'],
+      args: ['--use-gl=angle', '--use-angle=swiftshader-webgl', '--enable-unsafe-swiftshader',
+        // No waiting for the next sixtieth of a second: every move of the pointer waited for one, most of the time a check takes to write a character.
+        '--disable-gpu-vsync', '--disable-frame-rate-limit'],
     },
   },
 });

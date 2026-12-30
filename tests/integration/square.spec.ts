@@ -23,7 +23,7 @@ test('the whole story: five kinds of test, progress saved by word id', async ({ 
   for (let i = 0; i < 50; i++) {
     const s = await p.state();
     const name = s.quest + (s.pad ? `-${s.pad.mode}` : '');
-    if (name !== seen) { seen = name; await p.wait(70); await page.screenshot({ path: `${SHOTS}/square-${name}.jpg` }); }
+    if (name !== seen) { seen = name; await p.wait(70); await p.look(); await page.screenshot({ path: `${SHOTS}/square-${name}.jpg` }); }
     if (s.quest === 'free') break;
     await p.answer();
   }

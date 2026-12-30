@@ -1,0 +1,23 @@
+# Temporary, on one branch only: how many browser tests may play at once on GitHub. Removed before main.
+name: Measure
+on:
+  push:
+    branches: [claude/laughing-darwin-0c6kv8]
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        workers: [2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run test:e2e -- --shard=17/20 --workers=${{ matrix.workers }}
