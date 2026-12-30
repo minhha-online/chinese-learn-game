@@ -1,0 +1,47 @@
+# Puts the game online at https://minhha-online.github.io/chinese-learn-game/ after every tested change on main.
+# It does nothing until the owner turns GitHub Pages on: Settings > Pages > Source: GitHub Actions.
+name: Play online
+
+on:
+  workflow_run:
+    workflows: [Test game]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: play-online
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Only a push to main that passed every test, or a start by hand on main.
+    if: >-
+      github.event.repository.has_pages &&
+      ((github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4
