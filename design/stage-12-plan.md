@@ -86,6 +86,10 @@ As in Stages 9 to 11 (`src/game/skill.ts`), fitted anew at the start of each cha
 - The tailor's glasses hung under her nose and looked like a moustache.
 - `torn` (words torn between two rows) moved from the test of Stage 11 to `tests/integration/meadow.ts`, so that every stage can use it.
 
+## Checked
+
+On the final build: 856 browser tests, 138 unit tests, the type check and 893 voice clips, all passed. The pictures are in `production/qa/evidence/stage-12-session-1/`.
+
 ## Not checked
 
 - The voice clips were compared with the written tones by a tool, not listened to by a person. The same goes for the feel on a real phone.
