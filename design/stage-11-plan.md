@@ -63,3 +63,19 @@ As in Stages 9 and 10 (`src/game/skill.ts`), fitted anew at the start of each ch
 - The festival and the lane are two more sceneries of the same meadow place, so everything that stood there can stand here.
 - The first screen of the trial has a button to go straight to Stage 11.
 - Step prefixes in use now: also la, lb, lc. Lines begin with `lf_`.
+
+## Found while testing
+
+- A step's `name` is a function (`() => Both | null`). Set as a getter it broke every scene with a changing speaker: use `Object.assign(step, { name: () => ... })`.
+- With three answer boards (T6), people at x ±3.4 stood in front of the outer boards. They now stand before the gaps, at x ±1.55 and z 1.5.
+- Words and picture must agree: Pigsy "ate a bun" while he held an apple, a "hat" was caught that nobody could see, a lantern was spoken of that was not there, and 你们坐 was answered as if it were 你们去.
+- A hint must fit the sentence that was really said: the beginner's third house speaks of apples only, so its hint must not speak of cats.
+- The cat behind the basket seemed to sit on it: only its head looks over now.
+- A small house in front of the big one looked like one house with two roofs: the big one at the end of the lane is the home.
+- With the sound off, a chapter with two listening scenes asked for the sound twice. Whoever comes in muted now reads the line in every listening scene of this stage. That proves nothing about the words, as in the serving scenes.
+- On a phone 小明 stood in front of his mother in the hug: they stand further apart.
+
+## Not checked
+
+- The voice clips were compared with the written tones by a tool, not listened to by a person. The same goes for the feel on a real phone.
+- The 15 new Hán Việt readings and the Vietnamese lines were not read by a second person.

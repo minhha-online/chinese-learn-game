@@ -1,6 +1,6 @@
 // Stage 11, Lost at the Festival (design/stage-11-plan.md), played in the single-file build. It goes on from the end of Stage 10, on the same place.
 import { expect, test } from '@playwright/test';
-import { IDS, checkChapter, kept, pick, spoken, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, kept, panel, pick, spoken, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -44,14 +44,27 @@ for (const [step, rows, want] of BUILT) test(`${step}: every wrong order is answ
 });
 
 test('the same words send the player to opposite sides, depending on who says them', async ({ page }) => {
-  const p = await visit(page, 'picnic', { step: 'lb_voice' }), went: string[] = [];
+  const p = await visit(page, 'picnic', { step: 'lb_hunt' }), went: string[] = [];
+  await p.until('lb_voice');
   for (let i = 0; i < 4; i++) {
-    await p.wait(20); const s = await p.state();
+    await p.wait(60); expect((await spoken(page)).filter(e => e.startsWith('say 他')).length).toBeGreaterThan(i);
+    const s = await p.state();
     went.push(`${(await spoken(page)).at(-1)} ${s.targets.find(t => t.right)!.id}`);
     await pick(p, s.targets.find(t => t.right)!.id); await p.wait(220);
   }
   expect(went).toEqual(['say 他在那儿！ right', 'say 他在那儿！ left', 'say 他在这里！ left', 'say 他在这边！ right']);
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
+});
+
+for (const [from, step] of [['la_ink', 'la_rude'], ['lb_hunt', 'lb_voice'], ['lc_signs', 'lc_house'], ['lc_ink', 'lc_there']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+  const p = await visit(page, 'picnic', { step: from });
+  await p.key('KeyM', 5); await p.until(step); await p.wait(20);
+  const s = await p.state(), before = (await kept(page, 'picnic')).words;
+  expect(s.kind).toBeFalsy(); expect(s.targets.length).toBeGreaterThan(1);
+  expect(await panel(page)).toContain('Đọc nhé');
+  let after: typeof before | null = null;
+  for (let i = 0; i < 8 && !after; i++) await p.answer({ done: async () => { after = (await kept(page, 'picnic')).words; } });
+  expect(after).toEqual(before);
 });
 
 test('哪里 and 那里 differ only in the tone, so no listening test asks for either', async ({ page }) => {

@@ -1,6 +1,6 @@
 // Lost at the Festival (design/stage-11-plan.md): Stage 11, on from the end of Stage 10. Xiaoming has a name again and looks for his home.
 // Chapter 1 asks politely and meets his mother without knowing it, chapter 2 runs after him from here to there, chapter 3 finds the house.
-import { say, sfx } from '../audio';
+import { muted, say, sfx } from '../audio';
 import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { pictureCard, wonCard } from '../play/cards';
@@ -22,6 +22,16 @@ const MING = V('Tiểu Minh', 'Xiaoming'), MOTHER = V('Người mẹ', 'The moth
 /** The step takes place at the festival, or in the lane behind it. */
 const at = (where: 'fair' | 'lane') => (s: Step): Step => { const { enter } = s; s.enter = () => { scenery.now = where; hour(NIGHT); enter?.(); }; return s; };
 const fair = at('fair'), lane = at('lane');
+/** Who comes in with the sound off reads the line instead of hearing it. Then it is no listening test, and proves nothing about the words. */
+const readable = (s: Step): Step => {
+  const kind = Object.getOwnPropertyDescriptor(s, 'kind')!, words = Object.getOwnPropertyDescriptor(s, 'words')!, task = s.say, { enter } = s; let reading = false;
+  const own = <T>(d: PropertyDescriptor): T => (d.get ? d.get.call(s) : d.value) as T;
+  return Object.defineProperties(s, {
+    kind: { get: () => reading ? undefined : own(kind) }, words: { get: () => reading ? [] : own(words) }, ears: { get: () => !reading },
+    say: { value: () => { const t = (typeof task === 'function' ? task() : task) as Both; return reading ? V(`${t.vi} Đọc nhé: ${s.line}`, `${t.en} Read it: ${s.line}`) : t; } },
+    enter: { value: () => { reading = muted; enter?.(); }, writable: true },
+  });
+};
 /** The step's own words, when its helper names others. */
 const about = (s: Step, words: string[], card?: string[]): Step => Object.defineProperties(s, { words: { value: words }, ...card && { card: { value: () => pictureCard(card) } } });
 /** The place is put back by who: they stand beside the boards, in front of nobody. */
@@ -34,11 +44,11 @@ const company = (): void => { put('pigsy', -2.9, -2.8, { r: .3, mood: 'cheer' })
 
 // ---- Chapter 1: excuse me ------------------------------------------------------------------------------------------------------
 let turn = 0;
-/** What happened, and what is said to the player. */
+/** What happened, and what is said to the player. They stand before the gaps of the three boards, so that every board can be read. */
 const MANNERS = [
-  () => { put('mei', -3.4, .1, { r: .4, mood: 'sad' }); spread.set('spill', { x: -3.2, z: 1.3, size: .8 }); put('pigsy', 3.4, .3, { r: -.4 }); },
-  () => { put('ba', -3.4, .3, { r: .4, mood: 'sad' }); put('pigsy', 3.4, .3, { r: -.4, mood: 'angry' }); later(.7, () => say('对不起')); },
-  () => { put('ma', -3.4, .3, { r: .4, mood: 'cheer' }); show('lamp小雨', 3.4, .2, .9); later(.7, () => say(lineOf('lf_thank_you'))); },
+  () => { put('mei', -1.55, 1.5, { r: .4, mood: 'sad' }); spread.set('spill', { x: -.2, z: 2.1, size: .7 }); put('pigsy', 1.55, 1.5, { r: -.4 }); },
+  () => { put('ba', -1.55, 1.5, { r: .4, mood: 'sad' }); put('pigsy', 1.55, 1.5, { r: -.4, mood: 'angry' }); later(.7, () => say('对不起')); },
+  () => { put('ma', -1.55, 1.5, { r: .4, mood: 'cheer' }); show('lamp小雨', 1.55, 1.5, .8); later(.7, () => say(lineOf('lf_thank_you'))); },
 ];
 const REPLY: Record<string, Both> = {
   谢谢: V('谢谢: “Cảm ơn”?! Bát Giới cảm ơn cô bé vì được... giẫm lên táo của cô. Cô bé òa khóc.', '谢谢: “Thank you”?! Pigsy thanks the girl for letting him... trample on her apples. She bursts into tears.'),
@@ -107,15 +117,15 @@ const ONE: Record<string, Step> = {
   la_ink: fair(mend({ who: 'tripitaka', words: ['请问', '找', '哪里', '没关系'], next: 'la_rude', hide: true, get only() { return gaps({ 问: [3, 4, 5], 找: [3, 4, 5, 6], 哪: [0, 1, 2] }); },
     holes: [{ hz: '请问', at: 1, caption: V('xin hỏi', 'excuse me') }, { hz: '我找妈妈', at: 1, caption: V('tôi tìm mẹ', 'I am looking for Mom'), line: lineOf('lf_note_find') }, { hz: '家在哪里', at: 2, caption: V('nhà ở đâu', 'where is home'), line: '哪里' }, { hz: '没关系', at: 1, caption: V('không sao', 'it does not matter') }],
     say: i => [V('Viết lên bảng tin, từ trí nhớ. “Xin hỏi”: cái miệng ở giữa cánh cửa.', 'Write on the notice board, from memory. “Excuse me”: a mouth in a door.'), V('“Tìm”: bàn tay ở bên trái.', '“To look for”: a hand on the left.'), V('“Ở đâu”: cái miệng đứng trước 那.', '“Where”: a mouth in front of 那.'), V('Ai không biết thì cũng “không sao”. Viết chữ ở giữa.', 'And whoever does not know: “it does not matter”. Write the one in the middle.')][i], after: V('Cả bảng tin sáng lên. Người qua đường bắt đầu dừng lại đọc.', 'The whole board lights up. People begin to stop and read.') })),
-  la_rude: fair(lies({ plain: true, words: ['对不起', '没关系', '不客气'], next: 'la_mama', say: V('Bát Giới khoe mình đã học được phép lịch sự. Nghe hắn nói: hợp cảnh thì tới 对, không hợp thì tới 不对.', 'Pigsy brags about his new manners. Listen to him: if it fits what happened, walk to 对. If not, walk to 不对.'), after: V('Một nửa là lịch sự. Với Bát Giới, thế là kỷ lục rồi!', 'Polite half of the time. For Pigsy, that is a record!'), rounds: [
-    { line: '没关系', honest: false, words: ['没关系'], say: V('Bát Giới ăn vụng bánh bao của cô bé. Cô bé khóc. Hắn nói gì? Hợp thì tới 对, không hợp thì tới 不对.', 'Pigsy has eaten the little girl’s bun. She is crying. What does he say? If it fits, walk to 对. If not, to 不对.'), no: V('Ăn vụng xong lại tự nói 没关系, “không sao”? Phải là 对不起 chứ!', 'He eats her bun and says 没关系, “it does not matter”? It should be 对不起!'), scene: () => { pigsy({ bite: true, mood: 'cheer' }); put('mei', .9, .2, { r: -.4, mood: 'sad' }); } },
+  la_rude: fair(readable(lies({ plain: true, words: ['对不起', '没关系', '不客气'], next: 'la_mama', say: V('Bát Giới khoe mình đã học được phép lịch sự. Nghe hắn nói: hợp cảnh thì tới 对, không hợp thì tới 不对.', 'Pigsy brags about his new manners. Listen to him: if it fits what happened, walk to 对. If not, walk to 不对.'), after: V('Một nửa là lịch sự. Với Bát Giới, thế là kỷ lục rồi!', 'Polite half of the time. For Pigsy, that is a record!'), rounds: [
+    { line: '没关系', honest: false, words: ['没关系'], say: V('Bát Giới ăn vụng quả táo của cô bé. Cô bé khóc. Hắn nói gì? Hợp thì tới 对, không hợp thì tới 不对.', 'Pigsy has eaten the little girl’s apple. She is crying. What does he say? If it fits, walk to 对. If not, to 不对.'), no: V('Ăn vụng xong lại tự nói 没关系, “không sao”? Phải là 对不起 chứ!', 'He eats her apple and says 没关系, “it does not matter”? It should be 对不起!'), scene: () => { pigsy({ bite: true, mood: 'cheer' }); put('mei', .9, .2, { r: -.4, mood: 'sad' }); } },
     { line: '对不起', honest: true, words: ['对不起'], say: V('Bát Giới lại đâm sầm vào sọt táo của cô bé. Hắn nói gì? Hợp thì tới 对, không hợp thì tới 不对.', 'Pigsy has run into the girl’s apples once more. What does he say? If it fits, walk to 对. If not, to 不对.'), no: V('Có lỗi thì nói 对不起, xin lỗi. Lần này hắn nói đúng!', 'He is at fault, and he says 对不起, sorry. This time he is right!'), scene: () => { pigsy({ mood: 'sad' }); put('mei', 1.5, -.2, { r: -.4, mood: 'sad' }); show('spill', .4, .6, .6); } },
     { line: '没关系', honest: true, words: ['没关系'], say: V('Bác lái đò làm đổ canh lên áo Bát Giới, vội xin lỗi. Hắn đáp gì? Hợp thì tới 对, không hợp thì tới 不对.', 'The ferryman spills soup on Pigsy’s coat and says sorry. What does he answer? If it fits, walk to 对. If not, to 不对.'), no: V('Người ta xin lỗi thì đáp 没关系, không sao. Hắn nói đúng!', 'Somebody says sorry, and he answers 没关系, no harm done. He is right!'), scene: () => { pigsy({ mood: 'wave' }); put('ba', 1.1, .1, { r: -.4, bowl: true, mood: 'sad' }); } },
     { line: '不客气', honest: false, words: ['不客气'], say: V('Cô hàng xóm mời Bát Giới một chén trà. Hắn nói gì? Hợp thì tới 对, không hợp thì tới 不对.', 'The neighbour gives Pigsy a cup of tea. What does he say? If it fits, walk to 对. If not, to 不对.'), no: V('Được mời trà thì phải nói 谢谢. 不客气 là để người mời đáp lại!', 'When you are given tea, you say 谢谢. 不客气 is for the one who gives!'), scene: () => { pigsy({ drink: 'tea', mood: 'cheer' }); put('ma', 1.1, .1, { r: -.4, mood: 'wave' }); } },
-  ] })),
-  la_mama: fair(tell({ who: 'villager', name: () => WOMAN, line: () => 'lf_seen_child', next: 'la_name', watch: near(.1, 5.2), enter: () => { mother(.1, -3, { mood: 'wave' }); place(3.4, .3); },
-    text: () => V('Một người phụ nữ rẽ đám đông chạy tới, hụt hơi. Cô cầm một chiếc đèn đã tắt.', 'A woman pushes through the crowd, out of breath. The lantern in her hand has gone out.') })),
-  la_name: fair(tell({ who: 'villager', name: () => WOMAN, line: () => 'lf_his_name', next: 'la_end', watch: near(.1, 4.6), enter: () => { mother(.1, -3, { mood: 'cheer' }); place(3.4, .3); later(.9, () => burst(.1, 2.4, -3, 50, GOLD, 6)); },
+  ] }))),
+  la_mama: fair(tell({ who: 'villager', name: () => WOMAN, line: () => 'lf_seen_child', next: 'la_name', watch: near(.1, 5.2), enter: () => { mother(.1, -3, { mood: 'wave' }); show('lamp1', 1.3, -3.2, .72); place(3.8, .3); },
+    text: () => V('Một người phụ nữ rẽ đám đông chạy tới, hụt hơi. Chiếc đèn cô mang theo có vết răng, chữ trên đó đã mất.', 'A woman pushes through the crowd, out of breath. The lantern she has with her is bitten, and the word on it is gone.') })),
+  la_name: fair(tell({ who: 'villager', name: () => WOMAN, line: () => 'lf_his_name', next: 'la_end', watch: near(.1, 4.6), enter: () => { mother(.1, -3, { mood: 'cheer' }); show('lamp1', 1.3, -3.2, .72); place(3.8, .3); later(.9, () => burst(.1, 2.4, -3, 50, GOLD, 6)); },
     text: () => V('“Suốt bao lâu, tôi quên mất tên con mình! Ai hỏi cũng không trả lời được. Vậy mà tối nay, tự nhiên cái tên quay về...” Đúng lúc bạn viết nó lên chiếc đèn.', '“For so long I could not remember my own child’s name! Whoever asked, I had no answer. And tonight, all at once, it came back...” Just when you wrote it on the lantern.') })),
   la_end: fair({ who: 'wukong', read: true, apart: true, next: 'lb_intro', watch: () => CLOTH, card: () => wonCard(POLITE, g), enter: () => { put('pigsy', -2.2, -2.8, { r: .5, mood: 'wave' }); small(1.6, -2.7, { r: -.4, mood: 'sad' }); place(3.4, -.4); tomorrow(...POLITE); sfx.win(); },
     say: V('Mẹ của 小明! Bạn quay lại gọi cậu bé... Không thấy đâu. Quay sang người mẹ... Cô cũng chạy đi tìm mất rồi. Nghỉ ở đây là đẹp nhất, mai đuổi theo cả hai!', '小明’s mother! You turn round to call the boy... He is gone. You turn back to his mother... She has run off to look for him. This is the best place to stop. Tomorrow we go after them both!') }),
@@ -152,21 +162,21 @@ const voices = (): Step => {
   const s = byEar(craft, {
     who: 'villager', kind: 'T10', words: ['这里', '那儿', '这边'], from: [0, 4.8], folk: [], next: 'lb_ink', watch: { ...WIDE, y: 1.5, d: 11.8, tall: { y: 1.2, d: 19 } }, enter: () => { call = 0; callers(); }, calm: () => { call++; callers(); },
     spots: { left: { x: SIDE.left, z: .8, button: V('Tìm trong giỏ này', 'Look in this basket') }, right: { x: SIDE.right, z: .8, button: V('Tìm trong giỏ này', 'Look in this basket') } },
-    say: V('Có người thấy 小明 trốn trong giỏ! Nhìn xem AI đang gọi, nghe 这 hay 那, rồi chạy tới đúng chiếc giỏ.', 'Somebody saw 小明 hiding in a basket! See WHO is calling, listen for 这 or 那, and run to the right basket.'), after: () => V('Bắt được... cái mũ của cậu bé! 小明 lại chui ra lối sau, chạy mất.', 'Got... his hat! 小明 has slipped out at the back and is off again.'),
+    say: V('Có người thấy 小明 trốn trong giỏ! Nhìn xem AI đang gọi, nghe 这 hay 那, rồi chạy tới đúng chiếc giỏ.', 'Somebody saw 小明 hiding in a basket! See WHO is calling, listen for 这 or 那, and run to the right basket.'), after: () => V('Trong giỏ chỉ còn rơm ấm! 小明 lại chui ra lối sau, chạy mất.', 'Nothing but warm straw! 小明 has slipped out at the back and is off again.'),
     rounds: () => CALLS.map((c, i): Heard => ({
       line: lineOf(c.line), need: c.need, words: [...c.words], next: [V('Giỏ trống trơn, còn ấm! Giờ người bên kia gọi.', 'Empty, and still warm! Now the other one calls.'), V('Cùng một câu 他在那儿, mà lại chỉ sang bên này! Nghe tiếp.', 'The very same 他在那儿, and it meant the other side! Listen again.'), V('Lại trượt! Nhanh như sóc.', 'Missed him again! Quick as a squirrel.')][i],
       wrong: () => c.words[0].startsWith('那') ? V('Giỏ này ở ngay cạnh người gọi. Người ấy nói 那: đằng KIA, chỗ xa mình.', 'This basket is right beside the one who calls. They said 那: over THERE, away from them.') : V('Giỏ này ở xa người gọi. Người ấy nói 这: ở ĐÂY, ngay cạnh mình.', 'This basket is far from the one who calls. They said 这: HERE, right beside them.'),
       win: () => { spread.set(BASKET[c.need], { x: SIDE[c.need], z: -.2, open: true }); },
     })),
   });
-  return Object.defineProperty(s, 'name', { get: () => q.done ? null : FOLK[CALLS[call].by] }) as Step;
+  return Object.assign(s, { name: () => q.done ? null : FOLK[CALLS[call].by] });
 };
 
 const stay = (): void => { place(-1.4, 4.4); child(3.4, -.2, { r: -.4, mood: 'wave' }); put('pigsy', -3.4, .5, { r: .4 }); };
 const sitGag = ([who, verb, where]: string[]): Both => who === '我' ? verb === '坐' ? V('我坐: “TÔI ngồi”. Bạn ngồi phịch xuống đất. 小明 vẫy tay chào rồi chạy tiếp.', '我坐: “I sit”. You plop down on the ground. 小明 waves goodbye and runs on.') : V('我去: “TÔI đi”. Bạn chạy một vòng rồi về chỗ cũ, còn cậu bé vẫn không biết phải làm gì.', '我去: “I go”. You run a lap and come back, and the boy still does not know what to do.')
   : verb === '去' ? V('你去: “Bạn ĐI đi!” Cậu bé nghe lời ngay: lại chạy tiếp. Phải bảo cậu NGỒI yên cơ!', '你去: “GO!” The boy does as he is told: he runs on. Tell him to SIT still!')
   : where === '这儿' ? V('你坐这儿: ngồi Ở ĐÂY, chỗ bạn! Cậu bé chạy về phía bạn, giữa đường lạc mất trong đám đông. Bảo cậu ngồi yên đằng KIA!', '你坐这儿: sit HERE, beside you! He sets off towards you, and the crowd swallows him on the way. Tell him to stay over THERE!') : V('', '');
-const goGag = ([who, verb, where]: string[]): Both => who === '你们' ? V('你们: “CÁC BẠN”, không có bạn trong đó. Bát Giới đi một mình, gặp hàng bánh bao và quên hết mọi chuyện.', '你们: “YOU lot”, without you. Pigsy goes alone, meets a bun stall, and forgets everything.')
+const goGag = ([who, verb, where]: string[]): Both => who === '你们' ? verb === '坐' ? V('你们坐: “CÁC BẠN ngồi đi”. Bát Giới ngồi phịch xuống, thở phào. Chẳng ai sang đón cậu bé cả.', '你们坐: “YOU lot sit down”. Pigsy drops to the ground with a happy sigh. Nobody goes to fetch the boy.') : V('你们去: “CÁC BẠN”, không có bạn trong đó. Bát Giới đi một mình, gặp hàng bánh bao và quên hết mọi chuyện.', '你们去: “YOU lot go”, without you. Pigsy goes alone, meets a bun stall, and forgets everything.')
   : verb === '坐' ? V('我们坐: “chúng ta NGỒI”. Bát Giới mừng quá, ngồi luôn. Ai đi đón cậu bé đây?', '我们坐: “we SIT”. Pigsy is delighted and sits down. And who fetches the boy?')
   : where === '这边' ? V('我们去这边: sang bên NÀY? Ta đang ở bên này rồi! Bát Giới đi một vòng quanh chính mình.', '我们去这边: to THIS side? We are on this side! Pigsy walks a circle around himself.') : V('', '');
 
@@ -185,7 +195,7 @@ const TWO: Record<string, Step> = {
       nearIt('lf_cat_there', 'jie', 'cat', { lies: true, truth: lineOf('lf_cat_here'), words: SIDES }), farOff('lf_cat_there', 'ba', { no: V('Con mèo ở xa bác: 那边 đúng rồi.', 'The cat is far from him: 那边 is right.'), words: ['那边'] }), farOff('lf_cat_there', 'mei', { no: V('Con mèo ở xa cô bé: 那边 đúng rồi.', 'The cat is far from her: 那边 is right.'), words: ['那边'] })] },
   ] })),
   lb_hunt: fair(about({ who: 'wukong', next: 'lb_voice', at: () => me, watch: () => ({ ...YARD, z: 3.2, d: 10.5, tall: { d: 18 } }), after: V('Có 口 ở bên trái thì là hỏi: 哪. Không có thì là chỉ: 那. Mà khoan, có tiếng gọi!', 'With 口 on the left it asks: 哪. Without, it points: 那. But wait, somebody is calling!'), ...chase, enter: () => { place(0, .4); me.r = 0; q.look = 0; chase.enter!(); }, go: () => chase.go!().map(o => ({ ...o, words: o.words!.filter(w => ['边', '这', '那'].includes(w)) })) }, ['边', '这', '那'])),
-  lb_voice: fair(voices()),
+  lb_voice: fair(readable(voices())),
   lb_ink: fair(mend({ who: 'tripitaka', words: ['这儿', '那里', '那边'], next: 'lb_sit', hide: true, get only() { return gaps({ 里: [3, 4, 5, 6], 边: [2, 3, 4] }); },
     holes: [{ hz: '我在这儿', at: 3, caption: V('tôi ở đây', 'I am here'), line: lineOf('lf_i_here') }, { hz: '家在那里', at: 3, caption: V('nhà ở kia', 'home is there'), line: lineOf('lf_home_there') }, { hz: '去那边', at: 2, caption: V('đi sang bên kia', 'go to that side'), line: lineOf('lf_go_side') }],
     say: i => [V('Gió thổi mất chữ trên biển chỉ đường. Viết lại từ trí nhớ: “đây”, hai nét thôi.', 'The wind took the characters off the signposts. Write them again from memory: “here”, only two strokes.'), V('“Ở kia”: chữ đứng sau 那, có ruộng 田 trên đất 土.', '“There”: the one after 那, a field 田 on earth 土.'), V('“Bên kia”: chữ có nghĩa là phía, bên.', '“That side”: the one that means side.')][i], after: V('Biển đứng thẳng lại rồi. Và đằng kia, giữa đám đông: một cái đầu trọc bé xíu!', 'The signposts stand again. And over there in the crowd: a tiny bald head!') })),
@@ -208,7 +218,7 @@ type Where = 'front' | 'back' | 'side' | 'in';
 /** A basket and the cat, seen a little from above. n tells the three of a row apart. */
 const catAt = (n: 0 | 1 | 2, where: Where) => (x: number, z: number): void => {
   spread.set(`hamper${n}`, { x, z: z - .2, open: where === 'in' });
-  const [dx, dy, dz, s] = { front: [0, 0, 1.25, 1], back: [.1, .62, -1.1, 1], side: [1.25, 0, 0, .9], in: [0, .62, -.1, .8] }[where]; spread.set(`cat${n + 1 as 1 | 2 | 3}`, { x: x + dx, z: z - .2 + dz, y: dy, size: s });
+  const [dx, dy, dz, s] = { front: [0, 0, 1.25, 1], back: [.1, .3, -1.1, 1], side: [1.25, 0, 0, .9], in: [0, .62, -.1, .8] }[where]; spread.set(`cat${n + 1 as 1 | 2 | 3}`, { x: x + dx, z: z - .2 + dz, y: dy, size: s });
 };
 const true_ = (hz: string, n: 0 | 1 | 2, where: Where, text: Both): Stand => ({ hz, under: catAt(n, where), no: text }), false_ = (hz: string, n: 0 | 1 | 2, where: Where, truth: string): Stand => ({ hz, under: catAt(n, where), lies: true, truth, words: [hz, truth] });
 
@@ -229,6 +239,7 @@ const wrongHouse = (id: string): Both => {
   const { need } = HOME_OF[house];
   return need === 'two' ? id === 'one' ? V('Nhà này có mèo thật, nhưng ở phía SAU: 后. Cô bé nói 前面, phía trước cơ!', 'There is a cat here, but BEHIND the house: 后. She said 前面, in front!') : V('Trước nhà này là táo, sau nhà là chó. Không có con mèo nào!', 'Apples in front, a dog behind. No cat at all!')
     : need === 'one' ? id === 'two' ? V('Con mèo ở phía TRƯỚC nhà này: 前. Cậu ấy nói 后面, phía sau cơ!', 'The cat is IN FRONT of this one: 前. He said 后面, behind!') : V('Sau nhà này là con chó. Cậu ấy tìm con mèo ở phía sau.', 'Behind this one is a dog. He wants the cat behind the house.')
+    : fit().first === 'short' ? V('Trước nhà này không có quả táo nào. 小明 nói 前面有苹果: PHÍA TRƯỚC có táo.', 'There are no apples in front of this one. 小明 said 前面有苹果: there are apples IN FRONT.')
     : id === 'one' ? V('Sau nhà này có một con mèo. Nhà 小明 trước hay sau đều không có mèo, chỉ có táo ở phía trước.', 'There is a cat behind this one. 小明’s house has no cat, neither in front nor behind, only apples in front.') : V('Trước nhà này có một con mèo. Nhà 小明 trước hay sau đều không có mèo, chỉ có táo ở phía trước.', 'There is a cat in front of this one. 小明’s house has no cat, neither in front nor behind, only apples in front.');
 };
 const houses = (): Step => {
@@ -238,12 +249,12 @@ const houses = (): Step => {
     say: V('Nhà nào cũng giống nhau! Nghe xem trước nhà, sau nhà có gì, rồi tới đúng nhà.', 'All the houses look the same! Listen for what is in front and what is behind, and walk to the right one.'), after: () => V('小明 đứng sững lại. Mùi táo này... Cậu nhớ ra rồi! Đi tiếp vào ngõ!', '小明 stops short. That smell of apples... He remembers! On, down the lane!'),
     rounds: () => HOME_OF.map((h, i): Heard => ({ line: lineOf(h.line()), need: h.need, words: h.words, wrong: wrongHouse, win: () => sfx.good(), say: i === 2 ? V('Cuối cùng là 小明. Cậu nhắm mắt lại, cố nhớ. Trước nhà, sau nhà có gì, không có gì?', 'And now 小明. He shuts his eyes and tries to remember. What is there in front and behind, and what is not?') : undefined, next: V('Đúng nhà rồi! Người tiếp theo.', 'That is the one! Who is next?') })),
   });
-  return Object.defineProperty(s, 'name', { get: () => q.done ? null : NAMES[HOME_OF[house].by] }) as Step;
+  return Object.assign(s, { name: () => q.done ? null : NAMES[HOME_OF[house].by] });
 };
 
-/** Home: the house, and all the lanterns that were put out for him. */
+/** Home: the house at the end of the lane, and all the lanterns that were put out for him. */
 const yard = (lit: boolean): void => {
-  show('home', 0, -5.6, 1.25); show('apples', 2.9, -3.9, .8);
+  show('apples', 2.9, -3.9, .8);
   ([[-3.4, -3.3], [-2.4, -4.1], [-1.4, -4.6]] as const).forEach(([x, z], i) => show(`lamp${i + 1}`, x, z, .72)); if (lit) show('lamp小明', 1.7, -4.4, .85);
 };
 const DOOR: Focus = { ...CLOTH, y: 1.7, z: -3, d: 9, tall: { y: 1.4, d: 14 } };
@@ -265,23 +276,23 @@ const THREE: Record<string, Step> = {
     { said: V('Đúng! Con mèo nấp phía sau: 后. Thêm lượt nữa.', 'Right! The cat hides behind it: 后. Once more.'), stands: [true_('前', 0, 'front', V('Con mèo ngồi trước giỏ: 前 đúng rồi.', 'The cat sits in front of the basket: 前 is right.')), false_('前', 1, 'back', '后'), true_('里', 2, 'in', V('Con mèo nằm trong giỏ: 里 đúng rồi.', 'The cat lies in the basket: 里 is right.'))] },
     { said: V('', ''), stands: [true_('后', 0, 'back', V('Con mèo nấp sau giỏ: 后 đúng rồi.', 'The cat hides behind the basket: 后 is right.')), false_('里', 1, 'side', '外'), true_('前', 2, 'front', V('Con mèo ngồi trước giỏ: 前 đúng rồi.', 'The cat sits in front of the basket: 前 is right.'))] },
   ] })),
-  lc_house: lane(houses()),
+  lc_house: lane(readable(houses())),
   lc_ink: lane(mend({ who: 'tripitaka', words: HOME, next: 'lc_there', hide: true, get only() { return gaps({ 前: [7, 8], 后: [3, 4, 5], 外: [3, 4], 到: [6, 7] }); },
     holes: [{ hz: '家前面', at: 1, caption: V('trước nhà', 'in front of the house'), line: lineOf('lf_sign_front') }, { hz: '家后面', at: 1, caption: V('sau nhà', 'behind the house'), line: lineOf('lf_sign_back') }, { hz: '外边', at: 0, caption: V('bên ngoài', 'outside') }, { hz: '到家了', at: 0, caption: V('về tới nhà rồi', 'home at last'), line: lineOf('lf_sign_home') }],
     say: i => [V('Biển trong ngõ có vết răng cũ. Lần này không ai chối. Viết lại: “trước”.', 'The signs in the lane have old tooth marks. This time nobody denies it. Write them again: “front”.'), V('“Sau”: có 口 ở dưới.', '“Behind”: with 口 at the bottom.'), V('“Ngoài”: buổi tối 夕 ở bên trái.', '“Outside”: evening 夕 on the left.'), V('“Tới”: con dao 刂 ở bên phải.', '“To arrive”: a knife 刂 on the right.')][i], get after() { return V(`${itsName()} giữ thang cho bạn suốt từ đầu đến cuối, không nói một lời.`, `${itsName()} held the ladder for you from beginning to end, without a word.`); } })),
-  lc_there: lane(lies({ words: ['前', '后', '到'], next: 'lc_out', say: V('Bát Giới đi trước dẫn đường, báo tin liên tục. Nhìn cảnh rồi nghe hắn. Khớp thì tới 对, không khớp thì tới 不对.', 'Pigsy walks ahead and keeps reporting. Look at the scene, then listen. If it fits, walk to 对. If not, to 不对.'), after: V('Lần này thì tới thật rồi. Có ánh đèn trước cửa...', 'This time we really are there. There is a light at the door...'), rounds: [
+  lc_there: lane(readable(lies({ words: ['前', '后', '到'], next: 'lc_out', say: V('Bát Giới đi trước dẫn đường, báo tin liên tục. Nhìn cảnh rồi nghe hắn. Khớp thì tới 对, không khớp thì tới 不对.', 'Pigsy walks ahead and keeps reporting. Look at the scene, then listen. If it fits, walk to 对. If not, to 不对.'), after: V('Lần này thì tới thật rồi. Có ánh đèn trước cửa...', 'This time we really are there. There is a light at the door...'), rounds: [
     { line: lineOf('lf_dog_front'), honest: true, words: ['前'], no: V('Con chó ngồi ngay trước nhà: 前面 đúng rồi!', 'The dog sits right in front of the house: 前面 is right!'), scene: () => { show('home1', 1.1, -2, .62); show('dog', 1.1, .3); } },
     { line: lineOf('lf_dog_behind'), honest: false, words: ['后'], no: V('Con chó vẫn ngồi trước cửa kia mà! Hắn nói 后面, phía sau.', 'The dog is still at the front door! He said 后面, behind.'), scene: () => { show('home1', 1.1, -2, .62); show('dog', 1.1, .3); } },
     { line: lineOf('lf_we_there'), honest: false, words: ['到'], no: V('Ngôi nhà còn bé xíu tít đằng xa! 到 là đã TỚI nơi.', 'The house is still tiny, far away! 到 means you have ARRIVED.'), scene: () => { show('home1', 1.2, -6.4, .42); child(.4, .3, { mood: 'sad' }); } },
     { line: lineOf('lf_we_there'), honest: true, words: ['到'], no: V('Cửa nhà ở ngay sau lưng họ: 到了, tới rồi, hắn nói thật!', 'The door is right behind them: 到了, arrived, he is telling the truth!'), scene: () => { show('home1', .9, -1.7, .75); child(.6, .5, { mood: 'cheer' }); } },
-  ] })),
+  ] }))),
   lc_out: lane(tell({ who: 'villager', name: () => MING, line: () => 'lf_mom_out', next: 'lc_say', watch: DOOR, enter: () => { yard(false); mother(.9, -3.7, { r: 2.4, mood: 'sad' }); child(-1, -1.6, { r: 2.9, mood: 'wave' }); place(3.9, -.4); },
     text: () => V('外边: mẹ ngồi ở NGOÀI, quay lưng lại, đang thắp đèn. Quanh nhà là cả một hàng đèn. Chiếc nào cũng có tờ giấy bị gặm mất chữ.', '外边: his mother is OUTSIDE, her back to us, lighting a lantern. There is a whole row of them around the house. On every one, the paper is bitten and the word is gone.') })),
   lc_say: lane(errands(beside(() => { mother(-3.4, .2, { r: 2.6, mood: 'sad' }); child(3.3, .5, { r: -.4, mood: 'wave' }); }), { who: 'tripitaka', words: ['我', '到'], whole: true, next: 'lc_hug', after: V('Chiếc đèn rơi khỏi tay mẹ.', 'The lantern falls from her hands.'), rounds: [
     { slots: HOMES, want: ['我', '到家了'], about: ['我', '到'], line: lineOf('lf_im_home'), gag: homeGag, say: V('小明 há miệng mà không nói nên lời. Giúp cậu nói với mẹ: CON VỀ TỚI NHÀ RỒI!', '小明 opens his mouth, and nothing comes out. Help him tell his mother: I AM HOME!'),
       does: ([, what], right) => { clearCloth(); mother(.6, .2, { r: right ? -.6 : 2.4, mood: right ? 'cheer' : 'sad' }); child(-.6, .5, { r: right ? .6 : 0, mood: right ? 'cheer' : 'sad' }); if (what === '到饭店了') put('pigsy', -2.2, .4, { r: .4, bowl: true, mood: 'cheer' }); poof(right); } },
   ] })),
-  lc_hug: lane(tell({ who: 'villager', name: () => MOTHER, line: () => 'lf_you_home', next: 'lc_sorry', watch: DOOR, enter: () => { yard(true); mother(.45, -2.8, { r: -.5, mood: 'cheer' }); child(-.45, -2.6, { r: .5, mood: 'cheer' }); place(4, -.2); sfx.win(); later(.5, () => burst(0, 2.2, -2.8, 80, GOLD, 7)); },
+  lc_hug: lane(tell({ who: 'villager', name: () => MOTHER, line: () => 'lf_you_home', next: 'lc_sorry', watch: DOOR, enter: () => { yard(true); mother(.65, -2.8, { r: -.5, mood: 'cheer' }); child(-.6, -2.8, { r: .5, mood: 'cheer' }); place(4, -.2); sfx.win(); later(.5, () => burst(0, 2.2, -2.8, 80, GOLD, 7)); },
     text: () => V('Tối nào mẹ cũng viết tên con lên một chiếc đèn, và sáng ra chữ lại biến mất. Mẹ quên cái tên, nhưng chưa tối nào quên thắp đèn.', 'Every evening she wrote his name on a lantern, and every morning the word was gone. She forgot the name, but she never once forgot to light the lantern.') })),
   lc_sorry: lane(tell({ who: 'villager', name: () => V(itsName(), itsName()), line: () => 'lf_eat_me', next: 'lc_fine', watch: near(0, 5.2), enter: () => { small(0, -2.9, { mood: 'sad' }); show('lamp1', -1.4, -3.4, .72); show('lamp2', 1.4, -3.4, .72); place(3.8, .4); },
     text: () => V('Nó đếm từng vết răng của mình trên từng chiếc đèn. Rồi nó bước ra chỗ sáng. Bao nhiêu chữ đã nuốt, mà câu này là câu khó nói nhất.', 'It counts its own tooth marks, lantern by lantern. Then it steps into the light. It has swallowed so many words, and this one is the hardest to say.') })),
