@@ -97,3 +97,16 @@ The parcel contains a photograph of a ferry. On the back Lin has written that th
 - **Exit** · `l3s48c_end` → l3s49a_intro. Leave the outgoing link for the Stage 49 owner. Preserve Rest and resume.
 - **Specific test** · Show simultaneous and sequential versions using the same motions. Credit the paired expression once. No melody recognition is required.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built
+
+- **Module** `src/stages/land3stage48.ts` (steps `l3s48a_*`, `l3s48b_*`, `l3s48c_*`), set and props `src/world/gala.ts` (prefix `gl`, place `gala`), lines `data/stages/gala_lines.json` (`l3s48_*`), test `tests/integration/land3stage48.spec.ts`. New figure: `visitor`, the visiting student. An is there at every beginning and end.
+- **The student's name** is 小文 (Tiểu Văn, Xiaowen), so that the celebrity 大文 (Đại Văn, Dawen) differs by one character. 文 stands in no word list by itself; it is drawn from 课文's stroke data.
+- **48A** Four gift tables carry their signs in Chinese: 新年, 生日, 晚会, 游戏. The speaker says what a gift is for. A wrong table answers with its own sign, and the gift opens into a paper chain. The tag it pulls out says 林老师的.
+- **48B** Four doors: 外地, 名人, 游客, 老师. Three introductions are heard, and then the same ones backwards, in five rounds. Mixing up 大文 and 小文 has an answer of its own.
+- **48C** Puppets with the same two motions, at once or one after the other; each has a picture plate, `+` or `→`. 一边 counts for the first and the last line. The line with 先 and 再 counts for no word. The pair of 一边 in the written line counts once.
+- **The parcel** is something Lin forgot. The student wraps it up again and asks the player to take it back, so Stage 49 can begin with the ferry.
+- **Lin** is spoken of and never seen.
+- **Entry and exit** `l3s48a_intro` is not linked yet: Stage 47's last step must lead to it. `l3s48c_end` has no `next`: Stage 49 links it.
+- **Voice** `tools/voice/make_voice.py` now gives 外地 its falling 地 and 去过 its light 过.
+- **Base** The branch holds Stage 29's branch, for the loading of the HSK 3 lists.
