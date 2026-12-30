@@ -34,4 +34,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['四季', '季节'], ['季', '季节'], ['开花', '花'], ['雨衣', '衣服'], ['变', '变成'], ['凉快', '冷']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['春天', '秋天'], ['夏天', '冬天'], ['太阳', '月亮'], ['伞', '雨衣'], ['刮', '照']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the gym (Stage 42)', () => {
+    for (const [a, b] of [['体育', '体育馆'], ['练', '练习'], ['练习', '锻炼'], ['得分', '得:hsk3_0083'], ['得到', '得分'], ['运动会', '比赛']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['羽毛球', '网球'], ['球场', '体育馆'], ['提高', '水平'], ['参加', '得分'], ['运动员', '运动会']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

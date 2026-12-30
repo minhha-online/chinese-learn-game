@@ -102,9 +102,9 @@ const TURNS: { need: Season; key: string; words: string[]; meant: Both; said: Bo
 let turned = 0;
 const doors = (): void => { clearCloth(); for (const d of DOORS) show(TURNS.findIndex(t => t.need === d.k) < turned ? `fs${d.k}` : `fsd${d.k}`, d.x, -.7, .95); };
 /** What stands at the wrong place for a moment, and then all is as it was, if nothing else has happened. */
-const slip = (s: Step, act: (t: Target) => void, lay: () => void): Step => {
+export const slip = (s: Step, act: (t: Target) => void, lay: () => void, now = (): number => turned): Step => {
   const { go } = s; let n = 0;
-  s.go = () => go!().map(t => t.no ? { ...t, act: () => { t.act?.(); act(t); const mine = ++n, was = turned; later(2.6, () => { if (mine === n && was === turned) lay(); }); } } : t); return s;
+  s.go = () => go!().map(t => t.no ? { ...t, act: () => { t.act?.(); act(t); const mine = ++n, was = now(); later(2.6, () => { if (mine === n && was === now()) lay(); }); } } : t); return s;
 };
 const wheel = (): Step => {
   const s = byEar(craft, {
@@ -473,40 +473,46 @@ const SHADE_ASKS: Errand[] = [
       V('Trời tối sầm, gà đi ngủ, bác vấp phải xe rùa. MẶT TRỜI là 太阳!', 'It goes dark, the hens go to bed, and the keeper falls over a wheelbarrow. The SUN is 太阳!'), V('Nó ngồi phịch xuống, khói bốc lên nghi ngút. CHIẾU là 照.', 'Down it sits, and everything starts to smoke. To SHINE is 照.'), V('Trong vườn làm gì có xe! Bát Giới đi tìm bến xe buýt. CÂY là 树.', 'There is no car in the garden! Pigsy goes off to find the bus stop. A TREE is 树.')], got, ['太阳', '照在', '树上']) },
 ];
 
+/** A scene and three ways to finish the sentence about it. start: that sentence, with □ for what is missing. oops: what a wrong one would look like, and why it is wrong. */
+export interface Scene { strip: Thing; about: Both; start: string; want: string; signs: string[]; line: string; said: Both; oops: Record<string, [Thing, Both]>; /** The words a wrong one is about, when not all of the step's. */ words?: string[] }
 /** Three pictures in a row, and what they say together. One picture alone proves nothing, and the same three from the end to the start say the opposite. */
-const TRENDS: { strip: Thing; about: Both; start: string; want: string; signs: string[]; line: string; said: Both; oops: Record<string, [Thing, Both]> }[] = [
-  { strip: 'fstrenda', start: '天气', want: '越来越冷', signs: ['很冷', '越来越冷', '越来越热'], line: 'l3s39_weather_colder', about: V('Nhìn ba ảnh theo số 1, 2, 3.', 'Look at the pictures in the order 1, 2, 3.'), said: V('Đúng: nóng, mát, rồi lạnh buốt. Giờ đảo ngược ba tấm ảnh!', 'Right: hot, cool, and then freezing. Now the three pictures are turned round!'),
+const TRENDS: Scene[] = [
+  { strip: 'fstrenda', start: '天气□了。', want: '越来越冷', signs: ['很冷', '越来越冷', '越来越热'], line: 'l3s39_weather_colder', about: V('Nhìn ba ảnh theo số 1, 2, 3.', 'Look at the pictures in the order 1, 2, 3.'), said: V('Đúng: nóng, mát, rồi lạnh buốt. Giờ đảo ngược ba tấm ảnh!', 'Right: hot, cool, and then freezing. Now the three pictures are turned round!'),
     oops: { 很冷: ['fsone', V('很冷 chỉ kể một ảnh, ảnh số 3. Ảnh số 1 thì nóng mà! Phải nói cả ba ảnh.', '很冷 tells of one picture only, number 3. But number 1 is hot! Say what all three tell.')], 越来越热: ['fsmelt', V('越来越热 là càng lúc càng nóng. Người tuyết nghe xong chảy mất nửa người! Hãy đọc từ ảnh 1 tới ảnh 3.', '越来越热 is hotter and hotter. The snowman hears it, and half of it melts away! Read from picture 1 to picture 3.')] } },
-  { strip: 'fstrendb', start: '天气', want: '越来越热', signs: ['越来越热', '很热', '越来越冷'], line: 'l3s39_weather_hotter', about: V('Vẫn ba ảnh ấy, nhưng thứ tự đã đổi.', 'The same three pictures, but in another order.'), said: V('Đúng! Vẫn ba tấm ảnh ấy, đổi thứ tự là đổi cả câu chuyện. Giờ nhìn cái bóng.', 'Right! The same three pictures, but another order tells another story. Now look at the shadow.'),
+  { strip: 'fstrendb', start: '天气□了。', want: '越来越热', signs: ['越来越热', '很热', '越来越冷'], line: 'l3s39_weather_hotter', about: V('Vẫn ba ảnh ấy, nhưng thứ tự đã đổi.', 'The same three pictures, but in another order.'), said: V('Đúng! Vẫn ba tấm ảnh ấy, đổi thứ tự là đổi cả câu chuyện. Giờ nhìn cái bóng.', 'Right! The same three pictures, but another order tells another story. Now look at the shadow.'),
     oops: { 很热: ['fshot', V('很热 chỉ kể ảnh số 3. Ảnh số 1 đang có tuyết kia mà! Phải nói cả ba ảnh.', '很热 tells of picture 3 only. But there is snow in number 1! Say what all three tell.')], 越来越冷: ['fsfrozen', V('越来越冷 là càng lúc càng lạnh. Cánh cửa vườn đóng băng ngay! Thứ tự đã đảo lại rồi.', '越来越冷 is colder and colder. The garden door freezes at once! The order has been turned round.')] } },
-  { strip: 'fstrendc', start: '它', want: '越来越长', signs: ['越来越小', '很长', '越来越长'], line: 'l3s39_longer', about: V('它 là cái BÓNG của cây cọc.', 'Here 它 is the SHADOW of the post.'), said: V('Đúng: mặt trời xuống thấp, bóng dài ra. Còn một dải ảnh cuối.', 'Right: as the sun goes down, the shadow grows. One last strip.'),
+  { strip: 'fstrendc', start: '它□了。', want: '越来越长', signs: ['越来越小', '很长', '越来越长'], line: 'l3s39_longer', about: V('它 là cái BÓNG của cây cọc.', 'Here 它 is the SHADOW of the post.'), said: V('Đúng: mặt trời xuống thấp, bóng dài ra. Còn một dải ảnh cuối.', 'Right: as the sun goes down, the shadow grows. One last strip.'),
     oops: { 越来越小: ['fsmelt', V('越来越小 là càng lúc càng nhỏ. Người tuyết teo lại ngay! Nhưng cái bóng thì ảnh 1 ngắn, ảnh 3 dài.', '越来越小 is smaller and smaller, and the snowman shrinks at once! But the shadow is short in picture 1, and long in picture 3.')], 很长: ['fsdial', V('很长 chỉ kể ảnh số 3. Ở ảnh số 1 cái bóng ngắn tũn! Phải nói cả ba ảnh.', '很长 tells of picture 3 only. In number 1 the shadow is tiny! Say what all three tell.')] } },
-  { strip: 'fstrendd', start: '它', want: '越来越小', signs: ['越来越大', '越来越小', '很小'], line: 'l3s39_smaller', about: V('它 là VIÊN BĂNG trên bàn.', 'Here 它 is the ICE CUBE on the table.'), said: V('', ''),
+  { strip: 'fstrendd', start: '它□了。', want: '越来越小', signs: ['越来越大', '越来越小', '很小'], line: 'l3s39_smaller', about: V('它 là VIÊN BĂNG trên bàn.', 'Here 它 is the ICE CUBE on the table.'), said: V('', ''),
     oops: { 越来越大: ['fsfrozen', V('越来越大 là càng lúc càng to. Băng phồng lên, bít luôn cửa vườn! Viên băng đang tan mà.', '越来越大 is bigger and bigger. The ice swells and blocks the garden door! But the cube is melting.')], 很小: ['fsice', V('很小 chỉ kể ảnh số 3. Ở ảnh số 1 viên băng còn to đùng! Phải nói cả ba ảnh.', '很小 tells of picture 3 only. In number 1 the cube is still huge! Say what all three tell.')] } },
 ];
 const SIGN_X = [-.9, 1.8, 4.5];
-const trends = (): Step => {
+/** A step of scenes, each with the sentence that is true of it. */
+export const finishing = (list: readonly Scene[], o: Pick<Step, 'who' | 'name' | 'label' | 'words' | 'next' | 'after'> & { ask: Both; size?: number; /** Where the player starts, when the scene is too low to look over a head. */ from?: number }): Step => {
   let r = 0, still = false;
-  const lay = (): void => { clearCloth(); clearProps(); q.gone = []; show(TRENDS[r].strip, -3.6, 0, .92); TRENDS[r].signs.forEach((hz, i) => putBoard(i, { hz }, SIGN_X[i], -.1, SIGN_X[i], 9)); };
+  const lay = (): void => { clearCloth(); clearProps(); q.gone = []; show(list[r].strip, -3.6, 0, o.size ?? .92); list[r].signs.forEach((hz, i) => putBoard(i, { hz }, SIGN_X[i], -.1, SIGN_X[i], 9)); };
   const act = (what: Thing): void => { clearCloth(); clearProps(); show(what, 0, -1.6, 1.4); };
-  const back = (): void => { still = false; lay(); place(-1.9, 4.8); q.look = 0; paint(); };
+  const back = (): void => { still = false; lay(); place(o.from ?? -1.9, 4.8); q.look = 0; paint(); };
   const target = (hz: string, i: number): Target => {
-    const v = TRENDS[r], here = { x: SIGN_X[i], z: .9, reach: 1.3, y: 3.2, id: hz, words: ['越'], button: V('Chọn câu này', 'Choose this one') };
+    const v = list[r], here = { x: SIGN_X[i], z: .9, reach: 1.3, y: 3.2, id: hz, words: v.words ?? o.words, button: V('Chọn câu này', 'Choose this one') };
     if (hz !== v.want) return { ...here, no: v.oops[hz][1], act: () => { still = true; act(v.oops[hz][0]); burst(0, 1.4, -1.4, 24, GREY); later(3, back); } };
     return { ...here, act: () => {
-      clearProps(); clearCloth(); show(v.strip, 0, -1.6, 1.15); burst(0, 1.8, -1.2, 34, GOLD); if (r === TRENDS.length - 1) { solved(lineOf(v.line)); return; }
+      clearProps(); clearCloth(); show(v.strip, 0, -1.6, 1.15); burst(0, 1.8, -1.2, 34, GOLD); if (r === list.length - 1) { solved(lineOf(v.line)); return; }
       still = true; nextRound(v.said); say(lineOf(v.line)); q.t = -3.2; later(3.2, () => { r++; back(); });
     } };
   };
   return {
-    who: 'sandy', name: () => V('Ba tấm ảnh liền nhau', 'Three pictures in a row'), label: V('Cả ba ảnh kể chuyện gì?', 'What do all three tell?'), kind: 'T6', words: ['越'], next: 'l3s39c_pig', apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }),
-    get line() { return lineOf(TRENDS[r].line); },
-    get film() { return q.done ? undefined : () => ({ zh: [`${TRENDS[r].start}□了。`], open: false }); },
-    say: () => both(TRENDS[r].about, V('Câu nào kể đúng cả ba?', 'Which words are true of all three?')),
-    after: V('Một tấm ảnh chỉ nói bây giờ ra sao. Phải ba tấm mới nói được 越来越!', 'One picture only tells how it is now. It takes three to say 越来越!'),
-    enter: () => { r = 0; back(); }, go: () => still ? [] : TRENDS[r].signs.map(target),
+    who: o.who, name: o.name, label: o.label, kind: 'T6', words: o.words, next: o.next, after: o.after, apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }),
+    get line() { return lineOf(list[r].line); },
+    get film() { return q.done ? undefined : () => ({ zh: [list[r].start], open: false }); },
+    say: () => both(list[r].about, o.ask),
+    enter: () => { r = 0; back(); }, go: () => still ? [] : list[r].signs.map(target),
   };
 };
+const trends = (): Step => finishing(TRENDS, {
+  who: 'sandy', name: () => V('Ba tấm ảnh liền nhau', 'Three pictures in a row'), label: V('Cả ba ảnh kể chuyện gì?', 'What do all three tell?'), words: ['越'], next: 'l3s39c_pig', ask: V('Câu nào kể đúng cả ba?', 'Which words are true of all three?'),
+  after: V('Một tấm ảnh chỉ nói bây giờ ra sao. Phải ba tấm mới nói được 越来越!', 'One picture only tells how it is now. It takes three to say 越来越!'),
+});
 
 const THREE: Record<string, Step> = {
   l3s39c_intro: plot(halves(tell({
