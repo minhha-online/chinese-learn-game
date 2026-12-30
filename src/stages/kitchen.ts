@@ -41,7 +41,7 @@ const told = (vi: string, en: string, off: Both[], got: string[], want: string[]
 const counted = (reset: () => void, s: Step): Step => { const { enter } = s; return Object.assign(s, { enter: () => { reset(); enter?.(); } }); };
 /** What comes of an order: a photograph or a thing, and An beside it. */
 const shows = (what: KitchenProp, right: boolean): void => { clearCloth(); show(what, .9, .1, 1.1); an(-1.4, .4, { r: .4, mood: right ? 'cheer' : 'sad' }); poof(right); };
-const pig = (what: KitchenProp) => (): void => show(what, 1.4, .1);
+const pig = (what: KitchenProp) => (): void => show(what, .95, -.1, .9); // clear of the 不对 board
 const HEAR = { button: V('Tấm ảnh này', 'This photograph'), next1: V('Đúng tấm ảnh đó! Nghe tiếp.', 'That is the one! Listen again.') };
 
 // ---- Chapter 26A: Two names for one person --------------------------------------------------------------------------------------------
@@ -184,7 +184,7 @@ const ONE: Record<string, Step> = {
       { hz: '记得', at: 0, caption: V('nhớ', 'to remember'), line: '记得' },
       { hz: '忘了', at: 0, caption: V('quên rồi', 'forgot'), line: lineOf('gk_forget') },
     ],
-    say: i => [V('Viết vào lưng khung ảnh, từ trí nhớ! “Từ nhỏ”: 从.', 'Write on the back of the frames, from memory! “Since childhood”: 从.'), V('“Hồi nhỏ”: phần 矢 của 候.', '“When little”: the 矢 of 候.'), V('“Nhớ”: 记.', '“To remember”: 记.'), V('“Quên rồi”: 忘.', '“Forgot”: 忘.')][i],
+    say: i => [V('Viết vào lưng khung ảnh, từ trí nhớ! “Từ nhỏ”: chữ đầu.', 'Write on the back of the frames, from memory! “Since childhood”: the first one.'), V('“Hồi nhỏ”: phần còn thiếu của chữ cuối.', '“When little”: what is missing from the last one.'), V('“Nhớ”: chữ đầu, có lời nói bên trái.', '“To remember”: the first one, with speech on its left.'), V('“Quên rồi”: mất khỏi trái tim.', '“Forgot”: lost from the heart.')][i],
     after: V('Viết ra rồi thì khó mà quên!', 'Once it is written down, it is hard to forget!'),
   })),
   ga_pig: inside(2.5, readable(lies({
@@ -336,7 +336,7 @@ const TWO: Record<string, Step> = {
       { hz: '坐过车', at: 1, caption: V('từng đi xe rồi', 'have ridden before'), line: lineOf('gk_s_rode') },
       { hz: '第三次', at: 2, caption: V('lần thứ ba', 'the third time'), line: '次' },
     ],
-    say: i => [V('Dải ký ức thứ nhất, từ trí nhớ! “TỪNG đi xe rồi”: chữ sau 坐.', 'The first strip, from memory! “HAVE ridden before”: what follows 坐?'), V('“LẦN thứ ba”: 次.', '“The third TIME”: 次.')][i],
+    say: i => [V('Dải ký ức thứ nhất, từ trí nhớ! “TỪNG đi xe rồi”: chữ sau 坐.', 'The first strip, from memory! “HAVE ridden before”: what follows 坐?'), V('“LẦN thứ ba”: chữ cuối.', '“The third TIME”: the last one.')][i],
     after: V('坐过车, 第三次. Chuyến xe ấy không ai lấy đi được nữa.', '坐过车, 第三次. Nobody can take that ride away now.'),
   })),
   gb_say: inside(3, counted(() => { turnB = 0; }, errands(beside(askDays), {
@@ -347,7 +347,7 @@ const TWO: Record<string, Step> = {
     who: 'tripitaka', words: [SPEND, '生日'], hide: true, next: 'gb_pig',
     get only() { return gaps({ 过: [3, 4, 5], 生: [2, 3, 4] }); },
     holes: [{ hz: '过生日', at: [0, 1], caption: V('mừng sinh nhật', 'to spend a birthday'), line: lineOf('gk_s_party') }],
-    say: () => V('Dải ký ức thứ hai, từ trí nhớ! “MỪNG sinh nhật”: chữ đứng trước 生日, rồi 生.', 'The second strip, from memory! “To SPEND a birthday”: what stands before 生日, then 生.'),
+    say: () => V('Dải ký ức thứ hai, từ trí nhớ! “MỪNG sinh nhật”: ba chữ, hai chữ đầu bị mất.', 'The second strip, from memory! “To SPEND a birthday”: the first two of three are gone.'),
     after: V('Hai dải ký ức, hai chữ 过: một chuyến xe đã đi, một ngày đang vui.', 'Two strips, two 过: a ride that is over, and a day that is going on.'),
   })),
   gb_pig: inside(3, readable(lies({
@@ -503,7 +503,7 @@ const THREE: Record<string, Step> = {
       { hz: '送你', at: 0, caption: V('đưa bạn về', 'to see you home'), line: '送' },
       { hz: '事情', at: [0, 1], caption: V('sự việc, chuyện', 'a matter'), line: '事情' },
     ],
-    say: i => [V('Viết tờ giấy cuối cho bà, từ trí nhớ! “Tuần sau”: 周.', 'Write the last slip for her, from memory! “Next week”: 周.'), V('“ĐƯA bạn về”: 送.', '“To SEE you home”: 送.'), V('“Chuyện cần kể”: 事, rồi phần 青 của 情.', '“Something to tell”: 事, then the 青 of 情.')][i],
+    say: i => [V('Viết tờ giấy cuối cho bà, từ trí nhớ! “Tuần sau”: chữ cuối.', 'Write the last slip for her, from memory! “Next week”: the last one.'), V('“ĐƯA bạn về”: chữ đầu.', '“To SEE you home”: the first one.'), V('“Chuyện cần kể”: chữ đầu, rồi phần còn thiếu cạnh trái tim.', '“Something to tell”: the first one, then what is missing beside the heart.')][i],
     after: V('Bà gấp tờ giấy, cất vào mũ lái xe.', 'She folds the slip and tucks it into her driver’s cap.'),
   })),
   gc_pig: inside(3, readable(lies({
