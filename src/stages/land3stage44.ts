@@ -114,10 +114,10 @@ const ITEM: Record<string, Both> = {
 };
 
 const ONE: Record<string, Step> = {
-  l3s44a_intro: room(halves(tell({
+  l3s44a_intro: room(tell({
     who: 'villager', name: () => EATER, line: () => 'l3s44_ear', next: 'l3s44a_teach1', watch: ROOM, enter: () => { fresh(); pair('sad', 'wave'); },
-    text: () => V('Phòng chụp của cô Lâm! Máy ảnh còn đây, người thì không. Cô họa sĩ vẽ lại tấm ảnh gia đình theo cuộn băng cũ, mà mặt ai cũng buồn thiu. Quỷ Nuốt Chữ áp tai vào băng: hình như có giọng ai…', 'Lin’s own studio! The camera is here, but Lin is not. The painter is copying a family photo by listening to an old tape, and every face looks miserable. The Word-Eater puts an ear to the tape: is that somebody’s voice?'),
-  }))),
+    text: () => V('Phòng chụp của cô Lâm, mà cô không có đây! Cô họa sĩ nghe băng cũ, vẽ lại ảnh gia đình: mặt ai cũng buồn thiu.', 'Lin’s own studio, and no Lin! The painter copies a family photo by listening to an old tape: every face looks miserable.'),
+  })),
   l3s44a_teach1: room(teach({
     who: 'sandy', next: 'l3s44a_read',
     list: [
@@ -139,7 +139,8 @@ const ONE: Record<string, Step> = {
   l3s44a_hear1: hearFour({ row: SHOTS, calls: SHOT_CALLS, name: TAPE, next: 'l3s44a_ink1', say: V('Cuộn băng quay. Nghe rồi tới đúng cảnh!', 'The tape is turning. Listen, and go to the right scene!'), after: V('Hình nào tiếng nấy! Cô họa sĩ tháo tai nghe, ngạc nhiên.', 'Every picture has its sound! The painter takes off the headphones, surprised.') }),
   l3s44a_ink1: room(mend({
     who: 'tripitaka', words: ['照相', '面前', '画家', '表演'], trace: true, hide: true, next: 'l3s44a_teach2',
-    get only() { return { 照: PARTS.照, 相: PARTS.相, 演: PARTS.演, ...gaps({ 面: PARTS.面, 前: PARTS.前, 家: PARTS.家, 表: [4, 5, 6, 7] }) }; },
+    /* each is written twice, so all that is long is written in part */
+    only: { 照: PARTS.照, 相: PARTS.相, 面: PARTS.面, 前: PARTS.前, 家: PARTS.家, 表: [4, 5, 6, 7], 演: PARTS.演 },
     holes: [
       { hz: '我们照相吧', at: [2, 3], caption: V('chụp ảnh đi', 'let’s take a photo'), line: '照相' }, { hz: '在我面前', at: [2, 3], caption: V('trước mặt mình', 'in front of me'), line: '面前' },
       { hz: '她是画家', at: 3, caption: V('cô ấy là họa sĩ', 'she is a painter'), line: '画家' }, { hz: '看表演', at: [1, 2], caption: V('xem biểu diễn', 'watch a performance'), line: '表演' },
@@ -158,7 +159,7 @@ const ONE: Record<string, Step> = {
     after: V('一个节目 là một tiết mục. Đeo 耳机 vào là nghe được 音乐!', '一个节目 is one item of a show. Put on your 耳机 and you hear the 音乐!'),
   })),
   l3s44a_signs: room(impostor({
-    who: 'sandy', words: ['节目', '音乐', '耳机'], next: 'l3s44a_show', say: V('Bát Giới dán nhãn cho kho đồ. Một tấm sai! Tấm nào?', 'Pigsy has labelled the storeroom, and one label is wrong. Which?'), after: V('Nhãn đúng cả rồi. Đeo tai nghe vào thôi!', 'Every label is right. On with the headphones!'),
+    who: 'sandy', words: ['节目', '音乐', '耳机', '画家', '照相'], next: 'l3s44a_show', say: V('Bát Giới dán nhãn cho kho đồ. Một tấm sai! Tấm nào?', 'Pigsy has labelled the storeroom, and one label is wrong. Which?'), after: V('Nhãn đúng cả rồi. Đeo tai nghe vào thôi!', 'Every label is right. On with the headphones!'),
     rounds: [
       { said: V('Đúng! Đeo lên tai: 耳机. Thêm lượt nữa.', 'Right! It goes over the ears: 耳机. Once more.'), stands: [wrong('电话', 'zlphones', '耳机', ['耳机']), fine('音乐', 'zlmusic', 'Máy hát với nốt nhạc: 音乐 đúng rồi.', 'A gramophone and its notes: 音乐 is right.', ['音乐']), fine('画家', 'zlpainter', 'Người đang vẽ: 画家 đúng rồi.', 'Somebody painting: 画家 is right.', ['画家'])] },
       { said: V('Đúng! Tiếng từ máy hát là 音乐. Lượt cuối.', 'Right! What comes out of a gramophone is 音乐. Last one.'), stands: [fine('三个节目', 'zlprogram', 'Tờ chương trình có ba mục: 三个节目 đúng rồi.', 'The sheet lists three items: 三个节目 is right.', ['节目']), fine('耳机', 'zlphones', 'Hai miếng úp lên tai: 耳机 đúng rồi.', 'Two cushions for the ears: 耳机 is right.', ['耳机']), wrong('照相', 'zlmusic', '音乐', ['音乐', '照相'])] },
@@ -290,7 +291,7 @@ const TWO: Record<string, Step> = {
     after: V('难过 là buồn trong lòng, 哭 là khóc ra nước mắt, 生气 là bốc khói!', '难过 is to be sad, 哭 is to shed tears, and 生气 lets off steam!'),
   })),
   l3s44b_signs: room(impostor({
-    who: 'sandy', words: ['哭', '生气', '难过', '声音'], next: 'l3s44b_click', say: V('Cô họa sĩ đặt tên cho mấy bức phác. Một tấm sai! Tấm nào?', 'The painter has named these sketches, and one name is wrong. Which?'), after: V('Tên nào cũng đúng! Nhưng hôm đó ai cảm thấy gì, phải để họ tự nói.', 'Every name is right! But how they felt that day, only they can tell.'),
+    who: 'sandy', words: ['哭', '生气', '难过', '声音', '难听', '耳朵', '声'], next: 'l3s44b_click', say: V('Cô họa sĩ đặt tên cho mấy bức phác. Một tấm sai! Tấm nào?', 'The painter has named these sketches, and one name is wrong. Which?'), after: V('Tên nào cũng đúng! Nhưng hôm đó ai cảm thấy gì, phải để họ tự nói.', 'Every name is right! But how they felt that day, only they can tell.'),
     rounds: [
       { said: V('Đúng! Nước mắt thành vũng: 哭. Thêm lượt nữa.', 'Right! A whole puddle of tears: 哭. Once more.'), stands: [fine('难听', 'zlugly', 'Bịt cả hai tai lại: 难听 đúng rồi.', 'Both ears covered: 难听 is right.', ['难听']), fine('耳朵疼', 'zlear', 'Tai sưng đỏ: 耳朵疼 đúng rồi.', 'A red, swollen ear: 耳朵疼 is right.', ['耳朵']), wrong('睡觉', 'zlcry', '哭', ['哭'])] },
       { said: V('Đúng! Bốc khói thế kia là 生气. Lượt cuối.', 'Right! Steam from both ears: 生气. Last one.'), stands: [wrong('高兴', 'zlangry', '生气', ['生气']), fine('大声说', 'zlloud', 'Nói qua cái loa: 大声说 đúng rồi.', 'Speaking through a megaphone: 大声说 is right.', ['声']), fine('哭', 'zlcry', 'Nước mắt thành vũng: 哭 đúng rồi.', 'A puddle of tears: 哭 is right.', ['哭'])] },
@@ -379,7 +380,7 @@ const THREE: Record<string, Step> = {
   }),
   l3s44c_hear1: hearFour({ row: FEELS, calls: FEEL_CALLS, name: TAPE, next: 'l3s44c_ink1', say: V('Ai đang nói câu này? Nghe rồi tới đó!', 'Who is saying this? Listen, and go there!'), after: V('Bạn nghe được cả điều trong lòng họ!', 'You can hear what is in their hearts!') }),
   l3s44c_ink1: room(mend({
-    who: 'tripitaka', words: ['感到', '心里', '身边'], trace: true, hide: true, next: 'l3s44c_teach2', get only() { return { 感: PARTS.感, ...gaps({ 到: [6, 7], 心: [1, 2, 3], 里: [4, 5, 6], 身: [3, 4, 5, 6], 边: [2, 3, 4] }) }; },
+    who: 'tripitaka', words: ['感到', '心里', '身边'], trace: true, hide: true, next: 'l3s44c_teach2', get only() { return { 感: PARTS.感, 到: [6, 7], 身: [3, 4, 5, 6], 边: [2, 3, 4], ...gaps({ 心: [1, 2, 3], 里: [4, 5, 6] }) }; },
     holes: [{ hz: '感到很高兴', at: [0, 1], caption: V('cảm thấy rất vui', 'feel very happy'), line: '感到' }, { hz: '我心里', at: [1, 2], caption: V('trong lòng mình', 'in my heart'), line: '心里' }, { hz: '在你身边', at: [2, 3], caption: V('ở bên bạn', 'by your side'), line: '身边' }],
     say: i => [V('Giấy ngấm thuốc rửa ảnh, chữ mờ dần! “Cảm thấy rất vui”: trái tim ở dưới, rồi tới.', 'The notes are soaked, and the words fade! “Feel very happy”: the heart below, then to reach.'), V('“Trong lòng mình”: trái tim, rồi trong.', '“In my heart”: heart, then inside.'), V('“Ở bên bạn”: thân mình, rồi bên.', '“By your side”: body, then side.')][i],
     after: V('Chữ hiện lại rồi. Thêm ba từ nữa để kể cho hết chuyện!', 'The words are back. Three more, and the whole story can be told!'),
@@ -394,7 +395,7 @@ const THREE: Record<string, Step> = {
     after: V('好像 là hình như, chưa chắc. 突然 là đột nhiên. 发现 là nhận ra điều chưa ai thấy!', '好像 only seems so. 突然 is all of a sudden. 发现 is to find what nobody had seen!'),
   })),
   l3s44c_signs: room(impostor({
-    who: 'sandy', words: ['好像', '突然', '发现', '身边'], next: 'l3s44c_seem', say: V('Mấy tấm phim cũ có chú thích. Một tấm sai! Tấm nào?', 'The old stills have captions, and one is wrong. Which?'), after: V('Chú thích đúng cả! Giờ nghe xem mặt và lòng có giống nhau không.', 'Every caption is right! Now hear whether face and heart say the same.'),
+    who: 'sandy', words: ['好像', '突然', '发现', '身边', '心里'], next: 'l3s44c_seem', say: V('Mấy tấm phim cũ có chú thích. Một tấm sai! Tấm nào?', 'The old stills have captions, and one is wrong. Which?'), after: V('Chú thích đúng cả! Giờ nghe xem mặt và lòng có giống nhau không.', 'Every caption is right! Now hear whether face and heart say the same.'),
     rounds: [
       { said: V('Đúng! Kéo khăn ra thì thấy mèo: 发现. Thêm lượt nữa.', 'Right! Under the cloth there was a cat: 发现. Once more.'), stands: [fine('好像是狗', 'zlseem', 'Bóng trông như con chó: 好像是狗 đúng rồi.', 'The shadow looks like a dog: 好像是狗 is right.', ['好像']), wrong('睡觉', 'zlfind', '发现', ['发现']), fine('在身边', 'zlside', 'Ngồi sát bên nhau: 在身边 đúng rồi.', 'Sitting side by side: 在身边 is right.', ['身边'])] },
       { said: V('Đúng! Chỉ là trông giống thôi: 好像. Lượt cuối.', 'Right! It only looks like one: 好像. Last one.'), stands: [wrong('好吃', 'zlseem', '好像', ['好像']), fine('发现了猫', 'zlfind', 'Kéo khăn ra thấy mèo: 发现了猫 đúng rồi.', 'A cat under the cloth: 发现了猫 is right.', ['发现']), fine('突然站起来', 'zlsudden', 'Đang ngồi thì bật dậy: 突然站起来 đúng rồi.', 'Up from the chair in one jump: 突然站起来 is right.', ['突然'])] },
@@ -458,7 +459,7 @@ const THREE: Record<string, Step> = {
   l3s44c_end: room({
     who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(LENS_C, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s44a_intro') }],
     enter: () => { show('zlalbum', -3.2, -3.3, .95); pair('cheer', 'cheer'); tomorrow(...LENS_C); sfx.win(); later(.6, () => say(lineOf('l3s44_t_laugh'))); },
-    say: V('Khung phim cuối đã được giữ lại! Trong cuốn album gia đình có một người phụ nữ mặc áo giống hệt cô Lâm. Chắc bà ấy biết phần còn lại của câu chuyện. Mai mình đi tìm nhé!', 'The extra frame is saved! In the family album there is a woman in a coat just like Lin’s. She must know the rest of the story. Let us look for her. To be continued!'),
+    say: V('Khung phim cuối giữ được rồi! Trong album có một bà mặc áo giống hệt cô Lâm. Mai mình đi tìm bà nhé!', 'The last frame is saved! In the album is a woman in a coat just like Lin’s. Tomorrow we look for her!'),
   }, true),
 };
 

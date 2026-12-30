@@ -429,7 +429,7 @@ const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
 const SHORT: Record<string, Both> = { 了: V('', 'done'), 吗: V('', '...?') };
 /** The words won, and how far each one has come: the card at the end of a stage. */
 export function wonCard(words: readonly string[], o: { clean: number; asked: number }): string {
-  const many = words.length > 8 || words.length > 6 && save.lang === 'vi' && words.some(hanVietOf); // a line more on each card
+  const many = words.length > 8 || words.length > 5 && save.lang === 'vi' && words.some(hanVietOf); // a line more on each card
   const one = (w: string): string => {
     const e = book.get(w), r = save.words[e.id], hv = hanVietOf(w), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
     return `<div class="card"><b${!many && w.length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${drawn(w)}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;

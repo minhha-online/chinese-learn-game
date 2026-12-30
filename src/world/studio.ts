@@ -136,7 +136,7 @@ export const studioProp = (what: string): THREE.Group | null => MADE[what]?.() ?
 export function photoStudio(): THREE.Group {
   const root = N(), floor = canvasTex(1024, 1024, c => { for (let y = 0; y < 16; y++) for (let x = 0; x < 5; x++) { c.fillStyle = ['#b98552', '#c18d59', '#b07c4a', '#bb8956'][(x * 3 + y * 5) % 4]; c.fillRect(x * 256 - (y % 2) * 128, y * 64, 253, 61); } });
   floor.repeat.set(3, 3); M(root, geo('zlground', () => new THREE.PlaneGeometry(44, 44)), mat(0xffffff, { k: 'zlground', map: floor }), 0, 0, 0, -Math.PI / 2).castShadow = false;
-  M(root, box(44, 13, .4), 0x8fb0ae, 0, 6.5, -10.4); M(root, box(44, 1.3, .5), 0x6a8f90, 0, .65, -10.3); M(root, box(44, .16, .6), STRIPE, 0, 1.34, -10.3);
+  M(root, box(44, 30, .4), 0x8fb0ae, 0, 15, -10.4); M(root, box(44, 1.3, .5), 0x6a8f90, 0, .65, -10.3); M(root, box(44, .16, .6), STRIPE, 0, 1.34, -10.3);
   // The paper wall, which is the shadow screen too.
   M(root, box(8.8, 6, .1), 0xfff1cf, 0, 3.4, -9.4); M(root, tube(.17, .17, 9.6, 14), C.wood, 0, 6.5, -9.4, 0, 0, Math.PI / 2); for (const s of [-1, 1]) for (let i = 0; i < 5; i++) M(root, tube(.3, .38, 6.2, 12), i % 2 ? 0xb02a2c : 0xc9363a, s * (5 + i * .5), 3.3, -9.3 + (i % 2) * .16);
   camera(root, -6.6, 0, -6.4, 1.55).rotation.y = .75;

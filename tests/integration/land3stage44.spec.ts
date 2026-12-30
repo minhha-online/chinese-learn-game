@@ -157,11 +157,17 @@ const split = (page: Page): Promise<string[]> => page.evaluate(words => [...docu
   const all = [...line.querySelectorAll('svg.hz')].map(a => { const r = a.getBoundingClientRect(); return { ch: a.getAttribute('aria-label')!, y: r.top + r.height / 2 }; });
   return all.flatMap((a, i) => words.filter(w => all.slice(i, i + w.length).map(x => x.ch).join('') === w && Math.abs(all[i + w.length - 1].y - a.y) > 12));
 }), Object.keys(IDS).filter(w => w.length > 1));
+/** What sticks out of the panel, and a card whose last line is cut off. */
+const cut = (page: Page): Promise<string[]> => page.evaluate(() => {
+  const box = document.querySelector('#panel')!.getBoundingClientRect(), card = document.querySelector<HTMLElement>('#sheet')!;
+  const out = [...document.querySelectorAll('#panel button, #panel .line, #panel .line svg')].filter(e => e.getBoundingClientRect().width && e.getBoundingClientRect().right > box.right).map(e => `sticks out: ${e.textContent || e.getAttribute('aria-label')}`);
+  return [...out, ...!card.hidden && card.classList.contains('cards') && card.scrollHeight > card.clientHeight + 1 ? ['the card is cut off'] : []];
+});
 const SCREENS = [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const;
-for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) test(`no row of text from ${first} on starts with a mark, and no short word is torn (${name})`, async ({ page }) => {
+for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) test(`no row of text from ${first} on starts with a mark, no short word is torn, and nothing is cut off (${name})`, async ({ page }) => {
   await page.setViewportSize(viewport);
   const p = await visit(page, 'picnic', { step: first }), bad: string[] = [];
-  const look = async (): Promise<void> => { const { quest } = await p.state(); bad.push(...[...await torn(page), ...await split(page)].map(t => `${quest} ${t}`)); };
+  const look = async (): Promise<void> => { const { quest } = await p.state(); bad.push(...[...await torn(page), ...await split(page), ...await cut(page)].map(t => `${quest} ${t}`)); };
   for (let i = 0; i < 80 && (await p.state()).quest !== last; i++) { await look(); await p.answer({ done: look }); }
   await look();
   expect(bad).toEqual([]);

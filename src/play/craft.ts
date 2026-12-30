@@ -32,6 +32,8 @@ const BETWEEN = .92;
 export interface Lesson { ch: string; word: string; only?: number[]; say: Both; does: () => void }
 export function teach(c: Craft, o: { who: Step['who']; list: Lesson[]; next: string; after: Both; view?: Partial<Focus>; enter?: () => void }): Step {
   const VIEW: Focus = { x: 0, y: 2, z: -2.4, d: 10.5, side: .2, yaw: 0, pitch: .12, tall: { y: 1.4, d: 13 }, ...o.view }, words = [...new Set(o.list.map(l => l.word))], many = words.length > 3;
+  /** Four long readings leave no room for the note before each on a phone. */
+  const note = (): string => words.reduce((n, w) => n + book.get(w).pinyin.length, 0) > 26 ? '' : '♪ ';
   return {
     who: o.who, teach: true, words, next: o.next, focus: () => VIEW, aside: true, at: () => me,
     enter: () => { c.place(5.2, 2.4); o.enter?.(); }, say: () => q.done ? o.after : o.list[q.pad!.at].say,
@@ -40,7 +42,7 @@ export function teach(c: Craft, o: { who: Step['who']; list: Lesson[]; next: str
       onStroke: part => { const l = o.list[Math.round(part * o.list.length) - 1]; say(l.word); l.does(); },
     },
     card: () => pictureCard(words), cardAfter: CARD_AFTER,
-    buttons: () => q.done ? words.map((w, i) => { const py = book.get(w).pinyin; return { text: many ? V(`♪ ${py}`, `♪ ${py}`) : V(`Nghe “${py}”`, `Hear “${py}”`), key: String(i + 1), press: () => say(w) }; }) : [],
+    buttons: () => q.done ? words.map((w, i) => { const py = book.get(w).pinyin; return { text: many ? V(`${note()}${py}`, `${note()}${py}`) : V(`Nghe “${py}”`, `Hear “${py}”`), key: String(i + 1), press: () => say(w) }; }) : [],
   };
 }
 
