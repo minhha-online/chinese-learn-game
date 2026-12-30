@@ -418,7 +418,7 @@ const TWO: Record<string, Step> = {
     after: V('我们得想个办法: mình phải nghĩ ra cách thôi. Tên trùng không sao, trùng cả giờ mới khó!', '我们得想个办法: we have to find a way. One name twice is no trouble. One name twice at one time is!'),
   })),
   l3s47b_pig: inside(readable(lies({
-    words: ['同意', '难题', '名单', '办法'], next: 'l3s47b_end',
+    words: ['同意', '难题', '解决'], next: 'l3s47b_end',
     say: V('Lượt hai: hình đã đổi chỗ, và Bát Giới tổng kết. Khớp thì tới 对, không khớp thì tới 不对!', 'Second pass: the pictures have changed places, and Pigsy sums up. If it fits, walk to 对. If not, to 不对!'),
     after: V('Cách của Bát Giới: mời thêm hai chiếc áo nữa.', 'Pigsy’s way to do it: invite two more coats.'),
     rounds: [
