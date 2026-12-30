@@ -5,7 +5,7 @@ import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { test } from 'node:test';
-import { board, claim, clashText, clashes, connecting, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
+import { board, claim, clashText, clashes, commonFiles, connecting, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
 
 const TOOL = resolve('tools/handover/handover.mjs');
 const STATUS = `# Status
@@ -91,6 +91,12 @@ test('a stage that is taken, or a branch that has a stage, cannot claim', () => 
   assert.throws(() => claim(STATUS, { n: 11, who: 'Codex', branch: 'x', date: '' }), /not free/);
   assert.throws(() => claim(STATUS, { n: 10, who: 'Codex', branch: 'x', date: '' }), /not free/);
   assert.throws(() => claim(STATUS, { n: 13, who: 'Claude', branch: 'claude/two', date: '' }), /already builds Stage 11/);
+});
+
+test('a branch that took in main and an earlier stage shares the files of both places where they parted', () => {
+  const trees = { m1: 'old.ts\n', s27: 'old.ts\njourney.ts\n' };
+  const git = (what, ...rest) => what === 'ls-tree' ? trees[rest.at(-1)] : rest.includes('--all') ? 'm1\ns27\n' : 'm1\n';
+  assert.deepEqual([...commonFiles(git)('a', 'b')].sort(), ['journey.ts', 'old.ts']);
 });
 
 test('the board says whose turn it is, what clashes and what is free', () => {

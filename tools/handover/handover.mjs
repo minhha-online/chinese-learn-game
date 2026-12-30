@@ -10,7 +10,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { board, claim, clashText, clashes, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
+import { board, claim, clashText, clashes, commonFiles, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
 
 const REPO = 'minhha-online/chinese-learn-game', MAIN = 'refs/remotes/origin/main';
 process.env.TZ = 'UTC'; // for the times that git writes
@@ -40,13 +40,7 @@ function part(n, ref, paths) {
 }
 /** What a branch adds to main. */
 const added = (n, ref) => part(n, ref, list(git('diff', '--no-renames', '--name-only', '--diff-filter=A', `${MAIN}...${ref}`)));
-/** The files that two branches had already where they parted: one is built on top of the other. */
-const common = (a, b) => {
-  if (a.n === 'main') return new Set();
-  const base = git('merge-base', a.ref, b.ref).trim(); if (!trees.has(base)) trees.set(base, new Set(list(git('ls-tree', '-r', '--name-only', base))));
-  return trees.get(base);
-};
-const trees = new Map();
+const common = (a, b) => shared(a.ref, b.ref), shared = commonFiles(git);
 
 /** The files that git cannot merge by itself between two commits (git 2.38 or newer). */
 function unmerged(a, b) {

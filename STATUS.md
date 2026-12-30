@@ -36,7 +36,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 49, The quiet bank | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-49` ([plan](design/stage-49-plan.md)). Being built there; connects after Stage 48 |
 | Stage 50, A class of twenty-one | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-50` ([plan](design/stage-50-plan.md)). Being built there; connects after Stage 49 |
 | Stage 51, The line under the picture | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-51` ([plan](design/stage-51-plan.md)). Being built there; connects after Stage 50 |
-| Stage 52, The invitation that can say no | doing | Claude, 2026-12-30 | On branch `claude/project-thread-0mlsdc-stage-52` ([plan](design/stage-52-plan.md)). Being built there; connects after Stage 51 |
+| Stage 52, The invitation that can say no | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-0mlsdc-stage-52` ([plan](design/stage-52-plan.md)): 164 browser tests, the unit tests and the story test pass there. Waiting its turn: connects after Stage 51, whose last step must lead on to `l3s52a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 53, One second after | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-53` ([plan](design/stage-53-plan.md)). Being built there; connects after Stage 52 |
 
 ## Stages
@@ -120,6 +120,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 52 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 51. The handover board no longer reports names as clashing when a later stage was built on top of an earlier one.
 - 2026-12-30, Claude: Stage 24 is on `main` after Stage 23 (`xc_end -> qa_intro`), with 20 new words; every test passed there.
 - 2026-12-30, Claude: Stage 48 is built and tested on its branch, with 97 new voice clips, and waits to connect after Stage 47.
 - 2026-12-30, Claude: Stage 42 is built and tested on its branch and waits to connect after Stage 41. Its branch also fixes the morning gate, which credited an answer about 得 to another word written the same.
@@ -129,4 +130,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 53.
 - 2026-12-30, Claude: Stage 38 is built and all its tests pass; it waits for Stage 37.
 - 2026-12-30, Claude: Stage 41 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 40.
-- 2026-12-30, Claude: Stage 43 is built and all its tests pass; it waits for Stage 42.
