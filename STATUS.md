@@ -24,6 +24,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 34, A house in a suitcase | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd` ([plan](design/stage-34-plan.md)). Being built there; connects after Stage 33 |
 | Stage 35, Dinner for an empty chair | doing | Claude, 2026-12-30 | On branch `claude/modest-bohr-a0150w` ([plan](design/stage-35-plan.md)). Being built there; connects after Stage 34 |
 | Stage 36, A cake by the half kilo | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-36` ([plan](design/stage-36-plan.md)). Being built there; connects after Stage 35 |
+| Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | On branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)). Being built there; connects after Stage 36 |
 
 ## Stages
 
@@ -65,7 +66,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 34, A house in a suitcase | doing | - | See "Going on now" |
 | 35, Dinner for an empty chair | doing | - | See "Going on now" |
 | 36, A cake by the half kilo | doing | - | See "Going on now" |
-| 37, The coat with nobody in it | todo | - | [Plan](design/stage-37-plan.md) ready. Connect after Stage 36 |
+| 37, The coat with nobody in it | doing | - | See "Going on now" |
 | 38, The panda's second shadow | todo | - | [Plan](design/stage-38-plan.md) ready. Connect after Stage 37 |
 | 39, Four seasons before lunch | todo | - | [Plan](design/stage-39-plan.md) ready. Connect after Stage 38 |
 | 40, The class that never graduates | todo | - | [Plan](design/stage-40-plan.md) ready. Connect after Stage 39 |
@@ -105,6 +106,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 37.
 - 2026-12-30, Claude: claimed Stage 36.
 - 2026-12-30, Claude: claimed Stage 35.
 - 2026-12-30, Claude: claimed Stage 34.
@@ -114,4 +116,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 31.
 - 2026-12-30, Antigravity: claimed Stage 30.
 - 2026-12-30, Claude: Stage 27 is built and tested on its branch, and waits to connect after Stage 26.
-- 2026-12-30, Claude: claimed Stage 29.
