@@ -17,7 +17,8 @@ export const nameOf = (w: Who): string => T(NAMES[w]);
 /** One character drawn from its strokes, so it looks the same on every device. */
 export const svg = (ch: string): string => `<svg class="hz" viewBox="0 -900 1024 1024" role="img" aria-label="${ch}"><g transform="scale(1,-1)">${HZ[ch].s.map(d => `<path d="${d}"/>`).join('')}</g></svg>`;
 const safe = (c: string): string => c === '<' ? '&lt;' : c === '&' ? '&amp;' : c;
-const drawn = (s: string): string => [...s].map(ch => HZ[ch] ? svg(ch) : ch === '。' ? '<span lang="zh">.</span>' : ch === '！' ? '!' : ch === '，' ? ', ' : ch === '？' ? '?' : safe(ch)).join('');
+/** The same for a narrow card or note, where a row may break beside any character. */
+export const drawn = (s: string | Both): string => [...T(s)].map(ch => HZ[ch] ? svg(ch) : ch === '。' ? '<span lang="zh">.</span>' : ch === '！' ? '!' : ch === '，' ? ', ' : ch === '？' ? '?' : safe(ch)).join('');
 /** A text with its Chinese characters drawn. A browser may break a row beside any drawing, so a Chinese word of up to four characters stays in one piece, and the marks around it stay with it. */
 export const rich = (s: string | Both): string => T(s).split(/([“(]*\p{Script=Han}+[。！？，.,!?:;”…)]*)/u).map((part, i) => {
   if (i % 2 === 0) return drawn(part);
