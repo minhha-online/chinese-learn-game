@@ -215,7 +215,7 @@ const wantsToo = (): Wish => { const told = speech(false) === 'short', words = t
 
 const NAMES = [['大口', 'nm_big_mouth', V('Miệng Rộng', 'Big Mouth')], ['小猫', 'nm_kitty', V('Mèo Con', 'Kitty')], ['好吃', 'nm_yummy', V('Ngon Lắm', 'Yummy')]] as const;
 /** The name the player gave to the Word-Eater. */
-const itsName = (): string => NAMES.find(n => n[0] === save.at.picnic_name)?.[0] ?? NAMES[0][0];
+export const itsName = (): string => NAMES.find(n => n[0] === save.at.picnic_name)?.[0] ?? NAMES[0][0];
 const FRIEND = [['它', '他'], ['是', '不是'], ['我的朋友', '我的菜']];
 const vouch = ([, is, what]: string[], right: boolean): void => { clearCloth(); small(-.9, .7, { mood: right ? 'cheer' : 'sad', r: right ? .3 : 0 }); put('ba', 1, .5, { r: -.4, mood: right ? 'cheer' : is === '不是' ? 'angry' : 'wave' }); if (what === '我的菜') show('pot', 2.4, .2); poof(right); };
 const vouchGag = ([who, is, what]: string[]): Both => who === '他' ? V('Bác lái đò nhìn quanh: “Người nào?” 他 là một người đàn ông. Nó đâu phải người: 它!', 'The ferryman looks around: “What man?” 他 is a man. It is no person: 它!')
@@ -279,7 +279,7 @@ const THREE: Record<string, Step> = {
     { slots: FRIEND, want: ['它', '是', '我的朋友'], about: ['它们', '是', '朋友'], line: lineOf('nm_is_friend'), does: vouch, gag: vouchGag, say: V('Bác lái đò tới muộn, thấy Quỷ liền giơ mái chèo lên! Nói mau: NÓ LÀ BẠN CỦA TÔI.', 'The ferryman comes late, sees the Word-Eater, and raises his oar! Quick, tell him: IT IS MY FRIEND.') },
   ] })),
   nc_home: late(tell({ who: 'villager', line: () => 'nm_all_friends', next: 'nc_end', watch: LANTERN, enter: () => { both(); rise(0, '小明'); sfx.win(); later(.3, () => burst(0, 2.4, -3, 60, GOLD, 7)); }, text: () => V(`Hai chỗ ngồi, hai cái tên: 小明 và ${itsName()}. Hôm nay không ai phải ngồi một mình.`, `Two seats, two names: 小明 and ${itsName()}. Nobody sits alone tonight.`) }), EVENING),
-  nc_end: late({ who: 'villager', name: () => V('Tiểu Minh', 'Xiaoming'), read: true, apart: true, watch: () => LANTERN, card: () => wonCard(FRIENDS, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('na_intro') }], enter: () => { both(); rise(1, '小明'); hour(EVENING); save.at.picnic_named = '1'; tomorrow(...FRIENDS); later(1, () => say(lineOf('nm_where_home'))); },
-    say: V('“我家在哪儿？” Có tên rồi, 小明 mới dám hỏi câu tiếp theo: nhà mình ở đâu? Ngoài kia, lễ hội đèn lồng đông nghịt người... Hẹn bạn lần sau.', '“我家在哪儿？” Now that there is a name, 小明 dares to ask the next question: where is my home? Out there, the lantern festival is full of people... Until next time.') }, EVENING),
+  nc_end: late({ who: 'villager', name: () => V('Tiểu Minh', 'Xiaoming'), read: true, apart: true, watch: () => LANTERN, next: 'la_intro', card: () => wonCard(FRIENDS, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('na_intro') }], enter: () => { both(); rise(1, '小明'); hour(EVENING); save.at.picnic_named = '1'; tomorrow(...FRIENDS); later(1, () => say(lineOf('nm_where_home'))); },
+    say: V('“我家在哪儿？” Có tên rồi, 小明 mới dám hỏi câu tiếp theo: nhà mình ở đâu? Ngoài kia, lễ hội đèn lồng đông nghịt người... Nghỉ ở đây cũng được, mai đi tiếp.', '“我家在哪儿？” Now that there is a name, 小明 dares to ask the next question: where is my home? Out there, the lantern festival is full of people... A good place to stop for today, or go on.') }, EVENING),
 };
 for (const [steps, from] of [[ONE, 'na_intro'], [TWO, 'nb_intro'], [THREE, 'nc_intro']] as const) onMeadow(steps, from, V('Đứa trẻ không tên', 'The Child With No Name'));

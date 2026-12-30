@@ -32,8 +32,8 @@ const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && shor
 /** One syllable with a tone of its own and a recording: it can be flown. */
 const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyin).length === 1 && recorded(w.hanzi);
 
-/** Words of Stages 9 and 10 that are met by ear and eye only, so far: nobody showed the player how to write all of them. */
-const UNWRITTEN = ['牛奶', '苹果', '水果', '喜欢', '面条儿', '一点儿', '孩子', '小朋友', '认识', '高兴'];
+/** Words of Stages 9 to 11 that are met by ear and eye only, so far: nobody showed the player how to write all of them. */
+const UNWRITTEN = ['牛奶', '苹果', '水果', '喜欢', '面条儿', '一点儿', '孩子', '小朋友', '认识', '高兴', '没关系', '不客气'];
 /** The kinds of test this word can be asked in, of those built so far. */
 export function kindsFor(id: string, poolSize: number): KindId[] {
   const w = word(id), out: KindId[] = [], written = !UNWRITTEN.includes(w.hanzi);

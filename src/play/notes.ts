@@ -1,7 +1,7 @@
 // The notebook: what the suspects said, in Chinese, always in sight while the player thinks. Tap a line to hear it again.
 import type { Both } from '../game/types';
 import { T, save } from './play';
-import { rich } from './panel';
+import { drawn } from './panel';
 
 /** One line of the notebook: who said it, and what. */
 export interface Note { id: string; who: Both; zh: string }
@@ -20,5 +20,5 @@ export function showNotes(title: Both, list: readonly Note[] | null, hear: (n: N
   const key = list ? save.lang + title.vi + list.map(n => n.id).join() + fresh : ''; if (key === painted) return; painted = key;
   box.hidden = !list; box.replaceChildren(); if (!list) return;
   const head = document.createElement('b'); head.textContent = T(title); box.append(head);
-  for (const n of list) { const b = document.createElement('button'); b.innerHTML = `<i>${T(n.who)}:</i>${rich(n.zh)}`; if (n.id === fresh || !list.some(o => o.id === fresh) && n === list.at(-1)) b.className = n.id === fresh ? 'new last' : 'last'; b.onclick = () => { hear(n); b.blur(); }; box.append(b); }
+  for (const n of list) { const b = document.createElement('button'); b.innerHTML = `<i>${T(n.who)}:</i>${drawn(n.zh)}`; if (n.id === fresh || !list.some(o => o.id === fresh) && n === list.at(-1)) b.className = n.id === fresh ? 'new last' : 'last'; b.onclick = () => { hear(n); b.blur(); }; box.append(b); }
 }

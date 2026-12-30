@@ -13,7 +13,7 @@ import { setHere } from '../play/here';
 import { onScreen, standAt } from '../play/move';
 import { setTitles } from '../play/panel';
 import { RULES, SKILLS, V, addSteps, deaf, g, hasStep, helped, me, nextRound, paint, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
-import { SEAT, clearCloth, evening, guests, picnic, spread, type Drink, type Food, type Guest, type Lamp, type Thing } from '../world/picnic';
+import { SEAT, clearCloth, evening, guests, picnic, scenery, spread, type Drink, type Food, type Guest, type Lamp, type Thing } from '../world/picnic';
 import { burst, cast, putBoard, setSky, showPlace } from '../world/scene';
 
 /** The words this picnic is about. */
@@ -54,9 +54,9 @@ export const tomorrow = (...words: string[]): void => { for (const w of words) c
 let silent = false;
 
 // ---- Asking by ear ---------------------------------------------------------------------------------------------------
-export type Item = Drink | 'apples' | 'buns' | Food | Lamp;
+export type Item = Drink | 'apples' | 'buns' | Food | Lamp | 'cat' | 'dog' | 'cow';
 const NAME: Record<Exclude<Item, Lamp>, Both> = { tea: V('Mang trà', 'Bring tea'), milk: V('Mang sữa', 'Bring milk'), water: V('Mang nước', 'Bring water'), apples: V('Mang táo', 'Bring apples'), buns: V('Mang bánh bao', 'Bring buns'), rice: V('Mang cơm', 'Bring rice'), bread: V('Mang bánh mì', 'Bring bread'), noodles: V('Mang mì', 'Bring noodles'), dumplings: V('Mang sủi cảo', 'Bring dumplings'), dish: V('Mang món rau', 'Bring the greens'),
-  ricelow: V('Mang bát cơm nhỏ', 'Bring the small bowl'), ricehigh: V('Mang bát cơm đầy', 'Bring the full bowl'), two: V('Mang hai cái', 'Bring two'), heap: V('Mang đĩa đầy', 'Bring the full plate'), pot: V('Mang nồi', 'Bring the pot') };
+  ricelow: V('Mang bát cơm nhỏ', 'Bring the small bowl'), ricehigh: V('Mang bát cơm đầy', 'Bring the full bowl'), two: V('Mang hai cái', 'Bring two'), heap: V('Mang đĩa đầy', 'Bring the full plate'), pot: V('Mang nồi', 'Bring the pot'), cat: V('Đưa con mèo tới', 'Bring the cat'), dog: V('Dắt con chó tới', 'Bring the dog'), cow: V('Dắt con bò tới', 'Bring the cow') };
 const isLamp = (i: Item): i is Lamp => i.startsWith('lamp');
 const nameOf = (i: Item): Both => isLamp(i) ? V('Mang chiếc đèn này', 'Bring this lantern') : NAME[i];
 /** Close to whoever tastes something: what a choice did is the joke, and the reward. */
@@ -195,7 +195,7 @@ const again = (): void => { delete save.at.picnic; store(); start(); };
 
 const STEPS: Record<string, Step> = {
   pc_intro: {
-    who: 'wukong', next: 'pc_cart', buttons: () => [{ text: V('Tới chặng 10', 'Skip to Stage 10'), key: 'N', press: () => to('na_intro') }], /* this place is a trial: whoever has played Stage 9 need not do it again */ read: true, apart: true, watch: () => CLOTH, enter: () => { place(1.9, -1.2); q.look = 0; host({ mood: 'wave' }); },
+    who: 'wukong', next: 'pc_cart', buttons: () => [{ text: V('Tới chặng 10', 'Skip to Stage 10'), key: 'N', press: () => to('na_intro') }, { text: V('Tới chặng 11', 'Skip to Stage 11'), key: 'G', press: () => to('la_intro') }], /* this place is a trial: whoever has played the stages before need not do it again */ read: true, apart: true, watch: () => CLOTH, enter: () => { place(1.9, -1.2); q.look = 0; host({ mood: 'wave' }); },
     say: () => save.at.picnic_done === '1' ? V('Ông lão lại bày tiệc! Lần này đổi món, đổi cả người gọi món. Còn chiếc ghế kia vẫn để dành.', 'The old villager is laying the cloth again! New wishes this time. And that seat is still being kept.') : V('Ông lão bên giếng! Giếng đầy rồi, hôm nay ông bày một bữa tiệc trên cỏ. Có một chiếc ghế trống. Dành cho ai? Ông chỉ cười.', 'It is the old villager from the well! The well is full, and today they are laying a picnic. One seat is empty. Who is it for? They only smile.'),
   },
   pc_cart: {
@@ -267,7 +267,7 @@ export function rise(from = 0, word: string = mine()[1]): void { evening.word = 
 export function onMeadow(steps: Record<string, Step>, from: string, title = V('Chiếc ghế trống', 'The Empty Seat')): void { for (const [id, s] of Object.entries(steps)) {
   const { enter } = s;
   s.enter = () => {
-    waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = '';
+    waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field';
     if (!inside) { inside = true; evening.rise = 0; evening.day = dusk; showPlace(picnic()); standAt(0, 3.6, Math.PI); }
     if (id === from) begin();
     setTitles({ place: title }); save.at.picnic = id; store();
@@ -278,13 +278,13 @@ onMeadow(STEPS, 'pc_intro');
 
 function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(save.at.picnic && hasStep(save.at.picnic) ? save.at.picnic : 'pc_intro'); }
 /** For the checks: where somebody is on the screen, the nameless child or the Word-Eater, and whether nobody stands in front of them. */
-function inSight(who: 'di' | 'eater'): { x: number; y: number; clear: boolean } | null {
+function inSight(who: 'di' | 'eater' | 'mama'): { x: number; y: number; clear: boolean } | null {
   const c = guests[who], at = c && onScreen(c.x, .8, c.z); if (!c || !at) return null;
   const others = [me, ...Object.entries(guests).filter(([k]) => k !== who).map(([, o]) => o), ...spread.values(), cast.tripitaka.position, cast.sandy.position];
   return { ...at, clear: !others.some(o => { const p = o.z > c.z + .1 && onScreen(o.x, .8, o.z); return p && Math.abs(p.x - at.x) < innerHeight * .06; }) };
 }
 /** Goes to the picnic, to the step the player left. */
-export function enterPicnic(): void { setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '', child: inSight('di'), eater: inSight('eater') }) }); start(); }
+export function enterPicnic(): void { setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '', child: inSight('di'), eater: inSight('eater'), mother: inSight('mama') }) }); start(); }
 
 /** A made-up player for a trial: what they know, and how their last tries went. */
 export function samplePlayer(p: { words: string[]; skills: Save['skills'] }): Save {

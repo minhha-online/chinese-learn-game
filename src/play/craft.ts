@@ -88,14 +88,14 @@ export function guess(c: Craft, o: { who: Step['who']; list: Guess[]; next: stri
   };
 }
 
-export interface Told { line: string; honest: boolean; words: string[]; no: Both; scene: () => void }
+export interface Told { line: string; honest: boolean; words: string[]; no: Both; scene: () => void; /** What is going on in this round, when the picture alone does not tell. */ say?: Both }
 /** Lie Detector (T9): Pigsy speaks of what stands beside him, or of himself. plain: the buttons do not say what 对 and 不对 mean. */
 export function lies(c: Craft, o: { who?: Step['who']; plain?: boolean; words: string[]; rounds: Told[]; next: string; say: Both; after: Both }): Step {
   let r = 0; const X = 3.4, Z = .2;
   const lay = (): void => { c.settle(); c.host?.(); o.rounds[r].scene(); };
   const answer = (yes: boolean): Partial<Target> => { const n = o.rounds[r]; return yes !== n.honest ? { no: n.no, words: n.words } : { words: n.words, act: () => { if (r === o.rounds.length - 1) { solved(n.line); return; } r++; nextRound(V('Đúng! Lại nhìn, lại nghe.', 'Right! Look and listen again.')); start(c, 0); lay(); } }; };
   return {
-    who: o.who ?? 'pigsy', kind: 'T9', words: o.words, hear: true, ears: true, get line() { return o.rounds[r]?.line; }, next: o.next, say: o.say, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 1.6, pitch: .4, d: 11.4 }),
+    who: o.who ?? 'pigsy', kind: 'T9', words: o.words, hear: true, ears: true, get line() { return o.rounds[r]?.line; }, next: o.next, say: () => o.rounds[r]?.say ?? o.say, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 1.6, pitch: .4, d: 11.4 }),
     enter: () => { r = 0; start(c, 0); putBoard(0, { hz: '对' }, -X, Z, 0, 6); putBoard(1, { hz: '不对' }, X, Z, 0, 6); lay(); },
     go: () => [{ x: -X, z: Z, reach: 1.35, y: 3.4, id: 'yes', button: o.plain ? V('Chọn tấm này', 'Choose this one') : V('Đúng: nói thật', 'Right: it is true'), ...answer(true) }, { x: X, z: Z, reach: 1.35, y: 3.4, id: 'no', button: o.plain ? V('Chọn tấm này', 'Choose this one') : V('Sai: nói dối', 'Wrong: it is a lie'), ...answer(false) }],
   };
