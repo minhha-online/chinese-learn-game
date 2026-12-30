@@ -14,6 +14,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | Built on branch `claude/jolly-gates-hhx6ue` and tested there: build, unit tests, its own browser tests and the story test. Waiting its turn: connects after Stage 23, whose last step must lead on to `xa_intro` |
 | Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | Built and tested on branch `claude/beautiful-mendel-axhj4v` ([plan](design/stage-25-plan.md)). Waiting its turn: connects after Stage 24. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | On branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)). Being built there; connects after Stage 25 |
+| Stage 27, Ten thousand journeys | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir` ([plan](design/stage-27-plan.md)). Being built there; connects after Stage 26 |
 
 ## Stages
 
@@ -45,7 +46,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 24, Noodles as long as the road | doing | - | See "Going on now" |
 | 25, The minute that went missing | doing | - | See "Going on now" |
 | 26, The first driver's kitchen | doing | - | See "Going on now" |
-| 27, Ten thousand journeys | todo | - | [Plan](design/stage-27-plan.md) ready. Build and test after Stage 26 |
+| 27, Ten thousand journeys | doing | - | See "Going on now" |
 | 28, One more minute | todo | - | [Plan](design/stage-28-plan.md) ready. Build and test after Stage 27 |
 | 29, The letter that came back | todo | - | [Plan](design/stage-29-plan.md) ready. Connect after Stage 28 |
 | 30, Yesterday's train | todo | - | [Plan](design/stage-30-plan.md) ready. Connect after Stage 29 |
@@ -93,6 +94,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 27.
 - 2026-12-30, Claude: claimed Stage 26.
 - 2026-12-30, Claude: Stage 21 is on `main`, every test passed there.
 - 2026-12-30, Claude: Stage 21 built and connected after Stage 20 (`oc_end -> ia_intro`), with 96 new voice clips.
@@ -102,4 +104,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 24 is built and tested on its branch, waiting for Stage 23.
 - 2026-12-30, Codex: [HSK 3 plans and parallel work instructions](design/land-3-plan.md) ready. Verified [497 IDs](design/land-3-words.csv), 75 chapters and 24 handoffs. Stages 29–53 are open for implementation.
 - 2026-12-30, Claude: claimed Stage 23.
-- 2026-12-30, Claude: claimed Stage 22.
