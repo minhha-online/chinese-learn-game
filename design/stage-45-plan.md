@@ -107,3 +107,4 @@ The newspaper printed a family picture with the words “Everyone was there.” 
 - **Entry and exit** `l3s45a_intro` is not linked yet: Stage 44's last step must lead to it. `l3s45c_end` has no `next`: Stage 46 links it.
 - **Voice** 照相 after 不 was read with a wrong tone (*xiāng*). `tools/voice/make_voice.py` now corrects it.
 - **Base** The branch holds Stage 29's branch, for the loading of the HSK 3 lists. `tests/unit/holds.test.ts` allows 8 look-alike words for one word, as in Stage 40.
+- **Checked** On the branch: both builds, 151 unit tests, all of its own browser tests, those of Stage 29 and the story test pass. Pictures: `production/qa/evidence/stage-45-session-1/`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone.
