@@ -12,9 +12,9 @@ import { CARD_AFTER, WIDE } from '../play/craft';
 import { setHere } from '../play/here';
 import { onScreen, standAt } from '../play/move';
 import { setTitles } from '../play/panel';
-import { RULES, SKILLS, V, addSteps, deaf, g, hasStep, helped, me, nextRound, paint, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
+import { RULES, SKILLS, V, addSteps, deaf, g, hasStep, helped, me, nextRound, onTrial, paint, q, rng, save, seen, solved, step, store, to, today, type Focus, type Step, type Target } from '../play/play';
 import { SEAT, clearCloth, evening, guests, picnic, scenery, spread, type Drink, type Food, type Guest, type Lamp, type Thing } from '../world/picnic';
-import { burst, cast, putBoard, setSky, showPlace } from '../world/scene';
+import { burst, cast, clearProps, putBoard, setSky, showPlace } from '../world/scene';
 
 /** The words this picnic is about. */
 export const NEW = ['牛奶', '苹果', '水果', '喜欢'];
@@ -195,7 +195,7 @@ const again = (): void => { delete save.at.picnic; store(); start(); };
 
 const STEPS: Record<string, Step> = {
   pc_intro: {
-    who: 'wukong', next: 'pc_cart', buttons: () => [{ text: V('Tới chặng 10', 'Skip to Stage 10'), key: 'N', press: () => to('na_intro') }, { text: V('Tới chặng 11', 'Skip to Stage 11'), key: 'G', press: () => to('la_intro') }, { text: V('Tới chặng 12', 'Skip to Stage 12'), key: 'R', press: () => to('sa_intro') }], /* this place is a trial: whoever has played the stages before need not do it again */ read: true, apart: true, watch: () => CLOTH, enter: () => { place(1.9, -1.2); q.look = 0; host({ mood: 'wave' }); },
+    who: 'wukong', next: 'pc_cart', buttons: () => !onTrial() ? [] : [{ text: V('Tới chặng 10', 'Skip to Stage 10'), key: 'N', press: () => to('na_intro') }, { text: V('Tới chặng 11', 'Skip to Stage 11'), key: 'G', press: () => to('la_intro') }, { text: V('Tới chặng 12', 'Skip to Stage 12'), key: 'R', press: () => to('sa_intro') }], /* on a trial, whoever has played the stages before need not do it again; the game itself is one story, told in order */ read: true, apart: true, watch: () => CLOTH, enter: () => { place(1.9, -1.2); q.look = 0; host({ mood: 'wave' }); },
     say: () => save.at.picnic_done === '1' ? V('Ông lão lại bày tiệc! Lần này đổi món, đổi cả người gọi món. Còn chiếc ghế kia vẫn để dành.', 'The old villager is laying the cloth again! New wishes this time. And that seat is still being kept.') : V('Ông lão bên giếng! Giếng đầy rồi, hôm nay ông bày một bữa tiệc trên cỏ. Có một chiếc ghế trống. Dành cho ai? Ông chỉ cười.', 'It is the old villager from the well! The well is full, and today they are laying a picnic. One seat is empty. Who is it for? They only smile.'),
   },
   pc_cart: {
@@ -263,14 +263,30 @@ export const hour = (to: number): void => { dusk = to; };
 /** The lantern goes up over the seat, and evening comes. */
 export function rise(from = 0, word: string = mine()[1]): void { evening.word = word; evening.rise = Math.max(from, evening.rise); rising = 1; dusk = -.45; if (from) evening.day = dusk; }
 
-/** Steps that play on this meadow. from: the first one of a chapter, where the support is fitted anew. */
+// ---- The way back to the village, and on again ---------------------------------------------------------------------------
+let goHome: () => void = () => {};
+/** What happens when the player goes back to the village. */
+export function onLeavePicnic(f: () => void): void { goHome = f; }
+/** Back to the village; the story waits where it is. After a chapter is over it waits at the next one, if there is one yet. */
+function leave(): void {
+  const { next } = step(); if (/_end$/.test(q.id) && typeof next === 'string') save.at.picnic = next;
+  inside = false; waiting = []; close = null; evening.word = ''; clearCloth(); clearProps(); save.at.here = 'square'; store(); goHome();
+}
+/** Every step of the story after the boss, from Stage 9 on. */
+const story: Record<string, Step> = {};
+/** Is there more to tell? new: not begun yet. more: begun. told: the player is at the end of the last stage there is. */
+export function storyNow(): 'new' | 'more' | 'told' { const s = story[save.at.picnic ?? '']; return !s ? 'new' : /_end$/.test(save.at.picnic) && !s.next ? 'told' : 'more'; }
+
+/** Steps that play on this meadow, which begin and end each chapter with a rest in the village. from: the first one of a chapter, where the support is fitted anew. */
 export function onMeadow(steps: Record<string, Step>, from: string, title = V('Chiếc ghế trống', 'The Empty Seat')): void { for (const [id, s] of Object.entries(steps)) {
-  const { enter } = s;
+  const { enter, buttons } = s;
+  story[id] = s;
+  if (/_(intro|end)$/.test(id)) s.buttons = () => { const list = buttons?.() ?? []; return onTrial() ? list : [...list, { text: V('Nghỉ, về làng', 'Rest, back to the village'), key: list.some(b => b.key === 'N') ? 'G' : 'N', press: leave }]; };
   s.enter = () => {
     waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field';
     if (!inside) { inside = true; evening.rise = 0; evening.day = dusk; showPlace(picnic()); standAt(0, 3.6, Math.PI); }
     if (id === from) begin();
-    setTitles({ place: title }); save.at.picnic = id; store();
+    setTitles({ place: title }); save.at.picnic = id; save.at.here = 'picnic'; store();
     enter?.();
   };
 } addSteps(steps); }

@@ -1,0 +1,76 @@
+// One story (AGENTS.md): every stage leads on to the next, on the player's normal save and without a special address.
+import { expect, test, type Page } from '@playwright/test';
+import { clear } from './meadow';
+import { Player } from './player';
+import { putSave, saveOf } from './saves';
+
+test.setTimeout(170_000);
+/** The chapters after the boss, in the order they are told: the first step and the last one. Add each new one at the end. */
+const CHAPTERS = [['pc_intro', 'pc_end'], ['ft_intro', 'ft_end'], ['fm_intro', 'fm_end'], ['na_intro', 'na_end'], ['nb_intro', 'nb_end'], ['nc_intro', 'nc_end'], ['la_intro', 'la_end'], ['lb_intro', 'lb_end'], ['lc_intro', 'lc_end'], ['sa_intro', 'sa_end'], ['sb_intro', 'sb_end'], ['sc_intro', 'sc_end']];
+const OPEN = { square: 'free', boss_open: '1' }, WON = { ...OPEN, boss_done: '1', boss: 'bo_end' };
+const REST = 'Nghỉ, về làng';
+/** Opens the game itself, with a save that has this story behind it. */
+async function play(page: Page, at: Record<string, string>, o: { day?: number; query?: string } = {}): Promise<Player> {
+  const s = saveOf({ day: o.day ?? 99999 }) as { at: object }; s.at = at;
+  await putSave(page, s); const p = new Player(page); await p.open(`scene=play&${o.query ?? 'render=cheap'}`); return p;
+}
+const quest = async (p: Player): Promise<string> => (await p.state()).quest;
+const rest = async (p: Player): Promise<void> => { await p.page.getByRole('button', { name: REST }).click(); await p.wait(5); };
+/** Walks to the old villager by the well. */
+async function toStory(p: Player): Promise<void> {
+  const i = (await p.state()).targets.findIndex(t => t.id === 'story'); expect(i, 'the old villager waits').toBeGreaterThanOrEqual(0);
+  await p.walkTo(i); for (let k = 0; k < 20 && await quest(p) === 'free'; k++) await p.wait(40);
+}
+
+for (const [a, b] of [[0, 3], [3, 6], [6, 9], [9, 12]]) test(`chapters ${a + 1} to ${b} are told one after the other on the normal save`, async ({ page }) => {
+  const p = await play(page, { ...WON, here: 'picnic', picnic: CHAPTERS[a][0] });
+  for (let i = a; i < b; i++) {
+    await p.until(CHAPTERS[i][0], 5); await p.until(CHAPTERS[i][1], 90);
+    expect((await p.save()).at).toMatchObject({ picnic: CHAPTERS[i][1], here: 'picnic' });
+    if (CHAPTERS[i + 1]) await p.key('Enter');
+  }
+  if (CHAPTERS[b]) expect(await quest(p)).toBe(CHAPTERS[b][0]);
+  expect(await page.evaluate(() => Object.keys(localStorage))).toEqual(['stolen-words']);
+  expect(p.errors).toEqual([]);
+});
+
+test('the old villager waits only once the Word-Eater is small', async ({ page }) => {
+  const p = await play(page, OPEN), ids = (await p.state()).targets.map(t => t.id);
+  expect(ids).toContain('mouth'); expect(ids).not.toContain('story');
+});
+
+test('rest in the village after a chapter, and go on from the next one, also on another day', async ({ page }) => {
+  const p = await play(page, WON, { query: '' });
+  await p.wait(60); await p.shot('village-waits'); await toStory(p); expect(await quest(p)).toBe('pc_intro');
+  expect(await page.getByRole('button', { name: 'Tới chặng 10' }).count()).toBe(0);
+  await p.until('pc_end'); await rest(p); expect(await quest(p)).toBe('free'); await p.wait(60); await p.shot('village-again');
+  // The old villager is by the well again, not where the picnic left them, and the cow has stayed on the meadow.
+  expect((await p.state()).place).toMatchObject({ left: [] });
+  const t = (await p.state()).targets.find(x => x.id === 'story')!; expect([t.x, t.z]).toEqual([2.6, 1.9]);
+  expect((await p.save()).at).toMatchObject({ picnic: 'ft_intro', here: 'square' });
+  await toStory(p); expect(await quest(p)).toBe('ft_intro'); await p.answer();
+  const on = await quest(p); expect(on).not.toBe('ft_intro');
+  // The next day the gate asks first, and then the story goes on where it was left.
+  await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('stolen-words')!); s.day = 20000; localStorage.setItem('stolen-words', JSON.stringify(s)); });
+  await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
+  expect(await quest(p)).toBe('gate'); await p.key('KeyG'); expect(await quest(p)).toBe(on);
+  expect(p.errors).toEqual([]);
+});
+
+test('at the end of the last stage there is a way home, and nothing is lost by it', async ({ page }) => {
+  const last = CHAPTERS.at(-1)![1], p = await play(page, { ...WON, here: 'picnic', picnic: last });
+  expect(await quest(p)).toBe(last); await rest(p); expect(await quest(p)).toBe('free');
+  expect((await p.save()).at.picnic).toBe(last); await toStory(p); expect(await quest(p)).toBe(last); expect(p.errors).toEqual([]);
+});
+
+for (const [lang, name] of [['vi', REST], ['en', 'Rest, back to the village']]) test(`every beginning and end has its way home, and fits a phone (${lang})`, async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 780 });
+  const p = await play(page, { ...WON, here: 'picnic', picnic: 'pc_intro' }, { query: `lang=${lang}&render=cheap` });
+  for (const id of CHAPTERS.flat()) {
+    await page.evaluate(x => { const s = JSON.parse(localStorage.getItem('stolen-words')!); s.at.picnic = x; s.at.here = 'picnic'; localStorage.setItem('stolen-words', JSON.stringify(s)); }, id);
+    await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function'); await p.wait(60);
+    expect(await quest(p)).toBe(id); await expect(page.getByRole('button', { name }), id).toBeInViewport({ ratio: 1 }); expect(await clear(page), id).toBe(true);
+    if (/^(pc|sc)_/.test(id)) await p.shot(`phone-${lang}-${id}`);
+  }
+  expect(p.errors).toEqual([]);
+});

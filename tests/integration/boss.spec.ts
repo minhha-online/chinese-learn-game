@@ -85,14 +85,14 @@ test('the ending, seen', async ({ page }) => {
   await putSave(page, winner(process.env.STEP ?? 'bo_full', { at: { boss_fell: process.env.FELL ?? '0', boss_red: '买 茶' }, lang: process.env.LANG_ })); const p = new Player(page); await p.open('scene=play');
   for (let i = 0; i < 30; i++) {
     const s = await p.state(), tag = `end-${name}-${s.quest}`;
-    if (s.quest === 'free') { await p.wait(60); await p.shot(tag); break; }
+    if (s.quest === 'pc_intro') { await p.wait(60); await p.shot(tag); break; } // the story goes on
     if (/^bo_f\d/.test(s.quest)) {
       if (/^bo_f[456]$/.test(s.quest)) { for (let k = 0; k < 20 && !(await p.state()).targets.length; k++) await p.wait(60); await p.shot(`${tag}-pick`); await p.walkTo((await p.state()).targets.findIndex(t => t.right)); }
       for (let k = 0; k < 4; k++) { await p.wait(150); await p.shot(`${tag}-${k}`); } await p.key('KeyV'); if (i % 3 === 0) await p.shot(`${tag}-open`); await p.key('Enter'); continue;
     }
     await p.wait(s.quest === 'bo_roll' ? 420 : 130); await p.shot(tag); await p.answer({ done: async x => { await p.wait(110); await p.shot(`end-${name}-${x}-done`); } });
   }
-  expect((await p.state()).quest).toBe('free'); expect(p.errors).toEqual([]);
+  expect((await p.state()).quest).toBe('pc_intro'); expect(p.errors).toEqual([]);
 });
 
 // Each kind once right and once wrong. A slip costs one lamp, never two, and one miss for a word at most.
@@ -162,8 +162,8 @@ test('the mouth counts the doors still to do, opens when all are done, and stays
 test('English shows no Vietnamese in the whole fight and the ending', async ({ page }) => {
   await putSave(page, saveAt('bo_intro', { lang: 'en' })); const p = new Player(page), found: string[] = []; await p.open('scene=play&render=cheap&lang=en');
   const look = async (): Promise<void> => { const t = await page.locator('body').innerText(); if (VI.test(t)) found.push(t); };
-  for (let i = 0; i < 110 && (await p.state()).quest !== 'free'; i++) { await look(); if (/^bo_f\d/.test((await p.state()).quest)) await film(p, look); else await p.answer({ done: async () => { await p.wait(110); await look(); } }); }
-  expect((await p.state()).quest).toBe('free'); expect(found).toEqual([]); expect(p.errors).toEqual([]);
+  for (let i = 0; i < 110 && (await p.state()).quest !== 'pc_intro'; i++) { await look(); if (/^bo_f\d/.test((await p.state()).quest)) await film(p, look); else await p.answer({ done: async () => { await p.wait(110); await look(); } }); }
+  expect((await p.state()).quest).toBe('pc_intro'); expect(found).toEqual([]); expect(p.errors).toEqual([]);
   const r = (await p.save()).words[id('再见')] as { kinds: string[]; misses: number }; expect(r.kinds.sort()).toEqual(['T11', 'T13', 'T9']); expect(r.misses).toBe(0);
 });
 /** One scene of the film: waits for every sentence, brings the right puppet, and goes on. */
@@ -197,6 +197,14 @@ test('a second fight takes nothing away', async ({ page }) => {
   for (let k = 0; k < 3; k++) { await p.wait(90); await wrong(p); } await p.wait(140); expect((await p.state()).quest).toBe('bo_fall');
   const now = (await p.save()).words as Record<string, { misses: number; escaped: boolean; streak: number }>; for (const [w, r] of Object.entries(before) as [string, { misses: number; escaped: boolean; streak: number }][]) { expect(now[w].misses).toBe(r.misses); expect(now[w].escaped).toBe(r.escaped); expect(now[w].streak).toBeGreaterThanOrEqual(r.streak); }
   expect((await p.save()).at.boss_done).toBe('1'); await p.key('KeyN'); expect((await p.state()).quest).toBe('free');
+});
+
+test('the goodbye leads straight on to the picnic, on the same save, or home for a rest', async ({ page }) => {
+  await putSave(page, winner('bo_bye')); const p = new Player(page); await p.open('scene=play&render=cheap');
+  await p.answer(); expect((await p.state()).quest).toBe('bo_end'); const known = Object.keys((await p.save()).words).length;
+  await p.key('Enter'); expect((await p.state()).quest).toBe('pc_intro');
+  const s = await p.save(); expect(s.at).toMatchObject({ here: 'picnic', picnic: 'pc_intro', boss_done: '1' }); expect(Object.keys(s.words).length).toBe(known);
+  await p.key('KeyN'); expect((await p.state()).quest).toBe('free'); expect((await p.state()).targets.map(t => t.id)).toEqual(expect.arrayContaining(['mouth', 'story'])); expect(p.errors).toEqual([]);
 });
 
 for (const lang of ['vi', 'en']) test(`the cards fit a phone (${lang})`, async ({ page }) => {

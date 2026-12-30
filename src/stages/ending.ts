@@ -10,7 +10,7 @@ import { V, addSteps, g, me, paint, q, rng, save, solved, store, to, type Focus,
 import { burst, putBoard } from '../world/scene';
 import { scenery } from '../world/boss';
 import { drawCredits, drawFilm, putStick, screen } from '../world/shadow';
-import { EATER, craft, dealtWords, deflate, empty, fightAgain, later, leave, onShow, put, setTitle } from './boss';
+import { EATER, craft, dealtWords, deflate, empty, fightAgain, goBack, goOn, later, onShow, put, setTitle } from './boss';
 
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], FEW = V('Trong bụng Quỷ, giờ đã trống', 'Inside the Word-Eater, empty now');
 const NEAR: Focus = { x: 0, y: 1.2, z: 0, d: 7, yaw: 0, pitch: .16, tall: { y: .5, d: 12 } };
@@ -18,7 +18,7 @@ const TELL: Pick<Step, 'read' | 'watch' | 'apart' | 'name' | 'who' | 'talk'> = {
 /** The small Word-Eater stands there, and the player in front of it. */
 const meet = (id: string, mood: 'sad' | 'half' | 'cheer' | 'talk' | '', x = 1.6, z = 2.4): void => { empty(id); setTitle(FEW); scenery.small = { x: 0, z: -.6, r: .1, mood }; craft.place(x, z); me.r = Math.atan2(-x, -.6 - z); q.look = 0; };
 const tell = (text: Both): void => { q.note = { text, x: me.x, z: me.z, reach: 99 }; };
-const rest: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: leave }];
+const rest: Step['buttons'] = () => [{ text: V('Nghỉ, về làng', 'Rest, back to the village'), key: 'N', press: goBack }];
 
 // ---- 再见 ------------------------------------------------------------------------------------------------------------------------------
 const pictures = ['again', 'twice', 'hide'], X = (i: number): number => (i - 1) * 3.1;
@@ -118,10 +118,10 @@ const STEPS: Record<string, Step> = {
     after: V('Nó giơ cao tay vẫy lại, cười hết cỡ: “再见！” Hẹn gặp lại!', 'Up goes the paw. It waves back with the biggest grin: “再见！” See you again!'),
     onSolved: () => { scenery.small = { x: 0, z: -.6, r: .1, mood: 'cheer' }; put('boss_done', 1); store(); },
   },
-  bo_end: { who: 'wukong', read: true, card: () => wonCard([...new Set(['再见', ...(save.at.boss_red ?? '').split(' ').filter(w => dealtWords().includes(w)), ...dealtWords()])].slice(0, 12), g), next: () => { leave(); return ''; }, enter: () => { meet('bo_end', 'cheer'); put('boss_done', 1); store(); sfx.win(); }, say: V('Hết Vùng 1! Miệng Quỷ trong làng giờ là một rạp phim bé xíu. Ghé chơi nhé: nó thích có khách lắm.', 'The end of Land 1! The mouth in the village is a tiny cinema now. Do drop in: it loves having guests.') },
+  bo_end: { who: 'wukong', read: true, card: () => wonCard([...new Set(['再见', ...(save.at.boss_red ?? '').split(' ').filter(w => dealtWords().includes(w)), ...dealtWords()])].slice(0, 12), g), next: () => { goOn(); return ''; }, buttons: rest, enter: () => { meet('bo_end', 'cheer'); put('boss_done', 1); store(); sfx.win(); }, say: V('Miệng Quỷ giờ là rạp phim bé xíu. Nghe kìa: ông lão bên giếng gọi bạn ra bãi cỏ!', 'Its mouth is a tiny cinema now. But listen: the old villager is calling you to the meadow!') },
   bo_lobby: {
     ...TELL, line: '你好', next: 'bo_film', enter: () => { meet('bo_lobby', 'cheer'); later(.5, () => say('你好')); tell(V('“Bạn quay lại thật kìa!” Xem lại phim, hay chơi trò nuốt chữ lần nữa? (Chơi lại thì không mất chữ nào.)', '“You really came back!” Watch the film again, or play the word-eating game once more? (You cannot lose any words this time.)')); },
-    buttons: () => [{ text: V('Đấu lại', 'Fight again'), key: 'G', press: fightAgain }, { text: V('Về làng', 'To the village'), key: 'N', press: leave }],
+    buttons: () => [{ text: V('Đấu lại', 'Fight again'), key: 'G', press: fightAgain }, { text: V('Về làng', 'To the village'), key: 'N', press: goBack }],
   },
   ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`bo_f${i + 1}`, scene(i)])),
 };

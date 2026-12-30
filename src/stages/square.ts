@@ -8,6 +8,7 @@ import { othersFor } from '../game/gate';
 import { alike, ask, kindsFor, pool } from '../play/ask';
 import { STAGES } from '../game/boss';
 import { shutBy } from './boss';
+import { storyNow } from './picnic';
 import { dressMouth } from '../world/boss';
 import { beside, standAt, view } from '../play/move';
 import { setTitles } from '../play/panel';
@@ -16,6 +17,7 @@ import { setHere } from '../play/here';
 import { V, addSteps, g, hasStep, me, paint, plug, q, rng, save, seen, solved, store, to, type Focus, type Step, type Target } from '../play/play';
 import { burst, cast, doors, finger, mouthAt, putBoard, putProp, runaway, showPlace, things, token, props } from '../world/scene';
 import { hanziGeo } from '../world/models';
+import { leftOut } from '../world/picnic';
 
 /** What has changed in the square: how full the well is, whether the word is being carried. */
 const now = { wet: 0, carry: false, bowl: false };
@@ -54,6 +56,11 @@ export function onDoor(f: (number: string) => void): void { openDoor = f; }
 let openMouth: () => void = () => {};
 /** What happens when the player goes in through the mouth. */
 export function onMouth(f: () => void): void { openMouth = f; }
+let openStory: () => void = () => {};
+/** What happens when the player goes on with the story after the boss. */
+export function onStory(f: () => void): void { openStory = f; }
+/** The old villager by the well has more to tell once the Word-Eater is small. */
+const storyWaits = (): boolean => save.at.boss_done === '1' && storyNow() !== 'told';
 const HIDE = [[-6.2, 17], [6.4, 16.4], [-10, .2], [0, -6.6]];
 const ARENA = { x: 0, z: 9.8, px: 0, pz: 13.4 };
 /** The word that ran away longest ago, and where it hides. */
@@ -84,6 +91,7 @@ function wander(): Target[] {
   // A door that is open is always among the marked places, and so is the mouth, which tells what is still to do.
   for (const d of doors.slice().reverse()) if (d.open) near.unshift({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Vào cửa này', 'Go in'), act: () => openDoor(d.number) });
   if (!shut.length) near.unshift({ ...mouth, button: save.at.boss_done === '1' ? V('Vào rạp phim', 'Into the cinema') : V('Bước vào miệng Quỷ', 'Step into its mouth'), act: () => openMouth() });
+  if (save.at.boss_done === '1') near.unshift({ ...at(cast.villager, 2.1, 3), id: 'story', button: storyNow() === 'told' ? V('Về chặng cuối', 'Back to the last stage') : V('Đi tiếp câu chuyện', 'Go on with the story'), act: () => openStory() });
   if (run) near.unshift({ x: run.x, z: run.z, reach: 1.5, y: 2.9, id: 'run', button: V('Bắt lấy chữ!', 'Catch the word!'), act: () => chase(run.id) });
   return near;
 }
@@ -159,8 +167,8 @@ const STEPS: Record<string, Step> = {
   thanks: { who: 'villager', line: lineOf('thanks'), hear: true, talk: true, next: 'cards', focus: () => beside('villager'), enter: () => { putSigns('包子'); seen('谢谢'); }, read: true },
   cards: { who: 'wukong', say: V('Những chữ này là của bạn. Mai quay lại nhé: cổng làng sẽ hỏi thăm chúng!', 'These words are yours. Come back tomorrow: the village gate will ask after them!'), card: () => wonCard(g.won, g), enter: () => { putSigns('包子'); sfx.win(); }, read: true, next: 'free' },
   free: {
-    who: 'wukong', enter: () => putSigns('包子'), go: wander, max: 9,
-    say: () => hiding() ? save.at.boss_done === '1' ? V('Hắt xì! Quỷ nhỏ lại làm văng mất một chữ. Tìm chữ đang phát sáng rồi bắt lại.', 'Achoo! The little Word-Eater sneezed a word away. Find the glowing word and catch it.') : V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : V(`Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, `Open doors: ${openOnes()}. Go in, or wander around the village.`),
+    who: 'wukong', enter: () => putSigns('包子'), go: wander, get max() { return save.at.boss_done === '1' ? 10 : 9; },
+    say: () => hiding() ? save.at.boss_done === '1' ? V('Hắt xì! Quỷ nhỏ lại làm văng mất một chữ. Tìm chữ đang phát sáng rồi bắt lại.', 'Achoo! The little Word-Eater sneezed a word away. Find the glowing word and catch it.') : V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : storyWaits() ? V('Ông lão bên giếng đang vẫy tay: câu chuyện còn tiếp đấy! Lại gần ông, hoặc ghé lại một cánh cửa cũ.', 'The old villager by the well is waving: the story goes on! Walk over to them, or look in at an old door again.') : V(`Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, `Open doors: ${openOnes()}. Go in, or wander around the village.`),
     buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };
@@ -181,7 +189,7 @@ export function restore(id: string): void {
   to(id);
 }
 /** Starts where the player left it. */
-export function enterSquare(): void { left = shutBy().length; showPlace(null); setHere({ tick: tickSquare, draw: drawSquare }); const id = save.at.square; restore(id && id in STEPS && hasStep(id) ? id : 'intro'); }
+export function enterSquare(): void { left = shutBy().length; showPlace(null); setHere({ tick: tickSquare, draw: drawSquare, probe: () => ({ left: leftOut() }) }); const id = save.at.square; restore(id && id in STEPS && hasStep(id) ? id : 'intro'); }
 /** The square behind the title. */
 export function showTitle(): void { setHere({ tick: tickSquare, draw: drawSquare }); }
 /** True when the story was begun before. */
@@ -211,4 +219,4 @@ function drawSquare(t: number): void {
   if (finger.visible) finger.position.y = 2.2 + Math.sin(t * 5) * .15;
 }
 /** How the villager feels. */
-export const villagerMood = (): Record<string, boolean> => ({ talk: talk.t > 0 && (q.id === 'listen' || q.id === 'thanks'), sad: now.wet < 1 && !(talk.t > 0), cheer: q.id === 'thanks' || q.id === 'cards' || (q.id === 'bowl' && q.done) });
+export const villagerMood = (): Record<string, boolean> => ({ talk: talk.t > 0 && (q.id === 'listen' || q.id === 'thanks'), sad: now.wet < 1 && !(talk.t > 0), cheer: (q.id === 'free' && storyWaits()) || q.id === 'thanks' || q.id === 'cards' || (q.id === 'bowl' && q.done) });

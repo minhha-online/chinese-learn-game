@@ -13,6 +13,14 @@ A game for learning Chinese. Claude and Antigravity work here and meet only thro
 
 `CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude's own workflow. Other AIs can ignore them.
 
+## One game, one story (every AI)
+
+The user's rule (2026-12-30): a game to play day to day and learn from, with one story, not many stories stuck together.
+
+- Always connect every stage to the others, even one that starts a whole new adventure. The end of a stage leads on to the next, and the story says why.
+- A stage is not done until a player reaches it from the start of the game, without a special address, on the one normal save. From its end they can go on, or rest in the village and carry on another day.
+- Add each new stage to `tests/integration/story.spec.ts`, which plays the story from one stage to the next.
+
 ## Writing data (Antigravity)
 
 - Format: `tools/data/words.schema.json`. Example to copy: `tools/data/words_sample.json`.

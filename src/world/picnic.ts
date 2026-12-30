@@ -172,5 +172,7 @@ function build(): PicnicPlace {
 let built: PicnicPlace | null = null;
 /** The meadow, built at the first call. */
 export const picnic = (): PicnicPlace => built ??= build();
+/** For the checks: what of the picnic is still standing about. */
+export const leftOut = (): string[] => [...made].filter(([, o]) => o.visible).map(([k]) => k);
 /** Takes everybody and everything away: what a step needs, it puts out itself. */
-export function clearCloth(): void { spread.clear(); for (const k of Object.keys(guests) as Who[]) delete guests[k]; }
+export function clearCloth(): void { spread.clear(); for (const o of made.values()) o.visible = false; for (const k of Object.keys(guests) as Who[]) delete guests[k]; }
