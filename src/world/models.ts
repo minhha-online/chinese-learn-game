@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer' | 'neighbour';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -192,6 +192,13 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h, j } = person({ id: 'neighbour', long: 1, wide: .32, shape: gown, coat: 0xe58a4a, legs: C.cream, cuff: C.cream, sleeve: 0xe58a4a, skin: 0xf6c9a0, belt: [0x5a9a5a, .3, .86], mood: -.04 });
     M(h, ball(.37, 22), 0x5a3424, 0, .36, -.08); M(h, ball(.385, 22), 0x5a9a5a, 0, .42, -.08, 0, 0, 0, [1.01, .92, 1]); for (const s of [-1, 1]) { M(h, ball(.09, 10), 0x5a9a5a, s * .1, .74, .16, 0, 0, s * .5, [1.7, .7, .7]); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]); }
     M(b, box(.42, .56, .05), C.cream, 0, .5, .36, -.18); M(b, box(.2, .16, .04), 0x5a9a5a, 0, .46, .41, -.18); M(b, box(.3, .26, .05), C.cream, 0, .98, .28, -.08); M(j.armL, ring(.13, .05, 18), 0xd8b070, 0, -.3, 0, Math.PI / 2); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** Who keeps the garden of the four seasons (Stage 39): a wide straw hat, a grey beard, green overalls, and a pair of shears in the belt. */
+  gardener: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'gardener', wide: .35, shape: slim, coat: 0x3f7f5a, legs: 0x5a4a3a, cuff: 0xe9dcc0, sleeve: 0xe9dcc0, skin: 0xe6b98a, belt: [0x8a5a2c, .3, .8], brow: 0xd9d6e0, mood: -.16 });
+    for (const s of [-1, 1]) { M(b, box(.07, .5, .05), 0x8a5a2c, s * .15, .98, .28, -.12); M(h, pill(.05, .14), 0xe4e0e6, s * .09, .17, .345, 0, 0, Math.PI / 2 - s * .35); M(h, ball(.05, 10), 0xf0957a, s * .21, .23, .28, 0, 0, 0, [1, .7, .4]); }
+    M(h, cone(.2, .36, 14), 0xe4e0e6, 0, -.05, .24, Math.PI, 0, 0, [1, 1, .6]); M(h, tube(.62, .66, .05, 28), 0xe8c874, 0, .56, 0, -.08); M(h, tube(.27, .33, .24, 22), 0xe8c874, 0, .68, -.01, -.08); M(h, tube(.335, .345, .07, 22), C.verm, 0, .61, 0, -.08);
+    M(b, box(.05, .3, .04), 0xc8d0da, .24, .72, .27, 0, 0, .35); M(b, box(.05, .3, .04), 0xc8d0da, .28, .72, .27, 0, 0, -.1); return g;
   } },
   mei: { size: .58, make() {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });

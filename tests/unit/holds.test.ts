@@ -30,4 +30,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['搬', '搬家'], ['房子', '屋子'], ['屋子', '房间'], ['扫', '打扫'], ['帮助', '帮忙'], ['沙发', '椅子']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['把', '被'], ['脏', '干净'], ['冰箱', '洗衣机'], ['放', '搬'], ['邻居', '小区']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the four seasons (Stage 39)', () => {
+    for (const [a, b] of [['四季', '季节'], ['季', '季节'], ['开花', '花'], ['雨衣', '衣服'], ['变', '变成'], ['凉快', '冷']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['春天', '秋天'], ['夏天', '冬天'], ['太阳', '月亮'], ['伞', '雨衣'], ['刮', '照']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

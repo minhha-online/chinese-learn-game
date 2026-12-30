@@ -445,6 +445,27 @@ export const PICTURES: Record<string, Picture> = {
   '地:hsk3_0089': P('<path d="M6 74H94M20 86H36M50 86H66M80 86H92M50 10V54M36 40L50 54L64 40"/>', '土 đất: MẶT ĐẤT, sàn nhà. Đọc là dì. Hán Việt là “địa”.', '土 earth: the GROUND, the floor. Here it is said dì.'),
   大小: W('<path d="M6 16H56V84H6ZM68 56H94V84H68Z"/>', '大 to + 小 nhỏ: KÍCH CỠ.', '大 big + 小 small: the SIZE.'),
   帮助: W('<path d="M4 60L30 48L52 58L74 48L96 60M30 48V80M74 48V80M52 58L40 70M52 34Q34 20 40 12Q48 6 52 16Q56 6 64 12Q70 20 52 34Z"/>', '帮 giúp + 助 (力 là sức): GIÚP ĐỠ.', '帮 to help + 助 (with 力 strength): HELP.'),
+  // Stage 39, Four seasons before lunch.
+  四季: W('<circle cx="50" cy="50" r="42"/><path d="M50 8V92M8 50H92M24 28H38M31 21V35M62 28L76 28M69 22V36M28 66L36 74M36 66L28 74M62 70H76"/>', '四 bốn + 季 mùa: BỐN MÙA. Hán Việt là “tứ quý”.', '四 four + 季 a season: the FOUR SEASONS.'),
+  季节: W('<path d="M50 50L50 8A42 42 0 0 1 92 50Z"/><circle cx="50" cy="50" r="42"/><path d="M20 38H36M20 62H36M52 66H72M52 76H66"/>', '季 mùa + 节 đốt, đoạn: mỗi đoạn của một năm, MÙA.', '季 a season + 节 a joint, a section: one section of the year, a SEASON.'),
+  季: P('<path d="M50 6V52M30 20H70M50 28L26 46M50 28L74 46M34 58H66L50 70V92Q50 96 40 92M24 76H76"/>', '禾 cây lúa + 子 đứa con: lúa lớn theo từng MÙA.', '禾 grain + 子 a child: the grain grows up, SEASON by season.'),
+  春天: W('<path d="M50 92V52M50 70Q30 70 26 54Q46 54 50 70ZM50 62Q70 62 74 46Q54 46 50 62ZM8 92H92"/><circle cx="50" cy="22" r="13"/>', '春 xuân (日 mặt trời ở dưới) + 天 trời, ngày: MÙA XUÂN.', '春 spring (with 日, the sun, below) + 天 days: SPRING.'),
+  夏天: W('<path d="M8 50Q50 -6 92 50ZM50 22V88Q50 96 60 92M36 50Q42 30 50 22Q58 30 64 50"/>', '夏 hạ + 天 trời, ngày: MÙA HÈ.', '夏 summer + 天 days: SUMMER.'),
+  秋天: W('<path d="M50 6Q86 34 50 68Q14 34 50 6ZM50 24V94M50 44L64 34M50 52L36 42M14 90H30M70 90H88"/>', '秋 thu (禾 lúa chín vàng như 火 lửa) + 天: MÙA THU.', '秋 autumn (禾, grain as golden as 火, fire) + 天 days: AUTUMN.'),
+  冬天: W('<path d="M50 6V94M10 28L90 72M90 28L10 72M38 12L50 22L62 12M38 88L50 78L62 88"/>', '冬 đông (hai chấm dưới là băng) + 天: MÙA ĐÔNG.', '冬 winter (the two dots below are ice) + 天 days: WINTER.'),
+  开花: W('<circle cx="50" cy="36" r="9"/><circle cx="50" cy="16" r="10"/><circle cx="69" cy="30" r="10"/><circle cx="62" cy="52" r="10"/><circle cx="38" cy="52" r="10"/><circle cx="31" cy="30" r="10"/><path d="M50 62V94M50 82Q66 82 70 68"/>', '开 mở + 花 hoa: hoa mở ra, NỞ HOA.', '开 to open + 花 a flower: to BLOOM.'),
+  太阳: W('<circle cx="50" cy="50" r="22"/><path d="M50 6V18M50 82V94M6 50H18M82 50H94M19 19L28 28M72 72L81 81M81 19L72 28M28 72L19 81"/>', '太 rất to + 阳 sáng, ấm: MẶT TRỜI. Hán Việt là “thái dương”.', '太 greatest + 阳 bright and warm: the SUN.'),
+  月亮: W('<path d="M62 8A44 44 0 1 0 90 72A36 36 0 0 1 62 8Z"/><path d="M80 18V30M74 24H86"/>', '月 trăng + 亮 sáng: MẶT TRĂNG.', '月 moon + 亮 bright: the MOON.'),
+  风: P('<path d="M6 34H60Q76 34 76 22Q76 12 64 12Q56 12 56 20M6 52H80Q94 52 94 66Q94 78 80 78Q72 78 72 70M6 70H46Q58 70 58 82Q58 92 46 92"/>', 'chiếc khung như cánh buồm căng: GIÓ. Hán Việt là “phong”.', 'a frame like a full sail: the WIND.'),
+  刮: P('<path d="M8 28H54Q66 28 66 18Q66 10 56 10M8 46H78Q92 46 92 58Q92 70 78 70M14 64H40M8 82H54"/>', '舌 cái lưỡi + 刂 con dao: gió sắc như dao, THỔI.', '舌 a tongue + 刂 a knife: a wind as sharp as a blade BLOWS.'),
+  伞: P('<path d="M50 8L94 46H6ZM50 46V84Q50 94 60 94Q68 94 68 84M28 28V46M72 28V46"/>', 'nhìn mà xem: tán xòe ở trên, cán ở dưới. CHIẾC Ô!', 'just look at it: a cloth spread on top and a handle below. An UMBRELLA!'),
+  雨衣: W('<path d="M50 10Q34 10 34 28L16 48L26 60L34 52V92H66V52L74 60L84 48L66 28Q66 10 50 10ZM50 44V92M12 12V22M88 12V22M10 72V82M90 72V82"/>', '雨 mưa + 衣 áo: ÁO MƯA.', '雨 rain + 衣 clothes: a RAINCOAT.'),
+  凉快: W('<path d="M50 60A28 28 0 1 1 51 60ZM50 60V94M30 20L50 60L70 20M50 14V60"/>', '凉 mát (冫 băng) + 快 vui: MÁT MẺ dễ chịu.', '凉 cool (with 冫 ice) + 快 glad: pleasantly COOL.'),
+  变: P('<path d="M12 40A40 40 0 0 1 84 30M84 10V32H62M88 60A40 40 0 0 1 16 70M16 90V68H38"/>', '亦 ở trên, 又 lại nữa ở dưới: lại khác nữa rồi, THAY ĐỔI. Hán Việt là “biến”.', '亦 on top, 又 “again” below: different once again, to CHANGE.'),
+  变成: W('<circle cx="20" cy="50" r="14"/><path d="M42 50H62M54 40L64 50L54 60M72 34H96V66H72Z"/>', '变 đổi + 成 thành: BIẾN THÀNH.', '变 to change + 成 to become: to TURN INTO.'),
+  变化: W('<path d="M8 8H44V44H8ZM56 56H92V92H56ZM58 26H88M78 16L88 26L78 36M42 74H12M22 64L12 74L22 84"/>', '变 đổi + 化 hóa: sự BIẾN HÓA, thay đổi.', '变 to change + 化 to transform: a CHANGE.'),
+  越: P('<path d="M8 90H28V70H48V50H68V30H88M60 8H90V38M90 8L66 32"/>', '走 đi + 戉: mỗi lúc một hơn. 越来越: CÀNG NGÀY CÀNG.', '走 to walk + 戉: further with every step. 越来越: MORE AND MORE.'),
+  照: P('<circle cx="22" cy="22" r="14"/><path d="M36 34L52 50M26 42L36 62M44 24L64 32M58 58H92V92H58ZM66 66H84"/>', '日 mặt trời + 召 + 灬 lửa: CHIẾU sáng.', '日 the sun + 召 + 灬 fire: to SHINE on.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -466,6 +487,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 27: the sun 日 of 晴 and the moon 月 of 阴; 永 of 泳 and 云 of 运; the child under the flag of 游; the right side of 旅; 兆 of 跳; the two feet 舛 of 舞 */ 晴: [0, 1, 2, 3], 阴: [2, 3, 4, 5], 泳: [3, 4, 5, 6, 7], 运: [0, 1, 2, 3], 游: [7, 8, 9, 10, 11], 旅: [4, 5, 6, 7, 8, 9], 跳: [7, 8, 9, 10, 11, 12], 舞: [8, 9, 10, 11, 12, 13],
   /* Stage 29: the side that is not shared: 长 of 张, 氏 of 纸, 言 of 信, the hand 寸 of 封, 攵 of 收, 由 of 邮; bamboo 竹 of 箱; the stone 石 of 码; the cloth 巾 of 带; 子 of 李; the hand 扌 of 接; 可 of 奇; 圣 of 怪 */ 张: [3, 4, 5, 6], 纸: [3, 4, 5, 6], 信: [2, 3, 4, 5, 6, 7, 8], 封: [6, 7, 8], 收: [2, 3, 4, 5], 邮: [0, 1, 2, 3, 4], 箱: [0, 1, 2, 3, 4, 5], 码: [0, 1, 2, 3, 4], 带: [6, 7, 8], 李: [4, 5, 6], 接: [0, 1, 2], 奇: [3, 4, 5, 6, 7], 怪: [3, 4, 5, 6, 7],
   /* Stage 34: the side that is not shared: the boat 舟 of 搬, 至 of 屋, 令 of 邻, 古 of 居, 少 of 沙, 先 of 洗, 攵 of 放, 巴 of 把, 皮 of 被, the broom 彐 of 扫, 庄 of 脏, 争 of 净, 力 of 助 */ 搬: [3, 4, 5, 6, 7, 8], 屋: [3, 4, 5, 6, 7, 8], 邻: [0, 1, 2, 3, 4], 居: [3, 4, 5, 6, 7], 沙: [3, 4, 5, 6], 洗: [3, 4, 5, 6, 7, 8], 放: [4, 5, 6, 7], 把: [3, 4, 5, 6], 被: [5, 6, 7, 8, 9], 扫: [3, 4, 5], 脏: [4, 5, 6, 7, 8, 9], 净: [2, 3, 4, 5, 6, 7], 助: [5, 6],
+  /* Stage 39: the side that is not shared: 子 of 季, 卩 of 节, the sun 日 of 春 and 阳, the feet 夂 of 夏, the fire of 秋 and 照, the ice of 冬, 化 of 花, the legs of 亮, the knife of 刮, the ribs of 伞, 京 of 凉, 夬 of 快, 又 of 变, 戉 of 越 */ 季: [5, 6, 7], 节: [3, 4], 春: [5, 6, 7, 8], 夏: [7, 8, 9], 秋: [5, 6, 7, 8], 冬: [3, 4], 花: [3, 4, 5, 6], 阳: [2, 3, 4, 5], 亮: [7, 8], 刮: [6, 7], 伞: [2, 3, 4, 5], 凉: [2, 3, 4, 5, 6, 7, 8, 9], 快: [3, 4, 5, 6], 变: [6, 7], 越: [7, 8, 9, 10, 11], 照: [9, 10, 11, 12],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
