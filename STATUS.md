@@ -14,6 +14,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 17, The phone call home | doing | Claude, 2026-12-30 | Built and connected after Stage 16. GitHub found scenes too tight for its taller text on a phone; fixed, and the tests on `main` have to pass again. The person checks the step from Stage 16 after Stage 18 is finished |
 | Stage 18, The lanterns return | doing | Claude, 2026-12-30 | Built and connected after Stage 17. The tests on `main` still have to pass |
 | Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Built and connected after Stage 18. Waiting for `Test game` on `main` |
+| Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | Building and testing after Stage 19 |
 
 ## Stages
 
@@ -38,7 +39,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 17, The phone call home | doing | - | See "Going on now" |
 | 18, The lanterns return | doing | - | See "Going on now" |
 | 19, The stop that ran away | doing | - | See "Going on now" |
-| 20, A door with two outsides | todo | - | [Plan](design/stage-20-plan.md) ready. Build and test after Stage 19 |
+| 20, A door with two outsides | doing | - | See "Going on now" |
 | 21, The hotel in the luggage rack | todo | - | [Plan](design/stage-21-plan.md) ready. Build and test after Stage 20 |
 | 22, The pupil too big for the photograph | todo | - | [Plan](design/stage-22-plan.md) ready. Build and test after Stage 21 |
 | 23, First place, empty seats | todo | - | [Plan](design/stage-23-plan.md) ready. Build and test after Stage 22 |
@@ -67,6 +68,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Antigravity: claimed Stage 20.
 - 2026-12-30, Claude: Stage 14 built, and put into the story between Stages 13 and 15.
 - 2026-12-30, Claude: Stage 18 built and connected to the story, between Stages 17 and 19. In every stage, a Chinese line no longer tears a word at the end of a row.
 - 2026-12-30, Antigravity: Stage 19 built and connected after Stage 17 (`hc_end -> ra_intro`), opening Land 2 / HSK 2 with 79 new Kokoro voice clips.
@@ -76,4 +78,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: any AI may work on any unclaimed job now, Codex included (`AGENTS.md`).
 - 2026-12-30, Claude: claimed Stage 18.
 - 2026-12-30, Claude: Stage 16 built and connected to the story after Stage 15.
-- 2026-12-30, Claude: Stage 15 is on `main`, every test passed there. The end of Stage 13 fits a phone again.
