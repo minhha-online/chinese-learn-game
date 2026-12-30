@@ -10,7 +10,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
-| Stage 15, The sick dragon | doing | Claude, 2026-12-30 | Built and connected after Stage 13. The tests on `main` still have to pass |
 | Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and connected after Stage 15. The tests on `main` still have to pass |
 | Stage 17, The phone call home | doing | Claude, 2026-12-30 | Plan and build. The person asked: the link from Stage 16 is checked after Stage 18 is finished |
 
@@ -32,7 +31,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 12, The Costume Shop | on main | - | |
 | 13, The Night School | on main | - | |
 | 14, Who will you become? | doing | - | See "Going on now" |
-| 15, The sick dragon | doing | - | See "Going on now" |
+| 15, The sick dragon | on main | - | It follows Stage 13 until Stage 14 is built. How to put Stage 14 in between: `design/stage-15-plan.md`, "In the one story". Not checked by a person: voice, Vietnamese, a real phone |
 | 16, The broken clock | doing | - | See "Going on now" |
 | 17, The phone call home | doing | - | See "Going on now" |
 | 18, The lanterns return | todo | - | Same plan |
@@ -57,6 +56,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-30, Claude: Stage 16 built and connected to the story after Stage 15.
+- 2026-12-30, Claude: Stage 15 is on `main`, every test passed there. The end of Stage 13 fits a phone again.
 - 2026-12-30, Claude: Stage 15 built and connected to the story after Stage 13, until Stage 14 is there.
 - 2026-12-30, Claude: claimed Stage 17.
 - 2026-12-30, Claude: claimed Stage 15.
@@ -65,4 +65,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: this page, its rules and the automatic check.
 - 2026-12-30, Claude: Stages 9 to 12 connected to the main story.
 - 2026-12-30, Claude: Stage 12 built.
-- 2026-12-30, Claude: the daily review asks up to 10 new words.
