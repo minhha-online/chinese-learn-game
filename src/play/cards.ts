@@ -423,6 +423,26 @@ export const PICTURES: Record<string, Picture> = {
   地点: W('<path d="M50 78Q20 44 20 30Q22 6 50 6Q78 6 80 30Q80 44 50 78ZM22 92H78"/><circle cx="50" cy="30" r="10"/>', '地 đất + 点 điểm: ĐỊA ĐIỂM đã định sẵn.', '地 ground + 点 a point: a set PLACE, a venue.'),
   地方: W('<path d="M6 24L36 12L64 24L94 12V78L64 90L36 78L6 90ZM36 12V78M64 24V90"/>', '地 đất + 方 phương: NƠI, CHỖ. Đừng nhầm với “địa phương”!', '地 ground + 方 direction: a PLACE, any spot at all.'),
   奇怪: W('<path d="M28 34Q28 10 50 10Q74 10 74 32Q74 46 58 54Q50 58 50 70M12 20L20 30M88 20L80 30M8 56H20M80 56H92"/><circle cx="50" cy="86" r="5"/>', '奇 lạ + 怪 quái: KỲ LẠ!', '奇 odd + 怪 weird: STRANGE!'),
+  // Stage 35, Dinner for an empty chair.
+  菜单: W('<path d="M10 14H46L50 20L54 14H90V86H54L50 92L46 86H10ZM50 20V92M20 34H40M20 50H40M20 66H34M60 34H80M60 50H80M60 66H74"/>', '菜 món ăn + 单 tờ kê: THỰC ĐƠN.', '菜 dishes + 单 a list: the MENU.'),
+  饿: P('<path d="M8 50H92Q90 86 50 88Q10 86 8 50ZM30 36Q22 26 30 16M50 36Q42 26 50 16M70 36Q62 26 70 16"/>', '饣 đồ ăn + 我 tôi: tôi cần đồ ăn, ĐÓI!', '饣 food + 我 I: I need food, HUNGRY!'),
+  饱: P('<circle cx="50" cy="20" r="12"/><path d="M50 32Q88 40 84 66Q80 90 50 90Q20 90 16 66Q12 40 50 32ZM30 60Q50 74 70 60"/>', '饣 đồ ăn + 包 bọc: bụng gói đầy đồ ăn, NO!', '饣 food + 包 to wrap: a belly wrapped round its food, FULL!'),
+  渴: P('<path d="M26 14H74L66 90H34ZM30 44H70M88 20Q98 34 88 40Q78 34 88 20"/>', '氵 nước ở bên trái: cần nước, KHÁT! Khác 喝, uống, có cái miệng 口.', '氵 water on the left: in need of water, THIRSTY! 喝, to drink, has a mouth 口 instead.'),
+  方便面: W('<path d="M20 34H80L72 90H28ZM16 34H84M30 24Q36 14 30 6M50 24Q56 14 50 6M70 24Q76 14 70 6M34 54Q42 46 50 54T66 54M36 70Q42 62 50 70T64 70"/>', '方便 tiện lợi + 面 mì: MÌ GÓI.', '方便 handy + 面 noodles: INSTANT NOODLES.'),
+  筷子: W('<path d="M34 8L42 92M66 8L54 92M34 24H38M62 24H66"/>', '⺮ tre + 快 nhanh: gắp nhanh bằng tre, ĐŨA.', '⺮ bamboo + 快 quick: quick bits of bamboo, CHOPSTICKS.'),
+  勺子: W('<ellipse cx="50" cy="26" rx="18" ry="22"/><path d="M50 48V94"/>', '勺 hình cái muôi có giọt nước bên trong: THÌA.', '勺 a ladle with a drop in it: a SPOON.'),
+  盘子: W('<ellipse cx="50" cy="50" rx="44" ry="26"/><ellipse cx="50" cy="48" rx="26" ry="13"/>', '皿 cái đồ đựng ở dưới: cái ĐĨA.', '皿, a dish, is at the bottom: a PLATE.'),
+  碗: P('<path d="M8 38H92Q90 72 62 80V90H38V80Q10 72 8 38Z"/>', '石 đá ở bên trái: xưa bát làm bằng đá, cái BÁT.', '石 stone on the left: bowls were once of stone, a BOWL.'),
+  瓶子: W('<path d="M42 6H58V28Q74 38 74 54V92H26V54Q26 38 42 28ZM42 16H58"/>', '瓦 đồ gốm ở bên phải: cái CHAI, cái LỌ.', '瓦 pottery on the right: a BOTTLE, a jar.'),
+  矿泉水: W('<path d="M6 62L34 18L52 46L64 30L94 62ZM10 76Q22 66 34 76T58 76T82 76M18 90Q30 80 42 90T66 90T90 90"/>', '矿 mỏ đá + 泉 suối + 水 nước: NƯỚC KHOÁNG.', '矿 a mine + 泉 a spring + 水 water: MINERAL WATER.'),
+  饮料: W('<path d="M24 28H76L68 92H32ZM54 28L64 6L78 10M28 50H72"/>', '饮 uống + 料 nguyên liệu: ĐỒ UỐNG.', '饮 to drink + 料 stuff: a DRINK.'),
+  酒: P('<path d="M38 8H62V22Q84 34 84 58Q82 90 50 90Q18 90 16 58Q16 34 38 22ZM36 50H64V72H36Z"/>', '氵 nước + 酉 cái vò: RƯỢU.', '氵 liquid + 酉 a jar: ALCOHOL.'),
+  啤酒: W('<path d="M20 34H66V92H20ZM66 46H84V76H66M20 34Q14 20 28 18Q34 6 48 14Q64 8 68 22Q74 30 66 34M34 48V78M50 48V78"/>', '啤 mượn âm “bia” + 酒 rượu: BIA.', '啤 borrows the sound of “beer” + 酒 alcohol: BEER.'),
+  外卖: W('<path d="M18 36H82V92H18ZM36 36V22Q36 10 50 10Q64 10 64 22V36M34 64H64M54 54L64 64L54 74"/>', '外 bên ngoài + 卖 bán: đồ ăn GIAO TẬN NƠI.', '外 outside + 卖 to sell: food DELIVERED to you.'),
+  请客: W('<path d="M8 30H70V80H8ZM8 44H70M50 60H62"/><circle cx="80" cy="66" r="14"/><path d="M80 58V74"/>', '请 mời + 客 khách: mình trả tiền, ĐÃI KHÁCH.', '请 to invite + 客 a guest: I pay, it is MY TREAT.'),
+  热情: W('<path d="M50 90Q12 62 12 38Q14 18 32 18Q46 20 50 36Q54 20 68 18Q86 18 88 38Q88 62 50 90ZM50 72Q36 62 40 50Q46 52 50 40Q62 52 60 62Q58 70 50 72"/>', '热 nóng + 情 tình cảm: NỒNG HẬU, nhiệt tình.', '热 hot + 情 feeling: WARM and welcoming.'),
+  做客: W('<path d="M40 40L66 16L92 40V90H40ZM58 90V62H74V90"/><circle cx="18" cy="48" r="8"/><path d="M18 56V74L10 92M18 74L28 92M18 62H32"/>', '做 làm + 客 khách: đến nhà người ta CHƠI.', '做 to be + 客 a guest: to VISIT somebody at home.'),
+  尝: P('<path d="M12 56H72Q70 88 42 88Q14 88 12 56ZM54 48L88 12"/><ellipse cx="50" cy="42" rx="12" ry="7"/>', '云 đám mây ở dưới: mùi thơm bay lên như mây, NẾM thử!', '云, a cloud, is at the bottom: the smell rises like a cloud, TASTE it!', false),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -442,6 +462,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
   /* Stage 27: the sun 日 of 晴 and the moon 月 of 阴; 永 of 泳 and 云 of 运; the child under the flag of 游; the right side of 旅; 兆 of 跳; the two feet 舛 of 舞 */ 晴: [0, 1, 2, 3], 阴: [2, 3, 4, 5], 泳: [3, 4, 5, 6, 7], 运: [0, 1, 2, 3], 游: [7, 8, 9, 10, 11], 旅: [4, 5, 6, 7, 8, 9], 跳: [7, 8, 9, 10, 11, 12], 舞: [8, 9, 10, 11, 12, 13],
   /* Stage 29: the side that is not shared: 长 of 张, 氏 of 纸, 言 of 信, the hand 寸 of 封, 攵 of 收, 由 of 邮; bamboo 竹 of 箱; the stone 石 of 码; the cloth 巾 of 带; 子 of 李; the hand 扌 of 接; 可 of 奇; 圣 of 怪 */ 张: [3, 4, 5, 6], 纸: [3, 4, 5, 6], 信: [2, 3, 4, 5, 6, 7, 8], 封: [6, 7, 8], 收: [2, 3, 4, 5], 邮: [0, 1, 2, 3, 4], 箱: [0, 1, 2, 3, 4, 5], 码: [0, 1, 2, 3, 4], 带: [6, 7, 8], 李: [4, 5, 6], 接: [0, 1, 2], 奇: [3, 4, 5, 6, 7], 怪: [3, 4, 5, 6, 7],
+  /* Stage 35: what is not shared: 我 of 饿, 包 of 饱, the water 氵 of 渴, 快 of 筷, the dish 皿 of 盘, the stone 石 of 碗, 瓦 of 瓶, 广 of 矿, the water 水 of 泉, 欠 of 饮, 斗 of 料, the mouth 口 of 啤, 各 of 客, the heart 忄 of 情, 云 of 尝 */ 饿: [3, 4, 5, 6, 7, 8, 9], 饱: [3, 4, 5, 6, 7], 渴: [0, 1, 2], 筷: [6, 7, 8, 9, 10, 11, 12], 盘: [6, 7, 8, 9, 10], 碗: [0, 1, 2, 3, 4], 瓶: [6, 7, 8, 9], 矿: [5, 6, 7], 泉: [5, 6, 7, 8], 饮: [3, 4, 5, 6], 料: [6, 7, 8, 9], 啤: [0, 1, 2], 客: [3, 4, 5, 6, 7, 8], 情: [0, 1, 2], 尝: [5, 6, 7, 8],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
