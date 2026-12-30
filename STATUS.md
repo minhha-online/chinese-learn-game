@@ -9,11 +9,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | Built and connected after Stage 20. Waiting for **Test game** on `main` |
 | Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | Built and tested on branch `claude/trusting-rubin-hcu0rs` ([plan](design/stage-22-plan.md)). Waiting its turn: connects after Stage 21. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; built, all 152 of its tests pass there; waiting its turn to connect after Stage 22 |
 | Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | Built on branch `claude/jolly-gates-hhx6ue` and tested there: build, unit tests, its own browser tests and the story test. Waiting its turn: connects after Stage 23, whose last step must lead on to `xa_intro` |
-| Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | On branch `claude/beautiful-mendel-axhj4v`; to build from the [plan](design/stage-25-plan.md), connects after Stage 24 |
+| Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | Built and tested on branch `claude/beautiful-mendel-axhj4v` ([plan](design/stage-25-plan.md)). Waiting its turn: connects after Stage 24. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | On branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)). Being built there; connects after Stage 25 |
 
 ## Stages
 
@@ -39,12 +39,12 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 18, The lanterns return | on main | - | Not checked by a person: voice and song, Vietnamese and 9 Hán Việt readings, a real phone |
 | 19, The stop that ran away | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 20, A door with two outsides | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| 21, The hotel in the luggage rack | doing | - | See "Going on now" |
+| 21, The hotel in the luggage rack | on main | - | Not checked by a person: voice (来 and 去 are spoken lightly after another verb, though the word list writes their full tone), Vietnamese and 20 Hán Việt readings, a real phone |
 | 22, The pupil too big for the photograph | doing | - | See "Going on now" |
 | 23, First place, empty seats | doing | - | See "Going on now" |
 | 24, Noodles as long as the road | doing | - | See "Going on now" |
 | 25, The minute that went missing | doing | - | See "Going on now" |
-| 26, The first driver's kitchen | todo | - | [Plan](design/stage-26-plan.md) ready. Build and test after Stage 25 |
+| 26, The first driver's kitchen | doing | - | See "Going on now" |
 | 27, Ten thousand journeys | todo | - | [Plan](design/stage-27-plan.md) ready. Build and test after Stage 26 |
 | 28, One more minute | todo | - | [Plan](design/stage-28-plan.md) ready. Build and test after Stage 27 |
 | 29, The letter that came back | todo | - | [Plan](design/stage-29-plan.md) ready. Connect after Stage 28 |
@@ -93,6 +93,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 26.
+- 2026-12-30, Claude: Stage 21 is on `main`, every test passed there.
 - 2026-12-30, Claude: Stage 21 built and connected after Stage 20 (`oc_end -> ia_intro`), with 96 new voice clips.
 - 2026-12-30, Antigravity: Stage 20 is on `main`, every test passed there.
 - 2026-12-30, Antigravity: Stage 20 built and connected after Stage 19 (`rc_end -> oa_intro`) with 83 new Kokoro voice clips, `checkSight`, and the game's own fonts.
@@ -101,5 +103,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Codex: [HSK 3 plans and parallel work instructions](design/land-3-plan.md) ready. Verified [497 IDs](design/land-3-words.csv), 75 chapters and 24 handoffs. Stages 29–53 are open for implementation.
 - 2026-12-30, Claude: claimed Stage 23.
 - 2026-12-30, Claude: claimed Stage 22.
-- 2026-12-30, Claude: claimed Stage 21.
-- 2026-12-30, Antigravity: Stage 19 is on `main`, every test passed there.
