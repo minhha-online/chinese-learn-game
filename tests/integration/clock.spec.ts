@@ -1,6 +1,6 @@
 // Stage 16, The broken clock (design/stage-16-plan.md), played in the single-file build, on the place of the stages before it.
 import { expect, test, type Page } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, kept, panel, pick, spoken, tallFont, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -119,12 +119,11 @@ for (const [name, viewport] of SCREENS) for (const [step, who] of SIGHT) test(`t
   expect(at!.clear, 'nobody stands in front').toBe(true);
 });
 
-/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest. Another device may draw the text a row or two taller, as GitHub's does: SPARE is kept free for it. */
-const SPARE = 50;
+/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest; tallFont makes it as tall as on GitHub's machines. */
 for (const [step, who] of SIGHT.filter(([s]) => /_(intro|up|note|still|when|run|ring)$/.test(s))) test(`a beginner's longer text leaves the ${who} in plain sight at ${step} on a phone`, async ({ page }) => {
   await page.setViewportSize(SCREENS[1][1]);
   const p = await visit(page, 'picnic-beginner', { step });
-  await p.wait(140);
+  await tallFont(page); await p.wait(140);
   const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number } | null>)[who]!;
-  expect(at.y).toBeLessThan(await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top) - SPARE);
+  expect(at.y).toBeLessThan(await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top) - 12);
 });
