@@ -83,6 +83,8 @@ class Speaker:
         # second syllable, like 晚上; the tool gives only 晚上 one. The 一 of a number that is read out, as in 零一分 and 五月一号, keeps its first tone.
         # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice.
         # 过 behind a verb, have done before, is light: 去过, 坐过. In 时间过得很快 it is the verb, guò.
+        if text.rstrip("。") == "只" and tone == 3:  # zhǐ is only (Stage 52)
+            return "ㄓ十3"
         if text.rstrip("。") == "只":
             return "ㄓ十1"
         # 教 alone and after 她 is the verb jiāo here, not the jiào of 教室; 一班 is the name of a class, so its 一 keeps the first tone; 画画 is a verb with

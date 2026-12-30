@@ -528,6 +528,27 @@ export const PICTURES: Record<string, Picture> = {
   好久: W('<path d="M8 14H44V56H8ZM8 26H44M56 30H92V72H56ZM56 42H92M46 78L56 88L46 98M4 88H54"/><path d="M18 36H34M18 46H28M66 52H82M66 62H76"/>', '好 rất + 久 lâu: LÂU LẮM RỒI.', '好 quite + 久 long: a LONG TIME.'),
   见面: W('<circle cx="24" cy="36" r="17"/><circle cx="76" cy="36" r="17"/><path d="M30 32H32M68 32H70M28 44Q34 46 36 42M64 42Q66 46 72 44M6 90Q6 62 24 62Q36 62 42 72H58Q64 62 76 62Q94 62 94 90"/>', '见 thấy + 面 mặt: GẶP MẶT.', '见 to see + 面 a face: to MEET.'),
   遇见: W('<path d="M4 88Q20 60 42 50M96 88Q80 60 58 50M34 44L46 48L42 60M66 44L54 48L58 60M50 6V26M50 34V36M28 14L36 24M72 14L64 24"/>', '遇 gặp trên đường, có 辶 + 见 thấy: TÌNH CỜ GẶP.', '遇 to meet on the way, with 辶 + 见 to see: to RUN INTO.'),
+  // Stage 52, The invitation that can say no.
+  选: P('<path d="M50 6V34M34 22H66M26 48H74M50 34V48M40 48V62M60 48V62M16 66H38V88H16ZM40 66H62V88H40ZM64 66H86V88H64ZM45 77L50 83L59 70"/>', '先 trước + 辶 đi: đi đường nào trước? CHỌN.', '先 first + 辶 to go: which road first? To CHOOSE.'),
+  选择: W('<path d="M8 60H34V88H8ZM66 60H92V88H66ZM38 26H64V52H38ZM44 38L50 45L60 30M51 92V60M42 68L51 58L60 68M20 60V52M78 60V52"/>', '选 chọn + 择 nhặt ra: một LỰA CHỌN.', '选 to choose + 择 to pick out: a CHOICE.'),
+  或: P('<path d="M50 94V56M50 56L16 22M50 56L84 22M16 22V40M16 22H34M84 22V40M84 22H66"/>', 'đường chia hai ngả, ngả nào cũng tới: HOẶC.', 'a road that parts in two, and both will do: OR.'),
+  或者: W('<path d="M6 30H42V66H6ZM58 30H94V66H58ZM14 48L22 57L35 39M66 48L74 57L87 39M50 24V72M24 84H76"/>', '或 hoặc + 者: cái này HOẶC cái kia, khi nói chuyện.', '或 or + 者: this OR that, as people say it.'),
+  如果: W('<path d="M20 44Q4 42 8 28Q12 16 26 20Q32 6 48 12Q62 8 64 24Q78 24 74 38Q70 46 60 44ZM24 54L18 66M40 54L34 66M56 54L50 66M58 78H88M76 66L90 78L76 90M8 78H46"/>', 'như trời mưa thì sao? NẾU... thì.', 'what if it rains? IF... then.'),
+  的话: W('<path d="M8 12H78V52H42L26 68V52H8ZM22 26H62M22 38H48M66 70H92M82 60L94 70L82 80M20 84H56"/>', 'đứng cuối vế câu: ... THÌ, nếu như thế.', 'it closes the first half: IF that is so.'),
+  只要: W('<path d="M30 16A11 11 0 1 0 52 16A11 11 0 1 0 30 16M41 28V58M41 38L24 50M41 38L60 46M41 58L30 88M41 58L54 88M70 40L78 50L94 28M62 74H94"/>', '只 chỉ + 要 cần: CHỈ CẦN thế là đủ.', '只 only + 要 to need: that is all it takes, AS LONG AS.'),
+  只有: W('<path d="M42 14A9 9 0 1 0 60 14A9 9 0 1 0 42 14M51 24V56M51 34L36 46M51 34L66 46M51 56L42 82M51 56L60 82M8 54V84M8 68H22V84M92 54V84M92 68H78V84M4 92H96"/>', '只 chỉ + 有 có: CHỈ CÓ một mà thôi.', '只 only + 有 to have: there is ONLY this.'),
+  '只:hsk3_0471': P('<path d="M14 40H86V84H14ZM14 54H86M50 6V30M40 20L50 32L60 20M28 70H46"/>', 'đọc zhǐ: CHỈ, chừng ấy thôi. Đọc zhī thì là một con, một chiếc.', 'said zhǐ: ONLY, that much and no more. Said zhī it counts animals.'),
+  只能: W('<path d="M8 24H60V56H8ZM16 32H28V42H16ZM36 32H48V42H36ZM20 62A5 5 0 1 0 20 61M48 62A5 5 0 1 0 48 61M4 10L66 66M66 10L4 66M72 74Q78 66 84 74Q80 86 74 84ZM54 90Q60 82 66 88"/>', '只 chỉ + 能 có thể: hết cách khác, CHỈ CÓ THỂ.', '只 only + 能 can: no other way left, CAN ONLY.'),
+  只是: W('<path d="M50 12A38 38 0 1 1 49 12M36 40H38M62 40H64M34 64H66M10 92H90"/>', '只 chỉ + 是 là: CHỈ LÀ thế thôi, không có gì to tát.', '只 only + 是 to be: JUST that, nothing more.'),
+  可: P('<path d="M8 50H58M46 34L62 50L46 66M72 14V86M84 14V86"/>', 'đang đi thì gặp tường: NHƯNG!', 'on you go, and there is a wall: BUT!'),
+  可是: W('<path d="M10 66Q30 20 52 44M52 44L36 42M52 44L56 28M60 74H92M66 60L92 88M92 60L66 88"/>', 'muốn thế này, mà lại thế kia: NHƯNG.', 'you want this, and you get that: BUT.'),
+  怕: P('<path d="M50 12Q22 12 22 46V84L34 74L42 84L50 74L58 84L66 74L78 84V46Q78 12 50 12M36 40V46M64 40V46M38 62Q50 52 62 62M6 30L14 38M94 30L86 38"/>', '忄 trái tim + 白 trắng bệch: SỢ.', '忄 the heart + 白 white in the face: to FEAR.'),
+  不行: W('<path d="M50 6L80 18L94 50L80 82L50 94L20 82L6 50L20 18ZM30 30L70 70M70 30L30 70"/>', '不 không + 行 được: KHÔNG ĐƯỢC.', '不 not + 行 all right: that WON’T DO.'),
+  不用: W('<path d="M34 88V46Q34 38 42 40V18Q48 10 54 18V36Q62 32 64 42Q74 40 74 52V70Q72 88 56 90ZM14 20Q6 32 14 44M88 20Q96 32 88 44"/>', '不 không + 用 dùng tới: KHÔNG CẦN.', '不 not + 用 to use: NO NEED.'),
+  行: P('<path d="M12 52L38 80L90 18"/>', 'người ta hỏi, mình gật: ĐƯỢC!', 'somebody asks, and you nod: ALL RIGHT!'),
+  怎么办: W('<path d="M50 30A16 16 0 1 1 49 30M34 42Q14 38 20 62M66 42Q86 38 80 62M42 48H44M56 48H58M44 58Q50 52 56 58M30 92Q32 68 50 68Q68 68 70 92M18 10V18M50 6V18M82 10V18"/>', '怎么 thế nào + 办 lo liệu: LÀM SAO bây giờ!', '怎么 how + 办 to handle: WHAT TO DO!'),
+  怎样: W('<path d="M50 92V60M50 60L20 34M50 60V26M50 60L80 34M12 26H28V40M42 32L50 20L58 32M72 40V26H88M84 74Q84 66 90 66Q98 68 92 76L90 80M90 88V90"/>', '怎 sao + 样 kiểu: kiểu nào, THẾ NÀO.', '怎 how + 样 manner: in what way, HOW.'),
+  有用: W('<path d="M62 10Q46 16 50 34L16 68Q8 80 18 88Q28 94 36 84L68 50Q88 52 92 34L78 42L66 36L66 24ZM80 70L86 78L96 62"/>', '有 có + 用 chỗ dùng: CÓ ÍCH.', '有 to have + 用 a use: USEFUL.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -553,7 +574,9 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 43: the fire 火 of 烧; 退 of 腿; 却 of 脚; the mouth 口 of 嘴; 而 of 需 */ 烧: [0, 1, 2, 3], 腿: [4, 5, 6, 7, 8, 9, 10, 11, 12], 脚: [4, 5, 6, 7, 8, 9, 10], 嘴: [0, 1, 2], 需: [8, 9, 10, 11, 12, 13],
   /* Stage 49: 舟 of 船; 争 of 静; 贯 of 惯; 禺 of 遇 */ 船: [0, 1, 2, 3, 4, 5], 静: [8, 9, 10, 11, 12, 13], 惯: [3, 4, 5, 6, 7, 8, 9, 10], 遇: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
-  /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
+  /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9],
+  /* Stage 52: 先 of 选, the right side of 择, the mouth and line inside 或, the sun of 者, the mouth of 如, 白 of 怕, the two drops of 办 */ 选: [0, 1, 2, 3, 4, 5], 择: [3, 4, 5, 6, 7], 或: [1, 2, 3, 4], 者: [4, 5, 6, 7], 如: [3, 4, 5], 怕: [3, 4, 5, 6, 7], 办: [2, 3],
+};
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
