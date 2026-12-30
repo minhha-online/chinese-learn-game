@@ -9,7 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 27, Ten thousand journeys | doing | Claude, 2026-12-30 | Built and connected after Stage 26 (`gc_end -> ja_intro`), from branch `claude/project-thread-vpd3ir` ([plan](design/stage-27-plan.md)). Waiting for **Test game** on `main`. Its last step is `jc_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 28, One more minute | doing | Claude, 2026-12-30 | Built and tested on branch `claude/wonderful-allen-i5bjxl` ([plan](design/stage-28-plan.md)): build, unit tests, its own browser tests, those of Stage 19 and the story test pass there. Waiting its turn: connects after Stage 27, whose last step must lead on to `za_intro`. **When connecting:** keep `book.key` from Stage 26 in `src/play/ask.ts`, and check that both 过 can be learned in the Land 2 ticket book, or it never reaches 198/198. Not checked by a person: voice, Vietnamese and 18 Hán Việt readings, a real phone |
 | Stage 29, The letter that came back | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)): its own 157 browser tests, the unit tests and the build pass there; the story test waits for Stage 28. Waiting its turn: connects after Stage 28. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 30, Yesterday's train | doing | Antigravity, 2026-12-30 | Built and tested on branch `antigravity/stage-30` ([plan](design/stage-30-plan.md)): 90 new voice clips (180 mp3s incl. slow; `check_voice.py` clean), build (`dist/` and `dist-single/`), unit tests (17 files, 138 tests), and all 142 of its browser tests (`tests/integration/land3stage30.spec.ts`) pass there. **Waiting its turn:** connects after Stage 29; `l3s30c_end` left unlinked for Stage 31. Branch adds minimal HSK 3 loading and backwards-compatible `ids` override support for `hsk3_0087` (*děi*, leaving `hsk2_0032` *de* and `hsk3_0083` *dé* untouched) plus `Heard.miss` in `craft.ts`, touching shared files (`data/stages/stages.json`, `src/content/{land1,content}.ts`, `src/audio.ts`, `src/play/{ask,cards,craft,mend,order,panel,play}.ts`, `src/world/{models,picnic}.ts`, `src/stages/picnic.ts`, `src/game/holds.ts`, `data/voice_list.json`, `tools/voice/make_voice.py`) to reconcile when Stage 29 lands. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
@@ -67,7 +66,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 24, Noodles as long as the road | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 25, The minute that went missing | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 26, The first driver's kitchen | on main | - | Not checked by a person: voice (above all 过 alone, guo and guò), Vietnamese and 20 Hán Việt readings, a real phone |
-| 27, Ten thousand journeys | doing | - | See "Going on now" |
+| 27, Ten thousand journeys | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 28, One more minute | doing | - | See "Going on now" |
 | 29, The letter that came back | doing | - | See "Going on now" |
 | 30, Yesterday's train | doing | - | See "Going on now" |
@@ -118,7 +117,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2026-12-30, Claude: Stage 27 is connected after Stage 26 (`gc_end -> ja_intro`); its own tests and the story test pass, and **Test game** on `main` comes next.
+- 2026-12-30, Claude: Stage 27 is on `main` after Stage 26 (`gc_end -> ja_intro`); every test passed there.
 - 2026-12-30, Claude, scheduled: Stage 26 is on `main` after Stage 25 (`mc_end -> ga_intro`), with 20 new words; every test passed there. 过 is two words: a stage names the second one `过:hsk2_0047`.
 - 2026-12-30, Claude: Stage 53, the last planned stage, is built and tested on its branch, and waits to connect after Stage 52.
 - 2026-12-30, Claude, scheduled: Stage 25 is on `main` after Stage 24 (`qc_end -> ma_intro`), with 20 new words; every test passed there. In the checks, the state of An's watch is now `place.hands`, as `place.watch` belongs to Stage 24.
