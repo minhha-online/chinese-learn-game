@@ -39,6 +39,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 50, A class of twenty-one | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-50` ([plan](design/stage-50-plan.md)). Being built there; connects after Stage 49 |
 | Stage 51, The line under the picture | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-51` ([plan](design/stage-51-plan.md)). Being built there; connects after Stage 50 |
 | Stage 52, The invitation that can say no | doing | Claude, 2026-12-30 | On branch `claude/project-thread-0mlsdc-stage-52` ([plan](design/stage-52-plan.md)). Being built there; connects after Stage 51 |
+| Stage 53, One second after | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-53` ([plan](design/stage-53-plan.md)). Being built there; connects after Stage 52 |
 
 ## Stages
 
@@ -96,7 +97,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 50, A class of twenty-one | doing | - | See "Going on now" |
 | 51, The line under the picture | doing | - | See "Going on now" |
 | 52, The invitation that can say no | doing | - | See "Going on now" |
-| 53, One second after | todo | - | [Plan](design/stage-53-plan.md) ready. Connect after Stage 52 |
+| 53, One second after | doing | - | See "Going on now" |
 
 ## Data and other work
 
@@ -121,6 +122,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 53.
 - 2026-12-30, Claude: Stage 38 is built and all its tests pass; it waits for Stage 37.
 - 2026-12-30, Claude: Stage 41 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 40.
 - 2026-12-30, Claude: Stage 43 is built and all its tests pass; it waits for Stage 42.
@@ -130,4 +132,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30: Stage 36, A cake by the half kilo, is built and tested on its branch, and waits for Stage 35 (Claude)
 - 2026-12-30, Claude: Stages 34 and 39 are built and tested on their branches, with their voice clips, and wait for Stages 33 and 38. Stage 34 also brings a fix: the morning gate noted an answer about 得 (dé) down for 得 (de).
 - 2026-12-30, Claude: Stage 35 is built and tested on its branch, with 88 new voice clips, and waits to connect after Stage 34.
-- 2026-12-30, Claude: claimed Stage 49.
