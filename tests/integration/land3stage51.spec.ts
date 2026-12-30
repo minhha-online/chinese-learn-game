@@ -88,7 +88,7 @@ const nextDay = async (page: Page): Promise<void> => {
 test('both captions and the new line are still there on another day', async ({ page }) => {
   const p = await visit(page, 'picnic', { step: 'l3s51b_mic' });
   expect((await kept(page, 'picnic')).at.two_captions).toBeUndefined();
-  await p.until('l3s51c_pig'); expect((await kept(page, 'picnic')).at).toMatchObject({ two_captions: 'both', new_caption: 'both' });
+  await p.until('l3s51c_pig', 130); expect((await kept(page, 'picnic')).at).toMatchObject({ two_captions: 'both', new_caption: 'both' });
   await nextDay(page); expect((await kept(page, 'picnic')).at).toMatchObject({ two_captions: 'both', new_caption: 'both', picnic: 'l3s51c_pig' });
   expect(p.errors).toEqual([]);
 });
@@ -158,7 +158,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [['l3s51a_read', 'l3s51a_hear1'], ['l3s51a_signs', 'l3s51a_hear2'], ['l3s51a_ink2', 'l3s51a_pig'], ['l3s51b_read', 'l3s51b_hear1'], ['l3s51b_signs', 'l3s51b_hear2'], ['l3s51b_ink2', 'l3s51b_pig'], ['l3s51c_signs1', 'l3s51c_hear1'], ['l3s51c_read', 'l3s51c_hear2'], ['l3s51c_wait', 'l3s51c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [['l3s51a_read', 'l3s51a_hear1'], ['l3s51a_signs', 'l3s51a_hear2'], ['l3s51a_ink2', 'l3s51a_pig'], ['l3s51b_read', 'l3s51b_hear1'], ['l3s51b_signs', 'l3s51b_hear2'], ['l3s51b_ink2', 'l3s51b_pig'], ['l3s51c_signs1', 'l3s51c_hear1'], ['l3s51c_read', 'l3s51c_hear2'], ['l3s51c_ink2', 'l3s51c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;

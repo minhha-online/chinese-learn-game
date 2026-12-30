@@ -37,7 +37,7 @@ const alone = (what: Thing, size = 1.1) => (): void => { clearCloth(); show(what
 /** Something to find out by trying, with no word at stake: only the right thing at the right time goes on, and every other answers in its own way. */
 interface Trial { id: string; x: number; z?: number; /** How high its arrow hangs. */ y?: number; button: Both; /** Is this what helps now? */ right: () => boolean; act: () => Both | null }
 const tryOut = (o: { next: string; line: string; name: () => Both; label: Both; say: Both; after: Both; lay: () => void; start: () => void; /** Where Wukong stands at first, so that he hides nothing. */ from?: number; trials: Trial[] }): Step => ({
-  who: 'villager', name: o.name, label: o.label, next: o.next, max: 4, apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }), line: lineOf(o.line), say: o.say, after: o.after,
+  who: 'villager', name: o.name, label: o.label, next: o.next, clauses: true, max: 4, apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }), line: lineOf(o.line), say: o.say, after: o.after,
   enter: () => { place(o.from ?? -1.6, 5.2); q.look = 0; o.start(); clearCloth(); o.lay(); },
   go: () => o.trials.map((t): Target => ({ x: t.x, z: t.z ?? 1.4, reach: .95, y: t.y ?? 3.6, id: t.id, button: t.button, poor: !t.right(), act: () => {
     const good = t.right(), told = t.act();
@@ -86,9 +86,15 @@ const PLAIN = { album: 'cpalbum', tree: 'cptree', pot: 'cppot' } as const, HAIRY
 const AGAIN = [
   V('“我认得他”: mình NHẬN RA anh ấy. Ai đang cầm ảnh một khuôn mặt?', '“我认得他”: I RECOGNISE him. Who holds the picture of a face?'), V('“他们的关系”: QUAN HỆ của họ. Ai đang cầm hình cả gia đình nối với nhau?', '“他们的关系”: how they are RELATED. Who holds a family, joined by lines?'), V('“我们聊天儿”: bọn mình TÁN GẪU. Ai mang ấm trà tới?', '“我们聊天儿”: we have a CHAT. Who has brought a pot of tea?'),
 ];
+/** What becomes of a bubble that is given to the wrong one, for each of the three. */
+const MOUSTACHE: Record<typeof SPOKEN[number], Both> = {
+  album: V('Bong bóng dính vào mép người cầm ảnh, xoăn lại thành một bộ ria khổng lồ! Nhờ người nói nhắc lại xem.', 'The bubble sticks to the lip of the one with the face, and curls into an enormous moustache! Ask for it to be said again.'),
+  tree: V('Người cầm hình gia đình mọc ria, và cả nhà trong hình cũng mọc ria theo! Không phải câu này rồi. Nhờ nhắc lại xem.', 'The one with the family grows a moustache, and so does everybody in the picture! Not this line. Ask to hear it again.'),
+  pot: V('Người có ấm trà mọc ria, nhúng luôn cả bộ ria vào chén! Câu này của người khác. Nhờ nhắc lại xem.', 'The tea drinker grows a moustache, and dips it straight into the cup! Somebody else said this. Ask to hear it again.'),
+};
 let spoke = 0, silly: typeof SPOKEN[number] | null = null;
 const gives = (id: typeof SPOKEN[number], button: Both): Trial => ({ id, x: SITS[id], z: 1.8, y: 2.9, button, right: () => SPOKEN[spoke] === id, act: () => {
-  if (SPOKEN[spoke] !== id) { silly = id; return V('Bong bóng dính vào mép, xoăn lại thành một bộ ria khổng lồ! Nhờ người nói nhắc lại xem.', 'The bubble sticks to the lip, and curls into an enormous moustache! Ask for it to be said again.'); }
+  if (SPOKEN[spoke] !== id) { silly = id; return MOUSTACHE[id]; }
   silly = null; spoke++; return spoke === 3 ? null : spoke === 1 ? V('我认得他: đúng người cầm ảnh khuôn mặt! Bong bóng tiếp theo.', '我认得他: the one with the picture of a face! Next bubble.') : V('他们的关系: đúng người cầm hình gia đình! Còn một cái.', '他们的关系: the one with the family! One left.');
 } });
 const bubbleStep = (): Step => tryOut({
@@ -271,7 +277,7 @@ const micStep = (): Step => tryOut({
   next: 'l3s51b_teach2', line: 'l3s51_voice', name: () => LIN, label: V('Hai dòng, một tấm ảnh', 'Two lines, one picture'),
   say: V('Cùng một tấm ảnh, hai dòng chữ. Đặt dòng ĐỎ dưới ảnh trước, rồi dòng XANH, xem ai buồn ai vui. Sau đó đưa micro cho người chưa được hỏi!', 'One picture, two lines. Put the RED line under it first, then the GREEN one, and see who is hurt and who is glad. Then hand the microphone to the one nobody has asked!'),
   after: V('“Mình đứng ngay ở mép ảnh mà!” Cả hai dòng đều được giữ lại, và lời của bạn ấy nằm ngay cạnh.', '“I was right there, at the edge!” Both lines are kept, and what the third one said now stands beside them.'),
-  start: () => { first = second = heard = false; delete save.at[CAPTIONS]; }, from: 3.9,
+  start: () => { first = second = heard = false; delete save.at[CAPTIONS]; }, from: 4.35,
   lay: () => {
     show(second ? 'cppartytwo' : 'cpparty', 0, -3.6, 1.1); show('cpplatea', -2.7, .2, .96); show('cpplateb', -.88, .2, .96); show('cpmic', .95, .2, .8); show(heard ? 'cppartyglad' : first && !second ? 'cppartysad' : 'cpalone', 2.75, .1, .74);
     lin(-4.5, -1.3, { r: .5, mood: heard ? 'cheer' : '' }); it(4.5, -1.4, { r: -.5, mood: heard ? 'cheer' : first && !second ? 'sad' : '' });
@@ -450,7 +456,7 @@ const pressStep = (): Step => tryOut({
   next: 'l3s51c_pig', line: 'l3s51_printed', name: () => LIN, label: V('In một dòng nói được cả hai', 'Print a line that says both'),
   say: V('Dòng chữ có hai chỗ trống. Sau 不但 là điều đến trước: gặp là nhận ra. Sau 而且 là điều còn hơn thế: nhớ cả tên! Xếp chữ xong thì kéo cần.', 'The line has two gaps. After 不但 goes what comes first: a face that you know. After 而且 goes even more: the name as well! Set the type, then pull the lever.'),
   after: V('我不但认得你，而且还记得你的名字! Cô Lâm đọc đi đọc lại, rồi đặt bên cạnh một tờ giấy trắng.', '我不但认得你，而且还记得你的名字! Lin reads it again and again, and then lays a blank sheet beside it.'),
-  start: () => { type = 0; delete save.at[DRAFT]; }, from: 3.9,
+  start: () => { type = 0; delete save.at[DRAFT]; }, from: 4.35,
   lay: () => { show((['cppress', 'cppressone', 'cppresstwo', 'cppressdone'] as const)[type], 0, -3.4, .92); show('cpblot', -2.6, .4, .92); show('cpname', -.87, .4, .92); show('cpface', .87, .4, .92); show('cplever', 2.6, .4, .85); lin(-4.5, -1.2, { r: .5, mood: type === 3 ? 'cheer' : '' }); it(4.5, -1.2, { r: -.5, mood: type === 3 ? 'cheer' : 'wave' }); },
   trials: [
     { id: 'blot', x: -2.9, z: 2, y: 2.2, button: V('Xếp 不认识你', 'Set 不认识你'), right: () => false, act: () => type ? V('Vừa nhận ra vừa không quen? Máy in ho sặc sụa, nhả chữ ra. Hai điều phải cùng đúng được!', 'To recognise somebody, and not to know them? The press coughs, and spits it out. Both things have to be true together!') : V(`${itsName()} rơm rớm. Không quen thì còn “hơn nữa” gì được! Chọn một điều vui đi.`, `${itsName()} is close to tears. If you do not know somebody, what more is there to say? Choose something kinder.`) },
