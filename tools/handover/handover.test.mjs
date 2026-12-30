@@ -5,7 +5,7 @@ import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { test } from 'node:test';
-import { board, claim, clashText, clashes, connecting, lock, readRuns, readStages, stepsIn, turn } from './rules.mjs';
+import { board, claim, clashText, clashes, connecting, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
 
 const TOOL = resolve('tools/handover/handover.mjs');
 const STATUS = `# Status
@@ -92,8 +92,8 @@ test('a stage that is taken, or a branch that has a stage, cannot claim', () => 
 });
 
 test('the board says whose turn it is, what clashes and what is free', () => {
-  const stages = readStages(STATUS), o = { stages, onMain: new Set([10]), tested: new Set([10]), runs: readRuns([RUN]), built: new Set([11]), dates: new Map(), clash: [] };
-  const text = board({ ...o, turn: turn(o) }); assert.match(text, /\*\*Stage 11, Two\*\* .*may connect now/); assert.match(text, /Next free: \*\*Stage 13, Four\*\*/);
+  const stages = readStages(STATUS), o = { stages, onMain: new Set([10]), tested: new Set([10]), runs: readRuns([RUN]), built: new Set([11]), dates: new Map(), clash: [], shared: sharedFiles([['main', 11, ['a.ts']], ['main', 12, []], [11, 12, ['b.ts']]]) };
+  const text = board({ ...o, turn: turn(o) }); assert.match(text, /\*\*Stage 11, Two\*\* .*may connect now/); assert.match(text, /\| 11 \| `a\.ts` \|/); assert.doesNotMatch(text, /\| 12 \| `/); assert.match(text, /\| `b\.ts` \| 11, 12 \|/); assert.match(text, /Next free: \*\*Stage 13, Four\*\*/);
 });
 
 test('only one AI connects a stage, until its mark is three hours old', () => {

@@ -10,7 +10,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { board, claim, clashText, clashes, lock, readRuns, readStages, stepsIn, turn } from './rules.mjs';
+import { board, claim, clashText, clashes, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
 
 const REPO = 'minhha-online/chinese-learn-game', MAIN = 'refs/remotes/origin/main';
 process.env.TZ = 'UTC'; // for the times that git writes
@@ -48,6 +48,13 @@ const common = (a, b) => {
 };
 const trees = new Map();
 
+/** The files that git cannot merge by itself between two commits (git 2.38 or newer). */
+function unmerged(a, b) {
+  const r = spawnSync('git', ['merge-tree', '--write-tree', '--name-only', '--no-messages', a, b], { encoding: 'utf8', maxBuffer: 1 << 28 });
+  if (r.status > 1 || r.status === null) throw new Error(`git merge-tree failed: ${r.stderr}`);
+  return r.status ? list(r.stdout).slice(1) : [];
+}
+
 async function look() {
   git('fetch', '-q', '--prune', 'origin', '+refs/heads/*:refs/remotes/origin/*');
   const stages = readStages(git('show', `${MAIN}:STATUS.md`)), onMain = new Set(stagesAt(MAIN).keys()), runs = await testRuns();
@@ -59,7 +66,8 @@ async function look() {
     if (stagesAt(ref).has(s.n)) built.add(s.n);
     if (!onMain.has(s.n)) parts.push(added(s.n, ref));
   }
-  return { stages, onMain, runs, tested, built, dates, clash: clashes(parts, common), turn: turn({ stages, onMain, tested, runs }) };
+  const refs = parts.filter(p => p.n === 'main' || built.has(p.n)).map(p => [p.n, p.ref]), pairs = refs.flatMap(([a, x], i) => refs.slice(i + 1).map(([b, y]) => [a, b, unmerged(x, y)]));
+  return { shared: sharedFiles(pairs), stages, onMain, runs, tested, built, dates, clash: clashes(parts, common), turn: turn({ stages, onMain, tested, runs }) };
 }
 
 /** May this stage connect? Prints the answer. */
@@ -110,6 +118,7 @@ function begin(o, which, who, idle) {
   if (idle && !(quiet >= idle)) { console.log(`Not yet: the branch of Stage ${n} ${o.dates.has(n) ? `had a commit ${Math.round(quiet)} minutes ago, so its own chat may still be there` : 'was not found'}.`); return 1; }
   const code = write(old => ({ text: lock(old, { n, who, now: new Date() }), message: `docs: connecting Stage ${n} now (design/stage-${n}-plan.md)`, done: `Connect Stage ${n} now, from branch ${t.next.branch}. ${t.why}` }));
   for (const c of o.clash.filter(c => c.second.n === n)) console.log(`Do this first: ${clashText(c)}`);
+  const files = o.shared.main.get(n); if (files) console.log(`Merge main into it, and keep both sides in: ${files.join(', ')}`);
   return code;
 }
 

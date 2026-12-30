@@ -91,6 +91,13 @@ const KIND = { steps: 'step name', lines: 'line name', files: 'new file' };
 const count = c => `${c.same.length} ${KIND[c.kind]}${c.same.length > 1 ? 's' : ''}`;
 export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${count(c)} that main has already (${few(c.same)}). It renames.` : `Stages ${c.first.n} and ${c.second.n} both use ${count(c)} (${few(c.same)}). Stage ${c.second.n} connects later, so it renames.`;
 
+/** The files that a merge cannot join by itself. pairs: [a, b, files], where a and b are stage numbers, or a is 'main'. One list for main, by stage, and one for the stages between themselves, by file. */
+export function sharedFiles(pairs) {
+  const main = new Map(), between = new Map();
+  for (const [a, b, files] of pairs) { if (a === 'main') { if (files.length) main.set(b, files); } else for (const f of files) between.set(f, new Set([...between.get(f) ?? [], a, b])); }
+  return { main, between: new Map([...between].sort(([a], [b]) => a.localeCompare(b)).map(([f, s]) => [f, [...s].sort((x, y) => x - y)])) };
+}
+
 /** What a claimed stage is doing now. */
 export function doing(s, { onMain, tested, runs, built }) {
   if (onMain.has(s.n)) return !runs?.finished ? 'on main, not tested yet' : !tested.has(s.n) ? 'on main, being tested' : runs.finished.conclusion === 'success' ? 'on main and tested: its row in STATUS.md can say so' : 'on main, tests fail';
@@ -112,9 +119,13 @@ export function board(o) {
   out.push('', '## Claimed', '');
   if (claimed.length) { out.push('| Stage | Branch | Now | Last commit there |', '|---|---|---|---|'); for (const s of claimed) out.push(`| ${name(s)} | ${s.branch ? `\`${s.branch}\`` : 'not named'} | ${doing(s, o)} | ${o.dates.get(s.n) ?? 'branch not found'} |`); }
   else out.push('None.');
-  out.push('', '## Clashes to fix', '');
+  out.push('', '## Clashing names to fix', '');
   const twice = claimed.filter(s => s.claims > 1).map(s => `Stage ${s.n} is claimed ${s.claims} times in "Going on now".`);
   const all = [...twice, ...clash.map(clashText)]; out.push(...(all.length ? all.map(x => `- ${x}`) : ['None.']));
+  const { main, between } = o.shared, code = f => `\`${f}\``;
+  out.push('', '## Shared files to merge', '', 'Each stage adds its own lines to these files in the same place. Whoever connects a stage merges `main` first and keeps both sides. A line stays here until that is done.', '');
+  if (main.size) { out.push('| Stage | Does not merge with main by itself |', '|---|---|', ...[...main].map(([n, files]) => `| ${n} | ${files.map(code).join(', ')} |`)); } else out.push('Every branch merges with main by itself.');
+  if (between.size) out.push('', 'Still to come, as the stages before connect:', '', '| File | Stages that change the same place |', '|---|---|', ...[...between].map(([f, list]) => `| ${code(f)} | ${list.join(', ')} |`));
   out.push('', '## Free', '', free.length ? `Next free: **${name(free[0])}**. ${free.length} stages are free in all.` : 'None.');
   return out.join('\n') + '\n';
 }
