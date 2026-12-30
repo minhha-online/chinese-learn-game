@@ -21,28 +21,29 @@ import { ROOM, close, hears, its, shine, thing } from './shop';
 /** The new words of the three chapters. */
 export const ZERO = ['零', '分', '分钟', '小时', '一半'], NOW = ['白天', '正在', '还', '再', '时候'], SUNDAY = ['星期', '星期日', '星期天', '号', '时间'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
-const KEEPER = V('Ông giữ đồng hồ', 'The clock keeper');
+export const KEEPER = V('Ông giữ đồng hồ', 'The clock keeper');
 const lane = at('lane');
 /** The room, for a long text on a phone: the people stand higher up. */
-const LONG: Focus = { ...ROOM, tall: { ...ROOM.tall, y: .2 } };
+export const LONG: Focus = { ...ROOM, tall: { ...ROOM.tall, y: .2 } };
 /** Behind the great face. ticks: does the clock run, and since when (as in scenery)? */
-const tower = (s: Step, ticks: number | null = null): Step => { const { enter } = s; return at('clock')(Object.assign(s, { enter: () => { hour(-.12); scenery.ticks = ticks; enter?.(); } })); };
+export const tower = (s: Step, ticks: number | null = null): Step => { const { enter } = s; return at('clock')(Object.assign(s, { enter: () => { hour(-.12); scenery.ticks = ticks; enter?.(); } })); };
 /** The clock has been running for a while. */
-const RUNS = -120;
-const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more }), keeper = (x: number, z: number, more: Partial<Guest> = {}): void => put('keeper', x, z, more);
+export const RUNS = -120;
+export const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more }), keeper = (x: number, z: number, more: Partial<Guest> = {}): void => put('keeper', x, z, more);
 const both = (a: Both, b: Both): Both => V(`${a.vi} ${b.vi}`, `${a.en} ${b.en}`);
 /** The view of four things side by side. */
-const FOUR: Focus = { ...WIDE, y: 1.5, d: 12, tall: { y: 1, d: 20 } };
+export const FOUR: Focus = { ...WIDE, y: 1.5, d: 12, tall: { y: 1, d: 20 } };
 /** Four things to choose from by ear, from left to right. is: what each one means. */
-interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
-interface Call { need: string; words: string[]; short: string; full: string; meant: Both }
-const fourByEar = (o: { row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; button: Both; next1: Both; stand: () => void }): Step => {
+export interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
+export interface Call { need: string; words: string[]; short: string; full: string; meant: Both }
+/** name: who speaks, when it is not the keeper. */
+export const fourByEar = (o: { name?: Both; row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; button: Both; next1: Both; stand: () => void }): Step => {
   const lay = (): void => { clearCloth(); for (const s of Object.values(o.row)) s.put(s.x); o.stand(); };
   const s = byEar(craft, {
     who: 'villager', kind: 'T10', words: [...new Set(o.calls.flatMap(c => c.words))], from: [2.8, 4.8], folk: [], next: o.next, watch: FOUR, enter: lay, calm: lay, spots: Object.fromEntries(Object.entries(o.row).map(([k, { x }]): [string, Spot] => [k, { x, z: 1, y: 3.3, button: o.button }])), say: o.say, after: () => o.after,
     rounds: () => o.calls.map((c): Heard => ({ line: hears(c.short, c.full), need: c.need, words: c.words, win: () => sfx.good(), next: o.next1, wrong: id => both(o.row[id].is, c.meant) })),
   });
-  return readable(Object.assign(s, { label: o.label, name: () => KEEPER }));
+  return readable(Object.assign(s, { label: o.label, name: () => o.name ?? KEEPER }));
 };
 
 // ---- Chapter 1: zero o'clock -----------------------------------------------------------------------------------------------------
