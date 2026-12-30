@@ -41,10 +41,10 @@ const acts = (turn: () => number, good: readonly Thing[], bad: readonly Thing[])
 };
 
 /** Places for the ear: each is there twice, open and then filled in, and a wrong one is taken by Pigsy's empty coat. */
-interface Spot<K extends string> { k: K; x: number; open: Thing; full: Thing; is: Both }
-interface Told<K extends string> { need: K; key: string; words: string[]; meant: Both; said: Both }
+export interface Spot<K extends string> { k: K; x: number; open: Thing; full: Thing; is: Both }
+export interface Told<K extends string> { need: K; key: string; words: string[]; meant: Both; said: Both }
 let filled = 0;
-const filling = <K extends string>(spots: readonly Spot<K>[], told: readonly Told<K>[], o: Pick<Step, 'label'> & { words: string[]; next: string; say: Both; after: Both; button: Both; oops: Both }): Step => {
+export const filling = <K extends string>(spots: readonly Spot<K>[], told: readonly Told<K>[], o: Pick<Step, 'label'> & { words: string[]; next: string; say: Both; after: Both; button: Both; oops: Both; /** What a wrong place turns into. */ slip?: Thing }): Step => {
   const lay = (): void => { clearCloth(); for (const p of spots) show(told.findIndex(t => t.need === p.k) < filled && told.some(t => t.need === p.k) ? p.full : p.open, p.x, -.7, .92); };
   const s = byEar(craft, {
     who: 'villager', kind: 'T10', words: o.words, from: [2.8, 4.8], folk: [], next: o.next, watch: FOUR, enter: () => { filled = 0; lay(); }, calm: lay,
@@ -54,7 +54,7 @@ const filling = <K extends string>(spots: readonly Spot<K>[], told: readonly Tol
       wrong: id => { const m = both(spots.find(x => x.k === id)!.is, d.meant); return V(`${m.vi} ${o.oops.vi}`, `${m.en} ${o.oops.en}`); },
     })),
   });
-  return readable(Object.assign(slip(s, t => { const p = spots.find(x => x.k === t.id)!; spread.delete(p.open); spread.delete(p.full); show('twcoat', p.x, -.7, .92); burst(p.x, 1.6, -.4, 26, GREY); }, lay, () => filled), { label: o.label, name: () => SOMEBODY }));
+  return readable(Object.assign(slip(s, t => { const p = spots.find(x => x.k === t.id)!; spread.delete(p.open); spread.delete(p.full); show(o.slip ?? 'twcoat', p.x, -.7, .92); burst(p.x, 1.6, -.4, 26, GREY); }, lay, () => filled), { label: o.label, name: () => SOMEBODY }));
 };
 
 // ---- Chapter 47A: The impossible shift ---------------------------------------------------------------------------------------------------
