@@ -1,0 +1,62 @@
+# Keeps the issue "Handover board" up to date: whose turn it is to connect, what clashes and which stage is free (AGENTS.md, "Many stages at the same time").
+# It only writes that issue. It connects no stage and starts no AI.
+name: Handover board
+
+on:
+  push:
+    # A branch does this once it holds this file.
+    branches: ['**']
+    paths: ['STATUS.md', 'src/stages/**', 'data/stages/**', 'tools/handover/**', '.github/workflows/handover.yml']
+  workflow_run:
+    workflows: [Test game]
+    types: [requested, completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+# One at a time. Each reads everything afresh, so only the newest waiting one matters.
+concurrency:
+  group: handover-board
+  cancel-in-progress: false
+
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # Always main's own copy, also when a branch was pushed.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Test the rules
+        run: node --test tools/handover/handover.test.mjs
+      - name: Write the board
+        run: |
+          node tools/handover/handover.mjs > board.md
+          {
+            cat board.md
+            echo
+            echo "---"
+            echo "Written by itself after every push to a stage and every **Test game** on main. Updated $(date -u '+%Y-%m-%d %H:%M') UTC."
+            echo "For an AI: \`node tools/handover/handover.mjs\` gives the same, fresh. \`turn 23\` asks for one stage, \`claim next <your name>\` takes the next free one. Rules: [AGENTS.md](https://github.com/$GITHUB_REPOSITORY/blob/main/AGENTS.md)."
+          } > body.md
+          cat body.md >> "$GITHUB_STEP_SUMMARY"
+          # Only an issue that this workflow made: anybody may open one with the same title.
+          number=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=all&sort=created&direction=asc&per_page=100" --jq '[.[] | select(.title == "Handover board" and .user.login == "github-actions[bot]")][0].number // empty')
+          if [ -n "$number" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$number" -f state=open -F body=@body.md --silent
+          else
+            number=$(gh api "repos/$GITHUB_REPOSITORY/issues" -f title='Handover board' -F body=@body.md --jq .number)
+            # Nobody has to talk here, and an AI that reads it should find only the board.
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/issues/$number/lock" --silent
+          fi

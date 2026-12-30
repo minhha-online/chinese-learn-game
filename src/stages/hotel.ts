@@ -672,7 +672,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Vừa trèo lên xe đẩy là bác ngủ ngay! Bác gối đầu lên một quyển vở học sinh. Trong vở rơi ra một tấm ảnh lớp: một hàng học trò, và một chỗ trống to đùng...', 'He climbs on the cart and is asleep at once! His pillow is a school exercise book. Out of it falls a class photo: a row of children, and one enormous blank space...'),
   }))),
   ic_end: inside({
-    who: 'wukong', read: true, apart: true, watch: () => END_VIEW, card: () => wonCard(HOTEL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'ya_intro', watch: () => END_VIEW, card: () => wonCard(HOTEL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ia_intro') }],
     enter: () => { show('classphoto', 0, -2.9, 1); show('portersleep', -3.1, -3.2, .8); show('invites', .5, -1.6, .6); an(1.9, -2.4, { r: -.4 }); it(3, -2.5, { r: -.4 }); place(4.8, .4); tomorrow(...HOTEL_C); sfx.win(); },
     say: V('Lần đầu tiên có người khiêng hành lý giúp bác khuân vác! Nhưng ai mà to đến mức không vừa tấm ảnh lớp? Nghỉ ở làng rồi đi tìm nhé!', 'For the first time, somebody carried the porter’s luggage! But who is too big to fit into a class photo? Rest in the village, then find out!'),

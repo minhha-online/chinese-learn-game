@@ -34,6 +34,7 @@ import './stages/river';
 import './stages/stop';
 import './stages/door';
 import './stages/hotel';
+import './stages/classphoto';
 import './stages/race';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
