@@ -9,7 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | Built and connected after Stage 22, from branch `claude/exciting-euler-lfb6g0` ([plan](design/stage-23-plan.md)). Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | Built and tested on branch `claude/jolly-gates-hhx6ue` ([plan](design/stage-24-plan.md)). Waiting its turn: connects after Stage 23, whose last step must lead on to `qa_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | Built and tested on branch `claude/beautiful-mendel-axhj4v` ([plan](design/stage-25-plan.md)). Waiting its turn: connects after Stage 24. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | Built and tested on branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)): the build, the unit tests, its own 155 browser tests, the gate's and the story test pass; its 95 voice clips are made (Stages 9, 19 and 21 share code with it: their tests passed before the clips and the last fix at the gate). Waiting its turn: connects after Stage 25, whose `mc_end` must lead on to `ga_intro`; add its three chapters to the story test then. Stage 25's `tests/unit/voice.test.ts` must then also find `过:hsk2_0047`, the second 过. Not checked by a person: voice (above all 过 alone, guo and guò), Vietnamese and 20 Hán Việt readings, a real phone |
@@ -67,7 +66,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 20, A door with two outsides | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 21, The hotel in the luggage rack | on main | - | Not checked by a person: voice (来 and 去 are spoken lightly after another verb, though the word list writes their full tone), Vietnamese and 20 Hán Việt readings, a real phone |
 | 22, The pupil too big for the photograph | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| 23, First place, empty seats | doing | - | See "Going on now" |
+| 23, First place, empty seats | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 24, Noodles as long as the road | doing | - | See "Going on now" |
 | 25, The minute that went missing | doing | - | See "Going on now" |
 | 26, The first driver's kitchen | doing | - | See "Going on now" |
@@ -123,6 +122,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-30, Claude: **Test game** takes 10.5 minutes instead of 27 to 35, with every test still played.
+- 2026-12-30, Claude: Stage 23 is on `main` after Stage 22 (`yc_end -> xa_intro`), with 20 new words; every test passed there.
 - 2026-12-30, Claude: claimed Stage 53.
 - 2026-12-30, Claude: Stage 38 is built and all its tests pass; it waits for Stage 37.
 - 2026-12-30, Claude: Stage 41 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 40.
@@ -131,4 +131,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 51.
 - 2026-12-30, Claude: claimed Stage 50.
 - 2026-12-30: Stage 36, A cake by the half kilo, is built and tested on its branch, and waits for Stage 35 (Claude)
-- 2026-12-30, Claude: Stages 34 and 39 are built and tested on their branches, with their voice clips, and wait for Stages 33 and 38. Stage 34 also brings a fix: the morning gate noted an answer about 得 (dé) down for 得 (de).
