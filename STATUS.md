@@ -9,14 +9,33 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | Built and tested on branch `claude/trusting-rubin-hcu0rs` ([plan](design/stage-22-plan.md)). Waiting its turn: connects after Stage 21. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; built, all 152 of its tests pass there; waiting its turn to connect after Stage 22 |
+| Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | Built and connected after Stage 22, from branch `claude/exciting-euler-lfb6g0` ([plan](design/stage-23-plan.md)). Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | Built and tested on branch `claude/jolly-gates-hhx6ue` ([plan](design/stage-24-plan.md)). Waiting its turn: connects after Stage 23, whose last step must lead on to `qa_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | Built and tested on branch `claude/beautiful-mendel-axhj4v` ([plan](design/stage-25-plan.md)). Waiting its turn: connects after Stage 24. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | On branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)). Being built there; connects after Stage 25 |
-| Stage 27, Ten thousand journeys | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir` ([plan](design/stage-27-plan.md)). Being built there; connects after Stage 26 |
-| Stage 28, One more minute | doing | Claude, 2026-12-30 | On branch `claude/wonderful-allen-i5bjxl` ([plan](design/stage-28-plan.md)). Being built there; connects after Stage 27 |
-| Stage 29, The letter that came back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)). Being built there; connects after Stage 28 |
+| Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | Built and tested on branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)): the build, the unit tests, its own 155 browser tests, the gate's and the story test pass; its 95 voice clips are made (Stages 9, 19 and 21 share code with it: their tests passed before the clips and the last fix at the gate). Waiting its turn: connects after Stage 25, whose `mc_end` must lead on to `ga_intro`; add its three chapters to the story test then. Stage 25's `tests/unit/voice.test.ts` must then also find `过:hsk2_0047`, the second 过. Not checked by a person: voice (above all 过 alone, guo and guò), Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 27, Ten thousand journeys | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir` ([plan](design/stage-27-plan.md)): its own 158 browser tests, the unit tests and the build pass there; the story test waits for Stage 26. Waiting its turn: connects after Stage 26. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 28, One more minute | doing | Claude, 2026-12-30 | Built and tested on branch `claude/wonderful-allen-i5bjxl` ([plan](design/stage-28-plan.md)): build, unit tests, its own browser tests, those of Stage 19 and the story test pass there. Waiting its turn: connects after Stage 27, whose last step must lead on to `za_intro`. **When connecting:** keep `book.key` from Stage 26 in `src/play/ask.ts`, and check that both 过 can be learned in the Land 2 ticket book, or it never reaches 198/198. Not checked by a person: voice, Vietnamese and 18 Hán Việt readings, a real phone |
+| Stage 29, The letter that came back | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)): its own 157 browser tests, the unit tests and the build pass there; the story test waits for Stage 28. Waiting its turn: connects after Stage 28. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| Stage 30, Yesterday's train | doing | Antigravity, 2026-12-30 | Built and tested on branch `antigravity/stage-30` ([plan](design/stage-30-plan.md)): 90 new voice clips (180 mp3s incl. slow; `check_voice.py` clean), build (`dist/` and `dist-single/`), unit tests (17 files, 138 tests), and all 142 of its browser tests (`tests/integration/land3stage30.spec.ts`) pass there. **Waiting its turn:** connects after Stage 29; `l3s30c_end` left unlinked for Stage 31. Branch adds minimal HSK 3 loading and backwards-compatible `ids` override support for `hsk3_0087` (*děi*, leaving `hsk2_0032` *de* and `hsk3_0083` *dé* untouched) plus `Heard.miss` in `craft.ts`, touching shared files (`data/stages/stages.json`, `src/content/{land1,content}.ts`, `src/audio.ts`, `src/play/{ask,cards,craft,mend,order,panel,play}.ts`, `src/world/{models,picnic}.ts`, `src/stages/picnic.ts`, `src/game/holds.ts`, `data/voice_list.json`, `tools/voice/make_voice.py`) to reconcile when Stage 29 lands. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 31, North on the back | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-31` ([plan](design/stage-31-plan.md)): its own 161 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 30. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
+| Stage 32, The crossing that never ends | doing | Claude, 2026-12-30 | Built and tested on branch `claude/vigilant-davinci-04g64a` ([plan](design/stage-32-plan.md)): its own 157 browser tests, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 31, whose `l3s31c_end` must lead on to `l3s32a_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 33, Room zero | doing | Claude, 2026-12-30 | Built and tested on branch `claude/loving-mayer-b1gbx8` ([plan](design/stage-33-plan.md)): its own 164 browser tests, the unit tests, the story test and the build pass there. Waiting its turn: connects after Stage 32, whose `l3s32c_end` must lead on to `l3s33a_intro`. The branch already holds Stages 27 and 29. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings (卡 and 层 are the least sure), a real phone |
+| Stage 34, A house in a suitcase | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd` ([plan](design/stage-34-plan.md)). Being built there; connects after Stage 33 |
+| Stage 35, Dinner for an empty chair | doing | Claude, 2026-12-30 | Built and tested on branch `claude/modest-bohr-a0150w` ([plan](design/stage-35-plan.md)): the build, the unit tests and its own 163 browser tests pass there. Waiting its turn: connects after Stage 34, whose last step must lead on to `l3s35a_intro`; add its three chapters to the story test then. It stands on Stage 29's branch, so the board lists clashes with Stages 27 and 29 until those are on `main`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 36, A cake by the half kilo | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-36` ([plan](design/stage-36-plan.md)). Being built there; connects after Stage 35 |
+| Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | Built and tested on branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)): its own 162 browser tests, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 36, whose last step must lead on to `l3s37a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 38, The panda's second shadow | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-38` ([plan](design/stage-38-plan.md)). Being built there; connects after Stage 37 |
+| Stage 39, Four seasons before lunch | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-39` ([plan](design/stage-39-plan.md)). Being built there; connects after Stage 38 |
+| Stage 40, The class that never graduates | doing | Claude, 2026-12-30 | Built and tested on branch `claude/peaceful-cerf-ktfjwr` ([plan](design/stage-40-plan.md)): the build, the unit tests, its own browser tests and the story test pass there. Waiting its turn: connects after Stage 39, whose last step must lead on to `l3s40a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 41, The borrowed ending | doing | Claude, 2026-12-30 | On branch `claude/charming-cannon-i6w1lf` ([plan](design/stage-41-plan.md)). Being built there; connects after Stage 40 |
+| Stage 42, The other winner | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-42` ([plan](design/stage-42-plan.md)). Being built there; connects after Stage 41 |
+| Stage 43, The visitor's toothbrush | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-43` ([plan](design/stage-43-plan.md)). Being built there; connects after Stage 42 |
+| Stage 44, A laugh behind the lens | doing | Claude, 2026-12-30 | On branch `claude/nice-cerf-fu30i5` ([plan](design/stage-44-plan.md)). Being built there; connects after Stage 43 |
+| Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Being built there; connects after Stage 44 |
+| Stage 46, Everyone was there | doing | Claude, 2026-12-30 | On branch `claude/quirky-lamport-merm6e` ([plan](design/stage-46-plan.md)). Being built there; connects after Stage 45 |
+| Stage 47, The name on the list | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-47` ([plan](design/stage-47-plan.md)). Being built there; connects after Stage 46 |
+| Stage 48, The guest nobody announced | doing | Claude, 2026-12-30 | On branch `claude/project-thread-0mlsdc` ([plan](design/stage-48-plan.md)). Being built there; connects after Stage 47 |
+| Stage 49, The quiet bank | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-49` ([plan](design/stage-49-plan.md)). Being built there; connects after Stage 48 |
 
 ## Stages
 
@@ -43,7 +62,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 19, The stop that ran away | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 20, A door with two outsides | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 21, The hotel in the luggage rack | on main | - | Not checked by a person: voice (来 and 去 are spoken lightly after another verb, though the word list writes their full tone), Vietnamese and 20 Hán Việt readings, a real phone |
-| 22, The pupil too big for the photograph | doing | - | See "Going on now" |
+| 22, The pupil too big for the photograph | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 23, First place, empty seats | doing | - | See "Going on now" |
 | 24, Noodles as long as the road | doing | - | See "Going on now" |
 | 25, The minute that went missing | doing | - | See "Going on now" |
@@ -51,26 +70,26 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 27, Ten thousand journeys | doing | - | See "Going on now" |
 | 28, One more minute | doing | - | See "Going on now" |
 | 29, The letter that came back | doing | - | See "Going on now" |
-| 30, Yesterday's train | todo | - | [Plan](design/stage-30-plan.md) ready. Connect after Stage 29 |
-| 31, North on the back | todo | - | [Plan](design/stage-31-plan.md) ready. Connect after Stage 30 |
-| 32, The crossing that never ends | todo | - | [Plan](design/stage-32-plan.md) ready. Connect after Stage 31 |
-| 33, Room zero | todo | - | [Plan](design/stage-33-plan.md) ready. Connect after Stage 32 |
-| 34, A house in a suitcase | todo | - | [Plan](design/stage-34-plan.md) ready. Connect after Stage 33 |
-| 35, Dinner for an empty chair | todo | - | [Plan](design/stage-35-plan.md) ready. Connect after Stage 34 |
-| 36, A cake by the half kilo | todo | - | [Plan](design/stage-36-plan.md) ready. Connect after Stage 35 |
-| 37, The coat with nobody in it | todo | - | [Plan](design/stage-37-plan.md) ready. Connect after Stage 36 |
-| 38, The panda's second shadow | todo | - | [Plan](design/stage-38-plan.md) ready. Connect after Stage 37 |
-| 39, Four seasons before lunch | todo | - | [Plan](design/stage-39-plan.md) ready. Connect after Stage 38 |
-| 40, The class that never graduates | todo | - | [Plan](design/stage-40-plan.md) ready. Connect after Stage 39 |
-| 41, The borrowed ending | todo | - | [Plan](design/stage-41-plan.md) ready. Connect after Stage 40 |
-| 42, The other winner | todo | - | [Plan](design/stage-42-plan.md) ready. Connect after Stage 41 |
-| 43, The visitor's toothbrush | todo | - | [Plan](design/stage-43-plan.md) ready. Connect after Stage 42 |
-| 44, A laugh behind the lens | todo | - | [Plan](design/stage-44-plan.md) ready. Connect after Stage 43 |
-| 45, Two sisters, one sleeve | todo | - | [Plan](design/stage-45-plan.md) ready. Connect after Stage 44 |
-| 46, Everyone was there | todo | - | [Plan](design/stage-46-plan.md) ready. Connect after Stage 45 |
-| 47, The name on the list | todo | - | [Plan](design/stage-47-plan.md) ready. Connect after Stage 46 |
-| 48, The guest nobody announced | todo | - | [Plan](design/stage-48-plan.md) ready. Connect after Stage 47 |
-| 49, The quiet bank | todo | - | [Plan](design/stage-49-plan.md) ready. Connect after Stage 48 |
+| 30, Yesterday's train | doing | - | See "Going on now" |
+| 31, North on the back | doing | - | See "Going on now" |
+| 32, The crossing that never ends | doing | - | See "Going on now" |
+| 33, Room zero | doing | - | See "Going on now" |
+| 34, A house in a suitcase | doing | - | See "Going on now" |
+| 35, Dinner for an empty chair | doing | - | See "Going on now" |
+| 36, A cake by the half kilo | doing | - | See "Going on now" |
+| 37, The coat with nobody in it | doing | - | See "Going on now" |
+| 38, The panda's second shadow | doing | - | See "Going on now" |
+| 39, Four seasons before lunch | doing | - | See "Going on now" |
+| 40, The class that never graduates | doing | - | See "Going on now" |
+| 41, The borrowed ending | doing | - | See "Going on now" |
+| 42, The other winner | doing | - | See "Going on now" |
+| 43, The visitor's toothbrush | doing | - | See "Going on now" |
+| 44, A laugh behind the lens | doing | - | See "Going on now" |
+| 45, Two sisters, one sleeve | doing | - | See "Going on now" |
+| 46, Everyone was there | doing | - | See "Going on now" |
+| 47, The name on the list | doing | - | See "Going on now" |
+| 48, The guest nobody announced | doing | - | See "Going on now" |
+| 49, The quiet bank | doing | - | See "Going on now" |
 | 50, A class of twenty-one | todo | - | [Plan](design/stage-50-plan.md) ready. Connect after Stage 49 |
 | 51, The line under the picture | todo | - | [Plan](design/stage-51-plan.md) ready. Connect after Stage 50 |
 | 52, The invitation that can say no | todo | - | [Plan](design/stage-52-plan.md) ready. Connect after Stage 51 |
@@ -86,6 +105,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
 | Faster **Test game**: share the tests evenly over the 20 machines (`tests/integration/share.ts`) | Claude, 2026-12-30 | doing | Being built; the person asked for it |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
+| HSK 4 story and plans, Stages 54–103 | Codex, 2026-12-30 | doing | Design and vocabulary audit only. No stage implementation claims |
 
 ## Waiting for the person
 
@@ -98,13 +118,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2026-12-30, Claude: claimed Stage 29.
-- 2026-12-30, Claude: one command and one GitHub board say whose turn it is and which stage is free. Claim a stage with `node tools/handover/handover.mjs claim next <your name>`.
-- 2026-12-30, Claude: claimed Stage 28.
-- 2026-12-30, Claude: claimed Stage 27.
-- 2026-12-30, Claude: claimed Stage 26.
-- 2026-12-30, Claude: Stage 21 is on `main`, every test passed there.
-- 2026-12-30, Claude: Stage 21 built and connected after Stage 20 (`oc_end -> ia_intro`), with 96 new voice clips.
-- 2026-12-30, Antigravity: Stage 20 is on `main`, every test passed there.
-- 2026-12-30, Antigravity: Stage 20 built and connected after Stage 19 (`rc_end -> oa_intro`) with 83 new Kokoro voice clips, `checkSight`, and the game's own fonts.
-- 2026-12-30, Claude: claimed Stage 25.
+- 2026-12-30, Claude: Stage 35 is built and tested on its branch, with 88 new voice clips, and waits to connect after Stage 34.
+- 2026-12-30, Claude: claimed Stage 49.
+- 2026-12-30, Claude: claimed Stage 48.
+- 2026-12-30, Claude: claimed Stage 47.
+- 2026-12-30, Claude: claimed Stage 46.
+- 2026-12-30, Claude: claimed Stage 45.
+- 2026-12-30, Claude: Stage 40 is built and tested on its branch, with 98 new voice clips, and waits to connect after Stage 39.
+- 2026-12-30, Claude: claimed Stage 44.
+- 2026-12-30, Claude: Stage 17 now names the player ("Bạn"), not the old man, after the answer to the daughter; a test guards it.
+- 2026-12-30, Claude: Stage 32 is built and tested on its branch, with 96 new voice clips, and waits to connect after Stage 31.

@@ -76,6 +76,14 @@ class Speaker:
             return "ㄓ十1"
         # 长 is read zhǎng, to grow, wherever the tool sees it alone. Where it can only be cháng, long, it is given 常, which sounds just the same.
         text = re.sub("^长(?=。?$)|(?<=[很太])长|(?<=有点儿)长|(?<![校队家市班部院])长(?=的)", "常", text)
+        # 教 alone and after 她 is the verb jiāo here, not the jiào of 教室; 一班 is the name of a class, so its 一 keeps the first tone; 画画 is a verb with
+        # its object, both falling; 介绍 keeps the tone the word list writes.
+        if text.rstrip("。") == "教":
+            return "ㄐ要1"
+        if "一班" in text:
+            return self.g2p(text)[0].replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
+        if any(w in text for w in ("她教", "画画", "介绍")):
+            return self.g2p(text)[0].replace("ㄊㄚ1/ㄐ要4", "ㄊㄚ1/ㄐ要1").replace("ㄏ穵4ㄏ穵5", "ㄏ穵4ㄏ穵4").replace("ㄐㄝ4ㄕㄠ5", "ㄐㄝ4ㄕㄠ4")
         return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5").replace("ㄏㄞ2ㄕ十4", "ㄏㄞ2ㄕ十5")
 
     def say(self, text, tone=None):

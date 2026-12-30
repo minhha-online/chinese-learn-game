@@ -5,7 +5,7 @@ import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { test } from 'node:test';
-import { board, claim, clashText, clashes, readRuns, readStages, stepsIn, turn } from './rules.mjs';
+import { board, claim, clashText, clashes, connecting, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
 
 const TOOL = resolve('tools/handover/handover.mjs');
 const STATUS = `# Status
@@ -33,7 +33,7 @@ ${Array.from({ length: 10 }, (_, i) => `- 2026-12-29, Claude: line ${i}.`).join(
 `;
 const RUN = { event: 'push', status: 'completed', conclusion: 'success', created_at: '2026-12-30T10:00:00Z', head_sha: 'a', html_url: 'url' };
 const at = (runs, onMain = [10], tested = [10]) => turn({ stages: readStages(STATUS), onMain: new Set(onMain), tested: new Set(tested), runs: runs && readRuns(runs) });
-const part = (n, steps, lines = [], files = []) => ({ n, steps: new Set(steps), lines: new Set(lines), files: new Set(files) });
+const part = (n, steps, lines = [], path = `${n}.ts`, blob = `${n}`) => ({ n, files: new Map([[path, { blob, steps, lines }]]) });
 
 test('reads each stage, its branch and its state', () => {
   const s = readStages(STATUS); assert.deepEqual(s.map(x => [x.n, x.state, x.branch]), [[10, 'on main', null], [11, 'doing', 'claude/two'], [12, 'doing', 'codex/three'], [13, 'todo', null], [14, 'todo', null]]);
@@ -68,6 +68,14 @@ test('finds names that two stages share, and the later one renames', () => {
   assert.match(clashText(clashes([part('main', [], ['x']), part(11, [], ['x'])])[0]), /main has already/);
 });
 
+test('a branch built on top of another, or the same file in both, is no clash', () => {
+  const a = part(11, ['ya_intro'], ['cp_a'], 'x.ts', 'one'), b = part(12, ['ya_intro', 'za_end'], ['cp_a'], 'x.ts', 'two');
+  assert.deepEqual(clashes([a, b]).map(c => c.kind), ['steps', 'lines', 'files']); assert.match(clashText(clashes([a, b])[2]), /1 new file \(`x\.ts`\)/);
+  const c = part(13, ['ya_intro'], [], 'x.ts', 'three'), built = (x, y) => new Set(x.n === 11 ? ['x.ts'] : []); // 12 and 13 each built on 11, from two moments of it
+  assert.deepEqual(clashes([a, b, c], built), []); assert.deepEqual(clashes([a, b, c]).map(k => [k.first.n, k.second.n, k.kind]), [[11, 12, 'steps'], [11, 12, 'lines'], [11, 12, 'files'], [11, 13, 'steps'], [11, 13, 'files']]);
+  assert.deepEqual(clashes([a, b], () => new Set(['x.ts'])), []); assert.deepEqual(clashes([a, { ...a, n: 12 }]), []);
+});
+
 test('reads the step names out of the code', () => {
   assert.deepEqual(stepsIn("const A = {\n  ya_intro: day({ next: 'ya_end' }),\n  ya_end: day({}),\n};\n  who: 'x',"), ['ya_intro', 'ya_end']);
 });
@@ -86,8 +94,19 @@ test('a stage that is taken, or a branch that has a stage, cannot claim', () => 
 });
 
 test('the board says whose turn it is, what clashes and what is free', () => {
-  const stages = readStages(STATUS), o = { stages, onMain: new Set([10]), tested: new Set([10]), runs: readRuns([RUN]), built: new Set([11]), dates: new Map(), clash: [] };
-  const text = board({ ...o, turn: turn(o) }); assert.match(text, /\*\*Stage 11, Two\*\* .*may connect now/); assert.match(text, /Next free: \*\*Stage 13, Four\*\*/);
+  const stages = readStages(STATUS), o = { stages, onMain: new Set([10]), tested: new Set([10]), runs: readRuns([RUN]), built: new Set([11]), dates: new Map(), clash: [], shared: sharedFiles([['main', 11, ['a.ts']], ['main', 12, []], [11, 12, ['b.ts']]]) };
+  const text = board({ ...o, turn: turn(o) }); assert.match(text, /\*\*Stage 11, Two\*\* .*may connect now/); assert.match(text, /\| 11 \| `a\.ts` \|/); assert.doesNotMatch(text, /\| 12 \| `/); assert.match(text, /\| `b\.ts` \| 11, 12 \|/); assert.match(text, /Next free: \*\*Stage 13, Four\*\*/);
+});
+
+test('only one AI connects a stage, until its mark is three hours old', () => {
+  const now = new Date('2026-12-30T16:00:00Z'), later = h => new Date(+now + h * 3600e3), one = lock(STATUS, { n: 11, who: 'Claude', now }), left = t => readStages(t).find(s => s.n === 11).left;
+  assert.equal(connecting(left(one), later(1)), 'Claude'); assert.match(left(one), /^\*\*Connecting now: Claude, 2026-12-30 16:00 UTC\.\*\* Built on branch/); assert.equal(readStages(one)[1].branch, 'claude/two');
+  assert.throws(() => lock(one, { n: 11, who: 'Codex', now: later(2) }), /by Claude/);
+  const two = lock(one, { n: 11, who: 'Codex', now: later(4) }); assert.equal(connecting(left(two), later(4)), 'Codex'); assert.equal(two.match(/Connecting now/g).length, 1);
+});
+
+test('a stage that is still being built, or that nobody claimed, cannot connect', () => {
+  assert.throws(() => lock(STATUS, { n: 12, who: 'Claude', now: new Date() }), /still being built/); assert.throws(() => lock(STATUS, { n: 13, who: 'Claude', now: new Date() }), /not claimed/);
 });
 
 test('two chats that claim at the same moment get two different stages', async () => {
