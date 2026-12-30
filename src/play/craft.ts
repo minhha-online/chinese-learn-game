@@ -45,7 +45,7 @@ export function teach(c: Craft, o: { who: Step['who']; list: Lesson[]; next: str
 }
 
 /** One stand: a sign and what is under it. lies: the sign does not fit; truth: the one that does. no: what an honest one answers. words: what a wrong choice of it mixes up, the sign itself if left out. */
-export interface Stand { hz: string; under: (x: number, z: number) => void; lies?: boolean; truth?: string; no?: Both; words?: string[] }
+export interface Stand { hz: string; under: (x: number, z: number) => void; lies?: boolean; truth?: string; no?: Both; words?: string[]; /** The recorded line of the truth, when that is a sentence. */ said?: string }
 /** Impostor (T5): of three signs, one hangs over the wrong thing. */
 export function impostor(c: Craft, o: { who: Step['who']; words: string[]; rounds: { stands: Stand[]; said: Both }[]; next: string; say: Both; after: Both }): Step {
   let r = 0, order: Stand[] = [], still = false;
@@ -56,8 +56,8 @@ export function impostor(c: Craft, o: { who: Step['who']; words: string[]; round
     if (!s.lies) return { ...at, no: s.no! };
     return { ...at, act: () => {
       if (s.truth) putBoard(i, { hz: s.truth }, X(i), Z - 1, X(i), 9, 1.35); burst(X(i), 3, Z - 1, 30, GOLD);
-      if (r === o.rounds.length - 1) { solved(s.truth ?? s.hz); return; }
-      still = true; nextRound(o.rounds[r].said); if (s.truth) say(s.truth); q.t = -2;
+      if (r === o.rounds.length - 1) { solved(s.said ?? s.truth ?? s.hz); return; }
+      still = true; nextRound(o.rounds[r].said); if (s.truth) say(s.said ?? s.truth); q.t = -2;
       c.later(2, () => { still = false; r++; lay(); start(c, BETWEEN); });
     } };
   };
