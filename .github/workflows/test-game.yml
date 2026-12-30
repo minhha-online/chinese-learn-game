@@ -19,7 +19,7 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     # The browser tests take the time, so twenty machines play a part of them each.
     strategy:
       fail-fast: false
