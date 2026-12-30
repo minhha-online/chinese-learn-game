@@ -74,6 +74,7 @@ As in Stages 9 and 10 (`src/game/skill.ts`), fitted anew at the start of each ch
 - A small house in front of the big one looked like one house with two roofs: the big one at the end of the lane is the home.
 - With the sound off, a chapter with two listening scenes asked for the sound twice. Whoever comes in muted now reads the line in every listening scene of this stage. That proves nothing about the words, as in the serving scenes.
 - On a phone 小明 stood in front of his mother in the hug: they stand further apart.
+- Rows of text could start with a comma, and a name like 大口 could be torn in two, as a browser may break beside any drawn character. `rich` in `src/play/panel.ts` keeps a Chinese word and its marks together now, in every stage.
 
 ## Not checked
 

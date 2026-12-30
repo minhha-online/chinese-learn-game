@@ -1,5 +1,5 @@
 // Stage 11, Lost at the Festival (design/stage-11-plan.md), played in the single-file build. It goes on from the end of Stage 10, on the same place.
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 import { IDS, checkChapter, kept, panel, pick, spoken, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
@@ -91,6 +91,29 @@ test('the two days after, the gate asks for every new word of a chapter, in ways
   expect(CHAPTERS[1].words.filter(w => s.words[IDS[w]].last >= s.day - 1).length).toBeGreaterThanOrEqual(7);
   expect((await spoken(page)).filter(e => e.startsWith('novoice'))).toEqual([]);
   expect(p.errors).toEqual([]);
+});
+
+/** Chinese words of the panel that are torn: a mark that stands alone in the next row, or a name of two characters in two rows. */
+const torn = (page: Page): Promise<string[]> => page.evaluate(() => {
+  const out: string[] = [], row = (r: DOMRect): number => r.top + r.height / 2;
+  for (const id of ['say', 'msg']) {
+    const all = [...document.querySelectorAll<SVGElement>(`#${id} svg.hz`)], walk = document.createTreeWalker(document.getElementById(id)!, NodeFilter.SHOW_TEXT);
+    for (const a of all) { const b = a.nextSibling as Element | null; if (b?.nodeName === 'svg' && a.previousSibling?.nodeName !== 'svg' && b.nextSibling?.nodeName !== 'svg' && Math.abs(row(a.getBoundingClientRect()) - row(b.getBoundingClientRect())) > 12) out.push(`${a.getAttribute('aria-label')}|${b.getAttribute('aria-label')}`); }
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) if (/^[.,!?:;”…)]/.test(n.textContent!)) {
+      const r = document.createRange(); r.setStart(n, 0); r.setEnd(n, 1);
+      const last = all.filter(a => a.compareDocumentPosition(n!) & Node.DOCUMENT_POSITION_FOLLOWING).at(-1);
+      if (last && Math.abs(row(r.getBoundingClientRect()) - row(last.getBoundingClientRect())) > 12) out.push(`${last.getAttribute('aria-label')}|${n.textContent!.slice(0, 6)}`);
+    }
+  }
+  return out;
+});
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [from, to] of [['la_intro', 'la_end'], ['lb_intro', 'lb_end'], ['lc_intro', 'lc_end']]) test(`no row of text from ${from} on starts with a mark, and no short word is torn (${name})`, async ({ page }) => {
+  await page.setViewportSize(viewport);
+  const p = await visit(page, 'picnic', { step: from }), bad: string[] = [];
+  const look = async (): Promise<void> => { const { quest } = await p.state(); bad.push(...(await torn(page)).map(t => `${quest} ${t}`)); };
+  for (let i = 0; i < 60 && (await p.state()).quest !== to; i++) { await look(); await p.answer({ done: look }); }
+  await look();
+  expect(bad).toEqual([]);
 });
 
 const SIGHT = [['la_intro', 'child'], ['la_intro', 'eater'], ['la_dunno', 'child'], ['la_mama', 'mother'], ['la_name', 'mother'], ['lb_sit', 'child'], ['lb_found', 'child'], ['lb_home', 'child'], ['lc_intro', 'child'], ['lc_out', 'child'], ['lc_out', 'mother'], ['lc_say', 'mother'], ['lc_say', 'child'], ['lc_hug', 'child'], ['lc_hug', 'mother'], ['lc_sorry', 'eater'], ['lc_fine', 'eater'], ['lc_fine', 'mother'], ['lc_thanks', 'mother'], ['lc_end', 'eater']] as const;
