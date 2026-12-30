@@ -26,4 +26,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['收', '收到'], ['丢', '不见'], ['地点', '地方'], ['信', '邮件'], ['箱子', '行李']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['收', '发'], ['张', '封'], ['纸', '信'], ['接', '带'], ['邮箱', '邮件']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the newspaper (Stage 46)', () => {
+    for (const [a, b] of [['报纸', '新闻'], ['关于', '有关'], ['以为', '认为'], ['以为', '觉得'], ['听说', '听'], ['后来', '以后'], ['刚才', '刚'], ['不久', '马上'], ['发展', '变化']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['报纸', '网站'], ['刚才', '后来'], ['相信', '以为'], ['清楚', '其实'], ['最近', '近']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

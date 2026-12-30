@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer' | 'editor' | 'linsis';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -186,6 +186,18 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   swimmer: { size: .96, make() {
     const { g, b, h } = person({ id: 'swimmer', long: 1, wide: .3, shape: gown, coat: 0xd8486a, legs: 0xf3c89c, cuff: C.cream, sleeve: 0xd8486a, skin: 0xf3c89c, belt: [C.cream, .29, .86], mood: .02 });
     M(h, ball(.38, 22), 0xf2b32c, 0, .4, -.06); for (const s of [-1, 1]) { M(h, ball(.1, 12), 0x2f4a78, s * .13, .58, .26, 0, 0, 0, [1, .8, .6]); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]); } M(b, ring(.23, .09, 18), 0xffffff, 0, 1.14, .02, Math.PI / 2 - .2); M(b, box(.17, .5, .07), 0xffffff, .16, .88, .3, -.15); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The editor of the newspaper (Stage 46): a green eyeshade, a waistcoat full of ink, a grey moustache and a pencil behind the ear. */
+  editor: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'editor', shape: slim, coat: 0xf8f4ea, legs: 0x4a5568, cuff: 0x3a4250, skin: 0xf0c49a, belt: [0x3a4250, .29, .84], brow: 0x8a8694, mood: -.06 });
+    M(h, ball(.36, 20), 0x8a8694, 0, .33, -.09); M(h, ball(.34, 20), 0xf0c49a, 0, .42, .01, 0, 0, 0, [1, .72, .95]); M(h, tube(.375, .375, .07, 24), 0x2c6a54, 0, .49, -.01); M(h, box(.6, .035, .32), 0x3f9a62, 0, .49, .36, .18); M(h, tube(.025, .025, .4, 6), C.gold, .36, .42, .05, 1.2);
+    for (const s of [-1, 1]) { M(h, ball(.09, 12), 0x8a8694, s * .08, .19, .34, 0, 0, s * .35, [1.25, .5, .6]); M(b, box(.2, .58, .07), 0x6a4a3a, s * .17, .84, .26, -.12, 0, s * .06); } M(b, ball(.05, 8), C.ink, .16, .72, .32); M(b, ball(.035, 8), C.ink, -.2, .95, .31); M(b, cone(.07, .24, 4), C.verm, 0, 1.02, .33, Math.PI); return g;
+  } },
+  /** Lin's elder sister (Stage 46): a teal coat with two rows of buttons, a yellow scarf and grey hair cut to the chin. */
+  linsis: { size: 1, make() {
+    const { g, b, h } = person({ id: 'linsis', long: 1, wide: .31, shape: gown, coat: 0x1f8a8a, legs: C.cream, cuff: C.cream, sleeve: 0x1f8a8a, skin: 0xf8cfa6, belt: [0x14605f, .29, .86], brow: 0x7a7684, mood: .02 });
+    M(h, ball(.38, 22), 0x9a96a4, 0, .36, -.08); for (const s of [-1, 1]) { M(h, ball(.17, 14), 0x9a96a4, s * .3, .16, -.02, 0, 0, 0, [.75, 1.5, 1]); M(h, ball(.055, 10), 0xf39a94, s * .2, .2, .29, 0, 0, 0, [1, .7, .4]); for (const y of [.62, .8, .98]) M(b, ball(.035, 8), C.gold, s * .09, y, .31); }
+    M(b, ring(.21, .075, 18), C.gold, 0, 1.14, .02, Math.PI / 2 - .2); M(b, box(.15, .42, .06), C.gold, -.15, .92, .31, -.12); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   mei: { size: .58, make() {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });
