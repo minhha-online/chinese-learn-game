@@ -307,14 +307,14 @@ const TWO: Record<string, Step> = {
   })),
   mb_ink1: inside(mend({
     who: 'tripitaka', words: ['药', '药店', '洗', '洗手间'], trace: true, hide: true, next: 'mb_teach2',
-    get only() { return gaps({ 药: [3, 4, 5, 6, 7, 8], 店: [3, 4, 5, 6, 7], 洗: [3, 4, 5, 6, 7, 8], 间: [3, 4, 5, 6] }); },
+    get only() { return { 店: [3, 4, 5, 6, 7], 洗: [3, 4, 5, 6, 7, 8], ...gaps({ 药: [3, 4, 5, 6, 7, 8], 间: [3, 4, 5, 6] }) }; }, // four long characters, written twice each
     holes: [
       { hz: '你的药', at: 2, caption: V('thuốc của bạn', 'your medicine'), line: '药' },
       { hz: '药店', at: 1, caption: V('hiệu thuốc', 'pharmacy'), line: '药店' },
       { hz: '请洗手', at: 1, caption: V('mời rửa tay', 'please wash your hands'), line: '洗' },
       { hz: '洗手间', at: 2, caption: V('nhà vệ sinh', 'washroom'), line: '洗手间' },
     ],
-    say: i => [V('Nước bắn nhòe hết biển! “Thuốc của bạn”: 药.', 'The water splashed the signs! “Your medicine”: 药.'), V('“Hiệu thuốc”: 店 sau chữ 药.', '“Pharmacy”: 店 after 药.'), V('“Mời rửa tay”: 洗.', '“Please wash your hands”: 洗.'), V('“Nhà vệ sinh”: chữ cuối, 间.', '“Washroom”: the last one, 间.')][i],
+    say: i => [V('Nước bắn nhòe hết biển! “Thuốc của bạn”: 药.', 'The water splashed the signs! “Your medicine”: 药.'), V('“Hiệu thuốc”: phần 占 trong 店.', '“Pharmacy”: the 占 inside 店.'), V('“Mời rửa tay”: phần 先 bên phải của 洗.', '“Please wash your hands”: the 先 on the right of 洗.'), V('“Nhà vệ sinh”: chữ cuối, 间.', '“Washroom”: the last one, 间.')][i],
     after: V('Biển lại rõ! Giờ thì tìm đồng hồ.', 'The signs are clear again! Now for the watch.'),
   })),
   mb_teach2: inside(teach({
@@ -365,7 +365,7 @@ const TWO: Record<string, Step> = {
     after: V('An An đọc nhãn: 手表. Đúng là của cô ấy rồi!', 'An reads the label: 手表. It is hers!'),
   })),
   mb_pig: inside(readable(lies({
-    words: ['洗', '药', '手表', '药店'], next: 'mb_end',
+    words: ['洗', '洗手间', '药', '手表', '药店'], next: 'mb_end',
     say: V('Lượt hai: Bát Giới kể lại buổi sáng. Câu nào khớp thì tới 对, không khớp thì tới 不对!', 'Second pass: Pigsy goes over the morning. If it fits, walk to 对. If not, to 不对!'),
     after: V('Bát Giới đi rửa tay thật, lần này có cả xà phòng.', 'Pigsy really goes and washes, this time with soap.'),
     rounds: [
