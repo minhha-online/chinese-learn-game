@@ -618,4 +618,4 @@ const THREE: Record<string, Step> = {
   }),
 };
 
-for (const [steps, from] of [[ONE, 'l3s47a_intro'], [TWO, 'l3s47b_intro'], [THREE, 'l3s47c_intro']] as const) onMeadow(steps, from, V('Cái tên trên danh sách', 'The name on the list'));
+for (const [steps, from] of [[ONE, 'l3s47a_intro'], [TWO, 'l3s47b_intro'], [THREE, 'l3s47c_intro']] as const) onMeadow(steps, from, V('Tên trên danh sách', 'The name on the list'));
