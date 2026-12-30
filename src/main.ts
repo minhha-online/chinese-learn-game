@@ -1,4 +1,5 @@
 // The game: starts it, runs its clock and draws its frames.
+import './fonts';
 import './content/land1';
 import * as THREE from 'three';
 import { clock, install, manual, params } from './hook';

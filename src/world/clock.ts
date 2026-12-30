@@ -1,5 +1,6 @@
 // The clock tower of Stage 16 (design/stage-16-plan.md): the room behind its great face, and the things that measure time in it.
 // The meadow's own code (src/world/picnic.ts) puts all of it out.
+import { FONT } from '../fonts';
 import * as THREE from 'three';
 import { HZ } from '../content/content';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, paintHanzi, ring, roofGeo, tube } from './models';
@@ -9,7 +10,6 @@ import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, paintHanzi, ring, 
  *  dayview, nightview: a window with the sun or the moon in it. cake: a big round one, whole, half, or gone but for crumbs. slip: a folded note with this written on it. ringer: an old telephone. */
 export type Timepiece = 'clocktower' | 'clocktowerday' | `dial${number}:${number}` | `span${number}` | `glass${string}` | `page${number}` | `week${string}` | 'dayview' | 'nightview' | 'cakewhole' | 'cakehalf' | 'cakegone' | `slip${string}` | 'ringer';
 
-const FONT = '"Be Vietnam Pro","Segoe UI","Helvetica Neue",Roboto,"Noto Sans","DejaVu Sans",sans-serif';
 const PAPER = 0xfff8e6, BRASS = 0xd9a441, SAND = 0xffc23a, IRON = 0x6f6a86, CRUST = 0xd08a3c;
 const live = <T extends THREE.Object3D>(o: T): T => { o.userData.live = true; return o; };
 

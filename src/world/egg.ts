@@ -1,5 +1,6 @@
 // The house behind door 七 (design/land-1-spec.md, Stage 7): a room open to the front, and the yard beside it.
 // Built when the player first goes in. Who and what stands about is set by the step, so any step can be shown at once.
+import { FONT } from '../fonts';
 import * as THREE from 'three';
 import { makeRng } from '../game/math';
 import type { Loose } from '../game/types';
@@ -121,7 +122,7 @@ function write(text: string): void {
   c.fillStyle = '#fff1cf'; c.fillRect(0, 0, 1280, 250); c.strokeStyle = '#c9a34e'; c.lineWidth = 8; c.strokeRect(10, 10, 1260, 230);
   chars.forEach((ch, i) => { const x = 640 + (i - (chars.length - 1) / 2) * size;
     if (ch === '□') { c.strokeStyle = '#c98a5a'; c.lineWidth = 7; c.setLineDash([22, 14]); c.strokeRect(x - size * .4, 125 - size * .4, size * .8, size * .8); c.setLineDash([]); }
-    else if (ch === '？' || ch === '，') { c.fillStyle = '#c32738'; c.font = `700 ${size * .85}px sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(ch === '？' ? '?' : ',', x, 130); } else paintHanzi(c, ch, x, 125, size, '#5a1020'); });
+    else if (ch === '？' || ch === '，') { c.fillStyle = '#c32738'; c.font = `700 ${size * .85}px ${FONT}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(ch === '？' ? '?' : ',', x, 130); } else paintHanzi(c, ch, x, 125, size, '#5a1020'); });
   scrollTex.needsUpdate = true;
 }
 const scrollModel = (): THREE.Group => { const g = new THREE.Group(); M(g, box(5.7, 1.12, .06), new THREE.MeshBasicMaterial({ map: scrollTex, fog: false })); for (const s of [-1, 1]) { M(g, tube(.09, .09, 1.5, 10), C.verm, s * 2.95, 0, 0); for (const y of [-.8, .8]) M(g, ball(.12, 10), C.gold, s * 2.95, y, 0); } g.traverse(o => { o.castShadow = false; }); return live(g); };

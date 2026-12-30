@@ -32,3 +32,10 @@
   date: 2026-12-29
   ships: true
   placeholder: true   # until a native speaker has listened to it
+- path: assets/fonts/*.woff2
+  origin: licensed
+  tool: "npm @fontsource/noto-sans and @fontsource/noto-serif 6.0.1; tools/build/fonts.py keeps the letters the game shows"
+  source: {vendor: "The Noto Project Authors", product: "Noto Sans, Noto Serif", url: "https://github.com/notofonts/latin-greek-cyrillic"}
+  licence: {id: OFL-1.1}   # text shipped as LICENCES.txt by tools/build/licences.ts
+  date: 2026-12-30
+  ships: true

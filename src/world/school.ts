@@ -1,5 +1,6 @@
 // The night school of Stage 13 (design/stage-13-plan.md): the classroom, and the things that stand about in it and at its gate.
 // The meadow's own code (src/world/picnic.ts) puts all of it out.
+import { FONT } from '../fonts';
 import * as THREE from 'three';
 import { HZ } from '../content/content';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, lanternOn, mat, paintHanzi, ring, tube } from './models';
@@ -14,7 +15,7 @@ const RED = 0xc8324a, BLUE = 0x2f78b8, GREEN = 0x3f9a62, VIOLET = 0x7a5aa8, PAPE
 /** Characters in a row; anything that is none is written as letters. */
 function line(c: CanvasRenderingContext2D, text: string, x: number, y: number, size: number, color: string): void {
   if ([...text].every(ch => HZ[ch])) { [...text].forEach((ch, i, l) => paintHanzi(c, ch, x + (i - (l.length - 1) / 2) * size * 1.04, y, size, color)); return; }
-  c.fillStyle = color; c.font = `700 ${size * .8}px sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(text, x, y);
+  c.fillStyle = color; c.font = `700 ${size * .8}px ${FONT}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(text, x, y);
 }
 /** A flat picture on something. */
 const sheet = (g: THREE.Object3D, id: string, w: number, h: number, draw: (c: CanvasRenderingContext2D) => void, x: number, y: number, z: number, rx = 0, ry = 0): void => { M(g, geo(`sheet${w}/${h}`, () => new THREE.PlaneGeometry(w, h)), mat(0xffffff, { k: id, map: canvasTex(Math.round(w * 256), Math.round(h * 256), draw) }), x, y, z, rx, ry).castShadow = false; };

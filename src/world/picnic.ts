@@ -1,5 +1,6 @@
 // The picnic of The Empty Seat (design/stage-9-plan.md): a meadow behind the village, a cloth under a tree, and a seat nobody sits on yet.
 // Built when the player first goes in. What stands about is set by the step, so any step can be shown at once.
+import { FONT } from '../fonts';
 import * as THREE from 'three';
 import { makeRng } from '../game/math';
 import type { Loose } from '../game/types';
@@ -94,7 +95,7 @@ function nameLamp(text: string): THREE.Group {
   const map = canvasTex(384, 256, c => {
     c.fillStyle = '#fff4d2'; c.fillRect(0, 0, 384, 256); c.strokeStyle = '#c9a34e'; c.lineWidth = 12; c.strokeRect(6, 6, 372, 244);
     [...name].forEach((ch, i, l) => paintHanzi(c, ch, 192 + (i - (l.length - 1) / 2) * 160, py ? 104 : 128, py ? 148 : 168, '#5a1020'));
-    if (py) { c.fillStyle = '#5a1020'; c.font = '600 46px sans-serif'; c.textAlign = 'center'; c.fillText(py, 192, 224); }
+    if (py) { c.fillStyle = '#5a1020'; c.font = `600 46px ${FONT}`; c.textAlign = 'center'; c.fillText(py, 192, 224); }
     if (!name) { c.fillStyle = '#7a1c20'; for (const [x, y, r] of [[384, 40, 62], [384, 118, 58], [340, 0, 56], [262, 0, 34]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); } }
   });
   live(M(g, geo('nametag', () => new THREE.PlaneGeometry(1.38, .92)), mat(0xffffff, { k: 'tag' + text, map }), 0, 1.4, .56)); return g;

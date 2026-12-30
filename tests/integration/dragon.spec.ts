@@ -1,6 +1,6 @@
 // Stage 15, The Sick Dragon (design/stage-15-plan.md), played in the single-file build. It goes on from the end of the stage before, on the same place.
 import { expect, test } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -96,13 +96,4 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
 
 /** dc_obey is not in the list: this check only compares left and right, and four low tables in a row are always near somebody. It was looked at in pictures. */
 const SIGHT = [['da_intro', 'dragon'], ['da_intro', 'eater'], ['da_intro', 'child'], ['da_fine', 'dragon'], ['da_fine', 'eater'], ['da_truth', 'dragon'], ['da_truth', 'eater'], ['da_truth', 'child'], ['da_end', 'dragon'], ['da_end', 'eater'], ['da_end', 'child'], ['db_intro', 'dragon'], ['db_intro', 'eater'], ['db_intro', 'child'], ['db_doctor', 'dragon'], ['db_doctor', 'doctor'], ['db_doctor', 'eater'], ['db_slept', 'dragon'], ['db_slept', 'doctor'], ['db_slept', 'eater'], ['db_busy', 'dragon'], ['db_busy', 'doctor'], ['db_busy', 'eater'], ['db_paper', 'dragon'], ['db_paper', 'doctor'], ['db_end', 'dragon'], ['db_end', 'doctor'], ['dc_intro', 'dragon'], ['dc_intro', 'doctor'], ['dc_cannot', 'dragon'], ['dc_cannot', 'doctor'], ['dc_cannot', 'eater'], ['dc_hello', 'dragon'], ['dc_thanks', 'dragon'], ['dc_thanks', 'eater'], ['dc_night', 'dragon'], ['dc_night', 'eater'], ['dc_awake', 'dragon'], ['dc_awake', 'eater'], ['dc_awake', 'child'], ['dc_rain', 'dragon'], ['dc_rain', 'eater'], ['dc_rain', 'child'], ['dc_you', 'dragon'], ['dc_end', 'dragon'], ['dc_end', 'eater'], ['dc_end', 'child']] as const;
-for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [step, who] of SIGHT) test(`the ${who} is in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number; clear: boolean } | null>)[who];
-  expect(at).not.toBeNull();
-  expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
-  expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
-  expect(at!.clear, 'nobody stands in front').toBe(true);
-});
+checkSight(SIGHT);

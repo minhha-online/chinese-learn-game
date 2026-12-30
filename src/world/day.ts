@@ -1,6 +1,7 @@
 // The village of the day that never ends, behind door 六 (design/land-1-spec.md, Stage 6): a clock tower, a sun and a moon that go round
 // with the hour, a long house where everyone lives by it, and three calendar lanterns. Built when the player first goes in.
 // What stands about is set by the step, so any step can be shown at any hour.
+import { FONT } from '../fonts';
 import * as THREE from 'three';
 import { HZ } from '../content/content';
 import { clamp, makeRng, wrapA } from '../game/math';
@@ -40,7 +41,6 @@ const disc = (r: number): THREE.BufferGeometry => geo('disc' + r, () => new THRE
 
 // ---- Writing on wood --------------------------------------------------------------------------------------------------
 const ink = (c: CanvasRenderingContext2D, ch: string, x: number, y: number, size: number, col: string, missing: readonly number[] = []): void => { if (!HZ[ch]) return; c.save(); c.translate(x - size / 2, y - size / 2); c.scale(size / 1024, -size / 1024); c.translate(0, -900); c.fillStyle = col; HZ[ch].s.forEach((d, i) => { if (!missing.includes(i)) c.fill(new Path2D(d)); }); c.restore(); };
-const FONT = '"Be Vietnam Pro","Segoe UI","Helvetica Neue",Roboto,"Noto Sans","DejaVu Sans",sans-serif';
 /** One line of a notice. gone: characters that are bitten out; bits: strokes of one that are; cap: small text under it. */
 export interface Row { zh: string; gone?: number[]; bits?: Record<number, readonly number[]>; cap?: string; glow?: boolean }
 export interface Notice extends THREE.Group { show: (rows: Row[]) => void }

@@ -1,4 +1,4 @@
-// The village square, played from start to end in the single-file build.
+// The village square, played from start to end in the website build.
 import { expect, test } from '@playwright/test';
 import { Player } from './player';
 

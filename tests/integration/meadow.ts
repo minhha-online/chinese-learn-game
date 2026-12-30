@@ -16,11 +16,6 @@ export async function visit(page: Page, who: string, o: { step?: string; at?: Re
   if (o.step) { await p.wait(5); await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function'); expect((await p.state()).quest).toBe(o.step); }
   return p;
 }
-/** Draws the text in DejaVu Sans, the tallest font of the game's list and the one GitHub's machines have, so a panel is as tall on every machine as it is there. */
-export const tallFont = async (page: Page): Promise<void> => {
-  await page.addStyleTag({ content: 'body { font-family: "DejaVu Sans" !important; }' });
-  expect(await page.evaluate(() => { const c = document.createElement('canvas').getContext('2d')!, w = (f: string): number => { c.font = `40px ${f}`; return c.measureText('Đồng hồ Wi').width; }; return w('"DejaVu Sans", monospace') !== w('monospace'); }), 'this machine has DejaVu Sans').toBe(true);
-};
 export const spoken = (page: Page): Promise<string[]> => page.evaluate(() => (window.game!.events as string[]).filter(e => /^(say|novoice)/.test(e)));
 export const pick = async (p: Player, id: string): Promise<void> => p.walkTo((await p.state()).targets.findIndex(t => t.id === id));
 /** Does the card leave the panel and its buttons free, and show all its words? */
@@ -63,6 +58,38 @@ export const IDS: Record<string, string> = (() => {
 /** A chapter on the meadow. serve: steps where guests ask for things by ear. lies: the other steps for the ear. tap: what is tried with taps on a phone.
  *  order: a part of the line with two wishes, which only the strong player hears. wrong: the fewest mistakes there are to make. */
 export interface Chapter { n: string; first: string; last: string; words: string[]; steps: string[]; serve: string[]; lies: string[]; tap: string[]; order?: string; wrong: number }
+
+/** Who has to be in plain sight at which step: one name or several. */
+export type Sight = readonly (readonly [step: string, who: string | readonly string[]])[];
+type Seen = Record<string, { x: number; y: number; clear: boolean } | null>;
+const top = (page: Page): Promise<number> => page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top);
+
+/** Nobody of the scene is off the screen, behind the panel or behind somebody else. Each step is opened once, for everybody in it.
+ *  A beginner reads the pinyin and the meaning too, so on a phone their panel is at its tallest: it has to leave everybody 12 pixels. */
+export function checkSight(sight: Sight): void {
+  const steps = new Map<string, string[]>();
+  for (const [step, who] of sight) steps.set(step, [...steps.get(step) ?? [], ...typeof who === 'string' ? [who] : who]);
+  for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [step, all] of steps) test(`${all.join(', ')}: in plain sight at ${step} (${name})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const p = await visit(page, 'picnic', { step, query: '' });
+    await p.wait(140); await p.shot(`sight-${name}-${step}`);
+    const seen = (await p.state()).place as unknown as Seen, low = await top(page);
+    for (const who of all) {
+      const at = seen[who], said = `${who} ${JSON.stringify(at)}, panel at ${low}`;
+      expect.soft(at, who).not.toBeNull(); if (!at) continue;
+      expect.soft(at.x > 20 && at.x < viewport.width - 20, `${said}: beside the screen`).toBe(true);
+      expect.soft(at.y > 40 && at.y < low, `${said}: not above the panel`).toBe(true);
+      expect.soft(at.clear, `${said}: somebody stands in front`).toBe(true);
+    }
+  });
+  for (const [step, all] of steps) test(`a beginner's longer text leaves ${all.join(', ')} in plain sight at ${step} on a phone`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 780 });
+    const p = await visit(page, 'picnic-beginner', { step });
+    await p.wait(140);
+    const seen = (await p.state()).place as unknown as Seen, low = await top(page);
+    for (const who of all) expect.soft(seen[who]!.y, `${who}, panel at ${low}`).toBeLessThan(low - 12);
+  });
+}
 
 /** The checks every chapter must pass, for every kind of player. */
 export function checkChapter(c: Chapter): void {

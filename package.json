@@ -13,8 +13,8 @@
     "build:trial": "tsc --noEmit && vite build --mode trial",
     "test": "npm run test:unit && npm run test:e2e",
     "test:unit": "vitest run",
-    "test:e2e": "npm run build:single && playwright test",
-    "smoke": "npm run build:single && playwright test --grep @boot"
+    "test:e2e": "npm run build && npm run build:single && playwright test",
+    "smoke": "npm run build && playwright test --grep @boot"
   },
   "devDependencies": {
     "@playwright/test": "1.64.1",

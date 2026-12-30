@@ -1,6 +1,6 @@
 // Stage 13, The Night School (design/stage-13-plan.md), played in the single-file build. It goes on from the end of Stage 12, on the same place.
 import { expect, test } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -113,13 +113,4 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
 });
 
 const SIGHT = [['ta_intro', 'eater'], ['ta_intro', 'child'], ['ta_intro', 'mother'], ['ta_say', 'eater'], ['ta_wish', 'eater'], ['ta_wish', 'teacher'], ['ta_wish', 'child'], ['ta_open', 'teacher'], ['ta_open', 'eater'], ['ta_end', 'teacher'], ['ta_end', 'eater'], ['tb_intro', 'teacher'], ['tb_intro', 'eater'], ['tb_bell', 'teacher'], ['tb_bell', 'eater'], ['tb_ask', 'eater'], ['tb_eaten', 'eater'], ['tb_big', 'eater'], ['tb_not', 'eater'], ['tb_not', 'teacher'], ['tb_raise', 'eater'], ['tb_raise', 'teacher'], ['tb_ask2', 'eater'], ['tb_ask2', 'teacher'], ['tb_good', 'eater'], ['tb_good', 'teacher'], ['tb_end', 'eater'], ['tb_end', 'teacher'], ['tc_intro', 'teacher'], ['tc_intro', 'eater'], ['tc_intro', 'child'], ['tc_shelf', 'teacher'], ['tc_gone', 'teacher'], ['tc_gone', 'eater'], ['tc_gone', 'child'], ['tc_tailor', 'tailor'], ['tc_tailor', 'eater'], ['tc_page', 'eater'], ['tc_page', 'teacher'], ['tc_read', 'eater'], ['tc_read', 'teacher'], ['tc_read', 'tailor'], ['tc_read', 'child'], ['tc_you', 'eater'], ['tc_you', 'child'], ['tc_end', 'eater'], ['tc_end', 'teacher'], ['tc_end', 'child']] as const;
-for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [step, who] of SIGHT) test(`the ${who} is in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number; clear: boolean } | null>)[who];
-  expect(at).not.toBeNull();
-  expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
-  expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
-  expect(at!.clear, 'nobody stands in front').toBe(true);
-});
+checkSight(SIGHT);

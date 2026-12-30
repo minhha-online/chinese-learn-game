@@ -1,6 +1,6 @@
 // Stage 17, The phone call home (design/stage-17-plan.md), played in the single-file build, on the place of the stages before it.
 import { expect, test, type Page } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(150_000);
@@ -118,27 +118,4 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 
 /** Who has to be in plain sight at which step. */
 const SIGHT: [string, string[]][] = [['ha_intro', ['keeper', 'eater', 'child']], ['ha_answer', ['keeper']], ['ha_voice', ['keeper', 'eater']], ['ha_ask', ['keeper']], ['ha_father', ['keeper', 'eater', 'child']], ['ha_sunday', ['daughter']], ['ha_end', ['keeper', 'eater']], ['hb_intro', ['keeper', 'eater', 'child']], ['hb_say', ['keeper']], ['hb_box', ['keeper', 'eater', 'child']], ['hb_hear', ['keeper']], ['hb_boy', ['daughter', 'grandson']], ['hb_who', ['keeper', 'eater', 'child']], ['hb_we', ['keeper']], ['hb_truth', ['keeper', 'eater']], ['hb_end', ['keeper', 'eater']], ['hc_intro', ['daughter', 'grandson']], ['hc_ask', ['keeper']], ['hc_yes', ['daughter', 'grandson']], ['hc_hear', ['keeper']], ['hc_wait', ['keeper', 'eater', 'child']], ['hc_joke', ['keeper', 'daughter']], ['hc_home', ['keeper', 'daughter', 'grandson', 'child', 'eater']], ['hc_you', ['daughter', 'grandson', 'keeper', 'eater']], ['hc_river', ['keeper', 'daughter', 'grandson', 'eater']], ['hc_end', ['keeper', 'daughter', 'grandson', 'eater']]];
-type Seen = Record<string, { x: number; y: number; clear: boolean } | null>;
-for (const [name, viewport] of SCREENS) for (const [step, all] of SIGHT) test(`${all.join(', ')}: in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const seen = (await p.state()).place as unknown as Seen, top = await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top);
-  for (const who of all) {
-    const at = seen[who];
-    expect(at, who).not.toBeNull();
-    expect(at!.x > 20 && at!.x < viewport.width - 20, `${who} ${JSON.stringify(at)}`).toBe(true);
-    expect(at!.y > 40 && at!.y < top, `${who} above the panel: ${JSON.stringify(at)}`).toBe(true);
-    expect(at!.clear, `nobody stands in front of ${who}`).toBe(true);
-  }
-});
-
-/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest. Another device may draw the text a row or two taller, as GitHub's does: SPARE is kept free for it. On GitHub the text is that tall already, so only the usual gap is asked for. */
-const SPARE = process.env.CI ? 12 : 50;
-for (const [step, all] of SIGHT.filter(([s]) => /_(intro|voice|father|sunday|box|boy|who|truth|yes|wait|joke|home|river)$/.test(s))) test(`a beginner's longer text leaves ${all.join(', ')} in plain sight at ${step} on a phone`, async ({ page }) => {
-  await page.setViewportSize(SCREENS[1][1]);
-  const p = await visit(page, 'picnic-beginner', { step });
-  await p.wait(140);
-  const seen = (await p.state()).place as unknown as Seen, top = await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top);
-  for (const who of all) expect(seen[who]!.y, who).toBeLessThan(top - SPARE);
-});
+checkSight(SIGHT);

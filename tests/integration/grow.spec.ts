@@ -1,6 +1,6 @@
 // Stage 14, Who Will You Become? (design/stage-14-plan.md), played in the single-file build. It goes on from the end of Stage 13.
 import { expect, test } from '@playwright/test';
-import { IDS, checkChapter, kept, pick, tallFont, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, pick, torn, visit, type Chapter } from './meadow';
 
 test.setTimeout(150_000);
 const CHAPTERS: Chapter[] = [
@@ -59,22 +59,4 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
 });
 
 const SIGHT = [['ua_intro', 'teacher'], ['ua_intro', 'eater'], ['ua_intro', 'child'], ['ua_say', 'eater'], ['ua_say', 'teacher'], ['ua_wish', 'eater'], ['ua_wish', 'teacher'], ['ua_end', 'eater'], ['ua_end', 'teacher'], ['ub_intro', 'eater'], ['ub_say', 'eater'], ['ub_wish', 'eater'], ['ub_wish', 'teacher'], ['ub_end', 'eater'], ['ub_end', 'teacher'], ['uc_intro', 'tailor'], ['uc_intro', 'eater'], ['uc_intro', 'child'], ['uc_say', 'eater'], ['uc_say', 'tailor'], ['uc_work', 'eater'], ['uc_work', 'tailor'], ['uc_you', 'eater'], ['uc_you', 'tailor'], ['uc_end', 'eater'], ['uc_end', 'child']] as const;
-for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) for (const [step, who] of SIGHT) test(`the ${who} is in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number; clear: boolean } | null>)[who];
-  expect(at).not.toBeNull();
-  expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
-  expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
-  expect(at!.clear, 'nobody stands in front').toBe(true);
-});
-
-/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest; tallFont makes it as tall as on GitHub's machines. */
-for (const [step, who] of SIGHT) test(`a beginner's longer text leaves the ${who} in plain sight at ${step} on a phone`, async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 780 });
-  const p = await visit(page, 'picnic-beginner', { step });
-  await tallFont(page); await p.wait(140);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number } | null>)[who]!;
-  expect(at.y).toBeLessThan(await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top) - 12);
-});
+checkSight(SIGHT);

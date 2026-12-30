@@ -1,4 +1,5 @@
 // The streams of wind in Tone Flight (T2): each has the shape of a tone, drawn from left to right between a high and a low line.
+import { FONT } from '../fonts';
 import * as THREE from 'three';
 import { shapeKey, shapeOf, type Tone } from '../game/tones';
 import { M, ball, box, canvasTex, cone, mat, ramp } from './models';
@@ -27,7 +28,7 @@ function make(tones: readonly Tone[], role: Role): Ribbon {
   g.caption = M(g, new THREE.PlaneGeometry(1.14, .25), new THREE.MeshBasicMaterial({ map: tex, transparent: true, fog: false }), 0, -.24, .02);
   g.write = text => {
     c.clearRect(0, 0, 512, 112); c.fillStyle = '#2a0a14'; c.beginPath(); c.roundRect(4, 4, 504, 104, 26); c.fill();
-    let px = 64; do { c.font = `700 ${px}px "Be Vietnam Pro","Segoe UI","Helvetica Neue",Roboto,"Noto Sans","DejaVu Sans",sans-serif`; px -= 3; } while (px > 20 && c.measureText(text).width > 470);
+    let px = 64; do { c.font = `700 ${px}px ${FONT}`; px -= 3; } while (px > 20 && c.measureText(text).width > 470);
     c.fillStyle = '#ffe9c4'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(text, 256, 60); tex.needsUpdate = true;
   };
   g.traverse(o => { o.castShadow = o.receiveShadow = false; });
