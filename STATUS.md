@@ -105,6 +105,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
 | Faster **Test game**: share the tests evenly over the 20 machines (`tests/integration/share.ts`) | Claude, 2026-12-30 | doing | Being built; the person asked for it |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
+| HSK 4 story and plans, Stages 54–103 | Codex, 2026-12-30 | doing | Design and vocabulary audit only. No stage implementation claims |
 
 ## Waiting for the person
 
