@@ -48,6 +48,11 @@ export function pluck(f: number, dur = .5, type: OscillatorType = 'triangle', vo
 }
 
 const PENTA = [392, 440, 523, 587, 659, 784, 880, 1047];
+/** Each line of the song: which note, and for how many beats. One note for a syllable. */
+const SONG: [number, number][][] = [
+  [[2, 1], [2, 1], [4, 2], [4, 1], [3, 1], [2, 2]], [[4, 1], [4, 1], [5, 2], [4, 1], [3, 1], [4, 2]],
+  [[5, 1], [4, 1], [5, 2], [4, 1], [3, 1], [4, 2]], [[2, 1], [3, 1], [4, 1], [3, 1], [2, 1], [1, 1], [2, 3]],
+];
 export const sfx = {
   tap: () => pluck(330, .12, 'triangle', .15),
   stroke: (i: number) => pluck(PENTA[i % 8], .45),
@@ -60,6 +65,8 @@ export const sfx = {
   crow: () => [[523, .14, 0], [659, .14, .16], [784, .5, .32], [587, .4, .7]].forEach(([f, d, w]) => pluck(f, d, 'sawtooth', .1, w)),
   /** A round won: comes after the four notes of a right answer, and carries them up. */
   round: () => { pluck(196, 1.6, 'sine', .4, .4); [4, 5, 7].forEach((n, i) => pluck(PENTA[n], .5, 'triangle', .28, .4 + i * .11)); [523, 659, 784, 1047].forEach(f => pluck(f, 1.5, 'triangle', .16, .78)); },
+  /** The old song of Stage 18, one of its four lines, softly under the voice. */
+  song: (line: number, wait = 0) => SONG[line].forEach(([n, beat], i, all) => pluck(PENTA[n], .8, 'sine', .2, wait + all.slice(0, i).reduce((t, [, b]) => t + b, 0) * .34)),
   win: () => [0, 2, 3, 4, 5, 6, 7].forEach((n, i) => pluck(PENTA[n], .9, 'triangle', .3, i * .12)),
 };
 

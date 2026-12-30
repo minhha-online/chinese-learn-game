@@ -141,7 +141,8 @@ export function checkChapter(c: Chapter): void {
     for (let i = 0; i < 90 && (await p.state()).quest !== c.last; i++) {
       const s = await p.state();
       if (c.serve.includes(s.quest) && !s.solved && !s.targets.length) await p.key('KeyG', 10);
-      if (c.lies.includes(s.quest) && !s.targets.length) await p.key('KeyM', 5);
+      // Between two rounds there is nothing to choose for a moment: only a step that stays empty needs the sound.
+      if (c.lies.includes(s.quest) && !s.targets.length) { await p.wait(230); if (!(await p.state()).targets.length) await p.key('KeyM', 5); }
       await p.answer();
     }
     expect((await p.state()).quest).toBe(c.last);
