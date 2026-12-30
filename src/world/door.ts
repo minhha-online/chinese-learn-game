@@ -1,6 +1,7 @@
 // Stage 20, A door with two outsides (design/stage-20-plan.md):
 // A chalk doorway drawn on the red bus, viewpoint arrows relative to the speaker, inside/outside/front/behind dioramas,
 // left/right hands behind the caller, the brass handle seen from An's side, and the upstairs hotel glowing behind the bus.
+import { FONT } from '../fonts';
 import * as THREE from 'three';
 import { HZ } from '../content/content';
 import { C, M, bake, ball, box, canvasTex, cone, geo, mat, paintHanzi, ring, roofGeo, tube } from './models';
@@ -11,7 +12,6 @@ export type DoorProp =
   | 'doorhandle' | 'doorflipped' | 'handsright' | 'bookright' | 'handsleft' | 'standleft' | 'besideme'
   | 'comeover' | 'goover' | 'anaboard';
 
-const FONT = '"Be Vietnam Pro","Segoe UI","Helvetica Neue",Roboto,"Noto Sans","DejaVu Sans",sans-serif';
 const BUSRED = 0xd64036, BUSCREAM = 0xfff3d8, WOOD = 0x8c5a32, BLUE = 0x2f6fa4, GREEN = 0x3ea868, ORANGE = 0xe6842c, GOLD = 0xf2bc2c;
 const live = <T extends THREE.Object3D>(o: T): T => { o.userData.live = true; return o; };
 const sheet = (g: THREE.Object3D, id: string, w: number, h: number, draw: (c: CanvasRenderingContext2D, w: number, h: number) => void, x: number, y: number, z: number, rx = 0, ry = 0): THREE.Mesh => {
