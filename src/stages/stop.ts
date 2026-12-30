@@ -26,8 +26,8 @@ export const STOP_C = ['离', '远', '往', '别', '动', '告诉'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
 const ELDER = V('Ông lão bên giếng', 'The old villager');
 const CHILD = V('Giọng đứa trẻ', 'A child’s voice');
-const FOUR: Focus = { ...WIDE, y: 1.5, d: 12.2, tall: { y: 1, d: 20.5 } };
-const LONG: Focus = { ...ROOM, tall: { ...ROOM.tall, y: .25 } };
+export const FOUR: Focus = { ...WIDE, y: 1.5, d: 12.2, tall: { y: 1, d: 20.5 } };
+export const LONG: Focus = { ...ROOM, tall: { ...ROOM.tall, y: .25 } };
 
 /** At the village well plaza in daylight. unfold: how far the paper ticket strip has unrolled (0..3). */
 const stop = (s: Step, unfold = 0): Step => {
@@ -37,9 +37,11 @@ const stop = (s: Step, unfold = 0): Step => {
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more });
 const elder = (x: number, z: number, more: Partial<Guest> = {}): void => put('villager', x, z, more);
 
-interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
-interface Call { need: string; words: string[]; short: string; full: string; meant: Both }
-const fourByEar = (o: { row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; button: Both; next1: Both; stand: () => void; unfold?: number }): Step => {
+export interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
+export interface Call { need: string; words: string[]; short: string; full: string; meant: Both }
+interface Four { row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; button: Both; next1: Both; stand: () => void; /** Who speaks. */ name?: () => Both }
+/** Four things in a row, and a line for one of them at a time. */
+export const hearFour = (o: Four): Step => {
   const lay = (): void => { clearCloth(); for (const s of Object.values(o.row)) s.put(s.x); o.stand(); };
   const s = byEar(craft, {
     who: 'villager', kind: 'T10', words: [...new Set(o.calls.flatMap(c => c.words))], from: [2.8, 4.8], folk: [], next: o.next, watch: FOUR,
@@ -48,8 +50,9 @@ const fourByEar = (o: { row: Row; calls: Call[]; next: string; say: Both; after:
     say: o.say, after: () => o.after,
     rounds: () => o.calls.map((c): Heard => ({ line: hears(c.short, c.full), need: c.need, words: c.words, win: () => sfx.good(), next: o.next1, wrong: id => both(o.row[id].is, c.meant) })),
   });
-  return stop(readable(Object.assign(s, { label: o.label, name: () => ELDER })), o.unfold ?? 0);
+  return readable(Object.assign(s, { label: o.label, name: o.name ?? (() => ELDER) }));
 };
+const fourByEar = (o: Four & { unfold?: number }): Step => stop(hearFour(o), o.unfold ?? 0);
 
 // ---- Chapter 19A: One ticket, three noises ---------------------------------------------------------------------------------------
 const VEHICLES: Row = {
