@@ -24,9 +24,8 @@ const CHAPTERS: Chapter[] = [
 ];
 CHAPTERS.forEach(checkChapter);
 
-/** Stage 27 is not there yet: the first chapter opens by itself until it is linked. */
 const CHAPTER_IDS = [
-  ['za_intro', 'za_intro', 'za_end', ['hsk2_0152', 'hsk2_0172', 'hsk2_0137', 'hsk2_0136', 'hsk2_0030', 'hsk2_0031']],
+  ['jc_end', 'za_intro', 'za_end', ['hsk2_0152', 'hsk2_0172', 'hsk2_0137', 'hsk2_0136', 'hsk2_0030', 'hsk2_0031']],
   ['za_end', 'zb_intro', 'zb_end', ['hsk2_0187', 'hsk2_0106', 'hsk2_0189', 'hsk2_0108', 'hsk2_0073', 'hsk2_0076', 'hsk2_0146']],
   ['zb_end', 'zc_intro', 'zc_end', ['hsk2_0191', 'hsk2_0192', 'hsk2_0173', 'hsk2_0163', 'hsk2_0120']],
 ] as const;
@@ -102,6 +101,15 @@ test('one missing word shows 197 of 198, is asked for at the well until it is le
     await p.until('zc_end', 8); await p.wait(30);
   }
   await expect(book).toContainText('198/198'); await expect(page.locator('#btns')).not.toContainText('Luyện'); expect(p.errors).toEqual([]);
+});
+
+test('the two words written 过 can both be learned at the well, and then the book is full', async ({ page }) => {
+  const p = await visit(page, 'picnic', { step: 'zc_end' }); await p.wait(30);
+  const twins = readdirSync('assets/data/chinese').filter(f => f.startsWith('words_hsk2_')).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as { id: string; hanzi: string }[]).filter(w => w.hanzi === '过').map(w => w.id);
+  expect(twins.length).toBe(2); await landBut(page, twins); await again(page); await p.wait(30);
+  const book = page.locator('#land2'); await expect(book).toContainText('196/198');
+  for (let i = 0; i < 4 && !(await book.innerText().catch(() => '')).includes('198/198'); i++) { await p.key('KeyT'); await p.wait(20); await p.until('zc_end', 12); await p.wait(30); }
+  await expect(book).toContainText('198/198'); expect(p.errors).toEqual([]);
 });
 
 test('a longer list is asked five at a time, never the same way twice in a row, and may be left', async ({ page }) => {

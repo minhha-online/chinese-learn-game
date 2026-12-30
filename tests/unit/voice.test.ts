@@ -4,7 +4,7 @@ import type { Word } from '../../src/game/words';
 
 const list = JSON.parse(readFileSync('data/voice_list.json', 'utf8')) as { words: string[]; examples: string[] };
 const ids: Record<string, string> = {};
-for (const f of readdirSync('assets/data/chinese').filter(n => /^words_hsk[12]_/.test(n)).sort()) for (const w of JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]) ids[w.hanzi] ??= w.id;
+for (const f of readdirSync('assets/data/chinese').filter(n => /^words_hsk[12]_/.test(n)).sort()) for (const w of JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]) ids[w.hanzi in ids ? `${w.hanzi}:${w.id}` : w.hanzi] = w.id;
 const missing = (keys: string[]): string[] => keys.filter(k => !existsSync(`assets/audio/voice/${k}.mp3`));
 
 describe('the recorded voice', () => {
