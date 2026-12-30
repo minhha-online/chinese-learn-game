@@ -11,7 +11,7 @@ No job belongs to one AI. Take any unclaimed work in `STATUS.md`, and write your
 
 - Commit and push directly to `main`. No pull request or manual merge needed.
 - This includes every stage: put stage work on `main`, never leave it on another branch. If your tool starts you on its own branch, push your commits to `main` anyway (`git push origin HEAD:main`). This is the person's standing permission.
-- **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (`npm run build:single`, then `npx playwright test <file>`). Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. Never skip a test.
+- **Before every push of game code** (`src/`, `data/`, `tests/`, the build): `npm run build` and `npm run test:unit` pass, and so do the browser tests of what you changed (`npm run build:single`, then `npx playwright test <file>`). On your own computer, that means your own stage's test file and `tests/integration/story.spec.ts`, which checks the way from one stage to the next; **Test game** on `main` runs all the rest. Then watch **Test game** on `main`; if it fails, fixing it comes before anything new. Never skip a test.
 - Pull the latest `main` before you start and again before you push. Never force-push.
 - Found a problem in files outside the job you claimed? Tell the person, or claim that job too. Never edit what another AI has claimed.
 
@@ -25,6 +25,7 @@ The person's rule, for every AI:
 - Always connect every stage to the others in the main game, even a stage that starts a whole new adventure. The end of a stage leads on to the next, and the story says why.
 - A player starting from the beginning must be able to reach every stage by playing, on the one normal save. Never leave a stage that opens only by a hidden address.
 - From the end of a stage the player can go on, or rest in the village and carry on another day.
+- Stages can be built side by side, but link them into the story one at a time, in order: pull `main`, link yours after the last stage there, run the story test, push.
 - Add each new stage to `tests/integration/story.spec.ts`, which plays the story from one stage to the next.
 
 ## Status page (every AI)
