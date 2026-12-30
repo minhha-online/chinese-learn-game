@@ -220,6 +220,23 @@ export const PICTURES: Record<string, Picture> = {
   读书: W('<circle cx="50" cy="20" r="12"/><path d="M26 44Q38 32 50 44Q62 32 74 44M12 54Q32 44 50 56Q68 44 88 54V90Q68 80 50 92Q32 80 12 90ZM50 56V92"/>', '读 đọc + 书 sách: đọc sách. Người lớn còn nói 读书 khi con cái đi học.', '读 to read + 书 a book. People also say 读书 for going to school.'),
   汉语: W('<path d="M8 38Q8 14 36 14Q64 14 64 38Q64 58 38 60L22 78L24 58Q8 54 8 38ZM74 36Q94 40 92 60Q90 72 82 74L84 90L70 76Q58 76 52 70M24 32H48M24 44H40"/>', '汉 Hán + 语 tiếng nói, có 讠. Hán Việt: “Hán ngữ”.', '汉 Chinese + 语 speech, with 讠 in it: the language one speaks.'),
   中文: W('<path d="M14 10H86V90H14ZM50 22V54M34 30H66V44H34ZM30 62H70M40 62L62 82M60 62L38 82"/>', '中 như trong 中国, Trung Quốc + 文 văn: tiếng Trung, cả nói lẫn viết. Cũng là 汉语.', '中 as in 中国, China + 文 writing: Chinese, spoken or written. The same as 汉语.'),
+  /* Stage 14, Who Will You Become? */
+  小学: W('<path d="M50 14V44M32 26L22 46M68 26L78 46M14 88V62L50 50L86 62V88ZM42 88V72H58V88"/>', '小 nhỏ + 学 học: trường của người NHỎ. Hán Việt: “tiểu học”.', '小 small + 学 to study: the school for the SMALL ones.'),
+  小学生: W('<circle cx="50" cy="28" r="12"/><path d="M50 40V66L38 90M50 66L62 90M50 48L32 58M50 48L68 58M66 40H82V66H66"/>', '小学 tiểu học + 生 người đang học. Cái cặp to hơn người!', '小学 primary school + 生 one who learns. The bag is bigger than the pupil!'),
+  中学: W('<path d="M10 88V44L50 20L90 44V88ZM50 20V8M42 88V66H58V88M22 54H34V66H22ZM66 54H78V66H66Z"/>', '中 ở giữa + 学 học: trường ở GIỮA tiểu học và đại học.', '中 middle + 学 to study: the school in the MIDDLE.'),
+  中学生: W('<circle cx="50" cy="22" r="12"/><path d="M50 34V64L36 92M50 64L64 92M50 44L30 56M50 44L70 56M66 50H86V72H66Z"/>', '中学 trung học + 生 người đang học.', '中学 middle school + 生 one who learns.'),
+  大学: W('<path d="M6 90H94M14 90V40M34 90V40M66 90V40M86 90V40M6 40H94L50 8Z"/>', '大 to + 学 học: trường TO nhất. Hán Việt: “đại học”.', '大 big + 学 to study: the BIG school, a university.'),
+  大学生: W('<circle cx="50" cy="24" r="12"/><path d="M26 14L50 4L74 14L50 22ZM50 36V68L40 92M50 68L60 92M50 46L28 60M50 46L72 60M70 14V30"/>', '大学 đại học + 生 người đang học: sinh viên.', '大学 university + 生 one who learns: a college student.'),
+  年: P('<path d="M34 10L18 34M32 22H82M28 46H78M28 46V68M8 68H94M54 22V94"/>', 'chữ xưa vẽ người gánh lúa chín về: một mùa gặt, một NĂM.', 'once a man carrying ripe grain home: one harvest, one YEAR.', false),
+  今年: W('<path d="M50 10L12 46M50 10L88 46M34 46H66M30 62H68L48 90"/><circle cx="84" cy="80" r="9"/>', '今 bây giờ + 年 năm: NĂM NAY.', '今 now + 年 year: THIS YEAR.'),
+  明年: W('<path d="M10 24H34V76H10ZM10 50H34M50 14H84V78Q84 90 72 86M50 14V62Q50 80 40 90M50 36H84M50 56H84"/>', '明 sáng, ngày mai + 年 năm: NĂM SAU. 日 mặt trời và 月 mặt trăng.', '明 the morrow + 年 year: NEXT YEAR. The sun 日 and the moon 月.'),
+  去年: W('<path d="M26 22H74M50 6V42M12 42H88M52 42L28 76L76 72M62 58L86 88"/>', '去 đi mất + 年 năm: NĂM NGOÁI.', '去 gone + 年 year: LAST YEAR.'),
+  岁: P('<path d="M50 6V34M22 14V34H78V14M46 44L20 70M40 54H74Q58 82 18 94M40 64L54 76"/>', '山 núi ở trên, 夕 chiều tà ở dưới: mặt trời lặn thêm một năm, thêm một TUỔI.', 'a mountain 山 over an evening 夕: one more round of the sun, one YEAR older.', false),
+  国: P('<path d="M12 10H88V92H12ZM30 30H70M32 52H68M28 74H72M50 30V74M60 62L68 70"/>', '囗 là biên giới, 玉 ngọc quý ở trong: đất NƯỚC.', '囗 is the border, and jade 玉 is kept inside: a COUNTRY.', false),
+  中国: W('<path d="M8 30H40V66H8ZM24 12V90M54 24H94V78H54ZM62 38H86M64 51H84M62 66H86M74 38V66"/>', '中 ở giữa + 国 nước: “nước ở giữa”, TRUNG QUỐC.', '中 middle + 国 land: the “middle land”, CHINA.'),
+  工作: W('<path d="M10 24H44M27 24V76M6 76H48M70 10L56 40M64 28V92M70 28H94M66 50H90M66 70H90"/>', '工 công việc + 作 làm: LÀM VIỆC. Hán Việt: “công tác”.', '工 work + 作 to make: to WORK, a job.'),
+  公司: W('<path d="M34 10L10 42M62 10L90 42M46 42L26 76H74M64 62L78 84"/>', '公 chung + 司 quản lý: CÔNG TY, nơi nhiều người cùng làm.', '公 shared + 司 to manage: a COMPANY.'),
+  会: P('<path d="M50 8L10 44M50 8L90 44M32 46H68M18 62H82M50 62L30 90L72 86M62 76L80 94"/>', 'người 人 che ở trên, 云 ở dưới. Học rồi thì BIẾT làm: 我会写字.', 'a person 人 above, 云 below. What one has learned, one CAN do: 我会写字.', false),
   到: P('<path d="M50 10V56M34 40L50 56L66 40M14 72H86M26 84H74"/>', '至 xưa vẽ mũi tên cắm xuống đất: TỚI nơi! 刂 (dao, đọc dāo) cho biết âm.', '至 was once an arrow landing in the ground: it has ARRIVED! 刂, a knife, dāo, gives the sound.'),
 };
 
@@ -232,6 +249,7 @@ export const PARTS: Record<string, number[]> = { 睡: [0, 1, 2, 3, 4], 喝: [0, 
   /* Stage 9: 女 is in many characters, so of 奶 it is 乃 that is written */ 奶: [3, 4],
   /* Stage 12: 氵 of 漂; the mouth of 商; 召 of 超, as 走 is also in 起; the axe of 新; the feet of 真 */ 漂: [0, 1, 2], 商: [8, 9, 10], 超: [7, 8, 9, 10, 11], 新: [9, 10, 11, 12], 真: [7, 8, 9],
   /* Stage 13: 木 of 校 and 讠 of 课 and 读 are in many characters, so the other side is written; the foot of 第, as 竹 is only its hat; 页 of 题 */ 校: [4, 5, 6, 7, 8, 9], 课: [2, 3, 4, 5, 6, 7, 8, 9], 读: [2, 3, 4, 5, 6, 7, 8, 9], 第: [6, 7, 8, 9, 10], 题: [9, 10, 11, 12, 13, 14],
+  /* Stage 14: 日 of 明 is in 早 and 晚, so of 明 it is 月 that is written */ 明: [4, 5, 6, 7],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

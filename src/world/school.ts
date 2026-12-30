@@ -8,7 +8,7 @@ import { C, G, M, bake, ball, box, canvasTex, cone, geo, lanternOn, mat, paintHa
  *  pages: the old rags, smoothed and sewn into a book. opened: the same book, open at its page.
  *  slate: a board on legs with these characters on it in chalk. tome: a book that stands up, with this on its cover.
  *  row: a shelf of four books, x where one is lit up and lifted, . where not. */
-export type Gear = 'schoolhouse' | 'desk' | 'ball' | 'doorway' | 'pages' | 'opened' | `slate${string}` | `tome${string}` | `row${string}`;
+export type Gear = 'office' | 'map' | 'schoolhouse' | 'desk' | 'ball' | 'doorway' | 'pages' | 'opened' | `slate${string}` | `tome${string}` | `row${string}`;
 
 const RED = 0xc8324a, BLUE = 0x2f78b8, GREEN = 0x3f9a62, VIOLET = 0x7a5aa8, PAPER = 0xfff8e6;
 /** Characters in a row; anything that is none is written as letters. */
@@ -40,6 +40,14 @@ function row(marks: string): THREE.Group {
 }
 const PAGE = (c: CanvasRenderingContext2D): void => { c.fillStyle = '#f0e2bd'; c.fillRect(0, 0, 999, 999); c.fillStyle = 'rgba(150,110,60,.16)'; for (const [x, y, r] of [[60, 250, 60], [330, 40, 74], [250, 200, 40]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); } c.strokeStyle = 'rgba(120,80,40,.35)'; c.lineWidth = 3; for (const [a, b, d, e] of [[0, 120, 999, 96], [130, 0, 150, 999], [300, 0, 286, 999]]) { c.beginPath(); c.moveTo(a, b); c.lineTo(d, e); c.stroke(); } };
 const GEAR: Record<string, () => THREE.Group> = {
+  office() {
+    const g = new THREE.Group(); M(g, box(2.1, 3.2, 1.2), 0xcfd8e6, 0, 1.6, 0); M(g, box(2.3, .16, 1.4), C.dark, 0, 3.28, 0); M(g, box(.56, .86, .06), C.wood, 0, .43, .62);
+    for (const x of [-.66, 0, .66]) for (const y of [1.35, 2.05, 2.75]) { M(g, box(.42, .46, .05), C.dark, x, y, .61); M(g, box(.34, .38, .05), mat(0xffd98a, { glow: .8 }), x, y, .63); } return g;
+  },
+  map() {
+    const g = new THREE.Group(); for (const x of [-.85, .85]) M(g, box(.1, 1.9, .1), C.wood, x, .95, 0); M(g, box(1.9, .1, .14), C.wood, 0, 2.05, 0);
+    sheet(g, 'landmap', 1.7, 1.25, c => { c.fillStyle = '#f0e2bd'; c.fillRect(0, 0, 999, 999); c.fillStyle = '#8fc47a'; c.beginPath(); [[40, 90], [120, 45], [210, 70], [290, 40], [360, 75], [320, 130], [345, 190], [280, 250], [200, 235], [140, 270], [95, 215], [45, 180]].forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.fill(); c.strokeStyle = '#3f8ab8'; c.lineWidth = 7; c.beginPath(); c.moveTo(60, 130); c.bezierCurveTo(150, 90, 190, 180, 340, 160); c.stroke(); c.fillStyle = '#c8324a'; c.beginPath(); c.arc(255, 100, 11, 0, 7); c.fill(); }, 0, 1.4, .02); return g;
+  },
   schoolhouse() {
     const g = new THREE.Group(); M(g, box(2.5, 1.5, 1.5), 0xe8d3ae, 0, .85, 0); M(g, box(2.7, .16, 1.7), C.stone, 0, .08, 0); M(g, box(2.52, .12, 1.52), C.wood, 0, 1.56, 0);
     for (const s of [-1, 1]) { M(g, box(3, .1, 1.18), 0x2f6f78, 0, 1.96, s * .48, s * .62); M(g, box(.66, .74, .06), C.dark, s * .82, .98, .76); M(g, box(.56, .64, .06), mat(0xffd98a, { glow: .95 }), s * .82, .98, .78); M(g, box(.04, .64, .08), C.dark, s * .82, .98, .79); M(g, box(.56, .04, .08), C.dark, s * .82, .98, .79); }
