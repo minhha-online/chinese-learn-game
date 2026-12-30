@@ -36,7 +36,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 47, The name on the list | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-47` ([plan](design/stage-47-plan.md)). Being built there; connects after Stage 46 |
 | Stage 48, The guest nobody announced | doing | Claude, 2026-12-30 | On branch `claude/project-thread-0mlsdc` ([plan](design/stage-48-plan.md)). Being built there; connects after Stage 47 |
 | Stage 49, The quiet bank | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-49` ([plan](design/stage-49-plan.md)). Being built there; connects after Stage 48 |
-| Stage 50, A class of twenty-one | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-next` ([plan](design/stage-50-plan.md)). Being built there; connects after Stage 49 |
+| Stage 50, A class of twenty-one | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-50` ([plan](design/stage-50-plan.md)). Being built there; connects after Stage 49 |
 
 ## Stages
 
