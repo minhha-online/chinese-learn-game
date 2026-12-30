@@ -10,8 +10,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
-| Stage 15, The sick dragon | doing | Claude, 2026-12-30 | Plan and build. It starts where Stage 14 ends, so the link between them waits until Stage 14 is on `main` |
-| Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and tested (`design/stage-16-plan.md`). Only the link is left: a player can't reach it yet, because it starts where Stage 15 ends. Whoever puts Stage 15 on `main` gives its last step `next: 'ka_intro'` and adds the three chapters to `story.spec.ts` |
+| Stage 15, The sick dragon | doing | Claude, 2026-12-30 | Built and connected after Stage 13. The tests on `main` still have to pass |
+| Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and connected after Stage 15. The tests on `main` still have to pass |
+| Stage 17, The phone call home | doing | Claude, 2026-12-30 | Plan and build. The person asked: the link from Stage 16 is checked after Stage 18 is finished |
 
 ## Stages
 
@@ -32,8 +33,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 13, The Night School | on main | - | |
 | 14, Who will you become? | doing | - | See "Going on now" |
 | 15, The sick dragon | doing | - | See "Going on now" |
-| 16, The broken clock | doing | - | Built. Waits for Stage 15 to lead to it |
-| 17, The phone call home | todo | - | Same plan |
+| 16, The broken clock | doing | - | See "Going on now" |
+| 17, The phone call home | doing | - | See "Going on now" |
 | 18, The lanterns return | todo | - | Same plan |
 
 ## Data and other work
@@ -47,15 +48,17 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 ## Waiting for the person
 
-- Play Stages 1 to 13 and say which are approved.
-- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 13 and 16.
+- Play Stages 1 to 13, 15 and 16, and say which are approved.
+- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 13, 15 and 16.
 - Have a native speaker listen to the recorded voice.
 
 ## Latest
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2026-12-30, Claude: Stage 16 built. It can't be reached by playing until Stage 15 is on `main`.
+- 2026-12-30, Claude: Stage 16 built and connected to the story after Stage 15.
+- 2026-12-30, Claude: Stage 15 built and connected to the story after Stage 13, until Stage 14 is there.
+- 2026-12-30, Claude: claimed Stage 17.
 - 2026-12-30, Claude: claimed Stage 15.
 - 2026-12-30, Claude: Stage 13 built and connected to the story after Stage 12.
 - 2026-12-30, Claude: claimed Stage 14.

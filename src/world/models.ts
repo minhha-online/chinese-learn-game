@@ -101,7 +101,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'keeper';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -144,6 +144,12 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'teacher', long: 1, wide: .32, shape: gown, coat: cloth('teacher', '#3a4a86', '#c8d4f6', 'grid', 7, 4), legs: C.cream, cuff: C.cream, sleeve: 0x3a4a86, skin: 0xf3c89c, belt: [C.gold, .29, .86], brow: 0xb9b6c4, mood: -.12 });
     M(h, ball(.36, 22), 0xb9b6c4, 0, .34, -.09); M(h, tube(.34, .36, .22, 22), C.ink, 0, .58, -.02); M(h, box(.86, .05, .62), C.ink, 0, .71, -.02); M(h, ball(.05, 8), C.verm, 0, .75, -.02); M(h, tube(.012, .012, .3, 6), C.verm, .4, .57, .2); M(h, ball(.04, 8), C.verm, .4, .41, .2);
     for (const s of [-1, 1]) M(h, ring(.105, .016, 18), C.dark, s * .135, .33, .36); M(h, cone(.12, .4, 14), 0xb9b6c4, 0, -.02, .25, Math.PI - .2); M(h, ball(.055, 10), 0xe0a070, 0, .24, .37); M(b, box(.09, .7, .03), C.gold, 0, .74, .32, -.14); return g;
+  } },
+  /** The doctor (Stage 15): a white coat, a white cap with a green mark, and a tube around her neck to listen with. */
+  doctor: { size: 1, make() {
+    const { g, b, h } = person({ id: 'doctor', long: 1, wide: .31, shape: gown, coat: 0xf8f4ea, legs: C.cream, cuff: 0x2f9a76, sleeve: 0xf8f4ea, skin: 0xf6cfa4, belt: [0x2f9a76, .29, .86], mood: .04 });
+    M(h, ball(.37, 22), 0x3a2230, 0, .36, -.08); M(h, ball(.16, 14), 0x3a2230, 0, .22, -.44); M(h, tube(.3, .35, .2, 22), 0xffffff, 0, .62, -.02); M(h, box(.2, .06, .03), 0x2f9a76, 0, .63, .33); M(h, box(.06, .18, .03), 0x2f9a76, 0, .63, .33);
+    for (const s of [-1, 1]) { M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(b, wire('tubes' + s, [[s * .16, 1.16, .1], [s * .17, 1, .27], [0, .72, .36]], .022), 0x3a4a5a); } M(b, ball(.06, 12), C.gold, 0, .68, .38, 0, 0, 0, [1, 1, .5]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The keeper of the clock tower (Stage 16): a leather apron, a big grey moustache, and a watchmaker's lens pushed up on the bald head. */
   keeper: { size: 1.02, make() {
@@ -297,4 +303,4 @@ function skyLamp(kind: 'sun' | 'moon'): THREE.Group { const g = new THREE.Group(
 function sunBall(): THREE.Group { const g = new THREE.Group(), m = mat(0xffc23a, { glow: .9 }); M(g, ball(.8, 24), m, 0, 0, 0, 0, 0, 0, [1, 1, .4]).castShadow = false; for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283; M(g, cone(.13, .42, 5), mat(0xff8a2a, { glow: .8 }), Math.sin(a) * 1.08, Math.cos(a) * 1.08, 0, 0, 0, -a).castShadow = false; } return g; }
 /** A crescent moon. */
 function moonBall(): THREE.Group { const g = new THREE.Group(); M(g, geo('crescent', () => { const s = new THREE.Shape(); s.absarc(0, 0, 1, .9, 5.38, false); s.absarc(.55, 0, .82, 4.95, 1.33, true); return new THREE.ExtrudeGeometry(s, { depth: .22, bevelEnabled: true, bevelSize: .04, bevelThickness: .04, curveSegments: 24 }); }), mat(0xfff2b8, { glow: .85 }), .2, 0, -.1, 0, 0, .35).castShadow = false; return g; }
-export { kin, house, peaches, skyLamp, sunBall, moonBall, many, geo, lathe, wire, roofGeo, board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome };
+export { kin, house, peaches, skyLamp, sunBall, moonBall, many, geo, lathe, wire, roofGeo, board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome, cloth };
