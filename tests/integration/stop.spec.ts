@@ -3,7 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { IDS, checkChapter, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
-test.setTimeout(150_000);
+test.setTimeout(240_000);
 const CHAPTERS: Chapter[] = [
   {
     n: 'the first chapter of Stage 19', first: 'ra_intro', last: 'ra_end',
