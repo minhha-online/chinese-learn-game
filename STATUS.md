@@ -23,7 +23,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 34, A house in a suitcase | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd` ([plan](design/stage-34-plan.md)). Being built there; connects after Stage 33 |
 | Stage 35, Dinner for an empty chair | doing | Claude, 2026-12-30 | On branch `claude/modest-bohr-a0150w` ([plan](design/stage-35-plan.md)). Being built there; connects after Stage 34 |
 | Stage 36, A cake by the half kilo | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-36` ([plan](design/stage-36-plan.md)). Being built there; connects after Stage 35 |
-| Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | On branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)). Being built there; connects after Stage 36 |
+| Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | Built and tested on branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)): its own 162 browser tests, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 36, whose last step must lead on to `l3s37a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 38, The panda's second shadow | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-38` ([plan](design/stage-38-plan.md)). Being built there; connects after Stage 37 |
 | Stage 39, Four seasons before lunch | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-39` ([plan](design/stage-39-plan.md)). Being built there; connects after Stage 38 |
 | Stage 40, The class that never graduates | doing | Claude, 2026-12-30 | On branch `claude/peaceful-cerf-ktfjwr` ([plan](design/stage-40-plan.md)). Being built there; connects after Stage 39 |
@@ -111,6 +111,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 37 is built and tested on its branch, with its voice clips, and waits to connect after Stage 36. Five older clips that misread 长 and 只 are corrected there.
 - 2026-12-30, Claude: claimed Stage 43.
 - 2026-12-30, Claude: Stage 31 is built and tested on its branch, with its voice clips, and waits to connect after Stage 30.
 - 2026-12-30, Claude: claimed Stage 42.
@@ -120,4 +121,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 40.
 - 2026-12-30, Claude: claimed Stage 39.
 - 2026-12-30, Claude: claimed Stage 38.
-- 2026-12-30, Claude: Stage 28 is built and tested on its branch, with 68 new voice clips and a ticket book that counts the 198 words of Land 2, and waits to connect after Stage 27.
