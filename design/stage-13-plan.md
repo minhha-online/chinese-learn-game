@@ -73,3 +73,21 @@ As in Stages 9 to 12 (`src/game/skill.ts`), fitted anew at the start of each cha
 - 汉语 is what one speaks, 中文 the language, written too. They are taught as one thing with two names.
 - Step prefixes in use now: also ta, tb, tc. Lines begin with `ns_`.
 - The classroom is one more scenery of the same meadow place (`src/world/school.ts`).
+- A long line of a story scene may be told to break only at its comma (`clauses` in a step): on a phone 问题 and 衣服 were cut in two, just where the word mattered.
+- The key V on the first screen of the trial goes straight to Stage 13.
+
+## Found while testing
+
+- Two people in one picture can hold a book now; there was only one book for everybody.
+- A desk in front of the Word-Eater hid its mouth, and the player stood in front of the teacher at the shelves and of the Word-Eater at the bell.
+- Four shelves in a row were cut off at both edges of a phone, and one counts from the left there.
+- In 写一个汉字 a slip was put down to 一个, which is no word of the list: the step has to name the word of each row (`about`).
+- 课 and 读 were taught and then never tested on their own.
+- The name over the panel fell back to the old villager after the last answer of a listening scene. `name` must not become empty where the speaker is no one of the five.
+
+## Not checked
+
+- The voice clips were compared with the written tones by a tool, not listened to by a person. The same goes for the feel on a real phone.
+- The 18 new Hán Việt readings and the Vietnamese lines were not read by a second person.
+- With a person: how long and how hard a chapter is, and whether 它不是问题，它是同学 and the last page move anybody.
+- The trial page is 14.0 MB of the 16 MB it may have, and a stage adds about 2 MB. It is full after one or two more stages.
