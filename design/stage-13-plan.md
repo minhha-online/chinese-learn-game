@@ -85,6 +85,7 @@ As in Stages 9 to 12 (`src/game/skill.ts`), fitted anew at the start of each cha
 - 课 and 读 were taught and then never tested on their own.
 - The name over the panel fell back to the old villager after the last answer of a listening scene. `name` must not become empty where the speaker is no one of the five.
 - With six more beginnings and ends, one test that visits all of them ran out of time. The story test now takes three chapters at a time, and a new stage gets its own part by itself.
+- On a phone with a slightly taller font, the text of `tc_tailor` covered the tailor and the Word-Eater. GitHub's machine found it, this one had 36 pixels left. Everybody stands higher there now; the other scenes have 60 or more.
 
 ## In the one story
 

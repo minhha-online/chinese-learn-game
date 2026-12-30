@@ -10,7 +10,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
 | Stage 13, The Night School | doing | Claude, 2026-12-30 | Built, connected to the story and pushed. Waits for the full test on `main` |
-| Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Being built on top of `claude/stage-13`; goes to `main` after Stage 13 does |
+| Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Stage 13 is on `main` now: merge `main` first, it has fixes that `claude/stage-13` lacks |
 
 ## Stages
 
