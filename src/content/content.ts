@@ -36,7 +36,11 @@ export const lineOf = (key: string): string => LINES[key].zh;
 export const linesOfStages = (): (Line & { key: string })[] => [...byText.values()];
 
 /** Pinyin, meaning and words of a text: a line, a word, or a word's example. */
-export function about(zh: string): { py: string; mean: Both; words: string[]; voice: string } | null {
+export function about(zh: string, id?: string): { py: string; mean: Both; words: string[]; voice: string } | null {
+  if (id) {
+    const byId = book.byId.get(id);
+    if (byId && byId.hanzi === zh) return { py: byId.pinyin, mean: byId.meaning, words: [zh], voice: byId.id };
+  }
   const l = byText.get(zh);
   if (l) return { py: l.py, mean: { vi: l.vi, en: l.en }, words: l.words, voice: l.key };
   const w = book.find(zh);

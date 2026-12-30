@@ -14,7 +14,7 @@ export interface Errand { slots: string[][]; want: string[]; line: string; say: 
 const SHOW = 3;
 
 /** A step in which Pigsy obeys. */
-export function order(c: Craft, o: { who: Step['who']; words: string[]; rounds: Errand[]; next: string; after: Both; /** A slip is about the whole word of a slot (and the order, if that is a word too), not about each of its characters. */ whole?: boolean }): Step {
+export function order(c: Craft, o: { who: Step['who']; words: string[]; ids?: Record<string, string>; rounds: Errand[]; next: string; after: Both; /** A slip is about the whole word of a slot (and the order, if that is a word too), not about each of its characters. */ whole?: boolean }): Step {
   let r = 0, got: string[] = [], choices: string[] = [], still = false;
   const X = (i: number): number => (i - (choices.length - 1) / 2) * 3.1, Z = .4;
   const phrase = (): void => putBoard(3, { hz: got.join('') + '□'.repeat(o.rounds[r].slots.length - got.length) }, 0, -2.6, 0, 9, 2.35);
@@ -24,7 +24,7 @@ export function order(c: Craft, o: { who: Step['who']; words: string[]; rounds: 
   const obey = (right: boolean): void => { clearProps(); phrase(); c.place(-3.3, 3.4); o.rounds[r].does(got, right); };
   const target = (ch: string, i: number): Target => {
     const e = o.rounds[r], n = got.length, at = { x: X(i), z: Z, reach: 1.25, y: 3.4, id: ch, button: V('Chọn chữ này', 'Take this one') }, now = [...got, ch];
-    if (n < e.slots.length - 1) return { ...at, poor: ch !== e.want[n] || got.some((x, k) => x !== e.want[k]), act: () => { got = now; if (recorded(ch)) say(ch); sfx.good(); burst(at.x, 1.8, Z, 14, [0xffc23a, 0xfff1cf]); lay(); start(c); paint(); } };
+    if (n < e.slots.length - 1) return { ...at, poor: ch !== e.want[n] || got.some((x, k) => x !== e.want[k]), act: () => { got = now; if (recorded(ch, o.ids?.[ch])) say(ch, false, o.ids?.[ch]); sfx.good(); burst(at.x, 1.8, Z, 14, [0xffc23a, 0xfff1cf]); lay(); start(c); paint(); } };
     if (now.every((x, k) => x === e.want[k])) return { ...at, act: () => {
       got = now; obey(true);
       if (r === o.rounds.length - 1) { solved(e.line); return; }
@@ -33,7 +33,7 @@ export function order(c: Craft, o: { who: Step['who']; words: string[]; rounds: 
     return { ...at, words: o.whole ? [...(e.about ?? e.want).filter((_, i) => now[i] !== e.want[i]), ...o.words.includes(e.line) ? [e.line] : []] : slips(now, e.want), no: e.gag(now), act: () => { got = now; still = true; obey(false); c.later(SHOW, again); } };
   };
   return {
-    who: o.who, kind: 'T6', words: o.words, next: o.next, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 2.3, pitch: .2, d: 12 }),
+    who: o.who, kind: 'T6', words: o.words, ids: o.ids, next: o.next, after: o.after, apart: true, at: () => ({ x: 0, z: 0 }), watch: () => ({ ...WIDE, y: 2.3, pitch: .2, d: 12 }),
     say: () => { const s = o.rounds[r].say, zh = got.join(''); return zh && !still ? V(`${s.vi} Bạn đang nói: ${zh}...`, `${s.en} You are saying: ${zh}...`) : s; },
     enter: () => { r = 0; again(); }, go: () => still ? [] : choices.map(target),
   };

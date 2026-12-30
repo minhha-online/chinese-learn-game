@@ -38,14 +38,27 @@ def words_by_hanzi():
     return words
 
 
+def words_by_id():
+    """Every entry of every word list, keyed by ID."""
+    out = {}
+    for f in sorted((ROOT / "assets/data/chinese").glob("words_hsk*.json")):
+        for w in json.loads(f.read_text("utf-8")):
+            out[w["id"]] = w
+    return out
+
+
 def wanted():
     """Every clip the game may ask for: key -> Chinese text."""
-    words = words_by_hanzi()
+    words, by_id = words_by_hanzi(), words_by_id()
     todo, pick = {}, json.loads((ROOT / "data/voice_list.json").read_text("utf-8"))
     for h in pick["words"]:
         todo[words[h]["id"]] = h + "。"
     for h in pick["examples"]:
         todo[words[h]["id"] + "_ex"] = words[h]["example"]["hanzi"]
+    for wid in pick.get("ids", []):
+        todo[wid] = by_id[wid]["hanzi"] + "。"
+    for wid in pick.get("example_ids", []):
+        todo[wid + "_ex"] = by_id[wid]["example"]["hanzi"]
     for f in sorted((ROOT / "data/stages").glob("*_lines.json")):
         for key, line in json.loads(f.read_text("utf-8")).items():
             todo[key] = line["zh"]
@@ -68,30 +81,38 @@ class Speaker:
         self.g2p = zh.ZHG2P(version="1.1")
         self.voice = Kokoro(str(home / "kokoro-v1.1-zh.onnx"), str(home / "voices-v1.1-zh.bin"))
 
-    def sounds(self, text):
+    def sounds(self, text, key=""):
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
         # second syllable, like 晚上; the tool gives only 晚上 one. The 一 of a number that is read out, as in 零一分 and 五月一号, keeps its first tone.
         # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice.
         if text.rstrip("。") == "只":
             return "ㄓ十1"
+        # 得 as hsk3_0087 is děi (must), never de; 照片 uses 4th-tone piàn in Mainland Mandarin.
+        if key == "hsk3_0087":
+            return "ㄉㄟ3"
         # 教 alone and after 她 is the verb jiāo here, not the jiào of 教室; 一班 is the name of a class, so its 一 keeps the first tone; 画画 is a verb with
         # its object, both falling; 介绍 keeps the tone the word list writes.
         if text.rstrip("。") == "教":
             return "ㄐ要1"
+        out = self.g2p(text)[0]
+        if any(w in text for w in ("我们得", "我得")):
+            out = out.replace("我3/ㄉㄜ5/", "我3/ㄉㄟ3/").replace("ㄇㄣ5/ㄉㄜ5/", "ㄇㄣ5/ㄉㄟ3/")
+        if "照片" in text:
+            out = out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4")
         if "一班" in text:
-            return self.g2p(text)[0].replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
+            out = out.replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
         if any(w in text for w in ("她教", "画画", "介绍")):
-            return self.g2p(text)[0].replace("ㄊㄚ1/ㄐ要4", "ㄊㄚ1/ㄐ要1").replace("ㄏ穵4ㄏ穵5", "ㄏ穵4ㄏ穵4").replace("ㄐㄝ4ㄕㄠ5", "ㄐㄝ4ㄕㄠ4")
-        return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5")
+            out = out.replace("ㄊㄚ1/ㄐ要4", "ㄊㄚ1/ㄐ要1").replace("ㄏ穵4ㄏ穵5", "ㄏ穵4ㄏ穵4").replace("ㄐㄝ4ㄕㄠ5", "ㄐㄝ4ㄕㄠ4")
+        return out.replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5")
 
-    def say(self, text, tone=None):
+    def say(self, text, tone=None, key=""):
         """The samples of one text. tone: the written tone of a one-syllable word, to pick the clearest take."""
         import numpy as np
         from pitch import RATE as LOW, fits, pitch
         body = text.rstrip("。！？!?.")
         if len(body) > SHORT:
-            return self.voice.create(self.sounds(text), voice=VOICE, speed=SPEED, is_phonemes=True)[0]
-        one = self.sounds(body).rstrip(".")
+            return self.voice.create(self.sounds(text, key), voice=VOICE, speed=SPEED, is_phonemes=True)[0]
+        one = self.sounds(body, key).rstrip(".")
         line = ", ".join(one if n is None else self.sounds(n).rstrip(".") for n in AMONG) + "."
         x, _, times = self.voice.create_timed(line, voice=VOICE, speed=SPEED * .9, is_phonemes=True)
         commas = [t for t in times if t.phoneme in ",."]
@@ -112,7 +133,7 @@ def make(speaker, key, text, tone=None):
     import soundfile
     with tempfile.TemporaryDirectory() as tmp:
         raw = f"{tmp}/raw.wav"
-        soundfile.write(raw, speaker.say(text, tone), RATE)
+        soundfile.write(raw, speaker.say(text, tone, key), RATE)
         for name, extra in ((key, ""), (key + "_slow", f",atempo={SLOW}")):
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-map_metadata", "-1", "-af", CLEAN + extra,
                             "-ac", "1", "-ar", str(RATE), "-b:a", "40k", str(OUT / f"{name}.mp3")], check=True)
@@ -130,7 +151,7 @@ def main(args):
     OUT.mkdir(parents=True, exist_ok=True)
     start, failed = time.time(), 0
     speaker = Speaker() if jobs else None
-    written = {w["id"]: w for w in words_by_hanzi().values()}
+    written = words_by_id()
     for key, text in jobs.items():
         try:
             pinyin = written[key]["pinyin"] if key in written else ""
@@ -139,7 +160,7 @@ def main(args):
             failed += 1
             print(f"FAILED\t{key}\t{text}\t{e}")
         if key in written:  # a character with two readings must be said as the list writes it
-            said = re.sub(r"[^1-4]", "", speaker.sounds(text))
+            said = re.sub(r"[^1-4]", "", speaker.sounds(text, key))
             if said != tones(written[key]["pinyin"]):
                 print(f"READING\t{key}\t{text}\twritten {written[key]['pinyin']}\tsaid with tones {said}")
     print(f"made {len(jobs) - failed} of {len(jobs)} clips in {time.time() - start:.0f} s")

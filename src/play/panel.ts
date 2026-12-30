@@ -35,7 +35,7 @@ const whole = (zh: string): string => {
 const parted = (zh: string): string => (zh.match(/“?[^，。！？：…“]+[，。！？：…”]*/gu) ?? []).map(p => `<span style="white-space:nowrap">${rich(p)}</span>`).join('<wbr>');
 /** A Chinese text with as much help as the player still needs. */
 function shown(zh: string): { html: string; hidden: boolean } {
-  const a = about(zh), h = help(zh);
+  const a = about(zh, step().ids?.[zh]), h = help(zh);
   if (!a) return { html: `<div class="line" style="text-wrap:balance">${step().clauses ? parted(zh) : whole(zh)}</div>`, hidden: false };
   return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line" style="text-wrap:balance">${step().clauses ? parted(zh) : whole(zh)}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
 }
@@ -92,7 +92,7 @@ export function paintPanel(): void {
   if (deaf()) list.push({ text: V('Bật tiếng', 'Sound on'), key: 'M', press: toggleSound, hot: true });
   if (near && !cont) { const o = near; list.push({ text: o.button ?? V('Chọn cái này', 'Choose this'), key: 'Enter', press: () => choose(o), hot: true }); }
   const hear = s.film ? undefined : q.done ? q.reveal : s.hear || s.talk ? s.line : q.note?.word;
-  if (hear) list.push({ text: V('Nghe lại', 'Hear again'), key: 'Space', press: () => say(hear) }, { text: V('Nghe chậm', 'Slowly'), key: 'F', press: () => say(hear, true) });
+  if (hear) list.push({ text: V('Nghe lại', 'Hear again'), key: 'Space', press: () => say(hear, false, s.ids?.[hear]) }, { text: V('Nghe chậm', 'Slowly'), key: 'F', press: () => say(hear, true, s.ids?.[hear]) });
   if (parts?.hidden) list.push({ text: V('Xem nghĩa', 'Show help'), key: 'V', press: peek });
   if (q.pad && !q.done && !s.once && !inkShows(q.pad) && !(s.bitten && !q.miss)) list.push({ text: V('Vẽ giúp một nét', 'Draw one for me'), key: 'H', press: drawOne });
   list.push(...s.buttons?.() ?? []);

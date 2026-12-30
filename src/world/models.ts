@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'attendant';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -192,6 +192,19 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     }
     M(b, box(.24, .18, .06), C.verm, 0, 1.06, .31, -.1); // little red school ribbon
     M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm);
+    return g;
+  } },
+  /** The railway attendant (Stage 30): navy coat with brass buttons, peaked station cap, and gold collar badge. */
+  attendant: { size: 1, make() {
+    const { g, b, h } = person({ id: 'attendant', wide: .34, shape: slim, coat: 0x263f66, legs: 0x1d2d4a, cuff: C.gold, skin: 0xf2c89c, belt: [C.gold, .29, .84], mood: -.06 });
+    M(h, ball(.35, 22), 0x2c2028, 0, .34, -.07);
+    M(h, tube(.34, .32, .18, 22), 0x263f66, 0, .66, -.02);
+    M(h, ring(.33, .03, 22), C.gold, 0, .59, -.02, Math.PI / 2);
+    M(h, box(.54, .05, .3), C.ink, 0, .57, .34, .18);
+    M(h, ball(.055, 8), C.gold, 0, .68, .31);
+    for (const s of [-1, 1]) for (const y of [.72, .9, 1.06]) M(b, ball(.032, 8), C.gold, s * .11, y, y > 1 ? .29 : .3);
+    M(b, box(.18, .12, .04), C.gold, -.16, 1.04, .31);
+    M(h, wire('smile3', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm);
     return g;
   } },
 };

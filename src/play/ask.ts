@@ -30,7 +30,7 @@ const short = (c: string): boolean => HZ[c].s.length <= tune.write_max_strokes;
 const writable = (w: Word): boolean => hanziOf(w.hanzi).every(c => HZ[c] && short(c));
 
 /** One syllable with a tone of its own and a recording: it can be flown. */
-const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyin).length === 1 && recorded(w.hanzi);
+const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyin).length === 1 && recorded(w.hanzi, w.id);
 
 /** Words of Stages 9 to 11 that are met by ear and eye only, so far: nobody showed the player how to write all of them. */
 const UNWRITTEN = ['牛奶', '苹果', '水果', '喜欢', '面条儿', '一点儿', '孩子', '小朋友', '认识', '高兴', '没关系', '不客气'];
@@ -39,7 +39,7 @@ export function kindsFor(id: string, poolSize: number): KindId[] {
   const w = word(id), out: KindId[] = [], written = !UNWRITTEN.includes(w.hanzi);
   if (poolSize >= 3) out.push('T5');
   if (poolSize >= 3 && single(w)) out.push('T4');
-  if (recorded(w.hanzi)) out.push('T9');
+  if (recorded(w.hanzi, w.id)) out.push('T9');
   if (flies(w)) out.push('T2');
   if (SPLIT[w.hanzi]) out.push('T3');
   if (!written) return out;
@@ -65,7 +65,7 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
   const row = (side: number, near = 0): { x: number; z: number } => ({ x: at.x - uz * side - ux * near, z: at.z + ux * side - uz * near });
   const stand = (i: number, side: number, text: Parameters<typeof putBoard>[1]): void => { const p = row(side); putBoard(i, text, p.x, p.z, at.px, at.pz, LIFT); };
   const go = (side: number, o: Partial<Target>): Target => ({ ...row(side, .9), reach: 1.1, y: 4.3, ...o });
-  const all = { ...base, kind: qn.kind, words: [w.hanzi], line: w.hanzi, at: () => at };
+  const all = { ...base, kind: qn.kind, words: [w.hanzi], ids: { [w.hanzi]: w.id }, line: w.hanzi, at: () => at };
   const prop = qn.kind === 'T13';
   /** Wukong steps to the right, so the question is in plain sight. */
   const stepAside = (): void => { const p = row(2.9, .6); Object.assign(me, { x: p.x, z: p.z, r: Math.atan2(at.x - p.x, at.z - p.z) }); };

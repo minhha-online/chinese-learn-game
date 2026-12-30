@@ -381,6 +381,27 @@ export const PICTURES: Record<string, Picture> = {
   姓: P('<circle cx="30" cy="18" r="10"/><path d="M30 28L12 66H48ZM22 66V90M38 66V90M74 24V88M58 40H90M62 62H86M54 88H94"/>', '女 người mẹ + 生 sinh ra: HỌ của mình.', '女 a woman + 生 to be born: the SURNAME you are born with.'),
   姓名: W('<path d="M6 26H94V80H6ZM20 42H40V64H20ZM50 42H60V64H50ZM70 42H82V64H70Z"/>', '姓 họ + 名 tên, họ đứng trước: HỌ VÀ TÊN.', '姓 surname + 名 given name, surname first: your FULL NAME.'),
   介绍: W('<circle cx="16" cy="34" r="9"/><circle cx="84" cy="34" r="9"/><circle cx="50" cy="20" r="10"/><path d="M50 30V62L38 90M50 62L62 90M50 40L28 52M50 40L72 52M16 43V86M84 43V86"/>', '介 có người 人 đứng ở giữa + 绍 nối lại: GIỚI THIỆU hai bên với nhau.', '介 a person 人 in between + 绍 to join: to INTRODUCE one to the other.'),
+  /* Stage 30, Yesterday's train */
+  出发: W('<path d="M18 76V36H82V76M50 16V76M28 54H72M64 38L84 54L64 70"/>', '出 đi ra + 发 gửi đi, rời bến: XUẤT PHÁT.', '出 out + 发 to send forth: to SET OFF, to depart.'),
+  高铁: W('<path d="M10 66H90M14 54L30 28H80V54ZM22 38H44M52 38H72M24 60A6 6 0 1 0 36 60M62 60A6 6 0 1 0 74 60"/>', '高 cao (tốc độ cao) + 铁 sắt (đường sắt): TÀU CAO TỐC.', '高 high + 铁 iron/rail: HIGH-SPEED TRAIN.'),
+  晚点: W('<circle cx="48" cy="52" r="34"/><path d="M48 52V28M48 52L68 62M72 22L88 38M88 22L72 38"/>', '晚 muộn + 点 giờ trên đồng hồ: TRỄ GIỜ.', '晚 late + 点 clock hour: DELAYED.'),
+  起飞: W('<path d="M12 72L86 24M52 34L86 24L72 56M14 84H86"/>', '起 nhấc lên + 飞 bay: CẤT CÁNH.', '起 to rise + 飞 to fly: to TAKE OFF.'),
+  检票: W('<path d="M12 28H88V72H12ZM30 28V72M50 48L60 58L78 38"/>', '检 kiểm + 票 vé: SOÁT VÉ.', '检 to inspect + 票 ticket: to CHECK TICKETS.'),
+  护照: W('<path d="M22 14H78V86H22ZM32 14V86"/><circle cx="55" cy="48" r="14"/><path d="M41 48H69M55 34V62"/>', '护 bảo vệ + 照 giấy chứng nhận: HỘ CHIẾU.', '护 to protect + 照 licence/photo: PASSPORT.'),
+  检查: W('<circle cx="42" cy="42" r="24"/><path d="M59 59L86 86M32 42L40 50L54 34"/>', '检 xem xét + 查 tra cứu: KIỂM TRA.', '检 to examine + 查 to look into: to CHECK, to inspect.'),
+  必须: W('<path d="M50 14V60"/><circle cx="50" cy="78" r="6"/>', '必 chắc chắn + 须 cần phải: BẮT BUỘC, nhất định phải.', '必 certainly + 须 must: MUST, have to.'),
+  hsk3_0087: P('<path d="M14 52H72M54 32L76 52L54 72M24 22V82"/>', 'ở đây đọc là děi: PHẢI làm ngay! Khác với de (trợ từ) và dé (đạt được).', 'here read děi: MUST, have to! Distinct from de (particle) and dé (obtain).', false),
+  迟到: W('<circle cx="38" cy="54" r="28"/><path d="M38 54V36M38 54L52 62M68 24L88 44M88 24L68 44"/>', '迟 chậm + 到 tới nơi: ĐẾN MUỘN.', '迟 slow/late + 到 arrive: to BE LATE.'),
+  刻: P('<circle cx="50" cy="50" r="36"/><path d="M50 50V14A36 36 0 0 1 86 50Z"/>', 'nét dao 刂 khắc vạch trên đồng hồ nước: một KHẮC (15 phút).', 'a knife 刂 marking a water clock: one QUARTER (15 minutes).', false),
+  差: P('<circle cx="50" cy="50" r="36"/><path d="M50 50V14M50 50L34 26"/>', 'khoảng còn THIẾU trước giờ chẵn: 差五分九点 là chín giờ kém năm.', 'the gap SHORT of the hour: 差五分九点 is five to nine.', false),
+  才: P('<path d="M12 50H72M54 28L76 50L54 72M82 20V80"/>', 'mốc thời gian tới rồi mới xảy ra: MÃI MỚI.', 'only once the mark is reached: ONLY THEN, not until.', false),
+  急: P('<path d="M50 10Q70 30 62 50Q56 64 50 70Q44 64 38 50Q30 30 50 10ZM24 80H76"/><circle cx="50" cy="84" r="4"/>', 'phía dưới là trái tim 心 bị giục: GẤP, VỘI.', 'a hurried heart 心 underneath: URGENT, anxious.', false),
+  着急: W('<path d="M50 86L24 60A15 15 0 0 1 50 40A15 15 0 0 1 76 60ZM50 12V30M30 22L40 34M70 22L60 34"/>', '着 chạm, dính + 急 gấp: lòng nóng như lửa, SỐT RUỘT.', '着 gripped by + 急 urgency: WORRIED, anxious.'),
+  马上: W('<path d="M10 66H78M58 46L82 66L58 86M18 44Q40 16 66 36"/>', 'nhanh như nhảy lên lưng ngựa 马: NGAY LẬP TỨC.', 'as fast as jumping on a horse 马: IMMEDIATELY, right away.'),
+  半天: W('<circle cx="50" cy="50" r="36"/><path d="M50 14A36 36 0 0 1 50 86Z"/>', '半 một nửa + 天 ngày: nửa ngày, ý nói ĐỢI RẤT LÂU.', '半 half + 天 day: half a day, a LONG TIME.'),
+  相机: W('<path d="M12 30H88V80H12ZM34 30L42 18H58L66 30"/><circle cx="50" cy="55" r="16"/>', '相 hình dáng + 机 máy móc: MÁY ẢNH.', '相 appearance + 机 machine: CAMERA.'),
+  照片: W('<path d="M16 18H84V82H16ZM24 68L42 46L56 62L66 50L78 68Z"/><circle cx="38" cy="36" r="6"/>', '照 chiếu/ảnh + 片 mảnh/tấm: TẤM ẢNH.', '照 image + 片 flat sheet: PHOTOGRAPH.'),
+  拍照: W('<path d="M12 34H88V82H12ZM34 34L42 22H58L66 34M22 14L32 22M78 14L68 22M50 8V18"/><circle cx="50" cy="58" r="15"/>', '拍 bấm, vỗ + 照 ảnh: CHỤP ẢNH.', '拍 to snap/press + 照 photo: to TAKE A PHOTO.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -399,6 +420,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
+  /* Stage 30: 佥 of 检 (木 is shared); 灬 fire dots of 照; 目 of 着 */ 检: [4, 5, 6, 7, 8, 9, 10], 照: [9, 10, 11, 12], 着: [6, 7, 8, 9, 10],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
@@ -406,19 +428,19 @@ const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
 /** Meanings too long for a full card. */
 const SHORT: Record<string, Both> = { 了: V('', 'done'), 吗: V('', '...?') };
 /** The words won, and how far each one has come: the card at the end of a stage. */
-export function wonCard(words: readonly string[], o: { clean: number; asked: number }): string {
+export function wonCard(words: readonly string[], o: { clean: number; asked: number }, ids?: Record<string, string>): string {
   const many = words.length > 8 || words.length > 6 && save.lang === 'vi' && words.some(hanVietOf); // a line more on each card
   const one = (w: string): string => {
-    const e = book.get(w), r = save.words[e.id], hv = hanVietOf(w), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
+    const e = ids?.[w] ? book.byId.get(ids[w])! : book.get(w), r = save.words[e.id], hv = hanVietOf(w), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
     return `<div class="card"><b${!many && w.length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${drawn(w)}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
   };
   return `<h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${many ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
 }
 
 /** New words, each with the picture that turns into its (first) character. by: another character to show for a word. */
-export function pictureCard(words: readonly string[], by: Record<string, string> = {}): string {
+export function pictureCard(words: readonly string[], by: Record<string, string> = {}, ids?: Record<string, string>): string {
   const one = (w: string): string => {
-    const e = book.get(w), ch = by[w] ?? (PICTURES[w] ? w : [...w][0]), p = PICTURES[ch], hv = hanVietOf(w);
+    const id = ids?.[w], e = id ? book.byId.get(id)! : book.get(w), ch = by[w] ?? (PICTURES[w] ? w : [...w][0]), p = (id && PICTURES[id]) || PICTURES[ch], hv = hanVietOf(w);
     return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:${ch.length > 2 ? 28 : 42}px">${[...ch].map(svg).join('')}</b>` : svg(ch)}</div><span class="p">${e.pinyin}</span><span class="m">${words.length > 3 ? few(T(e.meaning)) : T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${drawn(p.text)}</span></div>`;
   };
   return `<h2>${T(V('Bạn có thấy hình trong chữ không?', 'Can you see the picture inside?'))}</h2><div class="grid pics">${words.map(one).join('')}</div>`;
