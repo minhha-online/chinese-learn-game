@@ -108,3 +108,4 @@ The student's last homework asks who is missing from a picture of everybody. The
 - **Entry and exit** `l3s40a_intro` is not linked yet: Stage 39's last step must lead to it. `l3s40c_end` has no `next`: Stage 41 links it.
 - **Look-alike words** `tests/unit/holds.test.ts` allows 8 for one word, as Stage 34 does, because 学生 now also stands beside 男生 and 女生.
 - **Base** The branch holds Stage 29's branch, for the loading of the HSK 3 lists.
+- **Checked** The build, 151 unit tests, all of its own browser tests and the story test pass on the branch. Pictures: `production/qa/evidence/stage-40-session-1/`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone.

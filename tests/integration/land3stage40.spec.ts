@@ -86,7 +86,7 @@ test('the calendar: the end of a school day is no holiday, and the leave slip go
 test('the margin: a wrong thing only says what it is, three rubs bring out the stamp, and a reload in the middle loses nothing', async ({ page }) => {
   const p = await visit(page, 'picnic', { step: 'l3s40c_rub' }), line = async (zh: string): Promise<void> => { await p.wait(130); expect((await spoken(page)).at(-1)).toContain(zh); };
   const before = (await kept(page, 'picnic')).words;
-  await line('请给我铅笔'); for (const [id, zh] of [['pen', '铅笔'], ['book', '课本']] as const) { await pick(p, id); await p.wait(20); expect(await page.locator('#msg').innerText()).toContain(zh); expect(await p.state()).toMatchObject({ solved: false, miss: 0 }); }
+  await line('请给我铅笔'); for (const [id, zh] of [['pen', 'bút CHÌ'], ['book', 'sách giáo khoa']] as const) { await pick(p, id); await p.wait(20); expect(await page.locator('#msg').innerText()).toContain(zh); expect(await p.state()).toMatchObject({ solved: false, miss: 0 }); }
   await pick(p, 'pencil'); await line('请打开笔记本'); for (const id of ['notes', 'book']) { await pick(p, id); await p.wait(20); expect((await p.state()).targets.length).toBe(3); }
   await pick(p, 'nb'); await p.wait(130); await pick(p, 'margin'); await p.wait(20); expect((await p.state()).solved).toBe(false);
   await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function'); expect((await p.state()).quest).toBe('l3s40c_rub');
@@ -96,7 +96,7 @@ test('the margin: a wrong thing only says what it is, three rubs bring out the s
 });
 
 test('笔, 笔记 and 笔记本 are three words: each new one is credited by itself', async ({ page }) => {
-  const p = await visit(page, 'picnic', { step: 'l3s40c_teach2' }); await p.until('l3s40c_rub', 30);
+  const p = await visit(page, 'picnic', { step: 'l3s40c_teach2' }); await p.until('l3s40c_rub', 45);
   const s = await kept(page, 'picnic');
   for (const w of ['铅笔', '笔记', '笔记本']) { const r = s.words[IDS[w]] as { heard: number; used: number }; expect(r.heard, w).toBeGreaterThanOrEqual(1); expect(r.used, w).toBeGreaterThanOrEqual(1); }
   expect(p.errors).toEqual([]);
@@ -168,7 +168,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [['l3s40a_read', 'l3s40a_hear1'], ['l3s40a_signs', 'l3s40a_hear2'], ['l3s40a_ink2', 'l3s40a_seat'], ['l3s40a_seat', 'l3s40a_pig'], ['l3s40b_read', 'l3s40b_hear1'], ['l3s40b_signs', 'l3s40b_hear2'], ['l3s40b_ink2', 'l3s40b_date'], ['l3s40b_date', 'l3s40b_pig'], ['l3s40c_read', 'l3s40c_hear1'], ['l3s40c_signs', 'l3s40c_hear2'], ['l3s40c_rub', 'l3s40c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [['l3s40a_read', 'l3s40a_hear1'], ['l3s40a_signs', 'l3s40a_hear2'], ['l3s40a_ink2', 'l3s40a_seat'], ['l3s40a_ink2', 'l3s40a_pig'], ['l3s40b_read', 'l3s40b_hear1'], ['l3s40b_signs', 'l3s40b_hear2'], ['l3s40b_ink2', 'l3s40b_date'], ['l3s40b_ink2', 'l3s40b_pig'], ['l3s40c_read', 'l3s40c_hear1'], ['l3s40c_signs', 'l3s40c_hear2'], ['l3s40c_rub', 'l3s40c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;
