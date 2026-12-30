@@ -106,6 +106,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 28 is built and tested on its branch, with 68 new voice clips and a ticket book that counts the 198 words of Land 2, and waits to connect after Stage 27.
 - 2026-12-30, Claude: Stage 26 is built and tested on its branch, with 95 new voice clips, and waits to connect after Stage 25.
 - 2026-12-30, Claude: claimed Stage 37.
 - 2026-12-30, Claude: claimed Stage 36.
@@ -115,4 +116,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 32.
 - 2026-12-30, Claude: claimed Stage 31.
 - 2026-12-30, Antigravity: claimed Stage 30.
-- 2026-12-30, Claude: Stage 27 is built and tested on its branch, and waits to connect after Stage 26.
