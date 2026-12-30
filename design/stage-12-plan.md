@@ -51,7 +51,7 @@ The story, the goal and the ending are the same for everybody. Speaking is never
 | 你真漂亮！ | read |
 | The tailor sews its name into the collar. 这是什么字？ | story |
 
-It ends with the Word-Eater, who has eaten thousands of characters and cannot read one, looking at the only window in the lane that is still lit: Stage 13, The night school.
+It ends with the Word-Eater, who has eaten thousands of characters and cannot read one, listening at a lighted window where children read aloud: Stage 13, The night school.
 
 ## Support
 
@@ -71,3 +71,23 @@ As in Stages 9 to 11 (`src/game/skill.ts`), fitted anew at the start of each cha
 - 新 was easier to test than its opposite, which is not in HSK 1: the signs say 新衣服 and 不新.
 - Step prefixes in use now: also sa, sb, sc. Lines begin with `cs_`.
 
+- The shop is one more scenery of the same meadow place (`src/world/shop.ts`). The coat in its window can be switched off (`scenery.robe`), as it leaves the window near the end.
+- The kind of test is still T10, but the panel calls it by what happens (lead the way, fetch it, listen for the price): the shop is not dark.
+- The first screen of the trial has a button to go straight to Stage 12.
+
+## Found while testing
+
+- With three answer boards in a row, somebody at x ±3.3 stood in front of the outer two, and on a phone there is no room beside them. The Word-Eater now sits in front, low enough to stay under the writing (x -2.35, z 2.6).
+- Clothes on both sides hid the one who points at them. They hang further apart, and who points stands a little in front.
+- "The coat right beside you" hung no nearer to the player than the one "far away".
+- The voice tool read 哪些 as něixiē. The word list writes nǎxiē, so `make_voice.py` now says it that way, as it already did for 哪个.
+- `near()` cuts off whoever stands at the side on a phone: the close scenes with two or three people use `close()` in `src/stages/shop.ts`.
+- Text again spoke of things that were not in the picture: a sign in the corner, money on the table, the only lit window.
+- The tailor's glasses hung under her nose and looked like a moustache.
+- `torn` (words torn between two rows) moved from the test of Stage 11 to `tests/integration/meadow.ts`, so that every stage can use it.
+
+## Not checked
+
+- The voice clips were compared with the written tones by a tool, not listened to by a person. The same goes for the feel on a real phone.
+- The 18 new Hán Việt readings and the Vietnamese lines were not read by a second person.
+- With a person: how long and how hard a chapter is, and whether 这件不卖 moves anybody.

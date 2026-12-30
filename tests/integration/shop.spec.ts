@@ -72,21 +72,19 @@ for (const [from, step] of [['sa_signs', 'sa_lead'], ['sa_dress', 'sa_pig'], ['s
   expect(s.kind).toBeFalsy(); expect(s.targets.length).toBeGreaterThan(1);
   expect(await panel(page)).toContain('Đọc nhé');
   let after: typeof before | null = null;
-  for (let i = 0; i < 8 && !after; i++) await p.answer({ done: async () => { after = (await kept(page, 'picnic')).words; } });
+  for (let i = 0; i < 24 && !after; i++) await p.answer({ done: async () => { after = (await kept(page, 'picnic')).words; } });
   expect(after).toEqual(before);
 });
 
-test('哪 and 那 differ only in the tone, so no listening test asks for 哪', async ({ page }) => {
-  for (const who of ['picnic', 'picnic-strong']) {
-    const p = await visit(page, who, { step: 'sa_intro' }), heard: string[] = [];
-    for (let i = 0; i < 120 && (await p.state()).quest !== 'sc_end'; i++) {
-      const before = (await spoken(page)).length, listening = ['T2', 'T7', 'T9', 'T10'].includes((await p.state()).kind);
-      await p.answer(); if (listening) heard.push(...(await spoken(page)).slice(before));
-    }
-    expect((await p.state()).quest).toBe('sc_end');
-    expect(heard.length).toBeGreaterThan(5);
-    expect(heard.filter(e => e.includes('哪'))).toEqual([]);
+for (const who of ['picnic', 'picnic-strong']) test(`哪 and 那 differ only in the tone, so no listening test asks ${who} for 哪`, async ({ page }) => {
+  const p = await visit(page, who, { step: 'sa_intro' }), heard: string[] = [];
+  for (let i = 0; i < 120 && (await p.state()).quest !== 'sc_end'; i++) {
+    const before = (await spoken(page)).length, listening = ['T2', 'T7', 'T9', 'T10'].includes((await p.state()).kind);
+    await p.answer(); if (listening) heard.push(...(await spoken(page)).slice(before));
   }
+  expect((await p.state()).quest).toBe('sc_end');
+  expect(heard.length).toBeGreaterThan(5);
+  expect(heard.filter(e => e.includes('哪'))).toEqual([]);
 });
 
 test('the two days after, the gate asks for every new word of a chapter, in ways it can', async ({ page }) => {

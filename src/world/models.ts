@@ -136,7 +136,7 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   /** The tailor (Stage 12): grey hair, a tape around her neck, and pins on her sleeve. */
   tailor: { size: .96, make() {
     const { g, b, h } = person({ id: 'tailor', long: 1, wide: .31, shape: gown, coat: cloth('tailor', '#3f6a58', '#cfe6d2', 'petal', 5, 3), legs: C.cream, cuff: 0xcfe6d2, sleeve: 0x3f6a58, skin: 0xf3cda6, belt: [C.wood, .29, .86], mood: .08 });
-    M(h, ball(.37, 22), 0xc9c6d2, 0, .37, -.08); M(h, ball(.18, 16), 0xc9c6d2, 0, .76, -.12); M(h, tube(.02, .02, .5, 6), C.gold, 0, .78, -.1, 0, 0, 1.2); for (const s of [-1, 1]) { M(h, ring(.1, .014, 18), C.gold, s * .13, .23, .34); M(b, box(.07, .62, .03), 0xffe08a, s * .14, .78, .3, -.12); }
+    M(h, ball(.37, 22), 0xc9c6d2, 0, .37, -.08); M(h, ball(.18, 16), 0xc9c6d2, 0, .76, -.12); M(h, tube(.02, .02, .5, 6), C.gold, 0, .78, -.1, 0, 0, 1.2); for (const s of [-1, 1]) { M(h, ring(.1, .013, 18), C.gold, s * .13, .33, .355); M(b, box(.07, .62, .03), 0xffe08a, s * .14, .78, .3, -.12); }
     M(b, ring(.17, .035, 18), 0xffe08a, 0, 1.12, .02, Math.PI / 2 - .3); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   mei: { size: .58, make() {

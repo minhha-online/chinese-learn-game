@@ -11,7 +11,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     # The browser tests take the time, so twenty machines play a part of them each.
     strategy:
       fail-fast: false

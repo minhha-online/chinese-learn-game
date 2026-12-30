@@ -62,7 +62,7 @@ export const WEAR: Record<Wear, () => THREE.Group> = {
   new() { const g = new THREE.Group(); band(g, .62, .57, .9, RED); hem(g, .62, .57, C.gold, .05); hem(g, .62, .9, C.gold, .045); sleeves(g, RED, C.gold); buttons(g, C.gold); for (const [a, y] of [[.5, .36], [-.55, .3], [1.2, .28], [-1.25, .38], [2.6, .34], [-2.7, .3]]) M(g, ball(.05, 8), mat(0xffe08a, { glow: .6 }), Math.sin(a) * .67, y, Math.cos(a) * .6, 0, 0, 0, [1, 1, .6]); return g; },
 };
 
-/** The room: wooden floor, rolls of cloth on the shelves, and a window at the back. userData.robe is the coat in that window. */
+/** The room: wooden floor, rolls of cloth on the shelves, and a window at the back. userData.robe is the coat in that window, with its price tag. */
 export function shop(): THREE.Group {
   const root = new THREE.Group(), map = canvasTex(1024, 1024, c => { for (let i = 0; i < 26; i++) { c.fillStyle = ['#b98256', '#c18b5e', '#b07a4e', '#c79266'][i * 7 % 4]; c.fillRect(0, i * 40, 1024, 40); c.fillStyle = 'rgba(70,35,20,.45)'; c.fillRect(0, i * 40, 1024, 3); for (let k = 0; k < 4; k++) c.fillRect((i * 173 + k * 290) % 1024, i * 40, 4, 40); } });
   M(root, geo('fairground', () => new THREE.PlaneGeometry(40, 40)), mat(0xffffff, { k: 'shopfloor', map }), 0, 0, 0, -Math.PI / 2).castShadow = false;
@@ -74,6 +74,7 @@ export function shop(): THREE.Group {
   M(root, geo('nightpane', () => new THREE.PlaneGeometry(5.6, 4.6)), mat(0x26305e, { glow: .45 }), 0, 3.2, -9.7); M(root, ball(.42, 18), mat(0xfff3c8, { glow: .9 }), 1.7, 4.5, -9.66, 0, 0, 0, [1, 1, .1]);
   for (const [x, w, h, y] of [[-2.75, .22, 4.8, 3.2], [2.75, .22, 4.8, 3.2], [0, 5.7, .22, 5.5], [0, 5.7, .22, .92]]) M(root, box(w, h, .4), C.wood, x, y, -9.45);
   for (const z of [-7, -1.5, 4]) M(root, box(22.6, .4, .4), C.dark, 0, 8.4, z);
+  M(root, box(23, .2, 21), 0x5a3a2c, 0, 8.75, .5).castShadow = false; // the ceiling, which must not darken the room
   // Shelves with rolls of cloth on both sides of the window.
   const rolls: Record<number, number[][]> = {}, cols = [RED, BLUE, GREEN, C.gold, ROSE, 0x7a5aa8, 0xf3e7cf];
   for (const s of [-1, 1]) { for (const x of [3.6, 7, 10.4]) M(root, box(.14, 4.6, .9), C.wood, s * x, 2.3, -8.9); for (const [r, y] of [[0, .55], [1, 1.75], [2, 2.95], [3, 4.15]]) { M(root, box(6.9, .12, .95), 0xa5673a, s * 7, y, -8.9); for (let i = 0; i < 14; i++) if ((i * 5 + r * 3) % 11) (rolls[cols[(i * 3 + r * 2 + (s > 0 ? 1 : 0)) % 7]] ??= []).push([s * (3.95 + i * .47), y + .56, -8.8, 1]); } }
@@ -83,6 +84,6 @@ export function shop(): THREE.Group {
   M(root, geo('mirror', () => new THREE.CircleGeometry(1, 34)), mat(0xd6e8f2, { glow: .3 }), 9.2, 2.2, -5.2, 0, -.9, 0, [.85, 1.35, 1]); M(root, ring(1, .09, 34), C.gold, 9.2, 2.2, -5.2, 0, -.9, 0, [.87, 1.37, 1]); M(root, box(.9, .9, .3), C.dark, 9.3, .45, -5.3, 0, -.9);
   M(root, tube(.05, .05, 2.2, 8), C.dark, 5.9, 1.1, -7.4); M(root, ball(.3, 16), 0xe9d7b8, 5.9, 2.1, -7.4, 0, 0, 0, [1, 1.3, .8]); M(root, tube(.3, .46, .7, 16), 0xe9d7b8, 5.9, 1.5, -7.4, 0, 0, 0, [1, 1, .8]); // where the tree of the meadow stands
   for (const [x, z] of [[-6.4, -6.8], [-3.4, -6.8], [3.4, -6.8], [6.4, -6.8], [-9.6, 0], [9.6, 0]]) { M(root, tube(.015, .015, 3.2, 5), C.dark, x, 6.7, z); lanternOn(root, x, 5, z); }
-  const inWindow = new THREE.Group(); M(inWindow, tube(1.1, 1.2, .5, 26), C.wood, 0, .25, 0); M(inWindow, ring(1.1, .05, 30), C.gold, 0, .5, 0, Math.PI / 2); M(inWindow, tube(.04, .04, 1.9, 8), C.dark, 0, 1.4, 0); robe(inWindow, .85);
+  const inWindow = new THREE.Group(); M(inWindow, tube(1.1, 1.2, .5, 26), C.wood, 0, .25, 0); M(inWindow, ring(1.1, .05, 30), C.gold, 0, .5, 0, Math.PI / 2); M(inWindow, tube(.04, .04, 1.9, 8), C.dark, 0, 1.4, 0); robe(inWindow, .85); M(inWindow, box(.34, .22, .03), 0xfffdf4, .62, 1.12, .42, 0, .2, -.2); M(inWindow, tube(.008, .008, .3, 4), C.ink, .56, 1.36, .4, 0, 0, .25);
   bake(root); bake(inWindow); inWindow.userData.live = true; inWindow.position.set(0, 0, -7.6); inWindow.scale.setScalar(1.25); root.add(inWindow); root.userData.robe = inWindow; return root;
 }
