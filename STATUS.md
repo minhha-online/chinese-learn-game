@@ -9,8 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Built and connected after Stage 18. Waiting for `Test game` on `main` |
-| Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | Building and testing after Stage 19 |
+| Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | On branch `stage-20`; updating to `checkSight` and the game's own fonts, testing and connecting after Stage 19 |
 
 ## Stages
 
@@ -34,7 +33,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 16, The broken clock | on main | - | Not checked by a person: voice, Vietnamese, a real phone |
 | 17, The phone call home | on main | - | Not checked by a person: voice, Vietnamese and 13 Hán Việt readings, a real phone, and the step from Stage 16, which the person checks now that Stage 18 is finished |
 | 18, The lanterns return | on main | - | Not checked by a person: voice and song, Vietnamese and 9 Hán Việt readings, a real phone |
-| 19, The stop that ran away | doing | - | See "Going on now" |
+| 19, The stop that ran away | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 20, A door with two outsides | doing | - | See "Going on now" |
 | 21, The hotel in the luggage rack | todo | - | [Plan](design/stage-21-plan.md) ready. Build and test after Stage 20 |
 | 22, The pupil too big for the photograph | todo | - | [Plan](design/stage-22-plan.md) ready. Build and test after Stage 21 |
@@ -57,14 +56,15 @@ What is done, what is going on and what is left. Every AI reads this page first 
 ## Waiting for the person
 
 - The person plays when every stage is done (their word, 2026-12-30). Until then, don't wait for them to play or approve: go on with the next stage.
-- Play Stages 1 to 18, and say which are approved.
-- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 18.
+- Play Stages 1 to 19, and say which are approved.
+- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 19.
 - Have a native speaker listen to the recorded voice.
 
 ## Latest
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Antigravity: Stage 19 is on `main`, every test passed there.
 - 2026-12-30, Claude: Stage 17 is on `main`, every test passed there.
 - 2026-12-30, Claude: Stage 14 is on `main`, every test passed there.
 - 2026-12-30, Claude: on `main`, every test passed: the game brings its own fonts (Noto Sans, Noto Serif), so text no longer hides people on some devices. New stages use `checkSight` (`AGENTS.md`).
@@ -74,4 +74,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 14 built, and put into the story between Stages 13 and 15.
 - 2026-12-30, Claude: Stage 18 built and connected to the story, between Stages 17 and 19. In every stage, a Chinese line no longer tears a word at the end of a row.
 - 2026-12-30, Antigravity: Stage 19 built and connected after Stage 17 (`hc_end -> ra_intro`), opening Land 2 / HSK 2 with 79 new Kokoro voice clips.
-- 2026-12-30, Claude: Stage 17 built and connected to the story after Stage 16.
