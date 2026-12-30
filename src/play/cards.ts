@@ -423,6 +423,26 @@ export const PICTURES: Record<string, Picture> = {
   地点: W('<path d="M50 78Q20 44 20 30Q22 6 50 6Q78 6 80 30Q80 44 50 78ZM22 92H78"/><circle cx="50" cy="30" r="10"/>', '地 đất + 点 điểm: ĐỊA ĐIỂM đã định sẵn.', '地 ground + 点 a point: a set PLACE, a venue.'),
   地方: W('<path d="M6 24L36 12L64 24L94 12V78L64 90L36 78L6 90ZM36 12V78M64 24V90"/>', '地 đất + 方 phương: NƠI, CHỖ. Đừng nhầm với “địa phương”!', '地 ground + 方 direction: a PLACE, any spot at all.'),
   奇怪: W('<path d="M28 34Q28 10 50 10Q74 10 74 32Q74 46 58 54Q50 58 50 70M12 20L20 30M88 20L80 30M8 56H20M80 56H92"/><circle cx="50" cy="86" r="5"/>', '奇 lạ + 怪 quái: KỲ LẠ!', '奇 odd + 怪 weird: STRANGE!'),
+  // Stage 31, North on the back.
+  地图: W('<path d="M6 24L36 12L64 24L94 12V78L64 90L36 78L6 90ZM36 12V78M64 24V90M14 50Q26 38 36 52T64 50T88 40"/>', '地 đất + 图 bức vẽ: BẢN ĐỒ. Hán Việt là “địa đồ”.', '地 ground + 图 a drawing: a MAP.'),
+  方向: W('<path d="M50 8V94M50 16H80L92 26L80 36H50M50 44H22L10 54L22 64H50"/>', '方 phía + 向 hướng về: PHƯƠNG HƯỚNG.', '方 a side + 向 toward: a DIRECTION.'),
+  向: P('<path d="M10 44L50 12L90 44V90H10ZM36 52H64V74H36ZM50 63H96M84 52L96 63L84 74"/>', 'ngôi nhà có cửa sổ 口 nhìn ra một phía: HƯỚNG VỀ.', 'a house whose window 口 looks out one way: TOWARD.'),
+  北: P('<circle cx="50" cy="50" r="42"/><path d="M50 86V16M34 34L50 14L66 34"/>', 'hai người quay lưng vào nhau, lưng về phía lạnh: BẮC.', 'two people back to back, away from the cold: NORTH.'),
+  南: P('<circle cx="50" cy="50" r="42"/><path d="M50 14V84M34 66L50 86L66 66"/>', 'đối diện với bắc: NAM, như trong 越南 Việt Nam.', 'across from north: SOUTH, as in 越南, Vietnam.'),
+  西: P('<circle cx="50" cy="50" r="42"/><path d="M86 50H16M34 34L14 50L34 66"/>', 'chim về tổ khi mặt trời lặn: TÂY.', 'a bird on its nest as the sun sets: WEST.'),
+  东北: W('<circle cx="50" cy="50" r="42"/><path d="M24 76L76 24M50 22H78V50"/>', '东 đông + 北 bắc: ĐÔNG BẮC.', '东 east + 北 north: NORTH-EAST. Chinese says east first.'),
+  东南: W('<circle cx="50" cy="50" r="42"/><path d="M24 24L76 76M50 78H78V50"/>', '东 đông + 南 nam: ĐÔNG NAM.', '东 east + 南 south: SOUTH-EAST.'),
+  西北: W('<circle cx="50" cy="50" r="42"/><path d="M76 76L24 24M22 50V22H50"/>', '西 tây + 北 bắc: TÂY BẮC.', '西 west + 北 north: NORTH-WEST.'),
+  西南: W('<circle cx="50" cy="50" r="42"/><path d="M76 24L24 76M22 50V78H50"/>', '西 tây + 南 nam: TÂY NAM.', '西 west + 南 south: SOUTH-WEST.'),
+  北方: W('<path d="M50 8V92M12 28L88 72M12 72L88 28M40 16L50 26L60 16M40 84L50 74L60 84"/>', '北 bắc + 方 vùng: MIỀN BẮC, nơi có tuyết.', '北 north + 方 region: the NORTH, where it snows.'),
+  南方: W('<path d="M52 92Q44 60 54 36M54 36Q34 14 12 30M54 36Q74 14 92 30M54 36Q30 34 20 54M54 36Q78 34 86 54M54 36Q52 18 60 8M30 92H78"/>', '南 nam + 方 vùng: MIỀN NAM, nơi có cây dừa.', '南 south + 方 region: the SOUTH, where palm trees grow.'),
+  东方: W('<path d="M6 70H94M26 70A24 24 0 0 1 74 70M50 32V16M22 44L12 34M78 44L88 34M14 86H40M58 86H86"/>', '东 đông + 方 vùng: PHƯƠNG ĐÔNG, nơi mặt trời mọc.', '东 east + 方 region: the EAST, where the sun comes up.'),
+  西方: W('<path d="M38 92L44 44H60L66 92ZM52 40L20 14M52 40L84 14M52 40L22 66M52 40L82 66"/>', '西 tây + 方 vùng: PHƯƠNG TÂY.', '西 west + 方 region: the WEST.'),
+  市: P('<path d="M50 6V20M10 20H90L82 40H18ZM18 40V90H82V40M34 90V58H66V90"/>', 'tấm khăn 巾 treo trước chợ: từ chợ thành THÀNH PHỐ. Hán Việt là “thị”.', 'a cloth 巾 hung out at the market: a market, and then a CITY.'),
+  城市: W('<path d="M8 92V46H30V92M30 92V16H56V92M56 92V34H76V92M76 92V58H94V92M4 92H96M38 30H48M38 46H48M38 62H48M64 48H70M64 64H70M16 60H22"/>', '城 tường thành + 市 chợ: THÀNH PHỐ.', '城 city walls + 市 market: a CITY.'),
+  附近: W('<path d="M6 50L26 30L46 50V88H6ZM54 50L74 30L94 50V88H54ZM22 88V68H32V88M70 88V68H80V88"/>', '附 kề bên + 近 gần: GẦN ĐÂY.', '附 close beside + 近 near: NEARBY.'),
+  到处: W('<circle cx="20" cy="22" r="8"/><circle cx="54" cy="16" r="8"/><circle cx="84" cy="28" r="8"/><circle cx="34" cy="54" r="8"/><circle cx="68" cy="58" r="8"/><circle cx="16" cy="82" r="8"/><circle cx="50" cy="86" r="8"/><circle cx="86" cy="84" r="8"/>', '到 tới + 处 chỗ: tới chỗ nào cũng có, KHẮP NƠI.', '到 to get to + 处 a spot: wherever you get to, EVERYWHERE.'),
+  中间: W('<path d="M12 12V88M88 12V88"/><circle cx="50" cy="34" r="12"/><path d="M50 46V68L38 88M50 68L62 88M34 54H66"/>', '中 giữa + 间 khoảng: Ở GIỮA.', '中 centre + 间 the space between: the MIDDLE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -443,6 +463,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 27: the sun 日 of 晴 and the moon 月 of 阴; 永 of 泳 and 云 of 运; the child under the flag of 游; the right side of 旅; 兆 of 跳; the two feet 舛 of 舞 */ 晴: [0, 1, 2, 3], 阴: [2, 3, 4, 5], 泳: [3, 4, 5, 6, 7], 运: [0, 1, 2, 3], 游: [7, 8, 9, 10, 11], 旅: [4, 5, 6, 7, 8, 9], 跳: [7, 8, 9, 10, 11, 12], 舞: [8, 9, 10, 11, 12, 13],
   /* Stage 29: the side that is not shared: 长 of 张, 氏 of 纸, 言 of 信, the hand 寸 of 封, 攵 of 收, 由 of 邮; bamboo 竹 of 箱; the stone 石 of 码; the cloth 巾 of 带; 子 of 李; the hand 扌 of 接; 可 of 奇; 圣 of 怪 */ 张: [3, 4, 5, 6], 纸: [3, 4, 5, 6], 信: [2, 3, 4, 5, 6, 7, 8], 封: [6, 7, 8], 收: [2, 3, 4, 5], 邮: [0, 1, 2, 3, 4], 箱: [0, 1, 2, 3, 4, 5], 码: [0, 1, 2, 3, 4], 带: [6, 7, 8], 李: [4, 5, 6], 接: [0, 1, 2], 奇: [3, 4, 5, 6, 7], 怪: [3, 4, 5, 6, 7],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
+  /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
