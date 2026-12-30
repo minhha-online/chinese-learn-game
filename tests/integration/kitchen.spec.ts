@@ -1,7 +1,8 @@
 // Stage 26, The first driver's kitchen (design/stage-26-plan.md), played in the single-file build.
 import { expect, test, type Page } from '@playwright/test';
 import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
-import { KEY } from './player';
+import { KEY, Player } from './player';
+import { record, saveOf } from './saves';
 
 test.setTimeout(240_000);
 const CHAPTERS: Chapter[] = [
@@ -177,3 +178,28 @@ checkSight([
   ['gb_intro', ['an', 'grandpa', 'eater']], ['gb_end', ['an', 'grandpa', 'eater']],
   ['gc_intro', ['an', 'grandpa', 'eater']], ['gc_bus', ['granny', 'an', 'eater']], ['gc_mail', ['granny', 'grandpa', 'an']], ['gc_end', ['granny', 'an', 'eater']],
 ]);
+
+/** Every kind of question the gate can put to either 过, answered right and answered wrong. The gate picks by chance, so several seeds are played until all were met. */
+for (const right of [true, false]) test(`at the gate each 过 is ${right ? 'remembered' : 'lost'} by itself, whatever the kind of question`, async ({ page }) => {
+  const met: Record<string, Set<string>> = { [PAIR.guo]: new Set(), [PAIR.spend]: new Set() };
+  await page.addInitScript(([k, v]) => localStorage.setItem(k, v), [KEY, JSON.stringify(saveOf({ words: { [PAIR.guo]: record({ due: 20001 }), [PAIR.spend]: record({ due: 20001 }) } }))]);
+  const p = new Player(page);
+  for (let seed = 1; seed <= 12; seed++) {
+    if (seed === 1) await p.open('scene=play'); // always seed 7
+    await page.goto(page.url().replace(/seed=\d+/, `seed=${seed}`)); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
+    await p.key('Enter', 90);
+    for (let i = 0; i < 12; i++) {
+      const s = await p.state(); if (s.quest === 'gateEnd') break;
+      const before = (await p.save()).words;
+      if (right || s.pad) await p.answer(); else { await p.walkTo(s.targets.findIndex(t => !t.right)); await p.wait(60); if ((await p.state()).quest === s.quest) await p.answer(); }
+      const after = (await p.save()).words, changed = Object.keys(after).filter(id => JSON.stringify(after[id]) !== JSON.stringify(before[id]));
+      expect(changed, `${s.quest} ${s.kind}, seed ${seed}`).toHaveLength(1);
+      met[changed[0]]?.add(s.kind);
+    }
+    const last = (await p.save()).words, day = (await p.save()).day;
+    for (const id of Object.values(PAIR)) expect(last[id], `seed ${seed}`).toMatchObject({ last: day });
+    if (Object.values(met).every(m => m.size >= 4 && m.has('T4'))) break;
+  }
+  for (const id of Object.values(PAIR)) expect([...met[id]], id).toContain('T4');
+  expect(p.errors).toEqual([]);
+});
