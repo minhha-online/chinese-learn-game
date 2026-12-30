@@ -1,0 +1,98 @@
+// The handover between stages, as plain rules: text in, answer out. No git and no network here, so handover.test.mjs can check them.
+
+const cells = line => line.split(/(?<!\\)\|/).slice(1, -1).map(c => c.trim());
+const section = (text, title) => { const at = text.indexOf(`\n## ${title}`); if (at < 0) throw new Error(`STATUS.md has no part "${title}"`); const end = text.indexOf('\n## ', at + 4); return text.slice(at, end < 0 ? undefined : end); };
+
+/** Every stage in STATUS.md, lowest number first. */
+export function readStages(status) {
+  const going = section(status, 'Going on now').split('\n').filter(l => /^\| Stage \d/.test(l)).map(cells);
+  return section(status, 'Stages').split('\n').filter(l => /^\| \d+,/.test(l)).map(l => {
+    const [name, state] = cells(l), n = parseInt(name, 10), rows = going.filter(([w]) => parseInt(w.slice(6), 10) === n);
+    const left = rows[0]?.[3] ?? '', branches = rows.map(r => /branch `([^`]+)`/i.exec(r[3])?.[1]).filter(Boolean);
+    return { n, title: name.replace(/^\d+,\s*/, ''), state, who: rows[0]?.[2] ?? '', left, branch: branches[0] ?? null, claims: rows.length };
+  }).sort((a, b) => a.n - b.n);
+}
+
+/** The newest finished run of Test game, and whether one is playing. A cancelled run says nothing. */
+export function readRuns(runs) {
+  const own = runs.filter(r => r.event === 'push').sort((a, b) => b.created_at.localeCompare(a.created_at));
+  return { finished: own.find(r => r.status === 'completed' && !['cancelled', 'skipped'].includes(r.conclusion)) ?? null, playing: own.find(r => r.status !== 'completed') ?? null };
+}
+
+/**
+ * Whose turn it is to connect, and whether they may.
+ * onMain: the stages whose code is on main. tested: the stages in the commit that the newest finished Test game played. runs: null when GitHub gave no answer.
+ */
+export function turn({ stages, onMain, tested, runs }) {
+  const next = stages.find(s => s.state !== 'on main' && !onMain.has(s.n)) ?? null;
+  const before = next ? next.n - 1 : null, end = (open, why) => ({ next, before, open, why });
+  if (!next) return end(false, 'Every stage is on main.');
+  if (!runs) return end(null, 'GitHub did not say how Test game went. Try again.');
+  if (!onMain.has(before) && stages.find(s => s.n === before)?.state !== 'on main') return end(false, `Stage ${before} is not on main yet.`);
+  const { finished, playing } = runs;
+  if (!finished) return end(false, 'Test game has not finished on main yet.');
+  if (finished.conclusion !== 'success') return end(false, `The newest finished Test game on main did not pass (${finished.conclusion}). Fixing it comes first: ${finished.html_url}`);
+  if (onMain.has(before) && !tested.has(before)) return end(false, `Stage ${before} is on main, and Test game has not finished with it yet${playing ? `: ${playing.html_url}` : '.'}`);
+  return end(true, `Stage ${before} is on main and Test game passed there: ${finished.html_url}`);
+}
+
+/** Names that two stages both use. The game keeps one of the two, so the other stage breaks. The later stage renames. */
+export function clashes(parts) {
+  const out = [];
+  parts.forEach((a, i) => { for (const b of parts.slice(i + 1)) for (const kind of ['steps', 'lines', 'files']) {
+    const same = [...a[kind]].filter(x => b[kind].has(x)).sort(); if (same.length) out.push({ first: a, second: b, kind, same });
+  } });
+  return out;
+}
+
+/** The names of the steps that a stage's code makes, such as ya_intro. */
+export const stepsIn = code => [...code.matchAll(/^\s*(?:\{ )?([a-z]{2}_\w+)\s*:/gm)].map(m => m[1]);
+
+/** STATUS.md with one more claim, or an error that says why the stage is not free. */
+export function claim(status, { n, who, branch, date }) {
+  const stages = readStages(status), s = stages.find(x => x.n === n);
+  if (!s) throw new Error(`STATUS.md has no Stage ${n}.`);
+  if (s.state !== 'todo' || s.claims) throw new Error(`Stage ${n} is not free: ${s.state}${s.who ? `, ${s.who}` : ''}.`);
+  const has = stages.find(x => x.branch === branch && x.state === 'doing'); if (has) throw new Error(`Branch ${branch} already builds Stage ${has.n}. Each stage needs its own branch.`);
+  const lines = status.split('\n'), row = lines.findIndex(l => l.startsWith(`| ${n}, `)), old = cells(lines[row]);
+  lines[row] = `| ${old[0]} | doing | ${old[2]} | See "Going on now" |`;
+  const at = lines.indexOf('## Going on now'), end = lines.findIndex((l, i) => i > at && l.startsWith('## ')), last = lines.findLastIndex((l, i) => i > at && i < end && l.startsWith('|'));
+  lines.splice(last + 1, 0, `| Stage ${n}, ${s.title} | doing | ${who}, ${date} | On branch \`${branch}\` ([plan](design/stage-${n}-plan.md)). Being built there; connects after Stage ${n - 1} |`);
+  const news = lines.findIndex((l, i) => i > lines.indexOf('## Latest') && l.startsWith('- '));
+  lines.splice(news, 0, `- ${date}, ${who}: claimed Stage ${n}.`);
+  let stop = news; while (lines[stop]?.startsWith('- ')) stop++;
+  if (stop - news > 10) lines.splice(news + 10, stop - news - 10);
+  return lines.join('\n');
+}
+
+const few = names => names.slice(0, 3).map(x => `\`${x}\``).join(', ') + (names.length > 3 ? ', …' : '');
+const KIND = { steps: 'step names', lines: 'line names', files: 'new files' };
+export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${c.same.length} ${KIND[c.kind]} that main has already (${few(c.same)}). It renames.` : `Stages ${c.first.n} and ${c.second.n} both use ${c.same.length} ${KIND[c.kind]} (${few(c.same)}). Stage ${c.second.n} connects later, so it renames.`;
+
+/** What a claimed stage is doing now. */
+export function doing(s, { onMain, tested, runs, built }) {
+  if (onMain.has(s.n)) return !runs?.finished ? 'on main, not tested yet' : !tested.has(s.n) ? 'on main, being tested' : runs.finished.conclusion === 'success' ? 'on main and tested: its row in STATUS.md can say so' : 'on main, tests fail';
+  if (/connecting/i.test(s.left)) return 'connecting';
+  if (/waiting its turn/i.test(s.left)) return 'built, waiting its turn';
+  return built.has(s.n) ? 'being built, code is on its branch' : 'claimed, no code on its branch yet';
+}
+
+/** The board, as Markdown. */
+export function board(o) {
+  const { stages, turn: t, clash } = o, claimed = stages.filter(s => s.state === 'doing'), free = stages.filter(s => s.state === 'todo');
+  const name = s => `Stage ${s.n}, ${s.title}`, out = [];
+  out.push('## Whose turn', '');
+  if (!t.next) out.push(t.why);
+  else {
+    const who = t.next.branch ? ` (branch \`${t.next.branch}\`)` : t.next.state === 'todo' ? ' (nobody has claimed it)' : '';
+    out.push(`**${name(t.next)}**${who}: ${t.open ? '**it may connect now.**' : t.open === null ? '**not known.**' : '**not yet.**'} ${t.why}`);
+  }
+  out.push('', '## Claimed', '');
+  if (claimed.length) { out.push('| Stage | Branch | Now | Last commit there |', '|---|---|---|---|'); for (const s of claimed) out.push(`| ${name(s)} | ${s.branch ? `\`${s.branch}\`` : 'not named'} | ${doing(s, o)} | ${o.dates.get(s.n) ?? 'branch not found'} |`); }
+  else out.push('None.');
+  out.push('', '## Clashes to fix', '');
+  const twice = claimed.filter(s => s.claims > 1).map(s => `Stage ${s.n} is claimed ${s.claims} times in "Going on now".`);
+  const all = [...twice, ...clash.map(clashText)]; out.push(...(all.length ? all.map(x => `- ${x}`) : ['None.']));
+  out.push('', '## Free', '', free.length ? `Next free: **${name(free[0])}**. ${free.length} stages are free in all.` : 'None.');
+  return out.join('\n') + '\n';
+}
