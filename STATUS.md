@@ -19,6 +19,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 29, The letter that came back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)). Being built there; connects after Stage 28 |
 | Stage 30, Yesterday's train | doing | Antigravity, 2026-12-30 | On branch `antigravity/stage-30` ([plan](design/stage-30-plan.md)). Being built there; connects after Stage 29 |
 | Stage 31, North on the back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-31` ([plan](design/stage-31-plan.md)). Being built there; connects after Stage 30 |
+| Stage 32, The crossing that never ends | doing | Claude, 2026-12-30 | On branch `claude/vigilant-davinci-04g64a` ([plan](design/stage-32-plan.md)). Being built there; connects after Stage 31 |
 
 ## Stages
 
@@ -55,7 +56,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 29, The letter that came back | doing | - | See "Going on now" |
 | 30, Yesterday's train | doing | - | See "Going on now" |
 | 31, North on the back | doing | - | See "Going on now" |
-| 32, The crossing that never ends | todo | - | [Plan](design/stage-32-plan.md) ready. Connect after Stage 31 |
+| 32, The crossing that never ends | doing | - | See "Going on now" |
 | 33, Room zero | todo | - | [Plan](design/stage-33-plan.md) ready. Connect after Stage 32 |
 | 34, A house in a suitcase | todo | - | [Plan](design/stage-34-plan.md) ready. Connect after Stage 33 |
 | 35, Dinner for an empty chair | todo | - | [Plan](design/stage-35-plan.md) ready. Connect after Stage 34 |
@@ -100,6 +101,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 32.
 - 2026-12-30, Claude: claimed Stage 31.
 - 2026-12-30, Antigravity: claimed Stage 30.
 - 2026-12-30, Claude: Stage 27 is built and tested on its branch, and waits to connect after Stage 26.
@@ -109,4 +111,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 27.
 - 2026-12-30, Claude: claimed Stage 26.
 - 2026-12-30, Claude: Stage 21 is on `main`, every test passed there.
-- 2026-12-30, Claude: Stage 21 built and connected after Stage 20 (`oc_end -> ia_intro`), with 96 new voice clips.
