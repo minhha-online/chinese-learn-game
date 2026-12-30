@@ -61,7 +61,7 @@ const ABOVE: Focus = { x: 0, y: .9, z: .3, d: 11.4, yaw: 0, pitch: .62, tall: { 
 let turned = 0;
 const floor = (): void => { clearCloth(); spread.set('mprose', { x: 0, z: .2, size: 1, r: -TURNS[turned].by * Math.PI / 2 }); seller(-3.9, -2.6, { r: .5 }); an(3.9, -2.6, { r: -.5 }); };
 const turnStep = (): Step => readable(Object.assign(byEar(craft, {
-  who: 'villager', kind: 'T10', words: ['北', '东', '南'], from: [3.4, 3.8], folk: [], next: 'l3s31a_say', watch: ABOVE, enter: () => { turned = 0; floor(); }, calm: () => { turned++; floor(); sfx.tap(); },
+  who: 'villager', kind: 'T10', words: ['北', '东', '南'], from: [1.2, 4.7], folk: [], next: 'l3s31a_say', watch: ABOVE, enter: () => { turned = 0; floor(); }, calm: () => { turned++; floor(); sfx.tap(); },
   spots: Object.fromEntries(SIDES.map(s => [s, { x: SPOTS[s][0], z: SPOTS[s][1], y: 2, button: V('Đi về phía này', 'Go this way') }])),
   say: V('Chiếc đồng hồ nhà ga luôn ở phía BẮC. Nghe rồi đi đúng hướng!', 'The station clock is always in the NORTH. Listen, and walk the right way!'),
   after: () => V('Bản đồ xoay ba lần, mà bắc vẫn là bắc! Phải và trái mới đổi theo người.', 'The map was turned three times, and north is still north! Only left and right turn with you.'),
@@ -236,7 +236,7 @@ const LAND_CALLS: Call[] = [
 interface Pin { id: string; x: number; ok?: boolean; back: Both; front: Both }
 const glassStep = (o: { next: string; line: string; name: Both; label: Both; say: Both; after: Both; flipped: Both; unflipped: Both; behind: Thing; ahead: Thing; pins: Pin[] }): Step => {
   let front = false;
-  const lay = (): void => { clearCloth(); show(front ? o.ahead : o.behind, 0, -.5, 1.15); seller(-3.4, .1, { r: .5, mood: 'wave' }); an(3.4, .1, { r: -.5 }); };
+  const lay = (): void => { clearCloth(); show(front ? o.ahead : o.behind, 0, -.5, 1.15); seller(-4, -1.2, { r: .5, mood: 'wave' }); an(3.7, -.9, { r: -.5 }); };
   return {
     who: 'villager', name: () => o.name, label: o.label, next: o.next, max: 4, apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }), line: lineOf(o.line), say: o.say, after: o.after,
     enter: () => { front = false; place(-1.6, 5.2); q.look = 0; lay(); },
