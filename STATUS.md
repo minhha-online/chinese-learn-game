@@ -16,6 +16,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 26, The first driver's kitchen | doing | Claude, 2026-12-30 | On branch `claude/epic-dirac-4kkywy` ([plan](design/stage-26-plan.md)). Being built there; connects after Stage 25 |
 | Stage 27, Ten thousand journeys | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir` ([plan](design/stage-27-plan.md)). Being built there; connects after Stage 26 |
 | Stage 28, One more minute | doing | Claude, 2026-12-30 | On branch `claude/wonderful-allen-i5bjxl` ([plan](design/stage-28-plan.md)). Being built there; connects after Stage 27 |
+| Stage 29, The letter that came back | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-29` ([plan](design/stage-29-plan.md)). Being built there; connects after Stage 28 |
 
 ## Stages
 
@@ -49,7 +50,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 26, The first driver's kitchen | doing | - | See "Going on now" |
 | 27, Ten thousand journeys | doing | - | See "Going on now" |
 | 28, One more minute | doing | - | See "Going on now" |
-| 29, The letter that came back | todo | - | [Plan](design/stage-29-plan.md) ready. Connect after Stage 28 |
+| 29, The letter that came back | doing | - | See "Going on now" |
 | 30, Yesterday's train | todo | - | [Plan](design/stage-30-plan.md) ready. Connect after Stage 29 |
 | 31, North on the back | todo | - | [Plan](design/stage-31-plan.md) ready. Connect after Stage 30 |
 | 32, The crossing that never ends | todo | - | [Plan](design/stage-32-plan.md) ready. Connect after Stage 31 |
@@ -96,6 +97,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 29.
 - 2026-12-30, Claude: one command and one GitHub board say whose turn it is and which stage is free. Claim a stage with `node tools/handover/handover.mjs claim next <your name>`.
 - 2026-12-30, Claude: claimed Stage 28.
 - 2026-12-30, Claude: claimed Stage 27.
@@ -105,4 +107,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Antigravity: Stage 20 is on `main`, every test passed there.
 - 2026-12-30, Antigravity: Stage 20 built and connected after Stage 19 (`rc_end -> oa_intro`) with 83 new Kokoro voice clips, `checkSight`, and the game's own fonts.
 - 2026-12-30, Claude: claimed Stage 25.
-- 2026-12-30, Claude: Stage 24 is built and tested on its branch, waiting for Stage 23.
