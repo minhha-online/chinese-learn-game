@@ -55,10 +55,10 @@ const TOLD_A = {
   klass: V('Câu này là 这是我们的班级: đây là LỚP của chúng mình.', 'It says 这是我们的班级: this is our CLASS.'), grade: V('Câu này là 我上三年级: mình học KHỐI ba.', 'It says 我上三年级: I am in the third GRADE.'),
 };
 const SCHOOL_CALLS: Call[] = [
-  { need: 'klass', words: ['班级'], short: 'l3s40_class', full: 'l3s40_class_not', meant: TOLD_A.klass },
   { need: 'campus', words: ['校园'], short: 'l3s40_campus', full: 'l3s40_campus_not', meant: TOLD_A.campus },
-  { need: 'grade', words: ['年级'], short: 'l3s40_grade', full: 'l3s40_grade_not', meant: TOLD_A.grade },
   { need: 'boss', words: ['校长'], short: 'l3s40_head', full: 'l3s40_head_not', meant: TOLD_A.boss },
+  { need: 'klass', words: ['班级'], short: 'l3s40_class', full: 'l3s40_class_not', meant: TOLD_A.klass },
+  { need: 'grade', words: ['年级'], short: 'l3s40_grade', full: 'l3s40_grade_not', meant: TOLD_A.grade },
 ];
 const PUPILS: Row = {
   boy: one(0, 'cgboy', 'Bạn nam ngồi bàn, cầm bút viết: 男生.', 'A boy at a desk, with a pen in his hand: 男生.', .95),
@@ -78,7 +78,7 @@ const YARD_ASKS: Errand[] = [
     say: V('Có tiếng giày cộp cộp! Cả sân ồn quá, báo cho các bạn: HIỆU TRƯỞNG TỚI RỒI!', 'Footsteps! The yard is far too loud. Tell everybody: THE PRINCIPAL IS HERE!'), said: V('Cả sân im phăng phắc, đứng thẳng hàng. Có bạn hỏi bạn học trường nào, trả lời đi!', 'The whole yard goes quiet and stands in line. Somebody asks which school you go to. Answer!'),
     gag: got => told(got.join(''), `${{ 校长: 'Hiệu trưởng', 小狗: 'Cún con' }[got[0]]} ${{ 来: 'tới', 睡觉: 'ngủ' }[got[1]]} ${{ 了: 'rồi.', 吗: 'à?' }[got[2]]}`, got[2] === '吗' ? `Is ${{ 校长: 'the principal', 小狗: 'the puppy' }[got[0]]} ${{ 来: 'coming', 睡觉: 'asleep' }[got[1]]}?` : `${{ 校长: 'The principal', 小狗: 'The puppy' }[got[0]]} is ${{ 来: 'here', 睡觉: 'asleep' }[got[1]]}.`, [
       V('Cả sân ùa ra tìm cún con, càng ồn hơn! HIỆU TRƯỞNG là 校长.', 'The whole yard runs off to find the puppy, louder than ever! The PRINCIPAL is 校长.'), V('Các bạn rón rén đi, ai cũng suỵt. TỚI là 来.', 'Everybody tiptoes about and says hush. To COME is 来.'), V('Đó là câu hỏi, ai cũng ngó quanh. Chuyện đã rồi thì thêm 了!', 'That is a question, and everybody looks around. For something that has happened, end with 了!')], got, ['校长', '来', '了']) },
-  { slots: [['我在', '狗在'], ['吃', '读'], ['初中', '米饭']], want: ['我在', '读', '初中'], about: ['我', '读', '初中'], line: lineOf('l3s40_junior'), does: acts(turnA, ['cgboss', 'cgjunior', 'cggirls'], ['cat', 'cgtiny', 'cgcampus']),
+  { slots: [['狗在', '我在'], ['吃', '读'], ['初中', '米饭']], want: ['我在', '读', '初中'], about: ['我', '读', '初中'], line: lineOf('l3s40_junior'), does: acts(turnA, ['cgboss', 'cgjunior', 'cggirls'], ['cat', 'cgtiny', 'cgcampus']),
     say: V('Bạn ấy đeo phù hiệu số 7. Nói giúp bạn ấy: MÌNH ĐANG HỌC CẤP HAI!', 'The badge says 7. Say it for them: I AM IN JUNIOR HIGH!'), said: V('“A, thế là đàn anh đàn chị!” Từ góc sân có tiếng lật sách. Kể xem ai ở đó!', '“Oh, one of the big ones!” Pages rustle in a corner of the yard. Say who is there!'),
     gag: got => told(got.join(''), `${{ 我在: 'Mình', 狗在: 'Con chó' }[got[0]]} đang ${{ 读: got[2] === '初中' ? 'học' : 'đọc', 吃: 'ăn' }[got[1]]} ${{ 初中: 'cấp hai', 米饭: 'cơm' }[got[2]]}.`, `${{ 我在: 'I am', 狗在: 'The dog is' }[got[0]]} ${{ 读: got[2] === '初中' ? 'attending' : 'reading', 吃: 'eating' }[got[1]]} ${{ 初中: 'junior high', 米饭: 'rice' }[got[2]]}.`, [
       V('Con chó ngồi vào bàn đầu, giơ chân xin phát biểu! MÌNH là 我.', 'The dog takes a seat in front and puts up a paw! I is 我.'), V('Bát Giới gặm luôn cái cổng trường. HỌC ở một trường là 读.', 'Pigsy takes a bite out of the school gate. To ATTEND a school is 读.'), V('Giở bát cơm ra mà đọc, chẳng thấy chữ nào! CẤP HAI là 初中.', 'You open the rice bowl, and there is nothing to read! JUNIOR HIGH is 初中.')], got, ['我在', '读', '初中']) },
@@ -225,8 +225,8 @@ const ONE: Record<string, Step> = {
     rounds: [
       { line: lineOf('l3s40_girls'), honest: false, words: ['女生'], no: V('Đây là một bạn nam đang viết, không phải 女生 đọc sách!', 'This is one boy, writing. No 女生 is reading here!'), scene: () => show('cgboy', 1.4, .1) },
       { line: lineOf('l3s40_grade'), honest: true, words: ['年级'], no: V('Bậc số 3 sáng lên: 三年级 là đúng!', 'Step number 3 is lit: 三年级 is true!'), scene: () => show('cggrade', 1.4, .1) },
-      { line: lineOf('l3s40_class'), honest: false, words: ['班级'], no: V('Đây là cả khuôn viên trường, không phải một 班级!', 'This is the whole campus, not one 班级!'), scene: () => show('cgcampus', 1.4, .1) },
       { line: lineOf('l3s40_head'), honest: true, words: ['校长'], no: V('Cô đang đứng sau bục: 校长来了 là đúng!', 'She is at her stand: 校长来了 is true!'), scene: () => show('cgboss', 1.4, .1) },
+      { line: lineOf('l3s40_class'), honest: false, words: ['班级'], no: V('Đây là cả khuôn viên trường, không phải một 班级!', 'This is the whole campus, not one 班级!'), scene: () => show('cgcampus', 1.4, .1) },
     ],
   }))),
   l3s40a_end: yard({
@@ -329,10 +329,10 @@ const TWO: Record<string, Step> = {
     say: V('Gió lật tung cuốn lịch! Đọc từng tờ rồi ghim lại đúng chỗ!', 'The wind has torn the calendar apart! Read each page, and pin it where it belongs!'),
     after: V('Lịch đã đủ trang, chỉ thiếu ngày. Chuông reo rồi!', 'The calendar has its pages again, and only the dates are missing. There goes the bell!'),
     notices: [
+      { line: 'l3s40_off', words: ['放假'], need: 'off', meant: TOLD_B.off, said: V('Đúng ngày nghỉ! Tờ tiếp theo.', 'The holiday! Next page.') },
       { line: 'l3s40_out', words: ['放学'], need: 'out', meant: TOLD_B.out, said: V('Đúng, đeo cặp về nhà! Tờ tiếp theo.', 'Right, bags on and home! Next page.') },
-      { line: 'l3s40_term', words: ['学期'], need: 'term', meant: TOLD_B.term, said: V('Đúng cả học kỳ! Tờ tiếp theo.', 'The whole term! Next page.') },
-      { line: 'l3s40_off', words: ['放假'], need: 'off', meant: TOLD_B.off, said: V('Đúng ngày nghỉ! Còn một tờ.', 'The holiday! One page left.') },
-      { line: 'l3s40_three', words: ['节'], need: 'three', meant: TOLD_B.three, said: V('', '') },
+      { line: 'l3s40_three', words: ['节'], need: 'three', meant: TOLD_B.three, said: V('Đúng ba tiết! Còn một tờ.', 'Three lessons! One page left.') },
+      { line: 'l3s40_term', words: ['学期'], need: 'term', meant: TOLD_B.term, said: V('', '') },
     ],
   })),
   l3s40b_hear1: yard(hearFour({
@@ -357,7 +357,8 @@ const TWO: Record<string, Step> = {
     who: 'tripitaka', next: 'l3s40b_signs',
     list: [
       { ch: '假', word: '假期', say: V('Lần này viết cả chữ 假! 放假 là bắt đầu nghỉ, 假期 là cả KỲ NGHỈ!', 'This time write all of 假! 放假 is to get time off, 假期 is the whole VACATION!'), does: alone('cgvac') },
-      { ch: '作', word: '作业', only: PARTS.作, say: V('Người 亻 ở bên trái. Viết 乍: 作, LÀM, như trong 工作. 作业, BÀI TẬP!', 'A person 亻 is on the left. Write 乍: 作, to DO, as in 工作. 作业, HOMEWORK!'), does: alone('cghw') },
+      { ch: '作', word: '作业', only: PARTS.作, say: V('Người 亻 ở bên trái. Viết 乍: 作, LÀM, như trong 工作!', 'A person 亻 is on the left. Write 乍: 作, to DO, as in 工作!'), does: alone('cghw') },
+      { ch: '业', word: '作业', say: V('Năm nét: 业, việc phải làm. 作业, việc của học sinh: BÀI TẬP!', 'Five strokes: 业, work to be done. 作业, a pupil’s work: HOMEWORK!'), does: alone('cghw') },
       { ch: '请', word: '请假', say: V('讠 lời nói + 青: 请, XIN. Thêm 假, ngày nghỉ: 请假, XIN NGHỈ!', '讠 speech + 青: 请, to ASK. Add 假, time off: 请假, to ASK FOR LEAVE!'), does: alone('cgleave') },
     ],
     after: V('Trường cho nghỉ là 放假. Tự mình xin nghỉ là 请假!', 'When the school gives you the day off, it is 放假. When you ask for it yourself, 请假!'),
@@ -412,8 +413,8 @@ const TWO: Record<string, Step> = {
     after: V('Bát Giới viết đơn xin nghỉ cho cả năm. Lý do: đói.', 'Pigsy asks for the whole year off. Reason: hungry.'),
     rounds: [
       { line: lineOf('l3s40_hw'), honest: true, words: ['作业'], no: V('Cầm bút viết bên chồng vở: 我在写作业 là đúng!', 'A pen, and a pile of work: 我在写作业 is true!'), scene: () => show('cghw', 1.4, .1) },
-      { line: lineOf('l3s40_out'), honest: false, words: ['放学'], no: V('Dù che nắng, ghế nằm: đây là 放假, có đi học đâu mà 放学!', 'A sunshade, a deck chair: this is 放假. Without lessons there is no 放学!'), scene: () => show('cgoff', 1.4, .1) },
       { line: lineOf('l3s40_leave'), honest: true, words: ['请假'], no: V('Bạn ốm giơ tay đưa đơn: 我想请假 là đúng!', 'An ill pupil hands in a slip: 我想请假 is true!'), scene: () => show('cgleave', 1.4, .1) },
+      { line: lineOf('l3s40_out'), honest: false, words: ['放学'], no: V('Dù che nắng, ghế nằm: đây là 放假, có đi học đâu mà 放学!', 'A sunshade, a deck chair: this is 放假. Without lessons there is no 放学!'), scene: () => show('cgoff', 1.4, .1) },
       { line: lineOf('l3s40_three'), honest: false, words: ['节'], no: V('Tờ lịch này chỉ có hai khung: 两节课, không phải ba!', 'This page has only two blocks: 两节课, not three!'), scene: () => show('cgwed', 1.4, .1) },
     ],
   }))),
@@ -462,7 +463,7 @@ const CLASS_ASKS: Errand[] = [
     say: V('Bạn cầm sách, đứng lên. Nói: MÌNH ĐANG ĐỌC BÀI KHÓA!', 'You stand up with the book. Say: I AM READING THE TEXT ALOUD!'), said: V('Cả lớp đọc theo. Trong bài có câu nhắc tới một quyển sổ. Nó ở đâu nhỉ?', 'The class reads along. One line speaks of a notebook. Where could it be?'),
     gag: got => told(got.join(''), `${{ 我在: 'Mình', 猫在: 'Con mèo' }[got[0]]} đang ${{ 读: 'đọc', 喝: 'uống' }[got[1]]} ${{ 课文: 'bài khóa', 茶: 'trà' }[got[2]]}.`, `${{ 我在: 'I am', 猫在: 'The cat is' }[got[0]]} ${{ 读: 'reading', 喝: 'drinking' }[got[1]]} ${{ 课文: 'the text', 茶: 'tea' }[got[2]]}.`, [
       V('Con mèo đọc: “Meo.” Hết bài! MÌNH là 我.', 'The cat reads: “Meow.” The end! I is 我.'), V('Trang sách ướt nhẹp, chữ trôi xuống cằm. ĐỌC to là 读.', 'The page is soaked, and words run down your chin. To READ ALOUD is 读.'), V('Bạn nhìn lá trà đáy chén mà đoán chữ! BÀI KHÓA là 课文.', 'You look for words among the tea leaves! The TEXT is 课文.')], got, ['我在', '读', '课文']) },
-  { slots: [['笔记本', '小狗'], ['不在', '在'], ['书包里', '医院里']], want: ['笔记本', '在', '书包里'], about: ['笔记本', '在', '书包'], line: lineOf('l3s40_nb'), does: acts(turnC, GOOD_C, BAD_C),
+  { slots: [['小狗', '笔记本'], ['不在', '在'], ['书包里', '医院里']], want: ['笔记本', '在', '书包里'], about: ['笔记本', '在', '书包'], line: lineOf('l3s40_nb'), does: acts(turnC, GOOD_C, BAD_C),
     say: V('Góc quyển sổ thò ra kìa! Nói: SỔ GHI Ở TRONG CẶP SÁCH!', 'One corner of it peeps out! Say: THE NOTEBOOK IS IN THE SCHOOLBAG!'),
     gag: got => told(got.join(''), `${{ 笔记本: 'Sổ ghi', 小狗: 'Cún con' }[got[0]]} ${{ 在: 'ở', 不在: 'không ở' }[got[1]]} trong ${{ 书包里: 'cặp sách', 医院里: 'bệnh viện' }[got[2]]}.`, `The ${{ 笔记本: 'notebook', 小狗: 'puppy' }[got[0]]} is ${{ 在: '', 不在: 'not ' }[got[1]]}in the ${{ 书包里: 'schoolbag', 医院里: 'hospital' }[got[2]]}.`, [
       V('Cái cặp sủa “gâu” một tiếng! SỔ GHI là 笔记本.', 'The bag says “woof”! The NOTEBOOK is 笔记本.'), V('Mọi người bỏ đi tìm chỗ khác, dù góc sổ vẫn thò ra. Ở là 在, bỏ 不 đi!', 'Everybody goes to look elsewhere, though its corner shows. It IS there: 在, without 不!'), V('Quyển sổ có ốm đâu mà! CẶP SÁCH là 书包.', 'But the notebook is not even ill! The SCHOOLBAG is 书包.')], got, ['笔记本', '在', '书包里']) },
@@ -601,10 +602,10 @@ const THREE: Record<string, Step> = {
     say: V('Lượt hai: đồ trong lớp đã đổi chỗ, và Bát Giới làm thầy giáo. Khớp thì tới 对, không khớp thì tới 不对!', 'Second pass: the things have changed places, and Pigsy plays the teacher. If it fits, walk to 对. If not, to 不对!'),
     after: V('Bát Giới tự chấm mình một trăm điểm, rồi ăn mất cục tẩy.', 'Pigsy gives himself full marks, and eats the rubber.'),
     rounds: [
-      { line: lineOf('l3s40_pencil'), honest: false, words: ['铅笔'], no: V('Đây là quyển sách giáo khoa, không phải 铅笔!', 'This is a textbook, it is no 铅笔!'), scene: () => show('cgbook', 1.4, .1) },
       { line: lineOf('l3s40_nb'), honest: true, words: ['笔记本'], no: V('Quyển sổ thò ra khỏi cặp: 笔记本在书包里 là đúng!', 'The notebook peeps out of the bag: 笔记本在书包里 is true!'), scene: () => show('cgnb', 1.4, .1) },
-      { line: lineOf('l3s40_text'), honest: true, words: ['课文'], no: V('Bạn ấy cầm sách đọc to: 我在读课文 là đúng!', 'She holds the book and reads aloud: 我在读课文 is true!'), scene: () => show('cgtext', 1.4, .1) },
+      { line: lineOf('l3s40_pencil'), honest: false, words: ['铅笔'], no: V('Đây là quyển sách giáo khoa, không phải 铅笔!', 'This is a textbook, it is no 铅笔!'), scene: () => show('cgbook', 1.4, .1) },
       { line: lineOf('l3s40_board'), honest: false, words: ['黑板'], no: V('Đây chỉ là một tờ ghi chép, không có 黑板 nào!', 'This is only a sheet of notes, there is no 黑板!'), scene: () => show('cgnotes', 1.4, .1) },
+      { line: lineOf('l3s40_text'), honest: true, words: ['课文'], no: V('Bạn ấy cầm sách đọc to: 我在读课文 là đúng!', 'She holds the book and reads aloud: 我在读课文 is true!'), scene: () => show('cgtext', 1.4, .1) },
     ],
   }))),
   l3s40c_film: yard(halves(tell({

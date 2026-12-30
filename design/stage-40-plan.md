@@ -97,3 +97,14 @@ The student's last homework asks who is missing from a picture of everybody. The
 - **Exit** · `l3s40c_end` → l3s41a_intro. Leave the outgoing link for the Stage 41 owner. Preserve Rest and resume.
 - **Specific test** · Check distinct grade and class labels. Use spoken introductions for roles and preserve the stamped notebook on reload.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built
+
+- **Module** `src/stages/land3stage40.ts` (steps `l3s40a_*`, `l3s40b_*`, `l3s40c_*`), set and props `src/world/sameclass.ts` (prefix `cg`, place `campus`), lines `data/stages/sameclass_lines.json` (`l3s40_*`), test `tests/integration/land3stage40.spec.ts`. New figures: `principal` and `messenger`.
+- **40A** Four doors cross two grades with two classes: a yellow plate for the grade, a blue one for the class, and the name again on the button, so it can be read on a phone. The doors change places for every pupil. A wrong door says whether the grade, the class or both were wrong, and shows Pigsy at a tiny desk.
+- **40B** Four leaves of a calendar: Monday with three lessons, Wednesday with two, Friday until noon, Saturday free. 放学 goes to Friday and 放假 to Saturday. The leave slip starts on Saturday and moves to Monday, which opens the homework drawer.
+- **40C** A pencil, a notebook, then three rubs over the margin. The step counts for no word and saves nothing: a reload starts it again, and `l3s40c_end` always shows the stamped notebook.
+- **The missing pupil** has no name here. Nothing tells who she is.
+- **Entry and exit** `l3s40a_intro` is not linked yet: Stage 39's last step must lead to it. `l3s40c_end` has no `next`: Stage 41 links it.
+- **Look-alike words** `tests/unit/holds.test.ts` allows 8 for one word, as Stage 34 does, because 学生 now also stands beside 男生 and 女生.
+- **Base** The branch holds Stage 29's branch, for the loading of the HSK 3 lists.

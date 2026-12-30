@@ -103,7 +103,7 @@ test('笔, 笔记 and 笔记本 are three words: each new one is credited by its
 });
 
 /** Reading steps: a notice in Chinese only, and one of four places. */
-const READ: [string, string[]][] = [['l3s40a_read', ['grade', 'boss', 'klass', 'campus']], ['l3s40b_read', ['out', 'term', 'off', 'three']], ['l3s40c_read', ['book', 'text', 'board']]];
+const READ: [string, string[]][] = [['l3s40a_read', ['grade', 'boss', 'klass', 'campus']], ['l3s40b_read', ['off', 'out', 'three', 'term']], ['l3s40c_read', ['book', 'text', 'board']]];
 for (const [step, want] of READ) test(`${step}: each notice fits one of the four places, and a wrong one says why`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
   await p.wait(40); await pick(p, want[1]); await p.wait(20);
@@ -116,7 +116,7 @@ for (const [step, want] of READ) test(`${step}: each notice fits one of the four
 const BUILT: [string, string[][], string[]][][] = [
   [
     ['l3s40a_say', [['校长', '小狗'], ['睡觉', '来'], ['了', '吗']], ['校长', '来', '了']],
-    ['l3s40a_say', [['我在', '狗在'], ['吃', '读'], ['初中', '米饭']], ['我在', '读', '初中']],
+    ['l3s40a_say', [['狗在', '我在'], ['吃', '读'], ['初中', '米饭']], ['我在', '读', '初中']],
     ['l3s40a_say', [['小猫们', '女生们'], ['在看', '在吃'], ['书', '苹果']], ['女生们', '在看', '书']],
   ],
   [
@@ -127,7 +127,7 @@ const BUILT: [string, string[][], string[]][][] = [
   [
     ['l3s40c_say', [['请', '别'], ['吃', '看'], ['黑板', '电视']], ['请', '看', '黑板']],
     ['l3s40c_say', [['猫在', '我在'], ['读', '喝'], ['茶', '课文']], ['我在', '读', '课文']],
-    ['l3s40c_say', [['笔记本', '小狗'], ['不在', '在'], ['书包里', '医院里']], ['笔记本', '在', '书包里']],
+    ['l3s40c_say', [['小狗', '笔记本'], ['不在', '在'], ['书包里', '医院里']], ['笔记本', '在', '书包里']],
   ],
 ];
 for (const rounds of BUILT) test(`${rounds[0][0]}: every wrong order is answered in its own way, and only the right one goes on`, async ({ page }) => {
@@ -150,7 +150,7 @@ for (const rounds of BUILT) test(`${rounds[0][0]}: every wrong order is answered
 
 /** Listening match tests: what is heard corresponds to the exact matching prop out of four. */
 const MEANT: [string, string, [string, string][]][] = [
-  ['l3s40a_read', 'l3s40a_hear1', [['我们的班级', 'klass'], ['校园很大', 'campus'], ['我上三年级', 'grade'], ['校长来了', 'boss']]],
+  ['l3s40a_read', 'l3s40a_hear1', [['校园很大', 'campus'], ['校长来了', 'boss'], ['我们的班级', 'klass'], ['我上三年级', 'grade']]],
   ['l3s40a_signs', 'l3s40a_hear2', [['女生们在看书', 'girls'], ['我在读初中', 'junior'], ['那个男生在写字', 'boy']]],
   ['l3s40b_read', 'l3s40b_hear1', [['我们放假了', 'off'], ['今天有三节课', 'three'], ['放学了', 'out'], ['新学期开始了', 'term']]],
   ['l3s40b_signs', 'l3s40b_hear2', [['我在写作业', 'hw'], ['假期有几天', 'vac'], ['我想请假', 'leave']]],
