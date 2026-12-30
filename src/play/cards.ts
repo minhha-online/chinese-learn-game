@@ -361,6 +361,25 @@ export const PICTURES: Record<string, Picture> = {
   帮忙: W('<path d="M26 44H74V84H26ZM40 44V34H60V44M26 62H8M74 62H92"/><circle cx="12" cy="36" r="8"/><circle cx="88" cy="36" r="8"/>', '帮 giúp + 忙 bận: giúp lúc người ta bận, GIÚP MỘT TAY.', '帮 help + 忙 busy: to help somebody busy, to LEND A HAND.'),
   帮: P('<path d="M8 56L30 40L50 52L70 40L92 56M30 40V70M70 40V70M50 52V74"/>', '邦 (cho biết âm bāng) + 巾 tấm vải: buộc thêm một mảnh cho chắc, GIÚP.', '邦 for the sound bāng + 巾 a cloth: tie one more piece on, to HELP.', false),
   位: P('<circle cx="50" cy="20" r="11"/><path d="M50 31V62M32 44H68M50 62L38 82M50 62L62 82M20 90H80"/>', '亻 người + 立 đứng: chỗ một người đứng, một VỊ (nói lịch sự).', '亻 a person + 立 to stand: where someone stands, a polite word for one PERSON.'),
+  // Stage 28, One more minute.
+  为什么: W('<path d="M30 34Q30 10 50 10Q72 10 72 32Q72 46 50 56V70M50 82V90"/>', '为 vì + 什么 cái gì: vì cái gì, TẠI SAO?', '为 for + 什么 what: what for, WHY?'),
+  因为: W('<path d="M10 24H40V76H10ZM52 50H88M74 36L88 50L74 64"/>', '因 nguyên nhân + 为 vì: khung BÊN TRÁI, chuyện xảy ra trước. VÌ.', '因 a cause + 为 for: the box on the LEFT, what came first. BECAUSE.'),
+  所以: W('<path d="M60 24H90V76H60ZM10 50H46M32 36L46 50L32 64"/>', '所 + 以: khung BÊN PHẢI, chuyện xảy ra sau. CHO NÊN.', '所 + 以: the box on the RIGHT, what came of it. SO.'),
+  虽然: W('<path d="M10 24H40V76H10ZM52 40H76Q90 40 90 54Q90 68 76 68H56M66 58L56 68L66 78"/>', '虽 (có 虫 con sâu) + 然 như thế: đúng là thế, nhưng đường sắp QUAY ĐẦU. MẶC DÙ.', '虽 (with 虫, a worm) + 然 so: true, yet the road is about to TURN. ALTHOUGH.'),
+  但: P('<path d="M12 34H62Q86 34 86 54Q86 74 62 74H20M36 58L20 74L36 90"/>', 'mũi tên đang đi thì quay ngoắt lại: NHƯNG!', 'the arrow goes along, then turns right round: BUT!', false),
+  但是: W('<path d="M12 34H62Q86 34 86 54Q86 74 62 74H20M36 58L20 74L36 90"/>', '但 nhưng + 是 là: giống 但, nói đầy đủ hơn. NHƯNG.', '但 but + 是 is: the same as 但, said in full. BUT.'),
+  这么: W('<circle cx="24" cy="24" r="9"/><path d="M24 33V62M24 44L44 60M24 62L14 88M24 62L34 88M44 66H92M44 58V74M92 58V74"/>', '这 này + 么: chỉ vào thứ ngay bên mình, dài THẾ NÀY!', '这 this + 么: point at what is beside you, THIS long!'),
+  那么: W('<circle cx="20" cy="40" r="8"/><path d="M20 48V70M20 54L38 46M20 70L12 90M20 70L28 90M66 24H94M66 18V30M94 18V30" /><path d="M46 42L60 32" stroke-dasharray="4 6"/>', '那 kia + 么: chỉ ra tận đằng xa, xa THẾ KIA!', '那 that + 么: point far over there, THAT far!'),
+  这样: W('<path d="M10 70L28 40L46 70L64 40L82 70M60 16L70 28L92 6"/>', '这 này + 样 kiểu dáng: nhìn tờ giấy trong tay mình, làm NHƯ THẾ NÀY.', '这 this + 样 manner: look at the paper in my hands, LIKE THIS.'),
+  那样: W('<path d="M14 66L24 44L40 54L48 36L62 50L78 42L74 70L52 78L30 82ZM66 8L90 30M90 8L66 30"/>', '那 kia + 样 kiểu dáng: tờ giấy nhàu đằng kia, kiểu NHƯ THẾ KIA.', '那 that + 样 manner: the crumpled one over there, LIKE THAT.'),
+  就: P('<path d="M56 4L22 54H46L38 96L78 42H54Z"/>', 'nhanh như chớp: việc trước vừa xong, việc sau tới LIỀN.', 'quick as lightning: one thing is done and the next comes RIGHT AWAY.', false),
+  开始: W('<path d="M10 12V88M90 12V88M10 12H90M10 12Q34 50 14 88M90 12Q66 50 86 88M42 40L62 54L42 68Z"/>', '开 mở + 始 đầu tiên: màn mở ra, BẮT ĐẦU!', '开 open + 始 the first: the curtain opens, it STARTS!'),
+  完: P('<path d="M20 10V92M20 14H80L68 32L80 50H20"/>', '宀 mái nhà, 元 ở dưới cho biết âm: cờ đích đây rồi, XONG!', '宀 a roof, with 元 below for the sound: the flag at the finish, DONE!'),
+  准备: W('<path d="M18 10H82V92H18ZM28 30L34 36L44 24M52 32H72M28 52L34 58L44 46M52 54H72M28 74L34 80L44 68M52 76H72"/>', '准 chuẩn + 备 có sẵn: gạch hết danh sách, CHUẨN BỊ xong.', '准 exact + 备 at hand: the whole list ticked off, PREPARED.'),
+  自己: W('<circle cx="50" cy="26" r="13"/><path d="M50 39V72M50 72L38 94M50 72L62 94M50 50L30 60M50 50L72 44Q84 36 72 30L62 32"/>', '自 (vốn là hình cái mũi) + 己: chỉ vào mũi mình, TỰ MÌNH!', '自 (once a picture of a nose) + 己: point at your own nose, ONESELF!'),
+  一起: W('<circle cx="24" cy="28" r="9"/><circle cx="50" cy="24" r="9"/><circle cx="76" cy="28" r="9"/><path d="M24 37V68M50 33V68M76 37V68M24 48L50 52L76 48M24 68L18 90M24 68L30 90M50 68L44 90M50 68L56 90M76 68L70 90M76 68L82 90"/>', '一 một + 起 đứng dậy: đứng dậy như một, CÙNG NHAU.', '一 one + 起 get up: get up as one, TOGETHER.'),
+  希望: W('<path d="M50 6L58 28L82 28L63 42L70 66L50 52L30 66L37 42L18 28L42 28ZM14 90Q50 66 86 90"/>', '希 + 望 (có 月 mặt trăng): ngước nhìn trời mà MONG.', '希 + 望 (with 月, the moon): look up at the sky and HOPE.'),
+  让: P('<path d="M50 34V94M10 34H90M28 34V94M72 34V94M36 14H64M54 6L64 14L54 22"/>', '讠 lời nói + 上 cho biết âm: nói một tiếng, mở lối ĐỂ người ta làm.', '讠 speech + 上, a hint at the sound: say the word, and LET somebody do it.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -378,6 +397,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
   /* Stage 21: 娄 of 楼; 酉 of 酒; the hand 手 of 拿; the heart 心 of 思 and 意; the cloth 巾 of 帮 */ 楼: [4, 5, 6, 7, 8, 9, 10, 11, 12], 酒: [3, 4, 5, 6, 7, 8, 9], 拿: [6, 7, 8, 9], 思: [5, 6, 7, 8], 意: [9, 10, 11, 12], 帮: [6, 7, 8],
+  /* Stage 28: 虫 of 虽; 犬 and the fire of 然; 尤 of 就; 台 of 始, as 女 is in many characters; 隹 of 准; 王 of 望 */ 虽: [3, 4, 5, 6, 7, 8], 然: [4, 5, 6, 7, 8, 9, 10, 11], 就: [8, 9, 10, 11], 始: [3, 4, 5, 6, 7], 准: [2, 3, 4, 5, 6, 7, 8, 9], 望: [7, 8, 9, 10],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

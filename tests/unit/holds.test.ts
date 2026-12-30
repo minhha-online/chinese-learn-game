@@ -16,4 +16,8 @@ describe('words that could both be true', () => {
     expect(holds('出来', '出去')).toBe(false); expect(holds('进来', '进去')).toBe(false); expect(holds('里面', '外面')).toBe(false); expect(holds('前面', '后面')).toBe(false); expect(holds('左', '右')).toBe(false); expect(holds('左边', '右边')).toBe(false); expect(holds('过来', '过去')).toBe(false);
     expect(holds('上来', '上去')).toBe(false); expect(holds('下来', '下去')).toBe(false); expect(holds('上面', '下面')).toBe(false); expect(holds('回来', '回去')).toBe(false); expect(holds('床', '桌子')).toBe(false);
   });
+  it('know the words of the birthday (Stage 28)', () => {
+    for (const [a, b] of [['但', '但是'], ['这么', '这样'], ['那么', '那样'], ['开始', '开'], ['希望', '想']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['因为', '所以'], ['虽然', '但是'], ['这么', '那么'], ['这样', '那样'], ['开始', '完'], ['自己', '一起']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

@@ -16,6 +16,7 @@ import { handset, wired, type Wired } from './phone';
 import { afloat, riverbank, type Afloat, type Bank } from './river';
 import { hotelHall, hotelProp, type HotelProp } from './hotel';
 import { stopProp, stopSquare, type StopProp } from './stop';
+import { onemoreProp, type OnemoreProp } from './onemore';
 import { doorBackdrop, doorProp, type DoorProp } from './door';
 import { WEAR, WARES, shop, type Ware, type Wear } from './shop';
 import { addPlace, cast, world } from './scene';
@@ -32,7 +33,7 @@ export type Food = 'rice' | 'bread' | 'noodles' | 'dumplings' | 'dish' | 'ricelo
 /** A lantern with a name on it; a + behind the name adds how it is said, and without a name the paper is bitten. */
 export type Lamp = `lamp${string}`;
 /** A number tells several of one kind apart. */
-export type Thing = Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp | DoorProp | HotelProp | `${'stopsign' | 'ticket' | 'bus' | 'metro' | 'taxi'}${1 | 2}` | `${'heatlow' | 'heatmid' | 'heathigh' | 'dayview' | 'nightview'}${1 | 2 | 3}` | `desk${1 | 2 | 3}` | Ware | `${Ware}${1 | 2 | 3}` | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | `${'cat' | 'dog' | 'home' | 'apples'}${1 | 2 | 3}` | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
+export type Thing = Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp | DoorProp | HotelProp | OnemoreProp | `${'stopsign' | 'ticket' | 'bus' | 'metro' | 'taxi'}${1 | 2}` | `${'heatlow' | 'heatmid' | 'heathigh' | 'dayview' | 'nightview'}${1 | 2 | 3}` | `desk${1 | 2 | 3}` | Ware | `${Ware}${1 | 2 | 3}` | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | `${'cat' | 'dog' | 'home' | 'apples'}${1 | 2 | 3}` | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
 /** What stands where. open: a hamper with its lid up. crown: the cow is a guest now. */
 export const spread = new Map<Thing, { x: number; z: number; y?: number; r?: number; open?: boolean; crown?: boolean; size?: number }>();
 /** The lantern at the end: the word on it, and how far it has risen, 0 to 1. The hour is as in setSky. */
@@ -106,7 +107,7 @@ const made = new Map<Thing, THREE.Group>();
 /** The model of a thing, made at the first call. */
 function model(k: Thing): THREE.Group {
   let g = made.get(k);
-  if (!g) { const what = counted(k) ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? doorProp(what) ?? hotelProp(what) ?? MADE[what](); if (!['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep', 'thisone'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
+  if (!g) { const what = counted(k) ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? doorProp(what) ?? hotelProp(what) ?? onemoreProp(what) ?? MADE[what](); if (!what.startsWith('om') && !['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep', 'thisone'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
   return g;
 }
 
@@ -164,7 +165,7 @@ function build(): PicnicPlace {
         const cup = e.drink ? cups[e.drink] : null; if (cup) { cup.visible = true; cup.position.set(e.x + Math.sin(r) * .78, .62, e.z + Math.cos(r) * .78); cup.rotation.y = r; cup.scale.setScalar(1.1); }
         if (e.book) { const o = books[held++]; o.visible = true; o.position.set(e.x + Math.sin(r) * .86, .44, e.z + Math.cos(r) * .86); o.rotation.y = r; o.scale.setScalar(1.15); }
       }
-      for (const k of ['villager', 'pigsy', 'mama', 'tailor', 'teacher', 'doctor', 'keeper', 'daughter', 'grandson', 'an', 'porter', ...KINS] as const) {
+      for (const k of ['villager', 'pigsy', 'mama', 'tailor', 'teacher', 'doctor', 'keeper', 'daughter', 'grandson', 'an', 'porter', 'granny', 'grandpa', ...KINS] as const) {
         const a = guests[k]; if (k === 'villager') cast[k].visible = !!a; if (!a) continue;
         const f = k === 'villager' || k === 'pigsy' ? cast[k] : someone(k); f.visible = true;
         const r = a.r ?? 0, size = f.scale.x, j: Loose = f.userData.j, out = (d: number, y: number, o: THREE.Object3D): void => { o.visible = true; o.position.set(a.x + Math.sin(r) * d * size, y * size, a.z + Math.cos(r) * d * size); o.rotation.y = r; o.scale.setScalar(Math.max(size, .72)); };
