@@ -13,6 +13,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | On branch `claude/nifty-planck-cpheyn`; building from the [plan](design/stage-21-plan.md), connects after Stage 20 |
 | Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | On branch `claude/trusting-rubin-hcu0rs`; building from the [plan](design/stage-22-plan.md), connects after Stage 21 |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; building from the [plan](design/stage-23-plan.md), connects after Stage 22 |
+| HSK 3 story and plans, Stages 29–53 | doing | Codex, 2026-12-30 | Design and coverage of all 497 entries only. Implementation stays unclaimed |
 
 ## Stages
 
