@@ -38,6 +38,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['病人', '病'], ['腿', '脚'], ['牙', '牙刷'], ['洗澡', '洗'], ['需要', '要'], ['刚', '刚刚']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['住院', '出院'], ['担心', '放心'], ['发烧', '感冒'], ['嘴', '牙'], ['感冒', '健康'], ['刷', '洗澡']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the ferry dock (Stage 49)', () => {
+    for (const [a, b] of [['常', '常常'], ['总', '总是'], ['一直', '总是'], ['久', '好久'], ['遇见', '见面'], ['周末', '星期天']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['河', '海'], ['山', '河'], ['环境', '生活'], ['一直', '直到'], ['平时', '周末'], ['船', '车']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the animal park (Stage 38)', () => {
     for (const [a, b] of [['动物', '马'], ['草', '草地'], ['公园', '园'], ['花园', '公园'], ['喜爱', '喜欢'], ['害怕', '怕'], ['可爱', '好看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['马', '牛'], ['牛', '羊'], ['草', '树'], ['爬', '跳'], ['常见', '喜爱'], ['养', '吃']]) expect(holds(a, b), a + b).toBe(false);

@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse' | 'runner';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse' | 'runner' | 'lin';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -216,6 +216,14 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'nurse', long: 1, wide: .31, shape: gown, coat: 0x8fd0b8, legs: C.cream, cuff: 0xffffff, sleeve: 0x8fd0b8, skin: 0xf3c79c, belt: [0xffffff, .29, .86], mood: .04 });
     M(b, box(.42, .52, .05), 0xffffff, 0, .52, .37, -.12); M(b, box(.3, .26, .05), 0xffffff, 0, 1, .26, -.1); M(b, box(.02, .1, .03), C.gold, .1, .98, .31); M(b, ball(.05, 12), C.gold, .1, .9, .33, 0, 0, 0, [1, 1, .4]);
     M(h, ball(.37, 22), 0x5a3424, 0, .37, -.08); for (const s of [-1, 1]) { M(h, ball(.15, 14), 0x5a3424, s * .32, .16, -.12); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); } M(h, tube(.27, .22, .17, 22), 0xffffff, 0, .7, -.02); M(h, box(.17, .05, .03), 0x35a884, 0, .71, .23); M(h, box(.05, .15, .03), 0x35a884, 0, .71, .23); M(h, wire('nursesmile', [[-.07, .16, .33], [0, .115, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** Teacher Lin, who holds the camera and is in no picture (first seen in Stage 49): a blue coat with white dots, her hair in a knot with a pencil through it, and a camera on its strap. */
+  lin: { size: 1, make() {
+    const { g, b, h } = person({ id: 'lin', long: 1, wide: .31, shape: gown, coat: 0x3f7fc0, legs: C.cream, cuff: 0xffffff, sleeve: 0x3f7fc0, skin: 0xf3c79c, belt: [0xffffff, .29, .86], mood: .05 });
+    for (const [a, y, r] of [[-.7, .3, .4], [0, .25, .415], [.7, .3, .4], [-.35, .52, .345], [.35, .52, .345], [-.9, .62, .315], [.9, .62, .315], [0, .7, .305], [-.6, 1.05, .285], [.6, 1.05, .285]]) M(b, ball(.036, 10), 0xffffff, Math.sin(a) * r, y, Math.cos(a) * r);
+    for (const s of [-1, 1]) { const arm = g.userData.j[s < 0 ? 'armL' : 'armR'] as THREE.Object3D; for (const [x, y, z] of [[-.05, -.12, .09], [.05, -.24, .09], [s * .1, -.17, 0]]) M(arm, ball(.028, 8), 0xffffff, x, y, z); M(b, wire('linstrap' + s, [[s * .15, 1.2, .18], [s * .15, 1, .28], [s * .1, .86, .33]], .018), 0x5a3a24); }
+    M(b, box(.3, .2, .14), C.ink, 0, .83, .36); M(b, tube(.075, .075, .1, 18), 0xaab6be, 0, .83, .46, Math.PI / 2); M(b, tube(.052, .052, .11, 18), 0x4a94c4, 0, .83, .465, Math.PI / 2);
+    M(h, ball(.375, 22), 0x2a2430, 0, .38, -.08); M(h, ball(.17, 16), 0x2a2430, 0, .8, -.1); M(h, tube(.022, .022, .55, 8), C.gold, 0, .82, -.06, 0, 0, 1.2); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('linsmile', [[-.07, .16, .33], [0, .115, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The last runner of the race, years later (Stage 43): grey hair under a red band, her old tracksuit, and the medal that she did win. */
   runner: { size: 1, make() {

@@ -507,6 +507,27 @@ export const PICTURES: Record<string, Picture> = {
   需要: W('<path d="M20 34Q6 34 8 22Q12 12 26 16Q36 2 52 8Q66 2 74 16Q92 14 92 26Q90 34 78 34ZM30 42V50M50 42V50M70 42V50M20 94Q30 76 50 76Q70 76 80 94M50 76V60M50 66L40 58M50 64L60 56"/>', '需 cần, như cây chờ mưa 雨 + 要 muốn: CẦN.', '需, what waits for rain 雨 + 要 to want: to NEED.'),
   刚: P('<circle cx="42" cy="54" r="36"/><path d="M42 54V30M42 54L58 60M42 18V10M34 8H50M84 30V78M94 44V64"/>', '冈 cho âm, 刂 con dao ở bên phải: VỪA xong, nhanh như cắt.', '冈 (gāng) for the sound and 刂, a knife, on the right: only JUST now.'),
   刚刚: W('<circle cx="28" cy="50" r="22"/><circle cx="74" cy="50" r="22"/><path d="M28 50V34M28 50L38 54M74 50V34M74 50L84 54M28 22V16M74 22V16M12 88H90"/>', '刚 nói hai lần: VỪA MỚI đây thôi.', '刚 said twice: only a moment ago, JUST now.'),
+  // Stage 49, The quiet bank.
+  河: P('<path d="M4 22Q24 10 40 24T76 24T96 18M4 82Q24 70 40 84T76 84T96 78"/><path d="M28 54Q46 38 64 54Q46 70 28 54ZM28 54L14 44V64ZM54 51V53"/>', 'nước 氵 + 可 cho âm: con SÔNG.', 'water 氵 + 可 (kě) for the sound: a RIVER.'),
+  海: P('<path d="M4 62Q14 50 24 62T44 62T64 62T84 62T98 58M4 82Q14 70 24 82T44 82T64 82T84 82T98 78M34 48H74L66 58H42ZM54 48V12L72 40H54"/><circle cx="16" cy="22" r="9"/>', 'nước 氵 + 每 mỗi, giọt nào cũng về đó: BIỂN.', 'water 氵 + 每 every, as every drop ends there: the SEA.'),
+  船: P('<path d="M8 54H92L78 80H22ZM30 54V34H66V54M42 34V44M54 34V44M4 92Q14 84 24 92T44 92T64 92T84 92T98 88"/>', 'bên trái là 舟, con thuyền nhỏ: THUYỀN, tàu.', '舟, a small boat, is on the left: a BOAT, a ship.'),
+  山: P('<path d="M4 88L30 44L42 60L58 14L96 88ZM47 44L56 50L68 42"/>', 'ba ngọn nhô lên: NÚI.', 'three peaks: a MOUNTAIN.'),
+  环境: W('<path d="M14 88H86M30 88V62M30 62Q10 60 14 42Q18 24 32 26Q48 26 46 44Q48 60 30 62M68 88V74M60 74Q56 60 68 58Q80 60 76 74Z"/><path d="M50 4A46 46 0 0 1 94 40M88 32L94 42L98 30"/>', '环 vòng quanh + 境 vùng đất: MÔI TRƯỜNG. Hán Việt là “hoàn cảnh”.', '环 a ring + 境 a place: the ENVIRONMENT.'),
+  生活: W('<path d="M22 52H70V74Q70 88 56 88H36Q22 88 22 74ZM70 58Q88 56 86 68Q84 78 70 76M36 42Q28 34 36 26T36 10M54 42Q46 34 54 26T54 10M10 94H84"/>', '生 sống + 活 sống động, có nước 氵: CUỘC SỐNG. Hán Việt là “sinh hoạt”.', '生 to be alive + 活 lively, with water 氵: LIFE.'),
+  安静: W('<circle cx="50" cy="46" r="36"/><path d="M34 38Q38 34 42 38M58 38Q62 34 66 38M50 52V96M44 60H50M44 94H58"/>', '安 yên ổn + 静 không tiếng động: YÊN TĨNH.', '安 peaceful + 静 still: QUIET.'),
+  习惯: W('<circle cx="60" cy="16" r="9"/><path d="M56 28L46 54L62 68L56 92M46 54L30 68L12 66M54 34L72 46L84 38M52 36L36 34L30 46M4 20A26 26 0 0 1 28 6M22 2L30 6L24 14"/>', '习 tập đi tập lại + 惯 quen: THÓI QUEN. Hán Việt là “tập quán”.', '习 to practise + 惯 used to: a HABIT, to be USED TO.'),
+  平时: W('<path d="M8 24H72V88H8ZM8 40H72M22 14V30M58 14V30M20 52H28M36 52H44M52 52H60M20 64H28M36 64H44M52 64H60M20 76H28M36 76H44M82 40H96M82 56H96"/>', '平 bằng phẳng, bình thường + 时 lúc: THƯỜNG NGÀY.', '平 even, ordinary + 时 a time: USUALLY, on ordinary days.'),
+  周末: W('<path d="M4 40H96V72H4ZM17 40V72M30 40V72M43 40V72M56 40V72M69 30H96V82H69ZM82 30V82M72 56L75 60L80 50M85 56L88 60L93 50"/>', '周 tuần + 末 cuối, ngọn cây 木: CUỐI TUẦN.', '周 a week + 末 the end, the tip of a tree 木: the WEEKEND.'),
+  常: P('<path d="M50 8A40 40 0 1 1 14 34M14 34L10 18M14 34L30 30M34 52L46 64L68 40"/>', 'có 巾, tấm khăn ngày nào cũng dùng: HAY, THƯỜNG.', 'with 巾, a cloth in use every day: OFTEN.'),
+  常常: W('<path d="M10 14H90V90H10ZM10 30H90M20 44L25 50L33 40M43 44L48 50L56 40M66 44L71 50L79 40M20 70L25 76L33 66M43 70L48 76L56 66"/>', '常 nói hai lần: THƯỜNG XUYÊN.', '常 said twice: OFTEN, again and again.'),
+  总: P('<path d="M50 92Q12 64 20 38Q34 18 50 40Q66 18 80 38Q88 64 50 92ZM34 54H66M34 66H66M50 6V18M26 10L32 20M74 10L68 20"/>', 'trái tim 心 ở dưới, trước sau như một: LUÔN; cũng là “tổng”.', 'the heart 心 below, always the same: ALWAYS; also a total.'),
+  总是: W('<path d="M10 14H90V90H10ZM10 30H90M18 44L23 50L31 40M43 44L48 50L56 40M68 44L73 50L81 40M18 70L23 76L31 66M43 70L48 76L56 66M68 70L73 76L81 66"/>', '总 luôn + 是 là: LUÔN LUÔN, không sót lần nào.', '总 always + 是 to be: ALWAYS, without a gap.'),
+  一直: W('<path d="M6 50H84M72 38L86 50L72 62M6 38V62"/><circle cx="46" cy="22" r="13"/><path d="M46 14V22L52 26"/>', '一 một + 直 thẳng: SUỐT, một mạch; đi THẲNG.', '一 one + 直 straight: ALL ALONG; STRAIGHT on.'),
+  直到: W('<path d="M6 50H66M54 38L68 50L54 62M80 10V90M80 14L98 22L80 32"/>', '直 thẳng + 到 tới: MÃI ĐẾN.', '直 straight + 到 to arrive: UNTIL.'),
+  久: P('<path d="M26 8H74M26 92H74M32 8Q32 34 50 50Q68 66 68 92M68 8Q68 34 50 50Q32 66 32 92M40 26H60M42 82Q50 68 58 82"/>', 'người đi mà có nét kéo lại: LÂU.', 'somebody held back as they walk: LONG, of time.'),
+  好久: W('<path d="M8 14H44V56H8ZM8 26H44M56 30H92V72H56ZM56 42H92M46 78L56 88L46 98M4 88H54"/><path d="M18 36H34M18 46H28M66 52H82M66 62H76"/>', '好 rất + 久 lâu: LÂU LẮM RỒI.', '好 quite + 久 long: a LONG TIME.'),
+  见面: W('<circle cx="24" cy="36" r="17"/><circle cx="76" cy="36" r="17"/><path d="M30 32H32M68 32H70M28 44Q34 46 36 42M64 42Q66 46 72 44M6 90Q6 62 24 62Q36 62 42 72H58Q64 62 76 62Q94 62 94 90"/>', '见 thấy + 面 mặt: GẶP MẶT.', '见 to see + 面 a face: to MEET.'),
+  遇见: W('<path d="M4 88Q20 60 42 50M96 88Q80 60 58 50M34 44L46 48L42 60M66 44L54 48L58 60M50 6V26M50 34V36M28 14L36 24M72 14L64 24"/>', '遇 gặp trên đường, có 辶 + 见 thấy: TÌNH CỜ GẶP.', '遇 to meet on the way, with 辶 + 见 to see: to RUN INTO.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -530,6 +551,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 36: the four drops of 蕉; 羊 of 鲜; 米 of 糖; 甘 of 甜; the right side of 凌; 中 of 种; 及 of 极 */ 蕉: [11, 12, 13, 14], 鲜: [8, 9, 10, 11, 12, 13], 糖: [0, 1, 2, 3, 4, 5], 甜: [6, 7, 8, 9, 10], 凌: [2, 3, 4, 5, 6, 7, 8, 9], 种: [5, 6, 7, 8], 极: [4, 5, 6],
   /* Stage 38: the four drops of 熊; the tree 木 of 树 */ 熊: [10, 11, 12, 13], 树: [0, 1, 2, 3],
   /* Stage 43: the fire 火 of 烧; 退 of 腿; 却 of 脚; the mouth 口 of 嘴; 而 of 需 */ 烧: [0, 1, 2, 3], 腿: [4, 5, 6, 7, 8, 9, 10, 11, 12], 脚: [4, 5, 6, 7, 8, 9, 10], 嘴: [0, 1, 2], 需: [8, 9, 10, 11, 12, 13],
+  /* Stage 49: 舟 of 船; 争 of 静; 贯 of 惯; 禺 of 遇 */ 船: [0, 1, 2, 3, 4, 5], 静: [8, 9, 10, 11, 12, 13], 惯: [3, 4, 5, 6, 7, 8, 9, 10], 遇: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
