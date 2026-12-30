@@ -27,7 +27,7 @@ const CHAPTERS: Chapter[] = [
 CHAPTERS.forEach(checkChapter);
 
 const LEADS: [string, string, string, string[]][] = [
-  ['ia_intro', 'ia_teach1', 'ia_end', ['hsk2_0089', 'hsk2_0124', 'hsk2_0155', 'hsk2_0123', 'hsk2_0125', 'hsk2_0154', 'hsk2_0159']],
+  ['oc_end', 'ia_intro', 'ia_end', ['hsk2_0089', 'hsk2_0124', 'hsk2_0155', 'hsk2_0123', 'hsk2_0125', 'hsk2_0154', 'hsk2_0159']],
   ['ia_end', 'ib_intro', 'ib_end', ['hsk2_0074', 'hsk2_0061', 'hsk2_0017', 'hsk2_0007', 'hsk2_0103', 'hsk2_0029']],
   ['ib_end', 'ic_intro', 'ic_end', ['hsk2_0059', 'hsk2_0060', 'hsk2_0116', 'hsk2_0012', 'hsk2_0006', 'hsk2_0005', 'hsk2_0151']],
 ];

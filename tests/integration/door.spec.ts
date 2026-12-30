@@ -1,6 +1,6 @@
 // Stage 20, A door with two outsides (design/stage-20-plan.md), played in the single-file build.
 import { expect, test, type Page } from '@playwright/test';
-import { IDS, checkChapter, kept, panel, pick, spoken, tallFont, torn, visit, type Chapter } from './meadow';
+import { IDS, checkChapter, checkSight, kept, panel, pick, spoken, torn, visit, type Chapter } from './meadow';
 import { KEY } from './player';
 
 test.setTimeout(240_000);
@@ -169,31 +169,12 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 const SIGHT = [
-  ['oa_intro', 'child'], ['oa_intro', 'an'], ['oa_intro', 'eater'],
-  ['oa_end', 'child'], ['oa_end', 'an'], ['oa_end', 'eater'],
-  ['ob_intro', 'an'], ['ob_intro', 'child'], ['ob_intro', 'eater'],
-  ['ob_end', 'an'], ['ob_end', 'child'], ['ob_end', 'eater'],
-  ['oc_intro', 'an'], ['oc_intro', 'child'], ['oc_intro', 'eater'],
-  ['oc_board', 'an'], ['oc_board', 'child'], ['oc_board', 'eater'],
-  ['oc_end', 'an'], ['oc_end', 'child'], ['oc_end', 'eater'],
+  ['oa_intro', ['child', 'an', 'eater']],
+  ['oa_end', ['child', 'an', 'eater']],
+  ['ob_intro', ['an', 'child', 'eater']],
+  ['ob_end', ['an', 'child', 'eater']],
+  ['oc_intro', ['an', 'child', 'eater']],
+  ['oc_board', ['an', 'child', 'eater']],
+  ['oc_end', ['an', 'child', 'eater']],
 ] as const;
-for (const [name, viewport] of SCREENS) for (const [step, who] of SIGHT) test(`the ${who} is in plain sight at ${step} (${name})`, async ({ page }) => {
-  await page.setViewportSize(viewport);
-  const p = await visit(page, 'picnic', { step, query: '' });
-  if (name === 'phone') await tallFont(page);
-  await p.wait(140); await p.shot(`sight-${name}-${step}`);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number; clear: boolean } | null>)[who];
-  expect(at).not.toBeNull();
-  expect(at!.x > 20 && at!.x < viewport.width - 20, JSON.stringify(at)).toBe(true);
-  expect(at!.y > 40 && at!.y < await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top), `above the panel: ${JSON.stringify(at)}`).toBe(true);
-  expect(at!.clear, 'nobody stands in front').toBe(true);
-});
-
-for (const [step, who] of SIGHT.filter(([s]) => /_(intro|board)$/.test(s))) test(`a beginner's longer text leaves the ${who} in plain sight at ${step} on a phone`, async ({ page }) => {
-  await page.setViewportSize(SCREENS[1][1]);
-  const p = await visit(page, 'picnic-beginner', { step });
-  await tallFont(page);
-  await p.wait(140);
-  const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number } | null>)[who]!;
-  expect(at.y).toBeLessThan(await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top) - 12);
-});
+checkSight(SIGHT);
