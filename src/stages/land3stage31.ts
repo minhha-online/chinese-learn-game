@@ -171,7 +171,7 @@ const ONE: Record<string, Step> = {
   })),
   l3s31a_turn: wagon(turnStep()),
   l3s31a_say: wagon(counted(() => { turnA = 0; }, errands(beside(askSeller), {
-    who: 'wukong', words: ['请', '看', '地图', '家', '东', '先', '向', '北'], whole: true, next: 'l3s31a_ink2',
+    who: 'wukong', words: ['请', '看', '地图', '家', '在', '东', '先', '向', '北', '走'], whole: true, next: 'l3s31a_ink2',
     after: V('Người bán và biển bắt tay làm hòa. Họ chỉ đứng ở hai mặt của một tấm ảnh!', 'The seller and the sea shake hands. They only stood on two sides of one picture!'), rounds: SELLER_ASKS,
   }))),
   l3s31a_ink2: wagon(mend({
@@ -364,7 +364,7 @@ const TWO: Record<string, Step> = {
     after: V('Bắc, nam, đông: bạn biết quê của mọi người rồi!', 'North, south, east: now you know where everybody is from!'),
   })),
   l3s31b_say: wagon(counted(() => { turnB = 0; }, errands(beside(askTurn), {
-    who: 'wukong', words: ['往', '东南', '走', '车站', '东北', '她', '来自', '南方'], whole: true, next: 'l3s31b_ink2',
+    who: 'wukong', words: ['往', '东南', '走', '车站', '在', '东北', '她', '来自', '南方'], whole: true, next: 'l3s31b_ink2',
     after: V('Rẽ đường thì dùng la bàn, hỏi quê thì dùng 方. Bạn dùng đúng cả hai!', 'Compass words for the turns, 方 for the homes. You had both right!'), rounds: TURN_ASKS,
   }))),
   l3s31b_ink2: wagon(mend({
@@ -379,7 +379,7 @@ const TWO: Record<string, Step> = {
     after: V('Vé nào cũng có tên quê nhà.', 'Every ticket has the name of a home on it.'),
   })),
   l3s31b_pig: wagon(readable(lies({
-    words: ['北方', '东方', '西南', '东北'], next: 'l3s31b_end',
+    words: ['北方', '东方', '西南', '西北'], next: 'l3s31b_end',
     say: V('Lượt hai: tấm kính bị lật mặt, và Bát Giới đọc bản đồ từ phía sau. Khớp thì tới 对, không khớp thì tới 不对!', 'Second pass: the glass is turned, and Pigsy reads the map from behind. If it fits, walk to 对. If not, to 不对!'),
     after: V('Bát Giới đi vòng ra mặt trước. “Ơ, sao lại có hai cái nhà ga?”', 'Pigsy walks round to the front. “Hey, why are there two stations?”'),
     rounds: [
@@ -524,7 +524,7 @@ const THREE: Record<string, Step> = {
     after: V('Gần, giữa, khắp nơi: bạn tìm ra hết!', 'Near, middle, everywhere: you found them all!'),
   })),
   l3s31c_say: wagon(counted(() => { turnC = 0; }, errands(beside(askTown), {
-    who: 'wukong', words: ['车站', '附近', '这个', '城市', '大', '我', '在', '中间'], whole: true, next: 'l3s31c_ink2',
+    who: 'wukong', words: ['车站', '就', '附近', '这个', '城市', '大', '我', '在', '中间'], whole: true, next: 'l3s31c_ink2',
     after: V('An An tìm thấy bạn rồi! Giờ tìm chỗ các con phố gặp nhau.', 'An has found you! Now find the place where the streets meet.'), rounds: TOWN_ASKS,
   }))),
   l3s31c_ink2: wagon(mend({
