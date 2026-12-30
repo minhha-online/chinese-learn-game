@@ -88,6 +88,8 @@ As in Stages 9 to 13 (`src/game/skill.ts`), fitted anew at the start of each cha
 - The small fan stood right in front of the dragon's face. The low quilt is in the middle now.
 - At the last question the middle board hid the dragon, just when it bows its head to the player. It hovers above the boards now, and it is well enough to fly.
 
+- With a way on, the end of Stage 13 has three buttons, and on GitHub's slightly taller font its card covered the text on a phone. The text is shorter now, and no longer says “until next time”. Stage 16 adds the same button to `dc_end`: check it on a phone.
+
 ## In the one story
 
 - `tc_end`, the end of Stage 13, leads on to `da_intro`, because Stage 14 was not on `main` yet when this stage was finished. A stage that opens only by a hidden address is not allowed.
