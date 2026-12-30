@@ -118,6 +118,8 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
+/** The large text sets the marks of the font. */
+const marks = (zh: string): string => zh.replaceAll('，', ', ').replace('。', '.');
 /** Read, not heard: the wish stands there in Chinese only, and a slip takes nothing back. */
 const READ: [string, [string, string][]][] = [
   ['ib_beds', [['我要大床。', 'big'], ['我要小床。', 'small'], ['我不要床，我在桌子下面睡觉。', 'under']]],
@@ -126,10 +128,10 @@ const READ: [string, [string, string][]][] = [
 for (const [step, wishes] of READ) test(`${step}: a wish is read, not said, and what was given stays given after a slip`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
   for (const [i, [zh, id]] of wishes.entries()) {
-    await p.wait(30); expect(await panel(page)).toContain(zh);
+    await p.wait(30); expect(await panel(page)).toContain(marks(zh));
     expect((await spoken(page)).some(e => e.includes(zh)), 'not said before it is answered').toBe(false);
     const s = await p.state(); expect(s.targets.length).toBe(4);
-    if (i === 1) { await pick(p, s.targets.find(t => t.id !== id)!.id); await p.wait(30); expect(await panel(page), 'the same wish is still there').toContain(zh); expect((await p.state()).targets.length).toBe(3); }
+    if (i === 1) { await pick(p, s.targets.find(t => t.id !== id)!.id); await p.wait(30); expect(await panel(page), 'the same wish is still there').toContain(marks(zh)); expect((await p.state()).targets.length).toBe(3); }
     await pick(p, id); await p.wait(170);
   }
   expect((await p.state()).solved).toBe(true); expect(p.errors).toEqual([]);

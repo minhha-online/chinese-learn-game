@@ -5,7 +5,7 @@ import { FONT } from '../fonts';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, kin, mat, ring, roofGeo, tube } from './models';
 
 export type HotelProp =
-  | 'floortwo' | 'floorthree' | 'booktop' | 'catunder' | 'upcome' | 'upgo' | 'downcome' | 'downgo' | 'landing' | 'slippers' | 'trunk'
+  | 'floortwo' | 'floorthree' | 'booktop' | 'catunder' | 'upcome' | 'upgo' | 'downcome' | 'downgo' | 'landing' | 'housefeet' | 'trunk'
   | 'hotelfront' | 'roomtwo' | 'roomone' | 'bedman' | 'bedbig' | 'bedsmall' | 'bigbag' | 'nook' | 'bagshut' | 'bagopen' | 'bagpillows' | 'dooropening' | 'offer' | 'bagonbed' | 'bagunderbed' | 'invites'
   | 'backcome' | 'backgo' | 'getup' | 'asleep' | 'askclock' | 'bagpile' | 'carrytwo' | 'armchair' | 'portersleep' | 'classphoto' | 'thisone';
 
@@ -104,7 +104,8 @@ const MADE: Record<HotelProp, () => THREE.Group> = {
   catunder() { const g = new THREE.Group(); desk(g); puss(g, -.05, 0, .1); arrow(g, [1.2, .32], [.55, .32], .4); return g; },
   upcome: () => stairs('up', 'top'), upgo: () => stairs('up', 'bottom'), downcome: () => stairs('down', 'bottom'), downgo: () => stairs('down', 'top', true),
   landing,
-  slippers() { const g = new THREE.Group(); for (const s of [-1, 1]) { M(g, ball(.2, 14), 0xf28fae, s * .24, .1, s * .1, 0, 0, 0, [.8, .4, 1.5]); M(g, ball(.17, 14), 0xffd9e4, s * .24, .16, .1 + s * .1, 0, 0, 0, [.95, .7, .8]); } return g; },
+/* A pair of open slippers: a sole, a strap over the toes and a bow. */
+  housefeet() { const g = new THREE.Group(); for (const s of [-1, 1]) { const o = G(g, s * .26, 0, s * .1); o.rotation.y = s * -.15; M(o, ball(.24, 16), 0xffe3ea, 0, .06, 0, 0, 0, 0, [.8, .25, 1.6]); M(o, ball(.22, 16), 0xe0457a, 0, .1, .16, 0, 0, 0, [.95, .8, .8]); M(o, ball(.07, 10), C.gold, 0, .27, .2, 0, 0, 0, [1.4, .8, .8]); } return g; },
   trunk() { const g = new THREE.Group(); suitcase(g, 0, 0, 0, 1.15, LEATHER); M(g, box(.34, .22, .03), 0xfff1cf, .3, .5, .27, 0, 0, -.2); return g; },
   hotelfront() {
     const g = new THREE.Group(); M(g, box(2, .1, 1.1), 0xc89a62, 0, .05, 0); M(g, box(1.8, 1.5, .8), WALL, 0, .85, -.1); M(g, box(1.96, .12, .96), RED, 0, 1.64, -.1); M(g, box(.62, .82, .06), 0x3b6ca8, 0, .51, .32); M(g, box(.9, .08, .5), RED, 0, 1, .5);

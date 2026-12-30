@@ -113,7 +113,7 @@ const STEP_CALLS: Call[] = [
 const climbs = (up: boolean) => (_: string[], right: boolean): void => {
   clearCloth(); const s = stairs(.9, .1, .92), mine = up ? s.top : s.foot, far = up ? s.foot : s.top;
   it(mine.x, mine.z, { y: mine.y, mood: right ? 'cheer' : 'sad' });
-  if (right) { an(s.half.x, s.half.z + .1, { y: s.half.y, mood: 'cheer' }); show('trunk', up ? s.foot.x + .1 : s.foot.x + 1, 1.3, .55); } else { an(far.x, far.z, { y: far.y, mood: 'sad' }); show('slippers', -.6, 1.5, 1.2); }
+  if (right) { an(s.half.x, s.half.z + .1, { y: s.half.y, mood: 'cheer' }); show('trunk', up ? s.foot.x + .1 : s.foot.x + 1, 1.3, .55); } else { an(far.x, far.z, { y: far.y, mood: 'sad' }); show('housefeet', -.6, 1.5, 1.2); }
   poof(right);
 };
 const SLIP = V('Đôi dép tới trước, chủ dép thì chưa!', 'The slippers arrive, their owner does not!');
@@ -575,13 +575,13 @@ const THREE: Record<string, Step> = {
     get only() { return { 起: PARTS.起, ...gaps({ 回: [2, 3, 4], 来: [4, 5, 6], 去: [2, 3, 4] }) }; },
     holes: [
       { hz: '你回来吧', at: [1, 2], caption: V('quay lại đây đi', 'come back here'), line: lineOf('ho_come_back') },
-      { hz: '我回去了', at: [1, 2], caption: V('mình về đây', 'I am going back'), line: lineOf('ho_going_back') },
-      { hz: '请站起来', at: [2, 3], caption: V('xin đứng dậy', 'please stand up'), line: lineOf('ho_stand_up') },
+      { hz: '我回去了', at: 2, caption: V('mình về đây', 'I am going back'), line: lineOf('ho_going_back') },
+      { hz: '请站起来', at: 2, caption: V('xin đứng dậy', 'please stand up'), line: lineOf('ho_stand_up') },
     ],
     say: i => [
       V('Sổ lễ tân lem hết mực! “Bạn QUAY LẠI ĐÂY đi”: tô một lần, rồi tự viết.', 'The front desk book is all smudged! “COME BACK here”: trace it once, then write it yourself.'),
-      V('“Mình ĐI VỀ đây”: viết cả hai chữ.', '“I am GOING BACK”: write both characters.'),
-      V('“Xin ĐỨNG DẬY”: viết cả hai chữ.', '“Please stand UP”: write both characters.'),
+      V('“Mình ĐI VỀ đây”: xa người nghe, vậy chữ sau là gì?', '“I am GOING BACK”: away from here, so which character comes second?'),
+      V('“Xin ĐỨNG DẬY”: viết chữ đứng trước 来.', '“Please stand UP”: write the character before 来.'),
     ][i],
     after: V('Sổ sạch đẹp rồi! Giờ học cách nhờ người ta giúp.', 'A clean book again! Now learn how to ask for help.'),
   })),
@@ -619,7 +619,7 @@ const THREE: Record<string, Step> = {
     say: V('Hỏi giờ, gọi người, giúp ai, hay giới thiệu ai? Nghe rồi chọn!', 'Asking the time, calling for help, helping, or introducing? Listen and choose!'),
     after: V('Bốn câu lịch sự, hiểu cả bốn!', 'Four polite lines, and you understood all four!'),
   }),
-  ic_say: inside(errands(host, {
+  ic_say: inside(halves(errands(host, {
     who: 'wukong', words: ['起来', '回去', '找', '不好意思', '帮忙'], whole: true, next: 'ic_ink2',
     after: V('Cả An An lẫn Bát Giới đều chạy tới. Lần đầu tiên có người giúp bác khuân vác!', 'Both An and Pigsy come running. For the first time somebody helps the porter!'),
     rounds: [
@@ -627,7 +627,7 @@ const THREE: Record<string, Step> = {
       { slots: [['你', '我'], ['回去', '回来'], ['找她', '找他']], want: ['你', '回去', '找她'], about: ['回去', '回去', '找'], line: lineOf('ho_fetch_her'), does: fetchAct, gag: fetchGag, say: V('Bà khách còn ở phòng cũ. Bảo Bát Giới: BẠN QUAY VỀ ĐÓ TÌM CÔ ẤY!', 'The lady is still in her old room. Tell Pigsy: GO BACK AND FIND HER!'), said: V('Bà khách tới rồi! Còn chiếc túi cuối cùng, nặng quá.', 'The guest is here! One last bag, and it is so heavy.') },
       { slots: [['不好意思', '没关系'], ['请来', '别来'], ['帮忙', '睡觉']], want: ['不好意思', '请来', '帮忙'], about: ['不好意思', '帮忙', '帮忙'], line: lineOf('ho_sorry_help'), does: askAct, gag: askGag, say: V('Nhờ mọi người thật lịch sự: NGẠI QUÁ, XIN ĐẾN GIÚP MỘT TAY!', 'Ask everybody politely: EXCUSE ME, PLEASE COME AND HELP!') },
     ],
-  })),
+  }))),
   ic_ink2: inside(mend({
     who: 'tripitaka', words: ['不好意思', '帮忙', '帮', '位'], hide: true, next: 'ic_carry',
     get only() { return { 意: PARTS.意, 思: PARTS.思, 帮: PARTS.帮, ...gaps({ 忙: [3, 4, 5], 位: [2, 3, 4, 5, 6] }) }; },
@@ -668,14 +668,14 @@ const THREE: Record<string, Step> = {
   }))),
   ic_sleep: inside(halves(tell({
     who: 'villager', name: () => PORTER, line: () => 'ho_sleep', next: 'ic_end', watch: LONG,
-    enter: () => { show('portersleep', 0, -2.2, 1); an(1.9, -2.5, { r: -.4 }); put('pigsy', -2, -2.5, { r: .4 }); it(3, -2.5, { r: -.4 }); place(4.8, .6); },
-    text: () => V('Vừa trèo lên xe đẩy là bác ngủ ngay! Bác gối đầu lên một quyển vở học sinh. Giữa trang vở kẹp một tấm ảnh lớp...', 'He climbs on the cart and is asleep at once! His pillow is a school exercise book. Between its pages is a class photo...'),
+    enter: () => { show('portersleep', 0, -2, 1); show('classphoto', 0, -4.1, 1.35); an(1.9, -2.5, { r: -.4 }); put('pigsy', -2, -2.5, { r: .4 }); it(3, -2.5, { r: -.4 }); place(4.8, .6); },
+    text: () => V('Vừa trèo lên xe đẩy là bác ngủ ngay! Bác gối đầu lên một quyển vở học sinh. Trong vở rơi ra một tấm ảnh lớp: một hàng học trò, và một chỗ trống to đùng...', 'He climbs on the cart and is asleep at once! His pillow is a school exercise book. Out of it falls a class photo: a row of children, and one enormous blank space...'),
   }))),
   ic_end: inside({
     who: 'wukong', read: true, apart: true, watch: () => END_VIEW, card: () => wonCard(HOTEL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ia_intro') }],
     enter: () => { show('classphoto', 0, -2.9, 1); show('portersleep', -3.1, -3.2, .8); show('invites', .5, -1.6, .6); an(1.9, -2.4, { r: -.4 }); it(3, -2.5, { r: -.4 }); place(4.8, .4); tomorrow(...HOTEL_C); sfx.win(); },
-    say: V('Trong ảnh có một hàng học trò, và một khoảng trống to đùng. Ai mà to đến mức không vừa tấm ảnh? Nghỉ ở làng rồi đi tìm nhé!', 'In the photo stands a row of children, and one enormous blank space. Who is too big to fit into a picture? Rest in the village, then find out!'),
+    say: V('Lần đầu tiên có người khiêng hành lý giúp bác khuân vác! Nhưng ai mà to đến mức không vừa tấm ảnh lớp? Nghỉ ở làng rồi đi tìm nhé!', 'For the first time, somebody carried the porter’s luggage! But who is too big to fit into a class photo? Rest in the village, then find out!'),
   }),
 };
 
