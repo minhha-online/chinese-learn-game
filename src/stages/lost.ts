@@ -20,10 +20,10 @@ export const POLITE = ['请问', '找', '哪里', '对不起', '没关系', '不
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], NIGHT = -.42;
 const MING = V('Tiểu Minh', 'Xiaoming'), MOTHER = V('Người mẹ', 'The mother'), WOMAN = V('Người phụ nữ áo cam', 'The woman in orange');
 /** The step takes place at the festival, or in the lane behind it. */
-const at = (where: 'fair' | 'lane') => (s: Step): Step => { const { enter } = s; s.enter = () => { scenery.now = where; hour(NIGHT); enter?.(); }; return s; };
+export const at = (where: typeof scenery.now) => (s: Step): Step => { const { enter } = s; s.enter = () => { scenery.now = where; hour(NIGHT); enter?.(); }; return s; };
 const fair = at('fair'), lane = at('lane');
 /** Who comes in with the sound off reads the line instead of hearing it. Then it is no listening test, and proves nothing about the words. */
-const readable = (s: Step): Step => {
+export const readable = (s: Step): Step => {
   const kind = Object.getOwnPropertyDescriptor(s, 'kind')!, words = Object.getOwnPropertyDescriptor(s, 'words')!, task = s.say, { enter } = s; let reading = false;
   const own = <T>(d: PropertyDescriptor): T => (d.get ? d.get.call(s) : d.value) as T;
   return Object.defineProperties(s, {
@@ -33,11 +33,11 @@ const readable = (s: Step): Step => {
   });
 };
 /** The step's own words, when its helper names others. */
-const about = (s: Step, words: string[], card?: string[]): Step => Object.defineProperties(s, { words: { value: words }, ...card && { card: { value: () => pictureCard(card) } } });
+export const about = (s: Step, words: string[], card?: string[]): Step => Object.defineProperties(s, { words: { value: words }, ...card && { card: { value: () => pictureCard(card) } } });
 /** The place is put back by who: they stand beside the boards, in front of nobody. */
-const beside = (who: () => void): Craft => ({ ...craft, settle: () => { clearCloth(); who(); } });
+export const beside = (who: () => void): Craft => ({ ...craft, settle: () => { clearCloth(); who(); } });
 const shine = (y = 1.6): void => burst(0, y, -2, 28, GOLD);
-const child = (x: number, z: number, more: Partial<Guest> = {}): void => put('di', x, z, more), mother = (x: number, z: number, more: Partial<Guest> = {}): void => put('mama', x, z, more);
+export const child = (x: number, z: number, more: Partial<Guest> = {}): void => put('di', x, z, more), mother = (x: number, z: number, more: Partial<Guest> = {}): void => put('mama', x, z, more);
 const small = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, more);
 /** Pigsy, the child and the Word-Eater, who came along. */
 const company = (): void => { put('pigsy', -2.9, -2.8, { r: .3, mood: 'cheer' }); child(-.9, -2.5, { r: .1, mood: 'wave' }); small(.9, -2.6, { r: -.2, mood: 'wave' }); };
@@ -300,7 +300,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Mẹ im lặng rất lâu. Rồi cô nhích sang một bên, nhường nửa bậc cửa. Đứa trẻ nào đi lạc cũng cần có người gọi vào nhà.', 'She says nothing for a long time. Then she moves over and makes room on the doorstep. Every child who is lost needs somebody to call them in.') })),
   lc_thanks: lane(tell({ who: 'wukong', line: () => 'lf_welcome', next: 'lc_end', watch: DOOR, enter: () => { yard(true); mother(.6, -2.8, { mood: 'cheer' }); child(-.7, -2.6, { mood: 'cheer' }); small(-1.9, -2.5, { r: .2, mood: 'cheer' }); place(2.6, -1.4); },
     text: () => V('Mẹ quay sang bạn: “谢谢你！” Bạn biết phải đáp thế nào rồi.', 'She turns to you: “谢谢你！” And you know just what to answer.') })),
-  lc_end: lane({ who: 'wukong', read: true, apart: true, watch: () => DOOR, card: () => wonCard(HOME, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('la_intro') }], enter: () => { yard(true); mother(.6, -2.8, { mood: 'cheer' }); child(-.7, -2.6, { mood: 'cheer' }); small(-1.9, -2.5, { r: .2, mood: 'sad' }); place(2.6, -1.4); me.r = 0; tomorrow(...HOME); sfx.win(); },
-    say: () => V(`小明 về tới nhà rồi. Gió đêm thổi qua. ${itsName()} run cầm cập trong bộ đồ rách như tổ đỉa. Mẹ nhìn nó, rồi nhìn sang tiệm may cuối ngõ... Hẹn bạn lần sau.`, `小明 is home. The night wind blows. ${itsName()} is shivering in its rags. The mother looks at it, and then at the tailor’s shop at the end of the lane... Until next time.`) }),
+  lc_end: lane({ who: 'wukong', read: true, apart: true, next: 'sa_intro', watch: () => DOOR, card: () => wonCard(HOME, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('la_intro') }], enter: () => { yard(true); mother(.6, -2.8, { mood: 'cheer' }); child(-.7, -2.6, { mood: 'cheer' }); small(-1.9, -2.5, { r: .2, mood: 'sad' }); place(2.6, -1.4); me.r = 0; tomorrow(...HOME); sfx.win(); },
+    say: () => V(`小明 về tới nhà rồi. Gió đêm thổi qua. ${itsName()} run cầm cập trong bộ đồ rách như tổ đỉa. Mẹ nhìn nó, rồi nhìn sang tiệm may cuối ngõ... Nghỉ ở đây cũng được, mai đi tiếp.`, `小明 is home. The night wind blows. ${itsName()} is shivering in its rags. The mother looks at it, and then at the tailor’s shop at the end of the lane... A good place to stop for today, or go on.`) }),
 };
 for (const [steps, from] of [[ONE, 'la_intro'], [TWO, 'lb_intro'], [THREE, 'lc_intro']] as const) onMeadow(steps, from, V('Lạc giữa lễ hội', 'Lost at the Festival'));

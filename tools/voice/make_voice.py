@@ -69,9 +69,9 @@ class Speaker:
         self.voice = Kokoro(str(home / "kokoro-v1.1-zh.onnx"), str(home / "voices-v1.1-zh.bin"))
 
     def sounds(self, text):
-        # 哪个 is read něige by the model's dictionary; the word list writes nǎge, as 哪儿 is nǎr. 早上 is written with a light
+        # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
         # second syllable, like 晚上; the tool gives only 晚上 one.
-        return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5")
+        return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5")
 
     def say(self, text, tone=None):
         """The samples of one text. tone: the written tone of a one-syllable word, to pick the clearest take."""

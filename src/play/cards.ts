@@ -185,6 +185,22 @@ export const PICTURES: Record<string, Picture> = {
   边: P('<path d="M20 14H66V60H20ZM78 8V92M90 20V80"/>', '辶 là bước đi, 力 là sức. Đi hết sức thì tới tận mép, tới BÊN rìa!', '辶 is walking, 力 is strength. Walk with all your strength and you reach the edge, the SIDE!', false),
   前: P('<path d="M16 70Q50 92 84 70L92 52H8ZM50 52V14L78 40H50"/>', 'ngày xưa vẽ bàn chân trên một chiếc thuyền: thuyền lướt tới TRƯỚC.', 'once a foot on a boat: the boat glides FORWARD.'),
   后: P('<circle cx="24" cy="26" r="8"/><path d="M24 34V60L14 86M24 60L34 86M44 50H60M52 42L44 50L52 58"/><circle cx="76" cy="38" r="6"/><path d="M76 44V66L68 86M76 66L84 86"/>', 'chữ 後 xưa vẽ bước chân 彳 bị sợi dây níu lại: đi SAU. Nay viết gọn thành 后.', 'the old form 後 shows a step 彳 held back by a thread: left BEHIND. Today it is written 后.'),
+  /* Stage 12, The Costume Shop */
+  店: P('<path d="M50 4V12M14 14H88M22 14V52Q20 78 8 92M50 26V52M50 38H76M36 54H78V88H36Z"/>', '广 là mái hiên. Phần 占, đọc zhàn, cho biết âm. Dưới mái hiên có bày hàng: cửa TIỆM!', '广 is a roof on one side. 占, said zhàn, gives the sound. Wares laid out under a roof: a SHOP!'),
+  商店: W('<path d="M10 34L20 12H80L90 34ZM10 34Q18 46 26 34Q34 46 42 34Q50 46 58 34Q66 46 74 34Q82 46 90 34M18 44V90H82V44M30 56H52V74H30ZM62 56H74V90"/>', '商 buôn bán, như “thương mại” + 店 tiệm: cửa hàng.', '商 trade + 店 shop: a place that trades.'),
+  超市: W('<path d="M6 16H20L32 62H80L90 26H24M34 74H80"/><circle cx="42" cy="86" r="7"/><circle cx="72" cy="86" r="7"/>', '超 vượt hơn + 市 chợ: cái chợ siêu to. Tiếng Việt: siêu thị!', '超 beyond + 市 market: more than a market, a supermarket!'),
+  衣服: W('<path d="M34 12L10 30L20 48L30 42V88H70V42L80 48L90 30L66 12Q50 28 34 12ZM50 24V88"/>', '衣 vẽ một chiếc áo: cổ áo ở trên, hai vạt ở dưới. 服 cũng là áo quần, như “y phục”.', '衣 is a picture of a robe: the collar above, the skirts below. 服 is dress as well.'),
+  穿: P('<path d="M12 90V40Q12 10 50 10Q88 10 88 40V90M30 90L62 34M62 34L42 42M62 34L64 56"/>', '穴 cái lỗ ở trên, 牙 cái răng ở dưới: ngày xưa là chuột khoét lỗ chui qua. Mặc áo cũng là chui đầu qua lỗ!', '穴 a hole above, 牙 a tooth below: once a mouse gnawing through a wall. To dress, you put your head through a hole too!'),
+  件: P('<path d="M50 8Q60 8 60 16Q60 24 50 26V34M50 34L10 58H90ZM26 58V90H74V58"/>', '亻 người, 牛 con bò. Người dắt bò ra chợ đếm từng CON; quần áo thì đếm từng CHIẾC: 件.', '亻 a person, 牛 an ox. Oxen are counted by the head, and clothes by the 件!', false),
+  哪些: W('<path d="M50 40Q38 38 38 26Q40 14 54 14Q68 16 68 28Q66 40 54 46V56M54 66V69"/><circle cx="24" cy="86" r="7"/><circle cx="50" cy="86" r="7"/><circle cx="76" cy="86" r="7"/>', '哪 nào + 些 vài: những cái nào?', '哪 which + 些 some: which ones?'),
+  这个: W('<circle cx="50" cy="72" r="14"/><path d="M50 8V46M38 34L50 46L62 34"/>', '这 này + 个 cái: MỘT cái, ngay gần đây.', '这 this + 个 one: ONE thing, right here.'),
+  那些: W('<circle cx="16" cy="78" r="7"/><path d="M28 70L52 52"/><circle cx="62" cy="36" r="8"/><circle cx="84" cy="36" r="8"/><circle cx="73" cy="18" r="8"/>', '那 kia + 些 vài: NHIỀU cái, ở đằng kia.', '那 that + 些 some: MANY things, over there.'),
+  千: P('<circle cx="50" cy="16" r="9"/><path d="M50 26V90M50 44L24 56M50 44L76 56M30 72H70"/>', 'ngày xưa vẽ một người 人 với một vạch ngang chân: một nghìn người!', 'once a person 人 with a line across the legs: a thousand of them!'),
+  元: P('<circle cx="50" cy="20" r="13"/><path d="M22 42H78M42 42Q42 74 18 88M58 42V76Q58 88 84 82V72"/>', 'ngày xưa vẽ một người với cái đầu thật to: đứng ĐẦU. Nay viết trên bảng giá, còn khi nói thì thường dùng 块.', 'once a person with a big round head: the first. Today it stands on price tags; in speech people mostly say 块.'),
+  几: P('<path d="M22 16H78M30 16V56Q28 80 12 90M70 16V74Q70 88 92 80"/>', 'trông như cái bàn con. Trên bàn có MẤY món? 几 thường hỏi những số nhỏ, dưới mười.', 'it looks like a little table. HOW MANY things are on it? 几 mostly asks for small numbers, under ten.', false),
+  新: P('<path d="M26 10V22M10 24H42M26 24V90M10 46H42M26 56L10 76M26 56L42 76M90 14L62 26V58Q62 80 52 92M62 48H94M80 48V92"/>', '斤 bên phải là cái rìu, bên trái là cái cây: gỗ vừa đốn, còn MỚI tinh!', '斤 on the right is an axe, and a tree stands on the left: wood that was just cut, brand NEW!'),
+  漂亮: W('<path d="M50 12L58 38H86L64 54L72 82L50 66L28 82L36 54L14 38H42ZM10 14L18 22M90 14L82 22M50 92V96"/>', '漂 có 氵 nước, 票 cho biết âm + 亮 sáng: đẹp đến sáng cả mắt!', '漂 has 氵, water, and 票 gives the sound + 亮 bright: so pretty that it shines!'),
+  真: P('<path d="M10 20H90M50 6V20M24 30H76V70H24ZM24 44H76M24 57H76M8 78H92M34 82L18 96M66 82L82 96"/>', 'có con mắt 目 ở giữa: tận mắt thấy thì mới là THẬT!', 'there is an eye 目 in the middle: seen with your own eyes, it is REAL!', false),
   到: P('<path d="M50 10V56M34 40L50 56L66 40M14 72H86M26 84H74"/>', '至 xưa vẽ mũi tên cắm xuống đất: TỚI nơi! 刂 (dao, đọc dāo) cho biết âm.', '至 was once an arrow landing in the ground: it has ARRIVED! 刂, a knife, dāo, gives the sound.'),
 };
 
@@ -195,6 +211,7 @@ export const PARTS: Record<string, number[]> = { 睡: [0, 1, 2, 3, 4], 喝: [0, 
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
   /* Stage 6: 日 is also in 早, so of 晚 it is 免 that is written */ 晚: [4, 5, 6, 7, 8, 9, 10], 起: [0, 1, 2, 3, 4, 5, 6], 班: [0, 1, 2, 3], 觉: [5, 6, 7, 8],
   /* Stage 9: 女 is in many characters, so of 奶 it is 乃 that is written */ 奶: [3, 4],
+  /* Stage 12: 氵 of 漂; the mouth of 商; 召 of 超, as 走 is also in 起; the axe of 新; the feet of 真 */ 漂: [0, 1, 2], 商: [8, 9, 10], 超: [7, 8, 9, 10, 11], 新: [9, 10, 11, 12], 真: [7, 8, 9],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

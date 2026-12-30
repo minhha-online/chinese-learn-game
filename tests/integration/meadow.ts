@@ -28,6 +28,21 @@ export const clear = (page: Page): Promise<boolean> => page.evaluate(() => {
 /** Reads the panel as text: characters are drawn, so their names stand in for them. */
 export const panel = (page: Page): Promise<string> => page.locator('#say').evaluate(e => { const c = e.cloneNode(true) as HTMLElement; c.querySelectorAll('svg').forEach(s => s.replaceWith(s.getAttribute('aria-label') ?? '')); return c.textContent ?? ''; });
 
+/** Chinese words of the panel that are torn: a mark that stands alone in the next row, or a name of two characters in two rows. */
+export const torn = (page: Page): Promise<string[]> => page.evaluate(() => {
+  const out: string[] = [], row = (r: DOMRect): number => r.top + r.height / 2;
+  for (const id of ['say', 'msg']) {
+    const all = [...document.querySelectorAll<SVGElement>(`#${id} svg.hz`)], walk = document.createTreeWalker(document.getElementById(id)!, NodeFilter.SHOW_TEXT);
+    for (const a of all) { const b = a.nextSibling as Element | null; if (b?.nodeName === 'svg' && a.previousSibling?.nodeName !== 'svg' && b.nextSibling?.nodeName !== 'svg' && Math.abs(row(a.getBoundingClientRect()) - row(b.getBoundingClientRect())) > 12) out.push(`${a.getAttribute('aria-label')}|${b.getAttribute('aria-label')}`); }
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) if (/^[.,!?:;”…)]/.test(n.textContent!)) {
+      const r = document.createRange(); r.setStart(n, 0); r.setEnd(n, 1);
+      const last = all.filter(a => a.compareDocumentPosition(n!) & Node.DOCUMENT_POSITION_FOLLOWING).at(-1);
+      if (last && Math.abs(row(r.getBoundingClientRect()) - row(last.getBoundingClientRect())) > 12) out.push(`${last.getAttribute('aria-label')}|${n.textContent!.slice(0, 6)}`);
+    }
+  }
+  return out;
+});
+
 /** The id of every HSK 1 word. */
 export const IDS: Record<string, string> = Object.fromEntries(readdirSync('assets/data/chinese').filter(f => f.startsWith('words_hsk1_')).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as { id: string; hanzi: string }[]).map(w => [w.hanzi, w.id]));
 /** A chapter on the meadow. serve: steps where guests ask for things by ear. lies: the other steps for the ear. tap: what is tried with taps on a phone.
