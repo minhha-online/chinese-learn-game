@@ -92,7 +92,7 @@ const rollStep = (): Step => tryOut({
   lay: () => {
     NAMES.forEach((n, i) => { const x = -4.5 + i * 3; show(BOARDS[n], x, -3, 1); if (i < here) show(BEASTS[n], x, -1.9, .62); else show(BEASTS[n], WAIT[n], .7, .8); });
     if (here < 3) { show('pknext', -4.5 + here * 3, -3, 1); show('pknopen', 4.5, -3, 1); } else show('pkpigframe', 4.5, -2.8, 1);
-    keeper(-3, -3.6, { r: .2, mood: here === 3 ? 'cheer' : 'wave' }); panda(3, -3.6, { r: -.2 });
+    keeper(-4.6, 1, { r: .5, mood: here === 3 ? 'cheer' : 'wave' }); panda(4.6, 1, { r: -.5 });
   },
   trials: [
     calls('horse', V('Dẫn con ngựa đi', 'Lead the horse'), V('Con ngựa hí vang, không chịu đứng: đó không phải tên nó.', 'The horse neighs and will not stay: that is not its name.')),
@@ -280,8 +280,8 @@ const pathStep = (): Step => tryOut({
   after: V('它在树下! Cái bóng nhỏ ôm chặt thân cây, cố trèo lên.', '它在树下! The small shadow hugs the trunk, and tries to climb it.'),
   start: () => { fork = 0; astray = false; }, from: -1.5,
   lay: () => {
-    show(astray ? 'pkframe' : SHADES[FORKS[fork]], 0, -2.7, 1.15); show('pkstree', -2.9, .7, .78); show('pkslawn', 0, 1, .72); show('pksgarden', 2.9, .7, .78);
-    keeper(-3.8, -2.6, { r: .4, mood: astray ? 'sad' : 'wave' }); panda(3.8, -2.6, { r: -.4 });
+    show(astray ? 'pkframe' : SHADES[FORKS[fork]], 0, -2.7, 1.15); show('pkstree', -2.6, .7, .78); show('pkslawn', 0, 1, .72); show('pksgarden', 2.6, .7, .78);
+    keeper(-4.5, -1.2, { r: .5, mood: astray ? 'sad' : 'wave' }); panda(4.5, -1.2, { r: -.5 });
   },
   trials: [
     way('tree', -2.9, V('Theo biển 树下', 'Take the sign 树下')), way('lawn', 0, V('Theo biển 草地', 'Take the sign 草地')), way('garden', 2.9, V('Theo biển 花园', 'Take the sign 花园')),
