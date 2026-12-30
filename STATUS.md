@@ -9,7 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 20, A door with two outsides | doing | Antigravity, 2026-12-30 | Built and connected after Stage 19. Waiting for `Test game` on `main` |
 | Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | Built and connected after Stage 20. Waiting for **Test game** on `main` |
 | Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | Built and tested on branch `claude/trusting-rubin-hcu0rs` ([plan](design/stage-22-plan.md)). Waiting its turn: connects after Stage 21. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; built, all 152 of its tests pass there; waiting its turn to connect after Stage 22 |
@@ -39,7 +38,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 17, The phone call home | on main | - | Not checked by a person: voice, Vietnamese and 13 Hán Việt readings, a real phone, and the step from Stage 16, which the person checks now that Stage 18 is finished |
 | 18, The lanterns return | on main | - | Not checked by a person: voice and song, Vietnamese and 9 Hán Việt readings, a real phone |
 | 19, The stop that ran away | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| 20, A door with two outsides | doing | - | See "Going on now" |
+| 20, A door with two outsides | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 21, The hotel in the luggage rack | doing | - | See "Going on now" |
 | 22, The pupil too big for the photograph | doing | - | See "Going on now" |
 | 23, First place, empty seats | doing | - | See "Going on now" |
@@ -86,8 +85,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 ## Waiting for the person
 
 - The person plays when every stage is done (their word, 2026-12-30). Until then, don't wait for them to play or approve: go on with the next stage.
-- Play Stages 1 to 19, and say which are approved.
-- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 19.
+- Play Stages 1 to 20, and say which are approved.
+- Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 20.
 - Have a native speaker listen to the recorded voice.
 
 ## Latest
@@ -95,6 +94,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-30, Claude: Stage 21 built and connected after Stage 20 (`oc_end -> ia_intro`), with 96 new voice clips.
+- 2026-12-30, Antigravity: Stage 20 is on `main`, every test passed there.
 - 2026-12-30, Antigravity: Stage 20 built and connected after Stage 19 (`rc_end -> oa_intro`) with 83 new Kokoro voice clips, `checkSight`, and the game's own fonts.
 - 2026-12-30, Claude: claimed Stage 25.
 - 2026-12-30, Claude: claimed Stage 24.
@@ -103,4 +103,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 22.
 - 2026-12-30, Claude: claimed Stage 21.
 - 2026-12-30, Antigravity: Stage 19 is on `main`, every test passed there.
-- 2026-12-30, Claude: Stage 17 is on `main`, every test passed there.
