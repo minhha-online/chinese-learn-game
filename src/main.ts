@@ -32,6 +32,7 @@ import './stages/clock';
 import './stages/phone';
 import './stages/river';
 import './stages/stop';
+import './stages/door';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
