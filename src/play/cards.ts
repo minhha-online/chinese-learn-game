@@ -3,6 +3,7 @@ import { tune } from '../config';
 import { book, hanVietOf } from '../content/content';
 import type { Both } from '../game/types';
 import { learned } from '../game/progress';
+import { spelled } from '../game/words';
 import { RULES, T, V, save } from './play';
 import { drawn, svg } from './panel';
 
@@ -423,6 +424,27 @@ export const PICTURES: Record<string, Picture> = {
   地点: W('<path d="M50 78Q20 44 20 30Q22 6 50 6Q78 6 80 30Q80 44 50 78ZM22 92H78"/><circle cx="50" cy="30" r="10"/>', '地 đất + 点 điểm: ĐỊA ĐIỂM đã định sẵn.', '地 ground + 点 a point: a set PLACE, a venue.'),
   地方: W('<path d="M6 24L36 12L64 24L94 12V78L64 90L36 78L6 90ZM36 12V78M64 24V90"/>', '地 đất + 方 phương: NƠI, CHỖ. Đừng nhầm với “địa phương”!', '地 ground + 方 direction: a PLACE, any spot at all.'),
   奇怪: W('<path d="M28 34Q28 10 50 10Q74 10 74 32Q74 46 58 54Q50 58 50 70M12 20L20 30M88 20L80 30M8 56H20M80 56H92"/><circle cx="50" cy="86" r="5"/>', '奇 lạ + 怪 quái: KỲ LẠ!', '奇 odd + 怪 weird: STRANGE!'),
+  // Stage 34, A house in a suitcase.
+  搬: P('<circle cx="50" cy="38" r="9"/><path d="M26 6H74V26H26ZM50 47V70M50 52L30 42V26M50 52L70 42V26M50 70L34 94M50 70L66 94"/>', '扌 bàn tay, 舟 con thuyền chở hàng: KHIÊNG, dời đi.', '扌 a hand, and 舟 a boat for the load: to CARRY, to move.'),
+  搬家: W('<path d="M6 22H60V70H6ZM60 38H80L94 54V70H60M20 54V42L33 32L46 42V54Z"/><circle cx="24" cy="78" r="9"/><circle cx="76" cy="78" r="9"/>', '搬 khiêng + 家 nhà: CHUYỂN NHÀ.', '搬 to carry + 家 home: to MOVE HOUSE.'),
+  房子: W('<path d="M6 50L50 10L94 50M18 42V90H82V42M42 90V62H58V90M28 54H40V66H28ZM62 54H74"/>', '房 nhà (户 cánh cửa ở trên) + 子 cái đuôi nhỏ: cả NGÔI NHÀ.', '房 a house (a door 户 on top) + the little tail 子: a whole HOUSE.'),
+  屋子: W('<path d="M10 12H90V88H10ZM60 88V48H80V88M22 26H46V48H22Z"/><circle cx="36" cy="64" r="7"/><path d="M36 71V88"/>', '尸 mái che + 至 tới nơi + 子: CĂN PHÒNG, vào tận bên trong.', '尸 a roof + 至 to arrive + 子: a ROOM, once you are inside.'),
+  小区: W('<path d="M6 92V12H94V92M18 80V46H36V80ZM44 80V30H62V80ZM70 80V52H86V80ZM6 92H94"/>', '小 nhỏ + 区 khu: KHU NHÀ, khu dân cư.', '小 small + 区 an area: a housing estate, a NEIGHBOURHOOD.'),
+  邻居: W('<path d="M8 90V24H46V90ZM54 90V24H92V90ZM8 24L27 8L46 24M54 24L73 8L92 24"/><circle cx="27" cy="54" r="8"/><circle cx="73" cy="54" r="8"/>', '邻 ở cạnh + 居 ở: HÀNG XÓM. Hán Việt là “lân cư”.', '邻 next door + 居 to live: a NEIGHBOUR.'),
+  沙发: W('<path d="M20 48V28Q20 18 30 18H70Q80 18 80 28V48M6 48Q6 40 13 40Q20 40 20 48V60H80V48Q80 40 87 40Q94 40 94 48V80H6ZM16 80V90M84 80V90"/>', 'ghi lại tiếng “sofa”: 沙 shā + 发 fā. GHẾ SOFA!', 'it copies the sound of “sofa”: 沙 shā + 发 fā. A SOFA!'),
+  冰箱: W('<path d="M24 6H76V94H24ZM24 40H76M34 18V30M34 50V68M62 58V82M50 64L74 76M50 76L74 64"/>', '冰 băng đá + 箱 cái hòm: TỦ LẠNH.', '冰 ice + 箱 a box: a FRIDGE.'),
+  洗衣机: W('<path d="M14 8H86V92H14ZM14 26H86M24 17H38"/><circle cx="50" cy="60" r="23"/><path d="M34 62Q42 52 50 62Q58 72 66 62"/>', '洗 rửa + 衣 áo + 机 máy: MÁY GIẶT.', '洗 to wash + 衣 clothes + 机 a machine: a WASHING MACHINE.'),
+  放: P('<path d="M50 6V40M38 28L50 40L62 28M28 50H72V78H28ZM10 90H90"/>', '方 phương + 攵 bàn tay làm việc: ĐẶT xuống.', '方 a side + 攵 a hand at work: to PUT down.'),
+  把: P('<path d="M8 50H40M28 38L40 50L28 62M52 32H92V68H52ZM52 48H92"/><circle cx="16" cy="22" r="9"/>', '扌 bàn tay nắm lấy món đồ trước, rồi mới nói làm gì với nó.', '扌 a hand takes hold of the thing first, and then you say what happens to it.'),
+  被: P('<path d="M8 32H48V68H8ZM8 48H48M92 50H60M72 38L60 50L72 62"/><circle cx="84" cy="22" r="9"/>', 'món đồ đứng trước, BỊ ai làm gì. Tiếng Việt cũng nói “bị”!', 'the thing comes first: something was done to it BY somebody.'),
+  分开: W('<path d="M6 34H36V70H6ZM64 34H94V70H64ZM50 14V24M50 34V44M50 54V64M50 74V84"/>', '分 chia + 开 mở ra: TÁCH RA.', '分 to divide + 开 open: to SEPARATE, to keep apart.'),
+  打扫: W('<path d="M74 6L46 58M34 52L60 66L48 92H14ZM28 74L24 92M40 78L36 92M76 60V76M68 68H84M84 82V94M78 88H90"/>', '打 làm + 扫 quét: DỌN DẸP nhà cửa.', '打 to do + 扫 to sweep: to CLEAN UP.'),
+  扫: P('<path d="M70 6L44 56M32 50L58 64L46 92H12ZM26 72L22 92M38 78L34 92"/><circle cx="72" cy="84" r="5"/><circle cx="86" cy="78" r="4"/>', '扌 bàn tay + 彐 cái chổi: QUÉT.', '扌 a hand + 彐 a broom: to SWEEP.'),
+  脏: P('<path d="M34 14L10 30L18 46L28 40V90H72V40L82 46L90 30L66 14Q50 28 34 14Z"/><circle cx="42" cy="54" r="6"/><circle cx="58" cy="70" r="8"/><circle cx="56" cy="46" r="3"/>', '月 thân mình + 庄 xóm làng: lấm lem, BẨN.', '月 the body + 庄 a village: DIRTY.'),
+  干净: W('<path d="M50 8L58 42L92 50L58 58L50 92L42 58L8 50L42 42ZM80 12V28M72 20H88M18 74V88M11 81H25"/>', '干 khô + 净 sạch: SẠCH SẼ.', '干 dry + 净 pure: CLEAN.'),
+  '地:hsk3_0089': P('<path d="M6 74H94M20 86H36M50 86H66M80 86H92M50 10V54M36 40L50 54L64 40"/>', '土 đất: MẶT ĐẤT, sàn nhà. Đọc là dì. Hán Việt là “địa”.', '土 earth: the GROUND, the floor. Here it is said dì.'),
+  大小: W('<path d="M6 16H56V84H6ZM68 56H94V84H68Z"/>', '大 to + 小 nhỏ: KÍCH CỠ.', '大 big + 小 small: the SIZE.'),
+  帮助: W('<path d="M4 60L30 48L52 58L74 48L96 60M30 48V80M74 48V80M52 58L40 70M52 34Q34 20 40 12Q48 6 52 16Q56 6 64 12Q70 20 52 34Z"/>', '帮 giúp + 助 (力 là sức): GIÚP ĐỠ.', '帮 to help + 助 (with 力 strength): HELP.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -443,6 +465,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 高: [5, 6, 7, 8, 9], 教: [7, 8, 9, 10], 笔: [6, 7, 8, 9], 懂: [0, 1, 2], 错: [5, 6, 7, 8, 9, 10, 11, 12],
   /* Stage 27: the sun 日 of 晴 and the moon 月 of 阴; 永 of 泳 and 云 of 运; the child under the flag of 游; the right side of 旅; 兆 of 跳; the two feet 舛 of 舞 */ 晴: [0, 1, 2, 3], 阴: [2, 3, 4, 5], 泳: [3, 4, 5, 6, 7], 运: [0, 1, 2, 3], 游: [7, 8, 9, 10, 11], 旅: [4, 5, 6, 7, 8, 9], 跳: [7, 8, 9, 10, 11, 12], 舞: [8, 9, 10, 11, 12, 13],
   /* Stage 29: the side that is not shared: 长 of 张, 氏 of 纸, 言 of 信, the hand 寸 of 封, 攵 of 收, 由 of 邮; bamboo 竹 of 箱; the stone 石 of 码; the cloth 巾 of 带; 子 of 李; the hand 扌 of 接; 可 of 奇; 圣 of 怪 */ 张: [3, 4, 5, 6], 纸: [3, 4, 5, 6], 信: [2, 3, 4, 5, 6, 7, 8], 封: [6, 7, 8], 收: [2, 3, 4, 5], 邮: [0, 1, 2, 3, 4], 箱: [0, 1, 2, 3, 4, 5], 码: [0, 1, 2, 3, 4], 带: [6, 7, 8], 李: [4, 5, 6], 接: [0, 1, 2], 奇: [3, 4, 5, 6, 7], 怪: [3, 4, 5, 6, 7],
+  /* Stage 34: the side that is not shared: the boat 舟 of 搬, 至 of 屋, 令 of 邻, 古 of 居, 少 of 沙, 先 of 洗, 攵 of 放, 巴 of 把, 皮 of 被, the broom 彐 of 扫, 庄 of 脏, 争 of 净, 力 of 助 */ 搬: [3, 4, 5, 6, 7, 8], 屋: [3, 4, 5, 6, 7, 8], 邻: [0, 1, 2, 3, 4], 居: [3, 4, 5, 6, 7], 沙: [3, 4, 5, 6], 洗: [3, 4, 5, 6, 7, 8], 放: [4, 5, 6, 7], 把: [3, 4, 5, 6], 被: [5, 6, 7, 8, 9], 扫: [3, 4, 5], 脏: [4, 5, 6, 7, 8, 9], 净: [2, 3, 4, 5, 6, 7], 助: [5, 6],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
@@ -451,10 +474,10 @@ const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
 const SHORT: Record<string, Both> = { 了: V('', 'done'), 吗: V('', '...?') };
 /** The words won, and how far each one has come: the card at the end of a stage. */
 export function wonCard(words: readonly string[], o: { clean: number; asked: number }): string {
-  const many = words.length > 8 || words.length > 6 && save.lang === 'vi' && words.some(hanVietOf); // a line more on each card
+  const many = words.length > 8 || words.length > 6 && save.lang === 'vi' && words.some(w => hanVietOf(spelled(w))); // a line more on each card
   const one = (w: string): string => {
-    const e = book.get(w), r = save.words[e.id], hv = hanVietOf(w), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
-    return `<div class="card"><b${!many && w.length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${drawn(w)}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
+    const e = book.get(w), r = save.words[e.id], hv = hanVietOf(spelled(w)), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
+    return `<div class="card"><b${!many && spelled(w).length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${drawn(spelled(w))}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
   };
   return `<h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${many ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
 }
@@ -462,8 +485,8 @@ export function wonCard(words: readonly string[], o: { clean: number; asked: num
 /** New words, each with the picture that turns into its (first) character. by: another character to show for a word. */
 export function pictureCard(words: readonly string[], by: Record<string, string> = {}): string {
   const one = (w: string): string => {
-    const e = book.get(w), ch = by[w] ?? (PICTURES[w] ? w : [...w][0]), p = PICTURES[ch], hv = hanVietOf(w);
-    return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:${ch.length > 2 ? 28 : 42}px">${[...ch].map(svg).join('')}</b>` : svg(ch)}</div><span class="p">${e.pinyin}</span><span class="m">${words.length > 3 ? few(T(e.meaning)) : T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${drawn(p.text)}</span></div>`;
+    const e = book.get(w), ch = by[w] ?? (PICTURES[w] ? w : [...w][0]), p = PICTURES[ch], hv = hanVietOf(spelled(w)), hz = spelled(ch);
+    return `<div class="card"><div class="pic"><svg class="draw" viewBox="0 0 100 100" aria-hidden="true">${p.draw}</svg>${p.whole ? `<b style="display:flex;justify-content:center;align-items:center;width:auto;font-size:${hz.length > 2 ? 28 : 42}px">${[...hz].map(svg).join('')}</b>` : svg(hz)}</div><span class="p">${e.pinyin}</span><span class="m">${words.length > 3 ? few(T(e.meaning)) : T(e.meaning)}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="o"><b>${T(p.whole ? V('Ghép từ:', 'Made of:') : p.real ? V('Gốc chữ:', 'Real origin:') : V('Mẹo nhớ:', 'Memory trick:'))}</b> ${drawn(p.text)}</span></div>`;
   };
   return `<h2>${T(V('Bạn có thấy hình trong chữ không?', 'Can you see the picture inside?'))}</h2><div class="grid pics">${words.map(one).join('')}</div>`;
 }

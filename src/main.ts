@@ -37,6 +37,7 @@ import './stages/hotel';
 import './stages/classphoto';
 import './stages/journey';
 import './stages/land3stage29';
+import './stages/land3stage34';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';

@@ -30,11 +30,11 @@ CLEAN = f"{TRIM},areverse,{TRIM},areverse,loudnorm=I=-18:TP=-2:LRA=7,apad=pad_du
 
 
 def words_by_hanzi():
-    """The first entry of every word, lowest level first."""
+    """Every word, lowest level first. A later one of the same characters has its id behind them, as in the game (过:hsk2_0047)."""
     words = {}
     for f in sorted((ROOT / "assets/data/chinese").glob("words_hsk*.json")):
         for w in json.loads(f.read_text("utf-8")):
-            words.setdefault(w["hanzi"], w)
+            words.setdefault(w["hanzi"] if w["hanzi"] not in words else f'{w["hanzi"]}:{w["id"]}', w)
     return words
 
 
@@ -43,7 +43,7 @@ def wanted():
     words = words_by_hanzi()
     todo, pick = {}, json.loads((ROOT / "data/voice_list.json").read_text("utf-8"))
     for h in pick["words"]:
-        todo[words[h]["id"]] = h + "。"
+        todo[words[h]["id"]] = words[h]["hanzi"] + "。"
     for h in pick["examples"]:
         todo[words[h]["id"] + "_ex"] = words[h]["example"]["hanzi"]
     for f in sorted((ROOT / "data/stages").glob("*_lines.json")):
@@ -76,6 +76,11 @@ class Speaker:
             return "ㄓ十1"
         # 教 alone and after 她 is the verb jiāo here, not the jiào of 教室; 一班 is the name of a class, so its 一 keeps the first tone; 画画 is a verb with
         # its object, both falling; 介绍 keeps the tone the word list writes.
+        # 地 alone is the ground, dì, of HSK 3; the light de of HSK 2 is never said alone. 脏 is zāng, dirty, not the zàng of 心脏; 扫地 ends on a full dì.
+        if text.rstrip("。") == "地":
+            return "ㄉㄧ4"
+        if "脏" in text or "扫地" in text:
+            return self.g2p(text)[0].replace("ㄅㄨ2ㄗㄤ4", "ㄅㄨ4ㄗㄤ1").replace("ㄗㄤ4", "ㄗㄤ1").replace("ㄙㄠ3ㄉㄧ5", "ㄙㄠ3ㄉㄧ4")
         if text.rstrip("。") == "教":
             return "ㄐ要1"
         if "一班" in text:
