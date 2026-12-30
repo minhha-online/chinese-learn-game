@@ -4,10 +4,10 @@ import * as THREE from 'three';
 import { HZ } from '../content/content';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, paintHanzi, ring, roofGeo, tube } from './models';
 
-/** clocktower: seen from the lane, its hands at zero. dial: a clock on a stand that shows this time, as in dial5:10. span: the same clock with this many minutes painted on it, as a stretch of time.
+/** clocktower: seen from the lane, its hands at zero. clocktowerday: at three in the afternoon, when it runs again (Stage 17). dial: a clock on a stand that shows this time, as in dial5:10. span: the same clock with this many minutes painted on it, as a stretch of time.
  *  glass: one hourglass for each x, and each is an hour. page: a leaf of a calendar with this number. week: seven lanterns from Monday to Sunday, x where one is lit, . where not.
  *  dayview, nightview: a window with the sun or the moon in it. cake: a big round one, whole, half, or gone but for crumbs. slip: a folded note with this written on it. ringer: an old telephone. */
-export type Timepiece = 'clocktower' | `dial${number}:${number}` | `span${number}` | `glass${string}` | `page${number}` | `week${string}` | 'dayview' | 'nightview' | 'cakewhole' | 'cakehalf' | 'cakegone' | `slip${string}` | 'ringer';
+export type Timepiece = 'clocktower' | 'clocktowerday' | `dial${number}:${number}` | `span${number}` | `glass${string}` | `page${number}` | `week${string}` | 'dayview' | 'nightview' | 'cakewhole' | 'cakehalf' | 'cakegone' | `slip${string}` | 'ringer';
 
 const FONT = '"Be Vietnam Pro","Segoe UI","Helvetica Neue",Roboto,"Noto Sans","DejaVu Sans",sans-serif';
 const PAPER = 0xfff8e6, BRASS = 0xd9a441, SAND = 0xffc23a, IRON = 0x6f6a86, CRUST = 0xd08a3c;
@@ -80,14 +80,16 @@ function slip(text: string): THREE.Group {
   sheet(g, 'slip' + text, 2.5, 1.04, (c, w, h) => { c.fillStyle = '#f6e8c2'; c.fillRect(0, 0, w, h); c.strokeStyle = 'rgba(120,80,40,.4)'; c.lineWidth = 3; for (const x of [.33, .66]) { c.beginPath(); c.moveTo(w * x, 0); c.lineTo(w * x + 6, h); c.stroke(); } c.fillStyle = 'rgba(60,50,60,.25)'; for (const [x, y, r] of [[30, 230, 34], [610, 30, 40]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); } const size = Math.min(150, (w - 60) / n); [...text].forEach((ch, i) => paintHanzi(c, ch, w / 2 + (i - (n - 1) / 2) * size, h / 2, size * .95, '#3a2a5a')); }, 0, 1.12, -.01, -.12);
   return g;
 }
+/** The tower from outside, at this hour. */
+function clocktower(at: number): THREE.Group {
+  const g = new THREE.Group(); M(g, box(3.4, .4, 3), C.stone, 0, .2, 0); M(g, box(2.7, 6.4, 2.3), 0xc9a27c, 0, 3.4, 0); for (const y of [2.4, 6.5]) M(g, box(2.95, .18, 2.55), C.wood, 0, y, 0); for (const s of [-1, 1]) M(g, box(.2, 6.3, .2), C.verm, s * 1.3, 3.4, 1.12);
+  M(g, box(1, 1.7, .1), C.dark, 0, 1.25, 1.18); M(g, box(.84, 1.56, .08), C.verm, 0, 1.2, 1.24); M(g, ball(.06, 8), C.gold, .28, 1.2, 1.32);
+  M(g, tube(1.2, 1.2, .16, 40), BRASS, 0, 4.4, 1.2, Math.PI / 2); M(g, geo('towerface', () => new THREE.CircleGeometry(1.1, 44)), mat(0xffffff, { k: `dial${at}:0`, map: face({ time: [at, 0] }), glow: .001 }), 0, 4.4, 1.3).castShadow = false;
+  M(g, roofGeo(3.6, 3.6, 1.6), 0x2b6f68, 0, 6.7, 0, 0, Math.PI / 2); M(g, box(3.9, .14, .18), C.gold, 0, 8.3, 0); return g;
+}
 const MADE: Record<string, () => THREE.Group> = {
   dayview: () => view(true), nightview: () => view(false), cakewhole: () => cake(1), cakehalf: () => cake(.5), cakegone: () => cake(0),
-  clocktower() {
-    const g = new THREE.Group(); M(g, box(3.4, .4, 3), C.stone, 0, .2, 0); M(g, box(2.7, 6.4, 2.3), 0xc9a27c, 0, 3.4, 0); for (const y of [2.4, 6.5]) M(g, box(2.95, .18, 2.55), C.wood, 0, y, 0); for (const s of [-1, 1]) M(g, box(.2, 6.3, .2), C.verm, s * 1.3, 3.4, 1.12);
-    M(g, box(1, 1.7, .1), C.dark, 0, 1.25, 1.18); M(g, box(.84, 1.56, .08), C.verm, 0, 1.2, 1.24); M(g, ball(.06, 8), C.gold, .28, 1.2, 1.32);
-    M(g, tube(1.2, 1.2, .16, 40), BRASS, 0, 4.4, 1.2, Math.PI / 2); M(g, geo('towerface', () => new THREE.CircleGeometry(1.1, 44)), mat(0xffffff, { k: 'dial0:0', map: face({ time: [0, 0] }), glow: .001 }), 0, 4.4, 1.3).castShadow = false;
-    M(g, roofGeo(3.6, 3.6, 1.6), 0x2b6f68, 0, 6.7, 0, 0, Math.PI / 2); M(g, box(3.9, .14, .18), C.gold, 0, 8.3, 0); return g;
-  },
+  clocktower: () => clocktower(0), clocktowerday: () => clocktower(3),
   ringer() {
     const g = new THREE.Group(); M(g, tube(.7, .7, .1, 24), C.wood, 0, .8, 0); M(g, tube(.1, .3, .8, 12), C.dark, 0, .4, 0); M(g, box(.9, .16, .62), 0x2a2434, 0, .93, 0); M(g, geo('ringer', () => new THREE.CylinderGeometry(.26, .46, .4, 4)), 0x2a2434, 0, 1.18, 0, 0, Math.PI / 4);
     M(g, tube(.2, .2, .05, 22), BRASS, 0, 1.18, .28, 1.2); for (let i = 0; i < 9; i++) { const a = i * .6 - 2.2; M(g, ball(.028, 6), C.dark, Math.sin(a) * .14, 1.19 + Math.cos(a) * .13, .315 - Math.cos(a) * .05); }

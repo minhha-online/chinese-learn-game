@@ -21,28 +21,29 @@ import { ROOM, close, hears, its, shine, thing } from './shop';
 /** The new words of the three chapters. */
 export const ZERO = ['零', '分', '分钟', '小时', '一半'], NOW = ['白天', '正在', '还', '再', '时候'], SUNDAY = ['星期', '星期日', '星期天', '号', '时间'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
-const KEEPER = V('Ông giữ đồng hồ', 'The clock keeper');
+export const KEEPER = V('Ông giữ đồng hồ', 'The clock keeper');
 const lane = at('lane');
 /** The room, for a long text on a phone: the people stand higher up. */
-const LONG: Focus = { ...ROOM, tall: { ...ROOM.tall, y: .2 } };
+export const LONG: Focus = { ...ROOM, tall: { ...ROOM.tall, y: .2 } };
 /** Behind the great face. ticks: does the clock run, and since when (as in scenery)? */
-const tower = (s: Step, ticks: number | null = null): Step => { const { enter } = s; return at('clock')(Object.assign(s, { enter: () => { hour(-.12); scenery.ticks = ticks; enter?.(); } })); };
+export const tower = (s: Step, ticks: number | null = null): Step => { const { enter } = s; return at('clock')(Object.assign(s, { enter: () => { hour(-.12); scenery.ticks = ticks; enter?.(); } })); };
 /** The clock has been running for a while. */
-const RUNS = -120;
-const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more }), keeper = (x: number, z: number, more: Partial<Guest> = {}): void => put('keeper', x, z, more);
+export const RUNS = -120;
+export const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more }), keeper = (x: number, z: number, more: Partial<Guest> = {}): void => put('keeper', x, z, more);
 const both = (a: Both, b: Both): Both => V(`${a.vi} ${b.vi}`, `${a.en} ${b.en}`);
 /** The view of four things side by side. */
-const FOUR: Focus = { ...WIDE, y: 1.5, d: 12, tall: { y: 1, d: 20 } };
+export const FOUR: Focus = { ...WIDE, y: 1.5, d: 12, tall: { y: 1, d: 20 } };
 /** Four things to choose from by ear, from left to right. is: what each one means. */
-interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
-interface Call { need: string; words: string[]; short: string; full: string; meant: Both }
-const fourByEar = (o: { row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; button: Both; next1: Both; stand: () => void }): Step => {
+export interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
+export interface Call { need: string; words: string[]; short: string; full: string; meant: Both }
+/** name: who speaks, when it is not the keeper. */
+export const fourByEar = (o: { name?: Both; row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; button: Both; next1: Both; stand: () => void }): Step => {
   const lay = (): void => { clearCloth(); for (const s of Object.values(o.row)) s.put(s.x); o.stand(); };
   const s = byEar(craft, {
     who: 'villager', kind: 'T10', words: [...new Set(o.calls.flatMap(c => c.words))], from: [2.8, 4.8], folk: [], next: o.next, watch: FOUR, enter: lay, calm: lay, spots: Object.fromEntries(Object.entries(o.row).map(([k, { x }]): [string, Spot] => [k, { x, z: 1, y: 3.3, button: o.button }])), say: o.say, after: () => o.after,
     rounds: () => o.calls.map((c): Heard => ({ line: hears(c.short, c.full), need: c.need, words: c.words, win: () => sfx.good(), next: o.next1, wrong: id => both(o.row[id].is, c.meant) })),
   });
-  return readable(Object.assign(s, { label: o.label, name: () => KEEPER }));
+  return readable(Object.assign(s, { label: o.label, name: () => o.name ?? KEEPER }));
 };
 
 // ---- Chapter 1: zero o'clock -----------------------------------------------------------------------------------------------------
@@ -214,7 +215,7 @@ const offerGag = ([who, has, what]: string[]): Both => who === '他们' ? what =
   : has === '有' ? V('我们有问题: “Chúng tôi có câu hỏi.” Lúc này đừng hỏi gì nữa. Ngồi xuống với ông thôi.', '我们有问题: “We have a question.” Not now. Just sit down with him.') : V('我们没有问题: “Chúng tôi không có câu hỏi.” Ông gật đầu. Rồi im lặng. Hình như ông cần thứ khác: 时间.', '我们没有问题: “We have no questions.” He nods. Then there is silence. It seems to be something else he needs: 时间.');
 
 const THREE: Record<string, Step> = {
-  kc_intro: tower(tell({ who: 'villager', name: () => KEEPER, line: () => 'ck_child_wrote', next: 'kc_teach1', watch: ROOM, enter: () => { fresh(); keeper(-1.3, -3, { r: .4 }); show('slip我星期天来', .9, -3, .8); it(2.5, -2.6, { r: -.5 }); show('nightview', -3.6, -4.5); place(4.9, .4); },
+  kc_intro: tower(tell({ who: 'villager', name: () => KEEPER, line: () => 'ck_child_wrote', next: 'kc_teach1', watch: LONG, enter: () => { fresh(); keeper(-1.3, -3, { r: .4 }); show('slip我星期天来', .9, -3, .8); it(2.5, -2.6, { r: -.5 }); show('nightview', -3.6, -4.5); place(4.9, .4); },
     text: () => V('Trời đã tối. Ông vuốt phẳng mẩu giấy trên đầu gối. Nét chữ xiêu vẹo, dính cả vết mực. “Con tôi viết đấy. Hồi ấy nó bé bằng 小明, mà bây giờ... làm việc ở xa lắm.”', 'Night has fallen. He smooths the paper out on his knee. The strokes are crooked, with a blot of ink. “My child wrote this, as small as 小明 at the time. And now... at work, and very far away.”') })),
   kc_teach1: tower(teach({ who: 'sandy', next: 'kc_guess', list: [
     { ch: '星', word: '星期', say: V('Mặt trời 日 sinh ra 生... một ngôi SAO.', 'The sun 日 gives birth to 生... a STAR.'), does: () => { clearCloth(); show('nightview', 0, -2.4); shine(2); } },
@@ -260,11 +261,11 @@ const THREE: Record<string, Step> = {
   kc_ink: tower(mend({ who: 'tripitaka', words: ['星期', '号', '时间'], next: 'kc_run', hide: true, get only() { return { 期: PARTS.期, ...gaps({ 星: [4, 5, 6, 7, 8], 号: [3, 4], 间: [3, 4, 5, 6], 时: [4, 5, 6] }) }; },
     holes: [{ hz: '星期', at: [0, 1], caption: V('tuần', 'week') }, { hz: '五号', at: 1, caption: V('mồng năm', 'the fifth'), line: '号' }, { hz: '时间', at: [0, 1], caption: V('thời gian', 'time') }],
     say: i => [V('Ba ổ khóa của đồng hồ mở bằng chữ. Viết từ trí nhớ! “Tuần”: ngôi sao, rồi vầng trăng.', 'The clock has three locks, and they open to words. Write from memory! “Week”: the star, then the moon.'), V('“Mồng năm”: cái miệng gọi số.', '“The fifth”: the mouth that calls a number.'), V('“Thời gian”: mặt trời và một tấc, rồi mặt trời trong cánh cửa.', '“Time”: the sun and an inch, then the sun in the door.')][i], after: V('Cạch. Cạch. Cạch. Ông đặt tay lên cần gạt. “Ông với cháu cùng đẩy nhé?” Hai bàn tay, một to, một bé xíu.', 'Click. Click. Click. He puts his hand on the lever. “Shall we do it together?” Two hands, one large, one tiny.') })),
-  kc_run: tower(tell({ who: 'villager', name: () => V('Tiểu Minh', 'Xiaoming'), line: () => 'ck_one_minute', next: 'kc_ring', watch: { ...ROOM, y: 3.1, d: 11, tall: { y: 2, d: 16 } }, enter: () => { keeper(-1.6, -3.4, { r: .3, mood: 'cheer' }); it(-.3, -2.7, { mood: 'cheer' }); child(1.2, -2.7, { r: -.2, mood: 'cheer' }); place(4.6, .2); sfx.gong(); later(.9, () => { sfx.win(); burst(0, 4.6, -7, 80, GOLD, 7); }); },
-    text: () => V('Rầm rì... TÍCH! Bánh răng này gọi bánh răng kia. Đúng lúc ấy ngoài trời cũng vừa nửa đêm: sau bao ngày, đây là phút đầu tiên đồng hồ chỉ đúng. Rồi kim dài nhích sang một vạch.', 'A rumble... and TICK! One wheel wakes the next. Outside it has just turned midnight as well: for this one moment the clock is right. And then the long hand moves on, by one line.') }), 0),
+  kc_run: tower(tell({ who: 'villager', name: () => V('Tiểu Minh', 'Xiaoming'), line: () => 'ck_one_minute', next: 'kc_ring', watch: { ...ROOM, y: 3.1, d: 11, tall: { y: .9, d: 16 } }, enter: () => { keeper(-1.6, -3.4, { r: .3, mood: 'cheer' }); it(-.3, -2.7, { mood: 'cheer' }); child(1.2, -2.7, { r: -.2, mood: 'cheer' }); place(4.6, .2); sfx.gong(); later(.9, () => { sfx.win(); burst(0, 4.6, -7, 80, GOLD, 7); }); },
+    text: () => V('Rầm rì... TÍCH! Ngoài trời cũng vừa nửa đêm: sau bao ngày, đây là phút đầu tiên đồng hồ chỉ đúng. Rồi kim dài nhích sang một vạch.', 'A rumble... and TICK! One wheel wakes the next. Outside it has just turned midnight as well: for this one moment the clock is right. And then the long hand moves on, by one line.') }), 0),
   kc_ring: tower(tell({ who: 'villager', name: its, line: () => 'ck_who_calls', next: 'kc_end', watch: ROOM, enter: () => { show('ringer', .3, -2.9); keeper(-1.4, -3.3, { r: .5 }); it(1.6, -2.6, { r: -.5, mood: 'wave' }); child(2.7, -3, { r: -.5 }); place(4.9, .4); sfx.gong(); later(1.6, () => sfx.gong()); },
     text: () => V('Reng... Reng... Trong góc phòng, dưới lớp bụi, có một chiếc điện thoại. Đã lâu lắm nó không kêu. Tay ông dừng lại ngay trên ống nghe.', 'Ring... Ring... In the corner, under the dust, stands a telephone. It has not rung for a very long time. His hand stops just above the receiver.') }), RUNS),
-  kc_end: tower({ who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(SUNDAY, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ka_intro') }], enter: () => { show('ringer', .3, -2.9); keeper(-1.4, -3.3, { r: .5, mood: 'wave' }); it(1.6, -2.6, { r: -.5, mood: 'cheer' }); child(2.7, -3, { r: -.5 }); place(4.9, .4); tomorrow(...SUNDAY); sfx.win(); },
-    say: () => V(`Trên tháp, chuông đánh một tiếng. Dưới làng, đèn tắt dần: đúng giờ ngủ. Còn ở đây ông hít một hơi thật sâu, và nhấc máy. Hẹn bạn lần sau.`, `The bell of the tower strikes once. Down in the village the lights go out: bedtime, and this time it really is. Up here the old man takes a deep breath, and picks up the receiver. Until next time.`) }, RUNS),
+  kc_end: tower({ who: 'wukong', read: true, apart: true, next: 'ha_intro', watch: () => ROOM, card: () => wonCard(SUNDAY, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ka_intro') }], enter: () => { show('ringer', .3, -2.9); keeper(-1.4, -3.3, { r: .5, mood: 'wave' }); it(1.6, -2.6, { r: -.5, mood: 'cheer' }); child(2.7, -3, { r: -.5 }); place(4.9, .4); tomorrow(...SUNDAY); sfx.win(); },
+    say: () => V(`Trên tháp, chuông đánh một tiếng. Dưới làng, đèn tắt dần: đúng giờ ngủ. Còn ở đây ông hít một hơi thật sâu, và nhấc máy.`, `The bell of the tower strikes once. Down in the village the lights go out: bedtime, and this time it really is. Up here the old man takes a deep breath, and picks up the receiver.`) }, RUNS),
 };
 for (const [steps, from] of [[ONE, 'ka_intro'], [TWO, 'kb_intro'], [THREE, 'kc_intro']] as const) onMeadow(steps, from, V('Tháp đồng hồ', 'The clock tower'));

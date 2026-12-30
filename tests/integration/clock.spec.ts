@@ -119,11 +119,12 @@ for (const [name, viewport] of SCREENS) for (const [step, who] of SIGHT) test(`t
   expect(at!.clear, 'nobody stands in front').toBe(true);
 });
 
-/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest. */
+/** A beginner reads the pinyin and the meaning too, so the panel is at its tallest. Another device may draw the text a row or two taller, as GitHub's does: SPARE is kept free for it. */
+const SPARE = 50;
 for (const [step, who] of SIGHT.filter(([s]) => /_(intro|up|note|still|when|run|ring)$/.test(s))) test(`a beginner's longer text leaves the ${who} in plain sight at ${step} on a phone`, async ({ page }) => {
   await page.setViewportSize(SCREENS[1][1]);
   const p = await visit(page, 'picnic-beginner', { step });
   await p.wait(140);
   const at = ((await p.state()).place as unknown as Record<typeof who, { x: number; y: number } | null>)[who]!;
-  expect(at.y).toBeLessThan(await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top) - 12);
+  expect(at.y).toBeLessThan(await page.evaluate(() => document.getElementById('panel')!.getBoundingClientRect().top) - SPARE);
 });
