@@ -10,6 +10,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
 | Stage 13, The Night School | doing | Claude, 2026-12-30 | Built, connected to the story and pushed. Waits for the full test on `main` |
+| Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Being built on top of `claude/stage-13`; goes to `main` after Stage 13 does |
 
 ## Stages
 
@@ -28,7 +29,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 11, Lost at the Festival | on main | - | |
 | 12, The Costume Shop | on main | - | |
 | 13, The Night School | doing | - | See "Going on now" |
-| 14, Who will you become? | todo | - | Words and theme: `design/stage-9-plan.md` |
+| 14, Who will you become? | doing | - | See "Going on now" |
 | 15, The sick dragon | todo | - | Same plan |
 | 16, The broken clock | todo | - | Same plan |
 | 17, The phone call home | todo | - | Same plan |
@@ -54,6 +55,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-30, Claude: Stage 13 built and connected to the story after Stage 12.
+- 2026-12-30, Claude: claimed Stage 14.
 - 2026-12-30, Claude: this page, its rules and the automatic check.
 - 2026-12-30, Claude: Stages 9 to 12 connected to the main story.
 - 2026-12-30, Claude: Stage 12 built.
