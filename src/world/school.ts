@@ -60,7 +60,7 @@ const GEAR: Record<string, () => THREE.Group> = {
   },
   opened() {
     const g = new THREE.Group(); M(g, box(3.5, .12, .7), C.wood, 0, .5, 0); for (const s of [-1, 1]) M(g, box(.14, .5, .6), C.dark, s * 1.4, .25, 0); M(g, box(3.5, 1.72, .1), 0x9a8f86, 0, 1.42, -.1, -.12); M(g, box(3.3, 1.56, .1), PAPER, 0, 1.44, -.03, -.12);
-    for (const [s, text, id] of [[-1, ['第', '一', '课'], 'left'], [1, ['我们都', '是同学'], 'right']] as const) sheet(g, 'opened' + id, 1.58, 1.46, c => { PAGE(c); text.forEach((t, i) => line(c, t, 202, text.length > 2 ? 68 + i * 120 : 122 + i * 140, 112, '#4a1420')); }, s * .81, 1.45, .035, -.12);
+    for (const [s, text, id] of [[-1, ['第一课'], 'left'], [1, ['我们都', '是同学'], 'right']] as const) sheet(g, 'opened' + id, 1.58, 1.46, c => { PAGE(c); text.forEach((t, i) => line(c, t, 202, text.length > 1 ? 122 + i * 130 : 187, 118, '#4a1420')); }, s * .81, 1.45, .035, -.12);
     M(g, box(.05, 1.5, .05), C.verm, 0, 1.45, .04, -.12); return g;
   },
 };

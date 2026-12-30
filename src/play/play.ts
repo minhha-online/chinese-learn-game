@@ -40,6 +40,8 @@ export interface Step {
   ears?: boolean;
   /** Shown at once in full, as someone is saying it. */
   talk?: boolean;
+  /** A row of the line may only end at a mark. */
+  clauses?: boolean;
   /** The test this is, and the words it is about. A step with words and no kind teaches and tests nothing. */
   kind?: KindId;
   words?: string[];
