@@ -22,7 +22,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 33, Room zero | doing | Claude, 2026-12-30 | Built and tested on branch `claude/loving-mayer-b1gbx8` ([plan](design/stage-33-plan.md)): its own 164 browser tests, the unit tests, the story test and the build pass there. Waiting its turn: connects after Stage 32, whose `l3s32c_end` must lead on to `l3s33a_intro`. The branch already holds Stages 27 and 29. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings (卡 and 层 are the least sure), a real phone |
 | Stage 34, A house in a suitcase | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-lndyxd` ([plan](design/stage-34-plan.md)): its own 159 browser tests, the unit tests, the story test and the build pass there. Waiting its turn: connects after Stage 33, whose `l3s33c_end` must lead on to `l3s34a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 35, Dinner for an empty chair | doing | Claude, 2026-12-30 | Built and tested on branch `claude/modest-bohr-a0150w` ([plan](design/stage-35-plan.md)): the build, the unit tests and its own 163 browser tests pass there. Waiting its turn: connects after Stage 34, whose last step must lead on to `l3s35a_intro`; add its three chapters to the story test then. It stands on Stage 29's branch, so the board lists clashes with Stages 27 and 29 until those are on `main`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| Stage 36, A cake by the half kilo | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-36` ([plan](design/stage-36-plan.md)). Being built there; connects after Stage 35 |
+| Stage 36, A cake by the half kilo | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-36` ([plan](design/stage-36-plan.md)): its own 172 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 35. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | Built and tested on branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)): its own 162 browser tests, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 36, whose last step must lead on to `l3s37a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 38, The panda's second shadow | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-38` ([plan](design/stage-38-plan.md)). Being built there; connects after Stage 37 |
 | Stage 39, Four seasons before lunch | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-lndyxd-stage-39` ([plan](design/stage-39-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 38, whose `l3s38c_end` must lead on to `l3s39a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
@@ -118,6 +118,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30: Stage 36, A cake by the half kilo, is built and tested on its branch, and waits for Stage 35 (Claude)
 - 2026-12-30, Claude: Stages 34 and 39 are built and tested on their branches, with their voice clips, and wait for Stages 33 and 38. Stage 34 also brings a fix: the morning gate noted an answer about 得 (dé) down for 得 (de).
 - 2026-12-30, Claude: Stage 35 is built and tested on its branch, with 88 new voice clips, and waits to connect after Stage 34.
 - 2026-12-30, Claude: claimed Stage 49.
@@ -127,4 +128,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 45.
 - 2026-12-30, Claude: Stage 40 is built and tested on its branch, with 98 new voice clips, and waits to connect after Stage 39.
 - 2026-12-30, Claude: claimed Stage 44.
-- 2026-12-30, Claude: Stage 17 now names the player ("Bạn"), not the old man, after the answer to the daughter; a test guards it.
