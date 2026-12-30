@@ -71,10 +71,12 @@ class Speaker:
     def sounds(self, text):
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
         # second syllable, like 晚上; the tool gives only 晚上 one. The 一 of a number that is read out, as in 零一分 and 五月一号, keeps its first tone.
-        # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice.
+        # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice, and so is the 是 of 还是.
         if text.rstrip("。") == "只":
             return "ㄓ十1"
-        return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5")
+        # 长 is read zhǎng, to grow, wherever the tool sees it alone. Where it can only be cháng, long, it is given 常, which sounds just the same.
+        text = re.sub("^长(?=。?$)|(?<=[很太])长|(?<=有点儿)长|(?<![校队家市班部院])长(?=的)", "常", text)
+        return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5").replace("ㄏㄞ2ㄕ十4", "ㄏㄞ2ㄕ十5")
 
     def say(self, text, tone=None):
         """The samples of one text. tone: the written tone of a one-syllable word, to pick the clearest take."""

@@ -341,6 +341,27 @@ export const PICTURES: Record<string, Picture> = {
   旁边: W('<circle cx="32" cy="36" r="10"/><path d="M32 46V82"/><circle cx="68" cy="36" r="10"/><path d="M68 46V82M42 60H58"/>', '旁 bên hông + 边 cạnh: đứng ngay BÊN CẠNH.', '旁 beside + 边 side: NEXT TO, beside.'),
   过来: W('<path d="M16 52H82M68 38L82 52L68 66"/><circle cx="82" cy="24" r="9"/><path d="M48 18V86"/>', '过 đi qua + 来 về phía người nói: QUA ĐÂY, lại đây!', '过 cross over + 来 toward the speaker: COME OVER here!'),
   过去: W('<path d="M16 52H82M68 38L82 52L68 66"/><circle cx="18" cy="24" r="9"/><path d="M48 18V86"/>', '过 đi qua + 去 rời xa người nói: QUA ĐÓ (và còn nghĩa là quá khứ)!', '过 cross over + 去 away from speaker: GO OVER there (or the past)!'),
+  /* Stage 24, Noodles as long as the road */
+  白色: W('<path d="M20 14H80V86H20Z"/><path d="M50 30V70M32 40L68 60M68 40L32 60"/>', '白 trắng + 色 màu: MÀU TRẮNG.', '白 white + 色 colour: WHITE.'),
+  黑色: W('<path d="M20 14H80V86H20Z"/><path d="M58 32Q36 36 40 54Q46 72 66 62Q48 60 58 32Z"/>', '黑 đen (khói bếp trên lửa 灬) + 色 màu: MÀU ĐEN.', '黑 black (soot above a fire 灬) + 色 colour: BLACK.'),
+  红色: W('<path d="M20 14H80V86H20Z"/><path d="M50 70C22 50 36 28 50 42C64 28 78 50 50 70Z"/>', '红 đỏ (sợi tơ 纟 nhuộm) + 色 màu: MÀU ĐỎ.', '红 red (dyed silk 纟) + 色 colour: RED.'),
+  绿色: W('<path d="M20 14H80V86H20Z"/><path d="M34 66Q34 34 68 34Q68 68 34 66ZM34 66L56 46"/>', '绿 xanh lá (sợi tơ 纟 nhuộm) + 色 màu: MÀU XANH LÁ.', '绿 green (dyed silk 纟) + 色 colour: GREEN.'),
+  颜色: W('<path d="M12 78L24 20L42 24L40 82ZM40 82L46 22L64 26L56 86ZM56 86L74 32L90 42L68 90Z"/>', '颜 vẻ mặt (页 là cái đầu) + 色: sắc mặt, rồi thành MÀU SẮC.', '颜 a face (页 is a head) + 色: the look of a face, then any COLOUR.'),
+  商场: W('<path d="M10 90V44H90V90ZM22 44V14H78V44M42 90V66H58V90M32 28H44M56 28H68M20 58H32M68 58H80"/>', '商 buôn bán + 场 khoảng đất rộng: TRUNG TÂM THƯƠNG MẠI.', '商 trade + 场 a big open place: a shopping MALL.'),
+  裤子: W('<path d="M28 12H72L80 90H58L50 40L42 90H20ZM27 24H73"/>', '衤 quần áo + 库 (cho biết âm kù) + 子: cái QUẦN.', '衤 clothes + 库 for the sound kù + 子: TROUSERS.'),
+  条: P('<path d="M12 20Q34 8 50 24T88 26M12 50Q34 38 50 54T88 56M12 80Q34 68 50 84T88 86"/>', 'cành cây 木 dài: từ để đếm vật DÀI như quần, cá, đường.', 'a long twig of a tree 木: the word for counting LONG things, such as trousers, fish and roads.', false),
+  饭馆: W('<path d="M12 90V40H88V90M6 40L50 12L94 40M30 62H70Q68 82 50 84Q32 82 30 62ZM58 60L72 46"/>', '饭 cơm + 馆 nhà tiếp khách: QUÁN ĂN.', '饭 meals + 馆 a house for guests: a RESTAURANT.'),
+  肉: P('<path d="M20 90V28H80V90M50 10V34M50 34L32 50M50 34L68 50M50 58L32 76M50 58L68 76"/>', 'miếng thịt có những thớ ở trong: THỊT.', 'a cut of meat with the lines inside it: MEAT.'),
+  鱼: P('<path d="M36 12L22 34M34 18H62L52 34M22 34H78V72H22ZM50 34V72M22 53H78M10 88H90"/>', 'đầu nhọn, thân có vảy, và cái đuôi ở dưới: con CÁ.', 'a pointed head, a body with scales and a tail below: a FISH.'),
+  红茶: W('<path d="M18 40H70V66Q70 84 44 84Q18 84 18 66ZM70 46H84V64H70M36 28Q30 20 36 10M52 28Q46 20 52 10"/>', '红 đỏ + 茶 trà: nước trà màu đỏ, HỒNG TRÀ (trà đen).', '红 red + 茶 tea: the tea looks red, in English it is BLACK TEA.'),
+  绿茶: W('<path d="M24 40H76L70 86H30ZM50 34Q30 30 32 10Q54 10 50 34ZM50 34Q52 18 72 16Q72 34 50 34Z"/>', '绿 xanh + 茶 trà: TRÀ XANH.', '绿 green + 茶 tea: GREEN TEA.'),
+  咖啡: W('<path d="M18 34H70V86H18ZM70 46H86V70H70"/><path d="M32 60Q44 44 56 60Q44 76 32 60ZM36 64Q44 56 52 56"/>', 'hai chữ 口 miệng, 加 và 非 cho biết âm: kāfēi, CÀ PHÊ!', 'two mouths 口, with 加 and 非 for the sound: kāfēi, COFFEE!'),
+  奶茶: W('<path d="M26 30H74L66 90H34ZM22 30H78M54 30L62 6"/><circle cx="42" cy="78" r="4"/><circle cx="54" cy="80" r="4"/><circle cx="48" cy="66" r="4"/>', '奶 sữa + 茶 trà, chung MỘT cốc: TRÀ SỮA.', '奶 milk + 茶 tea in ONE cup: MILK TEA.'),
+  还是: W('<path d="M8 60H40Q38 80 24 82Q10 80 8 60ZM60 60H92Q90 80 76 82Q62 80 60 60ZM42 22Q42 10 52 10Q62 10 60 22Q58 30 50 34V42"/><circle cx="50" cy="52" r="2"/>', '还 + 是: cái này HAY LÀ cái kia? Dùng trong câu hỏi.', '还 + 是: this one OR that one? It is used in questions.'),
+  面: P('<path d="M10 52H90Q86 88 50 90Q14 88 10 52ZM20 52Q28 38 36 52M36 52Q44 34 52 52M52 52Q60 38 68 52M58 46L82 8M68 48L92 14"/>', 'gương MẶT, rồi mặt bàn; ở quán ăn, đó là MÌ (cách viết gọn của chữ mì ngày xưa).', 'a FACE, then the face of a table; in a restaurant it is NOODLES (the short way to write the old character for them).', false),
+  长: P('<path d="M6 60Q20 30 34 60T62 60T90 60M6 48V72M94 48V72"/>', 'người xưa vẽ mái tóc bay thật DÀI.', 'once a drawing of somebody with very LONG hair.', false),
+  花: P('<circle cx="50" cy="34" r="8"/><circle cx="50" cy="16" r="9"/><circle cx="67" cy="28" r="9"/><circle cx="61" cy="48" r="9"/><circle cx="39" cy="48" r="9"/><circle cx="33" cy="28" r="9"/><path d="M50 58V92M50 78Q66 76 72 64"/>', '艹 cỏ cây + 化 (cho biết âm): bông HOA.', '艹 plants + 化 for the sound: a FLOWER.', false),
+  不错: W('<path d="M14 46H30V86H14ZM30 50L46 14Q58 14 54 40H82Q88 62 78 86H30"/>', '不 không + 错 sai: không sai tí nào, tức là KHÁ LẮM.', '不 not + 错 wrong: nothing wrong with it, so it is PRETTY GOOD.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -357,6 +378,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 18: the open mouth 欠
   /* Stage 16: 令 of 零, as 雨 is also in 雪; the arrow 矢 of 候; the moon of 期 */ 零: [8, 9, 10, 11, 12], 候: [5, 6, 7, 8, 9], 期: [8, 9, 10, 11],
   /* Stage 19: 占 of 站; 失 of 铁 (钅 is in 钱/钟); 示 of 票; 寺 of 等 (竹 is in 第); 各 of 路 and 艮 of 跟 (足 is shared); bottom of 离 */ 站: [5, 6, 7, 8, 9], 铁: [5, 6, 7, 8, 9], 票: [6, 7, 8, 9, 10], 等: [6, 7, 8, 9, 10, 11], 路: [7, 8, 9, 10, 11, 12], 跟: [7, 8, 9, 10, 11, 12], 离: [5, 6, 7, 8, 9],
   /* Stage 20: inner window of 面; 月 of 前; 方 of 旁 */ 面: [4, 5, 6, 7, 8], 前: [3, 4, 5, 6], 旁: [6, 7, 8, 9],
+  /* Stage 24: the fire 灬 of 黑; 录 of 绿; the head 页 of 颜; 车 of 裤; 官 of 馆; 非 of 啡; 昔 of 错 */ 黑: [8, 9, 10, 11], 绿: [3, 4, 5, 6, 7, 8, 9, 10], 颜: [9, 10, 11, 12, 13, 14], 裤: [8, 9, 10, 11], 馆: [3, 4, 5, 6, 7, 8, 9, 10], 啡: [3, 4, 5, 6, 7, 8, 9, 10], 错: [5, 6, 7, 8, 9, 10, 11, 12],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

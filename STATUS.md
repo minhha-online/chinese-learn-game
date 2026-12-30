@@ -13,7 +13,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 21, The hotel in the luggage rack | doing | Claude, 2026-12-30 | On branch `claude/nifty-planck-cpheyn`; building from the [plan](design/stage-21-plan.md), connects after Stage 20 |
 | Stage 22, The pupil too big for the photograph | doing | Claude, 2026-12-30 | On branch `claude/trusting-rubin-hcu0rs`; building from the [plan](design/stage-22-plan.md), connects after Stage 21 |
 | Stage 23, First place, empty seats | doing | Claude, 2026-12-30 | On branch `claude/exciting-euler-lfb6g0`; building from the [plan](design/stage-23-plan.md), connects after Stage 22 |
-| Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | On branch `claude/jolly-gates-hhx6ue`; to build from the [plan](design/stage-24-plan.md), connects after Stage 23 |
+| Stage 24, Noodles as long as the road | doing | Claude, 2026-12-30 | Built on branch `claude/jolly-gates-hhx6ue` and tested there: build, unit tests, its own browser tests and the story test. Waiting its turn: connects after Stage 23, whose last step must lead on to `xa_intro` |
 | Stage 25, The minute that went missing | doing | Claude, 2026-12-30 | On branch `claude/beautiful-mendel-axhj4v`; to build from the [plan](design/stage-25-plan.md), connects after Stage 24 |
 
 ## Stages
@@ -96,7 +96,7 @@ Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-30, Antigravity: Stage 20 built and connected after Stage 19 (`rc_end -> oa_intro`) with 83 new Kokoro voice clips, `checkSight`, and the game's own fonts.
 - 2026-12-30, Claude: claimed Stage 25.
-- 2026-12-30, Claude: claimed Stage 24.
+- 2026-12-30, Claude: Stage 24 is built and tested on its branch, waiting for Stage 23.
 - 2026-12-30, Codex: [HSK 3 plans and parallel work instructions](design/land-3-plan.md) ready. Verified [497 IDs](design/land-3-words.csv), 75 chapters and 24 handoffs. Stages 29–53 are open for implementation.
 - 2026-12-30, Claude: claimed Stage 23.
 - 2026-12-30, Claude: claimed Stage 22.
