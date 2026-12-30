@@ -55,7 +55,9 @@ New words: 喜欢, 牛奶, 苹果, 水果. Used again: 茶, 水, 喝, 吃, 想, 
 - At the gate they are not asked in writing: nobody taught how to write all of them yet. 苹果 and 水果 never stand against each other, as an apple is a fruit.
 
 ### How to open it
-By its address only; nothing in the village leads there, and the player's own save is never written to.
+Since 2026-12-30 it is part of the one story, on the player's normal save: the end of the boss fight leads straight to it, and so does the old villager by the well once the Word-Eater is small. Each chapter begins and ends with a way back to the village, and the story waits at the next chapter.
+
+By its address it is still a trial, on a save of its own; the player's own save is never written to there.
 `#picnic` uses the player's own words. `#picnic-beginner`, `#picnic-reader`, `#picnic-nopen` and `#picnic-strong` use made-up players (`data/stages/picnic_players.json`).
 `npm run build:trial` makes a small page with the picnic only (4.6 MB; the whole game in one file is 18.7 MB, over the 16 MB that a shared page may have).
 

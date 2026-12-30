@@ -9,7 +9,7 @@ import { drawPad, tickPad } from './play/pad';
 import { FRIENDS, camera, down, follow, hit, onScreen, standAt, takeTap, view, walk } from './play/move';
 import { keyed, lookAround, onLang, paintPanel, pointers, setTitles, toggleLang, toggleSound } from './play/panel';
 import { V, g, me, openSlot, q, save, step as storyStep, stray, targets, tickQuest } from './play/play';
-import { begun, enterSquare, onDoor, onMouth, showTitle, villagerMood } from './stages/square';
+import { begun, enterSquare, onDoor, onMouth, onStory, showTitle, villagerMood } from './stages/square';
 import { enterMountain, onHome } from './stages/mountain';
 import { enterCloud, onLeaveCloud } from './stages/cloud';
 import { enterHouse, onLeaveHouse } from './stages/house';
@@ -17,9 +17,9 @@ import { enterMarket, onLeaveMarket } from './stages/market';
 import { enterWorkshop, onLeaveWorkshop } from './stages/workshop';
 import { enterDay, onLeaveDay } from './stages/day';
 import { enterEgg, onLeaveEgg } from './stages/egg';
-import { enterBoss, onLeaveBoss } from './stages/boss';
+import { enterBoss, onAfterBoss, onLeaveBoss } from './stages/boss';
 import './stages/ending';
-import { enterPicnic, samplePlayer } from './stages/picnic';
+import { enterPicnic, onLeavePicnic, samplePlayer } from './stages/picnic';
 import './stages/feast';
 import './stages/name';
 import './stages/lost';
@@ -46,11 +46,13 @@ onLeaveWorkshop(() => enterSquare());
 onLeaveDay(() => enterSquare());
 onLeaveEgg(() => enterSquare());
 onMouth(enterBoss); onLeaveBoss(() => enterSquare());
-const AWAY: Record<string, () => void> = { boss: enterBoss, mountain: enterMountain, cloud: enterCloud, house: enterHouse, market: enterMarket, workshop: enterWorkshop, day: enterDay, egg: enterEgg };
+// One story: the end of the fight leads on to the picnic, and so does the old villager by the well.
+onAfterBoss(enterPicnic); onStory(enterPicnic); onLeavePicnic(() => enterSquare());
+const AWAY: Record<string, () => void> = { boss: enterBoss, mountain: enterMountain, cloud: enterCloud, house: enterHouse, market: enterMarket, workshop: enterWorkshop, day: enterDay, egg: enterEgg, picnic: enterPicnic };
 /** Goes on where the player left the game. */
 function resume(): void { (AWAY[save.at.here ?? ''] ?? enterSquare)(); }
 
-/** The trial of Stage 9, by its address only: #picnic goes on from the player's own words, #picnic-<sample player> from made-up ones.
+/** A trial of Stages 9 and on without playing up to them, by its address only: #picnic goes on from the player's own words, #picnic-<sample player> from made-up ones.
  *  Each writes to a save of its own, so the real one is never touched. The trial build holds nothing else. */
 const visit = (): string | null => { const m = /^#(picnic(?:-([a-z]+))?)$/.exec(location.hash); return m && (!m[2] || m[2] in PLAYERS) ? m[1] : import.meta.env.MODE === 'trial' ? 'picnic' : null; };
 const trial = visit();

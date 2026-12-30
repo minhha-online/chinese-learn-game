@@ -19,8 +19,9 @@ A game for learning Chinese. Claude and Antigravity work here and meet only thro
 The person's rule, for every AI:
 
 - The game is one story to play day to day and learn through, not many stories stuck together.
-- Always connect every stage to the others in the main game, even a stage that starts a whole new adventure.
-- A player starting from the beginning must be able to reach every stage by playing. Never leave a stage that opens only by a hidden address.
+- Always connect every stage to the others in the main game, even a stage that starts a whole new adventure. The end of a stage leads on to the next, and the story says why.
+- A player starting from the beginning must be able to reach every stage by playing, on the one normal save. Never leave a stage that opens only by a hidden address. From its end they can go on, or rest in the village and carry on another day.
+- Add each new stage to `tests/integration/story.spec.ts`, which plays the story from one stage to the next.
 
 ## Writing data (Antigravity)
 

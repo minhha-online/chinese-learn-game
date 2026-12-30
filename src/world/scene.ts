@@ -54,7 +54,7 @@ export function showPlace(place: { root: THREE.Object3D; solids: number[][]; bou
   for (const o of elsewhere) o.visible = o === place?.root;
   Object.assign(bounds, place?.bounds ?? { x: 0, z: -1, r: 30 });
   setSolids(place?.solids ?? villageSolids);
-  if (!place) setSky(0);
+  if (!place) { setSky(0); cast.villager.position.set(BY_WELL.x, 0, BY_WELL.z); } // the picnic has moved the old villager
 }
 const elsewhere = new Set<THREE.Object3D>();
 /** Adds a place's group to the world, hidden. */
@@ -95,7 +95,8 @@ export const mouthAt = { x: -8.4, z: -18.6 };
 
 export const cast: Record<Who, THREE.Group & { userData: Loose }> = { wukong: figure('wukong'), pigsy: figure('pigsy'), tripitaka: figure('tripitaka'), sandy: figure('sandy'), villager: figure('villager') };
 for (const g of Object.values(cast)) world.add(g);
-cast.villager.position.set(2.6, 0, 1.9); solids.push([2.6, 1.9, .5]);
+const BY_WELL = { x: 2.6, z: 1.9 };
+cast.villager.position.set(BY_WELL.x, 0, BY_WELL.z); solids.push([BY_WELL.x, BY_WELL.z, .5]);
 
 /** The stolen word itself, in the air. */
 const glow = (): THREE.MeshToonMaterial => new THREE.MeshToonMaterial({ color: 0x5fd0ff, gradientMap: ramp, emissive: 0x2a9fe0, emissiveIntensity: .7 });
@@ -105,7 +106,7 @@ export const runaway = M(world, hanziGeo('水'), new THREE.MeshToonMaterial({ co
 
 const beamMat = new THREE.MeshBasicMaterial({ color: 0xffe08a, transparent: true, opacity: .13, depthWrite: false, side: THREE.DoubleSide, fog: false });
 /** As many as the square may mark at once: seven doors, the mouth, and one more. */
-export const markers = Array.from({ length: 9 }, () => {
+export const markers = Array.from({ length: 10 }, () => {
   const g = G(world);
   M(g, ring(.95, .06, 36), mat(0xffcf3a, { glow: .8 }), 0, .06, 0, Math.PI / 2).castShadow = false;
   g.userData.tip = M(g, cone(.24, .5, 4), mat(0xffcf3a, { glow: .8 }), 0, 2.4, 0, Math.PI);
