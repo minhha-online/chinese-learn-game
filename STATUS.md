@@ -31,7 +31,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 43, The visitor's toothbrush | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-43` ([plan](design/stage-43-plan.md)): its own 167 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 42. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 44, A laugh behind the lens | doing | Claude, 2026-12-30 | On branch `claude/nice-cerf-fu30i5` ([plan](design/stage-44-plan.md)). Being built there; connects after Stage 43 |
 | Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Being built there; connects after Stage 44 |
-| Stage 46, Everyone was there | doing | Claude, 2026-12-30 | On branch `claude/quirky-lamport-merm6e` ([plan](design/stage-46-plan.md)). Being built there; connects after Stage 45 |
+| Stage 46, Everyone was there | doing | Claude, 2026-12-30 | Built and tested on branch `claude/quirky-lamport-merm6e` ([plan](design/stage-46-plan.md)): its own 166 browser tests, those of Stage 29, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 45, whose last step must lead on to `l3s46a_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 47, The name on the list | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-47` ([plan](design/stage-47-plan.md)). Being built there; connects after Stage 46 |
 | Stage 48, The guest nobody announced | doing | Claude, 2026-12-30 | On branch `claude/project-thread-0mlsdc` ([plan](design/stage-48-plan.md)). Being built there; connects after Stage 47 |
 | Stage 49, The quiet bank | doing | Claude, 2026-12-30 | On branch `claude/project-thread-vpd3ir-stage-49` ([plan](design/stage-49-plan.md)). Being built there; connects after Stage 48 |
@@ -121,6 +121,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 46 is built and tested on its branch, with 103 new voice clips, and waits to connect after Stage 45.
 - 2026-12-30, Claude: **Test game** takes 10.5 minutes instead of 27 to 35, with every test still played.
 - 2026-12-30, Claude: Stage 23 is on `main` after Stage 22 (`yc_end -> xa_intro`), with 20 new words; every test passed there.
 - 2026-12-30, Claude: claimed Stage 53.
@@ -130,4 +131,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: claimed Stage 52.
 - 2026-12-30, Claude: claimed Stage 51.
 - 2026-12-30, Claude: claimed Stage 50.
-- 2026-12-30: Stage 36, A cake by the half kilo, is built and tested on its branch, and waits for Stage 35 (Claude)
