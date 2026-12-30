@@ -1,0 +1,102 @@
+// node --test tools/handover/handover.test.mjs
+import assert from 'node:assert/strict';
+import { execFile, execFileSync } from 'node:child_process';
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, resolve } from 'node:path';
+import { test } from 'node:test';
+import { board, claim, clashText, clashes, readRuns, readStages, stepsIn, turn } from './rules.mjs';
+
+const TOOL = resolve('tools/handover/handover.mjs');
+const STATUS = `# Status
+
+## Going on now
+
+| Work | Status | Who, since | What is left |
+|---|---|---|---|
+| Stage 11, Two | doing | Claude, 2026-12-30 | Built on branch \`claude/two\` ([plan](design/stage-11-plan.md)). Waiting its turn: connects after Stage 10 |
+| Stage 12, Three | doing | Codex, 2026-12-30 | On branch \`codex/three\`. Being built there |
+
+## Stages
+
+| Stage | Status | Approved | What is left |
+|---|---|---|---|
+| 10, One | on main | - | |
+| 11, Two | doing | - | See "Going on now" |
+| 12, Three | doing | - | See "Going on now" |
+| 13, Four | todo | - | [Plan](design/stage-13-plan.md) ready |
+| 14, Five | todo | - | [Plan](design/stage-14-plan.md) ready |
+
+## Latest
+
+${Array.from({ length: 10 }, (_, i) => `- 2026-12-29, Claude: line ${i}.`).join('\n')}
+`;
+const RUN = { event: 'push', status: 'completed', conclusion: 'success', created_at: '2026-12-30T10:00:00Z', head_sha: 'a', html_url: 'url' };
+const at = (runs, onMain = [10], tested = [10]) => turn({ stages: readStages(STATUS), onMain: new Set(onMain), tested: new Set(tested), runs: runs && readRuns(runs) });
+const part = (n, steps, lines = [], files = []) => ({ n, steps: new Set(steps), lines: new Set(lines), files: new Set(files) });
+
+test('reads each stage, its branch and its state', () => {
+  const s = readStages(STATUS); assert.deepEqual(s.map(x => [x.n, x.state, x.branch]), [[10, 'on main', null], [11, 'doing', 'claude/two'], [12, 'doing', 'codex/three'], [13, 'todo', null], [14, 'todo', null]]);
+});
+
+test('the lowest stage that is not on main connects once the one before it passed', () => {
+  const t = at([RUN]); assert.equal(t.next.n, 11); assert.equal(t.open, true);
+});
+
+test('nobody connects while the stage before is untested, failed or not known', () => {
+  assert.equal(at([RUN], [10], []).open, false);
+  assert.equal(at([{ ...RUN, conclusion: 'failure' }]).open, false);
+  assert.equal(at([]).open, false);
+  assert.equal(at(null).open, null);
+});
+
+test('once the code of a stage is on main the next one waits for its test, whatever STATUS.md says', () => {
+  const t = at([RUN], [10, 11], [10]); assert.equal(t.next.n, 12); assert.equal(t.open, false);
+  assert.equal(at([RUN], [10, 11], [10, 11]).open, true);
+});
+
+test('a newer failure counts, and a cancelled run does not', () => {
+  const later = { ...RUN, created_at: '2026-12-30T11:00:00Z' };
+  assert.equal(at([RUN, { ...later, conclusion: 'failure' }]).open, false);
+  assert.equal(at([RUN, { ...later, conclusion: 'cancelled' }]).open, true);
+  assert.equal(at([RUN, { ...later, event: 'pull_request', conclusion: 'failure' }]).open, true);
+});
+
+test('finds names that two stages share, and the later one renames', () => {
+  const [c, ...more] = clashes([part('main', ['pc_intro']), part(11, ['ya_intro', 'ya_end'], ['cp_a']), part(12, ['ya_intro', 'za_end'], ['cp_b'])]);
+  assert.deepEqual(more, []); assert.deepEqual([c.first.n, c.second.n, c.kind, c.same], [11, 12, 'steps', ['ya_intro']]); assert.match(clashText(c), /Stage 12 connects later, so it renames/);
+  assert.match(clashText(clashes([part('main', [], ['x']), part(11, [], ['x'])])[0]), /main has already/);
+});
+
+test('reads the step names out of the code', () => {
+  assert.deepEqual(stepsIn("const A = {\n  ya_intro: day({ next: 'ya_end' }),\n  ya_end: day({}),\n};\n  who: 'x',"), ['ya_intro', 'ya_end']);
+});
+
+test('a claim changes the row, adds what is going on and keeps ten lines of news', () => {
+  const after = claim(STATUS, { n: 13, who: 'Codex', branch: 'codex/four', date: '2026-12-31' }), s = readStages(after).find(x => x.n === 13);
+  assert.deepEqual([s.state, s.who, s.branch, s.claims], ['doing', 'Codex, 2026-12-31', 'codex/four', 1]);
+  const news = after.split('## Latest')[1].split('\n').filter(l => l.startsWith('- ')); assert.equal(news.length, 10); assert.equal(news[0], '- 2026-12-31, Codex: claimed Stage 13.');
+  assert.equal(after.split('\n').length, STATUS.split('\n').length + 1);
+});
+
+test('a stage that is taken, or a branch that has a stage, cannot claim', () => {
+  assert.throws(() => claim(STATUS, { n: 11, who: 'Codex', branch: 'x', date: '' }), /not free/);
+  assert.throws(() => claim(STATUS, { n: 10, who: 'Codex', branch: 'x', date: '' }), /not free/);
+  assert.throws(() => claim(STATUS, { n: 13, who: 'Claude', branch: 'claude/two', date: '' }), /already builds Stage 11/);
+});
+
+test('the board says whose turn it is, what clashes and what is free', () => {
+  const stages = readStages(STATUS), o = { stages, onMain: new Set([10]), tested: new Set([10]), runs: readRuns([RUN]), built: new Set([11]), dates: new Map(), clash: [] };
+  const text = board({ ...o, turn: turn(o) }); assert.match(text, /\*\*Stage 11, Two\*\* .*may connect now/); assert.match(text, /Next free: \*\*Stage 13, Four\*\*/);
+});
+
+test('two chats that claim at the same moment get two different stages', async () => {
+  const root = mkdtempSync(join(tmpdir(), 'handover-')), git = (dir, ...a) => execFileSync('git', ['-C', dir, '-c', 'user.name=t', '-c', 'user.email=t@t', ...a], { encoding: 'utf8' });
+  git(root, 'init', '-q', '--bare', '-b', 'main', 'hub'); git(root, 'clone', '-q', 'hub', 'one'); const one = join(root, 'one'); git(one, 'checkout', '-q', '-B', 'main');
+  writeFileSync(join(one, 'STATUS.md'), STATUS); git(one, 'add', '.'); git(one, 'commit', '-qm', 'first'); git(one, 'push', '-q', 'origin', 'main'); git(root, 'clone', '-q', 'hub', 'two');
+  const env = { ...process.env, GIT_AUTHOR_NAME: 't', GIT_AUTHOR_EMAIL: 't@t', GIT_COMMITTER_NAME: 't', GIT_COMMITTER_EMAIL: 't@t' };
+  const go = (dir, branch) => new Promise((yes, no) => execFile('node', [TOOL, 'claim', 'next', 'Claude', '--branch', branch], { cwd: join(root, dir), env }, (e, out, err) => e ? no(new Error(err)) : yes(out)));
+  await Promise.all([go('one', 'claude/a'), go('two', 'claude/b')]);
+  const s = readStages(git(join(root, 'hub'), 'show', 'main:STATUS.md')); assert.deepEqual(s.filter(x => x.n > 12).map(x => [x.state, x.claims]), [['doing', 1], ['doing', 1]]);
+  assert.deepEqual(s.filter(x => x.n > 12).map(x => x.branch).sort(), ['claude/a', 'claude/b']); assert.equal(git(one, 'status', '--porcelain'), '');
+});

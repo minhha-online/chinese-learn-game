@@ -34,11 +34,11 @@ The person's rule, for every AI:
 
 ## Many stages at the same time
 
-Build side by side, connect one at a time:
+Build side by side, connect one at a time. The issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues?q=is%3Aissue+%22Handover+board%22) shows whose turn it is, which names clash and which stage is free. `node tools/handover/handover.mjs` says the same, fresh from GitHub, in any account.
 
-1. **Claim** the stage in `STATUS.md` on `main`, and name your branch in the row.
+1. **Claim** the stage: make your branch, then `node tools/handover/handover.mjs claim next <your name>` (or a stage's number for `next`). It changes `STATUS.md` on `main` for you, and two chats cannot get the same stage.
 2. **Build and test** on that branch, and push the branch so the work is not lost. Change files that other stages share (such as `src/main.ts`, `data/stages/stages.json`, `src/play/cards.ts`) as little as possible.
-3. **Wait your turn:** connect only when the stage before yours is on `main` and the newest finished **Test game** there passes. While you wait, change nothing on `main` for this stage except its `STATUS.md` row.
+3. **Wait your turn:** write "Waiting its turn" in your row, and connect only when `node tools/handover/handover.mjs turn <stage>` says yes: the stage before yours is on `main` and the newest finished **Test game** there passes. `wait <stage>` asks again by itself until it is your turn. If it names a clash, the later stage renames. While you wait, change nothing on `main` for this stage except its `STATUS.md` row.
 4. **Connect:** pull `main` into your branch, link your stage after the last one, run the tests listed above and the story test, then push to `main`.
 5. **Stay** until **Test game** passes with your stage in it. If it fails, fix it; the next stage waits.
 
@@ -49,7 +49,7 @@ On one computer, give each AI its own copy of the project folder, so they don't 
 `STATUS.md` says what is done, what is going on and what is left. The person reads it instead of asking.
 
 1. **Start:** pull `main`, read `STATUS.md`. Take only work that nobody has claimed.
-2. **Claim:** set the row to `doing` with your name and the date, and push that to `main` before you build. If the push is refused, pull and check that the row is still free.
+2. **Claim:** a stage with the command in "Many stages at the same time". For other work, set the row to `doing` with your name and the date, and push that to `main` before you build. If the push is refused, pull and check that the row is still free.
 3. **Finish:** push the work, then update the row, what is left, and one line under "Latest". Remove rows that are finished from "Going on now".
 4. **`on main` means proven:** the tests pass on `main` and a player reaches it by playing from the start. Write what you did not check.
 5. **Approved** is the person's word only. Never fill it in for them.

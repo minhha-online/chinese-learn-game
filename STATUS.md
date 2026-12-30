@@ -82,6 +82,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
+| Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues?q=is%3Aissue+%22Handover+board%22), which updates itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 
 ## Waiting for the person
@@ -95,6 +96,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: one command and one GitHub board say whose turn it is and which stage is free. Claim a stage with `node tools/handover/handover.mjs claim next <your name>`.
 - 2026-12-30, Claude: claimed Stage 28.
 - 2026-12-30, Claude: claimed Stage 27.
 - 2026-12-30, Claude: claimed Stage 26.
@@ -104,4 +106,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Antigravity: Stage 20 built and connected after Stage 19 (`rc_end -> oa_intro`) with 83 new Kokoro voice clips, `checkSight`, and the game's own fonts.
 - 2026-12-30, Claude: claimed Stage 25.
 - 2026-12-30, Claude: Stage 24 is built and tested on its branch, waiting for Stage 23.
-- 2026-12-30, Codex: [HSK 3 plans and parallel work instructions](design/land-3-plan.md) ready. Verified [497 IDs](design/land-3-words.csv), 75 chapters and 24 handoffs. Stages 29–53 are open for implementation.
