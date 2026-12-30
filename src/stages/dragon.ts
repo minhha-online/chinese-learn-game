@@ -308,6 +308,6 @@ const THREE: Record<string, Step> = {
     get after() { return mine.back; },
   }),
   dc_end: field({ who: 'wukong', read: true, apart: true, next: 'ka_intro', watch: () => FAR, card: () => wonCard(REST, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('da_intro') }], enter: () => { all(); place(4.6, -.4); tomorrow(...REST); sfx.win(); cough(1.2); },
-    say: V('Rồng bay lên, và... HẮT XÌ! Cái hắt hơi cuối cùng thổi thẳng vào chiếc đồng hồ lớn của làng. Tích, tắc, tích... rồi im bặt. Lên tháp xem sao! Hay 休息一下, mai đi tiếp cũng được.', 'The dragon takes to the air, and... ATCHOO! Its very last sneeze goes straight into the big village clock. Tick, tock, tick... and then nothing. Let us climb the tower and look! Or 休息一下, and go on tomorrow.') }),
+    say: V('HẮT XÌ! Cái hắt hơi cuối cùng của rồng thổi thẳng vào đồng hồ lớn của làng. Tích, tắc, tích... rồi im bặt. Lên tháp xem sao!', 'ATCHOO! The dragon’s very last sneeze goes straight into the big village clock. Tick, tock, tick... and then nothing. Up the tower, and let us see!') }),
 };
 for (const [steps, from] of [[ONE, 'da_intro'], [TWO, 'db_intro'], [THREE, 'dc_intro']] as const) onMeadow(steps, from, V('Con rồng bị ốm', 'The Sick Dragon'));
