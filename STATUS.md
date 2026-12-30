@@ -22,6 +22,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 32, The crossing that never ends | doing | Claude, 2026-12-30 | On branch `claude/vigilant-davinci-04g64a` ([plan](design/stage-32-plan.md)). Being built there; connects after Stage 31 |
 | Stage 33, Room zero | doing | Claude, 2026-12-30 | On branch `claude/loving-mayer-b1gbx8` ([plan](design/stage-33-plan.md)). Being built there; connects after Stage 32 |
 | Stage 34, A house in a suitcase | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd` ([plan](design/stage-34-plan.md)). Being built there; connects after Stage 33 |
+| Stage 35, Dinner for an empty chair | doing | Claude, 2026-12-30 | On branch `claude/modest-bohr-a0150w` ([plan](design/stage-35-plan.md)). Being built there; connects after Stage 34 |
 
 ## Stages
 
@@ -61,7 +62,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 32, The crossing that never ends | doing | - | See "Going on now" |
 | 33, Room zero | doing | - | See "Going on now" |
 | 34, A house in a suitcase | doing | - | See "Going on now" |
-| 35, Dinner for an empty chair | todo | - | [Plan](design/stage-35-plan.md) ready. Connect after Stage 34 |
+| 35, Dinner for an empty chair | doing | - | See "Going on now" |
 | 36, A cake by the half kilo | todo | - | [Plan](design/stage-36-plan.md) ready. Connect after Stage 35 |
 | 37, The coat with nobody in it | todo | - | [Plan](design/stage-37-plan.md) ready. Connect after Stage 36 |
 | 38, The panda's second shadow | todo | - | [Plan](design/stage-38-plan.md) ready. Connect after Stage 37 |
@@ -103,6 +104,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 35.
 - 2026-12-30, Claude: claimed Stage 34.
 - 2026-12-30, Claude: Stage 26 is built and tested on its branch. Its voice clips are still to be made.
 - 2026-12-30, Claude: claimed Stage 33.
@@ -112,4 +114,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 27 is built and tested on its branch, and waits to connect after Stage 26.
 - 2026-12-30, Claude: claimed Stage 29.
 - 2026-12-30, Claude: one command and one GitHub board say whose turn it is and which stage is free. Claim a stage with `node tools/handover/handover.mjs claim next <your name>`.
-- 2026-12-30, Claude: claimed Stage 28.
