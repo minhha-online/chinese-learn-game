@@ -34,6 +34,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Being built there; connects after Stage 44 |
 | Stage 46, Everyone was there | doing | Claude, 2026-12-30 | On branch `claude/quirky-lamport-merm6e` ([plan](design/stage-46-plan.md)). Being built there; connects after Stage 45 |
 | Stage 47, The name on the list | doing | Claude, 2026-12-30 | On branch `claude/project-thread-lndyxd-stage-47` ([plan](design/stage-47-plan.md)). Being built there; connects after Stage 46 |
+| Stage 48, The guest nobody announced | doing | Claude, 2026-12-30 | On branch `claude/project-thread-0mlsdc` ([plan](design/stage-48-plan.md)). Being built there; connects after Stage 47 |
 
 ## Stages
 
@@ -86,7 +87,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 45, Two sisters, one sleeve | doing | - | See "Going on now" |
 | 46, Everyone was there | doing | - | See "Going on now" |
 | 47, The name on the list | doing | - | See "Going on now" |
-| 48, The guest nobody announced | todo | - | [Plan](design/stage-48-plan.md) ready. Connect after Stage 47 |
+| 48, The guest nobody announced | doing | - | See "Going on now" |
 | 49, The quiet bank | todo | - | [Plan](design/stage-49-plan.md) ready. Connect after Stage 48 |
 | 50, A class of twenty-one | todo | - | [Plan](design/stage-50-plan.md) ready. Connect after Stage 49 |
 | 51, The line under the picture | todo | - | [Plan](design/stage-51-plan.md) ready. Connect after Stage 50 |
@@ -115,6 +116,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: claimed Stage 48.
 - 2026-12-30, Claude: claimed Stage 47.
 - 2026-12-30, Claude: claimed Stage 46.
 - 2026-12-30, Claude: claimed Stage 45.
@@ -124,4 +126,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 32 is built and tested on its branch, with 96 new voice clips, and waits to connect after Stage 31.
 - 2026-12-30, Antigravity: Stage 30 is built and tested on `antigravity/stage-30`, with 90 new voice clips (180 mp3s) and all 142 browser tests passing, and waits to connect after Stage 29.
 - 2026-12-30, Claude: Stage 37 is built and tested on its branch, with its voice clips, and waits to connect after Stage 36. Five older clips that misread 长 and 只 are corrected there.
-- 2026-12-30, Claude: claimed Stage 43.
