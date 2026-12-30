@@ -16,6 +16,11 @@ export async function visit(page: Page, who: string, o: { step?: string; at?: Re
   if (o.step) { await p.wait(5); await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function'); expect((await p.state()).quest).toBe(o.step); }
   return p;
 }
+/** Draws the text in DejaVu Sans, the tallest font of the game's list and the one GitHub's machines have, so a panel is as tall on every machine as it is there. */
+export const tallFont = async (page: Page): Promise<void> => {
+  await page.addStyleTag({ content: 'body { font-family: "DejaVu Sans" !important; }' });
+  expect(await page.evaluate(() => { const c = document.createElement('canvas').getContext('2d')!, w = (f: string): number => { c.font = `40px ${f}`; return c.measureText('Đồng hồ Wi').width; }; return w('"DejaVu Sans", monospace') !== w('monospace'); }), 'this machine has DejaVu Sans').toBe(true);
+};
 export const spoken = (page: Page): Promise<string[]> => page.evaluate(() => (window.game!.events as string[]).filter(e => /^(say|novoice)/.test(e)));
 export const pick = async (p: Player, id: string): Promise<void> => p.walkTo((await p.state()).targets.findIndex(t => t.id === id));
 /** Does the card leave the panel and its buttons free, and show all its words? */
