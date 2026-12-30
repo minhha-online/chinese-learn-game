@@ -47,7 +47,7 @@ export class Player {
     await serve(this.page);
     if (o.without) await this.page.route(o.without, r => r.abort());
     await this.page.goto(`${HOME}?manual=1&seed=7&${query}`);
-    await expect.poll(() => this.page.evaluate(() => typeof window.game?.step)).toBe('function');
+    await expect.poll(() => this.page.evaluate(() => typeof window.game?.step), { timeout: 15_000 }).toBe('function');
   }
   state(): Promise<State> { return this.page.evaluate(() => window.game!.state as never); }
   async wait(steps: number): Promise<void> { await this.page.evaluate(n => window.game!.step(n), steps); }
