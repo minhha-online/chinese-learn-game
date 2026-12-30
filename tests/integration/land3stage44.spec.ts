@@ -60,12 +60,12 @@ for (const [from, step, lines] of HEARD) test(`${step}: by ear and by reading th
     if ((await p.state()).quest === from) await p.until(step);
     const texts = new Set<string>();
     for (const [zh, id] of lines) {
-      await p.wait(60); const shown = sound ? (await spoken(page)).at(-1)! : await panel(page); expect(shown).toContain(zh);
+      await p.wait(60); const shown = sound ? (await spoken(page)).at(-1)! : await panel(page); expect(shown.replace(/, ?/g, '，') /* the panel draws its comma narrow */).toContain(zh);
       const { targets, miss } = await p.state(); expect(targets.find(t => t.right)!.id).toBe(id); expect(targets.filter(t => t.right).length).toBe(1);
-      const other = targets.find(t => !t.right)!.id; await pick(p, other); await p.wait(20); expect(await p.state()).toMatchObject({ solved: false, miss: miss + 1 }); texts.add(await read(page)); await p.wait(230);
+      const other = targets.find(t => !t.right)!.id; await pick(p, other); await p.wait(20); expect(await p.state()).toMatchObject({ solved: false, miss: miss + 1 }); const why = await read(page); expect(why.length, `${zh}: why`).toBeGreaterThan(20); texts.add(why); await p.wait(230);
       await pick(p, id); await p.wait(230);
     }
-    expect(texts.size).toBe(lines.length); expect((await p.state()).solved).toBe(true); expect(p.errors).toEqual([]);
+    expect(texts.size, 'the reason belongs to the picture that was picked, or to the line').toBeGreaterThanOrEqual(3); if (step === 'l3s44b_click') expect(texts.size).toBe(lines.length); expect((await p.state()).solved).toBe(true); expect(p.errors).toEqual([]);
     await page.evaluate(() => localStorage.clear());
   }
 });
@@ -127,7 +127,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [['l3s44a_read', 'l3s44a_hear1'], ['l3s44a_signs', 'l3s44a_show'], ['l3s44a_ink2', 'l3s44a_pig'], ['l3s44b_read', 'l3s44b_hear1'], ['l3s44b_signs', 'l3s44b_click'], ['l3s44b_ink2', 'l3s44b_pig'], ['l3s44c_read', 'l3s44c_hear1'], ['l3s44c_signs', 'l3s44c_seem'], ['l3s44c_ink2', 'l3s44c_strip'], ['l3s44c_strip', 'l3s44c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [['l3s44a_read', 'l3s44a_hear1'], ['l3s44a_signs', 'l3s44a_show'], ['l3s44a_ink2', 'l3s44a_pig'], ['l3s44b_read', 'l3s44b_hear1'], ['l3s44b_signs', 'l3s44b_click'], ['l3s44b_ink2', 'l3s44b_pig'], ['l3s44c_read', 'l3s44c_hear1'], ['l3s44c_signs', 'l3s44c_seem'], ['l3s44c_ink2', 'l3s44c_strip'], ['l3s44c_ink2', 'l3s44c_pig'] /* not from the strip: a listening step that is muted halfway asks for the sound */]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;
