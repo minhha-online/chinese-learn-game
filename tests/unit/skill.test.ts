@@ -68,8 +68,9 @@ describe('the save', () => {
     right(s, id, 'T5', DAY + 1, RULES);
     expect(s.words[id].due).toBe(DAY + 2);
   });
-  it('the gate asks new words the next day, however long the queue of old ones is', () => {
-    const all = ids(137), fresh = all.slice(-4), s = saveWith(all.slice(0, 133), DAY - 30);
+  // 4 words; the longest chapter there is; and as many as the gate has places.
+  it.each([4, 8, 10])('the gate asks all of %i new words the next day, however long the queue of old ones is', n => {
+    const all = ids(133 + n), fresh = all.slice(-n), s = saveWith(all.slice(0, 133), DAY - 30);
     for (const id of all.slice(0, 40)) s.words[id].due = DAY - 5;
     for (const id of fresh) { comeBack(s, id, DAY, RULES); right(s, id, 'T9', DAY, RULES); }
     expect(fresh.every(id => taught(s.words[id]))).toBe(true);

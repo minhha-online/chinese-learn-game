@@ -80,3 +80,7 @@ As in Stages 9 and 10 (`src/game/skill.ts`), fitted anew at the start of each ch
 
 - The voice clips were compared with the written tones by a tool, not listened to by a person. The same goes for the feel on a real phone.
 - The 15 new Hán Việt readings and the Vietnamese lines were not read by a second person.
+
+## After the stage: the daily review
+
+The user (2026-12-30): the Morning Gate may ask up to 10 new words a day. `gate_new` went from 4 to 10, so a whole chapter comes back the next day instead of over two days. The gate still asks 10 words in all: after two or three chapters in one day, older words wait a day longer.
