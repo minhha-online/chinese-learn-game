@@ -10,7 +10,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
 | Stage 14, Who will you become? | doing | Claude, 2026-12-30 | Built and connected between Stages 13 and 15. The tests on `main` still have to pass |
-| Stage 16, The broken clock | doing | Claude, 2026-12-30 | Built and connected after Stage 15. GitHub found two scenes where the text covered people on a phone; fixed, and the tests on `main` have to pass again |
 | Stage 17, The phone call home | doing | Claude, 2026-12-30 | Built and connected after Stage 16. GitHub found scenes too tight for its taller text on a phone; fixed, and the tests on `main` have to pass again. The person checks the step from Stage 16 after Stage 18 is finished |
 | Stage 18, The lanterns return | doing | Claude, 2026-12-30 | Built and connected after Stage 17. The tests on `main` still have to pass |
 | Stage 19, The stop that ran away | doing | Antigravity, 2026-12-30 | Built and connected after Stage 18. Waiting for `Test game` on `main` |
@@ -36,7 +35,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 13, The Night School | on main | - | |
 | 14, Who will you become? | doing | - | See "Going on now" |
 | 15, The sick dragon | on main | - | It follows Stage 14. Not checked by a person: voice, Vietnamese, a real phone |
-| 16, The broken clock | doing | - | See "Going on now" |
+| 16, The broken clock | on main | - | Not checked by a person: voice, Vietnamese, a real phone |
 | 17, The phone call home | doing | - | See "Going on now" |
 | 18, The lanterns return | doing | - | See "Going on now" |
 | 19, The stop that ran away | doing | - | See "Going on now" |
@@ -69,6 +68,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Claude: Stage 16 is on `main`, every test passed there. A push that changes only documents starts no game tests now.
 - 2026-12-30, Antigravity: claimed Stage 20.
 - 2026-12-30, Claude: Stage 14 built, and put into the story between Stages 13 and 15.
 - 2026-12-30, Claude: Stage 18 built and connected to the story, between Stages 17 and 19. In every stage, a Chinese line no longer tears a word at the end of a row.
@@ -78,4 +78,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Codex: [HSK 2 story and stage plans](design/land-2-plan.md) ready. Checked all 198 [word IDs](design/land-2-words.csv) across 30 chapters. Stages 19–28 await implementation and playtesting.
 - 2026-12-30, Claude: any AI may work on any unclaimed job now, Codex included (`AGENTS.md`).
 - 2026-12-30, Claude: claimed Stage 18.
-- 2026-12-30, Claude: Stage 16 built and connected to the story after Stage 15.
