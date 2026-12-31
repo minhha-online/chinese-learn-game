@@ -8,6 +8,7 @@ import { counts, currentStage, skillShares } from '../../src/game/journey';
 import { retained } from '../../src/game/progress';
 import GROUPS from '../../data/confusions.json';
 import { gapped, lookalikes, question, toneVariants } from '../../src/game/drills';
+import { practised, ribbons } from '../../src/game/ribbons';
 import type { Word } from '../../src/game/words';
 import { DAY, RULES } from './fixtures';
 
@@ -223,5 +224,16 @@ describe('the exercises', () => {
     expect(q.options[q.right]).toBe('水');
     expect(q.options.sort()).toEqual(['买', '水', '茶'].sort());
     expect(gapped(word('g', '猫', 'māo', '你好。'))).toBeNull();
+  });
+});
+
+describe('the ribbons', () => {
+  it('adds one for each new day of practice, never twice and never for an earlier day', () => {
+    const s = newSave();
+    expect(practised(s, DAY)).toBe(true);
+    expect(practised(s, DAY)).toBe(false);
+    expect(practised(s, DAY + 5)).toBe(true);
+    expect(practised(s, DAY + 1)).toBe(false);
+    expect(ribbons(readSave(JSON.stringify(s)))).toBe(2);
   });
 });

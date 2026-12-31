@@ -262,6 +262,7 @@ for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 
     for (let i = 0; i < 200 && !await page.locator('#book button.on').count(); i++) await page.locator('#book button.hint').click();
     await page.locator('#book button.on').click();
     const after = await stored(p);
+    expect((after.at as Record<string, string>).ribbons).toBe('1');
     expect(after.words).toEqual(graded.words);
     expect(Object.keys(after.practice).length).toBeGreaterThan(0);
     expect(p.errors).toEqual([]);
@@ -287,3 +288,19 @@ test('the old tree asks once a day about an earlier word and has a short way bac
   expect(((await stored(p)).at as Record<string, string>).tree_day).toBeTruthy();
   expect(p.errors).toEqual([]);
 });
+
+// The reward (P2): the tree wears one ribbon for each day practiced, and the journal counts them.
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) {
+  test(`the old tree wears the ribbons that were earned (${name})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const p = await open(page, { ...VILLAGE, lang: 'vi', at: { ...VILLAGE.at, square: 'free', ribbons: '24' } }, 'scene=play');
+    for (let i = 0; i < 300; i++) { const at = await p.state(); if (Math.hypot(at.x, at.z + 22) < 1.2) break; const key = at.z > -21 ? 'KeyW' : at.x > .6 ? 'KeyA' : 'KeyD'; await page.keyboard.down(key); await p.wait(6); await page.keyboard.up(key); }
+    expect((await p.state()).z).toBeLessThan(-18);
+    await p.wait(60);
+    await p.shot(`ribbons-${name}`);
+    await page.keyboard.press('KeyJ');
+    await page.getByRole('button', { name: 'Hành trình' }).click();
+    await expect(page.locator('#book .ribbons')).toContainText('24');
+    expect(p.errors).toEqual([]);
+  });
+}

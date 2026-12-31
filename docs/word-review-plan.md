@@ -46,7 +46,7 @@ Older saves lack a first-stage field. Keep every known word accessible, even if 
 
 - [x] Add tone contrasts, character confusion pairs, sentence completion and writing from memory with optional stroke-order help. Reuse words in later dialogue and puzzles.
 - [x] Prototype a larger route in one existing location. Give it a recognizable landmark, an optional encounter using earlier vocabulary, a shortcut back and a clear reason to reach the next stage. Playtest navigation and travel time before expanding other maps.
-- [ ] Consider cosmetic rewards for returning to practice after the review flow works well. *(Considered on 2026-12-31: waits until a person has used the review.)*
+- [x] Consider cosmetic rewards for returning to practice after the review flow works well. *(Anh Minh left the choice to Claude on 2026-12-31: one ribbon on the old tree for each day of practice, up to 24 shown. Nothing is lost by staying away.)*
 
 ## Verification for game changes
 
