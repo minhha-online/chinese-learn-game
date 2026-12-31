@@ -149,11 +149,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Owner | Status | What is left |
 |---|---|---|---|
-| [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | doing | Being built now: searchable collection, favorites, audio, words by stage. Older saves stay valid |
-| [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | doing | Next, after P0.1, by the same owner |
-| [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | doing | Queued after P0.2, same owner |
-| [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | Claude, roadmap thread, 2026-12-31 | doing | Queued after P1.1, same owner |
-| [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | doing | Queued after P1.2, same owner |
+| [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Not checked: by a person, on a real phone, Vietnamese wording |
+| [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Same things not checked as P0.1 |
+| [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Same things not checked as P0.1 |
+| [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Same things not checked as P0.1 |
+| [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | doing | Exercises and the old-tree route pushed to `main`, waiting for **Test game** there. The route is not playtested by a person. Cosmetic rewards wait for that |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
@@ -174,6 +174,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, roadmap thread: My Words, flashcards, daily review, the journey journal, four exercises and the old-tree route are pushed to `main`.
 - 2026-12-31, Claude: claimed Stage 67.
 - 2026-12-31, Claude: Stage 66 is built and tested on its branch and waits its turn after Stage 65.
 - 2026-12-31, Claude, scheduled: Stage 41 is connected after Stage 40 (`l3s40c_end -> l3s41a_intro`), with 20 new words.
@@ -183,4 +184,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 64 is built and tested on its branch and waits its turn after Stage 63.
 - 2026-12-31, Claude: Stage 62 is built and tested on its branch and waits its turn after Stage 61.
 - 2026-12-31, Claude: claimed Stage 64.
-- 2026-12-31, Claude: Stage 63 is built and tested on its branch and waits its turn after Stage 62.
