@@ -51,6 +51,7 @@ async function story(t: Transport): Promise<unknown[]> {
   await note(t.recoveryPoint({ revision: 2 }));
   await note(t.recoveryPoint({ revision: 77 }));
   await note(t.load());
+  await note(t.exportAccount().then(v => JSON.parse(JSON.stringify(v, (k, x: unknown) => k === 'exportedAt' ? undefined : x)) as unknown));
   return said;
 }
 
@@ -58,8 +59,22 @@ describe('the transport', () => {
   it('is answered alike by the database and by the stand-in', async () => {
     const real = await story(supabaseTransport((await newPlayer()).db)), fake = await story(standIn('someone'));
     expect(fake).toEqual(real);
-    expect(real).toHaveLength(19);
+    expect(real).toHaveLength(20);
     expect(real[0]).toMatchObject({ state: 'absent' });
+  });
+
+  it('is refused alike once the account is deleted', async () => {
+    const server = new FakeServer();
+    server.signedIn.set('someone', Date.now() / 1000);
+    for (const [t, call] of [[supabaseTransport((await newPlayer()).db), null], [null, (name: string) => server.rpc('someone', name, {})]] as const) {
+      if (t) {
+        await t.deleteAccount();
+        await expect(t.load()).rejects.toMatchObject({ code: 'account_deleted' });
+      } else {
+        expect(call!('delete_account')).toEqual({ data: { state: 'deleted' } });
+        expect(call!('load_progress')).toEqual({ error: { status: 403, message: 'account_deleted' } });
+      }
+    }
   });
 
   it('calls a missing sign-in by its name, and never an empty save', async () => {

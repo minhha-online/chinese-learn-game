@@ -24,6 +24,7 @@ npx -y supabase@3.6.0 stop
 | `tests/` | What must hold: who can reach what, one change at a time, nothing changed by a bad request. |
 | `templates/code.html` | The sign-in mail. It carries a six-digit code. |
 | `config.jsonc` | The local stack's settings. No secret belongs in it. |
+| `restore_deletions.sql` | Run after a restore from a backup ([runbook](../docs/accounts-runbook.md#restore)). |
 
 The tables are in the schema `game`, which the API does not serve. The only way in is the functions in `public`, and each takes the player from the signed-in session.
 

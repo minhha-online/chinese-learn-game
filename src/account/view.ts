@@ -59,6 +59,8 @@ export function show(screen: Screen): void {
 export function hide(): void { current = null; if (dialog.open) dialog.close(); }
 dialog.addEventListener('cancel', e => { if (!current?.dismiss) e.preventDefault(); else current.dismiss(); });
 dialog.addEventListener('close', () => {
+  // The event comes a moment after the closing: by then the window may already be open again with the next screen.
+  if (dialog.open) return;
   // A second Escape closes a window that may not be left: it opens again.
   if (current && !current.dismiss) { dialog.showModal(); return; }
   current = null; onToggle(false);

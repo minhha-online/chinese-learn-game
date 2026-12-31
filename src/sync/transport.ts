@@ -26,6 +26,10 @@ export interface Transport {
   recoveryPoints(): Promise<{ history: Point[]; branches: Branch[] }>;
   recoveryPoint(of: { revision: number } | { branchId: string }): Promise<{ snapshot: unknown; events: LearningEvent[] } | null>;
   restore(o: { operationId: string; revision: number; expectedRevision: number }): Promise<Restored>;
+  /** Everything the server holds about this player. */
+  exportAccount(): Promise<unknown>;
+  /** Removes the account and every row about it. Only right after a sign-in: else SyncError auth, code reauth_required. */
+  deleteAccount(): Promise<void>;
 }
 
 /** offline: no answer, try again. auth: sign in again before anything is sent. rate: wait. rejected: the server will not

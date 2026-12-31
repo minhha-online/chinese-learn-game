@@ -58,7 +58,10 @@ export class FakeSupabase {
         return route.fulfill({ contentType: 'text/html', body: `<script>location.replace(${JSON.stringify(back.href)})</script>` });
       }
       case '/auth/v1/otp': this.id(body.email); return reply(200, {});
-      case '/auth/v1/verify': return body.token === CODE ? reply(200, this.session(body.email)) : reply(403, { code: 403, error_code: 'otp_expired', msg: 'Token has expired or is invalid' });
+      case '/auth/v1/verify':
+        if (body.token !== CODE) return reply(403, { code: 403, error_code: 'otp_expired', msg: 'Token has expired or is invalid' });
+        this.data.signedIn.set(this.id(body.email), Date.now() / 1000);
+        return reply(200, this.session(body.email));
       case '/auth/v1/token': {
         if (url.searchParams.get('grant_type') === 'pkce') return this.google && body.auth_code === 'one-time-code' && body.code_verifier ? reply(200, this.session(this.google)) : reply(400, { code: 400, msg: 'invalid flow state' });
         const email = [...this.ids].find(([, id]) => `r.${id}` === body.refresh_token)?.[0];

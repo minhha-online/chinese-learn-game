@@ -4,7 +4,7 @@ import { SyncError, type Failure, type Transport } from './transport';
 
 /** A request that has had no answer for this long is taken as offline. */
 const TIMEOUT_MS = 15_000;
-const REFUSED = new Set(['invalid_input', 'invalid_snapshot', 'invalid_events', 'id_reused', 'too_many_branches', 'account_deleted']);
+const REFUSED = new Set(['invalid_input', 'invalid_snapshot', 'invalid_events', 'id_reused', 'too_many_branches', 'account_deleted', 'reauth_required']);
 
 function failure(status: number, message: string): SyncError {
   const kind: Failure = !status ? 'offline' : status === 401 || status === 403 || message === 'not_authenticated' ? 'auth'
@@ -36,5 +36,7 @@ export function supabaseTransport(client: Pick<SupabaseClient, 'rpc'>): Transpor
       return got.state === 'present' ? { snapshot: got.snapshot, events: got.events ?? [] } : null;
     },
     restore: o => call('restore_progress', { operation_id: o.operationId, revision: o.revision, expected_revision: o.expectedRevision }),
+    exportAccount: () => call('export_account'),
+    async deleteAccount() { await call('delete_account'); },
   };
 }

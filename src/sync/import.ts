@@ -38,6 +38,10 @@ export function claims(box: Box): Claim[] {
 export function claim(box: Box, c: Claim): void {
   box.setItem(CLAIMED, JSON.stringify([...claims(box).filter(x => !(x.fingerprint === c.fingerprint && x.userId === c.userId)), c]));
 }
+/** Forgets what a deleted account answered. */
+export function forgetClaims(box: Box, userId: string): void {
+  box.setItem(CLAIMED, JSON.stringify(claims(box).filter(c => c.userId !== userId)));
+}
 /** May this account be offered the guest's save? Not one another account has taken, and not one it has answered about. */
 export function offered(box: Box, guest: Guest, userId: string): boolean {
   return !claims(box).some(c => c.fingerprint === guest.fingerprint && (c.userId === userId || c.how !== 'left'));

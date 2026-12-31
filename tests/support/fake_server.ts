@@ -35,6 +35,9 @@ const summary = (s: Json): Json => {
 
 export class FakeServer {
   readonly accounts = new Map<string, Account>();
+  readonly deleted = new Set<string>();
+  /** When each player last signed in, in seconds; without one the sign-in counts as old. */
+  readonly signedIn = new Map<string, number>();
   constructor(readonly now: () => Date = () => new Date()) {}
 
   account(user: string): Account {
@@ -47,6 +50,14 @@ export class FakeServer {
   rpc(user: string | null, name: string, args: Json): Answer {
     try {
       if (!user) refuse('not_authenticated', 401);
+      if (this.deleted.has(user!)) refuse('account_deleted', 403);
+      if (name === 'delete_account') {
+        const at = this.signedIn.get(user!);
+        if (at === undefined || at < this.now().getTime() / 1000 - 600) refuse('reauth_required', 403);
+        this.deleted.add(user!);
+        this.accounts.delete(user!);
+        return { data: { state: 'deleted' } };
+      }
       // What went over a wire is a copy: nothing the caller does later reaches in here.
       return { data: structuredClone(this.run(this.account(user!), name, structuredClone(args))) };
     } catch (e) {
@@ -112,6 +123,14 @@ export class FakeServer {
         const found = b ?? h;
         return found ? { state: 'present', snapshot: found.snapshot, events: b?.events ?? [] } : { state: 'absent' };
       }
+      case 'export_account':
+        return {
+          exportedAt: iso,
+          save: a.head ? { revision: a.head.revision, snapshot: a.head.snapshot, updatedAt: a.head.updatedAt } : null,
+          history: [...a.history].sort((x, y) => x.revision - y.revision).map(h => ({ revision: h.revision, reason: h.reason, createdAt: h.createdAt, snapshot: h.snapshot })),
+          branches: [...a.branches].map(([branchId, b]) => ({ branchId, baseRevision: b.baseRevision, reason: b.reason, createdAt: b.createdAt, snapshot: b.snapshot, events: b.events })),
+          events: [...a.events.values()],
+        };
       case 'restore_progress': {
         const op = String(args.operation_id ?? '');
         if (!UUID.test(op) || typeof args.revision !== 'number' || typeof args.expected_revision !== 'number') refuse('invalid_input');

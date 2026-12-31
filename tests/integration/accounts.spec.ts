@@ -303,6 +303,34 @@ test('signing out in one tab closes the account in the others', async ({ browser
   await expect(chip(d)).toHaveText('👤', { timeout: 30_000 });
 });
 
+test('a player can take everything away and delete the account, after proving it is them', async ({ browser }) => {
+  const server = new FakeSupabase(), d = await taken(browser, server, 'mai@example.test'), other = await device(browser, server);
+  await signIn(other, 'mai@example.test');
+  await synced(other);
+  await chip(d).click();
+  const [file] = await Promise.all([d.page.waitForEvent('download'), d.page.locator('#account-download').click()]);
+  const taken_away = JSON.parse(await file.createReadStream().then(async s => { let t = ''; for await (const c of s) t += c; return t; })) as { server: { save: unknown; branches: unknown[] } };
+  expect(taken_away.server.save).toBeTruthy();
+  expect(taken_away.server.branches).toHaveLength(1);
+  await d.page.locator('#account-delete').click();
+  await d.page.locator('#account-delete').click();
+  await d.page.locator('#account-code').click();
+  await box(d).locator('input[name=code]').fill('424242');
+  await box(d).locator('form button').click();
+  await expect(box(d)).toContainText('Tài khoản đã được xóa');
+  await andReload(d, () => d.page.locator('#account-ok').click());
+  await expect(chip(d)).toHaveText('👤');
+  expect(await scopes(d)).toEqual([]);
+  expect(server.head('mai@example.test')).toBeNull();
+  // The other device, not told, writes on: nothing comes back, and it can remove its copy.
+  await toggle(other);
+  await expect(other.page.locator('#account-remove')).toBeVisible({ timeout: 20_000 });
+  expect(server.head('mai@example.test')).toBeNull();
+  await andReload(other, () => other.page.locator('#account-remove').click());
+  await expect(chip(other)).toHaveText('👤');
+  expect(await scopes(other)).toEqual([]);
+});
+
 test('on a phone the account button and window cover nothing and fit', async ({ browser }) => {
   const server = new FakeSupabase(), d = await device(browser, server, GUEST);
   await d.page.setViewportSize({ width: 390, height: 844 });

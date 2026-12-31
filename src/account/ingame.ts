@@ -7,7 +7,7 @@ import { g, save } from '../play/play';
 import { titleOfStep } from '../play/meadow/life';
 import { newId } from '../storage/scope';
 import { newSnapshot, parseSnapshot } from '../storage/types';
-import { claim, keepAsBranch, type Guest } from '../sync/import';
+import { claim, forgetClaims, keepAsBranch, type Guest } from '../sync/import';
 import { accountsHere } from './boot';
 import { accounts, type Accounts } from './context';
 import type { Runtime, Status } from './runtime';
@@ -87,6 +87,13 @@ export function wire(): void {
         const status = runtime.status(), at = runtime.engine.confirmedAt();
         const state = make('p', { className: `state${BAD.has(status) ? ' bad' : ''}`, textContent: T(SAYS[status]) });
         state.setAttribute('role', 'status');
+        if (status === 'deleted') return [
+          state,
+          para(V('Trên thiết bị này vẫn còn một bản. Bạn có thể tải về trước khi xóa.', 'A copy is still on this device. You may download it before removing it.')),
+          make('div', { className: 'btns' },
+            button(V('Tải tiến độ về máy', 'Download my progress'), () => download('stolen-words-account.json', runtime.coordinator.record()), { id: 'account-download' }),
+            button(V('Xóa khỏi thiết bị này', 'Remove from this device'), () => void remove(), { hot: true, id: 'account-remove' })),
+        ];
         return [
           make('p', { textContent: T(V('Đang đăng nhập: ', 'Signed in as ')) + (runtime.identity.email ?? runtime.identity.userId.slice(0, 8)) }),
           state,
@@ -100,8 +107,10 @@ export function wire(): void {
               : status === 'newer' || status === 'elsewhere' || status === 'rejected' ? button(V('Tải lại', 'Reload'), reload, { hot: true, id: 'account-reload' })
               : button(V('Đồng bộ ngay', 'Sync now'), () => void runtime.sync().then(() => paint()), { id: 'account-sync' }),
             button(V('Điểm khôi phục', 'Recovery points'), () => void recovery(), { id: 'account-recovery' }),
-            button(V('Tải tiến độ về máy', 'Download my progress'), () => download('stolen-words-account.json', newSnapshot(save, runtime.preferences)), { id: 'account-download' }),
-            button(V('Đăng xuất', 'Sign out'), () => void leave(), { id: 'account-signout' })),
+            button(V('Tải tiến độ về máy', 'Download my progress'), () => void take(), { id: 'account-download' }),
+            button(V('Đăng xuất', 'Sign out'), () => void leave(), { id: 'account-signout' }),
+            button(V('Đăng xuất mọi thiết bị', 'Sign out on every device'), () => void leave(true), { id: 'account-signout-all' }),
+            button(V('Xóa tài khoản', 'Delete account'), () => void erase(), { id: 'account-delete' })),
         ];
       },
     };
@@ -113,7 +122,45 @@ export function wire(): void {
     if (await signIn(a.auth, a.config.google)) reload(); else panel();
   }
 
-  async function leave(): Promise<void> {
+  /** Everything the server holds, with what is on this device; offline, the device's part only. */
+  async function take(): Promise<void> {
+    const server = await runtime!.transport.exportAccount().catch(() => null);
+    download('stolen-words-account.json', { device: newSnapshot(save, runtime!.preferences), server });
+  }
+
+  /** The account's copy leaves this device. The guest's own save is never touched. */
+  async function remove(): Promise<void> {
+    await runtime!.close();
+    await runtime!.db.forget(runtime!.coordinator.scope).catch(() => {});
+    await a.auth.signOut();
+    reload();
+  }
+
+  async function erase(): Promise<void> {
+    const email = runtime!.identity.email;
+    const sure = await ask(V('Xóa tài khoản?', 'Delete your account?'), [
+      V('Bản lưu, các điểm khôi phục và mọi ghi nhận học tập trên máy chủ sẽ bị xóa. Không thể hoàn tác.', 'Your save, its recovery points and all learning records on the server are deleted. This cannot be undone.'),
+      V('Hãy tải một bản về trước nếu bạn muốn giữ.', 'Download a copy first if you want to keep it.'),
+    ], [{ key: 'export', text: V('Tải một bản về', 'Download a copy') }, { key: 'delete', text: V('Xóa tài khoản', 'Delete account'), hot: true }, { key: 'cancel', text: V('Hủy', 'Cancel') }]);
+    if (sure === 'export') { await take(); void erase(); return; }
+    if (sure === 'cancel') { panel(); return; }
+    // The server only takes this right after a sign-in.
+    if (!email || !await signIn(a.auth, false, { email, why: V(`Để xóa tài khoản, hãy nhập mã gửi tới ${email}.`, `To delete the account, enter the code sent to ${email}.`) })) { panel(); return; }
+    runtime!.hold(true);
+    try { await runtime!.transport.deleteAccount(); } catch {
+      runtime!.hold(false);
+      panel(V('Chưa xóa được. Hãy kiểm tra mạng rồi thử lại.', 'It was not deleted. Check the connection and try again.'));
+      return;
+    }
+    await runtime!.close();
+    await runtime!.db.forget(runtime!.coordinator.scope).catch(() => {});
+    try { forgetClaims(localStorage, runtime!.identity.userId); } catch { /* no store */ }
+    await ask(V('Tài khoản đã được xóa', 'Your account was deleted'), [V('Bạn có thể chơi tiếp với tư cách khách.', 'You can go on playing as a guest.')], [{ key: 'ok', text: V('Được', 'All right'), hot: true }]);
+    await a.auth.signOut();
+    reload();
+  }
+
+  async function leave(everywhere = false): Promise<void> {
     if (!runtime) return;
     await runtime.sync().catch(() => {});
     while (runtime.unsent()) {
@@ -127,7 +174,7 @@ export function wire(): void {
     await runtime.close();
     // A shared device keeps nothing of the account. The guest's own save was never touched.
     await runtime.db.forget(runtime.coordinator.scope).catch(() => {});
-    await a.auth.signOut();
+    await a.auth.signOut(everywhere);
     reload();
   }
 

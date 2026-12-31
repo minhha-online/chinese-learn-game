@@ -195,3 +195,50 @@ describe('history and recovery', () => {
     for (const table of ['saves', 'save_history', 'sync_receipts', 'save_branches', 'learning_events']) expect(count(table, p), table).toBe(0);
   });
 });
+
+describe('export and deletion', () => {
+  it('hands a player everything about them, and nothing about anyone else', async () => {
+    const p = await newPlayer(), other = await newPlayer();
+    const first = event();
+    await commit(p, 0, at('one'), { events: [first] });
+    await commit(p, 1, at('two'));
+    await p.db.rpc('preserve_branch', { branch_id: id(), base_revision: 1, snapshot: at('side') });
+    await commit(other, 0, at('not-yours'));
+    const got = (await p.db.rpc('export_account')).data;
+    expect(got.save).toMatchObject({ revision: 2, snapshot: at('two') });
+    expect(got.history).toMatchObject([{ revision: 1, snapshot: at('one') }]);
+    expect(got.branches).toHaveLength(1);
+    expect(got.events).toEqual([first]);
+    expect(JSON.stringify(got)).not.toContain('not-yours');
+    expect((await anonymous().rpc('export_account')).error).not.toBeNull();
+    expect((await anonymous().rpc('delete_account')).error).not.toBeNull();
+  });
+
+  it('deletes every row about the player, and then refuses the token they still hold', async () => {
+    const p = await newPlayer(), other = await newPlayer();
+    await commit(p, 0, at('one'), { events: [event()] });
+    await commit(p, 1, at('two'));
+    await p.db.rpc('preserve_branch', { branch_id: id(), base_revision: 1, snapshot: at('side') });
+    await commit(other, 0, at('stays'));
+    expect((await p.db.rpc('delete_account')).data).toEqual({ state: 'deleted' });
+    for (const table of ['saves', 'save_history', 'sync_receipts', 'save_branches', 'learning_events']) expect(count(table, p), table).toBe(0);
+    expect(sql(`select count(*) from auth.users where id = '${p.id}'`)).toBe('0');
+    expect(count('deletions', p)).toBe(1);
+    // A device that was not told goes on sending with the same token: nothing comes back into being.
+    for (const got of [await commit(p, 0, at('again')), await p.db.rpc('load_progress'), await p.db.rpc('preserve_branch', { branch_id: id(), base_revision: 0, snapshot: at('x') })]) {
+      expect(got.error?.message).toBe('account_deleted');
+      expect(got.status).toBe(403);
+    }
+    expect(count('saves', p)).toBe(0);
+    expect((await load(other)).snapshot!.game.at.picnic).toBe('stays');
+  });
+
+  it('asks for a fresh sign-in before deleting', () => {
+    const who = id();
+    sql(`insert into auth.users (id, instance_id, aud, role, email) values ('${who}', '00000000-0000-0000-0000-000000000000', 'authenticated', 'authenticated', 'old-${who}@example.test')`);
+    const call = (amr: unknown): string => sql(`set role authenticated; set request.jwt.claims = '${JSON.stringify({ sub: who, role: 'authenticated', ...amr ? { amr } : {} })}'; select public.delete_account()`);
+    const long = Math.floor(Date.now() / 1000) - 3600;
+    for (const amr of [undefined, [], [{ method: 'otp', timestamp: long }], [{ method: 'otp', timestamp: long }, { method: 'token_refresh', timestamp: long + 3600 }]]) expect(() => call(amr)).toThrow(/reauth_required/);
+    expect(call([{ method: 'otp', timestamp: long + 3500 }])).toContain('deleted');
+  });
+});
