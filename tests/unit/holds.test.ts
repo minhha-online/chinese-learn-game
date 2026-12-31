@@ -129,6 +129,12 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['价格', '价钱'], ['打折', '降价'], ['支付', '付'], ['商品', '货'], ['购买', '买']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['高价', '低价'], ['现金', '支付'], ['顾客', '商品'], ['打折', '高价'], ['市场', '生意']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the manual (Stage 69)', () => {
+    for (const [a, b] of [['用来', '用于'], ['作用', '效果'], ['按', '按照'], ['重', '重新'], ['重新', '再']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['首先', '其次'], ['重', '改'], ['错误', '效果'], ['重新', '改']]) expect(holds(a, b), a + b).toBe(false);
+    // 重 here is chóng, again: zhòng, heavy, is another word.
+    expect(holds('重', '重:hsk4_0955')).toBe(false);
+  });
   it('know the words of the uniform shop (Stage 70)', () => {
     for (const [a, b] of [['戴', '穿'], ['外套', '衣服'], ['皮鞋', '鞋'], ['帅', '漂亮'], ['姑娘', '女孩儿']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['眼镜', '帽子'], ['袜子', '皮鞋'], ['粗', '细'], ['姑娘', '小伙子'], ['挂', '擦'], ['轻', '厚']]) expect(holds(a, b), a + b).toBe(false);
