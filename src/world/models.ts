@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'stager' | 'comic' | 'reporter' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'stager' | 'comic' | 'reporter' | 'operator' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -366,6 +366,12 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(h, ball(.385, 22), 0x7a4a2a, 0, .36, -.08); for (const s of [-1, 1]) { M(h, ball(.17, 14), 0x7a4a2a, s * .32, .17, -.06, 0, 0, 0, [.8, 1.3, 1]); M(h, ball(.13, 14), 0x2f9a92, s * .41, .34, .03, 0, 0, 0, [.6, 1, 1]); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); } M(h, wire('reporterband', [[-.41, .38, 0], [-.29, .72, 0], [0, .83, 0], [.29, .72, 0], [.41, .38, 0]], .035), 0xfff1cf);
     M(b, box(.24, .18, .03), 0xfff1cf, .13, 1, .29, -.12); M(b, wire('reporterwave', [[.05, 1, .315], [.09, 1.04, .315], [.13, .96, .32], [.17, 1.04, .315], [.21, 1, .315]], .012), C.verm); M(b, box(.05, .5, .04), 0xffffff, -.02, .98, .28, -.12);
     M(j.armR, tube(.045, .035, .32, 12), 0x3a3560, .02, -.42, .16, .8); M(j.armR, ball(.1, 14), 0xb8c2cc, .02, -.28, .3); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The relay operator of the exercise hall (Stage 85): teal overalls, a yellow cap, one big earphone with a little microphone, and a coil of line over the shoulder. */
+  operator: { size: 1, make() {
+    const { g, b, h, j } = person({ id: 'operator', wide: .34, shape: slim, coat: 0x2f8a8e, legs: 0x1f5a66, cuff: 0xfff1cf, sleeve: 0x2f8a8e, skin: 0xe8b98a, belt: [0xf2b52a, .29, .84], brow: 0x2a1c28, mood: .02 });
+    M(h, ball(.37, 22), 0x2a1c28, 0, .38, -.09); M(h, ball(.32, 20), 0xf2b52a, 0, .54, -.02, 0, 0, 0, [1.08, .55, 1.05]); M(h, box(.34, .05, .22), 0xf2b52a, 0, .55, .34, .18); M(h, ball(.14, 14), 0x3a3560, .4, .32, .02, 0, 0, 0, [.6, 1, 1]); M(h, wire('operatormic', [[.4, .28, .06], [.32, .14, .28], [.14, .12, .36]], .02), 0x3a3560); M(h, ball(.05, 10), 0xd8342b, .14, .12, .36);
+    M(b, wire('operatorcoil', [[-.34, 1.16, .02], [-.12, .9, .33], [.16, .66, .31], [.33, .62, .05]], .04), 0x241a30); M(j.armR, box(.18, .24, .05), 0xfff1cf, .02, -.52, .14); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** Xiaoman's grandmother (Stage 71), who speaks through a paper likeness too: a flat cut-out with a white edge, of an old woman with white hair, a red jacket and the old post bag with a fish on it. */
   nainai: { size: .9, make() {
