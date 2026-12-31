@@ -175,7 +175,6 @@ Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-31, Claude: Stage 65 is built and tested on its branch and waits its turn after Stage 64.
 - 2026-12-31, Claude, scheduled: Stage 40 is connected after Stage 39 (`l3s39c_end -> l3s40a_intro`), with 20 new words.
-- 2026-12-31, Claude: claimed Stage 65.
 - 2026-12-31, Claude: Stage 64 is built and tested on its branch and waits its turn after Stage 63.
 - 2026-12-31, Claude: Stage 62 is built and tested on its branch and waits its turn after Stage 61.
 - 2026-12-31, Claude: claimed Stage 64.
