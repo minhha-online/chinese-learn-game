@@ -109,3 +109,14 @@ export function lost(baseline, now) {
   if (baseline.chapters.some((x, i) => now.chapters[i] !== x)) out.push('The story test no longer plays the chapters in the order they had when the migration began.');
   return out;
 }
+
+/** The names that a file still takes from an old place. text: the file. old: the last part of the old place, without .ts. Any import or re-export counts, on one line or on several. */
+export function oldNames(text, old, names) {
+  const out = new Set();
+  for (const m of text.matchAll(/^(?:import|export)\s+(?:type\s+)?(\{[^}]*\}|\*[^'"]*)\s*from\s*['"]([^'"]+)['"]/gm)) {
+    if (m[2].split('/').at(-1).replace(/\.ts$/, '') !== old || !m[2].startsWith('.')) continue;
+    if (m[1].startsWith('*')) { for (const n of names) out.add(n); continue; }
+    for (const x of m[1].slice(1, -1).split(',')) { const n = x.trim().replace(/^type\s+/, '').split(/\s+as\s+/)[0]; if (names.includes(n)) out.add(n); }
+  }
+  return [...out];
+}

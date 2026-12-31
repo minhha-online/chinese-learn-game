@@ -9,12 +9,12 @@ import { PARTS, wonCard } from '../play/cards';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, g, paint, q, rng, to, type Step } from '../play/play';
+import { halves } from '../play/text';
 import { watch } from '../world/minute';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { fresh, gaps, impostor, lies, poof, show, teach } from './feast';
 import { at, beside, readable } from './lost';
 import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { halves } from './school';
 import { ROOM, shine, thing } from './shop';
 import { hearFour, type Call, type Row } from './stop';
 

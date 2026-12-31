@@ -5,12 +5,12 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
 import { V, nextRound, paint, q, solved, type Focus, type Step, type Target } from '../play/play';
+import { both } from '../play/text';
 import { clearCloth, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
 import { craft, show } from './feast';
 import { readable } from './lost';
 import { later, place } from './picnic';
-import { both } from './school';
 import { ROOM, hears } from './shop';
 
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];

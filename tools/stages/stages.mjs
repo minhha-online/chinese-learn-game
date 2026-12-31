@@ -3,15 +3,16 @@
 //   npm run index:stages                        writes the table in docs/stages.md, and a first record for a new stage
 //   npm run check:stages                        fails on a missing file, a number used twice, an old table, a lost step, or an import between stages that may not be
 //   node tools/stages/stages.mjs imports        which stage imports which
+//   node tools/stages/stages.mjs compat         which open branches still use a helper from its old place (compat.json). An old place nobody uses can go
 //   node tools/stages/stages.mjs baseline       writes tools/stages/baseline.json. Done once, before the first move: it is what "nothing was lost" means
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { readStages, stepsIn } from '../handover/rules.mjs';
-import { badImports, guess, importsIn, lost, stagesIn, table, withTable } from './rules.mjs';
+import { badImports, guess, importsIn, lost, oldNames, stagesIn, table, withTable } from './rules.mjs';
 
-const PAGE = 'docs/stages.md', LEGACY = 'tools/stages/legacy.json', BASE = 'tools/stages/baseline.json';
+const PAGE = 'docs/stages.md', LEGACY = 'tools/stages/legacy.json', BASE = 'tools/stages/baseline.json', COMPAT = 'tools/stages/compat.json';
 const read = p => readFileSync(p, 'utf8').replaceAll('\r\n', '\n'), json = p => JSON.parse(read(p));
 const under = (dir, end) => readdirSync(dir, { recursive: true }).map(f => `${dir}/${f.replaceAll('\\', '/')}`).filter(f => f.endsWith(end)).sort();
 /** One record on each line, so that two branches that each add a stage are easy to merge. */
@@ -58,9 +59,24 @@ function baseline(ref) {
   writeFileSync(BASE, `{\n${Object.entries(o).map(([k, v]) => `"${k}": ${Array.isArray(v) || typeof v === 'string' ? JSON.stringify(v) : rows(v).trimEnd()}`).join(',\n')}\n}\n`); console.log(`${BASE}: ${stages.length} stages.`);
 }
 
+/** Every old place that is kept for branches made before a helper moved, and who still needs it: main, and each branch whose stage is not on main. */
+function compat() {
+  const git = (...a) => { const r = spawnSync('git', a, { encoding: 'utf8', maxBuffer: 1 << 28 }); if (r.status > 1 || r.status === null) throw new Error(`git ${a[0]}: ${r.stderr}`); return r.stdout; };
+  git('fetch', '-q', 'origin', '+refs/heads/*:refs/remotes/origin/*');
+  const places = json(COMPAT), refs = ['origin/main', ...readStages(git('show', 'origin/main:STATUS.md')).filter(s => s.state === 'doing' && s.branch).map(s => `origin/${s.branch}`)];
+  for (const { from, names, now } of places) {
+    const old = from.split('/').at(-1).replace(/\.ts$/, ''), users = new Map();
+    for (const ref of refs) for (const line of git('grep', '-l', '-E', `/${old}(\\.ts)?['"]`, ref, '--', 'src').split('\n').filter(Boolean)) {
+      const path = line.slice(ref.length + 1); if (ref !== 'origin/main' && spawnSync('git', ['cat-file', '-e', `origin/main:${path}`]).status === 0) continue; // main's own copy of it counts
+      if (oldNames(git('show', `${ref}:${path}`), old, names).length) users.set(ref, [...users.get(ref) ?? [], path]);
+    }
+    console.log(`${from} -> ${now} (${names.join(', ')}): ${users.size ? `still used by ${[...users].map(([ref, files]) => `${ref.slice(7)} (${files.map(f => f.split('/').at(-1)).join(', ')})`).join(', ')}` : 'nobody uses the old place, so it can go'}`);
+  }
+}
+
 const [what = 'check', arg] = process.argv.slice(2);
 try {
-  if (what === 'check') check(); else if (what === 'index') index(); else if (what === 'baseline') baseline(arg);
+  if (what === 'check') check(); else if (what === 'index') index(); else if (what === 'baseline') baseline(arg); else if (what === 'compat') compat();
   else if (what === 'imports') { const by = new Map(); for (const [a, b] of between(imports())) by.set(b, [...by.get(b) ?? [], a.slice(11)]); for (const [to, from] of [...by].sort((x, y) => y[1].length - x[1].length)) console.log(`${to.slice(11)} (${from.length}): ${from.join(', ')}`); }
-  else throw new Error('Use: check, index, imports, baseline');
+  else throw new Error('Use: check, index, imports, compat, baseline');
 } catch (e) { console.error(`ERROR: ${e.message}`); process.exitCode = 3; }

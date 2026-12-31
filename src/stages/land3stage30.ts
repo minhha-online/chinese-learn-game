@@ -9,6 +9,7 @@ import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, q, to, type Focus, type Step } from '../play/play';
+import { halves } from '../play/text';
 import type { StationState } from '../world/land3stage30';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
@@ -16,7 +17,6 @@ import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
 import { at, beside, readable } from './lost';
 import { itsName } from './name';
 import { hour, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { halves } from './school';
 import { ROOM, hears, shine, thing } from './shop';
 
 /** The new words of the three chapters (HSK 3, 20 entries). */
