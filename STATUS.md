@@ -9,11 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 44, A laugh behind the lens | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 43 (`l3s43c_end -> l3s44a_intro`, [plan](design/stage-44-plan.md)), with Stages 44 to 48 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 45, Two sisters, one sleeve | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 44 (`l3s44c_end -> l3s45a_intro`, [plan](design/stage-45-plan.md)), with Stages 44 to 48 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 46, Everyone was there | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 45 (`l3s45c_end -> l3s46a_intro`, [plan](design/stage-46-plan.md)), with Stages 44 to 48 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 47, The name on the list | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 46 (`l3s46c_end -> l3s47a_intro`, [plan](design/stage-47-plan.md)), with Stages 44 to 48 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 48, The guest nobody announced | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 47 (`l3s47c_end -> l3s48a_intro`, [plan](design/stage-48-plan.md)), with Stages 44 to 48 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 49, The quiet bank | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-49` ([plan](design/stage-49-plan.md)): its own 167 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 48. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 50, A class of twenty-one | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-lndyxd-stage-50` ([plan](design/stage-50-plan.md)): its own 161 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 49, whose `l3s49c_end` must lead on to `l3s50a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 51, The line under the picture | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-51` ([plan](design/stage-51-plan.md)): its own 167 browser tests (6 failed at first; those 6 passed again after the last fix, the other 161 were not run again), the unit tests and the build pass. Waiting its turn: connects after Stage 50. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
@@ -105,11 +100,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 41, The borrowed ending | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 42, The other winner | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 43, The visitor's toothbrush | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| 44, A laugh behind the lens | doing | - | See "Going on now" |
-| 45, Two sisters, one sleeve | doing | - | See "Going on now" |
-| 46, Everyone was there | doing | - | See "Going on now" |
-| 47, The name on the list | doing | - | See "Going on now" |
-| 48, The guest nobody announced | doing | - | See "Going on now" |
+| 44, A laugh behind the lens | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 45, Two sisters, one sleeve | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 46, Everyone was there | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 47, The name on the list | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 48, The guest nobody announced | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 49, The quiet bank | doing | - | See "Going on now" |
 | 50, A class of twenty-one | doing | - | See "Going on now" |
 | 51, The line under the picture | doing | - | See "Going on now" |
@@ -195,13 +190,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, scheduled: Stage 48 is on `main` after Stage 47; every test passed there.
+- 2026-12-31, Claude, scheduled: Stage 47 is on `main` after Stage 46; every test passed there.
+- 2026-12-31, Claude, scheduled: Stage 46 is on `main` after Stage 45; every test passed there.
+- 2026-12-31, Claude, scheduled: Stage 45 is on `main` after Stage 44; every test passed there.
+- 2026-12-31, Claude, scheduled: Stage 44 is on `main` after Stage 43; every test passed there.
 - 2026-12-31, Claude: claimed Stage 91.
 - 2026-12-31, Claude: claimed Stage 90.
 - 2026-12-31, Claude: Stage 86, A forest on the wire, is built and tested on its branch and waits its turn after Stage 85.
 - 2026-12-31, Claude, roadmap thread: the old tree gets a ribbon for each day of practice, on `main`, **Test game** passed. The word-review roadmap is done.
 - 2026-12-31, Claude: Stage 87, A river of labels, is built and tested on its branch and waits its turn after Stage 86.
-- 2026-12-31, Claude: claimed Stage 89.
-- 2026-12-31, Claude: claimed Stage 88.
-- 2026-12-31, Claude: Stage 84 is built and tested on its branch and waits its turn after Stage 83.
-- 2026-12-31, Claude: Stage 75, Two ways to say home, is built and tested on its branch. It waits to be connected after Stage 74.
-- 2026-12-31, Claude, scheduled: Stages 44 to 48 are connected after Stage 43 in one push, with 100 new words.
