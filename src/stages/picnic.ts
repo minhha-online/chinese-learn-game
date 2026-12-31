@@ -19,6 +19,7 @@ import { SEAT, clearCloth, evening, guests, picnic, scenery, spread, type Drink,
 import { burst, cast, clearProps, putBoard, setSky, showPlace } from '../world/scene';
 import { put } from '../play/props';
 import { CLOTH, near } from '../play/views';
+import { FIRST_STEP, current, resumeStep } from '../story/resume';
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
 export { CLOTH, near, put };
@@ -279,7 +280,7 @@ function leave(): void {
 /** Every step of the story after the boss, from Stage 9 on. */
 const story: Record<string, Step> = {};
 /** Is there more to tell? new: not begun yet. more: begun. told: the player is at the end of the last stage there is. */
-export function storyNow(): 'new' | 'more' | 'told' { const s = story[save.at.picnic ?? '']; return !s ? 'new' : /_end$/.test(save.at.picnic) && !s.next ? 'told' : 'more'; }
+export function storyNow(): 'new' | 'more' | 'told' { const at = current(save.at.picnic ?? ''), s = story[at]; return !s ? 'new' : /_end$/.test(at) && !s.next ? 'told' : 'more'; }
 
 /** The name of the place each step is played in, as onMeadow was told. */
 const titles = new Map<string, Both>();
@@ -298,9 +299,9 @@ export function onMeadow(steps: Record<string, Step>, from: string, title = V('C
     enter?.();
   };
 } addSteps(steps); }
-onMeadow(STEPS, 'pc_intro');
+onMeadow(STEPS, FIRST_STEP);
 
-function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(save.at.picnic && hasStep(save.at.picnic) ? save.at.picnic : 'pc_intro'); }
+function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(resumeStep(save.at.picnic, hasStep)); }
 /** For the checks: where somebody is on the screen, the nameless child or the Word-Eater, and whether nobody stands in front of them. */
 function inSight(who: 'di' | 'eater' | 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'dragon' | 'villager' | 'pigsy' | 'an' | 'cook' | 'chemist' | 'porter' | 'mei' | 'tian' | 'yu' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'ma' | 'mover' | 'chef' | 'baker' | 'tlfat' | 'tlthin' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian'): { x: number; y: number; clear: boolean } | null {
   const laid = who === 'tlfat' || who === 'tlthin', /* laid out like the dragon: Stage 37's two cats */ lies = who === 'dragon' || laid ? [...spread].find(([k]) => k.startsWith(who))?.[1] : undefined, /* its head, in front of the coils */ c = who === 'dragon' ? lies && { x: lies.x, z: lies.z + HEAD * (lies.size ?? 1) } : laid ? lies : guests[who], at = c && onScreen(c.x, .8 + (lies?.y ?? (who === 'dragon' || laid ? 0 : guests[who]?.y) ?? 0), c.z); if (!c || !at) return null;
