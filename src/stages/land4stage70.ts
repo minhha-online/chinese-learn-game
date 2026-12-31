@@ -123,7 +123,7 @@ const SIDES: Sides[] = [
     no: V('Đứng sau lưng anh ấy mà nhìn gương, bên trái của anh ấy cũng là bên trái của bạn. 镜子里的鱼也在他的左边!', 'Behind him, looking in the mirror, his left is your left too. 镜子里的鱼也在他的左边!') },
 ];
 let side = 0, turning = false, sides: [string, Thing][] = [];
-const layMirror = (): void => { clearCloth(); clearProps(); sides = shuffle([['left', SIDES[side].good], ['right', SIDES[side].bad]], rng); sides.forEach(([, what], i) => show(what, i ? 2.4 : -2.4, -.7, 1.15)); };
+const layMirror = (): void => { clearCloth(); clearProps(); sides = shuffle([['left', SIDES[side].good], ['right', SIDES[side].bad]], rng); sides.forEach(([, what], i) => show(what, i ? 2.4 : -2.4, -.7, 1.5)); };
 /** Left and right belong to the wearer. It asks for no new word, so it counts for none. */
 const mirrored: Step = {
   who: 'villager', name: () => XIAO, label: V('Con cá ở bên nào của người mặc?', 'Which side of the wearer is the fish on?'), next: 'rv_s70a_pig', apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }),
@@ -145,7 +145,7 @@ const ONE: Record<string, Step> = {
   rv_s70a_intro: inshop(halves(tell({
     who: 'villager', name: () => XIAO, line: () => 'rv_s70_again', next: 'rv_s70a_teach1', watch: ROOM,
     enter: () => { fresh(); show('ufmirror', -2.6, -3.8, .95); shopkeeper(-.2, -2.7, { r: .2, mood: 'wave' }); xiao(1.6, -2.5, { r: -.4 }); place(4.9, .7); },
-    text: () => V('Tờ giấy sạch ghi tên tiệm đồng phục đã bán đôi ủng in cá cho người đưa thư. Trong gương lớn của tiệm, bộ đồng phục nào con cá cũng nằm sai bên! Tiểu Mãn nói: “请你再仔细看看镜子里的外套。”', 'The clean sheet names the uniform shop that supplied the carrier’s fish boots. In the shop’s tall mirror, every uniform has its fish on the wrong side! “请你再仔细看看镜子里的外套,” says Xiaoman.'),
+    text: () => V('Tiệm đã bán đôi ủng in cá có một tấm gương lớn. Trong gương, con cá nào cũng nằm sai bên!', 'The shop that sold the fish boots has a tall mirror. In it, every fish is on the wrong side!'),
   }))),
   rv_s70a_teach1: inshop(teach({
     who: 'sandy', next: 'rv_s70a_signs',
@@ -185,15 +185,14 @@ const ONE: Record<string, Step> = {
     after: V('Ai ra cửa cũng ấm và kín đầu!', 'Everybody leaves warm, with their heads covered!'),
   }))),
   rv_s70a_ink1: inshop(mend({
-    who: 'tripitaka', words: ['戴', '眼镜', '帽子', '毛衣'], trace: true, hide: true, next: 'rv_s70a_teach2',
-    get only() { return { 戴: PARTS.戴, 镜: PARTS.镜, 帽: PARTS.帽 }; },
+    who: 'tripitaka', words: ['眼镜', '帽子', '毛衣'], trace: true, hide: true, next: 'rv_s70a_teach2',
+    get only() { return { 眼: PARTS.眼, 帽: PARTS.帽 }; },
     holes: [
-      { hz: '戴上', at: 0, caption: V('đội vào', 'put on'), line: '戴' },
-      { hz: '眼镜', at: 1, caption: V('kính mắt', 'spectacles'), line: '眼镜' },
+      { hz: '眼镜', at: 0, caption: V('kính mắt', 'spectacles'), line: '眼镜' },
       { hz: '帽子', at: 0, caption: V('cái mũ', 'a hat'), line: '帽子' },
       { hz: '毛衣', at: 0, caption: V('áo len', 'a sweater'), line: '毛衣' },
     ],
-    say: i => [V('Phấn trên thẻ giá bị tay áo quệt mất! “ĐỘI vào”: chữ đầu, 戴.', 'A sleeve has wiped the chalk off the price tags! “PUT ON”: the first character, 戴.'), V('“Kính MẮT”: chữ cuối, 镜.', '“Spectacles”: the last character, 镜.'), V('“Cái MŨ”: chữ đầu, 帽.', '“A HAT”: the first character, 帽.'), V('“Áo LEN”: chữ đầu, 毛.', '“A SWEATER”: the first character, 毛.')][i],
+    say: i => [V('Phấn trên thẻ giá bị tay áo quệt mất! “Kính MẮT”: chữ đầu, 眼.', 'A sleeve has wiped the chalk off the price tags! “SPECTACLES”: the first character, 眼.'), V('“Cái MŨ”: chữ đầu, 帽.', '“A HAT”: the first character, 帽.'), V('“Áo LEN”: chữ đầu, 毛.', '“A SWEATER”: the first character, 毛.')][i],
     after: V('Thẻ giá đọc được rồi. Giờ tới áo khoác và đồ dưới chân!', 'The tags can be read again. Now the coats, and what goes on the feet!'),
   })),
   rv_s70a_teach2: inshop(teach({
@@ -329,8 +328,8 @@ const unhook: Step = {
   who: 'villager', name: () => CLOTHIER, label: V('Lấy áo cũ khỏi móc', 'Take the old coat off the hook'), next: 'rv_s70b_pig', apart: true, watch: () => FOUR,
   say: V('Đơn hàng xong cả, chỉ còn chiếc áo cũ treo trên gương. Tới lấy nó xuống nào!', 'Every order is done. Only the old coat is left, hanging on the mirror. Go and take it down!'),
   after: V('Sau lưng áo là một tấm phù hiệu thật, thêu hình con cá. Con cá “sai bên” bấy lâu chính là nó soi trong gương!', 'Behind the coat hangs a real badge with a fish on it. The fish on the “wrong side” all along was this one, seen in the glass!'),
-  enter: () => { clearCloth(); clearProps(); show('ufhook', 0, -1.9, 1.3); shopkeeper(-3.9, -1.2, { r: .4, mood: 'wave' }); xiao(3.6, -1.4, { r: -.5 }); place(-2.6, 4.6); },
-  go: (): Target[] => [{ x: 0, z: .5, reach: 1.4, y: 3.3, id: 'unhook', button: V('Lấy xuống', 'Take it down'), act: () => { clearCloth(); show('ufbadge', 0, -1.9, 1.3); shopkeeper(-3.9, -1.2, { r: .4, mood: 'cheer' }); xiao(3.6, -1.4, { r: -.5, mood: 'cheer' }); burst(0, 1.6, -1.2, 34, [0xc9b8e0, 0xffffff, 0xf2c14e]); solved(lineOf('rv_s70_hook')); } }],
+  enter: () => { clearCloth(); clearProps(); show('ufhook', 0, -1.9, 1.3); shopkeeper(-2.9, .2, { r: .5, mood: 'wave' }); xiao(2.9, .2, { r: -.5 }); place(0, 4.8); },
+  go: (): Target[] => [{ x: 0, z: .5, reach: 1.4, y: 3.3, id: 'unhook', button: V('Lấy xuống', 'Take it down'), act: () => { clearCloth(); show('ufbadge', 0, -1.9, 1.3); shopkeeper(-2.9, .2, { r: .5, mood: 'cheer' }); xiao(2.9, .2, { r: -.5, mood: 'cheer' }); burst(0, 1.6, -1.2, 34, [0xc9b8e0, 0xffffff, 0xf2c14e]); solved(lineOf('rv_s70_hook')); } }],
 };
 
 const TWO: Record<string, Step> = {
@@ -453,7 +452,7 @@ const TWO: Record<string, Step> = {
 
 // ---- Chapter 70C: A name sewn inside ------------------------------------------------------------------------------------------------------
 const FOUR_C: Row = {
-  helper: one(0, 'ufhelper', 'Một chàng trai bê thùng giúp bà cụ: 热情的小伙子.', 'A young man carries a box for an old lady: 热情的小伙子.', .9),
+  helper: one(0, 'ufhelper', 'Một chàng trai bê thùng giúp bà cụ: đó là một 小伙子.', 'A young man carries a box for an old lady: that is a 小伙子.', .9),
   suit: one(1, 'ufsuit', 'Một người mặc vest, thắt cà vạt: 穿了西装，真帅.', 'Somebody in a suit and tie: 穿了西装，真帅.', .9),
   spare: spare(2),
   girl: one(3, 'ufgirl', 'Một cô gái cười tươi bên cửa nhà: 爱笑的姑娘.', 'A smiling girl beside her front door: 爱笑的姑娘.', .9),
@@ -520,15 +519,15 @@ const inside: Step = {
   who: 'villager', name: () => XIAO, label: V('Mở vạt áo cũ', 'Open the old coat'), next: 'rv_s70c_pig', apart: true, watch: () => FOUR,
   say: V('Tiệm gọn gàng rồi. Tiểu Mãn cầm chiếc áo cũ, chưa dám mở. Bạn mở giúp bạn ấy nhé!', 'The shop is tidy. Xiaoman holds the old coat and does not quite dare to open it. Open it for her!'),
   after: V('Một miếng vải thêu bên trong: 小满 và 奶奶!', 'A patch is sewn inside, and it says 小满 and 奶奶!'),
-  enter: () => { clearCloth(); clearProps(); show('ufhanger', 0, -1.9, 1.3); xiao(-3.6, -1.2, { r: .5 }); shopkeeper(3.8, -1.4, { r: -.5 }); place(-2.6, 4.6); },
-  go: (): Target[] => [{ x: 0, z: .5, reach: 1.4, y: 3.3, id: 'open', button: V('Mở vạt áo', 'Open the coat'), act: () => { clearCloth(); show('ufinside', 0, -1.9, 1.3); xiao(-3.6, -1.2, { r: .5, mood: 'cheer' }); shopkeeper(3.8, -1.4, { r: -.5, mood: 'cheer' }); burst(0, 1.6, -1.2, 34, [0xf2c14e, 0xffffff, 0xe0584a]); solved(lineOf('rv_s70_inside')); } }],
+  enter: () => { clearCloth(); clearProps(); show('ufhanger', 0, -1.9, 1.3); xiao(-2.9, .2, { r: .5 }); shopkeeper(2.9, .2, { r: -.5 }); place(0, 4.8); },
+  go: (): Target[] => [{ x: 0, z: .5, reach: 1.4, y: 3.3, id: 'open', button: V('Mở vạt áo', 'Open the coat'), act: () => { clearCloth(); show('ufinside', 0, -1.9, 1.3); xiao(-2.9, .2, { r: .5, mood: 'cheer' }); shopkeeper(2.9, .2, { r: -.5, mood: 'cheer' }); burst(0, 1.6, -1.2, 34, [0xf2c14e, 0xffffff, 0xe0584a]); solved(lineOf('rv_s70_inside')); } }],
 };
 
 const THREE: Record<string, Step> = {
   rv_s70c_intro: inshop(halves(tell({
     who: 'villager', name: () => CLOTHIER, line: () => 'rv_s70_meet', next: 'rv_s70c_teach1', watch: ROOM,
     enter: () => { fresh(); show('ufqchair', -2.8, -4, .95); shopkeeper(-.4, -2.7, { r: .2, mood: 'wave' }); lad(1.4, -2.5, { r: -.4 }); girl(3, -2.9, { r: -.5 }); place(4.9, .7); },
-    text: () => V('Cô bán hàng kiêm luôn nghề cắt tóc. Khách vào: một chàng trai và một cô gái. “我给你介绍一下，这个小伙子是来理发的。”', 'The clothier cuts hair as well. In come two customers, a young man and a girl. “我给你介绍一下，这个小伙子是来理发的。”'),
+    text: () => V('Cô bán đồng phục kiêm thợ cắt tóc, đang giới thiệu khách.', 'The clothier cuts hair too, and introduces a customer.'),
   }))),
   rv_s70c_teach1: inshop(teach({
     who: 'sandy', next: 'rv_s70c_signs',
@@ -637,7 +636,7 @@ const THREE: Record<string, Step> = {
   rv_s70c_film: inshop(halves(tell({
     who: 'villager', name: () => XIAO, line: () => 'rv_s70_family', next: 'rv_s70c_end', watch: ROOM,
     enter: () => { show('ufinside', -2.7, -3.8, .95); xiao(-.1, -2.7, { r: -.3, mood: 'wave' }); shopkeeper(1.8, -2.6, { r: -.4 }); place(4.9, .7); sfx.good(); later(1.8, () => { spread.delete('ufinside'); show('ufthree', -2.7, -3.9, 1); burst(-2.7, 1.4, -3.4, 34, [0xf2c14e, 0x2f78c4, 0x2f9a4a]); }); },
-    text: () => V('Tiểu Mãn lật tấm phù hiệu. Mặt sau thêu ba con cá, to, vừa và nhỏ: ba đời người đưa thư. Con cá nhỏ nhất khuyết một miếng ở đuôi. “这是奶奶的牌子，上面有三条鱼。”', 'Xiaoman turns the badge over. Three fish are stitched on the back, big, middle and small: three generations of letter carriers. The smallest has a little piece missing from its tail. “这是奶奶的牌子，上面有三条鱼。”'),
+    text: () => V('Mặt sau phù hiệu thêu ba con cá, ba đời đưa thư. Con nhỏ nhất khuyết một miếng ở đuôi.', 'Three fish on the back, three generations of carriers. The smallest has a piece missing from its tail.'),
   }))),
   rv_s70c_end: inshop({
     who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(MIRROR_C, g),

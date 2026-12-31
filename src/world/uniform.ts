@@ -48,7 +48,7 @@ const coat = (c: Ctx, x: number, y: number, r: number, col: string = NAVY, badge
   poly(c, col, [x - r * .4, y - r], [x + r * .4, y - r], [x + r * 1.15 * w, y - r * .6], [x + r * 1.2 * w, y + r * .55], [x + r * .82 * w, y + r * .58], [x + r * .72 * w, y - r * .1], [x + r * .8 * w, y + r * 1.15], [x - r * .8 * w, y + r * 1.15], [x - r * .72 * w, y - r * .1], [x - r * .82 * w, y + r * .58], [x - r * 1.2 * w, y + r * .55], [x - r * 1.15 * w, y - r * .6]);
   poly(c, PAPER, [x - r * .3, y - r], [x, y - r * .5], [x + r * .3, y - r]); line(c, INK, r * .05, [x, y - r * .5], [x, y + r * 1.12]);
   for (let i = 0; i < 3; i++) dot(c, x + r * .1, y - r * .25 + i * r * .42, r * .07, GOLD);
-  if (badge) { dot(c, x + badge * r * .45, y - r * .2, r * .27, PAPER); fish(c, x + badge * r * .45, y - r * .2, r * .2, DOT); }
+  if (badge) { dot(c, x + badge * r * .5, y - r * .2, r * .38, PAPER); fish(c, x + badge * r * .5, y - r * .2, r * .31, DOT); }
 };
 const sock = (c: Ctx, x: number, y: number, r: number, col = '#ffffff'): void => { c.save(); c.translate(x, y); slab(c, -r * .35, -r, r * .7, r * 1.5, r * .12, col); slab(c, -r * .35, r * .15, r * 1.25, r * .7, r * .34, col); line(c, SKY, r * .1, [-r * .35, -r * .78], [r * .35, -r * .78]); line(c, SKY, r * .1, [-r * .35, -r * .55], [r * .35, -r * .55]); c.restore(); };
 /** A leather shoe that points right. */
@@ -62,16 +62,22 @@ const chair = (c: Ctx, x: number, y: number, r: number, col = DOT): void => { sl
 const mirrorGlass = (c: Ctx, x: number, y: number, w: number, h: number, dirty: boolean): void => { frame(c, x, y, w, h); if (dirty) for (const [dx, dy, r] of [[.3, .5, .16], [.66, .32, .12], [.56, .72, .19], [.26, .22, .08]] as const) oval(c, x + w * dx, y + h * dy, w * r, h * r * .6, '#a89c88'); };
 const hook = (c: Ctx, x: number, y: number, r: number): void => { line(c, '#8a96a8', r * .18, [x, y - r], [x, y], [x + r * .35, y + r * .15], [x + r * .45, y - r * .2]); };
 
-/** A dress stand: a pole and a shape, and on it what the part asks for once it is done. */
+/** A dress stand: a shape with the part it waits for painted bright and ringed, and, once it is done, what was put there. */
 const stand = (part: Part, on: boolean): THREE.Group => scene(`vtuf${part}${on}`, on ? WOODEN : FLAT, on ? C.gold : STEEL, (c, w, h) => {
-  fill(c, w, h, on ? '#fff0d0' : '#eceaf2'); const x = w * .5, form = on ? '#e9d7b8' : '#c8c4d0';
-  line(c, DIM, h * .03, [x, h * .62], [x, h * .92]); oval(c, x, h * .92, h * .18, h * .035, DIM);
-  dot(c, x, h * .24, h * .13, form); poly(c, form, [x - h * .2, h * .4], [x + h * .2, h * .4], [x + h * .13, h * .68], [x - h * .13, h * .68]);
-  for (const s of [-1, 1]) line(c, form, h * .06, [x + s * h * .08, h * .66], [x + s * h * .09, h * .88]);
-  const at: Record<Part, Pt> = { head: [.24, .11], face: [.24, .25], body: [.24, .52], feet: [.24, .86] };
-  arrow(c, on ? LEAF : DOT, h * .03, w * at[part][0] - w * .12, h * at[part][1], x - h * .27, h * at[part][1]);
-  if (!on) return;
-  if (part === 'head') hat(c, x, h * .15, h * .13); else if (part === 'face') specs(c, x, h * .23, h * .075); else if (part === 'body') { sweater(c, x, h * .53, h * .17); coat(c, w * .82, h * .5, h * .18); } else { for (const s of [-1, 1]) { sock(c, x + s * h * .09, h * .78, h * .09); shoe(c, x + s * h * .11, h * .88, h * .08); } }
+  fill(c, w, h, on ? '#fff0d0' : '#ffffff'); const x = w * .5, form = '#8a86a0', lit = (p: Part): string => !on && p === part ? '#f28c28' : form;
+  for (const s of [-1, 1]) { line(c, lit('feet'), h * .07, [x + s * h * .08, h * .66], [x + s * h * .09, h * .88]); oval(c, x + s * h * .12, h * .9, h * .08, h * .04, lit('feet')); }
+  poly(c, lit('body'), [x - h * .22, h * .39], [x + h * .22, h * .39], [x + h * .13, h * .68], [x - h * .13, h * .68]);
+  dot(c, x, h * .22, h * .15, form);
+  if (!on) {
+    if (part === 'head') { c.fillStyle = lit('head'); c.beginPath(); c.arc(x, h * .22, h * .15, Math.PI, 0); c.fill(); }
+    if (part === 'face') oval(c, x, h * .24, h * .12, h * .06, lit('face'));
+    for (const s of [-1, 1]) dot(c, x + s * h * .055, h * .235, h * .022, INK);
+    const at: Record<Part, [number, number, number]> = { head: [.09, .22, .09], face: [.235, .2, .09], body: [.53, .31, .2], feet: [.88, .24, .11] }, [y, rx, ry] = at[part];
+    c.strokeStyle = DOT; c.lineWidth = h * .035; c.beginPath(); c.ellipse(x, h * y, h * rx, h * ry, 0, 0, 7); c.stroke();
+    return;
+  }
+  for (const s of [-1, 1]) dot(c, x + s * h * .055, h * .235, h * .022, INK);
+  if (part === 'head') hat(c, x, h * .13, h * .15); else if (part === 'face') specs(c, x, h * .23, h * .09); else if (part === 'body') { sweater(c, x, h * .53, h * .19); coat(c, w * .82, h * .5, h * .2); } else { for (const s of [-1, 1]) { sock(c, x + s * h * .1, h * .76, h * .11); shoe(c, x + s * h * .13, h * .89, h * .1); } }
 });
 /** A coat that faces us, on somebody: mirrored, it is seen in a glass from behind the one who wears it. left: the fish is on the wearer's left. */
 const worn = (left: boolean, mirrored: boolean): THREE.Group => scene(`vtufw${left}${mirrored}`, WOODEN, mirrored ? C.gold : STEEL, (c, w, h) => {
@@ -89,13 +95,12 @@ const thread = (c: Ctx, w: number, y: number, t: number, col: string): void => {
 const needle = (c: Ctx, x: number, y: number, r: number): void => { line(c, '#8a96a8', r * .12, [x, y - r], [x, y + r]); c.strokeStyle = '#8a96a8'; c.lineWidth = r * .08; c.beginPath(); c.ellipse(x, y - r, r * .1, r * .24, 0, 0, 7); c.stroke(); };
 /** A corner of the shop: a chair, a hook, a mirror or a table, waiting or done. */
 const corner = (k: Errand, on: boolean): THREE.Group => scene(`vtufc${k}${on}`, on ? WOODEN : FLAT, on ? C.gold : STEEL, (c, w, h) => {
-  fill(c, w, h, on ? '#dff2ea' : '#eceaf2');
-  if (k === 'chair') { chair(c, w * .45, h * .66, h * .24, on ? DOT : DIM); if (on) { face(c, w * .47, h * .3, h * .12, PAPER, '#5a3424'); glad(c, w * .47, h * .3, h * .12); slab(c, w * .36, h * .44, w * .24, h * .24, h * .06, '#ffffff'); } scissors(c, w * .78, h * .3, h * .1); }
-  else if (k === 'hook') { hook(c, w * .5, h * .18, h * .14); if (on) coat(c, w * .5, h * .53, h * .26); else text(c, '?', w * .5, h * .58, h * .3, DIM); }
-  else if (k === 'glass') { mirrorGlass(c, w * .3, h * .08, w * .4, h * .84, !on); if (on) for (const [x, y] of [[.78, .2], [.2, .34], [.8, .66]] as const) mark(c, w * x, h * y, h * .07); else { slab(c, w * .74, h * .66, w * .18, h * .14, h * .05, '#8fc4ec'); } }
-  else { slab(c, w * .08, h * .7, w * .84, h * .08, h * .02, '#8a5a34'); for (const x of [.16, .84]) slab(c, w * x - h * .03, h * .76, h * .06, h * .2, 0, '#8a5a34'); if (on) { face(c, w * .42, h * .36, h * .13, '#8a5fb0', INK); glad(c, w * .42, h * .36, h * .13); specs(c, w * .42, h * .38, h * .06); } else specs(c, w * .62, h * .64, h * .1); }
+  fill(c, w, h, on ? '#dff2ea' : '#ffffff');
+  if (k === 'chair') { chair(c, w * .4, h * .66, h * .34, DOT); if (on) { face(c, w * .43, h * .26, h * .13, PAPER, '#5a3424'); glad(c, w * .43, h * .26, h * .13); slab(c, w * .31, h * .42, w * .26, h * .26, h * .06, '#e4eef8'); } scissors(c, w * .77, h * .34, h * .18); }
+  else if (k === 'hook') { slab(c, w * .12, h * .1, w * .76, h * .09, h * .03, '#8a5a34'); hook(c, w * .5, h * .27, h * .16); if (on) coat(c, w * .5, h * .57, h * .28); else { coat(c, w * .5, h * .66, h * .22, '#b8c4dc'); arrow(c, DOT, h * .04, w * .82, h * .72, w * .82, h * .34); } }
+  else if (k === 'glass') { mirrorGlass(c, w * .24, h * .07, w * .52, h * .86, !on); if (on) for (const [x, y] of [[.86, .2], [.13, .34], [.87, .66]] as const) mark(c, w * x, h * y, h * .08); else { slab(c, w * .66, h * .62, w * .3, h * .24, h * .06, SKY); } }
+  else { slab(c, w * .06, h * .68, w * .88, h * .1, h * .02, '#8a5a34'); for (const x of [.16, .84]) slab(c, w * x - h * .035, h * .76, h * .07, h * .22, 0, '#8a5a34'); if (on) { face(c, w * .5, h * .3, h * .15, '#8a5fb0', INK); glad(c, w * .5, h * .3, h * .15); specs(c, w * .5, h * .32, h * .08); } else specs(c, w * .5, h * .54, h * .18, DOT); }
 });
-
 const MADE: Record<string, () => THREE.Group> = {
   ufwind: () => scene('vtufwind', GRASS, BLUE, (c, w, h) => { fill(c, w, h, '#d4e6f4'); body(c, w * .55, h * .36, h * .12, LEAF); hat(c, w * .55, h * .24, h * .12); line(c, SKIN, h * .045, [w * .62, h * .55], [w * .65, h * .3], [w * .58, h * .2]); for (const y of [.16, .42, .66]) { line(c, SKY, h * .03, [w * .06, h * y], [w * .2, h * (y - .03)], [w * .3, h * y]); } for (const [x, y] of [[.82, .34], [.88, .62], [.16, .8]]) oval(c, w * x, h * y, h * .05, h * .025, '#c98a3a'); }),
   ufsunhat: () => scene('vtufsunhat', GRASS, RED, (c, w, h) => { fill(c, w, h, '#cfeefb'); sun(c, w * .2, h * .26, h * .12); face(c, w * .62, h * .56, h * .2, SKY); glad(c, w * .62, h * .56, h * .2); hat(c, w * .62, h * .36, h * .22); }),
