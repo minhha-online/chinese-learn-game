@@ -52,6 +52,8 @@ export interface Step {
   /** The test this is, and the words it is about. A step with words and no kind teaches and tests nothing. */
   kind?: KindId;
   words?: string[];
+  /** An optional activity of today's route (src/missions/). */
+  mission?: { id: string; variant: string };
   /** Shows words for the first time: nothing is counted, right or wrong. */
   teach?: boolean;
   /** A first guess at a word nobody taught yet: right counts, wrong costs nothing. */
@@ -216,7 +218,7 @@ const idOf = (hanzi: string): string => book.get(hanzi).id;
 export function seen(hanzi: string): void { meet(save, idOf(hanzi)); recorder.exposure([idOf(hanzi)], { kind: null, source: 'story' }); store(); }
 
 /** The question the running step asks, for its record. */
-const asked = (s: Step): Asked => ({ kind: s.kind ?? null, source: /^gate\d+$/.test(q.id) ? 'gate' : 'story', teach: s.teach, guess: s.guess, deaf: !!s.ears && muted });
+const asked = (s: Step): Asked => ({ kind: s.kind ?? null, source: s.mission ? 'mission' : /^gate\d+$/.test(q.id) ? 'gate' : 'story', mission: s.mission?.id, variant: s.mission?.variant, teach: s.teach, guess: s.guess, deaf: !!s.ears && muted });
 
 function win(words: readonly string[]): void { for (const w of words) if (!g.won.includes(w)) g.won.push(w); }
 

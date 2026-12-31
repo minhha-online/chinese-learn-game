@@ -12,6 +12,9 @@ export interface Asked {
   guess?: boolean;
   /** A listening test played with the sound off. */
   deaf?: boolean;
+  /** The optional activity it is part of (src/missions/catalogue.ts). */
+  mission?: string;
+  variant?: string;
 }
 
 export interface RecorderOptions { emit(e: Attempt): void; newId(): string; now(): number; day(at: number): number; content: string }
@@ -21,15 +24,15 @@ export function makeRecorder({ emit, newId, now, day, content }: RecorderOptions
   const graded = new Map<string, 'right' | 'missed' | 'resolved'>(), helped = new Set<string>();
   const untested = (a: Asked): boolean => !!a.teach || !!a.guess || !a.kind;
 
-  function send(type: EventType, word: string, a: Pick<Asked, 'kind' | 'source'>, more: Partial<Attempt> = {}): void {
+  function send(type: EventType, word: string, a: Pick<Asked, 'kind' | 'source' | 'mission' | 'variant'>, more: Partial<Attempt> = {}): void {
     const at = now(), skill = a.kind ? KINDS[a.kind].skill : null;
-    emit({ eventId: newId(), question, type, word, skill, kind: a.kind, day: day(at), at, source: a.source, content, ...a.kind && KINDS[a.kind].memory ? { memory: true } : {}, ...more });
+    emit({ eventId: newId(), question, type, word, skill, kind: a.kind, day: day(at), at, source: a.source, content, ...a.mission ? { mission: a.mission, variant: a.variant } : {}, ...a.kind && KINDS[a.kind].memory ? { memory: true } : {}, ...more });
   }
 
   return {
     /** A new question. Its retries stay the same question. */
     open(): void { question = newId(); graded.clear(); helped.clear(); },
-    exposure(words: readonly string[], a: Pick<Asked, 'kind' | 'source'>): void { for (const w of words) send('exposure', w, a); },
+    exposure(words: readonly string[], a: Pick<Asked, 'kind' | 'source' | 'mission' | 'variant'>): void { for (const w of words) send('exposure', w, a); },
     /** A wrong answer about these words. Only the first one of a word counts. */
     missed(words: readonly string[], a: Asked): void {
       if (untested(a)) return;
@@ -49,6 +52,8 @@ export function makeRecorder({ emit, newId, now, day, content }: RecorderOptions
         else if (!before) { graded.set(w, 'right'); send('first', w, a, { ok: true, ...spoiled.includes(w) || helped.has(w) || a.deaf ? { assisted: true } : {} }); }
       }
     },
+    /** One prompt of the optional short check: it says how this went, and nothing about what is retained. */
+    probed(word: string, kind: KindId, ok: boolean): void { this.open(); send('first', word, { kind, source: 'assessment' }, { ok }); },
     /** A flashcard the player judged for themselves. */
     rated(word: string, rating: 0 | 1 | 2 | 3): void { this.open(); send('rating', word, { kind: null, source: 'practice' }, { rating }); },
     /** A practice exercise whose answer could be checked. */

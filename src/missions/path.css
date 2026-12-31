@@ -1,0 +1,17 @@
+/* Today's path: goal, minutes and the optional activities (src/missions/). */
+#path { width: min(560px, calc(100% - 20px)); max-height: calc(100% - 20px); overflow: auto; padding: 12px 16px 16px; border: 3px solid var(--gold); border-radius: 14px; background: var(--panel); color: var(--cream); }
+#path::backdrop { background: rgba(20, 0, 10, .65); }
+#path header { display: flex; align-items: center; gap: 8px; } #path h2 { flex: 1; margin: 0; font-size: 20px; color: #ffcf5a; }
+#path header button { font-size: 14px; padding: 4px 10px; min-height: 44px; min-width: 44px; }
+#path h3 { margin: 14px 0 6px; font-size: 16px; color: #ffcf5a; }
+#path p { margin: 8px 0; text-wrap: balance; } #path p.small { font-size: 14px; opacity: .85; }
+#path .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+#path .chips button { min-height: 44px; font-size: 15px; padding: 4px 12px; }
+#path button[aria-pressed="true"] { background: #ffcf5a; color: #3a0c16; border-color: #fff4d2; }
+#path input { font: inherit; font-size: 15px; width: 92px; min-height: 44px; border-radius: 9px; border: 2px solid #c9862a; background: #fff4d2; color: #3a0c16; text-align: center; }
+#path ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+#path li { display: flex; align-items: center; gap: 8px; border-top: 1px solid rgba(201,134,42,.5); padding-top: 6px; } #path li span { flex: 1; font-size: 15px; } #path li small { display: block; opacity: .8; }
+#path li button, #path .btns button { min-height: 44px; }
+#path .first { border: 2px solid var(--gold); border-radius: 10px; padding: 10px 12px; } #path .first h3 { margin-top: 0; }
+#path .btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+@media (max-width: 640px) { #path { font-size: 15px; } #path h2 { font-size: 17px; } #path .btns button { flex: 1 1 100%; } }

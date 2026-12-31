@@ -15,6 +15,7 @@ import type { Transport } from '../sync/transport';
 import { isAttempt } from '../learning/events';
 import { apply, reduce, type Summaries } from '../learning/mastery';
 import type { Playing } from './active';
+import { chosenIn } from '../missions/prefs';
 
 /** What the player is told about their progress. confirmed is only said when nothing at all is waiting or wrong. */
 export type Status = 'confirmed' | 'pending' | 'offline' | 'failed' | 'conflict' | 'recovery' | 'auth' | 'rejected' | 'deleted' | 'elsewhere' | 'newer';
@@ -126,10 +127,16 @@ export async function makeRuntime({ auth, identity, deviceId, db: given, tabs }:
     record(event) { events.push(event); if (isAttempt(event)) apply(sums, event); },
     learning: () => sums,
     get timeZone() { return me.preferences.timeZone; },
+    chosen: () => ({ goal: me.preferences.goal, minutes: me.preferences.minutes }),
+    choose(c) { me.preferences = { ...me.preferences, ...c }; me.changed(game); },
+    keptRoute: () => me.route,
+    keepRoute(route) { me.route = route; me.changed(game); },
     hold(on) { held = on; },
 
     async takeGuest(box, guest) {
       mine = canonical(guest.save);
+      // What the guest chose as goal and daily minutes comes along.
+      me.preferences = { ...me.preferences, ...chosenIn(guest.save) };
       coordinator.change(newSnapshot(guest.save, me.preferences));
       await engine.push();
       if (engine.state() !== 'confirmed') return false;

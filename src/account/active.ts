@@ -1,6 +1,7 @@
 // The account the game is being played on, settled before the game starts (src/boot.ts). null: a guest, or a trial.
 import type { Save } from '../game/progress';
 import type { Summaries } from '../learning/mastery';
+import type { Chosen } from '../missions/prefs';
 import type { LearningEvent } from '../storage/types';
 
 export interface Playing {
@@ -16,6 +17,12 @@ export interface Playing {
   learning(): Summaries;
   /** Where the learner's day begins. */
   readonly timeZone: string;
+  /** Goal and daily minutes (src/missions/). */
+  chosen(): Chosen;
+  choose(c: Chosen): void;
+  /** Today's route, as src/learning/recommend.ts left it. */
+  keptRoute(): unknown;
+  keepRoute(route: unknown): void;
 }
 
 export const deviceZone = (): string => Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';

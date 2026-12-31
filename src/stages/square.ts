@@ -10,13 +10,14 @@ import { SHOWN, practised, ribbons } from '../game/ribbons';
 import { alike, ask, kindsFor, pool } from '../play/ask';
 import { STAGES } from '../game/boss';
 import { shutBy } from './boss';
+import { showPath } from '../missions/panel';
 import { dressMouth } from '../world/boss';
 import { beside, standAt, view } from '../play/move';
 import { setTitles } from '../play/panel';
 import { wonCard } from '../play/cards';
 import { setHere } from '../play/here';
 import { storyNow } from '../play/meadow/life';
-import { V, addSteps, g, hasStep, me, paint, plug, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
+import { V, addSteps, g, hasStep, me, onTrial, paint, plug, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
 import { burst, cast, doors, finger, mouthAt, putBoard, putProp, runaway, showPlace, things, token, props } from '../world/scene';
 import { hanziGeo } from '../world/models';
 import { leftOut } from '../world/picnic';
@@ -203,7 +204,7 @@ const STEPS: Record<string, Step> = {
   free: {
     who: 'wukong', enter: () => putSigns('包子'), go: wander, get max() { return save.at.boss_done === '1' ? 10 : 9; },
     say: () => hiding() ? save.at.boss_done === '1' ? V('Hắt xì! Quỷ nhỏ lại làm văng mất một chữ. Tìm chữ đang phát sáng rồi bắt lại.', 'Achoo! The little Word-Eater sneezed a word away. Find the glowing word and catch it.') : V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : storyWaits() ? V('Ông lão bên giếng đang vẫy tay: câu chuyện còn tiếp đấy! Lại gần ông, hoặc ghé lại một cánh cửa cũ.', 'The old villager by the well is waving: the story goes on! Walk over to them, or look in at an old door again.') : V(`Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, `Open doors: ${openOnes()}. Go in, or wander around the village.`),
-    buttons: () => [{ text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
+    buttons: () => [...onTrial() ? [] : [{ text: V('Luyện hôm nay', 'Today’s practice'), key: 'T', press: () => showPath(openStory) }], { text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };
 addSteps(STEPS, 'square');
