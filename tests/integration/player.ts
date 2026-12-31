@@ -23,15 +23,21 @@ const fresh = (() => {
   let known: boolean | undefined;
   return (): boolean => known ??= existsSync('dist/index.html') && statSync('dist/index.html').mtimeMs >= Math.max(...['src', 'data', 'index.html', 'assets/data', 'assets/fonts'].map(newest));
 })();
+/** The time in the game for as long as the checks run: noon of the day they began. A check that plays past midnight would meet the Morning Gate of the next day. */
+const NOON = new Date().setHours(12, 0, 0, 0);
 /** Answers the address of the checks with the build. */
 export async function serve(page: Page): Promise<void> {
   expect(fresh(), 'dist/ is missing or older than the game: npm run build').toBe(true);
+  await page.addInitScript(noon => {
+    const Real = Date;
+    window.Date = class extends Real { constructor(...at: unknown[]) { super(...(at.length ? at : [noon]) as [number]); } static now(): number { return noon; } } as DateConstructor;
+  }, NOON);
   await page.route(`${HOME}**`, r => {
     const { pathname } = new URL(r.request().url()), file = join('dist', pathname === '/' ? 'index.html' : decodeURIComponent(pathname));
     return existsSync(file) ? r.fulfill({ contentType: TYPES[extname(file)], body: readFileSync(file) }) : r.fulfill({ status: 404 });
   });
 }
-const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians;
+export const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians;
 
 export class Player {
   readonly errors: string[] = [];
@@ -50,8 +56,11 @@ export class Player {
     await expect.poll(() => this.page.evaluate(() => typeof window.game?.step), { timeout: 15_000 }).toBe('function');
   }
   state(): Promise<State> { return this.page.evaluate(() => window.game!.state as never); }
-  async wait(steps: number): Promise<void> { await this.page.evaluate(n => window.game!.step(n), steps); }
-  async key(code: string, steps = 40): Promise<void> { await this.page.evaluate(([c, n]) => { window.game!.press(c as string); window.game!.step(n as number); }, [code, steps]); }
+  /** Everything is in its place afterwards, but the 3D picture is only painted by look(), as painting it takes most of the time of a check. */
+  async wait(steps: number): Promise<void> { await this.page.evaluate(n => window.game!.step(n, true, false), steps); }
+  /** Paints the picture as it is now. Needed before a screenshot; shot() does it. */
+  async look(): Promise<void> { await this.page.evaluate(() => window.game!.step(0)); }
+  async key(code: string, steps = 40): Promise<void> { await this.page.evaluate(([c, n]) => { window.game!.press(c as string); window.game!.step(n as number, true, false); }, [code, steps]); }
   /** Walks to a target by its place in the list and stays until something happens. */
   async walkTo(i: number): Promise<void> {
     const from = JSON.stringify(await this.state());
@@ -97,6 +106,6 @@ export class Player {
     throw new Error(`never reached ${quest}: ${JSON.stringify(await this.state())}`);
   }
   /** Saves a picture; dir is EVIDENCE=production/qa/evidence/<name> when it should be kept. */
-  async shot(name: string): Promise<void> { await this.page.screenshot({ path: `${process.env.EVIDENCE ?? 'test-results/shots'}/${name}.jpg` }); }
+  async shot(name: string): Promise<void> { await this.look(); await this.page.screenshot({ path: `${process.env.EVIDENCE ?? 'test-results/shots'}/${name}.jpg` }); }
   save(): Promise<{ words: Record<string, Record<string, unknown>>; at: Record<string, string>; day: number; gates: { asked: number; right: number }[] }> { return this.page.evaluate(k => JSON.parse(localStorage.getItem(k)!), KEY); }
 }
