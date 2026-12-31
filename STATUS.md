@@ -39,6 +39,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 68, The press that works overtime | doing | Claude, 2026-12-31 | On branch `claude/project-thread-qwyqkf` ([plan](design/stage-68-plan.md)). Being built there; connects after Stage 67 |
 | Stage 69, Read that line again | doing | Claude, 2026-12-31 | On branch `claude/project-thread-7x044m` ([plan](design/stage-69-plan.md)). Being built there; connects after Stage 68 |
 | Stage 70, The witness in the mirror | doing | Claude, 2026-12-31 | On branch `claude/project-thread-ay78jw` ([plan](design/stage-70-plan.md)). Being built there; connects after Stage 69 |
+| Stage 71, A family of postmarks | doing | Claude, 2026-12-31 | On branch `claude/project-thread-7njfms` ([plan](design/stage-71-plan.md)). Being built there; connects after Stage 70 |
 
 ## Stages
 
@@ -114,7 +115,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 68, The press that works overtime | doing | - | See "Going on now" |
 | 69, Read that line again | doing | - | See "Going on now" |
 | 70, The witness in the mirror | doing | - | See "Going on now" |
-| 71, A family of postmarks | todo | - | [Plan](design/stage-71-plan.md) ready. Connect after Stage 70 |
+| 71, A family of postmarks | doing | - | See "Going on now" |
 | 72, A toast with an empty glass | todo | - | [Plan](design/stage-72-plan.md) ready. Connect after Stage 71 |
 | 73, A bell in a dream | todo | - | [Plan](design/stage-73-plan.md) ready. Connect after Stage 72 |
 | 74, The child after the bell | todo | - | [Plan](design/stage-74-plan.md) ready. Connect after Stage 73 |
@@ -177,6 +178,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 71.
 - 2026-12-31, Claude: claimed Stage 70.
 - 2026-12-31, Claude: claimed Stage 69.
 - 2026-12-31, Claude, migration: 3.1 and 3.2 done (meadow tests, `src/story/resume.ts`); next is 3.3.
@@ -186,4 +188,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 66 is built and tested on its branch and waits its turn after Stage 65.
 - 2026-12-31, Claude, scheduled: Stage 41 is connected after Stage 40 (`l3s40c_end -> l3s41a_intro`), with 20 new words.
 - 2026-12-31, Claude: stage migration 2.4: the scenery makers moved into src/world/art.ts. Phase 2 is done.
-- 2026-12-31, Claude: Stage 65 is built and tested on its branch and waits its turn after Stage 64.
