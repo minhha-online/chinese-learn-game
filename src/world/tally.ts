@@ -22,17 +22,17 @@ type Arms = [number, number];
 const INK = '#3a2430', CROSS = '#d8342b', LEAF = '#2f9a4a', PALE = '#b9b2c4';
 
 /** A child: the same doll, smaller. */
-const kid = (g: THREE.Object3D, x: number, y: number, z: number, col: number, hair: number, arms: Arms = [.4, .4], k = .84): THREE.Group => { const d = doll(g, x, y, z, col, hair, arms); d.scale.setScalar(k); return d; };
+export const kid = (g: THREE.Object3D, x: number, y: number, z: number, col: number, hair: number, arms: Arms = [.4, .4], k = .84): THREE.Group => { const d = doll(g, x, y, z, col, hair, arms); d.scale.setScalar(k); return d; };
 /** The teacher of the class: a green dress. The principal: a tweed coat, white hair and a bow tie. */
 const teacher = (g: THREE.Object3D, x: number, y = .1, z = 0, arms: Arms = [.4, .4]): THREE.Group => { const d = doll(g, x, y, z, GREEN, BLACK, arms); M(d, ball(.13, 12), BLACK, 0, 1.52, -.12); M(d, box(.3, .05, .3), WHITE, 0, .9, .04); return d; };
 const principal = (g: THREE.Object3D, x: number, y = .1, z = 0, arms: Arms = [.4, .4]): THREE.Group => { const d = doll(g, x, y, z, TWEED, WHITE, arms); for (const s of [-1, 1]) { M(d, cone(.07, .14, 8), GREEN, s * .07, .86, .2, 0, 0, s * Math.PI / 2); M(d, ring(.07, .012, 14), C.dark, s * .1, 1.2, .28); } return d; };
 const desk = (g: THREE.Object3D, x: number, z: number, w = .95): void => table(g, x, z, w, .5, .5);
 /** Somebody's words: one big mark on a white cloud. */
-const saying = (g: THREE.Object3D, ch: string, x: number, y: number, z: number, col: string, s = 1): THREE.Group => { const b = live(G(g, x, y, z)) as THREE.Group; M(b, ball(.36, 18), WHITE, 0, 0, 0, 0, 0, 0, [1.2, .95, .3]); M(b, cone(.1, .28, 8), WHITE, -s * .2, -.36, 0, 0, 0, Math.PI - s * .4, [1, 1, .4]); sheet(b, 'ctsay' + ch, .5, .5, (c, w, h) => { c.fillStyle = '#ffffff'; c.fillRect(0, 0, w, h); text(c, ch, w / 2, h / 2 + 4, h * .95, col); }, 0, 0, .115); pack(b); return b; };
+export const saying = (g: THREE.Object3D, ch: string, x: number, y: number, z: number, col: string, s = 1): THREE.Group => { const b = live(G(g, x, y, z)) as THREE.Group; M(b, ball(.36, 18), WHITE, 0, 0, 0, 0, 0, 0, [1.2, .95, .3]); M(b, cone(.1, .28, 8), WHITE, -s * .2, -.36, 0, 0, 0, Math.PI - s * .4, [1, 1, .4]); sheet(b, 'ctsay' + ch, .5, .5, (c, w, h) => { c.fillStyle = '#ffffff'; c.fillRect(0, 0, w, h); text(c, ch, w / 2, h / 2 + 4, h * .95, col); }, 0, 0, .115); pack(b); return b; };
 /** A white card with something written on it, facing the player. */
 const card = (g: THREE.Object3D, t: string, x: number, y: number, z: number, w = .5, h = .4, col = CROSS): void => { M(g, box(w + .06, h + .06, .04), C.gold, x, y, z); sheet(g, `ctcard${t}${w}`, w, h, (c, a, b) => { c.fillStyle = '#fffaf0'; c.fillRect(0, 0, a, b); text(c, t, a / 2, b / 2 + 3, Math.min(b * .8, a / t.length * 1.25), col); }, x, y, z + .03); };
 const star = (c: Ctx, x: number, y: number, r: number, on: boolean): void => { c.fillStyle = on ? '#f6b92c' : '#e2dccf'; c.beginPath(); for (let i = 0; i < 10; i++) { const a = i * .6283 - 1.571, R = r * (i % 2 ? .45 : 1); c.lineTo(x + Math.cos(a) * R, y + Math.sin(a) * R); } c.fill(); };
-const line = (c: Ctx, col: string, w: number, ...p: [number, number][]): void => { c.strokeStyle = col; c.lineWidth = w; c.lineCap = c.lineJoin = 'round'; c.beginPath(); p.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.stroke(); };
+export const line = (c: Ctx, col: string, w: number, ...p: [number, number][]): void => { c.strokeStyle = col; c.lineWidth = w; c.lineCap = c.lineJoin = 'round'; c.beginPath(); p.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.stroke(); };
 const HAIRS = ['#3a2430', '#5a3424', '#2a2430', '#7a4a2a'], COATS = ['#e0523a', '#2f78c4', '#f0a92c', '#8a5fb0', '#e07a98'];
 /** The class photo: twenty faces and twenty desks. Two of the faces are the teacher and the principal. */
 const classPhoto = (c: Ctx, w: number, h: number): void => {

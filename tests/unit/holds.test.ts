@@ -4,7 +4,7 @@ import { holds } from '../../src/game/holds';
 import type { Word } from '../../src/game/words';
 
 /** Each word once: some, such as 只, are in two lists with two readings. */
-const vocab = [...new Set(readdirSync('assets/data/chinese').filter(f => /^words_hsk[123]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi))];
+const vocab = [...new Set(readdirSync('assets/data/chinese').filter(f => /^words_hsk[1234]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi))];
 
 describe('words that could both be true', () => {
   it('never stand against each other, whichever is asked for', () => {
@@ -88,5 +88,9 @@ describe('words that could both be true', () => {
   it('know the words of the last picture (Stage 53)', () => {
     for (const [a, b] of [['该', '应该'], ['起', '起床'], ['愿意', '想'], ['为', '为了'], ['咱们', '我们'], ['一块儿', '一起'], ['终于', '最后']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['中', '子'], ['咱们', '他们'], ['当然', '愿意'], ['为了', '重要'], ['一块儿', '最后'], ['最好', '一定']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the footprints (Stage 54)', () => {
+    for (const [a, b] of [['底下', '底'], ['查看', '查找'], ['忽然', '突然'], ['消息', '信'], ['查看', '看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['步', '片'], ['老虎', '熊'], ['土', '底'], ['响', '发出'], ['到底', '底下'], ['地址', '联系']]) expect(holds(a, b), a + b).toBe(false);
   });
 });
