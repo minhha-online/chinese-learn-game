@@ -154,7 +154,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3 and 2.1 (`both` and `halves` are in `src/play/text.ts`; `school.ts` still passes them on for waiting branches, see `node tools/stages/stages.mjs compat`). 440 browser tests, then Stage 34's and the story test, passed here; waiting for **Test game**. Next: 2.2, shared helpers out of `lost.ts` and `shop.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)). No stage has moved |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, 2.1 and 2.2 (shared helpers in `src/play/`: `text.ts`, `listen.ts`, `props.ts`, `views.ts`; old files still pass them on, see `node tools/stages/stages.mjs compat`). No stage has moved. Next: 2.3, shared crafting, row, counting and feedback mechanics out of `feast.ts`, `stop.ts`, `journey.ts` and `rows.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)), after **Test game** passes with 2.2. `at`, `beside`, `hears` and `its` wait for Phase 3 |
 
 ## Waiting for the person
 
@@ -167,6 +167,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: stage migration 2.2: placement, view and sound-off helpers moved into src/play/.
 - 2026-12-31, Claude, scheduled: Stage 36 is connected after Stage 35 (`l3s35c_end -> l3s36a_intro`), with 20 new words.
 - 2026-12-31, Claude: claimed Stage 60.
 - 2026-12-31, Claude: Stage 58 is built and tested on its branch and waits its turn after Stage 57.
@@ -176,4 +177,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 58.
 - 2026-12-31, Claude: Stage 56 is built and tested on its branch and waits its turn after Stage 55.
 - 2026-12-31, Claude: stage migration 2.1: the two shared text helpers moved out of the Night School.
-- 2026-12-31, Claude: claimed Stage 57.
