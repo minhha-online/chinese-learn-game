@@ -294,7 +294,32 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [X04 · Daily UI, report and guide integration](docs/upgrades/release.md#x04) | - | blocked | Per-feature gates in release guide. Check [integration queue](docs/upgrades/release.md) before claiming. |
 | [X05 · Mobile and offline integration](docs/upgrades/release.md#x05) | - | blocked | U10 and U11, deployment and account compatibility. Check [integration queue](docs/upgrades/release.md) before claiming. |
 | [X06 · Cross-feature release](docs/upgrades/release.md#x06) | - | blocked | X01–X05 and account release evidence. Check [integration queue](docs/upgrades/release.md) before claiming. |
-| Learning efficiency roadmap | Codex, 2026-12-31 | doing | Planning ten upgrades and independent assignments in `docs/learning-efficiency.md`, with links from README and status. Documentation only. |
+| Learning efficiency roadmap | Codex, 2026-12-31 | on main | [Ten upgrades and assignment prompt](docs/learning-efficiency.md#dispatch). Documentation only. The E rows deliver isolated work and the I rows connect it. |
+| [E01A · Choose an exercise for one word](docs/learning-efficiency.md#e01) | - | todo | Adaptive difficulty. Independent. Own `e01a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I01. |
+| [E01B · Skill histories and expected choices](docs/learning-efficiency.md#e01) | - | todo | Adaptive difficulty. Independent. Own `e01b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I01. |
+| [E02A · Assemble stroke groups by touch or key](docs/learning-efficiency.md#e02) | - | todo | Character construction. Independent. Own `e02a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
+| [E02B · Component puzzles and stroke checks](docs/learning-efficiency.md#e02) | - | todo | Character construction. Independent. Own `e02b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
+| [E03A · Reveal readings and compare meanings](docs/learning-efficiency.md#e03) | - | todo | Hán Việt discovery. Independent. Own `e03a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
+| [E03B · Vietnamese examples and ambiguity checks](docs/learning-efficiency.md#e03) | - | todo | Hán Việt discovery. Independent. Own `e03b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
+| [E04A · Run branching text choices](docs/learning-efficiency.md#e04) | - | todo | Open-ended conversations. Independent. Own `e04a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
+| [E04B · Night Market scripts and path checks](docs/learning-efficiency.md#e04) | - | todo | Open-ended conversations. Independent. Own `e04b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
+| [E05A · Select a fresh use for a due word](docs/learning-efficiency.md#e05) | - | todo | Contextual repetition. Independent. Own `e05a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I01. |
+| [E05B · Context families and leakage checks](docs/learning-efficiency.md#e05) | - | todo | Contextual repetition. Independent. Own `e05b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I01. |
+| [E06A · Control assistance and reveal](docs/learning-efficiency.md#e06) | - | todo | Chinese-only immersion. Independent. Own `e06a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I04. |
+| [E06B · Language and help scenarios](docs/learning-efficiency.md#e06) | - | todo | Chinese-only immersion. Independent. Own `e06b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I04. |
+| [E07A · Run optional clues and safe exits](docs/learning-efficiency.md#e07) | - | todo | Secret quests. Independent. Own `e07a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
+| [E07B · Village clues and reachability checks](docs/learning-efficiency.md#e07) | - | todo | Secret quests. Independent. Own `e07b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
+| [E08A · Read and revisit finished scenes](docs/learning-efficiency.md#e08) | - | todo | Interactive storybooks. Independent. Own `e08a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
+| [E08B · Illustrated pages and spoiler checks](docs/learning-efficiency.md#e08) | - | todo | Interactive storybooks. Independent. Own `e08b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
+| [E09A · Build a short optional rematch](docs/learning-efficiency.md#e09) | - | todo | Adaptive boss battles. Independent. Own `e09a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
+| [E09B · Rosters and legal round checks](docs/learning-efficiency.md#e09) | - | todo | Adaptive boss battles. Independent. Own `e09b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
+| [E10A · Shorten safe repeat actions](docs/learning-efficiency.md#e10) | - | todo | Speed mode. Independent. Own `e10a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I04. |
+| [E10B · Timing traces and parity checks](docs/learning-efficiency.md#e10) | - | todo | Speed mode. Independent. Own `e10b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I04. |
+| [I01 · Practice selection](docs/learning-efficiency.md#i01) | - | blocked | Any ready A+B pair from E01, E05. Check [shared paths](docs/learning-efficiency.md#integration) before claiming. |
+| [I02 · Book activities](docs/learning-efficiency.md#i02) | - | blocked | Any ready A+B pair from E02, E03, E08. Check [shared paths](docs/learning-efficiency.md#integration) before claiming. |
+| [I03 · World activities](docs/learning-efficiency.md#i03) | - | blocked | Any ready A+B pair from E04, E07, E09. Check [shared paths](docs/learning-efficiency.md#integration) before claiming. |
+| [I04 · Presentation controls](docs/learning-efficiency.md#i04) | - | blocked | Any ready A+B pair from E06, E10. Check [shared paths](docs/learning-efficiency.md#integration) before claiming. |
+| [I05 · Pilot and release](docs/learning-efficiency.md#i05) | - | blocked | One verified I01–I04 increment. Repeat per upgrade. |
 
 ## Waiting for the person
 
@@ -308,6 +333,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Codex published [ten learning upgrades](docs/learning-efficiency.md) with 20 independent assignments and 5 integration tasks. Verified links and IDs. Documentation only.
 - 2026-12-31, Claude, scheduled: Stages 59 to 63 are connected after Stage 58; waiting for **Test game**.
 - 2026-12-31, Claude: claimed Stage 104.
 - 2026-12-31, Claude: Stage 100 is built and tested on branch `claude/project-thread-kkj104`; it waits for Stage 99.
@@ -317,4 +343,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude (accounts thread): pushed accounts (off until set up), per-word learning records and “Today’s practice” in the village; waiting for **Test game**.
 - 2026-12-31, Claude, scheduled: Stages 54 to 58, the first of HSK 4, are on `main` after Stage 53; every test passed there.
 - 2026-12-31, Claude: Stage 103, the last planned stage, is built and tested on branch `claude/project-thread-acdfuv`; it waits for Stage 102.
-- 2026-12-31, Claude, scheduled: Stage 53 is on `main` after Stage 52; every test passed there.
