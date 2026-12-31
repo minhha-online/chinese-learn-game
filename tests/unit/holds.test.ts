@@ -150,6 +150,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['聚', '聚会'], ['邀请', '请'], ['庆祝', '祝贺'], ['祝', '祝贺'], ['感谢', '谢谢']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['白酒', '葡萄酒'], ['祝贺', '感谢'], ['点头', '打招呼'], ['爱情', '约会'], ['陪', '邀请']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the exam file (Stage 76)', () => {
+    for (const [a, b] of [['报考', '报名'], ['获得', '取得'], ['获得', '得到'], ['取得', '得到'], ['优秀', '好']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['期中', '期末'], ['批评', '表扬'], ['成功', '失败'], ['笔试', '试题']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the scale (Stage 67)', () => {
     for (const [a, b] of [['千克', '公斤'], ['数', '数字'], ['加上', '加'], ['共', '一共'], ['大量', '多']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['克', '千克'], ['达到', '超过'], ['减', '加上'], ['够', '不够'], ['少量', '大量'], ['剩', '至少']]) expect(holds(a, b), a + b).toBe(false);

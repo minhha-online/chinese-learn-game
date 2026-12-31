@@ -54,7 +54,7 @@ for (const step of ['rv_s77a_end', 'rv_s77b_end', 'rv_s77c_end']) test(`after a 
   const p = await visit(page, 'picnic', { step });
   for (let i = 0; i < 2; i++) {
     await p.wait(50); const s = await p.state(), place = s.place as unknown as Record<string, unknown>;
-    expect(s.quest).toBe(step); expect(place.rui).not.toBeNull(); expect(place.professor).not.toBeNull();
+    expect(s.quest).toBe(step); expect(place.graduate).not.toBeNull(); expect(place.professor).not.toBeNull();
     await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
   }
   expect(p.errors).toEqual([]);
@@ -219,7 +219,7 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 checkSight([
-  ['rv_s77a_intro', ['rui', 'professor']], ['rv_s77a_end', ['rui', 'professor']],
-  ['rv_s77b_intro', ['rui', 'professor']], ['rv_s77b_fault', ['rui', 'professor']], ['rv_s77b_end', ['rui', 'professor']],
-  ['rv_s77c_intro', ['rui', 'professor']], ['rv_s77c_wish', []], ['rv_s77c_end', ['rui', 'professor']],
+  ['rv_s77a_intro', ['graduate', 'professor']], ['rv_s77a_end', ['graduate', 'professor']],
+  ['rv_s77b_intro', ['graduate', 'professor']], ['rv_s77b_fault', ['graduate', 'professor']], ['rv_s77b_end', ['graduate', 'professor']],
+  ['rv_s77c_intro', ['graduate', 'professor']], ['rv_s77c_wish', []], ['rv_s77c_end', ['graduate', 'professor']],
 ]);

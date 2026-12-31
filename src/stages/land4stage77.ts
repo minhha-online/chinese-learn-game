@@ -1,6 +1,6 @@
 // An interview with a machine (design/stage-77-plan.md): Stage 77, the twenty-fourth of Land 4 (HSK 4).
 // Chapter 77A hands each guest the right name card and seats the panel again, chapter 77B matches job notices to what they ask for and watches the sorting machine send a letter to the sea,
-// and chapter 77C puts what Rui has done on one side and what she hopes for on the other. The player may then name any future job: that is a wish, and nothing is scored.
+// and chapter 77C puts what Xiaorui has done on one side and what she hopes for on the other. The player may then name any future job: that is a wish, and nothing is scored.
 import { say, sfx } from '../audio';
 import { lineOf } from '../content/content';
 import { PARTS, wonCard } from '../play/cards';
@@ -25,14 +25,14 @@ export const PANEL_B = ['研究', '专业', '职业', '招聘', '应聘', '面�
 export const PANEL_C = ['经验', '经历', '当', '理想', '梦想', '将来'];
 
 type Both = ReturnType<typeof V>;
-const RUI = V('Tiểu Thụy', 'Rui'), PROF = V('Giáo sư', 'The professor'), MACHINE = V('Cỗ máy phân thư', 'The sorting machine');
+const RUI = V('Tiểu Thụy', 'Xiaorui'), PROF = V('Giáo sư', 'The professor'), MACHINE = V('Cỗ máy phân thư', 'The sorting machine');
 
 /** In the interview room (the town office of Stage 47), by day. */
 const room = (s: Step): Step => { const { enter } = s; return at('office')(Object.assign(s, { enter: () => { hour(.3); enter?.(); } })); };
 /** Somebody else than the one who stands there is heard. */
 const heard = (who: Both, s: Step): Step => Object.assign(s, { name: () => who });
 type Put = (x: number, z: number, more?: Partial<Guest>) => void;
-const rui: Put = (x, z, more = {}) => put('rui', x, z, more), prof: Put = (x, z, more = {}) => put('professor', x, z, more), pig: Put = (x, z, more = {}) => put('pigsy', x, z, more);
+const rui: Put = (x, z, more = {}) => put('graduate', x, z, more), prof: Put = (x, z, more = {}) => put('professor', x, z, more), pig: Put = (x, z, more = {}) => put('pigsy', x, z, more);
 /** Pigsy waits outside until he is asked to read. */
 const away = (): void => pig(40, -20);
 /** Shows one thing alone while a character is taught. */
@@ -41,7 +41,7 @@ const FIND = V('Nghe rồi tìm đúng thẻ', 'Listen and find the card'), THIS
 const GO = V('Đọc rồi tới đúng hình', 'Read and go there'), HERE = V('Đặt ở đây', 'Put it here');
 /** A jar with a question mark stands among the things to listen for: nobody speaks of it. */
 const spare = (i: number): Row[string] => one(i, 'bmspare', 'Cái lọ có dấu hỏi. Không ai nhắc tới nó.', 'A jar with a question mark. Nobody spoke of it.', .9);
-/** What a chapter's orders do: Rui cheers at a right one, and on a wrong one the machine puts the chair on top of itself. */
+/** What a chapter's orders do: Xiaorui cheers at a right one, and on a wrong one the machine puts the chair on top of itself. */
 const acts = (turn: () => number, good: readonly Thing[]) => (right: boolean): void => {
   clearCloth(); rui(-1.6, .3, { r: .4, mood: right ? 'cheer' : 'sad' }); show(right ? good[turn()] : 'ivflop', 1.2, 0, .9); poof(right);
 };
@@ -86,11 +86,11 @@ const doA = acts(() => turnA, ['ivprof', 'ivphd', 'ivpost']);
 const actA = (_: string[], right: boolean): void => { doA(right); if (right) turnA++; };
 const ASKS_A: Errand[] = [
   { slots: [['这位教授', '这个包子'], ['下个星期', '去年'], ['来上课', '来睡觉']], want: ['这位教授', '下个星期', '来上课'], about: ['教授', '星期', '上课'], line: lineOf('rv_s77_ask_talk'), does: actA,
-    say: V('Thư mời còn trống. Nói: TUẦN SAU VỊ GIÁO SƯ NÀY ĐẾN DẠY.', 'The invitation is empty. Say: THIS PROFESSOR COMES TO TEACH NEXT WEEK.'), said: V('Thư mời gửi đi! Giờ tới anh trai của Tiểu Thụy.', 'The invitation is sent! Now for Rui’s brother.'),
+    say: V('Thư mời còn trống. Nói: TUẦN SAU VỊ GIÁO SƯ NÀY ĐẾN DẠY.', 'The invitation is empty. Say: THIS PROFESSOR COMES TO TEACH NEXT WEEK.'), said: V('Thư mời gửi đi! Giờ tới anh trai của Tiểu Thụy.', 'The invitation is sent! Now for Xiaorui’s brother.'),
     gag: got => told(got.join(''), `${{ 这位教授: 'Vị giáo sư này', 这个包子: 'Cái bánh bao này' }[got[0]]} ${{ 下个星期: 'tuần sau', 去年: 'năm ngoái' }[got[1]]} ${{ 来上课: 'đến dạy', 来睡觉: 'đến ngủ' }[got[2]]}.`, `${{ 这位教授: 'This professor', 这个包子: 'This bun' }[got[0]]} ${{ 来上课: 'comes to teach', 来睡觉: 'comes to sleep' }[got[2]]} ${{ 下个星期: 'next week', 去年: 'last year' }[got[1]]}.`, [
       V('Một cái bánh bao đeo kính bước lên bục. GIÁO SƯ là 教授.', 'A bun in glasses climbs onto the stand. PROFESSOR is 教授.'), V('Cả phòng quay lịch về năm ngoái mà chờ. TUẦN SAU là 下个星期.', 'The whole room turns the calendar back and waits. NEXT WEEK is 下个星期.'), V('Giáo sư trải chiếu ngay trên bục mà ngủ. ĐẾN DẠY là 来上课.', 'The professor lays a mat on the stand and dozes off. To come and TEACH is 来上课.')], got, ['这位教授', '下个星期', '来上课']) },
   { slots: [['我哥哥', '我鞋子'], ['正在读', '正在吃'], ['博士', '饺子']], want: ['我哥哥', '正在读', '博士'], about: ['哥哥', '读', '博士'], line: lineOf('rv_s77_phd'), does: actA,
-    say: V('Máy hỏi anh của Tiểu Thụy làm gì. Nói: ANH TÔI ĐANG HỌC TIẾN SĨ.', 'The machine asks what Rui’s brother does. Say: MY OLDER BROTHER IS STUDYING FOR A DOCTORATE.'), said: V('Máy ghi: “ba sao”. Còn một người nữa.', 'The machine notes down three stars. One more person.'),
+    say: V('Máy hỏi anh của Tiểu Thụy làm gì. Nói: ANH TÔI ĐANG HỌC TIẾN SĨ.', 'The machine asks what Xiaorui’s brother does. Say: MY OLDER BROTHER IS STUDYING FOR A DOCTORATE.'), said: V('Máy ghi: “ba sao”. Còn một người nữa.', 'The machine notes down three stars. One more person.'),
     gag: got => told(got.join(''), `${{ 我哥哥: 'Anh tôi', 我鞋子: 'Giày của tôi' }[got[0]]} ${{ 正在读: 'đang học', 正在吃: 'đang ăn' }[got[1]]} ${{ 博士: 'tiến sĩ', 饺子: 'sủi cảo' }[got[2]]}.`, `${{ 我哥哥: 'My brother', 我鞋子: 'My shoe' }[got[0]]} is ${{ 正在读: 'studying', 正在吃: 'eating' }[got[1]]} ${{ 博士: 'for a doctorate', 饺子: 'dumplings' }[got[2]]}.`, [
       V('Chiếc giày ngồi vào bàn học, mở sách ra. ANH TÔI là 我哥哥.', 'A shoe sits down at a desk and opens a book. MY BROTHER is 我哥哥.'), V('Anh ấy gặm luôn quyển sách. ĐANG HỌC là 正在读.', 'He takes a bite out of the book. STUDYING is 正在读.'), V('Máy cấp cho anh một bát sủi cảo thay bằng. TIẾN SĨ là 博士.', 'The machine awards him a bowl of dumplings. A DOCTORATE is 博士.')], got, ['我哥哥', '正在读', '博士']) },
   { slots: [['大学毕业后', '大雨停了后'], ['他考上了', '他吃掉了'], ['研究生', '大老虎']], want: ['大学毕业后', '他考上了', '研究生'], about: ['毕业', '考', '研究生'], line: lineOf('rv_s77_ask_post'), does: actA,
@@ -117,7 +117,7 @@ const ONE: Record<string, Step> = {
   rv_s77a_intro: room(halves(tell({
     who: 'villager', name: () => MACHINE, line: () => 'rv_s77_welcome', next: 'rv_s77a_teach1', watch: ROOM,
     enter: () => { fresh(); away(); show('ivbot', 0, -3.2, .95); rui(-2.2, -2.6, { r: .3, mood: 'wave' }); prof(2.2, -2.6, { r: -.4 }); place(4.9, .7); },
-    text: () => V('Tiểu Thụy (小瑞) đã tốt nghiệp, giờ đang làm một cỗ máy phân thư. Hôm nay có buổi phỏng vấn. Cô đặt cỗ máy vào ghế người xin việc, thế là nó quay sang tuyển luôn giáo sư: “请坐！我想招聘您！”', 'Rui (小瑞) has graduated and is building a letter-sorting machine. Today is interview day. She puts the machine in the applicant’s chair, and it promptly tries to hire the professor: “请坐！我想招聘您！”'),
+    text: () => V('Tiểu Thụy (小瑞) đã tốt nghiệp, giờ đang làm một cỗ máy phân thư. Hôm nay có buổi phỏng vấn. Cô đặt cỗ máy vào ghế người xin việc, thế là nó quay sang tuyển luôn giáo sư: “请坐！我想招聘您！”', 'Xiaorui (小瑞) has graduated and is building a letter-sorting machine. Today is interview day. She puts the machine in the applicant’s chair, and it promptly tries to hire the professor: “请坐！我想招聘您！”'),
   }))),
   rv_s77a_teach1: room(teach({
     who: 'sandy', next: 'rv_s77a_signs',
@@ -194,7 +194,7 @@ const ONE: Record<string, Step> = {
   }))),
   rv_s77a_say: room(counted(() => { turnA = 0; }, errands(beside(askA), {
     who: 'wukong', words: ['教授', '星期', '上课', '哥哥', '读', '博士', '毕业', '考', '研究生'], whole: true, next: 'rv_s77a_ink2',
-    after: V('Tiểu Thụy gật đầu lia lịa. Giờ viết lại thẻ cho đẹp!', 'Rui nods and nods. Now write the cards out neatly!'), rounds: ASKS_A,
+    after: V('Tiểu Thụy gật đầu lia lịa. Giờ viết lại thẻ cho đẹp!', 'Xiaorui nods and nods. Now write the cards out neatly!'), rounds: ASKS_A,
   }))),
   rv_s77a_ink2: room(mend({
     who: 'tripitaka', words: ['博士', '研究生', '教授', '毕业'], hide: true, next: 'rv_s77a_seats',
@@ -302,7 +302,7 @@ const TWO: Record<string, Step> = {
   rv_s77b_intro: room(halves(tell({
     who: 'villager', name: () => RUI, line: () => 'rv_s77_notice', next: 'rv_s77b_teach1', watch: ROOM,
     enter: () => { fresh(); away(); show('ivbot', -2.6, -3.8, .95); rui(0, -2.6, { r: -.1, mood: 'wave' }); prof(2, -2.6, { r: -.4 }); place(4.9, .7); },
-    text: () => V('Muốn biết máy làm được việc gì, phải đọc xem người ta cần người thế nào. Tiểu Thụy chỉ lên bức tường dán đầy thông báo: “公司在招聘，我们看一看吧。”', 'To find a job for the machine, first see what is asked of people. Rui points at a wall full of notices: “公司在招聘，我们看一看吧。”'),
+    text: () => V('Muốn biết máy làm được việc gì, phải đọc xem người ta cần người thế nào. Tiểu Thụy chỉ lên bức tường dán đầy thông báo: “公司在招聘，我们看一看吧。”', 'To find a job for the machine, first see what is asked of people. Xiaorui points at a wall full of notices: “公司在招聘，我们看一看吧。”'),
   }))),
   rv_s77b_teach1: room(teach({
     who: 'sandy', next: 'rv_s77b_signs',
@@ -317,7 +317,7 @@ const TWO: Record<string, Step> = {
   rv_s77b_signs: room(impostor({
     who: 'sandy', words: ['研究', '专业', '职业', '招聘', '工资', '加班', '细心'], next: 'rv_s77b_hear1',
     say: V('Máy lại dán nhãn lên tường thông báo, mỗi lượt sai một tấm. Tấm nào?', 'The machine has labelled the notice wall, and one label is wrong each time. Which one?'),
-    after: V('Tường thông báo đúng rồi. Giờ nghe Tiểu Thụy đọc!', 'The wall is right. Now hear Rui read it!'),
+    after: V('Tường thông báo đúng rồi. Giờ nghe Tiểu Thụy đọc!', 'The wall is right. Now hear Xiaorui read it!'),
     rounds: [
       { said: V('Đúng! Ô trống chờ người mới là 招聘. Thêm lượt nữa.', 'Right! A place waiting for somebody is 招聘. Once more.'), stands: [
         { hz: '研究', under: thing('ivstudy', .9), no: V('Kính lúp soi dấu hỏi: 研究 đúng rồi.', 'A glass over a question: 研究 is right.'), words: ['研究'] },
@@ -338,7 +338,7 @@ const TWO: Record<string, Step> = {
   })),
   rv_s77b_hear1: room(heard(RUI, hearFour({
     row: FOUR_B, calls: CALLS_B, next: 'rv_s77b_ink1', name: () => RUI, stand: () => {}, label: FIND, button: THIS, next1: MORE,
-    say: V('Tiểu Thụy đọc từng thông báo. Nghe rồi tới đúng hình!', 'Rui reads the notices one by one. Listen, and go to the right picture!'),
+    say: V('Tiểu Thụy đọc từng thông báo. Nghe rồi tới đúng hình!', 'Xiaorui reads the notices one by one. Listen, and go to the right picture!'),
     after: V('Bốn thông báo, bạn nghe ra cả bốn!', 'Four notices, and you heard them all!'),
   }))),
   rv_s77b_ink1: room(mend({
@@ -459,17 +459,17 @@ const doC = acts(() => turnC, ['ivexp', 'ivrole', 'ivfuture']);
 const actC = (_: string[], right: boolean): void => { doC(right); if (right) turnC++; };
 const ASKS_C: Errand[] = [
   { slots: [['她有', '她吃'], ['很多', '很酸'], ['工作经验', '工作包子']], want: ['她有', '很多', '工作经验'], about: ['有', '多', '经验'], line: lineOf('rv_s77_ask_exp'), does: actC,
-    say: V('Viết thư giới thiệu cho Tiểu Thụy. Nói: CÔ ẤY CÓ NHIỀU KINH NGHIỆM LÀM VIỆC.', 'A reference for Rui. Say: SHE HAS PLENTY OF WORK EXPERIENCE.'), said: V('Giáo sư ký tên. Giờ nói về ước mơ.', 'The professor signs. Now for what she hopes.'),
+    say: V('Viết thư giới thiệu cho Tiểu Thụy. Nói: CÔ ẤY CÓ NHIỀU KINH NGHIỆM LÀM VIỆC.', 'A reference for Xiaorui. Say: SHE HAS PLENTY OF WORK EXPERIENCE.'), said: V('Giáo sư ký tên. Giờ nói về ước mơ.', 'The professor signs. Now for what she hopes.'),
     gag: got => told(got.join(''), `${{ 她有: 'Cô ấy có', 她吃: 'Cô ấy ăn' }[got[0]]} ${{ 很多: 'nhiều', 很酸: 'rất chua' }[got[1]]} ${{ 工作经验: 'kinh nghiệm làm việc', 工作包子: 'bánh bao công việc' }[got[2]]}.`, `She ${{ 她有: 'has', 她吃: 'eats' }[got[0]]} ${{ 很多: 'plenty of', 很酸: 'very sour' }[got[1]]} ${{ 工作经验: 'work experience', 工作包子: 'work buns' }[got[2]]}.`, [
       V('Lá thư bị cắn mất một góc. CÓ là 有.', 'A corner of the letter is bitten off. To HAVE is 有.'), V('Cả hội đồng nhăn mặt. NHIỀU là 很多.', 'The whole panel pulls a face. PLENTY is 很多.'), V('Máy in ra một xửng bánh bao đi làm đúng giờ. KINH NGHIỆM là 经验.', 'The machine prints a steamer of buns that arrive at work on time. EXPERIENCE is 经验.')], got, ['她有', '很多', '工作经验']) },
   { slots: [['我以后', '我睡醒以后'], ['想当', '想吃'], ['一名医生', '一个苹果']], want: ['我以后', '想当', '一名医生'], about: ['以后', '当', '医生'], line: lineOf('rv_s77_role'), does: actC,
-    say: V('Tiểu Thụy kể hồi bé. Nói: SAU NÀY TÔI MUỐN LÀM MỘT BÁC SĨ.', 'Rui tells what she thought as a child. Say: LATER ON I WANT TO BE A DOCTOR.'), said: V('Hóa ra hồi bé cô muốn chữa bệnh. Còn sau này?', 'So as a child she wanted to heal people. And later on?'),
+    say: V('Tiểu Thụy kể hồi bé. Nói: SAU NÀY TÔI MUỐN LÀM MỘT BÁC SĨ.', 'Xiaorui tells what she thought as a child. Say: LATER ON I WANT TO BE A DOCTOR.'), said: V('Hóa ra hồi bé cô muốn chữa bệnh. Còn sau này?', 'So as a child she wanted to heal people. And later on?'),
     gag: got => told(got.join(''), `${{ 我以后: 'Sau này tôi', 我睡醒以后: 'Ngủ dậy tôi' }[got[0]]} ${{ 想当: 'muốn làm', 想吃: 'muốn ăn' }[got[1]]} ${{ 一名医生: 'một bác sĩ', 一个苹果: 'một quả táo' }[got[2]]}.`, `${{ 我以后: 'Later on', 我睡醒以后: 'When I wake up' }[got[0]]}, I want to ${{ 想当: 'be', 想吃: 'eat' }[got[1]]} ${{ 一名医生: 'a doctor', 一个苹果: 'an apple' }[got[2]]}.`, [
       V('Cỗ máy đặt báo thức, chờ. SAU NÀY là 以后.', 'The machine sets an alarm and waits. LATER ON is 以后.'), V('Ông bác sĩ sợ quá trèo lên tủ. LÀM (nghề) là 当.', 'The doctor climbs a cupboard in fright. To BE (something) is 当.'), V('Một quả táo đeo ống nghe khám bệnh. BÁC SĨ là 医生.', 'An apple with a stethoscope sees patients. A DOCTOR is 医生.')], got, ['我以后', '想当', '一名医生']) },
   { slots: [['你将来', '你昨天'], ['想做', '想卖'], ['什么工作', '什么饺子']], want: ['你将来', '想做', '什么工作'], about: ['将来', '做', '工作'], line: lineOf('rv_s77_future'), does: actC,
     say: V('Giáo sư nghiêng người hỏi. Nói: SAU NÀY EM MUỐN LÀM VIỆC GÌ?', 'The professor leans in. Say: WHAT WORK DO YOU WANT TO DO LATER ON?'),
     gag: got => told(got.join(''), `${{ 你将来: 'Sau này em', 你昨天: 'Hôm qua em' }[got[0]]} ${{ 想做: 'muốn làm', 想卖: 'muốn bán' }[got[1]]} ${{ 什么工作: 'việc gì', 什么饺子: 'loại sủi cảo gì' }[got[2]]}?`, `What ${{ 什么工作: 'work', 什么饺子: 'dumplings' }[got[2]]} do you want to ${{ 想做: 'do', 想卖: 'sell' }[got[1]]} ${{ 你将来: 'later on', 你昨天: 'yesterday' }[got[0]]}?`, [
-      V('Cỗ máy lật lịch tìm hôm qua. SAU NÀY là 将来.', 'The machine leafs back through the calendar. LATER ON is 将来.'), V('Tiểu Thụy mở sạp ngay giữa phòng. LÀM là 做.', 'Rui opens a stall in the middle of the room. To DO is 做.'), V('Bát Giới xông vào: “Sủi cảo nhân gì cũng được!” CÔNG VIỆC là 工作.', 'Pigsy bursts in: “Any filling will do!” WORK is 工作.')], got, ['你将来', '想做', '什么工作']) },
+      V('Cỗ máy lật lịch tìm hôm qua. SAU NÀY là 将来.', 'The machine leafs back through the calendar. LATER ON is 将来.'), V('Tiểu Thụy mở sạp ngay giữa phòng. LÀM là 做.', 'Xiaorui opens a stall in the middle of the room. To DO is 做.'), V('Bát Giới xông vào: “Sủi cảo nhân gì cũng được!” CÔNG VIỆC là 工作.', 'Pigsy bursts in: “Any filling will do!” WORK is 工作.')], got, ['你将来', '想做', '什么工作']) },
 ];
 
 type Side = 'work' | 'trip' | 'dream' | 'role';
@@ -508,7 +508,7 @@ const THREE: Record<string, Step> = {
   rv_s77c_intro: room(halves(tell({
     who: 'villager', name: () => PROF, line: () => 'rv_s77_ambition', next: 'rv_s77c_teach1', watch: ROOM,
     enter: () => { fresh(); away(); show('ivbot', -2.6, -3.8, .95); rui(-.1, -2.6, { r: .3 }); prof(2, -2.6, { r: -.4, mood: 'wave' }); place(4.9, .7); },
-    text: () => V('Giờ tới lượt chính Tiểu Thụy ngồi vào ghế. Cái gì cô đã làm, cái gì cô còn mơ? Giáo sư hỏi: “你将来想当什么？”', 'Now it is Rui’s own turn in the chair. What has she done, and what is still only a hope? The professor asks: “你将来想当什么？”'),
+    text: () => V('Giờ tới lượt chính Tiểu Thụy ngồi vào ghế. Cái gì cô đã làm, cái gì cô còn mơ? Giáo sư hỏi: “你将来想当什么？”', 'Now it is Xiaorui’s own turn in the chair. What has she done, and what is still only a hope? The professor asks: “你将来想当什么？”'),
   }))),
   rv_s77c_teach1: room(teach({
     who: 'sandy', next: 'rv_s77c_signs',
@@ -521,7 +521,7 @@ const THREE: Record<string, Step> = {
   })),
   rv_s77c_signs: room(impostor({
     who: 'sandy', words: ['经验', '经历', '当', '工资', '加班', '粗心'], next: 'rv_s77c_hear1',
-    say: V('Hồ sơ của Tiểu Thụy bị dán nhầm nhãn. Nhãn nào sai?', 'Rui’s file has a wrong label. Which one?'),
+    say: V('Hồ sơ của Tiểu Thụy bị dán nhầm nhãn. Nhãn nào sai?', 'Xiaorui’s file has a wrong label. Which one?'),
     after: V('Hồ sơ đúng rồi. Giờ nghe nhé!', 'The file is right. Now listen!'),
     rounds: [
       { said: V('Đúng! Áo bác sĩ trong gương là 当. Thêm lượt nữa.', 'Right! A doctor in the mirror is 当. Once more.'), stands: [
@@ -543,7 +543,7 @@ const THREE: Record<string, Step> = {
   })),
   rv_s77c_hear1: room(heard(RUI, hearFour({
     row: FOUR_C, calls: CALLS_C, next: 'rv_s77c_ink1', name: () => RUI, stand: () => {}, label: FIND, button: THIS, next1: MORE,
-    say: V('Tiểu Thụy kể về mình. Nghe rồi tới đúng hình!', 'Rui tells about herself. Listen, and go to the right picture!'),
+    say: V('Tiểu Thụy kể về mình. Nghe rồi tới đúng hình!', 'Xiaorui tells about herself. Listen, and go to the right picture!'),
     after: V('Bạn nghe ra đâu là việc đã làm!', 'You can hear what she has already done!'),
   }))),
   rv_s77c_ink1: room(mend({
@@ -567,7 +567,7 @@ const THREE: Record<string, Step> = {
     after: V('理想 để nhắm tới, 梦想 để mơ, còn 将来 là lúc chúng tới.', 'An 理想 to aim at, a 梦想 to dream of, and 将来 is when they arrive.'),
   })),
   rv_s77c_read: room(readTo({
-    who: 'sandy', name: V('Giấy Tiểu Thụy tự viết', 'What Rui has written'), label: GO, button: HERE, words: ['理想', '梦想', '将来'], row: AHEAD, next: 'rv_s77c_hear2',
+    who: 'sandy', name: V('Giấy Tiểu Thụy tự viết', 'What Xiaorui has written'), label: GO, button: HERE, words: ['理想', '梦想', '将来'], row: AHEAD, next: 'rv_s77c_hear2',
     say: V('Ba tờ giấy viết về sau này. Đọc từng tờ: nó thuộc hình nào?', 'Three notes about later on. Read each one: which picture does it go with?'),
     after: V('Đọc cả tương lai rồi đấy!', 'You have read the future!'),
     notices: [
@@ -578,7 +578,7 @@ const THREE: Record<string, Step> = {
   })),
   rv_s77c_hear2: room(heard(RUI, hearFour({
     row: AHEAD, calls: AHEAD_CALLS, next: 'rv_s77c_say', name: () => RUI, stand: () => {}, label: FIND, button: THIS, next1: MORE,
-    say: V('Tiểu Thụy đọc lại cho bạn nghe. Nghe rồi tới đúng hình!', 'Rui reads them to you. Listen, and go to the right picture!'),
+    say: V('Tiểu Thụy đọc lại cho bạn nghe. Nghe rồi tới đúng hình!', 'Xiaorui reads them to you. Listen, and go to the right picture!'),
     after: V('Nghe là biết đâu là điều còn ở phía trước!', 'You can hear what is still to come!'),
   }))),
   rv_s77c_say: room(counted(() => { turnC = 0; }, errands(beside(askC), {
@@ -618,7 +618,7 @@ const THREE: Record<string, Step> = {
     who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PANEL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s77a_intro') }],
     enter: () => { away(); show('ivbot', -2.6, -3.8, .95); rui(-.1, -2.7, { r: .2, mood: 'cheer' }); prof(1.9, -2.6, { r: -.3, mood: 'cheer' }); place(4.9, .6); tomorrow(...PANEL_C); sfx.win(); later(.6, () => say(lineOf('rv_s77_need'))); },
-    say: V('Giáo sư nhận Tiểu Thụy vào nhóm nghiên cứu, kèm cả cỗ máy. Nhưng muốn sửa máy, cô cần tờ đơn xin địa chỉ đầu tiên của làng. Hôm khác mình đi tìm nhé!', 'The professor takes Rui on, machine and all. But before she can mend the sorter she needs the village’s first application for its address. Another day we’ll go and find it!'),
+    say: V('Giáo sư nhận Tiểu Thụy vào nhóm nghiên cứu, kèm cả cỗ máy. Nhưng muốn sửa máy, cô cần tờ đơn xin địa chỉ đầu tiên của làng. Hôm khác mình đi tìm nhé!', 'The professor takes Xiaorui on, machine and all. But before she can mend the sorter she needs the village’s first application for its address. Another day we’ll go and find it!'),
   }),
 };
 
