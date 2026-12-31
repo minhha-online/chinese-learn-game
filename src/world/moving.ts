@@ -1,7 +1,7 @@
 // The house in the suitcase of Stage 34 (design/stage-34-plan.md): a whole apartment on the hotel floor, wrapped in white paper, and what is carried out of it.
 // The meadow's own code (src/world/picnic.ts) puts all of it out. It borrows its small makers from Stage 27.
 import * as THREE from 'three';
-import { doll, foot, live, pack, sheet, text } from './journey';
+import { doll, foot, live, pack, sheet, text } from './art';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, pill, ring, tube, wire } from './models';
 
 /** lift: somebody carries a box. truck: a van full of furniture. house, room: a house from outside, one room with somebody in it. blocks: a neighbourhood. gate: its gate.

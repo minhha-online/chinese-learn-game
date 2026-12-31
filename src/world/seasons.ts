@@ -1,7 +1,7 @@
 // The revolving garden of Stage 39 (design/stage-39-plan.md): four seasons on one turntable, and whatever the weather machine does to them.
 // The meadow's own code (src/world/picnic.ts) puts all of it out. It borrows its small makers from Stage 27.
 import * as THREE from 'three';
-import { doll, foot, live, pack, sheet, text } from './journey';
+import { doll, foot, live, pack, sheet, text } from './art';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, pill, ring, tube, wire } from './models';
 
 const SEASONS = ['spring', 'summer', 'autumn', 'winter'] as const;

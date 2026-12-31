@@ -1,7 +1,7 @@
 // The carriage of Stage 31 (design/stage-31-plan.md): a folding map above the train window, compass boards, a glass photograph with two faces,
 // and the places of a town. The meadow's own code (src/world/picnic.ts) puts all of it out. It borrows its small makers from Stage 27.
 import * as THREE from 'three';
-import { doll, foot, live, pack, sheet, text } from './journey';
+import { doll, foot, live, pack, sheet, text } from './art';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, ring, tube, wire } from './models';
 
 /** map: an open folding map. ways: a signpost that points everywhere. ahead: somebody who walks on.

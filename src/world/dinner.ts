@@ -1,7 +1,7 @@
 // The dining room of Stage 35 (design/stage-35-plan.md): hungry, thirsty and full guests, what stands on a table, sealed bottles that are told
 // apart only by their labels, a bill, and a speaking tube to the kitchen. The meadow's own code (src/world/picnic.ts) puts all of it out.
 import * as THREE from 'three';
-import { doll, foot, live, pack, sheet, text } from './journey';
+import { doll, foot, live, pack, sheet, text } from './art';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, paintHanzi, pill, ring, tube, wire } from './models';
 
 /** menu, noodles, chop, spoon, plate, bowl, vase, water, drinks, wine, beer, chicken: what each is called. hungry, thirsty, full, nowine: guests, and what they want or push away.
