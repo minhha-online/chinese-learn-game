@@ -45,7 +45,7 @@ export function teach(c: Craft, o: { who: Step['who']; list: Lesson[]; next: str
 }
 
 /** One stand: a sign and what is under it. lies: the sign does not fit; truth: the one that does. no: what an honest one answers. words: what a wrong choice of it mixes up, the sign itself if left out. */
-export interface Stand { hz: string; under: (x: number, z: number) => void; lies?: boolean; truth?: string; no?: Both; words?: string[] }
+export interface Stand { hz: string; under: (x: number, z: number) => void; lies?: boolean; truth?: string; no?: Both; words?: string[]; /** The recorded line of the truth, when that is a sentence. */ said?: string }
 /** Impostor (T5): of three signs, one hangs over the wrong thing. */
 export function impostor(c: Craft, o: { who: Step['who']; words: string[]; rounds: { stands: Stand[]; said: Both }[]; next: string; say: Both; after: Both }): Step {
   let r = 0, order: Stand[] = [], still = false;
@@ -56,8 +56,8 @@ export function impostor(c: Craft, o: { who: Step['who']; words: string[]; round
     if (!s.lies) return { ...at, no: s.no! };
     return { ...at, act: () => {
       if (s.truth) putBoard(i, { hz: s.truth }, X(i), Z - 1, X(i), 9, 1.35); burst(X(i), 3, Z - 1, 30, GOLD);
-      if (r === o.rounds.length - 1) { solved(s.truth ?? s.hz); return; }
-      still = true; nextRound(o.rounds[r].said); if (s.truth) say(s.truth); q.t = -2;
+      if (r === o.rounds.length - 1) { solved(s.said ?? s.truth ?? s.hz); return; }
+      still = true; nextRound(o.rounds[r].said); if (s.truth) say(s.said ?? s.truth); q.t = -2;
       c.later(2, () => { still = false; r++; lay(); start(c, BETWEEN); });
     } };
   };
@@ -138,7 +138,7 @@ export function naming(c: Craft, o: { who: Step['who']; things: Thing[]; only?: 
 
 export interface Spot { x: number; z: number; y?: number; button: Both }
 /** One thing heard: need is the right spot, wrong what each other spot answers, win what happens at the right one. who: which of the folk speaks. */
-export interface Heard { line: string; need: string; say?: Both; wrong: (id: string) => Both; win: () => void; next?: Both; words?: string[]; who?: number }
+export interface Heard { line: string; need: string; say?: Both; wrong: (id: string) => Both; /** What else a wrong spot does. */ miss?: (id: string) => void; win: () => void; next?: Both; words?: string[]; who?: number }
 export interface Listening { who: Step['who']; kind: 'T7' | 'T10'; words: string[]; from: [number, number]; spots: Record<string, Spot>; rounds: () => Heard[]; next: string; say: Both; after: () => Both; watch: Focus; enter?: () => void; /** Where the customers stand. */ folk: readonly (readonly [number, number])[]; /** Puts the customers back between two orders. */ calm?: () => void; /** What happens when a customer has to call again. */ onLate?: () => void;
   /** In the dark, going to a thing for the first time only touches it: it makes its noise. The next time it is chosen. */ touch?: (id: string) => void }
 
@@ -162,7 +162,7 @@ export function byEar(c: Craft, o: Listening): Step {
   const target = ([id, s]: [string, Spot]): Target => {
     const h = list[r], at = { x: s.x, z: s.z, reach: 1.3, y: s.y ?? 2.6, id, words: h.words, button: s.button };
     if (o.touch && !known.has(id)) return { ...at, id: `?${id}`, poor: id !== h.need, button: V('Sờ thử xem', 'Touch it'), act: () => { known.add(id); o.touch!(id); paint(); } };
-    if (id !== h.need) return { ...at, no: h.wrong(id), act: () => { burst(s.x, 1.4, s.z, 16, GREY); q.t = -1.4; } };
+    if (id !== h.need) return { ...at, no: h.wrong(id), act: () => { h.miss?.(id); burst(s.x, 1.4, s.z, 16, GREY); q.t = -1.4; } };
     return { ...at, act: () => {
       h.win(); burst(s.x, 1.4, s.z, 26, GOLD);
       if (r === list.length - 1) { solved(); return; }

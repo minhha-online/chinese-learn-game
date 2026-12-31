@@ -21,6 +21,8 @@ import { ROOM, hears, shine, thing } from './shop';
 /** The new words of the three chapters (20 HSK 3 entries). */
 export const CROSS_A = ['街', '马路', '路口', '路边', '红绿灯', '辆', '汽车'];
 export const CROSS_B = ['司机', '自行车', '骑', '安全', '小心', '注意', '经过'];
+/** 过 as guò, to cross: an entry of its own, as 过 alone is the light one behind a verb. */
+const CROSS = '过:hsk2_0047';
 export const CROSS_C = ['米', '段', '先', '然后', '遇到', '离开'];
 
 const DRIVER = V('Bác tài xế', 'The driver'), CYCLIST = V('Cô đạp xe', 'The cyclist'), SOMEBODY = V('Giọng sau ống kính', 'A voice behind the lens'), BOX = V('Loa trạm tín hiệu', 'The signal box');
@@ -169,13 +171,13 @@ const ONE: Record<string, Step> = {
   })),
   l3s32a_count: counting(),
   l3s32a_say: bossing({
-    words: ['请', '路边', '等', '我们', '过', '马路', '那', '辆', '车', '我'], next: 'l3s32a_ink2', after: V('Bác tài mừng rỡ bấm còi: “Đúng xe của tôi đấy!”', 'The driver honks for joy: “Yes, that one is mine!”'),
+    words: ['请', '路边', '等', '我们', CROSS, '马路', '那', '辆', '车', '我'], next: 'l3s32a_ink2', after: V('Bác tài mừng rỡ bấm còi: “Đúng xe của tôi đấy!”', 'The driver honks for joy: “Yes, that one is mine!”'),
     who: t => t ? driver(-3.5, .2, { r: .4, mood: t === 2 ? 'wave' : '' }) : cyclist(-3.5, .2, { r: .4 }), win: ['zcside', 'zcroad', 'zcmine'], slip: ['zcdanger', 'zcstreet', 'zcbus'],
     asks: [
       { slots: [['请', '别'], ['在路边', '在马路上'], ['等', '睡觉']], want: ['请', '在路边', '等'], about: ['请', '路边', '等'], line: lineOf('l3s32_side'), say: V('Cô đạp xe đứng giữa lòng đường. Nói: XIN ĐỢI Ở LỀ ĐƯỜNG!', 'The cyclist stands in the middle of the road. Say: PLEASE WAIT AT THE ROADSIDE!'), said: V('Cô dắt xe lên lề. An toàn rồi! Giờ báo cho bác tài.', 'She wheels her bike to the side. Safe! Now tell the driver.'),
         gag: gag(['请', '在路边', '等'], x => V(`${x[0] === '请' ? 'Xin' : 'Đừng'} ${x[2] === '等' ? 'đợi' : 'ngủ'} ${x[1] === '在路边' ? 'ở lề đường' : 'giữa lòng đường'}.`, `${x[0] === '请' ? 'Please' : 'Don’t'} ${x[2] === '等' ? 'wait' : 'sleep'} ${x[1] === '在路边' ? 'at the roadside' : 'in the road'}.`), [
           V('Cô nghe lời, quay xe chạy mất. Nhờ ai thì dùng 请!', 'She does as she is told, and is off again. To ask nicely, use 请!'), V('Bát Giới trải chiếu giữa đường, xe bấm còi inh ỏi! LỀ ĐƯỜNG là 路边.', 'Pigsy unrolls a mat in the road, and every car honks! The ROADSIDE is 路边.'), V('Bát Giới ngáy o o bên cột đèn. ĐỢI là 等.', 'Pigsy snores beside the lamp post. To WAIT is 等.')]) },
-      { slots: [['猫', '我们'], ['要吃', '要过'], ['马路', '门口']], want: ['我们', '要过', '马路'], about: ['我们', '过', '马路'], line: lineOf('l3s32_cross'), say: V('Bác tài hạ cửa kính. Nói: CHÚNG TÔI MUỐN QUA ĐƯỜNG!', 'The driver rolls down the window. Say: WE WANT TO CROSS THE ROAD!'), said: V('Bác tài gật đầu và phanh lại. Giờ thử nói giúp bác một câu!', 'The driver nods, and stops. Now say something for them!'),
+      { slots: [['猫', '我们'], ['要吃', '要过'], ['马路', '门口']], want: ['我们', '要过', '马路'], about: ['我们', CROSS, '马路'], line: lineOf('l3s32_cross'), say: V('Bác tài hạ cửa kính. Nói: CHÚNG TÔI MUỐN QUA ĐƯỜNG!', 'The driver rolls down the window. Say: WE WANT TO CROSS THE ROAD!'), said: V('Bác tài gật đầu và phanh lại. Giờ thử nói giúp bác một câu!', 'The driver nods, and stops. Now say something for them!'),
         gag: gag(['我们', '要过', '马路'], x => V(`${x[0] === '猫' ? 'Mèo' : 'Chúng tôi'} muốn ${x[1] === '要吃' ? 'ăn' : 'qua'} ${x[2] === '马路' ? 'đường' : 'cửa'}.`, `${x[0] === '猫' ? 'The cat wants' : 'We want'} to ${x[1] === '要吃' ? 'eat' : 'cross'} the ${x[2] === '马路' ? 'road' : 'doorway'}.`), [
           V('Con mèo ung dung đi qua, còn cả nhóm đứng lại. CHÚNG TÔI là 我们.', 'The cat strolls across, and all of you are left behind. WE is 我们.'), V('Bát Giới gặm thử vạch sơn trắng: nhạt quá! QUA là 过.', 'Pigsy nibbles a white stripe: no taste at all! To CROSS is 过.'), V('Cả nhóm bước qua cửa tiệm rồi lại bước ra. ĐƯỜNG là 马路.', 'You all walk into a shop, and out again. The ROAD is 马路.')]) },
       { slots: [['那辆', '那本'], ['猫', '车'], ['是我的', '是谁的']], want: ['那辆', '车', '是我的'], about: ['辆', '车', '我'], line: lineOf('l3s32_mine'), say: V('Bác tài chỉ chiếc xe vàng. Nói thay bác: CHIẾC XE KIA LÀ CỦA TÔI!', 'The driver points at the yellow car. Say it for them: THAT CAR IS MINE!'),
@@ -455,7 +457,7 @@ const THREE: Record<string, Step> = {
   })),
   l3s32c_order: following(),
   l3s32c_say: bossing({
-    words: ['你', '先', '走', '看', '红绿灯', '然后', '过', '马路', '我', '遇到', '司机'], next: 'l3s32c_ink2', after: V('Bác tài bắt tay cô đạp xe. Ba ngày vẫy tay, giờ mới được gặp!', 'The driver shakes the cyclist’s hand. Three days of waving, and now they meet at last!'),
+    words: ['你', '先', '走', '看', '红绿灯', '然后', CROSS, '马路', '我', '遇到', '司机'], next: 'l3s32c_ink2', after: V('Bác tài bắt tay cô đạp xe. Ba ngày vẫy tay, giờ mới được gặp!', 'The driver shakes the cyclist’s hand. Three days of waving, and now they meet at last!'),
     who: t => { if (t === 2) driver(-3.5, .2, { r: .4, mood: 'wave' }); else cyclist(-3.5, .2, { r: .4 }); }, win: ['zcfirst', 'zclights', 'zcmeet'], slip: ['zcbus', 'zcdanger', 'zcleave'],
     asks: [
       { slots: [['我', '你'], ['先', '不'], ['走', '吃']], want: ['你', '先', '走'], about: ['你', '先', '走'], line: lineOf('l3s32_first'), say: V('Cô đạp xe chờ bạn, bạn chờ cô. Mời cô: BẠN ĐI TRƯỚC ĐI!', 'The cyclist waits for you, and you wait for her. Say: YOU GO FIRST!'), said: V('Cô gật đầu cảm ơn. Nhưng khoan, dặn cô đã!', 'She nods her thanks. But wait, one more piece of advice!'),

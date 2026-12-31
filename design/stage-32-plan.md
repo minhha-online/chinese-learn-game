@@ -107,6 +107,6 @@ The driver hands over a hotel key. Its tag shows a small picture of the cyclist 
 - **32C, order:** 先… 然后…, the same places in the opposite order between rounds. A slip, also a late one, begins the round again, so crossing before looking is never right. Then the strip: exactly 20 metres out of rolls of 5 and 10, the lights, and only then across. Walking too early turns the lights red again.
 - 还有二十米 is measured from the last stripe. The strip is laid in whole rolls, so 5 + 10 + 5 and 10 + 10 are both right.
 - The voice tool read 很长 as zhǎng, to grow; it now says cháng, and the 过 of 过马路 keeps its tone.
-- **To connect:** let `l3s31c_end` lead on to `l3s32a_intro`, and add the way to `tests/integration/story.spec.ts`. The outgoing link from `l3s32c_end` is Stage 33's.
+- Connected after Stage 31 (`l3s31c_end -> l3s32a_intro`). 过 in 过马路 is `过:hsk2_0047`, *guò*. The outgoing link from `l3s32c_end` is Stage 33's.
 - The reading and listening steps have small local copies of helpers that Stages 27 and 29 export on their branches (`one`, `told`, `readTo`, `hearFour`). Once those are on `main`, import them from there.
 - **Not checked by a person:** the voice, the Vietnamese and 20 Hán Việt readings, a real phone.

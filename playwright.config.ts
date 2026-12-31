@@ -33,13 +33,19 @@ export default defineConfig({
   // Every test has its own page and its own storage, so tests of one file may run side by side too.
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
+  // Two tests at once on GitHub's 4 cores. Four at once looked faster on another computer, but there 25 tests ran out of time (run 52793158770).
+  workers: process.env.CI ? 2 : undefined,
+  // share.ts prints nothing: it gives each machine of Test game an even part. --reporter would leave it out, --add-reporter keeps it.
+  reporter: [[process.env.CI ? 'dot' : 'list'], ['./tests/integration/share.ts']],
   use: {
     viewport: { width: 1280, height: 720 },
     launchOptions: {
       executablePath: checkBrowser(),
       // WebGL in software (SwiftShader), the same flags page-shot.sh --software
       // passes, so a check draws the same with a GPU or none. For checks only.
-      args: ['--use-gl=angle', '--use-angle=swiftshader-webgl', '--enable-unsafe-swiftshader'],
+      args: ['--use-gl=angle', '--use-angle=swiftshader-webgl', '--enable-unsafe-swiftshader',
+        // No waiting for the next sixtieth of a second: every move of the pointer waited for one, most of the time a check takes to write a character.
+        '--disable-gpu-vsync', '--disable-frame-rate-limit'],
     },
   },
 });
