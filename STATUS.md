@@ -46,7 +46,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 77, An interview with a machine | doing | Claude, 2026-12-31 | On branch `claude/project-thread-18ntwe` ([plan](design/stage-77-plan.md)). Being built there; connects after Stage 76 |
 | Stage 78, The form with no second line | doing | Claude, 2026-12-31 | On branch `claude/project-thread-hukmea` ([plan](design/stage-78-plan.md)). Being built there; connects after Stage 77 |
 | Stage 79, A story with two authors | doing | Claude, 2026-12-31 | On branch `claude/project-thread-mbfwg8` ([plan](design/stage-79-plan.md)). Being built there; connects after Stage 78 |
-| Stage 80, A score across the river | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fzcy2g` ([plan](design/stage-80-plan.md)). Being built there; connects after Stage 79 |
+| Stage 80, A score across the river | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fzcy2g-stage-80` ([plan](design/stage-80-plan.md)). Being built there; connects after Stage 79 |
 
 ## Stages
 
