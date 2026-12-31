@@ -5,18 +5,22 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
+import { fresh, poof } from '../play/feedback';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, solved, to, type Focus, type Step, type Target } from '../play/play';
+import { child, put, shine, show, thing } from '../play/props';
+import { both, halves } from '../play/text';
+import { ROOM } from '../play/views';
 import type { Pupil } from '../world/classphoto';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
-import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { at, beside, child, readable } from './lost';
+import { craft, gaps, impostor, lies, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { both, halves } from './school';
-import { ROOM, hears, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears } from './shop';
 
 /** The new words of the three chapters. */
 export const FIRST_DAY = ['班', '高中', '教室', '开学', '教', '本子', '笔', '书包'], TEST = ['词', '懂', '意思', '考', '考试', '题'], ROLL = ['错', '画', '名', '姓', '姓名', '介绍'];
@@ -415,7 +419,7 @@ const THREE: Record<string, Step> = {
     enter: () => { an(-2.6, -3.6, { r: .15, mood: 'cheer' }); teacher(2.6, -3.7, { r: -.15, mood: 'cheer' }); child(-1.3, -3.3, { mood: 'cheer' }); it(1.3, -3.3, { mood: 'cheer' }); put('mei', 0, -3.9, { mood: 'cheer' }); place(5.4, .8); later(.9, () => { sfx.win(); burst(0, 3, -3.4, 90, [0xffffff, 0xfff1cf], 8); }); },
     text: () => V('Lùi lại! Lùi nữa! Lùi tới tận hàng rào... Lần này chiếc xe vừa khít trong ảnh. Nó nín thở, bật cả hai đèn pha. Tách!', 'Step back! Further! All the way to the fence... This time the bus fits into the picture. It holds its breath, and turns on both headlights. Click!'),
   })), 3),
-  yc_end: day({ who: 'wukong', read: true, apart: true, watch: () => FRONT, card: () => wonCard(ROLL, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ya_intro') }],
+  yc_end: day({ who: 'wukong', read: true, apart: true, next: 'xa_intro', watch: () => FRONT, card: () => wonCard(ROLL, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ya_intro') }],
     enter: () => { show('clsafter', 0, -4.2, 1.1); an(-2.65, -2.9, { r: .4, mood: 'cheer' }); it(2.65, -2.8, { r: -.4, mood: 'cheer' }); place(4.9, .6); tomorrow(...ROLL); sfx.win(); later(.6, () => say(lineOf('cp_our_friend'))); },
     say: V('Tấm ảnh dán trên ghế lái, dòng chú thích còn để trống. Mặt sau là ảnh vạch đích: chiếc xe chợt nhớ mình từng THẮNG một cuộc đua, và rồ máy ra sân!', 'The photograph goes up above the driver’s seat, its caption still blank. On the back is a finish line: the bus remembers that it once WON a race, and roars off to the field!') }, 3),
 };

@@ -92,7 +92,7 @@ const rollStep = (): Step => tryOut({
   lay: () => {
     NAMES.forEach((n, i) => { const x = -4.5 + i * 3; show(BOARDS[n], x, -3, 1); if (i < here) show(BEASTS[n], x, -1.9, .62); else show(BEASTS[n], WAIT[n], .7, .8); });
     if (here < 3) { show('pknext', -4.5 + here * 3, -3, 1); show('pknopen', 4.5, -3, 1); } else show('pkpigframe', 4.5, -2.8, 1);
-    keeper(-3, -3.6, { r: .2, mood: here === 3 ? 'cheer' : 'wave' }); panda(3, -3.6, { r: -.2 });
+    keeper(-4.6, 1, { r: .5, mood: here === 3 ? 'cheer' : 'wave' }); panda(4.6, 1, { r: -.5 });
   },
   trials: [
     calls('horse', V('Dẫn con ngựa đi', 'Lead the horse'), V('Con ngựa hí vang, không chịu đứng: đó không phải tên nó.', 'The horse neighs and will not stay: that is not its name.')),
@@ -280,8 +280,8 @@ const pathStep = (): Step => tryOut({
   after: V('它在树下! Cái bóng nhỏ ôm chặt thân cây, cố trèo lên.', '它在树下! The small shadow hugs the trunk, and tries to climb it.'),
   start: () => { fork = 0; astray = false; }, from: -1.5,
   lay: () => {
-    show(astray ? 'pkframe' : SHADES[FORKS[fork]], 0, -2.7, 1.15); show('pkstree', -2.9, .7, .78); show('pkslawn', 0, 1, .72); show('pksgarden', 2.9, .7, .78);
-    keeper(-3.8, -2.6, { r: .4, mood: astray ? 'sad' : 'wave' }); panda(3.8, -2.6, { r: -.4 });
+    show(astray ? 'pkframe' : SHADES[FORKS[fork]], 0, -2.7, 1.15); show('pkstree', -2.6, .7, .78); show('pkslawn', 0, 1, .72); show('pksgarden', 2.6, .7, .78);
+    keeper(-4.5, -1.2, { r: .5, mood: astray ? 'sad' : 'wave' }); panda(4.5, -1.2, { r: -.5 });
   },
   trials: [
     way('tree', -2.9, V('Theo biển 树下', 'Take the sign 树下')), way('lawn', 0, V('Theo biển 草地', 'Take the sign 草地')), way('garden', 2.9, V('Theo biển 花园', 'Take the sign 花园')),
@@ -602,7 +602,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Hai bức ảnh chụp cùng một con gấu trúc, cách nhau nhiều năm. Hai cái bóng giờ cử động vào hai ngày khác nhau. Người trông thú đưa bạn một tờ lịch: cả bốn mùa đều in vào đúng một ngày!', 'These are two pictures of the same panda, taken years apart. Now each shadow moves on a date of its own. The keeper hands you a calendar: all four seasons are printed on one single day!'),
   }))),
   l3s38c_end: park({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PANDA_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s39a_intro', watch: () => ROOM, card: () => wonCard(PANDA_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s38a_intro') }],
     enter: () => { show('pkprints', -3, -3.9, 1.05); panda(-.4, -2.7, { r: -.1, mood: 'cheer' }); keeper(1.9, -2.6, { r: -.4, mood: 'wave' }); place(4.9, .7); tomorrow(...PANDA_C); sfx.win(); later(.6, () => say(lineOf('l3s38_grew'))); },
     say: V('Hai dấu chân đã có ngày tháng. Nhưng làm sao xuân, hạ, thu, đông lại rơi vào cùng một ngày? Mai mình đi xem nhé!', 'Both paw prints have their dates. But how can spring, summer, autumn and winter fall on one and the same day? To be continued!'),

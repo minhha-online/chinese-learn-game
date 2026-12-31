@@ -19,6 +19,20 @@ No job belongs to one AI. Take any unclaimed work in `STATUS.md`, and write your
 
 `CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude Code's workflow. Other AIs can ignore its tooling, but read the plan and design notes for the work they claim.
 
+## Find what to read
+
+[docs/stages.md](docs/stages.md) lists the files of every stage by number. Read `STATUS.md`, claim, then open only what the change needs:
+
+| Change | Read |
+|---|---|
+| A puzzle or an answer | The stage's row, its logic and its browser test |
+| Something said | Also its dialogue file; find the line's key in the logic. The key names the voice clip too |
+| A prop or the scenery | Also its world file |
+| The way from one stage to the next, or a save | `tests/integration/story.spec.ts`, `tests/integration/old_saves.spec.ts` and `src/stages/picnic.ts` |
+| A new stage | Its plan in `design/`, and the newest stage as an example |
+
+Leave `prototypes/`, `research/`, `production/`, `studio-tests/`, `docs/engine-reference/` and `.claude/` out, unless the work is about them.
+
 ## One connected story
 
 The person's rule, for every AI:
@@ -39,7 +53,7 @@ Build side by side, connect one at a time. The issue [Handover board](https://gi
 1. **Claim** the stage: make your branch, then `node tools/handover/handover.mjs claim next <your name>` (or a stage's number for `next`). It changes `STATUS.md` on `main` for you, and two chats cannot get the same stage.
 2. **Build and test** on that branch, and push the branch so the work is not lost. Change files that other stages share (such as `src/main.ts`, `data/stages/stages.json`, `src/play/cards.ts`) as little as possible.
 3. **Wait your turn:** write "Waiting its turn" in your row, and connect only when `node tools/handover/handover.mjs turn <stage>` says yes: the stage before yours is on `main` and the newest finished **Test game** there passes. `wait <stage>` asks again by itself until it is your turn. If it names a clash, the later stage renames. While you wait, change nothing on `main` for this stage except its `STATUS.md` row.
-4. **Connect:** run `node tools/handover/handover.mjs connect <stage> <your name>` first. It marks the row on `main`, so that nobody else connects the same stage; if it refuses, stop. A scheduled Claude session of the person's connects a stage whose turn has come and whose branch has been quiet for an hour. Then pull `main` into your branch, link your stage after the last one, run the tests listed above and the story test, then push to `main`.
+4. **Connect:** run `node tools/handover/handover.mjs connect <stage> <your name>` first. It marks the row on `main`, so that nobody else connects the same stage; if it refuses, stop. A scheduled Claude session of the person's connects a stage whose turn has come and whose branch has been quiet for an hour. Then pull `main` into your branch, link your stage after the last one, run `npm run index:stages` (it adds your stage to `docs/stages.md`; read the record it writes) and `npm run check:stages`, run the tests listed above and the story test, then push to `main`.
 5. **Stay** until **Test game** passes with your stage in it. If it fails, fix it; the next stage waits.
 
 On one computer, give each AI its own copy of the project folder, so they don't overwrite each other's work.

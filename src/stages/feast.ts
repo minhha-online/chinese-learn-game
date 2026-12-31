@@ -12,13 +12,21 @@ import { order as errands } from '../play/order';
 import { V, g, me, q, type Step } from '../play/play';
 import { SEAT, clearCloth, guests, spread, type Food, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { CLOTH, begin, fit, later, near, onMeadow, party, place, put, seated, serve, speech, tell, tomorrow, type Item, type Wish } from './picnic';
+import { begin, fit, later, onMeadow, party, place, seated, serve, speech, tell, tomorrow, type Item, type Wish } from './picnic';
+import { put, show } from '../play/props';
+import { CLOTH, near } from '../play/views';
+import { fresh, poof } from '../play/feedback';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { fresh, poof };
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { show };
 
 /** The new words of the two chapters. */
 export const MEAL = ['饭', '米饭', '面包', '面条儿', '饺子', '菜', '做', '做饭'], SHARE = ['多', '少', '一点儿', '一些', '些', '坐', '都'];
-const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
+const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
 
-export const show = (k: Thing, x: number, z: number, size = 1): void => { spread.set(k, { x, z, size }); };
 export const craft: Craft = { later, settle: clearCloth, place, host: () => put('pigsy', -1.2, .1, { r: .3 }) };
 export const teach = shared.teach.bind(null, craft), impostor = shared.impostor.bind(null, craft), guess = shared.guess.bind(null, craft), lies = shared.lies.bind(null, craft), order = errands.bind(null, craft);
 const thing = (k: Thing) => (x: number, z: number): void => show(k, x, z);
@@ -76,7 +84,6 @@ const wantsSome = (): Wish => {
 };
 
 // ---- Pigsy does as he is told --------------------------------------------------------------------------------------------
-export const poof = (good: boolean, at = 0): void => { burst(at, 1.5, .2, 44, good ? GOLD : GREY, 6); if (good) sfx.bite(); else sfx.thud(); };
 const PLATE: Record<string, Food> = { 饺子: 'dumplings', 菜: 'dish', 面条儿: 'noodles' }, FOOD_IS: Record<string, Both> = { 饺子: V('sủi cảo', 'dumplings'), 菜: V('món rau', 'greens'), 面条儿: V('mì', 'noodles') };
 const cook = ([verb, what]: string[], right: boolean): void => {
   clearCloth(); const makes = verb === '做';
@@ -108,7 +115,6 @@ const invite = (got: string[], right: boolean): void => {
 const inviteGag = ([first, verb]: string[]): Both => first === '不要' ? V(`不要${verb}: đừng ${verb === '坐' ? 'ngồi' : 'ăn'}! Đứa trẻ cúi đầu, lùi lại một bước. Mau mời lại đi!`, `不要${verb}: do not ${verb === '坐' ? 'sit' : 'eat'}! The child looks down and takes a step back. Quick, ask again!`)
   : V('请吃: mời ăn. Đứa trẻ đỡ lấy bát, nhưng vẫn đứng đó mà ăn. Phải mời NGỒI cơ!', '请吃: please eat. The child takes the bowl, but eats it standing up. Invite them to SIT!');
 
-export const fresh = (): void => { Object.assign(g, { won: [], clean: 0, asked: 0 }); };
 const crowdIn = (): void => { party({ mood: 'wave' }); put('ma', -.9, -4.7, { r: .1, mood: 'wave' }); put('ba', .9, -4.7, { r: -.1, mood: 'wave' }); };
 const RICE_OK = V('Hạt cơm trắng tinh: 米饭 đúng rồi.', 'White grains of rice: 米饭 is right.'), BREAD_OK = V('Bóp nhẹ một cái: mềm và thơm. 面包 là bánh mì, đúng rồi.', 'A gentle squeeze: soft and warm. 面包 is bread, that is right.'), NOODLE_OK = V('Sợi nào cũng dài: 条 là sợi dài. 面条儿 đúng rồi.', 'Every one of them is long: 条 is a long strip. 面条儿 is right.');
 const FEW_OK = V('Có mỗi hai cái: ít thật. 少 đúng rồi.', 'Only two of them: few indeed. 少 is right.'), MANY_OK = V('Đếm mãi không hết: nhiều thật. 多 đúng rồi.', 'You lose count: many indeed. 多 is right.');

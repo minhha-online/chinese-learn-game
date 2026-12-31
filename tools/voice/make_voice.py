@@ -69,40 +69,62 @@ class Speaker:
         self.g2p = zh.ZHG2P(version="1.1")
         self.voice = Kokoro(str(home / "kokoro-v1.1-zh.onnx"), str(home / "voices-v1.1-zh.bin"))
 
-    def sounds(self, text, light=False, tone=None):
-        """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò. tone: the written one, where two words share a character."""
-        if text.rstrip("。") == "长" and tone in (2, 3):  # cháng is long, zhǎng is to grow
-            return {2: "ㄔㄤ2", 3: "ㄓㄤ3"}[tone]
-        # A second syllable that the word list writes in full, and the tool makes light.
-        for word, short, full in (("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")):
-            if word in text:
-                return self.g2p(text)[0].replace(short, full)
+    def read(self, text):
+        """The tool's own reading. 得 behind 我 or 我们 is děi, must, 照片 ends in piàn, and 过马路 begins with guò. 草地 ends on a full fourth tone."""
+        out = self.g2p(text)[0]
+        if "还书" in text:
+            out = out.replace("ㄏㄞ2/ㄕㄨ1", "ㄏ万2ㄕㄨ1")
+        if "我得" in text or "我们得" in text:
+            out = out.replace("我3/ㄉㄜ5/", "我3/ㄉㄟ3/").replace("ㄇㄣ5/ㄉㄜ5/", "ㄇㄣ5/ㄉㄟ3/")
+        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
+
+    def sounds(self, text, light=False, key=""):
+        """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò."""
         if light:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
+        if key == "hsk3_0087":  # 得 as děi, must
+            return "ㄉㄟ3"
+        if key == "hsk3_0174":  # 还 as huán, to give back
+            return "ㄏ万2"
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
         # second syllable, like 晚上; the tool gives only 晚上 one. The 一 of a number that is read out, as in 零一分 and 五月一号, keeps its first tone.
-        # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice.
-        # 过 behind a verb, have done before, is light: 去过, 坐过. In 时间过得很快 it is the verb, guò.
+        # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice, and so is the 是 of 还是.
         if text.rstrip("。") == "只":
             return "ㄓ十1"
+        # 过 behind a verb, have done before, is light: 去过, 坐过. In 时间过得很快 it is the verb, guò.
+        # 长 is read zhǎng, to grow, wherever the tool sees it alone. Where it can only be cháng, long, it is given 常, which sounds just the same.
+        text = re.sub("^长(?=。?$)|(?<=[很太不])长|(?<=有点儿)长|(?<![校队家市班部院])长(?=的)", "常", text)
         # 教 alone and after 她 is the verb jiāo here, not the jiào of 教室; 一班 is the name of a class, so its 一 keeps the first tone; 画画 is a verb with
         # its object, both falling; 介绍 keeps the tone the word list writes.
+        # 地 alone is the ground, dì, of HSK 3; the light de of HSK 2 is never said alone. 脏 is zāng, dirty, not the zàng of 心脏; 扫地 ends on a full dì.
+        if text.rstrip("。") == "地":
+            return "ㄉㄧ4"
+        # 得 alone is dé, to win, of HSK 3, and so it is before 了第一 and 第一; the light de of HSK 2 is never said alone.
+        if text.rstrip("。") == "得":
+            return "ㄉㄜ2"
+        if "得了第一" in text or "得第一" in text:
+            return self.g2p(text)[0].replace("ㄉㄜ5/ㄌㄜ5/ㄉㄧ4", "ㄉㄜ2/ㄌㄜ5/ㄉㄧ4").replace("ㄉㄜ5/ㄉㄧ4", "ㄉㄜ2/ㄉㄧ4")
+        if "脏" in text or "扫地" in text:
+            return self.read(text).replace("ㄅㄨ2ㄗㄤ4", "ㄅㄨ4ㄗㄤ1").replace("ㄗㄤ4", "ㄗㄤ1").replace("ㄙㄠ3ㄉㄧ5", "ㄙㄠ3ㄉㄧ4")
         if text.rstrip("。") == "教":
             return "ㄐ要1"
         if "一班" in text:
-            return self.g2p(text)[0].replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
+            return self.read(text).replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
         if any(w in text for w in ("她教", "画画", "介绍")):
-            return self.g2p(text)[0].replace("ㄊㄚ1/ㄐ要4", "ㄊㄚ1/ㄐ要1").replace("ㄏ穵4ㄏ穵5", "ㄏ穵4ㄏ穵4").replace("ㄐㄝ4ㄕㄠ5", "ㄐㄝ4ㄕㄠ4")
-        return self.g2p(text)[0].replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄗ我4ㄍ我4", "ㄗ我4ㄍ我5").replace("ㄐ言1/ㄍ我5/ㄉㄜ5", "ㄐ言1/ㄍ我4/ㄉㄜ5")
+            return self.read(text).replace("ㄊㄚ1/ㄐ要4", "ㄊㄚ1/ㄐ要1").replace("ㄏ穵4ㄏ穵5", "ㄏ穵4ㄏ穵4").replace("ㄐㄝ4ㄕㄠ5", "ㄐㄝ4ㄕㄠ4")
+        # 长 after 很, 不 and 又 is long, cháng, and 只 after 这, 那 and 两 counts an animal, zhī; the dictionary reads both as the other word.
+        if any(w in text for w in ("很长", "不长", "又长", "这只", "那只", "两只")):
+            return self.read(text).replace("ㄏㄣ2ㄓㄤ3", "ㄏㄣ3ㄔㄤ2").replace("ㄅㄨ4ㄓㄤ3ㄝ3", "ㄅㄨ4ㄔㄤ2ㄝ3").replace("又4/ㄓㄤ3", "又4/ㄔㄤ2").replace("ㄓㄜ4/ㄓ十3", "ㄓㄜ4/ㄓ十1").replace("ㄌ阳2ㄓ十3", "ㄌ阳3ㄓ十1").replace("ㄋㄚ4/ㄓ十3", "ㄋㄚ4/ㄓ十1")
+        return self.read(text).replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5").replace("ㄏㄞ2ㄕ十4", "ㄏㄞ2ㄕ十5").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄗ我4ㄍ我4", "ㄗ我4ㄍ我5").replace("ㄐ言1/ㄍ我5/ㄉㄜ5", "ㄐ言1/ㄍ我4/ㄉㄜ5")
 
-    def say(self, text, tone=None):
+    def say(self, text, tone=None, key=""):
         """The samples of one text. tone: the written tone of a one-syllable word, to pick the clearest take; 0 for a light one."""
         import numpy as np
         from pitch import RATE as LOW, fits, pitch
         body = text.rstrip("。！？!?.")
         if len(body) > SHORT:
-            return self.voice.create(self.sounds(text), voice=VOICE, speed=SPEED, is_phonemes=True)[0]
-        one = self.sounds(body, tone == 0, tone).rstrip(".")
+            return self.voice.create(self.sounds(text, key=key), voice=VOICE, speed=SPEED, is_phonemes=True)[0]
+        one = self.sounds(body, tone == 0, key).rstrip(".")
         if tone == 0 and body in AFTER:
             pair = self.sounds(AFTER[body]).rstrip(".") + one
             x, _, times = self.voice.create_timed(", ".join([pair] * 3) + ".", voice=VOICE, speed=SPEED * .8, is_phonemes=True)
@@ -131,7 +153,7 @@ def make(speaker, key, text, tone=None):
     import soundfile
     with tempfile.TemporaryDirectory() as tmp:
         raw = f"{tmp}/raw.wav"
-        soundfile.write(raw, speaker.say(text, tone), RATE)
+        soundfile.write(raw, speaker.say(text, tone, key), RATE)
         for name, extra in ((key, ""), (key + "_slow", f",atempo={SLOW}")):
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-map_metadata", "-1", "-af", CLEAN + extra,
                             "-ac", "1", "-ar", str(RATE), "-b:a", "40k", str(OUT / f"{name}.mp3")], check=True)
@@ -158,7 +180,7 @@ def main(args):
             failed += 1
             print(f"FAILED\t{key}\t{text}\t{e}")
         if key in written:  # a character with two readings must be said as the list writes it
-            said = re.sub(r"[^1-4]", "", speaker.sounds(text, not tones(written[key]["pinyin"]), int(tones(written[key]["pinyin"]) or 0) if len(written[key]["hanzi"]) == 1 else None))
+            said = re.sub(r"[^1-4]", "", speaker.sounds(text, not tones(written[key]["pinyin"]), key))
             if said != tones(written[key]["pinyin"]):
                 print(f"READING\t{key}\t{text}\twritten {written[key]['pinyin']}\tsaid with tones {said}")
     print(f"made {len(jobs) - failed} of {len(jobs)} clips in {time.time() - start:.0f} s")

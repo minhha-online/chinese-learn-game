@@ -6,14 +6,17 @@ import type { Both } from '../game/types';
 import { PARTS, pictureCard, wonCard } from '../play/cards';
 import { YARD, type Craft, type Stand } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { fresh, poof } from '../play/feedback';
 import { forge } from '../play/forge';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, save, solved, store, to, type Focus, type Step, type Target } from '../play/play';
+import { put, show } from '../play/props';
+import { CLOTH, near } from '../play/views';
 import { SEAT, clearCloth, guests, spread, type Lamp } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
-import { askerName, craft, everybody, fresh, gaps, guess, impostor, lies, no, poof, show, teach, wish } from './feast';
-import { CLOTH, PAD, ROW, fit, hour, later, near, onMeadow, party, place, put, rise, serve, speech, tell, tomorrow, type Wish } from './picnic';
+import { askerName, craft, everybody, gaps, guess, impostor, lies, no, teach, wish } from './feast';
+import { PAD, ROW, fit, hour, later, onMeadow, party, place, rise, serve, speech, tell, tomorrow, type Wish } from './picnic';
 
 /** The new words of the three chapters. */
 export const CALL = ['叫', '名字', '孩子', '小朋友', '朋友', '的'], ALL = ['们', '我们', '你们', '他们', '她们', '它们', '大家'], FRIENDS = ['认识', '高兴', '很', '也', '和'];
