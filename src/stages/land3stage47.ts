@@ -611,7 +611,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Máy in chạy, và in ra không phải tờ phân công, mà là một tấm thiệp mời. Tên cô giáo Lâm giờ chỉ còn một chỗ: ghế khách. Một bạn sinh viên đang ghé thăm thị trấn giơ tay: “Để mình mang tới bữa tiệc năm mới cho cô!”', 'The printer hums, and what comes out is an invitation, not an assignment. Teacher Lin’s name now stands in one place only: the guest’s chair. A visiting student puts up a hand. “I will take it to her, at the New Year party!”'),
   }))),
   l3s47c_end: inside({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(OFFICE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s48a_intro', watch: () => ROOM, card: () => wonCard(OFFICE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s47a_intro') }],
     enter: () => { show('twinvite', -2.9, -3.9, .92); clerk(-.4, -2.7, { r: -.2, mood: 'wave' }); boss(1.8, -2.6, { r: -.4 }); place(4.9, .6); tomorrow(...OFFICE_C); sfx.win(); later(.6, () => say(lineOf('l3s47_over'))); },
     say: V('Cuộc họp kết thúc, thiệp mời đã lên đường! Nhưng còn chữ ký thay cho thợ ảnh thì sao? Có lẽ ở bữa tiệc sẽ có người nhận ra nét chữ. Mai mình đi tiếp nhé!', 'The meeting is over, and the invitation is on its way! But who signed for the photographer? Perhaps somebody at the party will know the handwriting. To be continued!'),

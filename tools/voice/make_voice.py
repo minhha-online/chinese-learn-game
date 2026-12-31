@@ -86,7 +86,7 @@ class Speaker:
         # 得 before 想个 is děi, must; 休假 keeps its falling end after 不, and 打算 the full suàn.
         if any(w in text for w in ("得想个", "不休假", "打算")):
             out = out.replace("ㄉㄜ5/ㄒ阳3ㄍㄜ4", "ㄉㄟ3/ㄒ阳3ㄍㄜ5").replace("ㄒ又1ㄐ压3", "ㄒ又1ㄐ压4").replace("ㄉㄚ3ㄙ万5", "ㄉㄚ3ㄙ万4")
-        return out.replace("ㄓㄠ4ㄒ阳1", "ㄓㄠ4ㄒ阳4").replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
+        return out.replace("外4ㄉㄧ5", "外4ㄉㄧ4").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄓㄠ4ㄒ阳1", "ㄓㄠ4ㄒ阳4").replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
 
     def sounds(self, text, light=False, key=""):
         """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò."""

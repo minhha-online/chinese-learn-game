@@ -903,6 +903,27 @@ export const PICTURES: Record<string, Picture> = {
   要求: W('<path d="M8 10H92V70H52L30 92V70H8ZM50 20V46M50 56V60"/>', '要 muốn + 求 xin: YÊU CẦU.', '要 to want + 求 to ask for: a REQUIREMENT.'),
   完成: W('<circle cx="50" cy="50" r="42"/><path d="M28 52L44 68L74 34"/>', '完 trọn vẹn + 成 thành: HOÀN THÀNH.', '完 whole + 成 to become: to COMPLETE.'),
   结束: W('<path d="M16 8V94M16 12H84L70 32L84 52H16M36 72H88M36 88H70"/>', '结 thắt nút (纟 sợi tơ) + 束 bó lại: thắt nút là xong, KẾT THÚC.', '结 to tie a knot (纟 silk) + 束 to bundle: the last knot, to END.'),
+  // Stage 48, The guest nobody announced.
+  新年: W('<path d="M50 6V22M50 44V60M23 33H39M61 33H77M31 14L42 25M58 41L69 52M69 14L58 25M42 41L31 52M22 66H78V94H22ZM34 80H46M54 80H66"/>', '新 mới + 年 năm: NĂM MỚI.', '新 new + 年 year: the NEW YEAR.'),
+  过节: W('<path d="M6 50L50 14L94 50M16 44V92H84V44M34 92V76Q34 66 50 66Q66 66 66 76V92M50 28V36M42 36H58V52H42ZM50 52V60"/>', '过 đi qua + 节 ngày lễ: ĂN LỄ, sum họp trong ngày lễ.', '过 to pass + 节 a festival: to CELEBRATE a holiday.'),
+  节日: W('<path d="M8 18H92V92H8ZM8 36H92M28 10V24M72 10V24M50 44V50M36 50H64V74H36ZM50 74V84M44 84H56"/>', '节 lễ + 日 ngày: NGÀY LỄ.', '节 a festival + 日 a day: a HOLIDAY.'),
+  晚会: W('<path d="M6 10H94V22H6ZM12 22Q30 50 10 84M88 22Q70 50 90 84M4 90H96M50 48V84M38 62H62M60 34Q46 28 48 14Q34 26 46 38Q54 42 60 34"/>', '晚 buổi tối + 会 họp mặt: DẠ HỘI, tiệc tối.', '晚 evening + 会 a gathering: an EVENING PARTY.'),
+  礼物: W('<path d="M12 44H88V92H12ZM6 28H94V44H6ZM50 28V92M50 28Q30 2 24 16Q22 28 50 28Q78 28 76 16Q70 2 50 28"/>', '礼 lễ + 物 đồ vật: món đồ biếu nhau, QUÀ.', '礼 courtesy + 物 a thing: a thing given out of kindness, a GIFT.'),
+  开心: W('<path d="M50 90Q6 58 10 34Q14 12 34 14Q46 16 50 30Q54 16 66 14Q86 12 90 34Q94 58 50 90M34 44H36M64 44H66M34 58Q50 74 66 58"/>', '开 mở + 心 trái tim: mở lòng ra, VUI VẺ.', '开 to open + 心 the heart: an open heart, HAPPY.'),
+  游戏: W('<path d="M20 34H80Q96 36 94 62Q92 84 78 80L66 66H34L22 80Q8 84 6 62Q4 36 20 34M28 42V60M19 51H37M66 46H70M76 56H80"/>', '游 đi chơi + 戏 trò vui: TRÒ CHƠI.', '游 to roam + 戏 play: a GAME.'),
+  机会: W('<path d="M22 92V10H78V92M8 92H92M22 10L50 22V94L22 86M60 52H94M82 40L94 52L82 64"/>', '机 dịp + 会 gặp: cánh cửa vừa mở, CƠ HỘI.', '机 an occasion + 会 to meet: a door that has just opened, a CHANCE.'),
+  名人: W('<path d="M50 4L56 18L70 19L59 28L63 42L50 34L37 42L41 28L30 19L44 18ZM36 58H46M54 58H64M46 58H54M22 94V86Q24 72 50 72Q76 72 78 86V94"/>', '名 tên tuổi + 人 người: NGƯỜI NỔI TIẾNG.', '名 a name + 人 a person: somebody with a name, a CELEBRITY.'),
+  有名: W('<path d="M50 22L58 42L80 43L63 57L69 78L50 66L31 78L37 57L20 43L42 42ZM50 4V12M88 20L82 26M12 20L18 26M8 62H14M86 62H92M26 92H74"/>', '有 có + 名 tên: ai cũng biết tên, NỔI TIẾNG.', '有 to have + 名 a name: everybody knows the name, FAMOUS.'),
+  游客: W('<path d="M28 26H72M38 26V14H62V26M36 26V38Q50 54 64 38V26M24 92V68Q26 54 50 54Q74 54 76 68V92M36 66H64V84H36ZM50 70V80"/>', '游 đi chơi + 客 khách: DU KHÁCH.', '游 to travel + 客 a guest: a TOURIST.'),
+  外地: W('<path d="M4 92H96M10 92V66L24 52L38 66V92M62 92V40L78 24L94 40V92M46 74H54M44 34Q30 34 26 46M44 34L36 28M44 34L38 42"/>', '外 bên ngoài + 地 vùng đất: NƠI KHÁC, không phải ở đây.', '外 outside + 地 land: ANOTHER PLACE, away from here.'),
+  国家: W('<path d="M16 94V8M16 10H84L70 28L84 46H16M44 94V72L64 58L84 72V94ZM60 94V80H70V94"/>', '国 nước + 家 nhà: mái nhà chung, ĐẤT NƯỚC.', '国 a state + 家 a home: a COUNTRY.'),
+  世界: W('<path d="M50 8A40 40 0 1 1 49 8M10 48H90M50 8Q22 48 50 88Q78 48 50 8M18 26H82M18 70H82"/>', '世 đời + 界 ranh giới: THẾ GIỚI.', '世 generations + 界 bounds: the WORLD.'),
+  留学: W('<path d="M4 36L50 14L96 36L50 58ZM24 46V68Q50 84 76 68V46M90 40V66M6 88Q28 76 50 88T94 88"/>', '留 ở lại + 学 học: ở lại nước khác mà học, DU HỌC.', '留 to stay + 学 to study: to stay and STUDY ABROAD.'),
+  留学生: W('<path d="M22 16L50 6L78 16L50 26ZM36 22V34Q50 50 64 34V22M24 92V68Q26 54 50 54Q74 54 76 68V92M34 68H66V88H34ZM50 68V88"/>', '留学 du học + 生 người học: DU HỌC SINH.', '留学 to study abroad + 生 a student: an INTERNATIONAL STUDENT.'),
+  感兴趣: W('<path d="M40 86Q6 60 10 38Q14 22 28 24Q38 26 40 36Q42 26 52 24Q66 22 70 38Q74 60 40 86M76 40V10L94 16V34M76 40Q70 34 66 40Q68 46 76 40M94 34Q88 28 84 34Q86 40 94 34"/>', '感 cảm thấy + 兴趣 hứng thú: THÍCH THÚ với điều gì.', '感 to feel + 兴趣 interest: to BE INTERESTED in something.'),
+  兴趣: W('<path d="M8 8H92V92H8ZM8 50H92M50 8V92M20 30A9 9 0 1 0 38 30A9 9 0 1 0 20 30M64 18V38L80 28ZM18 80L38 60M34 58L42 66M62 62H82V82H62ZM72 62V82"/>', '兴 hứng lên + 趣 điều thú vị: SỞ THÍCH.', '兴 to be stirred + 趣 fun: an INTEREST, a hobby.'),
+  特别: W('<path d="M12 58A8 8 0 1 0 28 58A8 8 0 1 0 12 58M42 58A8 8 0 1 0 58 58A8 8 0 1 0 42 58M80 20L85 34L98 34L88 43L92 58L80 49L68 58L72 43L62 34L75 34ZM6 82H94"/>', '特 riêng + 别 khác: khác hẳn mọi thứ, ĐẶC BIỆT.', '特 on its own + 别 different: unlike the rest, SPECIAL. Before an adjective: ESPECIALLY.'),
+  一边: W('<path d="M30 14A9 9 0 1 0 48 14A9 9 0 1 0 30 14M38 26V56M38 36L20 48M38 36L56 26M38 56L22 88M38 56L54 88M74 48V18L92 24V52M74 48Q66 42 62 50Q66 56 74 48M92 52Q84 46 80 54Q84 60 92 52"/>', '一 một + 边 bên: bên này đi, bên kia hát, VỪA... VỪA...', '一 one + 边 a side: one side walks, the other sings, WHILE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
