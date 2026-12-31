@@ -189,10 +189,10 @@ for (const { first, last, words } of CHAPTERS) test(`the two days after ${last},
 const TWINS = [{ id: 'hsk4_0435', other: 'hsk4_0436' }, { id: 'hsk4_0436', other: 'hsk4_0435' }];
 for (const { id, other } of TWINS) test(`the gate asks for 空 as ${id}, and leaves ${other} as it was`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: 'rv_s60a_intro' });
-  await page.evaluate(({ k, id, other }) => {
+  await page.evaluate(({ k, id, other, rest }) => {
     const v = JSON.parse(localStorage.getItem(k)!), day = v.day, rec = (due: number): object => ({ met: true, heard: 1, read: 1, used: 1, remembered: 0, kinds: [], streak: 0, misses: 0, missed_in: null, escaped: false, last: day - 1, due, step: 0 });
-    v.words = { [id]: rec(day), [other]: rec(day + 5) }; v.day = day - 1; localStorage.setItem(k, JSON.stringify(v));
-  }, { k: `${KEY}-picnic`, id, other });
+    v.words = { ...Object.fromEntries(rest.map(x => [x, rec(day)])), [id]: rec(day), [other]: rec(day + 5) }; v.day = day - 1; localStorage.setItem(k, JSON.stringify(v));
+  }, { k: `${KEY}-picnic`, id, other, rest: [...A, ...C].slice(0, 9).map(w => IDS[w]) }); // the gate asks ten words, so the other 空, which is not due, must wait
   await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
   expect((await p.state()).quest).toBe('gate');
   const before = (await kept(page, 'picnic')).words[other];
