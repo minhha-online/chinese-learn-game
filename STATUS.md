@@ -162,7 +162,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | free | Done: 0.1, 0.2, all of Phases 1 and 2, and 3.1 (`tests/integration/meadow_life.spec.ts` pins how the meadow behaves). No stage has moved. Next: 3.2, move saved-step resolution into `src/story/resume.ts` as a pure function, then 3.3 onwards |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, and 3.1 (`tests/integration/meadow_life.spec.ts` pins how the meadow behaves). No stage has moved. Now on 3.2: moving saved-step resolution into `src/story/resume.ts` as a pure function |
 
 ## Waiting for the person
 
