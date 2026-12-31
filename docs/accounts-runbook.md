@@ -44,6 +44,7 @@ Without the first three settings a build carries no account code and progress st
    ```
    Staging first, then players. **Never `db reset` a hosted project.** Migrations run in file-name order; a file that has run is never edited.
 3. **Mail.** Set up your own SMTP sender (Authentication → SMTP). It is not optional: Supabase's built-in sender only reaches the project's own team, at 2 mails an hour ([their page](https://supabase.com/docs/guides/auth/auth-smtp)), and new free projects cannot change its templates, so it would not send the code ([change of 3 June 2026](https://supabase.com/changelog/46599-changes-to-email-template-customisation-on-free-tier)).
+   Without a domain of your own, [Brevo](https://help.brevo.com/hc/en-us/articles/208836149-Create-a-new-sender-From-name-and-From-email) accepts one verified address and sends from an address of its own; [Resend](https://resend.com/docs/knowledge-base/403-error-resend-dev-domain) reaches other people only from a domain you have verified there.
 4. **Sign-in settings** (Authentication):
    - Site URL `https://minhha-online.github.io/chinese-learn-game/`; redirect allowlist: that address only (on staging, the staging page's address).
    - Email: one-time code, 6 digits, one hour. Paste `supabase/templates/code.html` into both the "Magic link" and "Confirm signup" templates.
