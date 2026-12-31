@@ -33,7 +33,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 61, Return to nobody | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-61` ([plan](design/stage-61-plan.md)): its own 159 browser tests (the run was cut off by a usage limit and finished in a second run), the unit tests and the build pass there. Waiting its turn: connects after Stage 60, whose `rv_s60c_end` must lead on to `rv_s61a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 没收到 and 得拿去 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 62, The waterfall on a stamp | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-6gy73z` ([plan](design/stage-62-plan.md)): its own 159 browser tests (one sentence was reworded after the first run so that it wraps well on a phone, and the 39 tests of its first chapter were run again), the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 61, whose `rv_s61c_end` must lead on to `rv_s62a_intro`; add its three chapters to the story test then. It reuses the boat of `src/world/ferry.ts`. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 63, Rain on a dry day | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vpd3ir-stage-63` ([plan](design/stage-63-plan.md)). Built there: three chapters, 20 new words, voices; its 160 browser tests and 186 unit tests passed. Waiting its turn: connects after Stage 62. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 64, Breakfast at midnight | doing | Claude, 2026-12-31 | On branch `claude/project-thread-b7tkkh` ([plan](design/stage-64-plan.md)). Being built there; connects after Stage 63 |
+| Stage 64, Breakfast at midnight | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-b7tkkh` ([plan](design/stage-64-plan.md)), which starts from the Stage 63 branch: three chapters, 20 new words, voices. Its 160 browser tests, the story test, the 187 unit tests and the build pass there. Waiting its turn: connects after Stage 63, whose `rv_s63c_end` must lead on to `rv_s64a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
+| Stage 65, The missing flavour | doing | Claude, 2026-12-31 | On branch `claude/project-thread-rrki91` ([plan](design/stage-65-plan.md)). Being built there; connects after Stage 64 |
 
 ## Stages
 
@@ -103,7 +104,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 62, The waterfall on a stamp | doing | - | See "Going on now" |
 | 63, Rain on a dry day | doing | - | See "Going on now" |
 | 64, Breakfast at midnight | doing | - | See "Going on now" |
-| 65, The missing flavour | todo | - | [Plan](design/stage-65-plan.md) ready. Connect after Stage 64 |
+| 65, The missing flavour | doing | - | See "Going on now" |
 | 66, Two prices for one packet | todo | - | [Plan](design/stage-66-plan.md) ready. Connect after Stage 65 |
 | 67, The weight of a shadow | todo | - | [Plan](design/stage-67-plan.md) ready. Connect after Stage 66 |
 | 68, The press that works overtime | todo | - | [Plan](design/stage-68-plan.md) ready. Connect after Stage 67 |
@@ -159,7 +160,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, 2.1 to 2.3 (shared row, notice and feedback mechanics in `src/play/rows.ts` and `feedback.ts`; `stop.ts`, `journey.ts` and `rows.ts` still bind them to the meadow until Phase 3). No stage has moved. Next: 2.4, shared artwork makers (`doll`, `sheet`, `text`) out of `world/journey.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)), after **Test game** passes with 2.3 |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, 2.1 to 2.3 (shared row, notice and feedback mechanics in `src/play/rows.ts` and `feedback.ts`; `stop.ts`, `journey.ts` and `rows.ts` still bind them to the meadow until Phase 3). No stage has moved. Now on 2.4, shared artwork makers out of `world/journey.ts` |
 
 ## Waiting for the person
 
@@ -172,6 +173,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 65.
+- 2026-12-31, Claude: Stage 64 is built and tested on its branch and waits its turn after Stage 63.
 - 2026-12-31, Claude: Stage 62 is built and tested on its branch and waits its turn after Stage 61.
 - 2026-12-31, Claude: claimed Stage 64.
 - 2026-12-31, Claude: Stage 63 is built and tested on its branch and waits its turn after Stage 62.
@@ -180,5 +183,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 61 is built and tested on its branch and waits its turn after Stage 60.
 - 2026-12-31, Claude: claimed Stage 63.
 - 2026-12-31, Claude, scheduled: Stage 38 is on `main` after Stage 37 (`l3s37c_end -> l3s38a_intro`), with 20 new words; every test passed there.
-- 2026-12-31, Codex documented the [word review plan](docs/word-review-plan.md). The five implementation tasks are open. No gameplay changed.
-- 2026-12-31, Claude, scheduled: Stage 37 is on `main` after Stage 36 (`l3s36c_end -> l3s37a_intro`), with 20 new words; every test passed there.
