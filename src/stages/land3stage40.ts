@@ -319,7 +319,7 @@ const TWO: Record<string, Step> = {
     list: [
       { ch: '期', word: '学期', only: PARTS.期, say: V('其 ở bên trái. Viết mặt trăng 月: 期, một quãng thời gian. 学期, HỌC KỲ!', '其 is on the left. Write the moon 月: 期, a stretch of time. 学期, a school TERM!'), does: alone('cgterm') },
       { ch: '节', word: '节', say: V('Năm nét! 艹 ở trên, 卩 ở dưới, như một đốt tre. Ngày học chia thành từng TIẾT: 三节课!', 'Five strokes! 艹 above, 卩 below, like a joint of bamboo. A school day comes in joints too, in LESSONS: 三节课!'), does: alone('cgthree') },
-      { ch: '放', word: '放学', only: PARTS.放, say: V('Viết 方 bên trái 攵: 放, THẢ RA. Lớp học thả bạn ra: 放学, TAN HỌC!', 'Write 方 to the left of 攵: 放, to LET GO. The class lets you go: 放学, SCHOOL IS OUT!'), does: alone('cgout') },
+      { ch: '放', word: '放学', only: [0, 1, 2, 3], say: V('Viết 方 bên trái 攵: 放, THẢ RA. Lớp học thả bạn ra: 放学, TAN HỌC!', 'Write 方 to the left of 攵: 放, to LET GO. The class lets you go: 放学, SCHOOL IS OUT!'), does: alone('cgout') },
       { ch: '假', word: '放假', only: PARTS.假, say: V('Người 亻 ở bên trái. Viết nét cuối bên phải: 假, đọc jià, ngày nghỉ. 放假, ĐƯỢC NGHỈ!', 'A person 亻 is on the left. Write the last part on the right: 假, said jià, time off. 放假, to be ON HOLIDAY!'), does: alone('cgoff') },
     ],
     after: V('放学 là học xong rồi về, mai lại học. 放假 là cả ngày không phải tới trường!', '放学 is going home after school, and back tomorrow. 放假 is no school at all!'),
@@ -343,7 +343,7 @@ const TWO: Record<string, Step> = {
   })),
   l3s40b_ink1: yard(mend({
     who: 'tripitaka', words: ['学期', '节', '放学', '放假'], trace: true, hide: true, next: 'l3s40b_teach2',
-    get only() { return { 期: PARTS.期, 放: PARTS.放, 假: PARTS.假 }; },
+    get only() { return { 期: PARTS.期, 放: [0, 1, 2, 3], 假: PARTS.假 }; },
     holes: [
       { hz: '新学期', at: 2, caption: V('học kỳ mới', 'a new term'), line: '学期' },
       { hz: '三节课', at: 1, caption: V('ba tiết học', 'three lessons'), line: '节' },

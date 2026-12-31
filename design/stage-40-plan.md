@@ -93,7 +93,7 @@ The student's last homework asks who is missing from a picture of everybody. The
 ## Handoff and tests
 
 - Claim only Stage 40 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-40`, module `src/stages/land3stage40.ts`, test `tests/integration/land3stage40.spec.ts`. Reserve `l3s40` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s39c_end → `l3s40a_intro`. The incoming owner wires this only after Stage 39 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 39 (`l3s39c_end -> l3s40a_intro`).
 - **Exit** · `l3s40c_end` → l3s41a_intro. Leave the outgoing link for the Stage 41 owner. Preserve Rest and resume.
 - **Specific test** · Check distinct grade and class labels. Use spoken introductions for roles and preserve the stamped notebook on reload.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
@@ -105,7 +105,7 @@ The student's last homework asks who is missing from a picture of everybody. The
 - **40B** Four leaves of a calendar: Monday with three lessons, Wednesday with two, Friday until noon, Saturday free. 放学 goes to Friday and 放假 to Saturday. The leave slip starts on Saturday and moves to Monday, which opens the homework drawer.
 - **40C** A pencil, a notebook, then three rubs over the margin. The step counts for no word and saves nothing: a reload starts it again, and `l3s40c_end` always shows the stamped notebook.
 - **The missing pupil** has no name here. Nothing tells who she is.
-- **Entry and exit** `l3s40a_intro` is not linked yet: Stage 39's last step must lead to it. `l3s40c_end` has no `next`: Stage 41 links it.
+- **Entry and exit** `l3s39c_end` leads to `l3s40a_intro`. `l3s40c_end` has no `next`: Stage 41 links it.
 - **Look-alike words** `tests/unit/holds.test.ts` allows 8 for one word, as Stage 34 does, because 学生 now also stands beside 男生 and 女生.
 - **Base** The branch holds Stage 29's branch, for the loading of the HSK 3 lists.
 - **Checked** The build, 151 unit tests, all of its own browser tests and the story test pass on the branch. Pictures: `production/qa/evidence/stage-40-session-1/`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone.

@@ -52,6 +52,7 @@ test('every way to introduce the missing pupil is right, and each has its own an
     await p.wait(60); expect((await p.state()).targets.map(t => t.right)).toEqual([true, true, true]);
     await pick(p, id); expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
     expect((await spoken(page)).at(-1)).toContain(said[i]); told.add(await panel(page));
+    expect(await page.locator('#who').innerText(), 'the player speaks').toMatch(/^Bạn$/i);
     await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
   }
   expect(told.size).toBe(3); expect(p.errors).toEqual([]);

@@ -19,7 +19,7 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
       const s = await p.state();
       if (s.quest === 'gateEnd') break;
       kinds.push(s.kind);
-      await page.screenshot({ path: `${SHOTS}/gate-${name}-${i + 1}-${s.kind}.jpg` });
+      await p.look(); await page.screenshot({ path: `${SHOTS}/gate-${name}-${i + 1}-${s.kind}.jpg` });
       if (i === 0) {
         // One wrong answer: the gate goes on all the same.
         await p.walkTo(s.targets.findIndex(t => !t.right));
@@ -28,7 +28,7 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
       } else await p.answer();
       await p.wait(60);
     }
-    await page.screenshot({ path: `${SHOTS}/gate-${name}-end.jpg` });
+    await p.look(); await page.screenshot({ path: `${SHOTS}/gate-${name}-end.jpg` });
     expect(kinds).toHaveLength(8);
     expect(kinds.every((k, i) => k !== kinds[i - 1])).toBe(true);
     const save = await p.save(), all = Object.values(save.words);
@@ -61,7 +61,7 @@ test('a word that got away comes back in another kind of test and can be won bac
   const s = await p.state();
   expect(s.quest).not.toBe('free');
   expect(s.kind).not.toBe('T9');
-  await page.screenshot({ path: `${SHOTS}/chase.jpg` });
+  await p.look(); await page.screenshot({ path: `${SHOTS}/chase.jpg` });
   await p.answer();
   await p.until('free', 5);
   expect((await p.save()).words[IDS.想].escaped).toBe(false);
