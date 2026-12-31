@@ -49,11 +49,12 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 86, A forest on the wire | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-wq67si-stage86` ([plan](design/stage-86-plan.md)), which starts from the Stage 83 branch: three chapters, 20 new words, voices. The branch `claude/project-thread-wq67si` from the claim holds nothing of it. The build, the 199 unit tests, its 175 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 85, whose `rv_s85c_end` must lead on to `rv_s86a_intro`; add its three chapters to the story test then. Stage 87 follows from `rv_s86c_end`. It was built without the branches of Stages 84 and 85. New: `src/world/grove.ts` (the place `grove`, no new figure). `make_voice.py` now says 种了 as zhòng, and four older clips that said zhǒng are recorded again on the branch: `hsk3_0179_ex`, `hsk4_0898_ex`, `rv_s73_yard`, `rv_s73_yard_not`; keep these when merging. Not checked by a person: the voices, the Vietnamese and Hán Việt, and a real phone |
 | Stage 87, A river of labels | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-4kg0v8` ([plan](design/stage-87-plan.md)), which starts from the Stage 83 branch: three chapters, 20 new words, voices. The build and the 199 unit tests pass there. Of its 171 browser tests, 170 passed and 1 failed in the full run (a message too short); it passed after the fix. After a later change to two picture boards, the 64 playthrough, sight and bin-board tests passed again and the rest were not rerun. The story test was not run, as it is not linked. Waiting its turn: connects after Stage 86, whose `rv_s86c_end` must lead on to `rv_s87a_intro`; add its three chapters to the story test then. The figure `graduate` is copied from the Stage 76 branch. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 88, The red announcement | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lddbm1` ([plan](design/stage-88-plan.md)), which starts from the Stage 84 branch: three chapters, 20 new words, voices. The build, the 197 unit tests and the story test pass there (the story test does not play this stage yet, as it is not linked), and so do its 173 browser tests (8 failed at first: one step of the third chapter did not list the word 否则; they pass after the fix). Waiting its turn: connects after Stage 87, whose `rv_s87c_end` must lead on to `rv_s88a_intro`; add its three chapters to the story test then. It was built without the branches of Stages 83, 85, 86 and 87, so merge with care. Stage 89 follows from `rv_s88c_end`. New: `src/world/redannouncement.ts`; the warden is the figure `officer`, on the festival square (`fair`). Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 89, The survey of nobody | doing | Claude, 2026-12-31 | On branch `claude/project-thread-0kr8dw` ([plan](design/stage-89-plan.md)). Being built there; connects after Stage 88 |
+| Stage 89, The survey of nobody | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-0kr8dw` ([plan](design/stage-89-plan.md)), which starts from the Stage 84 branch: three chapters, 20 new words, voices. The build, the 197 unit tests and its 163 browser tests pass there. The story test was not run, as this stage is not linked yet. Waiting its turn: connects after Stage 88, whose `rv_s88c_end` must lead on to `rv_s89a_intro`; add its three chapters to the story test then. Stage 90 follows from `rv_s89c_end`. New: `src/world/survey.ts` and the figure `warden` (the village head; reuse it). It was built without the Stage 83 and 85-88 branches, so merge with care. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 90, A rule in the margin | doing | Claude, 2026-12-31 | On branch `claude/project-thread-nq3ggx` ([plan](design/stage-90-plan.md)). Being built there; connects after Stage 89 |
 | Stage 91, Three tables and one task | doing | Claude, 2026-12-31 | On branch `claude/project-thread-ziuzmb` ([plan](design/stage-91-plan.md)). Being built there; connects after Stage 90 |
 | Stage 92, A bowl for every bank | doing | Claude, 2026-12-31 | On branch `claude/project-thread-qcjerx` ([plan](design/stage-92-plan.md)). Being built there; connects after Stage 91 |
 | Stage 93, The day between two dates | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wv2zc9` ([plan](design/stage-93-plan.md)). Being built there; connects after Stage 92 |
+| Stage 94, The two ends of a letter | doing | Claude, 2026-12-31 | On branch `claude/project-thread-pughjx` ([plan](design/stage-94-plan.md)). Being built there; connects after Stage 93 |
 
 ## Stages
 
@@ -152,7 +153,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 91, Three tables and one task | doing | - | See "Going on now" |
 | 92, A bowl for every bank | doing | - | See "Going on now" |
 | 93, The day between two dates | doing | - | See "Going on now" |
-| 94, The two ends of a letter | todo | - | [Plan](design/stage-94-plan.md) ready. Connect after Stage 93 |
+| 94, The two ends of a letter | doing | - | See "Going on now" |
 | 95, The apology in the sorting tray | todo | - | [Plan](design/stage-95-plan.md) ready. Connect after Stage 94 |
 | 96, A jar of rain | todo | - | [Plan](design/stage-96-plan.md) ready. Connect after Stage 95 |
 | 97, If the line is quiet | todo | - | [Plan](design/stage-97-plan.md) ready. Connect after Stage 96 |
@@ -180,6 +181,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
 | Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1, 3.2 (`src/story/resume.ts`) and 3.3 (`src/play/meadow/`: timers, support and lifecycle; `picnic.ts` still passes the old names on). No stage folder has moved. **Test game** passed with 3.3. Now on 3.4, separate scene installation, one scene at a time |
+| Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
+| A0 · Protect existing browser saves | Claude (accounts thread), 2026-12-31 | doing | [First assignment](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). Cover read and write failures, preserve old saves and show a bilingual warning. Next A1 and A2. |
 
 ## Waiting for the person
 
@@ -192,6 +195,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 94.
+- 2026-12-31, Codex: published the [account and personal learning path plan](docs/accounts-and-personal-paths.md). Start with A0. Implementation remains to do.
+- 2026-12-31, Claude: Stage 89, The survey of nobody, is built and tested on its branch and waits its turn after Stage 88.
 - 2026-12-31, Claude: claimed Stage 93.
 - 2026-12-31, Claude, scheduled: Stages 44 to 48 are on `main`; every test passed there.
 - 2026-12-31, Claude: claimed Stage 92.
@@ -199,6 +205,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 91.
 - 2026-12-31, Claude: claimed Stage 90.
 - 2026-12-31, Claude: Stage 86, A forest on the wire, is built and tested on its branch and waits its turn after Stage 85.
-- 2026-12-31, Claude, roadmap thread: the old tree gets a ribbon for each day of practice, on `main`, **Test game** passed. The word-review roadmap is done.
-- 2026-12-31, Claude: Stage 87, A river of labels, is built and tested on its branch and waits its turn after Stage 86.
-- 2026-12-31, Claude: claimed Stage 89.
