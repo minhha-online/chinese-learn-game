@@ -582,7 +582,7 @@ const THREE: Record<string, Step> = {
   rv_s54c_name: yard(halves(tell({
     who: 'villager', name: () => V('Tiểu Mãn', 'Xiaoman'), line: () => 'rv_s54_name', next: 'rv_s54c_end', watch: ROOM,
     enter: () => { show('wkmap', -2.6, -4, .95); an(-.1, -2.7, { r: -.3 }); it(1.8, -2.6, { r: -.4 }); place(4.9, .7); sfx.good(); },
-    text: () => V('Bạn ấy là Tiểu Mãn, người đưa thư nhỏ tuổi nhất làng Tiếng Vọng. An trải tấm bản đồ mưa ra tìm. Sông có, núi có, làng nào cũng có. Chỉ riêng chỗ ấy là một khoảng trắng.', 'She is Xiaoman, the youngest mail carrier in Echo Village. An unrolls the map of the rain to look for it. The river is there, and every other village too. But in that one place the map is blank.'),
+    text: () => V('Bạn ấy là Tiểu Mãn, người đưa thư nhỏ tuổi nhất làng Tiếng Vọng. An trải bản đồ mưa ra tìm: làng nào cũng có, chỉ riêng chỗ ấy là một khoảng trắng.', 'She is Xiaoman, the youngest mail carrier in Echo Village. An unrolls the map of the rain: every other village is there, but in that one place the map is blank.'),
   })), .55),
   rv_s54c_end: yard({
     who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PRINT_C, g),

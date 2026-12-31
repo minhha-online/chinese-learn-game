@@ -159,7 +159,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [['rv_s54a_read', 'rv_s54a_hear1'], ['rv_s54a_signs', 'rv_s54a_hear2'], ['rv_s54a_ink2', 'rv_s54a_lift'], ['rv_s54a_lift', 'rv_s54a_pig'], ['rv_s54b_read', 'rv_s54b_hear1'], ['rv_s54b_signs', 'rv_s54b_hear2'], ['rv_s54b_tracks', 'rv_s54b_pig'], ['rv_s54c_signs', 'rv_s54c_hear1'], ['rv_s54c_read', 'rv_s54c_hear2'], ['rv_s54c_ink2', 'rv_s54c_radio'], ['rv_s54c_radio', 'rv_s54c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [['rv_s54a_read', 'rv_s54a_hear1'], ['rv_s54a_signs', 'rv_s54a_hear2'], ['rv_s54a_ink2', 'rv_s54a_lift'], ['rv_s54a_ink2', 'rv_s54a_pig'], ['rv_s54b_read', 'rv_s54b_hear1'], ['rv_s54b_signs', 'rv_s54b_hear2'], ['rv_s54b_tracks', 'rv_s54b_pig'], ['rv_s54c_signs', 'rv_s54c_hear1'], ['rv_s54c_read', 'rv_s54c_hear2'], ['rv_s54c_ink2', 'rv_s54c_radio'], ['rv_s54c_ink2', 'rv_s54c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;
