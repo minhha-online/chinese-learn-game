@@ -28,7 +28,7 @@ const LIN = V('Cô Lâm', 'Lin'), HEAD = V('Hiệu trưởng', 'The principal'),
 /** In the old classroom (Stage 22), by day, with nobody outside the window. */
 const inside = (s: Step): Step => { const { enter } = s; return at('class')(Object.assign(s, { enter: () => { hour(.3); scenery.pupil = 4; enter?.(); } })); };
 const lin = (x: number, z: number, more: Partial<Guest> = {}): void => put('lin', x, z, more);
-const head = (x: number, z: number, more: Partial<Guest> = {}): void => put('principal', x, z, more);
+const head = (x: number, z: number, more: Partial<Guest> = {}): void => put('headmaster', x, z, more);
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.05) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 /** What a chapter's orders do: the principal is glad when it is right, and Pigsy gets it wrong. */
