@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'stager' | 'comic' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
+export type Folk = 'diarist' | 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'stager' | 'comic' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -210,6 +210,14 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'cook', wide: .38, shape: slim, coat: 0xfbf8ee, legs: 0x4a5a78, cuff: C.verm, sleeve: 0xfbf8ee, skin: 0xf2bf92, belt: [C.verm, .3, .84], brow: 0x3a2418, mood: -.2 });
     M(h, ball(.36, 22), 0x3a2418, 0, .33, -.07); M(h, tube(.29, .3, .3, 22), 0xffffff, 0, .7, 0); for (let i = 0; i < 6; i++) { const a = i * 1.047; M(h, ball(.17, 14), 0xffffff, Math.sin(a) * .2, .95, Math.cos(a) * .2); } M(h, ball(.2, 14), 0xffffff, 0, 1.04, 0);
     M(b, ring(.2, .06, 18), C.verm, 0, 1.13, .02, Math.PI / 2 - .2); M(b, box(.44, .5, .04), 0xf6e4c4, 0, .72, .31, -.1); for (const s of [-1, 1]) M(h, pill(.04, .13), 0x3a2418, s * .1, .17, .345, 0, 0, Math.PI / 2 - s * .45); M(h, ball(.055, 10), 0xe09a70, 0, .25, .36); return g;
+  } },
+  /** The old cook who keeps a diary (Stage 93): a plum dress, a cream apron with one drop of water on it, a white headscarf over grey hair, round glasses, and the diary under her arm. */
+  diarist: { size: .94, make() {
+    const { g, b, h } = person({ id: 'diarist', long: 1, wide: .32, shape: gown, coat: 0x7a4a7a, legs: C.cream, cuff: C.cream, sleeve: 0x7a4a7a, skin: 0xf6cba6, belt: [C.cream, .3, .86], mood: -.04 });
+    M(h, ball(.36, 22), 0xc8c4d0, 0, .34, -.08); M(h, ball(.385, 22), 0xffffff, 0, .42, -.09, 0, 0, 0, [1.01, .9, 1]); M(h, ball(.16, 14), 0xc8c4d0, 0, .5, -.42);
+    for (const s of [-1, 1]) { M(h, ring(.095, .012, 18), 0x6a5a48, s * .135, .33, .36); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(b, box(.42, .6, .05), C.cream, 0, .52, .36, -.18); M(b, ball(.06, 10), 0x5ab4e8, 0, .58, .42, 0, 0, 0, [1, 1.3, .4]); M(b, box(.3, .36, .1), 0x8a5a34, -.34, .72, .3, 0, 0, .15); M(b, box(.26, .32, .02), 0xf8ecd0, -.34, .72, .36, 0, 0, .15);
+    M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** An's older sister (Stage 27): a sky-blue travel coat, a long plait, a red scarf and a film reel on her back. */
   sister: { size: 1.02, make() {
