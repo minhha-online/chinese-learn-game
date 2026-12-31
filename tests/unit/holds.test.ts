@@ -146,6 +146,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['举办', '举行'], ['有趣', '好笑'], ['好笑', '幽默'], ['笑话', '开玩笑'], ['加入', '参加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['部', '场'], ['话剧', '京剧'], ['话剧', '电视剧'], ['艺术', '动作'], ['活泼', '幽默'], ['活动', '加入']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the river (Stage 87)', () => {
+    for (const [a, b] of [['海洋', '海'], ['江', '河'], ['地球', '世界'], ['减少', '降低'], ['增长', '增加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['增加', '减少'], ['增长', '降低'], ['节约', '浪费'], ['江', '海洋'], ['污染', '环保'], ['扔', '桶']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the radio station (Stage 83)', () => {
     for (const [a, b] of [['收听', '听'], ['网址', '地址'], ['网页', '网站'], ['网购', '购物'], ['线上', '网上'], ['信息', '消息'], ['转发', '发送'], ['判断', '决定']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['线上', '线下'], ['记者', '听众'], ['网页', '网址'], ['网友', '网购'], ['密码', '扫码'], ['假', '真'], ['广播', '广告']]) expect(holds(a, b), a + b).toBe(false);

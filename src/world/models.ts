@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'stager' | 'comic' | 'reporter' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'graduate' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'stager' | 'comic' | 'reporter' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -359,6 +359,13 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'comic', long: 1, wide: .33, shape: gown, coat: 0x2f9a8a, legs: C.cream, cuff: 0xffffff, sleeve: 0x2f9a8a, skin: 0xf6cba6, belt: [C.gold, .31, .84], brow: 0x3a2430, mood: .12 });
     M(h, ball(.36, 22), 0x3a2430, 0, .36, -.08); M(h, ball(.1, 16), 0xffffff, 0, .29, .335, 0, 0, 0, [1.35, 1.1, .3]); M(h, tube(.3, .35, .3, 20), 0x3a2a5c, 0, .7, -.04); M(h, ball(.24, 16), 0x3a2a5c, 0, .9, -.12, 0, 0, 0, [1, .7, .8]); for (const s of [-1, 1]) { M(h, ball(.2, 14), 0x3a2a5c, s * .52, .68, -.08, 0, 0, 0, [1.3, .45, .2]); M(h, ball(.06, 10), 0xf07a6a, s * .22, .19, .28, 0, 0, 0, [1, .7, .4]); M(b, ball(.035, 8), C.gold, s * .09, 1.02, .3); } M(h, ball(.07, 12), C.gold, 0, .72, .29);
     M(h, wire('comicsmile', [[-.12, .18, .325], [-.06, .1, .35], [0, .08, .355], [.06, .1, .35], [.12, .18, .325]], .018), C.verm); M(b, ball(.2, 16), 0xffffff, 0, 1.06, .2, 0, 0, 0, [1.3, .5, .6]); return g;
+  } },
+  /** Rui, grown up (Stage 76): a dark blue graduate's gown with a gold collar, a flat black cap with a tassel, short black hair and the gold fish on her chest. */
+  graduate: { size: .98, make() {
+    const { g, b, h } = person({ id: 'graduate', long: 1, wide: .31, shape: gown, coat: 0x2a3a6a, legs: C.cream, cuff: C.gold, sleeve: 0x2a3a6a, skin: 0xf9cda4, belt: [C.gold, .29, .86], mood: -.08 });
+    M(h, ball(.37, 22), C.ink, 0, .36, -.08); for (const s of [-1, 1]) { M(h, ball(.14, 12), C.ink, s * .27, .18, .02); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(h, tube(.24, .26, .12, 20), C.ink, 0, .72, -.03); M(h, box(.74, .05, .74), C.ink, 0, .81, -.03, 0, .5, 0); M(h, ball(.04, 8), C.gold, 0, .86, -.03); M(h, box(.03, .26, .03), C.gold, .34, .7, .04); M(h, ball(.055, 8), C.gold, .34, .56, .04);
+    M(b, ball(.08, 10), C.gold, .12, .98, .31, 0, 0, 0, [1.3, .75, .3]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The reporter of Echo Village Radio (Stage 83): a coral jacket, a short brown bob under big headphones, a station badge with a wave on it, and a microphone in her hand. */
   reporter: { size: 1, make() {
