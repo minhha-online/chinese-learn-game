@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -276,6 +276,18 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     for (const s of [-1, 1]) { M(b, box(.07, .5, .05), 0x8a5a2c, s * .15, .98, .28, -.12); M(h, pill(.05, .14), 0xe4e0e6, s * .09, .17, .345, 0, 0, Math.PI / 2 - s * .35); M(h, ball(.05, 10), 0xf0957a, s * .21, .23, .28, 0, 0, 0, [1, .7, .4]); }
     M(h, cone(.2, .36, 14), 0xe4e0e6, 0, -.05, .24, Math.PI, 0, 0, [1, 1, .6]); M(h, tube(.62, .66, .05, 28), 0xe8c874, 0, .56, 0, -.08); M(h, tube(.27, .33, .24, 22), 0xe8c874, 0, .68, -.01, -.08); M(h, tube(.335, .345, .07, 22), C.verm, 0, .61, 0, -.08);
     M(b, box(.05, .3, .04), 0xc8d0da, .24, .72, .27, 0, 0, .35); M(b, box(.05, .3, .04), 0xc8d0da, .28, .72, .27, 0, 0, -.1); return g;
+  } },
+  /** The principal (Stage 40): a plum jacket with a white collar, silver hair in a bun, round glasses and a whistle. */
+  principal: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'principal', long: 1, wide: .31, shape: gown, coat: 0x6a3f7a, legs: C.cream, cuff: C.cream, sleeve: 0x6a3f7a, skin: 0xf6cfa4, belt: [C.gold, .29, .86], brow: 0xb9b6c4, mood: -.04 });
+    M(h, ball(.37, 22), 0xcfccd8, 0, .37, -.08); M(h, ball(.17, 16), 0xcfccd8, 0, .78, -.08); for (const s of [-1, 1]) { M(h, ring(.105, .016, 18), C.gold, s * .135, .33, .36); M(b, box(.16, .1, .05), 0xffffff, s * .1, 1.12, .27, 0, 0, s * .5); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(b, wire('whistle', [[-.14, 1.1, .24], [0, .82, .34], [.14, 1.1, .24]], .016), C.verm); M(b, ball(.06, 12), C.gold, 0, .8, .36); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The pupil who runs the school's messages (Stage 40): a white shirt, a red scarf, a green cap and a satchel. */
+  messenger: { size: .66, make() {
+    const { g, b, h } = person({ id: 'messenger', shape: slim, coat: 0xf8f4ea, legs: 0x2f4a78, cuff: 0xf8f4ea, skin: 0xf8cfa6, belt: [0x2f4a78, .29, .84], mood: -.1 });
+    M(h, ball(.36, 20), 0x3a2230, 0, .35, -.06); M(h, ball(.37, 20), 0x3f9a62, 0, .47, -.02, 0, 0, 0, [1, .72, 1]); M(h, box(.5, .05, .3), 0x3f9a62, 0, .5, .38, .12); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]);
+    M(b, ring(.2, .06, 18), C.verm, 0, 1.13, .02, Math.PI / 2 - .2); M(b, cone(.1, .3, 4), C.verm, 0, .95, .31, Math.PI); M(b, box(.4, .34, .16), 0x9a5a2c, .36, .72, .1); M(b, box(.42, .14, .18), 0x7a421c, .36, .84, .1); M(b, box(.07, .75, .03), 0x7a421c, -.02, .92, .3, -.1, 0, .62); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
   seller: { size: 1.04, make() {

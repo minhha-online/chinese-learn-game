@@ -73,4 +73,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['四季', '季节'], ['季', '季节'], ['开花', '花'], ['雨衣', '衣服'], ['变', '变成'], ['凉快', '冷']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['春天', '秋天'], ['夏天', '冬天'], ['太阳', '月亮'], ['伞', '雨衣'], ['刮', '照']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the school campus (Stage 40)', () => {
+    for (const [a, b] of [['校园', '学校'], ['班级', '年级'], ['初中', '中学'], ['男生', '男孩儿'], ['女生', '女孩儿'], ['放学', '下课'], ['放假', '假期'], ['课本', '书'], ['铅笔', '笔'], ['笔记', '笔记本']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['放学', '放假'], ['男生', '女生'], ['初中', '高中'], ['请假', '放假'], ['课本', '笔记本'], ['校园', '校长']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

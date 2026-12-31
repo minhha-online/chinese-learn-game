@@ -49,6 +49,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 37 | [The coat with nobody in it](../design/stage-37-plan.md) | [land3stage37](../src/stages/land3stage37.ts) | [puppets](../src/world/puppets.ts) | [puppet](../data/stages/puppet_lines.json) | [land3stage37](../tests/integration/land3stage37.spec.ts) | l3s37a, l3s37b, l3s37c |
 | 38 | [The panda's second shadow](../design/stage-38-plan.md) | [land3stage38](../src/stages/land3stage38.ts) | [animalpark](../src/world/animalpark.ts) | [panda](../data/stages/panda_lines.json) | [land3stage38](../tests/integration/land3stage38.spec.ts) | l3s38a, l3s38b, l3s38c |
 | 39 | [Four seasons before lunch](../design/stage-39-plan.md) | [land3stage39](../src/stages/land3stage39.ts) | [seasons](../src/world/seasons.ts) | [seasons](../data/stages/seasons_lines.json) | [land3stage39](../tests/integration/land3stage39.spec.ts) | l3s39a, l3s39b, l3s39c |
+| 40 | [The class that never graduates](../design/stage-40-plan.md) | [land3stage40](../src/stages/land3stage40.ts) | [sameclass](../src/world/sameclass.ts) | [sameclass](../data/stages/sameclass_lines.json) | [land3stage40](../tests/integration/land3stage40.spec.ts) | l3s40a, l3s40b, l3s40c |
 <!-- /stages -->
 
 ## What to open next
