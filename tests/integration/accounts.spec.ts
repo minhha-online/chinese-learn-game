@@ -3,7 +3,7 @@
 import { expect, test } from '@playwright/test';
 import OLD from './old_saves.json' with { type: 'json' };
 import { FakeSupabase } from '../support/fake_supabase';
-import { HOME, andReload, box, chip, device, reload, signIn, type Device } from './accounts_player';
+import { closeDevices, HOME, andReload, box, chip, device, reload, signIn, type Device } from './accounts_player';
 import { KEY } from './player';
 
 const { save: saved, quest } = OLD['in the middle of Stage 31'];
@@ -30,6 +30,7 @@ async function taken(browser: import('@playwright/test').Browser, server: FakeSu
 }
 
 test.describe.configure({ timeout: 180_000 });
+test.afterEach(closeDevices);
 
 test('a guest in a game with accounts is asked nothing, and nothing is sent', async ({ browser }) => {
   const server = new FakeSupabase(), d = await device(browser, server, GUEST);

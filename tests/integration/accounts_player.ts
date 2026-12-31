@@ -14,10 +14,15 @@ const NOON = new Date().setHours(12, 0, 0, 0);
 
 export interface Device { context: BrowserContext; page: Page; p: Player }
 
+const open = new Set<BrowserContext>();
+/** After every check: a device that stays open goes on drawing its game, and slows every check that comes after it. */
+export async function closeDevices(): Promise<void> { for (const context of open) await context.close(); open.clear(); }
+
 /** A browser of its own, as another device is: its own storage, and the same server. */
 export async function device(browser: Browser, server: FakeSupabase, guest?: string): Promise<Device> {
   expect(fresh(), 'dist-accounts/ is missing or older than the game: npm run build:accounts').toBe(true);
   const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
+  open.add(context);
   await context.addInitScript(([noon, key, text]) => {
     const Real = Date;
     window.Date = class extends Real { constructor(...at: unknown[]) { super(...(at.length ? at : [noon]) as [number]); } static now(): number { return noon as number; } } as DateConstructor;
