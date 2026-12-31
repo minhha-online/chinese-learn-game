@@ -9,8 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 34, A house in a suitcase | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 33 (`l3s33c_end -> l3s34a_intro`, [plan](design/stage-34-plan.md)): the build, the unit tests, its own browser tests, the end of Stage 33 and the story test pass. Waiting for **Test game** on `main`. Its last step is `l3s34c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 35, Dinner for an empty chair | doing | Claude, 2026-12-30 | Built and tested on branch `claude/modest-bohr-a0150w` ([plan](design/stage-35-plan.md)): the build, the unit tests and its own 163 browser tests pass there. Waiting its turn: connects after Stage 34, whose last step must lead on to `l3s35a_intro`; add its three chapters to the story test then. It stands on Stage 29's branch, so the board lists clashes with Stages 27 and 29 until those are on `main`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 35, Dinner for an empty chair | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 02:20 UTC.** Built and tested on branch `claude/modest-bohr-a0150w` ([plan](design/stage-35-plan.md)): the build, the unit tests and its own 163 browser tests pass there. Waiting its turn: connects after Stage 34, whose last step must lead on to `l3s35a_intro`; add its three chapters to the story test then. It stands on Stage 29's branch, so the board lists clashes with Stages 27 and 29 until those are on `main`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 36, A cake by the half kilo | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-36` ([plan](design/stage-36-plan.md)): its own 172 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 35. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | Built and tested on branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)): its own 162 browser tests, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 36, whose last step must lead on to `l3s37a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 38, The panda's second shadow | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-38` ([plan](design/stage-38-plan.md)): its own 168 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 37. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
@@ -71,7 +70,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 31, North on the back | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 32, The crossing that never ends | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 33, Room zero | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| 34, A house in a suitcase | doing | - | See "Going on now" |
+| 34, A house in a suitcase | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 35, Dinner for an empty chair | doing | - | See "Going on now" |
 | 36, A cake by the half kilo | doing | - | See "Going on now" |
 | 37, The coat with nobody in it | doing | - | See "Going on now" |
@@ -167,7 +166,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-31, Claude: claimed Stage 57.
-- 2026-12-31, Claude, scheduled: Stage 34 is connected after Stage 33 (`l3s33c_end -> l3s34a_intro`), with 20 new words.
+- 2026-12-31, Claude, scheduled: Stage 34 is on `main` after Stage 33 (`l3s33c_end -> l3s34a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: stage migration, 0.1 to 1.3. The table of stages is written and checked by itself, a new stage gets its row with `npm run index:stages`, and old saves have a test.
 - 2026-12-31, Claude: Stage 55 is built and tested on its branch and waits its turn after Stage 54.
 - 2026-12-31, Codex published the [stage migration plan](docs/stage-migration-plan.md) and [index for Stages 1–33](docs/stages.md). Phase 0.1 is available to claim.
