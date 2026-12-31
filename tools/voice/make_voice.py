@@ -92,7 +92,7 @@ class Speaker:
         if any(w in text for w in ("啊，", "这只鞋", "两只大", "太干了", "纸底下")):
             return self.read(text).replace("ㄚ5,", "ㄚ1,").replace("ㄓㄜ4/ㄓ十3", "ㄓㄜ4/ㄓ十1").replace("ㄌ阳2ㄓ十3", "ㄌ阳3ㄓ十1").replace("ㄍㄢ4/ㄌㄜ5", "ㄍㄢ1/ㄌㄜ5").replace("ㄉㄧ3ㄒ压4", "ㄉㄧ3ㄒ压5")
         # A second syllable that the word list writes in full, and the tool makes light.
-        for word, short, full in (("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")):
+        for word, short, full in (("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1"), ("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1")):
             if word in text:
                 return self.read(text).replace(short, full)
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
