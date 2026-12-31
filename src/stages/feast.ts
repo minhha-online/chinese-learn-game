@@ -5,7 +5,6 @@ import { lineOf } from '../content/content';
 import type { Speech } from '../game/skill';
 import type { Both } from '../game/types';
 import { wonCard } from '../play/cards';
-import * as shared from '../play/craft';
 import type { Craft, Stand } from '../play/craft';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
@@ -19,6 +18,8 @@ import { fresh, poof } from '../play/feedback';
 import { onMeadow, place } from '../play/meadow/life';
 import { begin, fit, speech, tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
+import { craft, gaps, guess, impostor, lies, order, teach } from '../play/meadow/steps';
+export { craft, gaps, guess, impostor, lies, order, teach };
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
 export { fresh, poof };
@@ -30,15 +31,11 @@ export { show };
 export const MEAL = ['饭', '米饭', '面包', '面条儿', '饺子', '菜', '做', '做饭'], SHARE = ['多', '少', '一点儿', '一些', '些', '坐', '都'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
 
-export const craft: Craft = { later, settle: clearCloth, place, host: () => put('pigsy', -1.2, .1, { r: .3 }) };
-export const teach = shared.teach.bind(null, craft), impostor = shared.impostor.bind(null, craft), guess = shared.guess.bind(null, craft), lies = shared.lies.bind(null, craft), order = errands.bind(null, craft);
 const thing = (k: Thing) => (x: number, z: number): void => show(k, x, z);
 /** In a teaching scene: the thing itself appears behind the sheet. */
 const appears = (...ks: Thing[]) => (): void => { clearCloth(); ks.forEach((k, i) => show(k, (i - (ks.length - 1) / 2) * 1.8, -2)); burst(0, 1.5, -2, 28, GOLD); };
 /** Three signs, each with what is under it. */
 const honest = (hz: string, k: Thing, no: Both): Stand => ({ hz, under: thing(k), no }), liar = (hz: string, k: Thing, truth: string): Stand => ({ hz, under: thing(k), lies: true, truth });
-/** A player who has trouble writing finds a part of the character still there. */
-export const gaps = (parts: Record<string, number[]>): Record<string, number[]> => fit().ink === 'half' || fit().extra /* knows the words, but cannot write them */ ? parts : {};
 
 // ---- Who asks for something --------------------------------------------------------------------------------------------
 type Asker = 'ma' | 'ba' | 'mei' | 'pigsy' | 'eater';

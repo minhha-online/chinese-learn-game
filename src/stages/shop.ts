@@ -23,6 +23,8 @@ import { itsName } from './name';
 import { tell } from './picnic';
 import { child, mother, put, shine, show, thing } from '../play/props';
 import { CLOTH, ROOM, close, near } from '../play/views';
+import { hears } from '../play/meadow/steps';
+export { hears };
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
 export { ROOM, close, shine, thing };
@@ -36,8 +38,6 @@ const lane = at('lane');
 const inside = (s: Step, robe = true): Step => { const { enter } = s; return at('shop')(Object.assign(s, { enter: () => { hour(-.12); scenery.robe = robe; enter?.(); } })); };
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'rags', ...more }), tailor = (x: number, z: number, more: Partial<Guest> = {}): void => put('tailor', x, z, more);
 export const its = (): Both => V(itsName(), itsName());
-/** What a player who listens well hears, and what anybody else does. */
-export const hears = (short: string, full: string): string => lineOf(speech(false) === 'short' ? short : full);
 
 // ---- Chapter 1: the shop nobody finds ------------------------------------------------------------------------------------------
 const PLACES: Record<string, Spot & { hz: string; under: Thing }> = {

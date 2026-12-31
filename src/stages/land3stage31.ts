@@ -9,6 +9,7 @@ import { byEar, type Heard } from '../play/craft';
 import { counted, fresh, poof, told } from '../play/feedback';
 import { readable } from '../play/listen';
 import { hour, onMeadow, place } from '../play/meadow/life';
+import { at, beside, craft, gaps, hearFour, hears, impostor, lies, readTo, teach, tell } from '../play/meadow/steps';
 import { tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
@@ -20,12 +21,6 @@ import { halves } from '../play/text';
 import { FOUR, ROOM } from '../play/views';
 import { clearCloth, spread, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, gaps, impostor, lies, teach } from './feast';
-import { readTo } from './journey';
-import { at, beside } from './lost';
-import { tell } from './picnic';
-import { hears } from './shop';
-import { hearFour } from './stop';
 
 /** The new words of the three chapters (20 HSK 3 entries). */
 export const MAP_A = ['地图', '方向', '向', '北', '东', '南', '西'];
