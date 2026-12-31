@@ -53,6 +53,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 90, A rule in the margin | doing | Claude, 2026-12-31 | On branch `claude/project-thread-nq3ggx` ([plan](design/stage-90-plan.md)). Being built there; connects after Stage 89 |
 | Stage 91, Three tables and one task | doing | Claude, 2026-12-31 | On branch `claude/project-thread-ziuzmb` ([plan](design/stage-91-plan.md)). Being built there; connects after Stage 90 |
 | Stage 92, A bowl for every bank | doing | Claude, 2026-12-31 | On branch `claude/project-thread-qcjerx` ([plan](design/stage-92-plan.md)). Being built there; connects after Stage 91 |
+| Stage 93, The day between two dates | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wv2zc9` ([plan](design/stage-93-plan.md)). Being built there; connects after Stage 92 |
 
 ## Stages
 
@@ -150,7 +151,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 90, A rule in the margin | doing | - | See "Going on now" |
 | 91, Three tables and one task | doing | - | See "Going on now" |
 | 92, A bowl for every bank | doing | - | See "Going on now" |
-| 93, The day between two dates | todo | - | [Plan](design/stage-93-plan.md) ready. Connect after Stage 92 |
+| 93, The day between two dates | doing | - | See "Going on now" |
 | 94, The two ends of a letter | todo | - | [Plan](design/stage-94-plan.md) ready. Connect after Stage 93 |
 | 95, The apology in the sorting tray | todo | - | [Plan](design/stage-95-plan.md) ready. Connect after Stage 94 |
 | 96, A jar of rain | todo | - | [Plan](design/stage-96-plan.md) ready. Connect after Stage 95 |
@@ -191,6 +192,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 93.
 - 2026-12-31, Claude, scheduled: Stages 44 to 48 are on `main`; every test passed there.
 - 2026-12-31, Claude: claimed Stage 92.
 - 2026-12-31, Claude: Stage 88 is built and tested on its branch and waits its turn after Stage 87.
@@ -200,4 +202,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, roadmap thread: the old tree gets a ribbon for each day of practice, on `main`, **Test game** passed. The word-review roadmap is done.
 - 2026-12-31, Claude: Stage 87, A river of labels, is built and tested on its branch and waits its turn after Stage 86.
 - 2026-12-31, Claude: claimed Stage 89.
-- 2026-12-31, Claude: claimed Stage 88.
