@@ -45,6 +45,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 33 | [Room zero](../design/stage-33-plan.md) | [land3stage33](../src/stages/land3stage33.ts) | [roomzero](../src/world/roomzero.ts) | [roomzero](../data/stages/roomzero_lines.json) | [land3stage33](../tests/integration/land3stage33.spec.ts) | l3s33a, l3s33b, l3s33c |
 | 34 | [A house in a suitcase](../design/stage-34-plan.md) | [land3stage34](../src/stages/land3stage34.ts) | [moving](../src/world/moving.ts) | [moving](../data/stages/moving_lines.json) | [land3stage34](../tests/integration/land3stage34.spec.ts) | l3s34a, l3s34b, l3s34c |
 | 35 | [Dinner for an empty chair](../design/stage-35-plan.md) | [land3stage35](../src/stages/land3stage35.ts) | [dinner](../src/world/dinner.ts) | [dinner](../data/stages/dinner_lines.json) | [land3stage35](../tests/integration/land3stage35.spec.ts) | l3s35a, l3s35b, l3s35c |
+| 36 | [A cake by the half kilo](../design/stage-36-plan.md) | [land3stage36](../src/stages/land3stage36.ts) | [cakestall](../src/world/cakestall.ts) | [cake](../data/stages/cake_lines.json) | [land3stage36](../tests/integration/land3stage36.spec.ts) | l3s36a, l3s36b, l3s36c |
 <!-- /stages -->
 
 ## What to open next

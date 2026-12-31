@@ -33,5 +33,6 @@
   "32": {"world":["src/world/crossing.ts"],"lines":["data/stages/crossing_lines.json"],"tests":["tests/integration/land3stage32.spec.ts"]},
   "33": {"world":["src/world/roomzero.ts"],"lines":["data/stages/roomzero_lines.json"],"tests":["tests/integration/land3stage33.spec.ts"]},
   "34": {"world":["src/world/moving.ts"],"lines":["data/stages/moving_lines.json"],"tests":["tests/integration/land3stage34.spec.ts"]},
-  "35": {"world":["src/world/dinner.ts"],"lines":["data/stages/dinner_lines.json"],"tests":["tests/integration/land3stage35.spec.ts"]}
+  "35": {"world":["src/world/dinner.ts"],"lines":["data/stages/dinner_lines.json"],"tests":["tests/integration/land3stage35.spec.ts"]},
+  "36": {"world":["src/world/cakestall.ts"],"lines":["data/stages/cake_lines.json"],"tests":["tests/integration/land3stage36.spec.ts"]}
 }

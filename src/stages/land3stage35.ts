@@ -601,7 +601,7 @@ const THREE: Record<string, Step> = {
   }))),
   l3s35c_taste: room(tasteStep()),
   l3s35c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(DINNER_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s36a_intro', watch: () => ROOM, card: () => wonCard(DINNER_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s35a_intro') }],
     enter: () => { show('dnset', .6, -3.5, .8); show('dnchair', .6, -4.6, .95); cook(-1.1, -3.3, { r: .3, mood: 'cheer' }); host(-2.6, -2.5, { r: .4, mood: 'cheer' }); pig(2.4, -2.4, { r: -.4, mood: 'cheer' }); place(4.9, .7); tomorrow(...DINNER_C); sfx.win(); later(.6, () => say(lineOf('l3s35_not_here'))); },
     say: V('Cô đầu bếp đã ngồi vào bàn. Người khách vắng mặt luôn đứng dậy chụp ảnh trước miếng đầu tiên. Bánh cô thích vẫn ở ngoài chợ!', 'The cook has a seat at last. The missing guest always stood up to take pictures before the first bite. Her favourite cake is still at the market!'),
