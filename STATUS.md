@@ -188,7 +188,14 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
 | A0 · Protect existing browser saves | Claude (accounts thread), 2026-12-31 | on main | [Plan](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). The game warns when it cannot save and never writes over a save it cannot read. **Test game** passed (`9208c8d2`). Not checked: a real phone, the Vietnamese by a person |
 | A1 · Local durable saves and offline queue | Claude (accounts thread), 2026-12-31 | on main | [Plan](docs/accounts-and-personal-paths.md#a1-local-durability-and-boundaries). **Test game** passed (`9208c8d2`). Players do not meet it until sign-in (A3); a guest’s save is unchanged. Not checked: a real phone |
-| A2 · Private database and sync API | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#a2-cloud-data-and-api-contract). Pushed to main: migrations, sync API and 39 database tests pass on a local database; the game’s build is byte for byte the same. Waiting for **Test database** and **Test game**. Not checked: a hosted Supabase project (none exists yet). A3 to A5 and L1 to L4 follow in this thread, in the plan’s order |
+| A2 · Private database and sync API | Claude (accounts thread), 2026-12-31 | on main | [Plan](docs/accounts-and-personal-paths.md#a2-cloud-data-and-api-contract). **Test database** passed (`44c341bf`) and **Test game** passed (`b19a6a5d`). Not checked: a hosted Supabase project (none exists yet) |
+| A3 · Sign-in and account switching | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#a3-login-and-startup). Off for players until the three repository variables are set ([runbook](docs/accounts-runbook.md)). Tested against a local database only. Waiting for **Test game**. Not checked: real mail and SMTP, Google sign-in, a real phone, iPhone Safari, the Vietnamese by a person |
+| A4 · Cloud sync, import and recovery | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#a4-sync-import-and-recovery). Off with sign-in. Waiting for **Test game**. Not checked: two real devices, a hosted project |
+| A5 · Account release safety | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#a5-account-release) and [runbook](docs/accounts-runbook.md). Waiting for **Test game**. Not checked: backups, quota alerts and load on a hosted project |
+| L1 · Learning records per word | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#l1-learn-from-attempts). Guests keep them inside their one save. Waiting for **Test game**. X01 waits for this row |
+| L2 · Goals and mission catalogue | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#l2-goals-placement-and-catalogue). “Today’s practice” in the village, for everyone. Waiting for **Test game**. Not checked: the Vietnamese by a person |
+| L3 · Personal daily route | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#l3-choose-and-play-the-next-route). The suggestion card is hidden (`?suggest=on` shows it; `VITE_SUGGESTIONS=on` turns it on). Waiting for **Test game** |
+| L4 · Pilot and rollout | Claude (accounts thread), 2026-12-31 | doing | [Pilot guide](docs/accounts-pilot.md), queries and a load script are written. **The pilot has not been run**: it needs a hosted project and real testers. Load was measured on a local database only |
 | HSK 5 story, vocabulary and plans for Stages 104–183 | Codex, 2026-12-31 | doing | Design only. Preserve existing stage claims and cover all 1,591 entries |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
 | [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | - | todo | Independent. Claim only `mistakes` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
@@ -216,11 +223,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 - Play Stages 1 to 20, and say which are approved.
 - Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 20.
 - Have a native speaker listen to the recorded voice.
+- Accounts stay off until you create the Supabase project, set up its mail and add the repository variables: [docs/accounts-runbook.md](docs/accounts-runbook.md). Then comes the [pilot](docs/accounts-pilot.md).
 
 ## Latest
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude (accounts thread): pushed accounts (off until set up), per-word learning records and “Today’s practice” in the village; waiting for **Test game**.
 - 2026-12-31, Claude, scheduled: Stages 54 to 58, the first of HSK 4, are connected after Stage 53; waiting for **Test game**.
 - 2026-12-31, Claude: Stage 103, the last planned stage, is built and tested on branch `claude/project-thread-acdfuv`; it waits for Stage 102.
 - 2026-12-31, Claude, scheduled: Stage 53 is on `main` after Stage 52; every test passed there.
@@ -230,4 +239,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 49 is on `main` after Stage 48; every test passed there.
 - 2026-12-31, Claude: built Stage 102 on branch `claude/project-thread-gj4txb`; it waits its turn.
 - 2026-12-31, Claude: built Stage 101 on branch `claude/project-thread-kui7oc`; it waits its turn.
-- 2026-12-31, Claude: built Stage 99 on branch `claude/project-thread-h3nqvd`; it waits its turn.
