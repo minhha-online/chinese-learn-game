@@ -28,7 +28,7 @@ export const PRESS_C = ['严格', '负责', '负责人', '责任', '细心', '�
 const PRINTER = V('Bác thợ in', 'The printer'), MANAGER = V('Trưởng ca', 'The shift leader');
 
 /** In the factory, late at night. */
-const hall = (s: Step): Step => { const { enter } = s; return at('factory')(Object.assign(s, { enter: () => { hour(.12); enter?.(); } })); };
+const hall = (s: Step): Step => { const { enter } = s; return at('factory')(Object.assign(s, { enter: () => { hour(-.3); enter?.(); } })); };
 /** Somebody else than the one who stands there is heard. */
 const heard = (who: typeof PRINTER, s: Step): Step => Object.assign(s, { name: () => who });
 type Put = (x: number, z: number, more?: Partial<Guest>) => void;
@@ -495,7 +495,7 @@ const STEPS: Scene[] = [
 type Person = 'a' | 'b' | 'c' | 'd';
 type Role = 'zi' | 'size' | 'paper' | 'head';
 const PLACES: Record<Person, number> = { a: -4.2, b: -1.4, c: 1.4, d: 4.2 }, PEOPLE = Object.keys(PLACES) as Person[];
-const BADGE: Record<Role, Both2> = { zi: V('Thẻ ghi 检查字: người này soát chữ.', 'The badge says 检查字: this one checks the characters.'), size: V('Thẻ ghi 检查大小: người này đo cỡ.', 'The badge says 检查大小: this one checks the size.'), paper: V('Thẻ ghi 检查纸: người này xem giấy.', 'The badge says 检查纸: this one checks the paper.'), head: V('Thẻ ghi 负责人: đây là người phụ trách.', 'The badge says 负责人: this is the person in charge.') };
+const BADGE: Record<Role, Both2> = { zi: V('Thẻ ghi 字: người này soát chữ.', 'The badge says 字: this one checks the characters.'), size: V('Thẻ ghi 大小: người này đo cỡ.', 'The badge says 大小: this one checks the size.'), paper: V('Thẻ ghi 纸: người này xem giấy.', 'The badge says 纸: this one checks the paper.'), head: V('Thẻ ghi 负责人: đây là người phụ trách.', 'The badge says 负责人: this is the person in charge.') };
 type Both2 = ReturnType<typeof V>;
 const TO_ZI = V('请找负责检查字的人: người PHỤ TRÁCH soát CHỮ.', '请找负责检查字的人: whoever is IN CHARGE of checking CHARACTERS.'), TO_HEAD = V('请找这里的负责人: tìm NGƯỜI PHỤ TRÁCH ở đây.', '请找这里的负责人: the PERSON IN CHARGE here.');
 /** Between two rounds the badges change hands, so that the same words lead to somebody else: the badge counts and not the face. */
@@ -512,7 +512,7 @@ const badges = (): Step => {
   const s = byEar(craft, {
     who: 'villager', kind: 'T10', words: ['负责', '负责人'], from: [2.8, 4.8], folk: [], next: 'rv_s68c_stop', watch: FOUR, enter: () => { hand = 0; line4(); }, calm: line4,
     spots: Object.fromEntries(PEOPLE.map(p => [p, { x: PLACES[p], z: 1.1, y: 3.4, button: V('Người này', 'This person') }])),
-    say: V('Bốn người, bốn thẻ. Trưởng ca cần ai? Nghe rồi đọc thẻ!', 'Four people, four badges. Whom does the shift leader need? Listen, and read the badges!'), after: () => V('Người phụ trách ký tên: bước 3 in một dòng hai lần. Phải dừng máy lại!', 'The person in charge signs: step 3 prints one line twice. The press has to stop!'),
+    say: V('Bốn người, bốn thẻ: thẻ ghi việc người đó kiểm tra. Trưởng ca cần ai? Nghe rồi đọc thẻ!', 'Four people, four badges, and each says what that person checks. Whom does the shift leader need? Listen, and read the badges!'), after: () => V('Người phụ trách ký tên: bước 3 in một dòng hai lần. Phải dừng máy lại!', 'The person in charge signs: step 3 prints one line twice. The press has to stop!'),
     rounds: () => HANDS.map((h, i): Heard => ({
       line: hears(h.key, h.key + '_not'), need: h.need, words: h.words, next: h.next, win: () => { burst(PLACES[h.need], 1.6, -.4, 30, [0xffc23a, 0xfff1cf, 0xff8a2a]); sfx.good(); hand = Math.min(i + 1, HANDS.length - 1); },
       wrong: id => { const m = both(BADGE[h.who[id as Person]], h.meant); return V(`${m.vi} Nghe lại nhé.`, `${m.en} Listen again.`); },
@@ -523,7 +523,7 @@ const badges = (): Step => {
 
 /** The player stops the press at the doubled line. It asks for no word, so it counts for none. */
 const stop: Step = {
-  who: 'villager', name: () => PRINTER, label: V('Dừng máy ở dòng in hai lần', 'Stop the press at the doubled line'), next: 'rv_s68c_pig', apart: true, watch: () => FOUR,
+  who: 'villager', name: () => PRINTER, label: V('Dừng máy ở dòng in hai lần', 'Stop the press at the doubled line'), next: 'rv_s68c_pig', apart: true, max: 4, watch: () => FOUR,
   say: V('Dải giấy chạy qua, bốn mảnh địa chỉ. Mảnh nào in một dòng tới hai lần? Tới đó kéo cần dừng máy!', 'The strip of paper runs by, with four pieces of the address. Which piece has its line twice? Go there and pull the lever!'),
   after: V('Két! Máy đứng im. Bác thợ in vỗ vai chiếc máy: “Mày cũng 辛苦 rồi!”', 'Screech! The press stands still. The printer pats it on the side: “You are 辛苦 too!”'),
   enter: () => { clearCloth(); clearProps(); for (const p of PEOPLE) show(`nfrow${p}`, PLACES[p], -.7, .92); place(2.8, 4.8); },

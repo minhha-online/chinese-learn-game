@@ -52,7 +52,7 @@ const clip = (c: Ctx, x: number, y: number, w: number, h: number): void => { sla
 const paid = (k: Pay, on: boolean): THREE.Group => scene(`vtnf${k}${on}`, on ? WOODEN : FLAT, on ? C.gold : STEEL, (c, w, h) => {
   const late = k[0] === 'o', sky = !on ? '#d8d4e2' : late ? NIGHT : '#bfe6fb'; fill(c, w, h, on ? '#fff0d0' : '#eceaf2'); slab(c, w * .03, h * .05, w * .94, h * .43, h * .04, sky);
   if (on) { if (late) moon(c, w * .16, h * .27, h * .14); else sun(c, w * .17, h * .27, h * .1); } else if (late) { dot(c, w * .16, h * .27, h * .14, DIM); dot(c, w * .21, h * .235, h * .12, sky); } else { dot(c, w * .17, h * .27, h * .11, DIM); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; line(c, DIM, h * .025, [w * .17 + Math.cos(a) * h * .14, h * .27 + Math.sin(a) * h * .14], [w * .17 + Math.cos(a) * h * .18, h * .27 + Math.sin(a) * h * .18]); } }
-  text(c, late ? '22:00' : '17:00', w * .63, h * .275, h * .33, !on ? DIM : late ? '#ffffff' : INK); worker(c, w * .17, h * .72, h * .125, late ? GREEN_COAT : SKY, on); envelope(c, w * .64, h * .74, w * .62, h * .42, k[1] === 'f' ? '¥500' : '¥300', on);
+  text(c, late ? '22:00' : '17:00', w * .63, h * .275, h * .33, !on ? DIM : late ? '#ffffff' : INK); worker(c, w * .17, h * .72, h * .125, late ? GREEN_COAT : SKY, on); slab(c, w * .32, h * .5, w * .65, h * .47, h * .04, on ? DOT : DIM); slab(c, w * .345, h * .54, w * .6, h * .39, h * .02, on ? '#ffe9a0' : '#ffffff'); text(c, k[1] === 'f' ? '¥500' : '¥300', w * .645, h * .745, h * .33, on ? DOT : INK);
 });
 const GREEN_COAT = '#3f9a62';
 /** A ticket inside the frame that the standard asks for. */
@@ -61,12 +61,12 @@ const sample = (k: Sample, on: boolean): THREE.Group => scene(`vtnf${k}${on}`, o
   slab(c, x, y, W, H, 0, on ? '#bfe6d0' : '#d8d4e2'); if (fits) ticket(c, x + w * .012, y + h * .016, W - w * .024, H - h * .032, k[0] === 'd', on); else ticket(c, x + w * .012, y + H * .4, W * .6, H * .59, k[0] === 'd', on);
   c.strokeStyle = on ? LEAF : DIM; c.lineWidth = h * .035; c.setLineDash([h * .08, h * .045]); c.strokeRect(x, y, W, H); c.setLineDash([]);
 });
-const HAIR: Record<Person, [string, string]> = { a: ['#e0523a', '#5a3424'], b: ['#2f78c4', '#c8c4d0'], c: ['#3f9a62', '#1f1a24'], d: ['#8a5fb0', '#c86a2a'] }, ROLE: Record<Role, string> = { zi: '检查字', size: '检查大小', paper: '检查纸', head: '负责人' };
+const HAIR: Record<Person, [string, string]> = { a: ['#e0523a', '#5a3424'], b: ['#2f78c4', '#c8c4d0'], c: ['#3f9a62', '#1f1a24'], d: ['#8a5fb0', '#c86a2a'] }, ROLE: Record<Role, string> = { zi: '字', size: '大小', paper: '纸', head: '负责人' };
 /** An inspector. Hair, coat and glasses stay with the person, and only the badge changes hands. */
 const inspector = (p: Person, r: Role): THREE.Group => scene(`vtnfb${p}${r}`, TILE, BLUE, (c, w, h) => {
-  fill(c, w, h, '#e6f2fb'); const [coat, hair] = HAIR[p], x = w * .5, y = h * .27, k = h * .17; face(c, x, y, k, coat, hair); if (p === 'a') { c.fillStyle = GOLD; c.beginPath(); c.arc(x, y - k * .3, k * .98, Math.PI, 0); c.fill(); slab(c, x - k * 1.3, y - k * .4, k * 2.6, k * .2, k * .08, GOLD); } if (p === 'b') dot(c, x, y - k * 1.15, k * .42, hair); if (p === 'c') oval(c, x, y + k * .75, k * .62, k * .34, hair); if (p === 'd') for (const s of [-1, 1]) dot(c, x + s * k * 1.05, y + k * .3, k * .42, hair);
+  fill(c, w, h, '#e6f2fb'); const [coat, hair] = HAIR[p], x = w * .5, y = h * .22, k = h * .14; face(c, x, y, k, coat, hair); if (p === 'a') { c.fillStyle = GOLD; c.beginPath(); c.arc(x, y - k * .3, k * .98, Math.PI, 0); c.fill(); slab(c, x - k * 1.3, y - k * .4, k * 2.6, k * .2, k * .08, GOLD); } if (p === 'b') dot(c, x, y - k * 1.15, k * .42, hair); if (p === 'c') oval(c, x, y + k * .75, k * .62, k * .34, hair); if (p === 'd') for (const s of [-1, 1]) dot(c, x + s * k * 1.05, y + k * .3, k * .42, hair);
   glad(c, x, y, k); if (p === 'b' || p === 'c') for (const s of [-1, 1]) { c.strokeStyle = p === 'b' ? DOT : INK; c.lineWidth = k * .09; c.beginPath(); c.arc(x + s * k * .36, y + k * .08, k * .26, 0, 7); c.stroke(); }
-  slab(c, w * .04, h * .58, w * .92, h * .38, h * .05, r === 'head' ? DOT : SKY); slab(c, w * .065, h * .61, w * .87, h * .32, h * .03, '#ffffff'); text(c, ROLE[r], w * .5, h * .785, h * (ROLE[r].length > 3 ? .275 : .3), r === 'head' ? DOT : INK);
+  slab(c, w * .04, h * .47, w * .92, h * .5, h * .05, r === 'head' ? DOT : SKY); slab(c, w * .07, h * .5, w * .86, h * .44, h * .03, '#ffffff'); text(c, ROLE[r], w * .5, h * .74, h * (r === 'head' ? .36 : .42), r === 'head' ? DOT : INK);
 });
 const LINES: Record<Person, [string, number]> = { a: ['回声村', 1], b: ['河边路', 1], c: ['五号', 2], d: ['小满收', 1] };
 /** One piece of the paper strip, with its line. */
