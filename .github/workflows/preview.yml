@@ -1,0 +1,107 @@
+name: Preview game
+
+on:
+  push:
+    branches: ['**']
+    paths-ignore: ['*.md', 'design/**', 'docs/**', 'production/**', 'tools/handover/**', '.github/workflows/handover.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: preview-game-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: github.ref_type == 'branch' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          VITE_ACCOUNTS: 'off'
+      - run: npm run test:unit
+      - name: Check opening, gameplay, saving and reloading
+        run: npx playwright test tests/integration/square.spec.ts
+      - name: Package only the tested website
+        run: tar -czf preview.tar.gz dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: game-preview
+          path: preview.tar.gz
+          compression-level: 0
+          retention-days: 2
+          if-no-files-found: error
+
+  publish:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # No checkout, game scripts, or pull request builds in this job.
+    steps:
+      - name: Check Cloudflare setup
+        id: setup
+        env:
+          READY: ${{ secrets.CLOUDFLARE_ACCOUNT_ID != '' && secrets.CLOUDFLARE_API_TOKEN != '' }}
+        run: |
+          echo "ready=$READY" >> "$GITHUB_OUTPUT"
+          if [[ "$READY" != true ]]; then
+            echo "::warning::Cloudflare is not connected. Download game-preview from this run."
+            echo '### Preview checked, no website uploaded' >> "$GITHUB_STEP_SUMMARY"
+            echo 'Add CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN to Actions secrets and run Preview game again.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/download-artifact@v4
+        if: steps.setup.outputs.ready == 'true'
+        with:
+          name: game-preview
+      - uses: actions/setup-node@v4
+        if: steps.setup.outputs.ready == 'true'
+        with:
+          node-version: 24
+      - name: Prepare static files and Wrangler
+        if: steps.setup.outputs.ready == 'true'
+        run: |
+          tar -xzf preview.tar.gz
+          test -f dist/index.html
+          test ! -e dist/_worker.js
+          npm install --prefix "$RUNNER_TEMP/cli" --no-save wrangler@4.177.0
+      - name: Publish a Cloudflare Pages preview
+        if: steps.setup.outputs.ready == 'true'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          PROJECT: chinese-learn-game-${{ github.repository_id }}
+          WRANGLER_SEND_METRICS: 'false'
+          WRANGLER_OUTPUT_FILE_PATH: ${{ runner.temp }}/pages.jsonl
+        shell: bash
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          status=$(curl -sS -H "$auth" -o project.json -w '%{http_code}' "$api/$PROJECT")
+          if [[ "$status" == 404 ]]; then
+            curl -fsS -H "$auth" -H 'Content-Type: application/json' \
+              -d "{\"name\":\"$PROJECT\",\"production_branch\":\"unused-production\"}" \
+              "$api" > project.json
+          fi
+          jq -e '.success and .result.production_branch == "unused-production" and (.result.source == null)' project.json >/dev/null
+          branch=preview-main
+          if [[ "$GITHUB_REF_NAME" != main ]]; then
+            branch="preview-$(printf %s "$GITHUB_REF_NAME" | sha256sum | cut -c1-16)"
+          fi
+          "$RUNNER_TEMP/cli/node_modules/.bin/wrangler" pages deploy dist \
+            --project-name "$PROJECT" --branch "$branch" --commit-hash "$GITHUB_SHA"
+          url=$(jq -er 'select(.type == "pages-deploy-detailed" and .environment == "preview") | .url' "$WRANGLER_OUTPUT_FILE_PATH")
+          curl -fsS --retry 5 --retry-all-errors "$url/" -o served.html
+          cmp dist/index.html served.html
+          echo "### [Play this preview]($url)" >> "$GITHUB_STEP_SUMMARY"
+          echo "Guest saves only. This public preview has passed quick checks. Full results are in Test game on main." >> "$GITHUB_STEP_SUMMARY"

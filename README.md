@@ -3,6 +3,7 @@
 A story game for learning Chinese, played in the browser, with help in Vietnamese and English.
 
 - **Play it:** https://minhha-online.github.io/chinese-learn-game/
+- [Play a preview and set up Cloudflare Pages](docs/previews.md)
 - **What is done and what is left:** [STATUS.md](STATUS.md)
 - **Rules for every AI working here:** [AGENTS.md](AGENTS.md)
 - **How to work with the AIs:** [docs/working-with-ais.md](docs/working-with-ais.md)
