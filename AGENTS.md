@@ -19,6 +19,22 @@ No job belongs to one AI. Take any unclaimed work in `STATUS.md`, and write your
 
 `CLAUDE.md`, `.claude/`, `design/`, `docs/` and `production/` hold Claude Code's workflow. Other AIs can ignore its tooling, but read the plan and design notes for the work they claim.
 
+## Find what to read
+
+[docs/stages.md](docs/stages.md) lists the files of every stage by number. Read `STATUS.md`, claim, then open only what the change needs:
+
+| Change | Read |
+|---|---|
+| A puzzle or an answer | The stage's row, its logic and its browser test |
+| Something said | Also its dialogue file; find the line's key in the logic. The key names the voice clip too |
+| A prop or the scenery | Also its world file |
+| The way from one stage to the next, or a save | `tests/integration/story.spec.ts`, `tests/integration/old_saves.spec.ts` and `src/stages/picnic.ts` |
+| A new stage | Its plan in `design/`, and the newest stage as an example |
+
+New scenery goes in its own world file and is installed with `addScene` (`src/world/scenes.ts`, props named `s<stage>_…`), so `src/world/picnic.ts` stays unchanged.
+
+Leave `prototypes/`, `research/`, `production/`, `studio-tests/`, `docs/engine-reference/` and `.claude/` out, unless the work is about them.
+
 ## One connected story
 
 The person's rule, for every AI:
@@ -27,20 +43,20 @@ The person's rule, for every AI:
 - Always connect every stage to the others in the main game, even a stage that starts a whole new adventure. The end of a stage leads on to the next, and the story says why.
 - A player starting from the beginning must be able to reach every stage by playing, on the one normal save. Never leave a stage that opens only by a hidden address.
 - From the end of a stage the player can go on, or rest in the village and carry on another day.
-- Stages can be built side by side, but link them into the story one at a time, in order (next section).
+- Stages can be built side by side, but link them into the story in order (next section).
 - Add each new stage to `tests/integration/story.spec.ts`, which plays the story from one stage to the next.
 - Who has to be seen in each scene goes into `checkSight([...])` (`tests/integration/meadow.ts`): it opens each scene once, for everybody in it, on a desktop and a phone. Don't write a copy of it for one stage.
 - The game brings its own fonts (`src/fonts.ts`), so text is as tall here as on GitHub and on a player's phone. Text painted on a sign uses its `FONT`. Never set room aside for another machine's font.
 
 ## Many stages at the same time
 
-Build side by side, connect one at a time. The issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3) shows whose turn it is, which names clash and which stage is free. `node tools/handover/handover.mjs` says the same, fresh from GitHub, in any account.
+Build side by side, connect in order. The issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3) shows whose turn it is, which names clash and which stage is free. `node tools/handover/handover.mjs` says the same, fresh from GitHub, in any account.
 
 1. **Claim** the stage: make your branch, then `node tools/handover/handover.mjs claim next <your name>` (or a stage's number for `next`). It changes `STATUS.md` on `main` for you, and two chats cannot get the same stage.
 2. **Build and test** on that branch, and push the branch so the work is not lost. Change files that other stages share (such as `src/main.ts`, `data/stages/stages.json`, `src/play/cards.ts`) as little as possible.
-3. **Wait your turn:** write "Waiting its turn" in your row, and connect only when `node tools/handover/handover.mjs turn <stage>` says yes: the stage before yours is on `main` and the newest finished **Test game** there passes. `wait <stage>` asks again by itself until it is your turn. If it names a clash, the later stage renames. While you wait, change nothing on `main` for this stage except its `STATUS.md` row.
-4. **Connect:** run `node tools/handover/handover.mjs connect <stage> <your name>` first. It marks the row on `main`, so that nobody else connects the same stage; if it refuses, stop. A scheduled Claude session of the person's connects a stage whose turn has come and whose branch has been quiet for an hour. Then pull `main` into your branch, link your stage after the last one, run the tests listed above and the story test, then push to `main`.
-5. **Stay** until **Test game** passes with your stage in it. If it fails, fix it; the next stage waits.
+3. **Wait your turn:** write "Waiting its turn" in your row, and connect only when `node tools/handover/handover.mjs turn <stage>` says yes: the stage before yours is on `main` and the newest finished **Test game** there passes. `wait <stage>` asks again by itself until it is your turn. Up to five stages that wait in a row may connect together (step 4). If it names a clash, the later stage renames. While you wait, change nothing on `main` for this stage except its `STATUS.md` row.
+4. **Connect:** run `node tools/handover/handover.mjs connect <stage> <your name>` first. It marks the row on `main`, so that nobody else connects the same stage; if it refuses, stop. With `--batch 5` it also marks the stages waiting right after yours, five in all at most (the person's choice, 2026-12-31): merge and link them one by one, in order, each in its own commit, run the tests of every one of them and the story test once on the whole batch, and push once. If **Test game** fails, find the stage at fault and fix it before the next batch. A scheduled Claude session of the person's connects a stage whose turn has come and whose branch has been quiet for an hour. Then pull `main` into your branch, link your stage after the last one, run `npm run index:stages` (it adds your stage to `docs/stages.md`; read the record it writes) and `npm run check:stages`, run the tests listed above and the story test, then push to `main`.
+5. **Stay** until **Test game** passes with your stages in it. If it fails, fix it; the next stage waits.
 
 On one computer, give each AI its own copy of the project folder, so they don't overwrite each other's work.
 
