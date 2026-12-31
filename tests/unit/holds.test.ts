@@ -146,6 +146,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['举办', '举行'], ['有趣', '好笑'], ['好笑', '幽默'], ['笑话', '开玩笑'], ['加入', '参加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['部', '场'], ['话剧', '京剧'], ['话剧', '电视剧'], ['艺术', '动作'], ['活泼', '幽默'], ['活动', '加入']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the echo in the wire (Stage 101)', () => {
+    for (const [a, b] of [['由于', '因为'], ['因此', '所以'], ['使', '让'], ['将', '将要'], ['与', '和'], ['改变', '变化']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['由于', '因此'], ['原因', '引起'], ['由', '与'], ['加快', '将要'], ['直接', '正常'], ['乱', '改变']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the quiet line (Stage 97)', () => {
     for (const [a, b] of [['也许', '可能'], ['要是', '如果'], ['不管', '无论'], ['不必', '不用'], ['却', '然而'], ['尽管', '虽然']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['要是', '尽管'], ['通', '恐怕'], ['无法', '只好'], ['任何', '不论'], ['是否', '再说'], ['不必', '却']]) expect(holds(a, b), a + b).toBe(false);
