@@ -1,0 +1,108 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { AGAIN_GAP, AGAIN_MOST, deal, done, newRound, rate } from '../../src/game/flashcards';
+import { collected, filtered, isDue, matches, noFilter, prefixOf, reached, stageRows, star } from '../../src/game/collection';
+import { meet, miss, newSave, readSave } from '../../src/game/progress';
+import type { Word } from '../../src/game/words';
+import { DAY, RULES } from './fixtures';
+
+const word = (id: string, hanzi: string, pinyin: string, vi: string, en: string): Word => ({ id, hanzi, pinyin, meaning: { vi, en }, hsk_level: 1, example: { hanzi, pinyin, meaning: { vi, en } } });
+const WATER = word('hsk1_0193', '水', 'shuǐ', 'nước', 'water'), DAUGHTER = word('hsk2_0001', '女儿', "nǚ’ér", 'con gái', 'daughter');
+const LONG = word('hsk2_0002', '长', 'cháng', 'dài', 'long'), GROW = word('hsk2_0003', '长', 'zhǎng', 'lớn lên', 'to grow');
+const ALL = new Map([WATER, DAUGHTER, LONG, GROW].map(w => [w.id, w]));
+
+describe('search', () => {
+  it('finds by hanzi, by pinyin with or without tone marks, and by either meaning', () => {
+    for (const q of ['水', 'shui', 'shuǐ', 'SHUI', 'nuoc', 'nước', 'wat']) expect(matches(WATER, q), q).toBe(true);
+    for (const q of ['nver', 'nuer', 'nǚ ér', 'con gai']) expect(matches(DAUGHTER, q), q).toBe(true);
+    expect(matches(WATER, 'xyz')).toBe(false);
+  });
+  it('keeps to the tone that was typed', () => {
+    expect(matches(LONG, 'cháng')).toBe(true);
+    expect(matches(LONG, 'chǎng')).toBe(false);
+    expect(matches(GROW, 'zhang')).toBe(true);
+  });
+});
+
+describe('the collection', () => {
+  const save = newSave();
+  meet(save, LONG.id); meet(save, WATER.id); meet(save, 'hsk9_9999'); miss(save, GROW.id, 'T5', DAY, RULES);
+  save.words[WATER.id].due = DAY;
+
+  it('holds every met word once, newest first, and keeps two readings apart', () => {
+    expect(collected(save, ALL).map(w => w.id)).toEqual([GROW.id, WATER.id, LONG.id]);
+  });
+  it('narrows by star, difficulty, due day and stage together', () => {
+    star(save, WATER.id);
+    const words = collected(save, ALL), ids = (f: Partial<ReturnType<typeof noFilter>>, stage: Set<string> | null = null) => filtered(words, save, { ...noFilter(), ...f }, DAY, stage).map(w => w.id);
+    expect(ids({ starred: true })).toEqual([WATER.id]);
+    expect(ids({ difficult: true })).toEqual([GROW.id]);
+    expect(ids({ due: true })).toEqual([WATER.id]);
+    expect(ids({}, new Set([LONG.id]))).toEqual([LONG.id]);
+    expect(isDue(save, LONG.id, DAY)).toBe(false);
+    star(save, WATER.id);
+    expect(save.favorites).toEqual([]);
+  });
+});
+
+describe('favorites in a save', () => {
+  it('are none in an older save, and are kept without repeats or junk', () => {
+    expect(readSave(JSON.stringify({ v: 1, words: {} })).favorites).toEqual([]);
+    expect(readSave(JSON.stringify({ favorites: ['hsk1_0193', 'hsk1_0193', 'nonsense', 4] })).favorites).toEqual(['hsk1_0193']);
+  });
+});
+
+describe('stages', () => {
+  const rows = stageRows(readFileSync('docs/stages.md', 'utf8'));
+  const stageOf = (step: string): number | undefined => rows.find(r => r.prefixes.includes(prefixOf(step)))?.n;
+
+  it('are read from the table of docs/stages.md', () => {
+    expect(rows.map(r => r.n)).toEqual(rows.map((_, i) => i + 1));
+    expect(stageOf('na_intro')).toBe(10);
+    expect(stageOf('l3s29b_end')).toBe(29);
+    expect(prefixOf('rv_s54a_intro')).toBe('rv_s54a');
+  });
+  it('cover every chapter of the story test', () => {
+    const list = /^const CHAPTERS = (\[\[.*\]\]);$/m.exec(readFileSync('tests/integration/story.spec.ts', 'utf8'))![1];
+    for (const [, step] of list.matchAll(/'(\w+_intro)'/g)) expect(stageOf(step), step).toBeGreaterThanOrEqual(9);
+  });
+  it('are not opened before the player gets there', () => {
+    expect(reached(0, {}, stageOf)).toBe(true);
+    expect(reached(2, { mountain: 'x' }, stageOf)).toBe(false);
+    expect(reached(1, { mountain: 'x' }, stageOf)).toBe(true);
+    expect(reached(7, { picnic: 'na_intro' }, stageOf)).toBe(true);
+    expect(reached(10, { picnic: 'na_intro' }, stageOf)).toBe(true);
+    expect(reached(11, { picnic: 'na_intro' }, stageOf)).toBe(false);
+  });
+});
+
+describe('flashcards', () => {
+  const ids = ['hsk1_0001', 'hsk1_0002', 'hsk1_0003', 'hsk1_0004', 'hsk1_0005', 'hsk1_0006'];
+  it('deal the least known first, at most as many as asked, each once', () => {
+    const save = newSave();
+    save.practice = { [ids[0]]: { rating: 3, day: DAY }, [ids[1]]: { rating: 1, day: DAY }, [ids[2]]: { rating: 2, day: DAY - 1 } };
+    expect(deal([...ids, ids[0]], save)).toEqual([ids[3], ids[4], ids[5], ids[1], ids[2], ids[0]]);
+    expect(deal(ids, save, 5)).toHaveLength(5);
+    expect(deal(ids.slice(0, 2), save, 5)).toHaveLength(2);
+  });
+  it('bring a missed card back a few cards later, and let it go after enough misses', () => {
+    const save = newSave(), r = newRound(ids.slice(0, 5));
+    rate(r, save, 0, DAY);
+    expect(r.queue.indexOf(ids[0])).toBe(AGAIN_GAP);
+    for (let i = 0; i < 40 && r.queue.length; i++) rate(r, save, r.queue[0] === ids[0] ? 0 : 2, DAY);
+    expect(r.queue).toEqual([]);
+    expect(r.misses[ids[0]]).toBe(AGAIN_MOST);
+    expect(r.missed).toEqual([ids[0]]);
+    expect(done(r)).toBe(5);
+  });
+  it('never touch what the tests found out', () => {
+    const save = newSave();
+    miss(save, ids[0], 'T5', DAY, RULES);
+    const before = structuredClone({ words: save.words, skills: save.skills, gates: save.gates, at: save.at, day: save.day });
+    const r = newRound([ids[0]]);
+    rate(r, save, 3, DAY + 9);
+    expect({ words: save.words, skills: save.skills, gates: save.gates, at: save.at, day: save.day }).toEqual(before);
+    expect(readSave(JSON.stringify(save)).practice).toEqual(save.practice);
+    expect(readSave(JSON.stringify({ practice: { [ids[0]]: { rating: 9, day: 1 }, junk: { rating: 1, day: 1 } } })).practice).toEqual({});
+  });
+});

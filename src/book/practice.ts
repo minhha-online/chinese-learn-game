@@ -1,0 +1,104 @@
+// Flashcards in the My Words window: a few cards or all of a list, asked by sight, by meaning or by ear.
+import { canHear, say } from '../audio';
+import { book, hanVietOf } from '../content/content';
+import { deal, done, newRound, rate, type Mode, type Rating, type Round } from '../game/flashcards';
+import type { Word } from '../game/words';
+import { drawn } from '../play/panel';
+import { T, V, save, store, today } from '../play/play';
+import { dialog, el, esc, own } from './ui';
+
+export const QUICK = 5;
+const RATINGS = [V('Chưa nhớ', 'Again'), V('Khó', 'Hard'), V('Được', 'Good'), V('Dễ', 'Easy')];
+
+let pool: string[] = [], mode: Mode = 'hanzi', round: Round | null = null, open = false, spoke = '';
+/** Where Back goes, and how the window's head is made, as book.ts has it. */
+let leave: () => void = () => {}, head: (title: string) => HTMLElement;
+export function plugPractice(o: { head: typeof head }): void { head = o.head; }
+
+/** Asks how to practice these words. back: what the window shows when the player steps out. */
+export function setUp(ids: readonly string[], back: () => void): void { pool = [...new Set(ids)].filter(id => book.byId.has(id)); leave = back; round = null; paintSetUp(); }
+
+function start(ids: readonly string[]): void { round = newRound(ids); open = false; spoke = ''; paintCard(); }
+
+function paintSetUp(): void {
+  const rows: HTMLElement[] = [head(T(V('Ôn thẻ', 'Flashcards')))];
+  const body = el('div', '', { className: 'one setup' });
+  if (!pool.length) body.append(el('p', esc(T(V('Chưa có chữ nào để ôn. Chơi tiếp, gặp chữ nào là chữ ấy tự vào sổ.', 'There is nothing to practice yet. Play on: every word you meet writes itself into the book.'))), { className: 'note' }));
+  else {
+    body.append(el('p', `${pool.length} ${esc(T(V('từ', pool.length === 1 ? 'word' : 'words')))}`, { className: 'note' }));
+    const modes = el('div', '', { className: 'chips' });
+    for (const [m, label] of [['hanzi', V('Chữ Hán → nghĩa', 'Characters → meaning')], ['meaning', V('Nghĩa → chữ Hán', 'Meaning → characters')], ['audio', V('Nghe → từ', 'Sound → word')]] as const) {
+      const b = own(esc(T(label)), () => { mode = m; for (const x of modes.children) x.setAttribute('aria-pressed', String(x === b)); });
+      b.setAttribute('aria-pressed', String(mode === m));
+      modes.append(b);
+    }
+    const go = el('div', '', { className: 'sound' });
+    if (pool.length > QUICK) go.append(own(esc(T(V(`Nhanh ${QUICK} thẻ`, `Quick ${QUICK}`))), () => start(deal(pool, save, QUICK)), 'hot'));
+    go.append(own(`${esc(T(V('Ôn tất cả', 'Practice all')))} (${pool.length})`, () => start(deal(pool, save)), pool.length > QUICK ? '' : 'hot'));
+    body.append(modes, go);
+  }
+  body.append(own(esc(T(V('Quay lại', 'Back'))), leave));
+  rows.push(body);
+  dialog.replaceChildren(...rows);
+  dialog.querySelector<HTMLElement>('.hot')?.focus();
+}
+
+const face = (cls: string, html: string): HTMLElement => el('div', html, { className: cls });
+
+function paintCard(): void {
+  const r = round!, id = r.queue[0];
+  if (id === undefined) { paintEnd(); return; }
+  const w: Word = book.byId.get(id)!, key = book.key(w), audible = canHear(key);
+  // With no sound, a card that asks by ear asks by meaning instead.
+  const asks: Mode = mode === 'audio' && !audible ? 'meaning' : mode, body = el('div', '', { className: 'one card' });
+  body.append(el('p', `${done(r) + 1}/${r.total}`, { className: 'count' }));
+  if (mode === 'audio' && !audible) body.append(face('note', esc(T(V('Không nghe được, nên thẻ này hỏi bằng nghĩa.', 'No sound, so this card asks by meaning.')))));
+  const sound = el('div', '', { className: 'sound' });
+  if (asks === 'audio' || open) {
+    if (audible) sound.append(own(esc(T(V('Nghe lại', 'Hear again'))), () => say(key)), own(esc(T(V('Nghe chậm', 'Slowly'))), () => say(key, true)));
+  }
+  if (!open) {
+    if (asks === 'hanzi') body.append(face('big', drawn(w.hanzi)));
+    else if (asks === 'meaning') body.append(face('m', esc(T(w.meaning))));
+    else body.append(face('m', esc(T(V('Nghe và đoán xem đó là từ nào.', 'Listen: which word is it?')))));
+    const show = own(esc(T(V('Xem đáp án', 'Show answer'))), () => { open = true; paintCard(); }, 'hot show');
+    body.append(sound, show);
+  } else {
+    const hv = hanVietOf(w.hanzi);
+    body.append(face('big', drawn(w.hanzi)), face('p', esc(w.pinyin)), face('m', esc(T(w.meaning))));
+    if (save.lang === 'vi' && hv) body.append(face('v', `Hán Việt: ${esc(hv)}`));
+    body.append(sound, face('note', esc(T(V('Bạn nhớ chữ này đến đâu?', 'How well did you know it?')))));
+    const rates = el('div', '', { className: 'rates' });
+    RATINGS.forEach((label, i) => { const b = own(`${esc(T(label))} <small>${i + 1}</small>`, () => answer(i as Rating)); b.dataset.rate = String(i); rates.append(b); });
+    body.append(rates);
+  }
+  body.append(own(esc(T(V('Dừng lại', 'Stop'))), paintEnd, 'stop'));
+  dialog.replaceChildren(head(T(V('Ôn thẻ', 'Flashcards'))), body);
+  dialog.querySelector<HTMLElement>(open ? '[data-rate="2"]' : '.show')?.focus();
+  if (asks === 'audio' && !open && spoke !== `${id}:${r.queue.length}`) { spoke = `${id}:${r.queue.length}`; say(key); }
+}
+
+function answer(rating: Rating): void {
+  if (!round || !open) return;
+  rate(round, save, rating, today()); store();
+  open = false; paintCard();
+}
+
+function paintEnd(): void {
+  const r = round!, body = el('div', '', { className: 'one end' }), seen = done(r);
+  body.append(el('p', esc(T(V(`Đã xong ${seen}/${r.total} thẻ.`, `${seen} of ${r.total} cards done.`))), { className: 'm' }));
+  if (r.missed.length) {
+    body.append(el('p', `${esc(T(V('Chưa nhớ', 'Missed')))}: ${r.missed.map(id => `<span lang="zh">${drawn(book.byId.get(id)!.hanzi)}</span>`).join(' · ')}`));
+    body.append(own(esc(T(V('Ôn lại chữ chưa nhớ', 'Retry missed'))), () => start(deal(r.missed, save)), 'hot'));
+  }
+  body.append(own(esc(T(V('Về câu chuyện', 'Back to story'))), () => dialog.close(), r.missed.length ? '' : 'hot'), own(esc(T(V('Quay lại sổ', 'Back to the book'))), leave));
+  round = null;
+  dialog.replaceChildren(head(T(V('Ôn thẻ', 'Flashcards'))), body);
+  dialog.querySelector<HTMLElement>('.hot')?.focus();
+}
+
+/** 1 to 4 rate the card once its answer is shown. */
+dialog.addEventListener('keydown', e => {
+  const n = ['1', '2', '3', '4'].indexOf(e.key);
+  if (n >= 0 && round && open && !e.repeat) { e.preventDefault(); answer(n as Rating); }
+});

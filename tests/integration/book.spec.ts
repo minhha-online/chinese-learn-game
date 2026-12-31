@@ -1,0 +1,171 @@
+// My Words (docs/word-review-plan.md, P0.1): an older save finds its words, stars one and finds it again, on a desktop and a phone, in both languages.
+import { expect, test, type Page } from '@playwright/test';
+import OLD from './old_saves.json' with { type: 'json' };
+import { KEY, Player } from './player';
+import { putSave } from './saves';
+
+const WATER = 'hsk1_0193', DAY = 99999;
+const record = { met: true, heard: 1, read: 0, used: 0, remembered: 0, kinds: ['T5'], streak: 1, misses: 0, missed_in: null, escaped: false, last: 1, due: 2, step: 0 };
+/** A player in the village who has met water and tea. */
+const VILLAGE = { v: 1, lang: 'vi', words: { [WATER]: record, hsk1_0017: { ...record, misses: 1, due: null } }, at: { square: 'intro', here: 'square' }, day: DAY, gates: [], skills: { listen: '', read: '', write: '' } };
+
+async function open(page: Page, save: object, query = 'scene=play&render=cheap'): Promise<Player> {
+  await putSave(page, save); const p = new Player(page); await p.open(query); await p.wait(5); return p;
+}
+const stored = (p: Player): Promise<{ words: object; favorites: string[]; at: object; skills: object; gates: object }> => p.page.evaluate(k => JSON.parse(localStorage.getItem(k)!), KEY);
+const book = (page: Page) => page.locator('#book');
+const rows = (page: Page) => page.locator('#book ul.words li');
+
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) {
+  test(`find a word, star it, reload and find it again (${name})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const p = await open(page, VILLAGE), before = await p.state();
+    await page.locator('#bBook').click();
+    await expect(rows(page)).toHaveCount(2);
+    await page.getByRole('searchbox').fill('shui');
+    await expect(rows(page)).toHaveCount(1);
+    await page.locator(`[data-star="${WATER}"]`).click();
+    await page.locator(`[data-id="${WATER}"]`).click();
+    for (const text of ['shuǐ', 'nước', 'Trong truyện', 'Wǒ xiǎng hē shuǐ.', 'Ví dụ', 'Mẹo nhớ']) if (text !== 'Mẹo nhớ') await expect(book(page)).toContainText(text);
+    await p.shot(`book-word-${name}`);
+    await page.getByRole('button', { name: 'Nghe', exact: true }).click();
+    expect(await page.evaluate(() => window.game!.events)).toContain('say 水');
+    await page.keyboard.press('Escape');
+    await expect(book(page)).toBeHidden();
+    await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
+    await page.locator('#bBook').click();
+    await page.getByRole('button', { name: '★ Đã đánh sao' }).click();
+    await expect(rows(page)).toHaveCount(1);
+    await p.shot(`book-list-${name}`);
+    const s = await stored(p);
+    expect(s.favorites).toEqual([WATER]);
+    expect(s).toMatchObject({ words: VILLAGE.words, skills: VILLAGE.skills, gates: VILLAGE.gates });
+    expect((await p.state()).quest).toBe(before.quest);
+    expect(p.errors).toEqual([]);
+  });
+}
+
+test('the story stands still while the book is open, and goes on where it was', async ({ page }) => {
+  const p = await open(page, VILLAGE);
+  await page.keyboard.press('KeyJ'); await expect(book(page)).toBeVisible();
+  const before = await p.state();
+  await page.evaluate(() => { window.game!.hold('KeyW', true); window.game!.press('Enter'); window.game!.step(120); window.game!.hold('KeyW', false); });
+  expect(await p.state()).toEqual(before);
+  await page.getByRole('searchbox').fill(' wasd ');
+  await page.keyboard.press('Escape');
+  await p.key('Enter');
+  expect(p.errors).toEqual([]);
+});
+
+test('the answers stay hidden while a test is on', async ({ page }) => {
+  const p = await open(page, { ...VILLAGE, at: { square: 'intro', here: 'square' } });
+  for (let i = 0; i < 12 && !(await p.state()).kind; i++) await p.answer();
+  expect((await p.state()).kind).not.toBe('');
+  await page.locator('#bBook').click();
+  await expect(book(page)).toContainText('tạm giấu đáp án');
+  await expect(rows(page)).toHaveCount(0);
+  expect(p.errors).toEqual([]);
+});
+
+test('an empty book says so, from the title screen, in English too', async ({ page }) => {
+  const p = await open(page, { ...VILLAGE, words: {}, at: {}, day: null, lang: 'en' }, 'render=cheap');
+  await page.getByRole('button', { name: 'My Words', exact: true }).click();
+  await expect(book(page)).toContainText('The book is empty still');
+  await p.shot('book-empty');
+  await page.getByRole('button', { name: 'Close' }).click();
+  expect((await p.state()).quest).toBeDefined();
+  expect(p.errors).toEqual([]);
+});
+
+test('a stage lists only the words met in it, and nothing from stages not reached', async ({ page }) => {
+  const { save } = OLD['in the middle of Stage 31'], p = await open(page, { ...save, lang: 'vi', day: DAY, at: { ...save.at, picnic: 'l3s31b_intro' } });
+  await page.keyboard.press('KeyJ');
+  const select = page.locator('#book select'), values = await select.locator('option').evaluateAll(o => o.map(x => Number((x as HTMLOptionElement).value)));
+  expect(Math.max(...values)).toBeLessThanOrEqual(31);
+  await select.selectOption('31');
+  const n = await rows(page).count(), ids = await page.locator('#book [data-id]').evaluateAll(b => b.map(x => (x as HTMLElement).dataset.id!));
+  expect(n).toBeGreaterThan(0);
+  for (const id of ids) expect(Object.keys(save.words)).toContain(id);
+  await p.shot('book-stage');
+  expect(p.errors).toEqual([]);
+});
+
+test('the words of a lesson open from its last card', async ({ page }) => {
+  const { save } = OLD['in the middle of Stage 31'], p = await open(page, { ...save, day: DAY, lang: 'vi' });
+  await p.until('l3s31b_end', 90);
+  await p.wait(200);
+  await page.getByRole('button', { name: 'Xem lại các chữ này' }).click();
+  await expect(book(page)).toContainText('Chữ của bài này');
+  await expect(rows(page)).toHaveCount(7);
+  await p.shot('book-lesson');
+  expect(p.errors).toEqual([]);
+});
+
+// Flashcards (P0.2): from a word, a list and a stage, on the first day, with nothing due, and back to the same scene.
+const show = (page: Page) => page.getByRole('button', { name: 'Xem đáp án' });
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) {
+  test(`practice one word, rate it, and nothing graded changes (${name})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const p = await open(page, VILLAGE), before = await p.state();
+    await page.locator('#bBook').click();
+    await page.locator(`[data-id="${WATER}"]`).click();
+    await page.getByRole('button', { name: 'Ôn thẻ từ này' }).click();
+    await page.getByRole('button', { name: /^Ôn tất cả/ }).click();
+    await expect(page.getByText('shuǐ')).toHaveCount(0);
+    await p.shot(`card-front-${name}`);
+    await show(page).click();
+    await expect(book(page)).toContainText('shuǐ');
+    await p.shot(`card-back-${name}`);
+    await page.getByRole('button', { name: /^Được/ }).click();
+    await expect(book(page)).toContainText('Đã xong 1/1 thẻ.');
+    await page.getByRole('button', { name: 'Về câu chuyện' }).click();
+    await expect(book(page)).toBeHidden();
+    const s = await stored(p) as Awaited<ReturnType<typeof stored>> & { practice: Record<string, { rating: number }> };
+    expect(s.practice[WATER].rating).toBe(2);
+    expect(s).toMatchObject({ words: VILLAGE.words, skills: VILLAGE.skills, gates: VILLAGE.gates, at: VILLAGE.at });
+    expect(await p.state()).toEqual(before);
+    expect(p.errors).toEqual([]);
+  });
+}
+
+test('a missed card comes back, can be left, and is offered again; keys answer too', async ({ page }) => {
+  const p = await open(page, VILLAGE);
+  await page.keyboard.press('KeyJ');
+  await page.getByRole('button', { name: 'Ôn thẻ các từ này' }).click();
+  await page.getByRole('button', { name: /^Ôn tất cả/ }).press('Enter');
+  await show(page).press('Enter');
+  await page.keyboard.press('1');
+  for (let i = 0; i < 6 && await show(page).count(); i++) { await show(page).press('Enter'); await page.keyboard.press((await book(page).innerText()).includes('nước') ? '1' : '3'); }
+  await expect(page.getByRole('button', { name: 'Ôn lại chữ chưa nhớ' })).toBeVisible();
+  await page.getByRole('button', { name: 'Ôn lại chữ chưa nhớ' }).click();
+  await expect(show(page)).toBeVisible();
+  await page.getByRole('button', { name: 'Dừng lại' }).click();
+  await expect(book(page)).toContainText('Đã xong 0/');
+  expect(p.errors).toEqual([]);
+});
+
+test('with the sound off, a card asked by ear is asked by meaning', async ({ page }) => {
+  const p = await open(page, VILLAGE);
+  await page.getByRole('button', { name: 'Tắt tiếng' }).click();
+  await page.locator('#bBook').click();
+  await page.getByRole('button', { name: 'Ôn thẻ các từ này' }).click();
+  await page.getByRole('button', { name: 'Nghe → từ' }).click();
+  await page.getByRole('button', { name: /^Ôn tất cả/ }).click();
+  await expect(book(page)).toContainText('Không nghe được');
+  expect(p.errors).toEqual([]);
+});
+
+test('Review on the title screen practices an old stage without replaying it, with nothing due', async ({ page }) => {
+  const { save } = OLD['in the middle of Stage 31'], words = Object.fromEntries(Object.entries(save.words).map(([id, r]) => [id, { ...(r as object), due: null }]));
+  const p = await open(page, { ...save, words, lang: 'vi', day: DAY }, 'render=cheap');
+  await page.getByRole('button', { name: 'Ôn tập', exact: true }).click();
+  await page.getByRole('button', { name: 'Quay lại' }).click();
+  await page.locator('#book select').selectOption({ index: 1 });
+  await page.getByRole('button', { name: 'Ôn thẻ các từ này' }).click();
+  await page.getByRole('button', { name: 'Nhanh 5 thẻ' }).click();
+  await expect(book(page)).toContainText('1/5');
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('button', { name: 'Ôn tập', exact: true })).toBeFocused();
+  expect((await stored(p)).at).toMatchObject(save.at);
+  expect(p.errors).toEqual([]);
+});
