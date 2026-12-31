@@ -32,6 +32,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 53, One second after | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-53` ([plan](design/stage-53-plan.md)): its own 173 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 52. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 54, The print that walks | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-54` ([plan](design/stage-54-plan.md)): its own 164 browser tests (3 failed at first; those 3 passed after the fix, the other 161 were not run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 53, whose `l3s53c_end` must lead on to `rv_s54a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 55, A village under a dot | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-55` ([plan](design/stage-55-plan.md)). Being built there; connects after Stage 54 |
+| Stage 56, The bus with no last stop | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-56` ([plan](design/stage-56-plan.md)). Being built there; connects after Stage 55 |
 
 ## Stages
 
@@ -92,7 +93,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 53, One second after | doing | - | See "Going on now" |
 | 54, The print that walks | doing | - | See "Going on now" |
 | 55, A village under a dot | doing | - | See "Going on now" |
-| 56, The bus with no last stop | todo | - | [Plan](design/stage-56-plan.md) ready. Connect after Stage 55 |
+| 56, The bus with no last stop | doing | - | See "Going on now" |
 | 57, Sixty seconds to the hour | todo | - | [Plan](design/stage-57-plan.md) ready. Connect after Stage 56 |
 | 58, The circular detour | todo | - | [Plan](design/stage-58-plan.md) ready. Connect after Stage 57 |
 | 59, The suitcase in the sky | todo | - | [Plan](design/stage-59-plan.md) ready. Connect after Stage 58 |
@@ -163,6 +164,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 56.
 - 2026-12-31, Claude: Stage 54, the first with HSK 4 words, is built and tested on its branch and waits its turn after Stage 53.
 - 2026-12-31, Claude: claimed Stage 55.
 - 2026-12-31, Claude, scheduled: Stage 32 is on `main` after Stage 31 (`l3s31c_end -> l3s32a_intro`), with 20 new words; every test passed there.
@@ -172,4 +174,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude, scheduled: Stage 30 is on `main` after Stage 29 (`l3s29c_end -> l3s30a_intro`), with 20 new words; every test passed there. 得 as *děi* is named `得:hsk3_0087`, like every word written the same; the branch's own `ids` lists are gone.
 - 2026-12-30, Claude, scheduled: Stage 29, the first of Land 3 (HSK 3), is on `main` after Stage 28 (`zc_end -> l3s29a_intro`); every test passed there. 还, 只, 长, 得 and 地 now have a second reading in the book, so checks ask them in a sentence.
 - 2026-12-30, Claude, scheduled: Stage 28 is on `main` after Stage 27 (`jc_end -> za_intro`), the end of Land 2; every test passed there. Both words written 过 can be learned in its ticket book.
-- 2026-12-30, Claude: Stage 27 is on `main` after Stage 26 (`gc_end -> ja_intro`); every test passed there.
