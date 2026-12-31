@@ -72,6 +72,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 60 | [Twenty keys and no guests](../design/stage-60-plan.md) | [land4stage60](../src/stages/land4stage60.ts) | [inn](../src/world/inn.ts) | [inn](../data/stages/inn_lines.json) | [land4stage60](../tests/integration/land4stage60.spec.ts) | rv_s60a, rv_s60b, rv_s60c |
 | 61 | [Return to nobody](../design/stage-61-plan.md) | [land4stage61](../src/stages/land4stage61.ts) | [parcel](../src/world/parcel.ts) | [parcel](../data/stages/parcel_lines.json) | [land4stage61](../tests/integration/land4stage61.spec.ts) | rv_s61a, rv_s61b, rv_s61c |
 | 62 | [The waterfall on a stamp](../design/stage-62-plan.md) | [land4stage62](../src/stages/land4stage62.ts) | [stamp](../src/world/stamp.ts) | [stamp](../data/stages/stamp_lines.json) | [land4stage62](../tests/integration/land4stage62.spec.ts) | rv_s62a, rv_s62b, rv_s62c |
+| 63 | [Rain on a dry day](../design/stage-63-plan.md) | [land4stage63](../src/stages/land4stage63.ts) | [weather](../src/world/weather.ts) | [weather](../data/stages/weather_lines.json) | [land4stage63](../tests/integration/land4stage63.spec.ts) | rv_s63a, rv_s63b, rv_s63c |
 <!-- /stages -->
 
 ## What to open next

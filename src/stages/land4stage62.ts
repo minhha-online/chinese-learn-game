@@ -588,7 +588,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Thảo nào nó im lặng: thác nước là tấm rèm giấy khô ran! Phía sau có gì đó...', 'No wonder it makes no sound: the waterfall is a curtain of dry paper! And behind it...'),
   })), .52),
   rv_s62c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(STAMP_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s63a_intro', watch: () => ROOM, card: () => wonCard(STAMP_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s62a_intro') }],
     enter: () => { show('vwstation', -2.8, -3.9, .95); guide(-.3, -2.7, { r: .2, mood: 'cheer' }); it(1.6, -2.5, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...STAMP_C); sfx.win(); later(.6, () => say(lineOf('rv_s62_paper'))); },
     say: V('Sau rèm là một trạm thời tiết. Nó ghi: mưa suốt cả tháng! Mà ở đây khô ran. Hôm khác mình tìm hiểu nhé!', 'Behind the curtain stands a weather station. It says: a whole month of rain! But it is dry here. Let’s look into it another day!'),

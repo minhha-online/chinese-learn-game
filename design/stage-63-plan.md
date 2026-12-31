@@ -94,7 +94,7 @@ Both stations send to one ink reservoir. The first witness to the mix-up runs th
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-63`. Run `node tools/handover/handover.mjs claim 63 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage63.ts`, focused test `tests/integration/land4stage63.spec.ts`. Put `design/stage-63-plan.md` in the first three lines of the module. Use `rv_s63_` for local dialogue and `rv_s63a_`, `rv_s63b_`, `rv_s63c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s62c_end` → `rv_s63a_intro`. Verify the live exit of Stage 62. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 62 (`rv_s62c_end -> rv_s63a_intro`).
 - **Exit** · `rv_s63c_end` → rv_s64a_intro. Let the Stage 64 owner wire the next link. Keep Rest available.
 - **Specific test** · Distinguish gān from gàn. Check negative temperatures with both chart orientations.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.
