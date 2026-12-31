@@ -181,7 +181,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
 | Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1, 3.2 (`src/story/resume.ts`) and 3.3 (`src/play/meadow/`: timers, support and lifecycle; `picnic.ts` still passes the old names on). No stage folder has moved. **Test game** passed with 3.3. Now on 3.4, separate scene installation, one scene at a time |
 | Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
-| A0 · Protect existing browser saves | - | todo | [First assignment](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). Cover read and write failures, preserve old saves and show a bilingual warning. Next A1 and A2. |
+| A0 · Protect existing browser saves | Claude (accounts thread), 2026-12-31 | doing | [First assignment](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). Cover read and write failures, preserve old saves and show a bilingual warning. Next A1 and A2. |
 
 ## Waiting for the person
 
