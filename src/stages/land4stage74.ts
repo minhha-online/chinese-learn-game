@@ -119,7 +119,7 @@ const ONE: Record<string, Step> = {
   rv_s74a_intro: room(halves(tell({
     who: 'villager', name: () => TEACHER, line: () => 'rv_s74_listen', next: 'rv_s74a_teach1', watch: ROOM,
     enter: () => { fresh(); show('rctape', -2.6, -3.8, .95); teacher(.2, -2.6, { r: -.2, mood: 'wave' }); pupil(1.8, -2.5, { r: -.4 }); place(4.9, .7); },
-    text: () => V('Tiếng chuông hóa ra là băng ghi âm một buổi điểm danh, lời đáp của một đứa trẻ bị cắt mất. Thầy giáo cũ bật lại: mọi giọng lẫn lộn cả lên. “上课了，请大家听。”', 'The bell turns out to be a recording of a roll call, and one child’s reply has been cut off. The old teacher plays it again, and all the voices come out jumbled. “上课了，请大家听。”'),
+    text: () => V('Cả nhóm mang máy ghi âm tới lớp học cũ. Trong buổi điểm danh ấy, tiếng đáp “到…” của một đứa trẻ bị cắt ngang. Thầy giáo cũ bật lại: mọi giọng lẫn lộn cả lên. “上课了，请大家听。”', 'They take the recorder to the old classroom. In that roll call, one child’s “到…” breaks off halfway. The old teacher plays it again, and all the voices come out jumbled. “上课了，请大家听。”'),
   }))),
   rv_s74a_teach1: room(teach({
     who: 'sandy', next: 'rv_s74a_signs',
@@ -694,7 +694,7 @@ const THREE: Record<string, Step> = {
   rv_s74c_film: room(halves(tell({
     who: 'villager', name: () => V('Giọng trên cuộn băng thứ hai', 'The voice on the second tape'), line: () => 'rv_s74_here', next: 'rv_s74c_end', watch: ROOM,
     enter: () => { fresh(); show('rctape', -2.6, -3.8, .95); show('rclist', 2.6, -3.8, .95); teacher(-.6, -2.6, { r: .2 }); keeper(1, -2.6, { r: -.2 }); place(4.9, .7); },
-    text: () => V('Tiếng đáp đã ở đó từ đầu: “老师，我在呢！” Bạn ấy đáp theo cách nói của làng mình. Người ghi sổ nghe ra một từ khác, rồi gạch mất cái tên.', 'The reply was there all along: “老师，我在呢！” The child answered in the village’s own way. The clerk heard a different word, and struck the name out.'),
+    text: () => V('Sau tiếng “到…” đứt ngang còn cả một câu: “老师，我在呢！” Bạn ấy đáp theo cách nói của làng mình. Người ghi sổ nghe ra một từ khác, rồi gạch mất cái tên.', 'After the broken-off “到…” comes a whole sentence: “老师，我在呢！” The child answered in the village’s own way. The clerk heard a different word, and struck the name out.'),
   }))),
   rv_s74c_end: room({
     who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(REGISTER_C, g),

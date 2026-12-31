@@ -1088,6 +1088,27 @@ export const PICTURES: Record<string, Picture> = {
   责任: W('<path d="M26 24A8 8 0 1 0 27 24M74 24A8 8 0 1 0 75 24M50 48A7 7 0 1 0 51 48M12 90V58Q12 46 26 46Q36 46 42 68M88 90V58Q88 46 74 46Q64 46 58 68M38 92V80Q38 70 50 70Q62 70 62 80V92"/>', '责 bổn phận + 任 gánh lấy: TRÁCH NHIỆM.', '责 a duty + 任 to take it on: RESPONSIBILITY.'),
   细心: W('<path d="M40 10A30 30 0 1 0 41 10M62 62L92 92M40 54L26 40A8 8 0 0 1 40 30A8 8 0 0 1 54 40Z"/>', '细 nhỏ, mảnh + 心 lòng: để tâm cả chuyện nhỏ, CẨN THẬN.', '细 fine + 心 the heart: a mind for small things, CAREFUL.'),
   粗心: W('<path d="M14 10H86V90H14ZM28 28H72M28 44H72M28 60H44M56 56L76 76M76 56L56 76"/>', '粗 thô, to + 心 lòng: bỏ sót chuyện nhỏ, CẨU THẢ.', '粗 rough + 心 the heart: small things slip by, CARELESS.'),
+  /* Stage 71: a family of postmarks. */
+  家庭: W('<path d="M10 46L50 12L90 46M20 38V88H80V38M34 60a6 6 0 1 0 .1 0M66 60a6 6 0 1 0 .1 0M50 70a4 4 0 1 0 .1 0"/>', '家 nhà + 庭 sân: cả nhà dưới một mái, GIA ĐÌNH.', '家 home + 庭 courtyard: everybody under one roof, a FAMILY.'),
+  父母: W('<path d="M32 20a9 9 0 1 0 .1 0M68 20a9 9 0 1 0 .1 0M32 38V66L22 88M32 66L42 88M68 38L56 70H80L68 38M62 70V88M74 70V88"/>', '父 cha + 母 mẹ: BỐ MẸ.', '父 father + 母 mother: PARENTS.'),
+  父亲: W('<path d="M40 14a10 10 0 1 0 .1 0M40 34V66L28 90M40 66L52 90M22 50L40 40L58 50M62 66H88V84H62ZM70 66V58H80V66"/>', '父 cha + 亲 thân: CHA, gọi trang trọng.', '父 father + 亲 close kin: FATHER, said with respect.'),
+  母亲: W('<path d="M40 14a10 10 0 1 0 .1 0M40 34L24 70H56L40 34M32 70V90M48 70V90M62 46a7 7 0 1 0 .1 0M54 66Q64 56 74 66"/>', '母 mẹ + 亲 thân: MẸ, gọi trang trọng.', '母 mother + 亲 close kin: MOTHER, said with respect.'),
+  父女: W('<path d="M30 16a9 9 0 1 0 .1 0M30 34V66L20 88M30 66L40 88M70 42a7 7 0 1 0 .1 0M70 56L58 78H82L70 56M66 78V88M74 78V88M30 46L62 62"/>', '父 cha + 女 con gái: CHA và CON GÁI (không phải "phụ nữ").', '父 father + 女 daughter: a FATHER and DAUGHTER, the two of them.'),
+  父子: W('<path d="M30 16a9 9 0 1 0 .1 0M30 34V66L20 88M30 66L40 88M70 42a7 7 0 1 0 .1 0M70 56V72L62 88M70 72L78 88M30 46L70 62"/>', '父 cha + 子 con trai: CHA và CON TRAI.', '父 father + 子 son: a FATHER and SON.'),
+  母女: W('<path d="M32 18a9 9 0 1 0 .1 0M32 36L18 68H46L32 36M26 68V88M38 68V88M72 40a7 7 0 1 0 .1 0M72 54L60 76H84L72 54M68 76V88M76 76V88M42 50L66 62"/>', '母 mẹ + 女 con gái: MẸ và CON GÁI.', '母 mother + 女 daughter: a MOTHER and DAUGHTER.'),
+  母子: W('<path d="M32 18a9 9 0 1 0 .1 0M32 36L18 68H46L32 36M26 68V88M38 68V88M72 42a7 7 0 1 0 .1 0M72 56V74L64 88M72 74L80 88M42 50L72 60"/>', '母 mẹ + 子 con trai: MẸ và CON TRAI.', '母 mother + 子 son: a MOTHER and SON.'),
+  孙女: W('<path d="M30 12a8 8 0 1 0 .1 0M30 26V46M50 34a7 7 0 1 0 .1 0M50 48V60M72 56a7 7 0 1 0 .1 0M72 70L60 88H84L72 70M30 26L50 44M50 52L72 68"/>', '孙 cháu + 女 gái: CHÁU GÁI (cách bà hai đời).', '孙 grandchild + 女 girl: a GRANDDAUGHTER, two generations down.'),
+  孙子: W('<path d="M30 12a8 8 0 1 0 .1 0M30 26V46M50 34a7 7 0 1 0 .1 0M50 48V60M72 56a7 7 0 1 0 .1 0M72 70V80L64 90M72 80L80 90M30 26L50 44M50 52L72 68"/>', '孙 cháu + 子: CHÁU TRAI.', '孙 grandchild + 子: a GRANDSON.'),
+  亲戚: W('<path d="M24 20a8 8 0 1 0 .1 0M50 14a8 8 0 1 0 .1 0M76 20a8 8 0 1 0 .1 0M24 36V70M50 30V66M76 36V70M24 50L50 44L76 50M16 82H84"/>', '亲 thân + 戚 thích: HỌ HÀNG.', '亲 close + 戚 kin: RELATIVES.'),
+  兄弟: W('<path d="M30 20a10 10 0 1 0 .1 0M30 40V66L20 88M30 66L40 88M70 32a9 9 0 1 0 .1 0M70 50V70L62 88M70 70L78 88M30 50L70 58"/>', '兄 anh + 弟 em trai: ANH EM.', '兄 elder brother + 弟 younger brother: BROTHERS.'),
+  俩: P('<path d="M34 18a9 9 0 1 0 .1 0M66 18a9 9 0 1 0 .1 0M34 36V66L26 88M34 66L42 88M66 36V66L58 88M66 66L74 88M34 46L66 46"/>', '亻 người + 两 hai: HAI người.', '亻 person + 两 two: the TWO of them.'),
+  年龄: W('<path d="M18 58H82V86H18ZM18 58Q18 46 34 46H66Q82 46 82 58M32 46V32M50 46V28M68 46V32M32 22V24M50 16V20M68 22V24"/>', '年 năm + 龄 tuổi: TUỔI, đếm nến trên bánh.', '年 year + 龄 years of age: AGE, count the candles.'),
+  儿童: W('<path d="M30 24a9 9 0 1 0 .1 0M30 40V62L20 84M30 62L40 84M14 46L46 46M70 58a12 12 0 1 0 .1 0M58 70H82M70 58V82"/>', '儿 nhỏ + 童 trẻ: TRẺ EM.', '儿 small + 童 child: CHILDREN.'),
+  少年: W('<path d="M36 14a9 9 0 1 0 .1 0M36 30V60L26 88M36 60L46 88M20 42L52 42M58 50H86V76H58ZM72 50V76"/>', '少 ít + 年 tuổi: THIẾU NIÊN, chừng mười mấy.', '少 few + 年 years: a TEENAGER.'),
+  青年: W('<path d="M36 12a9 9 0 1 0 .1 0M36 28V62L26 90M36 62L46 90M18 44L36 36L60 46M58 58H86V84H58ZM66 58V50H78V58"/>', '青 xanh + 年: tuổi xanh, THANH NIÊN.', '青 green + 年 years: the green years, a YOUNG person.'),
+  中年: W('<path d="M36 14a9 9 0 1 0 .1 0M36 30V62L26 90M36 62L46 90M20 46L52 46M58 60H90M58 60V84H90V60M64 52H84V60"/>', '中 giữa + 年: giữa đời, TRUNG NIÊN.', '中 middle + 年 years: MIDDLE AGE.'),
+  老年: W('<path d="M44 18a9 9 0 1 0 .1 0M44 34Q30 46 36 62L28 90M36 62L48 90M40 46L68 54M70 48Q78 44 76 54V90"/>', '老 già + 年: TUỔI GIÀ, chống gậy.', '老 old + 年 years: OLD AGE, with a stick.'),
+  生: P('<path d="M50 90V34M50 58Q30 56 26 40Q46 36 50 58M50 46Q70 44 76 26Q54 24 50 46M20 90H80"/>', '生: mầm nhú lên, SINH ra.', '生: a shoot comes up, to be BORN, to give birth.'),
   // Stage 72, A toast with an empty glass (HSK 4).
   聚: P('<path d="M50 40A10 10 0 1 0 51 40M50 8V28M42 20L50 28L58 20M50 92V72M42 80L50 72L58 80M8 50H28M20 42L28 50L20 58M92 50H72M80 42L72 50L80 58"/>', '取 ở trên, ba người ở dưới: đông người TỤ lại một chỗ.', '取 on top and three people below: many people GATHER.'),
   聚餐: W('<path d="M10 56H90M18 56Q18 90 50 90Q82 90 82 56M34 40Q28 30 36 22M50 40Q44 30 52 22M66 40Q60 30 68 22M88 8L70 50M96 14L76 50"/>', '聚 tụ họp + 餐 bữa ăn: LIÊN HOAN, ăn chung.', '聚 to gather + 餐 a meal: to DINE TOGETHER.'),
@@ -1109,6 +1130,27 @@ export const PICTURES: Record<string, Picture> = {
   爱情: W('<path d="M36 70Q4 46 10 26Q18 10 30 18L36 26L42 18Q56 10 62 28Q66 46 36 70ZM66 90Q42 72 48 58Q54 48 62 54L66 60L70 54Q80 48 86 60Q90 74 66 90Z"/>', '爱 yêu + 情 tình cảm: TÌNH YÊU.', '爱 to love + 情 feelings: LOVE.'),
   浪漫: W('<path d="M70 10A18 18 0 1 0 90 32A14 14 0 0 1 70 10ZM6 70Q18 60 30 70T54 70T78 70T96 70M6 86Q18 76 30 86T54 86T78 86T96 86M26 54V30M26 14A8 8 0 1 0 27 14"/>', '浪 sóng + 漫 tràn khắp: LÃNG MẠN.', '浪 waves + 漫 all over: ROMANTIC.'),
   约会: W('<path d="M10 20H56V84H10ZM10 38H56M22 10V28M44 10V28M33 74Q14 60 20 50Q28 44 33 54Q38 44 46 50Q52 60 33 74M78 34A9 9 0 1 0 79 34M66 88Q66 60 78 60Q90 60 90 88"/>', '约 hẹn + 会 gặp: HẸN HÒ.', '约 to arrange + 会 to meet: a DATE.'),
+  // Stage 73, A bell in a dream (HSK 4).
+  院子: W('<path d="M10 92V44H90V92M10 56H90M24 44V92M38 44V92M62 44V92M76 44V92M50 34V14M40 22Q50 6 60 22"/>', '院 sân có tường + 子: cái SÂN.', '院 a walled yard + 子: a COURTYARD.'),
+  收拾: W('<path d="M20 90L52 34M14 68L44 86M40 12L60 24M66 56H94V90H66ZM62 56H98"/>', '收 gom lại + 拾 nhặt lên: DỌN DẸP.', '收 to gather in + 拾 to pick up: to TIDY UP.'),
+  整理: W('<path d="M10 30H38V88H10ZM42 20H70V88H42ZM74 40H94V88H74ZM24 42V52M56 32V44M84 52V62"/>', '整 ngay ngắn + 理 sắp xếp: SẮP XẾP cho gọn.', '整 neat + 理 to arrange: to SORT OUT.'),
+  毛巾: W('<path d="M8 20H92M28 20V84H72V20M28 66H72M28 74H72"/>', '毛 lông mềm + 巾 tấm vải: cái KHĂN.', '毛 soft fur + 巾 a cloth: a TOWEL.'),
+  纸巾: W('<path d="M12 56H88V90H12ZM34 56Q30 24 48 34Q62 8 66 36Q78 34 66 56"/>', '纸 giấy + 巾 khăn: KHĂN GIẤY.', '纸 paper + 巾 cloth: a TISSUE.'),
+  牙膏: W('<path d="M14 62L58 28L74 46L30 80ZM58 28L70 18L84 34L74 46M22 70L38 88M80 14Q92 8 90 22"/>', '牙 răng + 膏 chất sệt: KEM ĐÁNH RĂNG.', '牙 tooth + 膏 paste: TOOTHPASTE.'),
+  厕所: W('<path d="M22 92V8H78V92ZM34 30L40 52L46 36L52 52L58 30M68 30Q58 40 68 52M68 64H70"/>', '厕 chỗ đi vệ sinh + 所 nơi: NHÀ VỆ SINH.', '厕 a privy + 所 a place: a TOILET.'),
+  卫生: W('<path d="M50 8L84 22Q84 70 50 92Q16 70 16 22ZM34 50L46 62L68 36"/>', '卫 giữ gìn + 生 sự sống: VỆ SINH.', '卫 to guard + 生 life: HYGIENE.'),
+  日常: W('<path d="M12 18H88V88H12ZM12 36H88M30 8V26M70 8V26M24 52H36M44 52H56M64 52H76M24 70H36M44 70H56M64 70H76"/>', '日 ngày + 常 thường: HẰNG NGÀY.', '日 day + 常 constant: DAILY.'),
+  平常: W('<path d="M10 50H90M20 66H80M30 82H70M50 14A14 14 0 1 0 51 14"/>', '平 bằng phẳng + 常 thường: BÌNH THƯỜNG, ngày thường.', '平 level + 常 usual: ORDINARY, usually.'),
+  散步: W('<path d="M36 16A9 9 0 1 0 37 16M36 34L34 62L20 90M34 62L50 90M36 40L58 54M72 80Q78 74 82 80M84 92Q90 86 94 92"/>', '散 thong thả + 步 bước: ĐI DẠO.', '散 loose and easy + 步 a step: to TAKE A WALK.'),
+  外出: W('<path d="M14 92V14H52V92ZM42 54H44M50 54H92M76 36L94 54L76 72"/>', '外 bên ngoài + 出 đi ra: RA NGOÀI.', '外 outside + 出 to go out: to BE OUT.'),
+  晚安: W('<path d="M60 8A24 24 0 1 0 86 44A19 19 0 0 1 60 8ZM10 76H90V92H10ZM16 62H40V76H16ZM14 30H30L14 48H30"/>', '晚 buổi tối + 安 yên: CHÚC NGỦ NGON.', '晚 evening + 安 peace: GOOD NIGHT.'),
+  早晨: W('<path d="M8 70H92M26 70A24 24 0 0 1 74 70M50 36V18M24 46L14 34M76 46L86 34M20 84H80"/>', '早 sớm + 晨 rạng đông: BUỔI SÁNG SỚM.', '早 early + 晨 dawn: EARLY MORNING.'),
+  醒: P('<path d="M14 56Q50 22 86 56Q50 88 14 56ZM50 46A10 10 0 1 0 51 46M50 8V24M22 14L30 28M78 14L70 28"/>', '酉 vò rượu + 星 sao: hết say, TỈNH dậy.', '酉 a wine jar + 星 a star: clear-headed, to WAKE.'),
+  '着:hsk4_0920': P('<path d="M16 44Q32 60 50 44M24 52L18 60M42 52L48 60M62 14H80L62 36H80M80 56H92L80 72H92"/>', '着 đọc zháo: mắt khép được rồi, ngủ ĐƯỢC. (zhe là đang.)', '着 read zháo: the eyes have managed to close, sleep REACHED. (zhe means -ing.)'),
+  做梦: W('<path d="M28 66Q6 62 14 48Q8 32 30 32Q34 14 52 22Q74 14 76 34Q96 36 88 52Q94 70 70 66ZM26 78H28M18 90H20M40 52L50 40L60 52V62H40Z"/>', '做 làm + 梦 giấc mơ: NẰM MƠ.', '做 to do + 梦 a dream: to DREAM.'),
+  梦: P('<path d="M30 8V50M14 22H46M30 24L14 44M30 24L46 44M70 8V50M54 22H86M70 24L54 44M70 24L86 44M54 58Q44 76 26 82M50 66H74Q64 90 30 96M46 74L58 82"/>', '林 rừng + 夕 đêm: lạc trong rừng lúc đêm, GIẤC MƠ.', '林 a wood + 夕 night: lost in a wood at night, a DREAM.'),
+  困: P('<path d="M12 10H88V92H12ZM26 40H74M50 22V82M50 42L28 70M50 42L72 70"/>', '木 cái cây trong 囗 cái khung: bí, BUỒN NGỦ.', '木 a tree inside 囗 a frame: stuck, SLEEPY.'),
+  躺: P('<path d="M8 78H92M12 78V54M20 58A8 8 0 1 0 21 58M32 66H88M62 66L76 46L90 66"/>', '身 thân + 尚: thân mình duỗi ra, NẰM.', '身 the body + 尚: stretched out, to LIE DOWN.'),
   // Stage 74, The child after the bell (HSK 4).
   教师: W('<path d="M20 24L50 12L80 24L50 36ZM76 28V46M50 40A14 14 0 1 0 51 40M26 92Q26 68 50 68T74 92"/>', '教 dạy + 师 thầy: GIÁO VIÊN.', '教 to teach + 师 a master: a TEACHER.'),
   课堂: W('<path d="M12 10H88V46H12ZM26 24H62M26 34H50M18 66H42M58 66H82M30 66V92M70 66V92"/>', '课 bài học + 堂 gian phòng: GIỜ HỌC trên lớp.', '课 a lesson + 堂 a hall: CLASS, the lesson in the room.'),
@@ -1133,7 +1175,7 @@ export const PICTURES: Record<string, Picture> = {
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
-export const PARTS: Record<string, number[]> = { /* Stage 74: 土 of 堂 and 基, 贝 of 费, 日 of 暑, 页 of 预 */ 堂: [8, 9, 10], 基: [8, 9, 10], 费: [5, 6, 7, 8], 暑: [0, 1, 2, 3], 预: [4, 5, 6, 7, 8, 9], /* Stage 23: 亥 of 孩; 取 of 最; the right side of 球, 踢, 跑; what is under the 竹 of 篮 and 笑, under the 日 of 慢; the 目 of 着 */ 孩: [3, 4, 5, 6, 7, 8], 最: [4, 5, 6, 7, 8, 9, 10, 11], 球: [4, 5, 6, 7, 8, 9, 10], 篮: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 踢: [7, 8, 9, 10, 11, 12, 13, 14], 跑: [7, 8, 9, 10, 11], 慢: [7, 8, 9, 10, 11, 12, 13], 笑: [6, 7, 8, 9], 着: [6, 7, 8, 9, 10], /* Stage 18: the open mouth 欠 of 歌, as 哥 is known; the lower half of 唱; the cloth 巾 of 常; 合 of 给 and 巴 of 吧, as their left sides are in many characters */ 歌: [10, 11, 12, 13], 唱: [7, 8, 9, 10], 常: [8, 9, 10], 给: [3, 4, 5, 6, 7, 8], 吧: [3, 4, 5, 6], /* 元, the drops, the right wing */ 玩: [4, 5, 6, 7], 雨: [4, 5, 6, 7], 非: [4, 5, 6, 7], 喂: [3, 4, 5, 6, 7], 您: [7, 8, 9, 10], 房: [4, 5, 6, 7], 睡: [0, 1, 2, 3, 4], 喝: [0, 1, 2], 雪: [0, 1, 2, 3, 4, 5, 6, 7], 学: [5, 6, 7], 冷: [0, 1], 热: [6, 7, 8, 9], 家: [0, 1, 2], 爸: [0, 1, 2, 3], 哥: [5, 6, 7, 8, 9], 姐: [3, 4, 5, 6, 7], 妹: [3, 4, 5, 6, 7], 爱: [6, 7, 8, 9], 谢: [0, 1], 是: [0, 1, 2, 3], 鸡: [2, 3, 4, 5, 6], 蛋: [5, 6, 7, 8, 9, 10], 钱: [0, 1, 2, 3, 4], 块: [0, 1, 2], 贵: [5, 6, 7, 8], 便: [0, 1], 宜: [0, 1, 2],
+export const PARTS: Record<string, number[]> = { /* Stage 74: 土 of 堂 and 基, 贝 of 费, 日 of 暑, 页 of 预 */ 堂: [8, 9, 10], 基: [8, 9, 10], 费: [5, 6, 7, 8], 暑: [0, 1, 2, 3], 预: [4, 5, 6, 7, 8, 9], /* Stage 23: 亥 of 孩; 取 of 最; the right side of 球, 踢, 跑; what is under the 竹 of 篮 and 笑, under the 日 of 慢; the 目 of 着 */ 孩: [3, 4, 5, 6, 7, 8], 最: [4, 5, 6, 7, 8, 9, 10, 11], 球: [4, 5, 6, 7, 8, 9, 10], 篮: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 踢: [7, 8, 9, 10, 11, 12, 13, 14], 跑: [7, 8, 9, 10, 11], 慢: [7, 8, 9, 10, 11, 12, 13], 笑: [6, 7, 8, 9], 着: [6, 7, 8, 9, 10], /* Stage 18: the open mouth 欠 of 歌, as 哥 is known; the lower half of 唱; the cloth 巾 of 常; 合 of 给 and 巴 of 吧, as their left sides are in many characters */ 歌: [10, 11, 12, 13], 唱: [7, 8, 9, 10], 常: [8, 9, 10], 给: [3, 4, 5, 6, 7, 8], 吧: [3, 4, 5, 6], /* 元, the drops, the right wing */ 玩: [4, 5, 6, 7], 雨: [4, 5, 6, 7], 非: [4, 5, 6, 7], 喂: [3, 4, 5, 6, 7], 您: [7, 8, 9, 10], 房: [4, 5, 6, 7], 睡: [0, 1, 2, 3, 4], 喝: [0, 1, 2], 雪: [0, 1, 2, 3, 4, 5, 6, 7], 学: [5, 6, 7], 冷: [0, 1], 热: [6, 7, 8, 9], /* Stage 71: the family badges. */ 庭: [3, 4, 5, 6, 7, 8], 亲: [5, 6, 7, 8], 孙: [3, 4, 5], 戚: [2, 3, 4, 5, 6, 7], 俩: [2, 3, 4, 5, 6, 7, 8], 龄: [8, 9, 10, 11, 12], 童: [5, 6, 7, 8, 9, 10, 11], 家: [0, 1, 2], 爸: [0, 1, 2, 3], 哥: [5, 6, 7, 8, 9], 姐: [3, 4, 5, 6, 7], 妹: [3, 4, 5, 6, 7], 爱: [6, 7, 8, 9], 谢: [0, 1], 是: [0, 1, 2, 3], 鸡: [2, 3, 4, 5, 6], 蛋: [5, 6, 7, 8, 9, 10], 钱: [0, 1, 2, 3, 4], 块: [0, 1, 2], 贵: [5, 6, 7, 8], 便: [0, 1], 宜: [0, 1, 2],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
@@ -1183,7 +1225,9 @@ export const PARTS: Record<string, number[]> = { /* Stage 74: 土 of 堂 and 基
   /* Stage 53: 日 on top of 最; the heart 心 of 愿 */ 愿: [10, 11, 12, 13],
   /* Stage 51: 卯 of 聊; the right side of 解 */ 聊: [6, 7, 8, 9, 10], 
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
-  /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
+  /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9],
+  /* Stage 73: 正 of 整, 月 of 膏, 则 of 厕, 攵 of 散, 辰 of 晨, 星 of 醒, 夕 of 梦, the tree of 困, 尚 of 躺 */ 整: [11, 12, 13, 14, 15], 膏: [10, 11, 12, 13], 厕: [2, 3, 4, 5, 6, 7], 散: [8, 9, 10, 11], 晨: [4, 5, 6, 7, 8, 9, 10], 醒: [7, 8, 9, 10, 11, 12, 13, 14, 15], 梦: [8, 9, 10], 困: [2, 3, 4, 5], 躺: [7, 8, 9, 10, 11, 12, 13, 14],
+};
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

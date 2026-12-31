@@ -82,7 +82,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0920": "ㄓㄠ2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
         if key in alone:
             return alone[key]
         # 啊 that opens a sentence is a cry in the level tone, ā (HSK 4); at the end of one it is light, a (HSK 2).
@@ -136,6 +136,14 @@ class Speaker:
             return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("ㄉㄜ5/ㄐ压1", "ㄉㄟ3/ㄐ压1").replace("ㄉㄜ2/ㄐ压1", "ㄉㄟ3/ㄐ压1")
         if "量了体温" in text or "两边的" in text:  # to measure, liáng, not the liàng of 数量; and both sides, with a full biān
             return self.read(text).replace("ㄌ阳4/ㄌㄜ5/ㄊㄧ3", "ㄌ阳2/ㄌㄜ5/ㄊㄧ3").replace("ㄌ阳3ㄅ言5", "ㄌ阳3ㄅ言1")
+        # The word list writes the second syllable of a father, a mother, a mother and son and of brothers in full; the tool makes it light.
+        # xiōngdi with a light end would be a younger brother only.
+        if any(w in text for w in ("父亲", "母亲", "父子", "母子", "兄弟")):
+            return self.read(text).replace("ㄈㄨ4ㄑ阴5", "ㄈㄨ4ㄑ阴1").replace("ㄇㄨ3ㄑ阴5", "ㄇㄨ3ㄑ阴1").replace("ㄈㄨ4ㄗㄭ5", "ㄈㄨ4ㄗㄭ3").replace("ㄇㄨ3ㄗㄭ5", "ㄇㄨ2ㄗㄭ3").replace("ㄒ用1ㄉㄧ5", "ㄒ用1ㄉㄧ4")
+        if "干毛巾" in text:  # a dry towel, gān, not gàn, to work
+            return self.read(text).replace("ㄍㄢ4/ㄇㄠ2", "ㄍㄢ1/ㄇㄠ2")
+        if "早晨" in text:  # the word list writes zǎochen, with a light end
+            return self.read(text).replace("ㄗㄠ3ㄔㄣ2", "ㄗㄠ3ㄔㄣ5")
         if "我的计划" in text or "信上" in text:  # a plan, jìhuà, with both tones; and 上 behind a noun is light
             return self.read(text).replace("ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4").replace("ㄒ阴4/ㄕㄤ4", "ㄒ阴4/ㄕㄤ5")
         if "一行" in text or "上个月" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light

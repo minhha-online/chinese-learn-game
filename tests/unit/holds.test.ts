@@ -129,9 +129,18 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['价格', '价钱'], ['打折', '降价'], ['支付', '付'], ['商品', '货'], ['购买', '买']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['高价', '低价'], ['现金', '支付'], ['顾客', '商品'], ['打折', '高价'], ['市场', '生意']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the family badges (Stage 71)', () => {
+    for (const [a, b] of [['父亲', '爸爸'], ['母亲', '妈妈'], ['父母', '父亲'], ['父女', '父亲'], ['儿童', '小朋友'], ['俩', '两'], ['兄弟', '弟弟']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['父女', '母女'], ['父子', '父女'], ['孙女', '孙子'], ['少年', '青年'], ['中年', '老年'], ['父亲', '母亲']]) expect(holds(a, b), a + b).toBe(false);
+  });
+
   it('know the words of the night shift (Stage 68)', () => {
     for (const [a, b] of [['厂', '工厂'], ['工资', '收入'], ['干活儿', '工作'], ['负责', '管理'], ['细心', '小心']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['细心', '粗心'], ['工厂', '工人'], ['工资', '加班'], ['质量', '标准'], ['赚', '花']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the courtyard bell (Stage 73)', () => {
+    for (const [a, b] of [['收拾', '整理'], ['平常', '日常'], ['早晨', '早上'], ['梦', '做梦'], ['厕所', '洗手间']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['毛巾', '纸巾'], ['卫生', '散步'], ['醒', '困'], ['着:hsk4_0920', '着'], ['晚安', '早晨']]) expect(holds(a, b), a + b).toBe(false);
   });
   it('know the words of the old classroom (Stage 74)', () => {
     for (const [a, b] of [['教师', '老师'], ['课堂', '教室'], ['功课', '作业'], ['入学', '上学'], ['基础', '基本']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);

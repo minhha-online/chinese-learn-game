@@ -1,0 +1,1317 @@
+{
+  "rv_s71_both": {
+    "zh": "我们俩都是送信的。",
+    "py": "Wǒmen liǎ dōu shì sòng xìn de.",
+    "vi": "Cả hai bà cháu đều đưa thư.",
+    "en": "We both deliver letters.",
+    "words": [
+      "我们",
+      "俩",
+      "都",
+      "是",
+      "送",
+      "信",
+      "的"
+    ]
+  },
+  "rv_s71_same": {
+    "zh": "他们两兄弟的鱼怎么一样？",
+    "py": "Tāmen liǎng xiōngdì de yú zěnme yíyàng?",
+    "vi": "Sao cá của hai anh em lại giống hệt nhau?",
+    "en": "Why do the two brothers have the very same fish?",
+    "words": [
+      "他们",
+      "两",
+      "兄弟",
+      "的",
+      "鱼",
+      "怎么",
+      "一样"
+    ]
+  },
+  "rv_s71_youngest": {
+    "zh": "最小的送信人是哪一年生的？",
+    "py": "Zuì xiǎo de sòng xìn rén shì nǎ yì nián shēng de?",
+    "vi": "Người đưa thư nhỏ nhất sinh năm nào?",
+    "en": "In which year was the youngest carrier born?",
+    "words": [
+      "最",
+      "小",
+      "的",
+      "送",
+      "信",
+      "人",
+      "是",
+      "哪",
+      "一",
+      "年",
+      "生"
+    ]
+  },
+  "rv_s71_invite": {
+    "zh": "星期六晚上，请大家都来吃饭。",
+    "py": "Xīngqīliù wǎnshang, qǐng dàjiā dōu lái chīfàn.",
+    "vi": "Tối thứ bảy, mời mọi người đến ăn cơm.",
+    "en": "On Saturday evening, everybody please come to dinner.",
+    "words": [
+      "晚上",
+      "请",
+      "大家",
+      "都",
+      "来"
+    ]
+  },
+  "rv_s71_home": {
+    "zh": "她来自一个非常幸福的家庭。",
+    "py": "Tā láizì yí ge fēicháng xìngfú de jiātíng.",
+    "vi": "Cô ấy xuất thân từ một gia đình rất hạnh phúc.",
+    "en": "She comes from a very happy family.",
+    "words": [
+      "她",
+      "来自",
+      "一",
+      "个",
+      "非常",
+      "幸福",
+      "的",
+      "家庭"
+    ]
+  },
+  "rv_s71_home_not": {
+    "zh": "听我说，她来自一个非常幸福的家庭。",
+    "py": "Tīng wǒ shuō, tā láizì yí ge fēicháng xìngfú de jiātíng.",
+    "vi": "Nghe này, cô ấy xuất thân từ một gia đình rất hạnh phúc.",
+    "en": "Listen, she comes from a very happy family.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "她",
+      "来自",
+      "一",
+      "个",
+      "非常",
+      "幸福",
+      "的",
+      "家庭"
+    ]
+  },
+  "rv_s71_visit": {
+    "zh": "周末我常回家看望父母。",
+    "py": "Zhōumò wǒ cháng huí jiā kànwàng fùmǔ.",
+    "vi": "Cuối tuần tôi thường về nhà thăm bố mẹ.",
+    "en": "I often go home to visit my parents on weekends.",
+    "words": [
+      "周末",
+      "我",
+      "常",
+      "父母"
+    ]
+  },
+  "rv_s71_visit_not": {
+    "zh": "我看看，周末我常回家看望父母。",
+    "py": "Wǒ kànkan, zhōumò wǒ cháng huí jiā kànwàng fùmǔ.",
+    "vi": "Để tôi xem, cuối tuần tôi thường về nhà thăm bố mẹ.",
+    "en": "Let me see, I often go home to visit my parents on weekends.",
+    "words": [
+      "我",
+      "看",
+      "周末",
+      "常",
+      "父母"
+    ]
+  },
+  "rv_s71_doctor": {
+    "zh": "我的父亲是一名医生。",
+    "py": "Wǒ de fùqīn shì yì míng yīshēng.",
+    "vi": "Bố tôi là một bác sĩ.",
+    "en": "My father is a doctor.",
+    "words": [
+      "我",
+      "的",
+      "父亲",
+      "是",
+      "一",
+      "名",
+      "医生"
+    ]
+  },
+  "rv_s71_doctor_not": {
+    "zh": "你知道吗？我的父亲是一名医生。",
+    "py": "Nǐ zhīdào ma? Wǒ de fùqīn shì yì míng yīshēng.",
+    "vi": "Bạn biết không? Bố tôi là một bác sĩ.",
+    "en": "Do you know? My father is a doctor.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "我",
+      "的",
+      "父亲",
+      "是",
+      "一",
+      "名",
+      "医生"
+    ]
+  },
+  "rv_s71_mum": {
+    "zh": "周末我回家看望母亲。",
+    "py": "Zhōumò wǒ huí jiā kànwàng mǔqīn.",
+    "vi": "Cuối tuần tôi về nhà thăm mẹ.",
+    "en": "I go home to visit my mother on weekends.",
+    "words": [
+      "周末",
+      "我",
+      "母亲"
+    ]
+  },
+  "rv_s71_mum_not": {
+    "zh": "听我说，周末我回家看望母亲。",
+    "py": "Tīng wǒ shuō, zhōumò wǒ huí jiā kànwàng mǔqīn.",
+    "vi": "Nghe này, cuối tuần tôi về nhà thăm mẹ.",
+    "en": "Listen, I go home to visit my mother on weekends.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "周末",
+      "母亲"
+    ]
+  },
+  "rv_s71_fdaughter": {
+    "zh": "这对父女的关系非常好。",
+    "py": "Zhè duì fùnǚ de guānxi fēicháng hǎo.",
+    "vi": "Quan hệ của hai cha con gái này rất tốt.",
+    "en": "This father and daughter get on very well.",
+    "words": [
+      "这",
+      "对",
+      "父女",
+      "的",
+      "关系",
+      "非常",
+      "好"
+    ]
+  },
+  "rv_s71_fdaughter_not": {
+    "zh": "我看看，这对父女的关系非常好。",
+    "py": "Wǒ kànkan, zhè duì fùnǚ de guānxi fēicháng hǎo.",
+    "vi": "Để tôi xem, quan hệ của hai cha con gái này rất tốt.",
+    "en": "Let me see, this father and daughter get on very well.",
+    "words": [
+      "我",
+      "看",
+      "这",
+      "对",
+      "父女",
+      "的",
+      "关系",
+      "非常",
+      "好"
+    ]
+  },
+  "rv_s71_fson": {
+    "zh": "他们父子俩都很喜欢运动。",
+    "py": "Tāmen fùzǐ liǎ dōu hěn xǐhuan yùndòng.",
+    "vi": "Hai cha con trai họ đều rất thích vận động.",
+    "en": "Father and son both like sport very much.",
+    "words": [
+      "他们",
+      "父子",
+      "俩",
+      "都",
+      "很",
+      "喜欢",
+      "运动"
+    ]
+  },
+  "rv_s71_fson_not": {
+    "zh": "你知道吗？他们父子俩都很喜欢运动。",
+    "py": "Nǐ zhīdào ma? Tāmen fùzǐ liǎ dōu hěn xǐhuan yùndòng.",
+    "vi": "Bạn biết không? Hai cha con trai họ đều rất thích vận động.",
+    "en": "Do you know? Father and son both like sport very much.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "他们",
+      "父子",
+      "俩",
+      "都",
+      "很",
+      "喜欢",
+      "运动"
+    ]
+  },
+  "rv_s71_mdaughter": {
+    "zh": "这对母女长得真像。",
+    "py": "Zhè duì mǔnǚ zhǎng de zhēn xiàng.",
+    "vi": "Hai mẹ con gái này trông giống nhau thật.",
+    "en": "This mother and daughter look really alike.",
+    "words": [
+      "这",
+      "对",
+      "母女",
+      "长",
+      "得",
+      "真",
+      "像"
+    ]
+  },
+  "rv_s71_mdaughter_not": {
+    "zh": "听我说，这对母女长得真像。",
+    "py": "Tīng wǒ shuō, zhè duì mǔnǚ zhǎng de zhēn xiàng.",
+    "vi": "Nghe này, hai mẹ con gái này trông giống nhau thật.",
+    "en": "Listen, this mother and daughter look really alike.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "这",
+      "对",
+      "母女",
+      "长",
+      "得",
+      "真",
+      "像"
+    ]
+  },
+  "rv_s71_to_fd": {
+    "zh": "我是父亲，她是我女儿。",
+    "py": "Wǒ shì fùqīn, tā shì wǒ nǚ’ér.",
+    "vi": "Tôi là bố, đây là con gái tôi.",
+    "en": "I am the father, and she is my daughter.",
+    "words": [
+      "我",
+      "是",
+      "父亲",
+      "她",
+      "女儿"
+    ]
+  },
+  "rv_s71_to_fd_not": {
+    "zh": "我看看，我是父亲，她是我女儿。",
+    "py": "Wǒ kànkan, wǒ shì fùqīn, tā shì wǒ nǚ’ér.",
+    "vi": "Để tôi xem, tôi là bố, đây là con gái tôi.",
+    "en": "Let me see, I am the father, and she is my daughter.",
+    "words": [
+      "我",
+      "看",
+      "是",
+      "父亲",
+      "她",
+      "女儿"
+    ]
+  },
+  "rv_s71_to_md": {
+    "zh": "她是我母亲，我是她女儿。",
+    "py": "Tā shì wǒ mǔqīn, wǒ shì tā nǚ’ér.",
+    "vi": "Đó là mẹ tôi, tôi là con gái của mẹ.",
+    "en": "She is my mother, and I am her daughter.",
+    "words": [
+      "她",
+      "是",
+      "我",
+      "母亲",
+      "女儿"
+    ]
+  },
+  "rv_s71_to_md_not": {
+    "zh": "你知道吗？她是我母亲，我是她女儿。",
+    "py": "Nǐ zhīdào ma? Tā shì wǒ mǔqīn, wǒ shì tā nǚ’ér.",
+    "vi": "Bạn biết không? Đó là mẹ tôi, tôi là con gái của mẹ.",
+    "en": "Do you know? She is my mother, and I am her daughter.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "她",
+      "是",
+      "我",
+      "母亲",
+      "女儿"
+    ]
+  },
+  "rv_s71_to_fs": {
+    "zh": "他是我父亲，我是他儿子。",
+    "py": "Tā shì wǒ fùqīn, wǒ shì tā érzi.",
+    "vi": "Đó là bố tôi, tôi là con trai của bố.",
+    "en": "He is my father, and I am his son.",
+    "words": [
+      "他",
+      "是",
+      "我",
+      "父亲",
+      "儿子"
+    ]
+  },
+  "rv_s71_to_fs_not": {
+    "zh": "听我说，他是我父亲，我是他儿子。",
+    "py": "Tīng wǒ shuō, tā shì wǒ fùqīn, wǒ shì tā érzi.",
+    "vi": "Nghe này, đó là bố tôi, tôi là con trai của bố.",
+    "en": "Listen, he is my father, and I am his son.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "他",
+      "是",
+      "父亲",
+      "儿子"
+    ]
+  },
+  "rv_s71_to_pp": {
+    "zh": "他们两位是我的父母。",
+    "py": "Tāmen liǎng wèi shì wǒ de fùmǔ.",
+    "vi": "Hai người này là bố mẹ tôi.",
+    "en": "These two are my parents.",
+    "words": [
+      "他们",
+      "两",
+      "位",
+      "是",
+      "我",
+      "的",
+      "父母"
+    ]
+  },
+  "rv_s71_to_pp_not": {
+    "zh": "我看看，他们两位是我的父母。",
+    "py": "Wǒ kànkan, tāmen liǎng wèi shì wǒ de fùmǔ.",
+    "vi": "Để tôi xem, hai người này là bố mẹ tôi.",
+    "en": "Let me see, these two are my parents.",
+    "words": [
+      "我",
+      "看",
+      "他们",
+      "两",
+      "位",
+      "是",
+      "的",
+      "父母"
+    ]
+  },
+  "rv_s71_ask_doctor": {
+    "zh": "我的父亲是一名医生。",
+    "py": "Wǒ de fùqīn shì yì míng yīshēng.",
+    "vi": "Bố tôi là một bác sĩ.",
+    "en": "My father is a doctor.",
+    "words": [
+      "我",
+      "的",
+      "父亲",
+      "是",
+      "一",
+      "名",
+      "医生"
+    ]
+  },
+  "rv_s71_ask_visit": {
+    "zh": "周末我回家看望父母。",
+    "py": "Zhōumò wǒ huí jiā kànwàng fùmǔ.",
+    "vi": "Cuối tuần tôi về nhà thăm bố mẹ.",
+    "en": "At the weekend I go home to see my parents.",
+    "words": [
+      "周末",
+      "我",
+      "父母"
+    ]
+  },
+  "rv_s71_ask_alike": {
+    "zh": "这对母女长得真像。",
+    "py": "Zhè duì mǔnǚ zhǎng de zhēn xiàng.",
+    "vi": "Hai mẹ con gái này trông giống nhau thật.",
+    "en": "This mother and daughter look really alike.",
+    "words": [
+      "这",
+      "对",
+      "母女",
+      "长",
+      "得",
+      "真",
+      "像"
+    ]
+  },
+  "rv_s71_walk": {
+    "zh": "这对母子正在公园里散步。",
+    "py": "Zhè duì mǔzǐ zhèngzài gōngyuán li sànbù.",
+    "vi": "Hai mẹ con trai này đang đi dạo trong công viên.",
+    "en": "This mother and son are taking a walk in the park.",
+    "words": [
+      "这",
+      "对",
+      "母子",
+      "正在",
+      "公园",
+      "里",
+      "散步"
+    ]
+  },
+  "rv_s71_walk_not": {
+    "zh": "你知道吗？这对母子正在公园里散步。",
+    "py": "Nǐ zhīdào ma? Zhè duì mǔzǐ zhèngzài gōngyuán li sànbù.",
+    "vi": "Bạn biết không? Hai mẹ con trai này đang đi dạo trong công viên.",
+    "en": "Do you know? This mother and son are taking a walk in the park.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "这",
+      "对",
+      "母子",
+      "正在",
+      "公园",
+      "里",
+      "散步"
+    ]
+  },
+  "rv_s71_pickup": {
+    "zh": "爷爷经常接孙女放学。",
+    "py": "Yéye jīngcháng jiē sūnnǚ fàngxué.",
+    "vi": "Ông nội thường đón cháu gái tan học.",
+    "en": "Grandpa often picks up his granddaughter after school.",
+    "words": [
+      "爷爷",
+      "经常",
+      "接",
+      "孙女",
+      "放学"
+    ]
+  },
+  "rv_s71_pickup_not": {
+    "zh": "听我说，爷爷经常接孙女放学。",
+    "py": "Tīng wǒ shuō, yéye jīngcháng jiē sūnnǚ fàngxué.",
+    "vi": "Nghe này, ông nội thường đón cháu gái tan học.",
+    "en": "Listen, Grandpa often picks up his granddaughter after school.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "爷爷",
+      "经常",
+      "接",
+      "孙女",
+      "放学"
+    ]
+  },
+  "rv_s71_school": {
+    "zh": "周末奶奶去学校看孙子。",
+    "py": "Zhōumò nǎinai qù xuéxiào kàn sūnzi.",
+    "vi": "Cuối tuần bà nội đến trường thăm cháu trai.",
+    "en": "At the weekend Grandma goes to school to see her grandson.",
+    "words": [
+      "周末",
+      "奶奶",
+      "去",
+      "学校",
+      "看",
+      "孙子"
+    ]
+  },
+  "rv_s71_school_not": {
+    "zh": "我看看，周末奶奶去学校看孙子。",
+    "py": "Wǒ kànkan, zhōumò nǎinai qù xuéxiào kàn sūnzi.",
+    "vi": "Để tôi xem, cuối tuần bà nội đến trường thăm cháu trai.",
+    "en": "Let me see, at the weekend Grandma goes to school to see her grandson.",
+    "words": [
+      "我",
+      "看",
+      "周末",
+      "奶奶",
+      "去",
+      "学校",
+      "孙子"
+    ]
+  },
+  "rv_s71_relatives": {
+    "zh": "春节我们要去看望亲戚。",
+    "py": "Chūnjié wǒmen yào qù kànwàng qīnqi.",
+    "vi": "Tết chúng tôi sẽ đi thăm họ hàng.",
+    "en": "At Spring Festival we are going to visit our relatives.",
+    "words": [
+      "我们",
+      "要",
+      "去",
+      "亲戚"
+    ]
+  },
+  "rv_s71_relatives_not": {
+    "zh": "你知道吗？春节我们要去看望亲戚。",
+    "py": "Nǐ zhīdào ma? Chūnjié wǒmen yào qù kànwàng qīnqi.",
+    "vi": "Bạn biết không? Tết chúng tôi sẽ đi thăm họ hàng.",
+    "en": "Do you know? At Spring Festival we are going to visit our relatives.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "我们",
+      "要",
+      "去",
+      "亲戚"
+    ]
+  },
+  "rv_s71_brothers": {
+    "zh": "他们两兄弟长得非常像。",
+    "py": "Tāmen liǎng xiōngdì zhǎng de fēicháng xiàng.",
+    "vi": "Hai anh em họ trông rất giống nhau.",
+    "en": "The two brothers look very much alike.",
+    "words": [
+      "他们",
+      "两",
+      "兄弟",
+      "长",
+      "得",
+      "非常",
+      "像"
+    ]
+  },
+  "rv_s71_brothers_not": {
+    "zh": "听我说，他们两兄弟长得非常像。",
+    "py": "Tīng wǒ shuō, tāmen liǎng xiōngdì zhǎng de fēicháng xiàng.",
+    "vi": "Nghe này, hai anh em họ trông rất giống nhau.",
+    "en": "Listen, the two brothers look very much alike.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "他们",
+      "两",
+      "兄弟",
+      "长",
+      "得",
+      "非常",
+      "像"
+    ]
+  },
+  "rv_s71_pals": {
+    "zh": "我们俩认识快十年了。",
+    "py": "Wǒmen liǎ rènshi kuài shí nián le.",
+    "vi": "Hai chúng tôi quen nhau gần mười năm rồi.",
+    "en": "The two of us have known each other for almost ten years.",
+    "words": [
+      "我们",
+      "俩",
+      "认识",
+      "快",
+      "十",
+      "年",
+      "了"
+    ]
+  },
+  "rv_s71_pals_not": {
+    "zh": "我看看，我们俩认识快十年了。",
+    "py": "Wǒ kànkan, wǒmen liǎ rènshi kuài shí nián le.",
+    "vi": "Để tôi xem, hai chúng tôi quen nhau gần mười năm rồi.",
+    "en": "Let me see, the two of us have known each other for almost ten years.",
+    "words": [
+      "我",
+      "看",
+      "我们",
+      "俩",
+      "认识",
+      "快",
+      "十",
+      "年",
+      "了"
+    ]
+  },
+  "rv_s71_anyage": {
+    "zh": "报名这个班没有年龄限制。",
+    "py": "Bàomíng zhège bān méiyǒu niánlíng xiànzhì.",
+    "vi": "Đăng ký lớp này không giới hạn độ tuổi.",
+    "en": "There is no age limit to sign up for this class.",
+    "words": [
+      "报名",
+      "这个",
+      "班",
+      "没有",
+      "年龄"
+    ]
+  },
+  "rv_s71_anyage_not": {
+    "zh": "你知道吗？报名这个班没有年龄限制。",
+    "py": "Nǐ zhīdào ma? Bàomíng zhège bān méiyǒu niánlíng xiànzhì.",
+    "vi": "Bạn biết không? Đăng ký lớp này không giới hạn độ tuổi.",
+    "en": "Do you know? There is no age limit to sign up for this class.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "报名",
+      "这个",
+      "班",
+      "没有",
+      "年龄"
+    ]
+  },
+  "rv_s71_to_sd": {
+    "zh": "她是奶奶的孙女。",
+    "py": "Tā shì nǎinai de sūnnǚ.",
+    "vi": "Em ấy là cháu gái của bà.",
+    "en": "She is Grandma’s granddaughter.",
+    "words": [
+      "她",
+      "是",
+      "奶奶",
+      "的",
+      "孙女"
+    ]
+  },
+  "rv_s71_to_sd_not": {
+    "zh": "听我说，她是奶奶的孙女。",
+    "py": "Tīng wǒ shuō, tā shì nǎinai de sūnnǚ.",
+    "vi": "Nghe này, em ấy là cháu gái của bà.",
+    "en": "Listen, she is Grandma’s granddaughter.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "她",
+      "是",
+      "奶奶",
+      "的",
+      "孙女"
+    ]
+  },
+  "rv_s71_to_gs": {
+    "zh": "他是奶奶的孙子。",
+    "py": "Tā shì nǎinai de sūnzi.",
+    "vi": "Cậu ấy là cháu trai của bà.",
+    "en": "He is Grandma’s grandson.",
+    "words": [
+      "他",
+      "是",
+      "奶奶",
+      "的",
+      "孙子"
+    ]
+  },
+  "rv_s71_to_gs_not": {
+    "zh": "我看看，他是奶奶的孙子。",
+    "py": "Wǒ kànkan, tā shì nǎinai de sūnzi.",
+    "vi": "Để tôi xem, cậu ấy là cháu trai của bà.",
+    "en": "Let me see, he is Grandma’s grandson.",
+    "words": [
+      "我",
+      "看",
+      "他",
+      "是",
+      "奶奶",
+      "的",
+      "孙子"
+    ]
+  },
+  "rv_s71_to_br": {
+    "zh": "他们俩是兄弟。",
+    "py": "Tāmen liǎ shì xiōngdì.",
+    "vi": "Hai người họ là anh em.",
+    "en": "The two of them are brothers.",
+    "words": [
+      "他们",
+      "俩",
+      "是",
+      "兄弟"
+    ]
+  },
+  "rv_s71_to_br_not": {
+    "zh": "你知道吗？他们俩是兄弟。",
+    "py": "Nǐ zhīdào ma? Tāmen liǎ shì xiōngdì.",
+    "vi": "Bạn biết không? Hai người họ là anh em.",
+    "en": "Do you know? The two of them are brothers.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "他们",
+      "俩",
+      "是",
+      "兄弟"
+    ]
+  },
+  "rv_s71_to_qq": {
+    "zh": "这位阿姨是我们家的亲戚。",
+    "py": "Zhè wèi āyí shì wǒmen jiā de qīnqi.",
+    "vi": "Cô này là họ hàng nhà mình.",
+    "en": "This lady is a relative of our family.",
+    "words": [
+      "这",
+      "位",
+      "阿姨",
+      "是",
+      "我们",
+      "家",
+      "的",
+      "亲戚"
+    ]
+  },
+  "rv_s71_to_qq_not": {
+    "zh": "听我说，这位阿姨是我们家的亲戚。",
+    "py": "Tīng wǒ shuō, zhè wèi āyí shì wǒmen jiā de qīnqi.",
+    "vi": "Nghe này, cô này là họ hàng nhà mình.",
+    "en": "Listen, this lady is a relative of our family.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "这",
+      "位",
+      "阿姨",
+      "是",
+      "我们",
+      "家",
+      "的",
+      "亲戚"
+    ]
+  },
+  "rv_s71_ask_pickup": {
+    "zh": "爷爷经常接孙女放学。",
+    "py": "Yéye jīngcháng jiē sūnnǚ fàngxué.",
+    "vi": "Ông nội thường đón cháu gái tan học.",
+    "en": "Grandpa often picks up his granddaughter after school.",
+    "words": [
+      "爷爷",
+      "经常",
+      "接",
+      "孙女",
+      "放学"
+    ]
+  },
+  "rv_s71_ask_school": {
+    "zh": "周末奶奶去学校看孙子。",
+    "py": "Zhōumò nǎinai qù xuéxiào kàn sūnzi.",
+    "vi": "Cuối tuần bà nội đến trường thăm cháu trai.",
+    "en": "At the weekend Grandma goes to school to see her grandson.",
+    "words": [
+      "周末",
+      "奶奶",
+      "去",
+      "学校",
+      "看",
+      "孙子"
+    ]
+  },
+  "rv_s71_ask_bros": {
+    "zh": "他们两兄弟长得非常像。",
+    "py": "Tāmen liǎng xiōngdì zhǎng de fēicháng xiàng.",
+    "vi": "Hai anh em họ trông rất giống nhau.",
+    "en": "The two brothers look very much alike.",
+    "words": [
+      "他们",
+      "两",
+      "兄弟",
+      "长",
+      "得",
+      "非常",
+      "像"
+    ]
+  },
+  "rv_s71_swap": {
+    "zh": "不对，她是孙女，不是兄弟！",
+    "py": "Búduì, tā shì sūnnǚ, bú shì xiōngdì!",
+    "vi": "Sai rồi, em ấy là cháu gái, đâu phải anh em trai!",
+    "en": "No, she is a granddaughter, not one of the brothers!",
+    "words": [
+      "她",
+      "是",
+      "孙女",
+      "不",
+      "兄弟"
+    ]
+  },
+  "rv_s71_kids": {
+    "zh": "公园里有很多儿童在玩儿。",
+    "py": "Gōngyuán li yǒu hěn duō értóng zài wánr.",
+    "vi": "Trong công viên có rất nhiều trẻ em đang chơi.",
+    "en": "There are many children playing in the park.",
+    "words": [
+      "公园",
+      "里",
+      "有",
+      "很",
+      "多",
+      "儿童",
+      "在"
+    ]
+  },
+  "rv_s71_kids_not": {
+    "zh": "我看看，公园里有很多儿童在玩儿。",
+    "py": "Wǒ kànkan, gōngyuán li yǒu hěn duō értóng zài wánr.",
+    "vi": "Để tôi xem, trong công viên có rất nhiều trẻ em đang chơi.",
+    "en": "Let me see, there are many children playing in the park.",
+    "words": [
+      "我",
+      "看",
+      "公园",
+      "里",
+      "有",
+      "很",
+      "多",
+      "儿童",
+      "在"
+    ]
+  },
+  "rv_s71_teen": {
+    "zh": "少年时期是学习新知识的好时候。",
+    "py": "Shàonián shíqī shì xuéxí xīn zhīshi de hǎo shíhou.",
+    "vi": "Thời thiếu niên là lúc tốt để học kiến thức mới.",
+    "en": "The teenage years are a great time to learn new things.",
+    "words": [
+      "少年",
+      "是",
+      "学习",
+      "新",
+      "知识",
+      "的",
+      "好",
+      "时候"
+    ]
+  },
+  "rv_s71_teen_not": {
+    "zh": "你知道吗？少年时期是学习新知识的好时候。",
+    "py": "Nǐ zhīdào ma? Shàonián shíqī shì xuéxí xīn zhīshi de hǎo shíhou.",
+    "vi": "Bạn biết không? Thời thiếu niên là lúc tốt để học kiến thức mới.",
+    "en": "Do you know? The teenage years are a great time to learn new things.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "少年",
+      "是",
+      "学习",
+      "新",
+      "知识",
+      "的",
+      "好",
+      "时候"
+    ]
+  },
+  "rv_s71_youth": {
+    "zh": "很多青年喜欢来这个城市工作。",
+    "py": "Hěn duō qīngnián xǐhuan lái zhège chéngshì gōngzuò.",
+    "vi": "Nhiều thanh niên thích đến thành phố này làm việc.",
+    "en": "Many young people like coming to this city to work.",
+    "words": [
+      "很",
+      "多",
+      "青年",
+      "喜欢",
+      "来",
+      "这个",
+      "城市",
+      "工作"
+    ]
+  },
+  "rv_s71_youth_not": {
+    "zh": "听我说，很多青年喜欢来这个城市工作。",
+    "py": "Tīng wǒ shuō, hěn duō qīngnián xǐhuan lái zhège chéngshì gōngzuò.",
+    "vi": "Nghe này, nhiều thanh niên thích đến thành phố này làm việc.",
+    "en": "Listen, many young people like coming to this city to work.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "很",
+      "多",
+      "青年",
+      "喜欢",
+      "来",
+      "这个",
+      "城市",
+      "工作"
+    ]
+  },
+  "rv_s71_middle": {
+    "zh": "他是一位热心的中年人。",
+    "py": "Tā shì yí wèi rèxīn de zhōngnián rén.",
+    "vi": "Ông ấy là một người trung niên nhiệt tình.",
+    "en": "He is a warm-hearted middle-aged man.",
+    "words": [
+      "他",
+      "是",
+      "一",
+      "位",
+      "的",
+      "中年",
+      "人"
+    ]
+  },
+  "rv_s71_middle_not": {
+    "zh": "我看看，他是一位热心的中年人。",
+    "py": "Wǒ kànkan, tā shì yí wèi rèxīn de zhōngnián rén.",
+    "vi": "Để tôi xem, ông ấy là một người trung niên nhiệt tình.",
+    "en": "Let me see, he is a warm-hearted middle-aged man.",
+    "words": [
+      "我",
+      "看",
+      "他",
+      "是",
+      "一",
+      "位",
+      "的",
+      "中年",
+      "人"
+    ]
+  },
+  "rv_s71_elders": {
+    "zh": "很多老年人喜欢早上在公园散步。",
+    "py": "Hěn duō lǎoniánrén xǐhuan zǎoshang zài gōngyuán sànbù.",
+    "vi": "Nhiều người già thích đi dạo trong công viên buổi sáng.",
+    "en": "Many elderly people like a morning walk in the park.",
+    "words": [
+      "很",
+      "多",
+      "老年",
+      "人",
+      "喜欢",
+      "早上",
+      "在",
+      "公园",
+      "散步"
+    ]
+  },
+  "rv_s71_elders_not": {
+    "zh": "你知道吗？很多老年人喜欢早上在公园散步。",
+    "py": "Nǐ zhīdào ma? Hěn duō lǎoniánrén xǐhuan zǎoshang zài gōngyuán sànbù.",
+    "vi": "Bạn biết không? Nhiều người già thích đi dạo trong công viên buổi sáng.",
+    "en": "Do you know? Many elderly people like a morning walk in the park.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "很",
+      "多",
+      "老年",
+      "人",
+      "喜欢",
+      "早上",
+      "在",
+      "公园",
+      "散步"
+    ]
+  },
+  "rv_s71_baby": {
+    "zh": "王阿姨上个月生了一个可爱的女儿。",
+    "py": "Wáng āyí shàng ge yuè shēng le yí ge kě’ài de nǚ’ér.",
+    "vi": "Cô Vương tháng trước đã sinh một bé gái đáng yêu.",
+    "en": "Aunt Wang had a lovely baby girl last month.",
+    "words": [
+      "阿姨",
+      "上",
+      "个",
+      "月",
+      "生",
+      "了",
+      "一",
+      "可爱",
+      "的",
+      "女儿"
+    ]
+  },
+  "rv_s71_baby_not": {
+    "zh": "听我说，王阿姨上个月生了一个可爱的女儿。",
+    "py": "Tīng wǒ shuō, Wáng āyí shàng ge yuè shēng le yí ge kě’ài de nǚ’ér.",
+    "vi": "Nghe này, cô Vương tháng trước đã sinh một bé gái đáng yêu.",
+    "en": "Listen, Aunt Wang had a lovely baby girl last month.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "阿姨",
+      "上",
+      "个",
+      "月",
+      "生",
+      "了",
+      "一",
+      "可爱",
+      "的",
+      "女儿"
+    ]
+  },
+  "rv_s71_to_na": {
+    "zh": "奶奶是一九五六年五月生的。",
+    "py": "Nǎinai shì yī jiǔ wǔ liù nián wǔyuè shēng de.",
+    "vi": "Bà sinh tháng 5 năm 1956.",
+    "en": "Grandma was born in May 1956.",
+    "words": [
+      "奶奶",
+      "是",
+      "一",
+      "九",
+      "五",
+      "六",
+      "年",
+      "月",
+      "生",
+      "的"
+    ]
+  },
+  "rv_s71_to_na_not": {
+    "zh": "我看看，奶奶是一九五六年五月生的。",
+    "py": "Wǒ kànkan, nǎinai shì yī jiǔ wǔ liù nián wǔyuè shēng de.",
+    "vi": "Để tôi xem, bà sinh tháng 5 năm 1956.",
+    "en": "Let me see, Grandma was born in May 1956.",
+    "words": [
+      "我",
+      "看",
+      "奶奶",
+      "是",
+      "一",
+      "九",
+      "五",
+      "六",
+      "年",
+      "月",
+      "生",
+      "的"
+    ]
+  },
+  "rv_s71_to_ba": {
+    "zh": "爸爸是一九八六年五月生的。",
+    "py": "Bàba shì yī jiǔ bā liù nián wǔyuè shēng de.",
+    "vi": "Bố sinh tháng 5 năm 1986.",
+    "en": "Dad was born in May 1986.",
+    "words": [
+      "爸爸",
+      "是",
+      "一",
+      "九",
+      "八",
+      "六",
+      "年",
+      "五",
+      "月",
+      "生",
+      "的"
+    ]
+  },
+  "rv_s71_to_ba_not": {
+    "zh": "你知道吗？爸爸是一九八六年五月生的。",
+    "py": "Nǐ zhīdào ma? Bàba shì yī jiǔ bā liù nián wǔyuè shēng de.",
+    "vi": "Bạn biết không? Bố sinh tháng 5 năm 1986.",
+    "en": "Do you know? Dad was born in May 1986.",
+    "words": [
+      "你",
+      "知道",
+      "吗",
+      "爸爸",
+      "是",
+      "一",
+      "九",
+      "八",
+      "六",
+      "年",
+      "五",
+      "月",
+      "生",
+      "的"
+    ]
+  },
+  "rv_s71_to_ay": {
+    "zh": "阿姨是一九八八年八月生的。",
+    "py": "Āyí shì yī jiǔ bā bā nián bāyuè shēng de.",
+    "vi": "Cô sinh tháng 8 năm 1988.",
+    "en": "Auntie was born in August 1988.",
+    "words": [
+      "阿姨",
+      "是",
+      "一",
+      "九",
+      "八",
+      "年",
+      "月",
+      "生",
+      "的"
+    ]
+  },
+  "rv_s71_to_ay_not": {
+    "zh": "听我说，阿姨是一九八八年八月生的。",
+    "py": "Tīng wǒ shuō, āyí shì yī jiǔ bā bā nián bāyuè shēng de.",
+    "vi": "Nghe này, cô sinh tháng 8 năm 1988.",
+    "en": "Listen, Auntie was born in August 1988.",
+    "words": [
+      "听",
+      "我",
+      "说",
+      "阿姨",
+      "是",
+      "一",
+      "九",
+      "八",
+      "年",
+      "月",
+      "生",
+      "的"
+    ]
+  },
+  "rv_s71_to_xm": {
+    "zh": "小满是二零一六年八月生的。",
+    "py": "Xiǎomǎn shì èr líng yī liù nián bāyuè shēng de.",
+    "vi": "Tiểu Mãn sinh tháng 8 năm 2016.",
+    "en": "Xiaoman was born in August 2016.",
+    "words": [
+      "是",
+      "二",
+      "一",
+      "六",
+      "年",
+      "八",
+      "月",
+      "生",
+      "的"
+    ]
+  },
+  "rv_s71_to_xm_not": {
+    "zh": "我看看，小满是二零一六年八月生的。",
+    "py": "Wǒ kànkan, Xiǎomǎn shì èr líng yī liù nián bāyuè shēng de.",
+    "vi": "Để tôi xem, Tiểu Mãn sinh tháng 8 năm 2016.",
+    "en": "Let me see, Xiaoman was born in August 2016.",
+    "words": [
+      "我",
+      "看",
+      "是",
+      "二",
+      "一",
+      "六",
+      "年",
+      "八",
+      "月",
+      "生",
+      "的"
+    ]
+  },
+  "rv_s71_seq_teen": {
+    "zh": "十五岁的时候，她是个少年。",
+    "py": "Shíwǔ suì de shíhou, tā shì ge shàonián.",
+    "vi": "Năm mười lăm tuổi, bà là một thiếu niên.",
+    "en": "At fifteen she was a teenager.",
+    "words": [
+      "十",
+      "五",
+      "岁",
+      "的",
+      "时候",
+      "她",
+      "是",
+      "个",
+      "少年"
+    ]
+  },
+  "rv_s71_seq_youth": {
+    "zh": "二十五岁的时候，她是个青年。",
+    "py": "Èrshíwǔ suì de shíhou, tā shì ge qīngnián.",
+    "vi": "Năm hai mươi lăm tuổi, bà là một thanh niên.",
+    "en": "At twenty-five she was a young woman.",
+    "words": [
+      "二",
+      "十",
+      "五",
+      "岁",
+      "的",
+      "时候",
+      "她",
+      "是",
+      "个",
+      "青年"
+    ]
+  },
+  "rv_s71_seq_middle": {
+    "zh": "四十五岁的时候，她是个中年人。",
+    "py": "Sìshíwǔ suì de shíhou, tā shì ge zhōngnián rén.",
+    "vi": "Năm bốn mươi lăm tuổi, bà là người trung niên.",
+    "en": "At forty-five she was middle-aged.",
+    "words": [
+      "四",
+      "十",
+      "五",
+      "岁",
+      "的",
+      "时候",
+      "她",
+      "是",
+      "个",
+      "中年",
+      "人"
+    ]
+  },
+  "rv_s71_seq_old": {
+    "zh": "现在她七十岁，是老年人了。",
+    "py": "Xiànzài tā qīshí suì, shì lǎoniánrén le.",
+    "vi": "Bây giờ bà bảy mươi tuổi, đã là người già rồi.",
+    "en": "Now she is seventy, and elderly.",
+    "words": [
+      "现在",
+      "她",
+      "七",
+      "十",
+      "岁",
+      "是",
+      "老年",
+      "人",
+      "了"
+    ]
+  },
+  "rv_s71_ask_play": {
+    "zh": "公园里有很多儿童在玩儿。",
+    "py": "Gōngyuán li yǒu hěn duō értóng zài wánr.",
+    "vi": "Trong công viên có rất nhiều trẻ em đang chơi.",
+    "en": "There are many children playing in the park.",
+    "words": [
+      "公园",
+      "里",
+      "有",
+      "很",
+      "多",
+      "儿童",
+      "在"
+    ]
+  },
+  "rv_s71_ask_walk": {
+    "zh": "很多老年人喜欢早上在公园散步。",
+    "py": "Hěn duō lǎoniánrén xǐhuan zǎoshang zài gōngyuán sànbù.",
+    "vi": "Nhiều người già thích đi dạo trong công viên buổi sáng.",
+    "en": "Many elderly people like a morning walk in the park.",
+    "words": [
+      "很",
+      "多",
+      "老年",
+      "人",
+      "喜欢",
+      "早上",
+      "在",
+      "公园",
+      "散步"
+    ]
+  },
+  "rv_s71_ask_born": {
+    "zh": "王阿姨上个月生了一个女儿。",
+    "py": "Wáng āyí shàng ge yuè shēng le yí ge nǚ’ér.",
+    "vi": "Cô Vương tháng trước sinh một bé gái.",
+    "en": "Aunt Wang had a baby girl last month.",
+    "words": [
+      "阿姨",
+      "上",
+      "个",
+      "月",
+      "生",
+      "了",
+      "一",
+      "女儿"
+    ]
+  },
+  "rv_s71_tail": {
+    "zh": "小满的鱼，尾巴上少了一个月牙。",
+    "py": "Xiǎomǎn de yú, wěiba shang shǎo le yí ge yuèyá.",
+    "vi": "Con cá của Tiểu Mãn khuyết một mảnh trăng lưỡi liềm ở đuôi.",
+    "en": "Xiaoman’s fish has a little crescent missing from its tail.",
+    "words": [
+      "的",
+      "鱼",
+      "上",
+      "少",
+      "了",
+      "一",
+      "个"
+    ]
+  }
+}

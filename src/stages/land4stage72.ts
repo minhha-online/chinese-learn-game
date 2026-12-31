@@ -35,7 +35,7 @@ const yard = (s: Step): Step => { const { enter } = s; return at('portrait')(Obj
 /** Somebody else than the one who stands there is heard. */
 const heard = (who: Both, s: Step): Step => Object.assign(s, { name: () => who });
 type Put = (x: number, z: number, more?: Partial<Guest>) => void;
-const nana: Put = (x, z, more = {}) => put('nana', x, z, more), he: Put = (x, z, more = {}) => put('postman', x, z, more), she: Put = (x, z, more = {}) => put('postlady', x, z, more), pig: Put = (x, z, more = {}) => put('pigsy', x, z, more);
+const nana: Put = (x, z, more = {}) => put('nainai', x, z, more), he: Put = (x, z, more = {}) => put('postman', x, z, more), she: Put = (x, z, more = {}) => put('postlady', x, z, more), pig: Put = (x, z, more = {}) => put('pigsy', x, z, more);
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.05) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 /** What a chapter's orders do: somebody is glad when it is right, and Pigsy bows to his own chair when it is not. */
