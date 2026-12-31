@@ -42,6 +42,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 71, A family of postmarks | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-7njfms` ([plan](design/stage-71-plan.md)), which starts from the Stage 68 branch: three chapters, 20 new words, voices. The build and the 192 unit tests pass there; of its 169 browser tests 159 passed at first (one step of chapter B did not list the word 俩, and the fourth card of `rv_s71b_swap` and `rv_s71c_tail` could not be reached), and after the fixes the failed ones and the tests of the third chapter passed; the story test passes. Waiting its turn: connects after Stage 70, whose `rv_s70c_end` must lead on to `rv_s71a_intro`; add its three chapters to the story test then. New: the figure `nainai` (Xiaoman's grandmother), `src/world/family.ts`, and `tools/voice/make_voice.py` says the full second syllable of 父亲, 母亲, 父子, 母子 and 兄弟. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 72, A toast with an empty glass | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fjj2qz` ([plan](design/stage-72-plan.md)). Being built there; connects after Stage 71 |
 | Stage 73, A bell in a dream | doing | Claude, 2026-12-31 | On branch `claude/project-thread-033bkc` ([plan](design/stage-73-plan.md)). Being built there; connects after Stage 72 |
+| Stage 74, The child after the bell | doing | Claude, 2026-12-31 | On branch `claude/project-thread-sbvqjn` ([plan](design/stage-74-plan.md)). Being built there; connects after Stage 73 |
 
 ## Stages
 
@@ -120,7 +121,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 71, A family of postmarks | doing | - | See "Going on now" |
 | 72, A toast with an empty glass | doing | - | See "Going on now" |
 | 73, A bell in a dream | doing | - | See "Going on now" |
-| 74, The child after the bell | todo | - | [Plan](design/stage-74-plan.md) ready. Connect after Stage 73 |
+| 74, The child after the bell | doing | - | See "Going on now" |
 | 75, Two ways to say home | todo | - | [Plan](design/stage-75-plan.md) ready. Connect after Stage 74 |
 | 76, The exam nobody failed | todo | - | [Plan](design/stage-76-plan.md) ready. Connect after Stage 75 |
 | 77, An interview with a machine | todo | - | [Plan](design/stage-77-plan.md) ready. Connect after Stage 76 |
@@ -180,6 +181,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 74.
 - 2026-12-31, Claude: Stage 69 is built and tested on its branch and waits its turn after Stage 68.
 - 2026-12-31, Claude: claimed Stage 73.
 - 2026-12-31, Claude: Stage 71 is built and tested on its branch and waits its turn after Stage 70.
@@ -189,5 +191,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 71.
 - 2026-12-31, Claude: claimed Stage 70.
 - 2026-12-31, Claude: claimed Stage 69.
-- 2026-12-31, Claude, migration: 3.1 and 3.2 done (meadow tests, `src/story/resume.ts`); next is 3.3.
-- 2026-12-31, Claude: claimed Stage 68.
