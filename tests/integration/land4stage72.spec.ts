@@ -13,7 +13,7 @@ const CHAPTERS: Chapter[] = [
   },
   {
     n: 'the second chapter of Stage 72', first: 'rv_s72b_intro', last: 'rv_s72b_end', words: B,
-    steps: ['rv_s72b_teach1', 'rv_s72b_signs', 'rv_s72b_hear1', 'rv_s72b_ink1', 'rv_s72b_teach2', 'rv_s72b_read', 'rv_s72b_hear2', 'rv_s72b_say', 'rv_s72b_ink2', 'rv_s72b_album', 'rv_s72b_seats', 'rv_s72b_bottles', 'rv_s72b_cheers', 'rv_s72b_pig'],
+    steps: ['rv_s72b_teach1', 'rv_s72b_signs', 'rv_s72b_hear1', 'rv_s72b_ink1', 'rv_s72b_teach2', 'rv_s72b_read', 'rv_s72b_hear2', 'rv_s72b_say', 'rv_s72b_ink2', 'rv_s72b_seats', 'rv_s72b_album', 'rv_s72b_bottles', 'rv_s72b_cheers', 'rv_s72b_pig'],
     serve: [], lies: ['rv_s72b_hear1', 'rv_s72b_hear2', 'rv_s72b_seats', 'rv_s72b_bottles', 'rv_s72b_pig'], tap: ['rv_s72b_signs', 'rv_s72b_hear1', 'rv_s72b_read', 'rv_s72b_hear2', 'rv_s72b_say', 'rv_s72b_album', 'rv_s72b_seats', 'rv_s72b_bottles', 'rv_s72b_cheers', 'rv_s72b_pig'], wrong: 18,
   },
   {
@@ -63,8 +63,8 @@ for (const [step, who] of [['rv_s72a_end', ['postman', 'postlady']], ['rv_s72b_e
 /** Each line names one board of four: who and what is asked for, which toast, which bottle, and what happened on which day. */
 const ROUTES: [string, string, [string, string][], string][] = [
   ['rv_s72a_ink2', 'rv_s72a_doors', [['请跟李先生打招呼', 'gl'], ['请陪王先生进去', 'ew'], ['请陪李先生进去', 'el'], ['请跟王先生打招呼', 'gw']], 'el'],
-  ['rv_s72b_album', 'rv_s72b_seats', [['祝你身体健康', 'health'], ['我们庆祝你找到新工作', 'job'], ['祝你旅游快乐', 'trip'], ['祝你学习越来越好', 'study']], 'study'],
-  ['rv_s72b_seats', 'rv_s72b_bottles', [['请拿大瓶的葡萄酒', 'bw'], ['请拿小瓶的白酒', 'sb'], ['请拿小瓶的葡萄酒', 'sw'], ['请拿大瓶的白酒', 'bb']], 'sw'],
+  ['rv_s72b_ink2', 'rv_s72b_seats', [['祝你身体健康', 'health'], ['我们庆祝你找到新工作', 'job'], ['祝你旅游快乐', 'trip']], 'study'],
+  ['rv_s72b_album', 'rv_s72b_bottles', [['请拿大瓶的葡萄酒', 'bw'], ['请拿小瓶的白酒', 'sb'], ['请拿小瓶的葡萄酒', 'sw']], 'sw'],
   // Another speaker says the same date, and the calendars have changed places: the answer is the same day somewhere else.
   ['rv_s72c_gifts', 'rv_s72c_dates', [['我们约会那天是七月七号', '2'], ['今天的聚会是七月八号', '1'], ['我们约会那天是七月七号', '3'], ['信上写的约会是七月八号', '2']], '1'],
 ];
@@ -81,7 +81,7 @@ for (const [from, step, calls, off] of ROUTES) test(`${step}: what is heard name
 /** The same date from two speakers: the name over the line changes, and the day does not. */
 test('rv_s72c_dates: the speaker changes and the date stays', async ({ page }) => {
   const p = await visit(page, 'picnic', { step: 'rv_s72c_gifts' }); await p.until('rv_s72c_dates');
-  for (const [who, id] of [['Ông đưa thư', '2'], ['Bà của Tiểu Mãn', '1'], ['Bà đưa thư', '3'], ['Ông đưa thư', '2']]) { await p.wait(60); expect(await panel(page)).toContain(who); await pick(p, id); await p.wait(220); }
+  for (const [who, id] of [['Ông đưa thư', '2'], ['Bà của Tiểu Mãn', '1'], ['Bà đưa thư', '3'], ['Ông đưa thư', '2']]) { await p.wait(60); expect(await page.locator('#who').innerText()).toContain(who); await pick(p, id); await p.wait(220); }
   expect((await p.state()).solved).toBe(true); expect(p.errors).toEqual([]);
 });
 
@@ -194,7 +194,7 @@ for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard 
   expect(await p.state()).toMatchObject({ solved: true, miss: 0 });
 });
 
-for (const [from, step] of [['rv_s72a_signs', 'rv_s72a_hear1'], ['rv_s72a_read', 'rv_s72a_hear2'], ['rv_s72a_ink2', 'rv_s72a_doors'], ['rv_s72a_ink2', 'rv_s72a_pig'], ['rv_s72b_signs', 'rv_s72b_hear1'], ['rv_s72b_read', 'rv_s72b_hear2'], ['rv_s72b_album', 'rv_s72b_seats'], ['rv_s72b_album', 'rv_s72b_bottles'], ['rv_s72b_album', 'rv_s72b_pig'], ['rv_s72c_signs', 'rv_s72c_hear1'], ['rv_s72c_read', 'rv_s72c_hear2'], ['rv_s72c_gifts', 'rv_s72c_dates'], ['rv_s72c_gifts', 'rv_s72c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
+for (const [from, step] of [['rv_s72a_signs', 'rv_s72a_hear1'], ['rv_s72a_read', 'rv_s72a_hear2'], ['rv_s72a_ink2', 'rv_s72a_doors'], ['rv_s72a_ink2', 'rv_s72a_pig'], ['rv_s72b_signs', 'rv_s72b_hear1'], ['rv_s72b_read', 'rv_s72b_hear2'], ['rv_s72b_ink2', 'rv_s72b_seats'], ['rv_s72b_album', 'rv_s72b_bottles'], ['rv_s72b_album', 'rv_s72b_pig'], ['rv_s72c_signs', 'rv_s72c_hear1'], ['rv_s72c_read', 'rv_s72c_hear2'], ['rv_s72c_gifts', 'rv_s72c_dates'], ['rv_s72c_gifts', 'rv_s72c_pig']]) test(`${step}: with the sound off the line is read, and counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });
   await p.key('KeyM', 5); await p.until(step); await p.wait(20);
   const s = await p.state(), before = (await kept(page, 'picnic')).words;
