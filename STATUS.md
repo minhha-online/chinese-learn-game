@@ -161,7 +161,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, and all of Phase 2 (2.1 to 2.4; the scenery makers are in `src/world/art.ts`, old files still pass moved helpers on, see `node tools/stages/stages.mjs compat`). No stage has moved. Next: 3.1, tests of how the meadow behaves now, before anything of it is taken out of `picnic.ts` ([plan](docs/stage-migration-plan.md#3--separate-the-meadow-from-stage-9)), after **Test game** passes with 2.4 |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, and all of Phase 2 (2.1 to 2.4; the scenery makers are in `src/world/art.ts`, old files still pass moved helpers on, see `node tools/stages/stages.mjs compat`). No stage has moved. **Test game** passed with 2.4. Now on 3.1, tests of how the meadow behaves now; no code leaves `picnic.ts` yet |
 
 ## Waiting for the person
 
