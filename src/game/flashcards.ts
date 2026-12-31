@@ -1,6 +1,7 @@
 // A round of flashcards (docs/word-review-plan.md, P0.2): which cards are dealt, and in what order they come back.
 // It reads and writes only save.practice. It never touches what a test found out.
 import type { Practice, Save } from './progress';
+import { schedule } from './review';
 
 export type Rating = Practice['rating'];
 /** The ways a card can ask: see the characters, see the meaning, or only hear it. */
@@ -26,11 +27,11 @@ export function deal(ids: readonly string[], save: Save, count = Infinity): stri
 
 export const newRound = (ids: readonly string[]): Round => ({ queue: [...ids], total: ids.length, missed: [], misses: {} });
 
-/** Rates the card on the table and moves on. Again brings it back a few cards later, unless it was missed too often. */
-export function rate(round: Round, save: Save, rating: Rating, day: number): void {
+/** Rates the card on the table and moves on. Again brings it back a few cards later, unless it was missed too often. days: data/config.json's review_days. */
+export function rate(round: Round, save: Save, rating: Rating, day: number, days: readonly number[]): void {
   const id = round.queue.shift();
   if (id === undefined) return;
-  save.practice[id] = { rating, day };
+  save.practice[id] = { rating, day, ...schedule(save, id, rating, day, days) };
   if (rating !== 0) return;
   if (!round.missed.includes(id)) round.missed.push(id);
   if ((round.misses[id] = (round.misses[id] ?? 0) + 1) < AGAIN_MOST) round.queue.splice(Math.min(AGAIN_GAP, round.queue.length), 0, id);

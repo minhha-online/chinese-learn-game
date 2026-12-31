@@ -6,10 +6,10 @@ Track ownership and status in [STATUS.md](../STATUS.md#data-and-other-work). The
 
 ## P0.1 My Words
 
-- [ ] Put **My Words** and **Review** beside **Continue**. Provide a book button during exploration and a **Review these words** action on the existing lesson summary. Teach the shortcut when the first word is collected. Show a helpful empty state before that.
-- [ ] Build the collection automatically from encountered word IDs in the current save. Search by hanzi, pinyin with or without tone marks, and Vietnamese or English meaning. Let players star words and filter by stage, starred, difficult and due. Keep different readings of the same characters separate.
-- [ ] Open a word to see pinyin with tones, the selected translation, audio replay and an example. Show Hán Việt in Vietnamese when available. Add existing illustrations and memory tips where available. For 水, bring back the village line 我想喝水。 Give a fallback when a recording or picture is missing.
-- [ ] Pause movement, timers and story input while the book is open. Restore the scene, focus and controls on close. Keep answers hidden during unassisted tests. Offer review after the question.
+- [x] Put **My Words** and **Review** beside **Continue**. Provide a book button during exploration and a **Review these words** action on the existing lesson summary. Teach the shortcut when the first word is collected. Show a helpful empty state before that.
+- [x] Build the collection automatically from encountered word IDs in the current save. Search by hanzi, pinyin with or without tone marks, and Vietnamese or English meaning. Let players star words and filter by stage, starred, difficult and due. Keep different readings of the same characters separate.
+- [x] Open a word to see pinyin with tones, the selected translation, audio replay and an example. Show Hán Việt in Vietnamese when available. Add existing illustrations and memory tips where available. For 水, bring back the village line 我想喝水。 Give a fallback when a recording or picture is missing.
+- [x] Pause movement, timers and story input while the book is open. Restore the scene, focus and controls on close. Keep answers hidden during unassisted tests. Offer review after the question.
 
 **Save and stage coverage.** Use the IDs from `src/game/words.ts` and records from `src/game/progress.ts`. Map the village and each connected stage to its taught words using existing stage definitions where possible. Intersect with encountered IDs and reached stages. A repeated word may appear in several lessons but counts once in My Words. Load earlier lands as needed through `src/content/content.ts`.
 
@@ -19,19 +19,19 @@ Older saves lack a first-stage field. Keep every known word accessible, even if 
 
 ## P0.2 Flashcards on demand
 
-- [ ] Start a session from a word, a filtered list or a stage. Offer **Quick 5** and **Practice all**. Use fewer than five when the list is short. Allow stopping at any time.
-- [ ] Support hanzi → meaning and reading, meaning → hanzi, and audio → word. Hide the answer and pinyin until **Show answer**. Allow replay. Offer a text mode if audio is muted or unavailable.
-- [ ] Offer **Again**, **Hard**, **Good** and **Easy** after reveal. Revisit missed cards later in the session, with an option to finish even after repeated misses. End with **Retry missed** and **Back to story**.
-- [ ] Keep self-ratings separate from graded story attempts. For P0 use ratings to order practice only. Viewing or rating a card must never clear an escaped word, award a test pass, advance the story or consume a Morning Gate attempt.
+- [x] Start a session from a word, a filtered list or a stage. Offer **Quick 5** and **Practice all**. Use fewer than five when the list is short. Allow stopping at any time.
+- [x] Support hanzi → meaning and reading, meaning → hanzi, and audio → word. Hide the answer and pinyin until **Show answer**. Allow replay. Offer a text mode if audio is muted or unavailable.
+- [x] Offer **Again**, **Hard**, **Good** and **Easy** after reveal. Revisit missed cards later in the session, with an option to finish even after repeated misses. End with **Retry missed** and **Back to story**.
+- [x] Keep self-ratings separate from graded story attempts. For P0 use ratings to order practice only. Viewing or rating a card must never clear an escaped word, award a test pass, advance the story or consume a Morning Gate attempt.
 
 **Check** — On the first day, practice 水 from the village. Later, open **72 Transformations** from another stage and practice its encountered words without replaying it. Repeat with zero due cards and after skipping the gate. Return to the original scene each time.
 
 ## P1.1 Daily review
 
-- [ ] Show an accurate due count next to **Review**. Offer separate shortcuts for difficult, recent and starred words. Count overlapping words once. Keep optional practice available after the queue is empty.
-- [ ] Share eligibility and ordering logic with `src/game/gate.ts` where appropriate. The gate fills spare places with older words, so its question count cannot serve as the due count. Keep the gate optional and preserve its daily behavior.
-- [ ] Reuse `review_days` in `data/config.json` (currently 1, 3, 7 and 14 days). For voluntary practice, propose **Again** for a retry and tomorrow, **Hard** for the shortest interval, **Good** for the next interval when due and **Easy** for one further step, capped at the longest interval. Persist practice timing separately from graded evidence. A later graded miss should bring the word back promptly.
-- [ ] Test day boundaries, missed days, repeated same-day practice and mixed gate and flashcard attempts. Returning after a long break must never block the story.
+- [x] Show an accurate due count next to **Review**. Offer separate shortcuts for difficult, recent and starred words. Count overlapping words once. Keep optional practice available after the queue is empty.
+- [x] Share eligibility and ordering logic with `src/game/gate.ts` where appropriate. The gate fills spare places with older words, so its question count cannot serve as the due count. Keep the gate optional and preserve its daily behavior.
+- [x] Reuse `review_days` in `data/config.json` (currently 1, 3, 7 and 14 days). For voluntary practice, propose **Again** for a retry and tomorrow, **Hard** for the shortest interval, **Good** for the next interval when due and **Easy** for one further step, capped at the longest interval. Persist practice timing separately from graded evidence. A later graded miss should bring the word back promptly.
+- [x] Test day boundaries, missed days, repeated same-day practice and mixed gate and flashcard attempts. Returning after a long break must never block the story.
 
 ## P1.2 Journey and learning progress
 

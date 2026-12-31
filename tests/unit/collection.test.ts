@@ -2,9 +2,12 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { AGAIN_GAP, AGAIN_MOST, deal, done, newRound, rate } from '../../src/game/flashcards';
 import { collected, filtered, isDue, matches, noFilter, prefixOf, reached, stageRows, star } from '../../src/game/collection';
-import { meet, miss, newSave, readSave } from '../../src/game/progress';
+import { meet, miss, newSave, readSave, right, type Save } from '../../src/game/progress';
+import { RECENT, isDue as due, queues, schedule, scheduleOf } from '../../src/game/review';
 import type { Word } from '../../src/game/words';
 import { DAY, RULES } from './fixtures';
+
+const DAYS = RULES.reviewDays;
 
 const word = (id: string, hanzi: string, pinyin: string, vi: string, en: string): Word => ({ id, hanzi, pinyin, meaning: { vi, en }, hsk_level: 1, example: { hanzi, pinyin, meaning: { vi, en } } });
 const WATER = word('hsk1_0193', '水', 'shuǐ', 'nước', 'water'), DAUGHTER = word('hsk2_0001', '女儿', "nǚ’ér", 'con gái', 'daughter');
@@ -27,7 +30,7 @@ describe('search', () => {
 describe('the collection', () => {
   const save = newSave();
   meet(save, LONG.id); meet(save, WATER.id); meet(save, 'hsk9_9999'); miss(save, GROW.id, 'T5', DAY, RULES);
-  save.words[WATER.id].due = DAY;
+  Object.assign(save.words[WATER.id], { last: DAY - 1, due: DAY });
 
   it('holds every met word once, newest first, and keeps two readings apart', () => {
     expect(collected(save, ALL).map(w => w.id)).toEqual([GROW.id, WATER.id, LONG.id]);
@@ -87,9 +90,9 @@ describe('flashcards', () => {
   });
   it('bring a missed card back a few cards later, and let it go after enough misses', () => {
     const save = newSave(), r = newRound(ids.slice(0, 5));
-    rate(r, save, 0, DAY);
+    rate(r, save, 0, DAY, DAYS);
     expect(r.queue.indexOf(ids[0])).toBe(AGAIN_GAP);
-    for (let i = 0; i < 40 && r.queue.length; i++) rate(r, save, r.queue[0] === ids[0] ? 0 : 2, DAY);
+    for (let i = 0; i < 40 && r.queue.length; i++) rate(r, save, r.queue[0] === ids[0] ? 0 : 2, DAY, DAYS);
     expect(r.queue).toEqual([]);
     expect(r.misses[ids[0]]).toBe(AGAIN_MOST);
     expect(r.missed).toEqual([ids[0]]);
@@ -100,9 +103,57 @@ describe('flashcards', () => {
     miss(save, ids[0], 'T5', DAY, RULES);
     const before = structuredClone({ words: save.words, skills: save.skills, gates: save.gates, at: save.at, day: save.day });
     const r = newRound([ids[0]]);
-    rate(r, save, 3, DAY + 9);
+    rate(r, save, 3, DAY + 9, DAYS);
     expect({ words: save.words, skills: save.skills, gates: save.gates, at: save.at, day: save.day }).toEqual(before);
     expect(readSave(JSON.stringify(save)).practice).toEqual(save.practice);
     expect(readSave(JSON.stringify({ practice: { [ids[0]]: { rating: 9, day: 1 }, junk: { rating: 1, day: 1 } } })).practice).toEqual({});
+  });
+});
+
+describe('the daily review', () => {
+  const W = 'hsk1_0193';
+  /** A word taught on DAY that is due the next day. */
+  const taughtWord = (): Save => { const s = newSave(); meet(s, W); Object.assign(s.words[W], { last: DAY, due: DAY + 1 }); return s; };
+  const card = (s: Save, rating: 0 | 1 | 2 | 3, day: number): void => { s.practice[W] = { rating, day, ...schedule(s, W, rating, day, DAYS) }; };
+
+  it('turns due at the day, not before, and stays due after a long break', () => {
+    const s = taughtWord();
+    expect([due(s, W, DAY), due(s, W, DAY + 1), due(s, W, DAY + 400)]).toEqual([false, true, true]);
+  });
+  it('moves a due word on by one wait for Good and two for Easy, up to the longest', () => {
+    const good = taughtWord(); card(good, 2, DAY + 1);
+    expect(scheduleOf(good, W)).toEqual({ due: DAY + 1 + DAYS[1], step: 1 });
+    const easy = taughtWord(); card(easy, 3, DAY + 1);
+    expect(scheduleOf(easy, W).step).toBe(2);
+    let day = DAY + 1;
+    for (let i = 0; i < 9; i++) { card(easy, 3, day); day = scheduleOf(easy, W).due!; }
+    expect(scheduleOf(easy, W).step).toBe(DAYS.length - 1);
+  });
+  it('earns nothing from replaying a card the same day', () => {
+    const s = taughtWord(); card(s, 2, DAY + 1);
+    const once = scheduleOf(s, W);
+    for (let i = 0; i < 20; i++) card(s, 3, DAY + 1);
+    expect(scheduleOf(s, W)).toEqual(once);
+  });
+  it('brings Again and Hard back tomorrow', () => {
+    for (const rating of [0, 1] as const) { const s = taughtWord(); card(s, 3, DAY + 1); card(s, rating, DAY + 2); expect(scheduleOf(s, W)).toEqual({ due: DAY + 2 + DAYS[0], step: 0 }); }
+  });
+  it('lets a later miss in a test bring the word back promptly', () => {
+    const s = taughtWord(); card(s, 3, DAY + 1);
+    miss(s, W, 'T5', DAY + 2, RULES);
+    expect(due(s, W, DAY + 3)).toBe(true);
+  });
+  it('lets a test after the cards speak, and leaves the test record alone', () => {
+    const s = taughtWord(), before = structuredClone(s.words);
+    card(s, 2, DAY + 1);
+    expect(s.words).toEqual(before);
+    right(s, W, 'T5', DAY + 2, RULES);
+    expect(scheduleOf(s, W).due).toBe(s.words[W].due);
+  });
+  it('lists each word once, however many lists it is on', () => {
+    const s = taughtWord(); s.favorites = [W]; miss(s, W, 'T5', DAY, RULES);
+    const q = queues(s, [W, W], DAY + 9);
+    for (const list of Object.values(q)) expect(list).toEqual([W]);
+    expect(queues(s, Array.from({ length: 30 }, (_, i) => `hsk1_${String(i).padStart(4, '0')}`), DAY).recent).toHaveLength(RECENT);
   });
 });

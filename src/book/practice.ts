@@ -2,9 +2,10 @@
 import { canHear, say } from '../audio';
 import { book, hanVietOf } from '../content/content';
 import { deal, done, newRound, rate, type Mode, type Rating, type Round } from '../game/flashcards';
+import { queues } from '../game/review';
 import type { Word } from '../game/words';
 import { drawn } from '../play/panel';
-import { T, V, save, store, today } from '../play/play';
+import { RULES, T, V, save, store, today } from '../play/play';
 import { dialog, el, esc, own } from './ui';
 
 export const QUICK = 5;
@@ -14,6 +15,21 @@ let pool: string[] = [], mode: Mode = 'hanzi', round: Round | null = null, open 
 /** Where Back goes, and how the window's head is made, as book.ts has it. */
 let leave: () => void = () => {}, head: (title: string) => HTMLElement;
 export function plugPractice(o: { head: typeof head }): void { head = o.head; }
+
+/** The review's own page: what is due, and the other lists worth a look. ids: every word met, the newest first. */
+export function review(ids: readonly string[], back: () => void): void {
+  const q = queues(save, ids.filter(id => book.byId.has(id)), today()), body = el('div', '', { className: 'one setup' });
+  const paintReview = (): void => review(ids, back);
+  body.append(el('p', esc(q.due.length ? T(V(`${q.due.length} từ đến hạn ôn hôm nay.`, `${q.due.length} ${q.due.length === 1 ? 'word is' : 'words are'} due today.`)) : T(V('Hôm nay không còn từ đến hạn. Muốn ôn thêm thì cứ chọn.', 'Nothing is due today. Practice more if you like.'))), { className: 'm' }));
+  for (const [key, label] of [['due', V('Đến hạn', 'Due')], ['difficult', V('Hay sai', 'Difficult')], ['recent', V('Mới gặp', 'Recent')], ['starred', V('Đã đánh sao', 'Starred')], ['all', V('Tất cả', 'All words')]] as const) {
+    const b = own(`${esc(T(label))} (${q[key].length})`, () => setUp(q[key], paintReview), key === 'due' && q.due.length ? 'hot' : '');
+    b.dataset.queue = key; b.disabled = !q[key].length;
+    body.append(b);
+  }
+  body.append(own(esc(T(V('Xem sổ từ', 'See the book'))), back));
+  dialog.replaceChildren(head(T(V('Ôn tập', 'Review'))), body);
+  dialog.querySelector<HTMLElement>('.one button:not([disabled])')?.focus();
+}
 
 /** Asks how to practice these words. back: what the window shows when the player steps out. */
 export function setUp(ids: readonly string[], back: () => void): void { pool = [...new Set(ids)].filter(id => book.byId.has(id)); leave = back; round = null; paintSetUp(); }
@@ -80,7 +96,7 @@ function paintCard(): void {
 
 function answer(rating: Rating): void {
   if (!round || !open) return;
-  rate(round, save, rating, today()); store();
+  rate(round, save, rating, today(), RULES.reviewDays); store();
   open = false; paintCard();
 }
 

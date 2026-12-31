@@ -4,12 +4,13 @@ import LINES from '../../data/word_lines.json';
 import { canHear, say, startAudio } from '../audio';
 import { about, book, hanVietOf, lineOf } from '../content/content';
 import { collected, filtered, isDifficult, isDue, noFilter, star, type Filter } from '../game/collection';
+import { queues } from '../game/review';
 import type { Word } from '../game/words';
 import { BOOK_ICON, PICTURES } from '../play/cards';
 import { down, held, hit } from '../play/move';
 import { drawn, onPaint } from '../play/panel';
 import { T, V, g, q, save, step, store, today } from '../play/play';
-import { plugPractice, setUp } from './practice';
+import { plugPractice, review, setUp } from './practice';
 import { stagesSoFar, type Stage } from './stages';
 import { dialog, el, esc, own } from './ui';
 
@@ -42,8 +43,8 @@ dialog.addEventListener('close', () => {
 });
 
 const words = (): Word[] => collected(save, book.byId);
-/** Opens straight on the flashcards of every word met. */
-export function openReview(): void { openBook(); if (!answerAtStake()) setUp(words().map(w => w.id), paint); }
+/** Opens straight on the review. */
+export function openReview(): void { openBook(); if (!answerAtStake()) review(words().map(w => w.id), paint); }
 
 function head(title: string, left?: HTMLButtonElement): HTMLElement {
   const h = el('header');
@@ -102,6 +103,7 @@ function paintList(): void {
   const tools = el('div', '', { className: 'tools', hidden: !all.length });
   tools.append(search, select, chips);
   const rows: HTMLElement[] = [head(T(only ? V('Chữ của bài này', 'This lesson’s words') : V('Sổ từ của tôi', 'My Words'))), tools, note, count, practise, list];
+  if (!only && all.length) rows.splice(1, 0, own(`${esc(T(V('Ôn tập', 'Review')))} (${queues(save, all.map(w => w.id), today()).due.length} ${esc(T(V('đến hạn', 'due')))})`, () => review(all.map(w => w.id), paint), 'toReview'));
   if (only) rows.splice(1, 0, own(esc(T(V('Xem cả sổ', 'See the whole book'))), () => { only = null; paint(); }, 'all'));
   dialog.replaceChildren(...rows);
   fill();
@@ -155,9 +157,9 @@ const button = own(BOOK_ICON, () => { button.blur(); openBook(); });
 button.id = 'bBook';
 top.prepend(button);
 const entries = el('div', '', { className: 'bookEntries' });
-const myWords = own('', () => openBook()), review = own('', openReview);
-myWords.id = 'bWords'; review.id = 'bReview';
-entries.append(myWords, review);
+const myWords = own('', () => openBook()), toReview = own('', openReview);
+myWords.id = 'bWords'; toReview.id = 'bReview';
+entries.append(myWords, toReview);
 document.getElementById('bStart')!.after(entries);
 
 document.getElementById('sheet')!.addEventListener('click', e => {
@@ -178,7 +180,8 @@ onPaint(() => {
   const label = T(V('Sổ từ của tôi', 'My Words'));
   button.hidden = g.scene !== 'play';
   button.setAttribute('aria-label', `${label} (J)`); button.title = `${label} (J)`;
-  myWords.textContent = label; review.textContent = T(V('Ôn tập', 'Review'));
+  const due = queues(save, collected(save, book.byId).map(w => w.id), today()).due.length;
+  myWords.textContent = label; toReview.textContent = `${T(V('Ôn tập', 'Review'))}${due ? ` (${due})` : ''}`;
   if (g.scene !== 'play') return;
   // Never over a writing sheet or a card: it waits until the way is clear.
   const busy = !!q.pad || !!step().card;

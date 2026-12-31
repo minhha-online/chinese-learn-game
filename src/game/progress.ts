@@ -28,7 +28,7 @@ export interface WordRecord {
 }
 
 /** What the player said of a flashcard: 0 again, 1 hard, 2 good, 3 easy. Their own word, never a test result: it only orders practice. */
-export interface Practice { rating: 0 | 1 | 2 | 3; day: number }
+export interface Practice { rating: 0 | 1 | 2 | 3; day: number; /** When to practice it again, and how many comebacks that is; none on a save from before these. */ due?: number; step?: number }
 
 export interface GateResult { day: number; asked: number; right: number }
 
@@ -70,7 +70,7 @@ export function readSave(text: string | null): Save {
   if (Array.isArray(raw.gates)) for (const g of raw.gates) if (isObject(g)) save.gates.push({ day: count(g.day), asked: count(g.asked), right: count(g.right) });
   if (isObject(raw.skills)) for (const k of ['listen', 'read', 'write'] as const) { const v = raw.skills[k]; if (typeof v === 'string' && /^[01]*$/.test(v)) save.skills[k] = v; }
   if (Array.isArray(raw.favorites)) save.favorites = [...new Set(raw.favorites.filter((x): x is string => typeof x === 'string' && /^hsk\d_\d{4}$/.test(x)))];
-  if (isObject(raw.practice)) for (const [id, p] of Object.entries(raw.practice)) if (/^hsk\d_\d{4}$/.test(id) && isObject(p) && (p.rating === 0 || p.rating === 1 || p.rating === 2 || p.rating === 3) && typeof p.day === 'number') save.practice[id] = { rating: p.rating, day: p.day };
+  if (isObject(raw.practice)) for (const [id, p] of Object.entries(raw.practice)) if (/^hsk\d_\d{4}$/.test(id) && isObject(p) && (p.rating === 0 || p.rating === 1 || p.rating === 2 || p.rating === 3) && typeof p.day === 'number') save.practice[id] = { rating: p.rating, day: p.day, ...typeof p.due === 'number' ? { due: p.due, step: count(p.step) } : {} };
   if (isObject(raw.words)) for (const [id, w] of Object.entries(raw.words)) {
     if (!isObject(w) || !/^hsk\d_\d{4}$/.test(id)) continue;
     save.words[id] = {

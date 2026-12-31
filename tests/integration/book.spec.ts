@@ -159,7 +159,8 @@ test('Review on the title screen practices an old stage without replaying it, wi
   const { save } = OLD['in the middle of Stage 31'], words = Object.fromEntries(Object.entries(save.words).map(([id, r]) => [id, { ...(r as object), due: null }]));
   const p = await open(page, { ...save, words, lang: 'vi', day: DAY }, 'render=cheap');
   await page.getByRole('button', { name: 'Ôn tập', exact: true }).click();
-  await page.getByRole('button', { name: 'Quay lại' }).click();
+  await expect(book(page)).toContainText('Hôm nay không còn từ đến hạn.');
+  await page.getByRole('button', { name: 'Xem sổ từ' }).click();
   await page.locator('#book select').selectOption({ index: 1 });
   await page.getByRole('button', { name: 'Ôn thẻ các từ này' }).click();
   await page.getByRole('button', { name: 'Nhanh 5 thẻ' }).click();
@@ -167,5 +168,29 @@ test('Review on the title screen practices an old stage without replaying it, wi
   await page.keyboard.press('Escape');
   await expect(page.getByRole('button', { name: 'Ôn tập', exact: true })).toBeFocused();
   expect((await stored(p)).at).toMatchObject(save.at);
+  expect(p.errors).toEqual([]);
+});
+
+// The daily review (P1.1).
+test('Review counts what is due, practices it, and counts it off, without touching the tests’ record', async ({ page }) => {
+  const p = await open(page, { ...VILLAGE, favorites: [WATER] }, 'render=cheap');
+  await expect(page.locator('#bReview')).toHaveText('Ôn tập (1)');
+  await page.locator('#bReview').click();
+  await expect(page.locator('#book [data-queue="due"]')).toHaveText('Đến hạn (1)');
+  await expect(page.locator('#book [data-queue="difficult"]')).toHaveText('Hay sai (1)');
+  await expect(page.locator('#book [data-queue="starred"]')).toHaveText('Đã đánh sao (1)');
+  await p.shot('review');
+  await page.locator('#book [data-queue="due"]').click();
+  await page.getByRole('button', { name: /^Ôn tất cả/ }).click();
+  await show(page).click();
+  await page.getByRole('button', { name: /^Được/ }).click();
+  await page.getByRole('button', { name: 'Về câu chuyện' }).click();
+  await expect(page.locator('#bStart')).toBeVisible();
+  await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
+  await expect(page.locator('#bReview')).toHaveText('Ôn tập');
+  expect(await stored(p)).toMatchObject({ words: VILLAGE.words, gates: VILLAGE.gates });
+  await page.locator('#bReview').click();
+  await expect(page.locator('#book [data-queue="due"]')).toBeDisabled();
+  await expect(page.locator('#book [data-queue="all"]')).toBeEnabled();
   expect(p.errors).toEqual([]);
 });

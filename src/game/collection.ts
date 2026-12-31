@@ -1,6 +1,7 @@
 // My Words: which words the player has met, how they are searched and filtered, and which stage taught them.
 // Pure rules, so the checks can read them without a page (docs/word-review-plan.md, P0.1).
 import type { Save } from './progress';
+import { isDue } from './review';
 import type { Word } from './words';
 
 /** One stage as My Words lists it. title is the English one of docs/stages.md. */
@@ -39,8 +40,8 @@ export interface Filter { query: string; starred: boolean; difficult: boolean; d
 export const noFilter = (): Filter => ({ query: '', starred: false, difficult: false, due: false, stage: null });
 
 /** Missed since the last right answer, or still hiding somewhere. */
-export const isDifficult = (save: Save, id: string): boolean => { const r = save.words[id]; return !!r && (r.escaped || r.misses > 0); };
-export const isDue = (save: Save, id: string, day: number): boolean => { const d = save.words[id]?.due; return d !== null && d !== undefined && d <= day; };
+export const isDifficult = (save: Save, id: string): boolean => { const r = save.words[id]; return !!r && (r.escaped || r.misses > 0 || save.practice[id]?.rating === 0); };
+export { isDue } from './review';
 
 /** Every word the player has met and that is loaded, the newest first. A word taught in several lessons is here once. */
 export const collected = (save: Save, byId: ReadonlyMap<string, Word>): Word[] =>
