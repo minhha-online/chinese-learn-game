@@ -184,6 +184,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
 | A0 · Protect existing browser saves | Claude (accounts thread), 2026-12-31 | doing | [First assignment](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). Cover read and write failures, preserve old saves and show a bilingual warning. Next A1 and A2. |
 | HSK 5 story, vocabulary and plans for Stages 104–183 | Codex, 2026-12-31 | doing | Design only. Preserve existing stage claims and cover all 1,591 entries |
+| Parallel upgrade roadmap | Codex, 2026-12-31 | doing | Documentation only. Split independent work outside the account plan, grammar data and stage migrations. |
 
 ## Waiting for the person
 
