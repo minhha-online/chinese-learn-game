@@ -7,6 +7,9 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { fresh, poof } from '../play/feedback';
 import { readable } from '../play/listen';
+import { hour, onMeadow, place } from '../play/meadow/life';
+import { tomorrow } from '../play/meadow/support';
+import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, to, type Focus, type Step } from '../play/play';
@@ -18,7 +21,7 @@ import { clearCloth, type Guest } from '../world/picnic';
 import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { tell } from './picnic';
 import { its } from './shop';
 import { hearFour } from './stop';
 

@@ -3,26 +3,27 @@
 import { muted, say, sfx } from '../audio';
 import { tune } from '../config';
 import { book, lineOf } from '../content/content';
-import { clamp, shuffle } from '../game/math';
+import { shuffle } from '../game/math';
 import { comeBack, newSave, type Save } from '../game/progress';
-import { fitFor, type Ear, type Fit, type Speech } from '../game/skill';
 import type { Both } from '../game/types';
 import { PARTS, pictureCard, wonCard } from '../play/cards';
-import { CARD_AFTER, WIDE } from '../play/craft';
+import { WIDE } from '../play/craft';
 import { setHere } from '../play/here';
-import { onScreen, standAt } from '../play/move';
-import { setTitles } from '../play/panel';
-import { RULES, SKILLS, V, addSteps, deaf, g, hasStep, helped, me, nextRound, onTrial, paint, q, rng, save, seen, solved, step, store, to, today, type Focus, type Step, type Target } from '../play/play';
+import { onScreen } from '../play/move';
+import { RULES, V, deaf, g, hasStep, helped, me, nextRound, onTrial, paint, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
 import { HEAD } from '../world/clinic';
 import { watch } from '../world/minute';
-import { SEAT, clearCloth, evening, guests, picnic, scenery, spread, type Drink, type Food, type Guest, type Lamp, type Thing } from '../world/picnic';
-import { burst, cast, clearProps, putBoard, setSky, showPlace } from '../world/scene';
+import { SEAT, guests, scenery, spread, type Drink, type Food, type Guest, type Lamp, type Thing } from '../world/picnic';
+import { burst, cast, putBoard } from '../world/scene';
+import { arriving, close, draw, hour, lift, lookAt, onLeavePicnic, onMeadow, place, storyNow, tick, titleOfStep } from '../play/meadow/life';
+import { begin, fit, heardSo, speech, tomorrow } from '../play/meadow/support';
+import { drop, later } from '../play/meadow/timers';
 import { put } from '../play/props';
 import { CLOTH, near } from '../play/views';
-import { FIRST_STEP, current, resumeStep } from '../story/resume';
+import { FIRST_STEP, resumeStep } from '../story/resume';
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
-export { CLOTH, near, put };
+export { CLOTH, begin, fit, hour, later, near, onLeavePicnic, onMeadow, place, put, speech, storyNow, titleOfStep, tomorrow };
 
 /** The words this picnic is about. */
 export const NEW = ['牛奶', '苹果', '水果', '喜欢'];
@@ -30,17 +31,6 @@ const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff], WHITE 
 export const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } };
 
 // ---- The meadow now ------------------------------------------------------------------------------------------------
-/** The camera is close to somebody who tastes something. Wukong would stand in front of it, so he steps out of the picture. */
-let close: Focus | null = null;
-let inside = false, waiting: { t: number; f: () => void }[] = [], carded = false, rising = 0, dusk = .4;
-export const later = (t: number, f: () => void): void => { waiting.push({ t, f }); };
-function tick(dt: number): void {
-  for (const w of waiting.slice()) if ((w.t -= dt) <= 0) { waiting.splice(waiting.indexOf(w), 1); w.f(); paint(); }
-  evening.rise += clamp(rising - evening.rise, -dt, dt * .3); evening.day += clamp(dusk - evening.day, -dt * .4, dt * .4);
-  if (q.done && q.pad && !carded && q.t >= CARD_AFTER) { carded = true; paint(); }
-}
-function draw(t: number): void { if (inside) { setSky(evening.day); picnic().draw(t); } }
-export const place = (x: number, z: number): void => { Object.assign(me, { x, z, r: Math.PI, goal: null }); };
 const HOST = { x: -2.1, z: -3.1, r: .2 }, GIRL = { x: 2.1, z: -3, r: -.2 };
 export const host = (more: Partial<Guest> = {}): void => put('villager', HOST.x, HOST.z, { r: HOST.r, ...more });
 const girl = (more: Partial<Guest> = {}): void => put('mei', GIRL.x, GIRL.z, { r: GIRL.r, ...more });
@@ -51,12 +41,6 @@ const COW = { x: 4.6, z: -3.4, r: -.7 };
 const cowGuest = (): void => { spread.set('cow', { ...COW, crown: true }); };
 
 // ---- The player ----------------------------------------------------------------------------------------------------
-/** What the visit began with, so that a reload in the middle finds the same picnic. */
-export const fit = (): Fit => { const [listen = '', read = '', write = '', again] = (save.at.picnic_from ?? '').split(','); return fitFor({ listen, read, write }, again === '1', SKILLS); };
-export const begin = (): void => { const s = save.skills; save.at.picnic_from = [s.listen, s.read, s.write, save.at.picnic_done ?? '0'].join(); save.at.picnic_ear = ''; };
-const heardSo = (e: Ear): void => { save.at.picnic_ear = e; store(); };
-/** The words come back tomorrow, however today goes. */
-export const tomorrow = (...words: string[]): void => { for (const w of words) comeBack(save, book.get(w).id, today(), RULES); store(); };
 /** The player chose to go on without sound: what was meant for the ear is there to read, and says nothing about listening. */
 let silent = false;
 
@@ -72,11 +56,11 @@ export interface Wish { line: string; again: [string, string]; needs: Item[]; fr
 export function serve(o: { who: Step['who']; name?: Step['name']; words: () => string[]; wishes: () => (() => Wish)[]; say: Both; after: () => Both; next: string; enter: () => void; calm: () => void }): Step {
   let r = 0, wishes: (() => Wish)[] = [], w: Wish, row: Item[] = [], got: Item[] = [], asked = false, still = false;
   const X = (i: number): number => (i - (row.length - 1) / 2) * (row.length > 3 ? 2.7 : 3.1), Z = .2, plain = (): string => lineOf(asked ? w.again[1] : w.line), calm = (): void => { o.calm(); w.stand?.(); };
-  const lay = (): void => { spread.clear(); w = wishes[r](); o.enter(); calm(); got = []; asked = false; still = false; close = null; row = shuffle(w.from, rng); show(); place(row.length > 3 ? 0 : 1.55, 4.8); q.look = 0; };
+  const lay = (): void => { spread.clear(); w = wishes[r](); o.enter(); calm(); got = []; asked = false; still = false; lookAt(null); row = shuffle(w.from, rng); show(); place(row.length > 3 ? 0 : 1.55, 4.8); q.look = 0; };
   /** What nobody brought yet stands in its row; it is out of the way while somebody tastes. */
   const show = (): void => row.forEach((k, i) => { if (!got.includes(k) && !q.gone.includes(k)) spread.set(k, { x: X(i), z: Z }); });
-  const settle = (): void => { if (!q.done && !still) { close = null; calm(); show(); } };
-  const taste = (k: Item, right: boolean): void => { row.forEach(x => spread.delete(x)); w.does(k, right); close = w.at(k); waiting = waiting.filter(x => x.f !== settle); };
+  const settle = (): void => { if (!q.done && !still) { lookAt(null); calm(); show(); } };
+  const taste = (k: Item, right: boolean): void => { row.forEach(x => spread.delete(x)); w.does(k, right); lookAt(w.at(k)); drop(settle); };
   const target = (k: Item, i: number): Target => {
     const at = { x: X(i), z: Z + .5, reach: 1.25, y: 2.6, id: k, button: nameOf(k), words: w.words };
     if (!w.needs.includes(k)) { const no = w.no[k]!; return { ...at, no: no.text, words: no.words, act: () => { heardSo('slip'); taste(k, false); later(tune.picnic_seconds, settle); } }; }
@@ -102,7 +86,6 @@ export function serve(o: { who: Step['who']; name?: Step['name']; words: () => s
       } }],
   };
 }
-export const speech = (first: boolean): Speech => first ? fit().first : fit().later((save.at.picnic_ear ?? '') as Ear);
 
 const forHost = (): Wish => {
   const full = speech(true) !== 'short';
@@ -263,45 +246,12 @@ const STEPS: Record<string, Step> = {
   },
 };
 const CART = [['milk', '牛奶'], ['apples', '苹果'], ['tea', '茶'], ['water', '水']] as const;
-/** The hour on the meadow, as in setSky; every step begins in daylight. */
-export const hour = (to: number): void => { dusk = to; };
-/** The lantern goes up over the seat, and evening comes. */
-export function rise(from = 0, word: string = mine()[1]): void { evening.word = word; evening.rise = Math.max(from, evening.rise); rising = 1; dusk = -.45; if (from) evening.day = dusk; }
+/** The lantern goes up over the seat with what the player likes, and evening comes. */
+export function rise(from = 0, word: string = mine()[1]): void { lift(from, word); }
 
-// ---- The way back to the village, and on again ---------------------------------------------------------------------------
-let goHome: () => void = () => {};
-/** What happens when the player goes back to the village. */
-export function onLeavePicnic(f: () => void): void { goHome = f; }
-/** Back to the village; the story waits where it is. After a chapter is over it waits at the next one, if there is one yet. */
-function leave(): void {
-  const { next } = step(); if (/_end$/.test(q.id) && typeof next === 'string') save.at.picnic = next;
-  inside = false; waiting = []; close = null; evening.word = ''; clearCloth(); clearProps(); save.at.here = 'square'; store(); goHome();
-}
-/** Every step of the story after the boss, from Stage 9 on. */
-const story: Record<string, Step> = {};
-/** Is there more to tell? new: not begun yet. more: begun. told: the player is at the end of the last stage there is. */
-export function storyNow(): 'new' | 'more' | 'told' { const at = current(save.at.picnic ?? ''), s = story[at]; return !s ? 'new' : /_end$/.test(at) && !s.next ? 'told' : 'more'; }
-
-/** The name of the place each step is played in, as onMeadow was told. */
-const titles = new Map<string, Both>();
-export const titleOfStep = (id: string): Both | undefined => titles.get(id);
-/** Steps that play on this meadow, which begin and end each chapter with a rest in the village. from: the first one of a chapter, where the support is fitted anew. */
-export function onMeadow(steps: Record<string, Step>, from: string, title = V('Chiếc ghế trống', 'The Empty Seat')): void { for (const [id, s] of Object.entries(steps)) {
-  titles.set(id, title);
-  const { enter, buttons } = s;
-  story[id] = s;
-  if (/_(intro|end)$/.test(id)) s.buttons = () => { const list = buttons?.() ?? []; return onTrial() ? list : [...list, { text: V('Nghỉ, về làng', 'Rest, back to the village'), key: list.some(b => b.key === 'N') ? 'G' : 'N', press: leave }]; };
-  s.enter = () => {
-    waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field'; scenery.ticks = null; scenery.unfold = 0; scenery.hotel = false; scenery.paw = false; scenery.fly = 0; scenery.station = { barrier: false, plane: false, clock: '8:15', rewind: false, photo: false }; scenery.power = true; scenery.corridor = 'photo';
-    if (!inside) { inside = true; evening.rise = 0; evening.day = dusk; showPlace(picnic()); standAt(0, 3.6, Math.PI); }
-    if (id === from) begin();
-    setTitles({ place: title }); save.at.picnic = id; save.at.here = 'picnic'; store();
-    enter?.();
-  };
-} addSteps(steps); }
 onMeadow(STEPS, FIRST_STEP);
 
-function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(resumeStep(save.at.picnic, hasStep)); }
+function start(): void { arriving(); Object.assign(g, { won: [], clean: 0, asked: 0 }); to(resumeStep(save.at.picnic, hasStep)); }
 /** For the checks: where somebody is on the screen, the nameless child or the Word-Eater, and whether nobody stands in front of them. */
 function inSight(who: 'di' | 'eater' | 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'dragon' | 'villager' | 'pigsy' | 'an' | 'cook' | 'chemist' | 'porter' | 'mei' | 'tian' | 'yu' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'ma' | 'mover' | 'chef' | 'baker' | 'tlfat' | 'tlthin' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor'): { x: number; y: number; clear: boolean } | null {
   const laid = who === 'tlfat' || who === 'tlthin', /* laid out like the dragon: Stage 37's two cats */ lies = who === 'dragon' || laid ? [...spread].find(([k]) => k.startsWith(who))?.[1] : undefined, /* its head, in front of the coils */ c = who === 'dragon' ? lies && { x: lies.x, z: lies.z + HEAD * (lies.size ?? 1) } : laid ? lies : guests[who], at = c && onScreen(c.x, .8 + (lies?.y ?? (who === 'dragon' || laid ? 0 : guests[who]?.y) ?? 0), c.z); if (!c || !at) return null;

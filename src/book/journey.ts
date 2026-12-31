@@ -1,6 +1,7 @@
 // The journal: the stage the player is on, what to do now, and the stages behind them. Nothing ahead of them is named.
 import { CONFIG } from '../config';
 import { counts, currentStage, skillShares } from '../game/journey';
+import { ribbons } from '../game/ribbons';
 import RECAPS from '../../data/recaps.json';
 import type { Both } from '../game/types';
 import { drawn } from '../play/panel';
@@ -44,6 +45,7 @@ export function journey(o: { head: (title: string) => HTMLElement; view: (stage:
   body.append(el('p', esc(tally(met)), { className: 'count totals' }));
   const skills = skillShares(save, SKILLS);
   if (skills.length) body.append(el('p', esc(skills.map(s => `${T(SKILL_NAMES[s.skill])}: ${Math.round(s.share * 100)}% (${s.tries} ${T(V('lần gần đây', 'recent tries'))})`).join(' · ')), { className: 'note skills' }));
+  body.append(el('p', esc(T(V(`Ruy băng trên cây cổ thụ: ${ribbons(save)}. Mỗi ngày ôn tập thêm một dải.`, `Ribbons on the old tree: ${ribbons(save)}. Each day you practice adds one.`))), { className: 'note ribbons' }));
   body.append(el('h3', esc(T(V('Những chặng đã đi', 'Where you have been')))));
   const list = el('ul', '', { className: 'stages' });
   for (const s of [...stages].reverse()) {

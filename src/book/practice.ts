@@ -3,6 +3,7 @@ import { canHear, say } from '../audio';
 import { book, hanVietOf } from '../content/content';
 import { deal, done, newRound, rate, type Mode, type Rating, type Round } from '../game/flashcards';
 import { queues } from '../game/review';
+import { practised, ribbons } from '../game/ribbons';
 import { DRILLS, drill, eligible } from './drills';
 import type { Word } from '../game/words';
 import { drawn } from '../play/panel';
@@ -103,7 +104,7 @@ function paintCard(): void {
 
 function answer(rating: Rating): void {
   if (!round || !open) return;
-  rate(round, save, rating, today(), RULES.reviewDays); store();
+  rate(round, save, rating, today(), RULES.reviewDays); practised(save, today()); store();
   open = false; paintCard();
 }
 
@@ -113,6 +114,7 @@ const retryCards = (ids: readonly string[]): void => start(deal(ids, save));
 function paintEnd(r: Round, retry: (ids: readonly string[]) => void): void {
   const body = el('div', '', { className: 'one end' }), seen = done(r);
   body.append(el('p', esc(T(V(`Đã xong ${seen}/${r.total} thẻ.`, `${seen} of ${r.total} cards done.`))), { className: 'm' }));
+  if (seen && save.at.ribbon_day === String(today())) body.append(el('p', esc(T(V(`Hôm nay bạn đã ôn: cây cổ thụ có thêm một dải ruy băng (tất cả ${ribbons(save)}).`, `You practiced today: the old tree has a new ribbon (${ribbons(save)} in all).`))), { className: 'note ribbon' }));
   if (r.missed.length) {
     body.append(el('p', `${esc(T(V('Chưa nhớ', 'Missed')))}: ${r.missed.map(id => `<span lang="zh">${drawn(book.byId.get(id)!.hanzi)}</span>`).join(' · ')}`));
     body.append(own(esc(T(V('Ôn lại chữ chưa nhớ', 'Retry missed'))), () => retry(r.missed), 'hot'));

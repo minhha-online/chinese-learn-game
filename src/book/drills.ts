@@ -4,6 +4,7 @@ import { canHear, say } from '../audio';
 import { book, HZ } from '../content/content';
 import { gapped, question, type Drill, type Pool, type Question } from '../game/drills';
 import { deal, done, newRound, rate, type Round } from '../game/flashcards';
+import { practised } from '../game/ribbons';
 import type { Word } from '../game/words';
 import { drawn, rich } from '../play/panel';
 import { RULES, T, V, save, store, today } from '../play/play';
@@ -44,7 +45,7 @@ export function drill(kind: Exercise, ids: readonly string[], ways: Ways): void 
   const round = newRound(deal(eligible(kind, ids), save, ROUND));
   const title = T(DRILLS.find(d => d[0] === kind)![1]);
   const finish = (): void => ways.end(round, missed => drill(kind, missed, ways));
-  const settle = (rating: 0 | 1 | 2): void => { rate(round, save, rating, today(), RULES.reviewDays); store(); };
+  const settle = (rating: 0 | 1 | 2): void => { rate(round, save, rating, today(), RULES.reviewDays); practised(save, today()); store(); };
   const next = (): void => {
     const id = round.queue[0];
     if (id === undefined) return finish();

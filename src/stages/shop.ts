@@ -8,6 +8,9 @@ import { WIDE, YARD, byEar, type Heard, type Spot, type Stand } from '../play/cr
 import { hunt } from '../play/crowd';
 import { fresh, poof } from '../play/feedback';
 import { about, readable } from '../play/listen';
+import { hour, onMeadow, place } from '../play/meadow/life';
+import { fit, speech, tomorrow } from '../play/meadow/support';
+import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, to, type Focus, type Step } from '../play/play';
@@ -17,7 +20,7 @@ import type { Wear } from '../world/shop';
 import { craft, gaps, guess, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { itsName } from './name';
-import { fit, hour, later, onMeadow, place, speech, tell, tomorrow } from './picnic';
+import { tell } from './picnic';
 import { child, mother, put, shine, show, thing } from '../play/props';
 import { CLOTH, ROOM, close, near } from '../play/views';
 

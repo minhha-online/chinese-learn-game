@@ -11,6 +11,9 @@ import { alike, ask, kindsFor, pool } from '../play/ask';
 import { PARTS, wonCard } from '../play/cards';
 import { fresh, poof } from '../play/feedback';
 import { readable } from '../play/listen';
+import { hour, onMeadow, place } from '../play/meadow/life';
+import { tomorrow } from '../play/meadow/support';
+import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { RULES, T, V, addSteps, g, q, rng, save, store, to, type Step } from '../play/play';
@@ -21,7 +24,7 @@ import { ROOM } from '../play/views';
 import { clearCloth, scenery, type Guest, type Thing } from '../world/picnic';
 import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
-import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { tell } from './picnic';
 import { hearFour } from './stop';
 
 /** The new words of the three chapters (18 HSK 2 entries). */
