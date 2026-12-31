@@ -32,7 +32,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 56, The bus with no last stop | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-56` ([plan](design/stage-56-plan.md)): its own 159 browser tests (5 failed at first; those 5 and the rest of the second chapter passed after the fix, the others were not run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 55, whose `rv_s55c_end` must lead on to `rv_s56a_intro`; add its three chapters to the story test then. It also changes `src/play/panel.ts` and the phone buttons in `index.html`: long lines and four sound buttons ran off a phone's screen, in Stages 36, 38, 42 and 47 too. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 57, Sixty seconds to the hour | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-57` ([plan](design/stage-57-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 56, whose `rv_s56c_end` must lead on to `rv_s57a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 错过 is read with a full fourth tone. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 58, The circular detour | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-58` ([plan](design/stage-58-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 57, whose `rv_s57c_end` must lead on to `rv_s58a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 过了桥 and 得加油 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
-| Stage 59, The suitcase in the sky | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-59` ([plan](design/stage-59-plan.md)). Being built there; connects after Stage 58 |
+| Stage 59, The suitcase in the sky | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-59` ([plan](design/stage-59-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 58, whose `rv_s58c_end` must lead on to `rv_s59a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 待 dāi, 背 bēi, 过安检 and 还得 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 60, Twenty keys and no guests | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-60` ([plan](design/stage-60-plan.md)). Being built there; connects after Stage 59 |
 
 ## Stages
@@ -167,6 +167,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 59 is built and tested on its branch and waits its turn after Stage 58.
 - 2026-12-31, Claude, scheduled: Stage 36 is connected after Stage 35 (`l3s35c_end -> l3s36a_intro`), with 20 new words.
 - 2026-12-31, Claude: claimed Stage 60.
 - 2026-12-31, Claude: Stage 58 is built and tested on its branch and waits its turn after Stage 57.
@@ -176,4 +177,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 58.
 - 2026-12-31, Claude: Stage 56 is built and tested on its branch and waits its turn after Stage 55.
 - 2026-12-31, Claude: stage migration 2.1: the two shared text helpers moved out of the Night School.
-- 2026-12-31, Claude: claimed Stage 57.
