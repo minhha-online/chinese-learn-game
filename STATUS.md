@@ -90,6 +90,56 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 51, The line under the picture | doing | - | See "Going on now" |
 | 52, The invitation that can say no | doing | - | See "Going on now" |
 | 53, One second after | doing | - | See "Going on now" |
+| 54, The print that walks | todo | - | [Plan](design/stage-54-plan.md) ready. Connect after Stage 53 |
+| 55, A village under a dot | todo | - | [Plan](design/stage-55-plan.md) ready. Connect after Stage 54 |
+| 56, The bus with no last stop | todo | - | [Plan](design/stage-56-plan.md) ready. Connect after Stage 55 |
+| 57, Sixty seconds to the hour | todo | - | [Plan](design/stage-57-plan.md) ready. Connect after Stage 56 |
+| 58, The circular detour | todo | - | [Plan](design/stage-58-plan.md) ready. Connect after Stage 57 |
+| 59, The suitcase in the sky | todo | - | [Plan](design/stage-59-plan.md) ready. Connect after Stage 58 |
+| 60, Twenty keys and no guests | todo | - | [Plan](design/stage-60-plan.md) ready. Connect after Stage 59 |
+| 61, Return to nobody | todo | - | [Plan](design/stage-61-plan.md) ready. Connect after Stage 60 |
+| 62, The waterfall on a stamp | todo | - | [Plan](design/stage-62-plan.md) ready. Connect after Stage 61 |
+| 63, Rain on a dry day | todo | - | [Plan](design/stage-63-plan.md) ready. Connect after Stage 62 |
+| 64, Breakfast at midnight | todo | - | [Plan](design/stage-64-plan.md) ready. Connect after Stage 63 |
+| 65, The missing flavour | todo | - | [Plan](design/stage-65-plan.md) ready. Connect after Stage 64 |
+| 66, Two prices for one packet | todo | - | [Plan](design/stage-66-plan.md) ready. Connect after Stage 65 |
+| 67, The weight of a shadow | todo | - | [Plan](design/stage-67-plan.md) ready. Connect after Stage 66 |
+| 68, The press that works overtime | todo | - | [Plan](design/stage-68-plan.md) ready. Connect after Stage 67 |
+| 69, Read that line again | todo | - | [Plan](design/stage-69-plan.md) ready. Connect after Stage 68 |
+| 70, The witness in the mirror | todo | - | [Plan](design/stage-70-plan.md) ready. Connect after Stage 69 |
+| 71, A family of postmarks | todo | - | [Plan](design/stage-71-plan.md) ready. Connect after Stage 70 |
+| 72, A toast with an empty glass | todo | - | [Plan](design/stage-72-plan.md) ready. Connect after Stage 71 |
+| 73, A bell in a dream | todo | - | [Plan](design/stage-73-plan.md) ready. Connect after Stage 72 |
+| 74, The child after the bell | todo | - | [Plan](design/stage-74-plan.md) ready. Connect after Stage 73 |
+| 75, Two ways to say home | todo | - | [Plan](design/stage-75-plan.md) ready. Connect after Stage 74 |
+| 76, The exam nobody failed | todo | - | [Plan](design/stage-76-plan.md) ready. Connect after Stage 75 |
+| 77, An interview with a machine | todo | - | [Plan](design/stage-77-plan.md) ready. Connect after Stage 76 |
+| 78, The form with no second line | todo | - | [Plan](design/stage-78-plan.md) ready. Connect after Stage 77 |
+| 79, A story with two authors | todo | - | [Plan](design/stage-79-plan.md) ready. Connect after Stage 78 |
+| 80, A score across the river | todo | - | [Plan](design/stage-80-plan.md) ready. Connect after Stage 79 |
+| 81, Applause in an empty hall | todo | - | [Plan](design/stage-81-plan.md) ready. Connect after Stage 80 |
+| 82, The extra actor | todo | - | [Plan](design/stage-82-plan.md) ready. Connect after Stage 81 |
+| 83, The station that hears itself | todo | - | [Plan](design/stage-83-plan.md) ready. Connect after Stage 82 |
+| 84, The nurse's weather board | todo | - | [Plan](design/stage-84-plan.md) ready. Connect after Stage 83 |
+| 85, A relay with no runners | todo | - | [Plan](design/stage-85-plan.md) ready. Connect after Stage 84 |
+| 86, A forest on the wire | todo | - | [Plan](design/stage-86-plan.md) ready. Connect after Stage 85 |
+| 87, A river of labels | todo | - | [Plan](design/stage-87-plan.md) ready. Connect after Stage 86 |
+| 88, The red announcement | todo | - | [Plan](design/stage-88-plan.md) ready. Connect after Stage 87 |
+| 89, The survey of nobody | todo | - | [Plan](design/stage-89-plan.md) ready. Connect after Stage 88 |
+| 90, A rule in the margin | todo | - | [Plan](design/stage-90-plan.md) ready. Connect after Stage 89 |
+| 91, Three tables and one task | todo | - | [Plan](design/stage-91-plan.md) ready. Connect after Stage 90 |
+| 92, A bowl for every bank | todo | - | [Plan](design/stage-92-plan.md) ready. Connect after Stage 91 |
+| 93, The day between two dates | todo | - | [Plan](design/stage-93-plan.md) ready. Connect after Stage 92 |
+| 94, The two ends of a letter | todo | - | [Plan](design/stage-94-plan.md) ready. Connect after Stage 93 |
+| 95, The apology in the sorting tray | todo | - | [Plan](design/stage-95-plan.md) ready. Connect after Stage 94 |
+| 96, A jar of rain | todo | - | [Plan](design/stage-96-plan.md) ready. Connect after Stage 95 |
+| 97, If the line is quiet | todo | - | [Plan](design/stage-97-plan.md) ready. Connect after Stage 96 |
+| 98, The extra copy | todo | - | [Plan](design/stage-98-plan.md) ready. Connect after Stage 97 |
+| 99, The race with two finish lines | todo | - | [Plan](design/stage-99-plan.md) ready. Connect after Stage 98 |
+| 100, A hundred voices | todo | - | [Plan](design/stage-100-plan.md) ready. Connect after Stage 99 |
+| 101, The echo in the wire | todo | - | [Plan](design/stage-101-plan.md) ready. Connect after Stage 100 |
+| 102, Lanterns on the night shift | todo | - | [Plan](design/stage-102-plan.md) ready. Connect after Stage 101 |
+| 103, A letter addressed to you | todo | - | [Plan](design/stage-103-plan.md) ready. Connect after Stage 102 |
 
 ## Data and other work
 
@@ -101,7 +151,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
-| HSK 4 story and plans, Stages 54–103 | Codex, 2026-12-30 | doing | Design and vocabulary audit only. No stage implementation claims |
 
 ## Waiting for the person
 
@@ -114,6 +163,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-30, Codex: [HSK 4 plans](design/land-4-plan.md) for Stages 54–103. Verified [997 word IDs](design/land-4-words.csv), 150 chapters and the handover format. Implementation is open for claims.
 - 2026-12-30, Claude, scheduled: Stage 31 is connected after Stage 30 (`l3s30c_end -> l3s31a_intro`), with 20 new words.
 - 2026-12-30, Claude, scheduled: Stage 30 is on `main` after Stage 29 (`l3s29c_end -> l3s30a_intro`), with 20 new words; every test passed there. 得 as *děi* is named `得:hsk3_0087`, like every word written the same; the branch's own `ids` lists are gone.
 - 2026-12-30, Claude, scheduled: Stage 29, the first of Land 3 (HSK 3), is on `main` after Stage 28 (`zc_end -> l3s29a_intro`); every test passed there. 还, 只, 长, 得 and 地 now have a second reading in the book, so checks ask them in a sentence.
@@ -123,4 +173,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 53, the last planned stage, is built and tested on its branch, and waits to connect after Stage 52.
 - 2026-12-30, Claude, scheduled: Stage 25 is on `main` after Stage 24 (`qc_end -> ma_intro`), with 20 new words; every test passed there. In the checks, the state of An's watch is now `place.hands`, as `place.watch` belongs to Stage 24.
 - 2026-12-30, Claude: Stages 47 and 50 are built and tested on their branches, with 197 new voice clips, and wait to connect after Stages 46 and 49.
-- 2026-12-30, Claude: Stages 49 and 51 are built and tested on their branches, and wait to connect after Stages 48 and 50.
