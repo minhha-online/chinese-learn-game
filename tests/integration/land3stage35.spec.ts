@@ -24,9 +24,8 @@ const CHAPTERS: Chapter[] = [
 ];
 CHAPTERS.forEach(checkChapter);
 
-/** Stage 34 is not there yet: the first chapter opens by itself until it is linked. */
 const CHAPTER_IDS = [
-  ['l3s35a_intro', 'l3s35a_intro', 'l3s35a_end', ['hsk3_0045', 'hsk3_0110', 'hsk3_0015', 'hsk3_0231', 'hsk3_0117', 'hsk3_0239', 'hsk3_0323']],
+  ['l3s34c_end', 'l3s35a_intro', 'l3s35a_end', ['hsk3_0045', 'hsk3_0110', 'hsk3_0015', 'hsk3_0231', 'hsk3_0117', 'hsk3_0239', 'hsk3_0323']],
   ['l3s35a_end', 'l3s35b_intro', 'l3s35b_end', ['hsk3_0291', 'hsk3_0366', 'hsk3_0294', 'hsk3_0240', 'hsk3_0430', 'hsk3_0219', 'hsk3_0292']],
   ['l3s35b_end', 'l3s35c_intro', 'l3s35c_end', ['hsk3_0189', 'hsk3_0364', 'hsk3_0305', 'hsk3_0315', 'hsk3_0496', 'hsk3_0053']],
 ] as const;
@@ -50,7 +49,7 @@ for (const [prev, start, end, ids] of CHAPTER_IDS) test(`${prev} leads on to ${s
   expect(p.errors).toEqual([]);
 });
 
-for (const [step, who] of [['l3s35a_end', ['ma', 'pigsy']], ['l3s35b_end', ['ma', 'pigsy']], ['l3s35c_end', ['ma', 'cook', 'pigsy']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
+for (const [step, who] of [['l3s35a_end', ['ma', 'pigsy']], ['l3s35b_end', ['ma', 'pigsy']], ['l3s35c_end', ['ma', 'chef', 'pigsy']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
   for (let i = 0; i < 2; i++) {
     await p.wait(50); const s = await p.state(), place = s.place as unknown as Record<string, unknown>;
@@ -79,11 +78,11 @@ test('sealed bottles: alcohol belongs on the high shelf, and after a mix-up the 
 test('the bill goes to whoever pays by what was said, wherever they stand and whoever speaks', async ({ page }) => {
   const p = await visit(page, 'picnic', { step: 'l3s35c_bill' }); await p.wait(60);
   const sides: string[] = [], texts = new Set<string>();
-  for (const [line, pays] of [['我请客', 'cook'], ['我请客', 'ma'], ['你请客', 'ma']] as const) {
+  for (const [line, pays] of [['我请客', 'chef'], ['我请客', 'ma'], ['你请客', 'ma']] as const) {
     expect((await spoken(page)).at(-1)).toContain(line);
-    const s = await p.state(); expect(s.targets.map(t => t.id).sort()).toEqual(['cook', 'ma']); expect(s.targets.filter(t => t.right).map(t => t.id)).toEqual([pays]);
+    const s = await p.state(); expect(s.targets.map(t => t.id).sort()).toEqual(['chef', 'ma']); expect(s.targets.filter(t => t.right).map(t => t.id)).toEqual([pays]);
     sides.push(s.targets.find(t => t.id === pays)!.x < 0 ? 'left' : 'right');
-    await pick(p, pays === 'ma' ? 'cook' : 'ma'); await p.wait(20); expect(await p.state()).toMatchObject({ solved: false, miss: 0 }); texts.add(await page.locator('#msg').innerText());
+    await pick(p, pays === 'ma' ? 'chef' : 'ma'); await p.wait(20); expect(await p.state()).toMatchObject({ solved: false, miss: 0 }); texts.add(await page.locator('#msg').innerText());
     await pick(p, pays); await p.wait(260);
   }
   expect(new Set(sides).size, 'the side alone does not tell').toBe(2); expect(texts.size).toBe(3);
@@ -209,5 +208,5 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 checkSight([
   ['l3s35a_intro', ['ma', 'pigsy']], ['l3s35a_end', ['ma', 'pigsy']],
   ['l3s35b_intro', ['ma', 'pigsy']], ['l3s35b_shelf', 'ma'], ['l3s35b_end', ['ma', 'pigsy']],
-  ['l3s35c_intro', ['ma', 'pigsy']], ['l3s35c_bill', ['ma', 'cook']], ['l3s35c_taste', 'cook'], ['l3s35c_end', ['ma', 'cook', 'pigsy']],
+  ['l3s35c_intro', ['ma', 'pigsy']], ['l3s35c_bill', ['ma', 'chef']], ['l3s35c_taste', 'chef'], ['l3s35c_end', ['ma', 'chef', 'pigsy']],
 ]);

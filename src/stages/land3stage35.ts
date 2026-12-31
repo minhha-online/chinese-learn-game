@@ -30,7 +30,7 @@ const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
 const room = (s: Step): Step => { const { enter } = s; return at('dining')(Object.assign(s, { enter: () => { hour(.3); enter?.(); } })); };
 const host = (x: number, z: number, more: Partial<Guest> = {}): void => put('ma', x, z, more);
 const pig = (x: number, z: number, more: Partial<Guest> = {}): void => put('pigsy', x, z, more);
-const cook = (x: number, z: number, more: Partial<Guest> = {}): void => put('cook', x, z, more);
+const cook = (x: number, z: number, more: Partial<Guest> = {}): void => put('chef', x, z, more);
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.1) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 
@@ -448,18 +448,18 @@ const KITCHEN_ASKS: Errand[] = [
       V('Con mèo nhảy lên bàn, cái cốc kêu reng! BẠN là 你.', 'The cat jumps on the table, and the glass rings! YOU is 你.'), V('Canh nguội dần, chẳng ai dám động thìa. NẾM là 尝.', 'The soup gets cold, and nobody dares to lift a spoon. To TASTE is 尝.'), V('Nếm tới sang năm thì hết cả nồi! Một chút, một cái, là 一下.', 'By next year the pot will be empty! Just a little is 一下.')], got, ['你', '尝', '一下']) },
 ];
 
-type Payer = 'ma' | 'cook';
+type Payer = 'ma' | 'chef';
 /** Who speaks, what they say, and who pays by it. flip: the two hosts have changed places. */
 const BILLS: { by: Payer; line: string; pays: Payer; flip: boolean; why: Both }[] = [
-  { by: 'cook', line: 'l3s35_treat', pays: 'cook', flip: false, why: V('Cô đầu bếp nói 今天我请客: CÔ ẤY mời.', 'The cook said 今天我请客: SHE pays.') },
+  { by: 'chef', line: 'l3s35_treat', pays: 'chef', flip: false, why: V('Cô đầu bếp nói 今天我请客: CÔ ẤY mời.', 'The cook said 今天我请客: SHE pays.') },
   { by: 'ma', line: 'l3s35_treat', pays: 'ma', flip: true, why: V('Lần này cô hàng xóm nói 今天我请客: cô hàng xóm mời.', 'This time the neighbour said 今天我请客: the neighbour pays.') },
-  { by: 'cook', line: 'l3s35_treat_you', pays: 'ma', flip: false, why: V('Cô đầu bếp nói 今天你请客, 你 là người đang nghe: cô hàng xóm mời.', 'The cook said 今天你请客, and 你 is the one who listens: the neighbour pays.') },
+  { by: 'chef', line: 'l3s35_treat_you', pays: 'ma', flip: false, why: V('Cô đầu bếp nói 今天你请客, 你 là người đang nghe: cô hàng xóm mời.', 'The cook said 今天你请客, and 你 is the one who listens: the neighbour pays.') },
 ];
 /** The bill goes to whoever pays by what was said, not to whoever stands nearest. */
 const billStep = (): Step => {
   let r = 0, still = false;
   const X = (k: Payer): number => (k === 'ma') === BILLS[r].flip ? 3.4 : -3.4;
-  const lay = (): void => { clearCloth(); const b = BILLS[r]; for (const k of ['ma', 'cook'] as const) put(k, X(k), .1, { r: X(k) < 0 ? .4 : -.4, mood: b.by === k ? 'wave' : '' }); show('dnbill', 0, -.8, 1.15); };
+  const lay = (): void => { clearCloth(); const b = BILLS[r]; for (const k of ['ma', 'chef'] as const) put(k, X(k), .1, { r: X(k) < 0 ? .4 : -.4, mood: b.by === k ? 'wave' : '' }); show('dnbill', 0, -.8, 1.15); };
   const speak = (): void => { later(.5, () => { if (!q.done) say(lineOf(BILLS[r].line)); }); };
   const give = (k: Payer): void => {
     const b = BILLS[r];
@@ -473,7 +473,7 @@ const billStep = (): Step => {
     say: () => V(`${BILLS[r].by === 'ma' ? HOST.vi : COOK.vi} nói: ${lineOf(BILLS[r].line)} Vậy ai trả tiền? Đưa hóa đơn cho người đó!`, `${BILLS[r].by === 'ma' ? HOST.en : COOK.en} says: ${lineOf(BILLS[r].line)} So who pays? Hand them the bill!`),
     after: V('Ai nói 我请客 thì người đó trả. Nghe cho kỹ là khỏi giành nhau!', 'Whoever says 我请客 pays. Listen well, and nobody has to fight over the bill!'),
     enter: () => { r = 0; still = false; place(0, 5.2); q.look = 0; lay(); speak(); },
-    go: () => still ? [] : (['ma', 'cook'] as const).map((k): Target => ({ x: X(k), z: 1.2, reach: 1.3, y: 3, id: k, button: k === 'ma' ? V('Đưa cho cô hàng xóm', 'Give it to the neighbour') : V('Đưa cho cô đầu bếp', 'Give it to the cook'), poor: k !== BILLS[r].pays, act: () => give(k) })),
+    go: () => still ? [] : (['ma', 'chef'] as const).map((k): Target => ({ x: X(k), z: 1.2, reach: 1.3, y: 3, id: k, button: k === 'ma' ? V('Đưa cho cô hàng xóm', 'Give it to the neighbour') : V('Đưa cho cô đầu bếp', 'Give it to the cook'), poor: k !== BILLS[r].pays, act: () => give(k) })),
   };
 };
 
@@ -549,7 +549,7 @@ const THREE: Record<string, Step> = {
   l3s35c_teach2: room(teach({
     who: 'tripitaka', next: 'l3s35c_read',
     list: [
-      { ch: '情', word: '热情', only: PARTS.情, say: V('热 nóng. Viết trái tim 忄 vào 情, tình cảm: 热情, NỒNG HẬU!', '热 is hot. Write the heart 忄 of 情, feeling: 热情, WARM and welcoming!'), does: alone('dnwarm') },
+      { ch: '情', word: '热情', only: [0, 1, 2], say: V('热 nóng. Viết trái tim 忄 vào 情, tình cảm: 热情, NỒNG HẬU!', '热 is hot. Write the heart 忄 of 情, feeling: 热情, WARM and welcoming!'), does: alone('dnwarm') },
       { ch: '做', word: '做客', only: PARTS.做, say: V('Viết người 亻: 做 làm + 客 khách. 做客, đến nhà người ta CHƠI!', 'Write a person 亻: 做 to be + 客 a guest. 做客, to VISIT somebody!'), does: alone('dnvisit') },
       { ch: '尝', word: '尝', only: PARTS.尝, say: V('Viết 云, đám mây thơm bay lên: 尝, NẾM thử!', 'Write 云, a cloud of good smells: 尝, to TASTE!'), does: alone('dntaste') },
     ],
@@ -578,7 +578,7 @@ const THREE: Record<string, Step> = {
   }))),
   l3s35c_ink2: room(mend({
     who: 'tripitaka', words: ['热情', '做客', '尝'], hide: true, next: 'l3s35c_bill',
-    get only() { return { 热: PARTS.热, 情: PARTS.情, 做: PARTS.做, 客: PARTS.客, 尝: PARTS.尝 }; },
+    get only() { return { 热: PARTS.热, 情: [0, 1, 2], 做: PARTS.做, 客: PARTS.客, 尝: PARTS.尝 }; },
     holes: [
       { hz: '很热情', at: [1, 2], caption: V('rất nồng hậu', 'very warm'), line: '热情' },
       { hz: '来做客', at: [1, 2], caption: V('đến chơi nhà', 'come and visit'), line: '做客' },

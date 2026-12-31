@@ -577,7 +577,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Vali mở ra. Từ lớp lót thò ra một tấm vé, cho chuyến tàu đã chạy hôm qua! An An giơ nó lên ánh đèn: nhà ga in trên vé cứ lớn dần, lớn dần…', 'The case opens. Out of the lining sticks a ticket, for a train that left yesterday! An holds it up to the light: the station printed on it grows, and grows…'),
   }))),
   l3s29c_end: hall({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(LETTER_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s30a_intro', watch: () => ROOM, card: () => wonCard(LETTER_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s29a_intro') }],
     enter: () => { show('ltstation', -3.1, -4.2, 1.35); show('ltopen', .2, -3.7, .85); an(-1.1, -2.4, { r: -.2, mood: 'cheer' }); it(2, -2.4, { r: -.4 }); place(4.9, .7); tomorrow(...LETTER_C); sfx.win(); later(.6, () => say(lineOf('l3s29_got_letter'))); },
     say: V('Con dấu sân ga đã đóng. Nhà ga trên tấm vé giờ to vừa đủ để bước vào, và một chuyến tàu của hôm qua đang chờ. Mai mình đi tiếp nhé!', 'The platform stamp is won. The station on the ticket is now big enough to walk into, and yesterday’s train is waiting. To be continued!'),
