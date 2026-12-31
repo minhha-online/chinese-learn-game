@@ -57,6 +57,15 @@ export async function openAccount(): Promise<void> {
     await runtime.coordinator.takeOver();
   }
   await runtime.engine.reconcile();
+  // Nothing of this account is on the device and the server cannot say what it has: a new game here could be mistaken for theirs.
+  if (!runtime.coordinator.record() && runtime.engine.state() !== 'confirmed') {
+    const choice = await ask(V('Chưa mở được tài khoản', 'Your account could not be opened'), [
+      V('Thiết bị này chưa có bản nào của hành trình của bạn, và chưa đọc được bản trên máy chủ. Hãy kiểm tra mạng rồi thử lại.', 'This device has no copy of your journey yet, and the server’s could not be read. Check the connection and try again.'),
+    ], [{ key: 'retry', text: V('Thử lại', 'Try again'), hot: true }, { key: 'guest', text: V('Chơi với tư cách khách', 'Play as a guest') }]);
+    await runtime.close();
+    if (choice === 'retry') { location.reload(); await new Promise(() => {}); }
+    return;
+  }
   const store = box(), found = store && guestProgress(store);
   if (store && found) {
     // Taken at an earlier visit and now read back by a fresh page: the shared copy goes, and a private one stays.

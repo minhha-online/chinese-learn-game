@@ -91,6 +91,7 @@ export function wire(): void {
           make('p', { textContent: T(V('Đang đăng nhập: ', 'Signed in as ')) + (runtime.identity.email ?? runtime.identity.userId.slice(0, 8)) }),
           state,
           para(at === null ? V('Lần này máy chủ chưa xác nhận gì.', 'The server has confirmed nothing on this visit.') : V(`Máy chủ xác nhận lúc ${new Date(at).toLocaleTimeString('vi-VN')}.`, `Last confirmed by the server at ${new Date(at).toLocaleTimeString('en-GB')}.`), 'small'),
+          ...status === 'pending' || status === 'offline' || status === 'auth' ? [para(V('Nếu xóa dữ liệu trình duyệt trước khi đồng bộ, phần chưa đồng bộ sẽ mất.', 'If the browser’s data is cleared before it syncs, what has not synced is lost.'), 'small')] : [],
           ...runtime.volatile ? [para(V('Trình duyệt này không giữ bản sao trên máy: chỉ lưu khi có mạng.', 'This browser keeps no copy on this device: progress is saved only while online.'), 'bad')] : [],
           ...note ? [para(note, 'bad')] : [],
           make('div', { className: 'btns' },
@@ -205,7 +206,7 @@ export function wire(): void {
       title: V('Điểm khôi phục', 'Recovery points'),
       dismiss: () => panel(),
       body: () => {
-        const branches = points.branches.map(b => line(V('Hành trình được giữ riêng', 'A journey kept aside'), b.createdAt, b.summary, () => void restore({ branchId: b.branchId }), `restore-branch-${b.branchId}`));
+        const branches = points.branches.map(b => line(b.reason === 'import' ? V('Hành trình chơi khách', 'The adventure played as a guest') : V('Hành trình được giữ riêng', 'A journey kept aside'), b.createdAt, b.summary, () => void restore({ branchId: b.branchId }), `restore-branch-${b.branchId}`));
         const history = points.history.map(h => line(reasons[h.reason] ?? reasons.replaced, h.createdAt, h.summary, () => void restore({ revision: h.revision }), `restore-${h.revision}`));
         return branches.length || history.length ? [make('ul', {}, ...branches, ...history)] : [para(V('Chưa có điểm khôi phục nào.', 'There is no recovery point yet.'))];
       },
@@ -224,6 +225,7 @@ export function wire(): void {
         para(empty ? V('Đây có phải hành trình của bạn? Đưa nó vào tài khoản để tiếp tục trên mọi máy.', 'Is this your adventure? Add it to your account to go on with it anywhere.')
           : V('Tài khoản đã có hành trình riêng. Bạn có thể giữ một bản của hành trình trên máy này trong tài khoản.', 'Your account already has its own journey. You can keep a copy of this device’s journey in it.')),
         make('div', { className: 'cards' }, make('div', { className: 'card' }, ...facts(guest.save))),
+        para(V('Bản lưu cũ chỉ có tổng số lần luyện; không dựng lại được từng câu trả lời trước đây.', 'An old save holds totals only; the single answers from before cannot be rebuilt.'), 'small'),
         make('div', { className: 'btns' },
           button(empty ? V('Đúng, đưa vào tài khoản', 'Yes, add it to my account') : V('Giữ một bản trong tài khoản', 'Keep a copy in my account'), () => void take(), { hot: true, id: 'account-take' }),
           button(empty ? V('Không phải của tôi', 'It is not mine') : V('Chỉ dùng hành trình của tài khoản', 'Only use the account’s journey'), () => void skip(), { id: 'account-skip' })),

@@ -18,6 +18,8 @@ export class FakeSupabase {
   readonly revoked = new Set<string>();
   /** The database cannot be reached from these browsers. */
   readonly cut = new Set<BrowserContext>();
+  /** Who Google says is there; null: the player turns back at Google's door. */
+  google: string | null = null;
   /** Every request the game made, for checks that nothing was sent. */
   readonly calls: string[] = [];
 
@@ -49,9 +51,16 @@ export class FakeSupabase {
     try { claims = JSON.parse(Buffer.from(token.split('.')[1] ?? '', 'base64url').toString()); } catch { /* not a token */ }
 
     switch (url.pathname) {
+      case '/auth/v1/authorize': {
+        const back = new URL(url.searchParams.get('redirect_to')!);
+        if (this.google) back.searchParams.set('code', 'one-time-code'); else back.searchParams.set('error', 'access_denied');
+        // A page that sends the browser on: a redirect answered here would leave the check's own addresses.
+        return route.fulfill({ contentType: 'text/html', body: `<script>location.replace(${JSON.stringify(back.href)})</script>` });
+      }
       case '/auth/v1/otp': this.id(body.email); return reply(200, {});
       case '/auth/v1/verify': return body.token === CODE ? reply(200, this.session(body.email)) : reply(403, { code: 403, error_code: 'otp_expired', msg: 'Token has expired or is invalid' });
       case '/auth/v1/token': {
+        if (url.searchParams.get('grant_type') === 'pkce') return this.google && body.auth_code === 'one-time-code' && body.code_verifier ? reply(200, this.session(this.google)) : reply(400, { code: 400, msg: 'invalid flow state' });
         const email = [...this.ids].find(([, id]) => `r.${id}` === body.refresh_token)?.[0];
         return email && !this.revoked.has(email) ? reply(200, this.session(email)) : reply(400, { code: 400, error_code: 'refresh_token_not_found', msg: 'Invalid Refresh Token' });
       }

@@ -3,7 +3,7 @@
 import { expect, test } from '@playwright/test';
 import OLD from './old_saves.json' with { type: 'json' };
 import { FakeSupabase } from '../support/fake_supabase';
-import { andReload, box, chip, device, reload, signIn, type Device } from './accounts_player';
+import { HOME, andReload, box, chip, device, reload, signIn, type Device } from './accounts_player';
 import { KEY } from './player';
 
 const { save: saved, quest } = OLD['in the middle of Stage 31'];
@@ -138,6 +138,13 @@ for (const choice of ['account', 'device'] as const) test(`two devices that went
     await expect(box(b)).toBeHidden();
   }
   await synced(b);
+  // A browser that has never seen either goes on with the one chosen, and asks nothing.
+  const c = await device(browser, server);
+  await signIn(c, 'mai@example.test');
+  await synced(c);
+  await expect(box(c)).toBeHidden();
+  expect(await lang(c)).toBe(choice === 'device' ? 'en' : 'vi');
+  await c.context.close();
   const account = server.data.account(server.id('mai@example.test'));
   expect(game(server, 'mai@example.test')!.lang).toBe(choice === 'device' ? 'en' : 'vi');
   // The journey that was not chosen is on the server still.
@@ -225,6 +232,75 @@ test('a session the server no longer takes keeps the progress and asks for a new
   await andReload(d, () => box(d).locator('form button').click());
   await synced(d);
   expect(game(server, 'mai@example.test')!.lang).toBe('en');
+});
+
+test('Google sign-in comes back to the game with a clean address', async ({ browser }) => {
+  const server = new FakeSupabase(), d = await device(browser, server);
+  server.google = 'gina@example.test';
+  await chip(d).click();
+  await d.page.locator('#account-signin').click();
+  await andReload(d, () => box(d).getByRole('button', { name: /Google/ }).click());
+  await synced(d);
+  expect(new URL(d.page.url()).searchParams.has('code')).toBe(false);
+  await chip(d).click();
+  await expect(box(d)).toContainText('gina@example.test');
+  expect(d.p.errors).toEqual([]);
+});
+
+test('turning back at Google leaves the player a guest, and says so', async ({ browser }) => {
+  const server = new FakeSupabase(), d = await device(browser, server, GUEST);
+  await chip(d).click();
+  await d.page.locator('#account-signin').click();
+  await andReload(d, () => box(d).getByRole('button', { name: /Google/ }).click());
+  await expect(box(d)).toContainText('Đã hủy đăng nhập');
+  expect(new URL(d.page.url()).searchParams.has('error')).toBe(false);
+  await d.page.locator('#account-ok').click();
+  await expect(chip(d)).toHaveText('👤');
+  expect(await stored(d)).toBe(GUEST);
+});
+
+test('a new device that cannot reach the account starts no journey in its name', async ({ browser }) => {
+  const server = new FakeSupabase(), d = await device(browser, server, GUEST);
+  await chip(d).click();
+  await d.page.locator('#account-signin').click();
+  await box(d).locator('input[name=email]').fill('mai@example.test');
+  await box(d).locator('form button').click();
+  await box(d).locator('input[name=code]').fill('424242');
+  // Sign-in answers, the database does not.
+  await d.context.route('https://fake.supabase.test/rest/**', r => r.abort('internetdisconnected'));
+  await d.page.evaluate(() => { (window as { old?: boolean }).old = true; });
+  await box(d).locator('form button').click();
+  await expect(d.page.locator('#account-guest')).toBeVisible({ timeout: 30_000 });
+  await d.page.locator('#account-guest').click();
+  await expect.poll(() => d.page.evaluate(() => typeof window.game?.step), { timeout: 30_000 }).toBe('function');
+  await expect(chip(d)).toHaveText('👤');
+  expect(server.head('mai@example.test')).toBeNull();
+  expect(await stored(d)).toBe(GUEST);
+});
+
+test('a server that lost what it had confirmed is not believed over the device', async ({ browser }) => {
+  const server = new FakeSupabase(), d = await taken(browser, server, 'mai@example.test');
+  server.data.accounts.delete(server.id('mai@example.test'));
+  await toggle(d);
+  await expect(d.page.locator('#account-device')).toBeVisible({ timeout: 20_000 });
+  await expect(box(d)).toContainText('older than');
+  await d.page.locator('#account-device').click();
+  await synced(d);
+  expect(Object.keys(game(server, 'mai@example.test')!.words).sort()).toEqual(Object.keys(saved.words).sort());
+});
+
+test('signing out in one tab closes the account in the others', async ({ browser }) => {
+  const server = new FakeSupabase(), d = await taken(browser, server, 'mai@example.test');
+  const second = await d.context.newPage();
+  await second.goto(`${HOME}?manual=1&seed=7&render=cheap`);
+  // One tab writes at a time: the second says the first has it, and can take it over.
+  await second.locator('#account-here').click();
+  await expect(second.locator('#bAccount')).toHaveText('☁ ✓', { timeout: 30_000 });
+  await expect(chip(d)).toHaveText('☁ !');
+  await second.locator('#bAccount').click();
+  await second.locator('#account-signout').click();
+  await expect(second.locator('#bAccount')).toHaveText('👤', { timeout: 30_000 });
+  await expect(chip(d)).toHaveText('👤', { timeout: 30_000 });
 });
 
 test('on a phone the account button and window cover nothing and fit', async ({ browser }) => {

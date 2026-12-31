@@ -10,6 +10,7 @@ import { makeEngine, type Engine } from '../sync/engine';
 import { canonical, claim, differences, type Box, type Guest } from '../sync/import';
 import { parseSnapshot } from '../storage/types';
 import { imported } from '../storage/queue';
+import { newId } from '../storage/scope';
 import type { Transport } from '../sync/transport';
 import type { Playing } from './active';
 
@@ -121,6 +122,8 @@ export async function makeRuntime({ auth, identity, deviceId, db: given, tabs }:
       if (engine.state() !== 'confirmed') return false;
       const head = await transport.load(), parsed = head.state === 'present' ? parseSnapshot(head.snapshot) : null;
       if (head.state !== 'present' || parsed?.state !== 'ok' || differences(guest.save, parsed.snapshot.game).length) return false;
+      // Kept under its own name as well, where later saves do not push it out.
+      await transport.preserveBranch({ branchId: newId(), baseRevision: 0, snapshot: newSnapshot(guest.save, me.preferences), events: [], reason: 'import' });
       await coordinator.apply(r => ({ record: imported(r!, { fingerprint: guest.fingerprint, at: new Date().toISOString(), revision: head.revision }) }));
       claim(box, { fingerprint: guest.fingerprint, userId: identity.userId, how: 'taken' });
       return true;

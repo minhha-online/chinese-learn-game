@@ -38,7 +38,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      # Public settings only (repository variables, not secrets). Without all three the game saves in the browser, as before.
       - run: npm run build
+        env:
+          VITE_ACCOUNTS: ${{ vars.VITE_ACCOUNTS }}
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          VITE_SUPABASE_GOOGLE: ${{ vars.VITE_SUPABASE_GOOGLE }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
