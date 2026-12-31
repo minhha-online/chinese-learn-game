@@ -6,18 +6,22 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, YARD } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { fresh, poof } from '../play/feedback';
+import { about, readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, save, solved, to, type Focus, type Step, type Target } from '../play/play';
+import { child, put, shine, show, thing } from '../play/props';
+import { halves } from '../play/text';
+import { ROOM } from '../play/views';
 import { clearCloth, scenery, spread, type Guest, type Thing } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
 import { KEEPER, LONG, fourByEar, it, keeper, type Call, type Row } from './clock';
-import { fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
-import { about, at, beside, child, readable } from './lost';
+import { gaps, guess, impostor, lies, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { halves } from './school';
-import { ROOM, its, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { its } from './shop';
 
 /** The new words of the three chapters. */
 export const LIGHTS = ['它', '只', '玩', '好玩儿', '歌'], CLOUDS = ['天气', '下雨', '非常', '有的', '有些'], SONG = ['事', '唱', '给', '吧'];

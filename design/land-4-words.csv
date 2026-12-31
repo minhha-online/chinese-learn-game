@@ -1,0 +1,998 @@
+ID,Hanzi,Pinyin,Stage,Chapter,Group,Practice,Recall,Vietnamese,English
+hsk4_0001,啊,ā,54,A,1,啊，你终于来了！,＿，你终于来了！,a; ôi; ồ (thán từ tỏ ý ngạc nhiên),ah; oh (interjection expressing surprise)
+hsk4_0043,步,bù,54,A,1,他往前走了两步。,他往前走了两＿。,bước,step; pace
+hsk4_0548,片,piàn,54,A,1,早上我吃了两片面包。,早上我吃了两＿面包。,lát; miếng; chiếc; viên (lượng từ),slice; piece; leaf; tablet (measure word)
+hsk4_0750,土,tǔ,54,A,1,花盆里的土太干了。,花盆里的＿太干了。,đất; quê mùa; địa phương,soil; earth; local; unsophisticated
+hsk4_0161,底下,dǐxia,54,A,2,小猫经常躲在桌子底下睡觉。,小猫经常躲在桌子＿睡觉。,bên dưới; phía dưới,underneath; below; beneath
+hsk4_0148,底,dǐ,54,A,2,水很清，可以看到水底的石头。,水很清，可以看到水＿的石头。,"đáy; cuối (tháng, năm)",bottom; base; end (of a period)
+hsk4_0095,出现,chūxiàn,54,A,2,天上突然出现了很多云。,天上突然＿了很多云。,xuất hiện,to appear; to arise; to emerge
+hsk4_0067,查看,chákàn,54,B,1,请先查看你的邮件。,请先＿你的邮件。,xem; kiểm tra,to check; to look over
+hsk4_0074,查找,cházhǎo,54,B,1,你可以在网上查找这些资料。,你可以在网上＿这些资料。,tìm kiếm; tra cứu,to search for; to look up
+hsk4_0060,猜,cāi,54,B,1,你猜我今天买什么了？,你＿我今天买什么了？,đoán,to guess
+hsk4_0130,到底,dàodǐ,54,B,1,你到底想不想和我一起去看电影？,你＿想不想和我一起去看电影？,rốt cuộc; đến cùng,in the end; after all; on earth
+hsk4_0454,老虎,lǎohǔ,54,B,2,动物园里有两只大老虎。,动物园里有两只大＿。,con hổ,tiger
+hsk4_0827,熊,xióng,54,B,2,我们在动物园看见了两只大黑熊。,我们在动物园看见了两只大黑＿。,gấu,bear
+hsk4_0315,忽然,hūrán,54,B,2,天忽然黑了，快要下雨了。,天＿黑了，快要下雨了。,bỗng nhiên; đột nhiên,suddenly; all of a sudden
+hsk4_0185,发出,fāchū,54,C,1,学校已经发出了放假通知。,学校已经＿了放假通知。,phát ra; gửi ra,to emit; to send out; to issue
+hsk4_0790,响,xiǎng,54,C,1,桌上的手机突然响了。,桌上的手机突然＿了。,vang; kêu; reo,to sound; to ring; loud
+hsk4_0822,信号,xìnhào,54,C,1,这里离山太近，手机信号不太好。,这里离山太近，手机＿不太好。,tín hiệu,signal
+hsk4_0809,消息,xiāoxi,54,C,2,刚才我收到了一个好消息。,刚才我收到了一个好＿。,tin tức; tin nhắn,news; message; information
+hsk4_0464,联系,liánxì,54,C,2,到了机场以后，记得联系我。,到了机场以后，记得＿我。,liên hệ; liên lạc,to contact; connection
+hsk4_0163,地址,dìzhǐ,54,C,2,请把你的家庭地址发给我。,请把你的家庭＿发给我。,địa chỉ,address
+hsk4_0075,城,chéng,55,A,1,这座古城有很多游客。,这座古＿有很多游客。,thành; thành phố,city; town; city wall
+hsk4_0107,村,cūn,55,A,1,我的爷爷奶奶住在一个小村子里。,我的爷爷奶奶住在一个小＿子里。,làng; thôn,village
+hsk4_0536,农村,nóngcūn,55,A,1,我爷爷奶奶住在农村。,我爷爷奶奶住在＿。,nông thôn; vùng quê,countryside; rural area; village
+hsk4_0361,家乡,jiāxiāng,55,A,1,春节的时候我一定回家乡看看。,春节的时候我一定回＿看看。,quê hương,hometown; native place
+hsk4_0455,老家,lǎojiā,55,A,2,春节我打算坐高铁回老家。,春节我打算坐高铁回＿。,quê nhà,hometown
+hsk4_0023,北部,běibù,55,A,2,这个国家的北部冬天很冷。,这个国家的＿冬天很冷。,miền Bắc; phía Bắc,northern part; the north
+hsk4_0520,南部,nánbù,55,A,2,国家南部的天气很暖和。,国家＿的天气很暖和。,miền nam; phần phía nam,southern part; south
+hsk4_0164,东部,dōngbù,55,B,1,很多大城市都在中国东部。,很多大城市都在中国＿。,miền Đông; phía Đông,eastern part; east
+hsk4_0811,西部,xībù,55,B,1,今年暑假我想去中国西部旅游。,今年暑假我想去中国＿旅游。,miền tây; khu vực phía tây,western part; the west
+hsk4_0592,区,qū,55,B,1,这一带是很有名的住宅区。,这一带是很有名的住宅＿。,khu vực; quận,area; district; zone
+hsk4_0663,市区,shìqū,55,B,1,我家住在市区，交通很方便。,我家住在＿，交通很方便。,khu trung tâm; nội thành,urban area; downtown
+hsk4_0348,郊区,jiāoqū,55,B,2,爷爷奶奶喜欢住在安静的郊区。,爷爷奶奶喜欢住在安静的＿。,ngoại ô; vùng ven đô,suburb; outskirts
+hsk4_0369,街道,jiēdào,55,B,2,雨后街道变得非常干净。,雨后＿变得非常干净。,đường phố; khu phố,street; road
+hsk4_0171,对面,duìmiàn,55,B,2,学校对面有一家很好吃的饭店。,学校＿有一家很好吃的饭店。,đối diện,opposite; across from
+hsk4_0960,周围,zhōuwéi,55,C,1,我家周围有很多小饭馆。,我家＿有很多小饭馆。,xung quanh,around; surroundings
+hsk4_0851,眼前,yǎnqián,55,C,1,我们先集中精力解决眼前的问题。,我们先集中精力解决＿的问题。,trước mắt; hiện tại,before one's eyes; immediate; present
+hsk4_0414,距离,jùlí,55,C,1,我家距离地铁站只有五百米。,我家＿地铁站只有五百米。,khoảng cách; cách,distance; to be apart from
+hsk4_0254,公里,gōnglǐ,55,C,2,我家离公司大概有五公里。,我家离公司大概有五＿。,km; ki-lô-mét; cây số,kilometer
+hsk4_0996,左右,zuǒyòu,55,C,2,从我家到公司要二十分钟左右。,从我家到公司要二十分钟＿。,khoảng; trái phải,around; approximately; left and right
+hsk4_0141,大约,dàyuē,55,C,2,从这里走到地铁站大约需要十分钟。,从这里走到地铁站＿需要十分钟。,khoảng; ước chừng,approximately; about
+hsk4_0096,出行,chūxíng,56,A,1,坐地铁出行非常方便。,坐地铁＿非常方便。,đi lại; xuất hành,to travel; to go out; travel
+hsk4_0114,大巴,dàbā,56,A,1,我们坐大巴去机场吧。,我们坐＿去机场吧。,xe buýt lớn; xe khách,coach; tour bus; large bus
+hsk4_0076,乘,chéng,56,A,1,我们每天乘地铁去上班。,我们每天＿地铁去上班。,"đi (xe, tàu, máy bay); nhân (phép tính)",to ride; to take (transport); to multiply
+hsk4_0081,乘坐,chéngzuò,56,A,1,游客可以乘坐公交车去公园。,游客可以＿公交车去公园。,"đi bằng (xe, tàu, máy bay)",to take; to ride (a vehicle)
+hsk4_0078,乘客,chéngkè,56,A,2,地铁里有很多乘客。,地铁里有很多＿。,hành khách,passenger
+hsk4_0678,售票员,shòupiàoyuán,56,A,2,你可以问一下门口的售票员。,你可以问一下门口的＿。,nhân viên bán vé,ticket seller; conductor
+hsk4_0993,座位,zuòwèi,56,A,2,请问这个座位有人坐吗？,请问这个＿有人坐吗？,chỗ ngồi,seat
+hsk4_0987,座,zuò,56,B,1,这座山风景特别美。,这＿山风景特别美。,"chỗ ngồi, ghế; tòa, ngọn (lượng từ)",seat; measure word for buildings or mountains
+hsk4_0540,排,pái,56,B,1,我们坐在教室的第一排。,我们坐在教室的第一＿。,xếp; sắp xếp; hàng (dãy),to arrange; to line up; row; line
+hsk4_0543,排队,páiduì,56,B,1,买票的人很多，需要排队。,买票的人很多，需要＿。,xếp hàng,to line up; to queue
+hsk4_0621,入口,rùkǒu,56,B,1,我们在地铁站的入口处等你。,我们在地铁站的＿处等你。,lối vào; cửa vào,entrance
+hsk4_0093,出口,chūkǒu,56,B,2,出口就在前面右边。,＿就在前面右边。,cửa ra; lối ra; xuất khẩu,exit; to export
+hsk4_0301,换乘,huànchéng,56,B,2,去机场要在这里换乘地铁。,去机场要在这里＿地铁。,chuyển tuyến; đổi xe; đổi tàu,"to transfer; to change (lines, trains, buses)"
+hsk4_0165,动车,dòngchē,56,B,2,我们明天坐动车去杭州旅游。,我们明天坐＿去杭州旅游。,tàu động lực; tàu cao tốc,high-speed train; bullet train
+hsk4_0717,趟,tàng,56,C,1,下午我得去一趟银行。,下午我得去一＿银行。,chuyến; lượt,measure word for trips or journeys
+hsk4_0465,列,liè,56,C,1,我把要买的东西都列在纸上了。,我把要买的东西都＿在纸上了。,xếp; liệt kê; hàng; đoàn (lượng từ),to list; row; measure word for trains
+hsk4_0488,旅客,lǚkè,56,C,1,节假日机场里的旅客特别多。,节假日机场里的＿特别多。,hành khách; du khách,passenger; traveler
+hsk4_0514,目的地,mùdìdì,56,C,2,我们下午三点到达目的地。,我们下午三点到达＿。,điểm đến; nơi đến,destination
+hsk4_0659,时间表,shíjiānbiǎo,56,C,2,我已经做好了下周的工作时间表。,我已经做好了下周的工作＿。,lịch trình; thời gian biểu,schedule; timetable
+hsk4_0747,通知,tōngzhī,56,C,2,老师通知大家明天不考试。,老师＿大家明天不考试。,thông báo,to notify; notice; notification
+hsk4_0028,表,biǎo,57,A,1,他买了一块新表。,他买了一块新＿。,bảng; đồng hồ đeo tay; bày tỏ,form; table; watch; to express
+hsk4_0508,秒,miǎo,57,A,1,请再等我十秒钟。,请再等我十＿钟。,giây (đơn vị thời gian),second (unit of time)
+hsk4_0971,准,zhǔn,57,A,1,他的手表走得很准。,他的手表走得很＿。,chính xác; được phép,accurate; exact; to allow
+hsk4_0972,准确,zhǔnquè,57,A,1,请把准确的时间告诉我。,请把＿的时间告诉我。,chính xác,accurate; exact
+hsk4_0973,准时,zhǔnshí,57,A,2,会议九点准时开始。,会议九点＿开始。,đúng giờ,on time; punctual
+hsk4_0007,按时,ànshí,57,A,2,你每天要按时吃药。,你每天要＿吃药。,đúng giờ; đúng hạn,on time; on schedule
+hsk4_0728,提前,tíqián,57,A,2,我们必须提前买火车票。,我们必须＿买火车票。,sớm; trước thời hạn,in advance; ahead of schedule
+hsk4_0084,迟,chí,57,B,1,你来得太迟了，电影已经开始了。,你来得太＿了，电影已经开始了。,muộn; trễ,late
+hsk4_0108,错过,cuòguò,57,B,1,我起床晚了，错过了早上的公交车。,我起床晚了，＿了早上的公交车。,bỏ lỡ,"to miss (an opportunity, bus, etc.)"
+hsk4_0219,赶,gǎn,57,B,1,我们得早点儿出门去赶飞机。,我们得早点儿出门去＿飞机。,đi gấp; kịp; đuổi,to hurry; to rush to catch; to drive away
+hsk4_0227,赶紧,gǎnjǐn,57,B,1,天快黑了，我们赶紧回家吧。,天快黑了，我们＿回家吧。,mau lên; vội vàng; nhanh chóng,hurriedly; quickly; right away
+hsk4_0229,赶快,gǎnkuài,57,B,2,要迟到了，你赶快起床吧。,要迟到了，你＿起床吧。,nhanh lên; mau chóng,quickly; right away; hurry up
+hsk4_0232,赶上,gǎnshàng,57,B,2,我们刚好赶上了最后一班车。,我们刚好＿了最后一班车。,kịp; đuổi kịp; bắt kịp,"to catch up with; to catch (a bus, train, etc.)"
+hsk4_0073,差点儿,chàdiǎnr,57,B,2,我今天早上差点儿迟到了。,我今天早上＿迟到了。,suýt nữa; gần như,almost; nearly
+hsk4_0448,来不及,láibují,57,C,1,快点儿走，不然要来不及了。,快点儿走，不然要＿了。,không kịp,not enough time; too late
+hsk4_0449,来得及,láidejí,57,C,1,现在出门还来得及赶上火车。,现在出门还＿赶上火车。,kịp,enough time; to make it in time
+hsk4_0145,等到,děngdào,57,C,1,我会一直等到你回来。,我会一直＿你回来。,đợi đến khi,to wait until; by the time
+hsk4_0131,到来,dàolái,57,C,2,大家都在期待新年的到来。,大家都在期待新年的＿。,"đến (thời điểm, dịp)",to arrive; arrival
+hsk4_0752,推迟,tuīchí,57,C,2,会议推迟到明天下午。,会议＿到明天下午。,hoãn; lùi lại,to postpone; to put off; to delay
+hsk4_0605,取消,qǔxiāo,57,C,2,因为下雨，今天的比赛取消了。,因为下雨，今天的比赛＿了。,hủy bỏ; bãi bỏ,to cancel; to call off
+hsk4_0132,道路,dàolù,58,A,1,晚上开车要注意道路安全。,晚上开车要注意＿安全。,đường sá; con đường,road; street; path
+hsk4_0255,公路,gōnglù,58,A,1,这条新修的公路又宽又平。,这条新修的＿又宽又平。,đường quốc lộ; đường bộ,highway; public road
+hsk4_0237,高速,gāosù,58,A,1,我们开车走高速公路去上海。,我们开车走＿公路去上海。,tốc độ cao; cao tốc,high-speed; expressway
+hsk4_0351,交通,jiāotōng,58,A,1,早上上班时间交通很堵。,早上上班时间＿很堵。,giao thông,traffic; transportation
+hsk4_0168,堵车,dǔchē,58,A,2,早上上班路上堵车，我差点儿迟到了。,早上上班路上＿，我差点儿迟到了。,kẹt xe; tắc đường,traffic jam; to be stuck in traffic
+hsk4_0673,十字路口,shízìlùkǒu,58,A,2,在前面的十字路口向右转。,在前面的＿向右转。,ngã tư,crossroads; intersection
+hsk4_0345,交警,jiāojǐng,58,A,2,路口有交警在指挥交通。,路口有＿在指挥交通。,cảnh sát giao thông,traffic police
+hsk4_0150,电动车,diàndòngchē,58,B,1,他每天骑电动车去上班。,他每天骑＿去上班。,xe điện; xe máy điện,electric bike; electric scooter; electric vehicle
+hsk4_0082,车速,chēsù,58,B,1,这条路车速不能太快。,这条路＿不能太快。,tốc độ xe,vehicle speed
+hsk4_0704,速度,sùdù,58,B,1,这辆车的速度很快。,这辆车的＿很快。,tốc độ,speed; pace
+hsk4_0564,前方,qiánfāng,58,B,1,前方一公里就是地铁站。,＿一公里就是地铁站。,phía trước; tiền phương,ahead; in front; front
+hsk4_0742,停,tíng,58,B,2,外面的雨终于停了。,外面的雨终于＿了。,dừng; ngừng; đỗ (xe),to stop; to cease; to park (a vehicle)
+hsk4_0743,停车,tíngchē,58,B,2,这条路边不能停车。,这条路边不能＿。,đỗ xe; dừng xe,to park; to stop a vehicle
+hsk4_0744,停车场,tíngchēchǎng,58,B,2,超市前面有一个停车场。,超市前面有一个＿。,bãi đỗ xe,parking lot
+hsk4_0083,车位,chēwèi,58,C,1,商场下面有很多车位。,商场下面有很多＿。,chỗ đậu xe; chỗ đỗ xe,parking space
+hsk4_0362,加油,jiāyóu,58,C,1,快要考试了，你一定要加油！,快要考试了，你一定要＿！,cố lên; cổ vũ; đổ xăng,to cheer on; keep it up; to refuel
+hsk4_0363,加油站,jiāyóuzhàn,58,C,1,车快没油了，我们去找加油站吧。,车快没油了，我们去找＿吧。,trạm xăng; cây xăng,gas station; petrol station
+hsk4_0570,桥,qiáo,58,C,2,我们走过那座桥就到了。,我们走过那座＿就到了。,cây cầu,bridge
+hsk4_0487,路过,lùguò,58,C,2,我回家的时候正好路过那家面包店。,我回家的时候正好＿那家面包店。,đi ngang qua,to pass by
+hsk4_0963,转,zhuǎn,58,C,2,走到路口向左转就到了。,走到路口向左＿就到了。,chuyển; quay; rẽ,to turn; to shift; to transfer
+hsk4_0286,航班,hángbān,59,A,1,因为下大雨，我们的航班晚点了。,因为下大雨，我们的＿晚点了。,chuyến bay,flight
+hsk4_0966,转机,zhuǎnjī,59,A,1,去上海的航班需要在北京转机。,去上海的航班需要在北京＿。,"chuyển máy bay, quá cảnh; bước ngoặt",to transfer flights; layover; turning point
+hsk4_0334,降落,jiàngluò,59,A,1,飞机已经安全降落了。,飞机已经安全＿了。,hạ cánh; đáp xuống,to land; to descend
+hsk4_0146,登机,dēngjī,59,A,1,航班马上就要开始登机了。,航班马上就要开始＿了。,lên máy bay,to board a plane
+hsk4_0005,安检,ānjiǎn,59,A,2,上飞机前要先过安检。,上飞机前要先过＿。,kiểm tra an ninh,security check; to undergo a security check
+hsk4_0929,证件,zhèngjiàn,59,A,2,去机场别忘了带证件。,去机场别忘了带＿。,giấy tờ; giấy tờ tùy thân,ID; credentials; papers
+hsk4_0924,证,zhèng,59,A,2,进图书馆要带学生证。,进图书馆要带学生＿。,giấy chứng nhận; thẻ,certificate; card; ID
+hsk4_0640,身份证,shēnfènzhèng,59,B,1,办理银行卡需要带身份证。,办理银行卡需要带＿。,căn cước công dân; chứng minh thư,ID card; identity card
+hsk4_0569,签证,qiānzhèng,59,B,1,下个月出国前我要办好签证。,下个月出国前我要办好＿。,thị thực; visa,visa
+hsk4_0655,使馆,shǐguǎn,59,B,1,他明天要去使馆办理签证。,他明天要去＿办理签证。,đại sứ quán,embassy
+hsk4_0278,国籍,guójí,59,B,1,请在表格上填写你的姓名和国籍。,请在表格上填写你的姓名和＿。,quốc tịch,nationality; citizenship
+hsk4_0279,国际,guójì,59,B,2,明天我们要去国际机场接朋友。,明天我们要去＿机场接朋友。,quốc tế,international
+hsk4_0676,首都,shǒudū,59,B,2,北京是中国的首都。,北京是中国的＿。,thủ đô,capital city
+hsk4_0857,亚洲,Yàzhōu,59,B,2,中国和越南都是亚洲国家。,中国和越南都是＿国家。,châu Á,Asia
+hsk4_0277,过程,guòchéng,59,C,1,学习的过程虽然辛苦但很有趣。,学习的＿虽然辛苦但很有趣。,quá trình,process; course
+hsk4_0021,背,bēi,59,C,1,他背着书包去上学。,他＿着书包去上学。,đeo; cõng; vác (trên lưng),to carry on the back
+hsk4_0022,背包,bēibāo,59,C,1,我的书和电脑都在背包里。,我的书和电脑都在＿里。,ba lô,backpack; rucksack
+hsk4_0955,重,zhòng,59,C,2,这个箱子太重了，我搬不动。,这个箱子太＿了，我搬不动。,nặng,heavy; weight
+hsk4_0338,减轻,jiǎnqīng,59,C,2,多听音乐可以减轻工作压力。,多听音乐可以＿工作压力。,giảm bớt; làm nhẹ bớt,to lighten; to ease; to relieve
+hsk4_0120,待,dāi,59,C,2,下雨了，我想待在家里看书。,下雨了，我想＿在家里看书。,ở lại; ở,to stay
+hsk4_0486,旅馆,lǚguǎn,60,A,1,这家旅馆离火车站很近。,这家＿离火车站很近。,khách sạn; nhà nghỉ,hotel; guesthouse
+hsk4_0623,入住,rùzhù,60,A,1,请问下午两点可以办理入住吗？,请问下午两点可以办理＿吗？,nhận phòng; dọn vào ở,to check in; to move in
+hsk4_0157,订,dìng,60,A,1,我已经在网上订了火车票。,我已经在网上＿了火车票。,"đặt trước (vé, phòng, món)",to book; to reserve; to order
+hsk4_0158,定,dìng,60,A,1,我们定好明天上午九点在门口见面。,我们＿好明天上午九点在门口见面。,định; quyết định,to decide; to set; to fix
+hsk4_0137,大厅,dàtīng,60,A,2,我们九点在酒店大厅见面吧。,我们九点在酒店＿见面吧。,đại sảnh; sảnh lớn,hall; lobby
+hsk4_0541,牌,pái,60,A,2,这辆车的车牌很容易记。,这辆车的车＿很容易记。,"biển, bảng; nhãn hiệu; quân bài",plate; sign; brand; playing cards
+hsk4_0545,牌子,páizi,60,A,2,你喜欢哪个牌子的衣服？,你喜欢哪个＿的衣服？,"thương hiệu, nhãn hiệu; tấm biển",brand; label; sign; board
+hsk4_0088,窗,chuāng,60,B,1,她喜欢坐在窗边看书。,她喜欢坐在＿边看书。,cửa sổ,window
+hsk4_0089,窗户,chuānghu,60,B,1,外面的风很大，快把窗户关上。,外面的风很大，快把＿关上。,cửa sổ,window
+hsk4_0432,客厅,kètīng,60,B,1,爸爸正在客厅里看电视。,爸爸正在＿里看电视。,phòng khách,living room
+hsk4_0856,钥匙,yàoshi,60,B,1,我把家里的钥匙忘在公司了。,我把家里的＿忘在公司了。,chìa khóa,key
+hsk4_0435,空,kòng,60,B,2,你明天下午有空一起喝茶吗？,你明天下午有＿一起喝茶吗？,trống; rảnh rỗi,free time; vacant; empty space
+hsk4_0436,空,kōng,60,B,2,桌子上放着一个空瓶子。,桌子上放着一个＿瓶子。,rỗng; trống không,empty; hollow
+hsk4_0493,满,mǎn,60,B,2,周末的地铁上总是站满了人。,周末的地铁上总是站＿了人。,đầy; kín,full; packed
+hsk4_0097,出租,chūzū,60,C,1,学校附近有房子出租。,学校附近有房子＿。,cho thuê,to rent out; to lease out
+hsk4_0984,租,zū,60,C,1,我在学校附近租了一套房子。,我在学校附近＿了一套房子。,thuê,to rent; to hire
+hsk4_0189,房东,fángdōng,60,C,1,我的房东人很好，经常帮我修东西。,我的＿人很好，经常帮我修东西。,chủ nhà (cho thuê),landlord; landlady
+hsk4_0194,房租,fángzū,60,C,2,这个月该交房租了。,这个月该交＿了。,tiền thuê nhà,rent (for housing)
+hsk4_0323,家具,jiājù,60,C,2,我们昨天买了几件新家具。,我们昨天买了几件新＿。,đồ nội thất; bàn ghế đồ dùng trong nhà,furniture
+hsk4_0492,麻烦,máfan,60,C,2,不好意思，又来麻烦你了。,不好意思，又来＿你了。,phiền phức; làm phiền,troublesome; trouble; to bother
+hsk4_0319,寄,jì,61,A,1,我想去邮局寄一个包裹。,我想去邮局＿一个包裹。,"gửi (thư, bưu kiện)",to send; to mail; to post
+hsk4_0442,快递,kuàidì,61,A,1,你的快递已经送到门口了。,你的＿已经送到门口了。,chuyển phát nhanh,express delivery; courier
+hsk4_0197,发送,fāsòng,61,A,1,我刚把今天的会议文件发送给你了。,我刚把今天的会议文件＿给你了。,"gửi (tin nhắn, tệp, email)",to send; to transmit
+hsk4_0167,短信,duǎnxìn,61,A,1,刚才我收到了银行发来的短信。,刚才我收到了银行发来的＿。,tin nhắn,text message; SMS
+hsk4_0302,回复,huífù,61,A,2,请尽快回复我的邮件。,请尽快＿我的邮件。,trả lời; phản hồi,to reply; to respond; reply
+hsk4_0303,回信,huíxìn,61,A,2,我一直没收到他的回信。,我一直没收到他的＿。,hồi âm; thư trả lời,to reply to a letter; to write back; reply letter
+hsk4_0628,上门,shàngmén,61,A,2,空调坏了，我约了师傅明天上门修理。,空调坏了，我约了师傅明天＿修理。,đến tận nhà; đến thăm,to come to one's home; door-to-door
+hsk4_0591,取,qǔ,61,B,1,我去银行取一点儿钱。,我去银行＿一点儿钱。,lấy; rút (tiền),to take; to fetch; to withdraw (money)
+hsk4_0122,袋子,dàizi,61,B,1,我需要一个袋子装这些水果。,我需要一个＿装这些水果。,túi; bao,bag; sack
+hsk4_0293,盒子,hézi,61,B,1,请帮我把这个盒子放到桌子上。,请帮我把这个＿放到桌子上。,cái hộp,box
+hsk4_0965,装,zhuāng,61,B,1,我已经在电脑上装好了软件。,我已经在电脑上＿好了软件。,đóng; lắp; cài đặt; đựng,to pack; to install; to put in
+hsk4_0712,抬,tái,61,B,2,我们一起把这张桌子抬起来。,我们一起把这张桌子＿起来。,nâng; khiêng; giơ lên,to lift; to raise; to carry together
+hsk4_0447,拉,lā,61,B,2,他拉着行李箱走进了机场。,他＿着行李箱走进了机场。,kéo,to pull; to drag
+hsk4_0751,推,tuī,61,B,2,请轻轻推开那扇门。,请轻轻＿开那扇门。,đẩy,to push
+hsk4_0154,掉,diào,61,C,1,别跑得太快，小心东西掉在地上。,别跑得太快，小心东西＿在地上。,rơi; rụng; làm mất,to fall; to drop; to lose
+hsk4_0556,破,pò,61,C,1,这条裤子已经破了。,这条裤子已经＿了。,rách; vỡ; hỏng,broken; torn; worn out; to break
+hsk4_0535,弄,nòng,61,C,1,对不起，我把你的杯子弄坏了。,对不起，我把你的杯子＿坏了。,làm; xử lý; nghịch,to do; to handle; to make
+hsk4_0829,修,xiū,61,C,2,我的自行车坏了，明天得拿去修。,我的自行车坏了，明天得拿去＿。,sửa; tu sửa,to repair; to fix; to mend
+hsk4_0830,修理,xiūlǐ,61,C,2,这台电脑坏了，需要找人修理一下。,这台电脑坏了，需要找人＿一下。,sửa chữa,to repair; to fix; to mend
+hsk4_0654,师傅,shīfu,61,C,2,师傅，麻烦您在前面路口停一下车。,＿，麻烦您在前面路口停一下车。,thợ; bác tài; sư phụ,master worker; skilled worker; driver
+hsk4_0134,导游,dǎoyóu,62,A,1,这位导游给我们介绍了很多历史故事。,这位＿给我们介绍了很多历史故事。,hướng dẫn viên; dẫn tour,tour guide; to guide a tour
+hsk4_0062,参观,cānguān,62,A,1,周末我们去参观博物馆了。,周末我们去＿博物馆了。,tham quan,to visit (a place)
+hsk4_0491,旅行,lǚxíng,62,A,1,我们计划暑假去云南旅行。,我们计划暑假去云南＿。,du lịch,to travel; trip
+hsk4_0175,度假,dùjià,62,A,1,今年夏天我们打算去海边度假。,今年夏天我们打算去海边＿。,đi nghỉ mát; nghỉ dưỡng,to go on vacation; to holiday
+hsk4_0886,游玩,yóuwán,62,A,2,周末我们全家人想去湖边游玩。,周末我们全家人想去湖边＿。,đi chơi; tham quan,to go sightseeing; to play; to have fun
+hsk4_0357,假日,jiàrì,62,A,2,假日里公园的游客非常多。,＿里公园的游客非常多。,ngày nghỉ; ngày lễ,holiday; day off
+hsk4_0371,节假日,jiéjiàrì,62,A,2,节假日期间火车票很难买。,＿期间火车票很难买。,ngày lễ; kỳ nghỉ lễ,holidays; festivals and holidays
+hsk4_0383,景点,jǐngdiǎn,62,B,1,北京有很多著名的旅游景点。,北京有很多著名的旅游＿。,điểm tham quan; danh thắng,scenic spot; tourist attraction
+hsk4_0387,景区,jǐngqū,62,B,1,周末这个景区里人特别多。,周末这个＿里人特别多。,khu thắng cảnh; khu du lịch,scenic area; tourist zone
+hsk4_0202,风景,fēngjǐng,62,B,1,这里的风景特别漂亮。,这里的＿特别漂亮。,phong cảnh; cảnh đẹp,scenery; landscape
+hsk4_0389,景色,jǐngsè,62,B,1,秋天的山里景色美极了。,秋天的山里＿美极了。,phong cảnh; cảnh sắc,scenery; view; landscape
+hsk4_0500,美景,měijǐng,62,B,2,我们站在山顶欣赏着眼前的美景。,我们站在山顶欣赏着眼前的＿。,cảnh đẹp,beautiful scenery
+hsk4_0498,美,měi,62,B,2,夜晚的城市灯光非常美。,夜晚的城市灯光非常＿。,đẹp,beautiful; pretty
+hsk4_0501,美丽,měilì,62,B,2,这里的风景非常美丽。,这里的风景非常＿。,xinh đẹp; tươi đẹp,beautiful; lovely
+hsk4_0542,拍,pāi,62,C,1,我们可以一起拍张照片吗？,我们可以一起＿张照片吗？,"chụp (ảnh), quay (phim); vỗ",to take (a photo); to shoot (a film); to clap; to pat
+hsk4_0749,图,tú,62,C,1,请看这张图再回答问题。,请看这张＿再回答问题。,hình; hình vẽ; sơ đồ; bản đồ,picture; diagram; chart; map
+hsk4_0755,图片,túpiàn,62,C,1,你能把这些图片发给我吗？,你能把这些＿发给我吗？,hình ảnh,picture; image
+hsk4_0970,著名,zhùmíng,62,C,2,故宫是中国著名的景点。,故宫是中国＿的景点。,nổi tiếng,famous; well-known
+hsk4_0870,印象,yìnxiàng,62,C,2,第一次见面时，他给我留下了很好的印象。,第一次见面时，他给我留下了很好的＿。,ấn tượng,impression
+hsk4_0524,难忘,nánwàng,62,C,2,这是一次难忘的旅行。,这是一次＿的旅行。,khó quên,unforgettable; memorable
+hsk4_0576,气候,qìhòu,63,A,1,我喜欢这里的气候，不冷也不热。,我喜欢这里的＿，不冷也不热。,khí hậu,climate
+hsk4_0773,温度,wēndù,63,A,1,今天室内的温度很舒服。,今天室内的＿很舒服。,nhiệt độ,temperature
+hsk4_0588,气温,qìwēn,63,A,1,今天的气温比昨天低五度。,今天的＿比昨天低五度。,nhiệt độ không khí,air temperature
+hsk4_0648,摄氏度,shèshìdù,63,A,1,今天的最高气温是三十摄氏度。,今天的最高气温是三十＿。,độ C; độ Celsius,degree Celsius
+hsk4_0471,零下,língxià,63,A,2,北方冬天的晚上常常在零下十度。,北方冬天的晚上常常在＿十度。,dưới 0 độ; âm độ,below zero (degrees)
+hsk4_0160,低温,dīwēn,63,A,2,明天会有低温天气，出门要多穿衣服。,明天会有＿天气，出门要多穿衣服。,nhiệt độ thấp,low temperature
+hsk4_0238,高温,gāowēn,63,A,2,夏天高温天气要多喝水。,夏天＿天气要多喝水。,nhiệt độ cao,high temperature
+hsk4_0288,寒冷,hánlěng,63,B,1,北方的冬天非常寒冷，记得多穿点儿。,北方的冬天非常＿，记得多穿点儿。,lạnh giá; rét buốt,cold; frigid
+hsk4_0537,暖和,nuǎnhuo,63,B,1,春天来了，天气暖和多了。,春天来了，天气＿多了。,ấm áp; làm cho ấm,warm; nice and warm
+hsk4_0335,降温,jiàngwēn,63,B,1,今天突然降温，晚上有点儿冷。,今天突然＿，晚上有点儿冷。,giảm nhiệt độ; trời trở lạnh,to drop in temperature; to cool down
+hsk4_0149,低,dī,63,B,1,今天的气温比昨天低了很多。,今天的气温比昨天＿了很多。,thấp; hạ xuống,low; to lower
+hsk4_0162,低于,dīyú,63,B,2,今天的气温低于零度。,今天的气温＿零度。,thấp hơn,to be lower than; below
+hsk4_0239,高于,gāoyú,63,B,2,今年夏天的气温高于往年。,今年夏天的气温＿往年。,cao hơn,higher than; above
+hsk4_0326,降,jiàng,63,B,2,明天气温会再降几度。,明天气温会再＿几度。,hạ xuống; giảm xuống; rơi xuống,to fall; to drop; to lower
+hsk4_0786,下降,xiàjiàng,63,C,1,明天白天的气温会下降。,明天白天的气温会＿。,giảm xuống; hạ xuống,to decline; to drop; to fall
+hsk4_0906,云,yún,63,C,1,天上的白云真好看。,天上的白＿真好看。,mây,cloud
+hsk4_0846,阳光,yángguāng,63,C,1,今天阳光很好，我们去公园散步吧。,今天＿很好，我们去公园散步吧。,ánh nắng; ánh sáng mặt trời,sunlight; sunshine
+hsk4_0092,吹,chuī,63,C,2,今天外面的风吹得很大。,今天外面的风＿得很大。,thổi,to blow
+hsk4_0461,凉,liáng,63,C,2,水凉了，你再去倒一杯热水吧。,水＿了，你再去倒一杯热水吧。,mát; nguội; lạnh,cool; cold
+hsk4_0222,干,gān,63,C,2,雨停了，外面的衣服已经干了。,雨停了，外面的衣服已经＿了。,khô; đồ khô,dry; dried
+hsk4_0914,早餐,zǎocān,64,A,1,我今天早上没吃早餐。,我今天早上没吃＿。,bữa sáng,breakfast
+hsk4_0778,午餐,wǔcān,64,A,1,我们中午去食堂吃午餐。,我们中午去食堂吃＿。,bữa trưa,lunch
+hsk4_0759,晚餐,wǎncān,64,A,1,我们七点一起吃晚餐吧。,我们七点一起吃＿吧。,bữa tối,dinner; supper
+hsk4_0176,顿,dùn,64,A,1,我请大家吃一顿晚饭吧。,我请大家吃一＿晚饭吧。,"(lượng từ) bữa ăn, trận; dừng lại một chút",measure word for meals or scoldings; to pause
+hsk4_0064,餐厅,cāntīng,64,A,2,学校旁边新开了一家餐厅。,学校旁边新开了一家＿。,nhà hàng; phòng ăn,restaurant; dining hall
+hsk4_0091,厨房,chúfáng,64,A,2,妈妈正在厨房里做晚饭。,妈妈正在＿里做晚饭。,nhà bếp; phòng bếp,kitchen
+hsk4_0094,厨师,chúshī,64,A,2,这家餐厅的厨师做菜很好吃。,这家餐厅的＿做菜很好吃。,đầu bếp,chef; cook
+hsk4_0441,快餐,kuàicān,64,B,1,我们平时工作忙，经常吃快餐。,我们平时工作忙，经常吃＿。,đồ ăn nhanh,fast food
+hsk4_0494,馒头,mántou,64,B,1,我早餐买了两个热馒头。,我早餐买了两个热＿。,bánh màn thầu; bánh bao không nhân,steamed bun (plain)
+hsk4_0719,汤,tāng,64,B,1,妈妈做了一碗热鸡汤。,妈妈做了一碗热鸡＿。,canh; súp,soup; broth
+hsk4_0813,西红柿,xīhóngshì,64,B,1,妈妈在市场买了一些新鲜的西红柿。,妈妈在市场买了一些新鲜的＿。,cà chua,tomato
+hsk4_0956,中餐,zhōngcān,64,B,2,中午我们去吃中餐吧。,中午我们去吃＿吧。,món Trung; bữa ăn kiểu Trung,Chinese food; Chinese cuisine
+hsk4_0804,小吃,xiǎochī,64,B,2,这里的特色小吃非常便宜。,这里的特色＿非常便宜。,đồ ăn vặt; món ăn nhẹ địa phương,snack; street food; local delicacy
+hsk4_0502,美食,měishí,64,B,2,我想尝尝当地的美食。,我想尝尝当地的＿。,món ngon; ẩm thực ngon,delicious food; delicacy; gourmet food
+hsk4_0420,烤,kǎo,64,C,1,妈妈今天在家烤了面包。,妈妈今天在家＿了面包。,nướng,to roast; to bake; to grill
+hsk4_0129,刀,dāo,64,C,1,你用刀切水果的时候要小心。,你用＿切水果的时候要小心。,dao,knife
+hsk4_0375,结账,jiézhàng,64,C,1,服务员，我们要结账。,服务员，我们要＿。,thanh toán; tính tiền,to pay the bill; to check out
+hsk4_0429,客气,kèqi,64,C,2,大家都是朋友，别这么客气。,大家都是朋友，别这么＿。,khách sáo; lịch sự,polite; courteous
+hsk4_0127,倒,dào,64,C,2,请给客人倒一杯热茶。,请给客人＿一杯热茶。,đổ; rót; ngược lại,to pour; to invert; on the contrary
+hsk4_0450,垃圾,lājī,64,C,2,请把垃圾扔进桶里。,请把＿扔进桶里。,rác,trash; garbage; rubbish
+hsk4_0768,味,wèi,65,A,1,这个菜有一点儿甜味。,这个菜有一点儿甜＿。,vị; mùi,taste; flavor; smell
+hsk4_0769,味道,wèidào,65,A,1,这家店的菜味道很不错。,这家店的菜＿很不错。,mùi vị; hương vị,taste; flavor; smell
+hsk4_0772,闻,wén,65,A,1,你闻一下，这朵花真香。,你＿一下，这朵花真香。,ngửi; nghe,to smell; to hear
+hsk4_0791,香,xiāng,65,A,1,这杯咖啡闻起来真香。,这杯咖啡闻起来真＿。,thơm,fragrant; aromatic; delicious (of food)
+hsk4_0787,咸,xián,65,A,2,这碗汤做得有点儿咸。,这碗汤做得有点儿＿。,mặn,salty
+hsk4_0702,酸,suān,65,A,2,这个苹果有点儿酸。,这个苹果有点儿＿。,chua,sour; tart
+hsk4_0446,辣,là,65,A,2,四川菜有点儿辣，但是很好吃。,四川菜有点儿＿，但是很好吃。,cay,spicy; hot
+hsk4_0839,盐,yán,65,B,1,这道菜有点儿淡，再放一点儿盐吧。,这道菜有点儿淡，再放一点儿＿吧。,muối,salt
+hsk4_0879,油,yóu,65,B,1,做这道菜的时候不要放太多油。,做这道菜的时候不要放太多＿。,dầu; dầu ăn,oil; cooking oil; fuel
+hsk4_0440,苦,kǔ,65,B,1,这杯咖啡太苦了，加点儿糖吧。,这杯咖啡太＿了，加点儿糖吧。,đắng; khổ cực,bitter; hard; miserable
+hsk4_0788,鲜,xiān,65,B,1,早晨买的鱼非常鲜。,早晨买的鱼非常＿。,tươi; ngon ngọt,fresh; tasty
+hsk4_0558,葡萄,pútao,65,B,2,这些葡萄非常甜。,这些＿非常甜。,quả nho,grape
+hsk4_0703,酸奶,suānnǎi,65,B,2,我每天早上都会喝一杯酸奶。,我每天早上都会喝一杯＿。,sữa chua,yogurt
+hsk4_0280,果汁,guǒzhī,65,B,2,我更喜欢喝新鲜的果汁。,我更喜欢喝新鲜的＿。,nước ép trái cây,fruit juice
+hsk4_0585,汽水,qìshuǐ,65,C,1,天气太热了，我想喝一瓶汽水。,天气太热了，我想喝一瓶＿。,nước ngọt có ga,soda; fizzy drink
+hsk4_0072,茶叶,cháyè,65,C,1,我给爷爷买了一盒好茶叶。,我给爷爷买了一盒好＿。,lá trà; trà khô,tea leaves; tea
+hsk4_0035,饼干,bǐnggān,65,C,1,我饿了，想吃一点儿饼干。,我饿了，想吃一点儿＿。,bánh quy,biscuit; cookie
+hsk4_0474,零食,língshí,65,C,2,看电影的时候大家喜欢吃零食。,看电影的时候大家喜欢吃＿。,đồ ăn vặt,snacks
+hsk4_0573,巧克力,qiǎokèlì,65,C,2,妹妹最喜欢吃巧克力蛋糕。,妹妹最喜欢吃＿蛋糕。,sô-cô-la,chocolate
+hsk4_0900,月饼,yuèbing,65,C,2,中秋节的时候，我们一家人喜欢吃月饼。,中秋节的时候，我们一家人喜欢吃＿。,bánh trung thu,mooncake
+hsk4_0651,市场,shìchǎng,66,A,1,他们最近正在做市场调查。,他们最近正在做＿调查。,thị trường; chợ,market
+hsk4_0645,生意,shēngyi,66,A,1,这家小店虽然不大，但生意非常好。,这家小店虽然不大，但＿非常好。,việc làm ăn; kinh doanh,business; trade
+hsk4_0629,商品,shāngpǐn,66,A,1,这家超市的商品种类很丰富。,这家超市的＿种类很丰富。,hàng hóa; sản phẩm,goods; commodity; merchandise
+hsk4_0308,货,huò,66,A,1,老板说明天早上就能收到货。,老板说明天早上就能收到＿。,hàng hóa; hàng,goods; merchandise
+hsk4_0274,顾客,gùkè,66,A,2,这家饭馆的服务让顾客很满意。,这家饭馆的服务让＿很满意。,khách hàng,customer
+hsk4_0260,购买,gòumǎi,66,A,2,很多人习惯在网上购买日常用品。,很多人习惯在网上＿日常用品。,mua; mua sắm,to purchase; to buy
+hsk4_0261,购物,gòuwù,66,A,2,周末妈妈喜欢去附近的购物中心。,周末妈妈喜欢去附近的＿中心。,mua sắm,to shop; shopping
+hsk4_0264,逛,guàng,66,B,1,星期天我和朋友一起去逛街了。,星期天我和朋友一起去＿街了。,đi dạo; dạo phố; đi mua sắm,to stroll; to window-shop; to browse
+hsk4_0322,价格,jiàgé,66,B,1,这件衣服的价格不太贵。,这件衣服的＿不太贵。,giá cả; mức giá,price
+hsk4_0355,价钱,jiàqián,66,B,1,我们先问一下这个包的价钱。,我们先问一下这个包的＿。,giá tiền; giá cả,price; cost
+hsk4_0142,打折,dǎzhé,66,B,1,这家商店周末所有衣服都打折。,这家商店周末所有衣服都＿。,giảm giá,to give a discount; to be on sale
+hsk4_0331,降价,jiàngjià,66,B,2,这家超市的水果今天降价了。,这家超市的水果今天＿了。,giảm giá; hạ giá,to cut prices; to reduce the price
+hsk4_0235,高价,gāojià,66,B,2,不要在网上高价买旧手机。,不要在网上＿买旧手机。,giá cao,high price
+hsk4_0156,低价,dījià,66,B,2,这家店经常用低价吸引顾客。,这家店经常用＿吸引顾客。,giá thấp; giá rẻ,low price
+hsk4_0799,现金,xiànjīn,66,C,1,我今天没带现金，能刷卡吗？,我今天没带＿，能刷卡吗？,tiền mặt,cash
+hsk4_0473,零钱,língqián,66,C,1,不好意思，我身上没有零钱。,不好意思，我身上没有＿。,tiền lẻ,small change; loose change
+hsk4_0472,零花钱,línghuāqián,66,C,1,妈妈每个星期都给他一点儿零花钱。,妈妈每个星期都给他一点儿＿。,tiền tiêu vặt,pocket money; allowance
+hsk4_0941,支付,zhīfù,66,C,2,我用手机支付了午饭钱。,我用手机＿了午饭钱。,thanh toán; chi trả,to pay
+hsk4_0207,付,fù,66,C,2,我可以用手机付钱吗？,我可以用手机＿钱吗？,trả (tiền); thanh toán,to pay
+hsk4_0935,值,zhí,66,C,2,这件衣服值两百块钱。,这件衣服＿两百块钱。,đáng; đáng giá; có giá trị,to be worth; value
+hsk4_0424,克,kè,67,A,1,我买了五百克苹果。,我买了五百＿苹果。,gam (đơn vị khối lượng),gram
+hsk4_0567,千克,qiānkè,67,A,1,请给我称两千克苹果。,请给我称两＿苹果。,kilôgam (kg),kilogram (kg)
+hsk4_0462,量,liáng,67,A,1,护士刚给孩子量了体温。,护士刚给孩子＿了体温。,đo,to measure
+hsk4_0731,体重,tǐzhòng,67,A,1,最近他的体重增加了不少。,最近他的＿增加了不少。,cân nặng; trọng lượng cơ thể,body weight
+hsk4_0684,数,shù,67,A,2,请你在纸上写一个自己喜欢的数。,请你在纸上写一个自己喜欢的＿。,số; con số,number; figure
+hsk4_0699,数字,shùzì,67,A,2,请再检查一遍表格里的数字。,请再检查一遍表格里的＿。,con số; chữ số,number; digit; numeral
+hsk4_0701,算,suàn,67,A,2,你算一下一共多少钱。,你＿一下一共多少钱。,tính; tính toán; coi là,to calculate; to count; to regard as
+hsk4_0689,数量,shùliàng,67,B,1,我们需要核对一下商品的数量。,我们需要核对一下商品的＿。,số lượng,quantity; amount
+hsk4_0020,倍,bèi,67,B,1,这个房间是那个的两倍大。,这个房间是那个的两＿大。,lần (gấp ... lần),times; -fold
+hsk4_0071,超过,chāoguò,67,B,1,今天来的人超过一百个。,今天来的人＿一百个。,vượt quá; hơn,to exceed; to surpass; more than
+hsk4_0117,达到,dádào,67,B,1,经过努力，他终于达到了自己的目标。,经过努力，他终于＿了自己的目标。,đạt tới; đạt được,to reach; to achieve; to attain
+hsk4_0325,减,jiǎn,67,B,2,这双鞋原价两百，现在减五十。,这双鞋原价两百，现在＿五十。,giảm; trừ; bớt,to reduce; to decrease; to subtract
+hsk4_0359,加上,jiāshàng,67,B,2,今天下雨，加上堵车，我迟到了。,今天下雨，＿堵车，我迟到了。,cộng thêm; thêm vào đó,in addition; plus; to add
+hsk4_0249,共,gòng,67,B,2,我们这个小组共有十名同学。,我们这个小组＿有十名同学。,tổng cộng; cùng; chung,in total; altogether; together; to share
+hsk4_0641,剩,shèng,67,C,1,离考试结束还剩十分钟。,离考试结束还＿十分钟。,còn lại; thừa,to remain; to be left over
+hsk4_0050,不够,búgòu,67,C,1,我们准备的时间还不够。,我们准备的时间还＿。,không đủ; chưa đủ,not enough; insufficient
+hsk4_0259,够,gòu,67,C,1,桌子上的水果已经够吃了。,桌子上的水果已经＿吃了。,đủ; khá,enough; sufficient; quite
+hsk4_0949,至少,zhìshǎo,67,C,2,从这里到机场至少需要半小时。,从这里到机场＿需要半小时。,ít nhất,at least
+hsk4_0633,少量,shǎoliàng,67,C,2,菜里只需要加少量的盐。,菜里只需要加＿的盐。,một lượng nhỏ; ít,a small amount; a little
+hsk4_0123,大量,dàliàng,67,C,2,他为了写报告收集了大量资料。,他为了写报告收集了＿资料。,số lượng lớn; rất nhiều,a large amount of; a great deal of
+hsk4_0068,厂,chǎng,68,A,1,叔叔在一家汽车厂工作。,叔叔在一家汽车＿工作。,nhà máy; xưởng,factory; plant
+hsk4_0250,工厂,gōngchǎng,68,A,1,他爸爸在这家工厂工作十年了。,他爸爸在这家＿工作十年了。,nhà máy; xí nghiệp,factory
+hsk4_0256,工人,gōngrén,68,A,1,工人们正在忙着修这条马路。,＿们正在忙着修这条马路。,công nhân,worker
+hsk4_0226,干活儿,gànhuór,68,A,1,爷爷虽然退休了，但还喜欢干活儿。,爷爷虽然退休了，但还喜欢＿。,làm việc (tay chân); lao động,to work (manual labor); to do chores
+hsk4_0118,打工,dǎgōng,68,A,2,他暑假在一家咖啡店打工。,他暑假在一家咖啡店＿。,làm thuê; làm thêm,to work a temporary job; to work for someone
+hsk4_0258,工资,gōngzī,68,A,2,公司每个月十号发工资。,公司每个月十号发＿。,tiền lương; lương,salary; wages
+hsk4_0321,加班,jiābān,68,A,2,哥哥今天晚上要在公司加班。,哥哥今天晚上要在公司＿。,tăng ca; làm thêm giờ,to work overtime
+hsk4_0823,辛苦,xīnkǔ,68,B,1,爸爸每天工作到很晚，非常辛苦。,爸爸每天工作到很晚，非常＿。,vất vả; cực nhọc,hard; tiring; hard-working
+hsk4_0679,收入,shōurù,68,B,1,换工作以后，他的收入提高了不少。,换工作以后，他的＿提高了不少。,thu nhập; thu vào,income; revenue; to take in
+hsk4_0962,赚,zhuàn,68,B,1,他靠周末打工赚了一些生活费。,他靠周末打工＿了一些生活费。,kiếm (tiền); có lãi,to earn; to make (money); to profit
+hsk4_0384,经济,jīngjì,68,B,1,这几年这里的经济发展很快。,这几年这里的＿发展很快。,kinh tế; tiết kiệm,economy; economic; economical
+hsk4_0947,质量,zhìliàng,68,B,2,这双鞋的质量非常好。,这双鞋的＿非常好。,chất lượng,quality
+hsk4_0033,标准,biāozhǔn,68,B,2,她的普通话说得很标准。,她的普通话说得很＿。,tiêu chuẩn; chuẩn,standard; criterion
+hsk4_0292,合格,hégé,68,B,2,这些产品经过检查，全部合格。,这些产品经过检查，全部＿。,đạt chuẩn; hợp cách; đủ tiêu chuẩn,qualified; up to standard
+hsk4_0845,严格,yángé,68,C,1,王老师对学生的要求非常严格。,王老师对学生的要求非常＿。,nghiêm khắc; chặt chẽ,strict; rigorous; severe
+hsk4_0214,负责,fùzé,68,C,1,王老师负责管理图书馆。,王老师＿管理图书馆。,chịu trách nhiệm; phụ trách; có trách nhiệm,to be responsible for; in charge of; conscientious
+hsk4_0215,负责人,fùzérén,68,C,1,你可以直接联系负责人。,你可以直接联系＿。,người phụ trách,person in charge
+hsk4_0919,责任,zérèn,68,C,2,照顾孩子是父母的责任。,照顾孩子是父母的＿。,trách nhiệm,responsibility; duty
+hsk4_0831,细心,xìxīn,68,C,2,她做事非常细心，很少出错。,她做事非常＿，很少出错。,cẩn thận; chu đáo,careful; attentive; meticulous
+hsk4_0110,粗心,cūxīn,68,C,2,你做题太粗心了，又写错了一个字。,你做题太＿了，又写错了一个字。,cẩu thả; bất cẩn,careless; thoughtless
+hsk4_0403,技术,jìshù,69,A,1,现在手机的技术越来越好了。,现在手机的＿越来越好了。,kỹ thuật; công nghệ,technology; technique; skill
+hsk4_0427,科技,kējì,69,A,1,现代科技让生活方便多了。,现代＿让生活方便多了。,khoa học kỹ thuật; công nghệ,science and technology
+hsk4_0696,说明书,shuōmíngshū,69,A,1,使用前请先仔细看看说明书。,使用前请先仔细看看＿。,sách hướng dẫn sử dụng,instruction manual
+hsk4_0671,使用,shǐyòng,69,A,1,你学会怎么使用这台新电脑了吗？,你学会怎么＿这台新电脑了吗？,sử dụng; dùng,to use; to make use of
+hsk4_0875,用来,yònglái,69,A,2,这个小本子是用来记生词的。,这个小本子是＿记生词的。,dùng để,to be used for; to use to
+hsk4_0876,用于,yòngyú,69,A,2,这些数据将用于我们的学习研究。,这些数据将＿我们的学习研究。,dùng cho; sử dụng vào,to be used for; to be used in
+hsk4_0995,作用,zuòyòng,69,A,2,运动对身体健康有很大作用。,运动对身体健康有很大＿。,tác dụng,effect; role; function
+hsk4_0574,其次,qícì,69,B,1,学语言首先要多听，其次要多说。,学语言首先要多听，＿要多说。,thứ hai; kế đến,next; secondly
+hsk4_0683,首先,shǒuxiān,69,B,1,做饭之前，首先要把手洗干净。,做饭之前，＿要把手洗干净。,trước tiên; đầu tiên,first; first of all
+hsk4_0376,接着,jiēzhe,69,B,1,你休息一下再接着做吧。,你休息一下再＿做吧。,tiếp theo; tiếp tục; sau đó,then; next; to continue; to go on
+hsk4_0693,顺序,shùnxù,69,B,1,请大家按顺序排队上车。,请大家按＿排队上车。,thứ tự; trình tự,order; sequence
+hsk4_0004,按,àn,69,B,2,请按老师的要求做。,请＿老师的要求做。,ấn; bấm; theo,to press; according to
+hsk4_0008,按照,ànzhào,69,B,2,我们按照计划出发吧。,我们＿计划出发吧。,theo; căn cứ theo,according to; in accordance with
+hsk4_0128,道,dào,69,B,2,妈妈今天晚上做了一道很好吃的菜。,妈妈今天晚上做了一＿很好吃的菜。,"con đường; (lượng từ) món ăn, câu hỏi","road; path; measure word for dishes, questions, etc."
+hsk4_0109,错误,cuòwù,69,C,1,发现错误以后，我们要马上改正。,发现＿以后，我们要马上改正。,sai lầm; lỗi sai,mistake; error; wrong
+hsk4_0086,重,chóng,69,C,1,这个句子写错了，请重写一遍。,这个句子写错了，请＿写一遍。,lại; lần nữa,again; to repeat
+hsk4_0087,重新,chóngxīn,69,C,1,电脑坏了，我得重新开始写。,电脑坏了，我得＿开始写。,lại (từ đầu),again; anew; over again
+hsk4_0217,改,gǎi,69,C,2,老师把会议时间改到明天了。,老师把会议时间＿到明天了。,sửa; thay đổi,to change; to correct; to revise
+hsk4_0695,说明,shuōmíng,69,C,2,他向大家详细说明了活动安排。,他向大家详细＿了活动安排。,giải thích; thuyết minh; lời giải thích,to explain; explanation; instruction
+hsk4_0805,效果,xiàoguǒ,69,C,2,每天练习口语，效果非常好。,每天练习口语，＿非常好。,hiệu quả; kết quả,effect; result
+hsk4_0119,戴,dài,70,A,1,外面风大，出门记得戴帽子。,外面风大，出门记得＿帽子。,"đeo (kính, khẩu trang); đội (mũ)","to wear (glasses, hat, mask, etc.)"
+hsk4_0848,眼镜,yǎnjìng,70,A,1,你看见我的眼镜放在哪里了吗？,你看见我的＿放在哪里了吗？,kính mắt,glasses; eyeglasses; spectacles
+hsk4_0497,帽子,màozi,70,A,1,外面太阳很大，出门戴上帽子吧。,外面太阳很大，出门戴上＿吧。,mũ; nón,hat; cap
+hsk4_0496,毛衣,máoyī,70,A,1,天气冷了，记得多穿一件毛衣。,天气冷了，记得多穿一件＿。,áo len,sweater
+hsk4_0757,外套,wàitào,70,A,2,外面很冷，记得穿外套。,外面很冷，记得穿＿。,áo khoác,coat; jacket
+hsk4_0766,袜子,wàzi,70,A,2,我买了一双白色的袜子。,我买了一双白色的＿。,tất; vớ,socks
+hsk4_0555,皮鞋,píxié,70,A,2,他穿了一双黑色的皮鞋。,他穿了一双黑色的＿。,giày da,leather shoes
+hsk4_0754,脱,tuō,70,B,1,进屋前请先脱鞋。,进屋前请先＿鞋。,cởi; thoát,"to take off (clothes, shoes); to escape"
+hsk4_0295,厚,hòu,70,B,1,冬天冷了，出门要穿厚衣服。,冬天冷了，出门要穿＿衣服。,dày,thick
+hsk4_0105,粗,cū,70,B,1,这条线太粗了，请换一条细一点儿的。,这条线太＿了，请换一条细一点儿的。,"thô; to, dày",thick; coarse; rough
+hsk4_0784,细,xì,70,B,1,妈妈把土豆切得很细。,妈妈把土豆切得很＿。,mảnh; nhỏ; tinh tế,thin; slender; fine; careful
+hsk4_0579,轻,qīng,70,B,2,这个箱子很轻，我拿得动。,这个箱子很＿，我拿得动。,nhẹ; nhẹ nhàng,light (in weight); gentle; soft
+hsk4_0393,镜子,jìngzi,70,B,2,出门前他照了一下镜子。,出门前他照了一下＿。,gương; cái gương,mirror
+hsk4_0847,样子,yàngzi,70,B,2,看你开心的样子，是不是有什么好消息？,看你开心的＿，是不是有什么好消息？,dáng vẻ; hình dáng,appearance; look; manner
+hsk4_0687,帅,shuài,70,C,1,他今天穿了西装，看起来真帅。,他今天穿了西装，看起来真＿。,đẹp trai,handsome; cool
+hsk4_0276,姑娘,gūniang,70,C,1,那个爱笑的姑娘是我的新邻居。,那个爱笑的＿是我的新邻居。,cô gái,girl; young woman
+hsk4_0807,小伙子,xiǎohuǒzi,70,C,1,那个小伙子非常热情，也很爱帮助别人。,那个＿非常热情，也很爱帮助别人。,chàng trai; anh chàng,young man; lad; guy
+hsk4_0466,理发,lǐfà,70,C,2,我的头发太长了，周末要去理发。,我的头发太长了，周末要去＿。,cắt tóc,to get a haircut; to cut hair
+hsk4_0262,挂,guà,70,C,2,请把外套挂在门后的衣架上。,请把外套＿在门后的衣架上。,treo; cúp máy,to hang; to hang up (the phone)
+hsk4_0059,擦,cā,70,C,2,他把桌子擦得很干净。,他把桌子＿得很干净。,lau; chùi,to wipe; to clean
+hsk4_0360,家庭,jiātíng,71,A,1,她来自一个非常幸福的家庭。,她来自一个非常幸福的＿。,gia đình,family; household
+hsk4_0209,父母,fùmǔ,71,A,1,周末我常回家看望父母。,周末我常回家看望＿。,bố mẹ; cha mẹ,parents
+hsk4_0211,父亲,fùqīn,71,A,1,我的父亲是一名医生。,我的＿是一名医生。,bố; cha,father
+hsk4_0517,母亲,mǔqīn,71,A,1,周末我回家看望母亲。,周末我回家看望＿。,mẹ; thân mẫu,mother
+hsk4_0210,父女,fùnǚ,71,A,2,这对父女的关系非常好。,这对＿的关系非常好。,cha và con gái,father and daughter
+hsk4_0216,父子,fùzǐ,71,A,2,他们父子俩都很喜欢运动。,他们＿俩都很喜欢运动。,cha và con trai,father and son
+hsk4_0515,母女,mǔnǚ,71,A,2,这对母女长得真像。,这对＿长得真像。,mẹ và con gái,mother and daughter
+hsk4_0518,母子,mǔzǐ,71,B,1,这对母子正在公园里散步。,这对＿正在公园里散步。,mẹ và con trai,mother and son
+hsk4_0708,孙女,sūnnǚ,71,B,1,爷爷经常接孙女放学。,爷爷经常接＿放学。,cháu gái (nội),granddaughter (son's daughter)
+hsk4_0709,孙子,sūnzi,71,B,1,周末奶奶去学校看孙子。,周末奶奶去学校看＿。,cháu trai (nội),grandson (son's son)
+hsk4_0584,亲戚,qīnqi,71,B,1,春节我们要去看望亲戚。,春节我们要去看望＿。,họ hàng; bà con,relative; relation
+hsk4_0828,兄弟,xiōngdì,71,B,2,他们两兄弟长得非常像。,他们两＿长得非常像。,anh em; anh em trai,brothers; brother
+hsk4_0459,俩,liǎ,71,B,2,我们俩认识快十年了。,我们＿认识快十年了。,hai (người); cả hai,two (people); both
+hsk4_0534,年龄,niánlíng,71,B,2,报名这个班没有年龄限制。,报名这个班没有＿限制。,tuổi; tuổi tác,age
+hsk4_0183,儿童,értóng,71,C,1,公园里有很多儿童在玩儿。,公园里有很多＿在玩儿。,trẻ em; nhi đồng,children; child
+hsk4_0634,少年,shàonián,71,C,1,少年时期是学习新知识的好时候。,＿时期是学习新知识的好时候。,thiếu niên; tuổi trẻ,adolescent; youth; teenager
+hsk4_0581,青年,qīngnián,71,C,1,很多青年喜欢来这个城市工作。,很多＿喜欢来这个城市工作。,thanh niên; người trẻ tuổi,youth; young person
+hsk4_0958,中年,zhōngnián,71,C,2,他是一位热心的中年人。,他是一位热心的＿人。,trung niên,middle age; middle-aged
+hsk4_0456,老年,lǎonián,71,C,2,很多老年人喜欢早上在公园散步。,很多＿人喜欢早上在公园散步。,tuổi già; người cao tuổi,old age; elderly
+hsk4_0643,生,shēng,71,C,2,王阿姨上个月生了一个可爱的女儿。,王阿姨上个月＿了一个可爱的女儿。,sinh; sống; tươi; chưa chín,to give birth; to be born; raw; fresh; unfamiliar
+hsk4_0408,聚,jù,72,A,1,新年的时候，大家聚在一起吃饭。,新年的时候，大家＿在一起吃饭。,tụ họp; gom lại,to gather; to get together
+hsk4_0411,聚餐,jùcān,72,A,1,星期五晚上公司要一起聚餐。,星期五晚上公司要一起＿。,ăn uống chung; liên hoan,to dine together; to have a group meal
+hsk4_0412,聚会,jùhuì,72,A,1,今晚我要去参加朋友的聚会。,今晚我要去参加朋友的＿。,tụ họp; buổi họp mặt,to gather; get-together; party
+hsk4_0854,邀请,yāoqǐng,72,A,1,他邀请我周末去他家吃饭。,他＿我周末去他家吃饭。,mời; lời mời,to invite; invitation
+hsk4_0547,陪,péi,72,A,2,周末我陪妈妈去超市买菜。,周末我＿妈妈去超市买菜。,đi cùng; ở bên cạnh,to accompany; to keep company
+hsk4_0112,打招呼,dǎzhāohu,72,A,2,他进门时笑着跟大家打招呼。,他进门时笑着跟大家＿。,chào hỏi,to greet; to say hello
+hsk4_0153,点头,diǎntóu,72,A,2,听完我的计划，经理笑着点头同意了。,听完我的计划，经理笑着＿同意了。,gật đầu,to nod
+hsk4_0469,礼貌,lǐmào,72,B,1,那个孩子说话非常有礼貌。,那个孩子说话非常有＿。,lịch sự; lễ phép,polite; politeness; manners
+hsk4_0294,红包,hóngbāo,72,B,1,过年时，奶奶给了我一个大红包。,过年时，奶奶给了我一个大＿。,lì xì; bao lì xì,red envelope (with lucky money)
+hsk4_0009,白酒,báijiǔ,72,B,1,爸爸平时很少喝白酒。,爸爸平时很少喝＿。,rượu trắng,baijiu; white liquor; Chinese spirit
+hsk4_0559,葡萄酒,pútaojiǔ,72,B,1,爸爸晚饭时喝了一杯葡萄酒。,爸爸晚饭时喝了一杯＿。,rượu vang,grape wine; wine
+hsk4_0223,干杯,gānbēi,72,B,2,为了我们的友谊，大家一起干杯！,为了我们的友谊，大家一起＿！,cạn ly; chúc mừng,cheers; to drink a toast
+hsk4_0583,庆祝,qìngzhù,72,B,2,我们晚上去饭店庆祝他的生日。,我们晚上去饭店＿他的生日。,ăn mừng; chúc mừng; kỷ niệm,to celebrate
+hsk4_0961,祝,zhù,72,B,2,祝你生日快乐，身体健康！,＿你生日快乐，身体健康！,chúc,to wish
+hsk4_0969,祝贺,zhùhè,72,C,1,祝贺你通过了这次考试！,＿你通过了这次考试！,chúc mừng,to congratulate; congratulations
+hsk4_0234,感谢,gǎnxiè,72,C,1,非常感谢你一直以来的帮助。,非常＿你一直以来的帮助。,cảm ơn; biết ơn,to thank; grateful; gratitude
+hsk4_0499,美好,měihǎo,72,C,1,祝大家新的一年生活美好。,祝大家新的一年生活＿。,tươi đẹp; tốt đẹp,wonderful; bright; beautiful
+hsk4_0002,爱情,àiqíng,72,C,2,他写了一个爱情故事。,他写了一个＿故事。,tình yêu (nam nữ),romantic love; love
+hsk4_0453,浪漫,làngmàn,72,C,2,他们在海边吃了一顿浪漫的晚餐。,他们在海边吃了一顿＿的晚餐。,lãng mạn,romantic
+hsk4_0903,约会,yuēhuì,72,C,2,她今晚和男朋友去约会。,她今晚和男朋友去＿。,hẹn hò; cuộc hẹn,to go on a date; date; appointment
+hsk4_0898,院子,yuànzi,73,A,1,奶奶在院子里种了很多漂亮的花。,奶奶在＿里种了很多漂亮的花。,sân; sân trong,courtyard; yard
+hsk4_0681,收拾,shōushi,73,A,1,客人们快来了，我们赶紧收拾房间吧。,客人们快来了，我们赶紧＿房间吧。,dọn dẹp; thu dọn,to tidy up; to pack
+hsk4_0930,整理,zhěnglǐ,73,A,1,我在整理桌子上的资料。,我在＿桌子上的资料。,sắp xếp; dọn dẹp,to organize; to tidy up; to sort out
+hsk4_0495,毛巾,máojīn,73,A,1,洗完脸记得用干毛巾擦干。,洗完脸记得用干＿擦干。,khăn lông; khăn mặt,towel
+hsk4_0946,纸巾,zhǐjīn,73,A,2,能给我一张纸巾吗？,能给我一张＿吗？,khăn giấy,tissue; paper towel
+hsk4_0837,牙膏,yágāo,73,A,2,家里没有牙膏了，我们去买一支吧。,家里没有＿了，我们去买一支吧。,kem đánh răng,toothpaste
+hsk4_0066,厕所,cèsuǒ,73,A,2,请问，厕所在哪儿？,请问，＿在哪儿？,nhà vệ sinh,toilet; restroom
+hsk4_0770,卫生,wèishēng,73,B,1,我们要注意饮食卫生。,我们要注意饮食＿。,vệ sinh,hygiene; sanitary; hygienic
+hsk4_0616,日常,rìcháng,73,B,1,我每天都在日常生活中练习汉语。,我每天都在＿生活中练习汉语。,hằng ngày; thường ngày,daily; everyday
+hsk4_0551,平常,píngcháng,73,B,1,我平常七点半起床。,我＿七点半起床。,bình thường; ngày thường,ordinary; common; usually
+hsk4_0624,散步,sànbù,73,B,1,晚饭后，我经常和家人去公园散步。,晚饭后，我经常和家人去公园＿。,đi dạo; tản bộ,to take a walk; to stroll
+hsk4_0756,外出,wàichū,73,B,2,今天爸爸外出办事了。,今天爸爸＿办事了。,ra ngoài; đi vắng,to go out; to be away
+hsk4_0758,晚安,wǎn'ān,73,B,2,时间不早了，祝你晚安。,时间不早了，祝你＿。,chúc ngủ ngon,good night
+hsk4_0915,早晨,zǎochen,73,B,2,早晨的空气很新鲜。,＿的空气很新鲜。,buổi sáng sớm,early morning
+hsk4_0816,醒,xǐng,73,C,1,早上七点，我被闹钟叫醒了。,早上七点，我被闹钟叫＿了。,tỉnh dậy; tỉnh táo,to wake up; to be awake
+hsk4_0920,着,zháo,73,C,1,我昨晚很快就睡着了。,我昨晚很快就睡＿了。,"bén cháy; trúng, được (bổ ngữ kết quả)",to catch fire; to fall asleep; to hit or achieve (complement)
+hsk4_0990,做梦,zuòmèng,73,C,1,我昨晚做梦回到了老家。,我昨晚＿回到了老家。,mơ; nằm mơ,to dream; to have a dream
+hsk4_0503,梦,mèng,73,C,2,我昨晚做了一个奇怪的梦。,我昨晚做了一个奇怪的＿。,giấc mơ; mơ,dream; to dream
+hsk4_0444,困,kùn,73,C,2,昨晚睡太晚了，今天好困。,昨晚睡太晚了，今天好＿。,buồn ngủ; bị mắc kẹt,sleepy; to be trapped
+hsk4_0718,躺,tǎng,73,C,2,他累了，想在床上躺一会儿。,他累了，想在床上＿一会儿。,nằm,to lie down; to recline
+hsk4_0349,教师,jiàoshī,74,A,1,她毕业后成为了一名中学教师。,她毕业后成为了一名中学＿。,giáo viên; nhà giáo,teacher
+hsk4_0431,课堂,kètáng,74,A,1,大家在课堂上都很认真。,大家在＿上都很认真。,lớp học; tiết học,classroom; class
+hsk4_0426,课程,kèchéng,74,A,1,这学期的汉语课程很有趣。,这学期的汉语＿很有趣。,khóa học; chương trình học,course; curriculum
+hsk4_0352,教学,jiàoxué,74,A,1,这位老师的教学方法很有趣。,这位老师的＿方法很有趣。,giảng dạy; dạy học,teaching; education; instruction
+hsk4_0353,教育,jiàoyù,74,A,2,父母应该重视孩子的教育。,父母应该重视孩子的＿。,giáo dục; dạy dỗ,education; to educate
+hsk4_0665,师生,shīshēng,74,A,2,这所学校的师生关系非常好。,这所学校的＿关系非常好。,thầy trò; giáo viên và học sinh,teachers and students
+hsk4_0364,家长,jiāzhǎng,74,A,2,星期五下午学校要开家长会。,星期五下午学校要开＿会。,phụ huynh; cha mẹ học sinh,parent; guardian (of a student)
+hsk4_0151,点名,diǎnmíng,74,B,1,上课前，老师先给大家点名。,上课前，老师先给大家＿。,điểm danh,to call the roll; to take attendance
+hsk4_0622,入学,rùxué,74,B,1,新生必须按规定办理入学手续。,新生必须按规定办理＿手续。,nhập học,to enter school; to enroll
+hsk4_0835,学院,xuéyuàn,74,B,1,我表姐在北京的一所语言学院学习。,我表姐在北京的一所语言＿学习。,học viện; trường cao đẳng,college; institute; academy
+hsk4_0834,学费,xuéfèi,74,B,1,新学期开始了，大家要按时交学费。,新学期开始了，大家要按时交＿。,học phí,tuition; tuition fee
+hsk4_0287,寒假,hánjià,74,B,2,今年寒假我打算回老家看爷爷。,今年＿我打算回老家看爷爷。,kỳ nghỉ đông,winter vacation
+hsk4_0688,暑假,shǔjià,74,B,2,今年暑假我打算去海边旅游。,今年＿我打算去海边旅游。,kỳ nghỉ hè; nghỉ hè,summer vacation
+hsk4_0253,功课,gōngkè,74,B,2,孩子们晚饭后先做功课再睡觉。,孩子们晚饭后先做＿再睡觉。,bài học; bài tập về nhà,homework; schoolwork; lessons
+hsk4_0909,预习,yùxí,74,C,1,上课前我们要预习课文。,上课前我们要＿课文。,xem trước bài,to preview (lessons)
+hsk4_0978,自习,zìxí,74,C,1,晚上我在教室里自习了两个小时。,晚上我在教室里＿了两个小时。,tự học (tự ôn bài),self-study (reviewing on one's own)
+hsk4_0981,自学,zìxué,74,C,1,他工作后一直在自学中文。,他工作后一直在＿中文。,tự học (không có thầy),to teach oneself; self-taught
+hsk4_0367,基础,jīchǔ,74,C,2,学好拼音能为汉语打好基础。,学好拼音能为汉语打好＿。,nền tảng; cơ sở,foundation; basis; base
+hsk4_0365,基本,jīběn,74,C,2,我们已经了解了基本情况。,我们已经了解了＿情况。,cơ bản; chủ yếu,basic; fundamental; basically
+hsk4_0950,知识,zhīshi,74,C,2,多读书可以学到很多知识。,多读书可以学到很多＿。,kiến thức,knowledge
+hsk4_0561,普通话,pǔtōnghuà,75,A,1,她的普通话说得很标准。,她的＿说得很标准。,tiếng phổ thông (Trung Quốc),Mandarin; standard Chinese
+hsk4_0439,口语,kǒuyǔ,75,A,1,她每天都跟中国朋友练习口语。,她每天都跟中国朋友练习＿。,khẩu ngữ; tiếng nói,spoken language; colloquial speech
+hsk4_0740,听力,tīnglì,75,A,1,我每天练习半小时听力。,我每天练习半小时＿。,kỹ năng nghe; thính lực,listening comprehension; hearing
+hsk4_0904,语法,yǔfǎ,75,A,1,这个句子的语法很清楚。,这个句子的＿很清楚。,ngữ pháp,grammar
+hsk4_0101,词语,cíyǔ,75,A,2,请解释一下这个词语的意思。,请解释一下这个＿的意思。,từ ngữ,word; term; expression
+hsk4_0776,文字,wénzì,75,A,2,这本书的文字很简单。,这本书的＿很简单。,chữ viết; văn bản,writing; characters; text
+hsk4_0196,翻译,fānyì,75,A,2,你能帮我把这段话翻译成中文吗？,你能帮我把这段话＿成中文吗？,dịch; phiên dịch,to translate; translator; interpreter
+hsk4_0347,交流,jiāoliú,75,B,1,大家经常在一起交流学习经验。,大家经常在一起＿学习经验。,trao đổi; giao lưu,to exchange; to communicate; exchange
+hsk4_0480,流利,liúlì,75,B,1,她的英语说得非常流利。,她的英语说得非常＿。,trôi chảy; lưu loát,fluent
+hsk4_0111,答,dá,75,B,1,他答对了老师问的所有问题。,他＿对了老师问的所有问题。,trả lời; đáp,to answer; to reply
+hsk4_0113,答案,dá'àn,75,B,1,请把你的答案写在纸上。,请把你的＿写在纸上。,đáp án,answer; solution
+hsk4_0415,举例,jǔlì,75,B,2,你能举例说明一下吗？,你能＿说明一下吗？,lấy ví dụ; nêu ví dụ,to give an example
+hsk4_0477,例如,lìrú,75,B,2,我喜欢运动，例如跑步和游泳。,我喜欢运动，＿跑步和游泳。,ví dụ; chẳng hạn,for example; such as
+hsk4_0484,例子,lìzi,75,B,2,老师举了一个很容易懂的例子。,老师举了一个很容易懂的＿。,ví dụ,example
+hsk4_0372,解释,jiěshì,75,C,1,你能再解释一遍这个问题吗？,你能再＿一遍这个问题吗？,giải thích,to explain; explanation
+hsk4_0468,理解,lǐjiě,75,C,1,谢谢你一直这么理解我。,谢谢你一直这么＿我。,hiểu; thấu hiểu,to understand; to comprehend
+hsk4_0380,仅,jǐn,75,C,1,从这里走路仅需要五分钟。,从这里走路＿需要五分钟。,chỉ; chỉ có,only; merely
+hsk4_0395,仅仅,jǐnjǐn,75,C,2,他来中国仅仅三个月，汉语就不错了。,他来中国＿三个月，汉语就不错了。,chỉ vỏn vẹn; chỉ mới,only; merely; barely
+hsk4_0598,区别,qūbié,75,C,2,这两个词有什么区别？,这两个词有什么＿？,sự khác biệt; phân biệt,difference; distinction; to distinguish
+hsk4_0694,说法,shuōfǎ,75,C,2,我不太同意他的这种说法。,我不太同意他的这种＿。,cách nói; quan điểm,way of saying; wording; statement
+hsk4_0236,高考,gāokǎo,76,A,1,他每天都在认真准备高考。,他每天都在认真准备＿。,kỳ thi tuyển sinh đại học (Trung Quốc),college entrance exam (in China)
+hsk4_0016,报考,bàokǎo,76,A,1,妹妹想报考北京的大学。,妹妹想＿北京的大学。,đăng ký dự thi,to register for an exam; to apply to take an exam
+hsk4_0017,报名,bàomíng,76,A,1,我想报名参加汉语比赛。,我想＿参加汉语比赛。,đăng ký; ghi danh,to sign up; to register
+hsk4_0422,考生,kǎoshēng,76,A,1,今年参加考试的考生很多。,今年参加考试的＿很多。,thí sinh,examinee; test taker; candidate
+hsk4_0037,笔试,bǐshì,76,A,2,通过笔试后还要参加面试。,通过＿后还要参加面试。,thi viết,written exam; written test
+hsk4_0667,试题,shìtí,76,A,2,今年的数学试题不太难。,今年的数学＿不太难。,đề thi; câu hỏi thi,exam question; test paper
+hsk4_0203,分数,fēnshù,76,A,2,她这次考试的分数很高。,她这次考试的＿很高。,điểm số; phân số,score; grade; fraction
+hsk4_0590,期中,qīzhōng,76,B,1,下周我们有期中考试。,下周我们有＿考试。,giữa kỳ,midterm
+hsk4_0577,期末,qīmò,76,B,1,他正在准备期末考试。,他正在准备＿考试。,cuối kỳ,end of term; final (exam)
+hsk4_0336,奖学金,jiǎngxuéjīn,76,B,1,他因为成绩好获得了奖学金。,他因为成绩好获得了＿。,học bổng,scholarship
+hsk4_0398,紧张,jǐnzhāng,76,B,1,第一次上台演讲，我有点儿紧张。,第一次上台演讲，我有点儿＿。,căng thẳng; hồi hộp; khẩn trương,nervous; tense; tight
+hsk4_0838,压力,yālì,76,B,2,最近工作很忙，他的压力有点儿大。,最近工作很忙，他的＿有点儿大。,áp lực,pressure; stress
+hsk4_0553,批评,pīpíng,76,B,2,他迟到了，被老师批评了。,他迟到了，被老师＿了。,phê bình; chỉ trích,to criticize; criticism
+hsk4_0032,表扬,biǎoyáng,76,B,2,老师表扬了认真学习的学生。,老师＿了认真学习的学生。,khen ngợi; biểu dương,to praise; to commend
+hsk4_0031,表现,biǎoxiàn,76,C,1,他今天在比赛中表现得很好。,他今天在比赛中＿得很好。,thể hiện; biểu hiện,to perform; to show; performance
+hsk4_0077,成功,chénggōng,76,C,1,这次活动办得非常成功。,这次活动办得非常＿。,thành công,to succeed; successful; success
+hsk4_0650,失败,shībài,76,C,1,不要害怕失败，继续努力吧。,不要害怕＿，继续努力吧。,thất bại,to fail; failure
+hsk4_0310,获得,huòdé,76,C,2,她通过努力获得了比赛第一名。,她通过努力＿了比赛第一名。,đạt được; giành được; nhận được,to obtain; to gain; to win
+hsk4_0599,取得,qǔdé,76,C,2,他在这次比赛中取得了好成绩。,他在这次比赛中＿了好成绩。,đạt được; giành được,to achieve; to obtain; to gain
+hsk4_0888,优秀,yōuxiù,76,C,2,她是一名非常优秀的外语老师。,她是一名非常＿的外语老师。,xuất sắc; ưu tú,excellent; outstanding
+hsk4_0038,毕业,bìyè,77,A,1,我姐姐明年大学毕业。,我姐姐明年大学＿。,tốt nghiệp,to graduate
+hsk4_0039,毕业生,bìyèshēng,77,A,1,今年有很多大学毕业生找工作。,今年有很多大学＿找工作。,sinh viên tốt nghiệp; học sinh tốt nghiệp,graduate
+hsk4_0025,本科,běnkē,77,A,1,他去年本科毕业了。,他去年＿毕业了。,đại học; bậc cử nhân,undergraduate program; bachelor's degree
+hsk4_0697,硕士,shuòshì,77,A,1,她去年拿到了计算机硕士学位。,她去年拿到了计算机＿学位。,thạc sĩ,master's degree; master
+hsk4_0042,博士,bóshì,77,A,2,我哥哥正在读博士。,我哥哥正在读＿。,tiến sĩ,PhD; doctoral degree; doctor
+hsk4_0850,研究生,yánjiūshēng,77,A,2,他大学毕业后考上了研究生。,他大学毕业后考上了＿。,học viên cao học; nghiên cứu sinh,graduate student; postgraduate student
+hsk4_0350,教授,jiàoshòu,77,A,2,王教授下周会来做一场讲座。,王＿下周会来做一场讲座。,giáo sư,professor
+hsk4_0849,研究,yánjiū,77,B,1,他们正在研究这个问题的原因。,他们正在＿这个问题的原因。,nghiên cứu,to research; to study; research
+hsk4_0968,专业,zhuānyè,77,B,1,你上大学时学什么专业？,你上大学时学什么＿？,chuyên ngành; chuyên nghiệp,major; specialty; professional
+hsk4_0952,职业,zhíyè,77,B,1,医生是我喜欢的职业。,医生是我喜欢的＿。,nghề nghiệp,occupation; profession; career
+hsk4_0922,招聘,zhāopìn,77,B,1,这家公司正在招聘新员工。,这家公司正在＿新员工。,tuyển dụng,to recruit; to hire
+hsk4_0868,应聘,yìngpìn,77,B,2,她准备明天去那家公司应聘。,她准备明天去那家公司＿。,ứng tuyển,to apply for a job
+hsk4_0507,面试,miànshì,77,B,2,她明天要去公司参加面试。,她明天要去公司参加＿。,phỏng vấn,interview; to interview
+hsk4_0531,能力,nénglì,77,B,2,他的工作能力很强。,他的工作＿很强。,năng lực; khả năng,ability; capability; capacity
+hsk4_0391,经验,jīngyàn,77,C,1,她有五年的翻译工作经验。,她有五年的翻译工作＿。,kinh nghiệm,experience
+hsk4_0386,经历,jīnglì,77,C,1,那次旅行是一段难忘的经历。,那次旅行是一段难忘的＿。,trải nghiệm; trải qua; kinh nghiệm,to experience; experience
+hsk4_0124,当,dāng,77,C,1,我长大以后想当一名医生。,我长大以后想＿一名医生。,làm (nghề gì); khi,to work as; to be; when
+hsk4_0483,理想,lǐxiǎng,77,C,2,我的理想是当一名医生。,我的＿是当一名医生。,lý tưởng,ideal
+hsk4_0504,梦想,mèngxiǎng,77,C,2,我的梦想是成为一名医生。,我的＿是成为一名医生。,ước mơ; mơ ước,dream; aspiration; to dream of
+hsk4_0333,将来,jiānglái,77,C,2,你将来想做什么工作？,你＿想做什么工作？,tương lai; sau này,future; in the future
+hsk4_0011,办公,bàngōng,78,A,1,他在三楼办公。,他在三楼＿。,làm việc văn phòng,to work in an office; to handle official business
+hsk4_0057,部门,bùmén,78,A,1,这是我们部门的经理。,这是我们＿的经理。,bộ phận; phòng ban,department; branch
+hsk4_0012,办理,bànlǐ,78,A,1,我要去银行办理一张卡。,我要去银行＿一张卡。,làm thủ tục; xử lý,to handle; to process; to apply for
+hsk4_0013,办事,bànshì,78,A,1,他办事非常认真。,他＿非常认真。,làm việc; giải quyết công việc,to handle affairs; to get things done
+hsk4_0029,表格,biǎogé,78,A,2,请填写一下这张表格。,请填写一下这张＿。,bảng; biểu mẫu,form; table
+hsk4_0724,填写,tiánxiě,78,A,2,请先填写这张表格。,请先＿这张表格。,điền (vào biểu mẫu),to fill in; to complete (a form)
+hsk4_0774,文件,wénjiàn,78,A,2,请把重要文件保存好。,请把重要＿保存好。,tài liệu; tập tin,document; file
+hsk4_0976,资料,zīliào,78,B,1,我把学习资料发到你邮箱了。,我把学习＿发到你邮箱了。,tài liệu; tư liệu,material; data; information
+hsk4_0138,打印,dǎyìn,78,B,1,麻烦你帮我打印这两份文件。,麻烦你帮我＿这两份文件。,in (tài liệu),to print
+hsk4_0140,打印机,dǎyìnjī,78,B,1,办公室的打印机好像坏了。,办公室的＿好像坏了。,máy in,printer
+hsk4_0212,复印,fùyìn,78,B,1,请帮我复印两份文件。,请帮我＿两份文件。,photocopy; sao chụp,to photocopy
+hsk4_0061,材料,cáiliào,78,B,2,我已经找到学习材料了。,我已经找到学习＿了。,vật liệu; tài liệu,material; data; document
+hsk4_0646,申请,shēnqǐng,78,B,2,他正在网上申请新的工作。,他正在网上＿新的工作。,xin; đăng ký; nộp đơn,to apply for; to request
+hsk4_0725,条件,tiáojiàn,78,B,2,这里的生活条件很不错。,这里的生活＿很不错。,điều kiện,condition; requirement
+hsk4_0208,符合,fúhé,78,C,1,他的条件完全符合要求。,他的条件完全＿要求。,phù hợp; đáp ứng,to conform to; to meet; to match
+hsk4_0931,证明,zhèngmíng,78,C,1,事实证明你的想法是对的。,事实＿你的想法是对的。,chứng minh; giấy chứng minh,to prove; proof; certificate
+hsk4_0933,正式,zhèngshì,78,C,1,会议将在九点正式开始。,会议将在九点＿开始。,chính thức,formal; official
+hsk4_0343,交,jiāo,78,C,2,请把作业交到老师的办公室。,请把作业＿到老师的办公室。,giao; nộp; kết (bạn),to hand over; to submit; to pay; to make (friends)
+hsk4_0018,抱歉,bàoqiàn,78,C,2,很抱歉，我来晚了。,很＿，我来晚了。,xin lỗi; lấy làm tiếc,sorry; to feel apologetic
+hsk4_0135,打扰,dǎrǎo,78,C,2,不好意思，打扰您一下。,不好意思，＿您一下。,làm phiền,to disturb; to bother
+hsk4_0808,小说,xiǎoshuō,79,A,1,姐姐最近正在读一本中文小说。,姐姐最近正在读一本中文＿。,tiểu thuyết,novel; fiction
+hsk4_0916,杂志,zázhì,79,A,1,爸爸喜欢在周末看杂志。,爸爸喜欢在周末看＿。,tạp chí,magazine
+hsk4_0775,文章,wénzhāng,79,A,1,这篇文章写得非常有意思。,这篇＿写得非常有意思。,bài viết; bài văn,article; essay
+hsk4_0994,作文,zuòwén,79,A,1,这篇作文写得很有意思。,这篇＿写得很有意思。,bài văn; viết văn,composition; essay; to write an essay
+hsk4_0549,篇,piān,79,A,2,她写了一篇关于旅行的文章。,她写了一＿关于旅行的文章。,"bài (văn, báo); thiên (lượng từ)",piece (of writing); article (measure word)
+hsk4_0180,读者,dúzhě,79,A,2,这本书很受年轻读者的欢迎。,这本书很受年轻＿的欢迎。,độc giả; người đọc,reader
+hsk4_0989,作家,zuòjiā,79,A,2,她梦想长大后当一名作家。,她梦想长大后当一名＿。,nhà văn,writer; author
+hsk4_0997,作者,zuòzhě,79,B,1,我想了解这篇文章的作者。,我想了解这篇文章的＿。,tác giả,author; writer
+hsk4_0991,作品,zuòpǐn,79,B,1,这个展览有很多优秀的艺术作品。,这个展览有很多优秀的艺术＿。,tác phẩm,work (of art or literature); creation
+hsk4_0923,者,zhě,79,B,1,她是这本书的作者。,她是这本书的作＿。,người (hậu tố chỉ người),person; one who (suffix)
+hsk4_0901,阅读,yuèdú,79,B,1,他每天晚上都会阅读半小时。,他每天晚上都会＿半小时。,đọc,to read; reading
+hsk4_0527,内容,nèiróng,79,B,2,这本书的内容很有趣。,这本书的＿很有趣。,nội dung,content; substance
+hsk4_0957,重点,zhòngdiǎn,79,B,2,复习时要抓住课程的重点。,复习时要抓住课程的＿。,trọng điểm; trọng tâm,key point; focus; emphasis
+hsk4_0379,积累,jīlěi,79,B,2,年轻人要在工作中多积累经验。,年轻人要在工作中多＿经验。,tích lũy,to accumulate; accumulation
+hsk4_0206,幅,fú,79,C,1,墙上挂着一幅中国画。,墙上挂着一＿中国画。,"bức (lượng từ cho tranh, ảnh, bản đồ)","measure word for paintings, pictures, maps, etc."
+hsk4_0314,获取,huòqǔ,79,C,1,我们可以在网上获取最新信息。,我们可以在网上＿最新信息。,lấy được; thu thập; giành được,to obtain; to acquire; to get
+hsk4_0106,存,cún,79,C,1,我每个月都会存一点儿钱。,我每个月都会＿一点儿钱。,cất; lưu; gửi (tiền),to save; to store; to deposit
+hsk4_0318,既,jì,79,C,2,这家餐厅的菜既便宜又好吃。,这家餐厅的菜＿便宜又好吃。,vừa… (vừa…); đã,both... and...; as well as; since
+hsk4_0052,不光,bùguāng,79,C,2,不光是我，大家都很喜欢他。,＿是我，大家都很喜欢他。,không chỉ; không những,not only
+hsk4_0054,不仅,bùjǐn,79,C,2,他不仅聪明，而且很努力。,他＿聪明，而且很努力。,không những; không chỉ,not only
+hsk4_0065,操场,cāochǎng,80,A,1,早上很多人在操场跑步。,早上很多人在＿跑步。,sân trường; sân vận động,playground; sports ground
+hsk4_0544,排球,páiqiú,80,A,1,她每天下午都去打排球。,她每天下午都去打＿。,bóng chuyền,volleyball
+hsk4_0552,乒乓球,pīngpāngqiú,80,A,1,我哥哥打乒乓球打得很好。,我哥哥打＿打得很好。,bóng bàn,table tennis; ping-pong
+hsk4_0169,队,duì,80,A,1,请大家排好队，不要着急。,请大家排好＿，不要着急。,đội; hàng,team; line; queue
+hsk4_0173,队员,duìyuán,80,A,2,所有队员都在努力准备这场比赛。,所有＿都在努力准备这场比赛。,đội viên; thành viên đội,team member; player
+hsk4_0174,队长,duìzhǎng,80,A,2,他是学校篮球队的队长。,他是学校篮球队的＿。,đội trưởng,team captain; team leader
+hsk4_0346,教练,jiàoliàn,80,A,2,我们的篮球教练非常严格。,我们的篮球＿非常严格。,huấn luyện viên,coach; trainer; instructor
+hsk4_0586,球队,qiúduì,80,B,1,我们学校的球队赢了比赛。,我们学校的＿赢了比赛。,đội bóng,sports team (ball game)
+hsk4_0587,球迷,qiúmí,80,B,1,他是一个非常热情的球迷。,他是一个非常热情的＿。,"người hâm mộ thể thao (bóng đá, bóng rổ...)",ball-game fan; sports fan
+hsk4_0063,参赛,cānsài,80,B,1,很多学生报名参赛了。,很多学生报名＿了。,tham gia thi đấu,to participate in a competition
+hsk4_0136,大赛,dàsài,80,B,1,她参加了今年的中文演讲大赛。,她参加了今年的中文演讲＿。,cuộc thi lớn; giải đấu lớn,major competition; contest
+hsk4_0392,竞争,jìngzhēng,80,B,2,现在的市场竞争越来越激烈。,现在的市场＿越来越激烈。,cạnh tranh,to compete; competition
+hsk4_0115,打败,dǎbài,80,B,2,我们的球队打败了对手。,我们的球队＿了对手。,đánh bại,to defeat; to beat
+hsk4_0685,输,shū,80,B,2,虽然我们输了比赛，但大家都很开心。,虽然我们＿了比赛，但大家都很开心。,thua,"to lose (a game, match)"
+hsk4_0866,赢,yíng,80,C,1,我们班在昨天的足球比赛中赢了。,我们班在昨天的足球比赛中＿了。,thắng; chiến thắng,to win
+hsk4_0867,赢得,yíngdé,80,C,1,他的真诚和努力赢得了大家的尊重。,他的真诚和努力＿了大家的尊重。,giành được; đạt được,to win; to gain; to earn
+hsk4_0327,奖,jiǎng,80,C,1,她今年在学校领了不少奖。,她今年在学校领了不少＿。,giải thưởng; phần thưởng; khen thưởng,prize; award; to award
+hsk4_0312,获奖,huòjiǎng,80,C,2,他的照片在比赛中获奖了。,他的照片在比赛中＿了。,đoạt giải; nhận giải thưởng,to win a prize; to win an award
+hsk4_0332,奖金,jiǎngjīn,80,C,2,他用年终奖金买了新手机。,他用年终＿买了新手机。,tiền thưởng,bonus; prize money
+hsk4_0275,鼓励,gǔlì,80,C,2,老师经常鼓励我们多开口说中文。,老师经常＿我们多开口说中文。,khích lệ; động viên,to encourage; encouragement
+hsk4_0225,钢琴,gāngqín,81,A,1,妹妹从小就开始学弹钢琴。,妹妹从小就开始学弹＿。,đàn piano; dương cầm,piano
+hsk4_0578,琴,qín,81,A,1,楼上传来很好听的琴声。,楼上传来很好听的＿声。,đàn (nhạc cụ có dây hoặc phím),musical instrument (strings or keys)
+hsk4_0715,弹,tán,81,A,1,妹妹每天晚上练习弹钢琴。,妹妹每天晚上练习＿钢琴。,đàn; gảy; bật,to play (a string or keyboard instrument); to pluck; to bounce
+hsk4_0674,首,shǒu,81,A,1,这首歌很好听，我每天都会听。,这＿歌很好听，我每天都会听。,"bài (lượng từ cho bài hát, bài thơ)",measure word for songs and poems
+hsk4_0245,歌声,gēshēng,81,A,2,教室里传出学生们快乐的歌声。,教室里传出学生们快乐的＿。,tiếng hát,singing voice; sound of singing
+hsk4_0246,歌手,gēshǒu,81,A,2,这位年轻的歌手非常受欢迎。,这位年轻的＿非常受欢迎。,ca sĩ,singer
+hsk4_0842,演唱,yǎnchàng,81,A,2,这位歌手昨晚演唱了一首经典老歌。,这位歌手昨晚＿了一首经典老歌。,biểu diễn hát; trình bày ca khúc,to sing (in a performance); to perform a song
+hsk4_0843,演出,yǎnchū,81,B,1,昨晚的文艺演出非常精彩。,昨晚的文艺＿非常精彩。,biểu diễn; buổi biểu diễn,to perform; performance; show
+hsk4_0271,观众,guānzhòng,81,B,1,演出结束后，观众们都在鼓掌。,演出结束后，＿们都在鼓掌。,khán giả,audience; spectator; viewer
+hsk4_0269,观看,guānkàn,81,B,1,昨晚我们一起在家里观看比赛。,昨晚我们一起在家里＿比赛。,xem; theo dõi,to watch; to view
+hsk4_0381,精彩,jīngcǎi,81,B,1,昨晚的足球比赛非常精彩。,昨晚的足球比赛非常＿。,đặc sắc; xuất sắc; hấp dẫn,wonderful; brilliant; splendid
+hsk4_0041,播放,bōfàng,81,B,2,电视正在播放足球比赛。,电视正在＿足球比赛。,"phát (nhạc, video)",to play (audio/video); to broadcast
+hsk4_0285,喊,hǎn,81,B,2,妈妈在楼下喊我们回家吃饭。,妈妈在楼下＿我们回家吃饭。,hét; gọi to,to shout; to call out
+hsk4_0711,台,tái,81,B,2,公司新买了三台电脑。,公司新买了三＿电脑。,"cái, chiếc (lượng từ cho máy móc); đài; bục",measure word for machines and appliances; platform; station
+hsk4_0368,激动,jīdòng,81,C,1,听到这个好消息，她非常激动。,听到这个好消息，她非常＿。,xúc động; phấn khích; kích động,excited; moved; to excite
+hsk4_0818,兴奋,xīngfèn,81,C,1,听到比赛赢了，大家都很兴奋。,听到比赛赢了，大家都很＿。,phấn khích; hào hứng,excited; excitement
+hsk4_0467,厉害,lìhai,81,C,1,他中文说得真厉害，像本地人一样。,他中文说得真＿，像本地人一样。,giỏi; lợi hại; dữ dội,amazing; fierce; severe
+hsk4_0010,棒,bàng,81,C,2,你的汉语说得真棒！,你的汉语说得真＿！,giỏi; tuyệt vời; cây gậy,great; awesome; stick; club
+hsk4_0147,得意,déyì,81,C,2,这次考试成绩很好，他有点儿得意。,这次考试成绩很好，他有点儿＿。,đắc ý; tự hào hài lòng,proud of oneself; complacent; pleased
+hsk4_0344,骄傲,jiāo'ào,81,C,2,爸爸妈妈都为你感到骄傲。,爸爸妈妈都为你感到＿。,kiêu ngạo; tự hào,proud; arrogant
+hsk4_0417,剧院,jùyuàn,82,A,1,周末我和家人去剧院看表演。,周末我和家人去＿看表演。,nhà hát,theater
+hsk4_0299,话剧,huàjù,82,A,1,星期六晚上我们打算去看话剧。,星期六晚上我们打算去看＿。,kịch nói,stage play; drama
+hsk4_0840,演,yǎn,82,A,1,他在一部新电影里演一名医生。,他在一部新电影里＿一名医生。,diễn; đóng vai,to perform; to act; to play (a role)
+hsk4_0852,演员,yǎnyuán,82,A,1,她是我最喜欢的一位电影演员。,她是我最喜欢的一位电影＿。,diễn viên,actor; actress; performer
+hsk4_0385,京剧,jīngjù,82,A,2,爷爷非常喜欢看京剧。,爷爷非常喜欢看＿。,Kinh kịch,Peking Opera; Beijing Opera
+hsk4_0873,艺术,yìshù,82,A,2,我对中国的传统艺术很感兴趣。,我对中国的传统＿很感兴趣。,nghệ thuật,art
+hsk4_0166,动作,dòngzuò,82,A,2,老师让我们跟着她做这个动作。,老师让我们跟着她做这个＿。,động tác,movement; action; motion
+hsk4_0152,电视剧,diànshìjù,82,B,1,妈妈每天晚上都会看电视剧。,妈妈每天晚上都会看＿。,phim truyền hình,TV series; TV drama
+hsk4_0044,部,bù,82,B,1,这部电影非常好看。,这＿电影非常好看。,"bộ; phần; (lượng từ) phim, máy, xe","part; section; (measure word for films, phones, vehicles)"
+hsk4_0069,场,chǎng,82,B,1,昨晚下了一场大雨。,昨晚下了一＿大雨。,trận; buổi (lượng từ),"(measure word for matches, shows, rain, etc.)"
+hsk4_0410,举办,jǔbàn,82,B,1,学校下个月要举办运动会。,学校下个月要＿运动会。,tổ chức,to hold; to host; to organize
+hsk4_0416,举行,jǔxíng,82,B,2,比赛明天上午九点在公园举行。,比赛明天上午九点在公园＿。,tổ chức; cử hành,to hold (an event or ceremony)
+hsk4_0311,活动,huódòng,82,B,2,周末学校有一个文化活动。,周末学校有一个文化＿。,hoạt động; sự kiện; vận động,activity; event; to exercise; to move around
+hsk4_0358,加入,jiārù,82,B,2,他去年加入了公司的足球队。,他去年＿了公司的足球队。,tham gia; gia nhập,to join; to become a member of; to add
+hsk4_0313,活泼,huópō,82,C,1,这个孩子性格非常活泼。,这个孩子性格非常＿。,hoạt bát; sôi nổi; nhanh nhẹn,lively; vivacious; brisk
+hsk4_0885,有趣,yǒuqù,82,C,1,这本关于历史的书非常有趣。,这本关于历史的书非常＿。,thú vị; hay ho,interesting; amusing; fun
+hsk4_0291,好笑,hǎoxiào,82,C,1,他讲的那个故事真的很好笑。,他讲的那个故事真的很＿。,buồn cười,funny; amusing; laughable
+hsk4_0882,幽默,yōumò,82,C,2,他说话很幽默，经常把大家逗笑。,他说话很＿，经常把大家逗笑。,hài hước,humorous; humor
+hsk4_0806,笑话,xiàohua,82,C,2,他讲了一个很有趣的笑话。,他讲了一个很有趣的＿。,truyện cười; cười nhạo,joke; to laugh at
+hsk4_0418,开玩笑,kāiwánxiào,82,C,2,别生气，我只是在开玩笑。,别生气，我只是在＿。,đùa; nói đùa,to joke; to make fun
+hsk4_0266,广播,guǎngbō,83,A,1,爷爷每天早上都听广播新闻。,爷爷每天早上都听＿新闻。,phát thanh; đài phát thanh; phát sóng,broadcast; radio; to broadcast
+hsk4_0682,收听,shōutīng,83,A,1,爷爷喜欢每天早上收听广播新闻。,爷爷喜欢每天早上＿广播新闻。,"nghe (đài, chương trình phát thanh)","to listen to (radio, broadcasts)"
+hsk4_0741,听众,tīngzhòng,83,A,1,这个节目有很多年轻听众。,这个节目有很多年轻＿。,thính giả; người nghe,listener; audience (of audio or radio)
+hsk4_0407,记者,jìzhě,83,A,1,那位记者正在采访一位医生。,那位＿正在采访一位医生。,phóng viên; nhà báo,reporter; journalist
+hsk4_0267,广告,guǎnggào,83,A,2,电视上正在播一个有趣的广告。,电视上正在播一个有趣的＿。,quảng cáo,advertisement; ad
+hsk4_0305,会员,huìyuán,83,A,2,办理会员卡可以打九折。,办理＿卡可以打九折。,hội viên; thành viên,member
+hsk4_0306,互联网,hùliánwǎng,83,A,2,现在互联网让生活方便多了。,现在＿让生活方便多了。,Internet; mạng Internet,the Internet
+hsk4_0764,网址,wǎngzhǐ,83,B,1,你记得那个网站的网址吗？,你记得那个网站的＿吗？,địa chỉ web,website address; URL
+hsk4_0762,网页,wǎngyè,83,B,1,这个网页打不开了。,这个＿打不开了。,trang web,webpage
+hsk4_0763,网友,wǎngyǒu,83,B,1,他经常和网友讨论电影。,他经常和＿讨论电影。,bạn mạng; cư dân mạng,online friend; netizen
+hsk4_0760,网购,wǎnggòu,83,B,1,现在很多年轻人喜欢网购。,现在很多年轻人喜欢＿。,mua sắm trực tuyến; mua online,online shopping; to shop online
+hsk4_0801,线上,xiànshàng,83,B,2,今天下午我们有一次线上会议。,今天下午我们有一次＿会议。,trực tuyến,online; virtual
+hsk4_0802,线下,xiànxià,83,B,2,周末我们准备参加一个线下活动。,周末我们准备参加一个＿活动。,trực tiếp; ngoại tuyến,offline; in-person
+hsk4_0662,视频,shìpín,83,B,2,我每天晚上都会看中文学习视频。,我每天晚上都会看中文学习＿。,video,video
+hsk4_0964,转发,zhuǎnfā,83,C,1,请你把这条消息转发给同事。,请你把这条消息＿给同事。,chia sẻ; chuyển tiếp,to forward; to repost; to share
+hsk4_0509,密码,mìmǎ,83,C,1,我忘记手机的密码了。,我忘记手机的＿了。,mật khẩu; mật mã,password; code; cipher
+hsk4_0625,扫码,sǎomǎ,83,C,1,在这家餐厅，你可以直接扫码点菜。,在这家餐厅，你可以直接＿点菜。,quét mã (QR),to scan a QR code
+hsk4_0320,假,jiǎ,83,C,2,别相信网上的假消息。,别相信网上的＿消息。,giả; không thật,fake; false; artificial
+hsk4_0825,信息,xìnxī,83,C,2,请确认一下您填写的个人信息。,请确认一下您填写的个人＿。,thông tin; tin nhắn,information; message
+hsk4_0546,判断,pànduàn,83,C,2,你先仔细判断一下吧。,你先仔细＿一下吧。,phán đoán; nhận định,to judge; judgment
+hsk4_0040,鼻子,bízi,84,A,1,我感冒了，鼻子不舒服。,我感冒了，＿不舒服。,mũi,nose
+hsk4_0241,胳膊,gēbo,84,A,1,我昨天打球时伤了右胳膊。,我昨天打球时伤了右＿。,cánh tay,arm
+hsk4_0550,皮肤,pífū,84,A,1,冬天要多喝水，保护皮肤。,冬天要多喝水，保护＿。,da; làn da,skin
+hsk4_0597,全身,quánshēn,84,A,1,跑步以后我全身都是汗。,跑步以后我＿都是汗。,toàn thân; khắp người,whole body
+hsk4_0181,肚子,dùzi,84,A,2,我中午吃得太少了，现在肚子有点儿饿。,我中午吃得太少了，现在＿有点儿饿。,bụng,belly; stomach
+hsk4_0812,血,xiě,84,A,2,他的手受伤了，一直在流血。,他的手受伤了，一直在流＿。,máu,blood
+hsk4_0814,心,xīn,84,A,2,听到孩子没事，妈妈的心终于放下了。,听到孩子没事，妈妈的＿终于放下了。,tim; lòng; tâm,heart; mind; feeling
+hsk4_0729,体温,tǐwēn,84,B,1,医生先帮他测了体温。,医生先帮他测了＿。,thân nhiệt; nhiệt độ cơ thể,body temperature
+hsk4_0739,体检,tǐjiǎn,84,B,1,我父母每年都会去体检。,我父母每年都会去＿。,khám sức khỏe,medical checkup; physical examination
+hsk4_0121,大夫,dàifu,84,B,1,大夫说他只需要多休息几天。,＿说他只需要多休息几天。,bác sĩ,doctor
+hsk4_0316,护士,hùshi,84,B,1,那位护士对我们非常耐心。,那位＿对我们非常耐心。,y tá,nurse
+hsk4_0143,打针,dǎzhēn,84,B,2,孩子有点儿发烧，医生说需要打针。,孩子有点儿发烧，医生说需要＿。,tiêm; chích thuốc,to get an injection; to give an injection
+hsk4_0423,咳,ké,84,B,2,他感冒了，刚刚又咳了两声。,他感冒了，刚刚又＿了两声。,ho,to cough
+hsk4_0430,咳嗽,késou,84,B,2,我弟弟晚上一直咳嗽。,我弟弟晚上一直＿。,ho,to cough; cough
+hsk4_0748,头痛,tóutòng,84,C,1,昨晚没睡好，现在有点儿头痛。,昨晚没睡好，现在有点儿＿。,đau đầu,headache; to have a headache
+hsk4_0732,痛,tòng,84,C,1,我的肚子突然很痛。,我的肚子突然很＿。,đau,painful; to ache; pain
+hsk4_0523,难受,nánshòu,84,C,1,我感冒了，头有点儿难受。,我感冒了，头有点儿＿。,khó chịu; đau buồn,uncomfortable; unwell; upset
+hsk4_0680,受伤,shòushāng,84,C,2,他在踢足球的时候不小心受伤了。,他在踢足球的时候不小心＿了。,bị thương,to be injured; to get hurt
+hsk4_0853,严重,yánzhòng,84,C,2,空气污染的问题越来越严重了。,空气污染的问题越来越＿了。,nghiêm trọng,serious; severe; grave
+hsk4_0675,受不了,shòubuliǎo,84,C,2,夏天太热了，我真受不了。,夏天太热了，我真＿。,không chịu nổi; không thể chịu được,cannot bear; unable to stand
+hsk4_0340,健身,jiànshēn,85,A,1,他下班后经常去公园健身。,他下班后经常去公园＿。,tập thể hình; tập thể dục rèn luyện sức khỏe,to work out; to keep fit; fitness
+hsk4_0341,健身房,jiànshēnfáng,85,A,1,我家楼下新开了一家健身房。,我家楼下新开了一家＿。,phòng gym; phòng tập thể hình,gym; fitness center
+hsk4_0284,汗,hàn,85,A,1,跑完步后，他满头都是汗。,跑完步后，他满头都是＿。,mồ hôi,sweat; perspiration
+hsk4_0476,力气,lìqi,85,A,1,这个箱子太重了，我没力气搬。,这个箱子太重了，我没＿搬。,sức lực,physical strength; effort
+hsk4_0565,强,qiáng,85,A,2,他的学习能力很强。,他的学习能力很＿。,mạnh; mạnh mẽ; giỏi,strong; powerful; better
+hsk4_0582,轻松,qīngsōng,85,A,2,考完试以后，我觉得很轻松。,考完试以后，我觉得很＿。,thoải mái; nhẹ nhàng; dễ dàng,relaxed; easy; lighthearted
+hsk4_0193,放松,fàngsōng,85,A,2,忙了一天，回家听听音乐放松一下吧。,忙了一天，回家听听音乐＿一下吧。,thư giãn; thả lỏng,to relax
+hsk4_0251,功夫,gōngfu,85,B,1,她为了学中文下了不少功夫。,她为了学中文下了不少＿。,công phu; công sức; thời gian rảnh,effort; skill; spare time; kung fu
+hsk4_0714,抬头,táitóu,85,B,1,他抬头看了看天空。,他＿看了看天空。,ngẩng đầu,to look up; to raise one's head
+hsk4_0409,举,jǔ,85,B,1,有问题的同学请先举手。,有问题的同学请先＿手。,giơ; nêu,to raise; to lift; to cite
+hsk4_0836,压,yā,85,B,1,别把重东西压在书上。,别把重东西＿在书上。,đè; ép; ấn,to press; to weigh down; to hold down
+hsk4_0221,感,gǎn,85,B,2,爸爸在家让我觉得很有安全感。,爸爸在家让我觉得很有安全＿。,cảm giác (hậu tố); tinh thần,feeling; sense (suffix)
+hsk4_0844,养成,yǎngchéng,85,B,2,我们要养成早睡早起的好习惯。,我们要＿早睡早起的好习惯。,hình thành (thói quen); nuôi dưỡng,to cultivate; to form (a habit); to develop
+hsk4_0356,加强,jiāqiáng,85,B,2,两个公司决定加强合作。,两个公司决定＿合作。,tăng cường; củng cố,to strengthen; to enhance; to reinforce
+hsk4_0289,好处,hǎochù,85,C,1,早睡早起对身体有很多好处。,早睡早起对身体有很多＿。,lợi ích; điểm tốt,benefit; advantage; good point
+hsk4_0297,坏处,huàichù,85,C,1,每天熬夜对身体健康有很多坏处。,每天熬夜对身体健康有很多＿。,tác hại; điểm xấu; bất lợi,harm; disadvantage; drawback
+hsk4_0451,懒,lǎn,85,C,1,小猫很懒，整天都在睡觉。,小猫很＿，整天都在睡觉。,lười; lười biếng,lazy
+hsk4_0457,老是,lǎoshì,85,C,2,他最近很忙，老是忘记回消息。,他最近很忙，＿忘记回消息。,luôn luôn; cứ hay (thường mang nghĩa phàn nàn),always; constantly
+hsk4_0539,偶尔,ǒu'ěr,85,C,2,我平时很忙，偶尔去爬山。,我平时很忙，＿去爬山。,thỉnh thoảng; đôi khi,occasionally; once in a while
+hsk4_0761,往往,wǎngwǎng,85,C,2,周末这里往往很多人。,周末这里＿很多人。,thường thường; thường hay,often; frequently; usually
+hsk4_0144,大自然,dàzìrán,86,A,1,我们应该保护大自然。,我们应该保护＿。,thiên nhiên,nature
+hsk4_0977,自然,zìrán,86,A,1,我们要保护自然环境。,我们要保护＿环境。,tự nhiên,nature; natural; naturally
+hsk4_0626,森林,sēnlín,86,A,1,周末我们打算去森林公园爬山。,周末我们打算去＿公园爬山。,rừng; rừng rậm,forest
+hsk4_0690,树林,shùlín,86,A,1,小鸟在树林里高兴地唱歌。,小鸟在＿里高兴地唱歌。,rừng cây; cánh rừng,woods; grove; forest
+hsk4_0425,棵,kē,86,A,2,我家门口有一棵大树。,我家门口有一＿大树。,cây (lượng từ cho thực vật),measure word for trees and plants
+hsk4_0951,植物,zhíwù,86,A,2,爸爸在阳台上种了很多植物。,爸爸在阳台上种了很多＿。,thực vật,plant
+hsk4_0861,叶子,yèzi,86,A,2,秋天到了，树上的叶子都变黄了。,秋天到了，树上的＿都变黄了。,lá cây,leaf; leaves
+hsk4_0954,种,zhòng,86,B,1,奶奶在院子里种了菜和花。,奶奶在院子里＿了菜和花。,trồng,to plant; to grow
+hsk4_0798,鲜花,xiānhuā,86,B,1,他送给妈妈一束鲜花。,他送给妈妈一束＿。,hoa tươi,fresh flowers
+hsk4_0015,保护,bǎohù,86,B,1,我们应该保护环境。,我们应该＿环境。,bảo vệ,to protect; protection
+hsk4_0638,身,shēn,86,B,1,打完篮球，他累得一身汗。,打完篮球，他累得一＿汗。,thân; người; bộ (lượng từ),body; suit or set (measure word)
+hsk4_0307,活,huó,86,B,2,这家店只卖活鱼，非常新鲜。,这家店只卖＿鱼，非常新鲜。,sống; linh hoạt; công việc,to live; alive; lively; work
+hsk4_0644,生命,shēngmìng,86,B,2,每个人都应该珍惜自己的生命。,每个人都应该珍惜自己的＿。,sinh mệnh; sự sống; mạng sống,life
+hsk4_0700,死,sǐ,86,B,2,我忘了浇水，阳台上的花快死了。,我忘了浇水，阳台上的花快＿了。,chết; cực kỳ (bổ ngữ mức độ),to die; dead; extremely (complement)
+hsk4_0489,落,luò,86,C,1,秋天到了，树叶慢慢落了下来。,秋天到了，树叶慢慢＿了下来。,rơi; hạ xuống; lặn,to fall; to drop; to set (sun)
+hsk4_0265,光,guāng,86,C,1,她把盘子里的菜都吃光了。,她把盘子里的菜都吃＿了。,ánh sáng; chỉ; hết sạch,light; only; used up
+hsk4_0463,亮,liàng,86,C,1,天已经亮了，快起床吧。,天已经＿了，快起床吧。,sáng; chiếu sáng,bright; light; to shine
+hsk4_0832,吸引,xīyǐn,86,C,2,这个精彩的故事吸引了很多读者。,这个精彩的故事＿了很多读者。,thu hút; hấp dẫn,to attract; to draw
+hsk4_0632,少见,shǎojiàn,86,C,2,这种天气在这个季节非常少见。,这种天气在这个季节非常＿。,hiếm thấy; ít gặp,rare; uncommon
+hsk4_0178,多数,duōshù,86,C,2,多数同学都同意这个决定。,＿同学都同意这个决定。,đa số; phần lớn,majority; most
+hsk4_0328,江,jiāng,87,A,1,傍晚很多人喜欢去江边散步。,傍晚很多人喜欢去＿边散步。,sông lớn,river (large river)
+hsk4_0479,流,liú,87,A,1,他跑了很久，脸上流了不少汗。,他跑了很久，脸上＿了不少汗。,chảy,to flow
+hsk4_0639,深,shēn,87,A,1,这条河的水很深，不能游泳。,这条河的水很＿，不能游泳。,sâu; đậm (màu sắc),deep; dark (color)
+hsk4_0283,海洋,hǎiyáng,87,A,1,我们要一起保护海洋环境。,我们要一起保护＿环境。,đại dương; biển cả,ocean
+hsk4_0159,地球,dìqiú,87,A,2,我们应该一起保护地球环境。,我们应该一起保护＿环境。,Trái Đất,the Earth
+hsk4_0596,全球,quánqiú,87,A,2,这家公司的产品卖到全球。,这家公司的产品卖到＿。,toàn cầu; khắp thế giới,global; worldwide
+hsk4_0438,空气,kōngqì,87,A,2,雨后公园里的空气特别新鲜。,雨后公园里的＿特别新鲜。,không khí,air
+hsk4_0783,污染,wūrǎn,87,B,1,我们要减少空气污染。,我们要减少空气＿。,ô nhiễm,to pollute; pollution
+hsk4_0300,环保,huánbǎo,87,B,1,出门买东西带布袋既方便又环保。,出门买东西带布袋既方便又＿。,bảo vệ môi trường; thân thiện môi trường,environmental protection; eco-friendly
+hsk4_0707,塑料,sùliào,87,B,1,我们应该少用塑料袋。,我们应该少用＿袋。,nhựa; chất dẻo,plastic
+hsk4_0609,扔,rēng,87,B,1,请把垃圾扔进垃圾桶里。,请把垃圾＿进垃圾桶里。,ném; vứt,to throw; to toss; to throw away
+hsk4_0733,桶,tǒng,87,B,2,请把纸扔进垃圾桶里。,请把纸扔进垃圾＿里。,thùng; xô,bucket; pail; barrel
+hsk4_0374,节约,jiéyuē,87,B,2,我们平时要注意节约用水。,我们平时要注意＿用水。,tiết kiệm,to save; to economize; frugal
+hsk4_0452,浪费,làngfèi,87,B,2,时间很宝贵，不要浪费时间。,时间很宝贵，不要＿时间。,lãng phí,to waste
+hsk4_0339,减少,jiǎnshǎo,87,C,1,认真检查可以减少错误。,认真检查可以＿错误。,giảm bớt; cắt giảm,to reduce; to decrease; to cut down
+hsk4_0330,降低,jiàngdī,87,C,1,公司决定降低产品价格。,公司决定＿产品价格。,giảm thấp; hạ xuống,to reduce; to lower; to cut down
+hsk4_0434,科学,kēxué,87,C,1,他从小就对科学很感兴趣。,他从小就对＿很感兴趣。,khoa học,science; scientific
+hsk4_0894,远离,yuǎnlí,87,C,2,我们应该尽量远离不健康的生活习惯。,我们应该尽量＿不健康的生活习惯。,tránh xa; rời xa,to stay away from; to be far from
+hsk4_0917,增加,zēngjiā,87,C,2,今年来这里旅游的人增加了。,今年来这里旅游的人＿了。,tăng lên; gia tăng,to increase; to add
+hsk4_0918,增长,zēngzhǎng,87,C,2,这家公司的收入增长很快。,这家公司的收入＿很快。,tăng trưởng; tăng lên,to grow; to increase
+hsk4_0309,火,huǒ,88,A,1,做饭的时候火不要开得太大。,做饭的时候＿不要开得太大。,lửa; nóng giận; nổi tiếng,fire; heat; anger; popular
+hsk4_0921,着火,zháohuǒ,88,A,1,厨房突然着火了，快叫人帮忙！,厨房突然＿了，快叫人帮忙！,bốc cháy,to catch fire
+hsk4_0841,烟,yān,88,A,1,公共场所禁止抽烟。,公共场所禁止抽＿。,thuốc lá; khói,smoke; cigarette; tobacco
+hsk4_0785,吸,xī,88,A,1,他深深吸了一口新鲜空气。,他深深＿了一口新鲜空气。,hút; hít,to inhale; to absorb; to suck
+hsk4_0771,危险,wēixiǎn,88,A,2,一个人在河边游泳很危险。,一个人在河边游泳很＿。,nguy hiểm,danger; dangerous
+hsk4_0399,禁止,jìnzhǐ,88,A,2,地铁站里禁止吸烟。,地铁站里＿吸烟。,cấm; nghiêm cấm,to prohibit; to forbid; to ban
+hsk4_0907,允许,yǔnxǔ,88,A,2,这里不允许抽烟。,这里不＿抽烟。,cho phép,to allow; to permit
+hsk4_0382,警察,jǐngchá,88,B,1,钱包丢了，我们去问问警察吧。,钱包丢了，我们去问问＿吧。,cảnh sát; công an,police; police officer
+hsk4_0745,停止,tíngzhǐ,88,B,1,比赛因为大雨停止了。,比赛因为大雨＿了。,ngừng; dừng lại,to stop; to cease; to halt
+hsk4_0401,及时,jíshí,88,B,1,他及时发现了这个问题。,他＿发现了这个问题。,kịp thời,timely; in time
+hsk4_0458,冷静,lěngjìng,88,B,1,发生问题时，我们先要冷静下来。,发生问题时，我们先要＿下来。,bình tĩnh,calm; cool-headed
+hsk4_0220,敢,gǎn,88,B,2,她不敢一个人在晚上出门。,她不＿一个人在晚上出门。,dám,to dare
+hsk4_0874,勇敢,yǒnggǎn,88,B,2,我们要勇敢面对生活中的困难。,我们要＿面对生活中的困难。,can đảm; dũng cảm,brave; courageous
+hsk4_0572,敲,qiāo,88,B,2,好像有人在敲门。,好像有人在＿门。,gõ; đập nhẹ,to knock; to tap; to strike
+hsk4_0568,千万,qiānwàn,88,C,1,明天考试，千万别迟到。,明天考试，＿别迟到。,nhất định; tuyệt đối (thường dùng với 别/不要),by all means; be sure to; definitely
+hsk4_0730,提醒,tíxǐng,88,C,1,谢谢你提醒我明天开会。,谢谢你＿我明天开会。,nhắc nhở,to remind; to alert
+hsk4_0205,否则,fǒuzé,88,C,1,你快一点儿，否则要迟到了。,你快一点儿，＿要迟到了。,nếu không thì; bằng không,otherwise; or else
+hsk4_0047,不得不,bùdébù,88,C,2,太晚了，我不得不回家了。,太晚了，我＿回家了。,đành phải; không thể không,have no choice but to; cannot help
+hsk4_0046,不便,búbiàn,88,C,2,他脚疼，走路不便。,他脚疼，走路＿。,bất tiện; không tiện,inconvenient; unsuitable
+hsk4_0019,保证,bǎozhèng,88,C,2,我保证明天一定准时到。,我＿明天一定准时到。,bảo đảm; cam kết,to guarantee; to promise; guarantee
+hsk4_0155,调查,diàochá,89,A,1,我们正在调查大家对这个产品的意见。,我们正在＿大家对这个产品的意见。,điều tra; khảo sát,to investigate; to survey; investigation
+hsk4_0580,情况,qíngkuàng,89,A,1,请你告诉我事情的具体情况。,请你告诉我事情的具体＿。,tình hình; tình huống,situation; condition; circumstances
+hsk4_0516,目前,mùqián,89,A,1,目前我还没有换工作的打算。,＿我还没有换工作的打算。,hiện tại; trước mắt,at present; currently; for now
+hsk4_0657,实际,shíjì,89,A,1,我们应该根据实际情况决定。,我们应该根据＿情况决定。,thực tế; hiện thực,actual; practical; reality
+hsk4_0660,实际上,shíjìshàng,89,A,2,这件事看起来很难，实际上很简单。,这件事看起来很难，＿很简单。,thực ra; trên thực tế,in fact; actually
+hsk4_0273,估计,gūjì,89,A,2,路上有点堵车，我估计会晚到。,路上有点堵车，我＿会晚到。,ước chừng; dự đoán; đoán,to estimate; to reckon; to guess
+hsk4_0370,结果,jiéguǒ,89,A,2,考试结果明天才会出来。,考试＿明天才会出来。,kết quả; cuối cùng thì,result; outcome; as a result
+hsk4_0613,人数,rénshù,89,B,1,今年报名参加活动的人数很多。,今年报名参加活动的＿很多。,số người; quân số,number of people; headcount
+hsk4_0615,人员,rényuán,89,B,1,遇到困难时，可以向现场工作人员求助。,遇到困难时，可以向现场工作＿求助。,nhân sự; nhân viên,personnel; staff
+hsk4_0635,少数,shǎoshù,89,B,1,只有少数人知道了这个秘密。,只有＿人知道了这个秘密。,thiểu số; số ít,minority; small number
+hsk4_0204,分为,fēnwéi,89,B,1,我们班分为三个小组。,我们班＿三个小组。,chia thành; phân thành,to be divided into
+hsk4_0049,部分,bùfen,89,B,2,大部分学生都已经来了。,大＿学生都已经来了。,bộ phận; một phần,part; portion; section
+hsk4_0589,其中,qízhōng,89,B,2,我买了三本书，其中一本是小说。,我买了三本书，＿一本是小说。,trong đó; trong số đó,among; in which; of which
+hsk4_0593,全,quán,89,B,2,全家人都去机场接他了。,＿家人都去机场接他了。,toàn bộ; tất cả; cả,all; whole; entire; complete
+hsk4_0594,全部,quánbù,89,C,1,今天的作业我全部做完了。,今天的作业我＿做完了。,toàn bộ; tất cả,all; entire; whole
+hsk4_0595,全都,quándōu,89,C,1,班里的同学全都到了。,班里的同学＿到了。,tất cả đều,all; without exception
+hsk4_0710,所有,suǒyǒu,89,C,1,所有人都同意这个计划。,＿人都同意这个计划。,tất cả; mọi,all; every
+hsk4_0366,基本上,jīběnshàng,89,C,2,这个计划我们已经基本上完成了。,这个计划我们已经＿完成了。,về cơ bản; hầu như,basically; on the whole
+hsk4_0557,普遍,pǔbiàn,89,C,2,用手机付款现在很普遍。,用手机付款现在很＿。,phổ biến; rộng rãi,widespread; universal; common
+hsk4_0833,许多,xǔduō,89,C,2,这几年这座城市发生了许多变化。,这几年这座城市发生了＿变化。,nhiều; rất nhiều,many; much; a lot of
+hsk4_0186,法律,fǎlǜ,90,A,1,每个公民都应该遵守法律。,每个公民都应该遵守＿。,pháp luật,law
+hsk4_0184,法,fǎ,90,A,1,这个箱子太重了，我一个人没法搬动。,这个箱子太重了，我一个人没＿搬动。,pháp luật; cách,law; method; way
+hsk4_0490,律师,lǜshī,90,A,1,遇到合同问题最好先问问律师。,遇到合同问题最好先问问＿。,luật sư,lawyer
+hsk4_0252,公共,gōnggòng,90,A,1,在公共场所请大家小声说话。,在＿场所请大家小声说话。,công cộng,public
+hsk4_0272,规定,guīdìng,90,A,2,学校规定学生不能在教室吃东西。,学校＿学生不能在教室吃东西。,quy định,regulation; rule; to stipulate
+hsk4_0270,管理,guǎnlǐ,90,A,2,学会管理时间对学生很重要。,学会＿时间对学生很重要。,quản lý,to manage; management
+hsk4_0263,管,guǎn,90,A,2,爸爸妈妈对我的学习管得很严。,爸爸妈妈对我的学习＿得很严。,quản lý; quan tâm; ống,to manage; to control; to care about; pipe
+hsk4_0126,单位,dānwèi,90,B,1,他在一家很大的单位工作。,他在一家很大的＿工作。,đơn vị; cơ quan,workplace; unit; organization
+hsk4_0198,费,fèi,90,B,1,这样做太费时间了，我们换个办法吧。,这样做太＿时间了，我们换个办法吧。,phí; chi phí; tốn,"fee; cost; to spend or waste (time, effort)"
+hsk4_0199,费用,fèiyong,90,B,1,这次旅行的交通费用不算高。,这次旅行的交通＿不算高。,chi phí,expense; cost; fee
+hsk4_0677,收费,shōufèi,90,B,1,这个停车场晚上不收费。,这个停车场晚上不＿。,thu phí; tính phí,to charge a fee
+hsk4_0506,免费,miǎnfèi,90,B,2,这家博物馆今天免费开放。,这家博物馆今天＿开放。,miễn phí,free of charge; complimentary
+hsk4_0413,拒绝,jùjué,90,B,2,他礼貌地拒绝了我的邀请。,他礼貌地＿了我的邀请。,từ chối,to refuse; to decline; to reject
+hsk4_0373,接受,jiēshòu,90,B,2,她很高兴地接受了我们的建议。,她很高兴地＿了我们的建议。,tiếp nhận; chấp nhận; tiếp thu,to accept; to receive
+hsk4_0188,反对,fǎnduì,90,C,1,大家都不反对你的建议。,大家都不＿你的建议。,phản đối,to oppose; to be against
+hsk4_0938,支持,zhīchí,90,C,1,家人一直很支持我的决定。,家人一直很＿我的决定。,ủng hộ,to support; support
+hsk4_0986,尊重,zūnzhòng,90,C,1,我们应该尊重别人的意见。,我们应该＿别人的意见。,tôn trọng,to respect; respect
+hsk4_0419,看法,kànfǎ,90,C,2,你对这个计划有什么看法？,你对这个计划有什么＿？,quan điểm; cách nhìn,view; opinion; perspective
+hsk4_0172,对于,duìyú,90,C,2,对于这件事，大家都有不同的看法。,＿这件事，大家都有不同的看法。,đối với,with regard to; regarding; for
+hsk4_0056,不满,bùmǎn,90,C,2,他对这次比赛的结果很不满。,他对这次比赛的结果很＿。,không hài lòng; bất mãn,dissatisfied; discontented
+hsk4_0810,小组,xiǎozǔ,91,A,1,老师把我们分成了四个学习小组。,老师把我们分成了四个学习＿。,nhóm; tổ,group; team; subcommittee
+hsk4_0983,组,zǔ,91,A,1,我们班分成四个组讨论。,我们班分成四个＿讨论。,nhóm,group; team; set
+hsk4_0614,任务,rènwu,91,A,1,我们已经按时完成了今天的任务。,我们已经按时完成了今天的＿。,nhiệm vụ,task; mission; assignment
+hsk4_0006,安排,ānpái,91,A,1,明天的活动已经安排好了。,明天的活动已经＿好了。,sắp xếp; bố trí,to arrange; to plan; arrangement
+hsk4_0377,计划,jìhuà,91,A,2,你暑假有什么旅行计划？,你暑假有什么旅行＿？,kế hoạch; lên kế hoạch,plan; to plan
+hsk4_0512,目标,mùbiāo,91,A,2,他终于实现了自己的目标。,他终于实现了自己的＿。,mục tiêu,goal; target; objective
+hsk4_0513,目的,mùdì,91,A,2,你学中文的目的是什么？,你学中文的＿是什么？,mục đích,purpose; aim; goal
+hsk4_0726,提出,tíchū,91,B,1,他在会上提出了好意见。,他在会上＿了好意见。,đề xuất; nêu ra,to put forward; to propose; to raise
+hsk4_0342,建议,jiànyì,91,B,1,谢谢你给我提出的建议。,谢谢你给我提出的＿。,đề nghị; gợi ý; lời khuyên,to suggest; to advise; suggestion; advice
+hsk4_0627,商量,shāngliang,91,B,1,这件事我需要和家人商量一下。,这件事我需要和家人＿一下。,bàn bạc; thương lượng,to discuss; to consult
+hsk4_0720,讨论,tǎolùn,91,B,1,大家正在讨论下周的计划。,大家正在＿下周的计划。,thảo luận; bàn bạc,to discuss; discussion
+hsk4_0716,谈,tán,91,B,2,经理想和你谈一下工作。,经理想和你＿一下工作。,nói chuyện; bàn bạc,to talk; to chat; to discuss
+hsk4_0738,提到,tídào,91,B,2,老师刚才提到了那本书。,老师刚才＿了那本书。,nhắc đến; đề cập,to mention; to refer to
+hsk4_0723,提,tí,91,B,2,她手里提着一个大包。,她手里＿着一个大包。,xách; nhắc; nêu ra,to carry (by hand); to mention; to raise (a point)
+hsk4_0863,意见,yìjiàn,91,C,1,如果你有什么意见，可以直接提出来。,如果你有什么＿，可以直接提出来。,ý kiến; góp ý,opinion; suggestion; view
+hsk4_0793,想法,xiǎngfǎ,91,C,1,我觉得你的想法很好。,我觉得你的＿很好。,ý nghĩ; ý tưởng,idea; thought; opinion
+hsk4_0421,考虑,kǎolǜ,91,C,1,我需要时间再考虑一下。,我需要时间再＿一下。,cân nhắc; suy nghĩ,to consider; to think over
+hsk4_0974,主意,zhǔyi,91,C,2,去爬山真是个好主意！,去爬山真是个好＿！,ý kiến; ý tưởng,idea; plan
+hsk4_0378,积极,jījí,91,C,2,他每天都积极参加体育锻炼。,他每天都＿参加体育锻炼。,tích cực; năng nổ,active; positive; proactive
+hsk4_0257,共同,gòngtóng,91,C,2,经过大家的共同努力，我们成功了。,经过大家的＿努力，我们成功了。,chung; cùng nhau,common; joint; together
+hsk4_0560,普通,pǔtōng,92,A,1,我只是一个普通的学生。,我只是一个＿的学生。,bình thường; phổ thông,ordinary; common; average
+hsk4_0637,社会,shèhuì,92,A,1,毕业后他很快适应了社会生活。,毕业后他很快适应了＿生活。,xã hội,society
+hsk4_0510,民族,mínzú,92,A,1,中国有很多不同的民族。,中国有很多不同的＿。,dân tộc,ethnic group; nationality; nation
+hsk4_0242,各地,gèdì,92,A,1,春节能吃到各地的特色小吃。,春节能吃到＿的特色小吃。,khắp nơi; các nơi,various places; everywhere
+hsk4_0240,各,gè,92,A,2,各国的学生都在这里学习中文。,＿国的学生都在这里学习中文。,mỗi; các,each; every; various
+hsk4_0243,各个,gègè,92,A,2,公司各个部门都在忙着开会。,公司＿部门都在忙着开会。,từng cái; từng; mọi,each; every; individual
+hsk4_0248,各种,gèzhǒng,92,A,2,超市里卖着各种各样的水果。,超市里卖着＿各样的水果。,các loại; nhiều loại,all kinds of; various
+hsk4_0179,多样,duōyàng,92,B,1,这里的食物种类很多样。,这里的食物种类很＿。,đa dạng,diverse; varied
+hsk4_0201,丰富,fēngfù,92,B,1,这本书的内容非常丰富。,这本书的内容非常＿。,phong phú; dồi dào,rich; abundant; to enrich
+hsk4_0661,食品,shípǐn,92,B,1,买食品时要注意看生产日期。,买＿时要注意看生产日期。,thực phẩm,food; foodstuff
+hsk4_0666,食堂,shítáng,92,B,1,中午我们一起去学校食堂吃饭吧。,中午我们一起去学校＿吃饭吧。,nhà ăn; căng tin,cafeteria; canteen; dining hall
+hsk4_0669,食物,shíwù,92,B,2,冰箱里的食物已经不多了。,冰箱里的＿已经不多了。,thức ăn; đồ ăn,food
+hsk4_0727,提供,tígōng,92,B,2,这家酒店提供免费早餐。,这家酒店＿免费早餐。,cung cấp,to provide; to supply; to offer
+hsk4_0601,缺,quē,92,B,2,我们公司现在很缺有经验的人。,我们公司现在很＿有经验的人。,thiếu; khiếm khuyết,to lack; to be short of
+hsk4_0603,缺少,quēshǎo,92,C,1,这个计划还缺少一些重要的资料。,这个计划还＿一些重要的资料。,thiếu; thiếu hụt,to lack; to be short of
+hsk4_0656,适合,shìhé,92,C,1,这双运动鞋非常适合跑步。,这双运动鞋非常＿跑步。,phù hợp; thích hợp,to suit; to fit; suitable
+hsk4_0670,适应,shìyìng,92,C,1,他很快就适应了新城市的生活。,他很快就＿了新城市的生活。,thích nghi; quen với,to adapt to; to get used to
+hsk4_0575,起到,qǐdào,92,C,2,每天运动对健康起到很大作用。,每天运动对健康＿很大作用。,phát huy (tác dụng); đóng (vai trò),to play (a role); to have (an effect)
+hsk4_0642,省,shěng,92,C,2,这个省的风景特别美。,这个＿的风景特别美。,tỉnh; tiết kiệm,province; to save; to economize
+hsk4_0891,有着,yǒuzhe,92,C,2,这座古城有着很长的历史。,这座古城＿很长的历史。,có; sở hữu,to have; to possess
+hsk4_0618,日期,rìqī,93,A,1,请确认一下机票上的出发日期。,请确认一下机票上的出发＿。,ngày tháng; ngày,date
+hsk4_0902,月份,yuèfèn,93,A,1,你最喜欢哪个月份？,你最喜欢哪个＿？,tháng,month
+hsk4_0533,年底,niándǐ,93,A,1,我们打算年底去日本旅游。,我们打算＿去日本旅游。,cuối năm,end of the year
+hsk4_0511,末,mò,93,A,1,这个月末我要去北京出差。,这个月＿我要去北京出差。,"cuối (tháng, tuần, kỳ); kết thúc",end; tip; last
+hsk4_0619,日子,rìzi,93,A,2,离春节的日子越来越近了。,离春节的＿越来越近了。,ngày tháng; cuộc sống hằng ngày,day; date; days of one's life
+hsk4_0617,日记,rìjì,93,A,2,她习惯每天晚上睡前写日记。,她习惯每天晚上睡前写＿。,nhật ký,diary; journal
+hsk4_0736,童年,tóngnián,93,A,2,我在这里度过了快乐的童年。,我在这里度过了快乐的＿。,tuổi thơ,childhood
+hsk4_0304,回忆,huíyì,93,B,1,这里有我很多美好的回忆。,这里有我很多美好的＿。,hồi tưởng; nhớ lại; kỷ niệm,to recall; to recollect; memory
+hsk4_0658,世纪,shìjì,93,B,1,互联网改变了二十一世纪的生活。,互联网改变了二十一＿的生活。,thế kỷ,century
+hsk4_0975,自,zì,93,B,1,自那以后，他每天都去跑步。,＿那以后，他每天都去跑步。,từ; tự,from; since; self
+hsk4_0125,当时,dāngshí,93,B,1,当时太忙了，我忘了给你打电话。,＿太忙了，我忘了给你打电话。,lúc đó; khi ấy,at that time; then
+hsk4_0566,前后,qiánhòu,93,B,2,这栋楼的前后都有树。,这栋楼的＿都有树。,trước sau; khoảng,front and back; around (a time); from start to finish
+hsk4_0948,之前,zhīqián,93,B,2,吃饭之前要记得洗手。,吃饭＿要记得洗手。,trước đó; trước khi,before; previously
+hsk4_0943,之后,zhīhòu,93,B,2,下课之后我们一起去喝茶。,下课＿我们一起去喝茶。,sau đó; sau khi,after; afterwards
+hsk4_0944,之间,zhījiān,93,C,1,朋友之间应该互相帮助。,朋友＿应该互相帮助。,giữa,between; among
+hsk4_0953,之中,zhīzhōng,93,C,1,他在人群之中一眼就看见了妈妈。,他在人群＿一眼就看见了妈妈。,trong; ở trong; trong đó,in; among; in the middle of
+hsk4_0526,内,nèi,93,C,1,请在三天内回复我。,请在三天＿回复我。,bên trong; trong vòng,inside; within
+hsk4_0865,以内,yǐnèi,93,C,2,请在三天以内把这本书还给我。,请在三天＿把这本书还给我。,trong vòng; trong phạm vi,within; inside of; less than
+hsk4_0862,已,yǐ,93,C,2,现在已过十点，大家早点休息吧。,现在＿过十点，大家早点休息吧。,đã,already
+hsk4_0563,期,qī,93,C,2,这一期中文课下周开始。,这一＿中文课下周开始。,kỳ; đợt; khóa (lượng từ),period; term; issue; session (measure word)
+hsk4_0522,男士,nánshì,94,A,1,那位男士是我们的新经理。,那位＿是我们的新经理。,quý ông; nam giới,gentleman; man
+hsk4_0525,男性,nánxìng,94,A,1,这个活动欢迎男性朋友参加。,这个活动欢迎＿朋友参加。,nam giới; đàn ông,male; man
+hsk4_0538,女性,nǚxìng,94,A,1,这家公司有很多女性员工。,这家公司有很多＿员工。,nữ giới; phụ nữ,female; woman
+hsk4_0817,性别,xìngbié,94,A,1,请在这张表上填写您的姓名和性别。,请在这张表上填写您的姓名和＿。,giới tính,gender; sex
+hsk4_0820,性格,xìnggé,94,A,2,我的新朋友性格非常开朗。,我的新朋友＿非常开朗。,tính cách,personality; character; temperament
+hsk4_0282,害羞,hàixiū,94,A,2,小女孩见到陌生人有点儿害羞。,小女孩见到陌生人有点儿＿。,ngại ngùng; xấu hổ,shy; bashful
+hsk4_0554,脾气,píqi,94,A,2,我爸爸的脾气非常好。,我爸爸的＿非常好。,tính khí; tính nóng nảy,temper; disposition
+hsk4_0519,耐心,nàixīn,94,B,1,老师非常有耐心。,老师非常有＿。,kiên nhẫn; sự kiên nhẫn,patient; patience
+hsk4_0713,态度,tàidù,94,B,1,她的工作态度非常认真。,她的工作＿非常认真。,thái độ,attitude; manner
+hsk4_0881,友好,yǒuhǎo,94,B,1,这座城市的人民对游客非常友好。,这座城市的人民对游客非常＿。,thân thiện; hữu hảo,friendly; amicable
+hsk4_0884,友情,yǒuqíng,94,B,1,真正的友情不会因为距离而改变。,真正的＿不会因为距离而改变。,tình bạn,friendship
+hsk4_0889,友谊,yǒuyì,94,B,2,我们要珍惜彼此之间宝贵的友谊。,我们要珍惜彼此之间宝贵的＿。,tình hữu nghị; tình bạn,friendship
+hsk4_0686,熟,shú,94,B,2,我和他认识很多年了，已经很熟了。,我和他认识很多年了，已经很＿了。,chín; quen; thân quen,cooked; ripe; familiar
+hsk4_0698,熟悉,shúxī,94,B,2,我对这个城市还不太熟悉。,我对这个城市还不太＿。,quen thuộc; hiểu rõ,familiar with; to know well
+hsk4_0317,互相,hùxiāng,94,C,1,好朋友应该互相帮助。,好朋友应该＿帮助。,lẫn nhau; qua lại,each other; mutually
+hsk4_0795,相互,xiānghù,94,C,1,同学之间应该相互帮助。,同学之间应该＿帮助。,lẫn nhau,mutually; each other
+hsk4_0170,对方,duìfāng,94,C,1,我们已经把合同发给对方了。,我们已经把合同发给＿了。,đối phương; bên kia,the other party; the other side
+hsk4_0824,心情,xīnqíng,94,C,2,今天考试考得不错，我心情特别好。,今天考试考得不错，我＿特别好。,tâm trạng,mood; state of mind
+hsk4_0528,内心,nèixīn,94,C,2,他虽然没说，但内心很高兴。,他虽然没说，但＿很高兴。,nội tâm; tận đáy lòng,innermost being; heart
+hsk4_0230,感情,gǎnqíng,94,C,2,他们俩认识很多年了，感情很好。,他们俩认识很多年了，＿很好。,tình cảm; cảm xúc,feeling; emotion; affection; relationship
+hsk4_0187,烦,fán,95,A,1,最近事情太多，我觉得有点儿烦。,最近事情太多，我觉得有点儿＿。,phiền; bực bội; làm phiền,annoyed; vexed; to bother
+hsk4_0195,烦恼,fánnǎo,95,A,1,睡觉前不要想太多烦恼的事。,睡觉前不要想太多＿的事。,phiền não; muộn phiền,worried; troubled; worry
+hsk4_0721,讨厌,tǎoyàn,95,A,1,我最讨厌下雨天出门。,我最＿下雨天出门。,ghét; đáng ghét,to dislike; to hate; annoying
+hsk4_0562,气,qì,95,A,1,别生气了，先喝口水吧。,别生＿了，先喝口水吧。,khí; hơi; tức giận,air; gas; breath; anger; to get angry
+hsk4_0781,无聊,wúliáo,95,A,2,一个人在家觉得很无聊。,一个人在家觉得很＿。,chán; nhàm chán,bored; boring
+hsk4_0630,伤心,shāngxīn,95,A,2,听到这个消息，她非常伤心。,听到这个消息，她非常＿。,buồn; đau lòng,sad; heartbroken
+hsk4_0668,失望,shīwàng,95,A,2,听到这个结果，大家都很失望。,听到这个结果，大家都很＿。,thất vọng,disappointed; to lose hope
+hsk4_0296,后悔,hòuhuǐ,95,B,1,我一点儿也不后悔参加这次比赛。,我一点儿也不＿参加这次比赛。,hối hận,to regret
+hsk4_0281,故意,gùyì,95,B,1,别生气，他不是故意迟到的。,别生气，他不是＿迟到的。,cố tình; cố ý,deliberately; on purpose
+hsk4_0780,误会,wùhuì,95,B,1,对不起，我刚才误会你了。,对不起，我刚才＿你了。,hiểu lầm,to misunderstand; misunderstanding
+hsk4_0133,道歉,dàoqiàn,95,B,1,我迟到了，已经向老师道歉了。,我迟到了，已经向老师＿了。,xin lỗi,to apologize
+hsk4_0895,原谅,yuánliàng,95,B,2,我不是故意的，请你原谅我吧。,我不是故意的，请你＿我吧。,tha thứ,to forgive; to pardon
+hsk4_0079,诚实,chéngshí,95,B,2,他是一个非常诚实的人。,他是一个非常＿的人。,thành thật; trung thực,honest
+hsk4_0298,怀疑,huáiyí,95,B,2,我有点儿怀疑他说的话是不是真的。,我有点儿＿他说的话是不是真的。,nghi ngờ; hoài nghi,to doubt; to suspect
+hsk4_0405,就是,jiùshì,95,C,1,我想找的人就是你。,我想找的人＿你。,chính là,precisely; exactly; just
+hsk4_0521,难道,nándào,95,C,1,难道你忘了吗？,＿你忘了吗？,chẳng lẽ; há chẳng phải,could it be that; don't tell me
+hsk4_0404,究竟,jiūjìng,95,C,1,这件事究竟是怎么回事？,这件事＿是怎么回事？,rốt cuộc,after all; actually; in the end
+hsk4_0428,肯定,kěndìng,95,C,2,明天天气很好，他肯定会来。,明天天气很好，他＿会来。,chắc chắn; khẳng định,definitely; certain; to affirm
+hsk4_0604,确实,quèshí,95,C,2,今天的考试确实比上次难多了。,今天的考试＿比上次难多了。,quả thật; đúng là; thực sự,indeed; really; truly
+hsk4_0532,嗯,ǹg,95,C,2,嗯，我知道了。,＿，我知道了。,ừ; ờ (thán từ biểu thị đồng ý),mm-hmm; yeah; okay (interjection)
+hsk4_0897,院长,yuànzhǎng,96,A,1,今天上午院长在会议室发表了讲话。,今天上午＿在会议室发表了讲话。,viện trưởng,dean; director (of a hospital or institute)
+hsk4_0014,抱,bào,96,A,1,他高兴地抱了一下朋友。,他高兴地＿了一下朋友。,bế; ôm,to hold in the arms; to hug
+hsk4_0003,爱心,àixīn,96,A,1,他是一个很有爱心的人。,他是一个很有＿的人。,lòng nhân ái; tình yêu thương,compassion; love; charity
+hsk4_0224,感动,gǎndòng,96,A,1,这个故事让我非常感动。,这个故事让我非常＿。,cảm động; làm xúc động,moved; touched; to move emotionally
+hsk4_0231,感人,gǎnrén,96,A,2,昨晚看的那部电影非常感人。,昨晚看的那部电影非常＿。,cảm động; lay động lòng người,touching; moving
+hsk4_0233,感受,gǎnshòu,96,A,2,旅行后，请说说你的感受。,旅行后，请说说你的＿。,cảm nhận; trải nghiệm,to feel; to experience; feeling
+hsk4_0228,感觉,gǎnjué,96,A,2,休息以后，我感觉舒服多了。,休息以后，我＿舒服多了。,cảm thấy; cảm giác,feeling; sense; to feel
+hsk4_0819,幸福,xìngfú,96,B,1,他们一家人过着幸福的生活。,他们一家人过着＿的生活。,hạnh phúc,happy; happiness; blessed
+hsk4_0612,人生,rénshēng,96,B,1,每个人都应该有自己的人生目标。,每个人都应该有自己的＿目标。,cuộc đời; nhân sinh,life; human life
+hsk4_0872,一生,yìshēng,96,B,1,这是一次让我一生难忘的旅行。,这是一次让我＿难忘的旅行。,cả đời; suốt đời,all one's life; a lifetime
+hsk4_0191,放弃,fàngqì,96,B,1,遇到困难的时候，千万不要放弃。,遇到困难的时候，千万不要＿。,từ bỏ,to give up; to abandon
+hsk4_0664,失去,shīqù,96,B,2,虽然输了比赛，但他没有失去信心。,虽然输了比赛，但他没有＿信心。,mất đi; đánh mất,to lose
+hsk4_0800,羡慕,xiànmù,96,B,2,我很羡慕他会说三种语言。,我很＿他会说三种语言。,ngưỡng mộ; ghen tị,to envy; to admire
+hsk4_0826,信心,xìnxīn,96,B,2,只要认真准备，我就有信心通过考试。,只要认真准备，我就有＿通过考试。,niềm tin; sự tự tin,confidence; faith
+hsk4_0980,自信,zìxìn,96,C,1,她在台上说话非常自信。,她在台上说话非常＿。,tự tin,confident; self-confidence
+hsk4_0024,笨,bèn,96,C,1,他不笨，只是学得慢一点儿。,他不＿，只是学得慢一点儿。,ngốc; chậm hiểu; vụng,stupid; clumsy; dull
+hsk4_0505,面对,miànduì,96,C,1,我们必须面对这个问题。,我们必须＿这个问题。,đối mặt; đối diện,to face; to confront
+hsk4_0445,困难,kùnnan,96,C,2,遇到困难的时候别轻易放弃。,遇到＿的时候别轻易放弃。,khó khăn,difficulty; difficult
+hsk4_0290,好好,hǎohǎo,96,C,2,周末在家应该好好休息一下。,周末在家应该＿休息一下。,đàng hoàng; tử tế; cho tốt,properly; well; thoroughly
+hsk4_0433,可惜,kěxī,96,C,2,这么好看的电影没看到，真可惜。,这么好看的电影没看到，真＿。,đáng tiếc,what a pity; regrettable
+hsk4_0734,通,tōng,97,A,1,他的电话一直打不通。,他的电话一直打不＿。,thông; qua; nối máy,to go through; to connect; to be open
+hsk4_0860,也许,yěxǔ,97,A,1,也许他路上堵车了，再等等吧。,＿他路上堵车了，再等等吧。,có lẽ; biết đâu,perhaps; maybe
+hsk4_0437,恐怕,kǒngpà,97,A,1,现在已经九点了，恐怕来不及了。,现在已经九点了，＿来不及了。,e rằng,I am afraid that; probably
+hsk4_0855,要是,yàoshi,97,A,1,要是明天不下雨，我们就去爬山。,＿明天不下雨，我们就去爬山。,nếu như; nếu,if; in case
+hsk4_0400,既然,jìrán,97,A,2,既然你不想去，那我们就不去了。,＿你不想去，那我们就不去了。,đã vậy thì; đã… thì…,since; now that; as
+hsk4_0390,尽管,jǐnguǎn,97,A,2,尽管下着雨，他还是准时来了。,＿下着雨，他还是准时来了。,mặc dù; cứ tự nhiên,although; even though; feel free to
+hsk4_0402,即使,jíshǐ,97,A,2,即使明天会下雨，我也要去。,＿明天会下雨，我也要去。,cho dù; dù cho,even if; even though
+hsk4_0051,不管,bùguǎn,97,B,1,不管多忙，他每天都会看书。,＿多忙，他每天都会看书。,bất kể; dù cho,no matter; regardless of
+hsk4_0055,不论,búlùn,97,B,1,不论结果怎样，我们都要试试。,＿结果怎样，我们都要试试。,bất luận; bất kể,no matter; regardless of
+hsk4_0782,无论,wúlùn,97,B,1,无论多忙，他每天都运动。,＿多忙，他每天都运动。,bất luận; dù,no matter; regardless of
+hsk4_0611,任何,rènhé,97,B,1,如果你有任何问题，随时可以问我。,如果你有＿问题，随时可以问我。,bất kỳ; bất cứ,any; whichever
+hsk4_0777,无,wú,97,B,2,教室里安静得无人说话。,教室里安静得＿人说话。,không có; vô,without; not to have; no
+hsk4_0779,无法,wúfǎ,97,B,2,因为下雨，我们无法出去玩。,因为下雨，我们＿出去玩。,không thể,unable to; cannot
+hsk4_0942,只好,zhǐhǎo,97,B,2,外面下大雨，我们只好待在家里。,外面下大雨，我们＿待在家里。,đành phải,to have no choice but to; can only
+hsk4_0045,不必,búbì,97,C,1,你不必担心，我会准时到的。,你＿担心，我会准时到的。,không cần; không nhất thiết,no need to; need not
+hsk4_0053,不过,búguò,97,C,1,这件衣服很好看，不过有点儿贵。,这件衣服很好看，＿有点儿贵。,nhưng; tuy nhiên; chỉ có điều,but; however; only
+hsk4_0600,却,què,97,C,1,他很想去，却没有时间。,他很想去，＿没有时间。,nhưng lại; thế mà lại,however; yet; but
+hsk4_0606,然而,rán'ér,97,C,2,他很努力，然而结果并不理想。,他很努力，＿结果并不理想。,tuy nhiên; nhưng mà,however; yet; but
+hsk4_0653,是否,shìfǒu,97,C,2,请告诉我你明天是否参加会议。,请告诉我你明天＿参加会议。,có hay không; liệu có,whether or not; if
+hsk4_0911,再说,zàishuō,97,C,2,这件事等明天再说吧。,这件事等明天＿吧。,nói thêm; để sau; vả lại,to say again; to put off until later; besides
+hsk4_0098,此,cǐ,98,A,1,此事很重要，请大家注意。,＿事很重要，请大家注意。,này; đây,this; here
+hsk4_0099,此次,cǐ cì,98,A,1,我们都很期待此次旅行。,我们都很期待＿旅行。,lần này,this time
+hsk4_0100,此外,cǐwài,98,A,1,这里环境很好，此外，交通也很方便。,这里环境很好，＿，交通也很方便。,ngoài ra,besides; in addition; moreover
+hsk4_0475,另外,lìngwài,98,A,1,我买了一件外套，另外还买了一条裤子。,我买了一件外套，＿还买了一条裤子。,ngoài ra; khác,in addition; besides; another
+hsk4_0470,另,lìng,98,A,2,这件事我们明天另找时间谈。,这件事我们明天＿找时间谈。,khác,another; other; separately
+hsk4_0200,份,fèn,98,A,2,我想点一份牛肉面和一杯茶。,我想点一＿牛肉面和一杯茶。,"(lượng từ) phần, suất, bản","measure word for portions, copies, jobs, gifts, etc."
+hsk4_0789,项,xiàng,98,A,2,我们完成了一项重要任务。,我们完成了一＿重要任务。,mục; hạng mục,"measure word for items, projects, or tasks"
+hsk4_0803,现有,xiànyǒu,98,B,1,我们要充分利用现有资源。,我们要充分利用＿资源。,hiện có; sẵn có,existing; currently available
+hsk4_0268,关键,guānjiàn,98,B,1,平时多练习是学好中文的关键。,平时多练习是学好中文的＿。,then chốt; mấu chốt,key; crucial; pivotal
+hsk4_0213,复杂,fùzá,98,B,1,这个问题比我想的复杂。,这个问题比我想的＿。,phức tạp,complicated; complex
+hsk4_0815,性,xìng,98,B,1,这件事成功的可能性很大。,这件事成功的可能＿很大。,tính chất; đặc tính (hậu tố),-ness; nature; quality (suffix)
+hsk4_0529,能否,néngfǒu,98,B,2,请问您明天能否来开会？,请问您明天＿来开会？,có thể hay không,whether or not (one can)
+hsk4_0530,能够,nénggòu,98,B,2,希望我能够通过这次考试。,希望我＿通过这次考试。,có thể; có khả năng,to be able to; can
+hsk4_0887,有效,yǒuxiào,98,B,2,这是目前最有效的解决办法。,这是目前最＿的解决办法。,hiệu quả; có hiệu lực,effective; valid
+hsk4_0797,详细,xiángxì,98,C,1,他详细说明了比赛规则。,他＿说明了比赛规则。,chi tiết,detailed; in detail
+hsk4_0027,便于,biànyú,98,C,1,放在这里便于大家使用。,放在这里＿大家使用。,tiện cho; thuận tiện cho,convenient for; easy to
+hsk4_0190,方面,fāngmiàn,98,C,1,她在学习中文方面进步很快。,她在学习中文＿进步很快。,phương diện; mặt,aspect; respect; side
+hsk4_0090,出差,chūchāi,98,C,2,爸爸下周要去上海出差。,爸爸下周要去上海＿。,đi công tác,to go on a business trip
+hsk4_0967,专门,zhuānmén,98,C,2,她专门买了一束花送给我。,她＿买了一束花送给我。,chuyên; chuyên biệt; riêng,specially; specifically; dedicated
+hsk4_0691,顺便,shùnbiàn,98,C,2,你去超市的时候，顺便买瓶牛奶吧。,你去超市的时候，＿买瓶牛奶吧。,tiện thể; nhân tiện,conveniently; in passing; by the way
+hsk4_0746,同样,tóngyàng,99,A,1,我们不要犯同样的错误。,我们不要犯＿的错误。,giống nhau; tương tự,the same; similar; similarly
+hsk4_0796,相同,xiāngtóng,99,A,1,我们俩有相同的爱好。,我们俩有＿的爱好。,giống nhau; tương đồng,the same; identical
+hsk4_0794,相反,xiāngfǎn,99,A,1,他们的意见完全相反。,他们的意见完全＿。,ngược lại; trái ngược,opposite; on the contrary
+hsk4_0792,相比,xiāngbǐ,99,A,1,相比去年，今年暖和多了。,＿去年，今年暖和多了。,so với,compared with; in comparison
+hsk4_0880,优点,yōudiǎn,99,A,2,每个人都有自己的优点和缺点。,每个人都有自己的＿和缺点。,ưu điểm; điểm mạnh,advantage; strength; merit
+hsk4_0602,缺点,quēdiǎn,99,A,2,每个人都有缺点，我们要学会改正。,每个人都有＿，我们要学会改正。,nhược điểm; khuyết điểm,shortcoming; weakness; defect
+hsk4_0722,特点,tèdiǎn,99,A,2,这个城市有自己的文化特点。,这个城市有自己的文化＿。,đặc điểm,characteristic; feature
+hsk4_0988,做法,zuòfǎ,99,B,1,我觉得你的做法很对。,我觉得你的＿很对。,cách làm,approach; method; way of doing things
+hsk4_0192,方式,fāngshì,99,B,1,请问这里支持哪种付款方式？,请问这里支持哪种付款＿？,phương thức; cách thức,way; manner; method
+hsk4_0571,巧,qiǎo,99,B,1,真巧，你也在这里吃饭！,真＿，你也在这里吃饭！,"khéo léo; trùng hợp, đúng lúc",skillful; clever; coincidental
+hsk4_0893,原来,yuánlái,99,B,1,原来是你啊，我刚才没认出来！,＿是你啊，我刚才没认出来！,hóa ra; ban đầu,originally; former; it turns out (that)
+hsk4_0058,不如,bùrú,99,B,2,天气这么好，我们不如去公园散步。,天气这么好，我们＿去公园散步。,không bằng; chi bằng,not as good as; might as well
+hsk4_0631,稍,shāo,99,B,2,请稍等一下，我马上就来。,请＿等一下，我马上就来。,hơi; một chút; chốc lát,a little; slightly; briefly
+hsk4_0636,稍微,shāowēi,99,B,2,这双鞋稍微有点儿小。,这双鞋＿有点儿小。,hơi; một chút,a little; slightly
+hsk4_0765,完全,wánquán,99,C,1,我完全同意你的看法。,我＿同意你的看法。,hoàn toàn,completely; totally; complete
+hsk4_0979,仔细,zǐxì,99,C,1,请仔细检查你的答案。,请＿检查你的答案。,cẩn thận; kỹ lưỡng,careful; attentive
+hsk4_0928,正好,zhènghǎo,99,C,1,你来得正好，我们正要吃饭。,你来得＿，我们正要吃饭。,vừa đúng; đúng lúc,just right; just in time; happen to
+hsk4_0932,正确,zhèngquè,99,C,2,请写出这个问题的正确答案。,请写出这个问题的＿答案。,đúng; chính xác,correct; right
+hsk4_0104,从中,cóngzhōng,99,C,2,这本书很好，我从中学到了很多。,这本书很好，我＿学到了很多。,từ trong đó,from it; therefrom; out of it
+hsk4_0672,实在,shízài,99,C,2,今天加班到现在，我实在太累了。,今天加班到现在，我＿太累了。,thật sự; quả thực; chân thật,really; indeed; honest
+hsk4_0247,各位,gèwèi,100,A,1,欢迎各位朋友来到我们的城市。,欢迎＿朋友来到我们的城市。,quý vị; các vị; mọi người,everyone; ladies and gentlemen
+hsk4_0030,表示,biǎoshì,100,A,1,大家都表示同意这个办法。,大家都＿同意这个办法。,biểu thị; bày tỏ; có nghĩa là,to express; to show; to indicate
+hsk4_0936,指,zhǐ,100,A,1,她指着地图告诉我车站的位置。,她＿着地图告诉我车站的位置。,chỉ; trỏ,to point (at); to indicate
+hsk4_0939,指出,zhǐchū,100,A,1,老师指出了我作文里的错误。,老师＿了我作文里的错误。,chỉ ra,to point out
+hsk4_0036,并且,bìngqiě,100,A,2,这家店的东西便宜并且好吃。,这家店的东西便宜＿好吃。,hơn nữa; và còn,and; moreover; besides
+hsk4_0034,并,bìng,100,A,2,这个问题其实并不难。,这个问题其实＿不难。,và; đồng thời; hoàn toàn (trước phủ định),and; moreover; (before negation) definitely not
+hsk4_0182,而,ér,100,A,2,这个办法简单而有效。,这个办法简单＿有效。,mà; còn; và,and; yet; while
+hsk4_0460,连,lián,100,B,1,今天太忙了，我连午饭都没吃。,今天太忙了，我＿午饭都没吃。,kể cả; ngay cả; nối liền,even; to connect; continuously
+hsk4_0647,甚至,shènzhì,100,B,1,他太忙了，甚至没时间吃午饭。,他太忙了，＿没时间吃午饭。,thậm chí,even; so much so that
+hsk4_0883,尤其,yóuqí,100,B,1,我喜欢运动，尤其是游泳和跑步。,我喜欢运动，＿是游泳和跑步。,đặc biệt; nhất là,especially; particularly
+hsk4_0244,更加,gèngjiā,100,B,1,有了地铁，出行变得更加方便了。,有了地铁，出行变得＿方便了。,càng; càng thêm; hơn nữa,even more; all the more
+hsk4_0652,十分,shífēn,100,B,2,十分感谢你这段时间的帮助。,＿感谢你这段时间的帮助。,rất; vô cùng; hết sức,very; extremely; fully
+hsk4_0116,大大,dàdà,100,B,2,使用新方法以后，效率大大提高了。,使用新方法以后，效率＿提高了。,rất nhiều; mạnh mẽ,greatly; enormously; sharply
+hsk4_0908,于是,yúshì,100,B,2,雨停了，于是我们出门散步。,雨停了，＿我们出门散步。,vì thế; thế là,so; therefore; as a result
+hsk4_0177,多么,duōme,100,C,1,今天的天气多么好啊！,今天的天气＿好啊！,biết bao; thật là,"how (wonderful, etc.); so"
+hsk4_0085,吃惊,chījīng,100,C,1,听到这个消息，大家都非常吃惊。,听到这个消息，大家都非常＿。,ngạc nhiên; kinh ngạc,to be surprised; to be shocked
+hsk4_0388,竟然,jìngrán,100,C,1,这么简单的题她竟然做错了。,这么简单的题她＿做错了。,không ngờ; thế mà lại; lại dám,unexpectedly; to one's surprise; actually
+hsk4_0397,进行,jìnxíng,100,C,2,他们正在教室里进行讨论。,他们正在教室里＿讨论。,tiến hành,to carry out; to conduct; to proceed
+hsk4_0735,通过,tōngguò,100,C,2,她顺利通过了这次考试。,她顺利＿了这次考试。,thông qua; vượt qua; bằng cách,to pass (a test); to pass through; by means of
+hsk4_0767,为,wéi,100,C,2,大家选他为我们的班长。,大家选他＿我们的班长。,là; làm; trở thành; bị (dùng trong 为…所),"to be; to act as; to become; by (passive, in 为…所)"
+hsk4_0896,原因,yuányīn,101,A,1,我到现在还不知道他迟到的原因。,我到现在还不知道他迟到的＿。,nguyên nhân; lý do,reason; cause
+hsk4_0890,由于,yóuyú,101,A,1,由于下大雨，航班推迟了两个小时。,＿下大雨，航班推迟了两个小时。,do; bởi vì,due to; because of; owing to
+hsk4_0864,因此,yīncǐ,101,A,1,他每天努力练习，因此进步很快。,他每天努力练习，＿进步很快。,vì vậy; do đó,therefore; thus; consequently
+hsk4_0869,引起,yǐnqǐ,101,A,1,这篇文章引起了很多人的注意。,这篇文章＿了很多人的注意。,gây ra; khơi dậy,to cause; to arouse; to give rise to
+hsk4_0329,将,jiāng,101,A,2,比赛将于明天上午九点开始。,比赛＿于明天上午九点开始。,"sẽ; đem; lấy (dùng như 把, trang trọng hơn)","will; to be going to; (formal object marker, similar to 把)"
+hsk4_0649,使,shǐ,101,A,2,老师的鼓励使他重新有了信心。,老师的鼓励＿他重新有了信心。,khiến; làm cho,to make; to cause
+hsk4_0070,产生,chǎnshēng,101,A,2,她对中国文化产生了兴趣。,她对中国文化＿了兴趣。,phát sinh; nảy sinh; tạo ra,to arise; to produce; to generate
+hsk4_0878,由,yóu,101,B,1,这次活动由王老师负责组织。,这次活动＿王老师负责组织。,do; bởi,by; from; due to
+hsk4_0892,与,yǔ,101,B,1,我们愿意与你们长期合作。,我们愿意＿你们长期合作。,và; với,and; with
+hsk4_0737,同时,tóngshí,101,B,1,两人几乎同时到了教室。,两人几乎＿到了教室。,đồng thời; cùng lúc,at the same time; simultaneously
+hsk4_0354,叫作,jiàozuò,101,B,1,中国有一种动物叫作大熊猫。,中国有一种动物＿大熊猫。,gọi là; tên là,to be called; to be known as
+hsk4_0324,加快,jiākuài,101,B,2,快迟到了，我们加快速度吧。,快迟到了，我们＿速度吧。,tăng nhanh; đẩy nhanh,to speed up; to accelerate
+hsk4_0337,将要,jiāngyào,101,B,2,新年将要到来，大家都很高兴。,新年＿到来，大家都很高兴。,sắp; sắp sửa; chuẩn bị,to be about to; will soon
+hsk4_0443,快速,kuàisù,101,B,2,这几年城市发展得非常快速。,这几年城市发展得非常＿。,nhanh chóng,fast; rapid
+hsk4_0706,随着,suízhe,101,C,1,随着天气变冷，要多穿衣服。,＿天气变冷，要多穿衣服。,theo; cùng với,along with; as
+hsk4_0753,推出,tuīchū,101,C,1,公司最近推出了新产品。,公司最近＿了新产品。,đưa ra; ra mắt,to launch; to roll out; to introduce
+hsk4_0945,直接,zhíjiē,101,C,1,你有什么问题可以直接问我。,你有什么问题可以＿问我。,trực tiếp,direct; directly
+hsk4_0485,乱,luàn,101,C,2,你的房间太乱了，快收拾一下吧。,你的房间太＿了，快收拾一下吧。,lộn xộn; bừa bãi; lung tung,messy; chaotic; randomly
+hsk4_0926,正常,zhèngcháng,101,C,2,手机今天可以正常使用。,手机今天可以＿使用。,bình thường,normal; regular
+hsk4_0218,改变,gǎibiàn,101,C,2,下雨改变了我们的计划。,下雨＿了我们的计划。,thay đổi; cải biến,to change; to alter
+hsk4_0858,夜,yè,102,A,1,昨晚太忙，他几乎一夜没睡。,昨晚太忙，他几乎一＿没睡。,đêm,night
+hsk4_0859,夜晚,yèwǎn,102,A,1,这座城市夏天的夜晚特别热闹。,这座城市夏天的＿特别热闹。,ban đêm,night; nighttime
+hsk4_0821,星星,xīngxing,102,A,1,晚上天气好，天上的星星很亮。,晚上天气好，天上的＿很亮。,ngôi sao,star
+hsk4_0899,约,yuē,102,A,1,我和朋友约好明天下午一起去看电影。,我和朋友＿好明天下午一起去看电影。,hẹn; ước chừng,to make an appointment; approximately; about
+hsk4_0396,进入,jìnrù,102,A,2,请排队进入会议室。,请排队＿会议室。,đi vào; bước vào,to enter; to get into
+hsk4_0620,入,rù,102,A,2,没有门票不能进入这个公园。,没有门票不能进＿这个公园。,vào; đi vào; gia nhập,to enter; to join
+hsk4_0912,暂时,zànshí,102,A,2,这个问题我们暂时不讨论。,这个问题我们＿不讨论。,tạm thời,temporarily; temporary
+hsk4_0913,暂停,zàntíng,102,B,1,因为下雨，比赛暂停了。,因为下雨，比赛＿了。,tạm dừng,to pause; to suspend
+hsk4_0406,继续,jìxù,102,B,1,休息一会儿，我们继续工作吧。,休息一会儿，我们＿工作吧。,tiếp tục,to continue; to go on
+hsk4_0048,不断,búduàn,102,B,1,只要不断努力，就会进步。,只要＿努力，就会进步。,không ngừng; liên tục,constantly; continuously
+hsk4_0608,仍,réng,102,B,1,已经九点了，他仍在办公室加班。,已经九点了，他＿在办公室加班。,vẫn; vẫn còn,still; yet
+hsk4_0610,仍然,réngrán,102,B,2,虽然失败了，他仍然没有放弃。,虽然失败了，他＿没有放弃。,vẫn còn; vẫn,still; yet
+hsk4_0478,留,liú,102,B,2,外面雨太大了，你留下来吃晚饭吧。,外面雨太大了，你＿下来吃晚饭吧。,ở lại; giữ lại,to stay; to remain; to keep
+hsk4_0481,留下,liúxià,102,B,2,这段旅行给我们留下了美好的回忆。,这段旅行给我们＿了美好的回忆。,để lại; ở lại,to leave behind; to stay behind
+hsk4_0482,流行,liúxíng,102,C,1,这首歌今年在网上非常流行。,这首歌今年在网上非常＿。,thịnh hành; phổ biến,popular; fashionable; trendy
+hsk4_0607,热闹,rènao,102,C,1,晚上的夜市非常热闹。,晚上的夜市非常＿。,nhộn nhịp; náo nhiệt; sự nhộn nhịp,lively; bustling; bustling scene
+hsk4_0925,整,zhěng,102,C,1,火车在八点整出发。,火车在八点＿出发。,nguyên; toàn; đúng (giờ),whole; entire; sharp (time)
+hsk4_0927,整个,zhěnggè,102,C,2,整个房间都被打扫干净了。,＿房间都被打扫干净了。,toàn bộ; cả,whole; entire
+hsk4_0905,愉快,yúkuài,102,C,2,祝你周末过得愉快！,祝你周末过得＿！,vui vẻ,happy; pleasant; cheerful
+hsk4_0910,再次,zàicì,102,C,2,感谢你再次帮助我。,感谢你＿帮助我。,lần nữa; một lần nữa,once more; again
+hsk4_0985,最终,zuìzhōng,103,A,1,经过讨论，我们最终同意了这个计划。,经过讨论，我们＿同意了这个计划。,cuối cùng,final; ultimate; eventually
+hsk4_0877,永远,yǒngyuǎn,103,A,1,我会永远记得这段美好的日子。,我会＿记得这段美好的日子。,mãi mãi; vĩnh viễn,forever; always
+hsk4_0026,本来,běnlái,103,A,1,我本来想去，可是突然下雨了。,我＿想去，可是突然下雨了。,vốn dĩ; ban đầu,originally; at first
+hsk4_0080,成为,chéngwéi,103,A,1,她长大后想成为一名医生。,她长大后想＿一名医生。,trở thành,to become
+hsk4_0102,从此,cóngcǐ,103,A,2,从此以后，他每天早上都去跑步。,＿以后，他每天早上都去跑步。,từ đó; từ đó về sau,from now on; since then; henceforth
+hsk4_0103,从来,cónglái,103,A,2,我从来没有去过北京。,我＿没有去过北京。,xưa nay; từ trước đến nay,always; at all times; never (with negative)
+hsk4_0139,答应,dāying,103,A,2,他已经答应明天帮我搬家了。,他已经＿明天帮我搬家了。,đồng ý; nhận lời,to agree; to promise
+hsk4_0394,今后,jīnhòu,103,B,1,我今后一定会更加努力学习。,我＿一定会更加努力学习。,từ nay về sau; sau này,from now on; in the future
+hsk4_0692,顺利,shùnlì,103,B,1,祝你一路平安，工作顺利！,祝你一路平安，工作＿！,thuận lợi; suôn sẻ,smoothly; without a hitch
+hsk4_0705,随便,suíbiàn,103,B,1,大家随便坐，别客气。,大家＿坐，别客气。,tùy ý; tùy tiện; thoải mái,casual; as one pleases; random
+hsk4_0871,一切,yíqiè,103,B,1,别担心，这里的一切都很顺利。,别担心，这里的＿都很顺利。,mọi thứ; tất cả,everything; all
+hsk4_0934,真正,zhēnzhèng,103,B,2,她是我真正的朋友。,她是我＿的朋友。,thực sự; chân chính,truly; genuinely; real
+hsk4_0937,之,zhī,103,B,2,这是我最喜欢的电影之一。,这是我最喜欢的电影＿一。,"của (văn viết); nó, việc đó (đại từ văn ngôn)",of (literary); it; him; her (literary pronoun)
+hsk4_0940,值得,zhídé,103,B,2,这部电影很值得一看。,这部电影很＿一看。,đáng; xứng đáng,to be worth; to deserve
+hsk4_0959,重视,zhòngshì,103,C,1,学校非常重视学生的安全。,学校非常＿学生的安全。,coi trọng,to attach importance to; to value
+hsk4_0982,总结,zǒngjié,103,C,1,学期结束时老师会总结重点。,学期结束时老师会＿重点。,tổng kết,to summarize; summary
+hsk4_0992,作为,zuòwéi,103,C,1,作为朋友，我应该帮助你。,＿朋友，我应该帮助你。,"với tư cách; làm; hành động, cống hiến; coi như, được xem là",as; to serve as; deed; accomplishment; to regard as

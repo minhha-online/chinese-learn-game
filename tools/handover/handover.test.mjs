@@ -1,11 +1,11 @@
 // node --test tools/handover/handover.test.mjs
 import assert from 'node:assert/strict';
 import { execFile, execFileSync } from 'node:child_process';
-import { mkdtempSync, writeFileSync } from 'node:fs';
+import { chmodSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { delimiter, dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
-import { board, claim, clashText, clashes, connecting, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
+import { board, claim, clashText, clashes, commonFiles, connecting, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
 
 const TOOL = resolve('tools/handover/handover.mjs');
 const STATUS = `# Status
@@ -71,11 +71,36 @@ test('finds names that two stages share, and the later one renames', () => {
 test('a branch built on top of another, or the same file in both, is no clash', () => {
   const a = part(11, ['ya_intro'], ['cp_a'], 'x.ts', 'one'), b = part(12, ['ya_intro', 'za_end'], ['cp_a'], 'x.ts', 'two');
   assert.deepEqual(clashes([a, b]).map(c => c.kind), ['steps', 'lines', 'files']); assert.match(clashText(clashes([a, b])[2]), /1 new file \(`x\.ts`\)/);
+  const c = part(13, ['ya_intro'], [], 'x.ts', 'three'), built = (x, y) => new Set(x.n === 11 ? ['x.ts'] : []); // 12 and 13 each built on 11, from two moments of it
+  assert.deepEqual(clashes([a, b, c], built), []); assert.deepEqual(clashes([a, b, c]).map(k => [k.first.n, k.second.n, k.kind]), [[11, 12, 'steps'], [11, 12, 'lines'], [11, 12, 'files'], [11, 13, 'steps'], [11, 13, 'files']]);
   assert.deepEqual(clashes([a, b], () => new Set(['x.ts'])), []); assert.deepEqual(clashes([a, { ...a, n: 12 }]), []);
 });
 
 test('reads the step names out of the code', () => {
   assert.deepEqual(stepsIn("const A = {\n  ya_intro: day({ next: 'ya_end' }),\n  ya_end: day({}),\n};\n  who: 'x',"), ['ya_intro', 'ya_end']);
+});
+
+test('reads numbered step names, and no ordinary field', () => {
+  const code = [
+    "const ONE: Record<string, Step> = {", "  l3s31a_intro: wagon(halves(tell({", "    who: 'villager', next: 'l3s31a_teach1', watch: ROOM,", "    next: 'l3s31a_teach1',", "  }))),",
+    "  l3s31a_teach1: wagon({ who: 'wukong', next: 'l3s31c_end' }),", "  l3s31c_end: wagon({ next: 'l3s32a_intro' }),", "  rv_s54a_intro: wagon({}),", "  l4s101b_end: wagon({}),", "};",
+    "const TWO = {", "  { l3s31b_intro: wagon({}) },", "  who: 'x',", "  enter: () => {},", "  l3s31_line: 'a line of speech',", "  map_line: 'x',", "};",
+  ].join('\n');
+  assert.deepEqual(stepsIn(code), ['l3s31a_intro', 'l3s31a_teach1', 'l3s31c_end', 'rv_s54a_intro', 'l4s101b_end', 'l3s31b_intro']);
+});
+
+test('finds a numbered step name that two branches share, also from a chapter file in a folder', () => {
+  const step = "const C = {\n  l3s32c_end: street({\n    who: 'wukong',\n  }),\n};\n";
+  const [c, ...more] = clashes([part(32, stepsIn(step), [], 'src/stages/land3stage32.ts'), part(33, stepsIn(step), [], 'src/stages/033-room-zero/chapter-c.ts')]);
+  assert.deepEqual(more, []); assert.deepEqual([c.first.n, c.second.n, c.kind, c.same], [32, 33, 'steps', ['l3s32c_end']]);
+});
+
+test('finds the first and last step of every chapter that the story test plays, each in one place', () => {
+  const list = /^const CHAPTERS = (\[\[.*\]\]);$/m.exec(readFileSync('tests/integration/story.spec.ts', 'utf8')); assert.ok(list, 'story.spec.ts has its list of chapters');
+  const known = [...list[1].matchAll(/'(\w+)'/g)].map(m => m[1]), places = new Map(); assert.ok(known.length >= 150, 'the whole list was read');
+  for (const f of readdirSync('src/stages', { recursive: true }).filter(f => f.endsWith('.ts'))) for (const x of stepsIn(readFileSync(join('src/stages', f), 'utf8'))) places.set(x, [...places.get(x) ?? [], f]);
+  assert.deepEqual(known.filter(x => !places.has(x)), [], 'missing: does stepsIn know this way of naming?');
+  assert.deepEqual([...places].filter(([, files]) => files.length > 1), [], 'made in two places');
 });
 
 test('a claim changes the row, adds what is going on and keeps ten lines of news', () => {
@@ -89,6 +114,12 @@ test('a stage that is taken, or a branch that has a stage, cannot claim', () => 
   assert.throws(() => claim(STATUS, { n: 11, who: 'Codex', branch: 'x', date: '' }), /not free/);
   assert.throws(() => claim(STATUS, { n: 10, who: 'Codex', branch: 'x', date: '' }), /not free/);
   assert.throws(() => claim(STATUS, { n: 13, who: 'Claude', branch: 'claude/two', date: '' }), /already builds Stage 11/);
+});
+
+test('a branch that took in main and an earlier stage shares the files of both places where they parted', () => {
+  const trees = { m1: 'old.ts\n', s27: 'old.ts\njourney.ts\n' };
+  const git = (what, ...rest) => what === 'ls-tree' ? trees[rest.at(-1)] : rest.includes('--all') ? 'm1\ns27\n' : 'm1\n';
+  assert.deepEqual([...commonFiles(git)('a', 'b')].sort(), ['journey.ts', 'old.ts']);
 });
 
 test('the board says whose turn it is, what clashes and what is free', () => {
@@ -116,4 +147,22 @@ test('two chats that claim at the same moment get two different stages', async (
   await Promise.all([go('one', 'claude/a'), go('two', 'claude/b')]);
   const s = readStages(git(join(root, 'hub'), 'show', 'main:STATUS.md')); assert.deepEqual(s.filter(x => x.n > 12).map(x => [x.state, x.claims]), [['doing', 1], ['doing', 1]]);
   assert.deepEqual(s.filter(x => x.n > 12).map(x => x.branch).sort(), ['claude/a', 'claude/b']); assert.equal(git(one, 'status', '--porcelain'), '');
+});
+
+test('the board sees a stage in one file and a stage in a folder, also after a move, and a name that both use', async () => {
+  const root = mkdtempSync(join(tmpdir(), 'handover-')), hub = join(root, 'hub'), one = join(root, 'one'), bin = join(root, 'bin');
+  const git = (...a) => execFileSync('git', ['-C', one, '-c', 'user.name=t', '-c', 'user.email=t@t', ...a], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  const put = (path, text) => { mkdirSync(dirname(join(one, path)), { recursive: true }); writeFileSync(join(one, path), text); }, commit = text => { git('add', '-A'); git('commit', '-qm', text); };
+  const stage = (n, ...steps) => `// A stage (design/stage-${n}-plan.md).\n${steps.map(s => `const S = {\n  ${s}: hall({\n    who: 'x',\n  }),\n};\n`).join('')}`, chapter = step => `// Part of a stage.\n\n\n// It follows design/stage-99-plan.md.\nexport const C = {\n  ${step}: hall({}),\n};\n`;
+  execFileSync('git', ['init', '-q', '--bare', '-b', 'main', hub]); execFileSync('git', ['clone', '-q', hub, one], { stdio: 'ignore' }); git('checkout', '-q', '-B', 'main');
+  put('STATUS.md', STATUS); put('src/stages/one.ts', stage(10, 'l3s10a_intro')); commit('first'); git('push', '-q', 'origin', 'main');
+  // Stage 12 is one file, made before Stage 10 moved. Stage 11 is a folder whose chapter has a name of Stage 12.
+  git('checkout', '-q', '-b', 'codex/three'); put('src/stages/three.ts', stage(12, 'l3s12a_intro', 'l3s12a_end')); commit('three'); git('push', '-q', 'origin', 'codex/three');
+  git('checkout', '-q', 'main'); mkdirSync(join(one, 'src/stages/010-one')); git('mv', 'src/stages/one.ts', 'src/stages/010-one/index.ts'); commit('move'); git('push', '-q', 'origin', 'main');
+  git('checkout', '-q', '-b', 'claude/two'); put('src/stages/011-two/index.ts', stage(11, 'l3s11a_intro')); put('src/stages/011-two/chapter-a.ts', chapter('l3s12a_end')); commit('two'); git('push', '-q', 'origin', 'claude/two');
+  const run = { ...RUN, head_sha: git('rev-parse', 'main').trim() }; mkdirSync(bin); writeFileSync(join(root, 'runs.json'), JSON.stringify({ workflow_runs: [run] }));
+  writeFileSync(join(bin, 'gh'), `#!/bin/sh\ncat '${join(root, 'runs.json')}'\n`); chmodSync(join(bin, 'gh'), 0o755);
+  const text = execFileSync('node', [TOOL], { cwd: one, encoding: 'utf8', env: { ...process.env, PATH: bin + delimiter + process.env.PATH } });
+  assert.match(text, /\*\*Stage 11, Two\*\* .*it may connect now.*Stage 10 is on main/); assert.match(text, /\| Stage 11, Two \| `claude\/two` \| built, waiting its turn \|/); assert.match(text, /\| Stage 12, Three \| `codex\/three` \| being built, code is on its branch \|/);
+  assert.match(text, /Stages 11 and 12 both use 1 step name \(`l3s12a_end`\)/); assert.doesNotMatch(text, /that main has already/);
 });

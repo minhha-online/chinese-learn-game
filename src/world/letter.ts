@@ -1,7 +1,7 @@
 // The sorting hall and its platform of Stage 29 (design/stage-29-plan.md): sheets and envelopes, numbered mailboxes, a brass case, stamps,
 // and places to meet. The meadow's own code (src/world/picnic.ts) puts all of it out. It borrows its small makers from Stage 27.
 import * as THREE from 'three';
-import { computer, doll, foot, live, pack, sheet, text } from './journey';
+import { computer, doll, foot, live, pack, sheet, text } from './art';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, pill, ring, tube, wire } from './models';
 
 /** ticket, paper: a single flat sheet each. envelope: a sealed letter. write: a letter being written. give: somebody hands a letter over.

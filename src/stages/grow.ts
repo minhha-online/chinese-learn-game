@@ -5,16 +5,20 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
+import { fresh, poof } from '../play/feedback';
+import { about, readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, to, type Step } from '../play/play';
+import { child, put, shine, show } from '../play/props';
+import { ROOM, close } from '../play/views';
 import { clearCloth, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
-import { about, at, beside, child, readable } from './lost';
+import { craft, gaps, guess, impostor, lies, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, speech, tell, tomorrow } from './picnic';
-import { ROOM, TAILOR, close, hears, its, shine } from './shop';
+import { hour, later, onMeadow, place, speech, tell, tomorrow } from './picnic';
+import { TAILOR, hears, its } from './shop';
 
 /** The new words of the three chapters. */
 export const PUPILS = ['小学', '小学生', '中学', '中学生', '大学', '大学生'], YEARS = ['年', '今年', '去年', '明年', '岁'], WORK = ['国', '中国', '工作', '公司', '会'];

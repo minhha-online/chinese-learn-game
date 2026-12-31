@@ -6,18 +6,23 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { byEar, type Heard } from '../play/craft';
+import { counted, fresh, poof, told } from '../play/feedback';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, g, paint, q, solved, to, type Step, type Target } from '../play/play';
+import { put, shine, show, thing } from '../play/props';
+import { type Call, type Row, one } from '../play/rows';
+import { halves } from '../play/text';
+import { FOUR, ROOM } from '../play/views';
 import { clearCloth, spread, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { counted, one, readTo, told } from './journey';
-import { at, beside, readable } from './lost';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { halves } from './school';
-import { ROOM, hears, shine, thing } from './shop';
-import { FOUR, hearFour, type Call, type Row } from './stop';
+import { craft, gaps, impostor, lies, teach } from './feast';
+import { readTo } from './journey';
+import { at, beside } from './lost';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears } from './shop';
+import { hearFour } from './stop';
 
 /** The new words of the three chapters (20 HSK 3 entries). */
 export const LETTER_A = ['张', '纸', '信', '封', '收到', '收', '发'];
@@ -577,7 +582,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Vali mở ra. Từ lớp lót thò ra một tấm vé, cho chuyến tàu đã chạy hôm qua! An An giơ nó lên ánh đèn: nhà ga in trên vé cứ lớn dần, lớn dần…', 'The case opens. Out of the lining sticks a ticket, for a train that left yesterday! An holds it up to the light: the station printed on it grows, and grows…'),
   }))),
   l3s29c_end: hall({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(LETTER_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s30a_intro', watch: () => ROOM, card: () => wonCard(LETTER_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s29a_intro') }],
     enter: () => { show('ltstation', -3.1, -4.2, 1.35); show('ltopen', .2, -3.7, .85); an(-1.1, -2.4, { r: -.2, mood: 'cheer' }); it(2, -2.4, { r: -.4 }); place(4.9, .7); tomorrow(...LETTER_C); sfx.win(); later(.6, () => say(lineOf('l3s29_got_letter'))); },
     say: V('Con dấu sân ga đã đóng. Nhà ga trên tấm vé giờ to vừa đủ để bước vào, và một chuyến tàu của hôm qua đang chờ. Mai mình đi tiếp nhé!', 'The platform stamp is won. The station on the ticket is now big enough to walk into, and yesterday’s train is waiting. To be continued!'),

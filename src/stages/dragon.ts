@@ -6,17 +6,21 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, YARD, byEar, type Heard, type Spot } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { fresh, poof } from '../play/feedback';
+import { about, readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, solved, to, type Focus, type Step, type Target } from '../play/play';
+import { child, put, shine, show, thing } from '../play/props';
+import { both } from '../play/text';
+import { ROOM, close } from '../play/views';
 import { clearCloth, scenery, spread, type Guest, type Thing } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
-import { craft, fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
-import { about, at, beside, child, readable } from './lost';
+import { craft, gaps, guess, impostor, lies, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { both } from './school';
-import { ROOM, close, hears, its, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears, its } from './shop';
 
 /** The new words of the three chapters. */
 export const HILL = ['怎么', '怎么样', '觉得', '有点儿', '没事'], WARD = ['病', '生病', '医生', '医院', '看病'], REST = ['休息', '一下', '能', '可以', '呢'];

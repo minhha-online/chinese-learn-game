@@ -6,14 +6,21 @@ import type { Both } from '../game/types';
 import { pictureCard, wonCard } from '../play/cards';
 import { WIDE, YARD, byEar, type Craft, type Heard, type Stand } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { fresh, poof } from '../play/feedback';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, to, type Focus, type Step } from '../play/play';
 import { clearCloth, scenery, spread, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
-import { askerName, craft, fresh, gaps, impostor, lies, no, poof, show, teach, wish } from './feast';
+import { askerName, craft, gaps, impostor, lies, no, teach, wish } from './feast';
 import { itsName } from './name';
-import { CLOTH, fit, hour, later, near, onMeadow, place, put, serve, speech, tell, tomorrow, type Wish } from './picnic';
+import { fit, hour, later, onMeadow, place, serve, speech, tell, tomorrow, type Wish } from './picnic';
+import { about, readable } from '../play/listen';
+import { child, mother, put, show } from '../play/props';
+import { CLOTH, near } from '../play/views';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { about, child, mother, readable };
 
 /** The new words of the three chapters. */
 export const POLITE = ['请问', '找', '哪里', '对不起', '没关系', '不客气'], PLACES = ['这儿', '那儿', '这里', '那里', '这边', '那边', '边'], HOME = ['前', '后', '外', '到'];
@@ -22,22 +29,9 @@ const MING = V('Tiểu Minh', 'Xiaoming'), MOTHER = V('Người mẹ', 'The moth
 /** The step takes place at the festival, or in the lane behind it. */
 export const at = (where: typeof scenery.now) => (s: Step): Step => { const { enter } = s; s.enter = () => { scenery.now = where; hour(NIGHT); enter?.(); }; return s; };
 const fair = at('fair'), lane = at('lane');
-/** Who comes in with the sound off reads the line instead of hearing it. Then it is no listening test, and proves nothing about the words. */
-export const readable = (s: Step): Step => {
-  const kind = Object.getOwnPropertyDescriptor(s, 'kind')!, words = Object.getOwnPropertyDescriptor(s, 'words')!, task = s.say, { enter } = s; let reading = false;
-  const own = <T>(d: PropertyDescriptor): T => (d.get ? d.get.call(s) : d.value) as T;
-  return Object.defineProperties(s, {
-    kind: { get: () => reading ? undefined : own(kind) }, words: { get: () => reading ? [] : own(words) }, ears: { get: () => !reading },
-    say: { value: () => { const t = (typeof task === 'function' ? task() : task) as Both; return reading ? V(`${t.vi} Đọc nhé: ${s.line}`, `${t.en} Read it: ${s.line}`) : t; } },
-    enter: { value: () => { reading = muted; enter?.(); }, writable: true },
-  });
-};
-/** The step's own words, when its helper names others. */
-export const about = (s: Step, words: string[], card?: string[]): Step => Object.defineProperties(s, { words: { value: words }, ...card && { card: { value: () => pictureCard(card) } } });
 /** The place is put back by who: they stand beside the boards, in front of nobody. */
 export const beside = (who: () => void): Craft => ({ ...craft, settle: () => { clearCloth(); who(); } });
 const shine = (y = 1.6): void => burst(0, y, -2, 28, GOLD);
-export const child = (x: number, z: number, more: Partial<Guest> = {}): void => put('di', x, z, more), mother = (x: number, z: number, more: Partial<Guest> = {}): void => put('mama', x, z, more);
 const small = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, more);
 /** Pigsy, the child and the Word-Eater, who came along. */
 const company = (): void => { put('pigsy', -2.9, -2.8, { r: .3, mood: 'cheer' }); child(-.9, -2.5, { r: .1, mood: 'wave' }); small(.9, -2.6, { r: -.2, mood: 'wave' }); };
