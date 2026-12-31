@@ -69,6 +69,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 57 | [Sixty seconds to the hour](../design/stage-57-plan.md) | [land4stage57](../src/stages/land4stage57.ts) | [ticking](../src/world/ticking.ts) | [ticking](../data/stages/ticking_lines.json) | [land4stage57](../tests/integration/land4stage57.spec.ts) | rv_s57a, rv_s57b, rv_s57c |
 | 58 | [The circular detour](../design/stage-58-plan.md) | [land4stage58](../src/stages/land4stage58.ts) | [junction](../src/world/junction.ts) | [junction](../data/stages/junction_lines.json) | [land4stage58](../tests/integration/land4stage58.spec.ts) | rv_s58a, rv_s58b, rv_s58c |
 | 59 | [The suitcase in the sky](../design/stage-59-plan.md) | [land4stage59](../src/stages/land4stage59.ts) | [airport](../src/world/airport.ts) | [airport](../data/stages/airport_lines.json) | [land4stage59](../tests/integration/land4stage59.spec.ts) | rv_s59a, rv_s59b, rv_s59c |
+| 60 | [Twenty keys and no guests](../design/stage-60-plan.md) | [land4stage60](../src/stages/land4stage60.ts) | [inn](../src/world/inn.ts) | [inn](../data/stages/inn_lines.json) | [land4stage60](../tests/integration/land4stage60.spec.ts) | rv_s60a, rv_s60b, rv_s60c |
 <!-- /stages -->
 
 ## What to open next

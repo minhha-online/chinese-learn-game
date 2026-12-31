@@ -57,5 +57,6 @@
   "56": {"world":["src/world/lastbus.ts"],"lines":["data/stages/lastbus_lines.json"],"tests":["tests/integration/land4stage56.spec.ts"]},
   "57": {"world":["src/world/ticking.ts"],"lines":["data/stages/ticking_lines.json"],"tests":["tests/integration/land4stage57.spec.ts"]},
   "58": {"world":["src/world/junction.ts"],"lines":["data/stages/junction_lines.json"],"tests":["tests/integration/land4stage58.spec.ts"]},
-  "59": {"world":["src/world/airport.ts"],"lines":["data/stages/airport_lines.json"],"tests":["tests/integration/land4stage59.spec.ts"]}
+  "59": {"world":["src/world/airport.ts"],"lines":["data/stages/airport_lines.json"],"tests":["tests/integration/land4stage59.spec.ts"]},
+  "60": {"world":["src/world/inn.ts"],"lines":["data/stages/inn_lines.json"],"tests":["tests/integration/land4stage60.spec.ts"]}
 }

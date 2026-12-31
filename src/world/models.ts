@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -399,6 +399,13 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(b, tube(.2, .25, .1, 24), 0xffffff, 0, 1.28, .02); M(b, ball(.06, 12), 0xd8342b, 0, 1.2, .25); for (const s of [-1, 1]) M(b, cone(.09, .2, 10), 0xd8342b, s * .12, 1.21, .24, 0, 0, s * Math.PI / 2); M(b, box(.16, .09, .02), C.gold, .15, 1, .285); M(b, box(.16, .03, .025), 0xffffff, .15, 1, .29);
     M(h, ball(.37, 22), 0x4a2c20, 0, .33, -.07); M(h, ball(.17, 16), 0x4a2c20, 0, .3, -.44); M(h, ring(.13, .03, 16), 0xd8342b, 0, .3, -.36); M(h, tube(.2, .24, .15, 24), 0x27508a, .06, .7, .02, 0, 0, -.14); M(h, ball(.05, 10), C.gold, .06, .7, .24); for (const s of [-1, 1]) M(h, ball(.05, 10), C.gold, .06 + s * .1, .72, .23, 0, 0, s * .3, [1.9, .5, .4]);
     for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The innkeeper (Stage 60): a round man in a plum gown with an apron the colour of straw, a flat cap, a curled black moustache, and a ring of keys on his belt. */
+  innkeeper: { size: 1, make() {
+    const { g, b, h } = person({ id: 'innkeeper', long: 1, wide: .38, shape: gown, coat: 0x7a4a86, legs: C.cream, cuff: 0xf2d9a0, sleeve: 0x7a4a86, skin: 0xf2c49a, belt: [0x5a3424, .32, .84], brow: 0x3a2a24, mood: .02 });
+    M(b, ball(.3, 20), 0xf0d48a, 0, .72, .14, 0, 0, 0, [1.05, 1.25, .8]); M(b, box(.36, .3, .03), 0xf0d48a, 0, 1.06, .3, -.12); M(b, ring(.1, .02, 16), C.gold, .3, .74, .24); for (let i = 0; i < 3; i++) { M(b, box(.03, .2, .02), i % 2 ? 0xb8c2cc : C.gold, .24 + i * .06, .56, .28, 0, 0, (i - 1) * .2); M(b, box(.06, .03, .02), i % 2 ? 0xb8c2cc : C.gold, .26 + i * .06, .48, .28); }
+    M(h, ball(.37, 22), 0x3a2a24, 0, .33, -.08); M(h, tube(.36, .38, .12, 24), 0x5a3424, 0, .58, 0); M(h, ball(.4, 22), 0x7a4a86, 0, .66, -.02, 0, 0, 0, [1.02, .34, 1.02]); M(h, ball(.06, 12), C.gold, 0, .8, 0);
+    for (const s of [-1, 1]) { M(h, ball(.08, 12), 0x3a2a24, s * .08, .205, .345, 0, 0, s * -.3, [1.4, .5, .6]); M(h, ball(.04, 8), 0x3a2a24, s * .2, .25, .31); M(h, ball(.055, 10), 0xf39a94, s * .23, .16, .27, 0, 0, 0, [1, .7, .4]); } M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
   seller: { size: 1.04, make() {

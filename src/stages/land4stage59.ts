@@ -597,7 +597,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Hai mươi chiếc chìa khóa phòng! Thẻ nào cũng ghi cùng địa chỉ một quán trọ ven sông.', 'Twenty room keys! And every tag has the address of the same inn by a river.'),
   })), .5),
   rv_s59c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(SKY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s60a_intro', watch: () => ROOM, card: () => wonCard(SKY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s59a_intro') }],
     enter: () => { show('vskeys', -2.8, -3.9, .92); clerk(-.4, -2.7, { r: .2, mood: 'cheer' }); xiao(1.5, -2.5, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...SKY_C); sfx.win(); later(.6, () => say(lineOf('rv_s59_keys'))); },
     say: V('Túi thư đã xuống đất! Hai mươi chìa khóa, mà khách trọ đâu cả rồi? Hôm khác mình tới quán trọ xem nhé!', 'The mailbag is down! Twenty keys, but where are all the guests? Let’s go and see that inn another day!'),

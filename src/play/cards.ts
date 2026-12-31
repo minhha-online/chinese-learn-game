@@ -1198,6 +1198,35 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 49, The quiet bank.
   // Stage 51, The line under the picture.
   // Stage 53, One second after.
+  // Stage 60, Twenty keys and no guests (HSK 4).
+  旅馆: W('<path d="M12 92V38L50 10L88 38V92ZM40 92V68H60V92M26 48H38V58H26ZM62 48H74V58H62Z"/><circle cx="50" cy="34" r="7"/>', '旅 đi xa + 馆 tòa nhà: nhà cho người đi xa ngủ lại, KHÁCH SẠN.', '旅 to travel + 馆 a house: where travellers sleep, a HOTEL.'),
+  入住: W('<path d="M52 10H92V92H52ZM60 52H66M6 56H42M30 44L44 56L30 68"/><path d="M10 92V76H34V92ZM18 76V68H26V76"/>', '入 vào + 住 ở: kéo vali vào ở, NHẬN PHÒNG.', '入 to enter + 住 to live: in with your case, to CHECK IN.'),
+  订: P('<path d="M6 26H94V46Q82 50 82 56Q82 62 94 66V84H6V66Q18 62 18 56Q18 50 6 46ZM36 54L48 66L68 42"/>', '讠 lời nói + 丁 cái đinh: nói trước cho chắc như đóng đinh, ĐẶT TRƯỚC vé, phòng.', '讠 words + 丁 a nail: said ahead and nailed down, to BOOK a ticket or a room.'),
+  定: P('<path d="M12 18H88V92H12ZM12 38H88M30 8V26M70 8V26M34 64L46 76L68 52"/>', '宀 mái nhà + 疋 bàn chân: chân đứng yên một chỗ, ĐỊNH ngày, quyết định.', '宀 a roof + 疋 a foot: it stands still, to FIX a day, to decide.'),
+  大厅: W('<path d="M4 92H96M10 92V24L50 6L90 24V92M24 92V40M76 92V40M50 14V32M36 40Q50 26 64 40ZM40 48V46M50 50V48M60 48V46M40 92V62H60V92"/>', '大 lớn + 厅 phòng rộng: SẢNH LỚN.', '大 big + 厅 a hall: a LOBBY.'),
+  牌: P('<path d="M8 26H92V72H8ZM22 60L32 38L42 60M26 52H38M54 38H78M54 49H78M54 60H78"/><circle cx="15" cy="33" r="2"/><circle cx="85" cy="33" r="2"/>', '片 tấm gỗ mỏng + 卑: tấm BIỂN, như biển số xe 车牌.', '片 a thin board + 卑: a PLATE, as in 车牌, a number plate.'),
+  牌子: W('<path d="M50 8L80 30V92H20V30ZM34 58H66M34 72H66"/><circle cx="50" cy="32" r="6"/><path d="M50 26Q50 4 74 6"/>', '牌 tấm biển + 子: cái nhãn treo trên áo, THƯƠNG HIỆU.', '牌 a plate + 子: the label on your clothes, a BRAND.'),
+  窗: P('<path d="M16 12H84V80H16ZM50 12V80M16 46H84M8 80H92V90H8Z"/>', '穴 cái lỗ trên tường, bên dưới là khung có chấn song: CỬA SỔ.', '穴 a hole in the wall, with a frame below it: a WINDOW.'),
+  窗户: W('<path d="M30 14H70V84H30ZM50 14V84M30 14L8 24V94L30 84M70 14L92 24V94L70 84"/>', '窗 cửa sổ + 户 cánh cửa: CỬA SỔ có hai cánh mở ra.', '窗 window + 户 a door leaf: a WINDOW that opens.'),
+  客厅: W('<path d="M8 50Q8 40 18 40V62H82V40Q92 40 92 50V80H8ZM22 60V34H78V60M50 34V60M18 80V92M82 80V92M36 8H64V24H36Z"/>', '客 khách + 厅 phòng rộng: nơi tiếp khách, PHÒNG KHÁCH.', '客 a guest + 厅 a hall: where guests sit, the LIVING ROOM.'),
+  钥匙: W('<circle cx="28" cy="50" r="20"/><circle cx="24" cy="50" r="5"/><path d="M48 50H94V68M78 50V64"/>', '钅 kim loại, hai chữ đi liền nhau: CHÌA KHÓA.', '钅 is metal, and the two always go together: a KEY.'),
+  空: P('<circle cx="42" cy="54" r="36"/><path d="M42 32V54L58 64M70 10L78 18L94 4"/>', '穴 cái lỗ + 工 công việc. Đọc kòng: có chỗ trống trong ngày, RẢNH.', '穴 a hole + 工 work. Said kòng: a gap in your day, FREE TIME.'),
+  '空:hsk4_0436': P('<path d="M36 8H64V26Q80 34 80 50V92H20V50Q20 34 36 26ZM20 84H80"/>', '穴 cái lỗ + 工. Đọc kōng: bên trong không có gì, RỖNG, TRỐNG. Hán Việt là “không”.', '穴 a hole + 工. Said kōng: nothing inside, EMPTY.'),
+  满: P('<path d="M16 22H84L76 92H24ZM18 32H82M26 20Q34 8 42 20Q50 6 58 20Q66 8 74 20M8 40V54M92 40V54"/>', '氵 nước tràn tới miệng: ĐẦY, KÍN chỗ.', '氵, water, up to the brim: FULL.'),
+  出租: W('<path d="M8 50L36 24L64 50M16 46V90H56V46M30 90V68H42V90M70 30H94V74H70ZM76 42H88M76 54H88M82 74V92"/>', '出 đưa ra + 租 thuê: treo biển CHO THUÊ.', '出 out + 租 to rent: a sign at the door, FOR RENT.'),
+  租: P('<path d="M6 48L34 22L62 48M14 44V88H54V44"/><circle cx="80" cy="58" r="14"/><path d="M80 50V66M74 58H86M60 78H92"/>', '禾 thóc lúa + 且: ngày xưa trả bằng thóc, THUÊ nhà.', '禾 grain + 且: people once paid in grain, to RENT.'),
+  房东: W('<path d="M44 48L70 22L96 48M52 44V90H88V44M66 90V68H76V90"/><circle cx="22" cy="38" r="10"/><path d="M8 90V66Q8 52 22 52Q36 52 36 66V90M30 66L48 60"/>', '房 nhà + 东 chủ (chủ ngồi phía đông): CHỦ NHÀ cho thuê.', '房 house + 东 host (who sat in the east): the LANDLORD.'),
+  房租: W('<path d="M8 44L34 18L60 44M16 40V80H52V40"/><path d="M50 60H94V90H50Z"/><circle cx="72" cy="75" r="8"/><path d="M57 67V69M87 81V83"/>', '房 nhà + 租 thuê: tiền đưa mỗi tháng, TIỀN THUÊ NHÀ.', '房 house + 租 to rent: the money every month, the RENT.'),
+  家具: W('<path d="M8 54H58M14 54V90M52 54V90M66 20V90M66 58H92V90M20 54V34H46V54"/>', '家 nhà + 具 đồ dùng: bàn, ghế, tủ, ĐỒ NỘI THẤT.', '家 home + 具 tools: tables, chairs and cupboards, FURNITURE.'),
+  麻烦: W('<circle cx="40" cy="40" r="20"/><path d="M18 92Q18 66 40 66Q62 66 62 92M30 50Q40 40 50 50M32 34L38 37M48 34L42 37M70 14Q90 8 88 24Q86 38 72 30Q62 22 76 18Q92 16 94 34Q92 46 80 44"/>', '麻 sợi gai rối + 烦 bực trong đầu: PHIỀN PHỨC, làm phiền.', '麻 tangled hemp + 烦 a hot head: TROUBLE, to bother somebody.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1214,6 +1243,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 57: the side that is not shared: 少 of 秒, 角 of 确, 安 of 按, 干 of 赶, 隹 of 推 */ 秒: [5, 6, 7, 8], 确: [5, 6, 7, 8, 9, 10, 11], 按: [3, 4, 5, 6, 7, 8], 赶: [7, 8, 9], 推: [3, 4, 5, 6, 7, 8, 9, 10],
   /* Stage 58: the side that is not shared: 束 of 速, 者 of 堵, 言 of 警, 亭 of 停, 由 of 油, 乔 of 桥, 专 of 转 */ 速: [0, 1, 2, 3, 4, 5, 6], 堵: [3, 4, 5, 6, 7, 8, 9, 10], 警: [12, 13, 14, 15, 16, 17, 18], 停: [2, 3, 4, 5, 6, 7, 8, 9, 10], 油: [3, 4, 5, 6, 7], 桥: [4, 5, 6, 7, 8, 9], 转: [4, 5, 6, 7],
   /* Stage 59: the side that is not shared: 亢 of 航, 夅 of 降, 豆 of 登, 佥 of 签, 州 of 洲, 呈 of 程, 咸 of 减, 𢀖 of 轻, 寺 of 待 */ 航: [6, 7, 8, 9], 降: [2, 3, 4, 5, 6, 7], 登: [5, 6, 7, 8, 9, 10, 11], 签: [6, 7, 8, 9, 10, 11, 12], 洲: [3, 4, 5, 6, 7, 8], 程: [5, 6, 7, 8, 9, 10, 11], 减: [2, 3, 4, 5, 6, 7, 8, 9, 10], 轻: [4, 5, 6, 7, 8], 待: [3, 4, 5, 6, 7, 8],
+  /* Stage 60: the side that is not shared: 卑 of 牌, 囱 of 窗, 月 of 钥, the right of 满, 且 of 租, 林 of 麻, 页 of 烦 */ 牌: [4, 5, 6, 7, 8, 9, 10, 11], 窗: [5, 6, 7, 8, 9, 10, 11], 钥: [5, 6, 7, 8], 租: [5, 6, 7, 8, 9], 麻: [3, 4, 5, 6, 7, 8, 9, 10], 烦: [4, 5, 6, 7, 8, 9],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
