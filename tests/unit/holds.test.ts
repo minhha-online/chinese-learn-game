@@ -109,4 +109,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['常', '常常'], ['总', '总是'], ['一直', '总是'], ['久', '好久'], ['遇见', '见面'], ['周末', '星期天']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['河', '海'], ['山', '河'], ['环境', '生活'], ['一直', '直到'], ['平时', '周末'], ['船', '车']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the old classroom (Stage 50)', () => {
+    for (const [a, b] of [['容易', '简单'], ['更', '比较'], ['大概', '几乎'], ['以上', '以下'], ['除了', '以外']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['难', '容易'], ['数学', '认真'], ['更', '以上'], ['比如', '用'], ['回答', '复习']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

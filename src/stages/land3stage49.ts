@@ -596,7 +596,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Cô Lâm cầm lấy tấm vé: “Các bạn đã mời người chụp ảnh. Nhưng có ai đếm người cầm tấm thiệp mời chưa?” Rồi cô đeo máy ảnh lên vai, và bước xuống đò cùng bạn.', 'Lin takes the ticket. “You invited the photographer. But did anyone count the one holding the invitation?” Then she puts her camera round her neck, and steps on board with you.'),
   })), .8),
   l3s49c_end: quay({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(FERRY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s50a_intro', watch: () => ROOM, card: () => wonCard(FERRY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s49a_intro') }],
     enter: () => { show('fyfull', -1.9, -3.9, .8); ferryman(.6, -2.6, { r: -.2, mood: 'cheer' }); lin(2.3, -2.6, { r: -.4, mood: 'wave' }); place(4.9, .7); tomorrow(...FERRY_C); sfx.win(); later(.6, () => say(lineOf('l3s49_walk'))); },
     say: V('Cô Lâm đi cùng rồi! Cô bảo mang tấm thiệp mời về lớp học cũ, và đếm lại thật kỹ. Còn thiếu ai được nhỉ? Mai mình đi xem nhé!', 'Lin is with us! She wants the invitation taken to the old classroom, and everybody counted once more, with care. Who can still be missing? To be continued!'),
