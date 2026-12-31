@@ -24,9 +24,8 @@ const CHAPTERS: Chapter[] = [
 ];
 CHAPTERS.forEach(checkChapter);
 
-/** Stage 32 is not there yet: the first chapter opens by itself until it is linked. */
 const CHAPTER_IDS = [
-  ['l3s33a_intro', 'l3s33a_intro', 'l3s33a_end', ['hsk3_0033', 'hsk3_0133', 'hsk3_0449', 'hsk3_0234', 'hsk3_0178', 'hsk3_0049', 'hsk3_0091']],
+  ['l3s32c_end', 'l3s33a_intro', 'l3s33a_end', ['hsk3_0033', 'hsk3_0133', 'hsk3_0449', 'hsk3_0234', 'hsk3_0178', 'hsk3_0049', 'hsk3_0091']],
   ['l3s33a_end', 'l3s33b_intro', 'l3s33b_end', ['hsk3_0259', 'hsk3_0332', 'hsk3_0375', 'hsk3_0237', 'hsk3_0090', 'hsk3_0088', 'hsk3_0151']],
   ['l3s33b_end', 'l3s33c_intro', 'l3s33c_end', ['hsk3_0226', 'hsk3_0152', 'hsk3_0223', 'hsk3_0175', 'hsk3_0116', 'hsk3_0264']],
 ] as const;

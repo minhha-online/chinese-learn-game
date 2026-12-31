@@ -5,6 +5,7 @@ import { canHear, muted, say, setMuted, startAudio } from '../audio';
 import { about, HZ } from '../content/content';
 import { clamp } from '../game/math';
 import type { Both } from '../game/types';
+import { spelled } from '../game/words';
 import type { Who } from '../world/models';
 import { cam } from '../world/scene';
 import { busy, choose, deaf, dist, g, goOn, help, kindName, me, peek, plug, q, save, step, store, T, targets, V, waits, type Target } from './play';
@@ -36,8 +37,8 @@ const parted = (zh: string): string => (zh.match(/“?[^，。！？：…“]+[
 /** A Chinese text with as much help as the player still needs. */
 function shown(zh: string): { html: string; hidden: boolean } {
   const a = about(zh), h = help(zh);
-  if (!a) return { html: `<div class="line" style="text-wrap:balance">${step().clauses ? parted(zh) : whole(zh)}</div>`, hidden: false };
-  return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line" style="text-wrap:balance">${step().clauses ? parted(zh) : whole(zh)}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
+  if (!a) return { html: `<div class="line" style="text-wrap:balance">${step().clauses ? parted(spelled(zh)) : whole(spelled(zh))}</div>`, hidden: false };
+  return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line" style="text-wrap:balance">${step().clauses ? parted(spelled(zh)) : whole(spelled(zh))}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
 }
 const safe2 = (s: string): string => [...s].map(safe).join('');
 

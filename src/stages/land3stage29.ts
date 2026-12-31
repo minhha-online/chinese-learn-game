@@ -307,14 +307,14 @@ const TWO: Record<string, Step> = {
   })),
   l3s29b_ink1: hall(mend({
     who: 'tripitaka', words: ['邮件', '邮箱', '号码', '丢'], trace: true, hide: true, next: 'l3s29b_boxes',
-    get only() { return { 邮: PARTS.邮, 箱: PARTS.箱, 码: PARTS.码, ...gaps({ 件: [2, 3, 4, 5], 号: [3, 4], 丢: [1, 2, 3, 4, 5] }) }; },
+    get only() { return { 邮: PARTS.邮, 箱: PARTS.箱, 码: PARTS.码, ...gaps({ 件: [2, 3, 4, 5], 丢: [1, 2, 3, 4, 5] }) }; },
     holes: [
-      { hz: '看邮件', at: [1, 2], caption: V('đọc email', 'reading an email'), line: '邮件' },
+      { hz: '看邮件', at: 2, caption: V('đọc email', 'reading an email'), line: '邮件' },
       { hz: '我的邮箱', at: [2, 3], caption: V('hộp thư của mình', 'my mailbox'), line: '邮箱' },
-      { hz: '你的号码', at: [2, 3], caption: V('số của bạn', 'your number'), line: '号码' },
+      { hz: '你的号码', at: 3, caption: V('số của bạn', 'your number'), line: '号码' },
       { hz: '票丢了', at: 1, caption: V('mất vé rồi', 'the ticket is lost'), line: '丢' },
     ],
-    say: i => [V('Con dấu bưu điện đè nhòe hết chữ! “Đọc email”: 邮, rồi 件.', 'The postmarks have blotted the words! “Reading an email”: 邮, then 件.'), V('“Hộp thư của mình”: 邮, rồi 箱.', '“My mailbox”: 邮, then 箱.'), V('“Số của bạn”: 号, rồi 码.', '“Your number”: 号, then 码.'), V('“Mất vé rồi”: 丢.', '“The ticket is lost”: 丢.')][i],
+    say: i => [V('Con dấu bưu điện đè nhòe hết chữ! “Đọc email”: 件.', 'The postmarks have blotted the words! “Reading an email”: 件.'), V('“Hộp thư của mình”: 邮, rồi 箱.', '“My mailbox”: 邮, then 箱.'), V('“Số của bạn”: 码.', '“Your number”: 码.'), V('“Mất vé rồi”: 丢.', '“The ticket is lost”: 丢.')][i],
     after: V('Số trên bức thư đã rõ lại! Nghe loa đọc nào.', 'The number on the letter is clear again! Now listen to the speaker.'),
   })),
   l3s29b_boxes: hall(delivery()),
@@ -448,7 +448,7 @@ const tagStep = (): Step => {
     after: V('Tách! Khóa bật ra trong tay An An. Người gửi trên nhãn lại là… Quỷ Nuốt Chữ?', 'Click! The latch opens in An’s hands. And the sender on the label is… the Word-Eater?'),
     enter: () => { back = false; busy = false; place(0, 5.2); q.look = 0; lay(); },
     go: () => busy ? [] : [
-      { x: 0, z: 1.1, reach: 1.2, y: 3.1, id: 'swap', button: V('Tráo hai con dấu', 'Swap the stamps'), act: () => { back = !back; sfx.tap(); lay(); burst(0, 1.6, .4, 16, GOLD); q.msg = back ? V('Giờ nhãn ghi: từ Quỷ Nuốt Chữ, tới An An.', 'Now the label says: from the Word-Eater, to An.') : V('Giờ nhãn ghi: từ An An, tới Quỷ Nuốt Chữ.', 'Now the label says: from An, to the Word-Eater.'); paint(); } },
+      { x: 0, z: 1.1, reach: 1.2, y: 3.1, id: 'swap', poor: back, button: V('Tráo hai con dấu', 'Swap the stamps'), act: () => { back = !back; sfx.tap(); lay(); burst(0, 1.6, .4, 16, GOLD); q.msg = back ? V('Giờ nhãn ghi: từ Quỷ Nuốt Chữ, tới An An.', 'Now the label says: from the Word-Eater, to An.') : V('Giờ nhãn ghi: từ An An, tới Quỷ Nuốt Chữ.', 'Now the label says: from An, to the Word-Eater.'); paint(); } },
       { x: -3.4, z: 1.2, reach: 1.3, y: 3, id: 'an', button: V('Trao cho An An', 'Give it to An'), poor: !back, act: () => {
         if (back) { burst(-3.4, 1.6, .4, 44, GOLD, 6); solved(lineOf('l3s29_to_an')); return; }
         tellIt(V('Khóa không nhúc nhích. Trên nhãn, An An là người GỬI. Tráo hai con dấu đã!', 'The latch does not move. On the label, An is the SENDER. Swap the stamps first!'));
@@ -577,7 +577,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Vali mở ra. Từ lớp lót thò ra một tấm vé, cho chuyến tàu đã chạy hôm qua! An An giơ nó lên ánh đèn: nhà ga in trên vé cứ lớn dần, lớn dần…', 'The case opens. Out of the lining sticks a ticket, for a train that left yesterday! An holds it up to the light: the station printed on it grows, and grows…'),
   }))),
   l3s29c_end: hall({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(LETTER_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s30a_intro', watch: () => ROOM, card: () => wonCard(LETTER_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s29a_intro') }],
     enter: () => { show('ltstation', -3.1, -4.2, 1.35); show('ltopen', .2, -3.7, .85); an(-1.1, -2.4, { r: -.2, mood: 'cheer' }); it(2, -2.4, { r: -.4 }); place(4.9, .7); tomorrow(...LETTER_C); sfx.win(); later(.6, () => say(lineOf('l3s29_got_letter'))); },
     say: V('Con dấu sân ga đã đóng. Nhà ga trên tấm vé giờ to vừa đủ để bước vào, và một chuyến tàu của hôm qua đang chờ. Mai mình đi tiếp nhé!', 'The platform stamp is won. The station on the ticket is now big enough to walk into, and yesterday’s train is waiting. To be continued!'),

@@ -106,4 +106,4 @@ Code: `src/stages/land3stage33.ts`, `src/world/roomzero.ts`; lines: `data/stages
 - **33B.** When the power fails, only the lit stairs, the bathroom light, the air conditioner and the clerk's own lamp are left. The clerk asks for one at a time. Any other wakes the paper rooster.
 - **33C.** The clerk asks for the player's opinion of the room, and both answers go on. Then the desk computer is started, card 0 is taken from cards 0, 3 and 8, and the glowing screen is turned off. Turning off the desk computer instead only means starting it again, with the card still in it. None of this scene counts as a mistake.
 - 员 and 室 are credited alone, in 服务员 and 教室. The first writing board of each chapter asks only for the key character of each word, so that nobody writes 80 strokes in a row.
-- The film shows the house behind the screen and the neighbour with one chair. `l3s33c_end` has no way on yet: Stage 34 links it to `l3s34a_intro`.
+- The film shows the house behind the screen and the neighbour with one chair. Connected after Stage 32 (`l3s32c_end -> l3s33a_intro`); Stage 34 links `l3s33c_end` to `l3s34a_intro`.
