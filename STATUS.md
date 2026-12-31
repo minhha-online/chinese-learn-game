@@ -33,6 +33,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 57, Sixty seconds to the hour | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-57` ([plan](design/stage-57-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 56, whose `rv_s56c_end` must lead on to `rv_s57a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 错过 is read with a full fourth tone. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 58, The circular detour | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-58` ([plan](design/stage-58-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 57, whose `rv_s57c_end` must lead on to `rv_s58a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 过了桥 and 得加油 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 59, The suitcase in the sky | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-59` ([plan](design/stage-59-plan.md)). Being built there; connects after Stage 58 |
+| Stage 60, Twenty keys and no guests | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-60` ([plan](design/stage-60-plan.md)). Being built there; connects after Stage 59 |
 
 ## Stages
 
@@ -97,7 +98,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 57, Sixty seconds to the hour | doing | - | See "Going on now" |
 | 58, The circular detour | doing | - | See "Going on now" |
 | 59, The suitcase in the sky | doing | - | See "Going on now" |
-| 60, Twenty keys and no guests | todo | - | [Plan](design/stage-60-plan.md) ready. Connect after Stage 59 |
+| 60, Twenty keys and no guests | doing | - | See "Going on now" |
 | 61, Return to nobody | todo | - | [Plan](design/stage-61-plan.md) ready. Connect after Stage 60 |
 | 62, The waterfall on a stamp | todo | - | [Plan](design/stage-62-plan.md) ready. Connect after Stage 61 |
 | 63, Rain on a dry day | todo | - | [Plan](design/stage-63-plan.md) ready. Connect after Stage 62 |
@@ -166,6 +167,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 60.
 - 2026-12-31, Claude: Stage 58 is built and tested on its branch and waits its turn after Stage 57.
 - 2026-12-31, Claude: claimed Stage 59.
 - 2026-12-31, Claude: Stage 57 is built and tested on its branch and waits its turn after Stage 56.
@@ -175,4 +177,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: stage migration 2.1: the two shared text helpers moved out of the Night School.
 - 2026-12-31, Claude: claimed Stage 57.
 - 2026-12-31, Claude, scheduled: Stage 34 is on `main` after Stage 33 (`l3s33c_end -> l3s34a_intro`), with 20 new words; every test passed there.
-- 2026-12-31, Claude: stage migration, 0.1 to 1.3. The table of stages is written and checked by itself, a new stage gets its row with `npm run index:stages`, and old saves have a test.
