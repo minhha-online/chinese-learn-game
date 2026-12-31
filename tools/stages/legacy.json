@@ -49,5 +49,6 @@
   "48": {"world":["src/world/gala.ts"],"lines":["data/stages/gala_lines.json"],"tests":["tests/integration/land3stage48.spec.ts"]},
   "49": {"world":["src/world/ferry.ts"],"lines":["data/stages/ferry_lines.json"],"tests":["tests/integration/land3stage49.spec.ts"]},
   "50": {"world":["src/world/tally.ts"],"lines":["data/stages/tally_lines.json"],"tests":["tests/integration/land3stage50.spec.ts"]},
-  "51": {"world":["src/world/press.ts"],"lines":["data/stages/press_lines.json"],"tests":["tests/integration/land3stage51.spec.ts"]}
+  "51": {"world":["src/world/press.ts"],"lines":["data/stages/press_lines.json"],"tests":["tests/integration/land3stage51.spec.ts"]},
+  "52": {"world":["src/world/shutter.ts"],"lines":["data/stages/shutter_lines.json"],"tests":["tests/integration/land3stage52.spec.ts"]}
 }

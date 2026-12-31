@@ -96,6 +96,8 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
+        if key == "hsk3_0471":  # 只 as zhǐ, only
+            return "ㄓ十3"
         if key == "hsk3_0174":  # 还 as huán, to give back
             return "ㄏ万2"
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light

@@ -61,6 +61,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 49 | [The quiet bank](../design/stage-49-plan.md) | [land3stage49](../src/stages/land3stage49.ts) | [ferry](../src/world/ferry.ts) | [ferry](../data/stages/ferry_lines.json) | [land3stage49](../tests/integration/land3stage49.spec.ts) | l3s49a, l3s49b, l3s49c |
 | 50 | [A class of twenty-one](../design/stage-50-plan.md) | [land3stage50](../src/stages/land3stage50.ts) | [tally](../src/world/tally.ts) | [tally](../data/stages/tally_lines.json) | [land3stage50](../tests/integration/land3stage50.spec.ts) | l3s50a, l3s50b, l3s50c |
 | 51 | [The line under the picture](../design/stage-51-plan.md) | [land3stage51](../src/stages/land3stage51.ts) | [press](../src/world/press.ts) | [press](../data/stages/press_lines.json) | [land3stage51](../tests/integration/land3stage51.spec.ts) | l3s51a, l3s51b, l3s51c |
+| 52 | [The invitation that can say no](../design/stage-52-plan.md) | [land3stage52](../src/stages/land3stage52.ts) | [shutter](../src/world/shutter.ts) | [shutter](../data/stages/shutter_lines.json) | [land3stage52](../tests/integration/land3stage52.spec.ts) | l3s52a, l3s52b, l3s52c |
 <!-- /stages -->
 
 ## What to open next

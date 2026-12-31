@@ -593,7 +593,7 @@ const THREE: Record<string, Step> = {
     text: () => V(`${itsName()} gạch dòng cũ đi, và viết dòng mới: không phải một câu khẳng định, mà là một câu hỏi. Mực thấm sang mặt sau, và ở đó hiện ra nét chữ của lá thư dưới giếng!`, `${itsName()} crosses out the old line, and writes a new one: not a statement this time, but a question. The ink shows through on the back, and there, underneath, is the letter from the well!`),
   })), .8),
   l3s51c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PRESS_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s52a_intro', watch: () => ROOM, card: () => wonCard(PRESS_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s51a_intro') }],
     enter: () => { show('cpdraft', -2.4, -3.8, .95); it(.4, -2.6, { r: -.2, mood: 'cheer' }); lin(2.2, -2.6, { r: -.4, mood: 'wave' }); place(4.9, .7); tomorrow(...PRESS_C); sfx.win(); later(.6, () => say(lineOf('l3s51_join'))); },
     say: V('Đã hỏi “còn ai muốn đi cùng không”, thì phải có chỗ cho cả câu “có” lẫn câu “không”. Cô Lâm muốn tìm một cách trả lời như thế. Mai mình đi xem nhé!', 'If we ask “who else would like to join us”, there has to be room for a yes, and for a no. Lin wants a way to answer either. To be continued!'),
