@@ -35,6 +35,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 63, Rain on a dry day | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vpd3ir-stage-63` ([plan](design/stage-63-plan.md)). Built there: three chapters, 20 new words, voices; its 160 browser tests and 186 unit tests passed. Waiting its turn: connects after Stage 62. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 64, Breakfast at midnight | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-b7tkkh` ([plan](design/stage-64-plan.md)), which starts from the Stage 63 branch: three chapters, 20 new words, voices. Its 160 browser tests, the story test, the 187 unit tests and the build pass there. Waiting its turn: connects after Stage 63, whose `rv_s63c_end` must lead on to `rv_s64a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 65, The missing flavour | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-rrki91` ([plan](design/stage-65-plan.md)), which starts from the Stage 64 branch: three chapters, 20 new words, voices. Its 164 browser tests, the story test, the 188 unit tests and the build pass there. Waiting its turn: connects after Stage 64, whose `rv_s64c_end` must lead on to `rv_s65a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
+| Stage 66, Two prices for one packet | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fwpfjj` ([plan](design/stage-66-plan.md)). Being built there; connects after Stage 65 |
 
 ## Stages
 
@@ -105,7 +106,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 63, Rain on a dry day | doing | - | See "Going on now" |
 | 64, Breakfast at midnight | doing | - | See "Going on now" |
 | 65, The missing flavour | doing | - | See "Going on now" |
-| 66, Two prices for one packet | todo | - | [Plan](design/stage-66-plan.md) ready. Connect after Stage 65 |
+| 66, Two prices for one packet | doing | - | See "Going on now" |
 | 67, The weight of a shadow | todo | - | [Plan](design/stage-67-plan.md) ready. Connect after Stage 66 |
 | 68, The press that works overtime | todo | - | [Plan](design/stage-68-plan.md) ready. Connect after Stage 67 |
 | 69, Read that line again | todo | - | [Plan](design/stage-69-plan.md) ready. Connect after Stage 68 |
@@ -173,6 +174,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 66.
 - 2026-12-31, Claude: stage migration 2.4: the scenery makers moved into src/world/art.ts. Phase 2 is done.
 - 2026-12-31, Claude: Stage 65 is built and tested on its branch and waits its turn after Stage 64.
 - 2026-12-31, Claude, scheduled: Stage 40 is connected after Stage 39 (`l3s39c_end -> l3s40a_intro`), with 20 new words.
@@ -182,4 +184,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 63 is built and tested on its branch and waits its turn after Stage 62.
 - 2026-12-31, Claude, scheduled: Stage 39 is on `main` after Stage 38 (`l3s38c_end -> l3s39a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: stage migration 2.3: the four-in-a-row and feedback mechanics moved into src/play/.
-- 2026-12-31, Claude: Stage 61 is built and tested on its branch and waits its turn after Stage 60.
