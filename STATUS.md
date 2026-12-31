@@ -153,7 +153,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | On [Phase 0.1](docs/stage-migration-plan.md#0--protect-ongoing-development): detect numbered step IDs in handover and add regression tests. |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, handover sees numbered step names (`l3s31a_intro`) in flat files and in folders; 19 handover tests pass and the real board shows no new clash. On 0.2 now, the baseline ([plan](docs/stage-migration-plan.md#0--protect-ongoing-development)). Then 1.1 to 1.3, then 2.1. No stage has moved |
 
 ## Waiting for the person
 

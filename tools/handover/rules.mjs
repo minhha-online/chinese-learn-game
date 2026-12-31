@@ -62,8 +62,11 @@ export function commonFiles(git) {
   return (a, b) => new Set(list(git('merge-base', '--all', a, b)).flatMap(tree));
 }
 
-/** The names of the steps that a stage's code makes, such as ya_intro. */
-export const stepsIn = code => [...code.matchAll(/^\s*(?:\{ )?([a-z]{2}_\w+)\s*:/gm)].map(m => m[1]);
+/**
+ * The names of the steps that a stage's code makes: ya_intro, or with its land, stage and chapter in front, l3s31a_intro.
+ * A name counts where it opens a line. Steps that the game makes while it runs are not here: addSteps in src/play/play.ts checks those.
+ */
+export const stepsIn = code => [...code.matchAll(/^\s*(?:\{ )?((?:[a-z]{2}|l\d+s\d+[a-z])_\w+)\s*:/gm)].map(m => m[1]);
 
 /** STATUS.md with one more claim, or an error that says why the stage is not free. */
 export function claim(status, { n, who, branch, date }) {
