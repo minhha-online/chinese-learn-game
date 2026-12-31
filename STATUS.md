@@ -180,7 +180,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1, 3.2 (`src/story/resume.ts`) and 3.3 (`src/play/meadow/`: timers, support and lifecycle; `picnic.ts` still passes the old names on). No stage folder has moved. **Test game** passed with 3.3. Now on 3.4, separate scene installation, one scene at a time |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, Phases 1 and 2, 3.1 to 3.3, and the interface of 3.4: `addScene` (`src/world/scenes.ts`) installs a new stage's scene and props without editing `world/picnic.ts`. 3.5 is met so far: old names are still passed on. Left of 3.4: moving the scenes already in `world/picnic.ts`, which waits until the unconnected stage branches (about 40 edit its long lists) are in. Next: Phase 4, the Stage 31 pilot, after **Test game** passes |
 | Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
 | A0 · Protect existing browser saves | Claude (accounts thread), 2026-12-31 | doing | [First assignment](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). Cover read and write failures, preserve old saves and show a bilingual warning. Next A1 and A2. |
 
@@ -195,6 +195,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, migration: a new stage can install its scenery with `addScene` (3.4); old scenes move once waiting stages are in.
 - 2026-12-31, Claude: claimed Stage 94.
 - 2026-12-31, Codex: published the [account and personal learning path plan](docs/accounts-and-personal-paths.md). Start with A0. Implementation remains to do.
 - 2026-12-31, Claude: Stage 89, The survey of nobody, is built and tested on its branch and waits its turn after Stage 88.
@@ -204,4 +205,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 88 is built and tested on its branch and waits its turn after Stage 87.
 - 2026-12-31, Claude: claimed Stage 91.
 - 2026-12-31, Claude: claimed Stage 90.
-- 2026-12-31, Claude: Stage 86, A forest on the wire, is built and tested on its branch and waits its turn after Stage 85.
