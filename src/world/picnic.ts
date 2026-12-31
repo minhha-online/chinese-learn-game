@@ -51,6 +51,7 @@ import { letterProp, sortingHall, type LetterProp } from './letter';
 import { stationHall, stationProp, type StationProp, type StationState } from './land3stage30';
 import { WEAR, WARES, shop, type Ware, type Wear } from './shop';
 import { addPlace, cast, world } from './scene';
+import { addedProp, isAdded, sceneHost, type Added } from './scenes';
 
 export type Drink = 'tea' | 'milk' | 'water';
 /** drink: what is in the hands. foam: milk above the lip. bite: an apple in the hands. bowl: a bowl of food. book: an open book in the hands. phone: a telephone receiver at the ear. full: the Word-Eater keeps its mouth shut over something. sit: legs crossed on the cloth. wears: what the Word-Eater has on. */
@@ -68,7 +69,7 @@ export type Thing = Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp |
 /** Fails to compile when a thing of Stage 24 has the name of an older one: model() would show the older one. */
 const apart: Extract<NoodleProp, Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp | RaceProp | DoorProp | HotelProp | Classy | MinuteProp | KitchenProp | Ware | Food | Drink> extends never ? true : false = true; void apart;
 /** What stands where. open: a hamper with its lid up. crown: the cow is a guest now. */
-export const spread = new Map<Thing, { x: number; z: number; y?: number; r?: number; open?: boolean; crown?: boolean; size?: number }>();
+export const spread = new Map<Thing | Added, { x: number; z: number; y?: number; r?: number; open?: boolean; crown?: boolean; size?: number }>();
 /** The lantern at the end: the word on it, and how far it has risen, 0 to 1. The hour is as in setSky. */
 export const evening: { word: string; rise: number; day: number } = { word: '', rise: 0, day: .4 };
 /** Where all this stands (track: the sports field of the school, Stage 23): on the meadow, in the middle of the lantern festival, in the quiet lane behind it (Stage 11), in the tailor's shop (Stage 12), in the classroom of the night school (Stage 13), in the yard of the hospital (Stage 15), in the room behind the clock of the tower (Stage 16), on the bank of the river (Stage 18), at the village well bus stop (Stage 19), at the chalk doorway on the bus (Stage 20), in the street that unrolls at lunchtime (Stage 24), in the pharmacy (Stage 25), in the first driver's kitchen (Stage 26, where unfold is the street outside), in the hotel inside a bag (Stage 21), in the classroom of An's school by day (Stage 22), in the sorting hall under the well (Stage 29), at the departure board and tiny platform (Stage 30, where station is how these are), in the carriage under the folding map (Stage 31), at the zebra crossing in a photograph (Stage 32), or in the hotel with a room zero (Stage 33), or in the house that came out of a suitcase (Stage 34), or in the dining room of the empty chair (Stage 35), or in the market of the cake by the half kilo (Stage 36), or in the puppet workshop (Stage 37), or in the animal park (Stage 38), or in the garden of the four seasons (Stage 39), or in the yard of the school whose class never leaves (Stage 40), or in the library (Stage 41), or on the sports ground (Stage 42), or in the clinic ward (Stage 43), or in the photo studio (Stage 44), or in the kitchen with the album (Stage 45), or in the room of the newspaper (Stage 46), or in the town office (Stage 47), or at the gala (Stage 48), or on the quay (Stage 49), or in the print shop (Stage 51), or in the hall of the invitation (Stage 52), or in the square by the well (Stage 53). pupil: how the one outside its window is seen. bank: how it is at the river. robe: the coat still hangs in the shop's window. ticks: when the clock began to run again, or null while it stands. unfold: how far the paper bus ticket strip has unrolled (0..3). hotel: whether the upstairs luggage-rack hotel lights up. */
@@ -136,9 +137,14 @@ function nameLamp(text: string): THREE.Group {
   });
   live(M(g, geo('nametag', () => new THREE.PlaneGeometry(1.38, .92)), mat(0xffffff, { k: 'tag' + text, map }), 0, 1.4, .56)); return g;
 }
-const made = new Map<Thing, THREE.Group>();
+const made = new Map<Thing | Added, THREE.Group>();
+/** A prop of a scene a stage added (world/scenes.ts). One that breathes is left as it is; the others are packed. */
+function addedModel(k: Added): THREE.Group {
+  const g = addedProp(k); if (!g.userData.breathe) pack(g); g.visible = false; world.add(g); made.set(k, g); return g;
+}
 /** The model of a thing, made at the first call. */
-function model(k: Thing): THREE.Group {
+function model(k: Thing | Added): THREE.Group {
+  if (isAdded(k)) return made.get(k) ?? addedModel(k);
   let g = made.get(k);
   if (!g) { const what = counted(k) || k.startsWith('l30') || k.startsWith('mvdust') ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? raceProp(what) ?? doorProp(what) ?? noodleProp(what) ?? hotelProp(what) ?? classy(what) ?? minuteProp(what) ?? kitchenProp(what) ?? journeyProp(what) ?? onemoreProp(what) ?? letterProp(what) ?? stationProp(what) ?? mapProp(what) ?? crossingProp(what) ?? roomProp(what) ?? movingProp(what) ?? dinnerProp(what) ?? marketProp(what) ?? puppetProp(what) ?? parkProp(what) ?? seasonProp(what) ?? classProp(what) ?? libraryProp(what) ?? sportsProp(what) ?? wardProp(what) ?? studioProp(what) ?? albumProp(what) ?? paperProp(what) ?? officeProp(what) ?? galaProp(what) ?? ferryProp(what) ?? tallyProp(what) ?? pressProp(what) ?? shutterProp(what) ?? portraitProp(what) ?? MADE[what](); if (!/^(om|mn|kn|jy|lt|mp|zc|rz|mv|dn|ck|tl|pk|fs|cg|lb|gm|wd|zl|al|np|tw|gl|fy|cp|iv|gw)/.test(what) && !['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep', 'thisone'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
   return g;
@@ -179,11 +185,13 @@ function build(): PicnicPlace {
   const lamp = live(new THREE.Group()); lanternOn(lamp, 0, 0, 0); pack(lamp); lamp.scale.setScalar(3.4); root.add(lamp);
   const words = new Map<string, THREE.Group>();
   const written = (w: string): THREE.Group => { let g = words.get(w); if (!g) { g = live(new THREE.Group()); [...w].forEach((ch, i, l) => M(g!, hanziGeo(ch), mat(0xfff1cf, { glow: .8 }), (i - (l.length - 1) / 2) * .62, 0, 0, 0, 0, 0, .62)); root.add(g); words.set(w, g); } return g; };
+  const added = sceneHost(root);
   addPlace(root);
 
   return {
     root, solids: [[5.9, -7.4, .7]], bounds: { x: 0, z: 0, r: 8.6 },
     draw: t => {
+      added(scenery.now, t);
       field.visible = scenery.now === 'field'; fair.visible = scenery.now === 'fair'; lane.visible = scenery.now === 'lane'; tailors.visible = scenery.now === 'shop'; classroom.visible = scenery.now === 'school'; hospital.visible = scenery.now === 'yard'; tower.visible = scenery.now === 'clock'; river.visible = scenery.now === 'river'; if (river.visible) river.userData.flow(t, scenery.bank); stop.visible = scenery.now === 'stop'; track.visible = scenery.now === 'track'; doorway.visible = scenery.now === 'door'; street.visible = scenery.now === 'noodle'; hall.visible = scenery.now === 'hotel'; chemist.visible = scenery.now === 'chemist'; galley.visible = scenery.now === 'kitchen'; if (galley.visible) galley.userData.run(t, scenery.unfold); tailors.userData.robe.visible = scenery.robe;
       if (tower.visible) { if (scenery.ticks === 0) scenery.ticks = t; tower.userData.run(t, scenery.ticks === null ? null : Math.min(1, (t - scenery.ticks) / 2) + Math.max(0, t - scenery.ticks - 2) / 60); }
       dayclass.visible = scenery.now === 'class'; if (dayclass.visible) dayclass.userData.pupil(t, scenery.pupil);
@@ -254,3 +262,5 @@ export const picnic = (): PicnicPlace => built ??= build();
 export const leftOut = (): string[] => [...made].filter(([, o]) => o.visible).map(([k]) => k);
 /** Takes everybody and everything away: what a step needs, it puts out itself. */
 export function clearCloth(): void { spread.clear(); for (const o of made.values()) o.visible = false; for (const k of Object.keys(guests) as Who[]) delete guests[k]; }
+/** Takes the player's surroundings to a scene a stage added. Every step begins on the meadow again (play/meadow/life.ts). */
+export const showScene = (name: Added): void => { (scenery as { now: string }).now = name; };

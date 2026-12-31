@@ -69,6 +69,7 @@ import './stages/land3stage52';
 import './stages/land3stage53';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { bookOpen } from './book/book';
+import { warningOpen } from './play/savewarn';
 import { plugStages } from './book/stages';
 import { CHAPTER1 as CLOUD1, CHAPTER2 as CLOUD2 } from './stages/cloud';
 import { CHAPTER1 as DAY1, CHAPTER2 as DAY2 } from './stages/day';
@@ -128,7 +129,7 @@ onLang(() => setTitles({}));
 
 /** One sixtieth of a second. */
 function step(): void {
-  if (bookOpen()) { hit.clear(); down.clear(); takeTap(); return; } // the story waits while My Words is open
+  if (bookOpen() || warningOpen()) { hit.clear(); down.clear(); takeTap(); return; } // the story waits while My Words or a warning is open
   if (feelStep(STEP)) return; // keys and taps wait
   g.t += STEP; talk.t = Math.max(0, talk.t - STEP);
   if (hit.has('KeyL')) toggleLang();
