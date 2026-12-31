@@ -16,5 +16,11 @@
   {"from":"src/world/journey.ts","names":["computer","doll","foot","live","pack","plane","sheet","text","Draw"],"now":"src/world/art.ts"},
   {"from":"src/stages/picnic.ts","names":["later"],"now":"src/play/meadow/timers.ts"},
   {"from":"src/stages/picnic.ts","names":["hour","onLeavePicnic","onMeadow","place","storyNow","titleOfStep"],"now":"src/play/meadow/life.ts"},
-  {"from":"src/stages/picnic.ts","names":["begin","fit","speech","tomorrow"],"now":"src/play/meadow/support.ts"}
+  {"from":"src/stages/picnic.ts","names":["begin","fit","speech","tomorrow"],"now":"src/play/meadow/support.ts"},
+  {"from":"src/stages/picnic.ts","names":["TABLE","tell"],"now":"src/play/meadow/steps.ts"},
+  {"from":"src/stages/feast.ts","names":["craft","gaps","guess","impostor","lies","order","teach"],"now":"src/play/meadow/steps.ts"},
+  {"from":"src/stages/lost.ts","names":["at","beside"],"now":"src/play/meadow/steps.ts"},
+  {"from":"src/stages/journey.ts","names":["readTo"],"now":"src/play/meadow/steps.ts"},
+  {"from":"src/stages/shop.ts","names":["hears"],"now":"src/play/meadow/steps.ts"},
+  {"from":"src/stages/stop.ts","names":["hearFour"],"now":"src/play/meadow/steps.ts"}
 ]

@@ -19,12 +19,13 @@ import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { tell } from './picnic';
 import { hearFour } from './stop';
-import * as shared from '../play/rows';
 import { counted, fresh, poof, told } from '../play/feedback';
 import { hour, onMeadow, place } from '../play/meadow/life';
 import { tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
 import { type Call, type Notice, type Row, one } from '../play/rows';
+import { readTo } from '../play/meadow/steps';
+export { readTo };
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
 export { counted, one, told };
@@ -53,8 +54,6 @@ const swimmer = (x: number, z: number, more: Partial<Guest> = {}): void => put('
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.1) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 
-/** shared.readTo on this meadow. */
-export const readTo = (o: Parameters<typeof shared.readTo>[1]): Step => shared.readTo({ later, place }, o);
 
 // ---- Chapter 27A: Bird's-eye view -------------------------------------------------------------------------------------------------------
 const SKIES: Row = {

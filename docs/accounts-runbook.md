@@ -1,6 +1,6 @@
 # Accounts runbook
 
-How to run the accounts of [accounts and personal paths](accounts-and-personal-paths.md): set them up, change the database, back it up, restore it and delete an account. The code is ready and the two hosted projects exist with their database. **Accounts are still off for players**: the mail sender, the sign-in settings and the repository variables are missing ([where it stands](#where-it-stands)).
+How to run the accounts of [accounts and personal paths](accounts-and-personal-paths.md): set them up, change the database, back it up, restore it and delete an account. The code is ready and the two hosted projects exist with their database. **Accounts are not yet on for everyone**: they are being tried at a separate address ([where it stands](#where-it-stands)).
 
 ## What is in the repository
 
@@ -15,7 +15,7 @@ Without the first three settings a build carries no account code and progress st
 
 ## Where it stands
 
-2026-12-31. Both projects are on Supabase's free plan, in Singapore. Free allows two, so there is no room for a third.
+2027-01-01. Both projects are on Supabase's free plan, in Singapore. Free allows two, so there is no room for a third.
 
 | | Staging | Players |
 |---|---|---|
@@ -28,10 +28,10 @@ Without the first three settings a build carries no account code and progress st
 |---|---|
 | 1. Two projects | Done |
 | 2. Database | Done on both: the three migrations, under the version numbers of the files, so `db push` has nothing to repeat |
-| 3. Mail | **Waiting for the owner**: a mail service, its account and its password |
-| 4. Sign-in settings | Anonymous sign-ins and Google are off. **Waiting for the owner**: site address, code length, mail templates, in both projects |
-| 5. The website | **Waiting for the owner**, after a mailed code has worked on staging |
-| 6. Two real devices | Not done |
+| 3. Mail | Done on both: Brevo (the owner's account, free plan, 300 mails a day), sender name "The Stolen Words". Brevo replaces the Gmail sender address with one of its own |
+| 4. Sign-in settings | Done on both: 6-digit code, one hour, both mail templates, subject "Mã đăng nhập · Your sign-in code". Site and redirect address set on players only. Anonymous sign-ins and Google are off. A code mailed from staging was delivered |
+| 5. The website | **Trying out**: `play-online.yml` carries the players project's two public values and `VITE_ACCOUNTS=test`, so sign-in shows only at <https://minhha-online.github.io/chinese-learn-game/?accounts=on>. For everyone: change `'test'` to `'on'` there, after the owner's yes |
+| 6. Two real devices | Not done: the owner does it at the try-out address |
 
 ## Setting up the hosted project (the owner's steps)
 
@@ -115,4 +115,4 @@ The repository's database tests need a direct database connection for many cases
 
 ## Not checked
 
-Mail delivery and signing in with a code, a wrong or old code, downloading progress and deleting the account by the game's buttons on the hosted project, starring a word there, the Google provider, two physical devices, Safari on an iPhone, the Vietnamese wording by a native speaker, load, quota alerts, and restoring a backup (it needs an empty project, and the free plan's two are in use).
+Signing in with a mailed code, a wrong or old code, downloading progress and deleting the account by the game's buttons on the hosted project, starring a word there, the Google provider, two physical devices, Safari on an iPhone, the Vietnamese wording by a native speaker, load, quota alerts, and restoring a backup (it needs an empty project, and the free plan's two are in use).

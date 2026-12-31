@@ -4,36 +4,34 @@ import { muted, say, sfx } from '../audio';
 import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { pictureCard, wonCard } from '../play/cards';
-import { WIDE, YARD, byEar, type Craft, type Heard, type Stand } from '../play/craft';
+import { WIDE, YARD, byEar, type Heard, type Stand } from '../play/craft';
 import { hunt } from '../play/crowd';
 import { fresh, poof } from '../play/feedback';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, to, type Focus, type Step } from '../play/play';
-import { clearCloth, scenery, spread, type Guest } from '../world/picnic';
+import { clearCloth, spread, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
 import { askerName, craft, gaps, impostor, lies, no, teach, wish } from './feast';
 import { itsName } from './name';
 import { serve, tell, type Wish } from './picnic';
 import { about, readable } from '../play/listen';
-import { hour, onMeadow, place } from '../play/meadow/life';
+import { onMeadow, place } from '../play/meadow/life';
 import { fit, speech, tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
 import { child, mother, put, show } from '../play/props';
 import { CLOTH, near } from '../play/views';
+import { at, beside } from '../play/meadow/steps';
+export { at, beside };
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
 export { about, child, mother, readable };
 
 /** The new words of the three chapters. */
 export const POLITE = ['请问', '找', '哪里', '对不起', '没关系', '不客气'], PLACES = ['这儿', '那儿', '这里', '那里', '这边', '那边', '边'], HOME = ['前', '后', '外', '到'];
-const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], NIGHT = -.42;
+const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
 const MING = V('Tiểu Minh', 'Xiaoming'), MOTHER = V('Người mẹ', 'The mother'), WOMAN = V('Người phụ nữ áo cam', 'The woman in orange');
-/** The step takes place at the festival, or in the lane behind it. */
-export const at = (where: typeof scenery.now) => (s: Step): Step => { const { enter } = s; s.enter = () => { scenery.now = where; hour(NIGHT); enter?.(); }; return s; };
 const fair = at('fair'), lane = at('lane');
-/** The place is put back by who: they stand beside the boards, in front of nobody. */
-export const beside = (who: () => void): Craft => ({ ...craft, settle: () => { clearCloth(); who(); } });
 const shine = (y = 1.6): void => burst(0, y, -2, 28, GOLD);
 const small = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, more);
 /** Pigsy, the child and the Word-Eater, who came along. */

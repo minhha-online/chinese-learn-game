@@ -2,7 +2,7 @@
 import { accountsConfig } from './account/config';
 
 /** Read here as well as in accountsConfig(), so that a build without accounts leaves their code out. */
-const BUILT_IN = import.meta.env.VITE_ACCOUNTS === 'on';
+const BUILT_IN = import.meta.env.VITE_ACCOUNTS === 'on' || import.meta.env.VITE_ACCOUNTS === 'test';
 
 async function start(): Promise<void> {
   if (BUILT_IN && accountsConfig()) {

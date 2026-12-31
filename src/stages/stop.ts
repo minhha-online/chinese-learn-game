@@ -18,14 +18,15 @@ import { halves } from '../play/text';
 import { ROOM, close } from '../play/views';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, gaps, impostor, lies, teach } from './feast';
+import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { itsName } from './name';
 import { tell } from './picnic';
-import { hears, its } from './shop';
-import * as shared from '../play/rows';
+import { its } from './shop';
 import { FOUR, LONG } from '../play/views';
 import type { Call, Row } from '../play/rows';
+import { hearFour } from '../play/meadow/steps';
+export { hearFour };
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
 export { FOUR, LONG };
@@ -48,8 +49,6 @@ const stop = (s: Step, unfold = 0): Step => {
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more });
 const elder = (x: number, z: number, more: Partial<Guest> = {}): void => put('villager', x, z, more);
 
-/** shared.hearFour on this meadow, with the old villager speaking unless somebody else does. */
-export const hearFour = (o: Omit<shared.Four, 'name' | 'watch'> & { name?: () => Both }): Step => shared.hearFour({ ...craft, hears }, { ...o, name: o.name ?? (() => ELDER), watch: FOUR });
 const fourByEar = (o: Parameters<typeof hearFour>[0] & { unfold?: number }): Step => stop(hearFour(o), o.unfold ?? 0);
 
 // ---- Chapter 19A: One ticket, three noises ---------------------------------------------------------------------------------------

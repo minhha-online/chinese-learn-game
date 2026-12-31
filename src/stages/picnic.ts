@@ -7,7 +7,6 @@ import { shuffle } from '../game/math';
 import { comeBack, newSave, type Save } from '../game/progress';
 import type { Both } from '../game/types';
 import { PARTS, pictureCard, wonCard } from '../play/cards';
-import { WIDE } from '../play/craft';
 import { setHere } from '../play/here';
 import { onScreen } from '../play/move';
 import { RULES, V, deaf, g, hasStep, helped, me, nextRound, onTrial, paint, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
@@ -21,6 +20,8 @@ import { drop, later } from '../play/meadow/timers';
 import { put } from '../play/props';
 import { CLOTH, near } from '../play/views';
 import { FIRST_STEP, resumeStep } from '../story/resume';
+import { TABLE, tell } from '../play/meadow/steps';
+export { TABLE, tell };
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
 export { CLOTH, begin, fit, hour, later, near, onLeavePicnic, onMeadow, place, put, speech, storyNow, titleOfStep, tomorrow };
@@ -28,7 +29,7 @@ export { CLOTH, begin, fit, hour, later, near, onLeavePicnic, onMeadow, place, p
 /** The words this picnic is about. */
 export const NEW = ['牛奶', '苹果', '水果', '喜欢'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff], WHITE = [0xffffff, 0xfffdf4, 0xdfe8f6];
-export const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } };
+export const /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } };
 
 // ---- The meadow now ------------------------------------------------------------------------------------------------
 const HOST = { x: -2.1, z: -3.1, r: .2 }, GIRL = { x: 2.1, z: -3, r: -.2 };
@@ -163,10 +164,6 @@ const smudge = (hz = '牛□'): void => putBoard(0, { hz }, -3.6, -1.6, -2, 9, .
 /** The same note while it is written on: where the sheet does not cover it, and where it stands repaired afterwards. */
 const mending = (hz = '牛□'): void => putBoard(0, { hz }, -.3, -4, 0, 9, .7);
 const cowScene = (): void => { host({ x: -1.6 }); spread.set('cow', { x: 2.6, z: -2, r: -.5 }); put('pigsy', .7, -1.4, { r: .1, mood: 'cheer' }); smudge(); };
-/** A line somebody says, with a word beside it. */
-export function tell(o: { who: Step['who']; name?: Step['name']; line: () => string; next: NonNullable<Step['next']>; text: () => Both; enter: () => void; watch?: Focus; buttons?: Step['buttons']; card?: Step['card'] }): Step {
-  return { who: o.who, name: o.name, get line() { return lineOf(o.line()); }, talk: true, read: true, next: o.next, apart: true, watch: () => o.watch ?? TABLE, buttons: o.buttons, enter: () => { place(0, 3.6); q.look = 0; o.enter(); q.note = { text: o.text(), x: me.x, z: me.z, reach: 99 }; later(.5, () => say(lineOf(o.line()))); } };
-}
 export const PAD: Focus = { x: 0, y: 1.7, z: -2.2, d: 8.6, side: .2, yaw: 0, pitch: .14, tall: { y: 1.2, d: 11 } };
 const milking = (): void => { host({ x: -2 }); spread.set('cow', { x: 1.9, z: -2.6, r: -.6 }); place(5.2, 2.4); };
 const milk = (): void => { spread.set('milk', { x: 0, z: -1.2 }); spread.set('cow', { x: 1.9, z: -2.6, r: -.6, crown: true }); burst(0, 1.6, -1.2, 44, WHITE, 6); mending('牛奶'); };
