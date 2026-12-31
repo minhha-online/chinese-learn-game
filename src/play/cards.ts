@@ -1008,6 +1008,22 @@ export const PICTURES: Record<string, Picture> = {
   怎么办: W('<path d="M50 30A16 16 0 1 1 49 30M34 42Q14 38 20 62M66 42Q86 38 80 62M42 48H44M56 48H58M44 58Q50 52 56 58M30 92Q32 68 50 68Q68 68 70 92M18 10V18M50 6V18M82 10V18"/>', '怎么 thế nào + 办 lo liệu: LÀM SAO bây giờ!', '怎么 how + 办 to handle: WHAT TO DO!'),
   怎样: W('<path d="M50 92V60M50 60L20 34M50 60V26M50 60L80 34M12 26H28V40M42 32L50 20L58 32M72 40V26H88M84 74Q84 66 90 66Q98 68 92 76L90 80M90 88V90"/>', '怎 sao + 样 kiểu: kiểu nào, THẾ NÀO.', '怎 how + 样 manner: in what way, HOW.'),
   有用: W('<path d="M62 10Q46 16 50 34L16 68Q8 80 18 88Q28 94 36 84L68 50Q88 52 92 34L78 42L66 36L66 24ZM80 70L86 78L96 62"/>', '有 có + 用 chỗ dùng: CÓ ÍCH.', '有 to have + 用 a use: USEFUL.'),
+  // Stage 53, One second after.
+  该: P('<circle cx="34" cy="54" r="28"/><path d="M34 54V36M34 54L46 62M14 26L22 32M54 26L46 32M82 14V62M82 78V82"/>', 'lời 讠 nhắc rằng đã tới lúc: PHẢI, NÊN.', 'words 讠 that say it is time: OUGHT TO.'),
+  应该: W('<path d="M6 16H60V60H34L20 74V60H6ZM18 38L28 48L48 28M76 30V96M66 86L76 96L86 86"/>', '应 đáp lại + 该 phải: NÊN.', '应 to answer + 该 ought to: SHOULD.'),
+  最好: W('<path d="M50 6L61 34L92 36L68 55L76 86L50 69L24 86L32 55L8 36L39 34ZM38 50L47 59L63 42"/>', '最 nhất + 好 tốt: TỐT NHẤT là.', '最 most + 好 good: HAD BETTER, it is best to.'),
+  当然: W('<path d="M8 50H28V92H8ZM28 54L44 34Q48 26 46 10Q58 6 60 22V38H86Q94 40 92 50L84 84Q82 92 72 92H28"/>', '当 đáng + 然 như thế: TẤT NHIÊN.', '当 fitting + 然 like that: OF COURSE.'),
+  一定: W('<path d="M10 18H90V92H10ZM10 38H90M28 8V26M72 8V26"/><circle cx="50" cy="64" r="18"/><path d="M41 64L48 71L60 56"/>', '一 một + 定 định: NHẤT ĐỊNH.', '一 one + 定 settled: DEFINITELY.'),
+  愿意: W('<path d="M50 60Q24 42 32 26Q42 16 50 30Q58 16 68 26Q76 42 50 60ZM6 78Q18 66 32 74H58Q66 78 58 84H40M58 80L84 66Q94 64 92 74L66 94H26L6 90"/>', '愿 mong, có tim 心 + 意 ý: SẴN LÒNG.', '愿 to wish, with a heart 心 + 意 a mind: to be WILLING.'),
+  为: P('<path d="M24 40H76V88H24ZM18 26H82V40H18ZM50 26V88M50 26Q30 24 32 12Q42 4 50 26Q58 4 68 12Q70 24 50 26"/>', 'làm việc gì đó cho một người: VÌ, CHO.', 'to do something for somebody: FOR.'),
+  为了: W('<path d="M8 90Q34 84 38 66Q42 50 58 46M66 92V10M66 12L92 24L66 36M8 78L18 90L6 98"/>', '为 vì + 了: ĐỂ, vì một mục đích.', '为 for + 了: IN ORDER TO, for the sake of.'),
+  主要: W('<circle cx="50" cy="50" r="24"/><path d="M50 36V64M42 42L50 36M12 14H26V28H12ZM74 14H88V28H74ZM12 72H26V86H12ZM74 72H88V86H74Z"/>', '主 người chủ + 要: CHÍNH, CHỦ YẾU.', '主 the master + 要: MAIN, chief.'),
+  重要: W('<path d="M36 24H64L84 88H16Z"/><circle cx="50" cy="14" r="9"/><path d="M50 40V62M50 72V75"/>', '重 nặng + 要 cần: QUAN TRỌNG.', '重 heavy + 要 to need: IMPORTANT.'),
+  子: P('<circle cx="50" cy="22" r="15"/><path d="M50 37V74Q50 90 34 88M16 52H84"/>', 'đứa bé dang tay; theo sau danh từ như 桌子, 椅子.', 'a child with its arms out; follows nouns such as 桌子, 椅子.'),
+  咱们: W('<circle cx="26" cy="30" r="13"/><circle cx="74" cy="30" r="13"/><path d="M6 84Q6 50 26 50Q40 50 46 66M94 84Q94 50 74 50Q60 50 54 66M4 94Q50 78 96 94"/>', '咱 mình, có miệng 口 + 们: CHÚNG TA, có cả bạn.', '咱, with a mouth 口, + 们: WE, you and I.'),
+  一块儿: W('<circle cx="28" cy="22" r="12"/><circle cx="72" cy="22" r="12"/><path d="M28 34V66M72 34V66M28 44L50 58L72 44M28 66L18 92M28 66L38 92M72 66L62 92M72 66L82 92M28 44L12 56M72 44L88 56"/>', '一 một + 块 khối + 儿: chung một khối, CÙNG NHAU.', '一 one + 块 a lump + 儿: all of one piece, TOGETHER.'),
+  终于: W('<path d="M6 88Q30 90 34 68Q38 48 54 50M60 92V14M60 16H92V44H60M70 30L76 36L86 24"/><circle cx="16" cy="40" r="11"/><path d="M16 32V40L22 43"/>', '终 hết đường tơ 纟 + 于: CUỐI CÙNG CŨNG.', '终 the end of the thread 纟 + 于: FINALLY, at last.'),
+  最后: W('<circle cx="14" cy="40" r="7"/><circle cx="36" cy="40" r="7"/><circle cx="78" cy="30" r="13"/><path d="M6 78Q6 52 14 52Q22 52 22 78M28 78Q28 52 36 52Q44 52 44 78M58 88Q58 48 78 48Q98 48 98 88Z"/>', '最 nhất + 后 sau: SAU CÙNG.', '最 most + 后 behind: LAST.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1017,6 +1033,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 50: the side that is not shared: 攵 of 数, 合 of 答, 人 of 认, 总 of 聪, 谷 of 容, 间 of 简, 交 of 较, 廷 of 挺, 殳 of 般, 既 of 概, 卜 of 外, 余 of 除, 口 of 如 */ 数: [9, 10, 11, 12], 答: [6, 7, 8, 9, 10, 11], 认: [2, 3], 聪: [6, 7, 8, 9, 10, 11, 12, 13, 14], 容: [3, 4, 5, 6, 7, 8, 9], 简: [6, 7, 8, 9, 10, 11, 12], 较: [4, 5, 6, 7, 8, 9], 挺: [3, 4, 5, 6, 7, 8], 般: [6, 7, 8, 9], 概: [4, 5, 6, 7, 8, 9, 10, 11, 12], 外: [3, 4], 除: [2, 3, 4, 5, 6, 7, 8], 如: [3, 4, 5],
   /* Stage 51: 卯 of 聊; the right side of 解 */ 聊: [6, 7, 8, 9, 10],
   /* Stage 52: 先 of 选, the right side of 择, the mouth and line inside 或, the sun of 者, the mouth of 如, 白 of 怕, the two drops of 办 */ 选: [0, 1, 2, 3, 4, 5], 择: [3, 4, 5, 6, 7], 或: [1, 2, 3, 4], 者: [4, 5, 6, 7], 怕: [3, 4, 5, 6, 7], 办: [2, 3],
+  /* Stage 53: 日 on top of 最; the heart 心 of 愿 */ 愿: [10, 11, 12, 13],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],

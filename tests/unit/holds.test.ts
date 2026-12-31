@@ -121,4 +121,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['选', '选择'], ['或', '或者'], ['如果', '的话'], ['可', '可是'], ['可是', '但是'], ['行', '可以'], ['怎样', '怎么样']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['不行', '不用'], ['行', '不行'], ['只能', '只是'], ['怕', '有用'], ['怎么办', '怎样']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the last picture (Stage 53)', () => {
+    for (const [a, b] of [['该', '应该'], ['起', '起床'], ['愿意', '想'], ['为', '为了'], ['咱们', '我们'], ['一块儿', '一起'], ['终于', '最后']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['中', '子'], ['咱们', '他们'], ['当然', '愿意'], ['为了', '重要'], ['一块儿', '最后'], ['最好', '一定']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

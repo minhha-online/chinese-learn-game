@@ -629,7 +629,7 @@ const THREE: Record<string, Step> = {
     text: () => V(`Cô Lâm gật đầu, ngồi vào khung. Bác lái đò giơ cao cây đèn. Còn ai bấm máy? ${itsName()} nhảy lên: “Để mình chụp cho!” Rồi nó nhìn qua ống kính, thấy một chỗ còn trống, và đứng im.`, `Lin nods, and sits down in the frame. The ferryman holds up the lamp. And who will press the button? ${itsName()} jumps up: “Let me take the photo!” Then it looks through the lens, sees an empty place, and goes quiet.`),
   }))),
   l3s52c_end: paper({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(ASK_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s53a_intro', watch: () => ROOM, card: () => wonCard(ASK_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s52a_intro') }],
     enter: () => { crowd('ivconsent', .85, ['cheer', 'cheer', '']); tomorrow(...ASK_C); sfx.win(); },
     say: () => V(`Đã ghi đủ: ai gật, ai lắc, ai chưa nói. Nhưng cô Lâm hỏi nhỏ: 可是你呢? Nếu ${itsName()} bấm máy, thì ai sẽ ngồi vào chỗ trống của nó? Mai mình tìm cách nhé!`, `It is all written down: who said yes, who said no, who said nothing. But Lin asks softly: 可是你呢? If ${itsName()} presses the button, who will fill its empty place? To be continued!`),
