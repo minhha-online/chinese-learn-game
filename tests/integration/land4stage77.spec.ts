@@ -97,7 +97,7 @@ for (const [from, step, calls, off] of ROUTES) test(`${step}: what is heard name
 
 /** Steps that finish a job notice: a wrong choice changes nothing, and says why. */
 const CHOSEN: [string, [string, string[], string[]][]][] = [
-  ['rv_s77b_walk', [['招聘', [], ['毕业', '面试']], ['专业', [], ['职业', '经理']], ['职业', [], ['能力', '专业']], ['能力', [], ['招聘', '研究']]]],
+  ['rv_s77b_walk', [['招聘', [], ['毕业', '职业']], ['专业', [], ['职业', '经理']], ['职业', [], ['能力', '招聘']], ['能力', [], ['招聘', '面试']]]],
 ];
 for (const [step, rounds] of CHOSEN) test(`${step}: every wrong choice is answered in its own way, and only a right one goes on`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
@@ -164,7 +164,7 @@ const MEANT: [string, string, [string, string][]][] = [
   ['rv_s77b_signs', 'rv_s77b_hear1', [['医生是我喜欢的职业', 'job'], ['研究这个问题的原因', 'study'], ['招聘新人', 'hire'], ['学什么专业', 'major']]],
   ['rv_s77b_read', 'rv_s77b_hear2', [['他的工作能力很强', 'power'], ['那家公司应聘', 'apply'], ['参加面试', 'talk']]],
   ['rv_s77c_signs', 'rv_s77c_hear1', [['难忘的经历', 'trip'], ['我以后想当一名医生', 'role'], ['翻译工作经验', 'exp']]],
-  ['rv_s77c_read', 'rv_s77c_hear2', [['你将来想做什么工作', 'future'], ['我的理想是当一名医生', 'ideal'], ['我的梦想是成为一名医生', 'dream']]],
+  ['rv_s77c_read', 'rv_s77c_hear2', [['你将来想做什么工作', 'future'], ['我的理想是帮助别人', 'ideal'], ['我的梦想是成为一名医生', 'dream']]],
 ];
 for (const [from, step, calls] of MEANT) test(`${step}: each line that is heard matches one of four pictures`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from });

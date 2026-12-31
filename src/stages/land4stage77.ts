@@ -219,8 +219,8 @@ const ONE: Record<string, Step> = {
     after: V('Bát Giới đòi làm “博士” ngành bánh bao.', 'Pigsy wants to be a 博士 of buns.'),
     rounds: [
       { line: lineOf('rv_s77_master'), honest: true, words: ['硕士'], no: V('Hai sao bên máy tính: 计算机硕士 nói đúng!', 'Two stars and a computer: 计算机硕士 is true!'), scene: () => show('ivmaster', 1.4, .1, .95) },
-      { line: lineOf('rv_s77_phd'), honest: false, words: ['博士'], no: V('Đây là người đội mũ cầm bằng, đâu phải chồng sách 博士!', 'That is a cap and a diploma, not somebody doing a 博士!'), scene: () => show('ivgrad', 1.4, .1, .95) },
       { line: lineOf('rv_s77_prof'), honest: true, words: ['教授'], no: V('Đứng giảng trước bảng: 王教授 nói đúng!', 'Lecturing at the board: 王教授 is true!'), scene: () => show('ivprof', 1.4, .1, .95) },
+      { line: lineOf('rv_s77_phd'), honest: false, words: ['博士'], no: V('Đây là người đội mũ cầm bằng, đâu phải chồng sách 博士!', 'That is a cap and a diploma, not somebody doing a 博士!'), scene: () => show('ivgrad', 1.4, .1, .95) },
       { line: lineOf('rv_s77_bach'), honest: false, words: ['本科'], no: V('Tấm bằng ba sao kia không phải 本科!', 'Three stars are not a 本科!'), scene: () => show('ivphd', 1.4, .1, .95) },
     ],
   }))),
@@ -285,14 +285,14 @@ const ASKS_B: Errand[] = [
 ];
 /** Job notices with one word missing: which skill, which person, which kind of work is asked for. */
 const NOTICES: Scene[] = [
-  { strip: 'ivwalka', start: '公司□一个会游泳的人。', want: '招聘', signs: ['毕业', '招聘', '面试'], line: 'rv_s77_walk_hire', words: ['招聘'], about: V('Bên bờ nước, công ty cần người biết bơi.', 'By the water, a company needs somebody who can swim.'), said: V('Đúng: TUYỂN người! Tờ tiếp theo.', 'Right: they are HIRING! Next notice.'),
-    oops: { 毕业: ['ivgrad', V('毕业 là tốt nghiệp. Công ty không tốt nghiệp ai cả, công ty tìm người!', '毕业 is to graduate. A company does not graduate anyone: it looks for people!')], 面试: ['ivtalk', V('面试 là phỏng vấn, sau khi đã có người xin. Ở đây công ty đang tìm người!', '面试 is an interview, once somebody has applied. Here the company is still looking!')] } },
+  { strip: 'ivwalka', start: '公司□一个会游泳的人。', want: '招聘', signs: ['毕业', '招聘', '职业'], line: 'rv_s77_walk_hire', words: ['招聘'], about: V('Bên bờ nước, công ty cần người biết bơi.', 'By the water, a company needs somebody who can swim.'), said: V('Đúng: TUYỂN người! Tờ tiếp theo.', 'Right: they are HIRING! Next notice.'),
+    oops: { 毕业: ['ivgrad', V('毕业 là tốt nghiệp. Công ty không tốt nghiệp ai cả, công ty tìm người!', '毕业 is to graduate. A company does not graduate anyone: it looks for people!')], 职业: ['ivjob', V('职业 là nghề nghiệp. Công ty không nghề nghiệp ai cả, công ty tìm người!', '职业 is an occupation. A company does not occupation anyone: it looks for people!')] } },
   { strip: 'ivwalkb', start: '他大学学的□是汉语。', want: '专业', signs: ['专业', '职业', '经理'], line: 'rv_s77_walk_major', words: ['专业'], about: V('Anh ấy đã học gì ở đại học?', 'What did he study at university?'), said: V('Đúng: CHUYÊN NGÀNH là tiếng Trung! Tiếp.', 'Right: his MAJOR is Chinese! On you go.'),
     oops: { 职业: ['ivjob', V('职业 là nghề đi làm kiếm sống. Ở đại học thì học 专业!', '职业 is the work you live by. At university you study a 专业!')], 经理: ['ivhire', V('经理 là người quản lý, không học được ở bảng này!', '经理 is a manager, not a subject!')] } },
-  { strip: 'ivwalkc', start: '老师是一个很好的□。', want: '职业', signs: ['能力', '专业', '职业'], line: 'rv_s77_walk_job', words: ['职业'], about: V('Thầy giáo đứng trước bảng.', 'A teacher in front of the board.'), said: V('Đúng: nghề giáo là một NGHỀ hay! Còn một tờ.', 'Right: teaching is a fine OCCUPATION! One more.'),
-    oops: { 能力: ['ivpower', V('能力 là khả năng làm được việc. “Thầy giáo” là tên một nghề!', '能力 is what somebody can do. “Teacher” names a kind of work!')], 专业: ['ivmajor', V('专业 là ngành học. “Thầy giáo” là công việc làm hằng ngày!', '专业 is a subject of study. “Teacher” is a job to do!')] } },
-  { strip: 'ivwalkd', start: '她很有□，什么都能做。', want: '能力', signs: ['招聘', '能力', '研究'], line: 'rv_s77_walk_power', words: ['能力'], about: V('Cô ấy bê thùng, sửa máy, quét nhà.', 'She carries crates, mends machines and sweeps.'), said: V('', ''),
-    oops: { 招聘: ['ivhire', V('招聘 là tuyển người. “很有招聘” thì ai hiểu!', '招聘 is to hire. “很有招聘” means nothing!')], 研究: ['ivstudy', V('研究 là nghiên cứu. Cô ấy đang làm được đủ việc kia mà!', '研究 is research. The point is that she can do everything!')] } },
+  { strip: 'ivwalkc', start: '老师是一个很好的□。', want: '职业', signs: ['能力', '招聘', '职业'], line: 'rv_s77_walk_job', words: ['职业'], about: V('Thầy giáo đứng trước bảng.', 'A teacher in front of the board.'), said: V('Đúng: nghề giáo là một NGHỀ hay! Còn một tờ.', 'Right: teaching is a fine OCCUPATION! One more.'),
+    oops: { 能力: ['ivpower', V('能力 là khả năng làm được việc. “Thầy giáo” là tên một nghề!', '能力 is what somebody can do. “Teacher” names a kind of work!')], 招聘: ['ivhire', V('招聘 là việc tuyển người. “Thầy giáo” là công việc làm hằng ngày!', '招聘 is the hiring of people. “Teacher” is a job to do!')] } },
+  { strip: 'ivwalkd', start: '她很有□，什么都能做。', want: '能力', signs: ['招聘', '能力', '面试'], line: 'rv_s77_walk_power', words: ['能力'], about: V('Cô ấy bê thùng, sửa máy, quét nhà.', 'She carries crates, mends machines and sweeps.'), said: V('', ''),
+    oops: { 招聘: ['ivhire', V('招聘 là tuyển người. “很有招聘” thì ai hiểu!', '招聘 is to hire. “很有招聘” means nothing!')], 面试: ['ivtalk', V('面试 là buổi phỏng vấn. Cô ấy đang làm được đủ việc kia mà!', '面试 is an interview. The point is that she can do everything!')] } },
 ];
 
 /** The machine is told that both letters are for one village, and throws one of them into the sea. It can be watched as often as the player likes. */
@@ -408,10 +408,10 @@ const TWO: Record<string, Step> = {
     say: V('Bát Giới đọc hồ sơ cho cỗ máy. Khớp thì tới 对, không khớp thì tới 不对!', 'Pigsy reads out the machine’s file. If it fits, walk to 对. If not, to 不对!'),
     after: V('Bát Giới bảo ném thư xuống biển cũng là một 能力.', 'Pigsy says that throwing letters into the sea is an 能力 too.'),
     rounds: [
-      { line: lineOf('rv_s77_interview'), honest: true, words: ['面试'], no: V('Hai người hỏi đáp qua bàn: 参加面试 nói đúng!', 'Questions across a table: 参加面试 is true!'), scene: () => show('ivtalk', 1.4, .1, .95) },
       { line: lineOf('rv_s77_apply'), honest: false, words: ['应聘'], no: V('Đây là người đang soi kính lúp, đâu có đi 应聘!', 'That is somebody with a magnifying glass, not somebody applying!'), scene: () => show('ivstudy', 1.4, .1, .95) },
-      { line: lineOf('rv_s77_job'), honest: true, words: ['职业'], no: V('Bác sĩ đang đứng đó: 医生是职业, nói đúng!', 'A doctor stands there: 医生是职业 is true!'), scene: () => show('ivjob', 1.4, .1, .95) },
       { line: lineOf('rv_s77_power'), honest: false, words: ['能力'], no: V('Cái chổi còn chẳng thấy, đây là tấm áp phích tuyển người!', 'No work is being done here: it is a poster looking for people!'), scene: () => show('ivhire', 1.4, .1, .95) },
+      { line: lineOf('rv_s77_interview'), honest: true, words: ['面试'], no: V('Hai người hỏi đáp qua bàn: 参加面试 nói đúng!', 'Questions across a table: 参加面试 is true!'), scene: () => show('ivtalk', 1.4, .1, .95) },
+      { line: lineOf('rv_s77_job'), honest: true, words: ['职业'], no: V('Bác sĩ đang đứng đó: 医生是职业, nói đúng!', 'A doctor stands there: 医生是职业 is true!'), scene: () => show('ivjob', 1.4, .1, .95) },
     ],
   }))),
   rv_s77b_end: room({
@@ -432,7 +432,7 @@ const LINE_C = {
   exp: V('她有五年的翻译工作经验: năm năm KINH NGHIỆM.', '她有五年的翻译工作经验: five years’ EXPERIENCE.'),
   trip: V('那次旅行是一段难忘的经历: một TRẢI NGHIỆM nhớ mãi.', '那次旅行是一段难忘的经历: an EXPERIENCE to remember.'),
   role: V('我以后想当一名医生: sau này muốn LÀM bác sĩ.', '我以后想当一名医生: to BE a doctor.'),
-  ideal: V('我的理想是当一名医生: LÝ TƯỞNG của mình.', '我的理想是当一名医生: my IDEAL.'),
+  ideal: V('我的理想是帮助别人: LÝ TƯỞNG của mình.', '我的理想是帮助别人: my IDEAL.'),
   dream: V('我的梦想是成为一名医生: ƯỚC MƠ của mình.', '我的梦想是成为一名医生: my DREAM.'),
   future: V('你将来想做什么工作: SAU NÀY muốn làm gì?', '你将来想做什么工作: what work LATER ON?'),
 };
@@ -608,8 +608,8 @@ const THREE: Record<string, Step> = {
     say: V('Bát Giới đọc hồ sơ. Khớp thì tới 对, không khớp thì tới 不对!', 'Pigsy reads out the file. If it fits, walk to 对. If not, to 不对!'),
     after: V('Bát Giới bảo hắn có ba mươi năm 经验 ăn bánh bao.', 'Pigsy says that he has thirty years’ 经验 of eating buns.'),
     rounds: [
-      { line: lineOf('rv_s77_exp'), honest: true, words: ['经验'], no: V('Năm tờ lịch gạch xong: 五年的经验 nói đúng!', 'Five years ticked off: 五年的经验 is true!'), scene: () => show('ivexp', 1.4, .1, .95) },
       { line: lineOf('rv_s77_dream'), honest: false, words: ['梦想'], no: V('Ba lô và núi là chuyện đã đi, đâu phải 梦想 làm bác sĩ!', 'A bag and a mountain are a journey made, not a 梦想 of being a doctor!'), scene: () => show('ivtrip', 1.4, .1, .95) },
+      { line: lineOf('rv_s77_exp'), honest: true, words: ['经验'], no: V('Năm tờ lịch gạch xong: 五年的经验 nói đúng!', 'Five years ticked off: 五年的经验 is true!'), scene: () => show('ivexp', 1.4, .1, .95) },
       { line: lineOf('rv_s77_ideal'), honest: true, words: ['理想'], no: V('Ngôi sao để nhắm tới: 理想 nói đúng!', 'A star to steer by: 理想 is true!'), scene: () => show('ivideal', 1.4, .1, .95) },
       { line: lineOf('rv_s77_trip'), honest: false, words: ['经历'], no: V('Đây là năm tờ lịch đi làm, đâu có chuyến đi nào!', 'These are years at work. There is no journey here!'), scene: () => show('ivexp', 1.4, .1, .95) },
     ],
