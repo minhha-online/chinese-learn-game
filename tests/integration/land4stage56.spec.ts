@@ -13,7 +13,7 @@ const CHAPTERS: Chapter[] = [
   },
   {
     n: 'the second chapter of Stage 56', first: 'rv_s56b_intro', last: 'rv_s56b_end', words: B,
-    steps: ['rv_s56b_teach1', 'rv_s56b_signs', 'rv_s56b_hear1', 'rv_s56b_ink1', 'rv_s56b_teach2', 'rv_s56b_read', 'rv_s56b_hear2', 'rv_s56b_say', 'rv_s56b_gates', 'rv_s56b_ink2', 'rv_s56b_pig'],
+    steps: ['rv_s56b_teach1', 'rv_s56b_signs', 'rv_s56b_hear1', 'rv_s56b_ink1', 'rv_s56b_teach2', 'rv_s56b_read', 'rv_s56b_hear2', 'rv_s56b_say', 'rv_s56b_ink2', 'rv_s56b_gates', 'rv_s56b_pig'],
     serve: [], lies: ['rv_s56b_hear1', 'rv_s56b_hear2', 'rv_s56b_pig'], tap: ['rv_s56b_signs', 'rv_s56b_hear1', 'rv_s56b_read', 'rv_s56b_hear2', 'rv_s56b_say', 'rv_s56b_gates', 'rv_s56b_pig'], wrong: 18,
   },
   {
