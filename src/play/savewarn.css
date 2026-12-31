@@ -1,0 +1,13 @@
+/* The warning that the game cannot save (src/play/savewarn.ts). */
+#saveflag { position: fixed; top: 62px; right: 10px; z-index: 6; padding: 3px 12px; font-size: 14px; line-height: 1.3; white-space: pre-line; background: #ffb8a6; color: #3a0c16; border-color: #fff4d2; }
+#saveflag:hover { background: #ffd0c4; }
+#saveflag[hidden] { display: none; }
+#savewarn { width: min(560px, calc(100% - 24px)); max-height: calc(100% - 24px); overflow: auto; padding: 16px 18px 18px; border: 3px solid var(--gold); border-radius: 14px; background: var(--panel); color: var(--cream); text-align: center; }
+#savewarn::backdrop { background: rgba(20, 0, 10, .6); }
+#savewarn h2 { margin: 0 0 10px; font-size: 21px; color: #ffcf5a; }
+#savewarn p { margin: 8px 0; text-wrap: balance; }
+#savewarn p[lang="en"] { color: #e8cfa4; font-size: 16px; }
+#savewarn .again { color: #ffb8a6; min-height: 0; }
+#savewarn .again:empty { display: none; }
+#savewarn .btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+@media (max-width: 640px) { #savewarn { font-size: 15px; } #savewarn .btns button { flex: 1 1 100%; } #savewarn p[lang="en"] { font-size: 14px; } }

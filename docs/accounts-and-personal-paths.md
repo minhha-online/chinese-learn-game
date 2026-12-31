@@ -54,6 +54,8 @@ Keep Vite, TypeScript, Three.js and GitHub Pages. Use IndexedDB for restart-safe
 3. Report read and write outcomes through a small observable state. In [panel.ts](../src/play/panel.ts) or adjacent UI, show an accessible status with both languages via the existing translation helpers. Avoid repeated announcements every frame. Warn before continuing in memory only. A failed write stays visible until a successful durable write.
 4. Add unit tests for null, truncated JSON, wrong shape, unknown version, invalid individual entry, blocked access and quota failure. Browser tests should inject failure before boot and after play begins, reload, and compare the original key byte for byte. Verify a valid old save still opens at the expected checkpoint. Keep ordinary guest startup unchanged.
 
+**Inventory, 2026-12-31.** The game reads and writes its save in one place only, `src/play/play.ts` (through `src/storage/keeper.ts`): the first load, `openSlot` for the picnic trial, `store()` for every stage, gate, book and language change, and the `storage` and `pageshow` events. A simulated day writes to `stolen-words-trial`. The other use of `localStorage` is the developer's tuning panel (`src/dev/tune.ts`), which holds no save. Copies of saves that could not be read in full are kept as `<key>-kept`, `<key>-kept-2` and so on.
+
 ## A1. Local durability and boundaries
 
 Proposed files under `src/storage/` include types, IndexedDB adapter, coordinator, legacy import and a fake transport. Keep stage code independent of accounts. Preserve the existing in-memory object identity or prove every consumer has been migrated.

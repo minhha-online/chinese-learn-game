@@ -7,8 +7,9 @@ import { clamp } from '../game/math';
 import { KINDS, type KindId } from '../game/kinds';
 import { blamed } from '../game/order';
 import { noteTry, type SkillRules } from '../game/skill';
-import { adopt, dayOf, helpGone, meet, miss, readSave, right, type Rules, type Save } from '../game/progress';
+import { adopt, dayOf, helpGone, meet, miss, newSave, right, type Rules, type Save } from '../game/progress';
 import type { Both } from '../game/types';
+import { makeKeeper } from '../storage/keeper';
 import { muted, say, sfx } from '../audio';
 import { burst, clearProps, rng } from '../world/scene';
 import type { Who } from '../world/models';
@@ -93,20 +94,21 @@ const KEY = 'stolen-words';
 /** Days ahead, for a trial: ?day=1, or #day-1 where a page is given no query. */
 const AHEAD = Number(params.get('day') ?? /^#day-(\d{1,3})$/.exec(location.hash)?.[1]) || 0;
 let slot = KEY;
-const stored = (): string | null => { try { return localStorage.getItem(slot); } catch { return null; } };
-export const save = readSave(stored());
+/** Reads and writes the save, and knows when that fails (src/storage/keeper.ts). The warning on the screen watches it. */
+export const keeper = makeKeeper(() => localStorage);
+export const save = keeper.load(slot) ?? newSave();
 if (params.get('lang')) save.lang = params.get('lang') === 'en' ? 'en' : 'vi';
-/** Writes the save. In private mode there is nowhere to write: play on. A trial day starts from the real save but writes elsewhere. */
-export function store(): void { try { localStorage.setItem(AHEAD ? `${slot}-trial` : slot, JSON.stringify(save)); } catch { /* nowhere to write */ } }
+/** Writes the save. If there is nowhere to write, play goes on and src/play/savewarn.ts says so. A trial day starts from the real save but writes elsewhere. */
+export function store(): void { keeper.write(AHEAD ? `${slot}-trial` : slot, save); }
 /** Is this a trial, on a save of its own, and not the player's game? */
 export const onTrial = (): boolean => slot !== KEY;
 /** Plays on another save, so that a trial never touches the player's own. It goes on where it was left, or begins as `first` says. */
-export function openSlot(name: string, first: Save): void { const lang = save.lang; slot = `${KEY}-${name}`; const was = stored(); Object.assign(save, was ? readSave(was) : first, { lang }); }
+export function openSlot(name: string, first: Save): void { const lang = save.lang; slot = `${KEY}-${name}`; Object.assign(save, keeper.load(slot) ?? first, { lang }); }
 // Every tab writes the whole save, so a tab first takes over what another one wrote: at once, or when Back brings the page out of
 // the browser's cache. A trial day keeps its own.
 if (!AHEAD) {
-  addEventListener('storage', e => { if (e.key === slot) adopt(save, stored()); });
-  addEventListener('pageshow', e => { if (e.persisted) adopt(save, stored()); });
+  addEventListener('storage', e => { if (e.key === slot) adopt(save, keeper.changed(slot)); });
+  addEventListener('pageshow', e => { if (e.persisted) adopt(save, keeper.changed(slot)); });
 }
 
 export const RULES: Rules = {
