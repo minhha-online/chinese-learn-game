@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'stager' | 'comic' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -348,6 +348,17 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'postlady', long: 1, wide: .32, shape: gown, coat: 0xc8506a, legs: C.cream, cuff: C.cream, sleeve: 0xc8506a, skin: 0xf6cba6, belt: [0x2f7a52, .3, .86], mood: -.06 });
     M(h, ball(.375, 22), 0xe4e2ea, 0, .35, -.09); M(h, ball(.2, 16), 0xe4e2ea, 0, .78, -.1); M(h, ball(.08, 10), 0xe0523a, .3, .58, .12); M(h, ball(.04, 8), C.gold, .33, .58, .19); M(b, ring(.25, .07), 0x2f7a52, 0, 1.16, .02, Math.PI / 2); M(b, box(.14, .36, .05), 0x2f7a52, .12, .98, .3, -.15);
     for (const s of [-1, 1]) { M(h, ring(.1, .013, 18), 0x6a5a48, s * .135, .33, .36); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); } M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** Behind the scenes (Stage 82): the stage manager, in black with a headset, a list and a roll of tape; and the clown of the opera, with a white patch on the nose and a hat with two wings. */
+  stager: { size: 1, make() {
+    const { g, b, h } = person({ id: 'stager', wide: .33, shape: slim, coat: 0x34304c, legs: 0x24203a, cuff: 0x34304c, sleeve: 0x34304c, skin: 0xf0c49a, belt: [0x5a3424, .3, .84], brow: 0x3a2430, mood: .08 });
+    M(h, ball(.37, 22), 0x3a2430, 0, .37, -.08); M(h, ball(.17, 16), 0x3a2430, 0, .62, -.3); M(h, wire('stagerband', [[-.39, .36, 0], [-.27, .7, 0], [0, .81, 0], [.27, .7, 0], [.39, .36, 0]], .03), C.gold); for (const s of [-1, 1]) M(h, ball(.11, 14), 0xe0523a, s * .39, .34, .02, 0, 0, 0, [.6, 1, 1]); M(h, wire('stagermic', [[-.39, .28, .06], [-.34, .13, .26], [-.17, .1, .36]], .016), 0x8a96a8); M(h, ball(.04, 10), 0x3a3560, -.16, .1, .37);
+    M(b, box(.36, .46, .04), 0xc99455, .02, .96, .31, -.12); M(b, box(.3, .38, .02), 0xffffff, .02, .95, .336, -.12); for (const y of [1.06, .98, .9]) M(b, box(.2, .018, .01), 0x8a96a8, .02, y, .345 + (1 - y) * .1, -.12); M(b, ring(.1, .04), C.gold, .33, .8, .06, 0, Math.PI / 2); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  comic: { size: .98, make() {
+    const { g, b, h } = person({ id: 'comic', long: 1, wide: .33, shape: gown, coat: 0x2f9a8a, legs: C.cream, cuff: 0xffffff, sleeve: 0x2f9a8a, skin: 0xf6cba6, belt: [C.gold, .31, .84], brow: 0x3a2430, mood: .12 });
+    M(h, ball(.36, 22), 0x3a2430, 0, .36, -.08); M(h, ball(.1, 16), 0xffffff, 0, .29, .335, 0, 0, 0, [1.35, 1.1, .3]); M(h, tube(.3, .35, .3, 20), 0x3a2a5c, 0, .7, -.04); M(h, ball(.24, 16), 0x3a2a5c, 0, .9, -.12, 0, 0, 0, [1, .7, .8]); for (const s of [-1, 1]) { M(h, ball(.2, 14), 0x3a2a5c, s * .52, .68, -.08, 0, 0, 0, [1.3, .45, .2]); M(h, ball(.06, 10), 0xf07a6a, s * .22, .19, .28, 0, 0, 0, [1, .7, .4]); M(b, ball(.035, 8), C.gold, s * .09, 1.02, .3); } M(h, ball(.07, 12), C.gold, 0, .72, .29);
+    M(h, wire('comicsmile', [[-.12, .18, .325], [-.06, .1, .35], [0, .08, .355], [.06, .1, .35], [.12, .18, .325]], .018), C.verm); M(b, ball(.2, 16), 0xffffff, 0, 1.06, .2, 0, 0, 0, [1.3, .5, .6]); return g;
   } },
   /** Xiaoman's grandmother (Stage 71), who speaks through a paper likeness too: a flat cut-out with a white edge, of an old woman with white hair, a red jacket and the old post bag with a fish on it. */
   nainai: { size: .9, make() {
