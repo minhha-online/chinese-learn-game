@@ -147,6 +147,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Owner | Status | What is left |
 |---|---|---|---|
+| [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | - | todo | Add a searchable collection, favorites, audio and words by stage. Preserve older saves |
+| [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | - | todo | Practice from a lesson or My Words even when nothing is due. Resume the same scene |
+| [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | - | todo | Show due and difficult words. Keep self-ratings separate from graded recall |
+| [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | - | todo | Show stage, objective, lesson results and which words need practice |
+| [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | - | todo | Add Chinese recall exercises and trial a larger route with a story objective |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
@@ -167,6 +172,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Codex documented the [word review plan](docs/word-review-plan.md). The five implementation tasks are open. No gameplay changed.
 - 2026-12-31, Claude, scheduled: Stage 37 is on `main` after Stage 36 (`l3s36c_end -> l3s37a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: claimed Stage 62.
 - 2026-12-31, Claude: Stage 60 is built and tested on its branch and waits its turn after Stage 59.
@@ -176,4 +182,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 36 is on `main` after Stage 35 (`l3s35c_end -> l3s36a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: claimed Stage 60.
 - 2026-12-31, Claude: Stage 58 is built and tested on its branch and waits its turn after Stage 57.
-- 2026-12-31, Claude: claimed Stage 59.
