@@ -94,6 +94,9 @@ class Speaker:
         # 计划 and 目的 keep their full second syllable, and 任务 has a light one, as the word list writes them (Stage 91). One line can hold two of them.
         if any(w in text for w in ("计划", "目的", "任务")):
             return self.read(text).replace("ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4").replace("ㄇㄨ4ㄉㄧ5", "ㄇㄨ4ㄉㄧ4").replace("ㄖㄣ4ㄨ4", "ㄖㄣ4ㄨ5")
+        # 要是, if, has a light second syllable, as the word list writes it; and 过 in 过了三天 is the verb, guò (Stage 97).
+        if "要是" in text or "过了三天" in text:
+            return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("要4ㄕ十4", "要4ㄕ十5")
         # A second syllable that the word list writes in full, and the tool makes light.
         for word, short, full in (("活泼", "ㄏ我2ㄆㄛ5", "ㄏ我2ㄆㄛ1"), ("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1"), ("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4")):
             if word in text:
