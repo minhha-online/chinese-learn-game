@@ -39,7 +39,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 69, Read that line again | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-7x044m` ([plan](design/stage-69-plan.md)), which starts from the Stage 68 branch: three chapters, 20 new words, voices. Its browser tests and the story test (243 together), the 192 unit tests and the build pass there. Waiting its turn: connects after Stage 68, whose `rv_s68c_end` must lead on to `rv_s69a_intro`; add its three chapters to the story test then. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 70, The witness in the mirror | doing | Claude, 2026-12-31 | On branch `claude/project-thread-ay78jw` ([plan](design/stage-70-plan.md)). Being built there; connects after Stage 69 |
 | Stage 71, A family of postmarks | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-7njfms` ([plan](design/stage-71-plan.md)), which starts from the Stage 68 branch: three chapters, 20 new words, voices. The build and the 192 unit tests pass there; of its 169 browser tests 159 passed at first (one step of chapter B did not list the word 俩, and the fourth card of `rv_s71b_swap` and `rv_s71c_tail` could not be reached), and after the fixes the failed ones and the tests of the third chapter passed; the story test passes. Waiting its turn: connects after Stage 70, whose `rv_s70c_end` must lead on to `rv_s71a_intro`; add its three chapters to the story test then. New: the figure `nainai` (Xiaoman's grandmother), `src/world/family.ts`, and `tools/voice/make_voice.py` says the full second syllable of 父亲, 母亲, 父子, 母子 and 兄弟. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 72, A toast with an empty glass | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fjj2qz` ([plan](design/stage-72-plan.md)). Being built there; connects after Stage 71 |
+| Stage 72, A toast with an empty glass | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-fjj2qz` ([plan](design/stage-72-plan.md)), with the Stage 71 branch merged in: three chapters, 20 new words, voices. The build, the 193 unit tests, its 180 browser tests, Stage 71's 169 and the story test pass there. Waiting its turn: connects after Stage 71, whose `rv_s71c_end` must lead on to `rv_s72a_intro`; add its three chapters to the story test then. New: the figures `postman` and `postlady`, `src/world/toast.ts`, and `tools/voice/make_voice.py` says 我的计划 with a full 划 and 信上 with a light 上. It has not been tried with the Stage 69 and 70 branches. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 73, A bell in a dream | doing | Claude, 2026-12-31 | On branch `claude/project-thread-033bkc` ([plan](design/stage-73-plan.md)). Being built there; connects after Stage 72 |
 | Stage 74, The child after the bell | doing | Claude, 2026-12-31 | On branch `claude/project-thread-sbvqjn` ([plan](design/stage-74-plan.md)). Being built there; connects after Stage 73 |
 
@@ -180,6 +180,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 72 is built and tested on its branch and waits its turn after Stage 71.
 - 2026-12-31, Claude, scheduled: Stage 41 is on `main` after Stage 40; every test passed there.
 - 2026-12-31, Claude: claimed Stage 74.
 - 2026-12-31, Claude: Stage 69 is built and tested on its branch and waits its turn after Stage 68.
@@ -189,4 +190,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 68 is built and tested on its branch and waits its turn after Stage 67.
 - 2026-12-31, Claude: claimed Stage 71.
 - 2026-12-31, Claude: claimed Stage 70.
-- 2026-12-31, Claude: claimed Stage 69.
