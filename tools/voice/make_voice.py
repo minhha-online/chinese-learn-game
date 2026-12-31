@@ -121,6 +121,9 @@ class Speaker:
             return self.g2p(text)[0].replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄧ3ㄕㄤ5", "ㄧ3ㄕㄤ4").replace("ㄘ中1ㄇ应5", "ㄘ中1ㄇ应2").replace("ㄕ十2ㄧ2", "ㄕ十2ㄧ1")
         if "脏" in text or "扫地" in text:
             return self.g2p(text)[0].replace("ㄅㄨ2ㄗㄤ4", "ㄅㄨ4ㄗㄤ1").replace("ㄗㄤ4", "ㄗㄤ1").replace("ㄙㄠ3ㄉㄧ5", "ㄙㄠ3ㄉㄧ4")
+        # 教学, teaching, is jiàoxué, and not the two verbs read apart; 教 before 汉语 is the verb, jiāo.
+        if "教学" in text or "教汉语" in text:
+            return self.read(text).replace("ㄐ要1ㄒ月2", "ㄐ要4ㄒ月2").replace("ㄐ要4/ㄏㄢ4ㄩ3", "ㄐ要1/ㄏㄢ4ㄩ3")
         if text.rstrip("。") == "教":
             return "ㄐ要1"
         if "目的地" in text:  # 地 is a place here, dì, not the light de
