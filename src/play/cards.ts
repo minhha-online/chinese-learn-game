@@ -1169,6 +1169,35 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 49, The quiet bank.
   // Stage 51, The line under the picture.
   // Stage 53, One second after.
+  // Stage 59, The suitcase in the sky (HSK 4).
+  航班: W('<path d="M4 52L30 44L58 20Q68 12 74 18Q80 24 72 34L46 60L38 88L28 90L26 68L10 62ZM58 78H94M70 90H94M82 66H94"/>', '航 bay, đi tàu + 班 chuyến: máy bay chạy theo giờ, CHUYẾN BAY.', '航 to sail or fly + 班 a run: a plane with a timetable, a FLIGHT.'),
+  转机: W('<path d="M6 80H36M64 80H94M20 66Q22 22 50 22Q78 22 80 60M66 48L80 64L94 48M10 92H32M68 92H90"/><circle cx="50" cy="22" r="6"/>', '转 đổi + 机 máy bay: xuống chuyến này, lên chuyến kia, CHUYỂN MÁY BAY.', '转 to change + 机 plane: off one and onto the next, to CHANGE PLANES.'),
+  降落: W('<path d="M4 90H96M10 12L34 26L56 30Q70 34 74 44Q74 52 62 52L36 46L20 32ZM36 46L30 64M82 56V78M72 68L82 80L92 68"/>', '降 xuống + 落 rơi: máy bay xuống mặt đất, HẠ CÁNH.', '降 down + 落 to fall: the plane comes to the ground, to LAND.'),
+  登机: W('<path d="M4 92H20V76H36V60H52V44H68M68 92V20Q68 10 78 10H94M78 30H94M78 46H94"/><circle cx="26" cy="38" r="8"/><path d="M26 46V62M14 54H38"/>', '登 bước lên + 机 máy bay: leo cầu thang vào máy bay, LÊN MÁY BAY.', '登 to climb + 机 plane: up the steps and in, to BOARD.'),
+  安检: W('<path d="M12 92V10H88V92M26 92V24H74V92M4 92H96"/><circle cx="50" cy="42" r="8"/><path d="M50 50V72M38 58H62M42 90L50 72L58 90"/>', '安 an toàn + 检 kiểm tra: đi qua cái khung, KIỂM TRA AN NINH.', '安 safe + 检 to check: through the frame, SECURITY.'),
+  证件: W('<path d="M8 22H72V78H8ZM40 40H62M40 54H62M18 66H62M82 34H92V90H22"/><circle cx="25" cy="44" r="9"/>', '证 chứng nhận + 件 món: các thứ GIẤY TỜ cho biết bạn là ai.', '证 proof + 件 an item: the PAPERS that say who you are.'),
+  证: P('<path d="M10 16H90V84H10ZM22 32H54M22 48H46M58 62L66 70L82 50"/><path d="M22 66H40"/>', '讠 lời nói + 正 đúng: giấy nói đúng sự thật, THẺ, GIẤY CHỨNG NHẬN.', '讠 words + 正 correct: a CARD that says what is true.'),
+  身份证: W('<path d="M6 20H94V80H6ZM50 38H82M50 52H82M20 68H82"/><circle cx="28" cy="38" r="8"/><path d="M16 58Q16 48 28 48Q40 48 40 58"/>', '身份 thân phận + 证 thẻ: thẻ ghi bạn là ai, CĂN CƯỚC.', '身份 who somebody is + 证 card: an ID CARD.'),
+  签证: W('<path d="M14 8H86V92H14ZM26 22H60M26 36H50"/><circle cx="62" cy="66" r="18"/><path d="M52 66L60 74L74 58"/>', '签 ký + 证 giấy: con dấu cho phép vào một nước, THỊ THỰC.', '签 to sign + 证 paper: the stamp that lets you into a country, a VISA.'),
+  使馆: W('<path d="M10 90H90M18 90V50H82V90M10 50L50 28L90 50M34 90V62M50 90V62M66 90V62M50 28V6H72V18H50"/>', '使 sứ giả + 馆 tòa nhà: nhà của sứ giả nước khác, ĐẠI SỨ QUÁN.', '使 an envoy + 馆 a house: the house of another country’s envoy, an EMBASSY.'),
+  国籍: W('<path d="M12 8H70L88 26V92H12ZM24 74H76M24 60H76M28 44V18H60V32H28"/>', '国 nước + 籍 sổ sách: trong sổ, bạn là người nước nào, QUỐC TỊCH.', '国 country + 籍 a register: the country you are written down under, NATIONALITY.'),
+  国际: W('<circle cx="50" cy="50" r="40"/><path d="M10 50H90M50 10Q24 50 50 90M50 10Q76 50 50 90M18 28H82M18 72H82"/>', '国 nước + 际 giữa: giữa nước này với nước kia, QUỐC TẾ.', '国 country + 际 between: between one country and another, INTERNATIONAL.'),
+  首都: W('<path d="M8 90H92M16 90V62H84V90M10 62H90L78 48H22ZM30 48V36H70V48M24 36H76L64 24H36ZM42 90V74H58V90M50 6L53 13H60L54 17L56 24L50 20L44 24L46 17L40 13H47Z"/>', '首 đầu + 都 thành phố lớn: thành phố đứng đầu cả nước, THỦ ĐÔ.', '首 head + 都 a great city: the first city of a country, its CAPITAL.'),
+  亚洲: W('<path d="M8 34L24 16L52 10L84 14L94 30L80 40L84 54L70 58L74 76L64 86L58 68L48 64L42 80L34 62L18 58L22 44Z"/>', '亚 Á + 洲 châu lục: CHÂU Á, nơi có cả Việt Nam lẫn Trung Quốc.', '亚 for Asia + 洲 a continent: ASIA, where both Vietnam and China are.'),
+  过程: W('<path d="M8 86H26V68H44V50H62V32H80V14H94"/><circle cx="17" cy="56" r="6"/><circle cx="53" cy="22" r="6"/><path d="M26 44L42 30M34 28H44V38"/>', '过 đi qua + 程 chặng đường: từng bước một, từ đầu tới cuối, QUÁ TRÌNH.', '过 to pass + 程 a stretch of road: step by step from start to end, a PROCESS.'),
+  背: P('<circle cx="42" cy="16" r="10"/><path d="M42 26V62M42 62L30 92M42 62L56 92M42 34L22 50M42 34H64Q76 34 76 46V60Q76 68 66 68H50"/>', '⺼ thân thể ở dưới, cái lưng. Đọc bēi: ĐEO, CÕNG trên lưng.', '⺼, the body, is below: the back. Said bēi: to CARRY ON THE BACK.'),
+  背包: W('<path d="M22 92V40Q22 18 50 18Q78 18 78 40V92ZM38 18V8H62V18M32 58H68V80H32ZM22 48H10V78H22M78 48H90V78H78"/>', '背 đeo trên lưng + 包 túi: cái túi đeo lưng, BA LÔ.', '背 to carry on the back + 包 bag: a BACKPACK.'),
+  '重:hsk4_0955': P('<path d="M20 92L30 40H70L80 92ZM50 40V34"/><circle cx="50" cy="22" r="12"/><path d="M4 62V84M96 62V84"/>', 'nhiều lớp chồng lên nhau, đọc zhòng: NẶNG. Đọc chóng thì là lại lần nữa. Hán Việt là “trọng”.', 'layer upon layer, said zhòng: HEAVY. Said chóng it means again.'),
+  减轻: W('<path d="M8 70H40M24 70V92M10 92H38M14 70V48H34V70M58 32H92M75 32V92M60 92H90M75 24V6M64 14L75 4L86 14"/>', '减 bớt + 轻 nhẹ: lấy bớt ra cho nhẹ, GIẢM NHẸ.', '减 to take away + 轻 light: to LIGHTEN, to ease.'),
+  待: P('<path d="M10 52L50 14L90 52M20 44V92H80V44M34 70H66V92M34 70V54H44V70"/><circle cx="58" cy="52" r="8"/>', '彳 bước chân + 寺: không đi đâu nữa, Ở LẠI. Đọc là dāi.', '彳 a step + 寺: not going anywhere, to STAY. Said dāi.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1184,6 +1213,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 56: the side that is not shared: 口 of 售, 坐 of 座, 非 of 排, 奂 of 换, 尚 of 趟, 刂 of 列 */ 售: [8, 9, 10], 座: [3, 4, 5, 6, 7, 8, 9], 排: [3, 4, 5, 6, 7, 8, 9, 10], 趟: [7, 8, 9, 10, 11, 12, 13, 14], 列: [4, 5],
   /* Stage 57: the side that is not shared: 少 of 秒, 角 of 确, 安 of 按, 干 of 赶, 隹 of 推 */ 秒: [5, 6, 7, 8], 确: [5, 6, 7, 8, 9, 10, 11], 按: [3, 4, 5, 6, 7, 8], 赶: [7, 8, 9], 推: [3, 4, 5, 6, 7, 8, 9, 10],
   /* Stage 58: the side that is not shared: 束 of 速, 者 of 堵, 言 of 警, 亭 of 停, 由 of 油, 乔 of 桥, 专 of 转 */ 速: [0, 1, 2, 3, 4, 5, 6], 堵: [3, 4, 5, 6, 7, 8, 9, 10], 警: [12, 13, 14, 15, 16, 17, 18], 停: [2, 3, 4, 5, 6, 7, 8, 9, 10], 油: [3, 4, 5, 6, 7], 桥: [4, 5, 6, 7, 8, 9], 转: [4, 5, 6, 7],
+  /* Stage 59: the side that is not shared: 亢 of 航, 夅 of 降, 豆 of 登, 佥 of 签, 州 of 洲, 呈 of 程, 咸 of 减, 𢀖 of 轻, 寺 of 待 */ 航: [6, 7, 8, 9], 降: [2, 3, 4, 5, 6, 7], 登: [5, 6, 7, 8, 9, 10, 11], 签: [6, 7, 8, 9, 10, 11, 12], 洲: [3, 4, 5, 6, 7, 8], 程: [5, 6, 7, 8, 9, 10, 11], 减: [2, 3, 4, 5, 6, 7, 8, 9, 10], 轻: [4, 5, 6, 7, 8], 待: [3, 4, 5, 6, 7, 8],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],

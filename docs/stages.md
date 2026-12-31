@@ -68,6 +68,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 56 | [The bus with no last stop](../design/stage-56-plan.md) | [land4stage56](../src/stages/land4stage56.ts) | [lastbus](../src/world/lastbus.ts) | [lastbus](../data/stages/lastbus_lines.json) | [land4stage56](../tests/integration/land4stage56.spec.ts) | rv_s56a, rv_s56b, rv_s56c |
 | 57 | [Sixty seconds to the hour](../design/stage-57-plan.md) | [land4stage57](../src/stages/land4stage57.ts) | [ticking](../src/world/ticking.ts) | [ticking](../data/stages/ticking_lines.json) | [land4stage57](../tests/integration/land4stage57.spec.ts) | rv_s57a, rv_s57b, rv_s57c |
 | 58 | [The circular detour](../design/stage-58-plan.md) | [land4stage58](../src/stages/land4stage58.ts) | [junction](../src/world/junction.ts) | [junction](../data/stages/junction_lines.json) | [land4stage58](../tests/integration/land4stage58.spec.ts) | rv_s58a, rv_s58b, rv_s58c |
+| 59 | [The suitcase in the sky](../design/stage-59-plan.md) | [land4stage59](../src/stages/land4stage59.ts) | [airport](../src/world/airport.ts) | [airport](../data/stages/airport_lines.json) | [land4stage59](../tests/integration/land4stage59.spec.ts) | rv_s59a, rv_s59b, rv_s59c |
 <!-- /stages -->
 
 ## What to open next
