@@ -54,6 +54,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 101, The echo in the wire | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-kui7oc` ([plan](design/stage-101-plan.md)), which starts from the Stage 97 branch: three chapters, 20 new words, voices. The build, the 206 unit tests and the story test pass there; all 171 of its browser tests passed, after fixes and re-runs of the ones that failed. The story test does not play this stage yet, as it is not linked. Waiting its turn: connects after Stage 100, whose `rv_s100c_end` must lead on to `rv_s101a_intro`; add its three chapters to the story test then. Stage 102 is entered from `rv_s101c_end`, which only replays for now. New: `src/world/circuit.ts` and the figure `operator` (copied from the Stage 85 branch). It was built without the Stage 92-96 and 98-100 branches, among others. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 102, Lanterns on the night shift | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-gj4txb` ([plan](design/stage-102-plan.md)), which starts from the Stage 97 branch: three chapters, 20 new words, voices. The build, the 206 unit tests, its 176 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 101, whose `rv_s101c_end` must lead on to `rv_s102a_intro`; add its three chapters to the story test then. Stage 103 follows from `rv_s102c_end`, which only replays for now. New: `src/world/nightdock.ts`, added through `addScene` (its props are named `s102_…`); it uses small painters that this branch exports from Stage 97's `src/world/firststation.ts`, so keep those exports when merging. It uses the figures `villager` (the ferryman) and `likeness` (Xiaoman). It was built without the branches of Stages 84-86, 88-90, 92-96 and 98-101: join `src/play/cards.ts`, `src/game/holds.ts` and `tools/voice/make_voice.py` by hand. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 103, A letter addressed to you | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-acdfuv` ([plan](design/stage-103-plan.md)), which starts from the Stage 98 branch: three chapters, 17 new words, voices. The build and the 201 unit tests pass there, and so do its browser tests (after the last fixes only the tests they concern were run again). The story test was not run, as the stage is not linked yet. Waiting its turn: connects after Stage 102, whose `rv_s102c_end` must lead on to `rv_s103a_intro`; add its three chapters to the story test then. It ends Land 4: `rv_s103c_end` shows how many of the 997 words are learned, offers practice for missing ones, leads nowhere else and can be replayed. New: `src/world/lastwell.ts` (uses `addScene`); no new figures. Not checked: the voices, the Vietnamese, a real phone, how long it takes a person |
+| Stage 104, A boat in a boot | doing | Claude, 2026-12-31 | On branch `claude/project-thread-l27gaz` ([plan](design/stage-104-plan.md)). Being built there; connects after Stage 103 |
 
 ## Stages
 
@@ -162,7 +163,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 101, The echo in the wire | doing | - | See "Going on now" |
 | 102, Lanterns on the night shift | doing | - | See "Going on now" |
 | 103, A letter addressed to you | doing | - | See "Going on now" |
-| 104, A boat in a boot | todo | - | [Plan](design/stage-104-plan.md) ready. Connect after Stage 103 |
+| 104, A boat in a boot | doing | - | See "Going on now" |
 | 105, The silent oar | todo | - | [Plan](design/stage-105-plan.md) ready. Connect after Stage 104 |
 | 106, The return half | todo | - | [Plan](design/stage-106-plan.md) ready. Connect after Stage 105 |
 | 107, A crash in the margin | todo | - | [Plan](design/stage-107-plan.md) ready. Connect after Stage 106 |
@@ -306,6 +307,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 104.
 - 2026-12-31, Claude: Stage 100 is built and tested on branch `claude/project-thread-kkj104`; it waits for Stage 99.
 - 2026-12-31, Claude (session bpssdj): the Vietnamese of 着 zháo (`hsk4_0920`) is the person’s new wording.
 - 2026-12-31, Codex planned [HSK 5](design/land-5-plan.md) for Stages 104–183. Verified [1,591 IDs](design/land-5-words.csv) and [320 earlier-level review placements](design/land-5-review.csv). Implementation is open for claims.
@@ -315,4 +317,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 103, the last planned stage, is built and tested on branch `claude/project-thread-acdfuv`; it waits for Stage 102.
 - 2026-12-31, Claude, scheduled: Stage 53 is on `main` after Stage 52; every test passed there.
 - 2026-12-31, Claude, scheduled: Stage 52 is on `main` after Stage 51; every test passed there.
-- 2026-12-31, Claude, scheduled: Stage 51 is on `main` after Stage 50; every test passed there.
