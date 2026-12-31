@@ -6,7 +6,7 @@ import { PARTS, wonCard } from '../play/cards';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, g, solved, to, type Step, type Target } from '../play/play';
-import { clearCloth, type Guest, type Thing } from '../world/picnic';
+import { clearCloth, spread, type Guest, type Thing } from '../world/picnic';
 import { burst, clearProps } from '../world/scene';
 import { craft, fresh, impostor, lies, poof, show, teach } from './feast';
 import { counted, one, readTo, told } from './journey';
@@ -300,9 +300,9 @@ const CLIPS = [['old', -2.8], ['other', 0], ['live', 2.8]] as const;
 const clip: Step = {
   who: 'villager', name: () => REPORTER, label: V('Video nào là của hôm nay?', 'Which video is today’s?'), next: 'rv_s83b_pig', apart: true, watch: () => FOUR,
   get line() { return lineOf('rv_s83_today'); },
-  say: V('Video nào cũng dán chữ 今天！ Đừng tin dòng chữ dán: hãy nhìn ngày, rồi nhìn việc trong hình.', 'Every video has 今天！ stuck on it. Do not trust the sticker: look at the date, and then at what is going on.'),
+  say: V('Video nào cũng dán chữ 今天！ Đừng tin dòng chữ dán: so ngày với tấm lịch, rồi nhìn việc trong hình.', 'Every video has 今天！ stuck on it. Do not trust the sticker: check the date against the programme, and then look at what is going on.'),
   after: V('Đoạn mới lên sóng. Đoạn cũ là phim thật, chỉ có lời dán là sai!', 'The new clip goes on the air. The old one is real, and only its caption was wrong!'),
-  enter: () => { clearCloth(); clearProps(); show('zbplan', 0, -3.2, .9); for (const [k, x] of CLIPS) show(`zbclip${k}`, x, -.7, .92); place(2.8, 4.8); },
+  enter: () => { clearCloth(); clearProps(); spread.set('zbplan', { x: 0, z: -3.2, y: 1.7, size: 1 }); for (const [k, x] of CLIPS) show(`zbclip${k}`, x, -.7, .92); place(2.8, 4.8); },
   go: (): Target[] => CLIPS.map(([k, x]): Target => ({ x, z: 1.1, reach: 1.3, y: 3.4, id: k, button: V('Phát video này', 'Play this one'), ...k === 'live'
     ? { act: () => { clearCloth(); show('zbcliplive', 0, -1.9, 1.1); reporter(-3.4, -1.3, { r: .4, mood: 'cheer' }); xiao(3.4, -1.3, { r: -.4, mood: 'cheer' }); burst(0, 2, -1.2, 34, GOLD); solved(lineOf('rv_s83_found')); } }
     : { no: k === 'old' ? V('Đúng là buổi gặp ở công viên, và phim không bị sửa. Nhưng góc hình ghi 3月8日: ai đó dán chữ “hôm nay” lên phim cũ!', 'It is the event in the park, and nobody changed the film. But the corner says 3月8日: somebody stuck “today” on an old clip!') : V('Ngày thì đúng, 5月8日. Nhưng đây là bốn người họp trên màn hình, còn ta cần 线下活动!', 'The date is right, 5月8日. But these are four people in an online meeting, and we want the 线下活动!') } })),
@@ -507,7 +507,7 @@ const claim: Step = {
   get line() { return lineOf('rv_s83_nurse_said'); },
   say: V('Ba người chuyển tiếp lời y tá. Nghe lại lời gốc, rồi tìm bản có thêm điều cô ấy KHÔNG nói.', 'Three people forwarded the nurse’s words. Hear the original, and find the copy with something she did NOT say.'),
   after: V('Một câu không có chứng cứ, và bản tin đã bỏ qua cả bờ sông.', 'One claim without proof, and the bulletin passed the riverside by.'),
-  enter: () => { clearCloth(); clearProps(); show('zbchain', 0, -3.2, .9); for (const [k, x] of HOPS) show(`zbfwd${k}`, x, -.7, .92); place(2.8, 4.8); },
+  enter: () => { clearCloth(); clearProps(); spread.set('zbchain', { x: 0, z: -3.2, y: 1.7, size: 1 }); for (const [k, x] of HOPS) show(`zbfwd${k}`, x, -.7, .92); place(2.8, 4.8); },
   go: (): Target[] => HOPS.map(([k, x]): Target => ({ x, z: 1.1, reach: 1.3, y: 3.4, id: k, button: V('Bản này', 'This copy'), ...k === 'more'
     ? { act: () => { clearCloth(); show('zbfwdmore', 0, -1.9, 1.1); reporter(-3.4, -1.3, { r: .4 }); xiao(3.4, -1.3, { r: -.4 }); burst(0, 2, -1.2, 34, GOLD); solved(lineOf('rv_s83_nobody')); } }
     : { no: k === 'same' ? V('Mưa và cái ô: 明天有雨，请大家带伞. Bản này giữ đúng từng lời!', 'Rain and an umbrella: 明天有雨，请大家带伞. This copy keeps every word!') : V('Bản này quên cái ô, nhưng không bịa thêm gì. Ta tìm chỗ được THÊM vào!', 'This copy forgot the umbrella, but made nothing up. Look for what was ADDED!') } })),

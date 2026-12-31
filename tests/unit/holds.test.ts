@@ -146,6 +146,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['举办', '举行'], ['有趣', '好笑'], ['好笑', '幽默'], ['笑话', '开玩笑'], ['加入', '参加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['部', '场'], ['话剧', '京剧'], ['话剧', '电视剧'], ['艺术', '动作'], ['活泼', '幽默'], ['活动', '加入']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the radio station (Stage 83)', () => {
+    for (const [a, b] of [['收听', '听'], ['网址', '地址'], ['网页', '网站'], ['网购', '购物'], ['线上', '网上'], ['信息', '消息'], ['转发', '发送'], ['判断', '决定']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['线上', '线下'], ['记者', '听众'], ['网页', '网址'], ['网友', '网购'], ['密码', '扫码'], ['假', '真'], ['广播', '广告']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the magazine (Stage 79)', () => {
     for (const [a, b] of [['作者', '作家'], ['文章', '作文'], ['阅读', '读书'], ['不光', '不仅'], ['不仅', '不但']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['小说', '杂志'], ['读者', '作者'], ['内容', '重点'], ['既', '不仅'], ['幅', '篇'], ['存', '获取']]) expect(holds(a, b), a + b).toBe(false);
