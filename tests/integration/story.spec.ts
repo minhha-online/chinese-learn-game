@@ -59,6 +59,14 @@ test('rest in the village after a chapter, and go on from the next one, also on 
   expect(p.errors).toEqual([]);
 });
 
+test('a check that runs past midnight stays on the day it began', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026, 11, 30, 23, 59));
+  const p = await play(page, { ...WON, here: 'picnic', picnic: 'pc_intro' }); expect(await quest(p)).toBe('pc_intro');
+  await page.clock.setFixedTime(new Date(2026, 11, 31, 0, 1));
+  await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
+  expect(await quest(p), 'not the Morning Gate of the next day').toBe('pc_intro'); expect(p.errors).toEqual([]);
+});
+
 test('at the end of the last stage there is a way home, and nothing is lost by it', async ({ page }) => {
   const last = CHAPTERS.at(-1)![1], p = await play(page, { ...WON, here: 'picnic', picnic: last });
   expect(await quest(p)).toBe(last); await rest(p); expect(await quest(p)).toBe('free');

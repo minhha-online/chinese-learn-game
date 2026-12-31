@@ -23,9 +23,15 @@ const fresh = (() => {
   let known: boolean | undefined;
   return (): boolean => known ??= existsSync('dist/index.html') && statSync('dist/index.html').mtimeMs >= Math.max(...['src', 'data', 'index.html', 'assets/data', 'assets/fonts'].map(newest));
 })();
+/** The time in the game for as long as the checks run: noon of the day they began. A check that plays past midnight would meet the Morning Gate of the next day. */
+const NOON = new Date().setHours(12, 0, 0, 0);
 /** Answers the address of the checks with the build. */
 export async function serve(page: Page): Promise<void> {
   expect(fresh(), 'dist/ is missing or older than the game: npm run build').toBe(true);
+  await page.addInitScript(noon => {
+    const Real = Date;
+    window.Date = class extends Real { constructor(...at: unknown[]) { super(...(at.length ? at : [noon]) as [number]); } static now(): number { return noon; } } as DateConstructor;
+  }, NOON);
   await page.route(`${HOME}**`, r => {
     const { pathname } = new URL(r.request().url()), file = join('dist', pathname === '/' ? 'index.html' : decodeURIComponent(pathname));
     return existsSync(file) ? r.fulfill({ contentType: TYPES[extname(file)], body: readFileSync(file) }) : r.fulfill({ status: 404 });
