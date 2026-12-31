@@ -6,6 +6,7 @@ import { ease, shuffle } from '../game/math';
 import { pickKind } from '../game/kinds';
 import { othersFor } from '../game/gate';
 import { queues } from '../game/review';
+import { SHOWN, practised, ribbons } from '../game/ribbons';
 import { alike, ask, kindsFor, pool } from '../play/ask';
 import { STAGES } from '../game/boss';
 import { shutBy } from './boss';
@@ -95,7 +96,8 @@ function ahead(): ReturnType<typeof V> {
 function askTree(id: string): void {
   const can = kindsFor(id, pool().length), kind = pickKind(can, { prev: save.words[id].missed_in, missedIn: save.words[id].missed_in, misses: save.words[id].misses, easierAfter: tune.easier_after, rng }) ?? can[0];
   const others = othersFor(id, pool(), alike, rng), lies = kind === 'T9' && others.length > 0 && rng() < .5;
-  addSteps({ tree: { ...ask({ id, kind, others, shown: lies ? others[0] : id }, UNDER, { who: 'wukong', next: 'free' }), after: ahead() } }, 'square');
+  const asked = ask({ id, kind, others, shown: lies ? others[0] : id }, UNDER, { who: 'wukong', next: 'free' });
+  addSteps({ tree: { ...asked, after: ahead(), onSolved: () => { asked.onSolved?.(); practised(save, today()); store(); } } }, 'square');
   save.at.tree_day = String(today()); store();
   standAt(UNDER.px, UNDER.pz, Math.PI);
   to('tree');
@@ -250,6 +252,8 @@ function drawSquare(t: number): void {
     if (ch !== shownRun && HZ[ch]) { shownRun = ch; runaway.geometry = hanziGeo(ch); }
     runaway.position.set(run.x, 1.3 + Math.abs(Math.sin(t * 3)) * .35, run.z); runaway.rotation.y = view.yaw + Math.sin(t * 5) * .25;
   }
+  const worn = Math.min(SHOWN, ribbons(save));
+  (things.oldTree.userData.ribbons as { visible: boolean }[]).forEach((r, i) => { r.visible = i < worn; });
   if (finger.visible) finger.position.y = 2.2 + Math.sin(t * 5) * .15;
 }
 /** How the villager feels. */
