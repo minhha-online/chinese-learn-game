@@ -55,6 +55,16 @@ import './stages/land3stage39';
 import './stages/land3stage40';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { bookOpen } from './book/book';
+import { plugStages } from './book/stages';
+import { CHAPTER1 as CLOUD1, CHAPTER2 as CLOUD2 } from './stages/cloud';
+import { CHAPTER1 as DAY1, CHAPTER2 as DAY2 } from './stages/day';
+import { CHAPTER1 as EGG1, CHAPTER2 as EGG2 } from './stages/egg';
+import { CHAPTER1 as HOUSE1, CHAPTER2 as HOUSE2 } from './stages/house';
+import { CHAPTER1 as MARKET1, CHAPTER2 as MARKET2 } from './stages/market';
+import { WORDS as MOUNTAIN } from './stages/mountain';
+import { titleOfStep } from './stages/picnic';
+import { villageWords } from './stages/square';
+import { CHAPTER1 as WORKS1, CHAPTER2 as WORKS2 } from './stages/workshop';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
 import { drawForge, tickForge } from './play/forge';
@@ -68,6 +78,11 @@ const STEP = 1 / 60;
 /** The place behind each open door. */
 const BEHIND: Record<string, () => void> = { 一: enterMountain, 二: enterCloud, 三: enterHouse, 四: enterMarket, 五: enterWorkshop, 六: enterDay, 七: enterEgg };
 onDoor(n => BEHIND[n]?.());
+// My Words lists words by stage. The doors make their steps only when played, so their lists are named here; later stages are read from their steps.
+plugStages({ titleOfStep, early: {
+  0: villageWords, 1: () => MOUNTAIN, 2: () => [...CLOUD1, ...CLOUD2], 3: () => [...HOUSE1, ...HOUSE2], 4: () => [...MARKET1, ...MARKET2],
+  5: () => [...WORKS1, ...WORKS2], 6: () => [...DAY1, ...DAY2], 7: () => [...EGG1, ...EGG2],
+} });
 onHome(() => enterSquare());
 onLeaveCloud(() => enterSquare());
 onLeaveHouse(() => enterSquare());

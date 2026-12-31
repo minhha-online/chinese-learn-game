@@ -166,11 +166,11 @@ document.getElementById('sheet')!.addEventListener('click', e => {
 });
 
 // The first word met: say once where it went.
-const TIP = 'stolen-words-book-tip';
 let tip: HTMLElement | null = null, tipAt = '', moves = 0;
-const told = (): boolean => { try { return !!localStorage.getItem(TIP); } catch { return true; } };
+// Kept in the save itself: the game writes nothing else on the player's device.
+const told = (): boolean => save.at.book_tip === '1';
 function dismissTip(forGood: boolean): void {
-  if (forGood && Object.keys(save.words).length) try { localStorage.setItem(TIP, '1'); } catch { /* nowhere to write */ }
+  if (forGood && Object.keys(save.words).length && !told()) { save.at.book_tip = '1'; store(); }
   tip?.remove(); tip = null;
 }
 
