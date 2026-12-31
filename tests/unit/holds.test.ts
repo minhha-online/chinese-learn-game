@@ -121,4 +121,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['寄', '发送'], ['修', '修理'], ['回复', '回答'], ['取', '拿'], ['盒子', '箱子']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['推', '拉'], ['寄', '取'], ['袋子', '盒子'], ['短信', '回信'], ['掉', '破'], ['弄', '修']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the weather station (Stage 63)', () => {
+    for (const [a, b] of [['气温', '温度'], ['降温', '降'], ['下降', '降'], ['低于', '低'], ['寒冷', '冷']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['低温', '高温'], ['低于', '高于'], ['寒冷', '暖和'], ['云', '阳光'], ['吹', '凉']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

@@ -962,6 +962,27 @@ export const PICTURES: Record<string, Picture> = {
   一块儿: W('<circle cx="28" cy="22" r="12"/><circle cx="72" cy="22" r="12"/><path d="M28 34V66M72 34V66M28 44L50 58L72 44M28 66L18 92M28 66L38 92M72 66L62 92M72 66L82 92M28 44L12 56M72 44L88 56"/>', '一 một + 块 khối + 儿: chung một khối, CÙNG NHAU.', '一 one + 块 a lump + 儿: all of one piece, TOGETHER.'),
   终于: W('<path d="M6 88Q30 90 34 68Q38 48 54 50M60 92V14M60 16H92V44H60M70 30L76 36L86 24"/><circle cx="16" cy="40" r="11"/><path d="M16 32V40L22 43"/>', '终 hết đường tơ 纟 + 于: CUỐI CÙNG CŨNG.', '终 the end of the thread 纟 + 于: FINALLY, at last.'),
   最后: W('<circle cx="14" cy="40" r="7"/><circle cx="36" cy="40" r="7"/><circle cx="78" cy="30" r="13"/><path d="M6 78Q6 52 14 52Q22 52 22 78M28 78Q28 52 36 52Q44 52 44 78M58 88Q58 48 78 48Q98 48 98 88Z"/>', '最 nhất + 后 sau: SAU CÙNG.', '最 most + 后 behind: LAST.'),
+  // Stage 63, Rain on a dry day (HSK 4).
+  气候: W('<path d="M10 70Q10 50 30 52Q34 30 56 38Q76 34 78 54Q94 56 90 72H10ZM30 20V8M14 28L6 22M46 26L52 20"/>', '气 không khí + 候 mùa: thời tiết nhiều năm của một vùng, KHÍ HẬU.', '气 air + 候 a season: the weather of a place over years, CLIMATE.'),
+  温度: W('<path d="M40 8H54V64Q66 70 66 80Q66 94 47 94Q28 94 28 80Q28 70 40 64ZM47 40V80M64 24H78M64 40H74"/>', '温 ấm + 度 mức: mức ấm lạnh, NHIỆT ĐỘ.', '温 warm + 度 a degree: how warm it is, TEMPERATURE.'),
+  气温: W('<path d="M28 10H40V62Q50 68 50 78Q50 92 34 92Q18 92 18 78Q18 68 28 62ZM58 36Q58 26 70 28Q74 18 86 24Q96 30 90 40H62"/>', '气 không khí + 温 ấm: NHIỆT ĐỘ NGOÀI TRỜI.', '气 air + 温 warm: the AIR TEMPERATURE outdoors.'),
+  摄氏度: W('<path d="M20 28A10 10 0 1 0 20 29M82 40Q76 28 64 30Q48 34 48 58Q48 82 66 82Q78 82 84 72"/>', '摄氏 là tên nhà khoa học Celsius + 度: ĐỘ C.', '摄氏 stands for Celsius + 度: DEGREES CELSIUS.'),
+  零下: W('<path d="M20 24Q50 4 80 24V34H20ZM30 46H70M50 46V88M34 74L50 90L66 74"/>', '零 số không + 下 dưới: DƯỚI KHÔNG ĐỘ.', '零 zero + 下 below: BELOW ZERO.'),
+  低温: W('<path d="M42 8H54V60Q66 66 66 78Q66 92 48 92Q30 92 30 78Q30 66 42 60ZM48 56V78M78 24L90 40L78 56"/>', '低 thấp + 温: NHIỆT ĐỘ THẤP.', '低 low + 温: LOW TEMPERATURE.'),
+  高温: W('<path d="M42 8H54V60Q66 66 66 78Q66 92 48 92Q30 92 30 78Q30 66 42 60ZM48 16V78M74 44L86 28L94 46"/>', '高 cao + 温: NHIỆT ĐỘ CAO.', '高 high + 温: HIGH TEMPERATURE.'),
+  寒冷: W('<path d="M12 34L50 10L88 34M22 34V90H78V34M36 56L64 76M64 56L36 76M50 50V82"/>', '寒 rét + 冷 lạnh: GIÁ LẠNH, rét buốt.', '寒 bitter + 冷 cold: FRIGID, bitterly cold.'),
+  暖和: W('<path d="M50 28A18 18 0 1 0 50 29M50 2V14M50 58V70M16 36H28M72 36H84M26 12L34 20M74 12L66 20M16 84Q50 70 84 84"/>', '暖 ấm + 和 hoà dịu: ẤM ÁP.', '暖 warm + 和 gentle: nice and WARM.'),
+  降温: W('<path d="M16 14H30V62Q40 68 40 78Q40 92 24 92Q8 92 8 78Q8 68 16 62ZM58 18L88 68M66 70L88 68L86 46"/>', '降 xuống + 温 ấm: trời TRỞ LẠNH.', '降 to drop + 温 warmth: it COOLS down.'),
+  低: P('<path d="M10 90H90M22 90V30H36V90M60 90V70H74V90M50 16L68 52M56 50L68 52L70 40"/>', '亻 người + 氐 cúi xuống: THẤP.', '亻 a person + 氐 bowing down: LOW.'),
+  低于: W('<path d="M8 34H92M16 62L34 70L52 66L70 78L88 82M50 40V58M42 50L50 58L58 50"/>', '低 thấp + 于 so với: THẤP HƠN.', '低 low + 于 than: LOWER THAN.'),
+  高于: W('<path d="M8 66H92M16 46L34 36L52 38L70 24L88 16M50 62V44M42 52L50 44L58 52"/>', '高 cao + 于 so với: CAO HƠN.', '高 high + 于 than: HIGHER THAN.'),
+  降: P('<path d="M8 20H34V46H60V72H92M58 14L84 40M66 42L84 40L82 22"/>', '阝 sườn dốc: đi xuống từng bậc, GIẢM.', '阝 a slope: down it goes, to DROP.'),
+  下降: W('<path d="M8 16L34 40L52 30L88 76M68 78L90 78L90 56M8 92H92"/>', '下 xuống + 降 hạ: GIẢM XUỐNG.', '下 down + 降 to drop: to DECLINE.'),
+  云: P('<path d="M20 72Q4 70 10 56Q14 46 26 50Q28 26 52 30Q70 30 72 48Q92 46 92 62Q92 76 76 74H24"/>', '二 hai tầng trời + một cụm cong: đám MÂY.', '二 layers of sky and a curl: a CLOUD.'),
+  阳光: W('<path d="M50 30A20 20 0 1 0 50 31M50 4V18M50 82V96M8 50H22M78 50H92M20 20L30 30M80 20L70 30M20 80L30 70M80 80L70 70"/>', '阳 mặt trời + 光 sáng: ÁNH NẮNG.', '阳 the sun + 光 light: SUNSHINE.'),
+  吹: P('<path d="M8 36H32V66H8ZM44 30Q72 20 84 34Q90 48 76 50M44 52H92M44 74Q72 82 84 68"/>', '口 miệng + 欠 há ra: phù một hơi, THỔI.', '口 a mouth + 欠 opened wide: puff, to BLOW.'),
+  凉: P('<path d="M28 30H72L64 90H36ZM30 46H70M42 56H54V68H42ZM56 68H66V80H56ZM40 8Q34 16 42 22M58 8Q52 16 60 22"/>', '冫 giọt băng + 京: MÁT, nguội.', '冫 ice + 京: COOL, gone cold.'),
+  '干:hsk4_0222': P('<path d="M4 20Q50 30 96 20M32 28L20 44L32 50V90H68V50L80 44L68 28Q50 40 32 28"/>', '干 đọc gān: cái áo đã KHÔ trên dây. (gàn là làm việc.)', '干 read gān: a shirt DRY on the line. (gàn is to work.)'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -998,6 +1019,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 58: the side that is not shared: 束 of 速, 者 of 堵, 言 of 警, 亭 of 停, 由 of 油, 乔 of 桥, 专 of 转 */ 速: [0, 1, 2, 3, 4, 5, 6], 堵: [3, 4, 5, 6, 7, 8, 9, 10], 警: [12, 13, 14, 15, 16, 17, 18], 停: [2, 3, 4, 5, 6, 7, 8, 9, 10], 油: [3, 4, 5, 6, 7], 桥: [4, 5, 6, 7, 8, 9], 转: [4, 5, 6, 7],
   /* Stage 59: the side that is not shared: 亢 of 航, 夅 of 降, 豆 of 登, 佥 of 签, 州 of 洲, 呈 of 程, 咸 of 减, 𢀖 of 轻, 寺 of 待 */ 航: [6, 7, 8, 9], 降: [2, 3, 4, 5, 6, 7], 登: [5, 6, 7, 8, 9, 10, 11], 签: [6, 7, 8, 9, 10, 11, 12], 洲: [3, 4, 5, 6, 7, 8], 程: [5, 6, 7, 8, 9, 10, 11], 减: [2, 3, 4, 5, 6, 7, 8, 9, 10], 轻: [4, 5, 6, 7, 8], 待: [3, 4, 5, 6, 7, 8],
   /* Stage 60: the side that is not shared: 卑 of 牌, 囱 of 窗, 月 of 钥, the right of 满, 且 of 租, 林 of 麻, 页 of 烦 */ 牌: [4, 5, 6, 7, 8, 9, 10, 11], 窗: [5, 6, 7, 8, 9, 10, 11], 钥: [5, 6, 7, 8], 满: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 租: [5, 6, 7, 8, 9], 麻: [3, 4, 5, 6, 7, 8, 9, 10], 烦: [4, 5, 6, 7, 8, 9],
+  /* Stage 63: 昷 of 温, 聂 of 摄, the lower part of 寒, 爰 of 暖, 欠 of 吹 */ 温: [3, 4, 5, 6, 7, 8, 9, 10, 11], 摄: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 寒: [3, 4, 5, 6, 7, 8, 9, 10, 11], 暖: [4, 5, 6, 7, 8, 9, 10, 11, 12], 吹: [3, 4, 5, 6],
   /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 短: [5, 6, 7, 8, 9, 10, 11], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
   /* Stage 30: 佥 of 检 (木 is shared); 灬 fire dots of 照 */ 检: [4, 5, 6, 7, 8, 9, 10],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 
