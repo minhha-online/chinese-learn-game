@@ -1,12 +1,13 @@
 # Chinese Learn Game • Stage guide
-Indexed through Stage 33 at [2484472](https://github.com/minhha-online/chinese-learn-game/tree/2484472830783eb1bffe14fb18b24a5c1058e746). Check [current status](../STATUS.md) for claims and verification. See the [migration plan](stage-migration-plan.md) for planned changes.
+`npm run index:stages` writes the table below from the code, and **Check stages** on GitHub fails when it is old. Check [current status](../STATUS.md) for claims and verification. See the [migration plan](stage-migration-plan.md) for planned changes.
 
 ## Find a stage
 
 Open **Logic** and **Browser test** first. For a spoken line, follow **Dialogue** and search its key in the logic. For a prop, follow **World**. The title opens the design plan. Stages 1–8 share a land plan. The world column points to the first place to look, including shared scenes. It does not list every dependency.
 
-For stages 9–33, append `_intro` or `_end` to a chapter prefix to locate a boundary in code or a saved game.
+From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a boundary in code or a saved game.
 
+<!-- stages: written by npm run index:stages, do not edit by hand -->
 | # | Plan | Logic | World | Dialogue | Browser test | Chapter prefixes |
 |---|---|---|---|---|---|---|
 | 1 | [72 Transformations](../design/land-1-plan.md) | [mountain](../src/stages/mountain.ts) | [mountain](../src/world/mountain.ts) | [mountain](../data/stages/mountain_lines.json) | [mountain](../tests/integration/mountain.spec.ts) | — |
@@ -42,6 +43,7 @@ For stages 9–33, append `_intro` or `_end` to a chapter prefix to locate a bou
 | 31 | [North on the back](../design/stage-31-plan.md) | [land3stage31](../src/stages/land3stage31.ts) | [foldmap](../src/world/foldmap.ts) | [map](../data/stages/map_lines.json) | [land3stage31](../tests/integration/land3stage31.spec.ts) | l3s31a, l3s31b, l3s31c |
 | 32 | [The crossing that never ends](../design/stage-32-plan.md) | [land3stage32](../src/stages/land3stage32.ts) | [crossing](../src/world/crossing.ts) | [crossing](../data/stages/crossing_lines.json) | [land3stage32](../tests/integration/land3stage32.spec.ts) | l3s32a, l3s32b, l3s32c |
 | 33 | [Room zero](../design/stage-33-plan.md) | [land3stage33](../src/stages/land3stage33.ts) | [roomzero](../src/world/roomzero.ts) | [roomzero](../data/stages/roomzero_lines.json) | [land3stage33](../tests/integration/land3stage33.spec.ts) | l3s33a, l3s33b, l3s33c |
+<!-- /stages -->
 
 ## What to open next
 
@@ -64,21 +66,10 @@ For stages 9–33, append `_intro` or `_end` to a chapter prefix to locate a bou
 
 **Verify.** Run the build and unit checks from AGENTS.md, then the affected browser specs and story.spec.ts. Include a consumer stage for shared helper changes. For path changes, check handover detection, normal and single-file builds, the trial voice selection, and CI path filters. These are recommended checks for future edits. This review inspected source and file paths only.
 
-## Direct dependencies between stage files
+## Where the table comes from
 
-Use this list before moving or deleting a helper. It covers named sibling imports under src/stages at the indexed revision. String step links, scene dispatch, assets and saved IDs require separate checks.
-
-| Imported file | Consumers | Files importing it |
-|---|---:|---|
-| picnic | 27 | classphoto, clock, door, dragon, feast, grow, hotel, journey, kitchen, land3stage29, land3stage30, land3stage31, land3stage32, land3stage33, lost, minute, name, noodle, onemore, phone, race, river, rows, school, shop, square, stop |
-| feast | 25 | classphoto, clock, door, dragon, grow, hotel, journey, kitchen, land3stage29, land3stage30, land3stage31, land3stage32, land3stage33, lost, minute, name, noodle, onemore, phone, race, river, rows, school, shop, stop |
-| lost | 23 | classphoto, clock, door, dragon, grow, hotel, journey, kitchen, land3stage29, land3stage30, land3stage31, land3stage32, land3stage33, minute, noodle, onemore, phone, race, river, rows, school, shop, stop |
-| shop | 22 | classphoto, clock, door, dragon, grow, hotel, journey, kitchen, land3stage29, land3stage30, land3stage31, land3stage32, land3stage33, minute, noodle, onemore, phone, race, river, rows, school, stop |
-| school | 20 | classphoto, clock, door, dragon, hotel, journey, kitchen, land3stage29, land3stage30, land3stage31, land3stage32, land3stage33, minute, noodle, onemore, phone, race, river, rows, stop |
-| name | 12 | classphoto, clock, dragon, grow, land3stage30, lost, phone, race, river, school, shop, stop |
-| stop | 8 | journey, kitchen, land3stage29, land3stage31, land3stage33, minute, onemore, race |
-| journey | 3 | land3stage29, land3stage31, land3stage33 |
-| boss | 2 | ending, square |
-| clock | 2 | phone, river |
-| day_says | 1 | day |
-| rows | 1 | noodle |
+- **A stage in flat files** has a record in `tools/stages/legacy.json`: its world, dialogue and test files. The logic is the file that names `design/stage-N-plan.md` in its first three lines.
+- **A stage in its own folder**, `src/stages/031-north-on-the-back/`, has the same record in `stage.json` there, without its own `world.ts`. Only its `index.ts` names the plan.
+- The title comes from STATUS.md, and the chapter prefixes from the step names in the code.
+- `node tools/stages/stages.mjs imports` says which stage file imports which. Read it before you move or delete a helper. String step links, scene dispatch, assets and saved IDs need their own look.
+- `tools/stages/baseline.json` holds every step name, line key and browser test from before the first move. The check fails when one is gone. Take a name out of it only when a stage is retired on purpose, after old saves have somewhere to go.

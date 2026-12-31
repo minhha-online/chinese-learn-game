@@ -152,7 +152,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, handover sees numbered step names (`l3s31a_intro`) in flat files and in folders; 19 handover tests pass and the real board shows no new clash. On 0.2 now, the baseline ([plan](docs/stage-migration-plan.md#0--protect-ongoing-development)). Then 1.1 to 1.3, then 2.1. No stage has moved |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, handover sees numbered step names; 0.2, baseline (`tools/stages/baseline.json`) and old saves (`old_saves.spec.ts`); 1.1 to 1.3, [stage index](docs/stages.md) written by `npm run index:stages` and checked by `npm run check:stages` and **Check stages**. Next: 2.1, `both` and `halves` out of `school.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)). No stage has moved |
 
 ## Waiting for the person
 
@@ -165,6 +165,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: stage migration, 0.1 to 1.3. The table of stages is written and checked by itself, a new stage gets its row with `npm run index:stages`, and old saves have a test.
 - 2026-12-31, Claude: Stage 55 is built and tested on its branch and waits its turn after Stage 54.
 - 2026-12-31, Codex published the [stage migration plan](docs/stage-migration-plan.md) and [index for Stages 1–33](docs/stages.md). Phase 0.1 is available to claim.
 - 2026-12-31, Claude, scheduled: Stage 33 is on `main` after Stage 32 (`l3s32c_end -> l3s33a_intro`), with 20 new words; every test passed there.
@@ -174,4 +175,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 32 is on `main` after Stage 31 (`l3s31c_end -> l3s32a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: claimed Stage 54.
 - 2026-12-30, Codex: [HSK 4 plans](design/land-4-plan.md) for Stages 54–103. Verified [997 word IDs](design/land-4-words.csv), 150 chapters and the handover format. Implementation is open for claims.
-- 2026-12-30, Claude, scheduled: Stage 31 is on `main` after Stage 30 (`l3s30c_end -> l3s31a_intro`), with 20 new words; every test passed there. The browser checks now keep one day, as one that played past midnight met the Morning Gate.
