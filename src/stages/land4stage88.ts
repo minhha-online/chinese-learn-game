@@ -620,7 +620,7 @@ const THREE: Record<string, Step> = {
     after: V('Đủ chữ rồi. Giờ xếp từng đoạn vào bảng!', 'No word is missing. Now put each part on the board!'),
   })),
   rv_s88c_board: square(heard(WARDEN, filling(BOARD, NOTICE, {
-    label: V('Nghe rồi chọn đúng ô', 'Listen and choose the part'), words: ['不得不', '不便', '千万', '保证'], next: 'rv_s88c_holes', button: V('Gắn vào ô này', 'Pin it here'), slip: 'rzhalt',
+    label: V('Nghe rồi chọn đúng ô', 'Listen and choose the part'), words: ['不得不', '不便', '千万', '否则', '保证'], next: 'rv_s88c_holes', button: V('Gắn vào ô này', 'Pin it here'), slip: 'rzhalt',
     say: V('Bảng tin có bốn ô trống. Nghe từng đoạn rồi gắn vào đúng ô!', 'The board has four empty parts. Listen to each passage, and pin it where it belongs!'),
     oops: V('Chưa khớp, bác bảo vệ đọc lại đoạn ấy.', 'It does not fit, so the warden reads the passage again.'), after: V('Chỗ nào bất tiện, chỗ nào nguy hiểm: rõ ràng!', 'What is a trouble and what is a danger: now it is clear!'),
   }))),
