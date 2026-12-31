@@ -39,9 +39,9 @@ const pinned = (c: Ctx, x: number, y: number, r: number, col = DOT): void => { c
 /** Both arrows of a distance, with what it is written over them. */
 const span = (c: Ctx, x0: number, x1: number, y: number, r: number, t: string): void => { line(c, DOT, r * .22, [x0, y], [x1, y]); for (const [x, s] of [[x0, 1], [x1, -1]]) line(c, DOT, r * .22, [x + s * r * .6, y - r * .5], [x, y], [x + s * r * .6, y + r * .5]); text(c, t, (x0 + x1) / 2, y - r * 1.4, r * 1.7, INK); };
 /** An underground station: a sign over some steps. */
-const metro = (c: Ctx, x: number, y: number, r: number): void => { c.fillStyle = '#4a4458'; c.fillRect(x - r * .8, y - r * .75, r * 1.6, r * .75); for (let i = 0; i < 3; i++) { c.fillStyle = ['#8a8498', '#a8a2b4', '#c6c0d0'][i]; c.fillRect(x - r * (.2 + i * .2), y - r * .6 + i * r * .2, r * (.4 + i * .4), r * .16); } dot(c, x, y - r * 1.35, r * .55, '#2f78c4'); text(c, 'M', x, y - r * 1.32, r * .75, '#ffffff'); };
+export const metro = (c: Ctx, x: number, y: number, r: number): void => { c.fillStyle = '#4a4458'; c.fillRect(x - r * .8, y - r * .75, r * 1.6, r * .75); for (let i = 0; i < 3; i++) { c.fillStyle = ['#8a8498', '#a8a2b4', '#c6c0d0'][i]; c.fillRect(x - r * (.2 + i * .2), y - r * .6 + i * r * .2, r * (.4 + i * .4), r * .16); } dot(c, x, y - r * 1.35, r * .55, '#2f78c4'); text(c, 'M', x, y - r * 1.32, r * .75, '#ffffff'); };
 /** A tall office with many windows. */
-const office = (c: Ctx, x: number, y: number, r: number): void => { c.fillStyle = '#5f86b4'; c.fillRect(x - r * .7, y - r * 2, r * 1.4, r * 2); for (let i = 0; i < 8; i++) { c.fillStyle = '#e6f2fb'; c.fillRect(x - r * .5 + (i % 2) * r * .58, y - r * 1.82 + Math.floor(i / 2) * r * .4, r * .4, r * .26); } c.fillStyle = INK; c.fillRect(x - r * .16, y - r * .32, r * .32, r * .32); };
+export const office = (c: Ctx, x: number, y: number, r: number): void => { c.fillStyle = '#5f86b4'; c.fillRect(x - r * .7, y - r * 2, r * 1.4, r * 2); for (let i = 0; i < 8; i++) { c.fillStyle = '#e6f2fb'; c.fillRect(x - r * .5 + (i % 2) * r * .58, y - r * 1.82 + Math.floor(i / 2) * r * .4, r * .4, r * .26); } c.fillStyle = INK; c.fillRect(x - r * .16, y - r * .32, r * .32, r * .32); };
 
 /** A small map of a country on a post, with one part of it red. N is always at the top. */
 const country = (g: THREE.Object3D, side: Side, x: number): void => {
@@ -82,8 +82,8 @@ function post(k: Far, lit: boolean): THREE.Group {
   }, 0, 2, -.04);
   bake(g); if (!lit) return g; const s = live(G(g, .82, 2.72, 0)) as THREE.Group; M(s, ball(.15, 16), mat(YOLK, { glow: .8 }), 0, 0, 0); pack(s); g.userData.breathe = (t: number): void => { s.scale.setScalar(1 + Math.sin(t * 5) * .2); }; return g;
 }
-const tree = (g: THREE.Object3D, x: number, z: number, k = 1, col = 0x5fa84a): void => { M(g, tube(.06 * k, .08 * k, .5 * k, 8), BROWN, x, .1 + .25 * k, z); M(g, ball(.36 * k, 16), col, x, .1 + .75 * k, z, 0, 0, 0, [1, 1.15, 1]); };
-const flats = (g: THREE.Object3D, x: number, z: number, w: number, h: number, col: number): void => { M(g, box(w, h, .5), col, x, .1 + h / 2, z); const n = Math.floor(h / .42), m = Math.max(1, Math.round(w / .36)); for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) M(g, box(.18, .2, .03), 0xffeeb0, x + (j - (m - 1) / 2) * .32, .42 + i * .42, z + .26); };
+export const tree = (g: THREE.Object3D, x: number, z: number, k = 1, col = 0x5fa84a): void => { M(g, tube(.06 * k, .08 * k, .5 * k, 8), BROWN, x, .1 + .25 * k, z); M(g, ball(.36 * k, 16), col, x, .1 + .75 * k, z, 0, 0, 0, [1, 1.15, 1]); };
+export const flats = (g: THREE.Object3D, x: number, z: number, w: number, h: number, col: number): void => { M(g, box(w, h, .5), col, x, .1 + h / 2, z); const n = Math.floor(h / .42), m = Math.max(1, Math.round(w / .36)); for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) M(g, box(.18, .2, .03), 0xffeeb0, x + (j - (m - 1) / 2) * .32, .42 + i * .42, z + .26); };
 const old = (g: THREE.Object3D, x: number, z: number, k = .8): void => { kid(g, x - .32, .1, z, BLUE, GREY, [.4, .5], k); kid(g, x + .32, .1, z, PLUM, GREY, [.5, .4], k); };
 /** A restaurant: a red awning over a bowl that steams. */
 const diner = (g: THREE.Object3D, x: number, z: number, k = 1): void => { const o = G(g, x, .1, z); o.scale.setScalar(k); M(o, box(1, .8, .5), 0xf6e2c0, 0, .4, 0); for (let i = 0; i < 5; i++) M(o, box(.22, .1, .4), i % 2 ? WHITE : RED, (i - 2) * .22, .86, .16, .35); M(o, tube(.24, .14, .2, 20), BLUE, 0, .5, .34); M(o, ball(.21, 16), WHITE, 0, .6, .34, 0, 0, 0, [1, .4, 1]); };

@@ -583,7 +583,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Một chiếc xe buýt đỏ dừng ở cái bến không có trên bản đồ nào. Nhưng tấm biển ghi nơi tới thì trống trơn.', 'A red bus pulls up at a stop that is on no map. But the board that should say where it goes is blank.'),
   })), .55),
   rv_s55c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(ATLAS_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s56a_intro', watch: () => ROOM, card: () => wonCard(ATLAS_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s55a_intro') }],
     enter: () => { show('vlroute', -2.8, -3.9, .95); an(-.5, -2.7, { r: .2, mood: 'cheer' }); xiao(1.5, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...ATLAS_C); sfx.win(); later(.6, () => say(lineOf('rv_s55_bus'))); },
     say: V('Đường tới làng đã vẽ xong, và chuyến xe cuối đang đợi! Nhưng nó đi đâu, khi tấm biển trống trơn? Hôm khác mình lên xe nhé!', 'The way to the village is on the map, and the last bus is waiting! But where does it go, with nothing on its board? Let’s get on another day!'),

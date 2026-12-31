@@ -133,4 +133,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['大约', '左右'], ['大约', '大概'], ['家乡', '老家'], ['城', '城市'], ['周围', '附近'], ['距离', '离']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['东部', '西部'], ['南部', '北部'], ['市区', '郊区'], ['城', '村'], ['周围', '对面'], ['公里', '大约'], ['眼前', '周围']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the last bus (Stage 56)', () => {
+    for (const [a, b] of [['乘坐', '乘'], ['大巴', '公交车'], ['乘客', '旅客'], ['座位', '座'], ['动车', '高铁'], ['趟', '次'], ['通知', '告诉']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['入口', '出口'], ['乘客', '售票员'], ['换乘', '排队'], ['大巴', '动车'], ['目的地', '时间表'], ['列', '趟']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
