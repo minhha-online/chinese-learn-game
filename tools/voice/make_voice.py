@@ -74,7 +74,8 @@ class Speaker:
         out = self.g2p(text)[0]
         if "我得" in text or "我们得" in text:
             out = out.replace("我3/ㄉㄜ5/", "我3/ㄉㄟ3/").replace("ㄇㄣ5/ㄉㄜ5/", "ㄇㄣ5/ㄉㄟ3/")
-        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4")
+        # 肚子 is the belly, dùzi; the tool reads dǔzi, which is tripe.
+        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄉㄨ3ㄗㄭ5", "ㄉㄨ4ㄗㄭ5")
 
     def sounds(self, text, light=False, key=""):
         """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò."""
@@ -82,7 +83,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0920": "ㄓㄠ2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0812": "ㄒㄝ3", "hsk4_0920": "ㄓㄠ2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time; 血 as xiě, blood, as said in talk
         if key in alone:
             return alone[key]
         # 啊 that opens a sentence is a cry in the level tone, ā (HSK 4); at the end of one it is light, a (HSK 2).
