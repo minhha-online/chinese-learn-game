@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -406,6 +406,14 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(b, ball(.3, 20), 0xf0d48a, 0, .72, .14, 0, 0, 0, [1.05, 1.25, .8]); M(b, box(.36, .3, .03), 0xf0d48a, 0, 1.06, .3, -.12); M(b, ring(.1, .02, 16), C.gold, .3, .74, .24); for (let i = 0; i < 3; i++) { M(b, box(.03, .2, .02), i % 2 ? 0xb8c2cc : C.gold, .24 + i * .06, .56, .28, 0, 0, (i - 1) * .2); M(b, box(.06, .03, .02), i % 2 ? 0xb8c2cc : C.gold, .26 + i * .06, .48, .28); }
     M(h, ball(.37, 22), 0x3a2a24, 0, .33, -.08); M(h, tube(.36, .38, .12, 24), 0x5a3424, 0, .58, 0); M(h, ball(.4, 22), 0x7a4a86, 0, .66, -.02, 0, 0, 0, [1.02, .34, 1.02]); M(h, ball(.06, 12), C.gold, 0, .8, 0);
     for (const s of [-1, 1]) { M(h, ball(.08, 12), 0x3a2a24, s * .08, .205, .345, 0, 0, s * -.3, [1.4, .5, .6]); M(h, ball(.04, 8), 0x3a2a24, s * .2, .25, .31); M(h, ball(.055, 10), 0xf39a94, s * .23, .16, .27, 0, 0, 0, [1, .7, .4]); } M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The courier who also repairs things (Stage 61): an orange jacket with a silver band, dark trousers, an orange cap with a peak, a big green bag across the chest and a spanner that sticks out of it. */
+  courier: { size: 1, make() {
+    const { g, b, h } = person({ id: 'courier', wide: .34, shape: slim, coat: 0xf08a2c, legs: 0x3a4a5c, cuff: C.cream, skin: 0xf0c090, belt: [0x5a3424, .3, .84], brow: 0x3a2a24, mood: .02 });
+    M(b, box(.62, .07, .5), 0xe4eaf0, 0, 1.02, 0); M(b, box(.09, .98, .05), 0x2f7a5a, 0, .92, .33, -.1, 0, .72); M(b, box(.36, .34, .2), 0x2f7a5a, .32, .5, .3); M(b, box(.38, .14, .22), 0x246048, .32, .62, .3); M(b, ball(.03, 8), C.gold, .32, .56, .42);
+    M(b, box(.07, .34, .04), 0xb8c2cc, .42, .8, .26, 0, 0, -.2); M(b, ring(.07, .03, 12), 0xb8c2cc, .46, 1, .26);
+    M(h, ball(.37, 22), 0x3a2a24, 0, .33, -.08); M(h, ball(.39, 22), 0xf08a2c, 0, .5, -.03, 0, 0, 0, [1, .72, 1]); M(h, box(.44, .05, .28), 0xd87418, 0, .52, .38, .12); M(h, ball(.09, 14), 0xffffff, 0, .66, .3, 0, 0, 0, [1, 1, .4]);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .22, .19, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
   seller: { size: 1.04, make() {

@@ -131,6 +131,8 @@ class Speaker:
             return "ㄐ要1"
         if "目的地" in text:  # 地 is a place here, dì, not the light de
             return self.read(text).replace("ㄇㄨ4ㄉㄧ4ㄉㄧ5", "ㄇㄨ4ㄉㄧ4ㄉㄧ4")
+        if "没收到" in text or "得拿去" in text:  # not got, méi, and not 没收 mò shōu, to seize; and must, děi
+            return self.read(text).replace("ㄇㄛ4ㄕㄡ1/ㄉㄠ4", "ㄇㄟ2/ㄕㄡ1ㄉㄠ4").replace("ㄉㄜ5/ㄋㄚ2", "ㄉㄟ3/ㄋㄚ2")
         if any(w in text for w in ("待在", "过安检", "还得等")):  # to stay, dāi; to go through, guò; and must, děi, before a third tone
             return self.read(text).replace("ㄉㄞ4/ㄗㄞ4", "ㄉㄞ1/ㄗㄞ4").replace("ㄉㄞ4ㄗㄞ4", "ㄉㄞ1ㄗㄞ4").replace("ㄍ我5/ㄢ1", "ㄍ我4/ㄢ1").replace("ㄉㄜ5/ㄉㄥ3", "ㄉㄟ2/ㄉㄥ3")
         if "过了桥" in text or "得加油" in text:  # to cross, guò, and must, děi

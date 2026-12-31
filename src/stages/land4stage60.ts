@@ -590,7 +590,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Bưu kiện lăn ra khắp phòng, toàn thứ chưa ai nhận. Nhãn nào cũng ghi: người nhận đã dọn đi.', 'Parcels roll out, and nobody ever got them. Every label says that the owner has moved.'),
   })), .5),
   rv_s60c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(INN_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s61a_intro', watch: () => ROOM, card: () => wonCard(INN_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s60a_intro') }],
     enter: () => { show('vthatch', -2.8, -3.9, .95); host(-.4, -2.7, { r: .2, mood: 'cheer' }); an(1.5, -2.5, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...INN_C); sfx.win(); later(.6, () => say(lineOf('rv_s60_gone'))); },
     say: V('Cửa sập giao hàng đã mở! Cả đống bưu kiện mà không ai nhận. Hôm khác mình đi tìm chủ của chúng nhé!', 'The delivery hatch is open! So many parcels, and nobody to take them. Let’s look for their owners another day!'),

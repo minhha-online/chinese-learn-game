@@ -153,4 +153,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['旅馆', '酒店'], ['窗', '窗户'], ['牌子', '牌'], ['出租', '租'], ['家具', '沙发']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['空', '空:hsk4_0436'], ['订', '定'], ['满', '空:hsk4_0436'], ['大厅', '客厅'], ['房东', '房租'], ['出租', '入住']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the parcels that came back (Stage 61)', () => {
+    for (const [a, b] of [['寄', '发送'], ['修', '修理'], ['回复', '回答'], ['取', '拿'], ['盒子', '箱子']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['推', '拉'], ['寄', '取'], ['袋子', '盒子'], ['短信', '回信'], ['掉', '破'], ['弄', '修']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

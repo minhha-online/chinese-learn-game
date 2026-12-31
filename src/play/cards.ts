@@ -1227,6 +1227,35 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 49, The quiet bank.
   // Stage 51, The line under the picture.
   // Stage 53, One second after.
+  // Stage 61, Return to nobody (HSK 4).
+  寄: P('<path d="M8 28H92V84H8ZM8 28L50 60L92 28M70 8V22M62 14L70 6L78 14"/>', '宀 mái nhà + 奇: thư từ rời khỏi nhà mà đi, GỬI qua bưu điện.', '宀 a roof + 奇: a letter leaves the house, to MAIL.'),
+  快递: W('<path d="M4 34H26M2 50H22M6 66H26M34 26H92V78H34ZM34 44H92M58 26V44H68V26"/>', '快 nhanh + 递 đưa tận tay: CHUYỂN PHÁT NHANH.', '快 fast + 递 to hand over: EXPRESS delivery.'),
+  发送: W('<path d="M8 50L92 10L70 88L46 62ZM46 62L92 10M46 62V86L58 74"/>', '发 phát ra + 送 đưa đi: bấm một cái, GỬI ĐI tin, tệp, email.', '发 to give out + 送 to bring: one click, to SEND a file or a message.'),
+  短信: W('<path d="M26 6H74V94H26ZM26 18H74M26 78H74M36 32H64V52H46L38 62V52H36Z"/>', '短 ngắn + 信 thư: lá thư ngắn trên điện thoại, TIN NHẮN.', '短 short + 信 a letter: a short one on your phone, a TEXT MESSAGE.'),
+  回复: W('<path d="M8 12H92V68H50L30 90V68H8ZM66 34H34M46 22L34 34L46 46"/>', '回 quay lại + 复 lần nữa: người ta hỏi, mình TRẢ LỜI.', '回 back + 复 again: they ask, and you REPLY.'),
+  回信: W('<path d="M8 40H92V92H8ZM8 40L50 70L92 40M78 26Q50 -4 24 22M22 6V24H40"/>', '回 quay lại + 信 thư: lá thư bay ngược về, THƯ TRẢ LỜI.', '回 back + 信 a letter: it flies back to you, a letter in REPLY.'),
+  上门: W('<path d="M44 8H92V92H44ZM80 50V56M4 92H36M20 78V34M8 48L20 34L32 48"/>', '上 lên, tới + 门 cửa: bước tới tận cửa, ĐẾN TẬN NHÀ.', '上 up to + 门 a door: right to your door, to COME TO THE HOUSE.'),
+  取: P('<path d="M10 52H90V92H10ZM10 52L22 34M90 52L78 34M50 66V10M34 26L50 8L66 26"/>', '耳 tai + 又 bàn tay: đưa tay ra LẤY về, như lấy tiền, lấy đồ.', '耳 an ear + 又 a hand: a hand that reaches out to FETCH money or a parcel.'),
+  袋子: W('<path d="M18 34H82L90 92H10ZM34 34Q34 8 50 8Q66 8 66 34M34 34V46M66 34V46"/>', '代 + 衣 vải áo: may bằng vải, có quai, cái TÚI.', '代 + 衣 cloth: sewn from cloth, with handles, a BAG.'),
+  盒子: W('<path d="M10 40H90V90H10ZM4 24H96V40H4ZM50 24V90M50 24Q30 2 26 14Q24 24 50 24Q76 24 74 14Q70 2 50 24"/>', '合 đậy khít + 皿 đồ đựng: cái HỘP có nắp.', '合 to shut + 皿 a dish: a BOX with a lid.'),
+  装: P('<path d="M12 46H34V88H66V46H88M50 6V64M36 50L50 66L64 50"/>', '壮 + 衣 áo: xếp áo vào vali, ĐÓNG GÓI, LẮP, cài đặt.', '壮 + 衣 clothes: clothes go in a case, to PACK, to INSTALL.'),
+  抬: P('<path d="M16 34H84V56H16ZM10 92V66L20 56M90 92V66L80 56M50 26V4M40 14L50 4L60 14"/>', '扌 tay + 台 cái bàn: hai người NÂNG cái bàn lên, KHIÊNG.', '扌 a hand + 台 a table: two people LIFT it together.'),
+  拉: P('<path d="M54 30H92V82H54ZM54 56H8M24 40L8 56L24 72"/>', '扌 tay + 立 đứng: đứng yên mà KÉO về phía mình.', '扌 a hand + 立 to stand: stand still and PULL it to you.'),
+  推: P('<path d="M8 30H46V82H8ZM46 56H92M76 40L92 56L76 72"/>', '扌 tay + 隹 con chim: ĐẨY ra xa mình, chim bay đi.', '扌 a hand + 隹 a bird: PUSH it away from you, and off it flies.'),
+  掉: P('<path d="M8 92H92M36 52H64V78H36ZM40 10V38M50 4V42M60 10V38"/>', '扌 tay + 卓: tuột khỏi tay, RƠI xuống đất.', '扌 a hand + 卓: out of your hand it goes, to FALL.'),
+  破: P('<path d="M14 14H86V88H14ZM50 14L40 34L58 48L42 66L52 88"/>', '石 đá + 皮 da: đá cứa vào da, RÁCH, VỠ.', '石 a stone + 皮 skin: the stone cuts it, TORN, broken.'),
+  弄: P('<path d="M28 6H72V44H28ZM8 92V66L34 50M92 92V66L66 50M40 18L60 32M60 18L40 32"/>', '王 viên ngọc + 廾 hai tay: hai tay nghịch viên ngọc, LÀM, mó vào.', '王 a piece of jade + 廾 two hands that play with it: to DO something to it.'),
+  修: P('<path d="M14 88L56 46M50 40Q44 14 70 8L64 26L76 36L92 28Q92 54 62 52ZM8 82L20 94"/>', '亻 người + 夂 + 彡: người ta tỉ mỉ SỬA cho đẹp lại.', '亻 a person who works with care, to MEND.'),
+  修理: W('<path d="M8 90L44 54M40 48Q36 24 58 18L54 32L64 42L78 36Q78 58 52 60ZM60 92H94V66H60ZM68 66V58H86V66"/>', '修 sửa + 理 sắp cho ngay ngắn: SỬA CHỮA máy móc.', '修 to mend + 理 to put in order: to REPAIR a machine.'),
+  师傅: W('<circle cx="50" cy="38" r="16"/><path d="M30 32Q30 10 50 10Q70 10 70 32H82M16 92Q16 62 50 62Q84 62 84 92M50 62V92M60 74H72V84H60Z"/>', '师 thầy + 傅 người dạy nghề: gọi BÁC THỢ, BÁC TÀI cho lịch sự.', '师 a teacher + 傅 one who teaches a trade: the polite name for a repairer or a driver, MASTER.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1244,6 +1273,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 58: the side that is not shared: 束 of 速, 者 of 堵, 言 of 警, 亭 of 停, 由 of 油, 乔 of 桥, 专 of 转 */ 速: [0, 1, 2, 3, 4, 5, 6], 堵: [3, 4, 5, 6, 7, 8, 9, 10], 警: [12, 13, 14, 15, 16, 17, 18], 停: [2, 3, 4, 5, 6, 7, 8, 9, 10], 油: [3, 4, 5, 6, 7], 桥: [4, 5, 6, 7, 8, 9], 转: [4, 5, 6, 7],
   /* Stage 59: the side that is not shared: 亢 of 航, 夅 of 降, 豆 of 登, 佥 of 签, 州 of 洲, 呈 of 程, 咸 of 减, 𢀖 of 轻, 寺 of 待 */ 航: [6, 7, 8, 9], 降: [2, 3, 4, 5, 6, 7], 登: [5, 6, 7, 8, 9, 10, 11], 签: [6, 7, 8, 9, 10, 11, 12], 洲: [3, 4, 5, 6, 7, 8], 程: [5, 6, 7, 8, 9, 10, 11], 减: [2, 3, 4, 5, 6, 7, 8, 9, 10], 轻: [4, 5, 6, 7, 8], 待: [3, 4, 5, 6, 7, 8],
   /* Stage 60: the side that is not shared: 卑 of 牌, 囱 of 窗, 月 of 钥, the right of 满, 且 of 租, 林 of 麻, 页 of 烦 */ 牌: [4, 5, 6, 7, 8, 9, 10, 11], 窗: [5, 6, 7, 8, 9, 10, 11], 钥: [5, 6, 7, 8], 租: [5, 6, 7, 8, 9], 麻: [3, 4, 5, 6, 7, 8, 9, 10], 烦: [4, 5, 6, 7, 8, 9],
+  /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
