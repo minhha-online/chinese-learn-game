@@ -57,11 +57,12 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 94, The two ends of a letter | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-pughjx` ([plan](design/stage-94-plan.md)), which starts from the Stage 89 branch: three chapters, 20 new words, voices. The build, the 197 unit tests, its 163 browser tests and the story test pass there (after a last change to three picture boards, 88 of the 163 were run again; the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 93, whose `rv_s93c_end` must lead on to `rv_s94a_intro`; add its three chapters to the story test then. Stage 95 follows from `rv_s94c_end`, which only replays for now. New: `src/world/bothends.ts` and the figure `announcer` (the radio host). Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 95, The apology in the sorting tray | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-cf1977` ([plan](design/stage-95-plan.md)), which starts from the Stage 94 branch: three chapters, 20 new words, voices. The build, the 197 unit tests and the story test pass there; of its 167 browser tests 166 passed and 1 had a wrong line in the test file, which passed after the fix together with the 39 chapter playthroughs (the others were not run again). Waiting its turn: connects after Stage 94, whose `rv_s94c_end` must lead on to `rv_s95a_intro`; add its three chapters to the story test then. Stage 96 is entered from `rv_s95c_end`. It uses the figures `announcer` and `postlady`; new: `src/world/apology.ts`, and `tools/voice/make_voice.py` says 嗯 falling (ǹg). Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 96, A jar of rain | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-x817zb` ([plan](design/stage-96-plan.md)), which starts from the Stage 92 branch: three chapters, 20 new words, voices. The build, the 203 unit tests, its 188 browser tests and the story test pass there (after a last fix to how the tests see the director, the 24 tests it concerns were run again; the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 95, whose `rv_s95c_end` must lead on to `rv_s96a_intro`; add its three chapters to the story test then. Stage 97 is entered from `rv_s96c_end`, which only replays for now. New: `src/world/rainjar.ts` and the figure `matron` (the director). Its scene uses `addScene`: `src/world/scenes.ts` and its hook in `src/world/picnic.ts` are copied from `main`, so keep `main`'s copy when merging. It was built without the Stage 83, 85-87, 89-91 and 93-95 branches. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 97, If the line is quiet | doing | Claude, 2026-12-31 | On branch `claude/project-thread-v29kiv` ([plan](design/stage-97-plan.md)). Being built there; connects after Stage 96 |
-| Stage 98, The extra copy | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wwoydk` ([plan](design/stage-98-plan.md)). Being built there; connects after Stage 97 |
+| Stage 97, If the line is quiet | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-v29kiv` ([plan](design/stage-97-plan.md)), which starts from the Stage 91 branch: three chapters, 20 new words, voices. The build, the 205 unit tests, its 178 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 96, whose `rv_s96c_end` must lead on to `rv_s97a_intro`; add its three chapters to the story test then. Stage 98 follows from `rv_s97c_end`, which only replays for now. New: `src/world/firststation.ts`, added through `addScene` (its props are named `s97_…`), so `src/world/picnic.ts` changes only by the commit from `main` that brings `addScene`. It uses the figures `reporter` and `graduate`. It was built without the Stage 84-86, 88-90 and 92-96 branches: join `src/play/cards.ts` (a key in `PARTS` may be there twice) and `src/game/holds.ts` when connecting. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
+| Stage 98, The extra copy | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-wwoydk` ([plan](design/stage-98-plan.md)), which starts from the Stage 93 branch: three chapters, 20 new words, voices. The build, the 201 unit tests, its 168 browser tests and the story test pass there (after the last fixes, the 40 tests they concern were run again; the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 97, whose `rv_s97c_end` must lead on to `rv_s98a_intro`; add its three chapters to the story test then. Stage 99 is entered from `rv_s98c_end`, which only replays for now. New: `src/world/dispatch.ts` and the figures `dispatcher`, `hiker` and `cyclist`. Its scene uses `addScene`: `src/world/scenes.ts` and its hook in `src/world/picnic.ts` are copied from `main`, so keep `main`'s copy when merging. It was built without the Stage 89-92 and 94-97 branches, among others. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 99, The race with two finish lines | doing | Claude, 2026-12-31 | On branch `claude/project-thread-h3nqvd` ([plan](design/stage-99-plan.md)). Being built there; connects after Stage 98 |
 | Stage 100, A hundred voices | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kkj104` ([plan](design/stage-100-plan.md)). Being built there; connects after Stage 99 |
 | Stage 101, The echo in the wire | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kui7oc` ([plan](design/stage-101-plan.md)). Being built there; connects after Stage 100 |
+| Stage 102, Lanterns on the night shift | doing | Claude, 2026-12-31 | On branch `claude/project-thread-gj4txb` ([plan](design/stage-102-plan.md)). Being built there; connects after Stage 101 |
 
 ## Stages
 
@@ -168,7 +169,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 99, The race with two finish lines | doing | - | See "Going on now" |
 | 100, A hundred voices | doing | - | See "Going on now" |
 | 101, The echo in the wire | doing | - | See "Going on now" |
-| 102, Lanterns on the night shift | todo | - | [Plan](design/stage-102-plan.md) ready. Connect after Stage 101 |
+| 102, Lanterns on the night shift | doing | - | See "Going on now" |
 | 103, A letter addressed to you | todo | - | [Plan](design/stage-103-plan.md) ready. Connect after Stage 102 |
 
 ## Data and other work
@@ -224,6 +225,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 102.
+- 2026-12-31, Claude: built Stage 98 on branch `claude/project-thread-wwoydk`; it waits its turn.
+- 2026-12-31, Claude: built Stage 97 on branch `claude/project-thread-v29kiv`; it waits its turn.
 - 2026-12-31, Claude: A0 and A1 of the accounts plan are on main; **Test game** passed.
 - 2026-12-31, Claude: claimed Stage 101.
 - 2026-12-31, Claude: claimed Stage 100.
@@ -231,6 +235,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 99.
 - 2026-12-31, Claude: built Stage 95 on branch `claude/project-thread-cf1977`; it waits its turn.
 - 2026-12-31, Claude: built Stage 94 on branch `claude/project-thread-pughjx`; it waits its turn.
-- 2026-12-31, Claude: claimed Stage 98.
-- 2026-12-31, Claude: claimed Stage 97.
-- 2026-12-31, Claude: Stage 93, The day between two dates, is built and tested on its branch and waits its turn after Stage 92.
