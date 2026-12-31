@@ -50,7 +50,7 @@ for (const [prev, start, end, ids] of CHAPTER_IDS) test(`${prev} leads on to ${s
   expect(p.errors).toEqual([]);
 });
 
-for (const [step, who] of [['rv_s72a_end', ['postman', 'postlady']], ['rv_s72b_end', ['nana', 'postlady']], ['rv_s72c_end', ['postman', 'postlady']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
+for (const [step, who] of [['rv_s72a_end', ['postman', 'postlady']], ['rv_s72b_end', ['nainai', 'postlady']], ['rv_s72c_end', ['postman', 'postlady']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
   for (let i = 0; i < 2; i++) {
     await p.wait(50); const s = await p.state(), place = s.place as unknown as Record<string, unknown>;
@@ -236,7 +236,7 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 checkSight([
-  ['rv_s72a_intro', ['nana']], ['rv_s72a_end', ['postman', 'postlady']],
-  ['rv_s72b_intro', ['nana', 'postman']], ['rv_s72b_end', ['nana', 'postlady']],
+  ['rv_s72a_intro', ['nainai']], ['rv_s72a_end', ['postman', 'postlady']],
+  ['rv_s72b_intro', ['nainai', 'postman']], ['rv_s72b_end', ['nainai', 'postlady']],
   ['rv_s72c_intro', ['postman', 'postlady']], ['rv_s72c_film', ['postman', 'postlady']], ['rv_s72c_end', ['postman', 'postlady']],
 ]);

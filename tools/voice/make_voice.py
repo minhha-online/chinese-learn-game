@@ -133,6 +133,10 @@ class Speaker:
             return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("ㄉㄜ5/ㄐ压1", "ㄉㄟ3/ㄐ压1").replace("ㄉㄜ2/ㄐ压1", "ㄉㄟ3/ㄐ压1")
         if "量了体温" in text or "两边的" in text:  # to measure, liáng, not the liàng of 数量; and both sides, with a full biān
             return self.read(text).replace("ㄌ阳4/ㄌㄜ5/ㄊㄧ3", "ㄌ阳2/ㄌㄜ5/ㄊㄧ3").replace("ㄌ阳3ㄅ言5", "ㄌ阳3ㄅ言1")
+        # The word list writes the second syllable of a father, a mother, a mother and son and of brothers in full; the tool makes it light.
+        # xiōngdi with a light end would be a younger brother only.
+        if any(w in text for w in ("父亲", "母亲", "父子", "母子", "兄弟")):
+            return self.read(text).replace("ㄈㄨ4ㄑ阴5", "ㄈㄨ4ㄑ阴1").replace("ㄇㄨ3ㄑ阴5", "ㄇㄨ3ㄑ阴1").replace("ㄈㄨ4ㄗㄭ5", "ㄈㄨ4ㄗㄭ3").replace("ㄇㄨ3ㄗㄭ5", "ㄇㄨ2ㄗㄭ3").replace("ㄒ用1ㄉㄧ5", "ㄒ用1ㄉㄧ4")
         if "我的计划" in text or "信上" in text:  # a plan, jìhuà, with both tones; and 上 behind a noun is light
             return self.read(text).replace("ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4").replace("ㄒ阴4/ㄕㄤ4", "ㄒ阴4/ㄕㄤ5")
         if "一行" in text or "上个月" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
