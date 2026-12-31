@@ -272,7 +272,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | L3 · Personal daily route | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#l3-choose-and-play-the-next-route). The suggestion card is hidden (`?suggest=on` shows it; `VITE_SUGGESTIONS=on` turns it on). Waiting for **Test game** |
 | L4 · Pilot and rollout | Claude (accounts thread), 2026-12-31 | doing | [Pilot guide](docs/accounts-pilot.md), queries and a load script are written. **The pilot has not been run**: it needs a hosted project and real testers. Load was measured on a local database only |
 | Accounts on a hosted project: set-up, live checks, pilot preparation | Claude (session bpssdj), 2026-12-31 | doing | The hosted half of A3, A5 and L4, asked for by the person. Steps: [runbook](docs/accounts-runbook.md). Nothing is on for players yet |
-| Vietnamese of 着 zháo (`hsk4_0920`) | Claude (session bpssdj), 2026-12-31 | doing | Data claim, `assets/data/chinese/words_hsk4_19.json` only; wording given by the person |
+| Vietnamese of 着 zháo (`hsk4_0920`) | Claude (session bpssdj), 2026-12-31 | on main | Now “bén cháy; ngủ được (睡着); trúng, được”, the person’s wording. The data check, the build and the 340 unit tests pass. Players meet the word in Stage 73, which is not on `main` yet |
 | Vietnamese review of the newest stages | Claude (session bpssdj), 2026-12-31 | doing | Reading only: a list for the person, nothing changed until they agree |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
 | [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | - | todo | Independent. Claim only `mistakes` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
@@ -306,6 +306,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude (session bpssdj): the Vietnamese of 着 zháo (`hsk4_0920`) is the person’s new wording.
 - 2026-12-31, Codex planned [HSK 5](design/land-5-plan.md) for Stages 104–183. Verified [1,591 IDs](design/land-5-words.csv) and [320 earlier-level review placements](design/land-5-review.csv). Implementation is open for claims.
 - 2026-12-31, Claude (accounts thread): **Test game** was cancelled on `10599019` because one of 20 machines passed the 45-minute limit (no test had failed); the limit is now 90, and a new run is playing.
 - 2026-12-31, Claude (accounts thread): pushed accounts (off until set up), per-word learning records and “Today’s practice” in the village; waiting for **Test game**.
@@ -315,4 +316,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 52 is on `main` after Stage 51; every test passed there.
 - 2026-12-31, Claude, scheduled: Stage 51 is on `main` after Stage 50; every test passed there.
 - 2026-12-31, Claude, scheduled: Stage 50 is on `main` after Stage 49; every test passed there.
-- 2026-12-31, Claude, scheduled: Stage 49 is on `main` after Stage 48; every test passed there.
