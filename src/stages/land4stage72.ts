@@ -35,7 +35,7 @@ const yard = (s: Step): Step => { const { enter } = s; return at('portrait')(Obj
 /** Somebody else than the one who stands there is heard. */
 const heard = (who: Both, s: Step): Step => Object.assign(s, { name: () => who });
 type Put = (x: number, z: number, more?: Partial<Guest>) => void;
-const nana: Put = (x, z, more = {}) => put('nana', x, z, more), he: Put = (x, z, more = {}) => put('postman', x, z, more), she: Put = (x, z, more = {}) => put('postlady', x, z, more), pig: Put = (x, z, more = {}) => put('pigsy', x, z, more);
+const nana: Put = (x, z, more = {}) => put('nainai', x, z, more), he: Put = (x, z, more = {}) => put('postman', x, z, more), she: Put = (x, z, more = {}) => put('postlady', x, z, more), pig: Put = (x, z, more = {}) => put('pigsy', x, z, more);
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.05) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 /** What a chapter's orders do: somebody is glad when it is right, and Pigsy bows to his own chair when it is not. */
@@ -306,9 +306,8 @@ const CHAIRS: Spot<Seat>[] = [
 ];
 const TOASTS: Told<Seat>[] = [
   { need: 'health', key: 'rv_s72_to_health', words: ['祝', '干杯'], meant: V('祝你身体健康，干杯: CHÚC sức khỏe.', '祝你身体健康，干杯: a WISH for good health.'), said: V('Đúng: ghế của ông, vai còn khỏe lắm! Lời chúc tiếp theo.', 'Right: the old postman’s chair, and his arms are still strong! Next toast.') },
-  { need: 'job', key: 'rv_s72_to_job', words: ['庆祝'], meant: V('我们庆祝你找到新工作: ĂN MỪNG việc mới.', '我们庆祝你找到新工作: to CELEBRATE a new job.'), said: V('Đúng: người vừa có việc mới ngồi đây! Còn hai ghế.', 'Right: this seat is for the one with a new job! Two chairs left.') },
-  { need: 'trip', key: 'rv_s72_to_trip', words: ['祝', '干杯'], meant: V('祝你旅游快乐，干杯: CHÚC đi chơi vui.', '祝你旅游快乐，干杯: a WISH for a happy trip.'), said: V('Đúng: vali đã để sẵn dưới gầm ghế! Ghế cuối.', 'Right: there is a suitcase under it already! Last chair.') },
-  { need: 'study', key: 'rv_s72_to_study', words: ['祝'], meant: V('祝你学习越来越好: CHÚC học ngày càng giỏi.', '祝你学习越来越好: a WISH for better and better studies.'), said: V('', '') },
+  { need: 'job', key: 'rv_s72_to_job', words: ['庆祝'], meant: V('我们庆祝你找到新工作: ĂN MỪNG việc mới.', '我们庆祝你找到新工作: to CELEBRATE a new job.'), said: V('Đúng: người vừa có việc mới ngồi đây! Còn một ghế nữa.', 'Right: this seat is for the one with a new job! One more chair.') },
+  { need: 'trip', key: 'rv_s72_to_trip', words: ['祝', '干杯'], meant: V('祝你旅游快乐，干杯: CHÚC đi chơi vui.', '祝你旅游快乐，干杯: a WISH for a happy trip.'), said: V('', '') },
 ];
 
 type Bottle = 'bb' | 'sb' | 'bw' | 'sw';
@@ -320,9 +319,8 @@ const CELLAR: Spot<Bottle>[] = [
 ];
 const ORDERS: Told<Bottle>[] = [
   { need: 'bw', key: 'rv_s72_to_bw', words: ['葡萄酒'], meant: V('请拿大瓶的葡萄酒: RƯỢU VANG, chai TO.', '请拿大瓶的葡萄酒: the BIG bottle of WINE.'), said: V('Đúng: vang chai to! Bà cất vào giỏ của người lớn. Tiếp theo.', 'Right: the big wine! Grandmother puts it in the adults’ basket. Next.') },
-  { need: 'sb', key: 'rv_s72_to_sb', words: ['白酒'], meant: V('请拿小瓶的白酒: RƯỢU TRẮNG, chai NHỎ.', '请拿小瓶的白酒: the SMALL bottle of BAIJIU.'), said: V('Đúng: rượu trắng chai nhỏ, nút còn nguyên! Còn hai chai.', 'Right: the small baijiu, still sealed! Two left.') },
-  { need: 'sw', key: 'rv_s72_to_sw', words: ['葡萄酒'], meant: V('请拿小瓶的葡萄酒: RƯỢU VANG, chai NHỎ.', '请拿小瓶的葡萄酒: the SMALL bottle of WINE.'), said: V('Đúng: vang chai nhỏ! Chai cuối.', 'Right: the small wine! Last bottle.') },
-  { need: 'bb', key: 'rv_s72_to_bb', words: ['白酒'], meant: V('请拿大瓶的白酒: RƯỢU TRẮNG, chai TO.', '请拿大瓶的白酒: the BIG bottle of BAIJIU.'), said: V('', '') },
+  { need: 'sb', key: 'rv_s72_to_sb', words: ['白酒'], meant: V('请拿小瓶的白酒: RƯỢU TRẮNG, chai NHỎ.', '请拿小瓶的白酒: the SMALL bottle of BAIJIU.'), said: V('Đúng: rượu trắng chai nhỏ, nút còn nguyên! Còn một chai nữa.', 'Right: the small baijiu, still sealed! One more.') },
+  { need: 'sw', key: 'rv_s72_to_sw', words: ['葡萄酒'], meant: V('请拿小瓶的葡萄酒: RƯỢU VANG, chai NHỎ.', '请拿小瓶的葡萄酒: the SMALL bottle of WINE.'), said: V('', '') },
 ];
 
 /** What the player raises for the toast. All four are right, the empty glass too: it asks for no word, so it counts for none. */
@@ -421,7 +419,7 @@ const TWO: Record<string, Step> = {
     after: V('Ông bà cười tít mắt. Viết lại lời chúc cho đẹp nào!', 'The old couple beam. Now write the wishes down nicely!'), rounds: ASKS_B,
   }))),
   rv_s72b_ink2: yard(mend({
-    who: 'tripitaka', words: ['干杯', '庆祝', '祝', '红包'], hide: true, next: 'rv_s72b_album',
+    who: 'tripitaka', words: ['干杯', '庆祝', '祝', '红包'], hide: true, next: 'rv_s72b_seats',
     get only() { return { 杯: PARTS.杯, 祝: PARTS.祝 }; },
     holes: [
       { hz: '干杯', at: 1, caption: V('cạn ly', 'cheers'), line: '干杯' },
@@ -430,17 +428,17 @@ const TWO: Record<string, Step> = {
       { hz: '红包', at: 1, caption: V('bao lì xì', 'a red envelope'), line: '红包' },
     ],
     say: i => [V('Viết thiệp chúc từ trí nhớ! “CẠN LY”: chữ cuối, 杯.', 'Write a card from memory! “CHEERS”: the last character, 杯.'), V('“ĂN MỪNG”: chữ đầu, 庆.', '“To CELEBRATE”: the first character, 庆.'), V('“CHÚC hai bác”: chữ đầu, 祝.', '“To WISH you both”: the first character, 祝.'), V('“BAO LÌ XÌ”: chữ cuối, 包.', '“A RED ENVELOPE”: the last character, 包.')][i],
-    after: V('Thiệp đẹp quá! Tiểu Mãn vừa in xong mấy tấm ảnh của bữa tiệc.', 'What a fine card! And Xiaoman has photos of the dinner.'),
-  })),
-  rv_s72b_album: yard(finishing(ALBUM, {
-    who: 'sandy', name: () => V('Ảnh của bữa tiệc', 'Photos of the dinner'), label: V('Chữ nào còn thiếu?', 'Which word is missing?'), words: ['礼貌', '红包', '干杯', '祝'], next: 'rv_s72b_seats', ask: V('Chọn chữ còn thiếu!', 'Choose the missing word!'), size: .95, from: .45,
-    after: V('Bốn tấm ảnh, bốn lời ghi. Giờ xếp chỗ cho khách!', 'Four photos, and four captions. Now find everybody a seat!'),
+    after: V('Thiệp đẹp quá! Giờ xếp chỗ cho khách!', 'What a fine card! Now find everybody a seat!'),
   })),
   rv_s72b_seats: yard(heard(NANA, filling(CHAIRS, TOASTS, {
-    label: V('Nghe lời chúc rồi chọn ghế', 'Hear the toast, find the chair'), words: ['祝', '庆祝', '干杯'], next: 'rv_s72b_bottles', button: V('Ghế này', 'This chair'), slip: 'gbbow',
+    label: V('Nghe lời chúc rồi chọn ghế', 'Hear the toast, find the chair'), words: ['祝', '庆祝', '干杯'], next: 'rv_s72b_album', button: V('Ghế này', 'This chair'), slip: 'gbbow',
     say: V('Mỗi ghế có một thẻ hình. Bà bật lời chúc đã ghi âm: lời chúc nói về điều gì, thì khách ngồi ghế ấy!', 'Every chair has a picture card. Grandmother plays the toasts she recorded: what does each one wish for? That is the guest’s chair!'),
-    oops: V('Bát Giới ngồi đó mất rồi, còn cúi chào cái ghế! Nghe lại nhé.', 'Pigsy is there already, and bows to the chair! Listen again.'), after: V('Ai cũng có chỗ, ai cũng có một lời chúc!', 'A seat for everyone, and a wish for everyone!'),
+    oops: V('Bát Giới ngồi đó mất rồi, còn cúi chào cái ghế! Nghe lại nhé.', 'Pigsy is there already, and bows to the chair! Listen again.'), after: V('Ai cũng có chỗ rồi! Tiểu Mãn vừa in xong mấy tấm ảnh của bữa tiệc.', 'A seat for everyone! And Xiaoman has printed some photos of the dinner.'),
   }))),
+  rv_s72b_album: yard(finishing(ALBUM, {
+    who: 'sandy', name: () => V('Ảnh của bữa tiệc', 'Photos of the dinner'), label: V('Chữ nào còn thiếu?', 'Which word is missing?'), words: ['礼貌', '红包', '干杯', '祝'], next: 'rv_s72b_bottles', ask: V('Chọn chữ còn thiếu!', 'Choose the missing word!'), size: .95, from: .45,
+    after: V('Bốn tấm ảnh, bốn lời ghi. Giờ còn thiếu đồ uống!', 'Four photos, and four captions. Only the drinks are missing now!'),
+  })),
   rv_s72b_bottles: yard(heard(NANA, filling(CELLAR, ORDERS, {
     label: V('Nghe rồi lấy đúng chai', 'Listen and find the bottle'), words: ['白酒', '葡萄酒'], next: 'rv_s72b_cheers', button: V('Chai này', 'This bottle'), slip: 'gbpop',
     say: V('Bốn chai còn đóng nút, để dành cho người lớn. Nghe hai điều: 白酒 hay 葡萄酒, và chai 大 hay 小!', 'Four sealed bottles, put aside for the adults. Listen for two things: 白酒 or 葡萄酒, and is it 大 or 小?'),
