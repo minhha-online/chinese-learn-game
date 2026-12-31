@@ -63,6 +63,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 100, A hundred voices | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kkj104` ([plan](design/stage-100-plan.md)). Being built there; connects after Stage 99 |
 | Stage 101, The echo in the wire | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kui7oc` ([plan](design/stage-101-plan.md)). Being built there; connects after Stage 100 |
 | Stage 102, Lanterns on the night shift | doing | Claude, 2026-12-31 | On branch `claude/project-thread-gj4txb` ([plan](design/stage-102-plan.md)). Being built there; connects after Stage 101 |
+| Stage 103, A letter addressed to you | doing | Claude, 2026-12-31 | On branch `claude/project-thread-acdfuv` ([plan](design/stage-103-plan.md)). Being built there; connects after Stage 102 |
 
 ## Stages
 
@@ -170,7 +171,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 100, A hundred voices | doing | - | See "Going on now" |
 | 101, The echo in the wire | doing | - | See "Going on now" |
 | 102, Lanterns on the night shift | doing | - | See "Going on now" |
-| 103, A letter addressed to you | todo | - | [Plan](design/stage-103-plan.md) ready. Connect after Stage 102 |
+| 103, A letter addressed to you | doing | - | See "Going on now" |
 
 ## Data and other work
 
@@ -225,6 +226,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 103.
 - 2026-12-31, Claude, scheduled: Stages 49 to 53 are connected after Stage 48 in one push, with 97 new words.
 - 2026-12-31, Claude: claimed Stage 102.
 - 2026-12-31, Claude: built Stage 98 on branch `claude/project-thread-wwoydk`; it waits its turn.
@@ -234,4 +236,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 100.
 - 2026-12-31, Claude: built Stage 96 on branch `claude/project-thread-x817zb`; it waits its turn.
 - 2026-12-31, Claude: claimed Stage 99.
-- 2026-12-31, Claude: built Stage 95 on branch `claude/project-thread-cf1977`; it waits its turn.
