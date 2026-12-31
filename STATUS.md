@@ -160,7 +160,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, 2.1 to 2.3 (shared row, notice and feedback mechanics in `src/play/rows.ts` and `feedback.ts`; `stop.ts`, `journey.ts` and `rows.ts` still bind them to the meadow until Phase 3). No stage has moved. Now on 2.4, shared artwork makers out of `world/journey.ts` |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, and all of Phase 2 (2.1 to 2.4; the scenery makers are in `src/world/art.ts`, old files still pass moved helpers on, see `node tools/stages/stages.mjs compat`). No stage has moved. Next: 3.1, tests of how the meadow behaves now, before anything of it is taken out of `picnic.ts` ([plan](docs/stage-migration-plan.md#3--separate-the-meadow-from-stage-9)), after **Test game** passes with 2.4 |
 
 ## Waiting for the person
 
@@ -173,6 +173,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: stage migration 2.4: the scenery makers moved into src/world/art.ts. Phase 2 is done.
 - 2026-12-31, Claude: Stage 65 is built and tested on its branch and waits its turn after Stage 64.
 - 2026-12-31, Claude, scheduled: Stage 40 is connected after Stage 39 (`l3s39c_end -> l3s40a_intro`), with 20 new words.
 - 2026-12-31, Claude: Stage 64 is built and tested on its branch and waits its turn after Stage 63.
@@ -182,4 +183,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 39 is on `main` after Stage 38 (`l3s38c_end -> l3s39a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: stage migration 2.3: the four-in-a-row and feedback mechanics moved into src/play/.
 - 2026-12-31, Claude: Stage 61 is built and tested on its branch and waits its turn after Stage 60.
-- 2026-12-31, Claude: claimed Stage 63.
