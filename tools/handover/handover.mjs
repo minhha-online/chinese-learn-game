@@ -5,12 +5,13 @@
 //   node tools/handover/handover.mjs wait 23            asks again every 5 minutes, for at most 100, and ends when it may
 //   node tools/handover/handover.mjs connect 23 Claude  marks on main that you connect Stage 23 now, so that nobody else does (or "next" for the stage whose turn it is)
 //                                                       --idle 60: not when its branch had a commit in the last 60 minutes, as its own chat is still there
+//                                                       --batch 5: marks that stage and those waiting right after it, 5 in all at most, to connect in one push
 //   node tools/handover/handover.mjs claim next Claude  claims the first free stage (or a number) for the branch you are on, and pushes that to main
 import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { board, claim, clashText, clashes, commonFiles, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
+import { batch, board, claim, clashText, clashes, commonFiles, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
 
 const REPO = 'minhha-online/chinese-learn-game', MAIN = 'refs/remotes/origin/main';
 process.env.TZ = 'UTC'; // for the times that git writes
@@ -104,15 +105,18 @@ function take(which, who, branch) {
 }
 
 /** Marks that a stage is being connected, once it may. */
-function begin(o, which, who, idle) {
+function begin(o, which, who, idle, most = 1) {
   if (!who) throw new Error('Say who connects it: connect 23 Claude');
+  if (!(Number.isInteger(most) && most >= 1 && most <= 5)) throw new Error('--batch takes a number from 1 to 5.');
   const t = o.turn, n = which === 'next' ? t.next?.n : Number(which);
   if (!t.next || t.next.n !== n || !t.open) { console.log(`Not yet: ${t.next && t.next.n !== n ? `Stage ${t.next.n} connects first. ` : ''}${t.why}`); return t.open === null ? 2 : 1; }
   const quiet = (Date.now() - Date.parse((o.dates.get(n) ?? '').replace(' UTC', 'Z').replace(' ', 'T'))) / 60e3;
   if (idle && !(quiet >= idle)) { console.log(`Not yet: the branch of Stage ${n} ${o.dates.has(n) ? `had a commit ${Math.round(quiet)} minutes ago, so its own chat may still be there` : 'was not found'}.`); return 1; }
-  const code = write(old => ({ text: lock(old, { n, who, now: new Date() }), message: `docs: connecting Stage ${n} now (design/stage-${n}-plan.md)`, done: `Connect Stage ${n} now, from branch ${t.next.branch}. ${t.why}` }));
-  for (const c of o.clash.filter(c => c.second.n === n)) console.log(`Do this first: ${clashText(c)}`);
-  const files = o.shared.main.get(n); if (files) console.log(`Merge main into it, and keep both sides in: ${files.join(', ')}`);
+  const now = new Date(), all = batch({ stages: o.stages, built: o.built, dates: o.dates, first: n, most, idle, now }), from = m => `Stage ${m}, from branch ${o.stages.find(s => s.n === m).branch}`;
+  const name = all.length > 1 ? `Stages ${n} to ${all.at(-1)}` : `Stage ${n}`;
+  const code = write(old => ({ text: all.reduce((text, m) => lock(text, { n: m, who, now }), old), message: `docs: connecting ${name} now (design/stage-${n}-plan.md)`, done: `Connect ${name} now: ${all.map(from).join('; then ')}. ${t.why}` }));
+  for (const c of o.clash.filter(c => all.includes(c.second.n))) console.log(`Do this first: ${clashText(c)}`);
+  for (const m of all) { const files = o.shared.main.get(m); if (files) console.log(`Stage ${m}: merge main into it, and keep both sides in: ${files.join(', ')}`); }
   return code;
 }
 
@@ -127,6 +131,7 @@ try {
     process.exitCode = take(rest[0], rest.slice(1).join(' '), branch);
   } else if (what === 'connect') {
     const at = rest.indexOf('--idle'), idle = at < 0 ? 0 : Number(rest[at + 1]); if (at >= 0) rest.splice(at, 2);
-    process.exitCode = begin(await look(), rest[0], rest.slice(1).join(' '), idle);
-  } else throw new Error('Use: board, turn <stage>, wait <stage>, connect <stage or next> <your name>, claim <stage or next> <your name>');
+    const b = rest.indexOf('--batch'), most = b < 0 ? 1 : Number(rest[b + 1]); if (b >= 0) rest.splice(b, 2);
+    process.exitCode = begin(await look(), rest[0], rest.slice(1).join(' '), idle, most);
+  } else throw new Error('Use: board, turn <stage>, wait <stage>, connect <stage or next> <your name> [--batch 5], claim <stage or next> <your name>');
 } catch (e) { console.error(`ERROR: ${e.message}`); process.exitCode = 3; }

@@ -100,6 +100,20 @@ export function lock(status, { n, who, now }) {
   return lines.join('\n');
 }
 
+/**
+ * The stages that connect together: first, whose turn it is, and those right after it, at most `most` in all.
+ * A stage joins when its code is on its branch, its row says it waits its turn, nobody connects it already, and its branch was quiet for `idle` minutes. The first one that does not ends the batch.
+ */
+export function batch({ stages, built, dates, first, most, idle = 0, now }) {
+  const out = [first];
+  for (let n = first + 1; out.length < most; n++) {
+    const s = stages.find(x => x.n === n), quiet = (now - Date.parse((dates.get(n) ?? '').replace(' UTC', 'Z').replace(' ', 'T'))) / 60e3;
+    if (!s || s.state !== 'doing' || s.claims !== 1 || !s.branch || !built.has(n) || !/waiting its turn/i.test(s.left) || connecting(s.left, now) || (idle && !(quiet >= idle))) break;
+    out.push(n);
+  }
+  return out;
+}
+
 const few = names => names.slice(0, 3).map(x => `\`${x}\``).join(', ') + (names.length > 3 ? ', …' : '');
 const KIND = { steps: 'step name', lines: 'line name', files: 'new file' };
 const count = c => `${c.same.length} ${KIND[c.kind]}${c.same.length > 1 ? 's' : ''}`;

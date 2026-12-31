@@ -5,7 +5,7 @@ import { chmodSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFile
 import { tmpdir } from 'node:os';
 import { delimiter, dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
-import { board, claim, clashText, clashes, commonFiles, connecting, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
+import { batch, board, claim, clashText, clashes, commonFiles, connecting, lock, readRuns, readStages, sharedFiles, stepsIn, turn } from './rules.mjs';
 
 const TOOL = resolve('tools/handover/handover.mjs');
 const STATUS = `# Status
@@ -165,4 +165,15 @@ test('the board sees a stage in one file and a stage in a folder, also after a m
   const text = execFileSync('node', [TOOL], { cwd: one, encoding: 'utf8', env: { ...process.env, PATH: bin + delimiter + process.env.PATH } });
   assert.match(text, /\*\*Stage 11, Two\*\* .*it may connect now.*Stage 10 is on main/); assert.match(text, /\| Stage 11, Two \| `claude\/two` \| built, waiting its turn \|/); assert.match(text, /\| Stage 12, Three \| `codex\/three` \| being built, code is on its branch \|/);
   assert.match(text, /Stages 11 and 12 both use 1 step name \(`l3s12a_end`\)/); assert.doesNotMatch(text, /that main has already/);
+});
+
+test('a batch is the next stage and those waiting right after it, at most five, and stops at the first that is not ready', () => {
+  const now = new Date('2026-12-30T16:00:00Z'), row = (n, left = 'Waiting its turn') => ({ n, state: 'doing', claims: 1, branch: `claude/${n}`, left });
+  const stages = [11, 12, 13, 14, 15, 16, 17].map(n => row(n)), built = new Set(stages.map(s => s.n)), dates = new Map(stages.map(s => [s.n, '2026-12-30 10:00 UTC']));
+  const run = over => batch({ stages, built, dates, first: 11, most: 5, idle: 60, now, ...over });
+  assert.deepEqual(run(), [11, 12, 13, 14, 15]); assert.deepEqual(run({ most: 1 }), [11]);
+  assert.deepEqual(run({ built: new Set([11, 12, 14]) }), [11, 12]);
+  assert.deepEqual(run({ dates: new Map(dates).set(13, '2026-12-30 15:30 UTC') }), [11, 12]);
+  assert.deepEqual(run({ stages: stages.map(s => s.n === 12 ? row(12, 'Being built') : s) }), [11]);
+  assert.deepEqual(run({ stages: stages.map(s => s.n === 12 ? row(12, '**Connecting now: Codex, 2026-12-30 15:00 UTC.** Waiting its turn') : s) }), [11]);
 });
