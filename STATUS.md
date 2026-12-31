@@ -44,6 +44,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 74, The child after the bell | doing | Claude, 2026-12-31 | On branch `claude/project-thread-sbvqjn` ([plan](design/stage-74-plan.md)). Being built there; connects after Stage 73 |
 | Stage 75, Two ways to say home | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vr3iyp` ([plan](design/stage-75-plan.md)). Being built there; connects after Stage 74 |
 | Stage 76, The exam nobody failed | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fm6t8f` ([plan](design/stage-76-plan.md)). Being built there; connects after Stage 75 |
+| Stage 77, An interview with a machine | doing | Claude, 2026-12-31 | On branch `claude/project-thread-18ntwe` ([plan](design/stage-77-plan.md)). Being built there; connects after Stage 76 |
 
 ## Stages
 
@@ -125,7 +126,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 74, The child after the bell | doing | - | See "Going on now" |
 | 75, Two ways to say home | doing | - | See "Going on now" |
 | 76, The exam nobody failed | doing | - | See "Going on now" |
-| 77, An interview with a machine | todo | - | [Plan](design/stage-77-plan.md) ready. Connect after Stage 76 |
+| 77, An interview with a machine | doing | - | See "Going on now" |
 | 78, The form with no second line | todo | - | [Plan](design/stage-78-plan.md) ready. Connect after Stage 77 |
 | 79, A story with two authors | todo | - | [Plan](design/stage-79-plan.md) ready. Connect after Stage 78 |
 | 80, A score across the river | todo | - | [Plan](design/stage-80-plan.md) ready. Connect after Stage 79 |
@@ -182,6 +183,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 77.
 - 2026-12-31, Claude, scheduled: Stage 42 is connected after Stage 41 (`l3s41c_end -> l3s42a_intro`), with 20 new words.
 - 2026-12-31, Claude: Stage 73 is built and tested on its branch and waits its turn after Stage 72.
 - 2026-12-31, Claude: claimed Stage 76.
@@ -191,4 +193,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 41 is on `main` after Stage 40; every test passed there.
 - 2026-12-31, Claude: claimed Stage 74.
 - 2026-12-31, Claude: Stage 69 is built and tested on its branch and waits its turn after Stage 68.
-- 2026-12-31, Claude: claimed Stage 73.
