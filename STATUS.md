@@ -46,6 +46,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 78, The form with no second line | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-hukmea` ([plan](design/stage-78-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 194 unit tests pass there, and so do its 176 browser tests (the story test was not run, as it is not linked). Waiting its turn: connects after Stage 77, whose `rv_s77c_end` must lead on to `rv_s78a_intro`; add its three chapters to the story test then. Stage 79 is entered from `rv_s78c_end`. Rui is the figure `graduate`, copied unchanged from the Stage 76 branch, so keep one copy when merging. New: `src/world/formdesk.ts`. Not checked by a person: the voices, the Vietnamese, the Hán Việt, a real phone, how hard it is to play |
 | Stage 79, A story with two authors | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-mbfwg8` ([plan](design/stage-79-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 196 unit tests pass there, and so do its 168 browser tests and the story test (241 together). Waiting its turn: connects after Stage 78, whose `rv_s78c_end` must lead on to `rv_s79a_intro`; add its three chapters to the story test then. Stage 80 follows from `rv_s79c_end`. New: `src/world/magazine.ts`. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 80, A score across the river | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fzcy2g-stage-80` ([plan](design/stage-80-plan.md)). Being built there; connects after Stage 79 |
+| Stage 81, Applause in an empty hall | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wpofm4` ([plan](design/stage-81-plan.md)). Being built there; connects after Stage 80 |
 
 ## Stages
 
@@ -131,7 +132,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 78, The form with no second line | doing | - | See "Going on now" |
 | 79, A story with two authors | doing | - | See "Going on now" |
 | 80, A score across the river | doing | - | See "Going on now" |
-| 81, Applause in an empty hall | todo | - | [Plan](design/stage-81-plan.md) ready. Connect after Stage 80 |
+| 81, Applause in an empty hall | doing | - | See "Going on now" |
 | 82, The extra actor | todo | - | [Plan](design/stage-82-plan.md) ready. Connect after Stage 81 |
 | 83, The station that hears itself | todo | - | [Plan](design/stage-83-plan.md) ready. Connect after Stage 82 |
 | 84, The nurse's weather board | todo | - | [Plan](design/stage-84-plan.md) ready. Connect after Stage 83 |
@@ -184,6 +185,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 81.
 - 2026-12-31, Claude: Stage 78 is built and tested on its branch and waits its turn after Stage 77.
 - 2026-12-31, Claude: Stage 79 is built and tested on its branch and waits its turn after Stage 78.
 - 2026-12-31, Claude: claimed Stage 80.
@@ -193,4 +195,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 74 is built and tested on its branch and waits its turn after Stage 73.
 - 2026-12-31, Claude: claimed Stage 78.
 - 2026-12-31, Claude: claimed Stage 77.
-- 2026-12-31, Claude, scheduled: Stage 42 is on `main` after Stage 41 (`l3s41c_end -> l3s42a_intro`), with 20 new words; every test passed there.
