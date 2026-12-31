@@ -82,7 +82,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0920": "ㄓㄠ2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0920": "ㄓㄠ2", "hsk4_0954": "ㄓ中4"}  # 种 as zhòng, to plant; 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
         if key in alone:
             return alone[key]
         # 啊 that opens a sentence is a cry in the level tone, ā (HSK 4); at the end of one it is light, a (HSK 2).
@@ -140,6 +140,8 @@ class Speaker:
         # xiōngdi with a light end would be a younger brother only.
         if any(w in text for w in ("父亲", "母亲", "父子", "母子", "兄弟")):
             return self.read(text).replace("ㄈㄨ4ㄑ阴5", "ㄈㄨ4ㄑ阴1").replace("ㄇㄨ3ㄑ阴5", "ㄇㄨ3ㄑ阴1").replace("ㄈㄨ4ㄗㄭ5", "ㄈㄨ4ㄗㄭ3").replace("ㄇㄨ3ㄗㄭ5", "ㄇㄨ2ㄗㄭ3").replace("ㄒ用1ㄉㄧ5", "ㄒ用1ㄉㄧ4")
+        if "种了" in text:  # planted, zhòng, not zhǒng, a kind
+            return self.read(text).replace("ㄓ中3/ㄌㄜ5", "ㄓ中4/ㄌㄜ5").replace("ㄌㄧ2ㄓ中4", "ㄌㄧ3ㄓ中4")
         if "干毛巾" in text:  # a dry towel, gān, not gàn, to work
             return self.read(text).replace("ㄍㄢ4/ㄇㄠ2", "ㄍㄢ1/ㄇㄠ2")
         if "早晨" in text:  # the word list writes zǎochen, with a light end
