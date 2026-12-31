@@ -9,7 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 42, The other winner | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 09:58 UTC.** Built and tested on branch `claude/project-thread-lndyxd-stage-42` ([plan](design/stage-42-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 41, whose `l3s41c_end` must lead on to `l3s42a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
+| Stage 42, The other winner | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 41 (`l3s41c_end -> l3s42a_intro`, [plan](design/stage-42-plan.md)): the build, the unit tests, its own browser tests, the end of Stage 41 and the story test pass. Waiting for **Test game** on `main`. Its last step is `l3s42c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 43, The visitor's toothbrush | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-43` ([plan](design/stage-43-plan.md)): its own 167 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 42. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 44, A laugh behind the lens | doing | Claude, 2026-12-30 | Built and tested on branch `claude/nice-cerf-fu30i5` ([plan](design/stage-44-plan.md)): the build, the unit tests, its own browser tests and the story test pass there, and so do the older stages' tests of finishing a chapter and of cards, which share code with it. Waiting its turn: connects after Stage 43, whose last step must lead on to `l3s44a_intro`; add its three chapters to the story test then. The branch also loads HSK 3 words and changes shared files, to reconcile with the stages before it. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 45, Two sisters, one sleeve | doing | Claude, 2026-12-30 | On branch `claude/adoring-volta-noh0oa` ([plan](design/stage-45-plan.md)). Built and tested there: its own browser tests, those of Stage 29, the picnic, journey, class photo and font tests, the story test, the unit tests and both builds pass. Waiting its turn: connects after Stage 44, whose last step must lead on to `l3s45a_intro`; add its three chapters to the story test then, and link `l3s45c_end` to `l3s46a_intro` when Stage 46 connects. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
@@ -182,6 +182,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, scheduled: Stage 42 is connected after Stage 41 (`l3s41c_end -> l3s42a_intro`), with 20 new words.
 - 2026-12-31, Claude: Stage 73 is built and tested on its branch and waits its turn after Stage 72.
 - 2026-12-31, Claude: claimed Stage 76.
 - 2026-12-31, Claude: Stage 70 is built and tested on its branch and waits its turn after Stage 69.
@@ -191,4 +192,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 74.
 - 2026-12-31, Claude: Stage 69 is built and tested on its branch and waits its turn after Stage 68.
 - 2026-12-31, Claude: claimed Stage 73.
-- 2026-12-31, Claude: Stage 71 is built and tested on its branch and waits its turn after Stage 70.
