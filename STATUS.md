@@ -9,7 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 37, The coat with nobody in it | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 03:44 UTC.** Built and tested on branch `claude/friendly-turing-1nzuq7` ([plan](design/stage-37-plan.md)): its own 162 browser tests, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 36, whose last step must lead on to `l3s37a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 37, The coat with nobody in it | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 36 (`l3s36c_end -> l3s37a_intro`, [plan](design/stage-37-plan.md)): the build, the unit tests, its own browser tests, the end of Stage 36 and the story test pass. Waiting for **Test game** on `main`. Its last step is `l3s37c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 38, The panda's second shadow | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-38` ([plan](design/stage-38-plan.md)): its own 168 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 37. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 39, Four seasons before lunch | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-lndyxd-stage-39` ([plan](design/stage-39-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 38, whose `l3s38c_end` must lead on to `l3s39a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 40, The class that never graduates | doing | Claude, 2026-12-30 | Built and tested on branch `claude/peaceful-cerf-ktfjwr` ([plan](design/stage-40-plan.md)): the build, the unit tests, its own browser tests and the story test pass there. Waiting its turn: connects after Stage 39, whose last step must lead on to `l3s40a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
@@ -168,6 +168,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, scheduled: Stage 37 is connected after Stage 36 (`l3s36c_end -> l3s37a_intro`), with 20 new words.
 - 2026-12-31, Claude: claimed Stage 62.
 - 2026-12-31, Claude: Stage 60 is built and tested on its branch and waits its turn after Stage 59.
 - 2026-12-31, Claude: stage migration 2.2: placement, view and sound-off helpers moved into src/play/.
@@ -177,4 +178,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 60.
 - 2026-12-31, Claude: Stage 58 is built and tested on its branch and waits its turn after Stage 57.
 - 2026-12-31, Claude: claimed Stage 59.
-- 2026-12-31, Claude: Stage 57 is built and tested on its branch and waits its turn after Stage 56.
