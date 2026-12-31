@@ -6,6 +6,8 @@ import { meet, miss, newSave, readSave, right, type Save } from '../../src/game/
 import { RECENT, isDue as due, queues, schedule, scheduleOf } from '../../src/game/review';
 import { counts, currentStage, skillShares } from '../../src/game/journey';
 import { retained } from '../../src/game/progress';
+import GROUPS from '../../data/confusions.json';
+import { gapped, lookalikes, question, toneVariants } from '../../src/game/drills';
 import type { Word } from '../../src/game/words';
 import { DAY, RULES } from './fixtures';
 
@@ -192,5 +194,34 @@ describe('the journal', () => {
     expect(currentStage({}, of)).toBe(0);
     expect(currentStage({ here: 'cloud' }, of)).toBe(2);
     expect(currentStage({ here: 'square', picnic: 'na_intro' }, of)).toBe(10);
+  });
+});
+
+describe('the exercises', () => {
+  const word = (id: string, hanzi: string, pinyin: string, ex: string): Word => ({ id, hanzi, pinyin, meaning: { vi: id, en: id }, hsk_level: 1, example: { hanzi: ex, pinyin: '', meaning: { vi: '', en: '' } } });
+  const buy = word('a', '买', 'mǎi', '我想买水。'), water = word('b', '水', 'shuǐ', '我想喝水。'), tea = word('c', '茶', 'chá', '请喝茶。'), pool = { groups: GROUPS, met: [buy, water, tea], others: [] };
+
+  it('changes one tone at a time, and has nothing to ask of a toneless word', () => {
+    expect(toneVariants('hǎo').sort()).toEqual(['hāo', 'háo', 'hào'].sort());
+    expect(toneVariants('nǐ hǎo')).toHaveLength(6);
+    expect(toneVariants('ma')).toEqual([]);
+    expect(question('tone', word('d', '吗', 'ma', ''), pool)).toBeNull();
+  });
+  it('never offers another reading of the same characters as wrong', () => {
+    const hao = word('e', '好', 'hǎo', ''), like = word('f', '好', 'hào', '');
+    for (let i = 0; i < 20; i++) expect(question('tone', hao, { ...pool, met: [hao, like] })!.options).not.toContain('hào');
+  });
+  it('swaps a character for its lookalike', () => {
+    expect(lookalikes('买', GROUPS)).toContain('卖');
+    const q = question('lookalike', buy, pool)!;
+    expect(q.options[q.right]).toBe('买');
+    expect(new Set(q.options).size).toBe(q.options.length);
+  });
+  it('takes the word out of its example, and offers no word that is already there', () => {
+    expect(gapped(water)).toBe('我想喝＿＿。');
+    const q = question('sentence', water, pool)!;
+    expect(q.options[q.right]).toBe('水');
+    expect(q.options.sort()).toEqual(['买', '水', '茶'].sort());
+    expect(gapped(word('g', '猫', 'māo', '你好。'))).toBeNull();
   });
 });

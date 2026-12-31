@@ -12,7 +12,7 @@ const VILLAGE = { v: 1, lang: 'vi', words: { [WATER]: record, hsk1_0017: { ...re
 async function open(page: Page, save: object, query = 'scene=play&render=cheap'): Promise<Player> {
   await putSave(page, save); const p = new Player(page); await p.open(query); await p.wait(5); return p;
 }
-const stored = (p: Player): Promise<{ words: object; favorites: string[]; at: object; skills: object; gates: object }> => p.page.evaluate(k => JSON.parse(localStorage.getItem(k)!), KEY);
+const stored = (p: Player): Promise<{ words: object; favorites: string[]; practice: object; at: object; skills: object; gates: object }> => p.page.evaluate(k => JSON.parse(localStorage.getItem(k)!), KEY);
 const book = (page: Page) => page.locator('#book');
 const rows = (page: Page) => page.locator('#book ul.words li');
 
@@ -232,3 +232,38 @@ test('a lesson with mistakes still goes on, and its card offers the missed words
   expect((await p.state()).quest).toBe('l3s31c_intro');
   expect(p.errors).toEqual([]);
 });
+
+// The exercises (P2): each is opened from the words of a stage, answered by key, tap or pen, and changes nothing graded.
+for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 'vi'], ['phone', { width: 390, height: 780 }, 'en']] as const) {
+  test(`the exercises ask, mark and finish (${name}, ${lang})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const { save } = OLD['in the middle of Stage 31'], p = await open(page, { ...save, lang, day: DAY, at: { ...save.at, picnic: 'l3s31b_intro' } });
+    const graded = await stored(p);
+    await page.keyboard.press('KeyJ');
+    await page.getByRole('button', { name: lang === 'vi' ? 'Ôn thẻ các từ này' : 'Practice these words' }).click();
+    await p.shot(`drills-${name}`);
+    for (const kind of ['tone', 'lookalike', 'sentence']) {
+      const b = page.locator(`#book [data-drill="${kind}"]`);
+      if (await b.isDisabled()) continue;
+      await b.click();
+      await expect(page.locator('#book [data-choice]').first()).toBeVisible();
+      await p.shot(`drill-${kind}-${name}`);
+      await page.keyboard.press('Digit1');
+      await expect(page.locator('#book .choices .right')).toBeVisible();
+      await page.locator('#book button.on').click();
+      await page.locator('#book button.stop').click();
+      await page.getByRole('button', { name: lang === 'vi' ? 'Quay lại sổ' : 'Back to the book' }).click();
+      await page.getByRole('button', { name: lang === 'vi' ? 'Ôn thẻ các từ này' : 'Practice these words' }).click();
+    }
+    await page.locator('#book [data-drill="write"]').click();
+    const sheet = page.locator('#book canvas.sheet'), box = (await sheet.boundingBox())!;
+    await page.mouse.move(box.x + 8, box.y + 8); await page.mouse.down(); await page.mouse.move(box.x + 60, box.y + 12, { steps: 5 }); await page.mouse.up();
+    await p.shot(`drill-write-${name}`);
+    for (let i = 0; i < 200 && !await page.locator('#book button.on').count(); i++) await page.locator('#book button.hint').click();
+    await page.locator('#book button.on').click();
+    const after = await stored(p);
+    expect(after.words).toEqual(graded.words);
+    expect(Object.keys(after.practice).length).toBeGreaterThan(0);
+    expect(p.errors).toEqual([]);
+  });
+}

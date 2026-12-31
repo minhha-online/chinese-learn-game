@@ -3,6 +3,7 @@ import { canHear, say } from '../audio';
 import { book, hanVietOf } from '../content/content';
 import { deal, done, newRound, rate, type Mode, type Rating, type Round } from '../game/flashcards';
 import { queues } from '../game/review';
+import { DRILLS, drill, eligible } from './drills';
 import type { Word } from '../game/words';
 import { drawn } from '../play/panel';
 import { RULES, T, V, save, store, today } from '../play/play';
@@ -51,7 +52,13 @@ function paintSetUp(): void {
     const go = el('div', '', { className: 'sound' });
     if (pool.length > QUICK) go.append(own(esc(T(V(`Nhanh ${QUICK} thẻ`, `Quick ${QUICK}`))), () => start(deal(pool, save, QUICK)), 'hot'));
     go.append(own(`${esc(T(V('Ôn tất cả', 'Practice all')))} (${pool.length})`, () => start(deal(pool, save)), pool.length > QUICK ? '' : 'hot'));
-    body.append(modes, go);
+    const more = el('div', '', { className: 'sound drills' });
+    for (const [kind, label] of DRILLS) {
+      const n = eligible(kind, pool).length, b = own(`${esc(T(label))} (${n})`, () => drill(kind, pool, { head, end: paintEnd }));
+      b.dataset.drill = kind; b.disabled = !n;
+      more.append(b);
+    }
+    body.append(modes, go, el('h3', esc(T(V('Bài tập', 'Exercises')))), more);
   }
   body.append(own(esc(T(V('Quay lại', 'Back'))), leave));
   rows.push(body);
@@ -63,7 +70,7 @@ const face = (cls: string, html: string): HTMLElement => el('div', html, { class
 
 function paintCard(): void {
   const r = round!, id = r.queue[0];
-  if (id === undefined) { paintEnd(); return; }
+  if (id === undefined) { paintEnd(r, retryCards); return; }
   const w: Word = book.byId.get(id)!, key = book.key(w), audible = canHear(key);
   // With no sound, a card that asks by ear asks by meaning instead.
   const asks: Mode = mode === 'audio' && !audible ? 'meaning' : mode, body = el('div', '', { className: 'one card' });
@@ -88,7 +95,7 @@ function paintCard(): void {
     RATINGS.forEach((label, i) => { const b = own(`${esc(T(label))} <small>${i + 1}</small>`, () => answer(i as Rating)); b.dataset.rate = String(i); rates.append(b); });
     body.append(rates);
   }
-  body.append(own(esc(T(V('Dừng lại', 'Stop'))), paintEnd, 'stop'));
+  body.append(own(esc(T(V('Dừng lại', 'Stop'))), () => paintEnd(r, retryCards), 'stop'));
   dialog.replaceChildren(head(T(V('Ôn thẻ', 'Flashcards'))), body);
   dialog.querySelector<HTMLElement>(open ? '[data-rate="2"]' : '.show')?.focus();
   if (asks === 'audio' && !open && spoke !== `${id}:${r.queue.length}`) { spoke = `${id}:${r.queue.length}`; say(key); }
@@ -100,12 +107,15 @@ function answer(rating: Rating): void {
   open = false; paintCard();
 }
 
-function paintEnd(): void {
-  const r = round!, body = el('div', '', { className: 'one end' }), seen = done(r);
+const retryCards = (ids: readonly string[]): void => start(deal(ids, save));
+
+/** The end of a round of cards or of an exercise. retry: starts again with the words missed. */
+function paintEnd(r: Round, retry: (ids: readonly string[]) => void): void {
+  const body = el('div', '', { className: 'one end' }), seen = done(r);
   body.append(el('p', esc(T(V(`Đã xong ${seen}/${r.total} thẻ.`, `${seen} of ${r.total} cards done.`))), { className: 'm' }));
   if (r.missed.length) {
     body.append(el('p', `${esc(T(V('Chưa nhớ', 'Missed')))}: ${r.missed.map(id => `<span lang="zh">${drawn(book.byId.get(id)!.hanzi)}</span>`).join(' · ')}`));
-    body.append(own(esc(T(V('Ôn lại chữ chưa nhớ', 'Retry missed'))), () => start(deal(r.missed, save)), 'hot'));
+    body.append(own(esc(T(V('Ôn lại chữ chưa nhớ', 'Retry missed'))), () => retry(r.missed), 'hot'));
   }
   body.append(own(esc(T(V('Về câu chuyện', 'Back to story'))), () => dialog.close(), r.missed.length ? '' : 'hot'), own(esc(T(V('Quay lại sổ', 'Back to the book'))), leave));
   round = null;
