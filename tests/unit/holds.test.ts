@@ -146,6 +146,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['各', '各个'], ['食品', '食物'], ['缺', '缺少'], ['食堂', '餐厅'], ['适应', '习惯']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['适合', '适应'], ['各地', '各种'], ['社会', '民族'], ['提供', '缺'], ['食堂', '食物'], ['起到', '有着']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the jar of rain (Stage 96)', () => {
+    for (const [a, b] of [['感动', '感人'], ['感受', '感觉'], ['人生', '一生'], ['信心', '自信'], ['困难', '难'], ['失去', '丢']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['感动', '感觉'], ['放弃', '失去'], ['幸福', '羡慕'], ['面对', '困难'], ['笨', '可惜'], ['院长', '爱心']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the theatre (Stage 82)', () => {
     for (const [a, b] of [['举办', '举行'], ['有趣', '好笑'], ['好笑', '幽默'], ['笑话', '开玩笑'], ['加入', '参加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['部', '场'], ['话剧', '京剧'], ['话剧', '电视剧'], ['艺术', '动作'], ['活泼', '幽默'], ['活动', '加入']]) expect(holds(a, b), a + b).toBe(false);
