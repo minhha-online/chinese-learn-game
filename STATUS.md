@@ -32,6 +32,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 52, The invitation that can say no | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-0mlsdc-stage-52` ([plan](design/stage-52-plan.md)): 164 browser tests, the unit tests and the story test pass there. Waiting its turn: connects after Stage 51, whose last step must lead on to `l3s52a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 53, One second after | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-53` ([plan](design/stage-53-plan.md)): its own 173 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 52. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 54, The print that walks | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-54` ([plan](design/stage-54-plan.md)). Being built there; connects after Stage 53 |
+| Stage 55, A village under a dot | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-55` ([plan](design/stage-55-plan.md)). Being built there; connects after Stage 54 |
 
 ## Stages
 
@@ -91,7 +92,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 52, The invitation that can say no | doing | - | See "Going on now" |
 | 53, One second after | doing | - | See "Going on now" |
 | 54, The print that walks | doing | - | See "Going on now" |
-| 55, A village under a dot | todo | - | [Plan](design/stage-55-plan.md) ready. Connect after Stage 54 |
+| 55, A village under a dot | doing | - | See "Going on now" |
 | 56, The bus with no last stop | todo | - | [Plan](design/stage-56-plan.md) ready. Connect after Stage 55 |
 | 57, Sixty seconds to the hour | todo | - | [Plan](design/stage-57-plan.md) ready. Connect after Stage 56 |
 | 58, The circular detour | todo | - | [Plan](design/stage-58-plan.md) ready. Connect after Stage 57 |
@@ -163,6 +164,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 55.
 - 2026-12-31, Claude, scheduled: Stage 32 is connected after Stage 31 (`l3s31c_end -> l3s32a_intro`), with 20 new words.
 - 2026-12-31, Claude: claimed Stage 54.
 - 2026-12-30, Codex: [HSK 4 plans](design/land-4-plan.md) for Stages 54–103. Verified [997 word IDs](design/land-4-words.csv), 150 chapters and the handover format. Implementation is open for claims.
@@ -172,4 +174,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude, scheduled: Stage 28 is on `main` after Stage 27 (`jc_end -> za_intro`), the end of Land 2; every test passed there. Both words written 过 can be learned in its ticket book.
 - 2026-12-30, Claude: Stage 27 is on `main` after Stage 26 (`gc_end -> ja_intro`); every test passed there.
 - 2026-12-30, Claude, scheduled: Stage 26 is on `main` after Stage 25 (`mc_end -> ga_intro`), with 20 new words; every test passed there. 过 is two words: a stage names the second one `过:hsk2_0047`.
-- 2026-12-30, Claude: Stage 53, the last planned stage, is built and tested on its branch, and waits to connect after Stage 52.
