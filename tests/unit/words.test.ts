@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { Book, filesOfLand, hanziOf, landsIn, type Word } from '../../src/game/words';
+import { Book, spelled, filesOfLand, hanziOf, landsIn, type Word } from '../../src/game/words';
 import { fitsCurrent, strokeMatches } from '../../src/game/strokes';
 import type { Pt } from '../../src/game/types';
 
@@ -20,6 +20,15 @@ describe('Book', () => {
     expect(b.get('长').id).toBe('hsk1_0001');
     expect(b.byId.get('hsk2_0001')!.pinyin).toBe('zhǎng');
     expect(() => b.get('火')).toThrow('火');
+  });
+  it('names the second word of one hanzi by its id too, so that neither can earn for the other', () => {
+    const b = new Book(), one = word('hsk2_0046', '过', 'guo'), two = word('hsk2_0047', '过', 'guò'), alone = word('hsk2_0023', '次', 'cì');
+    b.add([one, two, alone]);
+    expect([one, two, alone].map(w => b.key(w))).toEqual(['过', '过:hsk2_0047', '次']);
+    for (const w of [one, two, alone]) expect(b.get(b.key(w)).id).toBe(w.id);
+    expect([one, two, alone].map(w => b.shared(w))).toEqual([true, true, false]);
+    expect(['过', '过:hsk2_0047'].map(spelled)).toEqual(['过', '过']);
+    expect(b.find('过:hsk2_9999')).toBeUndefined();
   });
 });
 

@@ -8,13 +8,13 @@ import { PARTS, wonCard } from '../play/cards';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, me, g, nextRound, paint, q, solved, to, type Step, type Target } from '../play/play';
+import { both, halves } from '../play/text';
 import { flight } from '../world/journey';
 import { clearCloth, guests, scenery, spread, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
 import { fresh, gaps, impostor, lies, poof, show, teach } from './feast';
 import { at, beside, readable } from './lost';
 import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { both, halves } from './school';
 import { ROOM, shine, thing } from './shop';
 import { FOUR, hearFour, type Call, type Row } from './stop';
 
@@ -618,7 +618,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Chị chiếu cuốn phim đầy đủ lên kính xe. Chuyến nào xe cũng chạy đi trước khi mọi người kịp vẫy tay. Giờ thì ai cũng thấy: họ vẫn đứng đó, vẫn vẫy.', 'She projects the whole film on the windscreen. On every journey, the bus left before they could wave back. Now everybody can see it: they are still there, still waving.'),
   }))),
   jc_end: port({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(JOURNEY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'za_intro', watch: () => ROOM, card: () => wonCard(JOURNEY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('ja_intro') }],
     enter: () => { show('jytrips', -3, -4, .9); show('jyfold', -.1, -3.6, 1); sister(-1.7, -2.5, { r: .3, mood: 'cheer' }); an(1.3, -2.5, { r: -.2, mood: 'cheer' }); it(2.9, -2.4, { r: -.4, mood: 'cheer' }); place(4.9, .7); tomorrow(...JOURNEY_C); sfx.win(); later(.6, () => say(lineOf('jy_dance'))); },
     say: V('Phim đã nạp, chuyến thứ 一万 đã đếm. Con đường giấy còn đúng một nếp trống: bến bên giếng, nơi mọi chuyện bắt đầu. Mai mình đi tiếp nhé!', 'The film is loaded, and trip number 一万 is counted. One fold of the paper road is still blank: the stop at the well, where it all began. To be continued!'),

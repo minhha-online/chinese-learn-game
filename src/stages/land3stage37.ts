@@ -114,7 +114,7 @@ const ONE: Record<string, Step> = {
       { ch: '衬', word: '衬衫', only: PARTS.衬, say: V('衤 là quần áo, có sẵn bên trái. Viết 寸: 衬. Với 衫 thành ÁO SƠ MI!', '衤, clothes, is on the left. Write 寸: 衬. With 衫 it is a SHIRT!'), does: alone('tlshirt') },
       { ch: '衣', word: '大衣', say: V('衣 là áo, như trong 衣服. 大衣, áo to: ÁO KHOÁC DÀI!', '衣 is clothing, as in 衣服. 大衣, the big one: an OVERCOAT!'), does: alone('tlcoat', 1) },
       { ch: '上', word: '上衣', say: V('上 trên + 衣 áo: đồ mặc nửa người trên, 上衣!', '上 up + 衣 clothes: what goes on your upper half, a TOP!'), does: alone('tltop') },
-      { ch: '裤', word: '短裤', only: PARTS.裤, say: V('Lại là 衤! Viết 库: 裤, quần. 短裤 là QUẦN ĐÙI!', '衤 again! Write 库: 裤, trousers. 短裤 are SHORTS!'), does: alone('tlshorts') },
+      { ch: '裤', word: '短裤', only: [5, 6, 7, 8, 9, 10, 11], say: V('Lại là 衤! Viết 库: 裤, quần. 短裤 là QUẦN ĐÙI!', '衤 again! Write 库: 裤, trousers. 短裤 are SHORTS!'), does: alone('tlshorts') },
     ],
     after: V('衬衫 là áo sơ mi, 大衣 áo khoác dài, 上衣 áo, 短裤 quần đùi.', '衬衫 is a shirt, 大衣 an overcoat, 上衣 a top, 短裤 shorts.'),
   })),
@@ -137,7 +137,7 @@ const ONE: Record<string, Step> = {
   })),
   l3s37a_ink1: room(mend({
     who: 'tripitaka', words: ['衬衫', '大衣', '上衣', '短裤'], trace: true, hide: true, next: 'l3s37a_teach2',
-    get only() { return { 衫: PARTS.衫, 裤: PARTS.裤 }; },
+    get only() { return { 衫: PARTS.衫, 裤: [5, 6, 7, 8, 9, 10, 11] }; },
     holes: [
       { hz: '这件衬衫', at: 3, caption: V('chiếc áo sơ mi này', 'this shirt'), line: '衬衫' },
       { hz: '穿大衣', at: 2, caption: V('mặc áo khoác dài', 'put on the coat'), line: '大衣' },
