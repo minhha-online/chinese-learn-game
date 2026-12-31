@@ -152,7 +152,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
-| Stage migration documentation | Codex, 2026-12-31 | doing | Publish the plan and navigation guide. Implementation is unclaimed. |
+| Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
+| Stage migration implementation | - | todo | Start with [Phase 0.1](docs/stage-migration-plan.md#contributor-handoff). Detect numbered step IDs in handover and add regression tests. |
 
 ## Waiting for the person
 
@@ -165,6 +166,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Codex published the [stage migration plan](docs/stage-migration-plan.md) and [index for Stages 1–33](docs/stages.md). Phase 0.1 is available to claim.
 - 2026-12-31, Claude, scheduled: Stage 33 is connected after Stage 32 (`l3s32c_end -> l3s33a_intro`), with 20 new words.
 - 2026-12-31, Claude: claimed Stage 56.
 - 2026-12-31, Claude: Stage 54, the first with HSK 4 words, is built and tested on its branch and waits its turn after Stage 53.
@@ -174,4 +176,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Codex: [HSK 4 plans](design/land-4-plan.md) for Stages 54–103. Verified [997 word IDs](design/land-4-words.csv), 150 chapters and the handover format. Implementation is open for claims.
 - 2026-12-30, Claude, scheduled: Stage 31 is on `main` after Stage 30 (`l3s30c_end -> l3s31a_intro`), with 20 new words; every test passed there. The browser checks now keep one day, as one that played past midnight met the Morning Gate.
 - 2026-12-30, Claude, scheduled: Stage 30 is on `main` after Stage 29 (`l3s29c_end -> l3s30a_intro`), with 20 new words; every test passed there. 得 as *děi* is named `得:hsk3_0087`, like every word written the same; the branch's own `ids` lists are gone.
-- 2026-12-30, Claude, scheduled: Stage 29, the first of Land 3 (HSK 3), is on `main` after Stage 28 (`zc_end -> l3s29a_intro`); every test passed there. 还, 只, 长, 得 and 地 now have a second reading in the book, so checks ask them in a sentence.
