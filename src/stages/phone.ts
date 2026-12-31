@@ -6,18 +6,20 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, YARD } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { about, readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, solved, to, type Focus, type Step, type Target } from '../play/play';
+import { child, put, shine, show, thing } from '../play/props';
+import { halves } from '../play/text';
+import { ROOM, close } from '../play/views';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
 import { KEEPER, LONG, RUNS, fourByEar, it, keeper, tower as standing, type Call, type Row } from './clock';
-import { fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
-import { about, at, beside, child, readable } from './lost';
+import { fresh, gaps, guess, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { halves } from './school';
-import { ROOM, close, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
 
 /** The new words of the three chapters. */
 export const CALL = ['喂', '您', '先生', '女士', '听见'], KIN = ['儿子', '女儿', '家人', '男朋友', '女朋友'], HOME = ['住', '房间', '回', '出租车', '见'];
@@ -259,7 +261,7 @@ const THREE: Record<string, Step> = {
   hc_home: lane(.3)(tell({ who: 'villager', name: () => DAUGHTER, line: () => 'ph_im_home', next: 'hc_you', watch: { ...ROOM, y: 2.3, d: 9.6, tall: { y: 1.4, d: 14.4 } }, enter: () => { show('clocktowerday', -1.2, -7, .95); show('taxi', 3.2, -4.9, 1.1); daughter(.35, -2.9, { r: -.6, mood: 'cheer' }); keeper(-1, -2.9, { r: .6, mood: 'cheer' }); grandson(1.5, -2.5, { r: -.3, mood: 'cheer' }); it(2.6, -2.4, { r: -.4, mood: 'cheer' }); child(-2.2, -2.5, { r: .4, mood: 'cheer' }); place(5.2, .8); sfx.gong(); later(.8, () => { sfx.win(); burst(-.3, 2.8, -2.8, 90, GOLD, 7); }); },
     text: () => V('Trên đầu họ, đồng hồ đánh ba tiếng. Ông không ngước lên nhìn. Lần đầu tiên trong đời, ông chẳng cần biết mấy giờ rồi.', 'Above them the clock strikes three. He does not look up. For the first time in his life, he does not care what time it is.') })),
   hc_you: tower({
-    who: 'villager', name: () => q.done ? null : DAUGHTER, line: lineOf('ph_want_see'), talk: true, max: 3, apart: true, next: 'hc_river', at: () => me, watch: () => ({ ...WIDE, y: 2.1, d: 12.6, pitch: .2, tall: { y: 1.4, d: 21.5 } }),
+    who: 'villager', name: () => q.done ? V('Bạn', 'You') : DAUGHTER, line: lineOf('ph_want_see'), talk: true, max: 3, apart: true, next: 'hc_river', at: () => me, watch: () => ({ ...WIDE, y: 2.1, d: 12.6, pitch: .2, tall: { y: 1.4, d: 21.5 } }),
     enter: () => {
       daughter(-1.55, .3, { r: .1, mood: 'wave' }); grandson(1.55, .3, { r: -.1, mood: 'wave' }); keeper(-4.9, .1, { r: .4 }); it(4.9, .2, { r: -.4, mood: 'cheer' }); place(0, 5); q.look = 0; WISH.forEach((m, i) => putBoard(i, { hz: m.hz }, (i - 1) * 3.1, -.4, (i - 1) * 3.1, 9)); later(.6, () => say(lineOf('ph_want_see')));
       q.note = { text: V('Buổi tối, chén trà thứ tư là của BẠN. Cô ấy hỏi bạn: nếu bây giờ nhấc máy, bạn muốn gặp ai nhất? Câu nào cũng đúng.', 'In the evening, the fourth cup of tea is for YOU. She asks: if you picked up the telephone now, whom would you like to see most? Every answer is right.'), x: me.x, z: me.z, reach: 99 };

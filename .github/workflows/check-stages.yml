@@ -1,0 +1,26 @@
+# Every stage can be found and changed alone: docs/stages.md is right, no step or line is lost, and no stage in its own folder leans on another (docs/stage-migration-plan.md).
+# Apart from Test game, so that an old table never holds up the next stage. It runs for documents too, which Test game skips.
+name: Check stages
+
+on:
+  push:
+    branches: [main]
+    paths: &stages ['src/**', 'data/stages/**', 'design/stage-*', 'docs/stages.md', 'STATUS.md', 'tests/integration/**', 'tools/stages/**', 'tools/handover/rules.mjs', 'package*.json', 'tsconfig.json', '.github/workflows/check-stages.yml']
+  pull_request:
+    paths: *stages
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check:stages

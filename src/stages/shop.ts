@@ -6,16 +6,22 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, YARD, byEar, type Heard, type Spot, type Stand } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { about, readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, to, type Focus, type Step } from '../play/play';
 import { clearCloth, scenery, type Guest, type Thing } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
 import type { Wear } from '../world/shop';
-import { craft, fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
-import { about, at, beside, child, mother, readable } from './lost';
+import { craft, fresh, gaps, guess, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { CLOTH, fit, hour, later, near, onMeadow, place, put, speech, tell, tomorrow } from './picnic';
+import { fit, hour, later, onMeadow, place, speech, tell, tomorrow } from './picnic';
+import { child, mother, put, shine, show, thing } from '../play/props';
+import { CLOTH, ROOM, close, near } from '../play/views';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { ROOM, close, shine, thing };
 
 /** The new words of the three chapters. */
 export const FIND = ['店', '商店', '超市', '衣服', '穿', '件'], CHOOSE = ['这个', '那个', '哪', '这些', '那些', '哪些'], EARN = ['新', '漂亮', '真', '几', '元', '千'];
@@ -25,14 +31,9 @@ const lane = at('lane');
 /** In the shop by lamplight. robe: does the coat still hang in the window? */
 const inside = (s: Step, robe = true): Step => { const { enter } = s; return at('shop')(Object.assign(s, { enter: () => { hour(-.12); scenery.robe = robe; enter?.(); } })); };
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'rags', ...more }), tailor = (x: number, z: number, more: Partial<Guest> = {}): void => put('tailor', x, z, more);
-export const shine = (y = 1.6): void => burst(0, y, -2, 28, GOLD);
-export const thing = (k: Thing, size = 1) => (x: number, z: number): void => show(k, x, z, size);
 export const its = (): Both => V(itsName(), itsName());
 /** What a player who listens well hears, and what anybody else does. */
 export const hears = (short: string, full: string): string => lineOf(speech(false) === 'short' ? short : full);
-/** A little closer. An upright phone steps back, so that nobody is cut off at its edges. */
-export const close = (x: number, d = 5.6): Focus => ({ ...near(x, d), tall: { y: .9, d: d + 3.4 } });
-export const ROOM: Focus = { ...CLOTH, d: 8.8, tall: { y: 1, d: 13 } };
 
 // ---- Chapter 1: the shop nobody finds ------------------------------------------------------------------------------------------
 const PLACES: Record<string, Spot & { hz: string; under: Thing }> = {

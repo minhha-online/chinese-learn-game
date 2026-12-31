@@ -95,7 +95,7 @@ These are two pictures of the same panda, taken years apart. The keeper hands ov
 ## Handoff and tests
 
 - Claim only Stage 38 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-38`, module `src/stages/land3stage38.ts`, test `tests/integration/land3stage38.spec.ts`. Reserve `l3s38` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s37c_end → `l3s38a_intro`. The incoming owner wires this only after Stage 37 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 37 (`l3s37c_end -> l3s38a_intro`).
 - **Exit** · `l3s38c_end` → l3s39a_intro. Leave the outgoing link for the Stage 39 owner. Preserve Rest and resume.
 - **Specific test** · Verify zhǎng in 长大. The record for cháng must not move. A correct picture pair survives a day change.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.

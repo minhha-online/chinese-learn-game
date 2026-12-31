@@ -6,17 +6,20 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { byEar, type Heard } from '../play/craft';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, g, paint, q, solved, to, type Focus, type Step, type Target } from '../play/play';
+import { put, shine, show, thing } from '../play/props';
+import { halves } from '../play/text';
+import { ROOM } from '../play/views';
 import { clearCloth, spread, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
+import { craft, fresh, gaps, impostor, lies, poof, teach } from './feast';
 import { counted, one, readTo, told } from './journey';
-import { at, beside, readable } from './lost';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { halves } from './school';
-import { ROOM, hears, shine, thing } from './shop';
+import { at, beside } from './lost';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears } from './shop';
 import { FOUR, hearFour, type Call, type Row } from './stop';
 
 /** The new words of the three chapters (20 HSK 3 entries). */
@@ -61,7 +64,7 @@ const ABOVE: Focus = { x: 0, y: .9, z: .3, d: 11.4, yaw: 0, pitch: .62, tall: { 
 let turned = 0;
 const floor = (): void => { clearCloth(); spread.set('mprose', { x: 0, z: .2, size: 1, r: -TURNS[turned].by * Math.PI / 2 }); seller(-3.9, -2.6, { r: .5 }); an(3.9, -2.6, { r: -.5 }); };
 const turnStep = (): Step => readable(Object.assign(byEar(craft, {
-  who: 'villager', kind: 'T10', words: ['北', '东', '南'], from: [3.4, 3.8], folk: [], next: 'l3s31a_say', watch: ABOVE, enter: () => { turned = 0; floor(); }, calm: () => { turned++; floor(); sfx.tap(); },
+  who: 'villager', kind: 'T10', words: ['北', '东', '南'], from: [1.2, 4.7], folk: [], next: 'l3s31a_say', watch: ABOVE, enter: () => { turned = 0; floor(); }, calm: () => { turned++; floor(); sfx.tap(); },
   spots: Object.fromEntries(SIDES.map(s => [s, { x: SPOTS[s][0], z: SPOTS[s][1], y: 2, button: V('Đi về phía này', 'Go this way') }])),
   say: V('Chiếc đồng hồ nhà ga luôn ở phía BẮC. Nghe rồi đi đúng hướng!', 'The station clock is always in the NORTH. Listen, and walk the right way!'),
   after: () => V('Bản đồ xoay ba lần, mà bắc vẫn là bắc! Phải và trái mới đổi theo người.', 'The map was turned three times, and north is still north! Only left and right turn with you.'),
@@ -236,7 +239,7 @@ const LAND_CALLS: Call[] = [
 interface Pin { id: string; x: number; ok?: boolean; back: Both; front: Both }
 const glassStep = (o: { next: string; line: string; name: Both; label: Both; say: Both; after: Both; flipped: Both; unflipped: Both; behind: Thing; ahead: Thing; pins: Pin[] }): Step => {
   let front = false;
-  const lay = (): void => { clearCloth(); show(front ? o.ahead : o.behind, 0, -.5, 1.15); seller(-3.4, .1, { r: .5, mood: 'wave' }); an(3.4, .1, { r: -.5 }); };
+  const lay = (): void => { clearCloth(); show(front ? o.ahead : o.behind, 0, -.5, 1.15); seller(-4, -1.2, { r: .5, mood: 'wave' }); an(3.7, -.9, { r: -.5 }); };
   return {
     who: 'villager', name: () => o.name, label: o.label, next: o.next, max: 4, apart: true, watch: () => FOUR, at: () => ({ x: 0, z: 1 }), line: lineOf(o.line), say: o.say, after: o.after,
     enter: () => { front = false; place(-1.6, 5.2); q.look = 0; lay(); },
@@ -566,7 +569,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Trong ảnh, phố nào cũng có người, và ai cũng đi tới ngã tư này. Người bán bản đồ soi kính lúp: dấu chân đi tới thì đầy, mà phía bên kia đường không có một dấu nào.', 'In the picture every street has people on it, and all of them walk to this crossing. The map seller takes his magnifying glass: there are footprints up to it, and not one on the far side.'),
   }))),
   l3s31c_end: wagon({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(MAP_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s32a_intro', watch: () => ROOM, card: () => wonCard(MAP_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s31a_intro') }],
     enter: () => { show('mpcross', -3, -4, 1.1); an(-.7, -2.6, { r: -.2, mood: 'cheer' }); seller(1.6, -2.6, { r: -.4, mood: 'wave' }); place(4.9, .7); tomorrow(...MAP_C); sfx.win(); later(.6, () => say(lineOf('l3s31_north_first'))); },
     say: V('Ngã tư đã được khoanh tròn đỏ. Ai cũng bước tới đó, mà chưa ai sang được bờ bên kia. Mai mình tới xem nhé!', 'The crossing is circled in red. Everybody walks up to it, and nobody has ever got across. To be continued!'),

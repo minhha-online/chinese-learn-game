@@ -7,16 +7,19 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, to, type Focus, type Step } from '../play/play';
+import { put, shine, show, thing } from '../play/props';
+import { halves } from '../play/text';
+import { ROOM } from '../play/views';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { at, beside, readable } from './lost';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { halves } from './school';
-import { ROOM, hears, shine, thing } from './shop';
+import { craft, fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears } from './shop';
 
 /** The new words of the three chapters (20 HSK 2 entries). */
 export const DOOR_A = ['门', '门口', '出门', '出', '出来', '出去'];

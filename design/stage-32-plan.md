@@ -97,3 +97,16 @@ The driver hands over a hotel key. Its tag shows a small picture of the cyclist 
 - **Exit** · `l3s32c_end` → l3s33a_intro. Leave the outgoing link for the Stage 33 owner. Preserve Rest and resume.
 - **Specific test** · Reverse the spoken order. Never reward crossing against the signal, including on a retry.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built (2026-12-30)
+
+- Steps in `src/stages/land3stage32.ts`, the scene and its props in `src/world/crossing.ts`, the lines in `data/stages/crossing_lines.json`, the tests in `tests/integration/land3stage32.spec.ts`. Local IDs start with `l3s32`, props with `zc`.
+- Every chapter: teach, read (T6), hear (T10), write (T8), teach, spot the wrong sign (T5), its own task (T10), build a sentence (T6), write from memory (T12), catch Pigsy out (T9). Every word is read, heard and written at least once.
+- **32A, count:** four crossroads with one to four cars. They change places between rounds, and after a wrong count a paper car rolls out of the newspaper.
+- **32B, bell:** nothing is timed. A vehicle stands at the mark, and the player rings, or lets it pass, by what was called.
+- **32C, order:** 先… 然后…, the same places in the opposite order between rounds. A slip, also a late one, begins the round again, so crossing before looking is never right. Then the strip: exactly 20 metres out of rolls of 5 and 10, the lights, and only then across. Walking too early turns the lights red again.
+- 还有二十米 is measured from the last stripe. The strip is laid in whole rolls, so 5 + 10 + 5 and 10 + 10 are both right.
+- The voice tool read 很长 as zhǎng, to grow; it now says cháng, and the 过 of 过马路 keeps its tone.
+- Connected after Stage 31 (`l3s31c_end -> l3s32a_intro`). 过 in 过马路 is `过:hsk2_0047`, *guò*. The outgoing link from `l3s32c_end` is Stage 33's.
+- The reading and listening steps have small local copies of helpers that Stages 27 and 29 export on their branches (`one`, `told`, `readTo`, `hearFour`). Once those are on `main`, import them from there.
+- **Not checked by a person:** the voice, the Vietnamese and 20 Hán Việt readings, a real phone.

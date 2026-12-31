@@ -12,13 +12,17 @@ import { order as errands } from '../play/order';
 import { V, g, me, q, type Step } from '../play/play';
 import { SEAT, clearCloth, guests, spread, type Food, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { CLOTH, begin, fit, later, near, onMeadow, party, place, put, seated, serve, speech, tell, tomorrow, type Item, type Wish } from './picnic';
+import { begin, fit, later, onMeadow, party, place, seated, serve, speech, tell, tomorrow, type Item, type Wish } from './picnic';
+import { put, show } from '../play/props';
+import { CLOTH, near } from '../play/views';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { show };
 
 /** The new words of the two chapters. */
 export const MEAL = ['饭', '米饭', '面包', '面条儿', '饺子', '菜', '做', '做饭'], SHARE = ['多', '少', '一点儿', '一些', '些', '坐', '都'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 
-export const show = (k: Thing, x: number, z: number, size = 1): void => { spread.set(k, { x, z, size }); };
 export const craft: Craft = { later, settle: clearCloth, place, host: () => put('pigsy', -1.2, .1, { r: .3 }) };
 export const teach = shared.teach.bind(null, craft), impostor = shared.impostor.bind(null, craft), guess = shared.guess.bind(null, craft), lies = shared.lies.bind(null, craft), order = errands.bind(null, craft);
 const thing = (k: Thing) => (x: number, z: number): void => show(k, x, z);

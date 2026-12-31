@@ -90,7 +90,7 @@ const weighStep = (): Step => tryOut({
   next: 'l3s36a_signs', line: 'l3s36_equal', label: V('Cân thử hai tờ đơn', 'Weigh the two orders'),
   say: V('Một đơn ghi 2 斤, đơn kia ghi 1 公斤. Đĩa bên phải đã có quả cân 1公斤. Đặt từng quả 1斤 vào đĩa bên trái cho cân thăng bằng, rồi rung chuông!', 'One order says 2 斤, the other 1 公斤. A weight of 1公斤 lies on the right pan. Put weights of 1斤 on the left until the scale is level, then ring the bell!'),
   after: V('Thăng bằng rồi! Hai đơn hàng, cùng một cái bánh. Chiếc đĩa của Bát Giới cất đi được rồi.', 'It is level! Two orders, and one and the same cake. Pigsy can put his second fork away.'),
-  start: () => { jin = 0; }, lay: () => { show((['ckbalnone', 'ckbalone', 'ckbaltwo', 'ckbalthree'] as const)[jin], 0, -.5, 1.15); baker(-3.4, .1, { r: .5, mood: 'wave' }); an(3.4, .1, { r: -.5 }); },
+  start: () => { jin = 0; }, lay: () => { show((['ckbalnone', 'ckbalone', 'ckbaltwo', 'ckbalthree'] as const)[jin], 0, -.5, 1.15); baker(-4.3, -1, { r: .5, mood: 'wave' }); an(4.3, -1, { r: -.5 }); },
   trials: [
     { id: 'add', x: -2.2, z: 1.9, button: V('Thêm một quả 1斤', 'Add a weight of 1斤'), right: () => jin < 2, act: () => {
       if (jin === 3) return V('Đĩa cân hết chỗ rồi! Bớt một quả đi.', 'There is no room left on the pan! Take one off.');
@@ -276,7 +276,7 @@ const basketStep = (): Step => tryOut({
   next: 'l3s36b_teach2', line: 'l3s36_equal', label: V('Xem cả hai mặt', 'Look at both sides'),
   say: V('Bát Giới đòi giỏ dưa khác, ngọt hơn. Mặt này ghi 2斤, 10元. An An thấy mặt kia ghi 1公斤, 10元. Có mấy giỏ dưa? Xoay cái cân rồi trả lời!', 'Pigsy wants another basket, with sweeter melons. This side says 2斤, 10元. An has seen 1公斤, 10元 on the other. How many baskets are there? Turn the scale, then answer!'),
   after: V('Một giỏ thôi! Hai nhãn, một sức nặng, một giá. Dưa thì ngọt như nhau.', 'There is only one! Two labels, one weight, one price. And the melons are just as sweet.'),
-  start: () => { seen = back = false; }, lay: () => { show(back ? 'ckbasketback' : 'ckbasket', 0, -.5, 1.2); baker(-3.4, .1, { r: .5, mood: 'wave' }); an(3.4, .1, { r: -.5 }); },
+  start: () => { seen = back = false; }, lay: () => { show(back ? 'ckbasketback' : 'ckbasket', 0, -.5, 1.2); baker(-4.3, -1, { r: .5, mood: 'wave' }); an(4.3, -1, { r: -.5 }); },
   trials: [
     { id: 'turn', x: -2.2, z: 1.9, button: V('Xoay cái cân', 'Turn the scale'), right: () => !seen, act: () => { back = !back; seen = true; return back ? V('Mặt sau: 1公斤, 10元. Vẫn cái nơ đỏ ấy, vẫn ba quả dưa ấy!', 'The other side: 1公斤, 10元. The same red bow, the same three melons!') : V('Lại là mặt trước: 2斤, 10元. Cái nơ đỏ vẫn ở đó.', 'The front again: 2斤, 10元. The red bow is still there.'); } },
     { id: 'two', x: 0, z: 2.5, button: V('Có hai giỏ', 'There are two'), right: () => false, act: () => seen ? V('Bát Giới tìm khắp gầm bàn mà chẳng thấy giỏ thứ hai. Nhìn cái nơ xem!', 'Pigsy looks under every table, and finds no second basket. Look at the bow!') : V('Bạn mới xem có một mặt. Xoay cái cân đã!', 'You have only seen one side. Turn the scale first!') },
@@ -453,7 +453,7 @@ const receiptStep = (): Step => tryOut({
   next: 'l3s36c_pig', line: 'l3s36_equal', label: V('Tìm cái bánh đúng đơn', 'Find the cake that was ordered'),
   say: V('Ba cái bánh 差不多! Tờ đơn đầu tiên ghi 2斤. Giữ lại cái bánh có biên lai đúng bằng ngần ấy!', 'Three cakes, all 差不多! The first order says 2斤. Keep the cake whose receipt comes to just as much!'),
   after: V('Đúng cái bánh ấy! Chữ trên biên lai khác, mà sức nặng thì y như nhau.', 'That is the one! The words on the receipt are different, and the weight is the same.'),
-  from: -.8, start: () => {}, lay: () => { show('ckca', -2.6, -.2, .95); show('ckcb', 0, -.2, .95); show('ckcc', 2.6, -.2, .95); show('ckorder', 0, -3.4, 1.1); baker(-2.2, -3, { r: .3 }); an(2.2, -3, { r: -.3, mood: 'wave' }); },
+  from: -.75, start: () => {}, lay: () => { show('ckca', -2.6, -.2, .95); show('ckcb', 0, -.2, .95); show('ckcc', 2.6, -.2, .95); show('ckorder', 0, -3.4, 1.1); baker(-4.4, -1.8, { r: .3 }); an(4.4, -1.8, { r: -.3, mood: 'wave' }); },
   trials: [
     { id: 'three', x: -2.6, z: 1.8, button: V('Giữ cái bánh này', 'Keep this cake'), right: () => false, act: () => V('Biên lai ghi 3斤: nặng hơn đơn hàng một cân ta. Bát Giới xin phần dư!', 'The receipt says 3斤: one jin more than the order. Pigsy asks for what is left over!') },
     { id: 'kilo', x: 0, z: 1.8, button: V('Giữ cái bánh này', 'Keep this cake'), right: () => true, act: () => null },
@@ -594,7 +594,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Người bán mở hộp bánh ra. Mặt trong nắp hộp dán một tấm rập của thợ may. Ai đó đã bị cắt gọn ra khỏi chính giữa, chỉ còn lại một đôi giày giấy.', 'The baker opens the cake box. Inside the lid is a tailor’s pattern. Somebody has been cut neatly out of the middle of it, and all that is left is two paper shoes.'),
   }))),
   l3s36c_end: stalls({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(CAKE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s37a_intro', watch: () => ROOM, card: () => wonCard(CAKE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s36a_intro') }],
     enter: () => { show('cklid', -3, -4, 1.05); an(-.7, -2.6, { r: -.2, mood: 'cheer' }); baker(1.6, -2.6, { r: -.4, mood: 'wave' }); place(4.9, .7); tomorrow(...CAKE_C); sfx.win(); later(.6, () => say(lineOf('l3s36_cake_yum'))); },
     say: V('Hộp bánh đã niêm phong. Nhưng ai đã bước ra khỏi tấm rập mà bỏ quên đôi giày? Mai mình đi tìm thợ may nhé!', 'The cake box is sealed. But who walked out of that pattern, and left the shoes behind? To be continued!'),

@@ -14,13 +14,19 @@ import { onScreen, standAt } from '../play/move';
 import { setTitles } from '../play/panel';
 import { RULES, SKILLS, V, addSteps, deaf, g, hasStep, helped, me, nextRound, onTrial, paint, q, rng, save, seen, solved, step, store, to, today, type Focus, type Step, type Target } from '../play/play';
 import { HEAD } from '../world/clinic';
+import { watch } from '../world/minute';
 import { SEAT, clearCloth, evening, guests, picnic, scenery, spread, type Drink, type Food, type Guest, type Lamp, type Thing } from '../world/picnic';
 import { burst, cast, clearProps, putBoard, setSky, showPlace } from '../world/scene';
+import { put } from '../play/props';
+import { CLOTH, near } from '../play/views';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { CLOTH, near, put };
 
 /** The words this picnic is about. */
 export const NEW = ['牛奶', '苹果', '水果', '喜欢'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff], WHITE = [0xffffff, 0xfffdf4, 0xdfe8f6];
-export const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } }, CLOTH: Focus = { x: 0, y: 1.5, z: -2.6, d: 7.6, yaw: 0, pitch: .2, tall: { y: 1, d: 11 } };
+export const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } };
 
 // ---- The meadow now ------------------------------------------------------------------------------------------------
 /** The camera is close to somebody who tastes something. Wukong would stand in front of it, so he steps out of the picture. */
@@ -34,7 +40,6 @@ function tick(dt: number): void {
 }
 function draw(t: number): void { if (inside) { setSky(evening.day); picnic().draw(t); } }
 export const place = (x: number, z: number): void => { Object.assign(me, { x, z, r: Math.PI, goal: null }); };
-export const put = (k: keyof typeof guests, x: number, z: number, more: Partial<Guest> = {}): void => { guests[k] = { x, z, ...more }; };
 const HOST = { x: -2.1, z: -3.1, r: .2 }, GIRL = { x: 2.1, z: -3, r: -.2 };
 export const host = (more: Partial<Guest> = {}): void => put('villager', HOST.x, HOST.z, { r: HOST.r, ...more });
 const girl = (more: Partial<Guest> = {}): void => put('mei', GIRL.x, GIRL.z, { r: GIRL.r, ...more });
@@ -60,8 +65,6 @@ const NAME: Record<Exclude<Item, Lamp>, Both> = { tea: V('Mang trà', 'Bring tea
   ricelow: V('Mang bát cơm nhỏ', 'Bring the small bowl'), ricehigh: V('Mang bát cơm đầy', 'Bring the full bowl'), two: V('Mang hai cái', 'Bring two'), heap: V('Mang đĩa đầy', 'Bring the full plate'), pot: V('Mang nồi', 'Bring the pot'), cat: V('Đưa con mèo tới', 'Bring the cat'), dog: V('Dắt con chó tới', 'Bring the dog'), cow: V('Dắt con bò tới', 'Bring the cow') };
 const isLamp = (i: Item): i is Lamp => i.startsWith('lamp');
 const nameOf = (i: Item): Both => isLamp(i) ? V('Mang chiếc đèn này', 'Bring this lantern') : NAME[i];
-/** Close to whoever tastes something: what a choice did is the joke, and the reward. */
-export const near = (x: number, d = 4.7): Focus => ({ x, y: 1.25, z: -3.1, d, yaw: 0, pitch: .1, tall: { y: .7, d: d + .4 } });
 /** One request. again: the question the player may ask, and the shorter answer to it. does: what a choice sets off. no: what a wrong one gets, and the words it mixes up. */
 export interface Wish { line: string; again: [string, string]; needs: Item[]; from: Item[]; words: string[]; no: Partial<Record<Item, { text: Both; words: string[] }>>; does: (i: Item, right: boolean) => void; at: (i: Item) => Focus; next?: Both; /** Who speaks and waits, when it is not the same one in every round. */ stand?: () => void; /** What is asked in this round, when it is not the same in every one. */ say?: Both }
 
@@ -177,7 +180,7 @@ const smudge = (hz = '牛□'): void => putBoard(0, { hz }, -3.6, -1.6, -2, 9, .
 const mending = (hz = '牛□'): void => putBoard(0, { hz }, -.3, -4, 0, 9, .7);
 const cowScene = (): void => { host({ x: -1.6 }); spread.set('cow', { x: 2.6, z: -2, r: -.5 }); put('pigsy', .7, -1.4, { r: .1, mood: 'cheer' }); smudge(); };
 /** A line somebody says, with a word beside it. */
-export function tell(o: { who: Step['who']; name?: Step['name']; line: () => string; next: string; text: () => Both; enter: () => void; watch?: Focus; buttons?: Step['buttons']; card?: Step['card'] }): Step {
+export function tell(o: { who: Step['who']; name?: Step['name']; line: () => string; next: NonNullable<Step['next']>; text: () => Both; enter: () => void; watch?: Focus; buttons?: Step['buttons']; card?: Step['card'] }): Step {
   return { who: o.who, name: o.name, get line() { return lineOf(o.line()); }, talk: true, read: true, next: o.next, apart: true, watch: () => o.watch ?? TABLE, buttons: o.buttons, enter: () => { place(0, 3.6); q.look = 0; o.enter(); q.note = { text: o.text(), x: me.x, z: me.z, reach: 99 }; later(.5, () => say(lineOf(o.line()))); } };
 }
 export const PAD: Focus = { x: 0, y: 1.7, z: -2.2, d: 8.6, side: .2, yaw: 0, pitch: .14, tall: { y: 1.2, d: 11 } };
@@ -284,7 +287,7 @@ export function onMeadow(steps: Record<string, Step>, from: string, title = V('C
   story[id] = s;
   if (/_(intro|end)$/.test(id)) s.buttons = () => { const list = buttons?.() ?? []; return onTrial() ? list : [...list, { text: V('Nghỉ, về làng', 'Rest, back to the village'), key: list.some(b => b.key === 'N') ? 'G' : 'N', press: leave }]; };
   s.enter = () => {
-    waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field'; scenery.ticks = null; scenery.unfold = 0; scenery.hotel = false; scenery.fly = 0;
+    waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field'; scenery.ticks = null; scenery.unfold = 0; scenery.hotel = false; scenery.paw = false; scenery.fly = 0; scenery.station = { barrier: false, plane: false, clock: '8:15', rewind: false, photo: false }; scenery.power = true; scenery.corridor = 'photo';
     if (!inside) { inside = true; evening.rise = 0; evening.day = dusk; showPlace(picnic()); standAt(0, 3.6, Math.PI); }
     if (id === from) begin();
     setTitles({ place: title }); save.at.picnic = id; save.at.here = 'picnic'; store();
@@ -295,13 +298,13 @@ onMeadow(STEPS, 'pc_intro');
 
 function start(): void { inside = false; Object.assign(g, { won: [], clean: 0, asked: 0 }); to(save.at.picnic && hasStep(save.at.picnic) ? save.at.picnic : 'pc_intro'); }
 /** For the checks: where somebody is on the screen, the nameless child or the Word-Eater, and whether nobody stands in front of them. */
-function inSight(who: 'di' | 'eater' | 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'dragon' | 'villager' | 'pigsy' | 'an' | 'porter' | 'sister' | 'swimmer' | 'seller' | 'baker' | 'ranger' | 'panda'): { x: number; y: number; clear: boolean } | null {
-  const lies = who === 'dragon' ? [...spread].find(([k]) => k.startsWith('dragon'))?.[1] : undefined, /* its head, in front of the coils */ c = who === 'dragon' ? lies && { x: lies.x, z: lies.z + HEAD * (lies.size ?? 1) } : guests[who], at = c && onScreen(c.x, .8 + (lies?.y ?? (who === 'dragon' ? 0 : guests[who]?.y) ?? 0), c.z); if (!c || !at) return null;
+function inSight(who: 'di' | 'eater' | 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'dragon' | 'villager' | 'pigsy' | 'an' | 'cook' | 'chemist' | 'porter' | 'mei' | 'tian' | 'yu' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'ma' | 'mover' | 'chef' | 'baker' | 'tlfat' | 'tlthin' | 'ranger' | 'panda'): { x: number; y: number; clear: boolean } | null {
+  const laid = who === 'tlfat' || who === 'tlthin', /* laid out like the dragon: Stage 37's two cats */ lies = who === 'dragon' || laid ? [...spread].find(([k]) => k.startsWith(who))?.[1] : undefined, /* its head, in front of the coils */ c = who === 'dragon' ? lies && { x: lies.x, z: lies.z + HEAD * (lies.size ?? 1) } : laid ? lies : guests[who], at = c && onScreen(c.x, .8 + (lies?.y ?? (who === 'dragon' || laid ? 0 : guests[who]?.y) ?? 0), c.z); if (!c || !at) return null;
   const others = [me, ...Object.entries(guests).filter(([k]) => k !== who).map(([, o]) => o), ...spread.values(), cast.tripitaka.position, cast.sandy.position];
   return { ...at, clear: !others.some(o => { const p = o.z > c.z + .1 && onScreen(o.x, .8, o.z); return p && Math.abs(p.x - at.x) < innerHeight * .06; }) };
 }
 /** Goes to the picnic, to the step the player left. */
-export function enterPicnic(): void { setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : scenery.fly ? { x: me.x, y: scenery.fly, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '', child: inSight('di'), eater: inSight('eater'), mother: inSight('mama'), tailor: inSight('tailor'), teacher: inSight('teacher'), doctor: inSight('doctor'), keeper: inSight('keeper'), daughter: inSight('daughter'), grandson: inSight('grandson'), dragon: inSight('dragon'), villager: inSight('villager'), pigsy: inSight('pigsy'), an: inSight('an'), sister: inSight('sister'), swimmer: inSight('swimmer'), seller: inSight('seller'), baker: inSight('baker'), ranger: inSight('ranger'), panda: inSight('panda'), porter: inSight('porter'), seated: spread.has('busseated'), photo: spread.has('clsafter'), door: spread.has('painteddoor'), chalk: spread.has('chalkdoor'), handle: spread.has('doorhandle'), anAboard: spread.has('anaboard'), hotel: scenery.hotel, invites: spread.has('invites'), asleep: spread.has('portersleep') }) }); start(); }
+export function enterPicnic(): void { setHere({ tick, draw, hero: () => close ? { hide: true, x: me.x, y: 0, z: me.z, r: me.r, size: 1 } : scenery.fly ? { x: me.x, y: scenery.fly, z: me.z, r: me.r, size: 1 } : null, probe: () => ({ fit: fit(), ear: save.at.picnic_ear ?? '', child: inSight('di'), eater: inSight('eater'), mother: inSight('mama'), tailor: inSight('tailor'), teacher: inSight('teacher'), doctor: inSight('doctor'), keeper: inSight('keeper'), daughter: inSight('daughter'), grandson: inSight('grandson'), dragon: inSight('dragon'), villager: inSight('villager'), pigsy: inSight('pigsy'), an: inSight('an'), cook: inSight('cook'), chemist: inSight('chemist'), hands: { ...watch }, noodle: spread.has('noodleend'), bowl: spread.has('coveredbowl'), watch: spread.has('watch'), sister: inSight('sister'), swimmer: inSight('swimmer'), porter: inSight('porter'), girl: inSight('mei'), tian: inSight('tian'), yu: inSight('yu'), granny: inSight('granny'), grandpa: inSight('grandpa'), marks: spread.has('wallmarks'), stool: spread.has('stool'), finish: spread.has('ribbonbus'), mirror: spread.has('mirrorbus'), seated: spread.has('busseated'), photo: spread.has('clsafter'), door: spread.has('painteddoor'), chalk: spread.has('chalkdoor'), handle: spread.has('doorhandle'), anAboard: spread.has('anaboard'), hotel: scenery.hotel, invites: spread.has('invites'), asleep: spread.has('portersleep'), blank: spread.has('omblank'), ticket: save.at.ticket ?? '', attendant: inSight('attendant'), seller: inSight('seller'), ranger: inSight('ranger'), panda: inSight('panda'), fatcat: inSight('tlfat'), thincat: inSight('tlthin'), coats: [...spread.keys()].filter(k => k.startsWith('tlhang')), baker: inSight('baker'), ma: inSight('ma'), chef: inSight('chef'), mover: inSight('mover'), clerk: inSight('clerk'), neighbour: inSight('ma'), cyclist: inSight('cyclist'), carman: inSight('carman'), station: { ...scenery.station } }) }); start(); }
 
 /** A made-up player for a trial: what they know, and how their last tries went. */
 export function samplePlayer(p: { words: string[]; skills: Save['skills'] }): Save {

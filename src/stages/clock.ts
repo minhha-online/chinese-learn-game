@@ -6,17 +6,20 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, YARD, byEar, type Heard, type Spot } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { about, readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, to, type Focus, type Step } from '../play/play';
+import { child, put, shine, show, thing } from '../play/props';
+import { halves } from '../play/text';
+import { ROOM, close } from '../play/views';
 import { clearCloth, scenery, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
-import { about, at, beside, child, readable } from './lost';
+import { craft, fresh, gaps, guess, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { halves } from './school';
-import { ROOM, close, hears, its, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears, its } from './shop';
 
 /** The new words of the three chapters. */
 export const ZERO = ['零', '分', '分钟', '小时', '一半'], NOW = ['白天', '正在', '还', '再', '时候'], SUNDAY = ['星期', '星期日', '星期天', '号', '时间'];

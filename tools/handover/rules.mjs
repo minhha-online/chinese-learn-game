@@ -36,17 +36,37 @@ export function turn({ stages, onMain, tested, runs }) {
   return end(true, `Stage ${before} is on main and Test game passed there: ${finished.html_url}`);
 }
 
-/** Names that two stages both use. The game keeps one of the two, so the other stage breaks. The later stage renames. */
-export function clashes(parts) {
-  const out = [];
-  parts.forEach((a, i) => { for (const b of parts.slice(i + 1)) for (const kind of ['steps', 'lines', 'files']) {
-    const same = [...a[kind]].filter(x => b[kind].has(x)).sort(); if (same.length) out.push({ first: a, second: b, kind, same });
+/**
+ * Names that two stages both use. The game keeps one of the two, so the other stage breaks. The later stage renames.
+ * A part has files: path -> { blob, steps, lines }. common(a, b): the files that both branches got from the same place, as when one is built on top of the other.
+ * Those files, and files that are the same to the letter, are one thing and not a clash. A name that an earlier stage has too is compared with that stage alone: both may have built on it.
+ */
+export function clashes(parts, common = () => new Set()) {
+  const out = [], first = { steps: new Map(), lines: new Map(), files: new Map() }, keep = (kind, x, n) => { if (!first[kind].has(x)) first[kind].set(x, n); };
+  for (const p of parts) for (const [path, f] of p.files) { keep('files', path, p.n); for (const x of f.steps) keep('steps', x, p.n); for (const x of f.lines) keep('lines', x, p.n); }
+  parts.forEach((a, i) => { for (const b of parts.slice(i + 1)) {
+    const one = common(a, b), own = (x, y) => [...x.files].filter(([path, f]) => !one.has(path) && y.files.get(path)?.blob !== f.blob);
+    const A = own(a, b), B = own(b, a), names = (list, kind) => new Set(kind === 'files' ? list.map(([path]) => path) : list.flatMap(([, f]) => f[kind]));
+    for (const kind of ['steps', 'lines', 'files']) { const has = names(B, kind), same = [...names(A, kind)].filter(x => has.has(x) && first[kind].get(x) === a.n).sort(); if (same.length) out.push({ first: a, second: b, kind, same }); }
   } });
   return out;
 }
 
-/** The names of the steps that a stage's code makes, such as ya_intro. */
-export const stepsIn = code => [...code.matchAll(/^\s*(?:\{ )?([a-z]{2}_\w+)\s*:/gm)].map(m => m[1]);
+/**
+ * The files that two commits had already where they parted: one is built on top of the other. git: runs git with these words and gives its text.
+ * A branch that took in both main and an earlier stage parted from that stage in more than one place, and git names only one of them unless asked for all.
+ */
+export function commonFiles(git) {
+  const trees = new Map(), list = text => text.split('\n').filter(Boolean);
+  const tree = base => { if (!trees.has(base)) trees.set(base, list(git('ls-tree', '-r', '--name-only', base))); return trees.get(base); };
+  return (a, b) => new Set(list(git('merge-base', '--all', a, b)).flatMap(tree));
+}
+
+/**
+ * The names of the steps that a stage's code makes: ya_intro, or with its land, stage and chapter in front, l3s31a_intro.
+ * A name counts where it opens a line. Steps that the game makes while it runs are not here: addSteps in src/play/play.ts checks those.
+ */
+export const stepsIn = code => [...code.matchAll(/^\s*(?:\{ )?((?:[a-z]{2}|l\d+s\d+[a-z])_\w+)\s*:/gm)].map(m => m[1]);
 
 /** STATUS.md with one more claim, or an error that says why the stage is not free. */
 export function claim(status, { n, who, branch, date }) {
@@ -81,8 +101,17 @@ export function lock(status, { n, who, now }) {
 }
 
 const few = names => names.slice(0, 3).map(x => `\`${x}\``).join(', ') + (names.length > 3 ? ', …' : '');
-const KIND = { steps: 'step names', lines: 'line names', files: 'new files' };
-export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${c.same.length} ${KIND[c.kind]} that main has already (${few(c.same)}). It renames.` : `Stages ${c.first.n} and ${c.second.n} both use ${c.same.length} ${KIND[c.kind]} (${few(c.same)}). Stage ${c.second.n} connects later, so it renames.`;
+const KIND = { steps: 'step name', lines: 'line name', files: 'new file' };
+const count = c => `${c.same.length} ${KIND[c.kind]}${c.same.length > 1 ? 's' : ''}`;
+const what = c => c.kind === 'files' ? 'merges the two when they are the same thing, and else renames its own' : 'renames';
+export const clashText = c => c.first.n === 'main' ? `Stage ${c.second.n} uses ${count(c)} that main has already (${few(c.same)}). It ${what(c)}.` : `Stages ${c.first.n} and ${c.second.n} both use ${count(c)} (${few(c.same)}). Stage ${c.second.n} connects later, so it ${what(c)}.`;
+
+/** The files that a merge cannot join by itself. pairs: [a, b, files], where a and b are stage numbers, or a is 'main'. One list for main, by stage, and one for the stages between themselves, by file. */
+export function sharedFiles(pairs) {
+  const main = new Map(), between = new Map();
+  for (const [a, b, files] of pairs) { if (a === 'main') { if (files.length) main.set(b, files); } else for (const f of files) between.set(f, new Set([...between.get(f) ?? [], a, b])); }
+  return { main, between: new Map([...between].sort(([a], [b]) => a.localeCompare(b)).map(([f, s]) => [f, [...s].sort((x, y) => x - y)])) };
+}
 
 /** What a claimed stage is doing now. */
 export function doing(s, { onMain, tested, runs, built }) {
@@ -105,9 +134,13 @@ export function board(o) {
   out.push('', '## Claimed', '');
   if (claimed.length) { out.push('| Stage | Branch | Now | Last commit there |', '|---|---|---|---|'); for (const s of claimed) out.push(`| ${name(s)} | ${s.branch ? `\`${s.branch}\`` : 'not named'} | ${doing(s, o)} | ${o.dates.get(s.n) ?? 'branch not found'} |`); }
   else out.push('None.');
-  out.push('', '## Clashes to fix', '');
+  out.push('', '## Clashing names to fix', '');
   const twice = claimed.filter(s => s.claims > 1).map(s => `Stage ${s.n} is claimed ${s.claims} times in "Going on now".`);
   const all = [...twice, ...clash.map(clashText)]; out.push(...(all.length ? all.map(x => `- ${x}`) : ['None.']));
+  const { main, between } = o.shared, code = f => `\`${f}\``;
+  out.push('', '## Shared files to merge', '', 'Each stage adds its own lines to these files in the same place. Whoever connects a stage merges `main` first and keeps both sides. A line stays here until that is done.', '');
+  if (main.size) { out.push('| Stage | Does not merge with main by itself |', '|---|---|', ...[...main].map(([n, files]) => `| ${n} | ${files.map(code).join(', ')} |`)); } else out.push('Every branch merges with main by itself.');
+  if (between.size) out.push('', 'Still to come, as the stages before connect:', '', '| File | Stages that change the same place |', '|---|---|', ...[...between].map(([f, list]) => `| ${code(f)} | ${list.join(', ')} |`));
   out.push('', '## Free', '', free.length ? `Next free: **${name(free[0])}**. ${free.length} stages are free in all.` : 'None.');
   return out.join('\n') + '\n';
 }

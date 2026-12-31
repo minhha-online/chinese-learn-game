@@ -97,3 +97,13 @@ The voice belongs to the cook. The missing guest always stood up to take picture
 - **Exit** · `l3s35c_end` → l3s36a_intro. Leave the outgoing link for the Stage 36 owner. Preserve Rest and resume.
 - **Specific test** · Use two hosts and change which one pays. Do not equate declining food with a wrong answer.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## Built
+
+Branch `claude/modest-bohr-a0150w`, 2026-12-30. It stands on Stage 29's branch, which loads the HSK 3 words and brings Stage 27's helpers.
+
+- **Paths** · `src/stages/land3stage35.ts` (three chapters), `src/world/dinner.ts` (dining room and props, prefix `dn`), `data/stages/dinner_lines.json`, `tests/integration/land3stage35.spec.ts`. Shared files, additions only: `src/main.ts`, `src/play/cards.ts`, `src/game/holds.ts`, `src/world/models.ts` (the cook), `src/world/picnic.ts`, `src/stages/picnic.ts`, `data/han_viet.json`, `data/voice_list.json`, `data/stages/stages.json`. 88 voice clips.
+- **Changed from the plan** · 瓶子里有水 is played as 瓶子里有花, because a bottle of water beside a bottle of mineral water would give two right answers. The host is the neighbour of the earlier stages.
+- **Special steps** · `l3s35b_shelf`: four sealed bottles look the same, and only the label tells; after a mix-up the glass rings until the bottle stands right. `l3s35c_bill`: two hosts change places, and the bill goes to whoever pays by what was said (今天你请客 makes the listener pay). `l3s35c_taste`: tasting and declining are both right, and neither counts for or against a word.
+- **Connected** after Stage 34 (`l3s34c_end -> l3s35a_intro`). The cook is `chef` in code, as Stage 24 already has a `cook`. `l3s35c_end` waits for Stage 36.
+- **Needs a person** · voice, Vietnamese, the 20 Hán Việt readings (方便面, 筷子, 勺子, 外卖 and 啤酒 are readings of the characters, not words used in Vietnamese), a real phone.
