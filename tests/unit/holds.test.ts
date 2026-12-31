@@ -81,4 +81,12 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['字典', '词典'], ['电子书', '书'], ['句', '句子'], ['遍', '次'], ['记', '写'], ['讲', '说'], ['对话', '说话'], ['语言', '外语'], ['查', '找']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['借', '还'], ['页', '句'], ['故事', '历史'], ['文化', '语言'], ['图书馆', '学校'], ['外语', '汉语']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the gym (Stage 42)', () => {
+    for (const [a, b] of [['体育', '体育馆'], ['练', '练习'], ['练习', '锻炼'], ['得分', '得:hsk3_0083'], ['得到', '得分'], ['运动会', '比赛']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['羽毛球', '网球'], ['球场', '体育馆'], ['提高', '水平'], ['参加', '得分'], ['运动员', '运动会']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the clinic (Stage 43)', () => {
+    for (const [a, b] of [['病人', '病'], ['腿', '脚'], ['牙', '牙刷'], ['洗澡', '洗'], ['需要', '要'], ['刚', '刚刚']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['住院', '出院'], ['担心', '放心'], ['发烧', '感冒'], ['嘴', '牙'], ['感冒', '健康'], ['刷', '洗澡']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

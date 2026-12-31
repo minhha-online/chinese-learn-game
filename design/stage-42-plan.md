@@ -95,7 +95,7 @@ The runner kept the picture because Lin stayed with her all the way to the clini
 ## Handoff and tests
 
 - Claim only Stage 42 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-42`, module `src/stages/land3stage42.ts`, test `tests/integration/land3stage42.spec.ts`. Reserve `l3s42` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s41c_end → `l3s42a_intro`. The incoming owner wires this only after Stage 41 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 41 (`l3s41c_end -> l3s42a_intro`).
 - **Exit** · `l3s42c_end` → l3s43a_intro. Leave the outgoing link for the Stage 43 owner. Preserve Rest and resume.
 - **Specific test** · Confirm dé against the two other records for 得. Practice and competition scores stay separate when the rally is replayed.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.

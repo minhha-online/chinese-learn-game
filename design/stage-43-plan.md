@@ -93,7 +93,7 @@ The visitor was Lin. She left the camera at her studio and brought nothing to th
 ## Handoff and tests
 
 - Claim only Stage 43 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-43`, module `src/stages/land3stage43.ts`, test `tests/integration/land3stage43.spec.ts`. Reserve `l3s43` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s42c_end → `l3s43a_intro`. The incoming owner wires this only after Stage 42 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 42 (`l3s42c_end -> l3s43a_intro`).
 - **Exit** · `l3s43c_end` → l3s44a_intro. Leave the outgoing link for the Stage 44 owner. Preserve Rest and resume.
 - **Specific test** · Match objects and speakers only. Give no medical advice or score for inferring an illness. Preserve both bags after rest.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.

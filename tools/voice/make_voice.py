@@ -76,7 +76,7 @@ class Speaker:
             out = out.replace("ㄏㄞ2/ㄕㄨ1", "ㄏ万2ㄕㄨ1")
         if "我得" in text or "我们得" in text:
             out = out.replace("我3/ㄉㄜ5/", "我3/ㄉㄟ3/").replace("ㄇㄣ5/ㄉㄜ5/", "ㄇㄣ5/ㄉㄟ3/")
-        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4")
+        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
 
     def sounds(self, text, light=False, key=""):
         """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò."""
@@ -99,6 +99,11 @@ class Speaker:
         # 地 alone is the ground, dì, of HSK 3; the light de of HSK 2 is never said alone. 脏 is zāng, dirty, not the zàng of 心脏; 扫地 ends on a full dì.
         if text.rstrip("。") == "地":
             return "ㄉㄧ4"
+        # 得 alone is dé, to win, of HSK 3, and so it is before 了第一 and 第一; the light de of HSK 2 is never said alone.
+        if text.rstrip("。") == "得":
+            return "ㄉㄜ2"
+        if "得了第一" in text or "得第一" in text:
+            return self.g2p(text)[0].replace("ㄉㄜ5/ㄌㄜ5/ㄉㄧ4", "ㄉㄜ2/ㄌㄜ5/ㄉㄧ4").replace("ㄉㄜ5/ㄉㄧ4", "ㄉㄜ2/ㄉㄧ4")
         if "脏" in text or "扫地" in text:
             return self.read(text).replace("ㄅㄨ2ㄗㄤ4", "ㄅㄨ4ㄗㄤ1").replace("ㄗㄤ4", "ㄗㄤ1").replace("ㄙㄠ3ㄉㄧ5", "ㄙㄠ3ㄉㄧ4")
         if text.rstrip("。") == "教":

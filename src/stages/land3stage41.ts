@@ -613,7 +613,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Cộp! Quỷ Nuốt Chữ tự đóng dấu lên thẻ của mình. Gáy sách rung lên, và trang cuối bung ra: tờ chương trình ngày hội thể thao! Một mũi tên bút chì chỉ vào người chạy cuối cùng. Dưới ảnh ghi: 林老师.', 'Thump! The Word-Eater stamps its own card. The spine of the book shivers, and out folds the last page: the programme of a sports day! A pencilled arrow points to the last runner. The credit under the picture says 林老师, Teacher Lin.'),
   }))),
   l3s41c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(LIBRARY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s42a_intro', watch: () => ROOM, card: () => wonCard(LIBRARY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s41a_intro') }],
     enter: () => { show('lbprogramme', -2.6, -4.6, .8); show('lbstamped', 3, -4, .8); she(-.9, -2.5, { r: .1, mood: 'cheer' }); it(1.5, -2.4, { r: -.3, mood: 'cheer' }); place(4.9, .7); tomorrow(...LIBRARY_C); sfx.win(); later(.6, () => say(lineOf('l3s41_lin'))); },
     say: V('Trang cuối đã mở: ngày hội thể thao! Ai cũng nhìn người về nhất, chỉ mũi tên này chỉ người chạy cuối. Mai mình ra đường đua hỏi nhé!', 'The last page is open: a sports day! Everybody looks at the winner, and only this arrow points to the last runner. Tomorrow we ask at the track. To be continued!'),
