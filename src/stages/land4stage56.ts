@@ -377,15 +377,11 @@ const TWO: Record<string, Step> = {
     after: V('Không cần vé cũng biết đường!', 'You know the way even without a ticket!'),
   })),
   rv_s56b_say: yard(counted(() => { turnB = 0; }, errands(beside(askB), {
-    who: 'wukong', words: ['我们', '在', '入口', '排队', '坐', '第', '排', '这里', '换乘', '动车'], whole: true, next: 'rv_s56b_gates',
+    who: 'wukong', words: ['我们', '在', '入口', '排队', '坐', '第', '排', '这里', '换乘', '动车'], whole: true, next: 'rv_s56b_ink2',
     after: V('Xếp hàng, ngồi đúng hàng, chuyển đúng tàu: đâu ra đấy!', 'A neat line, the right row, the right train: all in order!'), rounds: ASKS_B,
   }))),
-  rv_s56b_gates: yard(finishing(GATES, {
-    who: 'sandy', name: () => V('Những cánh cửa sân ga', 'The station doors'), label: V('Cửa nào đây?', 'Which way is it?'), words: ['入口', '出口', '排队', '换乘'], next: 'rv_s56b_ink2', ask: V('Chọn chữ còn thiếu!', 'Choose the missing word!'), size: .95, from: .45,
-    after: V('Quay đầu, đổi chỗ, đổi biển: cứ nhìn mũi tên là không lạc!', 'Turned round, traded places or moved: follow the arrow, and you never get lost!'),
-  })),
   rv_s56b_ink2: yard(mend({
-    who: 'tripitaka', words: ['出口', '换乘', '动车'], hide: true, next: 'rv_s56b_pig',
+    who: 'tripitaka', words: ['出口', '换乘', '动车'], hide: true, next: 'rv_s56b_gates',
     get only() { return {  }; },
     holes: [
       { hz: '出口', at: [0, 1], caption: V('lối ra', 'exit'), line: '出口' },
@@ -394,6 +390,10 @@ const TWO: Record<string, Step> = {
     ],
     say: i => [V('Viết lại tấm vé Bát Giới ăn mất, từ trí nhớ! “LỐI RA”: 出, rồi 口.', 'Write the ticket again that Pigsy ate, from memory! “EXIT”: 出, then 口.'), V('“CHUYỂN TÀU”: 换, rồi 乘.', '“To TRANSFER”: 换, then 乘.'), V('“Đi TÀU CAO TỐC”: 动, rồi 车.', '“To take a HIGH-SPEED TRAIN”: 动, then 车.')][i],
     after: V('Tấm vé mới toanh. Cách! Người soát vé bấm một lỗ tròn.', 'A brand new ticket. Click! It is punched, with one round hole.'),
+  })),
+  rv_s56b_gates: yard(finishing(GATES, {
+    who: 'sandy', name: () => V('Những cánh cửa sân ga', 'The station doors'), label: V('Cửa nào đây?', 'Which way is it?'), words: ['入口', '出口', '排队', '换乘'], next: 'rv_s56b_pig', ask: V('Chọn chữ còn thiếu!', 'Choose the missing word!'), size: .95, from: .45,
+    after: V('Quay đầu, đổi chỗ, đổi biển: cứ nhìn mũi tên là không lạc!', 'Turned round, traded places or moved: follow the arrow, and you never get lost!'),
   })),
   rv_s56b_pig: yard(readable(lies({
     words: ['排', '排队', '入口', '动车'], next: 'rv_s56b_end',
