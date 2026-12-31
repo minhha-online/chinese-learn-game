@@ -36,6 +36,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 65, The missing flavour | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-rrki91` ([plan](design/stage-65-plan.md)), which starts from the Stage 64 branch: three chapters, 20 new words, voices. Its 164 browser tests, the story test, the 188 unit tests and the build pass there. Waiting its turn: connects after Stage 64, whose `rv_s64c_end` must lead on to `rv_s65a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 66, Two prices for one packet | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-fwpfjj` ([plan](design/stage-66-plan.md)), which starts from the Stage 65 branch: three chapters, 20 new words, voices. Its 167 browser tests (8 failed at first, one cause in the third chapter; the 60 tests of that chapter passed after the fix, the other 107 were not run again), the story test, the 189 unit tests and the build pass there. Waiting its turn: connects after Stage 65, whose `rv_s65c_end` must lead on to `rv_s66a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 67, The weight of a shadow | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-bw45wx` ([plan](design/stage-67-plan.md)), which starts from the Stage 66 branch: three chapters, 20 new words, voices. Its 169 browser tests (5 failed at first, all wrong expectations in the test file; those 5 passed after the fix, the other 164 were not run again), the story test, the 190 unit tests and the build pass there. Waiting its turn: connects after Stage 66, whose `rv_s66c_end` must lead on to `rv_s67a_intro`; add its three chapters to the story test then. `tools/voice/make_voice.py` now reads 量 alone as liáng. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
+| Stage 68, The press that works overtime | doing | Claude, 2026-12-31 | On branch `claude/project-thread-qwyqkf` ([plan](design/stage-68-plan.md)). Being built there; connects after Stage 67 |
 
 ## Stages
 
@@ -108,7 +109,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 65, The missing flavour | doing | - | See "Going on now" |
 | 66, Two prices for one packet | doing | - | See "Going on now" |
 | 67, The weight of a shadow | doing | - | See "Going on now" |
-| 68, The press that works overtime | todo | - | [Plan](design/stage-68-plan.md) ready. Connect after Stage 67 |
+| 68, The press that works overtime | doing | - | See "Going on now" |
 | 69, Read that line again | todo | - | [Plan](design/stage-69-plan.md) ready. Connect after Stage 68 |
 | 70, The witness in the mirror | todo | - | [Plan](design/stage-70-plan.md) ready. Connect after Stage 69 |
 | 71, A family of postmarks | todo | - | [Plan](design/stage-71-plan.md) ready. Connect after Stage 70 |
@@ -174,6 +175,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 68.
 - 2026-12-31, Claude: Stage 67 is built and tested on its branch and waits its turn after Stage 66.
 - 2026-12-31, Claude, roadmap thread: My Words, flashcards, daily review, the journey journal, four exercises and the old-tree route are pushed to `main`.
 - 2026-12-31, Claude: Stage 66 is built and tested on its branch and waits its turn after Stage 65.
@@ -183,4 +185,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 40 is on `main` after Stage 39 (`l3s39c_end -> l3s40a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: Stage 64 is built and tested on its branch and waits its turn after Stage 63.
 - 2026-12-31, Claude: Stage 62 is built and tested on its branch and waits its turn after Stage 61.
-- 2026-12-31, Claude: claimed Stage 64.
