@@ -7,7 +7,7 @@ import { params, seedFrom } from '../hook';
 import { clamp, makeRng } from '../game/math';
 import type { Loose } from '../game/types';
 import type { Ring, Runaway } from '../game/crowd';
-import { M, G, bake, board, boulder, bucket, bunStall, cone, cup, door, figure, hanziGeo, lanternOn, mat, mouth, peaches, ramp, ring, scenery, sign, skyDome, skyLamp, spring, teaTable, tube, well, type BoardText, type Who } from './models';
+import { M, G, bake, board, boulder, bucket, bunStall, cone, cup, door, figure, hanziGeo, lanternOn, mat, mouth, oldTree, peaches, ramp, ring, scenery, sign, skyDome, skyLamp, spring, teaTable, tube, well, type BoardText, type Who } from './models';
 
 /** ?render=cheap: smaller and with no shadows, for the checks. */
 const CHEAP = params.get('render') === 'cheap';
@@ -75,6 +75,7 @@ export const things = {
   buns: place(bunStall(), -5.6, 4.4, .7, 1),
   stone: place(boulder(), -8.6, 2.6, 0, .95),
   spring: place(spring(), 9, -20.8, -.4, 0),
+  oldTree: place(oldTree(), 0, -25.2, 0, 1.5),
   signEaten: place(sign('', -1), -2.7, -9.4, .12, .3),
   signWater: place(sign('水', 1), 2.7, -9.4, -.12, .3),
   mouth: place(mouth(), -9, -20.6, .35, 0),

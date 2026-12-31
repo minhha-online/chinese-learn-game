@@ -5,7 +5,7 @@ import { book, HZ } from '../content/content';
 import { gapped, question, type Drill, type Pool, type Question } from '../game/drills';
 import { deal, done, newRound, rate, type Round } from '../game/flashcards';
 import type { Word } from '../game/words';
-import { drawn } from '../play/panel';
+import { drawn, rich } from '../play/panel';
 import { RULES, T, V, save, store, today } from '../play/play';
 import { dialog, el, esc, own } from './ui';
 import { writing } from './write';
@@ -70,7 +70,7 @@ function choosing(kind: Drill, w: Word, q: Question, body: HTMLElement, answer: 
   } else if (kind === 'lookalike') {
     body.append(el('div', esc(w.pinyin), { className: 'p' }), el('div', mean, { className: 'm' }), el('p', esc(T(V('Chữ nào đúng?', 'Which one is it?'))), { className: 'note' }));
   } else {
-    body.append(el('div', drawn(gapped(w)!), { className: 'sentence', lang: 'zh' }), el('div', esc(T(w.example.meaning)), { className: 'm' }));
+    body.append(el('div', rich(gapped(w)!), { className: 'sentence', lang: 'zh' }), el('div', esc(T(w.example.meaning)), { className: 'm' }));
   }
   const choices = el('div', '', { className: 'choices' }), said = el('p', '', { className: 'note' });
   said.setAttribute('role', 'status');

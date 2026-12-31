@@ -267,3 +267,23 @@ for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 
     expect(p.errors).toEqual([]);
   });
 }
+
+// The old tree (P2): a walk up the north road, one question a day, and a short way back.
+test('the old tree asks once a day about an earlier word and has a short way back', async ({ page }) => {
+  const p = await open(page, { ...VILLAGE, lang: 'vi', at: { ...VILLAGE.at, square: 'free' } });
+  const walk = async (x: number, z: number): Promise<void> => { for (let i = 0; i < 300; i++) { const s = await p.state(); if (Math.hypot(s.x - x, s.z - z) < 1.2) return; const key = s.z > z + 1 ? 'KeyW' : s.x > x + .6 ? 'KeyA' : 'KeyD'; await page.keyboard.down(key); await p.wait(6); await page.keyboard.up(key); } throw new Error(`never got there: ${JSON.stringify(await p.state())}`); };
+  await walk(0, -22);
+  await p.shot('tree');
+  const at = (await p.state()).targets.findIndex(t => t.id === 'tree');
+  expect(at).toBeGreaterThanOrEqual(0);
+  await p.walkTo(at);
+  expect((await p.state()).quest).toBe('tree');
+  await p.shot('tree-asks');
+  await p.until('free', 8);
+  await walk(0, -22);
+  await expect(page.getByRole('button', { name: /Nhìn từ gốc cây/ })).toBeVisible();
+  await p.walkTo((await p.state()).targets.findIndex(t => t.id === 'back'));
+  expect((await p.state()).z).toBeGreaterThan(0);
+  expect(((await stored(p)).at as Record<string, string>).tree_day).toBeTruthy();
+  expect(p.errors).toEqual([]);
+});

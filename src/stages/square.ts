@@ -5,6 +5,7 @@ import { book, HZ, lineOf } from '../content/content';
 import { ease, shuffle } from '../game/math';
 import { pickKind } from '../game/kinds';
 import { othersFor } from '../game/gate';
+import { queues } from '../game/review';
 import { alike, ask, kindsFor, pool } from '../play/ask';
 import { STAGES } from '../game/boss';
 import { shutBy } from './boss';
@@ -14,7 +15,7 @@ import { beside, standAt, view } from '../play/move';
 import { setTitles } from '../play/panel';
 import { wonCard } from '../play/cards';
 import { setHere } from '../play/here';
-import { V, addSteps, g, hasStep, me, paint, plug, q, rng, save, seen, solved, store, to, type Focus, type Step, type Target } from '../play/play';
+import { V, addSteps, g, hasStep, me, paint, plug, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
 import { burst, cast, doors, finger, mouthAt, putBoard, putProp, runaway, showPlace, things, token, props } from '../world/scene';
 import { hanziGeo } from '../world/models';
 import { leftOut } from '../world/picnic';
@@ -78,6 +79,36 @@ function chase(id: string): void {
   standAt(ARENA.px, ARENA.pz, Math.PI);
   to('chase');
 }
+// ---- The old tree (docs/word-review-plan.md, P2): a longer walk, one question a day about an earlier word, a way back. ----
+const TREE = { x: 0, z: -22.6, reach: 1.7 }, BACK = { x: -2.6, z: -21, reach: 1.1 }, UNDER = { x: 0, z: -17, px: 0, pz: -13.6 };
+/** The word the tree asks about today: one that is due, else one often missed, else a recent one. */
+function forTree(): string | null {
+  const lists = queues(save, Object.keys(save.words).filter(id => book.byId.has(id) && !save.words[id].escaped).sort((a, b) => save.words[b].last - save.words[a].last), today());
+  return [...lists.due, ...lists.difficult, ...lists.recent].find(id => kindsFor(id, pool().length).length) ?? null;
+}
+/** Where the story goes on from here, as the tree sees it. */
+function ahead(): ReturnType<typeof V> {
+  const shut = shutBy().map(x => doors[STAGES.indexOf(x)].number);
+  if (save.at.boss_done === '1') return storyNow() === 'told' ? V('Từ gốc cây nhìn xuống, làng đã yên. Cụ già bên giếng vẫn nhớ chặng cuối, ghé hỏi nhé.', 'From under the tree the village looks at peace. Someone by the well still remembers the last stage: go and ask.') : V('Từ gốc cây thấy cụ già bên giếng đang vẫy: câu chuyện còn tiếp!', 'From under the tree you can see someone waving by the well: the story goes on!');
+  return shut.length ? V(`Từ gốc cây thấy rõ: Quỷ Nuốt Chữ còn ${shut.length} cái răng. Đi tiếp qua cửa ${shut[0]} nhé.`, `From under the tree it is clear: the Word-Eater has ${shut.length} ${shut.length === 1 ? 'tooth' : 'teeth'} left. Go on through door ${shut[0]}.`) : V('Từ gốc cây thấy miệng Quỷ Nuốt Chữ đã há ra. Vào đó thôi!', 'From under the tree you can see the Word-Eater’s mouth hanging open. Time to step in!');
+}
+function askTree(id: string): void {
+  const can = kindsFor(id, pool().length), kind = pickKind(can, { prev: save.words[id].missed_in, missedIn: save.words[id].missed_in, misses: save.words[id].misses, easierAfter: tune.easier_after, rng }) ?? can[0];
+  const others = othersFor(id, pool(), alike, rng), lies = kind === 'T9' && others.length > 0 && rng() < .5;
+  addSteps({ tree: { ...ask({ id, kind, others, shown: lies ? others[0] : id }, UNDER, { who: 'wukong', next: 'free' }), after: ahead() } }, 'square');
+  save.at.tree_day = String(today()); store();
+  standAt(UNDER.px, UNDER.pz, Math.PI);
+  to('tree');
+}
+/** What can be done by the tree. Listed only from near it, so it takes no marker from the village. */
+function byTree(): Target[] {
+  if (me.z > -15) return [];
+  const id = save.at.tree_day === String(today()) ? null : forTree();
+  return [
+    { ...TREE, y: 3.6, id: 'tree', button: id ? V('Nghe cây hỏi', 'Hear what the tree asks') : V('Nhìn từ gốc cây', 'Look from under the tree'), act: () => id ? askTree(id) : note(ahead(), TREE) },
+    { ...BACK, y: 2.4, id: 'back', button: V('Đi tắt về giếng', 'Take the short way to the well'), act: () => { standAt(0, 4.6, Math.PI); sfx.good(); paint(); } },
+  ];
+}
 function note(text: ReturnType<typeof V>, o: { x: number; z: number; reach: number }, word?: string): void { q.note = { text, word, x: o.x, z: o.z, reach: o.reach }; if (word) { say(word); seen(word); } sfx.good(); paint(); }
 function wander(): Target[] {
   const run = hiding(), list: Target[] = [];
@@ -93,6 +124,7 @@ function wander(): Target[] {
   if (!shut.length) near.unshift({ ...mouth, button: save.at.boss_done === '1' ? V('Vào rạp phim', 'Into the cinema') : V('Bước vào miệng Quỷ', 'Step into its mouth'), act: () => openMouth() });
   if (save.at.boss_done === '1') near.unshift({ ...at(cast.villager, 2.1, 3), id: 'story', button: storyNow() === 'told' ? V('Về chặng cuối', 'Back to the last stage') : V('Đi tiếp câu chuyện', 'Go on with the story'), act: () => openStory() });
   if (run) near.unshift({ x: run.x, z: run.z, reach: 1.5, y: 2.9, id: 'run', button: V('Bắt lấy chữ!', 'Catch the word!'), act: () => chase(run.id) });
+  near.unshift(...byTree());
   return near;
 }
 
@@ -177,7 +209,7 @@ addSteps(STEPS, 'square');
 export const villageWords = (): string[] => [...new Set(Object.values(STEPS).flatMap(s => s.words ?? []))];
 
 /** Steps a visit may start from again. Half-done ones go back to the last safe place. */
-const SAFE: Record<string, string> = { listen: 'meet', carry: 'fetch', ink: 'fetch', lie: 'pigsy', bowl: 'offer', thanks: 'offer', cards: 'free', chase: 'free' };
+const SAFE: Record<string, string> = { listen: 'meet', carry: 'fetch', ink: 'fetch', lie: 'pigsy', bowl: 'offer', thanks: 'offer', cards: 'free', chase: 'free', tree: 'free' };
 let level = 0;
 plug({ enter: id => { if (id in STEPS) { save.at.square = SAFE[id] ?? id; store(); } } });
 

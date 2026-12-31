@@ -44,12 +44,16 @@ Older saves lack a first-stage field. Keep every known word accessible, even if 
 
 ## P2 Further practice and exploration
 
-- [ ] Add tone contrasts, character confusion pairs, sentence completion and writing from memory with optional stroke-order help. Reuse words in later dialogue and puzzles.
-- [ ] Prototype a larger route in one existing location. Give it a recognizable landmark, an optional encounter using earlier vocabulary, a shortcut back and a clear reason to reach the next stage. Playtest navigation and travel time before expanding other maps.
-- [ ] Consider cosmetic rewards for returning to practice after the review flow works well.
+- [x] Add tone contrasts, character confusion pairs, sentence completion and writing from memory with optional stroke-order help. Reuse words in later dialogue and puzzles.
+- [x] Prototype a larger route in one existing location. Give it a recognizable landmark, an optional encounter using earlier vocabulary, a shortcut back and a clear reason to reach the next stage. Playtest navigation and travel time before expanding other maps.
+- [ ] Consider cosmetic rewards for returning to practice after the review flow works well. *(Considered on 2026-12-31: waits until a person has used the review.)*
 
 ## Verification for game changes
 
 Use [the repository checks](../AGENTS.md) for each implementation task. Add unit coverage for word IDs, stage membership, old saves and scheduling. Add browser coverage on phone and desktop in Vietnamese and English, including keyboard and touch, audio off, a one-card deck and resuming mid-story. Run the build, unit tests, affected browser tests, old-save checks and the connected story test. Check that a player can find yesterday’s word and practice it without instructions.
 
 Design references include [Pleco’s chapter categories](https://android.pleco.com/manual/310/flash.html) and [Anki’s recall and answer flow](https://docs.ankiweb.net/studying.html).
+
+## The route prototype (P2)
+
+A north road now runs from the fork behind the well to an old tree hung with red ribbons. Near it the player can answer one question a day about an earlier word, hear where the story goes next, or take a short way back to the well. At `walk_speed` 6.2 the walk is about 4 seconds from the well and 6 from where a visit starts. Not playtested by a person: do that before any other map grows.
