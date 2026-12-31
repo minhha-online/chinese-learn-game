@@ -9,7 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 40, The class that never graduates | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 06:12 UTC.** Built and tested on branch `claude/peaceful-cerf-ktfjwr` ([plan](design/stage-40-plan.md)): the build, the unit tests, its own browser tests and the story test pass there. Waiting its turn: connects after Stage 39, whose last step must lead on to `l3s40a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 40, The class that never graduates | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 39 (`l3s39c_end -> l3s40a_intro`, [plan](design/stage-40-plan.md)): the build, the unit tests, its own browser tests, the end of Stage 39 and the story test pass. Waiting for **Test game** on `main`. Its last step is `l3s40c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 41, The borrowed ending | doing | Claude, 2026-12-30 | Built and tested on branch `claude/charming-cannon-i6w1lf` ([plan](design/stage-41-plan.md)): the build, the unit tests, its own 162 browser tests, the story test and those of the morning gate and Stages 9, 21 and 29 pass there. Waiting its turn: connects after Stage 40, whose last step must lead on to `l3s41a_intro`; add its three chapters to the story test then. The branch already holds Stages 27 and 29. Not checked by a person: voice (above all 还, huán), Vietnamese and 19 Hán Việt readings, a real phone |
 | Stage 42, The other winner | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-lndyxd-stage-42` ([plan](design/stage-42-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 41, whose `l3s41c_end` must lead on to `l3s42a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 43, The visitor's toothbrush | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-43` ([plan](design/stage-43-plan.md)): its own 167 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 42. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
@@ -173,6 +173,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, scheduled: Stage 40 is connected after Stage 39 (`l3s39c_end -> l3s40a_intro`), with 20 new words.
 - 2026-12-31, Claude: claimed Stage 65.
 - 2026-12-31, Claude: Stage 64 is built and tested on its branch and waits its turn after Stage 63.
 - 2026-12-31, Claude: Stage 62 is built and tested on its branch and waits its turn after Stage 61.
@@ -182,4 +183,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: stage migration 2.3: the four-in-a-row and feedback mechanics moved into src/play/.
 - 2026-12-31, Claude: Stage 61 is built and tested on its branch and waits its turn after Stage 60.
 - 2026-12-31, Claude: claimed Stage 63.
-- 2026-12-31, Claude, scheduled: Stage 38 is on `main` after Stage 37 (`l3s37c_end -> l3s38a_intro`), with 20 new words; every test passed there.
