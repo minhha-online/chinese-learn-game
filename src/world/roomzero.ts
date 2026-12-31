@@ -1,7 +1,7 @@
 // The hotel of Stage 33 (design/stage-33-plan.md): a desk, an elevator that skips one room, a corridor that goes dark, and a screen where
 // the door of room zero should be. The meadow's own code (src/world/picnic.ts) puts all of it out. Its small makers come from Stage 27.
 import * as THREE from 'three';
-import { computer, doll, foot, live, pack, sheet, text } from './journey';
+import { computer, doll, foot, live, pack, sheet, text } from './art';
 import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, ring, tube, wire } from './models';
 
 /** front, serve, clerk, guest: the hotel, somebody well looked after, the one behind the desk, somebody who arrives with a case.
