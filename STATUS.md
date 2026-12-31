@@ -52,6 +52,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 84, The nurse's weather board | doing | Claude, 2026-12-31 | On branch `claude/project-thread-8vsd0t` ([plan](design/stage-84-plan.md)). Being built there; connects after Stage 83 |
 | Stage 85, A relay with no runners | doing | Claude, 2026-12-31 | On branch `claude/project-thread-9vjwoz` ([plan](design/stage-85-plan.md)). Being built there; connects after Stage 84 |
 | Stage 86, A forest on the wire | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wq67si` ([plan](design/stage-86-plan.md)). Being built there; connects after Stage 85 |
+| Stage 87, A river of labels | doing | Claude, 2026-12-31 | On branch `claude/project-thread-4kg0v8` ([plan](design/stage-87-plan.md)). Being built there; connects after Stage 86 |
 
 ## Stages
 
@@ -143,7 +144,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 84, The nurse's weather board | doing | - | See "Going on now" |
 | 85, A relay with no runners | doing | - | See "Going on now" |
 | 86, A forest on the wire | doing | - | See "Going on now" |
-| 87, A river of labels | todo | - | [Plan](design/stage-87-plan.md) ready. Connect after Stage 86 |
+| 87, A river of labels | doing | - | See "Going on now" |
 | 88, The red announcement | todo | - | [Plan](design/stage-88-plan.md) ready. Connect after Stage 87 |
 | 89, The survey of nobody | todo | - | [Plan](design/stage-89-plan.md) ready. Connect after Stage 88 |
 | 90, A rule in the margin | todo | - | [Plan](design/stage-90-plan.md) ready. Connect after Stage 89 |
@@ -190,6 +191,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 87.
 - 2026-12-31, Claude, migration: 3.3 pushed, the meadow's lifecycle is in `src/play/meadow/`.
 - 2026-12-31, Claude: Stage 81 is built and tested on its branch and waits its turn after Stage 80.
 - 2026-12-31, Claude: claimed Stage 86.
@@ -199,4 +201,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 83.
 - 2026-12-31, Claude: Stage 82 is built and tested on its branch and waits its turn after Stage 81.
 - 2026-12-31, Claude: Stage 77 is built and tested on its branch and waits its turn after Stage 76.
-- 2026-12-31, Claude: claimed Stage 82.
