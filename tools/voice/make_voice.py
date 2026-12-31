@@ -82,6 +82,10 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
+        # A second syllable that the word list writes in full, and the tool makes light.
+        for word, short, full in (("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")):
+            if word in text:
+                return self.read(text).replace(short, full)
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
         # second syllable, like 晚上; the tool gives only 晚上 one. The 一 of a number that is read out, as in 零一分 and 五月一号, keeps its first tone.
         # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice, and so is the 是 of 还是.

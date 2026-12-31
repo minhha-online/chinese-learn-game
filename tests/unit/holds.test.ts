@@ -65,4 +65,28 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['容易', '简单'], ['更', '比较'], ['大概', '几乎'], ['以上', '以下'], ['除了', '以外']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['难', '容易'], ['数学', '认真'], ['更', '以上'], ['比如', '用'], ['回答', '复习']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the market (Stage 36)', () => {
+    for (const [a, b] of [['角', '毛'], ['斤', '公斤'], ['银行卡', '信用卡'], ['甜', '好吃'], ['差不多', '一样']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['香蕉', '西瓜'], ['冰', '糖'], ['蛋糕', '冰激凌'], ['角', '斤'], ['银行', '商店']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the clinic (Stage 43)', () => {
+    for (const [a, b] of [['病人', '病'], ['腿', '脚'], ['牙', '牙刷'], ['洗澡', '洗'], ['需要', '要'], ['刚', '刚刚']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['住院', '出院'], ['担心', '放心'], ['发烧', '感冒'], ['嘴', '牙'], ['感冒', '健康'], ['刷', '洗澡']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the ferry dock (Stage 49)', () => {
+    for (const [a, b] of [['常', '常常'], ['总', '总是'], ['一直', '总是'], ['久', '好久'], ['遇见', '见面'], ['周末', '星期天']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['河', '海'], ['山', '河'], ['环境', '生活'], ['一直', '直到'], ['平时', '周末'], ['船', '车']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the animal park (Stage 38)', () => {
+    for (const [a, b] of [['动物', '马'], ['草', '草地'], ['公园', '园'], ['花园', '公园'], ['喜爱', '喜欢'], ['害怕', '怕'], ['可爱', '好看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['马', '牛'], ['牛', '羊'], ['草', '树'], ['爬', '跳'], ['常见', '喜爱'], ['养', '吃']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the print room (Stage 51)', () => {
+    for (const [a, b] of [['聊', '聊天儿'], ['了解', '认识'], ['认得', '认识'], ['明白', '懂'], ['别的', '其他'], ['受', '受到'], ['又', '再']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['一样', '不同'], ['认得', '忘记'], ['别人', '别的'], ['不但', '而且'], ['关系', '影响'], ['好多', '少']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the last picture (Stage 53)', () => {
+    for (const [a, b] of [['该', '应该'], ['起', '起床'], ['愿意', '想'], ['为', '为了'], ['咱们', '我们'], ['一块儿', '一起'], ['终于', '最后']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['中', '子'], ['咱们', '他们'], ['当然', '愿意'], ['为了', '重要'], ['一块儿', '最后'], ['最好', '一定']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
