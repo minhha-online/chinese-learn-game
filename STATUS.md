@@ -47,7 +47,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 79, A story with two authors | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-mbfwg8` ([plan](design/stage-79-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 196 unit tests pass there, and so do its 168 browser tests and the story test (241 together). Waiting its turn: connects after Stage 78, whose `rv_s78c_end` must lead on to `rv_s79a_intro`; add its three chapters to the story test then. Stage 80 follows from `rv_s79c_end`. New: `src/world/magazine.ts`. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 80, A score across the river | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fzcy2g-stage-80` ([plan](design/stage-80-plan.md)). Being built there; connects after Stage 79 |
 | Stage 81, Applause in an empty hall | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wpofm4` ([plan](design/stage-81-plan.md)). Being built there; connects after Stage 80 |
-| Stage 82, The extra actor | doing | Claude, 2026-12-31 | On branch `claude/project-thread-x1nw0s` ([plan](design/stage-82-plan.md)). Being built there; connects after Stage 81 |
+| Stage 82, The extra actor | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-x1nw0s` ([plan](design/stage-82-plan.md)), which starts from the Stage 79 branch: three chapters, 20 new words, voices. The build, the 197 unit tests, its 168 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 81, whose `rv_s81c_end` must lead on to `rv_s82a_intro`; add its three chapters to the story test then. Stage 83 follows from `rv_s82c_end`. New: `src/world/backstage.ts` (the place `backstage`), the figures `stager` and `comic`, and `tools/voice/make_voice.py` says 活泼 with a full 泼. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 
 ## Stages
 
@@ -186,6 +186,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 82 is built and tested on its branch and waits its turn after Stage 81.
 - 2026-12-31, Claude: Stage 77 is built and tested on its branch and waits its turn after Stage 76.
 - 2026-12-31, Claude: claimed Stage 82.
 - 2026-12-31, Claude: claimed Stage 81.
@@ -195,4 +196,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 43 is on `main` after Stage 42 (`l3s42c_end -> l3s43a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: Stage 76 is built and tested on its branch and waits its turn after Stage 75.
 - 2026-12-31, Claude: claimed Stage 79.
-- 2026-12-31, Claude: Stage 74 is built and tested on its branch and waits its turn after Stage 73.
