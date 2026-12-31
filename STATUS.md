@@ -59,6 +59,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 96, A jar of rain | doing | Claude, 2026-12-31 | On branch `claude/project-thread-x817zb` ([plan](design/stage-96-plan.md)). Being built there; connects after Stage 95 |
 | Stage 97, If the line is quiet | doing | Claude, 2026-12-31 | On branch `claude/project-thread-v29kiv` ([plan](design/stage-97-plan.md)). Being built there; connects after Stage 96 |
 | Stage 98, The extra copy | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wwoydk` ([plan](design/stage-98-plan.md)). Being built there; connects after Stage 97 |
+| Stage 99, The race with two finish lines | doing | Claude, 2026-12-31 | On branch `claude/project-thread-h3nqvd` ([plan](design/stage-99-plan.md)). Being built there; connects after Stage 98 |
 
 ## Stages
 
@@ -162,7 +163,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 96, A jar of rain | doing | - | See "Going on now" |
 | 97, If the line is quiet | doing | - | See "Going on now" |
 | 98, The extra copy | doing | - | See "Going on now" |
-| 99, The race with two finish lines | todo | - | [Plan](design/stage-99-plan.md) ready. Connect after Stage 98 |
+| 99, The race with two finish lines | doing | - | See "Going on now" |
 | 100, A hundred voices | todo | - | [Plan](design/stage-100-plan.md) ready. Connect after Stage 99 |
 | 101, The echo in the wire | todo | - | [Plan](design/stage-101-plan.md) ready. Connect after Stage 100 |
 | 102, Lanterns on the night shift | todo | - | [Plan](design/stage-102-plan.md) ready. Connect after Stage 101 |
@@ -221,6 +222,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 99.
 - 2026-12-31, Claude: built Stage 95 on branch `claude/project-thread-cf1977`; it waits its turn.
 - 2026-12-31, Claude: built Stage 94 on branch `claude/project-thread-pughjx`; it waits its turn.
 - 2026-12-31, Claude: claimed Stage 98.
@@ -230,4 +232,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Codex: published the [parallel upgrades](docs/parallel-upgrades.md). U01–U12 can start separately. X01–X06 wait for their dependencies.
 - 2026-12-31, Claude: claimed Stage 96.
 - 2026-12-31, Claude: Stage 92, A bowl for every bank, is built and tested on its branch and waits its turn after Stage 91.
-- 2026-12-31, Claude: claimed Stage 95.
