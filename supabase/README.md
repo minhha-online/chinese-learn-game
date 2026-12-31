@@ -25,6 +25,7 @@ npx -y supabase@3.6.0 stop
 | `templates/code.html` | The sign-in mail. It carries a six-digit code. |
 | `config.jsonc` | The local stack's settings. No secret belongs in it. |
 | `restore_deletions.sql` | Run after a restore from a backup ([runbook](../docs/accounts-runbook.md#restore)). |
+| `pilot.sql` | Numbers to read during a pilot ([pilot](../docs/accounts-pilot.md)). |
 
 The tables are in the schema `game`, which the API does not serve. The only way in is the functions in `public`, and each takes the player from the signed-in session.
 

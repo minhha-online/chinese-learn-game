@@ -141,6 +141,8 @@ Ownership references auth.users with deletion behavior tested. Keep goals and la
 
 Only show confirmed when the latest local action is durable, the current account's server acknowledgment covers it and no newer writes, conflict or pending events remain.
 
+**Built, 2026-12-31** (`src/boot.ts`, `src/auth/`, `src/account/`): sign-in by mail code and Google, one account per page, a switch of account loads the page anew. Off unless the build has the account settings. Live checks are in the [runbook](accounts-runbook.md#not-checked).
+
 ## A4. Sync, import and recovery
 
 ### Queue rules
@@ -172,9 +174,13 @@ Example: phone and laptop start at revision 12. Phone reaches a new chapter offl
 3. Commit the chosen checkpoint against 13, archive the other, and insert valid unique learning events from both sides once when L1 exists. Recompute derived skill summaries. Before L1, conflicting aggregate-only progress stays in the other recoverable copy. Explain this limitation. If the head changes again, repeat against the refreshed version.
 4. Confirm by signing in on a clean third browser. Verify the chosen route resumes, the other copy is recoverable, duplicate rewards were not granted and the same conflict does not recur.
 
+**Built, 2026-12-31** (`src/sync/`, `src/account/`): the queue, guest import, divergent devices and recovery points, tested against a stand-in server and once against a local Supabase.
+
 ## A5. Account release
 
 Document local setup, auth providers, redirect allowlist, database migration order, quota alerts, backups and recovery in a runbook. Exercise export, user-initiated account deletion with reauthentication, session revocation, local cleanup and eventual backup expiry. Include removal of events, branches, receipts and derived records. A stale device must never recreate a deleted account's data. Use synthetic staging accounts only. Perform an isolated database restore and compare known snapshots. A history table alone cannot protect against a lost database.
+
+**Built, 2026-12-31**: export, deletion, sign-out everywhere and a restore rehearsal on a local database. The [runbook](accounts-runbook.md) has the owner's steps.
 
 ## L1. Learn from attempts
 
@@ -208,6 +214,8 @@ Use a documented stable ordering for late offline events, with deterministic tie
 
 **Fixture.** [Existing helper](../tests/integration/saves.ts) maps 水 to `hsk1_0193`. Give it 9 of 10 independent listening successes and 2 of 6 writing successes. Expect strong listening and extra writing support. Replay the batch twice, add a traced success and an Easy flashcard rating. Independent scores stay unchanged. An imported v1 record with the same total heard count but no individual evidence remains unknown for the new estimate.
 
+**Built, 2026-12-31** (`src/learning/`, `supabase/migrations/*_learning.sql`): events and sums, the same in the game and the database. A guest keeps the sums inside the save, under `at.learn`, and no events.
+
 ## L2. Goals, placement and catalogue
 
 1. Ask for interface language, optional goal (everyday, travel, exam, character writing), and daily budget (5, 10, 15, 30 minutes or custom). Default to a balanced 10-minute suggestion when skipped. Allow edits without losing the current story or learned words. These are proposed defaults to pilot.
@@ -224,6 +232,8 @@ Use a documented stable ordering for late offline events, with deterministic tie
 | picnic.adaptive | Canonical story already reaches the picnic | Use existing fitFor to adjust speech, reading help and writing | Existing next story step |
 
 Keep optional replays separate from the canonical well reward, chapter completion and boss flags. Never let a recommendation open the picnic early. Provide ordinary Continue and a skip option even if every optional activity is ineligible.
+
+**Built, 2026-12-31** (`src/missions/`): "Today's practice" at the village's last step (goal, minutes, three activities, the short check, and the picnic when the story is there). It is opened by the player: nothing is asked before the story starts.
 
 ## L3. Choose and play the next route
 
@@ -264,6 +274,8 @@ Use the same village checkpoint, met words, time budget and comparable due dates
 
 Also show a goal change alters otherwise tied recommendations, a five-minute budget shortens the route, different accounts never share a plan, local and remote cold starts agree, and all learners can eventually reach every normal stage.
 
+**Built, 2026-12-31** (`src/learning/recommend.ts`): the route and its reasons. The suggestion is in shadow until `VITE_SUGGESTIONS=on` ([pilot and rollout](accounts-pilot.md)).
+
 ## Checks and release
 
 Follow [AGENTS.md](../AGENTS.md) for each change. Add focused tests as the feature lands. Keep release evidence in STATUS.md with the commit, commands, results, untested items and next ID. Use synthetic accounts and fixtures. No production saves in Git, CI logs or screenshots.
@@ -295,6 +307,8 @@ Run all additional affected browser files after the same build. Build single and
 3. Run recommendations in shadow mode first. Compare chosen missions with actual eligibility. Then enable the small catalogue for a pilot. Measure first-session completion, seven-day unaided recall by skill, skips, return rate and repeated failures. Track attempt counts alongside percentages. Check whether people can explain why a mission was suggested. Tune weights only after reviewing evidence.
 4. Block wider release for any account leak, unexplained missing progress, false cloud confirmation, duplicate scored event, inaccessible story stage or failed restore. Disable recommendations independently and return to the normal story. If sync is unhealthy, pause uploads, preserve outboxes, show pending status and maintain compatible reads. Never roll back to a client that overwrites a newer schema or exposes account state to guests.
 5. Document unresolved risks and the exact production configuration still needed. Keep real account creation, provider setup, production migrations and release dates separate from code completion. A plan or a green mock suite alone does not prove that cloud recovery works.
+
+**L4, 2026-12-31**: the [pilot and rollout page](accounts-pilot.md), `supabase/pilot.sql` and `tools/accounts/load.mjs` are ready. The pilot itself has not been run.
 
 ### Handoff template
 
