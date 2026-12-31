@@ -146,6 +146,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['举办', '举行'], ['有趣', '好笑'], ['好笑', '幽默'], ['笑话', '开玩笑'], ['加入', '参加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['部', '场'], ['话剧', '京剧'], ['话剧', '电视剧'], ['艺术', '动作'], ['活泼', '幽默'], ['活动', '加入']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the meeting (Stage 91)', () => {
+    for (const [a, b] of [['小组', '组'], ['目标', '目的'], ['商量', '讨论'], ['提到', '提'], ['意见', '想法'], ['共同', '一起']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['任务', '目标'], ['计划', '目的'], ['提到', '建议'], ['建议', '决定'], ['考虑', '主意'], ['积极', '共同']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the river (Stage 87)', () => {
     for (const [a, b] of [['海洋', '海'], ['江', '河'], ['地球', '世界'], ['减少', '降低'], ['增长', '增加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['增加', '减少'], ['增长', '降低'], ['节约', '浪费'], ['江', '海洋'], ['污染', '环保'], ['扔', '桶']]) expect(holds(a, b), a + b).toBe(false);
