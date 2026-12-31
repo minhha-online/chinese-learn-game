@@ -5,16 +5,19 @@ import { say, sfx } from '../audio';
 import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, to, type Focus, type Step } from '../play/play';
+import { put, shine, show, thing } from '../play/props';
 import { both, halves } from '../play/text';
+import { ROOM, close } from '../play/views';
 import { clearCloth, type Guest } from '../world/picnic';
-import { fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { at, beside, readable } from './lost';
+import { fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { ROOM, close, its, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { its } from './shop';
 import { LONG, hearFour, type Call, type Row } from './stop';
 
 /** The new words of the three chapters (20 HSK 2 entries). */

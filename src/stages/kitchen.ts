@@ -5,16 +5,18 @@ import { say, sfx } from '../audio';
 import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, g, to, type Step } from '../play/play';
+import { put, shine, show, thing } from '../play/props';
 import { halves } from '../play/text';
+import { ROOM } from '../play/views';
 import type { KitchenProp } from '../world/kitchen';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
-import { fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { at, beside, readable } from './lost';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { ROOM, shine, thing } from './shop';
+import { fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
 import { hearFour, type Call, type Row } from './stop';
 
 /** 过 guò, to spend a day (hsk2_0047). 过 alone is guo, have done before (hsk2_0046): the same character, and another word. */

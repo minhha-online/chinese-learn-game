@@ -63,7 +63,7 @@ function baseline(ref) {
 function compat() {
   const git = (...a) => { const r = spawnSync('git', a, { encoding: 'utf8', maxBuffer: 1 << 28 }); if (r.status > 1 || r.status === null) throw new Error(`git ${a[0]}: ${r.stderr}`); return r.stdout; };
   git('fetch', '-q', 'origin', '+refs/heads/*:refs/remotes/origin/*');
-  const places = json(COMPAT), refs = ['origin/main', ...readStages(git('show', 'origin/main:STATUS.md')).filter(s => s.state === 'doing' && s.branch).map(s => `origin/${s.branch}`)];
+  const places = json(COMPAT), refs = ['origin/main', ...readStages(git('show', 'origin/main:STATUS.md')).filter(s => s.state === 'doing' && s.branch).map(s => `origin/${s.branch}`).filter(ref => spawnSync('git', ['rev-parse', '-q', '--verify', ref]).status === 0) /* a stage just claimed has no branch there yet */];
   for (const { from, names, now } of places) {
     const old = from.split('/').at(-1).replace(/\.ts$/, ''), users = new Map();
     for (const ref of refs) for (const line of git('grep', '-l', '-E', `/${old}(\\.ts)?['"]`, ref, '--', 'src').split('\n').filter(Boolean)) {

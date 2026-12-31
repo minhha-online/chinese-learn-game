@@ -5,18 +5,21 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, solved, to, type Focus, type Step, type Target } from '../play/play';
+import { child, put, shine, show, thing } from '../play/props';
 import { both, halves } from '../play/text';
+import { ROOM } from '../play/views';
 import type { Pupil } from '../world/classphoto';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
-import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { at, beside, child, readable } from './lost';
+import { craft, fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { ROOM, hears, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears } from './shop';
 
 /** The new words of the three chapters. */
 export const FIRST_DAY = ['班', '高中', '教室', '开学', '教', '本子', '笔', '书包'], TEST = ['词', '懂', '意思', '考', '考试', '题'], ROLL = ['错', '画', '名', '姓', '姓名', '介绍'];

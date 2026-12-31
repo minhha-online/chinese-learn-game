@@ -6,17 +6,20 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, YARD, byEar, type Heard, type Spot } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { about, readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, to, type Focus, type Step } from '../play/play';
+import { child, mother, put, shine, show, thing } from '../play/props';
 import { both, halves } from '../play/text';
+import { ROOM, close } from '../play/views';
 import { clearCloth, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
-import { about, at, beside, child, mother, readable } from './lost';
+import { craft, fresh, gaps, guess, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, speech, tell, tomorrow } from './picnic';
-import { ROOM, TAILOR, close, hears, its, shine, thing } from './shop';
+import { hour, later, onMeadow, place, speech, tell, tomorrow } from './picnic';
+import { TAILOR, hears, its } from './shop';
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
 export { both, halves };
