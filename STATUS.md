@@ -48,7 +48,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 80, A score across the river | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-fzcy2g-stage-80` ([plan](design/stage-80-plan.md)), which starts from the Stage 79 branch: three chapters, 20 new words, voices. The build and the 197 unit tests pass there, and so do its browser tests and the story test (244 together; the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 79, whose `rv_s79c_end` must lead on to `rv_s80a_intro`; add its three chapters to the story test then. Stage 81 follows from `rv_s80c_end`. New: `src/world/match.ts`; `tools/voice/make_voice.py` keeps the second tone of 赢得. The figures are `runner` and `medalist` (the two captains) and `teacher` (the coach). Small fault left: on a computer, 乒乓球 breaks in two on the word card at the end of the first chapter. Not checked by a person: voices, Vietnamese, Hán Việt, a real phone, length and difficulty. |
 | Stage 81, Applause in an empty hall | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wpofm4` ([plan](design/stage-81-plan.md)). Being built there; connects after Stage 80 |
 | Stage 82, The extra actor | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-x1nw0s` ([plan](design/stage-82-plan.md)), which starts from the Stage 79 branch: three chapters, 20 new words, voices. The build, the 197 unit tests, its 168 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 81, whose `rv_s81c_end` must lead on to `rv_s82a_intro`; add its three chapters to the story test then. Stage 83 follows from `rv_s82c_end`. New: `src/world/backstage.ts` (the place `backstage`), the figures `stager` and `comic`, and `tools/voice/make_voice.py` says 活泼 with a full 泼. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 83, The station that hears itself | doing | Claude, 2026-12-31 | On branch `claude/project-thread-gijqlf` ([plan](design/stage-83-plan.md)). Being built there; connects after Stage 82 |
+| Stage 83, The station that hears itself | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-gijqlf` ([plan](design/stage-83-plan.md)), which starts from the Stage 82 branch: three chapters, 20 new words, voices. The build, the 198 unit tests, its 168 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 82, whose `rv_s82c_end` must lead on to `rv_s83a_intro`; add its three chapters to the story test then. Stage 84 follows from `rv_s83c_end`. Expect small merge conflicts with `main` in `tests/unit/holds.test.ts` and `tools/voice/make_voice.py`. New: `src/world/onair.ts` (the place `onair`) and the figure `reporter`. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 84, The nurse's weather board | doing | Claude, 2026-12-31 | On branch `claude/project-thread-8vsd0t` ([plan](design/stage-84-plan.md)). Being built there; connects after Stage 83 |
 
 ## Stages
@@ -188,6 +188,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 83 is built and tested on its branch and waits its turn after Stage 82.
 - 2026-12-31, Claude: claimed Stage 84.
 - 2026-12-31, Claude: claimed Stage 83.
 - 2026-12-31, Claude: Stage 82 is built and tested on its branch and waits its turn after Stage 81.
@@ -197,5 +198,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 78 is built and tested on its branch and waits its turn after Stage 77.
 - 2026-12-31, Claude: Stage 79 is built and tested on its branch and waits its turn after Stage 78.
 - 2026-12-31, Claude: claimed Stage 80.
-- 2026-12-31, Claude: Stage 80 is built and tested on its branch and waits its turn after Stage 79.
-- 2026-12-31, Claude, scheduled: Stage 43 is on `main` after Stage 42 (`l3s42c_end -> l3s43a_intro`), with 20 new words; every test passed there.
