@@ -32,6 +32,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 55, A village under a dot | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-55` ([plan](design/stage-55-plan.md)): its own 159 browser tests (1 failed at first; it passed after the fix, and the others were not all run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 54, whose `rv_s54c_end` must lead on to `rv_s55a_intro`; add its three chapters to the story test then. It also changes `src/play/panel.ts`: two loose characters of a line stay together. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 56, The bus with no last stop | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-56` ([plan](design/stage-56-plan.md)): its own 159 browser tests (5 failed at first; those 5 and the rest of the second chapter passed after the fix, the others were not run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 55, whose `rv_s55c_end` must lead on to `rv_s56a_intro`; add its three chapters to the story test then. It also changes `src/play/panel.ts` and the phone buttons in `index.html`: long lines and four sound buttons ran off a phone's screen, in Stages 36, 38, 42 and 47 too. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 57, Sixty seconds to the hour | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-57` ([plan](design/stage-57-plan.md)). Being built there; connects after Stage 56 |
+| Stage 58, The circular detour | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-58` ([plan](design/stage-58-plan.md)). Being built there; connects after Stage 57 |
 
 ## Stages
 
@@ -94,7 +95,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 55, A village under a dot | doing | - | See "Going on now" |
 | 56, The bus with no last stop | doing | - | See "Going on now" |
 | 57, Sixty seconds to the hour | doing | - | See "Going on now" |
-| 58, The circular detour | todo | - | [Plan](design/stage-58-plan.md) ready. Connect after Stage 57 |
+| 58, The circular detour | doing | - | See "Going on now" |
 | 59, The suitcase in the sky | todo | - | [Plan](design/stage-59-plan.md) ready. Connect after Stage 58 |
 | 60, Twenty keys and no guests | todo | - | [Plan](design/stage-60-plan.md) ready. Connect after Stage 59 |
 | 61, Return to nobody | todo | - | [Plan](design/stage-61-plan.md) ready. Connect after Stage 60 |
@@ -165,6 +166,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 58.
 - 2026-12-31, Claude: Stage 56 is built and tested on its branch and waits its turn after Stage 55.
 - 2026-12-31, Claude: stage migration 2.1: the two shared text helpers moved out of the Night School.
 - 2026-12-31, Claude: claimed Stage 57.
@@ -174,4 +176,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Codex published the [stage migration plan](docs/stage-migration-plan.md) and [index for Stages 1–33](docs/stages.md). Phase 0.1 is available to claim.
 - 2026-12-31, Claude, scheduled: Stage 33 is on `main` after Stage 32 (`l3s32c_end -> l3s33a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: claimed Stage 56.
-- 2026-12-31, Claude: Stage 54, the first with HSK 4 words, is built and tested on its branch and waits its turn after Stage 53.
