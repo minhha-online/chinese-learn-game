@@ -9,7 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 32, The crossing that never ends | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 00:25 UTC.** Built and tested on branch `claude/vigilant-davinci-04g64a` ([plan](design/stage-32-plan.md)): its own 157 browser tests, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 31, whose `l3s31c_end` must lead on to `l3s32a_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
+| Stage 32, The crossing that never ends | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 31 (`l3s31c_end -> l3s32a_intro`, [plan](design/stage-32-plan.md)): the build, the unit tests, its own browser tests, the end of Stage 31 and the story test pass. Waiting for **Test game** on `main`. Its last step is `l3s32c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 33, Room zero | doing | Claude, 2026-12-30 | Built and tested on branch `claude/loving-mayer-b1gbx8` ([plan](design/stage-33-plan.md)): its own 164 browser tests, the unit tests, the story test and the build pass there. Waiting its turn: connects after Stage 32, whose `l3s32c_end` must lead on to `l3s33a_intro`. The branch already holds Stages 27 and 29. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings (卡 and 层 are the least sure), a real phone |
 | Stage 34, A house in a suitcase | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-lndyxd` ([plan](design/stage-34-plan.md)): its own 159 browser tests, the unit tests, the story test and the build pass there. Waiting its turn: connects after Stage 33, whose `l3s33c_end` must lead on to `l3s34a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 35, Dinner for an empty chair | doing | Claude, 2026-12-30 | Built and tested on branch `claude/modest-bohr-a0150w` ([plan](design/stage-35-plan.md)): the build, the unit tests and its own 163 browser tests pass there. Waiting its turn: connects after Stage 34, whose last step must lead on to `l3s35a_intro`; add its three chapters to the story test then. It stands on Stage 29's branch, so the board lists clashes with Stages 27 and 29 until those are on `main`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
@@ -163,6 +163,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, scheduled: Stage 32 is connected after Stage 31 (`l3s31c_end -> l3s32a_intro`), with 20 new words.
 - 2026-12-31, Claude: claimed Stage 54.
 - 2026-12-30, Codex: [HSK 4 plans](design/land-4-plan.md) for Stages 54–103. Verified [997 word IDs](design/land-4-words.csv), 150 chapters and the handover format. Implementation is open for claims.
 - 2026-12-30, Claude, scheduled: Stage 31 is on `main` after Stage 30 (`l3s30c_end -> l3s31a_intro`), with 20 new words; every test passed there. The browser checks now keep one day, as one that played past midnight met the Morning Gate.
@@ -172,4 +173,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-30, Claude: Stage 27 is on `main` after Stage 26 (`gc_end -> ja_intro`); every test passed there.
 - 2026-12-30, Claude, scheduled: Stage 26 is on `main` after Stage 25 (`mc_end -> ga_intro`), with 20 new words; every test passed there. 过 is two words: a stage names the second one `过:hsk2_0047`.
 - 2026-12-30, Claude: Stage 53, the last planned stage, is built and tested on its branch, and waits to connect after Stage 52.
-- 2026-12-30, Claude, scheduled: Stage 25 is on `main` after Stage 24 (`qc_end -> ma_intro`), with 20 new words; every test passed there. In the checks, the state of An's watch is now `place.hands`, as `place.watch` belongs to Stage 24.
