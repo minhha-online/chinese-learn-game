@@ -54,6 +54,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 91, Three tables and one task | doing | Claude, 2026-12-31 | On branch `claude/project-thread-ziuzmb` ([plan](design/stage-91-plan.md)). Being built there; connects after Stage 90 |
 | Stage 92, A bowl for every bank | doing | Claude, 2026-12-31 | On branch `claude/project-thread-qcjerx` ([plan](design/stage-92-plan.md)). Being built there; connects after Stage 91 |
 | Stage 93, The day between two dates | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wv2zc9` ([plan](design/stage-93-plan.md)). Being built there; connects after Stage 92 |
+| Stage 94, The two ends of a letter | doing | Claude, 2026-12-31 | On branch `claude/project-thread-pughjx` ([plan](design/stage-94-plan.md)). Being built there; connects after Stage 93 |
 
 ## Stages
 
@@ -152,7 +153,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 91, Three tables and one task | doing | - | See "Going on now" |
 | 92, A bowl for every bank | doing | - | See "Going on now" |
 | 93, The day between two dates | doing | - | See "Going on now" |
-| 94, The two ends of a letter | todo | - | [Plan](design/stage-94-plan.md) ready. Connect after Stage 93 |
+| 94, The two ends of a letter | doing | - | See "Going on now" |
 | 95, The apology in the sorting tray | todo | - | [Plan](design/stage-95-plan.md) ready. Connect after Stage 94 |
 | 96, A jar of rain | todo | - | [Plan](design/stage-96-plan.md) ready. Connect after Stage 95 |
 | 97, If the line is quiet | todo | - | [Plan](design/stage-97-plan.md) ready. Connect after Stage 96 |
@@ -194,6 +195,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 94.
 - 2026-12-31, Codex: published the [account and personal learning path plan](docs/accounts-and-personal-paths.md). Start with A0. Implementation remains to do.
 - 2026-12-31, Claude: Stage 89, The survey of nobody, is built and tested on its branch and waits its turn after Stage 88.
 - 2026-12-31, Claude: claimed Stage 93.
@@ -203,4 +205,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 91.
 - 2026-12-31, Claude: claimed Stage 90.
 - 2026-12-31, Claude: Stage 86, A forest on the wire, is built and tested on its branch and waits its turn after Stage 85.
-- 2026-12-31, Claude, roadmap thread: the old tree gets a ribbon for each day of practice, on `main`, **Test game** passed. The word-review roadmap is done.
