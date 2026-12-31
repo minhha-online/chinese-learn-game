@@ -180,7 +180,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
 | Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1, 3.2 (`src/story/resume.ts`) and 3.3 (`src/play/meadow/`: timers, support and lifecycle; `picnic.ts` still passes the old names on). No stage folder has moved. **Test game** passed with 3.3. Now on 3.4, separate scene installation, one scene at a time |
-| Account and personal learning path plan | Codex, 2026-12-31 | doing | Documentation only. Preparing implementation tasks, save migration, sync and learning tests. |
+| Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
+| A0 · Protect existing browser saves | - | todo | [First assignment](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). Cover read and write failures, preserve old saves and show a bilingual warning. Next A1 and A2. |
 
 ## Waiting for the person
 
@@ -193,6 +194,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Codex: published the [account and personal learning path plan](docs/accounts-and-personal-paths.md). Start with A0. Implementation remains to do.
 - 2026-12-31, Claude: Stage 89, The survey of nobody, is built and tested on its branch and waits its turn after Stage 88.
 - 2026-12-31, Claude: claimed Stage 93.
 - 2026-12-31, Claude, scheduled: Stages 44 to 48 are on `main`; every test passed there.
@@ -202,4 +204,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 90.
 - 2026-12-31, Claude: Stage 86, A forest on the wire, is built and tested on its branch and waits its turn after Stage 85.
 - 2026-12-31, Claude, roadmap thread: the old tree gets a ribbon for each day of practice, on `main`, **Test game** passed. The word-review roadmap is done.
-- 2026-12-31, Claude: Stage 87, A river of labels, is built and tested on its branch and waits its turn after Stage 86.
