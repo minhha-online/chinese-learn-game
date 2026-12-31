@@ -9,7 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 31, North on the back | doing | Claude, scheduled, 2026-12-30 | Built and connected after Stage 30 (`l3s30c_end -> l3s31a_intro`, [plan](design/stage-31-plan.md)): the build, the unit tests, its own browser tests, the end of Stage 30 and the story test pass. Waiting for **Test game** on `main`. Its last step is `l3s31c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 32, The crossing that never ends | doing | Claude, 2026-12-30 | Built and tested on branch `claude/vigilant-davinci-04g64a` ([plan](design/stage-32-plan.md)): its own 157 browser tests, the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 31, whose `l3s31c_end` must lead on to `l3s32a_intro`. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | Stage 33, Room zero | doing | Claude, 2026-12-30 | Built and tested on branch `claude/loving-mayer-b1gbx8` ([plan](design/stage-33-plan.md)): its own 164 browser tests, the unit tests, the story test and the build pass there. Waiting its turn: connects after Stage 32, whose `l3s32c_end` must lead on to `l3s33a_intro`. The branch already holds Stages 27 and 29. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings (卡 and 层 are the least sure), a real phone |
 | Stage 34, A house in a suitcase | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-lndyxd` ([plan](design/stage-34-plan.md)): its own 159 browser tests, the unit tests, the story test and the build pass there. Waiting its turn: connects after Stage 33, whose `l3s33c_end` must lead on to `l3s34a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
@@ -68,7 +67,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 28, One more minute | on main | - | Not checked by a person: voice, Vietnamese and 18 Hán Việt readings, a real phone |
 | 29, The letter that came back | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
 | 30, Yesterday's train | on main | - | Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| 31, North on the back | doing | - | See "Going on now" |
+| 31, North on the back | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 32, The crossing that never ends | doing | - | See "Going on now" |
 | 33, Room zero | doing | - | See "Going on now" |
 | 34, A house in a suitcase | doing | - | See "Going on now" |
@@ -166,7 +165,7 @@ Newest first, at most 10 lines: date, who, what changed.
 
 - 2026-12-31, Claude: claimed Stage 54.
 - 2026-12-30, Codex: [HSK 4 plans](design/land-4-plan.md) for Stages 54–103. Verified [997 word IDs](design/land-4-words.csv), 150 chapters and the handover format. Implementation is open for claims.
-- 2026-12-30, Claude, scheduled: Stage 31 is connected after Stage 30 (`l3s30c_end -> l3s31a_intro`), with 20 new words.
+- 2026-12-30, Claude, scheduled: Stage 31 is on `main` after Stage 30 (`l3s30c_end -> l3s31a_intro`), with 20 new words; every test passed there. The browser checks now keep one day, as one that played past midnight met the Morning Gate.
 - 2026-12-30, Claude, scheduled: Stage 30 is on `main` after Stage 29 (`l3s29c_end -> l3s30a_intro`), with 20 new words; every test passed there. 得 as *děi* is named `得:hsk3_0087`, like every word written the same; the branch's own `ids` lists are gone.
 - 2026-12-30, Claude, scheduled: Stage 29, the first of Land 3 (HSK 3), is on `main` after Stage 28 (`zc_end -> l3s29a_intro`); every test passed there. 还, 只, 长, 得 and 地 now have a second reading in the book, so checks ask them in a sentence.
 - 2026-12-30, Claude, scheduled: Stage 28 is on `main` after Stage 27 (`jc_end -> za_intro`), the end of Land 2; every test passed there. Both words written 过 can be learned in its ticket book.
