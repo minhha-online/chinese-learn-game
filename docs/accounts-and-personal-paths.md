@@ -60,6 +60,8 @@ Keep Vite, TypeScript, Three.js and GitHub Pages. Use IndexedDB for restart-safe
 
 Proposed files under `src/storage/` include types, IndexedDB adapter, coordinator, legacy import and a fake transport. Keep stage code independent of accounts. Preserve the existing in-memory object identity or prove every consumer has been migrated.
 
+**Built, 2026-12-31** (`src/storage/`): `types.ts` (scopes and parsers), `queue.ts` (commit, send, acknowledge), `db.ts` and `idb.ts` (the device database), `coordinator.ts` (one writer per scope), `scope.ts` (sandboxes). A guest's progress stays in the browser's own store under `stolen-words`, written through `keeper.ts` as before: it is the one authority for a guest, and A4 imports it into an account. The device database holds accounts only. The game starts using it with sign-in (A3).
+
 ### Record contract
 
 ```ts
