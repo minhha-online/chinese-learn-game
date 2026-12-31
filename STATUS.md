@@ -61,6 +61,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 98, The extra copy | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wwoydk` ([plan](design/stage-98-plan.md)). Being built there; connects after Stage 97 |
 | Stage 99, The race with two finish lines | doing | Claude, 2026-12-31 | On branch `claude/project-thread-h3nqvd` ([plan](design/stage-99-plan.md)). Being built there; connects after Stage 98 |
 | Stage 100, A hundred voices | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kkj104` ([plan](design/stage-100-plan.md)). Being built there; connects after Stage 99 |
+| Stage 101, The echo in the wire | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kui7oc` ([plan](design/stage-101-plan.md)). Being built there; connects after Stage 100 |
 
 ## Stages
 
@@ -166,7 +167,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 98, The extra copy | doing | - | See "Going on now" |
 | 99, The race with two finish lines | doing | - | See "Going on now" |
 | 100, A hundred voices | doing | - | See "Going on now" |
-| 101, The echo in the wire | todo | - | [Plan](design/stage-101-plan.md) ready. Connect after Stage 100 |
+| 101, The echo in the wire | doing | - | See "Going on now" |
 | 102, Lanterns on the night shift | todo | - | [Plan](design/stage-102-plan.md) ready. Connect after Stage 101 |
 | 103, A letter addressed to you | todo | - | [Plan](design/stage-103-plan.md) ready. Connect after Stage 102 |
 
@@ -223,6 +224,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 101.
 - 2026-12-31, Claude: claimed Stage 100.
 - 2026-12-31, Claude: built Stage 96 on branch `claude/project-thread-x817zb`; it waits its turn.
 - 2026-12-31, Claude: claimed Stage 99.
@@ -232,4 +234,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 97.
 - 2026-12-31, Claude: Stage 93, The day between two dates, is built and tested on its branch and waits its turn after Stage 92.
 - 2026-12-31, Claude: Stage 91, Three tables and one task, is built and tested on its branch and waits its turn after Stage 90.
-- 2026-12-31, Codex: published the [parallel upgrades](docs/parallel-upgrades.md). U01–U12 can start separately. X01–X06 wait for their dependencies.
