@@ -166,4 +166,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['气温', '温度'], ['降温', '降'], ['下降', '降'], ['低于', '低'], ['寒冷', '冷']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['低温', '高温'], ['低于', '高于'], ['寒冷', '暖和'], ['云', '阳光'], ['吹', '凉']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the two teams (Stage 80)', () => {
+    for (const [a, b] of [['队', '球队'], ['打败', '赢'], ['参赛', '比赛'], ['奖', '奖金'], ['赢得', '获奖']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['打败', '输'], ['赢', '输'], ['队长', '教练'], ['排球', '乒乓球'], ['奖金', '鼓励']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

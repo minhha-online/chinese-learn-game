@@ -1,0 +1,1204 @@
+{
+ "rv_s80_ground": {
+  "zh": "早上很多人在操场跑步。",
+  "py": "Zǎoshang hěn duō rén zài cāochǎng pǎobù.",
+  "vi": "Buổi sáng nhiều người chạy bộ ở sân tập.",
+  "en": "Many people run on the sports ground in the morning.",
+  "words": [
+   "操场",
+   "早上",
+   "很",
+   "多",
+   "人",
+   "在",
+   "跑步"
+  ]
+ },
+ "rv_s80_ground_not": {
+  "zh": "你知道吗？早上很多人在操场跑步。",
+  "py": "Nǐ zhīdào ma? zǎoshang hěn duō rén zài cāochǎng pǎobù.",
+  "vi": "Bạn biết không? buổi sáng nhiều người chạy bộ ở sân tập.",
+  "en": "Do you know? many people run on the sports ground in the morning.",
+  "words": [
+   "操场",
+   "早上",
+   "很",
+   "多",
+   "人",
+   "在",
+   "跑步",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_volley": {
+  "zh": "她每天下午都去打排球。",
+  "py": "Tā měi tiān xiàwǔ dōu qù dǎ páiqiú.",
+  "vi": "Chiều nào cô ấy cũng đi chơi bóng chuyền.",
+  "en": "She goes to play volleyball every afternoon.",
+  "words": [
+   "排球",
+   "她",
+   "每",
+   "天",
+   "下午",
+   "都",
+   "去",
+   "打"
+  ]
+ },
+ "rv_s80_volley_not": {
+  "zh": "你知道吗？她每天下午都去打排球。",
+  "py": "Nǐ zhīdào ma? tā měi tiān xiàwǔ dōu qù dǎ páiqiú.",
+  "vi": "Bạn biết không? chiều nào cô ấy cũng đi chơi bóng chuyền.",
+  "en": "Do you know? she goes to play volleyball every afternoon.",
+  "words": [
+   "排球",
+   "她",
+   "每",
+   "天",
+   "下午",
+   "都",
+   "去",
+   "打",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_pong": {
+  "zh": "我哥哥打乒乓球打得很好。",
+  "py": "Wǒ gēge dǎ pīngpāngqiú dǎ de hěn hǎo.",
+  "vi": "Anh trai tôi chơi bóng bàn rất giỏi.",
+  "en": "My elder brother is very good at table tennis.",
+  "words": [
+   "乒乓球",
+   "我",
+   "哥哥",
+   "打",
+   "得",
+   "很",
+   "好"
+  ]
+ },
+ "rv_s80_pong_not": {
+  "zh": "你知道吗？我哥哥打乒乓球打得很好。",
+  "py": "Nǐ zhīdào ma? wǒ gēge dǎ pīngpāngqiú dǎ de hěn hǎo.",
+  "vi": "Bạn biết không? anh trai tôi chơi bóng bàn rất giỏi.",
+  "en": "Do you know? my elder brother is very good at table tennis.",
+  "words": [
+   "乒乓球",
+   "我",
+   "哥哥",
+   "打",
+   "得",
+   "很",
+   "好",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_queue": {
+  "zh": "请大家排好队，不要着急。",
+  "py": "Qǐng dàjiā pái hǎo duì, bú yào zháojí.",
+  "vi": "Mọi người xếp hàng ngay ngắn, đừng vội.",
+  "en": "Please line up, everybody, and don’t rush.",
+  "words": [
+   "队",
+   "请",
+   "大家",
+   "好",
+   "不要",
+   "着急"
+  ]
+ },
+ "rv_s80_queue_not": {
+  "zh": "听我说，请大家排好队，不要着急。",
+  "py": "Tīng wǒ shuō, qǐng dàjiā pái hǎo duì, bú yào zháojí.",
+  "vi": "Nghe này, mọi người xếp hàng ngay ngắn, đừng vội.",
+  "en": "Listen, please line up, everybody, and don’t rush.",
+  "words": [
+   "队",
+   "请",
+   "大家",
+   "好",
+   "不要",
+   "着急",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_members": {
+  "zh": "所有队员都在努力准备这场比赛。",
+  "py": "Suǒyǒu duìyuán dōu zài nǔlì zhǔnbèi zhè chǎng bǐsài.",
+  "vi": "Tất cả đội viên đang cố gắng chuẩn bị cho trận đấu này.",
+  "en": "All the players are working hard to get ready for this match.",
+  "words": [
+   "队员",
+   "所有",
+   "都",
+   "在",
+   "努力",
+   "准备",
+   "这",
+   "场",
+   "比赛"
+  ]
+ },
+ "rv_s80_members_not": {
+  "zh": "你知道吗？所有队员都在努力准备这场比赛。",
+  "py": "Nǐ zhīdào ma? suǒyǒu duìyuán dōu zài nǔlì zhǔnbèi zhè chǎng bǐsài.",
+  "vi": "Bạn biết không? tất cả đội viên đang cố gắng chuẩn bị cho trận đấu này.",
+  "en": "Do you know? all the players are working hard to get ready for this match.",
+  "words": [
+   "队员",
+   "所有",
+   "都",
+   "在",
+   "努力",
+   "准备",
+   "这",
+   "场",
+   "比赛",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_captain": {
+  "zh": "他是篮球队的队长。",
+  "py": "Tā shì lánqiúduì de duìzhǎng.",
+  "vi": "Anh ấy là đội trưởng đội bóng rổ.",
+  "en": "He is the captain of the basketball team.",
+  "words": [
+   "队长",
+   "他",
+   "是",
+   "篮球",
+   "的"
+  ]
+ },
+ "rv_s80_captain_not": {
+  "zh": "你知道吗？他是篮球队的队长。",
+  "py": "Nǐ zhīdào ma? tā shì lánqiúduì de duìzhǎng.",
+  "vi": "Bạn biết không? anh ấy là đội trưởng đội bóng rổ.",
+  "en": "Do you know? he is the captain of the basketball team.",
+  "words": [
+   "队长",
+   "他",
+   "是",
+   "篮球",
+   "的",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_coach": {
+  "zh": "我们的篮球教练非常严格。",
+  "py": "Wǒmen de lánqiú jiàoliàn fēicháng yángé.",
+  "vi": "Huấn luyện viên bóng rổ của chúng tôi rất nghiêm khắc.",
+  "en": "Our basketball coach is very strict.",
+  "words": [
+   "教练",
+   "我们",
+   "的",
+   "篮球",
+   "非常",
+   "严格"
+  ]
+ },
+ "rv_s80_coach_not": {
+  "zh": "你知道吗？我们的篮球教练非常严格。",
+  "py": "Nǐ zhīdào ma? wǒmen de lánqiú jiàoliàn fēicháng yángé.",
+  "vi": "Bạn biết không? huấn luyện viên bóng rổ của chúng tôi rất nghiêm khắc.",
+  "en": "Do you know? our basketball coach is very strict.",
+  "words": [
+   "教练",
+   "我们",
+   "的",
+   "篮球",
+   "非常",
+   "严格",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_club": {
+  "zh": "我们学校的球队赢了比赛。",
+  "py": "Wǒmen xuéxiào de qiúduì yíng le bǐsài.",
+  "vi": "Đội bóng trường chúng tôi đã thắng trận đấu.",
+  "en": "Our school team won the match.",
+  "words": [
+   "球队",
+   "我们",
+   "学校",
+   "的",
+   "赢",
+   "了",
+   "比赛"
+  ]
+ },
+ "rv_s80_club_not": {
+  "zh": "你知道吗？我们学校的球队赢了比赛。",
+  "py": "Nǐ zhīdào ma? wǒmen xuéxiào de qiúduì yíng le bǐsài.",
+  "vi": "Bạn biết không? đội bóng trường chúng tôi đã thắng trận đấu.",
+  "en": "Do you know? our school team won the match.",
+  "words": [
+   "球队",
+   "我们",
+   "学校",
+   "的",
+   "赢",
+   "了",
+   "比赛",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_fan": {
+  "zh": "他是一个非常热情的球迷。",
+  "py": "Tā shì yí ge fēicháng rèqíng de qiúmí.",
+  "vi": "Anh ấy là một người hâm mộ bóng đá rất nhiệt tình.",
+  "en": "He is a very keen sports fan.",
+  "words": [
+   "球迷",
+   "他",
+   "是",
+   "一",
+   "个",
+   "非常",
+   "热情",
+   "的"
+  ]
+ },
+ "rv_s80_fan_not": {
+  "zh": "你知道吗？他是一个非常热情的球迷。",
+  "py": "Nǐ zhīdào ma? tā shì yí ge fēicháng rèqíng de qiúmí.",
+  "vi": "Bạn biết không? anh ấy là một người hâm mộ bóng đá rất nhiệt tình.",
+  "en": "Do you know? he is a very keen sports fan.",
+  "words": [
+   "球迷",
+   "他",
+   "是",
+   "一",
+   "个",
+   "非常",
+   "热情",
+   "的",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_enter": {
+  "zh": "很多学生报名参赛了。",
+  "py": "Hěn duō xuésheng bàomíng cānsài le.",
+  "vi": "Nhiều học sinh đã đăng ký tham gia thi đấu.",
+  "en": "Many pupils have signed up to compete.",
+  "words": [
+   "参赛",
+   "很",
+   "多",
+   "学生",
+   "报名",
+   "了"
+  ]
+ },
+ "rv_s80_enter_not": {
+  "zh": "你知道吗？很多学生报名参赛了。",
+  "py": "Nǐ zhīdào ma? hěn duō xuésheng bàomíng cānsài le.",
+  "vi": "Bạn biết không? nhiều học sinh đã đăng ký tham gia thi đấu.",
+  "en": "Do you know? many pupils have signed up to compete.",
+  "words": [
+   "参赛",
+   "很",
+   "多",
+   "学生",
+   "报名",
+   "了",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_contest": {
+  "zh": "她参加了今年的中文演讲大赛。",
+  "py": "Tā cānjiā le jīnnián de Zhōngwén yǎnjiǎng dàsài.",
+  "vi": "Năm nay cô ấy tham gia giải thi hùng biện tiếng Trung.",
+  "en": "She took part in this year’s Chinese speaking contest.",
+  "words": [
+   "大赛",
+   "她",
+   "参加",
+   "了",
+   "今年",
+   "的",
+   "中文"
+  ]
+ },
+ "rv_s80_contest_not": {
+  "zh": "你知道吗？她参加了今年的中文演讲大赛。",
+  "py": "Nǐ zhīdào ma? tā cānjiā le jīnnián de Zhōngwén yǎnjiǎng dàsài.",
+  "vi": "Bạn biết không? năm nay cô ấy tham gia giải thi hùng biện tiếng Trung.",
+  "en": "Do you know? she took part in this year’s Chinese speaking contest.",
+  "words": [
+   "大赛",
+   "她",
+   "参加",
+   "了",
+   "今年",
+   "的",
+   "中文",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_compete": {
+  "zh": "现在的市场竞争越来越激烈。",
+  "py": "Xiànzài de shìchǎng jìngzhēng yuè lái yuè jīliè.",
+  "vi": "Cạnh tranh trên thị trường bây giờ ngày càng gay gắt.",
+  "en": "Competition in the market is getting fiercer and fiercer.",
+  "words": [
+   "竞争",
+   "现在",
+   "的",
+   "市场",
+   "越",
+   "来"
+  ]
+ },
+ "rv_s80_compete_not": {
+  "zh": "你知道吗？现在的市场竞争越来越激烈。",
+  "py": "Nǐ zhīdào ma? xiànzài de shìchǎng jìngzhēng yuè lái yuè jīliè.",
+  "vi": "Bạn biết không? cạnh tranh trên thị trường bây giờ ngày càng gay gắt.",
+  "en": "Do you know? competition in the market is getting fiercer and fiercer.",
+  "words": [
+   "竞争",
+   "现在",
+   "的",
+   "市场",
+   "越",
+   "来",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_beat": {
+  "zh": "我们的球队打败了对手。",
+  "py": "Wǒmen de qiúduì dǎbài le duìshǒu.",
+  "vi": "Đội bóng của chúng tôi đã đánh bại đối thủ.",
+  "en": "Our team beat its opponents.",
+  "words": [
+   "打败",
+   "我们",
+   "的",
+   "球队",
+   "了"
+  ]
+ },
+ "rv_s80_beat_not": {
+  "zh": "你知道吗？我们的球队打败了对手。",
+  "py": "Nǐ zhīdào ma? wǒmen de qiúduì dǎbài le duìshǒu.",
+  "vi": "Bạn biết không? đội bóng của chúng tôi đã đánh bại đối thủ.",
+  "en": "Do you know? our team beat its opponents.",
+  "words": [
+   "打败",
+   "我们",
+   "的",
+   "球队",
+   "了",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_lost": {
+  "zh": "虽然我们输了比赛，但大家都很开心。",
+  "py": "Suīrán wǒmen shū le bǐsài, dàn dàjiā dōu hěn kāixīn.",
+  "vi": "Tuy chúng tôi thua trận, nhưng ai cũng rất vui.",
+  "en": "Although we lost the match, everybody was happy.",
+  "words": [
+   "输",
+   "虽然",
+   "我们",
+   "了",
+   "比赛",
+   "但",
+   "大家",
+   "都",
+   "很",
+   "开心"
+  ]
+ },
+ "rv_s80_lost_not": {
+  "zh": "你知道吗？虽然我们输了比赛，但大家都很开心。",
+  "py": "Nǐ zhīdào ma? suīrán wǒmen shū le bǐsài, dàn dàjiā dōu hěn kāixīn.",
+  "vi": "Bạn biết không? tuy chúng tôi thua trận, nhưng ai cũng rất vui.",
+  "en": "Do you know? although we lost the match, everybody was happy.",
+  "words": [
+   "输",
+   "虽然",
+   "我们",
+   "了",
+   "比赛",
+   "但",
+   "大家",
+   "都",
+   "很",
+   "开心",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_won": {
+  "zh": "我们班在昨天的足球比赛中赢了。",
+  "py": "Wǒmen bān zài zuótiān de zúqiú bǐsài zhōng yíng le.",
+  "vi": "Lớp chúng tôi đã thắng trận bóng đá hôm qua.",
+  "en": "Our class won yesterday’s football match.",
+  "words": [
+   "赢",
+   "我们",
+   "班",
+   "在",
+   "昨天",
+   "的",
+   "足球",
+   "比赛",
+   "中",
+   "了"
+  ]
+ },
+ "rv_s80_won_not": {
+  "zh": "你知道吗？我们班在昨天的足球比赛中赢了。",
+  "py": "Nǐ zhīdào ma? wǒmen bān zài zuótiān de zúqiú bǐsài zhōng yíng le.",
+  "vi": "Bạn biết không? lớp chúng tôi đã thắng trận bóng đá hôm qua.",
+  "en": "Do you know? our class won yesterday’s football match.",
+  "words": [
+   "赢",
+   "我们",
+   "班",
+   "在",
+   "昨天",
+   "的",
+   "足球",
+   "比赛",
+   "中",
+   "了",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_respect": {
+  "zh": "他的真诚和努力赢得了大家的尊重。",
+  "py": "Tā de zhēnchéng hé nǔlì yíngdé le dàjiā de zūnzhòng.",
+  "vi": "Sự chân thành và cố gắng của anh ấy đã giành được sự tôn trọng của mọi người.",
+  "en": "His sincerity and hard work earned everybody’s respect.",
+  "words": [
+   "赢得",
+   "他",
+   "的",
+   "和",
+   "努力",
+   "了",
+   "大家",
+   "尊重"
+  ]
+ },
+ "rv_s80_respect_not": {
+  "zh": "你知道吗？他的真诚和努力赢得了大家的尊重。",
+  "py": "Nǐ zhīdào ma? tā de zhēnchéng hé nǔlì yíngdé le dàjiā de zūnzhòng.",
+  "vi": "Bạn biết không? sự chân thành và cố gắng của anh ấy đã giành được sự tôn trọng của mọi người.",
+  "en": "Do you know? his sincerity and hard work earned everybody’s respect.",
+  "words": [
+   "赢得",
+   "他",
+   "的",
+   "和",
+   "努力",
+   "了",
+   "大家",
+   "尊重",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_prizes": {
+  "zh": "她今年在学校领了不少奖。",
+  "py": "Tā jīnnián zài xuéxiào lǐng le bù shǎo jiǎng.",
+  "vi": "Năm nay cô ấy nhận được không ít giải thưởng ở trường.",
+  "en": "She received quite a few awards at school this year.",
+  "words": [
+   "奖",
+   "她",
+   "今年",
+   "在",
+   "学校",
+   "了",
+   "不",
+   "少"
+  ]
+ },
+ "rv_s80_prizes_not": {
+  "zh": "你知道吗？她今年在学校领了不少奖。",
+  "py": "Nǐ zhīdào ma? tā jīnnián zài xuéxiào lǐng le bù shǎo jiǎng.",
+  "vi": "Bạn biết không? năm nay cô ấy nhận được không ít giải thưởng ở trường.",
+  "en": "Do you know? she received quite a few awards at school this year.",
+  "words": [
+   "奖",
+   "她",
+   "今年",
+   "在",
+   "学校",
+   "了",
+   "不",
+   "少",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_award": {
+  "zh": "他的照片在比赛中获奖了。",
+  "py": "Tā de zhàopiàn zài bǐsài zhōng huòjiǎng le.",
+  "vi": "Bức ảnh của anh ấy đã đoạt giải trong cuộc thi.",
+  "en": "His photograph won a prize in the competition.",
+  "words": [
+   "获奖",
+   "他",
+   "的",
+   "照片",
+   "在",
+   "比赛",
+   "中",
+   "了"
+  ]
+ },
+ "rv_s80_award_not": {
+  "zh": "你知道吗？他的照片在比赛中获奖了。",
+  "py": "Nǐ zhīdào ma? tā de zhàopiàn zài bǐsài zhōng huòjiǎng le.",
+  "vi": "Bạn biết không? bức ảnh của anh ấy đã đoạt giải trong cuộc thi.",
+  "en": "Do you know? his photograph won a prize in the competition.",
+  "words": [
+   "获奖",
+   "他",
+   "的",
+   "照片",
+   "在",
+   "比赛",
+   "中",
+   "了",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_bonus": {
+  "zh": "他用年终奖金买了新手机。",
+  "py": "Tā yòng niánzhōng jiǎngjīn mǎi le xīn shǒujī.",
+  "vi": "Anh ấy dùng tiền thưởng cuối năm mua điện thoại mới.",
+  "en": "He bought a new phone with his year-end bonus.",
+  "words": [
+   "奖金",
+   "他",
+   "用",
+   "年",
+   "买",
+   "了",
+   "新",
+   "手机"
+  ]
+ },
+ "rv_s80_bonus_not": {
+  "zh": "你知道吗？他用年终奖金买了新手机。",
+  "py": "Nǐ zhīdào ma? tā yòng niánzhōng jiǎngjīn mǎi le xīn shǒujī.",
+  "vi": "Bạn biết không? anh ấy dùng tiền thưởng cuối năm mua điện thoại mới.",
+  "en": "Do you know? he bought a new phone with his year-end bonus.",
+  "words": [
+   "奖金",
+   "他",
+   "用",
+   "年",
+   "买",
+   "了",
+   "新",
+   "手机",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_cheer": {
+  "zh": "老师经常鼓励我们多开口说中文。",
+  "py": "Lǎoshī jīngcháng gǔlì wǒmen duō kāikǒu shuō Zhōngwén.",
+  "vi": "Thầy giáo thường động viên chúng tôi mở miệng nói tiếng Trung nhiều hơn.",
+  "en": "Our teacher often encourages us to speak more Chinese.",
+  "words": [
+   "鼓励",
+   "老师",
+   "经常",
+   "我们",
+   "多",
+   "说",
+   "中文"
+  ]
+ },
+ "rv_s80_cheer_not": {
+  "zh": "你知道吗？老师经常鼓励我们多开口说中文。",
+  "py": "Nǐ zhīdào ma? lǎoshī jīngcháng gǔlì wǒmen duō kāikǒu shuō Zhōngwén.",
+  "vi": "Bạn biết không? thầy giáo thường động viên chúng tôi mở miệng nói tiếng Trung nhiều hơn.",
+  "en": "Do you know? our teacher often encourages us to speak more Chinese.",
+  "words": [
+   "鼓励",
+   "老师",
+   "经常",
+   "我们",
+   "多",
+   "说",
+   "中文",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s80_to_volley": {
+  "zh": "打排球的队员，请到这儿来。",
+  "py": "Dǎ páiqiú de duìyuán, qǐng dào zhèr lái.",
+  "vi": "Các đội viên bóng chuyền, mời lại đây.",
+  "en": "Volleyball players, please come over here.",
+  "words": [
+   "排球",
+   "打",
+   "的",
+   "队员",
+   "请",
+   "到",
+   "这儿",
+   "来"
+  ]
+ },
+ "rv_s80_to_volley_not": {
+  "zh": "听我说，打排球的队员，请到这儿来。",
+  "py": "Tīng wǒ shuō, dǎ páiqiú de duìyuán, qǐng dào zhèr lái.",
+  "vi": "Nghe này, các đội viên bóng chuyền, mời lại đây.",
+  "en": "Listen, volleyball players, please come over here.",
+  "words": [
+   "排球",
+   "打",
+   "的",
+   "队员",
+   "请",
+   "到",
+   "这儿",
+   "来",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_to_pong": {
+  "zh": "打乒乓球的队员，请到那儿去。",
+  "py": "Dǎ pīngpāngqiú de duìyuán, qǐng dào nàr qù.",
+  "vi": "Các đội viên bóng bàn, mời qua bên kia.",
+  "en": "Table tennis players, please go over there.",
+  "words": [
+   "乒乓球",
+   "打",
+   "的",
+   "队员",
+   "请",
+   "到",
+   "那儿",
+   "去"
+  ]
+ },
+ "rv_s80_to_pong_not": {
+  "zh": "听我说，打乒乓球的队员，请到那儿去。",
+  "py": "Tīng wǒ shuō, dǎ pīngpāngqiú de duìyuán, qǐng dào nàr qù.",
+  "vi": "Nghe này, các đội viên bóng bàn, mời qua bên kia.",
+  "en": "Listen, table tennis players, please go over there.",
+  "words": [
+   "乒乓球",
+   "打",
+   "的",
+   "队员",
+   "请",
+   "到",
+   "那儿",
+   "去",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_to_ground": {
+  "zh": "请大家到操场去跑步。",
+  "py": "Qǐng dàjiā dào cāochǎng qù pǎobù.",
+  "vi": "Mời mọi người ra sân tập chạy bộ.",
+  "en": "Everybody, please go to the sports ground to run.",
+  "words": [
+   "操场",
+   "请",
+   "大家",
+   "到",
+   "去",
+   "跑步"
+  ]
+ },
+ "rv_s80_to_ground_not": {
+  "zh": "听我说，请大家到操场去跑步。",
+  "py": "Tīng wǒ shuō, qǐng dàjiā dào cāochǎng qù pǎobù.",
+  "vi": "Nghe này, mời mọi người ra sân tập chạy bộ.",
+  "en": "Listen, everybody, please go to the sports ground to run.",
+  "words": [
+   "操场",
+   "请",
+   "大家",
+   "到",
+   "去",
+   "跑步",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_to_coach": {
+  "zh": "请教练到这儿坐。",
+  "py": "Qǐng jiàoliàn dào zhèr zuò.",
+  "vi": "Mời huấn luyện viên lại đây ngồi.",
+  "en": "Coach, please come and sit here.",
+  "words": [
+   "教练",
+   "请",
+   "到",
+   "这儿",
+   "坐"
+  ]
+ },
+ "rv_s80_to_coach_not": {
+  "zh": "听我说，请教练到这儿坐。",
+  "py": "Tīng wǒ shuō, qǐng jiàoliàn dào zhèr zuò.",
+  "vi": "Nghe này, mời huấn luyện viên lại đây ngồi.",
+  "en": "Listen, coach, please come and sit here.",
+  "words": [
+   "教练",
+   "请",
+   "到",
+   "这儿",
+   "坐",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_to_north": {
+  "zh": "今天赢的是北队，请把北边的灯打开。",
+  "py": "Jīntiān yíng de shì Běiduì, qǐng bǎ běibian de dēng dǎkāi.",
+  "vi": "Hôm nay đội Bắc thắng, hãy bật đèn phía bắc.",
+  "en": "The North team won today. Please light the lamp on the north side.",
+  "words": [
+   "赢",
+   "今天",
+   "的",
+   "是",
+   "北",
+   "队",
+   "请",
+   "把",
+   "边",
+   "灯",
+   "打开"
+  ]
+ },
+ "rv_s80_to_north_not": {
+  "zh": "听我说，今天赢的是北队，请把北边的灯打开。",
+  "py": "Tīng wǒ shuō, jīntiān yíng de shì Běiduì, qǐng bǎ běibian de dēng dǎkāi.",
+  "vi": "Nghe này, hôm nay đội Bắc thắng, hãy bật đèn phía bắc.",
+  "en": "Listen, the North team won today. Please light the lamp on the north side.",
+  "words": [
+   "赢",
+   "今天",
+   "的",
+   "是",
+   "北",
+   "队",
+   "请",
+   "把",
+   "边",
+   "灯",
+   "打开",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_to_trainer": {
+  "zh": "这个奖是给北队教练的。",
+  "py": "Zhège jiǎng shì gěi Běiduì jiàoliàn de.",
+  "vi": "Giải thưởng này là dành cho huấn luyện viên đội Bắc.",
+  "en": "This prize is for the North team’s coach.",
+  "words": [
+   "奖",
+   "这个",
+   "是",
+   "给",
+   "北",
+   "队",
+   "教练",
+   "的"
+  ]
+ },
+ "rv_s80_to_trainer_not": {
+  "zh": "听我说，这个奖是给北队教练的。",
+  "py": "Tīng wǒ shuō, zhège jiǎng shì gěi Běiduì jiàoliàn de.",
+  "vi": "Nghe này, giải thưởng này là dành cho huấn luyện viên đội Bắc.",
+  "en": "Listen, this prize is for the North team’s coach.",
+  "words": [
+   "奖",
+   "这个",
+   "是",
+   "给",
+   "北",
+   "队",
+   "教练",
+   "的",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_to_bench": {
+  "zh": "请大家鼓励一下南队的队员。",
+  "py": "Qǐng dàjiā gǔlì yíxià Nánduì de duìyuán.",
+  "vi": "Mời mọi người động viên các đội viên đội Nam.",
+  "en": "Please cheer up the players of the South team.",
+  "words": [
+   "鼓励",
+   "请",
+   "大家",
+   "一下",
+   "南",
+   "队",
+   "的",
+   "队员"
+  ]
+ },
+ "rv_s80_to_bench_not": {
+  "zh": "听我说，请大家鼓励一下南队的队员。",
+  "py": "Tīng wǒ shuō, qǐng dàjiā gǔlì yíxià Nánduì de duìyuán.",
+  "vi": "Nghe này, mời mọi người động viên các đội viên đội Nam.",
+  "en": "Listen, please cheer up the players of the South team.",
+  "words": [
+   "鼓励",
+   "请",
+   "大家",
+   "一下",
+   "南",
+   "队",
+   "的",
+   "队员",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_to_south": {
+  "zh": "南队获奖了，请把南边的灯打开。",
+  "py": "Nánduì huòjiǎng le, qǐng bǎ nánbian de dēng dǎkāi.",
+  "vi": "Đội Nam đoạt giải rồi, hãy bật đèn phía nam.",
+  "en": "The South team has won a prize. Please light the lamp on the south side.",
+  "words": [
+   "获奖",
+   "南",
+   "队",
+   "了",
+   "请",
+   "把",
+   "边",
+   "的",
+   "灯",
+   "打开"
+  ]
+ },
+ "rv_s80_to_south_not": {
+  "zh": "听我说，南队获奖了，请把南边的灯打开。",
+  "py": "Tīng wǒ shuō, nánduì huòjiǎng le, qǐng bǎ nánbian de dēng dǎkāi.",
+  "vi": "Nghe này, đội Nam đoạt giải rồi, hãy bật đèn phía nam.",
+  "en": "Listen, the South team has won a prize. Please light the lamp on the south side.",
+  "words": [
+   "获奖",
+   "南",
+   "队",
+   "了",
+   "请",
+   "把",
+   "边",
+   "的",
+   "灯",
+   "打开",
+   "听",
+   "我",
+   "说"
+  ]
+ },
+ "rv_s80_announce": {
+  "zh": "请队员到操场！",
+  "py": "Qǐng duìyuán dào cāochǎng!",
+  "vi": "Mời các đội viên ra sân tập!",
+  "en": "Players to the sports ground, please!",
+  "words": [
+   "请",
+   "队员",
+   "到",
+   "操场"
+  ]
+ },
+ "rv_s80_badges": {
+  "zh": "她是队长，他是队员。",
+  "py": "Tā shì duìzhǎng, tā shì duìyuán.",
+  "vi": "Cô ấy là đội trưởng, anh ấy là đội viên.",
+  "en": "She is the captain, and he is a team member.",
+  "words": [
+   "她",
+   "是",
+   "队长",
+   "他",
+   "队员"
+  ]
+ },
+ "rv_s80_who": {
+  "zh": "谁打败了谁？",
+  "py": "Shéi dǎbài le shéi?",
+  "vi": "Ai đã đánh bại ai?",
+  "en": "Who beat whom?",
+  "words": [
+   "谁",
+   "打败",
+   "了"
+  ]
+ },
+ "rv_s80_north_beat": {
+  "zh": "北队打败了南队。",
+  "py": "Běiduì dǎbài le Nánduì.",
+  "vi": "Đội Bắc đã đánh bại đội Nam.",
+  "en": "The North team beat the South team.",
+  "words": [
+   "打败",
+   "北",
+   "队",
+   "了",
+   "南"
+  ]
+ },
+ "rv_s80_south_lost": {
+  "zh": "南队输给了北队。",
+  "py": "Nánduì shū gěi le Běiduì.",
+  "vi": "Đội Nam đã thua đội Bắc.",
+  "en": "The South team lost to the North team.",
+  "words": [
+   "输",
+   "南",
+   "队",
+   "给",
+   "了",
+   "北"
+  ]
+ },
+ "rv_s80_south_beat": {
+  "zh": "南队打败了北队。",
+  "py": "Nánduì dǎbài le Běiduì.",
+  "vi": "Đội Nam đã đánh bại đội Bắc.",
+  "en": "The South team beat the North team.",
+  "words": [
+   "打败",
+   "南",
+   "队",
+   "了",
+   "北"
+  ]
+ },
+ "rv_s80_cheer_up": {
+  "zh": "输了没关系，你们打得很好！",
+  "py": "Shū le méi guānxi, nǐmen dǎ de hěn hǎo!",
+  "vi": "Thua cũng không sao, các em chơi rất hay!",
+  "en": "Losing is all right. You played very well!",
+  "words": [
+   "输",
+   "了",
+   "没关系",
+   "你们",
+   "打",
+   "得",
+   "很",
+   "好"
+  ]
+ },
+ "rv_s80_both": {
+  "zh": "南队输了比赛，却赢得了大家的尊重。",
+  "py": "Nánduì shū le bǐsài, què yíngdé le dàjiā de zūnzhòng.",
+  "vi": "Đội Nam thua trận, nhưng lại được mọi người tôn trọng.",
+  "en": "The South team lost the match, and yet earned everybody’s respect.",
+  "words": [
+   "输",
+   "南",
+   "队",
+   "了",
+   "比赛",
+   "却",
+   "赢得",
+   "大家",
+   "的",
+   "尊重"
+  ]
+ },
+ "rv_s80_cue": {
+  "zh": "请大家准备，节目马上开始。",
+  "py": "Qǐng dàjiā zhǔnbèi, jiémù mǎshàng kāishǐ.",
+  "vi": "Mọi người chuẩn bị, tiết mục sắp bắt đầu ngay.",
+  "en": "Get ready, everybody. The show is about to begin.",
+  "words": [
+   "请",
+   "大家",
+   "准备",
+   "节目",
+   "马上",
+   "开始"
+  ]
+ },
+ "rv_s80_ask_play": {
+  "zh": "我想打排球。",
+  "py": "Wǒ xiǎng dǎ páiqiú.",
+  "vi": "Tôi muốn chơi bóng chuyền.",
+  "en": "I want to play volleyball.",
+  "words": [
+   "排球",
+   "我",
+   "想",
+   "打"
+  ]
+ },
+ "rv_s80_ask_queue": {
+  "zh": "请大家到操场排好队。",
+  "py": "Qǐng dàjiā dào cāochǎng pái hǎo duì.",
+  "vi": "Mời mọi người ra sân tập xếp hàng ngay ngắn.",
+  "en": "Everybody, please line up on the sports ground.",
+  "words": [
+   "操场",
+   "请",
+   "大家",
+   "到",
+   "好",
+   "队"
+  ]
+ },
+ "rv_s80_ask_captain": {
+  "zh": "她是我们的队长。",
+  "py": "Tā shì wǒmen de duìzhǎng.",
+  "vi": "Cô ấy là đội trưởng của chúng tôi.",
+  "en": "She is our captain.",
+  "words": [
+   "队长",
+   "她",
+   "是",
+   "我们",
+   "的"
+  ]
+ },
+ "rv_s80_ask_beat": {
+  "zh": "我们队打败了他们队。",
+  "py": "Wǒmen duì dǎbài le tāmen duì.",
+  "vi": "Đội chúng tôi đã đánh bại đội họ.",
+  "en": "Our team beat their team.",
+  "words": [
+   "打败",
+   "我们",
+   "队",
+   "了",
+   "他们"
+  ]
+ },
+ "rv_s80_ask_lost": {
+  "zh": "虽然我们输了，但很开心。",
+  "py": "Suīrán wǒmen shū le, dàn hěn kāixīn.",
+  "vi": "Tuy chúng tôi thua, nhưng rất vui.",
+  "en": "Although we lost, we are happy.",
+  "words": [
+   "输",
+   "虽然",
+   "我们",
+   "了",
+   "但",
+   "很",
+   "开心"
+  ]
+ },
+ "rv_s80_ask_enter": {
+  "zh": "很多学生报名参赛了。",
+  "py": "Hěn duō xuésheng bàomíng cānsài le.",
+  "vi": "Nhiều học sinh đã đăng ký tham gia thi đấu.",
+  "en": "Many pupils have signed up to compete.",
+  "words": [
+   "参赛",
+   "很",
+   "多",
+   "学生",
+   "报名",
+   "了"
+  ]
+ },
+ "rv_s80_ask_won": {
+  "zh": "我们班在比赛中赢了。",
+  "py": "Wǒmen bān zài bǐsài zhōng yíng le.",
+  "vi": "Lớp chúng tôi đã thắng trong trận đấu.",
+  "en": "Our class won the match.",
+  "words": [
+   "赢",
+   "我们",
+   "班",
+   "在",
+   "比赛",
+   "中",
+   "了"
+  ]
+ },
+ "rv_s80_ask_award": {
+  "zh": "他的照片在比赛中获奖了。",
+  "py": "Tā de zhàopiàn zài bǐsài zhōng huòjiǎng le.",
+  "vi": "Bức ảnh của anh ấy đã đoạt giải trong cuộc thi.",
+  "en": "His photograph won a prize in the competition.",
+  "words": [
+   "获奖",
+   "他",
+   "的",
+   "照片",
+   "在",
+   "比赛",
+   "中",
+   "了"
+  ]
+ },
+ "rv_s80_ask_cheer": {
+  "zh": "老师鼓励我们多说中文。",
+  "py": "Lǎoshī gǔlì wǒmen duō shuō Zhōngwén.",
+  "vi": "Thầy giáo động viên chúng tôi nói tiếng Trung nhiều hơn.",
+  "en": "Our teacher encourages us to speak more Chinese.",
+  "words": [
+   "鼓励",
+   "老师",
+   "我们",
+   "多",
+   "说",
+   "中文"
+  ]
+ }
+}

@@ -126,6 +126,8 @@ class Speaker:
             return self.read(text).replace("ㄐ要1ㄒ月2", "ㄐ要4ㄒ月2").replace("ㄐ要4/ㄏㄢ4ㄩ3", "ㄐ要1/ㄏㄢ4ㄩ3")
         if text.rstrip("。") == "教":
             return "ㄐ要1"
+        if "赢得" in text:  # to earn, yíngdé: the tool makes the 得 light, as behind a verb
+            return self.read(text).replace("应2ㄉㄜ5", "应2ㄉㄜ2")
         if "目的地" in text:  # 地 is a place here, dì, not the light de
             return self.read(text).replace("ㄇㄨ4ㄉㄧ4ㄉㄧ5", "ㄇㄨ4ㄉㄧ4ㄉㄧ4")
         if "没收到" in text or "得拿去" in text:  # not got, méi, and not 没收 mò shōu, to seize; and must, děi
