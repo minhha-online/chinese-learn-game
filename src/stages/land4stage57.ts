@@ -594,7 +594,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Xe dừng ở ngã tư. Biển này chỉ sang biển kia, biển kia chỉ ngược lại!', 'The bus stops at a junction. This sign points to that one, and that one points back!'),
   })), .55),
   rv_s57c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(TIME_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s58a_intro', watch: () => ROOM, card: () => wonCard(TIME_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s57a_intro') }],
     enter: () => { show('vnmended', -2.8, -3.9, .92); an(-.4, -2.7, { r: .2, mood: 'cheer' }); maker(1.6, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...TIME_C); sfx.win(); later(.6, () => say(lineOf('rv_s57_where'))); },
     say: V('Đồng hồ đúng, xe đúng giờ. Chỉ có mấy tấm biển ở ngã tư là cãi nhau! Hôm khác mình xem thử nhé!', 'The clock is right, and the bus is on time. Only the signs at the junction can’t agree! Let’s find out another day!'),

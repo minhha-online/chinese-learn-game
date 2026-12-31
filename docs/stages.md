@@ -67,6 +67,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 55 | [A village under a dot](../design/stage-55-plan.md) | [land4stage55](../src/stages/land4stage55.ts) | [atlas](../src/world/atlas.ts) | [atlas](../data/stages/atlas_lines.json) | [land4stage55](../tests/integration/land4stage55.spec.ts) | rv_s55a, rv_s55b, rv_s55c |
 | 56 | [The bus with no last stop](../design/stage-56-plan.md) | [land4stage56](../src/stages/land4stage56.ts) | [lastbus](../src/world/lastbus.ts) | [lastbus](../data/stages/lastbus_lines.json) | [land4stage56](../tests/integration/land4stage56.spec.ts) | rv_s56a, rv_s56b, rv_s56c |
 | 57 | [Sixty seconds to the hour](../design/stage-57-plan.md) | [land4stage57](../src/stages/land4stage57.ts) | [ticking](../src/world/ticking.ts) | [ticking](../data/stages/ticking_lines.json) | [land4stage57](../tests/integration/land4stage57.spec.ts) | rv_s57a, rv_s57b, rv_s57c |
+| 58 | [The circular detour](../design/stage-58-plan.md) | [land4stage58](../src/stages/land4stage58.ts) | [junction](../src/world/junction.ts) | [junction](../data/stages/junction_lines.json) | [land4stage58](../tests/integration/land4stage58.spec.ts) | rv_s58a, rv_s58b, rv_s58c |
 <!-- /stages -->
 
 ## What to open next

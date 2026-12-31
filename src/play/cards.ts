@@ -1140,6 +1140,35 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 49, The quiet bank.
   // Stage 51, The line under the picture.
   // Stage 53, One second after.
+  // Stage 58, The circular detour (HSK 4).
+  道路: W('<path d="M38 8L10 92M62 8L90 92M50 14V26M50 38V52M50 66V84"/>', '道 con đường + 路 lối đi: mọi con đường dưới chân bạn, ĐƯỜNG SÁ.', '道 a way + 路 a road: every way under your feet, ROADS.'),
+  公路: W('<path d="M34 40L8 92M66 40L92 92M50 44V54M50 64V76M8 40H92M20 40V22M80 40V22"/><circle cx="20" cy="16" r="9"/><circle cx="80" cy="16" r="9"/>', '公 của chung + 路 đường: con đường lớn cho mọi người, ĐƯỜNG QUỐC LỘ.', '公 public + 路 road: a big road for everybody, a HIGHWAY.'),
+  高速: W('<path d="M30 74V54L42 38H70L84 54H92V74H30M42 54H76M4 42H24M10 56H22M4 70H20"/><circle cx="46" cy="76" r="8"/><circle cx="78" cy="76" r="8"/>', '高 cao + 速 nhanh: chạy vun vút, CAO TỐC.', '高 high + 速 speed: it shoots along, HIGH SPEED, as on an expressway.'),
+  交通: W('<path d="M8 38H38V8M62 8V38H92M92 62H62V92M38 92V62H8M50 14V34M50 66V86M14 50H34M66 50H86"/>', '交 giao nhau + 通 thông suốt: xe đi qua ngã tư, GIAO THÔNG.', '交 to cross + 通 to get through: all that moves where roads meet, TRAFFIC.'),
+  堵车: W('<path d="M6 40Q6 28 16 28Q26 28 26 40V56H6ZM38 40Q38 28 48 28Q58 28 58 40V56H38ZM70 40Q70 28 80 28Q90 28 90 40V56H70ZM6 74H92M20 12L14 4M48 14V4M76 12L82 4"/>', '堵 bít lại + 车 xe: xe nối đuôi đứng im, TẮC ĐƯỜNG.', '堵 to block + 车 car: cars nose to tail, and none moves, a TRAFFIC JAM.'),
+  十字路口: W('<path d="M36 6V36H6M64 6V36H94M94 64H64V94M6 64H36V94M50 8V24M50 76V92M8 50H24M76 50H92"/>', '十字 chữ thập + 路口 đầu đường: hai con đường cắt nhau như chữ 十, NGÃ TƯ.', '十字 the shape of 十 + 路口 a crossing: two roads that cross, a CROSSROADS.'),
+  交警: W('<path d="M28 30H72L66 16Q50 6 34 16ZM22 36H78M50 14V22M36 44Q36 62 50 62Q64 62 64 44M50 62V94M50 72L90 58M50 72L26 90M90 48V68"/>', '交 giao thông + 警 cảnh sát: người giơ tay chỉ đường, CẢNH SÁT GIAO THÔNG.', '交 traffic + 警 police: the one who waves you on, a TRAFFIC OFFICER.'),
+  电动车: W('<path d="M22 74H52Q54 52 74 52L66 20H52M66 24L78 18M74 52Q86 56 86 68M24 58H48M20 40L30 28L28 38H38L26 52"/><circle cx="20" cy="80" r="10"/><circle cx="84" cy="80" r="10"/>', '电 điện + 动 chạy + 车 xe: xe chạy bằng điện, XE ĐIỆN.', '电 electricity + 动 to move + 车 vehicle: an ELECTRIC SCOOTER.'),
+  车速: W('<path d="M8 66A42 42 0 0 1 92 66M50 66L76 38M18 66H26M50 24V32M74 66H82M34 92V80Q34 74 42 74H58Q66 74 66 80V92Z"/><circle cx="50" cy="66" r="5"/>', '车 xe + 速 nhanh chậm: kim đồng hồ trên xe chỉ TỐC ĐỘ XE.', '车 vehicle + 速 speed: what the needle in a car shows, its SPEED.'),
+  速度: W('<path d="M8 78A42 42 0 0 1 92 78M50 78L78 46M16 78H26M26 48L33 55M50 36V46M74 78H84"/><circle cx="50" cy="78" r="6"/>', '速 nhanh + 度 mức độ: đo xem nhanh tới mức nào, TỐC ĐỘ.', '速 fast + 度 degree: how fast it is, SPEED.'),
+  前方: W('<path d="M22 94L42 46M78 94L58 46M50 84V72M50 64V56M50 38V6M34 20L50 6L66 20"/>', '前 trước + 方 phía: hướng trước mặt, PHÍA TRƯỚC.', '前 front + 方 side: where your nose points, AHEAD.'),
+  停: P('<path d="M34 6H66L94 34V66L66 94H34L6 66V34ZM36 58V38Q36 32 41 32Q46 32 46 38V28Q46 22 51 22Q56 22 56 28V38Q56 32 61 32Q66 32 66 38V60Q66 78 50 78Q38 78 30 60"/>', '亻 người + 亭 cái đình bên đường: người ghé lại, DỪNG.', '亻 a person + 亭 a pavilion by the road: somebody halts there, to STOP.'),
+  停车: W('<path d="M10 90V10H90V90M34 80V54L42 40H58L66 54V80ZM34 56H66M42 80V88M58 80V88"/>', '停 dừng + 车 xe: cho xe đứng yên một chỗ, ĐỖ XE.', '停 to stop + 车 car: to leave the car standing, to PARK.'),
+  停车场: W('<path d="M6 92H94M6 92V52M35 92V52M65 92V52M94 92V52M12 82V70L20 62L29 70V82ZM70 82V70L79 62L88 70V82ZM42 40V8H54Q62 8 62 16Q62 25 54 25H42"/>', '停车 đỗ xe + 场 bãi: BÃI ĐỖ XE.', '停车 to park + 场 an open ground: a PARKING LOT.'),
+  车位: W('<path d="M14 92V20M86 92V20M14 20H86M42 78V36H56Q66 36 66 47Q66 58 56 58H42"/>', '车 xe + 位 chỗ: một ô vừa một chiếc xe, CHỖ ĐỖ XE.', '车 car + 位 place: a box for just one car, a PARKING SPACE.'),
+  加油: W('<path d="M18 90V22Q18 12 28 12H46Q56 12 56 22V90ZM26 24H48V40H26ZM56 48H66V74Q66 82 74 82Q82 82 82 74V38L70 26"/>', '加 thêm + 油 dầu: ĐỔ XĂNG cho xe. Hô với người thì là CỐ LÊN!', '加 to add + 油 oil: to FILL UP a car. Shouted to a person, it is COME ON!'),
+  加油站: W('<path d="M4 26L14 12H86L96 26ZM16 26V90M84 26V90M4 90H96M36 90V50H58V90M42 58H52V68H42ZM58 62H66V78H72V56L66 50"/>', '加油 đổ xăng + 站 trạm: TRẠM XĂNG.', '加油 to fill up + 站 station: a GAS STATION.'),
+  桥: P('<path d="M4 50Q50 14 96 50M4 66Q50 32 96 66M22 40V56M50 32V49M78 40V56M4 84Q14 76 24 84Q34 92 44 84Q54 76 64 84Q74 92 84 84Q90 78 96 82"/>', '木 gỗ + 乔 cao cong: tấm gỗ bắc cao qua sông, CÂY CẦU.', '木 wood + 乔 tall and bent: wood that goes high over the water, a BRIDGE.'),
+  路过: W('<path d="M4 88H96M60 72V44L74 30L88 44V72ZM70 72V56H78V72M6 58H44M34 46L46 58L34 70"/>', '路 đường + 过 qua: trên đường đi qua mà không ghé, ĐI NGANG QUA.', '路 road + 过 past: it was on the way, and you went on, to PASS BY.'),
+  转: P('<path d="M26 94V54Q26 32 48 32H84M68 14L86 32L68 50M26 94H26"/>', '车 bánh xe + 专 xoay: bánh xe đổi hướng, RẼ, quay.', '车 a wheel + 专 to spin: the wheel changes its way, to TURN.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1154,6 +1183,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 55: the side that is not shared: 寸 of 村, 阝 of 部 and 郊, 圭 of 街, 寸 of 对, 吉 of 周, 韦 of 围, 巨 of 距, 勺 of 约 */ 村: [4, 5, 6], 部: [8, 9], 郊: [6, 7], 对: [2, 3, 4], 周: [2, 3, 4, 5, 6, 7], 围: [2, 3, 4, 5], 距: [7, 8, 9, 10], 约: [3, 4, 5],
   /* Stage 56: the side that is not shared: 口 of 售, 坐 of 座, 非 of 排, 奂 of 换, 尚 of 趟, 刂 of 列 */ 售: [8, 9, 10], 座: [3, 4, 5, 6, 7, 8, 9], 排: [3, 4, 5, 6, 7, 8, 9, 10], 趟: [7, 8, 9, 10, 11, 12, 13, 14], 列: [4, 5],
   /* Stage 57: the side that is not shared: 少 of 秒, 角 of 确, 安 of 按, 干 of 赶, 隹 of 推 */ 秒: [5, 6, 7, 8], 确: [5, 6, 7, 8, 9, 10, 11], 按: [3, 4, 5, 6, 7, 8], 赶: [7, 8, 9], 推: [3, 4, 5, 6, 7, 8, 9, 10],
+  /* Stage 58: the side that is not shared: 束 of 速, 者 of 堵, 言 of 警, 亭 of 停, 由 of 油, 乔 of 桥, 专 of 转 */ 速: [0, 1, 2, 3, 4, 5, 6], 堵: [3, 4, 5, 6, 7, 8, 9, 10], 警: [12, 13, 14, 15, 16, 17, 18], 停: [2, 3, 4, 5, 6, 7, 8, 9, 10], 油: [3, 4, 5, 6, 7], 桥: [4, 5, 6, 7, 8, 9], 转: [4, 5, 6, 7],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
