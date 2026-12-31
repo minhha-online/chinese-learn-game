@@ -17,10 +17,11 @@ import { clearCloth, guests, scenery, spread, type Guest, type Thing } from '../
 import { burst } from '../world/scene';
 import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
-import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hour, onMeadow, place, tell, tomorrow } from './picnic';
 import { hearFour } from './stop';
 import * as shared from '../play/rows';
 import { counted, fresh, poof, told } from '../play/feedback';
+import { later } from '../play/meadow/timers';
 import { type Call, type Notice, type Row, one } from '../play/rows';
 
 /** For stage branches from before these moved (tools/stages/compat.json). */

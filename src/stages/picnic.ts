@@ -17,12 +17,13 @@ import { HEAD } from '../world/clinic';
 import { watch } from '../world/minute';
 import { SEAT, clearCloth, evening, guests, picnic, scenery, spread, type Drink, type Food, type Guest, type Lamp, type Thing } from '../world/picnic';
 import { burst, cast, clearProps, putBoard, setSky, showPlace } from '../world/scene';
+import { clearTimers, drop, later, runTimers } from '../play/meadow/timers';
 import { put } from '../play/props';
 import { CLOTH, near } from '../play/views';
 import { FIRST_STEP, current, resumeStep } from '../story/resume';
 
 /** For stage branches from before these moved (tools/stages/compat.json). */
-export { CLOTH, near, put };
+export { CLOTH, later, near, put };
 
 /** The words this picnic is about. */
 export const NEW = ['牛奶', '苹果', '水果', '喜欢'];
@@ -32,10 +33,9 @@ export const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four thing
 // ---- The meadow now ------------------------------------------------------------------------------------------------
 /** The camera is close to somebody who tastes something. Wukong would stand in front of it, so he steps out of the picture. */
 let close: Focus | null = null;
-let inside = false, waiting: { t: number; f: () => void }[] = [], carded = false, rising = 0, dusk = .4;
-export const later = (t: number, f: () => void): void => { waiting.push({ t, f }); };
+let inside = false, carded = false, rising = 0, dusk = .4;
 function tick(dt: number): void {
-  for (const w of waiting.slice()) if ((w.t -= dt) <= 0) { waiting.splice(waiting.indexOf(w), 1); w.f(); paint(); }
+  runTimers(dt, paint);
   evening.rise += clamp(rising - evening.rise, -dt, dt * .3); evening.day += clamp(dusk - evening.day, -dt * .4, dt * .4);
   if (q.done && q.pad && !carded && q.t >= CARD_AFTER) { carded = true; paint(); }
 }
@@ -76,7 +76,7 @@ export function serve(o: { who: Step['who']; name?: Step['name']; words: () => s
   /** What nobody brought yet stands in its row; it is out of the way while somebody tastes. */
   const show = (): void => row.forEach((k, i) => { if (!got.includes(k) && !q.gone.includes(k)) spread.set(k, { x: X(i), z: Z }); });
   const settle = (): void => { if (!q.done && !still) { close = null; calm(); show(); } };
-  const taste = (k: Item, right: boolean): void => { row.forEach(x => spread.delete(x)); w.does(k, right); close = w.at(k); waiting = waiting.filter(x => x.f !== settle); };
+  const taste = (k: Item, right: boolean): void => { row.forEach(x => spread.delete(x)); w.does(k, right); close = w.at(k); drop(settle); };
   const target = (k: Item, i: number): Target => {
     const at = { x: X(i), z: Z + .5, reach: 1.25, y: 2.6, id: k, button: nameOf(k), words: w.words };
     if (!w.needs.includes(k)) { const no = w.no[k]!; return { ...at, no: no.text, words: no.words, act: () => { heardSo('slip'); taste(k, false); later(tune.picnic_seconds, settle); } }; }
@@ -275,7 +275,7 @@ export function onLeavePicnic(f: () => void): void { goHome = f; }
 /** Back to the village; the story waits where it is. After a chapter is over it waits at the next one, if there is one yet. */
 function leave(): void {
   const { next } = step(); if (/_end$/.test(q.id) && typeof next === 'string') save.at.picnic = next;
-  inside = false; waiting = []; close = null; evening.word = ''; clearCloth(); clearProps(); save.at.here = 'square'; store(); goHome();
+  inside = false; clearTimers(); close = null; evening.word = ''; clearCloth(); clearProps(); save.at.here = 'square'; store(); goHome();
 }
 /** Every step of the story after the boss, from Stage 9 on. */
 const story: Record<string, Step> = {};
@@ -292,7 +292,7 @@ export function onMeadow(steps: Record<string, Step>, from: string, title = V('C
   story[id] = s;
   if (/_(intro|end)$/.test(id)) s.buttons = () => { const list = buttons?.() ?? []; return onTrial() ? list : [...list, { text: V('Nghỉ, về làng', 'Rest, back to the village'), key: list.some(b => b.key === 'N') ? 'G' : 'N', press: leave }]; };
   s.enter = () => {
-    waiting = []; carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field'; scenery.ticks = null; scenery.unfold = 0; scenery.hotel = false; scenery.paw = false; scenery.fly = 0; scenery.station = { barrier: false, plane: false, clock: '8:15', rewind: false, photo: false }; scenery.power = true; scenery.corridor = 'photo';
+    clearTimers(); carded = false; close = null; clearCloth(); rising = 0; dusk = .4; evening.word = ''; scenery.now = 'field'; scenery.ticks = null; scenery.unfold = 0; scenery.hotel = false; scenery.paw = false; scenery.fly = 0; scenery.station = { barrier: false, plane: false, clock: '8:15', rewind: false, photo: false }; scenery.power = true; scenery.corridor = 'photo';
     if (!inside) { inside = true; evening.rise = 0; evening.day = dusk; showPlace(picnic()); standAt(0, 3.6, Math.PI); }
     if (id === from) begin();
     setTitles({ place: title }); save.at.picnic = id; save.at.here = 'picnic'; store();

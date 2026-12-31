@@ -14,8 +14,9 @@ import { clearCloth, scenery, spread, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
 import { askerName, craft, gaps, impostor, lies, no, teach, wish } from './feast';
 import { itsName } from './name';
-import { fit, hour, later, onMeadow, place, serve, speech, tell, tomorrow, type Wish } from './picnic';
+import { fit, hour, onMeadow, place, serve, speech, tell, tomorrow, type Wish } from './picnic';
 import { about, readable } from '../play/listen';
+import { later } from '../play/meadow/timers';
 import { child, mother, put, show } from '../play/props';
 import { CLOTH, near } from '../play/views';
 

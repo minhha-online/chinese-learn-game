@@ -8,6 +8,7 @@ import { PARTS, wonCard } from '../play/cards';
 import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
 import { fresh, poof } from '../play/feedback';
 import { readable } from '../play/listen';
+import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, g, nextRound, paint, q, solved, to, type Focus, type Step, type Target } from '../play/play';
@@ -19,7 +20,7 @@ import { clearCloth, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
 import { craft, gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
-import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hour, onMeadow, place, tell, tomorrow } from './picnic';
 import { hears } from './shop';
 
 /** The new words of the three chapters (20 HSK 3 entries). */
