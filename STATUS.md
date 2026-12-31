@@ -34,6 +34,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 60, Twenty keys and no guests | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-60` ([plan](design/stage-60-plan.md)): its own 161 browser tests (2 failed at first, as those tests were set up wrong; they passed after the fix), the unit tests and the build pass there. Waiting its turn: connects after Stage 59, whose `rv_s59c_end` must lead on to `rv_s60a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 空 kòng alone is read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 61, Return to nobody | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-61` ([plan](design/stage-61-plan.md)). Being built there; connects after Stage 60 |
 | Stage 62, The waterfall on a stamp | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-62` ([plan](design/stage-62-plan.md)). Being built there; connects after Stage 61 |
+| Stage 63, Rain on a dry day | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vpd3ir-stage-63` ([plan](design/stage-63-plan.md)). Being built there; connects after Stage 62 |
 
 ## Stages
 
@@ -101,7 +102,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 60, Twenty keys and no guests | doing | - | See "Going on now" |
 | 61, Return to nobody | doing | - | See "Going on now" |
 | 62, The waterfall on a stamp | doing | - | See "Going on now" |
-| 63, Rain on a dry day | todo | - | [Plan](design/stage-63-plan.md) ready. Connect after Stage 62 |
+| 63, Rain on a dry day | doing | - | See "Going on now" |
 | 64, Breakfast at midnight | todo | - | [Plan](design/stage-64-plan.md) ready. Connect after Stage 63 |
 | 65, The missing flavour | todo | - | [Plan](design/stage-65-plan.md) ready. Connect after Stage 64 |
 | 66, Two prices for one packet | todo | - | [Plan](design/stage-66-plan.md) ready. Connect after Stage 65 |
@@ -172,6 +173,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 63.
 - 2026-12-31, Claude, scheduled: Stage 38 is connected after Stage 37 (`l3s37c_end -> l3s38a_intro`), with 20 new words.
 - 2026-12-31, Codex documented the [word review plan](docs/word-review-plan.md). The five implementation tasks are open. No gameplay changed.
 - 2026-12-31, Claude, scheduled: Stage 37 is on `main` after Stage 36 (`l3s36c_end -> l3s37a_intro`), with 20 new words; every test passed there.
@@ -181,4 +183,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 61.
 - 2026-12-31, Claude: Stage 59 is built and tested on its branch and waits its turn after Stage 58.
 - 2026-12-31, Claude, scheduled: Stage 36 is on `main` after Stage 35 (`l3s35c_end -> l3s36a_intro`), with 20 new words; every test passed there.
-- 2026-12-31, Claude: claimed Stage 60.
