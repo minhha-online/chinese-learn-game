@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'forecaster' | 'teaseller' | 'printer' | 'postman' | 'postlady' | 'nainai' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse' | 'singer' | 'pianist' | 'stagehand';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -357,6 +357,27 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(b, box(.07, .8, .05), 0x3f7a34, 0, .86, .32, -.15, 0, -.62); M(b, box(.42, .32, .12), 0x3f7a34, -.3, .52, .36); M(b, ball(.09, 12), C.gold, -.32, .52, .43, 0, 0, 0, [1.3, .7, .3]); M(b, cone(.06, .12, 4), C.gold, -.18, .52, .43, 0, 0, Math.PI / 2, [1, 1, .4]);
     M(h, wire('nainaismile', [[-.07, .15, .335], [0, .115, .35], [.07, .15, .335]], .014), C.verm);
     M(b, ball(.56, 26), 0xffffff, 0, .56, -.1, 0, 0, 0, [1, 1.12, .06]); M(h, ball(.5, 26), 0xffffff, 0, .36, -.2, 0, 0, 0, [1, 1.05, .06]); j.body.scale.z = .3; return g;
+  } },
+  /** The singer of the empty hall (Stage 81): a plum gown with gold dots, long black hair with a red flower, and a microphone. */
+  singer: { size: 1, make() {
+    const { g, b, h, j } = person({ id: 'singer', long: 1, wide: .32, shape: gown, coat: cloth('singer', '#7a2f8a', '#f6d77a', 'petal', 6, 4), legs: C.cream, cuff: C.gold, sleeve: 0x7a2f8a, skin: 0xf9cda4, belt: [C.gold, .29, .86], mood: .06 });
+    M(h, ball(.38, 22), 0x241722, 0, .37, -.08); M(h, ball(.24, 18), 0x241722, 0, .02, -.38); for (const s of [-1, 1]) { M(h, pill(.09, .36), 0x241722, s * .33, .02, -.04); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(h, ball(.1, 10), C.verm, .28, .6, .1); M(h, ball(.05, 8), C.gold, .3, .62, .18); M(j.armR, tube(.032, .022, .3, 10), C.dark, 0, -.46, .1, .7); M(j.armR, ball(.075, 12), 0xc8d2ef, 0, -.34, .2); M(b, ring(.18, .02, 18), C.gold, 0, 1.12, .03, Math.PI / 2 - .3);
+    M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The pianist: a black tailcoat, a white shirt with a red bow tie, silver hair and round glasses. */
+  pianist: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'pianist', wide: .34, shape: slim, coat: 0x2a2434, legs: 0x1c1822, cuff: 0xffffff, sleeve: 0x2a2434, skin: 0xf0c49a, belt: [C.dark, .3, .8], brow: 0xb9b6c4, mood: -.06 });
+    M(b, box(.2, .5, .03), 0xffffff, 0, .94, .29, -.12); for (const s of [-1, 1]) M(b, cone(.07, .15, 8), C.verm, s * .07, 1.19, .3, 0, 0, s * Math.PI / 2); M(b, ball(.035, 8), C.verm, 0, 1.19, .33); for (const y of [.94, .78]) M(b, ball(.022, 8), C.dark, 0, y, .32);
+    M(h, ball(.37, 22), 0xcfccd8, 0, .38, -.09); M(h, ball(.19, 14), 0xcfccd8, -.14, .66, .05, 0, 0, .3, [1.3, .6, .9]); for (const s of [-1, 1]) M(h, ring(.1, .013, 18), C.dark, s * .135, .33, .36); M(h, box(.08, .014, .014), C.dark, 0, .34, .365);
+    M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The stagehand of the play next door: black clothes, a headset, a cap and a coil of cable over one shoulder. */
+  stagehand: { size: .98, make() {
+    const { g, b, h } = person({ id: 'stagehand', wide: .34, shape: slim, coat: 0x34363f, legs: 0x23242c, cuff: 0x34363f, sleeve: 0x34363f, skin: 0xeab58a, belt: [0xf6c62c, .29, .8], mood: -.02 });
+    M(h, ball(.36, 22), 0x3a2230, 0, .36, -.08); M(h, tube(.3, .34, .17, 22), 0x2c3e6b, 0, .62, -.02); M(h, box(.4, .05, .26), 0x2c3e6b, 0, .56, .34, .12);
+    M(h, ring(.38, .025, 26), C.dark, 0, .36, -.02); for (const s of [-1, 1]) M(h, ball(.1, 12), C.dark, s * .37, .28, 0, 0, 0, 0, [.6, 1.1, 1]); M(h, tube(.012, .012, .26, 6), C.dark, -.3, .14, .2, .9, 0, .4); M(h, ball(.035, 8), C.dark, -.2, .08, .32);
+    M(b, ring(.22, .035, 22), 0xf6c62c, .22, .86, .1, .3, .5, .1); M(b, ring(.19, .03, 22), 0xf6c62c, .24, .86, .12, .5, .7, .1); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The courier who also repairs things (Stage 61): an orange jacket with a silver band, dark trousers, an orange cap with a peak, a big green bag across the chest and a spanner that sticks out of it. */
   courier: { size: 1, make() {

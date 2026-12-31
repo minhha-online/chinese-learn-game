@@ -142,6 +142,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['收拾', '整理'], ['平常', '日常'], ['早晨', '早上'], ['梦', '做梦'], ['厕所', '洗手间']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['毛巾', '纸巾'], ['卫生', '散步'], ['醒', '困'], ['着:hsk4_0920', '着'], ['晚安', '早晨']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the concert hall (Stage 81)', () => {
+    for (const [a, b] of [['钢琴', '琴'], ['观看', '看'], ['兴奋', '激动'], ['厉害', '棒'], ['得意', '骄傲']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['歌手', '歌声'], ['观众', '演出'], ['台', '首'], ['弹', '喊'], ['激动', '厉害'], ['骄傲', '棒']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the magazine (Stage 79)', () => {
     for (const [a, b] of [['作者', '作家'], ['文章', '作文'], ['阅读', '读书'], ['不光', '不仅'], ['不仅', '不但']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['小说', '杂志'], ['读者', '作者'], ['内容', '重点'], ['既', '不仅'], ['幅', '篇'], ['存', '获取']]) expect(holds(a, b), a + b).toBe(false);
