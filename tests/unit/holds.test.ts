@@ -77,4 +77,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['校园', '学校'], ['班级', '年级'], ['初中', '中学'], ['男生', '男孩儿'], ['女生', '女孩儿'], ['放学', '下课'], ['放假', '假期'], ['课本', '书'], ['铅笔', '笔'], ['笔记', '笔记本']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['放学', '放假'], ['男生', '女生'], ['初中', '高中'], ['请假', '放假'], ['课本', '笔记本'], ['校园', '校长']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the library (Stage 41)', () => {
+    for (const [a, b] of [['字典', '词典'], ['电子书', '书'], ['句', '句子'], ['遍', '次'], ['记', '写'], ['讲', '说'], ['对话', '说话'], ['语言', '外语'], ['查', '找']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['借', '还'], ['页', '句'], ['故事', '历史'], ['文化', '语言'], ['图书馆', '学校'], ['外语', '汉语']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

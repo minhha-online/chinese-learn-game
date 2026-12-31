@@ -95,7 +95,18 @@ A pencilled arrow points to the last runner. The credit below the finish picture
 ## Handoff and tests
 
 - Claim only Stage 41 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-41`, module `src/stages/land3stage41.ts`, test `tests/integration/land3stage41.spec.ts`. Reserve `l3s41` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s40c_end → `l3s41a_intro`. The incoming owner wires this only after Stage 40 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 40 (`l3s40c_end -> l3s41a_intro`).
 - **Exit** · `l3s41c_end` → l3s42a_intro. Leave the outgoing link for the Stage 42 owner. Preserve Rest and resume.
 - **Specific test** · Use huán for a return and preserve earlier hái. Accept either type of dictionary for a generic lookup and specify the title when one is required.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built
+
+- Module `src/stages/land3stage41.ts`, room and props `src/world/library.ts` (props `lb…`), lines `data/stages/library_lines.json` (`l3s41_…`), tests `tests/integration/land3stage41.spec.ts`. The librarian is a new figure in `src/world/models.ts`.
+- **41A** · The shelf is matched by the title on the cover, not by a code: a code would need no Chinese. The desk step `l3s41a_desk` takes either dictionary for "I want to look up a character", and only 词典 when that title is asked for. A return that comes too soon sends the shelf rolling off, and the librarian's visitor says the request again.
+- **41B** · `l3s41b_aloud`: 请再读一遍 means the sentence that was just read. Turning the page or reading the other sentence is a slip. The board at the back counts the two readings.
+- **41C** · `l3s41c_common`: two tellings in one recording, and one detail is in both. The credit under the picture is the last line, 林老师是谁？
+- **The second 还** · `还:hsk3_0174` is huán. It has its own record, picture, voice clip and gate question; the record of `hsk1_0067` hái is compared before and after the chapter. The code for two readings of one character is the one of Stages 26 and 34, so that the branches merge without a clash.
+- The branch holds Stage 29's branch, because that is where HSK 3 is loaded.
+- **When connecting** · `l3s40c_end` must lead on to `l3s41a_intro`. Add the three chapters to `tests/integration/story.spec.ts`. `l3s41c_end` has no `next` yet: Stage 42 adds it.
+- **Not checked by a person** · the voice, above all 还 (huán) and 长 (cháng), which the voice program first read as hái and zhǎng; the Vietnamese; 19 Hán Việt readings; a real phone; how hard the two tellings are to hear.

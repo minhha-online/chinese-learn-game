@@ -38,5 +38,6 @@
   "37": {"world":["src/world/puppets.ts"],"lines":["data/stages/puppet_lines.json"],"tests":["tests/integration/land3stage37.spec.ts"]},
   "38": {"world":["src/world/animalpark.ts"],"lines":["data/stages/panda_lines.json"],"tests":["tests/integration/land3stage38.spec.ts"]},
   "39": {"world":["src/world/seasons.ts"],"lines":["data/stages/seasons_lines.json"],"tests":["tests/integration/land3stage39.spec.ts"]},
-  "40": {"world":["src/world/sameclass.ts"],"lines":["data/stages/sameclass_lines.json"],"tests":["tests/integration/land3stage40.spec.ts"]}
+  "40": {"world":["src/world/sameclass.ts"],"lines":["data/stages/sameclass_lines.json"],"tests":["tests/integration/land3stage40.spec.ts"]},
+  "41": {"world":["src/world/library.ts"],"lines":["data/stages/library_lines.json"],"tests":["tests/integration/land3stage41.spec.ts"]}
 }

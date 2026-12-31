@@ -756,6 +756,27 @@ export const PICTURES: Record<string, Picture> = {
   铅笔: W('<path d="M14 86L20 62L72 10L90 28L38 80ZM20 62L38 80M62 20L80 38M14 86L24 82"/>', '铅 chì + 笔 bút: BÚT CHÌ.', '铅 lead + 笔 a pen: a PENCIL.'),
   笔记: W('<path d="M10 10H70V90H10ZM22 28H58M22 42H58M22 56H46M22 70H52M62 84L88 46L96 52L70 90L60 92Z"/>', '笔 bút + 记 ghi nhớ: viết ra cho nhớ, GHI CHÉP.', '笔 a pen + 记 to remember: written down to remember, NOTES.'),
   笔记本: W('<path d="M24 8H86V92H24ZM16 20H32M16 36H32M16 52H32M16 68H32M16 82H32M44 28H74M44 42H74M44 56H64"/>', '笔记 ghi chép + 本 quyển: SỔ GHI. Máy tính xách tay cũng gọi thế!', '笔记 notes + 本 a bound book: a NOTEBOOK. A laptop has the same name!'),
+  // Stage 41, The borrowed ending.
+  图书馆: W('<path d="M6 34L50 8L94 34ZM10 34V84H90V34M4 92H96M50 48V76M50 48Q38 40 24 46V74Q38 68 50 76M50 48Q62 40 76 46V74Q62 68 50 76"/>', '图 tranh + 书 sách + 馆 tòa nhà: THƯ VIỆN.', '图 pictures + 书 books + 馆 a public building: a LIBRARY.'),
+  借: P('<path d="M6 30H34V78H6ZM14 42H26M66 30H94V78H66ZM42 54H58M52 46L60 54L52 62"/>', '亻 người ở bên trái, 昔 ở bên phải: MƯỢN của người ta.', '亻 a person on the left, 昔 on the right: to BORROW from somebody.', false),
+  '还:hsk3_0174': P('<path d="M58 30H90V80H58ZM66 42H82M46 66H10V24H40M30 14L42 24L30 34"/>', '辶 bước chân quay về: TRẢ LẠI. Ở đây đọc là huán, không phải hái.', '辶 footsteps that come back: to GIVE BACK. Here it is said huán, not hái.'),
+  字典: W('<path d="M14 10H84V90H14ZM26 10V90M38 26H72V62H38ZM46 36H64M55 32V56M38 74H72"/>', '字 chữ + 典 sách mẫu: cuốn sách tra từng CHỮ, TỰ ĐIỂN.', '字 a character + 典 a standard work: a DICTIONARY of characters.'),
+  词典: W('<path d="M14 10H84V90H14ZM26 10V90M36 28H52V44H36ZM58 28H74V44H58ZM36 56H74M36 70H66"/>', '词 từ + 典 sách mẫu: cuốn sách tra cả TỪ, TỪ ĐIỂN.', '词 a word + 典 a standard work: a DICTIONARY of whole words.'),
+  查: P('<circle cx="42" cy="42" r="28"/><path d="M62 62L90 90M30 36H54M30 48H48"/>', '木 cây ở trên, 旦 ở dưới: TRA, kiểm tra. Tiếng Việt cũng nói “tra”!', '木 a tree on top, 旦 below: to LOOK UP, to check.', false),
+  电子书: W('<path d="M22 6H78V94H22ZM32 20H68M32 34H68M32 48H68M32 62H54M46 84H54"/>', '电子 điện tử + 书 sách: SÁCH ĐIỆN TỬ.', '电子 electronic + 书 book: an E-BOOK.'),
+  页: P('<path d="M20 8H64L82 26V92H20ZM64 8V26H82M32 40H70M32 54H70M32 68H70"/>', 'ngày xưa vẽ một cái đầu người. Giờ là một TRANG sách.', 'once a picture of a head. Now it is a PAGE of a book.'),
+  句子: W('<path d="M6 34H76M6 54H64"/><circle cx="82" cy="58" r="8"/>', '句 câu + 子 cái đuôi nhỏ: một CÂU trọn vẹn, có dấu chấm.', '句 a sentence + the little tail 子: a whole SENTENCE, with its full stop.'),
+  句: P('<path d="M8 20H20V80H8M34 50H76"/><circle cx="86" cy="54" r="8"/>', '勹 vòng lấy cái miệng 口: nói gọn một hơi, một CÂU. Dùng để đếm câu nói.', '勹 wrapped round a mouth 口: what you say in one go. It counts SENTENCES.'),
+  遍: P('<path d="M82 34A36 36 0 1 0 86 58M86 14V36H64M36 42H64M36 56H56"/>', '辶 bước chân đi hết một vòng: một LẦN, từ đầu tới cuối.', '辶 footsteps that go all the way: one TIME through, from start to finish.'),
+  常用: W('<path d="M24 14H76V70H24ZM36 28H64M36 42H64M36 56H54M14 90L22 78M34 90L38 78M50 92V80M66 90L62 78M86 90L78 78"/>', '常 thường + 用 dùng: THƯỜNG DÙNG.', '常 often + 用 to use: COMMONLY USED.'),
+  记: P('<path d="M12 12H66V90H12ZM24 28H54M24 42H54M24 56H42M62 74L88 34L96 40L70 80L60 84Z"/>', '讠 lời nói + 己: giữ lời lại, GHI, NHỚ.', '讠 speech + 己: to keep what was said, to NOTE DOWN, to REMEMBER.', false),
+  对话: W('<path d="M6 12H56V46H28L16 58V46H6ZM44 58H94V88H84V98L72 88H44Z"/>', '对 đối nhau + 话 lời nói: ĐỐI THOẠI.', '对 facing + 话 words: a DIALOGUE.'),
+  讲: P('<circle cx="24" cy="30" r="12"/><path d="M24 42V72M10 90L24 72L38 90M24 54L46 44M54 18H92V52H72L60 64V52H54ZM64 30H82M64 40H76"/>', '讠 lời nói + 井: KỂ, GIẢNG. Hán Việt là “giảng”.', '讠 speech + 井: to TELL, to explain.', false),
+  故事: W('<path d="M50 28Q30 16 8 24V84Q30 76 50 88M50 28Q70 16 92 24V84Q70 76 50 88V28M66 44L70 54L80 55L72 62L75 72L66 66L57 72L60 62L52 55L62 54Z"/>', '故 xưa + 事 chuyện: chuyện ngày xưa, CÂU CHUYỆN.', '故 of old + 事 a matter: a STORY.'),
+  历史: W('<path d="M8 16H92M16 24H84M22 24V80M40 24V80M60 24V80M78 24V80M14 80H86M6 90H94"/>', '历 trải qua + 史 sử sách: LỊCH SỬ.', '历 to pass through + 史 records: HISTORY.'),
+  文化: W('<path d="M50 6V16M26 34Q26 16 50 16Q74 16 74 34V48Q74 66 50 66Q26 66 26 48ZM38 18V64M62 18V64M50 66V78M44 78H56L52 94H48Z"/>', '文 chữ nghĩa + 化 biến hóa: VĂN HÓA.', '文 writing + 化 to change: what writing makes of people, CULTURE.'),
+  语言: W('<circle cx="50" cy="58" r="30"/><path d="M20 58H80M50 28Q32 58 50 88M50 28Q68 58 50 88M8 8H36V24H24L18 32V24H8ZM64 8H92V24H82V32L76 24H64Z"/>', '语 và 言 đều là lời nói: NGÔN NGỮ. Hán Việt đọc ngược lại, “ngữ ngôn”!', '语 and 言 both mean speech: a LANGUAGE.'),
+  外语: W('<path d="M8 14H70V56H34L20 70V56H8ZM82 34L94 46L82 58M94 46H76M24 46L32 24L40 46M27 38H37M48 24V46H56Q62 46 62 40Q62 35 56 35H48M56 35Q60 34 60 29Q60 24 54 24H48"/>', '外 bên ngoài + 语 tiếng nói: NGOẠI NGỮ.', '外 outside + 语 speech: a FOREIGN LANGUAGE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -791,6 +812,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 38: the four drops of 熊; the tree 木 of 树 */ 熊: [10, 11, 12, 13], 树: [0, 1, 2, 3],
   /* Stage 39: the side that is not shared: 子 of 季, 卩 of 节, the sun 日 of 春 and 阳, the feet 夂 of 夏, the fire of 秋 and 照, the ice of 冬, 化 of 花, the legs of 亮, the knife of 刮, the ribs of 伞, 京 of 凉, 夬 of 快, 又 of 变, 戉 of 越 */ 季: [5, 6, 7], 节: [3, 4], 春: [5, 6, 7, 8], 夏: [7, 8, 9], 秋: [5, 6, 7, 8], 冬: [3, 4], 花: [3, 4, 5, 6], 阳: [2, 3, 4, 5], 亮: [7, 8], 刮: [6, 7], 伞: [2, 3, 4, 5], 凉: [2, 3, 4, 5, 6, 7, 8, 9], 快: [3, 4, 5, 6], 变: [6, 7], 越: [7, 8, 9, 10, 11],
   /* Stage 40: 元 in its wall, 及 of 级, 刀 of 初, 力 of 男, 方 of 放, the right side of 假, 乍 of 作, the fire under 黑, 反 of 板, the right side of 铅, 己 of 记 */ 园: [2, 3, 4, 5], 级: [3, 4, 5], 初: [5, 6], 男: [5, 6], 假: [7, 8, 9, 10], 作: [2, 3, 4, 5, 6], 板: [4, 5, 6, 7], 铅: [5, 6, 7, 8, 9], 记: [2, 3, 4],
+  /* Stage 41: 官 of 馆 (饣 is in 饭), 昔 of 借, 扁 of 遍 */ 借: [2, 3, 4, 5, 6, 7, 8, 9], 遍: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

@@ -614,7 +614,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Dưới đáy ngăn kéo là bài tập cuối cùng của bạn ấy: một tấm ảnh có đủ mọi người, và chỉ một câu hỏi. Bạn liên lạc nhận ra con dấu trong sổ: “Đáp án kẹp trong một quyển sách của thư viện!”', 'At the bottom of the drawer lies her very last homework: a picture with everybody in it, and one single question. The messenger knows the stamp from the notebook: “She tucked the answer into a library book!”'),
   }))),
   l3s40c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(CLASS_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s41a_intro', watch: () => ROOM, card: () => wonCard(CLASS_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s40a_intro') }],
     enter: () => { show('cgpaged', -1.75, -3.3, .64); head(.2, -2.5, { r: .2, mood: 'cheer' }); runner(1.3, -2.4, { r: -.1, mood: 'cheer' }); pig(2.5, -2.5, { r: -.3, mood: 'cheer' }); place(4.9, .7); tomorrow(...CLASS_C); sfx.win(); },
     say: V('Con dấu dưới hình máy ảnh là của thư viện! Bạn ấy đã giấu câu trả lời trong một quyển sách ở đó. Mai mình đi tìm nhé!', 'The stamp below the camera belongs to a library! She hid the answer in one of its books. To be continued!'),

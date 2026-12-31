@@ -72,6 +72,8 @@ class Speaker:
     def read(self, text):
         """The tool's own reading. 得 behind 我 or 我们 is děi, must, 照片 ends in piàn, and 过马路 begins with guò. 草地 ends on a full fourth tone."""
         out = self.g2p(text)[0]
+        if "还书" in text:
+            out = out.replace("ㄏㄞ2/ㄕㄨ1", "ㄏ万2ㄕㄨ1")
         if "我得" in text or "我们得" in text:
             out = out.replace("我3/ㄉㄜ5/", "我3/ㄉㄟ3/").replace("ㄇㄣ5/ㄉㄜ5/", "ㄇㄣ5/ㄉㄟ3/")
         return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4")
@@ -82,6 +84,8 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
+        if key == "hsk3_0174":  # 还 as huán, to give back
+            return "ㄏ万2"
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
         # second syllable, like 晚上; the tool gives only 晚上 one. The 一 of a number that is read out, as in 零一分 and 五月一号, keeps its first tone.
         # 只 alone is the measure word zhī here, not zhǐ, only. The second 喝 of 喝喝 is light, as in every verb said twice, and so is the 是 of 还是.

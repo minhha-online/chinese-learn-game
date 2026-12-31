@@ -50,6 +50,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 38 | [The panda's second shadow](../design/stage-38-plan.md) | [land3stage38](../src/stages/land3stage38.ts) | [animalpark](../src/world/animalpark.ts) | [panda](../data/stages/panda_lines.json) | [land3stage38](../tests/integration/land3stage38.spec.ts) | l3s38a, l3s38b, l3s38c |
 | 39 | [Four seasons before lunch](../design/stage-39-plan.md) | [land3stage39](../src/stages/land3stage39.ts) | [seasons](../src/world/seasons.ts) | [seasons](../data/stages/seasons_lines.json) | [land3stage39](../tests/integration/land3stage39.spec.ts) | l3s39a, l3s39b, l3s39c |
 | 40 | [The class that never graduates](../design/stage-40-plan.md) | [land3stage40](../src/stages/land3stage40.ts) | [sameclass](../src/world/sameclass.ts) | [sameclass](../data/stages/sameclass_lines.json) | [land3stage40](../tests/integration/land3stage40.spec.ts) | l3s40a, l3s40b, l3s40c |
+| 41 | [The borrowed ending](../design/stage-41-plan.md) | [land3stage41](../src/stages/land3stage41.ts) | [library](../src/world/library.ts) | [library](../data/stages/library_lines.json) | [land3stage41](../tests/integration/land3stage41.spec.ts) | l3s41a, l3s41b, l3s41c |
 <!-- /stages -->
 
 ## What to open next
