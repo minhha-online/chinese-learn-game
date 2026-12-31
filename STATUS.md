@@ -49,6 +49,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 81, Applause in an empty hall | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wpofm4` ([plan](design/stage-81-plan.md)). Being built there; connects after Stage 80 |
 | Stage 82, The extra actor | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-x1nw0s` ([plan](design/stage-82-plan.md)), which starts from the Stage 79 branch: three chapters, 20 new words, voices. The build, the 197 unit tests, its 168 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 81, whose `rv_s81c_end` must lead on to `rv_s82a_intro`; add its three chapters to the story test then. Stage 83 follows from `rv_s82c_end`. New: `src/world/backstage.ts` (the place `backstage`), the figures `stager` and `comic`, and `tools/voice/make_voice.py` says 活泼 with a full 泼. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 83, The station that hears itself | doing | Claude, 2026-12-31 | On branch `claude/project-thread-gijqlf` ([plan](design/stage-83-plan.md)). Being built there; connects after Stage 82 |
+| Stage 84, The nurse's weather board | doing | Claude, 2026-12-31 | On branch `claude/project-thread-8vsd0t` ([plan](design/stage-84-plan.md)). Being built there; connects after Stage 83 |
 
 ## Stages
 
@@ -137,7 +138,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 81, Applause in an empty hall | doing | - | See "Going on now" |
 | 82, The extra actor | doing | - | See "Going on now" |
 | 83, The station that hears itself | doing | - | See "Going on now" |
-| 84, The nurse's weather board | todo | - | [Plan](design/stage-84-plan.md) ready. Connect after Stage 83 |
+| 84, The nurse's weather board | doing | - | See "Going on now" |
 | 85, A relay with no runners | todo | - | [Plan](design/stage-85-plan.md) ready. Connect after Stage 84 |
 | 86, A forest on the wire | todo | - | [Plan](design/stage-86-plan.md) ready. Connect after Stage 85 |
 | 87, A river of labels | todo | - | [Plan](design/stage-87-plan.md) ready. Connect after Stage 86 |
@@ -187,6 +188,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 84.
 - 2026-12-31, Claude: claimed Stage 83.
 - 2026-12-31, Claude: Stage 82 is built and tested on its branch and waits its turn after Stage 81.
 - 2026-12-31, Claude: Stage 77 is built and tested on its branch and waits its turn after Stage 76.
@@ -196,4 +198,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 79 is built and tested on its branch and waits its turn after Stage 78.
 - 2026-12-31, Claude: claimed Stage 80.
 - 2026-12-31, Claude, scheduled: Stage 43 is on `main` after Stage 42 (`l3s42c_end -> l3s43a_intro`), with 20 new words; every test passed there.
-- 2026-12-31, Claude: Stage 76 is built and tested on its branch and waits its turn after Stage 75.
