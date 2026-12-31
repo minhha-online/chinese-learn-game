@@ -272,9 +272,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | L2 · Goals and mission catalogue | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#l2-goals-placement-and-catalogue). “Today’s practice” in the village, for everyone. Waiting for **Test game**. Not checked: the Vietnamese by a person |
 | L3 · Personal daily route | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#l3-choose-and-play-the-next-route). The suggestion card is hidden (`?suggest=on` shows it; `VITE_SUGGESTIONS=on` turns it on). Waiting for **Test game** |
 | L4 · Pilot and rollout | Claude (accounts thread), 2026-12-31 | doing | [Pilot guide](docs/accounts-pilot.md), queries and a load script are written. **The pilot has not been run**: it needs a hosted project and real testers. Load was measured on a local database only |
-| Accounts on a hosted project: set-up, live checks, pilot preparation | Claude (session bpssdj), 2026-12-31 | doing | The hosted half of A3, A5 and L4, asked for by the person. Steps: [runbook](docs/accounts-runbook.md). Nothing is on for players yet |
+| Accounts on a hosted project: set-up, live checks, pilot preparation | Claude (session bpssdj), 2026-12-31 | blocked | Two free Supabase projects exist with their database; guest play, import, sync, two browsers and offline pass on staging. **Off for players.** Waits for the person: mail service, sign-in settings, repository variables ([where it stands](docs/accounts-runbook.md#where-it-stands)). Not checked: a mailed code, real devices, a hosted restore |
 | Vietnamese of 着 zháo (`hsk4_0920`) | Claude (session bpssdj), 2026-12-31 | on main | Now “bén cháy; ngủ được (睡着); trúng, được”, the person’s wording. The data check, the build and the 340 unit tests pass. Players meet the word in Stage 73, which is not on `main` yet |
-| Vietnamese review of the newest stages | Claude (session bpssdj), 2026-12-31 | doing | Reading only: a list for the person, nothing changed until they agree |
+| Vietnamese review of the newest stages | Claude (session bpssdj), 2026-12-31 | blocked | Stages 54 to 63 are read: [30 mistakes with fixes, 11 choices](docs/vietnamese-review-stages-54-63.md). Nothing is changed until the person agrees |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
 | [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | - | todo | Independent. Claim only `mistakes` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
 | [U02 · Recall beyond handwriting](docs/upgrades/learning.md#u02) | - | todo | Independent. Claim only `recall` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
@@ -302,12 +302,14 @@ What is done, what is going on and what is left. Every AI reads this page first 
 - Play Stages 1 to 20, and say which are approved.
 - Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 20.
 - Have a native speaker listen to the recorded voice.
-- Accounts stay off until you create the Supabase project, set up its mail and add the repository variables: [docs/accounts-runbook.md](docs/accounts-runbook.md). Then comes the [pilot](docs/accounts-pilot.md).
+- Accounts stay off until you set up a mail service and the sign-in settings, then add the repository variables: [docs/accounts-runbook.md](docs/accounts-runbook.md#where-it-stands). Then comes the [pilot](docs/accounts-pilot.md).
+- Say which fixes of the [Vietnamese review](docs/vietnamese-review-stages-54-63.md) you agree with.
 
 ## Latest
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude (session bpssdj): the hosted database for accounts is ready and tested on staging; accounts stay off until the person sets up mail. The Vietnamese of Stages 54 to 63 is reviewed.
 - 2026-12-31, Claude, scheduled: Stages 59 to 63 are connected after Stage 58; waiting for **Test game**.
 - 2026-12-31, Claude: claimed Stage 104.
 - 2026-12-31, Claude: Stage 100 is built and tested on branch `claude/project-thread-kkj104`; it waits for Stage 99.
@@ -317,4 +319,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude (accounts thread): pushed accounts (off until set up), per-word learning records and “Today’s practice” in the village; waiting for **Test game**.
 - 2026-12-31, Claude, scheduled: Stages 54 to 58, the first of HSK 4, are on `main` after Stage 53; every test passed there.
 - 2026-12-31, Claude: Stage 103, the last planned stage, is built and tested on branch `claude/project-thread-acdfuv`; it waits for Stage 102.
-- 2026-12-31, Claude, scheduled: Stage 53 is on `main` after Stage 52; every test passed there.

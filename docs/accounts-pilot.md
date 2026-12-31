@@ -1,6 +1,6 @@
 # Pilot and rollout of accounts and personal paths
 
-Task L4 of [accounts and personal paths](accounts-and-personal-paths.md). **No pilot has been run yet**: no hosted project exists and no player has tried this. This page says what to turn on, in which order, what to measure and when to stop. Setting up, backups and incidents are in the [runbook](accounts-runbook.md).
+Task L4 of [accounts and personal paths](accounts-and-personal-paths.md). **No pilot has been run yet.** The hosted projects exist; accounts are off until the mail sender works ([where it stands](accounts-runbook.md#where-it-stands)). This page says what to turn on, in which order, what to measure and when to stop. Setting up, backups and incidents are in the [runbook](accounts-runbook.md).
 
 ## What players see today
 
@@ -17,6 +17,23 @@ Two repository variables (GitHub → Settings → Secrets and variables → Acti
 - `VITE_SUGGESTIONS=on` shows the card to everybody, `off` chooses nothing. It can be switched either way at any time: the story and the activities do not depend on it.
 
 A tester can see the card before it is on by adding `?suggest=on` to the game's address.
+
+## Ready to start?
+
+| Needed | State, 2026-12-31 |
+|---|---|
+| Hosted projects and database | Ready |
+| The suggestion card hidden | Yes: `VITE_SUGGESTIONS` stays unset. A test in `tests/integration/route.spec.ts` covers it |
+| The numbers below | Every query of `pilot.sql` answers on staging |
+| Mail sender, sign-in settings, repository variables | Waiting for the owner |
+| Two real devices, one an iPhone | Waiting for the owner. GitHub Pages holds one site only, so there is no staging page to open on a phone: test on the public page with accounts on, before inviting anybody |
+| 5 to 10 players for two weeks | Waiting for the owner |
+| A weekly backup from the owner's computer | Waiting for the owner; the free plan makes none |
+| A restore into an empty project | Not done: the free plan's two projects are in use |
+
+What to send to a player:
+
+> Cảm ơn bạn đã chơi thử! Mở https://minhha-online.github.io/chinese-learn-game/ và đăng nhập bằng email: game sẽ gửi cho bạn một mã 6 số. Hãy chơi như bình thường trong hai tuần, trên điện thoại hay máy tính đều được. Nhắn cho mình nếu tiến trình bị mất, nếu dòng “đang chờ đồng bộ” không chịu biến mất, hoặc nếu có chỗ nào khó hiểu.
 
 ## Order
 
@@ -72,4 +89,4 @@ Then: `VITE_SUGGESTIONS=off` for trouble with suggestions. For trouble with sync
 
 ## Still open
 
-A hosted project and its mail sender, two real devices, Safari on an iPhone, the Vietnamese of the new screens read by a native speaker, quota alerts, the pilot itself, and the minutes given for each activity (estimates, to be checked against real play).
+The mail sender, two real devices, Safari on an iPhone, the Vietnamese of the new screens read by a native speaker, quota alerts, the pilot itself, and the minutes given for each activity (estimates, to be checked against real play).
