@@ -129,6 +129,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['价格', '价钱'], ['打折', '降价'], ['支付', '付'], ['商品', '货'], ['购买', '买']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['高价', '低价'], ['现金', '支付'], ['顾客', '商品'], ['打折', '高价'], ['市场', '生意']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the night shift (Stage 68)', () => {
+    for (const [a, b] of [['厂', '工厂'], ['工资', '收入'], ['干活儿', '工作'], ['负责', '管理'], ['细心', '小心']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['细心', '粗心'], ['工厂', '工人'], ['工资', '加班'], ['质量', '标准'], ['赚', '花']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the scale (Stage 67)', () => {
     for (const [a, b] of [['千克', '公斤'], ['数', '数字'], ['加上', '加'], ['共', '一共'], ['大量', '多']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['克', '千克'], ['达到', '超过'], ['减', '加上'], ['够', '不够'], ['少量', '大量'], ['剩', '至少']]) expect(holds(a, b), a + b).toBe(false);

@@ -133,6 +133,8 @@ class Speaker:
             return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("ㄉㄜ5/ㄐ压1", "ㄉㄟ3/ㄐ压1").replace("ㄉㄜ2/ㄐ压1", "ㄉㄟ3/ㄐ压1")
         if "量了体温" in text or "两边的" in text:  # to measure, liáng, not the liàng of 数量; and both sides, with a full biān
             return self.read(text).replace("ㄌ阳4/ㄌㄜ5/ㄊㄧ3", "ㄌ阳2/ㄌㄜ5/ㄊㄧ3").replace("ㄌ阳3ㄅ言5", "ㄌ阳3ㄅ言1")
+        if "一行" in text or "上个月" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
+            return self.read(text).replace("ㄒ应2", "ㄏㄤ2").replace("ㄕㄤ4ㄍㄜ4", "ㄕㄤ4ㄍㄜ5")
         if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过
             return self.read(text).replace("ㄘ我4ㄍ我5", "ㄘ我4ㄍ我4").replace("ㄘ我4/ㄍ我5", "ㄘ我4/ㄍ我4").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5")
         if "一班" in text and "一班车" not in text:  # Class One, not one bus

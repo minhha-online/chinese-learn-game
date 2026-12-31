@@ -1067,6 +1067,27 @@ export const PICTURES: Record<string, Picture> = {
   至少: W('<path d="M8 76H92M50 66V12M34 28L50 12L66 28M20 76V90M50 76V90M80 76V90"/>', '至 tới mức + 少 ít: ÍT NHẤT cũng phải chừng này.', '至 to the point of + 少 few: AT LEAST this much.'),
   少量: W('<path d="M14 20V84H86V20M14 74H86M44 64A5 5 0 1 0 45 64M56 64A5 5 0 1 0 57 64"/>', '少 ít + 量 lượng: MỘT LƯỢNG NHỎ.', '少 few + 量 an amount: a SMALL AMOUNT.'),
   大量: W('<path d="M14 28V90H86V28M14 40Q50 -8 86 40M30 54A5 5 0 1 0 31 54M50 50A5 5 0 1 0 51 50M70 54A5 5 0 1 0 71 54M40 70A5 5 0 1 0 41 70M60 70A5 5 0 1 0 61 70M50 30A5 5 0 1 0 51 30"/>', '大 lớn + 量 lượng: MỘT LƯỢNG LỚN.', '大 big + 量 an amount: a LARGE AMOUNT.'),
+  // Stage 68, The press that works overtime (HSK 4).
+  厂: P('<path d="M12 90V46L34 28V46L56 28V46L78 28V90ZM84 90V10H94V90M26 60H38V74H26ZM52 60H64V74H52"/>', 'Mái che 厂 trên khoảng trống lớn: NHÀ XƯỞNG.', 'A roof, 厂, over a wide open space: a PLANT.'),
+  工厂: W('<path d="M8 90V50L30 34V50L52 34V50L74 34V90ZM80 90V22H90V90M84 14Q78 6 88 4M20 62H34V76H20ZM44 62H58V76H44"/>', '工 công việc + 厂 xưởng: NHÀ MÁY.', '工 work + 厂 a plant: a FACTORY.'),
+  工人: W('<path d="M26 40A24 24 0 0 1 74 40M18 40H82M50 16V28M32 46Q32 68 50 68Q68 68 68 46M18 94Q22 76 50 76Q78 76 82 94"/>', '工 công việc + 人 người: CÔNG NHÂN.', '工 work + 人 a person: a WORKER.'),
+  干活儿: W('<path d="M22 14L60 58M52 66L68 50L88 74Q88 88 74 88ZM10 92H56M14 8L30 6L24 22Z"/>', '干 làm + 活 việc + 儿: LÀM VIỆC tay chân.', '干 to do + 活 work + 儿: to do WORK with your hands.'),
+  打工: W('<path d="M16 40H62V74Q62 88 48 88H30Q16 88 16 74ZM62 48H72Q82 48 82 58Q82 68 62 68M28 30V18M40 30V12M52 30V18"/>', '打 bắt tay vào + 工 việc: đi LÀM THUÊ, LÀM THÊM.', '打 to get at + 工 work: to have a JOB for a while.'),
+  工资: W('<path d="M8 26H92V84H8ZM8 26L50 58L92 26M40 66H60M40 74H60M50 62V80"/>', '工 công + 资 tiền của: TIỀN LƯƠNG.', '工 work + 资 money: WAGES.'),
+  加班: W('<path d="M62 10A28 28 0 1 0 84 48A22 22 0 0 1 62 10ZM18 74V94M8 84H28M40 74H92V94H40Z"/>', '加 thêm + 班 ca làm: TĂNG CA.', '加 to add + 班 a shift: to work OVERTIME.'),
+  辛苦: W('<path d="M50 20A20 20 0 1 0 51 20M38 40H44M56 40H62M42 52Q50 46 58 52M20 94Q24 70 50 70Q76 70 80 94M84 26Q92 38 84 42Q76 38 84 26M16 22Q24 34 16 38Q8 34 16 22"/>', '辛 cay + 苦 đắng: VẤT VẢ.', '辛 hot + 苦 bitter: HARD, tiring.'),
+  收入: W('<path d="M14 52V90H86V52M50 8V64M34 48L50 64L66 48M34 78H66"/>', '收 thu + 入 vào: THU NHẬP.', '收 to gather + 入 in: INCOME.'),
+  赚: P('<path d="M36 30A22 22 0 1 0 37 30M28 44L36 54L44 44M36 54V68M28 58H44M74 90V22M60 38L74 22L88 38"/>', '贝 tiền + 兼 cho biết âm: tiền đẻ thêm tiền, KIẾM TIỀN.', '贝 money + 兼 for the sound: money that grows, to EARN.'),
+  经济: W('<path d="M10 90H92M14 90V66H28V90M38 90V50H52V90M62 90V32H76V90M12 44L40 22L52 30L84 8M70 8H84V22"/>', '经 quản lý + 济 giúp đỡ: lo cho cuộc sống, KINH TẾ.', '经 to run things + 济 to help: the ECONOMY.'),
+  质量: W('<path d="M42 10A32 32 0 1 0 43 10M66 66L92 92M42 24L47 36H60L50 44L54 57L42 49L30 57L34 44L24 36H37Z"/>', '质 bản chất + 量 lượng: tốt hay xấu, CHẤT LƯỢNG.', '质 what it is made of + 量 a measure: QUALITY.'),
+  标准: W('<path d="M6 60H94V88H6ZM20 60V72M34 60V68M48 60V72M62 60V68M76 60V72M30 30L44 44L72 12"/>', '标 cái mốc + 准 chính xác: TIÊU CHUẨN.', '标 a mark + 准 exact: the STANDARD.'),
+  合格: W('<path d="M50 8L60 18L74 14L78 28L92 34L86 48L92 62L78 68L74 82L60 78L50 88L40 78L26 82L22 68L8 62L14 48L8 34L22 28L26 14L40 18ZM32 48L46 62L70 36"/>', '合 khớp + 格 khuôn: khớp khuôn, ĐẠT CHUẨN.', '合 to fit + 格 the frame: UP TO STANDARD.'),
+  严格: W('<path d="M50 14A32 32 0 1 0 51 14M28 34L44 42M72 34L56 42M36 50V54M64 50V54M38 66H62"/>', '严 nghiêm + 格 khuôn phép: NGHIÊM KHẮC.', '严 stern + 格 rules: STRICT.'),
+  负责: W('<path d="M50 6A9 9 0 1 0 51 6M50 24V62M50 34L22 24M50 34L78 24M12 10H88V22H12ZM50 62L34 92M50 62L66 92"/>', '负 vác trên lưng + 责 bổn phận: CHỊU TRÁCH NHIỆM.', '负 to carry + 责 a duty: to be IN CHARGE of it.'),
+  负责人: W('<path d="M14 24H86V92H14ZM42 24V10H58V24M50 36A10 10 0 1 0 51 36M32 78Q34 60 50 60Q66 60 68 78Z"/>', '负责 phụ trách + 人 người: NGƯỜI PHỤ TRÁCH.', '负责 to be in charge + 人 a person: the PERSON IN CHARGE.'),
+  责任: W('<path d="M26 24A8 8 0 1 0 27 24M74 24A8 8 0 1 0 75 24M50 48A7 7 0 1 0 51 48M12 90V58Q12 46 26 46Q36 46 42 68M88 90V58Q88 46 74 46Q64 46 58 68M38 92V80Q38 70 50 70Q62 70 62 80V92"/>', '责 bổn phận + 任 gánh lấy: TRÁCH NHIỆM.', '责 a duty + 任 to take it on: RESPONSIBILITY.'),
+  细心: W('<path d="M40 10A30 30 0 1 0 41 10M62 62L92 92M40 54L26 40A8 8 0 0 1 40 30A8 8 0 0 1 54 40Z"/>', '细 nhỏ, mảnh + 心 lòng: để tâm cả chuyện nhỏ, CẨN THẬN.', '细 fine + 心 the heart: a mind for small things, CAREFUL.'),
+  粗心: W('<path d="M14 10H86V90H14ZM28 28H72M28 44H72M28 60H44M56 56L76 76M76 56L56 76"/>', '粗 thô, to + 心 lòng: bỏ sót chuyện nhỏ, CẨU THẢ.', '粗 rough + 心 the heart: small things slip by, CARELESS.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1108,6 +1129,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 65: 未 of 味, 耳 of 闻, 日 of 香, 口 of 咸, 夋 of 酸, 束 of 辣, the top of 盐, 古 of 苦, what is under the 艹 of 葡 and 萄, 十 of 汁 and 叶, 气 of 汽, 并 of 饼, the right of 巧 */ 味: [3, 4, 5, 6, 7], 闻: [3, 4, 5, 6, 7, 8], 香: [5, 6, 7, 8], 咸: [3, 4, 5], 酸: [7, 8, 9, 10, 11, 12, 13], 辣: [7, 8, 9, 10, 11, 12, 13], 盐: [0, 1, 2, 3, 4], 苦: [3, 4, 5, 6, 7], 葡: [3, 4, 5, 6, 7, 8, 9, 10, 11], 萄: [3, 4, 5, 6, 7, 8, 9, 10], 汁: [3, 4], 叶: [3, 4], 汽: [3, 4, 5, 6], 饼: [3, 4, 5, 6, 7, 8], 巧: [3, 4],
   /* Stage 66: 巾 of 市, two mouths of 品, 贝 of 货, 页 of 顾, 勾 of 购, 勿 of 物, 狂 of 逛, 介 of 价, 各 of 格, 斤 of 折, 氐 of 低, what is under the roof of 金, 又 of 支, 寸 of 付, 直 of 值 */ 市: [2, 3, 4], 品: [3, 4, 5, 6, 7, 8], 货: [4, 5, 6, 7], 顾: [4, 5, 6, 7, 8, 9], 购: [4, 5, 6, 7], 物: [4, 5, 6, 7], 逛: [0, 1, 2, 3, 4, 5, 6], 价: [2, 3, 4, 5], 格: [4, 5, 6, 7, 8, 9], 折: [3, 4, 5, 6], 低: [2, 3, 4, 5, 6], 金: [2, 3, 4, 5, 6, 7], 支: [2, 3], 付: [2, 3, 4], 值: [2, 3, 4, 5, 6, 7, 8, 9],
   /* Stage 67: 里 under 量 and 重, 咅 of 倍, the knife of 剩, 多 of 够 */ 量: [5, 6, 7, 8, 9, 10, 11], 重: [2, 3, 4, 5, 6, 7, 8], 倍: [2, 3, 4, 5, 6, 7, 8, 9], 剩: [10, 11], 够: [5, 6, 7, 8, 9, 10],
+  /* Stage 68: 舌 of 活, 贝 of 资, 赚, 质 and 责, the right of 经, 齐 of 济, 示 of 标, 田 of 细, 且 of 粗 */ 活: [3, 4, 5, 6, 7, 8], 资: [6, 7, 8, 9], 赚: [0, 1, 2, 3], 经: [3, 4, 5, 6, 7], 济: [3, 4, 5, 6, 7, 8], 质: [4, 5, 6, 7], 标: [4, 5, 6, 7, 8], 责: [4, 5, 6, 7], 细: [3, 4, 5, 6, 7], 粗: [6, 7, 8, 9, 10],
   /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 短: [5, 6, 7, 8, 9, 10, 11], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
   /* Stage 30: 佥 of 检 (木 is shared); 灬 fire dots of 照 */ 检: [4, 5, 6, 7, 8, 9, 10],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 
