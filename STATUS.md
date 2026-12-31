@@ -294,6 +294,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [X04 · Daily UI, report and guide integration](docs/upgrades/release.md#x04) | - | blocked | Per-feature gates in release guide. Check [integration queue](docs/upgrades/release.md) before claiming. |
 | [X05 · Mobile and offline integration](docs/upgrades/release.md#x05) | - | blocked | U10 and U11, deployment and account compatibility. Check [integration queue](docs/upgrades/release.md) before claiming. |
 | [X06 · Cross-feature release](docs/upgrades/release.md#x06) | - | blocked | X01–X05 and account release evidence. Check [integration queue](docs/upgrades/release.md) before claiming. |
+| Learning efficiency roadmap | Codex, 2026-12-31 | doing | Planning ten upgrades and independent assignments in `docs/learning-efficiency.md`, with links from README and status. Documentation only. |
 
 ## Waiting for the person
 
