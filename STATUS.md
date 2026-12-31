@@ -189,8 +189,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
 | Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, Phases 1 and 2, 3.1 to 3.3, and the interface of 3.4: `addScene` (`src/world/scenes.ts`) installs a new stage's scene and props without editing `world/picnic.ts`. 3.5 is met so far: old names are still passed on. Left of 3.4: moving the scenes already in `world/picnic.ts`, which waits until the unconnected stage branches (about 40 edit its long lists) are in. Next: Phase 4, the Stage 31 pilot, after **Test game** passes |
 | Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
-| A0 · Protect existing browser saves | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). Pushed to main as d23157dd: the build, the unit tests, the new warning tests, the old-save, story, book, journey, morning, square and picnic browser tests passed here. Waiting for **Test game**. Not checked: a real phone, the Vietnamese by a person |
-| A1 · Local durable saves and offline queue | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#a1-local-durability-and-boundaries). Device database, queue and one writer per account |
+| A0 · Protect existing browser saves | Claude (accounts thread), 2026-12-31 | on main | [Plan](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). The game warns when it cannot save and never writes over a save it cannot read. **Test game** passed (`9208c8d2`). Not checked: a real phone, the Vietnamese by a person |
+| A1 · Local durable saves and offline queue | Claude (accounts thread), 2026-12-31 | on main | [Plan](docs/accounts-and-personal-paths.md#a1-local-durability-and-boundaries). **Test game** passed (`9208c8d2`). Players do not meet it until sign-in (A3); a guest’s save is unchanged. Not checked: a real phone |
 | A2 · Private database and sync API | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#a2-cloud-data-and-api-contract). Migrations and database tests on a local database. A3 to A5 and L1 to L4 follow in this thread, in the plan's order |
 | HSK 5 story, vocabulary and plans for Stages 104–183 | Codex, 2026-12-31 | doing | Design only. Preserve existing stage claims and cover all 1,591 entries |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
@@ -224,6 +224,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: A0 and A1 of the accounts plan are on main; **Test game** passed.
 - 2026-12-31, Claude: claimed Stage 101.
 - 2026-12-31, Claude: claimed Stage 100.
 - 2026-12-31, Claude: built Stage 96 on branch `claude/project-thread-x817zb`; it waits its turn.
@@ -233,4 +234,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 98.
 - 2026-12-31, Claude: claimed Stage 97.
 - 2026-12-31, Claude: Stage 93, The day between two dates, is built and tested on its branch and waits its turn after Stage 92.
-- 2026-12-31, Claude: Stage 91, Three tables and one task, is built and tested on its branch and waits its turn after Stage 90.
