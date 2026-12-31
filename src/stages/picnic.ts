@@ -281,8 +281,12 @@ const story: Record<string, Step> = {};
 /** Is there more to tell? new: not begun yet. more: begun. told: the player is at the end of the last stage there is. */
 export function storyNow(): 'new' | 'more' | 'told' { const s = story[save.at.picnic ?? '']; return !s ? 'new' : /_end$/.test(save.at.picnic) && !s.next ? 'told' : 'more'; }
 
+/** The name of the place each step is played in, as onMeadow was told. */
+const titles = new Map<string, Both>();
+export const titleOfStep = (id: string): Both | undefined => titles.get(id);
 /** Steps that play on this meadow, which begin and end each chapter with a rest in the village. from: the first one of a chapter, where the support is fitted anew. */
 export function onMeadow(steps: Record<string, Step>, from: string, title = V('Chiếc ghế trống', 'The Empty Seat')): void { for (const [id, s] of Object.entries(steps)) {
+  titles.set(id, title);
   const { enter, buttons } = s;
   story[id] = s;
   if (/_(intro|end)$/.test(id)) s.buttons = () => { const list = buttons?.() ?? []; return onTrial() ? list : [...list, { text: V('Nghỉ, về làng', 'Rest, back to the village'), key: list.some(b => b.key === 'N') ? 'G' : 'N', press: leave }]; };

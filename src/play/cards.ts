@@ -775,6 +775,8 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
 /** Meanings too long for a full card. */
 const SHORT: Record<string, Both> = { 了: V('', 'done'), 吗: V('', '...?') };
+/** An open book, for the buttons that open My Words. */
+export const BOOK_ICON = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zM12 6v14"/></svg>';
 /** The words won, and how far each one has come: the card at the end of a stage. */
 export function wonCard(words: readonly string[], o: { clean: number; asked: number }): string {
   const many = words.length > 8 || words.length > 6 && save.lang === 'vi' && words.some(w => hanVietOf(spelled(w))); // a line more on each card
@@ -782,7 +784,8 @@ export function wonCard(words: readonly string[], o: { clean: number; asked: num
     const e = book.get(w), r = save.words[e.id], hv = hanVietOf(spelled(w)), dots = Array.from({ length: tune.learn_kinds }, (_, i) => `<i class="${r && i < r.kinds.length ? 'on' : ''}"></i>`).join('');
     return `<div class="card"><b${!many && spelled(w).length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${drawn(spelled(w))}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
   };
-  return `<h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${many ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
+  const again = T(V('Xem lại các chữ này', 'Review these words'));
+  return `<button class="again" data-own data-book="${words.map(w => book.get(w).id).join(' ')}" aria-label="${again}" title="${again}">${BOOK_ICON}</button><h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${many ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
 }
 
 /** New words, each with the picture that turns into its (first) character. by: another character to show for a word. */

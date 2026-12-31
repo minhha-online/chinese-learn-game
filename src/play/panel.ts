@@ -64,7 +64,12 @@ function fit(card: HTMLElement): void {
   if (r.bottom > low) card.style.maxHeight = `${Math.max(160, innerWidth <= 640 ? low - r.top : 2 * (low - (r.top + r.bottom) / 2))}px`;
 }
 
+const painted: (() => void)[] = [];
+/** Called after every repaint, for what lives beside the panel. */
+export function onPaint(f: () => void): void { painted.push(f); }
+
 export function paintPanel(): void {
+  for (const f of painted) f();
   const inPlay = g.scene === 'play';
   document.documentElement.lang = save.lang;
   document.body.classList.toggle('writing', inPlay && !!q.pad);

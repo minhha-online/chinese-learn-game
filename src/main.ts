@@ -53,6 +53,7 @@ import './stages/land3stage37';
 import './stages/land3stage38';
 import './stages/land3stage39';
 import PLAYERS from '../data/stages/picnic_players.json';
+import { bookOpen } from './book/book';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
 import { drawForge, tickForge } from './play/forge';
@@ -98,6 +99,7 @@ onLang(() => setTitles({}));
 
 /** One sixtieth of a second. */
 function step(): void {
+  if (bookOpen()) { hit.clear(); down.clear(); takeTap(); return; } // the story waits while My Words is open
   if (feelStep(STEP)) return; // keys and taps wait
   g.t += STEP; talk.t = Math.max(0, talk.t - STEP);
   if (hit.has('KeyL')) toggleLang();

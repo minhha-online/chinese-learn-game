@@ -173,6 +173,8 @@ const STEPS: Record<string, Step> = {
   },
 };
 addSteps(STEPS, 'square');
+/** The words the village itself teaches. */
+export const villageWords = (): string[] => [...new Set(Object.values(STEPS).flatMap(s => s.words ?? []))];
 
 /** Steps a visit may start from again. Half-done ones go back to the last safe place. */
 const SAFE: Record<string, string> = { listen: 'meet', carry: 'fetch', ink: 'fetch', lie: 'pigsy', bowl: 'offer', thanks: 'offer', cards: 'free', chase: 'free' };

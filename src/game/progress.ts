@@ -27,6 +27,9 @@ export interface WordRecord {
   step: number;
 }
 
+/** What the player said of a flashcard: 0 again, 1 hard, 2 good, 3 easy. Their own word, never a test result: it only orders practice. */
+export interface Practice { rating: 0 | 1 | 2 | 3; day: number }
+
 export interface GateResult { day: number; asked: number; right: number }
 
 export interface Save {
@@ -40,12 +43,16 @@ export interface Save {
   gates: GateResult[];
   /** The newest first tries of each skill, '1' right and '0' missed (src/game/skill.ts). A save from before this has none: unknown, not weak. */
   skills: Record<Skill, string>;
+  /** Ids of the words the player starred in My Words. A save from before this has none. */
+  favorites: string[];
+  /** The last flashcard rating of each word, by id. */
+  practice: Record<string, Practice>;
 }
 
 /** The numbers these rules use, from data/config.json. */
 export interface Rules { reviewDays: readonly number[]; helpEvery: number; learnKinds: number }
 
-export const newSave = (): Save => ({ v: 1, lang: 'vi', words: {}, at: {}, day: null, gates: [], skills: { listen: '', read: '', write: '' } });
+export const newSave = (): Save => ({ v: 1, lang: 'vi', words: {}, at: {}, day: null, gates: [], skills: { listen: '', read: '', write: '' }, favorites: [], practice: {} });
 const newRecord = (): WordRecord => ({ met: false, heard: 0, read: 0, used: 0, remembered: 0, kinds: [], streak: 0, misses: 0, missed_in: null, escaped: false, last: -1, due: null, step: 0 });
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -62,6 +69,8 @@ export function readSave(text: string | null): Save {
   if (isObject(raw.at)) for (const [k, v] of Object.entries(raw.at)) if (typeof v === 'string') save.at[k] = v;
   if (Array.isArray(raw.gates)) for (const g of raw.gates) if (isObject(g)) save.gates.push({ day: count(g.day), asked: count(g.asked), right: count(g.right) });
   if (isObject(raw.skills)) for (const k of ['listen', 'read', 'write'] as const) { const v = raw.skills[k]; if (typeof v === 'string' && /^[01]*$/.test(v)) save.skills[k] = v; }
+  if (Array.isArray(raw.favorites)) save.favorites = [...new Set(raw.favorites.filter((x): x is string => typeof x === 'string' && /^hsk\d_\d{4}$/.test(x)))];
+  if (isObject(raw.practice)) for (const [id, p] of Object.entries(raw.practice)) if (/^hsk\d_\d{4}$/.test(id) && isObject(p) && (p.rating === 0 || p.rating === 1 || p.rating === 2 || p.rating === 3) && typeof p.day === 'number') save.practice[id] = { rating: p.rating, day: p.day };
   if (isObject(raw.words)) for (const [id, w] of Object.entries(raw.words)) {
     if (!isObject(w) || !/^hsk\d_\d{4}$/.test(id)) continue;
     save.words[id] = {

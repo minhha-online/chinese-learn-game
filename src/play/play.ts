@@ -156,6 +156,8 @@ export function addSteps(more: Record<string, Step>, by: unknown = {}): void {
   Object.assign(steps, more);
 }
 export const step = (): Step => steps[q.id];
+/** Every step there is now, by name (My Words reads which words each stage is about). */
+export const allSteps = (): [string, Step][] => Object.entries(steps);
 export const hasStep = (id: string): boolean => id in steps;
 
 type Hook = () => void;
