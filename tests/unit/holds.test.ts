@@ -113,4 +113,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['航班', '飞机'], ['身份证', '证件'], ['身份证', '证'], ['签证', '证件'], ['背包', '背'], ['背包', '书包']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['国籍', '国际'], ['重', '重:hsk4_0955'], ['降落', '登机'], ['身份证', '签证'], ['首都', '亚洲'], ['减轻', '重:hsk4_0955']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the inn with twenty keys (Stage 60)', () => {
+    for (const [a, b] of [['旅馆', '酒店'], ['窗', '窗户'], ['牌子', '牌'], ['出租', '租'], ['家具', '沙发']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['空', '空:hsk4_0436'], ['订', '定'], ['满', '空:hsk4_0436'], ['大厅', '客厅'], ['房东', '房租'], ['出租', '入住']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

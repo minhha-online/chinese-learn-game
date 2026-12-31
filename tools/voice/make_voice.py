@@ -82,8 +82,9 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        if key in ("hsk4_0021", "hsk4_0120"):  # 背 as bēi, to carry on the back, and 待 as dāi, to stay
-            return {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1"}[key]
+        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4"}  # 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        if key in alone:
+            return alone[key]
         # 啊 that opens a sentence is a cry in the level tone, ā (HSK 4); at the end of one it is light, a (HSK 2).
         if key == "hsk4_0001":
             return "ㄚ1"
