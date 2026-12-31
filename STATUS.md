@@ -179,6 +179,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, scheduled: **Test game** fails on `main` since migration 3.2 (`27298c64`, `house.spec.ts` f_hunt), so no stage can connect. For whoever holds the stage migration: [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4). Stage 41 is in; its row is finished when the tests pass.
 - 2026-12-31, Claude: claimed Stage 72.
 - 2026-12-31, Claude: Stage 68 is built and tested on its branch and waits its turn after Stage 67.
 - 2026-12-31, Claude: claimed Stage 71.
@@ -188,4 +189,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 68.
 - 2026-12-31, Claude: Stage 67 is built and tested on its branch and waits its turn after Stage 66.
 - 2026-12-31, Claude, roadmap thread: My Words, flashcards, daily review, the journey journal, four exercises and the old-tree route are pushed to `main`.
-- 2026-12-31, Claude: Stage 66 is built and tested on its branch and waits its turn after Stage 65.
