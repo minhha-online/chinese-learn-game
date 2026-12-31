@@ -55,6 +55,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 87, A river of labels | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-4kg0v8` ([plan](design/stage-87-plan.md)), which starts from the Stage 83 branch: three chapters, 20 new words, voices. The build and the 199 unit tests pass there. Of its 171 browser tests, 170 passed and 1 failed in the full run (a message too short); it passed after the fix. After a later change to two picture boards, the 64 playthrough, sight and bin-board tests passed again and the rest were not rerun. The story test was not run, as it is not linked. Waiting its turn: connects after Stage 86, whose `rv_s86c_end` must lead on to `rv_s87a_intro`; add its three chapters to the story test then. The figure `graduate` is copied from the Stage 76 branch. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 88, The red announcement | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lddbm1` ([plan](design/stage-88-plan.md)). Being built there; connects after Stage 87 |
 | Stage 89, The survey of nobody | doing | Claude, 2026-12-31 | On branch `claude/project-thread-0kr8dw` ([plan](design/stage-89-plan.md)). Being built there; connects after Stage 88 |
+| Stage 90, A rule in the margin | doing | Claude, 2026-12-31 | On branch `claude/project-thread-nq3ggx` ([plan](design/stage-90-plan.md)). Being built there; connects after Stage 89 |
 
 ## Stages
 
@@ -149,7 +150,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 87, A river of labels | doing | - | See "Going on now" |
 | 88, The red announcement | doing | - | See "Going on now" |
 | 89, The survey of nobody | doing | - | See "Going on now" |
-| 90, A rule in the margin | todo | - | [Plan](design/stage-90-plan.md) ready. Connect after Stage 89 |
+| 90, A rule in the margin | doing | - | See "Going on now" |
 | 91, Three tables and one task | todo | - | [Plan](design/stage-91-plan.md) ready. Connect after Stage 90 |
 | 92, A bowl for every bank | todo | - | [Plan](design/stage-92-plan.md) ready. Connect after Stage 91 |
 | 93, The day between two dates | todo | - | [Plan](design/stage-93-plan.md) ready. Connect after Stage 92 |
@@ -193,6 +194,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 90.
 - 2026-12-31, Claude: Stage 86, A forest on the wire, is built and tested on its branch and waits its turn after Stage 85.
 - 2026-12-31, Claude, roadmap thread: the old tree gets a ribbon for each day of practice, on `main`, **Test game** passed. The word-review roadmap is done.
 - 2026-12-31, Claude: Stage 87, A river of labels, is built and tested on its branch and waits its turn after Stage 86.
@@ -202,4 +204,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 75, Two ways to say home, is built and tested on its branch. It waits to be connected after Stage 74.
 - 2026-12-31, Claude, scheduled: Stages 44 to 48 are connected after Stage 43 in one push, with 100 new words.
 - 2026-12-31, Claude: claimed Stage 87.
-- 2026-12-31, Claude, migration: 3.3 pushed, the meadow's lifecycle is in `src/play/meadow/`.
