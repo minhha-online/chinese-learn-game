@@ -82,7 +82,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4"}  # 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
         if key in alone:
             return alone[key]
         # 啊 that opens a sentence is a cry in the level tone, ā (HSK 4); at the end of one it is light, a (HSK 2).
@@ -131,6 +131,8 @@ class Speaker:
             return self.read(text).replace("ㄉㄞ4/ㄗㄞ4", "ㄉㄞ1/ㄗㄞ4").replace("ㄉㄞ4ㄗㄞ4", "ㄉㄞ1ㄗㄞ4").replace("ㄍ我5/ㄢ1", "ㄍ我4/ㄢ1").replace("ㄉㄜ5/ㄉㄥ3", "ㄉㄟ2/ㄉㄥ3")
         if "过了桥" in text or "得加油" in text:  # to cross, guò, and must, děi
             return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("ㄉㄜ5/ㄐ压1", "ㄉㄟ3/ㄐ压1").replace("ㄉㄜ2/ㄐ压1", "ㄉㄟ3/ㄐ压1")
+        if "量了体温" in text or "两边的" in text:  # to measure, liáng, not the liàng of 数量; and both sides, with a full biān
+            return self.read(text).replace("ㄌ阳4/ㄌㄜ5/ㄊㄧ3", "ㄌ阳2/ㄌㄜ5/ㄊㄧ3").replace("ㄌ阳3ㄅ言5", "ㄌ阳3ㄅ言1")
         if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过
             return self.read(text).replace("ㄘ我4ㄍ我5", "ㄘ我4ㄍ我4").replace("ㄘ我4/ㄍ我5", "ㄘ我4/ㄍ我4").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5")
         if "一班" in text and "一班车" not in text:  # Class One, not one bus

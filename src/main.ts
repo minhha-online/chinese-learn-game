@@ -67,6 +67,7 @@ import './stages/land4stage63';
 import './stages/land4stage64';
 import './stages/land4stage65';
 import './stages/land4stage66';
+import './stages/land4stage67';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
