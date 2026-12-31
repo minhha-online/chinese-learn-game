@@ -43,7 +43,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 75, Two ways to say home | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vr3iyp` ([plan](design/stage-75-plan.md)). Being built there; connects after Stage 74 |
 | Stage 76, The exam nobody failed | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-fm6t8f` ([plan](design/stage-76-plan.md)), which starts from the Stage 72 branch: three chapters, 20 new words, voices. The build and the 194 unit tests pass there, and so do its 171 browser tests (the story test was not run, as it is not linked). Waiting its turn: connects after Stage 75, whose `rv_s75c_end` must lead on to `rv_s76a_intro`; add its three chapters to the story test then. Stage 77 is entered from `rv_s76c_end`. The figures `graduate` (grown-up Rui) and `examiner` are there for later stages. Not checked by a person: the voices, the Vietnamese, the Hán Việt, a real phone |
 | Stage 77, An interview with a machine | doing | Claude, 2026-12-31 | On branch `claude/project-thread-18ntwe` ([plan](design/stage-77-plan.md)). Being built there; connects after Stage 76 |
-| Stage 78, The form with no second line | doing | Claude, 2026-12-31 | On branch `claude/project-thread-hukmea` ([plan](design/stage-78-plan.md)). Being built there; connects after Stage 77 |
+| Stage 78, The form with no second line | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-hukmea` ([plan](design/stage-78-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 194 unit tests pass there, and so do its 176 browser tests (the story test was not run, as it is not linked). Waiting its turn: connects after Stage 77, whose `rv_s77c_end` must lead on to `rv_s78a_intro`; add its three chapters to the story test then. Stage 79 is entered from `rv_s78c_end`. Rui is the figure `graduate`, copied unchanged from the Stage 76 branch, so keep one copy when merging. New: `src/world/formdesk.ts`. Not checked by a person: the voices, the Vietnamese, the Hán Việt, a real phone, how hard it is to play |
 | Stage 79, A story with two authors | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-mbfwg8` ([plan](design/stage-79-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 196 unit tests pass there, and so do its 168 browser tests and the story test (241 together). Waiting its turn: connects after Stage 78, whose `rv_s78c_end` must lead on to `rv_s79a_intro`; add its three chapters to the story test then. Stage 80 follows from `rv_s79c_end`. New: `src/world/magazine.ts`. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 80, A score across the river | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fzcy2g-stage-80` ([plan](design/stage-80-plan.md)). Being built there; connects after Stage 79 |
 
@@ -184,6 +184,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 78 is built and tested on its branch and waits its turn after Stage 77.
 - 2026-12-31, Claude: Stage 79 is built and tested on its branch and waits its turn after Stage 78.
 - 2026-12-31, Claude: claimed Stage 80.
 - 2026-12-31, Claude, scheduled: Stage 43 is on `main` after Stage 42 (`l3s42c_end -> l3s43a_intro`), with 20 new words; every test passed there.
@@ -193,4 +194,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 78.
 - 2026-12-31, Claude: claimed Stage 77.
 - 2026-12-31, Claude, scheduled: Stage 42 is on `main` after Stage 41 (`l3s41c_end -> l3s42a_intro`), with 20 new words; every test passed there.
-- 2026-12-31, Claude: Stage 73 is built and tested on its branch and waits its turn after Stage 72.
