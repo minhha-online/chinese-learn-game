@@ -58,6 +58,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 95, The apology in the sorting tray | doing | Claude, 2026-12-31 | On branch `claude/project-thread-cf1977` ([plan](design/stage-95-plan.md)). Being built there; connects after Stage 94 |
 | Stage 96, A jar of rain | doing | Claude, 2026-12-31 | On branch `claude/project-thread-x817zb` ([plan](design/stage-96-plan.md)). Being built there; connects after Stage 95 |
 | Stage 97, If the line is quiet | doing | Claude, 2026-12-31 | On branch `claude/project-thread-v29kiv` ([plan](design/stage-97-plan.md)). Being built there; connects after Stage 96 |
+| Stage 98, The extra copy | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wwoydk` ([plan](design/stage-98-plan.md)). Being built there; connects after Stage 97 |
 
 ## Stages
 
@@ -160,7 +161,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 95, The apology in the sorting tray | doing | - | See "Going on now" |
 | 96, A jar of rain | doing | - | See "Going on now" |
 | 97, If the line is quiet | doing | - | See "Going on now" |
-| 98, The extra copy | todo | - | [Plan](design/stage-98-plan.md) ready. Connect after Stage 97 |
+| 98, The extra copy | doing | - | See "Going on now" |
 | 99, The race with two finish lines | todo | - | [Plan](design/stage-99-plan.md) ready. Connect after Stage 98 |
 | 100, A hundred voices | todo | - | [Plan](design/stage-100-plan.md) ready. Connect after Stage 99 |
 | 101, The echo in the wire | todo | - | [Plan](design/stage-101-plan.md) ready. Connect after Stage 100 |
@@ -218,6 +219,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 98.
 - 2026-12-31, Claude: claimed Stage 97.
 - 2026-12-31, Claude: Stage 93, The day between two dates, is built and tested on its branch and waits its turn after Stage 92.
 - 2026-12-31, Claude: Stage 91, Three tables and one task, is built and tested on its branch and waits its turn after Stage 90.
@@ -227,4 +229,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 95.
 - 2026-12-31, Claude: Stage 90, A rule in the margin, is built and tested on its branch and waits its turn after Stage 89.
 - 2026-12-31, Claude, migration: a new stage can install its scenery with `addScene` (3.4); old scenes move once waiting stages are in.
-- 2026-12-31, Claude: claimed Stage 94.
