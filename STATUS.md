@@ -152,6 +152,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
+| Stage migration documentation | Codex, 2026-12-31 | doing | Publish the plan and navigation guide. Implementation is unclaimed. |
 
 ## Waiting for the person
 
