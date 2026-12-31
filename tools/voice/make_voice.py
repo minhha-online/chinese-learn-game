@@ -86,6 +86,8 @@ class Speaker:
         # 得 before 想个 is děi, must; 休假 keeps its falling end after 不, and 打算 the full suàn.
         if any(w in text for w in ("得想个", "不休假", "打算")):
             out = out.replace("ㄉㄜ5/ㄒ阳3ㄍㄜ4", "ㄉㄟ3/ㄒ阳3ㄍㄜ5").replace("ㄒ又1ㄐ压3", "ㄒ又1ㄐ压4").replace("ㄉㄚ3ㄙ万5", "ㄉㄚ3ㄙ万4")
+        if any(w in text for w in ("照片", "以上", "聪明", "十一")):
+            out = out.replace("ㄧ3ㄕㄤ5", "ㄧ3ㄕㄤ4").replace("ㄘ中1ㄇ应5", "ㄘ中1ㄇ应2").replace("ㄕ十2ㄧ2", "ㄕ十2ㄧ1")
         return out.replace("外4ㄉㄧ5", "外4ㄉㄧ4").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄓㄠ4ㄒ阳1", "ㄓㄠ4ㄒ阳4").replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
 
     def sounds(self, text, light=False, key=""):
@@ -94,6 +96,8 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
+        if key == "hsk3_0471":  # 只 as zhǐ, only
+            return "ㄓ十3"
         if key == "hsk3_0174":  # 还 as huán, to give back
             return "ㄏ万2"
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light

@@ -93,7 +93,7 @@ The extra invitation belongs to whoever held the camera. Lin turns it over. On t
 ## Handoff and tests
 
 - Claim only Stage 50 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-50`, module `src/stages/land3stage50.ts`, test `tests/integration/land3stage50.spec.ts`. Reserve `l3s50` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s49c_end → `l3s50a_intro`. The incoming owner wires this only after Stage 49 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 49 (`l3s49c_end -> l3s50a_intro`).
 - **Exit** · `l3s50c_end` → l3s51a_intro. Leave the outgoing link for the Stage 51 owner. Preserve Rest and resume.
 - **Specific test** · Test both inclusive boundaries independently and reject a demand for an exact number after an approximate prompt.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.

@@ -105,4 +105,24 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['会议', '开会'], ['办法', '方法'], ['办', '干'], ['决定', '打算'], ['完成', '结束'], ['难题', '问题']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['经理', '同事'], ['办法', '难题'], ['名单', '办公室'], ['要求', '完成'], ['休假', '工作日']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the ferry dock (Stage 49)', () => {
+    for (const [a, b] of [['常', '常常'], ['总', '总是'], ['一直', '总是'], ['久', '好久'], ['遇见', '见面'], ['周末', '星期天']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['河', '海'], ['山', '河'], ['环境', '生活'], ['一直', '直到'], ['平时', '周末'], ['船', '车']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the old classroom (Stage 50)', () => {
+    for (const [a, b] of [['容易', '简单'], ['更', '比较'], ['大概', '几乎'], ['以上', '以下'], ['除了', '以外']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['难', '容易'], ['数学', '认真'], ['更', '以上'], ['比如', '用'], ['回答', '复习']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the print room (Stage 51)', () => {
+    for (const [a, b] of [['聊', '聊天儿'], ['了解', '认识'], ['认得', '认识'], ['明白', '懂'], ['别的', '其他'], ['受', '受到'], ['又', '再']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['一样', '不同'], ['认得', '忘记'], ['别人', '别的'], ['不但', '而且'], ['关系', '影响'], ['好多', '少']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the paper theatre (Stage 52)', () => {
+    for (const [a, b] of [['选', '选择'], ['或', '或者'], ['如果', '的话'], ['可', '可是'], ['可是', '但是'], ['行', '可以'], ['怎样', '怎么样']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['不行', '不用'], ['行', '不行'], ['只能', '只是'], ['怕', '有用'], ['怎么办', '怎样']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the last picture (Stage 53)', () => {
+    for (const [a, b] of [['该', '应该'], ['起', '起床'], ['愿意', '想'], ['为', '为了'], ['咱们', '我们'], ['一块儿', '一起'], ['终于', '最后']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['中', '子'], ['咱们', '他们'], ['当然', '愿意'], ['为了', '重要'], ['一块儿', '最后'], ['最好', '一定']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

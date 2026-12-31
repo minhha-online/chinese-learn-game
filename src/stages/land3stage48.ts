@@ -598,7 +598,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Trong gói chỉ có một tấm ảnh: chiếc phà trên mặt nước lặng, với một ghế trống. Mặt sau là nét chữ của cô Lâm. Tiểu Văn đọc to cho cả phòng nghe.', 'The parcel holds a single photograph: a ferry on still water, with one empty bench. Teacher Lin has written on the back. Xiaowen reads it out to the whole room.'),
   }))),
   l3s48c_end: gala({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PARTY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s49a_intro', watch: () => ROOM, card: () => wonCard(PARTY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s48a_intro') }],
     enter: () => { crowd('glopened', .85, ['cheer', 'cheer', 'cheer']); tomorrow(...PARTY_C); sfx.win(); },
     say: V('Tiểu Văn gói tấm ảnh lại, đặt vào tay bạn: “Nhờ bạn trả cô giúp mình. Cô thích yên tĩnh, chắc cô đang ở bến phà!” Mai mình ra đó tìm cô nhé!', 'Xiaowen wraps the photograph up again and puts it into your hands: “Please take it back to her. She likes the quiet, so she must be at the ferry!” To be continued!'),

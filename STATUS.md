@@ -9,11 +9,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 49, The quiet bank | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 14:09 UTC.** Built and tested on branch `claude/project-thread-vpd3ir-stage-49` ([plan](design/stage-49-plan.md)): its own 167 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 48. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
-| Stage 50, A class of twenty-one | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 14:09 UTC.** Built and tested on branch `claude/project-thread-lndyxd-stage-50` ([plan](design/stage-50-plan.md)): its own 161 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 49, whose `l3s49c_end` must lead on to `l3s50a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
-| Stage 51, The line under the picture | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 14:09 UTC.** Built and tested on branch `claude/project-thread-vpd3ir-stage-51` ([plan](design/stage-51-plan.md)): its own 167 browser tests (6 failed at first; those 6 passed again after the last fix, the other 161 were not run again), the unit tests and the build pass. Waiting its turn: connects after Stage 50. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 52, The invitation that can say no | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 14:09 UTC.** Built and tested on branch `claude/project-thread-0mlsdc-stage-52` ([plan](design/stage-52-plan.md)): 164 browser tests, the unit tests and the story test pass there. Waiting its turn: connects after Stage 51, whose last step must lead on to `l3s52a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
-| Stage 53, One second after | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 14:09 UTC.** Built and tested on branch `claude/project-thread-vpd3ir-stage-53` ([plan](design/stage-53-plan.md)): its own 173 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 52. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
+| Stage 49, The quiet bank | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 48 (`l3s48c_end -> l3s49a_intro`, [plan](design/stage-49-plan.md)), with Stages 49 to 53 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| Stage 50, A class of twenty-one | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 49 (`l3s49c_end -> l3s50a_intro`, [plan](design/stage-50-plan.md)), with Stages 49 to 53 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| Stage 51, The line under the picture | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 50 (`l3s50c_end -> l3s51a_intro`, [plan](design/stage-51-plan.md)), with Stages 49 to 53 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| Stage 52, The invitation that can say no | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 51 (`l3s51c_end -> l3s52a_intro`, [plan](design/stage-52-plan.md)), with Stages 49 to 53 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| Stage 53, One second after | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 52 (`l3s52c_end -> l3s53a_intro`, [plan](design/stage-53-plan.md)), with Stages 49 to 53 in one push: the build, the unit tests, their browser tests and the story test pass. Waiting for **Test game** on `main`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 54, The print that walks | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-54` ([plan](design/stage-54-plan.md)): its own 164 browser tests (3 failed at first; those 3 passed after the fix, the other 161 were not run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 53, whose `l3s53c_end` must lead on to `rv_s54a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 55, A village under a dot | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-55` ([plan](design/stage-55-plan.md)): its own 159 browser tests (1 failed at first; it passed after the fix, and the others were not all run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 54, whose `rv_s54c_end` must lead on to `rv_s55a_intro`; add its three chapters to the story test then. It also changes `src/play/panel.ts`: two loose characters of a line stay together. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 56, The bus with no last stop | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-56` ([plan](design/stage-56-plan.md)): its own 159 browser tests (5 failed at first; those 5 and the rest of the second chapter passed after the fix, the others were not run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 55, whose `rv_s55c_end` must lead on to `rv_s56a_intro`; add its three chapters to the story test then. It also changes `src/play/panel.ts` and the phone buttons in `index.html`: long lines and four sound buttons ran off a phone's screen, in Stages 36, 38, 42 and 47 too. Not checked by a person: voice, Vietnamese and how it plays |
@@ -63,6 +63,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 100, A hundred voices | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kkj104` ([plan](design/stage-100-plan.md)). Being built there; connects after Stage 99 |
 | Stage 101, The echo in the wire | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kui7oc` ([plan](design/stage-101-plan.md)). Being built there; connects after Stage 100 |
 | Stage 102, Lanterns on the night shift | doing | Claude, 2026-12-31 | On branch `claude/project-thread-gj4txb` ([plan](design/stage-102-plan.md)). Being built there; connects after Stage 101 |
+| Stage 103, A letter addressed to you | doing | Claude, 2026-12-31 | On branch `claude/project-thread-acdfuv` ([plan](design/stage-103-plan.md)). Being built there; connects after Stage 102 |
 
 ## Stages
 
@@ -170,7 +171,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 100, A hundred voices | doing | - | See "Going on now" |
 | 101, The echo in the wire | doing | - | See "Going on now" |
 | 102, Lanterns on the night shift | doing | - | See "Going on now" |
-| 103, A letter addressed to you | todo | - | [Plan](design/stage-103-plan.md) ready. Connect after Stage 102 |
+| 103, A letter addressed to you | doing | - | See "Going on now" |
 
 ## Data and other work
 
@@ -225,6 +226,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 103.
+- 2026-12-31, Claude, scheduled: Stages 49 to 53 are connected after Stage 48 in one push, with 97 new words.
 - 2026-12-31, Claude: claimed Stage 102.
 - 2026-12-31, Claude: built Stage 98 on branch `claude/project-thread-wwoydk`; it waits its turn.
 - 2026-12-31, Claude: built Stage 97 on branch `claude/project-thread-v29kiv`; it waits its turn.
@@ -233,5 +236,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 100.
 - 2026-12-31, Claude: built Stage 96 on branch `claude/project-thread-x817zb`; it waits its turn.
 - 2026-12-31, Claude: claimed Stage 99.
-- 2026-12-31, Claude: built Stage 95 on branch `claude/project-thread-cf1977`; it waits its turn.
-- 2026-12-31, Claude: built Stage 94 on branch `claude/project-thread-pughjx`; it waits its turn.
