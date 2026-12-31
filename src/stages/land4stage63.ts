@@ -108,7 +108,7 @@ const REPORTS: Spot<Report>[] = [
 ];
 const FORECASTS: Told<Report>[] = [
   { need: 'todaydown', key: 'rv_s63_to_todaydown', words: ['气温', '零下', '摄氏度'], meant: V('今天的气温是零下五摄氏度: HÔM NAY ÂM năm độ C.', '今天的气温是零下五摄氏度: TODAY it is five BELOW ZERO.'), said: V('Cô dán lên: hôm nay âm năm! Tin tiếp theo.', 'Up it goes: five below today! Next report.') },
-  { need: 'morup', key: 'rv_s63_to_morup', words: ['高温', '气温'], meant: V('明天高温，气温是零上五度: NGÀY MAI ấm hơn, trên không.', '明天高温，气温是零上五度: TOMORROW is warmer, above zero.'), said: V('Đúng ô ngày mai, trên không! Còn hai tin.', 'Tomorrow, above zero: right! Two more.') },
+  { need: 'morup', key: 'rv_s63_to_morup', words: ['气温'], meant: V('明天气温是零上五度: NGÀY MAI trên không, DƯƠNG năm độ.', '明天气温是零上五度: TOMORROW five degrees ABOVE zero.'), said: V('Đúng ô ngày mai, trên không! Còn hai tin.', 'Tomorrow, above zero: right! Two more.') },
   { need: 'mordown', key: 'rv_s63_to_mordown', words: ['低温', '气温', '零下'], meant: V('明天低温，气温是零下五度: NGÀY MAI lạnh, ÂM năm.', '明天低温，气温是零下五度: TOMORROW is cold, five BELOW ZERO.'), said: V('Ai cũng xuýt xoa. Còn tin cuối.', 'Everybody shivers. One left.') },
   { need: 'todayup', key: 'rv_s63_to_todayup', words: ['温度', '摄氏度'], meant: V('今天的温度是零上五摄氏度: HÔM NAY DƯƠNG năm độ C.', '今天的温度是零上五摄氏度: TODAY five degrees ABOVE zero.'), said: V('', '') },
 ];
@@ -563,10 +563,10 @@ const THREE: Record<string, Step> = {
     get only() { return { 吹: PARTS.吹, 凉: PARTS.凉 }; },
     holes: [
       { hz: '吹风', at: 0, caption: V('gió thổi', 'the wind blows'), line: '吹' },
-      { hz: '凉水', at: 0, caption: V('nước mát', 'cool water'), line: '凉' },
+      { hz: '凉水', at: 0, caption: V('nước mát, nguội', 'cool water'), line: '凉' },
       { hz: '很干', at: 1, caption: V('rất khô', 'very dry'), line: DRY },
     ],
-    say: i => [V('Chú thích cạnh cái áo, từ trí nhớ! “Gió THỔI”: chữ đầu, 吹.', 'Write the note by the shirt from memory! “The wind BLOWS”: the first character, 吹.'), V('“Nước MÁT”: chữ đầu, 凉.', '“COOL water”: the first character, 凉.'), V('“Rất KHÔ”: chữ cuối, 干.', '“Very DRY”: the last character, 干.')][i],
+    say: i => [V('Chú thích cạnh cái áo, từ trí nhớ! “Gió THỔI”: chữ đầu, 吹.', 'Write the note by the shirt from memory! “The wind BLOWS”: the first character, 吹.'), V('“Nước MÁT, NGUỘI”: chữ đầu, 凉.', '“COOL water”: the first character, 凉.'), V('“Rất KHÔ”: chữ cuối, 干.', '“Very DRY”: the last character, 干.')][i],
     after: V('Chữ 干 nằm ngay cạnh áo. Giờ điền nốt sổ!', '干 is written beside the shirt. Now fill in the book!'),
   }), .52),
   rv_s63c_jobs: yard(finishing(JOBS, {

@@ -55,7 +55,7 @@ const LINE_A = {
   exact: V('他的手表走得很准: đồng hồ của anh ấy chạy rất CHUẨN.', '他的手表走得很准: his watch is very ACCURATE.'),
   ask: V('请把准确的时间告诉我: hãy cho tôi biết giờ CHÍNH XÁC.', '请把准确的时间告诉我: please tell me the EXACT time.'),
   nine: V('会议九点准时开始: cuộc họp bắt đầu ĐÚNG chín giờ.', '会议九点准时开始: the meeting starts ON TIME at nine.'),
-  pills: V('你每天要按时吃药: hằng ngày phải uống thuốc ĐÚNG GIỜ.', '你每天要按时吃药: take your medicine ON TIME every day.'),
+  pills: V('你每天要按时吃药: hằng ngày uống thuốc đúng giờ đã định, ĐÚNG HẠN.', '你每天要按时吃药: take your medicine ON TIME every day.'),
   early: V('我们必须提前买火车票: phải mua vé tàu TỪ SỚM.', '我们必须提前买火车票: we must buy train tickets IN ADVANCE.'),
 };
 const CALLS_A: Call[] = [

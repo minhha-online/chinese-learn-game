@@ -1,6 +1,6 @@
 # Vietnamese review of Stages 54 to 63
 
-2026-12-31. **List A is applied**, all 30, as the person asked. **Lists B, C and D are not changed**: say which to do ("B1 yes", "all of C").
+2026-12-31. **Lists A, B, C and D are applied**, as the person asked. One choice is still open: B12, 时间表, added after they agreed.
 
 Read: the story lines, hints and signs of the ten newest stages on `main`. This is an AI's reading, not a native speaker's. "Data" is the word whose example sentence has the same mistake in `assets/data/chinese/`; a fix goes into both places.
 
@@ -45,7 +45,16 @@ The longer form of a line (`_not`), the hints and the data have the same fix. Th
 | 29 | `s63_to_morup`, `s63_to_todayup` | năm độ trên không | dương năm độ | The pair of "âm năm độ" |
 | 30 | six lines of Stage 63: `airtemp_not`, `chill_not`, `cooling_not`, `above_not`, `cloud_not`, `cool_not` | Bạn biết không? nhiệt độ … | Bạn biết không? Nhiệt độ … | Capital letter after "?" |
 
-## B. One word, two translations: which do you want?
+## B. One word, two translations
+
+Done as suggested, in the lines, the hints, the word cards and the data. The list below is as the person read it. Where it left a choice open:
+
+- 4: 旅客 and 乘客 are both "hành khách".
+- 5: the hint of 按时 now says "uống thuốc đúng giờ đã định, ĐÚNG HẠN"; the sentence keeps "đúng giờ", because medicine taken "đúng hạn" sounds wrong.
+- 6: left as it was: "bến xe" where 车站 is a station, "trạm" where it is a stop.
+- 7: 动车 is "tàu nhanh D", 高铁 stays "tàu cao tốc".
+- 9: 旅馆 is "nhà trọ", 酒店 stays "khách sạn".
+- 11: the sentence keeps "nguội", the card says "nước mát, nguội". The picture is not changed.
 
 | # | Where | Choice |
 |---|---|---|
@@ -62,7 +71,7 @@ The longer form of a line (`_not`), the hints and the data have the same fix. Th
 | 11 | 凉 | "nguội" in the sentence, "mát" on the card, and the picture is iced water (Stage 63) |
 | 12 | 时间表 | "LỊCH TRÌNH" on the word card, "lịch làm việc" and "bảng giờ" in the sentences (Stage 56). Suggested: "bảng giờ; thời gian biểu" |
 
-## C. Would sound better, not wrong
+## C. Would sound better, not wrong: all done
 
 - `s55_block`, hsk4_0592: "Vùng này là khu dân cư rất nổi tiếng."
 - `s58_bread`, hsk4_0487: "vừa hay" → "tình cờ".
@@ -74,5 +83,7 @@ The longer form of a line (`_not`), the hints and the data have the same fix. Th
 
 ## D. Not Vietnamese, seen on the way
 
-- `s63_to_morup`: the Chinese says 高温 (a hot day) with 零上五度 (5 °C). Five degrees is not hot. The puzzle needs only "tomorrow, above zero", so 高温 could go.
-- `s58_fast`: the English says "We drove" in one line and "we are driving" in the longer one.
+Both done. In the first, 高温 is gone and its four voice clips are made again; no person has listened to them yet.
+
+- `s63_to_morup`: the Chinese said 高温 (a hot day) with 零上五度 (5 °C). Five degrees is not hot. The puzzle needs only "tomorrow, above zero", so 高温 could go. Now: 明天气温是零上五度。
+- `s58_fast`: the English said "We drove" in one line and "we are driving" in the longer one. Now "are driving" in both.

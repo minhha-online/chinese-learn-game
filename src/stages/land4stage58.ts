@@ -84,8 +84,8 @@ const actA = (_: string[], right: boolean): void => { doA(right); if (right) tur
 const ASKS_A: Errand[] = [
   { slots: [['前面', '后面'], ['的公路', '的饭店'], ['堵车了', '开门了']], want: ['前面', '的公路', '堵车了'], about: ['前面', '公路', '堵车'], line: lineOf('rv_s58_ask_jam'), does: actA,
     say: V('Bà lái xe sắp lao thẳng vào đám kẹt. Báo ngay: ĐƯỜNG PHÍA TRƯỚC TẮC RỒI!', 'The driver is heading straight for the jam. Warn her: THE HIGHWAY AHEAD IS JAMMED!'), said: V('Phanh kít! Kịp thời. Vậy đi đường nào bây giờ?', 'The brakes squeal, just in time. So which way now?'),
-    gag: got => told(got.join(''), `${{ 的公路: 'Đường quốc lộ', 的饭店: 'Quán ăn' }[got[1]]} ${{ 前面: 'phía trước', 后面: 'phía sau' }[got[0]]} ${{ 堵车了: 'tắc xe rồi', 开门了: 'mở cửa rồi' }[got[2]]}.`, `The ${{ 的公路: 'highway', 的饭店: 'restaurant' }[got[1]]} ${{ 前面: 'ahead', 后面: 'behind us' }[got[0]]} ${{ 堵车了: 'is jammed', 开门了: 'is open' }[got[2]]}.`, [
-      V('Cả xe ngoái lại nhìn phía sau, đằng trước thì kẹt cứng. PHÍA TRƯỚC là 前面.', 'The whole bus looks back, and in front nothing moves. AHEAD is 前面.'), V('Bát Giới nhảy xuống: “Quán nào? Ta gỡ kẹt cho, bằng miệng!” ĐƯỜNG QUỐC LỘ là 公路.', 'Pigsy jumps off. “Which restaurant? I’ll clear it, with my mouth!” The HIGHWAY is 公路.'), V('Ai cũng ùa lên để xem khai trương, đám kẹt dài gấp đôi. TẮC XE là 堵车.', 'Everybody rushes to the grand opening, and the queue is twice as long. A TRAFFIC JAM is 堵车.')], got, ['前面', '的公路', '堵车了']) },
+    gag: got => told(got.join(''), `${{ 的公路: 'Quốc lộ', 的饭店: 'Quán ăn' }[got[1]]} ${{ 前面: 'phía trước', 后面: 'phía sau' }[got[0]]} ${{ 堵车了: 'tắc đường rồi', 开门了: 'mở cửa rồi' }[got[2]]}.`, `The ${{ 的公路: 'highway', 的饭店: 'restaurant' }[got[1]]} ${{ 前面: 'ahead', 后面: 'behind us' }[got[0]]} ${{ 堵车了: 'is jammed', 开门了: 'is open' }[got[2]]}.`, [
+      V('Cả xe ngoái lại nhìn phía sau, đằng trước thì kẹt cứng. PHÍA TRƯỚC là 前面.', 'The whole bus looks back, and in front nothing moves. AHEAD is 前面.'), V('Bát Giới nhảy xuống: “Quán nào? Ta gỡ kẹt cho, bằng miệng!” ĐƯỜNG QUỐC LỘ là 公路.', 'Pigsy jumps off. “Which restaurant? I’ll clear it, with my mouth!” The HIGHWAY is 公路.'), V('Ai cũng ùa lên để xem khai trương, đám kẹt dài gấp đôi. TẮC ĐƯỜNG là 堵车.', 'Everybody rushes to the grand opening, and the queue is twice as long. A TRAFFIC JAM is 堵车.')], got, ['前面', '的公路', '堵车了']) },
   { slots: [['我们', '他们'], ['走', '错过'], ['高速公路', '飞机场']], want: ['我们', '走', '高速公路'], about: ['我们', '走', '高速', '公路'], line: lineOf('rv_s58_ask_fast'), does: actA,
     say: V('Đường làng thì quanh co. Đề nghị với bà: CHÚNG TA ĐI ĐƯỜNG CAO TỐC!', 'The back roads twist and turn. Tell her: WE TAKE THE EXPRESSWAY!'), said: V('Bà lái xe gật đầu. Nhưng giữa ngã tư có ai đang vẫy tay kìa?', 'The driver nods. But who is waving in the middle of the junction?'),
     gag: got => told(got.join(''), `${{ 我们: 'Chúng ta', 他们: 'Họ' }[got[0]]} ${{ 走: 'đi', 错过: 'lỡ' }[got[1]]} ${{ 高速公路: 'đường cao tốc', 飞机场: 'sân bay' }[got[2]]}.`, `${{ 我们: 'We', 他们: 'They' }[got[0]]} ${{ 走: 'take', 错过: 'miss' }[got[1]]} the ${{ 高速公路: 'expressway', 飞机场: 'airport' }[got[2]]}.`, [
@@ -203,7 +203,7 @@ const ONE: Record<string, Step> = {
       { hz: '十字路口', at: [0, 1, 2, 3], caption: V('ngã tư', 'a crossroads'), line: '十字路口' },
       { hz: '交警', at: [0, 1], caption: V('cảnh sát giao thông', 'a traffic officer'), line: '交警' },
     ],
-    say: i => [V('Vẽ lại bản đồ kẹt xe, từ trí nhớ! “TẮC ĐƯỜNG”: 堵, rồi 车.', 'Draw the map of the jam, from memory! “A TRAFFIC JAM”: 堵, then 车.'), V('“NGÃ TƯ”: 十, 字, 路, rồi 口.', '“A CROSSROADS”: 十, 字, 路, then 口.'), V('“CẢNH SÁT GIAO THÔNG”: 交, rồi 警.', '“A TRAFFIC OFFICER”: 交, then 警.')][i],
+    say: i => [V('Vẽ lại bản đồ tắc đường, từ trí nhớ! “TẮC ĐƯỜNG”: 堵, rồi 车.', 'Draw the map of the jam, from memory! “A TRAFFIC JAM”: 堵, then 车.'), V('“NGÃ TƯ”: 十, 字, 路, rồi 口.', '“A CROSSROADS”: 十, 字, 路, then 口.'), V('“CẢNH SÁT GIAO THÔNG”: 交, rồi 警.', '“A TRAFFIC OFFICER”: 交, then 警.')][i],
     after: V('Bản đồ xong. Bốn ngả đường, bốn tấm biển xám xịt!', 'The map is done. Four ways, and four grey signs!'),
   })),
   rv_s58a_route: yard(heard(OFFICER, filling(WAYS, DIRECTED, {
@@ -241,7 +241,7 @@ const LINE_B = {
   ebike: V('他每天骑电动车去上班: hằng ngày đi làm bằng XE ĐIỆN.', '他每天骑电动车去上班: to work on an ELECTRIC SCOOTER every day.'),
   limit: V('这条路车速不能太快: TỐC ĐỘ XE trên đường này không được quá nhanh.', '这条路车速不能太快: your DRIVING SPEED can’t be too high on this road.'),
   quick: V('这辆车的速度很快: TỐC ĐỘ của chiếc xe này rất nhanh.', '这辆车的速度很快: the SPEED of this car is very high.'),
-  metro: V('前方一公里就是地铁站: PHÍA TRƯỚC một kilômét là ga tàu điện ngầm.', '前方一公里就是地铁站: the underground is one kilometre AHEAD.'),
+  metro: V('前方一公里就是地铁站: PHÍA TRƯỚC một ki-lô-mét là ga tàu điện ngầm.', '前方一公里就是地铁站: the underground is one kilometre AHEAD.'),
   clear: V('外面的雨终于停了: mưa bên ngoài cuối cùng cũng TẠNH, ngừng rồi.', '外面的雨终于停了: the rain has STOPPED at last.'),
   kerb: V('这条路边不能停车: bên đường này không được ĐỖ XE.', '这条路边不能停车: you can’t PARK by this road.'),
   lot: V('超市前面有一个停车场: trước siêu thị có một BÃI ĐỖ XE.', '超市前面有一个停车场: there is a PARKING LOT in front of the supermarket.'),

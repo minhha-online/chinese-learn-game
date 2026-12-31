@@ -634,7 +634,7 @@
     "hanzi": "旅馆",
     "pinyin": "lǚguǎn",
     "meaning": {
-      "vi": "khách sạn; nhà nghỉ",
+      "vi": "nhà trọ; khách sạn nhỏ",
       "en": "hotel; guesthouse"
     },
     "hsk_level": 4,
@@ -642,7 +642,7 @@
       "hanzi": "这家旅馆离火车站很近。",
       "pinyin": "Zhè jiā lǚguǎn lí huǒchēzhàn hěn jìn.",
       "meaning": {
-        "vi": "Khách sạn này rất gần ga tàu hỏa.",
+        "vi": "Nhà trọ này rất gần ga tàu hỏa.",
         "en": "This hotel is very close to the train station."
       }
     }
@@ -660,7 +660,7 @@
       "hanzi": "我回家的时候正好路过那家面包店。",
       "pinyin": "Wǒ huíjiā de shíhou zhènghǎo lùguò nà jiā miànbāodiàn.",
       "meaning": {
-        "vi": "Lúc về nhà tôi vừa hay đi ngang qua tiệm bánh mì đó.",
+        "vi": "Lúc về nhà tôi tình cờ đi ngang qua tiệm bánh mì đó.",
         "en": "On my way home, I happened to pass by that bakery."
       }
     }
