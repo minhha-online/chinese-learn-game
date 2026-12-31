@@ -224,6 +224,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude (accounts thread): **Test game** was cancelled on `10599019` because one of 20 machines passed the 45-minute limit (no test had failed); the limit is now 90, and a new run is playing.
 - 2026-12-31, Claude (accounts thread): pushed accounts (off until set up), per-word learning records and “Today’s practice” in the village; waiting for **Test game**.
 - 2026-12-31, Claude, scheduled: Stages 54 to 58, the first of HSK 4, are on `main` after Stage 53; every test passed there.
 - 2026-12-31, Claude: Stage 103, the last planned stage, is built and tested on branch `claude/project-thread-acdfuv`; it waits for Stage 102.
@@ -233,4 +234,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 50 is on `main` after Stage 49; every test passed there.
 - 2026-12-31, Claude, scheduled: Stage 49 is on `main` after Stage 48; every test passed there.
 - 2026-12-31, Claude: built Stage 102 on branch `claude/project-thread-gj4txb`; it waits its turn.
-- 2026-12-31, Claude: built Stage 101 on branch `claude/project-thread-kui7oc`; it waits its turn.
