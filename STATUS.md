@@ -34,7 +34,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 62, The waterfall on a stamp | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-6gy73z` ([plan](design/stage-62-plan.md)): its own 159 browser tests (one sentence was reworded after the first run so that it wraps well on a phone, and the 39 tests of its first chapter were run again), the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 61, whose `rv_s61c_end` must lead on to `rv_s62a_intro`; add its three chapters to the story test then. It reuses the boat of `src/world/ferry.ts`. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 63, Rain on a dry day | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vpd3ir-stage-63` ([plan](design/stage-63-plan.md)). Built there: three chapters, 20 new words, voices; its 160 browser tests and 186 unit tests passed. Waiting its turn: connects after Stage 62. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 64, Breakfast at midnight | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-b7tkkh` ([plan](design/stage-64-plan.md)), which starts from the Stage 63 branch: three chapters, 20 new words, voices. Its 160 browser tests, the story test, the 187 unit tests and the build pass there. Waiting its turn: connects after Stage 63, whose `rv_s63c_end` must lead on to `rv_s64a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 65, The missing flavour | doing | Claude, 2026-12-31 | On branch `claude/project-thread-rrki91` ([plan](design/stage-65-plan.md)). Being built there; connects after Stage 64 |
+| Stage 65, The missing flavour | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-rrki91` ([plan](design/stage-65-plan.md)), which starts from the Stage 64 branch: three chapters, 20 new words, voices. Its 164 browser tests, the story test, the 188 unit tests and the build pass there. Waiting its turn: connects after Stage 64, whose `rv_s64c_end` must lead on to `rv_s65a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 
 ## Stages
 
@@ -173,6 +173,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 65 is built and tested on its branch and waits its turn after Stage 64.
 - 2026-12-31, Claude, scheduled: Stage 40 is connected after Stage 39 (`l3s39c_end -> l3s40a_intro`), with 20 new words.
 - 2026-12-31, Claude: claimed Stage 65.
 - 2026-12-31, Claude: Stage 64 is built and tested on its branch and waits its turn after Stage 63.
