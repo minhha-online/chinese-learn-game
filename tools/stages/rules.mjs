@@ -50,7 +50,7 @@ export function stagesIn({ code, legacy, records }) {
 
 /** A first record for a stage in flat files, from its own code: the scenery it imports, the speech it uses and the test with its name. */
 export function guess(paths, { code, lines, tests }) {
-  const text = paths.map(p => code.get(p)).join('\n'), said = new Set([...text.matchAll(/['"`]([a-z]\w*)['"`]/g)].map(m => m[1])), shared = ['scene', 'models', 'picnic'];
+  const text = paths.map(p => code.get(p)).join('\n'), said = new Set([...text.matchAll(/['"`]([a-z]\w*)['"`]/g)].map(m => m[1])), shared = ['scene', 'scenes', 'models', 'picnic'];
   const world = [...new Set([...text.matchAll(/from '\.\.\/world\/(\w+)'/g)].map(m => m[1]))], own = world.filter(w => !shared.includes(w) && paths.some(p => p.includes(w))), other = world.filter(w => !shared.includes(w));
   const best = [...lines].map(([path, keys]) => [path, keys.filter(k => said.has(k)).length]).sort((a, b) => b[1] - a[1])[0];
   return {

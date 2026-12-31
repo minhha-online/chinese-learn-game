@@ -31,6 +31,8 @@ No job belongs to one AI. Take any unclaimed work in `STATUS.md`, and write your
 | The way from one stage to the next, or a save | `tests/integration/story.spec.ts`, `tests/integration/old_saves.spec.ts` and `src/stages/picnic.ts` |
 | A new stage | Its plan in `design/`, and the newest stage as an example |
 
+New scenery goes in its own world file and is installed with `addScene` (`src/world/scenes.ts`, props named `s<stage>_…`), so `src/world/picnic.ts` stays unchanged.
+
 Leave `prototypes/`, `research/`, `production/`, `studio-tests/`, `docs/engine-reference/` and `.claude/` out, unless the work is about them.
 
 ## One connected story
