@@ -186,7 +186,25 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
 | A0 · Protect existing browser saves | Claude (accounts thread), 2026-12-31 | doing | [First assignment](docs/accounts-and-personal-paths.md#a0-stop-silent-failures). Cover read and write failures, preserve old saves and show a bilingual warning. Next A1 and A2. |
 | HSK 5 story, vocabulary and plans for Stages 104–183 | Codex, 2026-12-31 | doing | Design only. Preserve existing stage claims and cover all 1,591 entries |
-| Parallel upgrade roadmap | Codex, 2026-12-31 | doing | Documentation only. Split independent work outside the account plan, grammar data and stage migrations. |
+| Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
+| [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | - | todo | Independent. Claim only `mistakes` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U02 · Recall beyond handwriting](docs/upgrades/learning.md#u02) | - | todo | Independent. Claim only `recall` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U03 · Grammar puzzles](docs/upgrades/learning.md#u03) | - | todo | Independent. Claim only `grammar` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U04 · Language and media audit](docs/upgrades/learning.md#u04) | - | todo | Independent. Claim only `audit` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U05 · World restoration](docs/upgrades/world.md#u05) | - | todo | Independent. Claim only `restoration` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U06 · NPC memory](docs/upgrades/world.md#u06) | - | todo | Independent. Claim only `dialogue` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U07 · Growing companion](docs/upgrades/world.md#u07) | - | todo | Independent. Claim only `companion` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U08 · Daily adventure presentation](docs/upgrades/world.md#u08) | - | todo | Independent. Claim only `briefing` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U09 · Weekly learning report](docs/upgrades/world.md#u09) | - | todo | Independent. Claim only `report` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U10 · Mobile performance](docs/upgrades/delivery.md#u10) | - | todo | Independent. Claim only `mobile` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U11 · Install and offline regions](docs/upgrades/delivery.md#u11) | - | todo | Independent. Claim only `offline` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U12 · Chinese explanations](docs/upgrades/delivery.md#u12) | - | todo | Independent. Claim only `guide` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [X01 · Learning integration](docs/upgrades/release.md#x01) | - | blocked | L1 and U01–U03, U04 review. Check [integration queue](docs/upgrades/release.md) before claiming. |
+| [X02 · Activity catalogue integration](docs/upgrades/release.md#x02) | - | blocked | X01 and L2, approved content. Check [integration queue](docs/upgrades/release.md) before claiming. |
+| [X03 · World and dialogue integration](docs/upgrades/release.md#x03) | - | blocked | U05–U07, verified save boundary. Check [integration queue](docs/upgrades/release.md) before claiming. |
+| [X04 · Daily UI, report and guide integration](docs/upgrades/release.md#x04) | - | blocked | Per-feature gates in release guide. Check [integration queue](docs/upgrades/release.md) before claiming. |
+| [X05 · Mobile and offline integration](docs/upgrades/release.md#x05) | - | blocked | U10 and U11, deployment and account compatibility. Check [integration queue](docs/upgrades/release.md) before claiming. |
+| [X06 · Cross-feature release](docs/upgrades/release.md#x06) | - | blocked | X01–X05 and account release evidence. Check [integration queue](docs/upgrades/release.md) before claiming. |
 
 ## Waiting for the person
 
@@ -199,6 +217,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Codex: published the [parallel upgrades](docs/parallel-upgrades.md). U01–U12 can start separately. X01–X06 wait for their dependencies.
 - 2026-12-31, Claude: claimed Stage 96.
 - 2026-12-31, Claude: Stage 92, A bowl for every bank, is built and tested on its branch and waits its turn after Stage 91.
 - 2026-12-31, Claude: claimed Stage 95.
@@ -208,4 +227,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Codex: published the [account and personal learning path plan](docs/accounts-and-personal-paths.md). Start with A0. Implementation remains to do.
 - 2026-12-31, Claude: Stage 89, The survey of nobody, is built and tested on its branch and waits its turn after Stage 88.
 - 2026-12-31, Claude: claimed Stage 93.
-- 2026-12-31, Claude, scheduled: Stages 44 to 48 are on `main`; every test passed there.

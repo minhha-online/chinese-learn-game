@@ -8,6 +8,7 @@ A story game for learning Chinese, played in the browser, with help in Vietnames
 - **How to work with the AIs:** [docs/working-with-ais.md](docs/working-with-ais.md)
 - [Find a stage’s code, scenery, dialogue and tests](docs/stages.md)
 - [Accounts, reliable saves and personal learning paths — implementation plan](docs/accounts-and-personal-paths.md)
+- [Parallel upgrades — 12 independent assignments and 6 integration tasks](docs/parallel-upgrades.md)
 - [Stage migration plan and first assignment](docs/stage-migration-plan.md)
 
 To play it from the code: `npm ci`, then `npm run dev`.
