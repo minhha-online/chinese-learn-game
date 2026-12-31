@@ -113,4 +113,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['容易', '简单'], ['更', '比较'], ['大概', '几乎'], ['以上', '以下'], ['除了', '以外']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['难', '容易'], ['数学', '认真'], ['更', '以上'], ['比如', '用'], ['回答', '复习']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the print room (Stage 51)', () => {
+    for (const [a, b] of [['聊', '聊天儿'], ['了解', '认识'], ['认得', '认识'], ['明白', '懂'], ['别的', '其他'], ['受', '受到'], ['又', '再']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['一样', '不同'], ['认得', '忘记'], ['别人', '别的'], ['不但', '而且'], ['关系', '影响'], ['好多', '少']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

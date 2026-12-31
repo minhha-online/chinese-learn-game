@@ -60,6 +60,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 48 | [The guest nobody announced](../design/stage-48-plan.md) | [land3stage48](../src/stages/land3stage48.ts) | [gala](../src/world/gala.ts) | [gala](../data/stages/gala_lines.json) | [land3stage48](../tests/integration/land3stage48.spec.ts) | l3s48a, l3s48b, l3s48c |
 | 49 | [The quiet bank](../design/stage-49-plan.md) | [land3stage49](../src/stages/land3stage49.ts) | [ferry](../src/world/ferry.ts) | [ferry](../data/stages/ferry_lines.json) | [land3stage49](../tests/integration/land3stage49.spec.ts) | l3s49a, l3s49b, l3s49c |
 | 50 | [A class of twenty-one](../design/stage-50-plan.md) | [land3stage50](../src/stages/land3stage50.ts) | [tally](../src/world/tally.ts) | [tally](../data/stages/tally_lines.json) | [land3stage50](../tests/integration/land3stage50.spec.ts) | l3s50a, l3s50b, l3s50c |
+| 51 | [The line under the picture](../design/stage-51-plan.md) | [land3stage51](../src/stages/land3stage51.ts) | [press](../src/world/press.ts) | [press](../data/stages/press_lines.json) | [land3stage51](../tests/integration/land3stage51.spec.ts) | l3s51a, l3s51b, l3s51c |
 <!-- /stages -->
 
 ## What to open next

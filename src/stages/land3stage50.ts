@@ -591,7 +591,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Tấm thiệp thừa là của người cầm máy ảnh. Cô Lâm lật mặt sau: dòng một đã có tên cô, viết bằng bút chì. Bên dưới còn một dòng trống nữa. “Dòng này,” cô nói khẽ, “dành cho người viết chú thích dưới bức ảnh.”', 'The extra invitation belongs to whoever held the camera. Lin turns it over. Her own name is on the first line, in pencil. Below it is a second blank line. “That one,” she says softly, “is for whoever wrote the caption.”'),
   }))),
   l3s50c_end: inside({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(TALLY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s51a_intro', watch: () => ROOM, card: () => wonCard(TALLY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s50a_intro') }],
     enter: () => { show('ctback', -2.9, -3.9, .92); lin(-.5, -2.7, { r: .2, mood: 'cheer' }); head(1.9, -2.6, { r: -.3, mood: 'cheer' }); place(4.9, .6); tomorrow(...TALLY_C); sfx.win(); later(.6, () => say(lineOf('l3s50_who'))); },
     say: V('Lớp hai mươi mốt người, đếm đủ rồi! Nhưng ai đã viết dòng “Mọi người đều ở đây”? Quỷ Nuốt Chữ bỗng im lặng lạ thường. Mai mình hỏi nó nhé!', 'A class of twenty-one, and all of them counted! But who wrote “We are all here”? The Word-Eater has gone strangely quiet. To be continued!'),
