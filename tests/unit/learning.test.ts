@@ -2,7 +2,8 @@
 import { describe, expect, it } from 'vitest';
 import config from '../../data/config.json';
 import { localDay, type Attempt } from '../../src/learning/events';
-import { addLearning, readLearning } from '../../src/learning/local';
+import { LEARNING_FLAG, noteSum, readSums } from '../../src/learning/local';
+import { newSave } from '../../src/game/progress';
 import { keyOf, reduce, supportOf, WINDOW } from '../../src/learning/mastery';
 import { makeRecorder, type Asked } from '../../src/learning/recorder';
 import { makeCoordinator } from '../../src/storage/coordinator';
@@ -90,15 +91,27 @@ describe('the learner’s day', () => {
 });
 
 describe('where records are kept', () => {
-  const box = () => { const m = new Map<string, string>(); return { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v) }; };
-  it('keeps a guest’s sums and newest events, and starts over from an unreadable store', () => {
-    const store = box(), { got, rec } = setup();
-    for (let i = 0; i < 520; i++) { rec.open(); rec.solved([WATER], [], listen); }
-    for (const e of got) addLearning(store, e);
-    expect(readLearning(store).events).toHaveLength(500);
-    expect(readLearning(store).summaries[keyOf(WATER, 'listen')].attempts).toBe(520);
-    store.setItem('stolen-words-learning', '{');
-    expect(readLearning(store).events).toEqual([]);
+  it('keeps a guest’s sums among the save’s flags, short, and the same as an account’s', () => {
+    const save = newSave(), { got, rec } = setup();
+    for (let i = 0; i < 40; i++) { rec.open(); if (i % 3 === 0) rec.hint([WATER], listen); else if (i % 3 === 1) rec.missed([WATER], listen); rec.solved([WATER], [], listen); rec.open(); rec.solved([WATER], [], { kind: 'T13', source: 'story' }); }
+    for (const e of got) noteSum(save, e);
+    const kept = readSums(save), full = reduce(got);
+    for (const key of Object.keys(full)) {
+      const { recent, ...rest } = full[key], { recent: short, ...same } = kept[key];
+      expect(same).toEqual(rest);
+      expect(short.map(o => o.ok)).toEqual(recent.map(o => o.ok));
+    }
+    expect(Object.keys(kept)).toEqual(Object.keys(full));
+    expect(save.at[LEARNING_FLAG].length).toBeLessThan(400);
+  });
+
+  it('writes nothing for a word only seen, and drops a line it cannot read', () => {
+    const save = newSave(), { got, rec } = setup();
+    rec.exposure([WATER], listen);
+    expect(noteSum(save, got[0])).toBe(false);
+    expect(save.at[LEARNING_FLAG]).toBeUndefined();
+    save.at[LEARNING_FLAG] = `nonsense;${WATER} listen:2,1,0,,,10,`;
+    expect(readSums(save)).toEqual({ [keyOf(WATER, 'listen')]: expect.objectContaining({ attempts: 2, unaided: 1 }) });
   });
 
   it('writes a miss with the save it belongs to, so that a closed page keeps both or neither', async () => {

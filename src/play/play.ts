@@ -12,7 +12,7 @@ import type { Both } from '../game/types';
 import { makeKeeper } from '../storage/keeper';
 import { deviceZone, account } from '../account/active';
 import { localDay } from '../learning/events';
-import { addLearning } from '../learning/local';
+import { noteSum } from '../learning/local';
 import { makeRecorder, type Asked } from '../learning/recorder';
 import { newId, sandboxOf } from '../storage/scope';
 import { CONTENT_VERSION } from '../storage/types';
@@ -141,8 +141,8 @@ export const recorder = makeRecorder({
   newId, content: CONTENT_VERSION, now: () => Date.now(), day: at => localDay(at, account?.timeZone ?? deviceZone()),
   emit: e => {
     if (sandbox === 'day' || sandbox === 'trial' || onTrial()) return;
-    // They go with the next save, and never stand in its way.
-    if (account) account.record(e); else try { addLearning(localStorage, e); } catch { /* no store */ }
+    // Both go with the next save: an account's events beside it, a guest's sums among its flags.
+    if (account) account.record(e); else noteSum(save, e);
   },
 });
 
