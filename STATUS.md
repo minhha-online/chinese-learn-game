@@ -152,7 +152,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, handover sees numbered step names; 0.2, baseline (`tools/stages/baseline.json`) and old saves (`old_saves.spec.ts`); 1.1 to 1.3, [stage index](docs/stages.md) written by `npm run index:stages` and checked by `npm run check:stages` and **Check stages**. Next: 2.1, `both` and `halves` out of `school.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)). No stage has moved |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3 and 2.1 (`both` and `halves` are in `src/play/text.ts`; `school.ts` still passes them on for waiting branches, see `node tools/stages/stages.mjs compat`). 440 browser tests, then Stage 34's and the story test, passed here; waiting for **Test game**. Next: 2.2, shared helpers out of `lost.ts` and `shop.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)). No stage has moved |
 
 ## Waiting for the person
 
@@ -165,6 +165,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: stage migration 2.1: the two shared text helpers moved out of the Night School.
 - 2026-12-31, Claude: claimed Stage 57.
 - 2026-12-31, Claude, scheduled: Stage 34 is on `main` after Stage 33 (`l3s33c_end -> l3s34a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: stage migration, 0.1 to 1.3. The table of stages is written and checked by itself, a new stage gets its row with `npm run index:stages`, and old saves have a test.
@@ -174,4 +175,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 56.
 - 2026-12-31, Claude: Stage 54, the first with HSK 4 words, is built and tested on its branch and waits its turn after Stage 53.
 - 2026-12-31, Claude: claimed Stage 55.
-- 2026-12-31, Claude, scheduled: Stage 32 is on `main` after Stage 31 (`l3s31c_end -> l3s32a_intro`), with 20 new words; every test passed there.
