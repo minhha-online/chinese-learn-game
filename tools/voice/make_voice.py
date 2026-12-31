@@ -88,6 +88,8 @@ class Speaker:
             out = out.replace("ㄉㄜ5/ㄒ阳3ㄍㄜ4", "ㄉㄟ3/ㄒ阳3ㄍㄜ5").replace("ㄒ又1ㄐ压3", "ㄒ又1ㄐ压4").replace("ㄉㄚ3ㄙ万5", "ㄉㄚ3ㄙ万4")
         if any(w in text for w in ("照片", "以上", "聪明", "十一")):
             out = out.replace("ㄧ3ㄕㄤ5", "ㄧ3ㄕㄤ4").replace("ㄘ中1ㄇ应5", "ㄘ中1ㄇ应2").replace("ㄕ十2ㄧ2", "ㄕ十2ㄧ1")
+        if any(w in text for w in ("啊，", "这只鞋", "两只大", "太干了", "纸底下")):  # 只 counts, zhī; 干 is dry, gān (Stage 54)
+            out = out.replace("ㄚ5,", "ㄚ1,").replace("ㄓㄜ4/ㄓ十3", "ㄓㄜ4/ㄓ十1").replace("ㄌ阳2ㄓ十3", "ㄌ阳3ㄓ十1").replace("ㄍㄢ4/ㄌㄜ5", "ㄍㄢ1/ㄌㄜ5").replace("ㄉㄧ3ㄒ压4", "ㄉㄧ3ㄒ压5")
         return out.replace("外4ㄉㄧ5", "外4ㄉㄧ4").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄓㄠ4ㄒ阳1", "ㄓㄠ4ㄒ阳4").replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
 
     def sounds(self, text, light=False, key=""):
@@ -98,6 +100,8 @@ class Speaker:
             return "ㄉㄟ3"
         if key == "hsk3_0471":  # 只 as zhǐ, only
             return "ㄓ十3"
+        if key == "hsk4_0001":  # 啊 as a cry is ā; at the end of a sentence it is light
+            return "ㄚ1"
         if key == "hsk3_0174":  # 还 as huán, to give back
             return "ㄏ万2"
         # 哪个 and 哪些 are read něige and něixiē by the model's dictionary; the word list writes nǎge and nǎxiē, as 哪儿 is nǎr. 早上 is written with a light
@@ -122,7 +126,13 @@ class Speaker:
             return self.read(text).replace("ㄅㄨ2ㄗㄤ4", "ㄅㄨ4ㄗㄤ1").replace("ㄗㄤ4", "ㄗㄤ1").replace("ㄙㄠ3ㄉㄧ5", "ㄙㄠ3ㄉㄧ4")
         if text.rstrip("。") == "教":
             return "ㄐ要1"
-        if "一班" in text:
+        if "目的地" in text:  # 地 is a place here, dì, not the light de
+            return self.read(text).replace("ㄇㄨ4ㄉㄧ4ㄉㄧ5", "ㄇㄨ4ㄉㄧ4ㄉㄧ4")
+        if "过了桥" in text or "得加油" in text:  # to cross, guò, and must, děi
+            return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("ㄉㄜ5/ㄐ压1", "ㄉㄟ3/ㄐ压1").replace("ㄉㄜ2/ㄐ压1", "ㄉㄟ3/ㄐ压1")
+        if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过
+            return self.read(text).replace("ㄘ我4ㄍ我5", "ㄘ我4ㄍ我4").replace("ㄘ我4/ㄍ我5", "ㄘ我4/ㄍ我4").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5")
+        if "一班" in text and "一班车" not in text:  # Class One, not one bus
             return self.read(text).replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
         if any(w in text for w in ("她教", "画画", "介绍")):
             return self.read(text).replace("ㄊㄚ1/ㄐ要4", "ㄊㄚ1/ㄐ要1").replace("ㄏ穵4ㄏ穵5", "ㄏ穵4ㄏ穵4").replace("ㄐㄝ4ㄕㄠ5", "ㄐㄝ4ㄕㄠ4")
