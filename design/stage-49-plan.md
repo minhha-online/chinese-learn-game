@@ -93,7 +93,7 @@ Lin takes the ticket. “You invited the photographer. Did anyone count the one 
 ## Handoff and tests
 
 - Claim only Stage 49 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-49`, module `src/stages/land3stage49.ts`, test `tests/integration/land3stage49.spec.ts`. Reserve `l3s49` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s48c_end → `l3s49a_intro`. The incoming owner wires this only after Stage 48 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 48 (`l3s48c_end -> l3s49a_intro`).
 - **Exit** · `l3s49c_end` → l3s50a_intro. Leave the outgoing link for the Stage 50 owner. Preserve Rest and resume.
 - **Specific test** · A skipped animation must still preserve the correct start and end. Introduce Lin in person here, never earlier in the present-day route.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
