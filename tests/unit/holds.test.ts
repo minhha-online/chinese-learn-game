@@ -109,4 +109,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['道路', '路'], ['道路', '公路'], ['十字路口', '路口'], ['车速', '速度'], ['前方', '前面'], ['停车', '停'], ['加油站', '加油']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['堵车', '停车'], ['路过', '错过'], ['加油', '停车'], ['前方', '旁边'], ['高速', '慢'], ['桥', '路']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the suitcase in the sky (Stage 59)', () => {
+    for (const [a, b] of [['航班', '飞机'], ['身份证', '证件'], ['身份证', '证'], ['签证', '证件'], ['背包', '背'], ['背包', '书包']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['国籍', '国际'], ['重', '重:hsk4_0955'], ['降落', '登机'], ['身份证', '签证'], ['首都', '亚洲'], ['减轻', '重:hsk4_0955']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
