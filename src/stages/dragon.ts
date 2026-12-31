@@ -9,13 +9,13 @@ import { hunt } from '../play/crowd';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, solved, to, type Focus, type Step, type Target } from '../play/play';
+import { both } from '../play/text';
 import { clearCloth, scenery, spread, type Guest, type Thing } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
 import { craft, fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
 import { about, at, beside, child, readable } from './lost';
 import { itsName } from './name';
 import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { both } from './school';
 import { ROOM, close, hears, its, shine, thing } from './shop';
 
 /** The new words of the three chapters. */

@@ -93,7 +93,7 @@ Inside the lid is a tailor's pattern. A person has been cut neatly out of the ce
 ## Handoff and tests
 
 - Claim only Stage 36 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-36`, module `src/stages/land3stage36.ts`, test `tests/integration/land3stage36.spec.ts`. Reserve `l3s36` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s35c_end → `l3s36a_intro`. The incoming owner wires this only after Stage 35 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 35 (`l3s35c_end -> l3s36a_intro`).
 - **Exit** · `l3s36c_end` → l3s37a_intro. Leave the outgoing link for the Stage 37 owner. Preserve Rest and resume.
 - **Specific test** · Check that equivalent units never compete as exclusive answers. Show a scale demonstration before the unscored equivalence line.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
