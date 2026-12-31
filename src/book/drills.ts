@@ -7,7 +7,7 @@ import { deal, done, newRound, rate, type Round } from '../game/flashcards';
 import { practised } from '../game/ribbons';
 import type { Word } from '../game/words';
 import { drawn, rich } from '../play/panel';
-import { RULES, T, V, save, store, today } from '../play/play';
+import { RULES, T, V, recorder, save, store, today } from '../play/play';
 import { dialog, el, esc, own } from './ui';
 import { writing } from './write';
 
@@ -51,8 +51,9 @@ export function drill(kind: Exercise, ids: readonly string[], ways: Ways): void 
     if (id === undefined) return finish();
     const w = book.byId.get(id)!, body = el('div', '', { className: 'one card drill' });
     body.append(el('p', `${done(round) + 1}/${round.total}`, { className: 'count' }));
-    if (kind === 'write') writing(w, body, r => { settle(r); next(); });
-    else choosing(kind, w, question(kind, w, poolOf())!, body, right => { settle(right ? 2 : 0); }, next);
+    // What the exercise asked, for the record of learning: a tone picked with no sound is read, not heard.
+    if (kind === 'write') writing(w, body, r => { recorder.exercised(id, 'T13', r === 2, r === 1); settle(r); next(); });
+    else choosing(kind, w, question(kind, w, poolOf())!, body, right => { recorder.exercised(id, kind === 'tone' ? canHear(book.key(w)) ? 'T2' : 'T5' : kind === 'lookalike' ? 'T5' : 'T4', right); settle(right ? 2 : 0); }, next);
     body.append(own(esc(T(V('Dừng lại', 'Stop'))), finish, 'stop'));
     dialog.replaceChildren(ways.head(title), body);
     (body.querySelector<HTMLElement>('[data-choice], .hint') ?? body.querySelector<HTMLElement>('button'))?.focus();

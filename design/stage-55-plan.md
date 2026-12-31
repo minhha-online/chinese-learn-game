@@ -92,7 +92,7 @@ The last bus for the old stop still runs, but its destination board is blank.
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-55`. Run `node tools/handover/handover.mjs claim 55 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage55.ts`, focused test `tests/integration/land4stage55.spec.ts`. Put `design/stage-55-plan.md` in the first three lines of the module. Use `rv_s55_` for local dialogue and `rv_s55a_`, `rv_s55b_`, `rv_s55c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s54c_end` → `rv_s55a_intro`. Verify the live exit of Stage 54. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 54 (`rv_s54c_end -> rv_s55a_intro`).
 - **Exit** · `rv_s55c_end` → rv_s56a_intro. Let the Stage 56 owner wire the next link. Keep Rest available.
 - **Specific test** · Turn off the map glow and change the scale. The correct address must still work.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

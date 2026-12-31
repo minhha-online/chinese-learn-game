@@ -1,0 +1,29 @@
+# Builds an empty database from the migrations and tries it with two players' own sessions (supabase/README.md).
+# It runs a throwaway Supabase inside the job: no hosted project and no secret is involved.
+name: Test database
+
+on:
+  push:
+    branches: [main]
+    paths: ['supabase/**', 'src/storage/**', 'src/sync/**', 'src/learning/**', 'package-lock.json', '.github/workflows/test-database.yml']
+  pull_request:
+    paths: ['supabase/**', 'src/storage/**', 'src/sync/**', 'src/learning/**', '.github/workflows/test-database.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DO_NOT_TRACK: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx -y supabase@3.6.0 start
+      - run: npm run test:db

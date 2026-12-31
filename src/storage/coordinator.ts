@@ -29,7 +29,7 @@ export interface Coordinator {
   /** The game changed. Its state is copied now; the write follows at once, with all calls of one action made into one. */
   change(snapshot: Snapshot, events?: LearningEvent[]): void;
   /** Runs a change of the record (an answer from the server) in turn with the game's writes. */
-  apply(change: (record: ScopeRecord) => { record: ScopeRecord; copies?: Copy[] }): Promise<ScopeRecord>;
+  apply(change: (record: ScopeRecord | null) => { record: ScopeRecord; copies?: Copy[] }): Promise<ScopeRecord>;
   /** Resolves when nothing is waiting to be written, or writing has stopped. */
   flush(): Promise<void>;
   /** Tries a failed write again. */
@@ -122,13 +122,15 @@ export function makeCoordinator(o: { db: LocalDb; scope: Scope; deviceId: string
     change(snapshot, events = []) {
       if (closed) return;
       dirty = { snapshot: frozen(snapshot), events: [...dirty?.events ?? [], ...frozen(events)] };
+      // Said at once, so that nobody reads "saved" while this still waits for its turn.
+      if (!stopped()) set('saving');
       soon();
     },
 
     apply: change => inTurn(async () => {
       if (stopped()) throw new Stale();
       try {
-        known = await db.update(scope, r => { const now = checked(r); if (!now) throw new Stale(); return change(now); });
+        known = await db.update(scope, r => change(checked(r)));
       } catch (e) { if (e instanceof Stale) set('stale'); throw e; }
       sequence = known.sequence;
       tabs.channel?.postMessage({ type: 'changed', sequence });

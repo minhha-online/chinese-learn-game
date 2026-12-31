@@ -4,7 +4,7 @@ import { holds } from '../../src/game/holds';
 import type { Word } from '../../src/game/words';
 
 /** Each word once: some, such as 只, are in two lists with two readings. */
-const vocab = [...new Set(readdirSync('assets/data/chinese').filter(f => /^words_hsk[123]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi))];
+const vocab = [...new Set(readdirSync('assets/data/chinese').filter(f => /^words_hsk[1234]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi))];
 
 describe('words that could both be true', () => {
   it('never stand against each other, whichever is asked for', () => {
@@ -104,5 +104,45 @@ describe('words that could both be true', () => {
   it('know the words of the town office (Stage 47)', () => {
     for (const [a, b] of [['会议', '开会'], ['办法', '方法'], ['办', '干'], ['决定', '打算'], ['完成', '结束'], ['难题', '问题']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['经理', '同事'], ['办法', '难题'], ['名单', '办公室'], ['要求', '完成'], ['休假', '工作日']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the ferry dock (Stage 49)', () => {
+    for (const [a, b] of [['常', '常常'], ['总', '总是'], ['一直', '总是'], ['久', '好久'], ['遇见', '见面'], ['周末', '星期天']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['河', '海'], ['山', '河'], ['环境', '生活'], ['一直', '直到'], ['平时', '周末'], ['船', '车']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the old classroom (Stage 50)', () => {
+    for (const [a, b] of [['容易', '简单'], ['更', '比较'], ['大概', '几乎'], ['以上', '以下'], ['除了', '以外']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['难', '容易'], ['数学', '认真'], ['更', '以上'], ['比如', '用'], ['回答', '复习']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the print room (Stage 51)', () => {
+    for (const [a, b] of [['聊', '聊天儿'], ['了解', '认识'], ['认得', '认识'], ['明白', '懂'], ['别的', '其他'], ['受', '受到'], ['又', '再']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['一样', '不同'], ['认得', '忘记'], ['别人', '别的'], ['不但', '而且'], ['关系', '影响'], ['好多', '少']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the paper theatre (Stage 52)', () => {
+    for (const [a, b] of [['选', '选择'], ['或', '或者'], ['如果', '的话'], ['可', '可是'], ['可是', '但是'], ['行', '可以'], ['怎样', '怎么样']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['不行', '不用'], ['行', '不行'], ['只能', '只是'], ['怕', '有用'], ['怎么办', '怎样']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the last picture (Stage 53)', () => {
+    for (const [a, b] of [['该', '应该'], ['起', '起床'], ['愿意', '想'], ['为', '为了'], ['咱们', '我们'], ['一块儿', '一起'], ['终于', '最后']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['中', '子'], ['咱们', '他们'], ['当然', '愿意'], ['为了', '重要'], ['一块儿', '最后'], ['最好', '一定']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the footprints (Stage 54)', () => {
+    for (const [a, b] of [['底下', '底'], ['查看', '查找'], ['忽然', '突然'], ['消息', '信'], ['查看', '看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['步', '片'], ['老虎', '熊'], ['土', '底'], ['响', '发出'], ['到底', '底下'], ['地址', '联系']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the atlas (Stage 55)', () => {
+    for (const [a, b] of [['大约', '左右'], ['大约', '大概'], ['家乡', '老家'], ['城', '城市'], ['周围', '附近'], ['距离', '离']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['东部', '西部'], ['南部', '北部'], ['市区', '郊区'], ['城', '村'], ['周围', '对面'], ['公里', '大约'], ['眼前', '周围']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the last bus (Stage 56)', () => {
+    for (const [a, b] of [['乘坐', '乘'], ['大巴', '公交车'], ['乘客', '旅客'], ['座位', '座'], ['动车', '高铁'], ['趟', '次'], ['通知', '告诉']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['入口', '出口'], ['乘客', '售票员'], ['换乘', '排队'], ['大巴', '动车'], ['目的地', '时间表'], ['列', '趟']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the fast clock (Stage 57)', () => {
+    for (const [a, b] of [['表', '手表'], ['准', '准确'], ['准时', '按时'], ['迟', '晚'], ['赶紧', '赶快'], ['赶', '赶上'], ['等到', '等']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['来得及', '来不及'], ['赶上', '错过'], ['提前', '推迟'], ['准时', '迟到'], ['推迟', '取消'], ['秒', '分']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the circular detour (Stage 58)', () => {
+    for (const [a, b] of [['道路', '路'], ['道路', '公路'], ['十字路口', '路口'], ['车速', '速度'], ['前方', '前面'], ['停车', '停'], ['加油站', '加油']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['堵车', '停车'], ['路过', '错过'], ['加油', '停车'], ['前方', '旁边'], ['高速', '慢'], ['桥', '路']]) expect(holds(a, b), a + b).toBe(false);
   });
 });

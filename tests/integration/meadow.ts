@@ -28,9 +28,10 @@ export const clear = (page: Page): Promise<boolean> => page.evaluate(() => {
 /** Reads the panel as text: characters are drawn, so their names stand in for them. */
 export const panel = (page: Page): Promise<string> => page.locator('#say').evaluate(e => { const c = e.cloneNode(true) as HTMLElement; c.querySelectorAll('svg').forEach(s => s.replaceWith(s.getAttribute('aria-label') ?? '')); return c.textContent ?? ''; });
 
-/** Chinese words of the panel that are torn: a mark that stands alone in the next row, or a name of two characters in two rows. */
+/** Chinese words of the panel that are torn: a mark that stands alone in the next row, or a name of two characters in two rows. Also a row that runs out of the panel. */
 export const torn = (page: Page): Promise<string[]> => page.evaluate(() => {
   const out: string[] = [], row = (r: DOMRect): number => r.top + r.height / 2;
+  const box = document.getElementById('panel')!; if (box.scrollWidth > box.clientWidth + 1) out.push(`wider than the panel: ${box.scrollWidth} > ${box.clientWidth}`);
   for (const id of ['say', 'msg']) {
     const all = [...document.querySelectorAll<SVGElement>(`#${id} svg.hz`)], walk = document.createTreeWalker(document.getElementById(id)!, NodeFilter.SHOW_TEXT);
     for (const a of all) { const b = a.nextSibling as Element | null; if (b?.nodeName === 'svg' && a.previousSibling?.nodeName !== 'svg' && b.nextSibling?.nodeName !== 'svg' && Math.abs(row(a.getBoundingClientRect()) - row(b.getBoundingClientRect())) > 12) out.push(`${a.getAttribute('aria-label')}|${b.getAttribute('aria-label')}`); }
@@ -46,7 +47,7 @@ export const torn = (page: Page): Promise<string[]> => page.evaluate(() => {
 /** The id of every HSK 1, 2 and 3 word (a later entry of the same characters has its id behind them, as in Book.key). */
 export const IDS: Record<string, string> = (() => {
   const map: Record<string, string> = {};
-  for (const prefix of ['words_hsk1_', 'words_hsk2_', 'words_hsk3_']) {
+  for (const prefix of ['words_hsk1_', 'words_hsk2_', 'words_hsk3_', 'words_hsk4_']) {
     for (const f of readdirSync('assets/data/chinese').filter(n => n.startsWith(prefix)).sort()) {
       for (const w of JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as { id: string; hanzi: string }[]) {
         map[w.hanzi in map ? `${w.hanzi}:${w.id}` : w.hanzi] = w.id;

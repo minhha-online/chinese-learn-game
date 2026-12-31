@@ -1,0 +1,22 @@
+/* The account's window and its corner button (src/account/). */
+#account { width: min(560px, calc(100% - 20px)); max-height: calc(100% - 20px); overflow: auto; padding: 12px 16px 18px; border: 3px solid var(--gold); border-radius: 14px; background: var(--panel); color: var(--cream); text-align: center; user-select: text; }
+#account::backdrop { background: rgba(20, 0, 10, .65); }
+#account header { display: flex; align-items: center; gap: 8px; } #account h2 { flex: 1; margin: 0; font-size: 20px; color: #ffcf5a; text-align: left; }
+#account header button { font-size: 14px; padding: 4px 10px; }
+#account p { margin: 10px 0; text-wrap: balance; } #account p.state { font-size: 18px; font-weight: 700; } #account p.small { font-size: 14px; opacity: .85; } #account p.bad { color: #ffb8a6; }
+#account form { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+#account input { font: inherit; width: min(100%, 320px); min-height: 44px; border-radius: 9px; border: 2px solid #c9862a; background: #fff4d2; color: #3a0c16; padding: 4px 10px; text-align: center; }
+#account input[name="code"] { font-size: 26px; letter-spacing: 6px; }
+#account .btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+#account .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 10px 0; }
+#account .card { border: 2px solid #c9862a; border-radius: 10px; padding: 10px; text-align: left; display: flex; flex-direction: column; gap: 4px; }
+#account .card h3 { margin: 0; font-size: 16px; color: #ffcf5a; } #account .card span { font-size: 15px; } #account .card button { margin-top: auto; }
+#account ul { list-style: none; margin: 8px 0; padding: 0; display: flex; flex-direction: column; gap: 6px; text-align: left; }
+#account li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border-top: 1px solid rgba(201,134,42,.5); padding-top: 6px; } #account li span { flex: 1 1 200px; font-size: 15px; }
+#bAccount { position: fixed; top: 62px; right: 10px; z-index: 5; min-width: 44px; padding: 4px 10px; }
+/* At the title it stands clear of the game's name; while something is being written or picked it stays out of the way. */
+body:has(#title:not([hidden])) #bAccount { top: auto; bottom: 14px; }
+body:has(#sheet:not([hidden])) #bAccount { display: none; }
+#bAccount[data-state="bad"] { background: #ffb8a6; color: #3a0c16; border-color: #fff4d2; }
+body.accounts #saveflag { right: 76px; }
+@media (max-width: 640px) { #account { font-size: 15px; } #account .btns button { flex: 1 1 100%; } #account h2 { font-size: 17px; } }

@@ -92,7 +92,7 @@ The washed-out stop has a time but no name. Its clock is running sixty times too
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-56`. Run `node tools/handover/handover.mjs claim 56 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage56.ts`, focused test `tests/integration/land4stage56.spec.ts`. Put `design/stage-56-plan.md` in the first three lines of the module. Use `rv_s56_` for local dialogue and `rv_s56a_`, `rv_s56b_`, `rv_s56c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s55c_end` → `rv_s56a_intro`. Verify the live exit of Stage 55. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 55 (`rv_s55c_end -> rv_s56a_intro`).
 - **Exit** · `rv_s56c_end` → rv_s57a_intro. Let the Stage 57 owner wire the next link. Keep Rest available.
 - **Specific test** · Reverse the queue and swap entrance and exit labels. Preserve the conductor's seat count.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

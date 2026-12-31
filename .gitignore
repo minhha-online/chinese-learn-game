@@ -178,5 +178,6 @@ $RECYCLE.BIN/
 # === Web: Vite, Vitest and Playwright output ===
 dist-single/
 dist-trial/
+dist-accounts/
 .vitest/
 /playwright-report/

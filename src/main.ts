@@ -7,7 +7,7 @@ import { events, sfx, startAudio, talk } from './audio';
 import type { Loose } from './game/types';
 import { feelStep, shaken } from './play/feel';
 import { drawPad, tickPad } from './play/pad';
-import { FRIENDS, camera, down, follow, hit, onScreen, standAt, takeTap, view, walk } from './play/move';
+import { FRIENDS, camera, down, follow, hit, modal, onScreen, standAt, takeTap, view, walk } from './play/move';
 import { keyed, lookAround, onLang, paintPanel, pointers, setTitles, toggleLang, toggleSound } from './play/panel';
 import { V, g, me, openSlot, q, save, step as storyStep, stray, targets, tickQuest } from './play/play';
 import { begun, enterSquare, onDoor, onMouth, onStory, showTitle, villagerMood } from './stages/square';
@@ -62,8 +62,19 @@ import './stages/land3stage45';
 import './stages/land3stage46';
 import './stages/land3stage47';
 import './stages/land3stage48';
+import './stages/land3stage49';
+import './stages/land3stage50';
+import './stages/land3stage51';
+import './stages/land3stage52';
+import './stages/land3stage53';
+import './stages/land4stage54';
+import './stages/land4stage55';
+import './stages/land4stage56';
+import './stages/land4stage57';
+import './stages/land4stage58';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { bookOpen } from './book/book';
+import { pathOpen } from './missions/panel';
 import { warningOpen } from './play/savewarn';
 import { plugStages } from './book/stages';
 import { CHAPTER1 as CLOUD1, CHAPTER2 as CLOUD2 } from './stages/cloud';
@@ -124,7 +135,7 @@ onLang(() => setTitles({}));
 
 /** One sixtieth of a second. */
 function step(): void {
-  if (bookOpen() || warningOpen()) { hit.clear(); down.clear(); takeTap(); return; } // the story waits while My Words or a warning is open
+  if (modal.open() || bookOpen() || pathOpen() || warningOpen()) { hit.clear(); down.clear(); takeTap(); return; } // the story waits while My Words or another window is open
   if (feelStep(STEP)) return; // keys and taps wait
   g.t += STEP; talk.t = Math.max(0, talk.t - STEP);
   if (hit.has('KeyL')) toggleLang();

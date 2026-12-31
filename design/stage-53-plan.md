@@ -85,7 +85,7 @@ Lin chooses the second picture. The Word-Eater copies the invitation onto the ba
 ## Handoff and tests
 
 - Claim only Stage 53 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-53`, module `src/stages/land3stage53.ts`, test `tests/integration/land3stage53.spec.ts`. Reserve `l3s53` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s52c_end → `l3s53a_intro`. The incoming owner wires this only after Stage 52 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 52 (`l3s52c_end -> l3s53a_intro`).
 - **Exit** · `l3s53c_end` → village and review. Keep the last image and the village review accessible. Do not bind a future stage.
 - **Specific test** · Test both player roles, no duplicate letter on reload, village return, and independent practice with one entry still missing. Leave the footprint for the next land without inventing its destination.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 17 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.

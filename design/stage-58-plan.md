@@ -92,7 +92,7 @@ A blue mailbag is circling above the bridge on an airport luggage belt.
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-58`. Run `node tools/handover/handover.mjs claim 58 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage58.ts`, focused test `tests/integration/land4stage58.spec.ts`. Put `design/stage-58-plan.md` in the first three lines of the module. Use `rv_s58_` for local dialogue and `rv_s58a_`, `rv_s58b_`, `rv_s58c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s57c_end` → `rv_s58a_intro`. Verify the live exit of Stage 57. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 57 (`rv_s57c_end -> rv_s58a_intro`).
 - **Exit** · `rv_s58c_end` → rv_s59a_intro. Let the Stage 59 owner wire the next link. Keep Rest available.
 - **Specific test** · Verify both fuel and encouragement in full context. Keep street crossings safe on retries.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

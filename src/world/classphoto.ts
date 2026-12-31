@@ -8,8 +8,8 @@ import { C, G, M, bake, ball, box, canvasTex, cone, geo, mat, paintHanzi, ring, 
  *  word: a word that nobody reads yet. mean: a word and what it means. got: a pupil with a light bulb over the head, who has understood. quiz: the first question of a page. sheet: a test that is handed out. eve: a day before the exam. wrong: a page with a cross.
  *  cat, dog: a drawing. name: a card of the register, whole, or with _ for what is still empty. before, after: the class photograph, without and with its biggest pupil. */
 export type Classy = `cls${'gate' | 'room' | 'group' | 'day' | 'note' | 'pen' | 'bag' | 'bagon' | 'bagoff' | 'word' | 'mean' | 'got' | 'quiz' | 'sheet' | 'eve' | 'wrong' | 'cat' | 'dog' | 'before' | 'after'}` | `clsname${string}`;
-/** How the pupil outside is seen. 0: only a shadow. 1: the shadow has put its wiper up. 2: the bus itself looks in. 3: the wall is folded away, and there is room for everybody. */
-export type Pupil = 0 | 1 | 2 | 3;
+/** How the pupil outside is seen. 0: only a shadow. 1: the shadow has put its wiper up. 2: the bus itself looks in. 3: the wall is folded away, and there is room for everybody. 4: nobody is outside (Stage 50). */
+export type Pupil = 0 | 1 | 2 | 3 | 4;
 
 const RED = 0xd64036, CREAM = 0xfff3d8, PAPER = 0xfffaf0, BLUE = 0x2f78b8, GREEN = 0x3f9a62, INK = '#3a2030', CROSS = '#d8342b';
 const COATS = [0x2f78b8, 0xe07a2a, 0x3f9a62, 0xc8405a, 0x7a5aa8, 0xf2b32c, 0x2f8f9a, 0xd8342b, 0x5f7f4a, 0xb4476b], HAIR = [0x2a1a24, 0x4a2412, 0x3a2030];
@@ -129,7 +129,7 @@ export function dayroom(): THREE.Group {
   const yard = new THREE.Group(); M(yard, box(60, 24, .2), mat(0xcdeaf6, { glow: .4 }), 0, 11, -22).castShadow = false; for (const [x, r] of [[-16, 6], [-7, 4.5], [9, 5], [18, 7]]) M(yard, ball(r, 14), 0x8fc47a, x, -.6, -19.5); M(yard, box(40, 1.2, .3), 0xe4cda2, 0, .6, -16); for (const x of [-9.5, 9.5]) { M(yard, tube(.24, .36, 2.8, 8), C.wood, x, 1.4, -13.5); M(yard, ball(1.9, 12), 0x5fa85a, x, 3.8, -13.5); } bake(yard); root.add(yard);
   const shade = face(true), bus = face(false); for (const f of [shade, bus]) { f.g.position.set(0, 0, -11); root.add(f.g); }
   root.userData.pupil = (t: number, how: Pupil): void => {
-    front.visible = how < 3; shade.g.visible = how < 2; bus.g.visible = how > 1; const now = how < 2 ? shade : bus, up = how > 0;
+    front.visible = how !== 3; shade.g.visible = how < 2; bus.g.visible = how === 2 || how === 3; const now = how < 2 ? shade : bus, up = how > 0;
     now.g.position.y = Math.sin(t * 2.2) * .05; now.wipers.forEach((w, i) => { const s = i ? 1 : -1; w.rotation.z = up ? s * -.12 + Math.sin(t * 5 + i) * .16 : s * -1.45; });
   };
   return root;

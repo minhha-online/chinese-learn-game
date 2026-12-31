@@ -28,12 +28,16 @@ export const rich = (s: string | Both): string => T(s).split(/([“(]*\p{Script=
 }).join('');
 
 /** A line on its own: no word is torn in two, and a full stop never stands alone at the start of a row. */
-const whole = (zh: string): string => {
-  const words = (about(zh)?.words ?? []).filter(w => w.length > 1 && w.length < 5).sort((a, b) => b.length - a.length);
-  return (zh.match(new RegExp(`(?:${[...words, '[^。！？，]'].join('|')})[。！？，]|${[...words, '.'].join('|')}`, 'gu')) ?? []).map(p => p.length > 1 ? `<span style="white-space:nowrap">${rich(p)}</span>` : rich(p)).join('');
+const whole = (zh: string, line = zh): string => {
+  const words = (about(line)?.words ?? []).filter(w => w.length > 1 && w.length < 5).sort((a, b) => b.length - a.length);
+  return (zh.match(new RegExp(`(?:${[...words, '[^。！？，]'].join('|')})[。！？，]|${[...words, '.'].join('|')}`, 'gu')) ?? [])
+    // Two single characters between longer words, such as 住 and 在, read as one word: they stay together too.
+    .reduce<string[][]>((runs, p) => { const run = runs.at(-1); if (p.length === 1 && run?.[0].length === 1) run.push(p); else runs.push([p]); return runs; }, [])
+    .flatMap(run => run.length === 2 ? [run.join('')] : run)
+    .map(p => p.length > 1 ? `<span style="white-space:nowrap">${rich(p)}</span>` : rich(p)).join('');
 };
-/** A line of the film: a part between two marks stays in one row. */
-const parted = (zh: string): string => (zh.match(/“?[^，。！？：…“]+[，。！？：…”]*/gu) ?? []).map(p => `<span style="white-space:nowrap">${rich(p)}</span>`).join('<wbr>');
+/** A line of the film: a part between two marks stays in one row. A part of more than eight characters is too wide for a phone, and may break between its words. */
+const parted = (zh: string): string => (zh.match(/“?[^，。！？：…“]+[，。！？：…”]*/gu) ?? []).map(p => (p.match(/\p{Script=Han}/gu) ?? []).length > 8 ? whole(p, zh) : `<span style="white-space:nowrap">${rich(p)}</span>`).join('<wbr>');
 /** A Chinese text with as much help as the player still needs. */
 function shown(zh: string): { html: string; hidden: boolean } {
   const a = about(zh), h = help(zh);

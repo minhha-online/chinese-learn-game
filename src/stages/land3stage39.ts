@@ -477,7 +477,7 @@ const SHADE_ASKS: Errand[] = [
 ];
 
 /** A scene and three ways to finish the sentence about it. start: that sentence, with □ for what is missing. oops: what a wrong one would look like, and why it is wrong. */
-export interface Scene { strip: Thing; about: Both; start: string; want: string; signs: string[]; line: string; said: Both; oops: Record<string, [Thing, Both]>; /** The words a wrong one is about, when not all of the step's. */ words?: string[] }
+export interface Scene { strip: Thing; about: Both; start: string; want: string; /** Others that are just as right. */ also?: string[]; signs: string[]; line: string; said: Both; oops: Record<string, [Thing, Both]>; /** The words a wrong one is about, when not all of the step's. */ words?: string[] }
 /** Three pictures in a row, and what they say together. One picture alone proves nothing, and the same three from the end to the start say the opposite. */
 const TRENDS: Scene[] = [
   { strip: 'fstrenda', start: '天气□了。', want: '越来越冷', signs: ['很冷', '越来越冷', '越来越热'], line: 'l3s39_weather_colder', about: V('Nhìn ba ảnh theo số 1, 2, 3.', 'Look at the pictures in the order 1, 2, 3.'), said: V('Đúng: nóng, mát, rồi lạnh buốt. Giờ đảo ngược ba tấm ảnh!', 'Right: hot, cool, and then freezing. Now the three pictures are turned round!'),
@@ -498,7 +498,7 @@ export const finishing = (list: readonly Scene[], o: Pick<Step, 'who' | 'name' |
   const back = (): void => { still = false; lay(); place(o.from ?? -1.9, 4.8); q.look = 0; paint(); };
   const target = (hz: string, i: number): Target => {
     const v = list[r], here = { x: SIGN_X[i], z: .9, reach: 1.3, y: 3.2, id: hz, words: v.words ?? o.words, button: V('Chọn câu này', 'Choose this one') };
-    if (hz !== v.want) return { ...here, no: v.oops[hz][1], act: () => { still = true; act(v.oops[hz][0]); burst(0, 1.4, -1.4, 24, GREY); later(3, back); } };
+    if (hz !== v.want && !v.also?.includes(hz)) return { ...here, no: v.oops[hz][1], act: () => { still = true; act(v.oops[hz][0]); burst(0, 1.4, -1.4, 24, GREY); later(3, back); } };
     return { ...here, act: () => {
       clearProps(); clearCloth(); show(v.strip, 0, -1.6, 1.15); burst(0, 1.8, -1.2, 34, GOLD); if (r === list.length - 1) { solved(lineOf(v.line)); return; }
       still = true; nextRound(v.said); say(lineOf(v.line)); q.t = -3.2; later(3.2, () => { r++; back(); });
