@@ -128,6 +128,8 @@ class Speaker:
             return "ㄐ要1"
         if "目的地" in text:  # 地 is a place here, dì, not the light de
             return self.read(text).replace("ㄇㄨ4ㄉㄧ4ㄉㄧ5", "ㄇㄨ4ㄉㄧ4ㄉㄧ4")
+        if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过
+            return self.read(text).replace("ㄘ我4ㄍ我5", "ㄘ我4ㄍ我4").replace("ㄘ我4/ㄍ我5", "ㄘ我4/ㄍ我4").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5")
         if "一班" in text and "一班车" not in text:  # Class One, not one bus
             return self.read(text).replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
         if any(w in text for w in ("她教", "画画", "介绍")):

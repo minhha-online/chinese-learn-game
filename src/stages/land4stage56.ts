@@ -595,7 +595,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Xe dừng ở trạm bị rửa trôi. Nó có giờ, nhưng không có tên. Và đồng hồ ở đó chạy nhanh gấp sáu mươi lần!', 'The bus pulls up at the washed-out stop. It has a time, but no name. And its clock runs sixty times too fast!'),
   })), .55),
   rv_s56c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(BUS_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s57a_intro', watch: () => ROOM, card: () => wonCard(BUS_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s56a_intro') }],
     enter: () => { show('vmtimetable', -2.8, -3.9, .92); an(-.4, -2.7, { r: .2, mood: 'cheer' }); clerk(1.6, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...BUS_C); sfx.win(); later(.6, () => say(lineOf('rv_s56_washed'))); },
     say: V('Lịch trình chép xong, chỉ thiếu tên trạm cuối. Mà sao đồng hồ ở đây vội thế? Hôm khác mình xem thử nhé!', 'The timetable is copied, all but the last name. And why is the clock here in such a hurry? Let’s find out another day!'),

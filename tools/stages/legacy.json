@@ -54,5 +54,6 @@
   "53": {"world":["src/world/portrait.ts"],"lines":["data/stages/portrait_lines.json"],"tests":["tests/integration/land3stage53.spec.ts"]},
   "54": {"world":["src/world/prints.ts"],"lines":["data/stages/prints_lines.json"],"tests":["tests/integration/land4stage54.spec.ts"]},
   "55": {"world":["src/world/atlas.ts"],"lines":["data/stages/atlas_lines.json"],"tests":["tests/integration/land4stage55.spec.ts"]},
-  "56": {"world":["src/world/lastbus.ts"],"lines":["data/stages/lastbus_lines.json"],"tests":["tests/integration/land4stage56.spec.ts"]}
+  "56": {"world":["src/world/lastbus.ts"],"lines":["data/stages/lastbus_lines.json"],"tests":["tests/integration/land4stage56.spec.ts"]},
+  "57": {"world":["src/world/ticking.ts"],"lines":["data/stages/ticking_lines.json"],"tests":["tests/integration/land4stage57.spec.ts"]}
 }

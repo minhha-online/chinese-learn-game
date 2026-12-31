@@ -70,6 +70,7 @@ import './stages/land3stage53';
 import './stages/land4stage54';
 import './stages/land4stage55';
 import './stages/land4stage56';
+import './stages/land4stage57';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { bookOpen } from './book/book';
 import { warningOpen } from './play/savewarn';
