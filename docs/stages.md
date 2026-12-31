@@ -43,6 +43,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 31 | [North on the back](../design/stage-31-plan.md) | [land3stage31](../src/stages/land3stage31.ts) | [foldmap](../src/world/foldmap.ts) | [map](../data/stages/map_lines.json) | [land3stage31](../tests/integration/land3stage31.spec.ts) | l3s31a, l3s31b, l3s31c |
 | 32 | [The crossing that never ends](../design/stage-32-plan.md) | [land3stage32](../src/stages/land3stage32.ts) | [crossing](../src/world/crossing.ts) | [crossing](../data/stages/crossing_lines.json) | [land3stage32](../tests/integration/land3stage32.spec.ts) | l3s32a, l3s32b, l3s32c |
 | 33 | [Room zero](../design/stage-33-plan.md) | [land3stage33](../src/stages/land3stage33.ts) | [roomzero](../src/world/roomzero.ts) | [roomzero](../data/stages/roomzero_lines.json) | [land3stage33](../tests/integration/land3stage33.spec.ts) | l3s33a, l3s33b, l3s33c |
+| 34 | [A house in a suitcase](../design/stage-34-plan.md) | [land3stage34](../src/stages/land3stage34.ts) | [moving](../src/world/moving.ts) | [moving](../data/stages/moving_lines.json) | [land3stage34](../tests/integration/land3stage34.spec.ts) | l3s34a, l3s34b, l3s34c |
 <!-- /stages -->
 
 ## What to open next
