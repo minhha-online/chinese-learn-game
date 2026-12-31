@@ -93,7 +93,19 @@ An older voice calls Lin “little sister”. Find the woman in the family album
 ## Handoff and tests
 
 - Claim only Stage 44 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-44`, module `src/stages/land3stage44.ts`, test `tests/integration/land3stage44.spec.ts`. Reserve `l3s44` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s43c_end → `l3s44a_intro`. The incoming owner wires this only after Stage 43 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 43 (`l3s43c_end -> l3s44a_intro`).
 - **Exit** · `l3s44c_end` → l3s45a_intro. Leave the outgoing link for the Stage 45 owner. Preserve Rest and resume.
 - **Specific test** · Do not score emotion by facial expression alone. Verify the same event order with text assistance and with replayed sound.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built (2026-12-30)
+
+- Steps in `src/stages/land3stage44.ts`, the studio and its props in `src/world/studio.ts`, the lines in `data/stages/studio_lines.json`, the tests in `tests/integration/land3stage44.spec.ts`. Local IDs start with `l3s44`, props with `zl`.
+- Every chapter: teach, read (T6), hear (T10), write (T8), teach, spot the wrong label (T5), its own task (T10), build a sentence (T6), write from memory (T12), catch Pigsy out (T9). Every word is read, heard and written at least once.
+- **44A, match the still:** the studio's loudspeaker announces an item of the programme, and the player shows its still. The stills change places between rounds; a wrong one shows Pigsy's elbow.
+- **44B, the shutter:** each line says whether it was before, at or after the photograph, and the player puts it on that part of the tape. Nothing is timed.
+- **44C, face and heart:** 好像 tells the face and 心里 the heart, so the four stills need both halves of the sentence. Then the film strip is laid in its order and played.
+- In the first writing task every character is written twice, over its guide and then from memory, so the long ones are written in part.
+- The voice tool gave 心里 a light second syllable; it now says xīnlǐ, as the word list does.
+- **To connect:** let `l3s43c_end` lead on to `l3s44a_intro`, and add the way to `tests/integration/story.spec.ts`. The outgoing link from `l3s44c_end` is Stage 45's. The branch also loads HSK 3 words (`loadLand(3)`) and changes a few shared files; reconcile them with what the stages before it put on `main`.
+- **Not checked by a person:** the voice, the Vietnamese and 20 Hán Việt readings, a real phone.

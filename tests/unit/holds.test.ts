@@ -89,4 +89,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['病人', '病'], ['腿', '脚'], ['牙', '牙刷'], ['洗澡', '洗'], ['需要', '要'], ['刚', '刚刚']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['住院', '出院'], ['担心', '放心'], ['发烧', '感冒'], ['嘴', '牙'], ['感冒', '健康'], ['刷', '洗澡']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the photo studio (Stage 44)', () => {
+    for (const [a, b] of [['面前', '前面'], ['表演', '节目'], ['声', '声音'], ['难过', '哭'], ['感到', '觉得'], ['身边', '旁边'], ['发现', '看见']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['面前', '后面'], ['身边', '面前'], ['耳朵', '耳机'], ['难过', '生气'], ['哭', '生气'], ['难听', '好听'], ['好像', '突然'], ['照相', '画']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

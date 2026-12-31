@@ -53,6 +53,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 41 | [The borrowed ending](../design/stage-41-plan.md) | [land3stage41](../src/stages/land3stage41.ts) | [library](../src/world/library.ts) | [library](../data/stages/library_lines.json) | [land3stage41](../tests/integration/land3stage41.spec.ts) | l3s41a, l3s41b, l3s41c |
 | 42 | [The other winner](../design/stage-42-plan.md) | [land3stage42](../src/stages/land3stage42.ts) | [sports](../src/world/sports.ts) | [sports](../data/stages/sports_lines.json) | [land3stage42](../tests/integration/land3stage42.spec.ts) | l3s42a, l3s42b, l3s42c |
 | 43 | [The visitor's toothbrush](../design/stage-43-plan.md) | [land3stage43](../src/stages/land3stage43.ts) | [ward](../src/world/ward.ts) | [clinic](../data/stages/clinic_lines.json) | [land3stage43](../tests/integration/land3stage43.spec.ts) | l3s43a, l3s43b, l3s43c |
+| 44 | [A laugh behind the lens](../design/stage-44-plan.md) | [land3stage44](../src/stages/land3stage44.ts) | [studio](../src/world/studio.ts) | [studio](../data/stages/studio_lines.json) | [land3stage44](../tests/integration/land3stage44.spec.ts) | l3s44a, l3s44b, l3s44c |
 <!-- /stages -->
 
 ## What to open next

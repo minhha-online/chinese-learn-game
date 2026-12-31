@@ -76,6 +76,8 @@ class Speaker:
             out = out.replace("ㄏㄞ2/ㄕㄨ1", "ㄏ万2ㄕㄨ1")
         if "我得" in text or "我们得" in text:
             out = out.replace("我3/ㄉㄜ5/", "我3/ㄉㄟ3/").replace("ㄇㄣ5/ㄉㄜ5/", "ㄇㄣ5/ㄉㄟ3/")
+        if "心里" in text:
+            out = out.replace("ㄒ阴1ㄌㄧ5", "ㄒ阴1ㄌㄧ3")
         return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
 
     def sounds(self, text, light=False, key=""):

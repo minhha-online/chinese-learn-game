@@ -41,5 +41,6 @@
   "40": {"world":["src/world/sameclass.ts"],"lines":["data/stages/sameclass_lines.json"],"tests":["tests/integration/land3stage40.spec.ts"]},
   "41": {"world":["src/world/library.ts"],"lines":["data/stages/library_lines.json"],"tests":["tests/integration/land3stage41.spec.ts"]},
   "42": {"world":["src/world/sports.ts"],"lines":["data/stages/sports_lines.json"],"tests":["tests/integration/land3stage42.spec.ts"]},
-  "43": {"world":["src/world/ward.ts"],"lines":["data/stages/clinic_lines.json"],"tests":["tests/integration/land3stage43.spec.ts"]}
+  "43": {"world":["src/world/ward.ts"],"lines":["data/stages/clinic_lines.json"],"tests":["tests/integration/land3stage43.spec.ts"]},
+  "44": {"world":["src/world/studio.ts"],"lines":["data/stages/studio_lines.json"],"tests":["tests/integration/land3stage44.spec.ts"]}
 }

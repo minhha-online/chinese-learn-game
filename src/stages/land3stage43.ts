@@ -587,7 +587,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Người tới thăm là cô Lâm! Cô để máy ảnh lại tiệm, tới đây chỉ với một cái bàn chải và tấm ảnh quê nhà gập quanh nó. Lần ấy cô không chụp ai cả: cô ở lại.', 'The visitor was Teacher Lin! She left her camera at the studio, and came with nothing but a toothbrush, and a picture of home folded round it. That time she took nobody’s picture: she stayed.'),
   }))),
   l3s43c_end: ward({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(WARD_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s44a_intro', watch: () => ROOM, card: () => wonCard(WARD_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s43a_intro') }],
     enter: () => { show('wdsticky', -2.5, -3.8, 1.05); runner(.2, -2.6, { r: -.2, mood: 'cheer' }); nurse(2.1, -2.6, { r: -.4, mood: 'wave' }); place(4.9, .7); tomorrow(...WARD_C); sfx.win(); later(.6, () => say(lineOf('l3s43_fine'))); },
     say: V('Địa chỉ tiệm ảnh của cô Lâm đây rồi! Nhưng sao người trong bức tranh ở đó buồn thiu, mà cuốn băng lại toàn tiếng cười? Mai mình đi xem nhé!', 'Here is the address of Teacher Lin’s studio! But why does everybody in the painting there look so sad, when the tape is full of laughter? To be continued!'),

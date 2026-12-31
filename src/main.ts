@@ -56,6 +56,7 @@ import './stages/land3stage40';
 import './stages/land3stage41';
 import './stages/land3stage42';
 import './stages/land3stage43';
+import './stages/land3stage44';
 import PLAYERS from '../data/stages/picnic_players.json';
 import { bookOpen } from './book/book';
 import { plugStages } from './book/stages';
