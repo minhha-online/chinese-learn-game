@@ -55,6 +55,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 43 | [The visitor's toothbrush](../design/stage-43-plan.md) | [land3stage43](../src/stages/land3stage43.ts) | [ward](../src/world/ward.ts) | [clinic](../data/stages/clinic_lines.json) | [land3stage43](../tests/integration/land3stage43.spec.ts) | l3s43a, l3s43b, l3s43c |
 | 44 | [A laugh behind the lens](../design/stage-44-plan.md) | [land3stage44](../src/stages/land3stage44.ts) | [studio](../src/world/studio.ts) | [studio](../data/stages/studio_lines.json) | [land3stage44](../tests/integration/land3stage44.spec.ts) | l3s44a, l3s44b, l3s44c |
 | 45 | [Two sisters, one sleeve](../design/stage-45-plan.md) | [land3stage45](../src/stages/land3stage45.ts) | [album](../src/world/album.ts) | [album](../data/stages/album_lines.json) | [land3stage45](../tests/integration/land3stage45.spec.ts) | l3s45a, l3s45b, l3s45c |
+| 46 | [Everyone was there](../design/stage-46-plan.md) | [land3stage46](../src/stages/land3stage46.ts) | [newspaper](../src/world/newspaper.ts) | [newspaper](../data/stages/newspaper_lines.json) | [land3stage46](../tests/integration/land3stage46.spec.ts) | l3s46a, l3s46b, l3s46c |
 <!-- /stages -->
 
 ## What to open next

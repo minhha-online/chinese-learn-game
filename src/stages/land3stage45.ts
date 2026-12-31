@@ -628,7 +628,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Tờ báo in tấm ảnh gia đình với dòng chữ “Mọi người đều có mặt”. Có ai đó đã gạch chân chữ “mọi người”, hai lần. “Nét bút của em tôi,” người chị nói. An đếm từng khuôn mặt, rồi đếm lại lần nữa...', 'The newspaper printed a family picture with the words “Everyone was there.” Somebody underlined the word “everyone”, twice. “That is my sister’s pen,” says the elder one. An counts the faces, and then counts them again...'),
   }))),
   l3s45c_end: kitchen({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(ALBUM_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s46a_intro', watch: () => ROOM, card: () => wonCard(ALBUM_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s45a_intro') }],
     enter: () => { show('alnews', -1.8, -3.4, .8); elder(.3, -2.5, { r: -.2, mood: 'wave' }); an(1.45, -2.4, { r: -.1, mood: 'cheer' }); pig(2.6, -2.5, { r: -.3, mood: 'cheer' }); place(5.1, .7); tomorrow(...ALBUM_C); sfx.win(); },
     say: V('“Mọi người đều có mặt”, mà sao cô Lâm lại gạch chân hai lần? Tòa soạn báo chắc còn giữ bản gốc. Mai mình tới đó nhé!', '“Everyone was there.” Then why did Lin underline it twice? The newspaper must still have the original. To be continued!'),

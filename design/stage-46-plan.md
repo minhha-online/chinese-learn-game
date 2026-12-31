@@ -93,7 +93,19 @@ The town office has a list of every person invited to the next picture. Someone 
 ## Handoff and tests
 
 - Claim only Stage 46 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-46`, module `src/stages/land3stage46.ts`, test `tests/integration/land3stage46.spec.ts`. Reserve `l3s46` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s45c_end → `l3s46a_intro`. The incoming owner wires this only after Stage 45 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 45 (`l3s45c_end -> l3s46a_intro`).
 - **Exit** · `l3s46c_end` → l3s47a_intro. Leave the outgoing link for the Stage 47 owner. Preserve Rest and resume.
 - **Specific test** · Replay with witnesses reordered. Check evidence rather than whether the player agrees with an opinion.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## As built
+
+- **Module** `src/stages/land3stage46.ts` (steps `l3s46a_*`, `l3s46b_*`, `l3s46c_*`), set and props `src/world/newspaper.ts` (prefix `np`, place `press`), lines `data/stages/newspaper_lines.json` (`l3s46_*`), test `tests/integration/land3stage46.spec.ts`. New figures: `editor` and `linsis` (Lin's sister). If Stage 45 brings its own figure for the sister, keep one of the two when connecting.
+- **46A** Four stories of the website go to four printed pages. A wrong page prints a football score. The last one puts the photo over 根据: the claim has a picture, and still no source.
+- **46B** Four witnesses and four trays: 听说, 认为, 看见 and 以为. Both the witnesses and the trays change their order at every visit. Only the evidence counts, never the player's view. 看见 is not a word of this stage, so its round counts for no word. Then the sister's account is heard again, and only what she saw can be set in type.
+- **46C** Four days on easels, one for each time word. Then the plate goes into the press, two pulls bring the sheet out, and its back is the notice. This step counts for no word and saves nothing: a reload starts it again.
+- **The photographer** still has no signature here: only that somebody signed.
+- **Entry and exit** `l3s46a_intro` is not linked yet: Stage 45's last step must lead to it. `l3s46c_end` has no `next`: Stage 47 links it.
+- **Base** The branch holds Stage 29's branch, for the loading of the HSK 3 lists, and main's change that lets browser tests skip painting (f0c8920).
+- **When connecting** `PARTS` in `src/play/cards.ts` gets 最 from Stage 23 and 注 from Stage 32 as well: keep one of each. `tools/voice/make_voice.py` now says 照片 as *piàn*, not *piān*, the same fix as on Stage 30's branch.
+- **Checked** The build, 151 unit tests and the voice measurements pass on the branch. All 166 of its own browser tests pass. Pictures: `production/qa/evidence/stage-46-session-1/`. The story test and Stage 29's tests pass too (202). Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone.

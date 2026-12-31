@@ -97,4 +97,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['阿姨', '女人'], ['叔叔', '男人'], ['老人', '老'], ['姐妹', '姐姐'], ['夫妻', '爱人'], ['前天', '以前'], ['后年', '以后'], ['旧', '老']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['男人', '女人'], ['阿姨', '叔叔'], ['年轻', '老'], ['前年', '前天'], ['后年', '后天'], ['以前', '以后'], ['结婚', '出生'], ['旧', '新'], ['夫妻', '姐妹']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the newspaper (Stage 46)', () => {
+    for (const [a, b] of [['报纸', '新闻'], ['关于', '有关'], ['以为', '认为'], ['以为', '觉得'], ['听说', '听'], ['后来', '以后'], ['刚才', '刚'], ['不久', '马上'], ['发展', '变化']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['报纸', '网站'], ['刚才', '后来'], ['相信', '以为'], ['清楚', '其实'], ['最近', '近']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
