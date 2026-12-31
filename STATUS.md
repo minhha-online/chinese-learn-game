@@ -35,7 +35,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 64, Breakfast at midnight | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-b7tkkh` ([plan](design/stage-64-plan.md)), which starts from the Stage 63 branch: three chapters, 20 new words, voices. Its 160 browser tests, the story test, the 187 unit tests and the build pass there. Waiting its turn: connects after Stage 63, whose `rv_s63c_end` must lead on to `rv_s64a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 65, The missing flavour | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-rrki91` ([plan](design/stage-65-plan.md)), which starts from the Stage 64 branch: three chapters, 20 new words, voices. Its 164 browser tests, the story test, the 188 unit tests and the build pass there. Waiting its turn: connects after Stage 64, whose `rv_s64c_end` must lead on to `rv_s65a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 66, Two prices for one packet | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-fwpfjj` ([plan](design/stage-66-plan.md)), which starts from the Stage 65 branch: three chapters, 20 new words, voices. Its 167 browser tests (8 failed at first, one cause in the third chapter; the 60 tests of that chapter passed after the fix, the other 107 were not run again), the story test, the 189 unit tests and the build pass there. Waiting its turn: connects after Stage 65, whose `rv_s65c_end` must lead on to `rv_s66a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 67, The weight of a shadow | doing | Claude, 2026-12-31 | On branch `claude/project-thread-bw45wx` ([plan](design/stage-67-plan.md)). Being built there; connects after Stage 66 |
+| Stage 67, The weight of a shadow | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-bw45wx` ([plan](design/stage-67-plan.md)), which starts from the Stage 66 branch: three chapters, 20 new words, voices. Its 169 browser tests (5 failed at first, all wrong expectations in the test file; those 5 passed after the fix, the other 164 were not run again), the story test, the 190 unit tests and the build pass there. Waiting its turn: connects after Stage 66, whose `rv_s66c_end` must lead on to `rv_s67a_intro`; add its three chapters to the story test then. `tools/voice/make_voice.py` now reads 量 alone as liáng. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 
 ## Stages
 
@@ -174,8 +174,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 67 is built and tested on its branch and waits its turn after Stage 66.
 - 2026-12-31, Claude, roadmap thread: My Words, flashcards, daily review, the journey journal, four exercises and the old-tree route are pushed to `main`.
-- 2026-12-31, Claude: claimed Stage 67.
 - 2026-12-31, Claude: Stage 66 is built and tested on its branch and waits its turn after Stage 65.
 - 2026-12-31, Claude, scheduled: Stage 41 is connected after Stage 40 (`l3s40c_end -> l3s41a_intro`), with 20 new words.
 - 2026-12-31, Claude: stage migration 2.4: the scenery makers moved into src/world/art.ts. Phase 2 is done.
