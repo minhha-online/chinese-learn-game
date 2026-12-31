@@ -177,7 +177,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1 (`tests/integration/meadow_life.spec.ts`) and 3.2 (`src/story/resume.ts`; a renamed step goes in its `RETIRED`). **Test game** with both failed only on the `house.spec.ts` f_hunt check, which is [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4) and not from the migration. No stage has moved. Issue 4 is fixed. Now on 3.3: moving the meadow lifecycle into `play/meadow/` in separate changes |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1, 3.2 (`src/story/resume.ts`) and 3.3 (`src/play/meadow/`: timers, support and lifecycle; `picnic.ts` still passes the old names on). No stage folder has moved. Next: 3.4, separate scene installation, after **Test game** passes with 3.3 |
 
 ## Waiting for the person
 
@@ -190,6 +190,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, migration: 3.3 pushed, the meadow's lifecycle is in `src/play/meadow/`.
 - 2026-12-31, Claude: Stage 81 is built and tested on its branch and waits its turn after Stage 80.
 - 2026-12-31, Claude: claimed Stage 86.
 - 2026-12-31, Claude: claimed Stage 85.
@@ -199,4 +200,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: Stage 82 is built and tested on its branch and waits its turn after Stage 81.
 - 2026-12-31, Claude: Stage 77 is built and tested on its branch and waits its turn after Stage 76.
 - 2026-12-31, Claude: claimed Stage 82.
-- 2026-12-31, Claude: claimed Stage 81.
