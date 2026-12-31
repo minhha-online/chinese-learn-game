@@ -28,7 +28,7 @@ const LIN = V('Cô Lâm', 'Teacher Lin'), SOMEBODY = V('Giọng ai đó', 'Someb
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 
 /** In the print room, by day or at another hour. */
-const room = (s: Step, when = .3): Step => { const { enter } = s; return at('press')(Object.assign(s, { enter: () => { hour(when); enter?.(); } })); };
+const room = (s: Step, when = .3): Step => { const { enter } = s; return at('printshop')(Object.assign(s, { enter: () => { hour(when); enter?.(); } })); };
 const lin = (x: number, z: number, more: Partial<Guest> = {}): void => put('lin', x, z, more);
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more });
 /** Shows one thing alone while a character is taught. */
