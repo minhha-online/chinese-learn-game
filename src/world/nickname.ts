@@ -35,6 +35,8 @@ const bubble = (c: Ctx, x: number, y: number, w: number, h: number, say = '', si
 const fish = (c: Ctx, x: number, y: number, r: number, col = '#f08a3a', eye = INK): void => { oval(c, x, y, r, r * .56, col); c.fillStyle = col; c.beginPath(); c.moveTo(x + r * .75, y); c.lineTo(x + r * 1.5, y - r * .5); c.lineTo(x + r * 1.5, y + r * .5); c.fill(); dot(c, x - r * .55, y - r * .12, r * .13, eye); line(c, eye, r * .08, [x - r * .2, y - r * .34], [x - r * .08, y], [x - r * .2, y + r * .34]); };
 /** The same fish, only its outline, as chalk draws it. */
 const chalk = (c: Ctx, x: number, y: number, r: number): void => { c.strokeStyle = WHITE; c.lineWidth = r * .12; c.lineCap = c.lineJoin = 'round'; c.beginPath(); c.moveTo(x + r * 1.4, y - r * .5); c.quadraticCurveTo(x + r * .4, y + r * .9, x - r, y); c.quadraticCurveTo(x + r * .4, y - r * .9, x + r * 1.4, y + r * .5); c.stroke(); dot(c, x - r * .5, y - r * .08, r * .1, WHITE); };
+/** A bird on the wing: two wide wings, so that it is no fish on the smallest phone. */
+const gull = (c: Ctx, x: number, y: number, r: number, col: string): void => { c.fillStyle = col; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(x, y + r * .5); c.quadraticCurveTo(x + s * r * .5, y - r * 1.1, x + s * r * 1.55, y - r * .75); c.quadraticCurveTo(x + s * r * .75, y - r * .25, x + s * r * .2, y + r * .62); c.fill(); } oval(c, x, y + r * .45, r * .26, r * .5, col); };
 const bird = (c: Ctx, x: number, y: number, r: number, col = SKY, eye = INK): void => { oval(c, x, y, r, r * .62, col); dot(c, x - r * .8, y - r * .5, r * .45, col); c.fillStyle = eye === INK ? GOLD : eye; c.beginPath(); c.moveTo(x - r * 1.2, y - r * .62); c.lineTo(x - r * 1.65, y - r * .42); c.lineTo(x - r * 1.18, y - r * .3); c.fill(); dot(c, x - r * .88, y - r * .58, r * .1, eye); c.fillStyle = col; c.beginPath(); c.moveTo(x + r * .8, y - r * .2); c.lineTo(x + r * 1.55, y - r * .55); c.lineTo(x + r * 1.4, y + r * .15); c.fill(); for (const s of [-.2, .25]) line(c, eye, r * .1, [x + r * s, y + r * .55], [x + r * s, y + r]); };
 const boat = (c: Ctx, x: number, y: number, r: number, on = true): void => { line(c, on ? BROWN : DIM, r * .1, [x, y], [x, y - r * 1.3]); c.fillStyle = on ? DOT : DIM; c.beginPath(); c.moveTo(x + r * .1, y - r * 1.25); c.lineTo(x + r * .95, y - r * .15); c.lineTo(x + r * .1, y - r * .15); c.fill(); c.fillStyle = on ? BROWN : DIM; c.beginPath(); c.moveTo(x - r * 1.15, y); c.lineTo(x + r * 1.15, y); c.lineTo(x + r * .7, y + r * .5); c.lineTo(x - r * .7, y + r * .5); c.fill(); };
 const bridge = (c: Ctx, x: number, y: number, r: number, on = true): void => { c.strokeStyle = on ? '#c8604a' : DIM; c.lineWidth = r * .3; c.lineCap = 'butt'; c.beginPath(); c.arc(x, y + r * .55, r, Math.PI, 0); c.stroke(); line(c, on ? '#c8604a' : DIM, r * .14, [x - r * 1.25, y - r * .1], [x - r * .5, y - r * .72], [x + r * .5, y - r * .72], [x + r * 1.25, y - r * .1]); };
@@ -61,7 +63,7 @@ const side = (k: Side, on: boolean): THREE.Group => board(k, on, k[0] === 'm' ? 
   else { slab(c, w * .12, h * .06, w * .62, h * .88, 4, WHITE); c.strokeStyle = on ? LINE : DIM; c.lineWidth = h * .02; c.strokeRect(w * .12, h * .06, w * .62, h * .88); what(w * .43, h * .36, h * .2); for (const s of [0, 1]) line(c, on ? LINE : DIM, h * .04, [w * .2, h * (.7 + s * .12)], [w * (.66 - s * .14), h * (.7 + s * .12)]); pencil(c, w * .78, h * .72, h * .26, on); }
 });
 const pair = (k: Pair, on: boolean): THREE.Group => board(k, on, '#dff2fb', (c, w, h) => {
-  slab(c, 0, h * .84, w, h * .16, 0, on ? '#7cc4e8' : '#c8c4d4'); if (k[0] === 'f') fish(c, w * .22, h * .46, h * .2, on ? '#f08a3a' : DIM, on ? INK : PALE); else bird(c, w * .28, h * .5, h * .19, on ? SKY : DIM, on ? INK : PALE);
+  slab(c, 0, h * .84, w, h * .16, 0, on ? '#7cc4e8' : '#c8c4d4'); if (k[0] === 'f') fish(c, w * .22, h * .46, h * .2, on ? '#f08a3a' : DIM, on ? INK : PALE); else gull(c, w * .27, h * .44, h * .26, on ? SKY : DIM);
   if (k[1] === 'o') boat(c, w * .74, h * .66, h * .28, on); else bridge(c, w * .74, h * .62, h * .28, on);
 });
 /** The answer has a tick, and the example has pictures. */
@@ -79,15 +81,15 @@ const limit = (k: Limit, on: boolean): THREE.Group => board(k, on, '#fff6e4', (c
 const HOMES: Record<'near' | 'far' | 'big' | 'small', string> = { near: '家很近', far: '家很远', big: '家很大', small: '家很小' };
 /** The same thing in other words: a short sentence, and what it means. */
 const home = (k: keyof typeof HOMES): THREE.Group => scene('vtnmhome' + k, WOODEN, C.gold, (c, w, h) => {
-  fill(c, w, h, '#fff6e4'); text(c, HOMES[k], w * .5, h * .27, h * .36, INK); line(c, '#b0a48c', h * .05, [w * .04, h * .95], [w * .96, h * .95]);
-  if (k === 'near') { house(c, w * .34, h * .74, h * .17); school(c, w * .66, h * .74, h * .18); } if (k === 'far') { house(c, w * .1, h * .8, h * .11); school(c, w * .9, h * .8, h * .1); for (let i = 0; i < 5; i++) dot(c, w * (.26 + i * .12), h * .86, h * .025, DOT); }
-  if (k === 'big') { house(c, w * .5, h * .74, h * .25); who(c, w * .84, h * .8, h * .05, LEAF); } if (k === 'small') { house(c, w * .5, h * .86, h * .09); who(c, w * .7, h * .68, h * .09, LEAF); }
+  fill(c, w, h, '#fff6e4'); text(c, HOMES[k], w * .5, h * .29, h * .46, INK); line(c, '#b0a48c', h * .05, [w * .04, h * .95], [w * .96, h * .95]);
+  if (k === 'near') { house(c, w * .36, h * .8, h * .13); school(c, w * .6, h * .8, h * .14); } if (k === 'far') { house(c, w * .1, h * .8, h * .11); school(c, w * .9, h * .8, h * .1); for (let i = 0; i < 5; i++) dot(c, w * (.26 + i * .12), h * .86, h * .025, DOT); }
+  if (k === 'big') { house(c, w * .5, h * .78, h * .17); who(c, w * .84, h * .84, h * .04, LEAF); } if (k === 'small') { house(c, w * .5, h * .86, h * .09); who(c, w * .7, h * .74, h * .08, LEAF); }
 });
 const NAMES: Record<Join, [string, string]> = { nofish: ['鱼村', '回声村'], noecho: ['回声村', '鱼村'], fishfirst: ['鱼村', '回声村'], echofirst: ['回声村', '鱼村'] };
-/** Two names in the register: the first one struck out, or both beside one house. */
+/** Two names in the register: the first one struck out, or both of them left. */
 const join = (k: Join): THREE.Group => scene('vtnmjoin' + k, WOODEN, C.gold, (c, w, h) => {
-  const both = k.endsWith('first'); fill(c, w, h, both ? '#e4f6dc' : '#ffe3dc'); const x = both ? w * .37 : w * .5, size = both ? .3 : .36; NAMES[k].forEach((s, i) => text(c, s, x, h * (.28 + i * .46), h * size, s === '鱼村' ? '#c85a1a' : '#1f5a96'));
-  if (both) { house(c, w * .85, h * .5, h * .15); for (const s of [.28, .74]) line(c, LEAF, h * .03, [w * .7, h * s], [w * .76, h * .52]); } else line(c, INK, h * .09, [w * .08, h * .29], [w * .92, h * .27]);
+  const both = k.endsWith('first'); fill(c, w, h, both ? '#e4f6dc' : '#ffe3dc'); NAMES[k].forEach((s, i) => text(c, s, w * .5, h * (.27 + i * .48), h * .45, s === '鱼村' ? '#c85a1a' : '#1f5a96'));
+  if (!both) line(c, INK, h * .09, [w * .06, h * .28], [w * .94, h * .26]);
 });
 
 const ONCE = (key: string, base: number, frame: number, paper: string, draw: (c: Ctx, w: number, h: number) => void) => (): THREE.Group => scene('vtnm' + key, base, frame, (c, w, h) => { fill(c, w, h, paper); draw(c, w, h); });
