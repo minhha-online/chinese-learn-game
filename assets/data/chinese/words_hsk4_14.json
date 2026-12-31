@@ -156,7 +156,7 @@
       "hanzi": "我已经做好了下周的工作时间表。",
       "pinyin": "Wǒ yǐjīng zuòhǎo le xià zhōu de gōngzuò shíjiānbiǎo.",
       "meaning": {
-        "vi": "Tôi đã làm xong lịch trình làm việc cho tuần sau rồi.",
+        "vi": "Tôi đã làm xong lịch làm việc cho tuần sau rồi.",
         "en": "I have already prepared the work schedule for next week."
       }
     }
@@ -220,7 +220,7 @@
     "hanzi": "市区",
     "pinyin": "shìqū",
     "meaning": {
-      "vi": "khu trung tâm; nội thành",
+      "vi": "nội thành; khu trung tâm",
       "en": "urban area; downtown"
     },
     "hsk_level": 4,
@@ -228,7 +228,7 @@
       "hanzi": "我家住在市区，交通很方便。",
       "pinyin": "Wǒ jiā zhù zài shìqū, jiāotōng hěn fāngbiàn.",
       "meaning": {
-        "vi": "Nhà tôi ở khu trung tâm nên giao thông rất thuận tiện.",
+        "vi": "Nhà tôi ở nội thành nên giao thông rất thuận tiện.",
         "en": "My home is in the downtown area, so transportation is very convenient."
       }
     }

@@ -54,7 +54,7 @@ const LINE_A = {
   night: V('晚上开车要注意道路安全: lái xe buổi tối phải chú ý an toàn ĐƯỜNG SÁ.', '晚上开车要注意道路安全: mind the safety of the ROAD at night.'),
   wide: V('这条新修的公路又宽又平: con ĐƯỜNG QUỐC LỘ mới này vừa rộng vừa phẳng.', '这条新修的公路又宽又平: this new HIGHWAY is wide and smooth.'),
   fast: V('我们开车走高速公路去上海: đi đường CAO TỐC đến Thượng Hải.', '我们开车走高速公路去上海: we take the EXPRESSWAY to Shanghai.'),
-  rush: V('早上上班时间交通很堵: giờ đi làm GIAO THÔNG rất tắc.', '早上上班时间交通很堵: the TRAFFIC is terrible in the rush hour.'),
+  rush: V('早上上班时间交通很堵: giờ đi làm GIAO THÔNG rất ùn tắc.', '早上上班时间交通很堵: the TRAFFIC is terrible in the rush hour.'),
   jam: V('上班路上堵车，我差点儿迟到了: TẮC ĐƯỜNG, suýt nữa thì muộn.', '上班路上堵车，我差点儿迟到了: a TRAFFIC JAM, and I was almost late.'),
   cross: V('在前面的十字路口向右转: rẽ phải ở NGÃ TƯ phía trước.', '在前面的十字路口向右转: turn right at the CROSSROADS ahead.'),
   police: V('路口有交警在指挥交通: ở ngã tư có CẢNH SÁT GIAO THÔNG.', '路口有交警在指挥交通: a TRAFFIC OFFICER stands at the crossing.'),
@@ -238,7 +238,7 @@ const FOUR_B: Row = {
   ebike: one(3, 'voebike', 'Người đeo cặp, ngồi trên xe điện chạy tới tòa nhà công ty: 骑电动车去上班.', 'Somebody with a briefcase rides a scooter to the office: 骑电动车去上班.', .9),
 };
 const LINE_B = {
-  ebike: V('他每天骑电动车去上班: hằng ngày đi XE ĐIỆN đi làm.', '他每天骑电动车去上班: to work on an ELECTRIC SCOOTER every day.'),
+  ebike: V('他每天骑电动车去上班: hằng ngày đi làm bằng XE ĐIỆN.', '他每天骑电动车去上班: to work on an ELECTRIC SCOOTER every day.'),
   limit: V('这条路车速不能太快: TỐC ĐỘ XE trên đường này không được quá nhanh.', '这条路车速不能太快: your DRIVING SPEED can’t be too high on this road.'),
   quick: V('这辆车的速度很快: TỐC ĐỘ của chiếc xe này rất nhanh.', '这辆车的速度很快: the SPEED of this car is very high.'),
   metro: V('前方一公里就是地铁站: PHÍA TRƯỚC một kilômét là ga tàu điện ngầm.', '前方一公里就是地铁站: the underground is one kilometre AHEAD.'),

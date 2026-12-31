@@ -110,7 +110,7 @@ const FORECASTS: Told<Report>[] = [
   { need: 'todaydown', key: 'rv_s63_to_todaydown', words: ['气温', '零下', '摄氏度'], meant: V('今天的气温是零下五摄氏度: HÔM NAY ÂM năm độ C.', '今天的气温是零下五摄氏度: TODAY it is five BELOW ZERO.'), said: V('Cô dán lên: hôm nay âm năm! Tin tiếp theo.', 'Up it goes: five below today! Next report.') },
   { need: 'morup', key: 'rv_s63_to_morup', words: ['高温', '气温'], meant: V('明天高温，气温是零上五度: NGÀY MAI ấm hơn, trên không.', '明天高温，气温是零上五度: TOMORROW is warmer, above zero.'), said: V('Đúng ô ngày mai, trên không! Còn hai tin.', 'Tomorrow, above zero: right! Two more.') },
   { need: 'mordown', key: 'rv_s63_to_mordown', words: ['低温', '气温', '零下'], meant: V('明天低温，气温是零下五度: NGÀY MAI lạnh, ÂM năm.', '明天低温，气温是零下五度: TOMORROW is cold, five BELOW ZERO.'), said: V('Ai cũng xuýt xoa. Còn tin cuối.', 'Everybody shivers. One left.') },
-  { need: 'todayup', key: 'rv_s63_to_todayup', words: ['温度', '摄氏度'], meant: V('今天的温度是零上五摄氏度: HÔM NAY trên không năm độ C.', '今天的温度是零上五摄氏度: TODAY five degrees ABOVE zero.'), said: V('', '') },
+  { need: 'todayup', key: 'rv_s63_to_todayup', words: ['温度', '摄氏度'], meant: V('今天的温度是零上五摄氏度: HÔM NAY DƯƠNG năm độ C.', '今天的温度是零上五摄氏度: TODAY five degrees ABOVE zero.'), said: V('', '') },
 ];
 
 const ONE: Record<string, Step> = {
@@ -454,8 +454,8 @@ const doC = acts(() => turnC, ['wxdecline', 'wxblow', 'wxdry']);
 const actC = (_: string[], right: boolean): void => { doC(right); if (right) turnC++; };
 const ASKS_C: Errand[] = [
   { slots: [['明天白天的', '昨天晚上的'], ['气温', '房租'], ['会下降', '会跳舞']], want: ['明天白天的', '气温', '会下降'], about: ['明天', '气温', '下降'], line: lineOf('rv_s63_ask_tomorrow'), does: actC,
-    say: V('Dự báo ngày mai: NHIỆT ĐỘ BAN NGÀY MAI SẼ GIẢM.', 'Tomorrow’s forecast: THE DAYTIME TEMPERATURE WILL FALL.'), said: V('Cô giữ trạm đóng dấu. Còn gió thì sao?', 'The keeper stamps it. And the wind?'),
-    gag: got => told(got.join(''), `${{ 气温: 'Nhiệt độ', 房租: 'Tiền thuê nhà' }[got[1]]} ${{ 明天白天的: 'ban ngày mai', 昨天晚上的: 'tối qua' }[got[0]]} ${{ 会下降: 'sẽ giảm', 会跳舞: 'sẽ nhảy múa' }[got[2]]}.`, `${{ 明天白天的: 'Tomorrow’s daytime', 昨天晚上的: 'Last night’s' }[got[0]]} ${{ 气温: 'temperature', 房租: 'rent' }[got[1]]} ${{ 会下降: 'will fall', 会跳舞: 'will dance' }[got[2]]}.`, [
+    say: V('Dự báo ngày mai: NHIỆT ĐỘ BAN NGÀY NGÀY MAI SẼ GIẢM.', 'Tomorrow’s forecast: THE DAYTIME TEMPERATURE WILL FALL.'), said: V('Cô giữ trạm đóng dấu. Còn gió thì sao?', 'The keeper stamps it. And the wind?'),
+    gag: got => told(got.join(''), `${{ 气温: 'Nhiệt độ', 房租: 'Tiền thuê nhà' }[got[1]]} ${{ 明天白天的: 'ban ngày ngày mai', 昨天晚上的: 'tối qua' }[got[0]]} ${{ 会下降: 'sẽ giảm', 会跳舞: 'sẽ nhảy múa' }[got[2]]}.`, `${{ 明天白天的: 'Tomorrow’s daytime', 昨天晚上的: 'Last night’s' }[got[0]]} ${{ 气温: 'temperature', 房租: 'rent' }[got[1]]} ${{ 会下降: 'will fall', 会跳舞: 'will dance' }[got[2]]}.`, [
       V('Cô lục sổ tối qua, chỉ thấy mực nhòe. NGÀY MAI là 明天.', 'She flips to last night and finds only blots. TOMORROW is 明天.'), V('Chủ nhà chạy tới đòi tiền. NHIỆT ĐỘ là 气温.', 'The landlord runs up for the rent. TEMPERATURE is 气温.'), V('Cái nhiệt kế nhảy múa giữa sân. SẼ GIẢM là 会下降.', 'The thermometer dances in the yard. WILL FALL is 会下降.')], got, ['明天白天的', '气温', '会下降']) },
   { slots: [['外面的风', '屋里的猫'], ['吹得', '睡得'], ['很大', '很甜']], want: ['外面的风', '吹得', '很大'], about: ['风', '吹', '大'], line: lineOf('rv_s63_ask_wind'), does: actC,
     say: V('Thử gió: GIÓ NGOÀI TRỜI THỔI RẤT MẠNH.', 'Test the wind: THE WIND OUTSIDE IS BLOWING HARD.'), said: V('Đúng là gió mạnh, áo phải khô từ lâu. Ghi tiếp!', 'With wind like that the shirt would dry fast. Write on!'),

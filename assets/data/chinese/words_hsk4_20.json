@@ -282,7 +282,7 @@
       "hanzi": "去上海的航班需要在北京转机。",
       "pinyin": "Qù Shànghǎi de hángbān xūyào zài Běijīng zhuǎnjī.",
       "meaning": {
-        "vi": "Chuyến bay đi Thượng Hải cần quá cảnh ở Bắc Kinh.",
+        "vi": "Chuyến bay đi Thượng Hải cần chuyển máy bay ở Bắc Kinh.",
         "en": "The flight to Shanghai requires a layover in Beijing."
       }
     }
@@ -660,7 +660,7 @@
       "hanzi": "这座山风景特别美。",
       "pinyin": "Zhè zuò shān fēngjǐng tèbié měi.",
       "meaning": {
-        "vi": "Phong cảnh ngọn núi này đẹp đặc biệt.",
+        "vi": "Phong cảnh ngọn núi này đặc biệt đẹp.",
         "en": "The scenery on this mountain is especially beautiful."
       }
     }

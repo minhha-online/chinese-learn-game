@@ -1,12 +1,18 @@
 # Vietnamese review of Stages 54 to 63
 
-2026-12-31. A list for the person. **Nothing here has been changed.** Say which numbers to fix ("all of A", "A except 4", "B1 yes").
+2026-12-31. **List A is applied**, all 30, as the person asked. **Lists B, C and D are not changed**: say which to do ("B1 yes", "all of C").
 
 Read: the story lines, hints and signs of the ten newest stages on `main`. This is an AI's reading, not a native speaker's. "Data" is the word whose example sentence has the same mistake in `assets/data/chinese/`; a fix goes into both places.
 
-## A. Mistakes, with a suggested fix
+## A. Mistakes, fixed
 
-| # | Line, data | Now | Suggested | Why |
+The longer form of a line (`_not`), the hints and the data have the same fix. Three details:
+
+- 9: the hint of `s56_work` says "ĐI tàu điện ngầm tới chỗ làm", so that it still shows 乘 as "đi".
+- 12 and 13: the word card of 时间表 still says "LỊCH TRÌNH", as its entry does (hsk4_0659).
+- 15: the entry of 市区 now begins with "nội thành" and keeps "khu trung tâm" after it.
+
+| # | Line, data | Before | After | Why |
 |---|---|---|---|---|
 | 1 | `s56_mount`, hsk4_0987 | Phong cảnh ngọn núi này đẹp đặc biệt. | Phong cảnh ngọn núi này đặc biệt đẹp. | Word order |
 | 2 | `s58_clear`, hsk4_0742 | Trời mưa bên ngoài cuối cùng cũng tạnh rồi. | Mưa bên ngoài cuối cùng cũng tạnh rồi. | Rain stops, "trời mưa" does not |
@@ -54,6 +60,7 @@ Read: the story lines, hints and signs of the ten newest stages on `main`. This 
 | 9 | 旅馆 | "KHÁCH SẠN", but its owner is "Chủ quán trọ" (Stage 60). 酒店 is "khách sạn" too. Suggested: 旅馆 "nhà trọ, khách sạn nhỏ" |
 | 10 | 身份证 | "căn cước công dân" and "căn cước" (Stage 59). Suggested: "căn cước" |
 | 11 | 凉 | "nguội" in the sentence, "mát" on the card, and the picture is iced water (Stage 63) |
+| 12 | 时间表 | "LỊCH TRÌNH" on the word card, "lịch làm việc" and "bảng giờ" in the sentences (Stage 56). Suggested: "bảng giờ; thời gian biểu" |
 
 ## C. Would sound better, not wrong
 

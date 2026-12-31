@@ -53,7 +53,7 @@ const FOUR_A: Row = {
 const LINE_A = {
   sub: V('坐地铁出行非常方便: ĐI LẠI bằng tàu điện ngầm rất tiện.', '坐地铁出行非常方便: TRAVELING by subway is very convenient.'),
   coach: V('我们坐大巴去机场吧: đi XE KHÁCH ra sân bay.', '我们坐大巴去机场吧: let’s take a COACH to the airport.'),
-  work: V('我们每天乘地铁去上班: hằng ngày ĐI tàu điện ngầm đi làm.', '我们每天乘地铁去上班: we TAKE the subway to work every day.'),
+  work: V('我们每天乘地铁去上班: hằng ngày ĐI tàu điện ngầm tới chỗ làm.', '我们每天乘地铁去上班: we TAKE the subway to work every day.'),
   park: V('可以乘坐公交车去公园: có thể ĐI BẰNG xe buýt tới công viên.', '可以乘坐公交车去公园: you can TAKE a bus to the park.'),
   many: V('地铁里有很多乘客: trong tàu có rất nhiều HÀNH KHÁCH.', '地铁里有很多乘客: there are many PASSENGERS on the subway.'),
   seller: V('问一下门口的售票员: hỏi NHÂN VIÊN BÁN VÉ ở cửa.', '问一下门口的售票员: ask the TICKET SELLER at the entrance.'),
@@ -425,8 +425,8 @@ const LINE_C = {
   list: V('把要买的东西都列在纸上了: đã LIỆT KÊ lên giấy.', '把要买的东西都列在纸上了: I have LISTED it all on paper.'),
   crowd: V('机场里的旅客特别多: sân bay rất đông HÀNH KHÁCH.', '机场里的旅客特别多: there are many TRAVELERS at the airport.'),
   arrive: V('下午三点到达目的地: ba giờ chiều tới ĐIỂM ĐẾN.', '下午三点到达目的地: we get to the DESTINATION at three.'),
-  sheet: V('做好了下周的工作时间表: đã làm xong LỊCH TRÌNH tuần sau.', '做好了下周的工作时间表: the SCHEDULE for next week is ready.'),
-  notice: V('老师通知大家明天不考试: cô giáo THÔNG BÁO mai không kiểm tra.', '老师通知大家明天不考试: the teacher NOTIFIED everyone, no exam tomorrow.'),
+  sheet: V('做好了下周的工作时间表: đã làm xong LỊCH làm việc tuần sau.', '做好了下周的工作时间表: the SCHEDULE for next week is ready.'),
+  notice: V('老师通知大家明天不考试: cô giáo THÔNG BÁO mai không thi.', '老师通知大家明天不考试: the teacher NOTIFIED everyone, no exam tomorrow.'),
 };
 const CALLS_C: Call[] = [
   { need: 'crowd', words: ['旅客'], short: 'rv_s56_crowd', full: 'rv_s56_crowd_not', meant: LINE_C.crowd },
@@ -474,7 +474,7 @@ const HALTS: Spot<Halt>[] = [
 const CALLED: Told<Halt>[] = [
   { need: 'school', key: 'rv_s56_stop_school', words: ['趟'], meant: V('这趟车八点到学校: CHUYẾN xe này tám giờ tới trường.', '这趟车八点到学校: this BUS gets to the school at eight.'), said: V('Tám giờ, trường học! Đèn trạm đầu tiên sáng lên.', 'Eight o’clock, the school! The first stop lights up.') },
   { need: 'hospital', key: 'rv_s56_stop_hospital', words: ['旅客'], meant: V('旅客可以在医院下车: HÀNH KHÁCH có thể xuống ở bệnh viện.', '旅客可以在医院下车: TRAVELERS can get off at the hospital.'), said: V('Chín giờ, bệnh viện! Nghe tiếp.', 'Nine o’clock, the hospital! Listen on.') },
-  { need: 'park', key: 'rv_s56_stop_park', words: ['时间表'], meant: V('请看时间表，十点到公园: theo LỊCH TRÌNH, mười giờ tới công viên.', '请看时间表，十点到公园: by the TIMETABLE, we get to the park at ten.'), said: V('Mười giờ, công viên! Chỉ còn một trạm.', 'Ten o’clock, the park! There is only one left.') },
+  { need: 'park', key: 'rv_s56_stop_park', words: ['时间表'], meant: V('请看时间表，十点到公园: theo BẢNG GIỜ, mười giờ tới công viên.', '请看时间表，十点到公园: by the TIMETABLE, we get to the park at ten.'), said: V('Mười giờ, công viên! Chỉ còn một trạm.', 'Ten o’clock, the park! There is only one left.') },
   { need: 'last', key: 'rv_s56_stop_last', words: ['目的地'], meant: V('目的地没有名字: ĐIỂM ĐẾN không có tên.', '目的地没有名字: the DESTINATION has no name.'), said: V('', '') },
 ];
 
