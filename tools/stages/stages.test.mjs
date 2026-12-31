@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { stepsIn } from '../handover/rules.mjs';
-import { badImports, guess, importsIn, lost, planOf, stagesIn, table, withTable } from './rules.mjs';
+import { badImports, guess, importsIn, lost, oldNames, planOf, stagesIn, table, withTable } from './rules.mjs';
 
 const head = n => `// A stage (design/stage-${n}-plan.md).\n`, ROOM = 'src/stages/033-room-zero';
 const RECORD = { world: ['src/world/a.ts'], lines: ['data/stages/a_lines.json'], tests: ['tests/integration/a.spec.ts'] };
@@ -58,4 +58,10 @@ test('says which steps, lines, tests and chapters are gone', () => {
 test('changes the table and nothing around it', () => {
   const page = 'Top\n<!-- stages: written by npm run index:stages, do not edit by hand -->\nold\n<!-- /stages -->\nEnd\n';
   assert.equal(withTable(page, 'new'), page.replace('old', 'new')); assert.throws(() => withTable('Top', 'new'), /lost the marks/);
+});
+
+test('finds who still takes a helper from its old place', () => {
+  const names = ['both', 'halves'];
+  assert.deepEqual(oldNames("import { halves, room } from './school';", 'school', names), ['halves']); assert.deepEqual(oldNames("import {\n  type both,\n  halves as h,\n} from '../school';", 'school', names), ['both', 'halves']);
+  assert.deepEqual(oldNames("export * from './school';", 'school', names), names); assert.deepEqual(oldNames("import { halves } from '../play/text';\nimport { room } from './school';", 'school', names), []);
 });

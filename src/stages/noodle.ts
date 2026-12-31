@@ -10,13 +10,13 @@ import { WIDE } from '../play/craft';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, solved, to, type Step, type Target } from '../play/play';
+import { halves } from '../play/text';
 import { clearCloth, type Guest, type Thing } from '../world/picnic';
 import { clearProps, putBoard } from '../world/scene';
 import { fresh, gaps, impostor, lies, poof, show, teach } from './feast';
 import { at, beside, readable } from './lost';
 import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
 import { END_VIEW, FROM, LONG, assign, fourByEar, one, type Call, type Place, type Row } from './rows';
-import { halves } from './school';
 import { TAILOR, shine, thing } from './shop';
 
 /** The new words of the three chapters (20 HSK 2 entries). */

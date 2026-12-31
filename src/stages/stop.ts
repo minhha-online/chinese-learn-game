@@ -9,13 +9,13 @@ import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, q, to, type Focus, type Step } from '../play/play';
+import { both, halves } from '../play/text';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
 import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
 import { at, beside, readable } from './lost';
 import { itsName } from './name';
 import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { both, halves } from './school';
 import { ROOM, close, hears, its, shine, thing } from './shop';
 
 /** The new words of the three chapters (20 HSK 2 entries). */

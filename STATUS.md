@@ -30,8 +30,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 53, One second after | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-53` ([plan](design/stage-53-plan.md)): its own 173 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 52. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 54, The print that walks | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-54` ([plan](design/stage-54-plan.md)): its own 164 browser tests (3 failed at first; those 3 passed after the fix, the other 161 were not run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 53, whose `l3s53c_end` must lead on to `rv_s54a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 55, A village under a dot | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-55` ([plan](design/stage-55-plan.md)): its own 159 browser tests (1 failed at first; it passed after the fix, and the others were not all run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 54, whose `rv_s54c_end` must lead on to `rv_s55a_intro`; add its three chapters to the story test then. It also changes `src/play/panel.ts`: two loose characters of a line stay together. Not checked by a person: voice, Vietnamese and how it plays |
-| Stage 56, The bus with no last stop | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-56` ([plan](design/stage-56-plan.md)). Being built there; connects after Stage 55 |
+| Stage 56, The bus with no last stop | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-56` ([plan](design/stage-56-plan.md)): its own 159 browser tests (5 failed at first; those 5 and the rest of the second chapter passed after the fix, the others were not run again), the unit tests and the build pass there. Waiting its turn: connects after Stage 55, whose `rv_s55c_end` must lead on to `rv_s56a_intro`; add its three chapters to the story test then. It also changes `src/play/panel.ts` and the phone buttons in `index.html`: long lines and four sound buttons ran off a phone's screen, in Stages 36, 38, 42 and 47 too. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 57, Sixty seconds to the hour | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-57` ([plan](design/stage-57-plan.md)). Being built there; connects after Stage 56 |
+| Stage 58, The circular detour | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-58` ([plan](design/stage-58-plan.md)). Being built there; connects after Stage 57 |
 
 ## Stages
 
@@ -94,7 +95,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 55, A village under a dot | doing | - | See "Going on now" |
 | 56, The bus with no last stop | doing | - | See "Going on now" |
 | 57, Sixty seconds to the hour | doing | - | See "Going on now" |
-| 58, The circular detour | todo | - | [Plan](design/stage-58-plan.md) ready. Connect after Stage 57 |
+| 58, The circular detour | doing | - | See "Going on now" |
 | 59, The suitcase in the sky | todo | - | [Plan](design/stage-59-plan.md) ready. Connect after Stage 58 |
 | 60, Twenty keys and no guests | todo | - | [Plan](design/stage-60-plan.md) ready. Connect after Stage 59 |
 | 61, Return to nobody | todo | - | [Plan](design/stage-61-plan.md) ready. Connect after Stage 60 |
@@ -152,7 +153,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, handover sees numbered step names; 0.2, baseline (`tools/stages/baseline.json`) and old saves (`old_saves.spec.ts`); 1.1 to 1.3, [stage index](docs/stages.md) written by `npm run index:stages` and checked by `npm run check:stages` and **Check stages**. Next: 2.1, `both` and `halves` out of `school.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)). No stage has moved |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3 and 2.1 (`both` and `halves` are in `src/play/text.ts`; `school.ts` still passes them on for waiting branches, see `node tools/stages/stages.mjs compat`). 440 browser tests, then Stage 34's and the story test, passed here; waiting for **Test game**. Next: 2.2, shared helpers out of `lost.ts` and `shop.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)). No stage has moved |
 
 ## Waiting for the person
 
@@ -165,6 +166,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 58.
+- 2026-12-31, Claude: Stage 56 is built and tested on its branch and waits its turn after Stage 55.
+- 2026-12-31, Claude: stage migration 2.1: the two shared text helpers moved out of the Night School.
 - 2026-12-31, Claude: claimed Stage 57.
 - 2026-12-31, Claude, scheduled: Stage 34 is on `main` after Stage 33 (`l3s33c_end -> l3s34a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: stage migration, 0.1 to 1.3. The table of stages is written and checked by itself, a new stage gets its row with `npm run index:stages`, and old saves have a test.
@@ -172,6 +176,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Codex published the [stage migration plan](docs/stage-migration-plan.md) and [index for Stages 1–33](docs/stages.md). Phase 0.1 is available to claim.
 - 2026-12-31, Claude, scheduled: Stage 33 is on `main` after Stage 32 (`l3s32c_end -> l3s33a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: claimed Stage 56.
-- 2026-12-31, Claude: Stage 54, the first with HSK 4 words, is built and tested on its branch and waits its turn after Stage 53.
-- 2026-12-31, Claude: claimed Stage 55.
-- 2026-12-31, Claude, scheduled: Stage 32 is on `main` after Stage 31 (`l3s31c_end -> l3s32a_intro`), with 20 new words; every test passed there.

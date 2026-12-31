@@ -8,12 +8,12 @@ import { PARTS, wonCard } from '../play/cards';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, to, type Focus, type Step } from '../play/play';
+import { both, halves } from '../play/text';
 import { clearCloth, type Guest } from '../world/picnic';
 import { fresh, gaps, impostor, lies, poof, show, teach } from './feast';
 import { at, beside, readable } from './lost';
 import { itsName } from './name';
 import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { both, halves } from './school';
 import { ROOM, close, its, shine, thing } from './shop';
 import { LONG, hearFour, type Call, type Row } from './stop';
 

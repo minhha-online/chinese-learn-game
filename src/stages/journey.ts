@@ -8,13 +8,13 @@ import { PARTS, wonCard } from '../play/cards';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, me, g, nextRound, paint, q, solved, to, type Step, type Target } from '../play/play';
+import { both, halves } from '../play/text';
 import { flight } from '../world/journey';
 import { clearCloth, guests, scenery, spread, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
 import { fresh, gaps, impostor, lies, poof, show, teach } from './feast';
 import { at, beside, readable } from './lost';
 import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { both, halves } from './school';
 import { ROOM, shine, thing } from './shop';
 import { FOUR, hearFour, type Call, type Row } from './stop';
 
