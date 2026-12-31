@@ -133,6 +133,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['厂', '工厂'], ['工资', '收入'], ['干活儿', '工作'], ['负责', '管理'], ['细心', '小心']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['细心', '粗心'], ['工厂', '工人'], ['工资', '加班'], ['质量', '标准'], ['赚', '花']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the counter (Stage 78)', () => {
+    for (const [a, b] of [['办公', '上班'], ['办理', '办事'], ['资料', '材料'], ['表格', '表'], ['符合', '适合'], ['抱歉', '对不起'], ['打扰', '麻烦']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['打印', '复印'], ['打印', '打印机'], ['部门', '办公'], ['申请', '证明'], ['正式', '符合'], ['抱歉', '打扰']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the old classroom (Stage 74)', () => {
     for (const [a, b] of [['教师', '老师'], ['课堂', '教室'], ['功课', '作业'], ['入学', '上学'], ['基础', '基本']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['寒假', '暑假'], ['预习', '自习'], ['自习', '自学'], ['课程', '课堂'], ['学费', '学院'], ['点名', '入学']]) expect(holds(a, b), a + b).toBe(false);
