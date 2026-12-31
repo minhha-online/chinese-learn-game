@@ -9,6 +9,9 @@ export class Unsent extends Error { constructor() { super('unsent'); this.name =
 /** The server has less than it once confirmed: something was lost or restored there. */
 export class Behind extends Error { constructor() { super('behind'); this.name = 'Behind'; } }
 
+/** A change that carries this many events is full; the next one is queued behind it (the server takes at most 2000). */
+export const MAX_EVENTS = 500;
+
 const same = (a: unknown, b: unknown): boolean => JSON.stringify(a) === JSON.stringify(b);
 const join = (old: LearningEvent[], more: LearningEvent[]): LearningEvent[] => { const known = new Set(old.map(e => e.eventId)); return [...old, ...more.filter(e => !known.has(e.eventId) && known.add(e.eventId))]; };
 
@@ -19,7 +22,7 @@ export function commit(scope: Scope, record: ScopeRecord | null, { snapshot, eve
   const now: ScopeRecord = record ?? { format: SCHEMA, scope, sequence: 0, snapshot, base: { revision: 0, snapshot: null }, pending: [], sent: null, imports: [] };
   if (record && !events.length && same(record.snapshot, snapshot)) return record;
   const sequence = now.sequence + 1, last = now.pending.at(-1);
-  const open = last && last.operationId !== now.sent ? last : null;
+  const open = last && last.operationId !== now.sent && last.events.length + events.length <= MAX_EVENTS ? last : null;
   const op: Pending = open
     ? { ...open, localSequence: sequence, snapshot, events: join(open.events, events) }
     : { scope, operationId: newId(), deviceId, localSequence: sequence, baseRevision: last ? last.baseRevision : now.base.revision, snapshot, events: join([], events) };
@@ -51,6 +54,15 @@ export function adoptRemote(scope: Scope, record: ScopeRecord | null, revision: 
 export function setAside(record: ScopeRecord, revision: number, snapshot: Snapshot): { record: ScopeRecord; aside: { baseRevision: number; snapshot: Snapshot; events: LearningEvent[] } } {
   const aside = { baseRevision: record.base.revision, snapshot: record.snapshot, events: record.pending.reduce<LearningEvent[]>((all, p) => join(all, p.events), []) };
   return { record: { ...record, sequence: record.sequence + 1, snapshot, base: { revision, snapshot }, pending: [], sent: null }, aside };
+}
+
+/** Puts everything that waits, and the checkpoint as it stands, into one change on top of the server's revision: the player
+ *  chose this device's journey over the server's (a conflict, or a recovery). */
+export function rebase(record: ScopeRecord, revision: number, remote: Snapshot | null, o: { deviceId: string; newId: () => string }): ScopeRecord {
+  const sequence = record.sequence + 1;
+  const events = record.pending.reduce<LearningEvent[]>((all, p) => join(all, p.events), []);
+  const op: Pending = { scope: record.scope, operationId: o.newId(), deviceId: o.deviceId, localSequence: sequence, baseRevision: revision, snapshot: record.snapshot, events, reason: 'conflict' };
+  return { ...record, sequence, base: { revision, snapshot: remote }, pending: [op], sent: null };
 }
 
 export const imported = (record: ScopeRecord, receipt: ImportReceipt): ScopeRecord => ({ ...record, imports: [...record.imports.filter(r => r.fingerprint !== receipt.fingerprint), receipt] });

@@ -10,6 +10,7 @@ import { noteTry, type SkillRules } from '../game/skill';
 import { adopt, dayOf, helpGone, meet, miss, newSave, right, type Rules, type Save } from '../game/progress';
 import type { Both } from '../game/types';
 import { makeKeeper } from '../storage/keeper';
+import { account } from '../account/active';
 import { muted, say, sfx } from '../audio';
 import { burst, clearProps, rng } from '../world/scene';
 import type { Who } from '../world/models';
@@ -96,17 +97,19 @@ const AHEAD = Number(params.get('day') ?? /^#day-(\d{1,3})$/.exec(location.hash)
 let slot = KEY;
 /** Reads and writes the save, and knows when that fails (src/storage/keeper.ts). The warning on the screen watches it. */
 export const keeper = makeKeeper(() => localStorage);
-export const save = keeper.load(slot) ?? newSave();
+/** Signed in, the account's save was made ready before this page's game was loaded (src/boot.ts), and the guest's is left alone. */
+export const save = account?.game ?? keeper.load(slot) ?? newSave();
 if (params.get('lang')) save.lang = params.get('lang') === 'en' ? 'en' : 'vi';
 /** Writes the save. If there is nowhere to write, play goes on and src/play/savewarn.ts says so. A trial day starts from the real save but writes elsewhere. */
-export function store(): void { keeper.write(AHEAD ? `${slot}-trial` : slot, save); }
+export function store(): void { if (account) account.changed(save); else keeper.write(AHEAD ? `${slot}-trial` : slot, save); }
 /** Is this a trial, on a save of its own, and not the player's game? */
 export const onTrial = (): boolean => slot !== KEY;
 /** Plays on another save, so that a trial never touches the player's own. It goes on where it was left, or begins as `first` says. */
 export function openSlot(name: string, first: Save): void { const lang = save.lang; slot = `${KEY}-${name}`; Object.assign(save, keeper.load(slot) ?? first, { lang }); }
 // Every tab writes the whole save, so a tab first takes over what another one wrote: at once, or when Back brings the page out of
 // the browser's cache. A trial day keeps its own.
-if (!AHEAD) {
+if (account) addEventListener('pageshow', e => { if (e.persisted) account!.returned(); });
+else if (!AHEAD) {
   addEventListener('storage', e => { if (e.key === slot) adopt(save, keeper.changed(slot)); });
   addEventListener('pageshow', e => { if (e.persisted) adopt(save, keeper.changed(slot)); });
 }

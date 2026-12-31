@@ -4,7 +4,7 @@ import { SyncError, type Failure, type Transport } from './transport';
 
 /** A request that has had no answer for this long is taken as offline. */
 const TIMEOUT_MS = 15_000;
-const REFUSED = new Set(['invalid_input', 'invalid_snapshot', 'invalid_events', 'id_reused', 'too_many_branches']);
+const REFUSED = new Set(['invalid_input', 'invalid_snapshot', 'invalid_events', 'id_reused', 'too_many_branches', 'account_deleted']);
 
 function failure(status: number, message: string): SyncError {
   const kind: Failure = !status ? 'offline' : status === 401 || status === 403 || message === 'not_authenticated' ? 'auth'
@@ -15,7 +15,7 @@ function failure(status: number, message: string): SyncError {
 export function supabaseTransport(client: Pick<SupabaseClient, 'rpc'>): Transport {
   async function call<T>(name: string, args: Record<string, unknown> = {}): Promise<T> {
     let got: { data: unknown; error: { message: string } | null; status: number };
-    try { got = await client.rpc(name, args).abortSignal(AbortSignal.timeout(TIMEOUT_MS)); } catch { throw new SyncError('offline'); }
+    try { got = await client.rpc(name, args).abortSignal(AbortSignal.timeout(TIMEOUT_MS)); } catch (e) { throw e instanceof SyncError ? e : new SyncError('offline'); }
     if (got.error) throw failure(got.status, got.error.message);
     // A proxy or a captive portal can answer 200 with something else. That is never "there is no save".
     if (typeof got.data !== 'object' || got.data === null) throw new SyncError('server', 'no data');

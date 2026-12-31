@@ -44,6 +44,8 @@ export interface Pending {
   baseRevision: number;
   snapshot: Snapshot;
   events: LearningEvent[];
+  /** Why the server's copy is replaced, when it is more than play going on: it is then kept as a named recovery point. */
+  reason?: 'conflict' | 'import';
 }
 
 /** All a device holds for one scope. It is read and written as one piece, so a half-done write cannot be seen. */

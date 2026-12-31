@@ -15,6 +15,8 @@ export const view = { yaw: 0, pitch: tune.camera_height, zoom: 1, idle: 9, x: 0,
 // ---- Hands ----------------------------------------------------------------------------------------------------
 /** On while a window of its own (My Words) has the keys and the game stands still. */
 export const held = { on: false };
+/** A window of another module that the whole game stands still under; it says itself whether it is open. */
+export const modal = { open: (): boolean => false };
 export const down = new Set<string>(), hit = new Set<string>();
 const ptrs = new Map<number, { x: number; y: number; sx: number; sy: number; far: boolean }>();
 let tap: { x: number; y: number } | null = null, pinch = 0;
