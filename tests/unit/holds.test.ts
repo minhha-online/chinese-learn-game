@@ -145,4 +145,24 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['道路', '路'], ['道路', '公路'], ['十字路口', '路口'], ['车速', '速度'], ['前方', '前面'], ['停车', '停'], ['加油站', '加油']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['堵车', '停车'], ['路过', '错过'], ['加油', '停车'], ['前方', '旁边'], ['高速', '慢'], ['桥', '路']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the suitcase in the sky (Stage 59)', () => {
+    for (const [a, b] of [['航班', '飞机'], ['身份证', '证件'], ['身份证', '证'], ['签证', '证件'], ['背包', '背'], ['背包', '书包']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['国籍', '国际'], ['重', '重:hsk4_0955'], ['降落', '登机'], ['身份证', '签证'], ['首都', '亚洲'], ['减轻', '重:hsk4_0955']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the inn with twenty keys (Stage 60)', () => {
+    for (const [a, b] of [['旅馆', '酒店'], ['窗', '窗户'], ['牌子', '牌'], ['出租', '租'], ['家具', '沙发']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['空', '空:hsk4_0436'], ['订', '定'], ['满', '空:hsk4_0436'], ['大厅', '客厅'], ['房东', '房租'], ['出租', '入住']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the parcels that came back (Stage 61)', () => {
+    for (const [a, b] of [['寄', '发送'], ['修', '修理'], ['回复', '回答'], ['取', '拿'], ['盒子', '箱子']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['推', '拉'], ['寄', '取'], ['袋子', '盒子'], ['短信', '回信'], ['掉', '破'], ['弄', '修']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the waterfall on the stamp (Stage 62)', () => {
+    for (const [a, b] of [['旅行', '旅游'], ['美', '美丽'], ['风景', '景色'], ['著名', '有名'], ['假日', '节假日']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['导游', '游玩'], ['图', '拍'], ['印象', '难忘'], ['参观', '旅行'], ['美丽', '景点']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the weather station (Stage 63)', () => {
+    for (const [a, b] of [['气温', '温度'], ['降温', '降'], ['下降', '降'], ['低于', '低'], ['寒冷', '冷']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['低温', '高温'], ['低于', '高于'], ['寒冷', '暖和'], ['云', '阳光'], ['吹', '凉']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

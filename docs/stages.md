@@ -68,6 +68,11 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 56 | [The bus with no last stop](../design/stage-56-plan.md) | [land4stage56](../src/stages/land4stage56.ts) | [lastbus](../src/world/lastbus.ts) | [lastbus](../data/stages/lastbus_lines.json) | [land4stage56](../tests/integration/land4stage56.spec.ts) | rv_s56a, rv_s56b, rv_s56c |
 | 57 | [Sixty seconds to the hour](../design/stage-57-plan.md) | [land4stage57](../src/stages/land4stage57.ts) | [ticking](../src/world/ticking.ts) | [ticking](../data/stages/ticking_lines.json) | [land4stage57](../tests/integration/land4stage57.spec.ts) | rv_s57a, rv_s57b, rv_s57c |
 | 58 | [The circular detour](../design/stage-58-plan.md) | [land4stage58](../src/stages/land4stage58.ts) | [junction](../src/world/junction.ts) | [junction](../data/stages/junction_lines.json) | [land4stage58](../tests/integration/land4stage58.spec.ts) | rv_s58a, rv_s58b, rv_s58c |
+| 59 | [The suitcase in the sky](../design/stage-59-plan.md) | [land4stage59](../src/stages/land4stage59.ts) | [airport](../src/world/airport.ts) | [airport](../data/stages/airport_lines.json) | [land4stage59](../tests/integration/land4stage59.spec.ts) | rv_s59a, rv_s59b, rv_s59c |
+| 60 | [Twenty keys and no guests](../design/stage-60-plan.md) | [land4stage60](../src/stages/land4stage60.ts) | [inn](../src/world/inn.ts) | [inn](../data/stages/inn_lines.json) | [land4stage60](../tests/integration/land4stage60.spec.ts) | rv_s60a, rv_s60b, rv_s60c |
+| 61 | [Return to nobody](../design/stage-61-plan.md) | [land4stage61](../src/stages/land4stage61.ts) | [parcel](../src/world/parcel.ts) | [parcel](../data/stages/parcel_lines.json) | [land4stage61](../tests/integration/land4stage61.spec.ts) | rv_s61a, rv_s61b, rv_s61c |
+| 62 | [The waterfall on a stamp](../design/stage-62-plan.md) | [land4stage62](../src/stages/land4stage62.ts) | [stamp](../src/world/stamp.ts) | [stamp](../data/stages/stamp_lines.json) | [land4stage62](../tests/integration/land4stage62.spec.ts) | rv_s62a, rv_s62b, rv_s62c |
+| 63 | [Rain on a dry day](../design/stage-63-plan.md) | [land4stage63](../src/stages/land4stage63.ts) | [weather](../src/world/weather.ts) | [weather](../data/stages/weather_lines.json) | [land4stage63](../tests/integration/land4stage63.spec.ts) | rv_s63a, rv_s63b, rv_s63c |
 <!-- /stages -->
 
 ## What to open next

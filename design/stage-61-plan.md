@@ -92,7 +92,7 @@ The stamp shows a waterfall beneath a stone arch. A guide claims to know it.
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-61`. Run `node tools/handover/handover.mjs claim 61 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage61.ts`, focused test `tests/integration/land4stage61.spec.ts`. Put `design/stage-61-plan.md` in the first three lines of the module. Use `rv_s61_` for local dialogue and `rv_s61a_`, `rv_s61b_`, `rv_s61c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s60c_end` → `rv_s61a_intro`. Verify the live exit of Stage 60. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 60 (`rv_s60c_end -> rv_s61a_intro`).
 - **Exit** · `rv_s61c_end` → rv_s62a_intro. Let the Stage 62 owner wire the next link. Keep Rest available.
 - **Specific test** · Reverse the pickup and delivery roles. Only the named package should open.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

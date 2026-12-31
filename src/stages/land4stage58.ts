@@ -595,7 +595,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Trên cầu có băng chuyền sân bay lơ lửng. Một túi thư xanh cứ quay vòng mãi!', 'An airport belt hangs above the bridge, and a blue mailbag goes round and round on it!'),
   })), .5),
   rv_s58c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(ROAD_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s59a_intro', watch: () => ROOM, card: () => wonCard(ROAD_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s58a_intro') }],
     enter: () => { show('vobridge', -2.8, -3.9, .92); driver(-.4, -2.7, { r: .2, mood: 'cheer' }); police(1.6, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...ROAD_C); sfx.win(); later(.6, () => say(lineOf('rv_s58_bag'))); },
     say: V('Qua cầu rồi, hết đi vòng! Nhưng túi thư xanh trên trời là của ai? Hôm khác mình xem thử nhé!', 'Over the bridge, and no more going in circles! But whose is the blue mailbag in the sky? Let’s find out another day!'),

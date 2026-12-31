@@ -1,6 +1,6 @@
 # Accounts runbook
 
-How to run the accounts of [accounts and personal paths](accounts-and-personal-paths.md): set them up, change the database, back it up, restore it and delete an account. The code is ready; **no hosted project exists yet**, so none of the hosted steps below has been carried out.
+How to run the accounts of [accounts and personal paths](accounts-and-personal-paths.md): set them up, change the database, back it up, restore it and delete an account. The code is ready and the two hosted projects exist with their database. **Accounts are still off for players**: the mail sender, the sign-in settings and the repository variables are missing ([where it stands](#where-it-stands)).
 
 ## What is in the repository
 
@@ -13,6 +13,26 @@ How to run the accounts of [accounts and personal paths](accounts-and-personal-p
 
 Without the first three settings a build carries no account code and progress stays in the browser. Single-file and trial builds never sign in.
 
+## Where it stands
+
+2026-12-31. Both projects are on Supabase's free plan, in Singapore. Free allows two, so there is no room for a third.
+
+| | Staging | Players |
+|---|---|---|
+| Name | `chinese-learn-game-staging` | `chinese-learn-game-players` |
+| Ref | `gogzpdzmuevnzbgfzfgq` | `grlyrhvvupdamuvqosiu` |
+| `VITE_SUPABASE_URL` | `https://gogzpdzmuevnzbgfzfgq.supabase.co` | `https://grlyrhvvupdamuvqosiu.supabase.co` |
+| `VITE_SUPABASE_PUBLISHABLE_KEY` (public by design) | `sb_publishable_j4NeB-_MoJQ-RJ4whNslxQ_tm96mdLN` | `sb_publishable_nCuZak7eSksjJtsRp4FY8g_XB7a2i0x` |
+
+| Step below | State |
+|---|---|
+| 1. Two projects | Done |
+| 2. Database | Done on both: the three migrations, under the version numbers of the files, so `db push` has nothing to repeat |
+| 3. Mail | **Waiting for the owner**: a mail service, its account and its password |
+| 4. Sign-in settings | Anonymous sign-ins and Google are off. **Waiting for the owner**: site address, code length, mail templates, in both projects |
+| 5. The website | **Waiting for the owner**, after a mailed code has worked on staging |
+| 6. Two real devices | Not done |
+
 ## Setting up the hosted project (the owner's steps)
 
 1. **Two projects** at [supabase.com](https://supabase.com): one for staging, one for players. Use made-up people only on staging. Pick the region nearest the players.
@@ -24,6 +44,7 @@ Without the first three settings a build carries no account code and progress st
    ```
    Staging first, then players. **Never `db reset` a hosted project.** Migrations run in file-name order; a file that has run is never edited.
 3. **Mail.** Set up your own SMTP sender (Authentication → SMTP). It is not optional: Supabase's built-in sender only reaches the project's own team, at 2 mails an hour ([their page](https://supabase.com/docs/guides/auth/auth-smtp)), and new free projects cannot change its templates, so it would not send the code ([change of 3 June 2026](https://supabase.com/changelog/46599-changes-to-email-template-customisation-on-free-tier)).
+   Without a domain of your own, [Brevo](https://help.brevo.com/hc/en-us/articles/208836149-Create-a-new-sender-From-name-and-From-email) accepts one verified address and sends from an address of its own; [Resend](https://resend.com/docs/knowledge-base/403-error-resend-dev-domain) reaches other people only from a domain you have verified there.
 4. **Sign-in settings** (Authentication):
    - Site URL `https://minhha-online.github.io/chinese-learn-game/`; redirect allowlist: that address only (on staging, the staging page's address).
    - Email: one-time code, 6 digits, one hour. Paste `supabase/templates/code.html` into both the "Magic link" and "Confirm signup" templates.
@@ -75,6 +96,23 @@ A restored server can be behind what a device had confirmed. The game then asks 
 - **Never** ship a client that writes an older save format over a newer one, or that shows an account's progress to a guest.
 - Block a wider release on: one player seeing another's progress, progress missing without an explanation, "Saved to your account" when it was not, or a restore that fails.
 
+## Checked on the hosted projects
+
+2026-12-31, on staging with made-up accounts, since deleted. They signed in with a password, **not with a mailed code**.
+
+| Check | Result |
+|---|---|
+| A guest with an old save plays on; nothing is sent | Passed, in a browser |
+| A guest's adventure goes into an empty account, syncs, and shows on a second browser; play offline, reconnect | Passed, in a browser |
+| Not taking the guest's adventure leaves it alone; signing out gives it back | Passed, in a browser |
+| Graded answers reach the account, and the sums equal the game's | Passed |
+| A deleted account leaves no rows, and its old token is refused | Passed, through the database, not through the game's button |
+| Nobody signed out can call a function, and no table is open to a player | Passed on staging and players |
+| `supabase/pilot.sql` | Every query answers |
+| The public page with an old guest save | Plays, no error, no account button |
+
+The repository's database tests need a direct database connection for many cases. Without one, 23 of 45 passed on staging; the 22 others did not, and those looked at failed for that reason. They pass on the local database (**Test database**).
+
 ## Not checked
 
-A hosted project, real mail delivery, the Google provider, two physical devices, Safari on an iPhone, the Vietnamese wording by a native speaker, load, and quota alerts.
+Mail delivery and signing in with a code, a wrong or old code, downloading progress and deleting the account by the game's buttons on the hosted project, starring a word there, the Google provider, two physical devices, Safari on an iPhone, the Vietnamese wording by a native speaker, load, quota alerts, and restoring a backup (it needs an empty project, and the free plan's two are in use).

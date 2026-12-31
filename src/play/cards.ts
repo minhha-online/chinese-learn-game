@@ -1169,6 +1169,143 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 49, The quiet bank.
   // Stage 51, The line under the picture.
   // Stage 53, One second after.
+  // Stage 59, The suitcase in the sky (HSK 4).
+  航班: W('<path d="M4 52L30 44L58 20Q68 12 74 18Q80 24 72 34L46 60L38 88L28 90L26 68L10 62ZM58 78H94M70 90H94M82 66H94"/>', '航 bay, đi tàu + 班 chuyến: máy bay chạy theo giờ, CHUYẾN BAY.', '航 to sail or fly + 班 a run: a plane with a timetable, a FLIGHT.'),
+  转机: W('<path d="M6 80H36M64 80H94M20 66Q22 22 50 22Q78 22 80 60M66 48L80 64L94 48M10 92H32M68 92H90"/><circle cx="50" cy="22" r="6"/>', '转 đổi + 机 máy bay: xuống chuyến này, lên chuyến kia, CHUYỂN MÁY BAY.', '转 to change + 机 plane: off one and onto the next, to CHANGE PLANES.'),
+  降落: W('<path d="M4 90H96M10 12L34 26L56 30Q70 34 74 44Q74 52 62 52L36 46L20 32ZM36 46L30 64M82 56V78M72 68L82 80L92 68"/>', '降 xuống + 落 rơi: máy bay xuống mặt đất, HẠ CÁNH.', '降 down + 落 to fall: the plane comes to the ground, to LAND.'),
+  登机: W('<path d="M4 92H20V76H36V60H52V44H68M68 92V20Q68 10 78 10H94M78 30H94M78 46H94"/><circle cx="26" cy="38" r="8"/><path d="M26 46V62M14 54H38"/>', '登 bước lên + 机 máy bay: leo cầu thang vào máy bay, LÊN MÁY BAY.', '登 to climb + 机 plane: up the steps and in, to BOARD.'),
+  安检: W('<path d="M12 92V10H88V92M26 92V24H74V92M4 92H96"/><circle cx="50" cy="42" r="8"/><path d="M50 50V72M38 58H62M42 90L50 72L58 90"/>', '安 an toàn + 检 kiểm tra: đi qua cái khung, KIỂM TRA AN NINH.', '安 safe + 检 to check: through the frame, SECURITY.'),
+  证件: W('<path d="M8 22H72V78H8ZM40 40H62M40 54H62M18 66H62M82 34H92V90H22"/><circle cx="25" cy="44" r="9"/>', '证 chứng nhận + 件 món: các thứ GIẤY TỜ cho biết bạn là ai.', '证 proof + 件 an item: the PAPERS that say who you are.'),
+  证: P('<path d="M10 16H90V84H10ZM22 32H54M22 48H46M58 62L66 70L82 50"/><path d="M22 66H40"/>', '讠 lời nói + 正 đúng: giấy nói đúng sự thật, THẺ, GIẤY CHỨNG NHẬN.', '讠 words + 正 correct: a CARD that says what is true.'),
+  身份证: W('<path d="M6 20H94V80H6ZM50 38H82M50 52H82M20 68H82"/><circle cx="28" cy="38" r="8"/><path d="M16 58Q16 48 28 48Q40 48 40 58"/>', '身份 thân phận + 证 thẻ: thẻ ghi bạn là ai, CĂN CƯỚC.', '身份 who somebody is + 证 card: an ID CARD.'),
+  签证: W('<path d="M14 8H86V92H14ZM26 22H60M26 36H50"/><circle cx="62" cy="66" r="18"/><path d="M52 66L60 74L74 58"/>', '签 ký + 证 giấy: con dấu cho phép vào một nước, THỊ THỰC.', '签 to sign + 证 paper: the stamp that lets you into a country, a VISA.'),
+  使馆: W('<path d="M10 90H90M18 90V50H82V90M10 50L50 28L90 50M34 90V62M50 90V62M66 90V62M50 28V6H72V18H50"/>', '使 sứ giả + 馆 tòa nhà: nhà của sứ giả nước khác, ĐẠI SỨ QUÁN.', '使 an envoy + 馆 a house: the house of another country’s envoy, an EMBASSY.'),
+  国籍: W('<path d="M12 8H70L88 26V92H12ZM24 74H76M24 60H76M28 44V18H60V32H28"/>', '国 nước + 籍 sổ sách: trong sổ, bạn là người nước nào, QUỐC TỊCH.', '国 country + 籍 a register: the country you are written down under, NATIONALITY.'),
+  国际: W('<circle cx="50" cy="50" r="40"/><path d="M10 50H90M50 10Q24 50 50 90M50 10Q76 50 50 90M18 28H82M18 72H82"/>', '国 nước + 际 giữa: giữa nước này với nước kia, QUỐC TẾ.', '国 country + 际 between: between one country and another, INTERNATIONAL.'),
+  首都: W('<path d="M8 90H92M16 90V62H84V90M10 62H90L78 48H22ZM30 48V36H70V48M24 36H76L64 24H36ZM42 90V74H58V90M50 6L53 13H60L54 17L56 24L50 20L44 24L46 17L40 13H47Z"/>', '首 đầu + 都 thành phố lớn: thành phố đứng đầu cả nước, THỦ ĐÔ.', '首 head + 都 a great city: the first city of a country, its CAPITAL.'),
+  亚洲: W('<path d="M8 34L24 16L52 10L84 14L94 30L80 40L84 54L70 58L74 76L64 86L58 68L48 64L42 80L34 62L18 58L22 44Z"/>', '亚 Á + 洲 châu lục: CHÂU Á, nơi có cả Việt Nam lẫn Trung Quốc.', '亚 for Asia + 洲 a continent: ASIA, where both Vietnam and China are.'),
+  过程: W('<path d="M8 86H26V68H44V50H62V32H80V14H94"/><circle cx="17" cy="56" r="6"/><circle cx="53" cy="22" r="6"/><path d="M26 44L42 30M34 28H44V38"/>', '过 đi qua + 程 chặng đường: từng bước một, từ đầu tới cuối, QUÁ TRÌNH.', '过 to pass + 程 a stretch of road: step by step from start to end, a PROCESS.'),
+  背: P('<circle cx="42" cy="16" r="10"/><path d="M42 26V62M42 62L30 92M42 62L56 92M42 34L22 50M42 34H64Q76 34 76 46V60Q76 68 66 68H50"/>', '⺼ thân thể ở dưới, cái lưng. Đọc bēi: ĐEO, CÕNG trên lưng.', '⺼, the body, is below: the back. Said bēi: to CARRY ON THE BACK.'),
+  背包: W('<path d="M22 92V40Q22 18 50 18Q78 18 78 40V92ZM38 18V8H62V18M32 58H68V80H32ZM22 48H10V78H22M78 48H90V78H78"/>', '背 đeo trên lưng + 包 túi: cái túi đeo lưng, BA LÔ.', '背 to carry on the back + 包 bag: a BACKPACK.'),
+  '重:hsk4_0955': P('<path d="M20 92L30 40H70L80 92ZM50 40V34"/><circle cx="50" cy="22" r="12"/><path d="M4 62V84M96 62V84"/>', 'nhiều lớp chồng lên nhau, đọc zhòng: NẶNG. Đọc chóng thì là lại lần nữa. Hán Việt là “trọng”.', 'layer upon layer, said zhòng: HEAVY. Said chóng it means again.'),
+  减轻: W('<path d="M8 70H40M24 70V92M10 92H38M14 70V48H34V70M58 32H92M75 32V92M60 92H90M75 24V6M64 14L75 4L86 14"/>', '减 bớt + 轻 nhẹ: lấy bớt ra cho nhẹ, GIẢM NHẸ.', '减 to take away + 轻 light: to LIGHTEN, to ease.'),
+  待: P('<path d="M10 52L50 14L90 52M20 44V92H80V44M34 70H66V92M34 70V54H44V70"/><circle cx="58" cy="52" r="8"/>', '彳 bước chân + 寺: không đi đâu nữa, Ở LẠI. Đọc là dāi.', '彳 a step + 寺: not going anywhere, to STAY. Said dāi.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
+  // Stage 60, Twenty keys and no guests (HSK 4).
+  旅馆: W('<path d="M12 92V38L50 10L88 38V92ZM40 92V68H60V92M26 48H38V58H26ZM62 48H74V58H62Z"/><circle cx="50" cy="34" r="7"/>', '旅 đi xa + 馆 tòa nhà: nhà cho người đi xa ngủ lại, KHÁCH SẠN.', '旅 to travel + 馆 a house: where travellers sleep, a HOTEL.'),
+  入住: W('<path d="M52 10H92V92H52ZM60 52H66M6 56H42M30 44L44 56L30 68"/><path d="M10 92V76H34V92ZM18 76V68H26V76"/>', '入 vào + 住 ở: kéo vali vào ở, NHẬN PHÒNG.', '入 to enter + 住 to live: in with your case, to CHECK IN.'),
+  订: P('<path d="M6 26H94V46Q82 50 82 56Q82 62 94 66V84H6V66Q18 62 18 56Q18 50 6 46ZM36 54L48 66L68 42"/>', '讠 lời nói + 丁 cái đinh: nói trước cho chắc như đóng đinh, ĐẶT TRƯỚC vé, phòng.', '讠 words + 丁 a nail: said ahead and nailed down, to BOOK a ticket or a room.'),
+  定: P('<path d="M12 18H88V92H12ZM12 38H88M30 8V26M70 8V26M34 64L46 76L68 52"/>', '宀 mái nhà + 疋 bàn chân: chân đứng yên một chỗ, ĐỊNH ngày, quyết định.', '宀 a roof + 疋 a foot: it stands still, to FIX a day, to decide.'),
+  大厅: W('<path d="M4 92H96M10 92V24L50 6L90 24V92M24 92V40M76 92V40M50 14V32M36 40Q50 26 64 40ZM40 48V46M50 50V48M60 48V46M40 92V62H60V92"/>', '大 lớn + 厅 phòng rộng: SẢNH LỚN.', '大 big + 厅 a hall: a LOBBY.'),
+  牌: P('<path d="M8 26H92V72H8ZM22 60L32 38L42 60M26 52H38M54 38H78M54 49H78M54 60H78"/><circle cx="15" cy="33" r="2"/><circle cx="85" cy="33" r="2"/>', '片 tấm gỗ mỏng + 卑: tấm BIỂN, như biển số xe 车牌.', '片 a thin board + 卑: a PLATE, as in 车牌, a number plate.'),
+  牌子: W('<path d="M50 8L80 30V92H20V30ZM34 58H66M34 72H66"/><circle cx="50" cy="32" r="6"/><path d="M50 26Q50 4 74 6"/>', '牌 tấm biển + 子: cái nhãn treo trên áo, THƯƠNG HIỆU.', '牌 a plate + 子: the label on your clothes, a BRAND.'),
+  窗: P('<path d="M16 12H84V80H16ZM50 12V80M16 46H84M8 80H92V90H8Z"/>', '穴 cái lỗ trên tường, bên dưới là khung có chấn song: CỬA SỔ.', '穴 a hole in the wall, with a frame below it: a WINDOW.'),
+  窗户: W('<path d="M30 14H70V84H30ZM50 14V84M30 14L8 24V94L30 84M70 14L92 24V94L70 84"/>', '窗 cửa sổ + 户 cánh cửa: CỬA SỔ có hai cánh mở ra.', '窗 window + 户 a door leaf: a WINDOW that opens.'),
+  客厅: W('<path d="M8 50Q8 40 18 40V62H82V40Q92 40 92 50V80H8ZM22 60V34H78V60M50 34V60M18 80V92M82 80V92M36 8H64V24H36Z"/>', '客 khách + 厅 phòng rộng: nơi tiếp khách, PHÒNG KHÁCH.', '客 a guest + 厅 a hall: where guests sit, the LIVING ROOM.'),
+  钥匙: W('<circle cx="28" cy="50" r="20"/><circle cx="24" cy="50" r="5"/><path d="M48 50H94V68M78 50V64"/>', '钅 kim loại, hai chữ đi liền nhau: CHÌA KHÓA.', '钅 is metal, and the two always go together: a KEY.'),
+  空: P('<circle cx="42" cy="54" r="36"/><path d="M42 32V54L58 64M70 10L78 18L94 4"/>', '穴 cái lỗ + 工 công việc. Đọc kòng: có chỗ trống trong ngày, RẢNH.', '穴 a hole + 工 work. Said kòng: a gap in your day, FREE TIME.'),
+  '空:hsk4_0436': P('<path d="M36 8H64V26Q80 34 80 50V92H20V50Q20 34 36 26ZM20 84H80"/>', '穴 cái lỗ + 工. Đọc kōng: bên trong không có gì, RỖNG, TRỐNG. Hán Việt là “không”.', '穴 a hole + 工. Said kōng: nothing inside, EMPTY.'),
+  满: P('<path d="M16 22H84L76 92H24ZM18 32H82M26 20Q34 8 42 20Q50 6 58 20Q66 8 74 20M8 40V54M92 40V54"/>', '氵 nước tràn tới miệng: ĐẦY, KÍN chỗ.', '氵, water, up to the brim: FULL.'),
+  出租: W('<path d="M8 50L36 24L64 50M16 46V90H56V46M30 90V68H42V90M70 30H94V74H70ZM76 42H88M76 54H88M82 74V92"/>', '出 đưa ra + 租 thuê: treo biển CHO THUÊ.', '出 out + 租 to rent: a sign at the door, FOR RENT.'),
+  租: P('<path d="M6 48L34 22L62 48M14 44V88H54V44"/><circle cx="80" cy="58" r="14"/><path d="M80 50V66M74 58H86M60 78H92"/>', '禾 thóc lúa + 且: ngày xưa trả bằng thóc, THUÊ nhà.', '禾 grain + 且: people once paid in grain, to RENT.'),
+  房东: W('<path d="M44 48L70 22L96 48M52 44V90H88V44M66 90V68H76V90"/><circle cx="22" cy="38" r="10"/><path d="M8 90V66Q8 52 22 52Q36 52 36 66V90M30 66L48 60"/>', '房 nhà + 东 chủ (chủ ngồi phía đông): CHỦ NHÀ cho thuê.', '房 house + 东 host (who sat in the east): the LANDLORD.'),
+  房租: W('<path d="M8 44L34 18L60 44M16 40V80H52V40"/><path d="M50 60H94V90H50Z"/><circle cx="72" cy="75" r="8"/><path d="M57 67V69M87 81V83"/>', '房 nhà + 租 thuê: tiền đưa mỗi tháng, TIỀN THUÊ NHÀ.', '房 house + 租 to rent: the money every month, the RENT.'),
+  家具: W('<path d="M8 54H58M14 54V90M52 54V90M66 20V90M66 58H92V90M20 54V34H46V54"/>', '家 nhà + 具 đồ dùng: bàn, ghế, tủ, ĐỒ NỘI THẤT.', '家 home + 具 tools: tables, chairs and cupboards, FURNITURE.'),
+  麻烦: W('<circle cx="40" cy="40" r="20"/><path d="M18 92Q18 66 40 66Q62 66 62 92M30 50Q40 40 50 50M32 34L38 37M48 34L42 37M70 14Q90 8 88 24Q86 38 72 30Q62 22 76 18Q92 16 94 34Q92 46 80 44"/>', '麻 sợi gai rối + 烦 bực trong đầu: PHIỀN PHỨC, làm phiền.', '麻 tangled hemp + 烦 a hot head: TROUBLE, to bother somebody.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
+  // Stage 61, Return to nobody (HSK 4).
+  寄: P('<path d="M8 28H92V84H8ZM8 28L50 60L92 28M70 8V22M62 14L70 6L78 14"/>', '宀 mái nhà + 奇: thư từ rời khỏi nhà mà đi, GỬI qua bưu điện.', '宀 a roof + 奇: a letter leaves the house, to MAIL.'),
+  快递: W('<path d="M4 34H26M2 50H22M6 66H26M34 26H92V78H34ZM34 44H92M58 26V44H68V26"/>', '快 nhanh + 递 đưa tận tay: CHUYỂN PHÁT NHANH.', '快 fast + 递 to hand over: EXPRESS delivery.'),
+  发送: W('<path d="M8 50L92 10L70 88L46 62ZM46 62L92 10M46 62V86L58 74"/>', '发 phát ra + 送 đưa đi: bấm một cái, GỬI ĐI tin, tệp, email.', '发 to give out + 送 to bring: one click, to SEND a file or a message.'),
+  短信: W('<path d="M26 6H74V94H26ZM26 18H74M26 78H74M36 32H64V52H46L38 62V52H36Z"/>', '短 ngắn + 信 thư: lá thư ngắn trên điện thoại, TIN NHẮN.', '短 short + 信 a letter: a short one on your phone, a TEXT MESSAGE.'),
+  回复: W('<path d="M8 12H92V68H50L30 90V68H8ZM66 34H34M46 22L34 34L46 46"/>', '回 quay lại + 复 lần nữa: người ta hỏi, mình TRẢ LỜI.', '回 back + 复 again: they ask, and you REPLY.'),
+  回信: W('<path d="M8 40H92V92H8ZM8 40L50 70L92 40M78 26Q50 -4 24 22M22 6V24H40"/>', '回 quay lại + 信 thư: lá thư bay ngược về, THƯ TRẢ LỜI.', '回 back + 信 a letter: it flies back to you, a letter in REPLY.'),
+  上门: W('<path d="M44 8H92V92H44ZM80 50V56M4 92H36M20 78V34M8 48L20 34L32 48"/>', '上 lên, tới + 门 cửa: bước tới tận cửa, ĐẾN TẬN NHÀ.', '上 up to + 门 a door: right to your door, to COME TO THE HOUSE.'),
+  取: P('<path d="M10 52H90V92H10ZM10 52L22 34M90 52L78 34M50 66V10M34 26L50 8L66 26"/>', '耳 tai + 又 bàn tay: đưa tay ra LẤY về, như lấy tiền, lấy đồ.', '耳 an ear + 又 a hand: a hand that reaches out to FETCH money or a parcel.'),
+  袋子: W('<path d="M18 34H82L90 92H10ZM34 34Q34 8 50 8Q66 8 66 34M34 34V46M66 34V46"/>', '代 + 衣 vải áo: may bằng vải, có quai, cái TÚI.', '代 + 衣 cloth: sewn from cloth, with handles, a BAG.'),
+  盒子: W('<path d="M10 40H90V90H10ZM4 24H96V40H4ZM50 24V90M50 24Q30 2 26 14Q24 24 50 24Q76 24 74 14Q70 2 50 24"/>', '合 đậy khít + 皿 đồ đựng: cái HỘP có nắp.', '合 to shut + 皿 a dish: a BOX with a lid.'),
+  装: P('<path d="M12 46H34V88H66V46H88M50 6V64M36 50L50 66L64 50"/>', '壮 + 衣 áo: xếp áo vào vali, ĐÓNG GÓI, LẮP, cài đặt.', '壮 + 衣 clothes: clothes go in a case, to PACK, to INSTALL.'),
+  抬: P('<path d="M16 34H84V56H16ZM10 92V66L20 56M90 92V66L80 56M50 26V4M40 14L50 4L60 14"/>', '扌 tay + 台 cái bàn: hai người NÂNG cái bàn lên, KHIÊNG.', '扌 a hand + 台 a table: two people LIFT it together.'),
+  拉: P('<path d="M54 30H92V82H54ZM54 56H8M24 40L8 56L24 72"/>', '扌 tay + 立 đứng: đứng yên mà KÉO về phía mình.', '扌 a hand + 立 to stand: stand still and PULL it to you.'),
+  推: P('<path d="M8 30H46V82H8ZM46 56H92M76 40L92 56L76 72"/>', '扌 tay + 隹 con chim: ĐẨY ra xa mình, chim bay đi.', '扌 a hand + 隹 a bird: PUSH it away from you, and off it flies.'),
+  掉: P('<path d="M8 92H92M36 52H64V78H36ZM40 10V38M50 4V42M60 10V38"/>', '扌 tay + 卓: tuột khỏi tay, RƠI xuống đất.', '扌 a hand + 卓: out of your hand it goes, to FALL.'),
+  破: P('<path d="M14 14H86V88H14ZM50 14L40 34L58 48L42 66L52 88"/>', '石 đá + 皮 da: đá cứa vào da, RÁCH, VỠ.', '石 a stone + 皮 skin: the stone cuts it, TORN, broken.'),
+  弄: P('<path d="M28 6H72V44H28ZM8 92V66L34 50M92 92V66L66 50M40 18L60 32M60 18L40 32"/>', '王 viên ngọc + 廾 hai tay: hai tay nghịch viên ngọc, LÀM, mó vào.', '王 a piece of jade + 廾 two hands that play with it: to DO something to it.'),
+  修: P('<path d="M14 88L56 46M50 40Q44 14 70 8L64 26L76 36L92 28Q92 54 62 52ZM8 82L20 94"/>', '亻 người + 夂 + 彡: người ta tỉ mỉ SỬA cho đẹp lại.', '亻 a person who works with care, to MEND.'),
+  修理: W('<path d="M8 90L44 54M40 48Q36 24 58 18L54 32L64 42L78 36Q78 58 52 60ZM60 92H94V66H60ZM68 66V58H86V66"/>', '修 sửa + 理 sắp cho ngay ngắn: SỬA CHỮA máy móc.', '修 to mend + 理 to put in order: to REPAIR a machine.'),
+  师傅: W('<circle cx="50" cy="38" r="16"/><path d="M30 32Q30 10 50 10Q70 10 70 32H82M16 92Q16 62 50 62Q84 62 84 92M50 62V92M60 74H72V84H60Z"/>', '师 thầy + 傅 người dạy nghề: gọi BÁC THỢ, BÁC TÀI cho lịch sự.', '师 a teacher + 傅 one who teaches a trade: the polite name for a repairer or a driver, MASTER.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
+  // Stage 62, The waterfall on a stamp (HSK 4).
+  导游: W('<path d="M24 92V8M24 10L66 22L24 36"/><circle cx="66" cy="54" r="10"/><path d="M52 92Q52 68 66 68Q80 68 80 92"/>', '导 dẫn đường + 游 đi chơi: người cầm cờ dẫn đoàn, HƯỚNG DẪN VIÊN.', '导 to lead + 游 to tour: the one with the flag, a TOUR GUIDE.'),
+  参观: W('<path d="M8 36L50 10L92 36M14 36V70M86 36V70M8 70H92M28 70V44M50 70V44M72 70V44M32 86Q50 76 68 86Q50 96 32 86Z"/>', '参 tham dự + 观 nhìn ngắm: vào xem tận nơi, THAM QUAN.', '参 to join + 观 to look: go in and see, to VISIT a place.'),
+  旅行: W('<path d="M14 40H62V84H14ZM28 40V28H48V40M70 62H94M82 50L94 62L82 74M22 92V84M54 92V84"/>', '旅 đoàn người đi xa + 行 bước đi: DU LỊCH.', '旅 travellers + 行 to walk: to TRAVEL, a trip.'),
+  度假: W('<path d="M50 22V78M14 36Q50 -2 86 36ZM10 80Q30 70 50 80Q70 90 90 80M62 74L84 58"/>', '度 trải qua + 假 ngày nghỉ: ĐI NGHỈ MÁT.', '度 to spend + 假 time off: to go ON HOLIDAY.'),
+  游玩: W('<circle cx="50" cy="24" r="12"/><path d="M50 38V62M50 62L34 86M50 62L68 82M24 40L50 48L78 34"/><circle cx="84" cy="22" r="8"/>', '游 rong chơi + 玩 chơi: đi đây đi đó cho vui, ĐI CHƠI.', '游 to roam + 玩 to play: to go out FOR FUN.'),
+  假日: W('<path d="M12 18H88V90H12ZM12 36H88M30 8V26M70 8V26"/><circle cx="50" cy="63" r="14"/>', '假 nghỉ + 日 ngày: NGÀY NGHỈ.', '假 rest + 日 day: a DAY OFF.'),
+  节假日: W('<path d="M12 18H88V90H12ZM12 36H88M30 8V26M70 8V26M50 46L55 58H68L58 66L62 80L50 72L38 80L42 66L32 58H45Z"/>', '节 ngày tết + 假日 ngày nghỉ: KỲ NGHỈ LỄ.', '节 a festival + 假日 days off: PUBLIC HOLIDAYS.'),
+  景点: W('<path d="M50 92Q22 58 22 38Q22 10 50 10Q78 10 78 38Q78 58 50 92Z"/><circle cx="50" cy="38" r="12"/>', '景 cảnh + 点 điểm: một chỗ đáng xem, ĐIỂM THAM QUAN.', '景 a view + 点 a point: one place worth seeing, a SIGHT.'),
+  景区: W('<path d="M8 14H92V86H8ZM20 70L36 46L48 62L62 36L82 70Z"/>', '景 cảnh + 区 khu vực: cả một vùng đẹp, KHU THẮNG CẢNH.', '景 a view + 区 an area: a whole zone of views, a SCENIC AREA.'),
+  风景: W('<path d="M6 82L34 40L52 66L68 46L94 82ZM10 18Q34 6 44 18Q52 28 40 28M14 30H36"/>', '风 gió + 景 cảnh: núi non mây gió, PHONG CẢNH.', '风 wind + 景 a view: the SCENERY.'),
+  景色: W('<path d="M8 78H92M24 78Q24 48 50 48Q76 48 76 78M50 38V22M22 50L12 42M78 50L88 42M20 90H80"/>', '景 cảnh + 色 màu: màu sắc của cảnh, CẢNH SẮC.', '景 a view + 色 colour: the colours of a VIEW.'),
+  美景: W('<path d="M10 14H90V86H10ZM22 72L42 46L56 62L66 52L80 72ZM66 24L70 32L79 33L72 39L74 48L66 43L58 48L60 39L53 33L62 32Z"/>', '美 đẹp + 景 cảnh: CẢNH ĐẸP.', '美 beautiful + 景 a view: a LOVELY VIEW.'),
+  美: P('<path d="M30 8L40 24M70 8L60 24M20 30H80M26 46H74M14 62H86M50 30V62M50 62L18 92M50 62L82 92"/>', '羊 con cừu + 大 to: cừu to béo là đẹp mắt, ĐẸP.', '羊 a sheep + 大 big: a fine big sheep is BEAUTIFUL.'),
+  美丽: W('<circle cx="50" cy="44" r="11"/><path d="M50 33Q50 8 36 14Q28 22 40 36M61 40Q84 30 84 46Q80 58 60 50M54 54Q68 78 54 80Q42 80 46 54M39 48Q16 62 16 44Q18 32 39 40M50 80V96"/>', '美 đẹp + 丽 rực rỡ: XINH ĐẸP, tươi đẹp.', '美 pretty + 丽 bright: LOVELY.'),
+  拍: P('<path d="M10 32H90V84H10ZM34 32L40 20H60L66 32"/><circle cx="50" cy="58" r="17"/>', '扌 tay + 白 trắng: tay bấm một cái loé sáng, CHỤP ảnh.', '扌 a hand + 白 white: a press and a flash, to TAKE a photo.'),
+  图: P('<path d="M10 10H90V90H10ZM24 66L40 40L56 58L66 46L78 66M32 26H48"/>', '囗 cái khung + 冬: vẽ gọn trong khung, HÌNH, sơ đồ.', '囗 a frame + 冬: drawn inside a frame, a PICTURE, a diagram.'),
+  图片: W('<path d="M24 8H92V68H24ZM8 26V88H76M34 56L48 36L60 50L68 42L82 56"/>', '图 hình + 片 tấm mỏng: từng tấm HÌNH ẢNH.', '图 a picture + 片 a thin piece: PICTURES, image files.'),
+  著名: W('<path d="M50 8L61 36L92 38L68 57L76 88L50 71L24 88L32 57L8 38L39 36Z"/>', '著 rõ rệt + 名 tên: cái tên ai cũng biết, NỔI TIẾNG.', '著 clear to see + 名 a name: a name everyone knows, FAMOUS.'),
+  印象: W('<path d="M34 34Q34 10 50 10Q66 10 66 34Q66 46 58 52V64H42V52Q34 46 34 34ZM24 64H76V80H24ZM16 92H84"/>', '印 in dấu + 象 hình ảnh: hình in vào đầu, ẤN TƯỢNG.', '印 to stamp + 象 an image: it is stamped on your mind, an IMPRESSION.'),
+  难忘: W('<path d="M50 86Q10 58 10 36Q10 16 30 16Q44 16 50 30Q56 16 70 16Q90 16 90 36Q90 58 50 86ZM36 48L46 58L66 38"/>', '难 khó + 忘 quên: KHÓ QUÊN.', '难 hard + 忘 to forget: UNFORGETTABLE.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
+  // Stage 63, Rain on a dry day (HSK 4).
+  气候: W('<path d="M10 70Q10 50 30 52Q34 30 56 38Q76 34 78 54Q94 56 90 72H10ZM30 20V8M14 28L6 22M46 26L52 20"/>', '气 không khí + 候 mùa: thời tiết nhiều năm của một vùng, KHÍ HẬU.', '气 air + 候 a season: the weather of a place over years, CLIMATE.'),
+  温度: W('<path d="M40 8H54V64Q66 70 66 80Q66 94 47 94Q28 94 28 80Q28 70 40 64ZM47 40V80M64 24H78M64 40H74"/>', '温 ấm + 度 mức: mức ấm lạnh, NHIỆT ĐỘ.', '温 warm + 度 a degree: how warm it is, TEMPERATURE.'),
+  气温: W('<path d="M28 10H40V62Q50 68 50 78Q50 92 34 92Q18 92 18 78Q18 68 28 62ZM58 36Q58 26 70 28Q74 18 86 24Q96 30 90 40H62"/>', '气 không khí + 温 ấm: NHIỆT ĐỘ NGOÀI TRỜI.', '气 air + 温 warm: the AIR TEMPERATURE outdoors.'),
+  摄氏度: W('<path d="M20 28A10 10 0 1 0 20 29M82 40Q76 28 64 30Q48 34 48 58Q48 82 66 82Q78 82 84 72"/>', '摄氏 là tên nhà khoa học Celsius + 度: ĐỘ C.', '摄氏 stands for Celsius + 度: DEGREES CELSIUS.'),
+  零下: W('<path d="M20 24Q50 4 80 24V34H20ZM30 46H70M50 46V88M34 74L50 90L66 74"/>', '零 số không + 下 dưới: DƯỚI KHÔNG ĐỘ.', '零 zero + 下 below: BELOW ZERO.'),
+  低温: W('<path d="M42 8H54V60Q66 66 66 78Q66 92 48 92Q30 92 30 78Q30 66 42 60ZM48 56V78M78 24L90 40L78 56"/>', '低 thấp + 温: NHIỆT ĐỘ THẤP.', '低 low + 温: LOW TEMPERATURE.'),
+  高温: W('<path d="M42 8H54V60Q66 66 66 78Q66 92 48 92Q30 92 30 78Q30 66 42 60ZM48 16V78M74 44L86 28L94 46"/>', '高 cao + 温: NHIỆT ĐỘ CAO.', '高 high + 温: HIGH TEMPERATURE.'),
+  寒冷: W('<path d="M12 34L50 10L88 34M22 34V90H78V34M36 56L64 76M64 56L36 76M50 50V82"/>', '寒 rét + 冷 lạnh: GIÁ LẠNH, rét buốt.', '寒 bitter + 冷 cold: FRIGID, bitterly cold.'),
+  暖和: W('<path d="M50 28A18 18 0 1 0 50 29M50 2V14M50 58V70M16 36H28M72 36H84M26 12L34 20M74 12L66 20M16 84Q50 70 84 84"/>', '暖 ấm + 和 hoà dịu: ẤM ÁP.', '暖 warm + 和 gentle: nice and WARM.'),
+  降温: W('<path d="M16 14H30V62Q40 68 40 78Q40 92 24 92Q8 92 8 78Q8 68 16 62ZM58 18L88 68M66 70L88 68L86 46"/>', '降 xuống + 温 ấm: trời TRỞ LẠNH.', '降 to drop + 温 warmth: it COOLS down.'),
+  低: P('<path d="M10 90H90M22 90V30H36V90M60 90V70H74V90M50 16L68 52M56 50L68 52L70 40"/>', '亻 người + 氐 cúi xuống: THẤP.', '亻 a person + 氐 bowing down: LOW.'),
+  低于: W('<path d="M8 34H92M16 62L34 70L52 66L70 78L88 82M50 40V58M42 50L50 58L58 50"/>', '低 thấp + 于 so với: THẤP HƠN.', '低 low + 于 than: LOWER THAN.'),
+  高于: W('<path d="M8 66H92M16 46L34 36L52 38L70 24L88 16M50 62V44M42 52L50 44L58 52"/>', '高 cao + 于 so với: CAO HƠN.', '高 high + 于 than: HIGHER THAN.'),
+  降: P('<path d="M8 20H34V46H60V72H92M58 14L84 40M66 42L84 40L82 22"/>', '阝 sườn dốc: đi xuống từng bậc, GIẢM.', '阝 a slope: down it goes, to DROP.'),
+  下降: W('<path d="M8 16L34 40L52 30L88 76M68 78L90 78L90 56M8 92H92"/>', '下 xuống + 降 hạ: GIẢM XUỐNG.', '下 down + 降 to drop: to DECLINE.'),
+  云: P('<path d="M20 72Q4 70 10 56Q14 46 26 50Q28 26 52 30Q70 30 72 48Q92 46 92 62Q92 76 76 74H24"/>', '二 hai tầng trời + một cụm cong: đám MÂY.', '二 layers of sky and a curl: a CLOUD.'),
+  阳光: W('<path d="M50 30A20 20 0 1 0 50 31M50 4V18M50 82V96M8 50H22M78 50H92M20 20L30 30M80 20L70 30M20 80L30 70M80 80L70 70"/>', '阳 mặt trời + 光 sáng: ÁNH NẮNG.', '阳 the sun + 光 light: SUNSHINE.'),
+  吹: P('<path d="M8 36H32V66H8ZM44 30Q72 20 84 34Q90 48 76 50M44 52H92M44 74Q72 82 84 68"/>', '口 miệng + 欠 há ra: phù một hơi, THỔI.', '口 a mouth + 欠 opened wide: puff, to BLOW.'),
+  凉: P('<path d="M28 30H72L64 90H36ZM30 46H70M42 56H54V68H42ZM56 68H66V80H56ZM40 8Q34 16 42 22M58 8Q52 16 60 22"/>', '冫 giọt băng + 京: MÁT, nguội.', '冫 ice + 京: COOL, gone cold.'),
+  '干:hsk4_0222': P('<path d="M4 20Q50 30 96 20M32 28L20 44L32 50V90H68V50L80 44L68 28Q50 40 32 28"/>', '干 đọc gān: cái áo đã KHÔ trên dây. (gàn là làm việc.)', '干 read gān: a shirt DRY on the line. (gàn is to work.)'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1184,6 +1321,11 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 56: the side that is not shared: 口 of 售, 坐 of 座, 非 of 排, 奂 of 换, 尚 of 趟, 刂 of 列 */ 售: [8, 9, 10], 座: [3, 4, 5, 6, 7, 8, 9], 排: [3, 4, 5, 6, 7, 8, 9, 10], 趟: [7, 8, 9, 10, 11, 12, 13, 14], 列: [4, 5],
   /* Stage 57: the side that is not shared: 少 of 秒, 角 of 确, 安 of 按, 干 of 赶, 隹 of 推 */ 秒: [5, 6, 7, 8], 确: [5, 6, 7, 8, 9, 10, 11], 按: [3, 4, 5, 6, 7, 8], 赶: [7, 8, 9], 推: [3, 4, 5, 6, 7, 8, 9, 10],
   /* Stage 58: the side that is not shared: 束 of 速, 者 of 堵, 言 of 警, 亭 of 停, 由 of 油, 乔 of 桥, 专 of 转 */ 速: [0, 1, 2, 3, 4, 5, 6], 堵: [3, 4, 5, 6, 7, 8, 9, 10], 警: [12, 13, 14, 15, 16, 17, 18], 停: [2, 3, 4, 5, 6, 7, 8, 9, 10], 油: [3, 4, 5, 6, 7], 桥: [4, 5, 6, 7, 8, 9], 转: [4, 5, 6, 7],
+  /* Stage 59: the side that is not shared: 亢 of 航, 夅 of 降, 豆 of 登, 佥 of 签, 州 of 洲, 呈 of 程, 咸 of 减, 𢀖 of 轻, 寺 of 待 */ 航: [6, 7, 8, 9], 降: [2, 3, 4, 5, 6, 7], 登: [5, 6, 7, 8, 9, 10, 11], 签: [6, 7, 8, 9, 10, 11, 12], 洲: [3, 4, 5, 6, 7, 8], 程: [5, 6, 7, 8, 9, 10, 11], 减: [2, 3, 4, 5, 6, 7, 8, 9, 10], 轻: [4, 5, 6, 7, 8], 待: [3, 4, 5, 6, 7, 8],
+  /* Stage 60: the side that is not shared: 卑 of 牌, 囱 of 窗, 月 of 钥, the right of 满, 且 of 租, 林 of 麻, 页 of 烦 */ 牌: [4, 5, 6, 7, 8, 9, 10, 11], 窗: [5, 6, 7, 8, 9, 10, 11], 钥: [5, 6, 7, 8], 租: [5, 6, 7, 8, 9], 麻: [3, 4, 5, 6, 7, 8, 9, 10], 烦: [4, 5, 6, 7, 8, 9],
+  /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+  /* Stage 62: the side that is not shared: 寸 of 导, 又 of 观, 廿又 of 度, 灬 of 点, 巴 of 色, 京 of 景, 白 of 拍, 者 of 著, 心 of 忘 */ 导: [3, 4, 5], 观: [0, 1], 度: [3, 4, 5, 6, 7, 8], 点: [5, 6, 7, 8], 色: [2, 3, 4, 5], 景: [4, 5, 6, 7, 8, 9, 10, 11], 拍: [3, 4, 5, 6, 7], 著: [3, 4, 5, 6, 7, 8, 9, 10], 忘: [3, 4, 5, 6],
+  /* Stage 63: 昷 of 温, 聂 of 摄, the lower part of 寒, 爰 of 暖, 欠 of 吹 */ 温: [3, 4, 5, 6, 7, 8, 9, 10, 11], 摄: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 寒: [3, 4, 5, 6, 7, 8, 9, 10, 11], 暖: [4, 5, 6, 7, 8, 9, 10, 11, 12], 吹: [3, 4, 5, 6],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
