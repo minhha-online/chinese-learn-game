@@ -1,12 +1,10 @@
 // Steps with four things in a row, for the stages of Land 2: listen and go to the picture that fits (T10), or read a wish and take it
 // to the right one (T6). Each stage gives them its own scenery.
-import { say, sfx } from '../audio';
+import { say } from '../audio';
 import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
-import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
-import { readable } from '../play/listen';
-import { V, nextRound, paint, q, solved, type Focus, type Step, type Target } from '../play/play';
-import { show } from '../play/props';
+import { WIDE } from '../play/craft';
+import { nextRound, paint, q, solved, type Focus, type Step, type Target } from '../play/play';
 import { both } from '../play/text';
 import { ROOM } from '../play/views';
 import { clearCloth, type Thing } from '../world/picnic';
@@ -14,30 +12,23 @@ import { burst } from '../world/scene';
 import { craft } from './feast';
 import { later, place } from './picnic';
 import { hears } from './shop';
+import * as shared from '../play/rows';
+import { FROM, type Call, type Row } from '../play/rows';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { FROM };
+export type { Call, Row };
 
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 /** Four things side by side, a scene with people, and the end of a chapter. */
 export const FOUR: Focus = { ...WIDE, y: 1.5, d: 12.4, tall: { y: .8, d: 21 } };
 export const LONG: Focus = { ...ROOM, y: 1.55, d: 9.2, tall: { y: .05, d: 14.5 } };
 export const END_VIEW: Focus = { ...ROOM, y: 1.6, d: 9.4, tall: { y: .15, d: 14.2 } };
-/** Where the four stand. */
-export const FROM = [-4.2, -1.4, 1.4, 4.2] as const;
-
-/** One of four things in a row. is: what it shows, for somebody who went to it by mistake. */
-export interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
-/** A line for the ear, short or in full, and the picture it fits. */
-export interface Call { need: string; words: string[]; short: string; full: string; meant: Both }
-export const one = (i: number, what: Thing, is: Both, size = .9): Row[string] => ({ x: FROM[i], put: x => show(what, x, .1, size), is });
+export const one = (i: number, what: Thing, is: Both, size = .9): shared.Row[string] => shared.one(i, what, is.vi, is.en, size);
 
 /** Four pictures and a line for the ear: which one does it fit? */
-export function fourByEar(o: { row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; button: Both; next1: Both; stand: () => void; name: Both }): Step {
-  const lay = (): void => { clearCloth(); for (const s of Object.values(o.row)) s.put(s.x); o.stand(); };
-  const s = byEar(craft, {
-    who: 'villager', kind: 'T10', words: [...new Set(o.calls.flatMap(c => c.words))], from: [2.8, 4.8], folk: [], next: o.next, watch: FOUR, enter: lay, calm: lay,
-    spots: Object.fromEntries(Object.entries(o.row).map(([k, { x }]): [string, Spot] => [k, { x, z: 1, y: 3.3, button: o.button }])), say: o.say, after: () => o.after,
-    rounds: () => o.calls.map((c): Heard => ({ line: hears(c.short, c.full), need: c.need, words: c.words, win: () => sfx.good(), next: o.next1, wrong: id => both(o.row[id].is, c.meant) })),
-  });
-  return readable(Object.assign(s, { label: o.label, name: () => o.name }));
+export function fourByEar(o: Omit<shared.Four, 'name' | 'watch'> & { name: Both }): Step {
+  return shared.hearFour({ ...craft, hears }, { ...o, name: () => o.name, watch: FOUR });
 }
 
 /** One written wish, and who or what it is for. win: what stays in the picture from then on. */

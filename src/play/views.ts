@@ -1,4 +1,5 @@
 // Where the camera looks on the meadow that the stages share.
+import { WIDE } from './craft';
 import type { Focus } from './play';
 
 /** The cloth and who sits round it. */
@@ -9,3 +10,6 @@ export const near = (x: number, d = 4.7): Focus => ({ x, y: 1.25, z: -3.1, d, ya
 export const close = (x: number, d = 5.6): Focus => ({ ...near(x, d), tall: { y: .9, d: d + 3.4 } });
 /** The whole room. */
 export const ROOM: Focus = { ...CLOTH, d: 8.8, tall: { y: 1, d: 13 } };
+/** Four things side by side, and a room with a long text under it. */
+export const FOUR: Focus = { ...WIDE, y: 1.5, d: 12.2, tall: { y: 1, d: 20.5 } };
+export const LONG: Focus = { ...ROOM, tall: { ...ROOM.tall, y: .25 } };

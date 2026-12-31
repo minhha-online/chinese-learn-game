@@ -6,6 +6,7 @@ import type { Both } from '../game/types';
 import { PARTS, pictureCard, wonCard } from '../play/cards';
 import { YARD, type Craft, type Stand } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { fresh, poof } from '../play/feedback';
 import { forge } from '../play/forge';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
@@ -14,7 +15,7 @@ import { put, show } from '../play/props';
 import { CLOTH, near } from '../play/views';
 import { SEAT, clearCloth, guests, spread, type Lamp } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
-import { askerName, craft, everybody, fresh, gaps, guess, impostor, lies, no, poof, teach, wish } from './feast';
+import { askerName, craft, everybody, gaps, guess, impostor, lies, no, teach, wish } from './feast';
 import { PAD, ROW, fit, hour, later, onMeadow, party, place, rise, serve, speech, tell, tomorrow, type Wish } from './picnic';
 
 /** The new words of the three chapters. */

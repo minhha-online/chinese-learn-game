@@ -8,17 +8,24 @@ import { PARTS, wonCard } from '../play/cards';
 import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
-import { V, me, g, nextRound, paint, q, solved, to, type Step, type Target } from '../play/play';
+import { V, me, g, paint, q, solved, to, type Step, type Target } from '../play/play';
 import { put, shine, show, thing } from '../play/props';
-import { both, halves } from '../play/text';
-import { ROOM } from '../play/views';
+import { halves } from '../play/text';
+import { FOUR, ROOM } from '../play/views';
 import { flight } from '../world/journey';
 import { clearCloth, guests, scenery, spread, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
-import { FOUR, hearFour, type Call, type Row } from './stop';
+import { hearFour } from './stop';
+import * as shared from '../play/rows';
+import { counted, fresh, poof, told } from '../play/feedback';
+import { type Call, type Notice, type Row, one } from '../play/rows';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { counted, one, told };
+export type { Notice };
 
 /** The new words of the three chapters (20 HSK 2 entries). */
 export const JOURNEY_A = ['鸟', '飞', '晴', '阴', '运动', '游', '游泳', '爱好'];
@@ -40,37 +47,11 @@ const an = (x: number, z: number, more: Partial<Guest> = {}): void => put('an', 
 const sister = (x: number, z: number, more: Partial<Guest> = {}): void => put('sister', x, z, more);
 const swimmer = (x: number, z: number, more: Partial<Guest> = {}): void => put('swimmer', x, z, more);
 
-/** What a wrong order says, word for word, and what comes of it: the first wrong word decides. */
-export const told = (zh: string, vi: string, en: string, off: Both[], got: string[], want: string[]): Both => { const why = off[got.findIndex((x, i) => x !== want[i])]; return V(`${zh}: “${vi}” ${why.vi}`, `${zh}: “${en}” ${why.en}`); };
-/** Starts a step's own count of rounds again whenever the step begins. */
-export const counted = (reset: () => void, s: Step): Step => { const { enter } = s; return Object.assign(s, { enter: () => { reset(); enter?.(); } }); };
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.1) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 
-const FROM = [-4.2, -1.4, 1.4, 4.2] as const;
-/** One of four things in a row. */
-export const one = (i: number, what: Thing, vi: string, en: string, size = 1): Row[string] => ({ x: FROM[i], put: x => show(what, x, .1, size), is: V(vi, en) });
-
-export interface Notice { line: string; words: string[]; need: string; meant: Both; said: Both }
-/** Reading (T6): a notice stands there in Chinese only, and the player goes to the one of four things it fits. slip: what else a wrong one does. */
-export const readTo = (o: { who: Step['who']; name: Both; label: Both; button: Both; words: string[]; row: Row; notices: Notice[]; next: string; say: Both; after: Both; stand?: () => void; slip?: () => void }): Step => {
-  let r = 0, still = false;
-  const lay = (): void => { clearCloth(); for (const s of Object.values(o.row)) s.put(s.x); o.stand?.(); };
-  const target = ([id, s]: [string, Row[string]]): Target => {
-    const n = o.notices[r], here = { x: s.x, z: 1, reach: 1.3, y: 3.3, id, words: n.words, button: o.button };
-    if (id !== n.need) return { ...here, no: both(s.is, n.meant), act: () => { burst(s.x, 1.4, .8, 16, GREY); o.slip?.(); } };
-    return { ...here, act: () => {
-      burst(s.x, 1.4, .8, 28, GOLD); if (r === o.notices.length - 1) { solved(lineOf(n.line)); return; }
-      still = true; nextRound(n.said); say(lineOf(n.line)); q.t = -2.2; later(2.2, () => { still = false; r++; lay(); place(2.8, 4.8); q.look = 0; paint(); });
-    } };
-  };
-  return {
-    who: o.who, name: () => o.name, label: o.label, kind: 'T6', words: o.words, next: o.next, after: o.after, max: 4, apart: true, watch: () => FOUR, at: () => ({ x: FROM[0], z: 1 }),
-    get line() { return lineOf(o.notices[r]?.line ?? o.notices[0].line); },
-    get film() { return q.done ? undefined : () => ({ zh: [lineOf(o.notices[r].line)], open: false }); },
-    say: o.say, enter: () => { r = 0; still = false; place(2.8, 4.8); q.look = 0; lay(); }, go: () => still ? [] : Object.entries(o.row).map(target),
-  };
-};
+/** shared.readTo on this meadow. */
+export const readTo = (o: Parameters<typeof shared.readTo>[1]): Step => shared.readTo({ later, place }, o);
 
 // ---- Chapter 27A: Bird's-eye view -------------------------------------------------------------------------------------------------------
 const SKIES: Row = {

@@ -6,19 +6,21 @@ import { lineOf } from '../content/content';
 import { shuffle } from '../game/math';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
+import { fresh, poof } from '../play/feedback';
 import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, g, paint, q, rng, to, type Step } from '../play/play';
 import { put, shine, show, thing } from '../play/props';
+import { type Call, type Row } from '../play/rows';
 import { halves } from '../play/text';
 import { ROOM } from '../play/views';
 import { watch } from '../world/minute';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
-import { fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
-import { hearFour, type Call, type Row } from './stop';
+import { hearFour } from './stop';
 
 /** The new words of the three chapters (20 HSK 2 entries). */
 export const MINUTE_A = ['手', '头', '眼睛', '身体', '疼', '舒服', '累'];

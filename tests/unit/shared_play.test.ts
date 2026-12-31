@@ -7,6 +7,7 @@ import { about, readable } from '../../src/play/listen';
 const sound = vi.hoisted(() => ({ muted: false }));
 const world = vi.hoisted(() => ({ guests: {} as Record<string, object>, spread: new Map<string, object>(), bursts: [] as unknown[][] }));
 vi.mock('../../src/audio', () => sound);
+vi.mock('../../src/play/craft', () => ({ WIDE: {} }));
 vi.mock('../../src/world/picnic', () => ({ guests: world.guests, spread: world.spread }));
 vi.mock('../../src/world/scene', () => ({ burst: (...a: unknown[]) => world.bursts.push(a) }));
 vi.mock('../../src/play/cards', () => ({ pictureCard: (w: string[]) => w.join('+') }));

@@ -9,18 +9,20 @@ import { countLand, type LandCount } from '../game/land';
 import type { Both } from '../game/types';
 import { alike, ask, kindsFor, pool } from '../play/ask';
 import { PARTS, wonCard } from '../play/cards';
+import { fresh, poof } from '../play/feedback';
 import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { RULES, T, V, addSteps, g, q, rng, save, store, to, type Step } from '../play/play';
 import { put, shine, show, thing } from '../play/props';
+import { type Call, type Row } from '../play/rows';
 import { halves } from '../play/text';
 import { ROOM } from '../play/views';
 import { clearCloth, scenery, type Guest, type Thing } from '../world/picnic';
-import { fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
-import { hearFour, type Call, type Row } from './stop';
+import { hearFour } from './stop';
 
 /** The new words of the three chapters (18 HSK 2 entries). */
 export const ONEMORE_A = ['为什么', '因为', '所以', '虽然', '但', '但是'];

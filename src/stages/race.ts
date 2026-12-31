@@ -5,20 +5,22 @@ import { say, sfx } from '../audio';
 import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
+import { fresh, poof } from '../play/feedback';
 import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, to, type Focus, type Step } from '../play/play';
 import { put, shine, show, thing } from '../play/props';
+import { type Call, type Row } from '../play/rows';
 import { both, halves } from '../play/text';
-import { ROOM, close } from '../play/views';
+import { LONG, ROOM, close } from '../play/views';
 import { clearCloth, type Guest } from '../world/picnic';
-import { fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { itsName } from './name';
 import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
 import { its } from './shop';
-import { LONG, hearFour, type Call, type Row } from './stop';
+import { hearFour } from './stop';
 
 /** The new words of the three chapters (20 HSK 2 entries). */
 export const RACE_A = ['男孩儿', '女孩儿', '小孩儿', '高', '个子', '比', '最'];
