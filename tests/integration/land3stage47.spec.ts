@@ -50,7 +50,7 @@ for (const [prev, start, end, ids] of CHAPTER_IDS) test(`${prev} leads on to ${s
   expect(p.errors).toEqual([]);
 });
 
-for (const [step, who] of [['l3s47a_end', ['manager', 'clerk']], ['l3s47b_end', ['manager', 'clerk']], ['l3s47c_end', ['manager', 'clerk']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
+for (const [step, who] of [['l3s47a_end', ['manager', 'townclerk']], ['l3s47b_end', ['manager', 'townclerk']], ['l3s47c_end', ['manager', 'townclerk']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
   for (let i = 0; i < 2; i++) {
     await p.wait(50); const s = await p.state(), place = s.place as unknown as Record<string, unknown>;
@@ -198,7 +198,7 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 checkSight([
-  ['l3s47a_intro', ['manager', 'clerk']], ['l3s47a_end', ['manager', 'clerk']],
-  ['l3s47b_intro', ['manager', 'clerk']], ['l3s47b_end', ['manager', 'clerk']],
-  ['l3s47c_intro', ['manager', 'clerk']], ['l3s47c_film', ['manager', 'clerk']], ['l3s47c_end', ['manager', 'clerk']],
+  ['l3s47a_intro', ['manager', 'townclerk']], ['l3s47a_end', ['manager', 'townclerk']],
+  ['l3s47b_intro', ['manager', 'townclerk']], ['l3s47b_end', ['manager', 'townclerk']],
+  ['l3s47c_intro', ['manager', 'townclerk']], ['l3s47c_film', ['manager', 'townclerk']], ['l3s47c_end', ['manager', 'townclerk']],
 ]);

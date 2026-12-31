@@ -31,7 +31,7 @@ const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 /** In the town office, in the afternoon. */
 const inside = (s: Step): Step => { const { enter } = s; return at('office')(Object.assign(s, { enter: () => { hour(.3); enter?.(); } })); };
 const boss = (x: number, z: number, more: Partial<Guest> = {}): void => put('manager', x, z, more);
-const clerk = (x: number, z: number, more: Partial<Guest> = {}): void => put('clerk', x, z, more);
+const clerk = (x: number, z: number, more: Partial<Guest> = {}): void => put('townclerk', x, z, more);
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.05) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 /** What a chapter's orders do: the clerk is glad when it is right, and Pigsy gets it wrong. */
