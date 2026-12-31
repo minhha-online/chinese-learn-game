@@ -1298,6 +1298,24 @@ export const PICTURES: Record<string, Picture> = {
   出差: W('<path d="M20 36H80V84H20ZM38 36V22H62V36M20 58H80M88 14L96 22L88 30M72 22H96"/>', '出 ra ngoài + 差 việc được sai: ĐI CÔNG TÁC.', '出 go out + 差 errand: a BUSINESS TRIP.'),
   专门: W('<path d="M50 8A42 42 0 1 0 51 8M50 26A24 24 0 1 0 51 26M50 44A6 6 0 1 0 51 44"/>', '专 một việc + 门 cửa: RIÊNG cho việc ấy.', '专 one thing + 门 door: ON PURPOSE.'),
   顺便: W('<path d="M10 74H90M76 62L90 74L76 86M34 74V48M22 24H46V48H22ZM22 24L34 36L46 24"/>', '顺 xuôi theo + 便 tiện: TIỆN THỂ.', '顺 along + 便 handy: IN PASSING.'),
+  // Stage 103, A letter addressed to you (HSK 4).
+  最终: W('<path d="M14 70H64M50 56L66 70L50 84M76 18V84M76 20L92 28L76 38"/>', '最 nhất + 终 hết: CUỐI CÙNG.', '最 most + 终 end: FINALLY.'),
+  永远: W('<path d="M30 50C30 34 46 34 50 50C54 66 70 66 70 50C70 34 54 34 50 50C46 66 30 66 30 50Z"/>', '永 lâu dài + 远 xa: MÃI MÃI.', '永 lasting + 远 far: FOREVER.'),
+  本来: W('<path d="M50 10V90M20 38H80M50 38L22 78M50 38L78 78M34 72H66"/>', '本 gốc rễ + 来: VỐN DĨ, lúc đầu.', '本 root + 来: ORIGINALLY, at first.'),
+  成为: W('<path d="M20 74C20 40 40 20 56 40M56 40L44 40M56 40L56 28M64 60A18 18 0 1 0 65 60"/>', '成 nên + 为 làm: TRỞ THÀNH.', '成 to complete + 为 to be: to BECOME.'),
+  从此: W('<path d="M22 20V82M22 50H78M62 34L80 50L62 66"/>', '从 từ + 此 đây: TỪ ĐÓ về sau.', '从 from + 此 this: FROM THEN ON.'),
+  从来: W('<path d="M14 50H86M26 38L14 50L26 62M46 22V78M66 34V66"/>', '从 từ + 来 đến nay: XƯA NAY.', '从 from + 来 up to now: EVER, ALL ALONG.'),
+  答应: W('<path d="M16 24H70V60H40L24 76V60H16ZM58 70L68 82L90 56"/>', '答 đáp + 应 ứng: NHẬN LỜI, hứa.', '答 to answer + 应 to respond: to AGREE, to promise.'),
+  今后: W('<path d="M20 56H80M64 40L82 56L64 72M30 20V44M30 20L48 30"/>', '今 nay + 后 sau: TỪ NAY về sau.', '今 now + 后 after: FROM NOW ON.'),
+  顺利: W('<path d="M10 64C30 44 50 84 70 64C78 56 84 56 90 60M28 30L44 44L74 16"/>', '顺 xuôi + 利 lợi: SUÔN SẺ.', '顺 with the flow + 利 gain: SMOOTHLY.'),
+  随便: W('<path d="M20 70C24 30 52 82 56 46C60 16 82 30 84 54M70 46L84 56L94 40"/>', '随 theo + 便 tiện: TÙY Ý.', '随 to follow + 便 handy: AS ONE PLEASES.'),
+  一切: W('<path d="M50 10A40 40 0 1 0 51 10M26 50H74"/>', '一 một + 切: hết thảy, MỌI THỨ.', '一 one + 切: the whole lot, EVERYTHING.'),
+  真正: W('<path d="M20 18H80M50 18V82M50 46H78M30 46V82M14 82H86"/>', '真 thật + 正 đúng: THẬT SỰ.', '真 true + 正 upright: REAL, TRULY.'),
+  之: W('<path d="M50 14V26M22 36H70L26 74C48 68 62 86 88 80"/>', '之: chữ nối trang trọng, như 的: CỦA.', '之: a formal link like 的: OF.'),
+  值得: W('<path d="M20 26H54V80H20ZM28 26V16H46M62 52L72 66L92 34"/>', '值 giá trị + 得 được: ĐÁNG.', '值 value + 得 to get: WORTH IT.'),
+  重视: W('<path d="M10 50C26 28 74 28 90 50C74 72 26 72 10 50ZM50 40A10 10 0 1 0 51 40M50 8V22M32 14L38 26M68 14L62 26"/>', '重 nặng + 视 nhìn: COI TRỌNG.', '重 heavy + 视 to look: to VALUE.'),
+  总结: W('<path d="M20 20H58M20 36H58M20 52H58M70 16C86 16 86 66 70 66M20 80H80M50 68V80"/>', '总 gộp + 结 thắt lại: TỔNG KẾT.', '总 all together + 结 to tie up: to SUM UP.'),
+  作为: W('<path d="M32 20A10 10 0 1 0 33 20M14 80C14 54 50 54 50 80M62 30H90V62H62ZM70 40H82M70 52H82"/>', '作 làm + 为 là: VỚI TƯ CÁCH là.', '作 to act + 为 to be: AS, in the role of.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
