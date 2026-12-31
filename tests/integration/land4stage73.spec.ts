@@ -55,7 +55,7 @@ for (const step of ['rv_s73a_end', 'rv_s73b_end', 'rv_s73c_end']) test(`after a 
   const p = await visit(page, 'picnic', { step });
   for (let i = 0; i < 2; i++) {
     await p.wait(50); const s = await p.state(), place = s.place as unknown as Record<string, unknown>;
-    expect(s.quest).toBe(step); expect(place.nana).not.toBeNull();
+    expect(s.quest).toBe(step); expect(place.nainai).not.toBeNull();
     await page.reload(); await expect.poll(() => page.evaluate(() => typeof window.game?.step)).toBe('function');
   }
   expect(p.errors).toEqual([]);
@@ -224,7 +224,7 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 checkSight([
-  ['rv_s73a_intro', ['nana']], ['rv_s73a_end', ['nana']],
-  ['rv_s73b_intro', ['nana']], ['rv_s73b_end', ['nana']],
-  ['rv_s73c_intro', ['nana']], ['rv_s73c_ring', ['nana']], ['rv_s73c_film', ['nana']], ['rv_s73c_end', ['nana']],
+  ['rv_s73a_intro', ['nainai']], ['rv_s73a_end', ['nainai']],
+  ['rv_s73b_intro', ['nainai']], ['rv_s73b_end', ['nainai']],
+  ['rv_s73c_intro', ['nainai']], ['rv_s73c_ring', ['nainai']], ['rv_s73c_film', ['nainai']], ['rv_s73c_end', ['nainai']],
 ]);

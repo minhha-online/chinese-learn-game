@@ -35,7 +35,7 @@ const night = (s: Step): Step => yard(s, DUSK);
 /** Somebody else than the one who stands there is heard. */
 const heard = (s: Step): Step => Object.assign(s, { name: () => NANA });
 type Put = (x: number, z: number, more?: Partial<Guest>) => void;
-const nana: Put = (x, z, more = {}) => put('nana', x, z, more), pig: Put = (x, z, more = {}) => put('pigsy', x, z, more);
+const nana: Put = (x, z, more = {}) => put('nainai', x, z, more), pig: Put = (x, z, more = {}) => put('pigsy', x, z, more);
 /** Pigsy is the one on the mat: the one who walks with the friends stays out of the picture. */
 const away = (): void => pig(40, -20);
 /** Shows one thing alone while a character is taught. */
