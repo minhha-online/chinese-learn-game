@@ -35,10 +35,10 @@ Older saves lack a first-stage field. Keep every known word accessible, even if 
 
 ## P1.2 Journey and learning progress
 
-- [ ] Show current stage number, title, immediate objective and a short story recap. List past stages with **View words** and **Flashcards**. Keep future plot details hidden.
-- [ ] Extend the existing **Words you won back** card in `src/play/cards.ts` with words discovered, first-try results and **Practice missed words**. Keep **Continue** visible.
-- [ ] Report stage completion separately from vocabulary progress. Distinguish discovered, practicing and learned using existing evidence. Keep the current learned rule of varied tests including recall. Only label a word retained after successful unaided checks on multiple distinct days. Track that evidence explicitly before showing retention counts.
-- [ ] Show reading, listening and writing results where there is enough evidence. Avoid inferring accuracy from exposure counts. Add HSK and recent-word filters.
+- [x] Show current stage number, title, immediate objective and a short story recap. List past stages with **View words** and **Flashcards**. Keep future plot details hidden.
+- [x] Extend the existing **Words you won back** card in `src/play/cards.ts` with words discovered, first-try results and **Practice missed words**. Keep **Continue** visible.
+- [x] Report stage completion separately from vocabulary progress. Distinguish discovered, practicing and learned using existing evidence. Keep the current learned rule of varied tests including recall. Only label a word retained after successful unaided checks on multiple distinct days. Track that evidence explicitly before showing retention counts.
+- [x] Show reading, listening and writing results where there is enough evidence. Avoid inferring accuracy from exposure counts. Add HSK and recent-word filters.
 
 **Check** — Finishing a stage with mistakes still advances the story. The summary identifies the missed words and the journal shows the correct next objective. Replaying an easy card repeatedly cannot earn retention.
 

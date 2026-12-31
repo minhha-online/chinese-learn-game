@@ -4,6 +4,8 @@ import { AGAIN_GAP, AGAIN_MOST, deal, done, newRound, rate } from '../../src/gam
 import { collected, filtered, isDue, matches, noFilter, prefixOf, reached, stageRows, star } from '../../src/game/collection';
 import { meet, miss, newSave, readSave, right, type Save } from '../../src/game/progress';
 import { RECENT, isDue as due, queues, schedule, scheduleOf } from '../../src/game/review';
+import { counts, currentStage, skillShares } from '../../src/game/journey';
+import { retained } from '../../src/game/progress';
 import type { Word } from '../../src/game/words';
 import { DAY, RULES } from './fixtures';
 
@@ -155,5 +157,40 @@ describe('the daily review', () => {
     const q = queues(s, [W, W], DAY + 9);
     for (const list of Object.values(q)) expect(list).toEqual([W]);
     expect(queues(s, Array.from({ length: 30 }, (_, i) => `hsk1_${String(i).padStart(4, '0')}`), DAY).recent).toHaveLength(RECENT);
+  });
+});
+
+describe('the journal', () => {
+  const W = 'hsk1_0193', SKILL = { window: 12, few: 4, sure: 8, weak: .6, strong: .8 };
+  const learn = (s: Save, day: number): void => { for (const k of ['T5', 'T9', 'T8'] as const) right(s, W, k, day, RULES); };
+
+  it('calls a word retained only after unaided recall on different days, and a miss starts over', () => {
+    const s = newSave();
+    learn(s, DAY); learn(s, DAY);
+    expect(retained(s.words[W], RULES, 2)).toBe(false);
+    right(s, W, 'T8', DAY + 1, RULES);
+    expect(retained(s.words[W], RULES, 2)).toBe(true);
+    expect(readSave(JSON.stringify(s)).words[W]).toEqual(s.words[W]);
+    miss(s, W, 'T5', DAY + 2, RULES);
+    expect(retained(s.words[W], RULES, 2)).toBe(false);
+  });
+  it('is not moved by tests with choices or by any number of easy cards', () => {
+    const s = newSave();
+    learn(s, DAY);
+    for (let day = DAY + 1; day < DAY + 9; day++) { right(s, W, 'T5', day, RULES); rate(newRound([W]), s, 3, day, DAYS); }
+    expect(retained(s.words[W], RULES, 2)).toBe(false);
+  });
+  it('counts met, practicing, learned and retained, and shows a skill only with enough tries', () => {
+    const s = newSave();
+    meet(s, 'hsk1_0001'); learn(s, DAY);
+    expect(counts(s, [W, 'hsk1_0001', 'hsk1_0999'], RULES, 2)).toEqual({ discovered: 2, practicing: 1, learned: 1, retained: 0 });
+    s.skills = { listen: '1101', read: '11', write: '' };
+    expect(skillShares(s, SKILL)).toEqual([{ skill: 'listen', share: .75, tries: 4 }]);
+  });
+  it('knows the stage the player is on', () => {
+    const of = (step: string): number | undefined => step === 'na_intro' ? 10 : undefined;
+    expect(currentStage({}, of)).toBe(0);
+    expect(currentStage({ here: 'cloud' }, of)).toBe(2);
+    expect(currentStage({ here: 'square', picnic: 'na_intro' }, of)).toBe(10);
   });
 });

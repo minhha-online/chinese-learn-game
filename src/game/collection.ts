@@ -1,7 +1,7 @@
 // My Words: which words the player has met, how they are searched and filtered, and which stage taught them.
 // Pure rules, so the checks can read them without a page (docs/word-review-plan.md, P0.1).
 import type { Save } from './progress';
-import { isDue } from './review';
+import { RECENT, isDue } from './review';
 import type { Word } from './words';
 
 /** One stage as My Words lists it. title is the English one of docs/stages.md. */
@@ -36,8 +36,8 @@ export function matches(w: Word, query: string): boolean {
   return [w.pinyin, w.meaning.vi, w.meaning.en].some(t => norm(t).includes(want)) || (!toned && bare(w.pinyin).includes(want.replace(/v/g, 'u')));
 }
 
-export interface Filter { query: string; starred: boolean; difficult: boolean; due: boolean; stage: number | null }
-export const noFilter = (): Filter => ({ query: '', starred: false, difficult: false, due: false, stage: null });
+export interface Filter { query: string; starred: boolean; difficult: boolean; due: boolean; recent: boolean; hsk: number | null; stage: number | null }
+export const noFilter = (): Filter => ({ query: '', starred: false, difficult: false, due: false, recent: false, hsk: null, stage: null });
 
 /** Missed since the last right answer, or still hiding somewhere. */
 export const isDifficult = (save: Save, id: string): boolean => { const r = save.words[id]; return !!r && (r.escaped || r.misses > 0 || save.practice[id]?.rating === 0); };
@@ -49,7 +49,9 @@ export const collected = (save: Save, byId: ReadonlyMap<string, Word>): Word[] =
 
 /** The collection, narrowed. inStage holds the ids of the stage that filter.stage names. */
 export function filtered(words: readonly Word[], save: Save, filter: Filter, day: number, inStage: ReadonlySet<string> | null): Word[] {
-  return words.filter(w => (!filter.starred || save.favorites.includes(w.id)) && (!filter.difficult || isDifficult(save, w.id))
+  // words come newest first (collected), so the newest ten are the first ten.
+  const newest = new Set(words.slice(0, RECENT).map(w => w.id));
+  return words.filter(w => (!filter.recent || newest.has(w.id)) && (filter.hsk === null || w.hsk_level === filter.hsk) && (!filter.starred || save.favorites.includes(w.id)) && (!filter.difficult || isDifficult(save, w.id))
     && (!filter.due || isDue(save, w.id, day)) && (!inStage || inStage.has(w.id)) && matches(w, filter.query));
 }
 

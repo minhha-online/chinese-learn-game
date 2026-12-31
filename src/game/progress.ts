@@ -25,6 +25,9 @@ export interface WordRecord {
   last: number;
   due: number | null;
   step: number;
+  /** Days on which it was right in a test from memory, with no help, since the last miss; and the last such day. None until the first. */
+  recalled?: number;
+  recalledDay?: number;
 }
 
 /** What the player said of a flashcard: 0 again, 1 hard, 2 good, 3 easy. Their own word, never a test result: it only orders practice. */
@@ -78,6 +81,7 @@ export function readSave(text: string | null): Save {
       kinds: Array.isArray(w.kinds) ? [...new Set(w.kinds.filter((x): x is KindId => typeof x === 'string' && x in KINDS))] : [],
       streak: count(w.streak), misses: count(w.misses), missed_in: typeof w.missed_in === 'string' && w.missed_in in KINDS ? w.missed_in as KindId : null,
       escaped: w.escaped === true, last: typeof w.last === 'number' ? w.last : -1, due: typeof w.due === 'number' ? w.due : null, step: count(w.step),
+      ...typeof w.recalledDay === 'number' ? { recalled: count(w.recalled), recalledDay: w.recalledDay } : {},
     };
   }
   return save;
@@ -110,6 +114,7 @@ export function right(save: Save, id: string, kind: KindId | null, day: number, 
   r[skill === 'listen' ? 'heard' : skill === 'read' ? 'read' : 'used']++;
   if (kind && !r.kinds.includes(kind)) r.kinds.push(kind);
   if (later) r.remembered++;
+  if (kind && KINDS[kind].memory && r.recalledDay !== day) { r.recalled = (r.recalled ?? 0) + 1; r.recalledDay = day; }
   r.streak++; r.misses = 0; r.missed_in = null; r.escaped = false; r.last = day;
   if (!learned(r, rules)) { if (r.due !== null && day >= r.due) r.due = day + rules.reviewDays[0]; return; }
   const last = rules.reviewDays.length - 1;
@@ -121,6 +126,7 @@ export function right(save: Save, id: string, kind: KindId | null, day: number, 
 export function miss(save: Save, id: string, kind: KindId | null, day: number, rules: Rules): void {
   const r = meet(save, id);
   r.misses++; r.streak = 0; r.last = day;
+  delete r.recalled; delete r.recalledDay;
   if (kind) { r.missed_in = kind; r.escaped = true; }
   if (r.due !== null) { r.step = 0; r.due = day + rules.reviewDays[0]; }
 }
@@ -131,6 +137,9 @@ export function comeBack(save: Save, id: string, day: number, rules: Rules): voi
   if (r.last < 0) r.last = day;
   r.due ??= day + rules.reviewDays[0];
 }
+
+/** Retained: learned, and recalled from memory on enough different days. Flashcards never count. */
+export const retained = (r: WordRecord | undefined, rules: Rules, days: number): boolean => learned(r, rules) && (r!.recalled ?? 0) >= days;
 
 /** Has the word been in a test or a teaching scene, and not only seen in passing? */
 export const taught = (r: WordRecord): boolean => r.last >= 0;

@@ -10,6 +10,7 @@ import { BOOK_ICON, PICTURES } from '../play/cards';
 import { down, held, hit } from '../play/move';
 import { drawn, onPaint } from '../play/panel';
 import { T, V, g, q, save, step, store, today } from '../play/play';
+import { journey } from './journey';
 import { plugPractice, review, setUp } from './practice';
 import { stagesSoFar, type Stage } from './stages';
 import { dialog, el, esc, own } from './ui';
@@ -64,6 +65,8 @@ function paint(): void {
 
 plugPractice({ head: title => head(title) });
 
+const toJourney = (): void => journey({ head: title => head(title), back: paint, view: n => { filter = noFilter(); filter.stage = n; only = null; paint(); } });
+
 function paintList(): void {
   const all = words(), list = el('ul', '', { className: 'words' }), count = el('p', '', { className: 'count' });
   count.setAttribute('role', 'status');
@@ -89,7 +92,7 @@ function paintList(): void {
   search.setAttribute('aria-label', T(V('Tìm từ', 'Search words')));
   search.oninput = () => { filter.query = search.value; fill(); };
   const chips = el('div', '', { className: 'chips' });
-  for (const [key, label] of [['starred', V('★ Đã đánh sao', '★ Starred')], ['difficult', V('Hay sai', 'Difficult')], ['due', V('Đến hạn ôn', 'Due')]] as const) {
+  for (const [key, label] of [['starred', V('★ Đã đánh sao', '★ Starred')], ['difficult', V('Hay sai', 'Difficult')], ['due', V('Đến hạn ôn', 'Due')], ['recent', V('Mới gặp', 'Recent')]] as const) {
     const b = own(esc(T(label)), () => { filter[key] = !filter[key]; b.setAttribute('aria-pressed', String(filter[key])); fill(); });
     b.setAttribute('aria-pressed', String(filter[key]));
     chips.append(b);
@@ -101,9 +104,14 @@ function paintList(): void {
   select.onchange = () => { filter.stage = select.value === '' ? null : Number(select.value); note.hidden = filter.stage === null; fill(); };
   const note = el('p', esc(T(V('Các từ trong chặng này mà bạn đã gặp.', 'Words in this stage that you have met.'))), { className: 'note', hidden: filter.stage === null });
   const tools = el('div', '', { className: 'tools', hidden: !all.length });
-  tools.append(search, select, chips);
+  const levels = el('select');
+  levels.setAttribute('aria-label', 'HSK');
+  levels.append(el('option', esc(T(V('Mọi cấp HSK', 'All HSK levels'))), { value: '' }), ...[...new Set(all.map(w => w.hsk_level))].sort((a, b) => a - b).map(n => el('option', `HSK ${n}`, { value: String(n), selected: filter.hsk === n })));
+  levels.onchange = () => { filter.hsk = levels.value === '' ? null : Number(levels.value); fill(); };
+  tools.append(search, select, levels, chips);
   const rows: HTMLElement[] = [head(T(only ? V('Chữ của bài này', 'This lesson’s words') : V('Sổ từ của tôi', 'My Words'))), tools, note, count, practise, list];
   if (!only && all.length) rows.splice(1, 0, own(`${esc(T(V('Ôn tập', 'Review')))} (${queues(save, all.map(w => w.id), today()).due.length} ${esc(T(V('đến hạn', 'due')))})`, () => review(all.map(w => w.id), paint), 'toReview'));
+  if (!only && all.length) rows.splice(1, 0, own(esc(T(V('Hành trình', 'Journey'))), toJourney, 'toJourney'));
   if (only) rows.splice(1, 0, own(esc(T(V('Xem cả sổ', 'See the whole book'))), () => { only = null; paint(); }, 'all'));
   dialog.replaceChildren(...rows);
   fill();
@@ -163,8 +171,10 @@ entries.append(myWords, toReview);
 document.getElementById('bStart')!.after(entries);
 
 document.getElementById('sheet')!.addEventListener('click', e => {
-  const b = (e.target as HTMLElement).closest<HTMLElement>('[data-book]');
-  if (b) openBook(b.dataset.book!.split(' '));
+  const b = (e.target as HTMLElement).closest<HTMLElement>('[data-book], [data-practise]');
+  if (!b) return;
+  openBook(b.dataset.book?.split(' '));
+  if (b.dataset.practise && !answerAtStake()) setUp(b.dataset.practise.split(' '), paint);
 });
 
 // The first word met: say once where it went.

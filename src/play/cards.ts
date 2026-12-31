@@ -4,7 +4,7 @@ import { book, hanVietOf } from '../content/content';
 import type { Both } from '../game/types';
 import { learned } from '../game/progress';
 import { spelled } from '../game/words';
-import { RULES, T, V, save } from './play';
+import { RULES, T, V, save, slipped } from './play';
 import { drawn, svg } from './panel';
 
 /** real: where the character comes from. Anything else is a memory trick, and says so. draw: SVG lines in a 100 by 100 box. */
@@ -807,7 +807,8 @@ export function wonCard(words: readonly string[], o: { clean: number; asked: num
     return `<div class="card"><b${!many && spelled(w).length > 2 ? ' style="font-size:34px;white-space:nowrap"' : ''}>${drawn(spelled(w))}</b><span class="p">${e.pinyin}</span><span class="m">${words.length > 18 ? T(SHORT[w] ?? V('', '')) || few(T(e.meaning)).split(';')[0] : few(T(e.meaning))}</span>${save.lang === 'vi' && hv ? `<span class="v">Hán Việt: ${hv}</span>` : ''}<span class="dots">${dots}</span>${learned(r, RULES) ? `<span class="v">${T(V('Đã thuộc', 'Learned'))}</span>` : ''}</div>`;
   };
   const again = T(V('Xem lại các chữ này', 'Review these words'));
-  return `<button class="again" data-own data-book="${words.map(w => book.get(w).id).join(' ')}" aria-label="${again}" title="${again}">${BOOK_ICON}</button><h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${many ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
+  const missed = words.filter(w => slipped.has(w) || (save.words[book.get(w).id]?.misses ?? 0) > 0).map(w => book.get(w).id);
+  return `<button class="again" data-own data-book="${words.map(w => book.get(w).id).join(' ')}" aria-label="${again}" title="${again}">${BOOK_ICON}</button><h2>${T(V('Những chữ vừa giành lại', 'Words you won back'))}</h2><div class="grid${many ? ' many' : ''}">${words.map(one).join('')}</div><p>${o.asked ? `${T(V('Đúng ngay lần đầu', 'Right first time'))}: ${o.clean}/${o.asked}. ` : ''}${missed.length ? `<button class="redo" data-own data-practise="${missed.join(' ')}">${T(V('Ôn chữ chưa nhớ', 'Practice missed words'))} (${missed.length})</button></p>` : ''}${missed.length ? '<p hidden>' : ''}${T(V(`Qua đủ ${tune.learn_kinds} kiểu thử thách khác nhau, trong đó có viết từ trí nhớ, là thuộc một chữ.`, `A word is learned after ${tune.learn_kinds} different kinds of test, one of them from memory.`))}</p>`;
 }
 
 /** New words, each with the picture that turns into its (first) character. by: another character to show for a word. */

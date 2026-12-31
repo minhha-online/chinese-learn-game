@@ -216,11 +216,14 @@ export function solved(reveal?: string): void {
 /** The words a slip is about (src/game/order.ts), but for those that are lost already. */
 const blame = (words?: string[]): string[] => blamed(step().words ?? [], words).filter(w => !q.spoiled.includes(w));
 
+/** Words slipped on since the page was opened, so the card after a lesson can offer them again. */
+export const slipped = new Set<string>();
+
 /** A miss. The first one on a word is the one that counts; the player tries again, or sees the answer when there is one try. */
 export function missed(msg: Both, id?: string, words?: string[]): void {
   if (q.done) return;
   const s = step();
-  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); if (!s.guess) for (const w of lost) if (!s.spare?.includes(w)) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
+  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); for (const w of lost) slipped.add(w); if (!s.guess) for (const w of lost) if (!s.spare?.includes(w)) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
   q.miss++; q.slips++; q.msg = msg; q.hurt = 1; me.goal = null;
   if (id) q.gone.push(id);
   sfx.bad();
@@ -233,7 +236,7 @@ export function missed(msg: Both, id?: string, words?: string[]): void {
 }
 
 /** The player asked for help: the answer still counts, but not as a first try. slip: it shows that the word was not known. */
-export function helped(words?: string[], slip = false): void { if (!q.miss) q.miss = 1; if (slip) q.slips++; q.spoiled.push(...blame(words)); }
+export function helped(words?: string[], slip = false): void { if (!q.miss) q.miss = 1; if (slip) { q.slips++; for (const w of blame(words)) slipped.add(w); } q.spoiled.push(...blame(words)); }
 
 /** One round of a longer test is right, and the next begins. */
 export function nextRound(msg: Both): void { q.spoke = false; q.t = -.9; q.gone = []; q.msg = msg; sfx.good(); burst(me.x, 1.6, me.z, 20, [0x35d0a0, 0xfff1cf]); paint(); }

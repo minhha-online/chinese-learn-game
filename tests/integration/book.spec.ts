@@ -80,7 +80,7 @@ test('an empty book says so, from the title screen, in English too', async ({ pa
 test('a stage lists only the words met in it, and nothing from stages not reached', async ({ page }) => {
   const { save } = OLD['in the middle of Stage 31'], p = await open(page, { ...save, lang: 'vi', day: DAY, at: { ...save.at, picnic: 'l3s31b_intro' } });
   await page.keyboard.press('KeyJ');
-  const select = page.locator('#book select'), values = await select.locator('option').evaluateAll(o => o.map(x => Number((x as HTMLOptionElement).value)));
+  const select = page.locator('#book select[aria-label="Chặng"]'), values = await select.locator('option').evaluateAll(o => o.map(x => Number((x as HTMLOptionElement).value)));
   expect(Math.max(...values)).toBeLessThanOrEqual(31);
   await select.selectOption('31');
   const n = await rows(page).count(), ids = await page.locator('#book [data-id]').evaluateAll(b => b.map(x => (x as HTMLElement).dataset.id!));
@@ -161,7 +161,7 @@ test('Review on the title screen practices an old stage without replaying it, wi
   await page.getByRole('button', { name: 'Ôn tập', exact: true }).click();
   await expect(book(page)).toContainText('Hôm nay không còn từ đến hạn.');
   await page.getByRole('button', { name: 'Xem sổ từ' }).click();
-  await page.locator('#book select').selectOption({ index: 1 });
+  await page.locator('#book select[aria-label="Chặng"]').selectOption({ index: 1 });
   await page.getByRole('button', { name: 'Ôn thẻ các từ này' }).click();
   await page.getByRole('button', { name: 'Nhanh 5 thẻ' }).click();
   await expect(book(page)).toContainText('1/5');
@@ -192,5 +192,43 @@ test('Review counts what is due, practices it, and counts it off, without touchi
   await page.locator('#bReview').click();
   await expect(page.locator('#book [data-queue="due"]')).toBeDisabled();
   await expect(page.locator('#book [data-queue="all"]')).toBeEnabled();
+  expect(p.errors).toEqual([]);
+});
+
+// The journal and the lesson's summary (P1.2).
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 390, height: 780 }]] as const) {
+  test(`the journal names the stage, what to do now and only the stages behind, and opens their words (${name})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const { save } = OLD['in the middle of Stage 31'], p = await open(page, { ...save, lang: 'vi', day: DAY, at: { ...save.at, picnic: 'l3s31b_intro' } });
+    await page.keyboard.press('KeyJ');
+    await page.getByRole('button', { name: 'Hành trình' }).click();
+    await expect(page.locator('#book .now')).toContainText('Chặng 31');
+    expect((await page.locator('#book .now .objective').innerText()).length).toBeGreaterThan(5);
+    const stages = await page.locator('#book [data-stage]').evaluateAll(l => l.map(x => Number((x as HTMLElement).dataset.stage)));
+    expect(Math.max(...stages)).toBe(31);
+    await p.shot(`journey-${name}`);
+    await page.locator('#book [data-stage="31"] .view').click();
+    await expect(rows(page).first()).toBeVisible();
+    await page.getByRole('button', { name: 'Hành trình' }).click();
+    await page.locator('#book [data-stage="31"] .cards').click();
+    await expect(book(page)).toContainText('Ôn tất cả');
+    expect(p.errors).toEqual([]);
+  });
+}
+
+test('a lesson with mistakes still goes on, and its card offers the missed words', async ({ page }) => {
+  const { save } = OLD['in the middle of Stage 31'], words = Object.fromEntries(Object.entries(save.words).map(([id, r]) => [id, { ...(r as object) }]));
+  const p = await open(page, { ...save, words, lang: 'vi', day: DAY });
+  // The first test of the chapter is failed once before it is passed.
+  for (let i = 0; i < 40 && !(await p.state()).targets.some(t => !t.right); i++) await p.answer();
+  const s = await p.state(); await p.walkTo(s.targets.findIndex(t => !t.right));
+  await p.until('l3s31b_end', 90);
+  await p.wait(200);
+  await p.shot('lesson-missed');
+  await page.getByRole('button', { name: /^Ôn chữ chưa nhớ/ }).click();
+  await expect(book(page)).toContainText('Ôn tất cả');
+  await page.keyboard.press('Escape');
+  await page.getByRole('button', { name: 'Tiếp tục' }).click();
+  expect((await p.state()).quest).toBe('l3s31c_intro');
   expect(p.errors).toEqual([]);
 });
