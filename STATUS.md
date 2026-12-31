@@ -37,11 +37,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 67, The weight of a shadow | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-bw45wx` ([plan](design/stage-67-plan.md)), which starts from the Stage 66 branch: three chapters, 20 new words, voices. Its 169 browser tests (5 failed at first, all wrong expectations in the test file; those 5 passed after the fix, the other 164 were not run again), the story test, the 190 unit tests and the build pass there. Waiting its turn: connects after Stage 66, whose `rv_s66c_end` must lead on to `rv_s67a_intro`; add its three chapters to the story test then. `tools/voice/make_voice.py` now reads 量 alone as liáng. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 68, The press that works overtime | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-qwyqkf` ([plan](design/stage-68-plan.md)), which starts from the Stage 67 branch: three chapters, 20 new words, voices. Its 169 browser tests (1 failed at first: the fourth board of `rv_s68c_stop` could not be reached; after the fix the tests of the third chapter passed again, those of the first two were not run again), the story test, the 191 unit tests and the build pass there. Waiting its turn: connects after Stage 67, whose `rv_s67c_end` must lead on to `rv_s68a_intro`; add its three chapters to the story test then. New: the place `factory` (the print room of Stage 51 by night), the character `printer`, and `tools/voice/make_voice.py` reads 一行 as háng. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 69, Read that line again | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-7x044m` ([plan](design/stage-69-plan.md)), which starts from the Stage 68 branch: three chapters, 20 new words, voices. Its browser tests and the story test (243 together), the 192 unit tests and the build pass there. Waiting its turn: connects after Stage 68, whose `rv_s68c_end` must lead on to `rv_s69a_intro`; add its three chapters to the story test then. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
-| Stage 70, The witness in the mirror | doing | Claude, 2026-12-31 | On branch `claude/project-thread-ay78jw` ([plan](design/stage-70-plan.md)). Being built there; connects after Stage 69 |
+| Stage 70, The witness in the mirror | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-ay78jw` ([plan](design/stage-70-plan.md)), which includes the Stage 68 and 69 branches: three chapters, 20 new words, voices. The build and the 193 unit tests pass there, and so do the browser tests of Stages 69 and 70 and the story test (417 together). Waiting its turn: connects after Stage 69, whose `rv_s69c_end` must lead on to `rv_s70a_intro`; add its three chapters to the story test then. Stage 71 is entered from `rv_s70c_end`. New: `src/world/uniform.ts`, and `tools/voice/make_voice.py` says 小伙子 alone with a full huǒ. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 71, A family of postmarks | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-7njfms` ([plan](design/stage-71-plan.md)), which starts from the Stage 68 branch: three chapters, 20 new words, voices. The build and the 192 unit tests pass there; of its 169 browser tests 159 passed at first (one step of chapter B did not list the word 俩, and the fourth card of `rv_s71b_swap` and `rv_s71c_tail` could not be reached), and after the fixes the failed ones and the tests of the third chapter passed; the story test passes. Waiting its turn: connects after Stage 70, whose `rv_s70c_end` must lead on to `rv_s71a_intro`; add its three chapters to the story test then. New: the figure `nainai` (Xiaoman's grandmother), `src/world/family.ts`, and `tools/voice/make_voice.py` says the full second syllable of 父亲, 母亲, 父子, 母子 and 兄弟. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 72, A toast with an empty glass | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fjj2qz` ([plan](design/stage-72-plan.md)). Being built there; connects after Stage 71 |
-| Stage 73, A bell in a dream | doing | Claude, 2026-12-31 | On branch `claude/project-thread-033bkc` ([plan](design/stage-73-plan.md)). Being built there; connects after Stage 72 |
+| Stage 72, A toast with an empty glass | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-fjj2qz` ([plan](design/stage-72-plan.md)), with the Stage 71 branch merged in: three chapters, 20 new words, voices. The build, the 193 unit tests, its 180 browser tests, Stage 71's 169 and the story test pass there. Waiting its turn: connects after Stage 71, whose `rv_s71c_end` must lead on to `rv_s72a_intro`; add its three chapters to the story test then. New: the figures `postman` and `postlady`, `src/world/toast.ts`, and `tools/voice/make_voice.py` says 我的计划 with a full 划 and 信上 with a light 上. It has not been tried with the Stage 69 and 70 branches. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
+| Stage 73, A bell in a dream | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-033bkc` ([plan](design/stage-73-plan.md)), which starts from the Stage 72 branch with Stage 71 merged in: three chapters, 20 new words, voices. The build, the 194 unit tests and its 166 browser tests pass there; the story test waits until it is linked. Waiting its turn: connects after Stage 72, whose `rv_s72c_end` must lead on to `rv_s73a_intro`; add its three chapters to the story test then. Its own end, `rv_s73c_end`, is where Stage 74 (`rv_s74a_intro`) follows. It uses the figure `nainai` for the grandmother. New: `src/world/bell.ts`, and `tools/voice/make_voice.py` says 干毛巾 with gān and 早晨 with a light end. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 74, The child after the bell | doing | Claude, 2026-12-31 | On branch `claude/project-thread-sbvqjn` ([plan](design/stage-74-plan.md)). Being built there; connects after Stage 73 |
+| Stage 75, Two ways to say home | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vr3iyp` ([plan](design/stage-75-plan.md)). Being built there; connects after Stage 74 |
+| Stage 76, The exam nobody failed | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fm6t8f` ([plan](design/stage-76-plan.md)). Being built there; connects after Stage 75 |
 
 ## Stages
 
@@ -121,8 +123,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 72, A toast with an empty glass | doing | - | See "Going on now" |
 | 73, A bell in a dream | doing | - | See "Going on now" |
 | 74, The child after the bell | doing | - | See "Going on now" |
-| 75, Two ways to say home | todo | - | [Plan](design/stage-75-plan.md) ready. Connect after Stage 74 |
-| 76, The exam nobody failed | todo | - | [Plan](design/stage-76-plan.md) ready. Connect after Stage 75 |
+| 75, Two ways to say home | doing | - | See "Going on now" |
+| 76, The exam nobody failed | doing | - | See "Going on now" |
 | 77, An interview with a machine | todo | - | [Plan](design/stage-77-plan.md) ready. Connect after Stage 76 |
 | 78, The form with no second line | todo | - | [Plan](design/stage-78-plan.md) ready. Connect after Stage 77 |
 | 79, A story with two authors | todo | - | [Plan](design/stage-79-plan.md) ready. Connect after Stage 78 |
@@ -157,9 +159,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 |---|---|---|---|
 | [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
-| [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Same things not checked as P0.1 |
-| [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Same things not checked as P0.1 |
-| [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | doing | Exercises and the old-tree route pushed to `main`, waiting for **Test game** there. The route is not playtested by a person. Cosmetic rewards wait for that |
+| [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`2d796ed`). Not checked: by a person, on a real phone, Vietnamese wording |
+| [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`2d796ed`). Not checked: by a person, on a real phone, Vietnamese wording |
+| [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`2d796ed`). Not checked: by a person, on a real phone, Vietnamese wording and the walk to the old tree. Cosmetic rewards wait until a person has used the review |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
@@ -167,7 +169,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | free | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1 (`tests/integration/meadow_life.spec.ts`) and 3.2 (`src/story/resume.ts`; a renamed step goes in its `RETIRED`). **Test game** with both failed only on the `house.spec.ts` f_hunt check, which is [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4) and not from the migration. No stage has moved. Next, once **Test game** passes again: 3.3, move the meadow lifecycle into `play/meadow/` in separate changes |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1 (`tests/integration/meadow_life.spec.ts`) and 3.2 (`src/story/resume.ts`; a renamed step goes in its `RETIRED`). **Test game** with both failed only on the `house.spec.ts` f_hunt check, which is [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4) and not from the migration. No stage has moved. Issue 4 is fixed. Now on 3.3: moving the meadow lifecycle into `play/meadow/` in separate changes |
 
 ## Waiting for the person
 
@@ -180,13 +182,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 73 is built and tested on its branch and waits its turn after Stage 72.
+- 2026-12-31, Claude: claimed Stage 76.
+- 2026-12-31, Claude: Stage 70 is built and tested on its branch and waits its turn after Stage 69.
+- 2026-12-31, Claude: claimed Stage 75.
+- 2026-12-31, Claude: Stage 72 is built and tested on its branch and waits its turn after Stage 71.
 - 2026-12-31, Claude, scheduled: Stage 41 is on `main` after Stage 40; every test passed there.
 - 2026-12-31, Claude: claimed Stage 74.
 - 2026-12-31, Claude: Stage 69 is built and tested on its branch and waits its turn after Stage 68.
 - 2026-12-31, Claude: claimed Stage 73.
 - 2026-12-31, Claude: Stage 71 is built and tested on its branch and waits its turn after Stage 70.
-- 2026-12-31, Claude: claimed Stage 72.
-- 2026-12-31, Claude: Stage 68 is built and tested on its branch and waits its turn after Stage 67.
-- 2026-12-31, Claude: claimed Stage 71.
-- 2026-12-31, Claude: claimed Stage 70.
-- 2026-12-31, Claude: claimed Stage 69.
