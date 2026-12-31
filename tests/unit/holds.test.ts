@@ -4,7 +4,7 @@ import { holds } from '../../src/game/holds';
 import type { Word } from '../../src/game/words';
 
 /** Each word once: some, such as 只, are in two lists with two readings. */
-const vocab = [...new Set(readdirSync('assets/data/chinese').filter(f => /^words_hsk[1234]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi))];
+const vocab = [...new Set(readdirSync('assets/data/chinese').filter(f => /^words_hsk[12345]_/.test(f)).flatMap(f => JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as Word[]).map(w => w.hanzi))];
 
 describe('words that could both be true', () => {
   it('never stand against each other, whichever is asked for', () => {
