@@ -142,6 +142,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['收拾', '整理'], ['平常', '日常'], ['早晨', '早上'], ['梦', '做梦'], ['厕所', '洗手间']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['毛巾', '纸巾'], ['卫生', '散步'], ['醒', '困'], ['着:hsk4_0920', '着'], ['晚安', '早晨']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the two ways of saying home (Stage 75)', () => {
+    for (const [a, b] of [['仅', '仅仅'], ['例如', '比如'], ['答', '回答'], ['解释', '说明'], ['理解', '懂']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['口语', '文字'], ['听力', '语法'], ['答案', '例子'], ['区别', '说法'], ['交流', '流利'], ['理解', '区别']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the old classroom (Stage 74)', () => {
     for (const [a, b] of [['教师', '老师'], ['课堂', '教室'], ['功课', '作业'], ['入学', '上学'], ['基础', '基本']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['寒假', '暑假'], ['预习', '自习'], ['自习', '自学'], ['课程', '课堂'], ['学费', '学院'], ['点名', '入学']]) expect(holds(a, b), a + b).toBe(false);
