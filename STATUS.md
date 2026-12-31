@@ -148,11 +148,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Owner | Status | What is left |
 |---|---|---|---|
-| [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | - | todo | Add a searchable collection, favorites, audio and words by stage. Preserve older saves |
-| [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | - | todo | Practice from a lesson or My Words even when nothing is due. Resume the same scene |
-| [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | - | todo | Show due and difficult words. Keep self-ratings separate from graded recall |
-| [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | - | todo | Show stage, objective, lesson results and which words need practice |
-| [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | - | todo | Add Chinese recall exercises and trial a larger route with a story objective |
+| [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | doing | Being built now: searchable collection, favorites, audio, words by stage. Older saves stay valid |
+| [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | doing | Next, after P0.1, by the same owner |
+| [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | doing | Queued after P0.2, same owner |
+| [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | Claude, roadmap thread, 2026-12-31 | doing | Queued after P1.1, same owner |
+| [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | doing | Queued after P1.2, same owner |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude | todo | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
