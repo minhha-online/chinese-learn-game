@@ -162,6 +162,86 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 101, The echo in the wire | doing | - | See "Going on now" |
 | 102, Lanterns on the night shift | doing | - | See "Going on now" |
 | 103, A letter addressed to you | doing | - | See "Going on now" |
+| 104, A boat in a boot | todo | - | [Plan](design/stage-104-plan.md) ready. Connect after Stage 103 |
+| 105, The silent oar | todo | - | [Plan](design/stage-105-plan.md) ready. Connect after Stage 104 |
+| 106, The return half | todo | - | [Plan](design/stage-106-plan.md) ready. Connect after Stage 105 |
+| 107, A crash in the margin | todo | - | [Plan](design/stage-107-plan.md) ready. Connect after Stage 106 |
+| 108, The day that took off twice | todo | - | [Plan](design/stage-108-plan.md) ready. Connect after Stage 107 |
+| 109, Addresses along a crease | todo | - | [Plan](design/stage-109-plan.md) ready. Connect after Stage 108 |
+| 110, Three forecasts and a monkey | todo | - | [Plan](design/stage-110-plan.md) ready. Connect after Stage 109 |
+| 111, A garden in the spine | todo | - | [Plan](design/stage-111-plan.md) ready. Connect after Stage 110 |
+| 112, The keeper who looked away | todo | - | [Plan](design/stage-112-plan.md) ready. Connect after Stage 111 |
+| 113, The night entrance | todo | - | [Plan](design/stage-113-plan.md) ready. Connect after Stage 112 |
+| 114, Who signed for me? | todo | - | [Plan](design/stage-114-plan.md) ready. Connect after Stage 113 |
+| 115, The room between pages | todo | - | [Plan](design/stage-115-plan.md) ready. Connect after Stage 114 |
+| 116, The shop that sells yesterday | todo | - | [Plan](design/stage-116-plan.md) ready. Connect after Stage 115 |
+| 117, A recipe for two kitchens | todo | - | [Plan](design/stage-117-plan.md) ready. Connect after Stage 116 |
+| 118, Four flavours of home | todo | - | [Plan](design/stage-118-plan.md) ready. Connect after Stage 117 |
+| 119, The anniversary that came early | todo | - | [Plan](design/stage-119-plan.md) ready. Connect after Stage 118 |
+| 120, Four names for two people | todo | - | [Plan](design/stage-120-plan.md) ready. Connect after Stage 119 |
+| 121, The loose knot | todo | - | [Plan](design/stage-121-plan.md) ready. Connect after Stage 120 |
+| 122, Costumes without owners | todo | - | [Plan](design/stage-122-plan.md) ready. Connect after Stage 121 |
+| 123, A house that fits a frame | todo | - | [Plan](design/stage-123-plan.md) ready. Connect after Stage 122 |
+| 124, An exhibition of absences | todo | - | [Plan](design/stage-124-plan.md) ready. Connect after Stage 123 |
+| 125, The painter's blind corner | todo | - | [Plan](design/stage-125-plan.md) ready. Connect after Stage 124 |
+| 126, The second after the shutter | todo | - | [Plan](design/stage-126-plan.md) ready. Connect after Stage 125 |
+| 127, A line too many | todo | - | [Plan](design/stage-127-plan.md) ready. Connect after Stage 126 |
+| 128, Rain like applause | todo | - | [Plan](design/stage-128-plan.md) ready. Connect after Stage 127 |
+| 129, The dragon's day off | todo | - | [Plan](design/stage-129-plan.md) ready. Connect after Stage 128 |
+| 130, Two curtain calls | todo | - | [Plan](design/stage-130-plan.md) ready. Connect after Stage 129 |
+| 131, The live replay | todo | - | [Plan](design/stage-131-plan.md) ready. Connect after Stage 130 |
+| 132, The winner who stopped | todo | - | [Plan](design/stage-132-plan.md) ready. Connect after Stage 131 |
+| 133, The exam with two keys | todo | - | [Plan](design/stage-133-plan.md) ready. Connect after Stage 132 |
+| 134, The voice in the type | todo | - | [Plan](design/stage-134-plan.md) ready. Connect after Stage 133 |
+| 135, A shelf for the same name | todo | - | [Plan](design/stage-135-plan.md) ready. Connect after Stage 134 |
+| 136, According to whom? | todo | - | [Plan](design/stage-136-plan.md) ready. Connect after Stage 135 |
+| 137, The missing measurement | todo | - | [Plan](design/stage-137-plan.md) ready. Connect after Stage 136 |
+| 138, How heavy is a sentence? | todo | - | [Plan](design/stage-138-plan.md) ready. Connect after Stage 137 |
+| 139, The reader with brass eyes | todo | - | [Plan](design/stage-139-plan.md) ready. Connect after Stage 138 |
+| 140, The shelf behind the screen | todo | - | [Plan](design/stage-140-plan.md) ready. Connect after Stage 139 |
+| 141, A search for nothing | todo | - | [Plan](design/stage-141-plan.md) ready. Connect after Stage 140 |
+| 142, Page two of the news | todo | - | [Plan](design/stage-142-plan.md) ready. Connect after Stage 141 |
+| 143, Most of which readers? | todo | - | [Plan](design/stage-143-plan.md) ready. Connect after Stage 142 |
+| 144, One more press run | todo | - | [Plan](design/stage-144-plan.md) ready. Connect after Stage 143 |
+| 145, A chair with a new address | todo | - | [Plan](design/stage-145-plan.md) ready. Connect after Stage 144 |
+| 146, The book nobody bought | todo | - | [Plan](design/stage-146-plan.md) ready. Connect after Stage 145 |
+| 147, The cost of one empty line | todo | - | [Plan](design/stage-147-plan.md) ready. Connect after Stage 146 |
+| 148, The parcel that chased the train | todo | - | [Plan](design/stage-148-plan.md) ready. Connect after Stage 147 |
+| 149, Please stay on the line | todo | - | [Plan](design/stage-149-plan.md) ready. Connect after Stage 148 |
+| 150, A signature on tracing paper | todo | - | [Plan](design/stage-150-plan.md) ready. Connect after Stage 149 |
+| 151, The alley above the alley | todo | - | [Plan](design/stage-151-plan.md) ready. Connect after Stage 150 |
+| 152, The rehearsal with no ending | todo | - | [Plan](design/stage-152-plan.md) ready. Connect after Stage 151 |
+| 153, The folded visitor pass | todo | - | [Plan](design/stage-153-plan.md) ready. Connect after Stage 152 |
+| 154, An editor's long night | todo | - | [Plan](design/stage-154-plan.md) ready. Connect after Stage 153 |
+| 155, A quiet page | todo | - | [Plan](design/stage-155-plan.md) ready. Connect after Stage 154 |
+| 156, The partner with sharp teeth | todo | - | [Plan](design/stage-156-plan.md) ready. Connect after Stage 155 |
+| 157, A lesson in stopping | todo | - | [Plan](design/stage-157-plan.md) ready. Connect after Stage 156 |
+| 158, Everyone in the chair | todo | - | [Plan](design/stage-158-plan.md) ready. Connect after Stage 157 |
+| 159, The city outside the border | todo | - | [Plan](design/stage-159-plan.md) ready. Connect after Stage 158 |
+| 160, When a rule becomes a habit | todo | - | [Plan](design/stage-160-plan.md) ready. Connect after Stage 159 |
+| 161, The two-column prototype | todo | - | [Plan](design/stage-161-plan.md) ready. Connect after Stage 160 |
+| 162, The fastest wrong answer | todo | - | [Plan](design/stage-162-plan.md) ready. Connect after Stage 161 |
+| 163, The pear with two labels | todo | - | [Plan](design/stage-163-plan.md) ready. Connect after Stage 162 |
+| 164, The receipt from before | todo | - | [Plan](design/stage-164-plan.md) ready. Connect after Stage 163 |
+| 165, Before anybody called me | todo | - | [Plan](design/stage-165-plan.md) ready. Connect after Stage 164 |
+| 166, The fan under the glass | todo | - | [Plan](design/stage-166-plan.md) ready. Connect after Stage 165 |
+| 167, Two currents in one hull | todo | - | [Plan](design/stage-167-plan.md) ready. Connect after Stage 166 |
+| 168, The page that would not burn | todo | - | [Plan](design/stage-168-plan.md) ready. Connect after Stage 167 |
+| 169, What if both happened? | todo | - | [Plan](design/stage-169-plan.md) ready. Connect after Stage 168 |
+| 170, The line between editions | todo | - | [Plan](design/stage-170-plan.md) ready. Connect after Stage 169 |
+| 171, The delegate who stepped down | todo | - | [Plan](design/stage-171-plan.md) ready. Connect after Stage 170 |
+| 172, The empty sleeve | todo | - | [Plan](design/stage-172-plan.md) ready. Connect after Stage 171 |
+| 173, A gap is not a cause | todo | - | [Plan](design/stage-173-plan.md) ready. Connect after Stage 172 |
+| 174, A portrait of a reader | todo | - | [Plan](design/stage-174-plan.md) ready. Connect after Stage 173 |
+| 175, A reading under the lanterns | todo | - | [Plan](design/stage-175-plan.md) ready. Connect after Stage 174 |
+| 176, A hundred stories on one leaf | todo | - | [Plan](design/stage-176-plan.md) ready. Connect after Stage 175 |
+| 177, Which end is the beginning? | todo | - | [Plan](design/stage-177-plan.md) ready. Connect after Stage 176 |
+| 178, One bell too soon | todo | - | [Plan](design/stage-178-plan.md) ready. Connect after Stage 177 |
+| 179, What the slip actually said | todo | - | [Plan](design/stage-179-plan.md) ready. Connect after Stage 178 |
+| 180, A vote for an empty square | todo | - | [Plan](design/stage-180-plan.md) ready. Connect after Stage 179 |
+| 181, The last binding lesson | todo | - | [Plan](design/stage-181-plan.md) ready. Connect after Stage 180 |
+| 182, Wait for the last footstep | todo | - | [Plan](design/stage-182-plan.md) ready. Connect after Stage 181 |
+| 183, The page we keep | todo | - | [Plan](design/stage-183-plan.md) ready. Connect after Stage 182 |
 
 ## Data and other work
 
@@ -194,7 +274,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Accounts on a hosted project: set-up, live checks, pilot preparation | Claude (session bpssdj), 2026-12-31 | doing | The hosted half of A3, A5 and L4, asked for by the person. Steps: [runbook](docs/accounts-runbook.md). Nothing is on for players yet |
 | Vietnamese of 着 zháo (`hsk4_0920`) | Claude (session bpssdj), 2026-12-31 | doing | Data claim, `assets/data/chinese/words_hsk4_19.json` only; wording given by the person |
 | Vietnamese review of the newest stages | Claude (session bpssdj), 2026-12-31 | doing | Reading only: a list for the person, nothing changed until they agree |
-| HSK 5 story, vocabulary and plans for Stages 104–183 | Codex, 2026-12-31 | doing | Design only. Preserve existing stage claims and cover all 1,591 entries |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
 | [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | - | todo | Independent. Claim only `mistakes` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
 | [U02 · Recall beyond handwriting](docs/upgrades/learning.md#u02) | - | todo | Independent. Claim only `recall` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
@@ -227,6 +306,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Codex planned [HSK 5](design/land-5-plan.md) for Stages 104–183. Verified [1,591 IDs](design/land-5-words.csv) and [320 earlier-level review placements](design/land-5-review.csv). Implementation is open for claims.
 - 2026-12-31, Claude (accounts thread): **Test game** was cancelled on `10599019` because one of 20 machines passed the 45-minute limit (no test had failed); the limit is now 90, and a new run is playing.
 - 2026-12-31, Claude (accounts thread): pushed accounts (off until set up), per-word learning records and “Today’s practice” in the village; waiting for **Test game**.
 - 2026-12-31, Claude, scheduled: Stages 54 to 58, the first of HSK 4, are on `main` after Stage 53; every test passed there.
@@ -236,4 +316,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 51 is on `main` after Stage 50; every test passed there.
 - 2026-12-31, Claude, scheduled: Stage 50 is on `main` after Stage 49; every test passed there.
 - 2026-12-31, Claude, scheduled: Stage 49 is on `main` after Stage 48; every test passed there.
-- 2026-12-31, Claude: built Stage 102 on branch `claude/project-thread-gj4txb`; it waits its turn.
