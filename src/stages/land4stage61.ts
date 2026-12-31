@@ -588,7 +588,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Cái máy không in địa chỉ nữa. Nó in ra thác nước chảy dưới một vòm đá!', 'The machine won’t print an address any more. It prints a waterfall beneath a stone arch!'),
   })), .52),
   rv_s61c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PARCEL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s62a_intro', watch: () => ROOM, card: () => wonCard(PARCEL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s61a_intro') }],
     enter: () => { show('vustamped', -2.8, -3.9, .95); courier(-.4, -2.7, { r: .2, mood: 'cheer' }); an(1.5, -2.5, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...PARCEL_C); sfx.win(); later(.6, () => say(lineOf('rv_s61_where'))); },
     say: V('Con dấu sửa xong rồi! Có một người dẫn đường nói biết thác nước này ở đâu. Hôm khác mình đi nhé!', 'The stamp is mended! And a guide claims to know that waterfall. Let’s go there another day!'),

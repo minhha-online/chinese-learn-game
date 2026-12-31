@@ -157,4 +157,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['寄', '发送'], ['修', '修理'], ['回复', '回答'], ['取', '拿'], ['盒子', '箱子']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['推', '拉'], ['寄', '取'], ['袋子', '盒子'], ['短信', '回信'], ['掉', '破'], ['弄', '修']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the waterfall on the stamp (Stage 62)', () => {
+    for (const [a, b] of [['旅行', '旅游'], ['美', '美丽'], ['风景', '景色'], ['著名', '有名'], ['假日', '节假日']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['导游', '游玩'], ['图', '拍'], ['印象', '难忘'], ['参观', '旅行'], ['美丽', '景点']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

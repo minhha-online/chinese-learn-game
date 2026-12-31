@@ -1256,6 +1256,35 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 49, The quiet bank.
   // Stage 51, The line under the picture.
   // Stage 53, One second after.
+  // Stage 62, The waterfall on a stamp (HSK 4).
+  导游: W('<path d="M24 92V8M24 10L66 22L24 36"/><circle cx="66" cy="54" r="10"/><path d="M52 92Q52 68 66 68Q80 68 80 92"/>', '导 dẫn đường + 游 đi chơi: người cầm cờ dẫn đoàn, HƯỚNG DẪN VIÊN.', '导 to lead + 游 to tour: the one with the flag, a TOUR GUIDE.'),
+  参观: W('<path d="M8 36L50 10L92 36M14 36V70M86 36V70M8 70H92M28 70V44M50 70V44M72 70V44M32 86Q50 76 68 86Q50 96 32 86Z"/>', '参 tham dự + 观 nhìn ngắm: vào xem tận nơi, THAM QUAN.', '参 to join + 观 to look: go in and see, to VISIT a place.'),
+  旅行: W('<path d="M14 40H62V84H14ZM28 40V28H48V40M70 62H94M82 50L94 62L82 74M22 92V84M54 92V84"/>', '旅 đoàn người đi xa + 行 bước đi: DU LỊCH.', '旅 travellers + 行 to walk: to TRAVEL, a trip.'),
+  度假: W('<path d="M50 22V78M14 36Q50 -2 86 36ZM10 80Q30 70 50 80Q70 90 90 80M62 74L84 58"/>', '度 trải qua + 假 ngày nghỉ: ĐI NGHỈ MÁT.', '度 to spend + 假 time off: to go ON HOLIDAY.'),
+  游玩: W('<circle cx="50" cy="24" r="12"/><path d="M50 38V62M50 62L34 86M50 62L68 82M24 40L50 48L78 34"/><circle cx="84" cy="22" r="8"/>', '游 rong chơi + 玩 chơi: đi đây đi đó cho vui, ĐI CHƠI.', '游 to roam + 玩 to play: to go out FOR FUN.'),
+  假日: W('<path d="M12 18H88V90H12ZM12 36H88M30 8V26M70 8V26"/><circle cx="50" cy="63" r="14"/>', '假 nghỉ + 日 ngày: NGÀY NGHỈ.', '假 rest + 日 day: a DAY OFF.'),
+  节假日: W('<path d="M12 18H88V90H12ZM12 36H88M30 8V26M70 8V26M50 46L55 58H68L58 66L62 80L50 72L38 80L42 66L32 58H45Z"/>', '节 ngày tết + 假日 ngày nghỉ: KỲ NGHỈ LỄ.', '节 a festival + 假日 days off: PUBLIC HOLIDAYS.'),
+  景点: W('<path d="M50 92Q22 58 22 38Q22 10 50 10Q78 10 78 38Q78 58 50 92Z"/><circle cx="50" cy="38" r="12"/>', '景 cảnh + 点 điểm: một chỗ đáng xem, ĐIỂM THAM QUAN.', '景 a view + 点 a point: one place worth seeing, a SIGHT.'),
+  景区: W('<path d="M8 14H92V86H8ZM20 70L36 46L48 62L62 36L82 70Z"/>', '景 cảnh + 区 khu vực: cả một vùng đẹp, KHU THẮNG CẢNH.', '景 a view + 区 an area: a whole zone of views, a SCENIC AREA.'),
+  风景: W('<path d="M6 82L34 40L52 66L68 46L94 82ZM10 18Q34 6 44 18Q52 28 40 28M14 30H36"/>', '风 gió + 景 cảnh: núi non mây gió, PHONG CẢNH.', '风 wind + 景 a view: the SCENERY.'),
+  景色: W('<path d="M8 78H92M24 78Q24 48 50 48Q76 48 76 78M50 38V22M22 50L12 42M78 50L88 42M20 90H80"/>', '景 cảnh + 色 màu: màu sắc của cảnh, CẢNH SẮC.', '景 a view + 色 colour: the colours of a VIEW.'),
+  美景: W('<path d="M10 14H90V86H10ZM22 72L42 46L56 62L66 52L80 72ZM66 24L70 32L79 33L72 39L74 48L66 43L58 48L60 39L53 33L62 32Z"/>', '美 đẹp + 景 cảnh: CẢNH ĐẸP.', '美 beautiful + 景 a view: a LOVELY VIEW.'),
+  美: P('<path d="M30 8L40 24M70 8L60 24M20 30H80M26 46H74M14 62H86M50 30V62M50 62L18 92M50 62L82 92"/>', '羊 con cừu + 大 to: cừu to béo là đẹp mắt, ĐẸP.', '羊 a sheep + 大 big: a fine big sheep is BEAUTIFUL.'),
+  美丽: W('<circle cx="50" cy="44" r="11"/><path d="M50 33Q50 8 36 14Q28 22 40 36M61 40Q84 30 84 46Q80 58 60 50M54 54Q68 78 54 80Q42 80 46 54M39 48Q16 62 16 44Q18 32 39 40M50 80V96"/>', '美 đẹp + 丽 rực rỡ: XINH ĐẸP, tươi đẹp.', '美 pretty + 丽 bright: LOVELY.'),
+  拍: P('<path d="M10 32H90V84H10ZM34 32L40 20H60L66 32"/><circle cx="50" cy="58" r="17"/>', '扌 tay + 白 trắng: tay bấm một cái loé sáng, CHỤP ảnh.', '扌 a hand + 白 white: a press and a flash, to TAKE a photo.'),
+  图: P('<path d="M10 10H90V90H10ZM24 66L40 40L56 58L66 46L78 66M32 26H48"/>', '囗 cái khung + 冬: vẽ gọn trong khung, HÌNH, sơ đồ.', '囗 a frame + 冬: drawn inside a frame, a PICTURE, a diagram.'),
+  图片: W('<path d="M24 8H92V68H24ZM8 26V88H76M34 56L48 36L60 50L68 42L82 56"/>', '图 hình + 片 tấm mỏng: từng tấm HÌNH ẢNH.', '图 a picture + 片 a thin piece: PICTURES, image files.'),
+  著名: W('<path d="M50 8L61 36L92 38L68 57L76 88L50 71L24 88L32 57L8 38L39 36Z"/>', '著 rõ rệt + 名 tên: cái tên ai cũng biết, NỔI TIẾNG.', '著 clear to see + 名 a name: a name everyone knows, FAMOUS.'),
+  印象: W('<path d="M34 34Q34 10 50 10Q66 10 66 34Q66 46 58 52V64H42V52Q34 46 34 34ZM24 64H76V80H24ZM16 92H84"/>', '印 in dấu + 象 hình ảnh: hình in vào đầu, ẤN TƯỢNG.', '印 to stamp + 象 an image: it is stamped on your mind, an IMPRESSION.'),
+  难忘: W('<path d="M50 86Q10 58 10 36Q10 16 30 16Q44 16 50 30Q56 16 70 16Q90 16 90 36Q90 58 50 86ZM36 48L46 58L66 38"/>', '难 khó + 忘 quên: KHÓ QUÊN.', '难 hard + 忘 to forget: UNFORGETTABLE.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1274,6 +1303,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 59: the side that is not shared: 亢 of 航, 夅 of 降, 豆 of 登, 佥 of 签, 州 of 洲, 呈 of 程, 咸 of 减, 𢀖 of 轻, 寺 of 待 */ 航: [6, 7, 8, 9], 降: [2, 3, 4, 5, 6, 7], 登: [5, 6, 7, 8, 9, 10, 11], 签: [6, 7, 8, 9, 10, 11, 12], 洲: [3, 4, 5, 6, 7, 8], 程: [5, 6, 7, 8, 9, 10, 11], 减: [2, 3, 4, 5, 6, 7, 8, 9, 10], 轻: [4, 5, 6, 7, 8], 待: [3, 4, 5, 6, 7, 8],
   /* Stage 60: the side that is not shared: 卑 of 牌, 囱 of 窗, 月 of 钥, the right of 满, 且 of 租, 林 of 麻, 页 of 烦 */ 牌: [4, 5, 6, 7, 8, 9, 10, 11], 窗: [5, 6, 7, 8, 9, 10, 11], 钥: [5, 6, 7, 8], 租: [5, 6, 7, 8, 9], 麻: [3, 4, 5, 6, 7, 8, 9, 10], 烦: [4, 5, 6, 7, 8, 9],
   /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+  /* Stage 62: the side that is not shared: 寸 of 导, 又 of 观, 廿又 of 度, 灬 of 点, 巴 of 色, 京 of 景, 白 of 拍, 者 of 著, 心 of 忘 */ 导: [3, 4, 5], 观: [0, 1], 度: [3, 4, 5, 6, 7, 8], 点: [5, 6, 7, 8], 色: [2, 3, 4, 5], 景: [4, 5, 6, 7, 8, 9, 10, 11], 拍: [3, 4, 5, 6, 7], 著: [3, 4, 5, 6, 7, 8, 9, 10], 忘: [3, 4, 5, 6],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
