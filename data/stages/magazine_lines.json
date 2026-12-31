@@ -1,0 +1,1272 @@
+{
+ "rv_s79_novel": {
+  "zh": "姐姐最近正在读一本中文小说。",
+  "py": "Jiějie zuìjìn zhèngzài dú yì běn Zhōngwén xiǎoshuō.",
+  "vi": "Gần đây chị gái đang đọc một cuốn tiểu thuyết tiếng Trung.",
+  "en": "My sister is reading a Chinese novel these days.",
+  "words": [
+   "小说",
+   "姐姐",
+   "最近",
+   "正在",
+   "读",
+   "一",
+   "本",
+   "中文"
+  ]
+ },
+ "rv_s79_novel_not": {
+  "zh": "你知道吗？姐姐最近正在读一本中文小说。",
+  "py": "Nǐ zhīdào ma? jiějie zuìjìn zhèngzài dú yì běn Zhōngwén xiǎoshuō.",
+  "vi": "Bạn biết không? gần đây chị gái đang đọc một cuốn tiểu thuyết tiếng Trung.",
+  "en": "Do you know? my sister is reading a Chinese novel these days.",
+  "words": [
+   "小说",
+   "你",
+   "知道",
+   "吗",
+   "姐姐",
+   "最近",
+   "正在",
+   "读",
+   "一",
+   "本",
+   "中文"
+  ]
+ },
+ "rv_s79_mag": {
+  "zh": "爸爸喜欢在周末看杂志。",
+  "py": "Bàba xǐhuan zài zhōumò kàn zázhì.",
+  "vi": "Bố thích đọc tạp chí vào cuối tuần.",
+  "en": "Dad likes to read magazines at the weekend.",
+  "words": [
+   "杂志",
+   "爸爸",
+   "喜欢",
+   "在",
+   "周末",
+   "看"
+  ]
+ },
+ "rv_s79_mag_not": {
+  "zh": "你知道吗？爸爸喜欢在周末看杂志。",
+  "py": "Nǐ zhīdào ma? bàba xǐhuan zài zhōumò kàn zázhì.",
+  "vi": "Bạn biết không? bố thích đọc tạp chí vào cuối tuần.",
+  "en": "Do you know? dad likes to read magazines at the weekend.",
+  "words": [
+   "杂志",
+   "你",
+   "知道",
+   "吗",
+   "爸爸",
+   "喜欢",
+   "在",
+   "周末",
+   "看"
+  ]
+ },
+ "rv_s79_article": {
+  "zh": "这篇文章写得非常有意思。",
+  "py": "Zhè piān wénzhāng xiě de fēicháng yǒu yìsi.",
+  "vi": "Bài báo này viết rất thú vị.",
+  "en": "This article is very interestingly written.",
+  "words": [
+   "文章",
+   "这",
+   "篇",
+   "写",
+   "得",
+   "非常",
+   "有意思"
+  ]
+ },
+ "rv_s79_article_not": {
+  "zh": "你知道吗？这篇文章写得非常有意思。",
+  "py": "Nǐ zhīdào ma? zhè piān wénzhāng xiě de fēicháng yǒu yìsi.",
+  "vi": "Bạn biết không? bài báo này viết rất thú vị.",
+  "en": "Do you know? this article is very interestingly written.",
+  "words": [
+   "文章",
+   "你",
+   "知道",
+   "吗",
+   "这",
+   "篇",
+   "写",
+   "得",
+   "非常",
+   "有意思"
+  ]
+ },
+ "rv_s79_essay": {
+  "zh": "这篇作文写得很有意思。",
+  "py": "Zhè piān zuòwén xiě de hěn yǒu yìsi.",
+  "vi": "Bài văn này viết rất hay.",
+  "en": "This school essay is very interesting.",
+  "words": [
+   "作文",
+   "这",
+   "篇",
+   "写",
+   "得",
+   "很",
+   "有意思"
+  ]
+ },
+ "rv_s79_essay_not": {
+  "zh": "你知道吗？这篇作文写得很有意思。",
+  "py": "Nǐ zhīdào ma? zhè piān zuòwén xiě de hěn yǒu yìsi.",
+  "vi": "Bạn biết không? bài văn này viết rất hay.",
+  "en": "Do you know? this school essay is very interesting.",
+  "words": [
+   "作文",
+   "你",
+   "知道",
+   "吗",
+   "这",
+   "篇",
+   "写",
+   "得",
+   "很",
+   "有意思"
+  ]
+ },
+ "rv_s79_piece": {
+  "zh": "她写了一篇关于旅行的文章。",
+  "py": "Tā xiě le yì piān guānyú lǚxíng de wénzhāng.",
+  "vi": "Cô ấy viết một bài báo về du lịch.",
+  "en": "She wrote a piece about travel.",
+  "words": [
+   "篇",
+   "她",
+   "写",
+   "了",
+   "一",
+   "关于",
+   "旅行",
+   "的",
+   "文章"
+  ]
+ },
+ "rv_s79_piece_not": {
+  "zh": "你知道吗？她写了一篇关于旅行的文章。",
+  "py": "Nǐ zhīdào ma? tā xiě le yì piān guānyú lǚxíng de wénzhāng.",
+  "vi": "Bạn biết không? cô ấy viết một bài báo về du lịch.",
+  "en": "Do you know? she wrote a piece about travel.",
+  "words": [
+   "篇",
+   "你",
+   "知道",
+   "吗",
+   "她",
+   "写",
+   "了",
+   "一",
+   "关于",
+   "旅行",
+   "的",
+   "文章"
+  ]
+ },
+ "rv_s79_reader": {
+  "zh": "这本书很受年轻读者的欢迎。",
+  "py": "Zhè běn shū hěn shòu niánqīng dúzhě de huānyíng.",
+  "vi": "Cuốn sách này rất được độc giả trẻ yêu thích.",
+  "en": "This book is very popular with young readers.",
+  "words": [
+   "读者",
+   "这",
+   "本",
+   "书",
+   "很",
+   "受",
+   "年轻",
+   "的",
+   "欢迎"
+  ]
+ },
+ "rv_s79_reader_not": {
+  "zh": "你知道吗？这本书很受年轻读者的欢迎。",
+  "py": "Nǐ zhīdào ma? zhè běn shū hěn shòu niánqīng dúzhě de huānyíng.",
+  "vi": "Bạn biết không? cuốn sách này rất được độc giả trẻ yêu thích.",
+  "en": "Do you know? this book is very popular with young readers.",
+  "words": [
+   "读者",
+   "你",
+   "知道",
+   "吗",
+   "这",
+   "本",
+   "书",
+   "很",
+   "受",
+   "年轻",
+   "的",
+   "欢迎"
+  ]
+ },
+ "rv_s79_writer": {
+  "zh": "她梦想长大后当一名作家。",
+  "py": "Tā mèngxiǎng zhǎngdà hòu dāng yì míng zuòjiā.",
+  "vi": "Cô ấy mơ lớn lên làm nhà văn.",
+  "en": "She dreams of being a writer when she grows up.",
+  "words": [
+   "作家",
+   "她",
+   "梦想",
+   "长",
+   "大",
+   "后",
+   "当",
+   "一",
+   "名"
+  ]
+ },
+ "rv_s79_writer_not": {
+  "zh": "你知道吗？她梦想长大后当一名作家。",
+  "py": "Nǐ zhīdào ma? tā mèngxiǎng zhǎngdà hòu dāng yì míng zuòjiā.",
+  "vi": "Bạn biết không? cô ấy mơ lớn lên làm nhà văn.",
+  "en": "Do you know? she dreams of being a writer when she grows up.",
+  "words": [
+   "作家",
+   "你",
+   "知道",
+   "吗",
+   "她",
+   "梦想",
+   "长",
+   "大",
+   "后",
+   "当",
+   "一",
+   "名"
+  ]
+ },
+ "rv_s79_author": {
+  "zh": "我想了解这篇文章的作者。",
+  "py": "Wǒ xiǎng liǎojiě zhè piān wénzhāng de zuòzhě.",
+  "vi": "Tôi muốn tìm hiểu tác giả của bài báo này.",
+  "en": "I would like to know about the author of this article.",
+  "words": [
+   "作者",
+   "我",
+   "想",
+   "了解",
+   "这",
+   "篇",
+   "文章",
+   "的"
+  ]
+ },
+ "rv_s79_author_not": {
+  "zh": "你知道吗？我想了解这篇文章的作者。",
+  "py": "Nǐ zhīdào ma? wǒ xiǎng liǎojiě zhè piān wénzhāng de zuòzhě.",
+  "vi": "Bạn biết không? tôi muốn tìm hiểu tác giả của bài báo này.",
+  "en": "Do you know? I would like to know about the author of this article.",
+  "words": [
+   "作者",
+   "你",
+   "知道",
+   "吗",
+   "我",
+   "想",
+   "了解",
+   "这",
+   "篇",
+   "文章",
+   "的"
+  ]
+ },
+ "rv_s79_work": {
+  "zh": "这个展览有很多优秀的艺术作品。",
+  "py": "Zhège zhǎnlǎn yǒu hěn duō yōuxiù de yìshù zuòpǐn.",
+  "vi": "Triển lãm này có nhiều tác phẩm nghệ thuật xuất sắc.",
+  "en": "This exhibition has many excellent works of art.",
+  "words": [
+   "作品",
+   "这个",
+   "有",
+   "很",
+   "多",
+   "优秀",
+   "的",
+   "艺术"
+  ]
+ },
+ "rv_s79_work_not": {
+  "zh": "你知道吗？这个展览有很多优秀的艺术作品。",
+  "py": "Nǐ zhīdào ma? zhège zhǎnlǎn yǒu hěn duō yōuxiù de yìshù zuòpǐn.",
+  "vi": "Bạn biết không? triển lãm này có nhiều tác phẩm nghệ thuật xuất sắc.",
+  "en": "Do you know? this exhibition has many excellent works of art.",
+  "words": [
+   "作品",
+   "你",
+   "知道",
+   "吗",
+   "这个",
+   "有",
+   "很",
+   "多",
+   "优秀",
+   "的",
+   "艺术"
+  ]
+ },
+ "rv_s79_zhe": {
+  "zh": "她是这本书的作者。",
+  "py": "Tā shì zhè běn shū de zuòzhě.",
+  "vi": "Cô ấy là tác giả của cuốn sách này.",
+  "en": "She is the author of this book.",
+  "words": [
+   "者",
+   "她",
+   "是",
+   "这",
+   "本",
+   "书",
+   "的",
+   "作者"
+  ]
+ },
+ "rv_s79_zhe_not": {
+  "zh": "你知道吗？她是这本书的作者。",
+  "py": "Nǐ zhīdào ma? tā shì zhè běn shū de zuòzhě.",
+  "vi": "Bạn biết không? cô ấy là tác giả của cuốn sách này.",
+  "en": "Do you know? she is the author of this book.",
+  "words": [
+   "者",
+   "你",
+   "知道",
+   "吗",
+   "她",
+   "是",
+   "这",
+   "本",
+   "书",
+   "的",
+   "作者"
+  ]
+ },
+ "rv_s79_yuedu": {
+  "zh": "他每天晚上都会阅读半小时。",
+  "py": "Tā měi tiān wǎnshang dōu huì yuèdú bàn xiǎoshí.",
+  "vi": "Tối nào anh ấy cũng đọc sách nửa tiếng.",
+  "en": "He reads for half an hour every evening.",
+  "words": [
+   "阅读",
+   "他",
+   "每",
+   "天",
+   "晚上",
+   "都",
+   "会",
+   "半",
+   "小时"
+  ]
+ },
+ "rv_s79_yuedu_not": {
+  "zh": "你知道吗？他每天晚上都会阅读半小时。",
+  "py": "Nǐ zhīdào ma? tā měi tiān wǎnshang dōu huì yuèdú bàn xiǎoshí.",
+  "vi": "Bạn biết không? tối nào anh ấy cũng đọc sách nửa tiếng.",
+  "en": "Do you know? he reads for half an hour every evening.",
+  "words": [
+   "阅读",
+   "你",
+   "知道",
+   "吗",
+   "他",
+   "每",
+   "天",
+   "晚上",
+   "都",
+   "会",
+   "半",
+   "小时"
+  ]
+ },
+ "rv_s79_content": {
+  "zh": "这本书的内容很有趣。",
+  "py": "Zhè běn shū de nèiróng hěn yǒuqù.",
+  "vi": "Nội dung cuốn sách này rất thú vị.",
+  "en": "The content of this book is very interesting.",
+  "words": [
+   "内容",
+   "这",
+   "本",
+   "书",
+   "的",
+   "很",
+   "有趣"
+  ]
+ },
+ "rv_s79_content_not": {
+  "zh": "你知道吗？这本书的内容很有趣。",
+  "py": "Nǐ zhīdào ma? zhè běn shū de nèiróng hěn yǒuqù.",
+  "vi": "Bạn biết không? nội dung cuốn sách này rất thú vị.",
+  "en": "Do you know? the content of this book is very interesting.",
+  "words": [
+   "内容",
+   "你",
+   "知道",
+   "吗",
+   "这",
+   "本",
+   "书",
+   "的",
+   "很",
+   "有趣"
+  ]
+ },
+ "rv_s79_focus": {
+  "zh": "复习时要抓住课程的重点。",
+  "py": "Fùxí shí yào zhuāzhù kèchéng de zhòngdiǎn.",
+  "vi": "Khi ôn tập phải nắm được trọng tâm của môn học.",
+  "en": "When you revise, get hold of the key points of the course.",
+  "words": [
+   "重点",
+   "复习",
+   "时",
+   "要",
+   "住",
+   "课程",
+   "的"
+  ]
+ },
+ "rv_s79_focus_not": {
+  "zh": "你知道吗？复习时要抓住课程的重点。",
+  "py": "Nǐ zhīdào ma? fùxí shí yào zhuāzhù kèchéng de zhòngdiǎn.",
+  "vi": "Bạn biết không? khi ôn tập phải nắm được trọng tâm của môn học.",
+  "en": "Do you know? when you revise, get hold of the key points of the course.",
+  "words": [
+   "重点",
+   "你",
+   "知道",
+   "吗",
+   "复习",
+   "时",
+   "要",
+   "住",
+   "课程",
+   "的"
+  ]
+ },
+ "rv_s79_gather": {
+  "zh": "年轻人要在工作中多积累经验。",
+  "py": "Niánqīng rén yào zài gōngzuò zhōng duō jīlěi jīngyàn.",
+  "vi": "Người trẻ cần tích lũy thêm kinh nghiệm trong công việc.",
+  "en": "Young people should build up experience at work.",
+  "words": [
+   "积累",
+   "年轻",
+   "人",
+   "要",
+   "在",
+   "工作",
+   "中",
+   "多",
+   "经验"
+  ]
+ },
+ "rv_s79_gather_not": {
+  "zh": "你知道吗？年轻人要在工作中多积累经验。",
+  "py": "Nǐ zhīdào ma? niánqīng rén yào zài gōngzuò zhōng duō jīlěi jīngyàn.",
+  "vi": "Bạn biết không? người trẻ cần tích lũy thêm kinh nghiệm trong công việc.",
+  "en": "Do you know? young people should build up experience at work.",
+  "words": [
+   "积累",
+   "你",
+   "知道",
+   "吗",
+   "年轻",
+   "人",
+   "要",
+   "在",
+   "工作",
+   "中",
+   "多",
+   "经验"
+  ]
+ },
+ "rv_s79_fu": {
+  "zh": "墙上挂着一幅中国画。",
+  "py": "Qiáng shang guà zhe yì fú Zhōngguó huà.",
+  "vi": "Trên tường treo một bức tranh Trung Quốc.",
+  "en": "A Chinese painting hangs on the wall.",
+  "words": [
+   "幅",
+   "上",
+   "挂",
+   "着",
+   "一",
+   "中国",
+   "画"
+  ]
+ },
+ "rv_s79_fu_not": {
+  "zh": "你知道吗？墙上挂着一幅中国画。",
+  "py": "Nǐ zhīdào ma? qiáng shang guà zhe yì fú Zhōngguó huà.",
+  "vi": "Bạn biết không? trên tường treo một bức tranh Trung Quốc.",
+  "en": "Do you know? a Chinese painting hangs on the wall.",
+  "words": [
+   "幅",
+   "你",
+   "知道",
+   "吗",
+   "上",
+   "挂",
+   "着",
+   "一",
+   "中国",
+   "画"
+  ]
+ },
+ "rv_s79_get": {
+  "zh": "我们可以在网上获取最新信息。",
+  "py": "Wǒmen kěyǐ zài wǎngshàng huòqǔ zuìxīn xìnxī.",
+  "vi": "Chúng ta có thể lấy thông tin mới nhất trên mạng.",
+  "en": "We can get the latest information online.",
+  "words": [
+   "获取",
+   "我们",
+   "可以",
+   "在",
+   "网上",
+   "最",
+   "新",
+   "信息"
+  ]
+ },
+ "rv_s79_get_not": {
+  "zh": "你知道吗？我们可以在网上获取最新信息。",
+  "py": "Nǐ zhīdào ma? wǒmen kěyǐ zài wǎngshàng huòqǔ zuìxīn xìnxī.",
+  "vi": "Bạn biết không? chúng ta có thể lấy thông tin mới nhất trên mạng.",
+  "en": "Do you know? we can get the latest information online.",
+  "words": [
+   "获取",
+   "你",
+   "知道",
+   "吗",
+   "我们",
+   "可以",
+   "在",
+   "网上",
+   "最",
+   "新",
+   "信息"
+  ]
+ },
+ "rv_s79_save": {
+  "zh": "我每个月都会存一点儿钱。",
+  "py": "Wǒ měi ge yuè dōu huì cún yìdiǎnr qián.",
+  "vi": "Tháng nào tôi cũng để dành một ít tiền.",
+  "en": "I put a little money by every month.",
+  "words": [
+   "存",
+   "我",
+   "每",
+   "个",
+   "月",
+   "都",
+   "会",
+   "一点儿",
+   "钱"
+  ]
+ },
+ "rv_s79_save_not": {
+  "zh": "你知道吗？我每个月都会存一点儿钱。",
+  "py": "Nǐ zhīdào ma? wǒ měi ge yuè dōu huì cún yìdiǎnr qián.",
+  "vi": "Bạn biết không? tháng nào tôi cũng để dành một ít tiền.",
+  "en": "Do you know? I put a little money by every month.",
+  "words": [
+   "存",
+   "你",
+   "知道",
+   "吗",
+   "我",
+   "每",
+   "个",
+   "月",
+   "都",
+   "会",
+   "一点儿",
+   "钱"
+  ]
+ },
+ "rv_s79_ji": {
+  "zh": "这家餐厅的菜既便宜又好吃。",
+  "py": "Zhè jiā cāntīng de cài jì piányi yòu hǎochī.",
+  "vi": "Món ăn của nhà hàng này vừa rẻ vừa ngon.",
+  "en": "The food in this restaurant is both cheap and tasty.",
+  "words": [
+   "既",
+   "这",
+   "家",
+   "餐厅",
+   "的",
+   "菜",
+   "便宜",
+   "又",
+   "好吃"
+  ]
+ },
+ "rv_s79_ji_not": {
+  "zh": "你知道吗？这家餐厅的菜既便宜又好吃。",
+  "py": "Nǐ zhīdào ma? zhè jiā cāntīng de cài jì piányi yòu hǎochī.",
+  "vi": "Bạn biết không? món ăn của nhà hàng này vừa rẻ vừa ngon.",
+  "en": "Do you know? the food in this restaurant is both cheap and tasty.",
+  "words": [
+   "既",
+   "你",
+   "知道",
+   "吗",
+   "这",
+   "家",
+   "餐厅",
+   "的",
+   "菜",
+   "便宜",
+   "又",
+   "好吃"
+  ]
+ },
+ "rv_s79_buguang": {
+  "zh": "不光是我，大家都很喜欢他。",
+  "py": "Bùguāng shì wǒ, dàjiā dōu hěn xǐhuan tā.",
+  "vi": "Không chỉ tôi, mọi người đều rất quý anh ấy.",
+  "en": "It is not only me: everybody likes him a lot.",
+  "words": [
+   "不光",
+   "是",
+   "我",
+   "大家",
+   "都",
+   "很",
+   "喜欢",
+   "他"
+  ]
+ },
+ "rv_s79_buguang_not": {
+  "zh": "你知道吗？不光是我，大家都很喜欢他。",
+  "py": "Nǐ zhīdào ma? bùguāng shì wǒ, dàjiā dōu hěn xǐhuan tā.",
+  "vi": "Bạn biết không? không chỉ tôi, mọi người đều rất quý anh ấy.",
+  "en": "Do you know? it is not only me: everybody likes him a lot.",
+  "words": [
+   "不光",
+   "你",
+   "知道",
+   "吗",
+   "是",
+   "我",
+   "大家",
+   "都",
+   "很",
+   "喜欢",
+   "他"
+  ]
+ },
+ "rv_s79_bujin": {
+  "zh": "他不仅聪明，而且很努力。",
+  "py": "Tā bùjǐn cōngming, érqiě hěn nǔlì.",
+  "vi": "Anh ấy không những thông minh mà còn rất chăm chỉ.",
+  "en": "He is not only clever but also hard-working.",
+  "words": [
+   "不仅",
+   "他",
+   "聪明",
+   "而且",
+   "很",
+   "努力"
+  ]
+ },
+ "rv_s79_bujin_not": {
+  "zh": "你知道吗？他不仅聪明，而且很努力。",
+  "py": "Nǐ zhīdào ma? tā bùjǐn cōngming, érqiě hěn nǔlì.",
+  "vi": "Bạn biết không? anh ấy không những thông minh mà còn rất chăm chỉ.",
+  "en": "Do you know? he is not only clever but also hard-working.",
+  "words": [
+   "不仅",
+   "你",
+   "知道",
+   "吗",
+   "他",
+   "聪明",
+   "而且",
+   "很",
+   "努力"
+  ]
+ },
+ "rv_s79_to_novel": {
+  "zh": "请帮我拿那本小说。",
+  "py": "Qǐng bāng wǒ ná nà běn xiǎoshuō.",
+  "vi": "Lấy giúp tôi cuốn tiểu thuyết ấy.",
+  "en": "Please fetch me that novel.",
+  "words": [
+   "小说",
+   "请",
+   "帮",
+   "我",
+   "拿",
+   "那",
+   "本"
+  ]
+ },
+ "rv_s79_to_novel_not": {
+  "zh": "听我说，请帮我拿那本小说。",
+  "py": "Tīng wǒ shuō, qǐng bāng wǒ ná nà běn xiǎoshuō.",
+  "vi": "Nghe này, lấy giúp tôi cuốn tiểu thuyết ấy.",
+  "en": "Listen, please fetch me that novel.",
+  "words": [
+   "小说",
+   "听",
+   "说",
+   "请",
+   "帮",
+   "我",
+   "拿",
+   "那",
+   "本"
+  ]
+ },
+ "rv_s79_to_mag": {
+  "zh": "请帮我拿那本杂志。",
+  "py": "Qǐng bāng wǒ ná nà běn zázhì.",
+  "vi": "Lấy giúp tôi cuốn tạp chí ấy.",
+  "en": "Please fetch me that magazine.",
+  "words": [
+   "杂志",
+   "请",
+   "帮",
+   "我",
+   "拿",
+   "那",
+   "本"
+  ]
+ },
+ "rv_s79_to_mag_not": {
+  "zh": "听我说，请帮我拿那本杂志。",
+  "py": "Tīng wǒ shuō, qǐng bāng wǒ ná nà běn zázhì.",
+  "vi": "Nghe này, lấy giúp tôi cuốn tạp chí ấy.",
+  "en": "Listen, please fetch me that magazine.",
+  "words": [
+   "杂志",
+   "听",
+   "说",
+   "请",
+   "帮",
+   "我",
+   "拿",
+   "那",
+   "本"
+  ]
+ },
+ "rv_s79_to_article": {
+  "zh": "请帮我找那篇文章。",
+  "py": "Qǐng bāng wǒ zhǎo nà piān wénzhāng.",
+  "vi": "Tìm giúp tôi bài báo ấy.",
+  "en": "Please find me that article.",
+  "words": [
+   "文章",
+   "请",
+   "帮",
+   "我",
+   "找",
+   "那",
+   "篇"
+  ]
+ },
+ "rv_s79_to_article_not": {
+  "zh": "听我说，请帮我找那篇文章。",
+  "py": "Tīng wǒ shuō, qǐng bāng wǒ zhǎo nà piān wénzhāng.",
+  "vi": "Nghe này, tìm giúp tôi bài báo ấy.",
+  "en": "Listen, please find me that article.",
+  "words": [
+   "文章",
+   "听",
+   "说",
+   "请",
+   "帮",
+   "我",
+   "找",
+   "那",
+   "篇"
+  ]
+ },
+ "rv_s79_to_essay": {
+  "zh": "请帮我找那篇学生作文。",
+  "py": "Qǐng bāng wǒ zhǎo nà piān xuésheng zuòwén.",
+  "vi": "Tìm giúp tôi bài văn của học trò ấy.",
+  "en": "Please find me that pupil’s essay.",
+  "words": [
+   "作文",
+   "请",
+   "帮",
+   "我",
+   "找",
+   "那",
+   "篇",
+   "学生"
+  ]
+ },
+ "rv_s79_to_essay_not": {
+  "zh": "听我说，请帮我找那篇学生作文。",
+  "py": "Tīng wǒ shuō, qǐng bāng wǒ zhǎo nà piān xuésheng zuòwén.",
+  "vi": "Nghe này, tìm giúp tôi bài văn của học trò ấy.",
+  "en": "Listen, please find me that pupil’s essay.",
+  "words": [
+   "作文",
+   "听",
+   "说",
+   "请",
+   "帮",
+   "我",
+   "找",
+   "那",
+   "篇",
+   "学生"
+  ]
+ },
+ "rv_s79_to_fu": {
+  "zh": "请拿那幅画。",
+  "py": "Qǐng ná nà fú huà.",
+  "vi": "Hãy lấy bức tranh ấy.",
+  "en": "Please take that painting.",
+  "words": [
+   "幅",
+   "请",
+   "拿",
+   "那",
+   "画"
+  ]
+ },
+ "rv_s79_to_fu_not": {
+  "zh": "听我说，请拿那幅画。",
+  "py": "Tīng wǒ shuō, qǐng ná nà fú huà.",
+  "vi": "Nghe này, hãy lấy bức tranh ấy.",
+  "en": "Listen, please take that painting.",
+  "words": [
+   "幅",
+   "听",
+   "我",
+   "说",
+   "请",
+   "拿",
+   "那",
+   "画"
+  ]
+ },
+ "rv_s79_to_save": {
+  "zh": "请把这张图存起来。",
+  "py": "Qǐng bǎ zhè zhāng tú cún qǐlái.",
+  "vi": "Hãy cất bức hình này đi.",
+  "en": "Please save this picture.",
+  "words": [
+   "存",
+   "请",
+   "把",
+   "这",
+   "张",
+   "图",
+   "起来"
+  ]
+ },
+ "rv_s79_to_save_not": {
+  "zh": "听我说，请把这张图存起来。",
+  "py": "Tīng wǒ shuō, qǐng bǎ zhè zhāng tú cún qǐlái.",
+  "vi": "Nghe này, hãy cất bức hình này đi.",
+  "en": "Listen, please save this picture.",
+  "words": [
+   "存",
+   "听",
+   "我",
+   "说",
+   "请",
+   "把",
+   "这",
+   "张",
+   "图",
+   "起来"
+  ]
+ },
+ "rv_s79_to_get": {
+  "zh": "请上网获取新消息。",
+  "py": "Qǐng shàngwǎng huòqǔ xīn xiāoxi.",
+  "vi": "Hãy lên mạng lấy tin mới.",
+  "en": "Please go online and get the news.",
+  "words": [
+   "获取",
+   "请",
+   "上网",
+   "新",
+   "消息"
+  ]
+ },
+ "rv_s79_to_get_not": {
+  "zh": "听我说，请上网获取新消息。",
+  "py": "Tīng wǒ shuō, qǐng shàngwǎng huòqǔ xīn xiāoxi.",
+  "vi": "Nghe này, hãy lên mạng lấy tin mới.",
+  "en": "Listen, please go online and get the news.",
+  "words": [
+   "获取",
+   "听",
+   "我",
+   "说",
+   "请",
+   "上网",
+   "新",
+   "消息"
+  ]
+ },
+ "rv_s79_listen": {
+  "zh": "请帮我找那本杂志。",
+  "py": "Qǐng bāng wǒ zhǎo nà běn zázhì.",
+  "vi": "Tìm giúp tôi cuốn tạp chí ấy.",
+  "en": "Please help me find that magazine.",
+  "words": [
+   "请",
+   "帮",
+   "我",
+   "找",
+   "那",
+   "本",
+   "杂志"
+  ]
+ },
+ "rv_s79_margin": {
+  "zh": "他既是读者，也是作者。",
+  "py": "Tā jì shì dúzhě, yě shì zuòzhě.",
+  "vi": "Ông ấy vừa là độc giả vừa là tác giả.",
+  "en": "He is both a reader and an author.",
+  "words": [
+   "他",
+   "既",
+   "是",
+   "读者",
+   "也",
+   "作者"
+  ]
+ },
+ "rv_s79_labels": {
+  "zh": "作者写文章，读者看文章。",
+  "py": "Zuòzhě xiě wénzhāng, dúzhě kàn wénzhāng.",
+  "vi": "Tác giả viết bài, độc giả đọc bài.",
+  "en": "The author writes the article, and the reader reads it.",
+  "words": [
+   "作者",
+   "写",
+   "文章",
+   "读者",
+   "看"
+  ]
+ },
+ "rv_s79_keep": {
+  "zh": "这幅图一定要存好。",
+  "py": "Zhè fú tú yídìng yào cún hǎo.",
+  "vi": "Bức hình này nhất định phải cất cho kỹ.",
+  "en": "This drawing must be kept safe.",
+  "words": [
+   "幅",
+   "这",
+   "图",
+   "一定",
+   "要",
+   "存",
+   "好"
+  ]
+ },
+ "rv_s79_both": {
+  "zh": "他不仅看文章，还写文章。",
+  "py": "Tā bùjǐn kàn wénzhāng, hái xiě wénzhāng.",
+  "vi": "Ông ấy không chỉ đọc bài mà còn viết bài.",
+  "en": "He not only reads the article but also writes one.",
+  "words": [
+   "不仅",
+   "他",
+   "看",
+   "文章",
+   "还",
+   "写"
+  ]
+ },
+ "rv_s79_board": {
+  "zh": "比分牌上写的，其实是信。",
+  "py": "Bǐfēn pái shang xiě de, qíshí shì xìn.",
+  "vi": "Những gì viết trên bảng tỉ số thật ra là thư.",
+  "en": "What was written on the scoreboard was really a letter.",
+  "words": [
+   "牌",
+   "上",
+   "写",
+   "的",
+   "其实",
+   "是",
+   "信"
+  ]
+ },
+ "rv_s79_was": {
+  "zh": "他们不光比赛，还在写信。",
+  "py": "Tāmen bùguāng bǐsài, hái zài xiě xìn.",
+  "vi": "Họ không chỉ thi đấu mà còn đang viết thư cho nhau.",
+  "en": "They were not only playing, they were writing letters too.",
+  "words": [
+   "不光",
+   "他们",
+   "比赛",
+   "还",
+   "在",
+   "写",
+   "信"
+  ]
+ },
+ "rv_s79_ask_borrow": {
+  "zh": "我想借一本中文小说。",
+  "py": "Wǒ xiǎng jiè yì běn Zhōngwén xiǎoshuō.",
+  "vi": "Tôi muốn mượn một cuốn tiểu thuyết tiếng Trung.",
+  "en": "I would like to borrow a Chinese novel.",
+  "words": [
+   "小说",
+   "我",
+   "想",
+   "借",
+   "一",
+   "本",
+   "中文"
+  ]
+ },
+ "rv_s79_ask_find": {
+  "zh": "请帮我找一篇文章。",
+  "py": "Qǐng bāng wǒ zhǎo yì piān wénzhāng.",
+  "vi": "Tìm giúp tôi một bài báo.",
+  "en": "Please help me find an article.",
+  "words": [
+   "文章",
+   "请",
+   "帮",
+   "我",
+   "找",
+   "一",
+   "篇"
+  ]
+ },
+ "rv_s79_ask_essay": {
+  "zh": "这个学生写了一篇作文。",
+  "py": "Zhège xuésheng xiě le yì piān zuòwén.",
+  "vi": "Bạn học sinh này đã viết một bài văn.",
+  "en": "This pupil wrote an essay.",
+  "words": [
+   "作文",
+   "这个",
+   "学生",
+   "写",
+   "了",
+   "一",
+   "篇"
+  ]
+ },
+ "rv_s79_ask_author": {
+  "zh": "我想了解这篇文章的作者。",
+  "py": "Wǒ xiǎng liǎojiě zhè piān wénzhāng de zuòzhě.",
+  "vi": "Tôi muốn tìm hiểu tác giả của bài báo này.",
+  "en": "I would like to know about the author of this article.",
+  "words": [
+   "作者",
+   "我",
+   "想",
+   "了解",
+   "这",
+   "篇",
+   "文章",
+   "的"
+  ]
+ },
+ "rv_s79_ask_content": {
+  "zh": "这本书的内容很有趣。",
+  "py": "Zhè běn shū de nèiróng hěn yǒuqù.",
+  "vi": "Nội dung cuốn sách này rất thú vị.",
+  "en": "The content of this book is very interesting.",
+  "words": [
+   "内容",
+   "这",
+   "本",
+   "书",
+   "的",
+   "很",
+   "有趣"
+  ]
+ },
+ "rv_s79_ask_focus": {
+  "zh": "复习时要抓住课程的重点。",
+  "py": "Fùxí shí yào zhuāzhù kèchéng de zhòngdiǎn.",
+  "vi": "Khi ôn tập phải nắm được trọng tâm của môn học.",
+  "en": "When you revise, get hold of the key points of the course.",
+  "words": [
+   "重点",
+   "复习",
+   "时",
+   "要",
+   "住",
+   "课程",
+   "的"
+  ]
+ },
+ "rv_s79_ask_ji": {
+  "zh": "这家餐厅的菜既便宜又好吃。",
+  "py": "Zhè jiā cāntīng de cài jì piányi yòu hǎochī.",
+  "vi": "Món ăn của nhà hàng này vừa rẻ vừa ngon.",
+  "en": "The food in this restaurant is both cheap and tasty.",
+  "words": [
+   "既",
+   "这",
+   "家",
+   "餐厅",
+   "的",
+   "菜",
+   "便宜",
+   "又",
+   "好吃"
+  ]
+ },
+ "rv_s79_ask_bujin": {
+  "zh": "他不仅聪明，而且很努力。",
+  "py": "Tā bùjǐn cōngming, érqiě hěn nǔlì.",
+  "vi": "Anh ấy không những thông minh mà còn rất chăm chỉ.",
+  "en": "He is not only clever but also hard-working.",
+  "words": [
+   "不仅",
+   "他",
+   "聪明",
+   "而且",
+   "很",
+   "努力"
+  ]
+ },
+ "rv_s79_ask_save": {
+  "zh": "我每个月都会存一点儿钱。",
+  "py": "Wǒ měi ge yuè dōu huì cún yìdiǎnr qián.",
+  "vi": "Tháng nào tôi cũng để dành một ít tiền.",
+  "en": "I put a little money by every month.",
+  "words": [
+   "存",
+   "我",
+   "每",
+   "个",
+   "月",
+   "都",
+   "会",
+   "一点儿",
+   "钱"
+  ]
+ },
+ "rv_s79_seq_reader": {
+  "zh": "这本书很受年轻读者的欢迎。",
+  "py": "Zhè běn shū hěn shòu niánqīng dúzhě de huānyíng.",
+  "vi": "Cuốn sách này rất được độc giả trẻ yêu thích.",
+  "en": "This book is very popular with young readers.",
+  "words": [
+   "者",
+   "这",
+   "本",
+   "书",
+   "很",
+   "受",
+   "年轻",
+   "读者",
+   "的",
+   "欢迎"
+  ]
+ },
+ "rv_s79_seq_author": {
+  "zh": "我想了解这篇文章的作者。",
+  "py": "Wǒ xiǎng liǎojiě zhè piān wénzhāng de zuòzhě.",
+  "vi": "Tôi muốn tìm hiểu tác giả của bài báo này.",
+  "en": "I would like to know about the author of this article.",
+  "words": [
+   "者",
+   "我",
+   "想",
+   "了解",
+   "这",
+   "篇",
+   "文章",
+   "的",
+   "作者"
+  ]
+ },
+ "rv_s79_seq_work": {
+  "zh": "这个展览有很多艺术作品。",
+  "py": "Zhège zhǎnlǎn yǒu hěn duō yìshù zuòpǐn.",
+  "vi": "Triển lãm này có rất nhiều tác phẩm nghệ thuật.",
+  "en": "This exhibition has many works of art.",
+  "words": [
+   "作品",
+   "这个",
+   "有",
+   "很",
+   "多",
+   "艺术"
+  ]
+ },
+ "rv_s79_seq_read": {
+  "zh": "他每天晚上都会阅读半小时。",
+  "py": "Tā měi tiān wǎnshang dōu huì yuèdú bàn xiǎoshí.",
+  "vi": "Tối nào anh ấy cũng đọc sách nửa tiếng.",
+  "en": "He reads for half an hour every evening.",
+  "words": [
+   "阅读",
+   "他",
+   "每",
+   "天",
+   "晚上",
+   "都",
+   "会",
+   "半",
+   "小时"
+  ]
+ },
+ "rv_s79_seq_ji": {
+  "zh": "这家餐厅的菜既便宜又好吃。",
+  "py": "Zhè jiā cāntīng de cài jì piányi yòu hǎochī.",
+  "vi": "Món ăn của nhà hàng này vừa rẻ vừa ngon.",
+  "en": "The food in this restaurant is both cheap and tasty.",
+  "words": [
+   "既",
+   "这",
+   "家",
+   "餐厅",
+   "的",
+   "菜",
+   "便宜",
+   "又",
+   "好吃"
+  ]
+ },
+ "rv_s79_seq_bujin": {
+  "zh": "他不仅聪明，而且很努力。",
+  "py": "Tā bùjǐn cōngming, érqiě hěn nǔlì.",
+  "vi": "Anh ấy không những thông minh mà còn rất chăm chỉ.",
+  "en": "He is not only clever but also hard-working.",
+  "words": [
+   "不仅",
+   "他",
+   "聪明",
+   "而且",
+   "很",
+   "努力"
+  ]
+ },
+ "rv_s79_seq_buguang": {
+  "zh": "不光是我，大家都很喜欢他。",
+  "py": "Bùguāng shì wǒ, dàjiā dōu hěn xǐhuan tā.",
+  "vi": "Không chỉ tôi, mọi người đều rất quý anh ấy.",
+  "en": "It is not only me: everybody likes him a lot.",
+  "words": [
+   "不光",
+   "是",
+   "我",
+   "大家",
+   "都",
+   "很",
+   "喜欢",
+   "他"
+  ]
+ }
+}
