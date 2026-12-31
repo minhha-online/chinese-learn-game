@@ -93,7 +93,7 @@ The office prints an invitation, not an assignment. A visiting student volunteer
 ## Handoff and tests
 
 - Claim only Stage 47 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-47`, module `src/stages/land3stage47.ts`, test `tests/integration/land3stage47.spec.ts`. Reserve `l3s47` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s46c_end → `l3s47a_intro`. The incoming owner wires this only after Stage 46 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 46 (`l3s46c_end -> l3s47a_intro`).
 - **Exit** · `l3s47c_end` → l3s48a_intro. Leave the outgoing link for the Stage 48 owner. Preserve Rest and resume.
 - **Specific test** · Give the two jobs distinct time slots in a second run. Do not reject a feasible schedule merely because one name appears twice.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.

@@ -663,7 +663,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Chị của cô Lâm đọc tờ thông báo. Ủy ban thị trấn có danh sách tất cả những người được mời chụp tấm ảnh tiếp theo. Ở dòng “người chụp ảnh”, đã có ai đó ký tên rồi!', 'Lin’s sister reads the notice out. The town office has a list of every person invited to the next picture. And on the line for the photographer, somebody has already signed!'),
   }))),
   l3s46c_end: press({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(NEWS_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s47a_intro', watch: () => ROOM, card: () => wonCard(NEWS_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s46a_intro') }],
     enter: () => { show('npedition', -2, -3.4, .9); editor(.2, -2.5, { r: .2, mood: 'cheer' }); sister(1.3, -2.4, { r: -.1, mood: 'cheer' }); pig(2.5, -2.5, { r: -.3, mood: 'cheer' }); place(4.9, .7); tomorrow(...NEWS_C); sfx.win(); },
     say: V('Sáng nay cả thị trấn đọc một câu hỏi: “Ai đã chụp tấm ảnh?” Câu trả lời nằm trong danh sách ở ủy ban. Mai mình tới đó nhé!', 'This morning the whole town reads one question: “Who took the picture?” The answer is on a list at the town office. To be continued!'),

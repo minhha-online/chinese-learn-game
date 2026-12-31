@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -326,6 +326,18 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'editor', shape: slim, coat: 0xf8f4ea, legs: 0x4a5568, cuff: 0x3a4250, skin: 0xf0c49a, belt: [0x3a4250, .29, .84], brow: 0x8a8694, mood: -.06 });
     M(h, ball(.36, 20), 0x8a8694, 0, .33, -.09); M(h, ball(.34, 20), 0xf0c49a, 0, .42, .01, 0, 0, 0, [1, .72, .95]); M(h, tube(.375, .375, .07, 24), 0x2c6a54, 0, .49, -.01); M(h, box(.6, .035, .32), 0x3f9a62, 0, .49, .36, .18); M(h, tube(.025, .025, .4, 6), C.gold, .36, .42, .05, 1.2);
     for (const s of [-1, 1]) { M(h, ball(.09, 12), 0x8a8694, s * .08, .19, .34, 0, 0, s * .35, [1.25, .5, .6]); M(b, box(.2, .58, .07), 0x6a4a3a, s * .17, .84, .26, -.12, 0, s * .06); } M(b, ball(.05, 8), C.ink, .16, .72, .32); M(b, ball(.035, 8), C.ink, -.2, .95, .31); M(b, cone(.07, .24, 4), C.verm, 0, 1.02, .33, Math.PI); return g;
+  } },
+  /** The manager of the town office (Stage 47): a navy suit with a red tie, grey hair combed to one side, square glasses, and a folder. */
+  manager: { size: 1.03, make() {
+    const { g, b, h, j } = person({ id: 'manager', wide: .35, shape: slim, coat: 0x2c3e6b, legs: 0x26314f, cuff: 0xffffff, sleeve: 0x2c3e6b, skin: 0xf0c49a, belt: [C.dark, .3, .8], brow: 0x8a8794, mood: -.1 });
+    M(h, ball(.37, 22), 0x8a8794, 0, .38, -.09); M(h, ball(.2, 14), 0x8a8794, .14, .62, .1, 0, 0, -.3, [1.3, .6, .9]); for (const s of [-1, 1]) { M(h, box(.17, .13, .02), C.dark, s * .135, .33, .345); M(h, box(.13, .09, .03), 0xdff0fa, s * .135, .33, .345); M(b, box(.09, .4, .04), 0x1f2c50, s * .13, 1.02, .28, -.12, 0, s * .3); }
+    M(h, box(.1, .02, .02), C.dark, 0, .34, .36); M(b, box(.2, .34, .03), 0xffffff, 0, 1.06, .27, -.12); M(b, box(.08, .4, .04), C.verm, 0, 1, .3, -.12); M(b, box(.11, .08, .05), C.verm, 0, 1.2, .27, -.12); M(j.armL, box(.09, .5, .4), 0xe8a93a, -.02, -.36, .1); M(j.armL, box(.1, .42, .32), C.cream, -.02, -.34, .1); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The clerk of the town office (Stage 47): a teal cardigan with a name badge, a round bun with a pencil through it, and red glasses. */
+  townclerk: { size: .97, make() {
+    const { g, b, h } = person({ id: 'townclerk', long: 1, wide: .31, shape: gown, coat: 0x2a9a92, legs: C.cream, cuff: C.cream, sleeve: 0x2a9a92, skin: 0xf6cfa4, belt: [C.cream, .29, .86], mood: .04 });
+    M(h, ball(.37, 22), 0x3a2230, 0, .36, -.08); M(h, ball(.19, 16), 0x3a2230, 0, .78, -.1); M(h, pill(.022, .56), 0xf6c62c, 0, .78, -.06, 0, 0, 1.1); for (const s of [-1, 1]) { M(h, ring(.1, .02, 18), C.verm, s * .135, .33, .35); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(b, box(.05, .5, .04), C.cream, s * .08, .98, .28, -.12); }
+    M(b, box(.2, .14, .03), 0xffffff, .16, .98, .3, -.12); M(b, box(.14, .03, .02), 0x2c3e6b, .16, .97, .325, -.12); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
   seller: { size: 1.04, make() {
