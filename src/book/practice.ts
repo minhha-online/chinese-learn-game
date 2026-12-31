@@ -7,7 +7,7 @@ import { practised, ribbons } from '../game/ribbons';
 import { DRILLS, drill, eligible } from './drills';
 import type { Word } from '../game/words';
 import { drawn } from '../play/panel';
-import { RULES, T, V, save, store, today } from '../play/play';
+import { RULES, T, V, recorder, save, store, today } from '../play/play';
 import { dialog, el, esc, own } from './ui';
 
 export const QUICK = 5;
@@ -104,6 +104,7 @@ function paintCard(): void {
 
 function answer(rating: Rating): void {
   if (!round || !open) return;
+  recorder.rated(round.queue[0], rating);
   rate(round, save, rating, today(), RULES.reviewDays); practised(save, today()); store();
   open = false; paintCard();
 }

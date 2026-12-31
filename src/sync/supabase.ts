@@ -1,5 +1,6 @@
 // The transport over Supabase's database functions (supabase/migrations/).
 import type { SupabaseClient } from '@supabase/supabase-js';
+import type { Summaries } from '../learning/mastery';
 import { SyncError, type Failure, type Transport } from './transport';
 
 /** A request that has had no answer for this long is taken as offline. */
@@ -36,6 +37,10 @@ export function supabaseTransport(client: Pick<SupabaseClient, 'rpc'>): Transpor
       return got.state === 'present' ? { snapshot: got.snapshot, events: got.events ?? [] } : null;
     },
     restore: o => call('restore_progress', { operation_id: o.operationId, revision: o.revision, expected_revision: o.expectedRevision }),
+    async loadLearning() {
+      const got = await call<{ rows: { word: string; skill: string; data: Summaries[string] }[] }>('load_learning');
+      return Object.fromEntries(got.rows.map(r => [`${r.word} ${r.skill}`, r.data]));
+    },
     exportAccount: () => call('export_account'),
     async deleteAccount() { await call('delete_account'); },
   };

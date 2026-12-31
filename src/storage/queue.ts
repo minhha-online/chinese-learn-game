@@ -47,7 +47,7 @@ export function adoptRemote(scope: Scope, record: ScopeRecord | null, revision: 
   if (record?.pending.length) throw new Unsent();
   if (record && revision < record.base.revision) throw new Behind();
   if (record && record.base.revision === revision && same(record.snapshot, snapshot)) return record;
-  return { format: SCHEMA, scope, sequence: (record?.sequence ?? 0) + 1, snapshot, base: { revision, snapshot }, pending: [], sent: null, imports: record?.imports ?? [] };
+  return { ...record, format: SCHEMA, scope, sequence: (record?.sequence ?? 0) + 1, snapshot, base: { revision, snapshot }, pending: [], sent: null, imports: record?.imports ?? [] };
 }
 
 /** Sets the waiting work aside and goes on from the server's copy (a conflict, or a recovery). The caller keeps `aside` as a copy. */

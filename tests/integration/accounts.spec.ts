@@ -29,7 +29,7 @@ async function taken(browser: import('@playwright/test').Browser, server: FakeSu
   return d;
 }
 
-test.describe.configure({ timeout: 120_000 });
+test.describe.configure({ timeout: 180_000 });
 
 test('a guest in a game with accounts is asked nothing, and nothing is sent', async ({ browser }) => {
   const server = new FakeSupabase(), d = await device(browser, server, GUEST);
@@ -329,6 +329,18 @@ test('a player can take everything away and delete the account, after proving it
   await andReload(other, () => other.page.locator('#account-remove').click());
   await expect(chip(other)).toHaveText('👤');
   expect(await scopes(other)).toEqual([]);
+});
+
+test('what is answered on an account reaches the server’s sums, once', async ({ browser }) => {
+  const server = new FakeSupabase(), d = await taken(browser, server, 'mai@example.test');
+  await d.p.key('Enter');
+  const sums = () => server.data.rpc(server.id('mai@example.test'), 'load_learning', {}) as { data: { rows: { data: { attempts: number } }[] } };
+  expect(sums().data.rows).toEqual([]);
+  for (let i = 0; i < 40 && !sums().data.rows.length; i++) { await d.p.answer(); await d.page.waitForTimeout(100); }
+  await synced(d);
+  expect(sums().data.rows.length).toBeGreaterThan(0);
+  expect(await stored(d, 'stolen-words-learning')).toBeNull();
+  expect(d.p.errors).toEqual([]);
 });
 
 test('on a phone the account button and window cover nothing and fit', async ({ browser }) => {

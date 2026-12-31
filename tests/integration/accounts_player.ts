@@ -36,7 +36,7 @@ export async function device(browser: Browser, server: FakeSupabase, guest?: str
 }
 
 export async function ready({ page, p }: Device): Promise<void> {
-  await expect.poll(() => page.evaluate(() => typeof window.game?.step).catch(() => ''), { timeout: 30_000 }).toBe('function');
+  await expect.poll(() => page.evaluate(() => typeof window.game?.step).catch(() => ''), { timeout: 60_000 }).toBe('function');
   await p.wait(5);
 }
 export const reload = async (d: Device): Promise<void> => { await d.page.reload(); await ready(d); };

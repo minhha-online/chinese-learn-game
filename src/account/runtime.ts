@@ -12,6 +12,8 @@ import { parseSnapshot } from '../storage/types';
 import { imported } from '../storage/queue';
 import { newId } from '../storage/scope';
 import type { Transport } from '../sync/transport';
+import { isAttempt } from '../learning/events';
+import { apply, reduce, type Summaries } from '../learning/mastery';
 import type { Playing } from './active';
 
 /** What the player is told about their progress. confirmed is only said when nothing at all is waiting or wrong. */
@@ -32,8 +34,6 @@ export interface Runtime extends Playing {
   unsent(): boolean;
   /** Settles the live save from what the device holds now, or from `first` for an account with nothing yet. */
   load(first?: Save): void;
-  /** An event of learning goes with the next write (src/learning/). */
-  record(event: LearningEvent): void;
   /** While the player has not said whether the guest's adventure is theirs, nothing is written: the account stays empty. */
   hold(on: boolean): void;
   /** Takes the guest's adventure as this empty account's own, reads it back and claims it. false: nothing was claimed. */
@@ -62,6 +62,15 @@ export async function makeRuntime({ auth, identity, deviceId, db: given, tabs }:
   const watchers: (() => void)[] = [];
   const tell = (): void => { for (const f of watchers) f(); };
   let live = false, ended = false, held = false, superseded = false, place = '', events: LearningEvent[] = [];
+  /** The sums of learning: the server's, with what was recorded here since. */
+  let sums: Summaries = {};
+  /** Brings in the server's sums, and adds what has not reached it yet. */
+  async function learn(): Promise<void> {
+    const server = await transport.loadLearning().catch(() => null), r = coordinator.record();
+    const waiting = [...r?.pending.flatMap(p => p.events) ?? [], ...events];
+    sums = reduce(waiting, server ?? (r?.learning as Summaries | undefined) ?? {});
+    if (server && r && !ended) await coordinator.apply(now => ({ record: { ...now!, learning: server } })).catch(() => {});
+  }
   /** The journey the game in memory was last read from or written as. */
   let mine = '';
   await coordinator.open();
@@ -101,6 +110,8 @@ export async function makeRuntime({ auth, identity, deviceId, db: given, tabs }:
       place = checkpoint(game);
       mine = canonical(game);
       live = true;
+      sums = reduce(r?.pending.flatMap(p => p.events) ?? [], r?.learning as Summaries | undefined ?? {});
+      void learn();
     },
 
     changed(save) {
@@ -112,7 +123,9 @@ export async function makeRuntime({ auth, identity, deviceId, db: given, tabs }:
       events = [];
       engine.changed(urgent);
     },
-    record(event) { events.push(event); },
+    record(event) { events.push(event); if (isAttempt(event)) apply(sums, event); },
+    learning: () => sums,
+    get timeZone() { return me.preferences.timeZone; },
     hold(on) { held = on; },
 
     async takeGuest(box, guest) {

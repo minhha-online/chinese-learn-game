@@ -64,6 +64,8 @@ export interface ScopeRecord {
   sent: string | null;
   /** Guest progress that was taken into this account (src/sync/import.ts). */
   imports: ImportReceipt[];
+  /** The server's sums of learning as last fetched (src/learning/mastery.ts), for a start without a connection. */
+  learning?: Record<string, unknown>;
 }
 
 export interface ImportReceipt { fingerprint: string; at: string; revision: number }

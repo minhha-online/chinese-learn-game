@@ -1,6 +1,8 @@
 // A stand-in for the database's functions, in memory, for checks without a database. supabase/tests/contract.test.ts runs
 // the same requests against it and against the real one, so that they cannot drift apart.
 
+import { reduce } from '../../src/learning/mastery';
+
 type Json = Record<string, unknown>;
 export interface Refusal { status: number; message: string }
 export type Answer = { data: unknown } | { error: Refusal };
@@ -122,6 +124,10 @@ export class FakeServer {
         const b = args.branch_id ? a.branches.get(String(args.branch_id)) : undefined, h = args.branch_id ? undefined : a.history.find(x => x.revision === args.revision);
         const found = b ?? h;
         return found ? { state: 'present', snapshot: found.snapshot, events: b?.events ?? [] } : { state: 'absent' };
+      }
+      case 'load_learning': {
+        const sums = reduce([...a.events.values()] as never, {}, Math.floor(this.now().getTime() / 86_400_000));
+        return { rows: Object.entries(sums).sort(([x], [y]) => x < y ? -1 : 1).map(([k, data]) => ({ word: k.split(' ')[0], skill: k.split(' ')[1], data })), sequence: a.events.size };
       }
       case 'export_account':
         return {

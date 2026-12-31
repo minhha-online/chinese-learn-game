@@ -1,5 +1,6 @@
 // What the game asks of the server (docs/accounts-and-personal-paths.md, A2). src/sync/supabase.ts speaks to the database;
 // tests/support/fake_server.ts stands in for it, and supabase/tests/contract.test.ts holds the two to the same answers.
+import type { Summaries } from '../learning/mastery';
 import type { LearningEvent, Snapshot } from '../storage/types';
 
 /** absent is only ever said when the server is sure there is nothing: every failure is a SyncError. */
@@ -26,6 +27,8 @@ export interface Transport {
   recoveryPoints(): Promise<{ history: Point[]; branches: Branch[] }>;
   recoveryPoint(of: { revision: number } | { branchId: string }): Promise<{ snapshot: unknown; events: LearningEvent[] } | null>;
   restore(o: { operationId: string; revision: number; expectedRevision: number }): Promise<Restored>;
+  /** The server's sums of learning, by word and skill (src/learning/mastery.ts). */
+  loadLearning(): Promise<Summaries>;
   /** Everything the server holds about this player. */
   exportAccount(): Promise<unknown>;
   /** Removes the account and every row about it. Only right after a sign-in: else SyncError auth, code reauth_required. */

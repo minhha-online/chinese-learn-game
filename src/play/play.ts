@@ -10,7 +10,12 @@ import { noteTry, type SkillRules } from '../game/skill';
 import { adopt, dayOf, helpGone, meet, miss, newSave, right, type Rules, type Save } from '../game/progress';
 import type { Both } from '../game/types';
 import { makeKeeper } from '../storage/keeper';
-import { account } from '../account/active';
+import { deviceZone, account } from '../account/active';
+import { localDay } from '../learning/events';
+import { addLearning } from '../learning/local';
+import { makeRecorder, type Asked } from '../learning/recorder';
+import { newId, sandboxOf } from '../storage/scope';
+import { CONTENT_VERSION } from '../storage/types';
 import { muted, say, sfx } from '../audio';
 import { burst, clearProps, rng } from '../world/scene';
 import type { Who } from '../world/models';
@@ -129,6 +134,18 @@ export const today = (): number => dayOf(new Date()) + AHEAD;
 
 export const T = (o: string | Both): string => typeof o === 'string' ? o : o[save.lang];
 
+// ---- Records of learning (src/learning/) -----------------------------------------------------------------------
+/** A simulated day or a trial leaves none. */
+const sandbox = sandboxOf({ search: location.search, hash: location.hash, protocol: location.protocol, mode: import.meta.env.MODE });
+export const recorder = makeRecorder({
+  newId, content: CONTENT_VERSION, now: () => Date.now(), day: at => localDay(at, account?.timeZone ?? deviceZone()),
+  emit: e => {
+    if (sandbox === 'day' || sandbox === 'trial' || onTrial()) return;
+    // They go with the next save, and never stand in its way.
+    if (account) account.record(e); else try { addLearning(localStorage, e); } catch { /* no store */ }
+  },
+});
+
 // ---- The state ----------------------------------------------------------------------------------------------
 export interface Quest {
   /** Words of this step that were missed or helped with: they earn nothing here. */
@@ -182,6 +199,7 @@ export function openSheet(plan: PadPlan): void { me.goal = null; q.pad = openPad
 /** Goes to a step. */
 export function to(id: string): void {
   q = fresh(id);
+  recorder.open();
   me.goal = null;
   clearProps();
   const s = step();
@@ -195,7 +213,10 @@ export function to(id: string): void {
 const GOOD = [0xf2b32c, 0xfff1cf, 0xd8342b, 0x2fb58c];
 const idOf = (hanzi: string): string => book.get(hanzi).id;
 /** Notes that a word was seen, without testing it. */
-export function seen(hanzi: string): void { meet(save, idOf(hanzi)); store(); }
+export function seen(hanzi: string): void { meet(save, idOf(hanzi)); recorder.exposure([idOf(hanzi)], { kind: null, source: 'story' }); store(); }
+
+/** The question the running step asks, for its record. */
+const asked = (s: Step): Asked => ({ kind: s.kind ?? null, source: /^gate\d+$/.test(q.id) ? 'gate' : 'story', teach: s.teach, guess: s.guess, deaf: !!s.ears && muted });
 
 function win(words: readonly string[]): void { for (const w of words) if (!g.won.includes(w)) g.won.push(w); }
 
@@ -204,6 +225,7 @@ export function solved(reveal?: string): void {
   if (q.done) return;
   const s = step(), words = s.words ?? [], at = s.at?.() ?? me;
   q.done = true; q.t = 0; q.msg = null; q.reveal = reveal ?? s.line;
+  recorder.solved(words.map(idOf), q.spoiled.map(idOf), asked(s));
   if (words.length && s.teach) for (const w of words) meet(save, idOf(w));
   else if (words.length) {
     g.asked++;
@@ -228,7 +250,7 @@ export const slipped = new Set<string>();
 export function missed(msg: Both, id?: string, words?: string[]): void {
   if (q.done) return;
   const s = step();
-  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); for (const w of lost) slipped.add(w); if (!s.guess) for (const w of lost) if (!s.spare?.includes(w)) miss(save, idOf(w), s.kind ?? null, today(), RULES); if (lost.length) store(); }
+  if (!s.teach) { const lost = blame(words); q.spoiled.push(...lost); for (const w of lost) slipped.add(w); if (!s.guess) for (const w of lost) if (!s.spare?.includes(w)) miss(save, idOf(w), s.kind ?? null, today(), RULES); recorder.missed(lost.filter(w => !s.spare?.includes(w)).map(idOf), asked(s)); if (lost.length) store(); }
   q.miss++; q.slips++; q.msg = msg; q.hurt = 1; me.goal = null;
   if (id) q.gone.push(id);
   sfx.bad();
@@ -241,7 +263,7 @@ export function missed(msg: Both, id?: string, words?: string[]): void {
 }
 
 /** The player asked for help: the answer still counts, but not as a first try. slip: it shows that the word was not known. */
-export function helped(words?: string[], slip = false): void { if (!q.miss) q.miss = 1; if (slip) { q.slips++; for (const w of blame(words)) slipped.add(w); } q.spoiled.push(...blame(words)); }
+export function helped(words?: string[], slip = false): void { if (!q.done) recorder.hint(blame(words).map(idOf), asked(step())); if (!q.miss) q.miss = 1; if (slip) { q.slips++; for (const w of blame(words)) slipped.add(w); } q.spoiled.push(...blame(words)); }
 
 /** One round of a longer test is right, and the next begins. */
 export function nextRound(msg: Both): void { q.spoke = false; q.t = -.9; q.gone = []; q.msg = msg; sfx.good(); burst(me.x, 1.6, me.z, 20, [0x35d0a0, 0xfff1cf]); paint(); }
