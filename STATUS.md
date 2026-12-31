@@ -179,7 +179,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2026-12-31, Claude, scheduled: **Test game** fails on `main` since migration 3.2 (`27298c64`, `house.spec.ts` f_hunt), so no stage can connect. For whoever holds the stage migration: [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4). Stage 41 is in; its row is finished when the tests pass.
+- 2026-12-31, Claude, scheduled: **Test game** fails on `main` since `fb2f66f7` (word-review P2, the old tree; `house.spec.ts` f_hunt), so no stage can connect. Not migration 3.2, as said before. The word-review job is asked to fix it: [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4).
 - 2026-12-31, Claude: claimed Stage 72.
 - 2026-12-31, Claude: Stage 68 is built and tested on its branch and waits its turn after Stage 67.
 - 2026-12-31, Claude: claimed Stage 71.
