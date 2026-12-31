@@ -159,7 +159,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, 2.1 to 2.3 (shared row, notice and feedback mechanics in `src/play/rows.ts` and `feedback.ts`; `stop.ts`, `journey.ts` and `rows.ts` still bind them to the meadow until Phase 3). No stage has moved. Next: 2.4, shared artwork makers (`doll`, `sheet`, `text`) out of `world/journey.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)), after **Test game** passes with 2.3 |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, 2.1 to 2.3 (shared row, notice and feedback mechanics in `src/play/rows.ts` and `feedback.ts`; `stop.ts`, `journey.ts` and `rows.ts` still bind them to the meadow until Phase 3). No stage has moved. Now on 2.4, shared artwork makers out of `world/journey.ts` |
 
 ## Waiting for the person
 
