@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'conductor' | 'clockmaker' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -317,6 +317,14 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(b, box(.07, .8, .05), 0x8a5a2c, 0, .86, .32, -.15, 0, .62); M(b, box(.42, .32, .12), 0xb8743a, .3, .52, .36); M(b, ball(.09, 12), C.gold, .28, .52, .43, 0, 0, 0, [1.3, .7, .3]); M(b, cone(.06, .12, 4), C.gold, .42, .52, .43, 0, 0, Math.PI / 2, [1, 1, .4]);
     M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm);
     M(b, ball(.56, 26), 0xffffff, 0, .56, -.1, 0, 0, 0, [1, 1.12, .06]); M(h, ball(.5, 26), 0xffffff, 0, .36, -.2, 0, 0, 0, [1, 1.05, .06]); j.body.scale.z = .3; return g;
+  } },
+  /** The clockmaker (Stage 57): a sand-coloured shirt under a dark green apron, white hair and moustache, an eyeglass pushed up on the forehead, and a pocket watch on a chain. */
+  clockmaker: { size: .98, make() {
+    const { g, b, h } = person({ id: 'clockmaker', long: 1, wide: .33, shape: gown, coat: 0xd9b98a, legs: 0x6a5140, cuff: C.cream, sleeve: 0xd9b98a, skin: 0xf0bd92, belt: [0x2f5a48, .31, .8], mood: .02 });
+    M(b, box(.44, .82, .1), 0x2f5a48, 0, .6, .31, -.1); M(b, box(.05, .5, .04), 0x2f5a48, -.13, 1.02, .27, -.2, 0, .12); M(b, box(.05, .5, .04), 0x2f5a48, .13, 1.02, .27, -.2, 0, -.12); M(b, box(.26, .16, .05), 0x3f7a62, 0, .5, .38, -.1);
+    M(b, tube(.1, .1, .04, 20), C.gold, .16, .74, .4, Math.PI / 2); M(b, tube(.078, .078, .05, 20), 0xffffff, .16, .74, .405, Math.PI / 2); M(b, pill(.012, .26), C.gold, .04, .84, .38, 0, 0, 1.1);
+    M(h, ball(.37, 22), 0xf2efe6, 0, .32, -.1); for (const s of [-1, 1]) { M(h, ball(.13, 14), 0xf2efe6, s * .32, .32, .02); M(h, pill(.045, .13), 0xf2efe6, s * .08, .18, .35, 0, 0, s * 1.25); M(h, ball(.055, 10), 0xf39a94, s * .22, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(h, box(.6, .05, .5), 0x5a3a28, 0, .57, .02, .12); M(h, tube(.11, .09, .16, 18), C.dark, .13, .6, .3, 1.35); M(h, tube(.08, .08, .03, 18), 0xbfe6ff, .13, .62, .385, 1.35); return g;
   } },
   /** The conductor of the red bus (Stage 56): a navy coat and cap with a red band, a bag of tickets across the chest and a silver punch. */
   conductor: { size: 1, make() {

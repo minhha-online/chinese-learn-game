@@ -101,4 +101,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['乘坐', '乘'], ['大巴', '公交车'], ['乘客', '旅客'], ['座位', '座'], ['动车', '高铁'], ['趟', '次'], ['通知', '告诉']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['入口', '出口'], ['乘客', '售票员'], ['换乘', '排队'], ['大巴', '动车'], ['目的地', '时间表'], ['列', '趟']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the fast clock (Stage 57)', () => {
+    for (const [a, b] of [['表', '手表'], ['准', '准确'], ['准时', '按时'], ['迟', '晚'], ['赶紧', '赶快'], ['赶', '赶上'], ['等到', '等']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['来得及', '来不及'], ['赶上', '错过'], ['提前', '推迟'], ['准时', '迟到'], ['推迟', '取消'], ['秒', '分']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
