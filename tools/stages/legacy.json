@@ -35,5 +35,6 @@
   "34": {"world":["src/world/moving.ts"],"lines":["data/stages/moving_lines.json"],"tests":["tests/integration/land3stage34.spec.ts"]},
   "35": {"world":["src/world/dinner.ts"],"lines":["data/stages/dinner_lines.json"],"tests":["tests/integration/land3stage35.spec.ts"]},
   "36": {"world":["src/world/cakestall.ts"],"lines":["data/stages/cake_lines.json"],"tests":["tests/integration/land3stage36.spec.ts"]},
-  "37": {"world":["src/world/puppets.ts"],"lines":["data/stages/puppet_lines.json"],"tests":["tests/integration/land3stage37.spec.ts"]}
+  "37": {"world":["src/world/puppets.ts"],"lines":["data/stages/puppet_lines.json"],"tests":["tests/integration/land3stage37.spec.ts"]},
+  "38": {"world":["src/world/animalpark.ts"],"lines":["data/stages/panda_lines.json"],"tests":["tests/integration/land3stage38.spec.ts"]}
 }

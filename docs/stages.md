@@ -47,6 +47,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 35 | [Dinner for an empty chair](../design/stage-35-plan.md) | [land3stage35](../src/stages/land3stage35.ts) | [dinner](../src/world/dinner.ts) | [dinner](../data/stages/dinner_lines.json) | [land3stage35](../tests/integration/land3stage35.spec.ts) | l3s35a, l3s35b, l3s35c |
 | 36 | [A cake by the half kilo](../design/stage-36-plan.md) | [land3stage36](../src/stages/land3stage36.ts) | [cakestall](../src/world/cakestall.ts) | [cake](../data/stages/cake_lines.json) | [land3stage36](../tests/integration/land3stage36.spec.ts) | l3s36a, l3s36b, l3s36c |
 | 37 | [The coat with nobody in it](../design/stage-37-plan.md) | [land3stage37](../src/stages/land3stage37.ts) | [puppets](../src/world/puppets.ts) | [puppet](../data/stages/puppet_lines.json) | [land3stage37](../tests/integration/land3stage37.spec.ts) | l3s37a, l3s37b, l3s37c |
+| 38 | [The panda's second shadow](../design/stage-38-plan.md) | [land3stage38](../src/stages/land3stage38.ts) | [animalpark](../src/world/animalpark.ts) | [panda](../data/stages/panda_lines.json) | [land3stage38](../tests/integration/land3stage38.spec.ts) | l3s38a, l3s38b, l3s38c |
 <!-- /stages -->
 
 ## What to open next

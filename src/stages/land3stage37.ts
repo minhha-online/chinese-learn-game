@@ -592,7 +592,7 @@ const THREE: Record<string, Step> = {
     text: () => V('An An lộn áo ra. Trên lớp lót có một dấu chân bé xíu, và một chiếc nhãn hình cổng vườn thú. Chủ chiếc áo từng làm việc ở đó!', 'An turns the coat inside out. In the lining there is one tiny paw print, and a label with the gate of an animal park. The owner once worked there!'),
   }))),
   l3s37c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(COAT_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s38a_intro', watch: () => ROOM, card: () => wonCard(COAT_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s37a_intro') }],
     enter: () => { show('tlpaw', -.6, -4.3, 1.05); cats(); tailor(.95, -2.7, { r: -.3, mood: 'wave' }); place(4.9, .6); tomorrow(...COAT_C); sfx.win(); later(.6, () => say(lineOf('l3s37_whose'))); },
     say: V('Dấu chân bé xíu chỉ về phía vườn thú. Ai đã mặc chiếc áo này, và ai đã trèo vào lòng người ấy? Mai mình tới xem nhé!', 'The tiny paw print points to the animal park. Who wore this coat, and who climbed onto their lap? To be continued!'),
