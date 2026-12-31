@@ -25,9 +25,8 @@ const CHAPTERS: Chapter[] = [
 ];
 CHAPTERS.forEach(checkChapter);
 
-/** Stage 33 is not there yet: the first chapter opens by itself until it is linked. */
 const CHAPTER_IDS = [
-  ['l3s34a_intro', 'l3s34a_intro', 'l3s34a_end', ['hsk3_0008', 'hsk3_0013', 'hsk3_0123', 'hsk3_0377', 'hsk3_0387', 'hsk3_0254', 'hsk3_0320']],
+  ['l3s33c_end', 'l3s34a_intro', 'l3s34a_end', ['hsk3_0008', 'hsk3_0013', 'hsk3_0123', 'hsk3_0377', 'hsk3_0387', 'hsk3_0254', 'hsk3_0320']],
   ['l3s34a_end', 'l3s34b_intro', 'l3s34b_end', ['hsk3_0034', 'hsk3_0408', 'hsk3_0115', 'hsk3_0006', 'hsk3_0017', 'hsk3_0130', 'hsk3_0078']],
   ['l3s34b_end', 'l3s34c_intro', 'l3s34c_end', ['hsk3_0319', 'hsk3_0460', 'hsk3_0142', 'hsk3_0089', 'hsk3_0080', 'hsk3_0011']],
 ] as const;
@@ -53,7 +52,7 @@ for (const [prev, start, end, ids] of CHAPTER_IDS) test(`${prev} leads on to ${s
   expect(p.errors).toEqual([]);
 });
 
-for (const [step, who] of [['l3s34a_end', ['neighbour', 'eater']], ['l3s34b_end', ['neighbour', 'eater']], ['l3s34c_end', ['neighbour', 'eater']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
+for (const [step, who] of [['l3s34a_end', ['mover', 'eater']], ['l3s34b_end', ['mover', 'eater']], ['l3s34c_end', ['mover', 'eater']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
   for (let i = 0; i < 2; i++) {
     await p.wait(50); const s = await p.state(), place = s.place as unknown as Record<string, unknown>;
@@ -200,7 +199,7 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 checkSight([
-  ['l3s34a_intro', ['neighbour', 'eater']], ['l3s34a_end', ['neighbour', 'eater']],
-  ['l3s34b_intro', ['neighbour', 'eater']], ['l3s34b_end', ['neighbour', 'eater']],
-  ['l3s34c_intro', ['neighbour', 'eater']], ['l3s34c_film', ['neighbour', 'eater']], ['l3s34c_end', ['neighbour', 'eater']],
+  ['l3s34a_intro', ['mover', 'eater']], ['l3s34a_end', ['mover', 'eater']],
+  ['l3s34b_intro', ['mover', 'eater']], ['l3s34b_end', ['mover', 'eater']],
+  ['l3s34c_intro', ['mover', 'eater']], ['l3s34c_film', ['mover', 'eater']], ['l3s34c_end', ['mover', 'eater']],
 ]);

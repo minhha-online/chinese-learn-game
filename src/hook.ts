@@ -2,7 +2,7 @@
 // one-shot's scripted runs carry over when it grows into this layout. A canvas
 // shows nothing to page snapshots, so Playwright drives the game through here.
 //
-//   window.game         scene, state, press(code), hold(code, on), step(n, draw); with the
+//   window.game         scene, state, press(code), hold(code, on), step(n, draw, picture); with the
 //                       core loop marked (loop()), events too
 //   window.GAME_CLOCK   a clock a check may inject before the game starts
 //   window.GAME_AUDIO   an AudioContext a check may inject
@@ -22,8 +22,9 @@ export interface GameHook {
   press(code: string): void;
   /** The key is held down, or let go. */
   hold(code: string, on: boolean): void;
-  /** Runs n steps of the game, then draws unless draw is false. */
-  step(n?: number, draw?: boolean): void;
+  /** Runs n steps of the game, then draws unless draw is false. With picture false everything is put in its place,
+   *  the panel included, but the 3D picture is not painted: slow without a graphics card, and only a screenshot shows it. */
+  step(n?: number, draw?: boolean, picture?: boolean): void;
   /** The core loop's log: the loop() steps (act, result, reward). A check empties it after each step. */
   readonly events?: unknown[];
 }

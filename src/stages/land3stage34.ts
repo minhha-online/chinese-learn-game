@@ -32,7 +32,7 @@ const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 /** In the house that came out of the suitcase, by day. */
 const flat = (s: Step): Step => { const { enter } = s; return at('flat')(Object.assign(s, { enter: () => { hour(.3); enter?.(); } })); };
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more });
-const she = (x: number, z: number, more: Partial<Guest> = {}): void => put('neighbour', x, z, more);
+const she = (x: number, z: number, more: Partial<Guest> = {}): void => put('mover', x, z, more);
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.1) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 /** What a chapter's orders do: she is glad when it is right, and Pigsy gets it wrong. */
