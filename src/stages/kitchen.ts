@@ -7,6 +7,8 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { fresh, poof } from '../play/feedback';
 import { readable } from '../play/listen';
+import { hour, onMeadow, place } from '../play/meadow/life';
+import { tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
@@ -19,7 +21,7 @@ import type { KitchenProp } from '../world/kitchen';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { gaps, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
-import { hour, onMeadow, place, tell, tomorrow } from './picnic';
+import { tell } from './picnic';
 import { hearFour } from './stop';
 
 /** 过 guò, to spend a day (hsk2_0047). 过 alone is guo, have done before (hsk2_0046): the same character, and another word. */

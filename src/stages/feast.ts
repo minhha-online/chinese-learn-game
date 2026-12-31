@@ -12,10 +12,12 @@ import { order as errands } from '../play/order';
 import { V, g, me, q, type Step } from '../play/play';
 import { SEAT, clearCloth, guests, spread, type Food, type Guest, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { begin, fit, onMeadow, party, place, seated, serve, speech, tell, tomorrow, type Item, type Wish } from './picnic';
+import { party, seated, serve, tell, type Item, type Wish } from './picnic';
 import { put, show } from '../play/props';
 import { CLOTH, near } from '../play/views';
 import { fresh, poof } from '../play/feedback';
+import { onMeadow, place } from '../play/meadow/life';
+import { begin, fit, speech, tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
 
 /** For stage branches from before these moved (tools/stages/compat.json). */

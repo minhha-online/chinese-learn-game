@@ -8,6 +8,8 @@ import { PARTS, wonCard } from '../play/cards';
 import { byEar, type Heard } from '../play/craft';
 import { counted, fresh, poof, told } from '../play/feedback';
 import { readable } from '../play/listen';
+import { hour, onMeadow, place } from '../play/meadow/life';
+import { tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
@@ -21,7 +23,7 @@ import { burst } from '../world/scene';
 import { craft, gaps, impostor, lies, teach } from './feast';
 import { readTo } from './journey';
 import { at, beside } from './lost';
-import { hour, onMeadow, place, tell, tomorrow } from './picnic';
+import { tell } from './picnic';
 import { hears } from './shop';
 import { hearFour } from './stop';
 

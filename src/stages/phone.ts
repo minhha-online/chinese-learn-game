@@ -8,6 +8,8 @@ import { WIDE, YARD } from '../play/craft';
 import { hunt } from '../play/crowd';
 import { fresh, poof } from '../play/feedback';
 import { about, readable } from '../play/listen';
+import { hour, onMeadow, place } from '../play/meadow/life';
+import { tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
@@ -21,7 +23,7 @@ import { KEEPER, LONG, RUNS, fourByEar, it, keeper, tower as standing, type Call
 import { gaps, guess, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, onMeadow, place, tell, tomorrow } from './picnic';
+import { tell } from './picnic';
 
 /** The new words of the three chapters. */
 export const CALL = ['喂', '您', '先生', '女士', '听见'], KIN = ['儿子', '女儿', '家人', '男朋友', '女朋友'], HOME = ['住', '房间', '回', '出租车', '见'];

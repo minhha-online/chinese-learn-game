@@ -8,6 +8,8 @@ import { WIDE, YARD, byEar, type Heard, type Spot } from '../play/craft';
 import { hunt } from '../play/crowd';
 import { fresh, poof } from '../play/feedback';
 import { about, readable } from '../play/listen';
+import { hour, onMeadow, place } from '../play/meadow/life';
+import { speech, tomorrow } from '../play/meadow/support';
 import { later } from '../play/meadow/timers';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
@@ -20,7 +22,7 @@ import { burst } from '../world/scene';
 import { craft, gaps, guess, impostor, lies, teach } from './feast';
 import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, onMeadow, place, speech, tell, tomorrow } from './picnic';
+import { tell } from './picnic';
 import { TAILOR, hears, its } from './shop';
 
 /** For stage branches from before these moved (tools/stages/compat.json). */

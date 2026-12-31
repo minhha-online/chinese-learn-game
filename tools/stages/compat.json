@@ -14,5 +14,7 @@
   {"from":"src/stages/stop.ts","names":["FOUR","LONG"],"now":"src/play/views.ts"},
   {"from":"src/stages/rows.ts","names":["Row","Call","FROM"],"now":"src/play/rows.ts"},
   {"from":"src/world/journey.ts","names":["computer","doll","foot","live","pack","plane","sheet","text","Draw"],"now":"src/world/art.ts"},
-  {"from":"src/stages/picnic.ts","names":["later"],"now":"src/play/meadow/timers.ts"}
+  {"from":"src/stages/picnic.ts","names":["later"],"now":"src/play/meadow/timers.ts"},
+  {"from":"src/stages/picnic.ts","names":["hour","onLeavePicnic","onMeadow","place","storyNow","titleOfStep"],"now":"src/play/meadow/life.ts"},
+  {"from":"src/stages/picnic.ts","names":["begin","fit","speech","tomorrow"],"now":"src/play/meadow/support.ts"}
 ]
