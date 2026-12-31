@@ -74,8 +74,8 @@ class Speaker:
         out = self.g2p(text)[0]
         if "我得" in text or "我们得" in text:
             out = out.replace("我3/ㄉㄜ5/", "我3/ㄉㄟ3/").replace("ㄇㄣ5/ㄉㄜ5/", "ㄇㄣ5/ㄉㄟ3/")
-        # 肚子 is the belly, dùzi; the tool reads dǔzi, which is tripe.
-        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄉㄨ3ㄗㄭ5", "ㄉㄨ4ㄗㄭ5")
+        # 肚子 is the belly, dùzi; the tool reads dǔzi, which is tripe. 熟悉 ends in the full xī that the word list writes.
+        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄉㄨ3ㄗㄭ5", "ㄉㄨ4ㄗㄭ5").replace("ㄕㄨ2ㄒㄧ5", "ㄕㄨ2ㄒㄧ1")
 
     def sounds(self, text, light=False, key=""):
         """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò."""
