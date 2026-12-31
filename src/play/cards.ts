@@ -1151,6 +1151,27 @@ export const PICTURES: Record<string, Picture> = {
   梦: P('<path d="M30 8V50M14 22H46M30 24L14 44M30 24L46 44M70 8V50M54 22H86M70 24L54 44M70 24L86 44M54 58Q44 76 26 82M50 66H74Q64 90 30 96M46 74L58 82"/>', '林 rừng + 夕 đêm: lạc trong rừng lúc đêm, GIẤC MƠ.', '林 a wood + 夕 night: lost in a wood at night, a DREAM.'),
   困: P('<path d="M12 10H88V92H12ZM26 40H74M50 22V82M50 42L28 70M50 42L72 70"/>', '木 cái cây trong 囗 cái khung: bí, BUỒN NGỦ.', '木 a tree inside 囗 a frame: stuck, SLEEPY.'),
   躺: P('<path d="M8 78H92M12 78V54M20 58A8 8 0 1 0 21 58M32 66H88M62 66L76 46L90 66"/>', '身 thân + 尚: thân mình duỗi ra, NẰM.', '身 the body + 尚: stretched out, to LIE DOWN.'),
+  // Stage 77, An interview with a machine (HSK 4).
+  毕业: W('<path d="M8 38L50 20L92 38L50 56ZM28 46V66Q50 80 72 66V46M92 38V66"/>', '毕 xong + 业 việc học: TỐT NGHIỆP.', '毕 finished + 业 studies: to GRADUATE.'),
+  毕业生: W('<path d="M8 26L32 14L56 26L32 38ZM18 32V46Q32 56 46 46V32M58 54A10 10 0 1 0 59 54M20 92Q32 62 44 92M62 92Q70 70 80 92"/>', '毕业 + 生 người học: người VỪA TỐT NGHIỆP.', '毕业 + 生 a student: a GRADUATE.'),
+  本科: W('<path d="M14 16H86V84H14ZM28 34H72M28 50H72M50 58L54 68L64 68L56 74L59 84L50 78L41 84L44 74L36 68L46 68Z"/>', '本 gốc + 科 ngành: bậc ĐẠI HỌC (cử nhân).', '本 root + 科 a branch: a BACHELOR’S course.'),
+  硕士: W('<path d="M14 16H86V84H14ZM28 34H72M28 50H72M30 62L34 74L42 68L38 80M62 62L66 74L74 68L70 80"/>', '硕 to lớn + 士 người học rộng: THẠC SĨ.', '硕 great + 士 a scholar: a MASTER’S degree.'),
+  博士: W('<path d="M12 78H76V92H12ZM18 64H70V78H18ZM14 50H66V64H14ZM52 8L84 20L52 32L20 20ZM84 20V40"/>', '博 rộng + 士 người học: TIẾN SĨ.', '博 broad + 士 a scholar: a DOCTORATE.'),
+  研究生: W('<path d="M38 14A22 22 0 1 0 39 14M54 52L86 84M18 92H60M30 36H46M38 28V44"/>', '研究 nghiên cứu + 生 người học: HỌC VIÊN CAO HỌC.', '研究 research + 生 a student: a GRADUATE STUDENT.'),
+  教授: W('<path d="M44 10H92V54H44ZM54 24H82M54 38H74M22 22A10 10 0 1 0 23 22M22 42V72L10 92M22 72L34 92M22 52L46 40"/>', '教 dạy + 授 trao truyền: GIÁO SƯ.', '教 to teach + 授 to hand on: a PROFESSOR.'),
+  研究: W('<path d="M40 16A24 24 0 1 0 41 16M58 58L88 88M32 32Q34 24 44 26Q52 34 42 40V46M42 54V56"/>', '研 mài cho kỹ + 究 dò tới đáy: NGHIÊN CỨU.', '研 to grind fine + 究 to get to the bottom: to RESEARCH.'),
+  专业: W('<path d="M10 24H34V88H10ZM40 24H64V88H40ZM70 24H94V88H70ZM52 4V16M46 10L52 16L58 10"/>', '专 chuyên + 业 nghề học: CHUYÊN NGÀNH.', '专 devoted to one + 业 a field: a MAJOR.'),
+  职业: W('<path d="M14 36H86V86H14ZM36 36V24H64V36M14 58H86M46 52H54V66H46Z"/>', '职 chức việc + 业 nghề: NGHỀ NGHIỆP.', '职 a post + 业 a line of work: an OCCUPATION.'),
+  招聘: W('<path d="M14 10H86V90H14ZM50 28A10 10 0 1 0 51 28M34 68Q50 46 66 68M28 80H72"/>', '招 vẫy gọi + 聘 mời về làm: TUYỂN DỤNG.', '招 to beckon + 聘 to engage: to HIRE.'),
+  应聘: W('<path d="M60 8H92V92H60ZM68 50H70M28 22A9 9 0 1 0 29 22M28 40V66L18 90M28 66L38 90M28 46L50 56M44 56H56V70H44Z"/>', '应 đáp lại + 聘 lời mời: ỨNG TUYỂN.', '应 to answer + 聘 an offer: to APPLY.'),
+  面试: W('<path d="M22 24A10 10 0 1 0 23 24M78 24A10 10 0 1 0 79 24M10 74Q22 40 36 62M90 74Q78 40 64 62M8 76H92M22 76V92M78 76V92"/>', '面 gặp mặt + 试 thử: PHỎNG VẤN.', '面 face to face + 试 to try: an INTERVIEW.'),
+  能力: W('<path d="M14 86H44Q64 86 66 66L70 40Q78 30 88 40Q84 24 68 24L56 28L60 50Q44 40 32 52L14 46"/>', '能 làm được + 力 sức: NĂNG LỰC.', '能 able + 力 strength: ABILITY.'),
+  经验: W('<path d="M12 14H88V88H12ZM12 32H88M28 6V22M72 6V22M24 52L32 60L44 44M56 52L64 60L76 44M24 74L32 82L44 66"/>', '经 trải qua + 验 kiểm nghiệm: KINH NGHIỆM.', '经 to go through + 验 to test: EXPERIENCE (know-how).'),
+  经历: W('<path d="M6 82L36 34L52 58L66 40L94 82ZM74 14A8 8 0 1 0 75 14M20 92Q40 80 60 90T92 88"/>', '经 trải qua + 历 đã đi qua: những điều ĐÃ TRẢI.', '经 to go through + 历 gone by: what one has BEEN THROUGH.'),
+  当: P('<path d="M50 10V30M28 14L38 28M72 14L62 28M18 38H82V90H18M24 62H82"/>', '当: LÀM (một nghề), như 当老师.', '当: to BE, to work as, as in 当老师.'),
+  理想: W('<path d="M50 6L60 36H92L66 54L76 86L50 66L24 86L34 54L8 36H40Z"/>', '理 lẽ phải + 想 nghĩ tới: LÝ TƯỞNG.', '理 reason + 想 to think of: an IDEAL.'),
+  梦想: W('<path d="M26 60Q10 58 14 44Q18 32 32 36Q36 18 56 22Q74 20 76 36Q92 36 90 50Q86 62 70 60ZM30 72A5 5 0 1 0 31 72M18 86A3 3 0 1 0 19 86"/>', '梦 giấc mơ + 想 mong: ƯỚC MƠ.', '梦 a dream + 想 to wish: a DREAM one hopes for.'),
+  将来: W('<path d="M10 92L42 50H58L90 92M50 92V82M50 74V66M32 40A18 18 0 0 1 68 40M50 12V4M24 22L18 16M76 22L82 16"/>', '将 sắp + 来 đến: điều sắp tới, TƯƠNG LAI.', '将 about to + 来 to come: the FUTURE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1206,6 +1227,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9],
   /* Stage 73: 正 of 整, 月 of 膏, 则 of 厕, 攵 of 散, 辰 of 晨, 星 of 醒, 夕 of 梦, the tree of 困, 尚 of 躺 */ 整: [11, 12, 13, 14, 15], 膏: [10, 11, 12, 13], 厕: [2, 3, 4, 5, 6, 7], 散: [8, 9, 10, 11], 晨: [4, 5, 6, 7, 8, 9, 10], 醒: [7, 8, 9, 10, 11, 12, 13, 14, 15], 梦: [8, 9, 10], 困: [2, 3, 4, 5], 躺: [7, 8, 9, 10, 11, 12, 13, 14],
+  /* Stage 77: 斗 of 科, 页 of 硕, 十 of 博, 开 of 研, 扌 of 授, 九 of 究, 只 of 职, 耳 of 聘, 式 of 试, 佥 of 验, the heart of 想 */ 科: [5, 6, 7, 8], 硕: [5, 6, 7, 8, 9, 10], 博: [0, 1], 研: [5, 6, 7, 8], 授: [0, 1, 2], 究: [5, 6], 职: [6, 7, 8, 9, 10], 聘: [0, 1, 2, 3, 4, 5], 试: [2, 3, 4, 5, 6, 7], 验: [3, 4, 5, 6, 7, 8, 9], 想: [9, 10, 11, 12],
 };
 
 /** A meaning without the remarks in brackets, for cards that are full. */

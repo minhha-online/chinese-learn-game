@@ -138,6 +138,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['厂', '工厂'], ['工资', '收入'], ['干活儿', '工作'], ['负责', '管理'], ['细心', '小心']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['细心', '粗心'], ['工厂', '工人'], ['工资', '加班'], ['质量', '标准'], ['赚', '花']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the interview (Stage 77)', () => {
+    for (const [a, b] of [['毕业', '毕业生'], ['经验', '经历'], ['理想', '梦想'], ['职业', '工作'], ['将来', '以后']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['本科', '硕士'], ['招聘', '应聘'], ['专业', '职业'], ['面试', '能力'], ['经验', '能力']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the courtyard bell (Stage 73)', () => {
     for (const [a, b] of [['收拾', '整理'], ['平常', '日常'], ['早晨', '早上'], ['梦', '做梦'], ['厕所', '洗手间']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['毛巾', '纸巾'], ['卫生', '散步'], ['醒', '困'], ['着:hsk4_0920', '着'], ['晚安', '早晨']]) expect(holds(a, b), a + b).toBe(false);
