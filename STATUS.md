@@ -155,7 +155,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, 1.1 to 1.3, 2.1 and 2.2 (shared helpers in `src/play/`: `text.ts`, `listen.ts`, `props.ts`, `views.ts`; old files still pass them on, see `node tools/stages/stages.mjs compat`). No stage has moved. Next: 2.3, shared crafting, row, counting and feedback mechanics out of `feast.ts`, `stop.ts`, `journey.ts` and `rows.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)), after **Test game** passes with 2.2. `at`, `beside`, `hears` and `its` wait for Phase 3 |
+| Stage migration implementation | - | todo | Done: 0.1, 0.2, 1.1 to 1.3, 2.1 and 2.2; **Test game** passed with them on `main` (run 52896611974). No stage has moved. Free to take. Next: 2.3, shared crafting, row, counting and feedback mechanics out of `feast.ts`, `stop.ts`, `journey.ts` and `rows.ts` ([plan](docs/stage-migration-plan.md#2--extract-shared-mechanics-in-small-changes)). Shared helpers are now in `src/play/`; see `node tools/stages/stages.mjs compat`. `at`, `beside`, `hears` and `its` wait for Phase 3 |
 
 ## Waiting for the person
 
