@@ -178,7 +178,7 @@ const ONE: Record<string, Step> = {
       { said: V('', ''), stands: [
         { hz: '聚会', under: thing('xacrowd', .9), lies: true, truth: '考生', words: ['聚会', '考生'] },
         { hz: '报名', under: thing('xasignup', .9), no: V('Đăng ký thi đấu: 报名 đúng rồi.', 'Signing up for a contest: 报名 is right.'), words: ['报名'] },
-        { hz: '报考', under: thing('xaapply', .9), no: V('Đơn dự thi: 报考 đúng rồi.', 'An exam application: 报考 is right.'), words: ['报考'] },
+        { hz: '高考', under: thing('xagaokao', .9), no: V('Kỳ thi vào đại học: 高考 đúng rồi.', 'The college entrance exam: 高考 is right.'), words: ['高考'] },
       ] },
     ],
   })),
@@ -249,10 +249,10 @@ const ONE: Record<string, Step> = {
     say: V('Bát Giới giải thích hồ sơ cho cả lớp. Khớp thì tới 对, không khớp thì tới 不对!', 'Pigsy explains the file to the class. If it fits, walk to 对. If not, to 不对!'),
     after: V('Bát Giới tuyên bố hắn cũng đã 报名: cuộc thi ăn bánh bao.', 'Pigsy announces that he has 报名 too: for the bun-eating contest.'),
     rounds: [
-      { line: lineOf('rv_s76_gaokao'), honest: true, words: ['高考'], no: V('Băng rôn 高考, người ngồi làm bài: 准备高考 nói đúng!', 'The 高考 banner and somebody at a desk: 准备高考 is true!'), scene: () => show('xagaokao', 1.4, .1, .95) },
       { line: lineOf('rv_s76_signup'), honest: false, words: ['报名'], no: V('Đây là mười người đang thi, đâu có ai 报名 cuộc thi tiếng Trung!', 'Ten people are sitting an exam. Nobody is 报名 for a contest!'), scene: () => show('xacrowd', 1.4, .1, .95) },
-      { line: lineOf('rv_s76_written'), honest: true, words: ['笔试'], no: V('Bài viết rồi tới phỏng vấn: 笔试 nói đúng!', 'A written paper, then an interview: 笔试 is true!'), scene: () => show('xawritten', 1.4, .1, .95) },
       { line: lineOf('rv_s76_score'), honest: false, words: ['分数'], no: V('Đây là tờ đề, chưa có điểm số nào để mà 分数很高!', 'That is the question paper. There is no 分数 on it yet!'), scene: () => show('xaquestions', 1.4, .1, .95) },
+      { line: lineOf('rv_s76_gaokao'), honest: true, words: ['高考'], no: V('Băng rôn 高考, người ngồi làm bài: 准备高考 nói đúng!', 'The 高考 banner and somebody at a desk: 准备高考 is true!'), scene: () => show('xagaokao', 1.4, .1, .95) },
+      { line: lineOf('rv_s76_written'), honest: true, words: ['笔试'], no: V('Bài viết rồi tới phỏng vấn: 笔试 nói đúng!', 'A written paper, then an interview: 笔试 is true!'), scene: () => show('xawritten', 1.4, .1, .95) },
     ],
   }))),
   rv_s76a_end: inside({
@@ -502,7 +502,7 @@ const ASKS_C: Errand[] = [
       V('Bát Giới hỏi thành tích có ngon không. ĐẠT ĐƯỢC là 取得.', 'Pigsy asks whether results are tasty. To ACHIEVE is 取得.'), V('Thầy chảy nước mắt vì cay. TỐT là 好.', 'The examiner’s eyes water. GOOD is 好.'), V('Cái ghế đứng nhận bằng khen. THÀNH TÍCH là 成绩.', 'The chair steps up to receive the certificate. A RESULT is 成绩.')], got, ['她取得了', '很好的', '成绩']) },
   { slots: [['寄信失败了', '寄信成功了'], ['考试', '午睡'], ['没有失败', '也失败了']], want: ['寄信失败了', '考试', '没有失败'], about: ['寄', '考试', '失败'], line: lineOf('rv_s76_ask_post'), does: actC,
     say: V('Sự thật đây: GỬI THƯ THÌ THẤT BẠI, CÒN KỲ THI KHÔNG THẤT BẠI.', 'Here is the truth: SENDING THE LETTER FAILED; THE EXAM DID NOT.'),
-    gag: got => told(got.join('，'), `${{ 寄信失败了: 'Gửi thư thất bại', 寄信成功了: 'Gửi thư thành công' }[got[0]]}, ${{ 考试: 'kỳ thi', 午睡: 'giấc ngủ trưa' }[got[1]]} ${{ 没有失败: 'không thất bại', 也失败了: 'cũng thất bại' }[got[2]]}.`, `${{ 寄信失败了: 'Sending the letter failed', 寄信成功了: 'Sending the letter worked' }[got[0]]}; ${{ 考试: 'the exam', 午睡: 'the nap' }[got[1]]} ${{ 没有失败: 'did not fail', 也失败了: 'failed too' }[got[2]]}.`, [
+    gag: got => told(`${got[0]}，${got[1]}${got[2]}`, `${{ 寄信失败了: 'Gửi thư thất bại', 寄信成功了: 'Gửi thư thành công' }[got[0]]}, ${{ 考试: 'kỳ thi', 午睡: 'giấc ngủ trưa' }[got[1]]} ${{ 没有失败: 'không thất bại', 也失败了: 'cũng thất bại' }[got[2]]}.`, `${{ 寄信失败了: 'Sending the letter failed', 寄信成功了: 'Sending the letter worked' }[got[0]]}; ${{ 考试: 'the exam', 午睡: 'the nap' }[got[1]]} ${{ 没有失败: 'did not fail', 也失败了: 'failed too' }[got[2]]}.`, [
       V('Nếu thư tới nơi thì ai còn nhầm! Gửi thư THẤT BẠI là 寄信失败.', 'If the letter had arrived, nobody would be confused! It FAILED: 寄信失败.'), V('Ngủ trưa thì chẳng ai chấm điểm. KỲ THI là 考试.', 'Nobody marks a nap. The EXAM is 考试.'), V('Tiểu Thụy giật mình: em đỗ mà! KHÔNG thất bại là 没有失败.', 'Xiaorui jumps: she did pass! It did NOT fail: 没有失败.')], got, ['寄信失败了', '考试', '没有失败']) },
 ];
 
@@ -520,12 +520,12 @@ const outcomes = (): Step => boards<Pair>({
 });
 /** The words with one left out, in scenes from that afternoon. */
 const AFTERNOON: Scene[] = [
-  { strip: 'xaseqa', start: '她今天□得很好！', want: '表现', signs: ['表现', '批评', '紧张'], line: 'rv_s76_seq_perform', words: ['表现'], about: V('Tiểu Thụy ngồi thi, đầy ngôi sao.', 'Xiaorui sits the exam, with stars all round.'), said: V('Đúng: em ấy THỂ HIỆN rất tốt! Ảnh tiếp theo.', 'Right: she PERFORMED well! Next picture.'),
-    oops: { 批评: ['xascold', V('批评 là phê bình. Ảnh đầy ngôi sao, ai mà chê chứ!', '批评 is to criticize. There are stars all over this picture!')], 紧张: ['xanervous', V('紧张 là hồi hộp. “Hồi hộp rất tốt” nghe kỳ lắm!', '紧张 is nervous. “Nervous very well” makes no sense!')] } },
-  { strip: 'xaseqb', start: '她的考试□了！', want: '成功', signs: ['失败', '成功', '压力'], line: 'rv_s76_seq_pass', words: ['成功'], about: V('Tờ bài thi và dấu tích xanh.', 'The exam paper with a green tick.'), said: V('Đúng: THÀNH CÔNG! Còn hai ảnh.', 'Right: SUCCESS! Two pictures left.'),
-    oops: { 失败: ['xafail', V('失败 là thất bại. Dấu tích xanh kìa!', '失败 is failure. Look at the green tick!')], 压力: ['xapressure', V('压力 là áp lực, đâu phải một kết quả!', '压力 is pressure, and not a result!')] } },
-  { strip: 'xaseqc', start: '考试成功了，可是寄信□了。', want: '失败', signs: ['失败', '成功', '表扬'], line: 'rv_s76_seq_lost', words: ['失败'], about: V('Phong bì và mũi tên quay ngược, có dấu gạch.', 'An envelope with an arrow turning back, and a cross.'), said: V('Đúng: GỬI THẤT BẠI! Ảnh cuối.', 'Right: the SENDING FAILED! Last picture.'),
-    oops: { 成功: ['xasuccess', V('成功 là thành công. Nhưng phong bì có dấu gạch đỏ mà!', '成功 is success. But the envelope has a red cross!')], 表扬: ['xapraise', V('表扬 là khen. Thư quay về thì chẳng ai khen!', '表扬 is praise. Nobody praises a letter that came back!')] } },
+  { strip: 'xaseqa', start: '她今天□得很好！', want: '表现', signs: ['表现', '压力', '期末'], line: 'rv_s76_seq_perform', words: ['表现'], about: V('Tiểu Thụy ngồi thi, đầy ngôi sao.', 'Xiaorui sits the exam, with stars all round.'), said: V('Đúng: em ấy THỂ HIỆN rất tốt! Ảnh tiếp theo.', 'Right: she PERFORMED well! Next picture.'),
+    oops: { 压力: ['xapressure', V('压力 là áp lực. “Áp lực rất tốt” nghe kỳ lắm!', '压力 is pressure. “Pressure very well” makes no sense!')], 期末: ['xafinal', V('期末 là cuối kỳ, một khoảng thời gian, không phải việc em ấy làm.', '期末 is the end of term, a time, and not something she does.')] } },
+  { strip: 'xaseqb', start: '她的考试□了！', want: '成功', signs: ['表扬', '成功', '奖学金'], line: 'rv_s76_seq_pass', words: ['成功'], about: V('Tờ bài thi và dấu tích xanh.', 'The exam paper with a green tick.'), said: V('Đúng: THÀNH CÔNG! Còn hai ảnh.', 'Right: SUCCESS! Two pictures left.'),
+    oops: { 表扬: ['xapraise', V('表扬 là khen. Người thì được khen, còn kỳ thi thì không.', '表扬 is praise. You praise a person, not an exam.')], 奖学金: ['xaaward', V('奖学金 là học bổng, một món tiền, đâu phải kết quả của kỳ thi!', '奖学金 is a scholarship, some money, and not how an exam went!')] } },
+  { strip: 'xaseqc', start: '考试成功了，可是寄信□了。', want: '失败', signs: ['失败', '优秀', '表扬'], line: 'rv_s76_seq_lost', words: ['失败'], about: V('Phong bì và mũi tên quay ngược, có dấu gạch.', 'An envelope with an arrow turning back, and a cross.'), said: V('Đúng: GỬI THẤT BẠI! Ảnh cuối.', 'Right: the SENDING FAILED! Last picture.'),
+    oops: { 优秀: ['xaexcellent', V('优秀 là xuất sắc. Phong bì có dấu gạch đỏ, xuất sắc chỗ nào!', '优秀 is excellent. The envelope has a red cross: nothing excellent there!')], 表扬: ['xapraise', V('表扬 là khen. Thư quay về thì chẳng ai khen!', '表扬 is praise. Nobody praises a letter that came back!')] } },
   { strip: 'xaseqd', start: '她□了奖学金。', want: '获得', also: ['取得'], signs: ['表现', '取得', '获得'], line: 'rv_s76_seq_won', words: ['获得'], about: V('Tiểu Thụy bên phong bì 奖学金.', 'Xiaorui beside the 奖学金 envelope.'), said: V('', ''),
     oops: { 表现: ['xaperform', V('表现 là thể hiện. Học bổng thì người ta nhận, không “thể hiện”!', '表现 is to perform. You receive a scholarship: you don’t “perform” it!')] } },
 ];
@@ -534,7 +534,7 @@ const certificates = (): Step => found({
   name: V('Bốn tấm giấy khen', 'Four certificates'), label: V('Tìm giấy khen của Tiểu Thụy', 'Find Xiaorui’s certificate'), button: V('Tấm này', 'This one'),
   say: V('Bốn tấm giấy khen còn trống chữ khen. Tấm nào đề tên 小瑞?', 'Four certificates, and none has its award word yet. Which one is made out to 小瑞?'),
   after: V('Đúng là của 小瑞! Giờ viết chữ khen lên nào.', 'This one is for 小瑞! Now write the award word on it.'),
-  items: [['man', 'xacertman'], ['an', 'xacertan'], ['rui', 'xacertrui'], ['yu', 'xacertyu']], want: 'rui', win: 'xacertrui', line: 'rv_s76_cert', next: 'rv_s76c_write',
+  items: [['man', 'xacertman'], ['rui', 'xacertrui'], ['an', 'xacertan'], ['yu', 'xacertyu']], want: 'rui', win: 'xacertrui', line: 'rv_s76_cert', next: 'rv_s76c_write',
   no: V('Tên trên tấm này không phải 小瑞. Đọc tên lại cho kỹ rồi chọn nhé!', 'The name on this one is not 小瑞. Read the names again, and choose!'),
 });
 
