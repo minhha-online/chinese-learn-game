@@ -81,7 +81,7 @@ for (const [from, step, calls, off] of ROUTES) test(`${step}: what is heard name
 
 /** Steps that finish a sentence about a scene: what is right, what else is right, and what is not. A wrong one changes nothing, and says why. */
 const CHOSEN: [string, [string, string[], string[]][]][] = [
-  ['rv_s76c_words', [['表现', [], ['批评', '紧张']], ['成功', [], ['失败', '压力']], ['失败', [], ['成功', '表扬']], ['获得', ['取得'], ['表现']]]],
+  ['rv_s76c_words', [['表现', [], ['压力', '期末']], ['成功', [], ['表扬', '奖学金']], ['失败', [], ['优秀', '表扬']], ['获得', ['取得'], ['表现']]]],
 ];
 for (const [step, rounds] of CHOSEN) test(`${step}: every wrong choice is answered in its own way, and only a right one goes on`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
@@ -203,7 +203,7 @@ for (const [name, viewport] of SCREENS) for (const { first, last } of CHAPTERS) 
 });
 
 /** One paper of four: it asks for no word, so it counts for none, and a wrong one says why. */
-for (const [from, step, ids, right, line, wrong] of [['rv_s76b_feedback', 'rv_s76b_award', ['mid', 'fin', 'award', 'rule'], 'award', '奖学金是给她的', 'con dấu đỏ'], ['rv_s76c_words', 'rv_s76c_cert', ['man', 'an', 'rui', 'yu'], 'rui', '这一张是小瑞的', 'Tên trên tấm này']] as const) test(`${step}: only the right paper is taken, and it counts for no word`, async ({ page }) => {
+for (const [from, step, ids, right, line, wrong] of [['rv_s76b_feedback', 'rv_s76b_award', ['mid', 'fin', 'award', 'rule'], 'award', '奖学金是给她的', 'con dấu đỏ'], ['rv_s76c_words', 'rv_s76c_cert', ['man', 'rui', 'an', 'yu'], 'rui', '这一张是小瑞的', 'Tên trên tấm này']] as const) test(`${step}: only the right paper is taken, and it counts for no word`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step: from }); await p.until(step, 30); await p.wait(40);
   const s = await p.state(), before = await kept(page, 'picnic');
   expect(s.kind).toBeFalsy(); expect(s.targets.map(t => [t.id, t.right])).toEqual(ids.map(id => [id, id === right]));
