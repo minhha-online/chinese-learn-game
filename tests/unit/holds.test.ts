@@ -93,4 +93,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['面前', '前面'], ['表演', '节目'], ['声', '声音'], ['难过', '哭'], ['感到', '觉得'], ['身边', '旁边'], ['发现', '看见']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['面前', '后面'], ['身边', '面前'], ['耳朵', '耳机'], ['难过', '生气'], ['哭', '生气'], ['难听', '好听'], ['好像', '突然'], ['照相', '画']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the family album (Stage 45)', () => {
+    for (const [a, b] of [['阿姨', '女人'], ['叔叔', '男人'], ['老人', '老'], ['姐妹', '姐姐'], ['夫妻', '爱人'], ['前天', '以前'], ['后年', '以后'], ['旧', '老']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['男人', '女人'], ['阿姨', '叔叔'], ['年轻', '老'], ['前年', '前天'], ['后年', '后天'], ['以前', '以后'], ['结婚', '出生'], ['旧', '新'], ['夫妻', '姐妹']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

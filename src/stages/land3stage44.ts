@@ -457,7 +457,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Người cười sau máy ảnh là cô Lâm, chưa bao giờ có mặt trong ảnh mình chụp. Rồi một giọng lớn tuổi gọi cô: “Em ơi!” Bàn tay kia chìa ra chính là để kéo cô vào. Cô họa sĩ vẽ lại: cả nhà cùng cười!', 'The one laughing behind the camera is Lin, who is never in her own pictures. Then an older voice calls her “little sister”. That hand was reaching out to pull her in! And the painter starts again: a family that laughs.'),
   })), true),
   l3s44c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(LENS_C, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s44a_intro') }],
+    who: 'wukong', read: true, apart: true, next: 'l3s45a_intro', watch: () => ROOM, card: () => wonCard(LENS_C, g), buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s44a_intro') }],
     enter: () => { show('zlalbum', -3.2, -3.3, .95); pair('cheer', 'cheer'); tomorrow(...LENS_C); sfx.win(); later(.6, () => say(lineOf('l3s44_t_laugh'))); },
     say: V('Khung phim cuối giữ được rồi! Trong album có một bà mặc áo giống hệt cô Lâm. Mai mình đi tìm bà nhé!', 'The last frame is saved! In the album is a woman in a coat just like Lin’s. Tomorrow we look for her!'),
   }, true),

@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -314,6 +314,12 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     for (const s of [-1, 1]) { M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(b, tube(.13, .13, .1, 16), 0x1f9d9a, s * .25, 1.14, .2, 0, 0, Math.PI / 2 - s * .3); } M(b, ring(.27, .04), C.ink, 0, 1.17, .02, Math.PI / 2);
     for (const [x, y, c] of [[-.12, .74, C.verm], [.1, .9, 0x2f8fd0], [.17, .64, C.gold], [-.17, .96, 0x35b86a]]) M(b, ball(.05, 10), c, x, y, .3, 0, 0, 0, [1.2, 1, .5]); M(h, wire('smilepa', [[-.06, .16, .33], [0, .135, .345], [.06, .16, .33]], .014), C.verm);
     const st = G(j.armR, .02, -.5, .08); M(st, tube(.022, .022, .5, 8), C.wood, 0, .08, 0, .5); M(st, ball(.045, 10), 0x2f8fd0, 0, .31, .13, 0, 0, 0, [.8, 1.5, .8]); return g;
+  } },
+  /** Teacher Lin's elder sister (Stage 45): the checked coat that both of them wore, grey in her hair, and a wooden spoon in her belt. */
+  linsis: { size: 1, make() {
+    const { g, b, h } = person({ id: 'linsis', long: 1, wide: .31, shape: gown, coat: cloth('linsis', '#c8452e', '#ffe08a', 'grid', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xc8452e, skin: 0xf6cfa4, belt: [C.cream, .3, .86], brow: 0x6a5a6a, mood: .02 });
+    M(h, ball(.37, 22), 0x4a3440, 0, .37, -.08); for (const s of [-1, 1]) { M(h, ball(.13, 12), 0xb9b3c4, s * .27, .42, .12, 0, 0, 0, [.7, 1.2, .9]); M(h, ball(.14, 12), 0x4a3440, s * .3, .08, -.1, 0, 0, 0, [.8, 1.5, .8]); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(b, tube(.025, .025, .5, 8), C.wood, .22, .98, .27, 0, 0, -.25); M(b, ball(.08, 12), C.wood, .28, 1.24, .27, 0, 0, 0, [1, 1.3, .5]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
   seller: { size: 1.04, make() {
