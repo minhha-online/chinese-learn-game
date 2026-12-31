@@ -14,6 +14,8 @@
     "test": "npm run test:unit && npm run test:e2e",
     "test:unit": "vitest run",
     "test:e2e": "npm run build && npm run build:single && playwright test",
+    "index:stages": "node tools/stages/stages.mjs index",
+    "check:stages": "node tools/stages/stages.mjs check && node --test tools/stages/stages.test.mjs",
     "smoke": "npm run build && playwright test --grep @boot"
   },
   "devDependencies": {
