@@ -38,12 +38,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      # Public settings only (repository variables, not secrets). Without all three the game saves in the browser, as before.
+      # Public settings only, never a secret: the publishable key is made to be read. A repository variable replaces each default.
+      # VITE_ACCOUNTS: test signs in only on the address with ?accounts=on; on signs in for everyone (docs/accounts-runbook.md).
       - run: npm run build
         env:
-          VITE_ACCOUNTS: ${{ vars.VITE_ACCOUNTS }}
-          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          VITE_ACCOUNTS: ${{ vars.VITE_ACCOUNTS || 'test' }}
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || 'https://grlyrhvvupdamuvqosiu.supabase.co' }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_nCuZak7eSksjJtsRp4FY8g_XB7a2i0x' }}
           VITE_SUPABASE_GOOGLE: ${{ vars.VITE_SUPABASE_GOOGLE }}
           VITE_SUGGESTIONS: ${{ vars.VITE_SUGGESTIONS }}
       - uses: actions/configure-pages@v5
