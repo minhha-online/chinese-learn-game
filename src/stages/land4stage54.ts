@@ -585,7 +585,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Bạn ấy là Tiểu Mãn, người đưa thư nhỏ tuổi nhất làng Tiếng Vọng. An trải tấm bản đồ mưa ra tìm. Sông có, núi có, làng nào cũng có. Chỉ riêng chỗ ấy là một khoảng trắng.', 'She is Xiaoman, the youngest mail carrier in Echo Village. An unrolls the map of the rain to look for it. The river is there, and every other village too. But in that one place the map is blank.'),
   })), .55),
   rv_s54c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PRINT_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s55a_intro', watch: () => ROOM, card: () => wonCard(PRINT_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s54a_intro') }],
     enter: () => { show('wkradio', -2.8, -3.9, .95); an(-.5, -2.7, { r: .2, mood: 'cheer' }); it(1.5, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...PRINT_C); sfx.win(); later(.6, () => say(lineOf('rv_s54_mine'))); },
     say: V('Đường dây đã thông, và Tiểu Mãn đang chờ! Nhưng làm sao tới được một ngôi làng không có trên bản đồ? Hôm khác mình đi tìm nhé!', 'The line is open, and Xiaoman is waiting! But how do you reach a village that is on no map? Let’s find out another day!'),

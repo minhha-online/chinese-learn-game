@@ -129,4 +129,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['底下', '底'], ['查看', '查找'], ['忽然', '突然'], ['消息', '信'], ['查看', '看']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['步', '片'], ['老虎', '熊'], ['土', '底'], ['响', '发出'], ['到底', '底下'], ['地址', '联系']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the atlas (Stage 55)', () => {
+    for (const [a, b] of [['大约', '左右'], ['大约', '大概'], ['家乡', '老家'], ['城', '城市'], ['周围', '附近'], ['距离', '离']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['东部', '西部'], ['南部', '北部'], ['市区', '郊区'], ['城', '村'], ['周围', '对面'], ['公里', '大约'], ['眼前', '周围']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

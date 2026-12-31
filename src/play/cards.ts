@@ -1053,6 +1053,35 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 49, The quiet bank.
   // Stage 51, The line under the picture.
   // Stage 53, One second after.
+  // Stage 55, A village under a dot (HSK 4).
+  城: P('<path d="M6 92V34H18V46H30V34H42V46H58V34H70V46H82V34H94V92H62V74Q62 62 50 62Q38 62 38 74V92Z"/>', '土 đất đắp thành tường + 成 cho âm: bức tường quanh THÀNH PHỐ.', '土 earth, piled up into a wall + 成 for the sound: the wall round a CITY.'),
+  村: P('<path d="M4 92V62L22 44L40 62V92ZM34 40L50 24L66 40V52H48ZM60 92V62L78 44L96 62V92ZM42 92V70H58V92Z"/>', '木 cây + 寸 cho âm: vài nóc nhà nép dưới hàng cây, ngôi LÀNG.', '木 trees + 寸 for the sound: a few roofs among the trees, a VILLAGE.'),
+  家乡: W('<path d="M8 46L50 12L92 46M20 38V90H80V38M50 80Q28 64 34 52Q42 44 50 56Q58 44 66 52Q72 64 50 80"/>', '家 nhà + 乡 làng quê: nơi mình lớn lên, QUÊ HƯƠNG.', '家 home + 乡 the country: the place you grew up in, your HOMETOWN.'),
+  农村: W('<path d="M4 92H96M10 78H90M18 64H82M30 50V30M30 40Q16 38 18 24Q30 24 30 40M66 50V22L82 8L96 22V50Z"/>', '农 việc đồng áng + 村 làng: ruộng và làng, NÔNG THÔN.', '农 farming + 村 village: fields and villages, the COUNTRYSIDE.'),
+  老家: W('<path d="M10 50L50 16L90 50M22 42V90H78V42M42 90V64H58V90M70 30V12H80V38"/>', '老 xưa, cũ + 家 nhà: ngôi nhà xưa của gia đình, QUÊ NHÀ.', '老 old + 家 home: the old home of the family, one’s HOMETOWN.'),
+  北部: W('<path d="M10 90H90V56H10ZM10 48H90V10H10ZM50 40V20M38 30L50 18L62 30" /><path d="M16 20H30M16 34H26M72 20H84M76 34H84"/>', '北 bắc + 部 phần: phần ở phía bắc, MIỀN BẮC.', '北 north + 部 a part: the NORTHERN PART.'),
+  南部: W('<path d="M10 10H90V44H10ZM10 52H90V90H10ZM50 60V82M38 72L50 84L62 72" /><path d="M16 64H28M16 78H26M72 64H84M76 78H84"/>', '南 nam + 部 phần: phần ở phía nam, MIỀN NAM.', '南 south + 部 a part: the SOUTHERN PART.'),
+  东部: W('<path d="M10 10H46V90H10ZM54 10H90V90H54ZM62 50H80M72 38L84 50L72 62" /><path d="M62 22H82M62 78H82"/>', '东 đông + 部 phần: phần ở phía đông, MIỀN ĐÔNG.', '东 east + 部 a part: the EASTERN PART.'),
+  西部: W('<path d="M54 10H90V90H54ZM10 10H46V90H10ZM38 50H18M28 38L16 50L28 62" /><path d="M18 22H38M18 78H38"/>', '西 tây + 部 phần: phần ở phía tây, MIỀN TÂY.', '西 west + 部 a part: the WESTERN PART.'),
+  区: P('<path d="M8 8H92V20H20V80H92V92H8ZM32 34H48V68H32ZM56 28H72V68H56ZM78 42H92V68H78Z"/>', '匚 một đường viền, bên trong là mọi thứ: một KHU.', '匚 a border, and all that lies inside it: a DISTRICT, an area.'),
+  市区: W('<path d="M4 92H96M12 92V48H32V92M40 92V14H62V92M70 92V34H88V92M50 26V32M50 44V50M50 62V68M22 60V66M78 48V54"/>', '市 chợ, thành phố + 区 khu: khu đông đúc nhất, KHU TRUNG TÂM.', '市 market, city + 区 area: the busiest part, DOWNTOWN.'),
+  郊区: W('<path d="M4 92H96M10 92V66L24 54L38 66V92M58 92V74M58 74Q42 70 46 54Q50 40 58 40Q66 40 70 54Q74 70 58 74M84 92V78M84 78Q74 74 76 62Q80 52 84 52Q90 52 92 62Q94 74 84 78"/>', '郊 ngoài thành + 区 khu: nhà thưa, cây nhiều, NGOẠI Ô.', '郊 outside the walls + 区 area: few houses and many trees, the SUBURBS.'),
+  街道: W('<path d="M28 92L42 10M72 92L58 10M50 90V74M50 60V48M50 36V26M4 40H20V70H4M96 40H80V70H96"/>', '街 phố + 道 đường: con đường có nhà hai bên, ĐƯỜNG PHỐ.', '街 street + 道 way: a road with houses on both sides, a STREET.'),
+  对面: W('<path d="M6 80V46L22 32L38 46V80ZM62 80V46L78 32L94 46V80ZM42 58H58M52 50L60 58L52 66M48 50L40 58L48 66"/>', '对 hướng vào nhau + 面 mặt: mặt nhìn mặt, ĐỐI DIỆN.', '对 turned to each other + 面 face: face to face, OPPOSITE.'),
+  周围: W('<circle cx="50" cy="50" r="10"/><path d="M50 14V26M50 74V86M14 50H26M74 50H86M24 24L33 33M67 67L76 76M76 24L67 33M33 67L24 76"/>', '周 một vòng + 围 quây lại: bốn phía XUNG QUANH.', '周 a full round + 围 to surround: on every side, AROUND.'),
+  眼前: W('<path d="M6 50Q28 22 50 50Q28 78 6 50Z"/><circle cx="28" cy="50" r="7"/><path d="M58 50H74M82 34V66"/>', '眼 mắt + 前 trước: ngay TRƯỚC MẮT.', '眼 eye + 前 in front: right BEFORE YOUR EYES, at hand.'),
+  左右: W('<path d="M50 14V86M38 50H10M22 38L10 50L22 62M62 50H90M78 38L90 50L78 62"/>', '左 trái + 右 phải: xê dịch một chút sang hai bên, KHOẢNG chừng ấy. Đứng SAU con số.', '左 left + 右 right: a little to either side, ABOUT that much. It comes AFTER the number.'),
+  距离: W('<path d="M10 24V76M90 24V76M18 50H82M28 40L18 50L28 60M72 40L82 50L72 60"/>', '距 cách + 离 rời: từ đây tới đó, KHOẢNG CÁCH.', '距 apart + 离 away from: from here to there, the DISTANCE.'),
+  公里: W('<path d="M22 92V14H78V54H22M34 26V42M34 34L44 26M36 34L44 42M52 42V28L58 36L64 28V42"/>', '公 chung + 里 dặm: thước đo đường dài, KI-LÔ-MÉT.', '公 common to all + 里 a mile: the measure of long roads, a KILOMETER.'),
+  大约: W('<path d="M14 40Q32 20 50 40Q68 60 86 40M14 66Q32 46 50 66Q68 86 86 66"/>', '大 đại khái + 约 ước chừng: KHOẢNG chừng ấy. Đứng TRƯỚC con số.', '大 roughly + 约 to reckon: ABOUT that much. It comes BEFORE the number.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1064,6 +1093,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 52: 先 of 选, the right side of 择, the mouth and line inside 或, the sun of 者, the mouth of 如, 白 of 怕, the two drops of 办 */ 选: [0, 1, 2, 3, 4, 5], 择: [3, 4, 5, 6, 7], 或: [1, 2, 3, 4], 者: [4, 5, 6, 7], 怕: [3, 4, 5, 6, 7], 办: [2, 3],
   /* Stage 53: 日 on top of 最; the heart 心 of 愿 */ 愿: [10, 11, 12, 13],
   /* Stage 54: the side that is not shared: 见 of 现, 旦 of 查, 戈 of 找, 青 of 猜, 向 of 响, 关 of 联, 止 of 址 */ 查: [4, 5, 6, 7, 8], 找: [3, 4, 5, 6], 猜: [3, 4, 5, 6, 7, 8, 9, 10], 响: [3, 4, 5, 6, 7, 8], 联: [6, 7, 8, 9, 10, 11], 址: [3, 4, 5, 6],
+  /* Stage 55: the side that is not shared: 寸 of 村, 阝 of 部 and 郊, 圭 of 街, 寸 of 对, 吉 of 周, 韦 of 围, 巨 of 距, 勺 of 约 */ 村: [4, 5, 6], 部: [8, 9], 郊: [6, 7], 对: [2, 3, 4], 周: [2, 3, 4, 5, 6, 7], 围: [2, 3, 4, 5], 距: [7, 8, 9, 10], 约: [3, 4, 5],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],

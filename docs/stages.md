@@ -64,6 +64,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 52 | [The invitation that can say no](../design/stage-52-plan.md) | [land3stage52](../src/stages/land3stage52.ts) | [shutter](../src/world/shutter.ts) | [shutter](../data/stages/shutter_lines.json) | [land3stage52](../tests/integration/land3stage52.spec.ts) | l3s52a, l3s52b, l3s52c |
 | 53 | [One second after](../design/stage-53-plan.md) | [land3stage53](../src/stages/land3stage53.ts) | [portrait](../src/world/portrait.ts) | [portrait](../data/stages/portrait_lines.json) | [land3stage53](../tests/integration/land3stage53.spec.ts) | l3s53a, l3s53b, l3s53c |
 | 54 | [The print that walks](../design/stage-54-plan.md) | [land4stage54](../src/stages/land4stage54.ts) | [prints](../src/world/prints.ts) | [prints](../data/stages/prints_lines.json) | [land4stage54](../tests/integration/land4stage54.spec.ts) | rv_s54a, rv_s54b, rv_s54c |
+| 55 | [A village under a dot](../design/stage-55-plan.md) | [land4stage55](../src/stages/land4stage55.ts) | [atlas](../src/world/atlas.ts) | [atlas](../data/stages/atlas_lines.json) | [land4stage55](../tests/integration/land4stage55.spec.ts) | rv_s55a, rv_s55b, rv_s55c |
 <!-- /stages -->
 
 ## What to open next

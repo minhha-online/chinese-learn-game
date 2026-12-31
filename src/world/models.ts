@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -360,6 +360,15 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(h, ball(.37, 22), 0xf2eee6, 0, .4, -.1); for (const [x, y, z, r] of [[-.3, .5, -.02, .15], [.3, .5, -.02, .15], [-.17, .68, -.02, .16], [.17, .68, -.02, .16], [0, .74, -.06, .16]]) M(h, ball(r, 14), 0xf2eee6, x, y, z);
     for (const s of [-1, 1]) { M(h, tube(.1, .1, .02, 24), C.dark, s * .135, .33, .345, Math.PI / 2); M(h, tube(.082, .082, .03, 24), 0xdff0fa, s * .135, .33, .345, Math.PI / 2); M(b, cone(.075, .17, 10), 0x3f9a62, s * .085, 1.21, .27, 0, 0, s * Math.PI / 2); M(b, box(.11, .4, .04), 0x8a5a2c, s * .15, 1, .28, -.12, 0, s * .28); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); } M(h, box(.08, .02, .02), C.dark, 0, .34, .36); M(b, ball(.045, 10), 0x2c6a44, 0, 1.21, .29); M(b, box(.18, .36, .03), 0xffffff, 0, 1.02, .27, -.12);
     M(j.armL, tube(.035, .035, .24, 8), C.wood, 0, -.42, .12); M(j.armL, cone(.15, .26, 18), C.gold, 0, -.62, .12); M(j.armL, ball(.045, 8), C.dark, 0, -.76, .12); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** Xiaoman's paper likeness (Stage 55): a flat cut-out with a white edge, of a child with a green post cap and a bag with a fish on it. She herself is far away. */
+  likeness: { size: .62, make() {
+    const { g, b, h, j } = person({ id: 'likeness', long: 1, wide: .3, shape: gown, coat: 0x2f9a72, legs: C.cream, cuff: C.cream, sleeve: 0x2f9a72, skin: 0xf9cda4, belt: [0x8a5a2c, .29, .86], mood: -.06 });
+    M(h, ball(.36, 22), 0x4a2a1c, 0, .36, -.08); for (const s of [-1, 1]) { M(h, ball(.12, 12), 0x4a2a1c, s * .36, .1, -.04); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(h, tube(.34, .37, .2, 24), 0x2f9a72, 0, .62, 0); M(h, tube(.3, .3, .05, 24), 0x2f9a72, 0, .52, .2, .2); M(h, ball(.07, 12), C.gold, 0, .64, .36);
+    M(b, box(.07, .8, .05), 0x8a5a2c, 0, .86, .32, -.15, 0, .62); M(b, box(.42, .32, .12), 0xb8743a, .3, .52, .36); M(b, ball(.09, 12), C.gold, .28, .52, .43, 0, 0, 0, [1.3, .7, .3]); M(b, cone(.06, .12, 4), C.gold, .42, .52, .43, 0, 0, Math.PI / 2, [1, 1, .4]);
+    M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm);
+    M(b, ball(.56, 26), 0xffffff, 0, .56, -.1, 0, 0, 0, [1, 1.12, .06]); M(h, ball(.5, 26), 0xffffff, 0, .36, -.2, 0, 0, 0, [1, 1.05, .06]); j.body.scale.z = .3; return g;
   } },
   /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
   seller: { size: 1.04, make() {
