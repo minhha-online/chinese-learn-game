@@ -9,7 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 41, The borrowed ending | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 40 (`l3s40c_end -> l3s41a_intro`, [plan](design/stage-41-plan.md)): the build, the unit tests, its own browser tests, the end of Stage 40 and the story test pass. Waiting for **Test game** on `main`. Its last step is `l3s41c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 42, The other winner | doing | Claude, 2026-12-30 | **Connecting now: Claude, scheduled, 2026-12-31 09:58 UTC.** Built and tested on branch `claude/project-thread-lndyxd-stage-42` ([plan](design/stage-42-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 41, whose `l3s41c_end` must lead on to `l3s42a_intro`; add its three chapters to the story test then. Not checked by a person: voice, Vietnamese and how it plays |
 | Stage 43, The visitor's toothbrush | doing | Claude, 2026-12-30 | Built and tested on branch `claude/project-thread-vpd3ir-stage-43` ([plan](design/stage-43-plan.md)): its own 167 browser tests, the unit tests and the build pass. Waiting its turn: connects after Stage 42. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
 | Stage 44, A laugh behind the lens | doing | Claude, 2026-12-30 | Built and tested on branch `claude/nice-cerf-fu30i5` ([plan](design/stage-44-plan.md)): the build, the unit tests, its own browser tests and the story test pass there, and so do the older stages' tests of finishing a chapter and of cards, which share code with it. Waiting its turn: connects after Stage 43, whose last step must lead on to `l3s44a_intro`; add its three chapters to the story test then. The branch also loads HSK 3 words and changes shared files, to reconcile with the stages before it. Not checked by a person: voice, Vietnamese and 20 Hán Việt readings, a real phone |
@@ -88,7 +87,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 38, The panda's second shadow | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 39, Four seasons before lunch | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 40, The class that never graduates | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| 41, The borrowed ending | doing | - | See "Going on now" |
+| 41, The borrowed ending | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 42, The other winner | doing | - | See "Going on now" |
 | 43, The visitor's toothbrush | doing | - | See "Going on now" |
 | 44, A laugh behind the lens | doing | - | See "Going on now" |
@@ -181,11 +180,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude, scheduled: Stage 41 is on `main` after Stage 40; every test passed there.
 - 2026-12-31, Claude: claimed Stage 74.
 - 2026-12-31, Claude: Stage 69 is built and tested on its branch and waits its turn after Stage 68.
 - 2026-12-31, Claude: claimed Stage 73.
 - 2026-12-31, Claude: Stage 71 is built and tested on its branch and waits its turn after Stage 70.
-- 2026-12-31, Claude, scheduled: **Test game** fails on `main` since `fb2f66f7` (word-review P2, the old tree; `house.spec.ts` f_hunt), so no stage can connect. Not migration 3.2, as said before. The word-review job is asked to fix it: [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4).
 - 2026-12-31, Claude: claimed Stage 72.
 - 2026-12-31, Claude: Stage 68 is built and tested on its branch and waits its turn after Stage 67.
 - 2026-12-31, Claude: claimed Stage 71.
