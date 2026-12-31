@@ -9,11 +9,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 59, The suitcase in the sky | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-59` ([plan](design/stage-59-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 58, whose `rv_s58c_end` must lead on to `rv_s59a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 待 dāi, 背 bēi, 过安检 and 还得 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
-| Stage 60, Twenty keys and no guests | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-60` ([plan](design/stage-60-plan.md)): its own 161 browser tests (2 failed at first, as those tests were set up wrong; they passed after the fix), the unit tests and the build pass there. Waiting its turn: connects after Stage 59, whose `rv_s59c_end` must lead on to `rv_s60a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 空 kòng alone is read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
-| Stage 61, Return to nobody | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-61` ([plan](design/stage-61-plan.md)): its own 159 browser tests (the run was cut off by a usage limit and finished in a second run), the unit tests and the build pass there. Waiting its turn: connects after Stage 60, whose `rv_s60c_end` must lead on to `rv_s61a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 没收到 and 得拿去 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
-| Stage 62, The waterfall on a stamp | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-6gy73z` ([plan](design/stage-62-plan.md)): its own 159 browser tests (one sentence was reworded after the first run so that it wraps well on a phone, and the 39 tests of its first chapter were run again), the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 61, whose `rv_s61c_end` must lead on to `rv_s62a_intro`; add its three chapters to the story test then. It reuses the boat of `src/world/ferry.ts`. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
-| Stage 63, Rain on a dry day | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vpd3ir-stage-63` ([plan](design/stage-63-plan.md)). Built there: three chapters, 20 new words, voices; its 160 browser tests and 186 unit tests passed. Waiting its turn: connects after Stage 62. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
+| Stage 59, The suitcase in the sky | doing | Claude, 2026-12-31 | **Connecting now: Claude, scheduled, 2026-12-31 21:33 UTC.** Built and tested on branch `claude/project-thread-lndyxd-stage-59` ([plan](design/stage-59-plan.md)): its own 159 browser tests, the unit tests and the build pass there. Waiting its turn: connects after Stage 58, whose `rv_s58c_end` must lead on to `rv_s59a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 待 dāi, 背 bēi, 过安检 and 还得 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
+| Stage 60, Twenty keys and no guests | doing | Claude, 2026-12-31 | **Connecting now: Claude, scheduled, 2026-12-31 21:33 UTC.** Built and tested on branch `claude/project-thread-lndyxd-stage-60` ([plan](design/stage-60-plan.md)): its own 161 browser tests (2 failed at first, as those tests were set up wrong; they passed after the fix), the unit tests and the build pass there. Waiting its turn: connects after Stage 59, whose `rv_s59c_end` must lead on to `rv_s60a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 空 kòng alone is read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
+| Stage 61, Return to nobody | doing | Claude, 2026-12-31 | **Connecting now: Claude, scheduled, 2026-12-31 21:33 UTC.** Built and tested on branch `claude/project-thread-lndyxd-stage-61` ([plan](design/stage-61-plan.md)): its own 159 browser tests (the run was cut off by a usage limit and finished in a second run), the unit tests and the build pass there. Waiting its turn: connects after Stage 60, whose `rv_s60c_end` must lead on to `rv_s61a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 没收到 and 得拿去 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
+| Stage 62, The waterfall on a stamp | doing | Claude, 2026-12-31 | **Connecting now: Claude, scheduled, 2026-12-31 21:33 UTC.** Built and tested on branch `claude/project-thread-6gy73z` ([plan](design/stage-62-plan.md)): its own 159 browser tests (one sentence was reworded after the first run so that it wraps well on a phone, and the 39 tests of its first chapter were run again), the story test, the unit tests and the build pass there. Waiting its turn: connects after Stage 61, whose `rv_s61c_end` must lead on to `rv_s62a_intro`; add its three chapters to the story test then. It reuses the boat of `src/world/ferry.ts`. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
+| Stage 63, Rain on a dry day | doing | Claude, 2026-12-31 | **Connecting now: Claude, scheduled, 2026-12-31 21:33 UTC.** On branch `claude/project-thread-vpd3ir-stage-63` ([plan](design/stage-63-plan.md)). Built there: three chapters, 20 new words, voices; its 160 browser tests and 186 unit tests passed. Waiting its turn: connects after Stage 62. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 64, Breakfast at midnight | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-b7tkkh` ([plan](design/stage-64-plan.md)), which starts from the Stage 63 branch: three chapters, 20 new words, voices. Its 160 browser tests, the story test, the 187 unit tests and the build pass there. Waiting its turn: connects after Stage 63, whose `rv_s63c_end` must lead on to `rv_s64a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 65, The missing flavour | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-rrki91` ([plan](design/stage-65-plan.md)), which starts from the Stage 64 branch: three chapters, 20 new words, voices. Its 164 browser tests, the story test, the 188 unit tests and the build pass there. Waiting its turn: connects after Stage 64, whose `rv_s64c_end` must lead on to `rv_s65a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 66, Two prices for one packet | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-fwpfjj` ([plan](design/stage-66-plan.md)), which starts from the Stage 65 branch: three chapters, 20 new words, voices. Its 167 browser tests (8 failed at first, one cause in the third chapter; the 60 tests of that chapter passed after the fix, the other 107 were not run again), the story test, the 189 unit tests and the build pass there. Waiting its turn: connects after Stage 65, whose `rv_s65c_end` must lead on to `rv_s66a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
@@ -50,10 +50,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 97, If the line is quiet | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-v29kiv` ([plan](design/stage-97-plan.md)), which starts from the Stage 91 branch: three chapters, 20 new words, voices. The build, the 205 unit tests, its 178 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 96, whose `rv_s96c_end` must lead on to `rv_s97a_intro`; add its three chapters to the story test then. Stage 98 follows from `rv_s97c_end`, which only replays for now. New: `src/world/firststation.ts`, added through `addScene` (its props are named `s97_…`), so `src/world/picnic.ts` changes only by the commit from `main` that brings `addScene`. It uses the figures `reporter` and `graduate`. It was built without the Stage 84-86, 88-90 and 92-96 branches: join `src/play/cards.ts` (a key in `PARTS` may be there twice) and `src/game/holds.ts` when connecting. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 98, The extra copy | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-wwoydk` ([plan](design/stage-98-plan.md)), which starts from the Stage 93 branch: three chapters, 20 new words, voices. The build, the 201 unit tests, its 168 browser tests and the story test pass there (after the last fixes, the 40 tests they concern were run again; the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 97, whose `rv_s97c_end` must lead on to `rv_s98a_intro`; add its three chapters to the story test then. Stage 99 is entered from `rv_s98c_end`, which only replays for now. New: `src/world/dispatch.ts` and the figures `dispatcher`, `hiker` and `cyclist`. Its scene uses `addScene`: `src/world/scenes.ts` and its hook in `src/world/picnic.ts` are copied from `main`, so keep `main`'s copy when merging. It was built without the Stage 89-92 and 94-97 branches, among others. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 99, The race with two finish lines | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-h3nqvd` ([plan](design/stage-99-plan.md)), which starts from the Stage 95 branch: three chapters, 20 new words, voices. The build, the 197 unit tests and the story test pass there; its browser tests ran with the story test (236 of 238 passed, 2 found the couriers hidden in one scene), and after the fixes the tests they concern were run again and passed. The story test does not play this stage yet, as it is not linked. Waiting its turn: connects after Stage 98, whose `rv_s98c_end` must lead on to `rv_s99a_intro`; add its three chapters to the story test then. Stage 100 is entered from `rv_s99c_end`, which only replays for now. New: `src/world/tworoutes.ts` and the figures `nightcourier` and `graduate` (the second copied from the Stage 87 branch). It was built without the Stage 88-93 and 96-98 branches, among others. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 100, A hundred voices | doing | Claude, 2026-12-31 | On branch `claude/project-thread-kkj104` ([plan](design/stage-100-plan.md)). Being built there; connects after Stage 99 |
+| Stage 100, A hundred voices | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-kkj104` ([plan](design/stage-100-plan.md)), which starts from the Stage 96 branch: three chapters, 20 new words, voices. The build, the 204 unit tests, its 191 browser tests and the story test pass there (2 of the 191, on the two readings of 为, passed after their setup was fixed; the story test does not play Stage 100 yet). Built without Stages 83, 85–87, 89–91, 93–95 and 97–99. Waiting its turn: connects after Stage 99, whose `rv_s99c_end` must lead on to `rv_s100a_intro`; add its three chapters to the story test then. Stage 101 is entered from `rv_s100c_end`, which only replays the stage for now. New files: `src/stages/land4stage100.ts`, `src/world/hundredvoices.ts` (installed with `addScene`), `data/stages/hundredvoices_lines.json`. It also changes `tools/voice/make_voice.py`, so that 为 wéi and 计划 are read right. Not checked by a person: voice, Vietnamese and Hán Việt, the look on a real phone |
 | Stage 101, The echo in the wire | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-kui7oc` ([plan](design/stage-101-plan.md)), which starts from the Stage 97 branch: three chapters, 20 new words, voices. The build, the 206 unit tests and the story test pass there; all 171 of its browser tests passed, after fixes and re-runs of the ones that failed. The story test does not play this stage yet, as it is not linked. Waiting its turn: connects after Stage 100, whose `rv_s100c_end` must lead on to `rv_s101a_intro`; add its three chapters to the story test then. Stage 102 is entered from `rv_s101c_end`, which only replays for now. New: `src/world/circuit.ts` and the figure `operator` (copied from the Stage 85 branch). It was built without the Stage 92-96 and 98-100 branches, among others. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 102, Lanterns on the night shift | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-gj4txb` ([plan](design/stage-102-plan.md)), which starts from the Stage 97 branch: three chapters, 20 new words, voices. The build, the 206 unit tests, its 176 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 101, whose `rv_s101c_end` must lead on to `rv_s102a_intro`; add its three chapters to the story test then. Stage 103 follows from `rv_s102c_end`, which only replays for now. New: `src/world/nightdock.ts`, added through `addScene` (its props are named `s102_…`); it uses small painters that this branch exports from Stage 97's `src/world/firststation.ts`, so keep those exports when merging. It uses the figures `villager` (the ferryman) and `likeness` (Xiaoman). It was built without the branches of Stages 84-86, 88-90, 92-96 and 98-101: join `src/play/cards.ts`, `src/game/holds.ts` and `tools/voice/make_voice.py` by hand. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 103, A letter addressed to you | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-acdfuv` ([plan](design/stage-103-plan.md)), which starts from the Stage 98 branch: three chapters, 17 new words, voices. The build and the 201 unit tests pass there, and so do its browser tests (after the last fixes only the tests they concern were run again). The story test was not run, as the stage is not linked yet. Waiting its turn: connects after Stage 102, whose `rv_s102c_end` must lead on to `rv_s103a_intro`; add its three chapters to the story test then. It ends Land 4: `rv_s103c_end` shows how many of the 997 words are learned, offers practice for missing ones, leads nowhere else and can be replayed. New: `src/world/lastwell.ts` (uses `addScene`); no new figures. Not checked: the voices, the Vietnamese, a real phone, how long it takes a person |
+| Stage 104, A boat in a boot | doing | Claude, 2026-12-31 | On branch `claude/project-thread-l27gaz` ([plan](design/stage-104-plan.md)). Being built there; connects after Stage 103 |
 
 ## Stages
 
@@ -162,6 +163,86 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 101, The echo in the wire | doing | - | See "Going on now" |
 | 102, Lanterns on the night shift | doing | - | See "Going on now" |
 | 103, A letter addressed to you | doing | - | See "Going on now" |
+| 104, A boat in a boot | doing | - | See "Going on now" |
+| 105, The silent oar | todo | - | [Plan](design/stage-105-plan.md) ready. Connect after Stage 104 |
+| 106, The return half | todo | - | [Plan](design/stage-106-plan.md) ready. Connect after Stage 105 |
+| 107, A crash in the margin | todo | - | [Plan](design/stage-107-plan.md) ready. Connect after Stage 106 |
+| 108, The day that took off twice | todo | - | [Plan](design/stage-108-plan.md) ready. Connect after Stage 107 |
+| 109, Addresses along a crease | todo | - | [Plan](design/stage-109-plan.md) ready. Connect after Stage 108 |
+| 110, Three forecasts and a monkey | todo | - | [Plan](design/stage-110-plan.md) ready. Connect after Stage 109 |
+| 111, A garden in the spine | todo | - | [Plan](design/stage-111-plan.md) ready. Connect after Stage 110 |
+| 112, The keeper who looked away | todo | - | [Plan](design/stage-112-plan.md) ready. Connect after Stage 111 |
+| 113, The night entrance | todo | - | [Plan](design/stage-113-plan.md) ready. Connect after Stage 112 |
+| 114, Who signed for me? | todo | - | [Plan](design/stage-114-plan.md) ready. Connect after Stage 113 |
+| 115, The room between pages | todo | - | [Plan](design/stage-115-plan.md) ready. Connect after Stage 114 |
+| 116, The shop that sells yesterday | todo | - | [Plan](design/stage-116-plan.md) ready. Connect after Stage 115 |
+| 117, A recipe for two kitchens | todo | - | [Plan](design/stage-117-plan.md) ready. Connect after Stage 116 |
+| 118, Four flavours of home | todo | - | [Plan](design/stage-118-plan.md) ready. Connect after Stage 117 |
+| 119, The anniversary that came early | todo | - | [Plan](design/stage-119-plan.md) ready. Connect after Stage 118 |
+| 120, Four names for two people | todo | - | [Plan](design/stage-120-plan.md) ready. Connect after Stage 119 |
+| 121, The loose knot | todo | - | [Plan](design/stage-121-plan.md) ready. Connect after Stage 120 |
+| 122, Costumes without owners | todo | - | [Plan](design/stage-122-plan.md) ready. Connect after Stage 121 |
+| 123, A house that fits a frame | todo | - | [Plan](design/stage-123-plan.md) ready. Connect after Stage 122 |
+| 124, An exhibition of absences | todo | - | [Plan](design/stage-124-plan.md) ready. Connect after Stage 123 |
+| 125, The painter's blind corner | todo | - | [Plan](design/stage-125-plan.md) ready. Connect after Stage 124 |
+| 126, The second after the shutter | todo | - | [Plan](design/stage-126-plan.md) ready. Connect after Stage 125 |
+| 127, A line too many | todo | - | [Plan](design/stage-127-plan.md) ready. Connect after Stage 126 |
+| 128, Rain like applause | todo | - | [Plan](design/stage-128-plan.md) ready. Connect after Stage 127 |
+| 129, The dragon's day off | todo | - | [Plan](design/stage-129-plan.md) ready. Connect after Stage 128 |
+| 130, Two curtain calls | todo | - | [Plan](design/stage-130-plan.md) ready. Connect after Stage 129 |
+| 131, The live replay | todo | - | [Plan](design/stage-131-plan.md) ready. Connect after Stage 130 |
+| 132, The winner who stopped | todo | - | [Plan](design/stage-132-plan.md) ready. Connect after Stage 131 |
+| 133, The exam with two keys | todo | - | [Plan](design/stage-133-plan.md) ready. Connect after Stage 132 |
+| 134, The voice in the type | todo | - | [Plan](design/stage-134-plan.md) ready. Connect after Stage 133 |
+| 135, A shelf for the same name | todo | - | [Plan](design/stage-135-plan.md) ready. Connect after Stage 134 |
+| 136, According to whom? | todo | - | [Plan](design/stage-136-plan.md) ready. Connect after Stage 135 |
+| 137, The missing measurement | todo | - | [Plan](design/stage-137-plan.md) ready. Connect after Stage 136 |
+| 138, How heavy is a sentence? | todo | - | [Plan](design/stage-138-plan.md) ready. Connect after Stage 137 |
+| 139, The reader with brass eyes | todo | - | [Plan](design/stage-139-plan.md) ready. Connect after Stage 138 |
+| 140, The shelf behind the screen | todo | - | [Plan](design/stage-140-plan.md) ready. Connect after Stage 139 |
+| 141, A search for nothing | todo | - | [Plan](design/stage-141-plan.md) ready. Connect after Stage 140 |
+| 142, Page two of the news | todo | - | [Plan](design/stage-142-plan.md) ready. Connect after Stage 141 |
+| 143, Most of which readers? | todo | - | [Plan](design/stage-143-plan.md) ready. Connect after Stage 142 |
+| 144, One more press run | todo | - | [Plan](design/stage-144-plan.md) ready. Connect after Stage 143 |
+| 145, A chair with a new address | todo | - | [Plan](design/stage-145-plan.md) ready. Connect after Stage 144 |
+| 146, The book nobody bought | todo | - | [Plan](design/stage-146-plan.md) ready. Connect after Stage 145 |
+| 147, The cost of one empty line | todo | - | [Plan](design/stage-147-plan.md) ready. Connect after Stage 146 |
+| 148, The parcel that chased the train | todo | - | [Plan](design/stage-148-plan.md) ready. Connect after Stage 147 |
+| 149, Please stay on the line | todo | - | [Plan](design/stage-149-plan.md) ready. Connect after Stage 148 |
+| 150, A signature on tracing paper | todo | - | [Plan](design/stage-150-plan.md) ready. Connect after Stage 149 |
+| 151, The alley above the alley | todo | - | [Plan](design/stage-151-plan.md) ready. Connect after Stage 150 |
+| 152, The rehearsal with no ending | todo | - | [Plan](design/stage-152-plan.md) ready. Connect after Stage 151 |
+| 153, The folded visitor pass | todo | - | [Plan](design/stage-153-plan.md) ready. Connect after Stage 152 |
+| 154, An editor's long night | todo | - | [Plan](design/stage-154-plan.md) ready. Connect after Stage 153 |
+| 155, A quiet page | todo | - | [Plan](design/stage-155-plan.md) ready. Connect after Stage 154 |
+| 156, The partner with sharp teeth | todo | - | [Plan](design/stage-156-plan.md) ready. Connect after Stage 155 |
+| 157, A lesson in stopping | todo | - | [Plan](design/stage-157-plan.md) ready. Connect after Stage 156 |
+| 158, Everyone in the chair | todo | - | [Plan](design/stage-158-plan.md) ready. Connect after Stage 157 |
+| 159, The city outside the border | todo | - | [Plan](design/stage-159-plan.md) ready. Connect after Stage 158 |
+| 160, When a rule becomes a habit | todo | - | [Plan](design/stage-160-plan.md) ready. Connect after Stage 159 |
+| 161, The two-column prototype | todo | - | [Plan](design/stage-161-plan.md) ready. Connect after Stage 160 |
+| 162, The fastest wrong answer | todo | - | [Plan](design/stage-162-plan.md) ready. Connect after Stage 161 |
+| 163, The pear with two labels | todo | - | [Plan](design/stage-163-plan.md) ready. Connect after Stage 162 |
+| 164, The receipt from before | todo | - | [Plan](design/stage-164-plan.md) ready. Connect after Stage 163 |
+| 165, Before anybody called me | todo | - | [Plan](design/stage-165-plan.md) ready. Connect after Stage 164 |
+| 166, The fan under the glass | todo | - | [Plan](design/stage-166-plan.md) ready. Connect after Stage 165 |
+| 167, Two currents in one hull | todo | - | [Plan](design/stage-167-plan.md) ready. Connect after Stage 166 |
+| 168, The page that would not burn | todo | - | [Plan](design/stage-168-plan.md) ready. Connect after Stage 167 |
+| 169, What if both happened? | todo | - | [Plan](design/stage-169-plan.md) ready. Connect after Stage 168 |
+| 170, The line between editions | todo | - | [Plan](design/stage-170-plan.md) ready. Connect after Stage 169 |
+| 171, The delegate who stepped down | todo | - | [Plan](design/stage-171-plan.md) ready. Connect after Stage 170 |
+| 172, The empty sleeve | todo | - | [Plan](design/stage-172-plan.md) ready. Connect after Stage 171 |
+| 173, A gap is not a cause | todo | - | [Plan](design/stage-173-plan.md) ready. Connect after Stage 172 |
+| 174, A portrait of a reader | todo | - | [Plan](design/stage-174-plan.md) ready. Connect after Stage 173 |
+| 175, A reading under the lanterns | todo | - | [Plan](design/stage-175-plan.md) ready. Connect after Stage 174 |
+| 176, A hundred stories on one leaf | todo | - | [Plan](design/stage-176-plan.md) ready. Connect after Stage 175 |
+| 177, Which end is the beginning? | todo | - | [Plan](design/stage-177-plan.md) ready. Connect after Stage 176 |
+| 178, One bell too soon | todo | - | [Plan](design/stage-178-plan.md) ready. Connect after Stage 177 |
+| 179, What the slip actually said | todo | - | [Plan](design/stage-179-plan.md) ready. Connect after Stage 178 |
+| 180, A vote for an empty square | todo | - | [Plan](design/stage-180-plan.md) ready. Connect after Stage 179 |
+| 181, The last binding lesson | todo | - | [Plan](design/stage-181-plan.md) ready. Connect after Stage 180 |
+| 182, Wait for the last footstep | todo | - | [Plan](design/stage-182-plan.md) ready. Connect after Stage 181 |
+| 183, The page we keep | todo | - | [Plan](design/stage-183-plan.md) ready. Connect after Stage 182 |
 
 ## Data and other work
 
@@ -191,7 +272,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | L2 · Goals and mission catalogue | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#l2-goals-placement-and-catalogue). “Today’s practice” in the village, for everyone. Waiting for **Test game**. Not checked: the Vietnamese by a person |
 | L3 · Personal daily route | Claude (accounts thread), 2026-12-31 | doing | [Plan](docs/accounts-and-personal-paths.md#l3-choose-and-play-the-next-route). The suggestion card is hidden (`?suggest=on` shows it; `VITE_SUGGESTIONS=on` turns it on). Waiting for **Test game** |
 | L4 · Pilot and rollout | Claude (accounts thread), 2026-12-31 | doing | [Pilot guide](docs/accounts-pilot.md), queries and a load script are written. **The pilot has not been run**: it needs a hosted project and real testers. Load was measured on a local database only |
-| HSK 5 story, vocabulary and plans for Stages 104–183 | Codex, 2026-12-31 | doing | Design only. Preserve existing stage claims and cover all 1,591 entries |
+| Accounts on a hosted project: set-up, live checks, pilot preparation | Claude (session bpssdj), 2026-12-31 | doing | The hosted half of A3, A5 and L4, asked for by the person. Steps: [runbook](docs/accounts-runbook.md). Nothing is on for players yet |
+| Vietnamese of 着 zháo (`hsk4_0920`) | Claude (session bpssdj), 2026-12-31 | on main | Now “bén cháy; ngủ được (睡着); trúng, được”, the person’s wording. The data check, the build and the 340 unit tests pass. Players meet the word in Stage 73, which is not on `main` yet |
+| Vietnamese review of the newest stages | Claude (session bpssdj), 2026-12-31 | doing | Reading only: a list for the person, nothing changed until they agree |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
 | [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | - | todo | Independent. Claim only `mistakes` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
 | [U02 · Recall beyond handwriting](docs/upgrades/learning.md#u02) | - | todo | Independent. Claim only `recall` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
@@ -224,13 +307,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 104.
+- 2026-12-31, Claude: Stage 100 is built and tested on branch `claude/project-thread-kkj104`; it waits for Stage 99.
+- 2026-12-31, Claude (session bpssdj): the Vietnamese of 着 zháo (`hsk4_0920`) is the person’s new wording.
+- 2026-12-31, Codex planned [HSK 5](design/land-5-plan.md) for Stages 104–183. Verified [1,591 IDs](design/land-5-words.csv) and [320 earlier-level review placements](design/land-5-review.csv). Implementation is open for claims.
+- 2026-12-31, Claude (accounts thread): **Test game** was cancelled on `10599019` because one of 20 machines passed the 45-minute limit (no test had failed); the limit is now 90, and a new run is playing.
 - 2026-12-31, Claude (accounts thread): pushed accounts (off until set up), per-word learning records and “Today’s practice” in the village; waiting for **Test game**.
 - 2026-12-31, Claude, scheduled: Stages 54 to 58, the first of HSK 4, are on `main` after Stage 53; every test passed there.
 - 2026-12-31, Claude: Stage 103, the last planned stage, is built and tested on branch `claude/project-thread-acdfuv`; it waits for Stage 102.
 - 2026-12-31, Claude, scheduled: Stage 53 is on `main` after Stage 52; every test passed there.
 - 2026-12-31, Claude, scheduled: Stage 52 is on `main` after Stage 51; every test passed there.
-- 2026-12-31, Claude, scheduled: Stage 51 is on `main` after Stage 50; every test passed there.
-- 2026-12-31, Claude, scheduled: Stage 50 is on `main` after Stage 49; every test passed there.
-- 2026-12-31, Claude, scheduled: Stage 49 is on `main` after Stage 48; every test passed there.
-- 2026-12-31, Claude: built Stage 102 on branch `claude/project-thread-gj4txb`; it waits its turn.
-- 2026-12-31, Claude: built Stage 101 on branch `claude/project-thread-kui7oc`; it waits its turn.

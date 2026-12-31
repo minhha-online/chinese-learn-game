@@ -19,7 +19,8 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # The limit only stops a machine that hangs. The slowest one needed more than 45 minutes at 58 stages (run 53037733449), and every stage adds tests.
+    timeout-minutes: 90
     # The browser tests take the time, so twenty machines play a part of them each.
     strategy:
       fail-fast: false
