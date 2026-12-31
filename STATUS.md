@@ -33,7 +33,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 60, Twenty keys and no guests | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-60` ([plan](design/stage-60-plan.md)): its own 161 browser tests (2 failed at first, as those tests were set up wrong; they passed after the fix), the unit tests and the build pass there. Waiting its turn: connects after Stage 59, whose `rv_s59c_end` must lead on to `rv_s60a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 空 kòng alone is read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 61, Return to nobody | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-lndyxd-stage-61` ([plan](design/stage-61-plan.md)): its own 159 browser tests (the run was cut off by a usage limit and finished in a second run), the unit tests and the build pass there. Waiting its turn: connects after Stage 60, whose `rv_s60c_end` must lead on to `rv_s61a_intro`; add its three chapters to the story test then. It also changes `tools/voice/make_voice.py`, so that 没收到 and 得拿去 are read right. Not checked by a person: voice, Vietnamese and English texts, the look on a real phone |
 | Stage 62, The waterfall on a stamp | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lndyxd-stage-62` ([plan](design/stage-62-plan.md)). Being built there; connects after Stage 61 |
-| Stage 63, Rain on a dry day | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vpd3ir-stage-63` ([plan](design/stage-63-plan.md)). Being built there; connects after Stage 62 |
+| Stage 63, Rain on a dry day | Waiting its turn | Claude, 2026-12-31 | On branch `claude/project-thread-vpd3ir-stage-63` ([plan](design/stage-63-plan.md)). Built there: three chapters, 20 new words, voices; its 160 browser tests and 186 unit tests passed. Connects after Stage 62. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 
 ## Stages
 
@@ -172,6 +172,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: Stage 63 is built and tested on its branch and waits its turn after Stage 62.
 - 2026-12-31, Claude, scheduled: Stage 39 is connected after Stage 38 (`l3s38c_end -> l3s39a_intro`), with 20 new words.
 - 2026-12-31, Claude: stage migration 2.3: the four-in-a-row and feedback mechanics moved into src/play/.
 - 2026-12-31, Claude: Stage 61 is built and tested on its branch and waits its turn after Stage 60.
@@ -181,4 +182,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude, scheduled: Stage 37 is on `main` after Stage 36 (`l3s36c_end -> l3s37a_intro`), with 20 new words; every test passed there.
 - 2026-12-31, Claude: claimed Stage 62.
 - 2026-12-31, Claude: Stage 60 is built and tested on its branch and waits its turn after Stage 59.
-- 2026-12-31, Claude: stage migration 2.2: placement, view and sound-off helpers moved into src/play/.
