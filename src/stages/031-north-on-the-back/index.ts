@@ -1,26 +1,26 @@
 // North on the Back (design/stage-31-plan.md): Stage 31, in Land 3 (HSK 3).
 // Chapter 31A keeps north where the station clock is, however the map is turned. Chapter 31B pins the four corners, and looks at the photograph from its other side.
 // Chapter 31C looks for the middle of the town: every street leads to one crossing, and nobody has left it on the far side.
-import { say, sfx } from '../audio';
-import { lineOf } from '../content/content';
-import type { Both } from '../game/types';
-import { PARTS, wonCard } from '../play/cards';
-import { byEar, type Heard } from '../play/craft';
-import { counted, fresh, poof, told } from '../play/feedback';
-import { readable } from '../play/listen';
-import { hour, onMeadow, place } from '../play/meadow/life';
-import { at, beside, craft, gaps, hearFour, hears, impostor, lies, readTo, teach, tell } from '../play/meadow/steps';
-import { tomorrow } from '../play/meadow/support';
-import { later } from '../play/meadow/timers';
-import { mend } from '../play/mend';
-import { order as errands, type Errand } from '../play/order';
-import { V, g, paint, q, solved, to, type Focus, type Step, type Target } from '../play/play';
-import { put, shine, show, thing } from '../play/props';
-import { type Call, type Row, one } from '../play/rows';
-import { halves } from '../play/text';
-import { FOUR, ROOM } from '../play/views';
-import { clearCloth, spread, type Guest, type Thing } from '../world/picnic';
-import { burst } from '../world/scene';
+import { say, sfx } from '../../audio';
+import { lineOf } from '../../content/content';
+import type { Both } from '../../game/types';
+import { PARTS, wonCard } from '../../play/cards';
+import { byEar, type Heard } from '../../play/craft';
+import { counted, fresh, poof, told } from '../../play/feedback';
+import { readable } from '../../play/listen';
+import { hour, onMeadow, place } from '../../play/meadow/life';
+import { at, beside, craft, gaps, hearFour, hears, impostor, lies, readTo, teach, tell } from '../../play/meadow/steps';
+import { tomorrow } from '../../play/meadow/support';
+import { later } from '../../play/meadow/timers';
+import { mend } from '../../play/mend';
+import { order as errands, type Errand } from '../../play/order';
+import { V, g, paint, q, solved, to, type Focus, type Step, type Target } from '../../play/play';
+import { put, shine, show, thing } from '../../play/props';
+import { type Call, type Row, one } from '../../play/rows';
+import { halves } from '../../play/text';
+import { FOUR, ROOM } from '../../play/views';
+import { clearCloth, spread, type Guest, type Thing } from '../../world/picnic';
+import { burst } from '../../world/scene';
 
 /** The new words of the three chapters (20 HSK 3 entries). */
 export const MAP_A = ['地图', '方向', '向', '北', '东', '南', '西'];
