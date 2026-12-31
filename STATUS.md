@@ -149,8 +149,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Owner | Status | What is left |
 |---|---|---|---|
-| [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Not checked: by a person, on a real phone, Vietnamese wording |
-| [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Same things not checked as P0.1 |
+| [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
+| [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Same things not checked as P0.1 |
 | [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | Claude, roadmap thread, 2026-12-31 | doing | Pushed to `main`, waiting for **Test game** there. Same things not checked as P0.1 |
 | [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | doing | Exercises and the old-tree route pushed to `main`, waiting for **Test game** there. The route is not playtested by a person. Cosmetic rewards wait for that |
