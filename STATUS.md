@@ -167,7 +167,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
 | Grammar and topic data | Antigravity | blocked | Waits for the format above |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
-| Stage migration implementation | Claude, 2026-12-31 | free | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1 (`tests/integration/meadow_life.spec.ts`) and 3.2 (`src/story/resume.ts`; a renamed step goes in its `RETIRED`). **Test game** with both failed only on the `house.spec.ts` f_hunt check, which is [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4) and not from the migration. No stage has moved. Next, once **Test game** passes again: 3.3, move the meadow lifecycle into `play/meadow/` in separate changes |
+| Stage migration implementation | Claude, 2026-12-31 | doing | Done: 0.1, 0.2, all of Phases 1 and 2, 3.1 (`tests/integration/meadow_life.spec.ts`) and 3.2 (`src/story/resume.ts`; a renamed step goes in its `RETIRED`). **Test game** with both failed only on the `house.spec.ts` f_hunt check, which is [issue 4](https://github.com/minhha-online/chinese-learn-game/issues/4) and not from the migration. No stage has moved. Issue 4 is fixed. Now on 3.3: moving the meadow lifecycle into `play/meadow/` in separate changes |
 
 ## Waiting for the person
 
