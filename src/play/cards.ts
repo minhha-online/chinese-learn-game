@@ -1004,6 +1004,27 @@ export const PICTURES: Record<string, Picture> = {
   客气: W('<path d="M26 16A10 10 0 1 0 26 17M16 30V60M16 60L10 90M16 60L26 90M16 38L40 48M62 40A10 10 0 1 0 62 41M74 44L90 56V90M74 50L56 66"/>', '客 khách + 气 dáng vẻ: giữ ý như khách, KHÁCH SÁO.', '客 a guest + 气 manner: as formal as a guest, POLITE.'),
   倒: P('<path d="M8 20L40 8L56 40L24 52ZM56 40Q66 36 64 20M50 46Q58 56 58 66M36 68H82Q80 92 59 92Q38 92 36 68Z"/>', '亻 người + 到: nghiêng ấm, RÓT, đổ.', '亻 a person + 到: tip the pot, to POUR.'),
   垃圾: W('<path d="M22 34H78L72 92H28ZM14 34H86M40 34V24H60V34M40 46L42 80M60 46L58 80M50 46V80"/>', '土 đất ở cả hai chữ: thứ bỏ đi, RÁC.', '土 earth in both characters: what is thrown away, RUBBISH.'),
+  // Stage 65, The missing flavour (HSK 4).
+  味: P('<path d="M12 40H52V80H12ZM32 40V80M60 30Q90 30 90 56Q90 82 72 82Q60 82 60 70M66 54H78M22 12V24M36 6V20M50 12V24"/>', '口 miệng + 未: cái lưỡi nếm ra VỊ.', '口 a mouth + 未: what the tongue finds, a TASTE.'),
+  味道: W('<path d="M10 56H90Q88 88 50 90Q12 88 10 56ZM30 46Q22 34 30 22M50 46Q42 34 50 22M70 46Q62 34 70 22M50 2L54 12H64L56 18"/>', '味 vị + 道 con đường: MÙI VỊ của món ăn.', '味 a taste + 道 a way: the FLAVOUR of food.'),
+  闻: P('<path d="M14 92V16H86V92M40 34Q62 26 62 50Q62 62 52 70Q46 78 38 70M48 46Q54 48 50 58"/>', '门 cửa + 耳 tai: xưa là nghe ngóng, nay là NGỬI.', '门 a door + 耳 an ear: once to hear of something, now to SMELL.'),
+  香: P('<path d="M50 96V56M50 56Q22 56 26 34Q42 34 50 56Q58 34 74 34Q78 56 50 56M50 40Q40 26 50 14Q60 26 50 40M14 22Q20 14 14 6M86 22Q80 14 86 6"/>', '禾 lúa + 日 mặt trời: lúa chín phơi nắng, THƠM.', '禾 grain + 日 the sun: ripe grain in the sun, FRAGRANT.'),
+  咸: P('<path d="M34 8H66V16H34ZM30 16H70L76 46H24ZM40 28H42M50 28H52M60 28H62M36 58H38M52 62H54M66 56H68M44 74H46M60 78H62M10 92H90"/>', 'Muối rơi trắng cả bát: MẶN.', 'Salt all over the bowl: SALTY.'),
+  酸: P('<path d="M12 52Q24 26 52 26Q80 26 90 52Q80 80 52 80Q24 80 12 52ZM34 44L44 50L34 56M70 44L60 50L70 56M46 66H58"/>', '酉 hũ lên men + 夋: CHUA nhăn cả mặt.', '酉 a jar of ferment + 夋: SOUR enough to pull a face.'),
+  辣: P('<path d="M30 26Q30 74 84 92Q50 40 48 24ZM30 26Q38 18 48 24M40 20Q40 8 52 6M70 20Q62 32 72 40Q82 32 74 18"/>', '辛 cay nồng + 束: quả ớt CAY.', '辛 pungent + 束: a chilli, SPICY.'),
+  盐: P('<path d="M36 10H64V26H36ZM32 26H68L74 58H26ZM44 16H46M54 16H56M8 92Q50 56 92 92Z"/>', '土 đất + 卜 trên 皿 cái đĩa: đĩa MUỐI.', '土 earth + 卜 on 皿 a dish: a dish of SALT.'),
+  油: P('<path d="M42 6H58V24Q74 32 74 48V94H26V48Q26 32 42 24ZM26 58H74M50 66Q40 78 50 84Q60 78 50 66"/>', '氵 chất lỏng + 由: DẦU ăn.', '氵 a liquid + 由: OIL.'),
+  苦: P('<path d="M14 50A36 36 0 1 0 86 50A36 36 0 1 0 14 50M28 40L42 46M72 40L58 46M34 70Q50 56 66 70M46 64V78Q52 84 56 76V64"/>', '艹 lá cây + 古 cũ: lá thuốc già, ĐẮNG.', '艹 leaves + 古 old: old herbs, BITTER.'),
+  鲜: P('<path d="M10 50Q36 20 66 50Q36 80 10 50ZM66 50L88 32V68ZM26 46H28M78 8V20M72 14H84M50 10V18M46 14H54"/>', '鱼 cá + 羊 cừu: hai thứ ngon nhất khi còn TƯƠI.', '鱼 fish + 羊 lamb: both best when FRESH.'),
+  葡萄: W('<path d="M50 22V6M50 14Q70 4 80 18Q64 28 50 14M22 40A12 12 0 1 0 46 40A12 12 0 1 0 22 40M54 40A12 12 0 1 0 78 40A12 12 0 1 0 54 40M38 62A12 12 0 1 0 62 62A12 12 0 1 0 38 62M38 84A12 12 0 1 0 62 84A12 12 0 1 0 38 84"/>', 'Hai chữ đều có 艹 trên đầu: chùm NHO.', 'Both characters wear 艹, leaves: GRAPES.'),
+  酸奶: W('<path d="M20 34H80L70 92H30ZM26 34Q26 20 40 22Q48 6 60 20Q76 18 76 34M62 34L78 4M30 58H70"/>', '酸 chua + 奶 sữa: SỮA CHUA.', '酸 sour + 奶 milk: YOGURT.'),
+  果汁: W('<path d="M22 28H70L62 92H30ZM24 46H68M46 46L56 6H72M74 26A12 12 0 1 0 96 26A12 12 0 1 0 74 26"/>', '果 quả + 汁 nước cốt: NƯỚC ÉP.', '果 fruit + 汁 its liquid: JUICE.'),
+  汽水: W('<path d="M40 6H60V22Q72 30 72 44V94H28V44Q28 30 40 22ZM40 14H60M42 80H44M54 70H56M44 58H46M56 48H58M46 38H48"/>', '汽 hơi + 水 nước: NƯỚC NGỌT CÓ GA.', '汽 gas + 水 water: a FIZZY DRINK.'),
+  茶叶: W('<path d="M50 94V52M50 60Q14 58 16 28Q46 28 50 60M50 60Q86 58 84 28Q54 28 50 60M50 40Q36 22 50 6Q64 22 50 40"/>', '茶 trà + 叶 lá: LÁ TRÀ.', '茶 tea + 叶 leaves: TEA LEAVES.'),
+  饼干: W('<path d="M70 18A40 40 0 1 0 88 40Q76 42 74 32Q64 30 70 18ZM34 38H37M56 44H59M36 62H39M58 68H61"/>', '饼 bánh dẹt + 干 khô: BÁNH QUY.', '饼 a flat cake + 干 dry: a BISCUIT.'),
+  零食: W('<path d="M22 44H78L70 94H30ZM40 44L43 94M60 44L57 94M24 44Q12 32 26 26Q28 10 44 18Q54 4 64 18Q80 14 78 28Q88 36 76 44"/>', '零 lẻ tẻ + 食 thức ăn: ĐỒ ĂN VẶT.', '零 odd bits + 食 food: SNACKS.'),
+  巧克力: W('<path d="M18 10H82V90H18ZM50 10V90M18 37H82M18 63H82"/>', 'Đọc nhanh nghe như “chocolate”: SÔ-CÔ-LA.', 'Say it fast and it sounds like CHOCOLATE.'),
+  月饼: W('<path d="M50 8Q62 2 70 12Q84 12 86 26Q98 34 92 48Q98 62 86 70Q82 86 68 86Q58 96 46 88Q32 92 24 80Q10 76 12 62Q2 50 12 38Q10 22 26 20Q34 6 50 8ZM50 28A20 20 0 1 0 66 62A16 16 0 0 1 50 28"/>', '月 trăng + 饼 bánh: BÁNH TRUNG THU.', '月 the moon + 饼 a cake: a MOONCAKE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1042,6 +1063,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 60: the side that is not shared: 卑 of 牌, 囱 of 窗, 月 of 钥, the right of 满, 且 of 租, 林 of 麻, 页 of 烦 */ 牌: [4, 5, 6, 7, 8, 9, 10, 11], 窗: [5, 6, 7, 8, 9, 10, 11], 钥: [5, 6, 7, 8], 满: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 租: [5, 6, 7, 8, 9], 麻: [3, 4, 5, 6, 7, 8, 9, 10], 烦: [4, 5, 6, 7, 8, 9],
   /* Stage 63: 昷 of 温, 聂 of 摄, the lower part of 寒, 爰 of 暖, 欠 of 吹 */ 温: [3, 4, 5, 6, 7, 8, 9, 10, 11], 摄: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 寒: [3, 4, 5, 6, 7, 8, 9, 10, 11], 暖: [4, 5, 6, 7, 8, 9, 10, 11, 12], 吹: [3, 4, 5, 6],
   /* Stage 64: 食 under 餐, 屯 of 顿, 寸 of 厨, the lower right of 馒, the right of 汤, 市 of 柿, 大 under 美, 考 of 烤, 长 of 账, 各 of 客, 到 of 倒, 立 of 垃, 及 of 圾 */ 餐: [7, 8, 9, 10, 11, 12, 13, 14, 15], 顿: [0, 1, 2, 3], 厨: [9, 10, 11], 馒: [7, 8, 9, 10, 11, 12, 13], 汤: [3, 4, 5], 柿: [4, 5, 6, 7, 8], 美: [6, 7, 8], 烤: [4, 5, 6, 7, 8, 9], 账: [4, 5, 6, 7], 客: [3, 4, 5, 6, 7, 8], 倒: [2, 3, 4, 5, 6, 7, 8, 9], 垃: [3, 4, 5, 6, 7], 圾: [3, 4, 5],
+  /* Stage 65: 未 of 味, 耳 of 闻, 日 of 香, 口 of 咸, 夋 of 酸, 束 of 辣, the top of 盐, 古 of 苦, what is under the 艹 of 葡 and 萄, 十 of 汁 and 叶, 气 of 汽, 并 of 饼, the right of 巧 */ 味: [3, 4, 5, 6, 7], 闻: [3, 4, 5, 6, 7, 8], 香: [5, 6, 7, 8], 咸: [3, 4, 5], 酸: [7, 8, 9, 10, 11, 12, 13], 辣: [7, 8, 9, 10, 11, 12, 13], 盐: [0, 1, 2, 3, 4], 苦: [3, 4, 5, 6, 7], 葡: [3, 4, 5, 6, 7, 8, 9, 10, 11], 萄: [3, 4, 5, 6, 7, 8, 9, 10], 汁: [3, 4], 叶: [3, 4], 汽: [3, 4, 5, 6], 饼: [3, 4, 5, 6, 7, 8], 巧: [3, 4],
   /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 短: [5, 6, 7, 8, 9, 10, 11], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
   /* Stage 30: 佥 of 检 (木 is shared); 灬 fire dots of 照 */ 检: [4, 5, 6, 7, 8, 9, 10],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 

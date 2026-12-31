@@ -26,19 +26,19 @@ export type BreakfastProp = `bm${'breakfast' | 'lunch' | 'dinner' | 'treat' | 's
 const WHITE = 0xffffff, WOODEN = 0xd0a874, GRASS = 0x9fc88a, RED = 0xe0523a, BLUE = 0x2f78c4, GREEN = 0x3f9a62, YOLK = 0xf6c62c, STEEL = 0xb8c2cc, BLACK = 0x3a2430, BROWN = 0x5a3424, TILE = 0xdfe4ea, FLAT = 0xa8a4b0, DOUGH = 0xfff4de, BREAD = 0xd8904a, TEA = 0xb86a2c;
 type Ctx = CanvasRenderingContext2D;
 const INK = '#3a2430', DOT = '#d8342b', LEAF = '#2f9a4a', DIM = '#777487', GOLD = '#f2a01c';
-const fill = (c: Ctx, w: number, h: number, col: string): void => { c.fillStyle = col; c.fillRect(0, 0, w, h); };
-const oval = (c: Ctx, x: number, y: number, rx: number, ry: number, col: string): void => { c.fillStyle = col; c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); c.fill(); };
+export const fill = (c: Ctx, w: number, h: number, col: string): void => { c.fillStyle = col; c.fillRect(0, 0, w, h); };
+export const oval = (c: Ctx, x: number, y: number, rx: number, ry: number, col: string): void => { c.fillStyle = col; c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); c.fill(); };
 
 /** A sun, painted; half of it when it is rising. */
-const sunny = (c: Ctx, x: number, y: number, r: number, rising = false): void => { for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; if (rising && Math.sin(a) > .1) continue; line(c, GOLD, r * .22, [x + Math.cos(a) * r * 1.35, y + Math.sin(a) * r * 1.35], [x + Math.cos(a) * r * 1.85, y + Math.sin(a) * r * 1.85]); } c.fillStyle = '#ffc23a'; c.beginPath(); c.arc(x, y, r, rising ? Math.PI : 0, rising ? 0 : 7); c.fill(); if (rising) line(c, GOLD, r * .2, [x - r * 1.9, y], [x + r * 1.9, y]); };
+export const sunny = (c: Ctx, x: number, y: number, r: number, rising = false): void => { for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; if (rising && Math.sin(a) > .1) continue; line(c, GOLD, r * .22, [x + Math.cos(a) * r * 1.35, y + Math.sin(a) * r * 1.35], [x + Math.cos(a) * r * 1.85, y + Math.sin(a) * r * 1.85]); } c.fillStyle = '#ffc23a'; c.beginPath(); c.arc(x, y, r, rising ? Math.PI : 0, rising ? 0 : 7); c.fill(); if (rising) line(c, GOLD, r * .2, [x - r * 1.9, y], [x + r * 1.9, y]); };
 /** A moon, painted on a sky of the given colour. */
-const moon = (c: Ctx, x: number, y: number, r: number, sky: string): void => { dot(c, x, y, r, '#f6e08a'); dot(c, x + r * .45, y - r * .25, r * .85, sky); };
+export const moon = (c: Ctx, x: number, y: number, r: number, sky: string): void => { dot(c, x, y, r, '#f6e08a'); dot(c, x + r * .45, y - r * .25, r * .85, sky); };
 /** A bowl from the side, painted, with something round in it. */
-const bowl = (c: Ctx, x: number, y: number, r: number, col: string, inside: string): void => { oval(c, x, y, r, r * .3, inside); c.fillStyle = col; c.beginPath(); c.arc(x, y, r, 0, Math.PI); c.fill(); c.fillRect(x - r * .4, y + r * .92, r * .8, r * .16); };
+export const bowl = (c: Ctx, x: number, y: number, r: number, col: string, inside: string): void => { oval(c, x, y, r, r * .3, inside); c.fillStyle = col; c.beginPath(); c.arc(x, y, r, 0, Math.PI); c.fill(); c.fillRect(x - r * .4, y + r * .92, r * .8, r * .16); };
 /** Steam, painted. */
-const steam = (c: Ctx, x: number, y: number, r: number, col = '#9aa6b8'): void => { for (const s of [-1, 0, 1]) line(c, col, r * .13, [x + s * r * .5, y], [x + s * r * .5 + r * .14, y - r * .3], [x + s * r * .5 - r * .1, y - r * .6], [x + s * r * .5 + r * .06, y - r * .9]); };
+export const steam = (c: Ctx, x: number, y: number, r: number, col = '#9aa6b8'): void => { for (const s of [-1, 0, 1]) line(c, col, r * .13, [x + s * r * .5, y], [x + s * r * .5 + r * .14, y - r * .3], [x + s * r * .5 - r * .1, y - r * .6], [x + s * r * .5 + r * .06, y - r * .9]); };
 /** A head with hair, painted. */
-const face = (c: Ctx, x: number, y: number, r: number, coat: string, hair = INK): void => { c.fillStyle = coat; c.beginPath(); c.arc(x, y + r * 2.1, r * 1.35, Math.PI, 0); c.fill(); dot(c, x, y - r * .12, r * 1.08, hair); dot(c, x, y + r * .14, r * .88, '#f3c89c'); };
+export const face = (c: Ctx, x: number, y: number, r: number, coat: string, hair = INK): void => { c.fillStyle = coat; c.beginPath(); c.arc(x, y + r * 2.1, r * 1.35, Math.PI, 0); c.fill(); dot(c, x, y - r * .12, r * 1.08, hair); dot(c, x, y + r * .14, r * .88, '#f3c89c'); };
 /** What lies on a tray, painted. */
 const buns = (c: Ctx, x: number, y: number, r: number, on: boolean): void => { for (const s of [-1, 1]) { c.fillStyle = on ? '#fffaf0' : '#f4f2f8'; c.strokeStyle = on ? '#c9a878' : DIM; c.lineWidth = r * .1; c.beginPath(); c.moveTo(x + s * r * .62 - r * .55, y + r * .5); c.quadraticCurveTo(x + s * r * .62 - r * .6, y - r * .6, x + s * r * .62, y - r * .6); c.quadraticCurveTo(x + s * r * .62 + r * .6, y - r * .6, x + s * r * .62 + r * .55, y + r * .5); c.closePath(); c.fill(); c.stroke(); } };
 const eggs = (c: Ctx, x: number, y: number, r: number, on: boolean): void => { for (const s of [-1, 1]) { oval(c, x + s * r * .62, y, r * .58, r * .5, on ? '#ffffff' : '#f4f2f8'); c.strokeStyle = on ? '#d8c8a8' : DIM; c.lineWidth = r * .07; c.stroke(); dot(c, x + s * r * .62, y, r * .25, on ? '#ffb52a' : DIM); } };
@@ -46,11 +46,11 @@ const soup = (c: Ctx, x: number, y: number, r: number, on: boolean): void => { b
 const tomatoes = (c: Ctx, x: number, y: number, r: number, on: boolean): void => { for (const [dx, dy] of [[-.55, .2], [.55, .2], [0, -.35]]) { dot(c, x + dx * r, y + dy * r, r * .48, on ? DOT : DIM); for (const s of [-1, 0, 1]) line(c, on ? LEAF : '#6a6676', r * .1, [x + dx * r, y + (dy - .4) * r], [x + (dx + s * .22) * r, y + (dy - .28 - (s ? 0 : .3)) * r]); } };
 
 /** A wide picture on a stand, on a patch of ground. */
-const scene = (key: string, col: number, frame: number, draw: (c: Ctx, w: number, h: number) => void): THREE.Group => { const g = new THREE.Group(); ground(g, 2.9, 1.5, col); for (const s of [-1, 1]) M(g, tube(.05, .06, 1, 10), BROWN, s * .8, .6, -.3); board(g, key, 0, 1.75, -.3, 2.1, 1.55, frame, draw); return bake(g); };
+export const scene = (key: string, col: number, frame: number, draw: (c: Ctx, w: number, h: number) => void): THREE.Group => { const g = new THREE.Group(); ground(g, 2.9, 1.5, col); for (const s of [-1, 1]) M(g, tube(.05, .06, 1, 10), BROWN, s * .8, .6, -.3); board(g, key, 0, 1.75, -.3, 2.1, 1.55, frame, draw); return bake(g); };
 /** The cook as a doll: a tall white hat, a white coat and a red scarf. */
 const chef = (g: THREE.Object3D, x: number, z: number, arms: [number, number], turn = 0): THREE.Group => { const d = kid(g, x, .1, z, WHITE, BLACK, arms, 1.05); d.rotation.y = turn; M(d, tube(.25, .23, .26, 18), WHITE, 0, 1.6, -.02); for (let i = 0; i < 5; i++) M(d, ball(.14, 12), WHITE, Math.sin(i * 1.257) * .15, 1.78, Math.cos(i * 1.257) * .15 - .02); M(d, ring(.2, .06, 18), RED, 0, .95, 0, Math.PI / 2); return d; };
 /** Puffs that rise from (x, y, z). */
-const puffs = (g: THREE.Group, x: number, y: number, z: number): THREE.Group => { const o = live(G(g, x, y, z)) as THREE.Group; for (const [dx, dy, r] of [[-.12, 0, .07], [.1, .16, .09], [-.04, .36, .11]]) M(o, ball(r, 10), WHITE, dx, dy, 0); pack(o); return bob(g, o, y, .09); };
+export const puffs = (g: THREE.Group, x: number, y: number, z: number): THREE.Group => { const o = live(G(g, x, y, z)) as THREE.Group; for (const [dx, dy, r] of [[-.12, 0, .07], [.1, .16, .09], [-.04, .36, .11]]) M(o, ball(r, 10), WHITE, dx, dy, 0); pack(o); return bob(g, o, y, .09); };
 
 /** An order: the hour of the meal, and one bowl for each sitting. lit: it is the one that was meant. */
 function order(k: Meal, lit: boolean): THREE.Group {
