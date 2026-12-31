@@ -45,11 +45,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 77, An interview with a machine | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-18ntwe-stage-77` ([plan](design/stage-77-plan.md)), which starts from the Stage 73 branch with the Stage 76 branch merged in (it lacks 74 and 75): three chapters, 20 new words, voices. The build and the 196 unit tests pass there, and so do the browser tests of Stages 76 and 77 and the story test (412 together). Waiting its turn: connects after Stage 76, whose `rv_s76c_end` must lead on to `rv_s77a_intro`; add its three chapters to the story test then. Stage 78 is entered from `rv_s77c_end`. Rui is Stage 76's figure `graduate` ("Xiaorui" in English); `professor` is new, and so is `src/world/interview.ts`. Not checked by a person: the voices, the Vietnamese, the Hán Việt, a real phone |
 | Stage 78, The form with no second line | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-hukmea` ([plan](design/stage-78-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 194 unit tests pass there, and so do its 176 browser tests (the story test was not run, as it is not linked). Waiting its turn: connects after Stage 77, whose `rv_s77c_end` must lead on to `rv_s78a_intro`; add its three chapters to the story test then. Stage 79 is entered from `rv_s78c_end`. Rui is the figure `graduate`, copied unchanged from the Stage 76 branch, so keep one copy when merging. New: `src/world/formdesk.ts`. Not checked by a person: the voices, the Vietnamese, the Hán Việt, a real phone, how hard it is to play |
 | Stage 79, A story with two authors | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-mbfwg8` ([plan](design/stage-79-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 196 unit tests pass there, and so do its 168 browser tests and the story test (241 together). Waiting its turn: connects after Stage 78, whose `rv_s78c_end` must lead on to `rv_s79a_intro`; add its three chapters to the story test then. Stage 80 follows from `rv_s79c_end`. New: `src/world/magazine.ts`. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 80, A score across the river | doing | Claude, 2026-12-31 | On branch `claude/project-thread-fzcy2g-stage-80` ([plan](design/stage-80-plan.md)). Being built there; connects after Stage 79 |
+| Stage 80, A score across the river | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-fzcy2g-stage-80` ([plan](design/stage-80-plan.md)), which starts from the Stage 79 branch: three chapters, 20 new words, voices. The build and the 197 unit tests pass there, and so do its browser tests and the story test (244 together; the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 79, whose `rv_s79c_end` must lead on to `rv_s80a_intro`; add its three chapters to the story test then. Stage 81 follows from `rv_s80c_end`. New: `src/world/match.ts`; `tools/voice/make_voice.py` keeps the second tone of 赢得. The figures are `runner` and `medalist` (the two captains) and `teacher` (the coach). Small fault left: on a computer, 乒乓球 breaks in two on the word card at the end of the first chapter. Not checked by a person: voices, Vietnamese, Hán Việt, a real phone, length and difficulty. |
 | Stage 81, Applause in an empty hall | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wpofm4` ([plan](design/stage-81-plan.md)). Being built there; connects after Stage 80 |
 | Stage 82, The extra actor | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-x1nw0s` ([plan](design/stage-82-plan.md)), which starts from the Stage 79 branch: three chapters, 20 new words, voices. The build, the 197 unit tests, its 168 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 81, whose `rv_s81c_end` must lead on to `rv_s82a_intro`; add its three chapters to the story test then. Stage 83 follows from `rv_s82c_end`. New: `src/world/backstage.ts` (the place `backstage`), the figures `stager` and `comic`, and `tools/voice/make_voice.py` says 活泼 with a full 泼. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
-| Stage 83, The station that hears itself | doing | Claude, 2026-12-31 | On branch `claude/project-thread-gijqlf` ([plan](design/stage-83-plan.md)). Being built there; connects after Stage 82 |
+| Stage 83, The station that hears itself | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-gijqlf` ([plan](design/stage-83-plan.md)), which starts from the Stage 82 branch: three chapters, 20 new words, voices. The build, the 198 unit tests, its 168 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 82, whose `rv_s82c_end` must lead on to `rv_s83a_intro`; add its three chapters to the story test then. Stage 84 follows from `rv_s83c_end`. Expect small merge conflicts with `main` in `tests/unit/holds.test.ts` and `tools/voice/make_voice.py`. New: `src/world/onair.ts` (the place `onair`) and the figure `reporter`. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 84, The nurse's weather board | doing | Claude, 2026-12-31 | On branch `claude/project-thread-8vsd0t` ([plan](design/stage-84-plan.md)). Being built there; connects after Stage 83 |
+| Stage 85, A relay with no runners | doing | Claude, 2026-12-31 | On branch `claude/project-thread-9vjwoz` ([plan](design/stage-85-plan.md)). Being built there; connects after Stage 84 |
+| Stage 86, A forest on the wire | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wq67si` ([plan](design/stage-86-plan.md)). Being built there; connects after Stage 85 |
 
 ## Stages
 
@@ -139,8 +141,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 82, The extra actor | doing | - | See "Going on now" |
 | 83, The station that hears itself | doing | - | See "Going on now" |
 | 84, The nurse's weather board | doing | - | See "Going on now" |
-| 85, A relay with no runners | todo | - | [Plan](design/stage-85-plan.md) ready. Connect after Stage 84 |
-| 86, A forest on the wire | todo | - | [Plan](design/stage-86-plan.md) ready. Connect after Stage 85 |
+| 85, A relay with no runners | doing | - | See "Going on now" |
+| 86, A forest on the wire | doing | - | See "Going on now" |
 | 87, A river of labels | todo | - | [Plan](design/stage-87-plan.md) ready. Connect after Stage 86 |
 | 88, The red announcement | todo | - | [Plan](design/stage-88-plan.md) ready. Connect after Stage 87 |
 | 89, The survey of nobody | todo | - | [Plan](design/stage-89-plan.md) ready. Connect after Stage 88 |
@@ -188,6 +190,9 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 86.
+- 2026-12-31, Claude: claimed Stage 85.
+- 2026-12-31, Claude: Stage 83 is built and tested on its branch and waits its turn after Stage 82.
 - 2026-12-31, Claude: claimed Stage 84.
 - 2026-12-31, Claude: claimed Stage 83.
 - 2026-12-31, Claude: Stage 82 is built and tested on its branch and waits its turn after Stage 81.
@@ -195,6 +200,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 82.
 - 2026-12-31, Claude: claimed Stage 81.
 - 2026-12-31, Claude: Stage 78 is built and tested on its branch and waits its turn after Stage 77.
-- 2026-12-31, Claude: Stage 79 is built and tested on its branch and waits its turn after Stage 78.
-- 2026-12-31, Claude: claimed Stage 80.
-- 2026-12-31, Claude, scheduled: Stage 43 is on `main` after Stage 42 (`l3s42c_end -> l3s43a_intro`), with 20 new words; every test passed there.
