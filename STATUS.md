@@ -9,6 +9,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
+| Cloudflare Pages previews and quick checks | doing | Codex, 2026-12-31 | Test previews separately and keep the full suite before a public release |
 | Stage 59, The suitcase in the sky | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 58 (`rv_s58c_end -> rv_s59a_intro`, [plan](design/stage-59-plan.md)): the build, the unit tests, the browser tests of Stages 58 to 63 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s59c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 60, Twenty keys and no guests | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 59 (`rv_s59c_end -> rv_s60a_intro`, [plan](design/stage-60-plan.md)): the build, the unit tests, the browser tests of Stages 58 to 63 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s60c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 61, Return to nobody | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 60 (`rv_s60c_end -> rv_s61a_intro`, [plan](design/stage-61-plan.md)): the build, the unit tests, the browser tests of Stages 58 to 63 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s61c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
