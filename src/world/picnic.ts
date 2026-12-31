@@ -38,6 +38,7 @@ import { gym, sportsProp, type SportsProp } from './sports';
 import { officeProp, townOffice, type OfficeProp } from './office';
 import { tallyProp, type TallyProp } from './tally';
 import { printsProp, type PrintsProp } from './prints';
+import { atlasProp, type AtlasProp } from './atlas';
 import { stationHall, stationProp, type StationProp, type StationState } from './land3stage30';
 import { WEAR, WARES, shop, type Ware, type Wear } from './shop';
 import { addPlace, cast, world } from './scene';
@@ -54,7 +55,7 @@ export type Food = 'rice' | 'bread' | 'noodles' | 'dumplings' | 'dish' | 'ricelo
 /** A lantern with a name on it; a + behind the name adds how it is said, and without a name the paper is bitten. */
 export type Lamp = `lamp${string}`;
 /** A number tells several of one kind apart. */
-export type Thing = Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp | RaceProp | DoorProp | NoodleProp | HotelProp | Classy | MinuteProp | KitchenProp | 'mnseat1' | JourneyProp | OnemoreProp | LetterProp | MovingProp | SeasonProp | SportsProp | OfficeProp | TallyProp | PrintsProp | StationProp | MapProp | MarketProp | ParkProp | WardProp | FerryProp | PressProp | PortraitProp | `${'stopsign' | 'ticket' | 'bus' | 'metro' | 'taxi'}${1 | 2}` | `${'heatlow' | 'heatmid' | 'heathigh' | 'dayview' | 'nightview'}${1 | 2 | 3}` | `desk${1 | 2 | 3}` | Ware | `${Ware}${1 | 2 | 3}` | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | `${'cat' | 'dog' | 'home' | 'apples'}${1 | 2 | 3}` | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
+export type Thing = Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp | RaceProp | DoorProp | NoodleProp | HotelProp | Classy | MinuteProp | KitchenProp | 'mnseat1' | JourneyProp | OnemoreProp | LetterProp | MovingProp | SeasonProp | SportsProp | OfficeProp | TallyProp | PrintsProp | AtlasProp | StationProp | MapProp | MarketProp | ParkProp | WardProp | FerryProp | PressProp | PortraitProp | `${'stopsign' | 'ticket' | 'bus' | 'metro' | 'taxi'}${1 | 2}` | `${'heatlow' | 'heatmid' | 'heathigh' | 'dayview' | 'nightview'}${1 | 2 | 3}` | `desk${1 | 2 | 3}` | Ware | `${Ware}${1 | 2 | 3}` | Food | `${Food}${1 | 2 | 3}` | Drink | 'apples' | 'buns' | 'cow' | 'cat' | 'dog' | 'home' | `${'cat' | 'dog' | 'home' | 'apples'}${1 | 2 | 3}` | 'spill' | 'hamper0' | 'hamper1' | 'hamper2' | 'hamper3';
 /** Fails to compile when a thing of Stage 24 has the name of an older one: model() would show the older one. */
 const apart: Extract<NoodleProp, Lamp | Gear | Care | Timepiece | Wired | Afloat | StopProp | RaceProp | DoorProp | HotelProp | Classy | MinuteProp | KitchenProp | Ware | Food | Drink> extends never ? true : false = true; void apart;
 /** What stands where. open: a hamper with its lid up. crown: the cow is a guest now. */
@@ -130,7 +131,7 @@ const made = new Map<Thing, THREE.Group>();
 /** The model of a thing, made at the first call. */
 function model(k: Thing): THREE.Group {
   let g = made.get(k);
-  if (!g) { const what = counted(k) || k.startsWith('mvdust') || k.startsWith('l30') ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? raceProp(what) ?? doorProp(what) ?? noodleProp(what) ?? hotelProp(what) ?? classy(what) ?? minuteProp(what) ?? kitchenProp(what) ?? journeyProp(what) ?? onemoreProp(what) ?? letterProp(what) ?? movingProp(what) ?? seasonProp(what) ?? sportsProp(what) ?? officeProp(what) ?? tallyProp(what) ?? printsProp(what) ?? stationProp(what) ?? mapProp(what) ?? marketProp(what) ?? parkProp(what) ?? wardProp(what) ?? ferryProp(what) ?? pressProp(what) ?? portraitProp(what) ?? MADE[what](); if (!/^(om|mn|kn|jy|lt|mv|fs|gm|tw|mp|ck|pk|wd|fy|cp|gw)/.test(what) && !['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep', 'thisone'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
+  if (!g) { const what = counted(k) || k.startsWith('mvdust') || k.startsWith('l30') ? k : k.replace(/\d/, ''); g = what.startsWith('lamp') ? nameLamp(what.slice(4)) : gear(what) ?? care(what) ?? timepiece(what) ?? wired(what) ?? afloat(what) ?? stopProp(what) ?? raceProp(what) ?? doorProp(what) ?? noodleProp(what) ?? hotelProp(what) ?? classy(what) ?? minuteProp(what) ?? kitchenProp(what) ?? journeyProp(what) ?? onemoreProp(what) ?? letterProp(what) ?? movingProp(what) ?? seasonProp(what) ?? sportsProp(what) ?? officeProp(what) ?? tallyProp(what) ?? printsProp(what) ?? atlasProp(what) ?? stationProp(what) ?? mapProp(what) ?? marketProp(what) ?? parkProp(what) ?? wardProp(what) ?? ferryProp(what) ?? pressProp(what) ?? portraitProp(what) ?? MADE[what](); if (!/^(om|mn|kn|jy|lt|mv|fs|gm|tw|mp|ck|pk|wd|fy|cp|gw)/.test(what) && !['cow', 'hamper', 'cat', 'dog', 'stopsign', 'pigdoor', 'portersleep', 'thisone'].includes(what)) pack(g); g.visible = false; world.add(g); made.set(k, g); }
   return g;
 }
 
@@ -194,7 +195,7 @@ function build(): PicnicPlace {
         const cup = e.drink ? cups[e.drink] : null; if (cup) { cup.visible = true; cup.position.set(e.x + Math.sin(r) * .78, .62, e.z + Math.cos(r) * .78); cup.rotation.y = r; cup.scale.setScalar(1.1); }
         if (e.book) { const o = books[held++]; o.visible = true; o.position.set(e.x + Math.sin(r) * .86, .44, e.z + Math.cos(r) * .86); o.rotation.y = r; o.scale.setScalar(1.15); }
       }
-      for (const k of ['villager', 'pigsy', 'mama', 'tailor', 'teacher', 'doctor', 'keeper', 'daughter', 'grandson', 'an', 'cook', 'chemist', 'porter', 'tian', 'yu', 'granny', 'grandpa', 'sister', 'swimmer', 'neighbour', 'gardener', 'runner', 'manager', 'clerk', 'lin', 'principal', 'attendant', 'seller', 'baker', 'ranger', 'panda', 'nurse', 'medalist', ...KINS] as const) {
+      for (const k of ['villager', 'pigsy', 'mama', 'tailor', 'teacher', 'doctor', 'keeper', 'daughter', 'grandson', 'an', 'likeness', 'cook', 'chemist', 'porter', 'tian', 'yu', 'granny', 'grandpa', 'sister', 'swimmer', 'neighbour', 'gardener', 'runner', 'manager', 'clerk', 'lin', 'principal', 'attendant', 'seller', 'baker', 'ranger', 'panda', 'nurse', 'medalist', ...KINS] as const) {
         const a = guests[k]; if (k === 'villager') cast[k].visible = !!a; if (!a) continue;
         const f = k === 'villager' || k === 'pigsy' ? cast[k] : someone(k); f.visible = true;
         const r = a.r ?? 0, size = f.scale.x, j: Loose = f.userData.j, out = (d: number, y: number, o: THREE.Object3D): void => { o.visible = true; o.position.set(a.x + Math.sin(r) * d * size, y * size, a.z + Math.cos(r) * d * size); o.rotation.y = r; o.scale.setScalar(Math.max(size, .72)); };

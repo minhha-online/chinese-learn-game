@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'likeness' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner' | 'medalist' | 'manager' | 'clerk' | 'lin' | 'principal' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'attendant' | 'seller' | 'baker' | 'ranger' | 'panda' | 'nurse';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -308,6 +308,15 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });
     M(h, ball(.37, 22), C.ink, 0, .37, -.08); for (const s of [-1, 1]) { M(h, ball(.18, 14), C.ink, s * .3, .7, -.04); M(h, ring(.13, .04), C.verm, s * .24, .6, -.03, Math.PI / 2, s * .5); M(h, ball(.06, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
     M(h, ball(.05, 10), 0x8f3a3a, 0, .13, .33, 0, 0, 0, [1.2, .8, .4]); return g;
+  } },
+  /** Xiaoman's paper likeness (Stage 55): a flat cut-out with a white edge, of a child with a green post cap and a bag with a fish on it. She herself is far away. */
+  likeness: { size: .62, make() {
+    const { g, b, h, j } = person({ id: 'likeness', long: 1, wide: .3, shape: gown, coat: 0x2f9a72, legs: C.cream, cuff: C.cream, sleeve: 0x2f9a72, skin: 0xf9cda4, belt: [0x8a5a2c, .29, .86], mood: -.06 });
+    M(h, ball(.36, 22), 0x4a2a1c, 0, .36, -.08); for (const s of [-1, 1]) { M(h, ball(.12, 12), 0x4a2a1c, s * .36, .1, -.04); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(h, tube(.34, .37, .2, 24), 0x2f9a72, 0, .62, 0); M(h, tube(.3, .3, .05, 24), 0x2f9a72, 0, .52, .2, .2); M(h, ball(.07, 12), C.gold, 0, .64, .36);
+    M(b, box(.07, .8, .05), 0x8a5a2c, 0, .86, .32, -.15, 0, .62); M(b, box(.42, .32, .12), 0xb8743a, .3, .52, .36); M(b, ball(.09, 12), C.gold, .28, .52, .43, 0, 0, 0, [1.3, .7, .3]); M(b, cone(.06, .12, 4), C.gold, .42, .52, .43, 0, 0, Math.PI / 2, [1, 1, .4]);
+    M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm);
+    M(b, ball(.56, 26), 0xffffff, 0, .56, -.1, 0, 0, 0, [1, 1.12, .06]); M(h, ball(.5, 26), 0xffffff, 0, .36, -.2, 0, 0, 0, [1, 1.05, .06]); j.body.scale.z = .3; return g;
   } },
   /** An (安安, Stage 20): the first driver's granddaughter, wearing a sky-blue school jacket and twin braided buns with red ties. */
   an: { size: .62, make() {
