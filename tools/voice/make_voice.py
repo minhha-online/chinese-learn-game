@@ -147,6 +147,8 @@ class Speaker:
             return self.read(text).replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
         if any(w in text for w in ("她教", "画画", "介绍")):
             return self.read(text).replace("ㄊㄚ1/ㄐ要4", "ㄊㄚ1/ㄐ要1").replace("ㄏ穵4ㄏ穵5", "ㄏ穵4ㄏ穵4").replace("ㄐㄝ4ㄕㄠ5", "ㄐㄝ4ㄕㄠ4")
+        if any(w in text for w in ("获得", "取得", "庆祝过", "报名表上", "一张上")):  # dé in full in 获得 and 取得; 过 behind a verb and 上 behind a noun are light
+            return self.read(text).replace("ㄏ我4ㄉㄜ5", "ㄏ我4ㄉㄜ2").replace("ㄑㄩ3ㄉㄜ5", "ㄑㄩ3ㄉㄜ2").replace("ㄓㄨ4/ㄍ我4", "ㄓㄨ4/ㄍ我5").replace("ㄅ要3/ㄕㄤ4", "ㄅ要3/ㄕㄤ5").replace("ㄓㄤ1/ㄕㄤ4", "ㄓㄤ1/ㄕㄤ5")
         return self.read(text).replace("ㄋㄟ3ㄍㄜ4", "ㄋㄚ3ㄍㄜ5").replace("ㄋㄟ3ㄒㄝ1", "ㄋㄚ3ㄒㄝ1").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5").replace("ㄌ应2/ㄧ4ㄈㄣ1", "ㄌ应2/ㄧ1ㄈㄣ1").replace("月4/ㄧ2ㄏㄠ4", "月4/ㄧ1ㄏㄠ4").replace("ㄏㄜ1/ㄏㄜ1", "ㄏㄜ1ㄏㄜ5").replace("ㄏㄞ2ㄕ十4", "ㄏㄞ2ㄕ十5").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄗ我4ㄍ我4", "ㄗ我4ㄍ我5").replace("ㄐ言1/ㄍ我5/ㄉㄜ5", "ㄐ言1/ㄍ我4/ㄉㄜ5")
 
     def say(self, text, tone=None, key=""):

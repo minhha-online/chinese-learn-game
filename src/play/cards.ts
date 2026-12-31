@@ -1130,6 +1130,27 @@ export const PICTURES: Record<string, Picture> = {
   爱情: W('<path d="M36 70Q4 46 10 26Q18 10 30 18L36 26L42 18Q56 10 62 28Q66 46 36 70ZM66 90Q42 72 48 58Q54 48 62 54L66 60L70 54Q80 48 86 60Q90 74 66 90Z"/>', '爱 yêu + 情 tình cảm: TÌNH YÊU.', '爱 to love + 情 feelings: LOVE.'),
   浪漫: W('<path d="M70 10A18 18 0 1 0 90 32A14 14 0 0 1 70 10ZM6 70Q18 60 30 70T54 70T78 70T96 70M6 86Q18 76 30 86T54 86T78 86T96 86M26 54V30M26 14A8 8 0 1 0 27 14"/>', '浪 sóng + 漫 tràn khắp: LÃNG MẠN.', '浪 waves + 漫 all over: ROMANTIC.'),
   约会: W('<path d="M10 20H56V84H10ZM10 38H56M22 10V28M44 10V28M33 74Q14 60 20 50Q28 44 33 54Q38 44 46 50Q52 60 33 74M78 34A9 9 0 1 0 79 34M66 88Q66 60 78 60Q90 60 90 88"/>', '约 hẹn + 会 gặp: HẸN HÒ.', '约 to arrange + 会 to meet: a DATE.'),
+  // Stage 76, The exam nobody failed (HSK 4).
+  高考: W('<path d="M14 40L50 14L86 40M22 40V90M78 40V90M34 90V58H66V90M38 68H62M44 78H56"/>', '高 cao + 考 thi: kỳ thi vào ĐẠI HỌC.', '高 high + 考 test: the college ENTRANCE EXAM.'),
+  报考: W('<path d="M20 10H80V90H20ZM32 28H68M32 42H68M32 56H52M58 72L66 80L84 58"/>', '报 báo + 考 thi: ĐĂNG KÝ DỰ THI.', '报 to report + 考 test: to APPLY for an exam.'),
+  报名: W('<path d="M24 12H76V90H24ZM36 30H64M36 46H64M38 68Q46 58 52 70Q58 80 68 62"/>', '报 báo + 名 tên: GHI DANH.', '报 to report + 名 name: to SIGN UP.'),
+  考生: W('<path d="M50 14A14 14 0 1 0 51 14M30 92Q30 52 50 52Q70 52 70 92M14 74H86M66 68L84 52"/>', '考 thi + 生 người học: THÍ SINH.', '考 test + 生 student: a CANDIDATE.'),
+  笔试: W('<path d="M16 14H62V86H16ZM26 30H52M26 44H52M26 58H42M88 20L58 70L54 84L68 74Z"/>', '笔 bút + 试 thử: THI VIẾT.', '笔 brush + 试 test: a WRITTEN exam.'),
+  试题: W('<path d="M20 10H80V90H20ZM30 30H44M30 50H44M30 70H44M62 24Q70 18 72 28Q72 36 64 38V44M64 52V54"/>', '试 thử + 题 câu hỏi: ĐỀ THI.', '试 test + 题 question: an EXAM QUESTION.'),
+  分数: W('<path d="M22 14H78V88H22ZM40 34Q32 34 32 46Q32 54 40 54Q48 54 48 44Q48 34 40 34M48 44Q48 64 36 70M60 34H68L58 70M58 56H74"/>', '分 điểm + 数 số: ĐIỂM SỐ.', '分 mark + 数 number: a SCORE.'),
+  期中: W('<path d="M14 20H86V86H14ZM14 36H86M30 12V26M70 12V26M50 50A10 10 0 1 0 51 50"/>', '期 kỳ + 中 giữa: GIỮA KỲ.', '期 term + 中 middle: the MIDTERM.'),
+  期末: W('<path d="M14 20H86V86H14ZM14 36H86M30 12V26M70 12V26M70 64A9 9 0 1 0 71 64"/>', '期 kỳ + 末 cuối: CUỐI KỲ.', '期 term + 末 end: the END of term.'),
+  奖学金: W('<path d="M50 10L60 32L84 34L66 50L72 74L50 62L28 74L34 50L16 34L40 32ZM34 86H66M40 94H60"/>', '奖 thưởng + 学 học + 金 tiền: HỌC BỔNG.', '奖 prize + 学 study + 金 money: a SCHOLARSHIP.'),
+  紧张: W('<path d="M50 16A20 20 0 1 0 51 16M40 32H44M56 32H60M40 48L45 44L50 48L55 44L60 48M80 22Q86 32 80 36Q74 32 80 22M20 30Q26 40 20 44Q14 40 20 30M30 92Q34 70 50 70Q66 70 70 92"/>', '紧 chặt + 张 căng ra: HỒI HỘP.', '紧 tight + 张 stretched: NERVOUS.'),
+  压力: W('<path d="M18 10H82V30H18ZM50 36V48M42 42L50 50L58 42M50 58A9 9 0 1 0 51 58M36 92Q36 76 50 76Q64 76 64 92M20 92H80"/>', '压 đè + 力 sức: ÁP LỰC.', '压 to press + 力 force: PRESSURE.'),
+  批评: W('<path d="M50 18A18 18 0 1 0 51 18M40 30L46 33M60 30L54 33M42 48Q50 42 58 48M20 70L46 86M46 70L20 86M62 76H86"/>', '批 phê + 评 bình: PHÊ BÌNH.', '批 to mark + 评 to judge: to CRITICIZE.'),
+  表扬: W('<path d="M30 46H20V86H30ZM30 82H68Q78 82 78 72L82 56Q84 46 74 46H58Q62 20 50 14Q44 34 30 46M82 14L88 22M70 10V20M90 34H80"/>', '表 tỏ ra + 扬 giơ cao: KHEN NGỢI.', '表 to show + 扬 to raise: to PRAISE.'),
+  表现: W('<path d="M50 12A10 10 0 1 0 51 12M50 34V64M50 44L26 24M50 44L74 24M50 64L34 92M50 64L66 92M14 50L22 54M86 50L78 54"/>', '表 bày tỏ + 现 hiện ra: THỂ HIỆN.', '表 to show + 现 to appear: to PERFORM.'),
+  成功: W('<path d="M24 92V10M24 12H82L70 28L82 44H24M42 28L50 36L64 20"/>', '成 nên + 功 công: THÀNH CÔNG.', '成 to accomplish + 功 achievement: SUCCESS.'),
+  失败: W('<path d="M14 86H38V66H14ZM42 86L62 70L76 88M56 46L76 40L84 60L64 66ZM26 22L46 42M46 22L26 42"/>', '失 mất + 败 hỏng: THẤT BẠI.', '失 to lose + 败 to be beaten: FAILURE.'),
+  获得: W('<path d="M30 14H70V34Q70 54 50 54Q30 54 30 34ZM30 20H16Q16 40 34 42M70 20H84Q84 40 66 42M50 54V72M36 86H64L60 72H40Z"/>', '获 bắt được + 得 được: GIÀNH ĐƯỢC.', '获 to catch + 得 to get: to WIN.'),
+  取得: W('<path d="M16 90V62H32V90M42 90V46H58V90M68 90V28H84V90M10 90H90M24 44L56 16M44 16H56V28"/>', '取 lấy + 得 được: ĐẠT ĐƯỢC.', '取 to take + 得 to get: to ACHIEVE.'),
+  优秀: W('<path d="M50 14L58 32L78 34L63 48L68 68L50 58L32 68L37 48L22 34L42 32ZM18 82Q50 96 82 82M12 16L20 24M88 16L80 24"/>', '优 giỏi + 秀 nổi bật: XUẤT SẮC.', '优 fine + 秀 outstanding: EXCELLENT.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1173,6 +1194,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 67: 里 under 量 and 重, 咅 of 倍, the knife of 剩, 多 of 够 */ 量: [5, 6, 7, 8, 9, 10, 11], 重: [2, 3, 4, 5, 6, 7, 8], 倍: [2, 3, 4, 5, 6, 7, 8, 9], 剩: [10, 11], 够: [5, 6, 7, 8, 9, 10],
   /* Stage 68: 舌 of 活, 贝 of 资, 赚, 质 and 责, the right of 经, 齐 of 济, 示 of 标, 田 of 细, 且 of 粗 */ 活: [3, 4, 5, 6, 7, 8], 资: [6, 7, 8, 9], 赚: [0, 1, 2, 3], 经: [3, 4, 5, 6, 7], 济: [3, 4, 5, 6, 7, 8], 质: [4, 5, 6, 7], 标: [4, 5, 6, 7, 8], 责: [4, 5, 6, 7], 细: [3, 4, 5, 6, 7], 粗: [6, 7, 8, 9, 10],
   /* Stage 72: 取 of 聚, the walk 辶 of 邀, 咅 of 陪, 召 of 招, 占 of 点, 工 of 红, 不 of 杯, 兄 of 祝, 贝 of 贺, the heart of 感, 良 of 浪 */ 聚: [0, 1, 2, 3, 4, 5, 6, 7], 邀: [13, 14, 15], 陪: [2, 3, 4, 5, 6, 7, 8, 9], 招: [3, 4, 5, 6, 7], 点: [0, 1, 2, 3, 4], 红: [3, 4, 5], 杯: [4, 5, 6, 7], 祝: [4, 5, 6, 7, 8], 贺: [5, 6, 7, 8], 感: [9, 10, 11, 12], 浪: [3, 4, 5, 6, 7, 8, 9],
+  /* Stage 76: the right side of 报, 批 and 扬, 大 of 奖, 糸 of 紧, 土 of 压, 力 of 功, 攵 of 败, 艹 of 获, 尤 of 优, 乃 of 秀 */ 报: [3, 4, 5, 6], 奖: [6, 7, 8], 紧: [4, 5, 6, 7, 8, 9], 压: [2, 3, 4, 5], 批: [3, 4, 5, 6], 扬: [3, 4, 5], 功: [3, 4], 败: [4, 5, 6, 7], 获: [0, 1, 2], 优: [2, 3, 4, 5], 秀: [5, 6],
   /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 短: [5, 6, 7, 8, 9, 10, 11], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
   /* Stage 30: 佥 of 检 (木 is shared); 灬 fire dots of 照 */ 检: [4, 5, 6, 7, 8, 9, 10],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 
