@@ -586,7 +586,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Hai tấm ảnh treo bên nhau: một tấm nghiêm trang, một tấm rộn rã. Bỗng nước giếng gợn sóng. Một tờ giấy mới tinh nổi lên, trắng trơn, chỉ có một dấu chân còn ướt ở mép!', 'Both pictures hang side by side: one very proper, and one full of laughter. Then the water in the well stirs. Up comes a fresh sheet, quite blank, with one wet footprint at its edge!'),
   })), .8),
   l3s53c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => SQUARE, card: () => wonCard(WELL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s54a_intro', watch: () => SQUARE, card: () => wonCard(WELL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s53a_intro') }],
     enter: () => { show('gwpair', -1.7, -4.4, .9); it(-1.4, -2.5, { r: .1, mood: 'cheer' }); put('an', .2, -2.7, { mood: 'cheer' }); lin(1.7, -2.7, { r: -.2, mood: 'cheer' }); ferryman(3.2, -2.5, { r: -.4, mood: 'wave' }); place(4.9, .7); tomorrow(...WELL_C); sfx.win(); later(.6, () => say(lineOf('l3s53_places'))); },
     say: V('Lá thư đã về đúng chỗ, và mọi người đều có trong ảnh, kể cả bạn. Còn dấu chân ướt kia là của ai vậy nhỉ? Hôm khác mình đi tìm nhé!', 'The letter is back where it belongs, and everybody is in the picture, you as well. But whose is that wet footprint? Let’s find out another day!'),

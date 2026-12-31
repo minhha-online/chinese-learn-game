@@ -46,7 +46,7 @@ export const torn = (page: Page): Promise<string[]> => page.evaluate(() => {
 /** The id of every HSK 1, 2 and 3 word (a later entry of the same characters has its id behind them, as in Book.key). */
 export const IDS: Record<string, string> = (() => {
   const map: Record<string, string> = {};
-  for (const prefix of ['words_hsk1_', 'words_hsk2_', 'words_hsk3_']) {
+  for (const prefix of ['words_hsk1_', 'words_hsk2_', 'words_hsk3_', 'words_hsk4_']) {
     for (const f of readdirSync('assets/data/chinese').filter(n => n.startsWith(prefix)).sort()) {
       for (const w of JSON.parse(readFileSync(`assets/data/chinese/${f}`, 'utf8')) as { id: string; hanzi: string }[]) {
         map[w.hanzi in map ? `${w.hanzi}:${w.id}` : w.hanzi] = w.id;

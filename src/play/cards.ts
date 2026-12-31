@@ -1024,6 +1024,35 @@ export const PICTURES: Record<string, Picture> = {
   一块儿: W('<circle cx="28" cy="22" r="12"/><circle cx="72" cy="22" r="12"/><path d="M28 34V66M72 34V66M28 44L50 58L72 44M28 66L18 92M28 66L38 92M72 66L62 92M72 66L82 92M28 44L12 56M72 44L88 56"/>', '一 một + 块 khối + 儿: chung một khối, CÙNG NHAU.', '一 one + 块 a lump + 儿: all of one piece, TOGETHER.'),
   终于: W('<path d="M6 88Q30 90 34 68Q38 48 54 50M60 92V14M60 16H92V44H60M70 30L76 36L86 24"/><circle cx="16" cy="40" r="11"/><path d="M16 32V40L22 43"/>', '终 hết đường tơ 纟 + 于: CUỐI CÙNG CŨNG.', '终 the end of the thread 纟 + 于: FINALLY, at last.'),
   最后: W('<circle cx="14" cy="40" r="7"/><circle cx="36" cy="40" r="7"/><circle cx="78" cy="30" r="13"/><path d="M6 78Q6 52 14 52Q22 52 22 78M28 78Q28 52 36 52Q44 52 44 78M58 88Q58 48 78 48Q98 48 98 88Z"/>', '最 nhất + 后 sau: SAU CÙNG.', '最 most + 后 behind: LAST.'),
+  // Stage 54, The print that walks (HSK 4).
+  '啊:hsk4_0001': P('<path d="M8 50Q8 26 34 26Q60 26 60 50Q60 76 34 76Q8 76 8 50ZM76 14H88V60H76ZM76 74H88V86H76Z"/>', '口 cái miệng há ra vì bất ngờ: “ÔI!” Đứng đầu câu, đọc là ā, giọng ngang.', '口, a mouth wide open in surprise: “OH!” It opens the sentence, and is said ā, in the level tone.'),
+  步: P('<path d="M20 58Q14 26 28 22Q42 26 36 58ZM20 66H36Q36 84 28 84Q20 84 20 66ZM62 40Q56 10 70 6Q84 10 78 40ZM62 48H78Q78 66 70 66Q62 66 62 48Z"/>', '止 bàn chân, bên dưới là bàn chân kia: chân này rồi chân nọ, một BƯỚC.', '止 a foot, and the other foot below it: one and then the other, a STEP.'),
+  片: P('<path d="M10 86V32Q10 14 34 14H42V86ZM54 86V32Q54 14 78 14H86V86Z"/>', 'Nửa thân cây xẻ ra, mỏng và dẹt: một LÁT, một MIẾNG.', 'Half of a tree, sawn thin and flat: a SLICE, a PIECE.'),
+  土: P('<path d="M4 92Q26 58 50 58T96 92ZM50 58V24M50 38Q32 38 28 22Q48 20 50 38M50 32Q66 32 72 14Q52 12 50 32"/>', 'Mầm cây nhú lên từ mặt đất: ĐẤT.', 'A shoot coming up out of the ground: SOIL.'),
+  底下: W('<path d="M8 26H92M18 26V84M82 26V84M50 38V76M36 62L50 76L64 62"/>', '底 đáy + 下 dưới: BÊN DƯỚI một vật.', '底 bottom + 下 below: UNDERNEATH something.'),
+  底: P('<path d="M10 14V84H90V14M10 40H90"/><circle cx="34" cy="74" r="7"/><circle cx="60" cy="72" r="9"/>', '广 mái nhà + 氐 chỗ thấp nhất: cái ĐÁY.', '广 a roof + 氐 the lowest place: the BOTTOM.'),
+  出现: W('<path d="M10 74H90M26 74Q26 46 50 46Q74 46 74 74M50 34V12M22 42L10 28M78 42L90 28"/>', '出 ra + 现 hiện: hiện ra trước mắt, XUẤT HIỆN.', '出 out + 现 to show: to come into view, to APPEAR.'),
+  查看: W('<circle cx="42" cy="42" r="30"/><path d="M64 64L92 92M26 42Q42 26 58 42Q42 58 26 42Z"/>', '查 tra + 看 xem: xem cho kỹ, KIỂM TRA.', '查 to look into + 看 to look: to CHECK.'),
+  查找: W('<circle cx="40" cy="40" r="28"/><path d="M61 61L78 78M8 92H92M84 78V84"/>', '查 tra + 找 tìm: lục cho ra, TÌM KIẾM, TRA CỨU.', '查 to look into + 找 to find: to SEARCH, to look up.'),
+  猜: P('<path d="M10 46H90V92H10ZM50 46V92M38 14Q50 2 62 14Q64 24 50 28V34"/><circle cx="50" cy="40" r="2"/>', '犭 con thú + 青 cho âm: có con gì trong hộp nhỉ? ĐOÁN thử!', '犭 an animal + 青 for the sound: what is in the box? GUESS!'),
+  到底: W('<path d="M50 6V72M30 54L50 74L70 54M8 90H92"/>', '到 tới + 底 đáy: hỏi cho tới tận đáy, RỐT CUỘC là sao?', '到 to reach + 底 the bottom: get to the bottom of it, ON EARTH, after all.'),
+  老虎: W('<path d="M12 34L18 8L36 20H64L82 8L88 34Q94 90 50 90Q6 90 12 34ZM34 34L42 44M66 34L58 44M50 24V42M20 58H34M66 58H80M44 66H56L50 74Z"/>', '老 + 虎 hổ: con HỔ. 老 ở đây không có nghĩa là già.', '老 + 虎 a tiger: a TIGER. Here 老 does not mean old.'),
+  熊: P('<circle cx="22" cy="22" r="14"/><circle cx="78" cy="22" r="14"/><circle cx="50" cy="54" r="38"/><path d="M34 66Q50 54 66 66Q66 82 50 82Q34 82 34 66Z"/>', '能 ở trên, 灬 bốn cái chân ở dưới: con GẤU.', '能 on top, and four feet, 灬, below: a BEAR.'),
+  忽然: W('<path d="M56 4L18 56H46L38 96L84 38H54Z"/>', '忽 chợt (心 tim giật thót) + 然: BỖNG NHIÊN.', '忽 all at once (心, the heart jumps) + 然: SUDDENLY.'),
+  发出: W('<path d="M10 40V62H28L62 86V16L28 40ZM74 34Q84 50 74 68M84 22Q102 50 84 80"/>', '发 phát + 出 ra: PHÁT RA, gửi đi.', '发 to send + 出 out: to SEND OUT, to give off.'),
+  响: P('<path d="M22 72Q22 30 50 26Q78 30 78 72H88V80H12V72ZM50 26V14M42 88H58M4 40Q-2 52 4 64M96 40Q102 52 96 64"/>', '口 cái miệng + 向 hướng về: tiếng bay về phía bạn, REO, VANG.', '口 a mouth + 向 towards: a sound that comes your way, to RING.'),
+  信号: W('<path d="M8 92V74H22V92ZM30 92V58H44V92ZM52 92V38H66V92ZM74 92V14H88V92Z"/>', '信 tin + 号 dấu hiệu: TÍN HIỆU.', '信 a message + 号 a mark: a SIGNAL.'),
+  消息: W('<path d="M8 14H92V68H44L24 88V68H8ZM24 32H76M24 48H60"/>', '消 + 息 hơi thở: hơi thở của chuyện bên ngoài, TIN TỨC.', '消 + 息 breath: a breath of what goes on, NEWS, a message.'),
+  联系: W('<path d="M8 50Q8 32 26 32H42Q60 32 60 50Q60 68 42 68H34M92 50Q92 68 74 68H58Q40 68 40 50Q40 32 58 32H66"/>', '联 nối + 系 buộc: nối hai đầu lại, LIÊN LẠC.', '联 to join + 系 to tie: to tie two ends together, to CONTACT.'),
+  地址: W('<path d="M50 94Q18 54 18 36A32 32 0 0 1 82 36Q82 54 50 94Z"/><circle cx="50" cy="36" r="12"/>', '地 đất + 址 chỗ đặt chân (止): nhà ở đâu, ĐỊA CHỈ.', '地 land + 址 a place to stop (止): where a house stands, an ADDRESS.'),
+  /* Stage 30, Yesterday's train */
+  // Stage 31, North on the back.
+  // Stage 36, A cake by the half kilo.
+  // Stage 38, The panda's second shadow.
+  // Stage 43, The visitor's toothbrush.
+  // Stage 49, The quiet bank.
+  // Stage 51, The line under the picture.
+  // Stage 53, One second after.
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1034,6 +1063,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 51: 卯 of 聊; the right side of 解 */ 聊: [6, 7, 8, 9, 10],
   /* Stage 52: 先 of 选, the right side of 择, the mouth and line inside 或, the sun of 者, the mouth of 如, 白 of 怕, the two drops of 办 */ 选: [0, 1, 2, 3, 4, 5], 择: [3, 4, 5, 6, 7], 或: [1, 2, 3, 4], 者: [4, 5, 6, 7], 怕: [3, 4, 5, 6, 7], 办: [2, 3],
   /* Stage 53: 日 on top of 最; the heart 心 of 愿 */ 愿: [10, 11, 12, 13],
+  /* Stage 54: the side that is not shared: 见 of 现, 旦 of 查, 戈 of 找, 青 of 猜, 向 of 响, 关 of 联, 止 of 址 */ 查: [4, 5, 6, 7, 8], 找: [3, 4, 5, 6], 猜: [3, 4, 5, 6, 7, 8, 9, 10], 响: [3, 4, 5, 6, 7, 8], 联: [6, 7, 8, 9, 10, 11], 址: [3, 4, 5, 6],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],

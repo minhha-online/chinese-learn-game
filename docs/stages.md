@@ -63,6 +63,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 51 | [The line under the picture](../design/stage-51-plan.md) | [land3stage51](../src/stages/land3stage51.ts) | [press](../src/world/press.ts) | [press](../data/stages/press_lines.json) | [land3stage51](../tests/integration/land3stage51.spec.ts) | l3s51a, l3s51b, l3s51c |
 | 52 | [The invitation that can say no](../design/stage-52-plan.md) | [land3stage52](../src/stages/land3stage52.ts) | [shutter](../src/world/shutter.ts) | [shutter](../data/stages/shutter_lines.json) | [land3stage52](../tests/integration/land3stage52.spec.ts) | l3s52a, l3s52b, l3s52c |
 | 53 | [One second after](../design/stage-53-plan.md) | [land3stage53](../src/stages/land3stage53.ts) | [portrait](../src/world/portrait.ts) | [portrait](../data/stages/portrait_lines.json) | [land3stage53](../tests/integration/land3stage53.spec.ts) | l3s53a, l3s53b, l3s53c |
+| 54 | [The print that walks](../design/stage-54-plan.md) | [land4stage54](../src/stages/land4stage54.ts) | [prints](../src/world/prints.ts) | [prints](../data/stages/prints_lines.json) | [land4stage54](../tests/integration/land4stage54.spec.ts) | rv_s54a, rv_s54b, rv_s54c |
 <!-- /stages -->
 
 ## What to open next
