@@ -5,18 +5,28 @@ import { say, sfx } from '../audio';
 import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
-import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
+import { fresh, poof } from '../play/feedback';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
-import { V, g, q, to, type Focus, type Step } from '../play/play';
+import { V, g, to, type Step } from '../play/play';
+import { put, shine, show, thing } from '../play/props';
+import { halves } from '../play/text';
+import { ROOM, close } from '../play/views';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { at, beside, readable } from './lost';
+import { craft, gaps, impostor, lies, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { both, halves } from './school';
-import { ROOM, close, hears, its, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears, its } from './shop';
+import * as shared from '../play/rows';
+import { FOUR, LONG } from '../play/views';
+import type { Call, Row } from '../play/rows';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { FOUR, LONG };
+export type { Call, Row };
 
 /** The new words of the three chapters (20 HSK 2 entries). */
 export const STOP_A = ['车站', '公交车', '地铁', '站', '票', '等', '从'];
@@ -26,8 +36,6 @@ export const STOP_C = ['离', '远', '往', '别', '动', '告诉'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a];
 const ELDER = V('Ông lão bên giếng', 'The old villager');
 const CHILD = V('Giọng đứa trẻ', 'A child’s voice');
-export const FOUR: Focus = { ...WIDE, y: 1.5, d: 12.2, tall: { y: 1, d: 20.5 } };
-export const LONG: Focus = { ...ROOM, tall: { ...ROOM.tall, y: .25 } };
 
 /** At the village well plaza in daylight. unfold: how far the paper ticket strip has unrolled (0..3). */
 const stop = (s: Step, unfold = 0): Step => {
@@ -37,22 +45,9 @@ const stop = (s: Step, unfold = 0): Step => {
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more });
 const elder = (x: number, z: number, more: Partial<Guest> = {}): void => put('villager', x, z, more);
 
-export interface Row { [id: string]: { x: number; is: Both; put: (x: number) => void } }
-export interface Call { need: string; words: string[]; short: string; full: string; meant: Both }
-interface Four { row: Row; calls: Call[]; next: string; say: Both; after: Both; label: Both; button: Both; next1: Both; stand: () => void; /** Who speaks. */ name?: () => Both }
-/** Four things in a row, and a line for one of them at a time. */
-export const hearFour = (o: Four): Step => {
-  const lay = (): void => { clearCloth(); for (const s of Object.values(o.row)) s.put(s.x); o.stand(); };
-  const s = byEar(craft, {
-    who: 'villager', kind: 'T10', words: [...new Set(o.calls.flatMap(c => c.words))], from: [2.8, 4.8], folk: [], next: o.next, watch: FOUR,
-    enter: lay, calm: lay,
-    spots: Object.fromEntries(Object.entries(o.row).map(([k, { x }]): [string, Spot] => [k, { x, z: 1, y: 3.3, button: o.button }])),
-    say: o.say, after: () => o.after,
-    rounds: () => o.calls.map((c): Heard => ({ line: hears(c.short, c.full), need: c.need, words: c.words, win: () => sfx.good(), next: o.next1, wrong: id => both(o.row[id].is, c.meant) })),
-  });
-  return readable(Object.assign(s, { label: o.label, name: o.name ?? (() => ELDER) }));
-};
-const fourByEar = (o: Four & { unfold?: number }): Step => stop(hearFour(o), o.unfold ?? 0);
+/** shared.hearFour on this meadow, with the old villager speaking unless somebody else does. */
+export const hearFour = (o: Omit<shared.Four, 'name' | 'watch'> & { name?: () => Both }): Step => shared.hearFour({ ...craft, hears }, { ...o, name: o.name ?? (() => ELDER), watch: FOUR });
+const fourByEar = (o: Parameters<typeof hearFour>[0] & { unfold?: number }): Step => stop(hearFour(o), o.unfold ?? 0);
 
 // ---- Chapter 19A: One ticket, three noises ---------------------------------------------------------------------------------------
 const VEHICLES: Row = {

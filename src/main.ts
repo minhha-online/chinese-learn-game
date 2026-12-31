@@ -33,14 +33,40 @@ import './stages/phone';
 import './stages/river';
 import './stages/stop';
 import './stages/door';
+import './stages/noodle';
 import './stages/hotel';
 import './stages/classphoto';
+import './stages/race';
+import './stages/minute';
+import './stages/kitchen';
 import './stages/journey';
+import './stages/onemore';
 import './stages/land3stage29';
+import './stages/land3stage30';
+import './stages/land3stage31';
+import './stages/land3stage32';
+import './stages/land3stage33';
 import './stages/land3stage34';
+import './stages/land3stage35';
+import './stages/land3stage36';
+import './stages/land3stage37';
+import './stages/land3stage38';
 import './stages/land3stage39';
+import './stages/land3stage40';
+import './stages/land3stage41';
 import './stages/land3stage42';
 import PLAYERS from '../data/stages/picnic_players.json';
+import { bookOpen } from './book/book';
+import { plugStages } from './book/stages';
+import { CHAPTER1 as CLOUD1, CHAPTER2 as CLOUD2 } from './stages/cloud';
+import { CHAPTER1 as DAY1, CHAPTER2 as DAY2 } from './stages/day';
+import { CHAPTER1 as EGG1, CHAPTER2 as EGG2 } from './stages/egg';
+import { CHAPTER1 as HOUSE1, CHAPTER2 as HOUSE2 } from './stages/house';
+import { CHAPTER1 as MARKET1, CHAPTER2 as MARKET2 } from './stages/market';
+import { WORDS as MOUNTAIN } from './stages/mountain';
+import { titleOfStep } from './stages/picnic';
+import { villageWords } from './stages/square';
+import { CHAPTER1 as WORKS1, CHAPTER2 as WORKS2 } from './stages/workshop';
 import { here } from './play/here';
 import { drawCrowd, tickCrowd } from './play/crowd';
 import { drawForge, tickForge } from './play/forge';
@@ -54,6 +80,11 @@ const STEP = 1 / 60;
 /** The place behind each open door. */
 const BEHIND: Record<string, () => void> = { 一: enterMountain, 二: enterCloud, 三: enterHouse, 四: enterMarket, 五: enterWorkshop, 六: enterDay, 七: enterEgg };
 onDoor(n => BEHIND[n]?.());
+// My Words lists words by stage. The doors make their steps only when played, so their lists are named here; later stages are read from their steps.
+plugStages({ titleOfStep, early: {
+  0: villageWords, 1: () => MOUNTAIN, 2: () => [...CLOUD1, ...CLOUD2], 3: () => [...HOUSE1, ...HOUSE2], 4: () => [...MARKET1, ...MARKET2],
+  5: () => [...WORKS1, ...WORKS2], 6: () => [...DAY1, ...DAY2], 7: () => [...EGG1, ...EGG2],
+} });
 onHome(() => enterSquare());
 onLeaveCloud(() => enterSquare());
 onLeaveHouse(() => enterSquare());
@@ -86,6 +117,7 @@ onLang(() => setTitles({}));
 
 /** One sixtieth of a second. */
 function step(): void {
+  if (bookOpen()) { hit.clear(); down.clear(); takeTap(); return; } // the story waits while My Words is open
   if (feelStep(STEP)) return; // keys and taps wait
   g.t += STEP; talk.t = Math.max(0, talk.t - STEP);
   if (hit.has('KeyL')) toggleLang();
@@ -103,7 +135,8 @@ function step(): void {
 }
 
 const drawn = { w: 0, h: 0 };
-function drawFrame(): void {
+/** picture false: all in its place, but the 3D picture is not painted (GameHook.step). */
+function drawFrame(picture = true): void {
   if (g.scene === 'figures') return;
   const w = innerWidth, h = innerHeight, tall = h > w * 1.05, t = g.t, title = g.scene === 'title';
   if (w !== drawn.w || h !== drawn.h) { renderer.setSize(w, h, false); drawn.w = w; drawn.h = h; }
@@ -124,7 +157,7 @@ function drawFrame(): void {
   const ts = targets();
   markers.forEach((m, i) => { const o = ts[i]; m.visible = !!o && !o.plain; if (!o || o.plain) return; m.position.set(o.x, 0, o.z); m.userData.tip.position.y = o.y + Math.sin(t * 4 + i) * .16; m.userData.tip.rotation.y = t * 2; m.children[0].scale.setScalar(1 + Math.sin(t * 4 + i) * .06); });
   goalRing.visible = !!me.goal && !me.goal.o; if (me.goal) goalRing.position.set(me.goal.x, .07, me.goal.z);
-  clearView(); renderer.render(world, cam); pointers(w, h);
+  clearView(); if (picture) renderer.render(world, cam); else { world.updateMatrixWorld(); cam.updateMatrixWorld(); } pointers(w, h);
 }
 
 /** ?scene=figures: every figure side by side, each with its name, for a look at the models. */
@@ -150,7 +183,7 @@ install({
   },
   press(c) { hit.add(c); }, hold(c, on) { if (on) down.add(c); else down.delete(c); },
   get events() { return events; },
-  step(n = 1, draw = true) { for (let i = 0; i < n; i++) step(); if (draw) drawFrame(); },
+  step(n = 1, draw = true, picture = true) { for (let i = 0; i < n; i++) step(); if (draw) drawFrame(picture); },
 });
 
 hangLanterns(save.gates.length);

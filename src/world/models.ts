@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'sister' | 'swimmer' | 'neighbour' | 'gardener' | 'runner';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -170,11 +170,46 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(h, ball(.36, 20), 0x2e1c28, 0, .35, -.06); M(h, ball(.37, 20), C.verm, 0, .47, -.02, 0, 0, 0, [1, .72, 1]); M(h, box(.5, .05, .3), C.verm, 0, .5, .38, .12); M(h, ball(.06, 8), C.gold, 0, .76, -.02); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]);
     M(b, ring(.2, .07, 18), 0xffc23a, 0, 1.14, .02, Math.PI / 2 - .2); M(h, ball(.055, 10), 0x8f3a3a, 0, .13, .335, 0, 0, 0, [1.1, .8, .4]); return g;
   } },
+  /** The pharmacist (Stage 25): a mint coat, a white apron with a green leaf on it, and round glasses. */
+  chemist: { size: 1, make() {
+    const { g, b, h } = person({ id: 'chemist', long: 1, wide: .31, shape: gown, coat: 0x6fc0a4, legs: C.cream, cuff: C.cream, sleeve: 0x6fc0a4, skin: 0xf3c89c, belt: [C.cream, .29, .86], mood: .02 });
+    M(h, ball(.37, 22), 0x5a2f22, 0, .37, -.08); M(h, ball(.17, 16), 0x5a2f22, .2, .74, -.1); M(h, ring(.12, .03), C.cream, .17, .64, -.08, Math.PI / 2); M(b, box(.4, .74, .05), 0xffffff, 0, .56, .345, -.16); M(b, ball(.09, 12), 0x2f9a76, 0, .74, .36, 0, 0, .6, [.6, 1.1, .35]);
+    for (const s of [-1, 1]) { M(h, ring(.1, .014, 18), C.dark, s * .135, .33, .36); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); } M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The first driver (Stage 26): An's grandmother, in the blue coat and cap of her route. */
+  granny: { size: .96, make() {
+    const { g, b, h } = person({ id: 'granny', long: 1, wide: .32, shape: gown, coat: 0x2f5f8a, legs: C.cream, cuff: C.gold, sleeve: 0x2f5f8a, skin: 0xf6cba6, belt: [C.gold, .3, .86], mood: -.04 });
+    M(h, ball(.37, 22), 0xc9c4d0, 0, .35, -.09); M(h, ball(.17, 16), 0xc9c4d0, 0, .22, -.42); M(h, tube(.4, .37, .17, 24), 0x2f5f8a, 0, .62, -.02); M(h, ball(.4, 22), 0x2f5f8a, 0, .7, -.03, 0, 0, 0, [1.06, .4, 1.06]); M(h, ball(.3, 18), C.ink, 0, .56, .26, 0, 0, 0, [1, .14, .75]); M(h, ball(.06, 12), C.gold, 0, .66, .38);
+    for (const s of [-1, 1]) { M(h, ring(.1, .013, 18), 0x6a5a48, s * .135, .33, .36); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(b, ball(.035, 8), C.gold, s * .1, 1, .3); } M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** Her husband, An's grandfather: bald, a white moustache, and a cook's apron. */
+  grandpa: { size: 1, make() {
+    const { g, b, h } = person({ id: 'grandpa', wide: .36, shape: slim, coat: 0x8a5a34, legs: 0x5a4a6a, cuff: 0xf2d9a0, sleeve: 0x8a5a34, skin: 0xf0c08c, belt: [C.dark, .3, .84], brow: 0xf6efe0, mood: -.12 });
+    for (const s of [-1, 1]) { M(h, ball(.12, 14), 0xf6efe0, s * .33, .3, -.06); M(h, ball(.085, 12), 0xf6efe0, s * .08, .2, .345, 0, 0, s * -.35, [1.3, .55, .6]); } M(b, box(.5, .62, .05), 0xfff1cf, 0, .72, .33, -.1); M(b, box(.2, .16, .04), C.verm, 0, .66, .38, -.1); M(h, ball(.06, 10), 0xe8a878, 0, .26, .37); return g;
+  } },
   /** The porter of the hotel in the luggage rack (Stage 21): a red coat with two rows of gold buttons, and a round cap. */
   porter: { size: 1, make() {
     const { g, b, h } = person({ id: 'porter', wide: .35, shape: slim, coat: 0xb8323a, legs: 0x2f3a5c, cuff: C.gold, skin: 0xf0c49a, belt: [C.gold, .29, .84], brow: 0x7a6a62, mood: -.24 });
     M(h, ball(.36, 22), 0x7a6a62, 0, .33, -.07); M(h, tube(.28, .3, .22, 22), 0xb8323a, 0, .68, 0); M(h, ring(.29, .03), C.gold, 0, .6, 0, Math.PI / 2); M(h, ball(.05, 8), C.gold, 0, .81, 0);
     for (const s of [-1, 1]) { M(h, pill(.035, .13), 0x7a6a62, s * .08, .17, .345, 0, 0, Math.PI / 2 - s * .3); for (const y of [.7, .88, 1.05]) M(b, ball(.035, 8), C.gold, s * .11, y, y > 1 ? .29 : .3); M(b, ball(.11, 12), C.gold, s * .3, 1.16, 0, 0, 0, 0, [1.1, .5, 1]); } M(h, ball(.055, 10), 0xe0a070, 0, .25, .36); return g;
+  } },
+  /** Two of the children of the race (Stage 23). 小天, the tallest: a green jacket with a race number, and a yellow headband. */
+  tian: { size: .82, make() {
+    const { g, b, h } = person({ id: 'tian', shape: slim, coat: 0x1f8a6a, legs: 0x4a4470, cuff: C.cream, skin: 0xf8cfa6, belt: [C.cream, .29, .84], mood: -.1 });
+    M(h, ball(.37, 22), C.ink, 0, .38, -.08); for (const [x, y, z] of [[-.12, .7, .1], [.04, .74, .08], [.18, .69, .06]]) M(h, cone(.1, .22, 8), C.ink, x, y, z, .3); M(h, ring(.35, .035), 0xffc23a, 0, .45, 0, Math.PI / 2 - .2); M(b, box(.3, .26, .04), 0xffffff, 0, .82, .29, -.08);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** 小雨: a blue dress and two plaits. */
+  yu: { size: .74, make() {
+    const { g, b, h } = person({ id: 'yu', long: 1, wide: .3, shape: gown, coat: 0x2f8fb0, legs: C.cream, cuff: C.cream, sleeve: 0x2f8fb0, skin: 0xfbdcb6, belt: [C.cream, .29, .86], mood: -.08 });
+    M(h, ball(.37, 22), C.ink, 0, .37, -.08); for (const s of [-1, 1]) { M(h, wire('plait' + s, [[s * .3, .42, -.04], [s * .5, .3, 0], [s * .52, .02, .06]], .085), C.ink); M(h, ball(.08, 10), 0xffc23a, s * .52, 0, .06); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); } M(b, box(.3, .26, .04), 0xffffff, 0, .84, .3, -.1);
+    M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The cook of the endless noodle (Stage 24): white from head to foot, with a tall hat, a red scarf and a moustache. */
+  cook: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'cook', wide: .38, shape: slim, coat: 0xfbf8ee, legs: 0x4a5a78, cuff: C.verm, sleeve: 0xfbf8ee, skin: 0xf2bf92, belt: [C.verm, .3, .84], brow: 0x3a2418, mood: -.2 });
+    M(h, ball(.36, 22), 0x3a2418, 0, .33, -.07); M(h, tube(.29, .3, .3, 22), 0xffffff, 0, .7, 0); for (let i = 0; i < 6; i++) { const a = i * 1.047; M(h, ball(.17, 14), 0xffffff, Math.sin(a) * .2, .95, Math.cos(a) * .2); } M(h, ball(.2, 14), 0xffffff, 0, 1.04, 0);
+    M(b, ring(.2, .06, 18), C.verm, 0, 1.13, .02, Math.PI / 2 - .2); M(b, box(.44, .5, .04), 0xf6e4c4, 0, .72, .31, -.1); for (const s of [-1, 1]) M(h, pill(.04, .13), 0x3a2418, s * .1, .17, .345, 0, 0, Math.PI / 2 - s * .45); M(h, ball(.055, 10), 0xe09a70, 0, .25, .36); return g;
   } },
   /** An's older sister (Stage 27): a sky-blue travel coat, a long plait, a red scarf and a film reel on her back. */
   sister: { size: 1.02, make() {
@@ -187,11 +222,53 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'swimmer', long: 1, wide: .3, shape: gown, coat: 0xd8486a, legs: 0xf3c89c, cuff: C.cream, sleeve: 0xd8486a, skin: 0xf3c89c, belt: [C.cream, .29, .86], mood: .02 });
     M(h, ball(.38, 22), 0xf2b32c, 0, .4, -.06); for (const s of [-1, 1]) { M(h, ball(.1, 12), 0x2f4a78, s * .13, .58, .26, 0, 0, 0, [1, .8, .6]); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]); } M(b, ring(.23, .09, 18), 0xffffff, 0, 1.14, .02, Math.PI / 2 - .2); M(b, box(.17, .5, .07), 0xffffff, .16, .88, .3, -.15); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
+  /** The cyclist of the crossing (Stage 32): an orange jacket, a teal helmet with a white stripe, and a short plait. */
+  cyclist: { size: .95, make() {
+    const { g, b, h } = person({ id: 'cyclist', shape: slim, coat: 0xe58a2a, legs: 0x2f4a78, cuff: C.cream, skin: 0xf8cfa6, belt: [C.cream, .29, .84], mood: -.08 });
+    M(h, ball(.36, 22), 0x4a2a1c, 0, .34, -.07); M(h, ball(.4, 22), 0x1f9d9a, 0, .48, -.04, 0, 0, 0, [.98, .7, 1.08]); M(h, box(.09, .07, .7), C.cream, 0, .76, -.06); for (let i = 0; i < 3; i++) M(h, ball(.1 - i * .015, 12), 0x4a2a1c, .28, .1 - i * .15, -.1);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(b, box(.36, .42, .2), C.verm, 0, .98, -.36); M(h, wire('smilecy', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The driver who has been waving for three days (Stage 32): a brown jacket, a navy cap and a grey moustache. */
+  carman: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'carman', wide: .36, shape: slim, coat: 0x9a6a3a, legs: 0x3a4460, cuff: 0xf8f4ea, skin: 0xf0c49a, belt: [C.dark, .29, .84], brow: 0x6a625c, mood: -.2 });
+    M(h, ball(.36, 22), 0x6a625c, 0, .33, -.07); M(h, ball(.4, 22), 0x2f4a78, 0, .56, -.02, 0, 0, 0, [1.02, .5, 1.02]); M(h, box(.46, .05, .26), C.ink, 0, .52, .36, .16); M(h, ball(.05, 10), C.gold, 0, .62, .36);
+    for (const s of [-1, 1]) { M(h, pill(.04, .14), 0x6a625c, s * .08, .17, .345, 0, 0, Math.PI / 2 - s * .25); M(b, ball(.035, 8), C.gold, s * .1, .92, .3); } M(h, ball(.055, 10), 0xe0a070, 0, .25, .36); return g;
+  } },
+  /** The clerk of the hotel (Stage 33): a teal coat with one row of gold buttons, a small round cap and a neat bun. */
+  clerk: { size: 1, make() {
+    const { g, b, h } = person({ id: 'clerk', long: 1, wide: .3, shape: gown, coat: 0x1f7f86, legs: C.cream, cuff: C.gold, sleeve: 0x1f7f86, skin: 0xf6cba2, belt: [C.gold, .29, .86], mood: .02 });
+    M(h, ball(.37, 22), 0x2e1c28, 0, .36, -.08); M(h, ball(.17, 14), 0x2e1c28, 0, .3, -.44); M(h, tube(.22, .24, .18, 22), 0x1f7f86, .04, .72, 0, 0, 0, -.1); M(h, ring(.235, .028), C.gold, .04, .65, 0, Math.PI / 2, -.1); for (const y of [.66, .84, 1.02]) M(b, ball(.035, 8), C.gold, 0, y, y > 1 ? .28 : .31); M(b, box(.2, .1, .03), C.gold, .15, .98, .28, -.15);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
   /** The neighbour who moves house (Stage 34): an orange coat under a cream apron, a green headscarf tied in front, and a roll of tape on her arm. */
-  neighbour: { size: 1, make() {
-    const { g, b, h, j } = person({ id: 'neighbour', long: 1, wide: .32, shape: gown, coat: 0xe58a4a, legs: C.cream, cuff: C.cream, sleeve: 0xe58a4a, skin: 0xf6c9a0, belt: [0x5a9a5a, .3, .86], mood: -.04 });
+  mover: { size: 1, make() {
+    const { g, b, h, j } = person({ id: 'mover', long: 1, wide: .32, shape: gown, coat: 0xe58a4a, legs: C.cream, cuff: C.cream, sleeve: 0xe58a4a, skin: 0xf6c9a0, belt: [0x5a9a5a, .3, .86], mood: -.04 });
     M(h, ball(.37, 22), 0x5a3424, 0, .36, -.08); M(h, ball(.385, 22), 0x5a9a5a, 0, .42, -.08, 0, 0, 0, [1.01, .92, 1]); for (const s of [-1, 1]) { M(h, ball(.09, 10), 0x5a9a5a, s * .1, .74, .16, 0, 0, s * .5, [1.7, .7, .7]); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]); }
     M(b, box(.42, .56, .05), C.cream, 0, .5, .36, -.18); M(b, box(.2, .16, .04), 0x5a9a5a, 0, .46, .41, -.18); M(b, box(.3, .26, .05), C.cream, 0, .98, .28, -.08); M(j.armL, ring(.13, .05, 18), 0xd8b070, 0, -.3, 0, Math.PI / 2); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The chef of the dinner (Stage 35): a white coat with a red scarf, and a tall hat. */
+  chef: { size: 1, make() {
+    const { g, b, h } = person({ id: 'chef', long: 1, wide: .32, shape: gown, coat: C.cream, legs: C.ink, cuff: C.cream, sleeve: C.cream, skin: 0xf3c89c, belt: [C.verm, .29, .86], mood: .02 });
+    M(h, ball(.37, 22), 0x4a2a1c, 0, .35, -.09); M(h, tube(.31, .33, .3, 22), 0xffffff, 0, .68, -.03); for (const [x, z] of [[-.2, -.03], [.2, -.03], [0, .12], [0, -.2]]) M(h, ball(.23, 16), 0xffffff, x, .95, z); M(h, ball(.22, 16), 0xffffff, 0, 1.05, -.03);
+    M(b, ring(.2, .06, 20), C.verm, 0, 1.24, 0, Math.PI / 2); for (const s of [-1, 1]) for (const y of [.98, 1.12]) M(b, ball(.03, 8), C.gold, s * .09, y, .26); return g;
+  } },
+  /** The baker of the market (Stage 36): a cream coat under a pink apron with a cherry on it, a tall soft hat, and flour on the nose. */
+  baker: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'baker', long: 1, wide: .36, shape: gown, coat: 0xfff1d2, legs: C.cream, cuff: 0xe88aa0, sleeve: 0xfff1d2, skin: 0xf6c49a, belt: [0xe88aa0, .35, .86], mood: .03 });
+    M(b, box(.5, .74, .05), 0xe88aa0, 0, .56, .38, -.16); M(b, ball(.07, 10), 0xd64036, 0, .74, .41); M(h, ball(.36, 20), 0x7a4a2a, 0, .36, -.1); M(h, tube(.32, .3, .24, 22), 0xffffff, 0, .7, -.02); for (const [x, z] of [[-.17, .05], [.17, .05], [0, -.16], [0, .14]]) M(h, ball(.23, 16), 0xffffff, x, .94, z);
+    M(h, ball(.05, 8), 0xffffff, .02, .24, .36); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('bakersmile', [[-.08, .15, .33], [0, .1, .345], [.08, .15, .33]], .015), C.verm); return g;
+  } },
+  /** The keeper of the animal park (Stage 38): a green work coat, rubber boots, a wide straw hat with a leaf of bamboo in it, and a whistle. */
+  ranger: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'ranger', wide: .36, shape: slim, coat: 0x4f8a4a, legs: 0x6a5a3a, cuff: 0xf2d27a, sleeve: 0x4f8a4a, skin: 0xe8b07a, belt: [C.dark, .29, .84], mood: .04 });
+    for (const s of [-1, 1]) M(b, box(.17, .15, .05), 0x3a6b38, s * .15, .98, .27, -.1); M(b, wire('rangercord', [[-.16, 1.18, .2], [0, .98, .32], [.16, 1.18, .2]], .015), C.verm); M(b, ball(.05, 10), C.gold, 0, .97, .34);
+    M(h, ball(.35, 20), 0x3a2a24, 0, .36, -.08); M(h, tube(.62, .66, .05, 30), 0xe0b860, 0, .53, 0); M(h, tube(.27, .35, .26, 24), 0xe0b860, 0, .67, 0); M(h, ring(.35, .035, 24), C.verm, 0, .57, 0, Math.PI / 2); M(h, ball(.14, 10), 0x5fa84a, .3, .74, .16, 0, 0, .8, [1.5, .3, .6]);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('rangersmile', [[-.08, .16, .33], [0, .11, .345], [.08, .16, .33]], .015), C.ink); return g;
+  } },
+  /** The panda of the animal park (Stage 38), grown up: it stands like everybody else, and is a little wider. */
+  panda: { size: 1.16, make() {
+    const fur = 0xfbf7ec, { g, b, h } = person({ id: 'panda', wide: .44, shape: [[.001, .42], [.4, .44], [.5, .68], [.46, .94], [.3, 1.18], [.001, 1.24]], coat: fur, legs: C.ink, cuff: C.ink, sleeve: C.ink, skin: fur, brow: fur, head: [1.14, 1, 1] });
+    M(b, ball(.4, 18), C.ink, 0, 1.02, -.02, 0, 0, 0, [1.12, .42, .95]); for (const s of [-1, 1]) { M(h, ball(.13, 14), C.ink, s * .29, .64, -.02); M(h, ball(.12, 12), C.ink, s * .14, .32, .285, 0, 0, s * .5, [.85, 1.2, .45]); } M(h, ball(.14, 14), 0xffffff, 0, .17, .3, 0, 0, 0, [1.15, .75, .7]); M(h, ball(.05, 10), C.ink, 0, .22, .4, 0, 0, 0, [1.4, .9, .7]); M(h, wire('pandasmile', [[-.07, .13, .39], [0, .1, .405], [.07, .13, .39]], .013), C.ink); return g;
   } },
   /** Who keeps the garden of the four seasons (Stage 39): a wide straw hat, a grey beard, green overalls, and a pair of shears in the belt. */
   gardener: { size: 1.02, make() {
@@ -200,11 +277,35 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(h, cone(.2, .36, 14), 0xe4e0e6, 0, -.05, .24, Math.PI, 0, 0, [1, 1, .6]); M(h, tube(.62, .66, .05, 28), 0xe8c874, 0, .56, 0, -.08); M(h, tube(.27, .33, .24, 22), 0xe8c874, 0, .68, -.01, -.08); M(h, tube(.335, .345, .07, 22), C.verm, 0, .61, 0, -.08);
     M(b, box(.05, .3, .04), 0xc8d0da, .24, .72, .27, 0, 0, .35); M(b, box(.05, .3, .04), 0xc8d0da, .28, .72, .27, 0, 0, -.1); return g;
   } },
+  /** The principal (Stage 40): a plum jacket with a white collar, silver hair in a bun, round glasses and a whistle. */
+  principal: { size: 1.02, make() {
+    const { g, b, h } = person({ id: 'principal', long: 1, wide: .31, shape: gown, coat: 0x6a3f7a, legs: C.cream, cuff: C.cream, sleeve: 0x6a3f7a, skin: 0xf6cfa4, belt: [C.gold, .29, .86], brow: 0xb9b6c4, mood: -.04 });
+    M(h, ball(.37, 22), 0xcfccd8, 0, .37, -.08); M(h, ball(.17, 16), 0xcfccd8, 0, .78, -.08); for (const s of [-1, 1]) { M(h, ring(.105, .016, 18), C.gold, s * .135, .33, .36); M(b, box(.16, .1, .05), 0xffffff, s * .1, 1.12, .27, 0, 0, s * .5); M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); }
+    M(b, wire('whistle', [[-.14, 1.1, .24], [0, .82, .34], [.14, 1.1, .24]], .016), C.verm); M(b, ball(.06, 12), C.gold, 0, .8, .36); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The pupil who runs the school's messages (Stage 40): a white shirt, a red scarf, a green cap and a satchel. */
+  messenger: { size: .66, make() {
+    const { g, b, h } = person({ id: 'messenger', shape: slim, coat: 0xf8f4ea, legs: 0x2f4a78, cuff: 0xf8f4ea, skin: 0xf8cfa6, belt: [0x2f4a78, .29, .84], mood: -.1 });
+    M(h, ball(.36, 20), 0x3a2230, 0, .35, -.06); M(h, ball(.37, 20), 0x3f9a62, 0, .47, -.02, 0, 0, 0, [1, .72, 1]); M(h, box(.5, .05, .3), 0x3f9a62, 0, .5, .38, .12); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]);
+    M(b, ring(.2, .06, 18), C.verm, 0, 1.13, .02, Math.PI / 2 - .2); M(b, cone(.1, .3, 4), C.verm, 0, .95, .31, Math.PI); M(b, box(.4, .34, .16), 0x9a5a2c, .36, .72, .1); M(b, box(.42, .14, .18), 0x7a421c, .36, .84, .1); M(b, box(.07, .75, .03), 0x7a421c, -.02, .92, .3, -.1, 0, .62); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The librarian (Stage 41): a dark green coat with a cream shawl, chestnut hair in a high bun with two pencils through it, and round red glasses. */
+  librarian: { size: 1, make() {
+    const { g, b, h } = person({ id: 'librarian', long: 1, wide: .31, shape: gown, coat: cloth('librarian', '#2f6a5a', '#cfe6d2', 'grid', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0x2f6a5a, skin: 0xf6cba2, belt: [C.gold, .29, .86], mood: .04 });
+    M(h, ball(.37, 22), 0x8a4a26, 0, .37, -.08); M(h, ball(.21, 16), 0x8a4a26, 0, .82, -.1); for (const s of [-1, 1]) { M(h, tube(.025, .025, .72, 6), s < 0 ? C.gold : C.verm, 0, .84, -.06, 0, 0, s * 1.05); M(h, ring(.11, .02, 18), C.verm, s * .135, .33, .36); M(h, ball(.055, 10), 0xf39a94, s * .23, .19, .28, 0, 0, 0, [1, .7, .4]); M(b, box(.16, .52, .05), C.cream, s * .13, .92, .3, -.14, 0, s * -.16); }
+    M(h, box(.07, .02, .02), C.verm, 0, .33, .38); M(b, ring(.22, .08, 20), C.cream, 0, 1.13, .02, Math.PI / 2 - .2); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
   /** The last runner (Stage 42): a green track jacket with a 7 on it, a yellow headband, a long ponytail, and a framed picture under one arm. */
   runner: { size: 1, make() {
     const { g, b, h, j } = person({ id: 'runner', wide: .32, shape: slim, coat: 0x1f9d7a, legs: 0x2f3f7a, cuff: C.cream, sleeve: 0x1f9d7a, skin: 0xf6c9a0, belt: [C.cream, .29, .8], mood: -.04 });
     M(h, ball(.37, 22), 0x4a2a1c, 0, .36, -.08); M(h, ring(.345, .05, 26), 0xf6c62c, 0, .42, -.02, Math.PI / 2 - .12); M(h, ball(.15, 14), 0x4a2a1c, 0, .52, -.42); M(h, cone(.15, .62, 14), 0x4a2a1c, 0, .16, -.5, Math.PI + .2); for (const s of [-1, 1]) { M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]); M(b, box(.05, .52, .05), C.cream, s * .22, .98, .25, -.12); }
     M(b, box(.26, .24, .04), C.cream, 0, 1, .3, -.12); M(b, box(.13, .035, .02), C.verm, 0, 1.07, .325, -.12); M(b, box(.035, .15, .02), C.verm, .035, 1, .33, -.12, 0, -.35); M(j.armL, box(.09, .46, .56), C.gold, -.02, -.36, .1); M(j.armL, box(.11, .36, .46), C.cream, -.02, -.36, .1); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
+  } },
+  /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
+  seller: { size: 1.04, make() {
+    const { g, b, h } = person({ id: 'seller', long: 1, wide: .32, shape: gown, coat: 0x2f8a8a, legs: C.cream, cuff: C.gold, sleeve: 0x2f8a8a, skin: 0xeec096, belt: [0x7a4a24, .31, .86], mood: .02 });
+    M(h, cone(.62, .3, 22), 0xecd28a, 0, .74, -.02); M(h, cone(.16, .2, 4), 0xffffff, 0, .95, 0); M(h, ball(.2, 14), 0xd8d4dc, 0, .02, .26, 0, 0, 0, [1, 1.15, .5]); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]);
+    for (const [x, r] of [[-.2, .35], [0, 0], [.2, -.35]]) M(b, tube(.08, .08, .95, 12), 0xfff6dc, x * 1.4, 1.05, -.34, 0, 0, r); return g;
   } },
   mei: { size: .58, make() {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });
@@ -222,6 +323,19 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     }
     M(b, box(.24, .18, .06), C.verm, 0, 1.06, .31, -.1); // little red school ribbon
     M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm);
+    return g;
+  } },
+  /** The railway attendant (Stage 30): navy coat with brass buttons, peaked station cap, and gold collar badge. */
+  attendant: { size: 1, make() {
+    const { g, b, h } = person({ id: 'attendant', wide: .34, shape: slim, coat: 0x263f66, legs: 0x1d2d4a, cuff: C.gold, skin: 0xf2c89c, belt: [C.gold, .29, .84], mood: -.06 });
+    M(h, ball(.35, 22), 0x2c2028, 0, .34, -.07);
+    M(h, tube(.34, .32, .18, 22), 0x263f66, 0, .66, -.02);
+    M(h, ring(.33, .03, 22), C.gold, 0, .59, -.02, Math.PI / 2);
+    M(h, box(.54, .05, .3), C.ink, 0, .57, .34, .18);
+    M(h, ball(.055, 8), C.gold, 0, .68, .31);
+    for (const s of [-1, 1]) for (const y of [.72, .9, 1.06]) M(b, ball(.032, 8), C.gold, s * .11, y, y > 1 ? .29 : .3);
+    M(b, box(.18, .12, .04), C.gold, -.16, 1.04, .31);
+    M(h, wire('smile3', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm);
     return g;
   } },
 };
@@ -271,21 +385,27 @@ function bucket() { const g = new THREE.Group(); M(g, geo('buck', () => new THRE
 function boulder() { const g = new THREE.Group(), i = geo('rock', () => new THREE.DodecahedronGeometry(1, 0)); M(g, i, 0x8d8aa6, 0, .42, 0, .3, .5, 0, [.8, .62, .7]); M(g, i, 0xa39db8, .62, .2, .3, 1, .2, 0, .32); M(g, ball(.3, 10), 0x5f8f4a, -.15, .92, 0, 0, 0, 0, [1.3, .28, 1]); return g; }
 function teaTable() { const g = new THREE.Group(); M(g, tube(.75, .75, .1, 24), C.wood, 0, .72, 0); M(g, tube(.1, .3, .7, 12), C.dark, 0, .36, 0); M(g, ball(.21, 16), C.jade, 0, .95, 0, 0, 0, 0, [1, .85, 1]); M(g, tube(.025, .05, .25, 8), C.jade, .24, .98, 0, 0, 0, -.9); M(g, ring(.12, .025, 16), C.jade, -.24, .96, 0); M(g, ball(.04, 8), C.gold, 0, 1.16, 0); for (const [x, z] of [[.4, .3], [-.35, .38]]) M(g, tube(.08, .05, .1, 12), C.cream, x, .82, z); for (const s of [-1, 1]) M(g, tube(.24, .24, .42, 14), C.verm, s * 1.15, .21, .15); return g; }
 function spring() { const g = new THREE.Group(), i = geo('rock', () => new THREE.DodecahedronGeometry(1, 0)); for (let k = 0; k < 9; k++) { const a = k * .7 - 2.8; M(g, i, [0x8d8aa6, C.stone, 0x77809c][k % 3], Math.sin(a) * 1.7, .3 + (k % 3) * .16, -Math.cos(a) * 1.7, k, k, 0, .55 + (k % 3) * .18); } M(g, i, 0x77809c, 0, 1, -2.1, .4, .2, 0, [1.5, 1.7, .9]); M(g, geo('bed', () => new THREE.CircleGeometry(1.4, 24)), 0xc9a06a, 0, .03, 0, -Math.PI / 2); return g; }
+/** The old tree at the end of the north road: seen from the whole village, with red ribbons and two lanterns. */
+function oldTree() { const g = new THREE.Group(), leaf = geo('crown', () => new THREE.IcosahedronGeometry(1, 1)); M(g, tube(.7, 1.15, 4.2, 9), C.wood, 0, 2.1, 0); for (const [x, y, z, rz] of [[-1.1, 3.9, 0, .8], [1.1, 4.2, .1, -.75]]) M(g, tube(.22, .38, 2.4, 7), C.wood, x, y, z, 0, 0, rz); for (const [x, y, z, s, c] of [[0, 6.3, 0, 2.5, 0x2f7d5a], [-2.2, 5.2, .2, 1.7, 0x3b9168], [2.3, 5.4, -.1, 1.8, 0x3b9168], [.4, 7.9, .1, 1.5, 0x55a877], [-1, 5, 1.2, 1.2, 0x55a877]]) M(g, leaf, c, x, y, z, 0, x, 0, [s, s * .75, s]); for (let i = 0; i < 9; i++) M(g, box(.11, .85 + (i % 3) * .25, .03), C.verm, -2.6 + i * .65, 3.9 + (i % 2) * .3, 1.4 - Math.abs(i - 4) * .16, 0, 0, (i - 4) * .03); for (const x of [-1.7, 1.7]) lanternOn(g, x, 3.1, 1.5); M(g, ring(1.5, .2, 30), C.stone, 0, .12, 0, Math.PI / 2); return g; }
 /** Many of one thing for the cost of one: trees, grass, stones, blossom. */
 function many(parent: THREE.Object3D, g: THREE.BufferGeometry, m: THREE.Material | number, list: number[][], shadow?: unknown) { const im = new THREE.InstancedMesh(g, typeof m === 'number' ? mat(m) : m, list.length), o = new THREE.Object3D(); list.forEach(([x, y, z, s = 1, r = 0, sy], i) => { o.position.set(x, y, z); o.rotation.set(0, r, 0); o.scale.set(s, sy || s, s); o.updateMatrix(); im.setMatrixAt(i, o.matrix); }); im.castShadow = !!shadow; im.receiveShadow = !!shadow; im.frustumCulled = false; parent.add(im); return im; }
 const ROADS = [[[0, 24], [0, 3]], [[0, 0], [0, -9]], [[0, -9], [-4.5, -13], [-9, -19]], [[0, -9], [4.5, -13], [9, -19]], [[0, 2], [-9, 0]], [[0, 2], [9, 1]]];
+/** The road to the old tree. Not one of ROADS: the scenery is scattered by the game's shared random numbers, so what is planted there is taken out afterwards, and every later throw stays as it was. */
+const NORTH = [[0, -9], [0, -23]];
+const northWay = (x: number, z: number, m: number): boolean => (Math.abs(x) < 3 + m && z < -8 && z > -24) || Math.hypot(x, z + 17) < 5 + m || Math.hypot(x, z + 25) < 4 + m;
 function scenery(world: THREE.Object3D, rnd: () => number): number[][] {
   const px = (v: number) => (v + 32) * 16, map = canvasTex(1024, 1024, c => { c.fillStyle = '#7fae58'; c.fillRect(0, 0, 1024, 1024); for (let i = 0; i < 900; i++) { c.fillStyle = ['rgba(150,190,90,.35)', 'rgba(80,130,70,.28)', 'rgba(230,200,110,.16)'][i % 3]; c.beginPath(); c.ellipse(rnd() * 1024, rnd() * 1024, 8 + rnd() * 26, 6 + rnd() * 16, rnd() * 3, 0, 7); c.fill(); }
-    for (const [w, col] of [[62, '#b98a50'], [50, '#dcb074'], [30, '#e9c68c']] as [number, string][]) { c.strokeStyle = c.fillStyle = col; c.lineWidth = w; c.lineCap = c.lineJoin = 'round'; for (const r of ROADS) { c.beginPath(); r.forEach((p, i) => i ? c.lineTo(px(p[0]), px(p[1])) : c.moveTo(px(p[0]), px(p[1]))); c.stroke(); } c.beginPath(); c.arc(px(0), px(1), w * .6 + 72, 0, 7); c.fill(); }
+    for (const [w, col] of [[62, '#b98a50'], [50, '#dcb074'], [30, '#e9c68c']] as [number, string][]) { c.strokeStyle = c.fillStyle = col; c.lineWidth = w; c.lineCap = c.lineJoin = 'round'; for (const r of [...ROADS, NORTH]) { c.beginPath(); r.forEach((p, i) => i ? c.lineTo(px(p[0]), px(p[1])) : c.moveTo(px(p[0]), px(p[1]))); c.stroke(); } c.beginPath(); c.arc(px(0), px(1), w * .6 + 72, 0, 7); c.fill(); }
     c.strokeStyle = 'rgba(150,100,55,.45)'; c.lineWidth = 3; for (const r of [40, 62, 84]) { c.beginPath(); c.arc(px(0), px(1), r, 0, 7); c.stroke(); } for (let i = 0; i < 24; i++) { const a = i * .2618; c.beginPath(); c.moveTo(px(0) + Math.cos(a) * 40, px(1) + Math.sin(a) * 40); c.lineTo(px(0) + Math.cos(a) * 84, px(1) + Math.sin(a) * 84); c.stroke(); } });
   M(world, geo('ground', () => new THREE.PlaneGeometry(64, 64)), mat(0xffffff, { k: 'ground', map }), 0, 0, 0, -Math.PI / 2).castShadow = false; M(world, geo('plain', () => new THREE.CircleGeometry(95, 40)), 0x7fae58, 0, -.04, 0, -Math.PI / 2).castShadow = false;
   const onRoad = (x: number, z: number, m: number) => Math.hypot(x, z - 1) < 7.5 + m || ROADS.some(r => r.slice(1).some((b, i) => { const a = r[i], dx = b[0] - a[0], dz = b[1] - a[1], k = Math.max(0, Math.min(1, ((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz))); return Math.hypot(x - a[0] - dx * k, z - a[1] - dz * k) < 2.2 + m; }));
   const solids: number[][] = [], spots = [[-12.5, -4, .7, 0xf3dcb0], [12.8, -4.5, -.75, 0xf0cfa0], [-12.5, 9, 1.75, 0xf6e4c4], [12.8, 9.5, -1.8, 0xeed3a6]]; for (const [x, z, r, col] of spots) { const h = house(col); h.position.set(x, 0, z); h.rotation.y = r; world.add(bake(h)); solids.push([x, z, 3.5]); }
   const near = (x: number, z: number, m: number) => spots.some(s => Math.hypot(x - s[0], z - s[1]) < 4.6 + m) || Math.hypot(x + 9, z + 20) < 3.5 + m || Math.hypot(x - 9, z + 20) < 3.6 + m || Math.hypot(x - 8, z - 4.6) < 2 + m || (Math.abs(z - 23) < 1.6 + m && Math.abs(x) < 8);
   const pines: number[][] = [], bloom: number[][] = []; for (let i = 0; i < 900 && pines.length + bloom.length < 92; i++) { const a = rnd() * 6.283, r = 9 + rnd() * 22, x = Math.sin(a) * r, z = Math.cos(a) * r - 1, s = .8 + rnd() * .6; if (Math.hypot(x, z - 1) < 12.5 || (Math.abs(x) < 8.5 && z > 8) || onRoad(x, z, .8) || near(x, z, 0) || pines.concat(bloom).some(p => Math.hypot(p[0] - x, p[2] - z) < 2.1)) continue; (rnd() < .3 ? bloom : pines).push([x, 0, z, s, rnd() * 6]); solids.push([x, z, .45 * s]); }
+  for (const list of [pines, bloom]) for (let i = list.length - 1; i >= 0; i--) { const [x, , z] = list[i]; if (northWay(x, z, 0)) { list.splice(i, 1); solids.splice(solids.findIndex(o => o[0] === x && o[1] === z), 1); } }
   const up = (l: number[][], y: number, k = 1) => l.map(p => [p[0], y * p[3], p[2], p[3] * k, p[4]]); many(world, tube(.13, .22, 1.5, 7), C.wood, up(pines.concat(bloom), .75), 1); [[1.25, 1.7, 1.9, 0x2f7d5a], [1, 1.5, 2.75, 0x3b9168], [.7, 1.3, 3.5, 0x55a877]].forEach(([r, h, y, c]) => many(world, cone(r, h, 9), c, up(pines, y), 1));
   const ico = geo('ico', () => new THREE.IcosahedronGeometry(1, 1)); for (const [x, y, z, s, c] of [[0, 2.3, 0, 1.05, 0xf28fae], [.7, 1.95, .3, .7, 0xf7b0c4], [-.65, 2.05, -.2, .75, 0xe9748f]]) many(world, ico, c, bloom.map(p => [p[0] + x * p[3], y * p[3], p[2] + z * p[3], s * p[3], p[4]]), 1);
-  const tuft: number[][] = [], pebble: number[][] = []; for (let i = 0; i < 1500 && tuft.length < 420; i++) { const x = rnd() * 56 - 28, z = rnd() * 56 - 30; if (!onRoad(x, z, -.2) && !near(x, z, -1)) (i % 9 ? tuft : pebble).push([x, i % 9 ? .14 : .05, z, .7 + rnd() * .7, rnd() * 6]); } many(world, cone(.09, .36, 4), 0x5c9a48, tuft); many(world, cone(.07, .3, 4), 0xd9b94e, tuft.filter((_, i) => i % 5 === 0).map(p => [p[0] + .2, .14, p[2] + .1, 1])); many(world, ball(.16, 7), 0xb5b0c8, pebble);
+  const tuft: number[][] = [], pebble: number[][] = []; for (let i = 0; i < 1500 && tuft.length < 420; i++) { const x = rnd() * 56 - 28, z = rnd() * 56 - 30; if (!onRoad(x, z, -.2) && !near(x, z, -1)) (i % 9 ? tuft : pebble).push([x, i % 9 ? .14 : .05, z, .7 + rnd() * .7, rnd() * 6]); } for (const list of [tuft, pebble]) for (let i = list.length - 1; i >= 0; i--) if (Math.abs(list[i][0]) < 2 && list[i][2] < -8 && list[i][2] > -24) list.splice(i, 1); many(world, cone(.09, .36, 4), 0x5c9a48, tuft); many(world, cone(.07, .3, 4), 0xd9b94e, tuft.filter((_, i) => i % 5 === 0).map(p => [p[0] + .2, .14, p[2] + .1, 1])); many(world, ball(.16, 7), 0xb5b0c8, pebble);
   const peak = lathe('peak', [[5.4, 0], [4.7, 4], [4.1, 9], [3.2, 13], [1.8, 16], [.001, 17]]); for (const [n, rad, cols] of [[15, 43, 0x4f9a86], [17, 60, 0x86a99a]]) many(world, peak, cols, Array.from({ length: n }, (_, i) => { const a = i / n * 6.283 + rnd() * .3, s = .8 + rnd() * .7; return [Math.sin(a) * (rad + rnd() * 7), -.5, Math.cos(a) * (rad + rnd() * 7), s, 0, s * (.7 + rnd() * .75)]; }));
   const puff: number[][] = []; for (let i = 0; i < 13; i++) { const a = i * .48, r = 48 + (i % 3) * 8, y = 15 + (i % 4) * 4; for (const [x, k] of [[-3, .7], [0, 1.1], [3.2, .8]]) puff.push([Math.sin(a) * r + Math.cos(a) * x, y, Math.cos(a) * r - Math.sin(a) * x, 3 * k, 0, 1.1 * k]); } many(world, ball(1, 12), mat(0xfff0dc, { glow: .35 }), puff);
   const fence: number[][] = []; for (let x = -7; x <= 7; x += .7) if (Math.abs(x) > 1.9) fence.push([x, .45, 23]); many(world, tube(.05, .06, .9, 6), 0xc9a34e, fence, 1); for (const s of [-1, 1]) { M(world, box(5.2, .07, .07), 0xb98d3c, s * 4.5, .62, 23); solids.push([s * 3, 23, .9], [s * 4.6, 23, .9], [s * 6.2, 23, .9]); M(world, tube(.16, .18, 3.6, 10), C.verm, s * 2.1, 1.8, 23); lanternOn(world, s * 1.5, 2.75, 23); } M(world, box(5.2, .24, .3), C.verm, 0, 3.2, 23); M(world, roofGeo(1.5, 5.6, .7), 0x2b6f68, 0, 3.6, 23, 0, Math.PI / 2);
@@ -364,4 +484,4 @@ function skyLamp(kind: 'sun' | 'moon'): THREE.Group { const g = new THREE.Group(
 function sunBall(): THREE.Group { const g = new THREE.Group(), m = mat(0xffc23a, { glow: .9 }); M(g, ball(.8, 24), m, 0, 0, 0, 0, 0, 0, [1, 1, .4]).castShadow = false; for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283; M(g, cone(.13, .42, 5), mat(0xff8a2a, { glow: .8 }), Math.sin(a) * 1.08, Math.cos(a) * 1.08, 0, 0, 0, -a).castShadow = false; } return g; }
 /** A crescent moon. */
 function moonBall(): THREE.Group { const g = new THREE.Group(); M(g, geo('crescent', () => { const s = new THREE.Shape(); s.absarc(0, 0, 1, .9, 5.38, false); s.absarc(.55, 0, .82, 4.95, 1.33, true); return new THREE.ExtrudeGeometry(s, { depth: .22, bevelEnabled: true, bevelSize: .04, bevelThickness: .04, curveSegments: 24 }); }), mat(0xfff2b8, { glow: .85 }), .2, 0, -.1, 0, 0, .35).castShadow = false; return g; }
-export { kin, house, peaches, skyLamp, sunBall, moonBall, many, geo, lathe, wire, roofGeo, board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, scenery, skyDome, cloth };
+export { kin, house, peaches, skyLamp, sunBall, moonBall, many, geo, lathe, wire, roofGeo, board, door, mouth, bunStall, cup, lanternOn, C, ramp, mat, canvasTex, M, G, bake, ball, tube, cone, box, pill, ring, figure, animate, hanziGeo, sign, well, campfire, bucket, boulder, teaTable, spring, oldTree, scenery, skyDome, cloth };

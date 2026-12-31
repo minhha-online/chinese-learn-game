@@ -93,7 +93,19 @@ The outline fits neither puppet. A tiny paw print in the lining points to the an
 ## Handoff and tests
 
 - Claim only Stage 37 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-37`, module `src/stages/land3stage37.ts`, test `tests/integration/land3stage37.spec.ts`. Reserve `l3s37` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s36c_end → `l3s37a_intro`. The incoming owner wires this only after Stage 36 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 36 (`l3s36c_end -> l3s37a_intro`).
 - **Exit** · `l3s37c_end` → l3s38a_intro. Leave the outgoing link for the Stage 38 owner. Preserve Rest and resume.
 - **Specific test** · Test garment length and model height separately. Never ask the player to judge a person's attractiveness or body.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.
+
+## How it was built
+
+- **Files:** `src/stages/land3stage37.ts` (steps `l3s37a_*`, `l3s37b_*`, `l3s37c_*`), `src/world/puppets.ts` (the workshop and every prop; names start with `tl`), `data/stages/puppet_lines.json` (47 lines), `tests/integration/land3stage37.spec.ts`. The scene is `scenery.now === 'puppets'`.
+- **The fitting** (`l3s37b_fit`): a coat fits only by its length, against a red line on the paper figure. The second figure is taller and needs a longer coat. The cloths and the pegs change in every round and on every replay, so a remembered colour or place is no help. A wrong coat costs nothing and says whether it is too short or too long.
+- **The likeness** (`l3s37c_like`): a comb and a brush change the hair and the face of a painted puppet until it is like the outline.
+- **One shoe is not a pair:** the shelf with a single shoe is there for every call, and choosing it sends a pair hopping.
+- 胖 and 瘦 are said only of the two cloth cats. 难看 is said only of a crooked seam, and is never a lie to judge, because that would be a matter of taste.
+- The paw print has a scene of its own (`l3s37c_lining`), before the last step, whose card of won words would cover it.
+- **Voice:** `tools/voice/make_voice.py` now reads 长 after 很, 不 and 又 as cháng, and 只 after 这, 那 and 两 as zhī. The dictionary read them as zhǎng and zhǐ, in five older clips too (`hsk1_0119_ex`, `hsk1_0201_ex`, `hsk1_0232_ex`, `hsk2_0090_ex`, `rv_two_dogs`); those were made again.
+- **Connected** after Stage 36. `l3s37c_end` has no way on yet: Stage 38 adds it.
+- **For a person to check:** the voice, the Vietnamese, the 20 Hán Việt readings (least sure: 胖 "bàn"), and a real phone.

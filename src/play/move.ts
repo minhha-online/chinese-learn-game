@@ -13,6 +13,8 @@ export const FRIENDS: Who[] = ['pigsy', 'tripitaka', 'sandy'];
 export const view = { yaw: 0, pitch: tune.camera_height, zoom: 1, idle: 9, x: 0, y: 1.4, z: 13.4, d: 9, side: 0, up: -.12 };
 
 // ---- Hands ----------------------------------------------------------------------------------------------------
+/** On while a window of its own (My Words) has the keys and the game stands still. */
+export const held = { on: false };
 export const down = new Set<string>(), hit = new Set<string>();
 const ptrs = new Map<number, { x: number; y: number; sx: number; sy: number; far: boolean }>();
 let tap: { x: number; y: number } | null = null, pinch = 0;
@@ -20,6 +22,7 @@ addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   startAudio();
   const on = e.target as HTMLElement;
+  if (held.on || on.dataset?.own !== undefined) return; // that window's own keys, or a button that answers to Enter itself
   if ((e.code === 'Enter' || e.code === 'Space') && on.tagName === 'BUTTON') on.blur();
   if (!e.repeat) { down.add(e.code); hit.add(e.code); }
   if (e.code === 'Space' || e.code === 'Enter' || e.code.startsWith('Arrow')) e.preventDefault();

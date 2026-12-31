@@ -628,7 +628,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Đúng giờ ăn trưa, cái bóng dừng lại. Nó vắt qua cả khu vườn và chỉ thẳng vào một cánh cổng. “Trường học đấy,” bác giữ vườn nói. “Có người chụp ảnh ở đó, năm nào cũng chụp.”', 'Just in time for lunch the shadow stops. It lies right across the garden, and points straight at a gate. “That’s the school,” says the keeper. “Somebody used to take pictures there, every single year.”'),
   }))),
   l3s39c_end: plot({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(YEAR_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s40a_intro', watch: () => ROOM, card: () => wonCard(YEAR_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s39a_intro') }],
     enter: () => { show('fsgate', -2.9, -3.9, .95); old(-.4, -2.7, { r: -.2, mood: 'wave' }); it(1.8, -2.6, { r: -.4 }); place(4.9, .6); tomorrow(...YEAR_C); sfx.win(); later(.6, () => say(lineOf('l3s39_ahead'))); },
     say: V('Trên bảng tin sau cổng trường: ảnh lớp của bốn năm, ghim chung một chỗ. Năm nào cũng có một bạn mờ mờ. Mai mình đi tiếp nhé!', 'On the board behind the school gate hang four years of class photographs, all pinned together. And every year one pupil is a blur. To be continued!'),
