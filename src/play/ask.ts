@@ -34,9 +34,9 @@ const flies = (w: Word): boolean => [...w.hanzi].length === 1 && tonesOf(w.pinyi
 
 /** Words of Stages 9 to 11 that are met by ear and eye only, so far: nobody showed the player how to write all of them. */
 const UNWRITTEN = ['牛奶', '苹果', '水果', '喜欢', '面条儿', '一点儿', '孩子', '小朋友', '认识', '高兴', '没关系', '不客气'];
-/** The kinds of test this word can be asked in, of those built so far. */
-export function kindsFor(id: string, poolSize: number): KindId[] {
-  const w = word(id), out: KindId[] = [], twin = book.shared(w), written = !UNWRITTEN.includes(w.hanzi);
+/** The kinds of test this word can be asked in, of those built so far. all: also in writing where nobody showed it yet, for a word that is still missing at the end of a land. */
+export function kindsFor(id: string, poolSize: number, all = false): KindId[] {
+  const w = word(id), out: KindId[] = [], twin = book.shared(w), written = all || !UNWRITTEN.includes(w.hanzi);
   if (poolSize >= 3) out.push('T5');
   if (poolSize >= 3 && single(w)) out.push('T4');
   if (recorded(twin ? w.example.hanzi : w.hanzi)) out.push('T9');
@@ -66,9 +66,9 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
   const stand = (i: number, side: number, text: Parameters<typeof putBoard>[1]): void => { const p = row(side); putBoard(i, text, p.x, p.z, at.px, at.pz, LIFT); };
   const go = (side: number, o: Partial<Target>): Target => ({ ...row(side, .9), reach: 1.1, y: 4.3, ...o });
   const all = { ...base, kind: qn.kind, words: [key], line: key, at: () => at };
-  /** The makers of T3 and T4 only know characters. This names the entry again, or 得 as dé would be noted down as 得 as de. */
-  const named = <S extends Pick<Step, 'go'>>(s: S): S & { words: string[]; line: string } => ({ ...s, words: [key], line: key, go: () => s.go!().map(t => ({ ...t, words: t.words?.map(x => x === w.hanzi ? key : x) })) });
   const prop = qn.kind === 'T13';
+  /** A game that names its word by the character alone, made to count for the word that was asked: 过 is two. */
+  const mine = (s: ReturnType<typeof hunt>): ReturnType<typeof hunt> => ({ ...s, words: [key], go: () => (s.go?.() ?? []).map(t => ({ ...t, words: t.words?.map(x => x === w.hanzi ? key : x) })) });
   /** Wukong steps to the right, so the question is in plain sight. */
   const stepAside = (): void => { const p = row(2.9, .6); Object.assign(me, { x: p.x, z: p.z, r: Math.atan2(at.x - p.x, at.z - p.z) }); };
   const focus = (): ReturnType<NonNullable<Step['focus']>> => ({ x: at.x, y: prop ? 1 : 1.75 + LIFT, z: at.z, d: prop ? 5.6 : 6.4, side: .2, yaw: Math.atan2(-ux, -uz) });
@@ -87,11 +87,11 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
   if (qn.kind === 'T4') {
     const chars = [w, ...qn.others.map(word)].flatMap(x => hanziOf(x.hanzi).slice(0, 1)), name = (ch: string): Word => [w, ...qn.others.map(word)].find(x => x.hanzi.startsWith(ch))!;
     return {
-      ...all, ...named(hunt({
+      ...all, ...mine(hunt({
         chars: [...new Set(chars)], seek: [w.hanzi], ring: { x: at.x, z: at.z, r: Math.min(2.6, len * .75) },
         ask: () => V(`Mấy chữ chạy tán loạn! Bắt chữ có nghĩa là “${w.meaning.vi}”.`, `The characters are running about! Catch the one that means “${w.meaning.en}”.`),
         wrong: ch => { const x = name(ch); return V(`Nhầm rồi! Đây là ${x.hanzi}: “${x.meaning.vi}”.`, `Not this one! This is ${x.hanzi}: “${x.meaning.en}”.`); },
-      })),
+      })), line: key,
     };
   }
   if (qn.kind === 'T9') {
@@ -117,10 +117,10 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
   if (qn.kind === 'T3') {
     const turn = Math.atan2(-ux, -uz), middle = row(0, -.6), gap = innerHeight > innerWidth ? 1.5 : 1.9;
     return {
-      ...all, ...named(forge({
+      ...all, ...mine(forge({
         rounds: [{ ch: w.hanzi, word: w.hanzi, stray: strayParts(w.hanzi, 2, Number(qn.id.slice(-1))), say: V(`Rèn chữ có nghĩa là “${w.meaning.vi}”: nhặt hai mảnh ghép lại.`, `Forge the word that means “${w.meaning.en}”: pick up two parts that join.`) }],
         where: (i, n) => row((i - (n - 1) / 2) * gap, .9), anvil: { ...middle, y: 2.9, turn }, size: 1.2,
-      })),
+      })), line: key,
     };
   }
   if (qn.kind === 'T12') {

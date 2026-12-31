@@ -93,7 +93,7 @@ The sundial points through the school gate. Four years of class photographs are 
 ## Handoff and tests
 
 - Claim only Stage 39 in [STATUS.md](../STATUS.md) with your own branch and checkout. Suggested branch `hsk3/stage-39`, module `src/stages/land3stage39.ts`, test `tests/integration/land3stage39.spec.ts`. Reserve `l3s39` for local step and dialogue IDs. Check these proposed names against current main.
-- **Entry** · l3s38c_end → `l3s39a_intro`. The incoming owner wires this only after Stage 38 is on main and the latest completed Test game there passes. Use the actual endpoint if it changed.
+- **Entry** · Connected after Stage 38 (`l3s38c_end -> l3s39a_intro`).
 - **Exit** · `l3s39c_end` → l3s40a_intro. Leave the outgoing link for the Stage 40 owner. Preserve Rest and resume.
 - **Specific test** · A single cold image cannot prove a trend. Reverse the three frames and require the changed description.
 - **Regression** · Restore each checkpoint on the same save, swap the controls on replay, and check both help languages. Exercise a miss followed by guided recovery and an unaided turn. Use checkSight for the listed actors when visible on phone and desktop. Verify all 20 ID records including the last one. Run the current [repository checks](../AGENTS.md) and add the real incoming transition to the shared story test when connecting.

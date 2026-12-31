@@ -6,18 +6,23 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { byEar, type Heard } from '../play/craft';
+import { counted, fresh, poof, told } from '../play/feedback';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands, type Errand } from '../play/order';
 import { V, g, nextRound, paint, q, solved, to, type Step, type Target } from '../play/play';
+import { put, shine, show, thing } from '../play/props';
+import { type Call, type Row, one } from '../play/rows';
+import { FOUR, ROOM } from '../play/views';
 import { clearCloth, spread, type Guest, type Thing } from '../world/picnic';
 import { burst, clearProps, putBoard } from '../world/scene';
-import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { counted, one, readTo, told } from './journey';
-import { at, beside, readable } from './lost';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
+import { craft, gaps, impostor, lies, teach } from './feast';
+import { readTo } from './journey';
+import { at, beside } from './lost';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
 import { both, halves } from './school';
-import { ROOM, hears, shine, thing } from './shop';
-import { FOUR, hearFour, type Call, type Row } from './stop';
+import { hears } from './shop';
+import { hearFour } from './stop';
 
 /** 地 as the ground, dì. The 地 of HSK 2, de, is another word (Book.key). */
 export const GROUND = '地:hsk3_0089';
@@ -32,7 +37,7 @@ const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 /** In the house that came out of the suitcase, by day. */
 const flat = (s: Step): Step => { const { enter } = s; return at('flat')(Object.assign(s, { enter: () => { hour(.3); enter?.(); } })); };
 const it = (x: number, z: number, more: Partial<Guest> = {}): void => put('eater', x, z, { wears: 'new', ...more });
-const she = (x: number, z: number, more: Partial<Guest> = {}): void => put('neighbour', x, z, more);
+const she = (x: number, z: number, more: Partial<Guest> = {}): void => put('mover', x, z, more);
 /** Shows one thing alone while a character is taught. */
 const alone = (what: Thing, size = 1.1) => (): void => { clearCloth(); show(what, 0, -2, size); shine(); };
 /** What a chapter's orders do: she is glad when it is right, and Pigsy gets it wrong. */
@@ -628,7 +633,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Trên sàn là hình một cái bàn, và chỗ của sáu cái đĩa. Cô hàng xóm nhớ ra rồi: hôm ấy có một bữa tối! Bàn cô đã gói, đĩa cũng gói đủ. Năm chỗ cô nhớ là của ai. Còn chỗ thứ sáu…', 'On the floor is the outline of a table, with the places of six plates. Now the neighbour remembers: there was a dinner! She packed the table, and she packed every plate. Five of the seats she can name. But the sixth…'),
   }))),
   l3s34c_end: flat({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(MOVE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s35a_intro', watch: () => ROOM, card: () => wonCard(MOVE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s34a_intro') }],
     enter: () => { show('mvtable', -2.7, -3.9, .9); she(-.6, -2.7, { r: -.2, mood: 'wave' }); it(1.8, -2.6, { r: -.4 }); place(4.9, .6); tomorrow(...MOVE_C); sfx.win(); later(.6, () => say(lineOf('l3s34_who_sits'))); },
     say: V('Hình cái bàn đã hiện ra, và một chỗ vẫn trống. “Phải nấu lại bữa tối ấy,” cô hàng xóm nói, “thì mới biết ai còn thiếu.” Mai mình đi tiếp nhé!', 'The outline of the table is there, and one place is still empty. “We shall have to cook that dinner again,” says the neighbour, “to find out who is missing.” To be continued!'),
