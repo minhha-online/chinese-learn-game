@@ -120,6 +120,8 @@ class Speaker:
             return self.g2p(text)[0].replace("ㄅㄨ2ㄗㄤ4", "ㄅㄨ4ㄗㄤ1").replace("ㄗㄤ4", "ㄗㄤ1").replace("ㄙㄠ3ㄉㄧ5", "ㄙㄠ3ㄉㄧ4")
         if text.rstrip("。") == "教":
             return "ㄐ要1"
+        if "目的地" in text:  # 地 is a place here, dì, not the light de
+            return self.read(text).replace("ㄇㄨ4ㄉㄧ4ㄉㄧ5", "ㄇㄨ4ㄉㄧ4ㄉㄧ4")
         if "一班" in text and "一班车" not in text:  # Class One, not one bus
             return self.read(text).replace("ㄧ4ㄅㄢ1", "ㄧ1ㄅㄢ1")
         if any(w in text for w in ("她教", "画画", "介绍")):
