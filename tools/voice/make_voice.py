@@ -92,6 +92,11 @@ class Speaker:
         text = re.sub("^长(?=。?$)|(?<=[很太不])长|(?<=有点儿)长|(?<![校队家市班部院])长(?=的)", "常", text)
         # 教 alone and after 她 is the verb jiāo here, not the jiào of 教室; 一班 is the name of a class, so its 一 keeps the first tone; 画画 is a verb with
         # its object, both falling; 介绍 keeps the tone the word list writes.
+        # 地 alone is the ground, dì, of HSK 3; the light de of HSK 2 is never said alone. 脏 is zāng, dirty, not the zàng of 心脏; 扫地 ends on a full dì.
+        if text.rstrip("。") == "地":
+            return "ㄉㄧ4"
+        if "脏" in text or "扫地" in text:
+            return self.read(text).replace("ㄅㄨ2ㄗㄤ4", "ㄅㄨ4ㄗㄤ1").replace("ㄗㄤ4", "ㄗㄤ1").replace("ㄙㄠ3ㄉㄧ5", "ㄙㄠ3ㄉㄧ4")
         if text.rstrip("。") == "教":
             return "ㄐ要1"
         if "一班" in text:

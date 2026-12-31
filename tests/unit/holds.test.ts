@@ -53,4 +53,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['宾馆', '酒店'], ['客人', '人'], ['层', '楼'], ['室', '房间'], ['灯', '电'], ['关', '关机'], ['开', '开机'], ['满意', '高兴'], ['服务', '帮忙']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['电梯', '楼梯'], ['开机', '关机'], ['开', '关'], ['服务', '员'], ['客人', '员'], ['方便', '满意'], ['灯', '空调'], ['卡', '票']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the house in the suitcase (Stage 34)', () => {
+    for (const [a, b] of [['搬', '搬家'], ['房子', '屋子'], ['屋子', '房间'], ['扫', '打扫'], ['帮助', '帮忙'], ['沙发', '椅子']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['把', '被'], ['脏', '干净'], ['冰箱', '洗衣机'], ['放', '搬'], ['邻居', '小区']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

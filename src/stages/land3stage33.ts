@@ -643,7 +643,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Sau màn hình là cả một ngôi nhà to như thật! Người đi xe đạp vẫy tay rồi đạp qua cửa, cuối cùng cũng trả phòng xong. Còn một cô hàng xóm đang khiêng ngôi nhà ra ngoài, từng chiếc ghế một.', 'Behind the screen is a full-sized house! The cyclist waves and rides out through the door, checked out at last. And a neighbour is trying to carry the house out, one chair at a time.'),
   }))),
   l3s33c_end: found({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(ZERO_C, g),
+    who: 'wukong', read: true, apart: true, next: 'l3s34a_intro', watch: () => ROOM, card: () => wonCard(ZERO_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('l3s33a_intro') }],
     enter: () => { show('rzexit', -3.2, -4, .85); clerk(-.9, -2.5, { r: .2, mood: 'cheer' }); pig(1.8, -2.5, { r: -.3, mood: 'cheer' }); place(4.9, .7); tomorrow(...ZERO_C); sfx.win(); },
     say: V('Phòng số 0 đã mở! Trong đó là một ngôi nhà to như thật, và có người đang dọn nó đi từng chiếc ghế. Mai mình sang giúp nhé!', 'Room zero is open! Inside is a full-sized house, and somebody is moving it out chair by chair. To be continued!'),

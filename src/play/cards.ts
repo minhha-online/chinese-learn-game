@@ -610,6 +610,27 @@ export const PICTURES: Record<string, Picture> = {
   换: P('<path d="M10 36H78M62 18L80 36L62 54M90 68H22M38 50L20 68L38 86"/>', '扌 bàn tay + 奂 (cho biết âm): đưa cái này lấy cái kia, ĐỔI.', '扌 a hand + 奂 for the sound: one thing for another, to CHANGE.', false),
   方便: W('<path d="M14 24H86V72H14ZM14 48H86M50 24V48M30 72V82M70 72V82M4 92H96"/><circle cx="30" cy="80" r="8"/><circle cx="70" cy="80" r="8"/>', '方 phương + 便 tiện: TIỆN LỢI, xe tới tận cửa! Đừng nhầm với “phương tiện” đi lại.', '方 a way + 便 easy: CONVENIENT, like a bus at the door.'),
   满意: W('<circle cx="50" cy="50" r="40"/><path d="M30 42Q36 32 42 42M58 42Q64 32 70 42M28 58Q50 86 72 58"/>', '满 đầy + 意 ý muốn: ý muốn được đủ đầy, HÀI LÒNG. Hán Việt là “mãn ý”.', '满 full + 意 a wish: every wish filled, SATISFIED.'),
+  // Stage 34, A house in a suitcase.
+  搬: P('<circle cx="50" cy="38" r="9"/><path d="M26 6H74V26H26ZM50 47V70M50 52L30 42V26M50 52L70 42V26M50 70L34 94M50 70L66 94"/>', '扌 bàn tay, 舟 con thuyền chở hàng: KHIÊNG, dời đi.', '扌 a hand, and 舟 a boat for the load: to CARRY, to move.'),
+  搬家: W('<path d="M6 22H60V70H6ZM60 38H80L94 54V70H60M20 54V42L33 32L46 42V54Z"/><circle cx="24" cy="78" r="9"/><circle cx="76" cy="78" r="9"/>', '搬 khiêng + 家 nhà: CHUYỂN NHÀ.', '搬 to carry + 家 home: to MOVE HOUSE.'),
+  房子: W('<path d="M6 50L50 10L94 50M18 42V90H82V42M42 90V62H58V90M28 54H40V66H28ZM62 54H74"/>', '房 nhà (户 cánh cửa ở trên) + 子 cái đuôi nhỏ: cả NGÔI NHÀ.', '房 a house (a door 户 on top) + the little tail 子: a whole HOUSE.'),
+  屋子: W('<path d="M10 12H90V88H10ZM60 88V48H80V88M22 26H46V48H22Z"/><circle cx="36" cy="64" r="7"/><path d="M36 71V88"/>', '尸 mái che + 至 tới nơi + 子: CĂN PHÒNG, vào tận bên trong.', '尸 a roof + 至 to arrive + 子: a ROOM, once you are inside.'),
+  小区: W('<path d="M6 92V12H94V92M18 80V46H36V80ZM44 80V30H62V80ZM70 80V52H86V80ZM6 92H94"/>', '小 nhỏ + 区 khu: KHU NHÀ, khu dân cư.', '小 small + 区 an area: a housing estate, a NEIGHBOURHOOD.'),
+  邻居: W('<path d="M8 90V24H46V90ZM54 90V24H92V90ZM8 24L27 8L46 24M54 24L73 8L92 24"/><circle cx="27" cy="54" r="8"/><circle cx="73" cy="54" r="8"/>', '邻 ở cạnh + 居 ở: HÀNG XÓM. Hán Việt là “lân cư”.', '邻 next door + 居 to live: a NEIGHBOUR.'),
+  沙发: W('<path d="M20 48V28Q20 18 30 18H70Q80 18 80 28V48M6 48Q6 40 13 40Q20 40 20 48V60H80V48Q80 40 87 40Q94 40 94 48V80H6ZM16 80V90M84 80V90"/>', 'ghi lại tiếng “sofa”: 沙 shā + 发 fā. GHẾ SOFA!', 'it copies the sound of “sofa”: 沙 shā + 发 fā. A SOFA!'),
+  冰箱: W('<path d="M24 6H76V94H24ZM24 40H76M34 18V30M34 50V68M62 58V82M50 64L74 76M50 76L74 64"/>', '冰 băng đá + 箱 cái hòm: TỦ LẠNH.', '冰 ice + 箱 a box: a FRIDGE.'),
+  洗衣机: W('<path d="M14 8H86V92H14ZM14 26H86M24 17H38"/><circle cx="50" cy="60" r="23"/><path d="M34 62Q42 52 50 62Q58 72 66 62"/>', '洗 rửa + 衣 áo + 机 máy: MÁY GIẶT.', '洗 to wash + 衣 clothes + 机 a machine: a WASHING MACHINE.'),
+  放: P('<path d="M50 6V40M38 28L50 40L62 28M28 50H72V78H28ZM10 90H90"/>', '方 phương + 攵 bàn tay làm việc: ĐẶT xuống.', '方 a side + 攵 a hand at work: to PUT down.'),
+  把: P('<path d="M8 50H40M28 38L40 50L28 62M52 32H92V68H52ZM52 48H92"/><circle cx="16" cy="22" r="9"/>', '扌 bàn tay nắm lấy món đồ trước, rồi mới nói làm gì với nó.', '扌 a hand takes hold of the thing first, and then you say what happens to it.'),
+  被: P('<path d="M8 32H48V68H8ZM8 48H48M92 50H60M72 38L60 50L72 62"/><circle cx="84" cy="22" r="9"/>', 'món đồ đứng trước, BỊ ai làm gì. Tiếng Việt cũng nói “bị”!', 'the thing comes first: something was done to it BY somebody.'),
+  分开: W('<path d="M6 34H36V70H6ZM64 34H94V70H64ZM50 14V24M50 34V44M50 54V64M50 74V84"/>', '分 chia + 开 mở ra: TÁCH RA.', '分 to divide + 开 open: to SEPARATE, to keep apart.'),
+  打扫: W('<path d="M74 6L46 58M34 52L60 66L48 92H14ZM28 74L24 92M40 78L36 92M76 60V76M68 68H84M84 82V94M78 88H90"/>', '打 làm + 扫 quét: DỌN DẸP nhà cửa.', '打 to do + 扫 to sweep: to CLEAN UP.'),
+  扫: P('<path d="M70 6L44 56M32 50L58 64L46 92H12ZM26 72L22 92M38 78L34 92"/><circle cx="72" cy="84" r="5"/><circle cx="86" cy="78" r="4"/>', '扌 bàn tay + 彐 cái chổi: QUÉT.', '扌 a hand + 彐 a broom: to SWEEP.'),
+  脏: P('<path d="M34 14L10 30L18 46L28 40V90H72V40L82 46L90 30L66 14Q50 28 34 14Z"/><circle cx="42" cy="54" r="6"/><circle cx="58" cy="70" r="8"/><circle cx="56" cy="46" r="3"/>', '月 thân mình + 庄 xóm làng: lấm lem, BẨN.', '月 the body + 庄 a village: DIRTY.'),
+  干净: W('<path d="M50 8L58 42L92 50L58 58L50 92L42 58L8 50L42 42ZM80 12V28M72 20H88M18 74V88M11 81H25"/>', '干 khô + 净 sạch: SẠCH SẼ.', '干 dry + 净 pure: CLEAN.'),
+  '地:hsk3_0089': P('<path d="M6 74H94M20 86H36M50 86H66M80 86H92M50 10V54M36 40L50 54L64 40"/>', '土 đất: MẶT ĐẤT, sàn nhà. Đọc là dì. Hán Việt là “địa”.', '土 earth: the GROUND, the floor. Here it is said dì.'),
+  大小: W('<path d="M6 16H56V84H6ZM68 56H94V84H68Z"/>', '大 to + 小 nhỏ: KÍCH CỠ.', '大 big + 小 small: the SIZE.'),
+  帮助: W('<path d="M4 60L30 48L52 58L74 48L96 60M30 48V80M74 48V80M52 58L40 70M52 34Q34 20 40 12Q48 6 52 16Q56 6 64 12Q70 20 52 34Z"/>', '帮 giúp + 助 (力 là sức): GIÚP ĐỠ.', '帮 to help + 助 (with 力 strength): HELP.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -638,6 +659,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 31: the lower part of 南; 成 of 城 (土 is in 地); 付 of 附; the right side of 处 */ 南: [2, 3, 4, 5, 6, 7, 8], 城: [3, 4, 5, 6, 7, 8], 附: [2, 3, 4, 5, 6], 处: [3, 4],
   /* Stage 32: 圭 between the two halves of 街; 工 of 红 (纟 is shared); the fire 火 of 灯; the vehicle 车 of 辆; the water 氵 of 汽; the horse 马 of 骑; 女 of 安 and 王 of 全; 主 of 注; the right side of 经; 殳 of 段; the legs 儿 of 先; the road 辶 of 遇 */ 街: [3, 4, 5, 6, 7, 8], 红: [3, 4, 5], 灯: [0, 1, 2, 3], 辆: [0, 1, 2, 3], 汽: [0, 1, 2], 骑: [0, 1, 2], 安: [3, 4, 5], 全: [2, 3, 4, 5], 注: [3, 4, 5, 6, 7], 经: [3, 4, 5, 6, 7], 段: [5, 6, 7, 8], 先: [4, 5], 遇: [9, 10, 11],
   /* Stage 33: 兵 of 宾 and 官 of 馆; the right side of 服; 各 of 客; the open mouth 欠 of 欢; 卬 of 迎; the cloud 云 of 层; 弟 of 梯; 至 of 室; 工 of 空; 周 of 调; the fire 火 of 灯; 奂 of 换; 两 of 满 */ 宾: [3, 4, 5, 6, 7, 8, 9], 服: [4, 5, 6, 7], 客: [3, 4, 5, 6, 7, 8], 欢: [2, 3, 4, 5], 迎: [0, 1, 2, 3], 层: [3, 4, 5, 6], 梯: [4, 5, 6, 7, 8, 9, 10], 室: [3, 4, 5, 6, 7, 8], 空: [5, 6, 7], 调: [2, 3, 4, 5, 6, 7, 8, 9], 换: [3, 4, 5, 6, 7, 8, 9], 满: [6, 7, 8, 9, 10, 11, 12],
+  /* Stage 34: the side that is not shared: the boat 舟 of 搬, 至 of 屋, 令 of 邻, 古 of 居, 少 of 沙, 先 of 洗, 攵 of 放, 巴 of 把, 皮 of 被, the broom 彐 of 扫, 庄 of 脏, 争 of 净, 力 of 助 */ 搬: [3, 4, 5, 6, 7, 8], 屋: [3, 4, 5, 6, 7, 8], 邻: [0, 1, 2, 3, 4], 居: [3, 4, 5, 6, 7], 沙: [3, 4, 5, 6], 洗: [3, 4, 5, 6, 7, 8], 放: [4, 5, 6, 7], 把: [3, 4, 5, 6], 被: [5, 6, 7, 8, 9], 扫: [3, 4, 5], 脏: [4, 5, 6, 7, 8, 9], 净: [2, 3, 4, 5, 6, 7], 助: [5, 6],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
