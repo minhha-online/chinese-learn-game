@@ -42,6 +42,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 72, A toast with an empty glass | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-fjj2qz` ([plan](design/stage-72-plan.md)), with the Stage 71 branch merged in: three chapters, 20 new words, voices. The build, the 193 unit tests, its 180 browser tests, Stage 71's 169 and the story test pass there. Waiting its turn: connects after Stage 71, whose `rv_s71c_end` must lead on to `rv_s72a_intro`; add its three chapters to the story test then. New: the figures `postman` and `postlady`, `src/world/toast.ts`, and `tools/voice/make_voice.py` says 我的计划 with a full 划 and 信上 with a light 上. It has not been tried with the Stage 69 and 70 branches. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 73, A bell in a dream | doing | Claude, 2026-12-31 | On branch `claude/project-thread-033bkc` ([plan](design/stage-73-plan.md)). Being built there; connects after Stage 72 |
 | Stage 74, The child after the bell | doing | Claude, 2026-12-31 | On branch `claude/project-thread-sbvqjn` ([plan](design/stage-74-plan.md)). Being built there; connects after Stage 73 |
+| Stage 75, Two ways to say home | doing | Claude, 2026-12-31 | On branch `claude/project-thread-vr3iyp` ([plan](design/stage-75-plan.md)). Being built there; connects after Stage 74 |
 
 ## Stages
 
@@ -121,7 +122,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 72, A toast with an empty glass | doing | - | See "Going on now" |
 | 73, A bell in a dream | doing | - | See "Going on now" |
 | 74, The child after the bell | doing | - | See "Going on now" |
-| 75, Two ways to say home | todo | - | [Plan](design/stage-75-plan.md) ready. Connect after Stage 74 |
+| 75, Two ways to say home | doing | - | See "Going on now" |
 | 76, The exam nobody failed | todo | - | [Plan](design/stage-76-plan.md) ready. Connect after Stage 75 |
 | 77, An interview with a machine | todo | - | [Plan](design/stage-77-plan.md) ready. Connect after Stage 76 |
 | 78, The form with no second line | todo | - | [Plan](design/stage-78-plan.md) ready. Connect after Stage 77 |
@@ -180,6 +181,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 75.
 - 2026-12-31, Claude: Stage 72 is built and tested on its branch and waits its turn after Stage 71.
 - 2026-12-31, Claude, scheduled: Stage 41 is on `main` after Stage 40; every test passed there.
 - 2026-12-31, Claude: claimed Stage 74.
@@ -189,4 +191,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 72.
 - 2026-12-31, Claude: Stage 68 is built and tested on its branch and waits its turn after Stage 67.
 - 2026-12-31, Claude: claimed Stage 71.
-- 2026-12-31, Claude: claimed Stage 70.
