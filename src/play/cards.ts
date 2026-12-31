@@ -1088,6 +1088,27 @@ export const PICTURES: Record<string, Picture> = {
   责任: W('<path d="M26 24A8 8 0 1 0 27 24M74 24A8 8 0 1 0 75 24M50 48A7 7 0 1 0 51 48M12 90V58Q12 46 26 46Q36 46 42 68M88 90V58Q88 46 74 46Q64 46 58 68M38 92V80Q38 70 50 70Q62 70 62 80V92"/>', '责 bổn phận + 任 gánh lấy: TRÁCH NHIỆM.', '责 a duty + 任 to take it on: RESPONSIBILITY.'),
   细心: W('<path d="M40 10A30 30 0 1 0 41 10M62 62L92 92M40 54L26 40A8 8 0 0 1 40 30A8 8 0 0 1 54 40Z"/>', '细 nhỏ, mảnh + 心 lòng: để tâm cả chuyện nhỏ, CẨN THẬN.', '细 fine + 心 the heart: a mind for small things, CAREFUL.'),
   粗心: W('<path d="M14 10H86V90H14ZM28 28H72M28 44H72M28 60H44M56 56L76 76M76 56L56 76"/>', '粗 thô, to + 心 lòng: bỏ sót chuyện nhỏ, CẨU THẢ.', '粗 rough + 心 the heart: small things slip by, CARELESS.'),
+  // Stage 72, A toast with an empty glass (HSK 4).
+  聚: P('<path d="M50 40A10 10 0 1 0 51 40M50 8V28M42 20L50 28L58 20M50 92V72M42 80L50 72L58 80M8 50H28M20 42L28 50L20 58M92 50H72M80 42L72 50L80 58"/>', '取 ở trên, ba người ở dưới: đông người TỤ lại một chỗ.', '取 on top and three people below: many people GATHER.'),
+  聚餐: W('<path d="M10 56H90M18 56Q18 90 50 90Q82 90 82 56M34 40Q28 30 36 22M50 40Q44 30 52 22M66 40Q60 30 68 22M88 8L70 50M96 14L76 50"/>', '聚 tụ họp + 餐 bữa ăn: LIÊN HOAN, ăn chung.', '聚 to gather + 餐 a meal: to DINE TOGETHER.'),
+  聚会: W('<path d="M28 10A16 18 0 1 0 29 10M28 46Q34 66 28 92M70 18A14 16 0 1 0 71 18M70 50Q64 68 70 92M44 92L50 74L56 92Z"/>', '聚 tụ họp + 会 gặp gỡ: BUỔI HỌP MẶT.', '聚 to gather + 会 to meet: a PARTY, a get-together.'),
+  邀请: W('<path d="M8 28H92V88H8ZM8 28L50 60L92 28M50 6V20M40 14L50 6L60 14"/>', '邀 mời đi + 请 xin mời: gửi lời MỜI.', '邀 to ask somebody along + 请 please: to INVITE.'),
+  陪: P('<path d="M30 12A10 10 0 1 0 31 12M70 12A10 10 0 1 0 71 12M18 90V56Q18 40 30 40Q42 40 42 56V90M58 90V56Q58 40 70 40Q82 40 82 56V90M42 62H58"/>', '阝 bên cạnh + 咅: đứng cạnh nhau, ĐI CÙNG.', '阝 beside + 咅: side by side, to KEEP SOMEBODY COMPANY.'),
+  打招呼: W('<path d="M34 92V54L22 40Q18 32 26 32L36 42V16Q36 10 42 10Q47 10 47 16V38V12Q47 6 53 6Q59 6 59 12V38V18Q59 12 65 12Q70 12 70 18V60Q70 80 62 92ZM82 20Q90 30 82 42M12 20Q4 30 12 42"/>', '打 làm + 招 vẫy + 呼 gọi: CHÀO HỎI.', '打 to do + 招 to wave + 呼 to call: to say HELLO.'),
+  点头: W('<path d="M50 14A24 24 0 1 0 51 14M40 36H44M56 36H60M42 48Q50 54 58 48M84 20V60M76 50L84 60L92 50M20 92Q24 74 50 74Q76 74 80 92"/>', '点 chấm xuống + 头 đầu: GẬT ĐẦU.', '点 to dip + 头 the head: to NOD.'),
+  礼貌: W('<path d="M34 12A11 11 0 1 0 35 12M34 34L58 56L52 90M58 56L40 66M34 34Q20 50 24 90M76 20H94V48H84L76 56Z"/>', '礼 lễ + 貌 dáng vẻ: LỄ PHÉP.', '礼 good manners + 貌 the look: POLITE.'),
+  红包: W('<path d="M22 8H78V92H22ZM22 8L50 36L78 8M50 48A12 12 0 1 0 51 48"/>', '红 đỏ + 包 bao: BAO LÌ XÌ.', '红 red + 包 a packet: a RED ENVELOPE.'),
+  白酒: W('<path d="M36 8H56V26L68 42V92H24V42L36 26ZM32 54H60V74H32ZM80 74H94L90 92H84Z"/>', '白 trắng + 酒 rượu: RƯỢU TRẮNG, chén bé xíu.', '白 white + 酒 alcohol: BAIJIU, in tiny cups.'),
+  葡萄酒: W('<path d="M12 10H48Q50 46 30 48Q10 46 12 10ZM30 48V84M16 88H44M14 26H46M70 40A7 7 0 1 0 71 40M84 40A7 7 0 1 0 85 40M77 54A7 7 0 1 0 78 54M77 26V40"/>', '葡萄 nho + 酒 rượu: RƯỢU VANG.', '葡萄 grapes + 酒 alcohol: WINE.'),
+  干杯: W('<path d="M8 36L36 26L46 66L24 74ZM92 36L64 26L54 66L76 74ZM50 6V18M34 8L40 18M66 8L60 18"/>', '干 khô, cạn + 杯 ly: CẠN LY!', '干 dry + 杯 the cup: CHEERS!'),
+  庆祝: W('<path d="M14 92L34 40L62 68ZM50 30Q54 16 46 8M66 44Q78 36 92 42M70 14L74 22M84 22L78 28M60 24L66 30"/>', '庆 mừng + 祝 chúc: ĂN MỪNG.', '庆 joy + 祝 to wish: to CELEBRATE.'),
+  祝: P('<path d="M50 30Q38 10 24 20Q12 32 50 58Q88 32 76 20Q62 10 50 30ZM22 92V74H78V92ZM50 58V74"/>', '礻 lễ + 兄 người quỳ nói: CHÚC điều lành.', '礻 a rite + 兄 somebody who speaks: to WISH somebody well.'),
+  祝贺: W('<path d="M50 42A22 22 0 1 0 51 42M38 44L24 8H44L50 24L56 8H76L62 44M40 64L48 72L62 56"/>', '祝 chúc + 贺 mừng: CHÚC MỪNG ai làm được việc.', '祝 to wish + 贺 to rejoice: to CONGRATULATE.'),
+  感谢: W('<path d="M50 88Q8 58 14 32Q22 12 40 20L50 32L60 20Q78 12 86 32Q92 58 50 88ZM34 44H66M34 58H58"/>', '感 cảm động + 谢 cảm ơn: BIẾT ƠN.', '感 to feel + 谢 thanks: to THANK from the heart.'),
+  美好: W('<path d="M50 34A16 16 0 1 0 51 34M50 6V20M24 16L34 28M76 16L66 28M10 50H26M74 50H90M6 88Q28 70 50 88Q72 70 94 88"/>', '美 đẹp + 好 tốt: TỐT ĐẸP.', '美 beautiful + 好 good: WONDERFUL.'),
+  爱情: W('<path d="M36 70Q4 46 10 26Q18 10 30 18L36 26L42 18Q56 10 62 28Q66 46 36 70ZM66 90Q42 72 48 58Q54 48 62 54L66 60L70 54Q80 48 86 60Q90 74 66 90Z"/>', '爱 yêu + 情 tình cảm: TÌNH YÊU.', '爱 to love + 情 feelings: LOVE.'),
+  浪漫: W('<path d="M70 10A18 18 0 1 0 90 32A14 14 0 0 1 70 10ZM6 70Q18 60 30 70T54 70T78 70T96 70M6 86Q18 76 30 86T54 86T78 86T96 86M26 54V30M26 14A8 8 0 1 0 27 14"/>', '浪 sóng + 漫 tràn khắp: LÃNG MẠN.', '浪 waves + 漫 all over: ROMANTIC.'),
+  约会: W('<path d="M10 20H56V84H10ZM10 38H56M22 10V28M44 10V28M33 74Q14 60 20 50Q28 44 33 54Q38 44 46 50Q52 60 33 74M78 34A9 9 0 1 0 79 34M66 88Q66 60 78 60Q90 60 90 88"/>', '约 hẹn + 会 gặp: HẸN HÒ.', '约 to arrange + 会 to meet: a DATE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1130,6 +1151,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 66: 巾 of 市, two mouths of 品, 贝 of 货, 页 of 顾, 勾 of 购, 勿 of 物, 狂 of 逛, 介 of 价, 各 of 格, 斤 of 折, 氐 of 低, what is under the roof of 金, 又 of 支, 寸 of 付, 直 of 值 */ 市: [2, 3, 4], 品: [3, 4, 5, 6, 7, 8], 货: [4, 5, 6, 7], 顾: [4, 5, 6, 7, 8, 9], 购: [4, 5, 6, 7], 物: [4, 5, 6, 7], 逛: [0, 1, 2, 3, 4, 5, 6], 价: [2, 3, 4, 5], 格: [4, 5, 6, 7, 8, 9], 折: [3, 4, 5, 6], 低: [2, 3, 4, 5, 6], 金: [2, 3, 4, 5, 6, 7], 支: [2, 3], 付: [2, 3, 4], 值: [2, 3, 4, 5, 6, 7, 8, 9],
   /* Stage 67: 里 under 量 and 重, 咅 of 倍, the knife of 剩, 多 of 够 */ 量: [5, 6, 7, 8, 9, 10, 11], 重: [2, 3, 4, 5, 6, 7, 8], 倍: [2, 3, 4, 5, 6, 7, 8, 9], 剩: [10, 11], 够: [5, 6, 7, 8, 9, 10],
   /* Stage 68: 舌 of 活, 贝 of 资, 赚, 质 and 责, the right of 经, 齐 of 济, 示 of 标, 田 of 细, 且 of 粗 */ 活: [3, 4, 5, 6, 7, 8], 资: [6, 7, 8, 9], 赚: [0, 1, 2, 3], 经: [3, 4, 5, 6, 7], 济: [3, 4, 5, 6, 7, 8], 质: [4, 5, 6, 7], 标: [4, 5, 6, 7, 8], 责: [4, 5, 6, 7], 细: [3, 4, 5, 6, 7], 粗: [6, 7, 8, 9, 10],
+  /* Stage 72: 取 of 聚, the walk 辶 of 邀, 咅 of 陪, 召 of 招, 占 of 点, 工 of 红, 不 of 杯, 兄 of 祝, 贝 of 贺, the heart of 感, 良 of 浪 */ 聚: [0, 1, 2, 3, 4, 5, 6, 7], 邀: [13, 14, 15], 陪: [2, 3, 4, 5, 6, 7, 8, 9], 招: [3, 4, 5, 6, 7], 点: [0, 1, 2, 3, 4], 红: [3, 4, 5], 杯: [4, 5, 6, 7], 祝: [4, 5, 6, 7, 8], 贺: [5, 6, 7, 8], 感: [9, 10, 11, 12], 浪: [3, 4, 5, 6, 7, 8, 9],
   /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 短: [5, 6, 7, 8, 9, 10, 11], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
   /* Stage 30: 佥 of 检 (木 is shared); 灬 fire dots of 照 */ 检: [4, 5, 6, 7, 8, 9, 10],
   /* Stage 22: the lower half of 高; the hand with the pointer of 教; the tuft of hair of 笔; the heart of 懂; the right side of 错, as 钅 is also in 钱 */ 

@@ -133,6 +133,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['厂', '工厂'], ['工资', '收入'], ['干活儿', '工作'], ['负责', '管理'], ['细心', '小心']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['细心', '粗心'], ['工厂', '工人'], ['工资', '加班'], ['质量', '标准'], ['赚', '花']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the anniversary dinner (Stage 72)', () => {
+    for (const [a, b] of [['聚', '聚会'], ['邀请', '请'], ['庆祝', '祝贺'], ['祝', '祝贺'], ['感谢', '谢谢']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['白酒', '葡萄酒'], ['祝贺', '感谢'], ['点头', '打招呼'], ['爱情', '约会'], ['陪', '邀请']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the scale (Stage 67)', () => {
     for (const [a, b] of [['千克', '公斤'], ['数', '数字'], ['加上', '加'], ['共', '一共'], ['大量', '多']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['克', '千克'], ['达到', '超过'], ['减', '加上'], ['够', '不够'], ['少量', '大量'], ['剩', '至少']]) expect(holds(a, b), a + b).toBe(false);
