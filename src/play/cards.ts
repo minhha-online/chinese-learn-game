@@ -735,6 +735,27 @@ export const PICTURES: Record<string, Picture> = {
   变化: W('<path d="M8 8H44V44H8ZM56 56H92V92H56ZM58 26H88M78 16L88 26L78 36M42 74H12M22 64L12 74L22 84"/>', '变 đổi + 化 hóa: sự BIẾN HÓA, thay đổi.', '变 to change + 化 to transform: a CHANGE.'),
   越: P('<path d="M8 90H28V70H48V50H68V30H88M60 8H90V38M90 8L66 32"/>', '走 đi + 戉: mỗi lúc một hơn. 越来越: CÀNG NGÀY CÀNG.', '走 to walk + 戉: further with every step. 越来越: MORE AND MORE.'),
   照: P('<circle cx="22" cy="22" r="14"/><path d="M36 34L52 50M26 42L36 62M44 24L64 32M58 58H92V92H58ZM66 66H84"/>', '日 mặt trời + 召 + 灬 lửa: CHIẾU sáng.', '日 the sun + 召 + 灬 fire: to SHINE on.'),
+  // Stage 40, The class that never graduates.
+  校园: W('<path d="M4 92H96M8 92V52H30V92M70 92V52H92V92M30 40H70V92M22 40L50 18L78 40M44 92V72H56V92M50 18V6L62 10L50 14M14 62H22M78 62H86"/>', '校 trường + 园 khu vườn có tường bao: KHUÔN VIÊN TRƯỜNG.', '校 school + 园 a garden with a wall around it: the CAMPUS.'),
+  校长: W('<circle cx="50" cy="18" r="12"/><path d="M50 30V60M50 38L26 52M50 38L78 20M24 60H76V92H24ZM50 68V84M42 76H58"/>', '校 trường + 长 (đọc zhǎng) người đứng đầu: HIỆU TRƯỞNG.', '校 school + 长 (said zhǎng) the head: the PRINCIPAL.'),
+  班级: W('<path d="M8 8H92V34H8ZM30 21H70M10 92V80Q10 66 22 66Q34 66 34 80V92M38 92V80Q38 66 50 66Q62 66 62 80V92M66 92V80Q66 66 78 66Q90 66 90 80V92"/><circle cx="22" cy="54" r="9"/><circle cx="50" cy="54" r="9"/><circle cx="78" cy="54" r="9"/>', '班 nhóm + 级 bậc: một LỚP, các bạn học chung một phòng.', '班 a group + 级 a level: a CLASS, the pupils who share a room.'),
+  年级: W('<path d="M6 92V68H34V44H62V20H94V92ZM20 74V86M44 54Q56 48 52 60L44 72H56M70 32H84L76 42Q88 44 82 54Q76 60 70 54"/>', '年 năm + 级 bậc: mỗi năm lên một bậc, KHỐI lớp.', '年 year + 级 a step: one step up every year, a GRADE.'),
+  初中: W('<path d="M4 92H96M10 92V46H90V92M10 46L50 18L90 46M42 92V70H58V92M20 58H32V68H20ZM68 58H80V68H68ZM50 28V40M44 34H56"/>', '初 bắt đầu + 中 của 中学: trường CẤP HAI, bậc trước 高中.', '初 the beginning + the 中 of 中学: JUNIOR HIGH, the step before 高中.'),
+  男生: W('<circle cx="50" cy="22" r="14"/><path d="M36 18Q50 0 64 18M50 36V68M28 48H72M50 68L36 94M50 68L64 94M72 48V66H88V48Z"/>', '男 nam + 生 của 学生: NAM SINH.', '男 male + the 生 of 学生: a BOY at school.'),
+  女生: W('<circle cx="50" cy="22" r="14"/><path d="M34 18Q24 28 28 42M66 18Q76 28 72 42M50 36V50M30 52L50 44L70 52M50 48L30 80H70ZM42 80V94M58 80V94"/>', '女 nữ + 生 của 学生: NỮ SINH.', '女 female + the 生 of 学生: a GIRL at school.'),
+  学期: W('<path d="M6 20H94V84H6ZM6 38H94M28 38V84M50 38V84M72 38V84M20 12V26M80 12V26M12 60L18 68L26 50"/>', '学 học + 期 một quãng thời gian: HỌC KỲ.', '学 to study + 期 a stretch of time: a school TERM.'),
+  节: P('<path d="M36 6H64V94H36ZM30 34H70M30 64H70M64 20L84 10M64 50L86 42"/>', 'đốt tre: ngày học chia thành từng đốt, từng TIẾT. Cũng là ngày lễ.', 'a joint of bamboo: the school day comes in joints, in PERIODS. It is also a festival.', false),
+  放学: W('<path d="M8 92V30L36 14V92M8 92H36M50 56H92M76 40L92 56L76 72"/><circle cx="58" cy="24" r="8"/><path d="M58 32V48"/>', '放 thả ra + 学 học: xong buổi học, TAN HỌC. Mai lại đi học!', '放 to let go + 学 school: SCHOOL IS OUT for today. Tomorrow you come back!'),
+  放假: W('<path d="M50 18V88M10 48Q14 16 50 16Q86 16 90 48ZM30 48Q34 24 50 16Q66 24 70 48M6 90Q28 80 50 90T94 90"/>', '放 thả ra + 假 nghỉ: ĐƯỢC NGHỈ, cả ngày không phải đi học.', '放 to let go + 假 time off: to HAVE A HOLIDAY, no school all day.'),
+  假期: W('<path d="M8 18H92V90H8ZM8 36H92M26 10V24M74 10V24M18 78L34 58L48 72L62 52L82 78Z"/><circle cx="72" cy="48" r="5"/>', '假 nghỉ + 期 một quãng thời gian: KỲ NGHỈ.', '假 time off + 期 a stretch of time: a VACATION.'),
+  作业: W('<path d="M12 12H66V88H12ZM24 30H54M24 46H54M24 62H42M58 78L88 34L96 40L66 84L56 88Z"/>', '作 làm + 业 việc: việc của học sinh, BÀI TẬP.', '作 to do + 业 work: a pupil’s work, HOMEWORK.'),
+  请假: W('<path d="M8 30H64V90H8ZM20 48H52M20 62H52M20 76H38M80 90V34M80 34L70 46M80 34L90 46"/><circle cx="80" cy="16" r="9"/>', '请 xin + 假 nghỉ: XIN NGHỈ.', '请 to ask + 假 time off: to ASK FOR LEAVE.'),
+  黑板: W('<path d="M6 14H94V72H6ZM14 22H86V64H14ZM24 36H56M24 50H74M20 72V92M80 72V92"/>', '黑 đen + 板 tấm ván: BẢNG ĐEN.', '黑 black + 板 a board: a BLACKBOARD.'),
+  课本: W('<path d="M20 8H84V92H20ZM32 8V92M46 24H72V44H46ZM46 58H72M46 70H64"/>', '课 bài học + 本 quyển: SÁCH GIÁO KHOA.', '课 a lesson + 本 a bound book: a TEXTBOOK.'),
+  课文: W('<path d="M50 22Q30 10 6 18V84Q30 76 50 88Q70 76 94 84V18Q70 10 50 22ZM50 22V88M16 36H40M16 50H40M16 64H34M60 36H84M60 50H84M60 64H78"/>', '课 bài học + 文 bài văn: BÀI KHÓA, phần để đọc trong sách.', '课 a lesson + 文 writing: the TEXT you read in a lesson.'),
+  铅笔: W('<path d="M14 86L20 62L72 10L90 28L38 80ZM20 62L38 80M62 20L80 38M14 86L24 82"/>', '铅 chì + 笔 bút: BÚT CHÌ.', '铅 lead + 笔 a pen: a PENCIL.'),
+  笔记: W('<path d="M10 10H70V90H10ZM22 28H58M22 42H58M22 56H46M22 70H52M62 84L88 46L96 52L70 90L60 92Z"/>', '笔 bút + 记 ghi nhớ: viết ra cho nhớ, GHI CHÉP.', '笔 a pen + 记 to remember: written down to remember, NOTES.'),
+  笔记本: W('<path d="M24 8H86V92H24ZM16 20H32M16 36H32M16 52H32M16 68H32M16 82H32M44 28H74M44 42H74M44 56H64"/>', '笔记 ghi chép + 本 quyển: SỔ GHI. Máy tính xách tay cũng gọi thế!', '笔记 notes + 本 a bound book: a NOTEBOOK. A laptop has the same name!'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -769,6 +790,7 @@ export const PARTS: Record<string, number[]> = { /* Stage 23: 亥 of 孩; 取 of
   /* Stage 37: 寸 of 衬 and 彡 of 衫, as 衤 is in both; 君 of 裙; 圭 of 鞋; 舌 of 适; 豆 of 短 and 委 of 矮, as both begin with 矢; the lower part of 黄; 皿 of 蓝; 佥 of 脸, 半 of 胖; 叟 of 瘦; the legs and tail of the elephant in 像; 隹 of 难 */ 衬: [5, 6, 7], 衫: [5, 6, 7], 裙: [5, 6, 7, 8, 9, 10, 11], 鞋: [9, 10, 11, 12, 13, 14], 适: [0, 1, 2, 3, 4, 5], 短: [5, 6, 7, 8, 9, 10, 11], 矮: [5, 6, 7, 8, 9, 10, 11, 12], 黄: [4, 5, 6, 7, 8, 9, 10], 蓝: [8, 9, 10, 11, 12], 脸: [4, 5, 6, 7, 8, 9, 10], 胖: [4, 5, 6, 7, 8], 瘦: [5, 6, 7, 8, 9, 10, 11, 12, 13], 像: [7, 8, 9, 10, 11, 12], 难: [2, 3, 4, 5, 6, 7, 8, 9],
   /* Stage 38: the four drops of 熊; the tree 木 of 树 */ 熊: [10, 11, 12, 13], 树: [0, 1, 2, 3],
   /* Stage 39: the side that is not shared: 子 of 季, 卩 of 节, the sun 日 of 春 and 阳, the feet 夂 of 夏, the fire of 秋 and 照, the ice of 冬, 化 of 花, the legs of 亮, the knife of 刮, the ribs of 伞, 京 of 凉, 夬 of 快, 又 of 变, 戉 of 越 */ 季: [5, 6, 7], 节: [3, 4], 春: [5, 6, 7, 8], 夏: [7, 8, 9], 秋: [5, 6, 7, 8], 冬: [3, 4], 花: [3, 4, 5, 6], 阳: [2, 3, 4, 5], 亮: [7, 8], 刮: [6, 7], 伞: [2, 3, 4, 5], 凉: [2, 3, 4, 5, 6, 7, 8, 9], 快: [3, 4, 5, 6], 变: [6, 7], 越: [7, 8, 9, 10, 11],
+  /* Stage 40: 元 in its wall, 及 of 级, 刀 of 初, 力 of 男, 方 of 放, the right side of 假, 乍 of 作, the fire under 黑, 反 of 板, the right side of 铅, 己 of 记 */ 园: [2, 3, 4, 5], 级: [3, 4, 5], 初: [5, 6], 男: [5, 6], 假: [7, 8, 9, 10], 作: [2, 3, 4, 5, 6], 板: [4, 5, 6, 7], 铅: [5, 6, 7, 8, 9], 记: [2, 3, 4],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
