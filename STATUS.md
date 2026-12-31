@@ -53,6 +53,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Stage 85, A relay with no runners | doing | Claude, 2026-12-31 | On branch `claude/project-thread-9vjwoz` ([plan](design/stage-85-plan.md)). Being built there; connects after Stage 84 |
 | Stage 86, A forest on the wire | doing | Claude, 2026-12-31 | On branch `claude/project-thread-wq67si` ([plan](design/stage-86-plan.md)). Being built there; connects after Stage 85 |
 | Stage 87, A river of labels | doing | Claude, 2026-12-31 | On branch `claude/project-thread-4kg0v8` ([plan](design/stage-87-plan.md)). Being built there; connects after Stage 86 |
+| Stage 88, The red announcement | doing | Claude, 2026-12-31 | On branch `claude/project-thread-lddbm1` ([plan](design/stage-88-plan.md)). Being built there; connects after Stage 87 |
 
 ## Stages
 
@@ -145,7 +146,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 85, A relay with no runners | doing | - | See "Going on now" |
 | 86, A forest on the wire | doing | - | See "Going on now" |
 | 87, A river of labels | doing | - | See "Going on now" |
-| 88, The red announcement | todo | - | [Plan](design/stage-88-plan.md) ready. Connect after Stage 87 |
+| 88, The red announcement | doing | - | See "Going on now" |
 | 89, The survey of nobody | todo | - | [Plan](design/stage-89-plan.md) ready. Connect after Stage 88 |
 | 90, A rule in the margin | todo | - | [Plan](design/stage-90-plan.md) ready. Connect after Stage 89 |
 | 91, Three tables and one task | todo | - | [Plan](design/stage-91-plan.md) ready. Connect after Stage 90 |
@@ -191,6 +192,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2026-12-31, Claude: claimed Stage 88.
 - 2026-12-31, Claude: Stage 84 is built and tested on its branch and waits its turn after Stage 83.
 - 2026-12-31, Claude: Stage 75, Two ways to say home, is built and tested on its branch. It waits to be connected after Stage 74.
 - 2026-12-31, Claude, scheduled: Stages 44 to 48 are connected after Stage 43 in one push, with 100 new words.
@@ -200,5 +202,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 86.
 - 2026-12-31, Claude: claimed Stage 85.
 - 2026-12-31, Claude: Stage 83 is built and tested on its branch and waits its turn after Stage 82.
-- 2026-12-31, Claude: claimed Stage 84.
-- 2026-12-31, Claude: claimed Stage 83.
