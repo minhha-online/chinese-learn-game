@@ -6,18 +6,20 @@ import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, YARD } from '../play/craft';
 import { hunt } from '../play/crowd';
+import { about, readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, me, q, solved, to, type Focus, type Step, type Target } from '../play/play';
+import { child, put, shine, show, thing } from '../play/props';
 import { halves } from '../play/text';
+import { ROOM, close } from '../play/views';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst, putBoard } from '../world/scene';
 import { KEEPER, LONG, RUNS, fourByEar, it, keeper, tower as standing, type Call, type Row } from './clock';
-import { fresh, gaps, guess, impostor, lies, poof, show, teach } from './feast';
-import { about, at, beside, child, readable } from './lost';
+import { fresh, gaps, guess, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, later, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { ROOM, close, shine, thing } from './shop';
+import { hour, later, onMeadow, place, tell, tomorrow } from './picnic';
 
 /** The new words of the three chapters. */
 export const CALL = ['喂', '您', '先生', '女士', '听见'], KIN = ['儿子', '女儿', '家人', '男朋友', '女朋友'], HOME = ['住', '房间', '回', '出租车', '见'];

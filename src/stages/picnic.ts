@@ -17,11 +17,16 @@ import { HEAD } from '../world/clinic';
 import { watch } from '../world/minute';
 import { SEAT, clearCloth, evening, guests, picnic, scenery, spread, type Drink, type Food, type Guest, type Lamp, type Thing } from '../world/picnic';
 import { burst, cast, clearProps, putBoard, setSky, showPlace } from '../world/scene';
+import { put } from '../play/props';
+import { CLOTH, near } from '../play/views';
+
+/** For stage branches from before these moved (tools/stages/compat.json). */
+export { CLOTH, near, put };
 
 /** The words this picnic is about. */
 export const NEW = ['牛奶', '苹果', '水果', '喜欢'];
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff], WHITE = [0xffffff, 0xfffdf4, 0xdfe8f6];
-export const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } }, CLOTH: Focus = { x: 0, y: 1.5, z: -2.6, d: 7.6, yaw: 0, pitch: .2, tall: { y: 1, d: 11 } };
+export const TABLE: Focus = { ...WIDE, y: 1.7, d: 11, pitch: .3 }, /* four things in a row: an upright phone steps back to show them all */ ROW: Focus = { ...TABLE, y: 2, d: 12, tall: { y: 1, d: 19.5 } };
 
 // ---- The meadow now ------------------------------------------------------------------------------------------------
 /** The camera is close to somebody who tastes something. Wukong would stand in front of it, so he steps out of the picture. */
@@ -35,7 +40,6 @@ function tick(dt: number): void {
 }
 function draw(t: number): void { if (inside) { setSky(evening.day); picnic().draw(t); } }
 export const place = (x: number, z: number): void => { Object.assign(me, { x, z, r: Math.PI, goal: null }); };
-export const put = (k: keyof typeof guests, x: number, z: number, more: Partial<Guest> = {}): void => { guests[k] = { x, z, ...more }; };
 const HOST = { x: -2.1, z: -3.1, r: .2 }, GIRL = { x: 2.1, z: -3, r: -.2 };
 export const host = (more: Partial<Guest> = {}): void => put('villager', HOST.x, HOST.z, { r: HOST.r, ...more });
 const girl = (more: Partial<Guest> = {}): void => put('mei', GIRL.x, GIRL.z, { r: GIRL.r, ...more });
@@ -61,8 +65,6 @@ const NAME: Record<Exclude<Item, Lamp>, Both> = { tea: V('Mang trà', 'Bring tea
   ricelow: V('Mang bát cơm nhỏ', 'Bring the small bowl'), ricehigh: V('Mang bát cơm đầy', 'Bring the full bowl'), two: V('Mang hai cái', 'Bring two'), heap: V('Mang đĩa đầy', 'Bring the full plate'), pot: V('Mang nồi', 'Bring the pot'), cat: V('Đưa con mèo tới', 'Bring the cat'), dog: V('Dắt con chó tới', 'Bring the dog'), cow: V('Dắt con bò tới', 'Bring the cow') };
 const isLamp = (i: Item): i is Lamp => i.startsWith('lamp');
 const nameOf = (i: Item): Both => isLamp(i) ? V('Mang chiếc đèn này', 'Bring this lantern') : NAME[i];
-/** Close to whoever tastes something: what a choice did is the joke, and the reward. */
-export const near = (x: number, d = 4.7): Focus => ({ x, y: 1.25, z: -3.1, d, yaw: 0, pitch: .1, tall: { y: .7, d: d + .4 } });
 /** One request. again: the question the player may ask, and the shorter answer to it. does: what a choice sets off. no: what a wrong one gets, and the words it mixes up. */
 export interface Wish { line: string; again: [string, string]; needs: Item[]; from: Item[]; words: string[]; no: Partial<Record<Item, { text: Both; words: string[] }>>; does: (i: Item, right: boolean) => void; at: (i: Item) => Focus; next?: Both; /** Who speaks and waits, when it is not the same one in every round. */ stand?: () => void; /** What is asked in this round, when it is not the same in every one. */ say?: Both }
 

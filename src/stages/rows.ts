@@ -4,14 +4,16 @@ import { say, sfx } from '../audio';
 import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
+import { readable } from '../play/listen';
 import { V, nextRound, paint, q, solved, type Focus, type Step, type Target } from '../play/play';
+import { show } from '../play/props';
 import { both } from '../play/text';
+import { ROOM } from '../play/views';
 import { clearCloth, type Thing } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, show } from './feast';
-import { readable } from './lost';
+import { craft } from './feast';
 import { later, place } from './picnic';
-import { ROOM, hears } from './shop';
+import { hears } from './shop';
 
 const GOLD = [0xffc23a, 0xfff1cf, 0xff8a2a], GREY = [0x8f8aa8, 0xffffff];
 /** Four things side by side, a scene with people, and the end of a chapter. */

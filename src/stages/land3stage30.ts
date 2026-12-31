@@ -6,18 +6,21 @@ import { lineOf } from '../content/content';
 import type { Both } from '../game/types';
 import { PARTS, wonCard } from '../play/cards';
 import { WIDE, byEar, type Heard, type Spot } from '../play/craft';
+import { readable } from '../play/listen';
 import { mend } from '../play/mend';
 import { order as errands } from '../play/order';
 import { V, g, q, to, type Focus, type Step } from '../play/play';
+import { put, shine, show, thing } from '../play/props';
 import { halves } from '../play/text';
+import { ROOM } from '../play/views';
 import type { StationState } from '../world/land3stage30';
 import { clearCloth, scenery, type Guest } from '../world/picnic';
 import { burst } from '../world/scene';
-import { craft, fresh, gaps, impostor, lies, poof, show, teach } from './feast';
-import { at, beside, readable } from './lost';
+import { craft, fresh, gaps, impostor, lies, poof, teach } from './feast';
+import { at, beside } from './lost';
 import { itsName } from './name';
-import { hour, onMeadow, place, put, tell, tomorrow } from './picnic';
-import { ROOM, hears, shine, thing } from './shop';
+import { hour, onMeadow, place, tell, tomorrow } from './picnic';
+import { hears } from './shop';
 
 /** The new words of the three chapters (HSK 3, 20 entries). */
 export const SPLIT_BOARD = ['出发', '高铁', '晚点', '起飞', '检票', '护照', '检查'];

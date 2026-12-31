@@ -1,3 +1,10 @@
 [
-  {"from":"src/stages/school.ts","names":["both","halves"],"now":"src/play/text.ts"}
+  {"from":"src/stages/school.ts","names":["both","halves"],"now":"src/play/text.ts"},
+  {"from":"src/stages/lost.ts","names":["about","readable"],"now":"src/play/listen.ts"},
+  {"from":"src/stages/lost.ts","names":["child","mother"],"now":"src/play/props.ts"},
+  {"from":"src/stages/shop.ts","names":["shine","thing"],"now":"src/play/props.ts"},
+  {"from":"src/stages/shop.ts","names":["ROOM","close"],"now":"src/play/views.ts"},
+  {"from":"src/stages/picnic.ts","names":["put"],"now":"src/play/props.ts"},
+  {"from":"src/stages/picnic.ts","names":["CLOTH","near"],"now":"src/play/views.ts"},
+  {"from":"src/stages/feast.ts","names":["show"],"now":"src/play/props.ts"}
 ]
