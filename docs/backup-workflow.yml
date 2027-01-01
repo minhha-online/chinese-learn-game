@@ -28,19 +28,21 @@ jobs:
           node-version: 24
       - name: Copy the accounts
         run: |
-          test -n "$BACKUP_DB_PASSWORD" || { echo 'The secret BACKUP_DB_PASSWORD is missing.'; exit 1; }
+          test -n "$BACKUP_DB_PASSWORD" || { echo '::error::The secret BACKUP_DB_PASSWORD is missing.'; exit 1; }
           password=$(node -p 'encodeURIComponent(process.env.BACKUP_DB_PASSWORD)')
           echo "::add-mask::$password"
           # Supabase's session pooler (IPv4). A project sits on one of these; the others answer that they do not know it.
           done=
           for n in 1 0; do
             host="aws-$n-$REGION.pooler.supabase.com"
-            if npx -y supabase@3.6.0 db dump --db-url "postgresql://postgres.$PROJECT:$password@$host:5432/postgres" --data-only -f accounts.sql; then done=yes; break; fi
+            if npx -y supabase@3.6.0 db dump --db-url "postgresql://postgres.$PROJECT:$password@$host:5432/postgres" --data-only -f accounts.sql >dump.log 2>&1; then done=yes; break; fi
+            why=$(grep -v -i posthog dump.log | tail -n 4 | tr '\n' ' ')
+            echo "::warning::$host: ${why//"$password"/***}"
           done
-          test -n "$done" || { echo 'No copy taken. The usual cause: the database password changed.'; exit 1; }
+          test -n "$done" || { echo '::error::No copy taken. The usual cause: the database password changed.'; exit 1; }
           grep -q 'PostgreSQL database dump complete' accounts.sql
           # An empty or wrong database must not pass for a backup.
-          grep -q 'INSERT INTO "auth"."users"' accounts.sql || { echo 'The copy holds no account.'; exit 1; }
+          grep -q 'INSERT INTO "auth"."users"' accounts.sql || { echo '::error::The copy holds no account.'; exit 1; }
           gzip -9 accounts.sql
       # GitHub deletes the copy after 30 days, which is also when a deleted account is gone from the backups.
       - uses: actions/upload-artifact@v4
