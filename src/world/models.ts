@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'guide' | 'forecaster' | 'teaseller' | 'printer' | 'nainai' | 'postman' | 'postlady' | 'translator' | 'graduate' | 'examiner' | 'professor' | 'graduate';
+export type Folk = 'medalist' | 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'guide' | 'forecaster' | 'teaseller' | 'printer' | 'nainai' | 'postman' | 'postlady' | 'translator' | 'graduate' | 'examiner' | 'professor' | 'graduate';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -494,6 +494,12 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, b, h } = person({ id: 'seller', long: 1, wide: .32, shape: gown, coat: 0x2f8a8a, legs: C.cream, cuff: C.gold, sleeve: 0x2f8a8a, skin: 0xeec096, belt: [0x7a4a24, .31, .86], mood: .02 });
     M(h, cone(.62, .3, 22), 0xecd28a, 0, .74, -.02); M(h, cone(.16, .2, 4), 0xffffff, 0, .95, 0); M(h, ball(.2, 14), 0xd8d4dc, 0, .02, .26, 0, 0, 0, [1, 1.15, .5]); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .29, 0, 0, 0, [1, .7, .4]);
     for (const [x, r] of [[-.2, .35], [0, 0], [.2, -.35]]) M(b, tube(.08, .08, .95, 12), 0xfff6dc, x * 1.4, 1.05, -.34, 0, 0, r); return g;
+  } },
+  /** The last runner of the race, years later (first drawn for Stage 43; used by Stage 80): grey hair under a red band, her old tracksuit, and the medal that she did win. */
+  medalist: { size: 1, make() {
+    const { g, b, h } = person({ id: 'medalist', wide: .33, shape: slim, coat: 0xd64036, legs: 0x3a4a6a, cuff: 0xffffff, sleeve: 0xd64036, skin: 0xe8b07a, belt: [0xffffff, .29, .84], mood: .04 });
+    M(b, box(.05, .5, .04), 0xffffff, 0, 1, .27, -.08); for (const s of [-1, 1]) M(b, wire('runnercord' + s, [[s * .15, 1.18, .2], [s * .09, .98, .3], [0, .84, .34]], .02), 0x3f7fc0); M(b, ball(.09, 14), C.gold, 0, .8, .36, 0, 0, 0, [1, 1, .35]);
+    M(h, ball(.38, 22), 0x9a94a6, 0, .38, -.08); M(h, ball(.17, 14), 0x9a94a6, 0, .74, -.2); for (const [y, z, r] of [[.12, .06, .12], [-.04, .14, .1], [-.18, .2, .085]]) for (const s of [-1, 1]) M(h, ball(r, 12), 0x9a94a6, s * .35, y, z); for (const s of [-1, 1]) M(h, ball(.05, 8), 0xd64036, s * .35, -.27, .22); M(h, tube(.375, .375, .09, 26), 0xd64036, 0, .5, -.03); for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .2, .28, 0, 0, 0, [1, .7, .4]); M(h, wire('runnersmile', [[-.08, .16, .33], [0, .11, .345], [.08, .16, .33]], .015), C.verm); return g;
   } },
   mei: { size: .58, make() {
     const { g, h } = person({ id: 'mei', long: 1, wide: .3, shape: gown, coat: cloth('mei', '#f2b32c', '#fff1cf', 'petal', 5, 3), legs: C.cream, cuff: C.verm, sleeve: 0xf2b32c, skin: 0xfbdcb6, belt: [C.verm, .29, .86], mood: -.08 });

@@ -76,5 +76,6 @@
   "76": {"world":["src/world/exam.ts"],"lines":["data/stages/exam_lines.json"],"tests":["tests/integration/land4stage76.spec.ts"]},
   "77": {"world":["src/world/interview.ts"],"lines":["data/stages/interview_lines.json"],"tests":["tests/integration/land4stage77.spec.ts"]},
   "78": {"world":["src/world/formdesk.ts"],"lines":["data/stages/formdesk_lines.json"],"tests":["tests/integration/land4stage78.spec.ts"]},
-  "79": {"world":["src/world/magazine.ts"],"lines":["data/stages/magazine_lines.json"],"tests":["tests/integration/land4stage79.spec.ts"]}
+  "79": {"world":["src/world/magazine.ts"],"lines":["data/stages/magazine_lines.json"],"tests":["tests/integration/land4stage79.spec.ts"]},
+  "80": {"world":["src/world/match.ts"],"lines":["data/stages/match_lines.json"],"tests":["tests/integration/land4stage80.spec.ts"]}
 }

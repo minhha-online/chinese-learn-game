@@ -632,7 +632,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Trong trí nhớ của ông bưu tá, hai bên bờ sông đấu bóng. Con số trên bảng tỉ số là chữ viết tắt: mỗi trận đấu gửi đi một lời nhắn. “比分牌上写的，其实是信。”', 'In the old postmaster’s memory, the two banks played a match. The numbers on the scoreboard were a code, and each game sent a message across. “比分牌上写的，其实是信。”'),
   }))),
   rv_s79c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(MAGAZINE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s80a_intro', watch: () => ROOM, card: () => wonCard(MAGAZINE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s79a_intro') }],
     enter: () => { show('mgdiagram', -2.6, -3.8, .95); librarian(-.1, -2.7, { r: .1, mood: 'cheer' }); rui(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...MAGAZINE_C); sfx.win(); later(.6, () => say(lineOf('rv_s79_was'))); },
     say: V('他们不光比赛，还在写信: họ không chỉ đấu bóng mà còn đang viết thư! Bức sơ đồ được cất kỹ. Chơi lại chặng này, hay nghỉ ở đây?', '他们不光比赛，还在写信: they were not only playing, they were writing letters! The diagram is saved. Play this stage again, or rest here?'),

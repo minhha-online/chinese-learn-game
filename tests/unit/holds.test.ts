@@ -231,4 +231,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['作者', '作家'], ['文章', '作文'], ['阅读', '读书'], ['不光', '不仅'], ['不仅', '不但']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['小说', '杂志'], ['读者', '作者'], ['内容', '重点'], ['既', '不仅'], ['幅', '篇'], ['存', '获取']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the two teams (Stage 80)', () => {
+    for (const [a, b] of [['队', '球队'], ['打败', '赢'], ['参赛', '比赛'], ['奖', '奖金'], ['赢得', '获奖']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['打败', '输'], ['赢', '输'], ['队长', '教练'], ['排球', '乒乓球'], ['奖金', '鼓励']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
