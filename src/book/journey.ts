@@ -1,5 +1,6 @@
 // The journal: the stage the player is on, what to do now, and the stages behind them. Nothing ahead of them is named.
 import { CONFIG } from '../config';
+import { chapterBook, openActivity } from '../efficiency/i02/host';
 import { counts, currentStage, skillShares } from '../game/journey';
 import { ribbons } from '../game/ribbons';
 import RECAPS from '../../data/recaps.json';
@@ -44,7 +45,7 @@ function week(o: Parameters<typeof journey>[0]): void {
 }
 
 /** view: opens the list of one stage's words. back: the list. head: the window's head, as book.ts makes it. */
-export function journey(o: { head: (title: string) => HTMLElement; view: (stage: number) => void; back: () => void }): void {
+export function journey(o: { head: (title: string, left?: HTMLButtonElement) => HTMLElement; view: (stage: number) => void; back: () => void }): void {
   const stages = stagesSoFar(), here = currentStage(save.at, stageOfStep), now = stages.find(s => s.n === here) ?? stages[0];
   const body = el('div', '', { className: 'one journey' }), current = el('section', '', { className: 'now' });
   current.append(el('h3', esc(T(V('Đang ở đây', 'You are here')))), el('div', esc(label(now)), { className: 'm' }), el('p', drawn(objective()), { className: 'objective' }));
@@ -67,6 +68,9 @@ export function journey(o: { head: (title: string) => HTMLElement; view: (stage:
     const li = el('li', `<div class="m">${esc(label(s))}</div><div class="note">${esc(state)} · ${esc(tally(ids))}</div>`);
     li.dataset.stage = String(s.n);
     li.append(own(esc(T(V('Xem chữ', 'View words'))), () => o.view(s.n), 'view'), own(esc(T(V('Ôn thẻ', 'Flashcards'))), () => setUp(ids, () => journey(o)), 'cards'));
+    // I02: a finished chapter may be read again as a little book. Switched off unless asked for.
+    const read = chapterBook(s.n, s.n < here);
+    if (read) li.append(own(esc(T(V('Đọc truyện', 'Read'))), () => openActivity({ head: o.head, title: label(s), back: esc(T(V('← Quay lại', '← Back'))), lang: save.lang, mount: read, restore: () => journey(o), focus: `li[data-stage="${s.n}"] .read` }), 'read'));
     list.append(li);
   }
   body.append(list, own(esc(T(V('Xem sổ từ', 'See the book'))), o.back));
