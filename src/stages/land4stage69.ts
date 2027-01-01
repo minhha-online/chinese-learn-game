@@ -643,7 +643,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Trên tờ giấy sạch hiện ra tên tiệm quần áo đã may đôi ủng hình cá cho người đưa thư! “这双鱼靴子是小河服装店做的。”', 'On the clean sheet appears the name of the clothing shop that supplied the carrier’s fish-shaped boots! “这双鱼靴子是小河服装店做的。”'),
   }))),
   rv_s69c_end: hall({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(MANUAL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s70a_intro', watch: () => ROOM, card: () => wonCard(MANUAL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s69a_intro') }],
     enter: () => { show('nxshop', -2.6, -3.8, 1); printer(-.1, -2.7, { r: .2, mood: 'cheer' }); mender(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...MANUAL_C); sfx.win(); say(lineOf('rv_s69_done')); },
     say: V('Máy in nghỉ rồi. Hôm khác cả nhóm sẽ tới tiệm quần áo hỏi về đôi ủng!', 'The press is at rest. Another day everyone will visit the clothing shop and ask about the boots!'),

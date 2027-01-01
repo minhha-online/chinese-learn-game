@@ -1432,6 +1432,27 @@ export const PICTURES: Record<string, Picture> = {
   改: W('<path d="M16 84L20 66L66 20L80 34L34 80ZM58 28L72 42M58 90H90"/>', '己 mình + 攵 tay cầm gậy: tự uốn nắn, SỬA ĐỔI.', '己 oneself + 攵 a hand with a stick: to put right, CHANGE.'),
   说明: W('<path d="M10 20H66V60H36L22 74V60H10ZM22 34H54M22 46H44M80 26L92 20M82 42H96M80 58L92 64"/>', '说 nói + 明 sáng tỏ: GIẢI THÍCH.', '说 to say + 明 clear: to EXPLAIN.'),
   效果: W('<path d="M12 90V68H28V90M42 90V48H58V90M72 90V26H88V90M14 46L44 22L56 32L82 8M68 8H82V22"/>', '效 hiệu nghiệm + 果 quả: HIỆU QUẢ.', '效 to work + 果 fruit: the RESULT.'),
+  // Stage 70, The witness in the mirror (HSK 4).
+  戴: P('<circle cx="50" cy="64" r="26"/><path d="M14 40H86M28 40Q30 14 50 14Q70 14 72 40M40 62H42M58 62H60M40 76Q50 82 60 76"/>', 'Đặt mũ lên đầu, đeo kính lên mặt: ĐỘI, ĐEO.', 'A hat onto the head, glasses onto the face: to WEAR.'),
+  眼镜: W('<path d="M8 52A18 18 0 1 0 44 52A18 18 0 1 0 8 52M56 52A18 18 0 1 0 92 52A18 18 0 1 0 56 52M44 50Q50 44 56 50M8 52L4 30M92 52L96 30"/>', '眼 mắt + 镜 gương: KÍNH đeo mắt.', '眼 eye + 镜 glass: SPECTACLES.'),
+  帽子: W('<path d="M8 70H92M24 70Q24 24 50 24Q76 24 76 70M24 58H76"/>', '帽 mũ + 子: cái MŨ.', '帽 a hat + 子: a HAT.'),
+  毛衣: W('<path d="M38 16Q50 28 62 16L92 34L82 58L72 52V90H28V52L18 58L8 34ZM36 54L42 46L48 54L54 46L60 54L66 46M34 74H66"/>', '毛 len + 衣 áo: ÁO LEN.', '毛 wool + 衣 clothing: a SWEATER.'),
+  外套: W('<path d="M36 10L50 34L64 10L86 22L94 66L80 68L72 40L76 92H24L28 40L20 68L6 66L14 22ZM50 34V92M58 50H60M58 68H60"/>', '外 bên ngoài + 套 bọc: ÁO KHOÁC.', '外 outside + 套 to cover: a COAT.'),
+  袜子: W('<path d="M36 8H64V52L84 68Q94 82 78 90Q68 96 58 88L36 66ZM36 20H64M36 30H64"/>', '袜 tất + 子: đôi TẤT.', '袜 a sock + 子: SOCKS.'),
+  皮鞋: W('<path d="M8 40H38Q46 58 76 62Q96 66 92 80H8ZM8 80H92V88H8M40 52L50 46M48 58L58 52"/>', '皮 da + 鞋 giày: GIÀY DA.', '皮 leather + 鞋 shoe: LEATHER SHOES.'),
+  脱: P('<path d="M16 24L40 12L60 24L52 36V70H28V36L20 36ZM66 40Q84 46 86 72M76 64L86 74L94 62M14 90H64"/>', '月 thân mình + 兑: trút bỏ khỏi người, CỞI.', '月 the body + 兑: take off what is on you.'),
+  厚: P('<path d="M12 22H88V40H12ZM12 46H88V64H12ZM12 70H88V88H12M94 22V88"/>', '厂 vách đá: từng lớp chồng lên nhau, DÀY.', '厂 a cliff: layer upon layer, THICK.'),
+  粗: P('<path d="M6 66Q30 36 50 56Q70 76 94 46M10 82Q34 54 50 72Q72 92 96 64M30 52L36 64M62 66L68 76"/>', '米 gạo + 且: hạt thô, sợi to: THÔ.', '米 rice + 且: rough grain, a fat cord: COARSE.'),
+  细: P('<path d="M6 60Q30 30 50 52Q70 74 94 42M76 14V36M70 20Q76 8 82 20"/>', '纟 sợi tơ + 田: sợi tơ nhỏ xíu, MẢNH.', '纟 silk + 田: a tiny thread of silk, FINE.'),
+  轻: P('<path d="M28 84Q34 40 76 14Q84 50 44 68ZM28 84L62 36M46 58L60 60M52 48L68 46"/>', '车 xe + 巠: xe không chở gì thì NHẸ.', '车 a cart + 巠: an empty cart is LIGHT.'),
+  镜子: W('<path d="M24 40A26 32 0 1 0 76 40A26 32 0 1 0 24 40M50 72V92M32 92H68M36 30Q44 18 56 16"/>', '钅 kim loại + 竟: gương đồng ngày xưa, cái GƯƠNG.', '钅 metal + 竟: mirrors were bronze once, a MIRROR.'),
+  样子: W('<path d="M14 10H86V90H14ZM36 36H38M62 36H64M34 62Q50 76 66 62M50 44V54"/>', '样 kiểu + 子: trông ra sao, DÁNG VẺ.', '样 a kind + 子: how somebody looks, their LOOK.'),
+  帅: P('<path d="M36 34A14 14 0 1 0 64 34A14 14 0 1 0 36 34M34 58L50 72L66 58M50 72V92M22 90Q22 62 34 58M78 90Q78 62 66 58M80 10V26M72 18H88"/>', '巾 chiếc khăn: ăn mặc bảnh bao, ĐẸP TRAI.', '巾 a scarf: smartly turned out, HANDSOME.'),
+  姑娘: W('<path d="M36 34A14 14 0 1 0 64 34A14 14 0 1 0 36 34M36 28Q14 30 20 62M64 28Q86 30 80 62M50 48L28 90H72Z"/>', '姑 + 娘, đều có 女 người nữ: CÔ GÁI.', '姑 + 娘, both with 女 a woman: a GIRL.'),
+  小伙子: W('<path d="M38 20A12 12 0 1 0 62 20A12 12 0 1 0 38 20M50 32V62M50 40L24 30M50 40L76 30M50 62L34 92M50 62L66 92M20 14H32V30H20ZM68 14H80V30H68Z"/>', '小 trẻ + 伙 bạn + 子: CHÀNG TRAI.', '小 young + 伙 fellow + 子: a YOUNG MAN.'),
+  理发: W('<path d="M20 78A10 10 0 1 0 40 78A10 10 0 1 0 20 78M60 78A10 10 0 1 0 80 78A10 10 0 1 0 60 78M36 70L72 14M64 70L28 14"/>', '理 sửa sang + 发 tóc: CẮT TÓC.', '理 to put in order + 发 hair: a HAIRCUT.'),
+  挂: P('<path d="M50 8V30Q66 34 60 46M50 30L12 68H88L50 30M36 68V92M64 68V92"/>', '扌 tay + 圭: đưa tay móc lên, TREO.', '扌 a hand + 圭: reach up and hook it on, to HANG.'),
+  擦: P('<path d="M10 74H90M20 66H52V52H20ZM52 58L78 30M72 22L86 36M60 74L66 84M74 70L84 80M46 80L50 90"/>', '扌 tay + 察 xem kỹ: lau cho nhìn thấy rõ, LAU.', '扌 a hand + 察 to look closely: rub till you see clearly, to WIPE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1458,6 +1479,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 67: 里 under 量 and 重, 咅 of 倍, the knife of 剩, 多 of 够 */ 量: [5, 6, 7, 8, 9, 10, 11], 重: [2, 3, 4, 5, 6, 7, 8], 倍: [2, 3, 4, 5, 6, 7, 8, 9], 剩: [10, 11], 够: [5, 6, 7, 8, 9, 10],
   /* Stage 68: 舌 of 活, 贝 of 资, 赚, 质 and 责, the right of 经, 齐 of 济, 示 of 标, 田 of 细, 且 of 粗 */ 活: [3, 4, 5, 6, 7, 8], 资: [6, 7, 8, 9], 赚: [0, 1, 2, 3], 济: [3, 4, 5, 6, 7, 8], 质: [4, 5, 6, 7], 标: [4, 5, 6, 7, 8], 责: [4, 5, 6, 7], 细: [3, 4, 5, 6, 7], 粗: [6, 7, 8, 9, 10],
   /* Stage 69: 支 of 技, 斗 of 科, 兑 of 说, 吏 of 使, 欠 of 次, 页 of 顺, 攵 of 改 and 效 */ 技: [3, 4, 5, 6], 科: [5, 6, 7, 8], 说: [2, 3, 4, 5, 6, 7, 8], 使: [2, 3, 4, 5, 6, 7], 次: [2, 3, 4, 5], 顺: [3, 4, 5, 6, 7, 8], 改: [3, 4, 5, 6], 效: [6, 7, 8, 9], /* Stage 68: 舌 of 活, 贝 of 资, 赚, 质 and 责, the right of 经, 齐 of 济, 示 of 标, 田 of 细, 且 of 粗 */
+  /* Stage 70: 異 of 戴, 冒 of 帽, the lower part of 套, 末 of 袜, 圭 of 鞋 and 挂, 兑 of 脱, what is under the roof of 厚, 竟 of 镜, 古 of 姑, 良 of 娘, 察 of 擦 */ 戴: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 帽: [3, 4, 5, 6, 7, 8, 9, 10, 11], 套: [3, 4, 5, 6, 7, 8, 9], 袜: [5, 6, 7, 8, 9], 脱: [4, 5, 6, 7, 8, 9, 10], 厚: [2, 3, 4, 5, 6, 7, 8], 镜: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 姑: [3, 4, 5, 6, 7], 娘: [3, 4, 5, 6, 7, 8, 9], 挂: [3, 4, 5, 6, 7, 8], 擦: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
