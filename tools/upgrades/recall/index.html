@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U02 preview: recall</title>
+<style>
+  body { margin: 0; padding: 10px; background: #6b2d3a; color: #ffe9c4; font: 16px/1.4 "Game Sans", sans-serif; }
+  form#controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; } #controls select, #controls button, #controls label { font: inherit; min-height: 44px; display: flex; align-items: center; }
+  #stage { display: grid; justify-items: center; } #chips { margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; } #chips li { border: 1px solid #f2b32c; border-radius: 20px; padding: 4px 10px; }
+  #result { margin-top: 12px; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<form id="controls">
+  <select name="lang" aria-label="Language"><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+  <select name="item" aria-label="Exercise"></select>
+  <select name="goal" aria-label="Goal"><option value="">No goal</option><option value="travel">Travel</option><option value="writing">Writing</option></select>
+  <label><input type="checkbox" name="typing" checked> Can type</label>
+  <label><input type="checkbox" name="muted"> Sound off</label>
+  <button>Start</button>
+</form>
+<div id="stage"></div>
+<ul id="chips" aria-label="What Lin has shown for this word"></ul>
+<div id="result" role="status"></div>
+<script type="module" src="./preview.ts"></script>
+</body>
+</html>

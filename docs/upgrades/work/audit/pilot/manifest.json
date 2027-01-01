@@ -1,0 +1,2082 @@
+{
+ "scope": "pilot",
+ "version": "cbba1be7",
+ "counts": {
+  "lines": 61,
+  "words": 40,
+  "questions": 0,
+  "lessons": 1,
+  "inspected": 101,
+  "excluded": 0,
+  "failed": 0,
+  "warnings": 0,
+  "pending": 61,
+  "flaggedForListening": 0
+ },
+ "excluded": [],
+ "findings": [],
+ "lessons": [
+  {
+   "id": "well.listen",
+   "stageFile": "src/stages/square.ts",
+   "step": "listen",
+   "line": "want_water",
+   "options": [
+    "buns",
+    "bucket",
+    "tea"
+   ],
+   "answer": "bucket",
+   "trace": "The player hears want_water (recorded, with a slow one), Pigsy's words 我想喝水 are drawn from strokes with pinyin and meaning, three things can be walked to, the bucket solves it, the buns and the tea each answer why they are wrong, and the `after` text names 水."
+  }
+ ],
+ "lines": [
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "buns_100",
+   "zh": "包子一百块。",
+   "py": "Bāozi yìbǎi kuài.",
+   "vi": "Bánh bao một trăm đồng.",
+   "en": "The buns are one hundred yuan.",
+   "words": [
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    },
+    {
+     "hanzi": "一",
+     "ids": [
+      "hsk1_0254"
+     ]
+    },
+    {
+     "hanzi": "百",
+     "ids": [
+      "hsk1_0005"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "buns_100",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "buns_7",
+   "zh": "包子七块。",
+   "py": "Bāozi qī kuài.",
+   "vi": "Bánh bao bảy đồng.",
+   "en": "The buns are seven yuan.",
+   "words": [
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    },
+    {
+     "hanzi": "七",
+     "ids": [
+      "hsk1_0160"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "buns_7",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "buns_good",
+   "zh": "包子很好吃。",
+   "py": "Bāozi hěn hǎochī.",
+   "vi": "Bánh bao rất ngon.",
+   "en": "The buns are delicious.",
+   "words": [
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    },
+    {
+     "hanzi": "好吃",
+     "ids": [
+      "hsk1_0073"
+     ]
+    }
+   ],
+   "clip": "buns_good",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "buy_2buns",
+   "zh": "我买两个包子。",
+   "py": "Wǒ mǎi liǎng gè bāozi.",
+   "vi": "Tôi mua hai cái bánh bao.",
+   "en": "I will buy two buns.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "买",
+     "ids": [
+      "hsk1_0116"
+     ]
+    },
+    {
+     "hanzi": "两",
+     "ids": [
+      "hsk1_0111"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "buy_2buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "buy_5eggs",
+   "zh": "买五个鸡蛋。",
+   "py": "Mǎi wǔ gè jīdàn.",
+   "vi": "Mua năm quả trứng.",
+   "en": "Buy five eggs.",
+   "words": [
+    {
+     "hanzi": "买",
+     "ids": [
+      "hsk1_0116"
+     ]
+    },
+    {
+     "hanzi": "五",
+     "ids": [
+      "hsk1_0223"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "鸡蛋",
+     "ids": [
+      "hsk1_0091"
+     ]
+    }
+   ],
+   "clip": "buy_5eggs",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "drink_tea",
+   "zh": "喝茶。",
+   "py": "Hē chá.",
+   "vi": "Uống trà.",
+   "en": "Drink tea.",
+   "words": [
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    }
+   ],
+   "clip": "drink_tea",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "eat_buns",
+   "zh": "吃包子。",
+   "py": "Chī bāozi.",
+   "vi": "Ăn bánh bao.",
+   "en": "Eat a bun.",
+   "words": [
+    {
+     "hanzi": "吃",
+     "ids": [
+      "hsk1_0021"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "eat_buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "eat_egg",
+   "zh": "吃鸡蛋。",
+   "py": "Chī jīdàn.",
+   "vi": "Ăn trứng gà.",
+   "en": "Eat an egg.",
+   "words": [
+    {
+     "hanzi": "吃",
+     "ids": [
+      "hsk1_0021"
+     ]
+    },
+    {
+     "hanzi": "鸡蛋",
+     "ids": [
+      "hsk1_0091"
+     ]
+    }
+   ],
+   "clip": "eat_egg",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "eggs_9",
+   "zh": "鸡蛋九块。",
+   "py": "Jīdàn jiǔ kuài.",
+   "vi": "Trứng gà chín đồng.",
+   "en": "The eggs are nine yuan.",
+   "words": [
+    {
+     "hanzi": "鸡蛋",
+     "ids": [
+      "hsk1_0091"
+     ]
+    },
+    {
+     "hanzi": "九",
+     "ids": [
+      "hsk1_0095"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "eggs_9",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "five_of",
+   "zh": "五个",
+   "py": "wǔ gè",
+   "vi": "năm cái",
+   "en": "five (of them)",
+   "words": [
+    {
+     "hanzi": "五",
+     "ids": [
+      "hsk1_0223"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    }
+   ],
+   "clip": "five_of",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "haggle_100",
+   "zh": "太便宜了！一百块。",
+   "py": "Tài piányi le! Yìbǎi kuài.",
+   "vi": "Rẻ quá! Một trăm đồng.",
+   "en": "Too cheap! One hundred yuan.",
+   "words": [
+    {
+     "hanzi": "太",
+     "ids": [
+      "hsk1_0203"
+     ]
+    },
+    {
+     "hanzi": "便宜",
+     "ids": [
+      "hsk1_0157"
+     ]
+    },
+    {
+     "hanzi": "百",
+     "ids": [
+      "hsk1_0005"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "haggle_100",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "haggle_8",
+   "zh": "太贵了！八块。",
+   "py": "Tài guì le! Bā kuài.",
+   "vi": "Đắt quá! Tám đồng thôi.",
+   "en": "Too expensive! Eight yuan.",
+   "words": [
+    {
+     "hanzi": "太",
+     "ids": [
+      "hsk1_0203"
+     ]
+    },
+    {
+     "hanzi": "贵",
+     "ids": [
+      "hsk1_0065"
+     ]
+    },
+    {
+     "hanzi": "八",
+     "ids": [
+      "hsk1_0003"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "haggle_8",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "how_much",
+   "zh": "多少钱？",
+   "py": "Duōshao qián?",
+   "vi": "Bao nhiêu tiền?",
+   "en": "How much is it?",
+   "words": [
+    {
+     "hanzi": "多少",
+     "ids": [
+      "hsk1_0046"
+     ]
+    },
+    {
+     "hanzi": "钱",
+     "ids": [
+      "hsk1_0162"
+     ]
+    }
+   ],
+   "clip": "how_much",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "i_buy_buns",
+   "zh": "我买包子。",
+   "py": "Wǒ mǎi bāozi.",
+   "vi": "Tôi mua bánh bao.",
+   "en": "I buy steamed buns.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "买",
+     "ids": [
+      "hsk1_0116"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "i_buy_buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "i_buy_eggs",
+   "zh": "我买鸡蛋。",
+   "py": "Wǒ mǎi jīdàn.",
+   "vi": "Tôi mua trứng gà.",
+   "en": "I buy eggs.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "买",
+     "ids": [
+      "hsk1_0116"
+     ]
+    },
+    {
+     "hanzi": "鸡蛋",
+     "ids": [
+      "hsk1_0091"
+     ]
+    }
+   ],
+   "clip": "i_buy_eggs",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "i_sell_buns",
+   "zh": "我卖包子。",
+   "py": "Wǒ mài bāozi.",
+   "vi": "Tôi bán bánh bao.",
+   "en": "I sell steamed buns.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "卖",
+     "ids": [
+      "hsk1_0115"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "i_sell_buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "i_sell_eggs",
+   "zh": "我卖鸡蛋。",
+   "py": "Wǒ mài jīdàn.",
+   "vi": "Tôi bán trứng gà.",
+   "en": "I sell eggs.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "卖",
+     "ids": [
+      "hsk1_0115"
+     ]
+    },
+    {
+     "hanzi": "鸡蛋",
+     "ids": [
+      "hsk1_0091"
+     ]
+    }
+   ],
+   "clip": "i_sell_eggs",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "kuai_100",
+   "zh": "一百块",
+   "py": "yìbǎi kuài",
+   "vi": "một trăm đồng",
+   "en": "one hundred yuan",
+   "words": [
+    {
+     "hanzi": "一",
+     "ids": [
+      "hsk1_0254"
+     ]
+    },
+    {
+     "hanzi": "百",
+     "ids": [
+      "hsk1_0005"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "kuai_100",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "kuai_7",
+   "zh": "七块",
+   "py": "qī kuài",
+   "vi": "bảy đồng",
+   "en": "seven yuan",
+   "words": [
+    {
+     "hanzi": "七",
+     "ids": [
+      "hsk1_0160"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "kuai_7",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "kuai_8",
+   "zh": "八块",
+   "py": "bā kuài",
+   "vi": "tám đồng",
+   "en": "eight yuan",
+   "words": [
+    {
+     "hanzi": "八",
+     "ids": [
+      "hsk1_0003"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "kuai_8",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "kuai_9",
+   "zh": "九块",
+   "py": "jiǔ kuài",
+   "vi": "chín đồng",
+   "en": "nine yuan",
+   "words": [
+    {
+     "hanzi": "九",
+     "ids": [
+      "hsk1_0095"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "kuai_9",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "order_2buns",
+   "zh": "我要两个包子。",
+   "py": "Wǒ yào liǎng gè bāozi.",
+   "vi": "Tôi muốn hai cái bánh bao.",
+   "en": "I want two buns.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "要",
+     "ids": [
+      "hsk1_0252"
+     ]
+    },
+    {
+     "hanzi": "两",
+     "ids": [
+      "hsk1_0111"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "order_2buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "order_5buns",
+   "zh": "我要五个包子。",
+   "py": "Wǒ yào wǔ gè bāozi.",
+   "vi": "Tôi muốn năm cái bánh bao.",
+   "en": "I want five buns.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "要",
+     "ids": [
+      "hsk1_0252"
+     ]
+    },
+    {
+     "hanzi": "五",
+     "ids": [
+      "hsk1_0223"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "order_5buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "order_6eggs",
+   "zh": "我要六个鸡蛋。",
+   "py": "Wǒ yào liù gè jīdàn.",
+   "vi": "Tôi muốn sáu quả trứng.",
+   "en": "I want six eggs.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "要",
+     "ids": [
+      "hsk1_0252"
+     ]
+    },
+    {
+     "hanzi": "六",
+     "ids": [
+      "hsk1_0113"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "鸡蛋",
+     "ids": [
+      "hsk1_0091"
+     ]
+    }
+   ],
+   "clip": "order_6eggs",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "order_7buns",
+   "zh": "我要七个包子。",
+   "py": "Wǒ yào qī gè bāozi.",
+   "vi": "Tôi muốn bảy cái bánh bao.",
+   "en": "I want seven buns.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "要",
+     "ids": [
+      "hsk1_0252"
+     ]
+    },
+    {
+     "hanzi": "七",
+     "ids": [
+      "hsk1_0160"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "order_7buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "order_9eggs",
+   "zh": "我要九个鸡蛋。",
+   "py": "Wǒ yào jiǔ gè jīdàn.",
+   "vi": "Tôi muốn chín quả trứng.",
+   "en": "I want nine eggs.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "要",
+     "ids": [
+      "hsk1_0252"
+     ]
+    },
+    {
+     "hanzi": "九",
+     "ids": [
+      "hsk1_0095"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "鸡蛋",
+     "ids": [
+      "hsk1_0091"
+     ]
+    }
+   ],
+   "clip": "order_9eggs",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "sell_2buns",
+   "zh": "卖两个包子。",
+   "py": "Mài liǎng gè bāozi.",
+   "vi": "Bán hai cái bánh bao.",
+   "en": "Sell two buns.",
+   "words": [
+    {
+     "hanzi": "卖",
+     "ids": [
+      "hsk1_0115"
+     ]
+    },
+    {
+     "hanzi": "两",
+     "ids": [
+      "hsk1_0111"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "sell_2buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "sell_6eggs",
+   "zh": "卖六个鸡蛋。",
+   "py": "Mài liù gè jīdàn.",
+   "vi": "Bán sáu quả trứng.",
+   "en": "Sell six eggs.",
+   "words": [
+    {
+     "hanzi": "卖",
+     "ids": [
+      "hsk1_0115"
+     ]
+    },
+    {
+     "hanzi": "六",
+     "ids": [
+      "hsk1_0113"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    },
+    {
+     "hanzi": "鸡蛋",
+     "ids": [
+      "hsk1_0091"
+     ]
+    }
+   ],
+   "clip": "sell_6eggs",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "six_of",
+   "zh": "六个",
+   "py": "liù gè",
+   "vi": "sáu cái",
+   "en": "six (of them)",
+   "words": [
+    {
+     "hanzi": "六",
+     "ids": [
+      "hsk1_0113"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    }
+   ],
+   "clip": "six_of",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "tea_8",
+   "zh": "茶八块。",
+   "py": "Chá bā kuài.",
+   "vi": "Trà tám đồng.",
+   "en": "The tea is eight yuan.",
+   "words": [
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    },
+    {
+     "hanzi": "八",
+     "ids": [
+      "hsk1_0003"
+     ]
+    },
+    {
+     "hanzi": "块",
+     "ids": [
+      "hsk1_0105"
+     ]
+    }
+   ],
+   "clip": "tea_8",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "too_cheap",
+   "zh": "太便宜了！",
+   "py": "Tài piányi le!",
+   "vi": "Rẻ quá!",
+   "en": "Too cheap!",
+   "words": [
+    {
+     "hanzi": "太",
+     "ids": [
+      "hsk1_0203"
+     ]
+    },
+    {
+     "hanzi": "便宜",
+     "ids": [
+      "hsk1_0157"
+     ]
+    }
+   ],
+   "clip": "too_cheap",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "too_dear",
+   "zh": "太贵了！",
+   "py": "Tài guì le!",
+   "vi": "Đắt quá!",
+   "en": "Too expensive!",
+   "words": [
+    {
+     "hanzi": "太",
+     "ids": [
+      "hsk1_0203"
+     ]
+    },
+    {
+     "hanzi": "贵",
+     "ids": [
+      "hsk1_0065"
+     ]
+    }
+   ],
+   "clip": "too_dear",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "too_tasty",
+   "zh": "太好吃了！",
+   "py": "Tài hǎochī le!",
+   "vi": "Ngon quá!",
+   "en": "So delicious!",
+   "words": [
+    {
+     "hanzi": "太",
+     "ids": [
+      "hsk1_0203"
+     ]
+    },
+    {
+     "hanzi": "好吃",
+     "ids": [
+      "hsk1_0073"
+     ]
+    }
+   ],
+   "clip": "too_tasty",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "two_of",
+   "zh": "两个",
+   "py": "liǎng gè",
+   "vi": "hai cái",
+   "en": "two (of them)",
+   "words": [
+    {
+     "hanzi": "两",
+     "ids": [
+      "hsk1_0111"
+     ]
+    },
+    {
+     "hanzi": "个",
+     "ids": [
+      "hsk1_0058"
+     ]
+    }
+   ],
+   "clip": "two_of",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/market_lines.json",
+   "id": "want_cheap",
+   "zh": "我要便宜的。",
+   "py": "Wǒ yào piányi de.",
+   "vi": "Tôi muốn thứ rẻ.",
+   "en": "I want the cheap one.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "要",
+     "ids": [
+      "hsk1_0252"
+     ]
+    },
+    {
+     "hanzi": "便宜",
+     "ids": [
+      "hsk1_0157"
+     ]
+    }
+   ],
+   "clip": "want_cheap",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_apple_not_buns",
+   "zh": "我喜欢吃苹果，不喜欢吃包子。",
+   "py": "Wǒ xǐhuan chī píngguǒ, bù xǐhuan chī bāozi.",
+   "vi": "Em thích ăn táo, không thích ăn bánh bao.",
+   "en": "I like apples, not buns.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "吃",
+     "ids": [
+      "hsk1_0021"
+     ]
+    },
+    {
+     "hanzi": "苹果",
+     "ids": [
+      "hsk1_0159"
+     ]
+    },
+    {
+     "hanzi": "不",
+     "ids": [
+      "hsk1_0013"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "pc_apple_not_buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_ask_drink",
+   "zh": "喜欢喝什么？",
+   "py": "Xǐhuan hē shénme?",
+   "vi": "Thích uống gì ạ?",
+   "en": "What do you like to drink?",
+   "words": [
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "什么",
+     "ids": [
+      "hsk1_0183"
+     ]
+    }
+   ],
+   "clip": "pc_ask_drink",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_ask_eat",
+   "zh": "喜欢吃什么？",
+   "py": "Xǐhuan chī shénme?",
+   "vi": "Thích ăn gì?",
+   "en": "What do you like to eat?",
+   "words": [
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "吃",
+     "ids": [
+      "hsk1_0021"
+     ]
+    },
+    {
+     "hanzi": "什么",
+     "ids": [
+      "hsk1_0183"
+     ]
+    }
+   ],
+   "clip": "pc_ask_eat",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_like_apple",
+   "zh": "我喜欢吃苹果。",
+   "py": "Wǒ xǐhuan chī píngguǒ.",
+   "vi": "Em thích ăn táo.",
+   "en": "I like apples.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "吃",
+     "ids": [
+      "hsk1_0021"
+     ]
+    },
+    {
+     "hanzi": "苹果",
+     "ids": [
+      "hsk1_0159"
+     ]
+    }
+   ],
+   "clip": "pc_like_apple",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_like_milk",
+   "zh": "我喜欢喝牛奶。",
+   "py": "Wǒ xǐhuan hē niúnǎi.",
+   "vi": "Tôi thích uống sữa.",
+   "en": "I like milk.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "牛奶",
+     "ids": [
+      "hsk1_0151"
+     ]
+    }
+   ],
+   "clip": "pc_like_milk",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_like_tea",
+   "zh": "我喜欢喝茶。",
+   "py": "Wǒ xǐhuan hē chá.",
+   "vi": "Tôi thích uống trà.",
+   "en": "I like tea.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    }
+   ],
+   "clip": "pc_like_tea",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_like_water",
+   "zh": "我喜欢喝水。",
+   "py": "Wǒ xǐhuan hē shuǐ.",
+   "vi": "Tôi thích uống nước.",
+   "en": "I like water.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "水",
+     "ids": [
+      "hsk1_0193"
+     ]
+    }
+   ],
+   "clip": "pc_like_water",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_milk_not_tea",
+   "zh": "我不喜欢喝茶，我喜欢喝牛奶。",
+   "py": "Wǒ bù xǐhuan hē chá, wǒ xǐhuan hē niúnǎi.",
+   "vi": "Em không thích uống trà, em thích uống sữa.",
+   "en": "I do not like tea. I like milk.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "不",
+     "ids": [
+      "hsk1_0013"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    },
+    {
+     "hanzi": "牛奶",
+     "ids": [
+      "hsk1_0151"
+     ]
+    }
+   ],
+   "clip": "pc_milk_not_tea",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_not_milk",
+   "zh": "这不是牛奶，这是牛。",
+   "py": "Zhè bú shì niúnǎi, zhè shì niú.",
+   "vi": "Đây không phải sữa, đây là con bò.",
+   "en": "This is not milk, it is a cow.",
+   "words": [
+    {
+     "hanzi": "这",
+     "ids": [
+      "hsk1_0279"
+     ]
+    },
+    {
+     "hanzi": "不",
+     "ids": [
+      "hsk1_0013"
+     ]
+    },
+    {
+     "hanzi": "是",
+     "ids": [
+      "hsk1_0186"
+     ]
+    },
+    {
+     "hanzi": "牛奶",
+     "ids": [
+      "hsk1_0151"
+     ]
+    }
+   ],
+   "clip": "pc_not_milk",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_order",
+   "zh": "我想喝牛奶、吃苹果，不要茶。",
+   "py": "Wǒ xiǎng hē niúnǎi, chī píngguǒ, bú yào chá.",
+   "vi": "Em muốn uống sữa, ăn táo, không lấy trà.",
+   "en": "I would like milk and an apple, no tea.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "想",
+     "ids": [
+      "hsk1_0229"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "牛奶",
+     "ids": [
+      "hsk1_0151"
+     ]
+    },
+    {
+     "hanzi": "吃",
+     "ids": [
+      "hsk1_0021"
+     ]
+    },
+    {
+     "hanzi": "苹果",
+     "ids": [
+      "hsk1_0159"
+     ]
+    },
+    {
+     "hanzi": "不要",
+     "ids": [
+      "hsk1_0015"
+     ]
+    },
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    }
+   ],
+   "clip": "pc_order",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_please_milk",
+   "zh": "请喝牛奶。",
+   "py": "Qǐng hē niúnǎi.",
+   "vi": "Mời uống sữa.",
+   "en": "Please have some milk.",
+   "words": [
+    {
+     "hanzi": "请",
+     "ids": [
+      "hsk1_0165"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "牛奶",
+     "ids": [
+      "hsk1_0151"
+     ]
+    }
+   ],
+   "clip": "pc_please_milk",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_re_apple",
+   "zh": "苹果，我喜欢吃苹果。",
+   "py": "Píngguǒ, wǒ xǐhuan chī píngguǒ.",
+   "vi": "Táo, em thích ăn táo.",
+   "en": "Apples. I like apples.",
+   "words": [
+    {
+     "hanzi": "苹果",
+     "ids": [
+      "hsk1_0159"
+     ]
+    },
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "吃",
+     "ids": [
+      "hsk1_0021"
+     ]
+    }
+   ],
+   "clip": "pc_re_apple",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_re_milk",
+   "zh": "牛奶，我喜欢喝牛奶。",
+   "py": "Niúnǎi, wǒ xǐhuan hē niúnǎi.",
+   "vi": "Sữa, em thích uống sữa.",
+   "en": "Milk. I like milk.",
+   "words": [
+    {
+     "hanzi": "牛奶",
+     "ids": [
+      "hsk1_0151"
+     ]
+    },
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    }
+   ],
+   "clip": "pc_re_milk",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_re_tea",
+   "zh": "茶，我喜欢喝茶。",
+   "py": "Chá, wǒ xǐhuan hē chá.",
+   "vi": "Trà, tôi thích uống trà.",
+   "en": "Tea. I like tea.",
+   "words": [
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    },
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    }
+   ],
+   "clip": "pc_re_tea",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_tea_not_milk",
+   "zh": "我喜欢喝茶，不喜欢喝牛奶。",
+   "py": "Wǒ xǐhuan hē chá, bù xǐhuan hē niúnǎi.",
+   "vi": "Tôi thích uống trà, không thích uống sữa.",
+   "en": "I like tea, not milk.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    },
+    {
+     "hanzi": "不",
+     "ids": [
+      "hsk1_0013"
+     ]
+    },
+    {
+     "hanzi": "牛奶",
+     "ids": [
+      "hsk1_0151"
+     ]
+    }
+   ],
+   "clip": "pc_tea_not_milk",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_this_milk",
+   "zh": "这是牛奶！",
+   "py": "Zhè shì niúnǎi!",
+   "vi": "Đây là sữa bò!",
+   "en": "This is milk!",
+   "words": [
+    {
+     "hanzi": "这",
+     "ids": [
+      "hsk1_0279"
+     ]
+    },
+    {
+     "hanzi": "是",
+     "ids": [
+      "hsk1_0186"
+     ]
+    },
+    {
+     "hanzi": "牛奶",
+     "ids": [
+      "hsk1_0151"
+     ]
+    }
+   ],
+   "clip": "pc_this_milk",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_want_fruit",
+   "zh": "我想吃水果。",
+   "py": "Wǒ xiǎng chī shuǐguǒ.",
+   "vi": "Tôi muốn ăn trái cây.",
+   "en": "I would like some fruit.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "想",
+     "ids": [
+      "hsk1_0229"
+     ]
+    },
+    {
+     "hanzi": "吃",
+     "ids": [
+      "hsk1_0021"
+     ]
+    },
+    {
+     "hanzi": "水果",
+     "ids": [
+      "hsk1_0194"
+     ]
+    }
+   ],
+   "clip": "pc_want_fruit",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/picnic_lines.json",
+   "id": "pc_you_like",
+   "zh": "你喜欢喝什么？",
+   "py": "Nǐ xǐhuan hē shénme?",
+   "vi": "Bạn thích uống gì?",
+   "en": "What do you like to drink?",
+   "words": [
+    {
+     "hanzi": "你",
+     "ids": [
+      "hsk1_0146"
+     ]
+    },
+    {
+     "hanzi": "喜欢",
+     "ids": [
+      "hsk1_0241"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "什么",
+     "ids": [
+      "hsk1_0183"
+     ]
+    }
+   ],
+   "clip": "pc_you_like",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/square_lines.json",
+   "id": "please_tea",
+   "zh": "请喝茶。",
+   "py": "Qǐng hē chá.",
+   "vi": "Mời uống trà.",
+   "en": "Please drink some tea.",
+   "words": [
+    {
+     "hanzi": "请",
+     "ids": [
+      "hsk1_0165"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    }
+   ],
+   "clip": "please_tea",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/square_lines.json",
+   "id": "please_water",
+   "zh": "请喝水。",
+   "py": "Qǐng hē shuǐ.",
+   "vi": "Mời uống nước.",
+   "en": "Please drink some water.",
+   "words": [
+    {
+     "hanzi": "请",
+     "ids": [
+      "hsk1_0165"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "水",
+     "ids": [
+      "hsk1_0193"
+     ]
+    }
+   ],
+   "clip": "please_water",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/square_lines.json",
+   "id": "thanks",
+   "zh": "谢谢！",
+   "py": "Xièxie!",
+   "vi": "Cảm ơn!",
+   "en": "Thank you!",
+   "words": [
+    {
+     "hanzi": "谢谢",
+     "ids": [
+      "hsk1_0240"
+     ]
+    }
+   ],
+   "clip": "thanks",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/square_lines.json",
+   "id": "this_buns",
+   "zh": "这是包子。",
+   "py": "Zhè shì bāozi.",
+   "vi": "Đây là bánh bao.",
+   "en": "These are steamed buns.",
+   "words": [
+    {
+     "hanzi": "这",
+     "ids": [
+      "hsk1_0279"
+     ]
+    },
+    {
+     "hanzi": "是",
+     "ids": [
+      "hsk1_0186"
+     ]
+    },
+    {
+     "hanzi": "包子",
+     "ids": [
+      "hsk1_0008"
+     ]
+    }
+   ],
+   "clip": "this_buns",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/square_lines.json",
+   "id": "this_tea",
+   "zh": "这是茶。",
+   "py": "Zhè shì chá.",
+   "vi": "Đây là trà.",
+   "en": "This is tea.",
+   "words": [
+    {
+     "hanzi": "这",
+     "ids": [
+      "hsk1_0279"
+     ]
+    },
+    {
+     "hanzi": "是",
+     "ids": [
+      "hsk1_0186"
+     ]
+    },
+    {
+     "hanzi": "茶",
+     "ids": [
+      "hsk1_0017"
+     ]
+    }
+   ],
+   "clip": "this_tea",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/square_lines.json",
+   "id": "this_water",
+   "zh": "这是水。",
+   "py": "Zhè shì shuǐ.",
+   "vi": "Đây là nước.",
+   "en": "This is water.",
+   "words": [
+    {
+     "hanzi": "这",
+     "ids": [
+      "hsk1_0279"
+     ]
+    },
+    {
+     "hanzi": "是",
+     "ids": [
+      "hsk1_0186"
+     ]
+    },
+    {
+     "hanzi": "水",
+     "ids": [
+      "hsk1_0193"
+     ]
+    }
+   ],
+   "clip": "this_water",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/square_lines.json",
+   "id": "want_water",
+   "zh": "我想喝水。",
+   "py": "Wǒ xiǎng hē shuǐ.",
+   "vi": "Tôi muốn uống nước.",
+   "en": "I would like to drink water.",
+   "words": [
+    {
+     "hanzi": "我",
+     "ids": [
+      "hsk1_0221"
+     ]
+    },
+    {
+     "hanzi": "想",
+     "ids": [
+      "hsk1_0229"
+     ]
+    },
+    {
+     "hanzi": "喝",
+     "ids": [
+      "hsk1_0078"
+     ]
+    },
+    {
+     "hanzi": "水",
+     "ids": [
+      "hsk1_0193"
+     ]
+    }
+   ],
+   "clip": "want_water",
+   "recorded": true,
+   "shipped": true
+  },
+  {
+   "file": "data/stages/square_lines.json",
+   "id": "wrong",
+   "zh": "不对。",
+   "py": "Bú duì.",
+   "vi": "Không đúng.",
+   "en": "That is not right.",
+   "words": [
+    {
+     "hanzi": "不",
+     "ids": [
+      "hsk1_0013"
+     ]
+    },
+    {
+     "hanzi": "对",
+     "ids": [
+      "hsk1_0043"
+     ]
+    }
+   ],
+   "clip": "wrong",
+   "recorded": true,
+   "shipped": true
+  }
+ ]
+}

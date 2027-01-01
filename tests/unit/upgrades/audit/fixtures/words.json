@@ -1,0 +1,70 @@
+[
+ {
+  "id": "hsk1_9001",
+  "hanzi": "水",
+  "pinyin": "shuǐ",
+  "meaning": {
+   "vi": "nước",
+   "en": "water"
+  },
+  "example": {
+   "hanzi": "喝水。",
+   "pinyin": "",
+   "meaning": {
+    "vi": "nước",
+    "en": "water"
+   }
+  }
+ },
+ {
+  "id": "hsk1_9002",
+  "hanzi": "好",
+  "pinyin": "hǎo",
+  "meaning": {
+   "vi": "tốt",
+   "en": "good"
+  },
+  "example": {
+   "hanzi": "很好。",
+   "pinyin": "",
+   "meaning": {
+    "vi": "tốt",
+    "en": "good"
+   }
+  }
+ },
+ {
+  "id": "hsk5_9003",
+  "hanzi": "好",
+  "pinyin": "hào",
+  "meaning": {
+   "vi": "ham",
+   "en": "fond of"
+  },
+  "example": {
+   "hanzi": "好学。",
+   "pinyin": "",
+   "meaning": {
+    "vi": "ham",
+    "en": "fond of"
+   }
+  }
+ },
+ {
+  "id": "hsk1_9004",
+  "hanzi": "学",
+  "pinyin": "xué",
+  "meaning": {
+   "vi": "học",
+   "en": "study"
+  },
+  "example": {
+   "hanzi": "好学。",
+   "pinyin": "",
+   "meaning": {
+    "vi": "học",
+    "en": "study"
+   }
+  }
+ }
+]

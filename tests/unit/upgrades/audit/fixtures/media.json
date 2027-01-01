@@ -1,0 +1,19 @@
+{
+ "clips": [
+  "a_ok",
+  "a_ok_slow",
+  "c_reading",
+  "c_reading_slow",
+  "d_empty",
+  "d_empty_slow"
+ ],
+ "strokes": [
+  "水",
+  "好",
+  "学"
+ ],
+ "voiceList": {
+  "words": [],
+  "examples": []
+ }
+}

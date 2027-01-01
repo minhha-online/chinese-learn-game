@@ -1,0 +1,43 @@
+[
+ {
+  "id": "q_twins",
+  "prompt": {
+   "vi": "Chọn.",
+   "en": "Pick."
+  },
+  "options": [
+   "水",
+   "水",
+   "好"
+  ],
+  "answer": "水"
+ },
+ {
+  "id": "q_leak",
+  "prompt": {
+   "vi": "Viết chữ 水.",
+   "en": "Write 水."
+  },
+  "options": [
+   "水",
+   "好"
+  ],
+  "answer": "水"
+ },
+ {
+  "id": "q_two",
+  "prompt": {
+   "vi": "Bạn muốn uống gì đó.",
+   "en": "You would like a drink."
+  },
+  "options": [
+   "想",
+   "要",
+   "有"
+  ],
+  "answer": "想",
+  "alsoNatural": [
+   "要"
+  ]
+ }
+]

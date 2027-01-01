@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U03 preview: grammar puzzles</title>
+<style>
+  body { margin: 0; padding: 10px; background: #6b2d3a; color: #ffe9c4; font: 16px/1.4 "Game Sans", sans-serif; }
+  form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; } select, form button { font: inherit; min-height: 44px; }
+  #stage { display: grid; justify-items: center; } #result { margin-top: 12px; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<form id="controls">
+  <select name="lang" aria-label="Language"><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+  <select name="puzzle" aria-label="Puzzle"><option value="shi">是</option><option value="you">有 / 没有</option><option value="zai">在</option></select>
+  <button>Start</button>
+</form>
+<div id="stage"></div>
+<div id="result" role="status"></div>
+<script type="module" src="./preview.ts"></script>
+</body>
+</html>
