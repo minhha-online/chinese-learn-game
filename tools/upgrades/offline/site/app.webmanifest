@@ -1,0 +1,16 @@
+{
+  "id": "/chinese-learn-game/",
+  "name": "Chữ bị đánh cắp · Stolen words",
+  "short_name": "Chữ Hán",
+  "start_url": "/chinese-learn-game/",
+  "scope": "/chinese-learn-game/",
+  "display": "standalone",
+  "background_color": "#1c1430",
+  "theme_color": "#6b2d3a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

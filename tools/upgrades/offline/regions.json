@@ -1,0 +1,9 @@
+{
+  "note": "What each pack holds, by the start of the built file's name. shell: what the game asks for before the first tap. village: the tutorial's recordings.",
+  "shell": {
+    "files": ["index.html", "LICENCES.txt"],
+    "chunks": ["index", "preload-helper", "main", "1", "2", "3", "4"],
+    "fonts": true
+  },
+  "village": { "clips": ["want_water", "this_buns", "this_tea", "please_tea", "please_water", "thanks"] }
+}

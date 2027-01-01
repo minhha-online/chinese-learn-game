@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chơi khi không có mạng · Play offline</title>
+<link rel="manifest" href="./app.webmanifest">
+<link rel="icon" href="./icons/icon-192.png">
+<meta name="theme-color" content="#6b2d3a">
+<style>
+  body { margin: 0; padding: 12px; background: #1c1430; color: #fff1cf; font: 16px/1.45 sans-serif; overflow-wrap: anywhere; }
+  section { border: 2px solid #c9862a; border-radius: 12px; padding: 10px 12px; margin: 10px 0; }
+  h1 { font-size: 21px; margin: 0 0 6px; } h2 { font-size: 17px; margin: 0 0 4px; } p { margin: 4px 0; }
+  button, select, a.play { font: inherit; font-weight: 700; min-height: 44px; padding: 6px 16px; border-radius: 9px; border: 2px solid #c9862a; background: #fff1cf; color: #2a0c18; cursor: pointer; display: inline-block; margin: 4px 4px 0 0; box-sizing: border-box; text-decoration: none; }
+  progress { width: 100%; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<select id="lang" aria-label="Language"><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+<h1 id="title"></h1>
+<p id="how"></p>
+<div id="packs"></div>
+<p id="note" role="status"></p>
+<p><a class="play" id="play" href="./"></a> <button id="installApp" hidden></button> <button id="refresh" hidden></button> <button id="unregister"></button></p>
+<script type="module" src="./offline.js"></script>
+</body>
+</html>
