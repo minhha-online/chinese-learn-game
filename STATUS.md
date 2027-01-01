@@ -248,7 +248,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Owner | Status | What is left |
 |---|---|---|---|
-| [Cloudflare Pages previews](docs/previews.md) | Codex, 2026-12-31 | blocked | [Quick checks passed](https://github.com/minhha-online/chinese-learn-game/actions/runs/53058399260) and the game archive is available. Publishing needs the two Cloudflare secrets. [Full tests](https://github.com/minhha-online/chinese-learn-game/actions/runs/53058399283) run separately before the official release. |
+| [Cloudflare Pages previews](docs/previews.md) | Codex, 2027-01-01 | blocked | [Main preview](https://preview-main.chinese-learn-game-1515884796.pages.dev/) is live. Chromium opened the title screen and started the game. Automatic uploads still need the two Actions secrets. |
 | [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`2d796ed`). Not checked: by a person, on a real phone, Vietnamese wording |
@@ -324,7 +324,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 ## Waiting for the person
 
-- Add the account ID and Pages token in GitHub Actions secrets for [Cloudflare previews](docs/previews.md), then run **Preview game** on main.
+- Add the account ID and Pages token in GitHub Actions secrets for [automatic preview uploads](docs/previews.md), then run **Preview game** on main.
 - The person plays when every stage is done (their word, 2026-12-30). Until then, don't wait for them to play or approve: go on with the next stage.
 - Play Stages 1 to 20, and say which are approved.
 - Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 20.
@@ -336,8 +336,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-01, Codex published the [Cloudflare preview](https://preview-main.chinese-learn-game-1515884796.pages.dev/) for `a3c99e1` after 348 unit and 8 browser checks. Guest saves only. The official game still waits for **Test game**.
 - 2027-01-01, Claude: Stage 104 is built and tested on branch `claude/project-thread-l27gaz`; it waits for Stage 103.
-- 2026-12-31, Codex added **Preview game**. The first build passed all 348 unit and 8 quick browser checks. Cloudflare upload is waiting for credentials.
 - 2027-01-01, Claude, migration: Stage 31 has its own folder (4.1); shared meadow steps are in `src/play/meadow/steps.ts`.
 - 2026-12-31, Claude (accounts thread): accounts (off until set up), per-word learning records and “Today’s practice” are on `main`; **Test game** passed with a 90-minute limit per machine.
 - 2026-12-31, Claude (session bpssdj): the hosted database for accounts is ready and tested on staging; accounts stay off until the person sets up mail. The Vietnamese of Stages 54 to 63 is reviewed.
