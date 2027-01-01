@@ -9,6 +9,7 @@ import { el, own } from '../book/ui';
 import { toggleLang } from '../play/panel';
 import { SKILLS, T, V, save, store, today } from '../play/play';
 import { CATALOGUE, CHECK, isActivity, missionOf, type ActivityId, type Mission, type MissionId, type Player } from './catalogue';
+import { FRIENDS, companionHidden, hideCompanion } from '../upgrades/integration/x03/memory';
 import { runActivity, type End } from '../upgrades/integration/x02/activity';
 import { missedOfPair } from '../upgrades/integration/x02/rules';
 import { keepRoute, keptRoute, mark } from './kept';
@@ -201,6 +202,8 @@ function draw(): void {
   const ways = el('div', '', { className: 'btns' });
   if (save.at.boss_done === '1') ways.append(button(V('Đi tiếp câu chuyện', 'Continue the story'), () => leave(story), { id: 'pathStory', hot: true }));
   ways.append(button(V('Dạo quanh làng', 'Wander the village'), () => dialog.close()));
+  // The way back for a companion that was put away (x03).
+  if (FRIENDS && companionHidden(save)) ways.append(button(V('Hiện bạn đồng hành', 'Show the companion'), () => { hideCompanion(save, false); store(); draw(); }, { id: 'pathFriend' }));
 
   dialog.lang = save.lang;
   const first = suggestion(input());

@@ -20,6 +20,7 @@ import { storyNow } from '../play/meadow/life';
 import { V, addSteps, g, hasStep, me, onTrial, paint, plug, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
 import { burst, cast, doors, finger, mouthAt, putBoard, putProp, runaway, showPlace, things, token, props, village } from '../world/scene';
 import { villageProps } from '../upgrades/integration/x03/village';
+import { friends } from '../upgrades/integration/x03/friends';
 import { hanziGeo } from '../world/models';
 import { leftOut } from '../world/picnic';
 
@@ -245,6 +246,7 @@ let left = 7;
 function drawSquare(t: number): void {
   dressMouth(left, save.at.boss_done === '1', t);
   remembered.draw(save.at, g.scene === 'play' && q.id === 'free');
+  friends(g.scene === 'play' && q.id === 'free');
   things.signWater.visible = !(q.pad && q.pad.mode !== 'trace' && !q.done); // never show the answer to a word written from memory
   const wat = things.well.userData.water; wat.visible = now.wet > 0; wat.position.y = .06 + ease(now.wet) * .8 + Math.sin(t * 2.4) * .015;
   const play = g.scene === 'play';

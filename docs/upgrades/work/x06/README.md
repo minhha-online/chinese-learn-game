@@ -7,7 +7,8 @@ Claude, 2027-01-01. [Brief](../../release.md#x06). This covers only the upgrades
 | Feature | In the game | Proven by | Switch | Still missing |
 |---|---|---|---|---|
 | Chosen word noted (X01) | Yes, book exercises and caught runaway words | [x01 tests](../../../../tests/integration/upgrade_x01.spec.ts) | `CAPTURE` | Gate rounds that are not a choice among words |
-| Flowers and awning (X03) | Yes | [x03 tests](../../../../tests/integration/upgrade_x03.spec.ts) | `RESTORE` | Companion and greetings: they need a save field |
+| Flowers and awning (X03) | Yes | [x03 tests](../../../../tests/integration/upgrade_x03.spec.ts) | `RESTORE` | — |
+| Companion and villager greeting (X03) | Yes, greeting lines are drafts | the same file | `FRIENDS` | A reading of the lines; a real phone |
 | Weekly report and mix-ups (X04b) | Yes, in the journal | [x04 tests](../../../../tests/integration/upgrade_x04.spec.ts) | `KEEP_RECENT` | A real phone; minutes played |
 | Story line on the suggestion (X04a) | Yes | the same file | `STORY_NOTES` | A person's reading of the wording |
 | Explanations (X04c, U12) | No | [U12 tests](../../../../tests/integration/upgrade_guide.spec.ts) | — | A reader of Chinese and Vietnamese |
