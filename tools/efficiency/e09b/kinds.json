@@ -1,0 +1,42 @@
+{
+ "T1": {
+  "skill": "read",
+  "others": 2
+ },
+ "T2": {
+  "skill": "listen",
+  "others": 0
+ },
+ "T3": {
+  "skill": "read",
+  "others": 0
+ },
+ "T4": {
+  "skill": "read",
+  "others": 3
+ },
+ "T5": {
+  "skill": "read",
+  "others": 2
+ },
+ "T8": {
+  "skill": "write",
+  "others": 2
+ },
+ "T9": {
+  "skill": "listen",
+  "others": 1
+ },
+ "T10": {
+  "skill": "listen",
+  "others": 2
+ },
+ "T12": {
+  "skill": "write",
+  "others": 0
+ },
+ "T13": {
+  "skill": "write",
+  "others": 0
+ }
+}
