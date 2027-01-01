@@ -94,7 +94,7 @@ The bell is a recording of school roll call. One child's reply has been cut off.
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-73`. Run `node tools/handover/handover.mjs claim 73 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage73.ts`, focused test `tests/integration/land4stage73.spec.ts`. Put `design/stage-73-plan.md` in the first three lines of the module. Use `rv_s73_` for local dialogue and `rv_s73a_`, `rv_s73b_`, `rv_s73c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s72c_end` → `rv_s73a_intro`. Verify the live exit of Stage 72. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 72 (`rv_s72c_end -> rv_s73a_intro`).
 - **Exit** · `rv_s73c_end` → rv_s74a_intro. Let the Stage 74 owner wire the next link. Keep Rest available.
 - **Specific test** · Check zháo separately from zhe. Allow instant replay and a visual cue for the bell.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

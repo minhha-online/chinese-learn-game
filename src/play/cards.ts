@@ -1495,6 +1495,27 @@ export const PICTURES: Record<string, Picture> = {
   爱情: W('<path d="M36 70Q4 46 10 26Q18 10 30 18L36 26L42 18Q56 10 62 28Q66 46 36 70ZM66 90Q42 72 48 58Q54 48 62 54L66 60L70 54Q80 48 86 60Q90 74 66 90Z"/>', '爱 yêu + 情 tình cảm: TÌNH YÊU.', '爱 to love + 情 feelings: LOVE.'),
   浪漫: W('<path d="M70 10A18 18 0 1 0 90 32A14 14 0 0 1 70 10ZM6 70Q18 60 30 70T54 70T78 70T96 70M6 86Q18 76 30 86T54 86T78 86T96 86M26 54V30M26 14A8 8 0 1 0 27 14"/>', '浪 sóng + 漫 tràn khắp: LÃNG MẠN.', '浪 waves + 漫 all over: ROMANTIC.'),
   约会: W('<path d="M10 20H56V84H10ZM10 38H56M22 10V28M44 10V28M33 74Q14 60 20 50Q28 44 33 54Q38 44 46 50Q52 60 33 74M78 34A9 9 0 1 0 79 34M66 88Q66 60 78 60Q90 60 90 88"/>', '约 hẹn + 会 gặp: HẸN HÒ.', '约 to arrange + 会 to meet: a DATE.'),
+  // Stage 73, A bell in a dream (HSK 4).
+  院子: W('<path d="M10 92V44H90V92M10 56H90M24 44V92M38 44V92M62 44V92M76 44V92M50 34V14M40 22Q50 6 60 22"/>', '院 sân có tường + 子: cái SÂN.', '院 a walled yard + 子: a COURTYARD.'),
+  收拾: W('<path d="M20 90L52 34M14 68L44 86M40 12L60 24M66 56H94V90H66ZM62 56H98"/>', '收 gom lại + 拾 nhặt lên: DỌN DẸP.', '收 to gather in + 拾 to pick up: to TIDY UP.'),
+  整理: W('<path d="M10 30H38V88H10ZM42 20H70V88H42ZM74 40H94V88H74ZM24 42V52M56 32V44M84 52V62"/>', '整 ngay ngắn + 理 sắp xếp: SẮP XẾP cho gọn.', '整 neat + 理 to arrange: to SORT OUT.'),
+  毛巾: W('<path d="M8 20H92M28 20V84H72V20M28 66H72M28 74H72"/>', '毛 lông mềm + 巾 tấm vải: cái KHĂN.', '毛 soft fur + 巾 a cloth: a TOWEL.'),
+  纸巾: W('<path d="M12 56H88V90H12ZM34 56Q30 24 48 34Q62 8 66 36Q78 34 66 56"/>', '纸 giấy + 巾 khăn: KHĂN GIẤY.', '纸 paper + 巾 cloth: a TISSUE.'),
+  牙膏: W('<path d="M14 62L58 28L74 46L30 80ZM58 28L70 18L84 34L74 46M22 70L38 88M80 14Q92 8 90 22"/>', '牙 răng + 膏 chất sệt: KEM ĐÁNH RĂNG.', '牙 tooth + 膏 paste: TOOTHPASTE.'),
+  厕所: W('<path d="M22 92V8H78V92ZM34 30L40 52L46 36L52 52L58 30M68 30Q58 40 68 52M68 64H70"/>', '厕 chỗ đi vệ sinh + 所 nơi: NHÀ VỆ SINH.', '厕 a privy + 所 a place: a TOILET.'),
+  卫生: W('<path d="M50 8L84 22Q84 70 50 92Q16 70 16 22ZM34 50L46 62L68 36"/>', '卫 giữ gìn + 生 sự sống: VỆ SINH.', '卫 to guard + 生 life: HYGIENE.'),
+  日常: W('<path d="M12 18H88V88H12ZM12 36H88M30 8V26M70 8V26M24 52H36M44 52H56M64 52H76M24 70H36M44 70H56M64 70H76"/>', '日 ngày + 常 thường: HẰNG NGÀY.', '日 day + 常 constant: DAILY.'),
+  平常: W('<path d="M10 50H90M20 66H80M30 82H70M50 14A14 14 0 1 0 51 14"/>', '平 bằng phẳng + 常 thường: BÌNH THƯỜNG, ngày thường.', '平 level + 常 usual: ORDINARY, usually.'),
+  散步: W('<path d="M36 16A9 9 0 1 0 37 16M36 34L34 62L20 90M34 62L50 90M36 40L58 54M72 80Q78 74 82 80M84 92Q90 86 94 92"/>', '散 thong thả + 步 bước: ĐI DẠO.', '散 loose and easy + 步 a step: to TAKE A WALK.'),
+  外出: W('<path d="M14 92V14H52V92ZM42 54H44M50 54H92M76 36L94 54L76 72"/>', '外 bên ngoài + 出 đi ra: RA NGOÀI.', '外 outside + 出 to go out: to BE OUT.'),
+  晚安: W('<path d="M60 8A24 24 0 1 0 86 44A19 19 0 0 1 60 8ZM10 76H90V92H10ZM16 62H40V76H16ZM14 30H30L14 48H30"/>', '晚 buổi tối + 安 yên: CHÚC NGỦ NGON.', '晚 evening + 安 peace: GOOD NIGHT.'),
+  早晨: W('<path d="M8 70H92M26 70A24 24 0 0 1 74 70M50 36V18M24 46L14 34M76 46L86 34M20 84H80"/>', '早 sớm + 晨 rạng đông: BUỔI SÁNG SỚM.', '早 early + 晨 dawn: EARLY MORNING.'),
+  醒: P('<path d="M14 56Q50 22 86 56Q50 88 14 56ZM50 46A10 10 0 1 0 51 46M50 8V24M22 14L30 28M78 14L70 28"/>', '酉 vò rượu + 星 sao: hết say, TỈNH dậy.', '酉 a wine jar + 星 a star: clear-headed, to WAKE.'),
+  '着:hsk4_0920': P('<path d="M16 44Q32 60 50 44M24 52L18 60M42 52L48 60M62 14H80L62 36H80M80 56H92L80 72H92"/>', '着 đọc zháo: mắt khép được rồi, ngủ ĐƯỢC. (zhe là đang.)', '着 read zháo: the eyes have managed to close, sleep REACHED. (zhe means -ing.)'),
+  做梦: W('<path d="M28 66Q6 62 14 48Q8 32 30 32Q34 14 52 22Q74 14 76 34Q96 36 88 52Q94 70 70 66ZM26 78H28M18 90H20M40 52L50 40L60 52V62H40Z"/>', '做 làm + 梦 giấc mơ: NẰM MƠ.', '做 to do + 梦 a dream: to DREAM.'),
+  梦: P('<path d="M30 8V50M14 22H46M30 24L14 44M30 24L46 44M70 8V50M54 22H86M70 24L54 44M70 24L86 44M54 58Q44 76 26 82M50 66H74Q64 90 30 96M46 74L58 82"/>', '林 rừng + 夕 đêm: lạc trong rừng lúc đêm, GIẤC MƠ.', '林 a wood + 夕 night: lost in a wood at night, a DREAM.'),
+  困: P('<path d="M12 10H88V92H12ZM26 40H74M50 22V82M50 42L28 70M50 42L72 70"/>', '木 cái cây trong 囗 cái khung: bí, BUỒN NGỦ.', '木 a tree inside 囗 a frame: stuck, SLEEPY.'),
+  躺: P('<path d="M8 78H92M12 78V54M20 58A8 8 0 1 0 21 58M32 66H88M62 66L76 46L90 66"/>', '身 thân + 尚: thân mình duỗi ra, NẰM.', '身 the body + 尚: stretched out, to LIE DOWN.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1524,6 +1545,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 70: 異 of 戴, 冒 of 帽, the lower part of 套, 末 of 袜, 圭 of 鞋 and 挂, 兑 of 脱, what is under the roof of 厚, 竟 of 镜, 古 of 姑, 良 of 娘, 察 of 擦 */ 戴: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 帽: [3, 4, 5, 6, 7, 8, 9, 10, 11], 套: [3, 4, 5, 6, 7, 8, 9], 袜: [5, 6, 7, 8, 9], 脱: [4, 5, 6, 7, 8, 9, 10], 厚: [2, 3, 4, 5, 6, 7, 8], 镜: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 姑: [3, 4, 5, 6, 7], 娘: [3, 4, 5, 6, 7, 8, 9], 挂: [3, 4, 5, 6, 7, 8], 擦: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
   /* Stage 71: a family of postmarks. */
   /* Stage 72: 取 of 聚, the walk 辶 of 邀, 咅 of 陪, 召 of 招, 占 of 点, 工 of 红, 不 of 杯, 兄 of 祝, 贝 of 贺, the heart of 感, 良 of 浪 */ 聚: [0, 1, 2, 3, 4, 5, 6, 7], 邀: [13, 14, 15], 陪: [2, 3, 4, 5, 6, 7, 8, 9], 招: [3, 4, 5, 6, 7], 杯: [4, 5, 6, 7], 祝: [4, 5, 6, 7, 8], 贺: [5, 6, 7, 8], 浪: [3, 4, 5, 6, 7, 8, 9],
+  /* Stage 73: 正 of 整, 月 of 膏, 则 of 厕, 攵 of 散, 辰 of 晨, 星 of 醒, 夕 of 梦, the tree of 困, 尚 of 躺 */ 整: [11, 12, 13, 14, 15], 膏: [10, 11, 12, 13], 厕: [2, 3, 4, 5, 6, 7], 散: [8, 9, 10, 11], 晨: [4, 5, 6, 7, 8, 9, 10], 醒: [7, 8, 9, 10, 11, 12, 13, 14, 15], 梦: [8, 9, 10], 困: [2, 3, 4, 5], 躺: [7, 8, 9, 10, 11, 12, 13, 14],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],

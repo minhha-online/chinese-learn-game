@@ -679,7 +679,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Cả hai đều tới sớm một ngày, nhờ một chữ in sai! Bà nâng cái ly không, chạm nhẹ vào ly của ông: “谢谢你一直陪着我。”', 'Both of them came a day early, thanks to one misprint! She raises her empty glass and touches his: “谢谢你一直陪着我。”'),
   }))),
   rv_s72c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(TOAST_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s73a_intro', watch: () => ROOM, card: () => wonCard(TOAST_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s72a_intro') }],
     enter: () => { show('gbbox', -2.6, -3.8, .95); he(-.1, -2.7, { r: .2, mood: 'cheer' }); she(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...TOAST_C); sfx.win(); later(.6, () => say(lineOf('rv_s72_quiet'))); },
     say: V('Từ nay lễ kỷ niệm là mùng 7! Ông bà chỉ về khoảng sân cuối làng: thùng thư ở đó từng ngân vang mỗi tối, giờ thì im lặng. Hôm khác mình tới nghe thử nhé!', 'From now on, the anniversary is on the 7th! The couple point to a courtyard at the end of the village. The postbox there used to ring every evening, and now it is silent. Another day we’ll go and listen!'),

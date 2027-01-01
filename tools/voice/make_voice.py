@@ -102,7 +102,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0807": "ㄒ要2ㄏ我3ㄗㄭ5", "hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        alone = {"hsk4_0920": "ㄓㄠ2", "hsk4_0807": "ㄒ要2ㄏ我3ㄗㄭ5", "hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
         if key in alone:
             return alone[key]
         if key == "hsk3_0471":  # 只 as zhǐ, only
@@ -149,6 +149,10 @@ class Speaker:
             return self.read(text).replace("ㄈㄨ4ㄑ阴5", "ㄈㄨ4ㄑ阴1").replace("ㄇㄨ3ㄑ阴5", "ㄇㄨ3ㄑ阴1").replace("ㄈㄨ4ㄗㄭ5", "ㄈㄨ4ㄗㄭ3").replace("ㄇㄨ3ㄗㄭ5", "ㄇㄨ2ㄗㄭ3").replace("ㄒ用1ㄉㄧ5", "ㄒ用1ㄉㄧ4")
         if "我的计划" in text or "信上" in text:  # a plan, jìhuà, with both tones; and 上 behind a noun is light
             return self.read(text).replace("ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4").replace("ㄒ阴4/ㄕㄤ4", "ㄒ阴4/ㄕㄤ5")
+        if "干毛巾" in text:  # a dry towel, gān, not gàn, to work
+            return self.read(text).replace("ㄍㄢ4/ㄇㄠ2", "ㄍㄢ1/ㄇㄠ2")
+        if "早晨" in text:  # the word list writes zǎochen, with a light end
+            return self.read(text).replace("ㄗㄠ3ㄔㄣ2", "ㄗㄠ3ㄔㄣ5")
         if "一行" in text or "上个月" in text or "行有" in text or "行写" in text or "哪一行" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
             return self.read(text).replace("ㄒ应2", "ㄏㄤ2").replace("ㄕㄤ4ㄍㄜ4", "ㄕㄤ4ㄍㄜ5")
         if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过
