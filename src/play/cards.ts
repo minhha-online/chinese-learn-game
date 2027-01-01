@@ -1751,6 +1751,29 @@ export const PICTURES: Record<string, Picture> = {
   受不了: W('<path d="M50 40A14 14 0 1 0 51 40M26 92Q26 68 50 68Q74 68 74 92M30 30L16 8M70 30L84 8M50 28V4M22 52L6 46M78 52L94 46"/>', '受 chịu + 不了 không nổi: KHÔNG CHỊU NỔI.', '受 to bear + 不了 cannot: CANNOT BEAR it.'),
   // Stage 82, The extra actor (HSK 4).
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 85, A relay with no runners (HSK 4).
+  健身: W('<path d="M14 50H86M22 36V64M14 42V58M78 36V64M86 42V58M50 14A8 8 0 1 0 51 14M50 30V70M50 70L36 92M50 70L64 92"/>', '健 khoẻ + 身 thân mình: TẬP THỂ HÌNH.', '健 healthy + 身 the body: to WORK OUT.'),
+  健身房: W('<path d="M10 42L50 12L90 42V88H10ZM28 66H72M34 56V76M66 56V76"/>', '健身 tập tành + 房 gian nhà: PHÒNG TẬP.', '健身 working out + 房 a room: a GYM.'),
+  汗: W('<path d="M50 40A24 24 0 1 0 51 40M40 62H44M56 62H60M40 76Q50 82 60 76M18 24Q10 38 18 40Q26 38 18 24M82 20Q74 34 82 36Q90 34 82 20M50 8Q44 20 50 22Q56 20 50 8"/>', '氵 nước + 干: MỒ HÔI.', '氵 water + 干: SWEAT.'),
+  力气: W('<path d="M14 72Q14 44 34 44L46 58Q62 30 80 36Q92 44 84 62Q70 86 40 86Q22 86 14 72M34 44V20H50V34"/>', '力 sức + 气 hơi: SỨC LỰC.', '力 force + 气 breath: STRENGTH.'),
+  强: W('<path d="M50 14A9 9 0 1 0 51 14M24 38Q14 26 22 16M76 38Q86 26 78 16M24 38Q36 50 50 44Q64 50 76 38M50 44V66M50 66L34 90M50 66L66 90"/>', '弓 cái cung căng: MẠNH, GIỎI.', '弓 a drawn bow: STRONG.'),
+  轻松: W('<path d="M22 40Q32 30 42 40M58 40Q68 30 78 40M28 62Q50 82 72 62M12 18Q24 8 36 18M64 18Q76 8 88 18"/>', '轻 nhẹ + 松 lỏng: NHẸ NHÕM.', '轻 light + 松 loose: RELAXED, EASY.'),
+  放松: W('<path d="M14 70H86M22 70V88M78 70V88M24 70Q30 44 50 46Q70 44 76 70M50 24A10 10 0 1 0 51 24M78 14Q88 22 80 30"/>', '放 thả + 松 lỏng: THƯ GIÃN.', '放 to let go + 松 loose: to RELAX.'),
+  功夫: W('<path d="M50 10A9 9 0 1 0 51 10M50 28V56M50 36L20 26M50 36L80 46M50 56L30 90M50 56L86 66"/>', '功 công sức + 夫: CÔNG PHU.', '功 work + 夫: EFFORT, and SKILL.'),
+  抬头: W('<path d="M50 44A20 20 0 1 0 51 44M42 58H46M56 58H60M50 36V8M38 18L50 8L62 18M28 92Q50 78 72 92"/>', '抬 nâng + 头 đầu: NGẨNG ĐẦU.', '抬 to lift + 头 the head: to LOOK UP.'),
+  举: W('<path d="M50 34A10 10 0 1 0 51 34M50 54V76M50 76L36 92M50 76L64 92M50 62L26 36V8M26 8H52V24H26"/>', 'Tay giơ cao: GIƠ, CỬ.', 'A hand held high: to RAISE.'),
+  压: W('<path d="M24 12H76V40H24ZM50 40V66M40 56L50 66L60 56M14 76H86M20 88H80"/>', 'Đè xuống: ÉP, ĐÈ.', 'Weight from above: to PRESS DOWN.'),
+  感: W('<path d="M50 84L18 52Q8 36 22 24Q38 14 50 34Q62 14 78 24Q92 36 82 52ZM34 46H42M58 46H66"/>', '心 trái tim ở dưới: CẢM GIÁC.', '心 a heart below: a FEELING, a SENSE.'),
+  养成: W('<path d="M50 90V52M50 62Q28 62 24 40Q48 40 50 62M50 54Q72 52 80 24Q52 26 50 54M20 90H80"/>', '养 nuôi + 成 thành: HÌNH THÀNH thói quen.', '养 to raise + 成 to become: to FORM a habit.'),
+  加强: W('<path d="M10 84H90M22 84V66M44 84V52M66 84V38M88 84V22M14 38L58 12M44 10L60 11L55 26"/>', '加 thêm + 强 mạnh: TĂNG CƯỜNG.', '加 to add + 强 strong: to STRENGTHEN.'),
+  好处: W('<path d="M20 52A18 18 0 1 0 21 52M11 66L17 74L30 58M62 30V84M48 46L62 30L76 46M82 62H94M88 56V68"/>', '好 tốt + 处 chỗ: LỢI ÍCH.', '好 good + 处 a point: a BENEFIT.'),
+  坏处: W('<path d="M20 50A18 18 0 1 0 21 50M12 60L30 76M30 60L12 76M62 30V84M48 68L62 84L76 68M82 56H94"/>', '坏 xấu + 处 chỗ: TÁC HẠI.', '坏 bad + 处 a point: a DRAWBACK.'),
+  懒: W('<path d="M10 70H90M20 70V86M80 70V86M18 70Q22 46 46 48Q70 46 76 70M28 40A10 10 0 1 0 29 40M62 30H72L62 42H72M78 12H90L78 26H90"/>', '忄 lòng + 赖 ỳ ra: LƯỜI.', '忄 the heart + 赖 to hang about: LAZY.'),
+  老是: W('<path d="M50 14A36 36 0 1 0 86 50M86 50L76 40M86 50L94 38M50 30V50H66"/>', '老 + 是: CỨ HAY, lúc nào cũng.', '老 + 是: ALWAYS, again and again.'),
+  偶尔: W('<path d="M8 50H92M16 40V60M32 44V56M48 40V60M64 44V56M80 26A8 8 0 1 0 81 26M80 40V60"/>', '偶 ngẫu nhiên + 尔: THỈNH THOẢNG.', '偶 by chance + 尔: NOW AND THEN.'),
+  往往: W('<path d="M14 30H74M60 18L76 30L60 42M14 68H74M60 56L76 68L60 80M84 22V38M84 60V76"/>', '往 đi qua, lặp lại: THƯỜNG HAY.', '往 again and again: OFTEN, as a rule.'),
+  // Stage 83, The station that hears itself (HSK 4).
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1830,7 +1853,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 81 */ 琴: [8, 9, 10, 11], 弹: [3, 4, 5, 6, 7, 8, 9, 10], 彩: [8, 9, 10], 播: [10, 11, 12, 13, 14], 喊: [3, 4, 5, 6, 7, 8, 9, 10, 11], 激: [12, 13, 14, 15], 害: [7, 8, 9], 棒: [4, 5, 6, 7, 8, 9, 10, 11], 傲: [8, 9, 10, 11],
   /* Stage 82 */ 剧: [8, 9], 泼: [3, 4, 5, 6, 7], 默: [12, 13, 14, 15],
   /* Stage 83 */ 线: [3, 4, 5, 6, 7], 频: [7, 8, 9, 10, 11, 12], 断: [7, 8, 9, 10],
-  /* Stage 84 */ 鼻: [6, 7, 8, 9, 10, 11, 12, 13], 胳: [4, 5, 6, 7, 8, 9], 肤: [4, 5, 6, 7], 肚: [4, 5, 6], 护: [3, 4, 5, 6], 针: [5, 6], 咳: [3, 4, 5, 6, 7, 8], 嗽: [10, 11, 12, 13], 痛: [5, 6, 7, 8, 9, 10, 11], 伤: [2, 3, 4, 5], };
+  /* Stage 84 */ 鼻: [6, 7, 8, 9, 10, 11, 12, 13], 胳: [4, 5, 6, 7, 8, 9], 肤: [4, 5, 6, 7], 肚: [4, 5, 6], 护: [3, 4, 5, 6], 针: [5, 6], 咳: [3, 4, 5, 6, 7, 8], 嗽: [10, 11, 12, 13], 痛: [5, 6, 7, 8, 9, 10, 11], 伤: [2, 3, 4, 5],
+  /* Stage 85 */ 健: [2, 3, 4, 5, 6, 7, 8, 9], 汗: [3, 4, 5], 强: [3, 4, 5, 6, 7, 8, 9, 10, 11], 松: [4, 5, 6, 7], 养: [5, 6, 7, 8], 坏: [3, 4, 5, 6], 懒: [0, 1, 2], 偶: [2, 3, 4, 5, 6, 7, 8, 9, 10], 往: [3, 4, 5, 6, 7], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

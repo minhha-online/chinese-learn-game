@@ -92,7 +92,7 @@ A branch grew across the relay line on that day. The operator sends a drawing of
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-85`. Run `node tools/handover/handover.mjs claim 85 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage85.ts`, focused test `tests/integration/land4stage85.spec.ts`. Put `design/stage-85-plan.md` in the first three lines of the module. Use `rv_s85_` for local dialogue and `rv_s85a_`, `rv_s85b_`, `rv_s85c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s84c_end` → `rv_s85a_intro`. Verify the live exit of Stage 84. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 84 (`rv_s84c_end -> rv_s85a_intro`).
 - **Exit** · `rv_s85c_end` → rv_s86a_intro. Let the Stage 86 owner wire the next link. Keep Rest available.
 - **Specific test** · Avoid inferring a pattern from one day. The exercise is entirely on the puppet.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

@@ -94,6 +94,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 82 | [The extra actor](../design/stage-82-plan.md) | [land4stage82](../src/stages/land4stage82.ts) | [backstage](../src/world/backstage.ts) | [backstage](../data/stages/backstage_lines.json) | [land4stage82](../tests/integration/land4stage82.spec.ts) | rv_s82a, rv_s82b, rv_s82c |
 | 83 | [The station that hears itself](../design/stage-83-plan.md) | [land4stage83](../src/stages/land4stage83.ts) | [onair](../src/world/onair.ts) | [onair](../data/stages/onair_lines.json) | [land4stage83](../tests/integration/land4stage83.spec.ts) | rv_s83a, rv_s83b, rv_s83c |
 | 84 | [The nurse's weather board](../design/stage-84-plan.md) | [land4stage84](../src/stages/land4stage84.ts) | [weatherboard](../src/world/weatherboard.ts) | [weatherboard](../data/stages/weatherboard_lines.json) | [land4stage84](../tests/integration/land4stage84.spec.ts) | rv_s84a, rv_s84b, rv_s84c |
+| 85 | [A relay with no runners](../design/stage-85-plan.md) | [land4stage85](../src/stages/land4stage85.ts) | [relay](../src/world/relay.ts) | [relay](../data/stages/relay_lines.json) | [land4stage85](../tests/integration/land4stage85.spec.ts) | rv_s85a, rv_s85b, rv_s85c |
 <!-- /stages -->
 
 ## What to open next

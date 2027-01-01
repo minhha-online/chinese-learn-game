@@ -621,7 +621,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Mọi tin bị thất lạc đều phát đi từ nhà thi đấu. Chiếc đài cũ vẫn chạy.', 'All the missing notices came from the exercise hall. The old radio relay still works.'),
   }))),
   rv_s84c_end: at('gym')({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(WEATHER_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s85a_intro', watch: () => ROOM, card: () => wonCard(WEATHER_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s84a_intro') }],
     enter: () => { hour(.6); show('nbradio', -1.4, -2.6, 1.2); nurse(.8, -2.6, { r: .1, mood: 'cheer' }); show('nbpuppet', 2.6, -2.8, .7); place(5, .7); tomorrow(...WEATHER_C); sfx.win(); later(.6, () => say(lineOf('rv_s84_reported'))); },
     say: V('病人的话，都说对了: lời ai cũng đúng. Chiếc đài cũ còn nối với đâu? Chơi lại chặng này, hay nghỉ ở đây?', '病人的话，都说对了: every report is right. What else is the old relay wired to? Play this stage again, or rest here?'),
