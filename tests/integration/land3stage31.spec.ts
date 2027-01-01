@@ -49,7 +49,7 @@ for (const [prev, start, end, ids] of CHAPTER_IDS) test(`${prev} leads on to ${s
   expect(p.errors).toEqual([]);
 });
 
-for (const [step, who] of [['l3s31a_end', ['an', 'seller']], ['l3s31b_end', ['an', 'seller']], ['l3s31c_end', ['an', 'seller']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
+for (const [step, who] of [['l3s31a_intro', []], ['l3s31b_intro', []], ['l3s31c_intro', []], ['l3s31b_glass', []], ['l3s31a_end', ['an', 'seller']], ['l3s31b_end', ['an', 'seller']], ['l3s31c_end', ['an', 'seller']]] as const) test(`after a reload at ${step}, the checkpoint is still there`, async ({ page }) => {
   const p = await visit(page, 'picnic', { step });
   for (let i = 0; i < 2; i++) {
     await p.wait(50); const s = await p.state(), place = s.place as unknown as Record<string, unknown>;

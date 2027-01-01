@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     # A push that changes only documents or the handover cannot break the game. The tests use a script in .claude, so that folder is not on this list.
-    paths-ignore: ['*.md', 'design/**', 'docs/**', 'production/**', 'tools/handover/**', '.github/workflows/handover.yml']
+    paths-ignore: ['*.md', 'design/**', 'docs/**', 'production/**', 'tools/handover/**', '.github/workflows/handover.yml', '.github/workflows/preview.yml']
   pull_request:
 
 permissions:
@@ -21,11 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     # The limit only stops a machine that hangs. The slowest one needed more than 45 minutes at 58 stages (run 53037733449), and every stage adds tests.
     timeout-minutes: 90
-    # The browser tests take the time, so twenty machines play a part of them each.
+    # Leave room for a preview on an account with 20 concurrent runners.
     strategy:
       fail-fast: false
       matrix:
-        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,9 +33,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm run build
-        if: matrix.part == 1
       - run: npm run test:unit
         if: matrix.part == 1
-      # The browser is the runner's own Chrome, found by .claude/scripts/page-shot.sh.
-      - run: npm run test:e2e -- --shard=${{ matrix.part }}/20
+      # test:e2e builds all three versions, including the normal website.
+      - run: npm run test:e2e -- --shard=${{ matrix.part }}/${{ strategy.job-total }}

@@ -7,11 +7,15 @@
 // Vitest reads the test block; Playwright has its own config.
 import { defineConfig } from 'vitest/config';
 import { viteSingleFile } from 'vite-plugin-singlefile';
+import { guestOnCloudflare } from './tools/build/guest';
 import { lands } from './tools/build/lands';
 import { licences } from './tools/build/licences';
 import { picnicVoices } from './tools/build/trial';
 
 const oneFile = (mode: string): boolean => mode === 'single' || mode === 'trial';
+
+// A Cloudflare preview is for guests only (docs/previews.md).
+guestOnCloudflare();
 
 export default defineConfig(({ mode }) => ({
   // Relative paths, so the build works from any folder, itch.io included.

@@ -15,6 +15,8 @@
     "test": "npm run test:unit && npm run test:e2e",
     "test:unit": "vitest run",
     "test:e2e": "npm run build && npm run build:single && npm run build:accounts && playwright test",
+    "test:changed": "node tools/preview/changed.mjs",
+    "check:preview": "playwright test -c playwright.preview.config.ts",
     "test:db": "vitest run -c supabase/tests/vitest.config.ts",
     "index:stages": "node tools/stages/stages.mjs index",
     "check:stages": "node tools/stages/stages.mjs check && node --test tools/stages/stages.test.mjs",
