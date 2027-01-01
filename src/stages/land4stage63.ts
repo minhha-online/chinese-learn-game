@@ -590,7 +590,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Một tờ phiếu thời tiết nằm trong tay áo, ghi số trạm thứ hai. Hai trạm cùng gửi về một bình mực!', 'A weather slip in the sleeve gives a second station code. Both stations send to one ink reservoir!'),
   })), .52),
   rv_s63c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(RAIN_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s64a_intro', watch: () => ROOM, card: () => wonCard(RAIN_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s63a_intro') }],
     enter: () => { show('wxink', -2.8, -3.9, .95); keeper(-.4, -2.7, { r: .2, mood: 'cheer' }); xiao(1.5, -2.5, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...RAIN_C); sfx.win(); later(.6, () => say(lineOf('rv_s63_second'))); },
     say: V('Hai trạm, chung một sổ. Người đầu tiên thấy sự nhầm lẫn là người bán hàng ăn sáng bên cạnh. Hôm khác mình hỏi nhé!', 'Two stations, one record. The first to see the mix-up runs the breakfast stall next door. We’ll ask another day!'),

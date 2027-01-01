@@ -60,5 +60,6 @@
   "60": {"world":["src/world/inn.ts"],"lines":["data/stages/inn_lines.json"],"tests":["tests/integration/land4stage60.spec.ts"]},
   "61": {"world":["src/world/parcel.ts"],"lines":["data/stages/parcel_lines.json"],"tests":["tests/integration/land4stage61.spec.ts"]},
   "62": {"world":["src/world/stamp.ts"],"lines":["data/stages/stamp_lines.json"],"tests":["tests/integration/land4stage62.spec.ts"]},
-  "63": {"world":["src/world/weather.ts"],"lines":["data/stages/weather_lines.json"],"tests":["tests/integration/land4stage63.spec.ts"]}
+  "63": {"world":["src/world/weather.ts"],"lines":["data/stages/weather_lines.json"],"tests":["tests/integration/land4stage63.spec.ts"]},
+  "64": {"world":["src/world/breakfast.ts"],"lines":["data/stages/breakfast_lines.json"],"tests":["tests/integration/land4stage64.spec.ts"]}
 }

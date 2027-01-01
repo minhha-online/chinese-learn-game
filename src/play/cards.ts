@@ -1306,6 +1306,27 @@ export const PICTURES: Record<string, Picture> = {
   吹: P('<path d="M8 36H32V66H8ZM44 30Q72 20 84 34Q90 48 76 50M44 52H92M44 74Q72 82 84 68"/>', '口 miệng + 欠 há ra: phù một hơi, THỔI.', '口 a mouth + 欠 opened wide: puff, to BLOW.'),
   凉: P('<path d="M28 30H72L64 90H36ZM30 46H70M42 56H54V68H42ZM56 68H66V80H56ZM40 8Q34 16 42 22M58 8Q52 16 60 22"/>', '冫 giọt băng + 京: MÁT, nguội.', '冫 ice + 京: COOL, gone cold.'),
   '干:hsk4_0222': P('<path d="M4 20Q50 30 96 20M32 28L20 44L32 50V90H68V50L80 44L68 28Q50 40 32 28"/>', '干 đọc gān: cái áo đã KHÔ trên dây. (gàn là làm việc.)', '干 read gān: a shirt DRY on the line. (gàn is to work.)'),
+  // Stage 64, Breakfast at midnight (HSK 4).
+  早餐: W('<path d="M14 58H86Q84 90 50 92Q16 90 14 58ZM28 40A22 22 0 0 1 72 40M8 40H92M50 6V12M22 16L27 21M78 16L73 21"/>', '早 sáng sớm + 餐 bữa ăn: BỮA SÁNG.', '早 early + 餐 a meal: BREAKFAST.'),
+  午餐: W('<path d="M14 58H86Q84 90 50 92Q16 90 14 58ZM50 14A14 14 0 1 0 50 15M50 2V8M24 28H30M70 28H76M31 9L36 14M69 9L64 14"/>', '午 giữa trưa + 餐 bữa ăn: BỮA TRƯA.', '午 noon + 餐 a meal: LUNCH.'),
+  晚餐: W('<path d="M14 58H86Q84 90 50 92Q16 90 14 58ZM58 8A20 20 0 1 0 66 40A17 17 0 0 1 58 8"/>', '晚 tối + 餐 bữa ăn: BỮA TỐI.', '晚 evening + 餐 a meal: DINNER.'),
+  顿: P('<path d="M10 44H90Q88 74 50 76Q12 74 10 44ZM36 76H64M30 10V34M70 10V34M50 6V34M20 92H80"/>', 'Đếm số lần ngồi vào mâm: một BỮA, hai BỮA.', 'Counts how often you sit down to eat: one MEAL, two MEALS.'),
+  餐厅: W('<path d="M10 40L50 12L90 40M18 40V90H82V40M34 62H66M50 62V82M38 82H62M34 50V62M66 50V62"/>', '餐 bữa ăn + 厅 gian lớn: NHÀ HÀNG.', '餐 a meal + 厅 a hall: a RESTAURANT.'),
+  厨房: W('<path d="M10 92V22H90V92M22 60H78V92H22ZM34 60V44H66V60M28 44H72M42 34Q36 26 42 18M58 34Q52 26 58 18"/>', '厨 bếp + 房 phòng: NHÀ BẾP.', '厨 to cook + 房 a room: the KITCHEN.'),
+  厨师: W('<path d="M32 44Q12 42 18 26Q26 12 38 20Q50 4 62 20Q76 12 82 26Q86 42 68 44V56H32ZM36 56Q36 80 50 80Q64 80 64 56M18 94Q24 80 40 78M82 94Q76 80 60 78"/>', '厨 bếp + 师 bậc thầy: ĐẦU BẾP.', '厨 the kitchen + 师 a master: a CHEF.'),
+  快餐: W('<path d="M14 40Q16 14 50 14Q84 14 86 40ZM10 50H90M14 60Q26 70 38 60Q50 70 62 60Q74 70 86 60M14 74H86Q84 90 72 90H28Q16 90 14 74Z"/>', '快 nhanh + 餐 bữa ăn: ĐỒ ĂN NHANH.', '快 fast + 餐 a meal: FAST FOOD.'),
+  馒头: W('<path d="M14 78Q8 28 50 26Q92 28 86 78ZM8 88H92M36 16Q30 10 36 4M50 16Q44 10 50 4M64 16Q58 10 64 4"/>', '饣 đồ ăn + 曼, thêm 头: bánh MÀN THẦU, không nhân.', '饣 food + 曼, with 头: a plain STEAMED BUN.'),
+  汤: P('<path d="M10 46H90Q88 82 50 86Q12 82 10 46ZM34 94H66M34 36Q26 26 34 16M50 36Q42 26 50 16M66 36Q58 26 66 16"/>', '氵 nước: món nhiều nước nóng hổi, CANH.', '氵 water: a hot dish full of it, SOUP.'),
+  西红柿: W('<path d="M50 30Q22 18 14 46Q10 84 50 90Q90 84 86 46Q78 18 50 30M50 30V10M50 30L32 22M50 30L68 22"/>', '西 phương tây + 红 đỏ + 柿 quả hồng: CÀ CHUA.', '西 western + 红 red + 柿 persimmon: a TOMATO.'),
+  中餐: W('<path d="M50 60A34 14 0 1 0 50 61M16 60V70Q20 86 50 86Q80 86 84 70V60M30 8L52 58M42 6L58 56"/>', '中 Trung Quốc + 餐 bữa ăn: MÓN TRUNG.', '中 China + 餐 a meal: CHINESE FOOD.'),
+  小吃: W('<path d="M50 96V8M36 20H64V36H36ZM36 42H64V58H36ZM36 64H64V80H36Z"/>', '小 nhỏ + 吃 ăn: ăn chơi một chút, ĐỒ ĂN VẶT.', '小 small + 吃 to eat: a little bite, a SNACK.'),
+  美食: W('<path d="M12 66A38 38 0 0 1 88 66ZM4 76H96M50 28V20M44 18H56M22 14L26 22M78 14L74 22"/>', '美 đẹp + 食 thức ăn: MÓN NGON.', '美 beautiful + 食 food: DELICIOUS FOOD.'),
+  烤: P('<path d="M20 14H80V50H20ZM32 32H68M26 92Q14 78 26 62Q28 72 34 74Q34 62 44 56Q56 66 54 76Q60 74 60 66Q76 80 64 92Z"/>', '火 lửa + 考: hơ trên lửa, NƯỚNG.', '火 fire + 考: held over a fire, to ROAST or BAKE.'),
+  刀: P('<path d="M8 30H74Q92 34 92 56H40V44H8ZM18 37H28"/>', 'Hình một lưỡi DAO.', 'The picture of a KNIFE.'),
+  结账: W('<path d="M22 6H78V92L68 84L59 92L50 84L41 92L32 84L22 92ZM34 24H56M34 38H56M64 24H68M64 38H68M34 58H68M44 70H68"/>', '结 thắt lại, kết thúc + 账 sổ tiền: TÍNH TIỀN.', '结 to tie up + 账 an account: to PAY THE BILL.'),
+  客气: W('<path d="M26 16A10 10 0 1 0 26 17M16 30V60M16 60L10 90M16 60L26 90M16 38L40 48M62 40A10 10 0 1 0 62 41M74 44L90 56V90M74 50L56 66"/>', '客 khách + 气 dáng vẻ: giữ ý như khách, KHÁCH SÁO.', '客 a guest + 气 manner: as formal as a guest, POLITE.'),
+  倒: P('<path d="M8 20L40 8L56 40L24 52ZM56 40Q66 36 64 20M50 46Q58 56 58 66M36 68H82Q80 92 59 92Q38 92 36 68Z"/>', '亻 người + 到: nghiêng ấm, RÓT, đổ.', '亻 a person + 到: tip the pot, to POUR.'),
+  垃圾: W('<path d="M22 34H78L72 92H28ZM14 34H86M40 34V24H60V34M40 46L42 80M60 46L58 80M50 46V80"/>', '土 đất ở cả hai chữ: thứ bỏ đi, RÁC.', '土 earth in both characters: what is thrown away, RUBBISH.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1326,6 +1347,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 61: the side that is not shared: 奇 of 寄, 豆 of 短, 又 of 取, 衣 of 袋 and 装, 皿 of 盒, 台 of 抬, 立 of 拉, 卓 of 掉, 皮 of 破, the right of 傅 */ 寄: [3, 4, 5, 6, 7, 8, 9, 10], 取: [6, 7], 袋: [5, 6, 7, 8, 9, 10], 盒: [6, 7, 8, 9, 10], 装: [6, 7, 8, 9, 10, 11], 抬: [3, 4, 5, 6, 7], 拉: [3, 4, 5, 6, 7], 掉: [3, 4, 5, 6, 7, 8, 9, 10], 破: [5, 6, 7, 8, 9], 傅: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
   /* Stage 62: the side that is not shared: 寸 of 导, 又 of 观, 廿又 of 度, 灬 of 点, 巴 of 色, 京 of 景, 白 of 拍, 者 of 著, 心 of 忘 */ 导: [3, 4, 5], 观: [0, 1], 度: [3, 4, 5, 6, 7, 8], 点: [5, 6, 7, 8], 色: [2, 3, 4, 5], 景: [4, 5, 6, 7, 8, 9, 10, 11], 拍: [3, 4, 5, 6, 7], 著: [3, 4, 5, 6, 7, 8, 9, 10], 忘: [3, 4, 5, 6],
   /* Stage 63: 昷 of 温, 聂 of 摄, the lower part of 寒, 爰 of 暖, 欠 of 吹 */ 温: [3, 4, 5, 6, 7, 8, 9, 10, 11], 摄: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 寒: [3, 4, 5, 6, 7, 8, 9, 10, 11], 暖: [4, 5, 6, 7, 8, 9, 10, 11, 12], 吹: [3, 4, 5, 6],
+  /* Stage 64: 食 under 餐, 屯 of 顿, 寸 of 厨, the lower right of 馒, the right of 汤, 市 of 柿, 大 under 美, 考 of 烤, 长 of 账, 各 of 客, 到 of 倒, 立 of 垃, 及 of 圾 */ 餐: [7, 8, 9, 10, 11, 12, 13, 14, 15], 顿: [0, 1, 2, 3], 厨: [9, 10, 11], 馒: [7, 8, 9, 10, 11, 12, 13], 汤: [3, 4, 5], 柿: [4, 5, 6, 7, 8], 美: [6, 7, 8], 烤: [4, 5, 6, 7, 8, 9], 账: [4, 5, 6, 7], 倒: [2, 3, 4, 5, 6, 7, 8, 9], 垃: [3, 4, 5, 6, 7], 圾: [3, 4, 5],
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
