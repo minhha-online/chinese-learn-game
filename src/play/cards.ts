@@ -1663,6 +1663,27 @@ export const PICTURES: Record<string, Picture> = {
   获奖: W('<path d="M38 8L50 30L62 8M50 30A18 18 0 1 0 51 30M50 40L54 48H62L55 53L58 62L50 56L42 62L45 53L38 48H46ZM30 90H70"/>', '获 được + 奖 giải: ĐOẠT GIẢI.', '获 to get + 奖 a prize: to WIN A PRIZE.'),
   奖金: W('<path d="M14 28H86V78H14ZM14 28L50 56L86 28M42 8H58L54 20H46Z"/>', '奖 thưởng + 金 tiền: TIỀN THƯỞNG.', '奖 award + 金 money: a BONUS.'),
   鼓励: W('<path d="M30 30A10 10 0 1 0 31 30M14 90V62Q14 52 30 52Q46 52 46 62V90M46 62L68 52M78 70V20M66 32L78 18L90 32"/>', '鼓 trống + 励 gắng: ĐỘNG VIÊN.', '鼓 a drum + 励 to urge: to ENCOURAGE.'),
+  // Stage 81, Applause in an empty hall (HSK 4).
+  钢琴: W('<path d="M14 24H86V72H14ZM14 56H86M26 56V72M38 56V72M50 56V72M62 56V72M74 56V72M22 72V90M78 72V90"/>', '钢 thép + 琴 đàn: ĐÀN PIANO.', '钢 steel + 琴 an instrument: a PIANO.'),
+  琴: W('<path d="M20 40Q50 20 80 40V66Q50 86 20 66ZM28 46H72M28 54H72M28 62H72"/>', '琴 đàn dây, đàn phím: CÂY ĐÀN.', '琴 a stringed or keyed INSTRUMENT.'),
+  弹: W('<path d="M14 70H86V86H14ZM30 70V80M46 70V80M62 70V80M30 18V46L38 56M50 14V50L56 60M70 18V46L64 56"/>', '弹 gảy, gõ phím: CHƠI ĐÀN.', '弹 to pluck or PLAY.'),
+  首: W('<path d="M28 12H72V88H28ZM38 34H62M38 48H62M38 62H62M40 76A5 4 0 1 0 41 76"/>', '首 đếm bài hát, bài thơ: một BÀI.', '首 counts songs and poems.'),
+  歌声: W('<path d="M30 74A9 8 0 1 0 31 74M38 72V24L76 14V62M68 66A9 8 0 1 0 69 66"/>', '歌 bài hát + 声 âm thanh: TIẾNG HÁT.', '歌 a song + 声 a sound: SINGING.'),
+  歌手: W('<path d="M42 14A13 13 0 1 0 43 14M20 90Q20 52 42 52Q64 52 64 90M74 34A8 8 0 1 0 75 34M74 50V72"/>', '歌 bài hát + 手 người giỏi: CA SĨ.', '歌 a song + 手 a skilled hand: a SINGER.'),
+  演唱: W('<path d="M10 82H90M50 24A11 11 0 1 0 51 24M32 82Q32 48 50 48Q68 48 68 82M14 14L30 34M86 14L70 34"/>', '演 diễn + 唱 hát: BIỂU DIỄN HÁT.', '演 to perform + 唱 to sing: to SING on stage.'),
+  演出: W('<path d="M10 14H90M14 14Q30 40 14 78M86 14Q70 40 86 78M8 82H92M50 40A8 8 0 1 0 51 40M50 56V70"/>', '演 diễn + 出 ra: BUỔI BIỂU DIỄN.', '演 to perform + 出 to come out: a SHOW.'),
+  观众: W('<path d="M24 30A8 8 0 1 0 25 30M50 30A8 8 0 1 0 51 30M76 30A8 8 0 1 0 77 30M14 62Q24 44 34 62M40 62Q50 44 60 62M66 62Q76 44 86 62M37 80A8 8 0 1 0 38 80M63 80A8 8 0 1 0 64 80"/>', '观 xem + 众 đám đông: KHÁN GIẢ.', '观 to look + 众 a crowd: the AUDIENCE.'),
+  观看: W('<path d="M10 50Q50 14 90 50Q50 86 10 50ZM50 36A14 14 0 1 0 51 36"/>', '观 xem + 看 nhìn: XEM.', '观 to view + 看 to look: to WATCH.'),
+  精彩: W('<path d="M50 8L60 38H92L66 57L76 88L50 69L24 88L34 57L8 38H40Z"/>', '精 tinh hoa + 彩 màu sắc: ĐẶC SẮC.', '精 the best + 彩 colour: BRILLIANT.'),
+  播放: W('<path d="M12 18H88V66H12ZM40 30L64 42L40 54ZM50 66V82M28 84H72"/>', '播 gieo đi + 放 thả ra: PHÁT nhạc, phát hình.', '播 to sow + 放 to let out: to PLAY or BROADCAST.'),
+  喊: W('<path d="M14 34L36 44V66L14 76ZM48 40L86 20M50 55H90M48 70L86 90"/>', '喊 hét, gọi to.', '喊 to SHOUT or call out.'),
+  台: W('<path d="M18 70H82V88H18ZM30 70V46H70V70M38 46V22H62V46"/>', '台 cái bục; đếm máy móc.', '台 a platform; counts machines.'),
+  激动: W('<path d="M50 62L24 38Q20 18 36 18Q48 20 50 32Q52 20 64 18Q80 18 76 38ZM14 56L28 66M86 56L72 66M50 74V92"/>', '激 dâng trào + 动 động: XÚC ĐỘNG.', '激 to surge + 动 to stir: MOVED.'),
+  兴奋: W('<path d="M50 22A11 11 0 1 0 51 22M50 44V64M50 64L32 90M50 64L68 90M50 48L24 26M50 48L76 26"/>', '兴 hứng + 奋 hăng: PHẤN KHÍCH.', '兴 interest + 奋 rousing: EXCITED.'),
+  厉害: W('<path d="M30 60V42Q30 34 38 34H62V16Q76 18 72 34L86 40L76 78H30ZM14 44H30V82H14Z"/>', '厉 gắt + 害 hại: GHÊ, GIỎI.', '厉 severe + 害 harm: FIERCE or AMAZING.'),
+  棒: W('<path d="M28 56V36Q28 28 36 28H52V12Q66 14 62 28H80L72 74H28ZM14 40H28V78H14ZM30 90H80"/>', '棒 cây gậy; mà cũng là TUYỆT VỜI.', '棒 a stick; also GREAT.'),
+  得意: W('<path d="M40 24A14 14 0 1 0 41 24M16 90Q16 52 40 52Q64 52 64 90M62 20L76 8M66 34L86 30M30 24L36 22M44 22L50 24"/>', '得 được + 意 ý: ĐẮC Ý.', '得 to get + 意 a wish: PLEASED WITH YOURSELF.'),
+  骄傲: W('<path d="M34 14H66V42Q66 62 50 66Q34 62 34 42ZM34 20H18Q18 40 36 44M66 20H82Q82 40 64 44M50 66V82M30 86H70"/>', '骄 kiêu + 傲 ngạo: TỰ HÀO, kiêu ngạo.', '骄 haughty + 傲 proud: PROUD, or arrogant.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1738,7 +1759,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 75 */ 话: [2, 3, 4, 5, 6, 7], 语: [2, 3, 4, 5, 6, 7, 8], 词: [2, 3, 4, 5, 6], 译: [2, 3, 4, 5, 6], 流: [3, 4, 5, 6, 7, 8, 9], 释: [7, 8, 9, 10, 11], 例: [2, 3, 4, 5, 6, 7], 利: [5, 6], 别: [5, 6], 案: [0, 1, 2, 3, 4, 5], 举: [6, 7, 8],
   /* Stage 78 */ 填: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 材: [4, 5, 6], 符: [6, 7, 8, 9, 10], 证: [2, 3, 4, 5, 6], 歉: [10, 11, 12, 13], 扰: [3, 4, 5, 6],
   /* Stage 79 */ 志: [3, 4, 5, 6], 章: [5, 6, 7, 8, 9, 10], 篇: [6, 7, 8, 9], 阅: [3, 4, 5, 6, 7, 8, 9], 幅: [7, 8, 9, 10, 11], 既: [5, 6, 7, 8],
-  /* Stage 80 */ 操: [3, 4, 5, 6, 7, 8, 9, 10, 11], 赢: [10, 11, 12, 13], 输: [0, 1, 2, 3], 竞: [5, 6, 7, 8, 9], };
+  /* Stage 80 */ 操: [3, 4, 5, 6, 7, 8, 9, 10, 11], 赢: [10, 11, 12, 13], 输: [0, 1, 2, 3], 竞: [5, 6, 7, 8, 9],
+  /* Stage 81 */ 琴: [8, 9, 10, 11], 弹: [3, 4, 5, 6, 7, 8, 9, 10], 彩: [8, 9, 10], 播: [10, 11, 12, 13, 14], 喊: [3, 4, 5, 6, 7, 8, 9, 10, 11], 激: [12, 13, 14, 15], 害: [7, 8, 9], 棒: [4, 5, 6, 7, 8, 9, 10, 11], 傲: [8, 9, 10, 11], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

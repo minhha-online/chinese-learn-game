@@ -90,6 +90,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 78 | [The form with no second line](../design/stage-78-plan.md) | [land4stage78](../src/stages/land4stage78.ts) | [formdesk](../src/world/formdesk.ts) | [formdesk](../data/stages/formdesk_lines.json) | [land4stage78](../tests/integration/land4stage78.spec.ts) | rv_s78a, rv_s78b, rv_s78c |
 | 79 | [A story with two authors](../design/stage-79-plan.md) | [land4stage79](../src/stages/land4stage79.ts) | [magazine](../src/world/magazine.ts) | [magazine](../data/stages/magazine_lines.json) | [land4stage79](../tests/integration/land4stage79.spec.ts) | rv_s79a, rv_s79b, rv_s79c |
 | 80 | [A score across the river](../design/stage-80-plan.md) | [land4stage80](../src/stages/land4stage80.ts) | [match](../src/world/match.ts) | [match](../data/stages/match_lines.json) | [land4stage80](../tests/integration/land4stage80.spec.ts) | rv_s80a, rv_s80b, rv_s80c |
+| 81 | [Applause in an empty hall](../design/stage-81-plan.md) | [land4stage81](../src/stages/land4stage81.ts) | [recital](../src/world/recital.ts) | [recital](../data/stages/recital_lines.json) | [land4stage81](../tests/integration/land4stage81.spec.ts) | rv_s81a, rv_s81b, rv_s81c |
 <!-- /stages -->
 
 ## What to open next

@@ -620,7 +620,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Ngọn đèn chớp lại theo nhịp, như ai đang nhắc diễn. Nó đến từ hội trường bỏ trống: “请大家准备，节目马上开始。”', 'The lamp flashes back like a rehearsal cue. It comes from the empty hall: “请大家准备，节目马上开始。”'),
   }))),
   rv_s80c_end: field({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(SPORT_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s81a_intro', watch: () => ROOM, card: () => wonCard(SPORT_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s80a_intro') }],
     enter: () => { show('sblit', -2.6, -3.8, .95); coach(-.1, -2.7, { r: .1, mood: 'cheer' }); north(1.8, -2.6, { r: -.2, mood: 'cheer' }); south(3.4, -2.3, { r: -.4, mood: 'cheer' }); place(4.9, .6); tomorrow(...SPORT_C); sfx.win(); later(.6, () => say(lineOf('rv_s80_cue'))); },
     say: V('节目马上开始: tiết mục sắp bắt đầu! Đèn vẫn chớp về phía hội trường vắng. Chơi lại chặng này, hay nghỉ ở đây?', '节目马上开始: the show is about to begin! The lamp keeps flashing toward the empty hall. Play this stage again, or rest here?'),

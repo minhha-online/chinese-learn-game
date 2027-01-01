@@ -1,0 +1,1101 @@
+{
+ "rv_s81_open": {
+  "zh": "还没开始，怎么就有人鼓掌了？",
+  "py": "Hái méi kāishǐ, zěnme jiù yǒu rén gǔzhǎng le?",
+  "vi": "Chưa bắt đầu mà sao đã có người vỗ tay?",
+  "en": "We have not started. Why is somebody clapping already?",
+  "words": [
+   "还",
+   "开始",
+   "怎么",
+   "就",
+   "有",
+   "人"
+  ]
+ },
+ "rv_s81_slow": {
+  "zh": "别急，先让它停下来。",
+  "py": "Bié jí, xiān ràng tā tíng xiàlái.",
+  "vi": "Đừng vội, trước hết cho nó dừng lại.",
+  "en": "Don’t rush. Stop it first.",
+  "words": [
+   "别",
+   "急",
+   "先",
+   "让",
+   "它",
+   "停",
+   "下来"
+  ]
+ },
+ "rv_s81_feel": {
+  "zh": "大家为什么这么激动？",
+  "py": "Dàjiā wèishénme zhème jīdòng?",
+  "vi": "Sao mọi người xúc động đến thế?",
+  "en": "Why is everybody so moved?",
+  "words": [
+   "大家",
+   "为什么",
+   "这么",
+   "激动"
+  ]
+ },
+ "rv_s81_wire": {
+  "zh": "快看，台下面有一根线！",
+  "py": "Kuài kàn, tái xiàmiàn yǒu yì gēn xiàn!",
+  "vi": "Nhìn kìa, dưới bục có một sợi dây!",
+  "en": "Look, there is a wire under the stage!",
+  "words": [
+   "快",
+   "看",
+   "台",
+   "下面",
+   "有",
+   "一"
+  ]
+ },
+ "rv_s81_sorry": {
+  "zh": "对不起，我以为这儿也是舞台的一部分。",
+  "py": "Duìbuqǐ, wǒ yǐwéi zhèr yě shì wǔtái de yí bùfen.",
+  "vi": "Xin lỗi, tôi tưởng chỗ này cũng là một phần của sân khấu.",
+  "en": "Sorry, I thought this place was part of the stage as well.",
+  "words": [
+   "对不起",
+   "我",
+   "以为",
+   "这儿",
+   "也",
+   "是",
+   "的",
+   "一",
+   "部分"
+  ]
+ },
+ "rv_s81_piano": {
+  "zh": "客厅里的钢琴很漂亮。",
+  "py": "Kètīng lǐ de gāngqín hěn piàoliang.",
+  "vi": "Cây đàn piano trong phòng khách rất đẹp.",
+  "en": "The piano in the living room is lovely.",
+  "words": [
+   "钢琴",
+   "客厅",
+   "里",
+   "的",
+   "很",
+   "漂亮"
+  ]
+ },
+ "rv_s81_piano_not": {
+  "zh": "你知道吗？客厅里的钢琴很漂亮。",
+  "py": "Nǐ zhīdào ma? kètīng lǐ de gāngqín hěn piàoliang.",
+  "vi": "Bạn biết không? cây đàn piano trong phòng khách rất đẹp.",
+  "en": "Do you know? the piano in the living room is lovely.",
+  "words": [
+   "钢琴",
+   "客厅",
+   "里",
+   "的",
+   "很",
+   "漂亮",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_qin": {
+  "zh": "楼上传来很好听的琴声。",
+  "py": "Lóushàng chuánlái hěn hǎotīng de qínshēng.",
+  "vi": "Từ trên lầu vọng xuống tiếng đàn rất hay.",
+  "en": "A lovely sound of playing comes from upstairs.",
+  "words": [
+   "琴",
+   "楼",
+   "上",
+   "很",
+   "好听",
+   "的"
+  ]
+ },
+ "rv_s81_qin_not": {
+  "zh": "你知道吗？楼上传来很好听的琴声。",
+  "py": "Nǐ zhīdào ma? lóushàng chuánlái hěn hǎotīng de qínshēng.",
+  "vi": "Bạn biết không? từ trên lầu vọng xuống tiếng đàn rất hay.",
+  "en": "Do you know? a lovely sound of playing comes from upstairs.",
+  "words": [
+   "琴",
+   "楼",
+   "上",
+   "很",
+   "好听",
+   "的",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_tan": {
+  "zh": "妹妹每天晚上练习弹钢琴。",
+  "py": "Mèimei měi tiān wǎnshang liànxí tán gāngqín.",
+  "vi": "Tối nào em gái cũng tập đàn piano.",
+  "en": "My little sister practises the piano every evening.",
+  "words": [
+   "弹",
+   "钢琴",
+   "妹妹",
+   "每",
+   "天",
+   "晚上",
+   "练习"
+  ]
+ },
+ "rv_s81_tan_not": {
+  "zh": "你知道吗？妹妹每天晚上练习弹钢琴。",
+  "py": "Nǐ zhīdào ma? mèimei měi tiān wǎnshang liànxí tán gāngqín.",
+  "vi": "Bạn biết không? tối nào em gái cũng tập đàn piano.",
+  "en": "Do you know? my little sister practises the piano every evening.",
+  "words": [
+   "弹",
+   "钢琴",
+   "妹妹",
+   "每",
+   "天",
+   "晚上",
+   "练习",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_shou": {
+  "zh": "这首歌很好听，我每天都会听。",
+  "py": "Zhè shǒu gē hěn hǎotīng, wǒ měi tiān dōu huì tīng.",
+  "vi": "Bài hát này rất hay, ngày nào tôi cũng nghe.",
+  "en": "This song is lovely; I listen to it every day.",
+  "words": [
+   "首",
+   "这",
+   "歌",
+   "很",
+   "好听",
+   "我",
+   "每",
+   "天",
+   "都",
+   "会",
+   "听"
+  ]
+ },
+ "rv_s81_shou_not": {
+  "zh": "你知道吗？这首歌很好听，我每天都会听。",
+  "py": "Nǐ zhīdào ma? zhè shǒu gē hěn hǎotīng, wǒ měi tiān dōu huì tīng.",
+  "vi": "Bạn biết không? bài hát này rất hay, ngày nào tôi cũng nghe.",
+  "en": "Do you know? this song is lovely; I listen to it every day.",
+  "words": [
+   "首",
+   "这",
+   "歌",
+   "很",
+   "好听",
+   "我",
+   "每",
+   "天",
+   "都",
+   "会",
+   "听",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_voice": {
+  "zh": "教室里传出学生们快乐的歌声。",
+  "py": "Jiàoshì lǐ chuánchū xuéshēngmen kuàilè de gēshēng.",
+  "vi": "Trong lớp học vọng ra tiếng hát vui vẻ của học sinh.",
+  "en": "The pupils’ happy singing comes out of the classroom.",
+  "words": [
+   "歌声",
+   "教室",
+   "里",
+   "学生",
+   "们",
+   "快乐",
+   "的"
+  ]
+ },
+ "rv_s81_voice_not": {
+  "zh": "你知道吗？教室里传出学生们快乐的歌声。",
+  "py": "Nǐ zhīdào ma? jiàoshì lǐ chuánchū xuéshēngmen kuàilè de gēshēng.",
+  "vi": "Bạn biết không? trong lớp học vọng ra tiếng hát vui vẻ của học sinh.",
+  "en": "Do you know? the pupils’ happy singing comes out of the classroom.",
+  "words": [
+   "歌声",
+   "教室",
+   "里",
+   "学生",
+   "们",
+   "快乐",
+   "的",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_singer": {
+  "zh": "这位年轻的歌手非常受欢迎。",
+  "py": "Zhè wèi niánqīng de gēshǒu fēicháng shòu huānyíng.",
+  "vi": "Người ca sĩ trẻ này rất được yêu thích.",
+  "en": "This young singer is very popular.",
+  "words": [
+   "歌手",
+   "这",
+   "位",
+   "年轻",
+   "的",
+   "非常",
+   "受",
+   "欢迎"
+  ]
+ },
+ "rv_s81_singer_not": {
+  "zh": "你知道吗？这位年轻的歌手非常受欢迎。",
+  "py": "Nǐ zhīdào ma? zhè wèi niánqīng de gēshǒu fēicháng shòu huānyíng.",
+  "vi": "Bạn biết không? người ca sĩ trẻ này rất được yêu thích.",
+  "en": "Do you know? this young singer is very popular.",
+  "words": [
+   "歌手",
+   "这",
+   "位",
+   "年轻",
+   "的",
+   "非常",
+   "受",
+   "欢迎",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_sing": {
+  "zh": "这位歌手昨晚演唱了一首经典老歌。",
+  "py": "Zhè wèi gēshǒu zuówǎn yǎnchàng le yì shǒu jīngdiǎn lǎo gē.",
+  "vi": "Tối qua ca sĩ này đã hát một bài ca cũ kinh điển.",
+  "en": "This singer sang a classic old song last night.",
+  "words": [
+   "演唱",
+   "歌手",
+   "这",
+   "位",
+   "一",
+   "首",
+   "老",
+   "歌"
+  ]
+ },
+ "rv_s81_sing_not": {
+  "zh": "你知道吗？这位歌手昨晚演唱了一首经典老歌。",
+  "py": "Nǐ zhīdào ma? zhè wèi gēshǒu zuówǎn yǎnchàng le yì shǒu jīngdiǎn lǎo gē.",
+  "vi": "Bạn biết không? tối qua ca sĩ này đã hát một bài ca cũ kinh điển.",
+  "en": "Do you know? this singer sang a classic old song last night.",
+  "words": [
+   "演唱",
+   "歌手",
+   "这",
+   "位",
+   "一",
+   "首",
+   "老",
+   "歌",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_ask_song": {
+  "zh": "我想听一首老歌。",
+  "py": "Wǒ xiǎng tīng yì shǒu lǎo gē.",
+  "vi": "Tôi muốn nghe một bài hát cũ.",
+  "en": "I would like to hear an old song.",
+  "words": [
+   "我",
+   "想",
+   "听",
+   "一",
+   "首",
+   "老",
+   "歌"
+  ]
+ },
+ "rv_s81_ask_singer": {
+  "zh": "这位歌手演唱了一首歌。",
+  "py": "Zhè wèi gēshǒu yǎnchàng le yì shǒu gē.",
+  "vi": "Ca sĩ này đã hát một bài.",
+  "en": "This singer sang a song.",
+  "words": [
+   "这",
+   "位",
+   "歌手",
+   "演唱",
+   "一",
+   "首",
+   "歌"
+  ]
+ },
+ "rv_s81_bench": {
+  "zh": "请把椅子放在钢琴前面。",
+  "py": "Qǐng bǎ yǐzi fàng zài gāngqín qiánmiàn.",
+  "vi": "Xin đặt ghế ở phía trước cây đàn piano.",
+  "en": "Please put the chair in front of the piano.",
+  "words": [
+   "请",
+   "把",
+   "椅子",
+   "放",
+   "在",
+   "钢琴",
+   "前面"
+  ]
+ },
+ "rv_s81_show": {
+  "zh": "今天晚上八点开始演出。",
+  "py": "Jīntiān wǎnshang bā diǎn kāishǐ yǎnchū.",
+  "vi": "Tối nay tám giờ bắt đầu biểu diễn.",
+  "en": "The show starts at eight this evening.",
+  "words": [
+   "演出",
+   "今天",
+   "晚上",
+   "八",
+   "点",
+   "开始"
+  ]
+ },
+ "rv_s81_show_not": {
+  "zh": "你知道吗？今天晚上八点开始演出。",
+  "py": "Nǐ zhīdào ma? jīntiān wǎnshang bā diǎn kāishǐ yǎnchū.",
+  "vi": "Bạn biết không? tối nay tám giờ bắt đầu biểu diễn.",
+  "en": "Do you know? the show starts at eight this evening.",
+  "words": [
+   "演出",
+   "今天",
+   "晚上",
+   "八",
+   "点",
+   "开始",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_audience": {
+  "zh": "演出结束后，观众们都在鼓掌。",
+  "py": "Yǎnchū jiéshù hòu, guānzhòngmen dōu zài gǔzhǎng.",
+  "vi": "Sau khi buổi diễn kết thúc, khán giả đều vỗ tay.",
+  "en": "When the show ended, the audience were all clapping.",
+  "words": [
+   "观众",
+   "演出",
+   "结束",
+   "后",
+   "们",
+   "都",
+   "在"
+  ]
+ },
+ "rv_s81_audience_not": {
+  "zh": "你知道吗？演出结束后，观众们都在鼓掌。",
+  "py": "Nǐ zhīdào ma? yǎnchū jiéshù hòu, guānzhòngmen dōu zài gǔzhǎng.",
+  "vi": "Bạn biết không? sau khi buổi diễn kết thúc, khán giả đều vỗ tay.",
+  "en": "Do you know? when the show ended, the audience were all clapping.",
+  "words": [
+   "观众",
+   "演出",
+   "结束",
+   "后",
+   "们",
+   "都",
+   "在",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_watch": {
+  "zh": "昨晚我们一起在家里观看比赛。",
+  "py": "Zuówǎn wǒmen yìqǐ zài jiā lǐ guānkàn bǐsài.",
+  "vi": "Tối qua chúng tôi cùng xem trận đấu ở nhà.",
+  "en": "Last night we watched the match together at home.",
+  "words": [
+   "观看",
+   "我们",
+   "一起",
+   "在",
+   "家",
+   "里",
+   "比赛"
+  ]
+ },
+ "rv_s81_watch_not": {
+  "zh": "你知道吗？昨晚我们一起在家里观看比赛。",
+  "py": "Nǐ zhīdào ma? zuówǎn wǒmen yìqǐ zài jiā lǐ guānkàn bǐsài.",
+  "vi": "Bạn biết không? tối qua chúng tôi cùng xem trận đấu ở nhà.",
+  "en": "Do you know? last night we watched the match together at home.",
+  "words": [
+   "观看",
+   "我们",
+   "一起",
+   "在",
+   "家",
+   "里",
+   "比赛",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_great": {
+  "zh": "昨晚的足球比赛非常精彩。",
+  "py": "Zuówǎn de zúqiú bǐsài fēicháng jīngcǎi.",
+  "vi": "Trận bóng đá tối qua rất đặc sắc.",
+  "en": "Last night’s football match was brilliant.",
+  "words": [
+   "精彩",
+   "足球",
+   "比赛",
+   "非常",
+   "的"
+  ]
+ },
+ "rv_s81_great_not": {
+  "zh": "你知道吗？昨晚的足球比赛非常精彩。",
+  "py": "Nǐ zhīdào ma? zuówǎn de zúqiú bǐsài fēicháng jīngcǎi.",
+  "vi": "Bạn biết không? trận bóng đá tối qua rất đặc sắc.",
+  "en": "Do you know? last night’s football match was brilliant.",
+  "words": [
+   "精彩",
+   "足球",
+   "比赛",
+   "非常",
+   "的",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_play": {
+  "zh": "电视正在播放足球比赛。",
+  "py": "Diànshì zhèngzài bōfàng zúqiú bǐsài.",
+  "vi": "Ti vi đang phát trận bóng đá.",
+  "en": "The television is showing a football match.",
+  "words": [
+   "播放",
+   "电视",
+   "正在",
+   "足球",
+   "比赛"
+  ]
+ },
+ "rv_s81_play_not": {
+  "zh": "你知道吗？电视正在播放足球比赛。",
+  "py": "Nǐ zhīdào ma? diànshì zhèngzài bōfàng zúqiú bǐsài.",
+  "vi": "Bạn biết không? ti vi đang phát trận bóng đá.",
+  "en": "Do you know? the television is showing a football match.",
+  "words": [
+   "播放",
+   "电视",
+   "正在",
+   "足球",
+   "比赛",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_shout": {
+  "zh": "妈妈在楼下喊我们回家吃饭。",
+  "py": "Māma zài lóuxià hǎn wǒmen huí jiā chīfàn.",
+  "vi": "Mẹ ở dưới lầu gọi chúng tôi về nhà ăn cơm.",
+  "en": "Mum is downstairs calling us home to eat.",
+  "words": [
+   "喊",
+   "妈妈",
+   "在",
+   "楼",
+   "下",
+   "我们",
+   "回",
+   "家",
+   "吃",
+   "饭"
+  ]
+ },
+ "rv_s81_shout_not": {
+  "zh": "你知道吗？妈妈在楼下喊我们回家吃饭。",
+  "py": "Nǐ zhīdào ma? māma zài lóuxià hǎn wǒmen huí jiā chīfàn.",
+  "vi": "Bạn biết không? mẹ ở dưới lầu gọi chúng tôi về nhà ăn cơm.",
+  "en": "Do you know? mum is downstairs calling us home to eat.",
+  "words": [
+   "喊",
+   "妈妈",
+   "在",
+   "楼",
+   "下",
+   "我们",
+   "回",
+   "家",
+   "吃",
+   "饭",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_tai": {
+  "zh": "公司新买了三台电脑。",
+  "py": "Gōngsī xīn mǎi le sān tái diànnǎo.",
+  "vi": "Công ty mới mua ba chiếc máy tính.",
+  "en": "The company has just bought three computers.",
+  "words": [
+   "台",
+   "公司",
+   "新",
+   "买",
+   "了",
+   "三",
+   "电脑"
+  ]
+ },
+ "rv_s81_tai_not": {
+  "zh": "你知道吗？公司新买了三台电脑。",
+  "py": "Nǐ zhīdào ma? gōngsī xīn mǎi le sān tái diànnǎo.",
+  "vi": "Bạn biết không? công ty mới mua ba chiếc máy tính.",
+  "en": "Do you know? the company has just bought three computers.",
+  "words": [
+   "台",
+   "公司",
+   "新",
+   "买",
+   "了",
+   "三",
+   "电脑",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_ask_play": {
+  "zh": "这台电脑正在播放比赛。",
+  "py": "Zhè tái diànnǎo zhèngzài bōfàng bǐsài.",
+  "vi": "Cái máy tính này đang phát trận đấu.",
+  "en": "This computer is playing the match.",
+  "words": [
+   "这",
+   "台",
+   "电脑",
+   "正在",
+   "播放",
+   "比赛"
+  ]
+ },
+ "rv_s81_ask_watch": {
+  "zh": "观众们正在观看精彩的演出。",
+  "py": "Guānzhòngmen zhèngzài guānkàn jīngcǎi de yǎnchū.",
+  "vi": "Khán giả đang xem buổi biểu diễn đặc sắc.",
+  "en": "The audience are watching a brilliant show.",
+  "words": [
+   "观众",
+   "们",
+   "正在",
+   "观看",
+   "精彩",
+   "的",
+   "演出"
+  ]
+ },
+ "rv_s81_ask_shout": {
+  "zh": "妈妈在楼下喊我们。",
+  "py": "Māma zài lóuxià hǎn wǒmen.",
+  "vi": "Mẹ ở dưới lầu gọi chúng tôi.",
+  "en": "Mum is calling us from downstairs.",
+  "words": [
+   "妈妈",
+   "在",
+   "楼",
+   "下",
+   "喊",
+   "我们"
+  ]
+ },
+ "rv_s81_to_right": {
+  "zh": "右边那台在播放掌声，请把它停下来。",
+  "py": "Yòubian nà tái zài bōfàng zhǎngshēng, qǐng bǎ tā tíng xiàlái.",
+  "vi": "Máy bên phải đang phát tiếng vỗ tay, xin cho nó dừng lại.",
+  "en": "The one on the right is playing applause. Please stop it.",
+  "words": [
+   "右边",
+   "那",
+   "台",
+   "在",
+   "播放",
+   "请",
+   "把",
+   "它",
+   "停",
+   "下来"
+  ]
+ },
+ "rv_s81_to_right_not": {
+  "zh": "麻烦你，右边那台在播放掌声，请把它停下来。",
+  "py": "Máfan nǐ, yòubian nà tái zài bōfàng zhǎngshēng, qǐng bǎ tā tíng xiàlái.",
+  "vi": "Làm phiền bạn, máy bên phải đang phát tiếng vỗ tay, xin cho nó dừng lại.",
+  "en": "Sorry to trouble you, the one on the right is playing applause. Please stop it.",
+  "words": [
+   "右边",
+   "那",
+   "台",
+   "在",
+   "播放",
+   "请",
+   "把",
+   "它",
+   "停",
+   "下来",
+   "麻烦",
+   "你"
+  ]
+ },
+ "rv_s81_to_left": {
+  "zh": "左边那台是演出的音乐，请现在播放。",
+  "py": "Zuǒbian nà tái shì yǎnchū de yīnyuè, qǐng xiànzài bōfàng.",
+  "vi": "Máy bên trái là nhạc của buổi diễn, xin phát ngay bây giờ.",
+  "en": "The one on the left has the music for the show. Please play it now.",
+  "words": [
+   "左边",
+   "那",
+   "台",
+   "是",
+   "演出",
+   "的",
+   "音乐",
+   "请",
+   "现在",
+   "播放"
+  ]
+ },
+ "rv_s81_to_left_not": {
+  "zh": "麻烦你，左边那台是演出的音乐，请现在播放。",
+  "py": "Máfan nǐ, zuǒbian nà tái shì yǎnchū de yīnyuè, qǐng xiànzài bōfàng.",
+  "vi": "Làm phiền bạn, máy bên trái là nhạc của buổi diễn, xin phát ngay bây giờ.",
+  "en": "Sorry to trouble you, the one on the left has the music for the show. Please play it now.",
+  "words": [
+   "左边",
+   "那",
+   "台",
+   "是",
+   "演出",
+   "的",
+   "音乐",
+   "请",
+   "现在",
+   "播放",
+   "麻烦",
+   "你"
+  ]
+ },
+ "rv_s81_to_call": {
+  "zh": "请喊观众们回到座位上。",
+  "py": "Qǐng hǎn guānzhòngmen huí dào zuòwèi shàng.",
+  "vi": "Xin gọi khán giả trở về chỗ ngồi.",
+  "en": "Please call the audience back to their seats.",
+  "words": [
+   "请",
+   "喊",
+   "观众",
+   "们",
+   "回",
+   "到",
+   "座位",
+   "上"
+  ]
+ },
+ "rv_s81_to_call_not": {
+  "zh": "麻烦你，请喊观众们回到座位上。",
+  "py": "Máfan nǐ, qǐng hǎn guānzhòngmen huí dào zuòwèi shàng.",
+  "vi": "Làm phiền bạn, xin gọi khán giả trở về chỗ ngồi.",
+  "en": "Sorry to trouble you, please call the audience back to their seats.",
+  "words": [
+   "请",
+   "喊",
+   "观众",
+   "们",
+   "回",
+   "到",
+   "座位",
+   "上",
+   "麻烦",
+   "你"
+  ]
+ },
+ "rv_s81_moved": {
+  "zh": "听到这个好消息，她非常激动。",
+  "py": "Tīngdào zhège hǎo xiāoxi, tā fēicháng jīdòng.",
+  "vi": "Nghe tin vui này, cô ấy vô cùng xúc động.",
+  "en": "On hearing the good news, she was very moved.",
+  "words": [
+   "激动",
+   "听",
+   "到",
+   "这个",
+   "好",
+   "消息",
+   "她",
+   "非常"
+  ]
+ },
+ "rv_s81_moved_not": {
+  "zh": "你知道吗？听到这个好消息，她非常激动。",
+  "py": "Nǐ zhīdào ma? tīngdào zhège hǎo xiāoxi, tā fēicháng jīdòng.",
+  "vi": "Bạn biết không? nghe tin vui này, cô ấy vô cùng xúc động.",
+  "en": "Do you know? on hearing the good news, she was very moved.",
+  "words": [
+   "激动",
+   "听",
+   "到",
+   "这个",
+   "好",
+   "消息",
+   "她",
+   "非常",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_excite": {
+  "zh": "听到比赛赢了，大家都很兴奋。",
+  "py": "Tīngdào bǐsài yíng le, dàjiā dōu hěn xīngfèn.",
+  "vi": "Nghe tin thắng trận, mọi người đều phấn khích.",
+  "en": "Hearing that we had won the match, everybody was excited.",
+  "words": [
+   "兴奋",
+   "听",
+   "到",
+   "比赛",
+   "了",
+   "大家",
+   "都",
+   "很"
+  ]
+ },
+ "rv_s81_excite_not": {
+  "zh": "你知道吗？听到比赛赢了，大家都很兴奋。",
+  "py": "Nǐ zhīdào ma? tīngdào bǐsài yíng le, dàjiā dōu hěn xīngfèn.",
+  "vi": "Bạn biết không? nghe tin thắng trận, mọi người đều phấn khích.",
+  "en": "Do you know? hearing that we had won the match, everybody was excited.",
+  "words": [
+   "兴奋",
+   "听",
+   "到",
+   "比赛",
+   "了",
+   "大家",
+   "都",
+   "很",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_fierce": {
+  "zh": "他中文说得真厉害，像本地人一样。",
+  "py": "Tā Zhōngwén shuō de zhēn lìhai, xiàng běndì rén yíyàng.",
+  "vi": "Anh ấy nói tiếng Trung giỏi thật, giống như người bản địa.",
+  "en": "He speaks Chinese amazingly well, like a local.",
+  "words": [
+   "厉害",
+   "他",
+   "中文",
+   "说",
+   "得",
+   "真",
+   "人",
+   "一样"
+  ]
+ },
+ "rv_s81_fierce_not": {
+  "zh": "你知道吗？他中文说得真厉害，像本地人一样。",
+  "py": "Nǐ zhīdào ma? tā Zhōngwén shuō de zhēn lìhai, xiàng běndì rén yíyàng.",
+  "vi": "Bạn biết không? anh ấy nói tiếng Trung giỏi thật, giống như người bản địa.",
+  "en": "Do you know? he speaks Chinese amazingly well, like a local.",
+  "words": [
+   "厉害",
+   "他",
+   "中文",
+   "说",
+   "得",
+   "真",
+   "人",
+   "一样",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_bang": {
+  "zh": "你做的蛋糕真棒！",
+  "py": "Nǐ zuò de dàngāo zhēn bàng!",
+  "vi": "Bánh bạn làm tuyệt thật!",
+  "en": "The cake you made is great!",
+  "words": [
+   "棒",
+   "你",
+   "做",
+   "的",
+   "蛋糕",
+   "真"
+  ]
+ },
+ "rv_s81_bang_not": {
+  "zh": "你知道吗？你做的蛋糕真棒！",
+  "py": "Nǐ zhīdào ma? nǐ zuò de dàngāo zhēn bàng!",
+  "vi": "Bạn biết không? bánh bạn làm tuyệt thật!",
+  "en": "Do you know? the cake you made is great!",
+  "words": [
+   "棒",
+   "你",
+   "做",
+   "的",
+   "蛋糕",
+   "真",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_smug": {
+  "zh": "这次考试成绩很好，他有点儿得意。",
+  "py": "Zhè cì kǎoshì chéngjì hěn hǎo, tā yǒudiǎnr déyì.",
+  "vi": "Lần thi này điểm rất cao, cậu ấy hơi đắc ý.",
+  "en": "He did very well in the exam and is a bit pleased with himself.",
+  "words": [
+   "得意",
+   "这",
+   "次",
+   "考试",
+   "成绩",
+   "很",
+   "好",
+   "他",
+   "有点儿"
+  ]
+ },
+ "rv_s81_smug_not": {
+  "zh": "你知道吗？这次考试成绩很好，他有点儿得意。",
+  "py": "Nǐ zhīdào ma? zhè cì kǎoshì chéngjì hěn hǎo, tā yǒudiǎnr déyì.",
+  "vi": "Bạn biết không? lần thi này điểm rất cao, cậu ấy hơi đắc ý.",
+  "en": "Do you know? he did very well in the exam and is a bit pleased with himself.",
+  "words": [
+   "得意",
+   "这",
+   "次",
+   "考试",
+   "成绩",
+   "很",
+   "好",
+   "他",
+   "有点儿",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_pride": {
+  "zh": "爸爸妈妈都为你感到骄傲。",
+  "py": "Bàba māma dōu wèi nǐ gǎndào jiāo’ào.",
+  "vi": "Bố mẹ đều tự hào về con.",
+  "en": "Mum and Dad are both proud of you.",
+  "words": [
+   "骄傲",
+   "爸爸",
+   "妈妈",
+   "都",
+   "为",
+   "你"
+  ]
+ },
+ "rv_s81_pride_not": {
+  "zh": "你知道吗？爸爸妈妈都为你感到骄傲。",
+  "py": "Nǐ zhīdào ma? bàba māma dōu wèi nǐ gǎndào jiāo’ào.",
+  "vi": "Bạn biết không? bố mẹ đều tự hào về con.",
+  "en": "Do you know? mum and Dad are both proud of you.",
+  "words": [
+   "骄傲",
+   "爸爸",
+   "妈妈",
+   "都",
+   "为",
+   "你",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_ask_moved": {
+  "zh": "听到好消息，她非常激动。",
+  "py": "Tīngdào hǎo xiāoxi, tā fēicháng jīdòng.",
+  "vi": "Nghe tin vui, cô ấy vô cùng xúc động.",
+  "en": "Hearing good news, she was very moved.",
+  "words": [
+   "听",
+   "到",
+   "好",
+   "消息",
+   "她",
+   "非常",
+   "激动"
+  ]
+ },
+ "rv_s81_ask_excite": {
+  "zh": "看到比赛，大家都很兴奋。",
+  "py": "Kàndào bǐsài, dàjiā dōu hěn xīngfèn.",
+  "vi": "Nhìn thấy trận đấu, mọi người đều phấn khích.",
+  "en": "Seeing the match, everybody was excited.",
+  "words": [
+   "看",
+   "到",
+   "比赛",
+   "大家",
+   "都",
+   "很",
+   "兴奋"
+  ]
+ },
+ "rv_s81_ask_pride": {
+  "zh": "爸爸妈妈为你感到骄傲。",
+  "py": "Bàba māma wèi nǐ gǎndào jiāo’ào.",
+  "vi": "Bố mẹ tự hào về con.",
+  "en": "Mum and Dad are proud of you.",
+  "words": [
+   "爸爸",
+   "妈妈",
+   "为",
+   "你",
+   "骄傲"
+  ]
+ },
+ "rv_s81_to_pride": {
+  "zh": "我为她感到骄傲！",
+  "py": "Wǒ wèi tā gǎndào jiāo’ào!",
+  "vi": "Tôi tự hào về cô ấy!",
+  "en": "I am proud of her!",
+  "words": [
+   "骄傲",
+   "我",
+   "为",
+   "她"
+  ]
+ },
+ "rv_s81_to_pride_not": {
+  "zh": "你知道吗？我为她感到骄傲！",
+  "py": "Nǐ zhīdào ma? wǒ wèi tā gǎndào jiāo’ào!",
+  "vi": "Bạn biết không? tôi tự hào về cô ấy!",
+  "en": "Do you know? I am proud of her!",
+  "words": [
+   "骄傲",
+   "我",
+   "为",
+   "她",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_to_moved": {
+  "zh": "听到大家鼓掌，她太激动了。",
+  "py": "Tīngdào dàjiā gǔzhǎng, tā tài jīdòng le.",
+  "vi": "Nghe mọi người vỗ tay, cô ấy xúc động quá.",
+  "en": "When she heard everybody clapping, she was so moved.",
+  "words": [
+   "激动",
+   "听",
+   "到",
+   "大家",
+   "她",
+   "太",
+   "了"
+  ]
+ },
+ "rv_s81_to_moved_not": {
+  "zh": "你知道吗？听到大家鼓掌，她太激动了。",
+  "py": "Nǐ zhīdào ma? tīngdào dàjiā gǔzhǎng, tā tài jīdòng le.",
+  "vi": "Bạn biết không? nghe mọi người vỗ tay, cô ấy xúc động quá.",
+  "en": "Do you know? when she heard everybody clapping, she was so moved.",
+  "words": [
+   "激动",
+   "听",
+   "到",
+   "大家",
+   "她",
+   "太",
+   "了",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_to_smug": {
+  "zh": "你看他，多得意啊！",
+  "py": "Nǐ kàn tā, duō déyì a!",
+  "vi": "Nhìn cậu ấy kìa, đắc ý chưa!",
+  "en": "Look at him, how pleased with himself he is!",
+  "words": [
+   "得意",
+   "你",
+   "看",
+   "他",
+   "多"
+  ]
+ },
+ "rv_s81_to_smug_not": {
+  "zh": "你知道吗？你看他，多得意啊！",
+  "py": "Nǐ zhīdào ma? nǐ kàn tā, duō déyì a!",
+  "vi": "Bạn biết không? nhìn cậu ấy kìa, đắc ý chưa!",
+  "en": "Do you know? look at him, how pleased with himself he is!",
+  "words": [
+   "得意",
+   "你",
+   "看",
+   "他",
+   "多",
+   "你",
+   "知道",
+   "吗"
+  ]
+ },
+ "rv_s81_to_bang": {
+  "zh": "唱得太棒了！",
+  "py": "Chàng de tài bàng le!",
+  "vi": "Hát tuyệt quá!",
+  "en": "That was wonderful singing!",
+  "words": [
+   "棒",
+   "唱",
+   "太",
+   "了"
+  ]
+ },
+ "rv_s81_to_bang_not": {
+  "zh": "你知道吗？唱得太棒了！",
+  "py": "Nǐ zhīdào ma? chàng de tài bàng le!",
+  "vi": "Bạn biết không? hát tuyệt quá!",
+  "en": "Do you know? that was wonderful singing!",
+  "words": [
+   "棒",
+   "唱",
+   "太",
+   "了",
+   "你",
+   "知道",
+   "吗"
+  ]
+ }
+}

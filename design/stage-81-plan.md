@@ -92,7 +92,7 @@ The wire carries cues from the play next door. A stagehand thought this hall was
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-81`. Run `node tools/handover/handover.mjs claim 81 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage81.ts`, focused test `tests/integration/land4stage81.spec.ts`. Put `design/stage-81-plan.md` in the first three lines of the module. Use `rv_s81_` for local dialogue and `rv_s81a_`, `rv_s81b_`, `rv_s81c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s80c_end` → `rv_s81a_intro`. Verify the live exit of Stage 80. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 80 (`rv_s80c_end -> rv_s81a_intro`).
 - **Exit** · `rv_s81c_end` → rv_s82a_intro. Let the Stage 82 owner wire the next link. Keep Rest available.
 - **Specific test** · Use original spoken cues and simple effects. Never ask the learner to identify a tune.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.
