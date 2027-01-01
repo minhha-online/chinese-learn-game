@@ -84,7 +84,7 @@ export const recorded = (zh: string): boolean => !!fileOf(zh);
 
 const clips = new Map<string, AudioBuffer>();
 let playing: { stop?: () => void } | null = null;
-function hush(): void { playing?.stop?.(); playing = null; if (window.speechSynthesis) speechSynthesis.cancel(); }
+export function hush(): void { playing?.stop?.(); playing = null; if (window.speechSynthesis) speechSynthesis.cancel(); }
 
 async function bytes(url: string): Promise<ArrayBuffer> {
   // The single file carries its sound inside; a page may be refused fetch() on that, so it is unpacked here.

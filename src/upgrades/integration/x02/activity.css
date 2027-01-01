@@ -1,0 +1,3 @@
+/* The window of "Today's practice" while it shows one of the two activities (x02): the activity brings its own frame. */
+#path.activity { padding: 0; border: 0; background: transparent; }
+#path.activity > div > section { width: 100%; max-height: calc(100vh - 20px); max-height: calc(100dvh - 20px); }

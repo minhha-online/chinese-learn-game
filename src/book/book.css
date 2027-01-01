@@ -34,4 +34,6 @@
 #book .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%; } #book .choices button { font-size: 24px; min-height: 52px; }
 #book .choices button.right { background: #1f6f5a; border-color: #8fe0c8; color: #fff; opacity: 1; } #book .choices button.wrong { background: #7a1c2c; color: #fff; }
 #book .sentence { font-size: 28px; line-height: 1.5; color: #fff4d2; }
+/* A word is kept on one row by a span (rich(), src/play/panel.ts), which is not one of the card's labels. */
+#book .card .sentence span { display: inline; font-size: inherit; }
 #book canvas.sheet { width: min(320px, 100%, 40vh); aspect-ratio: 1; border-radius: 10px; touch-action: none; }

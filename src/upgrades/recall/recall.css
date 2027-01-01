@@ -11,3 +11,4 @@
 .u02 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin: 10px 0; } .u02 .choices button { font-size: 20px; }
 .u02 .hint, .u02 .explain { padding: 8px 12px; border: 1px solid #c9862a; border-radius: 10px; }
 @media (max-width: 640px) { .u02 { padding: 10px 12px 12px; font-size: 16px; } .u02 .zh { font-size: 28px; } }
+.u02 svg.hz { display: inline-block; height: 1em; vertical-align: -.13em; fill: currentColor; }

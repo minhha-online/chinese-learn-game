@@ -1,0 +1,34 @@
+[
+  {
+    "id": "hsk1_t0001",
+    "hsk_level": 1,
+    "level1": {
+      "vi": "Thông tin cơ bản",
+      "en": "Basic information"
+    },
+    "level2": {
+      "vi": "Thông tin cá nhân",
+      "en": "Personal information"
+    },
+    "level3": {
+      "vi": "Họ tên, quốc tịch, tuổi, sở thích",
+      "en": "Name, nationality, age, hobbies"
+    }
+  },
+  {
+    "id": "hsk1_t0002",
+    "hsk_level": 1,
+    "level1": {
+      "vi": "Đời sống hằng ngày",
+      "en": "Daily life"
+    },
+    "level2": {
+      "vi": "Mua sắm",
+      "en": "Shopping"
+    },
+    "level3": {
+      "vi": "Hỏi giá và trả tiền",
+      "en": "Asking the price and paying"
+    }
+  }
+]

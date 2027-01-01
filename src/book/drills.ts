@@ -11,6 +11,8 @@ import { RULES, T, V, recorder, save, store, today } from '../play/play';
 import { dialog, el, esc, own } from './ui';
 import { writing } from './write';
 import { choiceOf, type Choice } from '../upgrades/integration/x01/choice';
+import { FIT_NAME, fitRound, freshFor } from '../efficiency/i01/host';
+import type { Fresh } from '../efficiency/i01/fresh';
 
 export const DRILLS = [
   ['tone', V('Thanh điệu', 'Tones')], ['lookalike', V('Chữ dễ nhầm', 'Lookalike characters')],
@@ -41,20 +43,36 @@ export interface Ways {
   end: (round: Round, retry: (ids: readonly string[]) => void) => void;
 }
 
-/** Runs an exercise over the least known of these words. */
-export function drill(kind: Exercise, ids: readonly string[], ways: Ways): void {
-  const round = newRound(deal(eligible(kind, ids), save, ROUND));
-  const title = T(DRILLS.find(d => d[0] === kind)![1]);
-  const finish = (): void => ways.end(round, missed => drill(kind, missed, ways));
+/** Every exercise this word can have. */
+const waysFor = (id: string): Exercise[] => DRILLS.map(d => d[0]).filter(kind => eligible(kind, [id]).length);
+
+/** The words that some exercise can ask about. With no sound a word that has only its tones stays out of a mixed round. */
+export const fitting = (ids: readonly string[]): string[] => ids.filter(id => {
+  const w = book.byId.get(id)!;
+  return waysFor(id).some(kind => kind !== 'tone' || canHear(book.key(w)));
+});
+
+/** Runs an exercise over the least known of these words. fit: each word gets the exercise that suits it (I01). */
+export function drill(way: Exercise | 'fit', ids: readonly string[], ways: Ways): void {
+  const round = newRound(deal(way === 'fit' ? fitting(ids) : eligible(way, ids), save, ROUND));
+  const title = T(way === 'fit' ? FIT_NAME : DRILLS.find(d => d[0] === way)![1]);
+  const suit = way === 'fit' ? fitRound(waysFor) : null;
+  const finish = (): void => ways.end(round, missed => drill(way, missed, ways));
   const settle = (rating: 0 | 1 | 2): void => { rate(round, save, rating, today(), RULES.reviewDays); practised(save, today()); store(); };
   const next = (): void => {
     const id = round.queue[0];
     if (id === undefined) return finish();
     const w = book.byId.get(id)!, body = el('div', '', { className: 'one card drill' });
+    const kind: Exercise = suit ? suit(w) : way as Exercise;
+    body.dataset.asks = kind;
     body.append(el('p', `${done(round) + 1}/${round.total}`, { className: 'count' }));
     // What the exercise asked, for the record of learning: a tone picked with no sound is read, not heard.
     if (kind === 'write') writing(w, body, r => { recorder.exercised(id, 'T13', r === 2, r === 1); settle(r); next(); });
-    else choosing(kind, w, question(kind, w, poolOf())!, body, (right, choice) => { recorder.exercised(id, kind === 'tone' ? canHear(book.key(w)) ? 'T2' : 'T5' : kind === 'lookalike' ? 'T5' : 'T4', right, false, choice); settle(right ? 2 : 0); }, next);
+    // E05 (I01): a word of the gap sentence may be met somewhere new; with none that fits, its own example is asked.
+    else {
+      const other = kind === 'sentence' ? freshFor(w) : null;
+      choosing(kind, w, other?.question ?? question(kind, w, poolOf())!, body, (right, choice) => { recorder.exercised(id, kind === 'tone' ? canHear(book.key(w)) ? 'T2' : 'T5' : kind === 'lookalike' ? 'T5' : 'T4', right, false, choice); settle(right ? 2 : 0); }, next, other);
+    }
     body.append(own(esc(T(V('Dừng lại', 'Stop'))), finish, 'stop'));
     dialog.replaceChildren(ways.head(title), body);
     (body.querySelector<HTMLElement>('[data-choice], .hint') ?? body.querySelector<HTMLElement>('button'))?.focus();
@@ -63,7 +81,7 @@ export function drill(kind: Exercise, ids: readonly string[], ways: Ways): void 
   next();
 }
 
-function choosing(kind: Drill, w: Word, q: Question, body: HTMLElement, answer: (right: boolean, choice?: Choice) => void, next: () => void): void {
+function choosing(kind: Drill, w: Word, q: Question, body: HTMLElement, answer: (right: boolean, choice?: Choice) => void, next: () => void, other?: Fresh | null): void {
   const key = book.key(w), mean = esc(T(w.meaning));
   /** The id an option stands for, unless it is no word of the lists, or characters that are two words. */
   const idFor = (option: string): string | undefined => { const x = option === w.hanzi ? w : book.find(option); return x && (x === w || !book.shared(x)) ? x.id : undefined; };
@@ -75,7 +93,8 @@ function choosing(kind: Drill, w: Word, q: Question, body: HTMLElement, answer: 
   } else if (kind === 'lookalike') {
     body.append(el('div', esc(w.pinyin), { className: 'p' }), el('div', mean, { className: 'm' }), el('p', esc(T(V('Chữ nào đúng?', 'Which one is it?'))), { className: 'note' }));
   } else {
-    body.append(el('div', rich(gapped(w)!), { className: 'sentence', lang: 'zh' }), el('div', esc(T(w.example.meaning)), { className: 'm' }));
+    body.append(el('div', rich(other?.sentence ?? gapped(w)!), { className: 'sentence', lang: 'zh' }), el('div', esc(T(other?.meaning ?? w.example.meaning)), { className: 'm' }));
+    if (other) body.dataset.context = other.id;
   }
   const choices = el('div', '', { className: 'choices' }), said = el('p', '', { className: 'note' });
   said.setAttribute('role', 'status');

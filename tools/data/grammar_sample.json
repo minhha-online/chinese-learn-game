@@ -1,0 +1,64 @@
+[
+  {
+    "id": "hsk1_g0001",
+    "hsk_level": 1,
+    "category": {
+      "vi": "Từ loại › Động từ › Động từ năng nguyện",
+      "en": "Parts of speech › Verbs › Modal verbs"
+    },
+    "point": "会",
+    "meaning": {
+      "vi": "biết làm gì nhờ đã học; cũng dùng để đoán việc sẽ xảy ra",
+      "en": "can, through having learned; also says that something will probably happen"
+    },
+    "structure": {
+      "vi": "会 + động từ; phủ định: 不会",
+      "en": "会 + verb; negative: 不会"
+    },
+    "examples": [
+      {
+        "hanzi": "我会说汉语。",
+        "pinyin": "Wǒ huì shuō Hànyǔ.",
+        "meaning": {
+          "vi": "Tôi biết nói tiếng Trung.",
+          "en": "I can speak Chinese."
+        }
+      },
+      {
+        "hanzi": "他不会做饭。",
+        "pinyin": "Tā bú huì zuò fàn.",
+        "meaning": {
+          "vi": "Anh ấy không biết nấu ăn.",
+          "en": "He cannot cook."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hsk1_g0002",
+    "hsk_level": 1,
+    "category": {
+      "vi": "Trạng thái của hành động",
+      "en": "Aspect"
+    },
+    "point": "完成态",
+    "meaning": {
+      "vi": "nói rằng hành động đã hoàn thành",
+      "en": "says that an action has been completed"
+    },
+    "structure": {
+      "vi": "động từ + 了 + tân ngữ",
+      "en": "verb + 了 + object"
+    },
+    "examples": [
+      {
+        "hanzi": "我买了一本书。",
+        "pinyin": "Wǒ mǎile yì běn shū.",
+        "meaning": {
+          "vi": "Tôi đã mua một quyển sách.",
+          "en": "I bought a book."
+        }
+      }
+    ]
+  }
+]
