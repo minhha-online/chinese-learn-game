@@ -1,0 +1,3 @@
+[
+  {"id": "buy-station-twin", "wordId": "hsk1_0116", "scene": "stall", "pattern": "twin", "words": ["我", "想", "＿", "两", "张", "画"], "prompt": "我想＿两张画。", "pinyin": "Wǒ xiǎng ＿ liǎng zhāng huà.", "meaning": {"vi": "Tôi muốn mua hai bức tranh.", "en": "I want to buy two pictures."}, "why": {"vi": "Ở quầy vé, ta mua vé.", "en": "At a ticket window you buy tickets."}, "accepted": ["买"], "wrong": ["喝", "睡觉", "唱"], "requires": ["hsk1_0221", "hsk1_0229", "hsk1_0111", "hsk3_0465", "hsk2_0056"], "needs": {"sound": false, "writing": false}}
+]
