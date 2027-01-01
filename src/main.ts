@@ -71,6 +71,7 @@ import './stages/land4stage86';
 import './stages/land4stage87';
 import './stages/land4stage88';
 import './stages/land4stage89';
+import './stages/land4stage94';
 import './stages/land4stage90';
 import './stages/land4stage91';
 import './stages/land4stage92';

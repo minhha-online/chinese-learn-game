@@ -162,8 +162,8 @@ class Speaker:
         if "赢得" in text:  # to earn, yíngdé: the tool makes the 得 light, as behind a verb
             return self.read(text).replace("应2ㄉㄜ5", "应2ㄉㄜ2")
         for word, short, full in (("活泼", "ㄏ我2ㄆㄛ5", "ㄏ我2ㄆㄛ1"), ("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1"), ("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4")):
-        # 肚子 is the belly, dùzi; the tool reads dǔzi, which is tripe.
-        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄉㄨ3ㄗㄭ5", "ㄉㄨ4ㄗㄭ5")
+        # 肚子 is the belly, dùzi; the tool reads dǔzi, which is tripe. 熟悉 ends in the full xī that the word list writes.
+        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄉㄨ3ㄗㄭ5", "ㄉㄨ4ㄗㄭ5").replace("ㄕㄨ2ㄒㄧ5", "ㄕㄨ2ㄒㄧ1")
         if "种了" in text:  # planted, zhòng, not zhǒng, a kind
             return self.read(text).replace("ㄓ中3/ㄌㄜ5", "ㄓ中4/ㄌㄜ5").replace("ㄌㄧ2ㄓ中4", "ㄌㄧ3ㄓ中4")
         # 数 is the verb shǔ, to count, in these two; the tool reads the noun shù.

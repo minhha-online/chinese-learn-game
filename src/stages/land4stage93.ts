@@ -655,7 +655,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Đếm đủ ngày, hai mép giấy khớp lại và con cá liền đuôi. Ngày lá thư đầu tiên bị bỏ lỡ hiện ra.', 'With the days counted, the two edges meet and the fish has its tail. The day of the first missed reply appears.'),
   }))),
   rv_s93c_end: kitchen({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(DIARY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s94a_intro', watch: () => ROOM, card: () => wonCard(DIARY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s93a_intro') }],
     enter: () => { show('dyfishok', -2.4, -2.8, 1); cook(.4, -2.6, { r: .1 }); show('dydiary', 2.8, -3, .9); place(5, .7); tomorrow(...DIARY_C); sfx.win(); later(.6, () => say(lineOf('rv_s93_apart'))); },
     say: V('一个朋友搬到了东边，一个留在这里: người chuyển sang bờ đông, người ở lại. Vì sao cả hai thôi viết? Chơi lại chặng này, hay nghỉ ở đây?', '一个朋友搬到了东边，一个留在这里: one moved to the east bank and one stayed. Why did they both stop writing? Play this stage again, or rest here?'),

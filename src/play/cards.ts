@@ -1537,6 +1537,27 @@ export const PICTURES: Record<string, Picture> = {
   基础: W('<path d="M10 72H36V90H10ZM37 72H63V90H37ZM64 72H90V90H64ZM24 54H50V72H24ZM50 54H76V72H50ZM30 36L50 10L70 36Z"/>', '基 nền + 础 đá tảng: NỀN TẢNG.', '基 a base + 础 a footing stone: a FOUNDATION.'),
   基本: W('<path d="M50 10V76M24 30H76M50 34L26 60M50 34L74 60M36 66H64M10 90H90"/>', '基 nền + 本 gốc: CƠ BẢN.', '基 a base + 本 a root: BASIC.'),
   知识: W('<path d="M50 8A22 22 0 0 1 62 48V56H38V48A22 22 0 0 1 50 8ZM40 64H60M18 10L26 18M82 10L74 18M14 72L50 66L86 72V92L50 86L14 92Z"/>', '知 biết + 识 nhận ra: KIẾN THỨC.', '知 to know + 识 to recognise: KNOWLEDGE.'),
+  // Stage 94, The two ends of a letter (HSK 4).
+  男士: W('<path d="M50 11A13 13 0 1 0 51 11M22 90Q22 46 50 46Q78 46 78 90M50 52V76M42 52L50 60L58 52"/>', '男 đàn ông + 士 người có học: QUÝ ÔNG.', '男 man + 士 a learned man: a GENTLEMAN.'),
+  男性: W('<path d="M40 32A22 22 0 1 0 41 32M56 40L84 14M62 14H84V36"/>', '男 nam + 性 giới: NAM GIỚI.', '男 male + 性 sex: MALE.'),
+  女性: W('<path d="M50 12A22 22 0 1 0 51 12M50 56V92M34 76H66"/>', '女 nữ + 性 giới: NỮ GIỚI.', '女 female + 性 sex: FEMALE.'),
+  性别: W('<path d="M20 18H80V82H20ZM32 40L42 50L58 32M32 66H68"/>', '性 giới + 别 phân biệt: GIỚI TÍNH.', '性 sex + 别 to tell apart: GENDER.'),
+  性格: W('<path d="M50 12A18 18 0 1 0 51 12M14 88Q14 58 50 58Q86 58 86 88M42 26L43 27M57 26L58 27M40 34Q50 44 60 34"/>', '性 bản tính + 格 khuôn: TÍNH CÁCH.', '性 nature + 格 a frame: PERSONALITY.'),
+  害羞: W('<path d="M50 16A34 34 0 1 0 51 16M36 42L37 43M63 42L64 43M22 58L34 64M66 64L78 58M42 68Q50 62 58 68"/>', '害 e sợ + 羞 thẹn: NGẠI NGÙNG.', '害 to fear + 羞 bashful: SHY.'),
+  脾气: W('<path d="M50 90Q22 78 30 52Q42 58 44 46Q38 26 58 10Q54 34 70 44Q84 70 50 90Z"/>', '脾 tì + 气 khí: TÍNH KHÍ.', '脾 the spleen + 气 breath: a TEMPER.'),
+  耐心: W('<path d="M50 14A36 36 0 1 0 51 14M50 26V50L68 62"/>', '耐 chịu + 心 lòng: KIÊN NHẪN.', '耐 to bear + 心 heart: PATIENCE.'),
+  态度: W('<path d="M14 86H86M26 86V34L50 14L74 34V86M38 56L46 64L64 46"/>', '态 dáng vẻ + 度 mức: THÁI ĐỘ.', '态 manner + 度 degree: an ATTITUDE.'),
+  友好: W('<path d="M28 13A11 11 0 1 0 29 13M72 13A11 11 0 1 0 73 13M10 86Q10 46 28 46Q38 46 46 58M90 86Q90 46 72 46Q62 46 54 58M38 66H62"/>', '友 bạn + 好 tốt: THÂN THIỆN.', '友 friend + 好 good: FRIENDLY.'),
+  友情: W('<path d="M50 84L22 56Q10 40 24 28Q40 18 50 36Q60 18 76 28Q90 40 78 56ZM8 92H92"/>', '友 bạn + 情 tình: TÌNH BẠN.', '友 friend + 情 feeling: FRIENDSHIP.'),
+  友谊: W('<path d="M24 40L50 14L76 40L50 78ZM10 86Q30 70 50 86Q70 70 90 86"/>', '友 bạn + 谊 tình nghĩa: TÌNH HỮU NGHỊ.', '友 friend + 谊 goodwill: FRIENDSHIP.'),
+  熟: W('<path d="M50 16A28 28 0 1 0 51 16M50 16Q52 6 62 8M22 82L18 92M40 82L38 92M60 82L62 92M78 82L82 92"/>', '熟: chín, rồi thành THÂN QUEN.', '熟: ripe, and so FAMILIAR.'),
+  熟悉: W('<path d="M14 24L50 14L86 24V82L50 72L14 82ZM50 14V72M24 42H40M60 42H76"/>', '熟 quen + 悉 biết rõ: QUEN THUỘC.', '熟 well known + 悉 to know all of: FAMILIAR.'),
+  互相: W('<path d="M16 36H74L60 22M84 64H26L40 78"/>', '互 qua lại + 相 nhau: LẪN NHAU.', '互 mutual + 相 one another: EACH OTHER.'),
+  相互: W('<path d="M24 36A14 14 0 1 0 25 36M76 36A14 14 0 1 0 77 36M34 34Q50 16 66 34L56 34M66 66Q50 84 34 66L44 66"/>', '相 nhau + 互 qua lại: LẪN NHAU.', '相 one another + 互 mutual: MUTUALLY.'),
+  对方: W('<path d="M50 8V92M10 50H38L28 40M38 50L28 60M74 24A12 12 0 1 0 75 24M58 82Q58 56 74 56Q90 56 90 82"/>', '对 đối diện + 方 phía: BÊN KIA.', '对 facing + 方 side: the OTHER SIDE.'),
+  心情: W('<path d="M50 12A38 38 0 1 0 51 12M36 40L37 41M63 40L64 41M32 60Q50 78 68 60"/>', '心 lòng + 情 tình: TÂM TRẠNG.', '心 heart + 情 feeling: a MOOD.'),
+  内心: W('<path d="M14 14H86V86H14ZM50 70L32 52Q26 40 36 36Q46 34 50 44Q54 34 64 36Q74 40 68 52Z"/>', '内 bên trong + 心 lòng: NỘI TÂM.', '内 inside + 心 heart: the INNER HEART.'),
+  感情: W('<path d="M50 88L16 54Q4 34 22 22Q40 14 50 34Q60 14 78 22Q96 34 84 54ZM34 50Q50 62 66 50"/>', '感 cảm + 情 tình: TÌNH CẢM.', '感 to feel + 情 feeling: AFFECTION.'),
   // Stage 75, Two ways to say home (HSK 4).
   普通话: W('<path d="M10 14H90V64H46L28 84V64H10ZM26 32H74M26 46H60"/>', '普通 phổ thông + 话 lời nói: TIẾNG PHỔ THÔNG, ai cũng hiểu.', '普通 common + 话 speech: MANDARIN, the speech that everybody shares.'),
   口语: W('<path d="M8 34H48V74H8ZM60 40Q70 54 60 68M72 30Q88 54 72 78M18 54H38"/>', '口 miệng + 语 lời: KHẨU NGỮ, tiếng nói ra bằng miệng.', '口 the mouth + 语 language: SPOKEN LANGUAGE.'),
@@ -1957,7 +1978,7 @@ export const PICTURES: Record<string, Picture> = {
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
-export const PARTS: Record<string, number[]> = {
+export const PARTS: Record<string, number[]> = { /* Stage 94: 生 of 性, 刂 of 别, 丑 of 羞, 卑 of 脾, 寸 of 耐, 心 of 态, 宜 of 谊, 灬 of 熟, 心 of 悉, 目 of 相 */ 性: [3, 4, 5, 6, 7], 羞: [6, 7, 8, 9], 脾: [4, 5, 6, 7, 8, 9, 10, 11], 耐: [6, 7, 8], 态: [4, 5, 6, 7], 谊: [2, 3, 4, 5, 6, 7, 8, 9], 熟: [11, 12, 13, 14], 悉: [7, 8, 9, 10],
   /* Stage 48: the field under 留, 取 of 趣, 寺 of 特, the jade inside 国, 介 of 界, 勿 of 物, 几 of 机, 力 of 边 */ 留: [5, 6, 7, 8, 9], 趣: [7, 8, 9, 10, 11, 12, 13, 14], 特: [4, 5, 6, 7, 8, 9], 国: [2, 3, 4, 5, 6], 界: [5, 6, 7, 8], 物: [4, 5, 6, 7], 机: [4, 5], 边: [0, 1], /* Stage 23: 亥 of 孩; 取 of 最; the right side of 球, 踢, 跑; what is under the 竹 of 篮 and 笑, under the 日 of 慢; the 目 of 着 */ 孩: [3, 4, 5, 6, 7, 8], 最: [4, 5, 6, 7, 8, 9, 10, 11], 球: [4, 5, 6, 7, 8, 9, 10], 篮: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 踢: [7, 8, 9, 10, 11, 12, 13, 14], 跑: [7, 8, 9, 10, 11], 慢: [7, 8, 9, 10, 11, 12, 13], 笑: [6, 7, 8, 9], 着: [6, 7, 8, 9, 10], /* Stage 18: the open mouth 欠 of 歌, as 哥 is known; the lower half of 唱; the cloth 巾 of 常; 合 of 给 and 巴 of 吧, as their left sides are in many characters */ 歌: [10, 11, 12, 13], 唱: [7, 8, 9, 10], 常: [8, 9, 10], 给: [3, 4, 5, 6, 7, 8], 吧: [3, 4, 5, 6], /* 元, the drops, the right wing */ 玩: [4, 5, 6, 7], 雨: [4, 5, 6, 7], 非: [4, 5, 6, 7], 喂: [3, 4, 5, 6, 7], 您: [7, 8, 9, 10], 房: [4, 5, 6, 7], 睡: [0, 1, 2, 3, 4], 喝: [0, 1, 2], 雪: [0, 1, 2, 3, 4, 5, 6, 7], 学: [5, 6, 7], 冷: [0, 1], 热: [6, 7, 8, 9], 家: [0, 1, 2], 爸: [0, 1, 2, 3], 哥: [5, 6, 7, 8, 9], 姐: [3, 4, 5, 6, 7], 妹: [3, 4, 5, 6, 7], 爱: [6, 7, 8, 9], 谢: [0, 1], 是: [0, 1, 2, 3], 鸡: [2, 3, 4, 5, 6], 蛋: [5, 6, 7, 8, 9, 10], 钱: [0, 1, 2, 3, 4], 块: [0, 1, 2], 贵: [5, 6, 7, 8], 便: [0, 1], 宜: [0, 1, 2],
   /* Stage 49: 舟 of 船; 争 of 静; 贯 of 惯; 禺 of 遇 */ 船: [0, 1, 2, 3, 4, 5], 静: [8, 9, 10, 11, 12, 13], 惯: [3, 4, 5, 6, 7, 8, 9, 10],
   /* Stage 50: the side that is not shared: 攵 of 数, 合 of 答, 人 of 认, 总 of 聪, 谷 of 容, 间 of 简, 交 of 较, 廷 of 挺, 殳 of 般, 既 of 概, 卜 of 外, 余 of 除, 口 of 如 */ 数: [9, 10, 11, 12], 答: [6, 7, 8, 9, 10, 11], 认: [2, 3], 聪: [6, 7, 8, 9, 10, 11, 12, 13, 14], 容: [3, 4, 5, 6, 7, 8, 9], 简: [6, 7, 8, 9, 10, 11, 12], 较: [4, 5, 6, 7, 8, 9], 挺: [3, 4, 5, 6, 7, 8], 般: [6, 7, 8, 9], 概: [4, 5, 6, 7, 8, 9, 10, 11, 12], 外: [3, 4], 除: [2, 3, 4, 5, 6, 7, 8], 如: [3, 4, 5],

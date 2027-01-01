@@ -90,5 +90,6 @@
   "90": {"world":["src/world/margin.ts"],"lines":["data/stages/margin_lines.json"],"tests":["tests/integration/land4stage90.spec.ts"]},
   "91": {"world":["src/world/council.ts"],"lines":["data/stages/council_lines.json"],"tests":["tests/integration/land4stage91.spec.ts"]},
   "92": {"world":["src/world/canteen.ts"],"lines":["data/stages/canteen_lines.json"],"tests":["tests/integration/land4stage92.spec.ts"]},
-  "93": {"world":["src/world/diary.ts"],"lines":["data/stages/diary_lines.json"],"tests":["tests/integration/land4stage93.spec.ts"]}
+  "93": {"world":["src/world/diary.ts"],"lines":["data/stages/diary_lines.json"],"tests":["tests/integration/land4stage93.spec.ts"]},
+  "94": {"world":["src/world/bothends.ts"],"lines":["data/stages/bothends_lines.json"],"tests":["tests/integration/land4stage94.spec.ts"]}
 }

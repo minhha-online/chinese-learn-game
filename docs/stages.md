@@ -103,6 +103,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 91 | [Three tables and one task](../design/stage-91-plan.md) | [land4stage91](../src/stages/land4stage91.ts) | [council](../src/world/council.ts) | [council](../data/stages/council_lines.json) | [land4stage91](../tests/integration/land4stage91.spec.ts) | rv_s91a, rv_s91b, rv_s91c |
 | 92 | [A bowl for every bank](../design/stage-92-plan.md) | [land4stage92](../src/stages/land4stage92.ts) | [canteen](../src/world/canteen.ts) | [canteen](../data/stages/canteen_lines.json) | [land4stage92](../tests/integration/land4stage92.spec.ts) | rv_s92a, rv_s92b, rv_s92c |
 | 93 | [The day between two dates](../design/stage-93-plan.md) | [land4stage93](../src/stages/land4stage93.ts) | [diary](../src/world/diary.ts) | [diary](../data/stages/diary_lines.json) | [land4stage93](../tests/integration/land4stage93.spec.ts) | rv_s93a, rv_s93b, rv_s93c |
+| 94 | [The two ends of a letter](../design/stage-94-plan.md) | [land4stage94](../src/stages/land4stage94.ts) | [bothends](../src/world/bothends.ts) | [bothends](../data/stages/bothends_lines.json) | [land4stage94](../tests/integration/land4stage94.spec.ts) | rv_s94a, rv_s94b, rv_s94c |
 <!-- /stages -->
 
 ## What to open next
