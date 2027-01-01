@@ -3,6 +3,7 @@ import './book.css';
 import LINES from '../../data/word_lines.json';
 import { canHear, say, startAudio } from '../audio';
 import { openActivity, wordActivities } from '../efficiency/i02/host';
+import '../efficiency/i03/host';
 import { about, book, hanVietOf, lineOf } from '../content/content';
 import { collected, filtered, isDifficult, isDue, noFilter, star, type Filter } from '../game/collection';
 import { queues } from '../game/review';
