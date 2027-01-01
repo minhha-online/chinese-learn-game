@@ -283,10 +283,10 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Learning efficiency roadmap | Codex, 2026-12-31 | on main | [Ten upgrades and assignment prompt](docs/learning-efficiency.md#dispatch). Documentation only. The E rows deliver isolated work and the I rows connect it. |
 | [E01A · Choose an exercise for one word](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | on main | An isolated module; **not in the game** until I01. **Test game** passed (`e58dce6f`). [Handoff](docs/efficiency/e01a/handoff.md). Not checked by a person: the Vietnamese reasons, the numbers with real players, a real phone |
 | [E01B · Skill histories and expected choices](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | doing | 21 example histories and a checker; **not in the game**. [Handoff](docs/efficiency/e01b/handoff.md). E01A agrees with all of them. Waiting for **Test game** |
-| [E02A · Assemble stroke groups by touch or key](docs/learning-efficiency.md#e02) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e02a/`, `tests/unit/efficiency/e02a/`, `tools/efficiency/e02a/`, `tests/integration/efficiency_e02a.spec.ts`, `docs/efficiency/e02a/`. Hand off to I02. |
-| [E02B · Component puzzles and stroke checks](docs/learning-efficiency.md#e02) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e02b/`, `tests/unit/efficiency/e02b/`, `tools/efficiency/e02b/`, `docs/efficiency/e02b/`. Hand off to I02. |
-| [E03A · Reveal readings and compare meanings](docs/learning-efficiency.md#e03) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e03a/`, `tests/unit/efficiency/e03a/`, `tools/efficiency/e03a/`, `tests/integration/efficiency_e03a.spec.ts`, `docs/efficiency/e03a/`. Hand off to I02. |
-| [E03B · Vietnamese examples and ambiguity checks](docs/learning-efficiency.md#e03) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e03b/`, `tests/unit/efficiency/e03b/`, `tools/efficiency/e03b/`, `docs/efficiency/e03b/`. Hand off to I02. |
+| [E02A · Assemble stroke groups by touch or key](docs/learning-efficiency.md#e02) | Claude (E01A thread), 2027-01-01 | doing | A character puzzle on its own page; **not in the game**. [Handoff](docs/efficiency/e02a/handoff.md). Waiting for **Test game**. |
+| [E02B · Component puzzles and stroke checks](docs/learning-efficiency.md#e02) | Claude (E01A thread), 2027-01-01 | doing | Six puzzles and a checker; **not in the game**. [Handoff](docs/efficiency/e02b/handoff.md). Waiting for **Test game**. |
+| [E03A · Reveal readings and compare meanings](docs/learning-efficiency.md#e03) | Claude (E01A thread), 2027-01-01 | doing | The Hán Việt exercise on its own page; **not in the game**. [Handoff](docs/efficiency/e03a/handoff.md). Waiting for **Test game**. |
+| [E03B · Vietnamese examples and ambiguity checks](docs/learning-efficiency.md#e03) | Claude (E01A thread), 2027-01-01 | doing | Twelve examples and a checker, for a Vietnamese reader to look over; **not in the game**. [Handoff](docs/efficiency/e03b/handoff.md). Waiting for **Test game**. |
 | [E04A · Run branching text choices](docs/learning-efficiency.md#e04) | - | todo | Open-ended conversations. Independent. Own `e04a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
 | [E04B · Night Market scripts and path checks](docs/learning-efficiency.md#e04) | - | todo | Open-ended conversations. Independent. Own `e04b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
 | [E05A · Select a fresh use for a due word](docs/learning-efficiency.md#e05) | - | todo | Contextual repetition. Independent. Own `e05a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I01. |
@@ -320,6 +320,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-01, Claude (E01A thread): the character puzzle (E02) and the Hán Việt exercise (E03) are built and tested as separate modules. Players do not meet them yet.
 - 2027-01-01, Claude, scheduled: Stages 74 to 78 are connected after Stage 73; their tests pass, waiting for **Test game**.
 - 2027-01-01, Claude (sign-in set-up thread): the players’ accounts are now backed up weekly to a private repository; the first copy was taken.
 - 2027-01-01, Claude (E01A thread): [the exercise chooser](docs/efficiency/e01a/handoff.md) is built and tested as a separate module. Players do not meet it yet.
@@ -329,4 +330,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude, scheduled: Stages 64 to 68 are on `main` after Stage 63; every test passed there.
 - 2027-01-01, Claude (sign-in set-up thread): sign-in is on for every player; mail goes through Brevo. Not checked on a phone.
 - 2027-01-01, Claude (session bpssdj): the Vietnamese fixes of Stages 54 to 63 (lists A to D) are in the game.
-- 2027-01-01, Claude: automatic [Cloudflare previews](docs/previews.md) are on: [main preview](https://stolen-words-preview-1515884796.pages.dev/), guests only, about a minute after a code push; previews for `main` and `preview/*` branches only. Checked live at `18a35c3`: starts, draws 3D, plays a voice, keeps a save, no sign-in. `npm run test:changed` runs the tests of a change.
