@@ -5,26 +5,31 @@ import type { Skill } from '../game/kinds';
 import type { Both } from '../game/types';
 import type { Goal } from '../storage/types';
 
-export const CATALOGUE_VERSION = '2';
+export const CATALOGUE_VERSION = '3';
 
-/** The two activities that play in the window itself, not in the village (src/upgrades/integration/x02/). */
-export type ActivityId = 'village.market.buysell' | 'village.listen.recall';
+/** The practices about two words taken for each other, and the two recall exercises: they play in the window itself, not in
+ *  the village (src/upgrades/integration/x02/). */
+export type PairId = 'village.market.buysell' | 'village.pair.drink' | 'village.pair.again' | 'village.pair.person' | 'village.pair.please';
+export type ActivityId = PairId | 'village.listen.recall' | 'village.read.recall';
 export type MissionId = 'village.water.listen' | 'village.water.write' | 'village.signs.read' | 'picnic.adaptive' | ActivityId;
-export const isActivity = (id: string): id is ActivityId => id === 'village.market.buysell' || id === 'village.listen.recall';
+const ACTIVITY_IDS: ReadonlySet<string> = new Set<ActivityId>(['village.market.buysell', 'village.pair.drink', 'village.pair.again', 'village.pair.person', 'village.pair.please', 'village.listen.recall', 'village.read.recall']);
+export const isActivity = (id: string): id is ActivityId => ACTIVITY_IDS.has(id);
 /** story: the next step of the story itself. practice: an optional replay. challenge: a harder optional one. */
 export type Tag = 'story' | 'practice' | 'challenge';
 /** An id that was retired, and the one that stands in for it. */
 export const ALIASES: Record<string, MissionId> = {};
-/** false: the two activities of X02 are not offered. */
+/** false: the first two activities of X02 (buy or sell, listen and say) are not offered. */
 export const ACTIVITIES = true;
+/** false: the other four word pairs and the reading exercise are not offered. */
+export const MORE_ACTIVITIES = true;
 
 export interface Player {
   /** Words the player has met, in characters. */
   met: ReadonlySet<string>;
   story: { tutorial: boolean; picnic: 'closed' | 'open' | 'done' };
   can: { audio: boolean; writing: boolean };
-  /** 买 and 卖 are being taken for each other (the mistake finder). */
-  mixedUp?: boolean;
+  /** The practices whose two words are being taken for each other (the mistake finder). */
+  mixed?: ReadonlySet<PairId>;
 }
 
 export interface Mission {
@@ -55,6 +60,13 @@ export interface Mission {
 const met = (p: Player, ...words: string[]): boolean => words.every(w => p.met.has(w));
 const village = (p: Player, ...words: string[]): boolean => p.story.tutorial && met(p, ...words);
 
+/** The practice about one pair of words, offered only to a player who takes one for the other. */
+const pair = (id: PairId, vi: string, en: string, words: [string, string]): Mission => ({
+  id, title: { vi, en }, tag: 'practice', topics: ['everyday', 'exam'],
+  words, skills: ['read'], minutes: 2, variants: ['base'], voices: [], strokes: [], after: [], back: 'village', fallback: 'village.signs.read',
+  eligible: p => MORE_ACTIVITIES && p.story.tutorial && !!p.mixed?.has(id),
+});
+
 export const CATALOGUE: readonly Mission[] = [
   {
     id: 'village.water.listen', title: { vi: 'Nghe rồi chọn đúng món', en: 'Listen and fetch the right thing' }, tag: 'practice', topics: ['everyday', 'travel'],
@@ -75,14 +87,24 @@ export const CATALOGUE: readonly Mission[] = [
     // Buy apples, then sell them. Only for a player who mixes the two words up.
     id: 'village.market.buysell', title: { vi: 'Mua hay bán?', en: 'Buy or sell?' }, tag: 'practice', topics: ['everyday', 'travel'],
     words: ['买', '卖'], skills: ['read'], minutes: 2, variants: ['base'], voices: [], strokes: [], after: [], back: 'village', fallback: 'village.signs.read',
-    eligible: p => ACTIVITIES && p.story.tutorial && !!p.mixedUp,
+    eligible: p => ACTIVITIES && p.story.tutorial && !!p.mixed?.has('village.market.buysell'),
   },
+  pair('village.pair.drink', 'Uống hay khát?', 'Drink or thirsty?', ['喝', '渴']),
+  pair('village.pair.again', 'Ở đâu, hay thêm lần nữa?', 'Where, or once more?', ['在', '再']),
+  pair('village.pair.person', 'Người hay lối vào?', 'A person, or the way in?', ['人', '入']),
+  pair('village.pair.please', 'Lời mời hay nước trong?', 'An invitation, or clear water?', ['请', '清']),
   {
     // Hear a sentence and type what it means: recall, where the water errand of the village is a choice. So it is suggested
     // after that one; the list shows it at any time.
     id: 'village.listen.recall', title: { vi: 'Nghe rồi nói nghĩa', en: 'Listen and say what it means' }, tag: 'practice', topics: ['everyday', 'exam'],
     words: ['水', '咖啡'], skills: ['listen'], minutes: 2, variants: ['base'], voices: [], strokes: [], after: ['village.water.listen'], back: 'village', fallback: 'village.signs.read',
     eligible: p => ACTIVITIES && village(p, '水') && p.can.audio,
+  },
+  {
+    // Read a sentence and type what it means: recall, where the signs of the village are a choice. Suggested after them.
+    id: 'village.read.recall', title: { vi: 'Đọc rồi nói nghĩa', en: 'Read and say what it means' }, tag: 'practice', topics: ['everyday', 'exam'],
+    words: ['茶', '卖'], skills: ['read'], minutes: 2, variants: ['base'], voices: [], strokes: [], after: ['village.signs.read'], back: 'village', fallback: 'village.signs.read',
+    eligible: p => MORE_ACTIVITIES && (village(p, '茶') || village(p, '卖')),
   },
   {
     // The story's own next step: src/game/skill.ts fits its speech, reading help and writing. Never offered before the story gets there.

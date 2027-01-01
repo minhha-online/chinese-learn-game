@@ -11,7 +11,7 @@ import { SKILLS, T, V, save, store, today } from '../play/play';
 import { CATALOGUE, CHECK, isActivity, missionOf, type ActivityId, type Mission, type MissionId, type Player } from './catalogue';
 import { FRIENDS, companionHidden, hideCompanion } from '../upgrades/integration/x03/memory';
 import { runActivity, type End } from '../upgrades/integration/x02/activity';
-import { missedOfPair } from '../upgrades/integration/x02/rules';
+import { missedPairs } from '../upgrades/integration/x02/rules';
 import { keepRoute, keptRoute, mark } from './kept';
 import { next, offerCheck, recommend, type Input, type Item, type Reason, type WordState } from '../learning/recommend';
 import { isDue, scheduleOf } from '../game/review';
@@ -35,7 +35,7 @@ export function player(): Player {
     // Only the village's own last step opens this window, and it comes after the well.
     story: { tutorial: true, picnic: save.at.boss_done === '1' ? save.at.picnic_done === '1' ? 'done' : 'open' : 'closed' },
     can: { audio: !muted, writing: true },
-    mixedUp: missedOfPair(save, today()) !== null,
+    mixed: new Set(missedPairs(save, today()).keys()),
   };
 }
 
@@ -92,7 +92,7 @@ let stop: (() => void) | null = null;
 function halt(): void { stop?.(); stop = null; dialog.classList.remove('activity'); }
 dialog.addEventListener('close', halt);
 
-/** One of the two activities that play in this window. Done or put off, the window comes back with what is next. */
+/** One of the activities that play in this window. Done or put off, the window comes back with what is next. */
 function activity(id: ActivityId, word?: string): void {
   const host = el('div', '');
   // Typing an answer is not walking the village.

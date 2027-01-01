@@ -51,7 +51,7 @@ test('until it is turned on, the route is chosen and kept but not shown', async 
   const p = await village(page, { learn: sums(`${WATER} write`) }, { hidden: true });
   await open(p);
   await expect(first(page)).toHaveCount(0);
-  await expect(page.locator('[data-pick]')).toHaveCount(4);
+  await expect(page.locator('[data-pick]')).toHaveCount(5);
   expect((await route(p)).items[0].mission).toBe('village.water.write');
   expect(p.errors).toEqual([]);
 });
@@ -85,7 +85,7 @@ test('a player with no history is offered the check or the story, and no weaknes
   await open(p);
   await expect(first(page)).toContainText('Bắt đầu thế nào?');
   await expect(page.locator('#pathCheck')).toBeVisible();
-  await expect(page.locator('[data-pick]')).toHaveCount(4);
+  await expect(page.locator('[data-pick]')).toHaveCount(5);
   expect(p.errors).toEqual([]);
 });
 

@@ -14,7 +14,7 @@ Claude, 2027-01-01. [Brief](../../release.md#x06). This covers only the upgrades
 | Explanations (X04c, U12) | No | [U12 tests](../../../../tests/integration/upgrade_guide.spec.ts) | — | A reader of Chinese and Vietnamese |
 | Lighter graphics (X05) | Yes, off until pressed | [x05 tests](../../../../tests/integration/upgrade_x05.spec.ts) | `LIGHT_GRAPHICS` | A real phone |
 | Install and offline (X05, U11) | No | [U11 tests](../../../../tests/integration/upgrade_offline.spec.ts) | — | The account pilot |
-| Two extra activities (X02) | Yes, drafts | [x02 tests](../../../../tests/integration/upgrade_x02.spec.ts) | `ACTIVITIES` | A reader of Chinese and Vietnamese; a real phone |
+| Extra activities: word pairs, listening and reading (X02) | Yes, drafts | [x02 tests](../../../../tests/integration/upgrade_x02.spec.ts) | `ACTIVITIES`, `MORE_ACTIVITIES` | A reader of Chinese and Vietnamese; a real phone |
 
 ## Scenarios of the brief
 

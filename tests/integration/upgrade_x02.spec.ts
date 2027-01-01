@@ -1,4 +1,4 @@
-// X02 in the built game: the market errand and the listening exercise in "Today's practice" (docs/upgrades/release.md).
+// X02 in the built game: the word-pair practices and the recall exercises in "Today's practice" (docs/upgrades/release.md).
 import { expect, test, type Page } from '@playwright/test';
 import { Player } from './player';
 import { putSave, saveOf } from './saves';
@@ -90,6 +90,56 @@ for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 
     await ex.locator('input').fill('nước');
     await ex.locator('input').press('Enter');
     expect((await recent(p))[1]).toMatch(/,1_0193,l,3,/);
+    expect(p.errors).toEqual([]);
+  });
+}
+
+// 喝 taken for 渴, twice.
+const thirsty = (): string => { const m = (q: string): string => `${q},1_0078,r,0,${today()},3_0231,1_0078+3_0231,gate.T4`; return `F${today()};${m('cc')};${m('dd')}`; };
+
+test('another pair: drink or thirsty, on a small phone', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 });
+  const p = await village(page, { recent: thirsty() });
+  await expect(page.locator('[data-pick="village.market.buysell"]')).toHaveCount(0);
+  await page.locator('[data-pick="village.pair.drink"]').click();
+  const errand = page.locator('#path .u01');
+  await expect(errand).toBeVisible();
+  if (await errand.getAttribute('data-step') === 'teach') await errand.locator('[data-do="next"]').click();
+  // One sentence on the first day, which asks for 渴. Wrong, then right.
+  await errand.locator('[data-choice="hsk1_0078"]').click();
+  await p.shot('x02-drink-phone');
+  expect(await errand.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  await errand.locator('[data-do="next"]').click();
+  await errand.locator('[data-choice="hsk3_0231"]').click();
+  await errand.locator('[data-do="next"]').click();
+  await errand.locator('[data-do="end"]').click();
+  await expect(page.locator('#pathFirst')).toBeVisible();
+  const lines = (await recent(p)).slice(2);
+  expect(lines).toHaveLength(1);
+  expect(lines[0]).toMatch(/,3_0231,r,0,[0-9a-z]+,1_0078,1_0078\+3_0231,road\.thirsty$/);
+  expect((await at(p)).path_done).toContain('village.pair.drink');
+  expect(p.errors).toEqual([]);
+});
+
+for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 'vi'], ['phone', { width: 360, height: 640 }, 'en']] as const) {
+  test(`a sentence is read and its meaning typed, noted once (${name}, ${lang})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const p = await village(page, {}, lang);
+    await page.locator('[data-pick="village.read.recall"]').click();
+    const ex = page.locator('#path .u02');
+    const input = ex.locator('input');
+    await expect(input).toBeEnabled();
+    await input.fill(lang === 'vi' ? 'trà' : 'tea');
+    await input.press('Enter');
+    await expect(ex.locator('.verdict')).toBeVisible();
+    await p.shot(`x02-read-${name}`);
+    expect(await ex.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    await ex.locator('[data-do="finish"]').click();
+    await expect(page.locator('#pathFirst')).toBeVisible();
+    const lines = await recent(p);
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toMatch(/,1_0017,r,1,/);
+    expect((await at(p)).path_done).toContain('village.read.recall');
     expect(p.errors).toEqual([]);
   });
 }
