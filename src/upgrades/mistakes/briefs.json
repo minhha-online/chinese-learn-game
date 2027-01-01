@@ -1,0 +1,143 @@
+{
+  "buy-sell": {
+    "status": "draft", "pair": ["hsk1_0116", "hsk1_0115"],
+    "contrast": { "vi": "买 (mǎi) là mua: bạn trả tiền và nhận đồ. 卖 (mài) là bán: bạn đưa đồ và nhận tiền.", "en": "买 (mǎi) is to buy: you pay and get the goods. 卖 (mài) is to sell: you hand over the goods and get the money." },
+    "skip": { "vi": "Để sau cũng được. Bạn quay lại câu chuyện, không mất gì.", "en": "It can wait. You go back to the story and lose nothing." },
+    "first": [
+      {
+        "id": "market.buyer", "expected": "hsk1_0116", "picture": { "role": "buyer", "goods": "apple", "place": "market" },
+        "situation": { "vi": "Giỏ của bạn trống không, trong tay có tiền. Quầy trước mặt đầy táo. Hãy nói với chủ quầy bạn muốn gì.", "en": "Your basket is empty and you have money in your hand. The stall in front of you is full of apples. Tell the stallholder what you want." },
+        "sentence": "我要＿苹果。", "pinyin": "Wǒ yào ＿ píngguǒ.", "words": ["hsk1_0221", "hsk1_0252", "hsk1_0159"],
+        "hint": { "vi": "Lúc này ai đang cầm tiền, ai đang có táo?", "en": "Who is holding the money now, and who has the apples?" },
+        "right": { "said": { "vi": "Tôi muốn mua táo.", "en": "I want to buy apples." }, "then": { "vi": "Chủ quầy bỏ táo vào giỏ của bạn.", "en": "The stallholder puts apples in your basket." } },
+        "wrong": { "said": { "vi": "Tôi muốn bán táo.", "en": "I want to sell apples." }, "then": { "vi": "Chủ quầy nhìn vào giỏ trống của bạn: “Bạn có quả táo nào đâu mà bán?”", "en": "The stallholder looks into your empty basket: “But you have no apples to sell!”" } }
+      },
+      {
+        "id": "market.seller", "expected": "hsk1_0115", "picture": { "role": "seller", "goods": "apple", "place": "market" },
+        "situation": { "vi": "Bây giờ bạn trông quầy. Quầy đầy táo, một người khách cầm giỏ trống đi tới. Hãy nói bạn đang làm gì.", "en": "Now you look after the stall. It is full of apples, and a customer comes up with an empty basket. Say what you are here to do." },
+        "sentence": "我要＿苹果。", "pinyin": "Wǒ yào ＿ píngguǒ.", "words": ["hsk1_0221", "hsk1_0252", "hsk1_0159"],
+        "hint": { "vi": "Lần này táo là của bạn. Bạn muốn nhận về thứ gì?", "en": "This time the apples are yours. What do you want to get for them?" },
+        "right": { "said": { "vi": "Tôi muốn bán táo.", "en": "I want to sell apples." }, "then": { "vi": "Người khách trả tiền và vui vẻ mang táo về.", "en": "The customer pays and happily takes the apples home." } },
+        "wrong": { "said": { "vi": "Tôi muốn mua táo.", "en": "I want to buy apples." }, "then": { "vi": "Người khách ngơ ngác: “Nhưng táo đang ở quầy của bạn mà!”", "en": "The customer is puzzled: “But the apples are on your stall!”" } }
+      }
+    ],
+    "second": [
+      {
+        "id": "shop.milk", "expected": "hsk1_0116", "picture": { "role": "buyer", "goods": "milk", "place": "shop" },
+        "situation": { "vi": "Ở nhà hết sữa rồi. Bạn cầm tiền ra khỏi cửa. Người nhà hỏi bạn đi đâu.", "en": "There is no milk left at home. You take some money and go out. Your family asks where you are going." },
+        "sentence": "我去商店＿牛奶。", "pinyin": "Wǒ qù shāngdiàn ＿ niúnǎi.", "words": ["hsk1_0221", "hsk1_0167", "hsk1_0176", "hsk1_0151"],
+        "hint": { "vi": "Nhà đang thiếu sữa. Bạn mang gì đi, và mang gì về?", "en": "You have no milk at home. What do you take with you, and what do you bring back?" },
+        "right": { "said": { "vi": "Tôi ra cửa hàng mua sữa.", "en": "I am going to the shop to buy milk." }, "then": { "vi": "Lát sau, trên bàn lại có sữa.", "en": "Soon there is milk on the table again." } },
+        "wrong": { "said": { "vi": "Tôi ra cửa hàng bán sữa.", "en": "I am going to the shop to sell milk." }, "then": { "vi": "Người nhà mở tủ: “Nhà mình còn sữa đâu mà bán?”", "en": "Your family opens the cupboard: “But we have no milk to sell!”" } }
+      },
+      {
+        "id": "shop.books", "expected": "hsk1_0115", "picture": { "role": "seller", "goods": "book", "place": "shop" },
+        "situation": { "vi": "Nhà bạn mở cửa hàng, trên kệ đầy sách. Một người khách mới hỏi cửa hàng này làm gì.", "en": "Your family runs a shop, and its shelves are full of books. A new visitor asks what the shop does." },
+        "sentence": "我家的商店＿书。", "pinyin": "Wǒ jiā de shāngdiàn ＿ shū.", "words": ["hsk1_0221", "hsk1_0085", "hsk1_0030", "hsk1_0176", "hsk1_0190"],
+        "hint": { "vi": "Sách đã ở trên kệ của nhà bạn. Khách đến để làm gì?", "en": "The books are already on your shelves. What do visitors come for?" },
+        "right": { "said": { "vi": "Cửa hàng nhà tôi bán sách.", "en": "My family's shop sells books." }, "then": { "vi": "Người khách chọn một quyển và trả tiền.", "en": "The visitor picks a book and pays for it." } },
+        "wrong": { "said": { "vi": "Cửa hàng nhà tôi mua sách.", "en": "My family's shop buys books." }, "then": { "vi": "Người khách đáp: “Vậy tôi về lấy sách cũ của tôi đến nhé?”", "en": "The visitor answers: “Then shall I go and fetch my old books?”" } }
+      }
+    ]
+  },
+  "drink-thirsty": {
+    "status": "draft", "pair": ["hsk1_0078", "hsk3_0231"],
+    "contrast": { "vi": "喝 (hē) là việc bạn làm: uống. 渴 (kě) là điều bạn thấy: khát. 喝 có bộ 口 (miệng), 渴 có ba chấm nước 氵.", "en": "喝 (hē) is something you do: drink. 渴 (kě) is how you feel: thirsty. 喝 has a mouth 口, 渴 has the three drops of water 氵." },
+    "skip": { "vi": "Để sau cũng được. Bạn quay lại câu chuyện, không mất gì.", "en": "It can wait. You go back to the story and lose nothing." },
+    "first": [
+      {
+        "id": "road.thirsty", "expected": "hsk3_0231",
+        "situation": { "vi": "Bạn đi bộ rất lâu dưới nắng, miệng khô khốc. Một người bạn hỏi bạn thấy thế nào.", "en": "You have walked a long way in the sun and your mouth is dry. A friend asks how you feel." },
+        "sentence": "我很＿。", "pinyin": "Wǒ hěn ＿.", "words": ["hsk1_0221", "hsk1_0079"],
+        "hint": { "vi": "Bạn ấy hỏi bạn thấy thế nào, không hỏi bạn đang làm gì.", "en": "Your friend asks how you feel, not what you are doing." },
+        "right": { "said": { "vi": "Tôi rất khát.", "en": "I am very thirsty." }, "then": { "vi": "Bạn ấy đưa cho bạn một cốc nước.", "en": "Your friend hands you a glass of water." } },
+        "wrong": { "said": { "vi": "“Tôi rất uống”: câu này không thành câu.", "en": "“I very drink”: that is not a sentence." }, "then": { "vi": "Bạn ấy chờ bạn nói tiếp: “Uống gì cơ?”", "en": "Your friend waits for the rest: “Drink what?”" } }
+      }
+    ],
+    "second": [
+      {
+        "id": "table.tea", "expected": "hsk1_0078",
+        "situation": { "vi": "Ở nhà một người bạn, trên bàn có trà và bánh mì. Bạn chọn trà.", "en": "At a friend's home there is tea and bread on the table. You choose the tea." },
+        "sentence": "我想＿茶。", "pinyin": "Wǒ xiǎng ＿ chá.", "words": ["hsk1_0221", "hsk1_0229", "hsk1_0017"],
+        "hint": { "vi": "Bạn định làm gì với trà?", "en": "What are you going to do with the tea?" },
+        "right": { "said": { "vi": "Tôi muốn uống trà.", "en": "I would like to drink tea." }, "then": { "vi": "Bạn ấy rót trà cho bạn.", "en": "Your friend pours you some tea." } },
+        "wrong": { "said": { "vi": "“Tôi muốn khát trà”: câu này không có nghĩa.", "en": "“I want to thirsty tea”: that makes no sense." }, "then": { "vi": "Bạn ấy hỏi lại: “Bạn khát à? Vậy bạn muốn làm gì?”", "en": "Your friend asks: “You are thirsty? So what would you like to do?”" } }
+      }
+    ]
+  },
+  "at-again": {
+    "status": "draft", "pair": ["hsk1_0271", "hsk1_0270"],
+    "contrast": { "vi": "在 (zài) nói ở đâu, hoặc đang làm gì. 再 (zài) nói thêm một lần nữa. Hai chữ đọc giống hệt nhau, nên chỉ phân biệt được khi nhìn chữ.", "en": "在 (zài) says where, or what is going on. 再 (zài) says once more. They sound exactly the same, so only the writing tells them apart." },
+    "skip": { "vi": "Để sau cũng được. Bạn quay lại câu chuyện, không mất gì.", "en": "It can wait. You go back to the story and lose nothing." },
+    "first": [
+      {
+        "id": "message.home", "expected": "hsk1_0271",
+        "situation": { "vi": "Một người bạn nhắn tin hỏi bạn ở đâu. Bạn đang ngồi ở nhà và nhắn lại.", "en": "A friend writes to ask where you are. You are sitting at home, and you write back." },
+        "sentence": "我＿家。", "pinyin": "Wǒ ＿ jiā.", "words": ["hsk1_0221", "hsk1_0085"],
+        "hint": { "vi": "Bạn ấy hỏi về nơi chốn.", "en": "Your friend asks about a place." },
+        "right": { "said": { "vi": "Tôi ở nhà.", "en": "I am at home." }, "then": { "vi": "Bạn ấy đến gõ cửa nhà bạn.", "en": "Your friend comes and knocks at your door." } },
+        "wrong": { "said": { "vi": "“Tôi lại nhà”: câu này không thành câu.", "en": "“I again home”: that is not a sentence." }, "then": { "vi": "Bạn ấy nhắn lại: “Lại gì cơ? Bạn ở đâu?”", "en": "Your friend writes back: “Again what? Where are you?”" } }
+      }
+    ],
+    "second": [
+      {
+        "id": "table.one_more", "expected": "hsk1_0270",
+        "situation": { "vi": "Bạn vừa ăn hết một quả trứng gà. Ngon quá, bạn muốn thêm một quả nữa và viết vào giấy gọi món.", "en": "You have just finished an egg. It was so good that you want one more, and you write it on the order slip." },
+        "sentence": "我想＿吃一个。", "pinyin": "Wǒ xiǎng ＿ chī yí gè.", "words": ["hsk1_0221", "hsk1_0229", "hsk1_0021", "hsk1_0254", "hsk1_0058"],
+        "hint": { "vi": "Đây là quả thứ mấy?", "en": "Which egg will this be: the first, or another one?" },
+        "right": { "said": { "vi": "Tôi muốn ăn thêm một quả nữa.", "en": "I would like to eat one more." }, "then": { "vi": "Thêm một quả trứng được mang ra.", "en": "Another egg is brought to you." } },
+        "wrong": { "said": { "vi": "Chữ này nói về nơi chốn, nên tờ giấy không nói là thêm.", "en": "This one is about a place, so the slip does not say “more”." }, "then": { "vi": "Người phục vụ đọc tờ giấy và hỏi: “Bạn muốn ăn ở đâu?”", "en": "The waiter reads the slip and asks: “Where do you want to eat?”" } }
+      }
+    ]
+  },
+  "person-enter": {
+    "status": "draft", "pair": ["hsk1_0170", "hsk4_0620"],
+    "contrast": { "vi": "人 (rén) là người: nét phẩy ở trên, nét mác tựa vào nó. 入 (rù) là vào: nét mác vươn lên trên, che đầu nét phẩy.", "en": "人 (rén) is a person: the left stroke reaches the top and the right one leans on it. 入 (rù) is to enter: the right stroke reaches over the top of the left one." },
+    "skip": { "vi": "Để sau cũng được. Bạn quay lại câu chuyện, không mất gì.", "en": "It can wait. You go back to the story and lose nothing." },
+    "first": [
+      {
+        "id": "door.sign", "expected": "hsk4_0620",
+        "situation": { "vi": "Tấm biển trên cửa bị mất một chữ. Khách đi vào bằng cửa này.", "en": "The sign over a door has lost a character. This is the door where visitors go in." },
+        "sentence": "＿口", "pinyin": "＿ kǒu", "words": ["hsk1_0104"], "whole": "hsk4_0621",
+        "hint": { "vi": "Khách làm gì ở cửa này?", "en": "What do visitors do at this door?" },
+        "right": { "said": { "vi": "Lối vào", "en": "Entrance" }, "then": { "vi": "Khách nhìn biển và đi vào đúng cửa.", "en": "Visitors read the sign and go in by the right door." } },
+        "wrong": { "said": { "vi": "“人口” là dân số.", "en": "“人口” means population." }, "then": { "vi": "Khách đọc biển rồi đứng ngoài, không biết vào cửa nào.", "en": "Visitors read the sign and stay outside, not knowing where to go in." } }
+      }
+    ],
+    "second": [
+      {
+        "id": "home.three", "expected": "hsk1_0170",
+        "situation": { "vi": "Bạn viết về gia đình mình: nhà có bố, mẹ và bạn.", "en": "You write about your family: there is your father, your mother and you." },
+        "sentence": "我家有三个＿。", "pinyin": "Wǒ jiā yǒu sān gè ＿.", "words": ["hsk1_0221", "hsk1_0085", "hsk1_0263", "hsk1_0173", "hsk1_0058"],
+        "hint": { "vi": "Bạn đang đếm gì?", "en": "What are you counting?" },
+        "right": { "said": { "vi": "Nhà tôi có ba người.", "en": "There are three people in my family." }, "then": { "vi": "Người đọc hiểu ngay.", "en": "Your reader understands at once." } },
+        "wrong": { "said": { "vi": "“Nhà tôi có ba vào”: câu này không thành câu.", "en": "“My family has three enter”: that is not a sentence." }, "then": { "vi": "Người đọc hỏi: “Ba gì cơ?”", "en": "Your reader asks: “Three what?”" } }
+      }
+    ]
+  },
+  "please-clear": {
+    "status": "draft", "pair": ["hsk1_0165", "hsk6_1033"],
+    "contrast": { "vi": "请 (qǐng) là mời, xin: có bộ ngôn 讠 (lời nói). 清 (qīng) là trong, sạch: có ba chấm nước 氵.", "en": "请 (qǐng) is please, or to invite: it has the speech side 讠. 清 (qīng) is clear: it has the three drops of water 氵." },
+    "skip": { "vi": "Để sau cũng được. Bạn quay lại câu chuyện, không mất gì.", "en": "It can wait. You go back to the story and lose nothing." },
+    "first": [
+      {
+        "id": "home.guest", "expected": "hsk1_0165",
+        "situation": { "vi": "Khách đến nhà và còn đang đứng. Bạn viết một tấm thẻ đặt cạnh chiếc ghế trống.", "en": "A guest has come and is still standing. You write a card and put it by the empty chair." },
+        "sentence": "＿坐。", "pinyin": "＿ zuò.", "words": ["hsk1_0297"],
+        "hint": { "vi": "Bạn đang nói một lời lịch sự với khách.", "en": "You are saying something polite to your guest." },
+        "right": { "said": { "vi": "Mời ngồi.", "en": "Please sit down." }, "then": { "vi": "Khách mỉm cười và ngồi xuống.", "en": "Your guest smiles and sits down." } },
+        "wrong": { "said": { "vi": "“Trong ngồi”: câu này không có nghĩa.", "en": "“Clear sit”: that makes no sense." }, "then": { "vi": "Khách đọc tấm thẻ rồi vẫn đứng.", "en": "Your guest reads the card and stays standing." } }
+      }
+    ],
+    "second": [
+      {
+        "id": "river.water", "expected": "hsk6_1033",
+        "situation": { "vi": "Bên bờ sông, bạn nhìn thấy từng con cá dưới đáy. Bạn tả nước sông.", "en": "On the river bank you can see every fish at the bottom. You describe the water." },
+        "sentence": "河里的水很＿。", "pinyin": "Hé lǐ de shuǐ hěn ＿.", "words": ["hsk3_0166", "hsk1_0110", "hsk1_0030", "hsk1_0193", "hsk1_0079"],
+        "hint": { "vi": "Nhìn xuống nước, bạn thấy gì?", "en": "Look into the water. What can you see?" },
+        "right": { "said": { "vi": "Nước sông rất trong.", "en": "The water in the river is very clear." }, "then": { "vi": "Bạn của bạn cũng cúi xuống ngắm cá.", "en": "Your friend bends down to look at the fish too." } },
+        "wrong": { "said": { "vi": "“Nước sông rất mời”: câu này không có nghĩa.", "en": "“The water is very please”: that makes no sense." }, "then": { "vi": "Bạn của bạn hỏi: “Mời ai cơ?”", "en": "Your friend asks: “Please what?”" } }
+      }
+    ]
+  }
+}

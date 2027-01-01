@@ -266,7 +266,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | Vietnamese of 着 zháo (`hsk4_0920`) | Claude (session bpssdj), 2026-12-31 | on main | Now “bén cháy; ngủ được (睡着); trúng, được”, the person’s wording. The data check, the build and the 340 unit tests pass. Players meet the word in Stage 73, which is not on `main` yet |
 | Vietnamese review of the newest stages | Claude (session bpssdj), 2027-01-01 | on main | The person agreed to [lists A, B, C and D](docs/vietnamese-review-stages-54-63.md): all are in the lines, hints, word cards and HSK4 data of Stages 54 to 63, and one Chinese line (`s63_to_morup`, 高温 taken out) has new voice clips. The data check, the build, the unit tests, the 1,767 browser tests of these stages and the story pass here. Left: the person's answer on B12 (时间表). Not checked: a native speaker's reading, and the new clips by ear |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
-| [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | Claude (Trang's U01 thread), 2027-01-01 | doing | Building the isolated module, tests and market exercise. Only the `mistakes` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
+| [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | Claude (Trang's U01 thread), 2027-01-01 | doing | Built and tested as an isolated module; **not in the game** until X01 and X02. [Handoff](docs/upgrades/work/mistakes/README.md): the mistake finder, five draft pairs, the market errand and a preview. X01 needs three optional fields from L1 (`selected`, `offered`, `context`). Waiting for **Test game**. Not checked by a person: the Vietnamese, English and Chinese of the drafts (U04), a real phone |
 | [U02 · Recall beyond handwriting](docs/upgrades/learning.md#u02) | - | todo | Independent. Claim only `recall` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
 | [U03 · Grammar puzzles](docs/upgrades/learning.md#u03) | - | todo | Independent. Claim only `grammar` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
 | [U04 · Language and media audit](docs/upgrades/learning.md#u04) | - | todo | Independent. Claim only `audit` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
@@ -324,6 +324,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-01, Claude (U01 thread): [mistake patterns](docs/upgrades/work/mistakes/README.md) are built and tested as a separate module, with a market errand for 买 and 卖. Players do not meet it yet.
 - 2027-01-01, Claude, scheduled: Stages 64 to 68 are on `main` after Stage 63; every test passed there.
 - 2027-01-01, Claude (sign-in set-up thread): sign-in is on for every player; mail goes through Brevo. Not checked on a phone.
 - 2027-01-01, Claude (session bpssdj): the Vietnamese fixes of Stages 54 to 63 (lists A to D) are in the game.
@@ -333,4 +334,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude (accounts thread): accounts (off until set up), per-word learning records and “Today’s practice” are on `main`; **Test game** passed with a 90-minute limit per machine.
 - 2026-12-31, Claude (session bpssdj): the hosted database for accounts is ready and tested on staging; accounts stay off until the person sets up mail. The Vietnamese of Stages 54 to 63 is reviewed.
 - 2026-12-31, Codex published [ten learning upgrades](docs/learning-efficiency.md) with 20 independent assignments and 5 integration tasks. Verified links and IDs. Documentation only.
-- 2027-01-01, Claude, scheduled: Stages 59 to 63 are on `main` after Stage 58; every test passed there.
