@@ -92,7 +92,7 @@ Every person is present, yet the official attendance count says zero. The warden
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-88`. Run `node tools/handover/handover.mjs claim 88 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage88.ts`, focused test `tests/integration/land4stage88.spec.ts`. Put `design/stage-88-plan.md` in the first three lines of the module. Use `rv_s88_` for local dialogue and `rv_s88a_`, `rv_s88b_`, `rv_s88c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s87c_end` → `rv_s88a_intro`. Verify the live exit of Stage 87. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 87 (`rv_s87c_end -> rv_s88a_intro`).
 - **Exit** · `rv_s88c_end` → rv_s89a_intro. Let the Stage 89 owner wire the next link. Keep Rest available.
 - **Specific test** · Never reward approaching smoke. Rehearse again with a changed meeting point and retain the closed display.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

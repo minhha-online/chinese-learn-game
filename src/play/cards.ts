@@ -1819,6 +1819,27 @@ export const PICTURES: Record<string, Picture> = {
   增长: W('<path d="M50 92V40M50 62Q28 62 22 44Q44 40 50 62M50 48Q72 48 80 28Q56 24 50 48M24 92H76M50 40V12M40 22L50 12L60 22"/>', '增 tăng + 长 lớn lên: TĂNG TRƯỞNG.', '增 more + 长 to grow: GROWTH.'),
   // Stage 83, The station that hears itself (HSK 4).
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 88, The red announcement (HSK 4).
+  火: W('<path d="M50 8Q58 30 74 46Q84 62 74 78Q64 92 50 92Q30 92 24 74Q20 58 32 44Q36 56 42 54Q40 28 50 8M50 62Q60 72 54 84Q44 86 42 76Q42 68 50 62"/>', '火: ngọn LỬA. Hai chấm là tia lửa bắn ra.', '火: a FIRE, with a spark on each side.'),
+  着火: W('<path d="M14 92V48L50 20L86 48V92ZM50 40Q54 54 64 62Q70 76 60 84Q50 90 40 84Q32 74 40 62Q44 66 46 62Q44 50 50 40"/>', '着 bắt vào, đọc zháo + 火 lửa: BỐC CHÁY.', '着, said zháo, to catch + 火 fire: to CATCH FIRE.'),
+  烟: W('<path d="M10 70H66V84H10ZM72 70H78V84H72ZM84 70H90V84H84ZM74 60Q60 48 74 38Q88 28 74 12"/>', '火 lửa + 因: KHÓI, và cả thuốc lá.', '火 fire + 因: SMOKE, and cigarettes too.'),
+  吸: W('<path d="M34 24A24 24 0 1 0 35 24M52 52H92M60 42L50 52L60 62M60 30L88 22M60 74L88 82"/>', '口 miệng + 及 tới: HÍT vào, HÚT.', '口 a mouth + 及 to reach: to BREATHE IN, to SUCK.'),
+  危险: W('<path d="M50 10L92 86H8ZM50 36V62M50 72V76"/>', '危 cheo leo + 险 hiểm trở: NGUY HIỂM.', '危 perilous + 险 risky: DANGEROUS.'),
+  禁止: W('<path d="M50 10A40 40 0 1 0 51 10M22 22L78 78"/>', '禁 cấm + 止 dừng: CẤM.', '禁 to ban + 止 to stop: to FORBID.'),
+  允许: W('<path d="M50 10A40 40 0 1 0 51 10M30 52L44 66L72 34"/>', '允 ưng thuận + 许 cho: CHO PHÉP.', '允 to consent + 许 to let: to ALLOW.'),
+  警察: W('<path d="M22 30Q50 4 78 30V38H22ZM16 38H84V46H16ZM50 16V26M34 46Q34 72 50 72Q66 72 66 46M18 92Q22 74 50 74Q78 74 82 92"/>', '警 cảnh báo + 察 xem xét: CẢNH SÁT.', '警 to warn + 察 to look into: the POLICE.'),
+  停止: W('<path d="M34 8H66L92 34V66L66 92H34L8 66V34ZM36 32V68M64 32V68"/>', '停 đứng lại + 止 dừng: NGỪNG.', '停 to halt + 止 to stop: to STOP.'),
+  及时: W('<path d="M50 14A36 36 0 1 0 51 14M50 28V50L64 58M66 78L74 88L92 64"/>', '及 kịp + 时 lúc: KỊP THỜI.', '及 to reach + 时 the time: IN TIME.'),
+  冷静: W('<path d="M50 10A38 38 0 1 0 51 10M30 44Q36 50 42 44M58 44Q64 50 70 44M36 66Q50 74 64 66"/>', '冷 lạnh + 静 yên: BÌNH TĨNH.', '冷 cool + 静 still: CALM.'),
+  敢: W('<path d="M50 8A12 12 0 1 0 51 8M50 32V62M50 40L22 26M50 40L78 26M50 62L34 92M50 62L68 92M6 92H94"/>', '攵 bàn tay ra đòn bên phải: DÁM.', '攵, a hand that strikes, on the right: to DARE.'),
+  勇敢: W('<path d="M50 8L86 22V50Q86 78 50 94Q14 78 14 50V22ZM50 28L56 44H72L60 54L64 70L50 60L36 70L40 54L28 44H44Z"/>', '勇 mạnh bạo (có 力 sức) + 敢 dám: DŨNG CẢM.', '勇 bold, with 力 strength, + 敢 to dare: BRAVE.'),
+  敲: W('<path d="M54 8H90V92H54ZM80 50V56M8 62L34 48M34 38A12 12 0 1 0 35 38M40 22L46 30M26 18L30 28"/>', '高 bên trái + 攴 bàn tay cầm que: GÕ.', '高 on the left + 攴, a hand with a stick: to KNOCK.'),
+  千万: W('<path d="M50 8V62M50 76V88M14 20L26 32M86 20L74 32M8 54H24M76 54H92"/>', '千 nghìn + 万 vạn: TUYỆT ĐỐI phải nhớ.', '千 a thousand + 万 ten thousand: WHATEVER YOU DO.'),
+  提醒: W('<path d="M24 70Q30 62 30 44Q30 20 50 20Q70 20 70 44Q70 62 76 70ZM42 78Q50 90 58 78M50 8V20M10 30L20 38M90 30L80 38"/>', '提 nhấc lên + 醒 tỉnh: NHẮC NHỞ.', '提 to raise + 醒 awake: to REMIND.'),
+  否则: W('<path d="M50 92V56M50 56L20 26M20 26V42M20 26H36M50 56L80 26M72 16L90 34M90 16L72 34"/>', '否 không + 则 thì: NẾU KHÔNG THÌ.', '否 not + 则 then: OR ELSE.'),
+  不得不: W('<path d="M8 50H60M46 36L60 50L46 64M72 10V90M84 10V90M8 24H40M8 76H40"/>', '不 không + 得 được + 不 không: ĐÀNH PHẢI.', '不 not + 得 may + 不 not: to HAVE NO CHOICE BUT TO.'),
+  不便: W('<path d="M40 10A11 11 0 1 0 41 10M40 32V60M40 60L26 90M40 60L62 80L74 76M64 40V92M56 40H72M40 42L62 48"/>', '不 không + 便 tiện: BẤT TIỆN.', '不 not + 便 handy: INCONVENIENT.'),
+  保证: W('<path d="M16 12H84V72H16ZM30 28H70M30 42H58M66 58A12 12 0 1 0 67 58M58 78L54 94L66 88L78 94L74 78"/>', '保 giữ gìn + 证 bằng chứng: BẢO ĐẢM.', '保 to keep + 证 proof: to GUARANTEE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1901,7 +1922,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 84 */ 鼻: [6, 7, 8, 9, 10, 11, 12, 13], 胳: [4, 5, 6, 7, 8, 9], 肤: [4, 5, 6, 7], 肚: [4, 5, 6], 护: [3, 4, 5, 6], 针: [5, 6], 咳: [3, 4, 5, 6, 7, 8], 嗽: [10, 11, 12, 13], 痛: [5, 6, 7, 8, 9, 10, 11], 伤: [2, 3, 4, 5],
   /* Stage 85 */ 健: [2, 3, 4, 5, 6, 7, 8, 9], 汗: [3, 4, 5], 强: [3, 4, 5, 6, 7, 8, 9, 10, 11], 松: [4, 5, 6, 7], 养: [5, 6, 7, 8], 坏: [3, 4, 5, 6], 懒: [0, 1, 2], 偶: [2, 3, 4, 5, 6, 7, 8, 9, 10], 往: [3, 4, 5, 6, 7],
   /* Stage 86 */ 森: [4, 5, 6, 7, 8, 9, 10, 11], 棵: [4, 5, 6, 7, 8, 9, 10, 11], 植: [4, 5, 6, 7, 8, 9, 10, 11], 命: [3, 4, 5, 6, 7], 落: [6, 7, 8, 9, 10, 11],
-  /* Stage 87 */ 江: [3, 4, 5], 深: [3, 4, 5, 6, 7, 8, 9, 10], 洋: [3, 4, 5, 6, 7, 8], 海: [3, 4, 5, 6, 7, 8, 9], 地: [3, 4, 5], 污: [3, 4, 5], 环: [4, 5, 6, 7], 塑: [10, 11, 12], 扔: [3, 4], 桶: [4, 5, 6, 7, 8, 9, 10], 远: [0, 1, 2, 3], 增: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], };
+  /* Stage 87 */ 江: [3, 4, 5], 深: [3, 4, 5, 6, 7, 8, 9, 10], 洋: [3, 4, 5, 6, 7, 8], 海: [3, 4, 5, 6, 7, 8, 9], 地: [3, 4, 5], 污: [3, 4, 5], 环: [4, 5, 6, 7], 塑: [10, 11, 12], 扔: [3, 4], 桶: [4, 5, 6, 7, 8, 9, 10], 远: [0, 1, 2, 3], 增: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+  /* Stage 88 */ 烟: [4, 5, 6, 7, 8, 9], 吸: [3, 4, 5], 险: [2, 3, 4, 5, 6, 7, 8], 禁: [8, 9, 10, 11, 12], 察: [9, 10, 11, 12, 13], 许: [2, 3, 4, 5], 敢: [7, 8, 9, 10], 勇: [7, 8], 敲: [10, 11, 12, 13], 则: [4, 5], 保: [2, 3, 4, 5, 6, 7, 8], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

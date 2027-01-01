@@ -638,7 +638,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Đài phát thanh chen ngang bản tin.', 'The radio breaks into the report.'),
   }))),
   rv_s87c_end: riverside({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(RIVER_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s88a_intro', watch: () => ROOM, card: () => wonCard(RIVER_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s87a_intro') }],
     enter: () => { show('nlwarn', -2.4, -3.4, .95); ranger(-.1, -2.7, { r: .2 }); rui(1.8, -2.6, { r: -.4 }); place(4.9, .6); tomorrow(...RIVER_C); sfx.win(); },
     say: V('两张记录都比较好了: hai bản ghi đã so xong. Nhưng lời cảnh báo kia, ai in ra? Chơi lại chặng này, hay nghỉ ở đây?', '两张记录都比较好了: both records have been compared. But who printed that warning? Play this stage again, or rest here?'),

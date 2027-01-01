@@ -97,6 +97,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 85 | [A relay with no runners](../design/stage-85-plan.md) | [land4stage85](../src/stages/land4stage85.ts) | [relay](../src/world/relay.ts) | [relay](../data/stages/relay_lines.json) | [land4stage85](../tests/integration/land4stage85.spec.ts) | rv_s85a, rv_s85b, rv_s85c |
 | 86 | [A forest on the wire](../design/stage-86-plan.md) | [land4stage86](../src/stages/land4stage86.ts) | [grove](../src/world/grove.ts) | [grove](../data/stages/grove_lines.json) | [land4stage86](../tests/integration/land4stage86.spec.ts) | rv_s86a, rv_s86b, rv_s86c |
 | 87 | [A river of labels](../design/stage-87-plan.md) | [land4stage87](../src/stages/land4stage87.ts) | [labels](../src/world/labels.ts) | [labels](../data/stages/labels_lines.json) | [land4stage87](../tests/integration/land4stage87.spec.ts) | rv_s87a, rv_s87b, rv_s87c |
+| 88 | [The red announcement](../design/stage-88-plan.md) | [land4stage88](../src/stages/land4stage88.ts) | [redannouncement](../src/world/redannouncement.ts) | [redannouncement](../data/stages/redannouncement_lines.json) | [land4stage88](../tests/integration/land4stage88.spec.ts) | rv_s88a, rv_s88b, rv_s88c |
 <!-- /stages -->
 
 ## What to open next
