@@ -33,6 +33,41 @@ jobs:
       - run: npm run test:unit
       - name: Check opening, gameplay, saving and reloading
         run: npx playwright test tests/integration/square.spec.ts
+      # Cloudflare Pages independently builds pushes through its GitHub App.
+      - name: Find this branch's Cloudflare check
+        run: |
+          echo "[Cloudflare build and preview links]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$GITHUB_SHA/checks)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Open the hosted main preview and report its version
+        if: github.ref == 'refs/heads/main'
+        env:
+          PREVIEW_URL: https://stolen-words-preview-1515884796.pages.dev/
+        continue-on-error: true
+        run: |
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          import { appendFileSync } from 'node:fs';
+          const url = process.env.PREVIEW_URL;
+          const browser = await chromium.launch({
+            channel: 'chrome',
+            args: ['--use-gl=angle', '--use-angle=swiftshader-webgl', '--enable-unsafe-swiftshader']
+          });
+          try {
+            const page = await browser.newPage();
+            const response = await page.goto(url, { waitUntil: 'domcontentloaded' });
+            if (!response.ok()) throw Error('Preview returned HTTP ' + response.status());
+            await page.waitForFunction(() => window.game?.scene === 'title');
+            await page.keyboard.press('Enter');
+            await page.waitForFunction(() => window.game?.scene === 'play');
+            const sha = (await (await fetch(url + 'preview-commit.txt')).text()).trim();
+            const version = /^[a-f0-9]{40}$/.test(sha) ? sha.slice(0, 7) : 'unknown';
+            const note = sha === process.env.GITHUB_SHA ? 'This build is live.' : 'This run may still be deploying.';
+            console.log('Started the hosted game, version', version);
+            appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+              '\n[Play the main preview](' + url + ') · Version ' + version + '. ' + note + '\n');
+          } finally {
+            await browser.close();
+          }
+          JS
       - name: Package only the tested website
         run: tar -czf preview.tar.gz dist
       - uses: actions/upload-artifact@v4
@@ -42,66 +77,3 @@ jobs:
           compression-level: 0
           retention-days: 2
           if-no-files-found: error
-
-  publish:
-    needs: check
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    # No checkout, game scripts, or pull request builds in this job.
-    steps:
-      - name: Check Cloudflare setup
-        id: setup
-        env:
-          READY: ${{ secrets.CLOUDFLARE_ACCOUNT_ID != '' && secrets.CLOUDFLARE_API_TOKEN != '' }}
-        run: |
-          echo "ready=$READY" >> "$GITHUB_OUTPUT"
-          if [[ "$READY" != true ]]; then
-            echo "::warning::Cloudflare is not connected. Download game-preview from this run."
-            echo '### Preview checked, no website uploaded' >> "$GITHUB_STEP_SUMMARY"
-            echo 'Add CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN to Actions secrets and run Preview game again.' >> "$GITHUB_STEP_SUMMARY"
-          fi
-      - uses: actions/download-artifact@v4
-        if: steps.setup.outputs.ready == 'true'
-        with:
-          name: game-preview
-      - uses: actions/setup-node@v4
-        if: steps.setup.outputs.ready == 'true'
-        with:
-          node-version: 24
-      - name: Prepare static files and Wrangler
-        if: steps.setup.outputs.ready == 'true'
-        run: |
-          tar -xzf preview.tar.gz
-          test -f dist/index.html
-          test ! -e dist/_worker.js
-          npm install --prefix "$RUNNER_TEMP/cli" --no-save wrangler@4.177.0
-      - name: Publish a Cloudflare Pages preview
-        if: steps.setup.outputs.ready == 'true'
-        env:
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          PROJECT: chinese-learn-game-${{ github.repository_id }}
-          WRANGLER_SEND_METRICS: 'false'
-          WRANGLER_OUTPUT_FILE_PATH: ${{ runner.temp }}/pages.jsonl
-        shell: bash
-        run: |
-          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
-          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
-          status=$(curl -sS -H "$auth" -o project.json -w '%{http_code}' "$api/$PROJECT")
-          if [[ "$status" == 404 ]]; then
-            curl -fsS -H "$auth" -H 'Content-Type: application/json' \
-              -d "{\"name\":\"$PROJECT\",\"production_branch\":\"unused-production\"}" \
-              "$api" > project.json
-          fi
-          jq -e '.success and .result.production_branch == "unused-production" and (.result.source == null)' project.json >/dev/null
-          branch=preview-main
-          if [[ "$GITHUB_REF_NAME" != main ]]; then
-            branch="preview-$(printf %s "$GITHUB_REF_NAME" | sha256sum | cut -c1-16)"
-          fi
-          "$RUNNER_TEMP/cli/node_modules/.bin/wrangler" pages deploy dist \
-            --project-name "$PROJECT" --branch "$branch" --commit-hash "$GITHUB_SHA"
-          url=$(jq -er 'select(.type == "pages-deploy-detailed" and .environment == "preview") | .url' "$WRANGLER_OUTPUT_FILE_PATH")
-          curl -fsS --retry 5 --retry-all-errors "$url/" -o served.html
-          cmp dist/index.html served.html
-          echo "### [Play this preview]($url)" >> "$GITHUB_STEP_SUMMARY"
-          echo "Guest saves only. This public preview has passed quick checks. Full results are in Test game on main." >> "$GITHUB_STEP_SUMMARY"
