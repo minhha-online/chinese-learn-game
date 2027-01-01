@@ -635,7 +635,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Quỷ Nuốt Chữ đặt hai cái nhãn cạnh nhau, ngửi một cái: cùng một mùi mực, cùng một con dấu nhà máy! “这两张票是同一个工厂印的！”', 'The Word-Eater lays the two labels side by side and sniffs: the same ink, and the same factory on the stamp! “这两张票是同一个工厂印的！”'),
   })), LATE),
   rv_s67c_end: quay({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(WEIGHT_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s68a_intro', watch: () => ROOM, card: () => wonCard(WEIGHT_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s67a_intro') }],
     enter: () => { show('wtlabels', -2.8, -3.9, 1); keeper(-.2, -2.7, { r: .2, mood: 'cheer' }); it(1.7, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...WEIGHT_C); sfx.win(); later(.6, () => say(lineOf('rv_s67_night'))); },
     say: V('Hai cái nhãn ra từ cùng một máy in! Xa xa, cửa sổ nhà máy vừa sáng đèn: ca đêm mới bắt đầu. Hôm khác mình tới đó nhé!', 'Both labels came out of the same press! Far away, the windows of the factory light up: the night shift has just begun. Another day we’ll go there!'),

@@ -92,7 +92,7 @@ A maintenance note asks the next operator to repeat one line. Nobody knows which
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-68`. Run `node tools/handover/handover.mjs claim 68 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage68.ts`, focused test `tests/integration/land4stage68.spec.ts`. Put `design/stage-68-plan.md` in the first three lines of the module. Use `rv_s68_` for local dialogue and `rv_s68a_`, `rv_s68b_`, `rv_s68c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s67c_end` → `rv_s68a_intro`. Verify the live exit of Stage 67. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 67 (`rv_s67c_end -> rv_s68a_intro`).
 - **Exit** · `rv_s68c_end` → rv_s69a_intro. Let the Stage 69 owner wire the next link. Keep Rest available.
 - **Specific test** · Swap the inspectors' badges and test the spoken role again. Reject judging workers by appearance.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.
