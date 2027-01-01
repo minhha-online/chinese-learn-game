@@ -18,7 +18,8 @@ import { wonCard } from '../play/cards';
 import { setHere } from '../play/here';
 import { storyNow } from '../play/meadow/life';
 import { V, addSteps, g, hasStep, me, onTrial, paint, plug, q, rng, save, seen, solved, store, to, today, type Focus, type Step, type Target } from '../play/play';
-import { burst, cast, doors, finger, mouthAt, putBoard, putProp, runaway, showPlace, things, token, props } from '../world/scene';
+import { burst, cast, doors, finger, mouthAt, putBoard, putProp, runaway, showPlace, things, token, props, village } from '../world/scene';
+import { villageProps } from '../upgrades/integration/x03/village';
 import { hanziGeo } from '../world/models';
 import { leftOut } from '../world/picnic';
 
@@ -226,7 +227,7 @@ export function restore(id: string): void {
   to(id);
 }
 /** Starts where the player left it. */
-export function enterSquare(): void { left = shutBy().length; showPlace(null); setHere({ tick: tickSquare, draw: drawSquare, probe: () => ({ left: leftOut() }) }); const id = save.at.square; restore(id && id in STEPS && hasStep(id) ? id : 'intro'); }
+export function enterSquare(): void { left = shutBy().length; showPlace(null); setHere({ tick: tickSquare, draw: drawSquare, probe: () => ({ left: leftOut(), remembered: remembered.owned().props }) }); const id = save.at.square; restore(id && id in STEPS && hasStep(id) ? id : 'intro'); }
 /** The square behind the title. */
 export function showTitle(): void { setHere({ tick: tickSquare, draw: drawSquare }); }
 /** True when the story was begun before. */
@@ -236,11 +237,14 @@ export const begun = (): boolean => !!save.at.square && save.at.square !== 'intr
 function tickSquare(dt: number): void { if (now.wet) now.wet = Math.min(level, now.wet + dt * .45); }
 
 let shownRun = '';
+/** What the village remembers of the player (X03). */
+const remembered = villageProps(village, { well: [things.well.position.x, things.well.position.z], bunStall: [things.buns.position.x, things.buns.position.z, things.buns.rotation.y] });
 /** Teeth left in the mouth: one for each door still to do. */
 let left = 7;
 /** Puts the square's moving things where they are now. */
 function drawSquare(t: number): void {
   dressMouth(left, save.at.boss_done === '1', t);
+  remembered.draw(save.at, g.scene === 'play' && q.id === 'free');
   things.signWater.visible = !(q.pad && q.pad.mode !== 'trace' && !q.done); // never show the answer to a word written from memory
   const wat = things.well.userData.water; wat.visible = now.wet > 0; wat.position.y = .06 + ease(now.wet) * .8 + Math.sin(t * 2.4) * .015;
   const play = g.scene === 'play';
