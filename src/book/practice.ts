@@ -4,7 +4,9 @@ import { book, hanVietOf } from '../content/content';
 import { deal, done, newRound, rate, type Mode, type Rating, type Round } from '../game/flashcards';
 import { queues } from '../game/review';
 import { practised, ribbons } from '../game/ribbons';
-import { DRILLS, drill, eligible } from './drills';
+import { DRILLS, drill, eligible, fitting } from './drills';
+import { fitOn } from '../efficiency/i01/flag';
+import { FIT_NAME } from '../efficiency/i01/host';
 import type { Word } from '../game/words';
 import { drawn } from '../play/panel';
 import { RULES, T, V, recorder, save, store, today } from '../play/play';
@@ -54,6 +56,11 @@ function paintSetUp(): void {
     if (pool.length > QUICK) go.append(own(esc(T(V(`Nhanh ${QUICK} thẻ`, `Quick ${QUICK}`))), () => start(deal(pool, save, QUICK)), 'hot'));
     go.append(own(`${esc(T(V('Ôn tất cả', 'Practice all')))} (${pool.length})`, () => start(deal(pool, save)), pool.length > QUICK ? '' : 'hot'));
     const more = el('div', '', { className: 'sound drills' });
+    if (fitOn()) {
+      const n = fitting(pool).length, b = own(`${esc(T(FIT_NAME))} (${n})`, () => drill('fit', pool, { head, end: paintEnd }));
+      b.dataset.drill = 'fit'; b.disabled = !n;
+      more.append(b);
+    }
     for (const [kind, label] of DRILLS) {
       const n = eligible(kind, pool).length, b = own(`${esc(T(label))} (${n})`, () => drill(kind, pool, { head, end: paintEnd }));
       b.dataset.drill = kind; b.disabled = !n;

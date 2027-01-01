@@ -11,6 +11,7 @@ import { RULES, T, V, recorder, save, store, today } from '../play/play';
 import { dialog, el, esc, own } from './ui';
 import { writing } from './write';
 import { choiceOf, type Choice } from '../upgrades/integration/x01/choice';
+import { FIT_NAME, fitRound } from '../efficiency/i01/host';
 
 export const DRILLS = [
   ['tone', V('Thanh điệu', 'Tones')], ['lookalike', V('Chữ dễ nhầm', 'Lookalike characters')],
@@ -41,16 +42,28 @@ export interface Ways {
   end: (round: Round, retry: (ids: readonly string[]) => void) => void;
 }
 
-/** Runs an exercise over the least known of these words. */
-export function drill(kind: Exercise, ids: readonly string[], ways: Ways): void {
-  const round = newRound(deal(eligible(kind, ids), save, ROUND));
-  const title = T(DRILLS.find(d => d[0] === kind)![1]);
-  const finish = (): void => ways.end(round, missed => drill(kind, missed, ways));
+/** Every exercise this word can have. */
+const waysFor = (id: string): Exercise[] => DRILLS.map(d => d[0]).filter(kind => eligible(kind, [id]).length);
+
+/** The words that some exercise can ask about. With no sound a word that has only its tones stays out of a mixed round. */
+export const fitting = (ids: readonly string[]): string[] => ids.filter(id => {
+  const w = book.byId.get(id)!;
+  return waysFor(id).some(kind => kind !== 'tone' || canHear(book.key(w)));
+});
+
+/** Runs an exercise over the least known of these words. fit: each word gets the exercise that suits it (I01). */
+export function drill(way: Exercise | 'fit', ids: readonly string[], ways: Ways): void {
+  const round = newRound(deal(way === 'fit' ? fitting(ids) : eligible(way, ids), save, ROUND));
+  const title = T(way === 'fit' ? FIT_NAME : DRILLS.find(d => d[0] === way)![1]);
+  const suit = way === 'fit' ? fitRound(waysFor) : null;
+  const finish = (): void => ways.end(round, missed => drill(way, missed, ways));
   const settle = (rating: 0 | 1 | 2): void => { rate(round, save, rating, today(), RULES.reviewDays); practised(save, today()); store(); };
   const next = (): void => {
     const id = round.queue[0];
     if (id === undefined) return finish();
     const w = book.byId.get(id)!, body = el('div', '', { className: 'one card drill' });
+    const kind: Exercise = suit ? suit(w) : way as Exercise;
+    body.dataset.asks = kind;
     body.append(el('p', `${done(round) + 1}/${round.total}`, { className: 'count' }));
     // What the exercise asked, for the record of learning: a tone picked with no sound is read, not heard.
     if (kind === 'write') writing(w, body, r => { recorder.exercised(id, 'T13', r === 2, r === 1); settle(r); next(); });
