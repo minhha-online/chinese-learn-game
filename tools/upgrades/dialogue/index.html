@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U06 preview: greetings</title>
+<style>
+  body { margin: 0; padding: 10px; background: #6b2d3a; color: #ffe9c4; font: 16px/1.4 sans-serif; overflow-wrap: anywhere; }
+  form { display: flex; flex-wrap: wrap; gap: 8px; } select, input, form button { font: inherit; min-height: 44px; max-width: 100%; }
+  label { display: flex; gap: 4px; align-items: center; }
+  #all section { border-top: 1px solid #c9862a; padding: 6px 0; } #all h2 { font-size: 15px; margin: 0; } #all p { margin: 2px 0; } #all .zh { font-size: 22px; }
+</style>
+</head>
+<body>
+<form id="controls">
+  <select name="lang" aria-label="Language"><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+  <select name="speaker" aria-label="Speaker"><option value="villager">villager</option><option value="merchant">merchant</option><option value="guide">guide</option></select>
+  <select name="met" aria-label="Met before"><option value="no">first meeting</option><option value="yes">met before</option><option value="unknown">unknown</option></select>
+  <select name="away" aria-label="Days away"><option value="1">1 day away</option><option value="30">30 days away</option><option value="unknown">days unknown</option></select>
+  <label><input type="checkbox" name="facts" value="well_restored"> well</label>
+  <label><input type="checkbox" name="facts" value="market_sale"> sale</label>
+  <label><input type="checkbox" name="facts" value="word_eater_small"> Word-Eater</label>
+  <label><input type="checkbox" name="words" checked> knows the words</label>
+  <input name="nickname" aria-label="Nickname" placeholder="nickname" autocomplete="off">
+  <button>Greet</button>
+</form>
+<div id="bubble"></div>
+<div id="all"></div>
+<script type="module" src="./preview.ts"></script>
+</body>
+</html>

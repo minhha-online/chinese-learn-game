@@ -1,0 +1,4 @@
+.u06 { position: relative; max-width: 420px; margin: 8px auto; padding: 10px 14px 12px; background: #fff1cf; color: #2a0c18; border: 2px solid #c9862a; border-radius: 14px; overflow-wrap: anywhere; }
+.u06 p { margin: 0 0 4px; } .u06 .who { font-size: 13px; font-weight: 700; color: #7a4a12; } .u06 .zh { font-size: 24px; line-height: 1.4; } .u06 .meaning { font-size: 15px; }
+.u06 .close { font: inherit; font-weight: 700; min-height: 44px; min-width: 44px; padding: 4px 14px; margin-top: 4px; background: #64182a; color: #ffe9c4; border: 0; border-radius: 9px; cursor: pointer; touch-action: manipulation; }
+.u06 .close:focus-visible { outline: 3px solid #f2b32c; outline-offset: 2px; }
