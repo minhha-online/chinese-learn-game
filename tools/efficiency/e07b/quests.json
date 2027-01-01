@@ -1,0 +1,16 @@
+{
+  "map": { "places": ["square", "well", "tea-stall", "old-tree", "bench"], "returnPoint": "square",
+    "paths": [["square", "well", 1], ["well", "tea-stall", 4], ["square", "bench", 1], ["bench", "old-tree", 3]] },
+  "chains": [
+    { "id": "water-and-tea", "start": "well-1", "ending": { "vi": "Bà bán trà rót cho bạn một chén trà và kể chuyện cái giếng.", "en": "The tea seller pours you a cup and tells the story of the well." },
+      "clues": [
+        { "id": "well-1", "needsStage": 4, "needsWords": ["水"], "landmark": "well", "zh": "哪里有水？", "words": ["哪里", "有", "水"], "hint": { "vi": "Nơi dân làng lấy nước.", "en": "Where the village draws its water." }, "altAction": { "vi": "Hỏi người đi đường", "en": "Ask a passer-by" }, "next": "well-2" },
+        { "id": "well-2", "needsStage": 4, "needsWords": ["茶"], "landmark": "tea-stall", "zh": "水可以做茶。", "words": ["水", "可以", "做", "茶"], "hint": { "vi": "Nước ấy được pha thành gì, và ở đâu?", "en": "What is that water made into, and where?" }, "altAction": { "vi": "Vẫy gọi bà bán trà", "en": "Call to the tea seller" } }
+      ] },
+    { "id": "old-tree", "start": "tree-1", "ending": { "vi": "Dưới gốc cây có một bức tranh nhỏ của ngôi làng ngày xưa.", "en": "Under the tree is a small picture of the village long ago." },
+      "clues": [
+        { "id": "tree-1", "needsStage": 3, "needsWords": ["坐"], "landmark": "bench", "zh": "请坐一下。", "words": ["请", "坐", "一下"], "hint": { "vi": "Một chỗ để ngồi trên đường ra cây.", "en": "A place to sit on the way to the tree." }, "altAction": { "vi": "Đứng nghỉ một lát", "en": "Rest where you stand" }, "next": "tree-2" },
+        { "id": "tree-2", "needsStage": 3, "needsWords": ["树"], "landmark": "old-tree", "zh": "大树在哪儿？", "words": ["大", "树", "在", "哪儿"], "hint": { "vi": "Cái cây già nhất làng.", "en": "The oldest tree in the village." }, "altAction": { "vi": "Nhìn lên tán lá từ xa", "en": "Look for the treetop from afar" } }
+      ] }
+  ]
+}
