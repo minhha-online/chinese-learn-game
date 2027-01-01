@@ -14,6 +14,7 @@ import { deviceZone, account } from '../account/active';
 import { localDay } from '../learning/events';
 import { noteSum } from '../learning/local';
 import { makeRecorder, type Asked } from '../learning/recorder';
+import { choiceOf, type Choice } from '../upgrades/integration/x01/choice';
 import { newId, sandboxOf } from '../storage/scope';
 import { CONTENT_VERSION } from '../storage/types';
 import { muted, say, sfx } from '../audio';
@@ -27,7 +28,9 @@ export const V = (vi: string, en: string): Both => ({ vi, en });
 /** A place to walk to. no: what a wrong choice says. act: what happens there, right or wrong. words: the ones a wrong choice
  *  mixes up, the step's own if left out. follow: it moves, and the walk goes after it. plain: no beam of light over it.
  *  poor: allowed, but it leads to a wrong answer (the checks read this). */
-export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void; words?: string[]; follow?: { x: number; z: number }; plain?: boolean; poor?: boolean }
+export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void; words?: string[]; follow?: { x: number; z: number }; plain?: boolean; poor?: boolean;
+  /** The id of the word this place stands for, where the places are a choice among words (noted with the answer). */
+  pick?: string }
 
 /** What the camera frames instead of following. tall: changes for an upright phone, where the sheet is above and the panel below. */
 export interface Focus { tall?: { y?: number; d?: number }; x: number; y: number; z: number; d: number; side?: number; up?: number; yaw?: number; pitch?: number }
@@ -217,8 +220,10 @@ const idOf = (hanzi: string): string => book.get(hanzi).id;
 /** Notes that a word was seen, without testing it. */
 export function seen(hanzi: string): void { meet(save, idOf(hanzi)); recorder.exposure([idOf(hanzi)], { kind: null, source: 'story' }); store(); }
 
+/** The word chosen just now, among which: set only while choose() runs. */
+let picked: Choice | undefined;
 /** The question the running step asks, for its record. */
-const asked = (s: Step): Asked => ({ kind: s.kind ?? null, source: s.mission ? 'mission' : /^gate\d+$/.test(q.id) ? 'gate' : 'story', mission: s.mission?.id, variant: s.mission?.variant, teach: s.teach, guess: s.guess, deaf: !!s.ears && muted });
+const asked = (s: Step): Asked => ({ kind: s.kind ?? null, source: s.mission ? 'mission' : /^gate\d+$/.test(q.id) ? 'gate' : 'story', mission: s.mission?.id, variant: s.mission?.variant, teach: s.teach, guess: s.guess, deaf: !!s.ears && muted, choice: picked });
 
 function win(words: readonly string[]): void { for (const w of words) if (!g.won.includes(w)) g.won.push(w); }
 
@@ -270,7 +275,12 @@ export function helped(words?: string[], slip = false): void { if (!q.done) reco
 /** One round of a longer test is right, and the next begins. */
 export function nextRound(msg: Both): void { q.spoke = false; q.t = -.9; q.gone = []; q.msg = msg; sfx.good(); burst(me.x, 1.6, me.z, 20, [0x35d0a0, 0xfff1cf]); paint(); }
 
-export function choose(o: Target | null): void { if (!o || q.done) return; if (o.no) missed(o.no, o.id, o.words); o.act?.(); }
+export function choose(o: Target | null): void {
+  if (!o || q.done) return;
+  const s = step();
+  if (o.pick) picked = choiceOf(o.pick, (s.go?.() ?? []).map(t => t.pick), `${asked(s).source}.${s.kind}`);
+  try { if (o.no) missed(o.no, o.id, o.words); o.act?.(); } finally { picked = undefined; }
+}
 
 /** Does the step wait for Continue? */
 export const waits = (): boolean => { const s = step(); return q.done || (!!s.next && !s.go && !s.pad && (!s.enter || !!s.read)); };

@@ -24,6 +24,10 @@ export interface Attempt extends LearningEvent {
   /** No choices were shown. */
   memory?: boolean;
   rating?: 0 | 1 | 2 | 3;
+  /** first, where the options were words (src/upgrades/integration/x01/): the id chosen, every id offered, and the situation. */
+  selected?: string;
+  offered?: readonly string[];
+  context?: string;
   /** The learner's local day (days since 1970), fixed when it happened. */
   day: number;
   /** When, in ms since 1970, UTC. */

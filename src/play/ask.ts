@@ -68,7 +68,9 @@ export function ask(qn: Question, at: Spot, base: Pick<Step, 'who' | 'next' | 'o
   const all = { ...base, kind: qn.kind, words: [key], line: key, at: () => at };
   const prop = qn.kind === 'T13';
   /** A game that names its word by the character alone, made to count for the word that was asked: 过 is two. */
-  const mine = (s: ReturnType<typeof hunt>): ReturnType<typeof hunt> => ({ ...s, words: [key], go: () => (s.go?.() ?? []).map(t => ({ ...t, words: t.words?.map(x => x === w.hanzi ? key : x) })) });
+  const mine = (s: ReturnType<typeof hunt>): ReturnType<typeof hunt> => ({ ...s, words: [key], go: () => (s.go?.() ?? []).map(t => ({ ...t, words: t.words?.map(x => x === w.hanzi ? key : x), pick: picks.get(t.id!) })) });
+  /** Which word each runner of a hunt stands for: only a word that is the one character caught. */
+  const picks = new Map([qn.id, ...qn.others].filter(id => single(word(id))).map(id => [word(id).hanzi, id]));
   /** Wukong steps to the right, so the question is in plain sight. */
   const stepAside = (): void => { const p = row(2.9, .6); Object.assign(me, { x: p.x, z: p.z, r: Math.atan2(at.x - p.x, at.z - p.z) }); };
   const focus = (): ReturnType<NonNullable<Step['focus']>> => ({ x: at.x, y: prop ? 1 : 1.75 + LIFT, z: at.z, d: prop ? 5.6 : 6.4, side: .2, yaw: Math.atan2(-ux, -uz) });

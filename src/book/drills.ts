@@ -10,6 +10,7 @@ import { drawn, rich } from '../play/panel';
 import { RULES, T, V, recorder, save, store, today } from '../play/play';
 import { dialog, el, esc, own } from './ui';
 import { writing } from './write';
+import { choiceOf, type Choice } from '../upgrades/integration/x01/choice';
 
 export const DRILLS = [
   ['tone', V('Thanh điệu', 'Tones')], ['lookalike', V('Chữ dễ nhầm', 'Lookalike characters')],
@@ -53,7 +54,7 @@ export function drill(kind: Exercise, ids: readonly string[], ways: Ways): void 
     body.append(el('p', `${done(round) + 1}/${round.total}`, { className: 'count' }));
     // What the exercise asked, for the record of learning: a tone picked with no sound is read, not heard.
     if (kind === 'write') writing(w, body, r => { recorder.exercised(id, 'T13', r === 2, r === 1); settle(r); next(); });
-    else choosing(kind, w, question(kind, w, poolOf())!, body, right => { recorder.exercised(id, kind === 'tone' ? canHear(book.key(w)) ? 'T2' : 'T5' : kind === 'lookalike' ? 'T5' : 'T4', right); settle(right ? 2 : 0); }, next);
+    else choosing(kind, w, question(kind, w, poolOf())!, body, (right, choice) => { recorder.exercised(id, kind === 'tone' ? canHear(book.key(w)) ? 'T2' : 'T5' : kind === 'lookalike' ? 'T5' : 'T4', right, false, choice); settle(right ? 2 : 0); }, next);
     body.append(own(esc(T(V('Dừng lại', 'Stop'))), finish, 'stop'));
     dialog.replaceChildren(ways.head(title), body);
     (body.querySelector<HTMLElement>('[data-choice], .hint') ?? body.querySelector<HTMLElement>('button'))?.focus();
@@ -62,8 +63,10 @@ export function drill(kind: Exercise, ids: readonly string[], ways: Ways): void 
   next();
 }
 
-function choosing(kind: Drill, w: Word, q: Question, body: HTMLElement, answer: (right: boolean) => void, next: () => void): void {
+function choosing(kind: Drill, w: Word, q: Question, body: HTMLElement, answer: (right: boolean, choice?: Choice) => void, next: () => void): void {
   const key = book.key(w), mean = esc(T(w.meaning));
+  /** The id an option stands for, unless it is no word of the lists, or characters that are two words. */
+  const idFor = (option: string): string | undefined => { const x = option === w.hanzi ? w : book.find(option); return x && (x === w || !book.shared(x)) ? x.id : undefined; };
   if (kind === 'tone') {
     const heard = canHear(key);
     body.append(el('div', drawn(w.hanzi), { className: 'big', lang: 'zh' }), el('div', mean, { className: 'm' }),
@@ -81,7 +84,7 @@ function choosing(kind: Drill, w: Word, q: Question, body: HTMLElement, answer: 
     const b = own(kind === 'tone' ? esc(option) : drawn(option), () => {
       if (chosen) return;
       chosen = true;
-      answer(i === q.right);
+      answer(i === q.right, kind === 'tone' ? undefined : choiceOf(idFor(option), q.options.map(idFor), `book.${kind}`));
       for (const x of choices.querySelectorAll('button')) x.disabled = true;
       choices.children[q.right].classList.add('right');
       if (i !== q.right) b.classList.add('wrong');
