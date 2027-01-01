@@ -9,11 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 59, The suitcase in the sky | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 58 (`rv_s58c_end -> rv_s59a_intro`, [plan](design/stage-59-plan.md)): the build, the unit tests, the browser tests of Stages 58 to 63 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s59c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 60, Twenty keys and no guests | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 59 (`rv_s59c_end -> rv_s60a_intro`, [plan](design/stage-60-plan.md)): the build, the unit tests, the browser tests of Stages 58 to 63 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s60c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 61, Return to nobody | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 60 (`rv_s60c_end -> rv_s61a_intro`, [plan](design/stage-61-plan.md)): the build, the unit tests, the browser tests of Stages 58 to 63 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s61c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 62, The waterfall on a stamp | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 61 (`rv_s61c_end -> rv_s62a_intro`, [plan](design/stage-62-plan.md)): the build, the unit tests, the browser tests of Stages 58 to 63 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s62c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 63, Rain on a dry day | doing | Claude, scheduled, 2026-12-31 | Built and connected after Stage 62 (`rv_s62c_end -> rv_s63a_intro`, [plan](design/stage-63-plan.md)): the build, the unit tests, the browser tests of Stages 58 to 63 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s63c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 64, Breakfast at midnight | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-b7tkkh` ([plan](design/stage-64-plan.md)), which starts from the Stage 63 branch: three chapters, 20 new words, voices. Its 160 browser tests, the story test, the 187 unit tests and the build pass there. Waiting its turn: connects after Stage 63, whose `rv_s63c_end` must lead on to `rv_s64a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 65, The missing flavour | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-rrki91` ([plan](design/stage-65-plan.md)), which starts from the Stage 64 branch: three chapters, 20 new words, voices. Its 164 browser tests, the story test, the 188 unit tests and the build pass there. Waiting its turn: connects after Stage 64, whose `rv_s64c_end` must lead on to `rv_s65a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 66, Two prices for one packet | doing | Claude, 2026-12-31 | Built on branch `claude/project-thread-fwpfjj` ([plan](design/stage-66-plan.md)), which starts from the Stage 65 branch: three chapters, 20 new words, voices. Its 167 browser tests (8 failed at first, one cause in the third chapter; the 60 tests of that chapter passed after the fix, the other 107 were not run again), the story test, the 189 unit tests and the build pass there. Waiting its turn: connects after Stage 65, whose `rv_s65c_end` must lead on to `rv_s66a_intro`; add its three chapters to the story test then. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
@@ -118,11 +113,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 56, The bus with no last stop | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 57, Sixty seconds to the hour | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 58, The circular detour | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| 59, The suitcase in the sky | doing | - | See "Going on now" |
-| 60, Twenty keys and no guests | doing | - | See "Going on now" |
-| 61, Return to nobody | doing | - | See "Going on now" |
-| 62, The waterfall on a stamp | doing | - | See "Going on now" |
-| 63, Rain on a dry day | doing | - | See "Going on now" |
+| 59, The suitcase in the sky | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 60, Twenty keys and no guests | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 61, Return to nobody | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 62, The waterfall on a stamp | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 63, Rain on a dry day | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 64, Breakfast at midnight | doing | - | See "Going on now" |
 | 65, The missing flavour | doing | - | See "Going on now" |
 | 66, Two prices for one packet | doing | - | See "Going on now" |
@@ -342,7 +337,7 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude (accounts thread): accounts (off until set up), per-word learning records and “Today’s practice” are on `main`; **Test game** passed with a 90-minute limit per machine.
 - 2026-12-31, Claude (session bpssdj): the hosted database for accounts is ready and tested on staging; accounts stay off until the person sets up mail. The Vietnamese of Stages 54 to 63 is reviewed.
 - 2026-12-31, Codex published [ten learning upgrades](docs/learning-efficiency.md) with 20 independent assignments and 5 integration tasks. Verified links and IDs. Documentation only.
-- 2026-12-31, Claude, scheduled: Stages 59 to 63 are connected after Stage 58; waiting for **Test game**.
+- 2027-01-01, Claude, scheduled: Stages 59 to 63 are on `main` after Stage 58; every test passed there.
 - 2026-12-31, Claude: claimed Stage 104.
 - 2026-12-31, Claude: Stage 100 is built and tested on branch `claude/project-thread-kkj104`; it waits for Stage 99.
 - 2026-12-31, Claude (session bpssdj): the Vietnamese of 着 zháo (`hsk4_0920`) is the person’s new wording.
