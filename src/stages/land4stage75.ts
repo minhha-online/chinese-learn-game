@@ -678,7 +678,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Bác giữ hồ sơ mở trang mới, tẩy vệt mực đen, rồi viết lại dòng cuối cùng: “两个名字都对，我都写上。” Bạn nhỏ của Làng Cá lại có tên trong lớp.', 'The archivist opens a new page, without the black bar, and writes the last line again: “两个名字都对，我都写上。” The child from Fish Village belongs to the class once more.'),
   }))),
   rv_s75c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(HOME_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s76a_intro', watch: () => ROOM, card: () => wonCard(HOME_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s75a_intro') }],
     enter: () => { show('nmhouse', -2.6, -3.8, .95); translator(-.1, -2.7, { r: .1, mood: 'cheer' }); keeper(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...HOME_C); sfx.win(); later(.6, () => say(lineOf('rv_s75_later'))); },
     say: V('Hai cái tên, một mái nhà! Trong tủ hồ sơ còn một tờ phiếu thi, nhiều năm sau mới nộp, vẫn ghi đúng cái tên ngày ấy. Hôm khác mình mở ra xem nhé!', 'Two names, one home! There is one more paper in the cabinet: an exam form from years later, with that very same name on it. Another day we’ll open it!'),
