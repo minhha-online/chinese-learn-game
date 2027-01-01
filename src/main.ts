@@ -5,10 +5,11 @@ import * as THREE from 'three';
 import { clock, install, manual, params } from './hook';
 import { events, sfx, startAudio, talk } from './audio';
 import type { Loose } from './game/types';
+import { LIGHT_GRAPHICS, STORED, button as graphicsButton, label as graphicsLabel } from './upgrades/integration/x05/graphics';
 import { feelStep, shaken } from './play/feel';
 import { drawPad, tickPad } from './play/pad';
 import { FRIENDS, camera, down, follow, hit, modal, onScreen, standAt, takeTap, view, walk } from './play/move';
-import { keyed, lookAround, onLang, paintPanel, pointers, setTitles, toggleLang, toggleSound } from './play/panel';
+import { keyed, lookAround, onLang, onPaint, paintPanel, pointers, setTitles, toggleLang, toggleSound } from './play/panel';
 import { V, g, me, openSlot, q, save, step as storyStep, stray, targets, tickQuest } from './play/play';
 import { begun, enterSquare, onDoor, onMouth, onStory, showTitle, villagerMood } from './stages/square';
 import { enterMountain, onHome } from './stages/mountain';
@@ -105,7 +106,7 @@ import { drawCrowd, tickCrowd } from './play/crowd';
 import { drawForge, tickForge } from './play/forge';
 import { enterGate, gateWaits, markDay } from './stages/morning';
 import { animate, box, M, type Who } from './world/models';
-import { cam, cast, clearView, dome, drawBits, goalRing, hangLanterns, markers, moveBits, renderer, sun, things, world } from './world/scene';
+import { cam, cast, clearView, dome, drawBits, goalRing, graphicsChoice, hangLanterns, markers, moveBits, renderer, sun, things, world } from './world/scene';
 
 const $ = (id: string): HTMLElement => document.getElementById(id)!;
 const STEP = 1 / 60;
@@ -145,6 +146,12 @@ function start(): void {
   if (gateWaits()) enterGate(goIn); else { markDay(); goIn(); }
 }
 $('bStart').onclick = start;
+// Lighter graphics for a slow phone, beside the ways in on the title (src/upgrades/integration/x05/).
+if (LIGHT_GRAPHICS) {
+  const light = graphicsButton(graphicsChoice, value => localStorage.setItem(STORED, value), () => location.reload());
+  (document.querySelector('#title .bookEntries') ?? $('title')).append(light);
+  onPaint(() => { light.textContent = graphicsLabel(graphicsChoice, save.lang); });
+}
 // Boards already painted keep their language until the next step; the panel changes at once.
 onLang(() => setTitles({}));
 
