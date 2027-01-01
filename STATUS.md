@@ -269,7 +269,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | L4 · Pilot and rollout | Claude (accounts thread), 2026-12-31 | blocked | [Pilot guide](docs/accounts-pilot.md), queries and a load script are written. **The pilot has not been run**: it needs accounts turned on and real testers. Load was measured on a local database only |
 | Accounts on a hosted project: set-up, live checks, pilot preparation | Claude (sign-in set-up thread), 2026-12-31; database by session bpssdj | doing | Sign-in is turned on for everyone in `play-online.yml`, on the person’s yes; live after **Test game** passes. On a computer the person signed in with a mailed code and the save reached the account. Not checked: a phone, downloading and deleting by the buttons on the hosted project, a hosted restore ([where it stands](docs/accounts-runbook.md#where-it-stands)) |
 | Vietnamese of 着 zháo (`hsk4_0920`) | Claude (session bpssdj), 2026-12-31 | on main | Now “bén cháy; ngủ được (睡着); trúng, được”, the person’s wording. The data check, the build and the 340 unit tests pass. Players meet the word in Stage 73, which is not on `main` yet |
-| Vietnamese review of the newest stages | Claude (session bpssdj), 2026-12-31 | doing | The person said to apply [all 30 fixes of list A](docs/vietnamese-review-stages-54-63.md): Vietnamese text only in the lines and hints of Stages 54 to 63 and in `words_hsk4_*.json` (a data claim). Lists B, C and D wait for the person |
+| Vietnamese review of the newest stages | Claude (session bpssdj), 2027-01-01 | on main | The person agreed to [lists A, B, C and D](docs/vietnamese-review-stages-54-63.md): all are in the lines, hints, word cards and HSK4 data of Stages 54 to 63, and one Chinese line (`s63_to_morup`, 高温 taken out) has new voice clips. The data check, the build, the unit tests, the 1,767 browser tests of these stages and the story pass here. Left: the person's answer on B12 (时间表). Not checked: a native speaker's reading, and the new clips by ear |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
 | [U01 · Mistake patterns](docs/upgrades/learning.md#u01) | - | todo | Independent. Claim only `mistakes` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
 | [U02 · Recall beyond handwriting](docs/upgrades/learning.md#u02) | - | todo | Independent. Claim only `recall` paths per [dispatch](docs/parallel-upgrades.md#file-ownership). |
@@ -323,12 +323,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 - Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 20.
 - Have a native speaker listen to the recorded voice.
 - Sign-in is on for everyone. Still to try: a phone. Then comes the [pilot](docs/accounts-pilot.md).
-- Say which fixes of the [Vietnamese review](docs/vietnamese-review-stages-54-63.md) you agree with.
+- Say whether the card of 时间表 becomes “bảng giờ; thời gian biểu” (B12 of the [Vietnamese review](docs/vietnamese-review-stages-54-63.md)).
 
 ## Latest
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-01, Claude (session bpssdj): the Vietnamese fixes of Stages 54 to 63 (lists A to D) are in the game.
 - 2027-01-01, Claude: automatic [Cloudflare previews](docs/previews.md) are on: [main preview](https://stolen-words-preview-1515884796.pages.dev/), guests only, about a minute after a code push; previews for `main` and `preview/*` branches only. Checked live at `18a35c3`: starts, draws 3D, plays a voice, keeps a save, no sign-in. `npm run test:changed` runs the tests of a change.
 - 2027-01-01, Claude: Stage 104 is built and tested on branch `claude/project-thread-l27gaz`; it waits for Stage 103.
 - 2027-01-01, Claude, migration: Stage 31 has its own folder (4.1); shared meadow steps are in `src/play/meadow/steps.ts`.
@@ -338,4 +339,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude, scheduled: Stages 59 to 63 are on `main` after Stage 58; every test passed there.
 - 2026-12-31, Claude: claimed Stage 104.
 - 2026-12-31, Claude: Stage 100 is built and tested on branch `claude/project-thread-kkj104`; it waits for Stage 99.
-- 2026-12-31, Claude (session bpssdj): the Vietnamese of 着 zháo (`hsk4_0920`) is the person’s new wording.
