@@ -615,7 +615,7 @@ const THREE: Record<string, Step> = {
     ],
   }))),
   rv_s77c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PANEL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s78a_intro', watch: () => ROOM, card: () => wonCard(PANEL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s77a_intro') }],
     enter: () => { away(); show('ivbot', -2.6, -3.8, .95); rui(-.1, -2.7, { r: .2, mood: 'cheer' }); prof(1.9, -2.6, { r: -.3, mood: 'cheer' }); place(4.9, .6); tomorrow(...PANEL_C); sfx.win(); later(.6, () => say(lineOf('rv_s77_need'))); },
     say: V('Giáo sư nhận Tiểu Thụy vào nhóm nghiên cứu, kèm cả cỗ máy. Nhưng muốn sửa máy, cô cần tờ đơn xin địa chỉ đầu tiên của làng. Hôm khác mình đi tìm nhé!', 'The professor takes Xiaorui on, machine and all. But before she can mend the sorter she needs the village’s first application for its address. Another day we’ll go and find it!'),

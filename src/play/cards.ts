@@ -1600,6 +1600,27 @@ export const PICTURES: Record<string, Picture> = {
   理想: W('<path d="M50 6L60 36H92L66 54L76 86L50 66L24 86L34 54L8 36H40Z"/>', '理 lẽ phải + 想 nghĩ tới: LÝ TƯỞNG.', '理 reason + 想 to think of: an IDEAL.'),
   梦想: W('<path d="M26 60Q10 58 14 44Q18 32 32 36Q36 18 56 22Q74 20 76 36Q92 36 90 50Q86 62 70 60ZM30 72A5 5 0 1 0 31 72M18 86A3 3 0 1 0 19 86"/>', '梦 giấc mơ + 想 mong: ƯỚC MƠ.', '梦 a dream + 想 to wish: a DREAM one hopes for.'),
   将来: W('<path d="M10 92L42 50H58L90 92M50 92V82M50 74V66M32 40A18 18 0 0 1 68 40M50 12V4M24 22L18 16M76 22L82 16"/>', '将 sắp + 来 đến: điều sắp tới, TƯƠNG LAI.', '将 about to + 来 to come: the FUTURE.'),
+  // Stage 78: the words of the counter.
+  办公: W('<path d="M12 62H88M20 62V90M80 62V90M30 62V46H62V62M40 22A10 10 0 1 0 41 22M40 34V46"/>', '办 lo việc + 公 chung: LÀM VIỆC ở cơ quan.', '办 to manage + 公 public: to WORK at an office.'),
+  部门: W('<path d="M14 90V14H86V90M50 14V90M14 34H40M60 34H86M38 56H44M56 56H62"/>', '部 bộ phận + 门 cửa: PHÒNG BAN.', '部 a section + 门 a door: a DEPARTMENT.'),
+  办理: W('<path d="M14 24H86V72H14ZM26 40A8 8 0 1 0 27 40M46 40H74M46 54H74M26 86L40 74"/>', '办 lo + 理 sắp xếp: LÀM THỦ TỤC.', '办 to manage + 理 to order: to PROCESS.'),
+  办事: W('<path d="M22 12H70V88H22ZM34 30H58M34 46H58M72 60A13 13 0 1 0 73 60M81 82L92 94"/>', '办 lo + 事 việc: GIẢI QUYẾT CÔNG VIỆC.', '办 to manage + 事 a matter: to HANDLE things.'),
+  表格: W('<path d="M16 12H84V90H16ZM16 36H84M16 60H84M44 12V90"/>', '表 bảng kê + 格 ô: BIỂU MẪU.', '表 a list + 格 a square: a FORM.'),
+  填写: W('<path d="M16 18H74V90H16ZM28 40H62M28 58H48M84 14L92 22L58 66L48 70L52 60Z"/>', '填 lấp đầy + 写 viết: ĐIỀN VÀO.', '填 to fill + 写 to write: to FILL IN.'),
+  文件: W('<path d="M14 24H42L50 34H86V86H14ZM28 52H72M28 66H60"/>', '文 chữ + 件 món: TÀI LIỆU.', '文 writing + 件 an item: a DOCUMENT.'),
+  资料: W('<path d="M14 20H46V84H14ZM54 20H86V84H54ZM22 36H38M22 50H38M62 36H78M62 50H78"/>', '资 vốn + 料 đồ dùng: TƯ LIỆU.', '资 a resource + 料 stuff: INFORMATION.'),
+  打印: W('<path d="M28 36V12H72V36M16 36H84V70H16ZM30 58H70V90H30ZM40 72H60"/>', '打 làm + 印 in dấu: IN ẤN.', '打 to do + 印 to stamp: to PRINT.'),
+  打印机: W('<path d="M26 34V12H74V34M12 34H88V76H12ZM28 62H72V90H28ZM72 48H76"/>', '打印 in + 机 máy: MÁY IN.', '打印 to print + 机 a machine: a PRINTER.'),
+  复印: W('<path d="M14 12H60V70H14ZM40 30H86V90H40ZM52 48H74M52 62H74"/>', '复 làm lại + 印 in: PHOTOCOPY.', '复 again + 印 to print: to PHOTOCOPY.'),
+  材料: W('<path d="M10 72H90M18 72V52H50V72M50 72V52H82V72M34 52V32H66V52"/>', '材 vật liệu + 料 đồ dùng: GIẤY TỜ, VẬT LIỆU.', '材 timber + 料 stuff: MATERIALS.'),
+  申请: W('<path d="M18 14H66V88H18ZM30 34H54M30 50H54M70 62H94M82 50L94 62L82 74"/>', '申 trình bày + 请 xin: NỘP ĐƠN XIN.', '申 to state + 请 to ask: to APPLY.'),
+  条件: W('<path d="M14 24L22 32L36 16M46 26H86M14 52L22 60L36 44M46 54H86M14 80L22 88L36 72M46 82H86"/>', '条 từng điều + 件 món: ĐIỀU KIỆN.', '条 an item + 件 a matter: CONDITIONS.'),
+  符合: W('<path d="M16 30H46V46A9 9 0 0 0 46 64V80H16ZM84 30H54V46A9 9 0 0 0 54 64V80H84Z"/>', '符 thẻ tin + 合 khớp: PHÙ HỢP.', '符 a tally + 合 to join: to MEET, to match.'),
+  证明: W('<path d="M20 10H80V70H20ZM32 40L46 54L70 26M38 70L30 94L44 86M62 70L70 94L56 86"/>', '证 làm chứng + 明 rõ: CHỨNG MINH.', '证 to testify + 明 clear: to PROVE.'),
+  正式: W('<path d="M50 36A20 20 0 1 0 51 36M50 36V12M38 12H62M50 76V90M20 90H80M44 56L50 62L62 48"/>', '正 ngay ngắn + 式 kiểu: CHÍNH THỨC.', '正 straight + 式 a form: OFFICIAL.'),
+  交: W('<path d="M10 58H42M30 46L42 58L30 70M56 30H90V86H56ZM66 46H80"/>', '交 trao đi: NỘP, GIAO.', '交 to hand over: to HAND IN.'),
+  抱歉: W('<path d="M50 14A16 16 0 1 0 51 14M42 28Q50 22 58 28M18 90Q20 56 50 54Q80 56 82 90M36 72L50 84L64 72"/>', '抱 ôm + 歉 áy náy: XIN LỖI.', '抱 to hold + 歉 regret: SORRY.'),
+  打扰: W('<path d="M44 12H86V90H44ZM74 50H76M10 40H30M10 54H34M10 68H30"/>', '打 làm + 扰 quấy: LÀM PHIỀN.', '打 to do + 扰 to disturb: to BOTHER.')
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1672,7 +1693,8 @@ export const PARTS: Record<string, number[]> = {
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9],
   /* Stage 71 */ 庭: [3, 4, 5, 6, 7, 8], 亲: [5, 6, 7, 8], 孙: [3, 4, 5], 戚: [2, 3, 4, 5, 6, 7], 俩: [2, 3, 4, 5, 6, 7, 8], 龄: [8, 9, 10, 11, 12], 童: [5, 6, 7, 8, 9, 10, 11],
   /* Stage 74 */ 堂: [8, 9, 10], 基: [8, 9, 10], 费: [5, 6, 7, 8], 暑: [0, 1, 2, 3], 预: [4, 5, 6, 7, 8, 9],
-  /* Stage 75 */ 话: [2, 3, 4, 5, 6, 7], 语: [2, 3, 4, 5, 6, 7, 8], 词: [2, 3, 4, 5, 6], 译: [2, 3, 4, 5, 6], 流: [3, 4, 5, 6, 7, 8, 9], 释: [7, 8, 9, 10, 11], 例: [2, 3, 4, 5, 6, 7], 利: [5, 6], 别: [5, 6], 案: [0, 1, 2, 3, 4, 5], 举: [6, 7, 8], };
+  /* Stage 75 */ 话: [2, 3, 4, 5, 6, 7], 语: [2, 3, 4, 5, 6, 7, 8], 词: [2, 3, 4, 5, 6], 译: [2, 3, 4, 5, 6], 流: [3, 4, 5, 6, 7, 8, 9], 释: [7, 8, 9, 10, 11], 例: [2, 3, 4, 5, 6, 7], 利: [5, 6], 别: [5, 6], 案: [0, 1, 2, 3, 4, 5], 举: [6, 7, 8],
+  /* Stage 78 */ 填: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 材: [4, 5, 6], 符: [6, 7, 8, 9, 10], 证: [2, 3, 4, 5, 6], 歉: [10, 11, 12, 13], 扰: [3, 4, 5, 6], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

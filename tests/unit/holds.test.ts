@@ -223,4 +223,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['毕业', '毕业生'], ['经验', '经历'], ['理想', '梦想'], ['职业', '工作'], ['将来', '以后']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['本科', '硕士'], ['招聘', '应聘'], ['专业', '职业'], ['面试', '能力'], ['经验', '能力']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the counter (Stage 78)', () => {
+    for (const [a, b] of [['办公', '上班'], ['办理', '办事'], ['资料', '材料'], ['表格', '表'], ['符合', '适合'], ['抱歉', '对不起'], ['打扰', '麻烦']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['打印', '复印'], ['打印', '打印机'], ['部门', '办公'], ['申请', '证明'], ['正式', '符合'], ['抱歉', '打扰']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
