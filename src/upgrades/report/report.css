@@ -1,0 +1,5 @@
+.u09 { box-sizing: border-box; width: min(100%, 440px); margin: 0 auto; padding: 12px 14px; background: #fff1cf; color: #2a0c18; border: 2px solid #c9862a; border-radius: 14px; overflow-wrap: anywhere; font-size: 15px; }
+.u09 h2 { font-size: 20px; margin: 0 0 8px; } .u09 h3 { font-size: 15px; margin: 10px 0 4px; color: #7a4a12; } .u09 ul { margin: 0; padding-left: 18px; } .u09 p { margin: 8px 0; }
+.u09 .pair { font-size: 20px; margin-right: 8px; } .u09 .why { display: block; }
+.u09 button { font: inherit; font-weight: 700; min-height: 44px; min-width: 44px; padding: 4px 16px; border-radius: 9px; border: 2px solid #c9862a; background: #64182a; color: #ffe9c4; cursor: pointer; touch-action: manipulation; }
+.u09 button:focus-visible { outline: 3px solid #f2b32c; outline-offset: 2px; }
