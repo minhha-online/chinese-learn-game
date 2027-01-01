@@ -662,7 +662,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Phong bì thư báo đỗ quay về còn nguyên niêm phong: con dấu “không thành công” là của bưu điện. Thầy giám khảo đứng dậy, nói thật to: “她通过了考试。”', 'The envelope with the good news came back still sealed: the “unsuccessful” stamp was the post’s. The old examiner stands up and says loudly: “她通过了考试。”'),
   }))),
   rv_s76c_end: inside({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(EXAM_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s77a_intro', watch: () => ROOM, card: () => wonCard(EXAM_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s76a_intro') }],
     enter: () => { show('xamachine', -2.6, -3.8, .95); master(-.1, -2.7, { r: .2, mood: 'cheer' }); rui(1.8, -2.6, { r: -.2, mood: 'wave' }); place(4.9, .6); tomorrow(...EXAM_C); sfx.win(); later(.6, () => say(lineOf('rv_s76_next'))); },
     say: V('Tiểu Thụy đỗ rồi, giờ em ấy đang thiết kế máy chia thư để không lá thư nào lạc nữa! Buổi phỏng vấn đang diễn ra ở phòng bên. Hôm khác mình ghé nhé.', 'Xiaorui passed, and now she is designing a sorting machine so that no letter goes astray again! Her interview is in the next room. We’ll call on another day.'),

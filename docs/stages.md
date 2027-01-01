@@ -86,6 +86,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 74 | [The child after the bell](../design/stage-74-plan.md) | [land4stage74](../src/stages/land4stage74.ts) | [rollcall](../src/world/rollcall.ts) | [rollcall](../data/stages/rollcall_lines.json) | [land4stage74](../tests/integration/land4stage74.spec.ts) | rv_s74a, rv_s74b, rv_s74c |
 | 75 | [Two ways to say home](../design/stage-75-plan.md) | [land4stage75](../src/stages/land4stage75.ts) | [nickname](../src/world/nickname.ts) | [nickname](../data/stages/nickname_lines.json) | [land4stage75](../tests/integration/land4stage75.spec.ts) | rv_s75a, rv_s75b, rv_s75c |
 | 76 | [The exam nobody failed](../design/stage-76-plan.md) | [land4stage76](../src/stages/land4stage76.ts) | [exam](../src/world/exam.ts) | [exam](../data/stages/exam_lines.json) | [land4stage76](../tests/integration/land4stage76.spec.ts) | rv_s76a, rv_s76b, rv_s76c |
+| 77 | [An interview with a machine](../design/stage-77-plan.md) | [land4stage77](../src/stages/land4stage77.ts) | [interview](../src/world/interview.ts) | [interview](../data/stages/interview_lines.json) | [land4stage77](../tests/integration/land4stage77.spec.ts) | rv_s77a, rv_s77b, rv_s77c |
 <!-- /stages -->
 
 ## What to open next

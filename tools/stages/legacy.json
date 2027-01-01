@@ -73,5 +73,6 @@
   "73": {"world":["src/world/bell.ts"],"lines":["data/stages/bell_lines.json"],"tests":["tests/integration/land4stage73.spec.ts"]},
   "74": {"world":["src/world/rollcall.ts"],"lines":["data/stages/rollcall_lines.json"],"tests":["tests/integration/land4stage74.spec.ts"]},
   "75": {"world":["src/world/nickname.ts"],"lines":["data/stages/nickname_lines.json"],"tests":["tests/integration/land4stage75.spec.ts"]},
-  "76": {"world":["src/world/exam.ts"],"lines":["data/stages/exam_lines.json"],"tests":["tests/integration/land4stage76.spec.ts"]}
+  "76": {"world":["src/world/exam.ts"],"lines":["data/stages/exam_lines.json"],"tests":["tests/integration/land4stage76.spec.ts"]},
+  "77": {"world":["src/world/interview.ts"],"lines":["data/stages/interview_lines.json"],"tests":["tests/integration/land4stage77.spec.ts"]}
 }

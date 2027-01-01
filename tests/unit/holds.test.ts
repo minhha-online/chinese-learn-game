@@ -219,4 +219,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['父亲', '爸爸'], ['母亲', '妈妈'], ['父母', '父亲'], ['父女', '父亲'], ['儿童', '小朋友'], ['俩', '两'], ['兄弟', '弟弟']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['父女', '母女'], ['父子', '父女'], ['孙女', '孙子'], ['少年', '青年'], ['中年', '老年'], ['父亲', '母亲']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the interview (Stage 77)', () => {
+    for (const [a, b] of [['毕业', '毕业生'], ['经验', '经历'], ['理想', '梦想'], ['职业', '工作'], ['将来', '以后']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['本科', '硕士'], ['招聘', '应聘'], ['专业', '职业'], ['面试', '能力'], ['经验', '能力']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

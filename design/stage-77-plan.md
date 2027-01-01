@@ -92,7 +92,7 @@ Rui needs the village's original address application before she can change the s
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-77`. Run `node tools/handover/handover.mjs claim 77 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage77.ts`, focused test `tests/integration/land4stage77.spec.ts`. Put `design/stage-77-plan.md` in the first three lines of the module. Use `rv_s77_` for local dialogue and `rv_s77a_`, `rv_s77b_`, `rv_s77c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s76c_end` → `rv_s77a_intro`. Verify the live exit of Stage 76. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 76 (`rv_s76c_end -> rv_s77a_intro`).
 - **Exit** · `rv_s77c_end` → rv_s78a_intro. Let the Stage 78 owner wire the next link. Keep Rest available.
 - **Specific test** · Let the player choose any future job. Score only matching statements to past and future.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

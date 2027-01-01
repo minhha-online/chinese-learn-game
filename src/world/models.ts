@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'guide' | 'forecaster' | 'teaseller' | 'printer' | 'nainai' | 'postman' | 'postlady' | 'translator' | 'graduate' | 'examiner';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'guide' | 'forecaster' | 'teaseller' | 'printer' | 'nainai' | 'postman' | 'postlady' | 'translator' | 'graduate' | 'examiner' | 'professor';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -481,6 +481,13 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     const { g, h } = person({ id: 'examiner', long: 1, wide: .32, shape: gown, coat: 0x6a4a3a, legs: 0x3a3f5c, cuff: C.cream, sleeve: 0x6a4a3a, skin: 0xf0c49a, belt: [C.wood, .3, .84], brow: 0xf6efe0, mood: .02 });
     M(h, ball(.365, 22), 0xf4f2f6, 0, .33, -.09); M(h, ball(.2, 14), 0xf4f2f6, 0, .02, .24, 0, 0, 0, [1, 1.1, .55]); M(h, ball(.05, 8), C.verm, -.34, .48, .02); M(h, box(.05, .26, .05), C.verm, -.34, .36, .02, .5, 0, 0);
     for (const s of [-1, 1]) { M(h, ring(.1, .013, 18), C.ink, s * .135, .33, .36); M(h, ball(.09, 10), 0xf4f2f6, s * .08, .18, .34, 0, 0, s * -.3, [1.3, .5, .6]); } return g;
+  } },
+  /** The professor who sits on the panel (Stage 77): a dark blue gown with a gold hood, a bald top, grey hair at the sides, a grey beard and square glasses. */
+  professor: { size: 1.04, make() {
+    const { g, b, h, j } = person({ id: 'professor', long: 1, wide: .35, shape: gown, coat: 0x27356a, legs: C.cream, cuff: C.gold, sleeve: 0x27356a, skin: 0xeebf94, belt: [C.gold, .29, .86], brow: 0x9a94a6, mood: .02 });
+    for (const s of [-1, 1]) { M(b, box(.11, .9, .04), C.gold, s * .14, .72, .34, -.13, 0, s * .1); M(h, ball(.16, 14), 0xb8b2c2, s * .33, .36, -.1); M(h, box(.17, .12, .02), 0x3a2a24, s * .135, .33, .345); M(h, box(.135, .09, .025), 0xdff0fa, s * .135, .33, .35); M(h, ball(.055, 10), 0xf39a94, s * .22, .19, .28, 0, 0, 0, [1, .7, .4]); }
+    M(h, ball(.34, 20), 0xb8b2c2, 0, .24, -.17); M(h, ball(.2, 14), 0xd8d4dc, 0, .0, .24, 0, 0, 0, [1.05, 1.1, .55]); M(h, box(.08, .02, .02), 0x3a2a24, 0, .34, .36);
+    M(j.armR, box(.22, .3, .06), 0x8a3a34, 0, -.62, .14); M(j.armR, box(.18, .26, .07), 0xfff6dc, .012, -.62, .14); M(h, wire('smile2', [[-.07, .16, .33], [0, .12, .345], [.07, .16, .33]], .014), C.verm); return g;
   } },
   /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
   seller: { size: 1.04, make() {
