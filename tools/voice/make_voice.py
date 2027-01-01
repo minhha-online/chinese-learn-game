@@ -94,7 +94,7 @@ class Speaker:
         for word, short, full in (("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4")):
             if word in text:
                 out = out.replace(short, full)
-        return out.replace("外4ㄉㄧ5", "外4ㄉㄧ4").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄓㄠ4ㄒ阳1", "ㄓㄠ4ㄒ阳4").replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
+        return out.replace("ㄓ中4ㄒㄝ3", "ㄔ中2ㄒㄝ3").replace("外4ㄉㄧ5", "外4ㄉㄧ4").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄓㄠ4ㄒ阳1", "ㄓㄠ4ㄒ阳4").replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
 
     def sounds(self, text, light=False, key=""):
         """How a text is said. light: a word that the list writes with no tone, such as 过 (guo), which alone would be said guò."""
@@ -102,7 +102,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        alone = {"hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
         if key in alone:
             return alone[key]
         if key == "hsk3_0471":  # 只 as zhǐ, only
@@ -143,7 +143,7 @@ class Speaker:
             return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("ㄉㄜ5/ㄐ压1", "ㄉㄟ3/ㄐ压1").replace("ㄉㄜ2/ㄐ压1", "ㄉㄟ3/ㄐ压1")
         if "量了体温" in text or "两边的" in text:  # to measure, liáng, not the liàng of 数量; and both sides, with a full biān
             return self.read(text).replace("ㄌ阳4/ㄌㄜ5/ㄊㄧ3", "ㄌ阳2/ㄌㄜ5/ㄊㄧ3").replace("ㄌ阳3ㄅ言5", "ㄌ阳3ㄅ言1")
-        if "一行" in text or "上个月" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
+        if "一行" in text or "上个月" in text or "行有" in text or "行写" in text or "哪一行" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
             return self.read(text).replace("ㄒ应2", "ㄏㄤ2").replace("ㄕㄤ4ㄍㄜ4", "ㄕㄤ4ㄍㄜ5")
         if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过
             return self.read(text).replace("ㄘ我4ㄍ我5", "ㄘ我4ㄍ我4").replace("ㄘ我4/ㄍ我5", "ㄘ我4/ㄍ我4").replace("ㄗㄠ3ㄕㄤ4", "ㄗㄠ3ㄕㄤ5")

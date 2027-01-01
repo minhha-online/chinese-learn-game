@@ -648,7 +648,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Máy im rồi, bác thợ in mới thấy một mẩu giấy vàng dán sau nắp máy: giấy dặn của thợ bảo trì! “请把那一行再印一遍。”', 'Now that the press is quiet, the printer finds a yellow note stuck inside the cover, from whoever services the machine! “请把那一行再印一遍。”'),
   }))),
   rv_s68c_end: hall({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PRESS_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s69a_intro', watch: () => ROOM, card: () => wonCard(PRESS_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s68a_intro') }],
     enter: () => { show('nfnote', -2.6, -3.8, 1); printer(-.1, -2.7, { r: .2, mood: 'cheer' }); chief(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...PRESS_C); sfx.win(); later(.6, () => say(lineOf('rv_s68_which'))); },
     say: V('Thì ra chiếc máy chỉ làm theo lời dặn! Nhưng “那一行” là dòng nào? Không ai biết cả. Tối nay cả ca đêm được về nhà ngủ, hôm khác mình tìm tiếp!', 'So the press was only doing as it was told! But which line is “那一行”? Nobody knows. Tonight the whole night shift goes home to bed. Another day we’ll find out!'),

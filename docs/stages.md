@@ -78,6 +78,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 66 | [Two prices for one packet](../design/stage-66-plan.md) | [land4stage66](../src/stages/land4stage66.ts) | [prices](../src/world/prices.ts) | [prices](../data/stages/prices_lines.json) | [land4stage66](../tests/integration/land4stage66.spec.ts) | rv_s66a, rv_s66b, rv_s66c |
 | 67 | [The weight of a shadow](../design/stage-67-plan.md) | [land4stage67](../src/stages/land4stage67.ts) | [weight](../src/world/weight.ts) | [weight](../data/stages/weight_lines.json) | [land4stage67](../tests/integration/land4stage67.spec.ts) | rv_s67a, rv_s67b, rv_s67c |
 | 68 | [The press that works overtime](../design/stage-68-plan.md) | [land4stage68](../src/stages/land4stage68.ts) | [overtime](../src/world/overtime.ts) | [overtime](../data/stages/overtime_lines.json) | [land4stage68](../tests/integration/land4stage68.spec.ts) | rv_s68a, rv_s68b, rv_s68c |
+| 69 | [Read that line again](../design/stage-69-plan.md) | [land4stage69](../src/stages/land4stage69.ts) | [manual](../src/world/manual.ts) | [manual](../data/stages/manual_lines.json) | [land4stage69](../tests/integration/land4stage69.spec.ts) | rv_s69a, rv_s69b, rv_s69c |
 <!-- /stages -->
 
 ## What to open next

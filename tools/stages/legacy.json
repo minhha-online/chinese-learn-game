@@ -65,5 +65,6 @@
   "65": {"world":["src/world/flavour.ts"],"lines":["data/stages/flavour_lines.json"],"tests":["tests/integration/land4stage65.spec.ts"]},
   "66": {"world":["src/world/prices.ts"],"lines":["data/stages/prices_lines.json"],"tests":["tests/integration/land4stage66.spec.ts"]},
   "67": {"world":["src/world/weight.ts"],"lines":["data/stages/weight_lines.json"],"tests":["tests/integration/land4stage67.spec.ts"]},
-  "68": {"world":["src/world/overtime.ts"],"lines":["data/stages/overtime_lines.json"],"tests":["tests/integration/land4stage68.spec.ts"]}
+  "68": {"world":["src/world/overtime.ts"],"lines":["data/stages/overtime_lines.json"],"tests":["tests/integration/land4stage68.spec.ts"]},
+  "69": {"world":["src/world/manual.ts"],"lines":["data/stages/manual_lines.json"],"tests":["tests/integration/land4stage69.spec.ts"]}
 }
