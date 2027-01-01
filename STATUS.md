@@ -296,11 +296,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [E09B · Rosters and legal round checks](docs/learning-efficiency.md#e09) | Claude (E01A thread), 2027-01-01 | on main | Six rosters and a checker; **not in the game**. [Handoff](docs/efficiency/e09b/handoff.md). **Test game** passed (`5aef0e0e`) |
 | [E10A · Shorten safe repeat actions](docs/learning-efficiency.md#e10) | Claude (E01A thread), 2027-01-01 | on main | The speed rules; **not in the game**. [Handoff](docs/efficiency/e10a/handoff.md). **Test game** passed (`5aef0e0e`) |
 | [E10B · Timing traces and parity checks](docs/learning-efficiency.md#e10) | Claude (E01A thread), 2027-01-01 | on main | Normal and fast traces and a checker; all figures are simulated; **not in the game**. [Handoff](docs/efficiency/e10b/handoff.md). **Test game** passed (`5aef0e0e`) |
-| [I01 · Practice selection](docs/learning-efficiency.md#i01) | Claude (E01A thread), 2027-01-01 | doing | In the game, **switched off**: mixed practice (`?fit=on`) and new sentences (`?fresh=on`) in the book. Also fixes the gap sentence breaking apart around a two-character word, for every player. [Handoff](docs/efficiency/i01/handoff.md). Waiting for **Test game**. Not checked: a real phone |
-| [I02 · Book activities](docs/learning-efficiency.md#i02) | Claude (E01A thread), 2027-01-01 | doing | In the game, **switched off**: character puzzle, Hán Việt and storybooks in the book (`?build=on`, `?hanviet=on`, `?read=on`). [Handoff](docs/efficiency/i02/handoff.md). Waiting for **Test game**. Not checked: a real phone |
-| [I03 · World activities](docs/learning-efficiency.md#i03) | Claude (E01A thread), 2027-01-01 | doing | In the game, **switched off**: talks, secrets and a rematch from a lantern button at rest in the village (`?talk=on`, `?quest=on`, `?rematch=on`). [Handoff](docs/efficiency/i03/handoff.md). Waiting for **Test game**. Not checked: a real phone |
-| [I04 · Presentation controls](docs/learning-efficiency.md#i04) | Claude (E01A thread), 2027-01-01 | doing | In the game, **switched off**: Chinese only (`?help=on`) and quick travel (`?speed=on`). [Handoff](docs/efficiency/i04/handoff.md). Waiting for **Test game**. Not checked: a real phone |
-| [I05 · Pilot and release](docs/learning-efficiency.md#i05) | Claude (E01A thread), 2027-01-01 | doing | [Pilot and release notes](docs/efficiency/i05/notes.md) for all ten. No pilot has been run: it needs playtesters. The decision to show any of them is the person’s. |
+| [I01 · Practice selection](docs/learning-efficiency.md#i01) | Claude (E01A thread), 2027-01-01 | on main | In the game, **switched off**: mixed practice (`?fit=on`) and new sentences (`?fresh=on`) in the book. Also fixes the gap sentence breaking apart around a two-character word, for every player. [Handoff](docs/efficiency/i01/handoff.md). **Test game** passed (`688f6774`) and it is on the website. Not checked: a real phone |
+| [I02 · Book activities](docs/learning-efficiency.md#i02) | Claude (E01A thread), 2027-01-01 | on main | In the game, **switched off**: character puzzle, Hán Việt and storybooks in the book (`?build=on`, `?hanviet=on`, `?read=on`). [Handoff](docs/efficiency/i02/handoff.md). **Test game** passed (`688f6774`) and it is on the website. Not checked: a real phone |
+| [I03 · World activities](docs/learning-efficiency.md#i03) | Claude (E01A thread), 2027-01-01 | on main | In the game, **switched off**: talks, secrets and a rematch from a lantern button at rest in the village (`?talk=on`, `?quest=on`, `?rematch=on`). [Handoff](docs/efficiency/i03/handoff.md). **Test game** passed (`688f6774`) and it is on the website. Not checked: a real phone |
+| [I04 · Presentation controls](docs/learning-efficiency.md#i04) | Claude (E01A thread), 2027-01-01 | on main | In the game, **switched off**: Chinese only (`?help=on`) and quick travel (`?speed=on`). [Handoff](docs/efficiency/i04/handoff.md). **Test game** passed (`688f6774`) and it is on the website. Not checked: a real phone |
+| [I05 · Pilot and release](docs/learning-efficiency.md#i05) | Claude (E01A thread), 2027-01-01 | blocked | [Pilot and release notes](docs/efficiency/i05/notes.md) for all ten. No pilot has been run: it needs playtesters. The decision to show any of them is the person’s. Waiting for playtesters |
 
 ## Waiting for the person
 
@@ -315,6 +315,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-01, Claude (E01A thread): the learning efficiency upgrades I01 to I04 are on `main` with **Test game** passed and on the website, **all switched off**. Waiting for the person to try them.
 - 2027-01-01, Claude, scheduled: Stages 79 to 83 are connected after Stage 78; their tests pass, waiting for **Test game**.
 - 2027-01-01, Claude (E01A thread): the learning efficiency upgrades (I01 to I05) are in the game, **all switched off**; each has an address switch for trying it. Waiting for **Test game**.
 - 2027-01-01, Claude (upgrade thread): four more word-pair practices and two reading exercises are in Today's practice, as unreviewed drafts.
@@ -324,4 +325,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude, scheduled: Stages 74 to 78 are on `main` after Stage 73; every test passed there.
 - 2027-01-01, Claude (sign-in set-up thread): the players’ accounts are now backed up weekly to a private repository; the first copy was taken.
 - 2027-01-01, Claude (E01A thread): [the exercise chooser](docs/efficiency/e01a/handoff.md) is built and tested as a separate module. Players do not meet it yet.
-- 2027-01-01, Claude (Trang's upgrade thread): the upgrade modules U01 to U12 are on `main`, U01 to U11 with **Test game** passed. In the game now: the chosen word is noted with a choice among words (X01), and the village shows well flowers and a stall awning once earned (X03).
