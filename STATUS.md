@@ -293,8 +293,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [E05B · Context families and leakage checks](docs/learning-efficiency.md#e05) | Claude (E01A thread), 2027-01-01 | doing | Twelve sentences and a checker; drafts for a reader to look over; **not in the game**. [Handoff](docs/efficiency/e05b/handoff.md). Waiting for **Test game**. |
 | [E06A · Control assistance and reveal](docs/learning-efficiency.md#e06) | Claude (E01A thread), 2027-01-01 | doing | The help rules and a screen on its own page; **not in the game**. [Handoff](docs/efficiency/e06a/handoff.md). Waiting for **Test game**. |
 | [E06B · Language and help scenarios](docs/learning-efficiency.md#e06) | Claude (E01A thread), 2027-01-01 | doing | 54 cases and a checker; **not in the game**. [Handoff](docs/efficiency/e06b/handoff.md). Waiting for **Test game**. |
-| [E07A · Run optional clues and safe exits](docs/learning-efficiency.md#e07) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e07a/`, `tests/unit/efficiency/e07a/`, `tools/efficiency/e07a/`, `tests/integration/efficiency_e07a.spec.ts`, `docs/efficiency/e07a/`. Hand off to I03. |
-| [E07B · Village clues and reachability checks](docs/learning-efficiency.md#e07) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e07b/`, `tests/unit/efficiency/e07b/`, `tools/efficiency/e07b/`, `docs/efficiency/e07b/`. Hand off to I03. |
+| [E07A · Run optional clues and safe exits](docs/learning-efficiency.md#e07) | Claude (E01A thread), 2027-01-01 | doing | The quest rules and a screen on its own page; **not in the game**. [Handoff](docs/efficiency/e07a/handoff.md). Waiting for **Test game**. |
+| [E07B · Village clues and reachability checks](docs/learning-efficiency.md#e07) | Claude (E01A thread), 2027-01-01 | doing | Two clue chains and a checker; drafts for a reader to look over; **not in the game**. [Handoff](docs/efficiency/e07b/handoff.md). Waiting for **Test game**. |
 | [E08A · Read and revisit finished scenes](docs/learning-efficiency.md#e08) | - | todo | Interactive storybooks. Independent. Own `e08a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
 | [E08B · Illustrated pages and spoiler checks](docs/learning-efficiency.md#e08) | - | todo | Interactive storybooks. Independent. Own `e08b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
 | [E09A · Build a short optional rematch](docs/learning-efficiency.md#e09) | - | todo | Adaptive boss battles. Independent. Own `e09a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I03. |
@@ -320,7 +320,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2027-01-01, Claude (E01A thread): the character puzzle (E02) and the Hán Việt exercise (E03) are built and tested as separate modules. Players do not meet them yet.
+- 2027-01-01, Claude (E01A thread): E02 to E07 (character puzzle, Hán Việt, market talk, fresh sentences, Chinese only, secret quests) are built and tested as separate modules. Players do not meet them yet.
 - 2027-01-01, Claude, scheduled: Stages 74 to 78 are connected after Stage 73; their tests pass, waiting for **Test game**.
 - 2027-01-01, Claude (sign-in set-up thread): the players’ accounts are now backed up weekly to a private repository; the first copy was taken.
 - 2027-01-01, Claude (E01A thread): [the exercise chooser](docs/efficiency/e01a/handoff.md) is built and tested as a separate module. Players do not meet it yet.
