@@ -3,7 +3,7 @@
 import './friends.css';
 import { CONFIG } from '../../../config';
 import { counts } from '../../../game/journey';
-import { drawn } from '../../../play/panel';
+import { aside, drawn } from '../../../play/panel';
 import { RULES, plug, save, store, today } from '../../../play/play';
 import { mountCompanion, type Companion } from '../../companion/view';
 import { factsFrom } from '../../dialogue/facts';
@@ -26,10 +26,10 @@ function ownButtons(root: HTMLElement): void {
   root.addEventListener('click', e => { if (e.detail > 0) (document.activeElement as HTMLElement | null)?.blur(); });
 }
 
-/** Keeps both just above the panel, whatever its height. */
+/** Keeps both just above the panel, whatever its height, and above the small buttons on its edge. */
 function place(): void {
   const panel = document.getElementById('panel');
-  const top = panel && !panel.hidden ? panel.getBoundingClientRect().top : innerHeight;
+  const top = panel && !panel.hidden ? (aside.offsetHeight ? aside : panel).getBoundingClientRect().top : innerHeight;
   for (const e of [holder, bubble]) if (e) e.style.bottom = `${Math.max(8, innerHeight - top + 6)}px`;
   companion?.context({ activity: 'explore', width: innerWidth, height: innerHeight, hidden: false });
 }

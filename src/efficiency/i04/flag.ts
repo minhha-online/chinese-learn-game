@@ -1,6 +1,7 @@
-// I04: two presentation controls, each off unless settings.json or the address turns it on.
+// I04: two presentation controls, each switched in settings.json. The address can turn one on or off for a visit: ?name=on, ?name=off.
 import settings from './settings.json';
 
 export function switchedOn(name: keyof typeof settings, all: boolean = settings[name], search: string = location.search): boolean {
-  return all || new URLSearchParams(search).get(name) === 'on';
+  const asked = new URLSearchParams(search).get(name);
+  return asked === 'off' ? false : all || asked === 'on';
 }

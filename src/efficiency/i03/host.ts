@@ -13,7 +13,7 @@ import { ALL, weakness } from '../../game/boss';
 import type { KindId } from '../../game/kinds';
 import type { Both } from '../../game/types';
 import { down, held, hit } from '../../play/move';
-import { onPaint } from '../../play/panel';
+import { onPaint, aside } from '../../play/panel';
 import { T, V, g, q, save, today } from '../../play/play';
 import { showTalk } from '../e04a/view';
 import { showQuest } from '../e07a/view';
@@ -123,8 +123,8 @@ const button = own(ICON, () => {
 });
 button.id = 'bExtras';
 button.hidden = true;
-// Under the row of buttons and the book’s note, so that it takes no room from either.
-document.body.append(button);
+// On the panel’s edge, so that it covers no arrow and takes no room from the top row.
+aside.append(button);
 dialog.addEventListener('close', () => leave());
 
 onPaint(() => {

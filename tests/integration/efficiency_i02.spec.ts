@@ -6,7 +6,7 @@ import { putSave, record } from './saves';
 
 // 男, 学生, 人, 天, 包子: a puzzle, a Hán Việt example, and words of Stages 1 and 4.
 const MAN = 'hsk1_0138', STUDENT = 'hsk1_0249', PERSON = 'hsk1_0170', SKY = 'hsk1_0207', BUN = 'hsk1_0008';
-const ON = '&build=on&hanviet=on&read=on';
+const ON = '', OFF = '&build=off&hanviet=off&read=off';
 /** A player far along the meadow, so the early stages are behind them. */
 const far = (lang: string) => ({ v: 1, lang, day: 99999, at: { square: 'free', picnic: 'gc_end' }, gates: [], words: Object.fromEntries([MAN, STUDENT, PERSON, SKY, BUN].map(id => [id, record()])) });
 
@@ -23,8 +23,8 @@ const kept = (p: Player) => p.page.evaluate(k => { const s = JSON.parse(localSto
 const word = (page: Page, id: string) => page.locator(`#book button.word[data-id="${id}"]`);
 const activity = (page: Page, id: string) => page.locator(`#book [data-activity="${id}"]`);
 
-test('without the switches the book is as it was', async ({ page }) => {
-  const p = await setUp(page, '');
+test('switched off, the book is as it was', async ({ page }) => {
+  const p = await setUp(page, OFF);
   for (const id of [MAN, STUDENT]) {
     await word(page, id).click();
     await expect(page.locator('#book [data-activity]')).toHaveCount(0);

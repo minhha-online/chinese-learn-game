@@ -1,1 +1,1 @@
-{ "talk": false, "quest": false, "rematch": false }
+{ "talk": true, "quest": true, "rematch": true }

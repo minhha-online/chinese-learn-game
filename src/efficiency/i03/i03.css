@@ -1,4 +1,4 @@
-/* I03: the lantern by the book, and what opens from it. */
-#bExtras { position: fixed; top: 134px; right: 10px; z-index: 4; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; }
-#bExtras[hidden] { display: none; }
+/* I03: the lantern on the panel's edge, and what opens from it. */
+#panel > .aside > #bExtras { display: grid; place-items: center; width: 44px; padding: 0; }
+#panel > .aside > #bExtras[hidden] { display: none; }
 #book .extras { display: flex; flex-direction: column; gap: 8px; }

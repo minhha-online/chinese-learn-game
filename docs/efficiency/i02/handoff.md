@@ -2,11 +2,11 @@
 
 I02, Claude, 2027-01-01. Baseline: the E02, E03 and E08 commits on `main`. [Brief](../../learning-efficiency.md#i02).
 
-**Connected to the game, switched off.** No player meets them until the person says so.
+**In the game for everyone** since 2027-01-01 (the person: "open all"). `?name=off` in the address turns one off for a visit.
 
 ## Try it
 
-Add `?build=on&hanviet=on&read=on` to the game's address (one of them is enough for its own activity), then open My Words.
+Open My Words. The switches are `build`, `hanviet` and `read`.
 
 | Activity | Where | Which words or chapters |
 |---|---|---|
@@ -28,7 +28,7 @@ On 2027-01-01: every E02B puzzle, E03B example and E08B book is read by its modu
 
 ## Safe fallback
 
-Set all three in `src/efficiency/i02/settings.json` to `false` (they are): the book looks and behaves as before.
+Set all three in `src/efficiency/i02/settings.json` to `false`: the book looks and behaves as before.
 
 ## Left
 

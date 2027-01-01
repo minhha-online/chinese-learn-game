@@ -1,1 +1,1 @@
-{ "build": false, "hanviet": false, "read": false }
+{ "build": true, "hanviet": true, "read": true }

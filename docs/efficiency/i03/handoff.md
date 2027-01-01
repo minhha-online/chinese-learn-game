@@ -2,11 +2,11 @@
 
 I03, Claude, 2027-01-01. Baseline: the E04, E07 and E09 commits on `main`. [Brief](../../learning-efficiency.md#i03).
 
-**Connected to the game, switched off.** No player meets them until the person says so.
+**In the game for everyone** since 2027-01-01 (the person: "open all"). `?name=off` in the address turns one off for a visit.
 
 ## Try it
 
-Add `?talk=on&quest=on&rematch=on` to the game's address, rest in the village, and press the lantern at the top right.
+Rest in the village and press the lantern, on the top edge of the text panel. The switches are `talk`, `quest` and `rematch`.
 
 | Activity | Offered when |
 |---|---|
@@ -33,7 +33,7 @@ On 2027-01-01: every E04B path, E07B chain and E09B roster is run through its mo
 
 ## Safe fallback
 
-All three are `false` in `src/efficiency/i03/settings.json`: no lantern.
+Set all three in `src/efficiency/i03/settings.json` to `false`: no lantern.
 
 ## Left
 

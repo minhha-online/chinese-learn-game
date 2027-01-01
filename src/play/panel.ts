@@ -1,6 +1,7 @@
 // The words on the screen: who speaks, what they say, the buttons and the paper card.
 // Painted only when something changed.
 import * as THREE from 'three';
+import './aside.css';
 import { canHear, muted, say, setMuted, startAudio } from '../audio';
 import { about, HZ } from '../content/content';
 import { clamp } from '../game/math';
@@ -76,8 +77,13 @@ const painted: (() => void)[] = [];
 /** Called after every repaint, for what lives beside the panel. */
 export function onPaint(f: () => void): void { painted.push(f); }
 
+/** A row of small buttons on the panel's top edge, for what is optional: it takes no room inside the panel (aside.css). */
+export const aside = Object.assign(document.createElement('div'), { className: 'aside' });
+const asideButtons = document.createElement('div');
+aside.append(asideButtons);
+$('panel').append(aside);
 const added: ((line: boolean) => { text: Both; press: () => void }[])[] = [];
-/** More buttons under the game's own. line: a Chinese line with its help is on the screen. */
+/** More buttons in the row on the panel's edge. line: a Chinese line with its help is on the screen. */
 export function addButtons(f: (line: boolean) => { text: Both; press: () => void }[]): void { added.push(f); }
 
 export function paintPanel(): void {
@@ -114,13 +120,13 @@ export function paintPanel(): void {
   if (parts?.hidden) list.push({ text: V('Xem nghĩa', 'Show help'), key: 'V', press: peek });
   if (q.pad && !q.done && !s.once && !inkShows(q.pad) && !(s.bitten && !q.miss)) list.push({ text: V('Vẽ giúp một nét', 'Draw one for me'), key: 'H', press: drawOne });
   list.push(...s.buttons?.() ?? []);
-  for (const f of added) list.push(...f(!!parts && !s.film).map(b => ({ ...b, key: '' })));
   const box = $('btns'); box.innerHTML = ''; keyed = {};
   for (const o of list) {
     const b = document.createElement('button'), m = document.createElement('small');
     b.textContent = T(o.text); if (o.hot) b.className = 'hot'; m.textContent = o.key; b.append(m); b.onclick = o.press; box.append(b);
     keyed[CODES[o.key] ?? o.key] = o.press;
   }
+  asideButtons.replaceChildren(...added.flatMap(f => f(!!parts && !s.film)).map(o => Object.assign(document.createElement('button'), { type: 'button', textContent: T(o.text), onclick: o.press })));
   const sheet = $('sheet');
   if (s.card && (!s.pad || q.done && q.t >= (s.cardAfter ?? 0))) { sheet.className = 'cards'; sheet.hidden = false; sheet.innerHTML = s.card(); fit(sheet); }
   else { sheet.style.maxHeight = ''; if (!q.pad) sheet.hidden = true; }
@@ -142,7 +148,7 @@ const arrows = [...document.querySelectorAll<HTMLElement>('.arrow')];
 arrows.forEach((b, i) => { b.setAttribute('aria-label', 'Go'); b.onclick = () => { const o = targets()[i]; if (o && !busy()) me.goal = { x: o.x, z: o.z, o }; b.blur(); }; });
 /** An arrow at the edge of the screen for every marked place that is out of sight. It never says which one is right. */
 export function pointers(w: number, h: number): void {
-  const ts = g.scene !== 'play' || busy() ? [] : targets(), low = h - $('panel').offsetHeight - 52, v = new THREE.Vector3(), used: number[][] = [];
+  const ts = g.scene !== 'play' || busy() ? [] : targets(), low = h - $('panel').offsetHeight - aside.offsetHeight - 52, v = new THREE.Vector3(), used: number[][] = [];
   arrows.forEach((b, i) => {
     const o = ts[i]; if (!o) { b.hidden = true; return; }
     v.set(o.x, 1, o.z).applyMatrix4(cam.matrixWorldInverse); const front = v.z < -1, vx = v.x, vz = v.z; v.applyMatrix4(cam.projectionMatrix);

@@ -2,7 +2,7 @@
 
 I01, Claude, 2027-01-01. Baseline `7d60633e`, delivered with the commit that adds this file. [Brief](../../learning-efficiency.md#i01).
 
-**In the game, switched off.** The book's flashcard page gets one more exercise, "Mixed, to suit each word". A player sees it only with `?fit=on` in the address, until the person says to show it.
+**In the game for everyone** since 2027-01-01 (the person: "open all"). The book's flashcard page has one more exercise, "Mixed, to suit each word". `?fit=off` hides it for a visit.
 
 Pairs connected: **E01**, and **E05** (fresh sentences, its own switch `?fresh=on`). None left.
 
@@ -18,7 +18,7 @@ Pairs connected: **E01**, and **E05** (fresh sentences, its own switch `?fresh=o
 
 ## Fresh sentences (E05)
 
-With `?fresh=on`, "Finish the sentence" (also inside the mixed round) asks a word one of [E05B's](../e05b/handoff.md) new sentences instead of its own example. Only 买, 喝, 看 and 坐 have any, and only once every word of the sentence is met; otherwise the example is asked as before. Grading, record and review days are those of the exercise. Which sentences were shown is kept for the visit only. Code: [fresh.ts](../../../src/efficiency/i01/fresh.ts). Switch: `"fresh"` in settings.json.
+"Finish the sentence" (also inside the mixed round) asks a word one of [E05B's](../e05b/handoff.md) new sentences instead of its own example. Only 买, 喝, 看 and 坐 have any, and only once every word of the sentence is met; otherwise the example is asked as before. Grading, record and review days are those of the exercise. Which sentences were shown is kept for the visit only. Code: [fresh.ts](../../../src/efficiency/i01/fresh.ts). Switch: `"fresh"` in settings.json.
 
 The sentences and translations are drafts that need a reader.
 
@@ -36,7 +36,7 @@ The card's style made the span that keeps a word on one row into a small label o
 
 ## The switch
 
-`"on"` in [settings.json](../../../src/efficiency/i01/settings.json). `true` shows it to everyone. **Rollback:** set `false`. Earned progress stays; it saves nothing of its own.
+`"on"` and `"fresh"` in [settings.json](../../../src/efficiency/i01/settings.json), both `true`. **Rollback:** set `false`. Earned progress stays; they save nothing of their own.
 
 ## What it knows about the player
 

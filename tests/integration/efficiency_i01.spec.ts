@@ -33,8 +33,8 @@ async function answer(page: Page): Promise<void> {
   await next.click();
 }
 
-test('without the switch the book has its exercises and no more', async ({ page }) => {
-  const p = await setUp(page, village([EIGHT], 'vi'), '', 'vi');
+test('switched off, the book has its four exercises and no more', async ({ page }) => {
+  const p = await setUp(page, village([EIGHT], 'vi'), '&fit=off', 'vi');
   await expect(page.locator('#book [data-drill="fit"]')).toHaveCount(0);
   await expect(page.locator('#book [data-drill]')).toHaveCount(4);
   expect(p.errors).toEqual([]);
@@ -103,7 +103,7 @@ test('with the sound off no tones are asked', async ({ page }) => {
 
 // E05, the second pair: 买 and the words of one of its new sentences, 妈妈去商店＿东西.
 const SHOPPING = ['hsk1_0116', 'hsk1_0117', 'hsk1_0167', 'hsk1_0176', 'hsk1_0040'];
-for (const [name, viewport, query] of [['off', { width: 1280, height: 720 }, ''], ['on', { width: 1280, height: 720 }, '&fresh=on'], ['on, phone', { width: 360, height: 640 }, '&fresh=on']] as const) {
+for (const [name, viewport, query] of [['off', { width: 1280, height: 720 }, '&fresh=off'], ['on', { width: 1280, height: 720 }, ''], ['on, phone', { width: 360, height: 640 }, '']] as const) {
   test(`a new sentence for a word that has one (${name})`, async ({ page }) => {
     await page.setViewportSize(viewport);
     const p = await setUp(page, village(SHOPPING, 'vi'), query, 'vi'), before = await stored(p);
@@ -118,7 +118,7 @@ for (const [name, viewport, query] of [['off', { width: 1280, height: 720 }, '']
       }
       await answer(page);
     }
-    expect(met).toEqual(query ? ['buy-shop'] : []);
+    expect(met).toEqual(query ? [] : ['buy-shop']);
     const after = await stored(p);
     expect(after).toMatchObject({ words: before.words, skills: before.skills, gates: before.gates });
     expect(p.errors).toEqual([]);
@@ -128,7 +128,7 @@ for (const [name, viewport, query] of [['off', { width: 1280, height: 720 }, '']
 // A word of two characters in the gap sentence is held on one row by a span, which the card's own style shrank.
 test('the gap sentence is all one size, on one row where it fits', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 640 });
-  const p = await setUp(page, village(SHOPPING, 'vi'), '&fresh=on', 'vi');
+  const p = await setUp(page, village(SHOPPING, 'vi'), '', 'vi');
   await page.locator('#book [data-drill="sentence"]').click();
   for (let i = 0; i < 12 && !await card(page).getAttribute('data-context'); i++) await answer(page);
   const spans = card(page).locator('.sentence span');
