@@ -73,10 +73,12 @@ describe('the events made from the sums', () => {
 });
 
 describe('the switch', () => {
-  it('is off unless the address asks for it', () => {
+  it('follows the setting, on for everyone, unless the address says otherwise', () => {
     expect(fitOn(false, '')).toBe(false);
     expect(fitOn(false, '?fit=on')).toBe(true);
     expect(fitOn(false, '?fit=yes')).toBe(false);
     expect(fitOn(true, '')).toBe(true);
+    expect(fitOn(true, '?fit=off')).toBe(false);
+    expect(fitOn(undefined, '')).toBe(true);
   });
 });

@@ -16,7 +16,10 @@ const LISTS = import.meta.glob<{ id: string; hanzi: string }[]>('../../../../ass
 const byId = new Map(Object.values(LISTS).flat().map(w => [w.id, w.hanzi]));
 
 describe('the switches', () => {
-  it('are off', () => { expect(settings).toEqual({ talk: false, quest: false, rematch: false }); });
+  it('are on, and the address can turn one off', () => {
+    expect(settings).toEqual({ talk: true, quest: true, rematch: true });
+    expect([switchedOn('talk', undefined, ''), switchedOn('talk', undefined, '?talk=off'), switchedOn('quest', undefined, '?talk=off')]).toEqual([true, false, true]);
+  });
   it('are turned on one at a time by the address', () => {
     for (const name of ['talk', 'quest', 'rematch'] as const) expect([switchedOn(name, false, ''), switchedOn(name, false, `?${name}=on`)]).toEqual([false, true]);
   });

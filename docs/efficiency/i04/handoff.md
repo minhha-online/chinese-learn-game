@@ -2,16 +2,16 @@
 
 I04, Claude, 2027-01-01. Baseline: the E06 and E10 commits on `main`. [Brief](../../learning-efficiency.md#i04).
 
-**Connected to the game, switched off.** No player meets them until the person says so.
+**In the game for everyone** since 2027-01-01 (the person: "open all"). `?name=off` in the address turns one off for a visit.
 
 ## Try it
 
-Add `?help=on&speed=on` to the game's address. Both start at the game's own behaviour, and the choice lasts while the page is open.
+The switches are `help` and `speed`. Both controls start at the game's own behaviour, and the choice lasts while the page is open.
 
 | Control | Where | What it does |
 |---|---|---|
-| Help (E06) | Two more buttons under a line of talk | Usual help, Chinese and pinyin, Chinese only. One press goes back to usual |
-| Quick travel (E10) | One more button at rest in the village | A walk to a place already walked to is over at once. The wait before a written word's card is shortened after the first |
+| Help (E06) | A small button on the top edge of the text panel, with the way back beside it once used | Usual help, Chinese and pinyin, Chinese only. One press goes back to usual |
+| Quick travel (E10) | A small button in the same place at rest in the village | A walk to a place already walked to is over at once. The wait before a written word's card is shortened after the first |
 
 ## Rules kept
 
@@ -28,7 +28,7 @@ Add `?help=on&speed=on` to the game's address. Both start at the game's own beha
 
 | Own | Shared, edited |
 |---|---|
-| `src/efficiency/i04/`, its unit and browser tests | `src/play/panel.ts` (three places to plug into: `helpFilter`, `addButtons`, `onLook`; they do nothing when unused), `src/book/book.ts` (one import line) |
+| `src/efficiency/i04/`, its unit and browser tests | `src/play/panel.ts` (`helpFilter`, `addButtons`, `onLook`, and the row on the panel's edge, styled in `src/play/aside.css`), `src/book/book.ts` (one import line), `src/upgrades/integration/x03/friends.ts` (the companion and greeting stand above that row) |
 
 ## Checks
 
@@ -36,10 +36,10 @@ On 2027-01-01: the 54 E06B cases and 4 E10B pairs run through their modules in t
 
 ## Safe fallback
 
-Both are `false` in `src/efficiency/i04/settings.json`.
+Set both to `false` in `src/efficiency/i04/settings.json`.
 
 ## Left
 
-- X04 (screens) and X05 (drawing) own the look of the game: the buttons use the panel's own style and nothing in the drawing changes.
+- X04 (screens) and X05 (drawing) own the look of the game: nothing in the drawing changes.
 - Not checked on a real phone.
 - The shortened card wait is checked by a unit test only.

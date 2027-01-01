@@ -14,17 +14,17 @@ async function setUp(page: Page, query: string, from: object): Promise<Player> {
   await p.wait(60);
   return p;
 }
-const button = (page: Page, name: string) => page.locator('#btns button', { hasText: name });
+const button = (page: Page, name: string) => page.locator('#panel button', { hasText: name });
 const py = (page: Page) => page.locator('#say > .py'), line = (page: Page) => page.locator('#say .line');
 const gloss = (page: Page) => page.locator('#say .line ~ div:not(.after)');
 
-for (const speed of ['', '&speed=on']) for (const help of ['', '&help=on']) {
-  test(`switches${speed}${help || ' (no help switch)'}: the game is as it was until the player chooses`, async ({ page }) => {
+for (const speed of ['&speed=off', '']) for (const help of ['&help=off', '']) {
+  test(`speed ${speed ? 'off' : 'on'}, help ${help ? 'off' : 'on'}: the game is as it was until the player chooses`, async ({ page }) => {
     const p = await setUp(page, speed + help, TALK);
     await expect(line(page)).toBeVisible();
     await expect(py(page)).toBeVisible();
     await expect(gloss(page)).toHaveCount(1);
-    await expect(button(page, 'Chỉ chữ Hán')).toHaveCount(help ? 1 : 0);
+    await expect(button(page, 'Chỉ chữ Hán')).toHaveCount(help ? 0 : 1);
     // Quick travel is offered at rest in the village only.
     await expect(button(page, 'Đi nhanh')).toHaveCount(0);
     expect(p.errors).toEqual([]);
@@ -34,7 +34,7 @@ for (const speed of ['', '&speed=on']) for (const help of ['', '&help=on']) {
 for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 360, height: 640 }]] as const) {
   test(`Chinese only, help asked for, and back in one press (${name})`, async ({ page }) => {
     await page.setViewportSize(viewport);
-    const p = await setUp(page, '&help=on', TALK);
+    const p = await setUp(page, '', TALK);
     await p.shot(`i04-usual-${name}`);
     const chinese = await line(page).innerHTML();
     await button(page, 'Chỉ chữ Hán').click();
@@ -59,8 +59,18 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
   });
 }
 
+test('the buttons sit on the panel’s edge and take no room inside it, on a phone', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 });
+  const height = async (query: string) => { await setUp(page, query, TALK); return (await page.locator('#panel').boundingBox())!.height; };
+  const without = await height('&help=off');
+  expect(await height('')).toBe(without);
+  const panel = (await page.locator('#panel').boundingBox())!, row = (await page.locator('#panel > .aside').boundingBox())!;
+  expect(row.y + row.height).toBeLessThanOrEqual(panel.y);
+  expect(row.x).toBeGreaterThanOrEqual(panel.x);
+});
+
 test('quick travel skips only a walk already walked, and only when chosen', async ({ page }) => {
-  const p = await setUp(page, '&speed=on', VILLAGE);
+  const p = await setUp(page, '', VILLAGE);
   // Read once: near the old tree its two places push the farthest marks off the list.
   const marks = new Map((await p.state()).targets.map(t => [t.id, t]));
   const far = async (id: string) => { const s = await p.state(), t = marks.get(id)!; return Math.hypot(s.x - t.x, s.z - t.z); };

@@ -10,7 +10,7 @@ const all = [...new Set(CONTEXTS.flatMap(c => c.requires))];
 const asked = (change: Partial<Asked> = {}): Asked => ({ contexts: CONTEXTS, knownIds: all, recent: [], sound: true, seed: 1, ...change });
 
 describe('a new sentence for a word', () => {
-  it('is off until asked for', () => { expect([settings.fresh, freshOn(false, ''), freshOn(false, '?fresh=on')]).toEqual([false, false, true]); });
+  it('is on, and the address can turn it off', () => { expect([settings.fresh, freshOn(undefined, ''), freshOn(undefined, '?fresh=off'), freshOn(false, '?fresh=on')]).toEqual([true, true, false, true]); });
   it('has one right answer among four, and a gap to put it in', () => {
     const out = freshQuestion(buy, asked(), () => 0)!;
     expect(out.sentence).toContain('＿＿');

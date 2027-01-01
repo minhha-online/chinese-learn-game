@@ -1,0 +1,6 @@
+/* The row of small buttons on the panel's top edge. */
+#panel > .aside { position: absolute; right: 8px; bottom: calc(100% + 4px); display: flex; gap: 6px; align-items: flex-end; }
+#panel > .aside > div { display: flex; gap: 6px; }
+#panel > .aside button { min-height: 34px; padding: 2px 8px; font-size: 13px; line-height: 1.2; }
+/* Over a writing sheet there is no room for it. */
+body.writing #panel > .aside { display: none; }

@@ -11,7 +11,10 @@ import matrix from '../../../../tools/efficiency/e06b/matrix.json';
 import traces from '../../../../tools/efficiency/e10b/traces.json';
 
 describe('the switches', () => {
-  it('are off', () => { expect(settings).toEqual({ help: false, speed: false }); });
+  it('are on, and the address can turn one off', () => {
+    expect(settings).toEqual({ help: true, speed: true });
+    expect([switchedOn('help', undefined, ''), switchedOn('help', undefined, '?help=off'), switchedOn('speed', undefined, '?help=off')]).toEqual([true, false, true]);
+  });
   it('are turned on one at a time by the address', () => {
     for (const name of ['help', 'speed'] as const) expect([switchedOn(name, false, ''), switchedOn(name, false, `?${name}=on`)]).toEqual([false, true]);
   });

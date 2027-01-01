@@ -6,7 +6,7 @@ import { putSave, record } from './saves';
 
 // 八, 大 and 本 are words of the fight; 水 and 茶 are read by the well's clues.
 const WORDS = ['hsk1_0003', 'hsk1_0024', 'hsk1_0010', 'hsk1_0193', 'hsk1_0017'];
-const ON = '&talk=on&quest=on&rematch=on';
+const ON = '', OFF = '&talk=off&quest=off&rematch=off';
 const village = { v: 1, lang: 'vi', day: 99999, at: { square: 'free', here: 'square', mountain: 'done', house: 'done', market: 'done', boss_done: '1' }, gates: [], skills: { listen: '', read: '', write: '' }, words: Object.fromEntries(WORDS.map(id => [id, record({ due: 2 })])) };
 
 async function setUp(page: Page, query: string, save: object = village): Promise<Player> {
@@ -21,8 +21,8 @@ const where = async (p: Player) => { const s = await p.state(); return [s.quest,
 const lantern = (page: Page) => page.locator('#bExtras');
 const extra = (page: Page, id: string) => page.locator(`#book [data-extra="${id}"]`);
 
-test('without the switches there is no lantern', async ({ page }) => {
-  const p = await setUp(page, '');
+test('switched off, there is no lantern', async ({ page }) => {
+  const p = await setUp(page, OFF);
   await expect(lantern(page)).toBeHidden();
   expect(p.errors).toEqual([]);
 });
@@ -72,7 +72,7 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['pho
 }
 
 test('a rematch of three questions keeps every word', async ({ page }) => {
-  const p = await setUp(page, '&rematch=on');
+  const p = await setUp(page, ON);
   const before = await kept(p), there = await where(p);
   await lantern(page).click();
   await extra(page, 'rematch').click();

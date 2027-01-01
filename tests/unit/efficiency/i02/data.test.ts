@@ -16,7 +16,10 @@ const STROKES = import.meta.glob<{ strokes: string[]; medians: number[][][] }>('
 const strokes: Record<string, Strokes> = Object.fromEntries(Object.entries(STROKES).map(([path, d]) => [path.split('/').pop()!.replace('.json', ''), { s: d.strokes, m: d.medians as Strokes['m'] }]));
 
 describe('the switches', () => {
-  it('are off', () => { expect(settings).toEqual({ build: false, hanviet: false, read: false }); });
+  it('are on, and the address can turn one off', () => {
+    expect(settings).toEqual({ build: true, hanviet: true, read: true });
+    expect([switchedOn('read', undefined, ''), switchedOn('read', undefined, '?read=off'), switchedOn('build', undefined, '?read=off')]).toEqual([true, false, true]);
+  });
   it('are turned on one at a time by the address', () => {
     for (const name of ['build', 'hanviet', 'read'] as const) {
       expect(switchedOn(name, false, '')).toBe(false);

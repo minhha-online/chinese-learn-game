@@ -17,6 +17,7 @@ import { lineType } from './line';
 // ---- Help ---------------------------------------------------------------------------------------------------
 let mode: Mode = 'auto';
 const MODES: Record<Mode, { vi: string; en: string }> = { auto: V('Trợ giúp như cũ', 'Usual help'), pinyin: V('Chữ Hán và pinyin', 'Chinese and pinyin'), chinese: V('Chỉ chữ Hán', 'Chinese only') };
+const NEXT: Record<Mode, Mode[]> = { auto: ['chinese'], chinese: ['pinyin', 'auto'], pinyin: ['chinese', 'auto'] };
 const now = () => lineType({ done: q.done, teach: step().teach, kind: step().kind, words: step().words, note: !step().talk && !!q.note?.word, talk: step().talk });
 const assisted = new WeakSet<object>();
 
@@ -29,7 +30,8 @@ if (switchedOn('help')) {
     // Where the game keeps its own help anyway, only the way back is offered.
     if (!line || (mode === 'auto' && now() === 'teach')) return [];
     const to = (m: Mode) => ({ text: MODES[m], press: () => { mode = m; q.peek = false; paint(); } });
-    return now() === 'teach' ? [to('auto')] : (Object.keys(MODES) as Mode[]).filter(m => m !== mode).map(to);
+    // One small button as the game starts, so that it hides as little of the scene as may be; the way back beside it afterwards.
+    return now() === 'teach' ? [to('auto')] : NEXT[mode].map(to);
   });
   // Help asked for against one's own choice is still help: that answer does not count as unaided.
   onLook(() => {
