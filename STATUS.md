@@ -299,8 +299,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [E08B · Illustrated pages and spoiler checks](docs/learning-efficiency.md#e08) | Claude (E01A thread), 2027-01-01 | doing | Two three-page books and a checker; two new lines for review; **not in the game**. [Handoff](docs/efficiency/e08b/handoff.md). Waiting for **Test game**. |
 | [E09A · Build a short optional rematch](docs/learning-efficiency.md#e09) | Claude (E01A thread), 2027-01-01 | doing | The rematch deal; **not in the game**. [Handoff](docs/efficiency/e09a/handoff.md). Waiting for **Test game**. |
 | [E09B · Rosters and legal round checks](docs/learning-efficiency.md#e09) | Claude (E01A thread), 2027-01-01 | doing | Six rosters and a checker; **not in the game**. [Handoff](docs/efficiency/e09b/handoff.md). Waiting for **Test game**. |
-| [E10A · Shorten safe repeat actions](docs/learning-efficiency.md#e10) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e10a/`, `tests/unit/efficiency/e10a/`, `tools/efficiency/e10a/`, `docs/efficiency/e10a/`. Hand off to I04. |
-| [E10B · Timing traces and parity checks](docs/learning-efficiency.md#e10) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e10b/`, `tests/unit/efficiency/e10b/`, `tools/efficiency/e10b/`, `docs/efficiency/e10b/`. Hand off to I04. |
+| [E10A · Shorten safe repeat actions](docs/learning-efficiency.md#e10) | Claude (E01A thread), 2027-01-01 | doing | The speed rules; **not in the game**. [Handoff](docs/efficiency/e10a/handoff.md). Waiting for **Test game**. |
+| [E10B · Timing traces and parity checks](docs/learning-efficiency.md#e10) | Claude (E01A thread), 2027-01-01 | doing | Normal and fast traces and a checker; all figures are simulated; **not in the game**. [Handoff](docs/efficiency/e10b/handoff.md). Waiting for **Test game**. |
 | [I01 · Practice selection](docs/learning-efficiency.md#i01) | Claude (E01A thread), 2027-01-01 | doing | First pair, E01: one switched-off control in book practice. Shared paths: `src/book/practice.ts`, `src/book/drills.ts`. Own: `src/efficiency/i01/`, `tests/unit/efficiency/i01/`, `tests/integration/efficiency_i01.spec.ts`, `docs/efficiency/i01/`. E05 pair still to come |
 | [I02 · Book activities](docs/learning-efficiency.md#i02) | - | blocked | Any ready A+B pair from E02, E03, E08. Check [shared paths](docs/learning-efficiency.md#integration) before claiming. |
 | [I03 · World activities](docs/learning-efficiency.md#i03) | - | blocked | Any ready A+B pair from E04, E07, E09. Check [shared paths](docs/learning-efficiency.md#integration) before claiming. |
@@ -320,7 +320,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2027-01-01, Claude (E01A thread): E02 to E07 (character puzzle, Hán Việt, market talk, fresh sentences, Chinese only, secret quests) are built and tested as separate modules. Players do not meet them yet.
+- 2027-01-01, Claude (E01A thread): every E job of the learning efficiency plan (E01 to E10) is built and tested as a separate module. Players do not meet them until the I jobs connect them, switched off.
 - 2027-01-01, Claude, scheduled: Stages 74 to 78 are connected after Stage 73; their tests pass, waiting for **Test game**.
 - 2027-01-01, Claude (sign-in set-up thread): the players’ accounts are now backed up weekly to a private repository; the first copy was taken.
 - 2027-01-01, Claude (E01A thread): [the exercise chooser](docs/efficiency/e01a/handoff.md) is built and tested as a separate module. Players do not meet it yet.
