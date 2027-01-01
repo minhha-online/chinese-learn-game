@@ -86,6 +86,9 @@ class Speaker:
         alone = {"hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0812": "ㄒㄝ3", "hsk4_0920": "ㄓㄠ2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time; 血 as xiě, blood, as said in talk
         if key in alone:
             return alone[key]
+        # 唉 is the sigh, ài, as the word list writes it; the tool reads āi, which is 哎.
+        if "唉" in text:
+            return self.read(text).replace("ㄞ1", "ㄞ4", 1)
         # 啊 that opens a sentence is a cry in the level tone, ā (HSK 4); at the end of one it is light, a (HSK 2).
         if key == "hsk4_0001":
             return "ㄚ1"

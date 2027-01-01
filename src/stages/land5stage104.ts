@@ -80,7 +80,7 @@ const OLD: Scene[] = [
   { strip: p('give'), start: '请把小船□我。', want: '给', signs: ['看', '给', '问'], line: 'l5s104_old_give', words: ['给'], about: V('Bàn tay đưa chiếc thuyền sang phía người nhận.', 'A hand holds the boat out to somebody.'), said: V('Đúng: 给. Giờ là món quà tặng người khác.', 'Right: 给. Now it is a present for somebody else.'),
     oops: { 看: [p('boatbig'), V('看 là xem thôi, thuyền vẫn nằm yên. ĐƯA CHO: 给!', '看 is only looking, and the boat stays put. GIVE TO is 给!')], 问: [old('spilt'), V('问 là hỏi, thuyền chẳng đi đâu cả. ĐƯA CHO: 给!', '问 is asking, and the boat goes nowhere. GIVE TO is 给!')] } },
   { strip: p('send'), start: '请把小船□给安安。', want: '送', signs: ['送', '问', '看'], line: 'l5s104_old_send', words: ['送'], about: V('Một món quà có nơ đi sang người khác.', 'A present with a bow goes over to somebody else.'), said: V('', ''),
-    oops: { 问: [old('spilt'), V('问给 không nói được. TẶNG, ĐƯA ĐI: 送!', '问给 makes no sense. To give as a present is 送!')], 看: [p('boatbig'), V('看给 cũng không nói được. TẶNG: 送!', '看给 makes no sense either. To give as a present is 送!')] } },
+    oops: { 问: [old('spilt'), V('问给 không nói được. Muốn TẶNG, ĐƯA ĐI: 送!', '问给 makes no sense. To give as a present is 送!')], 看: [p('boatbig'), V('看给 cũng không nói được. Muốn TẶNG cho ai: 送!', '看给 makes no sense either. To give as a present is 送!')] } },
 ];
 
 const FOUR_A: Row = {
@@ -123,11 +123,11 @@ const actA = (_: string[], right: boolean): void => {
   clearCloth(); girl(-1.6, .3, { r: .4, mood: right ? 'cheer' : 'sad' }); show(p(right ? POCKETS[turnA] : 'sleeve'), 1.2, 0, .9); poof(right); if (right) turnA++;
 };
 const ASKS_A: Errand[] = [
-  { slots: [['把哎呀', '把鞋子'], ['放进', '扔掉'], ['白口袋', '大锅里']], want: ['把哎呀', '放进', '白口袋'], about: ['哎呀', '放进', '白'], line: lineOf('l5s104_pocket_oops'), does: actA,
+  { slots: [['把哎呀', '把鞋子'], ['放进', '扔掉'], ['白口袋', '大锅里']], want: ['把哎呀', '放进', '白口袋'], about: ['哎呀', '放', '白'], line: lineOf('l5s104_pocket_oops'), does: actA,
     say: V('Hai túi để hai giọng nói. Nói: ĐỂ TIẾNG “ÔI TRỜI” VÀO TÚI TRẮNG.', 'Two pockets hold two voices. Say: PUT THE “OH DEAR” INTO THE WHITE POCKET.'), said: V('Đúng! Giờ đến tiếng thở dài.', 'Right! Now the sigh.'),
     gag: got => told(got.join(''), `${{ 把哎呀: 'Để tiếng “ôi trời”', 把鞋子: 'Để đôi giày' }[got[0]]} ${{ 放进: 'bỏ vào', 扔掉: 'vứt đi' }[got[1]]} ${{ 白口袋: 'túi trắng', 大锅里: 'trong nồi to' }[got[2]]}.`, `${{ 把哎呀: 'Take the “oh dear”', 把鞋子: 'Take the shoe' }[got[0]]}, ${{ 放进: 'put it into', 扔掉: 'throw it away' }[got[1]]} ${{ 白口袋: 'the white pocket', 大锅里: 'the big pot' }[got[2]]}.`, [
       V('Đôi giày chui tọt vào túi. TIẾNG ÔI TRỜI là 哎呀.', 'The shoe dives into the pocket. The “oh dear” is 哎呀.'), V('Tiếng kêu bay vèo ra ngoài. BỎ VÀO là 放进.', 'The cry flies out. To PUT IN is 放进.'), V('Cái nồi sôi sùng sục. TÚI TRẮNG là 白口袋.', 'The pot bubbles over. THE WHITE POCKET is 白口袋.')], got, ['把哎呀', '放进', '白口袋']) },
-  { slots: [['把唉', '把鱼'], ['放进', '送给'], ['薄口袋', '厚口袋']], want: ['把唉', '放进', '薄口袋'], about: ['唉', '放进', '薄'], line: lineOf('l5s104_pocket_sigh'), does: actA,
+  { slots: [['把唉', '把鱼'], ['放进', '送给'], ['薄口袋', '厚口袋']], want: ['把唉', '放进', '薄口袋'], about: ['唉', '放', '薄'], line: lineOf('l5s104_pocket_sigh'), does: actA,
     say: V('Tiếng thở dài nhẹ hơn: ĐỂ TIẾNG “CHAO ÔI” VÀO TÚI MỎNG.', 'A sigh is lighter: PUT THE SIGH INTO THE THIN POCKET.'), said: V('Đúng! Còn lá thư của bạn.', 'Right! Your letter is left.'),
     gag: got => told(got.join(''), `${{ 把唉: 'Để tiếng thở dài', 把鱼: 'Để con cá' }[got[0]]} ${{ 放进: 'bỏ vào', 送给: 'tặng cho' }[got[1]]} ${{ 薄口袋: 'túi mỏng', 厚口袋: 'túi dày' }[got[2]]}.`, `${{ 把唉: 'Take the sigh', 把鱼: 'Take the fish' }[got[0]]}, ${{ 放进: 'put it into', 送给: 'give it to' }[got[1]]} ${{ 薄口袋: 'the thin pocket', 厚口袋: 'the thick pocket' }[got[2]]}.`, [
       V('Con cá quẫy trong túi. TIẾNG THỞ DÀI là 唉.', 'The fish flaps in the pocket. The sigh is 唉.'), V('Tiếng thở dài thành quà tặng. BỎ VÀO là 放进.', 'The sigh turns into a present. To PUT IN is 放进.'), V('Túi dày nuốt mất tiếng thở. TÚI MỎNG là 薄口袋.', 'The thick pocket swallows the sigh. THE THIN POCKET is 薄口袋.')], got, ['把唉', '放进', '薄口袋']) },
@@ -194,11 +194,11 @@ const ONE: Record<string, Step> = {
     get only() { return { 唉: PARTS.唉 }; },
     holes: [
       { hz: '哎', at: 0, caption: V('này!', 'hey!'), line: '哎' },
-      { hz: '哎呀', at: [0, 1], caption: V('ôi trời!', 'oh dear!'), line: '哎呀' },
+      { hz: '哎呀', at: 1, caption: V('ôi trời!', 'oh dear!'), line: '哎呀' },
       { hz: '唉', at: 0, caption: V('chao ôi', 'a sigh'), line: '唉' },
       { hz: '白', at: 0, caption: V('trắng', 'white'), line: '白' },
     ],
-    say: i => [V('Nước mưa làm nhòe chữ! Tiếng gọi “NÀY!”: 哎.', 'Rain has washed words away! The call “HEY!”: 哎.'), V('“ÔI TRỜI!”: cả hai chữ 哎呀.', '“OH DEAR!”: both characters of 哎呀.'), V('Tiếng thở dài: phần bên phải của 唉.', 'The sigh: the right side of 唉.'), V('“TRẮNG”: 白.', '“WHITE”: 白.')][i],
+    say: i => [V('Nước mưa làm nhòe chữ! Tiếng gọi “NÀY!”: 哎.', 'Rain has washed words away! The call “HEY!”: 哎.'), V('“ÔI TRỜI!”: chữ 呀 của 哎呀.', '“OH DEAR!”: the 呀 of 哎呀.'), V('Tiếng thở dài: phần bên phải của 唉.', 'The sigh: the right side of 唉.'), V('“TRẮNG”: 白.', '“WHITE”: 白.')][i],
     after: V('Chữ đọc được rồi. Còn hai cái túi nữa!', 'The words can be read. Two pockets to go!'),
   })),
   l5s104a_teach2: morning(teach({
@@ -226,7 +226,7 @@ const ONE: Record<string, Step> = {
     after: V('Mỏng, báu vật, túi áo: nghe là phân biệt!', 'Thin, treasure and pocket: you can hear them apart!'),
   }))),
   l5s104a_say: morning(counted(() => { turnA = 0; }, errands(beside(askA), {
-    who: 'wukong', words: ['哎呀', '唉', '放进', '白', '薄', '信', '别', '打开'], whole: true, next: 'l5s104a_ink2',
+    who: 'wukong', words: ['哎呀', '唉', '放', '白', '薄', '信', '别', '打开'], whole: true, next: 'l5s104a_ink2',
     after: V('Hai giọng nói vào hai túi, lá thư vẫn còn nguyên.', 'Two voices in two pockets, and the letter is still sealed.'), rounds: ASKS_A,
   }))),
   l5s104a_ink2: morning(mend({
@@ -385,11 +385,11 @@ const TWO: Record<string, Step> = {
     get only() { return { 藏: PARTS.藏, 益: PARTS.益, 裹: PARTS.裹 }; },
     holes: [
       { hz: '藏', at: 0, caption: V('giấu', 'to hide'), line: '藏' },
-      { hz: '利益', at: [0, 1], caption: V('lợi ích', 'benefit'), line: '利益' },
-      { hz: '信封', at: [0, 1], caption: V('phong bì', 'an envelope'), line: '信封' },
-      { hz: '包裹', at: [0, 1], caption: V('bưu kiện', 'a parcel'), line: '包裹' },
+      { hz: '利益', at: 1, caption: V('lợi ích', 'benefit'), line: '利益' },
+      { hz: '信封', at: 1, caption: V('phong bì', 'an envelope'), line: '信封' },
+      { hz: '包裹', at: 1, caption: V('bưu kiện', 'a parcel'), line: '包裹' },
     ],
-    say: i => [V('Nước sông làm nhòe chữ! “GIẤU”: phần trên của 藏.', 'River water has washed words away! “TO HIDE”: the top of 藏.'), V('“LỢI ÍCH”: 利益.', '“BENEFIT”: 利益.'), V('“PHONG BÌ”: 信封.', '“AN ENVELOPE”: 信封.'), V('“BƯU KIỆN”: 包裹.', '“A PARCEL”: 包裹.')][i],
+    say: i => [V('Nước sông làm nhòe chữ! “GIẤU”: phần trên của 藏.', 'River water has washed words away! “TO HIDE”: the top of 藏.'), V('“LỢI ÍCH”: chữ 益 của 利益.', '“BENEFIT”: the 益 of 利益.'), V('“PHONG BÌ”: chữ 封 của 信封.', '“AN ENVELOPE”: the 封 of 信封.'), V('“BƯU KIỆN”: chữ 裹 của 包裹.', '“A PARCEL”: the 裹 of 包裹.')][i],
     after: V('Gói hàng ghi nhãn xong. Còn tem và bưu điện!', 'The parcel is labelled. Now the stamps and the post office!'),
   })),
   l5s104b_teach2: morning(teach({
@@ -424,12 +424,12 @@ const TWO: Record<string, Step> = {
     who: 'tripitaka', words: ['邮寄', '邮局', '邮票', '藏'], hide: true, next: 'l5s104b_address',
     get only() { return { 寄: PARTS.寄, 票: PARTS.票, 藏: PARTS.藏 }; },
     holes: [
-      { hz: '邮寄', at: [0, 1], caption: V('gửi bưu điện', 'to mail'), line: '邮寄' },
+      { hz: '邮寄', at: 1, caption: V('gửi bưu điện', 'to mail'), line: '邮寄' },
       { hz: '邮局', at: [0, 1], caption: V('bưu điện', 'post office'), line: '邮局' },
-      { hz: '邮票', at: [0, 1], caption: V('con tem', 'a stamp'), line: '邮票' },
+      { hz: '邮票', at: 1, caption: V('con tem', 'a stamp'), line: '邮票' },
       { hz: '藏', at: 0, caption: V('giấu', 'to hide'), line: '藏' },
     ],
-    say: i => [V('Ghi từ trí nhớ! “GỬI BƯU ĐIỆN”: 邮寄.', 'Write from memory! “TO MAIL”: 邮寄.'), V('“BƯU ĐIỆN”: 邮局.', '“POST OFFICE”: 邮局.'), V('“CON TEM”: 邮票.', '“A STAMP”: 邮票.'), V('“GIẤU”: phần trên của 藏.', '“TO HIDE”: the top of 藏.')][i],
+    say: i => [V('Ghi từ trí nhớ! “GỬI BƯU ĐIỆN”: chữ 寄 của 邮寄.', 'Write from memory! “TO MAIL”: the 寄 of 邮寄.'), V('“BƯU ĐIỆN”: 邮局.', '“POST OFFICE”: 邮局.'), V('“CON TEM”: chữ 票 của 邮票.', '“A STAMP”: the 票 of 邮票.'), V('“GIẤU”: phần trên của 藏.', '“TO HIDE”: the top of 藏.')][i],
     after: V('Ghi xong. Giờ xem địa chỉ trên gói hàng.', 'Written. Now read the address on the parcel.'),
   })),
   l5s104b_address: morning(chosen({
@@ -523,9 +523,9 @@ const ASKS_C: Errand[] = [
 
 const END: Scene[] = [
   { strip: p('seqsent'), start: '这本书还没□出去。', want: '寄', signs: ['捡', '寄', '藏'], line: 'l5s104_unsent', words: ['寄'], about: V('Chồng sách vẫn chưa bỏ vào hòm thư.', 'The books have not been posted yet.'), said: V('Đúng: 寄, GỬI ĐI. Một câu nữa.', 'Right: 寄, to POST. One more.'),
-    oops: { 捡: [p('pick'), V('捡 là nhặt lên, không phải gửi đi. 寄 mới đúng!', '捡 is picking up, not sending. 寄 is right!')], 藏: [p('hide'), V('藏 là giấu đi. Sách chưa GỬI: 寄!', '藏 is hiding it. The book is not POSTED: 寄!')] } },
+    oops: { 捡: [p('pick'), V('捡 là nhặt lên, không phải gửi đi. 寄 mới đúng!', '捡 is picking up, not sending. 寄 is right!')], 藏: [p('hide'), V('藏 là giấu đi, mà sách thì chưa GỬI: 寄!', '藏 is hiding it. The book is not POSTED: 寄!')] } },
   { strip: p('pass'), start: '请把包裹□给八戒。', want: '递', signs: ['递', '捡', '藏'], line: 'l5s104_to_pig', words: ['递'], about: V('Bàn tay chuyền sang bàn tay.', 'One hand passes to another.'), said: V('', ''),
-    oops: { 捡: [p('pick'), V('捡给 không nói được. CHUYỀN cho: 递!', '捡给 makes no sense. To PASS to is 递!')], 藏: [p('hide'), V('藏给 cũng không nói được. CHUYỀN cho: 递!', '藏给 makes no sense either. To PASS to is 递!')] } },
+    oops: { 捡: [p('pick'), V('捡给 không nói được. Muốn CHUYỀN cho ai: 递!', '捡给 makes no sense. To PASS to is 递!')], 藏: [p('hide'), V('藏给 cũng không nói được. CHUYỀN cho: 递!', '藏给 makes no sense either. To PASS to is 递!')] } },
 ];
 
 const THREE: Record<string, Step> = {
@@ -575,10 +575,10 @@ const THREE: Record<string, Step> = {
     get only() { return { 递: PARTS.递 }; },
     holes: [
       { hz: '递', at: 0, caption: V('đưa', 'to pass'), line: '递' },
-      { hz: '传递', at: [0, 1], caption: V('chuyển tiếp', 'to relay'), line: '传递' },
+      { hz: '传递', at: 0, caption: V('chuyển tiếp', 'to relay'), line: '传递' },
       { hz: '丢失', at: [0, 1], caption: V('làm mất', 'to lose'), line: '丢失' },
     ],
-    say: i => [V('Sóng làm nhòe chữ! “ĐƯA”: phần 弟 của 递.', 'A wave blurs the words! “TO PASS”: the 弟 of 递.'), V('“CHUYỂN TIẾP”: 传递.', '“TO RELAY”: 传递.'), V('“LÀM MẤT”: 丢失.', '“TO LOSE”: 丢失.')][i],
+    say: i => [V('Sóng làm nhòe chữ! “ĐƯA”: phần 弟 của 递.', 'A wave blurs the words! “TO PASS”: the 弟 of 递.'), V('“CHUYỂN TIẾP”: chữ 传 của 传递.', '“TO RELAY”: the 传 of 传递.'), V('“LÀM MẤT”: 丢失.', '“TO LOSE”: 丢失.')][i],
     after: V('Chữ rõ rồi. Giờ chuyền gói hàng!', 'The words are clear. Now pass the parcel!'),
   })),
   l5s104c_pass: morning(heard(PIG, hearFour({
