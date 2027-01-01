@@ -101,6 +101,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 89 | [The survey of nobody](../design/stage-89-plan.md) | [land4stage89](../src/stages/land4stage89.ts) | [survey](../src/world/survey.ts) | [survey](../data/stages/survey_lines.json) | [land4stage89](../tests/integration/land4stage89.spec.ts) | rv_s89a, rv_s89b, rv_s89c |
 | 90 | [A rule in the margin](../design/stage-90-plan.md) | [land4stage90](../src/stages/land4stage90.ts) | [margin](../src/world/margin.ts) | [margin](../data/stages/margin_lines.json) | [land4stage90](../tests/integration/land4stage90.spec.ts) | rv_s90a, rv_s90b, rv_s90c |
 | 91 | [Three tables and one task](../design/stage-91-plan.md) | [land4stage91](../src/stages/land4stage91.ts) | [council](../src/world/council.ts) | [council](../data/stages/council_lines.json) | [land4stage91](../tests/integration/land4stage91.spec.ts) | rv_s91a, rv_s91b, rv_s91c |
+| 92 | [A bowl for every bank](../design/stage-92-plan.md) | [land4stage92](../src/stages/land4stage92.ts) | [canteen](../src/world/canteen.ts) | [canteen](../data/stages/canteen_lines.json) | [land4stage92](../tests/integration/land4stage92.spec.ts) | rv_s92a, rv_s92b, rv_s92c |
 <!-- /stages -->
 
 ## What to open next

@@ -662,7 +662,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Bác đầu bếp thò đầu vào, tay còn cầm muôi. Đằng nào bếp cũng đưa cơm khắp làng.', 'The cook looks in with the ladle still in hand. The kitchen carries meals all over the village anyway.'),
   }))),
   rv_s91c_end: inside({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(COUNCIL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s92a_intro', watch: () => ROOM, card: () => wonCard(COUNCIL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s91a_intro') }],
     enter: () => { show('hyslips', -2.4, -3.4, .95); cook(-.6, -2.7, { r: .2, mood: 'cheer' }); chair(.9, -2.7, { r: -.1, mood: 'cheer' }); rui(2.4, -2.6, { r: -.4, mood: 'cheer' }); place(4.9, .6); tomorrow(...COUNCIL_C); sfx.win(); },
     say: V('回信有路了: lá thư trả lời đã có đường về. Trưa mai, hộp thư đứng ở nhà ăn. Chơi lại chặng này, hay nghỉ ở đây?', '回信有路了: a reply has its way back. At noon tomorrow the box stands in the dining hall. Play this stage again, or rest here?'),

@@ -263,4 +263,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['小组', '组'], ['目标', '目的'], ['商量', '讨论'], ['提到', '提'], ['意见', '想法'], ['共同', '一起']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['任务', '目标'], ['计划', '目的'], ['提到', '建议'], ['建议', '决定'], ['考虑', '主意'], ['积极', '共同']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the canteen (Stage 92)', () => {
+    for (const [a, b] of [['各', '各个'], ['食品', '食物'], ['缺', '缺少'], ['食堂', '餐厅'], ['适应', '习惯']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['适合', '适应'], ['各地', '各种'], ['社会', '民族'], ['提供', '缺'], ['食堂', '食物'], ['起到', '有着']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

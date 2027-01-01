@@ -1912,6 +1912,27 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 87, A river of labels (HSK 4).
   // Stage 83, The station that hears itself (HSK 4).
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 92, A bowl for every bank (HSK 4).
+  普通: W('<path d="M50 12A13 13 0 1 0 51 12M50 38V66M50 66L34 92M50 66L66 92M30 50H70M12 30V74M88 30V74"/>', '普 khắp nơi + 通 thông suốt: BÌNH THƯỜNG.', '普 everywhere + 通 to pass through: ORDINARY.'),
+  社会: W('<path d="M10 90V40H34V90M38 90V14H64V90M68 90V52H92V90M46 28H56M46 44H56M46 60H56M6 90H96"/>', '社 nhóm người + 会 họp lại: XÃ HỘI.', '社 a community + 会 to gather: SOCIETY.'),
+  民族: W('<path d="M26 18A9 9 0 1 0 27 18M50 12A9 9 0 1 0 51 12M74 18A9 9 0 1 0 75 18M12 62L26 42L40 58L50 36L60 58L74 42L88 62M26 60V90M50 56V90M74 60V90"/>', '民 người dân + 族 dòng họ: DÂN TỘC.', '民 the people + 族 a clan: an ETHNIC GROUP.'),
+  各地: W('<path d="M50 10A40 40 0 1 0 51 10M10 50H90M50 10Q24 50 50 90M50 10Q76 50 50 90"/>', '各 các + 地 đất: KHẮP NƠI.', '各 various + 地 land: ALL OVER.'),
+  各: W('<path d="M14 14H40V40H14ZM60 14H86V40H60ZM14 60H40V86H14ZM60 60H86V86H60Z"/>', '夂 bàn chân + 口 cái miệng: MỖI, CÁC.', '夂 a foot + 口 a mouth: EACH, VARIOUS.'),
+  各个: W('<path d="M12 24H26V38H12ZM12 62H26V76H12ZM40 31H88M40 69H88M14 30L18 36L30 20M14 68L18 74L30 58"/>', '各 các + 个 cái: TỪNG CÁI MỘT.', '各 each + 个 a piece: EVERY SINGLE one.'),
+  各种: W('<path d="M28 14L44 42H12ZM72 14A14 14 0 1 0 73 14M14 60H42V88H14ZM72 58L88 74L72 90L56 74Z"/>', '各 các + 种 loại: ĐỦ LOẠI.', '各 various + 种 a kind: ALL KINDS.'),
+  多样: W('<path d="M50 50L50 12M50 50L84 32M50 50L84 70M50 50L50 88M50 50L16 70M50 50L16 32M50 42A8 8 0 1 0 51 42"/>', '多 nhiều + 样 kiểu: ĐA DẠNG.', '多 many + 样 a kind: VARIED.'),
+  丰富: W('<path d="M14 48H86Q82 88 50 88Q18 88 14 48ZM24 48Q28 26 42 30Q50 10 60 30Q76 24 78 48"/>', '丰 dồi dào + 富 giàu: PHONG PHÚ.', '丰 abundant + 富 rich: PLENTIFUL.'),
+  食品: W('<path d="M20 26H80V90H20ZM20 42H80M34 26V12H66V26M34 58H66M34 72H56"/>', '食 ăn + 品 món hàng: THỰC PHẨM.', '食 to eat + 品 goods: FOODSTUFF.'),
+  食堂: W('<path d="M8 38L50 10L92 38M18 38V90H82V38M32 62H68M36 62Q38 78 50 78Q62 78 64 62M42 54V48M50 54V46M58 54V48"/>', '食 ăn + 堂 gian nhà lớn: NHÀ ĂN.', '食 to eat + 堂 a hall: a CANTEEN.'),
+  食物: W('<path d="M10 50H90Q86 86 50 86Q14 86 10 50ZM30 40V26M50 40V20M70 40V26"/>', '食 ăn + 物 đồ vật: THỨC ĂN.', '食 to eat + 物 a thing: FOOD.'),
+  提供: W('<path d="M8 78Q30 66 50 76L80 66Q92 66 86 76L56 92H8M34 18H66V48H34ZM34 30H66M50 18V48"/>', '提 nhấc lên + 供 cấp cho: CUNG CẤP.', '提 to lift + 供 to supply: to PROVIDE.'),
+  缺: W('<path d="M30 24H70L84 44V84H16V44ZM52 24L44 40L58 52L46 66"/>', '缶 cái vò + 夬 sứt mẻ: THIẾU.', '缶 a jar + 夬 broken: to LACK.'),
+  缺少: W('<path d="M50 12A38 38 0 1 0 88 50M50 50V12M50 50H88M66 14L74 18M82 28L86 36"/>', '缺 thiếu + 少 ít: THIẾU HỤT.', '缺 to lack + 少 few: to be SHORT OF.'),
+  适合: W('<path d="M12 20H44V36A8 8 0 1 1 44 54V80H12ZM56 20H88V80H56V54A8 8 0 1 0 56 36Z"/>', '适 vừa + 合 khớp: PHÙ HỢP.', '适 fitting + 合 to match: to SUIT.'),
+  适应: W('<path d="M50 90V46M50 60Q26 58 22 34Q46 34 50 60M50 50Q54 24 80 20Q80 46 50 50M26 90H74"/>', '适 vừa + 应 đáp lại: THÍCH NGHI.', '适 fitting + 应 to respond: to ADAPT.'),
+  起到: W('<path d="M10 86H34V66H58V46H82V20M68 32L82 18L94 32"/>', '起 dấy lên + 到 tới: CÓ (tác dụng).', '起 to rise + 到 to reach: to HAVE (an effect).'),
+  省: W('<path d="M16 26L42 12L74 20L90 46L78 80L46 90L18 76L8 50ZM50 36A8 8 0 1 0 51 36M50 52V66"/>', '少 ít + 目 con mắt: TỈNH, và cả tiết kiệm.', '少 few + 目 an eye: a PROVINCE, and to save too.'),
+  有着: W('<path d="M10 60Q30 50 50 60H78Q88 62 80 70L52 82H10M50 14L62 28L50 44L38 28Z"/>', '有 có + 着 đang: CÓ, MANG.', '有 to have + 着 going on: to HAVE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1998,7 +2019,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 88 */ 烟: [4, 5, 6, 7, 8, 9], 吸: [3, 4, 5], 险: [2, 3, 4, 5, 6, 7, 8], 禁: [8, 9, 10, 11, 12], 察: [9, 10, 11, 12, 13], 许: [2, 3, 4, 5], 敢: [7, 8, 9, 10], 勇: [7, 8], 敲: [10, 11, 12, 13], 则: [4, 5], 保: [2, 3, 4, 5, 6, 7, 8],
   /* Stage 89 */ 况: [2, 3, 4, 5, 6], 际: [2, 3, 4, 5, 6], 估: [2, 3, 4, 5, 6], 普: [8, 9, 10, 11],
   /* Stage 90 */ 律: [3, 4, 5, 6, 7, 8], 师: [2, 3, 4, 5], 共: [4, 5], 规: [4, 5, 6, 7], 管: [6, 7, 8, 9, 10, 11, 12, 13], 拒: [3, 4, 5, 6], 尊: [9, 10, 11],
-  /* Stage 91 */ 组: [3, 4, 5, 6, 7], 任: [2, 3, 4, 5], 计: [2, 3], 讨: [2, 3, 4], 论: [2, 3, 4, 5], 谈: [2, 3, 4, 5, 6, 7, 8, 9], 虑: [6, 7, 8, 9], 的: [5, 6, 7], 划: [4, 5], 积: [5, 6, 7, 8, 9], };
+  /* Stage 91 */ 组: [3, 4, 5, 6, 7], 任: [2, 3, 4, 5], 计: [2, 3], 讨: [2, 3, 4], 论: [2, 3, 4, 5], 谈: [2, 3, 4, 5, 6, 7, 8, 9], 虑: [6, 7, 8, 9], 的: [5, 6, 7], 划: [4, 5], 积: [5, 6, 7, 8, 9],
+  /* Stage 92 */ 社: [4, 5, 6], 富: [7, 8, 9, 10, 11], 供: [2, 3, 4, 5, 6, 7], 缺: [6, 7, 8, 9], 应: [3, 4, 5, 6], 省: [4, 5, 6, 7, 8], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
