@@ -633,7 +633,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Chuông reo giữa tiếng nhiễu. Phóng viên gác máy, tự gọi lại số của phòng khám trong danh bạ: đúng là cô y tá.', 'The telephone rings through the noise. The reporter hangs up and calls the clinic’s own number from the book: it is the nurse indeed.'),
   }))),
   rv_s83c_end: studio({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(ONAIR_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s84a_intro', watch: () => ROOM, card: () => wonCard(ONAIR_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s83a_intro') }],
     enter: () => { show('zbriver', -3, -3.4, .95); it(-.9, -2.3, { r: .1 }); reporter(.3, -2.7, { r: .1, mood: 'cheer' }); xiao(1.7, -2.6, { r: -.2 }); place(5, .7); tomorrow(...ONAIR_C); sfx.win(); },
     say: V('Bản tin thời tiết của cô y tá tới được mọi nhà, trừ những nhà bên sông. Vì sao? Chơi lại chặng này, hay nghỉ ở đây?', 'The nurse’s weather bulletin reached every home, except those beside the river. Why? Play this stage again, or rest here?'),

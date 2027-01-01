@@ -1728,6 +1728,29 @@ export const PICTURES: Record<string, Picture> = {
   信息: W('<path d="M50 10A40 40 0 1 0 51 10M50 28V32M42 46H50V70M40 70H60"/>', '信 tin + 息 tin tức: THÔNG TIN.', '信 a message + 息 news: INFORMATION.'),
   判断: W('<path d="M50 12V84M30 88H70M16 26H84M16 26L6 54H26ZM84 26L74 54H94ZM6 54Q16 66 26 54M74 54Q84 66 94 54"/>', '判 xét + 断 cắt dứt: PHÁN ĐOÁN.', '判 to judge + 断 to cut: to come to a JUDGEMENT.'),
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 84, The nurse’s weather board (HSK 4).
+  鼻子: W('<path d="M50 10Q46 46 30 66Q30 78 42 74Q50 84 58 74Q70 78 70 66Q54 46 50 10M20 30L30 34M80 30L70 34"/>', '鼻 cái mũi + 子: MŨI.', '鼻 the nose + 子: a NOSE.'),
+  胳膊: W('<path d="M14 82Q18 56 40 56L58 56L74 22M28 90Q34 72 46 72H66L86 30M74 22Q72 8 84 10Q94 16 86 30"/>', '胳膊: CÁNH TAY, từ vai tới bàn tay.', '胳膊: an ARM, from shoulder to hand.'),
+  皮肤: W('<path d="M50 12Q22 46 22 62Q22 88 50 88Q78 88 78 62Q78 46 50 12M36 62Q36 76 50 76"/>', '皮 lớp ngoài + 肤 da: LÀN DA.', '皮 the outer layer + 肤 skin: the SKIN.'),
+  全身: W('<path d="M50 8A10 10 0 1 0 51 8M50 28V60M20 40H80M50 60L32 92M50 60L68 92M8 14L18 24M92 14L82 24"/>', '全 cả + 身 thân: TOÀN THÂN.', '全 all + 身 body: the WHOLE BODY.'),
+  肚子: W('<path d="M34 10Q30 32 26 48Q14 90 50 90Q86 90 74 48Q70 32 66 10M50 62A4 4 0 1 0 51 62"/>', '肚 cái bụng + 子: BỤNG.', '肚 the belly + 子: the STOMACH.'),
+  血: W('<path d="M50 8Q24 48 24 64Q24 90 50 90Q76 90 76 64Q76 48 50 8M40 66Q40 78 52 78"/>', '血 đọc xiě khi nói: MÁU.', '血, said xiě in talk: BLOOD.'),
+  心: W('<path d="M50 88L16 52Q4 30 24 18Q42 12 50 34Q58 12 76 18Q96 30 84 52Z"/>', '心: trái TIM, và cũng là LÒNG người.', '心: the HEART, and one’s feelings too.'),
+  体温: W('<path d="M42 14Q50 6 58 14V60A18 18 0 1 1 42 60ZM50 34V74M66 22H76M66 36H76M66 50H76"/>', '体 thân + 温 ấm: THÂN NHIỆT.', '体 body + 温 warmth: BODY TEMPERATURE.'),
+  体检: W('<path d="M22 12H78V90H22ZM34 34L40 40L50 28M34 56L40 62L50 50M58 36H68M58 58H68M34 76H68"/>', '体 thân thể + 检 kiểm tra: KHÁM SỨC KHỎE.', '体 body + 检 to check: a MEDICAL CHECKUP.'),
+  大夫: W('<path d="M50 10A14 14 0 1 0 51 10M20 90Q20 46 50 46Q80 46 80 90M36 58Q36 78 50 78Q64 78 64 58M50 16V30M43 23H57"/>', '大夫 đọc dàifu: BÁC SĨ.', '大夫, read dàifu: a DOCTOR.'),
+  护士: W('<path d="M28 22L34 8H66L72 22ZM50 10V20M45 15H55M50 26A14 14 0 1 0 51 26M20 92Q20 58 50 58Q80 58 80 92"/>', '护 chăm giữ + 士 người: Y TÁ.', '护 to protect + 士 a person: a NURSE.'),
+  打针: W('<path d="M14 86L30 70M30 70L22 62M30 70L38 78M32 56L44 68L76 36L64 24ZM70 30L86 14M80 8L92 20"/>', '打 làm + 针 cây kim: TIÊM.', '打 to do + 针 a needle: to give or get an INJECTION.'),
+  咳: W('<path d="M20 32A16 16 0 1 0 21 32M8 88Q8 56 30 56Q50 56 50 88M58 42L68 38M60 54H74M58 66L68 70"/>', '口 cái miệng bên trái: HO một tiếng.', '口, a mouth, on the left: to COUGH.'),
+  咳嗽: W('<path d="M18 32A15 15 0 1 0 19 32M6 88Q6 54 28 54Q48 54 48 88M56 36Q64 28 72 36Q84 34 84 46Q94 54 82 60Q76 70 66 62Q52 62 56 50Q48 44 56 36"/>', '咳 + 嗽: HO, ho từng cơn.', '咳 + 嗽: to COUGH, a cough that goes on.'),
+  头痛: W('<path d="M50 34A28 28 0 1 0 51 34M38 56H40M62 56H64M40 76Q50 68 60 76M50 6V22M28 10L34 24M72 10L66 24"/>', '头 đầu + 痛 đau: ĐAU ĐẦU.', '头 head + 痛 pain: a HEADACHE.'),
+  痛: W('<path d="M50 10L58 36L86 24L70 48L92 62L64 62L68 90L50 70L32 90L36 62L8 62L30 48L14 24L42 36Z"/>', '疒 bệnh bên ngoài: ĐAU.', '疒, the sickness frame, outside: PAIN, to ache.'),
+  难受: W('<path d="M50 12A38 38 0 1 0 51 12M32 40L42 44M68 40L58 44M34 68Q42 60 50 68Q58 76 66 68"/>', '难 khó + 受 chịu: KHÓ CHỊU.', '难 hard + 受 to bear: to feel UNWELL.'),
+  受伤: W('<path d="M16 40L40 16L84 60L60 84ZM40 40L60 60M46 34L66 54M34 46L54 66"/>', '受 nhận phải + 伤 vết đau: BỊ THƯƠNG.', '受 to receive + 伤 a wound: to be INJURED.'),
+  严重: W('<path d="M50 8L92 84H8ZM50 36V60M50 70V74"/>', '严 ngặt + 重 nặng: NGHIÊM TRỌNG.', '严 strict + 重 heavy: SERIOUS.'),
+  受不了: W('<path d="M50 40A14 14 0 1 0 51 40M26 92Q26 68 50 68Q74 68 74 92M30 30L16 8M70 30L84 8M50 28V4M22 52L6 46M78 52L94 46"/>', '受 chịu + 不了 không nổi: KHÔNG CHỊU NỔI.', '受 to bear + 不了 cannot: CANNOT BEAR it.'),
+  // Stage 82, The extra actor (HSK 4).
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1806,7 +1829,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 80 */ 操: [3, 4, 5, 6, 7, 8, 9, 10, 11], 赢: [10, 11, 12, 13], 输: [0, 1, 2, 3], 竞: [5, 6, 7, 8, 9],
   /* Stage 81 */ 琴: [8, 9, 10, 11], 弹: [3, 4, 5, 6, 7, 8, 9, 10], 彩: [8, 9, 10], 播: [10, 11, 12, 13, 14], 喊: [3, 4, 5, 6, 7, 8, 9, 10, 11], 激: [12, 13, 14, 15], 害: [7, 8, 9], 棒: [4, 5, 6, 7, 8, 9, 10, 11], 傲: [8, 9, 10, 11],
   /* Stage 82 */ 剧: [8, 9], 泼: [3, 4, 5, 6, 7], 默: [12, 13, 14, 15],
-  /* Stage 83 */ 线: [3, 4, 5, 6, 7], 频: [7, 8, 9, 10, 11, 12], 断: [7, 8, 9, 10], };
+  /* Stage 83 */ 线: [3, 4, 5, 6, 7], 频: [7, 8, 9, 10, 11, 12], 断: [7, 8, 9, 10],
+  /* Stage 84 */ 鼻: [6, 7, 8, 9, 10, 11, 12, 13], 胳: [4, 5, 6, 7, 8, 9], 肤: [4, 5, 6, 7], 肚: [4, 5, 6], 护: [3, 4, 5, 6], 针: [5, 6], 咳: [3, 4, 5, 6, 7, 8], 嗽: [10, 11, 12, 13], 痛: [5, 6, 7, 8, 9, 10, 11], 伤: [2, 3, 4, 5], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
