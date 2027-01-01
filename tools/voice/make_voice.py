@@ -161,6 +161,7 @@ class Speaker:
         # 教学, teaching, is jiàoxué, and not the two verbs read apart; 教 before 汉语 is the verb, jiāo.
         if "赢得" in text:  # to earn, yíngdé: the tool makes the 得 light, as behind a verb
             return self.read(text).replace("应2ㄉㄜ5", "应2ㄉㄜ2")
+        for word, short, full in (("活泼", "ㄏ我2ㄆㄛ5", "ㄏ我2ㄆㄛ1"), ("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1"), ("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4")):
         if "一行" in text or "上个月" in text or "行有" in text or "行写" in text or "哪一行" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
             return self.read(text).replace("ㄒ应2", "ㄏㄤ2").replace("ㄕㄤ4ㄍㄜ4", "ㄕㄤ4ㄍㄜ5")
         if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过

@@ -1684,6 +1684,28 @@ export const PICTURES: Record<string, Picture> = {
   棒: W('<path d="M28 56V36Q28 28 36 28H52V12Q66 14 62 28H80L72 74H28ZM14 40H28V78H14ZM30 90H80"/>', '棒 cây gậy; mà cũng là TUYỆT VỜI.', '棒 a stick; also GREAT.'),
   得意: W('<path d="M40 24A14 14 0 1 0 41 24M16 90Q16 52 40 52Q64 52 64 90M62 20L76 8M66 34L86 30M30 24L36 22M44 22L50 24"/>', '得 được + 意 ý: ĐẮC Ý.', '得 to get + 意 a wish: PLEASED WITH YOURSELF.'),
   骄傲: W('<path d="M34 14H66V42Q66 62 50 66Q34 62 34 42ZM34 20H18Q18 40 36 44M66 20H82Q82 40 64 44M50 66V82M30 86H70"/>', '骄 kiêu + 傲 ngạo: TỰ HÀO, kiêu ngạo.', '骄 haughty + 傲 proud: PROUD, or arrogant.'),
+  // Stage 82, The extra actor (HSK 4).
+  剧院: W('<path d="M10 36L50 10L90 36M18 36V88H82V36M40 88V56H60V88M28 44V88M72 44V88"/>', '剧 kịch + 院 toà nhà: NHÀ HÁT.', '剧 a play + 院 a house: a THEATRE.'),
+  话剧: W('<path d="M8 14H46V40H28L18 52V40H8ZM54 24H92V50H82V62L72 50H54ZM12 88H88M22 70V88M78 70V88"/>', '话 lời nói + 剧 kịch: KỊCH NÓI.', '话 speech + 剧 a play: a STAGE PLAY.'),
+  演: W('<path d="M50 14A10 10 0 1 0 51 14M50 34V62M50 42L22 28M50 42L78 28M50 62L34 86M50 62L68 86M10 92H90"/>', '演 lên sân khấu: DIỄN, đóng vai.', '演 on a stage: to ACT, to play a part.'),
+  演员: W('<path d="M50 20A14 14 0 1 0 51 20M24 88Q24 52 50 52Q76 52 76 88M12 10L20 24M88 10L80 24M50 4V12"/>', '演 diễn + 员 người làm việc: DIỄN VIÊN.', '演 to act + 员 a member: an ACTOR.'),
+  京剧: W('<path d="M50 26Q24 26 24 54Q24 86 50 90Q76 86 76 54Q76 26 50 26M34 50Q42 40 46 52M66 50Q58 40 54 52M42 72H58M50 26V8M30 30L16 10M70 30L84 10"/>', '京 kinh đô, Bắc Kinh + 剧 kịch: KINH KỊCH.', '京 the capital, Beijing + 剧 a play: PEKING OPERA.'),
+  艺术: W('<path d="M50 12Q12 14 12 50Q12 86 48 86Q58 84 52 72Q48 60 62 60H80Q90 58 88 44Q82 14 50 12M32 36V38M52 28V30M70 38V40M28 58V60"/>', '艺 tài nghệ + 术 kỹ thuật: NGHỆ THUẬT.', '艺 skill + 术 technique: ART.'),
+  动作: W('<path d="M46 14A9 9 0 1 0 47 14M46 34L40 60M44 42L18 34M44 42L70 24M40 60L20 86M40 60L64 66L60 88M80 40L92 34M80 54H94"/>', '动 cử động + 作 làm: ĐỘNG TÁC.', '动 to move + 作 to do: a MOVEMENT.'),
+  电视剧: W('<path d="M12 22H88V76H12ZM36 90H64M50 76V90M38 40A6 6 0 1 0 39 40M30 66Q30 54 38 54Q46 54 46 66M62 40A6 6 0 1 0 63 40M54 66Q54 54 62 54Q70 54 70 66"/>', '电视 ti vi + 剧 kịch: PHIM TRUYỀN HÌNH.', '电视 television + 剧 a play: a TV SERIES.'),
+  部: W('<path d="M14 16H86V84H14ZM14 32H86M14 68H86M28 16V32M46 16V32M64 16V32M28 68V84M46 68V84M64 68V84M42 40L62 50L42 60Z"/>', '部 đếm phim, máy, xe: một BỘ phim.', '部 counts films, series and machines.'),
+  场: W('<path d="M12 80Q50 96 88 80M12 80V52Q50 68 88 52V80M50 12V36M36 24L50 36L64 24"/>', '场 đếm một lần diễn ra: một BUỔI, một TRẬN.', '场 counts a thing that takes place: a show, a match, a rain.'),
+  举办: W('<path d="M20 88V20M20 20H70L60 34L70 48H20M82 88V60M72 70L82 60L92 70"/>', '举 giơ lên + 办 lo liệu: ĐỨNG RA TỔ CHỨC.', '举 to raise + 办 to manage: to ORGANISE.'),
+  举行: W('<path d="M16 20H84V88H16ZM16 38H84M32 10V26M68 10V26M34 62L46 74L68 50"/>', '举 giơ lên + 行 tiến hành: được TỔ CHỨC, diễn ra.', '举 to raise + 行 to go on: to be HELD.'),
+  活动: W('<path d="M10 20Q50 40 90 20M22 24V42M42 29V47M60 29V47M78 24V42M30 62A8 8 0 1 0 31 62M18 92Q18 78 30 78Q42 78 42 92M70 62A8 8 0 1 0 71 62M58 92Q58 78 70 78Q82 78 82 92"/>', '活 sống + 动 động: HOẠT ĐỘNG.', '活 alive + 动 to move: an ACTIVITY, an event.'),
+  加入: W('<path d="M58 26H90V74H58M10 50H70M54 34L70 50L54 66M22 20V36M14 28H30"/>', '加 thêm + 入 vào: GIA NHẬP.', '加 to add + 入 to enter: to JOIN.'),
+  活泼: W('<path d="M50 12A9 9 0 1 0 51 12M50 32V56M50 40L26 24M50 40L74 24M50 56L28 74M50 56L72 74M20 90Q34 82 50 90Q66 98 80 90"/>', '活 sống + 泼 té nước: HOẠT BÁT.', '活 alive + 泼 to splash: LIVELY.'),
+  有趣: W('<path d="M50 10L60 38H90L66 56L75 86L50 68L25 86L34 56L10 38H40Z"/>', '有 có + 趣 thú vị: THÚ VỊ.', '有 to have + 趣 interest: INTERESTING.'),
+  好笑: W('<path d="M50 12A38 38 0 1 0 51 12M28 42L36 34L44 42M56 42L64 34L72 42M28 56H72Q68 78 50 78Q32 78 28 56"/>', '好 dễ + 笑 cười: BUỒN CƯỜI.', '好 easy to + 笑 laugh at: FUNNY.'),
+  幽默: W('<path d="M30 20A12 12 0 1 0 31 20M10 84Q10 48 30 48Q50 48 50 84M56 16H92V42H74L64 54V42H56ZM64 26L68 22L72 26M78 26L82 22L86 26M66 34Q74 40 82 34"/>', 'Mượn âm “humour”: HÀI HƯỚC.', 'Borrowed for its sound from “humour”: HUMOROUS.'),
+  笑话: W('<path d="M10 14H90V66H52L34 86V66H10ZM28 34L35 27L42 34M58 34L65 27L72 34M34 46Q50 60 66 46"/>', '笑 cười + 话 lời: TRUYỆN CƯỜI.', '笑 to laugh + 话 words: a JOKE.'),
+  开玩笑: W('<path d="M28 22A12 12 0 1 0 29 22M8 86Q8 50 28 50Q48 50 48 86M60 30L68 22L76 30M80 30L86 24L92 30M62 44Q76 60 90 44M58 70L72 62M64 84H84"/>', '开 mở + 玩 chơi + 笑 cười: NÓI ĐÙA.', '开 to open + 玩 to play + 笑 to laugh: to be JOKING.'),
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1760,7 +1782,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 78 */ 填: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 材: [4, 5, 6], 符: [6, 7, 8, 9, 10], 证: [2, 3, 4, 5, 6], 歉: [10, 11, 12, 13], 扰: [3, 4, 5, 6],
   /* Stage 79 */ 志: [3, 4, 5, 6], 章: [5, 6, 7, 8, 9, 10], 篇: [6, 7, 8, 9], 阅: [3, 4, 5, 6, 7, 8, 9], 幅: [7, 8, 9, 10, 11], 既: [5, 6, 7, 8],
   /* Stage 80 */ 操: [3, 4, 5, 6, 7, 8, 9, 10, 11], 赢: [10, 11, 12, 13], 输: [0, 1, 2, 3], 竞: [5, 6, 7, 8, 9],
-  /* Stage 81 */ 琴: [8, 9, 10, 11], 弹: [3, 4, 5, 6, 7, 8, 9, 10], 彩: [8, 9, 10], 播: [10, 11, 12, 13, 14], 喊: [3, 4, 5, 6, 7, 8, 9, 10, 11], 激: [12, 13, 14, 15], 害: [7, 8, 9], 棒: [4, 5, 6, 7, 8, 9, 10, 11], 傲: [8, 9, 10, 11], };
+  /* Stage 81 */ 琴: [8, 9, 10, 11], 弹: [3, 4, 5, 6, 7, 8, 9, 10], 彩: [8, 9, 10], 播: [10, 11, 12, 13, 14], 喊: [3, 4, 5, 6, 7, 8, 9, 10, 11], 激: [12, 13, 14, 15], 害: [7, 8, 9], 棒: [4, 5, 6, 7, 8, 9, 10, 11], 傲: [8, 9, 10, 11],
+  /* Stage 82 */ 剧: [8, 9], 泼: [3, 4, 5, 6, 7], 默: [12, 13, 14, 15], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

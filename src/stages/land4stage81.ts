@@ -604,7 +604,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Thầy đàn chỉ xuống tấm màn: có một sợi dây chạy ra khỏi hội trường, sang phòng bên cạnh. “快看，台下面有一根线！”', 'The pianist points under the curtain: a wire runs out of the hall into the next room. “快看，台下面有一根线！”'),
   }))),
   rv_s81c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(HALL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s82a_intro', watch: () => ROOM, card: () => wonCard(HALL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s81a_intro') }],
     enter: () => { show('rcwire', -2.6, -3.8, .95); singer(-.9, -2.7, { r: .2 }); stagehand(.7, -2.7, { r: -.1, mood: 'wave' }); pianist(2.3, -2.6, { r: -.3 }); place(4.9, .6); tomorrow(...HALL_C); sfx.win(); later(.6, () => say(lineOf('rv_s81_sorry'))); },
     say: V('Sợi dây dẫn tới một vở kịch ở phòng bên. Anh hậu đài tưởng hội trường này cũng thuộc sân khấu: 对不起，我以为这儿也是舞台的一部分. Chơi lại chặng này, hay nghỉ ở đây?', 'The wire carries cues from the play next door. A stagehand thought this hall was still part of the set: 对不起，我以为这儿也是舞台的一部分. Play this stage again, or rest here?'),

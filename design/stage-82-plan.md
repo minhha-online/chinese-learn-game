@@ -92,7 +92,7 @@ Behind the river is a microphone labelled “Echo Village Radio”. Its last ann
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-82`. Run `node tools/handover/handover.mjs claim 82 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage82.ts`, focused test `tests/integration/land4stage82.spec.ts`. Put `design/stage-82-plan.md` in the first three lines of the module. Use `rv_s82_` for local dialogue and `rv_s82a_`, `rv_s82b_`, `rv_s82c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s81c_end` → `rv_s82a_intro`. Verify the live exit of Stage 81. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 81 (`rv_s81c_end -> rv_s82a_intro`).
 - **Exit** · `rv_s82c_end` → rv_s83a_intro. Let the Stage 83 owner wire the next link. Keep Rest available.
 - **Specific test** · Try a new production count. Distinguish an explicitly signalled joke from a request without relying on facial cues alone.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

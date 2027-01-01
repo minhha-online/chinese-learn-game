@@ -239,4 +239,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['钢琴', '琴'], ['观看', '看'], ['兴奋', '激动'], ['厉害', '棒'], ['得意', '骄傲']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['歌手', '歌声'], ['观众', '演出'], ['台', '首'], ['弹', '喊'], ['激动', '厉害'], ['骄傲', '棒']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the theatre (Stage 82)', () => {
+    for (const [a, b] of [['举办', '举行'], ['有趣', '好笑'], ['好笑', '幽默'], ['笑话', '开玩笑'], ['加入', '参加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['部', '场'], ['话剧', '京剧'], ['话剧', '电视剧'], ['艺术', '动作'], ['活泼', '幽默'], ['活动', '加入']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
