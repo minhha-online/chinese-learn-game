@@ -1,6 +1,6 @@
 # Accounts runbook
 
-How to run the accounts of [accounts and personal paths](accounts-and-personal-paths.md): set them up, change the database, back it up, restore it and delete an account. The code is ready and the two hosted projects exist with their database. **Accounts are not yet on for everyone**: they are being tried at a separate address ([where it stands](#where-it-stands)).
+How to run the accounts of [accounts and personal paths](accounts-and-personal-paths.md): set them up, change the database, back it up, restore it and delete an account. The code is ready and the two hosted projects exist with their database. **Accounts are on for players** ([where it stands](#where-it-stands)).
 
 ## What is in the repository
 
@@ -30,8 +30,8 @@ Without the first three settings a build carries no account code and progress st
 | 2. Database | Done on both: the three migrations, under the version numbers of the files, so `db push` has nothing to repeat |
 | 3. Mail | Done on both: Brevo (the owner's account, free plan, 300 mails a day), sender name "The Stolen Words". Brevo replaces the Gmail sender address with one of its own |
 | 4. Sign-in settings | Done on both: 6-digit code, one hour, both mail templates, subject "Mã đăng nhập · Your sign-in code". Site and redirect address set on players only. Anonymous sign-ins and Google are off. A code mailed from staging was delivered |
-| 5. The website | **Trying out**: `play-online.yml` carries the players project's two public values and `VITE_ACCOUNTS=test`, so sign-in shows only at <https://minhha-online.github.io/chinese-learn-game/?accounts=on>. For everyone: change `'test'` to `'on'` there, after the owner's yes |
-| 6. Two real devices | Not done: the owner does it at the try-out address |
+| 5. The website | **On for everyone** from 2027-01-01, on the owner's yes: `play-online.yml` carries the players project's two public values and `VITE_ACCOUNTS=on`. **Do not switch it off** once players have signed in |
+| 6. Two real devices | Only a computer so far: the owner signed in with a mailed code and the save reached the account. A phone has not been seen |
 
 ## Setting up the hosted project (the owner's steps)
 
@@ -115,4 +115,4 @@ The repository's database tests need a direct database connection for many cases
 
 ## Not checked
 
-Signing in with a mailed code, a wrong or old code, downloading progress and deleting the account by the game's buttons on the hosted project, starring a word there, the Google provider, two physical devices, Safari on an iPhone, the Vietnamese wording by a native speaker, load, quota alerts, and restoring a backup (it needs an empty project, and the free plan's two are in use).
+A wrong or old code, downloading progress and deleting the account by the game's buttons on the hosted project, starring a word there, the Google provider, two physical devices, Safari on an iPhone, the Vietnamese wording by a native speaker, load, quota alerts, and restoring a backup (it needs an empty project, and the free plan's two are in use).

@@ -273,7 +273,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | L2 · Goals and mission catalogue | Claude (accounts thread), 2026-12-31 | on main | [Plan](docs/accounts-and-personal-paths.md#l2-goals-placement-and-catalogue). “Today’s practice” in the village, for everyone. **Test game** passed (`fccd9327`). Not checked: the Vietnamese by a person |
 | L3 · Personal daily route | Claude (accounts thread), 2026-12-31 | on main | [Plan](docs/accounts-and-personal-paths.md#l3-choose-and-play-the-next-route). The suggestion card is hidden (`?suggest=on` shows it; `VITE_SUGGESTIONS=on` turns it on). **Test game** passed (`fccd9327`) |
 | L4 · Pilot and rollout | Claude (accounts thread), 2026-12-31 | blocked | [Pilot guide](docs/accounts-pilot.md), queries and a load script are written. **The pilot has not been run**: it needs accounts turned on and real testers. Load was measured on a local database only |
-| Accounts on a hosted project: set-up, live checks, pilot preparation | Claude (sign-in set-up thread), 2026-12-31; database by session bpssdj | doing | Mail (Brevo) and sign-in settings are set on both Supabase projects; a mail from staging was delivered. Sign-in is on the live game only at `?accounts=on`, for the person to try on a computer and a phone ([where it stands](docs/accounts-runbook.md#where-it-stands)). For everyone only after their yes. Not checked: signing in with a mailed code, real devices, a hosted restore |
+| Accounts on a hosted project: set-up, live checks, pilot preparation | Claude (sign-in set-up thread), 2026-12-31; database by session bpssdj | doing | Sign-in is turned on for everyone in `play-online.yml`, on the person’s yes; live after **Test game** passes. On a computer the person signed in with a mailed code and the save reached the account. Not checked: a phone, downloading and deleting by the buttons on the hosted project, a hosted restore ([where it stands](docs/accounts-runbook.md#where-it-stands)) |
 | Vietnamese of 着 zháo (`hsk4_0920`) | Claude (session bpssdj), 2026-12-31 | on main | Now “bén cháy; ngủ được (睡着); trúng, được”, the person’s wording. The data check, the build and the 340 unit tests pass. Players meet the word in Stage 73, which is not on `main` yet |
 | Vietnamese review of the newest stages | Claude (session bpssdj), 2026-12-31 | doing | The person said to apply [all 30 fixes of list A](docs/vietnamese-review-stages-54-63.md): Vietnamese text only in the lines and hints of Stages 54 to 63 and in `words_hsk4_*.json` (a data claim). Lists B, C and D wait for the person |
 | Parallel upgrade roadmap | Codex, 2026-12-31 | on main | [Dispatch and ownership](docs/parallel-upgrades.md). Documentation only. U tasks are isolated deliverables. X tasks connect them later. |
@@ -329,7 +329,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 - Play Stages 1 to 20, and say which are approved.
 - Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 20.
 - Have a native speaker listen to the recorded voice.
-- Try sign-in on a computer and a phone at <https://minhha-online.github.io/chinese-learn-game/?accounts=on>, then say yes to turn it on for everyone: [docs/accounts-runbook.md](docs/accounts-runbook.md#where-it-stands). Then comes the [pilot](docs/accounts-pilot.md).
+- Sign-in is on for everyone. Still to try: a phone. Then comes the [pilot](docs/accounts-pilot.md).
 - Say which fixes of the [Vietnamese review](docs/vietnamese-review-stages-54-63.md) you agree with.
 
 ## Latest

@@ -52,7 +52,7 @@ jobs:
       # VITE_ACCOUNTS: test signs in only on the address with ?accounts=on; on signs in for everyone (docs/accounts-runbook.md).
       - run: npm run build
         env:
-          VITE_ACCOUNTS: ${{ vars.VITE_ACCOUNTS || 'test' }}
+          VITE_ACCOUNTS: ${{ vars.VITE_ACCOUNTS || 'on' }}
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || 'https://grlyrhvvupdamuvqosiu.supabase.co' }}
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_nCuZak7eSksjJtsRp4FY8g_XB7a2i0x' }}
           VITE_SUPABASE_GOOGLE: ${{ vars.VITE_SUPABASE_GOOGLE }}
