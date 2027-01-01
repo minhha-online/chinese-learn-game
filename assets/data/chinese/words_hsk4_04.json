@@ -256,7 +256,7 @@
     "hanzi": "动车",
     "pinyin": "dòngchē",
     "meaning": {
-      "vi": "tàu động lực; tàu cao tốc",
+      "vi": "tàu nhanh (tàu D); tàu động lực",
       "en": "high-speed train; bullet train"
     },
     "hsk_level": 4,
@@ -264,7 +264,7 @@
       "hanzi": "我们明天坐动车去杭州旅游。",
       "pinyin": "Wǒmen míngtiān zuò dòngchē qù Hángzhōu lǚyóu.",
       "meaning": {
-        "vi": "Ngày mai chúng tôi đi tàu cao tốc đến Hàng Châu du lịch.",
+        "vi": "Ngày mai chúng tôi đi tàu nhanh D đến Hàng Châu du lịch.",
         "en": "We are taking a bullet train to Hangzhou for a trip tomorrow."
       }
     }
@@ -310,7 +310,7 @@
     "hanzi": "堵车",
     "pinyin": "dǔchē",
     "meaning": {
-      "vi": "kẹt xe; tắc đường",
+      "vi": "tắc đường; kẹt xe",
       "en": "traffic jam; to be stuck in traffic"
     },
     "hsk_level": 4,
@@ -318,7 +318,7 @@
       "hanzi": "早上上班路上堵车，我差点儿迟到了。",
       "pinyin": "Zǎoshang shàngbān lùshang dǔchē, wǒ chàdiǎnr chídào le.",
       "meaning": {
-        "vi": "Sáng đi làm trên đường kẹt xe, tôi suýt nữa bị muộn.",
+        "vi": "Sáng nay trên đường đi làm bị tắc đường, tôi suýt nữa thì muộn.",
         "en": "There was traffic on the way to work this morning, and I was almost late."
       }
     }

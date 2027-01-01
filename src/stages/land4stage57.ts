@@ -55,7 +55,7 @@ const LINE_A = {
   exact: V('他的手表走得很准: đồng hồ của anh ấy chạy rất CHUẨN.', '他的手表走得很准: his watch is very ACCURATE.'),
   ask: V('请把准确的时间告诉我: hãy cho tôi biết giờ CHÍNH XÁC.', '请把准确的时间告诉我: please tell me the EXACT time.'),
   nine: V('会议九点准时开始: cuộc họp bắt đầu ĐÚNG chín giờ.', '会议九点准时开始: the meeting starts ON TIME at nine.'),
-  pills: V('你每天要按时吃药: hằng ngày phải uống thuốc ĐÚNG GIỜ.', '你每天要按时吃药: take your medicine ON TIME every day.'),
+  pills: V('你每天要按时吃药: hằng ngày uống thuốc đúng giờ đã định, ĐÚNG HẠN.', '你每天要按时吃药: take your medicine ON TIME every day.'),
   early: V('我们必须提前买火车票: phải mua vé tàu TỪ SỚM.', '我们必须提前买火车票: we must buy train tickets IN ADVANCE.'),
 };
 const CALLS_A: Call[] = [
@@ -138,7 +138,7 @@ const ONE: Record<string, Step> = {
       { said: V('Đúng! Đồng hồ bấm giây ghi số 10: 十秒. Lượt cuối.', 'Right! A stopwatch with a 10 on it: 十秒. Last one.'), stands: [
         { hz: '准确', under: thing('vnask', .9), no: V('Đúng tới từng giây: 准确 đúng rồi.', 'Right to the second: 准确 is right.'), words: ['准确'] },
         { hz: '新表', under: thing('vnten', .9), lies: true, truth: '十秒', words: ['表', '秒'] },
-        { hz: '通知', under: thing('vmnotice', .9), no: V('Cô giáo báo mai không kiểm tra: 通知 đúng rồi.', 'The teacher tells them there is no exam: 通知 is right.'), words: ['通知'] },
+        { hz: '通知', under: thing('vmnotice', .9), no: V('Cô giáo báo mai không thi: 通知 đúng rồi.', 'The teacher tells them there is no exam: 通知 is right.'), words: ['通知'] },
       ] },
       { said: V('', ''), stands: [
         { hz: '通知', under: thing('vnbuy', .9), lies: true, truth: '新表', words: ['通知', '表'] },
@@ -239,7 +239,7 @@ const FOUR_B: Row = {
 const LINE_B = {
   movie: V('你来得太迟了，电影已经开始了: đến quá MUỘN, phim chiếu rồi.', '你来得太迟了，电影已经开始了: you came too LATE, the movie has started.'),
   missed: V('错过了早上的公交车: đã LỠ chuyến xe buýt buổi sáng.', '错过了早上的公交车: I MISSED the morning bus.'),
-  flight: V('得早点儿出门去赶飞机: ra ngoài sớm để KỊP chuyến bay.', '得早点儿出门去赶飞机: leave early to CATCH the flight.'),
+  flight: V('得早点儿出门去赶飞机: ra khỏi nhà sớm để KỊP chuyến bay.', '得早点儿出门去赶飞机: leave early to CATCH the flight.'),
   dusk: V('天快黑了，我们赶紧回家吧: trời sắp tối, MAU về nhà thôi.', '天快黑了，我们赶紧回家吧: it is getting dark, let’s HURRY home.'),
   wake: V('要迟到了，你赶快起床吧: sắp muộn rồi, NHANH dậy đi.', '要迟到了，你赶快起床吧: you will be late, get up QUICKLY.'),
   caught: V('刚好赶上了最后一班车: vừa KỊP chuyến xe cuối cùng.', '刚好赶上了最后一班车: we just CAUGHT the last bus.'),

@@ -1,9 +1,12 @@
 name: Preview game
 
+# Quick checks beside Cloudflare's own build (docs/previews.md). They decide nothing about the official game:
+# that waits for Test game, which plays everything.
 on:
   push:
     branches: ['**']
-    paths-ignore: ['*.md', 'design/**', 'docs/**', 'production/**', 'tools/handover/**', '.github/workflows/handover.yml']
+    # The same files Cloudflare leaves out (its build watch paths), so the check below never waits for a build that will not come.
+    paths-ignore: ['**.md', 'design/**', 'docs/**', 'production/**', 'tools/handover/**', '.github/workflows/handover.yml']
   workflow_dispatch:
 
 permissions:
@@ -17,7 +20,7 @@ jobs:
   check:
     if: github.ref_type == 'branch' && !github.event.deleted
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,49 +34,32 @@ jobs:
         env:
           VITE_ACCOUNTS: 'off'
       - run: npm run test:unit
-      - name: Check opening, gameplay, saving and reloading
-        run: npx playwright test tests/integration/square.spec.ts
-      # Cloudflare Pages independently builds pushes through its GitHub App.
-      - name: Find this branch's Cloudflare check
+      - name: Check opening, gameplay, saving and old saves
+        run: npx playwright test --trace off tests/integration/square.spec.ts tests/integration/old_saves.spec.ts
+      # Cloudflare Pages takes at most 20,000 files on the free plan, and every stage adds about 150.
+      - name: Count the website's files
         run: |
-          echo "[Cloudflare build and preview links]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$GITHUB_SHA/checks)" >> "$GITHUB_STEP_SUMMARY"
-      - name: Open the hosted main preview and report its version
+          count=$(find dist -type f | wc -l)
+          echo "The website has $count files; Cloudflare's free limit is 20,000." >> "$GITHUB_STEP_SUMMARY"
+          if [ "$count" -gt 18000 ]; then echo "::warning::$count files: close to Cloudflare's limit of 20,000 (docs/previews.md)."; fi
+      # Cloudflare builds and uploads by itself. This waits for this commit to be online, then plays it there.
+      - name: Check the online preview
         if: github.ref == 'refs/heads/main'
         env:
-          PREVIEW_URL: https://stolen-words-preview-1515884796.pages.dev/
-        continue-on-error: true
+          PREVIEW_SHA: ${{ github.sha }}
+        run: npm run check:preview -- --trace off
+      - name: Say where to play
+        if: always()
         run: |
-          node --input-type=module <<'JS'
-          import { chromium } from 'playwright';
-          import { appendFileSync } from 'node:fs';
-          const url = process.env.PREVIEW_URL;
-          const browser = await chromium.launch({
-            channel: 'chrome',
-            args: ['--use-gl=angle', '--use-angle=swiftshader-webgl', '--enable-unsafe-swiftshader']
-          });
-          try {
-            const page = await browser.newPage();
-            const response = await page.goto(url, { waitUntil: 'domcontentloaded' });
-            if (!response.ok()) throw Error('Preview returned HTTP ' + response.status());
-            await page.waitForFunction(() => window.game?.scene === 'title');
-            await page.keyboard.press('Enter');
-            await page.waitForFunction(() => window.game?.scene === 'play');
-            const sha = (await (await fetch(url + 'preview-commit.txt')).text()).trim();
-            const version = /^[a-f0-9]{40}$/.test(sha) ? sha.slice(0, 7) : 'unknown';
-            const note = sha === process.env.GITHUB_SHA ? 'This build is live.' : 'This run may still be deploying.';
-            console.log('Started the hosted game, version', version);
-            appendFileSync(process.env.GITHUB_STEP_SUMMARY,
-              '\n[Play the main preview](' + url + ') · Version ' + version + '. ' + note + '\n');
-          } finally {
-            await browser.close();
-          }
-          JS
-      - name: Package only the tested website
-        run: tar -czf preview.tar.gz dist
+          case "$GITHUB_REF_NAME" in
+            main) echo "[Play the main preview](https://stolen-words-preview-1515884796.pages.dev/)" ;;
+            preview/*) echo "Cloudflare builds this branch too: [its links]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$GITHUB_SHA/checks)." ;;
+            *) echo "No online preview for this branch. To get one, push it to a branch named preview/... (docs/previews.md)." ;;
+          esac >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
+        if: always() && github.ref == 'refs/heads/main'
         with:
-          name: game-preview
-          path: preview.tar.gz
-          compression-level: 0
-          retention-days: 2
-          if-no-files-found: error
+          name: preview-pictures
+          path: test-results/preview-shots
+          retention-days: 7
+          if-no-files-found: ignore

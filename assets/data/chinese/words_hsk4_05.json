@@ -336,7 +336,7 @@
       "hanzi": "我们得早点儿出门去赶飞机。",
       "pinyin": "Wǒmen děi zǎodiǎnr chūmén qù gǎn fēijī.",
       "meaning": {
-        "vi": "Chúng ta phải ra ngoài sớm một chút để kịp chuyến bay.",
+        "vi": "Chúng ta phải ra khỏi nhà sớm một chút để kịp chuyến bay.",
         "en": "We have to leave early to catch the flight."
       }
     }
@@ -516,7 +516,7 @@
       "hanzi": "要迟到了，你赶快起床吧。",
       "pinyin": "Yào chídào le, nǐ gǎnkuài qǐchuáng ba.",
       "meaning": {
-        "vi": "Sắp muộn rồi, bạn nhanh chóng dậy đi.",
+        "vi": "Sắp muộn rồi, bạn mau dậy đi.",
         "en": "You are going to be late; get up quickly."
       }
     }
@@ -661,7 +661,7 @@
       "pinyin": "Wǒmen kāichē zǒu gāosù gōnglù qù Shànghǎi.",
       "meaning": {
         "vi": "Chúng tôi lái xe đi đường cao tốc đến Thượng Hải.",
-        "en": "We drove on the expressway to Shanghai."
+        "en": "We are driving on the expressway to Shanghai."
       }
     }
   },

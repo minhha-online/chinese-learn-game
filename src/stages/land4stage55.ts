@@ -234,7 +234,7 @@ const FOUR_B: Row = {
 };
 const LINE_B = {
   east: V('很多大城市都在中国东部: nhiều thành phố lớn ở MIỀN ĐÔNG.', '很多大城市都在中国东部: many big cities are in the EAST of China.'), west: V('我想去中国西部旅游: mình muốn đi du lịch MIỀN TÂY.', '我想去中国西部旅游: I want to travel to the WEST of China.'),
-  block: V('很有名的住宅区: một KHU dân cư nổi tiếng.', '很有名的住宅区: a well-known residential AREA.'), town: V('我家住在市区，交通很方便: nhà mình ở KHU TRUNG TÂM.', '我家住在市区，交通很方便: my home is DOWNTOWN.'),
+  block: V('很有名的住宅区: một KHU dân cư nổi tiếng.', '很有名的住宅区: a well-known residential AREA.'), town: V('我家住在市区，交通很方便: nhà mình ở NỘI THÀNH.', '我家住在市区，交通很方便: my home is DOWNTOWN.'),
   suburb: V('住在安静的郊区: sống ở NGOẠI Ô yên tĩnh.', '住在安静的郊区: they live in the quiet SUBURBS.'), street: V('雨后街道变得非常干净: sau mưa ĐƯỜNG PHỐ rất sạch.', '雨后街道变得非常干净: after the rain the STREETS are very clean.'), across: V('学校对面有一家饭店: ĐỐI DIỆN trường có quán ăn.', '学校对面有一家饭店: there is a restaurant ACROSS from the school.'),
 };
 const CALLS_B: Call[] = [
@@ -261,9 +261,9 @@ const doB = acts(() => turnB, ['vltown', 'vlstreet', 'vlsuburb'], 'vllost');
 const actB = (_: string[], right: boolean): void => { doB(right); if (right) turnB++; };
 const ASKS_B: Errand[] = [
   { slots: [['从', '离'], ['郊区', '市区'], ['出发', '不远']], want: ['从', '市区', '出发'], about: ['从', '市区', '出发'], line: lineOf('rv_s55_ask_from'), does: actB,
-    say: V('Tiểu Mãn dẫn đường qua điện thoại. Nhắc lại cho cả bọn: XUẤT PHÁT TỪ KHU TRUNG TÂM!', 'Xiaoman gives the way over the phone. Pass it on: SET OFF FROM DOWNTOWN!'), said: V('Cả bọn đứng giữa mấy tòa nhà cao. Đi tiếp!', 'Here we are between the towers. On we go!'),
-    gag: got => told(got.join(''), `${{ 从: 'Từ', 离: 'Cách' }[got[0]]} ${{ 市区: 'khu trung tâm', 郊区: 'ngoại ô' }[got[1]]} ${{ 出发: 'xuất phát', 不远: 'không xa' }[got[2]]}.`, `${{ 出发: 'Set off', 不远: 'Not far' }[got[2]]}, ${{ 从: 'from', 离: 'at a distance from' }[got[0]]} ${{ 市区: 'downtown', 郊区: 'the suburbs' }[got[1]]}.`, [
-      V('Bát Giới đứng đo khoảng cách, chẳng ai đi đâu cả. TỪ một nơi là 从.', 'Pigsy stands and measures how far it is, and nobody goes anywhere. FROM a place is 从.'), V('Tới tận bìa rừng rồi mới xuất phát, mệt đứt hơi. KHU TRUNG TÂM là 市区.', 'You walk to the edge of the woods just to begin there. DOWNTOWN is 市区.'), V('“Không xa” thì hay rồi, nhưng có đi không? XUẤT PHÁT là 出发.', '“Not far” is nice to know, but are we going? To SET OFF is 出发.')], got, ['从', '市区', '出发']) },
+    say: V('Tiểu Mãn dẫn đường qua điện thoại. Nhắc lại cho cả bọn: XUẤT PHÁT TỪ NỘI THÀNH!', 'Xiaoman gives the way over the phone. Pass it on: SET OFF FROM DOWNTOWN!'), said: V('Cả bọn đứng giữa mấy tòa nhà cao. Đi tiếp!', 'Here we are between the towers. On we go!'),
+    gag: got => told(got.join(''), `${{ 从: 'Từ', 离: 'Cách' }[got[0]]} ${{ 市区: 'nội thành', 郊区: 'ngoại ô' }[got[1]]} ${{ 出发: 'xuất phát', 不远: 'không xa' }[got[2]]}.`, `${{ 出发: 'Set off', 不远: 'Not far' }[got[2]]}, ${{ 从: 'from', 离: 'at a distance from' }[got[0]]} ${{ 市区: 'downtown', 郊区: 'the suburbs' }[got[1]]}.`, [
+      V('Bát Giới đứng đo khoảng cách, chẳng ai đi đâu cả. TỪ một nơi là 从.', 'Pigsy stands and measures how far it is, and nobody goes anywhere. FROM a place is 从.'), V('Tới tận bìa rừng rồi mới xuất phát, mệt đứt hơi. NỘI THÀNH là 市区.', 'You walk to the edge of the woods just to begin there. DOWNTOWN is 市区.'), V('“Không xa” thì hay rồi, nhưng có đi không? XUẤT PHÁT là 出发.', '“Not far” is nice to know, but are we going? To SET OFF is 出发.')], got, ['从', '市区', '出发']) },
   { slots: [['走过', '看见'], ['那条', '这条'], ['街道', '船']], want: ['走过', '这条', '街道'], about: ['走', '这', '街道'], line: lineOf('rv_s55_ask_walk'), does: actB,
     say: V('Trước mặt là con phố vừa được mưa rửa sạch. Dặn cả bọn: ĐI QUA CON PHỐ NÀY!', 'Ahead lies a street, washed clean by the rain. Tell the others: WALK ALONG THIS STREET!'), said: V('Mười hai bước chân, và phố hết. Trước mặt chỉ còn một hàng cây.', 'A dozen steps, and the street ends. Ahead there is only a row of trees.'),
     gag: got => told(got.join(''), `${{ 走过: 'Đi qua', 看见: 'Nhìn thấy' }[got[0]]} ${{ 街道: 'con phố', 船: 'con thuyền' }[got[2]]} ${{ 这条: 'này', 那条: 'kia' }[got[1]]}.`, `${{ 走过: 'Walk along', 看见: 'See' }[got[0]]} ${{ 这条: 'this', 那条: 'that' }[got[1]]} ${{ 街道: 'street', 船: 'boat' }[got[2]]}.`, [
@@ -325,7 +325,7 @@ const TWO: Record<string, Step> = {
   rv_s55b_teach2: yard(teach({
     who: 'tripitaka', next: 'rv_s55b_read',
     list: [
-      { ch: '市', word: '市区', say: V('市 là chợ, là thành phố. 市 + 区 khu: nơi đông nhất, KHU TRUNG TÂM!', '市 is a market, a city. 市 + 区, area: the busiest place, DOWNTOWN!'), does: alone('vltown') },
+      { ch: '市', word: '市区', say: V('市 là chợ, là thành phố. 市 + 区 khu: nơi đông nhất, NỘI THÀNH!', '市 is a market, a city. 市 + 区, area: the busiest place, DOWNTOWN!'), does: alone('vltown') },
       { ch: '郊', word: '郊区', only: PARTS.郊, say: V('交 giao nhau ở bên trái. Viết 阝 vùng đất: chỗ phố giáp ruộng, 郊. 郊 + 区: NGOẠI Ô!', '交, to meet, is on the left. Write 阝, land: where the town meets the fields, 郊. 郊 + 区: the SUBURBS!'), does: alone('vlsuburb') },
       { ch: '街', word: '街道', only: PARTS.街, say: V('彳 và 亍 là hai bên đường. Viết 圭 ở giữa: 街, phố. 街 + 道 đường: ĐƯỜNG PHỐ!', '彳 and 亍 are the two sides of the road. Write 圭 between them: 街. 街 + 道, way: a STREET!'), does: alone('vlstreet') },
       { ch: '对', word: '对面', only: PARTS.对, say: V('又 ở bên trái. Viết 寸: 对, hướng vào nhau. 对 + 面 mặt: mặt đối mặt, ĐỐI DIỆN!', '又 is on the left. Write 寸: 对, turned to each other. 对 + 面, face: face to face, OPPOSITE!'), does: alone('vlacross') },
@@ -351,7 +351,7 @@ const TWO: Record<string, Step> = {
   })),
   rv_s55b_say: yard(counted(() => { turnB = 0; }, errands(beside(askB), {
     who: 'wukong', words: ['从', '市区', '出发', '走', '这', '街道', '郊区', '在', '对面'], whole: true, next: 'rv_s55b_signs',
-    after: V('Từ khu trung tâm, qua con phố, tới ngoại ô: đi đúng đường rồi!', 'From downtown, along the street, to the suburbs: just the right way!'), rounds: ASKS_B,
+    after: V('Từ nội thành, qua con phố, tới ngoại ô: đi đúng đường rồi!', 'From downtown, along the street, to the suburbs: just the right way!'), rounds: ASKS_B,
   }))),
   rv_s55b_signs: yard(impostor({
     who: 'sandy', words: ['东部', '西部', '区', '市区', '郊区', '街道', '对面'], next: 'rv_s55b_ink2',
@@ -379,12 +379,12 @@ const TWO: Record<string, Step> = {
     who: 'tripitaka', words: ['市区', '郊区', '街道', '对面'], hide: true, next: 'rv_s55b_pig',
     get only() { return { 郊: PARTS.郊, 街: PARTS.街, 对: PARTS.对 }; },
     holes: [
-      { hz: '住在市区', at: [2, 3], caption: V('sống ở khu trung tâm', 'live downtown'), line: '市区' },
+      { hz: '住在市区', at: [2, 3], caption: V('sống ở nội thành', 'live downtown'), line: '市区' },
       { hz: '住在郊区', at: [2, 3], caption: V('sống ở ngoại ô', 'live in the suburbs'), line: '郊区' },
       { hz: '街道干净', at: 0, caption: V('đường phố sạch', 'clean streets'), line: '街道' },
       { hz: '学校对面', at: [2, 3], caption: V('đối diện trường học', 'across from the school'), line: '对面' },
     ],
-    say: i => [V('Viết địa chỉ lên bốn phong bì, từ trí nhớ! “Sống ở KHU TRUNG TÂM”: 市, rồi 区.', 'Address four envelopes, from memory! “Live DOWNTOWN”: 市, then 区.'), V('“Sống ở NGOẠI Ô”: 郊, rồi 区.', '“Live in the SUBURBS”: 郊, then 区.'), V('“ĐƯỜNG PHỐ sạch”: chữ đầu, 街.', '“Clean STREETS”: the first character, 街.'), V('“ĐỐI DIỆN trường học”: 对, rồi 面.', '“ACROSS from the school”: 对, then 面.')][i],
+    say: i => [V('Viết địa chỉ lên bốn phong bì, từ trí nhớ! “Sống ở NỘI THÀNH”: 市, rồi 区.', 'Address four envelopes, from memory! “Live DOWNTOWN”: 市, then 区.'), V('“Sống ở NGOẠI Ô”: 郊, rồi 区.', '“Live in the SUBURBS”: 郊, then 区.'), V('“ĐƯỜNG PHỐ sạch”: chữ đầu, 街.', '“Clean STREETS”: the first character, 街.'), V('“ĐỐI DIỆN trường học”: 对, rồi 面.', '“ACROSS from the school”: 对, then 面.')][i],
     after: V('Bốn phong bì, chữ rõ ràng. Gửi thôi!', 'Four envelopes, clear as day. Off they go!'),
   })),
   rv_s55b_pig: yard(readable(lies({

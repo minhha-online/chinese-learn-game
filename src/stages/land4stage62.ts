@@ -243,7 +243,7 @@ const LINE_B = {
   autumn: V('秋天的山里景色美极了: CẢNH SẮC núi mùa thu.', '秋天的山里景色美极了: the VIEW of the hills in autumn.'),
   summit: V('我们站在山顶欣赏着眼前的美景: đứng trên đỉnh ngắm CẢNH ĐẸP.', '我们站在山顶欣赏着眼前的美景: a LOVELY VIEW from the top.'),
   lights: V('夜晚的城市灯光非常美: ánh đèn đêm rất ĐẸP.', '夜晚的城市灯光非常美: the lights are BEAUTIFUL at night.'),
-  bluesea: V('大海真蓝，这里的风景非常美丽: biển xanh, cảnh XINH ĐẸP.', '大海真蓝，这里的风景非常美丽: a blue sea, and LOVELY scenery.'),
+  bluesea: V('大海真蓝，这里的风景非常美丽: biển xanh, cảnh TƯƠI ĐẸP.', '大海真蓝，这里的风景非常美丽: a blue sea, and LOVELY scenery.'),
 };
 const CALLS_B: Call[] = [
   { need: 'crowded', words: ['景区'], short: 'rv_s62_crowded', full: 'rv_s62_crowded_not', meant: LINE_B.crowded },
@@ -352,7 +352,7 @@ const TWO: Record<string, Step> = {
     list: [
       { ch: '景', word: '美景', only: PARTS.景, say: V('日 mặt trời ở trên. Viết 京: 景, nắng chiếu xuống thành cảnh. 美 đẹp + 景: CẢNH ĐẸP!', '日, the sun, is on top. Write 京: 景, a view in the sunlight. 美 + 景: a LOVELY VIEW!'), does: alone('vwsummit') },
       { ch: '美', word: '美', say: V('羊 con cừu + 大 to: 美, ngày xưa cừu to béo là ĐẸP nhất!', '羊, a sheep + 大, big: 美, long ago a big sheep was a BEAUTIFUL sight!'), does: alone('vwlights') },
-      { ch: '丽', word: '美丽', say: V('丽: hai bên cân xứng như đôi sừng hươu. 美 + 丽: XINH ĐẸP!', '丽: two sides that match, like the horns of a deer. 美 + 丽: LOVELY!'), does: alone('vwbluesea') },
+      { ch: '丽', word: '美丽', say: V('丽: hai bên cân xứng như đôi sừng hươu. 美 + 丽: TƯƠI ĐẸP!', '丽: two sides that match, like the horns of a deer. 美 + 丽: LOVELY!'), does: alone('vwbluesea') },
     ],
     after: V('美 đứng một mình cũng được, 美丽 thì nghe văn vẻ hơn!', '美 can stand alone, and 美丽 sounds a little finer!'),
   }), .42),
@@ -381,9 +381,9 @@ const TWO: Record<string, Step> = {
     holes: [
       { hz: '美景', at: 1, caption: V('cảnh đẹp', 'a lovely view'), line: '美景' },
       { hz: '真美', at: 1, caption: V('đẹp thật', 'so beautiful'), line: '美' },
-      { hz: '美丽', at: 1, caption: V('xinh đẹp', 'lovely'), line: '美丽' },
+      { hz: '美丽', at: 1, caption: V('tươi đẹp', 'lovely'), line: '美丽' },
     ],
-    say: i => [V('Viết sổ lưu niệm, từ trí nhớ! “CẢNH ĐẸP”: chữ cuối, 景.', 'Write in the visitors’ book, from memory! “A LOVELY VIEW”: the last character, 景.'), V('“ĐẸP thật”: chữ cuối, 美.', '“So BEAUTIFUL”: the last character, 美.'), V('“XINH ĐẸP”: chữ cuối, 丽.', '“LOVELY”: the last character, 丽.')][i],
+    say: i => [V('Viết sổ lưu niệm, từ trí nhớ! “CẢNH ĐẸP”: chữ cuối, 景.', 'Write in the visitors’ book, from memory! “A LOVELY VIEW”: the last character, 景.'), V('“ĐẸP thật”: chữ cuối, 美.', '“So BEAUTIFUL”: the last character, 美.'), V('“TƯƠI ĐẸP”: chữ cuối, 丽.', '“LOVELY”: the last character, 丽.')][i],
     after: V('Viết đẹp quá! Nhưng tấm thẻ của cổng thì thủng lỗ chỗ.', 'Beautifully written! But the card at the gate is full of holes.'),
   }), .42),
   rv_s62b_card: yard(finishing(CARD, {

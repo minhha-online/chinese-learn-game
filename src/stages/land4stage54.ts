@@ -111,7 +111,7 @@ const ONE: Record<string, Step> = {
   rv_s54a_teach1: yard(teach({
     who: 'sandy', next: 'rv_s54a_read',
     list: [
-      { ch: '啊', word: OH, only: PARTS.啊, say: V('口 cái miệng há ra. Viết 阿: 啊! Đứng đầu câu, đọc ngang giọng, ā: ÔI, giật mình!', '口, a mouth, is open. Write 阿: 啊! At the start of a sentence it is said ā, in the level tone: OH, what a surprise!'), does: alone('wkah') },
+      { ch: '啊', word: OH, only: PARTS.啊, say: V('口 cái miệng há ra. Viết 阿: 啊! Đứng đầu câu, đọc thanh ngang, ā: ÔI, giật mình!', '口, a mouth, is open. Write 阿: 啊! At the start of a sentence it is said ā, in the level tone: OH, what a surprise!'), does: alone('wkah') },
       { ch: '步', word: '步', say: V('止 là bàn chân. Thêm nét của bàn chân kia ở dưới: chân nọ chân kia, 步, một BƯỚC!', '止 is a foot. Add the other foot below: one and then the other, 步, a STEP!'), does: alone('wkstep') },
       { ch: '片', word: '片', say: V('Nửa thân cây xẻ dọc, mỏng và dẹt: 片. Bánh mì, lá cây, tờ giấy: một LÁT, một MIẾNG!', 'Half of a tree, sawn thin and flat: 片. Bread, a leaf, paper: a SLICE, a PIECE!'), does: alone('wkslice') },
       { ch: '土', word: '土', say: V('Mầm cây 十 nhú lên trên mặt đất 一: 土, ĐẤT!', 'A shoot, 十, comes up out of the ground, 一: 土, SOIL!'), does: alone('wksoil') },

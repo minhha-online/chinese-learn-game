@@ -372,7 +372,7 @@
       "hanzi": "我们在地铁站的入口处等你。",
       "pinyin": "Wǒmen zài dìtiězhàn de rùkǒu chù děng nǐ.",
       "meaning": {
-        "vi": "Chúng tôi đợi bạn ở chỗ lối vào ga tàu điện ngầm.",
+        "vi": "Chúng tôi đợi bạn ở lối vào ga tàu điện ngầm.",
         "en": "We will wait for you at the entrance of the subway station."
       }
     }
@@ -706,7 +706,7 @@
     "hanzi": "身份证",
     "pinyin": "shēnfènzhèng",
     "meaning": {
-      "vi": "căn cước công dân; chứng minh thư",
+      "vi": "căn cước; căn cước công dân; chứng minh thư",
       "en": "ID card; identity card"
     },
     "hsk_level": 4,
@@ -714,7 +714,7 @@
       "hanzi": "办理银行卡需要带身份证。",
       "pinyin": "Bànlǐ yínhángkǎ xūyào dài shēnfènzhèng.",
       "meaning": {
-        "vi": "Làm thẻ ngân hàng cần mang theo căn cước công dân.",
+        "vi": "Làm thẻ ngân hàng cần mang theo căn cước.",
         "en": "You need to bring your ID card to apply for a bank card."
       }
     }

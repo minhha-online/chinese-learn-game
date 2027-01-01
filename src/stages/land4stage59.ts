@@ -244,7 +244,7 @@ const LINE_B = {
   visa: V('下个月出国前我要办好签证: trước khi xuất ngoại phải làm xong THỊ THỰC.', '下个月出国前我要办好签证: get the VISA before going abroad.'),
   embassy: V('他明天要去使馆办理签证: mai anh ấy tới ĐẠI SỨ QUÁN.', '他明天要去使馆办理签证: he goes to the EMBASSY tomorrow.'),
   form: V('请在表格上填写你的姓名和国籍: điền họ tên và QUỐC TỊCH.', '请在表格上填写你的姓名和国籍: fill in your name and NATIONALITY.'),
-  abroad: V('明天我们要去国际机场接朋友: mai ra sân bay QUỐC TẾ đón bạn.', '明天我们要去国际机场接朋友: to the INTERNATIONAL airport, to meet a friend.'),
+  abroad: V('明天我们要去国际机场接朋友: mai ra sân bay QUỐC TẾ đón một người bạn.', '明天我们要去国际机场接朋友: to the INTERNATIONAL airport, to meet a friend.'),
   capital: V('北京是中国的首都: Bắc Kinh là THỦ ĐÔ của Trung Quốc.', '北京是中国的首都: Beijing is the CAPITAL of China.'),
   asia: V('中国和越南都是亚洲国家: Trung Quốc và Việt Nam đều thuộc CHÂU Á.', '中国和越南都是亚洲国家: China and Vietnam are both in ASIA.'),
 };

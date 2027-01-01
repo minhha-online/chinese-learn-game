@@ -54,7 +54,7 @@ const FOUR_A: Row = {
   ticket: one(3, 'vtticket', 'Tấm vé tàu trên màn hình, có dấu xanh: 在网上订了火车票.', 'A train ticket on a screen, with a green tick: 在网上订了火车票.', .9),
 };
 const LINE_A = {
-  station: V('这家旅馆离火车站很近: KHÁCH SẠN này gần ga tàu.', '这家旅馆离火车站很近: this HOTEL is near the station.'),
+  station: V('这家旅馆离火车站很近: NHÀ TRỌ này gần ga tàu.', '这家旅馆离火车站很近: this HOTEL is near the station.'),
   checkin: V('下午两点可以办理入住吗: hai giờ chiều NHẬN PHÒNG được không?', '下午两点可以办理入住吗: can I CHECK IN at two?'),
   ticket: V('我已经在网上订了火车票: tôi ĐẶT vé tàu trên mạng rồi.', '我已经在网上订了火车票: I BOOKED the ticket online.'),
   meet: V('我们定好明天上午九点见面: chúng tôi ĐỊNH giờ gặp là chín giờ.', '我们定好明天上午九点见面: we FIXED nine o’clock.'),
@@ -110,7 +110,7 @@ const RINGS: Told<Date>[] = [
   { need: 'room', key: 'rv_s60_day_room', words: ['订'], meant: V('她在网上订了八号的房间: ĐẶT phòng cho mùng 8.', '她在网上订了八号的房间: she BOOKED a room for the 8th.'), said: V('Phòng mùng 8 có chủ rồi! Điện thoại lại reo.', 'That room is taken on the 8th! And the phone rings again.') },
   { need: 'date', key: 'rv_s60_day_date', words: ['定', '大厅'], meant: V('我们定好三号在大厅见面: ĐỊNH ngày mùng 3 gặp ở SẢNH.', '我们定好三号在大厅见面: they FIXED the 3rd, in the LOBBY.'), said: V('Có hẹn thôi, không cần giường! Nghe tiếp.', 'Only a meeting, and no bed needed! Listen on.') },
   { need: 'bed', key: 'rv_s60_day_bed', words: ['订'], meant: V('我订了三号的房间: ĐẶT phòng cho mùng 3.', '我订了三号的房间: I BOOKED a room for the 3rd.'), said: V('Trải ga giường mùng 3! Còn cuộc gọi cuối.', 'Clean sheets for the 3rd! One last call.') },
-  { need: 'talk', key: 'rv_s60_day_talk', words: ['定', '旅馆'], meant: V('那就定八号吧，在旅馆门口见面: ĐỊNH mùng 8, gặp ở cửa KHÁCH SẠN.', '那就定八号吧，在旅馆门口见面: they FIX the 8th, at the door of the INN.'), said: V('', '') },
+  { need: 'talk', key: 'rv_s60_day_talk', words: ['定', '旅馆'], meant: V('那就定八号吧，在旅馆门口见面: ĐỊNH mùng 8, gặp ở cửa NHÀ TRỌ.', '那就定八号吧，在旅馆门口见面: they FIX the 8th, at the door of the INN.'), said: V('', '') },
 ];
 
 const ONE: Record<string, Step> = {
@@ -122,7 +122,7 @@ const ONE: Record<string, Step> = {
   rv_s60a_teach1: yard(teach({
     who: 'sandy', next: 'rv_s60a_signs',
     list: [
-      { ch: '旅', word: '旅馆', only: PARTS.旅, say: V('方 lá cờ ở bên trái. Viết đoàn người đi theo cờ: 旅, đi xa. 旅 + 馆 nhà: KHÁCH SẠN!', '方, a flag, is on the left. Write the people who follow it: 旅, to travel. 旅 + 馆, a house: a HOTEL!'), does: alone('vtstation') },
+      { ch: '旅', word: '旅馆', only: PARTS.旅, say: V('方 lá cờ ở bên trái. Viết đoàn người đi theo cờ: 旅, đi xa. 旅 + 馆 nhà: NHÀ TRỌ!', '方, a flag, is on the left. Write the people who follow it: 旅, to travel. 旅 + 馆, a house: a HOTEL!'), does: alone('vtstation') },
       { ch: '住', word: '入住', say: V('亻 người + 主 chủ: 住, ở. 入 vào + 住: NHẬN PHÒNG!', '亻, a person + 主, a master: 住, to live. 入, to enter + 住: to CHECK IN!'), does: alone('vtcheckin') },
       { ch: '订', word: '订', say: V('讠 lời nói + 丁 cái đinh: 订, ĐẶT TRƯỚC. Vé, phòng, món ăn thì dùng chữ này!', '讠, words + 丁, a nail: 订, to BOOK. Use it for tickets, rooms and meals!'), does: alone('vtticket') },
       { ch: '定', word: '定', only: PARTS.定, say: V('宀 mái nhà ở trên. Viết bàn chân đứng yên: 定, ĐỊNH. Ngày, giờ thì dùng chữ này!', '宀, a roof, is on top. Write the foot that stands still: 定, to FIX. Use it for a day or an hour!'), does: alone('vtmeet') },
@@ -160,12 +160,12 @@ const ONE: Record<string, Step> = {
     who: 'tripitaka', words: ['旅馆', '入住', '订', '定'], trace: true, hide: true, next: 'rv_s60a_teach2',
     get only() { return { 旅: PARTS.旅, 定: PARTS.定 }; },
     holes: [
-      { hz: '旅馆', at: 0, caption: V('khách sạn', 'a hotel'), line: '旅馆' },
+      { hz: '旅馆', at: 0, caption: V('nhà trọ', 'a hotel'), line: '旅馆' },
       { hz: '入住', at: 1, caption: V('nhận phòng', 'to check in'), line: '入住' },
       { hz: '订票', at: 0, caption: V('đặt vé', 'to book a ticket'), line: '订' },
       { hz: '定时间', at: 0, caption: V('định giờ', 'to fix a time'), line: '定' },
     ],
-    say: i => [V('Nước mưa làm nhòe cuốn sổ! “KHÁCH SẠN”: chữ đầu, 旅.', 'Rain has washed the book! “A HOTEL”: the first character, 旅.'), V('“NHẬN PHÒNG”: chữ cuối, 住.', '“To CHECK IN”: the last character, 住.'), V('“ĐẶT vé”: chữ đầu, 订.', '“To BOOK a ticket”: the first character, 订.'), V('“ĐỊNH giờ”: chữ đầu, 定.', '“To FIX a time”: the first character, 定.')][i],
+    say: i => [V('Nước mưa làm nhòe cuốn sổ! “NHÀ TRỌ”: chữ đầu, 旅.', 'Rain has washed the book! “A HOTEL”: the first character, 旅.'), V('“NHẬN PHÒNG”: chữ cuối, 住.', '“To CHECK IN”: the last character, 住.'), V('“ĐẶT vé”: chữ đầu, 订.', '“To BOOK a ticket”: the first character, 订.'), V('“ĐỊNH giờ”: chữ đầu, 定.', '“To FIX a time”: the first character, 定.')][i],
     after: V('Sổ rõ chữ rồi. Nhưng trên tường còn ba tấm biển trống!', 'The book is clear. But there are three blank plates on the wall!'),
   })),
   rv_s60a_teach2: yard(teach({

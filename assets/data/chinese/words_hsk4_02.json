@@ -462,7 +462,7 @@
       "hanzi": "我们每天乘地铁去上班。",
       "pinyin": "Wǒmen měitiān chéng dìtiě qù shàngbān.",
       "meaning": {
-        "vi": "Hằng ngày chúng tôi đi tàu điện ngầm đi làm.",
+        "vi": "Hằng ngày chúng tôi đi làm bằng tàu điện ngầm.",
         "en": "We take the subway to work every day."
       }
     }
@@ -580,7 +580,7 @@
     "hanzi": "车位",
     "pinyin": "chēwèi",
     "meaning": {
-      "vi": "chỗ đậu xe; chỗ đỗ xe",
+      "vi": "chỗ đỗ xe; chỗ đậu xe",
       "en": "parking space"
     },
     "hsk_level": 4,
@@ -588,7 +588,7 @@
       "hanzi": "商场下面有很多车位。",
       "pinyin": "Shāngchǎng xiàmian yǒu hěn duō chēwèi.",
       "meaning": {
-        "vi": "Bên dưới trung tâm thương mại có rất nhiều chỗ đậu xe.",
+        "vi": "Bên dưới trung tâm thương mại có rất nhiều chỗ đỗ xe.",
         "en": "There are many parking spaces under the shopping mall."
       }
     }
@@ -606,7 +606,7 @@
       "hanzi": "你来得太迟了，电影已经开始了。",
       "pinyin": "Nǐ lái de tài chí le, diànyǐng yǐjīng kāishǐ le.",
       "meaning": {
-        "vi": "Bạn đến muộn quá rồi, phim đã bắt đầu chiếu rồi.",
+        "vi": "Bạn đến muộn quá, phim bắt đầu chiếu rồi.",
         "en": "You came too late; the movie has already started."
       }
     }

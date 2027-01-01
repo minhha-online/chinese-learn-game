@@ -53,7 +53,7 @@ const FOUR_A: Row = {
 const LINE_A = {
   sub: V('坐地铁出行非常方便: ĐI LẠI bằng tàu điện ngầm rất tiện.', '坐地铁出行非常方便: TRAVELING by subway is very convenient.'),
   coach: V('我们坐大巴去机场吧: đi XE KHÁCH ra sân bay.', '我们坐大巴去机场吧: let’s take a COACH to the airport.'),
-  work: V('我们每天乘地铁去上班: hằng ngày ĐI tàu điện ngầm đi làm.', '我们每天乘地铁去上班: we TAKE the subway to work every day.'),
+  work: V('我们每天乘地铁去上班: hằng ngày ĐI tàu điện ngầm tới chỗ làm.', '我们每天乘地铁去上班: we TAKE the subway to work every day.'),
   park: V('可以乘坐公交车去公园: có thể ĐI BẰNG xe buýt tới công viên.', '可以乘坐公交车去公园: you can TAKE a bus to the park.'),
   many: V('地铁里有很多乘客: trong tàu có rất nhiều HÀNH KHÁCH.', '地铁里有很多乘客: there are many PASSENGERS on the subway.'),
   seller: V('问一下门口的售票员: hỏi NHÂN VIÊN BÁN VÉ ở cửa.', '问一下门口的售票员: ask the TICKET SELLER at the entrance.'),
@@ -244,7 +244,7 @@ const LINE_B = {
   meet: V('在地铁站的入口处等你: đợi bạn ở LỐI VÀO ga.', '在地铁站的入口处等你: we will wait at the ENTRANCE of the station.'),
   exit: V('出口就在前面右边: LỐI RA ở phía trước, bên phải.', '出口就在前面右边: the EXIT is ahead, on the right.'),
   change: V('要在这里换乘地铁: phải CHUYỂN sang tàu điện ngầm ở đây.', '要在这里换乘地铁: you need to TRANSFER to the subway here.'),
-  bullet: V('坐动车去杭州旅游: đi TÀU CAO TỐC tới Hàng Châu.', '坐动车去杭州旅游: we take a HIGH-SPEED TRAIN to Hangzhou.'),
+  bullet: V('坐动车去杭州旅游: đi TÀU NHANH D tới Hàng Châu.', '坐动车去杭州旅游: we take a HIGH-SPEED TRAIN to Hangzhou.'),
 };
 const CALLS_B: Call[] = [
   { need: 'row', words: ['排'], short: 'rv_s56_row', full: 'rv_s56_row_not', meant: LINE_B.row },
@@ -278,9 +278,9 @@ const ASKS_B: Errand[] = [
     gag: got => told(got.join(''), `${{ 请坐: 'Mời ngồi', 别坐: 'Đừng ngồi' }[got[0]]} ${{ 排: 'hàng', 天: 'ngày' }[got[2]]} ${{ 第一: 'đầu tiên', 最后一: 'cuối cùng' }[got[1]]}.`, `${{ 请坐: 'Please sit in', 别坐: 'Don’t sit in' }[got[0]]} the ${{ 第一: 'first', 最后一: 'last' }[got[1]]} ${{ 排: 'row', 天: 'day' }[got[2]]}.`, [
       V('Bà cụ giật mình, đứng luôn cả chuyến. MỜI NGỒI là 请坐.', 'She gives a start, and stands the whole way. PLEASE SIT is 请坐.'), V('Từ hàng cuối bà chỉ thấy gáy của Bát Giới. ĐẦU TIÊN là 第一.', 'From the last row she sees nothing but the back of Pigsy’s neck. FIRST is 第一.'), V('Ngồi lên một ngày? Bát Giới ngồi lên tờ lịch. Một HÀNG ghế là 排.', 'Sit on a day? Pigsy sits down on the calendar. A ROW is 排.')], got, ['请坐', '第一', '排']) },
   { slots: [['在这里', '在那里'], ['换乘', '打扫'], ['动车', '出租车']], want: ['在这里', '换乘', '动车'], about: ['在', '这里', '换乘', '动车'], line: lineOf('rv_s56_ask_change'), does: actB,
-    say: V('Người bán vé chỉ sang đường ray bên cạnh. Báo cho cả bọn: CHUYỂN SANG TÀU CAO TỐC Ở ĐÂY!', 'The conductor points to the next track. Tell everybody: CHANGE TO THE HIGH-SPEED TRAIN HERE!'),
-    gag: got => told(got.join(''), `${{ 换乘: 'Chuyển sang', 打扫: 'Quét dọn' }[got[1]]} ${{ 动车: 'tàu cao tốc', 出租车: 'taxi' }[got[2]]} ${{ 在这里: 'ở đây', 在那里: 'ở kia' }[got[0]]}.`, `${{ 换乘: 'Change to', 打扫: 'Clean' }[got[1]]} the ${{ 动车: 'high-speed train', 出租车: 'taxi' }[got[2]]} ${{ 在这里: 'here', 在那里: 'over there' }[got[0]]}.`, [
-      V('Cả bọn chạy sang đằng kia, tàu ở đằng này chạy mất. Ở ĐÂY là 在这里.', 'We run over there, and the train leaves from over here. HERE is 在这里.'), V('Bát Giới được phát một cây chổi, quét đủ mười sáu toa. CHUYỂN TÀU là 换乘.', 'Pigsy is given a broom, and sweeps all sixteen cars. To TRANSFER is 换乘.'), V('Sáu người chui vào một chiếc taxi, cái cào thò ra ngoài. TÀU CAO TỐC là 动车.', 'All of us squeeze into one taxi, with the rake out of the window. A HIGH-SPEED TRAIN is 动车.')], got, ['在这里', '换乘', '动车']) },
+    say: V('Người bán vé chỉ sang đường ray bên cạnh. Báo cho cả bọn: CHUYỂN SANG TÀU NHANH D Ở ĐÂY!', 'The conductor points to the next track. Tell everybody: CHANGE TO THE HIGH-SPEED TRAIN HERE!'),
+    gag: got => told(got.join(''), `${{ 换乘: 'Chuyển sang', 打扫: 'Quét dọn' }[got[1]]} ${{ 动车: 'tàu nhanh D', 出租车: 'taxi' }[got[2]]} ${{ 在这里: 'ở đây', 在那里: 'ở kia' }[got[0]]}.`, `${{ 换乘: 'Change to', 打扫: 'Clean' }[got[1]]} the ${{ 动车: 'high-speed train', 出租车: 'taxi' }[got[2]]} ${{ 在这里: 'here', 在那里: 'over there' }[got[0]]}.`, [
+      V('Cả bọn chạy sang đằng kia, tàu ở đằng này chạy mất. Ở ĐÂY là 在这里.', 'We run over there, and the train leaves from over here. HERE is 在这里.'), V('Bát Giới được phát một cây chổi, quét đủ mười sáu toa. CHUYỂN TÀU là 换乘.', 'Pigsy is given a broom, and sweeps all sixteen cars. To TRANSFER is 换乘.'), V('Sáu người chui vào một chiếc taxi, cái cào thò ra ngoài. TÀU NHANH D là 动车.', 'All of us squeeze into one taxi, with the rake out of the window. A HIGH-SPEED TRAIN is 动车.')], got, ['在这里', '换乘', '动车']) },
 ];
 
 /** The arrow over a door says which way it goes, wherever it stands and whichever way the line is turned. */
@@ -356,7 +356,7 @@ const TWO: Record<string, Step> = {
     list: [
       { ch: '出', word: '出口', say: V('出 như chồi cây đâm ra khỏi đất. 出 + 口 cửa: LỐI RA!', '出 is like a shoot that breaks out of the ground. 出 + 口, an opening: the EXIT!'), does: alone('vmexit') },
       { ch: '换', word: '换乘', only: PARTS.换, say: V('扌 bàn tay ở bên trái. Viết 奂 cho âm: 换, đổi. 换 + 乘 đi xe: CHUYỂN TÀU!', '扌, a hand, is on the left. Write 奂 for the sound: 换, to change. 换 + 乘, to ride: to TRANSFER!'), does: alone('vmchange') },
-      { ch: '动', word: '动车', say: V('云 mây và 力 sức: 动, chuyển động. 动 + 车: TÀU CAO TỐC!', '云, a cloud, and 力, strength: 动, to move. 动 + 车: a HIGH-SPEED TRAIN!'), does: alone('vmbullet') },
+      { ch: '动', word: '动车', say: V('云 mây và 力 sức: 动, chuyển động. 动 + 车: TÀU NHANH D!', '云, a cloud, and 力, strength: 动, to move. 动 + 车: a HIGH-SPEED TRAIN!'), does: alone('vmbullet') },
     ],
     after: V('入口 vào, 出口 ra, 换乘 thì sang tàu khác!', '入口 is in, 出口 is out, and 换乘 is on to another train!'),
   })),
@@ -386,9 +386,9 @@ const TWO: Record<string, Step> = {
     holes: [
       { hz: '出口', at: [0, 1], caption: V('lối ra', 'exit'), line: '出口' },
       { hz: '换乘', at: [0, 1], caption: V('chuyển tàu', 'to transfer'), line: '换乘' },
-      { hz: '坐动车', at: [1, 2], caption: V('đi tàu cao tốc', 'to take a high-speed train'), line: '动车' },
+      { hz: '坐动车', at: [1, 2], caption: V('đi tàu nhanh D', 'to take a high-speed train'), line: '动车' },
     ],
-    say: i => [V('Viết lại tấm vé Bát Giới ăn mất, từ trí nhớ! “LỐI RA”: 出, rồi 口.', 'Write the ticket again that Pigsy ate, from memory! “EXIT”: 出, then 口.'), V('“CHUYỂN TÀU”: 换, rồi 乘.', '“To TRANSFER”: 换, then 乘.'), V('“Đi TÀU CAO TỐC”: 动, rồi 车.', '“To take a HIGH-SPEED TRAIN”: 动, then 车.')][i],
+    say: i => [V('Viết lại tấm vé Bát Giới ăn mất, từ trí nhớ! “LỐI RA”: 出, rồi 口.', 'Write the ticket again that Pigsy ate, from memory! “EXIT”: 出, then 口.'), V('“CHUYỂN TÀU”: 换, rồi 乘.', '“To TRANSFER”: 换, then 乘.'), V('“Đi TÀU NHANH D”: 动, rồi 车.', '“To take a HIGH-SPEED TRAIN”: 动, then 车.')][i],
     after: V('Tấm vé mới toanh. Cách! Người soát vé bấm một lỗ tròn.', 'A brand new ticket. Click! It is punched, with one round hole.'),
   })),
   rv_s56b_gates: yard(finishing(GATES, {
@@ -425,8 +425,8 @@ const LINE_C = {
   list: V('把要买的东西都列在纸上了: đã LIỆT KÊ lên giấy.', '把要买的东西都列在纸上了: I have LISTED it all on paper.'),
   crowd: V('机场里的旅客特别多: sân bay rất đông HÀNH KHÁCH.', '机场里的旅客特别多: there are many TRAVELERS at the airport.'),
   arrive: V('下午三点到达目的地: ba giờ chiều tới ĐIỂM ĐẾN.', '下午三点到达目的地: we get to the DESTINATION at three.'),
-  sheet: V('做好了下周的工作时间表: đã làm xong LỊCH TRÌNH tuần sau.', '做好了下周的工作时间表: the SCHEDULE for next week is ready.'),
-  notice: V('老师通知大家明天不考试: cô giáo THÔNG BÁO mai không kiểm tra.', '老师通知大家明天不考试: the teacher NOTIFIED everyone, no exam tomorrow.'),
+  sheet: V('做好了下周的工作时间表: đã làm xong LỊCH làm việc tuần sau.', '做好了下周的工作时间表: the SCHEDULE for next week is ready.'),
+  notice: V('老师通知大家明天不考试: cô giáo THÔNG BÁO mai không thi.', '老师通知大家明天不考试: the teacher NOTIFIED everyone, no exam tomorrow.'),
 };
 const CALLS_C: Call[] = [
   { need: 'crowd', words: ['旅客'], short: 'rv_s56_crowd', full: 'rv_s56_crowd_not', meant: LINE_C.crowd },
@@ -474,7 +474,7 @@ const HALTS: Spot<Halt>[] = [
 const CALLED: Told<Halt>[] = [
   { need: 'school', key: 'rv_s56_stop_school', words: ['趟'], meant: V('这趟车八点到学校: CHUYẾN xe này tám giờ tới trường.', '这趟车八点到学校: this BUS gets to the school at eight.'), said: V('Tám giờ, trường học! Đèn trạm đầu tiên sáng lên.', 'Eight o’clock, the school! The first stop lights up.') },
   { need: 'hospital', key: 'rv_s56_stop_hospital', words: ['旅客'], meant: V('旅客可以在医院下车: HÀNH KHÁCH có thể xuống ở bệnh viện.', '旅客可以在医院下车: TRAVELERS can get off at the hospital.'), said: V('Chín giờ, bệnh viện! Nghe tiếp.', 'Nine o’clock, the hospital! Listen on.') },
-  { need: 'park', key: 'rv_s56_stop_park', words: ['时间表'], meant: V('请看时间表，十点到公园: theo LỊCH TRÌNH, mười giờ tới công viên.', '请看时间表，十点到公园: by the TIMETABLE, we get to the park at ten.'), said: V('Mười giờ, công viên! Chỉ còn một trạm.', 'Ten o’clock, the park! There is only one left.') },
+  { need: 'park', key: 'rv_s56_stop_park', words: ['时间表'], meant: V('请看时间表，十点到公园: theo BẢNG GIỜ, mười giờ tới công viên.', '请看时间表，十点到公园: by the TIMETABLE, we get to the park at ten.'), said: V('Mười giờ, công viên! Chỉ còn một trạm.', 'Ten o’clock, the park! There is only one left.') },
   { need: 'last', key: 'rv_s56_stop_last', words: ['目的地'], meant: V('目的地没有名字: ĐIỂM ĐẾN không có tên.', '目的地没有名字: the DESTINATION has no name.'), said: V('', '') },
 ];
 
@@ -489,7 +489,7 @@ const THREE: Record<string, Step> = {
     list: [
       { ch: '趟', word: '趟', only: PARTS.趟, say: V('走 đi ở bên trái. Viết 尚 cho âm: 趟, đi rồi về, một CHUYẾN!', '走, to walk, is on the left. Write 尚 for the sound: 趟, there and back, one TRIP!'), does: alone('vmbank') },
       { ch: '列', word: '列', say: V('歹 bên trái, con dao 刂 bên phải: chia ra từng dòng, 列, LIỆT KÊ!', '歹 is on the left, and a knife, 刂, on the right: cut it into lines, 列, to LIST!'), does: alone('vmlist') },
-      { ch: '旅', word: '旅客', only: PARTS.旅, say: V('方 ở bên trái. Viết phần còn lại, đoàn người dưới lá cờ: 旅, đi xa. 旅 + 客: LỮ KHÁCH!', '方 is on the left. Write the rest, people under a flag: 旅, to journey. 旅 + 客: a TRAVELER!'), does: alone('vmcrowd') },
+      { ch: '旅', word: '旅客', only: PARTS.旅, say: V('方 ở bên trái. Viết phần còn lại, đoàn người dưới lá cờ: 旅, đi xa. 旅 + 客: HÀNH KHÁCH!', '方 is on the left. Write the rest, people under a flag: 旅, to journey. 旅 + 客: a TRAVELER!'), does: alone('vmcrowd') },
     ],
     after: V('乘客 là khách trên xe, 旅客 là khách đường xa!', '乘客 are those on board, and 旅客 are those on a journey!'),
   })),
@@ -527,9 +527,9 @@ const THREE: Record<string, Step> = {
     holes: [
       { hz: '去一趟', at: 2, caption: V('đi một chuyến', 'to make a trip'), line: '趟' },
       { hz: '列出来', at: 0, caption: V('liệt kê ra', 'to list'), line: '列' },
-      { hz: '旅客', at: [0, 1], caption: V('lữ khách', 'traveler'), line: '旅客' },
+      { hz: '旅客', at: [0, 1], caption: V('hành khách', 'traveler'), line: '旅客' },
     ],
-    say: i => [V('Mưa rửa trôi chữ! “Đi một CHUYẾN”: chữ cuối, 趟.', 'The rain washes the words away! “To make a TRIP”: the last character, 趟.'), V('“LIỆT KÊ ra”: chữ đầu, 列.', '“To LIST”: the first character, 列.'), V('“LỮ KHÁCH”: 旅, rồi 客.', '“TRAVELER”: 旅, then 客.')][i],
+    say: i => [V('Mưa rửa trôi chữ! “Đi một CHUYẾN”: chữ cuối, 趟.', 'The rain washes the words away! “To make a TRIP”: the last character, 趟.'), V('“LIỆT KÊ ra”: chữ đầu, 列.', '“To LIST”: the first character, 列.'), V('“HÀNH KHÁCH”: 旅, rồi 客.', '“TRAVELER”: 旅, then 客.')][i],
     after: V('Viết nhanh hơn mưa! Làm tiếp cái bảng.', 'You write faster than it rains! Now for the table.'),
   })),
   rv_s56c_teach2: yard(teach({
