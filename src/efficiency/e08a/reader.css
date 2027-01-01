@@ -1,0 +1,9 @@
+/* E08A: every rule inside .e08. */
+.e08 { max-width: 24rem; margin: 0 auto; text-align: center; }
+.e08 .e08-art { width: 100%; max-height: 40vh; object-fit: contain; }
+.e08 .e08-zh { font-size: 1.75rem; }
+.e08 .e08-word { font: inherit; border: 0; border-bottom: 2px dotted currentColor; background: none; color: inherit; padding: 0.15rem; margin: 0 0.1rem; cursor: pointer; }
+.e08 .e08-word[aria-pressed='true'] { background: #ffe9a8; color: #222; }
+.e08 .e08-note { min-height: 1.5em; }
+.e08 .e08-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.e08 .e08-actions button { min-height: 2.75rem; padding: 0 0.75rem; cursor: pointer; }

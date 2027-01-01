@@ -1,0 +1,5 @@
+[
+  { "pageId": "a1", "book": "a", "order": 1, "needsStage": 1, "zh": "人很小。", "words": [{ "id": "w-person", "text": "人", "py": "rén", "meaning": { "vi": "người", "en": "person" } }, { "id": "w-small", "text": "小", "py": "xiǎo", "meaning": { "vi": "nhỏ", "en": "small" } }], "meaning": { "vi": "Người thì nhỏ.", "en": "People are small." }, "art": "one", "alt": { "vi": "Một người nhỏ.", "en": "A small person." }, "playback": "one" },
+  { "pageId": "a2", "book": "a", "order": 2, "needsStage": 1, "zh": "天很大。", "words": [{ "id": "w-sky", "text": "天", "py": "tiān", "meaning": { "vi": "trời", "en": "sky" } }], "meaning": { "vi": "Trời thì lớn.", "en": "The sky is big." }, "art": "two", "alt": { "vi": "Bầu trời rộng.", "en": "A wide sky." } },
+  { "pageId": "b1", "book": "b", "order": 1, "needsStage": 4, "zh": "我喝茶。", "words": [{ "id": "w-drink", "text": "喝", "py": "hē", "meaning": { "vi": "uống", "en": "drink" } }], "meaning": { "vi": "Tôi uống trà.", "en": "I drink tea." }, "art": "three", "alt": { "vi": "Một chén trà.", "en": "A cup of tea." } }
+]
