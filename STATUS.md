@@ -248,7 +248,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Owner | Status | What is left |
 |---|---|---|---|
-| [Cloudflare Pages previews](docs/previews.md) | Codex, 2027-01-01 | blocked | [Main preview](https://preview-main.chinese-learn-game-1515884796.pages.dev/) is live. Chromium opened the title screen and started the game. Automatic uploads still need the two Actions secrets. |
+| [Cloudflare Pages previews](docs/previews.md) | doing | Claude, 2027-01-01 (taken over from Codex at the person's request) | Guest-only guard, a fuller check of the live preview, a quick command for changed tests, and the docs. [Main preview](https://stolen-words-preview-1515884796.pages.dev/) now uploads by itself. |
 | [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`2d796ed`). Not checked: by a person, on a real phone, Vietnamese wording |
