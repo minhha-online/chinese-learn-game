@@ -1,0 +1,891 @@
+{
+  "commit": "2ccdcc7c8b0633a0dff22a3960677bfbd613d431",
+  "browser": "159.0.8154.112",
+  "os": "Linux 6.18.44-fc-v5796 x64",
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "cores": 4,
+    "memoryGB": 16
+  },
+  "rendering": "software (SwiftShader): figures show trends, not a phone",
+  "device": {
+    "name": "phone",
+    "viewport": {
+      "width": 360,
+      "height": 740
+    },
+    "deviceScaleFactor": 2,
+    "isMobile": true,
+    "hasTouch": true
+  },
+  "cpuThrottle": 1,
+  "networkThrottle": "none (local server)",
+  "query": "none",
+  "build": {
+    "files": 12935,
+    "bytes": 259496128,
+    "js": 40485586,
+    "fonts": 87460,
+    "audio": 218885181
+  },
+  "audioStartMs": "unavailable",
+  "inputLatencyMs": "unavailable",
+  "runs": 3,
+  "seconds": 4,
+  "scenarios": {
+    "title": {
+      "quest": "intro",
+      "gzipBytes": 7649296,
+      "largest": [
+        {
+          "file": "assets/main-DZ0zU2rJ.js",
+          "bytes": 13517324,
+          "gzipBytes": 4904588
+        },
+        {
+          "file": "assets/4-Bpw07N4A.js",
+          "bytes": 2961088,
+          "gzipBytes": 1182156
+        },
+        {
+          "file": "assets/3-Dhw5u4sW.js",
+          "bytes": 1761723,
+          "gzipBytes": 706196
+        },
+        {
+          "file": "assets/1-CJiV4LQV.js",
+          "bytes": 1109111,
+          "gzipBytes": 442250
+        },
+        {
+          "file": "assets/2-drU9i-Si.js",
+          "bytes": 793624,
+          "gzipBytes": 319246
+        }
+      ],
+      "cold": {
+        "usableMs": {
+          "median": 676,
+          "min": 661,
+          "max": 678,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1628,
+          "min": 1598,
+          "max": 1634,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.69999999999982,
+          "min": 66.69999999999982,
+          "max": 66.70000000000027,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.39999999999964,
+          "min": 83.30000000000018,
+          "max": 83.40000000000009,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000055,
+          "min": 83.40000000000009,
+          "max": 83.40000000000055,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 63,
+          "min": 60,
+          "max": 63,
+          "n": 3
+        },
+        "requests": {
+          "median": 20,
+          "min": 20,
+          "max": 20,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 20259647,
+          "min": 20259647,
+          "max": 20259647,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20253647,
+          "min": 20253647,
+          "max": 20253647,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 103571877,
+          "min": 103220569,
+          "max": 112510429,
+          "n": 3
+        }
+      },
+      "warm": {
+        "usableMs": {
+          "median": 533,
+          "min": 523,
+          "max": 534,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1609,
+          "min": 1548,
+          "max": 1638,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.69999999999982,
+          "min": 66.69999999999982,
+          "max": 66.69999999999982,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.40000000000009,
+          "min": 83.30000000000018,
+          "max": 83.40000000000009,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000055,
+          "min": 83.40000000000055,
+          "max": 100,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 64,
+          "min": 62,
+          "max": 64,
+          "n": 3
+        },
+        "requests": {
+          "median": 20,
+          "min": 20,
+          "max": 20,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 13529426,
+          "min": 13529426,
+          "max": 13529426,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20253647,
+          "min": 20253647,
+          "max": 20253647,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 159447818,
+          "min": 158790594,
+          "max": 159523674,
+          "n": 3
+        }
+      },
+      "errors": []
+    },
+    "well": {
+      "quest": "fetch",
+      "gzipBytes": 7649296,
+      "largest": [
+        {
+          "file": "assets/main-DZ0zU2rJ.js",
+          "bytes": 13517324,
+          "gzipBytes": 4904588
+        },
+        {
+          "file": "assets/4-Bpw07N4A.js",
+          "bytes": 2961088,
+          "gzipBytes": 1182156
+        },
+        {
+          "file": "assets/3-Dhw5u4sW.js",
+          "bytes": 1761723,
+          "gzipBytes": 706196
+        },
+        {
+          "file": "assets/1-CJiV4LQV.js",
+          "bytes": 1109111,
+          "gzipBytes": 442250
+        },
+        {
+          "file": "assets/2-drU9i-Si.js",
+          "bytes": 793624,
+          "gzipBytes": 319246
+        }
+      ],
+      "cold": {
+        "usableMs": {
+          "median": 672,
+          "min": 664,
+          "max": 676,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1501,
+          "min": 1499,
+          "max": 1612,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.69999999999982,
+          "min": 66.69999999999982,
+          "max": 66.69999999999982,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.39999999999964,
+          "min": 83.30000000000018,
+          "max": 83.39999999999986,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000009,
+          "min": 83.40000000000009,
+          "max": 83.5,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 64,
+          "min": 63,
+          "max": 64,
+          "n": 3
+        },
+        "requests": {
+          "median": 20,
+          "min": 20,
+          "max": 20,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 20259647,
+          "min": 20259647,
+          "max": 20259647,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20253647,
+          "min": 20253647,
+          "max": 20253647,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 103984062,
+          "min": 103760622,
+          "max": 104429614,
+          "n": 3
+        }
+      },
+      "warm": {
+        "usableMs": {
+          "median": 523,
+          "min": 523,
+          "max": 543,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1348,
+          "min": 1342,
+          "max": 1396,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.69999999999982,
+          "min": 66.69999999999982,
+          "max": 66.69999999999982,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.39999999999986,
+          "min": 83.29999999999995,
+          "max": 83.39999999999986,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000009,
+          "min": 83.40000000000009,
+          "max": 83.40000000000055,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 64,
+          "min": 64,
+          "max": 65,
+          "n": 3
+        },
+        "requests": {
+          "median": 20,
+          "min": 20,
+          "max": 20,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 13529426,
+          "min": 13529426,
+          "max": 13529426,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20253647,
+          "min": 20253647,
+          "max": 20253647,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 175158787,
+          "min": 155364003,
+          "max": 175312083,
+          "n": 3
+        }
+      },
+      "errors": []
+    },
+    "writing": {
+      "quest": "ink",
+      "gzipBytes": 7649296,
+      "largest": [
+        {
+          "file": "assets/main-DZ0zU2rJ.js",
+          "bytes": 13517324,
+          "gzipBytes": 4904588
+        },
+        {
+          "file": "assets/4-Bpw07N4A.js",
+          "bytes": 2961088,
+          "gzipBytes": 1182156
+        },
+        {
+          "file": "assets/3-Dhw5u4sW.js",
+          "bytes": 1761723,
+          "gzipBytes": 706196
+        },
+        {
+          "file": "assets/1-CJiV4LQV.js",
+          "bytes": 1109111,
+          "gzipBytes": 442250
+        },
+        {
+          "file": "assets/2-drU9i-Si.js",
+          "bytes": 793624,
+          "gzipBytes": 319246
+        }
+      ],
+      "cold": {
+        "usableMs": {
+          "median": 679,
+          "min": 659,
+          "max": 684,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1355,
+          "min": 1342,
+          "max": 1421,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 50,
+          "min": 50,
+          "max": 50,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 66.70000000000027,
+          "min": 66.70000000000027,
+          "max": 66.70000000000027,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 66.70000000000073,
+          "min": 66.70000000000027,
+          "max": 66.70000000000073,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 78,
+          "min": 77,
+          "max": 79,
+          "n": 3
+        },
+        "requests": {
+          "median": 20,
+          "min": 20,
+          "max": 20,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 20259647,
+          "min": 20259647,
+          "max": 20259647,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20253647,
+          "min": 20253647,
+          "max": 20253647,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 104635924,
+          "min": 104041524,
+          "max": 106768904,
+          "n": 3
+        }
+      },
+      "warm": {
+        "usableMs": {
+          "median": 522,
+          "min": 515,
+          "max": 536,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1352,
+          "min": 1351,
+          "max": 1455,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.69999999999982,
+          "min": 66.69999999999982,
+          "max": 66.69999999999982,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.30000000000018,
+          "min": 83.30000000000018,
+          "max": 83.39999999999964,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000055,
+          "min": 83.39999999999964,
+          "max": 100,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 65,
+          "min": 62,
+          "max": 65,
+          "n": 3
+        },
+        "requests": {
+          "median": 20,
+          "min": 20,
+          "max": 20,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 13529426,
+          "min": 13529426,
+          "max": 13529426,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20253647,
+          "min": 20253647,
+          "max": 20253647,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 141028254,
+          "min": 140851082,
+          "max": 145329038,
+          "n": 3
+        }
+      },
+      "errors": []
+    },
+    "market": {
+      "quest": "m_guess",
+      "gzipBytes": 7649296,
+      "largest": [
+        {
+          "file": "assets/main-DZ0zU2rJ.js",
+          "bytes": 13517324,
+          "gzipBytes": 4904588
+        },
+        {
+          "file": "assets/4-Bpw07N4A.js",
+          "bytes": 2961088,
+          "gzipBytes": 1182156
+        },
+        {
+          "file": "assets/3-Dhw5u4sW.js",
+          "bytes": 1761723,
+          "gzipBytes": 706196
+        },
+        {
+          "file": "assets/1-CJiV4LQV.js",
+          "bytes": 1109111,
+          "gzipBytes": 442250
+        },
+        {
+          "file": "assets/2-drU9i-Si.js",
+          "bytes": 793624,
+          "gzipBytes": 319246
+        }
+      ],
+      "cold": {
+        "usableMs": {
+          "median": 718,
+          "min": 714,
+          "max": 720,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1531,
+          "min": 1518,
+          "max": 1580,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.69999999999982,
+          "min": 66.69999999999982,
+          "max": 66.70000000000005,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.40000000000009,
+          "min": 83.30000000000018,
+          "max": 83.40000000000009,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000055,
+          "min": 83.40000000000055,
+          "max": 83.40000000000055,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 63,
+          "min": 61,
+          "max": 64,
+          "n": 3
+        },
+        "requests": {
+          "median": 20,
+          "min": 20,
+          "max": 20,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 20259647,
+          "min": 20259647,
+          "max": 20259647,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20253647,
+          "min": 20253647,
+          "max": 20253647,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 127831747,
+          "min": 113068003,
+          "max": 128071187,
+          "n": 3
+        }
+      },
+      "warm": {
+        "usableMs": {
+          "median": 574,
+          "min": 557,
+          "max": 588,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1358,
+          "min": 1353,
+          "max": 1401,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.70000000000005,
+          "min": 66.69999999999982,
+          "max": 66.70000000000027,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.39999999999986,
+          "min": 83.39999999999964,
+          "max": 83.40000000000009,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000055,
+          "min": 83.40000000000009,
+          "max": 83.5,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 62,
+          "min": 61,
+          "max": 62,
+          "n": 3
+        },
+        "requests": {
+          "median": 20,
+          "min": 20,
+          "max": 20,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 13529426,
+          "min": 13529426,
+          "max": 13529426,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20253647,
+          "min": 20253647,
+          "max": 20253647,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 174232634,
+          "min": 173899830,
+          "max": 174270838,
+          "n": 3
+        }
+      },
+      "errors": []
+    },
+    "later": {
+      "quest": "l3s31c_intro",
+      "gzipBytes": 7659253,
+      "largest": [
+        {
+          "file": "assets/main-DZ0zU2rJ.js",
+          "bytes": 13517324,
+          "gzipBytes": 4904588
+        },
+        {
+          "file": "assets/4-Bpw07N4A.js",
+          "bytes": 2961088,
+          "gzipBytes": 1182156
+        },
+        {
+          "file": "assets/3-Dhw5u4sW.js",
+          "bytes": 1761723,
+          "gzipBytes": 706196
+        },
+        {
+          "file": "assets/1-CJiV4LQV.js",
+          "bytes": 1109111,
+          "gzipBytes": 442250
+        },
+        {
+          "file": "assets/2-drU9i-Si.js",
+          "bytes": 793624,
+          "gzipBytes": 319246
+        }
+      ],
+      "cold": {
+        "usableMs": {
+          "median": 1019,
+          "min": 1018,
+          "max": 1048,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1689,
+          "min": 1681,
+          "max": 1733,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.69999999999982,
+          "min": 66.69999999999982,
+          "max": 66.70000000000073,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.40000000000009,
+          "min": 83.39999999999964,
+          "max": 83.40000000000009,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000055,
+          "min": 83.40000000000055,
+          "max": 83.5,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 61,
+          "min": 60,
+          "max": 61,
+          "n": 3
+        },
+        "requests": {
+          "median": 21,
+          "min": 21,
+          "max": 21,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 20269904,
+          "min": 20269904,
+          "max": 20269904,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20263604,
+          "min": 20263604,
+          "max": 20263604,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 178406190,
+          "min": 178205414,
+          "max": 178445582,
+          "n": 3
+        }
+      },
+      "warm": {
+        "usableMs": {
+          "median": 916,
+          "min": 869,
+          "max": 921,
+          "n": 3
+        },
+        "interactionMs": {
+          "median": 1513,
+          "min": 1457,
+          "max": 1562,
+          "n": 3
+        },
+        "frameMedianMs": {
+          "median": 66.69999999999982,
+          "min": 66.69999999999982,
+          "max": 66.69999999999982,
+          "n": 3
+        },
+        "frameSlow5Ms": {
+          "median": 83.40000000000009,
+          "min": 83.30000000000018,
+          "max": 83.40000000000009,
+          "n": 3
+        },
+        "frameWorstMs": {
+          "median": 83.40000000000055,
+          "min": 83.40000000000009,
+          "max": 83.40000000000055,
+          "n": 3
+        },
+        "stalls": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "frames": {
+          "median": 62,
+          "min": 62,
+          "max": 64,
+          "n": 3
+        },
+        "requests": {
+          "median": 21,
+          "min": 21,
+          "max": 21,
+          "n": 3
+        },
+        "transferBytes": {
+          "median": 13529426,
+          "min": 13529426,
+          "max": 13529426,
+          "n": 3
+        },
+        "decodedBytes": {
+          "median": 20263604,
+          "min": 20263604,
+          "max": 20263604,
+          "n": 3
+        },
+        "heapBytes": {
+          "median": 216620837,
+          "min": 179180053,
+          "max": 216760553,
+          "n": 3
+        }
+      },
+      "errors": []
+    }
+  },
+  "stress": {
+    "loops": 20,
+    "perTurnMs": 994,
+    "before": {
+      "nodes": 172,
+      "listeners": 62
+    },
+    "after": {
+      "nodes": 172,
+      "listeners": 62
+    },
+    "contextLoss": "restored",
+    "inputAfter": true
+  }
+}
