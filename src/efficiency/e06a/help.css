@@ -1,0 +1,7 @@
+/* E06A: every rule inside .e06. */
+.e06 { max-width: 22rem; margin: 0 auto; text-align: center; overflow-wrap: anywhere; }
+.e06 .e06-zh { font-size: 1.75rem; }
+.e06 .e06-modes { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 0.75rem; }
+.e06 button { min-height: 2.75rem; padding: 0.25rem 0.75rem; cursor: pointer; }
+.e06 .e06-mode[aria-pressed='true'] { outline: 3px solid #d99a00; }
+.e06 .e06-back { display: block; margin: 0.75rem auto 0; }

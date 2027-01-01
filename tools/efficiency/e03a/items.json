@@ -1,0 +1,6 @@
+[
+  { "wordId": "hsk1_0249", "hanzi": "学生", "pinyin": "xuésheng", "hanViet": "học sinh", "meaning": { "vi": "học sinh; sinh viên", "en": "student" }, "relation": "same",
+    "choices": { "match": [{ "id": "a", "text": "học sinh", "right": true }, { "id": "b", "text": "tiên sinh" }], "meaning": [{ "id": "c", "text": "người đi học", "right": true }, { "id": "d", "text": "người dạy học" }] } },
+  { "wordId": "hsk3_0388", "hanzi": "小心", "pinyin": "xiǎoxīn", "hanViet": "tiểu tâm", "meaning": { "vi": "cẩn thận", "en": "careful" }, "relation": "misleading",
+    "choices": { "match": [{ "id": "a", "text": "trung tâm" }, { "id": "b", "text": "tiểu tâm", "right": true }], "meaning": [{ "id": "c", "text": "trái tim nhỏ" }, { "id": "d", "text": "cẩn thận", "right": true }] } }
+]

@@ -1,0 +1,10 @@
+[
+  { "caseId": "buy-elsewhere", "seed": 1, "locale": "vi",
+    "input": { "wordId": "w-buy", "pinyin": "mǎi", "skill": "read", "knownIds": ["w-bun", "w-ticket"], "recentContextIds": ["bun-stall"], "capabilities": { "sound": true, "writing": true },
+      "variants": [
+        { "variantId": "v1", "contextId": "bun-stall", "wordId": "w-buy", "pinyin": "mǎi", "skill": "read", "scene": "stall", "pattern": "want", "requires": ["w-bun"] },
+        { "variantId": "v2", "contextId": "bun-stall-egg", "wordId": "w-buy", "pinyin": "mǎi", "skill": "read", "scene": "stall", "pattern": "want", "requires": [] },
+        { "variantId": "v3", "contextId": "ticket-window", "wordId": "w-buy", "pinyin": "mǎi", "skill": "read", "scene": "station", "pattern": "go-to", "requires": ["w-ticket"] }
+      ] },
+    "actions": [], "expected": { "variantId": "v3", "reason": "new-setting" } }
+]

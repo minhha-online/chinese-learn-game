@@ -23,7 +23,7 @@ const finish = async (p: Player): Promise<void> => { for (let i = 0; i < 12 && (
 test('the window keeps the goal and minutes, and leaves the story as it was', async ({ page }) => {
   const p = await village(page), before = await p.save();
   await open(p);
-  expect(await offered(page)).toEqual(['village.water.listen', 'village.water.write', 'village.signs.read']);
+  expect(await offered(page)).toEqual(['village.water.listen', 'village.water.write', 'village.signs.read', 'village.listen.recall', 'village.read.recall']);
   await expect(panel(page).getByRole('button', { name: '10 phút' })).toHaveAttribute('aria-pressed', 'true');
   await panel(page).getByRole('button', { name: 'Du lịch' }).click();
   await panel(page).getByRole('spinbutton').fill('25'); await panel(page).getByRole('spinbutton').press('Enter');
@@ -112,7 +112,7 @@ test('with the sound off nothing for the ear is offered', async ({ page }) => {
   const p = await village(page);
   await p.key('KeyM', 5);
   await open(p);
-  expect(await offered(page)).toEqual(['village.water.write', 'village.signs.read']);
+  expect(await offered(page)).toEqual(['village.water.write', 'village.signs.read', 'village.read.recall']);
   await panel(page).locator('#pathCheck').click(); await p.wait(5);
   await finish(p);
   expect((await p.save()).at.learn).not.toContain('listen');

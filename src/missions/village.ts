@@ -12,7 +12,7 @@ import { account } from '../account/active';
 import { standAt } from '../play/move';
 import { SKILLS, V, addSteps, me, nextRound, paint, q, recorder, rng, save, solved, store, to, today, type Step, type Target } from '../play/play';
 import { putBoard, things } from '../world/scene';
-import { CHECK, type MissionId } from './catalogue';
+import { CHECK, type ActivityId, type MissionId } from './catalogue';
 import { mark } from './kept';
 import { markDone } from './prefs';
 
@@ -88,7 +88,7 @@ function signs(o: Settled): Step {
   return step;
 }
 
-const MAKE: Record<Exclude<MissionId, 'picnic.adaptive'>, (o: Settled) => Step> = { 'village.water.listen': listen, 'village.water.write': write, 'village.signs.read': signs };
+const MAKE: Record<Exclude<MissionId, 'picnic.adaptive' | ActivityId>, (o: Settled) => Step> = { 'village.water.listen': listen, 'village.water.write': write, 'village.signs.read': signs };
 
 function run(name: string, step: Step): void {
   addSteps({ [name]: step }, MAKE);
@@ -97,7 +97,7 @@ function run(name: string, step: Step): void {
 }
 
 /** Starts an activity from the village. story: the way on in the story, which the picnic's own variant is. */
-export function launch(id: MissionId, story: () => void, settled: Settled = {}): void {
+export function launch(id: Exclude<MissionId, ActivityId>, story: () => void, settled: Settled = {}): void {
   if (id === 'picnic.adaptive') { story(); return; }
   mark(id, 'started');
   run(`mission_${id.split('.').pop()}`, MAKE[id](settled));

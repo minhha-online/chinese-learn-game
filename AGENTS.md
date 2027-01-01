@@ -85,6 +85,12 @@ A push that changes a stage (`src/stages/`, `data/stages/`) without `STATUS.md` 
 - Not sure of a tone or a translation? List the `id` in the commit message.
 - Need another field? Ask the person. Claude changes the format.
 
+Grammar points and communicative topics ([issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2)) have their own files, with the same rules on ids and review:
+
+- Grammar: `assets/data/chinese/grammar_hsk<level>_<part>.json`. Format: `tools/data/grammar.schema.json`; example: `tools/data/grammar_sample.json`. Ids `hsk<level>_g<4 digits>`.
+- Topics: `assets/data/chinese/topics_hsk<level>_<part>.json`. Format: `tools/data/topics.schema.json`; example: `tools/data/topics_sample.json`. Ids `hsk<level>_t<4 digits>`.
+- Level 7 stands for HSK 7 to 9. At most 50 entries in a file. Name the source list and its licence in the commit message, and write your own example sentences if that licence does not clearly cover copying them.
+
 Before every push, run this until it prints `OK`:
 
 ```

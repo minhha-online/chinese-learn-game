@@ -9,6 +9,8 @@ export interface ViewOptions {
   /** Plays the recording; false when it cannot be heard. */
   play: () => Promise<boolean>;
   muted: () => boolean;
+  /** HTML of a Chinese text, such as the game's characters drawn from strokes. Without it the text stands as it is. */
+  glyphs?: (text: string) => string;
   end: (how: 'done' | 'skipped') => void;
 }
 const V = (vi: string, en: string): Both => ({ vi, en });
@@ -25,6 +27,7 @@ const esc = (s: string): string => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<
 /** Draws the exercise into `host` until it ends. Returns what takes it away again. */
 export function showExercise(host: HTMLElement, x: Exercise, o: ViewOptions): () => void {
   const T = (b: Both): string => esc(b[o.locale]), { item } = o;
+  const glyphs = o.glyphs ?? esc;
   const root = document.createElement('section');
   root.className = 'u02';
   root.lang = o.locale;
@@ -35,7 +38,7 @@ export function showExercise(host: HTMLElement, x: Exercise, o: ViewOptions): ()
     const v = x.view;
     if (v.phase === 'done' || v.phase === 'skipped') { away(); o.end(v.phase); return; }
     const head = `<header><h2>${T(TEXT[item.form])}</h2>${button('skip', T(TEXT.skip))}</header>`;
-    const zh = (gap: boolean): string => item.zh ? `<p class="zh" lang="zh">${esc(item.zh).replace('＿', gap ? '<span class="gap"></span>' : esc(item.choices[0].label.vi))}</p>` : '';
+    const zh = (gap: boolean): string => item.zh ? `<p class="zh" lang="zh">${item.zh.split('＿').map(glyphs).join(gap ? '<span class="gap"></span>' : glyphs(item.choices[0].label.vi))}</p>` : '';
     let body = `<p>${T(item.prompt)}</p>`;
     if (v.phase === 'answering') {
       if (item.form === 'listening') body += v.silent ? `<p class="small">${T(TEXT.silent)}</p>${zh(false)}` : button('play', T(v.heard ? TEXT.again : TEXT.play), 'hot');
@@ -48,7 +51,7 @@ export function showExercise(host: HTMLElement, x: Exercise, o: ViewOptions): ()
       body += `<div class="row">${v.mode === 'recall' ? button('choices', T(TEXT.choose)) : ''}${v.helped ? '' : button('help', T(TEXT.help))}${button('reveal', T(TEXT.reveal))}</div>`;
     } else {
       if (v.verdict && !v.revealed) body += `<p class="verdict" role="status"><b>${T(v.verdict === 'right' ? TEXT.right : TEXT.wrong)}</b></p>`;
-      body += `${zh(false)}<p class="explain">${T(item.explain)}</p>`;
+      body += `${zh(false)}<p class="explain">${T(item.explain).replace(/\p{Script=Han}+/gu, glyphs)}</p>`;
       if (v.revealed && !v.verdict) body += `<p>${T(TEXT.self)}</p><div class="row">${button('yes', T(TEXT.yes))}${button('no', T(TEXT.no))}</div>`;
       body += `<div class="row">${v.verdict === 'wrong' && !v.revealed ? button('retry', T(TEXT.retry)) : ''}${button('finish', T(TEXT.done), 'hot')}</div>`;
     }

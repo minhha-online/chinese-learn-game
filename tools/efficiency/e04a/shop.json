@@ -1,0 +1,14 @@
+{
+  "id": "toy-shop", "coins": 3, "start": "hello",
+  "lines": {
+    "ask": { "zh": "你要什么？", "py": "Nǐ yào shénme?", "vi": "Bạn muốn gì?", "en": "What would you like?", "new": true },
+    "tea": { "zh": "我要茶。", "py": "Wǒ yào chá.", "vi": "Tôi muốn trà.", "en": "I want tea.", "new": true },
+    "water": { "zh": "我要水。", "py": "Wǒ yào shuǐ.", "vi": "Tôi muốn nước.", "en": "I want water.", "new": true },
+    "cake": { "zh": "我要蛋糕。", "py": "Wǒ yào dàngāo.", "vi": "Tôi muốn bánh ngọt.", "en": "I want a cake.", "new": true },
+    "thanks": { "zh": "谢谢！", "py": "Xièxie!", "vi": "Cảm ơn!", "en": "Thank you!", "new": true }
+  },
+  "nodes": {
+    "hello": { "line": "ask", "choices": [{ "id": "tea", "line": "tea", "to": "sold", "pays": 2 }, { "id": "water", "line": "water", "to": "sold", "pays": 1 }, { "id": "cake", "line": "cake", "to": "sold", "pays": 5 }] },
+    "sold": { "line": "thanks", "end": "done", "choices": [] }
+  }
+}

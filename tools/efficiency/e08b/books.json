@@ -1,0 +1,18 @@
+{
+  "books": [
+    {"id": "mountain", "stage": 1, "title": {"vi": "Trên núi", "en": "On the mountain"}},
+    {"id": "market", "stage": 4, "title": {"vi": "Buổi tối ở chợ", "en": "An evening at the market"}}
+  ],
+  "pages": [
+    {"pageId": "mountain-1", "book": "mountain", "order": 1, "needsStage": 1, "sentenceKey": "sky_big", "zh": "人很小，天很大。", "py": "Rén hěn xiǎo, tiān hěn dà.", "meaning": {"vi": "Người thì nhỏ, trời thì lớn.", "en": "People are small, the sky is big."}, "playback": "sky_big", "words": [{"id": "hsk1_0170", "text": "人"}, {"id": "hsk1_0079", "text": "很"}, {"id": "hsk1_0232", "text": "小"}, {"id": "hsk1_0207", "text": "天"}, {"id": "hsk1_0079", "text": "很"}, {"id": "hsk1_0024", "text": "大"}], "art": "art/sky.svg", "alt": {"vi": "Một người bé dưới bầu trời rộng.", "en": "A small person under a wide sky."}},
+    {"pageId": "mountain-2", "book": "mountain", "order": 2, "needsStage": 1, "sentenceKey": "e08_mountain_high", "zh": "山很高。", "py": "Shān hěn gāo.", "meaning": {"vi": "Núi rất cao.", "en": "The mountain is high."}, "new": true, "words": [{"id": "hsk3_0321", "text": "山"}, {"id": "hsk1_0079", "text": "很"}, {"id": "hsk2_0040", "text": "高"}], "art": "art/peak.svg", "alt": {"vi": "Một ngọn núi cao.", "en": "A tall mountain."}},
+    {"pageId": "mountain-3", "book": "mountain", "order": 3, "needsStage": 1, "sentenceKey": "e08_i_see_sky", "zh": "我看天。", "py": "Wǒ kàn tiān.", "meaning": {"vi": "Tôi ngắm trời.", "en": "I look at the sky."}, "new": true, "words": [{"id": "hsk1_0221", "text": "我"}, {"id": "hsk1_0099", "text": "看"}, {"id": "hsk1_0207", "text": "天"}], "art": "art/look.svg", "alt": {"vi": "Một người ngẩng nhìn trời.", "en": "A person looking up at the sky."}},
+    {"pageId": "market-1", "book": "market", "order": 1, "needsStage": 4, "sentenceKey": "i_buy_buns", "zh": "我买包子。", "py": "Wǒ mǎi bāozi.", "meaning": {"vi": "Tôi mua bánh bao.", "en": "I buy steamed buns."}, "playback": "i_buy_buns", "words": [{"id": "hsk1_0221", "text": "我"}, {"id": "hsk1_0116", "text": "买"}, {"id": "hsk1_0008", "text": "包子"}], "art": "art/stall.svg", "alt": {"vi": "Một quầy hàng có đèn.", "en": "A stall with a lantern."}},
+    {"pageId": "market-2", "book": "market", "order": 2, "needsStage": 4, "sentenceKey": "buns_good", "zh": "包子很好吃。", "py": "Bāozi hěn hǎochī.", "meaning": {"vi": "Bánh bao rất ngon.", "en": "The buns are delicious."}, "playback": "buns_good", "words": [{"id": "hsk1_0008", "text": "包子"}, {"id": "hsk1_0079", "text": "很"}, {"id": "hsk1_0073", "text": "好吃"}], "art": "art/bun.svg", "alt": {"vi": "Một chiếc bánh bao nóng.", "en": "A hot bun."}},
+    {"pageId": "market-3", "book": "market", "order": 3, "needsStage": 4, "sentenceKey": "drink_tea", "zh": "喝茶。", "py": "Hē chá.", "meaning": {"vi": "Uống trà.", "en": "Drink tea."}, "playback": "drink_tea", "words": [{"id": "hsk1_0078", "text": "喝"}, {"id": "hsk1_0017", "text": "茶"}], "art": "art/tea.svg", "alt": {"vi": "Một chén trà.", "en": "A cup of tea."}}
+  ],
+  "spoilers": {
+    "1": ["噬字", "Word-Eater", "Quỷ Nuốt Chữ", "market", "chợ", "包子", "bun", "bánh bao"],
+    "4": ["噬字", "Word-Eater", "Quỷ Nuốt Chữ", "lightning", "sấm sét"]
+  }
+}

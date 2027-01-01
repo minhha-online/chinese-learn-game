@@ -1,0 +1,12 @@
+/* The ink companion and the villager's greeting, while the player walks about the village (x03). */
+.x03friend { position: fixed; right: 8px; bottom: 8px; z-index: 4; pointer-events: none; }
+.x03friend > .u07 { pointer-events: auto; }
+.x03friend .u07 .hint { display: none; }
+.x03greet { position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 4; display: flex; justify-content: center; pointer-events: none; }
+/* Low and compact, under the people in the scene: words on the left, the button beside them. */
+.x03greet > .u06 { pointer-events: auto; margin: 0; max-width: min(420px, 100%); display: grid; grid-template-columns: 1fr auto; column-gap: 10px; align-items: center; padding: 6px 10px 8px; }
+.x03greet > .u06 p { grid-column: 1; margin: 0; } .x03greet > .u06 .zh { font-size: 21px; line-height: 1.35; } .x03greet > .u06 .meaning { font-size: 14px; }
+.x03greet > .u06 .close { grid-column: 2; grid-row: 1 / span 3; margin: 0; }
+.x03greet svg.hz { display: inline-block; height: 1em; vertical-align: -.13em; fill: currentColor; }
+/* On a narrow screen the greeting leaves the companion its corner. */
+@media (max-width: 640px) { .x03friend .u07 .toggle { width: 64px; height: 64px; } .x03greet { right: 76px; } }

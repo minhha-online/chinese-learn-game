@@ -1,0 +1,53 @@
+[
+  {
+    "id": "night-meal", "coins": 8, "start": "hello", "role": "buyer",
+    "lines": {
+    "what_eat": {"zh": "你想吃什么？", "py": "Nǐ xiǎng chī shénme?", "vi": "Bạn muốn ăn gì?", "en": "What would you like to eat?", "words": ["你", "想", "吃", "什么"], "new": true},
+    "bun_how": {"zh": "包子多少钱？", "py": "Bāozi duōshao qián?", "vi": "Bánh bao bao nhiêu tiền?", "en": "How much is a bun?", "words": ["包子", "多少", "钱"], "new": true},
+    "egg_how": {"zh": "鸡蛋多少钱？", "py": "Jīdàn duōshao qián?", "vi": "Trứng gà bao nhiêu tiền?", "en": "How much are the eggs?", "words": ["鸡蛋", "多少", "钱"], "new": true},
+    "buns_7": {"zh": "包子七块。", "py": "Bāozi qī kuài.", "vi": "Bánh bao bảy đồng.", "en": "The buns are seven yuan.", "words": ["包子", "七", "块"], "voice": "buns_7"},
+    "eggs_9": {"zh": "鸡蛋九块。", "py": "Jīdàn jiǔ kuài.", "vi": "Trứng gà chín đồng.", "en": "The eggs are nine yuan.", "words": ["鸡蛋", "九", "块"], "voice": "eggs_9"},
+    "haggle_8": {"zh": "太贵了！八块。", "py": "Tài guì le! Bā kuài.", "vi": "Đắt quá! Tám đồng thôi.", "en": "Too expensive! Eight yuan.", "words": ["太", "贵", "八", "块"], "voice": "haggle_8"},
+    "too_dear": {"zh": "太贵了！", "py": "Tài guì le!", "vi": "Đắt quá!", "en": "Too expensive!", "words": ["太", "贵"], "voice": "too_dear"},
+    "i_buy_buns": {"zh": "我买包子。", "py": "Wǒ mǎi bāozi.", "vi": "Tôi mua bánh bao.", "en": "I buy steamed buns.", "words": ["我", "买", "包子"], "voice": "i_buy_buns"},
+    "i_buy_eggs": {"zh": "我买鸡蛋。", "py": "Wǒ mǎi jīdàn.", "vi": "Tôi mua trứng gà.", "en": "I buy eggs.", "words": ["我", "买", "鸡蛋"], "voice": "i_buy_eggs"},
+    "eight_ok": {"zh": "八块，可以吗？", "py": "Bā kuài, kěyǐ ma?", "vi": "Tám đồng được không ạ?", "en": "Would eight yuan be all right?", "words": ["八", "块", "可以", "吗"], "new": true},
+    "ok_eight": {"zh": "好，八块。", "py": "Hǎo, bā kuài.", "vi": "Được, tám đồng.", "en": "All right, eight yuan.", "words": ["好", "八", "块"], "new": true},
+    "good_seven": {"zh": "包子很好吃，七块。", "py": "Bāozi hěn hǎochī, qī kuài.", "vi": "Bánh bao ngon lắm, bảy đồng.", "en": "The buns are very good, seven yuan.", "words": ["包子", "很", "好吃", "七", "块"], "new": true},
+    "thanks_bye": {"zh": "谢谢！再见！", "py": "Xièxie! Zàijiàn!", "vi": "Cảm ơn! Tạm biệt!", "en": "Thank you! Goodbye!", "words": ["谢谢", "再见"], "new": true}
+    },
+    "nodes": {
+    "hello": {"line": "what_eat", "choices": [{"id": "ask_bun", "line": "bun_how", "to": "bun_price"}, {"id": "ask_egg", "line": "egg_how", "to": "egg_price"}, {"id": "take_bun", "line": "i_buy_buns", "to": "sold", "pays": 7}]},
+    "bun_price": {"line": "buns_7", "choices": [{"id": "buy_bun", "line": "i_buy_buns", "to": "sold", "pays": 7}, {"id": "ask_egg", "line": "egg_how", "to": "egg_price"}, {"id": "dear", "line": "too_dear", "to": "bun_firm"}]},
+    "bun_firm": {"line": "good_seven", "choices": [{"id": "buy_bun", "line": "i_buy_buns", "to": "sold", "pays": 7}, {"id": "ask_egg", "line": "egg_how", "to": "egg_price"}]},
+    "egg_price": {"line": "eggs_9", "choices": [{"id": "haggle", "line": "haggle_8", "to": "egg_eight"}, {"id": "ask_eight", "line": "eight_ok", "to": "egg_eight"}, {"id": "buy_egg", "line": "i_buy_eggs", "to": "sold", "pays": 9}, {"id": "ask_bun", "line": "bun_how", "to": "bun_price"}]},
+    "egg_eight": {"line": "ok_eight", "choices": [{"id": "buy_egg", "line": "i_buy_eggs", "to": "sold", "pays": 8}, {"id": "ask_bun", "line": "bun_how", "to": "bun_price"}]},
+    "sold": {"line": "thanks_bye", "choices": [], "end": "done"}
+    }
+  },
+  {
+    "id": "night-stall", "coins": 0, "start": "asked", "role": "seller",
+    "lines": {
+    "how_much": {"zh": "多少钱？", "py": "Duōshao qián?", "vi": "Bao nhiêu tiền?", "en": "How much is it?", "words": ["多少", "钱"], "voice": "how_much"},
+    "buns_7": {"zh": "包子七块。", "py": "Bāozi qī kuài.", "vi": "Bánh bao bảy đồng.", "en": "The buns are seven yuan.", "words": ["包子", "七", "块"], "voice": "buns_7"},
+    "haggle_8": {"zh": "太贵了！八块。", "py": "Tài guì le! Bā kuài.", "vi": "Đắt quá! Tám đồng thôi.", "en": "Too expensive! Eight yuan.", "words": ["太", "贵", "八", "块"], "voice": "haggle_8"},
+    "buns_9": {"zh": "包子九块。", "py": "Bāozi jiǔ kuài.", "vi": "Bánh bao chín đồng.", "en": "The buns are nine yuan.", "words": ["包子", "九", "块"], "new": true},
+    "i_buy_buns": {"zh": "我买包子。", "py": "Wǒ mǎi bāozi.", "vi": "Tôi mua bánh bao.", "en": "I buy steamed buns.", "words": ["我", "买", "包子"], "voice": "i_buy_buns"},
+    "sure_7": {"zh": "好，七块。", "py": "Hǎo, qī kuài.", "vi": "Vâng, bảy đồng.", "en": "Sure, seven yuan.", "words": ["好", "七", "块"], "new": true},
+    "sure_8": {"zh": "好，八块。", "py": "Hǎo, bā kuài.", "vi": "Được, tám đồng.", "en": "All right, eight yuan.", "words": ["好", "八", "块"], "new": true},
+    "only_8": {"zh": "我只有八块。", "py": "Wǒ zhǐ yǒu bā kuài.", "vi": "Tôi chỉ có tám đồng.", "en": "I only have eight yuan.", "words": ["我", "只", "有", "八", "块"], "new": true},
+    "very_good": {"zh": "包子很好吃！", "py": "Bāozi hěn hǎochī!", "vi": "Bánh bao ngon lắm!", "en": "The buns are very good!", "words": ["包子", "很", "好吃"], "new": true},
+    "thanks_bye": {"zh": "谢谢！再见！", "py": "Xièxie! Zàijiàn!", "vi": "Cảm ơn! Tạm biệt!", "en": "Thank you! Goodbye!", "words": ["谢谢", "再见"], "new": true},
+    "next_time": {"zh": "好，再见。", "py": "Hǎo, zàijiàn.", "vi": "Vâng, chào bạn.", "en": "All right, goodbye.", "words": ["好", "再见"], "new": true}
+    },
+    "nodes": {
+    "asked": {"line": "how_much", "choices": [{"id": "say_7", "line": "buns_7", "to": "agreed"}, {"id": "say_9", "line": "buns_9", "to": "dear"}]},
+    "agreed": {"line": "i_buy_buns", "choices": [{"id": "take_7", "line": "sure_7", "to": "paid", "gets": 7}, {"id": "praise", "line": "very_good", "to": "paid_7"}]},
+    "paid_7": {"line": "i_buy_buns", "choices": [{"id": "take_7", "line": "sure_7", "to": "paid", "gets": 7}]},
+    "dear": {"line": "haggle_8", "choices": [{"id": "take_8", "line": "sure_8", "to": "paid", "gets": 8}, {"id": "give_7", "line": "buns_7", "to": "agreed"}, {"id": "hold_9", "line": "buns_9", "to": "only_eight"}]},
+    "only_eight": {"line": "only_8", "choices": [{"id": "take_8", "line": "sure_8", "to": "paid", "gets": 8}, {"id": "give_7", "line": "buns_7", "to": "agreed"}, {"id": "bye", "line": "next_time", "to": "gone"}]},
+    "paid": {"line": "thanks_bye", "choices": [], "end": "done"},
+    "gone": {"line": "thanks_bye", "choices": [], "end": "left"}
+    }
+  }
+]

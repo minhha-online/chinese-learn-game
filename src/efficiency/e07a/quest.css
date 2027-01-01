@@ -1,0 +1,6 @@
+/* E07A: every rule inside .e07. */
+.e07 { max-width: 22rem; margin: 0 auto; text-align: center; }
+.e07 .e07-zh { font-size: 1.75rem; }
+.e07 .e07-reveal { font-size: 3rem; margin: 0.25rem 0; }
+.e07 .e07-actions { display: flex; flex-direction: column; gap: 0.5rem; }
+.e07 button { min-height: 2.75rem; padding: 0.25rem 1rem; cursor: pointer; }

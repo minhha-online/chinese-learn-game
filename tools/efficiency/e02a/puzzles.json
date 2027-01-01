@@ -1,0 +1,11 @@
+[
+  { "glyph": "林", "pieces": [{ "id": "a", "from": "林", "strokes": [0, 1, 2, 3] }, { "id": "b", "from": "林", "strokes": [4, 5, 6, 7] }, { "id": "c", "from": "国", "strokes": [2, 3, 4, 5, 6] }],
+    "slots": [{ "id": "left", "label": { "vi": "Bên trái", "en": "Left" }, "rect": [0.03, 0.05, 0.45, 0.9] }, { "id": "right", "label": { "vi": "Bên phải", "en": "Right" }, "rect": [0.52, 0.05, 0.45, 0.9] }],
+    "acceptedLayouts": [{ "left": "a", "right": "b" }, { "left": "b", "right": "a" }] },
+  { "glyph": "男", "pieces": [{ "id": "a", "from": "男", "strokes": [5, 6] }, { "id": "b", "from": "男", "strokes": [0, 1, 2, 3, 4] }, { "id": "c", "from": "林", "strokes": [0, 1, 2, 3] }],
+    "slots": [{ "id": "top", "label": { "vi": "Phía trên", "en": "Top" }, "rect": [0.1, 0.03, 0.8, 0.45] }, { "id": "bottom", "label": { "vi": "Phía dưới", "en": "Bottom" }, "rect": [0.1, 0.52, 0.8, 0.45] }],
+    "acceptedLayouts": [{ "top": "b", "bottom": "a" }] },
+  { "glyph": "国", "pieces": [{ "id": "a", "from": "国", "strokes": [2, 3, 4, 5, 6] }, { "id": "b", "from": "国", "strokes": [0, 1, 7] }, { "id": "c", "from": "男", "strokes": [5, 6] }],
+    "slots": [{ "id": "outer", "label": { "vi": "Bên ngoài", "en": "Outside" }, "rect": [0.02, 0.02, 0.96, 0.96] }, { "id": "inner", "label": { "vi": "Bên trong", "en": "Inside" }, "rect": [0.22, 0.22, 0.56, 0.56] }],
+    "acceptedLayouts": [{ "outer": "b", "inner": "a" }] }
+]

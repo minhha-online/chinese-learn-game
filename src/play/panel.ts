@@ -38,9 +38,13 @@ const whole = (zh: string, line = zh): string => {
 };
 /** A line of the film: a part between two marks stays in one row. A part of more than eight characters is too wide for a phone, and may break between its words. */
 const parted = (zh: string): string => (zh.match(/“?[^，。！？：…“]+[，。！？：…”]*/gu) ?? []).map(p => (p.match(/\p{Script=Han}/gu) ?? []).length > 8 ? whole(p, zh) : `<span style="white-space:nowrap">${rich(p)}</span>`).join('<wbr>');
+type Help = { mean: boolean; py: boolean };
+let filtered = (_zh: string, h: Help): Help => h;
+/** Lets a learner's own choice change what help a line shows (I04). */
+export function helpFilter(f: (zh: string, h: Help) => Help): void { filtered = f; }
 /** A Chinese text with as much help as the player still needs. */
 function shown(zh: string): { html: string; hidden: boolean } {
-  const a = about(zh), h = help(zh);
+  const a = about(zh), h = a ? filtered(zh, help(zh)) : help(zh);
   if (!a) return { html: `<div class="line" style="text-wrap:balance">${step().clauses ? parted(spelled(zh)) : whole(spelled(zh))}</div>`, hidden: false };
   return { html: `${h.py ? `<div class="py">${a.py}</div>` : ''}<div class="line" style="text-wrap:balance">${step().clauses ? parted(spelled(zh)) : whole(spelled(zh))}</div>${h.mean ? `<div>${safe2(T(a.mean))}</div>` : ''}`, hidden: !h.py || !h.mean };
 }
@@ -71,6 +75,10 @@ function fit(card: HTMLElement): void {
 const painted: (() => void)[] = [];
 /** Called after every repaint, for what lives beside the panel. */
 export function onPaint(f: () => void): void { painted.push(f); }
+
+const added: ((line: boolean) => { text: Both; press: () => void }[])[] = [];
+/** More buttons under the game's own. line: a Chinese line with its help is on the screen. */
+export function addButtons(f: (line: boolean) => { text: Both; press: () => void }[]): void { added.push(f); }
 
 export function paintPanel(): void {
   for (const f of painted) f();
@@ -106,6 +114,7 @@ export function paintPanel(): void {
   if (parts?.hidden) list.push({ text: V('Xem nghĩa', 'Show help'), key: 'V', press: peek });
   if (q.pad && !q.done && !s.once && !inkShows(q.pad) && !(s.bitten && !q.miss)) list.push({ text: V('Vẽ giúp một nét', 'Draw one for me'), key: 'H', press: drawOne });
   list.push(...s.buttons?.() ?? []);
+  for (const f of added) list.push(...f(!!parts && !s.film).map(b => ({ ...b, key: '' })));
   const box = $('btns'); box.innerHTML = ''; keyed = {};
   for (const o of list) {
     const b = document.createElement('button'), m = document.createElement('small');
@@ -117,8 +126,12 @@ export function paintPanel(): void {
   else { sheet.style.maxHeight = ''; if (!q.pad) sheet.hidden = true; }
 }
 
+const looked: (() => void)[] = [];
+/** Called once for every step of the game that is not stood still by a window. */
+export function onLook(f: () => void): void { looked.push(f); }
 /** Notices what the player stands at, and paints when it changed. */
 export function lookAround(): void {
+  for (const f of looked) f();
   const now = g.scene !== 'play' || busy() ? null : targets().filter(o => dist(o) < o.reach + .5).sort((a, b) => dist(a) - dist(b))[0] ?? null;
   const name = (o: Target | null): string => o ? o.follow ? `${o.id}` : `${o.id ?? ''}@${o.x},${o.z}` : '';
   const changed = name(now) !== name(near); near = now;

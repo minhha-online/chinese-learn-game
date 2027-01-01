@@ -1,0 +1,9 @@
+/* E04A: every rule inside .e04. */
+.e04 { max-width: 22rem; margin: 0 auto; text-align: center; }
+.e04 span { display: block; }
+.e04 .e04-other .e04-zh { font-size: 1.6rem; }
+.e04 .e04-py, .e04 .e04-mean { font-size: 0.85rem; opacity: 0.8; }
+.e04 .e04-choices, .e04 .e04-foot { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem; }
+.e04 .e04-foot { flex-direction: row; justify-content: center; }
+.e04 button { min-height: 2.75rem; padding: 0.25rem 1rem; cursor: pointer; }
+.e04 .e04-choice .e04-zh { font-size: 1.25rem; }

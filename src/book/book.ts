@@ -2,6 +2,9 @@
 import './book.css';
 import LINES from '../../data/word_lines.json';
 import { canHear, say, startAudio } from '../audio';
+import { openActivity, wordActivities } from '../efficiency/i02/host';
+import '../efficiency/i03/host';
+import '../efficiency/i04/host';
 import { about, book, hanVietOf, lineOf } from '../content/content';
 import { collected, filtered, isDifficult, isDue, noFilter, star, type Filter } from '../game/collection';
 import { queues } from '../game/review';
@@ -65,7 +68,7 @@ function paint(): void {
 
 plugPractice({ head: title => head(title) });
 
-const toJourney = (): void => journey({ head: title => head(title), back: paint, view: n => { filter = noFilter(); filter.stage = n; only = null; paint(); } });
+const toJourney = (): void => journey({ head, back: paint, view: n => { filter = noFilter(); filter.stage = n; only = null; paint(); } });
 
 function paintList(): void {
   const all = words(), list = el('ul', '', { className: 'words' }), count = el('p', '', { className: 'count' });
@@ -139,6 +142,12 @@ function paintWord(w: Word): void {
   s.setAttribute('aria-pressed', String(starred));
   sound.append(s);
   body.append(sound, own(esc(T(V('Ôn thẻ từ này', 'Practice this word'))), () => setUp([w.id], paint), 'practise'));
+  // I02: extra activities a word may have. Switched off unless asked for.
+  for (const a of wordActivities(w, save.lang)) {
+    const b = own(esc(T(a.label)), () => openActivity({ head, title: T(V('Sổ từ của tôi', 'My Words')), back: esc(T(V('← Quay lại', '← Back'))), lang: save.lang, mount: a.mount, restore: paint, focus: `[data-activity="${a.id}"]` }), 'activity');
+    b.dataset.activity = a.id;
+    body.append(b);
+  }
   const flags = [isDifficult(save, w.id) ? T(V('Hay sai', 'Difficult')) : '', isDue(save, w.id, today()) ? T(V('Đến hạn ôn', 'Due')) : ''].filter(Boolean);
   if (flags.length) body.append(el('p', esc(flags.join(' · ')), { className: 'note' }));
   const sentence = (title: string, zh: string, py: string, mean: string): void => {

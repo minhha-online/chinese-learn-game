@@ -1,0 +1,7 @@
+{
+  "completedStages": [1], "knownIds": ["w-red", "w-door"], "landmarks": ["gate", "bridge", "pond"], "returnPoint": "square",
+  "clues": [
+    { "id": "one", "needsStage": 1, "needsWords": ["w-door"], "landmark": "gate", "zh": "去大门。", "hint": { "vi": "Một cái cửa lớn.", "en": "A big door." }, "altAction": { "vi": "Hỏi người gác", "en": "Ask the gatekeeper" }, "next": "two" },
+    { "id": "two", "needsStage": 1, "needsWords": ["w-red"], "landmark": "bridge", "zh": "看红色的桥。", "hint": { "vi": "Chỗ qua sông.", "en": "Where you cross the river." }, "altAction": { "vi": "Nhìn từ xa", "en": "Look from afar" } }
+  ]
+}

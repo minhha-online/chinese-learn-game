@@ -1,0 +1,4 @@
+{
+  "talk": { "line": { "zh": "我要两个包子。", "py": "Wǒ yào liǎng gè bāozi.", "vi": "Tôi muốn hai cái bánh bao.", "en": "I want two buns." }, "lineType": "talk", "baseHelp": { "pinyin": true, "meaning": true }, "testRestrictions": {} },
+  "question": { "line": { "zh": "天很大。", "py": "Tiān hěn dà.", "vi": "Trời rất lớn.", "en": "The sky is big." }, "lineType": "question", "baseHelp": { "pinyin": true, "meaning": true }, "testRestrictions": { "noMeaning": true } }
+}

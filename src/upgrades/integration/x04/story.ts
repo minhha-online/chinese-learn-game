@@ -11,6 +11,13 @@ const NOTES: Partial<Record<MissionId, Both>> = {
   'village.water.listen': { vi: 'Có người trong làng đang nhờ mang đồ.', en: 'Someone in the village is asking for something.' },
   'village.water.write': { vi: 'Cái giếng đang chờ một chữ.', en: 'The well is waiting for a character.' },
   'village.signs.read': { vi: 'Biển hiệu trong làng đang chờ người đọc.', en: 'The village signs are waiting to be read.' },
+  'village.market.buysell': { vi: 'Quầy táo ở chợ đang đợi bạn.', en: 'The apple stall is waiting for you.' },
+  'village.listen.recall': { vi: 'Có người muốn nhờ bạn nghe giúp một câu.', en: 'Someone has a line for you to hear.' },
+  'village.read.recall': { vi: 'Có một mẩu giấy nhắn đang chờ bạn đọc.', en: 'A short note is waiting to be read.' },
+  'village.pair.drink': { vi: 'Có người đi đường xa đang ngồi nghỉ.', en: 'A traveller is resting by the road.' },
+  'village.pair.again': { vi: 'Có lời nhắn đang chờ bạn viết.', en: 'A message is waiting to be written.' },
+  'village.pair.person': { vi: 'Có tấm biển cần nhìn lại cho kỹ.', en: 'A sign needs a second look.' },
+  'village.pair.please': { vi: 'Nhà có khách đến chơi.', en: 'A guest has come to visit.' },
 };
 export const noteFor = (mission: MissionId): Both | null => STORY_NOTES ? NOTES[mission] ?? null : null;
 
