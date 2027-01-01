@@ -1,9 +1,9 @@
 // The report on one screen. Only plain text, nothing stored or sent; `clear` takes it all away, as on sign-out.
 import './report.css';
 import { ACTION, SKILL, TEXT } from './text';
-import { DIMENSIONS, type Both, type Summary } from './summary';
+import { DIMENSIONS, type Both, type Dimension, type Summary } from './summary';
 
-export function mountReport(parent: HTMLElement, o: { lang: keyof Both; onPractice: (id: string) => void; onClose?: () => void }): { show: (s: Summary) => void; clear: () => void } {
+export function mountReport(parent: HTMLElement, o: { lang: keyof Both; onPractice: (id: string) => void; onClose?: () => void; /** The skills to list; all four if left out. */ dimensions?: readonly Dimension[] }): { show: (s: Summary) => void; clear: () => void } {
   const L = o.lang, t = (k: keyof typeof TEXT): string => TEXT[k][L];
   const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls = '', text = ''): HTMLElementTagNameMap[K] => { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = text; return e; };
   let root: HTMLElement | null = null;
@@ -32,7 +32,7 @@ export function mountReport(parent: HTMLElement, o: { lang: keyof Both; onPracti
         const list = el('ul', 'totals');
         for (const line of totals) list.append(el('li', '', line));
         parts.push(list);
-        parts.push(section('skills', t('skills'), DIMENSIONS.map(k => {
+        parts.push(section('skills', t('skills'), (o.dimensions ?? DIMENSIONS).map(k => {
           const v = s.skills[k], change = s.change[k];
           const share = v.percent === null ? `${t('few')} (${v.right}/${v.of})` : `${v.right}/${v.of} · ${v.percent}%`;
           return `${SKILL[k][L]}: ${share}${change === null ? '' : ` (${change > 0 ? '+' : ''}${change} ${t('points')})`}`;
