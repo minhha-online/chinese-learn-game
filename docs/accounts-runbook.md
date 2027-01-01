@@ -62,21 +62,17 @@ Without the first three settings a build carries no account code and progress st
 
 The free plan makes **no automatic backups**; Pro keeps 7 days of daily ones ([their page](https://supabase.com/docs/guides/platform/backups)). The save history inside the database does not protect against losing the database.
 
-On the free plan, at least weekly, from a computer only the owner uses:
+The owner's private repository `chinese-learn-game-backups` takes a copy of the players project every Monday, 03:17 in Vietnam ([the job](backup-workflow.yml); the copy that runs is in that repository). Each copy is an artifact of its run, deleted after 30 days: that is also when a deleted account is gone from the backups. It needs one secret there, `BACKUP_DB_URL`: the project's **Session pooler** connection string with the database password. **State: waiting for the owner to add the secret; no copy has been taken yet.**
 
-```sh
-npx -y supabase@3.6.0 db dump --linked --data-only -f data-$(date +%F).sql
-```
-
-The file holds players' mail addresses and progress. Keep it encrypted, outside the repository, and delete copies older than 30 days: that is also when a deleted account is gone from the backups.
+The copies hold players' mail addresses and progress. Never copy one into this repository, which is public.
 
 ## Restore
 
-`npm run test:db` rehearses this on the local database (`supabase/tests/restore.test.ts`): a saved player comes back byte for byte, and an account deleted after the backup stays deleted. It has **not** been rehearsed on a hosted project.
+`npm run test:db` rehearses this on the local database (`supabase/tests/restore.test.ts`): a saved player comes back byte for byte, and an account deleted after the backup stays deleted. The weekly backup's own command (`supabase db dump --data-only`) was rehearsed on the local database on 2027-01-01: every account and game table came back identical. Neither has been rehearsed on a hosted project.
 
 1. Stop writes: pause the project, or restore into a new one and leave the old one untouched.
 2. Save the list of deletions from the database as it was: `psql "$BEFORE" -c "\copy game.deletions to 'deletions.csv' csv"`.
-3. Restore (Dashboard → Database → Backups on Pro; else run the migrations on an empty project and load the data dump).
+3. Restore (Dashboard → Database → Backups on Pro; else run the migrations on an empty project, then `psql "$RESTORED" -v ON_ERROR_STOP=1 --single-transaction -f accounts.sql` with the unzipped copy of the weekly backup).
 4. Delete those accounts again: from the folder holding the list, `psql "$RESTORED" -v ON_ERROR_STOP=1 -f <repository>/supabase/restore_deletions.sql`.
 5. Compare a few known saves, then point `VITE_SUPABASE_URL` and the key at the restored project if it is a new one.
 
