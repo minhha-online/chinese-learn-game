@@ -1,0 +1,12 @@
+/* The grammar puzzles (src/upgrades/grammar/view.ts). Everything is inside .u03. */
+.u03 { box-sizing: border-box; width: min(560px, 100%); max-height: 100%; overflow: auto; padding: 12px 16px 16px; border: 3px solid #f2b32c; border-radius: 14px; background: #2a0a14; color: #ffe9c4; font: 17px/1.45 "Game Sans", sans-serif; text-align: center; }
+.u03 header { display: flex; align-items: center; gap: 10px; } .u03 h2 { flex: 1; margin: 0; font: 700 20px/1.2 "Game Serif", serif; color: #ffcf5a; text-align: left; }
+.u03 p { margin: 8px 0; text-wrap: pretty; } .u03 .small, .u03 .count { font-size: 15px; }
+.u03 button { font: inherit; font-weight: 700; color: #ffe9c4; background: #64182a; border: 2px solid #c9862a; border-radius: 9px; min-height: 44px; min-width: 44px; padding: 4px 14px; cursor: pointer; touch-action: manipulation; }
+.u03 button.hot { background: #f2b32c; color: #3a0c16; border-color: #ffe08a; } .u03 button:disabled { opacity: .35; cursor: default; } .u03 button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; } .u03 .body:focus { outline: none; }
+.u03 .line, .u03 .bank, .u03 .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0; }
+.u03 .line { min-height: 62px; align-items: center; padding: 6px; border: 2px dashed #c9862a; border-radius: 10px; }
+.u03 .tile { display: flex; flex-direction: column; align-items: center; line-height: 1.2; } .u03 .tile b { font-size: 26px; } .u03 .tile small { font-size: 13px; font-weight: 400; }
+.u03 .hint, .u03 .explain { padding: 8px 12px; border: 1px solid #c9862a; border-radius: 10px; }
+@media (max-width: 640px) { .u03 { padding: 10px 12px 12px; font-size: 16px; } .u03 .tile b { font-size: 24px; } }
+.u03 .line .tile:disabled { opacity: 1; cursor: default; }

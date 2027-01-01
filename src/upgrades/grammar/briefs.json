@@ -1,0 +1,483 @@
+{
+ "version": 1,
+ "briefs": [
+  {
+   "pattern": "fixture.identity",
+   "topic": "fixture.topic.identify",
+   "name": "是",
+   "action": "identify",
+   "words": [
+    "hsk1_0186",
+    "hsk1_0107",
+    "hsk1_0249",
+    "hsk1_0258",
+    "hsk1_0013"
+   ],
+   "introduced": [
+    "是",
+    "不是"
+   ],
+   "tested": [
+    "是",
+    "不是"
+   ],
+   "prerequisite": "The village square, after meeting the teacher",
+   "roles": {
+    "player": "witness",
+    "other": "the disguised person"
+   },
+   "responses": [
+    "他是老师",
+    "他不是医生"
+   ],
+   "paraphrases": [],
+   "mistake": {
+    "vi": "Dùng 有 như thể là “là”.",
+    "en": "Using 有 as if it meant “is”."
+   },
+   "explain": {
+    "vi": "A 是 B: A là B. Muốn phủ định thì nói 不是.",
+    "en": "A 是 B: A is B. To deny it, say 不是."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Một người mới đến, một nghề khác.",
+    "en": "A newcomer with another job."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.existence",
+   "topic": "fixture.topic.pack",
+   "name": "有 / 没有",
+   "action": "pack",
+   "words": [
+    "hsk1_0263",
+    "hsk1_0123",
+    "hsk1_0190",
+    "hsk1_0159",
+    "hsk1_0193",
+    "hsk2_0133"
+   ],
+   "introduced": [
+    "有",
+    "没有"
+   ],
+   "tested": [
+    "有",
+    "没有"
+   ],
+   "prerequisite": "After the first visit to the market",
+   "roles": {
+    "player": "packer",
+    "other": "the list keeper"
+   },
+   "responses": [
+    "书包里有苹果",
+    "书包里没有水"
+   ],
+   "paraphrases": [],
+   "mistake": {
+    "vi": "Nói 不有 thay cho 没有.",
+    "en": "Saying 不有 for 没有."
+   },
+   "explain": {
+    "vi": "Nơi hoặc người + 有 + vật. Không có thì nói 没有.",
+    "en": "Place or person + 有 + thing. When it is not there, say 没有."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Không phải cặp mà là túi áo của chính mình.",
+    "en": "Not a bag but your own pockets."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.location",
+   "topic": "fixture.topic.deliver",
+   "name": "在",
+   "action": "deliver",
+   "words": [
+    "hsk1_0271",
+    "hsk1_0270",
+    "hsk1_0295",
+    "hsk1_0174",
+    "hsk1_0251",
+    "hsk1_0261"
+   ],
+   "introduced": [
+    "在"
+   ],
+   "tested": [
+    "在"
+   ],
+   "prerequisite": "After the school chapter",
+   "roles": {
+    "player": "courier's helper",
+    "other": "the courier"
+   },
+   "responses": [
+    "书在桌子上",
+    "老师在学校"
+   ],
+   "paraphrases": [
+    "桌子上有书"
+   ],
+   "mistake": {
+    "vi": "Viết 再 vì đọc giống nhau.",
+    "en": "Writing 再 because it sounds the same."
+   },
+   "explain": {
+    "vi": "Người hoặc vật + 在 + nơi.",
+    "en": "Person or thing + 在 + place."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Không phải gói hàng mà là một lá thư cho mẹ.",
+    "en": "Not a parcel but a letter for mum."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.request",
+   "topic": "fixture.topic.ask",
+   "name": "想 / 要",
+   "action": "ask",
+   "words": [
+    "hsk1_0229",
+    "hsk1_0252",
+    "hsk1_0017",
+    "hsk1_0078",
+    "hsk1_0021"
+   ],
+   "introduced": [
+    "想",
+    "要"
+   ],
+   "tested": [
+    "想 or 要 before a verb or a thing"
+   ],
+   "prerequisite": "A visit to a friend's home",
+   "roles": {
+    "player": "guest",
+    "other": "host"
+   },
+   "responses": [
+    "我想喝茶",
+    "我要喝茶",
+    "我要一杯茶"
+   ],
+   "paraphrases": [
+    "给我一杯茶"
+   ],
+   "mistake": {
+    "vi": "Bỏ động từ sau 想.",
+    "en": "Leaving out the verb after 想."
+   },
+   "explain": {
+    "vi": "想 là muốn hoặc định; 要 thẳng hơn, như khi gọi món. Nhiều câu dùng được cả hai.",
+    "en": "想 is would like; 要 is more direct, as when ordering. Many sentences take either."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Gọi món ở quán, không phải ở nhà bạn.",
+    "en": "Ordering at a stall, not at a friend's."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.comparison",
+   "topic": "fixture.topic.compare",
+   "name": "比",
+   "action": "compare",
+   "words": [
+    "hsk2_0009",
+    "hsk2_0040",
+    "hsk1_0200",
+    "hsk1_0202"
+   ],
+   "introduced": [
+    "比"
+   ],
+   "tested": [
+    "who stands before 比"
+   ],
+   "prerequisite": "After adjectives with 很 are known",
+   "roles": {
+    "player": "judge",
+    "other": "two people being measured"
+   },
+   "responses": [
+    "他比她高"
+   ],
+   "paraphrases": [
+    "她没有他高"
+   ],
+   "mistake": {
+    "vi": "Đổi chỗ hai người làm nghĩa ngược.",
+    "en": "Swapping the two people turns the meaning around."
+   },
+   "explain": {
+    "vi": "A 比 B 高: A cao hơn B. Không thêm 很.",
+    "en": "A 比 B 高: A is taller than B. Do not add 很."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "So hai cái cây thay cho hai người.",
+    "en": "Compare two trees instead of two people."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.change",
+   "topic": "fixture.topic.notice",
+   "name": "了",
+   "action": "notice",
+   "words": [
+    "hsk1_0108",
+    "hsk1_0226",
+    "hsk1_0109",
+    "hsk1_0169"
+   ],
+   "introduced": [
+    "了 at the end of a sentence"
+   ],
+   "tested": [
+    "了 for a change of state in this scene only"
+   ],
+   "prerequisite": "A scene the player has seen before and after",
+   "roles": {
+    "player": "observer",
+    "other": "a friend who missed it"
+   },
+   "responses": [
+    "下雨了",
+    "天气冷了"
+   ],
+   "paraphrases": [],
+   "mistake": {
+    "vi": "Coi 了 là thì quá khứ.",
+    "en": "Taking 了 for a past tense."
+   },
+   "explain": {
+    "vi": "了 cuối câu ở đây báo một điều vừa khác đi. Nó không phải thì quá khứ.",
+    "en": "了 at the end here says something has changed. It is not a past tense."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Đèn trong phòng tắt rồi lại sáng.",
+    "en": "A lamp in a room that was out and now shines."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.disposal",
+   "topic": "fixture.topic.place",
+   "name": "把",
+   "action": "place",
+   "words": [
+    "hsk3_0006",
+    "hsk3_0115",
+    "hsk1_0190",
+    "hsk1_0295",
+    "hsk1_0174"
+   ],
+   "introduced": [
+    "把"
+   ],
+   "tested": [
+    "object before the verb, with a result after it"
+   ],
+   "prerequisite": "After 放 and 在 are known",
+   "roles": {
+    "player": "helper",
+    "other": "the one tidying"
+   },
+   "responses": [
+    "把书放在桌子上"
+   ],
+   "paraphrases": [
+    "书放在桌子上"
+   ],
+   "mistake": {
+    "vi": "Thiếu kết quả sau động từ.",
+    "en": "No result after the verb."
+   },
+   "explain": {
+    "vi": "把 + vật + động từ + kết quả: nói ta làm gì với một vật đã biết.",
+    "en": "把 + thing + verb + result: what is done to a known thing."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Đặt cốc vào cặp thay vì sách lên bàn.",
+    "en": "Put the cup in the bag instead of the book on the table."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.passive",
+   "topic": "fixture.topic.report",
+   "name": "被",
+   "action": "report",
+   "words": [
+    "hsk3_0017",
+    "hsk1_0159",
+    "hsk1_0064",
+    "hsk1_0119",
+    "hsk1_0021",
+    "hsk1_0108"
+   ],
+   "introduced": [
+    "被"
+   ],
+   "tested": [
+    "who did it and to whom"
+   ],
+   "prerequisite": "Well after 把, with a scene that shows who did what",
+   "roles": {
+    "player": "witness",
+    "other": "the one asking"
+   },
+   "responses": [
+    "苹果被狗吃了"
+   ],
+   "paraphrases": [
+    "狗吃了苹果",
+    "狗把苹果吃了"
+   ],
+   "mistake": {
+    "vi": "Đổi chỗ người làm và vật chịu.",
+    "en": "Swapping the doer and the thing done to."
+   },
+   "explain": {
+    "vi": "Vật chịu + 被 + người làm + động từ + kết quả.",
+    "en": "Affected + 被 + doer + verb + result."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Lần này là mèo và cá.",
+    "en": "This time it is the cat."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.condition",
+   "topic": "fixture.topic.choose",
+   "name": "如果…就…",
+   "action": "choose",
+   "words": [
+    "hsk3_0317",
+    "hsk2_0073",
+    "hsk1_0226",
+    "hsk2_0090",
+    "hsk2_0193"
+   ],
+   "introduced": [
+    "如果",
+    "就"
+   ],
+   "tested": [
+    "which half is the condition"
+   ],
+   "prerequisite": "A fork in the road with a sign of the weather",
+   "roles": {
+    "player": "guide",
+    "other": "a traveller"
+   },
+   "responses": [
+    "如果下雨，我们就走这条路"
+   ],
+   "paraphrases": [
+    "下雨的话就走这条路"
+   ],
+   "mistake": {
+    "vi": "Đặt 就 trước chủ ngữ.",
+    "en": "Putting 就 before the subject."
+   },
+   "explain": {
+    "vi": "如果 + điều kiện，chủ ngữ + 就 + việc sẽ làm.",
+    "en": "如果 + condition，subject + 就 + what follows."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Điều kiện là trời lạnh, việc làm là mặc thêm áo.",
+    "en": "The condition is cold weather; the action is another coat."
+   },
+   "review": "awaiting"
+  },
+  {
+   "pattern": "fixture.concession",
+   "topic": "fixture.topic.explain",
+   "name": "虽然…但是…",
+   "action": "explain",
+   "words": [
+    "hsk2_0136",
+    "hsk2_0031",
+    "hsk1_0109",
+    "hsk1_0079"
+   ],
+   "introduced": [
+    "虽然",
+    "但是"
+   ],
+   "tested": [
+    "which half is the obstacle"
+   ],
+   "prerequisite": "Late in a chapter where something succeeds against a difficulty",
+   "roles": {
+    "player": "solver",
+    "other": "the doubter"
+   },
+   "responses": [
+    "虽然很冷，但是他去学校"
+   ],
+   "paraphrases": [
+    "很冷，可是他还是去学校"
+   ],
+   "mistake": {
+    "vi": "Dùng như thể là nguyên nhân và kết quả.",
+    "en": "Using it as cause and result."
+   },
+   "explain": {
+    "vi": "虽然 + khó khăn，但是 + điều vẫn xảy ra.",
+    "en": "虽然 + obstacle，但是 + what happens anyway."
+   },
+   "fallback": {
+    "vi": "Không cần âm thanh hay gõ chữ: chạm vào các mảnh. Bỏ qua lúc nào cũng được.",
+    "en": "No sound or typing is needed: tap the tiles. It can be skipped at any time."
+   },
+   "second": {
+    "vi": "Mưa to mà chợ vẫn họp.",
+    "en": "It pours, yet the market is held."
+   },
+   "review": "awaiting"
+  }
+ ]
+}
