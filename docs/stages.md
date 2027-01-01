@@ -76,6 +76,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 64 | [Breakfast at midnight](../design/stage-64-plan.md) | [land4stage64](../src/stages/land4stage64.ts) | [breakfast](../src/world/breakfast.ts) | [breakfast](../data/stages/breakfast_lines.json) | [land4stage64](../tests/integration/land4stage64.spec.ts) | rv_s64a, rv_s64b, rv_s64c |
 | 65 | [The missing flavour](../design/stage-65-plan.md) | [land4stage65](../src/stages/land4stage65.ts) | [flavour](../src/world/flavour.ts) | [flavour](../data/stages/flavour_lines.json) | [land4stage65](../tests/integration/land4stage65.spec.ts) | rv_s65a, rv_s65b, rv_s65c |
 | 66 | [Two prices for one packet](../design/stage-66-plan.md) | [land4stage66](../src/stages/land4stage66.ts) | [prices](../src/world/prices.ts) | [prices](../data/stages/prices_lines.json) | [land4stage66](../tests/integration/land4stage66.spec.ts) | rv_s66a, rv_s66b, rv_s66c |
+| 67 | [The weight of a shadow](../design/stage-67-plan.md) | [land4stage67](../src/stages/land4stage67.ts) | [weight](../src/world/weight.ts) | [weight](../data/stages/weight_lines.json) | [land4stage67](../tests/integration/land4stage67.spec.ts) | rv_s67a, rv_s67b, rv_s67c |
 <!-- /stages -->
 
 ## What to open next

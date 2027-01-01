@@ -626,7 +626,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Đồng xu mềm như giấy, mở ra thành một tờ phiếu cân! “这不是钱，是一张票！” Giữa phiếu có một con sông.', 'The coin is as soft as paper, and it unfolds into the ticket of a scale! “这不是钱，是一张票！” A river runs down the middle of it.'),
   })), LATE),
   rv_s66c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(PRICE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s67a_intro', watch: () => ROOM, card: () => wonCard(PRICE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s66a_intro') }],
     enter: () => { show('tpweigh', -2.8, -4, 1); seller(-.2, -2.7, { r: .2, mood: 'cheer' }); buyer(1.7, -2.6, { r: -.2, mood: 'cheer' }); if (bought()) show('tppacket', 4.4, -4.4, .6); place(4.9, .6); tomorrow(...PRICE_C); sfx.win(); later(.6, () => say(lineOf('rv_s66_twice'))); },
     say: V('Phiếu cân ghi: cùng một gói trà, mà sang bờ sông bên kia lại nặng gấp đôi! Hôm khác mình đi tìm cái cân ấy nhé!', 'The ticket says that the same packet weighed twice as much on one side of the river! Another day we’ll look for that scale!'),
