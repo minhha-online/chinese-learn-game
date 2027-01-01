@@ -1,6 +1,6 @@
 # A weekly copy of the players' accounts (docs/accounts-runbook.md, "Backups"). It runs as .github/workflows/backup.yml of a
 # PRIVATE repository of the owner's, never of this public one: the copy holds players' mail addresses and progress.
-# Its one secret, BACKUP_DB_URL, is the players project's "Session pooler" connection string, with the database password.
+# Its one secret, BACKUP_DB_PASSWORD, is the players project's database password. The job finds the server itself.
 name: Weekly backup
 
 on:
@@ -19,15 +19,25 @@ jobs:
     timeout-minutes: 15
     env:
       DO_NOT_TRACK: '1'
-      BACKUP_DB_URL: ${{ secrets.BACKUP_DB_URL }}
+      BACKUP_DB_PASSWORD: ${{ secrets.BACKUP_DB_PASSWORD }}
+      PROJECT: grlyrhvvupdamuvqosiu
+      REGION: ap-southeast-1
     steps:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - name: Copy the accounts
         run: |
-          test -n "$BACKUP_DB_URL" || { echo 'The secret BACKUP_DB_URL is missing.'; exit 1; }
-          npx -y supabase@3.6.0 db dump --db-url "$BACKUP_DB_URL" --data-only -f accounts.sql
+          test -n "$BACKUP_DB_PASSWORD" || { echo 'The secret BACKUP_DB_PASSWORD is missing.'; exit 1; }
+          password=$(node -p 'encodeURIComponent(process.env.BACKUP_DB_PASSWORD)')
+          echo "::add-mask::$password"
+          # Supabase's session pooler (IPv4). A project sits on one of these; the others answer that they do not know it.
+          done=
+          for n in 1 0; do
+            host="aws-$n-$REGION.pooler.supabase.com"
+            if npx -y supabase@3.6.0 db dump --db-url "postgresql://postgres.$PROJECT:$password@$host:5432/postgres" --data-only -f accounts.sql; then done=yes; break; fi
+          done
+          test -n "$done" || { echo 'No copy taken. The usual cause: the database password changed.'; exit 1; }
           grep -q 'PostgreSQL database dump complete' accounts.sql
           # An empty or wrong database must not pass for a backup.
           grep -q 'INSERT INTO "auth"."users"' accounts.sql || { echo 'The copy holds no account.'; exit 1; }
