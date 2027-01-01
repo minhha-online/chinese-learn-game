@@ -1516,6 +1516,27 @@ export const PICTURES: Record<string, Picture> = {
   梦: P('<path d="M30 8V50M14 22H46M30 24L14 44M30 24L46 44M70 8V50M54 22H86M70 24L54 44M70 24L86 44M54 58Q44 76 26 82M50 66H74Q64 90 30 96M46 74L58 82"/>', '林 rừng + 夕 đêm: lạc trong rừng lúc đêm, GIẤC MƠ.', '林 a wood + 夕 night: lost in a wood at night, a DREAM.'),
   困: P('<path d="M12 10H88V92H12ZM26 40H74M50 22V82M50 42L28 70M50 42L72 70"/>', '木 cái cây trong 囗 cái khung: bí, BUỒN NGỦ.', '木 a tree inside 囗 a frame: stuck, SLEEPY.'),
   躺: P('<path d="M8 78H92M12 78V54M20 58A8 8 0 1 0 21 58M32 66H88M62 66L76 46L90 66"/>', '身 thân + 尚: thân mình duỗi ra, NẰM.', '身 the body + 尚: stretched out, to LIE DOWN.'),
+  // Stage 74, The child after the bell (HSK 4).
+  教师: W('<path d="M20 24L50 12L80 24L50 36ZM76 28V46M50 40A14 14 0 1 0 51 40M26 92Q26 68 50 68T74 92"/>', '教 dạy + 师 thầy: GIÁO VIÊN.', '教 to teach + 师 a master: a TEACHER.'),
+  课堂: W('<path d="M12 10H88V46H12ZM26 24H62M26 34H50M18 66H42M58 66H82M30 66V92M70 66V92"/>', '课 bài học + 堂 gian phòng: GIỜ HỌC trên lớp.', '课 a lesson + 堂 a hall: CLASS, the lesson in the room.'),
+  课程: W('<path d="M14 14H86V88H14ZM14 34H86M26 50H60M26 64H60M26 78H60M68 48L74 54L82 44"/>', '课 bài học + 程 chặng đường: cả MÔN HỌC.', '课 a lesson + 程 the stages of a journey: a COURSE.'),
+  教学: W('<path d="M30 12A10 10 0 1 0 31 12M14 56Q30 32 46 56M30 34V66M56 58H74V76H56ZM70 36H88V54H70Z"/>', '教 dạy + 学 học: DẠY HỌC.', '教 to teach + 学 to learn: TEACHING.'),
+  教育: W('<path d="M22 20A9 9 0 1 0 23 20M78 20A9 9 0 1 0 79 20M50 40A8 8 0 1 0 51 40M14 62Q22 40 34 56M86 62Q78 40 66 56M38 90V66H62V90M26 92H74"/>', '教 dạy + 育 nuôi: GIÁO DỤC.', '教 to teach + 育 to bring up: EDUCATION.'),
+  师生: W('<path d="M28 14A12 12 0 1 0 29 14M72 28A10 10 0 1 0 73 28M12 90Q12 46 28 46Q44 46 44 90M60 90Q60 56 72 56Q84 56 84 90M42 66H62"/>', '师 thầy + 生 trò: THẦY TRÒ.', '师 a master + 生 a pupil: TEACHERS AND PUPILS.'),
+  家长: W('<path d="M10 40L50 8L90 40M20 34V92H80V34M40 46A8 8 0 1 0 41 46M36 92V68Q48 58 52 74M62 66A6 6 0 1 0 63 66M62 80V92"/>', '家 nhà + 长 người lớn đứng đầu: PHỤ HUYNH.', '家 home + 长 the elder: a PARENT.'),
+  点名: W('<path d="M14 12H64V88H14ZM24 30H40M24 48H40M24 66H40M48 28L52 32L60 24M48 46L52 50L60 42M82 30V62M82 72V76"/>', '点 chấm + 名 tên: ĐIỂM DANH.', '点 to tick + 名 a name: to CALL THE ROLL.'),
+  入学: W('<path d="M54 34L72 16L90 34M58 32V86H86V32M66 86V62H78V86M6 62H44M34 50L46 62L34 74"/>', '入 vào + 学 học: NHẬP HỌC.', '入 to enter + 学 to study: to ENROL.'),
+  学院: W('<path d="M8 40L50 10L92 40ZM18 40V84M34 40V84M50 40V84M66 40V84M82 40V84M8 90H92"/>', '学 học + 院 khuôn viên: HỌC VIỆN.', '学 study + 院 a walled yard: a COLLEGE.'),
+  学费: W('<path d="M50 16A34 34 0 1 0 51 16M34 32L50 50L66 32M50 50V70M38 54H62M38 62H62"/>', '学 học + 费 khoản tiền: HỌC PHÍ.', '学 study + 费 a fee: TUITION FEES.'),
+  寒假: W('<path d="M50 8V92M14 28L86 72M86 28L14 72M40 14L50 24L60 14M40 86L50 76L60 86"/>', '寒 rét + 假 nghỉ: NGHỈ ĐÔNG.', '寒 cold + 假 a break: the WINTER BREAK.'),
+  暑假: W('<path d="M50 30A20 20 0 1 0 51 30M50 6V18M50 82V94M8 50H20M80 50H92M20 20L28 28M72 72L80 80M80 20L72 28M28 72L20 80"/>', '暑 nóng bức + 假 nghỉ: NGHỈ HÈ.', '暑 summer heat + 假 a break: the SUMMER BREAK.'),
+  功课: W('<path d="M10 70L50 58L90 70V92L50 80L10 92ZM50 58V80M60 14L72 26L48 50L34 54L38 40Z"/>', '功 công sức + 课 bài học: BÀI TẬP.', '功 effort + 课 a lesson: HOMEWORK.'),
+  预习: W('<path d="M10 40L40 30L70 40V86L40 76L10 86ZM40 30V76M76 8A16 16 0 1 0 77 8M76 16V24L84 24"/>', '预 trước + 习 tập: XEM BÀI TRƯỚC.', '预 beforehand + 习 to practise: to PREPARE a lesson.'),
+  自习: W('<path d="M70 8A14 14 0 1 0 84 28A11 11 0 0 1 70 8ZM34 24A11 11 0 1 0 35 24M14 66Q16 48 34 48T54 66M8 70H72M16 70V92M62 70V92"/>', '自 tự mình + 习 tập: TỰ HỌC TRÊN LỚP.', '自 oneself + 习 to practise: a STUDY PERIOD.'),
+  自学: W('<path d="M50 10A12 12 0 1 0 51 10M50 34V46M10 54L50 46L90 54V88L50 80L10 88ZM50 46V80M76 14L90 30M90 14L76 30"/>', '自 tự mình + 学 học: TỰ HỌC, không thầy.', '自 oneself + 学 to learn: to TEACH ONESELF.'),
+  基础: W('<path d="M10 72H36V90H10ZM37 72H63V90H37ZM64 72H90V90H64ZM24 54H50V72H24ZM50 54H76V72H50ZM30 36L50 10L70 36Z"/>', '基 nền + 础 đá tảng: NỀN TẢNG.', '基 a base + 础 a footing stone: a FOUNDATION.'),
+  基本: W('<path d="M50 10V76M24 30H76M50 34L26 60M50 34L74 60M36 66H64M10 90H90"/>', '基 nền + 本 gốc: CƠ BẢN.', '基 a base + 本 a root: BASIC.'),
+  知识: W('<path d="M50 8A22 22 0 0 1 62 48V56H38V48A22 22 0 0 1 50 8ZM40 64H60M18 10L26 18M82 10L74 18M14 72L50 66L86 72V92L50 86L14 92Z"/>', '知 biết + 识 nhận ra: KIẾN THỨC.', '知 to know + 识 to recognise: KNOWLEDGE.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1584,7 +1605,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 47: the side that is not shared: 至 of 室, 里 of 理, 乍 of 作, 木 of 休, the right of 假, 义 of 议, 夬 of 决, the lower part of 定, 口 of 名, 去 of 法, 刀 and 牛 of 解, 隹 of 难, 丁 of 打, the lower part of 算, 女 of 要, 元 of 完, 吉 of 结 */ 理: [4, 5, 6, 7, 8, 9, 10], 休: [2, 3, 4, 5], 议: [2, 3, 4], 决: [2, 3, 4, 5], 定: [3, 4, 5, 6, 7], 名: [3, 4, 5], 法: [3, 4, 5, 6, 7], 解: [7, 8, 9, 10, 11, 12], 打: [3, 4], 算: [6, 7, 8, 9, 10, 11, 12, 13], 要: [6, 7, 8], 完: [3, 4, 5, 6], 结: [3, 4, 5, 6, 7, 8],
   /* Stage 44: the fire 灬 of 照 and 然; the eye 目 of 相; the water 氵 of 演; 日 of 音; 木 of 朵; 士 of 声; 又 of 难; the mouth of 听; the dog 犬 of 哭 and 突; the heart of 感; 亻 of 像; 见 of 现 */ 相: [4, 5, 6, 7, 8], 演: [0, 1, 2], 音: [5, 6, 7, 8], 朵: [2, 3, 4, 5], 声: [0, 1, 2], 听: [0, 1, 2], 哭: [6, 7, 8, 9], 突: [5, 6, 7, 8], 感: [9, 10, 11, 12], 现: [4, 5, 6, 7],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9],
-  /* Stage 71 */ 庭: [3, 4, 5, 6, 7, 8], 亲: [5, 6, 7, 8], 孙: [3, 4, 5], 戚: [2, 3, 4, 5, 6, 7], 俩: [2, 3, 4, 5, 6, 7, 8], 龄: [8, 9, 10, 11, 12], 童: [5, 6, 7, 8, 9, 10, 11], };
+  /* Stage 71 */ 庭: [3, 4, 5, 6, 7, 8], 亲: [5, 6, 7, 8], 孙: [3, 4, 5], 戚: [2, 3, 4, 5, 6, 7], 俩: [2, 3, 4, 5, 6, 7, 8], 龄: [8, 9, 10, 11, 12], 童: [5, 6, 7, 8, 9, 10, 11],
+  /* Stage 74 */ 堂: [8, 9, 10], 基: [8, 9, 10], 费: [5, 6, 7, 8], 暑: [0, 1, 2, 3], 预: [4, 5, 6, 7, 8, 9], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

@@ -613,7 +613,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Dưới gối là một cái máy ghi âm cũ. Tiếng “chuông” hoá ra là giờ điểm danh ở trường ngày xưa: “这是学校里点名的声音。”', 'Under the pillow lies an old recorder. The “bell” turns out to be a school roll call of long ago: “这是学校里点名的声音。”'),
   }))),
   rv_s73c_end: night({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(BELL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s74a_intro', watch: () => ROOM, card: () => wonCard(BELL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s73a_intro') }],
     enter: () => { away(); show('slbell', -2.6, -3.8, .95); nana(-.1, -2.7, { r: .2 }); put('likeness', 1.8, -2.6, { r: -.2 }); place(4.9, .6); tomorrow(...BELL_C); sfx.win(); later(.6, () => say(lineOf('rv_s73_half'))); },
     say: V('Đã lưu tiếng chuông. Nhưng nghe kỹ: cô giáo gọi, một bạn nhỏ đáp “到…” rồi đứt ngang. Câu trả lời còn thiếu ấy, hôm khác mình đi tìm nhé!', 'The recording is saved. But listen: the teacher calls, one child begins to answer “到…”, and it breaks off. Another day we’ll go and find the rest of that answer!'),

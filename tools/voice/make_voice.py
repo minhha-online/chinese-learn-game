@@ -153,6 +153,9 @@ class Speaker:
             return self.read(text).replace("ㄍㄢ4/ㄇㄠ2", "ㄍㄢ1/ㄇㄠ2")
         if "早晨" in text:  # the word list writes zǎochen, with a light end
             return self.read(text).replace("ㄗㄠ3ㄔㄣ2", "ㄗㄠ3ㄔㄣ5")
+        # 教学, teaching, is jiàoxué, and not the two verbs read apart; 教 before 汉语 is the verb, jiāo.
+        if "教学" in text or "教汉语" in text:
+            return self.read(text).replace("ㄐ要1ㄒ月2", "ㄐ要4ㄒ月2").replace("ㄐ要4/ㄏㄢ4ㄩ3", "ㄐ要1/ㄏㄢ4ㄩ3")
         if "一行" in text or "上个月" in text or "行有" in text or "行写" in text or "哪一行" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
             return self.read(text).replace("ㄒ应2", "ㄏㄤ2").replace("ㄕㄤ4ㄍㄜ4", "ㄕㄤ4ㄍㄜ5")
         if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过
