@@ -243,7 +243,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Owner | Status | What is left |
 |---|---|---|---|
-| [Cloudflare Pages previews](docs/previews.md) | doing | Claude, 2027-01-01 (taken over from Codex at the person's request) | Guest-only guard, a fuller check of the live preview, a quick command for changed tests, and the docs. [Main preview](https://stolen-words-preview-1515884796.pages.dev/) now uploads by itself. |
 | [P0.1 My Words](docs/word-review-plan.md#p01-my-words) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P0.2 Flashcards on demand](docs/word-review-plan.md#p02-flashcards-on-demand) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`cade412`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P1.1 Daily review](docs/word-review-plan.md#p11-daily-review) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`2d796ed`). Not checked: by a person, on a real phone, Vietnamese wording |
@@ -319,7 +318,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 ## Waiting for the person
 
-- Add the account ID and Pages token in GitHub Actions secrets for [automatic preview uploads](docs/previews.md), then run **Preview game** on main.
 - The person plays when every stage is done (their word, 2026-12-30). Until then, don't wait for them to play or approve: go on with the next stage.
 - Play Stages 1 to 20, and say which are approved.
 - Read the Vietnamese lines and the new Hán Việt readings of Stages 10 to 20.
@@ -331,7 +329,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2027-01-01, Codex published the [Cloudflare preview](https://preview-main.chinese-learn-game-1515884796.pages.dev/) for `a3c99e1` after 348 unit and 8 browser checks. Guest saves only. The official game still waits for **Test game**.
+- 2027-01-01, Claude: automatic [Cloudflare previews](docs/previews.md) are on: [main preview](https://stolen-words-preview-1515884796.pages.dev/), guests only, about a minute after a code push; previews for `main` and `preview/*` branches only. Checked live at `18a35c3`: starts, draws 3D, plays a voice, keeps a save, no sign-in. `npm run test:changed` runs the tests of a change.
 - 2027-01-01, Claude: Stage 104 is built and tested on branch `claude/project-thread-l27gaz`; it waits for Stage 103.
 - 2027-01-01, Claude, migration: Stage 31 has its own folder (4.1); shared meadow steps are in `src/play/meadow/steps.ts`.
 - 2026-12-31, Claude (accounts thread): accounts (off until set up), per-word learning records and “Today’s practice” are on `main`; **Test game** passed with a 90-minute limit per machine.
@@ -341,4 +339,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2026-12-31, Claude: claimed Stage 104.
 - 2026-12-31, Claude: Stage 100 is built and tested on branch `claude/project-thread-kkj104`; it waits for Stage 99.
 - 2026-12-31, Claude (session bpssdj): the Vietnamese of 着 zháo (`hsk4_0920`) is the person’s new wording.
-- 2026-12-31, Codex planned [HSK 5](design/land-5-plan.md) for Stages 104–183. Verified [1,591 IDs](design/land-5-words.csv) and [320 earlier-level review placements](design/land-5-review.csv). Implementation is open for claims.
