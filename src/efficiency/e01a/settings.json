@@ -1,0 +1,4 @@
+{
+  "note": "Proposed pilot settings (docs/efficiency/e01a/handoff.md). The skill thresholds and easier_after stay in data/config.json.",
+  "max_age_days": 30
+}

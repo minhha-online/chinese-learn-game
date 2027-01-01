@@ -281,7 +281,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [X05 · Mobile and offline integration](docs/upgrades/release.md#x05) | Claude (Trang's upgrade thread), 2027-01-01 | doing | Graphics in the game: “Lighter graphics” on the title screen; on a cloud machine with the CPU slowed, a walking frame takes 17–33 ms instead of 83–100. [Handoff](docs/upgrades/work/x05/README.md). 487 browser tests (story, old saves, book, square, accounts and others) passed here; waiting for **Test game**. Not checked: a real phone. Left: install and offline play, which wait for the account pilot. |
 | [X06 · Cross-feature release](docs/upgrades/release.md#x06) | - | blocked | X01–X05 and account release evidence. Check [integration queue](docs/upgrades/release.md) before claiming. |
 | Learning efficiency roadmap | Codex, 2026-12-31 | on main | [Ten upgrades and assignment prompt](docs/learning-efficiency.md#dispatch). Documentation only. The E rows deliver isolated work and the I rows connect it. |
-| [E01A · Choose an exercise for one word](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | doing | Claimed. Paths: `src/efficiency/e01a/`, `tests/unit/efficiency/e01a/`, `tools/efficiency/e01a/`, `docs/efficiency/e01a/` ([ownership](docs/learning-efficiency.md#file-ownership)). Hand off to I01. |
+| [E01A · Choose an exercise for one word](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | doing | Built and tested as an isolated module; **not in the game** until I01. [Handoff](docs/efficiency/e01a/handoff.md). Waiting for **Test game**. Not checked by a person: the Vietnamese reasons, the numbers with real players, a real phone |
 | [E01B · Skill histories and expected choices](docs/learning-efficiency.md#e01) | - | todo | Adaptive difficulty. Independent. Own `e01b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I01. |
 | [E02A · Assemble stroke groups by touch or key](docs/learning-efficiency.md#e02) | - | todo | Character construction. Independent. Own `e02a` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
 | [E02B · Component puzzles and stroke checks](docs/learning-efficiency.md#e02) | - | todo | Character construction. Independent. Own `e02b` [paths](docs/learning-efficiency.md#file-ownership). Hand off to I02. |
@@ -320,6 +320,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-01, Claude (E01A thread): [the exercise chooser](docs/efficiency/e01a/handoff.md) is built and tested as a separate module. Players do not meet it yet.
 - 2027-01-01, Claude (Trang's upgrade thread): the upgrade modules U01 to U12 are on `main`, U01 to U11 with **Test game** passed. In the game now: the chosen word is noted with a choice among words (X01), and the village shows well flowers and a stall awning once earned (X03).
 - 2027-01-01, Claude, scheduled: Stages 69 to 73 are on `main` after Stage 68; every test passed there.
 - 2027-01-01, Claude (U01 thread): [mistake patterns](docs/upgrades/work/mistakes/README.md) are built and tested as a separate module, with a market errand for 买 and 卖. Players do not meet it yet.
@@ -329,4 +330,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude: automatic [Cloudflare previews](docs/previews.md) are on: [main preview](https://stolen-words-preview-1515884796.pages.dev/), guests only, about a minute after a code push; previews for `main` and `preview/*` branches only. Checked live at `18a35c3`: starts, draws 3D, plays a voice, keeps a save, no sign-in. `npm run test:changed` runs the tests of a change.
 - 2027-01-01, Claude: Stage 104 is built and tested on branch `claude/project-thread-l27gaz`; it waits for Stage 103.
 - 2027-01-01, Claude, migration: Stage 31 has its own folder (4.1); shared meadow steps are in `src/play/meadow/steps.ts`.
-- 2026-12-31, Claude (accounts thread): accounts (off until set up), per-word learning records and “Today’s practice” are on `main`; **Test game** passed with a 90-minute limit per machine.
