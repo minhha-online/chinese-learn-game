@@ -67,5 +67,6 @@
   "67": {"world":["src/world/weight.ts"],"lines":["data/stages/weight_lines.json"],"tests":["tests/integration/land4stage67.spec.ts"]},
   "68": {"world":["src/world/overtime.ts"],"lines":["data/stages/overtime_lines.json"],"tests":["tests/integration/land4stage68.spec.ts"]},
   "69": {"world":["src/world/manual.ts"],"lines":["data/stages/manual_lines.json"],"tests":["tests/integration/land4stage69.spec.ts"]},
-  "70": {"world":["src/world/uniform.ts"],"lines":["data/stages/uniform_lines.json"],"tests":["tests/integration/land4stage70.spec.ts"]}
+  "70": {"world":["src/world/uniform.ts"],"lines":["data/stages/uniform_lines.json"],"tests":["tests/integration/land4stage70.spec.ts"]},
+  "71": {"world":["src/world/family.ts"],"lines":["data/stages/postmarks_lines.json"],"tests":["tests/integration/land4stage71.spec.ts"]}
 }

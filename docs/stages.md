@@ -80,6 +80,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 68 | [The press that works overtime](../design/stage-68-plan.md) | [land4stage68](../src/stages/land4stage68.ts) | [overtime](../src/world/overtime.ts) | [overtime](../data/stages/overtime_lines.json) | [land4stage68](../tests/integration/land4stage68.spec.ts) | rv_s68a, rv_s68b, rv_s68c |
 | 69 | [Read that line again](../design/stage-69-plan.md) | [land4stage69](../src/stages/land4stage69.ts) | [manual](../src/world/manual.ts) | [manual](../data/stages/manual_lines.json) | [land4stage69](../tests/integration/land4stage69.spec.ts) | rv_s69a, rv_s69b, rv_s69c |
 | 70 | [The witness in the mirror](../design/stage-70-plan.md) | [land4stage70](../src/stages/land4stage70.ts) | [uniform](../src/world/uniform.ts) | [uniform](../data/stages/uniform_lines.json) | [land4stage70](../tests/integration/land4stage70.spec.ts) | rv_s70a, rv_s70b, rv_s70c |
+| 71 | [A family of postmarks](../design/stage-71-plan.md) | [land4stage71](../src/stages/land4stage71.ts) | [family](../src/world/family.ts) | [postmarks](../data/stages/postmarks_lines.json) | [land4stage71](../tests/integration/land4stage71.spec.ts) | rv_s71a, rv_s71b, rv_s71c |
 <!-- /stages -->
 
 ## What to open next

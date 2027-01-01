@@ -195,4 +195,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['早餐', '早饭'], ['餐厅', '饭馆'], ['小吃', '美食'], ['馒头', '包子'], ['厨师', '师傅']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['早餐', '晚餐'], ['餐厅', '厨房'], ['汤', '馒头'], ['刀', '烤'], ['倒', '垃圾']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the family badges (Stage 71)', () => {
+    for (const [a, b] of [['父亲', '爸爸'], ['母亲', '妈妈'], ['父母', '父亲'], ['父女', '父亲'], ['儿童', '小朋友'], ['俩', '两'], ['兄弟', '弟弟']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['父女', '母女'], ['父子', '父女'], ['孙女', '孙子'], ['少年', '青年'], ['中年', '老年'], ['父亲', '母亲']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

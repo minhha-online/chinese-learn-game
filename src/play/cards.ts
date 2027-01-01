@@ -1453,6 +1453,27 @@ export const PICTURES: Record<string, Picture> = {
   理发: W('<path d="M20 78A10 10 0 1 0 40 78A10 10 0 1 0 20 78M60 78A10 10 0 1 0 80 78A10 10 0 1 0 60 78M36 70L72 14M64 70L28 14"/>', '理 sửa sang + 发 tóc: CẮT TÓC.', '理 to put in order + 发 hair: a HAIRCUT.'),
   挂: P('<path d="M50 8V30Q66 34 60 46M50 30L12 68H88L50 30M36 68V92M64 68V92"/>', '扌 tay + 圭: đưa tay móc lên, TREO.', '扌 a hand + 圭: reach up and hook it on, to HANG.'),
   擦: P('<path d="M10 74H90M20 66H52V52H20ZM52 58L78 30M72 22L86 36M60 74L66 84M74 70L84 80M46 80L50 90"/>', '扌 tay + 察 xem kỹ: lau cho nhìn thấy rõ, LAU.', '扌 a hand + 察 to look closely: rub till you see clearly, to WIPE.'),
+  /* Stage 71: a family of postmarks. */
+  家庭: W('<path d="M10 46L50 12L90 46M20 38V88H80V38M34 60a6 6 0 1 0 .1 0M66 60a6 6 0 1 0 .1 0M50 70a4 4 0 1 0 .1 0"/>', '家 nhà + 庭 sân: cả nhà dưới một mái, GIA ĐÌNH.', '家 home + 庭 courtyard: everybody under one roof, a FAMILY.'),
+  父母: W('<path d="M32 20a9 9 0 1 0 .1 0M68 20a9 9 0 1 0 .1 0M32 38V66L22 88M32 66L42 88M68 38L56 70H80L68 38M62 70V88M74 70V88"/>', '父 cha + 母 mẹ: BỐ MẸ.', '父 father + 母 mother: PARENTS.'),
+  父亲: W('<path d="M40 14a10 10 0 1 0 .1 0M40 34V66L28 90M40 66L52 90M22 50L40 40L58 50M62 66H88V84H62ZM70 66V58H80V66"/>', '父 cha + 亲 thân: CHA, gọi trang trọng.', '父 father + 亲 close kin: FATHER, said with respect.'),
+  母亲: W('<path d="M40 14a10 10 0 1 0 .1 0M40 34L24 70H56L40 34M32 70V90M48 70V90M62 46a7 7 0 1 0 .1 0M54 66Q64 56 74 66"/>', '母 mẹ + 亲 thân: MẸ, gọi trang trọng.', '母 mother + 亲 close kin: MOTHER, said with respect.'),
+  父女: W('<path d="M30 16a9 9 0 1 0 .1 0M30 34V66L20 88M30 66L40 88M70 42a7 7 0 1 0 .1 0M70 56L58 78H82L70 56M66 78V88M74 78V88M30 46L62 62"/>', '父 cha + 女 con gái: CHA và CON GÁI (không phải "phụ nữ").', '父 father + 女 daughter: a FATHER and DAUGHTER, the two of them.'),
+  父子: W('<path d="M30 16a9 9 0 1 0 .1 0M30 34V66L20 88M30 66L40 88M70 42a7 7 0 1 0 .1 0M70 56V72L62 88M70 72L78 88M30 46L70 62"/>', '父 cha + 子 con trai: CHA và CON TRAI.', '父 father + 子 son: a FATHER and SON.'),
+  母女: W('<path d="M32 18a9 9 0 1 0 .1 0M32 36L18 68H46L32 36M26 68V88M38 68V88M72 40a7 7 0 1 0 .1 0M72 54L60 76H84L72 54M68 76V88M76 76V88M42 50L66 62"/>', '母 mẹ + 女 con gái: MẸ và CON GÁI.', '母 mother + 女 daughter: a MOTHER and DAUGHTER.'),
+  母子: W('<path d="M32 18a9 9 0 1 0 .1 0M32 36L18 68H46L32 36M26 68V88M38 68V88M72 42a7 7 0 1 0 .1 0M72 56V74L64 88M72 74L80 88M42 50L72 60"/>', '母 mẹ + 子 con trai: MẸ và CON TRAI.', '母 mother + 子 son: a MOTHER and SON.'),
+  孙女: W('<path d="M30 12a8 8 0 1 0 .1 0M30 26V46M50 34a7 7 0 1 0 .1 0M50 48V60M72 56a7 7 0 1 0 .1 0M72 70L60 88H84L72 70M30 26L50 44M50 52L72 68"/>', '孙 cháu + 女 gái: CHÁU GÁI (cách bà hai đời).', '孙 grandchild + 女 girl: a GRANDDAUGHTER, two generations down.'),
+  孙子: W('<path d="M30 12a8 8 0 1 0 .1 0M30 26V46M50 34a7 7 0 1 0 .1 0M50 48V60M72 56a7 7 0 1 0 .1 0M72 70V80L64 90M72 80L80 90M30 26L50 44M50 52L72 68"/>', '孙 cháu + 子: CHÁU TRAI.', '孙 grandchild + 子: a GRANDSON.'),
+  亲戚: W('<path d="M24 20a8 8 0 1 0 .1 0M50 14a8 8 0 1 0 .1 0M76 20a8 8 0 1 0 .1 0M24 36V70M50 30V66M76 36V70M24 50L50 44L76 50M16 82H84"/>', '亲 thân + 戚 thích: HỌ HÀNG.', '亲 close + 戚 kin: RELATIVES.'),
+  兄弟: W('<path d="M30 20a10 10 0 1 0 .1 0M30 40V66L20 88M30 66L40 88M70 32a9 9 0 1 0 .1 0M70 50V70L62 88M70 70L78 88M30 50L70 58"/>', '兄 anh + 弟 em trai: ANH EM.', '兄 elder brother + 弟 younger brother: BROTHERS.'),
+  俩: P('<path d="M34 18a9 9 0 1 0 .1 0M66 18a9 9 0 1 0 .1 0M34 36V66L26 88M34 66L42 88M66 36V66L58 88M66 66L74 88M34 46L66 46"/>', '亻 người + 两 hai: HAI người.', '亻 person + 两 two: the TWO of them.'),
+  年龄: W('<path d="M18 58H82V86H18ZM18 58Q18 46 34 46H66Q82 46 82 58M32 46V32M50 46V28M68 46V32M32 22V24M50 16V20M68 22V24"/>', '年 năm + 龄 tuổi: TUỔI, đếm nến trên bánh.', '年 year + 龄 years of age: AGE, count the candles.'),
+  儿童: W('<path d="M30 24a9 9 0 1 0 .1 0M30 40V62L20 84M30 62L40 84M14 46L46 46M70 58a12 12 0 1 0 .1 0M58 70H82M70 58V82"/>', '儿 nhỏ + 童 trẻ: TRẺ EM.', '儿 small + 童 child: CHILDREN.'),
+  少年: W('<path d="M36 14a9 9 0 1 0 .1 0M36 30V60L26 88M36 60L46 88M20 42L52 42M58 50H86V76H58ZM72 50V76"/>', '少 ít + 年 tuổi: THIẾU NIÊN, chừng mười mấy.', '少 few + 年 years: a TEENAGER.'),
+  青年: W('<path d="M36 12a9 9 0 1 0 .1 0M36 28V62L26 90M36 62L46 90M18 44L36 36L60 46M58 58H86V84H58ZM66 58V50H78V58"/>', '青 xanh + 年: tuổi xanh, THANH NIÊN.', '青 green + 年 years: the green years, a YOUNG person.'),
+  中年: W('<path d="M36 14a9 9 0 1 0 .1 0M36 30V62L26 90M36 62L46 90M20 46L52 46M58 60H90M58 60V84H90V60M64 52H84V60"/>', '中 giữa + 年: giữa đời, TRUNG NIÊN.', '中 middle + 年 years: MIDDLE AGE.'),
+  老年: W('<path d="M44 18a9 9 0 1 0 .1 0M44 34Q30 46 36 62L28 90M36 62L48 90M40 46L68 54M70 48Q78 44 76 54V90"/>', '老 già + 年: TUỔI GIÀ, chống gậy.', '老 old + 年 years: OLD AGE, with a stick.'),
+  生: P('<path d="M50 90V34M50 58Q30 56 26 40Q46 36 50 58M50 46Q70 44 76 26Q54 24 50 46M20 90H80"/>', '生: mầm nhú lên, SINH ra.', '生: a shoot comes up, to be BORN, to give birth.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1480,6 +1501,7 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 68: 舌 of 活, 贝 of 资, 赚, 质 and 责, the right of 经, 齐 of 济, 示 of 标, 田 of 细, 且 of 粗 */ 活: [3, 4, 5, 6, 7, 8], 资: [6, 7, 8, 9], 赚: [0, 1, 2, 3], 济: [3, 4, 5, 6, 7, 8], 质: [4, 5, 6, 7], 标: [4, 5, 6, 7, 8], 责: [4, 5, 6, 7], 细: [3, 4, 5, 6, 7], 粗: [6, 7, 8, 9, 10],
   /* Stage 69: 支 of 技, 斗 of 科, 兑 of 说, 吏 of 使, 欠 of 次, 页 of 顺, 攵 of 改 and 效 */ 技: [3, 4, 5, 6], 科: [5, 6, 7, 8], 说: [2, 3, 4, 5, 6, 7, 8], 使: [2, 3, 4, 5, 6, 7], 次: [2, 3, 4, 5], 顺: [3, 4, 5, 6, 7, 8], 改: [3, 4, 5, 6], 效: [6, 7, 8, 9], /* Stage 68: 舌 of 活, 贝 of 资, 赚, 质 and 责, the right of 经, 齐 of 济, 示 of 标, 田 of 细, 且 of 粗 */
   /* Stage 70: 異 of 戴, 冒 of 帽, the lower part of 套, 末 of 袜, 圭 of 鞋 and 挂, 兑 of 脱, what is under the roof of 厚, 竟 of 镜, 古 of 姑, 良 of 娘, 察 of 擦 */ 戴: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], 帽: [3, 4, 5, 6, 7, 8, 9, 10, 11], 套: [3, 4, 5, 6, 7, 8, 9], 袜: [5, 6, 7, 8, 9], 脱: [4, 5, 6, 7, 8, 9, 10], 厚: [2, 3, 4, 5, 6, 7, 8], 镜: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 姑: [3, 4, 5, 6, 7], 娘: [3, 4, 5, 6, 7, 8, 9], 挂: [3, 4, 5, 6, 7, 8], 擦: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+  /* Stage 71: a family of postmarks. */
   // Stage 7: the part that tells the word from its neighbours, as 猫 and 狗 share 犭, and 桌 and 椅 share 木.
   猫: [3, 4, 5, 6, 7, 8, 9, 10], 桌: [0, 1, 2, 3, 4, 5], 椅: [4, 5, 6, 7, 8, 9, 10, 11], 谁: [2, 3, 4, 5, 6, 7, 8, 9], 道: [0, 1, 2, 3, 4, 5, 6, 7, 8],
   /* Lightning Workshop */ 脑: [0, 1, 2, 3], 影: [12, 13, 14], 视: [4, 5, 6, 7],
@@ -1517,7 +1539,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 46: the side that is not shared: the right of 报, the ear 耳 of 闻, 主 of 注, 居 of 据, the foot of 楚, 头 of 实, 斤 of 听 and 近, the eye 目 of 相 and 看, the knife 刂 of 刚, the lower half of 最 (as in Stage 23), what lies under 尸 in 展, 艮 of 根 */ 根: [4, 5, 6, 7, 8, 9], 报: [3, 4, 5, 6], 闻: [3, 4, 5, 6, 7, 8], 据: [3, 4, 5, 6, 7, 8, 9, 10], 楚: [8, 9, 10, 11, 12], 实: [3, 4, 5, 6, 7], 看: [4, 5, 6, 7, 8], 刚: [4, 5], 近: [0, 1, 2, 3], 展: [3, 4, 5, 6, 7, 8, 9],
   /* Stage 47: the side that is not shared: 至 of 室, 里 of 理, 乍 of 作, 木 of 休, the right of 假, 义 of 议, 夬 of 决, the lower part of 定, 口 of 名, 去 of 法, 刀 and 牛 of 解, 隹 of 难, 丁 of 打, the lower part of 算, 女 of 要, 元 of 完, 吉 of 结 */ 理: [4, 5, 6, 7, 8, 9, 10], 休: [2, 3, 4, 5], 议: [2, 3, 4], 决: [2, 3, 4, 5], 定: [3, 4, 5, 6, 7], 名: [3, 4, 5], 法: [3, 4, 5, 6, 7], 解: [7, 8, 9, 10, 11, 12], 打: [3, 4], 算: [6, 7, 8, 9, 10, 11, 12, 13], 要: [6, 7, 8], 完: [3, 4, 5, 6], 结: [3, 4, 5, 6, 7, 8],
   /* Stage 44: the fire 灬 of 照 and 然; the eye 目 of 相; the water 氵 of 演; 日 of 音; 木 of 朵; 士 of 声; 又 of 难; the mouth of 听; the dog 犬 of 哭 and 突; the heart of 感; 亻 of 像; 见 of 现 */ 相: [4, 5, 6, 7, 8], 演: [0, 1, 2], 音: [5, 6, 7, 8], 朵: [2, 3, 4, 5], 声: [0, 1, 2], 听: [0, 1, 2], 哭: [6, 7, 8, 9], 突: [5, 6, 7, 8], 感: [9, 10, 11, 12], 现: [4, 5, 6, 7],
-  /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9] };
+  /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9],
+  /* Stage 71 */ 庭: [3, 4, 5, 6, 7, 8], 亲: [5, 6, 7, 8], 孙: [3, 4, 5], 戚: [2, 3, 4, 5, 6, 7], 俩: [2, 3, 4, 5, 6, 7, 8], 龄: [8, 9, 10, 11, 12], 童: [5, 6, 7, 8, 9, 10, 11], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

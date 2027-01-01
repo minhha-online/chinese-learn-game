@@ -639,7 +639,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Mặt sau phù hiệu thêu ba con cá, ba đời đưa thư. Con nhỏ nhất khuyết một miếng ở đuôi.', 'Three fish on the back, three generations of carriers. The smallest has a piece missing from its tail.'),
   }))),
   rv_s70c_end: inshop({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(MIRROR_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s71a_intro', watch: () => ROOM, card: () => wonCard(MIRROR_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s70a_intro') }],
     enter: () => { show('ufthree', -2.7, -3.9, 1); xiao(-.1, -2.7, { r: .2, mood: 'cheer' }); shopkeeper(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...MIRROR_C); sfx.win(); later(.6, () => say(lineOf('rv_s70_three'))); },
     say: V('Tấm phù hiệu là của bà nội Tiểu Mãn. Ba đời nhà bạn ấy đều đưa thư. Hôm khác mình đi gặp bà nhé!', 'The badge was Xiaoman’s grandmother’s. Three generations of her family have carried the letters. Another day, let’s go and meet her!'),
