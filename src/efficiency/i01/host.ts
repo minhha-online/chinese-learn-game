@@ -5,6 +5,9 @@ import { book } from '../../content/content';
 import type { Word } from '../../game/words';
 import { readSums } from '../../learning/local';
 import { V, save, today } from '../../play/play';
+import CONTEXTS from '../../../tools/efficiency/e05b/contexts.json';
+import { freshOn } from './flag';
+import { freshQuestion, type Fresh } from './fresh';
 import { pickExercise, type BookExercise } from './pick';
 
 /** The mixed round's name. A draft: the Vietnamese is not reviewed. */
@@ -22,4 +25,13 @@ export function fitRound(can: (id: string) => BookExercise[]): (w: Word) => Book
     previous = picked?.exercise ?? ways[0];
     return previous;
   };
+}
+
+const recent: string[] = [];
+/** E05: a new sentence for this word, or null to ask its own example. Which ones were shown is kept for this visit only. */
+export function freshFor(w: Word): Fresh | null {
+  if (!freshOn()) return null;
+  const out = freshQuestion(w, { contexts: CONTEXTS, knownIds: Object.keys(save.words), recent, sound: canHear(book.key(w)), seed: today() + recent.length });
+  if (out) recent.push(out.id);
+  return out;
 }

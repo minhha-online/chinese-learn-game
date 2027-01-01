@@ -4,7 +4,7 @@ I01, Claude, 2027-01-01. Baseline `7d60633e`, delivered with the commit that add
 
 **In the game, switched off.** The book's flashcard page gets one more exercise, "Mixed, to suit each word". A player sees it only with `?fit=on` in the address, until the person says to show it.
 
-Pairs connected: **E01**. Left: **E05** (fresh sentences), which is not built yet.
+Pairs connected: **E01**, and **E05** (fresh sentences, its own switch `?fresh=on`). None left.
 
 ![The book's page with the new exercise, on a phone](phone.jpg)
 
@@ -16,12 +16,23 @@ Pairs connected: **E01**. Left: **E05** (fresh sentences), which is not built ye
 - With the sound off no tones are asked.
 - Each answer is graded and recorded exactly as in the exercise it is ([drills.ts](../../../src/book/drills.ts)). No new event, count or review day.
 
+## Fresh sentences (E05)
+
+With `?fresh=on`, "Finish the sentence" (also inside the mixed round) asks a word one of [E05B's](../e05b/handoff.md) new sentences instead of its own example. Only 买, 喝, 看 and 坐 have any, and only once every word of the sentence is met; otherwise the example is asked as before. Grading, record and review days are those of the exercise. Which sentences were shown is kept for the visit only. Code: [fresh.ts](../../../src/efficiency/i01/fresh.ts). Switch: `"fresh"` in settings.json.
+
+The sentences and translations are drafts that need a reader.
+
+## A fault fixed on the way
+
+The card's style made the span that keeps a word on one row into a small label on its own row, so gap sentences with a two-character word broke apart. Fixed in `src/book/book.css`, for every player, with a test.
+
 ## Shared files touched
 
 | File | Change |
 |---|---|
 | `src/book/drills.ts` | A round can ask a different exercise for each word |
 | `src/book/practice.ts` | The one button, behind the switch |
+| `src/book/book.css` | The fault above |
 
 ## The switch
 

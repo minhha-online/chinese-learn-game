@@ -100,3 +100,40 @@ test('with the sound off no tones are asked', async ({ page }) => {
   expect(asked).not.toContain('tone');
   expect(p.errors).toEqual([]);
 });
+
+// E05, the second pair: 买 and the words of one of its new sentences, 妈妈去商店＿东西.
+const SHOPPING = ['hsk1_0116', 'hsk1_0117', 'hsk1_0167', 'hsk1_0176', 'hsk1_0040'];
+for (const [name, viewport, query] of [['off', { width: 1280, height: 720 }, ''], ['on', { width: 1280, height: 720 }, '&fresh=on'], ['on, phone', { width: 360, height: 640 }, '&fresh=on']] as const) {
+  test(`a new sentence for a word that has one (${name})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const p = await setUp(page, village(SHOPPING, 'vi'), query, 'vi'), before = await stored(p);
+    await page.locator('#book [data-drill="sentence"]').click();
+    const met: string[] = [];
+    for (let i = 0; i < 12 && await card(page).count(); i++) {
+      const context = await card(page).getAttribute('data-context');
+      if (context) {
+        met.push(context);
+        await expect(card(page).locator('[data-choice]')).toHaveCount(4);
+        await p.shot(`fresh-${viewport.width}`);
+      }
+      await answer(page);
+    }
+    expect(met).toEqual(query ? ['buy-shop'] : []);
+    const after = await stored(p);
+    expect(after).toMatchObject({ words: before.words, skills: before.skills, gates: before.gates });
+    expect(p.errors).toEqual([]);
+  });
+}
+
+// A word of two characters in the gap sentence is held on one row by a span, which the card's own style shrank.
+test('the gap sentence is all one size, on one row where it fits', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 });
+  const p = await setUp(page, village(SHOPPING, 'vi'), '&fresh=on', 'vi');
+  await page.locator('#book [data-drill="sentence"]').click();
+  for (let i = 0; i < 12 && !await card(page).getAttribute('data-context'); i++) await answer(page);
+  const spans = card(page).locator('.sentence span');
+  expect(await spans.count()).toBeGreaterThan(0);
+  for (const span of await spans.all()) expect(await span.evaluate(x => [getComputedStyle(x).display, getComputedStyle(x).fontSize])).toEqual(['inline', '28px']);
+  await p.shot('sentence-phone');
+  expect(p.errors).toEqual([]);
+});
