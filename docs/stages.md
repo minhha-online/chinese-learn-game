@@ -92,6 +92,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 80 | [A score across the river](../design/stage-80-plan.md) | [land4stage80](../src/stages/land4stage80.ts) | [match](../src/world/match.ts) | [match](../data/stages/match_lines.json) | [land4stage80](../tests/integration/land4stage80.spec.ts) | rv_s80a, rv_s80b, rv_s80c |
 | 81 | [Applause in an empty hall](../design/stage-81-plan.md) | [land4stage81](../src/stages/land4stage81.ts) | [recital](../src/world/recital.ts) | [recital](../data/stages/recital_lines.json) | [land4stage81](../tests/integration/land4stage81.spec.ts) | rv_s81a, rv_s81b, rv_s81c |
 | 82 | [The extra actor](../design/stage-82-plan.md) | [land4stage82](../src/stages/land4stage82.ts) | [backstage](../src/world/backstage.ts) | [backstage](../data/stages/backstage_lines.json) | [land4stage82](../tests/integration/land4stage82.spec.ts) | rv_s82a, rv_s82b, rv_s82c |
+| 83 | [The station that hears itself](../design/stage-83-plan.md) | [land4stage83](../src/stages/land4stage83.ts) | [onair](../src/world/onair.ts) | [onair](../data/stages/onair_lines.json) | [land4stage83](../tests/integration/land4stage83.spec.ts) | rv_s83a, rv_s83b, rv_s83c |
 <!-- /stages -->
 
 ## What to open next

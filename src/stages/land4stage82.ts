@@ -633,7 +633,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Sau con sông là micro của một đài phát thanh. Đèn đỏ còn sáng, bản tin cuối vẫn chạy.', 'Behind the river stands the microphone of a radio station. The red lamp is on, and the last announcement still plays.'),
   }))),
   rv_s82c_end: wings({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(BACKSTAGE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s83a_intro', watch: () => ROOM, card: () => wonCard(BACKSTAGE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s82a_intro') }],
     enter: () => { show('xjmic', -3, -3.4, .95); it(-.9, -2.3, { r: .1 }); stager(.3, -2.7, { r: .1, mood: 'cheer' }); comic(1.6, -2.6, { r: -.2, mood: 'cheer' }); place(5, .7); tomorrow(...BACKSTAGE_C); sfx.win(); },
     say: V('Đài Làng Tiếng Vọng vẫn phát, mà trong phòng không có ai. Bản tin này thu từ bao giờ? Chơi lại chặng này, hay nghỉ ở đây?', 'Echo Village Radio is still on the air, with nobody in the room. When was this recorded? Play this stage again, or rest here?'),

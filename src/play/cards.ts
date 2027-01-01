@@ -1706,6 +1706,28 @@ export const PICTURES: Record<string, Picture> = {
   笑话: W('<path d="M10 14H90V66H52L34 86V66H10ZM28 34L35 27L42 34M58 34L65 27L72 34M34 46Q50 60 66 46"/>', '笑 cười + 话 lời: TRUYỆN CƯỜI.', '笑 to laugh + 话 words: a JOKE.'),
   开玩笑: W('<path d="M28 22A12 12 0 1 0 29 22M8 86Q8 50 28 50Q48 50 48 86M60 30L68 22L76 30M80 30L86 24L92 30M62 44Q76 60 90 44M58 70L72 62M64 84H84"/>', '开 mở + 玩 chơi + 笑 cười: NÓI ĐÙA.', '开 to open + 玩 to play + 笑 to laugh: to be JOKING.'),
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 83, The station that hears itself (HSK 4).
+  广播: W('<path d="M8 40H52V84H8ZM22 62A8 8 0 1 0 23 62M36 52H46M36 62H46M46 40L58 14M66 34Q76 48 66 62M76 26Q92 48 76 70"/>', '广 rộng + 播 gieo ra: PHÁT THANH.', '广 wide + 播 to sow: to BROADCAST, the RADIO.'),
+  收听: W('<path d="M60 20Q32 14 32 44Q32 58 42 64Q50 70 48 82Q60 92 66 76M44 44Q46 32 58 34M74 40Q82 50 74 60M84 32Q96 50 84 68"/>', '收 thu nhận + 听 nghe: NGHE ĐÀI.', '收 to receive + 听 to listen: to LISTEN IN.'),
+  听众: W('<path d="M50 18A10 10 0 1 0 51 18M34 50Q34 40 50 40Q66 40 66 50M22 48A9 9 0 1 0 23 48M8 80Q8 68 22 68Q36 68 36 80M78 48A9 9 0 1 0 79 48M64 80Q64 68 78 68Q92 68 92 80"/>', '听 nghe + 众 đông người: THÍNH GIẢ.', '听 to listen + 众 a crowd: the AUDIENCE.'),
+  记者: W('<path d="M32 16A12 12 0 1 0 33 16M10 84Q10 50 32 50Q54 50 54 84M72 22A9 9 0 0 1 81 31V44A9 9 0 0 1 63 44V31A9 9 0 0 1 72 22M72 54V84M60 84H84"/>', '记 ghi lại + 者 người: PHÓNG VIÊN.', '记 to note down + 者 a person: a REPORTER.'),
+  广告: W('<path d="M10 42V60H26L62 82V20L26 42ZM74 36L88 26M76 51H92M74 66L88 76"/>', '广 rộng + 告 báo: báo cho nhiều người, QUẢNG CÁO.', '广 wide + 告 to tell: to tell everybody, an ADVERTISEMENT.'),
+  会员: W('<path d="M8 24H92V78H8ZM30 36A8 8 0 1 0 31 36M18 68Q18 54 30 54Q42 54 42 68M54 42H82M54 56H82"/>', '会 hội + 员 người làm việc: HỘI VIÊN.', '会 a club + 员 a person in it: a MEMBER.'),
+  互联网: W('<path d="M50 10A40 40 0 1 0 51 10M10 50H90M50 10Q24 50 50 90M50 10Q76 50 50 90M18 28H82M18 72H82"/>', '互 lẫn nhau + 联 nối + 网 lưới: INTERNET.', '互 each other + 联 to join + 网 a net: the INTERNET.'),
+  网址: W('<path d="M8 34H92V62H8ZM18 48H54M66 48L72 54L84 42M50 72V90M40 82L50 90L60 82"/>', '网 mạng + 址 nền, chỗ: ĐỊA CHỈ WEB.', '网 the net + 址 a site: a WEB ADDRESS.'),
+  网页: W('<path d="M10 14H90V86H10ZM10 32H90M18 23H22M28 23H32M22 46H50V72H22ZM60 46H80M60 58H80M60 70H74"/>', '网 mạng + 页 trang: TRANG WEB.', '网 the net + 页 a page: a WEB PAGE.'),
+  网友: W('<path d="M8 20H44V60H8ZM56 20H92V60H56ZM26 30A5 5 0 1 0 27 30M16 56Q18 46 26 46Q34 46 36 56M74 30A5 5 0 1 0 75 30M64 56Q66 46 74 46Q82 46 84 56M26 60V80H74V60"/>', '网 mạng + 友 bạn: BẠN MẠNG.', '网 the net + 友 a friend: an ONLINE FRIEND.'),
+  网购: W('<path d="M8 14H92V66H8ZM50 66V82M32 86H68M26 28H34L42 48H64L70 32H37M46 56H47M61 56H62"/>', '网 mạng + 购 mua: MUA QUA MẠNG.', '网 the net + 购 to buy: to SHOP ONLINE.'),
+  线上: W('<path d="M10 40H90V84H10ZM50 40V8M36 22L50 8L64 22M26 56H42V70H26ZM58 56H74V70H58Z"/>', '线 đường dây + 上 trên: TRỰC TUYẾN.', '线 a line + 上 on: ONLINE.'),
+  线下: W('<path d="M24 34A10 10 0 1 0 25 34M8 86Q8 60 24 60Q40 60 40 86M76 34A10 10 0 1 0 77 34M60 86Q60 60 76 60Q92 60 92 86M50 8V30M40 20L50 30L60 20"/>', '线 đường dây + 下 rời xuống: GẶP TRỰC TIẾP.', '线 a line + 下 off: OFFLINE, face to face.'),
+  视频: W('<path d="M8 18H92V74H8ZM42 32L62 46L42 60ZM16 86H84M36 80V92"/>', '视 nhìn + 频 liên tiếp: VIDEO.', '视 to look + 频 again and again: a VIDEO.'),
+  转发: W('<path d="M8 34H46V66H8ZM8 34L27 52L46 34M54 50H88M76 38L88 50L76 62M54 40L74 20M62 18H76V32M54 60L74 80M62 82H76V68"/>', '转 chuyển + 发 gửi: CHUYỂN TIẾP.', '转 to pass on + 发 to send: to FORWARD.'),
+  密码: W('<path d="M22 44H78V88H22ZM34 44V30Q34 12 50 12Q66 12 66 30V44M34 66H36M45 66H47M56 66H58M66 66H68"/>', '密 kín + 码 mã số: MẬT KHẨU.', '密 secret + 码 a code: a PASSWORD.'),
+  扫码: W('<path d="M10 30V10H30M70 10H90V30M90 70V90H70M30 90H10V70M28 28H44V44H28ZM56 28H72V44H56ZM28 56H44V72H28ZM58 58H62V72M72 58V72M8 50H92"/>', '扫 quét + 码 mã: QUÉT MÃ.', '扫 to sweep + 码 a code: to SCAN A CODE.'),
+  假: W('<path d="M14 26Q50 12 86 26Q88 76 50 90Q12 76 14 26M28 42Q36 34 44 42M56 42Q64 34 72 42M34 62Q50 76 66 62"/>', 'Đeo mặt nạ: GIẢ, không thật.', 'It wears a mask: FALSE, not real.'),
+  信息: W('<path d="M50 10A40 40 0 1 0 51 10M50 28V32M42 46H50V70M40 70H60"/>', '信 tin + 息 tin tức: THÔNG TIN.', '信 a message + 息 news: INFORMATION.'),
+  判断: W('<path d="M50 12V84M30 88H70M16 26H84M16 26L6 54H26ZM84 26L74 54H94ZM6 54Q16 66 26 54M74 54Q84 66 94 54"/>', '判 xét + 断 cắt dứt: PHÁN ĐOÁN.', '判 to judge + 断 to cut: to come to a JUDGEMENT.'),
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1783,7 +1805,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 79 */ 志: [3, 4, 5, 6], 章: [5, 6, 7, 8, 9, 10], 篇: [6, 7, 8, 9], 阅: [3, 4, 5, 6, 7, 8, 9], 幅: [7, 8, 9, 10, 11], 既: [5, 6, 7, 8],
   /* Stage 80 */ 操: [3, 4, 5, 6, 7, 8, 9, 10, 11], 赢: [10, 11, 12, 13], 输: [0, 1, 2, 3], 竞: [5, 6, 7, 8, 9],
   /* Stage 81 */ 琴: [8, 9, 10, 11], 弹: [3, 4, 5, 6, 7, 8, 9, 10], 彩: [8, 9, 10], 播: [10, 11, 12, 13, 14], 喊: [3, 4, 5, 6, 7, 8, 9, 10, 11], 激: [12, 13, 14, 15], 害: [7, 8, 9], 棒: [4, 5, 6, 7, 8, 9, 10, 11], 傲: [8, 9, 10, 11],
-  /* Stage 82 */ 剧: [8, 9], 泼: [3, 4, 5, 6, 7], 默: [12, 13, 14, 15], };
+  /* Stage 82 */ 剧: [8, 9], 泼: [3, 4, 5, 6, 7], 默: [12, 13, 14, 15],
+  /* Stage 83 */ 线: [3, 4, 5, 6, 7], 频: [7, 8, 9, 10, 11, 12], 断: [7, 8, 9, 10], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

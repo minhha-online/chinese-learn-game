@@ -92,7 +92,7 @@ The caller is the clinic nurse. Her last weather bulletin was received by every 
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-83`. Run `node tools/handover/handover.mjs claim 83 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage83.ts`, focused test `tests/integration/land4stage83.spec.ts`. Put `design/stage-83-plan.md` in the first three lines of the module. Use `rv_s83_` for local dialogue and `rv_s83a_`, `rv_s83b_`, `rv_s83c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s82c_end` → `rv_s83a_intro`. Verify the live exit of Stage 82. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 82 (`rv_s82c_end -> rv_s83a_intro`).
 - **Exit** · `rv_s83c_end` → rv_s84a_intro. Let the Stage 84 owner wire the next link. Keep Rest available.
 - **Specific test** · Use no real accounts or codes. Test a genuine old clip with a misleading new caption.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.
