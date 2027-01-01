@@ -92,7 +92,7 @@ The original name survives on an exam form filed by the child years later.
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-75`. Run `node tools/handover/handover.mjs claim 75 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage75.ts`, focused test `tests/integration/land4stage75.spec.ts`. Put `design/stage-75-plan.md` in the first three lines of the module. Use `rv_s75_` for local dialogue and `rv_s75a_`, `rv_s75b_`, `rv_s75c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s74c_end` → `rv_s75a_intro`. Verify the live exit of Stage 74. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 74 (`rv_s74c_end -> rv_s75a_intro`).
 - **Exit** · `rv_s75c_end` → rv_s76a_intro. Let the Stage 76 owner wire the next link. Keep Rest available.
 - **Specific test** · Accept both expressions where valid. Test meaning, never accent or spoken production.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

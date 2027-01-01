@@ -697,7 +697,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Sau tiếng “到…” đứt ngang còn cả một câu: “老师，我在呢！” Bạn ấy đáp theo cách nói của làng mình. Người ghi sổ nghe ra một từ khác, rồi gạch mất cái tên.', 'After the broken-off “到…” comes a whole sentence: “老师，我在呢！” The child answered in the village’s own way. The clerk heard a different word, and struck the name out.'),
   }))),
   rv_s74c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(REGISTER_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s75a_intro', watch: () => ROOM, card: () => wonCard(REGISTER_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s74a_intro') }],
     enter: () => { show('rctape', -2.6, -3.8, .95); keeper(-.1, -2.7, { r: .1, mood: 'cheer' }); teacher(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...REGISTER_C); sfx.win(); later(.6, () => say(lineOf('rv_s74_was'))); },
     say: V('她在，她一直在: bạn ấy đã ở đó suốt! Thầy giáo cũ hỏi: hai cách nói ấy khác nhau thế nào? Chơi lại chặng này, hay nghỉ ở đây?', '她在，她一直在: the child was there all along! The old teacher asks: how do the two ways of saying it differ? Play this stage again, or rest here?'),

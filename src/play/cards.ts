@@ -1537,6 +1537,27 @@ export const PICTURES: Record<string, Picture> = {
   基础: W('<path d="M10 72H36V90H10ZM37 72H63V90H37ZM64 72H90V90H64ZM24 54H50V72H24ZM50 54H76V72H50ZM30 36L50 10L70 36Z"/>', '基 nền + 础 đá tảng: NỀN TẢNG.', '基 a base + 础 a footing stone: a FOUNDATION.'),
   基本: W('<path d="M50 10V76M24 30H76M50 34L26 60M50 34L74 60M36 66H64M10 90H90"/>', '基 nền + 本 gốc: CƠ BẢN.', '基 a base + 本 a root: BASIC.'),
   知识: W('<path d="M50 8A22 22 0 0 1 62 48V56H38V48A22 22 0 0 1 50 8ZM40 64H60M18 10L26 18M82 10L74 18M14 72L50 66L86 72V92L50 86L14 92Z"/>', '知 biết + 识 nhận ra: KIẾN THỨC.', '知 to know + 识 to recognise: KNOWLEDGE.'),
+  // Stage 75, Two ways to say home (HSK 4).
+  普通话: W('<path d="M10 14H90V64H46L28 84V64H10ZM26 32H74M26 46H60"/>', '普通 phổ thông + 话 lời nói: TIẾNG PHỔ THÔNG, ai cũng hiểu.', '普通 common + 话 speech: MANDARIN, the speech that everybody shares.'),
+  口语: W('<path d="M8 34H48V74H8ZM60 40Q70 54 60 68M72 30Q88 54 72 78M18 54H38"/>', '口 miệng + 语 lời: KHẨU NGỮ, tiếng nói ra bằng miệng.', '口 the mouth + 语 language: SPOKEN LANGUAGE.'),
+  听力: W('<path d="M30 66Q18 44 28 26Q42 8 58 20Q72 34 60 52Q50 60 50 74Q46 90 34 84M40 38Q48 28 54 38M74 24Q88 46 74 68"/>', '听 nghe + 力 sức: KỸ NĂNG NGHE.', '听 to listen + 力 power: LISTENING skill.'),
+  语法: W('<path d="M8 36H32V64H8ZM38 36H62V64H38ZM68 36H92V64H68ZM20 78V88H80V78M50 78V88"/>', '语 lời + 法 phép tắc: NGỮ PHÁP.', '语 language + 法 rules: GRAMMAR.'),
+  词语: W('<path d="M14 20H86V80H14ZM30 40H70M30 58H54"/>', '词 từ + 语 lời: TỪ NGỮ.', '词 a word + 语 language: a WORD, an expression.'),
+  文字: W('<path d="M50 10L56 24M18 30H82M66 30Q52 70 18 90M34 30Q50 72 84 90"/>', '文 nét vẽ + 字 chữ: CHỮ VIẾT.', '文 a pattern + 字 a character: WRITING.'),
+  翻译: W('<path d="M8 12H48V44H28L18 56V44H8ZM52 50H92V82H82V94L70 82H52ZM62 14Q82 14 82 38M74 30L82 38L90 30M38 86Q18 86 18 66"/>', '翻 lật qua + 译 dịch: lật từ tiếng này sang tiếng kia, DỊCH.', '翻 to turn over + 译 to interpret: to TRANSLATE.'),
+  交流: W('<path d="M18 34H82M68 20L82 34L68 48M82 68H18M32 54L18 68L32 82"/>', '交 trao + 流 dòng chảy: TRAO ĐỔI qua lại.', '交 to hand over + 流 to flow: to EXCHANGE, to communicate.'),
+  流利: W('<path d="M6 34Q22 18 38 34T70 34T94 30M6 56Q22 40 38 56T70 56T94 52M6 78Q22 62 38 78T70 78T94 74"/>', '流 chảy + 利 trơn, bén: nói TRÔI CHẢY.', '流 to flow + 利 smooth, sharp: FLUENT.'),
+  答: P('<path d="M22 12L14 26M22 12H42M64 12L56 26M64 12H84M50 30L16 56M50 30L84 56M34 56H66M30 68H70V92H30Z"/>', '⺮ thẻ tre + 合 khớp: viết lời khớp với câu hỏi, TRẢ LỜI.', '⺮ bamboo slips + 合 to fit: words that fit the question, to ANSWER.'),
+  答案: W('<path d="M18 8H82V92H18ZM30 30H62M30 46H50M46 68L56 78L74 58"/>', '答 trả lời + 案 văn bản trên bàn: ĐÁP ÁN.', '答 to answer + 案 a paper on the desk: the ANSWER, the solution.'),
+  举例: W('<path d="M34 92V58L20 44M34 58L50 44M50 44V20H88V48H50M60 40L68 30L78 40"/>', '举 giơ lên + 例 ví dụ: NÊU VÍ DỤ.', '举 to hold up + 例 an example: to GIVE AN EXAMPLE.'),
+  例如: W('<path d="M10 50H34M34 50L52 22M34 50L52 78M34 50H52M60 14H84V32H60ZM60 42H84V60H60ZM60 70H84V88H60Z"/>', '例 ví dụ + 如 như: VÍ DỤ NHƯ, rồi kể ra.', '例 an example + 如 like: SUCH AS, and then the list.'),
+  例子: W('<path d="M50 10A24 24 0 0 1 64 54V66H36V54A24 24 0 0 1 50 10ZM38 76H62M42 88H58"/>', '例 ví dụ + cái đuôi nhỏ 子: một VÍ DỤ.', '例 an example + the little tail 子: an EXAMPLE.'),
+  解释: W('<path d="M8 20H56V56H34L20 70V56H8ZM32 26Q40 26 38 34L32 40M32 48V50M66 52L74 62L92 38M66 80H92"/>', '解 gỡ ra + 释 thả ra: gỡ cho hết rối, GIẢI THÍCH.', '解 to untie + 释 to let go: to EXPLAIN.'),
+  理解: W('<path d="M50 88Q8 58 14 32Q22 12 40 20L50 32L60 20Q78 12 86 32Q92 58 50 88ZM36 46L46 56L66 36"/>', '理 lẽ + 解 gỡ ra: HIỂU, thấu hiểu.', '理 reason + 解 to untie: to UNDERSTAND.'),
+  仅: P('<path d="M50 10A12 12 0 1 0 51 10M30 90V60Q30 40 50 40Q70 40 70 60V90M8 20V80M92 20V80"/>', '亻 người + 又 bàn tay: một người, một tay, CHỈ có thế.', '亻 a person + 又 a hand: one person, one hand, and ONLY that.'),
+  仅仅: W('<path d="M30 20A9 9 0 1 0 31 20M16 84V60Q16 44 30 44Q44 44 44 60V84M70 20A9 9 0 1 0 71 20M56 84V60Q56 44 70 44Q84 44 84 60V84"/>', '仅 chỉ, nói hai lần: CHỈ VỎN VẸN.', '仅 only, said twice: MERELY, no more than that.'),
+  区别: W('<path d="M10 24A16 16 0 1 0 42 24A16 16 0 1 0 10 24M60 10H90V40H60ZM50 6V94M12 66H40M12 80H40M60 66L90 80M90 66L60 80"/>', '区 chia khu + 别 tách ra: SỰ KHÁC BIỆT.', '区 to divide + 别 to part: a DIFFERENCE.'),
+  说法: W('<path d="M8 14H60V50H34L20 64V50H8ZM40 62H92V88H82V96L72 88H40M20 32H48"/>', '说 nói + 法 cách: CÁCH NÓI.', '说 to say + 法 a way: a WAY OF SAYING it.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1606,7 +1627,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 44: the fire 灬 of 照 and 然; the eye 目 of 相; the water 氵 of 演; 日 of 音; 木 of 朵; 士 of 声; 又 of 难; the mouth of 听; the dog 犬 of 哭 and 突; the heart of 感; 亻 of 像; 见 of 现 */ 相: [4, 5, 6, 7, 8], 演: [0, 1, 2], 音: [5, 6, 7, 8], 朵: [2, 3, 4, 5], 声: [0, 1, 2], 听: [0, 1, 2], 哭: [6, 7, 8, 9], 突: [5, 6, 7, 8], 感: [9, 10, 11, 12], 现: [4, 5, 6, 7],
   /* The feast: 艹 is also in 茶, so of 菜 it is 采 that is written */ 菜: [3, 4, 5, 6, 7, 8, 9, 10], 做: [0, 1], 都: [8, 9],
   /* Stage 71 */ 庭: [3, 4, 5, 6, 7, 8], 亲: [5, 6, 7, 8], 孙: [3, 4, 5], 戚: [2, 3, 4, 5, 6, 7], 俩: [2, 3, 4, 5, 6, 7, 8], 龄: [8, 9, 10, 11, 12], 童: [5, 6, 7, 8, 9, 10, 11],
-  /* Stage 74 */ 堂: [8, 9, 10], 基: [8, 9, 10], 费: [5, 6, 7, 8], 暑: [0, 1, 2, 3], 预: [4, 5, 6, 7, 8, 9], };
+  /* Stage 74 */ 堂: [8, 9, 10], 基: [8, 9, 10], 费: [5, 6, 7, 8], 暑: [0, 1, 2, 3], 预: [4, 5, 6, 7, 8, 9],
+  /* Stage 75 */ 话: [2, 3, 4, 5, 6, 7], 语: [2, 3, 4, 5, 6, 7, 8], 词: [2, 3, 4, 5, 6], 译: [2, 3, 4, 5, 6], 流: [3, 4, 5, 6, 7, 8, 9], 释: [7, 8, 9, 10, 11], 例: [2, 3, 4, 5, 6, 7], 利: [5, 6], 别: [5, 6], 案: [0, 1, 2, 3, 4, 5], 举: [6, 7, 8], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

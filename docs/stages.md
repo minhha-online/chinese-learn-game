@@ -84,6 +84,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 72 | [A toast with an empty glass](../design/stage-72-plan.md) | [land4stage72](../src/stages/land4stage72.ts) | [toast](../src/world/toast.ts) | [toast](../data/stages/toast_lines.json) | [land4stage72](../tests/integration/land4stage72.spec.ts) | rv_s72a, rv_s72b, rv_s72c |
 | 73 | [A bell in a dream](../design/stage-73-plan.md) | [land4stage73](../src/stages/land4stage73.ts) | [bell](../src/world/bell.ts) | [bell](../data/stages/bell_lines.json) | [land4stage73](../tests/integration/land4stage73.spec.ts) | rv_s73a, rv_s73b, rv_s73c |
 | 74 | [The child after the bell](../design/stage-74-plan.md) | [land4stage74](../src/stages/land4stage74.ts) | [rollcall](../src/world/rollcall.ts) | [rollcall](../data/stages/rollcall_lines.json) | [land4stage74](../tests/integration/land4stage74.spec.ts) | rv_s74a, rv_s74b, rv_s74c |
+| 75 | [Two ways to say home](../design/stage-75-plan.md) | [land4stage75](../src/stages/land4stage75.ts) | [nickname](../src/world/nickname.ts) | [nickname](../data/stages/nickname_lines.json) | [land4stage75](../tests/integration/land4stage75.spec.ts) | rv_s75a, rv_s75b, rv_s75c |
 <!-- /stages -->
 
 ## What to open next
