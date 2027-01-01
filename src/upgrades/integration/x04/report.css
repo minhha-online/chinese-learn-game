@@ -1,0 +1,4 @@
+/* The book is dark and gives its headings gold; the report's card is cream, so its own headings stay dark. */
+#book .u09 h2, #book .u09 h3 { color: #7a4a12; text-align: left; }
+#book .u09 section { padding: 0 0 4px; }
+#book .u09 { text-align: left; }

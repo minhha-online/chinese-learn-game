@@ -15,6 +15,7 @@ import { localDay } from '../learning/events';
 import { noteSum } from '../learning/local';
 import { makeRecorder, type Asked } from '../learning/recorder';
 import { choiceOf, type Choice } from '../upgrades/integration/x01/choice';
+import { noteRecent } from '../upgrades/integration/x04/recent';
 import { newId, sandboxOf } from '../storage/scope';
 import { CONTENT_VERSION } from '../storage/types';
 import { muted, say, sfx } from '../audio';
@@ -146,8 +147,9 @@ export const recorder = makeRecorder({
   newId, content: CONTENT_VERSION, now: () => Date.now(), day: at => localDay(at, account?.timeZone ?? deviceZone()),
   emit: e => {
     if (sandbox === 'day' || sandbox === 'trial' || onTrial()) return;
-    // Both go with the next save: an account's events beside it, a guest's sums among its flags.
+    // All go with the next save: an account's events beside it, a guest's sums and the recent answers among its flags.
     if (account) account.record(e); else noteSum(save, e);
+    noteRecent(save, e);
   },
 });
 

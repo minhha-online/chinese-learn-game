@@ -5,7 +5,8 @@ import { ribbons } from '../game/ribbons';
 import RECAPS from '../../data/recaps.json';
 import type { Both } from '../game/types';
 import { drawn } from '../play/panel';
-import { RULES, SKILLS, T, V, allSteps, g, q, save, step } from '../play/play';
+import { RULES, SKILLS, T, V, allSteps, g, q, save, step, today } from '../play/play';
+import { weeklyReport } from '../upgrades/integration/x04/report';
 import { setUp } from './practice';
 import { stageOfStep, stagesSoFar, type Stage } from './stages';
 import { dialog, el, esc, own } from './ui';
@@ -33,6 +34,15 @@ const tally = (ids: Iterable<string>): string => {
 };
 const label = (s: Stage): string => `${s.n ? `${T(V('Chặng', 'Stage'))} ${s.n} · ` : ''}${T(s.name)}`;
 
+/** The weekly report, on a page of its own inside the journal. */
+function week(o: Parameters<typeof journey>[0]): void {
+  const body = el('div', '', { className: 'one journey' });
+  weeklyReport(body, { save, today: today(), rules: RULES, retainedDays: CONFIG.retained_days, practise: ids => setUp(ids, () => week(o)) });
+  body.append(own(esc(T(V('Về Hành trình', 'Back to the journey'))), () => journey(o), 'back'));
+  dialog.replaceChildren(o.head(T(V('Hành trình', 'Journey'))), body);
+  body.querySelector<HTMLElement>('button')?.focus();
+}
+
 /** view: opens the list of one stage's words. back: the list. head: the window's head, as book.ts makes it. */
 export function journey(o: { head: (title: string) => HTMLElement; view: (stage: number) => void; back: () => void }): void {
   const stages = stagesSoFar(), here = currentStage(save.at, stageOfStep), now = stages.find(s => s.n === here) ?? stages[0];
@@ -45,6 +55,7 @@ export function journey(o: { head: (title: string) => HTMLElement; view: (stage:
   body.append(el('p', esc(tally(met)), { className: 'count totals' }));
   const skills = skillShares(save, SKILLS);
   if (skills.length) body.append(el('p', esc(skills.map(s => `${T(SKILL_NAMES[s.skill])}: ${Math.round(s.share * 100)}% (${s.tries} ${T(V('lần gần đây', 'recent tries'))})`).join(' · ')), { className: 'note skills' }));
+  body.append(own(esc(T(V('Bảy ngày vừa qua', 'Your last seven days'))), () => week(o), 'week'));
   body.append(el('p', esc(T(V(`Ruy băng trên cây cổ thụ: ${ribbons(save)}. Mỗi ngày ôn tập thêm một dải.`, `Ribbons on the old tree: ${ribbons(save)}. Each day you practice adds one.`))), { className: 'note ribbons' }));
   body.append(el('h3', esc(T(V('Những chặng đã đi', 'Where you have been')))));
   const list = el('ul', '', { className: 'stages' });

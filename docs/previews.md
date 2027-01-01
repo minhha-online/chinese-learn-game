@@ -41,7 +41,7 @@ Workers & Pages → `stolen-words-preview-1515884796` → Settings:
 
 Never add the database settings (`VITE_SUPABASE_...`) here. `tools/build/guest.ts` removes them from a Cloudflare build in any case.
 
-Two leftovers, both unused: the Worker `chinese-learn-game` (its builds are paused, because `wrangler deploy` cannot read `vite.config.ts`, and its address is off) and the older Pages project `chinese-learn-game-1515884796`.
+There is no Worker for this game. If one is connected to the repository again, its build fails, because `wrangler deploy` cannot read `vite.config.ts`: use the Pages project.
 
 ## Testing
 

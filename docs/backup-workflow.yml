@@ -1,0 +1,61 @@
+# A weekly copy of the players' accounts (docs/accounts-runbook.md, "Backups"). It runs as .github/workflows/backup.yml of a
+# PRIVATE repository of the owner's, never of this public one: the copy holds players' mail addresses and progress.
+# Its one secret, BACKUP_DB_PASSWORD (or BACKUP_DB_URL), is the players project's database password, alone or inside
+# a connection string. The job finds the server itself.
+name: Weekly backup
+
+on:
+  schedule:
+    - cron: '17 20 * * 0' # Monday 03:17 in Vietnam
+  workflow_dispatch:
+  push:
+    paths: [run-now] # A commit that changes this file takes a copy at once.
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DO_NOT_TRACK: '1'
+      SECRET: ${{ secrets.BACKUP_DB_PASSWORD || secrets.BACKUP_DB_URL }}
+      PROJECT: grlyrhvvupdamuvqosiu
+      REGION: ap-southeast-1
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Copy the accounts
+        run: |
+          # The password as it goes into an address, whether the secret is the password or a whole connection string.
+          password=$(node <<'JS'
+          const secret = (process.env.SECRET || '').trim();
+          const inside = secret.match(/^postgres(?:ql)?:\/\/[^:/]+:(.*)@[^@]+$/);
+          const plain = inside ? inside[1] : /^postgres(?:ql)?:/.test(secret) ? '' : secret;
+          process.stdout.write(encodeURIComponent(plain === '[YOUR-PASSWORD]' ? '' : plain));
+          JS
+          )
+          test -n "$password" || { echo '::error::No database password in the secret BACKUP_DB_PASSWORD.'; exit 1; }
+          echo "::add-mask::$password"
+          # Supabase's session pooler (IPv4). A project sits on one of these; the others answer that they do not know it.
+          done=
+          for n in 1 0; do
+            host="aws-$n-$REGION.pooler.supabase.com"
+            if npx -y supabase@3.6.0 db dump --db-url "postgresql://postgres.$PROJECT:$password@$host:5432/postgres" --data-only -f accounts.sql >dump.log 2>&1; then done=yes; break; fi
+            why=$(grep -v -i posthog dump.log | tail -n 4 | tr '\n' ' ')
+            echo "::warning::$host: ${why//"$password"/***}"
+          done
+          test -n "$done" || { echo '::error::No copy taken. The usual cause: the database password changed.'; exit 1; }
+          grep -q 'PostgreSQL database dump complete' accounts.sql
+          # An empty or wrong database must not pass for a backup.
+          grep -q 'INSERT INTO "auth"."users"' accounts.sql || { echo '::error::The copy holds no account.'; exit 1; }
+          gzip -9 accounts.sql
+      # GitHub deletes the copy after 30 days, which is also when a deleted account is gone from the backups.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: accounts-${{ github.run_id }}
+          path: accounts.sql.gz
+          retention-days: 30
+          if-no-files-found: error

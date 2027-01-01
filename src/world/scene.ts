@@ -5,6 +5,7 @@ import doorsData from '../../data/stages/stages.json';
 import { CONFIG } from '../config';
 import { params, seedFrom } from '../hook';
 import { clamp, makeRng } from '../game/math';
+import { STORED, chosen, rendererFor, type Choice } from '../upgrades/integration/x05/graphics';
 import type { Loose } from '../game/types';
 import type { Ring, Runaway } from '../game/crowd';
 import { M, G, bake, board, boulder, bucket, bunStall, cone, cup, door, figure, hanziGeo, lanternOn, mat, mouth, oldTree, peaches, ramp, ring, scenery, sign, skyDome, skyLamp, spring, teaTable, tube, well, type BoardText, type Who } from './models';
@@ -15,10 +16,13 @@ const CHEAP = params.get('render') === 'cheap';
 export const rng = makeRng(seedFrom(CONFIG.seed));
 
 export const canvas = document.getElementById('game') as HTMLCanvasElement;
-export const renderer = new THREE.WebGLRenderer({ canvas, antialias: !CHEAP, powerPreference: 'high-performance' });
 const small = Math.min(innerWidth, innerHeight) < 600;
-renderer.setPixelRatio(CHEAP ? .5 : Math.min(devicePixelRatio || 1, small ? 1.5 : 2));
-renderer.shadowMap.enabled = !CHEAP; renderer.shadowMap.type = THREE.PCFShadowMap;
+/** What the player chose for this device (title screen), and what the picture is then made with. */
+export const graphicsChoice: Choice = chosen(params.get('quality'), () => localStorage.getItem(STORED));
+const look = rendererFor(graphicsChoice, { devicePixelRatio, small });
+export const renderer = new THREE.WebGLRenderer({ canvas, antialias: !CHEAP && look.antialias, powerPreference: 'high-performance' });
+renderer.setPixelRatio(CHEAP ? .5 : look.pixelRatio);
+renderer.shadowMap.enabled = !CHEAP && look.shadows; renderer.shadowMap.type = THREE.PCFShadowMap;
 
 export const world = new THREE.Scene(), cam = new THREE.PerspectiveCamera(50, 1, .1, 260);
 world.fog = new THREE.Fog(0xf2a878, 32, 88);
