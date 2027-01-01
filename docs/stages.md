@@ -99,6 +99,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 87 | [A river of labels](../design/stage-87-plan.md) | [land4stage87](../src/stages/land4stage87.ts) | [labels](../src/world/labels.ts) | [labels](../data/stages/labels_lines.json) | [land4stage87](../tests/integration/land4stage87.spec.ts) | rv_s87a, rv_s87b, rv_s87c |
 | 88 | [The red announcement](../design/stage-88-plan.md) | [land4stage88](../src/stages/land4stage88.ts) | [redannouncement](../src/world/redannouncement.ts) | [redannouncement](../data/stages/redannouncement_lines.json) | [land4stage88](../tests/integration/land4stage88.spec.ts) | rv_s88a, rv_s88b, rv_s88c |
 | 89 | [The survey of nobody](../design/stage-89-plan.md) | [land4stage89](../src/stages/land4stage89.ts) | [survey](../src/world/survey.ts) | [survey](../data/stages/survey_lines.json) | [land4stage89](../tests/integration/land4stage89.spec.ts) | rv_s89a, rv_s89b, rv_s89c |
+| 90 | [A rule in the margin](../design/stage-90-plan.md) | [land4stage90](../src/stages/land4stage90.ts) | [margin](../src/world/margin.ts) | [margin](../data/stages/margin_lines.json) | [land4stage90](../tests/integration/land4stage90.spec.ts) | rv_s90a, rv_s90b, rv_s90c |
 <!-- /stages -->
 
 ## What to open next

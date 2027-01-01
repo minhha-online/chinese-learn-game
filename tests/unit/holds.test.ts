@@ -255,4 +255,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['海洋', '海'], ['江', '河'], ['地球', '世界'], ['减少', '降低'], ['增长', '增加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['增加', '减少'], ['增长', '降低'], ['节约', '浪费'], ['江', '海洋'], ['污染', '环保'], ['扔', '桶']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the law office (Stage 90)', () => {
+    for (const [a, b] of [['法', '法律'], ['管', '管理'], ['费', '费用'], ['看法', '意见'], ['对于', '对']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['支持', '反对'], ['接受', '拒绝'], ['免费', '收费'], ['律师', '法律'], ['尊重', '支持']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

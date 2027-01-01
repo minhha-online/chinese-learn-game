@@ -86,5 +86,6 @@
   "86": {"world":["src/world/grove.ts"],"lines":["data/stages/grove_lines.json"],"tests":["tests/integration/land4stage86.spec.ts"]},
   "87": {"world":["src/world/labels.ts"],"lines":["data/stages/labels_lines.json"],"tests":["tests/integration/land4stage87.spec.ts"]},
   "88": {"world":["src/world/redannouncement.ts"],"lines":["data/stages/redannouncement_lines.json"],"tests":["tests/integration/land4stage88.spec.ts"]},
-  "89": {"world":["src/world/survey.ts"],"lines":["data/stages/survey_lines.json"],"tests":["tests/integration/land4stage89.spec.ts"]}
+  "89": {"world":["src/world/survey.ts"],"lines":["data/stages/survey_lines.json"],"tests":["tests/integration/land4stage89.spec.ts"]},
+  "90": {"world":["src/world/margin.ts"],"lines":["data/stages/margin_lines.json"],"tests":["tests/integration/land4stage90.spec.ts"]}
 }

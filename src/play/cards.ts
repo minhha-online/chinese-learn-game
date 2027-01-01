@@ -1864,6 +1864,30 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 84, The nurse’s weather board (HSK 4).
   // Stage 82, The extra actor (HSK 4).
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 90, A rule in the margin (HSK 4).
+  法律: W('<path d="M24 16H76V84H24ZM36 32H64M36 46H64M36 60H52M60 62L76 74L92 54"/>', '法 phép + 律 luật: PHÁP LUẬT.', '法 law + 律 rule: the LAW.'),
+  法: W('<path d="M20 80Q34 40 50 58T82 20M70 18L84 18L84 32M16 88H84"/>', '法 phép, cách làm: PHÁP, CÁCH.', '法 a way, a method, the law.'),
+  律师: W('<path d="M50 16A12 12 0 1 0 51 16M26 92Q26 52 50 52Q74 52 74 92M50 54L44 66L50 82L56 66ZM78 40H94V66H78Z"/>', '律 luật + 师 thầy: LUẬT SƯ.', '律 law + 师 master: a LAWYER.'),
+  公共: W('<path d="M30 24A9 9 0 1 0 31 24M70 24A9 9 0 1 0 71 24M50 40A9 9 0 1 0 51 40M14 70Q30 34 46 70M54 70Q70 34 86 70M34 92Q50 52 66 92"/>', '公 chung + 共 cùng: CÔNG CỘNG.', '公 public + 共 shared: PUBLIC.'),
+  规定: W('<path d="M20 12H80V88H20ZM32 32H68M32 48H68M32 64H50M58 66L66 74L78 58"/>', '规 phép + 定 định: QUY ĐỊNH.', '规 a rule + 定 to fix: a REGULATION.'),
+  管理: W('<path d="M14 24H86M14 50H86M14 76H86M34 16V32M66 42V58M46 68V84"/>', '管 cai quản + 理 sắp xếp: QUẢN LÝ.', '管 to run + 理 to set in order: to MANAGE.'),
+  管: W('<path d="M22 18A10 10 0 1 0 23 18M10 58Q22 36 34 58M50 36H90M50 52H90M70 20V36M70 52V88M58 72L70 88L82 72"/>', '管: trông nom, QUẢN.', '管: to look after, to CONTROL.'),
+  单位: W('<path d="M18 90V24H66V90M10 90H90M30 38H38M48 38H56M30 54H38M48 54H56M36 90V70H50V90M76 52A8 8 0 1 0 77 52M68 90Q78 62 90 90"/>', '单 đơn + 位 vị trí: CƠ QUAN, ĐƠN VỊ.', '单 single + 位 place: a WORKPLACE.'),
+  费: W('<path d="M50 8V92M70 22Q66 12 50 12Q30 14 30 28Q32 44 50 48Q72 52 72 68Q70 86 50 86Q34 86 30 74"/>', '费: PHÍ, tốn kém.', '费: a FEE, and to use up.'),
+  费用: W('<path d="M14 22H62V74H14ZM24 36H52M24 50H52M74 36A14 14 0 1 0 75 36M74 40V60M68 50H80"/>', '费 phí + 用 dùng: CHI PHÍ.', '费 fee + 用 to use: EXPENSES.'),
+  收费: W('<path d="M14 52H42M28 38L42 52L28 66M66 24A24 24 0 1 0 67 24M66 30V66M56 40H76M56 56H76"/>', '收 thu + 费 phí: THU PHÍ.', '收 to collect + 费 fee: to CHARGE.'),
+  免费: W('<path d="M24 30H76V74H24ZM36 44A8 8 0 1 0 37 44M12 88L88 12"/>', '免 miễn + 费 phí: MIỄN PHÍ.', '免 excused + 费 fee: FREE.'),
+  拒绝: W('<path d="M30 22A11 11 0 1 0 31 22M10 90Q10 50 30 50Q50 50 50 90M62 30L92 62M92 30L62 62"/>', '拒 chống lại + 绝 dứt: TỪ CHỐI.', '拒 to push away + 绝 to cut off: to REFUSE.'),
+  接受: W('<path d="M12 62Q26 80 50 80T88 62M50 14V54M36 40L50 56L64 40"/>', '接 đón + 受 nhận: TIẾP NHẬN.', '接 to take + 受 to receive: to ACCEPT.'),
+  反对: W('<path d="M24 20L76 72M76 20L24 72M20 88H80"/>', '反 ngược + 对: PHẢN ĐỐI.', '反 against + 对 towards: to OPPOSE.'),
+  支持: W('<path d="M20 90Q26 70 42 62L50 46M80 90Q74 70 58 62L50 46M50 44V14M34 24L50 10L66 24"/>', '支 chống đỡ + 持 giữ: ỦNG HỘ.', '支 to prop up + 持 to hold: to SUPPORT.'),
+  尊重: W('<path d="M34 26A11 11 0 1 0 35 26M22 90L34 50L52 66M70 34A11 11 0 1 0 71 34M70 46V90M56 66H84"/>', '尊 quý + 重 trọng: TÔN TRỌNG.', '尊 to honour + 重 weighty: to RESPECT.'),
+  看法: W('<path d="M8 40Q50 6 92 40Q50 74 8 40M50 30A10 10 0 1 0 51 30M30 84H70M40 92H60"/>', '看 nhìn + 法 cách: CÁCH NHÌN.', '看 to see + 法 way: a VIEW.'),
+  对于: W('<path d="M14 30H44M30 30V70Q30 84 18 80M56 52H90M76 38L90 52L76 66"/>', '对 hướng tới + 于 ở: ĐỐI VỚI.', '对 towards + 于 at: WITH REGARD TO.'),
+  不满: W('<path d="M50 10A40 40 0 1 0 51 10M34 40H36M64 40H66M30 72Q50 52 70 72"/>', '不 không + 满 đầy: KHÔNG HÀI LÒNG.', '不 not + 满 full: DISSATISFIED.'),
+  // Stage 87, A river of labels (HSK 4).
+  // Stage 83, The station that hears itself (HSK 4).
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1948,7 +1972,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 86 */ 森: [4, 5, 6, 7, 8, 9, 10, 11], 棵: [4, 5, 6, 7, 8, 9, 10, 11], 植: [4, 5, 6, 7, 8, 9, 10, 11], 命: [3, 4, 5, 6, 7], 落: [6, 7, 8, 9, 10, 11],
   /* Stage 87 */ 江: [3, 4, 5], 深: [3, 4, 5, 6, 7, 8, 9, 10], 洋: [3, 4, 5, 6, 7, 8], 海: [3, 4, 5, 6, 7, 8, 9], 地: [3, 4, 5], 污: [3, 4, 5], 环: [4, 5, 6, 7], 塑: [10, 11, 12], 扔: [3, 4], 桶: [4, 5, 6, 7, 8, 9, 10], 远: [0, 1, 2, 3], 增: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
   /* Stage 88 */ 烟: [4, 5, 6, 7, 8, 9], 吸: [3, 4, 5], 险: [2, 3, 4, 5, 6, 7, 8], 禁: [8, 9, 10, 11, 12], 察: [9, 10, 11, 12, 13], 许: [2, 3, 4, 5], 敢: [7, 8, 9, 10], 勇: [7, 8], 敲: [10, 11, 12, 13], 则: [4, 5], 保: [2, 3, 4, 5, 6, 7, 8],
-  /* Stage 89 */ 况: [2, 3, 4, 5, 6], 际: [2, 3, 4, 5, 6], 估: [2, 3, 4, 5, 6], 普: [8, 9, 10, 11], };
+  /* Stage 89 */ 况: [2, 3, 4, 5, 6], 际: [2, 3, 4, 5, 6], 估: [2, 3, 4, 5, 6], 普: [8, 9, 10, 11],
+  /* Stage 90 */ 律: [3, 4, 5, 6, 7, 8], 师: [2, 3, 4, 5], 共: [4, 5], 规: [4, 5, 6, 7], 管: [6, 7, 8, 9, 10, 11, 12, 13], 拒: [3, 4, 5, 6], 尊: [9, 10, 11], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

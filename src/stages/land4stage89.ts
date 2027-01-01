@@ -612,7 +612,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Dưới hai tổng số có một dòng bút chì. Nhà nào trả lời đài thì mưa mới tới.', 'Under the totals a rule is pencilled: rain goes only to homes that answer the radio.'),
   }))),
   rv_s89c_end: office({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(SURVEY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s90a_intro', watch: () => ROOM, card: () => wonCard(SURVEY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s89a_intro') }],
     enter: () => { show('svrule', -1.4, -2.6, 1.2); clerk(.8, -2.6, { r: .1, mood: 'cheer' }); warden(2.8, -2.7, { r: -.3, mood: 'cheer' }); show('svmap', 4.4, -2.8, .8); place(5, .7); tomorrow(...SURVEY_C); sfx.win(); later(.6, () => say(lineOf('rv_s89_recorded'))); },
     say: V('一个人没有回答，也要写下来: chưa trả lời vẫn ghi lại. Còn những nhà chưa trả lời đài thì sao? Chơi lại, hay nghỉ ở đây?', '一个人没有回答，也要写下来: no answer is written down too. And the homes that have not answered the radio? Play again, or rest?'),
