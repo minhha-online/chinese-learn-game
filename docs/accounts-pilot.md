@@ -9,7 +9,7 @@ Task L4 of [accounts and personal paths](accounts-and-personal-paths.md). **No p
 | Warning when the game cannot save | On for everybody |
 | Accounts and sync | Off: no account code is in the build |
 | "Today's practice" in the village: goal, minutes, three activities, short check | On for everybody |
-| "Suggested for you" card | **Shadow**: the route is chosen and kept in the save, and not shown |
+| "Suggested for you" card | **Shown to everybody** from 2027-01-01, the owner’s choice, before any pilot (`play-online.yml`) |
 
 Two repository variables (GitHub → Settings → Secrets and variables → Actions → Variables) change this at the next **Play online**:
 
@@ -23,7 +23,7 @@ A tester can see the card before it is on by adding `?suggest=on` to the game's 
 | Needed | State, 2026-12-31 |
 |---|---|
 | Hosted projects and database | Ready |
-| The suggestion card hidden | Yes: `VITE_SUGGESTIONS` stays unset. A test in `tests/integration/route.spec.ts` covers it |
+| The suggestion card | Shown to everybody. A test in `tests/integration/route.spec.ts` covers the card and its hidden state |
 | The numbers below | Every query of `pilot.sql` answers on staging |
 | Mail sender, sign-in settings, repository variables | Waiting for the owner |
 | Two real devices, one an iPhone | Waiting for the owner. GitHub Pages holds one site only, so there is no staging page to open on a phone: test on the public page with accounts on, before inviting anybody |
@@ -38,8 +38,8 @@ What to send to a player:
 ## Order
 
 1. **Staging.** A staging project and made-up players. On two real devices (one of them an iPhone): play, star a word, finish a graded try, go offline, play on, reconnect, sign in on the second device and compare. Only then clear the first browser and compare again. Restore a backup into an empty project.
-2. **Accounts pilot.** 5 to 10 invited players for two weeks, suggestions still in shadow. Read the numbers below every few days.
-3. **Suggestions.** Compare the kept routes with what the players could in fact play. Then give the pilot the `?suggest=on` address, ask each player why they think an activity was offered, and only after that set `VITE_SUGGESTIONS=on`.
+2. **Accounts pilot.** 5 to 10 invited players for two weeks. Read the numbers below every few days.
+3. **Suggestions.** The card is already shown: ask each player why they think an activity was offered. If it is wrong or confusing, `VITE_SUGGESTIONS=off` takes it away.
 
 ## What to measure
 
