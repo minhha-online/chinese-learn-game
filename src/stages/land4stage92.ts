@@ -676,7 +676,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Ngày cuối mưa rơi ở cả hai bờ.', 'The last day it rained on both banks.'),
   }))),
   rv_s92c_end: hall({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(BOWL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s93a_intro', watch: () => ROOM, card: () => wonCard(BOWL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s92a_intro') }],
     enter: () => { show('xkdiary', -2.4, -2.8, 1); cook(.4, -2.6, { r: .1, mood: 'cheer' }); show('xkguests', 2.8, -3, .9); place(5, .7); tomorrow(...BOWL_C); sfx.win(); later(.6, () => say(lineOf('rv_s92_drop'))); },
     say: V('日记里有那天的雨: giữa hai trang còn ép một giọt nước. Mưa hôm ấy là ngày nào? Chơi lại chặng này, hay nghỉ ở đây?', '日记里有那天的雨: a drop of water is still pressed between two pages. Which day was that rain? Play this stage again, or rest here?'),

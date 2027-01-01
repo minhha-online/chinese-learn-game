@@ -1933,6 +1933,27 @@ export const PICTURES: Record<string, Picture> = {
   起到: W('<path d="M10 86H34V66H58V46H82V20M68 32L82 18L94 32"/>', '起 dấy lên + 到 tới: CÓ (tác dụng).', '起 to rise + 到 to reach: to HAVE (an effect).'),
   省: W('<path d="M16 26L42 12L74 20L90 46L78 80L46 90L18 76L8 50ZM50 36A8 8 0 1 0 51 36M50 52V66"/>', '少 ít + 目 con mắt: TỈNH, và cả tiết kiệm.', '少 few + 目 an eye: a PROVINCE, and to save too.'),
   有着: W('<path d="M10 60Q30 50 50 60H78Q88 62 80 70L52 82H10M50 14L62 28L50 44L38 28Z"/>', '有 có + 着 đang: CÓ, MANG.', '有 to have + 着 going on: to HAVE.'),
+  // Stage 93, The day between two dates (HSK 4).
+  日期: W('<path d="M14 20H86V90H14ZM14 38H86M32 10V28M68 10V28M42 56H58V72H42Z"/>', '日 ngày + 期 hẹn: NGÀY THÁNG.', '日 day + 期 set time: a DATE.'),
+  月份: W('<path d="M62 14A30 30 0 1 0 74 66Q42 66 46 36Q50 20 62 14M20 80H80M20 92H60"/>', '月 trăng, tháng + 份 phần: THÁNG.', '月 moon, month + 份 share: a MONTH.'),
+  年底: W('<path d="M14 16H86V90H14ZM14 34H86M26 74H74M26 82H74M50 44V66M40 58L50 68L60 58"/>', '年 năm + 底 đáy: CUỐI NĂM.', '年 year + 底 bottom: the END OF THE YEAR.'),
+  末: W('<path d="M50 8V92M14 28H86M28 52H72M48 54L18 86M52 54L82 86M64 14A6 6 0 1 0 65 14"/>', '末: ngọn cây, chỗ CUỐI cùng.', '末: the tip of a tree, the END.'),
+  日子: W('<path d="M32 18A16 16 0 1 0 33 18M32 6V2M10 40H4M60 46Q76 40 82 52Q70 58 70 68V92M54 70H90"/>', '日 ngày + 子: NGÀY, những ngày sống.', '日 day + 子: a DAY, the days of a life.'),
+  日记: W('<path d="M14 14H50V86H14ZM50 14H86V86H50ZM22 30H42M22 44H42M58 30H78M58 44H78M66 60L90 92"/>', '日 ngày + 记 ghi: NHẬT KÝ.', '日 day + 记 to note: a DIARY.'),
+  童年: W('<path d="M36 18A12 12 0 1 0 37 18M36 42V66M36 66L24 90M36 66L48 90M36 48L62 36M62 36L82 8L94 24L72 36Z"/>', '童 trẻ con + 年 năm: TUỔI THƠ.', '童 a child + 年 years: CHILDHOOD.'),
+  回忆: W('<path d="M50 10A38 38 0 1 0 86 58M50 10L38 4M50 10L40 22M34 40H66V66H34ZM40 60L48 50L56 60"/>', '回 quay về + 忆 nhớ: HỒI TƯỞNG, KỶ NIỆM.', '回 to go back + 忆 to recall: a MEMORY.'),
+  世纪: W('<path d="M14 24V80H86M30 24V64M50 24V64M70 24V64M30 44H70M40 92H60"/>', '世 đời + 纪 ghi chép: THẾ KỶ, một trăm năm.', '世 age + 纪 record: a CENTURY.'),
+  自: W('<path d="M52 6L42 20M30 20H70V92H30ZM30 44H70M30 68H70"/>', '自: hình cái mũi. Nghĩa: TỪ, TỰ mình.', '自 was a nose. It means FROM, SINCE, SELF.'),
+  当时: W('<path d="M50 14A38 38 0 1 0 51 14M50 30V52H68M30 8L20 18M70 8L80 18"/>', '当 đúng vào + 时 lúc: LÚC ĐÓ.', '当 right at + 时 the time: AT THAT TIME.'),
+  前后: W('<path d="M34 34H66V80H34ZM28 34L50 16L72 34M8 56H26M16 46L6 56L16 66M92 56H74M84 46L94 56L84 66"/>', '前 trước + 后 sau: TRƯỚC SAU.', '前 front + 后 back: FRONT AND BACK.'),
+  之前: W('<path d="M68 14V86M58 50H12M28 34L12 50L28 66M82 30V70"/>', '之 của + 前 trước: TRƯỚC KHI.', '之 of + 前 before: BEFORE.'),
+  之后: W('<path d="M32 14V86M42 50H88M72 34L88 50L72 66M18 30V70"/>', '之 của + 后 sau: SAU KHI.', '之 of + 后 after: AFTER.'),
+  之间: W('<path d="M16 14V86M84 14V86M34 38H66V64H34ZM22 50H30M70 50H78"/>', '之 của + 间 khoảng: Ở GIỮA.', '之 of + 间 gap: BETWEEN.'),
+  之中: W('<path d="M50 8A42 42 0 1 0 51 8M50 38A12 12 0 1 0 51 38M28 30A4 4 0 1 0 29 30M70 28A4 4 0 1 0 71 28M30 74A4 4 0 1 0 31 74M72 72A4 4 0 1 0 73 72"/>', '之 của + 中 giữa: TRONG SỐ, ở trong.', '之 of + 中 middle: IN, AMONG.'),
+  内: W('<path d="M18 92V28H82V92M50 8V46Q46 66 30 78M50 46Q56 66 70 76"/>', '内: người 人 ở trong cửa: BÊN TRONG.', '内: somebody 人 in a doorway: INSIDE.'),
+  以内: W('<path d="M12 20V80H30M88 20V80H70M34 50H66M54 38L66 50L54 62"/>', '以 lấy làm + 内 trong: TRONG VÒNG.', '以 taken as + 内 inside: WITHIN.'),
+  已: W('<path d="M20 18H74V46H34M34 34V70Q34 86 52 86H76Q84 86 84 68"/>', '已: ĐÃ. Miệng hở một nửa.', '已: ALREADY. Its gap is half open.'),
+  期: W('<path d="M20 8V72M40 8V72M20 26H40M20 46H40M8 72H52M20 80L10 92M40 80L50 92M62 14H88V86Q86 94 76 88M62 14V70Q62 84 54 92M62 38H88M62 60H88"/>', '其 + 月 trăng: KỲ, KHÓA, đợt hẹn.', '其 + 月 moon: a TERM, a set time.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -2020,7 +2041,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 89 */ 况: [2, 3, 4, 5, 6], 际: [2, 3, 4, 5, 6], 估: [2, 3, 4, 5, 6], 普: [8, 9, 10, 11],
   /* Stage 90 */ 律: [3, 4, 5, 6, 7, 8], 师: [2, 3, 4, 5], 共: [4, 5], 规: [4, 5, 6, 7], 管: [6, 7, 8, 9, 10, 11, 12, 13], 拒: [3, 4, 5, 6], 尊: [9, 10, 11],
   /* Stage 91 */ 组: [3, 4, 5, 6, 7], 任: [2, 3, 4, 5], 计: [2, 3], 讨: [2, 3, 4], 论: [2, 3, 4, 5], 谈: [2, 3, 4, 5, 6, 7, 8, 9], 虑: [6, 7, 8, 9], 的: [5, 6, 7], 划: [4, 5], 积: [5, 6, 7, 8, 9],
-  /* Stage 92 */ 社: [4, 5, 6], 富: [7, 8, 9, 10, 11], 供: [2, 3, 4, 5, 6, 7], 缺: [6, 7, 8, 9], 应: [3, 4, 5, 6], 省: [4, 5, 6, 7, 8], };
+  /* Stage 92 */ 社: [4, 5, 6], 富: [7, 8, 9, 10, 11], 供: [2, 3, 4, 5, 6, 7], 缺: [6, 7, 8, 9], 应: [3, 4, 5, 6], 省: [4, 5, 6, 7, 8],
+  /* Stage 93 */ 份: [2, 3, 4, 5], 底: [3, 4, 5, 6, 7], 纪: [3, 4, 5], 间: [3, 4, 5, 6], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
