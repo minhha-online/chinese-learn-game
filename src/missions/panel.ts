@@ -14,6 +14,7 @@ import { next, offerCheck, recommend, type Input, type Item, type Reason, type W
 import { isDue, scheduleOf } from '../game/review';
 import { DEFAULT_MINUTES, GOALS, chosenIn, doneOn, minutesOf, writeChosen, type Chosen } from './prefs';
 import { check, checkedSoFar, launch, learned } from './village';
+import { dayLines, noteFor } from '../upgrades/integration/x04/story';
 import type { Goal } from '../storage/types';
 
 const chosen = (): Chosen => account ? account.chosen() : chosenIn(save) ?? { goal: null, minutes: DEFAULT_MINUTES };
@@ -112,16 +113,27 @@ function suggestion(i: Input): HTMLElement | null {
   }
   if (!first) {
     box.append(text('h3', V('Hôm nay vậy là đủ', 'That is enough for today')), text('p', V('Nghỉ, xem lại Sổ từ, hoặc đi tiếp câu chuyện.', 'Rest, look through My Words, or go on with the story.')));
+    // What the day held, told back.
+    for (const line of dayLines(route, id => missionOf(id)?.title, save.lang)) box.append(text('p', line, 'small'));
     return box;
   }
   const m = missionOf(first.mission)!, begun = first.status === 'started';
   const ways = el('div', '', { className: 'btns' });
-  ways.append(startButton(first.mission, begun ? V('Làm tiếp', 'Go on') : V('Bắt đầu', 'Start'), first, true), button(V('Bỏ qua hôm nay', 'Not today'), () => { mark(first.mission, 'skipped'); draw(); }, { id: 'pathSkip' }));
+  ways.append(startButton(first.mission, begun ? V('Làm tiếp', 'Go on') : V('Bắt đầu', 'Start'), first, true), button(V('Bỏ qua hôm nay', 'Not today'), () => { mark(first.mission, 'skipped'); draw(); focusCard(); }, { id: 'pathSkip' }));
+  const note = noteFor(first.mission);
   box.append(text('h3', V('Gợi ý cho bạn', 'Suggested for you')), text('p', V(`${m.title.vi} · khoảng ${m.minutes} phút`, `${m.title.en} · about ${m.minutes} minutes`)),
-    text('p', begun ? V('Bạn đang làm dở.', 'You were in the middle of it.') : why(first.reason, i.goal), 'small'), ways);
+    ...note ? [text('p', note, 'story')] : [], text('p', begun ? V('Bạn đang làm dở.', 'You were in the middle of it.') : why(first.reason, i.goal), 'small'), ways);
   const other = second && missionOf(second.mission);
   if (other) box.append(text('p', V(`Hoặc: ${other.title.vi} (khoảng ${other.minutes} phút)`, `Or: ${other.title.en} (about ${other.minutes} minutes)`), 'small'));
   return box;
+}
+
+/** After the card is drawn anew, the keyboard and a screen reader stay on it. */
+function focusCard(): void {
+  const card = dialog.querySelector<HTMLElement>('#pathFirst');
+  if (!card) return;
+  card.tabIndex = -1;
+  (card.querySelector<HTMLElement>('[data-mission]') ?? card).focus();
 }
 
 const row = (m: Mission): HTMLElement => {

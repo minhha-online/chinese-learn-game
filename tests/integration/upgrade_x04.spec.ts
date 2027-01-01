@@ -1,4 +1,5 @@
-// X04b in the built game: answers are kept for 30 days, and the journal's weekly report reads them, mix-ups included.
+// X04 in the built game. X04b: answers are kept for 30 days, and the journal's weekly report reads them, mix-ups included.
+// X04a: the suggestion card tells a little story, and tells back the day.
 import { expect, test, type Page } from '@playwright/test';
 import OLD from './old_saves.json' with { type: 'json' };
 import { KEY, Player } from './player';
@@ -14,7 +15,7 @@ const today = (): number => { const d = new Date(); return Math.round(Date.UTC(d
 async function open(page: Page, at: Record<string, string>, lang = 'vi'): Promise<Player> {
   await putSave(page, { ...save, lang, day: 99999, at });
   const p = new Player(page);
-  await p.open('scene=play&render=cheap');
+  await p.open('scene=play&render=cheap&suggest=on');
   await p.wait(5);
   return p;
 }
@@ -52,6 +53,32 @@ for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 
     expect(await page.locator('#book').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
     await panel.locator('button.practice').click();
     await expect(page.locator('#book')).toContainText(lang === 'vi' ? 'Ôn thẻ' : 'Flashcards');
+    expect(p.errors).toEqual([]);
+  });
+}
+
+for (const [name, viewport] of [['desktop', { width: 1280, height: 720 }], ['phone', { width: 360, height: 640 }]] as const) {
+  test(`the suggestion card tells a story, keeps the focus and tells back the day (${name})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    // Every skill of the village's three words, so that there is something to suggest.
+    const learn = ['hsk1_0193', 'hsk1_0017', 'hsk1_0008'].flatMap(w => ['listen', 'read', 'write'].map(s => `${w} ${s}:8,8,0,,pt0,11111111,`)).join(';');
+    await putSave(page, { ...save, lang: 'en', day: 99999, at: { square: 'free', learn, path_minutes: '30' } });
+    const p = new Player(page);
+    await p.open('scene=play&render=cheap&suggest=on');
+    await p.wait(5);
+    await p.key('KeyT', 5);
+    const card = page.locator('#pathFirst');
+    await expect(card.locator('.story')).toHaveText(/.+/);
+    await p.shot(`x04-story-${name}`);
+    const start = (await card.locator('[data-mission]').boundingBox())!;
+    expect(start.y + start.height).toBeLessThanOrEqual(viewport.height);
+    for (let i = 0; i < 4 && await card.locator('#pathSkip').count(); i++) {
+      await card.locator('#pathSkip').click();
+      expect(await page.evaluate(() => !!document.activeElement?.closest('#pathFirst'))).toBe(true);
+    }
+    await expect(card).toContainText('That is enough for today');
+    await expect(card).toContainText('Left for later: Read the village signs');
+    await p.shot(`x04-recap-${name}`);
     expect(p.errors).toEqual([]);
   });
 }
