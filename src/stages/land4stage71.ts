@@ -643,7 +643,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Ba đời người đưa thư đã đủ mặt. Bà bảo cả làng: thứ bảy có bữa cơm kỷ niệm, bữa mà lần cuối người ta công bố con đường thư cũ. “星期六晚上，请大家都来吃饭。”', 'Three generations of carriers are all here. Grandma tells the village: on Saturday there is the anniversary dinner, where the old route was last announced. “星期六晚上，请大家都来吃饭。”'),
   }))),
   rv_s71c_end: square({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(POSTMARKS_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s72a_intro', watch: () => ROOM, card: () => wonCard(POSTMARKS_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s71a_intro') }],
     enter: () => { show('kfnote', -2.6, -3.8, 1); nana(-.1, -2.7, { r: .2, mood: 'cheer' }); xiao(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...POSTMARKS_C); sfx.win(); later(.6, () => say(lineOf('rv_s71_invite'))); },
     say: V('Thiệp mời đã gửi đi: hẹn mọi người tối thứ bảy! Con đường thư cũ dẫn tới đâu, hôm ấy mình sẽ biết. Nghỉ ở đây nhé.', 'The invitations are out: everybody meets on Saturday evening! Where the old route leads, we shall hear then. Rest here.'),

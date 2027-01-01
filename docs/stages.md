@@ -81,6 +81,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 69 | [Read that line again](../design/stage-69-plan.md) | [land4stage69](../src/stages/land4stage69.ts) | [manual](../src/world/manual.ts) | [manual](../data/stages/manual_lines.json) | [land4stage69](../tests/integration/land4stage69.spec.ts) | rv_s69a, rv_s69b, rv_s69c |
 | 70 | [The witness in the mirror](../design/stage-70-plan.md) | [land4stage70](../src/stages/land4stage70.ts) | [uniform](../src/world/uniform.ts) | [uniform](../data/stages/uniform_lines.json) | [land4stage70](../tests/integration/land4stage70.spec.ts) | rv_s70a, rv_s70b, rv_s70c |
 | 71 | [A family of postmarks](../design/stage-71-plan.md) | [land4stage71](../src/stages/land4stage71.ts) | [family](../src/world/family.ts) | [postmarks](../data/stages/postmarks_lines.json) | [land4stage71](../tests/integration/land4stage71.spec.ts) | rv_s71a, rv_s71b, rv_s71c |
+| 72 | [A toast with an empty glass](../design/stage-72-plan.md) | [land4stage72](../src/stages/land4stage72.ts) | [toast](../src/world/toast.ts) | [toast](../data/stages/toast_lines.json) | [land4stage72](../tests/integration/land4stage72.spec.ts) | rv_s72a, rv_s72b, rv_s72c |
 <!-- /stages -->
 
 ## What to open next
