@@ -1,0 +1,5 @@
+.u12 { box-sizing: border-box; width: min(100%, 420px); max-height: 100%; overflow-y: auto; margin: 0 auto; padding: 10px 14px 12px; background: #fff1cf; color: #2a0c18; border: 2px solid #c9862a; border-radius: 14px; overflow-wrap: anywhere; }
+.u12 p { margin: 0 0 6px; } .u12 .zh { font-size: 26px; line-height: 1.4; } .u12 .meaning { font-size: 14px; }
+.u12 .row { display: flex; flex-wrap: wrap; gap: 8px; }
+.u12 button { font: inherit; font-weight: 700; min-height: 44px; min-width: 44px; padding: 4px 14px; border-radius: 9px; border: 2px solid #c9862a; background: #64182a; color: #ffe9c4; cursor: pointer; touch-action: manipulation; }
+.u12 button:focus-visible { outline: 3px solid #f2b32c; outline-offset: 2px; }
