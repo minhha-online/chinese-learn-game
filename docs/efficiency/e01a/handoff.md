@@ -87,5 +87,6 @@ On 2027-01-01, cloud container, Node 22:
 - `node tools/efficiency/e01a/run.mjs`: 8 of 8.
 - `story.spec.ts` and `old_saves.spec.ts`: 208 of 208 pass on the baseline. Phone tests timed out when four ran at once on this machine, and passed with one or two at once.
 - No browser check of its own: there is nothing on screen.
+- [Test game on `main`](https://github.com/minhha-online/chinese-learn-game/actions/runs/53112411784) (`e58dce6f`): passed.
 
 Not checked: the Vietnamese of the reasons by a person, the numbers with real players, a real phone.
