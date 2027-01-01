@@ -1840,6 +1840,30 @@ export const PICTURES: Record<string, Picture> = {
   不得不: W('<path d="M8 50H60M46 36L60 50L46 64M72 10V90M84 10V90M8 24H40M8 76H40"/>', '不 không + 得 được + 不 không: ĐÀNH PHẢI.', '不 not + 得 may + 不 not: to HAVE NO CHOICE BUT TO.'),
   不便: W('<path d="M40 10A11 11 0 1 0 41 10M40 32V60M40 60L26 90M40 60L62 80L74 76M64 40V92M56 40H72M40 42L62 48"/>', '不 không + 便 tiện: BẤT TIỆN.', '不 not + 便 handy: INCONVENIENT.'),
   保证: W('<path d="M16 12H84V72H16ZM30 28H70M30 42H58M66 58A12 12 0 1 0 67 58M58 78L54 94L66 88L78 94L74 78"/>', '保 giữ gìn + 证 bằng chứng: BẢO ĐẢM.', '保 to keep + 证 proof: to GUARANTEE.'),
+  // Stage 89, The survey of nobody (HSK 4).
+  调查: W('<path d="M16 14H62V86H16ZM26 32H52M26 48H52M26 64H40M70 42A14 14 0 1 0 71 42M80 68L92 84"/>', '调 dò hỏi + 查 xem xét: ĐIỀU TRA.', '调 to inquire + 查 to check: to SURVEY.'),
+  情况: W('<path d="M12 20H88V66H52L34 86V66H12ZM26 34H72M26 48H60"/>', '情 tình + 况 hoàn cảnh: TÌNH HÌNH.', '情 the facts + 况 the state: the SITUATION.'),
+  目前: W('<path d="M14 22H86V86H14ZM14 38H86M30 12V30M70 12V30M50 52A10 10 0 1 0 51 52"/>', '目 mắt + 前 trước: ngay trước mắt, HIỆN TẠI.', '目 eye + 前 front: before your eyes, AT PRESENT.'),
+  实际: W('<path d="M20 50L42 72L82 26M12 86H88"/>', '实 thật + 际 ranh giới: THỰC TẾ.', '实 real + 际 the boundary: the ACTUAL thing.'),
+  实际上: W('<path d="M20 46L40 66L80 24M20 82H80M50 82V92"/>', '实际 + 上: THỰC RA.', '实际 + 上: IN FACT.'),
+  估计: W('<path d="M36 30Q36 12 54 14Q72 18 66 36Q60 46 50 50V62M50 78L51 79"/>', '估 ước + 计 tính: ƯỚC CHỪNG.', '估 to reckon + 计 to count: to ESTIMATE.'),
+  结果: W('<path d="M50 14A26 26 0 1 0 51 14M50 66V90M34 90H66M38 40L48 50L64 30"/>', '结 kết + 果 quả: KẾT QUẢ.', '结 to tie + 果 fruit: the RESULT.'),
+  人数: W('<path d="M26 24A10 10 0 1 0 27 24M10 76Q10 50 26 50Q42 50 42 76M74 24A10 10 0 1 0 75 24M58 76Q58 50 74 50Q90 50 90 76M20 90H80"/>', '人 người + 数 đếm: SỐ NGƯỜI.', '人 people + 数 to count: the NUMBER of people.'),
+  人员: W('<path d="M50 14A13 13 0 1 0 51 14M22 90Q22 52 50 52Q78 52 78 90M40 64H60V78H40Z"/>', '人 người + 员 viên chức: NHÂN VIÊN.', '人 person + 员 a member: STAFF.'),
+  少数: W('<path d="M24 34A8 8 0 1 0 25 34M50 34A8 8 0 1 0 51 34M76 34A8 8 0 1 0 77 34M24 72A8 8 0 1 0 25 72M14 20H38V88H14Z"/>', '少 ít + 数 số: SỐ ÍT.', '少 few + 数 number: a MINORITY.'),
+  分为: W('<path d="M50 10V34M50 34L18 70M50 34V70M50 34L82 70M10 74H26V90H10ZM42 74H58V90H42ZM74 74H90V90H74Z"/>', '分 chia + 为 thành: CHIA THÀNH.', '分 to divide + 为 into: to be DIVIDED INTO.'),
+  部分: W('<path d="M50 12A38 38 0 1 0 51 12M50 50V12M50 50H88"/>', '部 phần + 分 chia: MỘT PHẦN.', '部 section + 分 to divide: a PART.'),
+  其中: W('<path d="M12 16H88V84H12ZM50 36A14 14 0 1 0 51 36"/>', '其 cái đó + 中 giữa: TRONG SỐ ĐÓ.', '其 that + 中 middle: AMONG THEM.'),
+  全: W('<path d="M50 10L88 42M50 10L12 42M26 50H74M28 68H72M20 88H80M50 50V88"/>', '人 che trên 王: trọn vẹn, CẢ.', '人 over 王: complete, WHOLE.'),
+  全部: W('<path d="M14 14H86V86H14ZM28 50L42 64L72 34"/>', '全 cả + 部 phần: TOÀN BỘ.', '全 whole + 部 part: ALL of it.'),
+  全都: W('<path d="M18 30L30 42L46 20M54 30L66 42L82 20M18 70L30 82L46 60M54 70L66 82L82 60"/>', '全 cả + 都 đều: TẤT CẢ ĐỀU.', '全 whole + 都 all: ALL, without exception.'),
+  所有: W('<path d="M20 80V40L50 14L80 40V80ZM38 80V56H62V80M10 88H90"/>', '所 chỗ + 有 có: TẤT CẢ những gì có.', '所 what + 有 there is: ALL.'),
+  基本上: W('<path d="M20 88H80M28 88V66H72V88M36 66V46H64V66M50 46V14M36 28L50 14L64 28"/>', '基本 nền móng + 上: VỀ CƠ BẢN.', '基本 the foundation + 上: BASICALLY.'),
+  普遍: W('<path d="M50 12A38 38 0 1 0 51 12M12 50H88M50 12Q28 50 50 88M50 12Q72 50 50 88"/>', '普 khắp + 遍 mọi nơi: PHỔ BIẾN.', '普 general + 遍 everywhere: WIDESPREAD.'),
+  许多: W('<path d="M20 24A8 8 0 1 0 21 24M50 24A8 8 0 1 0 51 24M80 24A8 8 0 1 0 81 24M20 56A8 8 0 1 0 21 56M50 56A8 8 0 1 0 51 56M80 56A8 8 0 1 0 81 56M20 84A8 8 0 1 0 21 84M50 84A8 8 0 1 0 51 84"/>', '许 hứa + 多 nhiều: NHIỀU.', '许 quite + 多 many: MANY.'),
+  // Stage 84, The nurse’s weather board (HSK 4).
+  // Stage 82, The extra actor (HSK 4).
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1923,7 +1947,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 85 */ 健: [2, 3, 4, 5, 6, 7, 8, 9], 汗: [3, 4, 5], 强: [3, 4, 5, 6, 7, 8, 9, 10, 11], 松: [4, 5, 6, 7], 养: [5, 6, 7, 8], 坏: [3, 4, 5, 6], 懒: [0, 1, 2], 偶: [2, 3, 4, 5, 6, 7, 8, 9, 10], 往: [3, 4, 5, 6, 7],
   /* Stage 86 */ 森: [4, 5, 6, 7, 8, 9, 10, 11], 棵: [4, 5, 6, 7, 8, 9, 10, 11], 植: [4, 5, 6, 7, 8, 9, 10, 11], 命: [3, 4, 5, 6, 7], 落: [6, 7, 8, 9, 10, 11],
   /* Stage 87 */ 江: [3, 4, 5], 深: [3, 4, 5, 6, 7, 8, 9, 10], 洋: [3, 4, 5, 6, 7, 8], 海: [3, 4, 5, 6, 7, 8, 9], 地: [3, 4, 5], 污: [3, 4, 5], 环: [4, 5, 6, 7], 塑: [10, 11, 12], 扔: [3, 4], 桶: [4, 5, 6, 7, 8, 9, 10], 远: [0, 1, 2, 3], 增: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
-  /* Stage 88 */ 烟: [4, 5, 6, 7, 8, 9], 吸: [3, 4, 5], 险: [2, 3, 4, 5, 6, 7, 8], 禁: [8, 9, 10, 11, 12], 察: [9, 10, 11, 12, 13], 许: [2, 3, 4, 5], 敢: [7, 8, 9, 10], 勇: [7, 8], 敲: [10, 11, 12, 13], 则: [4, 5], 保: [2, 3, 4, 5, 6, 7, 8], };
+  /* Stage 88 */ 烟: [4, 5, 6, 7, 8, 9], 吸: [3, 4, 5], 险: [2, 3, 4, 5, 6, 7, 8], 禁: [8, 9, 10, 11, 12], 察: [9, 10, 11, 12, 13], 许: [2, 3, 4, 5], 敢: [7, 8, 9, 10], 勇: [7, 8], 敲: [10, 11, 12, 13], 则: [4, 5], 保: [2, 3, 4, 5, 6, 7, 8],
+  /* Stage 89 */ 况: [2, 3, 4, 5, 6], 际: [2, 3, 4, 5, 6], 估: [2, 3, 4, 5, 6], 普: [8, 9, 10, 11], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

@@ -655,7 +655,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Bảng điểm danh ghi số 0. Bác bảo vệ cho gọi người đi khảo sát.', 'The official count says 0. The warden calls for a survey.'),
   }))),
   rv_s88c_end: square({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(RED_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s89a_intro', watch: () => ROOM, card: () => wonCard(RED_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s88a_intro') }],
     enter: () => { show('rzpairright', -2.4, -2.8, 1); warden(.4, -2.6, { r: .1, mood: 'cheer' }); show('rzlampsoff', 2.8, -3, .9); place(5, .7); tomorrow(...RED_C); sfx.win(); later(.6, () => say(lineOf('rv_s88_wait'))); },
     say: V('灯先不开，等新的通知: đèn còn tắt, chờ thông báo mới. Sao số người lại là không? Chơi lại chặng này, hay nghỉ ở đây?', '灯先不开，等新的通知: the lanterns stay off until the new notice. And why is the count zero? Play this stage again, or rest here?'),

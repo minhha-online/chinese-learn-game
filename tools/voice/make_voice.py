@@ -102,7 +102,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0954": "ㄓ中4", "hsk4_0812": "ㄒㄝ3", "hsk4_0715": "ㄊㄢ2", "hsk4_0920": "ㄓㄠ2", "hsk4_0807": "ㄒ要2ㄏ我3ㄗㄭ5", "hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        alone = {"hsk4_0366": "ㄐㄧ1ㄅㄣ3ㄕㄤ4", "hsk4_0954": "ㄓ中4", "hsk4_0812": "ㄒㄝ3", "hsk4_0715": "ㄊㄢ2", "hsk4_0920": "ㄓㄠ2", "hsk4_0807": "ㄒ要2ㄏ我3ㄗㄭ5", "hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
         if key in alone:
             return alone[key]
         if key == "hsk3_0471":  # 只 as zhǐ, only
@@ -166,6 +166,9 @@ class Speaker:
         return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄉㄨ3ㄗㄭ5", "ㄉㄨ4ㄗㄭ5")
         if "种了" in text:  # planted, zhòng, not zhǒng, a kind
             return self.read(text).replace("ㄓ中3/ㄌㄜ5", "ㄓ中4/ㄌㄜ5").replace("ㄌㄧ2ㄓ中4", "ㄌㄧ3ㄓ中4")
+        # 数 is the verb shǔ, to count, in these two; the tool reads the noun shù.
+        if "我们数的是" in text or "只数一次" in text:
+            return self.read(text).replace("我3ㄇㄣ5/ㄕㄨ4", "我3ㄇㄣ5/ㄕㄨ3").replace("ㄓ十3/ㄕㄨ4", "ㄓ十3/ㄕㄨ3").replace("ㄏㄞ2ㄕ十4", "ㄏㄞ2ㄕ十5")
         if "一行" in text or "上个月" in text or "行有" in text or "行写" in text or "哪一行" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
             return self.read(text).replace("ㄒ应2", "ㄏㄤ2").replace("ㄕㄤ4ㄍㄜ4", "ㄕㄤ4ㄍㄜ5")
         if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过
