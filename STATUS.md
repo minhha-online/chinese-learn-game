@@ -9,11 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 84, The nurse's weather board | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 83 (`rv_s83c_end -> rv_s84a_intro`, [plan](design/stage-84-plan.md)): the build, the unit tests, the browser tests of Stages 83 to 88 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s84c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 85, A relay with no runners | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 84 (`rv_s84c_end -> rv_s85a_intro`, [plan](design/stage-85-plan.md)): the build, the unit tests, the browser tests of Stages 83 to 88 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s85c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 86, A forest on the wire | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 85 (`rv_s85c_end -> rv_s86a_intro`, [plan](design/stage-86-plan.md)): the build, the unit tests, the browser tests of Stages 83 to 88 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s86c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 87, A river of labels | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 86 (`rv_s86c_end -> rv_s87a_intro`, [plan](design/stage-87-plan.md)): the build, the unit tests, the browser tests of Stages 83 to 88 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s87c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 88, The red announcement | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 87 (`rv_s87c_end -> rv_s88a_intro`, [plan](design/stage-88-plan.md)): the build, the unit tests, the browser tests of Stages 83 to 88 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s88c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 89, The survey of nobody | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-0kr8dw` ([plan](design/stage-89-plan.md)), which starts from the Stage 84 branch: three chapters, 20 new words, voices. The build, the 197 unit tests and its 163 browser tests pass there. The story test was not run, as this stage is not linked yet. Waiting its turn: connects after Stage 88, whose `rv_s88c_end` must lead on to `rv_s89a_intro`; add its three chapters to the story test then. Stage 90 follows from `rv_s89c_end`. New: `src/world/survey.ts` and the figure `warden` (the village head; reuse it). It was built without the Stage 83 and 85-88 branches, so merge with care. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 90, A rule in the margin | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-nq3ggx` ([plan](design/stage-90-plan.md)), which starts from the Stage 87 branch: three chapters, 20 new words, voices. The build, the 200 unit tests, its 177 browser tests and the story test pass there (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 89, whose `rv_s89c_end` must lead on to `rv_s90a_intro`; add its three chapters to the story test then. Stage 91 follows from `rv_s90c_end`. New: `src/world/margin.ts` and the figure `lawyer` (the village lawyer; reuse it). It was built without the Stage 84-86, 88 and 89 branches, so merge with care. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 91, Three tables and one task | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-ziuzmb` ([plan](design/stage-91-plan.md)), which starts from the Stage 87 branch: three chapters, 20 new words, voices. The build, the 200 unit tests and the 73 story tests pass there; the story test does not include this stage, as it is not linked. Of its 174 browser tests, 60 failed in the full run (two writing steps, `rv_s91b_ink2` and `rv_s91c_ink2`, had five boards where only four exist, and some tests expected the wrong thing); all 60 passed after the fix, and the rest were not rerun. Waiting its turn: connects after Stage 90, whose `rv_s90c_end` must lead on to `rv_s91a_intro`, and `rv_s91c_end` leads on to `rv_s92a_intro`; add its three chapters to the story test then. New: the place `council` (`src/world/council.ts`). No new figure. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone |
@@ -118,11 +113,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 81, Applause in an empty hall | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 82, The extra actor | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 83, The station that hears itself | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| 84, The nurse's weather board | doing | - | See "Going on now" |
-| 85, A relay with no runners | doing | - | See "Going on now" |
-| 86, A forest on the wire | doing | - | See "Going on now" |
-| 87, A river of labels | doing | - | See "Going on now" |
-| 88, The red announcement | doing | - | See "Going on now" |
+| 84, The nurse's weather board | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 85, A relay with no runners | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 86, A forest on the wire | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 87, A river of labels | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 88, The red announcement | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 89, The survey of nobody | doing | - | See "Going on now" |
 | 90, A rule in the margin | doing | - | See "Going on now" |
 | 91, Three tables and one task | doing | - | See "Going on now" |
@@ -311,7 +306,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2027-01-01, Claude (E01A thread): the ten learning upgrades are live for every player; **Test game** passed (`de42fc21`). Not checked on a real phone.
-- 2027-01-01, Claude, scheduled: Stages 84 to 88 are connected after Stage 83; their tests pass, waiting for **Test game**.
+- 2027-01-01, Claude, scheduled: Stages 84 to 88 are on `main` after Stage 83; every test passed there.
 - 2027-01-01, Claude (E01A thread): the ten learning upgrades are switched **on for everyone** (the person: "open all"); 633 browser tests passed here, waiting for **Test game**.
 - 2027-01-01, Claude (E01A thread): the learning efficiency upgrades I01 to I04 are on `main` with **Test game** passed and on the website, **all switched off**. Waiting for the person to try them.
 - 2027-01-01, Claude, scheduled: Stages 79 to 83 are on `main` after Stage 78; every test passed there.
