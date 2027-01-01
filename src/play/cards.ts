@@ -1796,6 +1796,29 @@ export const PICTURES: Record<string, Picture> = {
   少见: W('<path d="M44 12A32 32 0 1 0 45 12M68 68L92 92M44 28L50 40L62 42L53 50L56 62L44 56L32 62L35 50L26 42L38 40Z"/>', '少 ít + 见 thấy: HIẾM THẤY.', '少 few + 见 to see: seldom seen, RARE.'),
   多数: W('<path d="M14 86V48M14 48V30M34 86V48M34 48V24M54 86V48M54 48V30M80 86V62M6 48H22M26 48H42M46 48H62M72 62H88M6 92H62M72 92H88"/>', '多 nhiều + 数 số: phần nhiều, ĐA SỐ.', '多 many + 数 a number: the greater number, MOST.'),
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 87, A river of labels (HSK 4).
+  江: W('<path d="M8 60Q24 50 40 60T72 60T96 56M8 76Q24 66 40 76T72 76T96 72M20 40L34 16L48 40M56 40L68 24L82 40"/>', '氵 nước + 工: SÔNG LỚN.', '氵 water + 工: a great RIVER.'),
+  流: W('<path d="M30 12Q14 40 30 48Q46 40 30 12M62 30Q50 52 62 60Q76 52 62 30M10 76Q28 66 46 76T86 76M72 66L90 76L72 86"/>', 'Nước trôi đi: CHẢY.', 'Water on the move: to FLOW.'),
+  深: W('<path d="M8 20Q24 10 40 20T72 20T94 18M50 30V84M36 70L50 84L64 70M10 92H90"/>', 'Mũi tên tới đáy: SÂU.', 'An arrow to the bottom: DEEP.'),
+  海洋: W('<path d="M8 34Q22 22 36 34T64 34T92 34M8 54Q22 42 36 54T64 54T92 54M30 74Q48 60 66 74Q48 88 30 74M66 74L80 64V84Z"/>', '海 biển + 洋 khơi: ĐẠI DƯƠNG.', '海 sea + 洋 open sea: the OCEAN.'),
+  地球: W('<path d="M50 10A40 40 0 1 0 51 10M24 26Q42 34 36 48Q20 52 14 44M62 56Q78 50 84 62Q76 80 64 76Z"/>', '地 đất + 球 quả cầu: TRÁI ĐẤT.', '地 ground + 球 ball: the EARTH.'),
+  全球: W('<path d="M50 24A28 28 0 1 0 51 24M22 52H78M50 24Q34 52 50 80Q66 52 50 24M6 52Q6 8 50 8Q94 8 94 52M86 46L94 56L99 44"/>', '全 toàn bộ + 球 cầu: TOÀN CẦU.', '全 all + 球 globe: the WHOLE WORLD.'),
+  空气: W('<path d="M8 30Q24 16 40 30T72 30Q88 34 84 22M8 52Q24 38 40 52T72 52T94 50M8 74Q24 60 40 74T72 74"/>', '空 trống + 气 hơi: KHÔNG KHÍ.', '空 empty + 气 breath: AIR.'),
+  污染: W('<path d="M20 88V44H36V88M48 88V56H64V88M10 88H90M28 36Q18 24 30 18Q42 8 50 20Q66 14 66 28Q60 36 50 32M74 60L88 74M88 60L74 74"/>', '污 bẩn + 染 nhuốm: Ô NHIỄM.', '污 dirty + 染 to stain: POLLUTION.'),
+  环保: W('<path d="M50 14A36 36 0 1 0 86 50M74 40L86 52L96 38M50 70Q28 56 34 40Q46 30 50 44Q54 30 66 40Q72 56 50 70"/>', '环 vòng quanh + 保 giữ: BẢO VỆ MÔI TRƯỜNG.', '环 around us + 保 to keep: GREEN.'),
+  塑料: W('<path d="M38 8H62V20H38ZM38 20Q28 30 28 42V88Q28 94 34 94H66Q72 94 72 88V42Q72 30 62 20M28 52H72M28 70H72"/>', '塑 nặn + 料 vật liệu: NHỰA.', '塑 to mould + 料 material: PLASTIC.'),
+  扔: W('<path d="M12 84L30 56L48 60M30 30A10 10 0 1 0 31 30M46 34Q64 4 82 34M78 20L82 36L68 34M64 56H92L86 90H70Z"/>', '扌 tay + 乃: VỨT.', '扌 hand + 乃: to THROW AWAY.'),
+  桶: W('<path d="M24 24H76L70 90H30ZM24 24Q50 8 76 24Q50 40 24 24M27 48H73M29 70H71"/>', '木 gỗ + 甬: cái THÙNG.', '木 wood + 甬: a BUCKET.'),
+  节约: W('<path d="M20 22H62V36H48V50H34V36H20ZM48 29H78Q88 29 88 40M40 62Q30 76 40 84Q50 76 40 62M66 60H92M66 72H86"/>', '节 bớt + 约 gói gọn: TIẾT KIỆM.', '节 to limit + 约 to hold back: to SAVE.'),
+  浪费: W('<path d="M20 18H62V32H48V46H34V32H20ZM40 56Q34 68 40 72Q46 68 40 56M54 66Q48 78 54 82Q60 78 54 66M26 72Q20 84 26 88Q32 84 26 72M72 30Q92 46 74 62"/>', '浪 sóng tràn + 费 tốn: LÃNG PHÍ.', '浪 overflow + 费 to spend: to WASTE.'),
+  减少: W('<path d="M16 22H84M16 42H62M16 62H40M70 48V88M58 76L70 88L82 76"/>', '减 trừ bớt + 少 ít: GIẢM BỚT.', '减 to take off + 少 few: to REDUCE.'),
+  降低: W('<path d="M10 20L40 40L58 34L90 72M74 74L90 72L88 56M10 90H90"/>', '降 đi xuống + 低 thấp: HẠ XUỐNG.', '降 to come down + 低 low: to LOWER.'),
+  科学: W('<path d="M38 10H62M42 10V40L20 84Q18 92 26 92H74Q82 92 80 84L58 40V10M31 66H69M44 76A3 3 0 1 0 45 76M56 58A3 3 0 1 0 57 58"/>', '科 ngành + 学 học: KHOA HỌC.', '科 a branch + 学 study: SCIENCE.'),
+  远离: W('<path d="M22 30A9 9 0 1 0 23 30M22 40V66M12 90L22 66L34 90M10 52H34M46 56H92M80 44L92 56L80 68"/>', '远 xa + 离 rời: TRÁNH XA.', '远 far + 离 to leave: to KEEP AWAY.'),
+  增加: W('<path d="M10 88V66H26V88M36 88V50H52V88M62 88V34H78V88M4 88H96M76 8V26M67 17H85"/>', '增 đắp thêm + 加 cộng: TĂNG THÊM.', '增 to heap up + 加 to add: to INCREASE.'),
+  增长: W('<path d="M50 92V40M50 62Q28 62 22 44Q44 40 50 62M50 48Q72 48 80 28Q56 24 50 48M24 92H76M50 40V12M40 22L50 12L60 22"/>', '增 tăng + 长 lớn lên: TĂNG TRƯỞNG.', '增 more + 长 to grow: GROWTH.'),
+  // Stage 83, The station that hears itself (HSK 4).
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1877,7 +1900,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 83 */ 线: [3, 4, 5, 6, 7], 频: [7, 8, 9, 10, 11, 12], 断: [7, 8, 9, 10],
   /* Stage 84 */ 鼻: [6, 7, 8, 9, 10, 11, 12, 13], 胳: [4, 5, 6, 7, 8, 9], 肤: [4, 5, 6, 7], 肚: [4, 5, 6], 护: [3, 4, 5, 6], 针: [5, 6], 咳: [3, 4, 5, 6, 7, 8], 嗽: [10, 11, 12, 13], 痛: [5, 6, 7, 8, 9, 10, 11], 伤: [2, 3, 4, 5],
   /* Stage 85 */ 健: [2, 3, 4, 5, 6, 7, 8, 9], 汗: [3, 4, 5], 强: [3, 4, 5, 6, 7, 8, 9, 10, 11], 松: [4, 5, 6, 7], 养: [5, 6, 7, 8], 坏: [3, 4, 5, 6], 懒: [0, 1, 2], 偶: [2, 3, 4, 5, 6, 7, 8, 9, 10], 往: [3, 4, 5, 6, 7],
-  /* Stage 86 */ 森: [4, 5, 6, 7, 8, 9, 10, 11], 棵: [4, 5, 6, 7, 8, 9, 10, 11], 植: [4, 5, 6, 7, 8, 9, 10, 11], 命: [3, 4, 5, 6, 7], 落: [6, 7, 8, 9, 10, 11], };
+  /* Stage 86 */ 森: [4, 5, 6, 7, 8, 9, 10, 11], 棵: [4, 5, 6, 7, 8, 9, 10, 11], 植: [4, 5, 6, 7, 8, 9, 10, 11], 命: [3, 4, 5, 6, 7], 落: [6, 7, 8, 9, 10, 11],
+  /* Stage 87 */ 江: [3, 4, 5], 深: [3, 4, 5, 6, 7, 8, 9, 10], 洋: [3, 4, 5, 6, 7, 8], 海: [3, 4, 5, 6, 7, 8, 9], 地: [3, 4, 5], 污: [3, 4, 5], 环: [4, 5, 6, 7], 塑: [10, 11, 12], 扔: [3, 4], 桶: [4, 5, 6, 7, 8, 9, 10], 远: [0, 1, 2, 3], 增: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

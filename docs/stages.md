@@ -96,6 +96,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 84 | [The nurse's weather board](../design/stage-84-plan.md) | [land4stage84](../src/stages/land4stage84.ts) | [weatherboard](../src/world/weatherboard.ts) | [weatherboard](../data/stages/weatherboard_lines.json) | [land4stage84](../tests/integration/land4stage84.spec.ts) | rv_s84a, rv_s84b, rv_s84c |
 | 85 | [A relay with no runners](../design/stage-85-plan.md) | [land4stage85](../src/stages/land4stage85.ts) | [relay](../src/world/relay.ts) | [relay](../data/stages/relay_lines.json) | [land4stage85](../tests/integration/land4stage85.spec.ts) | rv_s85a, rv_s85b, rv_s85c |
 | 86 | [A forest on the wire](../design/stage-86-plan.md) | [land4stage86](../src/stages/land4stage86.ts) | [grove](../src/world/grove.ts) | [grove](../data/stages/grove_lines.json) | [land4stage86](../tests/integration/land4stage86.spec.ts) | rv_s86a, rv_s86b, rv_s86c |
+| 87 | [A river of labels](../design/stage-87-plan.md) | [land4stage87](../src/stages/land4stage87.ts) | [labels](../src/world/labels.ts) | [labels](../data/stages/labels_lines.json) | [land4stage87](../tests/integration/land4stage87.spec.ts) | rv_s87a, rv_s87b, rv_s87c |
 <!-- /stages -->
 
 ## What to open next

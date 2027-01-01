@@ -251,4 +251,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['大自然', '自然'], ['森林', '树林'], ['植物', '树'], ['鲜花', '花'], ['身', '身体'], ['亮', '光'], ['多数', '多']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['种:hsk4_0954', '种'], ['活', '死'], ['少见', '多数'], ['叶子', '棵'], ['生命', '保护'], ['落', '吸引']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the river (Stage 87)', () => {
+    for (const [a, b] of [['海洋', '海'], ['江', '河'], ['地球', '世界'], ['减少', '降低'], ['增长', '增加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['增加', '减少'], ['增长', '降低'], ['节约', '浪费'], ['江', '海洋'], ['污染', '环保'], ['扔', '桶']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

@@ -676,7 +676,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Theo hướng con cá, vệt sáng chảy dọc một con kênh hẹp. Đúng cái ngày cành cây che đường dây, kênh này cũng đổi dòng.', 'Where the fish points, the light runs down a narrow channel. On the very day the branch grew over the line, this water changed its course too.'),
   }))),
   rv_s86c_end: early({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(GROVE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s87a_intro', watch: () => ROOM, card: () => wonCard(GROVE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s86a_intro') }],
     enter: () => { show('lntags', -2.7, -3.4, 1); ranger(.1, -2.7, { r: .1, mood: 'cheer' }); xiao(1.8, -2.6, { r: -.3 }); place(4.9, .6); tomorrow(...GROVE_C); sfx.win(); },
     say: V('Con kênh đổ ra một dòng sông đầy thẻ tên trôi lềnh bềnh. Tên của ai vậy? Chơi lại chặng này, hay nghỉ ở đây?', 'The channel leads to a river full of floating name tags. Whose names are they? Play this stage again, or rest here?'),
