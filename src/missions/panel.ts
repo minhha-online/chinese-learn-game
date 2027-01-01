@@ -8,11 +8,13 @@ import { account } from '../account/active';
 import { el, own } from '../book/ui';
 import { toggleLang } from '../play/panel';
 import { SKILLS, T, V, save, store, today } from '../play/play';
-import { CATALOGUE, CHECK, missionOf, type Mission, type Player } from './catalogue';
+import { CATALOGUE, CHECK, isActivity, missionOf, type ActivityId, type Mission, type MissionId, type Player } from './catalogue';
+import { runActivity, type End } from '../upgrades/integration/x02/activity';
+import { missedOfPair } from '../upgrades/integration/x02/rules';
 import { keepRoute, keptRoute, mark } from './kept';
 import { next, offerCheck, recommend, type Input, type Item, type Reason, type WordState } from '../learning/recommend';
 import { isDue, scheduleOf } from '../game/review';
-import { DEFAULT_MINUTES, GOALS, chosenIn, doneOn, minutesOf, writeChosen, type Chosen } from './prefs';
+import { DEFAULT_MINUTES, GOALS, chosenIn, doneOn, markDone, minutesOf, writeChosen, type Chosen } from './prefs';
 import { check, checkedSoFar, launch, learned } from './village';
 import { dayLines, noteFor } from '../upgrades/integration/x04/story';
 import type { Goal } from '../storage/types';
@@ -32,6 +34,7 @@ export function player(): Player {
     // Only the village's own last step opens this window, and it comes after the well.
     story: { tutorial: true, picnic: save.at.boss_done === '1' ? save.at.picnic_done === '1' ? 'done' : 'open' : 'closed' },
     can: { audio: !muted, writing: true },
+    mixedUp: missedOfPair(save, today()) !== null,
   };
 }
 
@@ -83,9 +86,35 @@ function why(r: Reason, goal: Goal | null): Both {
   return V('Đổi món một chút.', 'A change from the last one.');
 }
 
+/** What takes the running activity away, when the window is closed in the middle of it. */
+let stop: (() => void) | null = null;
+function halt(): void { stop?.(); stop = null; dialog.classList.remove('activity'); }
+dialog.addEventListener('close', halt);
+
+/** One of the two activities that play in this window. Done or put off, the window comes back with what is next. */
+function activity(id: ActivityId, word?: string): void {
+  const host = el('div', '');
+  // Typing an answer is not walking the village.
+  host.onkeydown = e => e.stopPropagation();
+  const over: End = how => {
+    stop = null;
+    if (how === 'done') markDone(save, today(), id);
+    mark(id, how);
+    store(); draw(); focusCard();
+  };
+  dialog.replaceChildren(host);
+  dialog.classList.add('activity');
+  if (!dialog.open) dialog.showModal();
+  mark(id, 'started');
+  stop = runActivity(id, host, word, over);
+  // It cannot be played now: nothing was recorded, and it is put off.
+  if (!stop) { mark(id, 'skipped'); draw(); focusCard(); }
+}
+const begin = (id: MissionId, item?: Item): void => { if (isActivity(id)) activity(id, item?.word); else leave(() => launch(id, story, item)); };
+
 const startButton = (id: string, label: Both, item?: Item, hot = false): HTMLButtonElement => {
   const m = missionOf(id)!;
-  const b = button(label, () => leave(() => launch(m.id, story, item)), { hot });
+  const b = button(label, () => begin(m.id, item), { hot });
   b.dataset.mission = m.id;
   return b;
 };
@@ -139,13 +168,14 @@ function focusCard(): void {
 const row = (m: Mission): HTMLElement => {
   const li = el('li'), name = text('span', m.title);
   name.append(text('small', V(`khoảng ${m.minutes} phút`, `about ${m.minutes} minutes`)));
-  const start = button(V('Bắt đầu', 'Start'), () => leave(() => launch(m.id, story)));
+  const start = button(V('Bắt đầu', 'Start'), () => begin(m.id));
   start.dataset.pick = m.id;
   li.append(name, start);
   return li;
 };
 
 function draw(): void {
+  halt();
   const c = chosen(), p = player(), offered = CATALOGUE.filter(m => m.eligible(p)), checked = checkedSoFar();
   const head = el('header');
   head.append(text('h2', V('Luyện hôm nay', 'Today’s practice')), button(save.lang === 'vi' ? 'VI | en' : 'vi | EN', () => { toggleLang(); draw(); }), button(V('Đóng', 'Close'), () => dialog.close(), { id: 'pathClose' }));

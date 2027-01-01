@@ -38,9 +38,9 @@ describe('the catalogue', () => {
   });
 
   it('offers only what the player’s words, story and device allow, and never the picnic early', () => {
-    expect(offered(player())).toEqual(['village.water.listen', 'village.water.write', 'village.signs.read']);
+    expect(offered(player())).toEqual(['village.water.listen', 'village.water.write', 'village.signs.read', 'village.listen.recall']);
     expect(offered(player({ met: new Set() }))).toEqual([]);
-    expect(offered(player({ met: new Set(['水']) }))).toEqual(['village.water.listen', 'village.water.write']);
+    expect(offered(player({ met: new Set(['水']) }))).toEqual(['village.water.listen', 'village.water.write', 'village.listen.recall']);
     expect(offered(player({ can: { audio: false, writing: true } }))).not.toContain('village.water.listen');
     expect(offered(player({ can: { audio: true, writing: false } }))).not.toContain('village.water.write');
     expect(offered(player({ story: { tutorial: false, picnic: 'closed' } }))).toEqual([]);

@@ -1,6 +1,6 @@
 # X02 proposal: two optional activities
 
-Claude, 2027-01-01. **Waiting for approval. Nothing here is in the game.** [Brief](../../release.md#x02).
+Claude, 2027-01-01. **Approved by the person on 2027-01-01 and built: see the [handoff](README.md).** [Brief](../../release.md#x02).
 
 Both are optional, can be skipped, give no story progress and never block the way on.
 

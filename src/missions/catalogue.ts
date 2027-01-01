@@ -5,19 +5,26 @@ import type { Skill } from '../game/kinds';
 import type { Both } from '../game/types';
 import type { Goal } from '../storage/types';
 
-export const CATALOGUE_VERSION = '1';
+export const CATALOGUE_VERSION = '2';
 
-export type MissionId = 'village.water.listen' | 'village.water.write' | 'village.signs.read' | 'picnic.adaptive';
+/** The two activities that play in the window itself, not in the village (src/upgrades/integration/x02/). */
+export type ActivityId = 'village.market.buysell' | 'village.listen.recall';
+export type MissionId = 'village.water.listen' | 'village.water.write' | 'village.signs.read' | 'picnic.adaptive' | ActivityId;
+export const isActivity = (id: string): id is ActivityId => id === 'village.market.buysell' || id === 'village.listen.recall';
 /** story: the next step of the story itself. practice: an optional replay. challenge: a harder optional one. */
 export type Tag = 'story' | 'practice' | 'challenge';
 /** An id that was retired, and the one that stands in for it. */
 export const ALIASES: Record<string, MissionId> = {};
+/** false: the two activities of X02 are not offered. */
+export const ACTIVITIES = true;
 
 export interface Player {
   /** Words the player has met, in characters. */
   met: ReadonlySet<string>;
   story: { tutorial: boolean; picnic: 'closed' | 'open' | 'done' };
   can: { audio: boolean; writing: boolean };
+  /** 买 and 卖 are being taken for each other (the mistake finder). */
+  mixedUp?: boolean;
 }
 
 export interface Mission {
@@ -63,6 +70,19 @@ export const CATALOGUE: readonly Mission[] = [
     id: 'village.signs.read', title: { vi: 'Đọc biển hiệu trong làng', en: 'Read the village signs' }, tag: 'practice', topics: ['travel', 'exam'],
     words: ['水', '茶', '包子'], skills: ['read'], minutes: 2, variants: ['base'], voices: ['水', '茶', '包子'], strokes: [], after: [], back: 'village', fallback: null,
     eligible: p => village(p, '水', '茶', '包子'),
+  },
+  {
+    // Buy apples, then sell them. Only for a player who mixes the two words up.
+    id: 'village.market.buysell', title: { vi: 'Mua hay bán?', en: 'Buy or sell?' }, tag: 'practice', topics: ['everyday', 'travel'],
+    words: ['买', '卖'], skills: ['read'], minutes: 2, variants: ['base'], voices: [], strokes: [], after: [], back: 'village', fallback: 'village.signs.read',
+    eligible: p => ACTIVITIES && p.story.tutorial && !!p.mixedUp,
+  },
+  {
+    // Hear a sentence and type what it means: recall, where the water errand of the village is a choice. So it is suggested
+    // after that one; the list shows it at any time.
+    id: 'village.listen.recall', title: { vi: 'Nghe rồi nói nghĩa', en: 'Listen and say what it means' }, tag: 'practice', topics: ['everyday', 'exam'],
+    words: ['水', '咖啡'], skills: ['listen'], minutes: 2, variants: ['base'], voices: [], strokes: [], after: ['village.water.listen'], back: 'village', fallback: 'village.signs.read',
+    eligible: p => ACTIVITIES && village(p, '水') && p.can.audio,
   },
   {
     // The story's own next step: src/game/skill.ts fits its speech, reading help and writing. Never offered before the story gets there.

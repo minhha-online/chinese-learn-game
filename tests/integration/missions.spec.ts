@@ -23,7 +23,7 @@ const finish = async (p: Player): Promise<void> => { for (let i = 0; i < 12 && (
 test('the window keeps the goal and minutes, and leaves the story as it was', async ({ page }) => {
   const p = await village(page), before = await p.save();
   await open(p);
-  expect(await offered(page)).toEqual(['village.water.listen', 'village.water.write', 'village.signs.read']);
+  expect(await offered(page)).toEqual(['village.water.listen', 'village.water.write', 'village.signs.read', 'village.listen.recall']);
   await expect(panel(page).getByRole('button', { name: '10 phút' })).toHaveAttribute('aria-pressed', 'true');
   await panel(page).getByRole('button', { name: 'Du lịch' }).click();
   await panel(page).getByRole('spinbutton').fill('25'); await panel(page).getByRole('spinbutton').press('Enter');
