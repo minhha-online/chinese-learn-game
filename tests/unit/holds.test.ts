@@ -259,4 +259,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['法', '法律'], ['管', '管理'], ['费', '费用'], ['看法', '意见'], ['对于', '对']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['支持', '反对'], ['接受', '拒绝'], ['免费', '收费'], ['律师', '法律'], ['尊重', '支持']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the meeting (Stage 91)', () => {
+    for (const [a, b] of [['小组', '组'], ['目标', '目的'], ['商量', '讨论'], ['提到', '提'], ['意见', '想法'], ['共同', '一起']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['任务', '目标'], ['计划', '目的'], ['提到', '建议'], ['建议', '决定'], ['考虑', '主意'], ['积极', '共同']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

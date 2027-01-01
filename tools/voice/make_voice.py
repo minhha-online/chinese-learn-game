@@ -169,6 +169,9 @@ class Speaker:
         # 数 is the verb shǔ, to count, in these two; the tool reads the noun shù.
         if "我们数的是" in text or "只数一次" in text:
             return self.read(text).replace("我3ㄇㄣ5/ㄕㄨ4", "我3ㄇㄣ5/ㄕㄨ3").replace("ㄓ十3/ㄕㄨ4", "ㄓ十3/ㄕㄨ3").replace("ㄏㄞ2ㄕ十4", "ㄏㄞ2ㄕ十5")
+        # 计划 and 目的 keep their full second syllable, and 任务 has a light one, as the word list writes them (Stage 91). One line can hold two of them.
+        if any(w in text for w in ("计划", "目的", "任务")):
+            return self.read(text).replace("ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4").replace("ㄇㄨ4ㄉㄧ5", "ㄇㄨ4ㄉㄧ4").replace("ㄖㄣ4ㄨ4", "ㄖㄣ4ㄨ5")
         if "一行" in text or "上个月" in text or "行有" in text or "行写" in text or "哪一行" in text:  # a line of print, háng, not xíng, to walk; and 个 behind 上 is light
             return self.read(text).replace("ㄒ应2", "ㄏㄤ2").replace("ㄕㄤ4ㄍㄜ4", "ㄕㄤ4ㄍㄜ5")
         if "错过" in text:  # to miss, cuòguò: 过 is part of the word, not the light one of 去过

@@ -1888,6 +1888,30 @@ export const PICTURES: Record<string, Picture> = {
   // Stage 87, A river of labels (HSK 4).
   // Stage 83, The station that hears itself (HSK 4).
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 91, Three tables and one task (HSK 4).
+  小组: W('<path d="M50 52A24 9 0 1 0 51 52M50 70V88M36 88H64M24 34A8 8 0 1 0 25 34M50 26A8 8 0 1 0 51 26M76 34A8 8 0 1 0 77 34"/>', '小 nhỏ + 组 tổ: một NHÓM nhỏ.', '小 small + 组 a set: a small GROUP.'),
+  组: W('<path d="M8 12H92V88H8ZM50 12V88M8 50H92M29 26A6 6 0 1 0 30 26M71 26A6 6 0 1 0 72 26M29 64A6 6 0 1 0 30 64M71 64A6 6 0 1 0 72 64"/>', '纟 sợi tơ + 且: buộc lại thành TỔ.', '纟 silk + 且: tied together, a GROUP.'),
+  任务: W('<path d="M22 12H78V90H22ZM38 12V6H62V12M32 34L38 40L48 28M56 34H70M32 56L38 62L48 50M56 56H70M32 78H48M56 78H70"/>', '任 gánh lấy + 务 việc: NHIỆM VỤ.', '任 to take on + 务 a matter: a TASK.'),
+  安排: W('<path d="M12 18H88V88H12ZM12 36H88M30 10V24M70 10V24M24 50H42V62H24ZM52 50H76M24 74H42M52 70H76V82H52Z"/>', '安 đặt yên + 排 xếp hàng: SẮP XẾP.', '安 to settle + 排 to line up: to ARRANGE.'),
+  计划: W('<path d="M10 16H90V84H10ZM20 70Q30 40 46 52T74 34M20 70A3 3 0 1 0 21 70M68 26L80 38M80 26L68 38"/>', '计 tính + 划 vạch ra: KẾ HOẠCH.', '计 to reckon + 划 to mark out: a PLAN.'),
+  目标: W('<path d="M50 14A36 36 0 1 0 51 14M50 30A20 20 0 1 0 51 30M50 44A6 6 0 1 0 51 44M50 50L88 12M78 10L88 12L90 22"/>', '目 mắt + 标 dấu: MỤC TIÊU để nhắm.', '目 the eye + 标 a mark: a GOAL to aim at.'),
+  目的: W('<path d="M8 84Q30 60 46 66T78 44M78 44V12M78 12H94V26H78M24 24Q24 12 34 12Q44 12 44 22Q44 30 34 34V42M34 50V52"/>', '目 mắt + 的: điều mắt hướng tới, MỤC ĐÍCH.', '目 the eye + 的: what it is all for, the PURPOSE.'),
+  提出: W('<path d="M30 90V58L22 44M30 58L40 30M40 30V12H78V52H40M50 24H68M50 38H68M58 88V66M48 76L58 66L68 76"/>', '提 đưa lên + 出 ra: NÊU RA.', '提 to raise + 出 out: to PUT FORWARD.'),
+  建议: W('<path d="M10 14H90V62H50L32 82V62H10ZM50 22A11 11 0 0 1 57 42V48H43V42A11 11 0 0 1 50 22M45 55H55"/>', '建 dựng + 议 bàn: lời ĐỀ NGHỊ.', '建 to set up + 议 to discuss: a SUGGESTION.'),
+  商量: W('<path d="M22 44A9 9 0 1 0 23 44M78 44A9 9 0 1 0 79 44M8 88Q8 66 22 66Q36 66 36 88M64 88Q64 66 78 66Q92 66 92 88M34 14H66V32H54L50 40L46 32H34Z"/>', '商 bàn + 量 cân đo: BÀN BẠC.', '商 to consult + 量 to measure: to TALK IT OVER.'),
+  讨论: W('<path d="M8 12H46V34H26L18 44V34H8ZM54 26H92V48H82V58L74 48H54ZM14 78A36 9 0 1 0 50 69A36 9 0 0 0 14 78"/>', '讨 tìm tòi + 论 bàn luận: THẢO LUẬN.', '讨 to seek + 论 to argue: to DISCUSS.'),
+  谈: W('<path d="M8 20H60V54H34L20 68V54H8ZM68 38H92V72H84V84L72 72H46V62M20 32H48M20 42H40"/>', '讠 lời nói + 炎: NÓI CHUYỆN.', '讠 words + 炎: to TALK.'),
+  提到: W('<path d="M24 34A12 12 0 1 0 25 34M6 88Q6 62 24 62Q42 62 42 88M48 14H92V52H64L52 62V52H48ZM60 22H80V44H60ZM66 22V44"/>', '提 nhắc + 到 tới: NHẮC ĐẾN.', '提 to raise + 到 reaching: to MENTION.'),
+  提: W('<path d="M50 8V30M38 14L50 30L62 14M36 44V38Q36 30 50 30Q64 30 64 38V44M22 44H78L84 90H16ZM30 58H70"/>', '扌 tay + 是: XÁCH lên, nhắc tới.', '扌 hand + 是: to CARRY by hand, to raise.'),
+  意见: W('<path d="M10 14H90V62H50L32 82V62H10ZM50 24V42M50 50V52M28 38H36M64 38H72"/>', '意 ý + 见 thấy: Ý KIẾN.', '意 a thought + 见 to see: an OPINION.'),
+  想法: W('<path d="M30 52Q14 50 16 36Q18 22 34 24Q42 8 58 14Q74 10 78 26Q92 30 86 46Q80 56 66 52ZM30 66A5 5 0 1 0 31 66M20 80A3 3 0 1 0 21 80M38 38H64"/>', '想 nghĩ + 法 cách: Ý TƯỞNG.', '想 to think + 法 a way: an IDEA.'),
+  考虑: W('<path d="M34 26A14 14 0 1 0 35 26M12 90Q12 60 34 60Q56 60 56 90M44 52L52 62M66 14Q66 6 76 6Q86 6 86 16Q86 24 76 28V36M76 44V46"/>', '考 xét + 虑 lo nghĩ: CÂN NHẮC.', '考 to examine + 虑 to ponder: to CONSIDER.'),
+  主意: W('<path d="M50 14A24 24 0 0 1 64 58V68H36V58A24 24 0 0 1 50 14M38 76H62M42 84H58M12 38H20M80 38H88M20 12L26 18M80 12L74 18"/>', '主 chính + 意 ý: SÁNG KIẾN.', '主 main + 意 thought: an IDEA, a plan.'),
+  积极: W('<path d="M52 16A9 9 0 1 0 53 16M50 36L34 48L18 40M50 36L66 50L84 42M50 36L46 60L64 72L58 90M46 60L30 72L14 70M78 12V26M71 19H85"/>', '积 tích góp + 极 cực: TÍCH CỰC.', '积 to build up + 极 utmost: ACTIVE, keen.'),
+  共同: W('<path d="M8 40L34 56L50 48L66 56L92 40M34 56L50 70L66 56M50 48V26M50 26L38 14M50 26L62 14M20 84H80"/>', '共 chung + 同 cùng: CÙNG NHAU.', '共 shared + 同 the same: JOINT, TOGETHER.'),
+  // Stage 87, A river of labels (HSK 4).
+  // Stage 83, The station that hears itself (HSK 4).
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1973,7 +1997,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 87 */ 江: [3, 4, 5], 深: [3, 4, 5, 6, 7, 8, 9, 10], 洋: [3, 4, 5, 6, 7, 8], 海: [3, 4, 5, 6, 7, 8, 9], 地: [3, 4, 5], 污: [3, 4, 5], 环: [4, 5, 6, 7], 塑: [10, 11, 12], 扔: [3, 4], 桶: [4, 5, 6, 7, 8, 9, 10], 远: [0, 1, 2, 3], 增: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
   /* Stage 88 */ 烟: [4, 5, 6, 7, 8, 9], 吸: [3, 4, 5], 险: [2, 3, 4, 5, 6, 7, 8], 禁: [8, 9, 10, 11, 12], 察: [9, 10, 11, 12, 13], 许: [2, 3, 4, 5], 敢: [7, 8, 9, 10], 勇: [7, 8], 敲: [10, 11, 12, 13], 则: [4, 5], 保: [2, 3, 4, 5, 6, 7, 8],
   /* Stage 89 */ 况: [2, 3, 4, 5, 6], 际: [2, 3, 4, 5, 6], 估: [2, 3, 4, 5, 6], 普: [8, 9, 10, 11],
-  /* Stage 90 */ 律: [3, 4, 5, 6, 7, 8], 师: [2, 3, 4, 5], 共: [4, 5], 规: [4, 5, 6, 7], 管: [6, 7, 8, 9, 10, 11, 12, 13], 拒: [3, 4, 5, 6], 尊: [9, 10, 11], };
+  /* Stage 90 */ 律: [3, 4, 5, 6, 7, 8], 师: [2, 3, 4, 5], 共: [4, 5], 规: [4, 5, 6, 7], 管: [6, 7, 8, 9, 10, 11, 12, 13], 拒: [3, 4, 5, 6], 尊: [9, 10, 11],
+  /* Stage 91 */ 组: [3, 4, 5, 6, 7], 任: [2, 3, 4, 5], 计: [2, 3], 讨: [2, 3, 4], 论: [2, 3, 4, 5], 谈: [2, 3, 4, 5, 6, 7, 8, 9], 虑: [6, 7, 8, 9], 的: [5, 6, 7], 划: [4, 5], 积: [5, 6, 7, 8, 9], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

@@ -660,7 +660,7 @@ const THREE: Record<string, Step> = {
     ],
   }))),
   rv_s90c_end: chambers({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(MARGIN_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s91a_intro', watch: () => ROOM, card: () => wonCard(MARGIN_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s90a_intro') }],
     enter: () => { show('mqmargin', -2.4, -3.4, .95); lawyer(-.1, -2.7, { r: .2, mood: 'cheer' }); courier(1.8, -2.6, { r: -.4, mood: 'cheer' }); place(4.9, .6); tomorrow(...MARGIN_C); sfx.win(); },
     say: V('原来的规定是回复免费: chữ chen giữa hai dòng là 收费, ai đó thêm vào sau. Cả hai ý kiến vẫn được giữ. Nhà không có đài sẽ trả lời bằng cách nào? Chơi lại chặng này, hay nghỉ ở đây?', '原来的规定是回复免费: the original rule made replies free, and somebody squeezed 收费 in later. Both views are kept. How will homes without a radio answer? Play this stage again, or rest here?'),
