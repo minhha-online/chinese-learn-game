@@ -9,11 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 74, The child after the bell | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 73 (`rv_s73c_end -> rv_s74a_intro`, [plan](design/stage-74-plan.md)): the build, the unit tests, the browser tests of Stages 73 to 78 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s74c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 75, Two ways to say home | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 74 (`rv_s74c_end -> rv_s75a_intro`, [plan](design/stage-75-plan.md)): the build, the unit tests, the browser tests of Stages 73 to 78 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s75c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 76, The exam nobody failed | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 75 (`rv_s75c_end -> rv_s76a_intro`, [plan](design/stage-76-plan.md)): the build, the unit tests, the browser tests of Stages 73 to 78 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s76c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 77, An interview with a machine | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 76 (`rv_s76c_end -> rv_s77a_intro`, [plan](design/stage-77-plan.md)): the build, the unit tests, the browser tests of Stages 73 to 78 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s77c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 78, The form with no second line | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 77 (`rv_s77c_end -> rv_s78a_intro`, [plan](design/stage-78-plan.md)): the build, the unit tests, the browser tests of Stages 73 to 78 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s78c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 79, A story with two authors | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-mbfwg8` ([plan](design/stage-79-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 196 unit tests pass there, and so do its 168 browser tests and the story test (241 together). Waiting its turn: connects after Stage 78, whose `rv_s78c_end` must lead on to `rv_s79a_intro`; add its three chapters to the story test then. Stage 80 follows from `rv_s79c_end`. New: `src/world/magazine.ts`. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone |
 | Stage 80, A score across the river | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-fzcy2g-stage-80` ([plan](design/stage-80-plan.md)), which starts from the Stage 79 branch: three chapters, 20 new words, voices. The build and the 197 unit tests pass there, and so do its browser tests and the story test (244 together; the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 79, whose `rv_s79c_end` must lead on to `rv_s80a_intro`; add its three chapters to the story test then. Stage 81 follows from `rv_s80c_end`. New: `src/world/match.ts`; `tools/voice/make_voice.py` keeps the second tone of 赢得. The figures are `runner` and `medalist` (the two captains) and `teacher` (the coach). Small fault left: on a computer, 乒乓球 breaks in two on the word card at the end of the first chapter. Not checked by a person: voices, Vietnamese, Hán Việt, a real phone, length and difficulty. |
 | Stage 81, Applause in an empty hall | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-wpofm4` ([plan](design/stage-81-plan.md)), which starts from the Stage 79 branch: three chapters, 20 new words, voices. The build, the 197 unit tests and its 162 browser tests pass there (the story test was not run, as it is not linked). Waiting its turn: connects after Stage 80, whose `rv_s80c_end` must lead on to `rv_s81a_intro`; add its three chapters to the story test then. Stage 82 follows from `rv_s81c_end`. New: `src/world/recital.ts` (the place `recital`), the figures `singer`, `pianist` and `stagehand`, and `tools/voice/make_voice.py` says 弹 alone as tán. Not checked by a person: voices, Vietnamese and Hán Việt, a real phone, how hard it is to play |
@@ -118,11 +113,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 71, A family of postmarks | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 72, A toast with an empty glass | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 73, A bell in a dream | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| 74, The child after the bell | doing | - | See "Going on now" |
-| 75, Two ways to say home | doing | - | See "Going on now" |
-| 76, The exam nobody failed | doing | - | See "Going on now" |
-| 77, An interview with a machine | doing | - | See "Going on now" |
-| 78, The form with no second line | doing | - | See "Going on now" |
+| 74, The child after the bell | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 75, Two ways to say home | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 76, The exam nobody failed | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 77, An interview with a machine | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 78, The form with no second line | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 79, A story with two authors | doing | - | See "Going on now" |
 | 80, A score across the river | doing | - | See "Going on now" |
 | 81, Applause in an empty hall | doing | - | See "Going on now" |
@@ -321,7 +316,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2027-01-01, Claude (E01A thread): every E job of the learning efficiency plan (E01 to E10) is built and tested as a separate module. Players do not meet them until the I jobs connect them, switched off.
-- 2027-01-01, Claude, scheduled: Stages 74 to 78 are connected after Stage 73; their tests pass, waiting for **Test game**.
+- 2027-01-01, Claude, scheduled: Stages 74 to 78 are on `main` after Stage 73; every test passed there.
 - 2027-01-01, Claude (sign-in set-up thread): the players’ accounts are now backed up weekly to a private repository; the first copy was taken.
 - 2027-01-01, Claude (E01A thread): [the exercise chooser](docs/efficiency/e01a/handoff.md) is built and tested as a separate module. Players do not meet it yet.
 - 2027-01-01, Claude (Trang's upgrade thread): the upgrade modules U01 to U12 are on `main`, U01 to U11 with **Test game** passed. In the game now: the chosen word is noted with a choice among words (X01), and the village shows well flowers and a stall awning once earned (X03).
