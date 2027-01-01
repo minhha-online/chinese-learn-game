@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U07 preview: companion</title>
+<style>
+  body { margin: 0; padding: 10px; background: #6b2d3a; color: #ffe9c4; font: 16px/1.4 sans-serif; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; } button, select { font: inherit; min-height: 44px; }
+  #sheet { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 8px; margin: 0 0 12px; padding: 8px; background: #b9927a; border-radius: 10px; }
+  figure { margin: 0; text-align: center; color: #241236; font-size: 13px; font-weight: 700; } figure svg { width: 100%; height: auto; }
+  #stage { display: flex; justify-content: flex-end; min-height: 260px; align-items: flex-end; }
+</style>
+</head>
+<body>
+<nav>
+  <select id="lang" aria-label="Language"><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+  <select id="form" aria-label="Form"></select>
+  <select id="pose" aria-label="Pose"><option>neutral</option><option>greet</option><option>celebrate</option><option>rest</option><option>invite</option></select>
+  <select id="activity" aria-label="Activity"><option>explore</option><option>writing</option><option>answer</option><option>mission</option><option>book</option></select>
+  <select id="accent" aria-label="Accent"><option>neutral</option><option>listening</option><option>reading</option><option>writing</option></select>
+  <button id="again">New question</button>
+</nav>
+<div id="sheet"></div>
+<p id="log" role="status"></p>
+<div id="stage"></div>
+<script type="module" src="./preview.ts"></script>
+</body>
+</html>

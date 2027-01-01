@@ -1,0 +1,28 @@
+.u07 { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; width: max-content; max-width: 220px; }
+.u07[hidden], .u07 .tools[hidden] { display: none; }
+.u07 button { font: inherit; cursor: pointer; touch-action: manipulation; }
+.u07 button:focus-visible { outline: 3px solid #f2b32c; outline-offset: 2px; }
+.u07 .toggle { width: 88px; height: 88px; padding: 0; background: none; border: 0; border-radius: 50%; }
+.u07 .figure svg { display: block; width: 100%; height: auto; }
+.u07 .tools { display: none; flex-direction: column; gap: 6px; } .u07 .tools.open { display: flex; }
+.u07 .tools button { min-height: 44px; padding: 4px 14px; background: #fff1cf; color: #2a0c18; border: 2px solid #c9862a; border-radius: 9px; font-weight: 700; }
+.u07 .tools button:disabled { opacity: .55; cursor: default; }
+.u07 .bubble:empty { display: none; } .u07 .bubble { background: #fff1cf; color: #2a0c18; border-radius: 12px; padding: 8px 10px; overflow-wrap: anywhere; }
+.u07 svg .body, .u07 svg .tail, .u07 svg .wing, .u07 svg .halo, .u07 svg .eyes { transform-box: view-box; transform-origin: 60px 80px; }
+.u07 svg .tail { transform-origin: 80px 92px; } .u07 svg .wing.left { transform-origin: 36px 70px; } .u07 svg .wing.right { transform-origin: 84px 70px; }
+.u07[data-pose=greet] svg .body { animation: u07-sway .6s ease-in-out 3; }
+.u07[data-pose=greet] svg .tail { animation: u07-wag .4s ease-in-out 4; }
+.u07[data-pose=celebrate] svg .body { animation: u07-jump .5s ease-out 3; }
+.u07[data-pose=celebrate] svg .wing.left { animation: u07-flap-l .3s ease-in-out 6; } .u07[data-pose=celebrate] svg .wing.right { animation: u07-flap-r .3s ease-in-out 6; }
+.u07[data-pose=celebrate] svg .halo { animation: u07-sway 1s ease-in-out 2; }
+.u07[data-pose=rest] svg .eyes { transform-origin: 60px 66px; transform: scaleY(.12); }
+.u07[data-pose=rest] svg .body { animation: u07-breathe 3s ease-in-out infinite; }
+.u07[data-pose=invite] svg .body { transform: rotate(-7deg); }
+@keyframes u07-sway { 50% { transform: rotate(8deg); } }
+@keyframes u07-wag { 50% { transform: rotate(-16deg); } }
+@keyframes u07-jump { 40% { transform: translateY(-12px); } }
+@keyframes u07-flap-l { 50% { transform: rotate(18deg); } }
+@keyframes u07-flap-r { 50% { transform: rotate(-18deg); } }
+@keyframes u07-breathe { 50% { transform: scale(1.03, .97); } }
+.u07.still svg * { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .u07 svg * { animation: none !important; } }
