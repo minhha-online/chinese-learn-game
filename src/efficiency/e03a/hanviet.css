@@ -1,0 +1,9 @@
+/* E03A: every rule inside .e03. */
+.e03 { max-width: 22rem; margin: 0 auto; text-align: center; }
+.e03 .e03-hanzi { font-size: 3rem; margin: 0.5rem 0; }
+.e03 .e03-choices { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 0.5rem; }
+.e03 button { min-height: 2.75rem; padding: 0 1rem; cursor: pointer; }
+.e03 .e03-choice[aria-pressed='true'] { outline: 3px solid #d99a00; }
+.e03 dl { margin: 0.5rem 0; }
+.e03 dt { font-size: 0.8rem; opacity: 0.75; }
+.e03 dd { margin: 0 0 0.5rem; font-size: 1.25rem; }
