@@ -3,7 +3,7 @@
 A story game for learning Chinese, played in the browser, with help in Vietnamese and English.
 
 - **Play it:** https://minhha-online.github.io/chinese-learn-game/
-- [Play the Cloudflare preview](https://preview-main.chinese-learn-game-1515884796.pages.dev/) · [Check which build is live](docs/previews.md)
+- **Newest version (preview, guests only):** https://stolen-words-preview-1515884796.pages.dev/ · [How previews and tests work](docs/previews.md)
 - **What is done and what is left:** [STATUS.md](STATUS.md)
 - **Rules for every AI working here:** [AGENTS.md](AGENTS.md)
 - **How to work with the AIs:** [docs/working-with-ais.md](docs/working-with-ais.md)
@@ -14,3 +14,5 @@ A story game for learning Chinese, played in the browser, with help in Vietnames
 - [Stage migration plan and first assignment](docs/stage-migration-plan.md)
 
 To play it from the code: `npm ci`, then `npm run dev`.
+
+To test your change: `npm run test:unit`, then `npm run test:changed` (only the browser tests of what you changed). GitHub runs every test on `main`.

@@ -1,19 +1,59 @@
 # Play a preview
 
-[Play the main preview](https://preview-main.chinese-learn-game-1515884796.pages.dev/). It shows the most recent upload to Cloudflare. Until automatic uploads are enabled, newer commits may be available only as downloadable builds. Saves on this address stay in this browser across updates.
+| Address | What it is |
+|---|---|
+| [Main preview](https://stolen-words-preview-1515884796.pages.dev/) | The newest game code on `main`, usually 1 to 3 minutes after a push. It may be ahead of the official game. |
+| [Official game](https://minhha-online.github.io/chinese-learn-game/) | Only what passed every test. |
 
-For an automatically uploaded build, open [Preview game](https://github.com/minhha-online/chinese-learn-game/actions/workflows/preview.yml), choose the run for your branch and commit, then click **Play this preview** in the summary. The URL is public to anyone with the link. Each deployment has its own address and local guest saves. Live accounts and cloud sync are off.
+Previews are for guests: nobody can sign in there, and the players' database is never reached. A preview keeps its own saves in your browser. It cannot see or change the saves of the official game. Anyone with the address can play.
 
-A code push to a branch in this repository starts a build, unit tests and the village square browser tests. A newer push cancels the older preview on that branch. Documentation-only changes and fork pull requests do not publish previews. To retry, use **Run workflow** and select the branch.
+Which commit is online: [preview-commit.txt](https://stolen-words-preview-1515884796.pages.dev/preview-commit.txt).
 
-## Enable automatic uploads from GitHub
+## How it works
 
-1. Copy the account ID from your [Cloudflare dashboard](https://dash.cloudflare.com/). Create a [custom token](https://dash.cloudflare.com/profile/api-tokens) with **Account → Cloudflare Pages → Edit**, restricted to that account.
-2. Add **CLOUDFLARE_ACCOUNT_ID** and **CLOUDFLARE_API_TOKEN** under [Actions repository secrets](https://github.com/minhha-online/chinese-learn-game/settings/secrets/actions). Keep the token out of code, logs and chat.
-3. Run **Preview game** on main. It uses the existing Direct Upload project `chinese-learn-game-1515884796`. The production branch is reserved as `unused-production`. All uploads go to preview branches. Leave Git integration off for this project.
+Cloudflare Pages (project `stolen-words-preview-1515884796`) is connected to GitHub and builds by itself. GitHub holds no Cloudflare token.
 
-Without credentials the summary shows a warning. The **game-preview** artifact remains available for two days. Extract the downloaded ZIP and the tar.gz inside it, then serve the resulting folder with `python3 -m http.server 3000 --directory dist` and open http://localhost:3000.
+| Push | Preview |
+|---|---|
+| Game code to `main` | Updates the main preview |
+| Game code to a branch named `preview/...` | Its own address, linked from the commit's **Cloudflare Pages** check |
+| Any other branch | None |
+| Only documents (`*.md`, `docs/`, `design/`, `production/`, `tools/handover/`) | None |
+
+To try a work branch online: `git push origin HEAD:preview/my-idea`. Its address is `https://preview-my-idea.stolen-words-preview-1515884796.pages.dev/` (Cloudflare shortens long names). Delete the branch when you are done.
+
+To push code to `main` without a preview, begin the commit message with `[CF-Pages-Skip]`.
+
+The free plan allows 500 builds a month, one at a time, and 20,000 files for each website. Each stage adds about 150 files (63 stages: about 10,600), so the limit is near Stage 125. **Preview game** warns from 18,000. Every check of the limits: [Cloudflare Pages limits](https://developers.cloudflare.com/pages/platform/limits).
+
+## Settings in Cloudflare
+
+Workers & Pages → `stolen-words-preview-1515884796` → Settings:
+
+| Setting | Value |
+|---|---|
+| Production branch | `main` |
+| Preview branches | Custom: include `preview/*` |
+| Build command | `npm run build && npm run test:unit && printf '/*\n  X-Robots-Tag: noindex\n' > dist/_headers && printf '%s\n' "$CF_PAGES_COMMIT_SHA" > dist/preview-commit.txt` |
+| Build output | `dist` |
+| Build watch paths, excluded | `*.md`, `docs/*`, `design/*`, `production/*`, `tools/handover/*`, `.github/workflows/handover.yml` |
+| Variables | `NODE_VERSION`, `VITE_ACCOUNTS=off` |
+
+Never add the database settings (`VITE_SUPABASE_...`) here. `tools/build/guest.ts` removes them from a Cloudflare build in any case.
+
+Two leftovers, both unused: the Worker `chinese-learn-game` (its builds are paused, because `wrangler deploy` cannot read `vite.config.ts`, and its address is off) and the older Pages project `chinese-learn-game-1515884796`.
+
+## Testing
+
+| When | What runs | How long |
+|---|---|---|
+| While working | `npm run test:unit` | seconds |
+| Before a push | `npm run test:changed`: the browser tests of what you changed (`--list` only names them) | minutes |
+| Every push of code | **Preview game**: build, unit tests, opening, saving and old saves; on `main` it also plays the online preview | a few minutes |
+| `main`, in the background | **Test game**: every browser test | about 40 to 50 minutes |
+
+`npm run check:preview` plays the online preview from your computer: it starts the game, draws the 3D picture, plays a recorded voice, reloads a save and checks that nobody can sign in.
 
 ## Public releases
 
-**Test game** still runs the complete browser suite on main and pull requests. **Play online** deploys a successful main push to [the official game](https://minhha-online.github.io/chinese-learn-game/). A manual run of **Play online** redeploys the latest successful main push with current website settings. A preview never authorizes a release.
+**Play online** publishes the official game only after **Test game** passes on `main`. A preview never releases anything. A manual run of **Play online** puts the latest passing build online again.
