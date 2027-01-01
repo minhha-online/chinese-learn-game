@@ -140,7 +140,7 @@ const ASKS_A: Errand[] = [
 const ONE: Record<string, Step> = {
   l5s104a_intro: morning(halves(tell({
     who: 'villager', name: () => XIAOMAN, line: () => 'l5s104_found', next: 'l5s104a_give', watch: ROOM,
-    enter: () => { fresh(); show(p('boatboot'), -4.1, -3.2, .9); girl(-1.8, -2.5, { r: .2, mood: 'wave' }); an(0, -2.7, { r: -.1 }); it(1.8, -2.5, { r: -.3 }); show(old('lanterns'), 4.1, -3.2, .9); place(4.9, .7); },
+    enter: () => { fresh(); show(p('boatboot'), 0, -4.2, 1.35); girl(-1.8, -2.5, { r: .2, mood: 'wave' }); an(0, -2.7, { r: -.1 }); it(1.8, -2.5, { r: -.3 }); show(old('lanterns'), 4.1, -3.2, .9); place(4.9, .7); },
     text: () => V('Mưa đã đến cả hai bờ. Trong một chiếc giày của Tiểu Mãn đặt bên giếng, có một chiếc thuyền giấy đậu lại. Dọc sống thuyền in kín chữ.', 'Rain has reached both banks. In one of Xiaoman’s boots beside the well, a paper boat is moored. Tiny print runs along its keel.'),
   }))),
   l5s104a_give: morning(finishing(OLD, {
@@ -149,7 +149,7 @@ const ONE: Record<string, Step> = {
   })),
   l5s104a_claim: morning(halves(tell({
     who: 'villager', name: () => XIAOMAN, line: () => CLAIMS[reply()].line, next: 'l5s104a_teach1', watch: ROOM,
-    enter: () => { show(p('boatbig'), -4.1, -3.2, .9); girl(-1.8, -2.5, { r: .2 }); an(0, -2.7, { r: -.1 }); it(1.8, -2.5, { r: -.3, mood: 'sad' }); show(slip(), 4.1, -3.2, .9); place(4.9, .7); },
+    enter: () => { girl(-1.8, -2.5, { r: .2 }); an(0, -2.7, { r: -.1 }); it(1.8, -2.5, { r: -.3, mood: 'sad' }); show(slip(), 0, -4.2, 1.35); place(4.9, .7); },
     text: () => CLAIMS[reply()].text,
   }))),
   l5s104a_teach1: morning(teach({
@@ -335,7 +335,7 @@ const ASKS_B: Errand[] = [
 const TWO: Record<string, Step> = {
   l5s104b_intro: morning(halves(tell({
     who: 'villager', name: () => XIAOMAN, line: () => 'l5s104_address', next: 'l5s104b_old', watch: ROOM,
-    enter: () => { fresh(); show(p('libraryparcel'), -4.1, -3.2, .9); girl(-1.8, -2.5, { r: .2 }); an(0, -2.7, { r: -.1, mood: 'wave' }); it(1.8, -2.5, { r: -.3 }); show(slip(), 4.1, -3.2, .9); place(4.9, .7); },
+    enter: () => { fresh(); show(p('libraryparcel'), 0, -4.2, 1.35); girl(-1.8, -2.5, { r: .2 }); an(0, -2.7, { r: -.1, mood: 'wave' }); it(1.8, -2.5, { r: -.3 }); show(slip(), 4.1, -3.2, .9); place(4.9, .7); },
     text: () => V('Con thuyền còn chở một gói hàng. Địa chỉ trên đó ghi một thư viện trên sông. Phiếu của bạn đặt riêng ra một bên.', 'The boat also carries a parcel. Its address names a library on the river. Your own slip is set aside.'),
   }))),
   l5s104b_old: morning(heard(XIAOMAN, hearFour({
@@ -654,7 +654,7 @@ const THREE: Record<string, Step> = {
   }))),
   l5s104c_boat: morning(halves(tell({
     who: 'villager', name: () => XIAOMAN, line: () => 'l5s104_missing', next: 'l5s104c_end', watch: ROOM,
-    enter: () => { show(p('ferry'), -4.1, -3.2, .9); girl(-2.4, -2.5, { r: .2 }); an(-.8, -2.7, { mood: 'wave' }); it(1, -2.5, { r: -.2, mood: 'sad' }); pig(2.8, -2.6, { r: -.4 }); place(4.9, .7); sfx.win(); },
+    enter: () => { show(p('ferry'), 0, -4.2, 1.35); girl(-2.4, -2.5, { r: .2 }); an(-.8, -2.7, { mood: 'wave' }); it(1, -2.5, { r: -.2, mood: 'sad' }); pig(2.8, -2.6, { r: -.4 }); place(4.9, .7); sfx.win(); },
     text: () => V('Chiếc thuyền giấy bung ra thành con đò. Trên danh sách hành khách có một dòng gạch trống: còn thiếu một người.', 'The paper boat unfolds into a ferry. One line of its passenger list is empty: somebody is missing.'),
   }))),
   l5s104c_end: morning({
