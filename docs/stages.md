@@ -75,6 +75,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 63 | [Rain on a dry day](../design/stage-63-plan.md) | [land4stage63](../src/stages/land4stage63.ts) | [weather](../src/world/weather.ts) | [weather](../data/stages/weather_lines.json) | [land4stage63](../tests/integration/land4stage63.spec.ts) | rv_s63a, rv_s63b, rv_s63c |
 | 64 | [Breakfast at midnight](../design/stage-64-plan.md) | [land4stage64](../src/stages/land4stage64.ts) | [breakfast](../src/world/breakfast.ts) | [breakfast](../data/stages/breakfast_lines.json) | [land4stage64](../tests/integration/land4stage64.spec.ts) | rv_s64a, rv_s64b, rv_s64c |
 | 65 | [The missing flavour](../design/stage-65-plan.md) | [land4stage65](../src/stages/land4stage65.ts) | [flavour](../src/world/flavour.ts) | [flavour](../data/stages/flavour_lines.json) | [land4stage65](../tests/integration/land4stage65.spec.ts) | rv_s65a, rv_s65b, rv_s65c |
+| 66 | [Two prices for one packet](../design/stage-66-plan.md) | [land4stage66](../src/stages/land4stage66.ts) | [prices](../src/world/prices.ts) | [prices](../data/stages/prices_lines.json) | [land4stage66](../tests/integration/land4stage66.spec.ts) | rv_s66a, rv_s66b, rv_s66c |
 <!-- /stages -->
 
 ## What to open next

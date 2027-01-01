@@ -619,7 +619,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Lớp giấy trà mở ra. “看，月饼里面有东西！” Trong bánh có một sợi dây đỏ, buộc hai tấm thẻ giá của chợ.', 'The tea paper opens. “看，月饼里面有东西！” Inside the cake is a red string, and on it are two price tags from the market.'),
   })), LATE),
   rv_s65c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(TASTE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s66a_intro', watch: () => ROOM, card: () => wonCard(TASTE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s65a_intro') }],
     enter: () => { show('tftags', -2.8, -4, 1); tea(-.2, -2.7, { r: .2, mood: 'cheer' }); cook(1.7, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...TASTE_C); sfx.win(); later(.6, () => say(lineOf('rv_s65_two'))); },
     say: V('Chợ đã tính tiền cùng một gói trà cho hai quầy, dưới hai cái tên. Hôm khác mình ra chợ hỏi cho ra nhé!', 'The market charged two stalls for the same packet, under two names. Another day we’ll go to the market and ask!'),

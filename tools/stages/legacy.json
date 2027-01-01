@@ -62,5 +62,6 @@
   "62": {"world":["src/world/stamp.ts"],"lines":["data/stages/stamp_lines.json"],"tests":["tests/integration/land4stage62.spec.ts"]},
   "63": {"world":["src/world/weather.ts"],"lines":["data/stages/weather_lines.json"],"tests":["tests/integration/land4stage63.spec.ts"]},
   "64": {"world":["src/world/breakfast.ts"],"lines":["data/stages/breakfast_lines.json"],"tests":["tests/integration/land4stage64.spec.ts"]},
-  "65": {"world":["src/world/flavour.ts"],"lines":["data/stages/flavour_lines.json"],"tests":["tests/integration/land4stage65.spec.ts"]}
+  "65": {"world":["src/world/flavour.ts"],"lines":["data/stages/flavour_lines.json"],"tests":["tests/integration/land4stage65.spec.ts"]},
+  "66": {"world":["src/world/prices.ts"],"lines":["data/stages/prices_lines.json"],"tests":["tests/integration/land4stage66.spec.ts"]}
 }

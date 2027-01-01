@@ -161,6 +161,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['旅行', '旅游'], ['美', '美丽'], ['风景', '景色'], ['著名', '有名'], ['假日', '节假日']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['导游', '游玩'], ['图', '拍'], ['印象', '难忘'], ['参观', '旅行'], ['美丽', '景点']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the market prices (Stage 66)', () => {
+    for (const [a, b] of [['价格', '价钱'], ['打折', '降价'], ['支付', '付'], ['商品', '货'], ['购买', '买']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['高价', '低价'], ['现金', '支付'], ['顾客', '商品'], ['打折', '高价'], ['市场', '生意']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the tea stall (Stage 65)', () => {
     for (const [a, b] of [['味', '味道'], ['鲜', '新鲜'], ['零食', '小吃'], ['饼干', '零食'], ['咸', '盐']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['酸', '辣'], ['盐', '油'], ['果汁', '汽水'], ['茶叶', '饼干'], ['酸奶', '果汁']]) expect(holds(a, b), a + b).toBe(false);
