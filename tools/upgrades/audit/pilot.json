@@ -1,0 +1,10 @@
+{
+  "stages": ["square", "market", "picnic"],
+  "lessons": [
+    {
+      "id": "well.listen", "stageFile": "src/stages/square.ts", "step": "listen", "line": "want_water",
+      "options": ["buns", "bucket", "tea"], "answer": "bucket",
+      "trace": "The player hears want_water (recorded, with a slow one), Pigsy's words 我想喝水 are drawn from strokes with pinyin and meaning, three things can be walked to, the bucket solves it, the buns and the tea each answer why they are wrong, and the `after` text names 水."
+    }
+  ]
+}

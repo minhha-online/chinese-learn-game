@@ -1,0 +1,39 @@
+{
+ "a_ok": {
+  "zh": "好学。",
+  "py": "Hàoxué.",
+  "vi": "Ham học.",
+  "en": "Eager to learn.",
+  "words": [
+   "好:hsk5_9003",
+   "学"
+  ]
+ },
+ "b_silent": {
+  "zh": "水。",
+  "py": "Shuǐ.",
+  "vi": "Nước.",
+  "en": "Water.",
+  "words": [
+   "水"
+  ]
+ },
+ "c_reading": {
+  "zh": "水。",
+  "py": "Shuí.",
+  "vi": "Nước.",
+  "en": "Water.",
+  "words": [
+   "水"
+  ]
+ },
+ "d_empty": {
+  "zh": "水。",
+  "py": "Shuǐ.",
+  "vi": "Nước.",
+  "en": "",
+  "words": [
+   "水"
+  ]
+ }
+}
