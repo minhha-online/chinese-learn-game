@@ -50,6 +50,6 @@ On 2027-01-01:
 
 - The 21 [E01B](../e01b/handoff.md) cases agree with E01A over 40 seeds ([pick.test.ts](../../../tests/unit/efficiency/i01/pick.test.ts)).
 - [efficiency_i01.spec.ts](../../../tests/integration/efficiency_i01.spec.ts): 6 pass: off and on, desktop and phone, both languages, weak and strong reader, sound off. After a mixed round the words, skills, gate counts and story step are as before.
-- BROWSER_RESULT
+- A run on 2027-01-01 of the book, journey, square, market, boss, story, old-save, upgrade X and all I tests: 523 passed (3 account tests once the account version was built).
 
 Not checked: the Vietnamese name by a person, a real phone, whether it helps anyone learn (I05).

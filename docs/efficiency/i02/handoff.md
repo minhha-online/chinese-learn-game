@@ -24,7 +24,7 @@ A word shows an activity only once the player has met it, and a puzzle only when
 
 ## Checks
 
-On 2027-01-01: every E02B puzzle, E03B example and E08B book is read by its module in the unit tests; 4 browser tests pass (desktop and a 360×640 phone), with the save compared before and after. CHECKS
+On 2027-01-01: every E02B puzzle, E03B example and E08B book is read by its module in the unit tests; 4 browser tests pass (desktop and a 360×640 phone), with the save compared before and after. A run on 2027-01-01 of the book, journey, square, market, boss, story, old-save, upgrade X and all I tests: 523 passed (3 account tests once the account version was built).
 
 ## Safe fallback
 

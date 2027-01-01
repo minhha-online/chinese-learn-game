@@ -29,7 +29,7 @@ The lantern shows only at rest in the village, and only if at least one thing is
 
 ## Checks
 
-On 2027-01-01: every E04B path, E07B chain and E09B roster is run through its module in the unit tests; 5 browser tests pass (desktop and a 360×640 phone), with the place and the save compared before and after. A rematch writes only what any book exercise writes. CHECKS
+On 2027-01-01: every E04B path, E07B chain and E09B roster is run through its module in the unit tests; 5 browser tests pass (desktop and a 360×640 phone), with the place and the save compared before and after. A rematch writes only what any book exercise writes. A run on 2027-01-01 of the book, journey, square, market, boss, story, old-save, upgrade X and all I tests: 523 passed (3 account tests once the account version was built).
 
 ## Safe fallback
 

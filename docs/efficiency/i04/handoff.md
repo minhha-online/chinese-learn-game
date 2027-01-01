@@ -32,7 +32,7 @@ Add `?help=on&speed=on` to the game's address. Both start at the game's own beha
 
 ## Checks
 
-On 2027-01-01: the 54 E06B cases and 4 E10B pairs run through their modules in the unit tests; 7 browser tests pass: all four switch combinations, the modes on desktop and a 360×640 phone, and quick travel. CHECKS
+On 2027-01-01: the 54 E06B cases and 4 E10B pairs run through their modules in the unit tests; 7 browser tests pass: all four switch combinations, the modes on desktop and a 360×640 phone, and quick travel. A run on 2027-01-01 of the book, journey, square, market, boss, story, old-save, upgrade X and all I tests: 523 passed (3 account tests once the account version was built).
 
 ## Safe fallback
 
