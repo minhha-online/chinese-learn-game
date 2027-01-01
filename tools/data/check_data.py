@@ -1,6 +1,7 @@
-"""Check the Chinese word lists. Usage: python tools/data/check_data.py [file.json ...]
+"""Check the Chinese data. Usage: python tools/data/check_data.py [file.json ...]
 
-With no arguments, checks every .json file in assets/data/chinese/.
+With no arguments, checks every .json file in assets/data/chinese/. The file's name says what it holds:
+grammar_*.json grammar points, topics_*.json communicative topics, anything else a word list.
 Checks form only: it cannot tell whether a translation or a tone is right.
 """
 import json
@@ -13,7 +14,10 @@ from jsonschema import Draft202012Validator
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parents[1] / "assets" / "data" / "chinese"
-SCHEMA = Draft202012Validator(json.loads((HERE / "words.schema.json").read_text(encoding="utf-8")))
+SCHEMAS = {
+    kind: Draft202012Validator(json.loads((HERE / f"{kind}.schema.json").read_text(encoding="utf-8")))
+    for kind in ("words", "grammar", "topics")
+}
 
 # The four real tone marks. A breve (ă) is a common typo for the third tone (ǎ), so it is not here.
 TONES = dict.fromkeys(map(ord, "\u0304\u0301\u030c\u0300"))
@@ -57,27 +61,44 @@ def pinyin_errors(hanzi, pinyin):
     return []
 
 
+def kind_of(name):
+    return next((kind for kind in ("grammar", "topics") if name.startswith(kind)), "words")
+
+
+def entry_errors(kind, entry):
+    """The faults of one entry, and what no other entry may share with it besides the id."""
+    if kind == "words":
+        found = pinyin_errors(entry["hanzi"], entry["pinyin"])
+        found += pinyin_errors(entry["example"]["hanzi"], entry["example"]["pinyin"])
+        if entry["hanzi"] not in entry["example"]["hanzi"]:
+            found.append(f"example does not contain {entry['hanzi']}")
+        return found, (entry["hanzi"], entry["pinyin"])
+    if kind == "grammar":
+        # A point can be a pattern (小～) or a name (完成态), so its examples need not contain it.
+        found = [e for x in entry["examples"] for e in pinyin_errors(x["hanzi"], x["pinyin"])]
+        return found, (entry["point"], entry["category"]["vi"], entry["meaning"]["vi"])
+    return [], (entry["hsk_level"], *(entry[k]["vi"] for k in ("level1", "level2", "level3")))
+
+
 def check(paths):
-    errors, ids, words = [], {}, {}
+    errors, ids, contents = [], {}, {}
     for path in paths:
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
         except ValueError as e:
             errors.append(f"{path.name}: not valid UTF-8 JSON: {e}")
             continue
-        bad = [f"{path.name}: {e.json_path}: {e.message}" for e in SCHEMA.iter_errors(data)]
+        kind = kind_of(path.name)
+        bad = [f"{path.name}: {e.json_path}: {e.message}" for e in SCHEMAS[kind].iter_errors(data)]
         if bad:
             errors += bad
             continue
-        for w in data:
-            where = f"{path.name}: {w['id']}"
-            found = pinyin_errors(w["hanzi"], w["pinyin"])
-            found += pinyin_errors(w["example"]["hanzi"], w["example"]["pinyin"])
-            if not w["id"].startswith(f"hsk{w['hsk_level']}_"):
-                found.append(f"id does not match hsk_level {w['hsk_level']}")
-            if w["hanzi"] not in w["example"]["hanzi"]:
-                found.append(f"example does not contain {w['hanzi']}")
-            for seen, key in ((ids, w["id"]), (words, (w["hanzi"], w["pinyin"]))):
+        for entry in data:
+            where = f"{path.name}: {entry['id']}"
+            found, content = entry_errors(kind, entry)
+            if not entry["id"].startswith(f"hsk{entry['hsk_level']}_"):
+                found.append(f"id does not match hsk_level {entry['hsk_level']}")
+            for seen, key in ((ids, entry["id"]), (contents, (kind, *content))):
                 if key in seen:
                     found.append(f"duplicate {key}, first in {seen[key]}")
                 seen.setdefault(key, where)

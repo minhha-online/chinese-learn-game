@@ -234,11 +234,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`2d796ed`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | on main | Whole roadmap done, with a ribbon on the old tree for each day of practice. **Test game** passed (`79fd5f3`). Not checked: by a person, on a real phone, Vietnamese wording, the walk to the tree |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
-| Format and checker for grammar and topics | Claude (upgrade thread), 2027-01-01 | doing | Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) |
+| Format and checker for grammar and topics | Claude (upgrade thread), 2027-01-01 | on main | `tools/data/grammar.schema.json` and `topics.schema.json`, with samples; the checker reads them by file name. Rules in `AGENTS.md` under "Writing data". Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2). Checked: its 8 tests and all word lists pass. Not checked: on real grammar data |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
 | Handover between stages: whose turn it is, clashing names, free stages (`tools/handover/`, rules in `AGENTS.md`) | Claude | on main | Shown in the issue [Handover board](https://github.com/minhha-online/chinese-learn-game/issues/3), which updates itself |
 | Faster **Test game**: tests shared evenly over the 20 machines (`tests/integration/share.ts`), and no waiting for pictures nobody looks at | Claude | on main | A full run took 10.5 minutes instead of 27 to 35. A new check calls `p.look()` before its own `page.screenshot`; `p.shot()` does it by itself |
-| Grammar and topic data | Antigravity | blocked | Waits for the format above |
+| Grammar and topic data | Antigravity | todo | The format is on `main`. The list named in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2) is for non-commercial use only |
 | Stage migration documentation | Codex | on main | [Stage index](docs/stages.md) and [plan](docs/stage-migration-plan.md) published. Checked file links and chapter order. |
 | Stage migration implementation | Claude, 2027-01-01 | free | Done: 0.1, 0.2, Phases 1 and 2, 3.1 to 3.3, the interface of 3.4 (`addScene`, `src/world/scenes.ts`), 4.1 (Stage 31 in `src/stages/031-north-on-the-back/`) and the Phase 4 exit checks; 4.3 not split, one file reads fine. **Test game** passed with 4.1. **Paused** until the built stage branches are connected, because what is left edits the lines they edit (`src/main.ts`, `src/world/picnic.ts`, `src/play/cards.ts`). Next: Phase 5, step 2 (`src/story/registry.ts`), after reading the plan's Phase 5; also still open, moving the old scenes out of `world/picnic.ts` (3.4, 4.2) |
 | Account and personal learning path plan | Codex, 2026-12-31 | on main | [Implementation plan](docs/accounts-and-personal-paths.md) published. Verified contents and 26 file links. Documentation only. No account or game changes yet. |
@@ -315,6 +315,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-01, Claude (upgrade thread): the format and checker for grammar points and conversation topics are on `main`, so the data can now be written.
 - 2027-01-01, Claude (E01A thread): every E job of the learning efficiency plan (E01 to E10) is built and tested as a separate module. Players do not meet them until the I jobs connect them, switched off.
 - 2027-01-01, Claude, scheduled: Stages 74 to 78 are on `main` after Stage 73; every test passed there.
 - 2027-01-01, Claude (sign-in set-up thread): the players’ accounts are now backed up weekly to a private repository; the first copy was taken.
@@ -324,4 +325,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude (U01 thread): [mistake patterns](docs/upgrades/work/mistakes/README.md) are built and tested as a separate module, with a market errand for 买 and 卖. Players do not meet it yet.
 - 2027-01-01, Claude, scheduled: Stages 64 to 68 are on `main` after Stage 63; every test passed there.
 - 2027-01-01, Claude (sign-in set-up thread): sign-in is on for every player; mail goes through Brevo. Not checked on a phone.
-- 2027-01-01, Claude (session bpssdj): the Vietnamese fixes of Stages 54 to 63 (lists A to D) are in the game.
