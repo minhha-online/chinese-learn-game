@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U08 preview: today's adventure</title>
+<style>
+  html, body { margin: 0; } body { padding: 8px; background: #6b2d3a; color: #ffe9c4; font: 16px/1.4 sans-serif; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; } select, nav button { font: inherit; min-height: 44px; max-width: 100%; }
+  #log { font-size: 13px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav>
+  <select id="lang" aria-label="Language"><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+  <select id="state" aria-label="State"></select>
+  <button id="show">Show</button>
+</nav>
+<div id="stage"></div>
+<p id="log" role="log"></p>
+<script type="module" src="./preview.ts"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.u08 { box-sizing: border-box; width: min(100%, 420px); max-height: 100%; overflow-y: auto; margin: 0 auto; padding: 12px 14px; background: #fff1cf; color: #2a0c18; border: 2px solid #c9862a; border-radius: 14px; overflow-wrap: anywhere; animation: u08-in .25s ease-out; }
+.u08[hidden] { display: none; }
+.u08 .title { margin: 0 0 6px; font-size: 19px; }
+.u08 .lines { margin: 0 0 10px; padding-left: 18px; font-size: 15px; } .u08 .lines li { margin: 2px 0; }
+.u08 button { font: inherit; font-weight: 700; min-height: 44px; min-width: 44px; border-radius: 9px; cursor: pointer; touch-action: manipulation; }
+.u08 .primary { display: block; width: 100%; background: #f2b32c; color: #3a0c16; border: 2px solid #b8801a; font-size: 18px; }
+.u08 .others { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; } .u08 .other { flex: 1 1 auto; padding: 4px 10px; background: transparent; color: #64182a; border: 2px solid #c9862a; }
+.u08 button:focus-visible { outline: 3px solid #64182a; outline-offset: 2px; }
+@media (max-height: 420px) { .u08 { padding: 8px 10px; } .u08 .title { font-size: 16px; margin-bottom: 2px; } .u08 .lines { margin-bottom: 6px; font-size: 13px; } }
+@keyframes u08-in { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .u08 { animation: none; } }

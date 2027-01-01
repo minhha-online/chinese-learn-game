@@ -1,0 +1,677 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`each state > reads like this (en) 1`] = `
+{
+  "completed": {
+    "kind": "completed",
+    "lines": [
+      "Did on your own: Deliver a packet of tea",
+      "Practised: Repair the sign",
+      "Did on your own: Visit the market",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Continue",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": null,
+        "intent": "review",
+        "label": "Review",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Today you",
+  },
+  "empty": {
+    "kind": "empty",
+    "lines": [
+      "Nothing extra today.",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Continue",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Today’s adventure",
+  },
+  "loading": {
+    "kind": "loading",
+    "lines": [],
+    "primary": null,
+    "secondary": [],
+    "title": "",
+  },
+  "next": {
+    "kind": "next",
+    "lines": [
+      "Repair the sign · 4 minutes",
+      "A sign is waiting to be repaired.",
+    ],
+    "primary": {
+      "id": "m.sign",
+      "intent": "start",
+      "label": "Start",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.sign",
+        "intent": "skip",
+        "label": "Skip",
+        "version": 1,
+      },
+      {
+        "id": "m.sign",
+        "intent": "alternative",
+        "label": "Something else",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Continue",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Next stop",
+  },
+  "offline": {
+    "kind": "invite",
+    "lines": [
+      "You are offline.",
+      "3 missions · 12 minutes",
+      "Deliver a packet of tea · 3 minutes · Not downloaded; needs a connection.",
+      "Repair the sign · 4 minutes",
+      "Visit the market · 5 minutes",
+      "A sign is waiting to be repaired.",
+    ],
+    "primary": {
+      "id": "m.sign",
+      "intent": "start",
+      "label": "Start",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.sign",
+        "intent": "skip",
+        "label": "Skip",
+        "version": 1,
+      },
+      {
+        "id": "m.sign",
+        "intent": "alternative",
+        "label": "Something else",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Continue",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Today’s adventure",
+  },
+  "one": {
+    "kind": "invite",
+    "lines": [
+      "1 mission · 5 minutes",
+      "Visit the market · 5 minutes",
+      "The merchant needs a buyer.",
+    ],
+    "primary": {
+      "id": "m.market",
+      "intent": "start",
+      "label": "Start",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.market",
+        "intent": "skip",
+        "label": "Skip",
+        "version": 1,
+      },
+      {
+        "id": "m.market",
+        "intent": "alternative",
+        "label": "Something else",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Continue",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Today’s adventure",
+  },
+  "recap": {
+    "kind": "recap",
+    "lines": [
+      "Did on your own: Deliver a packet of tea",
+      "Practised: Repair the sign",
+      "Left for later: Visit the market",
+      "Earned: a ribbon",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Continue",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": null,
+        "intent": "review",
+        "label": "Review",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Today you",
+  },
+  "resumed": {
+    "kind": "resume",
+    "lines": [
+      "Repair the sign · 4 minutes",
+      "You started this one earlier.",
+    ],
+    "primary": {
+      "id": "m.sign",
+      "intent": "continue",
+      "label": "Resume",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.sign",
+        "intent": "skip",
+        "label": "Skip",
+        "version": 1,
+      },
+      {
+        "id": "m.sign",
+        "intent": "alternative",
+        "label": "Something else",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Continue",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Pick up where you were",
+  },
+  "skipped": {
+    "kind": "skipped",
+    "lines": [
+      "You left them for later. That’s fine.",
+      "Left for later: Deliver a packet of tea",
+      "Left for later: Repair the sign",
+      "Left for later: Visit the market",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Continue",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Today you",
+  },
+  "three": {
+    "kind": "invite",
+    "lines": [
+      "3 missions · 12 minutes",
+      "Deliver a packet of tea · 3 minutes",
+      "Repair the sign · 4 minutes",
+      "Visit the market · 5 minutes",
+      "Something needs delivering.",
+    ],
+    "primary": {
+      "id": "m.delivery",
+      "intent": "start",
+      "label": "Start",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.delivery",
+        "intent": "skip",
+        "label": "Skip",
+        "version": 1,
+      },
+      {
+        "id": "m.delivery",
+        "intent": "alternative",
+        "label": "Something else",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Continue",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Stop here",
+        "version": 1,
+      },
+    ],
+    "title": "Today’s adventure",
+  },
+  "unavailable": {
+    "kind": "unavailable",
+    "lines": [
+      "Today’s list can’t be shown. You can still go on.",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Continue",
+      "version": 1,
+    },
+    "secondary": [],
+    "title": "Today’s adventure",
+  },
+}
+`;
+
+exports[`each state > reads like this (vi) 1`] = `
+{
+  "completed": {
+    "kind": "completed",
+    "lines": [
+      "Tự làm được: Giao một gói trà",
+      "Đã luyện: Sửa tấm biển",
+      "Tự làm được: Ghé chợ mua đồ",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Đi tiếp",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": null,
+        "intent": "review",
+        "label": "Ôn lại",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Hôm nay bạn đã",
+  },
+  "empty": {
+    "kind": "empty",
+    "lines": [
+      "Hôm nay không có việc thêm.",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Đi tiếp",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Chuyến đi hôm nay",
+  },
+  "loading": {
+    "kind": "loading",
+    "lines": [],
+    "primary": null,
+    "secondary": [],
+    "title": "",
+  },
+  "next": {
+    "kind": "next",
+    "lines": [
+      "Sửa tấm biển · 4 phút",
+      "Tấm biển đang chờ được sửa.",
+    ],
+    "primary": {
+      "id": "m.sign",
+      "intent": "start",
+      "label": "Bắt đầu",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.sign",
+        "intent": "skip",
+        "label": "Để sau",
+        "version": 1,
+      },
+      {
+        "id": "m.sign",
+        "intent": "alternative",
+        "label": "Đổi việc khác",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Đi tiếp",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Chặng tiếp theo",
+  },
+  "offline": {
+    "kind": "invite",
+    "lines": [
+      "Đang không có mạng.",
+      "3 việc · 12 phút",
+      "Giao một gói trà · 3 phút · Chưa tải về, cần có mạng.",
+      "Sửa tấm biển · 4 phút",
+      "Ghé chợ mua đồ · 5 phút",
+      "Tấm biển đang chờ được sửa.",
+    ],
+    "primary": {
+      "id": "m.sign",
+      "intent": "start",
+      "label": "Bắt đầu",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.sign",
+        "intent": "skip",
+        "label": "Để sau",
+        "version": 1,
+      },
+      {
+        "id": "m.sign",
+        "intent": "alternative",
+        "label": "Đổi việc khác",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Đi tiếp",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Chuyến đi hôm nay",
+  },
+  "one": {
+    "kind": "invite",
+    "lines": [
+      "1 việc · 5 phút",
+      "Ghé chợ mua đồ · 5 phút",
+      "Người bán hàng đang cần một người mua.",
+    ],
+    "primary": {
+      "id": "m.market",
+      "intent": "start",
+      "label": "Bắt đầu",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.market",
+        "intent": "skip",
+        "label": "Để sau",
+        "version": 1,
+      },
+      {
+        "id": "m.market",
+        "intent": "alternative",
+        "label": "Đổi việc khác",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Đi tiếp",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Chuyến đi hôm nay",
+  },
+  "recap": {
+    "kind": "recap",
+    "lines": [
+      "Tự làm được: Giao một gói trà",
+      "Đã luyện: Sửa tấm biển",
+      "Để sau: Ghé chợ mua đồ",
+      "Nhận được: một dải ruy băng",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Đi tiếp",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": null,
+        "intent": "review",
+        "label": "Ôn lại",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Hôm nay bạn đã",
+  },
+  "resumed": {
+    "kind": "resume",
+    "lines": [
+      "Sửa tấm biển · 4 phút",
+      "Việc này còn dở từ trước.",
+    ],
+    "primary": {
+      "id": "m.sign",
+      "intent": "continue",
+      "label": "Làm tiếp",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.sign",
+        "intent": "skip",
+        "label": "Để sau",
+        "version": 1,
+      },
+      {
+        "id": "m.sign",
+        "intent": "alternative",
+        "label": "Đổi việc khác",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Đi tiếp",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Làm tiếp việc dở",
+  },
+  "skipped": {
+    "kind": "skipped",
+    "lines": [
+      "Bạn đã để các việc lại sau. Không sao cả.",
+      "Để sau: Giao một gói trà",
+      "Để sau: Sửa tấm biển",
+      "Để sau: Ghé chợ mua đồ",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Đi tiếp",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Hôm nay bạn đã",
+  },
+  "three": {
+    "kind": "invite",
+    "lines": [
+      "3 việc · 12 phút",
+      "Giao một gói trà · 3 phút",
+      "Sửa tấm biển · 4 phút",
+      "Ghé chợ mua đồ · 5 phút",
+      "Có một món đồ cần được giao.",
+    ],
+    "primary": {
+      "id": "m.delivery",
+      "intent": "start",
+      "label": "Bắt đầu",
+      "version": 1,
+    },
+    "secondary": [
+      {
+        "id": "m.delivery",
+        "intent": "skip",
+        "label": "Để sau",
+        "version": 1,
+      },
+      {
+        "id": "m.delivery",
+        "intent": "alternative",
+        "label": "Đổi việc khác",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "continue",
+        "label": "Đi tiếp",
+        "version": 1,
+      },
+      {
+        "id": null,
+        "intent": "stop",
+        "label": "Nghỉ ở đây",
+        "version": 1,
+      },
+    ],
+    "title": "Chuyến đi hôm nay",
+  },
+  "unavailable": {
+    "kind": "unavailable",
+    "lines": [
+      "Chưa xem được việc hôm nay. Bạn vẫn đi tiếp được.",
+    ],
+    "primary": {
+      "id": null,
+      "intent": "continue",
+      "label": "Đi tiếp",
+      "version": 1,
+    },
+    "secondary": [],
+    "title": "Chuyến đi hôm nay",
+  },
+}
+`;
