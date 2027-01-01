@@ -92,7 +92,7 @@ The postmaster and his reader used a sports scoreboard to pass messages between 
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-79`. Run `node tools/handover/handover.mjs claim 79 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage79.ts`, focused test `tests/integration/land4stage79.spec.ts`. Put `design/stage-79-plan.md` in the first three lines of the module. Use `rv_s79_` for local dialogue and `rv_s79a_`, `rv_s79b_`, `rv_s79c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s78c_end` → `rv_s79a_intro`. Verify the live exit of Stage 78. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 78 (`rv_s78c_end -> rv_s79a_intro`).
 - **Exit** · `rv_s79c_end` → rv_s80a_intro. Let the Stage 80 owner wire the next link. Keep Rest available.
 - **Specific test** · Recognise valid paired constructions. Do not force 不光 and 不仅 apart through a bare gap.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

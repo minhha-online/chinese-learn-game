@@ -227,4 +227,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['办公', '上班'], ['办理', '办事'], ['资料', '材料'], ['表格', '表'], ['符合', '适合'], ['抱歉', '对不起'], ['打扰', '麻烦']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['打印', '复印'], ['打印', '打印机'], ['部门', '办公'], ['申请', '证明'], ['正式', '符合'], ['抱歉', '打扰']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the magazine (Stage 79)', () => {
+    for (const [a, b] of [['作者', '作家'], ['文章', '作文'], ['阅读', '读书'], ['不光', '不仅'], ['不仅', '不但']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['小说', '杂志'], ['读者', '作者'], ['内容', '重点'], ['既', '不仅'], ['幅', '篇'], ['存', '获取']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

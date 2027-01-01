@@ -1620,7 +1620,28 @@ export const PICTURES: Record<string, Picture> = {
   正式: W('<path d="M50 36A20 20 0 1 0 51 36M50 36V12M38 12H62M50 76V90M20 90H80M44 56L50 62L62 48"/>', '正 ngay ngắn + 式 kiểu: CHÍNH THỨC.', '正 straight + 式 a form: OFFICIAL.'),
   交: W('<path d="M10 58H42M30 46L42 58L30 70M56 30H90V86H56ZM66 46H80"/>', '交 trao đi: NỘP, GIAO.', '交 to hand over: to HAND IN.'),
   抱歉: W('<path d="M50 14A16 16 0 1 0 51 14M42 28Q50 22 58 28M18 90Q20 56 50 54Q80 56 82 90M36 72L50 84L64 72"/>', '抱 ôm + 歉 áy náy: XIN LỖI.', '抱 to hold + 歉 regret: SORRY.'),
-  打扰: W('<path d="M44 12H86V90H44ZM74 50H76M10 40H30M10 54H34M10 68H30"/>', '打 làm + 扰 quấy: LÀM PHIỀN.', '打 to do + 扰 to disturb: to BOTHER.')
+  打扰: W('<path d="M44 12H86V90H44ZM74 50H76M10 40H30M10 54H34M10 68H30"/>', '打 làm + 扰 quấy: LÀM PHIỀN.', '打 to do + 扰 to disturb: to BOTHER.'),
+  // Stage 79, A story with two authors (HSK 4).
+  小说: W('<path d="M14 14H50V86H14ZM50 14Q70 4 86 14V86Q70 76 50 86M24 30H40M24 44H40M60 34L68 48L76 34L68 30Z"/>', '小 bé + 说 lời kể: TIỂU THUYẾT.', '小 small + 说 a tale: a NOVEL.'),
+  杂志: W('<path d="M20 10H80V90H20ZM30 24H70M30 38H46V62H30ZM54 38H70V62H54ZM30 76H70"/>', '杂 đủ thứ + 志 ghi chép: TẠP CHÍ.', '杂 mixed + 志 a record: a MAGAZINE.'),
+  文章: W('<path d="M22 8H64L80 24V92H22ZM64 8V24H80M32 38H70M32 52H70M32 66H70M32 80H54"/>', '文 chữ + 章 đoạn: BÀI VĂN, BÀI BÁO.', '文 writing + 章 a section: an ARTICLE.'),
+  作文: W('<path d="M14 14H86V86H14ZM14 38H86M14 62H86M38 38V86M62 38V86M28 26H72"/>', '作 làm ra + 文 bài văn: BÀI VĂN ở lớp.', '作 to make + 文 writing: a school ESSAY.'),
+  篇: W('<path d="M18 16H70V84H18ZM30 30H58M30 44H58M30 58H58M30 70H46M80 30V70M74 36L80 30L86 36"/>', '篇 đếm một bài viết: một BÀI.', '篇 counts a piece of writing: one PIECE.'),
+  读者: W('<path d="M50 10A14 14 0 1 0 51 10M12 58L50 48L88 58V88L50 78L12 88ZM50 48V78"/>', '读 đọc + 者 người: ĐỘC GIẢ.', '读 to read + 者 one who: a READER.'),
+  作家: W('<path d="M10 44L40 16L70 44M18 40V84H62V40M28 84V62H46V84M66 82L90 40L94 44L72 88L64 90Z"/>', '作 viết ra + 家 người giỏi: NHÀ VĂN.', '作 to create + 家 an expert: a WRITER.'),
+  作者: W('<path d="M32 14A13 13 0 1 0 33 14M10 90Q10 52 32 52Q54 52 54 90M62 70L86 34L92 38L68 74L60 80Z"/>', '作 làm ra + 者 người: TÁC GIẢ.', '作 to make + 者 one who: an AUTHOR.'),
+  作品: W('<path d="M14 12H86V60H14ZM24 50L40 30L52 44L62 34L76 50M30 74H70M38 74V90M62 74V90"/>', '作 làm ra + 品 món: TÁC PHẨM.', '作 to make + 品 a thing: a WORK.'),
+  者: W('<path d="M30 18A12 12 0 1 0 31 18M12 88Q12 48 30 48Q48 48 48 88M58 54H88M76 42L90 54L76 66"/>', '者 đứng sau việc: NGƯỜI làm việc ấy.', '者 after a deed: the ONE who does it.'),
+  阅读: W('<path d="M10 30L50 20L90 30V80L50 70L10 80ZM50 20V70M20 42L40 37M20 54L40 49M60 37L80 42M60 49L80 54"/>', '阅 xem + 读 đọc: ĐỌC SÁCH.', '阅 to look over + 读 to read: to READ.'),
+  内容: W('<path d="M14 26H86V88H14ZM14 26L30 10H70L86 26M38 46L50 40L62 46M34 62H66M34 74H66"/>', '内 bên trong + 容 chứa: NỘI DUNG.', '内 inside + 容 to hold: CONTENT.'),
+  重点: W('<path d="M50 14A36 36 0 1 0 51 14M50 30A20 20 0 1 0 51 30M50 46A4 4 0 1 0 51 46"/>', '重 nặng, quan trọng + 点 điểm: TRỌNG TÂM.', '重 weighty + 点 a point: the KEY POINT.'),
+  积累: W('<path d="M10 72H30V90H10ZM32 54H52V90H32ZM54 36H74V90H54ZM76 18H94V90H76ZM12 50L58 10M46 10H60V24"/>', '积 gom + 累 chồng lên: TÍCH LŨY.', '积 to gather + 累 to pile: to BUILD UP.'),
+  幅: W('<path d="M14 14H86V86H14ZM24 24H76V76H24ZM28 70L44 48L54 62L62 52L72 70M62 34A5 5 0 1 0 63 34"/>', '幅 đếm một bức tranh, một tấm.', '幅 counts a picture or a sheet.'),
+  获取: W('<path d="M50 8V54M36 40L50 54L64 40M14 60H86L78 90H22Z"/>', '获 được + 取 lấy: LẤY ĐƯỢC.', '获 to gain + 取 to take: to GET.'),
+  存: W('<path d="M18 42H82V90H18ZM12 30H88V42H12ZM50 6V30M40 20L50 30L60 20M40 62H60"/>', '存 cất giữ: để dành, LƯU.', '存 to keep: to SAVE.'),
+  既: W('<path d="M30 20A12 12 0 1 0 31 20M70 20A12 12 0 1 0 71 20M30 46V70M70 46V70M30 70H70M50 70V92"/>', '既 đã… lại: 既… 又… là VỪA… VỪA…', '既 already: 既… 又… means BOTH… AND…'),
+  不光: W('<path d="M26 30A9 9 0 1 0 27 30M50 30A9 9 0 1 0 51 30M74 30A9 9 0 1 0 75 30M14 74Q26 52 38 74M38 74Q50 52 62 74M62 74Q74 52 86 74"/>', '不 không + 光 chỉ: KHÔNG CHỈ.', '不 not + 光 only: NOT ONLY.'),
+  不仅: W('<path d="M14 50H46M30 34V66M56 50H88M72 34V66M22 82H80"/>', '不 không + 仅 chỉ có: KHÔNG NHỮNG.', '不 not + 仅 merely: NOT MERELY.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1694,7 +1715,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 71 */ 庭: [3, 4, 5, 6, 7, 8], 亲: [5, 6, 7, 8], 孙: [3, 4, 5], 戚: [2, 3, 4, 5, 6, 7], 俩: [2, 3, 4, 5, 6, 7, 8], 龄: [8, 9, 10, 11, 12], 童: [5, 6, 7, 8, 9, 10, 11],
   /* Stage 74 */ 堂: [8, 9, 10], 基: [8, 9, 10], 费: [5, 6, 7, 8], 暑: [0, 1, 2, 3], 预: [4, 5, 6, 7, 8, 9],
   /* Stage 75 */ 话: [2, 3, 4, 5, 6, 7], 语: [2, 3, 4, 5, 6, 7, 8], 词: [2, 3, 4, 5, 6], 译: [2, 3, 4, 5, 6], 流: [3, 4, 5, 6, 7, 8, 9], 释: [7, 8, 9, 10, 11], 例: [2, 3, 4, 5, 6, 7], 利: [5, 6], 别: [5, 6], 案: [0, 1, 2, 3, 4, 5], 举: [6, 7, 8],
-  /* Stage 78 */ 填: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 材: [4, 5, 6], 符: [6, 7, 8, 9, 10], 证: [2, 3, 4, 5, 6], 歉: [10, 11, 12, 13], 扰: [3, 4, 5, 6], };
+  /* Stage 78 */ 填: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 材: [4, 5, 6], 符: [6, 7, 8, 9, 10], 证: [2, 3, 4, 5, 6], 歉: [10, 11, 12, 13], 扰: [3, 4, 5, 6],
+  /* Stage 79 */ 志: [3, 4, 5, 6], 章: [5, 6, 7, 8, 9, 10], 篇: [6, 7, 8, 9], 阅: [3, 4, 5, 6, 7, 8, 9], 幅: [7, 8, 9, 10, 11], 既: [5, 6, 7, 8], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

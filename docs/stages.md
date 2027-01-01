@@ -88,6 +88,7 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 76 | [The exam nobody failed](../design/stage-76-plan.md) | [land4stage76](../src/stages/land4stage76.ts) | [exam](../src/world/exam.ts) | [exam](../data/stages/exam_lines.json) | [land4stage76](../tests/integration/land4stage76.spec.ts) | rv_s76a, rv_s76b, rv_s76c |
 | 77 | [An interview with a machine](../design/stage-77-plan.md) | [land4stage77](../src/stages/land4stage77.ts) | [interview](../src/world/interview.ts) | [interview](../data/stages/interview_lines.json) | [land4stage77](../tests/integration/land4stage77.spec.ts) | rv_s77a, rv_s77b, rv_s77c |
 | 78 | [The form with no second line](../design/stage-78-plan.md) | [land4stage78](../src/stages/land4stage78.ts) | [formdesk](../src/world/formdesk.ts) | [formdesk](../data/stages/formdesk_lines.json) | [land4stage78](../tests/integration/land4stage78.spec.ts) | rv_s78a, rv_s78b, rv_s78c |
+| 79 | [A story with two authors](../design/stage-79-plan.md) | [land4stage79](../src/stages/land4stage79.ts) | [magazine](../src/world/magazine.ts) | [magazine](../data/stages/magazine_lines.json) | [land4stage79](../tests/integration/land4stage79.spec.ts) | rv_s79a, rv_s79b, rv_s79c |
 <!-- /stages -->
 
 ## What to open next

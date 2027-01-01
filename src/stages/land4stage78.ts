@@ -672,7 +672,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Nhấc tờ đơn lên, bên dưới là tờ giấy than. Ô thứ hai in mất, mà giấy than vẫn giữ đủ hai tên, trong đó có 回声村. “你看，下面还有一张纸！”', 'Under the form lies a carbon sheet. The printer lost the second box, but the carbon kept both names, and one of them is 回声村. “你看，下面还有一张纸！”'),
   }))),
   rv_s78c_end: room({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(DESK_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s79a_intro', watch: () => ROOM, card: () => wonCard(DESK_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s78a_intro') }],
     enter: () => { show('dkcarbon', -2.6, -3.8, .95); rui(-.1, -2.7, { r: .1, mood: 'cheer' }); clerk(1.8, -2.6, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...DESK_C); sfx.win(); later(.6, () => say(lineOf('rv_s78_names'))); },
     say: V('一个村，两个名字: một làng, hai tên. Góc giấy than ghi bài báo của người trưởng bưu cục cuối cùng. Chơi lại, hay nghỉ ở đây?', '一个村，两个名字: one village, two names. A corner of the carbon points to an article by the last postmaster. Play again, or rest here?'),
