@@ -9,11 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 69, Read that line again | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 68 (`rv_s68c_end -> rv_s69a_intro`, [plan](design/stage-69-plan.md)): the build, the unit tests, the browser tests of Stages 68 to 73 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s69c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 70, The witness in the mirror | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 69 (`rv_s69c_end -> rv_s70a_intro`, [plan](design/stage-70-plan.md)): the build, the unit tests, the browser tests of Stages 68 to 73 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s70c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 71, A family of postmarks | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 70 (`rv_s70c_end -> rv_s71a_intro`, [plan](design/stage-71-plan.md)): the build, the unit tests, the browser tests of Stages 68 to 73 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s71c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 72, A toast with an empty glass | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 71 (`rv_s71c_end -> rv_s72a_intro`, [plan](design/stage-72-plan.md)): the build, the unit tests, the browser tests of Stages 68 to 73 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s72c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 73, A bell in a dream | doing | Claude, scheduled, 2027-01-01 | Built and connected after Stage 72 (`rv_s72c_end -> rv_s73a_intro`, [plan](design/stage-73-plan.md)): the build, the unit tests, the browser tests of Stages 68 to 73 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s73c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 74, The child after the bell | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-sbvqjn` ([plan](design/stage-74-plan.md)), with the Stage 73 branch merged in: three chapters, 20 new words, voices. The build and the 195 unit tests pass there, and so do the browser tests of Stages 73 and 74 and the story test (415 together). Waiting its turn: connects after Stage 73, whose `rv_s73c_end` must lead on to `rv_s74a_intro`; add its three chapters to the story test then. Stage 75 is entered from `rv_s74c_end`. New: `src/world/rollcall.ts`, and `tools/voice/make_voice.py` says 教学 as jiàoxué and 教汉语 with jiāo. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone, how hard it is to play |
 | Stage 75, Two ways to say home | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-vr3iyp-stage-75` ([plan](design/stage-75-plan.md)), which starts from the Stage 74 branch: three chapters, 20 new words, voices. The build and the 196 unit tests pass there, and so do its 177 browser tests, those of Stage 74 and the story test (the story test does not play this stage yet, as it is not linked). Waiting its turn: connects after Stage 74, whose `rv_s74c_end` must lead on to `rv_s75a_intro`; add its three chapters to the story test then. Stage 76 is entered from `rv_s75c_end`. New: `src/world/nickname.ts` and the figure `translator`. Not checked by a person: the new voice clips by ear, the Vietnamese and Hán Việt, a real phone, how hard it is to play |
 | Stage 76, The exam nobody failed | doing | Claude, 2026-12-31 | Built and tested on branch `claude/project-thread-fm6t8f` ([plan](design/stage-76-plan.md)), which starts from the Stage 72 branch: three chapters, 20 new words, voices. The build and the 194 unit tests pass there, and so do its 171 browser tests (the story test was not run, as it is not linked). Waiting its turn: connects after Stage 75, whose `rv_s75c_end` must lead on to `rv_s76a_intro`; add its three chapters to the story test then. Stage 77 is entered from `rv_s76c_end`. The figures `graduate` (grown-up Rui) and `examiner` are there for later stages. Not checked by a person: the voices, the Vietnamese, the Hán Việt, a real phone |
@@ -118,11 +113,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 66, Two prices for one packet | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 67, The weight of a shadow | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 68, The press that works overtime | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| 69, Read that line again | doing | - | See "Going on now" |
-| 70, The witness in the mirror | doing | - | See "Going on now" |
-| 71, A family of postmarks | doing | - | See "Going on now" |
-| 72, A toast with an empty glass | doing | - | See "Going on now" |
-| 73, A bell in a dream | doing | - | See "Going on now" |
+| 69, Read that line again | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 70, The witness in the mirror | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 71, A family of postmarks | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 72, A toast with an empty glass | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 73, A bell in a dream | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 74, The child after the bell | doing | - | See "Going on now" |
 | 75, Two ways to say home | doing | - | See "Going on now" |
 | 76, The exam nobody failed | doing | - | See "Going on now" |
@@ -324,7 +319,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2027-01-01, Claude, scheduled: Stages 69 to 73 are connected after Stage 68; waiting for **Test game**.
+- 2027-01-01, Claude, scheduled: Stages 69 to 73 are on `main` after Stage 68; every test passed there.
 - 2027-01-01, Claude (U01 thread): [mistake patterns](docs/upgrades/work/mistakes/README.md) are built and tested as a separate module, with a market errand for 买 and 卖. Players do not meet it yet.
 - 2027-01-01, Claude, scheduled: Stages 64 to 68 are on `main` after Stage 63; every test passed there.
 - 2027-01-01, Claude (sign-in set-up thread): sign-in is on for every player; mail goes through Brevo. Not checked on a phone.
