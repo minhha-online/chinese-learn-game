@@ -62,7 +62,7 @@ Without the first three settings a build carries no account code and progress st
 
 The free plan makes **no automatic backups**; Pro keeps 7 days of daily ones ([their page](https://supabase.com/docs/guides/platform/backups)). The save history inside the database does not protect against losing the database.
 
-The owner's private repository `chinese-learn-game-backups` takes a copy of the players project every Monday, 03:17 in Vietnam ([the job](backup-workflow.yml); the copy that runs is in that repository). Each copy is an artifact of its run, deleted after 30 days: that is also when a deleted account is gone from the backups. It needs one secret there, `BACKUP_DB_PASSWORD`: the project's database password. **State: waiting for the owner to add the secret; no copy has been taken yet.**
+The owner's private repository `chinese-learn-game-backups` takes a copy of the players project every Monday, 03:17 in Vietnam ([the job](backup-workflow.yml); the copy that runs is in that repository). Each copy is an artifact of its run, deleted after 30 days: that is also when a deleted account is gone from the backups. It needs one secret there, `BACKUP_DB_PASSWORD` or `BACKUP_DB_URL`: the project's database password, alone or inside a connection string. **State: no copy has been taken yet.**
 
 The copies hold players' mail addresses and progress. Never copy one into this repository, which is public.
 

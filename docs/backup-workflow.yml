@@ -1,6 +1,7 @@
 # A weekly copy of the players' accounts (docs/accounts-runbook.md, "Backups"). It runs as .github/workflows/backup.yml of a
 # PRIVATE repository of the owner's, never of this public one: the copy holds players' mail addresses and progress.
-# Its one secret, BACKUP_DB_PASSWORD, is the players project's database password. The job finds the server itself.
+# Its one secret, BACKUP_DB_PASSWORD (or BACKUP_DB_URL), is the players project's database password, alone or inside
+# a connection string. The job finds the server itself.
 name: Weekly backup
 
 on:
@@ -19,7 +20,7 @@ jobs:
     timeout-minutes: 15
     env:
       DO_NOT_TRACK: '1'
-      BACKUP_DB_PASSWORD: ${{ secrets.BACKUP_DB_PASSWORD }}
+      SECRET: ${{ secrets.BACKUP_DB_PASSWORD || secrets.BACKUP_DB_URL }}
       PROJECT: grlyrhvvupdamuvqosiu
       REGION: ap-southeast-1
     steps:
@@ -28,8 +29,15 @@ jobs:
           node-version: 24
       - name: Copy the accounts
         run: |
-          test -n "$BACKUP_DB_PASSWORD" || { echo '::error::The secret BACKUP_DB_PASSWORD is missing.'; exit 1; }
-          password=$(node -p 'encodeURIComponent(process.env.BACKUP_DB_PASSWORD)')
+          # The password as it goes into an address, whether the secret is the password or a whole connection string.
+          password=$(node <<'JS'
+          const secret = (process.env.SECRET || '').trim();
+          const inside = secret.match(/^postgres(?:ql)?:\/\/[^:/]+:(.*)@[^@]+$/);
+          const plain = inside ? inside[1] : /^postgres(?:ql)?:/.test(secret) ? '' : secret;
+          process.stdout.write(encodeURIComponent(plain === '[YOUR-PASSWORD]' ? '' : plain));
+          JS
+          )
+          test -n "$password" || { echo '::error::No database password in the secret BACKUP_DB_PASSWORD.'; exit 1; }
           echo "::add-mask::$password"
           # Supabase's session pooler (IPv4). A project sits on one of these; the others answer that they do not know it.
           done=
