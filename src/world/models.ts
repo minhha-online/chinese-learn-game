@@ -102,7 +102,7 @@ const FIGURES: Record<Who, () => THREE.Group> = {
 export type Kin = 'ma' | 'ba' | 'ge' | 'di' | 'jie' | 'mei';
 const gown = [[.001, .06], [.44, .06], [.34, .5], [.26, .92], [.28, 1.1], [.2, 1.24], [.001, 1.26]];
 /** People of the later stages, who are no part of Pigsy's family. */
-export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'guide' | 'forecaster';
+export type Folk = 'mama' | 'tailor' | 'teacher' | 'doctor' | 'keeper' | 'daughter' | 'grandson' | 'an' | 'porter' | 'tian' | 'yu' | 'cook' | 'chemist' | 'granny' | 'grandpa' | 'sister' | 'swimmer' | 'attendant' | 'seller' | 'cyclist' | 'carman' | 'clerk' | 'mover' | 'chef' | 'baker' | 'ranger' | 'panda' | 'gardener' | 'principal' | 'messenger' | 'librarian' | 'runner' | 'nurse' | 'painter' | 'linsis' | 'editor' | 'manager' | 'townclerk' | 'visitor' | 'lin' | 'headmaster' | 'likeness' | 'conductor' | 'clockmaker' | 'officer' | 'groundcrew' | 'innkeeper' | 'courier' | 'guide' | 'forecaster' | 'teaseller';
 const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
   ma: { size: 1, make() {
     const { g, b, h } = person({ id: 'ma', long: 1, wide: .3, shape: gown, coat: cloth('ma', '#b4476b', '#f6c6d0', 'petal', 6, 4), legs: C.cream, cuff: C.cream, sleeve: 0xb4476b, skin: 0xfbd9b8, belt: [C.gold, .29, .86], mood: .02 });
@@ -429,6 +429,13 @@ const KIN: Record<Kin | Folk, { size: number; make: () => THREE.Group }> = {
     M(b, ball(.24, 14), 0x257570, 0, 1.02, -.22, 0, 0, 0, [1.3, .9, .7]); M(b, box(.05, .7, .03), C.gold, 0, .78, .34, -.1); M(b, tube(.08, .08, .4, 14), 0xbfe0f5, .42, .62, .28); M(b, tube(.07, .07, .14, 12), 0x3aa0ff, .42, .5, .28); M(b, tube(.1, .09, .05, 14), C.dark, .42, .84, .28);
     M(h, ball(.38, 22), 0xa8a4b0, 0, .38, -.07); M(h, ball(.17, 14), 0xa8a4b0, 0, .72, -.14); M(h, tube(.015, .015, .3, 6), C.gold, 0, .74, -.14, 0, 0, 1.2);
     for (const s of [-1, 1]) { M(h, ring(.1, .016, 18), C.dark, s * .14, .29, .36); M(h, ball(.055, 10), 0xf39a94, s * .22, .17, .29, 0, 0, 0, [1, .7, .4]); } M(h, box(.08, .016, .016), C.dark, 0, .3, .37); M(h, wire('smile3', [[-.07, .15, .33], [0, .11, .345], [.07, .15, .33]], .014), C.verm); return g;
+  } },
+  /** The tea seller of the market (Stage 65): a long leaf-green coat, a cream apron with a tea leaf on it, silver hair in a bun with a wooden pin, and a tin of tea at the belt. */
+  teaseller: { size: 1, make() {
+    const { g, b, h } = person({ id: 'teaseller', long: 1, wide: .33, shape: gown, coat: 0x6a9a3f, legs: C.cream, cuff: C.cream, sleeve: 0x6a9a3f, skin: 0xf0c49a, belt: [0x7a4a24, .32, .86], brow: 0x8a8690, mood: .03 });
+    M(b, box(.46, .7, .05), C.cream, 0, .54, .37, -.16); for (const s of [-1, 1]) M(b, ball(.09, 12), 0x3f7a34, s * .07, .64, .41, 0, 0, s * .8, [1.4, .5, .3]); M(b, tube(.1, .1, .24, 16), C.verm, .36, .74, .14); M(b, tube(.105, .105, .05, 16), C.gold, .36, .84, .14);
+    M(h, ball(.38, 22), 0xc8c4d0, 0, .38, -.08); M(h, ball(.19, 16), 0xc8c4d0, 0, .78, -.1); M(h, tube(.02, .02, .56, 8), C.wood, 0, .8, -.1, 0, 0, 1.3); M(h, ball(.05, 10), 0x3f7a34, .27, .87, -.1);
+    for (const s of [-1, 1]) M(h, ball(.055, 10), 0xf39a94, s * .21, .18, .29, 0, 0, 0, [1, .7, .4]); M(h, wire('teasmile', [[-.08, .15, .33], [0, .1, .345], [.08, .15, .33]], .015), C.verm); return g;
   } },
   /** The map seller (Stage 31): a sea-green coat, a straw hat with a paper boat on it, a grey beard, and rolled maps on the back. */
   seller: { size: 1.04, make() {

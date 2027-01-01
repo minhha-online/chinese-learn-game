@@ -92,7 +92,7 @@ The market charged the same packet to two stalls with different names.
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-65`. Run `node tools/handover/handover.mjs claim 65 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage65.ts`, focused test `tests/integration/land4stage65.spec.ts`. Put `design/stage-65-plan.md` in the first three lines of the module. Use `rv_s65_` for local dialogue and `rv_s65a_`, `rv_s65b_`, `rv_s65c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s64c_end` → `rv_s65a_intro`. Verify the live exit of Stage 64. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 64 (`rv_s64c_end -> rv_s65a_intro`).
 - **Exit** · `rv_s65c_end` → rv_s66a_intro. Let the Stage 66 owner wire the next link. Keep Rest available.
 - **Specific test** · Change the package colours and confirm the dialogue still determines the match.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

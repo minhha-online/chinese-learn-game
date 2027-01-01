@@ -592,7 +592,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Hóa đơn tính tiền một hương vị lạ. Bác đầu bếp giật mình: “这个去年春天就不卖了！” Vậy ai vừa gọi món ấy?', 'The receipt charges for a strange flavour. The cook jumps: “这个去年春天就不卖了！” So who has just ordered it?'),
   })), DAWN),
   rv_s64c_end: yard({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(MEAL_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s65a_intro', watch: () => ROOM, card: () => wonCard(MEAL_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s64a_intro') }],
     enter: () => { show('bmplate', -2.8, -4, .95); cook(-.2, -2.7, { r: .2, mood: 'cheer' }); pig(1.7, -2.5, { r: -.2, mood: 'cheer' }); place(4.9, .6); tomorrow(...MEAL_C); sfx.win(); later(.6, () => say(lineOf('rv_s64_spring'))); },
     say: V('Hóa đơn đòi tiền một hương vị đã biến mất từ mùa xuân năm ngoái. Hôm khác mình đi tìm hương vị ấy nhé!', 'The receipt charges for a flavour that vanished last spring. Another day we’ll go and look for it!'),
