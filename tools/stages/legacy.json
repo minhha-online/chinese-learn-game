@@ -82,5 +82,6 @@
   "82": {"world":["src/world/backstage.ts"],"lines":["data/stages/backstage_lines.json"],"tests":["tests/integration/land4stage82.spec.ts"]},
   "83": {"world":["src/world/onair.ts"],"lines":["data/stages/onair_lines.json"],"tests":["tests/integration/land4stage83.spec.ts"]},
   "84": {"world":["src/world/weatherboard.ts"],"lines":["data/stages/weatherboard_lines.json"],"tests":["tests/integration/land4stage84.spec.ts"]},
-  "85": {"world":["src/world/relay.ts"],"lines":["data/stages/relay_lines.json"],"tests":["tests/integration/land4stage85.spec.ts"]}
+  "85": {"world":["src/world/relay.ts"],"lines":["data/stages/relay_lines.json"],"tests":["tests/integration/land4stage85.spec.ts"]},
+  "86": {"world":["src/world/grove.ts"],"lines":["data/stages/grove_lines.json"],"tests":["tests/integration/land4stage86.spec.ts"]}
 }

@@ -629,7 +629,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Người trực đài lần theo đường dây ra rừng. Hôm đứt sóng, một cành cây đã mọc đè lên dây.', 'The operator follows the line into the woods. On the day of the gap, a branch had come down across it.'),
   }))),
   rv_s85c_end: hall({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(RELAY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s86a_intro', watch: () => ROOM, card: () => wonCard(RELAY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s85a_intro') }],
     enter: () => { spread.delete('zrathlete'); show('zrpath', -3, -3.4, 1); show('zrsitter', -.8, -3.2, .9); operator(1.2, -2.6, { r: -.2, mood: 'cheer' }); coach(2.8, -2.7, { r: -.3 }); place(5, .7); tomorrow(...RELAY_C); sfx.win(); },
     say: V('Người trực đài gửi bức vẽ con đường rừng. Cái gì đang mọc đè lên đường dây? Chơi lại chặng này, hay nghỉ ở đây?', 'The operator sends a drawing of the forest path. What is growing across the line? Play this stage again, or rest here?'),

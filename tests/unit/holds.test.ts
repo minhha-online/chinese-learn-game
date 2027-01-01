@@ -247,4 +247,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['收听', '听'], ['网址', '地址'], ['网页', '网站'], ['网购', '购物'], ['线上', '网上'], ['信息', '消息'], ['转发', '发送'], ['判断', '决定']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['线上', '线下'], ['记者', '听众'], ['网页', '网址'], ['网友', '网购'], ['密码', '扫码'], ['假', '真'], ['广播', '广告']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the wood on the wire (Stage 86)', () => {
+    for (const [a, b] of [['大自然', '自然'], ['森林', '树林'], ['植物', '树'], ['鲜花', '花'], ['身', '身体'], ['亮', '光'], ['多数', '多']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['种:hsk4_0954', '种'], ['活', '死'], ['少见', '多数'], ['叶子', '棵'], ['生命', '保护'], ['落', '吸引']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });

@@ -1774,6 +1774,28 @@ export const PICTURES: Record<string, Picture> = {
   往往: W('<path d="M14 30H74M60 18L76 30L60 42M14 68H74M60 56L76 68L60 80M84 22V38M84 60V76"/>', '往 đi qua, lặp lại: THƯỜNG HAY.', '往 again and again: OFTEN, as a rule.'),
   // Stage 83, The station that hears itself (HSK 4).
   // Stage 79, A story with two authors (HSK 4).
+  // Stage 86, A forest on the wire (HSK 4).
+  大自然: W('<path d="M4 70L30 24L48 54L62 34L96 70ZM76 12A9 9 0 1 0 77 12M4 82Q16 74 28 82Q40 90 52 82Q64 74 76 82Q88 90 96 82"/>', '大 lớn + 自然 tự nhiên: THIÊN NHIÊN.', '大 great + 自然 natural: all of NATURE.'),
+  自然: W('<path d="M50 90V44M50 62Q26 62 22 38Q46 38 50 62M50 50Q74 50 78 26Q54 26 50 50M30 90H70"/>', '自 tự mình + 然 như thế: TỰ NHIÊN.', '自 by itself + 然 so: NATURAL.'),
+  森林: W('<path d="M50 6L30 36H70ZM50 26L26 56H74ZM50 56V66M24 48L8 76H40ZM24 76V90M76 48L60 76H92ZM76 76V90"/>', '森 ba cái cây + 林 hai cái cây: RỪNG.', '森 three trees + 林 two trees: a FOREST.'),
+  树林: W('<path d="M28 14A18 18 0 1 0 29 14M28 50V88M72 14A18 18 0 1 0 73 14M72 50V88M10 88H90"/>', '树 cây + 林 hai cái cây: RỪNG CÂY nhỏ.', '树 a tree + 林 two trees: a WOOD.'),
+  棵: P('<path d="M50 10A24 24 0 1 0 51 10M50 58V84M30 90Q50 78 70 90M50 74L38 64"/>', '木 cây + 果 quả: từ đếm CÂY.', '木 wood + 果 a fruit: the word that counts TREES.'),
+  植物: W('<path d="M28 60H72L66 90H34ZM50 60V28M50 44Q30 44 26 24Q46 24 50 44M50 36Q70 36 74 14Q54 14 50 36"/>', '植 trồng + 物 vật: THỰC VẬT.', '植 to plant + 物 a thing: a PLANT.'),
+  叶子: W('<path d="M50 8Q88 34 50 78Q12 34 50 8M50 24V94M50 42L64 32M50 42L36 32M50 58L64 48M50 58L36 48"/>', '叶 lá + 子: chiếc LÁ.', '叶 a leaf + 子: a LEAF.'),
+  '种:hsk4_0954': P('<path d="M8 62H92M20 76H28M46 80H54M72 76H80M50 62V36M50 48Q36 48 32 34Q48 34 50 48M50 42Q64 42 68 28Q52 28 50 42M50 24V6M42 16L50 24L58 16"/>', '禾 lúa + 中, đọc zhòng: đặt mầm xuống đất, TRỒNG. (zhǒng là loại.)', '禾 grain + 中, read zhòng: a seedling goes into the earth, to PLANT. (zhǒng is a kind.)'),
+  鲜花: W('<path d="M50 14A12 12 0 1 0 51 14M26 26A11 11 0 1 0 27 26M74 26A11 11 0 1 0 75 26M50 38V60M30 48L46 62M70 48L54 62M34 58H66L56 92H44Z"/>', '鲜 tươi + 花 hoa: HOA TƯƠI.', '鲜 fresh + 花 flowers: FRESH FLOWERS.'),
+  保护: W('<path d="M50 6Q68 18 86 18Q88 66 50 94Q12 66 14 18Q32 18 50 6M34 48L46 62L68 36"/>', '保 giữ + 护 che chở: BẢO VỆ.', '保 to keep + 护 to guard: to PROTECT.'),
+  身: P('<path d="M50 8A11 11 0 1 0 51 8M50 30V60M50 38L26 54M50 38L74 54M50 60L34 92M50 60L66 92"/>', 'hình một người bụng to nhìn nghiêng: THÂN mình.', 'a person with a big belly, from the side: the BODY.'),
+  活: P('<path d="M50 92V40M50 56Q26 56 20 32Q46 32 50 56M50 44Q74 44 80 20Q54 20 50 44M14 82Q20 74 14 66Q8 74 14 82M86 82Q92 74 86 66Q80 74 86 82"/>', '氵 nước + 舌 lưỡi: có nước uống thì SỐNG.', '氵 water + 舌 a tongue: whoever drinks is ALIVE.'),
+  生命: W('<path d="M50 88Q8 58 12 32Q18 12 36 16Q46 18 50 30Q54 18 64 16Q82 12 88 32Q92 58 50 88M20 48H36L44 34L54 62L62 48H80"/>', '生 sinh ra + 命 mạng: SINH MỆNH.', '生 to be born + 命 a life: LIFE.'),
+  死: P('<path d="M50 90V46Q50 24 68 26Q82 30 80 48M80 48A8 8 0 1 0 81 48M50 70Q36 66 30 80M36 90H64M24 58L32 62"/>', '歹 xương tàn + 匕: CHẾT.', '歹 bones + 匕: to DIE, DEAD.'),
+  落: P('<path d="M60 6Q84 24 60 48Q36 24 60 6M60 18V58M30 14Q22 24 30 34M18 30Q10 42 20 52M50 66V86M40 78L50 88L60 78M12 94H88"/>', '艹 cây cỏ + 洛: lá RƠI xuống.', '艹 plants + 洛: the leaves FALL.'),
+  光: P('<path d="M50 30A18 18 0 1 0 51 30M50 6V18M50 78V92M8 48H22M78 48H92M20 18L30 28M80 18L70 28M20 78L30 68M80 78L70 68"/>', 'ngọn lửa trên đầu một người: ÁNH SÁNG.', 'a fire over a person’s head: LIGHT.'),
+  亮: P('<path d="M36 66Q24 52 26 36Q30 14 50 14Q70 14 74 36Q76 52 64 66ZM38 76H62M42 86H58M50 2V6M10 36H16M84 36H90M20 10L24 14M80 10L76 14"/>', '高 cao, bớt đi, + 几: đèn trên cao thì SÁNG.', 'the top of 高, high, + 几: a lamp up high is BRIGHT.'),
+  吸引: W('<path d="M20 14V50Q20 82 50 82Q80 82 80 50V14H62V50Q62 64 50 64Q38 64 38 50V14ZM20 28H38M62 28H80M50 20V44M42 28L50 20L58 28"/>', '吸 hút + 引 kéo: THU HÚT.', '吸 to draw in + 引 to pull: to ATTRACT.'),
+  少见: W('<path d="M44 12A32 32 0 1 0 45 12M68 68L92 92M44 28L50 40L62 42L53 50L56 62L44 56L32 62L35 50L26 42L38 40Z"/>', '少 ít + 见 thấy: HIẾM THẤY.', '少 few + 见 to see: seldom seen, RARE.'),
+  多数: W('<path d="M14 86V48M14 48V30M34 86V48M34 48V24M54 86V48M54 48V30M80 86V62M6 48H22M26 48H42M46 48H62M72 62H88M6 92H62M72 92H88"/>', '多 nhiều + 数 số: phần nhiều, ĐA SỐ.', '多 many + 数 a number: the greater number, MOST.'),
+  // Stage 79, A story with two authors (HSK 4).
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -1854,7 +1876,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 82 */ 剧: [8, 9], 泼: [3, 4, 5, 6, 7], 默: [12, 13, 14, 15],
   /* Stage 83 */ 线: [3, 4, 5, 6, 7], 频: [7, 8, 9, 10, 11, 12], 断: [7, 8, 9, 10],
   /* Stage 84 */ 鼻: [6, 7, 8, 9, 10, 11, 12, 13], 胳: [4, 5, 6, 7, 8, 9], 肤: [4, 5, 6, 7], 肚: [4, 5, 6], 护: [3, 4, 5, 6], 针: [5, 6], 咳: [3, 4, 5, 6, 7, 8], 嗽: [10, 11, 12, 13], 痛: [5, 6, 7, 8, 9, 10, 11], 伤: [2, 3, 4, 5],
-  /* Stage 85 */ 健: [2, 3, 4, 5, 6, 7, 8, 9], 汗: [3, 4, 5], 强: [3, 4, 5, 6, 7, 8, 9, 10, 11], 松: [4, 5, 6, 7], 养: [5, 6, 7, 8], 坏: [3, 4, 5, 6], 懒: [0, 1, 2], 偶: [2, 3, 4, 5, 6, 7, 8, 9, 10], 往: [3, 4, 5, 6, 7], };
+  /* Stage 85 */ 健: [2, 3, 4, 5, 6, 7, 8, 9], 汗: [3, 4, 5], 强: [3, 4, 5, 6, 7, 8, 9, 10, 11], 松: [4, 5, 6, 7], 养: [5, 6, 7, 8], 坏: [3, 4, 5, 6], 懒: [0, 1, 2], 偶: [2, 3, 4, 5, 6, 7, 8, 9, 10], 往: [3, 4, 5, 6, 7],
+  /* Stage 86 */ 森: [4, 5, 6, 7, 8, 9, 10, 11], 棵: [4, 5, 6, 7, 8, 9, 10, 11], 植: [4, 5, 6, 7, 8, 9, 10, 11], 命: [3, 4, 5, 6, 7], 落: [6, 7, 8, 9, 10, 11], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
