@@ -224,8 +224,8 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [P3.3 · Clues at real village places](docs/word-review-plan.md#p33) | Claude (exploration thread), 2027-01-02 | doing | Pushed, **switched off** (`?clues=on`), waiting for **Test game**. The bench has no place in the village, so its clue keeps to the buttons. Not checked: a person, a real phone |
 | [P3.4 · Decide whether to expand](docs/word-review-plan.md#p34) | Claude (exploration thread), 2027-01-02 | blocked | The [observer's sheet](docs/exploration/pilot.md) and both ways of doing the errand are ready. Waits for about ten consenting beginners. P3.5 (the riverside path) and P4 wait for this |
 | [P4–P12 · Exploration roadmap](docs/word-review-plan.md#exploration-roadmap) | Codex, 2027-01-02 | on main | Plan only (`85b2e19`). Follow P3.4 and P3.5 before extending the route. Reuse finished work and check the [phase dependencies](docs/word-review-plan.md#exploration-roadmap) before claiming implementation. |
-| [P5.1 · Inspect village objects](docs/word-review-plan.md#p5) | Claude (exploration thread), 2027-01-02 | doing | Pushed, **switched off** (`?look=on`), waiting for **Test game**. A tap on five village things shows and says their words. Not checked on a real phone. P5.2 is next. |
-| [P5.2 · Enter and leave the tea shop](docs/word-review-plan.md#p5) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
+| [P5.1 · Inspect village objects](docs/word-review-plan.md#p5) | Claude (exploration thread), 2027-01-02 | doing | Pushed, **switched off** (`?look=on`), waiting for **Test game**. A tap on five village things shows and says their words. Not checked on a real phone. |
+| [P5.2 · Enter and leave the tea shop](docs/word-review-plan.md#p5) | Claude (exploration thread), 2027-01-02 | doing | Pushed, **switched off** (`?shop=on`), waiting for **Test game**. A house beside the tea stall is a tea shop: look at five things, pour 茶 or 水, carry it to the table. Not checked on a real phone. |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude (upgrade thread), 2027-01-01 | on main | `tools/data/grammar.schema.json` and `topics.schema.json`, with samples; the checker reads them by file name. Rules in `AGENTS.md` under "Writing data". Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2). Checked: its 8 tests and all word lists pass. Not checked: on real grammar data |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
@@ -311,6 +311,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Claude (exploration thread): a tea shop to walk into beside the tea stall (P5.2), **switched off**.
 - 2027-01-02, Claude (exploration thread): looking at a thing in the village shows its word (P5.1), **switched off**; edge arrows no longer cover the panel.
 - 2027-01-02, Claude (exploration thread): P3.1 fixes the first listening test on a phone; Tea for Two (P3.2) and walking the lantern's clues (P3.3) are in the game, **switched off**; the sheet for watching beginners (P3.4) is ready. Waiting for **Test game**.
 - 2027-01-02, Codex added [P4–P12](docs/word-review-plan.md#exploration-roadmap) to the existing exploration plan. The P3.1 assignment remains with its current owner. Documentation only.
@@ -320,4 +321,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude, scheduled: Stages 89 to 93 are on `main` after Stage 88; every test passed there (one part re-run after it hit the time limit).
 - 2027-01-01, Claude (E01A thread): the ten learning upgrades are live for every player; **Test game** passed (`de42fc21`). Not checked on a real phone.
 - 2027-01-01, Claude, scheduled: Stages 84 to 88 are on `main` after Stage 83; every test passed there.
-- 2027-01-01, Claude (E01A thread): the ten learning upgrades are switched **on for everyone** (the person: "open all"); 633 browser tests passed here, waiting for **Test game**.
