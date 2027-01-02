@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Runs only the browser tests of what changed since main: npm run test:changed (add --list to see them without running).
-// Test game on GitHub still runs them all, and only that lets the official game go out.
+// Test game on GitHub picks the same way (plan.mjs) and runs them all every night; only a passing push lets the official game go out.
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { specsFor } from './specs.mjs';
