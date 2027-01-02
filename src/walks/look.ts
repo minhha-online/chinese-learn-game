@@ -6,7 +6,7 @@ import { book } from '../content/content';
 import type { Both } from '../game/types';
 import { addButtons, onLook, paintPanel } from '../play/panel';
 import { V, paint, q, save, type Target } from '../play/play';
-import { addOffer } from '../stages/square';
+import { addOffer } from './offers';
 import { switchedOn } from './flag';
 import objects from './objects.json';
 

@@ -2,7 +2,7 @@
 import './dialogue.css';
 import type { Greeting } from './select';
 
-const NAMES = { villager: { vi: 'Dân làng', en: 'Villager' }, merchant: { vi: 'Người bán hàng', en: 'Merchant' }, guide: { vi: 'Người dẫn đường', en: 'Guide' } };
+const NAMES = { villager: { vi: 'Dân làng', en: 'Villager' }, merchant: { vi: 'Người bán hàng', en: 'Merchant' }, guide: { vi: 'Người dẫn đường', en: 'Guide' }, seller: { vi: 'Bà bán trà', en: 'Tea seller' } };
 const CLOSE = { vi: 'Đóng', en: 'Close' };
 
 export function showGreeting(parent: HTMLElement, g: Greeting, lang: 'vi' | 'en', closed: () => void = () => {}): () => void {

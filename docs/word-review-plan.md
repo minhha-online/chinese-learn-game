@@ -208,6 +208,9 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 
 **Pass when** both schedules work offline, the person remains reachable after a time change, and switching accounts clears the previous player’s greeting. Missing a day costs no progress. A villager never interrupts a test or blocks the main route.
 
+**P6 built, switched off** ([try it](https://minhha-online.github.io/chinese-learn-game/?seller=on), on a save that is at rest in the village). The tea seller stands by the tea table in the morning (早上) and under the old tree in the evening (晚上). The riverside landing is not built (P3.5), so the old tree stands in for it. A button changes the time, and the village's line says where she is. A tap on her walks there and shows a greeting with pinyin and meaning. Sharing a cup is remembered in the save (`cup_shared`), and her next line asks you in for tea. During a village errand she stays at the table. Her three lines are in [cards.ts](../src/upgrades/dialogue/cards.ts) (`SELLER_CARDS`), drafts with no voice. The code is [seller.ts](../src/walks/seller.ts), the check is [seller.spec.ts](../tests/integration/seller.spec.ts). The first time comes from the clock: before 14:00 is morning. Not checked: offline on a real phone, a real account switch, and the new Vietnamese.
+
+
 ### P7
 
 **Personalized errands and review.** Let a player pick a purpose for the walk. For example, a customer asks for two buns after the market story. Another player who often confuses 买 and 卖 can help the seller decide who pays.
@@ -218,12 +221,23 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 
 **Pass when** the same history and available content produce a reproducible offer offline. Test a first visit, no due words, an unavailable speaker, an expired route, hints, interruption and repeated delivery. A completed answer is recorded once.
 
+**P7 checked, 2027-01-02: mostly there already, as Today's practice** (the T key in the village). Nothing new was built. [missions.spec.ts](../tests/integration/missions.spec.ts) and [upgrade_x02.spec.ts](../tests/integration/upgrade_x02.spec.ts) passed, 18 tests.
+
+- **P7.1:** [recommend.ts](../src/learning/recommend.ts) picks from due and often missed words, the goal, the minutes and what the player can do, offers one errand with its reason and one beside it, and has “Not today”.
+- **P7.2:** [The village errands](../src/missions/village.ts) include fetching what is asked (水 or 茶), catching the lying sign (水, 茶, 包子) and writing 水 into the well. A wrong thing gets a reaction and another try, and walking freely stays open.
+- **P7.3:** Answers go through the game's usual grading once, and hinted answers are kept apart.
+- **Not there:** an order with a number (two buns), an errand that fetches, delivers and comes back, places other than the village, and the next-day comparison, which needs real players.
+
+
 ### P8
 
 **Chinese abilities and environmental puzzles.** Let the world show a character’s meaning. A player who used 水 at the well can fill a dry channel to float a boat. This gives the word a new use beyond the P3 vessel.
 
 - **P8.1 First puzzle.** Reuse [transformations](../src/stages/mountain.ts), [weather effects](../src/stages/cloud.ts) or [word combinations](../src/stages/workshop.ts) where suitable. Offer familiar characters as choices, with optional guided writing. Preview the effect and allow reset. A playful wrong effect must leave a solvable puzzle.
+  P8.1 built on 2027-01-02, **switched off** (`?channel=on`): a dry channel by the village gate with a boat stuck in it ([code](../src/walks/channel.ts), [tests](../tests/integration/channel.spec.ts)). 水 fills it and floats the boat, 茶 only wets the bottom, 火 (offered once the word was met) only smokes. Reset and going back work at any moment, and nothing is saved. Left out: guided writing, because the writing pad counts towards mastery.
 - **P8.2 More uses.** After the relevant words have been taught, try 开 on a gate, 大 and 小 on a bridge piece, then 上 and 下 on a platform. Define each target’s allowed actions, prerequisites, reversible effect and safe standing point. Let players bypass optional puzzles. Keep story locks authoritative.
+
+  P8.2 built on 2027-01-02, **switched off** (`?abilities=on`): a garden gate for 开 and 关, a bridge stone for 大 and 小, and a lantern stand for 上 and 下, beside the channel inside the village gate ([code](../src/walks/abilities.ts), [tests](../tests/integration/abilities.spec.ts)). A thing is offered only once the character that solves it was met. The player looks from the side and never stands on what moves. Nothing is saved and no story door is touched.
 
 **Pass when** the puzzle can be solved with touch and keys, the visible result works with sound off and reduced motion, and repeated activation or exit during motion cannot trap the player, change a story flag or award mastery.
 
@@ -233,6 +247,8 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 
 - **P9.1 Find.** Reuse the lantern’s hint, alternate action and return flow. Give each treasure a stable ID, source, picture, word links and discovery condition. Keep the water cup and other temporary delivery props local to the errand.
 - **P9.2 Keep.** Start with one collectible and a small view to inspect, filter and replay its name. Derive ownership from existing achievements when possible. For new permanent items, agree on versioned defaults, migration and conflict handling with the [save and sync owners](accounts-and-personal-paths.md). Grant each unique item once per player. Keep previous awards if the feature is disabled.
+
+  P9 built on 2027-01-02, **switched off** (`?keepsake=on`): an old sign inside the village gate says 大树后面有花, the player walks behind the old tree (or picks the place with buttons), finds a painted tile and may keep it ([code](../src/walks/keepsake.ts), [tests](../tests/integration/keepsake.spec.ts)). The journal then shows a keepsake box with the tile and its two words to hear, also with the switch off. Keeping writes one key in the save, `at.keep_tile`, so it counts once for one player; an old save has an empty box. A filter is left out until there is more than one keepsake. Not checked: two real devices and two accounts.
 
 **Pass when** an old save opens with the expected collection, the same treasure earned offline on two devices appears once after reconciliation, and switching users reveals no other collection. Test interrupted pickup, repeat visits and missing artwork. Story items, ribbons and word grades stay independent.
 
@@ -247,6 +263,8 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 | P10.3 Farming | Choose a seed, water a plot and harvest the requested amount | Vary color or count once known. Finish in one visit without waiting for a real day. |
 | P10.4 Fishing | At the landing, select a catch by size or number | Use 大 or 小 once known. Offer an untimed tap or keyboard choice and release the wrong fish. |
 
+P10.1 built on 2027-01-02, **switched off** (`?order=on`): the player minds a bun stall in the village, a buyer asks for one, two or three 包子, and a wrong count can be put right ([code](../src/walks/order.ts), [tests](../tests/integration/order.spec.ts)). It uses its own counter in the village, so the market's story and coins are untouched. Nothing is saved or graded. Not checked: the three order sentences have no recorded voice and use the device's voice. P10.2 to P10.4 are open; P10.4 also waits for the landing (P3.5).
+
 **Implementation and checks.** Reuse P7 eligibility and P5 objects. Start with session-only supplies. Use P9 for a souvenir if it adds a reason to revisit. Allow direct access to each available activity so cooking never requires farming. Test out-of-order actions, an empty basket, repeated orders, interrupted play and the same word used differently the next day. Avoid rewarding repeated easy taps with learning progress.
 
 ### P11
@@ -254,6 +272,7 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 **A personal room and the ink companion.** Practice location words by putting a collected tile on a table or beside a window. Return later to find the room as it was.
 
 - **P11.1 Home.** Reuse P5’s doorway and P9’s ownership rules. Start with one room, three named positions and a reset option. Support tap-to-place, keyboard selection and an undo action. Store stable item and position IDs, independent of screen size. Keep the path to the door clear.
+  P11.1 built on 2027-01-02, **switched off** (`?home=on`): the house with the 家 sign is the player's room, where the painted tile of P9 goes on the table, beside the window or under the chair, with undo and putting it away ([code](../src/walks/home.ts), [tests](../tests/integration/home.spec.ts)). It saves one key, `at.home_tile`; the tile stays owned whatever happens in the room, and a place no longer known leaves it in its box. Not checked: sync between two real devices.
 - **P11.2 Companion.** Extend the [ink companion](../src/upgrades/companion/evolution.ts) with an optional greeting, a request to find a familiar object and a choice of appearance from earned forms. Use its current growth rules and hide setting. A silent companion, hidden companion or short screen must leave every activity available. Optional care never decays while the player is away.
 
 **Pass when** room changes survive reload and supported sync, a removed asset leaves its slot recoverable, and resetting furniture preserves earned objects. Test rotation, reduced motion, an old save and a second player on the same device. Decorating and care do not change retention.

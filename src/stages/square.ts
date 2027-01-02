@@ -24,6 +24,7 @@ import { villageProps } from '../upgrades/integration/x03/village';
 import { friends } from '../upgrades/integration/x03/friends';
 import { hanziGeo } from '../world/models';
 import { leftOut } from '../world/picnic';
+import { offers } from '../walks/offers';
 
 /** What has changed in the square: how full the well is, whether the word is being carried. */
 const now = { wet: 0, carry: false, bowl: false };
@@ -116,16 +117,6 @@ function byTree(): Target[] {
   ];
 }
 function note(text: ReturnType<typeof V>, o: { x: number; z: number; reach: number }, word?: string): void { q.note = { text, word, x: o.x, z: o.z, reach: o.reach }; if (word) { say(word); seen(word); } sfx.good(); paint(); }
-/** An optional walk of the village (src/walks/): its places are marked below the story's own, in place of what stood on the same
- *  spot, and its line follows what Wukong says about the open doors. */
-export interface Offer {
-  places?: () => Target[]; line?: () => ReturnType<typeof V> | null;
-  /** Things that only show a prompt from near them (P5.1). Each takes the place of a marker on the same spot, and they are
-   *  listed after everything else, so they never crowd out a place of the story. */
-  looks?: () => Target[];
-}
-const offers: Offer[] = [];
-export function addOffer(o: Offer): void { offers.push(o); }
 /** What Wukong says when nothing of the story waits. */
 function resting(): ReturnType<typeof V> {
   const more = offers.map(o => o.line?.()).find(Boolean), vi = `Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, en = `Open doors: ${openOnes()}. Go in, or wander around the village.`;
