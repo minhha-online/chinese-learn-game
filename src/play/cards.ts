@@ -1972,6 +1972,27 @@ export const PICTURES: Record<string, Picture> = {
   主意: W('<path d="M50 14A24 24 0 0 1 64 58V68H36V58A24 24 0 0 1 50 14M38 76H62M42 84H58M12 38H20M80 38H88M20 12L26 18M80 12L74 18"/>', '主 chính + 意 ý: SÁNG KIẾN.', '主 main + 意 thought: an IDEA, a plan.'),
   积极: W('<path d="M52 16A9 9 0 1 0 53 16M50 36L34 48L18 40M50 36L66 50L84 42M50 36L46 60L64 72L58 90M46 60L30 72L14 70M78 12V26M71 19H85"/>', '积 tích góp + 极 cực: TÍCH CỰC.', '积 to build up + 极 utmost: ACTIVE, keen.'),
   共同: W('<path d="M8 40L34 56L50 48L66 56L92 40M34 56L50 70L66 56M50 48V26M50 26L38 14M50 26L62 14M20 84H80"/>', '共 chung + 同 cùng: CÙNG NHAU.', '共 shared + 同 the same: JOINT, TOGETHER.'),
+  // Stage 102, Lanterns on the night shift (HSK 4).
+  夜: W('<path d="M58 14A34 34 0 1 0 86 62A28 28 0 0 1 58 14M14 20H26M20 14V26M80 26H90M85 21V31"/>', '亠 mái nhà, 亻 người, 夕 buổi tối: ĐÊM.', '亠 a roof, 亻 a person, 夕 evening: NIGHT.'),
+  夜晚: W('<path d="M10 90V46H34V90M42 90V30H66V90M74 90V54H92V90M18 58H26M18 72H26M50 44H58M50 58H58M50 72H58M82 66H84M82 78H84M26 10A12 12 0 1 0 38 24A10 10 0 0 1 26 10"/>', '夜 đêm + 晚 tối: BAN ĐÊM.', '夜 night + 晚 late: at NIGHT.'),
+  星星: W('<path d="M36 12L43 32H64L47 45L53 66L36 53L19 66L25 45L8 32H29ZM76 54L80 66H92L82 73L86 86L76 78L66 86L70 73L60 66H72Z"/>', '日 mặt trời + 生 sinh ra: NGÔI SAO.', '日 the sun + 生 to be born: a STAR.'),
+  约: W('<path d="M10 18H66V74H10ZM10 34H66M24 10V24M52 10V24M24 54L34 64L52 44M74 60Q92 60 92 76Q92 90 78 90M74 60V78"/>', '纟 sợi tơ + 勺: buộc lời lại, HẸN.', '纟 a thread + 勺: to tie by word, to AGREE.'),
+  进入: W('<path d="M52 10H88V90H52M12 50H70M56 34L72 50L56 66"/>', '进 tiến + 入 vào: ĐI VÀO.', '进 to go ahead + 入 in: to ENTER.'),
+  入: W('<path d="M44 14Q48 50 14 84M44 14Q56 60 88 84M44 40V40"/>', 'Nét dài trùm lên nét ngắn: VÀO.', 'A long stroke leans over a short one: IN.'),
+  暂时: W('<path d="M24 10H76M24 90H76M30 10Q30 38 50 50Q70 38 70 10M30 90Q30 62 50 50Q70 62 70 90M50 56V74M40 80H60"/>', '暂 một khúc ngày + 时 giờ: TẠM THỜI.', '暂 a slice of the day + 时 time: FOR NOW.'),
+  暂停: W('<path d="M50 8A42 42 0 1 0 51 8M36 32V68M64 32V68"/>', '暂 tạm + 停 dừng: TẠM DỪNG.', '暂 for now + 停 to stop: to PAUSE.'),
+  继续: W('<path d="M10 24L44 50L10 76ZM50 24L84 50L50 76ZM92 22V78"/>', '继 nối + 续 tiếp: TIẾP TỤC.', '继 to join + 续 to carry on: to GO ON.'),
+  不断: W('<path d="M30 34A18 18 0 1 0 30 66Q40 66 50 50Q60 34 70 34A18 18 0 1 1 70 66Q60 66 50 50Q40 34 30 34"/>', '不 không + 断 đứt: KHÔNG NGỪNG.', '不 not + 断 to break off: WITHOUT a stop.'),
+  仍: W('<path d="M30 30A10 10 0 1 0 31 30M30 50V74H48V90M30 62H50M20 90V50M62 40A16 16 0 1 0 63 40M62 48V56H70M58 10V26M46 14L52 28"/>', '亻 người + 乃: người còn ở đó, VẪN.', '亻 a person + 乃: not gone yet, STILL.'),
+  仍然: W('<path d="M14 90H86M50 90V44M50 60Q30 58 28 40Q48 40 50 60M50 50Q70 48 74 28Q52 28 50 50M12 14L20 24M50 6V18M88 14L80 24"/>', '仍 vẫn + 然 như thế: VẪN vậy.', '仍 still + 然 so: STILL so.'),
+  留: W('<path d="M14 90V46L50 16L86 46V90ZM42 90V64H58V90M50 34V48M42 42L50 50L58 42"/>', 'Trên là cửa, dưới là 田 ruộng: Ở LẠI.', 'With a field, 田, below: to STAY.'),
+  留下: W('<path d="M14 88H86M34 88V64H66V88M50 10V48M36 36L50 50L64 36"/>', '留 giữ + 下 xuống: ĐỂ LẠI.', '留 to keep + 下 down: to LEAVE BEHIND.'),
+  流行: W('<path d="M36 74V22L72 14V62M36 74A9 9 0 1 1 35 74M72 62A9 9 0 1 1 71 62M8 30Q2 44 8 58M92 24Q98 38 92 52"/>', '流 chảy + 行 đi: đi khắp nơi, THỊNH HÀNH.', '流 to flow + 行 to go: it gets round, POPULAR.'),
+  热闹: W('<path d="M8 20Q50 40 92 20M22 26V34M50 31V39M78 26V34M14 34H30V50H14ZM42 39H58V55H42ZM70 34H86V50H70ZM20 72A6 6 0 1 0 21 72M50 70A6 6 0 1 0 51 70M80 72A6 6 0 1 0 81 72M10 92Q20 80 32 92M38 92Q50 78 62 92M70 92Q80 80 92 92"/>', '热 nóng + 闹 ồn: NHỘN NHỊP.', '热 hot + 闹 noisy: LIVELY.'),
+  整: W('<path d="M50 8A42 42 0 1 0 51 8M50 50V18M50 50L24 66M50 4V10"/>', '正 ngay ngắn ở dưới: vừa ĐÚNG, trọn CẢ.', 'With 正, straight, below: SHARP, or WHOLE.'),
+  整个: W('<path d="M50 10A40 40 0 1 0 51 10M22 40H78M14 56H86M26 72H74M34 24H66"/>', '整 trọn + 个 cái: TOÀN BỘ.', '整 all + 个 one of a thing: the WHOLE.'),
+  愉快: W('<path d="M50 10A40 40 0 1 0 51 10M28 42Q34 32 42 42M58 42Q66 32 72 42M28 58Q50 88 72 58Z"/>', '愉 vui + 快 vui: VUI VẺ.', '愉 glad + 快 glad: HAPPY.'),
+  再次: W('<path d="M80 30A36 36 0 1 0 86 58M82 10V32H60M40 42L50 36V68M40 68H60"/>', '再 lại + 次 lần: LẦN NỮA.', '再 again + 次 a time: ONCE MORE.'),
   // Stage 101, The echo in the wire (HSK 4).
   原因: W('<path d="M44 16A28 28 0 1 0 45 16M64 66L88 88M34 36Q36 28 44 28Q54 28 54 38Q54 44 44 48V54M44 62V63"/>', '原 gốc + 因 vì: NGUYÊN NHÂN.', '原 source + 因 because: the REASON.'),
   由于: W('<path d="M20 34Q14 18 32 20Q42 6 56 18Q76 16 72 34Q62 42 40 40ZM30 52L26 62M50 52L46 62M22 82H76M64 72L78 82L64 92"/>', '由 do + 于 ở: DO, VÌ.', '由 from + 于 at: DUE TO.'),
@@ -2218,7 +2239,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 98: 页 of 项 and 顺, 建 of 键, 生 of 性, 攵 of 效, 羊 of 详 */ 项: [3, 4, 5, 6, 7, 8], 键: [5, 6, 7, 8, 9, 10, 11, 12], 详: [2, 3, 4, 5, 6, 7],
   /* Stage 99: 尤 of 优, 夬 of 缺, 寺 of 特, 工 of 式, the inside of 原, 肖 of 稍, 攵 of 微, 子 of 仔, 头 of 实 */ 式: [1, 2, 3], 原: [2, 3, 4, 5, 6, 7, 8, 9], 稍: [5, 6, 7, 8, 9, 10, 11], 微: [9, 10, 11, 12], 仔: [2, 3, 4],
   /* Stage 100: 立 of 位, 旨 of 指, 车 of 连, 京 of 惊, 儿 of 竟, 井 of 进, 甬 of 通 */ 位: [2, 3, 4, 5, 6], 指: [3, 4, 5, 6, 7, 8], 连: [0, 1, 2, 3], 惊: [3, 4, 5, 6, 7, 8, 9, 10], 竟: [9, 10], 进: [0, 1, 2, 3],
-  /* Stage 101: 大 of 因, 匕 of 此, 夕 and 寸 of 将, 吏 of 使, 丩 of 叫, 有 of 随, 攵 of 改 */ 因: [2, 3, 4], 此: [4, 5], 将: [3, 4, 5, 6, 7, 8], 叫: [3, 4], 随: [2, 3, 4, 5, 6, 7], };
+  /* Stage 101: 大 of 因, 匕 of 此, 夕 and 寸 of 将, 吏 of 使, 丩 of 叫, 有 of 随, 攵 of 改 */ 因: [2, 3, 4], 此: [4, 5], 将: [3, 4, 5, 6, 7, 8], 叫: [3, 4], 随: [2, 3, 4, 5, 6, 7],
+  /* Stage 102: 生 of 星, 井 of 进, 日 of 暂, 米 and the corner of 继, 田 of 留, 市 of 闹, 欠 of 次 */ 星: [4, 5, 6, 7, 8], 暂: [8, 9, 10, 11], 继: [3, 4, 5, 6, 7, 8, 9], 闹: [3, 4, 5, 6, 7], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

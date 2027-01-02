@@ -665,7 +665,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Đêm xuống. Trên bản đồ, đèn các nhà tắt dần, chỉ còn một ngọn cạnh nhà Tiểu Mãn vẫn sáng.', 'Night falls. On the map the lamps go out one by one, and only the one beside Xiaoman’s home stays lit.'),
   }))),
   rv_s101c_end: inside({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(ECHO_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s102a_intro', watch: () => ROOM, card: () => wonCard(ECHO_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s101a_intro') }],
     enter: () => { hour(.95); show(own('night'), -2.4, -3.2, 1); operator(-.1, -2.7, { r: .2, mood: 'cheer' }); it(1.8, -2.6, { r: -.4, mood: 'cheer' }); place(4.9, .6); tomorrow(...ECHO_C); sfx.win(); },
     say: V('机器终于开始等了: cuối cùng máy đã biết đợi. Vì sao chỉ ngọn đèn cạnh nhà Tiểu Mãn còn sáng? Chơi lại chặng này, hay nghỉ ở đây?', '机器终于开始等了: at last the machine waits. Why is only the lamp by Xiaoman’s home still lit? Play this stage again, or rest here?'),

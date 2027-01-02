@@ -93,6 +93,9 @@ class Speaker:
         # 要是, if, has a light second syllable, as the word list writes it; and 过 in 过了三天 is the verb, guò (Stage 97).
         if "要是" in text or "过了三天" in text:
             return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("要4ㄕ十4", "要4ㄕ十5")
+        # 整个 and 网上 keep the full second syllable that the word list writes; 过 in 过得愉快 is the verb, guò; and in 信上船 the letter goes on board, shàng (Stage 102).
+        if any(w in text for w in ("整个", "过得愉快", "信上船", "网上非常流行")):
+            return self.read(text).replace("ㄓㄥ3ㄍㄜ5", "ㄓㄥ3ㄍㄜ4").replace("ㄍ我5/ㄉㄜ5", "ㄍ我4/ㄉㄜ5").replace("ㄒ阴4/ㄕㄤ5ㄔ万2", "ㄒ阴4/ㄕㄤ4ㄔ万2").replace("王3ㄕㄤ5", "王3ㄕㄤ4")
         # A second syllable that the word list writes in full, and the tool makes light.
         for word, short, full in (("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4"), ("实在", "ㄕ十2ㄗㄞ5", "ㄕ十2ㄗㄞ4")):
             if word in text:
