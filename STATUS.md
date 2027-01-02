@@ -224,6 +224,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [P10.2 · Cook an order](docs/word-review-plan.md#p10) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
 | [P10.3 · Grow and pick flowers](docs/word-review-plan.md#p10) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
 | [P11.1 · A room to put the tile in](docs/word-review-plan.md#p11) | Claude (exploration thread), 2027-01-02 | on main | **Switched off** (`?home=on&keepsake=on`). **Test game** passed (`7ee818e9`). Not checked on a real phone. The painted tile goes on the table, by the window or under the chair. Not checked: two real devices. |
+| [P11.2 · The ink companion at home](docs/word-review-plan.md#p11) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude (upgrade thread), 2027-01-01 | on main | `tools/data/grammar.schema.json` and `topics.schema.json`, with samples; the checker reads them by file name. Rules in `AGENTS.md` under "Writing data". Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2). Checked: its 8 tests and all word lists pass. Not checked: on real grammar data |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
