@@ -92,7 +92,7 @@ The first station was built to send the sound of rain to children away from home
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-96`. Run `node tools/handover/handover.mjs claim 96 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage96.ts`, focused test `tests/integration/land4stage96.spec.ts`. Put `design/stage-96-plan.md` in the first three lines of the module. Use `rv_s96_` for local dialogue and `rv_s96a_`, `rv_s96b_`, `rv_s96c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s95c_end` → `rv_s96a_intro`. Verify the live exit of Stage 95. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 95 (`rv_s95c_end -> rv_s96a_intro`).
 - **Exit** · `rv_s96c_end` → rv_s97a_intro. Let the Stage 97 owner wire the next link. Keep Rest available.
 - **Specific test** · Distinguish 感人 and 感动 in complete contexts. Let the player replay the story without earning extra mastery.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

@@ -637,7 +637,7 @@ const THREE: Record<string, Step> = {
     ],
   }))),
   rv_s95c_end: well({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(SORRY_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s96a_intro', watch: () => ROOM, card: () => wonCard(SORRY_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s95a_intro') }],
     enter: () => { show('apolisten', -2.6, -3, .95); radio(.2, -2.6, { r: .1, mood: 'cheer' }); post(2.6, -2.8, { r: -.4, mood: 'cheer' }); place(4.9, .6); tomorrow(...SORRY_C); sfx.win(); later(.6, () => say(lineOf('rv_s95_home'))); },
     say: V('是谁最早想听雨声的: chú phát thanh chợt nhớ ai xin nghe tiếng mưa đầu tiên. Đó là cô giám đốc nhà trẻ mồ côi. Chơi lại, hay nghỉ ở đây?', '是谁最早想听雨声的: the host recalls who first asked to hear the rain. It was the director of a children’s home. Play again, or rest?'),

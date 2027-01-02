@@ -161,7 +161,7 @@ class Speaker:
         # 教学, teaching, is jiàoxué, and not the two verbs read apart; 教 before 汉语 is the verb, jiāo.
         if "赢得" in text:  # to earn, yíngdé: the tool makes the 得 light, as behind a verb
             return self.read(text).replace("应2ㄉㄜ5", "应2ㄉㄜ2")
-        for word, short, full in (("活泼", "ㄏ我2ㄆㄛ5", "ㄏ我2ㄆㄛ1"), ("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1"), ("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4")):
+        for word, short, full in (("活泼", "ㄏ我2ㄆㄛ5", "ㄏ我2ㄆㄛ1"), ("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1"), ("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4"), ("幸福", "ㄒ应4ㄈㄨ5", "ㄒ应4ㄈㄨ2")):
             if word in text:
                 return self.read(text).replace(short, full)
         # 肚子 is the belly, dùzi; the tool reads dǔzi, which is tripe. 熟悉 ends in the full xī that the word list writes.
