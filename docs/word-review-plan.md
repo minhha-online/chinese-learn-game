@@ -109,6 +109,8 @@ A script played these, not a person: it never hesitates or takes a wrong turn, s
 | Deliver | Hear 茶. At the tea stall steam rises, and two characters share the drink. Offer a return to the story or another look around. | Allow a non-walking action and cancel at each step. Show a readable equivalent when muted. Support Vietnamese and English. |
 | Later visit | If a word is due, offer a supported review with water and tea in a different order or context. | Let the normal review scheduler decide what is eligible. Leave the tree question available. |
 
+**Built, switched off (2027-01-02).** Try it with `?tea=on` on a save that has finished the well story ([code](../src/walks/tea.ts), [browser checks](../tests/integration/tea.spec.ts), [who is asked](../tests/unit/walks_offer.test.ts)). A line from Wukong, a button on the panel's edge and the tea stall's marker offer it; the companion does not point it out yet. When 水 or 茶 is due, the two are asked in the other order and the book's review of both is offered. The Chinese is the existing 水 and 茶 recordings; the Vietnamese and English are drafts. Not checked: a person, a real phone, the wording.
+
 **Implementation.** Use one reversible switch for the new walk. Default it off during development. Share the location handling with P3.3. Use existing recordings where available and review any new wording. Keep the cup, invitation and route in memory. Seeing a label, following a hint or reaching a place earns no mastery, ribbon or graded attempt. Only the existing review flow can grade a later answer. Count prompted work as assisted.
 
 ### P3.3
