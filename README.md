@@ -18,3 +18,5 @@ A story game for learning Chinese, played in the browser, with help in Vietnames
 To play it from the code: `npm ci`, then `npm run dev`.
 
 To test your change: `npm run test:unit`, then `npm run test:changed` (only the browser tests of what you changed). GitHub runs every test on `main`.
+
+The game's code is open source under the [MIT licence](LICENSE). The word lists, story and recordings are not: see [what the licence covers](LICENSE-NOTES.md).
