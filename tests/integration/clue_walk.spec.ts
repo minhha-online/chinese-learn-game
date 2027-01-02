@@ -1,7 +1,8 @@
-// P3.3 (docs/word-review-plan.md): the lantern's clues walked to in the real village, switched off until asked for (?clues=on).
+// P3.3 (docs/word-review-plan.md): the lantern's clues walked to in the real village, on for everyone (?clues=off hides it).
 import { expect, test, type Page } from '@playwright/test';
 import { KEY, Player } from './player';
 import { putSave, record } from './saves';
+import { alone } from './walks';
 
 // 水 and 茶 are read by the well's clues, 坐 and 树 by the old tree's.
 const WORDS = ['hsk1_0193', 'hsk1_0017', 'hsk1_0297', 'hsk3_0339'];
@@ -11,7 +12,7 @@ const PHONE = { width: 360, height: 640 };
 async function setUp(page: Page, query = '&clues=on', save: object = village()): Promise<Player> {
   await putSave(page, save);
   const p = new Player(page);
-  await p.open(`scene=play&render=cheap${query}`);
+  await p.open(alone(`scene=play&render=cheap${query}`));
   await p.wait(40);
   return p;
 }

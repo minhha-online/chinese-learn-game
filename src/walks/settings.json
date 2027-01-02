@@ -1,1 +1,1 @@
-{ "tea": false, "clues": false, "look": false, "shop": false, "seller": false, "channel": false, "abilities": false, "keepsake": false, "order": false, "home": false, "cook": false, "farm": false, "ink": false }
+{ "tea": true, "clues": true, "look": true, "shop": true, "seller": true, "channel": true, "abilities": true, "keepsake": true, "order": true, "home": true, "cook": true, "farm": true, "ink": true }

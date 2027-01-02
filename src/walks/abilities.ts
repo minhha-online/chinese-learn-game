@@ -1,7 +1,7 @@
 // P8.2 (docs/word-review-plan.md): three more things a character can do by the village gate. 开 opens a garden gate (关 shuts
 // it), 大 makes a bridge stone long enough to span a ditch (小 shrinks it), and 上 raises a lantern on its stand (下 lowers
 // it). Each is optional, can always be undone, and is gone when the page is closed. The player looks from the side and never
-// stands on what moves. Switched off until asked for (?abilities=on). Nothing is graded or saved.
+// stands on what moves. On for everyone since 2027-01-02 (?abilities=off hides it). Nothing is graded or saved.
 import { say, sfx } from '../audio';
 import { book } from '../content/content';
 import type { Both } from '../game/types';
@@ -123,7 +123,7 @@ if (switchedOn('abilities')) {
   addOffer({
     looks: (): Target[] => atRest() ? PUZZLES.filter(offered).map(p => ({ id: p.id, ...bank(p), reach: 1.2, y: 2, plain: true, quiet: true, button: V(`Xem ${p.name.vi}`, `Look at ${p.name.en}`), act: () => enter(p) })) : [],
   });
-  addButtons(() => q.id === 'free' && atRest() ? PUZZLES.filter(offered).map(p => ({ text: V(p.name.vi[0].toUpperCase() + p.name.vi.slice(1), p.name.en[0].toUpperCase() + p.name.en.slice(1)), press: () => enter(p) })) : []);
+  addButtons(() => q.id === 'free' && atRest() ? PUZZLES.filter(offered).map(p => ({ text: V(p.name.vi[0].toUpperCase() + p.name.vi.slice(1), p.name.en[0].toUpperCase() + p.name.en.slice(1)), press: () => enter(p), walk: true })) : []);
   onLook(() => {
     for (const { p, move } of moves) {
       const s = now[p.id], goal = s.tried?.level ?? 0;

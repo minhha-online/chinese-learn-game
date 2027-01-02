@@ -1,7 +1,8 @@
-// P11.1 (docs/word-review-plan.md): a room to put the painted tile in, switched off until asked for (?home=on).
+// P11.1 (docs/word-review-plan.md): a room to put the painted tile in, on for everyone (?home=off hides it).
 import { expect, test, type Page } from '@playwright/test';
 import { KEY, Player } from './player';
 import { putSave, record } from './saves';
+import { alone } from './walks';
 
 const DAY = 99999;
 const village = (at: Record<string, string> = {}, lang = 'vi'): object => ({ v: 1, lang, day: DAY, at: { square: 'free', here: 'square', ...at }, gates: [], skills: { listen: '', read: '', write: '' }, words: { hsk1_0017: record({ due: DAY }) } });
@@ -10,7 +11,7 @@ const PHONE = { width: 360, height: 640 };
 async function setUp(page: Page, query = '&home=on', save: object = village({ keep_tile: '20' })): Promise<Player> {
   await putSave(page, save);
   const p = new Player(page);
-  await p.open(`scene=play&render=cheap${query}`);
+  await p.open(alone(`scene=play&render=cheap${query}`));
   await p.wait(40);
   return p;
 }
@@ -58,7 +59,7 @@ for (const [name, size] of [['a computer', { width: 1280, height: 720 }], ['a ph
     expect(await quest(p)).toBe('free');
     // Found as it was left, after a reload.
     await page.reload();
-    await p.open('scene=play&render=cheap&home=on');
+    await p.open(alone('scene=play&render=cheap&home=on'));
     await p.wait(40);
     expect((await saved(p)).at.home_tile).toBe('chair');
     await aside(page, /Về nhà/).click();
