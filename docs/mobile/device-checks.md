@@ -21,7 +21,7 @@ The offline result is expected: no offline pack is on in the published game. **I
 | M02 | Sign in on two devices, one an iPhone; play, go offline and back online; the same progress on both |
 | M02 | The account pilot: 5 to 10 players for two weeks ([guide](../accounts-pilot.md)) |
 | M03 | Add to Home Screen on an iPhone and install on Android; reopen from the icon |
-| M03 | Sign in with Google from the installed home-screen app, above all on an iPhone |
+| M03 | Sign in with Google from the installed home-screen app, above all on an iPhone (not possible on a preview, which is for guests) |
 | M06 | Standard against Lite on the same phone: walking, writing, market, audio start, heat, battery |
 | M07 | App switching, screen lock, a call, and the app closed in the middle of a stroke |
 | M08 | Safe areas, the keyboard at sign-in, finger writing at the screen edge, Vietnamese marks and pinyin tones, Safari |

@@ -1,6 +1,6 @@
 // Offline packs (U11): nothing is called available until it is all there and right, and only public files are answered.
 import { describe, expect, it } from 'vitest';
-import { MARK, cacheName, install, prune, remove, sha256, status, type Doors, type Pack, type Store } from '../../../../src/upgrades/offline/packs';
+import { MARK, cacheName, check, held, install, olderVersion, prune, remove, sha256, status, type Doors, type Pack, type Store } from '../../../../src/upgrades/offline/packs';
 import { cachedPath, ranged, type Asked } from '../../../../src/upgrades/offline/policy';
 
 const BASE = 'http://x.test/chinese-learn-game/';
@@ -58,15 +58,39 @@ describe('installing', () => {
     expect(await status(p, doors(store))).toBe('incomplete');
   });
   it('keeps the old version until the new one is complete and one page is open', async () => {
-    const { store } = memory(), old = await pack('v1'), next = await pack('v2');
+    // The new version has one file the old one does not hold.
+    const site = { ...SITE, 'a.js': 'let b' }, { store } = memory(), old = await pack('v1'), next = await pack('v2');
+    next.files[1].sha256 = await sha256(bytes('let b'));
     await install(old, doors(store));
     await install(next, doors(store, { 'index.html': '<html>' }));
     expect(await prune(next, doors(store), 1)).toBe(false);
     expect(await status(old, doors(store))).toBe('available');
-    await install(next, doors(store));
+    await install(next, doors(store, site));
     expect(await prune(next, doors(store), 2)).toBe(false);
     expect(await prune(next, doors(store), 1)).toBe(true);
     expect([await status(old, doors(store)), await status(next, doors(store))]).toEqual(['absent', 'available']);
+  });
+  it('takes an unchanged file from the older version, and leaves that version whole', async () => {
+    const { store } = memory(), old = await pack('v1'), asked: string[] = [];
+    await install(old, doors(store));
+    const site = { ...SITE, 'a.js': 'let b' }, next = { ...await pack('v2'), files: old.files.map(f => f.path === 'a.js' ? { ...f, sha256: '' } : f) };
+    next.files[1].sha256 = await sha256(bytes('let b'));
+    expect(await olderVersion(next, doors(store))).toBe(true);
+    expect(await install(next, doors(store, site, asked))).toEqual({ ok: true, fetched: 1 });
+    expect(asked).toEqual(['a.js']);
+    expect([await status(old, doors(store)), await status(next, doors(store))]).toEqual(['available', 'available']);
+  });
+  it('a check drops a damaged file, and the next download repairs only that', async () => {
+    const { store } = memory(), p = await pack(), asked: string[] = [];
+    await install(p, doors(store));
+    expect(await check(p, doors(store))).toBe(0);
+    expect(await held(p, doors(store))).toBe(16);
+    await (await store.open(cacheName(p))).put(BASE + 'a.js', new Response('broke'));
+    expect(await check(p, doors(store))).toBe(1);
+    expect(await status(p, doors(store))).toBe('incomplete');
+    expect(await held(p, doors(store))).toBe(11);
+    expect(await install(p, doors(store, SITE, asked))).toEqual({ ok: true, fetched: 1 });
+    expect(asked).toEqual(['a.js']);
   });
   it('removes only its own pack', async () => {
     const { store, all } = memory();

@@ -8,6 +8,7 @@
 import { defineConfig } from 'vitest/config';
 import { viteSingleFile } from 'vite-plugin-singlefile';
 import { guestOnCloudflare } from './tools/build/guest';
+import { install, wantsInstall } from './tools/build/install';
 import { lands } from './tools/build/lands';
 import { licences } from './tools/build/licences';
 import { picnicVoices } from './tools/build/trial';
@@ -24,7 +25,7 @@ export default defineConfig(({ mode }) => ({
   // so Vite hashes them and the single file inlines them. A public folder would
   // not be inlined, so there is none.
   publicDir: false,
-  plugins: oneFile(mode) ? [lands(true), licences(), ...mode === 'trial' ? [picnicVoices()] : [], viteSingleFile()] : [lands(false), licences()],
+  plugins: oneFile(mode) ? [lands(true), licences(), ...mode === 'trial' ? [picnicVoices()] : [], viteSingleFile()] : [lands(false), licences(), ...wantsInstall() ? install() : []],
   // The game's page only: other pages in the project (one-shots in prototypes/)
   // are not scanned for packages.
   optimizeDeps: { entries: ['index.html'] },

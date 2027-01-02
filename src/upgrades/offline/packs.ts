@@ -2,7 +2,7 @@
 // of its files is in its own cache with the right size and hash. Saves, accounts and other apps' caches are never touched.
 
 export interface PackFile { path: string; bytes: number; sha256: string; type: string }
-export interface Pack { id: string; version: string; files: PackFile[] }
+export interface Pack { id: string; version: string; files: PackFile[]; stages?: number[] }
 export interface Manifest { version: string; packs: Pack[] }
 
 export const PREFIX = 'clg-u11-';
@@ -45,11 +45,20 @@ export async function install(p: Pack, d: Doors, o: { signal?: AbortSignal; onPr
   let done = 0, fetched = 0;
   const total = sizeOf(p);
   await cache.delete(d.base + MARK);
+  // A file an older version already holds is taken from there, not downloaded again. The older version is left whole.
+  const older = await Promise.all((await d.store.keys()).filter(n => ofPack(n, p.id) && n !== cacheName(p)).map(n => d.store.open(n)));
   for (const f of p.files) {
     const url = d.base + f.path;
     const fail = (why: Failure): Result => ({ ok: false, why, path: f.path, fetched });
     if (o.signal?.aborted) return fail('cancelled');
     if (!await cache.match(url)) {
+      const kept = await same(older, url, f, digest);
+      if (kept) {
+        try { await cache.put(url, kept); } catch { return fail('space'); }
+        done += f.bytes;
+        o.onProgress?.(done, total);
+        continue;
+      }
       let bytes: ArrayBuffer;
       try {
         const got = await d.fetch(url, { signal: o.signal, cache: 'no-cache', credentials: 'omit', redirect: 'error' });
@@ -68,6 +77,45 @@ export async function install(p: Pack, d: Doors, o: { signal?: AbortSignal; onPr
 }
 
 const ofPack = (name: string, id: string): boolean => name.startsWith(`${PREFIX}${id}-`);
+
+type Cached = Awaited<ReturnType<Store['open']>>;
+async function same(caches: Cached[], url: string, f: PackFile, digest: (bytes: ArrayBuffer) => Promise<string>): Promise<Response | undefined> {
+  for (const cache of caches) {
+    const got = await cache.match(url);
+    if (got && await digest(await got.clone().arrayBuffer()) === f.sha256) return got;
+  }
+  return undefined;
+}
+
+/** How much of this version is on the device. */
+export async function held(p: Pack, d: Pick<Doors, 'store' | 'base'>): Promise<number> {
+  if (!(await d.store.keys()).includes(cacheName(p))) return 0;
+  const cache = await d.store.open(cacheName(p));
+  let bytes = 0;
+  for (const f of p.files) if (await cache.match(d.base + f.path)) bytes += f.bytes;
+  return bytes;
+}
+
+/** Is an older version of this pack complete on the device, and so still used without a connection? */
+export async function olderVersion(p: Pack, d: Pick<Doors, 'store' | 'base'>): Promise<boolean> {
+  for (const name of (await d.store.keys()).filter(n => ofPack(n, p.id) && n !== cacheName(p))) if (await (await d.store.open(name)).match(d.base + MARK)) return true;
+  return false;
+}
+
+/** Reads every file again and drops the damaged ones, so that the next download fetches them. Returns how many are not right. */
+export async function check(p: Pack, d: Pick<Doors, 'store' | 'base' | 'digest'>): Promise<number> {
+  if (!(await d.store.keys()).includes(cacheName(p))) return p.files.length;
+  const cache = await d.store.open(cacheName(p)), digest = d.digest ?? sha256;
+  let bad = 0;
+  for (const f of p.files) {
+    const got = await cache.match(d.base + f.path);
+    if (got && await digest(await got.arrayBuffer()) === f.sha256) continue;
+    if (got) await cache.delete(d.base + f.path);
+    bad++;
+  }
+  if (bad) await cache.delete(d.base + MARK);
+  return bad;
+}
 /** Removes one pack, every version of it. */
 export async function remove(id: string, d: Pick<Doors, 'store'>): Promise<void> {
   for (const name of await d.store.keys()) if (ofPack(name, id)) await d.store.delete(name);
