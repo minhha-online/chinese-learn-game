@@ -4,6 +4,7 @@ import { book, hanVietOf } from '../content/content';
 import { deal, done, newRound, rate, type Mode, type Rating, type Round } from '../game/flashcards';
 import { queues } from '../game/review';
 import { practised, ribbons } from '../game/ribbons';
+import { chooseWriting } from './choose';
 import { DRILLS, drill, eligible, fitting } from './drills';
 import { fitOn } from '../efficiency/i01/flag';
 import { FIT_NAME } from '../efficiency/i01/host';
@@ -62,7 +63,8 @@ function paintSetUp(): void {
       more.append(b);
     }
     for (const [kind, label] of DRILLS) {
-      const n = eligible(kind, pool).length, b = own(`${esc(T(label))} (${n})`, () => drill(kind, pool, { head, end: paintEnd }));
+      const can = eligible(kind, pool), n = can.length, start = (ids: readonly string[]): void => drill(kind, ids, { head, end: paintEnd });
+      const b = own(`${esc(T(label))} (${n})`, () => kind === 'write' && n > 1 ? chooseWriting(can, { head, back: paintSetUp, start }) : start(pool));
       b.dataset.drill = kind; b.disabled = !n;
       more.append(b);
     }
@@ -118,18 +120,19 @@ function answer(rating: Rating): void {
 
 const retryCards = (ids: readonly string[]): void => start(deal(ids, save));
 
-/** The end of a round of cards or of an exercise. retry: starts again with the words missed. */
-function paintEnd(r: Round, retry: (ids: readonly string[]) => void): void {
+/** The end of a round of cards or of an exercise. retry: starts again with the words missed. goOn: takes up the words left when it was stopped. */
+function paintEnd(r: Round, retry: (ids: readonly string[]) => void, goOn?: () => void): void {
   const body = el('div', '', { className: 'one end' }), seen = done(r);
-  body.append(el('p', esc(T(V(`Đã xong ${seen}/${r.total} thẻ.`, `${seen} of ${r.total} cards done.`))), { className: 'm' }));
+  body.append(el('p', esc(T(r.once ? V(`Đã viết ${seen}/${r.total} từ.`, `${seen} of ${r.total} words written.`) : V(`Đã xong ${seen}/${r.total} thẻ.`, `${seen} of ${r.total} cards done.`))), { className: 'm' }));
   if (seen && save.at.ribbon_day === String(today())) body.append(el('p', esc(T(V(`Hôm nay bạn đã ôn: cây cổ thụ có thêm một dải ruy băng (tất cả ${ribbons(save)}).`, `You practiced today: the old tree has a new ribbon (${ribbons(save)} in all).`))), { className: 'note ribbon' }));
+  if (goOn) body.append(own(`${esc(T(V('Viết tiếp các từ còn lại', 'Go on with the rest')))} (${r.queue.length})`, goOn, 'hot goOn'));
   if (r.missed.length) {
     body.append(el('p', `${esc(T(V('Chưa nhớ', 'Missed')))}: ${r.missed.map(id => `<span lang="zh">${drawn(book.byId.get(id)!.hanzi)}</span>`).join(' · ')}`));
-    body.append(own(esc(T(V('Ôn lại chữ chưa nhớ', 'Retry missed'))), () => retry(r.missed), 'hot'));
+    body.append(own(`${esc(T(r.once ? V('Viết lại chữ sai', 'Write the missed ones again') : V('Ôn lại chữ chưa nhớ', 'Retry missed')))}${r.once ? ` (${r.missed.length})` : ''}`, () => retry(r.missed), goOn ? 'retry' : 'hot retry'));
   }
-  body.append(own(esc(T(V('Về câu chuyện', 'Back to story'))), () => dialog.close(), r.missed.length ? '' : 'hot'), own(esc(T(V('Quay lại sổ', 'Back to the book'))), leave));
+  body.append(own(esc(T(V('Về câu chuyện', 'Back to story'))), () => dialog.close(), r.missed.length || goOn ? '' : 'hot'), own(esc(T(V('Quay lại sổ', 'Back to the book'))), leave));
   round = null;
-  dialog.replaceChildren(head(T(V('Ôn thẻ', 'Flashcards'))), body);
+  dialog.replaceChildren(head(T(r.once ? V('Viết từ trí nhớ', 'Write from memory') : V('Ôn thẻ', 'Flashcards'))), body);
   dialog.querySelector<HTMLElement>('.hot')?.focus();
 }
 

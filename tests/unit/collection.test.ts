@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { AGAIN_GAP, AGAIN_MOST, deal, done, newRound, rate } from '../../src/game/flashcards';
+import { AGAIN_GAP, AGAIN_MOST, deal, done, newRound, rate, unsure } from '../../src/game/flashcards';
 import { collected, filtered, isDue, matches, noFilter, prefixOf, reached, stageRows, star } from '../../src/game/collection';
 import { meet, miss, newSave, readSave, right, type Save } from '../../src/game/progress';
 import { RECENT, isDue as due, queues, schedule, scheduleOf } from '../../src/game/review';
@@ -103,6 +103,17 @@ describe('flashcards', () => {
     expect(r.missed).toEqual([ids[0]]);
     expect(done(r)).toBe(5);
   });
+  it('a round that asks each word once keeps the missed and the helped ones for its end', () => {
+    const save = newSave(), [a, b, c] = ids, r = newRound([a, b, c], true);
+    rate(r, save, 0, DAY, DAYS); rate(r, save, 1, DAY, DAYS, true); rate(r, save, 1, DAY, DAYS);
+    expect(r.queue).toEqual([]);
+    expect(r.missed).toEqual([a, b]);
+    expect(done(r)).toBe(3);
+    expect(unsure(ids, save)).toEqual([a, b, c]);
+    rate(newRound([a], true), save, 2, DAY, DAYS);
+    expect(unsure(ids, save)).toEqual([b, c]);
+  });
+
   it('never touch what the tests found out', () => {
     const save = newSave();
     miss(save, ids[0], 'T5', DAY, RULES);
