@@ -275,6 +275,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [M04 · Verified packs](docs/mobile-app-and-offline.md#m04) | Claude (mobile thread), 2027-01-02 | doing | [Packs](docs/mobile/packs.md): the file list now comes from the build, and the plain and sign-in builds both start offline and play the tutorial. One pack per land, **not offered** until each is played offline; each land's recordings were checked by playing its chapters with only its packs. Extends U11's offline files, which the upgrade thread said it leaves to this task. Not on in the published game. No phone tried. |
 | [M05 · Manage downloads](docs/mobile-app-and-offline.md#m05) | Claude (mobile thread), 2027-01-02 | doing | Extends the U11 download page (sizes, stages, updates, repair, download all). Nothing is on in the published game. |
 | [M08 · Phone controls and layout](docs/mobile-app-and-offline.md#m08) | Claude (mobile thread), 2027-01-02 | doing | [Layout](docs/mobile/layout.md): fixed a writing sheet too small to use on a small phone held sideways; touch writing and rotation checked on emulated phones. Waiting for **Test game**. No real phone tried. |
+| [Phone checks without a phone](tools/phones/README.md) | Claude (phone-testing thread), 2027-01-02 | doing | Plays the game on a simulated iPhone and a simulated Android phone on GitHub: title, touch writing, resume, home screen, offline. Being built on branch `claude/project-thread-eehg4s`. Real-device rows stay open. |
 | Learning efficiency roadmap | Codex, 2026-12-31 | on main | [Ten upgrades and assignment prompt](docs/learning-efficiency.md#dispatch). Documentation only. The E rows deliver isolated work and the I rows connect it. |
 | [E01A · Choose an exercise for one word](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | on main | An isolated module; **not in the game** until I01. **Test game** passed (`e58dce6f`). [Handoff](docs/efficiency/e01a/handoff.md). Not checked by a person: the Vietnamese reasons, the numbers with real players, a real phone |
 | [E01B · Skill histories and expected choices](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | on main | 21 example histories and a checker; **not in the game**. [Handoff](docs/efficiency/e01b/handoff.md). E01A agrees with all of them. **Test game** passed (`5aef0e0e`) |
@@ -315,6 +316,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Claude (phone-testing thread): the game's code is now open source under MIT, as the person agreed; the word lists (non-commercial source), story and recordings are not ([what it covers](LICENSE-NOTES.md)).
 - 2027-01-02, Claude (mobile thread): M03, an [Install button](docs/mobile/install.md) for the home screen is pushed, **switched off** in the official game. Not tried on a real phone. Waiting for **Test game**.
 - 2027-01-02, Claude (exploration thread): cooking, a garden plot (P10.2, P10.3) and the ink companion at home (P11.2) are pushed, **switched off**. Waiting for **Test game**.
 - 2027-01-02, Claude (nightly test thread): the full **Test game** now starts at 10:03 PM Vietnam time instead of 2:00 AM, and a scheduled session fixes a failure before 7:00 AM (the person's request). The first 10 PM run has not happened yet.
@@ -324,4 +326,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-02, Claude (exploration thread): exploration P6, P8, P9, P10.1 and P11.1 are on `main`, all **switched off**; **Test game** passed (`7ee818e9`).
 - 2027-01-02, Claude (exploration thread): P3.1 fixes the first listening test on a phone; Tea for Two (P3.2), the clue walk (P3.3), village words (P5.1) and a tea shop (P5.2) are on `main`, **switched off**.
 - 2027-01-02, Claude (mobile thread): [mobile and offline baseline](docs/mobile/baseline.md) (M01). Documentation only.
-- 2027-01-02, Claude, scheduled: Stages 99 to 103 are on `main`, so all of HSK 4 is in the game; their tests and the story passed there in the quick **Test game**.
