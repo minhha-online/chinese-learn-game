@@ -1,0 +1,129 @@
+# Plays the game on a pretend iPhone (Apple's Simulator) and a pretend Android phone (Google's emulator): tools/phones/README.md.
+# It decides nothing about the official game. Free here, as the repository is public.
+name: Phone checks
+
+on:
+  workflow_dispatch:
+  # Once a day, at 11:30 PM in Vietnam, after the nightly Test game has begun.
+  schedule:
+    - cron: '30 16 * * *'
+  push:
+    branches: [main, 'claude/project-thread-eehg4s']
+    paths: ['tools/phones/**', '.github/workflows/phone-checks.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phone-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # As on the official page, and with the button for installing. Guests only: no check signs in.
+      - run: npx vite build --outDir test-results/phones/dist --emptyOutDir
+        env:
+          VITE_INSTALL: 'on'
+          VITE_ACCOUNTS: 'off'
+      - run: node tools/upgrades/offline/make.mjs --dist test-results/phones/dist --out test-results/phones/demo
+      - run: tar -cf phones.tar -C test-results/phones dist demo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phones-build
+          path: phones.tar
+          retention-days: 1
+          compression-level: 0
+
+  iphone:
+    needs: build
+    runs-on: macos-26
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: phones-build
+      - run: mkdir -p test-results/phones && tar -xf phones.tar -C test-results/phones && rm phones.tar
+      - name: Start the iPhone Simulator
+        run: |
+          xcrun simctl list devices available
+          udid=$(xcrun simctl list devices available --json | node -e '
+            const { devices } = JSON.parse(require("fs").readFileSync(0));
+            const v = k => k.split("iOS-")[1].split("-").map(Number);
+            const [ios] = Object.keys(devices).filter(k => k.includes("iOS-") && devices[k].some(d => d.name.startsWith("iPhone"))).sort((a, b) => v(b)[0] - v(a)[0] || (v(b)[1] ?? 0) - (v(a)[1] ?? 0));
+            const phones = devices[ios].filter(d => d.name.startsWith("iPhone"));
+            console.log((phones.find(d => /^iPhone \d+$/.test(d.name)) ?? phones[0]).udid);')
+          echo "UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid"
+          xcrun simctl bootstatus "$udid" -b
+      - name: Start Appium
+        run: |
+          npm install --global --no-audit --no-fund appium@4.2.0
+          appium driver install --source=npm appium-xcuitest-driver@13.17.11
+          nohup appium --address 127.0.0.1 --port 4723 --log-level info --log appium.log > /dev/null 2>&1 &
+          for i in $(seq 30); do curl -sf http://127.0.0.1:4723/status && exit 0; sleep 2; done; exit 1
+      - run: node tools/phones/check.mjs iphone
+      - if: always()
+        run: mkdir -p test-results/phones/iphone && tail -c 3000000 appium.log > test-results/phones/iphone/appium.log || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phones-iphone
+          path: test-results/phones/iphone
+          retention-days: 14
+
+  android:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: phones-build
+      - run: mkdir -p test-results/phones && tar -xf phones.tar -C test-results/phones && rm phones.tar
+      - name: Start the Android emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          bin="$ANDROID_HOME/cmdline-tools/latest/bin" image='system-images;android-36;google_apis_playstore;x86_64'
+          yes | "$bin/sdkmanager" --licenses > /dev/null || true
+          "$bin/sdkmanager" --install emulator platform-tools "$image" > /dev/null
+          echo no | "$bin/avdmanager" create avd --name phone --package "$image" --device pixel_6
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -cores 4 > emulator.log 2>&1 &
+          timeout 600 "$ANDROID_HOME/platform-tools/adb" wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+      - run: node tools/phones/check.mjs android
+      - if: always()
+        run: mkdir -p test-results/phones/android && cp emulator.log test-results/phones/android/ && adb logcat -d -t 4000 > test-results/phones/android/logcat.txt || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phones-android
+          path: test-results/phones/android
+          retention-days: 14
