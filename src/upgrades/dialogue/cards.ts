@@ -2,9 +2,9 @@
 // the story, a goal or an answer. All are drafts until a person who reads Chinese and Vietnamese has reviewed them (U04).
 
 export interface Both { vi: string; en: string }
-export type Speaker = 'villager' | 'merchant' | 'guide';
+export type Speaker = 'villager' | 'merchant' | 'guide' | 'seller';
 /** What the game knows happened. X03 derives these from the save (facts.ts); none is guessed. */
-export type Fact = 'well_restored' | 'market_sale' | 'word_eater_small' | 'picnic_held';
+export type Fact = 'well_restored' | 'market_sale' | 'word_eater_small' | 'picnic_held' | 'cup_shared';
 export type Kind = 'first' | 'event' | 'away' | 'talk';
 export type Place = 'square' | 'market';
 
@@ -58,4 +58,11 @@ export const CARDS: readonly Card[] = [
   C('guide.words', 'guide', 'event', 1, L('字回来了，大家都很高兴。', 'Chữ đã về, mọi người đều vui lắm.', 'The words are back, and everyone is glad.', w('字', '回', '来', '了', '大家', '都', '很', '高兴')), { requires: ['word_eater_small'] }),
   C('guide.away', 'guide', 'away', 2, L('你回来了！我们看看路吧。', 'Bạn về rồi! Mình xem đường nhé.', 'You are back! Let’s look at the road.', w('你', '回', '来', '了', '我们', '看', '路', '吧')), { awayDays: AWAY_DAYS, short: L('你回来了！', 'Bạn về rồi!', 'You are back!', w('你', '回', '来', '了')) }),
   C('guide.talk', 'guide', 'talk', 1, L('不认识的字，可以问我，我们一起学。', 'Chữ nào chưa biết, cứ hỏi mình, mình cùng học.', 'Ask me about any word you don’t know, and we’ll learn it together.', w('不', '认识', '的', '字', '可以', '问', '我', '我们', '一起', '学'))),
+];
+
+/** The tea seller's greetings (P6.2), apart from the twelve above: she is there only with ?seller=on. Drafts too. */
+export const SELLER_CARDS: readonly Card[] = [
+  C('seller.first', 'seller', 'first', 3, L('你好！请坐。', 'Chào bạn! Mời ngồi.', 'Hello! Please sit down.', w('你', '好', '请', '坐'))),
+  C('seller.cup', 'seller', 'event', 1, L('你来了！请喝茶。', 'Bạn đến rồi! Mời uống trà.', 'You are here! Have some tea.', w('你', '来', '了', '请', '喝', '茶')), { requires: ['cup_shared'] }),
+  C('seller.talk', 'seller', 'talk', 2, L('今天很忙吗？请坐，喝茶吧。', 'Hôm nay bận lắm không? Mời ngồi, uống trà nhé.', 'Busy today? Sit down and have some tea.', w('今天', '很', '忙', '吗', '请', '坐', '喝', '茶', '吧'))),
 ];

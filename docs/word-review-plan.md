@@ -208,6 +208,9 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 
 **Pass when** both schedules work offline, the person remains reachable after a time change, and switching accounts clears the previous player’s greeting. Missing a day costs no progress. A villager never interrupts a test or blocks the main route.
 
+**P6 built, switched off** ([try it](https://minhha-online.github.io/chinese-learn-game/?seller=on), on a save that is at rest in the village). The tea seller stands by the tea table in the morning (早上) and under the old tree in the evening (晚上). The riverside landing is not built (P3.5), so the old tree stands in for it. A button changes the time, and the village's line says where she is. A tap on her walks there and shows a greeting with pinyin and meaning. Sharing a cup is remembered in the save (`cup_shared`), and her next line asks you in for tea. During a village errand she stays at the table. Her three lines are in [cards.ts](../src/upgrades/dialogue/cards.ts) (`SELLER_CARDS`), drafts with no voice. The code is [seller.ts](../src/walks/seller.ts), the check is [seller.spec.ts](../tests/integration/seller.spec.ts). The first time comes from the clock: before 14:00 is morning. Not checked: offline on a real phone, a real account switch, and the new Vietnamese.
+
+
 ### P7
 
 **Personalized errands and review.** Let a player pick a purpose for the walk. For example, a customer asks for two buns after the market story. Another player who often confuses 买 and 卖 can help the seller decide who pays.
