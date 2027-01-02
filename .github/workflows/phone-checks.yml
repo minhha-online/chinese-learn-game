@@ -111,16 +111,24 @@ jobs:
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-          bin="$ANDROID_HOME/cmdline-tools/latest/bin" image='system-images;android-36;google_apis_playstore;x86_64'
+          bin="$ANDROID_HOME/cmdline-tools/latest/bin" adb="$ANDROID_HOME/platform-tools/adb" image='system-images;android-36;google_apis_playstore;x86_64'
+          # avdmanager and the emulator look in different folders on these machines unless told.
+          export ANDROID_AVD_HOME="$HOME/.android/avd" && mkdir -p "$ANDROID_AVD_HOME"
           yes | "$bin/sdkmanager" --licenses > /dev/null || true
           "$bin/sdkmanager" --install emulator platform-tools "$image" > /dev/null
           echo no | "$bin/avdmanager" create avd --name phone --package "$image" --device pixel_6
           echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
           nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -cores 4 > emulator.log 2>&1 &
-          timeout 600 "$ANDROID_HOME/platform-tools/adb" wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          emulator=$!
+          for i in $(seq 120); do
+            [ "$(timeout 10 "$adb" shell getprop sys.boot_completed 2>/dev/null)" = 1 ] && exit 0
+            kill -0 $emulator 2>/dev/null || break
+            sleep 5
+          done
+          echo 'The emulator did not start:'; tail -50 emulator.log; exit 1
       - run: node tools/phones/check.mjs android
       - if: always()
-        run: mkdir -p test-results/phones/android && cp emulator.log test-results/phones/android/ && adb logcat -d -t 4000 > test-results/phones/android/logcat.txt || true
+        run: mkdir -p test-results/phones/android && cp emulator.log test-results/phones/android/; timeout 60 adb logcat -d -t 4000 > test-results/phones/android/logcat.txt || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
