@@ -153,25 +153,41 @@ await check('Add to Home Screen, and the game opens from its icon without the br
   need(mode[0] && mode[1] === '/chinese-learn-game/' && !mode[2], `standalone, address, install button: ${JSON.stringify(mode)}`);
   installed = true;
 });
-await check('Offline: packs downloaded, server gone, app closed, and the tutorial plays with its voices', async () => {
-  if (!installed) { noted.push('The offline check ran in the browser, not from the icon.'); await phone.open(`${url}offline.html`); } else await phone.go(`${url}offline.html`);
+/** At the offline page: downloads the packs, closes the app, stops the server, opens it again with reopen() and plays the tutorial. */
+async function offline(reopen) {
   await until(() => phone.evaluate(() => document.body?.dataset.ready), r => r === '1', 60_000, 'the offline page');
   for (const id of ['shell', 'village']) {
-    await phone.evaluate(p => { document.querySelector(`[data-pack="${p}"] [data-do="download"]`).click(); }, id);
+    await phone.evaluate(p => { document.querySelector(`[data-pack="${p}"] [data-do="download"]`)?.click(); }, id);
     await until(() => phone.evaluate(p => document.querySelector(`[data-pack="${p}"]`)?.dataset.state, id), v => v === 'available', 180_000, `the ${id} pack`);
   }
+  // What the phone holds at this point, to tell a lost download from a page that does not use it.
+  try { console.log(`     kept on the phone: ${JSON.stringify(await phone.evaluate(async () => ({ page: location.href, workers: (await navigator.serviceWorker.getRegistrations()).map(r => [r.scope, r.active?.state]), caches: await caches.keys() })))}`); } catch (e) { console.log(`     could not ask what is kept: ${e.message}`); }
   await phone.close(); await site.close(); site = null;
   await until(() => fetch(url).then(() => false, () => true), Boolean, 5000, 'the server to be gone');
-  if (installed) { await phone.openIcon(url); await ready(); await phone.picture(`${OUT}/offline-from-icon.png`); await phone.go(DRIVEN); } else await phone.open(DRIVEN);
+  await reopen();
   await sleep(1500); await driven();
-  // The home-screen app starts with its own empty save.
-  let at = await place();
+  // A home screen app may start with its own empty save.
+  const at = await place();
   for (let i = 0; i < 90 && (await state()).quest !== 'free'; i++) await answer(at);
   need((await state()).quest === 'free', `stopped at ${JSON.stringify(await state())}`);
   const events = await phone.evaluate(() => window.game.events);
   const silent = events.filter(e => String(e).startsWith('novoice'));
   need(events.some(e => String(e).startsWith('say ')) && !silent.length, `without a voice: ${silent.join(', ')}`);
+}
+await check('Offline in the browser: packs downloaded, server gone, browser closed, and the tutorial plays with its voices', async () => {
+  await phone.open(`${url}offline.html`);
+  await offline(() => phone.open(DRIVEN));
 });
+if (installed) await check('Offline from the home screen icon: the same, inside the installed app', async id => {
+  site ??= await start();
+  await phone.openIcon(url); await ready(); await phone.go(`${url}offline.html`);
+  await offline(async () => {
+    await phone.openIcon(url); await ready();
+    await phone.picture(`${OUT}/${id}-from-icon.png`);
+    await phone.go(DRIVEN);
+  });
+});
+else noted.push('Offline from the icon was not tried.');
 
 await phone.end(); await site?.close();
 const failed = rows.filter(r => r.error);

@@ -12,7 +12,7 @@
 4. Goes to another app and the lock screen and back.
 5. Closes the browser and opens it again: same checkpoint, same words.
 6. Adds the game to the home screen and opens it from the icon.
-7. Downloads the offline packs, stops the server, closes the app, opens it again and plays the whole tutorial with its voices.
+7. Downloads the offline packs, stops the server, closes the app, opens it again and plays the whole tutorial with its voices, first in the browser and then from the home screen icon.
 
 The taps and strokes go through iOS or Android, not through the page. Between them the game is moved on by its own hook (`?manual=1`), so a slow machine gives the same answer as a fast one. The build is a guest build with the install button on and the offline demonstration beside it; the official build has neither.
 
