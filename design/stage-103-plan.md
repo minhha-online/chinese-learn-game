@@ -84,7 +84,7 @@ The first drop lands on the village name. Rain reaches both banks because every 
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-103`. Run `node tools/handover/handover.mjs claim 103 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage103.ts`, focused test `tests/integration/land4stage103.spec.ts`. Put `design/stage-103-plan.md` in the first three lines of the module. Use `rv_s103_` for local dialogue and `rv_s103a_`, `rv_s103b_`, `rv_s103c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s102c_end` → `rv_s103a_intro`. Verify the live exit of Stage 102. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 102 (`rv_s102c_end -> rv_s103a_intro`).
 - **Exit** · `rv_s103c_end` → village and review. Keep the boat for a future story. Do not bind a future stage.
 - **Specific test** · All three reply choices reach the ending with their true status intact. Check village return, the last missing vocabulary ID and no duplicate rain scene on reload.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 17 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

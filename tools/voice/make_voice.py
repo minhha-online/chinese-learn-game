@@ -93,8 +93,11 @@ class Speaker:
         # 要是, if, has a light second syllable, as the word list writes it; and 过 in 过了三天 is the verb, guò (Stage 97).
         if "要是" in text or "过了三天" in text:
             return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("要4ㄕ十4", "要4ㄕ十5")
+        # 整个 and 网上 keep the full second syllable that the word list writes; 过 in 过得愉快 is the verb, guò; and in 信上船 the letter goes on board, shàng (Stage 102).
+        if any(w in text for w in ("整个", "过得愉快", "信上船", "网上非常流行")):
+            return self.read(text).replace("ㄓㄥ3ㄍㄜ5", "ㄓㄥ3ㄍㄜ4").replace("ㄍ我5/ㄉㄜ5", "ㄍ我4/ㄉㄜ5").replace("ㄒ阴4/ㄕㄤ5ㄔ万2", "ㄒ阴4/ㄕㄤ4ㄔ万2").replace("王3ㄕㄤ5", "王3ㄕㄤ4")
         # A second syllable that the word list writes in full, and the tool makes light.
-        for word, short, full in (("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4")):
+        for word, short, full in (("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4"), ("实在", "ㄕ十2ㄗㄞ5", "ㄕ十2ㄗㄞ4")):
             if word in text:
                 out = out.replace(short, full)
         return out.replace("ㄓ中4ㄒㄝ3", "ㄔ中2ㄒㄝ3").replace("外4ㄉㄧ5", "外4ㄉㄧ4").replace("ㄑㄩ4ㄍ我4", "ㄑㄩ4ㄍ我5").replace("ㄓㄠ4ㄒ阳1", "ㄓㄠ4ㄒ阳4").replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄍ我5/ㄇㄚ3ㄌㄨ4", "ㄍ我4/ㄇㄚ3ㄌㄨ4").replace("ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4").replace("ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4").replace("ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1")
@@ -105,7 +108,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0366": "ㄐㄧ1ㄅㄣ3ㄕㄤ4", "hsk4_0954": "ㄓ中4", "hsk4_0812": "ㄒㄝ3", "hsk4_0715": "ㄊㄢ2", "hsk4_0920": "ㄓㄠ2", "hsk4_0807": "ㄒ要2ㄏ我3ㄗㄭ5", "hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0532": "ㄋ4"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time; 嗯 falling, ǹg, “I see”
+        alone = {"hsk4_0366": "ㄐㄧ1ㄅㄣ3ㄕㄤ4", "hsk4_0954": "ㄓ中4", "hsk4_0812": "ㄒㄝ3", "hsk4_0715": "ㄊㄢ2", "hsk4_0920": "ㄓㄠ2", "hsk4_0807": "ㄒ要2ㄏ我3ㄗㄭ5", "hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0767": "为2", "hsk4_0532": "ㄋ4"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 为 as wéi, to serve as; 空 as kòng, free time; 嗯 falling, ǹg, “I see”
         if key in alone:
             return alone[key]
         if key == "hsk3_0471":  # 只 as zhǐ, only
@@ -164,7 +167,7 @@ class Speaker:
         # 教学, teaching, is jiàoxué, and not the two verbs read apart; 教 before 汉语 is the verb, jiāo.
         if "赢得" in text:  # to earn, yíngdé: the tool makes the 得 light, as behind a verb
             return self.read(text).replace("应2ㄉㄜ5", "应2ㄉㄜ2")
-        for word, short, full in (("活泼", "ㄏ我2ㄆㄛ5", "ㄏ我2ㄆㄛ1"), ("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1"), ("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4"), ("幸福", "ㄒ应4ㄈㄨ5", "ㄒ应4ㄈㄨ2")):
+        for word, short, full in (("活泼", "ㄏ我2ㄆㄛ5", "ㄏ我2ㄆㄛ1"), ("草地", "ㄘㄠ3ㄉㄧ5", "ㄘㄠ3ㄉㄧ4"), ("照顾", "ㄓㄠ4ㄍㄨ5", "ㄓㄠ4ㄍㄨ4"), ("刚刚", "ㄍㄤ1ㄍㄤ5", "ㄍㄤ1ㄍㄤ1"), ("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4"), ("幸福", "ㄒ应4ㄈㄨ5", "ㄒ应4ㄈㄨ2"), ("为代表", "/为4/ㄉㄞ4", "/为2/ㄉㄞ4"), ("为我们的班长", "/为4/我3", "/为2/我3"), ("计划顺利", "ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4"), ("计划通过", "ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4"), ("计划读完", "ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4"), ("计划上有", "ㄐㄧ4ㄏ穵5", "ㄐㄧ4ㄏ穵4")):
             if word in text:
                 return self.read(text).replace(short, full)
         # 肚子 is the belly, dùzi; the tool reads dǔzi, which is tripe. 熟悉 ends in the full xī that the word list writes.

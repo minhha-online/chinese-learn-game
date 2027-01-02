@@ -92,7 +92,7 @@ Every answered lantern casts a fish on the water. A line of fish leads back to t
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-102`. Run `node tools/handover/handover.mjs claim 102 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage102.ts`, focused test `tests/integration/land4stage102.spec.ts`. Put `design/stage-102-plan.md` in the first three lines of the module. Use `rv_s102_` for local dialogue and `rv_s102a_`, `rv_s102b_`, `rv_s102c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s101c_end` → `rv_s102a_intro`. Verify the live exit of Stage 101. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 101 (`rv_s101c_end -> rv_s102a_intro`).
 - **Exit** · `rv_s102c_end` → rv_s103a_intro. Let the Stage 103 owner wire the next link. Keep Rest available.
 - **Specific test** · Test the exact hour and the repeated call. A pause cannot discard a pending delivery.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

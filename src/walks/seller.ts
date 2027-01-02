@@ -5,7 +5,7 @@ import { sfx } from '../audio';
 import type { Both } from '../game/types';
 import { addButtons, onLook, paintPanel } from '../play/panel';
 import { V, g, paint, q, save, store, today, type Target } from '../play/play';
-import { addOffer } from '../stages/square';
+import { addOffer } from './offers';
 import { SELLER_CARDS } from '../upgrades/dialogue/cards';
 import { daysAway, select } from '../upgrades/dialogue/select';
 import { metBefore, remember, saidBefore } from '../upgrades/integration/x03/memory';

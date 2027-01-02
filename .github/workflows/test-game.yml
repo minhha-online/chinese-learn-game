@@ -1,3 +1,4 @@
+# A push plays the tests of what changed since the last run that passed (tools/preview/plan.mjs); every night all of them are played.
 name: Test game
 
 on:
@@ -6,18 +7,41 @@ on:
     # A push that changes only documents or the handover cannot break the game. The tests use a script in .claude, so that folder is not on this list.
     paths-ignore: ['*.md', 'design/**', 'docs/**', 'production/**', 'tools/handover/**', '.github/workflows/handover.yml', '.github/workflows/preview.yml']
   pull_request:
+  # Every test, at 02:00 in Vietnam.
+  schedule:
+    - cron: '0 19 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
 
-# One run at a time per branch. While it plays, only the newest push waits: it holds the older ones too.
+# One run at a time per branch, and the full runs in a line of their own, so that a push never takes the place of a waiting one. While it plays, only the newest push waits: it holds the older ones too.
 # The run that is playing is never stopped, so many pushes in a row cannot keep the tests from finishing.
 concurrency:
-  group: test-game-${{ github.ref }}
+  group: test-game-${{ github.ref }}-${{ github.event_name == 'push' && 'push' || github.event_name }}
   cancel-in-progress: false
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      specs: ${{ steps.plan.outputs.specs }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
+        run: node tools/preview/plan.mjs >> "$GITHUB_OUTPUT"
   test:
+    needs: plan
     runs-on: ubuntu-latest
     # The limit only stops a machine that hangs. The slowest one needed more than 45 minutes at 58 stages (run 53037733449), and every stage adds tests.
     timeout-minutes: 360
@@ -36,4 +60,7 @@ jobs:
       - run: npm run test:unit
         if: matrix.part == 1
       # test:e2e builds all three versions, including the normal website.
-      - run: npm run test:e2e -- --shard=${{ matrix.part }}/${{ strategy.job-total }}
+      - if: needs.plan.outputs.specs != 'none'
+        env:
+          SPECS: ${{ needs.plan.outputs.specs }}
+        run: npm run test:e2e -- $SPECS --pass-with-no-tests --shard=${{ matrix.part }}/${{ strategy.job-total }}

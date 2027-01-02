@@ -94,7 +94,7 @@ Xiaoman's first question is simple. Why did the machine accept its own echo as a
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-100`. Run `node tools/handover/handover.mjs claim 100 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage100.ts`, focused test `tests/integration/land4stage100.spec.ts`. Put `design/stage-100-plan.md` in the first three lines of the module. Use `rv_s100_` for local dialogue and `rv_s100a_`, `rv_s100b_`, `rv_s100c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s99c_end` → `rv_s100a_intro`. Verify the live exit of Stage 99. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 99 (`rv_s99c_end -> rv_s100a_intro`).
 - **Exit** · `rv_s100c_end` → rv_s101a_intro. Let the Stage 101 owner wire the next link. Keep Rest available.
 - **Specific test** · Score wéi independently of wèi. Verify the three-digit stage number and the absent speaker's return on reload.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.

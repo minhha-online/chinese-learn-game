@@ -8,7 +8,7 @@ import type { Both } from '../game/types';
 import { standAt, view } from '../play/move';
 import { addButtons, onLook } from '../play/panel';
 import { V, addSteps, me, paint, q, save, store, to, type Step, type Target } from '../play/play';
-import { addOffer } from '../stages/square';
+import { addOffer } from './offers';
 import { G, M, bake, box, hanziGeo, lanternOn, tube, C } from '../world/models';
 import { addPlace, burst, cast, showPlace, village } from '../world/scene';
 import { switchedOn } from './flag';
