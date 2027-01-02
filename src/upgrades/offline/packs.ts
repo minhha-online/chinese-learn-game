@@ -61,7 +61,9 @@ export async function install(p: Pack, d: Doors, o: { signal?: AbortSignal; onPr
       }
       let bytes: ArrayBuffer;
       try {
-        const got = await d.fetch(url, { signal: o.signal, cache: 'no-cache', credentials: 'omit', redirect: 'error' });
+        // The query keeps the request away from the worker's own cache (policy.ts), which would answer an update with
+        // the old file, and from a server's cache. The file is still kept under its plain address.
+        const got = await d.fetch(`${url}?pack=${f.sha256.slice(0, 12)}`, { signal: o.signal, cache: 'no-cache', credentials: 'omit', redirect: 'error' });
         if (got.status !== 200) return fail('network');
         bytes = await got.arrayBuffer();
       } catch { return fail(o.signal?.aborted ? 'cancelled' : 'network'); }

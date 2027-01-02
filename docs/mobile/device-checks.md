@@ -25,3 +25,6 @@ The offline result is expected: no offline pack is on in the published game. **I
 | M06 | Standard against Lite on the same phone: walking, writing, market, audio start, heat, battery |
 | M07 | App switching, screen lock, a call, and the app closed in the middle of a stroke |
 | M08 | Safe areas, the keyboard at sign-in, finger writing at the screen edge, Vietnamese marks and pinyin tones, Safari |
+| M09 | Update the offline copy and roll it back, on an iPhone and an Android phone; also signed in |
+
+The person asked not to test by hand (2027-01-02), so these rows have no tester yet. Simulator and emulator checks, kept by the phone-testing work in `docs/mobile/phone-checks.md`, are **simulated** and do not close a row.

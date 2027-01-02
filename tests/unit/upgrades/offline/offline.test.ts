@@ -23,7 +23,7 @@ function memory(room = Infinity) {
   return { store, all };
 }
 function doors(store: Store, site: Record<string, string> = SITE, asked: string[] = []): Doors {
-  return { store, base: BASE, fetch: async url => { asked.push(url.slice(BASE.length)); const s = site[url.slice(BASE.length)]; if (s === undefined) throw new Error('offline'); return new Response(s); } };
+  return { store, base: BASE, fetch: async url => { const path = url.slice(BASE.length).split('?')[0]; asked.push(path); const s = site[path]; if (s === undefined) throw new Error('offline'); return new Response(s); } };
 }
 
 describe('installing', () => {
@@ -108,6 +108,9 @@ describe('what the worker may answer', () => {
     expect(ask('assets/main-1.js')).toBe('assets/main-1.js');
     expect(ask('', { mode: 'navigate' })).toBe('index.html');
     expect(ask('?scene=play&seed=7', { mode: 'navigate' })).toBe('index.html');
+  });
+  it('never the request a pack download makes, so an update gets the new file', () => {
+    expect(ask('index.html?pack=0123456789ab')).toBeNull();
   });
   it('never a sign-in, a credential, a change, another site or an unknown option', () => {
     expect(ask('?code=abc&state=1', { mode: 'navigate' })).toBeNull();
