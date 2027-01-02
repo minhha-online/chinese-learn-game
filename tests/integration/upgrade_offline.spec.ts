@@ -98,13 +98,15 @@ test('a text is asked for by the recording the game would play, and what is not 
   const put = (path: string, value: unknown): void => { mkdirSync(join(root, path, '..'), { recursive: true }); writeFileSync(join(root, path), JSON.stringify(value)); };
   put('data/stages/stages.json', { lands: [1, 2] });
   put('data/stages/a_lines.json', { early: { zh: '你好' }, water: { zh: '水' } });
-  put('data/stages/b_lines.json', { later: { zh: '你好' } });
+  put('data/stages/b_lines.json', { later: { zh: '你好' }, sentence: { zh: '我喝水。', words: ['我', '喝水'] }, hard: { zh: '我喝茶。', words: ['我', '喝茶'] } });
+  put('data/stages/boss_words.json', { glue: ['我'] });
   put('tools/stages/legacy.json', { 1: { lines: ['data/stages/a_lines.json'] }, 9: { lines: ['data/stages/b_lines.json'] } });
-  put('assets/data/chinese/words_hsk1_01.json', [{ id: 'w1', hanzi: '水', example: { hanzi: '喝水。' } }]);
+  put('assets/data/chinese/words_hsk1_01.json', [{ id: 'w1', hanzi: '喝水', example: { hanzi: '水很好。' } }]);
   mkdirSync(join(root, 'src/stages'), { recursive: true });
   const voices = voicesOf({ lands: { 1: [1, 8], 2: [9, 28] }, village: { clips: ['early'] } }, root);
   // The later of two lines with the same words is the one that sounds, in whichever land it is said; a word with its own line uses the line's.
-  expect(voices.lands).toEqual([{ land: 1, stages: [1], clips: ['later', 'water', 'w1_ex'] }, { land: 2, stages: [9], clips: [] }]);
+  // A later stage's sentence made of Land 1 words can be asked in Land 1; one with an unknown word cannot.
+  expect(voices.lands).toEqual([{ land: 1, stages: [1], clips: ['later', 'water', 'w1', 'w1_ex', 'sentence'] }, { land: 2, stages: [9], clips: ['hard'] }]);
   expect(voices.village).toEqual(['later']);
 });
 

@@ -1,6 +1,7 @@
 {
-  "note": "What the offline packs hold. The code is found in the build itself. village: the tutorial's recordings. lands: the connected stages of each land; a land gets a pack once data/stages/stages.json loads it. verified: the packs a cold offline run has played, the only ones offered to a player (docs/mobile-app-and-offline.md, M04).",
+  "note": "What the offline packs hold. The code is found in the build itself. village: the tutorial's recordings. lands: the connected stages of each land; a land gets a pack once data/stages/stages.json loads it. onward: what the next land says first, so that finishing a land works without the next one. verified: the packs a cold offline run has played, the only ones offered to a player (docs/mobile-app-and-offline.md, M04).",
   "village": { "clips": ["want_water", "this_buns", "this_tea", "please_tea", "please_water", "thanks"] },
   "lands": { "1": [1, 8], "2": [9, 28], "3": [29, 53], "4": [54, 103], "5": [104, 104] },
+  "onward": { "2": ["l3s29_who"], "3": ["rv_s54_step"] },
   "verified": ["shell", "village"]
 }

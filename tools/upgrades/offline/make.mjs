@@ -16,7 +16,8 @@ const json = path => JSON.parse(readFileSync(path, 'utf8'));
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const LAND = /^assets\/(\d+)-[^/]+\.js$/;
 
-/** The recordings each land asks for, by name without .mp3, each in the first land that asks. As in src/content/content.ts, a text is said by the last line that has it, else by its word. */
+/** The recordings each land asks for, by name without .mp3, each in the first land that asks: its stages' lines, its words, and the
+ *  sentences of any stage that its words make up. As in src/content/content.ts, a text is said by the last line that has it, else by its word. */
 export function voicesOf(regions, root = ROOT) {
   const at = (...p) => join(root, ...p), list = dir => readdirSync(at(dir)).sort();
   const files = new Map(list('data/stages').filter(f => f.endsWith('_lines.json')).map(f => [`data/stages/${f}`, json(at('data/stages', f))]));
@@ -25,6 +26,9 @@ export function voicesOf(regions, root = ROOT) {
   for (const d of list('src/stages')) if (existsSync(at('src/stages', d, 'stage.json'))) records[parseInt(d, 10)] = json(at('src/stages', d, 'stage.json'));
   const owned = new Set(Object.values(records).flatMap(r => r.lines));
   const loaded = json(at('data/stages/stages.json')).lands, data = list('assets/data/chinese'), said = new Set(), read = new Set();
+  // The fight and the summons ask whole sentences from any stage's file, once the player knows every word (src/play/summon.ts).
+  const known = new Set(json(at('data/stages/boss_words.json')).glue);
+  const pool = Object.entries(all).filter(([k, l]) => (!k.startsWith('bo_') || k === 'bo_who') && l.words?.length > 1 && l.words.join('') === l.zh.replace(/[^\p{Script=Han}]/gu, ''));
   const lands = loaded.map(land => {
     const [from, to] = regions.lands[land] ?? (() => { throw new Error(`regions.json gives no stages for Land ${land}`); })();
     const clips = [], stages = [];
@@ -34,7 +38,9 @@ export function voicesOf(regions, root = ROOT) {
     for (const [n, r] of Object.entries(records)) if (Number(n) >= from && Number(n) <= to) { stages.push(Number(n)); r.lines.forEach(lines); }
     // Lines no stage's record names are the village's own.
     if (land === loaded[0]) for (const f of files.keys()) if (!owned.has(f)) lines(f);
-    for (const f of data.filter(f => f.startsWith(`words_hsk${land}_`))) for (const w of json(at('assets/data/chinese', f))) { say(w.hanzi, w.id); say(w.example.hanzi, `${w.id}_ex`); }
+    for (const f of data.filter(f => f.startsWith(`words_hsk${land}_`))) for (const w of json(at('assets/data/chinese', f))) { known.add(w.hanzi); say(w.hanzi, w.id); say(w.example.hanzi, `${w.id}_ex`); }
+    for (const [, l] of pool) if (l.words.every(w => known.has(w.split('|')[0]))) say(l.zh);
+    for (const key of regions.onward?.[land] ?? []) if (all[key]) say(all[key].zh);
     return { land, stages: stages.sort((a, b) => a - b), clips };
   });
   return { lands, village: regions.village.clips.map(k => byText.get(all[k]?.zh) ?? k) };
