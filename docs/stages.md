@@ -104,6 +104,10 @@ From Stage 9 on, append `_intro` or `_end` to a chapter prefix to locate a bound
 | 92 | [A bowl for every bank](../design/stage-92-plan.md) | [land4stage92](../src/stages/land4stage92.ts) | [canteen](../src/world/canteen.ts) | [canteen](../data/stages/canteen_lines.json) | [land4stage92](../tests/integration/land4stage92.spec.ts) | rv_s92a, rv_s92b, rv_s92c |
 | 93 | [The day between two dates](../design/stage-93-plan.md) | [land4stage93](../src/stages/land4stage93.ts) | [diary](../src/world/diary.ts) | [diary](../data/stages/diary_lines.json) | [land4stage93](../tests/integration/land4stage93.spec.ts) | rv_s93a, rv_s93b, rv_s93c |
 | 94 | [The two ends of a letter](../design/stage-94-plan.md) | [land4stage94](../src/stages/land4stage94.ts) | [bothends](../src/world/bothends.ts) | [bothends](../data/stages/bothends_lines.json) | [land4stage94](../tests/integration/land4stage94.spec.ts) | rv_s94a, rv_s94b, rv_s94c |
+| 95 | [The apology in the sorting tray](../design/stage-95-plan.md) | [land4stage95](../src/stages/land4stage95.ts) | [apology](../src/world/apology.ts) | [apology](../data/stages/apology_lines.json) | [land4stage95](../tests/integration/land4stage95.spec.ts) | rv_s95a, rv_s95b, rv_s95c |
+| 96 | [A jar of rain](../design/stage-96-plan.md) | [land4stage96](../src/stages/land4stage96.ts) | [rainjar](../src/world/rainjar.ts) | [rainjar](../data/stages/rainjar_lines.json) | [land4stage96](../tests/integration/land4stage96.spec.ts) | rv_s96a, rv_s96b, rv_s96c |
+| 97 | [If the line is quiet](../design/stage-97-plan.md) | [land4stage97](../src/stages/land4stage97.ts) | [firststation](../src/world/firststation.ts) | [firststation](../data/stages/firststation_lines.json) | [land4stage97](../tests/integration/land4stage97.spec.ts) | rv_s97a, rv_s97b, rv_s97c |
+| 98 | [The extra copy](../design/stage-98-plan.md) | [land4stage98](../src/stages/land4stage98.ts) | [dispatch](../src/world/dispatch.ts) | [dispatch](../data/stages/dispatch_lines.json) | [land4stage98](../tests/integration/land4stage98.spec.ts) | rv_s98a, rv_s98b, rv_s98c |
 <!-- /stages -->
 
 ## What to open next
