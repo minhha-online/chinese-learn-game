@@ -195,6 +195,8 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 
 **Pass when** a muted player can identify the target, a tap on a small screen selects the intended prop, and an exit or interruption returns safely. Inspecting objects never advances a stage, clears escaped words or counts as independent recall.
 
+**P5.1 built, switched off** ([try it](https://minhha-online.github.io/chinese-learn-game/?look=on), on a save that is at rest in the village). Five things answer: the bucket (水), the tea table (茶), the bun stall (包子), the old tree (树) and the village gate (门). They are listed in [objects.json](../src/walks/objects.json), with their stable word IDs; the code is [look.ts](../src/walks/look.ts) and the check is [look.spec.ts](../tests/integration/look.spec.ts), on a computer and an upright phone. A tap on a thing walks there and shows the hanzi, pinyin, meaning and the thing's name, and says the word. Looking writes nothing to the save, so 树 and 门 are not added to My Words. The button to My Words is there only for a word already met. While the tea invitation stands, the tea table answers as the invitation. Not checked: a real phone, and the new Vietnamese. The well keeps its old "hear its name" marker. **P5.2 is next.**
+
 ### P6
 
 **Villagers, relationships and time.** Use a familiar face to practice greetings, time and location. The tea seller prepares the stall in the morning and visits the landing in the evening. A sign or another villager can tell the player where to look.

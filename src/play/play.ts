@@ -28,8 +28,9 @@ export const V = (vi: string, en: string): Both => ({ vi, en });
 
 /** A place to walk to. no: what a wrong choice says. act: what happens there, right or wrong. words: the ones a wrong choice
  *  mixes up, the step's own if left out. follow: it moves, and the walk goes after it. plain: no beam of light over it.
+ *  quiet: no arrow at the edge of the screen while it is out of sight.
  *  poor: allowed, but it leads to a wrong answer (the checks read this). */
-export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void; words?: string[]; follow?: { x: number; z: number }; plain?: boolean; poor?: boolean;
+export interface Target { x: number; z: number; reach: number; y: number; id?: string; button?: Both; no?: Both; act?: () => void; words?: string[]; follow?: { x: number; z: number }; plain?: boolean; quiet?: boolean; poor?: boolean;
   /** The id of the word this place stands for, where the places are a choice among words (noted with the answer). */
   pick?: string }
 
