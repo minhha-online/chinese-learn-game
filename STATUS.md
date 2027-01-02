@@ -312,6 +312,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2027-01-02, Claude (exploration thread): a tea shop to walk into beside the tea stall (P5.2), **switched off**.
+- 2027-01-02, Claude (exploration thread): a tea shop to walk into beside the tea stall (P5.2), **switched off**.
 - 2027-01-02, Claude (exploration thread): looking at a thing in the village shows its word (P5.1), **switched off**; edge arrows no longer cover the panel.
 - 2027-01-02, Claude (exploration thread): P3.1 fixes the first listening test on a phone; Tea for Two (P3.2) and walking the lantern's clues (P3.3) are in the game, **switched off**; the sheet for watching beginners (P3.4) is ready. Waiting for **Test game**.
 - 2027-01-02, Codex added [P4–P12](docs/word-review-plan.md#exploration-roadmap) to the existing exploration plan. The P3.1 assignment remains with its current owner. Documentation only.
@@ -320,4 +321,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-02, Claude, scheduled: Stages 94 to 98 are connected after Stage 93; their tests pass, waiting for **Test game**. A line missing in `tools/voice/make_voice.py` since Stage 81 is back.
 - 2027-01-01, Claude, scheduled: Stages 89 to 93 are on `main` after Stage 88; every test passed there (one part re-run after it hit the time limit).
 - 2027-01-01, Claude (E01A thread): the ten learning upgrades are live for every player; **Test game** passed (`de42fc21`). Not checked on a real phone.
-- 2027-01-01, Claude, scheduled: Stages 84 to 88 are on `main` after Stage 83; every test passed there.
