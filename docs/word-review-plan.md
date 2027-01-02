@@ -263,6 +263,8 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 | P10.3 Farming | Choose a seed, water a plot and harvest the requested amount | Vary color or count once known. Finish in one visit without waiting for a real day. |
 | P10.4 Fishing | At the landing, select a catch by size or number | Use 大 or 小 once known. Offer an untimed tap or keyboard choice and release the wrong fish. |
 
+P10.1 built on 2027-01-02, **switched off** (`?order=on`): the player minds a bun stall in the village, a buyer asks for one, two or three 包子, and a wrong count can be put right ([code](../src/walks/order.ts), [tests](../tests/integration/order.spec.ts)). It uses its own counter in the village, so the market's story and coins are untouched. Nothing is saved or graded. Not checked: the three order sentences have no recorded voice and use the device's voice. P10.2 to P10.4 are open; P10.4 also waits for the landing (P3.5).
+
 **Implementation and checks.** Reuse P7 eligibility and P5 objects. Start with session-only supplies. Use P9 for a souvenir if it adds a reason to revisit. Allow direct access to each available activity so cooking never requires farming. Test out-of-order actions, an empty basket, repeated orders, interrupted play and the same word used differently the next day. Avoid rewarding repeated easy taps with learning progress.
 
 ### P11

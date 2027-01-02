@@ -230,6 +230,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [P8.1 · Fill a dry channel, float a boat](docs/word-review-plan.md#p8) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
 | [P8.2 · More characters to use: 开, 大 and 小, 上 and 下](docs/word-review-plan.md#p8) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
 | [P9 · Find a painted tile and keep it](docs/word-review-plan.md#p9) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
+| [P10.1 · An order at the bun stall](docs/word-review-plan.md#p10) | Claude (exploration thread), 2027-01-02 | doing | Built, **switched off** (`?order=on`), 4 browser tests pass here. Waiting to be pushed and tested on `main`. The order sentences use the device's voice |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude (upgrade thread), 2027-01-01 | on main | `tools/data/grammar.schema.json` and `topics.schema.json`, with samples; the checker reads them by file name. Rules in `AGENTS.md` under "Writing data". Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2). Checked: its 8 tests and all word lists pass. Not checked: on real grammar data |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
@@ -315,7 +316,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2027-01-02, Claude (exploration thread): the tea seller's morning and evening (P6) a dry channel with a boat (P8.1) and more characters to use by the gate (P8.2) and a painted tile to keep (P9), all **switched off**.
+- 2027-01-02, Claude (exploration thread): the tea seller's morning and evening (P6) a dry channel with a boat (P8.1) and more characters to use by the gate (P8.2) a painted tile to keep (P9) and an order at the bun stall (P10.1), all **switched off**.
 - 2027-01-02, Claude (exploration thread): a tea shop to walk into beside the tea stall (P5.2), **switched off**.
 - 2027-01-02, Claude (exploration thread): looking at a thing in the village shows its word (P5.1), **switched off**; edge arrows no longer cover the panel.
 - 2027-01-02, Claude (exploration thread): P3.1 fixes the first listening test on a phone; Tea for Two (P3.2) and walking the lantern's clues (P3.3) are in the game, **switched off**; the sheet for watching beginners (P3.4) is ready. Waiting for **Test game**.
