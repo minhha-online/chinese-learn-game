@@ -50,10 +50,11 @@ There is no Worker for this game. If one is connected to the repository again, i
 | While working | `npm run test:unit` | seconds |
 | Before a push | `npm run test:changed`: the browser tests of what you changed (`--list` only names them) | minutes |
 | Every push of code | **Preview game**: build, unit tests, opening, saving and old saves; on `main` it also plays the online preview | a few minutes |
-| `main`, in the background | **Test game**: every browser test | about 40 to 50 minutes |
+| A push to `main`, 5 AM to 11 PM in Vietnam | **Test game**, quick: the tests of what changed, and those that failed before | about 5 to 15 minutes |
+| 11:03 PM, and a push to `main` from 11 PM to 5 AM | **Test game**, full: every browser test | up to 100 minutes |
 
 `npm run check:preview` plays the online preview from your computer: it starts the game, draws the 3D picture, plays a recorded voice, reloads a save and checks that nobody can sign in.
 
 ## Public releases
 
-**Play online** publishes the official game only after **Test game** passes on `main`. A preview never releases anything. A manual run of **Play online** puts the latest passing build online again.
+**Play online** publishes the official game only after a push's **Test game** passes on `main`; by day that is the quick run. A preview never releases anything. A manual run of **Play online** puts the latest passing build online again.

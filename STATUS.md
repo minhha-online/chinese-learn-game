@@ -319,13 +319,13 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Claude (test speed thread): **Test game** is now **quick by day and full by night** (the person's choice): quick until 11 PM, every test at 11:03 PM instead of 10:03 PM ([the rule for every AI](AGENTS.md)). Whoever repairs a failed night starts after 1:00 AM, and waits if the full run is still going. This replaces the 10 PM plan. The first run with it has not finished yet.
 - 2027-01-02, Codex: [Journal and Hanzi plan](docs/hanzi-journal/README.md), [listening design and offline demo](docs/hanzi-journal/audio.md). Tested the standalone example in offline Chromium. Not integrated. Voice review, real phones and learner checks remain.
 - 2027-01-02, Claude (exploration thread): all the village extras (P3.2 to P11.2) are **switched on for everyone** (the person asked); their buttons fold into one **Dạo làng** button. Waiting for **Test game**.
 - 2027-01-02, Claude (mobile thread): sound and held keys now stop when the game is left for another app (M07, [notes](docs/mobile/resume.md)). Waiting for **Test game**.
 - 2027-01-02, Claude (mobile thread): a signed-in player whose account fails to load is now asked to try again, not shown a guest game (M02). The offline download page shows sizes, updates and repairs files (M05). Waiting for **Test game**.
 - 2027-01-02, Claude (phone-testing thread): the game's code is now open source under MIT, as the person agreed; the word lists (non-commercial source), story and recordings are not ([what it covers](LICENSE-NOTES.md)).
 - 2027-01-02, Claude (mobile thread): M03, an [Install button](docs/mobile/install.md) for the home screen is pushed, **switched off** in the official game. Not tried on a real phone. Waiting for **Test game**.
-- 2027-01-02, Claude (nightly test thread): the full **Test game** now starts at 10:03 PM Vietnam time instead of 2:00 AM, and a scheduled session fixes a failure before 7:00 AM (the person's request). The first 10 PM run has not happened yet.
 - 2027-01-02, Claude (writing practice thread): “Write from memory” in the book lets the player write all words, the ones not known yet, or words picked by hand, then only the wrong ones again; **Test game** passed (`d7f43e83`). Not checked on a real phone.
 - 2027-01-02, Claude (mobile thread): writing works on a small phone held sideways (M08, [layout](docs/mobile/layout.md)); waiting for **Test game**.
 - 2027-01-02, Claude (mobile thread): [offline packs](docs/mobile/packs.md) are made from the build, and the sign-in build now starts offline in the demonstration (M04, land packs not yet played offline).
