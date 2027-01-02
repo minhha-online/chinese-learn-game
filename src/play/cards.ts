@@ -1972,6 +1972,27 @@ export const PICTURES: Record<string, Picture> = {
   主意: W('<path d="M50 14A24 24 0 0 1 64 58V68H36V58A24 24 0 0 1 50 14M38 76H62M42 84H58M12 38H20M80 38H88M20 12L26 18M80 12L74 18"/>', '主 chính + 意 ý: SÁNG KIẾN.', '主 main + 意 thought: an IDEA, a plan.'),
   积极: W('<path d="M52 16A9 9 0 1 0 53 16M50 36L34 48L18 40M50 36L66 50L84 42M50 36L46 60L64 72L58 90M46 60L30 72L14 70M78 12V26M71 19H85"/>', '积 tích góp + 极 cực: TÍCH CỰC.', '积 to build up + 极 utmost: ACTIVE, keen.'),
   共同: W('<path d="M8 40L34 56L50 48L66 56L92 40M34 56L50 70L66 56M50 48V26M50 26L38 14M50 26L62 14M20 84H80"/>', '共 chung + 同 cùng: CÙNG NHAU.', '共 shared + 同 the same: JOINT, TOGETHER.'),
+  // Stage 101, The echo in the wire (HSK 4).
+  原因: W('<path d="M44 16A28 28 0 1 0 45 16M64 66L88 88M34 36Q36 28 44 28Q54 28 54 38Q54 44 44 48V54M44 62V63"/>', '原 gốc + 因 vì: NGUYÊN NHÂN.', '原 source + 因 because: the REASON.'),
+  由于: W('<path d="M20 34Q14 18 32 20Q42 6 56 18Q76 16 72 34Q62 42 40 40ZM30 52L26 62M50 52L46 62M22 82H76M64 72L78 82L64 92"/>', '由 do + 于 ở: DO, VÌ.', '由 from + 于 at: DUE TO.'),
+  因此: W('<path d="M10 30H38V58H10ZM44 44H66M58 34L68 44L58 54M72 30H94V58H72ZM16 80H84"/>', '因 vì + 此 thế: VÌ VẬY.', '因 because + 此 this: THEREFORE.'),
+  引起: W('<path d="M18 16H44V40H22V62H46V84Q46 92 36 88M72 84V20M58 36L72 18L86 36"/>', '引 kéo + 起 dậy: GÂY RA.', '引 to draw + 起 to rise: to GIVE RISE TO.'),
+  将: W('<path d="M14 24H58V74H14ZM24 16V30M46 16V30M14 40H58M66 50H94M82 38L94 50L82 62"/>', 'Việc ở phía trước: SẼ.', 'What lies ahead: WILL.'),
+  使: W('<path d="M22 22A9 9 0 1 0 23 22M22 40V68M12 86L22 68L32 86M36 52H64M56 42L66 52L56 62M82 38A9 9 0 1 0 83 38M72 66Q82 76 92 66"/>', '亻 người + 吏: sai khiến, LÀM CHO.', '亻 person + 吏: to MAKE somebody.'),
+  产生: W('<path d="M50 90V46M50 62Q32 60 28 46Q46 44 50 62M50 52Q66 48 72 34Q54 32 50 52M20 90H80M50 30V12M32 26L24 16M68 22L76 14"/>', '产 sinh ra + 生 mọc: NẢY SINH.', '产 to bear + 生 to grow: to ARISE.'),
+  由: W('<path d="M18 36H82V86H18ZM50 14V86M18 61H82"/>', 'Mầm nhô khỏi ruộng: TỪ đó, DO.', 'A shoot out of the field: FROM, BY.'),
+  与: W('<path d="M24 30A12 12 0 1 0 25 30M76 30A12 12 0 1 0 77 30M14 82Q24 52 40 62L50 70L60 62Q76 52 86 82"/>', 'Hai bên cùng nhau: VÀ, VỚI.', 'Two together: AND, WITH.'),
+  同时: W('<path d="M50 12A38 38 0 1 0 51 12M50 26V50L66 60M8 16L22 26M92 16L78 26"/>', '同 cùng + 时 lúc: CÙNG LÚC.', '同 same + 时 time: AT THE SAME TIME.'),
+  叫作: W('<path d="M14 36H40V66H14ZM48 22H74L92 50L74 78H48ZM58 50A5 5 0 1 0 59 50"/>', '叫 gọi + 作 làm: GỌI LÀ.', '叫 to call + 作 to make: to be CALLED.'),
+  加快: W('<path d="M14 26L42 50L14 74M40 26L68 50L40 74M68 26L94 50L68 74"/>', '加 thêm + 快 nhanh: ĐẨY NHANH.', '加 to add + 快 fast: to SPEED UP.'),
+  将要: W('<path d="M24 14H76M24 86H76M30 14Q30 40 50 50Q30 60 30 86M70 14Q70 40 50 50Q70 60 70 86M44 76H56"/>', '将 sẽ + 要 muốn: SẮP.', '将 will + 要 to want: ABOUT TO.'),
+  快速: W('<path d="M56 8L28 52H48L40 92L74 40H52ZM8 30H24M6 50H20M80 62H94M76 78H90"/>', '快 nhanh + 速 tốc độ: NHANH CHÓNG.', '快 fast + 速 speed: RAPID.'),
+  随着: W('<path d="M20 22A8 8 0 1 0 21 22M20 40V62L10 84M20 62L30 84M38 52H58M50 44L60 52L50 60M74 22A8 8 0 1 0 75 22M74 40V62L64 84M74 62L84 84"/>', '随 đi theo + 着: CÙNG VỚI, THEO.', '随 to follow + 着: ALONG WITH.'),
+  推出: W('<path d="M10 30V70H46V30M16 30L28 16M46 30L58 18M52 52H92M80 40L94 52L80 64"/>', '推 đẩy + 出 ra: ĐƯA RA.', '推 to push + 出 out: to LAUNCH.'),
+  直接: W('<path d="M14 50H86M72 36L88 50L72 64M14 34V66"/>', '直 thẳng + 接 nối: TRỰC TIẾP.', '直 straight + 接 to join: DIRECT.'),
+  乱: W('<path d="M14 24L40 40L20 56L52 68L34 86M58 14Q88 26 62 40Q46 52 80 56Q96 72 66 84"/>', 'Dây rối tung: LỘN XỘN.', 'A tangle of line: MESSY.'),
+  正常: W('<path d="M8 56H28L36 30L50 80L60 56H92M50 10A40 40 0 0 1 90 40"/>', '正 đúng + 常 thường: BÌNH THƯỜNG.', '正 right + 常 usual: NORMAL.'),
+  改变: W('<path d="M24 36Q34 14 58 18Q76 22 80 42M70 36L80 44L88 32M76 64Q66 86 42 82Q24 78 20 58M30 64L20 56L12 68"/>', '改 sửa + 变 đổi: THAY ĐỔI.', '改 to alter + 变 to become: to CHANGE.'),
   // Stage 97, If the line is quiet (HSK 4).
   通: W('<path d="M10 26H34V46H10ZM66 54H90V74H66ZM22 46V62Q22 72 32 72H66M34 36H50Q58 36 58 28V16M50 24L58 14L66 24"/>', '辶 bước đi + 甬: đi lọt qua, THÔNG.', '辶 walking + 甬: to get THROUGH.'),
   也许: W('<path d="M26 54Q10 52 12 38Q14 26 28 28Q36 10 54 16Q72 12 74 28Q88 32 82 46Q76 56 62 54ZM30 68A5 5 0 1 0 31 68M20 82A3 3 0 1 0 21 82M42 28Q50 20 54 30Q54 36 48 38M48 45V46"/>', '也 cũng + 许 cho phép: cũng có thể, CÓ LẼ.', '也 also + 许 to allow: it may be, PERHAPS.'),
@@ -2196,7 +2217,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 97: 甬 of 通, 午 of 许, 白 of 怕, 官 of 管, 可 of 何, 子 of 好, 寸 of 过, 去 of 却, 口 of 否, 兑 of 说 */ 通: [0, 1, 2, 3, 4, 5, 6], 何: [2, 3, 4, 5, 6], 好: [3, 4, 5], 过: [0, 1, 2], 却: [0, 1, 2, 3, 4], 否: [4, 5, 6],
   /* Stage 98: 页 of 项 and 顺, 建 of 键, 生 of 性, 攵 of 效, 羊 of 详 */ 项: [3, 4, 5, 6, 7, 8], 键: [5, 6, 7, 8, 9, 10, 11, 12], 详: [2, 3, 4, 5, 6, 7],
   /* Stage 99: 尤 of 优, 夬 of 缺, 寺 of 特, 工 of 式, the inside of 原, 肖 of 稍, 攵 of 微, 子 of 仔, 头 of 实 */ 式: [1, 2, 3], 原: [2, 3, 4, 5, 6, 7, 8, 9], 稍: [5, 6, 7, 8, 9, 10, 11], 微: [9, 10, 11, 12], 仔: [2, 3, 4],
-  /* Stage 100: 立 of 位, 旨 of 指, 车 of 连, 京 of 惊, 儿 of 竟, 井 of 进, 甬 of 通 */ 位: [2, 3, 4, 5, 6], 指: [3, 4, 5, 6, 7, 8], 连: [0, 1, 2, 3], 惊: [3, 4, 5, 6, 7, 8, 9, 10], 竟: [9, 10], 进: [0, 1, 2, 3], };
+  /* Stage 100: 立 of 位, 旨 of 指, 车 of 连, 京 of 惊, 儿 of 竟, 井 of 进, 甬 of 通 */ 位: [2, 3, 4, 5, 6], 指: [3, 4, 5, 6, 7, 8], 连: [0, 1, 2, 3], 惊: [3, 4, 5, 6, 7, 8, 9, 10], 竟: [9, 10], 进: [0, 1, 2, 3],
+  /* Stage 101: 大 of 因, 匕 of 此, 夕 and 寸 of 将, 吏 of 使, 丩 of 叫, 有 of 随, 攵 of 改 */ 因: [2, 3, 4], 此: [4, 5], 将: [3, 4, 5, 6, 7, 8], 叫: [3, 4], 随: [2, 3, 4, 5, 6, 7], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

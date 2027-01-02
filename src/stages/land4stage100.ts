@@ -675,7 +675,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Câu hỏi đầu tiên của người đại diện.', 'The representative’s first question.'),
   }))),
   rv_s100c_end: evening({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(VOICES_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s101a_intro', watch: () => ROOM, card: () => wonCard(VOICES_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s100a_intro') }],
     enter: () => { see('circuit', -2.5, -2.9, 1); xiao(.1, -2.6, { r: .1, mood: 'cheer' }); last(2.5, -2.7, { r: -.3, mood: 'cheer' }); place(5, .7); tomorrow(...VOICES_C); sfx.win(); later(.6, () => say(lineOf('rv_s100_circuit'))); },
     say: V('大家选她为代表: bản vẽ gốc của cái máy được mở ra, có một đường mực lạ. Chơi lại chặng này, hay nghỉ ở đây?', '大家选她为代表: the machine’s first drawing is unrolled, and one ink line looks odd. Play this stage again, or rest here?'),

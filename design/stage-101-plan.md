@@ -92,7 +92,7 @@ The machine finally waits. As night falls, every lamp on the map goes dark excep
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-101`. Run `node tools/handover/handover.mjs claim 101 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage101.ts`, focused test `tests/integration/land4stage101.spec.ts`. Put `design/stage-101-plan.md` in the first three lines of the module. Use `rv_s101_` for local dialogue and `rv_s101a_`, `rv_s101b_`, `rv_s101c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s100c_end` → `rv_s101a_intro`. Verify the live exit of Stage 100. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 100 (`rv_s100c_end -> rv_s101a_intro`).
 - **Exit** · `rv_s101c_end` → rv_s102a_intro. Let the Stage 102 owner wire the next link. Keep Rest available.
 - **Specific test** · An echo alone must leave the delivery pending. A later human answer must resolve it exactly once.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.
