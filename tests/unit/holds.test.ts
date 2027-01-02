@@ -239,6 +239,10 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['钢琴', '琴'], ['观看', '看'], ['兴奋', '激动'], ['厉害', '棒'], ['得意', '骄傲']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['歌手', '歌声'], ['观众', '演出'], ['台', '首'], ['弹', '喊'], ['激动', '厉害'], ['骄傲', '棒']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the jar of rain (Stage 96)', () => {
+    for (const [a, b] of [['感动', '感人'], ['感受', '感觉'], ['人生', '一生'], ['信心', '自信'], ['困难', '难'], ['失去', '丢']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['感动', '感觉'], ['放弃', '失去'], ['幸福', '羡慕'], ['面对', '困难'], ['笨', '可惜'], ['院长', '爱心']]) expect(holds(a, b), a + b).toBe(false);
+  });
   it('know the words of the theatre (Stage 82)', () => {
     for (const [a, b] of [['举办', '举行'], ['有趣', '好笑'], ['好笑', '幽默'], ['笑话', '开玩笑'], ['加入', '参加']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['部', '场'], ['话剧', '京剧'], ['话剧', '电视剧'], ['艺术', '动作'], ['活泼', '幽默'], ['活动', '加入']]) expect(holds(a, b), a + b).toBe(false);
@@ -258,6 +262,10 @@ describe('words that could both be true', () => {
   it('know the words of the law office (Stage 90)', () => {
     for (const [a, b] of [['法', '法律'], ['管', '管理'], ['费', '费用'], ['看法', '意见'], ['对于', '对']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['支持', '反对'], ['接受', '拒绝'], ['免费', '收费'], ['律师', '法律'], ['尊重', '支持']]) expect(holds(a, b), a + b).toBe(false);
+  });
+  it('know the words of the quiet line (Stage 97)', () => {
+    for (const [a, b] of [['也许', '可能'], ['要是', '如果'], ['不管', '无论'], ['不必', '不用'], ['却', '然而'], ['尽管', '虽然']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['要是', '尽管'], ['通', '恐怕'], ['无法', '只好'], ['任何', '不论'], ['是否', '再说'], ['不必', '却']]) expect(holds(a, b), a + b).toBe(false);
   });
   it('know the words of the meeting (Stage 91)', () => {
     for (const [a, b] of [['小组', '组'], ['目标', '目的'], ['商量', '讨论'], ['提到', '提'], ['意见', '想法'], ['共同', '一起']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);

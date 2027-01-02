@@ -90,5 +90,10 @@
   "90": {"world":["src/world/margin.ts"],"lines":["data/stages/margin_lines.json"],"tests":["tests/integration/land4stage90.spec.ts"]},
   "91": {"world":["src/world/council.ts"],"lines":["data/stages/council_lines.json"],"tests":["tests/integration/land4stage91.spec.ts"]},
   "92": {"world":["src/world/canteen.ts"],"lines":["data/stages/canteen_lines.json"],"tests":["tests/integration/land4stage92.spec.ts"]},
-  "93": {"world":["src/world/diary.ts"],"lines":["data/stages/diary_lines.json"],"tests":["tests/integration/land4stage93.spec.ts"]}
+  "93": {"world":["src/world/diary.ts"],"lines":["data/stages/diary_lines.json"],"tests":["tests/integration/land4stage93.spec.ts"]},
+  "94": {"world":["src/world/bothends.ts"],"lines":["data/stages/bothends_lines.json"],"tests":["tests/integration/land4stage94.spec.ts"]},
+  "95": {"world":["src/world/apology.ts"],"lines":["data/stages/apology_lines.json"],"tests":["tests/integration/land4stage95.spec.ts"]},
+  "96": {"world":["src/world/rainjar.ts"],"lines":["data/stages/rainjar_lines.json"],"tests":["tests/integration/land4stage96.spec.ts"]},
+  "97": {"world":["src/world/firststation.ts"],"lines":["data/stages/firststation_lines.json"],"tests":["tests/integration/land4stage97.spec.ts"]},
+  "98": {"world":["src/world/dispatch.ts"],"lines":["data/stages/dispatch_lines.json"],"tests":["tests/integration/land4stage98.spec.ts"]}
 }
