@@ -20,7 +20,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     # The limit only stops a machine that hangs. The slowest one needed more than 45 minutes at 58 stages (run 53037733449), and every stage adds tests.
-    timeout-minutes: 90
+    timeout-minutes: 120
     # Leave room for a preview on an account with 20 concurrent runners.
     strategy:
       fail-fast: false
