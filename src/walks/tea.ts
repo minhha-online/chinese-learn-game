@@ -13,11 +13,9 @@ import { burst } from '../world/scene';
 import { showCups, type Filled } from './cups';
 import { switchedOn } from './flag';
 import { teaErrand, type TeaErrand } from './offer';
-import { PLACES, THREE_THINGS, upright, type PlaceId } from './places';
+import { PLACES, WALK_VIEW, upright, type PlaceId } from './places';
 
 type Word = '水' | '茶';
-/** The errand's panel is a tall one: the three places are framed a little higher than usual. */
-const ERRAND_VIEW = { ...THREE_THINGS, up: .15 };
 /** The two cups on the tea table, close enough to see what is in them. */
 const TABLE_VIEW = { x: PLACES.tea.x - .3, y: .8, z: PLACES.tea.z, d: 5.5, yaw: -.5, pitch: .55 };
 /** Where each is to be had. */
@@ -115,7 +113,7 @@ const fetch = (i: number): Step => ({
   // With the sound off the word is there to read.
   say: () => canHear(word()) ? ASK[i] : V(`${ASK[i].vi} ${word()} (${PINYIN[word()]})`, `${ASK[i].en} ${word()} (${PINYIN[word()]})`),
   go: places, buttons,
-  watch: () => upright() && Math.hypot(me.x - ERRAND_VIEW.x, me.z - ERRAND_VIEW.z) < 12 ? ERRAND_VIEW : null,
+  watch: () => upright() && Math.hypot(me.x - WALK_VIEW.x, me.z - WALK_VIEW.z) < 12 ? WALK_VIEW : null,
 });
 
 function score(): Both {

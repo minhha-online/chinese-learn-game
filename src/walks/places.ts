@@ -22,3 +22,5 @@ export const PLACES: Readonly<Record<PlaceId, Place>> = {
 export const upright = (): boolean => innerHeight > innerWidth * 1.05;
 /** From here the well side's three things, the bun stall, the bucket and the tea table, are all seen on an upright phone. */
 export const THREE_THINGS: Focus = { x: 3, y: 1, z: 4, d: 14, yaw: 1.18, pitch: .6 };
+/** The same for a walk, whose panel is a tall one: framed a little higher. */
+export const WALK_VIEW: Focus = { ...THREE_THINGS, up: .15 };

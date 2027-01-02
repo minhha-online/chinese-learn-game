@@ -115,6 +115,8 @@ A script played these, not a person: it never hesitates or takes a wrong turn, s
 
 ### P3.3
 
+**Built, switched off (2027-01-02).** Try it with `?clues=on`: in the lantern, open a secret and press **Walk there** ([code](../src/walks/clue.ts), [browser checks](../tests/integration/clue_walk.spec.ts)). The well, the tea stall and the old tree are walked to. The bench is not in the village, so the first clue of the tree's secret keeps to its buttons. The walk stays in memory and writes nothing to the save. Not checked: a person, a real phone, the wording.
+
 **Connect the lantern to the village.** Share [E07 actions](../src/efficiency/e07a/quest.ts) and [eligibility](../src/efficiency/i03/data.ts) across the two controls. The lantern currently pauses movement. On “Walk there”, close it, clear held input and restore movement before showing a single clue. Reopen the place buttons at the same clue on request.
 
 - Match `well` and `tea-stall` to real village targets. Validate `bench` and `old-tree` separately. The [graph checker](../src/efficiency/e07b/check.ts) proves logical paths only. Test collision clearance and touch reachability from both directions. If a physical target is missing, retain the button path.
@@ -122,6 +124,8 @@ A script played these, not a person: it never hesitates or takes a wrong turn, s
 - On cancel, restore the original village position and objective. On reload, discard the temporary route and use the existing safe checkpoint. On account change, clear temporary state before loading the new player. Restore the camera, interaction targets and input on every exit. Visiting the tree for a clue must never set `tree_day`.
 
 ### P3.4
+
+**Ready to run, not run (2027-01-02).** The [observer's sheet](exploration/pilot.md) has the two links, what to write down and the tables. No tester has tried it yet, so nothing is decided.
 
 **Decide whether to expand.** For a first usability check, aim for ten consenting beginners. Alternate assignment between walking and place buttons for the same tea activity. Keep the words, hints, payoff and five-minute budget identical. Record non-starters, switches of control, hints, exits and how many voluntarily explore again.
 
