@@ -221,6 +221,14 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 
 **Pass when** the same history and available content produce a reproducible offer offline. Test a first visit, no due words, an unavailable speaker, an expired route, hints, interruption and repeated delivery. A completed answer is recorded once.
 
+**P7 checked, 2027-01-02: mostly there already, as Today's practice** (the T key in the village). Nothing new was built. [missions.spec.ts](../tests/integration/missions.spec.ts) and [upgrade_x02.spec.ts](../tests/integration/upgrade_x02.spec.ts) passed, 18 tests.
+
+- **P7.1:** [recommend.ts](../src/learning/recommend.ts) picks from due and often missed words, the goal, the minutes and what the player can do, offers one errand with its reason and one beside it, and has “Not today”.
+- **P7.2:** [The village errands](../src/missions/village.ts) include fetching what is asked (水 or 茶), catching the lying sign (水, 茶, 包子) and writing 水 into the well. A wrong thing gets a reaction and another try, and walking freely stays open.
+- **P7.3:** Answers go through the game's usual grading once, and hinted answers are kept apart.
+- **Not there:** an order with a number (two buns), an errand that fetches, delivers and comes back, places other than the village, and the next-day comparison, which needs real players.
+
+
 ### P8
 
 **Chinese abilities and environmental puzzles.** Let the world show a character’s meaning. A player who used 水 at the well can fill a dry channel to float a boat. This gives the word a new use beyond the P3 vessel.
