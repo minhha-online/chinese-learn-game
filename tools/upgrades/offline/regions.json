@@ -1,9 +1,6 @@
 {
-  "note": "What each pack holds, by the start of the built file's name. shell: what the game asks for before the first tap. village: the tutorial's recordings.",
-  "shell": {
-    "files": ["index.html", "LICENCES.txt"],
-    "chunks": ["index", "preload-helper", "main", "1", "2", "3", "4"],
-    "fonts": true
-  },
-  "village": { "clips": ["want_water", "this_buns", "this_tea", "please_tea", "please_water", "thanks"] }
+  "note": "What the offline packs hold. The code is found in the build itself. village: the tutorial's recordings. lands: the connected stages of each land; a land gets a pack once data/stages/stages.json loads it. verified: the packs a cold offline run has played, the only ones offered to a player (docs/mobile-app-and-offline.md, M04).",
+  "village": { "clips": ["want_water", "this_buns", "this_tea", "please_tea", "please_water", "thanks"] },
+  "lands": { "1": [1, 8], "2": [9, 28], "3": [29, 53], "4": [54, 103], "5": [104, 104] },
+  "verified": ["shell", "village"]
 }

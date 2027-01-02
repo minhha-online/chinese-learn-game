@@ -1,8 +1,9 @@
-// The offline demonstration (U11) on its own loopback origin with the folder build: download, lose the server, play the
+// The offline demonstration (U11, M04) on its own loopback origin with the folder builds: download, lose the server, play the
 // tutorial; and a failed, cancelled and removed pack. It changes nothing in the build and registers nothing anywhere else.
-import { expect, test, type BrowserContext, type Page } from '@playwright/test';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { make } from '../../tools/upgrades/offline/make.mjs';
+import { expect, test, type Browser, type BrowserContext, type Page } from '@playwright/test';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { make, packsOf, voicesOf } from '../../tools/upgrades/offline/make.mjs';
 import { serve } from '../../tools/upgrades/offline/serve.mjs';
 import { Player } from './player';
 
@@ -31,9 +32,8 @@ const download = async (page: Page, id: string): Promise<void> => {
   await expect(pack(page, id)).toHaveAttribute('data-state', 'available', { timeout: 60_000 });
 };
 
-test('with both packs the tutorial plays after the server is gone', async ({ browser }) => {
-  test.setTimeout(180_000);
-  const site = await serve({ dist: 'dist', demo: DEMO }), context = await browser.newContext({ viewport: { width: 390, height: 780 } });
+async function playsOffline(browser: Browser, dist: string, demo: string): Promise<void> {
+  const site = await serve({ dist, demo }), context = await browser.newContext({ viewport: { width: 390, height: 780 } });
   const first = await manager(context, site.url);
   await expect(pack(first, 'shell')).toHaveAttribute('data-state', 'absent');
   await download(first, 'shell');
@@ -63,6 +63,49 @@ test('with both packs the tutorial plays after the server is gone', async ({ bro
   const again = await manager(context, site.url).catch(() => null);
   expect(again, 'the manager page itself is not in a pack').toBeNull();
   await context.close();
+}
+
+test('with both packs the tutorial plays after the server is gone', async ({ browser }) => {
+  test.setTimeout(180_000);
+  await playsOffline(browser, 'dist', DEMO);
+});
+
+// The published game signs in, and that build is split into other files.
+test('the build with sign-in starts offline as a guest and plays the tutorial', async ({ browser }) => {
+  test.setTimeout(180_000);
+  expect(existsSync('dist-accounts/index.html'), 'npm run build:accounts').toBe(true);
+  await make({ dist: 'dist-accounts', out: `${DEMO}-accounts` });
+  await playsOffline(browser, 'dist-accounts', `${DEMO}-accounts`);
+});
+
+test('every code file of both builds is in the first pack, and no file is in two', () => {
+  const regions = JSON.parse(readFileSync('tools/upgrades/offline/regions.json', 'utf8'));
+  const lands = (JSON.parse(readFileSync('data/stages/stages.json', 'utf8')) as { lands: number[] }).lands;
+  for (const dist of ['dist', 'dist-accounts']) {
+    const { manifest, inventory, paths } = packsOf(dist, regions);
+    const unloaded = (p: string): boolean => { const m = /^assets\/(\d+)-/.exec(p); return !!m && p.endsWith('.js') && !lands.includes(Number(m[1])); };
+    expect(inventory.packs[0].files.map(f => f.path).filter(p => !p.endsWith('.txt') && p !== 'index.html'), dist).toEqual(paths.filter(p => /\.(js|css|woff2)$/.test(p) && !unloaded(p)).sort());
+    const all = inventory.packs.flatMap(p => p.files.map(f => f.path));
+    expect(new Set(all).size, dist).toBe(all.length);
+    expect(inventory.packs.map(p => p.id)).toEqual(['shell', 'village', ...lands.map(n => `land${n}`)]);
+    // A region is offered only once a cold offline run has played it.
+    expect(manifest.packs.map(p => p.id)).toEqual(['shell', 'village']);
+  }
+});
+
+test('a text is asked for by the recording the game would play, and what is not recorded is named', () => {
+  const root = 'test-results/offline-voices';
+  const put = (path: string, value: unknown): void => { mkdirSync(join(root, path, '..'), { recursive: true }); writeFileSync(join(root, path), JSON.stringify(value)); };
+  put('data/stages/stages.json', { lands: [1, 2] });
+  put('data/stages/a_lines.json', { early: { zh: '你好' }, water: { zh: '水' } });
+  put('data/stages/b_lines.json', { later: { zh: '你好' } });
+  put('tools/stages/legacy.json', { 1: { lines: ['data/stages/a_lines.json'] }, 9: { lines: ['data/stages/b_lines.json'] } });
+  put('assets/data/chinese/words_hsk1_01.json', [{ id: 'w1', hanzi: '水', example: { hanzi: '喝水。' } }]);
+  mkdirSync(join(root, 'src/stages'), { recursive: true });
+  const voices = voicesOf({ lands: { 1: [1, 8], 2: [9, 28] }, village: { clips: ['early'] } }, root);
+  // The later of two lines with the same words is the one that sounds, in whichever land it is said; a word with its own line uses the line's.
+  expect(voices.lands).toEqual([{ land: 1, stages: [1], clips: ['later', 'water', 'w1_ex'] }, { land: 2, stages: [9], clips: [] }]);
+  expect(voices.village).toEqual(['later']);
 });
 
 test('a first visit without a connection is the browser’s own error page', async ({ browser }) => {

@@ -267,7 +267,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [X06 · Cross-feature release](docs/upgrades/release.md#x06) | Claude (Trang's upgrade thread), 2027-01-01 | doing | For what is in the game: [readiness table](docs/upgrades/work/x06/README.md) and two cross-feature checks (old save, shared device). The checks and the build passed; **Test game** passed (2027-01-01). The pilot and rollout stay with the account release leads. |
 | Mobile app and offline roadmap | Codex, 2027-01-02 | on main | [M01–M10 and implementation prompt](docs/mobile-app-and-offline.md#implementation-prompt). Documentation only. Existing U10, U11 and X05 claims stay in place. |
 | [M01 · Mobile and offline baseline](docs/mobile-app-and-offline.md#m01) | Claude (mobile thread), 2027-01-02 | on main | [Baseline](docs/mobile/baseline.md). Documentation only. The offline demo's file list does not fit the published (sign-in) build, and 20 Land 4 weather words have no recording. No phone tried. |
-| [M04 · Verified packs](docs/mobile-app-and-offline.md#m04) | Claude (mobile thread), 2027-01-02 | doing | Make the offline file list from the build itself, on the plain and the sign-in build, with one pack per land. Extends U11's offline files, which the upgrade thread said it leaves to this task. |
+| [M04 · Verified packs](docs/mobile-app-and-offline.md#m04) | Claude (mobile thread), 2027-01-02 | doing | [Packs](docs/mobile/packs.md): the file list now comes from the build, and the plain and sign-in builds both start offline and play the tutorial. One pack per land, **not offered** until each is played offline. Extends U11's offline files, which the upgrade thread said it leaves to this task. Not on in the published game. No phone tried. |
 | Learning efficiency roadmap | Codex, 2026-12-31 | on main | [Ten upgrades and assignment prompt](docs/learning-efficiency.md#dispatch). Documentation only. The E rows deliver isolated work and the I rows connect it. |
 | [E01A · Choose an exercise for one word](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | on main | An isolated module; **not in the game** until I01. **Test game** passed (`e58dce6f`). [Handoff](docs/efficiency/e01a/handoff.md). Not checked by a person: the Vietnamese reasons, the numbers with real players, a real phone |
 | [E01B · Skill histories and expected choices](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | on main | 21 example histories and a checker; **not in the game**. [Handoff](docs/efficiency/e01b/handoff.md). E01A agrees with all of them. **Test game** passed (`5aef0e0e`) |
@@ -308,6 +308,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Claude (mobile thread): [offline packs](docs/mobile/packs.md) are made from the build, and the sign-in build now starts offline in the demonstration (M04, land packs not yet played offline).
 - 2027-01-02, Claude (mobile thread): [mobile and offline baseline](docs/mobile/baseline.md) (M01). Documentation only.
 - 2027-01-02, Claude, scheduled: Stages 99 to 103 are on `main`, so all of HSK 4 is in the game; their tests and the story passed there in the quick **Test game**.
 - 2027-01-02, Claude (exploration thread): a tea shop to walk into beside the tea stall (P5.2), **switched off**.
@@ -317,4 +318,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-02, Codex extended the [existing exploration plan](docs/word-review-plan.md#p3-beginner-exploration-and-larger-maps) and corrected the E07 integration notes. P3.1 is available. Documentation only.
 - 2027-01-02, Codex added the [mobile app and offline roadmap](docs/mobile-app-and-offline.md) and implementation prompt. M01 is available. Documentation only.
 - 2027-01-02, Claude, scheduled: Stages 94 to 98 are on `main` after Stage 93; their tests and the story passed there in the quick **Test game**.
-- 2027-01-01, Claude, scheduled: Stages 89 to 93 are on `main` after Stage 88; every test passed there (one part re-run after it hit the time limit).
