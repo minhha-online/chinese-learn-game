@@ -95,5 +95,10 @@
   "95": {"world":["src/world/apology.ts"],"lines":["data/stages/apology_lines.json"],"tests":["tests/integration/land4stage95.spec.ts"]},
   "96": {"world":["src/world/rainjar.ts"],"lines":["data/stages/rainjar_lines.json"],"tests":["tests/integration/land4stage96.spec.ts"]},
   "97": {"world":["src/world/firststation.ts"],"lines":["data/stages/firststation_lines.json"],"tests":["tests/integration/land4stage97.spec.ts"]},
-  "98": {"world":["src/world/dispatch.ts"],"lines":["data/stages/dispatch_lines.json"],"tests":["tests/integration/land4stage98.spec.ts"]}
+  "98": {"world":["src/world/dispatch.ts"],"lines":["data/stages/dispatch_lines.json"],"tests":["tests/integration/land4stage98.spec.ts"]},
+  "99": {"world":["src/world/tworoutes.ts"],"lines":["data/stages/tworoutes_lines.json"],"tests":["tests/integration/land4stage99.spec.ts"]},
+  "100": {"world":["src/world/hundredvoices.ts"],"lines":["data/stages/hundredvoices_lines.json"],"tests":["tests/integration/land4stage100.spec.ts"]},
+  "101": {"world":["src/world/circuit.ts"],"lines":["data/stages/circuit_lines.json"],"tests":["tests/integration/land4stage101.spec.ts"]},
+  "102": {"world":["src/world/nightdock.ts"],"lines":["data/stages/nightdock_lines.json"],"tests":["tests/integration/land4stage102.spec.ts"]},
+  "103": {"world":["src/world/lastwell.ts"],"lines":["data/stages/lastwell_lines.json"],"tests":["tests/integration/land4stage103.spec.ts"]}
 }
