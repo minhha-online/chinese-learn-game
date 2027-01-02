@@ -220,7 +220,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | on main | P0–P2 shipped, including a ribbon on the old tree for each day of practice. **Test game** passed (`79fd5f3`). Not checked: by a person, on a real phone, Vietnamese wording, the walk to the tree |
 | [P3 · Beginner exploration plan](docs/word-review-plan.md#p3-beginner-exploration-and-larger-maps) | Codex, 2027-01-02 | on main | Documentation only (`658c51c`). P3.1–P3.5 describe proposed work. Keep the existing P2 walk and I03 activities. |
 | [P3.1 · Check the opening and tree walk](docs/word-review-plan.md#p31) | Claude (exploration thread), 2027-01-02 | doing | Reproduce the current route and record where beginners need help. The human phone check remains open. Fix only demonstrated gaps before extending the map. |
-| P4–P12 · Exploration roadmap | Codex, 2027-01-02 | doing | Documentation only. Extend the same plan after P3. The P3.1 and mobile assignments stay separate. |
+| [P4–P12 · Exploration roadmap](docs/word-review-plan.md#exploration-roadmap) | Codex, 2027-01-02 | on main | Plan only (`85b2e19`). Follow P3.4 and P3.5 before extending the route. Reuse finished work and check the [phase dependencies](docs/word-review-plan.md#exploration-roadmap) before claiming implementation. |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude (upgrade thread), 2027-01-01 | on main | `tools/data/grammar.schema.json` and `topics.schema.json`, with samples; the checker reads them by file name. Rules in `AGENTS.md` under "Writing data". Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2). Checked: its 8 tests and all word lists pass. Not checked: on real grammar data |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
@@ -306,6 +306,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Codex added [P4–P12](docs/word-review-plan.md#exploration-roadmap) to the existing exploration plan. The P3.1 assignment remains with its current owner. Documentation only.
 - 2027-01-02, Codex extended the [existing exploration plan](docs/word-review-plan.md#p3-beginner-exploration-and-larger-maps) and corrected the E07 integration notes. P3.1 is available. Documentation only.
 - 2027-01-02, Codex added the [mobile app and offline roadmap](docs/mobile-app-and-offline.md) and implementation prompt. M01 is available. Documentation only.
 - 2027-01-02, Claude, scheduled: Stages 94 to 98 are connected after Stage 93; their tests pass, waiting for **Test game**. A line missing in `tools/voice/make_voice.py` since Stage 81 is back.
@@ -315,4 +316,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude (E01A thread): the ten learning upgrades are switched **on for everyone** (the person: "open all"); 633 browser tests passed here, waiting for **Test game**.
 - 2027-01-01, Claude (E01A thread): the learning efficiency upgrades I01 to I04 are on `main` with **Test game** passed and on the website, **all switched off**. Waiting for the person to try them.
 - 2027-01-01, Claude, scheduled: Stages 79 to 83 are on `main` after Stage 78; every test passed there.
-- 2027-01-01, Claude (E01A thread): the learning efficiency upgrades (I01 to I05) are in the game, **all switched off**; each has an address switch for trying it. Waiting for **Test game**.
