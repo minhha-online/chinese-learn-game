@@ -3,6 +3,8 @@
 **Đề xuất triển khai · 02/01/2027 · Codex**  
 Phạm vi của tài liệu là thiết kế và kế hoạch. Hai ảnh dùng dữ liệu minh họa. Các thay đổi dưới đây chưa được phát hành.
 
+**[Bàn giao triển khai và prompt cho AI](IMPLEMENTATION.md)**
+
 [Ba trang Nhật ký](journal.png) · [Học chữ 男](hanzi.png) · [Các bước triển khai](#roadmap) · [Kiểm thử](#checks)
 
 ### [Học bằng tai · kế hoạch và minh họa](audio.md)
