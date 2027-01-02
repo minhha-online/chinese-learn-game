@@ -25,6 +25,14 @@ const fresh = (() => {
 })();
 /** The time in the game for as long as the checks run: noon of the day they began. A check that plays past midnight would meet the Morning Gate of the next day. */
 const NOON = new Date().setHours(12, 0, 0, 0);
+/** PACKS=shell,village,land1 answers only what those offline packs hold, as with the server gone (docs/mobile/packs.md).
+ *  Make the list first: node tools/upgrades/offline/make.mjs. */
+const packed = (() => {
+  if (!process.env.PACKS) return null;
+  const { packs } = JSON.parse(readFileSync('test-results/offline/inventory.json', 'utf8')) as { packs: { id: string; files: { path: string }[] }[] };
+  const ids = process.env.PACKS.split(',');
+  return new Set(packs.filter(p => ids.includes(p.id)).flatMap(p => p.files.map(f => f.path)));
+})();
 /** Answers the address of the checks with the build. */
 export async function serve(page: Page): Promise<void> {
   expect(fresh(), 'dist/ is missing or older than the game: npm run build').toBe(true);
@@ -33,8 +41,8 @@ export async function serve(page: Page): Promise<void> {
     window.Date = class extends Real { constructor(...at: unknown[]) { super(...(at.length ? at : [noon]) as [number]); } static now(): number { return noon; } } as DateConstructor;
   }, NOON);
   await page.route(`${HOME}**`, r => {
-    const { pathname } = new URL(r.request().url()), file = join('dist', pathname === '/' ? 'index.html' : decodeURIComponent(pathname));
-    return existsSync(file) ? r.fulfill({ contentType: TYPES[extname(file)], body: readFileSync(file) }) : r.fulfill({ status: 404 });
+    const { pathname } = new URL(r.request().url()), path = pathname === '/' ? 'index.html' : decodeURIComponent(pathname.slice(1)), file = join('dist', path);
+    return existsSync(file) && (!packed || packed.has(path)) ? r.fulfill({ contentType: TYPES[extname(file)], body: readFileSync(file) }) : (packed && console.log('NOT PACKED', path), r.fulfill({ status: 404 }));
   });
 }
 export const strokes = (ch: string): [number, number][][] => JSON.parse(readFileSync(`node_modules/hanzi-writer-data/${ch}.json`, 'utf8')).medians;
