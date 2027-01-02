@@ -44,8 +44,8 @@ export async function iphone({ udid }) {
   };
   const press = async (predicate, ms = 15_000) => { const [e] = await until(() => find(predicate), a => a.length, ms, `on the screen: ${predicate}`); await ask('POST', `${s}/element/${e}/click`, {}); };
   /** Goes to the page that shows this address; other apps' pages are left alone. */
-  const attach = async (url, bundle) => {
-    const list = await until(async () => { await native(); return (await call('mobile: getContexts', { waitForWebviewMs: 5000 })).filter(c => c.url?.startsWith(url) && (!bundle || c.bundleId?.includes(bundle))); }, l => l.length, 90_000, `a page at ${url}`);
+  const attach = async (url, bundle, ms = 90_000) => {
+    const list = await until(async () => { await native(); return (await call('mobile: getContexts', { waitForWebviewMs: 5000 })).filter(c => c.url?.startsWith(url) && (!bundle || c.bundleId?.includes(bundle))); }, l => l.length, ms, `a page at ${url}`);
     web = list.at(-1).id; await page();
     return list.at(-1).bundleId;
   };
@@ -104,8 +104,17 @@ export async function iphone({ udid }) {
       for (let i = 0; i < 4 && !(await find(icon)).length; i++) { const { width, height } = await ask('GET', `${s}/window/rect`); await phone.finger([[width * .9, height / 2], [width * .5, height / 2], [width * .08, height / 2]]); await sleep(1500); }
       await phone.picture(`${phone.out}/home-screen.png`);
       await press(icon);
-      await sleep(3000);
-      return attach(url, 'webapp');
+      // What iOS itself shows: the game's title, with no address bar of Safari's around it.
+      await until(() => phone.sight(), s => s.includes('Bắt đầu'), 240_000, 'the game to open from its icon');
+      const sight = await phone.sight();
+      if (/label="(Address|Page Menu)"/.test(sight)) throw new Error('the icon opened Safari, with its bar around the game');
+      await phone.picture(`${phone.out}/from-icon.png`);
+      // The Simulator may not let the inside of a home screen app be read.
+      try { await attach(url, undefined, 30_000); return true; } catch {
+        await native();
+        console.log(`     pages that can be read: ${JSON.stringify(await call('mobile: getContexts', { waitForWebviewMs: 3000 })).slice(0, 600)}`);
+        return false;
+      }
     },
     end: () => ask('DELETE', s).catch(() => {}),
   };

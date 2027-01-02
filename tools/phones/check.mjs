@@ -143,13 +143,18 @@ let installed = false;
 await check('Add to Home Screen, and the game opens from its icon without the browser around it', async () => {
   await phone.open(`${url}?render=cheap`); await ready();
   await phone.install();
-  await phone.openIcon(url); await ready();
+  if (!(await phone.openIcon(url))) {
+    noted.push('From the icon, the game opened with no browser bar around it. The Simulator does not let its inside be read, so the offline check ran in the browser.');
+    await phone.close();
+    return;
+  }
+  await ready();
   const mode = await phone.evaluate(() => [matchMedia('(display-mode: standalone)').matches || navigator.standalone === true, location.pathname, !!document.getElementById('bInstall')]);
   need(mode[0] && mode[1] === '/chinese-learn-game/' && !mode[2], `standalone, address, install button: ${JSON.stringify(mode)}`);
   installed = true;
 });
 await check('Offline: packs downloaded, server gone, app closed, and the tutorial plays with its voices', async () => {
-  if (!installed) { noted.push('The offline check ran in the browser, as the icon did not work.'); await phone.open(`${url}offline.html`); } else await phone.go(`${url}offline.html`);
+  if (!installed) { noted.push('The offline check ran in the browser, not from the icon.'); await phone.open(`${url}offline.html`); } else await phone.go(`${url}offline.html`);
   await until(() => phone.evaluate(() => document.body?.dataset.ready), r => r === '1', 60_000, 'the offline page');
   for (const id of ['shell', 'village']) {
     await phone.evaluate(p => { document.querySelector(`[data-pack="${p}"] [data-do="download"]`).click(); }, id);

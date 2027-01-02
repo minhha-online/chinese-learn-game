@@ -78,7 +78,8 @@ export async function android({ port }) {
       await phone.picture(`${phone.out}/install-second.png`);
       // Android's own question, or Chrome's second step.
       for (let i = 0; i < 2; i++) { const e = nodes().find(called(/^(Add to home screen|Add automatically|Add|Install)$/i)); if (!e) break; sh(`input tap ${e.x} ${e.y}`); await sleep(4000); }
-      phone.icon = /Stolen Words/;
+      // The launcher shows the manifest's short name.
+      phone.icon = /Chữ Hán|Stolen Words/;
       return 'The Stolen Words';
     },
     openIcon: async url => {
@@ -90,7 +91,7 @@ export async function android({ port }) {
       await press(called(phone.icon), 'the game’s icon', 90_000);
       await sleep(3000);
       await attach(url, old);
-      return target;
+      return true;
     },
     end: async () => { socket?.close(); },
   };
