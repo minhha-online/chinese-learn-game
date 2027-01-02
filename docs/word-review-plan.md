@@ -87,6 +87,17 @@ This is a proposal. P3 adds optional walks to the same story and save. Before cl
 
 **Deliverable.** Append anonymous results and the smallest supported fix to this section. Keep scripted results separate from observations of consenting beginners on a real phone. Without testers, complete the scripted checks and prototype within the village. Leave the human check open.
 
+#### P3.1 results, scripted (2027-01-02, from `4a38f48e`)
+
+A script played these, not a person: it never hesitates or takes a wrong turn, so neither was measured. Phone 360 × 640 by touch in Vietnamese; desktop 1280 × 720 by keys in English.
+
+- **Opening, fresh guest save.** Played to free play on both. Every next place was on screen or had an edge arrow. The blank 水 sheet keeps **Draw one for me** in the panel.
+- **Tree walk, returning save.** Four taps up the road and about 7 seconds of walking from where a visit starts reach the tree. The short way back is offered on arrival. Nothing in the village points at the tree before the player has walked past `z = -15`.
+- **First obstacle found.** On the phone the first listening test showed none of its three things in full, and one edge arrow lay under the sound button. Walking by an arrow answers on arrival, so a beginner could be marked wrong for a thing they never saw.
+- **Fix.** On an upright screen that test now looks from further off, so all three are seen. Edge arrows no longer stack over the top bar ([checks](../tests/integration/exploration.spec.ts)).
+- **Seen and left alone.** The sign test after it also has boards out of sight on a phone. They face the middle from opposite sides, so one view cannot read all three. Watch a beginner there before changing it.
+- **Human check: open.** Nobody who knows no Chinese has tried it, and no real phone was used. The fork ribbon stays unbuilt until someone misses the fork.
+
 ### P3.2
 
 **Tea for Two, a 60–90 second introduction.** Use the same well and tea stall as the later secret. Introduce the actions with familiar words only. Reserve the original sentences, ending and stage requirements for the lantern.
@@ -98,9 +109,13 @@ This is a proposal. P3 adds optional walks to the same story and save. Before cl
 | Deliver | Hear 茶. At the tea stall steam rises, and two characters share the drink. Offer a return to the story or another look around. | Allow a non-walking action and cancel at each step. Show a readable equivalent when muted. Support Vietnamese and English. |
 | Later visit | If a word is due, offer a supported review with water and tea in a different order or context. | Let the normal review scheduler decide what is eligible. Leave the tree question available. |
 
+**Built, switched off (2027-01-02).** Try it with `?tea=on` on a save that has finished the well story ([code](../src/walks/tea.ts), [browser checks](../tests/integration/tea.spec.ts), [who is asked](../tests/unit/walks_offer.test.ts)). A line from Wukong, a button on the panel's edge and the tea stall's marker offer it; the companion does not point it out yet. When 水 or 茶 is due, the two are asked in the other order and the book's review of both is offered. The Chinese is the existing 水 and 茶 recordings; the Vietnamese and English are drafts. Not checked: a person, a real phone, the wording.
+
 **Implementation.** Use one reversible switch for the new walk. Default it off during development. Share the location handling with P3.3. Use existing recordings where available and review any new wording. Keep the cup, invitation and route in memory. Seeing a label, following a hint or reaching a place earns no mastery, ribbon or graded attempt. Only the existing review flow can grade a later answer. Count prompted work as assisted.
 
 ### P3.3
+
+**Built, switched off (2027-01-02).** Try it with `?clues=on`: in the lantern, open a secret and press **Walk there** ([code](../src/walks/clue.ts), [browser checks](../tests/integration/clue_walk.spec.ts)). The well, the tea stall and the old tree are walked to. The bench is not in the village, so the first clue of the tree's secret keeps to its buttons. The walk stays in memory and writes nothing to the save. Not checked: a person, a real phone, the wording.
 
 **Connect the lantern to the village.** Share [E07 actions](../src/efficiency/e07a/quest.ts) and [eligibility](../src/efficiency/i03/data.ts) across the two controls. The lantern currently pauses movement. On “Walk there”, close it, clear held input and restore movement before showing a single clue. Reopen the place buttons at the same clue on request.
 
@@ -109,6 +124,8 @@ This is a proposal. P3 adds optional walks to the same story and save. Before cl
 - On cancel, restore the original village position and objective. On reload, discard the temporary route and use the existing safe checkpoint. On account change, clear temporary state before loading the new player. Restore the camera, interaction targets and input on every exit. Visiting the tree for a clue must never set `tree_day`.
 
 ### P3.4
+
+**Ready to run, not run (2027-01-02).** The [observer's sheet](exploration/pilot.md) has the two links, what to write down and the tables. No tester has tried it yet, so nothing is decided.
 
 **Decide whether to expand.** For a first usability check, aim for ten consenting beginners. Alternate assignment between walking and place buttons for the same tea activity. Keep the words, hints, payoff and five-minute budget identical. Record non-starters, switches of control, hints, exits and how many voluntarily explore again.
 
@@ -177,6 +194,10 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 - **P5.2 Enter and leave.** Reuse appropriate [house](../src/world/house.ts) and [kitchen](../src/world/kitchen.ts) props. Preserve the outside doorway and camera on exit. Pause ambient movement during close inspection. Add a schoolroom or workshop only when it supports another activity.
 
 **Pass when** a muted player can identify the target, a tap on a small screen selects the intended prop, and an exit or interruption returns safely. Inspecting objects never advances a stage, clears escaped words or counts as independent recall.
+
+**P5.1 built, switched off** ([try it](https://minhha-online.github.io/chinese-learn-game/?look=on), on a save that is at rest in the village). Five things answer: the bucket (水), the tea table (茶), the bun stall (包子), the old tree (树) and the village gate (门). They are listed in [objects.json](../src/walks/objects.json), with their stable word IDs; the code is [look.ts](../src/walks/look.ts) and the check is [look.spec.ts](../tests/integration/look.spec.ts), on a computer and an upright phone. A tap on a thing walks there and shows the hanzi, pinyin, meaning and the thing's name, and says the word. Looking writes nothing to the save, so 树 and 门 are not added to My Words. The button to My Words is there only for a word already met. While the tea invitation stands, the tea table answers as the invitation. Not checked: a real phone, and the new Vietnamese. The well keeps its old "hear its name" marker.
+
+**P5.2 built, switched off** ([try it](https://minhha-online.github.io/chinese-learn-game/?shop=on), on a save that is at rest in the village). The village house beside the tea stall is the tea shop, with a 茶 sign over its door. Go in by walking to the door or by the button on the panel's edge. Inside, five things show their word (茶, 杯子, 水, 桌子, 椅子), by walking or with one button that goes from thing to thing. The tea seller asks for 茶 or 水, once a visit: pour it, take it out and set it on the tea table. The wrong drink is sent back and can be changed. Coming out puts the player at the door. Nothing is graded or saved, and closing the page inside opens the village again. The code is [shop.ts](../src/walks/shop.ts) and the check is [shop.spec.ts](../tests/integration/shop.spec.ts), on a computer and an upright phone, and with the sound off. Not checked: a real phone, and the new Vietnamese. No schoolroom or workshop yet. **P5 is then complete but for those checks.**
 
 ### P6
 

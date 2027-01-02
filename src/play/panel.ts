@@ -150,11 +150,15 @@ arrows.forEach((b, i) => { b.setAttribute('aria-label', 'Go'); b.onclick = () =>
 export function pointers(w: number, h: number): void {
   const ts = g.scene !== 'play' || busy() ? [] : targets(), low = h - $('panel').offsetHeight - aside.offsetHeight - 52, v = new THREE.Vector3(), used: number[][] = [];
   arrows.forEach((b, i) => {
-    const o = ts[i]; if (!o) { b.hidden = true; return; }
+    const o = ts[i]; if (!o || o.quiet) { b.hidden = true; return; }
     v.set(o.x, 1, o.z).applyMatrix4(cam.matrixWorldInverse); const front = v.z < -1, vx = v.x, vz = v.z; v.applyMatrix4(cam.projectionMatrix);
     const x = (v.x + 1) / 2 * w, y = (1 - v.y) / 2 * h; b.hidden = front && x > 12 && x < w - 12 && y > 30 && y < low + 30; if (b.hidden) return;
     const left = vx < 0, ex = left ? 38 : w - 38; let ey = 100 + (low - 100) * clamp(Math.abs(Math.atan2(vx, -vz)) / Math.PI * 1.1, 0, 1);
-    while (used.some(u => u[0] === ex && Math.abs(u[1] - ey) < 58)) ey -= 60;
+    // Arrows on one side stack upwards, and then downwards: never under the place's name and the buttons at the top, and
+    // never on the panel. With no room left, the last ones share a spot.
+    const taken = (): boolean => used.some(u => u[0] === ex && Math.abs(u[1] - ey) < 58), own = ey;
+    while (taken() && ey - 60 >= 100) ey -= 60;
+    if (taken()) { ey = own; while (taken() && ey + 60 <= low) ey += 60; }
     used.push([ex, ey]); b.style.left = ex + 'px'; b.style.top = ey + 'px'; b.className = left ? 'arrow left' : 'arrow';
   });
 }

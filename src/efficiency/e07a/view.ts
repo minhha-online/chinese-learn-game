@@ -10,15 +10,18 @@ const WORDS = {
   return: { vi: 'Về chỗ cũ', en: 'Go back' },
   hide: { vi: 'Cất bức tranh', en: 'Put the picture away' },
   go: { vi: 'Đến', en: 'Go to' },
+  walk: { vi: 'Đi bộ tới đó', en: 'Walk there' },
   wrong: { vi: 'Không phải chỗ này.', en: 'Not here.' },
   found: { vi: 'Tìm thấy rồi!', en: 'You found it!' },
   finished: { vi: 'Bạn đã tìm ra bí mật!', en: 'You found the secret!' },
   none: { vi: 'Chưa có gì để tìm.', en: 'Nothing to look for yet.' },
 };
 
-export function showQuest(root: HTMLElement, world: World, o: { locale: 'vi' | 'en'; placeName?: (id: string) => string; changed?: (s: State) => void }): () => void {
+/** start: a quest already in hand, to go on from. walk: offered beside the place buttons for a clue whose place can really be
+ *  walked to (P3.3); it takes the quest as it stands. */
+export function showQuest(root: HTMLElement, world: World, o: { locale: 'vi' | 'en'; placeName?: (id: string) => string; changed?: (s: State) => void; start?: State; walk?: { can: (landmark: string) => boolean; go: (s: State) => void } }): () => void {
   const T = (w: { vi: string; en: string }): string => w[o.locale];
-  let state = idle();
+  let state = o.start ?? idle();
   const el = (tag: string, text: string, cls = ''): HTMLElement => Object.assign(document.createElement(tag), { textContent: text, className: cls });
   const button = (cls: string, text: string, go: () => State): HTMLElement => {
     const b = el('button', text, cls) as HTMLButtonElement;
@@ -40,6 +43,12 @@ export function showQuest(root: HTMLElement, world: World, o: { locale: 'vi' | '
     box.append(note);
     if (state.reveal) box.append(el('p', '🏮', 'e07-reveal'));
     const row = el('div', '', 'e07-actions');
+    if (o.walk && clue && state.step === 'seeking' && o.walk.can(clue.landmark)) {
+      const b = el('button', T(WORDS.walk), 'e07-walk') as HTMLButtonElement;
+      b.type = 'button';
+      b.addEventListener('click', () => o.walk!.go(state));
+      row.append(b);
+    }
     for (const a of now) {
       if (a === 'go') for (const place of world.landmarks) {
         const b = button('e07-go', `${T(WORDS.go)} ${o.placeName?.(place) ?? place}`, () => act(world, state, 'go', place));

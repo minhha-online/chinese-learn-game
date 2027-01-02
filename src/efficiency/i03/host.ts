@@ -17,6 +17,7 @@ import { onPaint, aside } from '../../play/panel';
 import { T, V, g, q, save, today } from '../../play/play';
 import { showTalk } from '../e04a/view';
 import { showQuest } from '../e07a/view';
+import type { State, World } from '../e07a/quest';
 import { rematch } from '../e09a/rematch';
 import { KIND, chains, exerciseOf, metClueWords, questOf, rematchWords, talks, type Exercise, type Met } from './data';
 import { switchedOn } from './flag';
@@ -65,10 +66,16 @@ const talk = (i: number): void => screen(V('Chợ đêm', 'Night Market'), box =
   leave = () => { down?.(); leave = () => { }; };
 });
 
-const quest = (i: number): void => screen(V('Bí mật', 'A secret'), box => {
+/** Walking a clue instead of pressing its place (P3.3, src/walks/clue.ts), once that is switched on. */
+export interface Walk { can: (landmark: string) => boolean; go: (chain: number, world: World, s: State) => void }
+let walking: Walk | null = null;
+export function plugWalk(w: Walk): void { walking = w; }
+
+const quest = (i: number, start?: State): void => screen(V('Bí mật', 'A secret'), box => {
   const world = questOf(chains[i], save.at, met())!, place = el('div'), end = el('p', '', { className: 'note' });
   box.append(place, end);
-  const take = showQuest(place, world, { locale: save.lang, placeName: id => T(PLACES[id]), changed: s => { end.textContent = s.outcome === 'finished' ? T(chains[i].ending) : ''; } });
+  const walk = walking && { can: walking.can, go: (s: State): void => { close(); walking!.go(i, world, s); } };
+  const take = showQuest(place, world, { locale: save.lang, start, walk: walk ?? undefined, placeName: id => T(PLACES[id]), changed: s => { end.textContent = s.outcome === 'finished' ? T(chains[i].ending) : ''; } });
   leave = () => { take(); leave = () => { }; };
 });
 
@@ -112,14 +119,20 @@ function menu(): void {
   box.querySelector<HTMLElement>('button')?.focus();
 }
 
-const button = own(ICON, () => {
-  if (dialog.open) return;
-  button.blur();
+/** Opens the window over the game, which stands still, and fills it. */
+function open(fill: () => void): void {
   startAudio();
   held.on = true; down.clear(); hit.clear();
   dialog.lang = save.lang;
   dialog.showModal();
-  menu();
+  fill();
+}
+/** The clue in hand again, with a button for each place. */
+export function reopenQuest(chain: number, s: State): void { if (!dialog.open) open(() => quest(chain, s)); }
+const button = own(ICON, () => {
+  if (dialog.open) return;
+  button.blur();
+  open(menu);
 });
 button.id = 'bExtras';
 button.hidden = true;

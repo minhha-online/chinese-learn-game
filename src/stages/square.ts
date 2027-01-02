@@ -13,6 +13,7 @@ import { shutBy } from './boss';
 import { showPath } from '../missions/panel';
 import { dressMouth } from '../world/boss';
 import { beside, standAt, view } from '../play/move';
+import { THREE_THINGS, upright } from '../walks/places';
 import { setTitles } from '../play/panel';
 import { wonCard } from '../play/cards';
 import { setHere } from '../play/here';
@@ -115,6 +116,21 @@ function byTree(): Target[] {
   ];
 }
 function note(text: ReturnType<typeof V>, o: { x: number; z: number; reach: number }, word?: string): void { q.note = { text, word, x: o.x, z: o.z, reach: o.reach }; if (word) { say(word); seen(word); } sfx.good(); paint(); }
+/** An optional walk of the village (src/walks/): its places are marked below the story's own, in place of what stood on the same
+ *  spot, and its line follows what Wukong says about the open doors. */
+export interface Offer {
+  places?: () => Target[]; line?: () => ReturnType<typeof V> | null;
+  /** Things that only show a prompt from near them (P5.1). Each takes the place of a marker on the same spot, and they are
+   *  listed after everything else, so they never crowd out a place of the story. */
+  looks?: () => Target[];
+}
+const offers: Offer[] = [];
+export function addOffer(o: Offer): void { offers.push(o); }
+/** What Wukong says when nothing of the story waits. */
+function resting(): ReturnType<typeof V> {
+  const more = offers.map(o => o.line?.()).find(Boolean), vi = `Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, en = `Open doors: ${openOnes()}. Go in, or wander around the village.`;
+  return more ? V(`${vi} ${more.vi}`, `${en} ${more.en}`) : V(vi, en);
+}
 function wander(): Target[] {
   const run = hiding(), list: Target[] = [];
   const hear = (id: string, word: string, o: Pick<Target, 'x' | 'z' | 'reach' | 'y'>): void => { list.push({ ...o, id, button: V('Nghe tên', 'Hear its name'), act: () => { visited.add(id); burst(o.x, 1.5, o.z, 20, [0xf2b32c, 0xffffff]); note(V('', ''), o, word); } }); };
@@ -122,7 +138,10 @@ function wander(): Target[] {
   for (const d of doors) if (!d.open) list.push({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Xem cửa', 'Look at the door'), act: () => { visited.add(`door${d.number}`); note(V(`Cửa ${d.number}: ${d.vi}. Cửa này chưa mở.`, `Door ${d.number}: ${d.en}. This door is not open yet.`), { x: d.x, z: d.z, reach: 1.2 }, d.number); } });
   const shut = shutBy(), mouth = { ...mouthAt, reach: 1.6, y: 4.8, id: 'mouth' };
   if (list.every(o => visited.has(o.id!))) visited.clear();
-  const near = list.filter(o => !visited.has(o.id!)).sort((a, b) => Math.hypot(me.x - a.x, me.z - a.z) - Math.hypot(me.x - b.x, me.z - b.z));
+  const asked = offers.flatMap(o => o.places?.() ?? []);
+  const taken = (o: Target): boolean => asked.some(a => a.x === o.x && a.z === o.z), looks = looked().filter(o => !taken(o));
+  const near = list.filter(o => !visited.has(o.id!) && !taken(o) && !looks.some(l => l.x === o.x && l.z === o.z)).sort((a, b) => Math.hypot(me.x - a.x, me.z - a.z) - Math.hypot(me.x - b.x, me.z - b.z));
+  near.unshift(...asked);
   if (shut.length) near.unshift({ ...mouth, button: V('Nhìn vào', 'Look inside'), act: () => { sfx.bite(); const n = shut.map(x => doors[STAGES.indexOf(x)].number).join(', '); note(V(`Cửa của Quỷ Nuốt Chữ. Trong kia có tiếng nhai... Nó còn ngậm chặt miệng, răng còn ${shut.length} cái. Mỗi cánh cửa đi hết là rụng một cái. Còn cửa: ${n}.`, `The Word-Eater’s door. Something is chewing in there... It keeps its mouth shut tight, with ${shut.length} ${shut.length === 1 ? 'tooth' : 'teeth'} left. Each door you finish knocks one out. Still to do: ${n}.`), { ...mouthAt, reach: 1.6 }); } });
   // A door that is open is always among the marked places, and so is the mouth, which tells what is still to do.
   for (const d of doors.slice().reverse()) if (d.open) near.unshift({ x: d.x, z: d.z, reach: 1.2, y: 4.1, id: `door${d.number}`, button: V('Vào cửa này', 'Go in'), act: () => openDoor(d.number) });
@@ -130,8 +149,11 @@ function wander(): Target[] {
   if (save.at.boss_done === '1') near.unshift({ ...at(cast.villager, 2.1, 3), id: 'story', button: storyNow() === 'told' ? V('Về chặng cuối', 'Back to the last stage') : V('Đi tiếp câu chuyện', 'Go on with the story'), act: () => openStory() });
   if (run) near.unshift({ x: run.x, z: run.z, reach: 1.5, y: 2.9, id: 'run', button: V('Bắt lấy chữ!', 'Catch the word!'), act: () => chase(run.id) });
   near.unshift(...byTree());
-  return near;
+  return [...near.slice(0, places()), ...looks];
 }
+const looked = (): Target[] => offers.flatMap(o => o.looks?.() ?? []);
+/** How many places the square marks at once. */
+const places = (): number => save.at.boss_done === '1' ? 10 : 9;
 
 /** The numbers of the open doors. */
 const openOnes = (): string => doors.filter(d => d.open).map(d => d.number).join(', ');
@@ -144,7 +166,8 @@ const STEPS: Record<string, Step> = {
   meet: { who: 'wukong', say: V('Ông lão bên giếng đang gọi. Lại gần ông nhé.', 'Someone by the well is calling. Walk over to them.'), go: () => [{ ...at(cast.villager, 2.1, 3), button: V('Đến gần', 'Go to them'), act: () => to('listen') }] },
   listen: {
     who: 'pigsy', line: lineOf('want_water'), hear: true, words: ['我', '想', '喝', '水'], next: 'signs', at: () => things.bucket.position,
-    enter: () => { q.look = view.yaw + .6; },
+    // A phone held upright looks from the side, so that all three things it asks about are seen (P3.1). Only near them.
+    enter: () => { if (!upright()) q.look = view.yaw + .6; }, watch: () => upright() && !q.done && Math.hypot(me.x - THREE_THINGS.x, me.z - THREE_THINGS.z) < 12 ? THREE_THINGS : null,
     say: V('Bát Giới dỏng tai: ông cần gì? Nghe rồi đi tới món đó.', 'Pigsy pricks up his ears: what do they need? Listen, then walk to it.'),
     go: () => [
       { ...at(things.buns, 2), id: 'buns', no: V('Bát Giới phồng má: “包子 để ăn chứ! Đang khát mà ăn bánh thì nghẹn mất!”', 'Pigsy, cheeks full: “包子 are for eating! Eat one when you are thirsty and you will choke!”') },
@@ -204,8 +227,8 @@ const STEPS: Record<string, Step> = {
   thanks: { who: 'villager', line: lineOf('thanks'), hear: true, talk: true, next: 'cards', focus: () => beside('villager'), enter: () => { putSigns('包子'); seen('谢谢'); }, read: true },
   cards: { who: 'wukong', say: V('Những chữ này là của bạn. Mai quay lại nhé: cổng làng sẽ hỏi thăm chúng!', 'These words are yours. Come back tomorrow: the village gate will ask after them!'), card: () => wonCard(g.won, g), enter: () => { putSigns('包子'); sfx.win(); }, read: true, next: 'free' },
   free: {
-    who: 'wukong', enter: () => putSigns('包子'), go: wander, get max() { return save.at.boss_done === '1' ? 10 : 9; },
-    say: () => hiding() ? save.at.boss_done === '1' ? V('Hắt xì! Quỷ nhỏ lại làm văng mất một chữ. Tìm chữ đang phát sáng rồi bắt lại.', 'Achoo! The little Word-Eater sneezed a word away. Find the glowing word and catch it.') : V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : storyWaits() ? V('Ông lão bên giếng đang vẫy tay: câu chuyện còn tiếp đấy! Lại gần ông, hoặc ghé lại một cánh cửa cũ.', 'The old villager by the well is waving: the story goes on! Walk over to them, or look in at an old door again.') : V(`Cửa đã mở: ${openOnes()}. Vào đó, hoặc đi dạo quanh làng.`, `Open doors: ${openOnes()}. Go in, or wander around the village.`),
+    who: 'wukong', enter: () => putSigns('包子'), go: wander, get max() { return places() + looked().length; },
+    say: () => hiding() ? save.at.boss_done === '1' ? V('Hắt xì! Quỷ nhỏ lại làm văng mất một chữ. Tìm chữ đang phát sáng rồi bắt lại.', 'Achoo! The little Word-Eater sneezed a word away. Find the glowing word and catch it.') : V('Có một chữ vừa trốn mất! Tìm chữ đang phát sáng rồi bắt lại.', 'A word got away! Find the glowing word and catch it.') : storyWaits() ? V('Ông lão bên giếng đang vẫy tay: câu chuyện còn tiếp đấy! Lại gần ông, hoặc ghé lại một cánh cửa cũ.', 'The old villager by the well is waving: the story goes on! Walk over to them, or look in at an old door again.') : resting(),
     buttons: () => [...onTrial() ? [] : [{ text: V('Luyện hôm nay', 'Today’s practice'), key: 'T', press: () => showPath(openStory) }], { text: V('Chơi lại', 'Play again'), key: 'N', press: () => { delete save.at.square; store(); restore('intro'); } }],
   },
 };
