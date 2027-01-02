@@ -12,7 +12,7 @@ for (const [name, width, height] of [['a phone', 360, 640], ['a phone on its sid
     const p = new Player(page);
     await p.open('scene=play&render=cheap');
     await p.wait(60);
-    const row = page.locator('#panel .aside button'), more = row.filter({ hasText: 'Dạo làng' });
+    const row = page.locator('#panel .aside button:visible'), more = row.filter({ hasText: 'Dạo làng' });
     const inside = async (): Promise<void> => {
       for (const b of await row.all()) {
         const r = (await b.boundingBox())!;
