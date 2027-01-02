@@ -1,7 +1,7 @@
 // What the companion and the greetings keep, as flags of the save, and nothing else: the forms earned (never taken away),
 // whether the companion is hidden, which speakers were met and the last lines said. No chat, name or text is kept.
 import type { Save } from '../../../game/progress';
-import { evolve, type Form } from '../../companion/evolution';
+import { STEPS, evolve, type Form } from '../../companion/evolution';
 import type { Greeting } from '../../dialogue/select';
 
 /** false: neither shows. What was kept stays in the save. */
@@ -16,6 +16,11 @@ export function companionNow(save: Pick<Save, 'at'>, encountered: boolean, retai
   if (changed) save.at.companion = text;
   return { form, fresh, changed };
 }
+
+/** Every form ever earned. */
+export const formsEarned = (save: Pick<Save, 'at'>): Form[] => STEPS.map(s => s.form).filter(f => list(save.at.companion).includes(`companion.${f}`));
+/** The look the player chose among the earned forms (P11.2), or the newest form. */
+export const companionLook = (save: Pick<Save, 'at'>, form: Form): Form => formsEarned(save).find(f => f === save.at.ink_look) ?? form;
 
 export const companionHidden = (save: Pick<Save, 'at'>): boolean => save.at.companion_hidden === '1';
 export function hideCompanion(save: Pick<Save, 'at'>, hide: boolean): void { if (hide) save.at.companion_hidden = '1'; else delete save.at.companion_hidden; }

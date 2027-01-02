@@ -7,9 +7,9 @@ on:
     # A push that changes only documents or the handover cannot break the game. The tests use a script in .claude, so that folder is not on this list.
     paths-ignore: ['*.md', 'design/**', 'docs/**', 'production/**', 'tools/handover/**', '.github/workflows/handover.yml', '.github/workflows/preview.yml']
   pull_request:
-  # Every test, at 02:00 in Vietnam.
+  # Every test, at 10:03 PM in Vietnam, so that a failure can be fixed by 7:00 AM. Not on the hour, when GitHub is slowest to start scheduled runs.
   schedule:
-    - cron: '0 19 * * *'
+    - cron: '3 15 * * *'
   workflow_dispatch:
 
 permissions:

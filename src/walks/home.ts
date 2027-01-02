@@ -7,7 +7,7 @@ import { say, sfx } from '../audio';
 import type { Both } from '../game/types';
 import { standAt, view } from '../play/move';
 import { addButtons, onLook } from '../play/panel';
-import { V, addSteps, me, paint, q, save, store, to, type Step, type Target } from '../play/play';
+import { V, addSteps, me, paint, q, save, store, to, type Focus, type Step, type Target } from '../play/play';
 import { addOffer } from './offers';
 import { G, M, bake, box, hanziGeo, lanternOn, tube, C } from '../world/models';
 import { addPlace, burst, cast, showPlace, village } from '../world/scene';
@@ -102,6 +102,9 @@ function leave(): void {
   to('free');
 }
 
+/** The whole room, from the side that is open. */
+export const roomView = (): Focus => ({ x: 0, y: .8, z: -.8, d: upright() ? 14 : 9, yaw: 0, pitch: .72, up: upright() ? .16 : .14 });
+
 const STEPS: Record<string, Step> = {
   walk_home: {
     who: 'wukong', apart: true, max: 5,
@@ -120,7 +123,7 @@ const STEPS: Record<string, Step> = {
       { ...WAY_OUT, id: 'out', plain: true, quiet: true, button: V('Ra ngoài', 'Go outside'), act: leave },
       ...owned() ? SPOTS.map(s => ({ id: `home-${s.id}`, x: s.stand[0], z: s.stand[1], reach: .7, y: 2, plain: true, quiet: true, button: V(`Đặt: ${s.name.vi.toLowerCase()}`, `Put it: ${s.name.en.toLowerCase()}`), act: () => place(s) })) : [],
     ],
-    watch: () => ({ x: 0, y: .8, z: -.8, d: upright() ? 14 : 9, yaw: 0, pitch: .72, up: upright() ? .16 : .14 }),
+    watch: roomView,
     buttons: () => [
       ...owned() ? SPOTS.map((s, i) => ({ text: s.name, key: String(i + 1), press: () => place(s) })) : [],
       ...before.length ? [{ text: V('Hoàn tác', 'Undo'), key: 'R', press: undo }] : [],

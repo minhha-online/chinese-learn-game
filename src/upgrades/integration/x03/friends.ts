@@ -9,7 +9,7 @@ import { mountCompanion, type Companion } from '../../companion/view';
 import { factsFrom } from '../../dialogue/facts';
 import { daysAway, select } from '../../dialogue/select';
 import { showGreeting } from '../../dialogue/view';
-import { FRIENDS, companionHidden, companionNow, hideCompanion, metBefore, remember, saidBefore } from './memory';
+import { FRIENDS, companionHidden, companionLook, companionNow, hideCompanion, metBefore, remember, saidBefore } from './memory';
 
 /** How long a greeting stays if it is not closed, in frames (about 12 seconds). */
 const STAYS = 720;
@@ -45,7 +45,7 @@ function arrive(): void {
     holder.className = 'x03friend';
     document.body.append(holder);
     companion = mountCompanion(holder, {
-      form, lang: save.lang, reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
+      form: companionLook(save, form), lang: save.lang, reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches,
       onAction: a => { if (a === 'hide') { hideCompanion(save, true); store(); dismiss(); } },
     });
     ownButtons(holder);
