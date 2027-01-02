@@ -19,10 +19,10 @@ export async function android({ port }) {
   let target = null, socket = null, n = 0;
   const waiting = new Map();
   const pages = async () => (await (await fetch(`http://127.0.0.1:${DEBUG}/json`, { signal: AbortSignal.timeout(5000) })).json()).filter(t => t.type === 'page');
-  const attach = async (url, old = []) => {
+  const attach = async (url, old = [], ms = 120_000) => {
     socket?.close(); socket = null;
     const wanted = p => p.url.startsWith(url) && !old.includes(p.id);
-    const t = (await until(pages, l => l.some(wanted), 120_000, `a new page at ${url}`)).find(wanted);
+    const t = (await until(pages, l => l.some(wanted), ms, `a new page at ${url}`)).find(wanted);
     target = t.id;
     const ws = new WebSocket(t.webSocketDebuggerUrl);
     await new Promise((ok, no) => { ws.onopen = ok; ws.onerror = () => no(new Error('Chrome closed the debugging socket')); });
@@ -52,7 +52,13 @@ export async function android({ port }) {
       if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description ?? r.exceptionDetails.text);
       return r.result.value;
     },
-    open: async url => { sh(`am start -W -n ${CHROME}/com.google.android.apps.chrome.Main -a android.intent.action.VIEW -d '${url}'`); await attach(url); },
+    // A Chrome that has never run can swallow the first address, so it is asked again.
+    open: async url => {
+      for (let i = 1; ; i++) {
+        sh(`am start -W -n ${CHROME}/com.google.android.apps.chrome.Main -a android.intent.action.VIEW -d '${url}'`);
+        try { return await attach(url, [], 40_000); } catch (e) { if (i === 4) throw e; }
+      }
+    },
     go: async url => { await send('Page.navigate', { url }); },
     finger: async line => {
       const p = line.map(a => a.map(Math.round).join(' '));
