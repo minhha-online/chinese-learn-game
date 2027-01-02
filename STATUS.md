@@ -271,7 +271,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [X05 · Mobile and offline integration](docs/upgrades/release.md#x05) | Claude (Trang's upgrade thread), 2027-01-01 | doing | Graphics in the game: “Lighter graphics” on the title screen; on a cloud machine with the CPU slowed, a walking frame takes 17–33 ms instead of 83–100. [Handoff](docs/upgrades/work/x05/README.md). 487 browser tests (story, old saves, book, square, accounts and others) passed here; **Test game** passed (2027-01-01). Not checked: a real phone. Left: install and offline play, which wait for the account pilot. |
 | [X06 · Cross-feature release](docs/upgrades/release.md#x06) | Claude (Trang's upgrade thread), 2027-01-01 | doing | For what is in the game: [readiness table](docs/upgrades/work/x06/README.md) and two cross-feature checks (old save, shared device). The checks and the build passed; **Test game** passed (2027-01-01). The pilot and rollout stay with the account release leads. |
 | Mobile app and offline roadmap | Codex, 2027-01-02 | on main | [M01–M10 and implementation prompt](docs/mobile-app-and-offline.md#implementation-prompt). Documentation only. Existing U10, U11 and X05 claims stay in place. |
-| [M01 · Mobile and offline baseline](docs/mobile-app-and-offline.md#m01) | Claude (mobile thread), 2027-01-02 | doing | Audit the existing demo and game. Record device gaps and pack coverage in docs/mobile/baseline.md. |
+| [M01 · Mobile and offline baseline](docs/mobile-app-and-offline.md#m01) | Claude (mobile thread), 2027-01-02 | on main | [Baseline](docs/mobile/baseline.md). Documentation only. The offline demo's file list does not fit the published (sign-in) build, and 20 Land 4 weather words have no recording. No phone tried. |
 | Learning efficiency roadmap | Codex, 2026-12-31 | on main | [Ten upgrades and assignment prompt](docs/learning-efficiency.md#dispatch). Documentation only. The E rows deliver isolated work and the I rows connect it. |
 | [E01A · Choose an exercise for one word](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | on main | An isolated module; **not in the game** until I01. **Test game** passed (`e58dce6f`). [Handoff](docs/efficiency/e01a/handoff.md). Not checked by a person: the Vietnamese reasons, the numbers with real players, a real phone |
 | [E01B · Skill histories and expected choices](docs/learning-efficiency.md#e01) | Claude (E01A thread), 2027-01-01 | on main | 21 example histories and a checker; **not in the game**. [Handoff](docs/efficiency/e01b/handoff.md). E01A agrees with all of them. **Test game** passed (`5aef0e0e`) |
@@ -312,6 +312,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Claude (mobile thread): [mobile and offline baseline](docs/mobile/baseline.md) (M01). Documentation only.
 - 2027-01-02, Claude, scheduled: Stages 99 to 103 are connected after Stage 98, so all of HSK 4 is linked; waiting for **Test game**. Each Test game part may now run 360 minutes.
 - 2027-01-02, Claude (exploration thread): a tea shop to walk into beside the tea stall (P5.2), **switched off**.
 - 2027-01-02, Claude (exploration thread): looking at a thing in the village shows its word (P5.1), **switched off**; edge arrows no longer cover the panel.
@@ -321,4 +322,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-02, Codex added the [mobile app and offline roadmap](docs/mobile-app-and-offline.md) and implementation prompt. M01 is available. Documentation only.
 - 2027-01-02, Claude, scheduled: Stages 94 to 98 are on `main` after Stage 93; their tests and the story passed there in the quick **Test game**.
 - 2027-01-01, Claude, scheduled: Stages 89 to 93 are on `main` after Stage 88; every test passed there (one part re-run after it hit the time limit).
-- 2027-01-01, Claude (E01A thread): the ten learning upgrades are live for every player; **Test game** passed (`de42fc21`). Not checked on a real phone.
