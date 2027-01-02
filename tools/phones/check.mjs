@@ -127,9 +127,13 @@ await check('Another app, then the lock screen, in the middle of the game: nothi
   need(JSON.stringify([await state(), await saved()]) === JSON.stringify(before), `changed from ${JSON.stringify(before[0])} to ${JSON.stringify(await state())}`);
 });
 await check('The browser is closed and opened again: the same place in the story', async () => {
-  const quest = (await state()).quest; need(quest !== 'free', 'nothing to resume');
+  // A step that cannot start by itself, such as writing, is saved as the one before it (SAFE in src/stages/square.ts).
+  const before = JSON.parse(await saved());
+  need(Object.keys(before.words).length, 'nothing was learned before the closing');
   await phone.close(); await phone.open(DRIVEN); await driven(); await step(5);
-  need((await state()).quest === quest, `left at ${quest}, came back at ${(await state()).quest}`);
+  const { quest } = await state(), after = JSON.parse(await saved());
+  need(Object.values(before.at).includes(quest), `saved ${JSON.stringify(before.at)}, came back at ${quest}`);
+  need(JSON.stringify(after.words) === JSON.stringify(before.words), 'the learned words changed');
 });
 let installed = false;
 await check('Add to Home Screen, and the game opens from its icon without the browser around it', async () => {
