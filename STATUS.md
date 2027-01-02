@@ -226,6 +226,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [P4–P12 · Exploration roadmap](docs/word-review-plan.md#exploration-roadmap) | Codex, 2027-01-02 | on main | Plan only (`85b2e19`). Follow P3.4 and P3.5 before extending the route. Reuse finished work and check the [phase dependencies](docs/word-review-plan.md#exploration-roadmap) before claiming implementation. |
 | [P5.1 · Inspect village objects](docs/word-review-plan.md#p5) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
 | [P5.2 · Enter and leave the tea shop](docs/word-review-plan.md#p5) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
+| [P6 · The tea seller’s day](docs/word-review-plan.md#p6) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
 | Word lists, HSK 1 to 9 | Antigravity | on main | Correct mistakes as they are found |
 | Format and checker for grammar and topics | Claude (upgrade thread), 2027-01-01 | on main | `tools/data/grammar.schema.json` and `topics.schema.json`, with samples; the checker reads them by file name. Rules in `AGENTS.md` under "Writing data". Asked for in [issue 2](https://github.com/minhha-online/chinese-learn-game/issues/2). Checked: its 8 tests and all word lists pass. Not checked: on real grammar data |
 | Play online: https://minhha-online.github.io/chinese-learn-game/ | Claude | on main | Updates by itself after every push that passes the tests |
