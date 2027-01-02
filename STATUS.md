@@ -312,6 +312,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Claude (exploration thread): cooking, a garden plot (P10.2, P10.3) and the ink companion at home (P11.2) are pushed, **switched off**. Waiting for **Test game**.
 - 2027-01-02, Claude (nightly test thread): the full **Test game** now starts at 10:03 PM Vietnam time instead of 2:00 AM, and a scheduled session fixes a failure before 7:00 AM (the person's request). The first 10 PM run has not happened yet.
 - 2027-01-02, Claude (writing practice thread): “Write from memory” in the book lets the player write all words, the ones not known yet, or words picked by hand, then only the wrong ones again; **Test game** passed (`d7f43e83`). Not checked on a real phone.
 - 2027-01-02, Claude (mobile thread): writing works on a small phone held sideways (M08, [layout](docs/mobile/layout.md)); waiting for **Test game**.
@@ -321,4 +322,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-02, Claude (mobile thread): [mobile and offline baseline](docs/mobile/baseline.md) (M01). Documentation only.
 - 2027-01-02, Claude, scheduled: Stages 99 to 103 are on `main`, so all of HSK 4 is in the game; their tests and the story passed there in the quick **Test game**.
 - 2027-01-02, Codex added [P4–P12](docs/word-review-plan.md#exploration-roadmap) to the existing exploration plan. The P3.1 assignment remains with its current owner. Documentation only.
-- 2027-01-02, Codex extended the [existing exploration plan](docs/word-review-plan.md#p3-beginner-exploration-and-larger-maps) and corrected the E07 integration notes. P3.1 is available. Documentation only.
