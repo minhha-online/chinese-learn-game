@@ -146,6 +146,7 @@ import './walks/keepsake';
 import './walks/order';
 import './walks/home';
 import './walks/recipes';
+import './walks/ink';
 import { animate, box, M, type Who } from './world/models';
 import { cam, cast, clearView, dome, drawBits, goalRing, graphicsChoice, hangLanterns, markers, moveBits, renderer, sun, things, world } from './world/scene';
 
