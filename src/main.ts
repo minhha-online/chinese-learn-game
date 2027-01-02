@@ -133,6 +133,7 @@ import { enterGate, gateWaits, markDay } from './stages/morning';
 import './walks/tea';
 import './walks/clue';
 import './walks/look';
+import './walks/shop';
 import { animate, box, M, type Who } from './world/models';
 import { cam, cast, clearView, dome, drawBits, goalRing, graphicsChoice, hangLanterns, markers, moveBits, renderer, sun, things, world } from './world/scene';
 

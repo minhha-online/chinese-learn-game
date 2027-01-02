@@ -20,34 +20,36 @@ export interface VillageObject {
 export const OBJECTS: readonly VillageObject[] = objects;
 
 /** The card in front of the player, while it is the panel's note. */
-let card: { note: NonNullable<typeof q.note>; word: string } | null = null;
-const open = (): boolean => q.id === 'free' && !!card && q.note === card.note;
+let card: { note: NonNullable<typeof q.note>; object: VillageObject } | null = null;
+/** The thing whose card is open now. */
+export const looked = (): VillageObject | null => card && q.note === card.note ? card.object : null;
 
-function look(o: VillageObject): void {
+/** Opens the card of a thing: its word, reading, meaning and name, and says the word. Nothing is saved. */
+export function lookAt(o: VillageObject): void {
   const word = book.byId.get(o.word);
   if (!word) return;
   const text = book.key(word), note = { text: o.name, word: text, x: o.x, z: o.z, reach: o.reach };
-  card = { note, word: o.word };
+  card = { note, object: o };
   // Nothing is being asked, so the reading and the meaning are shown at once.
   q.note = note; q.peek = true;
   say(text); sfx.good(); paint();
 }
 
-const targets = (): Target[] => OBJECTS.filter(o => book.byId.has(o.word)).map(o => ({
+/** The marked but unlit places of some things: a prompt is shown only from near each one, and a tap on it walks there. */
+export const things = (list: readonly VillageObject[]): Target[] => list.filter(o => book.byId.has(o.word)).map(o => ({
   id: `look-${o.id}`, x: o.x, z: o.z, reach: o.reach, y: o.y, plain: true, quiet: true,
-  button: V(`Xem: ${o.name.vi}`, `Look: ${o.name.en}`), act: () => look(o),
+  button: V(`Xem: ${o.name.vi}`, `Look: ${o.name.en}`), act: () => lookAt(o),
 }));
 
-if (switchedOn('look')) {
-  addOffer({ looks: targets });
-  addButtons(() => {
-    if (!open()) return [];
-    const id = card!.word;
-    return [
-      ...save.words[id] ? [{ text: V('Xem trong sổ từ', 'See in My Words'), press: () => openBook([id]) }] : [],
-      { text: V('Đóng', 'Close'), press: () => { q.note = null; paintPanel(); } },
-    ];
-  });
-  // Once the card is gone, help fades again as usual.
-  onLook(() => { if (card && q.note !== card.note) { card = null; q.peek = false; paintPanel(); } });
-}
+addButtons(() => {
+  const o = looked();
+  if (!o) return [];
+  return [
+    ...save.words[o.word] ? [{ text: V('Xem trong sổ từ', 'See in My Words'), press: () => openBook([o.word]) }] : [],
+    { text: V('Đóng', 'Close'), press: () => { q.note = null; paintPanel(); } },
+  ];
+});
+// Once the card is gone, help fades again as usual.
+onLook(() => { if (card && q.note !== card.note) { card = null; q.peek = false; paintPanel(); } });
+
+if (switchedOn('look')) addOffer({ looks: () => things(OBJECTS) });

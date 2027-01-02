@@ -1,0 +1,7 @@
+[
+  { "id": "shop-tea", "word": "hsk1_0017", "x": -1.6, "z": -1.3, "reach": 0.9, "y": 1.9, "name": { "vi": "Ấm trà trên quầy", "en": "The teapot on the counter" } },
+  { "id": "shop-cup", "word": "hsk1_0009", "x": 0, "z": -1.3, "reach": 0.9, "y": 1.9, "name": { "vi": "Chén trên quầy", "en": "The cups on the counter" } },
+  { "id": "shop-water", "word": "hsk1_0193", "x": 1.6, "z": -1.3, "reach": 0.9, "y": 1.9, "name": { "vi": "Chum trên quầy", "en": "The jar on the counter" } },
+  { "id": "shop-table", "word": "hsk1_0295", "x": -2.2, "z": 0.9, "reach": 0.9, "y": 1.6, "name": { "vi": "Bàn gỗ", "en": "The wooden table" } },
+  { "id": "shop-chair", "word": "hsk1_0262", "x": 2.2, "z": 0.9, "reach": 0.9, "y": 1.6, "name": { "vi": "Ghế gỗ", "en": "The wooden chair" } }
+]
