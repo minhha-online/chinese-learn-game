@@ -5,6 +5,12 @@ Phạm vi của tài liệu là thiết kế và kế hoạch. Hai ảnh dùng d
 
 [Ba trang Nhật ký](journal.png) · [Học chữ 男](hanzi.png) · [Các bước triển khai](#roadmap) · [Kiểm thử](#checks)
 
+### [Học bằng tai · kế hoạch và minh họa](audio.md)
+
+**[Tải bài nghe thử](luyen-nghe.html)** bằng nút Download raw file trên GitHub, sau đó mở bằng trình duyệt. Có 8 câu dùng âm thanh trong game, nghe thường, nghe chậm, so sánh hai từ và luyện lại. Bản thử độc lập, dùng ngoại tuyến. Không thay đổi bản lưu.
+
+Khi học từ mới, cho nghe mẫu và xem cấu tạo. Khi ôn, cho nghe trước khi hiện chữ, rồi chọn nghĩa hoặc làm theo lời. Nếu hiểu đúng mà không viết được, mở đúng nhóm nét để luyện. Xem [cách tính kết quả nghe](audio.md#scores) và [các bước A1–A5 đi cùng J1–J6](audio.md#delivery).
+
 ## Quyết định
 
 Đưa **xem cấu tạo → ghép khi đã che mẫu → viết lại từ trí nhớ** vào trang từ đã gặp. Lần đầu học, người chơi có thể xem cách ghép. Khi đến hạn ôn, cho thử viết trước để đo xem còn nhớ gì. Nếu bí, người chơi có thể mở lại cấu tạo và thử tiếp.
@@ -114,8 +120,8 @@ Mỗi bước là một phần có thể kiểm tra độc lập. Các bước d
 |---|---|---|
 | J1 · Ghi nhận hành vi hiện tại | Liệt kê điểm mở, tình huống khóa đáp án, thao tác quay lại. Chuẩn bị bản lưu trống, 7 từ, từ ghép, có lỗi lặp và không có lịch sử | Có kiểm thử tái hiện được số liệu, quyền mở và trạng thái sau khi đóng |
 | J2 · Khung Nhật ký | Tạo ba tab, bố cục di động và nhãn VI/EN. Dùng cờ giao diện mới có thể tắt để trở về giao diện cũ | Hành trình mở đúng cảnh. Sổ từ nhớ bộ lọc. Không mất chức năng cũ khi chuyển tab |
-| J3 · Theo dõi và ôn | Nối lịch, tỷ lệ, hàng đợi và nút luyện lại. Gắn từng số với đúng danh sách | Đếm đúng qua nửa đêm, không lặp ID. Từ màn hình Tiến độ mở được bài viết đúng nhóm |
-| J4 · Làm trọn một chữ | Thử 男 từ trang từ tới tô nét, ghép, viết thử, quay về. Tách chế độ luyện có mẫu khỏi vòng ôn thật | Ghép đúng hoặc dùng trợ giúp không làm thay đổi lịch ôn. Viết thật chỉ chấm một lần |
+| J3 · Theo dõi và ôn | Nối lịch, tỷ lệ, hàng đợi và nút luyện lại. Tách nghe một lần khỏi nghe có hỗ trợ theo [A2](audio.md#delivery). Gắn từng số với đúng danh sách | Đếm đúng qua nửa đêm, không lặp ID. Từ màn hình Tiến độ mở được bài viết đúng nhóm |
+| J4 · Làm trọn một chữ | Thử 男 từ trang từ tới nghe câu, tô nét, ghép, viết thử, quay về. Thử nghe viết có ngữ cảnh theo [A3](audio.md#delivery). Tách chế độ luyện có mẫu khỏi vòng ôn thật | Ghép đúng hoặc dùng trợ giúp không làm thay đổi lịch ôn. Viết thật chỉ chấm một lần |
 | J5 · Phủ sáu chữ | Kiểm duyệt chú giải, cụm nét, trường hợp khung bao và mảnh trùng. Thêm trạng thái thiếu dữ liệu | Cả sáu bài hoạt động qua lối vào bình thường khi đã gặp từ. Tắt `build` vẫn dùng được Sổ từ |
 | J6 · Thử trên điện thoại | Chạy kiểm thử, quan sát người học mới, sửa lỗi, thử lại rồi mở dần | Không lộ đáp án, không đổi tiến độ ngoài ý muốn. Có kết quả thử thực tế và cách quay lui |
 
