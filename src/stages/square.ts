@@ -139,12 +139,17 @@ const openOnes = (): string => doors.filter(d => d.open).map(d => d.number).join
 const inWell = (): Focus => ({ x: 0, y: 1.3, z: 0, d: 7.4, side: .22, yaw: me.r + Math.PI + .95 });
 const teaSign = (): Focus => ({ x: SIGNS.tea[0], y: 1.6, z: SIGNS.tea[1], d: 6, side: .2, yaw: Math.atan2(MID.x - SIGNS.tea[0], MID.z - SIGNS.tea[1]) });
 
+/** A phone held upright shows only a narrow slice: the first listening test looks from the side there, so that all three
+ *  things it asks about are seen (P3.1). Only near them: a walk away takes the camera along as usual. */
+const upright = (): boolean => innerHeight > innerWidth * 1.05;
+const THINGS: Focus = { x: 3, y: 1, z: 4, d: 14, yaw: 1.18, pitch: .6 };
+
 const STEPS: Record<string, Step> = {
   intro: { who: 'wukong', say: V('Quỷ Nuốt Chữ đã ăn mất chữ của ngôi làng này. Vào xem ai cần giúp nào!', 'The Word-Eater swallowed this village’s words. Let us see who needs help!'), next: 'meet' },
   meet: { who: 'wukong', say: V('Ông lão bên giếng đang gọi. Lại gần ông nhé.', 'Someone by the well is calling. Walk over to them.'), go: () => [{ ...at(cast.villager, 2.1, 3), button: V('Đến gần', 'Go to them'), act: () => to('listen') }] },
   listen: {
     who: 'pigsy', line: lineOf('want_water'), hear: true, words: ['我', '想', '喝', '水'], next: 'signs', at: () => things.bucket.position,
-    enter: () => { q.look = view.yaw + .6; },
+    enter: () => { if (!upright()) q.look = view.yaw + .6; }, watch: () => upright() && !q.done && Math.hypot(me.x - THINGS.x, me.z - THINGS.z) < 12 ? THINGS : null,
     say: V('Bát Giới dỏng tai: ông cần gì? Nghe rồi đi tới món đó.', 'Pigsy pricks up his ears: what do they need? Listen, then walk to it.'),
     go: () => [
       { ...at(things.buns, 2), id: 'buns', no: V('Bát Giới phồng má: “包子 để ăn chứ! Đang khát mà ăn bánh thì nghẹn mất!”', 'Pigsy, cheeks full: “包子 are for eating! Eat one when you are thirsty and you will choke!”') },

@@ -87,6 +87,17 @@ This is a proposal. P3 adds optional walks to the same story and save. Before cl
 
 **Deliverable.** Append anonymous results and the smallest supported fix to this section. Keep scripted results separate from observations of consenting beginners on a real phone. Without testers, complete the scripted checks and prototype within the village. Leave the human check open.
 
+#### P3.1 results, scripted (2027-01-02, from `4a38f48e`)
+
+A script played these, not a person: it never hesitates or takes a wrong turn, so neither was measured. Phone 360 × 640 by touch in Vietnamese; desktop 1280 × 720 by keys in English.
+
+- **Opening, fresh guest save.** Played to free play on both. Every next place was on screen or had an edge arrow. The blank 水 sheet keeps **Draw one for me** in the panel.
+- **Tree walk, returning save.** Four taps up the road and about 7 seconds of walking from where a visit starts reach the tree. The short way back is offered on arrival. Nothing in the village points at the tree before the player has walked past `z = -15`.
+- **First obstacle found.** On the phone the first listening test showed none of its three things in full, and one edge arrow lay under the sound button. Walking by an arrow answers on arrival, so a beginner could be marked wrong for a thing they never saw.
+- **Fix.** On an upright screen that test now looks from further off, so all three are seen. Edge arrows no longer stack over the top bar ([checks](../tests/integration/exploration.spec.ts)).
+- **Seen and left alone.** The sign test after it also has boards out of sight on a phone. They face the middle from opposite sides, so one view cannot read all three. Watch a beginner there before changing it.
+- **Human check: open.** Nobody who knows no Chinese has tried it, and no real phone was used. The fork ribbon stays unbuilt until someone misses the fork.
+
 ### P3.2
 
 **Tea for Two, a 60–90 second introduction.** Use the same well and tea stall as the later secret. Introduce the actions with familiar words only. Reserve the original sentences, ending and stage requirements for the lantern.
