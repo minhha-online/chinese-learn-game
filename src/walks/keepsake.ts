@@ -1,5 +1,5 @@
 // P9 (docs/word-review-plan.md): an old sign says where to look, a painted tile is found behind the old tree, and it can be
-// kept. Finding it is switched off until asked for (?keepsake=on). Keeping it writes one key, at.keep_tile (the day), so it is
+// kept. Finding it is on for everyone since 2027-01-02 (?keepsake=off hides it). Keeping it writes one key, at.keep_tile (the day), so it is
 // kept once, by one player, whatever is visited again. A tile already kept stays in the journal with the switch off.
 import { say, sfx } from '../audio';
 import { addSection } from '../book/journey';
@@ -106,6 +106,6 @@ if (switchedOn('keepsake')) {
   addOffer({
     looks: (): Target[] => atRest() && !kept() ? [{ id: 'oldsign', x: 2.3, z: 12, reach: 1, y: 2.2, plain: true, quiet: true, button: V('Đọc tấm biển cũ', 'Read the old sign'), act: start }] : [],
   });
-  addButtons(() => q.id === 'free' && atRest() && !kept() ? [{ text: V('Tấm biển cũ', 'The old sign'), press: start }] : []);
+  addButtons(() => q.id === 'free' && atRest() && !kept() ? [{ text: V('Tấm biển cũ', 'The old sign'), press: start, walk: true }] : []);
   onLook(() => { tile.visible = found && q.id === 'walk_keep_found'; });
 }

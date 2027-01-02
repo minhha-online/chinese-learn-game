@@ -13,7 +13,8 @@ interface WorkerScope {
 const sw = self as unknown as WorkerScope;
 
 async function fromPacks(url: string): Promise<Response | undefined> {
-  for (const name of (await caches.keys()).filter(n => n.startsWith(PREFIX))) {
+  // Newest first: after an update both versions are whole until the old one is pruned, and the new page must be the one that opens.
+  for (const name of (await caches.keys()).filter(n => n.startsWith(PREFIX)).reverse()) {
     const cache = await caches.open(name);
     if (!await cache.match(sw.registration.scope + MARK)) continue;
     const hit = await cache.match(url);

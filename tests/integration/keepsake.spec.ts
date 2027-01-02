@@ -2,6 +2,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { KEY, Player } from './player';
 import { putSave, record } from './saves';
+import { alone } from './walks';
 
 const DAY = 99999;
 const village = (lang = 'vi', at: Record<string, string> = {}): object => ({ v: 1, lang, day: DAY, at: { square: 'free', here: 'square', ...at }, gates: [], skills: { listen: '', read: '', write: '' }, words: { hsk1_0017: record({ due: DAY }) } });
@@ -10,7 +11,7 @@ const PHONE = { width: 360, height: 640 };
 async function setUp(page: Page, query = '&keepsake=on', save: object = village()): Promise<Player> {
   await putSave(page, save);
   const p = new Player(page);
-  await p.open(`scene=play&render=cheap${query}`);
+  await p.open(alone(`scene=play&render=cheap${query}`));
   await p.wait(40);
   return p;
 }

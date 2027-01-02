@@ -1,13 +1,11 @@
 // Sign-in through Supabase Auth, with PKCE; the game never sees a password, for there is none.
 import { createClient, isAuthRetryableFetchError, type Session, type SupabaseClient } from '@supabase/supabase-js';
-import type { AccountsConfig } from '../account/config';
+import { LAST_ACCOUNT as LAST, type AccountsConfig } from '../account/config';
 import { supabaseTransport } from '../sync/supabase';
 import { SyncError } from '../sync/transport';
 import { AuthError, type Auth, type Identity, type Restored } from './types';
 
 const SESSION = 'stolen-words-auth';
-/** Who was last signed in here: a name to show, and nothing that proves anything. */
-const LAST = 'stolen-words-account';
 /** A session that has not answered by now is taken as offline. */
 const PATIENCE_MS = 6000;
 

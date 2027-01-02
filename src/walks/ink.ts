@@ -1,7 +1,7 @@
 // P11.2 (docs/word-review-plan.md): the ink companion in the player's room (P11.1). It can be greeted, asks the player to
 // find a thing in the room, and can wear any form already earned. Its own growth rules and hide setting hold, nothing is
-// asked for again after time away, and the room works the same without it. Switched off until asked for (?ink=on, which
-// needs the room: ?home=on). It writes one key, at.ink_look, for the chosen look.
+// asked for again after time away, and the room works the same without it. On for everyone since 2027-01-02 (?ink=off hides it;
+// it needs the room, so ?home=off does too). It writes one key, at.ink_look, for the chosen look.
 import { say, sfx } from '../audio';
 import { CONFIG } from '../config';
 import { counts } from '../game/journey';

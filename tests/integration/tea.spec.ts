@@ -1,7 +1,8 @@
-// P3.2 (docs/word-review-plan.md): “Tea for Two”, an optional errand of the village, switched off until asked for (?tea=on).
+// P3.2 (docs/word-review-plan.md): “Tea for Two”, an optional errand of the village, on for everyone (?tea=off hides it).
 import { expect, test, type Page } from '@playwright/test';
 import { KEY, Player } from './player';
 import { putSave, record } from './saves';
+import { alone } from './walks';
 
 const WATER = 'hsk1_0193', TEA = 'hsk1_0017', DAY = 99999;
 /** At rest in the village after the well story, with nothing due. */
@@ -11,7 +12,7 @@ const PHONE = { width: 360, height: 640 };
 async function setUp(page: Page, query = '&tea=on', save: object = village()): Promise<Player> {
   await putSave(page, save);
   const p = new Player(page);
-  await p.open(`scene=play&render=cheap${query}`);
+  await p.open(alone(`scene=play&render=cheap${query}`));
   await p.wait(40);
   return p;
 }

@@ -1,7 +1,7 @@
 name: Preview game
 
 # Quick checks beside Cloudflare's own build (docs/previews.md). They decide nothing about the official game:
-# that waits for Test game, which plays everything.
+# that waits for Test game (quick by day, everything at night).
 on:
   push:
     branches: ['**']

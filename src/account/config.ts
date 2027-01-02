@@ -1,5 +1,8 @@
 // Is this build able to sign in? Only with all three public settings, and never as a single file (docs/accounts-runbook.md).
 
+/** Where the browser keeps who was last signed in: a name to show, and nothing that proves anything. */
+export const LAST_ACCOUNT = 'stolen-words-account';
+
 export interface AccountsConfig { url: string; key: string; google: boolean }
 
 /**

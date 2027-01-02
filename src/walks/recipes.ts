@@ -1,6 +1,6 @@
 // P10.2 and P10.3 (docs/word-review-plan.md): cooking at a village stove and growing things in a small plot. Both are an
 // order heard or read, some steps done in turn, and a hand-over that says what was not right, so that it can be done again.
-// Optional, no clock, nothing graded or saved. Switched off until asked for (?cook=on, ?farm=on).
+// Optional, no clock, nothing graded or saved. On for everyone since 2027-01-02 (?cook=off hides it).
 import { say, sfx } from '../audio';
 import type { Both } from '../game/types';
 import { standAt } from '../play/move';
@@ -145,6 +145,6 @@ for (const c of CRAFTS) {
   addOffer({
     looks: (): Target[] => atRest() ? [{ id: c.id, ...stand(c), reach: 1.1, y: 2.4, plain: true, quiet: true, button: c.name, act: () => enter(c) }] : [],
   });
-  addButtons(() => q.id === 'free' && atRest() ? [{ text: c.name, press: () => enter(c) }] : []);
+  addButtons(() => q.id === 'free' && atRest() ? [{ text: c.name, press: () => enter(c), walk: true }] : []);
   onLook(() => show(q.id === `walk_${c.id}` ? now[c.id].done : []));
 }

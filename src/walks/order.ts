@@ -1,6 +1,6 @@
 // P10.1 (docs/word-review-plan.md): the player minds the bun stall. A buyer says how many they want, the player puts that many
 // in the basket and hands it over; a wrong count can be put right. Optional, no clock, no coins, nothing graded or saved, and
-// what was sold is gone when the page is closed. Switched off until asked for (?order=on).
+// what was sold is gone when the page is closed. On for everyone since 2027-01-02 (?order=off hides it).
 import { say, sfx } from '../audio';
 import type { Both } from '../game/types';
 import { standAt } from '../play/move';
@@ -91,7 +91,7 @@ if (switchedOn('order')) {
   addOffer({
     looks: (): Target[] => atRest() ? [{ id: 'order', x: AT.x, z: AT.z - 1.1, reach: 1, y: 2.4, plain: true, quiet: true, button: V('Bán bánh bao', 'Sell buns'), act: enter }] : [],
   });
-  addButtons(() => q.id === 'free' && atRest() ? [{ text: V('Bán bánh bao', 'Sell buns'), press: enter }] : []);
+  addButtons(() => q.id === 'free' && atRest() ? [{ text: V('Bán bánh bao', 'Sell buns'), press: enter, walk: true }] : []);
   onLook(() => {
     const at = q.id === 'walk_order';
     buns.forEach((b, i) => { b.visible = at && i < now.basket && !now.served; });

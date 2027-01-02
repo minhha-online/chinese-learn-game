@@ -4,6 +4,8 @@ Claude (mobile thread), 2027-01-02. [Roadmap](../mobile-app-and-offline.md#m08).
 
 ## Fixed
 
+**The writing square ran off the bottom while the browser’s bar showed** (2027-01-02, found by the simulated iPhone Safari and Android Chrome checks). On a phone held sideways it was sized from `100vh`, which is more than is seen then; it now uses `100dvh` where the browser knows it. Chromium on a computer has no such bar, so the confirmation comes from the next simulated run.
+
 **A small phone on its side could not be written on.** At 568 × 320 the writing sheet was 105 px wide. The side-by-side layout started only at 641 px of width. Below that, on its side, the sheet now stands beside the panel ([Vietnamese](../../production/qa/evidence/mobile-m08/writing-568x320-vi.jpg), [English](../../production/qa/evidence/mobile-m08/writing-568x320-en.jpg)).
 
 ## Checked

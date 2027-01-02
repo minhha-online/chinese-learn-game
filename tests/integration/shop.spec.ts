@@ -1,7 +1,8 @@
-// P5.2 (docs/word-review-plan.md): the tea shop beside the tea stall, switched off until asked for (?shop=on).
+// P5.2 (docs/word-review-plan.md): the tea shop beside the tea stall, on for everyone (?shop=off hides it).
 import { expect, test, type Page } from '@playwright/test';
 import { KEY, Player } from './player';
 import { putSave, record } from './saves';
+import { alone } from './walks';
 
 const WATER = 'hsk1_0193', TEA = 'hsk1_0017', DAY = 99999;
 const village = (lang = 'vi'): object => ({ v: 1, lang, day: DAY, at: { square: 'free', here: 'square' }, gates: [], skills: { listen: '', read: '', write: '' }, words: { [WATER]: record({ due: DAY }), [TEA]: record({ due: DAY }) } });
@@ -10,7 +11,7 @@ const PHONE = { width: 360, height: 640 };
 async function setUp(page: Page, query = '&shop=on', save: object = village()): Promise<Player> {
   await putSave(page, save);
   const p = new Player(page);
-  await p.open(`scene=play&render=cheap${query}`);
+  await p.open(alone(`scene=play&render=cheap${query}`));
   await p.wait(40);
   return p;
 }

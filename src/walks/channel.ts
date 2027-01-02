@@ -1,5 +1,5 @@
 // P8.1 (docs/word-review-plan.md): a dry channel by the village gate with a boat stuck in it. The player tries a character
-// they know and sees what it does: 水 floats the boat. Switched off until asked for (?channel=on). Nothing is graded or saved,
+// they know and sees what it does: 水 floats the boat. On for everyone since 2027-01-02 (?channel=off hides it). Nothing is graded or saved,
 // every effect can be undone, and what happened is gone when the page is closed.
 import { say, sfx } from '../audio';
 import { book } from '../content/content';
@@ -81,7 +81,7 @@ if (switchedOn('channel')) {
     looks: (): Target[] => atRest() ? [{ id: 'channel', x: BANK.x, z: BANK.z, reach: BANK.reach, y: BANK.y, plain: true, quiet: true, button: V('Xem con mương', 'Look at the channel'), act: enter }] : [],
     line: () => now.tried === '水' ? null : V('Gần cổng làng có con mương khô và một chiếc thuyền mắc cạn.', 'By the village gate there is a dry channel, and a boat stuck in it.'),
   });
-  addButtons(() => q.id === 'free' && atRest() ? [{ text: V('Con mương', 'The channel'), press: enter }] : []);
+  addButtons(() => q.id === 'free' && atRest() ? [{ text: V('Con mương', 'The channel'), press: enter, walk: true }] : []);
   onLook(() => {
     const goal = now.tried ? LEVEL[now.tried] : 0;
     now.level = calm() ? goal : now.level + Math.max(-.02, Math.min(.02, goal - now.level));

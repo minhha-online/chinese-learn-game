@@ -83,8 +83,19 @@ const asideButtons = document.createElement('div');
 aside.append(asideButtons);
 $('panel').append(aside);
 const added: ((line: boolean) => { text: Both; press: () => void }[])[] = [];
-/** More buttons in the row on the panel's edge. line: a Chinese line with its help is on the screen. */
-export function addButtons(f: (line: boolean) => { text: Both; press: () => void }[]): void { added.push(f); }
+type Extra = { text: Both; press: () => void; walk?: boolean };
+/** More buttons in the row on the panel's edge. line: a Chinese line with its help is on the screen. walk: it leads to
+ *  one of the village's optional walks; more than three of those fold into one button, so the row fits a phone. */
+export function addButtons(f: (line: boolean) => Extra[]): void { added.push(f); }
+/** The step on which the list of walks is unfolded: any other step folds it again. */
+let unfolded = '';
+const fold = (on: string): void => { unfolded = on; paintPanel(); };
+function folded(all: Extra[]): Extra[] {
+  const walks = all.filter(o => o.walk);
+  if (walks.length <= 3) { unfolded = ''; return all; }
+  if (unfolded !== q.id) return [...all.filter(o => !o.walk), { text: V('Dạo làng ▴', 'Village walks ▴'), press: () => fold(q.id) }];
+  return [...walks.map(o => ({ ...o, press: () => { unfolded = ''; o.press(); } })), { text: V('Thu gọn ▾', 'Fold up ▾'), press: () => fold('') }];
+}
 
 export function paintPanel(): void {
   for (const f of painted) f();
@@ -126,7 +137,7 @@ export function paintPanel(): void {
     b.textContent = T(o.text); if (o.hot) b.className = 'hot'; m.textContent = o.key; b.append(m); b.onclick = o.press; box.append(b);
     keyed[CODES[o.key] ?? o.key] = o.press;
   }
-  asideButtons.replaceChildren(...added.flatMap(f => f(!!parts && !s.film)).map(o => Object.assign(document.createElement('button'), { type: 'button', textContent: T(o.text), onclick: o.press })));
+  asideButtons.replaceChildren(...folded(added.flatMap(f => f(!!parts && !s.film))).map(o => Object.assign(document.createElement('button'), { type: 'button', textContent: T(o.text), onclick: o.press })));
   const sheet = $('sheet');
   if (s.card && (!s.pad || q.done && q.t >= (s.cardAfter ?? 0))) { sheet.className = 'cards'; sheet.hidden = false; sheet.innerHTML = s.card(); fit(sheet); }
   else { sheet.style.maxHeight = ''; if (!q.pad) sheet.hidden = true; }

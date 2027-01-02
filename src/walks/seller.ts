@@ -1,5 +1,5 @@
-// P6 (docs/word-review-plan.md): the tea seller has a day of two parts, and remembers a shared cup. Switched off until asked
-// for (?seller=on). She stands by the tea table in the morning and under the old tree in the evening; the player changes the
+// P6 (docs/word-review-plan.md): the tea seller has a day of two parts, and remembers a shared cup. On for everyone since 2027-01-02
+// (?seller=off hides it). She stands by the tea table in the morning and under the old tree in the evening; the player changes the
 // time of day with a button, so nobody waits. What is kept is the greeting memory of the save and the day a cup was shared.
 import { sfx } from '../audio';
 import type { Both } from '../game/types';
@@ -76,7 +76,7 @@ if (switchedOn('seller')) {
     return [
       ...open() && save.at.cup_shared !== String(today()) ? [{ text: V('Uống cùng bà', 'Share a cup'), press: share }] : [],
       ...open() ? [{ text: V('Đóng', 'Close'), press: () => { q.note = null; paintPanel(); } }] : [],
-      { text: period === 'morning' ? V('Đổi sang 晚上', 'Make it 晚上') : V('Đổi sang 早上', 'Make it 早上'), press: toggle },
+      { text: period === 'morning' ? V('Đổi sang 晚上', 'Make it 晚上') : V('Đổi sang 早上', 'Make it 早上'), press: toggle, walk: true },
     ];
   });
   onLook(() => {

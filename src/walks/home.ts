@@ -1,5 +1,5 @@
 // P11.1 (docs/word-review-plan.md): a room of one's own, in a village house, where the painted tile (P9) is put on the table,
-// by the window or under the chair, and found there again. Switched off until asked for (?home=on). It writes one key,
+// by the window or under the chair, and found there again. On for everyone since 2027-01-02 (?home=off hides it). It writes one key,
 // at.home_tile (the place's id). Taking the tile back or an id no longer known leaves the tile in its box: at.keep_tile,
 // which says it is owned, is never touched. Nothing is graded.
 import * as THREE from 'three';
@@ -143,6 +143,6 @@ if (switchedOn('home')) {
   addOffer({
     looks: (): Target[] => atRest() ? [{ ...DOOR, id: 'home-door', plain: true, quiet: true, button: V('Vào nhà của bạn', 'Go into your room'), act: enter }] : [],
   });
-  addButtons(() => q.id === 'free' && atRest() && Math.hypot(me.x - DOOR.x, me.z - DOOR.z) > DOOR.reach + .5 ? [{ text: V('Về nhà', 'Home'), press: enter }] : []);
+  addButtons(() => q.id === 'free' && atRest() && Math.hypot(me.x - DOOR.x, me.z - DOOR.z) > DOOR.reach + .5 ? [{ text: V('Về nhà', 'Home'), press: enter, walk: true }] : []);
   onLook(() => { if (q.id === 'walk_home') show(); });
 }
