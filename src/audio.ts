@@ -20,8 +20,15 @@ export function startAudio(): void {
     out.connect(ac.destination);
     audio = { ac, out };
   }
-  if (audio.ac.state === 'suspended') void audio.ac.resume();
+  // Not only 'suspended': an iPhone calls a context 'interrupted' after a call.
+  if (audio.ac.state !== 'running') audio.ac.resume?.()?.catch(() => {});
 }
+// Leaving the game (another app, the lock button) stops what is being said and holds the sound until the game is back.
+if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => {
+  const hidden = document.visibilityState === 'hidden';
+  if (hidden) hush();
+  if (audio) (hidden ? audio.ac.suspend?.() : audio.ac.resume?.())?.catch(() => {});
+});
 
 /** Turns all sound off or on. */
 export function setMuted(m: boolean): void {

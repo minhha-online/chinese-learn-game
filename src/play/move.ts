@@ -31,6 +31,8 @@ addEventListener('keydown', e => {
 });
 addEventListener('keyup', e => down.delete(e.code));
 addEventListener('blur', () => { down.clear(); ptrs.clear(); });
+// A phone may hide the game without a blur: a finger or key that was down must not go on walking when it comes back.
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { down.clear(); ptrs.clear(); tap = null; } });
 canvas.addEventListener('contextmenu', e => e.preventDefault());
 canvas.addEventListener('pointerdown', e => { startAudio(); ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, far: false }); try { canvas.setPointerCapture(e.pointerId); } catch { /* a scripted pointer */ } });
 canvas.addEventListener('pointermove', e => {
