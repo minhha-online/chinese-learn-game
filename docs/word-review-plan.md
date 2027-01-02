@@ -248,6 +248,8 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
 - **P9.1 Find.** Reuse the lantern’s hint, alternate action and return flow. Give each treasure a stable ID, source, picture, word links and discovery condition. Keep the water cup and other temporary delivery props local to the errand.
 - **P9.2 Keep.** Start with one collectible and a small view to inspect, filter and replay its name. Derive ownership from existing achievements when possible. For new permanent items, agree on versioned defaults, migration and conflict handling with the [save and sync owners](accounts-and-personal-paths.md). Grant each unique item once per player. Keep previous awards if the feature is disabled.
 
+  P9 built on 2027-01-02, **switched off** (`?keepsake=on`): an old sign inside the village gate says 大树后面有花, the player walks behind the old tree (or picks the place with buttons), finds a painted tile and may keep it ([code](../src/walks/keepsake.ts), [tests](../tests/integration/keepsake.spec.ts)). The journal then shows a keepsake box with the tile and its two words to hear, also with the switch off. Keeping writes one key in the save, `at.keep_tile`, so it counts once for one player; an old save has an empty box. A filter is left out until there is more than one keepsake. Not checked: two real devices and two accounts.
+
 **Pass when** an old save opens with the expected collection, the same treasure earned offline on two devices appears once after reconciliation, and switching users reveals no other collection. Test interrupted pickup, repeat visits and missing artwork. Story items, ribbons and word grades stay independent.
 
 ### P10

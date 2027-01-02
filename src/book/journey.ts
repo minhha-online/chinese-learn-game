@@ -22,6 +22,10 @@ function recap(n: number): string {
   try { const say = first && (typeof first.say === 'function' ? first.say() : first.say); return say ? T(say) : ''; } catch { return ''; }
 }
 
+/** Sections other parts of the game add to the journal, such as a box of keepsakes. null: nothing to show. */
+const sections: (() => HTMLElement | null)[] = [];
+export function addSection(f: () => HTMLElement | null): void { sections.push(f); }
+
 /** What to do right now: what the panel says in the game. */
 function objective(): string {
   if (g.scene !== 'play') return T(V('Bấm Chơi tiếp để đi tiếp câu chuyện.', 'Press Continue to go on with the story.'));
@@ -58,6 +62,7 @@ export function journey(o: { head: (title: string, left?: HTMLButtonElement) => 
   if (skills.length) body.append(el('p', esc(skills.map(s => `${T(SKILL_NAMES[s.skill])}: ${Math.round(s.share * 100)}% (${s.tries} ${T(V('lần gần đây', 'recent tries'))})`).join(' · ')), { className: 'note skills' }));
   body.append(own(esc(T(V('Bảy ngày vừa qua', 'Your last seven days'))), () => week(o), 'week'));
   body.append(el('p', esc(T(V(`Ruy băng trên cây cổ thụ: ${ribbons(save)}. Mỗi ngày ôn tập thêm một dải.`, `Ribbons on the old tree: ${ribbons(save)}. Each day you practice adds one.`))), { className: 'note ribbons' }));
+  for (const f of sections) { const section = f(); if (section) body.append(section); }
   body.append(el('h3', esc(T(V('Những chặng đã đi', 'Where you have been')))));
   const list = el('ul', '', { className: 'stages' });
   for (const s of [...stages].reverse()) {

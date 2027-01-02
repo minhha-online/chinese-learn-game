@@ -311,7 +311,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
-- 2027-01-02, Claude (exploration thread): the tea seller's morning and evening (P6) a dry channel with a boat (P8.1) and more characters to use by the gate (P8.2), all **switched off**.
+- 2027-01-02, Claude (exploration thread): the tea seller's morning and evening (P6) a dry channel with a boat (P8.1) and more characters to use by the gate (P8.2) and a painted tile to keep (P9), all **switched off**.
 - 2027-01-02, Claude (exploration thread): a tea shop to walk into beside the tea stall (P5.2), **switched off**.
 - 2027-01-02, Claude (exploration thread): looking at a thing in the village shows its word (P5.1), **switched off**; edge arrows no longer cover the panel.
 - 2027-01-02, Claude (exploration thread): P3.1 fixes the first listening test on a phone; Tea for Two (P3.2) and walking the lantern's clues (P3.3) are in the game, **switched off**; the sheet for watching beginners (P3.4) is ready. Waiting for **Test game**.
