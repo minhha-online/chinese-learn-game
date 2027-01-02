@@ -9,11 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Stage 99, The race with two finish lines | doing | Claude, scheduled, 2027-01-02 | Built and connected after Stage 98 (`rv_s98c_end -> rv_s99a_intro`, [plan](design/stage-99-plan.md)): the build, the unit tests, the browser tests of Stages 98 to 103 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s99c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 100, A hundred voices | doing | Claude, scheduled, 2027-01-02 | Built and connected after Stage 99 (`rv_s99c_end -> rv_s100a_intro`, [plan](design/stage-100-plan.md)): the build, the unit tests, the browser tests of Stages 98 to 103 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s100c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 101, The echo in the wire | doing | Claude, scheduled, 2027-01-02 | Built and connected after Stage 100 (`rv_s100c_end -> rv_s101a_intro`, [plan](design/stage-101-plan.md)): the build, the unit tests, the browser tests of Stages 98 to 103 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s101c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 102, Lanterns on the night shift | doing | Claude, scheduled, 2027-01-02 | Built and connected after Stage 101 (`rv_s101c_end -> rv_s102a_intro`, [plan](design/stage-102-plan.md)): the build, the unit tests, the browser tests of Stages 98 to 103 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s102c_end`. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| Stage 103, A letter addressed to you | doing | Claude, scheduled, 2027-01-02 | Built and connected after Stage 102 (`rv_s102c_end -> rv_s103a_intro`, [plan](design/stage-103-plan.md)): the build, the unit tests, the browser tests of Stages 98 to 103 and the story test pass. Waiting for **Test game** on `main`. Its last step is `rv_s103c_end`. The story rests there until HSK 5 is connected. Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | Stage 104, A boat in a boot | doing | Claude, 2026-12-31 | Waiting its turn: connects after Stage 103. Built and tested on branch `claude/project-thread-l27gaz` ([plan](design/stage-104-plan.md)), which starts from the Stage 103 branch: three chapters, 20 new HSK 5 words, voices. The build, the 201 unit tests and its 175 browser tests pass there (after fixes, only the tests they concern were run again). The story test and the full **Test game** were not run, and nobody has played it by hand or listened to the voices. To connect: lead Stage 103's `rv_s103c_end` on to `l5s104a_intro`, and run `npm run index:stages`. It makes the game load Land 5 (`data/stages/stages.json`, `src/content/land1.ts`), and its shared changes are in `src/play/cards.ts`, `src/game/holds.ts`, `tools/voice/make_voice.py` and three test files |
 
 ## Stages
@@ -118,11 +113,11 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | 96, A jar of rain | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 97, If the line is quiet | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 98, The extra copy | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
-| 99, The race with two finish lines | doing | - | See "Going on now" |
-| 100, A hundred voices | doing | - | See "Going on now" |
-| 101, The echo in the wire | doing | - | See "Going on now" |
-| 102, Lanterns on the night shift | doing | - | See "Going on now" |
-| 103, A letter addressed to you | doing | - | See "Going on now" |
+| 99, The race with two finish lines | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 100, A hundred voices | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 101, The echo in the wire | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 102, Lanterns on the night shift | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
+| 103, A letter addressed to you | on main | - | Not checked by a person: voice, Vietnamese and Hán Việt readings, a real phone |
 | 104, A boat in a boot | doing | - | See "Going on now" |
 | 105, The silent oar | todo | - | [Plan](design/stage-105-plan.md) ready. Connect after Stage 104 |
 | 106, The return half | todo | - | [Plan](design/stage-106-plan.md) ready. Connect after Stage 105 |
@@ -313,7 +308,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2027-01-02, Claude (mobile thread): [mobile and offline baseline](docs/mobile/baseline.md) (M01). Documentation only.
-- 2027-01-02, Claude, scheduled: Stages 99 to 103 are connected after Stage 98, so all of HSK 4 is linked; waiting for **Test game**. Each Test game part may now run 360 minutes.
+- 2027-01-02, Claude, scheduled: Stages 99 to 103 are on `main`, so all of HSK 4 is in the game; their tests and the story passed there in the quick **Test game**.
 - 2027-01-02, Claude (exploration thread): a tea shop to walk into beside the tea stall (P5.2), **switched off**.
 - 2027-01-02, Claude (exploration thread): looking at a thing in the village shows its word (P5.1), **switched off**; edge arrows no longer cover the panel.
 - 2027-01-02, Claude (exploration thread): P3.1 fixes the first listening test on a phone; Tea for Two (P3.2) and walking the lantern's clues (P3.3) are in the game, **switched off**; the sheet for watching beginners (P3.4) is ready. Waiting for **Test game**.
