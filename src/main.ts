@@ -139,6 +139,7 @@ import './walks/channel';
 import './walks/abilities';
 import './walks/keepsake';
 import './walks/order';
+import './walks/home';
 import { animate, box, M, type Who } from './world/models';
 import { cam, cast, clearView, dome, drawBits, goalRing, graphicsChoice, hangLanterns, markers, moveBits, renderer, sun, things, world } from './world/scene';
 
