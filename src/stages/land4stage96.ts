@@ -678,7 +678,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Gửi tới những đứa trẻ xa nhà.', 'It went to children away from home.'),
   }))),
   rv_s96c_end: home({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(JAR_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s97a_intro', watch: () => ROOM, card: () => wonCard(JAR_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s96a_intro') }],
     enter: () => { see('request', -2.5, -2.9, 1); dean(.3, -2.6, { r: .1, mood: 'cheer' }); see('jar', 2.8, -3, .9); place(5, .7); tomorrow(...JAR_C); sfx.win(); later(.6, () => say(lineOf('rv_s96_wrong'))); },
     say: V('有人以为，听见雨声就是收到信: có người đã tính tiếng mưa là “đã nhận”. Ai đã sửa cái máy? Chơi lại chặng này, hay nghỉ ở đây?', '有人以为，听见雨声就是收到信: somebody made the sound of rain count as “delivered”. Who changed the machine? Play this stage again, or rest here?'),

@@ -90,6 +90,9 @@ class Speaker:
             out = out.replace("ㄧ3ㄕㄤ5", "ㄧ3ㄕㄤ4").replace("ㄘ中1ㄇ应5", "ㄘ中1ㄇ应2").replace("ㄕ十2ㄧ2", "ㄕ十2ㄧ1")
         if any(w in text for w in ("啊，", "这只鞋", "两只大", "太干了", "纸底下")):  # 只 counts, zhī; 干 is dry, gān (Stage 54)
             out = out.replace("ㄚ5,", "ㄚ1,").replace("ㄓㄜ4/ㄓ十3", "ㄓㄜ4/ㄓ十1").replace("ㄌ阳2ㄓ十3", "ㄌ阳3ㄓ十1").replace("ㄍㄢ4/ㄌㄜ5", "ㄍㄢ1/ㄌㄜ5").replace("ㄉㄧ3ㄒ压4", "ㄉㄧ3ㄒ压5")
+        # 要是, if, has a light second syllable, as the word list writes it; and 过 in 过了三天 is the verb, guò (Stage 97).
+        if "要是" in text or "过了三天" in text:
+            return re.sub("^ㄍ我5", "ㄍ我4", self.read(text)).replace("要4ㄕ十4", "要4ㄕ十5")
         # A second syllable that the word list writes in full, and the tool makes light.
         for word, short, full in (("当地", "ㄉㄤ1ㄉㄧ5", "ㄉㄤ1ㄉㄧ4"), ("新鲜", "ㄒ阴1ㄒ言5", "ㄒ阴1ㄒ言1"), ("味道", "为4ㄉㄠ5", "为4ㄉㄠ4")):
             if word in text:
