@@ -33,8 +33,8 @@ test('P3.1: the first listening test shows all three things it asks about, and a
   expect(p.errors).toEqual([]);
 });
 
-// An arrow under the buttons at the top cannot be tapped.
-test('P3.1: no edge arrow is under the place’s name or the buttons at the top', async ({ page }) => {
+// An arrow under the buttons at the top cannot be tapped, and one on the panel hides what is written there.
+test('P3.1: no edge arrow is under the buttons at the top, or on the panel', async ({ page }) => {
   await putSave(page, { v: 1, lang: 'vi', day: 99999, at: { square: 'free', here: 'square' }, gates: [], skills: { listen: '', read: '', write: '' }, words: { hsk1_0193: record({ due: 99999 }) } });
   const p = new Player(page);
   await p.open('scene=play&render=cheap');
@@ -45,9 +45,11 @@ test('P3.1: no edge arrow is under the place’s name or the buttons at the top'
     const over = await page.evaluate(() => {
       const bars = ['place', 'bLang', 'bMute', 'bBook'].map(id => document.getElementById(id)).filter(e => !!e).map(e => e!.getBoundingClientRect());
       const arrows = [...document.querySelectorAll<HTMLElement>('.arrow')].filter(a => !a.hidden).map(a => a.getBoundingClientRect());
-      return { n: arrows.length, under: arrows.filter(a => bars.some(b => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top)).length };
+      const low = [document.getElementById('panel')!, ...document.querySelectorAll('#panel .aside button')].map(e => e.getBoundingClientRect()).filter(r => r.height);
+      const hits = (list: DOMRect[]): number => arrows.filter(a => list.some(b => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top)).length;
+      return { n: arrows.length, under: hits(bars), onPanel: hits(low) };
     });
-    expect(over.under, `turn ${turn}, ${over.n} arrows`).toBe(0);
+    expect(over, `turn ${turn}, ${over.n} arrows`).toMatchObject({ under: 0, onPanel: 0 });
     stacked = Math.max(stacked, over.n);
     await page.mouse.move(60, 250); await page.mouse.down(); await page.mouse.move(160, 250, { steps: 4 }); await page.mouse.up();
     await p.wait(3);
