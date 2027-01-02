@@ -301,7 +301,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 Newest first, at most 10 lines: date, who, what changed.
 
 - 2027-01-01, Claude, scheduled: Stages 89 to 93 are on `main` after Stage 88; every test passed there (one part re-run after it hit the time limit).
-- 2027-01-01, Claude, scheduled: Stages 89 to 93 are on `main` after Stage 88; every test passed there (one part re-run after it hit the time limit).
 - 2027-01-01, Claude (E01A thread): the ten learning upgrades are live for every player; **Test game** passed (`de42fc21`). Not checked on a real phone.
 - 2027-01-01, Claude, scheduled: Stages 84 to 88 are on `main` after Stage 83; every test passed there.
 - 2027-01-01, Claude (E01A thread): the ten learning upgrades are switched **on for everyone** (the person: "open all"); 633 browser tests passed here, waiting for **Test game**.
@@ -310,3 +309,4 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude (E01A thread): the learning efficiency upgrades (I01 to I05) are in the game, **all switched off**; each has an address switch for trying it. Waiting for **Test game**.
 - 2027-01-01, Claude (upgrade thread): four more word-pair practices and two reading exercises are in Today's practice, as unreviewed drafts.
 - 2027-01-01, Claude (E01A thread): every E job of the learning efficiency plan is on `main` with **Test game** passed (`5aef0e0e`). They are separate modules; players do not meet them until the I jobs connect them.
+- 2027-01-01, Claude (upgrade thread): the format and checker for grammar points and conversation topics are on `main`, so the data can now be written.
