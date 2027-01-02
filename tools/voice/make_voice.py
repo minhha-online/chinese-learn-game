@@ -102,7 +102,7 @@ class Speaker:
             return re.sub(r"\d(?=\.?$)", "5", self.sounds(text))
         if key == "hsk3_0087":  # 得 as děi, must
             return "ㄉㄟ3"
-        alone = {"hsk4_0366": "ㄐㄧ1ㄅㄣ3ㄕㄤ4", "hsk4_0954": "ㄓ中4", "hsk4_0812": "ㄒㄝ3", "hsk4_0715": "ㄊㄢ2", "hsk4_0920": "ㄓㄠ2", "hsk4_0807": "ㄒ要2ㄏ我3ㄗㄭ5", "hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time
+        alone = {"hsk4_0366": "ㄐㄧ1ㄅㄣ3ㄕㄤ4", "hsk4_0954": "ㄓ中4", "hsk4_0812": "ㄒㄝ3", "hsk4_0715": "ㄊㄢ2", "hsk4_0920": "ㄓㄠ2", "hsk4_0807": "ㄒ要2ㄏ我3ㄗㄭ5", "hsk4_0086": "ㄔ中2", "hsk4_0021": "ㄅㄟ1", "hsk4_0120": "ㄉㄞ1", "hsk4_0435": "ㄎ中4", "hsk4_0462": "ㄌ阳2", "hsk4_0532": "ㄋ4"}  # 量 as liáng, to measure; 背 as bēi, to carry on the back; 待 as dāi, to stay; 空 as kòng, free time; 嗯 falling, ǹg, “I see”
         if key in alone:
             return alone[key]
         if key == "hsk3_0471":  # 只 as zhǐ, only
@@ -165,7 +165,8 @@ class Speaker:
             if word in text:
                 return self.read(text).replace(short, full)
         # 肚子 is the belly, dùzi; the tool reads dǔzi, which is tripe. 熟悉 ends in the full xī that the word list writes.
-        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄉㄨ3ㄗㄭ5", "ㄉㄨ4ㄗㄭ5").replace("ㄕㄨ2ㄒㄧ5", "ㄕㄨ2ㄒㄧ1")
+        # 嗯 alone is read rising by the tool, ń, which asks "what?"; here it answers, ǹg.
+        return out.replace("ㄓㄠ4ㄆ言1", "ㄓㄠ4ㄆ言4").replace("ㄉㄨ3ㄗㄭ5", "ㄉㄨ4ㄗㄭ5").replace("ㄕㄨ2ㄒㄧ5", "ㄕㄨ2ㄒㄧ1").replace("ㄋ2", "ㄋ4")
         if "种了" in text:  # planted, zhòng, not zhǒng, a kind
             return self.read(text).replace("ㄓ中3/ㄌㄜ5", "ㄓ中4/ㄌㄜ5").replace("ㄌㄧ2ㄓ中4", "ㄌㄧ3ㄓ中4")
         # 数 is the verb shǔ, to count, in these two; the tool reads the noun shù.

@@ -610,7 +610,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Hai người cùng nói một câu: 我们都以为对方收到了信。 Cả hai đều tưởng người kia đã nhận được thư.', 'The two say one sentence together: 我们都以为对方收到了信. Each thought the other had got the letter.'),
   }))),
   rv_s94c_end: well({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(ENDS_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s95a_intro', watch: () => ROOM, card: () => wonCard(ENDS_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s94a_intro') }],
     enter: () => { show('tlletter', -1.4, -2.6, 1.2); post(.8, -2.6, { r: .1, mood: 'sad' }); radio(2.8, -2.7, { r: -.3 }); place(5, .7); tomorrow(...ENDS_C); sfx.win(); later(.6, () => say(lineOf('rv_s94_end'))); },
     say: V('一个以为道歉被拒绝了: một người tưởng lời xin lỗi bị từ chối. Người kia chưa hề nhận được. Chơi lại, hay nghỉ ở đây?', '一个以为道歉被拒绝了: one thought the apology was refused. The other never got it. Play again, or rest?'),
