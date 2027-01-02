@@ -237,6 +237,8 @@ P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, 
   P8.1 built on 2027-01-02, **switched off** (`?channel=on`): a dry channel by the village gate with a boat stuck in it ([code](../src/walks/channel.ts), [tests](../tests/integration/channel.spec.ts)). 水 fills it and floats the boat, 茶 only wets the bottom, 火 (offered once the word was met) only smokes. Reset and going back work at any moment, and nothing is saved. Left out: guided writing, because the writing pad counts towards mastery.
 - **P8.2 More uses.** After the relevant words have been taught, try 开 on a gate, 大 and 小 on a bridge piece, then 上 and 下 on a platform. Define each target’s allowed actions, prerequisites, reversible effect and safe standing point. Let players bypass optional puzzles. Keep story locks authoritative.
 
+  P8.2 built on 2027-01-02, **switched off** (`?abilities=on`): a garden gate for 开 and 关, a bridge stone for 大 and 小, and a lantern stand for 上 and 下, beside the channel inside the village gate ([code](../src/walks/abilities.ts), [tests](../tests/integration/abilities.spec.ts)). A thing is offered only once the character that solves it was met. The player looks from the side and never stands on what moves. Nothing is saved and no story door is touched.
+
 **Pass when** the puzzle can be solved with touch and keys, the visible result works with sound off and reduced motion, and repeated activation or exit during motion cannot trap the player, change a story flag or award mastery.
 
 ### P9
