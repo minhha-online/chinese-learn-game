@@ -219,10 +219,10 @@ What is done, what is going on and what is left. Every AI reads this page first 
 | [P1.2 Journey and learning progress](docs/word-review-plan.md#p12-journey-and-learning-progress) | Claude, roadmap thread, 2026-12-31 | on main | **Test game** passed (`2d796ed`). Not checked: by a person, on a real phone, Vietnamese wording |
 | [P2 Further practice and exploration](docs/word-review-plan.md#p2-further-practice-and-exploration) | Claude, roadmap thread, 2026-12-31 | on main | P0–P2 shipped, including a ribbon on the old tree for each day of practice. **Test game** passed (`79fd5f3`). Not checked: by a person, on a real phone, Vietnamese wording, the walk to the tree |
 | [P3 · Beginner exploration plan](docs/word-review-plan.md#p3-beginner-exploration-and-larger-maps) | Codex, 2027-01-02 | on main | Documentation only (`658c51c`). P3.1–P3.5 describe proposed work. Keep the existing P2 walk and I03 activities. |
-| [P3.1 · Check the opening and tree walk](docs/word-review-plan.md#p31) | Claude (exploration thread), 2027-01-02 | doing | Reproduce the current route and record where beginners need help. The human phone check remains open. Fix only demonstrated gaps before extending the map. |
-| [P3.2 · Tea for Two](docs/word-review-plan.md#p32) | Claude (exploration thread), 2027-01-02 | doing | Building the optional errand behind a switch that is off. |
-| [P3.3 · Clues at real village places](docs/word-review-plan.md#p33) | Claude (exploration thread), 2027-01-02 | doing | Lantern clues that can be walked, behind a switch that is off. |
-| [P3.4 · Decide whether to expand](docs/word-review-plan.md#p34) | Claude (exploration thread), 2027-01-02 | doing | Preparing the comparison. It needs about ten consenting beginners. |
+| [P3.1 · Check the opening and tree walk](docs/word-review-plan.md#p31) | Claude (exploration thread), 2027-01-02 | doing | Pushed, waiting for **Test game**. The scripted check is done: on an upright phone the first listening test now shows all three things, and edge arrows stay off the top bar ([results](docs/word-review-plan.md#p31-results-scripted-2027-01-02-from-4a38f48e)). Left: a beginner on a real phone |
+| [P3.2 · Tea for Two](docs/word-review-plan.md#p32) | Claude (exploration thread), 2027-01-02 | doing | Pushed, **switched off** (`?tea=on`), waiting for **Test game**. Not checked: a person, a real phone, the Vietnamese and English drafts |
+| [P3.3 · Clues at real village places](docs/word-review-plan.md#p33) | Claude (exploration thread), 2027-01-02 | doing | Pushed, **switched off** (`?clues=on`), waiting for **Test game**. The bench has no place in the village, so its clue keeps to the buttons. Not checked: a person, a real phone |
+| [P3.4 · Decide whether to expand](docs/word-review-plan.md#p34) | Claude (exploration thread), 2027-01-02 | blocked | The [observer's sheet](docs/exploration/pilot.md) and both ways of doing the errand are ready. Waits for about ten consenting beginners. P3.5 (the riverside path) and P4 wait for this |
 | [P4–P12 · Exploration roadmap](docs/word-review-plan.md#exploration-roadmap) | Codex, 2027-01-02 | on main | Plan only (`85b2e19`). Follow P3.4 and P3.5 before extending the route. Reuse finished work and check the [phase dependencies](docs/word-review-plan.md#exploration-roadmap) before claiming implementation. |
 | [P5.1 · Inspect village objects](docs/word-review-plan.md#p5) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
 | [P5.2 · Enter and leave the tea shop](docs/word-review-plan.md#p5) | Claude (exploration thread), 2027-01-02 | doing | Building it behind a switch that is off. |
@@ -311,6 +311,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Claude (exploration thread): P3.1 fixes the first listening test on a phone; Tea for Two (P3.2) and walking the lantern's clues (P3.3) are in the game, **switched off**; the sheet for watching beginners (P3.4) is ready. Waiting for **Test game**.
 - 2027-01-02, Codex added [P4–P12](docs/word-review-plan.md#exploration-roadmap) to the existing exploration plan. The P3.1 assignment remains with its current owner. Documentation only.
 - 2027-01-02, Codex extended the [existing exploration plan](docs/word-review-plan.md#p3-beginner-exploration-and-larger-maps) and corrected the E07 integration notes. P3.1 is available. Documentation only.
 - 2027-01-02, Codex added the [mobile app and offline roadmap](docs/mobile-app-and-offline.md) and implementation prompt. M01 is available. Documentation only.
@@ -320,4 +321,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-01, Claude, scheduled: Stages 84 to 88 are on `main` after Stage 83; every test passed there.
 - 2027-01-01, Claude (E01A thread): the ten learning upgrades are switched **on for everyone** (the person: "open all"); 633 browser tests passed here, waiting for **Test game**.
 - 2027-01-01, Claude (E01A thread): the learning efficiency upgrades I01 to I04 are on `main` with **Test game** passed and on the website, **all switched off**. Waiting for the person to try them.
-- 2027-01-01, Claude, scheduled: Stages 79 to 83 are on `main` after Stage 78; every test passed there.

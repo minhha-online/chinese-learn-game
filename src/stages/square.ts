@@ -152,7 +152,6 @@ const openOnes = (): string => doors.filter(d => d.open).map(d => d.number).join
 const inWell = (): Focus => ({ x: 0, y: 1.3, z: 0, d: 7.4, side: .22, yaw: me.r + Math.PI + .95 });
 const teaSign = (): Focus => ({ x: SIGNS.tea[0], y: 1.6, z: SIGNS.tea[1], d: 6, side: .2, yaw: Math.atan2(MID.x - SIGNS.tea[0], MID.z - SIGNS.tea[1]) });
 
-
 const STEPS: Record<string, Step> = {
   intro: { who: 'wukong', say: V('Quỷ Nuốt Chữ đã ăn mất chữ của ngôi làng này. Vào xem ai cần giúp nào!', 'The Word-Eater swallowed this village’s words. Let us see who needs help!'), next: 'meet' },
   meet: { who: 'wukong', say: V('Ông lão bên giếng đang gọi. Lại gần ông nhé.', 'Someone by the well is calling. Walk over to them.'), go: () => [{ ...at(cast.villager, 2.1, 3), button: V('Đến gần', 'Go to them'), act: () => to('listen') }] },
