@@ -690,7 +690,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Ô 不知道 vừa sáng đèn, một ngăn kéo bật ra: cả chồng địa chỉ máy từng coi là xong, mà chưa ai tới.', 'The lamp of 不知道 comes on, and a drawer springs open: stacks of addresses that the machine had called done, and nobody ever visited.'),
   }))),
   rv_s97c_end: inside({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(QUIET_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s98a_intro', watch: () => ROOM, card: () => wonCard(QUIET_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s97a_intro') }],
     enter: () => { show(own('stack'), -2.4, -3.2, 1); host(-.1, -2.7, { r: .2, mood: 'cheer' }); rui(1.8, -2.6, { r: -.4, mood: 'cheer' }); place(4.9, .6); tomorrow(...QUIET_C); sfx.win(); },
     say: V('还有很多地址: còn nhiều địa chỉ lắm. Tiểu Thụy cần một kế hoạch để đi từng nhà. Chơi lại chặng này, hay nghỉ ở đây?', '还有很多地址: so many addresses are left. Rui needs a plan for visiting them all. Play this stage again, or rest here?'),

@@ -79,6 +79,7 @@ import './stages/land4stage97';
 import './stages/land4stage92';
 import './stages/land4stage96';
 import './stages/land4stage93';
+import './stages/land4stage98';
 import './stages/031-north-on-the-back';
 import './stages/land3stage32';
 import './stages/land3stage33';

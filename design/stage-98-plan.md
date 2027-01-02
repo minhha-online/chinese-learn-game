@@ -92,7 +92,7 @@ Two routes reach the same door. One is faster in daylight. The other is the only
 
 - **Claim** · In your own checkout create a free branch such as `hsk4/stage-98`. Run `node tools/handover/handover.mjs claim 98 "Your name"` before building. Respect a refusal. Follow [AGENTS.md](../AGENTS.md).
 - **Scope** · Suggested module `src/stages/land4stage98.ts`, focused test `tests/integration/land4stage98.spec.ts`. Put `design/stage-98-plan.md` in the first three lines of the module. Use `rv_s98_` for local dialogue and `rv_s98a_`, `rv_s98b_`, `rv_s98c_` for literal step keys. Resolve any clashes against the current board.
-- **Entry** · `rv_s97c_end` → `rv_s98a_intro`. Verify the live exit of Stage 97. Test on your branch, then use the handover tool’s turn and connect commands before wiring this transition on main. Preserve older saves.
+- **Entry** · Connected after Stage 97 (`rv_s97c_end -> rv_s98a_intro`).
 - **Exit** · `rv_s98c_end` → rv_s99a_intro. Let the Stage 99 owner wire the next link. Keep Rest available.
 - **Specific test** · Swap travel constraints and keep the feasibility verdict independent of the team's preference.
 - **Regression** · Exercise all three checkpoints with Rest and reload. Check both languages, phone and desktop with checkSight, a guided retry and independent recall for all 20 IDs. Add the incoming path to the normal story test at integration. Run the current build, unit and browser checks and monitor Test game on main.
