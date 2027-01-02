@@ -654,7 +654,7 @@ const THREE: Record<string, Step> = {
     ],
   }))),
   rv_s98c_end: office({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(DISPATCH_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s99a_intro', watch: () => ROOM, card: () => wonCard(DISPATCH_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s98a_intro') }],
     enter: () => { show(p('bothways'), -4.1, -3.2, .95); hiker(-1.8, -2.5, { r: .2, mood: 'cheer' }); clerk(0, -2.7, { mood: 'cheer' }); rider(1.8, -2.5, { r: -.2, mood: 'wave' }); place(4.9, .6); tomorrow(...DISPATCH_C); sfx.win(); later(.6, () => say(lineOf('rv_s98_trial'))); },
     say: V('白天走这条路快，晚上只能走那条路: hai đường tới cùng một cửa. Ban ngày đường này nhanh, ban đêm chỉ đường kia đi được. Chơi lại chặng này, hay nghỉ ở đây?', '白天走这条路快，晚上只能走那条路: two routes reach one door. This one is quick by day, and only that one can be used after dark. Play this stage again, or rest here?'),

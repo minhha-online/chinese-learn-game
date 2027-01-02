@@ -1558,6 +1558,27 @@ export const PICTURES: Record<string, Picture> = {
   心情: W('<path d="M50 12A38 38 0 1 0 51 12M36 40L37 41M63 40L64 41M32 60Q50 78 68 60"/>', '心 lòng + 情 tình: TÂM TRẠNG.', '心 heart + 情 feeling: a MOOD.'),
   内心: W('<path d="M14 14H86V86H14ZM50 70L32 52Q26 40 36 36Q46 34 50 44Q54 34 64 36Q74 40 68 52Z"/>', '内 bên trong + 心 lòng: NỘI TÂM.', '内 inside + 心 heart: the INNER HEART.'),
   感情: W('<path d="M50 88L16 54Q4 34 22 22Q40 14 50 34Q60 14 78 22Q96 34 84 54ZM34 50Q50 62 66 50"/>', '感 cảm + 情 tình: TÌNH CẢM.', '感 to feel + 情 feeling: AFFECTION.'),
+  // Stage 99, The race with two finish lines (HSK 4).
+  同样: W('<path d="M16 30H44V70H16ZM56 30H84V70H56ZM24 50H36M64 50H76"/>', '同 cùng + 样 dáng: NHƯ NHAU.', '同 same + 样 look: ALIKE.'),
+  相同: W('<path d="M18 38H82M18 62H82M10 14L30 26M90 14L70 26"/>', '相 nhau + 同 cùng: GIỐNG NHAU.', '相 one another + 同 same: IDENTICAL.'),
+  相反: W('<path d="M14 34H70L58 22M86 66H30L42 78"/>', '相 nhau + 反 ngược: TRÁI NGƯỢC.', '相 one another + 反 reverse: OPPOSITE.'),
+  相比: W('<path d="M14 86V46H36V86ZM64 86V18H86V86ZM6 86H94M42 36L58 28"/>', '相 nhau + 比 so: SO VỚI.', '相 one another + 比 to compare: COMPARED WITH.'),
+  优点: W('<path d="M50 10L60 38H90L66 56L76 86L50 68L24 86L34 56L10 38H40Z"/>', '优 tốt + 点 điểm: ƯU ĐIỂM.', '优 excellent + 点 point: a STRENGTH.'),
+  缺点: W('<path d="M82 42A34 34 0 1 1 58 18M58 18L54 40L72 44L82 42"/>', '缺 thiếu + 点 điểm: NHƯỢC ĐIỂM.', '缺 lacking + 点 point: a WEAKNESS.'),
+  特点: W('<path d="M50 14A36 36 0 1 0 51 14M50 30V54M50 68V70"/>', '特 riêng + 点 điểm: ĐẶC ĐIỂM.', '特 special + 点 point: a FEATURE.'),
+  做法: W('<path d="M22 80L62 40M54 22A18 18 0 0 0 80 48L68 36L56 32ZM14 90H86"/>', '做 làm + 法 phép: CÁCH LÀM.', '做 to do + 法 method: the WAY of doing it.'),
+  方式: W('<path d="M14 16H42V44H14ZM58 16H86V44H58ZM36 60H64V88H36Z"/>', '方 cách + 式 kiểu: HÌNH THỨC.', '方 way + 式 pattern: a METHOD.'),
+  巧: W('<path d="M28 18A14 14 0 1 0 29 18M72 18A14 14 0 1 0 73 18M28 50L50 80L72 50M50 80V92"/>', '巧: khéo, TRÙNG HỢP.', '巧: clever, a COINCIDENCE.'),
+  原来: W('<path d="M50 12A24 24 0 0 1 62 56V66H38V56A24 24 0 0 1 50 12ZM40 74H60M44 84H56"/>', '原 gốc + 来 đến: HÓA RA.', '原 origin + 来 to come: SO THAT IS IT.'),
+  不如: W('<path d="M12 38H60L48 26M88 66H40L52 78M70 20L86 44"/>', '不 không + 如 bằng: CHI BẰNG.', '不 not + 如 as good as: WHY NOT.'),
+  稍: W('<path d="M30 16H70M30 84H70M34 16C34 40 66 60 66 84M66 16C66 40 34 60 34 84"/>', '稍: MỘT CHÚT.', '稍: a LITTLE.'),
+  稍微: W('<path d="M50 40A10 10 0 1 0 51 40M14 70H38M62 70H86M20 20L30 30M80 20L70 30"/>', '稍 hơi + 微 nhỏ: HƠI HƠI.', '稍 a little + 微 tiny: SLIGHTLY.'),
+  完全: W('<path d="M50 10A40 40 0 1 0 51 10M28 50L44 66L74 34"/>', '完 trọn + 全 hết: HOÀN TOÀN.', '完 whole + 全 all: COMPLETELY.'),
+  仔细: W('<path d="M42 14A28 28 0 1 0 43 14M62 62L90 90M30 42H54M30 52H48"/>', '仔 kỹ + 细 nhỏ: KỸ LƯỠNG.', '仔 minute + 细 fine: CAREFULLY.'),
+  正好: W('<path d="M50 10A40 40 0 1 0 51 10M50 30A20 20 0 1 0 51 30M50 46A4 4 0 1 0 51 46"/>', '正 đúng + 好 tốt: VỪA KHÉO.', '正 exact + 好 good: JUST RIGHT.'),
+  正确: W('<path d="M16 16H84V84H16ZM30 52L44 66L70 36"/>', '正 đúng + 确 chắc: CHÍNH XÁC.', '正 right + 确 firm: CORRECT.'),
+  从中: W('<path d="M18 22H82V78H18ZM50 50H90L78 38M90 50L78 62"/>', '从 từ + 中 trong: TỪ TRONG ĐÓ.', '从 from + 中 inside: FROM IT.'),
+  实在: W('<path d="M20 86V40L50 14L80 40V86ZM40 86V58H60V86"/>', '实 thật + 在 ở: THẬT SỰ.', '实 real + 在 to be there: REALLY.'),
   // Stage 95, The apology in the sorting tray (HSK 4).
   烦: W('<path d="M50 14A36 36 0 1 0 51 14M36 40L37 41M63 40L64 41M34 68Q50 56 66 68M22 16L32 26M78 16L68 26"/>', '烦: PHIỀN, bực bội.', '烦: ANNOYED.'),
   烦恼: W('<path d="M50 14A36 36 0 1 0 51 14M36 40L37 41M63 40L64 41M34 68L42 62L50 68L58 62L66 68M8 20L18 24M92 20L82 24"/>', '烦 phiền + 恼 bực: PHIỀN NÃO.', '烦 annoyed + 恼 vexed: WORRIES.'),
@@ -2152,7 +2173,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 95: the right side of 恼 悔 故 误 歉 谅 诚 怀, 犬 of 厌, 九 of 究, 月 of 肯, 恩 of 嗯 */ 恼: [3, 4, 5, 6, 7, 8], 厌: [2, 3, 4, 5], 悔: [3, 4, 5, 6, 7, 8, 9], 故: [5, 6, 7, 8], 误: [2, 3, 4, 5, 6, 7, 8], 谅: [2, 3, 4, 5, 6, 7, 8, 9], 诚: [2, 3, 4, 5, 6, 7], 怀: [3, 4, 5, 6], 肯: [4, 5, 6, 7], 嗯: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
   /* Stage 96: 包 of 抱, 力 of 动, 又 of 受, the right side of 福, the two hands of 弃, the heart of 慕, 本 of 笨, 昔 of 惜 */ 抱: [3, 4, 5, 6, 7], 动: [4, 5], 受: [6, 7], 福: [4, 5, 6, 7, 8, 9, 10, 11, 12], 弃: [4, 5, 6], 慕: [10, 11, 12, 13], 笨: [6, 7, 8, 9, 10], 惜: [3, 4, 5, 6, 7, 8, 9, 10],
   /* Stage 97: 甬 of 通, 午 of 许, 白 of 怕, 官 of 管, 可 of 何, 子 of 好, 寸 of 过, 去 of 却, 口 of 否, 兑 of 说 */ 通: [0, 1, 2, 3, 4, 5, 6], 何: [2, 3, 4, 5, 6], 好: [3, 4, 5], 过: [0, 1, 2], 却: [0, 1, 2, 3, 4], 否: [4, 5, 6],
-  /* Stage 98: 页 of 项 and 顺, 建 of 键, 生 of 性, 攵 of 效, 羊 of 详 */ 项: [3, 4, 5, 6, 7, 8], 键: [5, 6, 7, 8, 9, 10, 11, 12], 详: [2, 3, 4, 5, 6, 7], };
+  /* Stage 98: 页 of 项 and 顺, 建 of 键, 生 of 性, 攵 of 效, 羊 of 详 */ 项: [3, 4, 5, 6, 7, 8], 键: [5, 6, 7, 8, 9, 10, 11, 12], 详: [2, 3, 4, 5, 6, 7],
+  /* Stage 99: 尤 of 优, 夬 of 缺, 寺 of 特, 工 of 式, the inside of 原, 肖 of 稍, 攵 of 微, 子 of 仔, 头 of 实 */ 式: [1, 2, 3], 原: [2, 3, 4, 5, 6, 7, 8, 9], 稍: [5, 6, 7, 8, 9, 10, 11], 微: [9, 10, 11, 12], 仔: [2, 3, 4], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
