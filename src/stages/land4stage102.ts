@@ -690,7 +690,7 @@ const THREE: Record<string, Step> = {
     text: () => V('Mỗi lồng đèn có người đáp thả một con cá sáng xuống nước. Đàn cá nối đuôi nhau bơi ngược dòng, về phía cái giếng.', 'Every lantern that was answered casts a fish of light on the water. One behind another, they swim upstream, back to the well.'),
   })), LIT),
   rv_s102c_end: night({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(NIGHT_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s103a_intro', watch: () => ROOM, card: () => wonCard(NIGHT_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s102a_intro') }],
     enter: () => { show(own('slip'), -2.4, -3.2, 1); xiao(-.1, -2.7, { r: .2, mood: 'cheer' }); man(1.8, -2.6, { r: -.4, mood: 'cheer' }); place(4.9, .6); tomorrow(...NIGHT_C); sfx.win(); },
     say: V('还有一封信没有回答: còn một phiếu chưa ai xác nhận, và nó đề tên bạn. Chơi lại chặng này, hay nghỉ ở đây?', '还有一封信没有回答: one slip is still unconfirmed, and it is addressed to you. Play this stage again, or rest here?'),

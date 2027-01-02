@@ -2143,6 +2143,24 @@ export const PICTURES: Record<string, Picture> = {
   进行: W('<path d="M8 50H56M44 36L58 50L44 64M66 20V80M80 20V80M94 20V80"/>', '进 tiến + 行 đi: TIẾN HÀNH.', '进 forward + 行 to go: to CARRY OUT.'),
   通过: W('<path d="M20 92V34Q50 -8 80 34V92M6 62H66M54 50L68 62L54 74"/>', '通 thông suốt + 过 qua: THÔNG QUA, VƯỢT QUA.', '通 open + 过 past: to PASS.'),
   '为:hsk4_0767': W('<path d="M50 22A13 13 0 1 0 51 22M24 84Q26 54 50 54Q74 54 76 84ZM30 16L38 4L50 12L62 4L70 16M42 70L48 76L60 64"/>', 'đọc wéi: LÀM, trở thành, như 选他为班长. Đọc wèi thì là vì, cho. Hán Việt là “vi”.', 'said wéi: to serve AS, as in 选他为班长. Said wèi it means for.'),
+  // Stage 103, A letter addressed to you (HSK 4).
+  最终: W('<path d="M14 70H64M50 56L66 70L50 84M76 18V84M76 20L92 28L76 38"/>', '最 nhất + 终 hết: CUỐI CÙNG.', '最 most + 终 end: FINALLY.'),
+  永远: W('<path d="M30 50C30 34 46 34 50 50C54 66 70 66 70 50C70 34 54 34 50 50C46 66 30 66 30 50Z"/>', '永 lâu dài + 远 xa: MÃI MÃI.', '永 lasting + 远 far: FOREVER.'),
+  本来: W('<path d="M50 10V90M20 38H80M50 38L22 78M50 38L78 78M34 72H66"/>', '本 gốc rễ + 来: VỐN DĨ, lúc đầu.', '本 root + 来: ORIGINALLY, at first.'),
+  成为: W('<path d="M20 74C20 40 40 20 56 40M56 40L44 40M56 40L56 28M64 60A18 18 0 1 0 65 60"/>', '成 nên + 为 làm: TRỞ THÀNH.', '成 to complete + 为 to be: to BECOME.'),
+  从此: W('<path d="M22 20V82M22 50H78M62 34L80 50L62 66"/>', '从 từ + 此 đây: TỪ ĐÓ về sau.', '从 from + 此 this: FROM THEN ON.'),
+  从来: W('<path d="M14 50H86M26 38L14 50L26 62M46 22V78M66 34V66"/>', '从 từ + 来 đến nay: XƯA NAY.', '从 from + 来 up to now: EVER, ALL ALONG.'),
+  答应: W('<path d="M16 24H70V60H40L24 76V60H16ZM58 70L68 82L90 56"/>', '答 đáp + 应 ứng: NHẬN LỜI, hứa.', '答 to answer + 应 to respond: to AGREE, to promise.'),
+  今后: W('<path d="M20 56H80M64 40L82 56L64 72M30 20V44M30 20L48 30"/>', '今 nay + 后 sau: TỪ NAY về sau.', '今 now + 后 after: FROM NOW ON.'),
+  顺利: W('<path d="M10 64C30 44 50 84 70 64C78 56 84 56 90 60M28 30L44 44L74 16"/>', '顺 xuôi + 利 lợi: SUÔN SẺ.', '顺 with the flow + 利 gain: SMOOTHLY.'),
+  随便: W('<path d="M20 70C24 30 52 82 56 46C60 16 82 30 84 54M70 46L84 56L94 40"/>', '随 theo + 便 tiện: TÙY Ý.', '随 to follow + 便 handy: AS ONE PLEASES.'),
+  一切: W('<path d="M50 10A40 40 0 1 0 51 10M26 50H74"/>', '一 một + 切: hết thảy, MỌI THỨ.', '一 one + 切: the whole lot, EVERYTHING.'),
+  真正: W('<path d="M20 18H80M50 18V82M50 46H78M30 46V82M14 82H86"/>', '真 thật + 正 đúng: THẬT SỰ.', '真 true + 正 upright: REAL, TRULY.'),
+  之: W('<path d="M50 14V26M22 36H70L26 74C48 68 62 86 88 80"/>', '之: chữ nối trang trọng, như 的: CỦA.', '之: a formal link like 的: OF.'),
+  值得: W('<path d="M20 26H54V80H20ZM28 26V16H46M62 52L72 66L92 34"/>', '值 giá trị + 得 được: ĐÁNG.', '值 value + 得 to get: WORTH IT.'),
+  重视: W('<path d="M10 50C26 28 74 28 90 50C74 72 26 72 10 50ZM50 40A10 10 0 1 0 51 40M50 8V22M32 14L38 26M68 14L62 26"/>', '重 nặng + 视 nhìn: COI TRỌNG.', '重 heavy + 视 to look: to VALUE.'),
+  总结: W('<path d="M20 20H58M20 36H58M20 52H58M70 16C86 16 86 66 70 66M20 80H80M50 68V80"/>', '总 gộp + 结 thắt lại: TỔNG KẾT.', '总 all together + 结 to tie up: to SUM UP.'),
+  作为: W('<path d="M32 20A10 10 0 1 0 33 20M14 80C14 54 50 54 50 80M62 30H90V62H62ZM70 40H82M70 52H82"/>', '作 làm + 为 là: VỚI TƯ CÁCH là.', '作 to act + 为 to be: AS, in the role of.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -2240,7 +2258,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 99: 尤 of 优, 夬 of 缺, 寺 of 特, 工 of 式, the inside of 原, 肖 of 稍, 攵 of 微, 子 of 仔, 头 of 实 */ 式: [1, 2, 3], 原: [2, 3, 4, 5, 6, 7, 8, 9], 稍: [5, 6, 7, 8, 9, 10, 11], 微: [9, 10, 11, 12], 仔: [2, 3, 4],
   /* Stage 100: 立 of 位, 旨 of 指, 车 of 连, 京 of 惊, 儿 of 竟, 井 of 进, 甬 of 通 */ 位: [2, 3, 4, 5, 6], 指: [3, 4, 5, 6, 7, 8], 连: [0, 1, 2, 3], 惊: [3, 4, 5, 6, 7, 8, 9, 10], 竟: [9, 10], 进: [0, 1, 2, 3],
   /* Stage 101: 大 of 因, 匕 of 此, 夕 and 寸 of 将, 吏 of 使, 丩 of 叫, 有 of 随, 攵 of 改 */ 因: [2, 3, 4], 此: [4, 5], 将: [3, 4, 5, 6, 7, 8], 叫: [3, 4], 随: [2, 3, 4, 5, 6, 7],
-  /* Stage 102: 生 of 星, 井 of 进, 日 of 暂, 米 and the corner of 继, 田 of 留, 市 of 闹, 欠 of 次 */ 星: [4, 5, 6, 7, 8], 暂: [8, 9, 10, 11], 继: [3, 4, 5, 6, 7, 8, 9], 闹: [3, 4, 5, 6, 7], };
+  /* Stage 102: 生 of 星, 井 of 进, 日 of 暂, 米 and the corner of 继, 田 of 留, 市 of 闹, 欠 of 次 */ 星: [4, 5, 6, 7, 8], 暂: [8, 9, 10, 11], 继: [3, 4, 5, 6, 7, 8, 9], 闹: [3, 4, 5, 6, 7],
+ };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');
