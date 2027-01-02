@@ -2080,6 +2080,27 @@ export const PICTURES: Record<string, Picture> = {
   出差: W('<path d="M20 36H80V84H20ZM38 36V22H62V36M20 58H80M88 14L96 22L88 30M72 22H96"/>', '出 ra ngoài + 差 việc được sai: ĐI CÔNG TÁC.', '出 go out + 差 errand: a BUSINESS TRIP.'),
   专门: W('<path d="M50 8A42 42 0 1 0 51 8M50 26A24 24 0 1 0 51 26M50 44A6 6 0 1 0 51 44"/>', '专 một việc + 门 cửa: RIÊNG cho việc ấy.', '专 one thing + 门 door: ON PURPOSE.'),
   顺便: W('<path d="M10 74H90M76 62L90 74L76 86M34 74V48M22 24H46V48H22ZM22 24L34 36L46 24"/>', '顺 xuôi theo + 便 tiện: TIỆN THỂ.', '顺 along + 便 handy: IN PASSING.'),
+  // Stage 100, A hundred voices (HSK 4).
+  各位: W('<path d="M50 14A12 12 0 1 0 51 14M26 52Q28 34 50 34Q72 34 74 52M16 60A9 9 0 1 0 17 60M84 60A9 9 0 1 0 85 60M50 62A9 9 0 1 0 51 62M4 92Q6 80 16 80Q26 80 28 92M38 94Q40 82 50 82Q60 82 62 94M72 92Q74 80 84 80Q94 80 96 92"/>', '各 mỗi + 位 vị: CÁC VỊ, THƯA MỌI NGƯỜI.', '各 each + 位 a guest: EVERYONE, ladies and gentlemen.'),
+  表示: W('<path d="M30 92V56M30 56L18 36M30 56V28M30 56L42 34M52 12H92V48H72L60 60V48H52ZM62 26H82M62 36H76"/>', '表 bên ngoài + 示 cho thấy: BÀY TỎ.', '表 the outside + 示 to show: to EXPRESS.'),
+  指: W('<path d="M8 44H60A8 8 0 0 1 60 58H44M44 58A6 6 0 0 1 40 70H34A6 6 0 0 1 32 82H8M78 50H94M76 34L88 24M76 66L88 76"/>', '扌 tay + 旨 ý: ngón tay, CHỈ vào.', '扌 a hand + 旨 a purpose: a finger, to POINT.'),
+  指出: W('<path d="M56 10H92V90H56ZM64 26H84M64 70H84M62 46A12 8 0 1 0 86 46A12 8 0 1 0 62 46M6 60H36L48 50M6 74H30"/>', '指 chỉ + 出 ra: CHỈ RA.', '指 to point + 出 out: to POINT OUT.'),
+  并且: W('<path d="M8 30H40V62H8ZM60 30H92V62H60ZM40 46H60M50 36V56M8 82H92"/>', '并 cùng + 且 lại còn: HƠN NỮA.', '并 together + 且 moreover: AND ALSO.'),
+  并: W('<path d="M34 12L40 26M66 12L60 26M16 34H84M8 58H92M36 34V92M64 34V92"/>', 'hai người đứng cạnh nhau: VÀ. Trước 不: HOÀN TOÀN không.', 'two side by side: AND. Before 不: NOT AT ALL.'),
+  而: W('<path d="M10 14H90M50 14L44 34M18 34H82V88M18 34V88M40 34V80M60 34V80"/>', 'xưa vẽ chòm râu; nay nối hai từ: MÀ, VÀ.', 'once a beard; now it ties two words: AND, YET.'),
+  连: W('<path d="M8 50A16 12 0 1 0 40 50A16 12 0 1 0 8 50M34 50A16 12 0 1 0 66 50A16 12 0 1 0 34 50M60 50A16 12 0 1 0 92 50A16 12 0 1 0 60 50"/>', '车 xe + 辶 đi: nối liền. 连 … 都: ĐẾN … CŨNG.', '车 a cart + 辶 to go: to link. 连 … 都: EVEN.'),
+  甚至: W('<path d="M8 88H26V70H44V52H62V34H80V12M70 22L80 12L90 22"/>', '甚 rất + 至 tới tận: THẬM CHÍ.', '甚 very + 至 to reach: EVEN, so much so.'),
+  尤其: W('<path d="M14 88V66M32 88V60M50 88V34M68 88V62M86 88V68M50 8L54 18H64L56 24L59 34L50 28L41 34L44 24L36 18H46Z"/>', '尤 nổi bật + 其 trong số đó: ĐẶC BIỆT LÀ.', '尤 to stand out + 其 of those: ESPECIALLY.'),
+  更加: W('<path d="M10 88V62H30V88M40 88V42H60V88M70 88V20H90V88M14 40V24M6 32H22"/>', '更 hơn + 加 thêm: CÀNG THÊM.', '更 more + 加 to add: EVEN MORE.'),
+  十分: W('<path d="M50 10A40 40 0 1 0 51 10M34 34V66M24 50H44M56 50A10 16 0 1 0 76 50A10 16 0 1 0 56 50"/>', 'mười phần đủ mười: VÔ CÙNG.', 'ten parts out of ten: VERY.'),
+  大大: W('<path d="M8 88L34 60L50 70L88 18M66 18H88V40M10 30H34M22 18V30L10 50M22 30L34 50"/>', '大 to + 大 to: RẤT NHIỀU.', '大 big + 大 big: GREATLY.'),
+  于是: W('<path d="M10 30A12 12 0 1 0 34 30A12 12 0 1 0 10 30M40 30H60V70H82M72 58L84 70L72 82"/>', '于 tại + 是 điều này: THẾ LÀ.', '于 at + 是 this: SO, and then.'),
+  多么: W('<path d="M50 12L60 38H88L66 54L74 82L50 64L26 82L34 54L12 38H40ZM92 60V80M92 88V92"/>', '多 nhiều + 么: BIẾT BAO!', '多 much + 么: HOW …!'),
+  吃惊: W('<path d="M50 10A40 40 0 1 0 51 10M34 34A5 5 0 1 0 35 34M66 34A5 5 0 1 0 67 34M42 66A8 12 0 1 0 58 66A8 12 0 1 0 42 66"/>', '吃 ăn, chịu + 惊 giật mình: NGẠC NHIÊN.', '吃 to take in + 惊 a fright: SURPRISED.'),
+  竟然: W('<path d="M14 46H86V90H14ZM50 46V90M14 46L30 26M86 46L70 26M50 8V28M50 34V38"/>', '竟 rốt cuộc + 然 như thế: KHÔNG NGỜ.', '竟 in the end + 然 so: UNEXPECTEDLY.'),
+  进行: W('<path d="M8 50H56M44 36L58 50L44 64M66 20V80M80 20V80M94 20V80"/>', '进 tiến + 行 đi: TIẾN HÀNH.', '进 forward + 行 to go: to CARRY OUT.'),
+  通过: W('<path d="M20 92V34Q50 -8 80 34V92M6 62H66M54 50L68 62L54 74"/>', '通 thông suốt + 过 qua: THÔNG QUA, VƯỢT QUA.', '通 open + 过 past: to PASS.'),
+  '为:hsk4_0767': W('<path d="M50 22A13 13 0 1 0 51 22M24 84Q26 54 50 54Q74 54 76 84ZM30 16L38 4L50 12L62 4L70 16M42 70L48 76L60 64"/>', 'đọc wéi: LÀM, trở thành, như 选他为班长. Đọc wèi thì là vì, cho. Hán Việt là “vi”.', 'said wéi: to serve AS, as in 选他为班长. Said wèi it means for.'),
 };
 
 /** The strokes that carry the meaning, in characters too long to write whole from memory. */
@@ -2174,7 +2195,8 @@ export const PARTS: Record<string, number[]> = {
   /* Stage 96: 包 of 抱, 力 of 动, 又 of 受, the right side of 福, the two hands of 弃, the heart of 慕, 本 of 笨, 昔 of 惜 */ 抱: [3, 4, 5, 6, 7], 动: [4, 5], 受: [6, 7], 福: [4, 5, 6, 7, 8, 9, 10, 11, 12], 弃: [4, 5, 6], 慕: [10, 11, 12, 13], 笨: [6, 7, 8, 9, 10], 惜: [3, 4, 5, 6, 7, 8, 9, 10],
   /* Stage 97: 甬 of 通, 午 of 许, 白 of 怕, 官 of 管, 可 of 何, 子 of 好, 寸 of 过, 去 of 却, 口 of 否, 兑 of 说 */ 通: [0, 1, 2, 3, 4, 5, 6], 何: [2, 3, 4, 5, 6], 好: [3, 4, 5], 过: [0, 1, 2], 却: [0, 1, 2, 3, 4], 否: [4, 5, 6],
   /* Stage 98: 页 of 项 and 顺, 建 of 键, 生 of 性, 攵 of 效, 羊 of 详 */ 项: [3, 4, 5, 6, 7, 8], 键: [5, 6, 7, 8, 9, 10, 11, 12], 详: [2, 3, 4, 5, 6, 7],
-  /* Stage 99: 尤 of 优, 夬 of 缺, 寺 of 特, 工 of 式, the inside of 原, 肖 of 稍, 攵 of 微, 子 of 仔, 头 of 实 */ 式: [1, 2, 3], 原: [2, 3, 4, 5, 6, 7, 8, 9], 稍: [5, 6, 7, 8, 9, 10, 11], 微: [9, 10, 11, 12], 仔: [2, 3, 4], };
+  /* Stage 99: 尤 of 优, 夬 of 缺, 寺 of 特, 工 of 式, the inside of 原, 肖 of 稍, 攵 of 微, 子 of 仔, 头 of 实 */ 式: [1, 2, 3], 原: [2, 3, 4, 5, 6, 7, 8, 9], 稍: [5, 6, 7, 8, 9, 10, 11], 微: [9, 10, 11, 12], 仔: [2, 3, 4],
+  /* Stage 100: 立 of 位, 旨 of 指, 车 of 连, 京 of 惊, 儿 of 竟, 井 of 进, 甬 of 通 */ 位: [2, 3, 4, 5, 6], 指: [3, 4, 5, 6, 7, 8], 连: [0, 1, 2, 3], 惊: [3, 4, 5, 6, 7, 8, 9, 10], 竟: [9, 10], 进: [0, 1, 2, 3], };
 
 /** A meaning without the remarks in brackets, for cards that are full. */
 const few = (s: string): string => s.replace(/\s*\([^)]*\)/g, '');

@@ -652,7 +652,7 @@ const THREE: Record<string, Step> = {
     ],
   }))),
   rv_s99c_end: scenery('portrait', -.05)({
-    who: 'wukong', read: true, apart: true, watch: () => ROOM, card: () => wonCard(RACE_C, g),
+    who: 'wukong', read: true, apart: true, next: 'rv_s100a_intro', watch: () => ROOM, card: () => wonCard(RACE_C, g),
     buttons: () => [{ text: V('Chơi lại chặng này', 'Play this stage again'), key: 'N', press: () => to('rv_s99a_intro') }],
     enter: () => { show('wwreports', -2.9, -3.2, .95); day(-1, -2.6, { r: .2, mood: 'cheer' }); rui(1, -2.6, { r: -.1, mood: 'cheer' }); night(3, -2.6, { r: -.3, mood: 'cheer' }); place(4.9, 1.4); tomorrow(...RACE_C); sfx.win(); later(.6, () => speak(lineOf('rv_s99_report'))); },
     say: V('两个办法都要带去开会: cả hai cùng đi họp làng. Chơi lại, hay nghỉ?', '两个办法都要带去开会: both go to the meeting. Play again, or rest?'),

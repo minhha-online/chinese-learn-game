@@ -275,4 +275,8 @@ describe('words that could both be true', () => {
     for (const [a, b] of [['各', '各个'], ['食品', '食物'], ['缺', '缺少'], ['食堂', '餐厅'], ['适应', '习惯']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
     for (const [a, b] of [['适合', '适应'], ['各地', '各种'], ['社会', '民族'], ['提供', '缺'], ['食堂', '食物'], ['起到', '有着']]) expect(holds(a, b), a + b).toBe(false);
   });
+  it('know the words of the meeting (Stage 100)', () => {
+    for (const [a, b] of [['并且', '并'], ['并且', '而且'], ['连', '甚至'], ['尤其', '特别'], ['十分', '非常'], ['于是', '所以'], ['为:hsk4_0767', '是'], ['各位', '大家'], ['大家', '他们']]) expect(holds(a, b) && holds(b, a), a + b).toBe(true);
+    for (const [a, b] of [['为:hsk4_0767', '为:hsk3_0373'], ['并且', '而'], ['多么', '竟然'], ['连', '尤其']]) expect(holds(a, b), a + b).toBe(false);
+  });
 });
