@@ -1,8 +1,9 @@
-// P10.2 and P10.3 (docs/word-review-plan.md): the village stove and the garden plot, switched off until asked for
-// (?cook=on, ?farm=on).
+// P10.2 and P10.3 (docs/word-review-plan.md): the village stove and the garden plot, on for everyone
+// (?cook=off and ?farm=off hide them).
 import { expect, test, type Page } from '@playwright/test';
 import { KEY, Player } from './player';
 import { putSave, record } from './saves';
+import { alone } from './walks';
 
 const DAY = 99999;
 const village = (lang = 'vi'): object => ({ v: 1, lang, day: DAY, at: { square: 'free', here: 'square' }, gates: [], skills: { listen: '', read: '', write: '' }, words: { hsk1_0017: record({ due: DAY }) } });
@@ -12,7 +13,7 @@ const SIZES = [['a computer', { width: 1280, height: 720 }], ['a phone', PHONE]]
 async function setUp(page: Page, query = '&cook=on&farm=on', save: object = village()): Promise<Player> {
   await putSave(page, save);
   const p = new Player(page);
-  await p.open(`scene=play&render=cheap${query}`);
+  await p.open(alone(`scene=play&render=cheap${query}`));
   await p.wait(40);
   return p;
 }

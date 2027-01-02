@@ -1,4 +1,4 @@
-// P5.2 (docs/word-review-plan.md): a tea shop in the village house beside the tea stall, switched off until asked for (?shop=on). At village rest
+// P5.2 (docs/word-review-plan.md): a tea shop in the village house beside the tea stall, on for everyone since 2027-01-02 (?shop=off hides it). At village rest
 // the player goes in, looks at things, takes a cup of 茶 or 水 and carries it out to the table. Nothing is graded and nothing
 // is written to the save: what is carried or done is gone when the page is closed.
 import * as THREE from 'three';
@@ -167,7 +167,7 @@ if (switchedOn('shop')) {
     looks: () => atRest() ? [{ ...DOOR, id: 'shop-door', plain: true, quiet: true, button: V('Vào quán trà', 'Go into the tea shop'), act: enter }] : [],
     line: () => V('Quán trà bên bàn trà đã mở cửa: vào xem nếu bạn muốn.', 'The tea shop by the tea table is open: go in if you like.'),
   });
-  addButtons(() => q.id === 'free' && atRest() && Math.hypot(me.x - DOOR.x, me.z - DOOR.z) > DOOR.reach + .5 ? [{ text: V('Vào quán trà', 'Tea shop'), press: enter }] : []);
+  addButtons(() => q.id === 'free' && atRest() && Math.hypot(me.x - DOOR.x, me.z - DOOR.z) > DOOR.reach + .5 ? [{ text: V('Vào quán trà', 'Tea shop'), press: enter, walk: true }] : []);
   onLook(() => {
     carried.visible = g.scene === 'play' && !!now.cup && (q.id === 'walk_shop' || q.id === 'walk_shop_out');
     if (carried.visible) { carried.position.set(me.x, 2.3, me.z); drink.material = mat(now.cup === '水' ? 0x46b5e8 : 0xc9862a, { glow: .35 }); }

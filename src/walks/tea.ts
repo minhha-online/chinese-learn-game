@@ -144,7 +144,7 @@ if (switchedOn('tea')) {
     places: () => offered() ? [{ id: 'teacups', x: PLACES.tea.x, z: PLACES.tea.z, reach: PLACES.tea.reach, y: PLACES.tea.y, button: V('Giúp pha trà', 'Help with tea'), act: begin }] : [],
     line: () => offered() ? V('Quán trà có hai chén còn trống: ghé giúp một tay nếu bạn muốn.', 'Two cups stand empty at the tea stall: lend a hand if you like.') : null,
   });
-  addButtons(() => q.id === 'free' && offered() ? [{ text: V('Giúp pha trà', 'Help with tea'), press: begin }] : []);
+  addButtons(() => q.id === 'free' && offered() ? [{ text: V('Giúp pha trà', 'Help with tea'), press: begin, walk: true }] : []);
   onLook(() => {
     if (g.scene !== 'play') return;
     if (q.id === 'walk_tea1' || q.id === 'walk_tea2') showCups(held(), me);

@@ -1,7 +1,8 @@
-// P5.1 (docs/word-review-plan.md): looking at a thing in the village shows its word; switched off until asked for (?look=on).
+// P5.1 (docs/word-review-plan.md): looking at a thing in the village shows its word; on for everyone (?look=off hides it).
 import { expect, test, type Page } from '@playwright/test';
 import { KEY, Player } from './player';
 import { putSave, record } from './saves';
+import { alone } from './walks';
 
 const WATER = 'hsk1_0193', TEA = 'hsk1_0017', TREE = 'hsk3_0339', DAY = 99999;
 /** At rest in the village after the well story: 水 and 茶 are met, 树 and 门 are not. */
@@ -11,7 +12,7 @@ const PHONE = { width: 360, height: 640 };
 async function setUp(page: Page, query = '&look=on', save: object = village()): Promise<Player> {
   await putSave(page, save);
   const p = new Player(page);
-  await p.open(`scene=play&render=cheap${query}`);
+  await p.open(alone(`scene=play&render=cheap${query}`));
   await p.wait(40);
   return p;
 }

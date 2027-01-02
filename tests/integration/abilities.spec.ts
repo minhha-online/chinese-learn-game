@@ -1,7 +1,8 @@
-// P8.2 (docs/word-review-plan.md): a garden gate, a bridge stone and a lantern stand, switched off until asked for (?abilities=on).
+// P8.2 (docs/word-review-plan.md): a garden gate, a bridge stone and a lantern stand, on for everyone (?abilities=off hides it).
 import { expect, test, type Page } from '@playwright/test';
 import { KEY, Player } from './player';
 import { putSave, record } from './saves';
+import { alone } from './walks';
 
 const DAY = 99999, OPEN = 'hsk1_0097', SHUT = 'hsk3_0151', BIG = 'hsk1_0024', SMALL = 'hsk1_0232', UP = 'hsk1_0174', DOWN = 'hsk1_0225';
 const village = (words: string[], lang = 'vi'): object => ({ v: 1, lang, day: DAY, at: { square: 'free', here: 'square' }, gates: [], skills: { listen: '', read: '', write: '' }, words: Object.fromEntries(words.map(w => [w, record({ due: DAY })])) });
@@ -12,7 +13,7 @@ const PUZZLES = [['gate', 'Cổng vườn', '开', '关', 'mở ra'], ['bridge',
 async function setUp(page: Page, query = '&abilities=on', save: object = village(ALL)): Promise<Player> {
   await putSave(page, save);
   const p = new Player(page);
-  await p.open(`scene=play&render=cheap${query}`);
+  await p.open(alone(`scene=play&render=cheap${query}`));
   await p.wait(40);
   return p;
 }
