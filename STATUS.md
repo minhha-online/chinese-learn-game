@@ -9,7 +9,6 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 | Work | Status | Who, since | What is left |
 |---|---|---|---|
-| Mobile journal and Hanzi study plan (docs only) | doing | Codex, 2027-01-02 | Publish the design, mockups and implementation steps. No game code or data. |
 | Stage 104, A boat in a boot | doing | Claude, 2026-12-31 | Waiting its turn: connects after Stage 103. Built and tested on branch `claude/project-thread-l27gaz` ([plan](design/stage-104-plan.md)), which starts from the Stage 103 branch: three chapters, 20 new HSK 5 words, voices. The build, the 201 unit tests and its 175 browser tests pass there (after fixes, only the tests they concern were run again). The story test and the full **Test game** were not run, and nobody has played it by hand or listened to the voices. To connect: lead Stage 103's `rv_s103c_end` on to `l5s104a_intro`, and run `npm run index:stages`. It makes the game load Land 5 (`data/stages/stages.json`, `src/content/land1.ts`), and its shared changes are in `src/play/cards.ts`, `src/game/holds.ts`, `tools/voice/make_voice.py` and three test files |
 
 ## Stages
@@ -320,6 +319,7 @@ What is done, what is going on and what is left. Every AI reads this page first 
 
 Newest first, at most 10 lines: date, who, what changed.
 
+- 2027-01-02, Codex: [Mobile journal and Hanzi study plan](docs/hanzi-journal/README.md) with two mockups. Design only. Implementation and learner checks remain.
 - 2027-01-02, Claude (exploration thread): all the village extras (P3.2 to P11.2) are **switched on for everyone** (the person asked); their buttons fold into one **Dạo làng** button. Waiting for **Test game**.
 - 2027-01-02, Claude (mobile thread): sound and held keys now stop when the game is left for another app (M07, [notes](docs/mobile/resume.md)). Waiting for **Test game**.
 - 2027-01-02, Claude (mobile thread): a signed-in player whose account fails to load is now asked to try again, not shown a guest game (M02). The offline download page shows sizes, updates and repairs files (M05). Waiting for **Test game**.
@@ -329,4 +329,3 @@ Newest first, at most 10 lines: date, who, what changed.
 - 2027-01-02, Claude (writing practice thread): “Write from memory” in the book lets the player write all words, the ones not known yet, or words picked by hand, then only the wrong ones again; **Test game** passed (`d7f43e83`). Not checked on a real phone.
 - 2027-01-02, Claude (mobile thread): writing works on a small phone held sideways (M08, [layout](docs/mobile/layout.md)); waiting for **Test game**.
 - 2027-01-02, Claude (mobile thread): [offline packs](docs/mobile/packs.md) are made from the build, and the sign-in build now starts offline in the demonstration (M04, land packs not yet played offline).
-- 2027-01-02, Claude (exploration thread): exploration P6, P8, P9, P10.1 and P11.1 are on `main`, all **switched off**; **Test game** passed (`7ee818e9`).
