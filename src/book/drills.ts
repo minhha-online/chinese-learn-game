@@ -19,7 +19,7 @@ export const DRILLS = [
   ['sentence', V('Điền vào câu', 'Finish the sentence')], ['write', V('Viết từ trí nhớ', 'Write from memory')],
 ] as const;
 export type Exercise = typeof DRILLS[number][0];
-/** The most words one go at an exercise asks. */
+/** The most words one go at an exercise asks; writing has no such limit. */
 export const ROUND = 10;
 
 const poolOf = (): Pool => {
@@ -39,8 +39,8 @@ export function eligible(drill: Exercise, ids: readonly string[]): string[] {
 
 export interface Ways {
   head: (title: string) => HTMLElement;
-  /** Shows the end of a round; retry starts again with the words missed. */
-  end: (round: Round, retry: (ids: readonly string[]) => void) => void;
+  /** Shows the end of a round; retry starts again with the words missed, goOn takes up a writing round that was stopped. */
+  end: (round: Round, retry: (ids: readonly string[]) => void, goOn?: () => void) => void;
 }
 
 /** Every exercise this word can have. */
@@ -52,13 +52,14 @@ export const fitting = (ids: readonly string[]): string[] => ids.filter(id => {
   return waysFor(id).some(kind => kind !== 'tone' || canHear(book.key(w)));
 });
 
-/** Runs an exercise over the least known of these words. fit: each word gets the exercise that suits it (I01). */
+/** Runs an exercise over the least known of these words. Writing takes them all, each once, as the player chose them. fit: each word gets the exercise that suits it (I01). */
 export function drill(way: Exercise | 'fit', ids: readonly string[], ways: Ways): void {
-  const round = newRound(deal(way === 'fit' ? fitting(ids) : eligible(way, ids), save, ROUND));
+  const writes = way === 'write';
+  const round = newRound(deal(way === 'fit' ? fitting(ids) : eligible(way, ids), save, writes ? Infinity : ROUND), writes);
   const title = T(way === 'fit' ? FIT_NAME : DRILLS.find(d => d[0] === way)![1]);
   const suit = way === 'fit' ? fitRound(waysFor) : null;
-  const finish = (): void => ways.end(round, missed => drill(way, missed, ways));
-  const settle = (rating: 0 | 1 | 2): void => { rate(round, save, rating, today(), RULES.reviewDays); practised(save, today()); store(); };
+  const finish = (): void => ways.end(round, missed => drill(way, missed, ways), writes && round.queue.length ? next : undefined);
+  const settle = (rating: 0 | 1 | 2, helped = false): void => { rate(round, save, rating, today(), RULES.reviewDays, writes && helped); practised(save, today()); store(); };
   const next = (): void => {
     const id = round.queue[0];
     if (id === undefined) return finish();
@@ -67,7 +68,7 @@ export function drill(way: Exercise | 'fit', ids: readonly string[], ways: Ways)
     body.dataset.asks = kind;
     body.append(el('p', `${done(round) + 1}/${round.total}`, { className: 'count' }));
     // What the exercise asked, for the record of learning: a tone picked with no sound is read, not heard.
-    if (kind === 'write') writing(w, body, r => { recorder.exercised(id, 'T13', r === 2, r === 1); settle(r); next(); });
+    if (kind === 'write') writing(w, body, (r, helped) => { recorder.exercised(id, 'T13', r === 2, r === 1); settle(r, helped); next(); });
     // E05 (I01): a word of the gap sentence may be met somewhere new; with none that fits, its own example is asked.
     else {
       const other = kind === 'sentence' ? freshFor(w) : null;

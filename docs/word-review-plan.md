@@ -1,8 +1,10 @@
 # My Words, flashcards and the journey
 
+[Beginner exploration (P3)](#p3-beginner-exploration-and-larger-maps) · [Exploration roadmap (P4–P12)](#exploration-roadmap) · [Future session instructions](#assignment-for-a-future-session)
+
 A player who forgot 水 should be able to find it, hear it, try recalling it and return to the same scene. This should work on the day they first see it, after skipping the Morning Gate and when nothing is due.
 
-Track ownership and status in [STATUS.md](../STATUS.md#data-and-other-work). The checklists below describe proposed work. Start with P0. Keep the adventure playable throughout.
+Track ownership and status in [STATUS.md](../STATUS.md#data-and-other-work). P0 through P2 have shipped. Start the [P3 exploration follow-up](#p3-beginner-exploration-and-larger-maps) with the existing walk to the old tree.
 
 ## P0.1 My Words
 
@@ -45,7 +47,8 @@ Older saves lack a first-stage field. Keep every known word accessible, even if 
 ## P2 Further practice and exploration
 
 - [x] Add tone contrasts, character confusion pairs, sentence completion and writing from memory with optional stroke-order help. Reuse words in later dialogue and puzzles.
-- [x] Prototype a larger route in one existing location. Give it a recognizable landmark, an optional encounter using earlier vocabulary, a shortcut back and a clear reason to reach the next stage. Playtest navigation and travel time before expanding other maps.
+- [x] Prototype a larger route in one existing location. Give it a recognizable landmark, an optional encounter using earlier vocabulary, a shortcut back and a clear reason to reach the next stage.
+- [ ] Playtest navigation and travel time before expanding other maps. Record the result once in [P3.1](#p31).
 - [x] Consider cosmetic rewards for returning to practice after the review flow works well. *(Anh Minh left the choice to Claude on 2026-12-31: one ribbon on the old tree for each day of practice, up to 24 shown. Nothing is lost by staying away.)*
 
 ## Verification for game changes
@@ -57,3 +60,203 @@ Design references include [Pleco’s chapter categories](https://android.pleco.c
 ## The route prototype (P2)
 
 A north road now runs from the fork behind the well to an old tree hung with red ribbons. Near it the player can answer one question a day about an earlier word, hear where the story goes next, or take a short way back to the well. At `walk_speed` 6.2 the walk is about 4 seconds from the well and 6 from where a visit starts. Not playtested by a person: do that before any other map grows.
+
+## P3 Beginner exploration and larger maps
+
+**First decision.** Can someone who knows no Chinese find a place, use a familiar word there and return to the story without another person guiding them? Test that in the village. Expand toward the river only when the walk is useful and easy to leave.
+
+This is a proposal. P3 adds optional walks to the same story and save. Before claiming a step, check [current work](../STATUS.md#data-and-other-work), its tests and the normal game on latest main. If it already works, link the evidence here and skip the build. For partial work, reproduce the gap, extend the existing test and change only the affected behavior.
+
+### Reuse what players already have
+
+| Already available | What remains |
+|---|---|
+| [Opening and free play](../src/stages/square.ts) teach 水, 茶 and 包子. Players can carry 水, fill the well by writing, hear names at stalls and catch escaped words. | Observe the transition from guided play to choosing a destination. Keep the next story door visible. |
+| [P2 tree walk and ribbons](../tests/integration/book.spec.ts) include a shortcut and one daily question. | Verify discoverability on a phone. The physical tree is separate from the later lantern secret. |
+| [E07 clues](../tools/efficiency/e07b/quests.json) run in the [I03 lantern](efficiency/i03/handoff.md) with a hint, a non-walking action and an exit. | Let players walk to real landmarks using the same rules. Keep the button version accessible. |
+| [Word progress](../src/game/progress.ts), [help](../src/play/play.ts), [practice](../src/missions/panel.ts) and [quick travel](efficiency/i04/handoff.md) already exist. | Reuse word IDs, help and scheduling. Keep navigation assistance separate from answer reveals. |
+| [Village changes, greetings and ink companion](upgrades/work/x03/README.md) reflect progress. | Let the companion point out an errand. A villager can do this when the companion is hidden. |
+
+### P3.1
+
+**Find the first obstacle.** Start with the [opening test](../tests/integration/square.spec.ts) and the old tree test in `book.spec.ts`. Reproduce both on a fresh guest save and repeat from a returning save. Record the commit, input method, language, viewport, elapsed time, wrong turns and whether the next story step remains clear.
+
+1. Watch a beginner start the well story. Note the first successful action, the first blank 水 after tracing, the second request to write from memory and entry into free play. Record exits before free play separately.
+2. At rest, ask them to find the ribbon tree, look around, return to the well and continue. Let them choose whether to answer the daily question. Time finding the path separately from walking it. Check whether the shortcut is noticed.
+3. Separate language, handwriting and wayfinding problems. If learners stall on the blank pad, try making the [existing stroke demonstration](../src/play/pad.ts) easier to request. If they miss the fork, test a visible ribbon there before adding a map. Change one thing at a time.
+
+**Deliverable.** Append anonymous results and the smallest supported fix to this section. Keep scripted results separate from observations of consenting beginners on a real phone. Without testers, complete the scripted checks and prototype within the village. Leave the human check open.
+
+### P3.2
+
+**Tea for Two, a 60–90 second introduction.** Use the same well and tea stall as the later secret. Introduce the actions with familiar words only. Reserve the original sentences, ending and stage requirements for the lantern.
+
+| Moment | What the player sees and does | Recovery |
+|---|---|---|
+| Invitation | At village rest after the well story, show two empty cups when both 水 and 茶 have been encountered and the later well secret is still locked. Offer “Help with tea” alongside the normal story route. | Decline freely. Keep the invitation at the stall for this visit. Give an escaped word and the main objective priority over markers. |
+| Fetch | Hear 水. Choose where to fill the cup by walking, tapping or using a place button. At the well, water splashes into the cup. | At the bun stall, Pigsy takes a bite and asks for a drink. Replay the word or request a direction. A wrong turn leaves progress intact. |
+| Deliver | Hear 茶. At the tea stall steam rises, and two characters share the drink. Offer a return to the story or another look around. | Allow a non-walking action and cancel at each step. Show a readable equivalent when muted. Support Vietnamese and English. |
+| Later visit | If a word is due, offer a supported review with water and tea in a different order or context. | Let the normal review scheduler decide what is eligible. Leave the tree question available. |
+
+**Implementation.** Use one reversible switch for the new walk. Default it off during development. Share the location handling with P3.3. Use existing recordings where available and review any new wording. Keep the cup, invitation and route in memory. Seeing a label, following a hint or reaching a place earns no mastery, ribbon or graded attempt. Only the existing review flow can grade a later answer. Count prompted work as assisted.
+
+### P3.3
+
+**Connect the lantern to the village.** Share [E07 actions](../src/efficiency/e07a/quest.ts) and [eligibility](../src/efficiency/i03/data.ts) across the two controls. The lantern currently pauses movement. On “Walk there”, close it, clear held input and restore movement before showing a single clue. Reopen the place buttons at the same clue on request.
+
+- Match `well` and `tea-stall` to real village targets. Validate `bench` and `old-tree` separately. The [graph checker](../src/efficiency/e07b/check.ts) proves logical paths only. Test collision clearance and touch reachability from both directions. If a physical target is missing, retain the button path.
+- Keep Stage 1 on the approach paths. The well secret also requires Stage 4 and 水 / 茶. The tree secret also requires Stage 3 and 坐 / 树. Never fake a completed stage to offer the introduction. Keep the two authored chains and their checker intact.
+- On cancel, restore the original village position and objective. On reload, discard the temporary route and use the existing safe checkpoint. On account change, clear temporary state before loading the new player. Restore the camera, interaction targets and input on every exit. Visiting the tree for a clue must never set `tree_day`.
+
+### P3.4
+
+**Decide whether to expand.** For a first usability check, aim for ten consenting beginners. Alternate assignment between walking and place buttons for the same tea activity. Keep the words, hints, payoff and five-minute budget identical. Record non-starters, switches of control, hints, exits and how many voluntarily explore again.
+
+- Aim for at least four of five walkers complete the errand in 90 seconds without human directions. Record in-game hints separately. Report actual denominators.
+- Before practice the next day, use fresh prompts without help. Follow [I05](learning-efficiency.md#i05) for first unaided answers per minute, skipped items and missing follow-ups. Keep listening, reading and independent recall separate. Share the pilot notes with I05.
+- A small sample can expose confusion. Repeat with more learners before claiming a learning benefit. If recall or practice time suffers, shorten the walk and repeat. Keep expansion pending until the human tree check is complete, the story is safe and results support proceeding.
+
+### P3.5
+
+**Grow one connected area at a time.** Start with a path from the village to a riverside landing. Show the landmark from the entrance, give the player a choice at a fork and provide a shortcut back. Let 水 fill a vessel at the landing. After Night Market, reuse 包子 and 两 for an optional order. Keep story entrances and stage unlocks unchanged.
+
+The [village boundary](../src/world/scene.ts) has radius 30. The [pathfinder](../src/game/path.ts) searches a fixed grid spanning approximately −31 to +31 on each axis. Use linked areas with local coordinates and tested entry and return points. Test a blocked direct path so the route actually exercises obstacle avoidance. Load scenery on demand. Check repeated crossings for retained objects, duplicate listeners and misplaced companions.
+
+Use the [M06 phone budget](mobile-app-and-offline.md#m06), including a median walking frame of at most 33 ms in Lite on the named device. Measure startup, bytes and walking before and after. Share findings with the mobile work. If the river succeeds, connect the market, then consider a forest path. Defer housing, inventory, a global clock and a full spell system until a tested activity needs them.
+
+### Verification and rollback
+
+Extend the existing [village](../tests/integration/square.spec.ts), [lantern](../tests/integration/efficiency_i03.spec.ts), [help and travel](../tests/integration/efficiency_i04.spec.ts) and [combined phone](../tests/integration/efficiency_i05.spec.ts) checks. Follow [repository checks](../AGENTS.md) for code changes, including the build, unit tests, affected browser tests, [old saves](../tests/integration/old_saves.spec.ts) and [story transitions](../tests/integration/story.spec.ts).
+
+- Cover desktop keys, touch at 360 × 640, a real phone, both languages, muted sound, reduced motion and the hidden companion. Check every exit, missing targets and replay.
+- Compare the save before and after an ungraded walk. Check story position, word records, escaped words, daily question, ribbons and unlocked doors. A separate graded review may record exactly one result.
+- Disable the walk on any save, grading, accessibility, spoiler or story regression. Verify the original lantern, free play and Continue still work with the switch off. Log the commit, checks, observations and remaining gaps on the [work board](../STATUS.md#data-and-other-work).
+
+## Exploration roadmap
+
+**Goal.** Let beginners choose where to go and use the Chinese they know to find what they want. A five-minute visit should leave time to make a choice, see its effect and return to the story. A longer visit can cross several regions.
+
+[Start with P3](#p3-beginner-exploration-and-larger-maps) · [Work board](../STATUS.md#data-and-other-work) · [Mobile roadmap](mobile-app-and-offline.md) · [Checks for every phase](#checks-for-every-phase)
+
+P4–P12 are proposals for the existing game. P3 owns the opening, Tea for Two, physical lantern clues, the beginner pilot and the first riverside path. Finish the current P3 assignment in its own section. Keep the existing story, practice and exploration accessible on one save. P numbers identify roadmap phases. The [stage guide](stages.md) lists the numbered story stages.
+
+| Phase | First playable result | Depends on |
+|---|---|---|
+| [P4](#p4) | Walk from the well to the river and onward to the market, then find the way back | P3.4 evidence and the P3.5 path |
+| [P5](#p5) | Enter a tea shop and find the right object | P3.3 interactions, P4 for new regions |
+| [P6](#p6) | Find a familiar villager at two times of day | P5 locations and existing X03 memory |
+| [P7](#p7) | Choose a short errand using a word due for review | P3.3 and Today’s practice. P6 adds variety |
+| [P8](#p8) | Solve a second environmental puzzle with a familiar character | P5 interactions and existing stage effects |
+| [P9](#p9) | Follow a clue, recover a keepsake and find it in the journal | P7 clues and verified save handling |
+| [P10](#p10) | Complete a market order using a chosen everyday activity | P5 and P7. P9 only for persistent items |
+| [P11](#p11) | Decorate a room and revisit it with the ink companion | P5 interiors, P9 and X03 |
+| [P12](#p12) | Revisit a changed region and join a replayable festival | P4 and P7. Integrate later rewards only when available |
+
+### How to extend the plan
+
+1. Pull current main, read [AGENTS.md](../AGENTS.md) and check the live board. Search the [stage guide](stages.md), shipped code, tests and linked plans for the same behavior. Verify it through normal play. If complete, add the evidence here and skip it. If partial, reproduce the gap and extend the existing implementation and tests.
+2. Claim only the next available piece in STATUS before building. Record the shared files involved. Leave someone else’s claim intact. Hand off a specific integration need when work overlaps. Use separate working copies.
+3. Build the first playable result before adding variants. Mark each piece with what players can reach, the supporting commit and tests, any missing checks and the next open task. Keep unfinished features reversible.
+4. Preserve a short route to Continue, optional exploration and focused practice. Newcomers can use pictures, pinyin, audio replay and Vietnamese or English help. Reuse [per-word assistance](../src/play/play.ts) as the words become familiar. Give directions independently of language help. Keep an accessible route for players who prefer place buttons.
+
+### P4
+
+**Connected regions, a map and travel.** Practice understanding directions by following signs to a chosen destination. Begin with the [P3.5 landing](#p35) and extend it once. Show the next landmark before the player chooses a fork.
+
+- **P4.1 Routes.** Connect village → riverside → market in both directions. Give the return path a recognizable feature such as the ribbon tree. Use a market entrance for exploration only when the story allows it. Keep the original stage door and ferry ending intact. Add the forest as a second branch only after the first loop works.
+- **P4.2 Navigation.** Give each region and exit a stable ID, local arrival point, story requirement, return path and asset list. Reuse [scene changes](../src/world/scene.ts), [movement](../src/play/move.ts) and [local pathfinding](../src/game/path.ts). Test a detour around an obstacle. A missing destination keeps the player on safe ground.
+- **P4.3 Map.** Start with a fold-out map showing the player, visited landmarks and a way home. Offer an optional minimap if players repeatedly lose the route. Let them choose a visited landmark for directions. Extend [quick travel](efficiency/i04/handoff.md) between visited, accessible places at rest. A cloud ride can provide the transition. Never skip an unanswered exercise or reveal a secret destination.
+
+**Pass when** touch and keyboard users can find the market and return without a reset. Test a locked path, an absent offline pack, a changed objective, ten round trips, camera clearance and the [phone performance target](mobile-app-and-offline.md#m06). Verify no extra listeners, stale targets or duplicate companions after crossings.
+
+### P5
+
+**Objects and enterable buildings.** Help a learner connect an object, its name and its use. Start at the village tea stall. Let players enter the shop, inspect a cup, choose 水 or 茶 and bring it back outside.
+
+- **P5.1 Inspect.** Extend the [village’s existing object interactions](../src/stages/square.ts). Map each visible prop to its stable word ID, spoken label, optional action and reach distance. Resolve readings through [My Words](../src/game/collection.ts). Show prompts only for nearby objects. Reuse the same object in later contexts without revealing a live answer.
+- **P5.2 Enter and leave.** Reuse appropriate [house](../src/world/house.ts) and [kitchen](../src/world/kitchen.ts) props. Preserve the outside doorway and camera on exit. Pause ambient movement during close inspection. Add a schoolroom or workshop only when it supports another activity.
+
+**Pass when** a muted player can identify the target, a tap on a small screen selects the intended prop, and an exit or interruption returns safely. Inspecting objects never advances a stage, clears escaped words or counts as independent recall.
+
+### P6
+
+**Villagers, relationships and time.** Use a familiar face to practice greetings, time and location. The tea seller prepares the stall in the morning and visits the landing in the evening. A sign or another villager can tell the player where to look.
+
+- **P6.1 Routine.** Adapt the [Stage 6 schedule rules](../src/game/day.ts) to two selectable local periods. Give each person a fallback meeting place. Pin their location during an accepted errand. Keep the original time puzzle independent. A player can change the period without waiting in real time.
+- **P6.2 Memory.** Extend [existing greetings](upgrades/work/x03/README.md) and [dialogue selection](../src/upgrades/dialogue/select.ts). Let the seller remember a shared cup and offer a different short line on a later visit. Store compact event IDs only when existing progress cannot supply the fact. Review new dialogue in both help languages.
+
+**Pass when** both schedules work offline, the person remains reachable after a time change, and switching accounts clears the previous player’s greeting. Missing a day costs no progress. A villager never interrupts a test or blocks the main route.
+
+### P7
+
+**Personalized errands and review.** Let a player pick a purpose for the walk. For example, a customer asks for two buns after the market story. Another player who often confuses 买 and 卖 can help the seller decide who pays.
+
+- **P7.1 Choose.** Extend the [mission catalogue](../src/missions/catalogue.ts), [recommendations](../src/learning/recommend.ts) and [review queue](../src/game/review.ts). Filter authored templates by visited places, stage flags, met words, skill, time budget and available assets. Prefer a due or often missed word and avoid recently repeated tasks. Offer one suggestion, another option and a way to decline.
+- **P7.2 Play.** Reuse [clue actions](../src/efficiency/e07a/quest.ts) for find, deliver and return. Use one instruction at a time. A wrong object prompts a helpful reaction and retry. With no suitable template, keep free exploration available. Never generate an unreviewed Chinese sentence by joining arbitrary words.
+- **P7.3 Recall.** When eligible for later review, use a different context and rearrange the choices. Send only a real answer through the existing grading path. Keep navigation errors, hinted responses and independent recall distinct. Use [I05](learning-efficiency.md#i05) to compare next-day recall and voluntary replay.
+
+**Pass when** the same history and available content produce a reproducible offer offline. Test a first visit, no due words, an unavailable speaker, an expired route, hints, interruption and repeated delivery. A completed answer is recorded once.
+
+### P8
+
+**Chinese abilities and environmental puzzles.** Let the world show a character’s meaning. A player who used 水 at the well can fill a dry channel to float a boat. This gives the word a new use beyond the P3 vessel.
+
+- **P8.1 First puzzle.** Reuse [transformations](../src/stages/mountain.ts), [weather effects](../src/stages/cloud.ts) or [word combinations](../src/stages/workshop.ts) where suitable. Offer familiar characters as choices, with optional guided writing. Preview the effect and allow reset. A playful wrong effect must leave a solvable puzzle.
+- **P8.2 More uses.** After the relevant words have been taught, try 开 on a gate, 大 and 小 on a bridge piece, then 上 and 下 on a platform. Define each target’s allowed actions, prerequisites, reversible effect and safe standing point. Let players bypass optional puzzles. Keep story locks authoritative.
+
+**Pass when** the puzzle can be solved with touch and keys, the visible result works with sound off and reduced motion, and repeated activation or exit during motion cannot trap the player, change a story flag or award mastery.
+
+### P9
+
+**Treasure clues, inventory and collectibles.** Practice object names and spatial clues. Follow a familiar sign to the river, find a painted tile and inspect its name in a keepsake page linked from the [journal](../src/game/journey.ts).
+
+- **P9.1 Find.** Reuse the lantern’s hint, alternate action and return flow. Give each treasure a stable ID, source, picture, word links and discovery condition. Keep the water cup and other temporary delivery props local to the errand.
+- **P9.2 Keep.** Start with one collectible and a small view to inspect, filter and replay its name. Derive ownership from existing achievements when possible. For new permanent items, agree on versioned defaults, migration and conflict handling with the [save and sync owners](accounts-and-personal-paths.md). Grant each unique item once per player. Keep previous awards if the feature is disabled.
+
+**Pass when** an old save opens with the expected collection, the same treasure earned offline on two devices appears once after reconciliation, and switching users reveals no other collection. Test interrupted pickup, repeat visits and missing artwork. Story items, ribbons and word grades stay independent.
+
+### P10
+
+**Everyday activities.** Give players a choice of ways to practice familiar nouns, quantities, actions and prices. Start with one short food order. Add one activity at a time and reuse the order format and feedback.
+
+| Activity | First interaction | Practice and recovery |
+|---|---|---|
+| P10.1 Trading | Fill an order for 两个包子 at the [market](../src/stages/market.ts) | Change the quantity or buyer. Reuse the existing 买 / 卖 contrast. Keep ferry coins untouched. |
+| P10.2 Cooking | Pick ingredients and arrange steps in the [kitchen](../src/stages/kitchen.ts) | Hear or read the requested action. Let the player rearrange mistakes before serving. |
+| P10.3 Farming | Choose a seed, water a plot and harvest the requested amount | Vary color or count once known. Finish in one visit without waiting for a real day. |
+| P10.4 Fishing | At the landing, select a catch by size or number | Use 大 or 小 once known. Offer an untimed tap or keyboard choice and release the wrong fish. |
+
+**Implementation and checks.** Reuse P7 eligibility and P5 objects. Start with session-only supplies. Use P9 for a souvenir if it adds a reason to revisit. Allow direct access to each available activity so cooking never requires farming. Test out-of-order actions, an empty basket, repeated orders, interrupted play and the same word used differently the next day. Avoid rewarding repeated easy taps with learning progress.
+
+### P11
+
+**A personal room and the ink companion.** Practice location words by putting a collected tile on a table or beside a window. Return later to find the room as it was.
+
+- **P11.1 Home.** Reuse P5’s doorway and P9’s ownership rules. Start with one room, three named positions and a reset option. Support tap-to-place, keyboard selection and an undo action. Store stable item and position IDs, independent of screen size. Keep the path to the door clear.
+- **P11.2 Companion.** Extend the [ink companion](../src/upgrades/companion/evolution.ts) with an optional greeting, a request to find a familiar object and a choice of appearance from earned forms. Use its current growth rules and hide setting. A silent companion, hidden companion or short screen must leave every activity available. Optional care never decays while the player is away.
+
+**Pass when** room changes survive reload and supported sync, a removed asset leaves its slot recoverable, and resetting furniture preserves earned objects. Test rotation, reduced motion, an old save and a second player on the same device. Decorating and care do not change retention.
+
+### P12
+
+**Region progression and replayable events.** Give familiar places new reasons to visit. Start with a lantern evening drawing on the [festival scenery](../src/world/fair.ts) and [river story](../src/stages/river.ts). Show a changed landmark, let the player help one villager, then offer a short return route.
+
+- **P12.1 Progression.** Extend P4’s region list with the story condition, visible change and one revisit activity. Start with the village, landing and market. Use [existing restoration milestones](../src/upgrades/integration/x03/village.ts) before adding any flags. Unlock later locations through the connected story. Hide future spoilers and show where to continue.
+- **P12.2 Events.** Define a stable event ID, eligible regions, reviewed language, available pack, replay entry and optional keepsake. Use P7 to choose suitable words. Let a player revisit an event after the season and leave halfway. If the pack is absent, keep the usual village available.
+- **P12.3 Decide what lasts.** Compare voluntary returns, time spent finding the objective and first unaided answers on a later day against an ordinary visit. Preserve a quiet version for people who prefer fewer prompts. Expand to another event only after checking accessibility, performance and recall.
+
+**Pass when** a returning player, a new save and a player beyond the event’s story chapter all see the appropriate options. Test an offline date change, repeated entry, missing art and turning the event off mid-visit. Preserve earned items and the normal next objective.
+
+### Checks for every phase
+
+| Area | Required evidence before calling it ready |
+|---|---|
+| Learning and content | Name the target words, source IDs, taught prerequisites, intended skill, hints and what counts as an answer. Check wording, recordings and Vietnamese and English help. Keep data corrections under the existing data workflow. Report any unreviewed lines. |
+| Story and controls | Play from a normal save. Check Continue, cancel, replay, backtracking, app interruption, an escaped word and an active story objective. Test a 360 × 640 viewport, landscape, keyboard, touch, muted audio and reduced motion. Keep a non-walking path and clear exits. |
+| Mobile and offline | Give [M04–M05](mobile-app-and-offline.md#m04) the added scene, model, text, font, stroke and audio dependencies. Reuse shared files. Check cold offline launch and missing-pack recovery before advertising offline coverage. Follow [M06–M08](mobile-app-and-offline.md#m06) for device measurements, safe resume and controls. Record simulated and physical results separately. |
+| Saves and release | Coordinate persistent state with [M02](mobile-app-and-offline.md#m02) and [M09](mobile-app-and-offline.md#m09). Test an old guest save, account switching, two-device reconciliation and disabling the feature. Reuse the existing queue, recovery and update paths. Do not change the service worker or deployment under an exploration claim. |
+| Verification | Follow [AGENTS.md](../AGENTS.md) and [P3 verification](#verification-and-rollback). Extend affected unit and browser tests and check the connected story, old saves and relevant mobile cases. Record the tested commit, device, language, results, unchecked cases and rollback switch. Stop rollout on a save, grading, accessibility or story regression. |
+
+### Assignment for a future session
+
+> Work on the next available exploration task from this plan. Read AGENTS.md and STATUS.md on current main, keep active claims intact and verify the prerequisites. Check whether the behavior already exists. If complete, link the evidence and skip the duplicate. Otherwise claim the smallest missing piece, reuse the named systems, test it from normal play and follow the repository’s push and verification rules. Update the board with what works, what remains unverified and the next available task. Keep the mobile and exploration owners informed through the board.

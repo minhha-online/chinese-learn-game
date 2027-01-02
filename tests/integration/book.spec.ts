@@ -256,6 +256,7 @@ for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 
       await page.getByRole('button', { name: lang === 'vi' ? 'Ôn thẻ các từ này' : 'Practice these words' }).click();
     }
     await page.locator('#book [data-drill="write"]').click();
+    await page.locator('#book [data-write="all"]').click();
     const sheet = page.locator('#book canvas.sheet'), box = (await sheet.boundingBox())!;
     await page.mouse.move(box.x + 8, box.y + 8); await page.mouse.down(); await page.mouse.move(box.x + 60, box.y + 12, { steps: 5 }); await page.mouse.up();
     await p.shot(`drill-write-${name}`);
@@ -268,6 +269,93 @@ for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 
     expect(p.errors).toEqual([]);
   });
 }
+
+// Trang's request, 2027-01-02: the player says which words to write, and the wrong ones come back after all are written.
+const byHints = async (page: Page): Promise<void> => { for (let i = 0; i < 200 && !await page.locator('#book button.on').count(); i++) await page.locator('#book button.hint').click(); await page.locator('#book button.on').click(); };
+/** Writes the word on the sheet with the pen, by the middle lines of its strokes. */
+const byHand = async (page: Page, strokes: number[][][][]): Promise<void> => {
+  const box = (await page.locator('#book canvas.sheet').boundingBox())!;
+  for (const line of strokes.flat()) {
+    const at = line.map(([x, y]) => [box.x + x / 1024 * box.width, box.y + (900 - y) / 1024 * box.height] as const);
+    await page.mouse.move(...at[0]); await page.mouse.down();
+    for (const a of at.slice(1)) await page.mouse.move(...a, { steps: 4 });
+    await page.mouse.up();
+  }
+  await page.locator('#book button.on').click();
+};
+const MANY = Object.fromEntries(Array.from({ length: 30 }, (_, i) => [`hsk1_${String(i + 1).padStart(4, '0')}`, record]));
+for (const [name, viewport, lang] of [['desktop', { width: 1280, height: 720 }, 'en'], ['phone', { width: 360, height: 640 }, 'vi']] as const) {
+  test(`writing asks the words the player chose, then only the missed ones (${name}, ${lang})`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    const { save } = OLD['in the middle of Stage 31'], p = await open(page, { ...save, lang, day: DAY, words: MANY, at: { ...save.at, picnic: 'l3s31b_intro' } });
+    const count = page.locator('#book .card > .count').first(), retry = page.locator('#book button.retry');
+    await page.keyboard.press('KeyJ');
+    await page.getByRole('button', { name: lang === 'vi' ? 'Ôn thẻ các từ này' : 'Practice these words' }).click();
+    const write = page.locator('#book [data-drill="write"]'), all = Number(/\((\d+)\)/.exec(await write.innerText())![1]);
+    expect(all).toBeGreaterThan(10);
+    await write.click();
+    await p.shot(`write-choose-${name}`);
+    await page.locator('#book [data-write="all"]').click();
+    await expect(count).toHaveText(`1/${all}`);
+    await byHints(page);
+    await expect(count).toHaveText(`2/${all}`);
+    // Stopped half way, the rest is still there, and so is what was missed.
+    await page.locator('#book button.stop').click();
+    await expect(retry).toContainText('(1)');
+    await p.shot(`write-stopped-${name}`);
+    await page.locator('#book button.goOn').click();
+    await expect(count).toHaveText(`2/${all}`);
+    await page.locator('#book button.stop').click();
+    await page.getByRole('button', { name: lang === 'vi' ? 'Quay lại sổ' : 'Back to the book' }).click();
+    await page.getByRole('button', { name: lang === 'vi' ? 'Ôn thẻ các từ này' : 'Practice these words' }).click();
+    await write.click();
+    await expect(page.locator('#book [data-write="unsure"]')).toContainText('(1)');
+    await page.locator('#book [data-write="pick"]').click();
+    await expect(page.locator('#book button.go')).toBeDisabled();
+    await page.locator('#book [data-pick]').nth(1).click();
+    await page.locator('#book [data-pick]').nth(3).click();
+    // A search narrows the list and keeps the picks.
+    await page.getByRole('searchbox').fill('zzzz');
+    await expect(page.locator('#book [data-pick]')).toHaveCount(0);
+    await page.getByRole('searchbox').fill('');
+    await expect(page.locator('#book [data-pick][aria-pressed="true"]')).toHaveCount(2);
+    await expect(page.locator('#book button.go')).toBeInViewport({ ratio: 1 });
+    await p.shot(`write-pick-${name}`);
+    await page.locator('#book button.go').click();
+    await expect(count).toHaveText('1/2');
+    await byHints(page);
+    await expect(count).toHaveText('2/2');
+    await byHints(page);
+    await expect(retry).toContainText('(2)');
+    await p.shot(`write-end-${name}`);
+    await retry.click();
+    await expect(count).toHaveText('1/2');
+    expect(p.errors).toEqual([]);
+  });
+}
+
+test('a word written right leaves the words to write again', async ({ page }) => {
+  // 一 and 十, whose strokes are straight: one is written by hand and the other with hints.
+  const ONE = 'hsk1_0254', TEN = 'hsk1_0184';
+  const p = await open(page, { ...VILLAGE, words: { [ONE]: record, [TEN]: record } });
+  const line = { 一: [[[110, 400], [900, 420]]], 十: [[[130, 430], [890, 450]], [[510, 800], [510, -50]]] };
+  const BY = { 'yī': '一', 'shí': '十' } as Record<string, keyof typeof line>;
+  const asked = async (): Promise<keyof typeof line> => BY[await page.locator('#book .card .p').innerText()];
+  await page.keyboard.press('KeyJ');
+  await page.getByRole('button', { name: 'Ôn thẻ các từ này' }).click();
+  await page.locator('#book [data-drill="write"]').click();
+  await page.locator('#book [data-write="all"]').click();
+  await byHand(page, [line[await asked()]]);
+  const missed = await asked();
+  await byHints(page);
+  await expect(page.locator('#book button.retry')).toContainText('(1)');
+  await page.locator('#book button.retry').click();
+  expect(await asked()).toBe(missed);
+  await byHand(page, [line[missed]]);
+  await expect(page.locator('#book button.retry')).toHaveCount(0);
+  await expect(book(page)).toContainText('Đã viết 1/1 từ');
+  expect(p.errors).toEqual([]);
+});
 
 // The old tree (P2): a walk up the north road, one question a day, and a short way back.
 test('the old tree asks once a day about an earlier word and has a short way back', async ({ page }) => {

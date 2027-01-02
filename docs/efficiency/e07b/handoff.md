@@ -2,7 +2,7 @@
 
 E07B, Claude, 2027-01-01. Delivered with the commit that adds this file. [Brief](../../learning-efficiency.md#e07).
 
-**Clue data and a checker. Nothing here is in the game.**
+**Integration update.** [I03](../i03/handoff.md) now uses both chains in the village lantern. The checker remains a development tool. [P3](../../word-review-plan.md#p3-beginner-exploration-and-larger-maps) covers walking to the landmarks.
 
 ## Files
 
@@ -16,9 +16,9 @@ Run: `npm ci && node tools/efficiency/e07b/check.mjs`. It prints `OK: 2 chains`.
 
 ## Notes
 
-- The place names are made up ids. I03 maps them to real places and checks what stands there.
-- `needsWords` holds characters here; I03 turns them into word ids.
-- The clues and Vietnamese are drafts for a reader. The stage numbers that open each chain are a proposal.
+- [I03](../../../src/efficiency/i03/data.ts) checks paths on the authored graph and displays place buttons. Reaching a physical prop still needs a scene check.
+- I03 maps saved word IDs to the characters in `needsWords`. The graph requires Stage 1 for both paths, then Stage 4 for the tea stall or Stage 3 for the old tree. Each chain also needs all its clue words.
+- The clues and Vietnamese still need a reader.
 
 ## Checks
 

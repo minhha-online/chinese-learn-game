@@ -8,6 +8,7 @@ A story game for learning Chinese, played in the browser, with help in Vietnames
 - **Rules for every AI working here:** [AGENTS.md](AGENTS.md)
 - **How to work with the AIs:** [docs/working-with-ais.md](docs/working-with-ais.md)
 - [Find a stage’s code, scenery, dialogue and tests](docs/stages.md)
+- [Beginner exploration (P3)](docs/word-review-plan.md#p3-beginner-exploration-and-larger-maps) · [Larger maps, activities and progression (P4–P12)](docs/word-review-plan.md#exploration-roadmap)
 - [Accounts, reliable saves and personal learning paths — implementation plan](docs/accounts-and-personal-paths.md)
 - [Parallel upgrades — 12 independent assignments and 6 integration tasks](docs/parallel-upgrades.md)
 - [Learning efficiency — 10 upgrades, 20 independent assignments and 5 integration tasks](docs/learning-efficiency.md)

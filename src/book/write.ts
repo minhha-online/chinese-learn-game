@@ -8,8 +8,8 @@ import type { Word } from '../game/words';
 import { T, V } from '../play/play';
 import { el, esc, own } from './ui';
 
-/** Puts the sheet for a word into body. done: 2 written clean, 1 with a hint or a slip or two, 0 with many. */
-export function writing(w: Word, body: HTMLElement, done: (rating: 0 | 1 | 2) => void): void {
+/** Puts the sheet for a word into body. done: 2 written clean, 1 with a hint or a slip or two, 0 with many; helped: a hint was asked for. */
+export function writing(w: Word, body: HTMLElement, done: (rating: 0 | 1 | 2, helped: boolean) => void): void {
   const chars = [...w.hanzi];
   let at = 0, cur = 0, misses = 0, hints = 0, guide = false, pts: Pt[] | null = null;
   const canvas = el('canvas', '', { width: 640, height: 640, className: 'sheet' });
@@ -38,7 +38,7 @@ export function writing(w: Word, body: HTMLElement, done: (rating: 0 | 1 | 2) =>
       const rating = misses > 2 ? 0 : misses || hints ? 1 : 2;
       said.textContent = `${w.hanzi} · ${w.pinyin} · ${T(w.meaning)}`;
       hint.remove();
-      const on = own(esc(T(V('Tiếp', 'Next'))), () => done(rating), 'hot on');
+      const on = own(esc(T(V('Tiếp', 'Next'))), () => done(rating, hints > 0), 'hot on');
       said.after(on);
       on.focus();
     }
