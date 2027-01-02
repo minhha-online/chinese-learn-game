@@ -16,19 +16,24 @@ The list is made from the build and the repository, so a connected stage or a re
 
 | Pack | Stages | Files | MB | Needs | Not recorded | Offered |
 |---|---|---|---|---|---|---|
-| `shell`: all code, fonts, land data 1–4 | — | 19 | 24.59 | — | — | Yes |
+| `shell`: all code, fonts, land data 1–4 | — | 19 | 24.61 | — | — | Yes |
 | `village`: tutorial voices | — | 12 | 0.09 | `shell` | 0 | Yes |
-| `land1` | 1–8 | 1,446 | 16.32 | `village` | 0 | No |
-| `land2` | 9–28 | 2,546 | 33.08 | `land1` | 0 | No |
-| `land3` | 29–53 | 4,400 | 68.37 | `land2` | 0 | No |
-| `land4` | 54–103 | 9,194 | 181.96 | `land3` | 42 | No |
+| `land1` | 1–8 | 2,217 | 25.12 | `village` | 0 | No |
+| `land2` | 9–28 | 1,835 | 25.14 | `land1` | 0 | No |
+| `land3` | 29–53 | 4,494 | 70.22 | `land2` | 0 | No |
+| `land4` | 54–103 | 9,040 | 179.25 | `land3` | 42 | No |
 
-A recording is in the first pack that asks for it. 1,216 very short ones are written into the code, so they come with `shell`. A land added to `data/stages/stages.json` needs its stages in `regions.json`; Land 5 is there for Stage 104.
+A recording is in the first pack that asks for it: the lines of the land's stages, its words, and any stage's sentence made up only of words the player then knows (the fight asks those). The first line of the next land comes with the land before it (`onward` in `regions.json`), so finishing a land needs no new download. 1,216 very short ones are written into the code, so they come with `shell`. A land added to `data/stages/stages.json` needs its stages in `regions.json`; Land 5 is there for Stage 104.
 
 ## Checked
 
 - Both builds start with the server gone and play the tutorial with its voices, as a guest.
 - Every code file of both builds is in `shell`, and no file is in two packs.
+- Each land's recordings are all there: the Land 1 tests and every story chapter of Lands 2 to 4 were played with only that land's packs and the ones before it answering. This is how three gaps were found and fixed. It is not a cold offline run, so no land is offered yet.
+
+```
+PACKS=shell,village,land1 npx playwright test tests/integration/boss.spec.ts   # after make.mjs
+```
 
 ## Left
 
