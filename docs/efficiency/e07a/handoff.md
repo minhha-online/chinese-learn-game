@@ -2,7 +2,7 @@
 
 E07A, Claude, 2027-01-01. Delivered with the commit that adds this file. [Brief](../../learning-efficiency.md#e07).
 
-**A module on its own. Nothing here is in the game.**
+**Integration update.** [I03](../i03/handoff.md) now runs these rules and the place buttons in the village lantern. The standalone example below remains available. [P3](../../word-review-plan.md#p3-beginner-exploration-and-larger-maps) covers walking to the landmarks.
 
 ## Files
 

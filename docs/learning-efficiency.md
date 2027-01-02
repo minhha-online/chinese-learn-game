@@ -8,7 +8,7 @@
 
 ## Dispatch
 
-Twenty assignments can begin immediately. Each row has two independent jobs. **A** builds the behavior and a runnable example with tiny local inputs. **B** builds realistic scenarios, expected results and a checker using its own data. B can finish before A. A later integration owner connects them. The numbers express product priority, without imposing a build order.
+**Current status.** All ten upgrades are enabled in the game. See the [release notes and outstanding pilot](efficiency/i05/notes.md). The assignments below document the original breakdown. Check the [work board](../STATUS.md#data-and-other-work) before starting a fix. Each row pairs **A** (behavior and a small example) with **B** (scenarios and checks) and links to the integration.
 
 | Upgrade | A · logic or interaction | B · examples and validation | Connect |
 |---|---|---|---|
@@ -23,9 +23,7 @@ Twenty assignments can begin immediately. Each row has two independent jobs. **A
 | [9. Adaptive boss battles](#e09) | **E09A** Build a short optional rematch | **E09B** Rosters and legal round checks | [I03](#i03) |
 | [10. Speed mode](#e10) | **E10A** Shorten safe repeat actions | **E10B** Timing traces and parity checks | [I04](#i04) |
 
-With ten contributors, give each a different A job and distribute the B jobs as people finish. With four, start E01A, E01B, E10A and E10B to measure the effect of better question choice and less waiting separately. With twenty, assign one ID per contributor. Check the live board before each assignment.
-
-### Assignment to paste into an AI session
+### Original assignment template
 
 > Work on **E04B** in chinese-learn-game. Read AGENTS.md, STATUS.md, docs/learning-efficiency.md and the references for your row. Pull main. If the ID is free, claim only that ID in STATUS.md and push the claim before building. Use the private paths for that ID and your own synthetic inputs. Implement its deliverable, demonstrate the listed cases and follow repository checks. Push the work, verify the workflow, and record the handoff and outstanding integration in STATUS.md. Keep shared game files untouched and stop after this assignment.
 
@@ -141,6 +139,8 @@ Read [help and peek](../src/play/play.ts), [dialogue rendering](../src/play/pane
 ### E07
 
 **Secret quests** · Find an optional village discovery by reading a short Chinese clue. Keep the next story objective obvious.
+
+**Shipped through [I03](efficiency/i03/handoff.md).** Two chains use place buttons in the lantern. For the physical walk and first-session introduction, extend [P3](word-review-plan.md#p3-beginner-exploration-and-larger-maps). Keep the E07 rules, content and unlocks.
 
 Read [the village and old tree](../src/stages/square.ts), [movement](../src/play/move.ts) and [safe resume](../src/story/resume.ts).
 
