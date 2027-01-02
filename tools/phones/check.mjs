@@ -83,12 +83,16 @@ const hidden = selector => phone.evaluate(q => [...document.querySelectorAll(q)]
   const r = e.getBoundingClientRect(); if (!r.width) return false;
   const top = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
   return !(r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1 && (top === e || e.contains(top)));
-}).map(e => e.id || e.textContent.slice(0, 30)), selector);
+}).map(e => { const r = e.getBoundingClientRect(); return `${e.id || e.closest('[id]')?.id} ${e.tagName} at ${[r.x, r.y, r.width, r.height].map(Math.round)} in ${innerWidth}×${innerHeight}`; }), selector);
 
 async function check(name, play) {
   const began = Date.now(), id = String(rows.length + 1).padStart(2, '0');
   let error = null;
-  try { await play(id); } catch (e) { error = e.message; try { writeFileSync(`${OUT}/${id}-screen.xml`, await phone.sight()); } catch { /* the phone itself is gone */ } }
+  try { await play(id); } catch (e) { error = e.message; try {
+    const sight = await phone.sight(); writeFileSync(`${OUT}/${id}-screen.xml`, sight);
+    // In the log as well, which can be read without downloading anything.
+    console.log(`     on the screen: ${[...new Set([...sight.matchAll(/ (?:text|content-desc|label)="([^"]+)"/g)].map(m => m[1]))].join(' | ').slice(0, 1500)}`);
+  } catch { /* the phone itself is gone */ } }
   try { await phone.picture(`${OUT}/${id}${error ? '-failed' : ''}.png`); } catch (e) { console.log(`no picture: ${e.message}`); }
   rows.push({ name, error, seconds: Math.round((Date.now() - began) / 1000) });
   console.log(`${error ? 'FAIL' : 'ok  '} ${name} (${rows.at(-1).seconds} s)${error ? `\n     ${error}` : ''}`);

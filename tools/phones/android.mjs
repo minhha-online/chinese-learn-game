@@ -19,9 +19,10 @@ export async function android({ port }) {
   let target = null, socket = null, n = 0;
   const waiting = new Map();
   const pages = async () => (await (await fetch(`http://127.0.0.1:${DEBUG}/json`, { signal: AbortSignal.timeout(5000) })).json()).filter(t => t.type === 'page');
-  const attach = async url => {
+  const attach = async (url, old = []) => {
     socket?.close(); socket = null;
-    const t = (await until(pages, l => l.some(p => p.url.startsWith(url)), 120_000, `a page at ${url}`)).find(p => p.url.startsWith(url));
+    const wanted = p => p.url.startsWith(url) && !old.includes(p.id);
+    const t = (await until(pages, l => l.some(wanted), 120_000, `a new page at ${url}`)).find(wanted);
     target = t.id;
     const ws = new WebSocket(t.webSocketDebuggerUrl);
     await new Promise((ok, no) => { ws.onopen = ok; ws.onerror = () => no(new Error('Chrome closed the debugging socket')); });
@@ -84,9 +85,11 @@ export async function android({ port }) {
       await home();
       if (!nodes().some(called(phone.icon))) { const { width, height } = await phone.screen(); sh(`input swipe ${width * .9} ${height / 2} ${width * .1} ${height / 2} 300`); await sleep(1500); }
       await phone.picture(`${phone.out}/home-screen.png`);
+      // The browser's own tab shows the same address: only a page that appears now is the icon's.
+      const old = (await pages().catch(() => [])).map(p => p.id);
       await press(called(phone.icon), 'the game’s icon', 90_000);
       await sleep(3000);
-      await attach(url);
+      await attach(url, old);
       return target;
     },
     end: async () => { socket?.close(); },

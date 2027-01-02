@@ -2,16 +2,28 @@
 // Taps and strokes go through iOS, not through the page.
 import { execFileSync } from 'node:child_process';
 import { writeFileSync } from 'node:fs';
+import { request } from 'node:http';
 import { sleep, until } from './wait.mjs';
 
 const APPIUM = 'http://127.0.0.1:4723';
 const SPRINGBOARD = 'com.apple.springboard', SAFARI = 'com.apple.mobilesafari';
 
-async function ask(method, path, body) {
-  const res = await fetch(APPIUM + path, { method, headers: { 'content-type': 'application/json' }, body: body && JSON.stringify(body), signal: AbortSignal.timeout(900_000) });
-  const { value } = await res.json();
-  if (!res.ok) throw new Error(`${method} ${path.replace(/^\/session\/[^/]+/, '')}: ${value?.message ?? res.status}`);
-  return value;
+/** Not fetch: it gives up on a reply after 5 minutes, and the first session takes longer while Apple's test driver is built. */
+function ask(method, path, body) {
+  const data = body && JSON.stringify(body);
+  return new Promise((ok, no) => {
+    const req = request(APPIUM + path, { method, headers: data ? { 'content-type': 'application/json', 'content-length': Buffer.byteLength(data) } : {}, signal: AbortSignal.timeout(900_000) }, res => {
+      let text = '';
+      res.setEncoding('utf8').on('data', d => { text += d; }).on('error', no).on('end', () => {
+        try {
+          const { value } = JSON.parse(text);
+          if (res.statusCode < 300) ok(value); else no(new Error(`${method} ${path.replace(/^\/session\/[^/]+/, '')}: ${value?.message ?? res.statusCode}`));
+        } catch (e) { no(e); }
+      });
+    });
+    req.on('error', no);
+    req.end(data);
+  });
 }
 
 export async function iphone({ udid }) {
